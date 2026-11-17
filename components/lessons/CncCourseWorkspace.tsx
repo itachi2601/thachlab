@@ -43,7 +43,7 @@ const CNC_ACTIVE_QUIZ_BANK_KEYS = [
   "turn-translate", "mill-translate",
   "operation-turn", "operation-mill",
   "tool-setup-turn", "tool-setup-mill",
-  "test-2", "test-3", "test-4-turn", "test-4-mill", "test-5", "test-6",
+  "test-2", "test-3", "mill-program-2", "test-4-turn", "test-4-mill", "test-5", "test-6",
 ];
 import {
   fetchCncLessonFiles,
@@ -600,6 +600,11 @@ export default function CncCourseWorkspace({ embedded = false, courseId, initial
       <SectionHeading icon={FileQuestion} kicker="THI THỰC HÀNH" title="Thi thực hành tổng hợp" description="Tự đánh giá theo rubric mà giảng viên sẽ dùng để chấm chính thức: lập trình, mô phỏng, cài đặt dao/phôi và gia công." />
       <RubricSelfAssessment key={lesson.id} machine={lesson.id === "lesson-5" ? "tien" : "phay"} courseId={courseId} />
     </>;
+    if (lesson.id === "lesson-3") return <>
+      {finalTest(true, true)}
+      <h3 className="cnc-subheading">Đề luyện thêm — nội suy, bù dao, chu trình, đọc chương trình</h3>
+      <StandardTest key="lesson-3-extra" lessonId={lesson.id} lessonTitle={lesson.shortTitle} quizBanks={quizBanks} showHeading={false} extraBankKey="mill-program-2" extraTitle="Luyện thêm — Lập trình phay CNC" onPassed={() => undefined} />
+    </>;
     return finalTest(true, true);
   };
 
@@ -994,8 +999,9 @@ const FINAL_TEST_DESCRIPTION: Record<string, string> = {
   "lesson-6": "Đề trắc nghiệm gia công phay CNC: chế độ cắt, chọn dao, kiểm tra kích thước.",
 };
 
-function StandardTest({ lessonId, lessonTitle, quizBanks, onPassed, onResult, showHeading = true }: { lessonId: string; lessonTitle: string; quizBanks: Record<string, QuizQuestion[]>; onPassed: () => void; onResult?: (score:number,total:number,passed:boolean,answers?:QuizAnswers)=>void; showHeading?: boolean }) {
-  const bankKey = CNC_FINAL_TEST_BANK[lessonId] ?? null;
+function StandardTest({ lessonId, lessonTitle, quizBanks, onPassed, onResult, showHeading = true, extraBankKey, extraTitle }: { lessonId: string; lessonTitle: string; quizBanks: Record<string, QuizQuestion[]>; onPassed: () => void; onResult?: (score:number,total:number,passed:boolean,answers?:QuizAnswers)=>void; showHeading?: boolean; extraBankKey?: string; extraTitle?: string }) {
+  // extraBankKey: đề luyện thêm (không tính cổng) — dùng ngân hàng riêng thay vì đề cuối bài.
+  const bankKey = extraBankKey ?? CNC_FINAL_TEST_BANK[lessonId] ?? null;
   const quiz = bankKey ? (quizBanks[bankKey] ?? null) : null;
   const lessonNumber = CNC_CHAPTERS.flatMap((c) => [...c.lessonIds]).indexOf(lessonId as never) + 1;
   const total = quiz?.length ?? 0;
@@ -1016,7 +1022,7 @@ function StandardTest({ lessonId, lessonTitle, quizBanks, onPassed, onResult, sh
     {showHeading && <SectionHeading icon={FileQuestion} kicker="MỤC 04" title={`Kiểm tra cuối Bài ${lessonNumber}`} description={FINAL_TEST_DESCRIPTION[lessonId] ?? "Đề trắc nghiệm cuối bài."} />}
     <div className="cnc-gate-banner">
       <FileQuestion size={26} />
-      <div><span>BÀI KIỂM TRA KIẾN THỨC</span><h3>{lessonTitle}</h3><p><strong>{total} câu trắc nghiệm</strong> · 30 phút · Đạt từ <strong>{requiredScore}/{total} câu (80%)</strong></p></div>
+      <div><span>BÀI KIỂM TRA KIẾN THỨC</span><h3>{extraTitle ?? lessonTitle}</h3><p><strong>{total} câu trắc nghiệm</strong> · 30 phút · Đạt từ <strong>{requiredScore}/{total} câu (80%)</strong></p></div>
       <b className={passed ? "passed" : ""}>{submitted ? `${score}/${total}` : "80%"}<small>{passed ? "ĐÃ ĐẠT" : "YÊU CẦU"}</small></b>
     </div>
     <div className="cnc-quiz">
