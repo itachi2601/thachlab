@@ -82,7 +82,7 @@
         "Sửa tay mọi tọa độ X, Y trong chương trình cho phôi thứ hai",
         "Đổi G90 thành G91 khi chuyển sang phôi thứ hai",
         "Gọi G54 cho phôi thứ nhất, G55 cho phôi thứ hai",
-        "Gọi G43 H54 và G43 H55 trước mỗi lần gia công phôi"
+        "Đổi G17 thành G18 khi chuyển sang phôi thứ hai"
       ],
       "answer": 2,
       "explanation": "G54–G59 lưu nhiều gốc phôi; đổi lệnh gọi là đổi gốc W còn chương trình giữ nguyên. G90/G91 chỉ đổi cách ghi tọa độ; G43 H là bù chiều dài dao."
@@ -137,7 +137,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "Khoan ba lỗ thẳng hàng, giữa các lỗ có gờ cao hơn mặt R của chu trình 10 mm. Sau mỗi lỗ nên chọn lệnh rút dao nào?",
+      "question": "Khoan ba lỗ thẳng hàng, giữa các lỗ có một gờ nhô lên cao hơn mặt R của chu trình, dao rút về mặt R sẽ va gờ. Sau mỗi lỗ nên chọn lệnh rút dao nào?",
       "options": [
         "G98, rút về điểm bắt đầu",
         "G99, rút về mặt R của chu trình",
@@ -233,7 +233,7 @@
     },
     {
       "type": "multiple_choice",
-      "question": "Dao đang ở X-60 Y0 Z50 phía ngoài phôi, mặt phôi Z0. Thứ tự di chuyển nào để đưa dao vào cắt rãnh an toàn nhất?",
+      "question": "Dao đang ở X-60 Y0 Z50 phía ngoài phôi, mép phôi ở X-40, mặt phôi Z0. Thứ tự di chuyển nào để đưa dao vào cắt rãnh an toàn nhất?",
       "options": [
         "G00 X-45 Y0 Z-3; G01 X40 F60;",
         "G01 Z-3 F60; G00 X-45 Y0; G01 X40;",
