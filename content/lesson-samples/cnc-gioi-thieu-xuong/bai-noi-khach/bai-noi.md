@@ -6,7 +6,7 @@
 
 **1. Welcome**
 
-Good morning, everyone. / Welcome to our CNC workshop. / My name is Thach, and I teach CNC machining at the college. / It is a pleasure to show you where our students learn.
+Good morning, everyone. / Welcome to our CNC workshop. / I teach CNC machining at the college. / It is a pleasure to show you where our students learn.
 
 **2. The machines**
 
