@@ -1,0 +1,247 @@
+{
+  "cnc_key": "mill-program-2",
+  "title": "Kiểm tra lập trình phay CNC — Nội suy, bù dao, chu trình, đọc chương trình",
+  "duration_minutes": 30,
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Dao đang ở X0 Y0 Z5, ngay trên mặt phôi. Cần hạ dao cắt xuống Z-4 với tốc độ 80 mm/phút (máy ở G94). Khối lệnh nào đúng?",
+      "options": [
+        "G00 Z-4 F80;",
+        "G01 Z-4 S80;",
+        "G01 Z-4 F80;",
+        "G02 Z-4 F80;"
+      ],
+      "answer": 2,
+      "explanation": "Cắt vào vật liệu phải dùng G01 kèm F. G00 chạy nhanh, bỏ qua F nên dễ va dao; S là tốc độ trục chính, không phải tốc độ chạy dao; G02 là cung tròn."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Máy ở G90, dao đang ở X10 Y10. Khối G01 X10 Y40 F100; làm dao di chuyển thế nào?",
+      "options": [
+        "Chạy thẳng theo chiều Y dương 30 mm",
+        "Chạy thẳng theo chiều X dương 10 mm, Y giữ nguyên",
+        "Chạy thẳng về gốc phôi W rồi mới lên Y40",
+        "Chạy thẳng theo chiều Y dương 40 mm"
+      ],
+      "answer": 0,
+      "explanation": "G90 là tọa độ tuyệt đối: Y đổi từ 10 sang 40 nên dao đi thêm 30 mm; X vẫn là 10 nên không đổi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Máy ở G17, G90, G94. Dao ở X0 Y20, cần phay cung 90° cùng chiều kim đồng hồ quanh tâm tại W (gốc phôi) tới X20 Y0. Khối lệnh nào đúng?",
+      "options": [
+        "G03 X20 Y0 R20 F100;",
+        "G03 X20 Y0 R-20 F100;",
+        "G01 X20 Y0 R20 F100;",
+        "G02 X20 Y0 R20 F100;"
+      ],
+      "answer": 3,
+      "explanation": "Chiều kim đồng hồ là G02. Cung 90° (không quá nửa đường tròn) dùng R dương. G03 là ngược chiều; G01 là cắt thẳng, không có cung."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Máy ở G17, G90. Dao ở điểm đầu X0 Y20, cung G02 đi tới X20 Y0, tâm cung tại gốc phôi W (X0 Y0). Giá trị I, J đúng là:",
+      "options": [
+        "I0 J20",
+        "I0 J-20",
+        "I20 J0",
+        "I-20 J0"
+      ],
+      "answer": 1,
+      "explanation": "I, J là khoảng cách từ ĐIỂM ĐẦU cung tới TÂM cung theo X, Y: tâm (0, 0) trừ điểm đầu (0, 20) cho I = 0, J = -20."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Theo cách viết bằng R trên FANUC, cung lớn hơn nửa đường tròn (hơn 180°) thì R phải mang dấu nào?",
+      "options": [
+        "Dấu dương",
+        "Không dấu, máy tự đoán",
+        "Dấu nào cũng được, máy chọn cung ngắn hơn",
+        "Dấu âm"
+      ],
+      "answer": 3,
+      "explanation": "R dương cho cung không quá 180°, R âm cho cung hơn 180°. Hai cung cùng hai đầu mút và cùng bán kính chỉ khác nhau ở dấu của R."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cần phay một đường tròn đầy đủ bán kính 15 mm, điểm cuối trùng điểm đầu. Nên mô tả cung bằng cách nào?",
+      "options": [
+        "Dùng R15 như cung bình thường",
+        "Dùng địa chỉ I, J chỉ tâm cung",
+        "Dùng R-15 để máy đi đủ vòng",
+        "Dùng hai khối G01 nối hai nửa vòng"
+      ],
+      "answer": 1,
+      "explanation": "Khi điểm đầu trùng điểm cuối, R không xác định được tâm (có vô số cung) nên máy báo lỗi hoặc không chạy. Viết bằng I, J thì tâm được chỉ rõ."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Hai ê-tô trên bàn máy, mỗi ê-tô đã đo và lưu gốc phôi W riêng ở G54 và G55. Muốn dùng cùng một chương trình để gia công cả hai phôi, ta làm gì?",
+      "options": [
+        "Sửa tay mọi tọa độ X, Y trong chương trình cho phôi thứ hai",
+        "Đổi G90 thành G91 khi chuyển sang phôi thứ hai",
+        "Gọi G54 cho phôi thứ nhất, G55 cho phôi thứ hai",
+        "Đổi G17 thành G18 khi chuyển sang phôi thứ hai"
+      ],
+      "answer": 2,
+      "explanation": "G54–G59 lưu nhiều gốc phôi; đổi lệnh gọi là đổi gốc W còn chương trình giữ nguyên. G90/G91 chỉ đổi cách ghi tọa độ; G43 H là bù chiều dài dao."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Phay lòng túi (biên dạng trong), nhìn từ trên xuống dao đi theo chiều kim đồng hồ và nằm bên trong biên dạng. Cần gọi lệnh bù nào?",
+      "options": [
+        "G42, dao nằm bên phải hướng tiến",
+        "G41, dao nằm bên trái hướng tiến",
+        "G40, không cần bù",
+        "G43, dao nằm bên phải hướng tiến"
+      ],
+      "answer": 0,
+      "explanation": "Đi theo chiều kim đồng hồ quanh một vòng kín thì phần bên trong nằm bên phải hướng tiến, nên dùng G42. G41 là dao bên trái; G40 hủy bù; G43 là bù chiều dài."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dao phay Ø12 phay biên dạng ngoài có bù G41. Người nhập số liệu ghi nhầm vào ô bù H giá trị 12 thay vì 6. Hậu quả với kích thước ngoài của chi tiết là gì?",
+      "options": [
+        "Chi tiết bị cắt lẹm vào khoảng 6 mm mỗi cạnh",
+        "Chi tiết còn dư khoảng 6 mm mỗi cạnh ngoài",
+        "Chi tiết vẫn đúng kích thước, máy tự sửa",
+        "Máy báo lỗi ngay vì G41 không nhận số 12"
+      ],
+      "answer": 1,
+      "explanation": "Bù đẩy tâm dao ra xa biên dạng thêm 12 mm trong khi bán kính thật chỉ 6 mm, nên mép dao cách biên dạng 6 mm và để lại phần dư ở mặt ngoài."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sau khi đổi từ dao T1 sang dao T2 dài hơn, muốn máy dùng chiều dài đã đo của T2 để Z0 vẫn đúng mặt phôi, cần gọi:",
+      "options": [
+        "G41 H02",
+        "G54 H02",
+        "G43 H02",
+        "G90 H02"
+      ],
+      "answer": 2,
+      "explanation": "G43 gọi bù chiều dài dao, H02 trỏ tới ô lưu chiều dài của dao T2. G41 là bù bán kính; G54 là gốc phôi; G90 là tọa độ tuyệt đối."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Cần khoan lỗ cạn có đáy phẳng, dao phải dừng ở đáy vài giây (có P) để làm sạch đáy lỗ. Chu trình nào phù hợp nhất?",
+      "options": [
+        "G81",
+        "G83",
+        "G80",
+        "G82"
+      ],
+      "answer": 3,
+      "explanation": "G82 giống G81 nhưng có dừng dao ở đáy theo thời gian P. G81 không dừng; G83 khoan bước để thoát phoi; G80 là hủy chu trình."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Khoan ba lỗ thẳng hàng, giữa các lỗ có một gờ nhô lên cao hơn mặt R của chu trình, dao rút về mặt R sẽ va gờ. Sau mỗi lỗ nên chọn lệnh rút dao nào?",
+      "options": [
+        "G98, rút về điểm bắt đầu",
+        "G99, rút về mặt R của chu trình",
+        "G80, hủy chu trình sau mỗi lỗ",
+        "G43, rút về chiều dài dao đã đo"
+      ],
+      "answer": 0,
+      "explanation": "G98 rút dao về mức Z ban đầu cao hơn gờ nên dao qua gờ an toàn; G99 chỉ rút về mặt R, thấp hơn gờ, dễ va."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Máy ở G90, mặt phôi ở Z0. Khối G83 X20 Y20 Z-18 R2 Q5 F80; khoan lỗ có độ sâu và lượng khoan mỗi lượt lần lượt là:",
+      "options": [
+        "20 mm và 5 mm",
+        "18 mm và 2 mm",
+        "5 mm và 18 mm",
+        "18 mm và 5 mm"
+      ],
+      "answer": 3,
+      "explanation": "Z-18 là đáy lỗ, nên lỗ sâu 18 mm tính từ mặt phôi Z0. Q5 là lượng khoan mỗi lượt trước khi rút dao thoát phoi. R2 là mặt R, không phải độ sâu."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Rãnh rộng 14 mm, dài theo trục X, tâm rãnh nằm trên Y0. Dùng dao phay ngón Ø10, không dùng bù bán kính. Hai đường dao dọc rãnh có tâm dao ở Y bằng bao nhiêu để hai mép đúng kích thước?",
+      "options": [
+        "Y7 và Y-7",
+        "Y2 và Y-2",
+        "Y5 và Y-5",
+        "Y4 và Y-4"
+      ],
+      "answer": 1,
+      "explanation": "Dao Ø10 có bán kính 5. Mép rãnh ở Y±7 nên tâm dao đi ở Y±(7 - 5) = Y±2; hai đường dao chồng nhau 6 mm nên không để sót."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Đoạn chương trình sau chạy đúng đường bao nhưng thiếu một khối quan trọng liên quan tới bù bán kính:\nN40 G41 H1 G01 X-30 Y-20 F150;\nN50 G01 X30;\nN60 G01 Y20;\nN70 G01 X-30;\nN80 G01 Y-20;\nN90 G00 Z100;\nN100 M30;\nCần bổ sung gì?",
+      "options": [
+        "Khối G43 H1 ngay trước khối N40",
+        "Khối G91 ngay trước khối N90",
+        "Khối G40 trước khi rút dao",
+        "Khối G80 ngay trước khối N100"
+      ],
+      "answer": 2,
+      "explanation": "G41 chỉ được hủy bằng G40. Không hủy, dao còn giữ bù khi rời biên dạng và có thể xén vào chi tiết. G43 là bù chiều dài, G91 đổi hệ tọa độ, G80 chỉ hủy chu trình khoan."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Máy đang ở G90, dao ở X10 Y10. Chương trình chạy khối G91 G01 X20 F100; rồi khối G01 Y20; (không gọi lại G90). Dao dừng ở đâu?",
+      "options": [
+        "X30 Y30",
+        "X30 Y20",
+        "X20 Y20",
+        "X10 Y30"
+      ],
+      "answer": 0,
+      "explanation": "G91 là lệnh giữ hiệu lực nên khối sau vẫn tính tăng dần: X10 + 20 = 30, rồi Y10 + 20 = 30. Nếu hiểu nhầm là G90 thì ra Y20."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Chương trình có G01 X10 F100; rồi G01 X20; rồi G00 X30; rồi G01 X40; Khối G01 X40; không ghi F, dao cắt với tốc độ nào?",
+      "options": [
+        "F0, dao đứng yên vì khối này chưa ghi F",
+        "F100, giữ nguyên giá trị đã khai",
+        "Chạy nhanh như G00 vì vừa qua G00",
+        "Máy báo lỗi thiếu F ở khối này"
+      ],
+      "answer": 1,
+      "explanation": "F giữ hiệu lực cho tới khi khai lại, và G00 không xóa nó, nên G01 sau đó vẫn cắt ở F100."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sau khối G81 X10 Y10 Z-8 R2 F100; chương trình chỉ viết khối kế tiếp là X30 Y10; (chưa có G80). Máy làm gì?",
+      "options": [
+        "Chạy nhanh tới X30 Y10 rồi dừng, không khoan",
+        "Báo lỗi vì thiếu Z, R, F",
+        "Khoan thêm lỗ tại X30 Y10 với cùng Z, R, F",
+        "Hủy chu trình rồi cắt thẳng tới X30 Y10"
+      ],
+      "answer": 2,
+      "explanation": "Chu trình cố định giữ hiệu lực: mỗi khối chỉ có vị trí mới sẽ khoan tại vị trí đó với thông số cũ, cho đến khi gặp G80."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dao ở X0 Y0, máy báo lỗi ở khối G02 X20 Y0 R8 F100;. Nguyên nhân hợp lý nhất là gì?",
+      "options": [
+        "Dây cung 20 mm lớn hơn đường kính 2R = 16 mm",
+        "R phải mang dấu âm khi viết cung bằng G02 trên máy này",
+        "Khối cung bắt buộc phải có thêm địa chỉ Z",
+        "G02 chỉ dùng được khi máy đang ở chế độ G91"
+      ],
+      "answer": 0,
+      "explanation": "Dây cung giữa hai điểm không thể dài hơn đường kính. Phải tăng R (ít nhất 10) hoặc sửa tọa độ điểm cuối."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dao đang ở X-60 Y0 Z50 phía ngoài phôi, mép phôi ở X-40, mặt phôi Z0. Thứ tự di chuyển nào để đưa dao vào cắt rãnh an toàn nhất?",
+      "options": [
+        "G00 X-45 Y0 Z-3; G01 X40 F60;",
+        "G01 Z-3 F60; G00 X-45 Y0; G01 X40;",
+        "G00 Z-3; G00 X-45 Y0; G01 X40 F60;",
+        "G00 X-45 Y0; G00 Z2; G01 Z-3 F60;"
+      ],
+      "answer": 3,
+      "explanation": "Đưa dao tới vị trí ngoài phôi, hạ nhanh tới sát mặt (Z2), rồi mới G01 có F xuống chiều sâu. Hạ G00 thẳng xuống Z-3 hoặc chạy XY lúc dao đã thấp dễ va phôi, ê-tô."
+    }
+  ]
+}

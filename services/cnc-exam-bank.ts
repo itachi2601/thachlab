@@ -10,6 +10,7 @@ export const CNC_QUIZ_BANKS = [
   { key: "lesson-2", label: "Quiz nhận biết lệnh — Bài 2 (Tiện)" },
   { key: "lesson-3", label: "Quiz nhận biết lệnh — Bài 3 (Phay)" },
   { key: "turn-translate", label: "Dịch lệnh G-code — Tiện" },
+  { key: "mill-program-2", label: "Luyện thêm — Lập trình phay (nội suy, bù dao, chu trình)" },
   { key: "mill-translate", label: "Dịch lệnh G-code — Phay" },
   { key: "operation-turn", label: "Kiểm tra vận hành máy tiện" },
   { key: "operation-mill", label: "Kiểm tra vận hành máy phay" },
