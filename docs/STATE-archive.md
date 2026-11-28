@@ -1010,3 +1010,11 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 - 27/11/2026 · GCPT 7 mô phỏng (`components/physics/gcpt/`, khoá `gcpt-*` trong MoPhongPortals): deploy b8b6f2c07 (nguồn adde806a82); cap-nhat-ly-thuyet.sh ghi lý thuyết bài 217–222, 224 (sao lưu scripts/logs/ly-thuyet-bai2xx-backup-1795755*.json). Chưa xem bằng tài khoản đăng nhập.
 - **ABET thu dữ liệu PI (27/11)**: `20261127200000_abet_thu_du_lieu_pi` — 4 bảng `abet_*` (admin), RPC `abet_nop_*` cho link nộp không cần tài khoản, bucket riêng tư `abet-minh-chung`, seed 23 dòng kế hoạch PI 2025–2027; trang `/abet/nop/?ma=…` + `/quan-tri/abet`. ĐÃ CHẠY 27/11/2026 (log `scripts/logs/20261127200000_abet_thu_du_lieu_pi.log` ở checkout chính), đã thử nộp điểm + tải tệp bằng khách trên dòng thử rồi xoá dòng thử; DATABASE.md đã sinh lại.
 - **CNC chấm thi trên điện thoại (28/11)**: `20261128100000_cnc_grades_giang_vien_ghi` ĐÃ CHẠY 09:54 (2 policy admin insert/update cnc_grades, đã kiểm pg_policies). Màn chấm mới ở Bảng điều khiển → Năng lực → Chấm thi thực hành tổng hợp (`TeacherRubricExamPanel`), xem thử `/dev/cnc-cham`. CHƯA DEPLOY. `gen-database-doc.mjs` lỗi trong worktree (chưa sinh lại).
+
+## Chuyển từ STATE.md 28/11/2026 (đã xong)
+- **GCPT bài thuyết trình (27/11)**: migration `20261127150000` ĐÃ CHẠY 27/11 (qua `supabase db query -f`, checkout chính bẩn nên không qua run-migrations.sh → không có log); bài id 228 + đề 1423 đã đăng và BẬT HIỆN 27/11.
+- Clip L10b cổng mới (nhánh `clip-cong-moi-l10b`): XONG 28/11 09:58 — 38/38 clip đã ghi DB 17 bài (63–79), kèm sửa hộp; sổ `so-clip-anh-dong.md` mục L10b.
+- Clip cổng mới L10a (bài 46–62): mẻ 1 13 clip ĐÃ GHI DB 27/11 17:53 (8 bài 46–53, kèm sửa 4 hộp exp lộ Dự đoán); 16 clip còn lại đang dựng/soát, bỏ do-toc-do-03 (không có trong bài). Sổ clip mục "Cổng mới — L10a".
+- Clip cổng mới L10a mẻ 2: 7 clip ĐÃ GHI DB 27/11 22:44 (bài 54, 55, 56, 51; kèm sửa 3 hộp exp ctbdd-01, do-g-02, do-g-03). Nhóm C (9 clip, bài 57–62) đang dựng/soát.
+- Clip cổng mới L10a mẻ 3: 9 clip nhóm C ĐÃ GHI DB 28/11 09:48 (bài 57–62, kèm sửa 4 hộp exp). L10a xong 29/29 clip (bỏ do-toc-do-03, không có trong bài).
+- Cổng mới L11a: 21 clip L11 ĐÃ GHI DB 27/11 17:54 (12/12 bài, kèm giấu số đọc 5 hộp exp); chi tiết sổ clip mục "Cổng mới — L11a".

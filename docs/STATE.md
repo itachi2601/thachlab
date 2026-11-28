@@ -9,7 +9,6 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
-- **GCPT bài thuyết trình (27/11)**: migration `20261127150000` ĐÃ CHẠY 27/11 (qua `supabase db query -f`, checkout chính bẩn nên không qua run-migrations.sh → không có log); bài id 228 + đề 1423 đã đăng và BẬT HIỆN 27/11.
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
 - **GCPT lớp học phần CĐ CK 25B (27/11)**: lớp "Các PPGCPTT" id 13, mã LOP-77B98E — đã chuyển từ môn `khac` sang môn `gcpt` + ghi danh 10 SV đang học lớp `gcpt` (migration `20261127170000` ĐÃ CHẠY 27/11 08:37, có log); thêm môn `gcpt` vào `services/subjects.ts` (chọn/tạo lớp trong dashboard GV, nút "Vào bài học" → `/lop-hoc/gcpt`); đã deploy 27/11 08:45. Chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 1 lớp học phần CĐ CK 25C (27/11)**: lớp học phần id 12 (mã CNCTM-25C) đã hiện trong tab môn `cnctm` (thêm mã môn vào `services/subjects.ts`) và đã có SV; migration `20261127180000` thêm trigger `trg_sync_class_to_course` (SV vào lớp nội dung tự ghi danh lớp học phần khi môn chỉ có ĐÚNG 1 lớp; AVCN 2 lớp nên bỏ qua) + backfill `cnctm`/`gcpt` — ĐÃ CHẠY 27/11 09:52 (có log), deploy 27/11.
@@ -55,6 +54,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
+- **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. Còn dở: nhánh `claude/cap-nhat-thi-nghiem-l12-cfad9c` (thí nghiệm 5 bài L12 id 5, 11, 13, 7, 4 ĐÃ ĐĂNG DB 25/10 nhưng main thiếu → đừng `cap-nhat-ly-thuyet.sh` 5 bài này từ main trước khi gộp); `wizardly-wilbur` (sách in: giữ số câu đáp án QR, 29 file chưa commit); `classroom-projection-feature` (tách bút vẽ trình chiếu) + `text-positioning-high` (1 dòng KaTeX). File lẻ đã lưu ở `~/Projects/thachlab-luu-worktree-2026-11-28/`.
 - **HS học thử 26/11 (nhánh `claude/thachlab-16-ui-fixes-4f6a2f`)**: nhóm 1 + mục 10–16 đã vào main; đã đăng lý thuyết id 20, 2, 46 lúc 22h35 26/11 (sao lưu `scripts/logs/ly-thuyet-bai{20,2,46}-backup-*.json`); đã deploy 26/11 ~23h; chờ thử máy thật (bàn phím iOS che ô nhập); nhóm 2 (mục 6–9) chờ thầy quyết.
 - Sửa định dạng ngân hàng+đề (11/11 06:44, nhánh `claude/ai-question-review-feature-8b092c`): đã ghi 1.910 câu NH + 666 đề, ẩn 670225; sao lưu `bk_sua_dinh_dang_202611101518_{bank,exams}`. Treo: 29 câu bộ sửa bỏ qua (KaTeX), 74 nghi ngờ trong đề, deploy docx-reader + cảnh báo soạn đề.
 - Mẹo từ khoá đợt 2 chờ số liệu Trả bài; 5 bài >2.500 từ để phiên video giảm chữ.
@@ -79,12 +79,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 
 - P2/P4 xong 26–27/11: L10–12, KHTN 9, CNC (file nguồn CNC đã khớp DB, có neo `muc-N`), bài 31, 38, 39; P3 đã lên site. Sao lưu `scripts/logs/p2p4-2026-11-26/`, `ly-thuyet-bai*-backup-17957*`.
 - Clip L12 lô 32 (Việc 4): ĐÃ GHI DB 27/11 07:20 (20/20 ✓, bài 10 kèm sửa câu Quan sát tutruong-02). 27/11: 150 clip tự dựng L9/L10/L11 chưa qua cổng mới (chưa `cau_chot`) giao 5 phiên nhánh `clip-cong-moi-*` (L9, L10a, L10b, L11a, L11b), mỗi phiên dừng ở lô duyệt.
-- Clip L10b cổng mới (nhánh `clip-cong-moi-l10b`): XONG 28/11 09:58 — 38/38 clip đã ghi DB 17 bài (63–79), kèm sửa hộp; sổ `so-clip-anh-dong.md` mục L10b.
 - Clip L9 cổng mới (nhánh `claude/clip-cong-moi-l9-896df8`): đợt 1 12/36 ĐÃ GHI DB 27/11 17:53 (bài 89–92, 129); đợt 2 14 clip ĐÃ GHI DB 27/11 22:53 (bài 84–88, 92–94); đợt 3 10 clip ĐÃ GHI DB 28/11 10:07 (bài 95, 128, 130, 131, 150) — XONG 36/36, kèm sửa hộp exp (sổ clip mục "Cổng mới — L9").
-- Clip cổng mới L10a (bài 46–62): mẻ 1 13 clip ĐÃ GHI DB 27/11 17:53 (8 bài 46–53, kèm sửa 4 hộp exp lộ Dự đoán); 16 clip còn lại đang dựng/soát, bỏ do-toc-do-03 (không có trong bài). Sổ clip mục "Cổng mới — L10a".
-- Clip cổng mới L10a mẻ 2: 7 clip ĐÃ GHI DB 27/11 22:44 (bài 54, 55, 56, 51; kèm sửa 3 hộp exp ctbdd-01, do-g-02, do-g-03). Nhóm C (9 clip, bài 57–62) đang dựng/soát.
-- Clip cổng mới L10a mẻ 3: 9 clip nhóm C ĐÃ GHI DB 28/11 09:48 (bài 57–62, kèm sửa 4 hộp exp). L10a xong 29/29 clip (bỏ do-toc-do-03, không có trong bài).
-- Cổng mới L11a: 21 clip L11 ĐÃ GHI DB 27/11 17:54 (12/12 bài, kèm giấu số đọc 5 hộp exp); chi tiết sổ clip mục "Cổng mới — L11a".
 - Cổng mới L11b (27/11): 25 clip L11 bài 34–45 + tdhphantu-04 đã dựng lại, tải `-20261127` (HEAD 200), hộp exp + kho sửa; CHỜ THẦY DUYỆT → `doi-ban-l11b.py --apply` + `dang-cong-moi-l11b.sh --yes`. Bảng: `so-clip-anh-dong.md` mục "Cổng mới — L11b".
 
 ## CHƯA làm (roadmap)
