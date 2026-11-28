@@ -53,7 +53,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
-- **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. Còn dở: nhánh `claude/cap-nhat-thi-nghiem-l12-cfad9c` (thí nghiệm 5 bài L12 id 5, 11, 13, 7, 4 ĐÃ ĐĂNG DB 25/10 nhưng main thiếu → đừng `cap-nhat-ly-thuyet.sh` 5 bài này từ main trước khi gộp); `wizardly-wilbur` (sách in: giữ số câu đáp án QR, 29 file chưa commit); `classroom-projection-feature` (tách bút vẽ trình chiếu) + `text-positioning-high` (1 dòng KaTeX). File lẻ đã lưu ở `~/Projects/thachlab-luu-worktree-2026-11-28/`.
+- **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. Còn dở: `wizardly-wilbur` (sách in: giữ số câu đáp án QR, 29 file chưa commit); `classroom-projection-feature` (tách bút vẽ trình chiếu) + `text-positioning-high` (1 dòng KaTeX). File lẻ đã lưu ở `~/Projects/thachlab-luu-worktree-2026-11-28/`.
 - **HS học thử 26/11 (nhánh `claude/thachlab-16-ui-fixes-4f6a2f`)**: nhóm 1 + mục 10–16 đã vào main; đã đăng lý thuyết id 20, 2, 46 lúc 22h35 26/11 (sao lưu `scripts/logs/ly-thuyet-bai{20,2,46}-backup-*.json`); đã deploy 26/11 ~23h; chờ thử máy thật (bàn phím iOS che ô nhập); nhóm 2 (mục 6–9) chờ thầy quyết.
 - Sửa định dạng ngân hàng+đề (11/11 06:44, nhánh `claude/ai-question-review-feature-8b092c`): đã ghi 1.910 câu NH + 666 đề, ẩn 670225; sao lưu `bk_sua_dinh_dang_202611101518_{bank,exams}`. Treo: 29 câu bộ sửa bỏ qua (KaTeX), 74 nghi ngờ trong đề, deploy docx-reader + cảnh báo soạn đề.
 - Mẹo từ khoá đợt 2 chờ số liệu Trả bài; 5 bài >2.500 từ để phiên video giảm chữ.
