@@ -10,8 +10,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
-- **GCPT lớp học phần CĐ CK 25B (27/11)**: lớp "Các PPGCPTT" id 13, mã LOP-77B98E — đã chuyển từ môn `khac` sang môn `gcpt` + ghi danh 10 SV đang học lớp `gcpt` (migration `20261127170000` ĐÃ CHẠY 27/11 08:37, có log); thêm môn `gcpt` vào `services/subjects.ts` (chọn/tạo lớp trong dashboard GV, nút "Vào bài học" → `/lop-hoc/gcpt`); đã deploy 27/11 08:45. Chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
-- **CNCTM 1 lớp học phần CĐ CK 25C (27/11)**: lớp học phần id 12 (mã CNCTM-25C) đã hiện trong tab môn `cnctm` (thêm mã môn vào `services/subjects.ts`) và đã có SV; migration `20261127180000` thêm trigger `trg_sync_class_to_course` (SV vào lớp nội dung tự ghi danh lớp học phần khi môn chỉ có ĐÚNG 1 lớp; AVCN 2 lớp nên bỏ qua) + backfill `cnctm`/`gcpt` — ĐÃ CHẠY 27/11 09:52 (có log), deploy 27/11.
+- GCPT lớp học phần 25B (27/11): đã chạy + deploy; chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 2 (27/11)**: đã đăng 6 bài (lesson 229–234, đề 1424–1429); còn thiếu course_offering (chờ thầy báo lớp/năm học).
 - **AI sửa lỗi → sửa luôn câu gốc ngân hàng (16/11)**: `20261116120000_bank_apply_question_fix` ĐÃ CHẠY 16/11 (hàm tồn tại, chặn người không phải giáo viên). Client đã sửa (ExamSection + services/ai-check-exam) nhưng chưa vào main/deploy; chưa thử bấm AI sửa thật.
 - Điểm học phần CNC (14/11): migration đã chạy, `/lop-hoc/cnc/bang-diem/` đã deploy 18/11; điểm Phay chưa nạp (mẫu `scripts/gui-diem-thi-tien-cnc.mts`, module 'phay').
@@ -24,7 +23,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - **Sức khỏe mở cho HS/SV (19/11)**: `student` vào được `/suc-khoe` (THPT + CTTC), chương trình riêng không dụng cụ `PROGRAM_HS` (3 buổi ~30′), không thấy Số đo/ngực–eo; link ở `/tai-khoan/them`; localStorage tách theo tài khoản. Chưa deploy, chưa thử bằng tài khoản HS thật.
 - 19/11 RPC gộp trang bài + buổi ôn: đã chạy + deploy; chưa thử bằng HS thật.
 - **Ôn 5 phút (25/11)**: cả 2 migration đã chạy; 81 bài có thẻ + dòng ở /lop-hoc đã vào main, CHƯA deploy (chi tiết `docs/memory/project_thachlab_on_5_phut.md`).
-- **Gọi tên ngẫu nhiên trong bài (26/11)**: `20261126090000_goi_ten_ngau_nhien` (hàm `class_call_roster`, chỉ đọc) ĐÃ CHẠY 26/11 bằng `supabase db query -f` (checkout chính kẹt thay đổi phiên khác nên không qua run-migrations.sh, chưa có log, chưa gen-database-doc); nút "Gọi tên"/phím G ở /lop-hoc/bai đã deploy 26/11 (deploy 1934227); chưa thử bằng tài khoản GV với lớp thật. 26/11 thêm chọn danh sách (lớp THPT + khoá CTTC): `20261126100000_goi_ten_chon_danh_sach` ĐÃ CHẠY bằng `db query -f`. Deploy 06118878f = nguồn 3ceceea96 + 2 file RandomCallFab (KHÔNG gồm code lớp CNCTM đang chờ migration).
+- Gọi tên ngẫu nhiên (26/11): 2 migration đã chạy bằng `db query -f` (chưa log, chưa gen-database-doc), đã deploy; chưa thử bằng GV với lớp thật.
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
@@ -78,7 +77,6 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 
 
 - P2/P4 xong 26–27/11: L10–12, KHTN 9, CNC (file nguồn CNC đã khớp DB, có neo `muc-N`), bài 31, 38, 39; P3 đã lên site. Sao lưu `scripts/logs/p2p4-2026-11-26/`, `ly-thuyet-bai*-backup-17957*`.
-- Clip L12 lô 32 (Việc 4): ĐÃ GHI DB 27/11 07:20 (20/20 ✓, bài 10 kèm sửa câu Quan sát tutruong-02). 27/11: 150 clip tự dựng L9/L10/L11 chưa qua cổng mới (chưa `cau_chot`) giao 5 phiên nhánh `clip-cong-moi-*` (L9, L10a, L10b, L11a, L11b), mỗi phiên dừng ở lô duyệt.
 - Clip L9 cổng mới (nhánh `claude/clip-cong-moi-l9-896df8`): đợt 1 12/36 ĐÃ GHI DB 27/11 17:53 (bài 89–92, 129); đợt 2 14 clip ĐÃ GHI DB 27/11 22:53 (bài 84–88, 92–94); đợt 3 10 clip ĐÃ GHI DB 28/11 10:07 (bài 95, 128, 130, 131, 150) — XONG 36/36, kèm sửa hộp exp (sổ clip mục "Cổng mới — L9").
 - Cổng mới L11b (27/11): 25 clip L11 bài 34–45 + tdhphantu-04 đã dựng lại, tải `-20261127` (HEAD 200), hộp exp + kho sửa; CHỜ THẦY DUYỆT → `doi-ban-l11b.py --apply` + `dang-cong-moi-l11b.sh --yes`. Bảng: `so-clip-anh-dong.md` mục "Cổng mới — L11b".
 
