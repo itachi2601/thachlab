@@ -215,7 +215,7 @@ def answer_table(answers):
         fm = ' '.join(f'<span class="ak-i"><i>{f["n"]}</i>${f["tex"]}$</span>' for f in d['formulas'])
         qz = ' '.join(f'<span class="ak-i"><i>{it["n"]}</i><b>{it["letter"] or "—"}</b></span>' for it in d['items'] if it['kind'] == 'quiz')
         lt = ''.join(f'<div class="ak-r"><i>D{w["n"]}</i><span>{w["answer"]}</span></div>' for w in d['worked'] if not w['inClass'] and w['answer'])
-        th = ''.join(f'<div class="ak-r"><i>{it["n"]}</i><span>{it["body"]}</span></div>' for it in d['items'] if it['kind'] == 'thuthach')
+        th = ''.join(f'<div class="ak-r"><i>{it["n"]}</i><span>{it.get("dapSo") or it["body"]}</span></div>' for it in d['items'] if it['kind'] == 'thuthach')
         rows = ''
         if fm: rows += f'<div class="ak-g"><b>Công thức</b> {fm}</div>'
         if qz: rows += f'<div class="ak-g"><b>Câu hỏi</b> {qz}</div>'

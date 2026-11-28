@@ -661,3 +661,31 @@ h2,h3,.sec-band,.btsec,.tlsec,.websec{clear:both}
 .fig:not(.photo):not(.fl):has(> img) figcaption{font-size:7.6pt;line-height:1.4}
 .exp{clear:both}
 .exp svg.svfl{max-height:42mm}
+/* ---- 12/11/2026 (thầy báo, sách L10 Ch.3): không vỡ khung, không lộ đáp án, ký hiệu không dính chữ ---- */
+/* khung ngắn không được cắt ngang trang: Đọc số liệu / Điền bước / Trả bài, Phân tích đề, bảng số liệu thí nghiệm */
+.think,.pt,.tbl.data,.exp .step,.exp-w,.sq-w{break-inside:avoid}
+/* Trả bài dài cả nửa trang: được ngắt giữa các câu (mỗi câu .selfq vẫn nguyên), không đẩy cả khung sang trang sau */
+.think.trabai{break-inside:auto}
+.keepw{break-inside:avoid}
+.keepw>h3,.keepw>h4{break-after:avoid}
+/* thẻ công thức (.tl-fx): tên — công thức — bảng ký hiệu; ký hiệu một cột riêng, không dính vào lời giải thích */
+.tl-fx{margin:3mm 0;padding:2.2mm 3.4mm 1mm;border:1pt solid var(--ink);break-inside:avoid;display:flow-root}
+.tl-fx-name{font:800 8.4pt/1.3 var(--disp);letter-spacing:.04em;text-transform:uppercase;margin:0 0 1mm}
+.tl-fx-cond{font-size:8.4pt;color:var(--g1);margin:1mm 0 0}
+.tl-fx-note{font-size:8.4pt;color:var(--g1);margin:1.4mm 0 1mm}
+.tl-fx-def{list-style:none;margin:1.4mm 0 1mm;padding:1.4mm 0 0;border-top:.6pt dotted var(--g2)}
+.tl-fx-def li{display:grid;grid-template-columns:minmax(12mm,max-content) 1fr;gap:3mm;margin:0 0 .8mm;font-size:9.4pt}
+.tl-sym{font-weight:700;text-align:right}
+.tl-claim{font-weight:700}
+/* ô điền lặp lại (công thức đã đục ở GHI NHỚ in lại trong thẻ công thức) */
+span.fb-disp{display:block}
+/* gợi ý ⚠ của câu tự kiểm tra: in SAU các phương án, chữ nhỏ */
+.q-hint{font-size:8.4pt;line-height:1.45;color:var(--g1);margin:1.6mm 0 0;padding-left:2.4mm;border-left:1.2pt solid var(--g3)}
+/* chỗ em tự ghi nhận xét (Đọc số liệu) — nhận xét mẫu lên web */
+.sq-w{display:flex;gap:2.4mm;align-items:center;font-weight:700;font-size:9.4pt;margin-top:2mm}
+/* chú thích cuối mục: [1] cùng dòng, không viết số mũ (tránh đọc 'km/s¹' thành km/s²) */
+.fnref{font-size:.82em;color:var(--g1);margin-left:.3mm}
+.fns{font-size:7.6pt;line-height:1.4;color:var(--g1);margin:0 0 1.2mm}
+/* hình dưới đề (cong_cu) dựng sẵn */
+.fig-cc svg{display:block;height:auto;margin:0 auto}
+.fig-cc.fl svg{width:100%!important}
