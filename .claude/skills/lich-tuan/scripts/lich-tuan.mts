@@ -1,5 +1,5 @@
 // Gộp lịch tuần: thachlab (dạy vật lí) + TKB Cao Thắng (cache JSON) + lịch cố định + lịch công tác khoa/giao ban, rồi xếp trượt băng/gym vào chỗ trống.
-// CHẠY TRÊN MAC (cần .env.local). Chỉ đọc DB.
+// CHẠY TRÊN MAC (cần .env.local). Chỉ đọc DB. Gồm cả nội dung buổi học thêm lấy từ tờ khai trợ giảng (ta_sessions, session_type='phudao').
 //   npx tsx .claude/skills/lich-tuan/scripts/lich-tuan.mts [--tuan YYYY-MM-DD] [--tkb file.json] [--cong-tac file.txt] [--ghi email]
 //   --ghi <email>  ghi tuần này vào staff_week_plans của tài khoản đó (hiện ở /tai-khoan); không có cờ = chỉ in ra
 // TKB Cao Thắng: file JSON [{weekday,start,end,title,where}] (mặc định scripts/data/lich-tuan/tkb-caothang.json).
@@ -69,6 +69,28 @@ const lessonOf = (c: any): string => {
 for (const s of sch ?? []) {
   const c: any = live.find((x: any) => x.id === s.course_id);
   evs.push({ weekday: s.weekday, start: s.start_time.slice(0, 5), end: s.end_time.slice(0, 5), title: `Dạy ${c.name}`, where: s.location ?? "", src: "thachlab", lesson: lessonOf(c), note: rules.buoi_day?.nhip });
+}
+
+// 2b. Buổi học thêm (phụ đạo) theo TỜ KHAI của trợ giảng (ta_sessions): nội dung = bài/BT từng em được kèm (policy.followups[].lesson), ghi chú dạy, BTVN.
+{
+  const { data: tk, error: te } = await sb.from("ta_sessions")
+    .select("work_date,class_label,start_time,end_time,homework_given,note,status,policy,classes(name),ta_assistants(short_name,full_name)")
+    .eq("session_type", "phudao").neq("status", "rejected").gte("work_date", iso(mon)).lte("work_date", iso(dayOf(7))).order("work_date").order("start_time");
+  if (te) throw te;
+  for (const t of (tk ?? []) as any[]) {
+    const d = new Date(`${t.work_date}T00:00:00`);
+    const weekday = ((d.getDay() + 6) % 7) + 1;
+    const fu: { lesson?: string; student?: string; difficulty?: string }[] = t.policy?.followups ?? [];
+    const lessons = [...new Set(fu.map((f) => (f.lesson ?? "").trim()).filter(Boolean))];
+    const hard = fu.filter((f) => (f.difficulty ?? "").trim()).map((f) => `${(f.student ?? "").trim()}: ${f.difficulty!.trim().replace(/\s*\n\s*/g, "; ")}`);
+    const ta = (t.ta_assistants?.short_name || t.ta_assistants?.full_name);
+    evs.push({
+      weekday, start: t.start_time.slice(0, 5), end: t.end_time.slice(0, 5),
+      title: `Học thêm ${t.classes?.name ?? "lớp " + t.class_label}`, where: "", src: "ta-to-khai",
+      lesson: lessons.length ? lessons.join(" | ") : "Tờ khai chưa ghi nội dung bài",
+      note: [ta && `TG: ${ta}`, hard.length && `Vướng: ${hard.join(" · ")}`, t.policy?.teaching_note?.trim() && `Ghi chú dạy: ${t.policy.teaching_note.trim()}`, t.homework_given?.trim() && `BTVN: ${t.homework_given.trim()}`, t.note?.trim()].filter(Boolean).join(" — ") || undefined,
+    });
+  }
 }
 
 // 3. TKB Cao Thắng (cache)
@@ -256,7 +278,7 @@ for (let w = 1; w <= 7; w++) {
   const day = evs.filter((e) => e.weekday === w).sort((a, b) => a.start.localeCompare(b.start));
   if (!day.length) out += "- (trống)\n";
   for (const e of day) {
-    const clash = day.filter((o) => o !== e && toMin(o.start) < toMin(e.end) && toMin(o.end) > toMin(e.start));
+    const clash = e.src === "ta-to-khai" ? [] : day.filter((o) => o !== e && o.src !== "ta-to-khai" && toMin(o.start) < toMin(e.end) && toMin(o.end) > toMin(e.start));
     out += `- ${e.start}–${e.end} · ${e.title}${e.where ? ` (${e.where})` : ""} _[${e.src}]_${e.lesson ? ` — ${e.lesson}` : ""}${e.note && e.src !== "thachlab" && !e.lesson ? ` — ${e.note}` : ""}${clash.length ? " ⚠ TRÙNG GIỜ với " + clash.map((c) => c.title.slice(0, 30)).join("; ") : ""}\n`;
   }
   out += "\n";
@@ -272,7 +294,7 @@ if (arg("--ghi")) {
     if (data.users.length < 200) break;
   }
   if (!uid) throw new Error(`Không tìm thấy tài khoản ${email}`);
-  const events = evs.map((e) => ({ ...e, clash: evs.some((o) => o !== e && o.weekday === e.weekday && toMin(o.start) < toMin(e.end) && toMin(o.end) > toMin(e.start)) }));
+  const events = evs.map((e) => ({ ...e, clash: e.src !== "ta-to-khai" && evs.some((o) => o !== e && o.src !== "ta-to-khai" && o.weekday === e.weekday && toMin(o.start) < toMin(e.end) && toMin(o.end) > toMin(e.start)) }));
   const { error: we } = await sb.from("staff_week_plans").upsert({ user_id: uid, week_start: iso(mon), events, warnings: warn, updated_at: new Date().toISOString() });
   if (we) throw we;
   console.log(`Đã ghi ${events.length} mục vào staff_week_plans (${email}, tuần ${iso(mon)}).`);
