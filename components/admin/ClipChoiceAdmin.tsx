@@ -20,6 +20,7 @@ export default function ClipChoiceAdmin() {
   useEffect(() => {
     if (classId == null) return;
     let alive = true;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- xoá bảng cũ khi đổi lớp
     setRows(null);
     setError(null);
     fetchClipChoiceStats(classId)
