@@ -155,6 +155,7 @@ FILES=(
   "supabase/migrations/20261128100000_cnc_grades_giang_vien_ghi.sql|CNC: cho giảng viên (is_admin) ghi cnc_grades từ màn chấm web (2 policy insert/update + grant); không đụng dữ liệu, rollback cuối file|lúc nào cũng được (chỉ thêm quyền)"
   "supabase/migrations/20261129150000_ta_bat_buoc_ten_bai.sql|Phiếu trợ giảng: bắt buộc ghi tên bài/nội dung (lên lớp, phụ đạo, chấm bài) từ 29/11; chỉ thay 1 hàm trigger|lúc nào cũng được, SAU deploy form mới"
 )
+# ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
 # ĐÃ CHẠY 28/11/2026 09:54: 20261128100000_cnc_grades_giang_vien_ghi
 # ĐÃ CHẠY 27/11/2026: 20261127200000_abet_thu_du_lieu_pi
 # ĐÃ ÁP 19/11/2026 (memory AVCN: lesson 202 chương 12, đề 1387–1396 đã có trên DB; file idempotent): 20261119150000_avcn_bai_12_de_thi_thu
