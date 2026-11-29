@@ -1,0 +1,23 @@
+---
+name: project-ck-caothang-website
+description: "Website mới Khoa Cơ khí Cao Thắng — dự án riêng ~/Projects/ck-caothang (Next 16), công khai + cổng GV/SV dữ liệu mẫu; dựng 28/11/2026"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: e6b0930f-436b-4197-ac46-7aaa060e1b3a
+  modified: 2026-11-28T03:17:44.237Z
+---
+
+Thầy chốt 28/11/2026: trang thay ck.caothang.edu.vn là **dự án riêng** (không nằm trong thachlab) để bàn giao phòng IT trường. Repo git cục bộ `~/Projects/ck-caothang`, chưa có remote, chưa deploy.
+
+- Công khai (dữ liệu thật từ trang cũ): `/`, `/nganh/[slug]`, `/tin-tuc`, `/tuyen-dung`, `/gioi-thieu`, `/lien-he`. Tin vẫn trỏ về trang cũ đọc toàn văn.
+- `/giang-vien` (lịch dạy, lịch thi cá nhân, vật tư BM→Khoa→Kho, việc cần làm) và `/sinh-vien` (lớp đảo ngược 3 pha) dùng dữ liệu mẫu `lib/data/mau-noi-bo.ts`.
+- Lớp dữ liệu duy nhất `lib/repo.ts`; lộ trình + bảng CSDL dự kiến ở `docs/KIEN-TRUC.md`.
+- 28/11 soát nội dung: mã ngành/thời gian/ABET/KOSEN/hotline đã đối chiếu trang tuyển sinh 2026; SĐT 028 3821 2360 đúng. Câu còn hỏi khoa ở `docs/PHIEU-SOAT-NOI-DUNG.md` (máy lẻ, BCN khoa, số liệu việc làm, mã ngành Bảo trì, gỡ mục Điểm môn học…). Chưa có hosting.
+- Bẫy: hằng số export từ file "use client" import vào server component thành client reference (undefined) → để hằng ở file thường (`lib/icons.ts`).
+
+Liên quan: [[project-thachlab-cnc-flipped]]
+
+**Chặng 1 bản thử (28/11/2026, commit 4600899):** xuất tĩnh lên tên miền con hosting thachlab bằng `scripts/deploy-ban-thu.sh` (XUAT_TINH=1 tắt PPR; robots/sitemap bỏ khỏi bản tĩnh vì force-static xung đột Cache Components; `.htaccess` sinh từ bảng chuyển hướng). Chờ thầy: repo GitHub công khai cho nhánh deploy, tên miền RIÊNG (subdomain nằm trong public_html thachlab sẽ bị `git clean -fdx` xoá), cron, Google Form, `.env.ban-thu`. Hướng dẫn: `docs/BAN-THU.md`.
+
+**Tên miền con đã tạo (29/11/2026):** `ck.thachlab.id.vn`, docroot RIÊNG `/domains/ck.thachlab.id.vn/public_html` (chọn Default, không Legacy). DNS Cloudflare đã trỏ 150.95.109.197 (xám). Bật ACME trong DirectAdmin, TẮT "Prefer wildcard" (DNS-01 thất bại vì DNS ở Cloudflare) → cert Let's Encrypt HTTP-01 chung cho thachlab.id.vn + ck + www/mail/ftp/pop/smtp, hạn 27/02/2027, tự gia hạn; thachlab.id.vn vẫn 200. Còn chờ: repo GitHub, cron kéo nhánh deploy vào docroot trên, Google Form, `.env.ban-thu`.
