@@ -197,6 +197,11 @@ function Account(){
     const params=new URLSearchParams(window.location.search);params.delete("mon");const q=params.toString();
     window.history.replaceState(null,"",window.location.pathname+(q?`?${q}`:""));
   },[wantedSubject]);
+  // Giáo viên/admin bấm thẻ môn ở hub CTTC: sang bảng điều khiển đúng môn (lớp chủ nhiệm → tab Sinh hoạt lớp).
+  useEffect(()=>{
+    if(!isStaff||!wantedSubject)return;
+    router.replace(`/dashboard?mon=${encodeURIComponent(wantedSubject)}${wantedSubject===HOMEROOM_SUBJECT_CODE?"&tab=shcn":""}`);
+  },[isStaff,wantedSubject,router]);
   // Link mời vào lớp học phần: /tai-khoan?ma=AVCN-CK23A → tự gửi yêu cầu bằng mã đó (một lần), rồi gỡ ?ma khỏi địa chỉ.
   const inviteDone=useRef(false);
   useEffect(()=>{
@@ -217,6 +222,7 @@ function Account(){
 
   if(!session)return <p className="rounded-2xl border border-line bg-panel p-6 text-muted">Đang tải không gian học tập…</p>;
   const welcome=(v:WelcomeVariant)=><WelcomePanel variant={v} userId={session.user.id} name={profile?.full_name} loginKey={v==="welcome_back"?session.user.last_sign_in_at:undefined}/>;
+  if(isStaff&&wantedSubject)return <p className="rounded-2xl border border-line bg-panel p-6 text-muted">Đang mở bảng điều khiển lớp…</p>;
   if(isStaff)return <>{welcome(profile?.role==="admin"?"admin":"instructor")}<StaffAccountCard/><LazyErrorBoundary><StaffWeekPlan/></LazyErrorBoundary></>;
   if(isParent)return <>{welcome("parent")}<ParentAccountCard/></>;
   // Admin bấm "Xem như học sinh": chỉ đường THPT, chọn lớp giả lập — không đọc/ghi user_classes hay course_enrollments của admin (trước đây lẫn nhánh CTTC).

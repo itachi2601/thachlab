@@ -82,7 +82,11 @@ export default function TeacherCourseDashboard() {
   const isAdmin = profile?.role === "admin";
   // Giảng viên không quen công nghệ: vào là thấy ngay điểm danh + gán máy + báo hỏng,
   // thay vì tab Tổng quan nhiều biểu đồ/chỉ số họ chưa cần đến.
-  const [activeTab,setActiveTab]=useState<"overview"|"grades"|"competencies"|"attendance"|"shcn"|"roster">(isInstructor?"attendance":"overview");
+  // Lối vào từ hub CTTC: /dashboard?mon=<mã môn>&tab=<tab> mở sẵn đúng môn + tab.
+  const [urlParams]=useState(()=>{try{return new URLSearchParams(window.location.search);}catch{return new URLSearchParams();}});
+  const TABS=["overview","grades","competencies","attendance","shcn","roster"] as const;
+  const urlTab=TABS.find(t=>t===urlParams.get("tab"));
+  const [activeTab,setActiveTab]=useState<(typeof TABS)[number]>(urlTab??(isInstructor?"attendance":"overview"));
   // Gộp "Điểm & tiến độ" + "Tổng kết điểm" thành 1 tab Bảng điểm với 2 chế độ xem.
   const [gradeView,setGradeView]=useState<"process"|"final">("process");
   // Hồ sơ học sinh mở dạng drawer thay vì tab riêng.
@@ -93,7 +97,8 @@ export default function TeacherCourseDashboard() {
   // Môn lý thuyết ("khac", "avcn", "gcpt", "cnctm") không có chương trình học nhưng vẫn cần tab Nhập danh sách & điểm.
   const THEORY_SUBJECT_CODES = ["khac", "avcn", "gcpt", "cnctm", HOMEROOM_SUBJECT_CODE];
   const availableSubjects = isInstructor ? SUBJECTS.filter((item) => item.isPracticum || THEORY_SUBJECT_CODES.includes(item.code)) : SUBJECTS;
-  const [subjectCode, setSubjectCode] = useState<string>(availableSubjects[0]?.code ?? SUBJECTS[0].code);
+  const urlSubject=availableSubjects.find((item)=>item.code===urlParams.get("mon"))?.code;
+  const [subjectCode, setSubjectCode] = useState<string>(urlSubject ?? availableSubjects[0]?.code ?? SUBJECTS[0].code);
   const [courses, setCourses] = useState<CourseOffering[]>([]);
   const [selectedCourseIdState, setSelectedCourseIdState] = useState<number | null>(null);
   // Học sinh được nạp theo lớp và ghi nhớ lớp của lần nạp gần nhất, để suy ra lúc render
