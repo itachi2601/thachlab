@@ -1,0 +1,56 @@
+---
+name: xet-hoc-bong
+description: Xét học bổng cho sinh viên từ Google Sheet đơn đăng ký — lọc điều kiện, chấm 6 tiêu chí thang 100 (hoàn cảnh, khu vực, học tập, thành tích, rèn luyện, động lực), xếp hạng, lý giải từng em, xuất Excel có công thức chỉnh trọng số. Dùng khi thầy nói "xét học bổng", "chấm điểm học bổng", "xếp hạng danh sách học bổng", "/xet-hoc-bong".
+---
+
+# Xét học bổng sinh viên (Cao Thắng)
+
+Việc tư vấn, không đụng schema thachlab. Dữ liệu định danh sinh viên chỉ đi qua Claude, không gửi dịch vụ ngoài. Làm lần đầu cho "Học bổng Công ty Linh Phong 2026" (30/11/2026, 42 hồ sơ).
+
+## Quy trình
+
+1. **Đọc Sheet** bằng connector Google Sheets (`ToolSearch select:mcp__...__get_spreadsheet,get_values`). Ưu tiên tab đã dọn trùng (`TH (3)`), không đọc tab form thô. "Permission denied" → nhờ thầy chia sẻ file cho tài khoản đã kết nối hoặc dán nội dung; đừng thử lại.
+2. **Hỏi 2 điều nếu chưa rõ**: số suất, và điều kiện đợt này (TB tối thiểu, rèn luyện tối thiểu, có bắt buộc cam kết với công ty tài trợ không). Không hỏi thêm gì khác, tự chấm.
+3. **Loại trước khi chấm**: TB < 6.5; rèn luyện dưới Tốt; bị kỷ luật; đã nhận học bổng khác (thầy sẽ báo, ví dụ Acecook — đánh "x" ở cột Loại trừ, vẫn giữ dòng để thầy thấy); nộp trùng đơn → gộp một.
+4. **Chấm 6 tiêu chí** (thang 100). Đọc kỹ từng đơn, không chấm theo ấn tượng.
+5. **Xếp hạng**; cùng điểm thì em có Hoàn cảnh cao hơn xếp trước (quỹ ưu tiên hỗ trợ khó khăn).
+6. **Báo cáo + xuất Excel** (mục dưới). Ghi vào Sheet chỉ khi tài khoản có quyền sửa và thầy bảo; nếu không thì giao file .xlsx, nói rõ Sheet chưa được ghi.
+
+## Thang chấm
+
+| Tiêu chí | Tối đa | Cách chấm |
+|---|---|---|
+| Hoàn cảnh gia đình | 30 | Hộ nghèo/cận nghèo, mồ côi, cha mẹ mất sức lao động, bệnh nặng: 27–30. Thu nhập bấp bênh, thất nghiệp, nợ nần, nhiều con đi học: 20–26. "Khó khăn" chung chung: 12–19. Tự ghi "bình thường": 5–11. Bỏ trống: 0. Có giấy xác nhận thì giữ điểm; chỉ khai miệng thì chấm thận trọng |
+| Khu vực / chi phí sinh hoạt | 10 | Theo khoảng cách nhà–trường: tỉnh xa (Gia Lai, Nghệ An, Quảng Ngãi): 10; Tây Nam Bộ, Tây Nguyên, Cà Mau: 7–9; Đồng Nai, Vĩnh Long, Lâm Đồng: 5–9; ngoại thành, Tây Ninh: 4–6; nội thành gần trường: 2–3. Ước lượng, chưa đối chiếu tên hành chính sau sáp nhập |
+| Học tập | 25 | TB ≥9.0: 25; 8.5–8.99: 22; 8.0–8.49: 19; 7.5–7.99: 16; 7.0–7.49: 13; <7.0: 10. Chưa có điểm số (chỉ ghi Tốt/Giỏi/Xuất sắc): tạm Xuất sắc 20, Giỏi 17 và **đánh dấu "Học tập tạm tính"** |
+| Thành tích / hoạt động | 20 | Quốc tế/quốc gia: 17–20; cấp tỉnh, nghiên cứu có sản phẩm: 12–16; cấp trường, đội tuyển, học bổng khuyến khích: 6–11; chỉ tham gia: 2–5; không: 0 |
+| Rèn luyện | 5 | Xuất sắc 5, Tốt 4, Khá 3 |
+| Động lực / kế hoạch dùng tiền | 10 | Nêu cụ thể mua gì, mục tiêu nghề: 8–10; có nêu nhưng chung: 5–7; rất ngắn: 1–4 |
+
+Hai bộ trọng số thay thế (thứ tự HC/KV/HT/TT/RL/ĐL): nghiêng hoàn cảnh 40/10/20/15/5/10; nghiêng năng lực 20/5/30/30/5/10. Mặc định dùng 30/10/25/20/5/10, thầy muốn đổi thì chỉnh trong Excel.
+
+## Việc phải soát khi đọc dữ liệu (lỗi thường gặp)
+
+- Hai dòng cùng tên/SĐT (nộp đơn lần 2) → chỉ tính một, ghi chú.
+- Ngày sinh vô lý (năm 2026), điểm rèn luyện lẫn chữ/số, TB không khớp xếp loại (8.9 mà "Khá"), mục hoàn cảnh bỏ trống → ghi vào cột Lưu ý, không tự sửa.
+- Sinh viên lớn tuổi hơn mặt bằng chung (sinh 1997, 2001) → ghi chú, quyết định là của thầy.
+- Giấy tờ hoàn cảnh: đếm bao nhiêu em có (cột "(3) Giấy tờ minh chứng hoàn cảnh"). Phần lớn chỉ khai miệng → nói rõ để thầy xin bổ sung trước khi chốt.
+- Điểm Hoàn cảnh, Khu vực, Động lực là đánh giá của người chấm → ước lượng; từ hạng ~2–12 thường chênh chỉ ~10 điểm, thứ tự nhạy với trọng số. Nói rõ, và nêu cặp hòa điểm sát ngưỡng.
+- Tên đúng như trong đơn (có em tên giống nhau khác khoá) — ghi thêm năm sinh/lớp khi cần.
+
+## Đầu ra
+
+Báo cáo ngắn: bảng top N (hạng, tên, tổng), lý giải từng em theo 6 tiêu chí, danh sách lưu ý. Thầy hay nhờ thêm: "lấy top 16 xếp lại kèm lý giải", loại em đã nhận học bổng khác rồi xếp lại.
+
+**File Excel** (openpyxl; không có sẵn → `python3 -m venv v && v/bin/pip install openpyxl`; file đặt trong thư mục scratchpad rồi `SendUserFile`, display attach) gồm 3 tab:
+1. **Chấm điểm**: hàng "Trọng số gốc" (D3:I3) và "Trọng số mới" (D4:I4, ô vàng sửa được); bảng từ hàng 7: STT, Họ tên, Ghi chú, 6 cột điểm, **Tổng** `=ROUND(SUMPRODUCT(D7:I7/$D$3:$I$3,$D$4:$I$4),1)`, **Loại trừ** (gõ "x"), **Hạng** `=IF(K7<>"","Loại",COUNTIFS(J,">"&J7,K,"")+COUNTIFS(J,J7,D,">"&D7,K,"")+1)` (cùng điểm → Hoàn cảnh cao hơn trước). Tô xám dòng loại, tô xanh 16 hạng đầu. Đóng băng hàng 6 và cột C.
+2. **Lý giải từng em**: mỗi ô `='Chấm điểm'!D7&" điểm: <lý do>"` (nháy kép trong lý do phải nhân đôi) để đổi điểm thì lý giải theo; cột Lưu ý.
+3. **Cách chấm**: bảng thang trên, điều kiện loại, cách xếp hạng, lưu ý.
+
+Công thức chưa mở thử bằng Excel/Sheets thì nói thẳng "chưa kiểm". Đưa vào Sheet: File → Import → Insert new sheet(s).
+
+## Nhật ký rút kinh nghiệm
+
+- 2026-11-30 · Sheet gốc chỉ cho tài khoản kết nối quyền xem, ghi "Permission denied" → đừng hứa "thêm tab vào Sheet"; kiểm quyền (thử một lệnh ghi nhỏ) hoặc nói ngay sẽ giao .xlsx.
+- 2026-11-30 · Context bị nén giữa chừng làm mất lý do chấm của các em ngoài top 16 → lưu bảng điểm (tuple tên/6 điểm/cờ) ra file trong scratchpad ngay sau khi chấm, và viết lý giải từng em vào file luôn, đừng để trong lời giải thích.
+- 2026-11-30 · Thầy báo thêm em đã có học bổng khác sau khi xếp → dựng cột "Loại trừ" ngay từ đầu để loại/đưa em kế tiếp vào mà không phải tính lại.
