@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import ParentIntro from "@/components/home/ParentIntro";
 import AboutFounder from "@/components/home/AboutFounder";
 import Features from "@/components/home/Features";
 import ExamSamples from "@/components/home/ExamSamples";
@@ -9,12 +10,14 @@ import TrialSignup from "@/components/home/TrialSignup";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Giới thiệu ThachLab",
-  description: "Thầy Thạch là ai, cách học trên ThachLab, đề xem thử và lời nhắn từ các học trò cũ.",
+  title: "Thầy Thạch dạy Vật lí lớp 10, 11, 12 tại TP.HCM",
+  description:
+    "Học thêm Vật lí lớp 10 11 12 TP.HCM cùng thầy Thạch: con dự đoán trước khi học, thầy chữa bài từng bước, trợ giảng theo dõi từng em. Đăng ký học thử 2 buổi miễn phí.",
   alternates: { canonical: "/gioi-thieu" },
   openGraph: {
-    title: "Giới thiệu — ThachLab",
-    description: "Thầy Thạch, cách học trên ThachLab và lời nhắn từ học trò.",
+    title: "Thầy Thạch dạy Vật lí lớp 10, 11, 12 tại TP.HCM | ThachLab",
+    description:
+      "Học thêm Vật lí lớp 10 11 12 TP.HCM: cách thầy Thạch dạy, lời nhắn từ học trò và đăng ký học thử 2 buổi miễn phí.",
     url: `${SITE_URL}/gioi-thieu`,
     type: "website",
   },
@@ -36,12 +39,14 @@ export default function GioiThieuPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Navbar />
-      <main className="pt-16">
+      {/* parent-page (P1, P2): nâng sàn cỡ chữ + tương phản cho cả trang; 5 khối dưới chỉ dùng ở trang này. */}
+      <main className="parent-page pt-16">
+        <ParentIntro />
         <AboutFounder />
-        <Features />
-        <ExamSamples />
         <Testimonials />
         <TrialSignup />
+        <Features />
+        <ExamSamples />
       </main>
       <Footer />
     </>

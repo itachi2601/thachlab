@@ -70,8 +70,7 @@ export default function AboutFounder() {
             khoá ở trường phổ thông nào.
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted">
-            Nghề chính của thầy là giảng viên ngành Cơ khí tại {CONTACT.school}, một trong những
-            trường đào tạo kỹ sư thực hành hàng đầu Việt Nam. Thầy giảng dạy cơ khí chế tạo — tiện, phay,
+            Nghề chính của thầy là giảng viên ngành Cơ khí tại {CONTACT.school}. Thầy giảng dạy cơ khí chế tạo — tiện, phay,
             CNC — cùng sinh viên, nên với thầy vật lý chưa bao giờ chỉ nằm trên giấy: mỗi kiến thức
             đều phải đi kèm một ví dụ cụ thể ngoài đời — lực ma sát là chuyện bánh xe, áp suất là chuyện
             nồi áp suất trong bếp — để em hiểu và dùng được, không học thuộc để trả bài.
@@ -84,7 +83,7 @@ export default function AboutFounder() {
           <p className="mt-4 text-base leading-relaxed text-muted">
             <Link
               href="/phu-huynh#ket-qua"
-              className="font-medium text-primary underline-offset-4 transition hover:text-primary-dark hover:underline"
+              className="inline-flex min-h-12 items-center font-medium text-primary underline-offset-4 transition hover:text-primary-dark hover:underline"
             >
               Xem điểm thi tốt nghiệp 2025 của học trò →
             </Link>
@@ -108,12 +107,12 @@ export default function AboutFounder() {
 
           <dl className="mt-8 divide-y divide-line border-y border-line">
             {facts.map((f) => (
-              <div key={f.label} className="grid gap-1 py-4 sm:grid-cols-[6.5rem_1fr]">
+              <div key={f.label} className="grid gap-1 py-4 sm:grid-cols-[8.5rem_1fr]">
                 <dt className="font-mono text-xs uppercase tracking-widest text-muted">{f.label}</dt>
                 <dd className="text-sm text-ink">{f.value}</dd>
               </div>
             ))}
-            <div className="grid gap-1 py-4 sm:grid-cols-[6.5rem_1fr]">
+            <div className="grid gap-1 py-4 sm:grid-cols-[8.5rem_1fr]">
               <dt className="font-mono text-xs uppercase tracking-widest text-muted">Theo dõi</dt>
               <dd className="text-sm text-ink">
                 <span className="flex flex-wrap gap-x-4 gap-y-1">
@@ -123,7 +122,7 @@ export default function AboutFounder() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-medium text-primary underline-offset-4 transition hover:text-primary-dark hover:underline"
+                      className="inline-flex min-h-12 items-center font-medium text-primary underline-offset-4 transition hover:text-primary-dark hover:underline"
                     >
                       {s.label}
                     </a>

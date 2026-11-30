@@ -1,13 +1,14 @@
 "use client";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { AlertTriangle, BarChart3, BookOpenCheck, CalendarCheck, ClipboardPen, LayoutDashboard, ListChecks, Megaphone, UserRound } from "lucide-react";
+import { AlertTriangle, BarChart3, BookOpenCheck, CalendarCheck, ClipboardPen, LayoutDashboard, ListChecks, Megaphone, PhoneCall, UserRound } from "lucide-react";
 import type { SchoolClass } from "@/features/exams/types";
 import { useAuth } from "@/components/auth/AuthProvider";
 import { fetchClasses, fetchClassStudents, type ClassStudent } from "@/services/classes";
 import { fetchAttendanceSessions } from "@/services/class-attendance";
 import { fetchClassExamResults } from "@/services/class-results";
 import { fetchInstructorClasses } from "@/services/class-instructors";
+import { getSupabase } from "@/services/supabase";
 import dynamic from "next/dynamic";
 import type { ComponentProps, ComponentType } from "react";
 import SegmentedControl from "@/components/ui/SegmentedControl";
@@ -46,6 +47,7 @@ const TeacherThptProgress = lazyTab(() => import("@/components/dashboard/Teacher
 const TeacherThptAttendancePanel = lazyTab(() => import("@/components/attendance/TeacherThptAttendancePanel"));
 const ClassAnnouncementsPanel = lazyTab(() => import("@/components/dashboard/ClassAnnouncementsPanel"));
 const TeacherThptEnrollment = lazyTab(() => import("@/components/dashboard/TeacherThptEnrollment"));
+const TeacherTrialRequests = lazyTab(() => import("@/components/dashboard/TeacherTrialRequests"));
 
 type DashboardTab =
   | "overview"
@@ -57,7 +59,8 @@ type DashboardTab =
   | "announcements"
   | "profile"
   | "attendance"
-  | "enrollment";
+  | "enrollment"
+  | "trials";
 
 const TABS: { id: DashboardTab; label: string; icon: typeof LayoutDashboard }[] = [
   { id: "overview", label: "Tổng quan", icon: LayoutDashboard },
@@ -69,6 +72,8 @@ const TABS: { id: DashboardTab; label: string; icon: typeof LayoutDashboard }[] 
   { id: "profile", label: "Hồ sơ học sinh", icon: UserRound },
   { id: "attendance", label: "Điểm danh", icon: CalendarCheck },
   { id: "enrollment", label: "Ghi danh", icon: ClipboardPen },
+  // Chỉ admin/giảng viên thấy (lọc ở canSeeTrials) — trợ giảng không đọc được trial_requests.
+  { id: "trials", label: "Học thử", icon: PhoneCall },
 ];
 
 // Đọc tab mặc định từ query string như một nguồn ngoài (không setState trong effect).
@@ -88,7 +93,25 @@ export default function TeacherThptDashboard() {
   const isAdmin = profile?.role === "admin" || profile?.role === "tro_giang";
   const urlTab = useSyncExternalStore(subscribeToUrl, getTabFromUrl, getServerTab);
   const [chosenTab, setActiveTab] = useState<DashboardTab | null>(null);
-  const activeTab: DashboardTab = chosenTab ?? urlTab;
+  // Đơn học thử (tên + SĐT phụ huynh): chỉ admin/giảng viên; RLS của trial_requests chặn thật, đây chỉ ẩn tab.
+  const canSeeTrials = profile?.role === "admin" || profile?.role === "instructor";
+  const wantedTab: DashboardTab = chosenTab ?? urlTab;
+  const activeTab: DashboardTab = wantedTab === "trials" && !canSeeTrials ? "overview" : wantedTab;
+  const [trialNewCount, setTrialNewCount] = useState<number | null>(null);
+  useEffect(() => {
+    if (!canSeeTrials) return;
+    let alive = true;
+    getSupabase()
+      .from("trial_requests")
+      .select("id", { count: "exact", head: true })
+      .eq("status", "new")
+      .then(({ count, error }) => {
+        if (alive && !error) setTrialNewCount(count ?? 0);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [canSeeTrials]);
   const [classes, setClasses] = useState<SchoolClass[]>([]);
   const [selectedClassId, setSelectedClassId] = useState<number | null>(null);
   const [students, setStudents] = useState<ClassStudent[]>([]);
@@ -254,7 +277,7 @@ export default function TeacherThptDashboard() {
 
       <div className="sticky top-20 z-40">
       <nav ref={tabsRef} className="flex gap-2 overflow-x-auto rounded-2xl border border-line bg-panel-deep/95 p-2 shadow-xl backdrop-blur">
-        {TABS.map((tab) => {
+        {TABS.filter((tab) => tab.id !== "trials" || canSeeTrials).map((tab) => {
           const Icon = tab.icon;
           return (
             <button
@@ -265,6 +288,11 @@ export default function TeacherThptDashboard() {
               }`}
             >
               <Icon size={17} />{tab.label}
+              {tab.id === "trials" && !!trialNewCount && (
+                <span className="rounded-full bg-red-600 px-2 text-xs font-bold text-white" aria-label={`${trialNewCount} đơn chưa gọi`}>
+                  {trialNewCount}
+                </span>
+              )}
             </button>
           );
         })}
@@ -274,7 +302,9 @@ export default function TeacherThptDashboard() {
       )}
       </div>
 
-      {!selectedClassId ? (
+      {activeTab === "trials" ? (
+        <TeacherTrialRequests onNewCount={setTrialNewCount} />
+      ) : !selectedClassId ? (
         <p className="rounded-2xl border border-dashed border-line p-10 text-center text-sm text-slate-500">
           Chưa có lớp nào để hiển thị.
         </p>

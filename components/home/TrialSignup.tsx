@@ -29,16 +29,16 @@ const EVENINGS = [
 ];
 
 const ERRORS: Record<string, string> = {
-  invalid_name: "Anh/chị nhập giúp họ tên (ít nhất 2 chữ).",
+  invalid_name: "Phụ huynh nhập giúp họ tên (ít nhất 2 chữ).",
   invalid_phone: "Số điện thoại cần đủ 10 số, bắt đầu bằng 0.",
-  invalid_grade: "Anh/chị chọn giúp khối lớp của con.",
-  rate_limited: "Số này đã gửi nhiều lần hôm nay. Anh/chị gọi hoặc nhắn Zalo cho thầy giúp ạ.",
+  invalid_grade: "Phụ huynh chọn giúp khối lớp của con.",
+  rate_limited: "Số này đã gửi nhiều lần hôm nay. Phụ huynh gọi hoặc nhắn Zalo cho thầy giúp ạ.",
 };
 
 function errorText(e: unknown): string {
   const msg = e instanceof Error ? e.message : "";
   for (const k of Object.keys(ERRORS)) if (msg.includes(k)) return ERRORS[k];
-  return "Chưa gửi được. Anh/chị thử lại hoặc nhắn Zalo cho thầy giúp ạ.";
+  return "Chưa gửi được. Phụ huynh thử lại hoặc nhắn Zalo cho thầy giúp ạ.";
 }
 
 function StatBox({ value, label }: { value: string; label: string }) {
@@ -68,10 +68,15 @@ function Stats() {
   const total = (g.g10 ?? 0) + (g.g11 ?? 0) + (g.g12 ?? 0);
   const boxes: { value: string; label: string }[] = [];
   if (total > 0) boxes.push({ value: String(total), label: "em đang học đều trên ThachLab (lớp 10–12)" });
-  if ((stats.attempts_90d ?? 0) > 0) boxes.push({ value: String(stats.attempts_90d), label: "bài kiểm tra, đề luyện đã nộp trong 90 ngày qua" });
-  if (stats.weekly_active_rate != null) boxes.push({ value: `${stats.weekly_active_rate}%`, label: "số em làm bài ít nhất một lần trong tuần qua" });
+  if ((stats.attempts_90d ?? 0) > 0)
+    boxes.push({ value: String(stats.attempts_90d), label: "bài kiểm tra, đề luyện đã nộp trong 90 ngày qua" });
+  if (stats.weekly_active_rate != null)
+    boxes.push({ value: `${stats.weekly_active_rate}%`, label: "số em làm bài ít nhất một lần trong tuần qua" });
   if (stats.avg_improvement != null && stats.avg_improvement > 0)
-    boxes.push({ value: `+${String(stats.avg_improvement).replace(".", ",")}`, label: "điểm trung bình, bài gần nhất so với bài đầu tiên (thang 10)" });
+    boxes.push({
+      value: `+${String(stats.avg_improvement).replace(".", ",")}`,
+      label: "điểm trung bình, bài gần nhất so với bài đầu tiên (thang 10)",
+    });
   if (boxes.length === 0) return null;
 
   return (
@@ -82,7 +87,8 @@ function Stats() {
         ))}
       </div>
       <p className="mt-3 text-[.9375rem] text-muted">
-        Số liệu gộp từ các em đang học, không nêu tên, cập nhật mỗi ngày. Đây là con số đo được, không phải lời hứa về điểm.
+        Số liệu gộp từ các em đang học, không nêu tên, cập nhật mỗi ngày. Đây là con số đo được, không phải lời hứa về
+        điểm.
       </p>
     </div>
   );
@@ -94,6 +100,7 @@ function TrialForm() {
   const [grade, setGrade] = useState("");
   const [school, setSchool] = useState("");
   const [evenings, setEvenings] = useState<string[]>([]);
+  const [note, setNote] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState(false);
@@ -116,7 +123,7 @@ function TrialForm() {
         /* bỏ qua */
       }
       await restRpc("submit_trial_request", {
-        p: { parent_name: parentName, phone, grade: Number(grade), school, preferred_evenings: evenings, source },
+        p: { parent_name: parentName, phone, grade: Number(grade), school, preferred_evenings: evenings, note, source },
       });
       setDone(true);
     } catch (err) {
@@ -150,10 +157,17 @@ function TrialForm() {
     <form onSubmit={submit} className="space-y-5 rounded-2xl border border-line bg-panel p-6">
       <label className="block text-lg font-medium text-ink">
         Họ tên phụ huynh
-        <input className={field} value={parentName} onChange={(e) => setParentName(e.target.value)} required maxLength={80} autoComplete="name" />
+        <input
+          className={field}
+          value={parentName}
+          onChange={(e) => setParentName(e.target.value)}
+          required
+          maxLength={80}
+          autoComplete="name"
+        />
       </label>
       <label className="block text-lg font-medium text-ink">
-        Số điện thoại
+        Số điện thoại <span className="font-normal text-muted">(10 số, bắt đầu bằng 0)</span>
         <input
           className={field}
           type="tel"
@@ -161,7 +175,6 @@ function TrialForm() {
           value={phone}
           onChange={(e) => setPhone(e.target.value)}
           required
-          placeholder="0xxxxxxxxx"
           autoComplete="tel"
         />
       </label>
@@ -194,12 +207,23 @@ function TrialForm() {
                 onClick={() => toggle(d.v)}
                 className={`min-h-12 rounded-xl border px-4 text-lg font-medium ${on ? "border-primary bg-primary text-white" : "border-line bg-bg text-ink"}`}
               >
+                {on ? "✓ " : ""}
                 {d.l}
               </button>
             );
           })}
         </div>
       </fieldset>
+      <label className="block text-lg font-medium text-ink">
+        Ghi chú <span className="font-normal text-muted">(không bắt buộc)</span>
+        <textarea
+          className={`${field} py-3`}
+          rows={3}
+          value={note}
+          onChange={(e) => setNote(e.target.value)}
+          maxLength={500}
+        />
+      </label>
       {error && (
         <p role="alert" className="text-lg font-medium text-red-700">
           {error}
@@ -228,15 +252,19 @@ export default function TrialSignup() {
     <section id="hoc-thu" className="parent-page border-t border-line py-16 lg:py-24">
       <div className="mx-auto max-w-3xl px-6 lg:px-8">
         <p className="font-mono text-xs uppercase tracking-widest text-primary">Kết quả đo được</p>
-        <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Con số thật, không lời hứa</h2>
+        <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+          Con số thật, không lời hứa
+        </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted">
           Mỗi em được trợ giảng theo dõi từng bài trên ThachLab. Dưới đây là những gì đo được ở các lớp đang học.
         </p>
         <Stats />
 
-        <h2 className="mt-14 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Đăng ký học thử 2 buổi miễn phí</h2>
+        <h2 className="mt-14 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+          Đăng ký học thử 2 buổi miễn phí
+        </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted">
-          Con học thử hai buổi rồi anh/chị quyết định. Thầy gọi lại trong 24 giờ để hẹn tối phù hợp.
+          Con học thử hai buổi rồi phụ huynh quyết định. Thầy gọi lại trong 24 giờ để hẹn tối phù hợp.
         </p>
         <div className="mt-6">
           <TrialForm />
@@ -244,11 +272,17 @@ export default function TrialSignup() {
 
         <div className="mt-8 flex flex-wrap gap-3">
           {CONTACT.phone && (
-            <a href={`tel:${CONTACT.phone}`} className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-ink">
+            <a
+              href={`tel:${CONTACT.phone}`}
+              className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-ink"
+            >
               Gọi thầy {CONTACT.phone}
             </a>
           )}
-          <Link href="/khoa-hoc" className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-primary">
+          <Link
+            href="/khoa-hoc"
+            className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-primary"
+          >
             Xem các lớp đang mở
           </Link>
         </div>

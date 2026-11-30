@@ -16,3 +16,7 @@ Thầy gửi 3 trang đề HSG KHTN 9 phần Vật lí (30/10/2026). Đoán là 
 
 **Why:** đề lọc tự soạn ngày 30/10 (`02_De_thi_HSG/De_loc_Co_hoc_Luc_Newton1/`) theo kiểu sách bài tập trừu tượng, lệch phong cách này.
 **How to apply:** soạn đề HSG 9 thì đặt bối cảnh thật có dữ liệu trên hình, kể theo mạch thí nghiệm, có ít nhất một ý phải ước lượng từ đồ thị; giữ trong chuẩn KHTN 9 trừ khi thầy yêu cầu khác. Liên quan [[project_thachlab_khoa_hsg9_vat_ly]].
+
+**Dạng câu mạch điện trong đề thật 2025–26** (khảo sát 27/11/2026, 7 đề: Đà Nẵng, Thanh Hoá, Quảng Ninh, chuyên Thái Nguyên, Xuân Sơn, Phú Mỹ, BR–VT): mạch điện luôn ở tự luận, 1,5–3,5/20 đ ở đề KHTN, 20–40 % ở đề Lý thuần. Dạng hay gặp: mạch hỗn hợp tính số chỉ (ý a) → tìm ẩn từ hai trạng thái/đổi chỗ điện trở (pt bậc hai) → đèn định mức, ghép bộ đèn m×n → biến trở + nhận xét độ sáng → khoá K / đổi chỗ ampe kế–vôn kế → ρℓ/S + hình học → cực trị. Đề mới nhất có bối cảnh thật (đèn giao thông LED, pin Mặt Trời, đồ thị theo thời gian). Đề mẫu đã soạn: `02_De_thi_HSG/De_KT_Mach_dien/`.
+- 2026-11-27 · làm tròn diện tích/dung lượng tối thiểu xuống (0,4125 → 0,41 m²) là sai → giá trị "tối thiểu" luôn làm tròn LÊN.
+- 2026-11-27 · lập luận kẹp dùng bảng số liệu lỡ ngoại suy ra ngoài bảng → chọn giá trị thử sao cho mọi tra cứu nằm trong bảng.

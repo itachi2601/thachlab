@@ -31,13 +31,12 @@ export default function Features() {
             Một bài học trên ThachLab diễn ra thế nào
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted">
-            Mỗi bài bắt đầu bằng một câu hỏi từ đời thường — như cú ném ở đầu
-            trang — rồi mới đến lý thuyết. Phần còn lại em làm ngay trên web: bài tập
+            Mỗi bài bắt đầu bằng một câu hỏi từ đời thường rồi mới đến lý thuyết. Phần còn lại em làm ngay trên web: bài tập
             mẫu, luyện tập, bài về nhà và kiểm tra đều được chấm tự động.
           </p>
           <Link
             href="/lop-hoc"
-            className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-primary transition hover:text-primary-dark"
+            className="mt-6 inline-flex min-h-12 items-center gap-1.5 text-sm font-medium text-primary transition hover:text-primary-dark"
           >
             Xem các lớp đang mở <ArrowRight size={16} />
           </Link>
