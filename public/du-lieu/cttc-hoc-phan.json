@@ -1,0 +1,100 @@
+{
+  "_ghiChu": "NGUỒN DUY NHẤT danh sách học phần CTTC. Trang /lop-hoc/cttc đọc file này; web Khoa Cơ khí (ck-caothang) kéo bản sao qua https://thachlab.id.vn/du-lieu/cttc-hoc-phan.json bằng scripts/dong-bo-elearning.mts. Mở học phần mới: chỉ sửa ở đây, deploy thachlab, rồi đồng bộ bên web khoa.",
+  "capNhat": "2026-11-30",
+  "nhom": [
+    { "id": "xuong", "ten": "Thực hành tại xưởng", "moTa": "Mở trên điện thoại khi lên xưởng: điểm danh, chọn máy, xem bài trước buổi thực hành." },
+    { "id": "ly-thuyet", "ten": "Học phần lý thuyết", "moTa": "Xem bài trước buổi học, làm bài kiểm tra, ôn thi cuối kỳ." },
+    { "id": "doi-tuyen", "ten": "Đội tuyển & thi nghề", "moTa": "Tài liệu luyện thi kỹ năng nghề cho đội tuyển." }
+  ],
+  "hocPhan": [
+    {
+      "ma": "cnc",
+      "ten": "Gia công CNC",
+      "moTa": "Lớp đảo ngược: xem bài trước ở nhà, lên xưởng thực hành. Quy trình, thông số cắt, lập trình và vận hành máy CNC.",
+      "duongDan": "/lop-hoc/cnc",
+      "nhom": "xuong",
+      "vaoHoc": "dang-nhap",
+      "icon": "cog",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "tien-phay",
+      "ten": "Tiện – Phay truyền thống",
+      "moTa": "Điểm danh, chọn máy và theo dõi 5S khi thực hành tại xưởng C1.1.",
+      "duongDan": "/lop-hoc/tien-phay",
+      "nhom": "xuong",
+      "vaoHoc": "dang-nhap",
+      "icon": "wrench",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "cnctm",
+      "ten": "Công nghệ chế tạo máy 1",
+      "moTa": "Nguyên công, gá, bước, dạng sản xuất và các hình thức gia công cơ khí.",
+      "duongDan": "/lop-hoc/cnctm",
+      "nhom": "ly-thuyet",
+      "vaoHoc": "co-duyet",
+      "icon": "factory",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "cnctm2",
+      "ten": "Công nghệ chế tạo máy 2",
+      "moTa": "Quy trình gia công chi tiết điển hình: trục, càng, bạc, hộp, bánh răng; công nghệ lắp ráp.",
+      "duongDan": "/lop-hoc/cnctm2",
+      "nhom": "ly-thuyet",
+      "vaoHoc": "co-duyet",
+      "icon": "factory",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "gcpt",
+      "ten": "Gia công phi truyền thống",
+      "moTa": "EDM, laser, tia nước, điện hoá, siêu âm…: nhóm thuyết trình, giảng viên tổng kết, thi tự luận có câu chọn công nghệ.",
+      "duongDan": "/lop-hoc/gcpt",
+      "nhom": "ly-thuyet",
+      "vaoHoc": "co-duyet",
+      "icon": "zap",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "avcn",
+      "ten": "Anh văn chuyên ngành Cơ khí",
+      "moTa": "Từ vựng, đọc hiểu tài liệu kỹ thuật và luyện đúng 5 Part của đề cuối kỳ.",
+      "duongDan": "/lop-hoc/avcn",
+      "nhom": "ly-thuyet",
+      "vaoHoc": "tu-do",
+      "icon": "book",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "vat-ly-dai-cuong",
+      "ten": "Vật lý đại cương",
+      "moTa": "Nền tảng cơ học, nhiệt, điện từ và các mô hình vật lý ứng dụng.",
+      "duongDan": null,
+      "nhom": "ly-thuyet",
+      "vaoHoc": "dang-nhap",
+      "sapMo": true,
+      "icon": "sigma",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
+    {
+      "ma": "worldskills-im",
+      "ten": "WorldSkills — Industrial Mechanics",
+      "moTa": "Đề thi Shanghai 2026, thang điểm, phiếu tự chấm và thuật ngữ song ngữ cho đội tuyển.",
+      "duongDan": "/lop-hoc/worldskills-im",
+      "nhom": "doi-tuyen",
+      "vaoHoc": "tu-do",
+      "icon": "medal",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    }
+  ]
+}
