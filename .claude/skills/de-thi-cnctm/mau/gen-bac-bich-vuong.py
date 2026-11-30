@@ -142,7 +142,7 @@ def ban_ve_chi_tiet(kl):
     s.face_label(xC + 7, y0 + R_S + 14, "C", xC, y0 + R_S - 4)
     # nham
     # mat dau A, C chi khoa tho: theo nham chung Rz 40
-    s.rough(xB, y0 - RE + 4, "Ra 1,6", rot=90)                             # mat vai B: dat thang tren mat
+    s.rough_leader(xB, y0 + RE - 5, xB + 6, y0 + RE + 4, 1, "Ra 1,6")        # mat vai B (nua duoi; nua tren vuong ten A-A)
     s.rough(xC + 4, y0 - R_S, "Ra 1,6")                                    # Ø50: tren duong giong cua Ø50
     s.rough(xA + 40, y0 + R_H, "Ra 0,8")                                    # lo Ø32: tren mat lo
     s.rough_leader(xA + 4, y0 + RCB, xA + 14, y0 + R_H - 1.5, 1, "Ra 3,2")    # lo bac Ø42 (mat hep 8)

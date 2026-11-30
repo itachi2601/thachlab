@@ -62,7 +62,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 **Độ nhám:**
 - Đặt ký hiệu **trực tiếp lên đường bao của mặt**, ở phía ngoài vật liệu, không dùng đường dẫn nếu đặt thẳng được.
   - Mặt nằm ngang phía trên, mặt lỗ ở nửa dưới: `rot=0`.
-  - Mặt đứng có phía ngoài bên phải (mặt vai B): `rot=90`; phía ngoài bên trái: `rot=-90`.
+  - **Chữ nhám, chữ kích thước phải đọc được khi nhìn từ dưới lên hoặc từ phải qua; không bao giờ ngược.** Mặt đứng có phía ngoài bên trái: `rot=-90`, chữ đọc từ dưới lên. Mặt đứng có phía ngoài bên phải (mặt vai B): đặt thẳng sẽ ngược chữ (`rot=90` bị cấm), nên dùng `rough_leader` chỉ vào mặt.
   - Mặt trụ ngoài khi đường bao bị kích thước chiếm chỗ: đặt trên đường gióng riêng của đường kính đó (ví dụ Ø56 tại `xC + 4`).
   - Chỉ khi mặt quá hẹp hay úp xuống mới dùng `rough_leader`.
 - Không đặt ký hiệu xoay trên đường gióng chung, vì thầy đọc nhầm sang mặt khác.
@@ -154,3 +154,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Mũi tên mặt cắt mọc ra từ nét cắt → đầu mũi tên phải chạm giữa nét đậm, thân mũi tên nằm ngoài.
 - 2026-11-30 · Ghi Ra 3,2 cho mặt đầu, kèm đáp án khỏa 2 lát → mặt đầu chỉ cần thô, theo Rz 40 chung; đáp án ghi một lát thô.
 - 2026-11-30 · Kéo đường dẫn ra cho mọi ký hiệu nhám, góc nghiêng tuỳ chỗ → đặt nhám thẳng lên mặt (mặt đứng dùng rot ±90); đường dẫn còn lại nghiêng đều 60°.
+- 2026-11-30 · Ghi Ra mặt vai B bằng rot=90 nên chữ bị ngược → chữ nhám phải đọc được từ dưới lên hoặc từ phải qua; mặt đứng có phía ngoài bên phải thì dùng đường dẫn 60°.
