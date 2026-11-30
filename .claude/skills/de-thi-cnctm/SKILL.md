@@ -76,7 +76,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Độ chính xác gia công:**
 - Mặt lắp k6 hoặc tương đương thì ghi **Ra 1,6**, vì tiện tinh đạt được. Không bắt mài, trừ khi thầy yêu cầu.
-- Lỗ H7 doa tinh thì ghi Ra 0,8.
+- Lỗ H7: đề 3 thầy sửa Ra 0,8 thành Ra 1,6, đề 4 thầy giữ Ra 0,8 (30/11). Đề mới thì hỏi thầy.
 
 **Hình cắt (giáo trình VKT mục 6.2.3):**
 - Nét cắt đậm, ngắn.
@@ -87,6 +87,14 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 **Gạch vật liệu:** nét mảnh nghiêng 45°, bước 2–10 mm (`#h1`, bước 2,2).
 - **Nét vẽ như CAD: mọi nét đen đặc, liền mạch, chỉ khác nhau bề rộng.** Gạch vật liệu vẽ bằng nét vector thật cắt theo vùng (`S._hatch`, tự gọi khi `fill="url(#h1)"`/`"url(#hx)"`). Không dùng `<pattern>` SVG: nét nằm ở mép ô mẫu bị xén nửa bề rộng nên in ra mờ xám, và đứt ở mép mỗi ô.
 - Kiểm bằng `pdftoppm -r 250` một vùng nhỏ, đặt cạnh đề mẫu 1 cùng độ phóng.
+
+**Chữ và đường kích thước không bị gạch vật liệu che khuất** (thầy chốt 30/11): gạch tự ngắt dưới mọi đường kích thước, đường gióng và chữ (mask `dm` trong `S.svg()`, dải `S.bands`). Vẫn ưu tiên đặt chữ ở khoảng trống; trong lòng lỗ bậc hẹp có nhiều nét đứng thì đưa đường kích thước ra lỗ trống, chữ để ngoài (`tpos`, `keep=True`).
+
+**Rãnh thoát dao:** ghi hai kích thước riêng, rộng `3` (`hdim`) và sâu `1` (`vdim`). Không ghi "3x1" bằng đường dẫn.
+
+**Ký hiệu nhám chung `Rz 40 (√)`:** ký hiệu trong ngoặc to bằng ký hiệu chính (`general_rough` tự vẽ đúng cỡ).
+
+**Lỗ bậc, mặt phụ** không lắp ghép thì không ghi Ra riêng, để theo Rz 40 chung.
 
 **Lỗ nhỏ** (lỗ dầu Ø6…): ghi đường kính ngay tại lỗ (`hdim` ngang miệng lỗ). Không kéo đường dẫn vào trong lỗ lớn.
 
@@ -105,6 +113,8 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 - Thầy để ý từng mặt có lượng dư, kể cả đáy lỗ bậc. Thiếu kích thước nào là bị khoanh.
 
 **Dung sai phôi:** đường kính lớn và kích thước bích ±0,8; các kích thước khác ±0,5. **Mặt không gia công (không phủ lượng dư, ví dụ bốn mặt bên bích vuông) ghi kích thước như bản vẽ chi tiết, không dung sai**: `"□80"`.
+
+**Không ghi tên mặt A, B, C trên lồng phôi** (chỉ ghi trên bản vẽ chi tiết).
 
 **Ký hiệu mặt phân khuôn** (`parting`): nét đậm ngắn theo mặt phân khuôn, đường mảnh vuông góc, **mũi tên ở cả hai đầu**, chữ T ở phía khuôn trên, D ở phía khuôn dưới.
 
@@ -164,3 +174,5 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · YCKT phôi ghi phương pháp đúc, lõi, lỗ không đúc, mặt giữ nguyên → thầy bỏ hết, chỉ giữ khuyết tật/ủ và R3. Ghi □80±0,8 cho mặt không gia công → chỉ "□80".
 - 2026-11-30 · Gạch vật liệu bằng `<pattern>` SVG, in ra mờ xám và đứt quãng → vẽ nét gạch vector thật bằng clipPath (`_hatch`); so ảnh 250 dpi với đề mẫu trước khi gửi.
 - 2026-11-30 · Lồng phôi ghi "Rz 80 (√○)", thầy bỏ phần ký hiệu trong ngoặc → nhám chung phôi chỉ là √○ Rz 80 (`paren=False`).
+- 2026-11-30 · Chữ và mũi tên kích thước lượng dư nằm trong vùng gạch, bị nét gạch che → gạch tự ngắt dưới đường kích thước, đường gióng và chữ. Bộ dò cũ chỉ soát nét vẽ, không soát nét gạch, nên lọt lỗi này.
+- 2026-11-30 · Lồng phôi có ghi tên mặt A/B/C, rãnh ghi "3x1" bằng đường dẫn, (√) trong ngoặc nhỏ, lỗ bậc ghi Ra 3,2, lỗ H7 ghi Ra 0,8 → thầy bỏ tên mặt trên lồng phôi; rãnh ghi kích thước rộng và sâu riêng; (√) to bằng ký hiệu chính; lỗ bậc theo nhám chung; lỗ H7 đề 3 sửa thành Ra 1,6.

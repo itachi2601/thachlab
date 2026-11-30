@@ -264,10 +264,7 @@ def ban_ve_long_phoi(kl):
     x0 = X2 + rN(zb)
     s.line(x0, Z(zb), x0, Z(ztN) - 4, TN)
     s.text(x0 + 1, Z(ztN) - 1, "5°", 3.2, anchor="start")
-    # ten mat
-    s.face_label(122, Z(zb - 9), "A", 127, Z(zb))
-    s.face_label(X1 + RL + 10, Z(ztL + 11), "B", X1 + rL(ztL) - 3, Z(ztL))
-    s.face_label(X2 - 2, Z(ztN + 7), "C", X2 + 4, Z(ztN))
+    # long phoi khong ghi ten mat A, B, C (thay chot 30/11)
     # --- hinh chieu bang phoi ---
     disc_hatch(s, X1, YP, RH1 + CH)
     disc_hatch(s, X2, YP, RH2 + CH)

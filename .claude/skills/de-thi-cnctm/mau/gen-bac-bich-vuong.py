@@ -127,12 +127,9 @@ def ban_ve_chi_tiet(kl):
     s.hdim(xA, xA + DCB, y0 - 8, "8", outside=True, tpos=xA - 5)
     s.hdim(xA, xB, y0 + RE + 9, "15", ext1=y0 + RE, ext2=y0 + RE, outside=True, tpos=xA - 6)
     s.hdim(xA, xC, y0 + RE + 19, "65", ext1=y0 + RE, ext2=y0 + R_S)
-    # ranh 3x1
-    gx = lean60(xB + 1.5, y0 + R_G + 0.5, xB + 7, y0 + R_S + 6)     # duong dan nghieng 60 do
-    s.line(xB + 1.5, y0 + R_G + 0.5, gx, y0 + R_S + 6)
-    s.arrow(xB + 1.5, y0 + R_G + 0.5, xB + 1.5 - gx, -(R_S + 5.5 - R_G))
-    s.line(gx, y0 + R_S + 6, gx + 9, y0 + R_S + 6)
-    s.text(gx + 4.5, y0 + R_S + 5.1, "3x1")
+    # ranh thoat dao: ghi kich thuoc rong 3, sau 1 (thay chot 30/11, khong ghi "3x1" bang duong dan)
+    s.hdim(xB, xB + 3, y0 + R_S + 4, "3", ext2=y0 + R_S, outside=True, tpos=xB + 6.2, keep=True)
+    s.vdim(y0 + R_G, y0 + R_S, xB + 12, "1", ext1=xB + 3, outside=True, tpos=y0 + R_S + 8, keep=True)
     # Ø32 H7, Ø50 k6
     s.vdim(y0 - R_H, y0 + R_H, xC + 10, "Ø32", ext1=xC, ext2=xC, tolr=("+0,025", "0"))
     s.vdim(y0 - R_S, y0 + R_S, xC + 24, "Ø50", ext1=xC, ext2=xC, tpos=y0 + 9, tolr=("+0,018", "+0,002"))
@@ -145,7 +142,6 @@ def ban_ve_chi_tiet(kl):
     s.rough_leader(xB, y0 + RE - 5, xB + 6, y0 + RE + 4, 1, "Ra 1,6")        # mat vai B (nua duoi; nua tren vuong ten A-A)
     s.rough(xC + 4, y0 - R_S, "Ra 1,6")                                    # Ø50: tren duong giong cua Ø50
     s.rough(xA + 40, y0 + R_H, "Ra 0,8")                                    # lo Ø32: tren mat lo
-    s.rough_leader(xA + 4, y0 + RCB, xA + 14, y0 + R_H - 1.5, 1, "Ra 3,2")    # lo bac Ø42 (mat hep 8)
     general_rough(s, "Rz 40")
     yckt(s, [
         "- Dung sai độ đồng tâm của mặt trụ ngoài Ø50 so với",
@@ -213,11 +209,8 @@ def ban_ve_long_phoi(kl):
     xc = xA + 4
     s.vdim(y0 - RCB, y0 - rCB, xc, "3", outside=True, tpos=y0 - RCB - 6, keep=True)
     # luong du day lo bac (mat A+8 -> xF), nua duoi
-    s.line(xF, y0 + rCB, xF, y0 + 22, TN); s.line(xA + DCB, y0 + RCB, xA + DCB, y0 + 22, TN)
-    s.hdim(xF, xA + DCB, y0 + 20, "3", outside=True)
-    s.face_label(pB + 12, y0 + RE + 3, "B", pB, y0 + rS + 10)
-    s.face_label(pC + 9, y0 + rS + 16, "C", pC, y0 + rS - 6)
-    s.face_label(pA - 6, y0 - RE + 22, "A", pA, y0 - RE + 14)
+    yf = y0 + rH - 4    # duong kich thuoc trong lo phoi (khoang trong), chu dat ngoai ben phai
+    s.hdim(xF, xA + DCB, yf, "3", ext1=y0 + rH, ext2=y0 + R_H, outside=True, tpos=xA + DCB + 5, keep=True)
 
     # --- hinh chieu phoi (nhin tu phia C) ---
     def ring(r1, r2):

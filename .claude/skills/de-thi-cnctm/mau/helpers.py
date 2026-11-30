@@ -78,6 +78,8 @@ class S:
         s.o = []
         s.segs = []     # cac doan thang da ve (de soat chu bi net cat)
         s.boxes = []    # khung chu: (x, y, rot, x0, x1, ya, yb, nhan)
+        s.hregs = []    # vung gach vat lieu (list canh)
+        s.bands = []    # net kich thuoc/giong: gach vat lieu bi ngat duoi chung, chu cung vay (khong che khuat)
 
     def _seg(s, x1, y1, x2, y2):
         s.segs.append((x1, y1, x2, y2))
@@ -88,6 +90,9 @@ class S:
 
     def add(s, t):
         s.o.append(t)
+
+    def band(s, x1, y1, x2, y2):
+        s.bands.append((x1, y1, x2, y2))
 
     def line(s, x1, y1, x2, y2, w=TN, dash=None, col="#000"):
         d = f' stroke-dasharray="{dash}"' if dash else ""
@@ -128,6 +133,7 @@ class S:
         (pattern lam net bi xen mat nua be rong o mep o mau -> mo, va dut net o mep o)"""
         s.nclip = getattr(s, "nclip", 0) + 1
         cid = f"hc{s.nclip}"
+        s.hregs.append(_flatten(d))     # de soat chu nam tren vung gach
         tok = re.findall(r"[MLAZmlaz]|-?[\d.]+", d)
         xs, ys, rmax = [], [], 0.0
         i = 0
@@ -235,11 +241,12 @@ class S:
     def hdim(s, x1, x2, y, txt, ext1=None, ext2=None, outside=False, tpos=None, tolr=None, keep=False):
         g = 1.0 if (ext1 is not None and ext1 > y) else -1.0
         if ext1 is not None:
-            s.line(x1, ext1, x1, y - 2 * (1 if ext1 > y else -1), TN)
+            s.line(x1, ext1, x1, y - 2 * (1 if ext1 > y else -1), TN); s.band(x1, ext1, x1, y)
         if ext2 is not None:
-            s.line(x2, ext2, x2, y - 2 * (1 if ext2 > y else -1), TN)
+            s.line(x2, ext2, x2, y - 2 * (1 if ext2 > y else -1), TN); s.band(x2, ext2, x2, y)
         tx = (x1 + x2) / 2 if tpos is None or (not keep and s._fits(txt, tolr, abs(x2 - x1))) else tpos
         hw = s._tw(txt, tolr) / 2 + 0.5
+        s.band(min(x1, x2, tx - hw) - 6, y, max(x1, x2, tx + hw) + 6, y)
         if outside:
             s.line(min(x1 - 6, tx - hw), y, max(x2 + 6, tx + hw), y)
             s.arrow(x1, y, 1, 0); s.arrow(x2, y, -1, 0)
@@ -254,11 +261,12 @@ class S:
     # kich thuoc dung: duong kich thuoc tai x, gioi han y1..y2; chu xoay doc ben trai
     def vdim(s, y1, y2, x, txt, ext1=None, ext2=None, outside=False, tpos=None, tolr=None, keep=False, mask=False):
         if ext1 is not None:
-            s.line(ext1, y1, x + 2 * (1 if x > ext1 else -1), y1, TN)
+            s.line(ext1, y1, x + 2 * (1 if x > ext1 else -1), y1, TN); s.band(ext1, y1, x, y1)
         if ext2 is not None:
-            s.line(ext2, y2, x + 2 * (1 if x > ext2 else -1), y2, TN)
+            s.line(ext2, y2, x + 2 * (1 if x > ext2 else -1), y2, TN); s.band(ext2, y2, x, y2)
         ty = (y1 + y2) / 2 if tpos is None or (not keep and s._fits(txt, tolr, abs(y2 - y1))) else tpos
         hw = s._tw(txt, tolr) / 2 + 0.5
+        s.band(x, min(y1, y2, ty - hw) - 6, x, max(y1, y2, ty + hw) + 6)
         if outside:
             s.line(x, min(y1 - 6, ty - hw), x, max(y2 + 6, ty + hw))
             s.arrow(x, y1, 0, 1); s.arrow(x, y2, 0, -1)
@@ -386,7 +394,54 @@ class S:
                 f'<line x1="0" y1="0" x2="0" y2="2.0" stroke="#000" stroke-width="0.22"/>'
                 f'<line x1="0" y1="0" x2="2.0" y2="0" stroke="#000" stroke-width="0.22"/></pattern>'
                 '</defs><rect width="297" height="210" fill="#fff"/>')
-        return head + "\n".join(s.o) + "</svg>"
+        body = "\n".join(s.o)
+        if s.bands:   # TCVN: gach vat lieu ngat cho duong kich thuoc di qua, net kich thuoc khong bi che
+            m = "".join(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}"/>' for a, b, c, d in s.bands)
+            head += ('<mask id="dm" maskUnits="userSpaceOnUse" x="0" y="0" width="297" height="210">'
+                     '<rect width="297" height="210" fill="#fff"/>'
+                     f'<g stroke="#000" stroke-width="1.3" stroke-linecap="butt">{m}</g></mask>')
+            for bx in s.boxes:   # gach cung ngat duoi chu (TCVN: chu so ghi tren mat cat thi gach ngat)
+                x, y, rot, x0, x1, ya, yb = bx[:7]
+                head = head.replace('</g></mask>', f'</g><rect x="{x0 - 0.5:.2f}" y="{ya - 0.4:.2f}" width="{x1 - x0 + 1:.2f}" '
+                                    f'height="{yb - ya + 0.8:.2f}" transform="translate({x:.2f} {y:.2f}) rotate({rot})" fill="#000"/></mask>')
+            body = body.replace('<path clip-path=', '<path mask="url(#dm)" clip-path=')
+        return head + body + "</svg>"
+
+
+def _flatten(d):
+    """path tuyet doi M/L/A/Z -> list canh (cung xap xi bang day cung)"""
+    tok = re.findall(r"[MLAZ]|-?[\d.]+", d)
+    E = []; cur = st = None; i = 0
+    while i < len(tok):
+        c = tok[i]; i += 1
+        if c in "ML":
+            p = (float(tok[i]), float(tok[i + 1])); i += 2
+            if c == "L" and cur:
+                E.append((cur, p))
+            if c == "M":
+                if cur and st and cur != st:
+                    E.append((cur, st))
+                st = p
+            cur = p
+        elif c == "A":
+            p = (float(tok[i + 5]), float(tok[i + 6])); i += 7
+            E.append((cur, p)); cur = p
+        elif c == "Z":
+            if cur and st:
+                E.append((cur, st))
+            cur = st
+    if cur and st and cur != st:
+        E.append((cur, st))
+    return E
+
+
+def _inreg(E, px, py):
+    """chan-le: diem nam trong vung gach"""
+    n = 0
+    for (x1, y1), (x2, y2) in E:
+        if (y1 > py) != (y2 > py) and px < x1 + (py - y1) * (x2 - x1) / (y2 - y1):
+            n += 1
+    return n % 2 == 1
 
 
 def frame_title(s, name, mat, scale, kl):
@@ -423,17 +478,17 @@ def yckt(s, lines, x=25, y=160):
 
 
 
-# nham chung goc ban ve: chi tiet "Rz 40 (√)"; phoi chi "Rz 80" ky hieu khong gia cong, khong ngoac (paren=False)
+# nham chung goc ban ve: chi tiet "Rz 40 (√)"; phoi "Rz 80 (√o)" ky hieu khong gia cong
 def general_rough(s, txt, x=232, paren=True, nomach=False):
     L = tw(txt) + 1.5
     s.rough(x, 162, txt, shelf=L, nomach=nomach)
-    if paren:
+    if paren:   # ky hieu trong ngoac cung co bang ky hieu chinh (thay chot 30/11)
         e = x + 5.77 + L
-        s.text(e + 5.2, 161, "(", 7); s.text(e + 13.2, 161, ")", 7)
-        s.add(f'<path d="M{e+7.4:.2f},157.5 L{e+8.7:.2f},160 L{e+11.5:.2f},154.5" stroke="#000" '
-              f'stroke-width="{TN}" fill="none"/>')
-        if nomach:   # trong ngoac cung la ky hieu khong gia cong (co vong tron) nhu de 1, de 2
-            s.add(f'<circle cx="{e+8.7:.2f}" cy="158.3" r="0.8" stroke="#000" stroke-width="{TN}" fill="none"/>')
+        px = e + 8.5
+        s.text(e + 3.2, 162.5, "(", 14); s.text(px + 9.6, 162.5, ")", 14)
+        s.add(f'<g transform="translate({px:.2f} 162)" stroke="#000" stroke-width="{TN}" fill="none">'
+              '<path d="M-2.89,-5 L0,0 L5.77,-10" stroke-linejoin="round"/>'
+              + ('<circle cx="0" cy="-3.1" r="1.45"/>' if nomach else '') + '</g>')
 
 
 # mat phan khuon: net dam ngan + duong mong 2 dau co mui ten, chu T (tren) D (duoi)
