@@ -100,7 +100,12 @@ class S:
 
     def circle(s, cx, cy, r, w=TN, fill="none", dash=None):
         d = f' stroke-dasharray="{dash}"' if dash else ""
-        s.add(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}" stroke="#000" stroke-width="{w}" fill="{fill}"{d}/>')
+        if fill.startswith("url(#h"):
+            s._hatch(f"M{cx + r:.2f},{cy:.2f} A{r:.2f},{r:.2f} 0 1 0 {cx - r:.2f},{cy:.2f} "
+                     f"A{r:.2f},{r:.2f} 0 1 0 {cx + r:.2f},{cy:.2f} Z", fill)
+            fill = "none"
+        if w or fill != "none":
+            s.add(f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{r:.2f}" stroke="#000" stroke-width="{w}" fill="{fill}"{d}/>')
         if w:
             pts = [(cx + r * math.cos(k * math.pi / 18), cy + r * math.sin(k * math.pi / 18)) for k in range(37)]
             for a, b in zip(pts, pts[1:]):
@@ -108,14 +113,58 @@ class S:
 
     def poly(s, pts, w=TK, fill="none", close=True):
         d = "M" + " L".join(f"{x:.2f},{y:.2f}" for x, y in pts) + (" Z" if close else "")
-        s.add(f'<path d="{d}" stroke="#000" stroke-width="{w}" fill="{fill}" stroke-linejoin="round"/>')
+        if fill.startswith("url(#h"):
+            s._hatch(d, fill)
+            fill = "none"
+        if w or fill != "none":
+            s.add(f'<path d="{d}" stroke="#000" stroke-width="{w}" fill="{fill}" stroke-linejoin="round"/>')
         if w:
             q = list(pts) + ([pts[0]] if close else [])
             for a, b in zip(q, q[1:]):
                 s._seg(a[0], a[1], b[0], b[1])
 
+    def _hatch(s, d, kind, rule="nonzero"):
+        """gach vat lieu bang net vector lien mach (nhu CAD), cat theo vung d; khong dung <pattern>
+        (pattern lam net bi xen mat nua be rong o mep o mau -> mo, va dut net o mep o)"""
+        s.nclip = getattr(s, "nclip", 0) + 1
+        cid = f"hc{s.nclip}"
+        tok = re.findall(r"[MLAZmlaz]|-?[\d.]+", d)
+        xs, ys, rmax = [], [], 0.0
+        i = 0
+        while i < len(tok):
+            c = tok[i]
+            if c in "ML":
+                xs.append(float(tok[i + 1])); ys.append(float(tok[i + 2])); i += 3
+            elif c == "A":
+                rmax = max(rmax, float(tok[i + 1]), float(tok[i + 2]))
+                xs.append(float(tok[i + 6])); ys.append(float(tok[i + 7])); i += 8
+            else:
+                i += 1
+        x0, x1, y0, y1 = min(xs) - rmax, max(xs) + rmax, min(ys) - rmax, max(ys) + rmax
+        pitch = 2.2 if "h1" in kind else 2.0
+        step = pitch * math.sqrt(2)
+        fams = [1] if "h1" in kind else [1, -1]
+        ln = []
+        for f in fams:       # f=1: x+y=c (net "/"), f=-1: y-x=c (net "\\")
+            lo = (x0 + y0) if f == 1 else (y0 - x1)
+            hi = (x1 + y1) if f == 1 else (y1 - x0)
+            k = math.floor(lo / step)
+            while k * step <= hi:
+                c = k * step
+                if f == 1:
+                    ln.append(f"M{c - y0:.2f},{y0:.2f} L{c - y1:.2f},{y1:.2f}")
+                else:
+                    ln.append(f"M{y0 - c:.2f},{y0:.2f} L{y1 - c:.2f},{y1:.2f}")
+                k += 1
+        s.add(f'<clipPath id="{cid}"><path d="{d}" clip-rule="{rule}"/></clipPath>'
+              f'<path clip-path="url(#{cid})" d="{" ".join(ln)}" stroke="#000" stroke-width="{TN}" fill="none"/>')
+
     def path(s, d, w=TK, fill="none", rule="nonzero"):
-        s.add(f'<path d="{d}" stroke="#000" stroke-width="{w}" fill="{fill}" fill-rule="{rule}" stroke-linejoin="round"/>')
+        if fill.startswith("url(#h"):
+            s._hatch(d, fill, rule)
+            fill = "none"
+        if w or fill != "none":
+            s.add(f'<path d="{d}" stroke="#000" stroke-width="{w}" fill="{fill}" fill-rule="{rule}" stroke-linejoin="round"/>')
         if w:   # duong path: M/L/A/Z tuyet doi, cung A xap xi bang day cung
             tok = re.findall(r"[MLAZ]|-?[\d.]+", d)
             cur = st = None; i = 0

@@ -85,6 +85,8 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 - Tên hình cắt "A-A" đặt phía trên hình cắt, gạch dưới bằng **nét liền đậm** (`title()`, không dùng `text-decoration`).
 
 **Gạch vật liệu:** nét mảnh nghiêng 45°, bước 2–10 mm (`#h1`, bước 2,2).
+- **Nét vẽ như CAD: mọi nét đen đặc, liền mạch, chỉ khác nhau bề rộng.** Gạch vật liệu vẽ bằng nét vector thật cắt theo vùng (`S._hatch`, tự gọi khi `fill="url(#h1)"`/`"url(#hx)"`). Không dùng `<pattern>` SVG: nét nằm ở mép ô mẫu bị xén nửa bề rộng nên in ra mờ xám, và đứt ở mép mỗi ô.
+- Kiểm bằng `pdftoppm -r 250` một vùng nhỏ, đặt cạnh đề mẫu 1 cùng độ phóng.
 
 **Lỗ nhỏ** (lỗ dầu Ø6…): ghi đường kính ngay tại lỗ (`hdim` ngang miệng lỗ). Không kéo đường dẫn vào trong lỗ lớn.
 
@@ -160,3 +162,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Vẽ đường chi tiết trên lồng phôi bằng nét mảnh → mọi đường của chi tiết trên lồng phôi là nét đậm TK; phôi đậm hơn (TB).
 - 2026-11-30 · Đường bao phôi 1,0 khác nét chi tiết 0,5 → thầy muốn một kiểu nét đậm cho cả hai.
 - 2026-11-30 · YCKT phôi ghi phương pháp đúc, lõi, lỗ không đúc, mặt giữ nguyên → thầy bỏ hết, chỉ giữ khuyết tật/ủ và R3. Ghi □80±0,8 cho mặt không gia công → chỉ "□80".
+- 2026-11-30 · Gạch vật liệu bằng `<pattern>` SVG, in ra mờ xám và đứt quãng → vẽ nét gạch vector thật bằng clipPath (`_hatch`); so ảnh 250 dpi với đề mẫu trước khi gửi.
