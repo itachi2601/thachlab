@@ -5,7 +5,7 @@
 - [Chuyển đổi tự tuyển sinh](user_thach_chuyen_doi_tu_tuyen_sinh.md)
 - [Kế hoạch tự tuyển sinh + phòng thuê](user_thach_ke_hoach_tu_tuyen_sinh.md)
 - [Chiến lược chuyển đổi tuyển sinh](user_thach_chien_luoc_chuyen_doi_tuyen_sinh.md)
-- [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — tab 3 việc + tháng 12 + 2027 (29/11); chờ 9 câu hỏi, cổng 3/1
+- [Thương hiệu cá nhân trong + ngoài trường](user_thach_thuong_hieu_ca_nhan.md) — tab 3–4: việc tháng 12, chủ đề chia sẻ bộ môn (30/11); chờ 9 câu hỏi, cổng 3/1
 ## Cách làm việc (feedback)
 - [Token discipline](feedback_token_discipline.md) — ảnh vào subagent
 - [Giảm token](project_thachlab_token_hygiene.md) — 87k/request cố định
@@ -118,3 +118,4 @@
 - [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — chấm web trên điện thoại, đã deploy 28/11
 - [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
 - [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — DB đã chạy, chưa deploy, chưa gửi link
+- [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật
