@@ -159,32 +159,43 @@ if (ct && !blocks.length) warn.push("Tải được trang công tác nhưng khô
 // 5. xếp thể thao vào chỗ trống
 const PAD = 45; // đệm di chuyển/thay đồ trước-sau buổi tập
 const busy = (w: number, a: number, b: number) => evs.some((e) => e.weekday === w && toMin(e.start) < b + PAD && toMin(e.end) > a - PAD);
-const slots = (spec: any, kind: string, n: number, avoidDays: number[]) => {
-  const placed: number[] = [];
-  const order = [2, 4, 6, 3, 5, 7, 1].filter((d) => !avoidDays.includes(d)); // tránh T2 (họp) và T7 (dạy HSG) nếu được
-  for (const d of order) {
-    if (placed.length >= n) break;
-    if (placed.some((p) => Math.abs(p - d) === 1) && kind === "Tập gym") continue; // gym cách ngày
-    for (const g of spec.gio_uu_tien as string[]) {
-      const [a, b] = g.split("-").map(toMin);
-      const dur = spec.thoi_luong_phut;
-      if (!busy(d, a, a + dur)) { evs.push({ weekday: d, start: hhmm(a), end: hhmm(a + dur), title: kind, src: "xếp tự động" }); placed.push(d); break; }
+const slots = (spec: any, kind: string, n: number, avoidDays: number[], seed: number[] = []) => {
+  n += seed.length;
+  const base = [2, 4, 6, 3, 5, 7, 1].filter((d) => !avoidDays.includes(d)); // tránh T2 (họp) và T7 (dạy HSG) nếu được
+  // gym: thử mọi vòng xoay thứ tự ngày, lấy cách xếp được nhiều buổi nhất (tham lam một vòng dễ chặn mất ngày, 30/11/2026)
+  const plan = (order: number[]) => {
+    const placed: number[] = [...seed], add: Ev[] = [];
+    for (const d of order) {
+      if (placed.length >= n) break;
+      if (placed.includes(d)) continue;
+      if (placed.some((p) => Math.abs(p - d) === 1 || Math.abs(p - d) === 6) && kind === "Tập gym") continue; // gym cách ngày (CN–T2 tính liền)
+      for (const g of spec.gio_uu_tien as string[]) {
+        const [a] = g.split("-").map(toMin);
+        const dur = spec.thoi_luong_phut;
+        if (!busy(d, a, a + dur)) { add.push({ weekday: d, start: hhmm(a), end: hhmm(a + dur), title: kind, src: "xếp tự động" }); placed.push(d); break; }
+      }
     }
-  }
-  if (placed.length < spec.min_buoi) warn.push(`${kind}: chỉ xếp được ${placed.length}/${spec.min_buoi} buổi tối thiểu — tuần quá kín.`);
+    return { placed, add };
+  };
+  const tries = kind === "Tập gym" ? base.map((_, i) => [...base.slice(i), ...base.slice(0, i)]) : [base];
+  const best = tries.map(plan).reduce((x, y) => (y.placed.length > x.placed.length ? y : x));
+  evs.push(...best.add);
+  const placed = best.placed;
+  if (placed.length < (seed.length ? n : spec.min_buoi)) warn.push(`${kind}: chỉ xếp được ${placed.length}/${seed.length ? n : spec.min_buoi} buổi — tuần quá kín.`);
   return placed;
 };
 // 4c. khung sáng (lich-co-dinh.json → khung_sang, thầy chốt 30/11/2026): gym 5h00–6h15 thay gym rải trong ngày.
 //     Chọn bộ sáng gym không liền nhau (CN–T2 tính liền), nhiều buổi nhất, rồi nhiều sáng "sau tối không dạy" nhất.
 const ks = rules.khung_sang;
+let gymSang: number[] = [];
 if (ks) {
   const toiDay = (w: number) => evs.some((e) => e.weekday === w && /^Dạy/.test(e.title) && toMin(e.start) >= toMin(ks.toi_day_tu));
   const prev = (w: number) => (w === 1 ? 7 : w - 1); // T2 nhìn tối CN (giả định tuần trước giống tuần này)
   const g0 = toMin(ks.gym_sang[0].start), g1 = toMin(ks.gym_sang[ks.gym_sang.length - 1].end);
-  const ok = [1, 2, 3, 4, 5, 6, 7].filter((w) => !evs.some((e) => e.weekday === w && toMin(e.start) < g1 + 15 && toMin(e.end) > g0));
+  const ok = [1, 2, 3, 4, 5, 6, 7].filter((w) => !toiDay(prev(w))).filter((w) => !evs.some((e) => e.weekday === w && toMin(e.start) < g1 + 15 && toMin(e.end) > g0));
   const adj = (a: number, b: number) => Math.abs(a - b) === 1 || Math.abs(a - b) === 6;
   let best: number[] = [];
-  const score = (s: number[]) => s.length * 10 + s.filter((w) => !toiDay(prev(w))).length;
+  const score = (s: number[]) => s.length;
   const go = (i: number, cur: number[]) => {
     if (score(cur) > score(best)) best = [...cur];
     if (cur.length >= ks.so_buoi_gym) return;
@@ -192,9 +203,7 @@ if (ks) {
   };
   go(0, []);
   for (const w of best) for (const m of ks.gym_sang) evs.push({ weekday: w, start: m.start, end: m.end, title: m.title, note: m.note, src: "khung sáng" });
-  const thieu = best.filter((w) => toiDay(prev(w)));
-  if (best.length < ks.so_buoi_gym) warn.push(`Gym sáng: chỉ xếp được ${best.length}/${ks.so_buoi_gym} buổi (sáng trống: ${ok.length}, không xếp hai ngày liền).`);
-  if (thieu.length) warn.push(`Gym sáng sau tối dạy (ngủ 22h15–4h30, phục hồi thiếu): ${thieu.map((w) => `${w === 7 ? "CN" : `Thứ ${w + 1}`} ${fmt(dayOf(w))}`).join(", ")} — tuần chỉ có tối ${[1, 2, 3, 4, 5, 6, 7].filter((w) => !toiDay(w)).map((w) => (w === 7 ? "CN" : `T${w + 1}`)).join(", ")} không dạy. Thầy cân nhắc giảm tạ hoặc ngủ trưa bù.`);
+  gymSang = best; // thiếu buổi → xếp trưa/chiều trống ở bước 5 (thầy chốt 30/11/2026)
   // làm việc sâu: lấp khoảng trống trong khung, mỗi khoảng ≥ toi_thieu_phut
   const lv = ks.lam_viec_sau;
   for (let w = 1; w <= 7; w++) {
@@ -209,7 +218,8 @@ if (ks) {
   }
 }
 const sk = slots(rules.the_thao.truot_bang, "Trượt băng", rules.the_thao.truot_bang.min_buoi, [1]);
-if (!ks) slots(rules.the_thao.gym, "Tập gym", rules.the_thao.gym.min_buoi, []); // gym được cùng ngày với trượt băng (gym trước, trượt sau)
+if (!ks) slots(rules.the_thao.gym, "Tập gym", rules.the_thao.gym.min_buoi, []);
+else if (gymSang.length < ks.so_buoi_gym) slots(rules.the_thao.gym, "Tập gym", ks.so_buoi_gym - gymSang.length, [], gymSang); // gym được cùng ngày với trượt băng (gym trước, trượt sau)
 
 // 5a. nội dung từng buổi tập (references/lich-co-dinh.json → noi_dung_tap): lesson = tên buổi, note = chi tiết
 {
