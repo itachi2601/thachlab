@@ -78,7 +78,7 @@ export async function fetchMyAssistantClasses(_assistantId?: string): Promise<Ta
 }
 
 export interface NewSessionInput {
-  policy?: SessionPolicy;
+  policy?: SessionPolicy | Pick<SessionPolicy, "lesson_content">;
   assistant_id: string;
   work_date: string; // yyyy-mm-dd
   session_type: TaSessionType;

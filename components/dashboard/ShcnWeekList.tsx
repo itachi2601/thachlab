@@ -6,6 +6,7 @@ import { BookOpenCheck, ChevronDown, ChevronRight, ClipboardList, ExternalLink, 
 import { fetchWeeklySessions, weekRange, type WeeklySession } from "@/services/homeroom-shcn";
 import { GDDD_DOCS_URL, selfStudyItems } from "@/lib/shcn/gddd-topics";
 import { baiDocHref, findBaiDoc } from "@/lib/shcn/bai-doc";
+import ShcnWeekVideo from "@/components/dashboard/ShcnWeekVideo";
 
 const dateFormat = new Intl.DateTimeFormat("vi-VN", { day: "2-digit", month: "2-digit" });
 
@@ -79,6 +80,7 @@ function WeekCard({ week, defaultOpen }: { week: WeeklySession; defaultOpen: boo
           <ChevronRight size={16} />
         </Link>
       )}
+      <ShcnWeekVideo sessionId={week.id} weekNo={week.week_no} />
       {week.announcements.length > 0 && (
         <section className="mt-4">
           <div className="flex items-center gap-2 text-sm font-bold text-white"><ClipboardList size={16} className="text-blue-300" />Nội dung phổ biến</div>

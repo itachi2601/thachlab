@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent } from "react";
-import { Eraser, Highlighter, Pen, Trash2, Undo2 } from "lucide-react";
+import { Eraser, Highlighter, Pen, Trash2, Undo2, ZoomIn, ZoomOut } from "lucide-react";
 
 /**
  * components/lessons/presenter-ink.tsx — BÚT VẼ DÙNG CHUNG cho các màn trình chiếu (23/11/2026).
@@ -9,7 +9,7 @@ import { Eraser, Highlighter, Pen, Trash2, Undo2 } from "lucide-react";
  * Tách từ LessonPresenter (bút / dạ quang / tẩy / bỏ nét / xoá trang) để trình chiếu bài tập mẫu dùng cùng một cách vẽ,
  * cùng phím (D H E Z C) và cùng lớp CSS toàn cục `.presenter-canvas`, `.presenter-colors` trong globals.css.
  * Nét lưu theo `pageKey` (mỗi trang/dạng một tập nét), toạ độ chuẩn hoá 0..1 nên đổi cỡ cửa sổ không lệch.
- * LessonPresenter vẫn giữ bản riêng của nó — chuyển sang module này khi có dịp sửa file đó (tránh giẫm phiên khác).
+ * LessonPresenter dùng module này từ 28/11/2026 (bút + `usePresenterZoom` cỡ chữ Ctrl ±, `PresenterDrawHint`).
  */
 
 export type PenMode = "off" | "pen" | "marker" | "eraser";
@@ -204,7 +204,7 @@ export function usePresenterInk(pageKey: string) {
     [pen, setPenMode, undo, clear],
   );
 
-  return { pen, setPenMode, color, setColor, drawHint, hasStrokes: (counts[pageKey] ?? 0) > 0, undo, clear, handleKey, canvasProps };
+  return { pen, drawing: pen !== "off", setPenMode, color, setColor, drawHint, hasStrokes: (counts[pageKey] ?? 0) > 0, undo, clear, handleKey, canvasProps };
 }
 
 export type PresenterInk = ReturnType<typeof usePresenterInk>;
@@ -250,6 +250,88 @@ export function PresenterInkTools({ ink }: { ink: PresenterInk }) {
           </button>
         </>
       )}
+    </>
+  );
+}
+
+/** Nhắc "đang bật bút" vài giây đầu (đặt cuối màn chiếu, trên khung vẽ). */
+export function PresenterDrawHint({ ink }: { ink: PresenterInk }) {
+  if (!ink.drawHint || !ink.drawing) return null;
+  return (
+    <p className="presenter-draw-hint">
+      Đang bật {penLabelOf(ink.pen)}: vẽ trực tiếp lên bài chiếu — bấm <kbd>Esc</kbd> để tắt
+    </p>
+  );
+}
+
+// ---------- Cỡ chữ (trình chiếu lý thuyết; BtmPresenter giữ bộ zoom riêng, khoá lưu khác) ----------
+
+export const ZOOM_MIN = 0.7;
+export const ZOOM_MAX = 2.2;
+export const ZOOM_STEP = 0.1;
+const ZOOM_STORE = "thachlab-presenter-zoom";
+
+/** Cỡ chữ đã lưu của lần dạy trước (phòng/tivi khác nhau cần cỡ chữ khác nhau). */
+function readStoredZoom(): number {
+  if (typeof window === "undefined") return 1;
+  try {
+    const saved = Number(window.localStorage.getItem(ZOOM_STORE));
+    return saved >= ZOOM_MIN && saved <= ZOOM_MAX ? saved : 1;
+  } catch {
+    return 1;
+  }
+}
+
+export function usePresenterZoom() {
+  const [zoom, setZoom] = useState(readStoredZoom);
+  const zoomRef = useRef(zoom);
+
+  const applyZoom = useCallback((next: number) => {
+    const value = Math.round(Math.min(ZOOM_MAX, Math.max(ZOOM_MIN, next)) * 100) / 100;
+    zoomRef.current = value;
+    setZoom(value);
+    try {
+      localStorage.setItem(ZOOM_STORE, String(value));
+    } catch {
+      // Trình duyệt chặn localStorage — cỡ chữ vẫn đổi, chỉ không nhớ cho lần sau.
+    }
+  }, []);
+
+  const zoomBy = useCallback((delta: number) => applyZoom(zoomRef.current + delta), [applyZoom]);
+
+  return { zoom, applyZoom, zoomBy };
+}
+
+export type PresenterZoom = ReturnType<typeof usePresenterZoom>;
+
+/** Ctrl/⌘ + / − / 0. Trả về true khi là tổ hợp có Ctrl/⌘ (đã xử lý hoặc cố ý bỏ qua). */
+export function handleZoomKey(e: KeyboardEvent, z: PresenterZoom): boolean {
+  if (!(e.ctrlKey || e.metaKey)) return false;
+  if (e.key === "+" || e.key === "=") {
+    e.preventDefault();
+    z.zoomBy(ZOOM_STEP);
+  } else if (e.key === "-" || e.key === "_") {
+    e.preventDefault();
+    z.zoomBy(-ZOOM_STEP);
+  } else if (e.key === "0") {
+    e.preventDefault();
+    z.applyZoom(1);
+  }
+  return true;
+}
+
+export function PresenterZoomTools({ z }: { z: PresenterZoom }) {
+  return (
+    <>
+      <button type="button" onClick={() => z.zoomBy(-ZOOM_STEP)} disabled={z.zoom <= ZOOM_MIN} title="Thu nhỏ chữ (Ctrl −)" aria-label="Thu nhỏ chữ">
+        <ZoomOut size={15} aria-hidden />
+      </button>
+      <span className="presenter-zoom" aria-live="polite">
+        {Math.round(z.zoom * 100)}%
+      </span>
+      <button type="button" onClick={() => z.zoomBy(ZOOM_STEP)} disabled={z.zoom >= ZOOM_MAX} title="Phóng to chữ (Ctrl +)" aria-label="Phóng to chữ">
+        <ZoomIn size={15} aria-hidden />
+      </button>
     </>
   );
 }

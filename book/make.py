@@ -118,6 +118,13 @@ def so_ban(ma, hs, lessons, answers, partial=False):
     for l in lessons:
         dem = sach.bo_dem(answers[l]); truoc = (cu.get('bai') or {}).get(str(l))
         if truoc and any(truoc.get(k) != dem[k] for k in dem): doi_so = True
+        # bộ đếm chỉ đếm ô điền/câu trắc nghiệm/Dạng; thêm/bớt một mục tự hỏi cũng dời số thứ tự đáp án → so cả dãy
+        # (số, loại) với file đáp án của bản đang phát (QR sách in trỏ vào đó). Thiếu sót này lộ ra 12/11/2026.
+        f = build.REPO / 'public' / 'sach-data' / f'dap-an-{l}-b{cu["ban"]}.json'
+        if f.exists():
+            try: cu_items = [(i['n'], i['kind']) for i in json.loads(f.read_text()).get('items', [])]
+            except (ValueError, KeyError, TypeError): cu_items = None   # file hỏng → coi như đổi số
+            if cu_items != [(i['n'], i['kind']) for i in answers[l]['items']]: doi_so = True
     return cu['ban'] + (1 if doi_so else 0)
 
 
