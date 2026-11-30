@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { AlertOctagon, Check, History, Loader2, Pencil, Plus, RefreshCw, Users, Wrench, X } from "lucide-react";
-import { createMachine, fetchAllMachines, groupMachinesByType, groupMachinesByWorkshop, MACHINE_TYPE_LABELS, updateMachineInfo, type Machine, type MachineStatus, type MachineType } from "@/services/attendance-machine";
+import { createMachine, fetchAllMachines, groupMachinesByType, groupMachinesByWorkshop, MACHINE_TYPE_LABELS, updateMachineInfo, type Machine, type MachineStatus, type MachineType, EQUIPMENT_STATUS_LABELS, fetchMachineShiftReports, type EquipmentStatus, type MachineShiftReport } from "@/services/attendance-machine";
 import { addMachineStatusLog, fetchMachineStatusLog, updateMachineStatusLog, type MachineStatusLogEntry } from "@/services/machine-status-log";
 import { fetchEquipmentBreakdownReportsByMachine, fetchOpenEquipmentBreakdownReports, fetchAdminProfiles, createEquipmentBreakdownPhotoUrl, startEquipmentRepair, resolveEquipmentBreakdown, type EquipmentBreakdownReportWithCourse, type BreakdownStatus, type AdminProfile } from "@/services/equipment-breakdown";
 import { fetchMachineUsageHistory, type MachineUsageRecord } from "@/services/course-attendance";
@@ -46,7 +46,7 @@ export default function MachineStatusOverview() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [selectedCode, setSelectedCode] = useState<string | null>(null);
-  const [selectedTab, setSelectedTab] = useState<"status" | "breakdown" | "usage">("status");
+  const [selectedTab, setSelectedTab] = useState<"status" | "breakdown" | "shift" | "usage">("status");
   const [activeWorkshop, setActiveWorkshop] = useState<string | null>(null);
   const [openBreakdowns, setOpenBreakdowns] = useState<EquipmentBreakdownReportWithCourse[]>([]);
   const [openBreakdownsLoading, setOpenBreakdownsLoading] = useState(true);
@@ -75,7 +75,7 @@ export default function MachineStatusOverview() {
   // Suy ra máy đang chọn từ danh sách mới nhất (thay cho effect đồng bộ trước đây).
   const selected = selectedCode ? machines.find((m) => m.code === selectedCode) ?? null : null;
 
-  function openMachine(machine: Machine, tab: "status" | "breakdown" | "usage" = "status") {
+  function openMachine(machine: Machine, tab: "status" | "breakdown" | "shift" | "usage" = "status") {
     setSelectedTab(tab);
     setSelectedCode(machine.code);
   }
@@ -289,8 +289,8 @@ function MachineTile({ machine, onClick }: { machine: Machine; onClick: () => vo
   );
 }
 
-function MachineDetailModal({ machine, initialTab = "status", onClose, onChanged, lecturers, currentUserId }: { machine: Machine; initialTab?: "status" | "breakdown" | "usage"; onClose: () => void; onChanged: () => void; lecturers: AdminProfile[]; currentUserId: string | null }) {
-  const [tab, setTab] = useState<"status" | "breakdown" | "usage">(initialTab);
+function MachineDetailModal({ machine, initialTab = "status", onClose, onChanged, lecturers, currentUserId }: { machine: Machine; initialTab?: "status" | "breakdown" | "shift" | "usage"; onClose: () => void; onChanged: () => void; lecturers: AdminProfile[]; currentUserId: string | null }) {
+  const [tab, setTab] = useState<"status" | "breakdown" | "shift" | "usage">(initialTab);
   const [log, setLog] = useState<MachineStatusLogEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -400,6 +400,7 @@ function MachineDetailModal({ machine, initialTab = "status", onClose, onChanged
           {([
             { key: "status", label: "Tình trạng" },
             { key: "breakdown", label: `Báo hỏng${breakdowns.length ? ` (${breakdowns.length})` : ""}` },
+            { key: "shift", label: "Cuối ca" },
             { key: "usage", label: "Sinh viên sử dụng" },
           ] as const).map((t) => (
             <button
@@ -488,6 +489,7 @@ function MachineDetailModal({ machine, initialTab = "status", onClose, onChanged
         </>}
 
         {tab === "breakdown" && <BreakdownSection reports={breakdowns} loading={breakdownLoading} error={breakdownError} lecturers={lecturers} currentUserId={currentUserId} onChanged={handleBreakdownChanged} />}
+        {tab === "shift" && <ShiftReportSection machineCode={machine.code} />}
         {tab === "usage" && <UsageSection records={usage} loading={usageLoading} error={usageError} />}
       </div>
     </div>
@@ -641,6 +643,41 @@ function UsageSection({ records, loading, error }: { records: MachineUsageRecord
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+// Báo cáo cuối ca giảng viên ghi ở /giang-vien (bước Cuối ca) hoặc chấm 5S ở tab Điểm danh —
+// cho cán bộ xem quá khứ máy: ca nào báo bình thường / cần bảo trì / hỏng, kèm ghi chú.
+function ShiftReportSection({ machineCode }: { machineCode: string }) {
+  const [rows, setRows] = useState<MachineShiftReport[] | null>(null);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    let cancelled = false;
+    fetchMachineShiftReports(machineCode)
+      .then((data) => { if (!cancelled) setRows(data); })
+      .catch((cause) => { if (!cancelled) setError(cause instanceof Error ? cause.message : "Không tải được báo cáo cuối ca."); });
+    return () => { cancelled = true; };
+  }, [machineCode]);
+  if (error) return <p className="mt-4 text-sm text-red-300">{error}</p>;
+  if (!rows) return <p className="mt-4 flex items-center gap-2 text-sm text-slate-500"><Loader2 size={14} className="animate-spin" />Đang tải…</p>;
+  if (rows.length === 0) return <p className="mt-4 text-sm text-slate-500">Chưa có báo cáo cuối ca nào cho máy này.</p>;
+  const tone: Record<string, string> = { normal: "text-emerald-300", maintenance: "text-amber-300", broken: "text-red-300" };
+  return (
+    <div className="mt-4 space-y-1.5">
+      {rows.map((row) => {
+        const status = row.equipment_status ?? "normal";
+        const session = row.attendance_sessions;
+        return (
+          <div key={`${row.session_id}`} className="rounded-lg border border-white/5 bg-black/15 px-2.5 py-2 text-xs">
+            <div className="flex items-center justify-between gap-2">
+              <span className={`font-bold ${tone[status] ?? "text-white"}`}>{EQUIPMENT_STATUS_LABELS[status as EquipmentStatus] ?? status}</span>
+              <span className="text-slate-500">{session ? new Date(session.session_date).toLocaleDateString("vi-VN") : "—"}{session?.course_offerings ? ` · ${session.course_offerings.name}` : ""}</span>
+            </div>
+            {row.note && <p className="mt-1 text-slate-300">{row.note}</p>}
+          </div>
+        );
+      })}
     </div>
   );
 }

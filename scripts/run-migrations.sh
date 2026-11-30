@@ -156,6 +156,7 @@ FILES=(
   "supabase/migrations/20261129150000_ta_bat_buoc_ten_bai.sql|Phiếu trợ giảng: bắt buộc ghi tên bài/nội dung (lên lớp, phụ đạo, chấm bài) từ 29/11; chỉ thay 1 hàm trigger|lúc nào cũng được, SAU deploy form mới"
   "supabase/migrations/20261130120000_shcn_video_kiem_tra.sql|SHCN video thông báo tuần + 3 câu kiểm tra: 2 bảng mới (RLS, revoke) + 4 RPC shcn_video_*; chỉ tạo mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới)"
   "supabase/migrations/20261130150000_trial_requests_rieng_tu.sql|Đơn học thử: thông báo bỏ tên/SĐT (+ làm sạch thông báo cũ kind trial_request), trial_requests/referrals chỉ admin+instructor (bỏ trợ giảng); rollback cuối file|lúc nào cũng được (vài chục dòng notifications)"
+  "supabase/migrations/20261130170000_cham_thuc_hanh_rubric.sql|Chấm thực hành theo rubric dùng chung (trang /giang-vien): 2 bảng mới practicum_rubrics/practicum_scores (RLS can_manage_course, SV đọc điểm đã gửi); rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới)"
 )
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
 # ĐÃ CHẠY 28/11/2026 09:54: 20261128100000_cnc_grades_giang_vien_ghi

@@ -6,6 +6,7 @@ import { fetchCncLessons, type CncLesson } from "@/services/cnc-lessons";
 import { fetchCncCourses, fetchCourseEnrollments, type CourseOffering, type EnrollmentRow } from "@/services/course-enrollments";
 import { fetchCncLearningRecords, subscribeToCncLearningRecords, unsubscribeFromCncLearningRecords, type CncLearningRecord } from "@/services/cnc-learning-records";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import type { ComponentProps, ComponentType } from "react";
 import { LazyErrorBoundary, LazyPanelFallback } from "@/components/ui/LazyErrorBoundary";
 import { cncAssessmentProgress, completedCncLessons } from "@/services/cnc-progress";
@@ -226,6 +227,7 @@ export default function TeacherCourseDashboard() {
       </div>}
     </section>
 
+    {subject.isPracticum&&<Link href="/giang-vien" className="flex min-h-12 items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary-soft px-4 py-3 text-sm font-bold text-primary"><span>Ca thực hành gọn trên điện thoại: điểm danh · máy · cuối ca · chấm rubric</span><span aria-hidden>→</span></Link>}
     <nav className="sticky top-20 z-40 flex gap-2 overflow-x-auto rounded-2xl border border-line bg-panel-deep/95 p-2 shadow-xl backdrop-blur">{([{id:"overview",label:subject.hasCurriculum?"Buổi học":"Tổng quan",icon:LayoutDashboard},{id:"grades",label:"Bảng điểm",icon:GraduationCap},{id:"competencies",label:"Chấm & cấp quyền",icon:Award},{id:"attendance",label:"Điểm danh",icon:CalendarCheck},{id:"shcn",label:"Sinh hoạt lớp",icon:NotebookPen},{id:"roster",label:"Danh sách lớp",icon:FileSpreadsheet}] as const).filter(item=>isHomeroom?["attendance","shcn","grades","roster"].includes(item.id):item.id!=="shcn").map(item=>{const Icon=item.icon;return <button key={item.id} onClick={()=>setActiveTab(item.id)} className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold ${currentTab===item.id?"bg-blue-600 text-white":"text-muted hover:bg-surface-2 hover:text-primary"}`}><Icon size={17}/>{item.label}</button>})}</nav>
 
     {currentTab==="attendance"&&selectedCourseId&&(isHomeroom

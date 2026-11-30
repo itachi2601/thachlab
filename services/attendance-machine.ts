@@ -109,7 +109,12 @@ export interface AttendanceMachineScore {
   session_id: number; machine_code: string;
   sang_loc: boolean; sap_xep: boolean; sach_se: boolean; san_soc: boolean; san_sang: boolean;
   note: string; updated_at: string;
+  /** Báo cáo cuối ca của giảng viên: bình thường / cần bảo trì / hỏng. */
+  equipment_status?: EquipmentStatus | null;
 }
+
+export type EquipmentStatus = "normal" | "maintenance" | "broken";
+export const EQUIPMENT_STATUS_LABELS: Record<EquipmentStatus, string> = { normal: "Bình thường", maintenance: "Cần bảo trì", broken: "Hỏng" };
 
 export function fiveSScore(score?: AttendanceMachineScore) {
   if (!score) return 0;
@@ -158,12 +163,33 @@ export async function createAttendanceMachinePhotoUrl(storagePath: string) {
 }
 
 export async function fetchAttendanceMachineScores(sessionId: number) {
-  const { data, error } = await getSupabase().from("attendance_machine_scores").select("session_id, machine_code, sang_loc, sap_xep, sach_se, san_soc, san_sang, note, updated_at").eq("session_id", sessionId);
+  const { data, error } = await getSupabase().from("attendance_machine_scores").select("session_id, machine_code, sang_loc, sap_xep, sach_se, san_soc, san_sang, note, updated_at, equipment_status").eq("session_id", sessionId);
   if (error) throw error;
   return (data ?? []) as AttendanceMachineScore[];
 }
 
-export async function updateAttendanceMachineScore(sessionId: number, machineCode: string, patch: Partial<Pick<AttendanceMachineScore, FiveSKey | "note">>) {
+export async function updateAttendanceMachineScore(sessionId: number, machineCode: string, patch: Partial<Pick<AttendanceMachineScore, FiveSKey | "note" | "equipment_status">>) {
   const { error } = await getSupabase().from("attendance_machine_scores").upsert({ session_id: sessionId, machine_code: machineCode, updated_at: new Date().toISOString(), ...patch }, { onConflict: "session_id,machine_code" });
   if (error) throw error;
+}
+
+export interface MachineShiftReport {
+  session_id: number; machine_code: string; equipment_status: EquipmentStatus | null; note: string; updated_at: string;
+  attendance_sessions?: { title: string; session_date: string; course_offerings?: { name: string; class_label: string } | null } | null;
+}
+
+/** Báo cáo cuối ca của 1 máy qua mọi lớp — cho trang tình trạng máy (cán bộ xem quá khứ máy). */
+export async function fetchMachineShiftReports(machineCode: string, limit = 30) {
+  const { data, error } = await getSupabase().from("attendance_machine_scores")
+    .select("session_id, machine_code, equipment_status, note, updated_at, attendance_sessions(title, session_date, course_offerings(name, class_label))")
+    .eq("machine_code", machineCode)
+    .order("updated_at", { ascending: false }).limit(limit);
+  if (error) throw error;
+  return (data ?? []).map((row) => {
+    const raw = row as Record<string, unknown>;
+    const s = Array.isArray(raw.attendance_sessions) ? raw.attendance_sessions[0] : raw.attendance_sessions;
+    const session = s as Record<string, unknown> | null;
+    const c = session ? (Array.isArray(session.course_offerings) ? session.course_offerings[0] : session.course_offerings) : null;
+    return { ...row, attendance_sessions: session ? { ...session, course_offerings: c ?? null } : null } as unknown as MachineShiftReport;
+  });
 }
