@@ -177,6 +177,7 @@ Lightning CSS gộp khối `@media` sát nhau; Turbopack có lúc giữ CSS cũ 
 Chạy `npm run dev` (không `next dev` trực tiếp) — `predev` symlink `.env.local` về checkout chính.
 # Ổ Mac đầy vì worktree (19/11/2026: còn 2 GB, ~210 worktree ≈ 240 GB)
 Mỗi worktree ≈ 0,6 GB mã + `.next` ~0,6 GB/lần build. Hook đầu phiên cảnh báo khi trống <40 GB → đề xuất `bash scripts/don-worktree.sh` (xem trước) rồi `--yes` (gỡ worktree sạch bỏ ≥7 ngày, xoá `.next` ở worktree bỏ còn thay đổi). Việc xong thì commit hết để worktree sạch, dọn được. `du` trên APFS đếm trùng bản clone — đo số lấy lại bằng `df`.
+Script không gỡ được worktree của phiên chưa lưu trữ (tiến trình `claude` còn giữ) → dùng skill `/don-worktree` (lưu trữ phiên có worktree sạch đã vào main; 30/11).
 # Báo cáo: không tin nhắn quá trình, chỉ báo cáo tổng hợp cuối (thầy chốt 2/11/2026)
 Trong lúc làm không viết tin nhắn tiến độ/"đang làm X"; làm im lặng tới khi xong. Chỉ MỘT báo cáo tổng hợp cuối phiên: đã làm gì, kết quả đã kiểm, file/nhánh đã đụng, việc còn treo. Chỉ dừng giữa chừng khi bị chặn bởi quyết định của thầy.
 **Lô chờ duyệt → kèm link mở xem ngay** (thầy chốt 6/11/2026): mỗi mục một dòng `tên · link (URL Storage / trang /dev / file) · điều cần quyết`; link đã kiểm mở được.

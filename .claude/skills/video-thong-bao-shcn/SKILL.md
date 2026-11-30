@@ -45,3 +45,6 @@ Báo thầy: link mp4 Storage (đã HEAD 200) · tuần · 3 câu + đáp án ·
 ## Nhật ký rút kinh nghiệm
 - 2026-11-30 · Bản đầu tuần 14: kiem-code bắt phụ đề "Học ghép: đúng đợt" sai nguồn ("chỉ đợt 1 và 3, đúng lớp"), bỏ sót mục 5 (bảng tên/MultiGo), "Chụp 3 phòng" mơ hồ → mỗi mục `noiDung` phải có cảnh; con số/điều kiện chép nguyên cụm từ nguồn; việc của em viết bằng động từ hành động.
 - 2026-11-30 · Chặn tua bằng `timeupdate` làm video phát 2×+ bị kéo lùi liên tục → chỉ chặn trong sự kiện `seeking`.
+- 2026-11-30 · Tuần 15 chưa có tuan-15.json; ảnh mới trong ND-SHCN hoá ra là biên bản kỷ luật, không phải thông báo → chạy bien-ban-shcn trước, lấy nguồn từ link Drive tuần ở trang CTCT (`javascript_tool` đọc `document.body.innerText` của trình xem PDF, `get_page_text` trả rỗng).
+- 2026-11-30 · kiem-code bắt nhãn thẻ thiếu chủ ngữ ("Ai: SV khoá 2024, 2025" làm SV khoá 2026 hiểu sai; "Học ghép: chỉ đợt 1 và 3" thiếu "SV khoá trước") → nhãn nói rõ đối tượng ("Áp dụng cho", "SV khoá trước"); câu hỏi chỉ hỏi đúng chữ có trên thẻ; chữ lẻ rơi dòng ("bí / thư", "lầu / 5") thì nối bằng khoảng trắng không ngắt U+00A0.
+- 2026-11-30 · `import-shcn-tuan.mjs --lop` không nhận chữ "CD" thay "CĐ" (lệnh terminal chỉ ASCII) → dùng `--course-id 3`; JSON có đường dẫn tiếng Việt thì chép sang scratchpad trước khi chạy trong tab terminal.
