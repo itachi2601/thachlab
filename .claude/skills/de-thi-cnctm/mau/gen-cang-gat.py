@@ -235,7 +235,7 @@ def ban_ve_long_phoi(kl):
         s.poly(reg, 0, "#fff"); s.poly(reg, TK, "url(#h1)")   # chi tiet gach 45, luong du gach luoi
     section_hidden_edges(s, TK)
     for reg in breg:
-        s.poly(reg, TB)
+        s.poly(reg, TK)
     section_centers(s)
     # mat phan khuon tai mat day phoi: khuon tren (T) chua long khuon, khuon duoi (D) phang
     xp = X1 - RL - 14
@@ -273,7 +273,7 @@ def ban_ve_long_phoi(kl):
     disc_hatch(s, X2, YP, RH2 + CH)
     s.poly([(X1 - KB, YP - math.sqrt((RH1 + CH) ** 2 - KB ** 2)), (X1 - KB, YP - KT), (X1 + KB, YP - KT),
             (X1 + KB, YP - math.sqrt((RH1 + CH) ** 2 - KB ** 2))], 0, "url(#hx)")
-    plan_outline(s, TB, zb, ztL, ztN)
+    plan_outline(s, TK, zb, ztL, ztN)
     plan_holes(s, TK)
     plan_centers(s)
     cut_line(s)

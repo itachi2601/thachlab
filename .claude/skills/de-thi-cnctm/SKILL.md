@@ -91,7 +91,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 ## 3. Quy ước bản vẽ lồng phôi (theo đề 1, đề 2 của thầy)
 
 **Nét và gạch:**
-- Đường bao phôi là nét đậm `TB=1.0`. **Mọi đường của chi tiết (mặt cắt, hình chiếu, lỗ) cũng là nét đậm `TK=0.5`**, không dùng nét mảnh hay `TM`.
+- **Đường bao phôi và mọi đường của chi tiết dùng cùng một kiểu nét đậm `TK=0.5`** (mặt cắt, hình chiếu, lỗ). Không dùng nét mảnh, `TM` hay `TB` cho đường bao. Phân biệt phôi với chi tiết bằng gạch lưới và gạch 45°, không bằng bề rộng nét.
 - **Phần chi tiết gạch 45° như mặt cắt thường.** Vẽ `white=True` rồi `url(#h1)`.
 - **Phần lượng dư và các lỗ không đúc gạch lưới** (`#hx`, bước 2).
 - Hình chiếu không cắt: chỉ gạch lưới các vành lượng dư.
@@ -102,7 +102,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 - Ghi kích thước lượng dư bằng các số nhỏ "3", "4", đặt ngoài đường gióng.
 - Thầy để ý từng mặt có lượng dư, kể cả đáy lỗ bậc. Thiếu kích thước nào là bị khoanh.
 
-**Dung sai phôi:** đường kính lớn và kích thước bích ±0,8; các kích thước khác ±0,5.
+**Dung sai phôi:** đường kính lớn và kích thước bích ±0,8; các kích thước khác ±0,5. **Mặt không gia công (không phủ lượng dư, ví dụ bốn mặt bên bích vuông) ghi kích thước như bản vẽ chi tiết, không dung sai**: `"□80"`.
 
 **Ký hiệu mặt phân khuôn** (`parting`): nét đậm ngắn theo mặt phân khuôn, đường mảnh vuông góc, **mũi tên ở cả hai đầu**, chữ T ở phía khuôn trên, D ở phía khuôn dưới.
 
@@ -111,9 +111,11 @@ Giáo trình cho phép bỏ khi mặt cắt trùng mặt đối xứng; trên b�
 
 **Nhám chung của phôi:** `Rz 80 (√○)`, tức ký hiệu không gia công, trong ngoặc cũng là ký hiệu có vòng tròn: `general_rough(s, "Rz 80", nomach=True)`.
 
-**YÊU CẦU KỸ THUẬT của phôi:** ngắn gọn.
-- Ghi: "Phôi đúc trong khuôn cát, làm khuôn bằng máy; lỗ … đúc bằng lõi."
-- Ghi: phôi không khuyết tật; bán kính không ghi R3.
+**YÊU CẦU KỸ THUẬT của phôi:** chỉ hai ý.
+- Phôi sau khi đúc không khuyết tật, rỗ khí, nứt, cong vênh; được ủ (thường hoá) trước khi gia công.
+- Các bán kính không ghi có giá trị R3.
+- **Không** ghi "Phôi đúc trong khuôn cát, làm khuôn bằng máy; lỗ … đúc bằng lõi" (đáp án mới nói phương pháp đúc).
+- **Không** ghi "lỗ … không đúc", "mặt bên … giữ nguyên bề mặt đúc": gạch lưới và kích thước trên hình đã thể hiện.
 - **Không** ghi "mẫu kim loại".
 - **Không** ghi "mặt phân khuôn tại…", vì ký hiệu T/D trên hình đã thể hiện.
 
@@ -156,3 +158,5 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Kéo đường dẫn ra cho mọi ký hiệu nhám, góc nghiêng tuỳ chỗ → đặt nhám thẳng lên mặt (mặt đứng dùng rot ±90); đường dẫn còn lại nghiêng đều 60°.
 - 2026-11-30 · Ghi Ra mặt vai B bằng rot=90 nên chữ bị ngược → chữ nhám phải đọc được từ dưới lên hoặc từ phải qua; mặt đứng có phía ngoài bên phải thì dùng đường dẫn 60°.
 - 2026-11-30 · Vẽ đường chi tiết trên lồng phôi bằng nét mảnh → mọi đường của chi tiết trên lồng phôi là nét đậm TK; phôi đậm hơn (TB).
+- 2026-11-30 · Đường bao phôi 1,0 khác nét chi tiết 0,5 → thầy muốn một kiểu nét đậm cho cả hai.
+- 2026-11-30 · YCKT phôi ghi phương pháp đúc, lõi, lỗ không đúc, mặt giữ nguyên → thầy bỏ hết, chỉ giữ khuyết tật/ủ và R3. Ghi □80±0,8 cho mặt không gia công → chỉ "□80".

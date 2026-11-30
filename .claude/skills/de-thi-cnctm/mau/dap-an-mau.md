@@ -20,7 +20,7 @@
   - Mặt phân khuôn đặt tại mặt đầu bích A, nên toàn bộ vật đúc nằm ở hòm khuôn dưới (D).
   - Lỗ Ø26 và lỗ bậc Ø36 đúc bằng một lõi bậc đứng.
 - **Lượng dư:** 3 mm mỗi mặt gia công; riêng mặt A (mặt trên khi rót kim loại, dễ đọng xỉ và rỗ khí) lấy 4 mm. Kích thước phôi:
-  - bích vuông 80±0,8 (giữ nguyên, mặt bên không gia công);
+  - bích vuông □80, ghi không dung sai vì mặt bên không gia công, không có lượng dư;
   - Ø56±0,5 (thân);
   - Ø26±0,5 (lỗ), Ø36±0,5 sâu 9±0,5 (lỗ bậc);
   - 22±0,5 (bề dày bích);

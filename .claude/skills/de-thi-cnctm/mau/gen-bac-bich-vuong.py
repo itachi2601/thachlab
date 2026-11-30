@@ -183,9 +183,9 @@ def ban_ve_long_phoi(kl):
     # lo Ø11 khong duc: to luoi luon vung lo (vat lieu phoi)
     draw_part_section(s, TK, "url(#h1)", white=True)   # chi tiet gach 45, luong du gach luoi
     for sg in (-1, 1):
-        s.path(blank_path(sg), TB)
+        s.path(blank_path(sg), TK)
     for xx, rr in ((pA, rCB), (xF, rCB), (pC, rH)):
-        s.line(xx, y0 - rr, xx, y0 + rr, TB)
+        s.line(xx, y0 - rr, xx, y0 + rr, TK)
     title(s, (xA + xC) / 2, 15, "A-A")
     # mat phan khuon T/D tai mat dau bich phoi
     yy = y0 - RE - 12
@@ -228,18 +228,15 @@ def ban_ve_long_phoi(kl):
     for hx, hy in holes():
         s.circle(hx, hy, R_BH, 0, "url(#hx)")
     draw_circ_view(s, TK, square=False)
-    s.path(square_d(), TB)
-    s.circle(CX, CY, rS, TB); s.circle(CX, CY, rH, TB)
+    s.path(square_d(), TK)
+    s.circle(CX, CY, rS, TK); s.circle(CX, CY, rH, TK)
     cut_line(s)
-    s.hdim(CX - HS, CX + HS, CY + HS + 10, "□80±0,8", ext1=CY + HS, ext2=CY + HS)
+    s.hdim(CX - HS, CX + HS, CY + HS + 10, "□80", ext1=CY + HS, ext2=CY + HS)
     general_rough(s, "Rz 80", x=240, nomach=True)
     yckt(s, [
-        "- Phôi đúc trong khuôn cát, làm khuôn bằng máy;",
-        "  lỗ Ø26 và lỗ bậc Ø36 đúc bằng lõi.",
         "- Phôi sau khi đúc không khuyết tật, rỗ khí, nứt, cong vênh;",
         "  được ủ (thường hoá) trước khi gia công.",
-        "- Bốn mặt bên bích vuông giữ nguyên bề mặt đúc.",
-        "- 4 lỗ Ø11 và rãnh 3x1 không đúc. Bán kính không ghi R3.",
+        "- Các bán kính không ghi có giá trị R3.",
     ], y=150)
     return s.svg()
 
