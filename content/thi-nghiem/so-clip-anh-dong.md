@@ -695,7 +695,7 @@ Nhánh `claude/clip-cong-moi-l11a-6090b6`. 1 agent dựng + 1 kiem-code (hạn m
 
 Sau duyệt: 5 hộp exp đứng trước video (tatdan1, tatdan2, btnangluong1, conangdddh2, vantocdddh1) đã giấu số đọc/kết luận vào `<details>` "(xem sau video)" (`sua-hop-l11a.py`, kiem-code soát); kho ghi_chu khớp câu chốt/Bẫy mới ở 7 tn, gỡ 3 chỗ tự mâu thuẫn của ddh1. Ghi DB `--chi-video`, riêng bài 22, 24, 25, 26 thêm `--cho-phep-khac` (diff ngoài khối video đúng là các câu hộp đã sửa). Sao lưu DB: `scripts/logs/ly-thuyet-bai<id>-backup-*.json` (worktree clip-cong-moi-l11a). Còn để thầy biết: tatdan1 dòng Làm vẫn ghi f₀ = 2,0 Hz (điều kiện đề); ddh1 độ dãn lò xo vẽ không theo tỉ lệ.
 
-## Cổng mới — L11b: 25 clip L11 bài 34–45 + tdhphantu-04 L12 dựng lại (27/11/2026) — **CHỜ THẦY DUYỆT, CHƯA GHI DB**
+## Cổng mới — L11b: 25 clip L11 bài 34–45 + tdhphantu-04 L12 dựng lại (27/11/2026) — thầy duyệt 28/11 ("Duyệt, sửa cả hộp"), **ĐÃ GHI DB 30/11 09:32–09:33** (13/13 bài, log `ra/l11b-dang.log`)
 Nhánh `claude/clip-cong-moi-l11b-e4996b`. Agent Opus dựng 3 nhóm (A 9 · B 8 · C 9), cổng A `--do-chu` 0 LỖI cả 26 (≤ 170 từ/phút), cổng B kiem-code 283 px 2–3 vòng; khung có `cau_chot` (`xuat-khung.py --kiem` OK), trỏ `-20261127`. Đã tải `lesson-clips/clip/<tn>-20261127.{mp4,webp}` (HEAD 200 cả 26; `tai-cong-moi-l11b.sh`, log `ra/l11b-tai-{A,B-storage,C-storage}.log`). Kho/bài/DB còn bản cũ.
 Kèm theo (thầy đã quyết ở lô trước): hộp exp lộ đáp án sửa tối thiểu — 2 vòng, 15 tn ở 12 bài + tdhphantu-04 (commit 08c4535978, bfc2cb7423; kiem-code soát vòng 1); `so_lieu_mau.ghi_chu` kho ghi ca chốt mới 22+6 file (dfc5ee3c4d, 99675b01ac). tdhphantu-04: video đưa ra ngoài ô "Bấm xem" đóng, "Rút ra" gập. Duyệt xong: `doi-ban-l11b.py --apply` (đổi URL kho+bài, gắn khung) → `dang-cong-moi-l11b.sh --yes` (`--chi-video --cho-phep-khac`, 13 bài).
 
@@ -728,4 +728,5 @@ Kèm theo (thầy đã quyết ở lô trước): hộp exp lộ đáp án sửa
 | dotocdoam3 | tn-l11-dotocdoam-03 | 191 → 150 | 15 → 0 | 50,0 | 1994 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dotocdoam-03-20261127.mp4) | chốt 'vỗ tay giữa hai micro → Δt ≈ 0' (kho; ghi_chu bỏ ca 35 °C) |
 | tdhphantu4 | tn-l12-tdhphantu-04 | clip mới · 154 | → 0 | 49,9 | 2658 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tdhphantu-04-20261127.mp4) | thay clip mô phỏng 16 s cũ; chốt '40 °C → ≈ 32,4 cm' tự suy; số kho 'minh hoạ' (+0,9 cm ở 60 °C, khí thật ≈ +1,2); hình bóng phóng ×5; nén crf 27 |
 
-Còn treo (ngoài lô): bản chiếu `tren-lop` các bài này chưa soát chỗ lộ đáp án.
+Sau duyệt (28–30/11): ohm3 — câu Tự kiểm tra NTC đổi 25→45 °C/4 kΩ thành 25→50 °C/3,6 kΩ; nguondien2 — gập hình 3 (U–I); `doi-ban-l11b.py --apply` 26/26 (8062e403bd); dry-run 2 lần khác biệt ngoài khối video chỉ ở hộp exp đã sửa; ghi `--chi-video --cho-phep-khac`, mỗi bài đối chiếu 2 mục khác không đổi.
+Còn treo (ngoài lô): bản chiếu `tren-lop` các bài này chưa soát chỗ lộ đáp án; câu đề luyện tập bài 42 (`exam.json`, DB + ngân hàng) vẫn hỏi NTC 25→45 °C/4,3 kΩ trùng mốc clip — chờ thầy quyết.
