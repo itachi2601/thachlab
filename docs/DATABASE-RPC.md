@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 458 hàm, sinh tự động 2026-11-29
+# Hàm SQL / RPC (schema public) — 462 hàm, sinh tự động 2026-11-30
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -265,8 +265,8 @@ repo — xem trên Supabase Dashboard).
 - `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `request_course_enrollment(p_join_code text)` → jsonb
 - `request_parent_link_review(p_name text, p_birth date, p_phone text, p_note text)` → bigint
-- `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text)` → void
 - `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text, p_resolved_by uuid)` → void
+- `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text)` → void
 - `resolve_login_email(p_login text)` → text
 - `review_board(p_session bigint)` → jsonb
 - `review_board_stage(p_session bigint, p_stage integer)` → jsonb
@@ -301,6 +301,10 @@ repo — xem trên Supabase Dashboard).
 - `set_my_avatar(p_url text)` → void
 - `set_profile_track_cttc()` → trigger
 - `set_profile_track_thpt()` → trigger
+- `shcn_video_ghi(p_session_id bigint, p_su_kien text)` → void
+- `shcn_video_nop(p_session_id bigint, p_tra_loi integer[])` → jsonb
+- `shcn_video_tinh_hinh(p_course_id bigint)` → TABLE(session_id bigint, week_no integer, student_id uuid, full_name text, student_code text, started_at timestamp with time zone, watched_end_at timestamp with time zone, attempts integer, last_correct integer, total integer, passed_at timestamp with time zone)
+- `shcn_video_tuan(p_session_id bigint)` → jsonb
 - `show_limit()` → real
 - `show_trgm(text)` → text[]
 - `similarity(text, text)` → real
