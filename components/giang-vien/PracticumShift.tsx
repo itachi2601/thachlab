@@ -252,11 +252,11 @@ function AttendanceStep({ session, students, records, unmarked, onChanged, onErr
       {students.map((s, index) => {
         const record = records.find((r) => r.student_id === s.id);
         return <li key={s.id} className="flex flex-wrap items-center justify-between gap-2 px-3 py-2.5">
-          <div className="min-w-0 flex-1">
+          <div className="min-w-0 basis-full sm:basis-0 sm:flex-1">
             <p className="truncate font-semibold text-ink"><span className="mr-1.5 text-sm text-muted tabular-nums">{index + 1}.</span>{s.name}</p>
             {record?.checked_in_at && <p className="text-xs text-muted">Nhập mã lúc {new Date(record.checked_in_at).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" })}{record.machine_code ? ` · máy ${record.machine_code}` : ""}</p>}
           </div>
-          <div className="grid grid-cols-4 gap-1">
+          <div className="grid w-full grid-cols-4 gap-1 sm:w-auto">
             {STATUS_BUTTONS.map((b) => <button key={b.status} type="button" disabled={pending !== null} onClick={() => mark(s.id, b.status)} aria-pressed={record?.status === b.status} className={`min-h-11 min-w-12 rounded-lg border px-1.5 text-sm font-bold disabled:opacity-60 ${record?.status === b.status ? b.on : "border-line-strong text-muted"}`}>{b.label}</button>)}
           </div>
         </li>;

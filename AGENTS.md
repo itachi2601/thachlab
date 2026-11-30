@@ -181,3 +181,5 @@ Script không gỡ được worktree của phiên chưa lưu trữ (tiến trìn
 # Báo cáo: không tin nhắn quá trình, chỉ báo cáo tổng hợp cuối (thầy chốt 2/11/2026)
 Trong lúc làm không viết tin nhắn tiến độ/"đang làm X"; làm im lặng tới khi xong. Chỉ MỘT báo cáo tổng hợp cuối phiên: đã làm gì, kết quả đã kiểm, file/nhánh đã đụng, việc còn treo. Chỉ dừng giữa chừng khi bị chặn bởi quyết định của thầy.
 **Lô chờ duyệt → kèm link mở xem ngay** (thầy chốt 6/11/2026): mỗi mục một dòng `tên · link (URL Storage / trang /dev / file) · điều cần quyết`; link đã kiểm mở được.
+# Route mới cần đăng nhập phải có `layout.tsx` bọc `AuthedShell` (30/11/2026)
+Layout gốc không có AuthProvider; thiếu layout thì `useAuth()` rỗng → trang luôn báo "Em cần đăng nhập" dù đã đăng nhập, không gửi request Supabase nào. Chép `app/thong-bao/layout.tsx`.

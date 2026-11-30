@@ -1,6 +1,6 @@
 ---
 name: project-thachlab-giang-vien-ca-thuc-hanh
-description: "Trang giảng viên /giang-vien \"Ca thực hành\" (điểm danh · máy · cuối ca · chấm rubric dùng chung môn thực hành) — migration đã chạy 30/11, vào main, chưa deploy, chưa thử bằng tài khoản thật"
+description: "Trang giảng viên /giang-vien \"Ca thực hành\" (điểm danh · máy · cuối ca · chấm rubric dùng chung môn thực hành) — migration đã chạy 30/11, vào main, đã deploy 30/11, admin xem đủ 4 bước; chưa thử instructor/SV thật"
 metadata:
   node_type: memory
   type: project
@@ -18,7 +18,7 @@ metadata:
 - Cán bộ: tab "Cuối ca" trong chi tiết máy ở `/quan-tri/tinh-trang-may`.
 
 **Còn treo:**
-- Chưa deploy; chưa bấm thử bằng tài khoản GV/SV thật (trình duyệt pane chưa đăng nhập).
+- Đã deploy 30/11 (c17bddc8f). Lỗi đầu: thư mục route mới thiếu `layout.tsx` bọc `AuthedShell` → trang luôn báo "cần đăng nhập" (không phải do 2 dự án Supabase). Chưa thử GV role instructor/SV thật, chưa mở ca/chấm thật.
 - RPC `report_equipment_breakdown`, `add_machine_status_log` chỉ nhận role `admin` → GV role `instructor` không lập được phiếu báo hỏng (UI đã ẩn form, chỉ ghi "Hỏng"). Muốn mở cho instructor thì migration đổi điều kiện sang `can_manage_course`.
 - `equipment_status` mặc định 'normal' (cột cũ) → có dòng 5S là coi như "đã kiểm".
 - Rubric thi CNC cũ (`cnc_grades`, `TeacherRubricExamPanel`) vẫn riêng, chưa gộp.
