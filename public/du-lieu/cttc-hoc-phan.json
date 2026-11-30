@@ -1,12 +1,24 @@
 {
-  "_ghiChu": "NGUỒN DUY NHẤT danh sách học phần CTTC. Trang /lop-hoc/cttc đọc file này; web Khoa Cơ khí (ck-caothang) kéo bản sao qua https://thachlab.id.vn/du-lieu/cttc-hoc-phan.json bằng scripts/dong-bo-elearning.mts. Mở học phần mới: chỉ sửa ở đây, deploy thachlab, rồi đồng bộ bên web khoa.",
+  "_ghiChu": "NGUỒN DUY NHẤT danh sách học phần CTTC. Trang /lop-hoc/cttc đọc file này; web Khoa Cơ khí (ck-caothang) kéo bản sao qua https://thachlab.id.vn/du-lieu/cttc-hoc-phan.json bằng scripts/dong-bo-elearning.mts. Mở học phần mới: chỉ sửa ở đây, deploy thachlab, rồi đồng bộ bên web khoa. Nhóm có \"webKhoa\": false chỉ hiện trên ThachLab.",
   "capNhat": "2026-11-30",
   "nhom": [
     { "id": "xuong", "ten": "Thực hành tại xưởng", "moTa": "Mở trên điện thoại khi lên xưởng: điểm danh, chọn máy, xem bài trước buổi thực hành." },
     { "id": "ly-thuyet", "ten": "Học phần lý thuyết", "moTa": "Xem bài trước buổi học, làm bài kiểm tra, ôn thi cuối kỳ." },
-    { "id": "doi-tuyen", "ten": "Đội tuyển & thi nghề", "moTa": "Tài liệu luyện thi kỹ năng nghề cho đội tuyển." }
+    { "id": "doi-tuyen", "ten": "Đội tuyển & thi nghề", "moTa": "Tài liệu luyện thi kỹ năng nghề cho đội tuyển." },
+    { "id": "chu-nhiem", "ten": "Lớp chủ nhiệm", "moTa": "Dành cho sinh viên lớp đã ghi danh.", "webKhoa": false }
   ],
   "hocPhan": [
+    {
+      "ma": "shcn",
+      "ten": "Sinh hoạt chủ nhiệm",
+      "moTa": "Nội dung sinh hoạt lớp từng tuần, video thông báo có câu kiểm tra, điểm danh SHCN.",
+      "duongDan": "/tai-khoan?mon=gddd-ptnn",
+      "nhom": "chu-nhiem",
+      "vaoHoc": "dang-nhap",
+      "icon": "notebook",
+      "boMon": "co-khi-che-tao",
+      "giangVien": "ThS. Ngô Diệu Thạch"
+    },
     {
       "ma": "cnc",
       "ten": "Gia công CNC",

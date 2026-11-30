@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Cog, Factory, Medal, Sigma, Wrench, Zap, type LucideIcon } from "lucide-react";
+import { ArrowRight, BookOpen, Cog, Factory, Medal, NotebookPen, Sigma, Wrench, Zap, type LucideIcon } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import duLieu from "@/public/du-lieu/cttc-hoc-phan.json";
@@ -20,6 +20,7 @@ const ICON: Record<string, LucideIcon> = {
   book: BookOpen,
   sigma: Sigma,
   medal: Medal,
+  notebook: NotebookPen,
 };
 
 type HocPhan = (typeof duLieu.hocPhan)[number] & { sapMo?: boolean };
