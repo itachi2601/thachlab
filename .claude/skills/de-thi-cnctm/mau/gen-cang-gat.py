@@ -279,7 +279,7 @@ def ban_ve_long_phoi(kl):
     cut_line(s)
     s.hdim(X1, X2, YP + RL + 9, "100±0,5", ext1=YP + RL + 4, ext2=YP + RN + 4)
     s.vdim(YP - bt(zb), YP + bt(zb), 140, "16,4±0,5", outside=True, tpos=YP + BT + 14, keep=True)
-    general_rough(s, "Rz 80", x=240, nomach=True)
+    general_rough(s, "Rz 80", x=240, paren=False, nomach=True)
     yckt(s, [
         "- Phôi rèn khuôn (dập nóng) trên máy ép",
         "  trục khuỷu; mặt phân khuôn tại mặt",
