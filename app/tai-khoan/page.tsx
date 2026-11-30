@@ -175,8 +175,11 @@ function PreviewThptHome({studentId,profile,onSignOut}:{studentId:string;profile
 function Account(){
   const router=useRouter();const{session,profile,signOut,previewMode}=useAuth();
   const [enrollments,setEnrollments]=useState<Enrollment[]|undefined>(undefined);
-  const [pickedCourseId,setPickedCourseId]=useState<number|null>(()=>{try{const v=Number(window.localStorage.getItem("tl-tai-khoan-lop"));return v>0?v:null;}catch{return null;}});
-  const enrollment:Enrollment|null|undefined=enrollments===undefined?undefined:(enrollments.find(e=>e.course.id===pickedCourseId)??enrollments[0]??null);
+  // ?mon=<mã môn> (thẻ môn ở hub CTTC) ưu tiên hơn lớp nhớ trong localStorage, cho tới khi SV tự chọn lớp khác.
+  const [wantedSubject]=useState<string|null>(()=>{try{return new URLSearchParams(window.location.search).get("mon");}catch{return null;}});
+  const [pickedCourseId,setPickedCourseId]=useState<number|null>(()=>{if(wantedSubject)return null;try{const v=Number(window.localStorage.getItem("tl-tai-khoan-lop"));return v>0?v:null;}catch{return null;}});
+  const wantedEnrollment=wantedSubject&&enrollments?(enrollments.find(e=>e.subjectCode===wantedSubject&&e.status==="active")??enrollments.find(e=>e.subjectCode===wantedSubject)):undefined;
+  const enrollment:Enrollment|null|undefined=enrollments===undefined?undefined:(enrollments.find(e=>e.course.id===pickedCourseId)??wantedEnrollment??enrollments[0]??null);
   const pickCourse=(id:number)=>{setPickedCourseId(id);try{window.localStorage.setItem("tl-tai-khoan-lop",String(id));}catch{}};
   const [classRequest,setClassRequest]=useState<MyClassRequest|null|undefined>(undefined);
   const [recordsState,setRecordsState]=useState<{courseId:number;items:CncLearningRecord[]}|null>(null);
@@ -188,6 +191,12 @@ function Account(){
     fetchMyClassRequest(session.user.id).then(setClassRequest).catch(()=>setClassRequest(null));
   },[session,isStaff,isParent,previewMode]);
   useEffect(()=>{reload();},[reload]);
+  // Lối vào theo môn từ hub CTTC (/tai-khoan?mon=gddd-ptnn): chỉ gỡ ?mon khỏi địa chỉ; việc chọn lớp suy ra lúc render.
+  useEffect(()=>{
+    if(!wantedSubject)return;
+    const params=new URLSearchParams(window.location.search);params.delete("mon");const q=params.toString();
+    window.history.replaceState(null,"",window.location.pathname+(q?`?${q}`:""));
+  },[wantedSubject]);
   // Link mời vào lớp học phần: /tai-khoan?ma=AVCN-CK23A → tự gửi yêu cầu bằng mã đó (một lần), rồi gỡ ?ma khỏi địa chỉ.
   const inviteDone=useRef(false);
   useEffect(()=>{

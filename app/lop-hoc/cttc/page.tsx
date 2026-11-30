@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Cog, Factory, Medal, Sigma, Wrench, Zap, type LucideIcon } from "lucide-react";
+import { ArrowRight, BookOpen, Cog, Factory, Medal, NotebookPen, Sigma, Wrench, Zap, type LucideIcon } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
@@ -24,6 +24,12 @@ const COURSES: Course[] = [
     description: "Điểm danh, chọn máy và theo dõi 5S khi thực hành tại Xưởng C1.1.",
     href: "/lop-hoc/tien-phay",
     icon: Wrench,
+  },
+  {
+    title: "Sinh hoạt chủ nhiệm",
+    description: "Nội dung sinh hoạt lớp từng tuần, video thông báo có câu kiểm tra, điểm danh SHCN. Dành cho lớp đã ghi danh.",
+    href: "/tai-khoan?mon=gddd-ptnn",
+    icon: NotebookPen,
   },
   {
     title: "Vật lý đại cương",
