@@ -35,7 +35,7 @@ export default function ExamSamples() {
           ))}
         </ul>
         <p className="mt-6">
-          <Link href="/de-thi" className="inline-flex min-h-11 items-center text-base font-semibold text-primary underline underline-offset-4">
+          <Link href="/de-thi" className="inline-flex min-h-12 items-center text-base font-semibold text-primary underline underline-offset-4">
             Xem tất cả đề các năm →
           </Link>
         </p>
