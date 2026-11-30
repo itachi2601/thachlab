@@ -14,6 +14,7 @@ Kết quả: bảng 7 ngày, mỗi mục ghi nguồn, đánh dấu ⚠ khi trùn
 | Cao Thắng TKB | **Portal cần đăng nhập** (`portal.caothang.edu.vn/giang_vien/tkb.php`, trả 302 khi chưa đăng nhập). Claude KHÔNG nhập mật khẩu. Xem bước 2. |
 | Lịch công tác | Tự tải `caothang.edu.vn/m/bai_viet/Lich-Cong-Tac-Tuan-14` → trang tuần (văn bản theo THỨ/ngày, sáng/chiều, "TP:" thành phần). Lọc theo từ khoá trong `references/lich-co-dinh.json` (`loc_lich_cong_tac`). |
 | Tờ khai trợ giảng | Script đọc `ta_sessions` (`session_type='phudao'`, bỏ `rejected`) trong tuần → mục "Học thêm <lớp>" (`src` ta-to-khai): `lesson` = bài/BT từng em được kèm (`policy.followups[].lesson`, gộp trùng), `note` = trợ giảng + chỗ em vướng + ghi chú dạy + BTVN. Chỉ có buổi trợ giảng ĐÃ khai (tuần sau chưa có); không tính trùng giờ với việc của thầy. |
+| Việc một lần | `viec_le` trong `references/lich-co-dinh.json` (`ngay` YYYY-MM-DD) — thầy báo việc lẻ trong lịch điện thoại thì thêm dòng ở đây; tính như lịch công tác. |
 | Cố định | `references/lich-co-dinh.json` — sửa ở đó. Buổi "Dạy HSG KHTN 9" gắn mốc từ `scripts/data/btvn-hsg9/tuan.json` (khớp `ngay` dd/mm với thứ Bảy của tuần; cùng nguồn với lộ trình HS `/lop-hoc/lo-trinh-hsg`) — đổi lộ trình thì sửa tuan.json, không sửa ở đây. |
 | Mốc bài Vật lí | `thpt_courses.current_topic_id` (chủ đề tầng bài) → script tự ghi "Đã tới: … · Tiếp: …" + nhịp buổi `buoi_day.nhip`; khoá ôn thi không có mốc → `buoi_day.ghi_chu_khoa[id]`. |
 

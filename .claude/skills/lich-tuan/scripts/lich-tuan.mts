@@ -38,6 +38,12 @@ for (const e of rules.co_dinh) {
   }
   evs.push(ev);
 }
+// 1b. việc một lần theo ngày (lich-co-dinh.json → viec_le): tính như lịch công tác (ưu tiên khi trùng giờ)
+for (const v of rules.viec_le ?? []) {
+  if (!v.ngay) continue;
+  const w = [1, 2, 3, 4, 5, 6, 7].find((x) => iso(dayOf(x)) === v.ngay);
+  if (w) evs.push({ weekday: w, start: v.start, end: v.end, title: v.title, where: v.where || undefined, note: v.note, src: "lịch công tác" });
+}
 // HSG KHTN 9 trong tuần: chỉ việc của thầy (gửi bài tuần sau). Tự học của HS không đưa vào lịch thầy (thầy chốt 19/10/2026).
 {
   const sat = fmt(dayOf(6));
