@@ -36,6 +36,10 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
   const videoRef = useRef<HTMLVideoElement>(null);
   const maxSeen = useRef(0);
   const started = useRef(false);
+  const questionsRef = useRef<HTMLDivElement>(null);
+  const endLog = useRef<Promise<void> | null>(null);
+  const [blockedSeek, setBlockedSeek] = useState(false);
+  const storeKey = `shcn-video-xem-${sessionId}-${weekNo}`;
   const [video, setVideo] = useState<ShcnVideo | null | undefined>(undefined);
   const [watched, setWatched] = useState(false);
   const [passed, setPassed] = useState(false);
@@ -56,17 +60,39 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
           setWatched(Boolean(v.cua_em?.watched_end_at));
           setPassed(Boolean(v.cua_em?.passed_at));
           started.current = Boolean(v.cua_em);
+          // Đoạn đã xem ở lần mở trước (tải lại trang, rời đi giữa chừng) vẫn được tính.
+          try {
+            maxSeen.current = Math.max(maxSeen.current, Number(window.localStorage.getItem(storeKey)) || 0);
+          } catch {}
         }
       })
       .catch(() => !cancelled && setVideo(null));
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!video) return null; // chưa tải / tuần này không có video: không chiếm chỗ
 
   const total = video.duration_s ?? 0;
+
+  // Mở câu hỏi: không chỉ dựa vào sự kiện "ended" (iOS/toàn màn hình, dừng sát cuối có khi không phát ra).
+  const unlock = () => {
+    if (watched) return;
+    setWatched(true);
+    endLog.current = apiRef.current.log("xem_het").catch(() => {});
+    const el = videoRef.current as (HTMLVideoElement & { webkitExitFullscreen?: () => void }) | null;
+    try {
+      if (document.fullscreenElement) void document.exitFullscreen().catch(() => {});
+      else el?.webkitExitFullscreen?.();
+    } catch {}
+    window.setTimeout(() => questionsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 350);
+  };
+  const reachedEnd = () => {
+    const d = videoRef.current?.duration;
+    const len = d && Number.isFinite(d) ? d : total;
+    return !len || maxSeen.current >= len - Math.min(3, len * 0.1);
+  };
 
   const onPlay = () => {
     if (started.current) return;
@@ -77,17 +103,22 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
   // Chỉ chặn khi TUA (seeking), không chặn lúc phát nhanh 1,5×–2×.
   const onTimeUpdate = () => {
     const el = videoRef.current;
-    if (el && !el.seeking) maxSeen.current = Math.max(maxSeen.current, el.currentTime);
+    if (!el || el.seeking || el.currentTime <= maxSeen.current) return;
+    maxSeen.current = el.currentTime;
+    try {
+      window.localStorage.setItem(storeKey, String(Math.floor(maxSeen.current)));
+    } catch {}
+    if (!watched && reachedEnd()) unlock();
   };
   const onSeeking = () => {
     const el = videoRef.current;
-    if (el && !watched && el.currentTime > maxSeen.current + 1) el.currentTime = maxSeen.current;
+    if (el && !watched && el.currentTime > maxSeen.current + 1) {
+      el.currentTime = maxSeen.current;
+      setBlockedSeek(true);
+    }
   };
   const onEnded = () => {
-    if (watched) return;
-    if (total && maxSeen.current < total * 0.9) return;
-    setWatched(true);
-    apiRef.current.log("xem_het").catch(() => {});
+    if (!watched && reachedEnd()) unlock();
   };
   const seek = (giay: number) => {
     const el = videoRef.current;
@@ -102,6 +133,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
     setBusy(true);
     setError("");
     try {
+      await endLog.current; // chờ ghi "xem hết" xong, tránh lỗi "chưa xem hết video"
       const r = await apiRef.current.submit(answers as number[]);
       setResult(r);
       if (r.dat) setPassed(true);
@@ -148,11 +180,15 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
       />
 
       {!watched && !passed && (
-        <p className="mt-3 text-sm text-slate-400">Xem hết video, 3 câu kiểm tra sẽ hiện ngay bên dưới.</p>
+        <p className="mt-3 text-sm text-slate-400">
+          {blockedSeek
+            ? "Lần đầu chưa tua qua đoạn chưa xem được. Xem tiếp tới cuối, 3 câu kiểm tra sẽ hiện ngay bên dưới."
+            : "Xem hết video, 3 câu kiểm tra sẽ hiện ngay bên dưới."}
+        </p>
       )}
 
       {(watched || passed) && (
-        <div className="mt-4 space-y-4">
+        <div ref={questionsRef} className="mt-4 scroll-mt-24 space-y-4">
           {video.questions.map((q, i) => {
             const kq = result?.ket_qua[i];
             return (
