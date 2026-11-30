@@ -28,7 +28,7 @@ Chọn phiên: loại `SACH` + `lastActivityAt` cũ hơn 3 ngày + không ghim +
 
 ## 3. Không tự xử, đưa thầy quyết
 - `CHUA_GOP` không xung đột: phiên Mac được `git merge origin/main` vào nhánh rồi `git push origin HEAD:main` (theo AGENTS.md), nhưng chỉ khi nhánh là việc thầy đã duyệt.
-- `CHUA_GOP+XUNG_DOT`: liệt kê file xung đột (`git merge-tree --write-tree --name-only origin/main <nhánh>`); thường là bản cũ đã được phiên sau làm lại → hỏi thầy "bỏ hay gộp".
+- `CHUA_GOP+XUNG_DOT`: liệt kê file xung đột (`git merge-tree --write-tree --name-only origin/main <nhánh>`); thường là bản cũ đã được phiên sau làm lại. Kiểm trước khi hỏi: file nhánh THÊM mà main không có (`git diff --name-only --diff-filter=A $(git merge-base origin/main <nhánh>) <nhánh>` + `git cat-file -e origin/main:<file>`) và `git log origin/main --grep 'cứu'`; chỉ còn nháp lớp ảo/ảnh chụp → đề xuất bỏ (lưu trữ phiên, nhánh vẫn trên origin).
 - `DO_DANG`: in `git status --porcelain`; ảnh chụp/`xem-thu/` chưa theo dõi thường bỏ được, file mã/nội dung thì hỏi.
 - Không bao giờ: `git worktree remove --force`, `rm -rf` worktree, `git stash`/`reset` trong worktree phiên khác, `clean_up_worktrees` với `include_uncommitted`/`delete_sessions`.
 
@@ -48,3 +48,4 @@ Xếp theo 4 bậc, mỗi việc một dòng `việc · vì sao ở bậc này �
 ## Nhật ký rút kinh nghiệm
 - 2026-11-30 · `don-worktree.sh` không gỡ được worktree nào vì 102 phiên đều còn tiến trình `claude` → dọn bằng lưu trữ phiên; 47/54 phiên SACH lưu trữ được (+~50 phiên con kéo theo), auto mode từ chối 7 lệnh lẻ.
 - 2026-11-30 · `ra-worktree.sh` đầu tiên ghép theo cột thứ 7 bị lệch vì cột rỗng → luôn ghép theo cột CUỐI (`$NF`) hoặc dùng TSV.
+- 2026-11-30 · 2 nhánh bản chiếu 22/11 "chưa gộp, xung đột" hoá ra đã được cứu vào main (4eb6774c1c, 28/11), chỉ thiếu 2 file nháp lớp ảo → kiểm file-thiếu trước, rồi mới hỏi thầy.
