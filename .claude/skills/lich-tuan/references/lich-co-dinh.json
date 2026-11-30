@@ -131,5 +131,36 @@
       }
     ],
     "_ghi_chu_gym": "Lập lại 18/11/2026 theo mục tiêu tăng ngực + vai, giữ eo 72 (1m60 · 53 kg · 82–72–85). Bản đầy đủ (bài, hiệp, nghỉ, tăng tạ) ở lib/tap-luyen/chuong-trinh.ts — sửa cả hai chỗ."
+  },
+  "khung_sang": {
+    "_ghi_chu": "Thầy chốt 30/11/2026: gym chuyển sang sáng sớm 5h00–6h15 (thay xếp gym rải trong ngày). Script chọn 3 sáng gym không liền nhau (CN–T2 tính là liền), ưu tiên sáng sau tối KHÔNG dạy (ngủ được từ 20h45); ngủ 22h15–4h30 sau tối dạy là phục hồi thiếu nên các sáng đó bị cảnh báo. Sáng không gym sau tối dạy: chỉ việc nhẹ + giãn cơ. Làm việc sâu lấp các khoảng trống trong khung lam_viec_sau.",
+    "gym_sang": [
+      {
+        "start": "04:30",
+        "end": "05:00",
+        "title": "Dậy, uống nước, ăn nhẹ",
+        "note": "Chuối, sữa"
+      },
+      {
+        "start": "05:00",
+        "end": "06:15",
+        "title": "Tập gym"
+      },
+      {
+        "start": "06:15",
+        "end": "07:00",
+        "title": "Tắm, ăn sáng đủ đạm"
+      }
+    ],
+    "so_buoi_gym": 3,
+    "lam_viec_sau": {
+      "tu": "07:00",
+      "den": "11:30",
+      "toi_thieu_phut": 45,
+      "dem": 10,
+      "title": "Làm việc sâu: soạn bài, ThachLab"
+    },
+    "sau_toi_day_khong_gym": "Sáng sau tối dạy: chỉ việc nhẹ, giãn cơ 10–15′, không tập nặng",
+    "toi_day_tu": "17:00"
   }
 }
