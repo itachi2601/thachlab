@@ -18,6 +18,7 @@ import { classifyQuestionTagsBatched } from "@/services/ai-classify";
 import { applyAiFix, applyFixToBank, checkExamBatched, describeAiFix, type AiCheckResult } from "@/services/ai-check-exam";
 import { estimateDuration } from "@/features/exams/duration";
 import type { QuestionTopic } from "@/services/analytics";
+import { questionImagesForAi } from "@/services/ai-check-images";
 import { questionTextForAi } from "@/services/exam-question-text";
 import {
   SAMPLE_TEXT,
@@ -295,8 +296,11 @@ export default function ExamSection({
     if (aiChecking || questions.length === 0) return;
     setAiChecking({ done: 0, total: questions.length });
     try {
+      const items = await Promise.all(
+        questions.map(async (q, i) => ({ index: i, text: questionTextForAi(q), images: await questionImagesForAi(q, imageSrc) })),
+      );
       const results = await checkExamBatched(
-        questions.map((q, i) => ({ index: i, text: questionTextForAi(q) })),
+        items,
         (done, total) => setAiChecking({ done, total }),
       );
       const next = new Map<string, AiCheckResult>();

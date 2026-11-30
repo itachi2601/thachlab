@@ -1,20 +1,21 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarCheck, NotebookPen } from "lucide-react";
+import { CalendarCheck, NotebookPen, PlayCircle } from "lucide-react";
 import HomeroomDailyReport from "@/components/dashboard/HomeroomDailyReport";
 import HomeroomWeeklyEditor from "@/components/dashboard/HomeroomWeeklyEditor";
+import HomeroomVideoReads from "@/components/dashboard/HomeroomVideoReads";
 
 type Student = { id: string; name: string; className: string };
 
 /** Tab "Sinh hoạt lớp" của GVCN: theo dõi điểm danh hàng ngày + soạn nội dung sinh hoạt tuần. */
 export default function HomeroomShcnPanel({ courseId, students }: { courseId: number; students: Student[] }) {
-  const [view, setView] = useState<"daily" | "weekly">("daily");
+  const [view, setView] = useState<"daily" | "weekly" | "video">("daily");
 
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap gap-2">
-        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen]] as const).map(([id, label, Icon]) => (
+        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen], ["video", "Ai đã xem video", PlayCircle]] as const).map(([id, label, Icon]) => (
           <button
             key={id}
             onClick={() => setView(id)}
@@ -24,7 +25,7 @@ export default function HomeroomShcnPanel({ courseId, students }: { courseId: nu
           </button>
         ))}
       </div>
-      {view === "daily" ? <HomeroomDailyReport courseId={courseId} students={students} /> : <HomeroomWeeklyEditor courseId={courseId} />}
+      {view === "daily" ? <HomeroomDailyReport courseId={courseId} students={students} /> : view === "weekly" ? <HomeroomWeeklyEditor courseId={courseId} /> : <HomeroomVideoReads courseId={courseId} />}
     </div>
   );
 }
