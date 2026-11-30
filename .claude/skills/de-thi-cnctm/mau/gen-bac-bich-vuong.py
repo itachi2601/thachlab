@@ -16,6 +16,7 @@ RP = PH * math.sqrt(2)               # tam lo tren duong cheo = 42,43
 CH = 1.0
 CX, CY = 80.0, 82.0
 AL = 3.0
+AH = 4.0          # luong du lo duc bang loi va day lo bac (mat huong len khi rot), nhu de 2 mau: Ø40 -> Ø32
 MAT = "THÉP C45"
 NAME = "BẠC CÓ BÍCH VUÔNG"
 U = 1 / math.sqrt(2)
@@ -157,8 +158,8 @@ def ban_ve_chi_tiet(kl):
 # =================== BAN VE LONG PHOI ===================
 AT = 4.0                                         # luong du mat tren A (nhu de 1-2)
 pA, pB, pC = xA - AT, xB + AL, xC + AL
-rS, rH, rCB = R_S + AL, R_H - AL, RCB - AL      # Ø56, Ø26, Ø36
-xF = xA + DCB - AL                               # day lo bac phoi
+rS, rH, rCB = R_S + AL, R_H - AH, RCB - AH      # Ø56, Ø24, Ø34
+xF = xA + DCB - AH                               # day lo bac phoi
 
 
 def ban_ve_long_phoi(kl):
@@ -187,11 +188,11 @@ def ban_ve_long_phoi(kl):
     yy = y0 - RE - 12
     parting(s, pA, yy)
     # kich thuoc phoi
-    s.vdim(y0 - rCB, y0 + rCB, pA - 10, "Ø36±0,5", ext1=pA, ext2=pA, tpos=y0 + 14)
-    s.hdim(pA, xF, y0 - 7, f"{xF - pA:.0f}±0,5", outside=True, tpos=xF + 7)
+    s.vdim(y0 - rCB, y0 + rCB, pA - 10, f"Ø{2 * rCB:.0f}±0,5", ext1=pA, ext2=pA, tpos=y0 + 14)
+    s.hdim(pA, xF, y0 - 7, f"{xF - pA:.0f}±0,5", outside=True, tpos=xA + DCB + 5.5)
     s.hdim(pA, pB, y0 + RE + 9, f"{pB - pA:.0f}±0,5", ext1=y0 + RE, ext2=y0 + RE, outside=True, tpos=pA - 12)
     s.hdim(pA, pC, y0 + RE + 19, f"{pC - pA:.0f}±0,5", ext1=y0 + RE, ext2=y0 + rS)
-    s.vdim(y0 - rH, y0 + rH, pC + 15, "Ø26±0,5", ext1=pC, ext2=pC)
+    s.vdim(y0 - rH, y0 + rH, pC + 15, f"Ø{2 * rH:.0f}±0,5", ext1=pC, ext2=pC)
     s.vdim(y0 - rS, y0 + rS, pC + 28, "Ø56±0,5", ext1=pC, ext2=pC, tpos=y0 + 12)
     # luong du 3
     yt = y0 - RE - 5
@@ -205,12 +206,12 @@ def ban_ve_long_phoi(kl):
     xs = xC - 14
     s.vdim(y0 - rS, y0 - R_S, xs, "3", outside=True, tpos=y0 - rS - 5)
     xh = xC - 14
-    s.vdim(y0 + rH, y0 + R_H, xh, "3", outside=True, tpos=y0 + rH - 5)
+    s.vdim(y0 + rH, y0 + R_H, xh, f"{AH:.0f}", outside=True, tpos=y0 + rH - 5, keep=True)
     xc = xA + 4
-    s.vdim(y0 - RCB, y0 - rCB, xc, "3", outside=True, tpos=y0 - RCB - 6, keep=True)
+    s.vdim(y0 - RCB, y0 - rCB, xc, f"{AH:.0f}", outside=True, tpos=y0 - RCB - 6, keep=True)
     # luong du day lo bac (mat A+8 -> xF), nua duoi
     yf = y0 + rH - 4    # duong kich thuoc trong lo phoi (khoang trong), chu dat ngoai ben phai
-    s.hdim(xF, xA + DCB, yf, "3", ext1=y0 + rH, ext2=y0 + R_H, outside=True, tpos=xA + DCB + 5, keep=True)
+    s.hdim(xF, xA + DCB, yf, f"{AH:.0f}", ext1=y0 + rH, ext2=y0 + R_H, outside=True, tpos=xA + DCB + 5, keep=True)
 
     # --- hinh chieu phoi (nhin tu phia C) ---
     def ring(r1, r2):

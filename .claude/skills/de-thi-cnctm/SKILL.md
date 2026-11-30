@@ -108,6 +108,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Lượng dư:**
 - Mỗi mặt gia công 3 mm.
+- **Lỗ đúc bằng lõi lấy 4 mm mỗi phía** (như đề 2 mẫu của thầy: Ø40 → phôi Ø32); đáy lỗ bậc hướng về phía mặt trên khi rót cũng lấy 4. Biến `AH` trong `gen.py`. Bảng 3-95 Sổ tay CNCTM tập 1 không tra được trên mạng; có sách thì đối chiếu lại.
 - **Mặt trên khi rót** (mặt A, nằm ở mặt phân khuôn) lấy 4 mm.
 - Ghi kích thước lượng dư bằng các số nhỏ "3", "4", đặt ngoài đường gióng.
 - Thầy để ý từng mặt có lượng dư, kể cả đáy lỗ bậc. Thiếu kích thước nào là bị khoanh.
@@ -176,3 +177,5 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Lồng phôi ghi "Rz 80 (√○)", thầy bỏ phần ký hiệu trong ngoặc → nhám chung phôi chỉ là √○ Rz 80 (`paren=False`).
 - 2026-11-30 · Chữ và mũi tên kích thước lượng dư nằm trong vùng gạch, bị nét gạch che → gạch tự ngắt dưới đường kích thước, đường gióng và chữ. Bộ dò cũ chỉ soát nét vẽ, không soát nét gạch, nên lọt lỗi này.
 - 2026-11-30 · Lồng phôi có ghi tên mặt A/B/C, rãnh ghi "3x1" bằng đường dẫn, (√) trong ngoặc nhỏ, lỗ bậc ghi Ra 3,2, lỗ H7 ghi Ra 0,8 → thầy bỏ tên mặt trên lồng phôi; rãnh ghi kích thước rộng và sâu riêng; (√) to bằng ký hiệu chính; lỗ bậc theo nhám chung; lỗ H7 đề 3 sửa thành Ra 1,6.
+- 2026-11-30 · Dải ngắt gạch dưới kích thước kéo dài hơn nét thật 6 mm, để lại vệt trắng như mất nét → dải ngắt gạch dài đúng bằng nét vẽ, rộng 0,9 mm. Kích thước nhỏ giữa hai mặt cách 4 mm bị `_fits` kéo chữ vào giữa, nằm trên gạch → dùng `keep=True`.
+- 2026-11-30 · Lượng dư lỗ lấy 3 như mặt ngoài, thầy bảo tra lại → lỗ đúc bằng lõi lấy 4 (theo đề 2 mẫu); khối lượng phôi tự tính lại, đáp án sửa kích thước phôi.

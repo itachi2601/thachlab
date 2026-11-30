@@ -246,7 +246,10 @@ class S:
             s.line(x2, ext2, x2, y - 2 * (1 if ext2 > y else -1), TN); s.band(x2, ext2, x2, y)
         tx = (x1 + x2) / 2 if tpos is None or (not keep and s._fits(txt, tolr, abs(x2 - x1))) else tpos
         hw = s._tw(txt, tolr) / 2 + 0.5
-        s.band(min(x1, x2, tx - hw) - 6, y, max(x1, x2, tx + hw) + 6, y)
+        if outside:   # dai ngat gach dung bang doan net that ve (khong rong hon -> khong mat gach vo co)
+            s.band(min(x1 - 6, tx - hw), y, max(x2 + 6, tx + hw), y)
+        else:
+            s.band(x1, y, x2, y)
         if outside:
             s.line(min(x1 - 6, tx - hw), y, max(x2 + 6, tx + hw), y)
             s.arrow(x1, y, 1, 0); s.arrow(x2, y, -1, 0)
@@ -266,7 +269,10 @@ class S:
             s.line(ext2, y2, x + 2 * (1 if x > ext2 else -1), y2, TN); s.band(ext2, y2, x, y2)
         ty = (y1 + y2) / 2 if tpos is None or (not keep and s._fits(txt, tolr, abs(y2 - y1))) else tpos
         hw = s._tw(txt, tolr) / 2 + 0.5
-        s.band(x, min(y1, y2, ty - hw) - 6, x, max(y1, y2, ty + hw) + 6)
+        if outside:
+            s.band(x, min(y1 - 6, ty - hw), x, max(y2 + 6, ty + hw))
+        else:
+            s.band(x, y1, x, y2)
         if outside:
             s.line(x, min(y1 - 6, ty - hw), x, max(y2 + 6, ty + hw))
             s.arrow(x, y1, 0, 1); s.arrow(x, y2, 0, -1)
@@ -399,7 +405,7 @@ class S:
             m = "".join(f'<line x1="{a:.2f}" y1="{b:.2f}" x2="{c:.2f}" y2="{d:.2f}"/>' for a, b, c, d in s.bands)
             head += ('<mask id="dm" maskUnits="userSpaceOnUse" x="0" y="0" width="297" height="210">'
                      '<rect width="297" height="210" fill="#fff"/>'
-                     f'<g stroke="#000" stroke-width="1.3" stroke-linecap="butt">{m}</g></mask>')
+                     f'<g stroke="#000" stroke-width="0.9" stroke-linecap="butt">{m}</g></mask>')
             for bx in s.boxes:   # gach cung ngat duoi chu (TCVN: chu so ghi tren mat cat thi gach ngat)
                 x, y, rot, x0, x1, ya, yb = bx[:7]
                 head = head.replace('</g></mask>', f'</g><rect x="{x0 - 0.5:.2f}" y="{ya - 0.4:.2f}" width="{x1 - x0 + 1:.2f}" '
