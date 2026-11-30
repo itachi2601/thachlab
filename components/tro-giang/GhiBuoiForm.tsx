@@ -393,6 +393,8 @@ export default function GhiBuoiForm({
       if (draft.policy.attendance.includes('absence') && (minutes > 0 || Number(draft.touchCount) > 0)) return "Buổi vắng không ghi lượt tiếp xúc hoặc chữa bài.";
     }
     if (newPolicy && draft.sessionType === "phudao" && draft.phudaoStudents.length < 1) return "Buổi phụ đạo phải có ít nhất 1 em.";
+    if (newPolicy && ["phudao", "chambai"].includes(draft.sessionType) && !(draft.policy.lesson_content ?? "").trim())
+      return draft.sessionType === "phudao" ? "Ghi tên bài / nội dung buổi phụ đạo." : "Ghi tên bài / đề đã chấm.";
     if (newPolicy && draft.sessionType === "phudao" && draft.phudaoStudentIds.length !== draft.phudaoStudents.length)
       return "Chọn từng em trong danh sách lớp (em chưa có tài khoản thì đăng ký trước).";
     if (needsTime && (!draft.startTime || !draft.endTime)) return "Chọn giờ bắt đầu và kết thúc.";
@@ -421,6 +423,7 @@ export default function GhiBuoiForm({
       } else {
         const sessionId = await createSession({
           ...(newPolicy && ["lop", "phudao"].includes(draft.sessionType) ? { policy: { ...draft.policy, followups: draft.phudaoStudents.map(student => draft.policy.followups.find(f=>f.student===student) ?? {student,lesson:'',difficulty:''}) } } : {}),
+          ...(newPolicy && draft.sessionType === "chambai" ? { policy: { lesson_content: (draft.policy.lesson_content ?? "").trim() } } : {}),
           assistant_id: assistant.id,
           work_date: draft.workDate,
           session_type: draft.sessionType,
@@ -649,6 +652,21 @@ export default function GhiBuoiForm({
         )}
 
         {newPolicy && ["lop", "phudao"].includes(draft.sessionType) && <PolicySessionFields type={draft.sessionType} value={draft.policy} onChange={policy=>patch({policy})} students={draft.phudaoStudents}/>}
+
+        {draft.sessionType === "chambai" && newPolicy && (
+          <div>
+            <label className="mb-2 block text-xs font-semibold uppercase tracking-wide text-slate-400">
+              Tên bài / đề đã chấm <span className="text-red-400">*</span>
+            </label>
+            <textarea
+              value={draft.policy.lesson_content ?? ""}
+              onChange={(e) => patch({ policy: { ...draft.policy, lesson_content: e.target.value } })}
+              rows={2}
+              placeholder="Ví dụ: đề kiểm tra 15 phút Bài 15 – Lực ma sát, lớp 10"
+              className="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-slate-500"
+            />
+          </div>
+        )}
 
         {draft.sessionType === "chambai" && (
           <div>

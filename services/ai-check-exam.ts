@@ -4,6 +4,7 @@
  */
 import type { ExamQuestion } from "@/features/exams/types";
 import { edgeFunctionErrorMessage } from "@/services/edge-function-error";
+import type { AiImage } from "@/services/ai-check-images";
 import { getSupabase } from "@/services/supabase";
 
 export type AiVerdict = "ok" | "nghi_ngo" | "loi";
@@ -11,6 +12,8 @@ export type AiVerdict = "ok" | "nghi_ngo" | "loi";
 export interface AiCheckItem {
   index: number;
   text: string;
+  /** Hình của câu (đồ thị, sơ đồ) — xem `questionImagesForAi`. Không có thì AI chỉ đọc chữ. */
+  images?: AiImage[];
 }
 /** Bản sửa AI đề xuất. Trường rỗng ("" hoặc []) = giữ nguyên, không đổi. */
 export interface AiFix {

@@ -9,7 +9,7 @@ Xem make.py để dựng PDF trọn cuốn.
 """
 import os, hashlib, html as htmllib, json, re, subprocess, sys
 from pathlib import Path
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import BeautifulSoup, Comment, NavigableString, Tag
 from PIL import Image
 
 import bw, sach
@@ -26,6 +26,7 @@ BAN = {'n': 0}   # số bản sách đang dựng (sổ khoá); >0 thì QR đáp 
 SACH = {}        # hồ sơ cuốn đang dựng (book/sach/<mã>.json) — đổi bằng use(mã)
 CHAPTER = {}     # {'num', 'title', 'sub', 'lessons'} rút từ hồ sơ; front.py giữ tham chiếu nên chỉ cập nhật tại chỗ
 DANG_CHUNG = {}  # {lid: [chỉ số Dạng được giảng trên lớp]}; mặc định [1, 2]
+CONG_CU = {}     # {lid: {Dạng: '<figure>…svg…</figure>'}} — hình dưới đề dựng một lần mỗi bài
 TIET = {}        # {lid: ['muc:II', 'bai-tap-mau', ...]}; mặc định tiết 1 hết mục II, tiết 2 hết Bài tập mẫu
 
 
@@ -105,6 +106,22 @@ def restore_svgs(html, store):
 REL = re.compile(r'(=|\\leq?\b|\\geq?\b|\\neq|\\approx|\\lt|\\gt|<|>)')
 
 
+def tex_visible(tex):
+    """Chuỗi ký tự HS phải viết tay cho một biểu thức TeX: \\sin→sin, \\alpha→α (1 ký tự), \\text{x}→x, bỏ _ ^ { } khoảng."""
+    t = re.sub(r'\\(?:text|mathrm|mathbf|operatorname)\s*\{([^{}]*)\}', r' \1', tex)
+    t = re.sub(r'\\(?:sin|cos|tan|cot|log|ln|max|min|lim)\b', 'sin', t)
+    t = re.sub(r'\\(?:left|right|big|Big|quad|qquad|displaystyle|vec|overrightarrow|bar|hat)\b|\\[,;:! ]', '', t)
+    t = re.sub(r'\\(?:[dt]?frac)', '', t)        # phân số: tử + mẫu xếp chồng, ước theo độ dài dài hơn ~ gộp cả hai
+    t = re.sub(r'\\[A-Za-z]+', 'x', t)            # α, β, Δ, ·, ≤ … = 1 ký tự
+    return re.sub(r'[\s{}_^\\]', '', t)
+
+
+def fb_width(tex):
+    """Ô điền khuyết rộng theo độ dài đáp án (~3,2 mm/ký tự viết tay + 6 mm), 14–110 mm. Trước 12/11/2026 ước theo
+    len(tex)*1,5 nên 'P_x = mg\\sin\\alpha' chỉ được 15 mm, HS không viết vừa (tr.77–78, 93 sách L10 Ch.3)."""
+    return max(14, min(110, round(len(tex_visible(tex)) * 3.2 + 6)))
+
+
 def blank_math(html, keys, mode):
     """Thay công thức trọng tâm bằng ô trống đánh số; đáp án gom về cuối bài.
     mode 'key': mọi biểu thức có dấu quan hệ trong khung GHI NHỚ; 'body': công thức hiển thị + biểu thức dài có dấu '='."""
@@ -117,8 +134,7 @@ def blank_math(html, keys, mode):
         if mode == 'body' and (len(tex) < 8 or '=' not in tex): return m.group(0)
         if mode == 'key' and len(tex) < 3: return m.group(0)
         n = keys.fadd(tex.strip(), False)
-        w = max(13, min(60, round(len(re.sub(r'\\[a-z]+', 'x', tex)) * 1.5)))
-        return f'<span class="fb" style="min-width:{w}mm"><i class="fbn">{n}</i></span>'
+        return f'<span class="fb" style="min-width:{fb_width(tex)}mm"><i class="fbn">{n}</i></span>'
     html = re.sub(r'\$\$(.*?)\$\$', disp, html, flags=re.S)
     html = re.sub(r'(?<!\$)\$([^$\n]+?)\$(?!\$)', inline, html)
     return html
@@ -169,31 +185,43 @@ def conv_details(det, keys, ctx=''):
     s_plain = plain(summ) if summ else ''
     summ.extract() if summ else None
     body = det.decode_contents()
+    if 'Thử thách' not in s_plain and (det.find('div', class_='tl-box') or det.find('details')):
+        # khung/câu hỏi lồng bên trong: chuyển NGAY (đúng thứ tự đọc) để số câu tăng dần theo trang, không dồn về cuối bài
+        body = final_pass(body, keys)
     low = s_plain
     if 'Thử thách' in low:
         # v6: thử thách phân tầng dời xuống mục "Luyện thêm" cuối bài (chỉ in đề, em làm vào vở)
         for li in det.find_all('li'):
             li_html = li.decode_contents()
-            mm = re.search(r'^(.*?)(<em>\s*(?:\(|Đáp)[\s\S]*)$', li_html, re.S)
+            # đáp số ngắn "<em>(…)</em>" hoặc lời giải nhiều dòng "<br><em>Gọi …</em>" (⭐⭐⭐) — cả hai KHÔNG in cạnh đề
+            mm = re.search(r'^(.*?)(?:<br\s*/?>\s*)?(<em>\s*(?:\(|Đáp)[\s\S]*)$', li_html, re.S) \
+                or re.search(r'^(.*?)<br\s*/?>\s*(<em>[\s\S]*)$', li_html, re.S)
             if mm:
                 qtxt, ans = mm.group(1).strip(), re.sub(r'</?em>', '', mm.group(2)).strip()
                 ans = ans[1:-1] if ans.startswith('(') and ans.endswith(')') else ans
             else:
                 qtxt, ans = li_html, ''
-            sm = re.match(r'\s*((?:★|⭐)+)\s*', qtxt)
+            sm = re.match(r'\s*(?:<strong>)?\s*((?:★|⭐)+)\s*(?:</strong>)?\s*', qtxt)
             stars = sm.group(1).replace('⭐', '★') if sm else ''
             qtxt = qtxt[sm.end():] if sm else qtxt
-            keys.add(kind='thuthach', title='Thử thách', body=ans, tag='Thử thách')
+            short = short_answer(ans) if re.search(r'<br', ans) else ans
+            # bảng đáp án cuối sách in 'dapSo' (một dòng); trang web /sach/dap-an in 'body' (lời giải đủ)
+            keys.add(kind='thuthach', title='Thử thách', body=ans, dapSo=short, tag='Thử thách')
             keys.challenges.append({'n': keys.counter, 'stars': stars, 'q': qtxt})
         return ''
     if low.startswith('Xem bước'):
         n = keys.add(kind='fill', body=body, tag='Điền bước còn thiếu')
         return (f'<div class="selfq"><div class="sq-h"><span class="sq-n">{n}</span> Em điền các bước còn thiếu</div>'
                 f'{dl(3)}<div class="sq-k">Đáp án số {n}: quét mã QR cuối bài</div></div>')
+    if re.search(r'Bấm xem nhận xét|Xem nhận xét', s_plain):
+        # nhận xét mẫu = đáp án của câu hỏi ngay trên → không in; em tự viết, đối chiếu trên web (QR)
+        n = keys.add(kind='selfq', q='Nhận xét', body=body, tag='Nhận xét')
+        return (f'<div class="selfq"><div class="sq-h"><span class="sq-n">{n}</span><span>Nhận xét của em</span></div>'
+                f'{dl(2)}<div class="sq-k">Nhận xét mẫu: số {n}, quét mã QR cuối bài</div></div>')
     is_self = ctx == 'trabai' or bool(SELFQ_RE.search(s_html)) or ('?' in s_plain and not re.search(r'Bấm xem:|Xem thêm|bốn nơi', s_plain)) \
         or s_plain.startswith('🧮 Tự tính trước')
     if is_self and 'lời giải' not in low.lower():
-        title = clean_summary(s_html)
+        title = web_words(clean_summary(s_html))
         tag = 'Trả bài' if ctx == 'trabai' else 'Tự hỏi'
         n = keys.add(kind='selfq', q=title, body=body, tag=tag)
         lines = 2
@@ -201,13 +229,40 @@ def conv_details(det, keys, ctx=''):
                 f'{dl(lines)}</div>')
     # còn lại: hiện thẳng (lời giải mẫu, mở rộng, đời sống)
     title = clean_summary(s_html)
-    title = re.sub(r'^(<span class="ico">.*?</span>)?\s*(Bấm xem|Xem thêm)\s*:?\s*', r'\1 ', title).strip()
+    title = web_words(title)
     if 'lời giải' in low.lower():
         return ('<div class="gnote"><div class="gn-l">Lời giải — ghi cùng thầy cô, hoặc xem trên web (quét mã QR đầu bài)' + timer() + '</div>'
                 + dl(4) + '</div>')
     is_sol = False
     cls = 'reveal sol-inline' if is_sol else 'reveal'
     return f'<div class="{cls}"><div class="rv-h">{title or "Lời giải mẫu"}</div><div class="rv-b">{body}</div></div>'
+
+
+def web_words(t):
+    """Chữ chỉ đúng trên web (nút bấm) → chữ cho giấy: 'Bấm xem ví dụ: X' → 'Ví dụ: X', 'Bấm xem: X' → 'X'."""
+    t = re.sub(r'(Bấm xem|Xem thêm)\s*:\s*', '', t)
+    t = re.sub(r'(?:Bấm xem|Xem thêm)\s+(\w)', lambda m: m.group(1).upper(), t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def short_answer(sol):
+    """Đáp số một dòng rút từ lời giải nhiều dòng (thử thách ⭐⭐⭐) cho bảng cuối sách — lời giải đủ chỉ lên web.
+    Mỗi dòng: 'X: … : kết luận' → 'X: kết luận'; còn lại lấy các kết quả 'đại lượng = số [đơn vị]' (chữ đứng trước
+    như 'khối', 'ván' giữ làm tiền tố). Không rút được gì → nhắc xem web."""
+    NUM = r'-?[\d{},.]+(?:\\?\s*\\text\{[^}]*\}(?:\^\{?\d\}?)?)?'
+    parts = []
+    for line in re.split(r'<br\s*/?>', sol):
+        line = re.sub(r'</?(?:em|strong)>', '', line).strip()
+        m = re.match(r'^(\$[^$]+\$)\s*:.*:\s*([^:$]{1,30}?)\.?\s*$', line)
+        if m: parts.append(f'{m.group(1)}: {m.group(2)}'); continue
+        for mm in re.finditer(r'(?:(\w+)\s+)?\$([^$]+)\$(\s*(?:N|kg|m/s²|m/s|m|s|J|W|Pa|N·m)\b)?', line):
+            segs = mm.group(2).split('=')
+            if len(segs) < 2: continue
+            lhs, rhs = segs[0].strip(), segs[-1].strip()
+            if not lhs or re.match(r'[\d(.-]', lhs) or not re.fullmatch(NUM, rhs.replace(' ', '')): continue
+            pre = mm.group(1) if mm.group(1) and mm.group(1).islower() and mm.group(1) not in ('nên', 'thì', 'là', 'và', 'có', 'được') else ''
+            parts.append(f'{pre + " " if pre else ""}${lhs} = {rhs}${(mm.group(3) or "")}')
+    return '; '.join(parts) if parts else 'lời giải trên web (quét mã QR)'
 
 
 def conv_quiz(box, keys):
@@ -218,15 +273,21 @@ def conv_quiz(box, keys):
     for el in after:
         if el is quiz: break
         if isinstance(el, Tag): qnodes.append(el)
-    qhtml = ''.join(str(e) for e in qnodes)
+    # đoạn nhắc/gợi ý đứng TRƯỚC đề ('⚠ …', 'Gợi ý: …') đọc trước là lộ hướng giải → dời xuống sau các phương án
+    k0 = next((i for i, e in enumerate(qnodes) if e.find('strong', string=re.compile(r'^\s*Câu\s*[A-Z]?\d+'))), 0)
+    HINT = re.compile(r'^\W{0,3}\s*(?:⚠|💡|Gợi ý|Nhắc|Mẹo|Lưu ý|Chú ý)')
+    def is_hint(e):   # ⚠ đã thành biểu tượng <span class="ico"> (bw.to_print) trước khi tới đây
+        first = next((c for c in e.children if not (isinstance(c, NavigableString) and not c.strip())), None)
+        return e.name == 'p' and (HINT.match(plain(e)) or (isinstance(first, Tag) and 'ico-warn' in (first.get('class') or [])))
+    hints = [e for e in qnodes[:k0] if is_hint(e)]
+    hid = {id(e) for e in hints}
+    qhtml = ''.join(str(e) for e in qnodes if id(e) not in hid)
     label_plain = plain(label) if label else ''
-    m = re.search(r'<strong>\s*(Câu\s*\d+)\.?\s*</strong>\s*', qhtml)
-    if m:
-        tag = m.group(1).upper(); qhtml = qhtml.replace(m.group(0), '', 1)
-    elif 'Dự đoán' in label_plain:
-        tag = 'DỰ ĐOÁN'
-    else:
-        tag = 'CÂU HỎI'
+    m = re.search(r'<strong>\s*Câu\s*[A-Z]?\d+\.?\s*</strong>\s*', qhtml)
+    if m: qhtml = qhtml.replace(m.group(0), '', 1)
+    # số câu in = số trong bảng đáp án (bộ đếm chung của bài), không dùng số 'Câu N' của web — web đánh lại từ 1
+    # theo từng mục nên một bài có nhiều 'CÂU 1' mà bảng đáp án lại ghi số khác (thầy báo 12/11/2026)
+    tag = 'DỰ ĐOÁN' if 'Dự đoán' in label_plain and not m else 'CÂU'
     sub = re.sub(r'^[^\wÀ-ỹ]*', '', label_plain)
     opts, correct = [], []
     for lab in quiz.find_all('label', class_='tl-opt'):
@@ -236,16 +297,19 @@ def conv_quiz(box, keys):
         opts.append((mm.group(1), mm.group(2).strip()))
         if 'tl-ok' in lab.get('class', []): correct.append(mm.group(1))
     fb_ok = quiz.find(class_='tl-fb--ok'); fb_no = quiz.find(class_='tl-fb--no')
-    n = keys.add(kind='quiz', tag=tag, sub=sub, letter=''.join(correct),
-                 ok=fb_ok.decode_contents() if fb_ok else '', no=fb_no.decode_contents() if fb_no else '')
-    why = f'<div class="q-why">Vì sao em chọn vậy?</div>{dl(1)}' if tag == 'DỰ ĐOÁN' else ''
+    n = keys.counter + 1
+    tag = f'{tag} {n}'
+    keys.add(kind='quiz', tag=tag, sub=sub, letter=''.join(correct),
+             ok=fb_ok.decode_contents() if fb_ok else '', no=fb_no.decode_contents() if fb_no else '')
+    why = f'<div class="q-why">Vì sao em chọn vậy?</div>{dl(1)}' if tag.startswith('DỰ ĐOÁN') else ''
+    hint = ''.join('<div class="q-hint"><b>Đối chiếu sau khi chọn:</b> ' + re.sub(r'^\s*(?:⚠|<span class="ico[^"]*">.*?</span>)\s*', '', e.decode_contents(), flags=re.S) + '</div>' for e in hints)
     long_opts = any(len(re.sub(r'<[^>]+>|\$[^$]*\$', 'x', o[1])) > 34 for o in opts)
     lis = ''.join(f'<li><span class="ob">{l}</span><span class="ot">{t}</span></li>' for l, t in opts)
     ol = f'<ol class="opts {"long" if long_opts else "short"}">{lis}</ol>'
     return (f'<div class="quiz"><div class="q-h"><span class="q-tag">{tag}</span><span class="q-sub">{sub}</span></div>'
-            f'<div class="q-t">{qhtml}</div>{ol}'
+            f'<div class="q-t">{qhtml}</div>{ol}{hint}'
             f'{why}<div class="q-f"><span>Em chọn: <span class="blank"></span></span>'
-            f'<span class="q-k">đáp án số <b>{n}</b> · QR cuối bài</span></div></div>')
+            f'<span class="q-k">đáp án: bảng cuối sách</span></div></div>')
 
 
 def conv_think(box, keys):
@@ -263,6 +327,17 @@ def conv_think(box, keys):
         lab_html = label.decode_contents(); lab_plain = plain(label)
         label.extract()
     ctx = 'trabai' if 'Trả bài' in lab_plain else ''
+    tail = ''
+    if not ctx:
+        # 'Nhận xét:'/'Gợi ý:'/'Kết luận:' in sẵn ngay dưới câu hỏi đọc số liệu = lộ đáp án → đưa lên web, chừa dòng viết
+        for p in box.find_all('p'):
+            st = p.find('strong')
+            if st and p.contents and p.contents[0] is st and re.match(r'^\s*(Nhận xét|Gợi ý|Kết luận|Trả lời)\s*:?\s*$', plain(st)):
+                q = ' '.join(plain(x) for x in box.find_all('p') if x is not p and plain(x))[:160]
+                n = keys.add(kind='selfq', q=q or plain(st), body=str(p), tag=plain(st).rstrip(': '))
+                p.extract()
+                tail += (f'<div class="sq-w"><span class="sq-n">{n}</span><span>Em ghi nhận xét:</span></div>{dl(2)}'
+                         f'<div class="sq-k">{plain(st).rstrip(": ")} mẫu: số {n}, quét mã QR cuối bài</div>')
     for det in box.find_all('details'):
         det.replace_with(frag(conv_details(det, keys, ctx)))
     cls = 'think trabai' if ctx else 'think'
@@ -271,10 +346,10 @@ def conv_think(box, keys):
     extra = ''
     if 'Điền bước' in lab_plain:
         inner = re.sub(r'\?', '<span class="blank wide"></span>', inner) if False else inner
-    return f'<div class="{cls}"><div class="th-h">{lab_html}</div>{inner}</div>'
+    return f'<div class="{cls}"><div class="th-h">{lab_html}</div>{inner}{tail}</div>'
 
 
-def conv_exp(box):
+def conv_exp(box, keys=None):
     label = box.find('p', class_='tl-label')
     lab_html = label.decode_contents(); label.extract()
     steps_html = ''
@@ -290,17 +365,19 @@ def conv_exp(box):
                 rows.append(f'<div class="step"><div class="st-l">·</div><div class="st-b">{li.decode_contents()}</div></div>')
         steps_html = ''.join(rows); ol.extract()
     rest = box.decode_contents()
+    if keys is not None and (box.find('div', class_='tl-box') or box.find('details')): rest = final_pass(rest, keys)
     sim = '<span class="simtag">▶ có mô phỏng trên web</span>' if box.get('data-exp') else ''
     return (f'<div class="exp"><div class="exp-h"><span>{lab_html}</span>{sim}</div>{steps_html}{rest}'
             f'<div class="exp-w"><span>Số liệu / điều em quan sát:</span>{timer()}{dl(2)}</div></div>')
 
 
-def conv_box(box):
+def conv_box(box, keys=None):
     cls = box.get('class', [])
     label = box.find('p', class_='tl-label')
     lab_html = label.decode_contents() if label else ''
     if label: label.extract()
     inner = box.decode_contents()
+    if keys is not None and (box.find('div', class_='tl-box') or box.find('details')): inner = final_pass(inner, keys)
     if 'tl-box--rule' in cls and 'Đề bài' not in lab_html:
         return f'<div class="takeaway"><div class="tk-h">{lab_html}</div>{inner}</div>'
     return f'<div class="problem"><div class="pb-h">{lab_html}</div>{inner}</div>'
@@ -315,7 +392,7 @@ def gnote(label, n):
     return f'<div class="gnote"><div class="gn-l">{label}</div>{dl(n)}</div>'
 
 
-def conv_figure(fig):
+def conv_figure(fig, keep=False):
     cap = fig.find('figcaption')
     for b in fig.find_all('button'): b.extract()
     simtag = ''
@@ -327,7 +404,7 @@ def conv_figure(fig):
         c = re.sub(r'\s*[\(（]chạy nhanh[^)）]*[\)）]', '', c)
         c = re.sub(r'\bMô phỏng:', 'Mô phỏng (xem chuyển động trên web):', c)
         cap.clear(); cap.append(frag(c))
-    if simtag and not keep_sim_fig(plain(cap) if cap else ''):
+    if simtag and not keep and not keep_sim_fig(plain(cap) if cap else ''):
         return sim_line(cap.decode_contents() if cap else '')
     web = web_note() if simtag else ''
     return f'<figure class="fig">{simtag}{fig.decode_contents()}{web}</figure>'
@@ -337,6 +414,23 @@ def conv_figure(fig):
 # giữ chú thích thành MỘT dòng "▶ Hình N (mô phỏng trên web): …" để số hình và kết luận không mất. Trừ đồ thị/số liệu đo.
 KEEP_SIM_RE = re.compile(r'đồ thị|điểm đo|số liệu|tỉ lệ xích|độ lệch|bảng', re.I)
 def keep_sim_fig(cap_txt): return bool(KEEP_SIM_RE.search(cap_txt))
+REF_RE = re.compile(r'hình (?:dưới|bên|sau)|dưới đây|như hình|(?:quan sát|nhìn|xem) hình|\(hình', re.I)
+
+
+def fig_needed(fig, prev, reftxt):
+    """Hình mô phỏng vẫn in khi bài cần nhìn hình (thầy báo 12/11/2026, tr.36, 49–54, 62–67… sách L10 Ch.3):
+    số hình được nhắc trong chữ ngoài chú thích của chính nó ('Hình 4', '(Hình 2c)'); đoạn ngay trước chỉ vào hình
+    ('hình dưới', 'dưới đây'); hoặc hình bố trí đi liền sau khung thí nghiệm."""
+    if fig.find('img'): return True   # ảnh chụp/hình OpenStax: tĩnh, in được; chú thích 'Nhãn trong hình' đi kèm
+    cap = fig.find('figcaption'); ct = plain(cap) if cap else ''
+    m = re.match(r'\s*Hình\s*(\d+)', ct)
+    if m and re.search(rf'[Hh]ình\s*{m.group(1)}(?!\d)', reftxt): return True
+    if re.match(r'\s*(?:Hình\s*\d+\.?\s*)?Bố trí', ct): return True
+    if prev is None: return False
+    if 'tl-box--exp' in (prev.get('class') or []): return True
+    # hình đi liền sau một đề bài ('Tìm…', 'Tính…', '…bao nhiêu?') là hình của đề
+    if 'tl-box' in (prev.get('class') or []) and re.search(r'\b(?:Tìm|Tính)\b|bao nhiêu', plain(prev)): return True
+    return bool(REF_RE.search(plain(prev)))
 def sim_line(cap_html):
     c = re.sub(r'^\s*(?:<[^>]+>\s*)*', '', cap_html)
     m = re.match(r'(Hình\s*\d+)\.?\s*', re.sub(r'<[^>]+>', '', cap_html).strip())
@@ -391,9 +485,9 @@ def final_pass(body, keys):
         det = None if el else soup.find('details')
         if el is not None:
             cls = el.get('class', [])
-            if 'tl-box--exp' in cls: new = conv_exp(el)
+            if 'tl-box--exp' in cls: new = conv_exp(el, keys)
             elif 'tl-box--think' in cls: new = conv_quiz(el, keys) if el.find('div', class_='tl-quiz') else conv_think(el, keys)
-            else: new = conv_box(el)
+            else: new = conv_box(el, keys)
             el.replace_with(frag(new))
         elif det is not None:
             det.replace_with(frag(conv_details(det, keys)))
@@ -432,6 +526,81 @@ def sim_one_frame(html):
     return ''.join(out) + html[pos:]
 
 
+def web_only_text(html):
+    """Chữ chỉ có nghĩa trên web: nút bấm, mục mở-ra, số chú thích hình H1/H2 (giấy không có liên kết), chú giải
+    màu 'Cam/Xanh' (bản in đen–trắng: cam → nét đứt đậm, xanh → nét xám; xem bw.STROKE)."""
+    html = re.sub(r'(?:<br\s*/?>\s*)?Sai câu nào thì (?:mở|xem)\s*(?:<strong>)?\s*Nhắc nhanh\s*(?:</strong>)?\s*(?:ngay )?(?:dưới|bên dưới)\.?', '', html)
+    html = html.replace('(mục Bấm xem)', '(mục mở rộng)')
+    html = re.sub(r'<sup class="tl-fn"><a href="#tl-fn-h\d+">[^<]*</a></sup>', '', html)
+    # chú thích số: 'km/s<sup>1</sup>' bị đọc thành 'km/s¹'/'s²' → in [1] cùng dòng
+    html = re.sub(r'<sup class="tl-fn"><a href="#tl-fn-(\d+)">[^<]*</a></sup>', r'<span class="fnref">[\1]</span>', html)
+    def fns(m):
+        out = []
+        for li in re.finditer(r'<li id="tl-fn-(h?)(\d+)">(.*?)</li>', m.group(1), re.S):
+            lab = '' if li.group(1) else f'<b>[{li.group(2)}]</b> '
+            out.append(f'<p class="fns">{lab}{li.group(3).strip()}</p>')
+        return ''.join(out)
+    html = re.sub(r'<ol class="tl-fns">(.*?)</ol>', fns, html, flags=re.S)
+    html = re.sub(r'●\s*Cam\s*:', '- - Nét đứt:', html)
+    html = re.sub(r'●\s*Xanh\s*:', '— Nét xám:', html)
+    return html
+
+
+def tex_key(t):
+    return re.sub(r'\\[dt]frac', r'\\frac', re.sub(r'\s+|\\[,;: !]', '', t))
+
+
+NO_REPEAT_SKIP = {'rv-b', 'q-t', 'opts', 'think', 'selfq', 'problem', 'quiz', 'gnote'}
+
+
+def no_repeat_blanks(body, keys):
+    """Công thức đã đục thành ô điền mà in lại nguyên văn ở chỗ khác (thẻ công thức .tl-fx ngay dưới khung GHI NHỚ,
+    đoạn văn mục II) là lộ đáp án (tr.10, 38, 39, 61, 105, 131 sách L10 Ch.3) → chỗ in lại thành ô cùng số.
+    Không đụng lời giải mẫu, câu hỏi, phương án (ở đó công thức là dữ kiện)."""
+    if not keys.formulas: return body
+    table = {}
+    for i, f in enumerate(keys.formulas, 1): table.setdefault(tex_key(f['tex']), (i, f['tex']))
+    soup = soup_of(body)
+    for t in list(soup.find_all(string=re.compile(r'\$'))):
+        if isinstance(t, Comment): continue
+        if any(NO_REPEAT_SKIP & set(p.get('class') or []) for p in t.parents if isinstance(p, Tag)): continue
+        txt, marks = str(t), []
+        def mark(html):
+            marks.append(html); return f'\x00{len(marks) - 1}\x00'
+        def disp(m):
+            hit = table.get(tex_key(m.group(1)))
+            return mark(f'<span class="fb-disp"><i class="fbn">{hit[0]}</i></span>') if hit else m.group(0)
+        def inl(m):
+            hit = table.get(tex_key(m.group(1)))
+            return mark(f'<span class="fb" style="min-width:{fb_width(hit[1])}mm"><i class="fbn">{hit[0]}</i></span>') if hit else m.group(0)
+        new = re.sub(r'\$\$(.+?)\$\$', disp, txt, flags=re.S)
+        new = re.sub(r'(?<!\$)\$([^$\n]+?)\$(?!\$)', inl, new)
+        if not marks: continue
+        new = re.sub(r'\x00(\d+)\x00', lambda m: marks[int(m.group(1))], htmllib.escape(new, quote=False))
+        t.replace_with(frag(new))
+    return str(soup)
+
+
+def keep_heads(body):
+    """Tiêu đề mục (h3/h4) không được đứng trơ cuối trang: gói tiêu đề + khối ngay sau (và đoạn tl-claim/lead nếu có)
+    vào div.keepw {break-inside:avoid}. Khối sau quá dài (> ~700 ký tự hoặc có hình) thì chỉ gói phần dẫn ngắn."""
+    soup = soup_of(body)
+    for h in list(soup.find_all(['h3', 'h4'], recursive=False)):
+        grp = [h]; nx = h.find_next_sibling()
+        while nx is not None and len(grp) < 3:
+            if nx.name in ('h3', 'h4') or 'tiet' in ' '.join(nx.get('class') or []): break
+            small = len(nx.get_text()) < 700 and not nx.find('figure') and nx.name != 'figure' and '<!--SVG' not in str(nx)
+            if not small: break
+            grp.append(nx)
+            if not (nx.name == 'p' and set(nx.get('class') or []) & {'tl-claim', 'lead-p'}): break
+            nx = nx.find_next_sibling()
+        if len(grp) < 2: continue
+        w = soup.new_tag('div'); w['class'] = ['keepw']
+        h.insert_before(w)
+        for g in grp: w.append(g.extract())
+    return str(soup)
+
+
 def convert_theory(raw, lid, keys, marks=None):
     marks = marks or {}
     html = raw
@@ -442,6 +611,7 @@ def convert_theory(raw, lid, keys, marks=None):
                   '<p class="conf">Em chắc bao nhiêu? <span class="cb"></span> Chắc &nbsp; <span class="cb"></span> Không chắc</p>',
                   html, flags=re.S)
     html = re.sub(r'<!--.*?-->', '', html, flags=re.S)
+    html = web_only_text(html)
     # video chỉ chiếu trên lớp: iframe không in được → một dòng nhắc + giữ câu "Nhìn vào" để HS ghi
     html = re.sub(r'<div class="tl-box tl-box--video">\s*<p class="tl-label">[^<]*?:\s*([^<]*)</p>.*?</div>\s*(<p><strong>Nhìn vào:.*?</p>)\s*</div>',
                   r'<p class="vidnote"><b>▶ Video thầy chiếu trên lớp:</b> \1.</p>\2', html, flags=re.S)
@@ -460,6 +630,7 @@ def convert_theory(raw, lid, keys, marks=None):
                   r'<p class="vidnote"><b>▶ Mô phỏng thầy chiếu trên lớp:</b> \1.</p>', html, flags=re.S)
     html = re.sub(r'<iframe[^>]*>\s*</iframe>', '<p class="vidnote"><b>▶ Mô phỏng thầy chiếu trên lớp.</b></p>', html, flags=re.S)
     html = bw.to_print(html)
+    html = re.sub(r'<span class="ico">(?=<svg[^>]*><path d="M12 3l10 18H2L12 3z")', '<span class="ico ico-warn">', html)   # ⚠: nhận gợi ý quiz sau protect_svgs
     html, store = protect_svgs(html)
     soup = soup_of(html)
     # mục tiêu
@@ -488,6 +659,8 @@ def convert_theory(raw, lid, keys, marks=None):
     out = []
     roman = ''
     anh = list(SACH.get('anh_that', {}).get(str(lid), []))
+    reftxt = re.sub(r'<[^>]+>', ' ', re.sub(r'<figcaption.*?</figcaption>', '', str(soup), flags=re.S))
+    prev = None
     for el in list(soup.children):
         if isinstance(el, NavigableString):
             if str(el).strip(): out.append(str(el))
@@ -502,7 +675,7 @@ def convert_theory(raw, lid, keys, marks=None):
             m = re.match(r'\s*(\d+)\.', el.get_text())
             keys.where = f'{roman}.{m.group(1)}' if m and roman else roman
         elif name == 'figure':
-            out.append(conv_figure(el))
+            out.append(conv_figure(el, fig_needed(el, prev, reftxt)))
         elif name == 'div' and 'table-scroll' in cls:
             tb = el.find('table')
             is_data = 'tl-table--data' in tb.get('class', [])
@@ -516,21 +689,25 @@ def convert_theory(raw, lid, keys, marks=None):
         elif name in ('p', 'ul', 'ol') and roman == 'II':
             out.append(blank_math(str(el), keys, 'body'))
         elif name == 'div' and 'tl-box' in cls:
-            if 'tl-box--exp' in cls: out.append(conv_exp(el))
+            if 'tl-box--exp' in cls: out.append(conv_exp(el, keys))
             elif 'tl-box--think' in cls:
                 out.append(conv_quiz(el, keys) if el.find('div', class_='tl-quiz') else conv_think(el, keys))
-            else: out.append(conv_box(el))
+            else: out.append(conv_box(el, keys))
         elif name == 'details':
             out.append(conv_details(el, keys))
         elif name == 'table':
             el['class'] = ['tbl']; out.append(str(el))
+        elif name == 'div' and (el.find('div', class_='tl-box') or el.find('details')):
+            out.append(final_pass(str(el), keys))   # khung Bẫy (.tl-trap)… chứa câu hỏi: chuyển tại chỗ để giữ thứ tự số
         else:
             out.append(str(el))
         if anh: anh = photos_after(el, anh, out)
+        if isinstance(el, Tag) and name != 'figure': prev = el
     if roman and f'muc:{roman}' in marks: out.append(tiet_mark(marks[f'muc:{roman}']))
     for a in anh: print(f'! ảnh thực tế bài {lid}: không thấy chỗ neo "{a["sau"]}"')
     body = final_pass('\n'.join(out), keys)
     body = re.sub(r'(</h3>\s*)<p>', r'\1<p class="lead-p">', body, count=1)
+    body = keep_heads(no_repeat_blanks(body, keys))
     body = restore_svgs(body, store)
     return body, obj
 
@@ -593,7 +770,73 @@ def similar_to(x, bt, main):
     return 0
 
 
-GRAPH_RE = re.compile(r'đồ thị|hình (?:vẽ|bên|dưới|trên)|như hình', re.I)
+GRAPH_RE = re.compile(r'đồ thị|hình (?:vẽ|bên|dưới|trên|sau)|như hình|[Hh]ình\s*\d|\(hình', re.I)
+
+
+def sol_height(sol_html):
+    """Chiều cao ô 'Lời giải — ghi cùng thầy cô' theo lời giải mẫu: mỗi bước = 1 dòng tiêu đề + 1 dòng mỗi công thức
+    hiển thị ($$…$$), cộng dòng đáp số; ~6,5 mm/dòng viết tay. Trước 12/11/2026 cố định 84 mm cho mọi Dạng."""
+    t = sol_html or ''
+    steps = re.findall(r'<div class="bt-step">(.*?)(?=<div class="bt-step">|<div class="bt-final">|$)', t, re.S)
+    if not steps: return 84
+    n = sum(1 + max(1, len(re.findall(r'\$\$.+?\$\$', st, re.S))) for st in steps) + 1
+    return max(40, min(120, round(n * 6.5 + 10)))
+
+
+def cong_cu_figs(lid, bt):
+    """'Hình dưới đề' của Dạng (cong_cu, lớp 0 = chỉ dữ kiện đề) dựng sẵn thành SVG bằng book/hinh-de.tsx.
+    cache không có cong_cu → lấy ở scripts/data/bai-tap-mau/<lid>.json, chỉ khi đề trùng khớp bản đã đăng.
+    Trả {chỉ số Dạng: svg}. Đề nói '(hình dưới)' mà sách không có hình thì HS không làm được (bài 17, 5 Dạng)."""
+    src = REPO / f'scripts/data/bai-tap-mau/{lid}.json'
+    if not bt or not src.exists(): return {}
+    try: repo = json.loads(src.read_text()).get('dang_bai') or []
+    except Exception: return {}
+    want = {}
+    for k, x in enumerate(bt['dang_bai'], 1):
+        if k > len(repo) or not repo[k - 1].get('cong_cu'): continue
+        if repo[k - 1].get('problem_html') != x.get('problem_html'): continue
+        txt = re.sub(r'<[^>]+>', '', re.sub(r'<figure.*?</figure>', '', x['problem_html'], flags=re.S))
+        if '<figure' in x['problem_html'] or '<svg' in x['problem_html'] or not GRAPH_RE.search(txt): continue
+        want[str(k)] = repo[k - 1]['cong_cu']
+    if not want: return {}
+    tsx = next((p for p in (REPO / 'node_modules/.bin/tsx', Path('/Users/MAC/Projects/thachlab/node_modules/.bin/tsx')) if p.exists()), None)
+    if not tsx: print(f'! bài {lid}: không có tsx, bỏ hình dưới đề'); return {}
+    tmp = SRC / f'.cong-cu-{lid}.json'
+    tmp.write_text(json.dumps(want, ensure_ascii=False))
+    try:
+        r = subprocess.run([str(tsx), str(ROOT / 'hinh-de.tsx'), str(tmp)], cwd=REPO, capture_output=True, text=True, timeout=180)
+        data = json.loads(r.stdout) if not r.returncode else None
+    except (subprocess.TimeoutExpired, ValueError) as e:
+        data = None; r = None; print(f'! bài {lid}: dựng hình dưới đề lỗi', e)
+    finally:
+        tmp.unlink(missing_ok=True)
+    if not isinstance(data, dict):
+        if r is not None: print(f'! bài {lid}: dựng hình dưới đề lỗi', r.stderr[-300:])
+        return {}
+    out = {}
+    for k, svg in data.items():
+        if not svg: continue
+        vb = re.search(r'viewBox="([^"]+)"', svg); fs = [f for f in map(float, re.findall(r'font-size="([\d.]+)"', svg)) if f > 0]
+        w = 70
+        try:
+            if vb and fs:   # chữ hình ≈ 9 pt như svg_mm
+                w = round(min(max(float(re.split(r'[\s,]+', vb.group(1).strip())[2]) * 3.17 / min(fs), 45), 110), 1)
+        except (IndexError, ValueError): pass
+        svg = re.sub(r'<svg\b', f'<svg data-w="{w}"', svg, count=1)
+        if re.search(r'<svg\b[^>]*\bstyle="', svg): svg = re.sub(r'(<svg\b[^>]*\bstyle=")', rf'\1width:{w}mm;', svg, count=1)
+        else: svg = svg.replace('<svg data-w', f'<svg style="width:{w}mm" data-w', 1)
+        svg = svg.replace('var(--cc-halo)', '#fff')
+        fl = f' fl" style="width:{w + 5}mm' if w <= 100 else ''
+        out[int(k)] = f'<figure class="fig fig-cc{fl}">{svg}</figure>'
+    return out
+
+
+def de_dau(prob):
+    """Nhãn "Đề bài" dính với đoạn đầu của đề (keepw) — không để nhãn mồ côi ở đáy trang (12/11/2026)."""
+    m = re.match(r'\s*(<(p|div|ol|ul)\b[^>]*>.*?</\2>)', prob, re.S)
+    lab = '<div class="de-l">Đề bài</div>'
+    if not m or '<figure' in m.group(1) or len(m.group(1)) > 1500: return lab + prob
+    return f'<div class="keepw">{lab}{m.group(1)}</div>' + prob[m.end():]
 
 
 def render_bt(bt, lid, keys, marks=None):
@@ -602,18 +845,20 @@ def render_bt(bt, lid, keys, marks=None):
     marks = marks or {}
     main = dang_chung(lid, len(bt['dang_bai']))
     out = []
+    if lid not in CONG_CU: CONG_CU[lid] = cong_cu_figs(lid, bt)
+    ccf = CONG_CU[lid]
     for k in main:
         x = bt['dang_bai'][k - 1]
         num, stars, lvl_name, title = dang_parts(x, k)
-        prob = clean_fig_caption_bt(x['problem_html'])
+        prob = clean_fig_caption_bt(x['problem_html']) + ccf.get(k, '')
         ana = re.sub(r'<figure class="fig".*?</figure>|<p class="simline">.*?</p>', '', clean_fig_caption_bt(x['analysis_html']), flags=re.S)
         ana = blank_table(ana)
         ana = re.sub(r'<p>Mỗi câu của đề:.*?</p>', '<p>Mỗi câu của đề cho dữ liệu gì, gọi kiến thức nào? Điền vào hai cột bên phải. Hàng có ⚠ là <b>điều kiện áp dụng</b>.</p>', ana, flags=re.S)
         out.append(f'''<article class="dang" data-neo="dang:{k}">
 <div class="dang-top"><header class="dang-h"><span class="dang-n">{num}</span><span class="lvl">{stars} {lvl_name}</span><h3>{title}</h3></header>
-<div class="de"><div class="de-l">Đề bài</div>{prob}</div></div>
+<div class="de">{de_dau(prob)}</div></div>
 <div class="pt"><div class="pt-l">Phân tích đề — em tự điền</div>{timer()}{ana}</div>
-<div class="solbox"><div class="sol-l">Lời giải — ghi cùng thầy cô</div>{timer()}</div>
+<div class="solbox" style="height:{sol_height(x.get('solution_html'))}mm"><div class="sol-l">Lời giải — ghi cùng thầy cô</div>{timer()}</div>
 </article>''')
         if f'dang:{k}' in marks: out.append(tiet_mark(marks[f'dang:{k}']))
     if 'bai-tap-mau' in marks: out.append(tiet_mark(marks['bai-tap-mau']))
@@ -628,7 +873,7 @@ def render_luyen_them(bt, lid, keys, main):
         for k, x in enumerate(bt['dang_bai'], 1):
             if k in main: continue
             num, stars, lvl_name, title = dang_parts(x, k)
-            prob = clean_fig_caption_bt(x['problem_html'])
+            prob = clean_fig_caption_bt(x['problem_html']) + (CONG_CU[lid] if lid in CONG_CU else CONG_CU.setdefault(lid, cong_cu_figs(lid, bt))).get(k, '')
             prob = re.sub(r'<p class="simline">.*?</p>', '', prob, flags=re.S)
             txt = re.sub(r'<figure.*?</figure>', '', prob, flags=re.S)
             if GRAPH_RE.search(re.sub(r'<[^>]+>', '', txt)):
@@ -774,6 +1019,7 @@ def render_tuluan(tl, lid, keys):
         return ''
     html = tl['body_html']
     html = bw.to_print(html)
+    html = re.sub(r'<span class="ico">(?=<svg[^>]*><path d="M12 3l10 18H2L12 3z")', '<span class="ico ico-warn">', html)   # ⚠: nhận gợi ý quiz sau protect_svgs
     html, store = protect_svgs(html)
     soup = soup_of(html)
     items, cur = [], None
@@ -932,7 +1178,8 @@ def answers_data(lid):
             if k['kind'] not in ('quiz', 'selfq', 'fill', 'thuthach'): continue
             items.append({'n': k['n'], 'kind': k['kind'], 'tag': (k.get('tag') or '').capitalize() if k['kind'] == 'quiz' else k.get('tag', ''),
                           'where': k.get('where', ''), 'letter': k.get('letter', ''), 'q': k.get('q', ''),
-                          'ok': k.get('ok', ''), 'no': k.get('no', ''), 'body': k.get('body', '')})
+                          'ok': k.get('ok', ''), 'no': k.get('no', ''), 'body': k.get('body', ''),
+                          **({'dapSo': k['dapSo']} if k.get('dapSo') else {})})
         worked = []
         bt = L['bt'] or {'dang_bai': []}
         main = dang_chung(lid, len(bt['dang_bai']))

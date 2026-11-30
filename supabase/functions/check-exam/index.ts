@@ -1,7 +1,8 @@
 // AI (Claude, API trên console.anthropic.com) kiểm đề trước khi đăng: với từng câu trắc nghiệm/đúng–sai/
 // trả lời ngắn, tự giải rồi đối chiếu với đáp án đã đánh dấu và lời giải; báo câu nghi sai đáp án, sai
 // đơn vị/số liệu, lời giải mâu thuẫn, đề thiếu dữ kiện, lỗi chính tả/ký hiệu. Kết quả chỉ là GỢI Ý —
-// trang không tự sửa câu nào, giáo viên đọc rồi quyết định.
+// trang không tự sửa câu nào, giáo viên đọc rồi quyết định. Hình của câu (đồ thị, sơ đồ) gửi kèm dạng
+// khối image ngay sau chữ của câu đó (services/ai-check-images.ts vẽ lại SVG thành PNG trong trình duyệt).
 //
 // Gọi thẳng REST /v1/messages (không dùng SDK) để Edge Function không kéo thêm phụ thuộc npm, giống
 // classify-questions. Thinking luôn bật trên các model 5.x (không gửi `thinking`, không gửi temperature);
@@ -29,9 +30,38 @@ const MAX_ITEMS = 30;
 const VERDICTS = ["ok", "nghi_ngo", "loi"] as const;
 type Verdict = (typeof VERDICTS)[number];
 
+type ImageIn = { mediaType: string; data: string } | { url: string };
 interface Item {
   index: number;
   text: string;
+  images?: ImageIn[];
+}
+
+// Hình kèm câu (trang quản trị vẽ lại thành PNG/JPEG trong trình duyệt; ảnh không vẽ được thì gửi URL https).
+const MAX_IMAGES = 20; // mỗi lượt gọi
+const MAX_IMAGE_B64 = 1_500_000;
+const IMAGE_TYPES = ["image/png", "image/jpeg", "image/gif", "image/webp"];
+type ImageBlock = {
+  type: "image";
+  source: { type: "base64"; media_type: string; data: string } | { type: "url"; url: string };
+};
+function imageBlock(img: unknown): ImageBlock | null {
+  if (!img || typeof img !== "object") return null;
+  const o = img as Record<string, unknown>;
+  if (typeof o.url === "string" && /^https:\/\//i.test(o.url) && o.url.length < 2000) {
+    return { type: "image", source: { type: "url", url: o.url } };
+  }
+  if (
+    typeof o.mediaType === "string" &&
+    IMAGE_TYPES.includes(o.mediaType) &&
+    typeof o.data === "string" &&
+    o.data.length > 0 &&
+    o.data.length <= MAX_IMAGE_B64 &&
+    /^[A-Za-z0-9+/=]+$/.test(o.data)
+  ) {
+    return { type: "image", source: { type: "base64", media_type: o.mediaType, data: o.data } };
+  }
+  return null;
 }
 interface Fix {
   question: string;
@@ -111,7 +141,18 @@ Deno.serve(async (req) => {
   const model = Deno.env.get("CHECK_EXAM_MODEL") || DEFAULT_MODEL;
   const effort = Deno.env.get("CHECK_EXAM_EFFORT") || "medium";
 
-  const itemList = items.map((it) => `--- Câu (index=${it.index}) ---\n${it.text}`).join("\n\n");
+  // Mỗi câu: khối chữ rồi các khối hình của chính câu đó (theo thứ tự xuất hiện).
+  let imageBudget = MAX_IMAGES;
+  const itemBlocks: ({ type: "text"; text: string } | ImageBlock)[] = [];
+  for (const it of items) {
+    const imgs = (Array.isArray(it.images) ? it.images : [])
+      .map(imageBlock)
+      .filter((b): b is ImageBlock => b !== null)
+      .slice(0, Math.max(0, imageBudget));
+    imageBudget -= imgs.length;
+    const note = imgs.length > 0 ? `\n(Kèm ${imgs.length} hình của câu này ngay bên dưới.)` : "";
+    itemBlocks.push({ type: "text", text: `--- Câu (index=${it.index}) ---\n${it.text}${note}` }, ...imgs);
+  }
   const prompt =
     "Kiểm từng câu hỏi Vật lý THPT dưới đây. Với mỗi câu: tự giải độc lập (không tin đáp án đã đánh dấu), " +
     "rồi đối chiếu với đáp án đã đánh dấu và lời giải. Đánh giá `verdict`: " +
@@ -124,8 +165,9 @@ Deno.serve(async (req) => {
     "`options` = đủ 4 phương án A–D đã sửa (trắc nghiệm) hoặc []; `answer` = chữ cái đáp án đúng \"A\"–\"D\" (trắc nghiệm) " +
     "hoặc đáp án số ≤4 ký tự dùng dấu phẩy thập phân (trả lời ngắn) hoặc \"\"; `statements` = đủ 4 ý a–d với `answer` đúng/sai (đúng–sai) hoặc []; " +
     "`explanation` = lời giải ngắn, khớp đáp án đã sửa, hoặc \"\". Câu ok thì mọi trường fix để rỗng. " +
-    "Không tự đổi ý nghĩa đề; nếu đề mơ hồ/thiếu dữ kiện mà không đoán chắc được thì để fix rỗng và nói rõ trong note.\n\n" +
-    itemList;
+    "Không tự đổi ý nghĩa đề; nếu đề mơ hồ/thiếu dữ kiện mà không đoán chắc được thì để fix rỗng và nói rõ trong note. " +
+    "\"[có hình]\" đánh dấu chỗ đặt hình: nếu câu có hình kèm ngay sau đoạn chữ thì đọc số liệu trên hình để giải, " +
+    "KHÔNG được nói \"không thấy hình\"; chỉ khi câu có \"[có hình]\" mà không kèm hình nào mới được ghi là không xem được hình.";
 
   const schema = {
     type: "object",
@@ -184,7 +226,7 @@ Deno.serve(async (req) => {
         output_config: { effort, format: { type: "json_schema", schema } },
         system:
           "Bạn là giáo viên Vật lý THPT kiểm đề trước khi đăng. Trả về đúng JSON theo schema, mỗi câu một mục.",
-        messages: [{ role: "user", content: prompt }],
+        messages: [{ role: "user", content: [{ type: "text", text: prompt }, ...itemBlocks] }],
       }),
     });
     if (!res.ok) {
