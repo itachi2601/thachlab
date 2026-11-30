@@ -148,9 +148,9 @@ def cut_line(s):
     for xa, xb in ((X1 - RL - 13, X1 - RL - 6), (X2 + RN + 6, X2 + RN + 13)):
         s.line(xa, YP, xb, YP, 1.0)
         xo = (xa + xb) / 2
-        s.line(xo, YP, xo, YP - 8, TN)
-        s.arrow(xo, YP - 8, 0, -1, 3.2, 0.8)
-        s.text(xo + (-3.5 if xo < X1 else 3.5), YP - 6, "A", 5)
+        s.line(xo, YP + 9, xo, YP + 0.5, TN)          # dau mui ten cham giua net cat
+        s.arrow(xo, YP + 0.5, 0, -1, 3.2, 0.8)
+        s.text(xo + (-3.5 if xo < X1 else 3.5), YP + 8, "A", 5)
 
 
 def disc_hatch(s, cx, cy, r):
@@ -184,11 +184,12 @@ def ban_ve_chi_tiet(kl):
            tolr=("+0,018", "0"))
     # ten mat
     s.face_label(108, Z(-9), "A", 113, Z(0))
-    s.face_label(X1 + RL + 10, Z(HL + 7), "B", X1 + rL(HL) - 3, Z(HL))
+    s.face_label(X1 + RL + 10, Z(HL + 11), "B", X1 + rL(HL) - 3, Z(HL))
     s.face_label(X2 + RN + 10, Z(HN + 7), "C", X2 + rN(HN) - 3, Z(HN))
     # nham
-    s.rough(X1 - 15, Z(HL), "Ra 3,2", shelf=11)
-    s.rough(X2 - 10, Z(HN), "Ra 3,2", shelf=11)
+    # mat dau B, C chi phay tho Rz 40, ghi thang tren mat (nham chung cua chi tiet ren la khong gia cong)
+    s.rough(X1 - 15, Z(HL), "Rz 40")
+    s.rough(X2 - 10, Z(HN), "Rz 40")
     s.rough_leader(X1 - RL + 5, Z(0), X1 - RL + 1, Z(-14), -1, "Ra 1,6")
     # --- hinh chieu bang ---
     plan_outline(s, TK)
@@ -265,7 +266,7 @@ def ban_ve_long_phoi(kl):
     s.text(x0 + 1, Z(ztN) - 1, "5°", 3.2, anchor="start")
     # ten mat
     s.face_label(122, Z(zb - 9), "A", 127, Z(zb))
-    s.face_label(X1 + RL + 10, Z(ztL + 7), "B", X1 + rL(ztL) - 3, Z(ztL))
+    s.face_label(X1 + RL + 10, Z(ztL + 11), "B", X1 + rL(ztL) - 3, Z(ztL))
     s.face_label(X2 - 2, Z(ztN + 7), "C", X2 + 4, Z(ztN))
     # --- hinh chieu bang phoi ---
     disc_hatch(s, X1, YP, RH1 + CH)

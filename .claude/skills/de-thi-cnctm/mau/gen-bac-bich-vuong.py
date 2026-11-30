@@ -83,10 +83,13 @@ def cut_line(s):
         b = (CX + sg * 68 * U, CY + sg * 68 * U)
         m = (CX + sg * 64.5 * U, CY + sg * 64.5 * U)
         s.line(a[0], a[1], b[0], b[1], 1.0)
-        e = (m[0] + 8 * U, m[1] - 8 * U)
-        s.line(m[0], m[1], e[0], e[1], TN)
-        s.arrow(e[0], e[1], 1, -1, 3.2, 0.8)
-        s.text(e[0] + (3.5 if sg > 0 else -0.5), e[1] + (5.5 if sg > 0 else -1.5), "A", 5)
+        # than mui ten nam phia ngoai, dau mui ten cham giua net cat
+        e = (m[0] - 9 * U, m[1] + 9 * U)
+        t = (m[0] - 0.5 * U, m[1] + 0.5 * U)
+        s.line(e[0], e[1], t[0], t[1], TN)
+        s.arrow(t[0], t[1], 1, -1, 3.2, 0.8)
+        c = (m[0] - 5 * U + sg * 4.5 * U, m[1] + 5 * U + sg * 4.5 * U)
+        s.text(c[0], c[1] + 1.8, "A", 5)
 
 
 # =================== BAN VE CHI TIET ===================
@@ -102,16 +105,18 @@ def ban_ve_chi_tiet(kl):
     s.vdim(CY - PH, CY + PH, CX + HS + 10, "60", ext1=CX + PH + R_BH + 2.5, ext2=CX + PH + R_BH + 2.5)
     # 4 lo Ø11
     hx, hy = CX + PH, CY - PH
-    q = (hx + R_BH * U, hy - R_BH * U)
-    qe = (hx + 9, hy - 19)
+    b = math.radians(-60)                       # duong dan nghieng 60 do, huong vao tam lo
+    q = (hx + R_BH * math.cos(b), hy + R_BH * math.sin(b))
+    qe = (q[0] + 16 * math.cos(b), q[1] + 16 * math.sin(b))
     s.line(q[0], q[1], qe[0], qe[1]); s.arrow(q[0], q[1], q[0] - qe[0], q[1] - qe[1])
     s.line(qe[0], qe[1], qe[0] - 27, qe[1])
     s.text(qe[0] - 13.5, qe[1] - 0.9, "4 lỗ Ø11")
     # R8 goc duoi-trai
     gc = (CX - HS + RC, CY + HS - RC)
-    p = (gc[0] - RC * U, gc[1] + RC * U)
-    pe = (p[0] - 7, p[1] + 7)
-    s.line(p[0], p[1], pe[0], pe[1]); s.arrow(p[0], p[1], 1, -1)
+    b = math.radians(120)                       # duong dan nghieng 60 do, qua tam cung
+    p = (gc[0] + RC * math.cos(b), gc[1] + RC * math.sin(b))
+    pe = (p[0] + 9 * math.cos(b), p[1] + 9 * math.sin(b))
+    s.line(p[0], p[1], pe[0], pe[1]); s.arrow(p[0], p[1], -math.cos(b), -math.sin(b))
     s.line(pe[0], pe[1], pe[0] - 8, pe[1])
     s.text(pe[0] - 4, pe[1] - 0.9, "R8")
 
@@ -123,10 +128,11 @@ def ban_ve_chi_tiet(kl):
     s.hdim(xA, xB, y0 + RE + 9, "15", ext1=y0 + RE, ext2=y0 + RE, outside=True, tpos=xA - 6)
     s.hdim(xA, xC, y0 + RE + 19, "65", ext1=y0 + RE, ext2=y0 + R_S)
     # ranh 3x1
-    s.line(xB + 1.5, y0 + R_G + 0.5, xB + 7, y0 + R_S + 6)
-    s.arrow(xB + 1.5, y0 + R_G + 0.5, -5.5, -5.5)
-    s.line(xB + 7, y0 + R_S + 6, xB + 16, y0 + R_S + 6)
-    s.text(xB + 11.5, y0 + R_S + 5.1, "3x1")
+    gx = lean60(xB + 1.5, y0 + R_G + 0.5, xB + 7, y0 + R_S + 6)     # duong dan nghieng 60 do
+    s.line(xB + 1.5, y0 + R_G + 0.5, gx, y0 + R_S + 6)
+    s.arrow(xB + 1.5, y0 + R_G + 0.5, xB + 1.5 - gx, -(R_S + 5.5 - R_G))
+    s.line(gx, y0 + R_S + 6, gx + 9, y0 + R_S + 6)
+    s.text(gx + 4.5, y0 + R_S + 5.1, "3x1")
     # Ø32 H7, Ø50 k6
     s.vdim(y0 - R_H, y0 + R_H, xC + 10, "Ø32", ext1=xC, ext2=xC, tolr=("+0,025", "0"))
     s.vdim(y0 - R_S, y0 + R_S, xC + 24, "Ø50", ext1=xC, ext2=xC, tpos=y0 + 9, tolr=("+0,018", "+0,002"))
@@ -135,12 +141,11 @@ def ban_ve_chi_tiet(kl):
     s.face_label(xB + 11, y0 - R_S - 7, "B", xB, y0 - R_S - 3)
     s.face_label(xC + 7, y0 + R_S + 14, "C", xC, y0 + R_S - 4)
     # nham
-    s.rough(xA, y0 - RCB - 8, "Ra 3,2", rot=-90, shelf=11)                  # mat A
-    s.rough_leader(xB, y0 - RE + 2.5, xB + 14, y0 - RE + 1, 1, "Ra 1,6")       # mat B
-    s.rough_leader(xC - 12, y0 + R_S, xC - 16, y0 + R_S + 16, -1, "Ra 1,6")  # Ø50 (tien tinh)
+    # mat dau A, C chi khoa tho: theo nham chung Rz 40
+    s.rough(xB, y0 - RE + 4, "Ra 1,6", rot=90)                             # mat vai B: dat thang tren mat
+    s.rough(xC + 4, y0 - R_S, "Ra 1,6")                                    # Ø50: tren duong giong cua Ø50
     s.rough(xA + 40, y0 + R_H, "Ra 0,8")                                    # lo Ø32: tren mat lo
     s.rough_leader(xA + 4, y0 + RCB, xA + 14, y0 + R_H - 1.5, 1, "Ra 3,2")    # lo bac Ø42 (mat hep 8)
-    s.rough_leader(xC, y0 - R_H - 3.5, xC + 6, y0 - R_S - 14, 1, "Ra 3,2")  # mat C
     general_rough(s, "Rz 40")
     yckt(s, [
         "- Dung sai độ đồng tâm của mặt trụ ngoài Ø50 so với",

@@ -9,7 +9,7 @@
   - Lỗ Ø32H7 (+0,025/0), Ra 0,8: mặt làm việc, đồng thời là gốc của các yêu cầu đồng tâm, vuông góc.
   - Mặt trụ ngoài Ø50k6 (+0,018/+0,002), Ra 1,6 (tiện tinh đạt được): lắp chặt vào thân máy. Dung sai độ đồng tâm so với lỗ là 0,02 (ghi trong yêu cầu kỹ thuật).
   - Mặt vai B, Ra 1,6: mặt tì khi lắp ráp. Dung sai độ vuông góc so với lỗ là 0,02 (ghi trong yêu cầu kỹ thuật).
-  - Mặt A, mặt C, lỗ bậc Ø42: Ra 3,2. Lỗ Ø11 và các mặt còn lại: Rz 40 (ký hiệu nhám chung).
+  - Lỗ bậc Ø42: Ra 3,2. Mặt đầu A, mặt đầu C, lỗ Ø11 và các mặt còn lại: Rz 40 (ký hiệu nhám chung), chỉ cần gia công thô.
   - Bốn mặt bên bích vuông **không gia công** (giữ mặt đúc).
 - **Tên mặt dùng trong đáp án:** A là mặt đầu bích (phía lỗ bậc); B là mặt vai (phía thân); C là mặt đầu thân.
 - **Khác đề 03:** bích vuông không tiện được mặt bên, nên không kẹp bích trên mâm cặp 3 chấu; mặt cắt A-A đi theo **đường chéo** để thấy 2 lỗ Ø11.
@@ -46,7 +46,7 @@
 ### NC 1 – Tiện phía bích (chuẩn thô)
 
 - **Nội dung:**
-  1. Khỏa mặt đầu bích A, đạt 18±0,1 tính từ mặt vai thô, Ra 3,2. Cắt 2 lát: thô và bán tinh.
+  1. Khỏa mặt đầu bích A, đạt 18±0,1 tính từ mặt vai thô, Rz 40. Một lát thô.
   2. Khoét (hoặc tiện lỗ) thô Ø30 suốt chiều dài.
   3. Tiện lỗ bậc Ø42 sâu 8, Ra 3,2: thô Ø41, bán tinh Ø42.
   4. Vát mép lỗ bậc 1×45°.
@@ -61,7 +61,7 @@
 ### NC 2 – Tiện phía thân, gia công lỗ Ø32H7
 
 - **Nội dung:**
-  1. Khỏa mặt đầu thân C, đạt 65±0,1 tính từ A, Ra 3,2.
+  1. Khỏa mặt đầu thân C, đạt 65±0,1 tính từ A, Rz 40 (một lát thô).
   2. Tiện thô ngoài thân Ø51 tới sát vai.
   3. Khỏa thô mặt vai B, đạt bề dày bích 15,5.
   4. Khoét bán tinh lỗ Ø31,6.

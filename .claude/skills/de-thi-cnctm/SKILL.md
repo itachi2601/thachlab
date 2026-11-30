@@ -60,10 +60,17 @@ python3 gen.py && bash render.sh bia ban-ve-chi-tiet ban-ve-long-phoi
 Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong **YÊU CẦU KỸ THUẬT**, ví dụ: "…so với đường tâm lỗ Ø40 không quá 0,02".
 
 **Độ nhám:**
-- Đặt ký hiệu **ngay trên đường bao của mặt**, ở phía ngoài vật liệu.
-  - Mặt lỗ: đặt trên đường lỗ ở nửa dưới (`rot=0`).
-  - Mặt quá hẹp: dùng `rough_leader`, mũi tên chạm đúng mặt đó.
+- Đặt ký hiệu **trực tiếp lên đường bao của mặt**, ở phía ngoài vật liệu, không dùng đường dẫn nếu đặt thẳng được.
+  - Mặt nằm ngang phía trên, mặt lỗ ở nửa dưới: `rot=0`.
+  - Mặt đứng có phía ngoài bên phải (mặt vai B): `rot=90`; phía ngoài bên trái: `rot=-90`.
+  - Mặt trụ ngoài khi đường bao bị kích thước chiếm chỗ: đặt trên đường gióng riêng của đường kính đó (ví dụ Ø56 tại `xC + 4`).
+  - Chỉ khi mặt quá hẹp hay úp xuống mới dùng `rough_leader`.
 - Không đặt ký hiệu xoay trên đường gióng chung, vì thầy đọc nhầm sang mặt khác.
+- **Mặt đầu chỉ cần gia công thô: Rz 40, theo ký hiệu chung, không ghi riêng.** Chi tiết rèn có ký hiệu chung là "không gia công" thì ghi `Rz 40` thẳng lên mặt đầu.
+
+**Đường dẫn có mũi tên** (ký hiệu nhám, tên mặt, "4 lỗ Ø…", "3x1", R…): **nghiêng đúng 60° so với phương ngang**, đều nhau trên cả bản vẽ.
+- `rough_leader` và `face_label` tự chỉnh qua `lean60()`.
+- Đường dẫn vào lỗ hay cung tròn: đi theo hướng bán kính ở góc 60° (`math.radians(±60)` hoặc `120`).
 - Ký hiệu nhám chung ở góc trên khung tên: **`Rz 40 (√)`** (`general_rough(s, "Rz 40")`).
 - Mặt chỉ cần thô (ví dụ Ø ngoài bích) thì không ghi riêng; ký hiệu chung đã phủ.
 
@@ -73,7 +80,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Hình cắt (giáo trình VKT mục 6.2.3):**
 - Nét cắt đậm, ngắn.
-- **Mũi tên chỉ hướng nhìn vuông góc với nét cắt và xuất phát từ giữa nét đậm.** Chữ ký hiệu đặt cạnh mũi tên.
+- **Mũi tên chỉ hướng nhìn vuông góc với nét cắt. Đầu mũi tên chạm giữa nét đậm**, thân mũi tên nằm phía ngoài. Chữ ký hiệu đặt cạnh thân mũi tên.
 - Mặt cắt theo đường chéo: **không** vẽ đường chấm gạch nối hai nét cắt.
 - Tên hình cắt "A-A" đặt phía trên hình cắt, gạch dưới bằng **nét liền đậm** (`title()`, không dùng `text-decoration`).
 
@@ -144,3 +151,6 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Ghi "(√)" thường sau Rz 80 của phôi → trong ngoặc phải là ký hiệu không gia công có vòng tròn.
 - 2026-11-30 · Dùng nét đậm 0,6 mm, ngoài dãy TCVN 8 → dùng 0,5. Gạch dưới tên A-A bằng `text-decoration` là nét mảnh → `title()` dùng nét đậm.
 - 2026-11-30 · Giáo trình PDF (font VNI) mà WebFetch không đọc được → tải file rồi chạy `pdftotext -layout`, grep "Ký hiệu", "nét cắt", "gạch gạch", "đường gióng".
+- 2026-11-30 · Mũi tên mặt cắt mọc ra từ nét cắt → đầu mũi tên phải chạm giữa nét đậm, thân mũi tên nằm ngoài.
+- 2026-11-30 · Ghi Ra 3,2 cho mặt đầu, kèm đáp án khỏa 2 lát → mặt đầu chỉ cần thô, theo Rz 40 chung; đáp án ghi một lát thô.
+- 2026-11-30 · Kéo đường dẫn ra cho mọi ký hiệu nhám, góc nghiêng tuỳ chỗ → đặt nhám thẳng lên mặt (mặt đứng dùng rot ±90); đường dẫn còn lại nghiêng đều 60°.

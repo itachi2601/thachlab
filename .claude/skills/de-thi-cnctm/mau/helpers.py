@@ -66,6 +66,13 @@ def tw(t, size=FS):
     return sum((0.72 + 0.75 / size) if ch == '□' else _W.get(ord(ch), 0.5) for ch in plain(t)) * size
 
 
+def lean60(fx, fy, ex, ey, side=1):
+    """giu ey, chinh ex de duong dan (fx,fy)-(ex,ey) nghieng dung 60 do so voi phuong ngang"""
+    d = ex - fx
+    sg = (1 if d > 0 else -1) if abs(d) > 1e-6 else (1 if side > 0 else -1)
+    return fx + sg * abs(ey - fy) / math.tan(math.radians(60))
+
+
 class S:
     def __init__(s):
         s.o = []
@@ -239,6 +246,7 @@ class S:
         """mui ten cham be mat (fx,fy), duong dan toi (ex,ey), gia nam ngang ve phia side (+1 phai/-1 trai), ky hieu dat tren gia"""
         Lsh = tw(txt) + 1.5
         span = 2.89 + 5.77 + Lsh
+        ex = lean60(fx, fy, ex, ey, side)
         s.line(fx, fy, ex, ey)
         s.arrow(fx, fy, fx - ex, fy - ey)
         if side > 0:
@@ -281,7 +289,8 @@ class S:
         s.text(bx, by + 1.25, letter)
 
     def face_label(s, tx, ty, letter, x, y):
-        """chu ten mat (A,B,C) + duong dan co mui ten"""
+        """chu ten mat (A,B,C) + duong dan co mui ten nghieng 60 do"""
+        tx = lean60(x, y, tx, ty, 1 if tx >= x else -1)
         s.line(tx, ty, x, y)
         s.arrow(x, y, x - tx, y - ty)
         d = 1 if x < tx else -1      # gia chu nam ve phia nguoc voi duong dan
