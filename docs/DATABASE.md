@@ -184,7 +184,7 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **ta_video_rates** (~1): id:uuid*, effective_from:date, price_don_gian:int, price_dung_ky:int, view_threshold_1:int, view_bonus_1:int, view_threshold_2:int, view_bonus_2:int, lead_bonus:int, monthly_budget_cap:int
 - **ta_video_stats** (~-1): id:uuid*, session_id:uuid>ta_sessions, checked_at:date, views:int, saves:int, comments:int, created_at:ts
 
-## Khác — 53 bảng
+## Khác — 55 bảng
 
 - **_bak_exam_classes_avcn_20261013** (~-1): exam_id:int8, class_id:int8
 - **_bak_profiles_birth_20261015** (~142): id:uuid*, copied_at:ts
@@ -219,6 +219,8 @@ Xương sống CTTC: `course_offerings` → `course_enrollments`, điểm danh `
 - **nutrition_days** (~-1): id:uuid*, user_id:uuid>profiles, day:date, items:jsonb, weight_kg:numeric(5,1), note:text, updated_at:ts
 - **nutrition_profile** (~-1): user_id:uuid*>profiles, birth_year:int, sex:text, activity:numeric(4,3), goal:text, kcal_adjust:int, updated_at:ts
 - **on_tap_the** (~-1): user_id:uuid*>users, slug:text*, the_id:text*, bac:smallint, han_on:ts, lan_on:int, lan_quen:int, lan_cuoi:ts
+- **practicum_rubrics** (~-1): id:int8*, course_id:int8>course_offerings, title:text, criteria:jsonb, zero_tolerance:jsonb, sort_order:int, created_by:uuid>profiles, created_at:ts, updated_at:ts
+- **practicum_scores** (~-1): rubric_id:int8*>practicum_rubrics, student_id:uuid*>profiles, session_id:int8>attendance_sessions, levels:jsonb, violations:jsonb, total:numeric(4,2), grade:text, comment:text, published:bool, graded_by:uuid>profiles, graded_at:ts, updated_at:ts
 - **public_stats_cache** (~-1): id:smallint*, computed_at:ts, stats:jsonb
 - **push_subscriptions** (~53): id:int8*, student_id:uuid>profiles, endpoint:text, p256dh:text, auth_key:text, remind_hour:smallint, enabled:bool, last_sent_at:ts, created_at:ts
 - **quiz_answers** (~-1): room_id:int8>quiz_rooms, player_id:int8*>quiz_players, q_index:int*, choice:int, correct:bool, points:int, answered_at:ts
