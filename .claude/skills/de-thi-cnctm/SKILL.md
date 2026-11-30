@@ -111,7 +111,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 **Hình cắt trên lồng phôi:** giữ nét cắt A, mũi tên và tên A-A như đề mẫu.
 Giáo trình cho phép bỏ khi mặt cắt trùng mặt đối xứng; trên bản in, thầy đã từng gạch bỏ ở đề 3. Nếu thầy nhắc lại thì bỏ.
 
-**Nhám chung của phôi:** `Rz 80 (√○)`, tức ký hiệu không gia công, trong ngoặc cũng là ký hiệu có vòng tròn: `general_rough(s, "Rz 80", nomach=True)`.
+**Nhám chung của phôi:** chỉ ký hiệu không gia công (có vòng tròn) ghi `Rz 80`, **không có phần trong ngoặc** (thầy chốt 30/11): `general_rough(s, "Rz 80", x=240, paren=False, nomach=True)`.
 
 **YÊU CẦU KỸ THUẬT của phôi:** chỉ hai ý.
 - Phôi sau khi đúc không khuyết tật, rỗ khí, nứt, cong vênh; được ủ (thường hoá) trước khi gia công.
@@ -163,3 +163,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Đường bao phôi 1,0 khác nét chi tiết 0,5 → thầy muốn một kiểu nét đậm cho cả hai.
 - 2026-11-30 · YCKT phôi ghi phương pháp đúc, lõi, lỗ không đúc, mặt giữ nguyên → thầy bỏ hết, chỉ giữ khuyết tật/ủ và R3. Ghi □80±0,8 cho mặt không gia công → chỉ "□80".
 - 2026-11-30 · Gạch vật liệu bằng `<pattern>` SVG, in ra mờ xám và đứt quãng → vẽ nét gạch vector thật bằng clipPath (`_hatch`); so ảnh 250 dpi với đề mẫu trước khi gửi.
+- 2026-11-30 · Lồng phôi ghi "Rz 80 (√○)", thầy bỏ phần ký hiệu trong ngoặc → nhám chung phôi chỉ là √○ Rz 80 (`paren=False`).

@@ -232,7 +232,7 @@ def ban_ve_long_phoi(kl):
     s.circle(CX, CY, rS, TK); s.circle(CX, CY, rH, TK)
     cut_line(s)
     s.hdim(CX - HS, CX + HS, CY + HS + 10, "□80", ext1=CY + HS, ext2=CY + HS)
-    general_rough(s, "Rz 80", x=240, nomach=True)
+    general_rough(s, "Rz 80", x=240, paren=False, nomach=True)
     yckt(s, [
         "- Phôi sau khi đúc không khuyết tật, rỗ khí, nứt, cong vênh;",
         "  được ủ (thường hoá) trước khi gia công.",

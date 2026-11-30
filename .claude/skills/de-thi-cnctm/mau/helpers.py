@@ -423,7 +423,7 @@ def yckt(s, lines, x=25, y=160):
 
 
 
-# nham chung goc ban ve: chi tiet "Rz 40 (√)"; phoi "Rz 80 (√o)" ky hieu khong gia cong
+# nham chung goc ban ve: chi tiet "Rz 40 (√)"; phoi chi "Rz 80" ky hieu khong gia cong, khong ngoac (paren=False)
 def general_rough(s, txt, x=232, paren=True, nomach=False):
     L = tw(txt) + 1.5
     s.rough(x, 162, txt, shelf=L, nomach=nomach)
