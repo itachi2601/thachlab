@@ -1,0 +1,50 @@
+---
+name: don-worktree
+description: Giải phóng ổ Mac bằng cách dọn worktree phiên Claude (rà sạch/dở/chưa gộp, lưu trữ phiên có worktree sạch đã vào main) rồi đề xuất thứ tự các việc dang dở từ STATE.md và các nhánh còn treo. Dùng khi thầy nói "dọn worktree", "ổ đầy", "giải phóng dung lượng", "việc nào đang dở", "/don-worktree". Chạy trên Mac.
+---
+
+# Dọn worktree + xếp việc dang dở
+
+Thầy chốt 30/11/2026: báo MỘT lần cuối (số GB trước → sau, việc dở theo thứ tự, việc cần thầy quyết). Không tin nhắn tiến độ.
+
+## Vì sao không chỉ chạy `scripts/don-worktree.sh`
+Mỗi phiên trong app Claude giữ một tiến trình `claude` có cwd nằm trong worktree của nó, kể cả phiên đã xong việc nhưng chưa lưu trữ.
+`don-worktree.sh` bỏ qua worktree có tiến trình mở → 30/11 nó báo "giữ 102" và không gỡ được gì.
+Đường đúng là **lưu trữ phiên** (app dừng tiến trình rồi tự gỡ worktree, nhánh + hội thoại vẫn còn, mở lại được).
+`clean_up_worktrees` của app chỉ nhận phiên bỏ ≥30 ngày, nên với phiên mới xong vài ngày cũng không dùng được.
+
+## 1. Đo (chỉ đọc)
+- `mcp__ccd_host__get_storage_usage` (refresh) → số worktree, GB, ổ trống.
+- `bash scripts/ra-worktree.sh` (~1 phút, chạy được từ mọi worktree) → bảng loại: `SACH`, `DO_DANG`, `CHUA_GOP`, `CHUA_GOP+XUNG_DOT`, `HONG`.
+- `mcp__ccd_session_mgmt__list_sessions` (limit 120, include_archived false). Kết quả lớn → tool lưu ra file; đọc bằng `jq -r '.[]|[(.cwd|split("/")|last), .sessionId, .lastActivityAt[0:10], (.pinned//false), .title]|@tsv'`, ghép với cột worktree của `ra-worktree.sh --tsv` (cột cuối).
+
+## 2. Lưu trữ phiên có worktree SACH
+Chọn phiên: loại `SACH` + `lastActivityAt` cũ hơn 3 ngày + không ghim + không phải phiên đang chạy việc này.
+- `mcp__ccd_session_mgmt__archive_session` từng phiên, `reason` ngắn ("Worktree sạch, nhánh đã vào main").
+- Hook của app thêm trường `session` (nhãn) và trả lỗi "a hook changed this call's input" → gửi lại đúng input nó trích. Nhãn có dạng `"<tiêu đề>" (title set by an agent|auto-generated title), worktree <tên>, last active <ngày> (<id>)` — đoán đúng kiểu nhãn thì đi thẳng.
+- Gửi 10–15 lệnh một lượt; lỗi "another call in this response was changed" → gửi lại phiên đó **một mình** một lượt.
+- Bị auto mode từ chối ("Destructive or Unwanted Actions") → KHÔNG thử lại; ghi tên phiên vào báo cáo để thầy tự lưu trữ (chuột phải → Archive). Lưu trữ phiên mẹ thường kéo theo phiên con đã xong, nên phiên bị từ chối có khi vẫn được lưu trữ gián tiếp — kiểm lại trước khi báo.
+- App gỡ thư mục worktree dần sau lưu trữ → đo lại bằng `df -h /System/Volumes/Data` sau vài phút, rồi `git worktree prune`.
+
+## 3. Không tự xử, đưa thầy quyết
+- `CHUA_GOP` không xung đột: phiên Mac được `git merge origin/main` vào nhánh rồi `git push origin HEAD:main` (theo AGENTS.md), nhưng chỉ khi nhánh là việc thầy đã duyệt.
+- `CHUA_GOP+XUNG_DOT`: liệt kê file xung đột (`git merge-tree --write-tree --name-only origin/main <nhánh>`); thường là bản cũ đã được phiên sau làm lại → hỏi thầy "bỏ hay gộp".
+- `DO_DANG`: in `git status --porcelain`; ảnh chụp/`xem-thu/` chưa theo dõi thường bỏ được, file mã/nội dung thì hỏi.
+- Không bao giờ: `git worktree remove --force`, `rm -rf` worktree, `git stash`/`reset` trong worktree phiên khác, `clean_up_worktrees` với `include_uncommitted`/`delete_sessions`.
+
+## 4. Thứ tự việc dang dở
+Nguồn: `git show origin/main:docs/STATE.md` (mục ĐANG CHỜ, Chờ deploy, Nội dung đang treo) + nhánh `CHUA_GOP` + tiêu đề phiên còn mở dạng "chờ …".
+Xếp theo 4 bậc, mỗi việc một dòng `việc · vì sao ở bậc này · bước kế · ai làm`:
+1. **Rủi ro dữ liệu/riêng tư, có hạn**: migration CHƯA CHẠY về quyền riêng tư/bảo mật, nhánh có commit sắp mất, việc gắn ngày dạy gần nhất.
+2. **Đã xong nhưng HS chưa thấy**: đã vào main chưa deploy, đã deploy chưa thử bằng tài khoản HS/SV thật.
+3. **Chờ thầy duyệt/quyết**: lô duyệt (kèm link mở xem), bản in chờ xem.
+4. **Nội dung dài hơi**: soạn/rà theo chương, backfill (chỉ sau 22h).
+
+## 5. Báo cáo cuối
+- Ổ trống trước → sau, số phiên đã lưu trữ, phiên bị từ chối (link `[tiêu đề](#local_<id>)`).
+- Bảng `DO_DANG`/`CHUA_GOP` kèm đề xuất.
+- Thứ tự việc dở theo bậc (≤12 dòng).
+
+## Nhật ký rút kinh nghiệm
+- 2026-11-30 · `don-worktree.sh` không gỡ được worktree nào vì 102 phiên đều còn tiến trình `claude` → dọn bằng lưu trữ phiên; 47/54 phiên SACH lưu trữ được (+~50 phiên con kéo theo), auto mode từ chối 7 lệnh lẻ.
+- 2026-11-30 · `ra-worktree.sh` đầu tiên ghép theo cột thứ 7 bị lệch vì cột rỗng → luôn ghép theo cột CUỐI (`$NF`) hoặc dùng TSV.
