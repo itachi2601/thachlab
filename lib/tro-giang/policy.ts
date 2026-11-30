@@ -41,6 +41,8 @@ export interface MonthPolicy extends Record<ScoreKey, number | null> {
   class_hours: number; teaching_hours: number; tutoring_hours: number; tutoring_weighted_hours: number; papers: number;
   class_pay: number | null; teaching_pay: number | null; tutoring_pay: number | null; grading_pay: number; total_pay: number | null;
   missing: string[]; trial: boolean;
+  /** Phần B (từ 11/2026): giờ tích luỹ trước tháng, thưởng tháng, thưởng mốc. */
+  part_b?: boolean; cum_hours?: number | null; bonus_month?: number; bonus_milestone?: number;
 }
 export function policyError(error: unknown): Error {
   const e = error as { code?: string; message?: string };
@@ -48,6 +50,8 @@ export function policyError(error: unknown): Error {
   return new Error(e.message || 'Không tải được dữ liệu trợ giảng.');
 }
 /** Thầy chốt 2/11/2026: riêng tháng 10/2026 tiền = tổng giờ × đơn giá, không hệ số, không tiền chấm bài. Chỉ đổi cách hiển thị; hàm ta_monthly_policy không đổi. */
+/** Bậc theo giờ tích luỹ (Phần B). */
+export function partBTier(h: number) { return h >= 1080 ? 'Nòng cốt (65.000 đ)' : h >= 720 ? 'Nòng cốt (60.000 đ)' : h >= 360 ? 'Chính thức (55.000 đ)' : h >= 180 ? 'Chính thức (50.000 đ)' : h >= 120 ? 'Tập sự (45.000 đ)' : h >= 60 ? 'Tập sự (40.000 đ)' : 'Tập sự (35.000 đ)'; }
 export const FLAT_PAY_MONTH = '2026-10-01';
 export function applyFlatPay(s: MonthPolicy): MonthPolicy {
   if (s.month !== FLAT_PAY_MONTH) return s;
