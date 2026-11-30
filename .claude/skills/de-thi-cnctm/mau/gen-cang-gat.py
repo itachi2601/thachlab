@@ -232,8 +232,8 @@ def ban_ve_long_phoi(kl):
     for reg in breg:
         s.poly(reg, 0, "url(#hx)")
     for reg in section_regions():
-        s.poly(reg, 0, "#fff"); s.poly(reg, TN, "url(#h1)")   # chi tiet gach 45, luong du gach luoi
-    section_hidden_edges(s, TN)
+        s.poly(reg, 0, "#fff"); s.poly(reg, TK, "url(#h1)")   # chi tiet gach 45, luong du gach luoi
+    section_hidden_edges(s, TK)
     for reg in breg:
         s.poly(reg, TB)
     section_centers(s)
@@ -274,7 +274,7 @@ def ban_ve_long_phoi(kl):
     s.poly([(X1 - KB, YP - math.sqrt((RH1 + CH) ** 2 - KB ** 2)), (X1 - KB, YP - KT), (X1 + KB, YP - KT),
             (X1 + KB, YP - math.sqrt((RH1 + CH) ** 2 - KB ** 2))], 0, "url(#hx)")
     plan_outline(s, TB, zb, ztL, ztN)
-    plan_holes(s, TM)
+    plan_holes(s, TK)
     plan_centers(s)
     cut_line(s)
     s.hdim(X1, X2, YP + RL + 9, "100±0,5", ext1=YP + RL + 4, ext2=YP + RN + 4)

@@ -91,7 +91,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 ## 3. Quy ước bản vẽ lồng phôi (theo đề 1, đề 2 của thầy)
 
 **Nét và gạch:**
-- Đường bao phôi là nét đậm `TB=1.0`. Đường bao chi tiết là nét mảnh.
+- Đường bao phôi là nét đậm `TB=1.0`. **Mọi đường của chi tiết (mặt cắt, hình chiếu, lỗ) cũng là nét đậm `TK=0.5`**, không dùng nét mảnh hay `TM`.
 - **Phần chi tiết gạch 45° như mặt cắt thường.** Vẽ `white=True` rồi `url(#h1)`.
 - **Phần lượng dư và các lỗ không đúc gạch lưới** (`#hx`, bước 2).
 - Hình chiếu không cắt: chỉ gạch lưới các vành lượng dư.
@@ -155,3 +155,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Ghi Ra 3,2 cho mặt đầu, kèm đáp án khỏa 2 lát → mặt đầu chỉ cần thô, theo Rz 40 chung; đáp án ghi một lát thô.
 - 2026-11-30 · Kéo đường dẫn ra cho mọi ký hiệu nhám, góc nghiêng tuỳ chỗ → đặt nhám thẳng lên mặt (mặt đứng dùng rot ±90); đường dẫn còn lại nghiêng đều 60°.
 - 2026-11-30 · Ghi Ra mặt vai B bằng rot=90 nên chữ bị ngược → chữ nhám phải đọc được từ dưới lên hoặc từ phải qua; mặt đứng có phía ngoài bên phải thì dùng đường dẫn 60°.
+- 2026-11-30 · Vẽ đường chi tiết trên lồng phôi bằng nét mảnh → mọi đường của chi tiết trên lồng phôi là nét đậm TK; phôi đậm hơn (TB).

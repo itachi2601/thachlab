@@ -181,7 +181,7 @@ def ban_ve_long_phoi(kl):
     for sg in (-1, 1):
         s.path(blank_path(sg), 0, "url(#hx)")
     # lo Ø11 khong duc: to luoi luon vung lo (vat lieu phoi)
-    draw_part_section(s, TN, "url(#h1)", white=True)   # chi tiet gach 45, luong du gach luoi
+    draw_part_section(s, TK, "url(#h1)", white=True)   # chi tiet gach 45, luong du gach luoi
     for sg in (-1, 1):
         s.path(blank_path(sg), TB)
     for xx, rr in ((pA, rCB), (xF, rCB), (pC, rH)):
@@ -227,7 +227,7 @@ def ban_ve_long_phoi(kl):
     ring(rS, R_S); ring(R_H, rH)
     for hx, hy in holes():
         s.circle(hx, hy, R_BH, 0, "url(#hx)")
-    draw_circ_view(s, TM, square=False)
+    draw_circ_view(s, TK, square=False)
     s.path(square_d(), TB)
     s.circle(CX, CY, rS, TB); s.circle(CX, CY, rH, TB)
     cut_line(s)
