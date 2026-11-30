@@ -105,6 +105,8 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 - **Phần chi tiết gạch 45° như mặt cắt thường.** Vẽ `white=True` rồi `url(#h1)`.
 - **Phần lượng dư và các lỗ không đúc gạch lưới** (`#hx`, bước 2).
 - Hình chiếu không cắt: chỉ gạch lưới các vành lượng dư.
+- **Chi tiết trên lồng phôi vẽ không vát mép** (gọi `ch=0`): không vẽ vòng tròn vát trên hình chiếu, không vẽ đường vát và cạnh lỗ chi tiết chạy ngang lỗ phôi trên mặt cắt (`bore_edges=False`/`edges=False`). Vát làm thành nét đôi sát nhau, thầy khoanh là nét thừa; đề mẫu 2 không vẽ.
+- Kích thước lượng dư không đặt trùng đường bao chi tiết: dời đường kích thước vào giữa khoảng trống (ví dụ hốc lỗ bậc phôi).
 
 **Lượng dư:**
 - Mỗi mặt gia công 3 mm.
@@ -179,3 +181,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Lồng phôi có ghi tên mặt A/B/C, rãnh ghi "3x1" bằng đường dẫn, (√) trong ngoặc nhỏ, lỗ bậc ghi Ra 3,2, lỗ H7 ghi Ra 0,8 → thầy bỏ tên mặt trên lồng phôi; rãnh ghi kích thước rộng và sâu riêng; (√) to bằng ký hiệu chính; lỗ bậc theo nhám chung; lỗ H7 đề 3 sửa thành Ra 1,6.
 - 2026-11-30 · Dải ngắt gạch dưới kích thước kéo dài hơn nét thật 6 mm, để lại vệt trắng như mất nét → dải ngắt gạch dài đúng bằng nét vẽ, rộng 0,9 mm. Kích thước nhỏ giữa hai mặt cách 4 mm bị `_fits` kéo chữ vào giữa, nằm trên gạch → dùng `keep=True`.
 - 2026-11-30 · Lượng dư lỗ lấy 3 như mặt ngoài, thầy bảo tra lại → lỗ đúc bằng lõi lấy 4 (theo đề 2 mẫu); khối lượng phôi tự tính lại, đáp án sửa kích thước phôi.
+- 2026-11-30 · Lồng phôi vẽ lại cả vát mép và cạnh lỗ của chi tiết → nét đôi sát nhau ở vành ngoài, vành thân, mặt đầu; thầy khoanh. Lồng phôi vẽ chi tiết không vát (`ch=0`), không vẽ cạnh lỗ chi tiết; so với đề mẫu 2 trước khi gửi.

@@ -22,28 +22,29 @@ NAME = "BẠC CÓ BÍCH VUÔNG"
 U = 1 / math.sqrt(2)
 
 
-def part_regions(sign):
+def part_regions(sign, ch=CH):
     Y = lambda r: y0 + sign * r
     return [
         [(xA, Y(RP + R_BH)), (xA, Y(RE)), (xB, Y(RE)), (xB, Y(RP + R_BH))],
-        [(xA, Y(RP - R_BH)), (xA, Y(RCB + CH)), (xA + CH, Y(RCB)), (xA + DCB, Y(RCB)),
-         (xA + DCB, Y(R_H)), (xC - CH, Y(R_H)), (xC, Y(R_H + CH)), (xC, Y(R_S - CH)),
-         (xC - CH, Y(R_S)), (xB + 3, Y(R_S)), (xB + 3, Y(R_G)), (xB, Y(R_G)), (xB, Y(RP - R_BH))],
+        [(xA, Y(RP - R_BH)), (xA, Y(RCB + ch)), (xA + ch, Y(RCB)), (xA + DCB, Y(RCB)),
+         (xA + DCB, Y(R_H)), (xC - ch, Y(R_H)), (xC, Y(R_H + ch)), (xC, Y(R_S - ch)),
+         (xC - ch, Y(R_S)), (xB + 3, Y(R_S)), (xB + 3, Y(R_G)), (xB, Y(R_G)), (xB, Y(RP - R_BH))],
     ]
 
 
-def draw_part_section(s, w=TK, hatch="url(#h1)", white=False):
+def draw_part_section(s, w=TK, hatch="url(#h1)", white=False, edges=True, ch=CH):
     for sg in (-1, 1):
-        for reg in part_regions(sg):
+        for reg in part_regions(sg, ch):
             if white:
                 s.poly(reg, 0, "#fff")
             s.poly(reg, w, hatch)
-    # 2 mat dau: canh lo bac / lo nhin thay sau mat cat
-    s.line(xA, y0 - RCB - CH, xA, y0 + RCB + CH, w)
-    s.line(xA + CH, y0 - RCB, xA + CH, y0 + RCB, w)
-    s.line(xA + DCB, y0 - RCB, xA + DCB, y0 + RCB, w)
-    s.line(xC, y0 - R_H - CH, xC, y0 + R_H + CH, w)
-    s.line(xC - CH, y0 - R_H, xC - CH, y0 + R_H, w)
+    # 2 mat dau: canh lo bac / lo nhin thay sau mat cat (long phoi khong ve: lo phoi nho hon)
+    if edges:
+      s.line(xA, y0 - RCB - CH, xA, y0 + RCB + CH, w)
+      s.line(xA + CH, y0 - RCB, xA + CH, y0 + RCB, w)
+      s.line(xA + DCB, y0 - RCB, xA + DCB, y0 + RCB, w)
+      s.line(xC, y0 - R_H - CH, xC, y0 + R_H + CH, w)
+      s.line(xC - CH, y0 - R_H, xC - CH, y0 + R_H, w)
     # lo Ø11 cat mat A va mat B
     for sg in (-1, 1):
         for xx in (xA, xB):
@@ -64,11 +65,11 @@ def holes():
     return [(CX + i * PH, CY + j * PH) for i in (-1, 1) for j in (-1, 1)]
 
 
-def draw_circ_view(s, w=TK, square=True):
+def draw_circ_view(s, w=TK, square=True, ch=CH):
     if square:
         s.path(square_d(), w)
-    s.circle(CX, CY, R_S, w); s.circle(CX, CY, R_S - CH, w)
-    s.circle(CX, CY, R_H + CH, w); s.circle(CX, CY, R_H, w)
+    s.circle(CX, CY, R_S, w); (ch and s.circle(CX, CY, R_S - ch, w))
+    (ch and s.circle(CX, CY, R_H + ch, w)); s.circle(CX, CY, R_H, w)
     for hx, hy in holes():
         s.circle(hx, hy, R_BH, w)
         s.center(hx - R_BH - 2.5, hy, hx + R_BH + 2.5, hy)
@@ -178,7 +179,7 @@ def ban_ve_long_phoi(kl):
     for sg in (-1, 1):
         s.path(blank_path(sg), 0, "url(#hx)")
     # lo Ø11 khong duc: to luoi luon vung lo (vat lieu phoi)
-    draw_part_section(s, TK, "url(#h1)", white=True)   # chi tiet gach 45, luong du gach luoi
+    draw_part_section(s, TK, "url(#h1)", white=True, edges=False, ch=0)   # chi tiet gach 45, luong du gach luoi
     for sg in (-1, 1):
         s.path(blank_path(sg), TK)
     for xx, rr in ((pA, rCB), (xF, rCB), (pC, rH)):
@@ -207,8 +208,8 @@ def ban_ve_long_phoi(kl):
     s.vdim(y0 - rS, y0 - R_S, xs, "3", outside=True, tpos=y0 - rS - 5)
     xh = xC - 14
     s.vdim(y0 + rH, y0 + R_H, xh, f"{AH:.0f}", outside=True, tpos=y0 + rH - 5, keep=True)
-    xc = xA + 4
-    s.vdim(y0 - RCB, y0 - rCB, xc, f"{AH:.0f}", outside=True, tpos=y0 - RCB - 6, keep=True)
+    xc = xA + 2   # giua mat A chi tiet va day hoc phoi, khong trung net
+    s.vdim(y0 - RCB, y0 - rCB, xc, f"{AH:.0f}", outside=True, tpos=y0 - rCB + 5, keep=True)   # chu trong hoc lo bac phoi
     # luong du day lo bac (mat A+8 -> xF), nua duoi
     yf = y0 + rH - 4    # duong kich thuoc trong lo phoi (khoang trong), chu dat ngoai ben phai
     s.hdim(xF, xA + DCB, yf, f"{AH:.0f}", ext1=y0 + rH, ext2=y0 + R_H, outside=True, tpos=xA + DCB + 5, keep=True)
@@ -221,7 +222,7 @@ def ban_ve_long_phoi(kl):
     ring(rS, R_S); ring(R_H, rH)
     for hx, hy in holes():
         s.circle(hx, hy, R_BH, 0, "url(#hx)")
-    draw_circ_view(s, TK, square=False)
+    draw_circ_view(s, TK, square=False, ch=0)
     s.path(square_d(), TK)
     s.circle(CX, CY, rS, TK); s.circle(CX, CY, rH, TK)
     cut_line(s)
