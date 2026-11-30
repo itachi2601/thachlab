@@ -9,6 +9,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
+- **Video thông báo SHCN + kiểm tra (30/11)**: `20261130120000_shcn_video_kiem_tra` CHƯA CHẠY; web (ShcnWeekVideo, tab "Ai đã xem video") chưa deploy; video tuần 14 đã render, chưa đăng. Skill `video-thong-bao-shcn`.
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
 - GCPT lớp học phần 25B (27/11): đã chạy + deploy; chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 2 (27/11)**: đã đăng 6 bài (lesson 229–234, đề 1424–1429); còn thiếu course_offering (chờ thầy báo lớp/năm học).
