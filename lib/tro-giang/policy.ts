@@ -7,7 +7,7 @@ export const POLICY_SCORES = [
   ['phudao', 'Chất lượng phụ đạo', 25],
   ['homework', 'Kiểm tra bài tập về nhà', 20],
   ['attendance', 'Chuyên cần', 15],
-  ['observation', 'Thầy quan sát', 10],
+  ['observation', 'Giáo viên quan sát', 10],
 ] as const;
 export type ScoreKey = typeof POLICY_SCORES[number][0];
 export interface SessionPolicy {
@@ -46,7 +46,7 @@ export interface MonthPolicy extends Record<ScoreKey, number | null> {
 }
 export function policyError(error: unknown): Error {
   const e = error as { code?: string; message?: string };
-  if (e.code === 'PGRST202' || e.code === '42P01' || e.code === '42703') return new Error('Quy chế tháng 10 chưa được kích hoạt trên hệ thống. Thầy cần cập nhật dữ liệu trước khi sử dụng.');
+  if (e.code === 'PGRST202' || e.code === '42P01' || e.code === '42703') return new Error('Quy chế tháng 10 chưa được kích hoạt trên hệ thống. Giáo viên cần cập nhật dữ liệu trước khi sử dụng.');
   return new Error(e.message || 'Không tải được dữ liệu trợ giảng.');
 }
 /** Thầy chốt 2/11/2026: riêng tháng 10/2026 tiền = tổng giờ × đơn giá, không hệ số, không tiền chấm bài. Chỉ đổi cách hiển thị; hàm ta_monthly_policy không đổi. */

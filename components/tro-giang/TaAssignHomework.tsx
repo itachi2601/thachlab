@@ -153,7 +153,7 @@ export default function TaAssignHomework({
       setSent({ key: studentKey, count });
       setExam(null);
       setNote("");
-      toast("success", `Đã giao bài cho ${count} em. Các em nhận chuông thông báo.`);
+      toast("success", `Đã giao bài cho ${count} HS. Học sinh nhận chuông thông báo.`);
     } catch (e) {
       toast("error", e instanceof Error ? e.message : "Chưa giao được bài.");
     } finally {
@@ -169,7 +169,7 @@ export default function TaAssignHomework({
     <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
       <h3 className="font-display font-bold text-white">Giao bài về nhà trên web</h3>
       <p className="mt-1 text-xs text-slate-400">
-        Em nhận chuông thông báo và thấy bài ở trang chủ cho tới khi nộp. Không cần báo miệng.
+        Học sinh nhận chuông thông báo và thấy bài ở trang chủ cho tới khi nộp. Không cần báo miệng.
       </p>
 
       <div className="mt-3 flex flex-wrap gap-2">
@@ -266,10 +266,10 @@ export default function TaAssignHomework({
         className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white disabled:opacity-40"
       >
         {busy ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} />}
-        Giao cho {targets.length} em
+        Giao cho {targets.length} HS
       </button>
       {demo && <p className="mt-2 text-xs text-slate-500">Chế độ giả lập không ghi dữ liệu thật.</p>}
-      {sentCount !== null && <p className="mt-2 text-xs text-emerald-300">Đã giao cho {sentCount} em.</p>}
+      {sentCount !== null && <p className="mt-2 text-xs text-emerald-300">Đã giao cho {sentCount} HS.</p>}
     </div>
   );
 }

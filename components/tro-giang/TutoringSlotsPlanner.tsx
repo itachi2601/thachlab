@@ -177,7 +177,7 @@ export default function TutoringSlotsPlanner({ assistant }: { assistant: TaAssis
     setBusy(true);
     try {
       await openNextSlot({ fromSlotId: slot.id, workDate: nextDate, startTime: nextStart, endTime: nextEnd });
-      toast("success", "Đã mở lượt tiếp và xếp các em đầu hàng chờ vào buổi mới.");
+      toast("success", "Đã mở lượt tiếp và xếp học sinh đầu hàng chờ vào buổi mới.");
       setNextFor(null);
       load();
     } catch (e) {
@@ -241,7 +241,7 @@ export default function TutoringSlotsPlanner({ assistant }: { assistant: TaAssis
   if (classes.length === 0) {
     return (
       <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-400">
-        Bạn chưa được gán lớp nào. Nhờ thầy gán lớp ở trang Nhân sự để đăng lịch.
+        Chưa được gán lớp nào. Liên hệ giáo viên để được gán lớp ở trang Nhân sự để đăng lịch.
       </p>
     );
   }
@@ -398,7 +398,7 @@ export default function TutoringSlotsPlanner({ assistant }: { assistant: TaAssis
                   </div>
                   {slot.note && <p className="mt-1.5 text-xs text-slate-400">{slot.note}</p>}
                   {regs.length === 0 ? (
-                    <p className="mt-2 text-xs text-slate-500">Chưa có em nào đăng ký.</p>
+                    <p className="mt-2 text-xs text-slate-500">Chưa có học sinh nào đăng ký.</p>
                   ) : (
                     <ul className="mt-2 space-y-1">
                       {regs.map((r) => (
@@ -446,7 +446,7 @@ export default function TutoringSlotsPlanner({ assistant }: { assistant: TaAssis
                   {waits.length > 0 && (
                     <div className="mt-2 rounded-xl border border-amber-400/30 bg-amber-500/10 p-3">
                       <p className="text-xs font-semibold text-amber-200">
-                        Hàng chờ ({waits.length} em): {waits.map((w, i) => `${i + 1}. ${w.studentName}${w.topicIds.length ? ` (${w.topicIds.map((t) => topicNames.get(t) ?? "?").join(", ")})` : ""}`).join(" · ")}
+                        Hàng chờ ({waits.length} HS): {waits.map((w, i) => `${i + 1}. ${w.studentName}${w.topicIds.length ? ` (${w.topicIds.map((t) => topicNames.get(t) ?? "?").join(", ")})` : ""}`).join(" · ")}
                       </p>
                       {slot.status === "open" &&
                         (nextFor === slot.id ? (
@@ -476,7 +476,7 @@ export default function TutoringSlotsPlanner({ assistant }: { assistant: TaAssis
                               />
                             </div>
                             <p className="text-xs text-slate-400">
-                              {Math.min(waits.length, slot.capacity)} em đầu hàng sẽ được xếp vào buổi mới (cùng chủ đề).
+                              {Math.min(waits.length, slot.capacity)} HS đầu hàng sẽ được xếp vào buổi mới (cùng chủ đề).
                             </p>
                             <div className="flex gap-2">
                               <button

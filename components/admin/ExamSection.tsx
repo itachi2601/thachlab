@@ -712,7 +712,7 @@ export default function ExamSection({
             {aiCheck.size > 0 && (
               <span>
                 {[...aiCheck.values()].filter((r) => r.verdict === "loi").length} lỗi ·{" "}
-                {[...aiCheck.values()].filter((r) => r.verdict === "nghi_ngo").length} nghi ngờ · chỉ là gợi ý, thầy quyết định
+                {[...aiCheck.values()].filter((r) => r.verdict === "nghi_ngo").length} nghi ngờ · chỉ là gợi ý, giáo viên quyết định
               </span>
             )}
           </div>

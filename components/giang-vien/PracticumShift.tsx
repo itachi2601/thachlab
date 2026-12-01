@@ -148,7 +148,7 @@ export default function PracticumShift() {
   if (!profile) return null;
   if (profile.role !== "admin" && profile.role !== "instructor") return <p className="text-muted">Trang này dành cho giảng viên.</p>;
   if (courses === null) return <p className="text-muted">Đang tải lớp…</p>;
-  if (courses.length === 0) return <div className="rounded-2xl border border-line bg-panel p-5 text-ink"><p className="font-bold">Chưa có lớp thực hành nào được phân cho thầy/cô.</p><p className="mt-1 text-sm text-muted">Nhờ quản trị phân công lớp ở Bảng điều khiển → Danh sách lớp.</p></div>;
+  if (courses.length === 0) return <div className="rounded-2xl border border-line bg-panel p-5 text-ink"><p className="font-bold">Chưa có lớp thực hành nào được phân cho giáo viên.</p><p className="mt-1 text-sm text-muted">Liên hệ quản trị để phân công lớp ở Bảng điều khiển → Danh sách lớp.</p></div>;
 
   const present = records.filter((r) => r.status === "present" || r.status === "late").length;
   const unmarked = students.filter((s) => !records.some((r) => r.student_id === s.id)).length;

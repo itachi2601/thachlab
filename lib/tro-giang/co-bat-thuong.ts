@@ -61,7 +61,7 @@ export function flagSession(
       const b1 = toMin(h.end_time);
       return b0 != null && b1 != null && a0 < b1 && b0 < a1;
     });
-    if (clash) flags.push({ code: "overlap", level: "red", text: "Trùng giờ với một buổi khác của bạn này trong cùng ngày" });
+    if (clash) flags.push({ code: "overlap", level: "red", text: "Trùng giờ với một buổi khác của trợ giảng này trong cùng ngày" });
   }
 
   // Giờ ghi lệch giờ vào/ra.
@@ -96,9 +96,9 @@ export function flagSession(
 
   if (s.session_type === "phudao") {
     if (passRatio === 0)
-      flags.push({ code: "no_exit_evidence", level: "red", text: "Không có em nào làm đạt bài cuối buổi trong ngày — chưa có bằng chứng buổi phụ đạo diễn ra" });
+      flags.push({ code: "no_exit_evidence", level: "red", text: "Không có học sinh nào làm đạt bài cuối buổi trong ngày — chưa có bằng chứng buổi phụ đạo diễn ra" });
     else if (passRatio === null)
-      flags.push({ code: "no_topics", level: "amber", text: "Chưa gắn chủ đề phụ đạo cho em nào, hệ thống không đối chiếu được" });
+      flags.push({ code: "no_topics", level: "amber", text: "Chưa gắn chủ đề phụ đạo cho học sinh nào, hệ thống không đối chiếu được" });
   }
 
   return flags.sort((x, y) => (x.level === y.level ? 0 : x.level === "red" ? -1 : 1));
@@ -124,12 +124,12 @@ export const FLAG_INFO: Record<string, { title: string; why: string; todo: strin
   },
   no_exit_evidence: {
     title: "Phụ đạo chưa có bằng chứng",
-    why: "Hôm đó không em nào làm đạt bài cuối buổi trong hệ thống, trong khi điểm phụ đạo dựa vào bài này.",
-    todo: "Hỏi trợ giảng đã mở bài cuối buổi chưa hoặc hỏi lại em; nếu buổi có thật mà quên mở bài thì ghi chú rồi cho duyệt, không thì từ chối.",
+    why: "Hôm đó không có học sinh nào làm đạt bài cuối buổi trong hệ thống, trong khi điểm phụ đạo dựa vào bài này.",
+    todo: "Hỏi trợ giảng đã mở bài cuối buổi chưa hoặc hỏi lại học sinh; nếu buổi có thật mà quên mở bài thì ghi chú rồi cho duyệt, không thì từ chối.",
   },
   no_topics: {
     title: "Chưa gắn chủ đề phụ đạo",
-    why: "Buổi chưa ghi chủ đề cho em nào nên hệ thống không đối chiếu được với bài cuối buổi.",
+    why: "Buổi chưa ghi chủ đề cho học sinh nào nên hệ thống không đối chiếu được với bài cuối buổi.",
     todo: "Nhắc trợ giảng gắn chủ đề cho lần sau; buổi này duyệt theo ghi chú trong phiếu.",
   },
   hours_mismatch: {
@@ -150,11 +150,11 @@ export const FLAG_INFO: Record<string, { title: string; why: string; todo: strin
   all_ticks: {
     title: "Tick đủ mọi mục nhiều buổi liền",
     why: "Mọi ô trong phiếu đều được tick ở nhiều buổi liên tiếp, nên khó phân biệt làm thật với tick cho xong.",
-    todo: "Hỏi miệng một việc cụ thể (hôm đó em nào làm sai bài gì), hoặc dự một buổi.",
+    todo: "Hỏi miệng một việc cụ thể (hôm đó học sinh nào làm sai bài gì), hoặc dự một buổi.",
   },
   touch_streak: {
     title: "Tiếp xúc luôn đạt mục tiêu",
     why: "Số lượt tiếp xúc đạt từ 12 ở nhiều buổi liên tiếp. Có thể giỏi thật, cũng có thể đếm rộng tay.",
-    todo: "Hỏi tên vài em đã tiếp xúc hôm đó; trả lời được thì yên tâm.",
+    todo: "Hỏi tên vài học sinh đã tiếp xúc hôm đó; trả lời được thì yên tâm.",
   },
 };

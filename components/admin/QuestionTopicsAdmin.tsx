@@ -373,7 +373,7 @@ function ExamTagger({
       <p className="mt-1 text-sm text-slate-400">
         Sửa chủ đề / loại cho từng câu (đề nhập bằng skill up-đề thường đã có sẵn nhãn).
         Chọn đúng <strong className="text-slate-300">yêu cầu cần đạt</strong> trong bài thay vì
-        để ở mức cả bài — thầy mới biết em hổng phần nào.
+        để ở mức cả bài — mới biết học sinh hổng phần nào.
       </p>
 
       <select

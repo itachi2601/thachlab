@@ -64,16 +64,16 @@ export default function PhongVanForm() {
       <section className="rounded-2xl border border-white/10 p-4 text-sm text-slate-300">
         <p className="font-bold text-white">Trước khi hỏi</p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
-          <li>Hỏi riêng từng em, khoảng 10 phút, không có bạn bên cạnh.</li>
-          <li>Nói: &quot;Em nói thật, chê cũng được, không bị trừ điểm.&quot; Dùng đúng từ em dùng (&quot;mở khoá&quot;).</li>
-          <li>Ghi nguyên văn câu em nói, đừng diễn giải. Hỏi &quot;vì sao?&quot; tối đa 2 lần mỗi ý.</li>
-          <li>Không hứa sẽ sửa. <b>Không ghi tên em</b> vào ô nào cả, chỉ dùng mã.</li>
+          <li>Hỏi riêng từng học sinh, khoảng 10 phút, không có học sinh khác bên cạnh.</li>
+          <li>Nói: &quot;Em nói thật, chê cũng được, không bị trừ điểm.&quot; Dùng đúng từ học sinh dùng (&quot;mở khoá&quot;).</li>
+          <li>Ghi nguyên văn câu học sinh nói, không diễn giải. Hỏi &quot;vì sao?&quot; tối đa 2 lần mỗi ý.</li>
+          <li>Không hứa sẽ sửa. <b>Không ghi tên học sinh</b> vào ô nào cả, chỉ dùng mã.</li>
         </ul>
       </section>
 
       <section className="space-y-4">
         <div>
-          <label htmlFor="pv-code" className="mb-1 block text-sm font-bold text-white">Mã em (E1, E2, E3)</label>
+          <label htmlFor="pv-code" className="mb-1 block text-sm font-bold text-white">Mã học sinh (E1, E2, E3)</label>
           <input
             id="pv-code"
             value={form.code}
@@ -86,7 +86,7 @@ export default function PhongVanForm() {
         </div>
 
         <fieldset>
-          <legend className="mb-1 text-sm font-bold text-white">Em thuộc nhóm nào?</legend>
+          <legend className="mb-1 text-sm font-bold text-white">Học sinh thuộc nhóm nào?</legend>
           <div className="space-y-2">
             {INTERVIEW_GROUPS.map((g) => (
               <label key={g.value} className="flex min-h-[44px] items-center gap-3 rounded-xl border border-white/15 px-3 py-2 text-sm text-slate-200">
@@ -109,7 +109,7 @@ export default function PhongVanForm() {
                 value={form.answers[q.id] ?? ""}
                 onChange={(e) => setForm({ ...form, answers: { ...form.answers, [q.id]: e.target.value } })}
                 className={FIELD}
-                placeholder="Ghi nguyên văn câu em nói"
+                placeholder="Ghi nguyên văn câu học sinh nói"
               />
             </div>
           ))}
@@ -117,7 +117,7 @@ export default function PhongVanForm() {
         {form.grp !== "" && (
           <>
             <div>
-              <label htmlFor="pv-barrier" className="mb-1 block text-sm font-bold text-white">Rào cản chính (nguyên văn câu em nói rõ nhất)</label>
+              <label htmlFor="pv-barrier" className="mb-1 block text-sm font-bold text-white">Rào cản chính (nguyên văn câu học sinh nói rõ nhất)</label>
               <textarea id="pv-barrier" rows={2} value={form.barrier} onChange={(e) => setForm({ ...form, barrier: e.target.value })} className={FIELD} />
             </div>
             <div>

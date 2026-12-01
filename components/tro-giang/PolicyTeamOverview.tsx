@@ -130,7 +130,7 @@ export default function PolicyTeamOverview({ month, onOpen }: { month: string; o
           )}
         </div>
         <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">Cần thầy xem</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">Cần giáo viên xem</p>
           <p className="mt-1 text-2xl font-bold text-white">{summary.attention} / {rows.length} người</p>
           <p className={`mt-2 text-xs ${summary.reds ? "text-red-300" : "text-slate-400"}`}>{summary.reds ? `${summary.reds} buổi cờ đỏ: có thể không diễn ra hoặc ghi sai` : "Không có cờ đỏ"}</p>
         </div>

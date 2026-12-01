@@ -72,7 +72,7 @@ export default function ImportExam({
       <div className="rounded-2xl border border-orange-400/20 bg-orange-500/5 p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-orange-300">Cập nhật ngân hàng câu hỏi CNC</p>
         <p className="mt-1 text-lg font-bold text-white">{cncBank.label}</p>
-        <p className="mt-1 text-xs text-slate-400">Toàn bộ câu hỏi parse được từ LaTeX bên dưới sẽ thay thế ngân hàng này sau khi bạn xác nhận lưu ở bước tiếp theo.</p>
+        <p className="mt-1 text-xs text-slate-400">Toàn bộ câu hỏi parse được từ LaTeX bên dưới sẽ thay thế ngân hàng này sau khi xác nhận lưu ở bước tiếp theo.</p>
       </div>
 
       <div className="space-y-4">

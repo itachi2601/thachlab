@@ -14,8 +14,8 @@ export function missingParts(s: TaPendingSession): string[] {
     const missing = names.length
       ? names.filter((n) => !noted(n)).length
       : followups.filter((f) => !f.difficulty?.trim()).length;
-    if (missing > 0) out.push(`nhận xét ${missing} em`);
-    else if (names.length === 0 && followups.length === 0) out.push("tên em và nhận xét");
+    if (missing > 0) out.push(`nhận xét ${missing} HS`);
+    else if (names.length === 0 && followups.length === 0) out.push("tên học sinh và nhận xét");
   } else if (s.session_type === "lop") {
     if (!s.error_note?.trim()) out.push("lỗi lớp");
     if (s.policy && !s.policy.homework_checked) out.push("kiểm tra bài tập");

@@ -38,8 +38,8 @@ export default function RankQuartilePanel({ season }: { season: RankSeason }) {
   return (
     <div className="space-y-3">
       <p className="text-sm text-slate-400">
-        Nhóm 25% thấp nhất theo <b className="text-slate-200">{data.baseline}</b>. Nhóm “Còn lại” để so sánh; em chưa đủ dữ liệu trước mùa
-        ({data.groups.no_baseline?.n ?? 0} em) không xếp nhóm.
+        Nhóm 25% thấp nhất theo <b className="text-slate-200">{data.baseline}</b>. Nhóm “Còn lại” để so sánh; học sinh chưa đủ dữ liệu trước mùa
+        ({data.groups.no_baseline?.n ?? 0} HS) không xếp nhóm.
       </p>
       {!bottom ? (
         <p className="admin-empty">Chưa đủ dữ liệu trước mùa để chọn nhóm 25% thấp nhất.</p>
@@ -49,8 +49,8 @@ export default function RankQuartilePanel({ season }: { season: RankSeason }) {
             <thead>
               <tr className="text-left text-xs text-slate-400">
                 <th className="p-2">Chỉ số</th>
-                <th className="p-2">Nhóm 25% thấp ({bottom.n} em)</th>
-                <th className="p-2">Còn lại ({rest?.n ?? 0} em)</th>
+                <th className="p-2">Nhóm 25% thấp ({bottom.n} HS)</th>
+                <th className="p-2">Còn lại ({rest?.n ?? 0} HS)</th>
               </tr>
             </thead>
             <tbody>

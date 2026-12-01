@@ -27,8 +27,8 @@ function detailLine(s: TaPendingSession): string {
     return `${s.student_touches ?? 0} lượt chạm${s.touch_names?.length ? ` · ${s.touch_names.join(", ")}` : ""}`;
   if (s.session_type === "phudao") {
     const students = s.phudao_students?.length
-      ? `${s.phudao_students.length} em (${s.phudao_students.join(", ")})`
-      : "chưa ghi tên em nào";
+      ? `${s.phudao_students.length} HS (${s.phudao_students.join(", ")})`
+      : "chưa ghi tên học sinh nào";
     const recap =
       s.student_recap_ok === null
         ? "xác nhận bằng bài tự kiểm tra (quy chế mới)"
@@ -214,7 +214,7 @@ export default function AdminSessionQueue({ onChanged }: { onChanged?: () => voi
                 </p>
                 <p className="mt-1 text-sm text-slate-300">{detailLine(s)}</p>
                 {s.error_note && <p className="mt-1 text-xs text-slate-400">Lỗi lớp: {s.error_note}</p>}
-                {s.policy && <div className="mt-2 space-y-1 text-xs text-blue-200"><p>Chữa bài: {s.policy.teaching_minutes || 0} phút · {s.policy.homework_checked ? "Đã kiểm tra bài tập" : "Chưa kiểm tra bài tập"}</p>{s.policy.lesson_content && <p>Bài / nội dung: {s.policy.lesson_content}</p>}{s.policy.teaching_note && <p>Nội dung chữa bài: {s.policy.teaching_note}</p>}{s.policy.attention_note && <p>Em cần chú ý: {s.policy.attention_note}</p>}{s.policy.followups?.map((f,i)=><p key={i}>{f.student} · {f.lesson || "Chưa ghi bài"} · {f.difficulty || "Chưa ghi nhận xét"}</p>)}</div>}
+                {s.policy && <div className="mt-2 space-y-1 text-xs text-blue-200"><p>Chữa bài: {s.policy.teaching_minutes || 0} phút · {s.policy.homework_checked ? "Đã kiểm tra bài tập" : "Chưa kiểm tra bài tập"}</p>{s.policy.lesson_content && <p>Bài / nội dung: {s.policy.lesson_content}</p>}{s.policy.teaching_note && <p>Nội dung chữa bài: {s.policy.teaching_note}</p>}{s.policy.attention_note && <p>Học sinh cần chú ý: {s.policy.attention_note}</p>}{s.policy.followups?.map((f,i)=><p key={i}>{f.student} · {f.lesson || "Chưa ghi bài"} · {f.difficulty || "Chưa ghi nhận xét"}</p>)}</div>}
                 {s.note && <p className="mt-1 text-xs text-slate-500">Ghi chú: {s.note}</p>}
                 {sFlags.map((f) => (
                   <p
@@ -231,7 +231,7 @@ export default function AdminSessionQueue({ onChanged }: { onChanged?: () => voi
                 {anomaly && (
                   <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-2.5 py-1 text-xs font-semibold text-amber-300">
                     <AlertTriangle size={12} />
-                    Cao hơn thường lệ — trung bình của bạn này là {baseline!.toFixed(1)} lượt/buổi
+                    Cao hơn thường lệ — trung bình của trợ giảng này là {baseline!.toFixed(1)} lượt/buổi
                   </p>
                 )}
               </div>

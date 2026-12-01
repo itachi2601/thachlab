@@ -709,7 +709,7 @@ export default function QuestionBankAdmin() {
                 onClick={drawAll}
                 disabled={drawAllBusy}
                 className={`${btnCls} border-primary/40 text-primary`}
-                title="AI dựng lại đồ thị/hình từ câu dẫn + lời giải cho mọi câu đang thiếu; chỉ xem trước, thầy duyệt từng hình mới lưu"
+                title="AI dựng lại đồ thị/hình từ câu dẫn + lời giải cho mọi câu đang thiếu; chỉ xem trước, duyệt từng hình mới lưu"
               >
                 <Wand2 size={14} /> {drawAllBusy ? "AI đang vẽ…" : `AI vẽ cả danh sách (${drawTargets.length})`}
               </button>
@@ -954,7 +954,7 @@ function DuplicatesPanel({
     <div className="space-y-3">
       <p className="admin-lead max-w-2xl" style={{ marginTop: 0 }}>
         So các câu còn hoạt động trong cùng một chủ đề bằng độ giống văn bản — không tự gộp hay xoá,
-        chỉ gợi ý để thầy xem và lưu trữ bớt câu thừa.
+        chỉ gợi ý để giáo viên xem và lưu trữ bớt câu thừa.
       </p>
       <div className="flex flex-wrap items-center gap-3 admin-card">
         <label className="flex items-center gap-2 text-xs text-slate-400">

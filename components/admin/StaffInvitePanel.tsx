@@ -61,7 +61,7 @@ export default function StaffInvitePanel() {
       await navigator.clipboard.writeText(text);
       toast("success", `Đã chép ${what}.`);
     } catch {
-      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay nhé.");
+      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay.");
     }
   }
 

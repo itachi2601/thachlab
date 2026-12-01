@@ -14,7 +14,7 @@ export function formatHours(n: number): string {
  */
 export function buildNextTierMessage(s: TaMonthlyScore): string {
   if (s.total_score >= 85) {
-    return "Đã đạt mức thưởng đầy đủ (4.000 đ/giờ quy đổi) — giữ vững phong độ nhé.";
+    return "Đã đạt mức thưởng đầy đủ (4.000 đ/giờ quy đổi) — giữ vững phong độ.";
   }
 
   const target = s.total_score < 70 ? 70 : 85;

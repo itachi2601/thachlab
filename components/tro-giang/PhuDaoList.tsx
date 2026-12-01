@@ -168,13 +168,13 @@ export default function PhuDaoList({ assistant }: { assistant: TaAssistant }) {
 
       {classes.length === 0 ? (
         <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-400">
-          Bạn chưa được gán lớp nào. Nhờ thầy gán lớp ở trang Nhân sự để thấy danh sách này.
+          Chưa được gán lớp nào. Liên hệ giáo viên để được gán lớp ở trang Nhân sự để thấy danh sách này.
         </p>
       ) : needs === null ? (
         <p className="text-sm text-slate-400">Đang tải…</p>
       ) : grouped.length === 0 ? (
         <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-500">
-          Chưa em nào trong lớp bị đánh dấu cần phụ đạo.
+          Chưa có học sinh nào trong lớp bị đánh dấu cần phụ đạo.
         </p>
       ) : (
         <div className="space-y-3">
