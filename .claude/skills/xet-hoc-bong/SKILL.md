@@ -40,7 +40,25 @@ Hai bộ trọng số thay thế (thứ tự HC/KV/HT/TT/RL/ĐL): nghiêng hoàn
 
 ## Đầu ra
 
-Báo cáo ngắn: bảng top N (hạng, tên, tổng), lý giải từng em theo 6 tiêu chí, danh sách lưu ý. Thầy hay nhờ thêm: "lấy top 16 xếp lại kèm lý giải", loại em đã nhận học bổng khác rồi xếp lại.
+Báo cáo gồm: (1) một câu nêu quy tắc đồng hạng; (2) bảng top N (Hạng, Sinh viên, Tổng); (3) một dòng nhắc thứ tự điểm thành phần: Hoàn cảnh /30, Khu vực /10, Học tập /25, Thành tích /20, Rèn luyện /5, Động lực /10; (4) **lý giải từng em**; (5) mục "Lưu ý khi dùng bảng này". Thầy hay nhờ thêm: "lấy top 16 xếp lại kèm lý giải", loại em đã nhận học bổng khác rồi xếp lại.
+
+### Cách viết lý giải từng em (thầy chốt 1/12/2026: phải ghi rõ như bản mẫu này)
+
+Mỗi em một đoạn, đánh số theo hạng, tên đậm kèm tổng trong ngoặc. **Đủ cả 6 tiêu chí, theo đúng thứ tự trên, mỗi tiêu chí: tên + điểm + "vì" + dữ kiện lấy từ đơn** (số liệu, tên giải, nghề cha mẹ, tên tỉnh, có/không giấy tờ). Không viết kiểu "hoàn cảnh khó, điểm cao". Tiêu chí không có gì thì ghi điểm và "0"/"không có". Điểm chấm tạm hoặc thiếu dữ kiện phải nói thẳng trong đoạn ("tạm tính", "chưa giấy tờ", "mô tả ngắn").
+
+Mẫu (giữ đúng giọng và mức chi tiết):
+
+> **1. Trần Tiến Đạt (79).** Hoàn cảnh 22 vì nhà 5 người, cha làm rẫy và mẹ buôn cá đều thu nhập bấp bênh, anh học đại học, em lớp 3, em tự làm thêm (chưa có giấy tờ). Khu vực 7 vì ở Đồng Nai xa trường. Học tập 25 (TB 9.09). Thành tích 12 (danh hiệu Xuất sắc toàn ngành Sửa chữa cơ khí K2025). Rèn luyện 4 (Tốt). Động lực 9 vì kế hoạch dùng tiền rõ ràng (tài liệu, dụng cụ).
+
+Quy tắc con:
+- Hoàn cảnh: nêu ai kiếm tiền, ai không làm được, số người phải nuôi, **có giấy tờ hay chưa**.
+- Học tập: ghi con số TB; nhóm tạm tính ghi "(tạm tính vì chưa có điểm số)"; TB <7.0 ghi rõ "mức thấp/thấp nhất trong top".
+- Thành tích: liệt kê tên giải thật, nói rõ nếu chưa biết hạng.
+- Động lực: một vế lý do ("viết quá ngắn", "kế hoạch mua linh kiện, giảm giờ làm thêm").
+- Điểm lệch sự thật dễ gây hiểu nhầm (sinh 1997, ngày sinh sai, 2 đơn trùng) thì thêm một câu cuối đoạn.
+- Cùng nội dung phải có trong tab "Lý giải từng em" của Excel: mỗi ô `N điểm: <dữ kiện>` đủ ý như trên, không rút gọn thành vài chữ.
+
+Đủ 42 em thì viết đoạn cho top N trong báo cáo, còn tab Excel viết cho **tất cả**.
 
 **File Excel** (openpyxl; không có sẵn → `python3 -m venv v && v/bin/pip install openpyxl`; file đặt trong thư mục scratchpad rồi `SendUserFile`, display attach) gồm 3 tab:
 1. **Chấm điểm**: hàng "Trọng số gốc" (D3:I3) và "Trọng số mới" (D4:I4, ô vàng sửa được); bảng từ hàng 7: STT, Họ tên, Ghi chú, 6 cột điểm, **Tổng** `=ROUND(SUMPRODUCT(D7:I7/$D$3:$I$3,$D$4:$I$4),1)`, **Loại trừ** (gõ "x"), **Hạng** `=IF(K7<>"","Loại",COUNTIFS(J,">"&J7,K,"")+COUNTIFS(J,J7,D,">"&D7,K,"")+1)` (cùng điểm → Hoàn cảnh cao hơn trước). Tô xám dòng loại, tô xanh 16 hạng đầu. Đóng băng hàng 6 và cột C.
