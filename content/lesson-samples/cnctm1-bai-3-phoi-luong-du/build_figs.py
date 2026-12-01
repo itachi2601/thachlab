@@ -90,6 +90,12 @@ def fig2():
 # Hình 3: mặt cắt khuôn cát đúc bạc (ống lót)
 def fig3():
     o = [svg_open(420, 205, "Mặt cắt khuôn cát", "f3")]
+    S, OX, OY = 0.9, 20, 10  # thu nhỏ phần khuôn để chừa chỗ ký hiệu mặt phân khuôn hai đầu
+
+    def M(x, y):
+        return OX + S * x, OY + S * y
+
+    o.append(f'<g transform="translate({OX} {OY}) scale({S})">')
     # hai hòm khuôn
     o.append(f'<rect x="20" y="30" width="260" height="80" fill="{SAND}" fill-opacity=".4" stroke="currentColor" stroke-width="2"/>')
     o.append(f'<rect x="20" y="110" width="260" height="80" fill="{SAND}" fill-opacity=".4" stroke="currentColor" stroke-width="2"/>')
@@ -104,15 +110,29 @@ def fig3():
     o.append('<path d="M33 16 L69 16 L57 30 L45 30 Z" fill="none" stroke="currentColor" stroke-width="2"/>')
     # lõi cát (có gối lõi cắm vào cát hai hòm)
     o.append('<rect x="140" y="62" width="40" height="96" fill="#78716c" fill-opacity=".55" stroke="currentColor" stroke-width="1.6"/>')
-    # mặt phân khuôn (nét đứt)
-    o.append('<line x1="10" y1="110" x2="285" y2="110" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/>')
-    # nhãn bên phải + đường dẫn
-    L = [(44, 222, 44, "đậu ngót"), (66, 280, 66, "hòm khuôn trên"), (92, 230, 92, "vật đúc (kim loại)"),
-         (114, 285, 110, "mặt phân khuôn"), (136, 180, 155, "lõi cát"), (176, 280, 176, "hòm khuôn dưới")]
+    o.append('</g>')
+    # mặt phân khuôn (nét đứt) + ký hiệu hai đầu: nét đậm ngắn theo mặt phân khuôn,
+    # đường mảnh vuông góc có mũi tên hai đầu, T phía khuôn trên, D phía khuôn dưới
+    _, yp = M(0, 110)
+    xl, xr = M(20, 0)[0], M(280, 0)[0]
+    o.append(f'<line x1="{xl - 6:.1f}" y1="{yp:.1f}" x2="{xr + 6:.1f}" y2="{yp:.1f}" stroke="currentColor" stroke-width="1.4" stroke-dasharray="6 4"/>')
+    for xs, xt in ((xl - 16, xl - 28), (xr + 12, xr + 24)):
+        o.append(f'<line x1="{xs - 9:.1f}" y1="{yp:.1f}" x2="{xs + 9:.1f}" y2="{yp:.1f}" stroke="currentColor" stroke-width="3"/>')
+        o.append(f'<line x1="{xs:.1f}" y1="{yp - 18:.1f}" x2="{xs:.1f}" y2="{yp + 18:.1f}" stroke="currentColor" stroke-width="1" '
+                 'marker-start="url(#b3f3-ar)" marker-end="url(#b3f3-ar)"/>')
+        o.append(t(f"{xt:.1f}", f"{yp - 8:.1f}", "T", ' text-anchor="middle" font-weight="700"'))
+        o.append(t(f"{xt:.1f}", f"{yp + 18:.1f}", "D", ' text-anchor="middle" font-weight="700"'))
+    # nhãn bên phải + đường dẫn (toạ độ điểm chỉ theo hình gốc, quy đổi qua M)
+    LX = xr + 36
+    L = [(44, 222, 44, "đậu ngót"), (66, 280, 66, "hòm khuôn trên"), (84, 230, 92, "vật đúc (kim loại)"),
+         (148, 180, 155, "lõi cát"), (176, 280, 176, "hòm khuôn dưới")]
     for ty, px, py, s in L:
-        o.append(f'<line x1="{px}" y1="{py}" x2="286" y2="{ty - 4}" stroke="currentColor" stroke-width="1"/>')
-        o.append(t(290, ty, s))
-    o.append(t(74, 14, "đậu rót"))
+        qx, qy = M(px, py)
+        o.append(f'<line x1="{qx:.1f}" y1="{qy:.1f}" x2="{LX - 4:.1f}" y2="{ty - 4}" stroke="currentColor" stroke-width="1"/>')
+        o.append(t(f"{LX:.1f}", ty, s))
+    o.append(t(f"{LX:.1f}", f"{yp + 4:.1f}", "mặt phân khuôn"))
+    cx, cy = M(69, 16)
+    o.append(t(f"{cx + 6:.1f}", f"{cy + 8:.1f}", "đậu rót"))
     o.append('</svg>')
     return fig("".join(o), "Hình 3. Mặt cắt khuôn cát đúc một ống lót: kim loại rót qua đậu rót, điền đầy lòng khuôn quanh lõi cát; đậu ngót bù co ngót khi nguội.")
 
@@ -130,7 +150,8 @@ def fig4():
     for x, y, s in ((170, 60, "a"), (192, 85, "b")):
         o.append(f'<line x1="{x}" y1="178" x2="{x}" y2="{y + 2}" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
         o.append(f'<line x1="150" y1="{y}" x2="{x + 6}" y2="{y}" stroke="currentColor" stroke-width=".8"/>')
-        o.append(t(x + 4, 140, s))
+        ym = (y + 180) / 2
+        o.append(t(x - 3, ym, s, f' text-anchor="middle" transform="rotate(-90 {x - 3} {ym})"'))
     o.append(t(20, 205, "a: trước · b: sau bước"))
     # phải: hai vòng tròn
     cx, cy = 310, 115
@@ -140,10 +161,10 @@ def fig4():
     o.append(t(cx - 6, cy - 8, "d₂"))
     o.append(t(cx - 66, cy + 5, "Z", ' font-weight="700"'))
     o.append(t(cx + 56, cy + 5, "Z", ' font-weight="700"'))
-    o.append(f'<line x1="{cx - 70}" y1="200" x2="{cx + 70}" y2="200" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
+    o.append(f'<line x1="{cx - 70}" y1="206" x2="{cx + 70}" y2="206" stroke="currentColor" stroke-width="1.2" marker-start="url(#b3f4-ar)" marker-end="url(#b3f4-ar)"/>')
     for x in (cx - 70, cx + 70):
-        o.append(f'<line x1="{x}" y1="{cy}" x2="{x}" y2="206" stroke="currentColor" stroke-width=".8"/>')
-    o.append(t(cx - 6, 218, "d₁"))
+        o.append(f'<line x1="{x}" y1="{cy}" x2="{x}" y2="212" stroke="currentColor" stroke-width=".8"/>')
+    o.append(t(cx, 201, "d₁", ' text-anchor="middle"'))
     o.append('</svg>')
     return fig("".join(o), "Hình 4. Vùng tô cam là lượng dư Z của một bước. Mặt phẳng hớt một phía; trục hớt cả hai phía nên hiệu đường kính bằng 2Z.")
 

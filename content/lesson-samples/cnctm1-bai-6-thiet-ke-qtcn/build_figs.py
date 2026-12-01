@@ -214,41 +214,71 @@ def locate(x, y, direction, n):
     return f'<path d="{p}" fill="none" stroke="{GREEN}" stroke-width="2"/>' + lab
 
 
+def leader_tip(x, y, ang_deg, color, size=7):
+    """Đầu mũi tên chevron 30° có đỉnh tại (x, y); đường dẫn đi ra theo góc ang_deg (độ, trục y hướng xuống)."""
+    a = math.radians(ang_deg)
+    pts = []
+    for s_ in (-1, 1):
+        b = a + s_ * math.radians(15)
+        pts.append((x + size * math.cos(b), y + size * math.sin(b)))
+    return (f'<path d="M{pts[0][0]:.1f} {pts[0][1]:.1f} L{x} {y} L{pts[1][0]:.1f} {pts[1][1]:.1f}" '
+            f'fill="none" stroke="{color}" stroke-width="1.5"/>')
+
+
+def ra_sym(x, y, text, color):
+    """Ký hiệu nhám √ có đỉnh chạm mặt tại (x, y), dựng phía trên mặt (ngoài vật liệu); chữ cạnh nét dài."""
+    k = math.tan(math.radians(30))           # nét nghiêng 60° so với phương ngang
+    h1, h2 = 9, 18
+    return (f'<path d="M{x - h1 * k:.1f} {y - h1} L{x} {y} L{x + h2 * k:.1f} {y - h2}" fill="none" '
+            f'stroke="{color}" stroke-width="1.4"/>' + t(round(x + h2 * k + 3, 1), y - 16, text, 12, False, color))
+
+
 def fig6():
-    o = [svg_open(420, 262, "Sơ đồ nguyên công khoét – doa lỗ Ø22 của bạc trượt")]
-    o.append('<defs><pattern id="c6-gach" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
-             '<line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" stroke-width="1"/></pattern></defs>')
+    o = [svg_open(420, 282, "Sơ đồ nguyên công khoét – doa lỗ Ø22 của bạc trượt")]
+    walls = ((86, 104), (166, 184))            # bạc trượt cắt dọc: thành trên và thành dưới
+    o.append('<defs><clipPath id="c6-vl">' + "".join(
+        f'<rect x="150" y="{y1}" width="62" height="{y2 - y1}"/>' for (y1, y2) in walls) + '</clipPath></defs>')
     o.append(t(8, 20, "NC 2: khoét – doa lỗ Ø22", 13, True))
-    # bạc trượt cắt dọc: thành trên và thành dưới
-    for (y1, y2) in ((86, 104), (146, 164)):
-        o.append(f'<rect x="150" y="{y1}" width="62" height="{y2 - y1}" fill="url(#c6-gach)" stroke="currentColor" stroke-width="1.8"/>')
+    # mặt cắt: nét gạch 45°, nét liền, bước 7, cắt theo đúng vùng vật liệu
+    o.append('<g clip-path="url(#c6-vl)" stroke="currentColor" stroke-width="1">')
+    for x in range(150 - 98, 213, 7):
+        o.append(f'<line x1="{x}" y1="184" x2="{x + 98}" y2="86"/>')
+    o.append('</g>')
+    for (y1, y2) in walls:
+        o.append(f'<rect x="150" y="{y1}" width="62" height="{y2 - y1}" fill="none" stroke="currentColor" stroke-width="1.8"/>')
     # mặt lỗ đang gia công: nét đỏ đậm
     o.append(f'<line x1="150" y1="104" x2="212" y2="104" stroke="{RED}" stroke-width="3.5"/>')
-    o.append(f'<line x1="150" y1="146" x2="212" y2="146" stroke="{RED}" stroke-width="3.5"/>')
-    o.append('<line x1="130" y1="125" x2="350" y2="125" stroke="currentColor" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>')
+    o.append(f'<line x1="150" y1="166" x2="212" y2="166" stroke="{RED}" stroke-width="3.5"/>')
+    o.append('<line x1="130" y1="135" x2="364" y2="135" stroke="currentColor" stroke-width="0.8" stroke-dasharray="10 3 2 3"/>')
     # định vị: mặt đầu 3 bậc, mặt trụ ngắn 2 bậc
-    o.append(locate(150, 155, "left", "3"))
+    o.append(locate(150, 95, "left", "3"))
     o.append(locate(166, 86, "up", "2"))
     # kẹp chặt
     o.append(f'<line x1="196" y1="48" x2="196" y2="84" stroke="{BLUE}" stroke-width="2"/>' + arrow_head(196, 85, "down", BLUE, 7))
     o.append(t(204, 56, "W", 13, True, BLUE))
-    o.append(f'<line x1="196" y1="202" x2="196" y2="166" stroke="{BLUE}" stroke-width="2"/>' + arrow_head(196, 165, "up", BLUE, 7))
-    o.append(t(204, 200, "W", 13, True, BLUE))
+    o.append(f'<line x1="196" y1="222" x2="196" y2="186" stroke="{BLUE}" stroke-width="2"/>' + arrow_head(196, 185, "up", BLUE, 7))
+    o.append(t(204, 220, "W", 13, True, BLUE))
     # dao doa đi vào từ bên phải
-    o.append(f'<rect x="222" y="105" width="124" height="40" rx="3" fill="{ORANGE}" fill-opacity="0.2" stroke="{ORANGE}" stroke-width="1.8"/>')
-    o.append(t(300, 98, "mũi doa", 12, True, ORANGE, "middle"))
-    o.append(f'<line x1="330" y1="172" x2="262" y2="172" stroke="currentColor" stroke-width="1.4"/>' + arrow_head(262, 172, "left"))
-    o.append(t(300, 190, "chạy dao S", 12, False, "currentColor", "middle"))
-    # kích thước cần đạt
-    o.append(f'<line x1="206" y1="104" x2="250" y2="64" stroke="{RED}" stroke-width="1"/>')
-    o.append(t(252, 62, "Ø22 +0,021; Ra 1,25", 12, True, RED))
+    o.append(f'<rect x="236" y="107" width="124" height="56" rx="3" fill="{ORANGE}" fill-opacity="0.2" stroke="{ORANGE}" stroke-width="1.8"/>')
+    o.append(t(298, 99, "mũi doa", 12, True, ORANGE, "middle"))
+    o.append(f'<line x1="342" y1="192" x2="274" y2="192" stroke="currentColor" stroke-width="1.4"/>' + arrow_head(274, 192, "left"))
+    o.append(t(308, 210, "chạy dao S", 12, False, "currentColor", "middle"))
+    # kích thước cần đạt: đường dẫn nghiêng 60°, mũi tên chạm mặt lỗ, giá ngang mang chữ
+    tx, ty = 166, 104
+    lx = tx - 31
+    ly = ty + 31 * math.tan(math.radians(60))
+    o.append(f'<path d="M{tx} {ty} L{lx} {ly:.1f} L40 {ly:.1f}" fill="none" stroke="{RED}" stroke-width="1"/>'
+             + leader_tip(tx, ty, 120, RED))
+    o.append(t(42, round(ly - 4, 1), "Ø22 +0,021", 12, True, RED))
+    # nhám mặt lỗ: ký hiệu đặt thẳng lên đường bao mặt lỗ, phía trong lòng lỗ
+    o.append(ra_sym(176, 166, "Ra 1,25", RED))
     # chú giải
-    o.append(f'<path d="M14 218 L28 226 L14 234" fill="none" stroke="{GREEN}" stroke-width="2"/>')
-    o.append(t(36, 230, "định vị (số: bậc tự do khống chế)"))
-    o.append(f'<line x1="260" y1="226" x2="290" y2="226" stroke="{RED}" stroke-width="3.5"/>')
-    o.append(t(298, 230, "mặt gia công"))
-    o.append(f'<line x1="14" y1="250" x2="30" y2="250" stroke="{BLUE}" stroke-width="2"/>' + arrow_head(30, 250, "right", BLUE))
-    o.append(t(36, 254, "W: lực kẹp"))
+    o.append(f'<path d="M14 238 L28 246 L14 254" fill="none" stroke="{GREEN}" stroke-width="2"/>')
+    o.append(t(36, 250, "định vị (số: bậc tự do khống chế)"))
+    o.append(f'<line x1="260" y1="246" x2="290" y2="246" stroke="{RED}" stroke-width="3.5"/>')
+    o.append(t(298, 250, "mặt gia công"))
+    o.append(f'<line x1="14" y1="270" x2="30" y2="270" stroke="{BLUE}" stroke-width="2"/>' + arrow_head(30, 270, "right", BLUE))
+    o.append(t(36, 274, "W: lực kẹp"))
     o.append('</svg>')
     return fig("".join(o), "Hình 6. Sơ đồ nguyên công khoét – doa lỗ bạc trượt (ký hiệu đơn giản hoá; ký hiệu chuẩn tra bảng ký hiệu định vị – kẹp chặt). Thợ nhìn sơ đồ là biết gá thế nào, dao ở đâu, cần đạt gì.")
 

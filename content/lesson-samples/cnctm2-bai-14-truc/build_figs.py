@@ -44,6 +44,12 @@ def Dim(x1, y1, x2, y2, c=BLUE):
             + chevron(x1, y1, x1 - x2, y1 - y2, c, 1.2, L=7))
 
 
+def VT(x, y, s, size=13, c=BLUE):
+    """Chữ kích thước đứng: xoay -90° (đọc từ dưới lên), chân chữ tại x, giữa tại y."""
+    return (f'<text x="{x:.1f}" y="{y:.1f}" fill="{c}" font-size="{size}" font-weight="700" text-anchor="middle" '
+            f'transform="rotate(-90 {x:.1f} {y:.1f})">{s}</text>')
+
+
 def Rot(cx, cy, rx, ry, t0, t1, c=RED, w=2.2):
     """Cung elip (độ, y hướng xuống) từ t0 tới t1 + đầu V ở t1: chiều quay."""
     n = 30
@@ -97,12 +103,16 @@ def fig_dang_truc():
     o = []
     # a) trục trơn
     o.append(T(12, 18, "a) Trục trơn", 13, w="700"))
-    o.append(Ln(14, 56, 200, 56, w=1, dash="6 4"))
-    o.append(R(24, 44, 166, 24))
-    o.append(Dim(24, 84, 190, 84))
-    o.append(T(107, 100, "L", 13, "middle", "700", BLUE))
-    o.append(Dim(200, 44, 200, 68))
-    o.append(T(206, 60, "d", 13, w="700", c=BLUE))
+    o.append(Ln(14, 56, 196, 56, w=1, dash="6 4"))
+    o.append(R(24, 42, 166, 28))
+    # L: đường gióng từ hai mặt đầu, chữ giữa phía trên đường kích thước
+    o.append(Ln(24, 72, 24, 93, BLUE, 0.9) + Ln(190, 72, 190, 93, BLUE, 0.9))
+    o.append(Dim(24, 90, 190, 90))
+    o.append(T(107, 86, "L", 13, "middle", "700", BLUE))
+    # Ød: đường gióng từ đường sinh, chữ xoay đọc từ dưới lên, bên trái đường kích thước
+    o.append(Ln(192, 42, 219, 42, BLUE, 0.9) + Ln(192, 70, 219, 70, BLUE, 0.9))
+    o.append(Dim(216, 42, 216, 70))
+    o.append(VT(212, 56, "Ød"))
     o.append(T(12, 118, "L/d &lt; 4: ngắn", 12))
     o.append(T(12, 133, "L/d = 4 ÷ 10: thường", 12))
     o.append(T(12, 148, "L/d &gt; 10: dài", 12))
@@ -130,8 +140,10 @@ def fig_dang_truc():
     e = 16
     o.append(R(288, cy - e - 14, 64, 28, f'fill="{GREEN}" fill-opacity="0.25" stroke="{GREEN}" stroke-width="1.5"'))
     o.append(Ln(280, cy - e, 360, cy - e, GREEN, 1, "4 3"))
-    o.append(Ln(320, cy - e, 320, cy, BLUE, 1.4))
-    o.append(T(326, cy - e / 2 + 5, "e", 13, w="700", c=BLUE))
+    # e: chật → mũi tên đặt ngoài, chạm hai đường tâm (đóng vai đường gióng); chữ xoay, bên trái
+    o.append(Ln(320, cy - e - 12, 320, cy + 12, BLUE, 1.2))
+    o.append(chevron(320, cy - e, 0, 1, BLUE, 1.2, L=7) + chevron(320, cy, 0, -1, BLUE, 1.2, L=7))
+    o.append(VT(316, cy - e / 2, "e"))
     o.append(T(320, 266, "cổ lệch (xanh lá) lệch tâm e", 12, "middle"))
     o.append(T(320, 282, "trục cam, trục khuỷu", 12, "middle"))
     return fig(svg(292, "Bốn dạng chi tiết trục: trơn, bậc, rỗng, lệch tâm", o),

@@ -245,7 +245,8 @@ def fig6():
         o.append(f'<line x1="{170 + dx}" y1="{step}" x2="{190 + dx}" y2="{step}" stroke="currentColor" stroke-width=".8" stroke-dasharray="3 2"/>')
         o.append(f'<line x1="{185 + dx}" y1="{top}" x2="{185 + dx}" y2="{step}" stroke="currentColor" stroke-width="1.2" '
                  'marker-start="url(#b4f6-ar)" marker-end="url(#b4f6-ar)"/>')
-        o.append(t(189 + dx, 118, "35"))
+        xm, ym = 182 + dx, (top + step) / 2
+        o.append(t(xm, ym, "35", f' text-anchor="middle" transform="rotate(-90 {xm} {ym})"'))
         o.append(tc(58 + dx, top + 16, "C", RED, ' font-weight="700"'))
         o.append(tc(58 + dx, bot - 6, "B", BLUE, ' font-weight="700"'))
         o.append(f'<line x1="{50 + dx}" y1="{top}" x2="{120 + dx}" y2="{top}" stroke="{RED}" stroke-width="3"/>')
@@ -258,7 +259,7 @@ def fig6():
     o.append(f'<line x1="26" y1="{top}" x2="46" y2="{top}" stroke="currentColor" stroke-width=".8" stroke-dasharray="3 2"/>')
     o.append(f'<line x1="30" y1="{top}" x2="30" y2="{bot}" stroke="currentColor" stroke-width="1.2" '
              'marker-start="url(#b4f6-ar)" marker-end="url(#b4f6-ar)"/>')
-    o.append(t(6, 142, "65"))
+    o.append(t(27, (top + bot) / 2, "65", f' text-anchor="middle" transform="rotate(-90 27 {(top + bot) / 2})"'))
     o.append(tc(20, 234, "chuẩn B ≠ gốc C", RED))
     o.append(tc(20, 254, f"{EPS_C}(35) = 0,24 mm", RED, ' font-weight="700"'))
     # phải: mặt C áp vào tấm tì cố định của đồ gá, lực W đẩy từ dưới

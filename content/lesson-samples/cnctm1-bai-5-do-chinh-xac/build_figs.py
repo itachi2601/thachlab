@@ -139,12 +139,12 @@ def fig3():
     o.append(f'<line x1="200" y1="{cusp:.1f}" x2="200" y2="{BOT}" stroke="{RED}" stroke-width="1.5"/>')
     o.append(t(204, 112, "Rz", 13, True, RED))
     # S giữa hai đáy
-    o.append('<line x1="50" y1="140" x2="50" y2="178" stroke="currentColor" stroke-dasharray="3 3"/>')
-    o.append('<line x1="150" y1="140" x2="150" y2="178" stroke="currentColor" stroke-dasharray="3 3"/>')
-    o.append('<line x1="50" y1="172" x2="150" y2="172" stroke="currentColor" stroke-width="1.2"/>')
-    o.append(arrow_head(50, 172, "left") + arrow_head(150, 172, "right"))
-    o.append(t(100, 192, "S", 13, True, anchor="middle"))
-    o.append(t(170, 192, "bước dao tiến mỗi vòng quay"))
+    o.append('<line x1="50" y1="140" x2="50" y2="192" stroke="currentColor" stroke-dasharray="3 3"/>')
+    o.append('<line x1="150" y1="140" x2="150" y2="192" stroke="currentColor" stroke-dasharray="3 3"/>')
+    o.append('<line x1="50" y1="186" x2="150" y2="186" stroke="currentColor" stroke-width="1.2"/>')
+    o.append(arrow_head(50, 186, "left") + arrow_head(150, 186, "right"))
+    o.append(t(100, 181, "S", 13, True, anchor="middle"))
+    o.append(t(162, 190, "bước dao tiến mỗi vòng quay"))
     o.append('</svg>')
     return fig("".join(o), "Hình 3. Mũi dao tròn bán kính r tiến S mỗi vòng, để lại các nhấp nhô cao Rz. S nhỏ hoặc r lớn → nhấp nhô thấp.")
 

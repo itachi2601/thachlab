@@ -41,6 +41,12 @@ def Dim(x1, y1, x2, y2, c="currentColor"):
             + chevron(x1, y1, x1 - x2, y1 - y2, c, 1.1, L=7))
 
 
+def VT(x, y, s, size=13, c="currentColor"):
+    """Chữ kích thước đứng: xoay -90° (đọc từ dưới lên), chân chữ tại x, giữa tại y."""
+    return (f'<text x="{x:.1f}" y="{y:.1f}" fill="{c}" font-size="{size}" font-weight="700" text-anchor="middle" '
+            f'transform="rotate(-90 {x:.1f} {y:.1f})">{s}</text>')
+
+
 def Rot(cx, cy, rx, ry, t0, t1, c=RED, w=2.2):
     n = 30
     pts = [(cx + rx * math.cos(math.radians(t0 + (t1 - t0) * i / n)),
@@ -100,21 +106,29 @@ def fig_loai_bac():
     ox, oy = cells[0]
     ax = oy + 58
     top = [(ox + 30, oy + 22), (ox + 170, oy + 22), (ox + 170, oy + 40), (ox + 30, oy + 40)]
-    o += [P(top), P(mirror(top, ax)), Ln(ox + 18, ax, ox + 182, ax, w=1, dash="6 4")]
-    o.append(Dim(ox + 186, oy + 22, ox + 186, 2 * ax - oy - 22))
-    o.append(T(ox + 192, ax + 5, "D", 13, "start", "700"))
-    o.append(Dim(ox + 120, oy + 40, ox + 120, 2 * ax - oy - 40))
-    o.append(T(ox + 126, ax - 4, "d", 13, "start", "700"))
-    o.append(Dim(ox + 30, oy + 104, ox + 170, oy + 104))
-    o.append(T(ox + 24, oy + 109, "L", 13, "end", "700"))
-    o.append(T(ox + 100, oy + 128, "a) Bạc trơn", 13, "middle", "700"))
+    o += [P(top), P(mirror(top, ax)), Ln(ox + 24, ax, ox + 178, ax, w=1, dash="6 4")]
+    yD1, yD2 = oy + 22, 2 * ax - oy - 22        # đường sinh ngoài
+    yd1, yd2 = oy + 40, 2 * ax - oy - 40        # đường sinh lỗ
+    # ØD bên phải: đường gióng từ đường sinh ngoài, vượt đường kích thước 3
+    o.append(Ln(ox + 172, yD1, ox + 199, yD1, w=0.8) + Ln(ox + 172, yD2, ox + 199, yD2, w=0.8))
+    o.append(Dim(ox + 196, yD1, ox + 196, yD2))
+    o.append(VT(ox + 192, ax, "ØD"))
+    # Ød bên trái: đường gióng từ đường sinh lỗ ra qua mặt đầu (tránh chữ đè đường tâm)
+    o.append(Ln(ox + 28, yd1, ox + 15, yd1, w=0.8) + Ln(ox + 28, yd2, ox + 15, yd2, w=0.8))
+    o.append(Dim(ox + 18, yd1, ox + 18, yd2))
+    o.append(VT(ox + 14, ax, "Ød"))
+    # L phía dưới: đường gióng từ hai mặt đầu, chữ giữa phía trên đường kích thước
+    o.append(Ln(ox + 30, yD2 + 2, ox + 30, oy + 117, w=0.8) + Ln(ox + 170, yD2 + 2, ox + 170, oy + 117, w=0.8))
+    o.append(Dim(ox + 30, oy + 114, ox + 170, oy + 114))
+    o.append(T(ox + 100, oy + 110, "L", 13, "middle", "700"))
+    o.append(T(ox + 100, oy + 134, "a) Bạc trơn", 13, "middle", "700"))
     # b) bạc có gờ
     ox, oy = cells[1]
     ax = oy + 58
     top = [(ox + 30, oy + 8), (ox + 54, oy + 8), (ox + 54, oy + 22), (ox + 180, oy + 22),
            (ox + 180, oy + 40), (ox + 30, oy + 40)]
     o += [P(top), P(mirror(top, ax)), Ln(ox + 18, ax, ox + 192, ax, w=1, dash="6 4")]
-    o.append(T(ox + 105, oy + 128, "b) Bạc có gờ", 13, "middle", "700"))
+    o.append(T(ox + 105, oy + 134, "b) Bạc có gờ", 13, "middle", "700"))
     # c) bạc lỗ côn
     ox, oy = cells[2]
     ax = oy + 58
