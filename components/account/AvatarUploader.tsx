@@ -31,7 +31,7 @@ export default function AvatarUploader({
     event.target.value = "";
     if (!file) return;
     if (file.size > MAX_FILE_SIZE) {
-      toast("error", "Ảnh quá lớn — chọn ảnh dưới 8MB nhé.");
+      toast("error", "Ảnh quá lớn — chọn ảnh dưới 8MB.");
       return;
     }
     setBusy(true);
@@ -41,7 +41,7 @@ export default function AvatarUploader({
       toast("success", "Đã đổi ảnh đại diện.");
     } catch (error) {
       const msg = (error as { message?: string } | null)?.message;
-      toast("error", msg ? `Không đổi được ảnh: ${msg}` : "Không đổi được ảnh, thử lại nhé.");
+      toast("error", msg ? `Không đổi được ảnh: ${msg}` : "Không đổi được ảnh. Vui lòng thử lại.");
     } finally {
       setBusy(false);
     }

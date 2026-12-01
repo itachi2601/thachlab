@@ -354,7 +354,7 @@ function TrapSlide({
         <aside className={s.why}>
           {commonWrong && (
             <div className={s.whyStat}>
-              <b>Nhiều bạn:</b> {commonWrong}
+              <b>Nhiều học sinh:</b> {commonWrong}
             </div>
           )}
           {why && (
@@ -397,7 +397,7 @@ function TopicsSlide({ insights, ai }: { insights: ReturnType<typeof computeRevi
     <section className={s.slide}>
       <p className={s.eyebrow}>Ôn lại trước buổi sau</p>
       {items.length === 0 ? (
-        <p className={s.message}>Không có chủ đề nào dưới 70% — cả lớp giữ nhịp này nhé.</p>
+        <p className={s.message}>Không có chủ đề nào dưới 70% — cả lớp giữ nhịp này.</p>
       ) : (
         <ol className={s.topics}>
           {items.map((t, k) => (

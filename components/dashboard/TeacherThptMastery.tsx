@@ -272,7 +272,7 @@ function GroupPanel({
       </div>
 
       {needHelp.length === 0 ? (
-        <p className="text-sm text-emerald-300">Chưa có em nào cần ôn lại bài này (trong số em đủ dữ liệu).</p>
+        <p className="text-sm text-emerald-300">Chưa có học sinh nào cần ôn lại bài này (trong số học sinh đủ dữ liệu).</p>
       ) : (
         <>
           <div>
@@ -280,19 +280,19 @@ function GroupPanel({
             <ul className="space-y-2">
               {perTopic.slice(0, 6).map((t) => (
                 <li key={t.tid} className="rounded-xl bg-white/[.04] px-4 py-3 text-sm">
-                  <p className="font-semibold text-slate-100">{t.weak.length} em · {t.isLesson ? "Câu tổng hợp của bài" : t.name}</p>
+                  <p className="font-semibold text-slate-100">{t.weak.length} HS · {t.isLesson ? "Câu tổng hợp của bài" : t.name}</p>
                   <p className="mt-1 text-xs leading-relaxed text-slate-400">{t.weak.map(n).join(", ")}</p>
                 </li>
               ))}
             </ul>
           </div>
           <div>
-            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-400">Gợi ý chia nhóm (em vững kèm em chưa vững)</p>
+            <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-400">Gợi ý chia nhóm (HS vững kèm HS chưa vững)</p>
             <ul className="space-y-2">
               {groups.map((g, i) => (
                 <li key={i} className="rounded-xl bg-white/[.04] px-4 py-3 text-sm text-slate-200">
                   <p><b>Nhóm {i + 1}:</b> {g.weak.map(n).join(", ")}</p>
-                  <p className="text-xs text-slate-400">{g.helper ? `Kèm: ${n(g.helper)}` : "Chưa có em nào nắm vững để kèm — giáo viên dạy lại nhóm này"}</p>
+                  <p className="text-xs text-slate-400">{g.helper ? `Kèm: ${n(g.helper)}` : "Chưa có học sinh nào nắm vững để kèm — giáo viên dạy lại nhóm này"}</p>
                 </li>
               ))}
             </ul>

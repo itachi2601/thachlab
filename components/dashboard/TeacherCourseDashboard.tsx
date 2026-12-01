@@ -196,7 +196,7 @@ export default function TeacherCourseDashboard() {
     <section className="relative overflow-hidden rounded-3xl border border-line bg-panel p-6 sm:p-8">
       <div className="relative">
         <p className="text-xs font-bold uppercase tracking-[.16em] text-orange-300">Dashboard giáo viên</p>
-        <h2 className="mt-2 font-display text-2xl font-bold text-ink">Chào {profile?.full_name || "thầy/cô"} 👋</h2>
+        <h2 className="mt-2 font-display text-2xl font-bold text-ink">Chào {profile?.full_name || "giáo viên"} 👋</h2>
         <p className="mt-2 text-sm text-muted">{selectedCourse ? `Đang xem ${selectedCourse.class_label || selectedCourse.name} · ${selectedCourse.school_year} · ${students.length} học sinh` : "Chọn môn học và lớp bên dưới để bắt đầu theo dõi học sinh."}</p>
         {courseError&&<p className="mt-2 text-xs text-red-300">{courseError}</p>}
       </div>

@@ -129,7 +129,7 @@ export default function TeacherThptTutoring({
     setBusy(true);
     try {
       const n = await refreshClassNeeds(classId);
-      toast("success", `Đã rà lại ${n} em theo kết quả bài kiểm tra gần nhất.`);
+      toast("success", `Đã rà lại ${n} HS theo kết quả bài kiểm tra gần nhất.`);
       load();
     } catch (e) {
       toast("error", e instanceof Error ? e.message : "Chưa rà lại được.");
@@ -155,9 +155,9 @@ export default function TeacherThptTutoring({
           <div>
             <h2 className="font-display text-xl font-bold text-white">Phụ đạo theo chủ đề</h2>
             <p className="mt-1 text-sm text-slate-400">
-              Sinh tự động từ 2 bài gần nhất của mỗi em: sai từ một nửa số câu của một phần
+              Sinh tự động từ 2 bài gần nhất của mỗi HS: sai từ một nửa số câu của một phần
               (tối thiểu 3 câu) thì phần đó vào danh sách cần phụ đạo. Trợ giảng tick phần đã
-              dạy khi ghi buổi; em làm đúng lại ở bài sau thì mục tự đóng.
+              dạy khi ghi buổi; HS làm đúng lại ở bài sau thì mục tự đóng.
             </p>
           </div>
           <button
@@ -171,7 +171,7 @@ export default function TeacherThptTutoring({
         </div>
 
         <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <Metric label="Em cần phụ đạo" value={counts.students} tone="text-red-300" />
+          <Metric label="HS cần phụ đạo" value={counts.students} tone="text-red-300" />
           <Metric label="Phần chưa ai nhận" value={counts.open} tone="text-amber-300" />
           <Metric label="Phần đã dạy" value={counts.tutored} tone="text-blue-300" />
           <Metric label="Phần đã khắc phục" value={counts.cleared} tone="text-emerald-300" />
@@ -219,7 +219,7 @@ export default function TeacherThptTutoring({
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Tìm tên em…"
+            placeholder="Tìm tên học sinh…"
             aria-label="Tìm tên học sinh"
             className="w-full bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none"
           />
@@ -231,11 +231,11 @@ export default function TeacherThptTutoring({
       ) : byStudent.length === 0 ? (
         <p className="rounded-2xl border border-dashed border-white/10 p-10 text-center text-sm text-slate-500">
           Chưa có mục phụ đạo nào. Đề phải được gắn chủ đề cho từng câu thì hệ thống mới
-          chỉ ra được em hổng phần nào — gắn ở trang Quản trị → Chủ đề, rồi bấm “Rà lại cả lớp”.
+          chỉ ra được HS hổng phần nào — gắn ở trang Quản trị → Chủ đề, rồi bấm “Rà lại cả lớp”.
         </p>
       ) : shownStudents.length === 0 ? (
         <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-500">
-          Không có em nào tên khớp “{query.trim()}”.
+          Không có học sinh nào tên khớp “{query.trim()}”.
         </p>
       ) : (
         <div className="max-h-[36rem] space-y-3 overflow-y-auto pr-1">

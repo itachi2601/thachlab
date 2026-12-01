@@ -44,7 +44,7 @@ export default function ParentAttendanceCard({ studentId }: { studentId: string 
       <h2 className="font-display text-lg font-semibold text-ink">Con có đi học đều không?</h2>
       {recent.length === 0 ? (
         <p className="parent-copy mt-2 text-muted">
-          Trong 30 ngày qua thầy chưa điểm danh buổi nào. Khi có điểm danh, phụ huynh sẽ thấy ở đây.
+          Trong 30 ngày qua giáo viên chưa điểm danh buổi nào. Khi có điểm danh, phụ huynh sẽ thấy ở đây.
         </p>
       ) : (
         <>

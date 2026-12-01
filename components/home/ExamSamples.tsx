@@ -40,7 +40,7 @@ export default function ExamSamples() {
           </Link>
         </p>
         <p className="mt-2 max-w-2xl text-base leading-relaxed text-muted">
-          Đang thử nghiệm đến 2027. Em đăng ký, làm bài, gặp chỗ sai thì báo giúp thầy.
+          Đang thử nghiệm đến 2027. Đăng ký, làm bài; gặp chỗ sai vui lòng báo giáo viên.
         </p>
       </div>
     </section>

@@ -67,7 +67,7 @@ export default function ParentGoal({ studentId, avg }: { studentId: string; avg:
       </div>
       {goal === null ? (
         <p className="parent-copy mt-2 text-muted">
-          Chọn một mức để xem con còn cách bao xa. Mục tiêu chỉ lưu trên điện thoại này, thầy không thấy.
+          Chọn một mức để xem con còn cách bao xa. Mục tiêu chỉ lưu trên điện thoại này, giáo viên không thấy.
         </p>
       ) : avg === null ? null : avg >= goal ? (
         <p className="parent-copy mt-2 text-ok">

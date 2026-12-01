@@ -28,7 +28,7 @@ export default function ProfileEditCard() {
       await refreshProfile();
       toast("success", "Đã lưu họ tên.");
     } catch {
-      toast("error", "Không lưu được, thử lại nhé.");
+      toast("error", "Không lưu được. Vui lòng thử lại.");
     } finally {
       setBusy(false);
     }
@@ -45,7 +45,7 @@ export default function ProfileEditCard() {
         <label className="block text-sm text-slate-300">
           Email đăng nhập
           <input value={session.user.email ?? ""} readOnly className="mt-1.5 min-h-11 w-full rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 text-slate-400" />
-          <span className="mt-1 block text-xs text-slate-400">Email gắn với tài khoản, muốn đổi hãy nhắn thầy.</span>
+          <span className="mt-1 block text-xs text-slate-400">Email gắn với tài khoản, muốn đổi vui lòng liên hệ giáo viên.</span>
         </label>
         <div className="flex flex-wrap items-center gap-3 sm:col-span-2">
           <button disabled={!changed || busy} className="min-h-11 rounded-xl bg-blue-600 px-5 text-sm font-bold text-white disabled:opacity-50">{busy ? "Đang lưu…" : "Lưu họ tên"}</button>

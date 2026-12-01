@@ -73,7 +73,7 @@ function RequestRow({ req, onDone }: { req: ParentLinkRequest; onDone: () => voi
           {!picked && req.matched && <span className="text-muted"> (đoán theo tên + ngày sinh)</span>}
         </p>
       ) : (
-        <p className="mt-2 text-sm text-warn">Chưa đoán được em nào — tìm em theo tên rồi chọn.</p>
+        <p className="mt-2 text-sm text-warn">Chưa đoán được học sinh nào — tìm theo tên rồi chọn.</p>
       )}
 
       <div className="mt-2 flex flex-wrap gap-2">
@@ -84,12 +84,12 @@ function RequestRow({ req, onDone }: { req: ParentLinkRequest; onDone: () => voi
           aria-label="Tìm học sinh theo tên"
         />
         <button type="button" onClick={search} className="inline-flex min-h-11 items-center gap-1 rounded-lg border border-line px-3 text-sm text-ink">
-          <Search size={14} /> Tìm em khác
+          <Search size={14} /> Tìm học sinh khác
         </button>
       </div>
       {options && (
         <ul className="mt-2 space-y-1">
-          {options.length === 0 && <li className="text-[13px] text-muted">Không thấy em nào.</li>}
+          {options.length === 0 && <li className="text-[13px] text-muted">Không thấy học sinh nào.</li>}
           {options.map((o) => (
             <li key={o.id}>
               <button
@@ -153,7 +153,7 @@ export default function ParentLinkRequestsPanel() {
         <h2 className="font-display font-semibold text-ink">Phụ huynh xin nối với con ({items.length})</h2>
       </div>
       <p className="mt-1 text-[13px] text-muted">
-        Thông tin chưa khớp hồ sơ đăng ký nên chưa tự nối. Kiểm tên, ngày sinh, SĐT rồi duyệt — phụ huynh và em đều nhận thông báo.
+        Thông tin chưa khớp hồ sơ đăng ký nên chưa tự nối. Kiểm tên, ngày sinh, SĐT rồi duyệt — phụ huynh và học sinh đều nhận thông báo.
       </p>
       <ul className="mt-3 space-y-3">
         {items.map((r) => (

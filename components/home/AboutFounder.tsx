@@ -73,7 +73,7 @@ export default function AboutFounder() {
             Nghề chính của thầy là giảng viên ngành Cơ khí tại {CONTACT.school}. Thầy giảng dạy cơ khí chế tạo — tiện, phay,
             CNC — cùng sinh viên, nên với thầy vật lý chưa bao giờ chỉ nằm trên giấy: mỗi kiến thức
             đều phải đi kèm một ví dụ cụ thể ngoài đời — lực ma sát là chuyện bánh xe, áp suất là chuyện
-            nồi áp suất trong bếp — để em hiểu và dùng được, không học thuộc để trả bài.
+            nồi áp suất trong bếp — để học sinh hiểu và dùng được, không học thuộc để trả bài.
           </p>
           <blockquote className="mt-8 border-l-2 border-primary pl-5">
             <p className="font-display text-xl italic leading-snug text-ink">
@@ -90,7 +90,7 @@ export default function AboutFounder() {
           </p>
           <p className="mt-6 text-base leading-relaxed text-muted">
             ThachLab là nơi thầy gom bài giảng, bài tập và đề kiểm tra của tất cả các lớp đó vào một
-            chỗ, để em học ở nhà vẫn theo đúng nhịp trên lớp.
+            chỗ, để học sinh học ở nhà vẫn theo đúng nhịp trên lớp.
           </p>
 
           {/* Ghi nhận cách làm ra trang web — thầy chốt 5/10/2026: nói rõ vai trò của thầy và của AI,
@@ -101,7 +101,7 @@ export default function AboutFounder() {
               Website này do thầy Ngô Diệu Thạch thiết kế nội dung và xây dựng cùng trợ lý AI Claude
               (Anthropic). Thầy là người dạy, chọn bài, soạn đề và duyệt từng nội dung đăng lên; Claude
               hỗ trợ lập trình trang web và soạn thảo bài giảng theo yêu cầu của thầy. Mọi kiến thức
-              và đề kiểm tra em thấy ở đây đều đã qua tay thầy trước khi đến với em.
+              và đề kiểm tra ở đây đều đã qua tay thầy Thạch trước khi đến với học sinh.
             </p>
           </div>
 

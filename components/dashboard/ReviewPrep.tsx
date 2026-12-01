@@ -162,7 +162,7 @@ export default function ReviewPrep({
               {!ai && !loading && !error && (
                 <p className="rp-muted">
                   AI đọc tỉ lệ đúng, phương án nhiễu được chọn và đáp số sai hay gặp của cả lớp (không gửi tên học
-                  sinh) để đoán chỗ các em hiểu sai và gợi ý nên ôn gì trước khi chữa. Mất khoảng 20–60 giây.
+                  sinh) để đoán chỗ học sinh hiểu sai và gợi ý nên ôn gì trước khi chữa. Mất khoảng 20–60 giây.
                 </p>
               )}
               {ai && (
@@ -221,7 +221,7 @@ export default function ReviewPrep({
                       </ul>
                     </>
                   )}
-                  <p className="rp-muted rp-small">Gợi ý của AI — thầy/cô đối chiếu trước khi dùng.</p>
+                  <p className="rp-muted rp-small">Gợi ý của AI — giáo viên đối chiếu trước khi dùng.</p>
                 </>
               )}
             </section>

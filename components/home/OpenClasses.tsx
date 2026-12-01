@@ -32,8 +32,8 @@ export default function OpenClasses({ stats }: { stats: HomeStats | null }) {
   return (
     <section className="bg-bg px-6 pb-8 pt-2 lg:px-12">
       <div className="mx-auto max-w-6xl">
-        <h2 className="font-display text-xl font-bold text-ink sm:text-2xl">Em học lớp mấy?</h2>
-        <p className="mt-1 text-sm text-ink">Bấm vào lớp của em để vào bài học.</p>
+        <h2 className="font-display text-xl font-bold text-ink sm:text-2xl">Chọn lớp</h2>
+        <p className="mt-1 text-sm text-ink">Chọn lớp để vào bài học.</p>
         <ul className="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4">
           {MANAGED_CLASSES.filter((managed) => managed.slug !== AVCN_CLASS_SLUG && managed.slug !== CASIO_CLASS_SLUG && managed.slug !== WORLDSKILLS_CLASS_SLUG && managed.slug !== CNCTM_CLASS_SLUG && managed.slug !== GCPT_CLASS_SLUG && managed.slug !== CNCTM2_CLASS_SLUG).map((managed) => {
             const copy = CLASS_COPY[managed.slug] ?? { level: "", grade: classGrade(managed.name) ?? "", title: managed.name };

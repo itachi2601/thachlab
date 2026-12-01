@@ -46,7 +46,7 @@ export default function ParentLinkCard({ studentId, studentName }: { studentId: 
       await navigator.clipboard.writeText(text);
       toast("success", `Đã chép ${what}.`);
     } catch {
-      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay nhé.");
+      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay.");
     }
   }
 
@@ -91,7 +91,7 @@ export default function ParentLinkCard({ studentId, studentName }: { studentId: 
       </div>
       <p className="mt-1 text-sm text-slate-400">
         Tạo mã, gửi link qua Zalo. Phụ huynh mở link, tạo tài khoản là xem được điểm, chủ đề còn yếu
-        và tình hình phụ đạo của em — chỉ xem, không sửa được gì.
+        và tình hình phụ đạo của học sinh — chỉ xem, không sửa được gì.
       </p>
 
       <div className="mt-4 flex flex-wrap gap-2">

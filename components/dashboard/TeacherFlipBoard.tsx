@@ -372,7 +372,7 @@ export function FlipBoardView({
                                 {topWrong && (
                                   <>
                                     <br />
-                                    Nhầm nhiều nhất ({topWrong.n} em): {letter(topWrong.i)}. {question.options[topWrong.i]}
+                                    Nhầm nhiều nhất ({topWrong.n} HS): {letter(topWrong.i)}. {question.options[topWrong.i]}
                                   </>
                                 )}
                               </p>
@@ -386,7 +386,7 @@ export function FlipBoardView({
 
               <div>
                 <h5 className={subhead}>
-                  <MessageCircleQuestion size={15} aria-hidden /> Chỗ em chưa rõ ({prep.notes.length})
+                  <MessageCircleQuestion size={15} aria-hidden /> Chỗ HS chưa rõ ({prep.notes.length})
                 </h5>
                 {prep.notes.length ? (
                   <ul className="mt-2 max-h-56 space-y-2 overflow-y-auto">
@@ -444,12 +444,12 @@ export function FlipBoardView({
           {prep.available && (
             <div>
               <h5 className={subhead}>Gợi ý lượt đầu</h5>
-              <p className="mt-1 text-xs text-muted">Em đã chuẩn bị vào máy thật trước; em chưa đạt ngồi WinNC, đọc lại gói rồi đổi trạm.</p>
+              <p className="mt-1 text-xs text-muted">HS đã chuẩn bị vào máy thật trước; HS chưa đạt ngồi WinNC, đọc lại gói rồi đổi trạm.</p>
               <div className="mt-2 space-y-2">
-                <Group tone="ok" label={`Máy thật trước · ${prep.ready.length} em`} items={prep.ready} onOpen={onOpenStudent} empty="Chưa em nào đạt câu chuẩn bị." />
+                <Group tone="ok" label={`Máy thật trước · ${prep.ready.length} HS`} items={prep.ready} onOpen={onOpenStudent} empty="Chưa có học sinh nào đạt câu chuẩn bị." />
                 <Group
                   tone="warn"
-                  label={`WinNC trước · ${startAtWinnc.length} em`}
+                  label={`WinNC trước · ${startAtWinnc.length} HS`}
                   items={startAtWinnc.map((item) => ({ ...item, name: "best" in item ? `${item.name} (${item.best}/${prep.questions.length})` : item.name }))}
                   onOpen={onOpenStudent}
                   empty="Cả lớp đã đạt câu chuẩn bị."
@@ -462,7 +462,7 @@ export function FlipBoardView({
             <div className={`rounded-xl border p-3 ${board.cutBlocked.length ? "border-danger/40 bg-danger/5" : "border-ok/30 bg-ok/5"}`}>
               <h5 className={`flex items-center gap-1.5 text-sm font-bold ${board.cutBlocked.length ? "text-danger" : "text-ok"}`}>
                 <ShieldAlert size={15} aria-hidden />
-                {board.cutBlocked.length ? `Chưa được cắt thật · ${board.cutBlocked.length} em` : "Cả lớp đủ quyền cắt thật"}
+                {board.cutBlocked.length ? `Chưa được cắt thật · ${board.cutBlocked.length} HS` : "Cả lớp đủ quyền cắt thật"}
               </h5>
               {board.cutBlocked.length > 0 && (
                 <ul className="mt-2 max-h-48 space-y-1 overflow-y-auto">
@@ -482,7 +482,7 @@ export function FlipBoardView({
             <span className="flex items-center gap-3">
               <Hourglass size={18} className={`shrink-0 ${board.waiting.length ? "text-warn" : "text-muted"}`} aria-hidden />
               <span>
-                <strong className="block text-sm text-ink">Chờ thầy duyệt tại xưởng · {board.waiting.length} em</strong>
+                <strong className="block text-sm text-ink">Chờ giáo viên duyệt tại xưởng · {board.waiting.length} HS</strong>
                 <small className="text-xs text-muted">
                   {board.waiting.length
                     ? board.waiting
@@ -546,7 +546,7 @@ export function FlipBoardView({
             </ul>
             {focusGate && session.gateCheck && (
               <p className="mt-2 text-xs text-muted">
-                Cuối buổi {session.no} chốt {focusGate.gate.id}: còn {total - focusGate.byStatus.dat.length} em chưa đạt.
+                Cuối buổi {session.no} chốt {focusGate.gate.id}: còn {total - focusGate.byStatus.dat.length} HS chưa đạt.
               </p>
             )}
           </div>
@@ -568,7 +568,7 @@ export function FlipBoardView({
                 ))}
               </ul>
             ) : (
-              <p className="mt-2 text-sm text-muted">Chưa em nào chậm cổng đã chốt hay bỏ chuẩn bị từ 2 buổi.</p>
+              <p className="mt-2 text-sm text-muted">Chưa có học sinh nào chậm cổng đã chốt hay bỏ chuẩn bị từ 2 buổi.</p>
             )}
           </div>
 

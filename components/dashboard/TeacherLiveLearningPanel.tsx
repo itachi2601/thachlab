@@ -74,17 +74,17 @@ export default function TeacherLiveLearningPanel({
 
   async function copyReminder(row: Row) {
     const message = row.needsAttention
-      ? `Thầy/cô thấy em đang học bài “${row.lessonTitle}” khá lâu. Em đang vướng phần nào để thầy/cô hỗ trợ không?`
-      : `Em đang học đến bài “${row.lessonTitle}”. Cố gắng hoàn thành phần đang học, nếu có chỗ chưa hiểu hãy báo thầy/cô nhé.`;
+      ? `Học sinh đang học bài “${row.lessonTitle}” khá lâu. Vui lòng cho biết phần đang vướng để giáo viên hỗ trợ.`
+      : `Đang học đến bài “${row.lessonTitle}”. Hoàn thành phần đang học; nếu có chỗ chưa hiểu, vui lòng báo giáo viên.`;
     await navigator.clipboard.writeText(message);
     toast("success", `Đã sao chép lời nhắc cho ${row.fullName}.`);
   }
 
   const summary = activeCount > 0
-    ? `${activeCount}/${studentCount} em đang học${attentionRows.length ? ` · ${attentionRows.length} em có thể đang mắc` : ""}`
+    ? `${activeCount}/${studentCount} HS đang học${attentionRows.length ? ` · ${attentionRows.length} HS có thể đang mắc` : ""}`
     : recentRows.length > 0
-      ? `Chưa em nào đang học · ${recentRows.length} em vừa rời trong 15 phút`
-      : "Chưa em nào học trong 15 phút gần đây";
+      ? `Chưa có học sinh nào đang học · ${recentRows.length} HS vừa rời trong 15 phút`
+      : "Chưa có học sinh nào học trong 15 phút gần đây";
 
   return (
     <section className="rounded-2xl border border-line bg-panel p-4 sm:p-5">
@@ -117,7 +117,7 @@ export default function TeacherLiveLearningPanel({
             <div key={g.key} className="rounded-xl border border-line">
               <div className="flex items-baseline justify-between gap-3 border-b border-line bg-surface-2 px-3 py-2">
                 <p className="min-w-0 truncate text-sm font-semibold text-ink">{g.lessonTitle}</p>
-                <span className="shrink-0 text-xs text-muted">{g.activeCount} em</span>
+                <span className="shrink-0 text-xs text-muted">{g.activeCount} HS</span>
               </div>
               {g.chapterTitle && <p className="truncate px-3 pt-1.5 text-xs text-muted">{g.chapterTitle}</p>}
               <ul className="divide-y divide-line">
@@ -128,7 +128,7 @@ export default function TeacherLiveLearningPanel({
                         <strong>{row.fullName}</strong>
                         <span className={`text-xs ${row.needsAttention ? "font-semibold text-warn" : "text-muted"}`}>
                           {row.needsAttention && <AlertTriangle size={11} className="mr-1 inline" />}
-                          {row.minutes} phút{row.needsAttention ? " — hỏi em đang vướng ở đâu" : ""}
+                          {row.minutes} phút{row.needsAttention ? " — hỏi HS đang vướng ở đâu" : ""}
                         </span>
                       </p>
                     </div>

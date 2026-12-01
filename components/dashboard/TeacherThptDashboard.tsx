@@ -246,7 +246,7 @@ export default function TeacherThptDashboard() {
               ? [
                   /^\d+$/.test(selectedClass.name.trim()) ? `Lớp ${selectedClass.name.trim()}` : selectedClass.name,
                   lastSession ? `buổi gần nhất ${lastSession}` : null,
-                  idleThisWeek != null ? `${idleThisWeek} em chưa làm bài tuần này` : null,
+                  idleThisWeek != null ? `${idleThisWeek} HS chưa làm bài tuần này` : null,
                 ].filter(Boolean).join(" · ")
               : "Chọn lớp bên dưới để bắt đầu"}
           </h2>

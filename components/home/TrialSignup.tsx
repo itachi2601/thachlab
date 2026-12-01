@@ -32,13 +32,13 @@ const ERRORS: Record<string, string> = {
   invalid_name: "Phụ huynh nhập giúp họ tên (ít nhất 2 chữ).",
   invalid_phone: "Số điện thoại cần đủ 10 số, bắt đầu bằng 0.",
   invalid_grade: "Phụ huynh chọn giúp khối lớp của con.",
-  rate_limited: "Số này đã gửi nhiều lần hôm nay. Phụ huynh gọi hoặc nhắn Zalo cho thầy giúp ạ.",
+  rate_limited: "Số này đã gửi nhiều lần hôm nay. Vui lòng gọi hoặc nhắn Zalo cho giáo viên.",
 };
 
 function errorText(e: unknown): string {
   const msg = e instanceof Error ? e.message : "";
   for (const k of Object.keys(ERRORS)) if (msg.includes(k)) return ERRORS[k];
-  return "Chưa gửi được. Phụ huynh thử lại hoặc nhắn Zalo cho thầy giúp ạ.";
+  return "Chưa gửi được. Vui lòng thử lại hoặc nhắn Zalo cho giáo viên.";
 }
 
 function StatBox({ value, label }: { value: string; label: string }) {
@@ -67,11 +67,11 @@ function Stats() {
   const g = stats.active_students_by_grade ?? {};
   const total = (g.g10 ?? 0) + (g.g11 ?? 0) + (g.g12 ?? 0);
   const boxes: { value: string; label: string }[] = [];
-  if (total > 0) boxes.push({ value: String(total), label: "em đang học đều trên ThachLab (lớp 10–12)" });
+  if (total > 0) boxes.push({ value: String(total), label: "học sinh đang học đều trên ThachLab (lớp 10–12)" });
   if ((stats.attempts_90d ?? 0) > 0)
     boxes.push({ value: String(stats.attempts_90d), label: "bài kiểm tra, đề luyện đã nộp trong 90 ngày qua" });
   if (stats.weekly_active_rate != null)
-    boxes.push({ value: `${stats.weekly_active_rate}%`, label: "số em làm bài ít nhất một lần trong tuần qua" });
+    boxes.push({ value: `${stats.weekly_active_rate}%`, label: "số học sinh làm bài ít nhất một lần trong tuần qua" });
   if (stats.avg_improvement != null && stats.avg_improvement > 0)
     boxes.push({
       value: `+${String(stats.avg_improvement).replace(".", ",")}`,
@@ -87,7 +87,7 @@ function Stats() {
         ))}
       </div>
       <p className="mt-3 text-[.9375rem] text-muted">
-        Số liệu gộp từ các em đang học, không nêu tên, cập nhật mỗi ngày. Đây là con số đo được, không phải lời hứa về
+        Số liệu gộp từ học sinh đang học, không nêu tên, cập nhật mỗi ngày. Đây là con số đo được, không phải lời hứa về
         điểm.
       </p>
     </div>
@@ -137,7 +137,7 @@ function TrialForm() {
     return (
       <div role="status" className="rounded-2xl border border-line bg-panel p-6">
         <p className="font-display text-2xl font-bold text-ink">Đã nhận đăng ký</p>
-        <p className="mt-2 text-lg text-ink">Thầy sẽ gọi lại trong 24 giờ.</p>
+        <p className="mt-2 text-lg text-ink">Giáo viên sẽ gọi lại trong 24 giờ.</p>
         {CONTACT.zalo && (
           <a
             href={CONTACT.zalo}
@@ -145,7 +145,7 @@ function TrialForm() {
             rel="noopener noreferrer"
             className="mt-4 inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-primary"
           >
-            Nhắn Zalo cho thầy
+            Nhắn Zalo cho giáo viên
           </a>
         )}
       </div>
@@ -237,7 +237,7 @@ function TrialForm() {
         {busy ? "Đang gửi…" : "Đăng ký học thử 2 buổi miễn phí"}
       </button>
       <p className="text-[.9375rem] text-muted">
-        Thầy chỉ dùng số điện thoại để gọi lại về buổi học thử, không chia sẻ cho nơi khác. Xem{" "}
+        Giáo viên chỉ dùng số điện thoại để gọi lại về buổi học thử, không chia sẻ cho nơi khác. Xem{" "}
         <Link href="/dieu-khoan" className="font-medium text-primary underline">
           điều khoản
         </Link>
@@ -256,7 +256,7 @@ export default function TrialSignup() {
           Con số thật, không lời hứa
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted">
-          Mỗi em được trợ giảng theo dõi từng bài trên ThachLab. Dưới đây là những gì đo được ở các lớp đang học.
+          Mỗi học sinh được trợ giảng theo dõi từng bài trên ThachLab. Dưới đây là những gì đo được ở các lớp đang học.
         </p>
         <Stats />
 
@@ -264,7 +264,7 @@ export default function TrialSignup() {
           Đăng ký học thử 2 buổi miễn phí
         </h2>
         <p className="mt-4 text-lg leading-relaxed text-muted">
-          Con học thử hai buổi rồi phụ huynh quyết định. Thầy gọi lại trong 24 giờ để hẹn tối phù hợp.
+          Con học thử hai buổi rồi phụ huynh quyết định. Giáo viên gọi lại trong 24 giờ để hẹn tối phù hợp.
         </p>
         <div className="mt-6">
           <TrialForm />
@@ -276,7 +276,7 @@ export default function TrialSignup() {
               href={`tel:${CONTACT.phone}`}
               className="inline-flex min-h-12 items-center rounded-xl border border-line px-5 text-lg font-semibold text-ink"
             >
-              Gọi thầy {CONTACT.phone}
+              Gọi giáo viên {CONTACT.phone}
             </a>
           )}
           <Link

@@ -13,7 +13,7 @@ const QA: { q: string; a: React.ReactNode }[] = [
     q: "Điểm trên đây là điểm gì?",
     a: (
       <>
-        Là điểm các bài con làm trên thachlab: bài tập thầy giao và bài kiểm tra định kỳ của lớp
+        Là điểm các bài con làm trên thachlab: bài tập giáo viên giao và bài kiểm tra định kỳ của lớp
         (giữa kỳ, cuối kỳ, kiểm tra chương) nếu lớp làm trên web. Điểm chính thức của nhà trường do
         nhà trường công bố — phụ huynh đối chiếu thêm sổ điểm của trường.
       </>
@@ -23,7 +23,7 @@ const QA: { q: string; a: React.ReactNode }[] = [
     q: "Bao lâu thì có điểm mới?",
     a: (
       <>
-        Bài trắc nghiệm được chấm ngay khi con nộp. Bài có câu tự luận thì thầy chấm tay nên điểm có
+        Bài trắc nghiệm được chấm ngay khi con nộp. Bài có câu tự luận thì giáo viên chấm tay nên điểm có
         thể tới sau vài ngày.
       </>
     ),
@@ -33,7 +33,7 @@ const QA: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         Con chưa làm bài nào trên web, hoặc tài khoản của con chưa được duyệt vào lớp. Phụ huynh nhắn
-        Zalo cho thầy để thầy kiểm tra.
+        Zalo cho giáo viên để được kiểm tra.
       </>
     ),
   },
@@ -51,22 +51,22 @@ const QA: { q: string; a: React.ReactNode }[] = [
     a: (
       <>
         Con có trang riêng của mình với cùng số liệu. Trang này là bản dành cho phụ huynh và chỉ đọc —
-        phụ huynh không sửa được gì, cũng không thấy điểm của các bạn khác.
+        phụ huynh không sửa được gì, cũng không thấy điểm của học sinh khác.
       </>
     ),
   },
   {
-    q: "Điểm thấp thì thầy xử lý thế nào?",
+    q: "Điểm thấp thì giáo viên xử lý thế nào?",
     a: (
       <>
-        Thầy ghi nhận phần con sai và sắp buổi phụ đạo. Mục <b>Phần con đang được phụ đạo</b> cho biết
+        Giáo viên ghi nhận phần con sai và sắp buổi phụ đạo. Mục <b>Phần con đang được phụ đạo</b> cho biết
         đang ở bước nào (chờ sắp lịch · đã có người kèm · đã dạy lại · con đã làm đúng lại).
       </>
     ),
   },
   {
     q: "Muốn ngừng theo dõi thì làm sao?",
-    a: <>Nhắn thầy để gỡ liên kết với con. Tài khoản của phụ huynh vẫn còn, chỉ là không xem được nữa.</>,
+    a: <>Nhắn giáo viên để gỡ liên kết với con. Tài khoản của phụ huynh vẫn còn, chỉ là không xem được nữa.</>,
   },
 ];
 
@@ -98,7 +98,7 @@ export default function ParentFaq() {
             rel="noopener noreferrer"
             className="font-semibold text-primary underline-offset-2 hover:underline"
           >
-            Nhắn Zalo cho thầy
+            Nhắn Zalo cho giáo viên
           </a>
           .
         </p>

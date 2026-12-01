@@ -104,7 +104,7 @@ const COPY: Record<
     before: "thì ",
     accent: "xa nhất",
     after: "?",
-    body: "Kéo bệ phóng rồi thả tay — mỗi lần ném là một thí nghiệm em tự làm.",
+    body: "Kéo bệ phóng rồi thả tay — mỗi lần ném là một thí nghiệm tự làm.",
     hint: "Kéo bệ phóng rồi thả tay",
   },
   rescue: {
@@ -158,7 +158,7 @@ export function PhysicsSimulationHero() {
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center lg:gap-x-8">
         <div className="order-1 lg:order-none lg:col-span-4 lg:col-start-1 lg:row-start-1" aria-live="polite" aria-atomic="true">
           <p className="font-mono text-[13px] uppercase tracking-widest text-primary">
-            Có bao giờ em tự hỏi…
+            Có bao giờ tự hỏi…
           </p>
 
           <h1 className="mt-2 font-display text-[2rem] font-bold leading-[1.15] tracking-tight text-ink sm:mt-4 sm:text-4xl lg:text-[2.25rem]">

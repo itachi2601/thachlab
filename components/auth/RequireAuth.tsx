@@ -96,7 +96,7 @@ export default function RequireAuth({
   if (!session) {
     return (
       <Notice wide={guestWide}>
-        {guestNotice ?? <p>Em cần đăng nhập để sử dụng tính năng này.</p>}
+        {guestNotice ?? <p>Cần đăng nhập để sử dụng tính năng này.</p>}
         {!guestHideAuthRow && (
           <div className={`mt-5 flex flex-wrap gap-3 ${guestWide ? "" : "justify-center"}`}>
             <Link
@@ -134,10 +134,10 @@ export default function RequireAuth({
   if (area && !isAdmin && profile?.admin_area !== area) {
     return (
       <Notice>
-        Tài khoản của bạn chưa được phân công vào khu vực này.
+        Tài khoản chưa được phân công vào khu vực này.
         {profile?.admin_area && (
           <span className="mt-2 block text-xs text-slate-500">
-            Bạn đang được phân công khu vực {profile.admin_area === "thpt" ? "THPT" : "CTTC"}.
+            Tài khoản được phân công khu vực {profile.admin_area === "thpt" ? "THPT" : "CTTC"}.
           </span>
         )}
       </Notice>

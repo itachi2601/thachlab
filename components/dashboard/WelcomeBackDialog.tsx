@@ -24,7 +24,7 @@ function seenToday(userId: string) {
 }
 
 /**
- * Pop-up "Chào mừng em quay lại" — thay WelcomePanel cho học sinh đã vào lớp (thầy chốt 8/10/2026).
+ * Pop-up "Chào mừng quay lại" — thay WelcomePanel cho học sinh đã vào lớp (thầy chốt 8/10/2026).
  * Quy tắc để không thành "mù biển quảng cáo": mỗi ngày tối đa MỘT lần (lần mở đầu), chỉ khi hôm nay chưa giữ chuỗi
  * và có việc để làm; tối đa 2 số liệu (chuỗi, RP còn thiếu) + MỘT nút dẫn thẳng vào việc đầu của thẻ "Hôm nay" (N1, N2, L5).
  * Hiện lúc mới vào trang, chưa làm bài nên không vi phạm L3/L6. Giọng nói về việc tiếp theo, không doạ mất chuỗi (L4);
@@ -85,7 +85,7 @@ export default function WelcomeBackDialog({
   const first = name?.trim().split(/\s+/).pop();
   // Em mới vào (chưa có RP, chưa ngày nào giữ chuỗi) thì không "quay lại".
   const isNew = (rank?.rp ?? 0) === 0 && !(days ?? []).some((d) => d.state !== "none");
-  const title = isNew ? (first ? `Chào mừng ${first} đến ThachLab` : "Chào mừng em đến ThachLab") : first ? `Chào mừng ${first} quay lại` : "Chào mừng em quay lại";
+  const title = isNew ? (first ? `Chào mừng ${first} đến ThachLab` : "Chào mừng đến ThachLab") : first ? `Chào mừng ${first} quay lại` : "Chào mừng quay lại";
   const next = rank?.next;
   const freezeLeft = Math.max(0, (daily.freeze_per_week ?? 0) - (daily.freeze_used_week ?? 0));
   const ctaClass =
@@ -108,7 +108,7 @@ export default function WelcomeBackDialog({
         <div className="mt-4 space-y-3">
           <p className="flex items-center gap-2 text-base text-ink">
             <Flame size={20} className="shrink-0 text-warn" fill={daily.streak > 0 ? "currentColor" : "none"} aria-hidden />
-            {daily.streak > 0 ? <>Chuỗi <b>{daily.streak} ngày</b> đang chờ em hôm nay</> : "Hôm nay là ngày bắt đầu chuỗi mới"}
+            {daily.streak > 0 ? <>Chuỗi <b>{daily.streak} ngày</b> đang chờ hôm nay</> : "Hôm nay là ngày bắt đầu chuỗi mới"}
           </p>
           {days && days.length > 0 && <StreakWeek days={days} />}
           {next && (
@@ -120,7 +120,7 @@ export default function WelcomeBackDialog({
             </p>
           )}
           {daily.streak > 0 && freezeLeft > 0 && (
-            <p className="text-[13px] text-muted">Tuần này em còn {freezeLeft} lượt đóng băng: lỡ một ngày chuỗi vẫn không gãy.</p>
+            <p className="text-[13px] text-muted">Tuần này còn {freezeLeft} lượt đóng băng: lỡ một ngày chuỗi vẫn không gãy.</p>
           )}
         </div>
 

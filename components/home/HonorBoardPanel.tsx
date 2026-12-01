@@ -36,7 +36,7 @@ export default function HonorBoardPanel() {
               Vinh danh tuần · {weekLabel(board.week_start, active.use_prev)}
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">
-              Các bạn học chăm nhất tuần này
+              Học sinh chăm học nhất tuần này
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
               Xếp theo RP kiếm được trong tuần, làm mới sáng Thứ Hai — tuần nào cũng là một cuộc đua mới.
@@ -73,7 +73,7 @@ export default function HonorBoardPanel() {
         {board.me && <MyWeek me={board.me} />}
 
         <p className="mt-8 text-xs text-slate-500">
-          Tên hiện rút gọn theo lựa chọn của từng bạn. Học sinh đổi cách hiện (đầy đủ, rút gọn hoặc ẩn) trong{" "}
+          Tên hiện rút gọn theo lựa chọn của từng học sinh. Học sinh đổi cách hiện (đầy đủ, rút gọn hoặc ẩn) trong{" "}
           <Link href="/tai-khoan/" className="text-[color-mix(in_srgb,var(--color-primary)_75%,var(--color-ink))] underline-offset-4 hover:underline">
             trang tài khoản
           </Link>
@@ -104,14 +104,14 @@ function Podium({ g }: { g: PublicHonorGrade }) {
     <>
       {g.top.length === 0 ? (
         <p className="mt-10 rounded-2xl border border-dashed border-line p-6 text-sm text-muted">
-          Khối {g.grade} chưa có bạn nào nhận RP tuần này. Bài luyện tập đầu tiên sẽ đưa em lên bục.
+          Khối {g.grade} chưa có học sinh nào nhận RP tuần này. Bài luyện tập đầu tiên sẽ đưa lên bục.
         </p>
       ) : (
         <Stage top={g.top} upByName={upByName} tierLabel={tierLabel} />
       )}
       {(g.top_more ?? 0) > 0 && (
         <p className="mt-3 text-xs text-muted">
-          và {g.top_more} bạn khác bằng điểm các bạn trên — bục chỉ đủ chỗ 5 bạn, mỗi tuần đổi thứ tự ngẫu nhiên.
+          và {g.top_more} học sinh khác bằng điểm với các học sinh trên — bục chỉ đủ chỗ 5 học sinh, mỗi tuần đổi thứ tự ngẫu nhiên.
         </p>
       )}
 
@@ -340,7 +340,7 @@ function MyWeek({ me }: { me: { rp_week: number; rp_prev: number } }) {
   const diff = me.rp_week - me.rp_prev;
   const msg =
     me.rp_week === 0
-      ? "Em chưa có RP tuần này. Một bài luyện tập là bắt đầu."
+      ? "Chưa có RP tuần này. Một bài luyện tập là bắt đầu."
       : diff > 0
         ? `Nhiều hơn tuần trước ${diff} RP.`
         : diff === 0
@@ -348,7 +348,7 @@ function MyWeek({ me }: { me: { rp_week: number; rp_prev: number } }) {
           : `Còn ${-diff} RP nữa là bằng tuần trước.`;
   return (
     <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl border border-line bg-panel px-4 py-3 text-sm">
-      <span className="font-semibold text-ink">Tuần của em</span>
+      <span className="font-semibold text-ink">Tuần của tôi</span>
       <span className="font-mono text-[color-mix(in_srgb,var(--color-primary)_75%,var(--color-ink))]">+{me.rp_week} RP</span>
       <span className="text-muted">{msg}</span>
       <Link href="/lop-hoc/xep-hang/" className="ml-auto text-[color-mix(in_srgb,var(--color-primary)_75%,var(--color-ink))] underline-offset-4 hover:underline">

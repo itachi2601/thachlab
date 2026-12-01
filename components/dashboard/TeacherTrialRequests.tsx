@@ -115,7 +115,7 @@ export default function TeacherTrialRequests({ onNewCount }: { onNewCount?: (n: 
   if (loadError) {
     return (
       <p role="alert" className="rounded-2xl border border-line bg-panel p-6 text-base text-ink">
-        Chưa tải được danh sách học thử. Thầy tải lại trang giúp; nếu vẫn lỗi thì tài khoản này chưa có quyền xem.
+        Chưa tải được danh sách học thử. Vui lòng tải lại trang; nếu vẫn lỗi thì tài khoản này chưa có quyền xem.
       </p>
     );
   }
@@ -198,7 +198,7 @@ export default function TeacherTrialRequests({ onNewCount }: { onNewCount?: (n: 
               {savingId === r.id && <p className="mt-1 text-sm text-muted">Đang lưu…</p>}
               {saveErrorId === r.id && (
                 <p role="alert" className="mt-1 text-sm font-medium text-danger">
-                  Chưa lưu được trạng thái. Thầy thử lại giúp.
+                  Chưa lưu được trạng thái. Vui lòng thử lại.
                 </p>
               )}
             </li>

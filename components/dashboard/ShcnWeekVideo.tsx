@@ -138,7 +138,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
       setResult(r);
       if (r.dat) setPassed(true);
     } catch (cause) {
-      setError(cause instanceof Error ? cause.message : "Chưa gửi được, em thử lại.");
+      setError(cause instanceof Error ? cause.message : "Chưa gửi được. Vui lòng thử lại.");
     } finally {
       setBusy(false);
     }
@@ -246,7 +246,7 @@ export default function ShcnWeekVideo({ sessionId, weekNo, api }: { sessionId: n
             </button>
           )}
           {result?.dat && (
-            <p className="rounded-xl bg-emerald-500/10 p-3 text-sm font-bold text-emerald-300">Em đã nắm đủ thông báo tuần {weekNo}. Thầy/cô chủ nhiệm đã thấy kết quả này.</p>
+            <p className="rounded-xl bg-emerald-500/10 p-3 text-sm font-bold text-emerald-300">Đã nắm đủ thông báo tuần {weekNo}. Giáo viên chủ nhiệm đã nhận kết quả này.</p>
           )}
         </div>
       )}

@@ -17,7 +17,7 @@ function sentence(s: ClassStanding): string {
   if (ratio <= 0.25) return "Con nằm trong nhóm 25% cao điểm nhất của lớp.";
   if (ratio <= 0.5) return "Con nằm ở nửa trên của lớp.";
   if (ratio <= 0.75) return "Con ở khoảng giữa của lớp.";
-  return "Điểm của con đang dưới mức trung bình của lớp; thầy đang theo dõi và hỗ trợ thêm.";
+  return "Điểm của con đang dưới mức trung bình của lớp; giáo viên đang theo dõi và hỗ trợ thêm.";
 }
 
 export default function ParentStanding({ studentId, classId }: { studentId: string; classId: number }) {
@@ -52,7 +52,7 @@ export default function ParentStanding({ studentId, classId }: { studentId: stri
               bình cả lớp: <b className="text-ink">{scoreText(Math.round(standing.classAvg * 10) / 10)}</b>
             </p>
             <p className="parent-copy mt-3 text-muted">
-              Tính từ các bài kiểm tra của lớp ({standing.total} em có điểm), không tính điểm thưởng. Mỗi em tiến bộ theo
+              Tính từ các bài kiểm tra của lớp ({standing.total} HS có điểm), không tính điểm thưởng. Mỗi học sinh tiến bộ theo
               nhịp riêng — phụ huynh đối chiếu với con của hôm qua trước, rồi mới với lớp.
             </p>
           </>

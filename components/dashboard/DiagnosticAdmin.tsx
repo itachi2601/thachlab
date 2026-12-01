@@ -85,7 +85,7 @@ export default function DiagnosticAdmin({
       const r = await assignHandoff(studentId, pickTa, !done && inviteCourse !== "" ? inviteCourse : null);
       toast(
         "success",
-        `Đã giao ${studentName} cho ${r.assistant}${r.invited ? ", em sẽ thấy bài kiểm tra đầu vào" : ""}${
+        `Đã giao ${studentName} cho ${r.assistant}${r.invited ? ", học sinh sẽ thấy bài kiểm tra đầu vào" : ""}${
           r.assignedNeeds > 0 ? ` (${r.assignedNeeds} phần hổng đã chuyển sang trợ giảng)` : ""
         }.`,
       );
@@ -116,7 +116,7 @@ export default function DiagnosticAdmin({
     try {
       const n = await inviteEntryDiagnostic(inviteCourse, studentId);
       setInvited(true);
-      toast("success", `Đã mời ${studentName}: em sẽ thấy bài kiểm tra đầu vào (${Math.min(n, 6)} bài gần nhất lớp đã học).`);
+      toast("success", `Đã mời ${studentName}: học sinh sẽ thấy bài kiểm tra đầu vào (${Math.min(n, 6)} bài gần nhất lớp đã học).`);
     } catch (e) {
       toast("error", e instanceof Error ? e.message : "Chưa mời được.");
     } finally {
@@ -184,7 +184,7 @@ export default function DiagnosticAdmin({
     <section className={`rounded-2xl border bg-panel p-5 ${isNew && !done ? "border-amber-400/50" : "border-white/10"}`}>
       <div className="flex flex-wrap items-center gap-3">
         <h4 className="min-w-0 flex-1 font-display text-lg font-bold text-white">
-          {isNew && !done ? "Em mới vào — chưa làm kiểm tra đầu vào" : "Kiểm tra đầu vào"}
+          {isNew && !done ? "HS mới vào — chưa làm kiểm tra đầu vào" : "Kiểm tra đầu vào"}
         </h4>
         {done && (
           <button
@@ -208,7 +208,7 @@ export default function DiagnosticAdmin({
             </p>
           )}
           {handoff.assistants.length === 0 ? (
-            <p className="mt-1 text-xs text-slate-500">Chưa có trợ giảng nào được gán lớp của em. Gán lớp ở trang Nhân sự trước.</p>
+            <p className="mt-1 text-xs text-slate-500">Chưa có trợ giảng nào được gán lớp của học sinh. Gán lớp ở trang Nhân sự trước.</p>
           ) : (
             <div className="mt-2 flex flex-wrap items-center gap-2">
               <select
@@ -232,7 +232,7 @@ export default function DiagnosticAdmin({
             </div>
           )}
           <p className="mt-2 text-xs text-slate-500">
-            Trợ giảng nhận thông báo, các phần em hổng (hiện có và sắp có sau kiểm tra đầu vào) tự giao cho trợ giảng đó.
+            Trợ giảng nhận thông báo, các phần học sinh hổng (hiện có và sắp có sau kiểm tra đầu vào) tự giao cho trợ giảng đó.
           </p>
         </div>
       )}
@@ -240,8 +240,8 @@ export default function DiagnosticAdmin({
         <div className="mt-2 space-y-3">
           <p className="text-sm text-slate-400">
             {invited
-              ? "Đã mời — em sẽ thấy thẻ kiểm tra đầu vào ở trang chủ."
-              : "Em chưa làm. Chỉ em được đánh dấu vào trễ mới thấy thẻ mời làm bài này."}
+              ? "Đã mời — học sinh sẽ thấy thẻ kiểm tra đầu vào ở trang chủ."
+              : "Chưa làm. Chỉ HS được đánh dấu vào trễ mới thấy thẻ mời làm bài này."}
           </p>
           {classId != null && !invited && (
             courses.length === 0 ? (
@@ -269,7 +269,7 @@ export default function DiagnosticAdmin({
           )}
           {classId != null && !invited && courses.length > 0 && (
             <p className="text-xs text-slate-500">
-              Cần đã đặt mốc “Lớp đang dạy tới bài” cho khoá. Em được ghi vào khoá là “vào trễ”; học phí giữ nguyên trạng thái mặc định.
+              Cần đã đặt mốc “Lớp đang dạy tới bài” cho khoá. HS được ghi vào khoá là “vào trễ”; học phí giữ nguyên trạng thái mặc định.
             </p>
           )}
         </div>

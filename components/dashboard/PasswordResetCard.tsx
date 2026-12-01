@@ -51,7 +51,7 @@ export default function PasswordResetCard({ studentId, studentName }: { studentI
       await navigator.clipboard.writeText(text);
       toast("success", `Đã chép ${what}.`);
     } catch {
-      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay nhé.");
+      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay.");
     }
   }
 
@@ -101,7 +101,7 @@ export default function PasswordResetCard({ studentId, studentName }: { studentI
       <h4 className="font-display text-lg font-bold text-white">Mật khẩu</h4>
       <p className="mt-1 text-sm text-slate-400">
         Gặp trực tiếp thì đặt thẳng về mã số HS; không gặp mặt thì tạo mã, gửi link qua Zalo để
-        em tự đặt mật khẩu mới. Mã chỉ dùng được 1 lần và hết hạn sau 24 giờ. Vì mật khẩu được mã
+        học sinh tự đặt mật khẩu mới. Mã chỉ dùng được 1 lần và hết hạn sau 24 giờ. Vì mật khẩu được mã
         hoá khi lưu, hệ thống không thể hiện lại mật khẩu đang dùng — chỉ đặt lại về mã số HS rồi
         hiện mật khẩu mới ở đây.
       </p>

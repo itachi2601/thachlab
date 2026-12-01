@@ -5,8 +5,8 @@ import { CONTACT } from "@/lib/contact";
 // P13 không hiệu ứng · P14 không hứa điểm, không so sánh · P16 xưng "phụ huynh"/"con".
 const points = [
   "Con dự đoán trước khi học, rồi mới vào lý thuyết.",
-  "Thầy chữa bài từng bước, con thấy mình sai ở bước nào.",
-  "Trợ giảng theo dõi từng em trên ThachLab.",
+  "Giáo viên chữa bài từng bước, con thấy mình sai ở bước nào.",
+  "Trợ giảng theo dõi từng học sinh trên ThachLab.",
 ];
 
 function phoneSpaced(p: string): string {
@@ -22,7 +22,7 @@ export default function ParentIntro() {
           Thầy Thạch dạy Vật lí lớp 10, 11, 12 tại TP.HCM
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-ink">
-          Thầy là giảng viên {CONTACT.school}. Ở lớp của thầy, con học theo ba việc:
+          Thầy Thạch là giảng viên {CONTACT.school}. Ở lớp này, con học theo ba việc:
         </p>
         <ul className="mt-4 space-y-3">
           {points.map((t, i) => (
@@ -46,7 +46,7 @@ export default function ParentIntro() {
               href={`tel:${CONTACT.phone}`}
               className="inline-flex min-h-12 items-center justify-center rounded-xl border border-line-strong bg-panel px-5 text-lg font-semibold text-ink"
             >
-              Gọi thầy {phoneSpaced(CONTACT.phone)}
+              Gọi giáo viên {phoneSpaced(CONTACT.phone)}
             </a>
           )}
           {CONTACT.zalo && (
@@ -56,7 +56,7 @@ export default function ParentIntro() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center rounded-xl border border-line-strong bg-panel px-5 text-lg font-semibold text-ink"
             >
-              Nhắn Zalo cho thầy
+              Nhắn Zalo cho giáo viên
             </a>
           )}
         </div>

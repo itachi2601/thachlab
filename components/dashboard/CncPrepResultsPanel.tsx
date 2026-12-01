@@ -190,7 +190,7 @@ export function CncPrepSessionResults({
 
       <div>
         <h4 className="flex items-center gap-1.5 text-sm font-bold text-ink">
-          <MessageCircleQuestion size={16} aria-hidden /> Chỗ em chưa rõ ({summary.notes.length})
+          <MessageCircleQuestion size={16} aria-hidden /> Chỗ HS chưa rõ ({summary.notes.length})
         </h4>
         {summary.notes.length ? (
           <ul className="mt-2 space-y-2">

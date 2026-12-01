@@ -37,7 +37,7 @@ export default function TeacherContact({
       <div
         className={`flex flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl border border-line bg-panel px-5 py-3 text-ink ${className}`}
       >
-        <span>Cần trao đổi với thầy về con?</span>
+        <span>Cần trao đổi với giáo viên về con?</span>
         {CONTACT.phone && (
           <a href={`tel:${CONTACT.phone}`} className="font-semibold text-primary underline-offset-2 hover:underline">
             Gọi {phone}
@@ -59,9 +59,9 @@ export default function TeacherContact({
 
   return (
     <section className={`rounded-2xl border border-line bg-panel p-5 sm:p-6 ${className}`}>
-      <h2 className="font-display text-lg font-bold text-ink">Cần trao đổi với thầy về con?</h2>
+      <h2 className="font-display text-lg font-bold text-ink">Cần trao đổi với giáo viên về con?</h2>
       <p className="parent-copy mt-1.5 text-muted">
-        Thầy thường trả lời Zalo trong ngày. Nếu việc gấp (con ốm, xin nghỉ, đổi lịch học), phụ huynh gọi
+        Giáo viên thường trả lời Zalo trong ngày. Nếu việc gấp (con ốm, xin nghỉ, đổi lịch học), phụ huynh gọi
         trực tiếp. Gõ chữ không tiện thì cứ gửi tin nhắn thoại Zalo cũng được.
       </p>
       <div className="mt-4 flex flex-wrap gap-3">
@@ -72,7 +72,7 @@ export default function TeacherContact({
         )}
         {CONTACT.zalo && (
           <a href={CONTACT.zalo} target="_blank" rel="noopener noreferrer" className={zaloBtn}>
-            <MessageCircle size={18} /> Nhắn Zalo cho thầy
+            <MessageCircle size={18} /> Nhắn Zalo cho giáo viên
           </a>
         )}
       </div>

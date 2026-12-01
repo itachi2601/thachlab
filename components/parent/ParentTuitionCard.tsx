@@ -81,12 +81,12 @@ export default function ParentTuitionCard({
               ) : (
                 <>
                   <p className={`mt-1 font-semibold ${paid ? "text-ok" : "text-warn"}`}>
-                    {paid ? PAYMENT_STATUS_LABEL[block.paymentStatus] : "Thầy chưa ghi nhận khoản đóng"}
+                    {paid ? PAYMENT_STATUS_LABEL[block.paymentStatus] : "Giáo viên chưa ghi nhận khoản đóng"}
                   </p>
                   {block.paymentNote ? <p className="parent-copy text-ink">{block.paymentNote}</p> : null}
                   {!paid && (
                     <p className="parent-copy text-muted">
-                      Nếu phụ huynh đã đóng rồi, nhắn thầy qua Zalo để thầy cập nhật.
+                      Nếu phụ huynh đã đóng rồi, nhắn giáo viên qua Zalo để giáo viên cập nhật.
                     </p>
                   )}
                 </>

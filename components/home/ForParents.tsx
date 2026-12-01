@@ -22,7 +22,7 @@ const QUESTIONS: { title: string; desc: string }[] = [
     desc: "Lý thuyết, bài tập, đề kiểm tra theo đúng chương trình 2018, bám nhịp lớp trên trường.",
   },
   {
-    title: "Thầy theo dõi ra sao",
+    title: "Giáo viên theo dõi ra sao",
     desc: "Mỗi bài làm được chấm ngay. Câu sai gắn với phần kiến thức; phần con còn sai nhiều, trợ giảng mở buổi phụ đạo riêng, lịch buổi hiện trong tài khoản của con.",
   },
 ];
@@ -102,7 +102,7 @@ function ClassSchedule({ courses }: { courses: HomeCourse[] | null }) {
     // P9: trạng thái rỗng nói rõ vì sao + việc làm được (nút Zalo nằm ngay dưới).
     return (
       <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink">
-        Hiện chưa có lớp nào mở đăng ký. Khi thầy mở lớp mới, lịch sẽ hiện ở đây; anh chị nhắn Zalo để được
+        Hiện chưa có lớp nào mở đăng ký. Khi giáo viên mở lớp mới, lịch sẽ hiện ở đây; phụ huynh nhắn Zalo để được
         báo trước.
       </p>
     );
@@ -137,7 +137,7 @@ function ClassSchedule({ courses }: { courses: HomeCourse[] | null }) {
       </ul>
       {/* P19: nói rõ đây là số liệu gì. */}
       <p className="mt-2 text-[18px] leading-relaxed text-muted">
-        Mỗi dòng là một buổi trong tuần, lớp nào còn chỗ xem ở trang đăng ký. Lịch do thầy cập nhật khi mở lớp.
+        Mỗi dòng là một buổi trong tuần, lớp nào còn chỗ xem ở trang đăng ký. Lịch do giáo viên cập nhật khi mở lớp.
       </p>
       <p className="mt-3">
         <Link href="/khoa-hoc" className={`${btn} bg-primary text-white hover:bg-primary-dark`}>
@@ -165,7 +165,7 @@ function SampleTeaser() {
         <li>Phần con còn sai: Vận tốc, gia tốc.</li>
         <li>Trợ giảng đã dạy lại riêng phần này.</li>
         <li>
-          Thầy ghi: “Con hiểu bài nhưng tính vội, dặn con ghi đơn vị từng bước.”
+          Giáo viên ghi: “Con hiểu bài nhưng tính vội, dặn con ghi đơn vị từng bước.”
         </li>
       </ul>
       <p className="mt-3">
@@ -242,7 +242,7 @@ export default function ForParents({ courses = null }: { courses?: HomeCourse[] 
                 rel="noopener noreferrer"
                 className={`${btn} bg-primary text-white hover:bg-primary-dark`}
               >
-                <MessageCircle size={18} /> Nhắn Zalo cho thầy
+                <MessageCircle size={18} /> Nhắn Zalo cho giáo viên
               </a>
             )}
             {CONTACT.phone && (
