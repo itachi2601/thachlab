@@ -50,7 +50,7 @@ export default function TapTaiNhaApp() {
         <PrivacyNote />
         <ProfileForm
           initial={DEFAULT_PROFILE}
-          submitLabel="Xem lộ trình của em"
+          submitLabel="Xem lộ trình"
           onSave={(p) => update((s) => ({ ...s, profile: p, stage: suggestStage(p).n, stageSince: weekId() }))}
         />
       </div>
@@ -101,14 +101,14 @@ export default function TapTaiNhaApp() {
 function PrivacyNote({ compact }: { compact?: boolean }) {
   return (
     <section className="rounded-2xl border border-ok/40 bg-panel p-3">
-      <p className="flex items-center gap-2 text-sm font-bold text-ink"><Lock size={16} className="text-ok" /> Không thu thập dữ liệu của em</p>
+      <p className="flex items-center gap-2 text-sm font-bold text-ink"><Lock size={16} className="text-ok" /> Không thu thập dữ liệu cá nhân</p>
       {compact ? (
         <p className="mt-1 text-sm text-muted">Câu trả lời và các buổi đã tập chỉ lưu trên máy này. Xem chi tiết ở tab Hồ sơ.</p>
       ) : (
         <ul className="mt-1.5 list-disc space-y-1 pl-5 text-sm text-ink">
-          <li>Mọi câu trả lời dưới đây, các buổi em đã tập và cảm nhận của em <b>chỉ lưu trên trình duyệt của máy này</b>.</li>
-          <li>Không gửi lên máy chủ thachlab, không ai xem được — kể cả thầy cô, bạn bè, phụ huynh.</li>
-          <li>Em xoá được bất cứ lúc nào ở tab Hồ sơ. Đổi máy hoặc xoá dữ liệu trình duyệt thì phải trả lời lại.</li>
+          <li>Mọi câu trả lời dưới đây, các buổi đã tập và cảm nhận <b>chỉ lưu trên trình duyệt của máy này</b>.</li>
+          <li>Không gửi lên máy chủ thachlab, không ai xem được — kể cả giáo viên, bạn bè, phụ huynh.</li>
+          <li>Có thể xoá bất cứ lúc nào ở tab Hồ sơ. Đổi máy hoặc xoá dữ liệu trình duyệt thì phải trả lời lại.</li>
         </ul>
       )}
     </section>
@@ -119,11 +119,11 @@ function DataSection({ uid, onCleared }: { uid: string; onCleared: () => void })
   const [ask, setAsk] = useState(false);
   return (
     <section className="rounded-2xl border border-line bg-panel p-4">
-      <h2 className="flex items-center gap-2 font-bold text-ink"><Lock size={16} className="text-ok" /> Dữ liệu của em ở đâu?</h2>
+      <h2 className="flex items-center gap-2 font-bold text-ink"><Lock size={16} className="text-ok" /> Dữ liệu được lưu ở đâu?</h2>
       <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm text-ink">
         <li>Hồ sơ, bậc đang tập, các buổi đã tick và cảm nhận mỗi tuần nằm trong bộ nhớ trình duyệt (localStorage) của máy này.</li>
-        <li>Trang này <b>không gửi</b> những thông tin đó lên máy chủ, không có trong bảng điểm, báo cáo hay trang phụ huynh. Thầy cô không xem được.</li>
-        <li>Em đăng nhập chỉ để vào được mục Sức khỏe. Máy dùng chung: mỗi tài khoản có phần lưu riêng, nhưng người dùng chung máy có thể mở trình duyệt để xem — nên xoá khi dùng máy công cộng.</li>
+        <li>Trang này <b>không gửi</b> những thông tin đó lên máy chủ, không có trong bảng điểm, báo cáo hay trang phụ huynh. Giáo viên không xem được.</li>
+        <li>Đăng nhập chỉ để vào được mục Sức khỏe. Máy dùng chung: mỗi tài khoản có phần lưu riêng, nhưng người dùng chung máy có thể mở trình duyệt để xem — nên xoá khi dùng máy công cộng.</li>
         <li>Không có cân nặng, vòng đo hay ảnh cơ thể nào được hỏi ở đây.</li>
       </ul>
       {ask ? (
@@ -174,33 +174,33 @@ function ProfileForm({ initial, submitLabel, onSave }: { initial: Profile; submi
         <h2 className="text-lg font-bold text-ink">Vài câu để chọn bậc bắt đầu</h2>
         <p className="text-sm text-muted">Trả lời thật với sức mình — bắt đầu thấp rồi lên nhanh tốt hơn bắt đầu cao rồi bỏ.</p>
       </div>
-      <Choice label="Em đang học" value={p.grade} cols={4} onChange={(v) => set("grade", v)} options={[["10", "Lớp 10"], ["11", "Lớp 11"], ["12", "Lớp 12"], ["sv", "SV"]]} />
-      <Choice label="Hiện em vận động thế nào?" value={p.activity} onChange={(v) => set("activity", v)}
+      <Choice label="Đang học" value={p.grade} cols={4} onChange={(v) => set("grade", v)} options={[["10", "Lớp 10"], ["11", "Lớp 11"], ["12", "Lớp 12"], ["sv", "SV"]]} />
+      <Choice label="Mức vận động hiện tại" value={p.activity} onChange={(v) => set("activity", v)}
         options={[[0, "Hầu như chỉ ngồi"], [1, "Đi bộ / đạp xe đi học"], [2, "Chơi thể thao 1–2 buổi/tuần"], [3, "Tập đều từ 3 buổi/tuần"]]} />
-      <Choice label="Em đi bộ nhanh liền được bao lâu mà không phải dừng?" value={p.walk} onChange={(v) => set("walk", v)}
+      <Choice label="Thời gian đi bộ nhanh liên tục không phải dừng" value={p.walk} onChange={(v) => set("walk", v)}
         options={[[0, "Dưới 10 phút"], [1, "10–20 phút"], [2, "20–30 phút"], [3, "Hơn 30 phút"]]} />
-      <Choice label="Hít đất của em" value={p.push} onChange={(v) => set("push", v)}
+      <Choice label="Hít đất" value={p.push} onChange={(v) => set("push", v)}
         options={[[0, "Chưa làm được"], [1, "Chống tay lên bàn / chống gối"], [2, "Hít đất thường 1–9 cái"], [3, "Hít đất thường từ 10 cái"]]} />
-      <Choice label="Mỗi buổi em có khoảng" value={p.minutes} cols={3} onChange={(v) => set("minutes", v)} options={[[20, "20 phút"], [30, "30 phút"], [45, "45 phút"]]} />
-      <Choice label="Mỗi tuần em tập được mấy ngày?" value={p.days} cols={4} onChange={(v) => set("days", v)} options={[[2, "2"], [3, "3"], [4, "4"], [5, "5"]]} />
+      <Choice label="Thời gian mỗi buổi" value={p.minutes} cols={3} onChange={(v) => set("minutes", v)} options={[[20, "20 phút"], [30, "30 phút"], [45, "45 phút"]]} />
+      <Choice label="Số ngày tập mỗi tuần" value={p.days} cols={4} onChange={(v) => set("days", v)} options={[[2, "2"], [3, "3"], [4, "4"], [5, "5"]]} />
       <fieldset className="space-y-2">
         <legend className="mb-1.5 text-sm font-bold text-ink">Hoàn cảnh và sở thích</legend>
         <Toggle checked={p.quiet} onChange={(v) => set("quiet", v)}>Tập không bật nhảy <span className="text-muted">(nhà tầng, sợ ồn, gối hay đau)</span></Toggle>
         <Toggle checked={p.podcast} onChange={(v) => set("podcast", v)}>Thích nghe podcast / nhạc khi đi bộ</Toggle>
-        <Toggle checked={p.withFriend} onChange={(v) => set("withFriend", v)}>Muốn rủ bạn hoặc người nhà tập cùng</Toggle>
+        <Toggle checked={p.withFriend} onChange={(v) => set("withFriend", v)}>Tập cùng bạn bè hoặc người nhà</Toggle>
       </fieldset>
       <fieldset className="space-y-2">
-        <legend className="mb-1.5 text-sm font-bold text-ink">Em muốn gì từ việc tập? <span className="font-normal text-muted">(chọn bao nhiêu cũng được)</span></legend>
+        <legend className="mb-1.5 text-sm font-bold text-ink">Mục tiêu tập luyện <span className="font-normal text-muted">(chọn bao nhiêu cũng được)</span></legend>
         {GOALS.map((g) => <Toggle key={g.key} checked={p.goals.includes(g.key)} onChange={() => toggleIn("goals", g.key)}>{g.label}</Toggle>)}
       </fieldset>
       <fieldset className="space-y-2">
-        <legend className="mb-1.5 text-sm font-bold text-ink">Sức khoẻ — có mục nào đúng với em không?</legend>
+        <legend className="mb-1.5 text-sm font-bold text-ink">Sức khoẻ — chọn mục phù hợp</legend>
         <p className="text-xs text-muted">Chỉ để chọn mức an toàn. Không lưu ngoài máy này.</p>
         {HEALTH_FLAGS.map((h) => <Toggle key={h.key} checked={p.health.includes(h.key)} onChange={() => toggleIn("health", h.key)}>{h.label}</Toggle>)}
         {p.health.length > 0 && (
           <div className="rounded-xl border border-warn/50 p-3 text-sm text-ink">
-            <p>Em nên <b>nói với bố mẹ và hỏi bác sĩ</b> trước khi tập mạnh hơn đi bộ. Trong lúc chờ, em vẫn đi bộ nhẹ được.</p>
-            <div className="mt-2"><Toggle checked={p.doctorOk} onChange={(v) => set("doctorOk", v)}>Bác sĩ đã đồng ý cho em tập</Toggle></div>
+            <p>Nên <b>báo với bố mẹ và hỏi bác sĩ</b> trước khi tập mạnh hơn đi bộ. Trong lúc chờ, vẫn có thể đi bộ nhẹ.</p>
+            <div className="mt-2"><Toggle checked={p.doctorOk} onChange={(v) => set("doctorOk", v)}>Bác sĩ đã đồng ý cho tập</Toggle></div>
           </div>
         )}
       </fieldset>
@@ -252,7 +252,7 @@ function Week({ st, update, onPlay }: { st: LocalState; update: (fn: (s: LocalSt
   return (
     <div className="space-y-4">
       <section className="rounded-2xl border border-line bg-panel p-4">
-        <p className="text-xs font-bold uppercase tracking-wide text-muted">Em đang ở</p>
+        <p className="text-xs font-bold uppercase tracking-wide text-muted">Bậc hiện tại</p>
         <p className="text-lg font-bold text-ink">{stage.name}</p>
         <p className="text-sm text-ink">{stage.goal}</p>
         <p className="mt-1 text-sm text-muted">
@@ -262,13 +262,13 @@ function Week({ st, update, onPlay }: { st: LocalState; update: (fn: (s: LocalSt
 
       {hint === "len" && st.stage < Math.min(6, maxN) && (
         <section className="rounded-2xl border border-primary/50 bg-primary-soft p-4">
-          <p className="font-bold text-ink">Hai tuần qua em tập đều. Thử tự kiểm để lên {stageByN(st.stage + 1).short}?</p>
+          <p className="font-bold text-ink">Hai tuần qua tập đều. Thử tự kiểm để lên {stageByN(st.stage + 1).short}?</p>
           <LevelUpCheck stageN={st.stage} onPass={() => update((s) => ({ ...s, stage: s.stage + 1, stageSince: w }))} />
         </section>
       )}
       {hint === "nhe-lai" && (
         <section className="rounded-2xl border border-warn/50 bg-panel p-4 text-sm text-ink">
-          <p className="font-bold">Hai tuần liền em thấy mệt quá.</p>
+          <p className="font-bold">Hai tuần liền thấy mệt quá.</p>
           <p className="mt-1">Thử bớt một ngày tập hoặc chọn 20 phút/buổi ở tab Hồ sơ. Ngủ đủ 8 tiếng trước khi tăng lại.{st.stage > 1 && " Hoặc lùi về bậc trước vài tuần — không sao cả."}</p>
           {st.stage > 1 && (
             <button onClick={() => update((s) => ({ ...s, stage: s.stage - 1, stageSince: w }))} className="mt-2 min-h-11 rounded-xl border border-line px-4 font-bold">Về {stageByN(st.stage - 1).short}</button>
@@ -283,11 +283,11 @@ function Week({ st, update, onPlay }: { st: LocalState; update: (fn: (s: LocalSt
             <SessionCard key={i} n={i + 1} s={s} quiet={p.quiet} podcast={p.podcast} done={doneIdx.has(i)} onPlay={() => onPlay(s)} onToggle={() => toggleDone(s.key, doneIdx.has(i))} />
           ))}
         </ul>
-        <p className="mt-2 text-xs text-muted">Thứ tự tự chọn theo lịch học của em; xen ngày nghỉ, không làm hai buổi ngắt quãng (⚡) hai ngày liền.{p.withFriend && " Rủ bạn cùng đi bộ hay cùng bấm đồng hồ — dễ giữ nhịp hơn."}</p>
+        <p className="mt-2 text-xs text-muted">Thứ tự tự chọn theo lịch học; xen ngày nghỉ, không làm hai buổi ngắt quãng (⚡) hai ngày liền.{p.withFriend && " Đi bộ hoặc bấm đồng hồ cùng bạn bè giúp dễ giữ nhịp hơn."}</p>
       </section>
 
       <section className="rounded-2xl border border-line bg-panel p-4">
-        <p className="font-bold text-ink">Tuần này em thấy thế nào?</p>
+        <p className="font-bold text-ink">Cảm nhận trong tuần này</p>
         <p className="text-xs text-muted">Dùng để gợi ý lên bậc hay nhẹ lại. Chỉ lưu trên máy này.</p>
         <div className="mt-2 grid grid-cols-3 gap-2">
           {([["nhe", "Nhẹ nhàng"], ["vua", "Vừa sức"], ["met", "Mệt quá"]] as const).map(([k, l]) => (
@@ -324,7 +324,7 @@ function SessionCard({ n, s, quiet, podcast, done, onPlay, onToggle }: { n: numb
         </div>
       </div>
       <p className="mt-2 text-sm text-ink">{s.why}</p>
-      {walkOnly && podcast && <p className="mt-1 text-sm text-muted">🎧 Gợi ý: một tập podcast em thích, hoặc bài nghe tiếng Anh — vừa đi vừa học.</p>}
+      {walkOnly && podcast && <p className="mt-1 text-sm text-muted">🎧 Gợi ý: một tập podcast yêu thích, hoặc bài nghe tiếng Anh — vừa đi vừa học.</p>}
       <button onClick={() => setOpen((o) => !o)} aria-expanded={open} className="mt-1 flex min-h-11 items-center gap-1 text-sm font-semibold text-primary">
         <ChevronDown size={16} className={open ? "rotate-180" : ""} /> {open ? "Ẩn bài tập" : "Xem bài tập"}
       </button>
@@ -386,7 +386,7 @@ function LevelUpCheck({ stageN, onPass, disabled }: { stageN: number; onPass: ()
         <Toggle key={t} checked={ok[i]} onChange={(v) => setOk((o) => o.map((x, j) => (j === i ? v : x)))}>{t}</Toggle>
       ))}
       {disabled ? (
-        <p className="text-sm text-muted">Với mục sức khoẻ em đã chọn, hãy hỏi bác sĩ trước khi lên bậc tiếp.</p>
+        <p className="text-sm text-muted">Với mục sức khoẻ đã chọn, cần hỏi bác sĩ trước khi lên bậc tiếp.</p>
       ) : (
         <button disabled={!all} onClick={onPass} className="min-h-11 w-full rounded-xl bg-primary text-sm font-bold text-white disabled:opacity-40">
           {all ? `Lên ${stageByN(stageN + 1).name}` : "Đạt đủ các mục thì lên bậc"}
@@ -401,7 +401,7 @@ function SafetyNote() {
     <section className="rounded-2xl border border-line bg-panel p-4 text-sm text-ink">
       <p className="font-bold">Dừng ngay và báo người lớn khi</p>
       <p className="mt-1">đau tức ngực, chóng mặt, khó thở bất thường, tim đập loạn, đau nhói ở khớp. Mỏi cơ 1–2 ngày sau buổi tập là bình thường.</p>
-      <p className="mt-2 text-muted">Ngoài các buổi này, tuổi các em nên vận động vừa đến mạnh khoảng 60 phút mỗi ngày (WHO 2020), ngủ 8–10 tiếng, ăn đủ ba bữa, không ăn kiêng.</p>
+      <p className="mt-2 text-muted">Ngoài các buổi này, lứa tuổi học sinh nên vận động vừa đến mạnh khoảng 60 phút mỗi ngày (WHO 2020), ngủ 8–10 tiếng, ăn đủ ba bữa, không ăn kiêng.</p>
     </section>
   );
 }
@@ -427,7 +427,7 @@ function Roadmap({ st, update }: { st: LocalState; update: (fn: (s: LocalState) 
                   <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-full text-sm font-bold ${s.n < st.stage ? "bg-ok/15 text-ok" : cur ? "bg-primary text-white" : "bg-surface-2 text-muted"}`}>{s.n < st.stage ? <Check size={16} /> : s.n}</span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-bold text-ink">{s.name}</span>
-                    <span className="block text-xs text-muted">ít nhất {s.minWeeks} tuần{cur && " · em đang ở đây"}</span>
+                    <span className="block text-xs text-muted">ít nhất {s.minWeeks} tuần{cur && " · bậc hiện tại"}</span>
                   </span>
                   <ChevronDown size={16} className="shrink-0 text-muted" />
                 </summary>
@@ -437,7 +437,7 @@ function Roadmap({ st, update }: { st: LocalState; update: (fn: (s: LocalState) 
                 <p className="mt-2 text-sm font-bold text-ink">Lên bậc tiếp khi</p>
                 <ul className="list-disc pl-5 text-sm text-ink">{s.levelUp.map((x) => <li key={x}>{x}</li>)}</ul>
                 {!cur && (locked ? (
-                  <p className="mt-2 text-sm text-muted">Với mục sức khoẻ em đã chọn, hỏi bác sĩ trước khi tập bậc này.</p>
+                  <p className="mt-2 text-sm text-muted">Với mục sức khoẻ đã chọn, cần hỏi bác sĩ trước khi tập bậc này.</p>
                 ) : confirm === s.n ? (
                   <div className="mt-2 grid grid-cols-2 gap-2">
                     <button onClick={() => setConfirm(null)} className="min-h-11 rounded-xl border border-line text-sm font-bold text-ink">Thôi</button>
@@ -536,7 +536,7 @@ function Player({ session, quiet, onClose, onDone }: { session: Session; quiet: 
         <div className="mx-auto flex w-full max-w-xl flex-1 flex-col items-center justify-center px-4 text-center">
           <Check size={40} className="text-ok" />
           <p className="mt-2 text-2xl font-bold text-ink">Xong buổi tập</p>
-          <p className="mt-1 text-sm text-muted">Uống nước, giãn cơ thêm nếu còn mỏi. Bấm lưu để đánh dấu buổi này (chỉ lưu trên máy em).</p>
+          <p className="mt-1 text-sm text-muted">Uống nước, giãn cơ thêm nếu còn mỏi. Bấm lưu để đánh dấu buổi này (chỉ lưu trên máy này).</p>
           <button onClick={onDone} className="mt-5 min-h-12 w-full rounded-xl bg-primary text-sm font-bold text-white">Lưu là đã tập</button>
           <button onClick={onClose} className="mt-2 min-h-11 w-full rounded-xl text-sm font-bold text-muted">Không lưu</button>
         </div>

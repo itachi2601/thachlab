@@ -23,7 +23,7 @@ export const MOVES: Move[] = [
   { id: "gian_nguc_vai", name: "Giãn ngực, vai", cue: "Đan tay sau lưng, ưỡn ngực nhẹ, thở chậm." },
   { id: "tho_cham", name: "Nằm thở chậm", cue: "Hít vào 4 giây, thở ra 6 giây." },
   // đi bộ / chạy
-  { id: "di_bo", name: "Đi bộ", cue: "Mức vừa: vẫn nói được thành câu. Nghe podcast hay nhạc tuỳ em." },
+  { id: "di_bo", name: "Đi bộ", cue: "Mức vừa: vẫn nói được thành câu. Nghe podcast hay nhạc tuỳ chọn." },
   { id: "di_bo_nhanh", name: "Đi bộ nhanh", cue: "Thở nhanh hơn, nói được từng câu ngắn, không hát được." },
   { id: "chay_cham", name: "Chạy chậm", cue: "Chậm tới mức vẫn nói được vài chữ. Mệt thì đi bộ, không dừng hẳn." },
   // sức mạnh tay không
@@ -67,7 +67,7 @@ export const moveById = (id: string) => MOVES.find((m) => m.id === id);
 /** Một khối: lặp `rounds` vòng; mỗi vòng làm lần lượt `items`, mỗi bài `work` giây, nghỉ `rest` giây. */
 export type Block = { label: string; items: string[]; work: number; rest: number; rounds: number; restRound?: number; note?: string; /** Tabata: giữ nguyên 8 lượt */ fixed?: boolean };
 export type SessionType = "di-bo" | "suc-manh" | "hiit" | "gym";
-export type Session = { key: string; title: string; type: SessionType; why: string; blocks: Block[]; /** khối tính phút theo thời gian em chọn (đi bộ) */ scaleWalk?: boolean };
+export type Session = { key: string; title: string; type: SessionType; why: string; blocks: Block[]; /** khối tính phút theo thời gian đã chọn (đi bộ) */ scaleWalk?: boolean };
 
 export type Stage = {
   n: number;
@@ -213,7 +213,7 @@ export const STAGES: Stage[] = [
         why: "Giữ sức cơ – xương ít nhất 3 lần/tuần cùng các buổi HIIT (WHO).",
         blocks: [{ label: "Vòng sức mạnh", items: ["hit_dat", "chung_ghe", "keo_balo", "nang_hong_1", "plank"], work: 40, rest: 20, rounds: 3, restRound: 60 }],
       },
-      { key: "b4_vua", title: "Vận động vừa", type: "di-bo", why: "Ngày nhẹ giữa hai buổi mạnh: đi bộ nhanh, đạp xe, cầu lông, đá bóng với bạn.", scaleWalk: true, blocks: [WALK(30, "di_bo_nhanh")] },
+      { key: "b4_vua", title: "Vận động vừa", type: "di-bo", why: "Ngày nhẹ giữa hai buổi mạnh: đi bộ nhanh, đạp xe, cầu lông, đá bóng cùng bạn bè.", scaleWalk: true, blocks: [WALK(30, "di_bo_nhanh")] },
     ],
     levelUp: [
       "Làm hết 2 khối Tabata mà động tác vẫn đúng tới lượt cuối.",
@@ -267,7 +267,7 @@ export const STAGES: Stage[] = [
     levelUp: [
       "Tập đều ít nhất 6 tuần ở bậc 5.",
       "Hít đất 20 lần liền, plank 60 giây.",
-      "Muốn tập với máy và có điều kiện đến phòng gym (có người lớn hoặc huấn luyện viên chỉ kỹ thuật nếu em dưới 18 tuổi).",
+      "Muốn tập với máy và có điều kiện đến phòng gym (có người lớn hoặc huấn luyện viên chỉ kỹ thuật nếu dưới 18 tuổi).",
     ],
     tips: ["Không đến được phòng gym thì cứ ở bậc này lâu dài — vẫn đủ khoẻ.", "Mỗi 6–8 tuần có một tuần nhẹ: bớt 1/3 số vòng."],
   },
@@ -294,7 +294,7 @@ export const STAGES: Stage[] = [
     ],
     levelUp: [
       "Sau 4 tuần làm đúng kỹ thuật cả 5 máy, tăng lên 3 hiệp, rồi tăng tạ bước nhỏ nhất khi mọi hiệp đủ 15 lần.",
-      "Lúc này em có thể nhờ huấn luyện viên lập chương trình gym chia buổi (thân trên / chân / toàn thân).",
+      "Lúc này có thể nhờ huấn luyện viên lập chương trình gym chia buổi (thân trên / chân / toàn thân).",
     ],
     tips: [
       "Dưới 18 tuổi: đi cùng người lớn hoặc nhờ huấn luyện viên chỉ kỹ thuật buổi đầu (AAP 2020).",
@@ -335,7 +335,7 @@ export const GOALS = [
 
 /** Câu hỏi sàng lọc, rút gọn từ PAR-Q+ cho học sinh. Chọn bất kỳ ô nào → hỏi bác sĩ trước khi qua bậc 2. */
 export const HEALTH_FLAGS = [
-  { key: "tim", label: "Bác sĩ từng nói em có vấn đề về tim hoặc huyết áp" },
+  { key: "tim", label: "Bác sĩ từng nói có vấn đề về tim hoặc huyết áp" },
   { key: "dau-nguc", label: "Đau tức ngực, chóng mặt hoặc ngất khi gắng sức" },
   { key: "hen", label: "Hen suyễn, khó thở khi chạy" },
   { key: "khop", label: "Đang đau hoặc chấn thương xương, khớp" },
@@ -348,13 +348,13 @@ export const DEFAULT_PROFILE: Profile = {
 
 /** Bậc gợi ý từ hồ sơ: không bao giờ bắt đầu cao hơn bậc 5 (bậc 6 phải đi qua tiêu chí bậc 5). */
 export function suggestStage(p: Profile): { n: number; why: string } {
-  if (p.health.length && !p.doctorOk) return { n: 1, why: "Em đã chọn một mục sức khoẻ cần lưu ý: bắt đầu bằng đi bộ và hỏi bác sĩ trước khi tập mạnh hơn." };
+  if (p.health.length && !p.doctorOk) return { n: 1, why: "Đã chọn một mục sức khoẻ cần lưu ý: bắt đầu bằng đi bộ và hỏi bác sĩ trước khi tập mạnh hơn." };
   const score = p.activity + p.walk + p.push; // 0..9
   if (p.walk === 0 || score <= 2) return { n: 1, why: "Bắt đầu từ đi bộ để cơ thể quen dần — thầy Thạch cũng bắt đầu như vậy." };
-  if (score <= 4) return { n: 2, why: "Em đã đi bộ được khá lâu: thêm đi nhanh và học 5 động tác nền." };
-  if (score <= 6) return { n: 3, why: "Em đã quen vận động: tập tay không toàn thân, chạy xen đi bộ." };
-  if (p.push >= 3 && p.walk >= 3 && p.activity >= 2) return { n: 5, why: "Em đã tập đều và khá khoẻ: vào thẳng HIIT đầy đủ, theo dõi tiêu chí để lên phòng gym." };
-  return { n: 4, why: "Em đã có nền tốt: bắt đầu làm quen Tabata và HIIT nhẹ." };
+  if (score <= 4) return { n: 2, why: "Đã đi bộ được khá lâu: thêm đi nhanh và học 5 động tác nền." };
+  if (score <= 6) return { n: 3, why: "Đã quen vận động: tập tay không toàn thân, chạy xen đi bộ." };
+  if (p.push >= 3 && p.walk >= 3 && p.activity >= 2) return { n: 5, why: "Đã tập đều và khá khoẻ: vào thẳng HIIT đầy đủ, theo dõi tiêu chí để lên phòng gym." };
+  return { n: 4, why: "Đã có nền tốt: bắt đầu làm quen Tabata và HIIT nhẹ." };
 }
 
 /** Bậc tối đa được phép theo sức khoẻ. */

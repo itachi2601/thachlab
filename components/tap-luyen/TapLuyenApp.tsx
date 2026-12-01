@@ -154,7 +154,7 @@ export default function TapLuyenApp() {
       {isLocalOnly() && (
         <p className="mb-3 flex items-start gap-2 rounded-xl border border-ok/40 px-3 py-2 text-sm text-ink">
           <Lock size={16} className="mt-0.5 shrink-0 text-ok" />
-          <span><b>Không thu thập dữ liệu của em.</b> Các buổi tập chỉ lưu trên trình duyệt của máy này, không gửi lên máy chủ, thầy cô không xem được. Đổi máy hoặc xoá dữ liệu trình duyệt thì lịch sử mất.</span>
+          <span><b>Không thu thập dữ liệu cá nhân.</b> Các buổi tập chỉ lưu trên trình duyệt của máy này, không gửi lên máy chủ, giáo viên không xem được. Đổi máy hoặc xoá dữ liệu trình duyệt thì lịch sử mất.</span>
         </p>
       )}
       {(offline || pending > 0) && (
@@ -222,7 +222,7 @@ function StartTab({ program, history, loaded, focus, onStart }: { program: Progr
       {hs && weekCount > 0 && (
         <Card>
           <p className="text-sm text-muted">Tuần này</p>
-          <p className="text-2xl font-bold text-ink">Em đã tập {weekCount} buổi</p>
+          <p className="text-2xl font-bold text-ink">Đã tập {weekCount} buổi</p>
         </Card>
       )}
       {/* Buổi đầu tiên: ba điều an toàn hiện sẵn phía trên nút Bắt đầu (trước đây chỉ nằm trong hộp gập cuối trang). */}
@@ -415,7 +415,7 @@ function ProgressTab({ program, history }: { program: Program; history: Workout[
       <Card>
         <p className="font-bold text-ink">{hs ? "Tiến bộ từng bài" : "Sức mạnh từng bài"}</p>
         {exIds.length === 0 ? (
-          <p className="mt-1 text-sm text-muted">{hs ? "Tập vài buổi sẽ thấy số lần (số giây) của em tăng dần ở đây." : "Tập vài buổi có ghi kg sẽ thấy đường tiến bộ ở đây."}</p>
+          <p className="mt-1 text-sm text-muted">{hs ? "Tập vài buổi sẽ thấy số lần (số giây) tăng dần ở đây." : "Tập vài buổi có ghi kg sẽ thấy đường tiến bộ ở đây."}</p>
         ) : (
           <>
             <select value={cur} onChange={(e) => setSel(e.target.value)} className="mt-2 h-11 w-full rounded-xl border border-line bg-surface-2 px-3 text-base text-ink" aria-label="Chọn bài tập">

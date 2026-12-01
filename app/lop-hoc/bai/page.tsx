@@ -1111,7 +1111,7 @@ function LessonLoader() {
     if (
       kind !== activeTab &&
       practiceActiveRef.current &&
-      !confirm("Em đang luyện tập dở — đổi mục sẽ mất bài đang làm (chưa nộp, chưa lưu). Vẫn đổi?")
+      !confirm("Đang luyện tập dở — đổi mục sẽ mất bài đang làm (chưa nộp, chưa lưu). Vẫn đổi?")
     )
       return;
     const target = kind === activeTab ? bodyRef.current : null;
@@ -1393,7 +1393,7 @@ function LessonLoader() {
                 {courseDone}/{courseLessons.length} bài
               </p>
               <small>
-                Em đã học {courseDone}/{courseLessons.length} bài
+                Đã học {courseDone}/{courseLessons.length} bài
                 {session && !!items ? ` · ${doneTabs}/${totalTabs} phần đã xong` : ""}
               </small>
               {renderContinueLink()}
@@ -1495,8 +1495,8 @@ function LessonLoader() {
             <p className="lesson-panel-title">Câu sai liên quan</p>
             <p className="lesson-panel-note">
               {reviewContexts.length === 1
-                ? `Câu ${reviewContexts[0].questionIndex} em vừa làm sai thuộc bài này.`
-                : `${reviewContexts.length} câu em vừa làm sai thuộc bài này.`}
+                ? `Câu ${reviewContexts[0].questionIndex} vừa làm sai thuộc bài này.`
+                : `${reviewContexts.length} câu vừa làm sai thuộc bài này.`}
             </p>
             <ul>
               {reviewContexts.map((ctx, i) => (
@@ -1539,7 +1539,7 @@ function LessonLoader() {
             className="lesson-panel lesson-note-open"
             onClick={() => window.dispatchEvent(new Event(OPEN_STUDENT_NOTE_EVENT))}
           >
-            Ghi chú của em
+            Ghi chú của tôi
           </button>
         )}
       </div>
@@ -1580,8 +1580,8 @@ function LessonLoader() {
         >
           <span>
             {reviewContexts.length === 1
-              ? `Câu ${reviewContexts[0].questionIndex} em làm sai`
-              : `${reviewContexts.length} câu em làm sai`}{" "}
+              ? `Câu ${reviewContexts[0].questionIndex} làm sai`
+              : `${reviewContexts.length} câu làm sai`}{" "}
             — {reviewBannerOpen ? "bấm để thu gọn" : "bấm vào đây để xem danh sách"}
           </span>
           <ChevronDown size={15} className={reviewBannerOpen ? "rotate-180" : ""} />
@@ -1618,7 +1618,7 @@ function LessonLoader() {
               )}
               {ctx.pickedHtml && (
                 <p className="lesson-review-banner-answer is-wrong">
-                  <span>Em đã chọn: </span>
+                  <span>Đã chọn: </span>
                   <ContentHtml html={ctx.pickedHtml} />
                 </p>
               )}

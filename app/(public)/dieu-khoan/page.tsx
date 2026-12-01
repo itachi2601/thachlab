@@ -29,7 +29,7 @@ export default function DieuKhoanPage() {
         <h1 className="font-display text-3xl font-bold text-ink">Điều khoản sử dụng &amp; Bản quyền</h1>
         <p className="mt-2 text-sm text-muted">Cập nhật {UPDATED}</p>
         <p className={p}>
-          Khi tạo tài khoản hoặc dùng ThachLab, bạn đồng ý với các điều dưới đây. Trang này viết ngắn để học sinh và
+          Khi tạo tài khoản hoặc dùng ThachLab, người dùng đồng ý với các điều dưới đây. Trang này viết ngắn để học sinh và
           phụ huynh đọc được hết.
         </p>
 
@@ -73,19 +73,19 @@ export default function DieuKhoanPage() {
         </p>
 
         <h2 id="nguoi-hoc" className={h2}>2. Quyền và giới hạn của người học</h2>
-        <p className={p}>Bạn được:</p>
+        <p className={p}>Người học được:</p>
         <ul className={ul}>
           <li>Học, làm bài, xem lời giải và theo dõi kết quả của mình trên ThachLab cho mục đích học tập cá nhân.</li>
           <li>Chụp hoặc ghi chú một phần nhỏ để ôn bài của chính mình.</li>
-          <li>Cho phụ huynh xem kết quả của bạn qua tính năng dành cho phụ huynh.</li>
+          <li>Cho phụ huynh xem kết quả của mình qua tính năng dành cho phụ huynh.</li>
         </ul>
-        <p className={p}>Bạn không được:</p>
+        <p className={p}>Người học không được:</p>
         <ul className={ul}>
-          <li>Chia sẻ tài khoản, mật khẩu hoặc mã lớp cho người khác dùng thay bạn.</li>
+          <li>Chia sẻ tài khoản, mật khẩu hoặc mã lớp cho người khác dùng thay.</li>
           <li>Sao chép, tải hàng loạt, chụp màn hình hàng loạt đề, câu hỏi hoặc lời giải để đăng lại, chia sẻ công khai hoặc bán lại.</li>
           <li>Dùng công cụ tự động (bot, scraper) để thu thập nội dung hoặc làm bài thay.</li>
           <li>Gian lận khi làm bài, can thiệp vào điểm số, xếp hạng hoặc hệ thống.</li>
-          <li>Đăng nội dung của ThachLab lên nhóm học, nền tảng khác khi chưa được thầy đồng ý bằng văn bản.</li>
+          <li>Đăng nội dung của ThachLab lên nhóm học, nền tảng khác khi chưa được tác giả đồng ý bằng văn bản.</li>
         </ul>
         <p className={p}>
           Vi phạm có thể dẫn tới khoá tài khoản. ThachLab đang trong giai đoạn thử nghiệm và có thể thay đổi, tạm
@@ -98,7 +98,7 @@ export default function DieuKhoanPage() {
         </p>
         <ul className={ul}>
           <li>
-            <strong>Do thầy tự soạn hoặc biên soạn lại:</strong> thuộc bản quyền ThachLab theo mục 1.
+            <strong>Do tác giả tự soạn hoặc biên soạn lại:</strong> thuộc bản quyền ThachLab theo mục 1.
           </li>
           <li>
             <strong>Trích hoặc phỏng theo đề của kỳ thi chính thức, đề của sở/trường, sách giáo khoa, sách tham khảo:</strong>{" "}
@@ -107,14 +107,14 @@ export default function DieuKhoanPage() {
           </li>
         </ul>
         <p className={p}>
-          Lời giải đi kèm là của ThachLab, kể cả khi đề gốc thuộc bên khác. Nếu bạn thấy một câu hỏi thiếu nguồn hoặc
-          ghi sai nguồn, dùng nút <strong>Báo lỗi / Góp ý</strong> trên trang làm bài hoặc báo theo mục 4; thầy sẽ bổ sung
+          Lời giải đi kèm là của ThachLab, kể cả khi đề gốc thuộc bên khác. Nếu phát hiện một câu hỏi thiếu nguồn hoặc
+          ghi sai nguồn, dùng nút <strong>Báo lỗi / Góp ý</strong> trên trang làm bài hoặc báo theo mục 4; ThachLab sẽ bổ sung
           hoặc gỡ câu đó.
         </p>
 
         <h2 id="vi-pham" className={h2}>4. Báo vi phạm bản quyền</h2>
         <p className={p}>
-          Nếu bạn là tác giả, nhà xuất bản hoặc đại diện của chủ sở hữu và cho rằng nội dung trên ThachLab xâm phạm
+          Nếu là tác giả, nhà xuất bản hoặc đại diện của chủ sở hữu và cho rằng nội dung trên ThachLab xâm phạm
           quyền của mình, vui lòng gửi thông báo tới{" "}
           {mail ? (
             <a href={`mailto:${mail}?subject=${encodeURIComponent("[ThachLab] Báo vi phạm bản quyền")}`} className="font-semibold text-primary underline underline-offset-2">
@@ -126,10 +126,10 @@ export default function DieuKhoanPage() {
           với tiêu đề <strong>[ThachLab] Báo vi phạm bản quyền</strong>, gồm:
         </p>
         <ul className={ul}>
-          <li>Họ tên, đơn vị và cách liên lạc với bạn.</li>
-          <li>Mô tả tác phẩm bạn sở hữu quyền (tên sách, kỳ thi, năm xuất bản…).</li>
+          <li>Họ tên, đơn vị và cách liên lạc.</li>
+          <li>Mô tả tác phẩm thuộc quyền sở hữu (tên sách, kỳ thi, năm xuất bản…).</li>
           <li>Đường dẫn (URL) tới nội dung bị cho là vi phạm trên ThachLab.</li>
-          <li>Tài liệu hoặc căn cứ cho thấy bạn là chủ sở hữu hoặc người được uỷ quyền.</li>
+          <li>Tài liệu hoặc căn cứ cho thấy người gửi là chủ sở hữu hoặc người được uỷ quyền.</li>
           <li>Cam kết rằng thông tin trong thông báo là chính xác.</li>
         </ul>
         <p className={p}>

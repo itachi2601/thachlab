@@ -55,7 +55,7 @@ function writeStore(code: string, s: Started | null) {
 }
 function errText(e: unknown): string {
   const m = e instanceof Error ? e.message : (e as { message?: string })?.message;
-  return m || "Có lỗi, em thử lại nhé.";
+  return m || "Có lỗi. Vui lòng thử lại.";
 }
 function fmt(sec: number): string {
   const s = Math.max(0, sec);
@@ -90,7 +90,7 @@ function GuestExam() {
       .rpc("guest_exam_info", { p_code: ma })
       .then(({ data, error: e }) => {
         if (!alive) return;
-        if (e || !data) setInfoError("Mã đề không đúng hoặc đã đóng. Em kiểm tra lại mã hoặc quét lại QR.");
+        if (e || !data) setInfoError("Mã đề không đúng hoặc đã đóng. Vui lòng kiểm tra lại mã hoặc quét lại QR.");
         else setInfo(data as Info);
       });
     return () => {
@@ -137,7 +137,7 @@ function GuestExam() {
         setRun(null);
       } catch (e) {
         submitting.current = false;
-        setError(`${auto ? "Hết giờ nhưng chưa nộp được. " : ""}${errText(e)} Bài của em vẫn còn đây, bấm Nộp bài lại.`);
+        setError(`${auto ? "Hết giờ nhưng chưa nộp được. " : ""}${errText(e)} Bài làm vẫn được giữ, bấm Nộp bài lại.`);
       } finally {
         setBusy(false);
       }
@@ -250,7 +250,7 @@ function GuestExam() {
         <>
           <h1 className="text-xl font-bold text-ink">{info.title}</h1>
           <p className="mt-1 text-sm text-muted">
-            {info.question_count} câu · {info.duration_minutes} phút · Mỗi em nhận một thứ tự câu và đáp án riêng.
+            {info.question_count} câu · {info.duration_minutes} phút · Mỗi học sinh nhận một thứ tự câu và đáp án riêng.
           </p>
           <form
             className="mt-6 space-y-4"
@@ -271,7 +271,7 @@ function GuestExam() {
               Lớp
               <input className={INPUT} value={form.lop} onChange={(e) => setForm({ ...form, lop: e.target.value })} autoCapitalize="characters" maxLength={30} placeholder="vd. CĐCK 24A" />
             </label>
-            <p className="text-xs text-muted">Nhập đúng thông tin của em: điểm được ghi theo họ tên và MSSV này. Bấm Bắt đầu là đồng hồ chạy.</p>
+            <p className="text-xs text-muted">Nhập đúng thông tin cá nhân: điểm được ghi theo họ tên và MSSV này. Bấm Bắt đầu là đồng hồ chạy.</p>
             {error && <p role="alert" className="text-sm text-danger">{error}</p>}
             <Button type="submit" disabled={!ready || busy} className="w-full">
               {busy ? "Đang tạo đề…" : "Bắt đầu làm bài"}

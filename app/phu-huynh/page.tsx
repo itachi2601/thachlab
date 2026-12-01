@@ -86,7 +86,7 @@ function NoChildYet({ registrations, onLinked }: { registrations: MyRegistration
         <h1 className="mt-4 font-display text-xl font-bold text-ink">Tài khoản này chưa nối với con</h1>
         <p className="mt-3 text-left text-muted">
           Phụ huynh tự nối ngay bên dưới bằng họ tên, ngày sinh của con và số điện thoại đã ghi khi đăng ký học. Nếu
-          thầy đã gửi <b>link mời</b> (dạng{" "}
+          giáo viên đã gửi <b>link mời</b> (dạng{" "}
           <code className="rounded bg-surface-2 px-1.5 py-0.5 text-ink">/loi-moi?ma=PH…</code>) thì mở link đó cũng được.
         </p>
         <div className="mt-5">
@@ -201,8 +201,8 @@ function ParentHome() {
 
       {selected.classId === null && (
         <p className="parent-copy mb-6 rounded-2xl border border-amber-500/25 bg-amber-500/[.06] p-4 text-warn">
-          {selected.fullName} chưa được thầy duyệt vào lớp trên thachlab, nên chưa có điểm và chưa có hạng trong lớp.
-          Phụ huynh nhắn thầy nếu con đã đi học mà vẫn thấy dòng này.
+          {selected.fullName} chưa được giáo viên duyệt vào lớp trên thachlab, nên chưa có điểm và chưa có hạng trong lớp.
+          Phụ huynh liên hệ giáo viên nếu con đã đi học mà vẫn thấy dòng này.
         </p>
       )}
 
@@ -228,7 +228,7 @@ function ParentHome() {
         <RegistrationList items={selectedRegistrations} />
 
         <section className="flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-panel px-5 py-4">
-          <span className="text-ink">Muốn đăng ký cho con học lớp khác, hoặc cho em nhỏ?</span>
+          <span className="text-ink">Muốn đăng ký cho con học lớp khác, hoặc cho con khác trong gia đình?</span>
           <Link
             href="/khoa-hoc"
             className="ml-auto inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-semibold text-white hover:bg-primary-dark"

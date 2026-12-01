@@ -97,7 +97,7 @@ function ExamLoader() {
           }
         }
         if (!allowed) {
-          setError("Đề này không thuộc lớp của em, không thể làm bài.");
+          setError("Đề này không thuộc lớp của tài khoản, không thể làm bài.");
           return;
         }
       }

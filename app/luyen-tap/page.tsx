@@ -341,13 +341,13 @@ function Content() {
     learned !== null &&
     learnedReviewable.length === 0 &&
     reviewable.length > 0 && (
-      <p className="text-[13px] text-muted">Em chưa học bài nào của lớp này, hãy chọn các bài muốn ôn.</p>
+      <p className="text-[13px] text-muted">Chưa học bài nào của lớp này. Chọn các bài muốn ôn.</p>
     );
 
   return (
     <div className="mx-auto w-full max-w-2xl px-4 pb-28 pt-28 sm:px-6">
       <h1 className="font-display text-2xl font-semibold text-ink">Luyện tập</h1>
-      <p className="mt-1 text-sm text-muted">Chỗ ôn tập chính: kỹ năng em yếu nhất, Kho bẫy câu em từng sai, rồi luyện theo bài, bài 15 phút hoặc ôn thi học kì.</p>
+      <p className="mt-1 text-sm text-muted">Chỗ ôn tập chính: kỹ năng yếu nhất, Kho bẫy câu từng sai, rồi luyện theo bài, bài 15 phút hoặc ôn thi học kì.</p>
 
       {session && (
         <div className="mt-4 space-y-4">
@@ -445,7 +445,7 @@ function Content() {
         <div className="mt-5 space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-ink">
-              {QUIZ15.count} câu, {QUIZ15.minutes} phút, bốc từ các bài em chọn. Thường là 1–2 bài vừa học.
+              {QUIZ15.count} câu, {QUIZ15.minutes} phút, bốc từ các bài đã chọn. Thường là 1–2 bài vừa học.
             </p>
             {sel15.size > 0 && (
               <button
@@ -503,8 +503,8 @@ function Content() {
           <section className="space-y-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h2 className="text-sm font-semibold text-ink">Tự tạo đề từ các bài em chọn</h2>
-                <p className="mt-0.5 text-[13px] text-muted">Mặc định là các bài em đã học.</p>
+                <h2 className="text-sm font-semibold text-ink">Tự tạo đề từ các bài đã chọn</h2>
+                <p className="mt-0.5 text-[13px] text-muted">Mặc định là các bài đã học.</p>
               </div>
               {selTerm.size > 0 && (
                 <button

@@ -20,7 +20,7 @@ export default function KieuBuild({ latest, sex, onSex, onAddMeasure }: { latest
       <Card>
         <div className="flex items-start gap-2">
           <div className="min-w-0 flex-1">
-            <p className="font-bold text-ink">Kiểu build của bạn</p>
+            <p className="font-bold text-ink">Kiểu build của tôi</p>
             <p className="text-xs text-muted">Ước tính từ số đo mới nhất, sai số vài %.</p>
           </div>
           <div className="flex shrink-0 overflow-hidden rounded-xl border border-line" role="group" aria-label="Giới tính để tính">

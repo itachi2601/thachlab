@@ -220,7 +220,7 @@ export const RULES_TEXT_HS = [
   "Mỗi hiệp dừng khi còn làm được 1–2 lần nữa mà động tác vẫn đúng. Sai động tác thì dừng hiệp, không cố.",
   "Làm đủ số lần (số giây) cao nhất ở mọi hiệp → buổi sau làm khó hơn một chút: thêm lần, giữ lâu hơn hoặc đổi kiểu khó hơn.",
   "Đau nhói ở khớp, chóng mặt, tức ngực, khó thở bất thường → dừng ngay và báo người lớn. Mỏi cơ 1–2 ngày sau buổi đầu là bình thường.",
-  "Ngoài 3 buổi này, tuổi các em nên vận động vừa đến mạnh khoảng 60 phút mỗi ngày: đi bộ, đạp xe, đá bóng, cầu lông, bơi (WHO).",
+  "Ngoài 3 buổi này, lứa tuổi học sinh nên vận động vừa đến mạnh khoảng 60 phút mỗi ngày: đi bộ, đạp xe, đá bóng, cầu lông, bơi (WHO).",
   "Ngủ 8–10 tiếng, uống đủ nước, ăn đủ ba bữa. Không ăn kiêng, không dùng thuốc hay bột tăng cơ khi chưa hỏi bác sĩ.",
 ];
 

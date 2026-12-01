@@ -29,7 +29,7 @@ function Gate({ title, back, staffOnly, children }: { title: string; back?: { hr
       <section className="rounded-2xl border border-line bg-panel p-6 text-center">
         <HeartPulse className="mx-auto text-primary" size={32} />
         <h1 className="mt-2 text-xl font-bold text-ink">Mục này chưa mở cho học sinh</h1>
-        <p className="mt-1 text-sm text-muted">Em xem các buổi tập gợi ý ở mục Tập luyện nhé.</p>
+        <p className="mt-1 text-sm text-muted">Xem các buổi tập gợi ý ở mục Tập luyện.</p>
         <Link href="/suc-khoe/tap-luyen" className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-primary px-5 text-sm font-bold text-white">Mở Tập luyện</Link>
       </section>
     );
@@ -39,7 +39,7 @@ function Gate({ title, back, staffOnly, children }: { title: string; back?: { hr
         <HeartPulse className="mx-auto text-primary" size={32} />
         <h1 className="mt-2 text-xl font-bold text-ink">Mục Sức khỏe đang thử nghiệm</h1>
         <p className="mt-1 text-sm text-muted">Mục này hiện dành cho tài khoản học sinh, sinh viên và giáo viên.</p>
-        <Link href="/tai-khoan" className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-primary px-5 text-sm font-bold text-white">Về trang của em</Link>
+        <Link href="/tai-khoan" className="mt-4 inline-flex min-h-11 items-center rounded-xl bg-primary px-5 text-sm font-bold text-white">Về trang của tôi</Link>
       </section>
     );
   return (

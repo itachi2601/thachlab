@@ -58,7 +58,7 @@ export default function ScanExamPage() {
       }
       const id = examIdFromScan(raw);
       if (!id) {
-        setError("Mã này không phải mã của ThachLab. Em thử lại, hoặc gõ số đề thầy ghi trên bảng.");
+        setError("Mã này không phải mã của ThachLab. Vui lòng thử lại, hoặc nhập số đề ghi trên bảng.");
         return;
       }
       setError("");
@@ -78,14 +78,14 @@ export default function ScanExamPage() {
       <main className="mx-auto min-h-screen w-full max-w-2xl px-6 pt-28 pb-24 lg:px-8">
         <h1 className="font-display text-2xl font-bold text-white sm:text-3xl">Quét mã hoặc nhập mã</h1>
         <p className="mt-2 text-sm text-slate-400">
-          Thầy chiếu mã QR lên bảng, em quét là vào đúng đề hoặc đúng hoạt động lớp đó. Không quét được thì gõ số đề ở ô dưới, hoặc nhập mã PIN ở khối cuối trang.
+          Quét mã QR giáo viên chiếu trên bảng để vào đúng đề hoặc đúng hoạt động của lớp. Không quét được thì nhập số đề ở ô dưới, hoặc nhập mã PIN ở khối cuối trang.
         </p>
 
         <div className="mt-6">
           <LazyErrorBoundary
             fallback={
               <p role="alert" className="mx-auto max-w-sm rounded-2xl border border-white/10 bg-panel p-6 text-center text-sm text-slate-300">
-                Không tải được phần quét mã (có thể do mạng chập chờn). Em gõ số đề ở ô bên dưới nhé.
+                Không tải được phần quét mã (có thể do mạng chập chờn). Vui lòng nhập số đề ở ô bên dưới.
               </p>
             }
           >
@@ -97,7 +97,7 @@ export default function ScanExamPage() {
           <label htmlFor="ma-de" className="flex items-center gap-2 text-sm font-semibold text-slate-300">
             <Keyboard size={16} /> Gõ số đề hoặc mã bài
           </label>
-          <p className="mt-1 text-xs text-slate-500">Số thầy ghi trên bảng: số đề (ví dụ 770) hoặc mã bài 6 chữ số (ví dụ 482915).</p>
+          <p className="mt-1 text-xs text-slate-500">Số ghi trên bảng: số đề (ví dụ 770) hoặc mã bài 6 chữ số (ví dụ 482915).</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <input
               id="ma-de"
@@ -124,7 +124,7 @@ export default function ScanExamPage() {
           <Gamepad2 size={18} />
           <span>
             Vào hoạt động lớp học
-            <span className="block text-xs font-normal text-slate-500">Nhập mã PIN thầy/cô chiếu trên bảng để chơi cùng cả lớp.</span>
+            <span className="block text-xs font-normal text-slate-500">Nhập mã PIN giáo viên chiếu trên bảng để tham gia cùng cả lớp.</span>
           </span>
         </Link>
 

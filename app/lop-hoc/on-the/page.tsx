@@ -30,7 +30,7 @@ function OnTheDenHan() {
   useEffect(() => {
     void (async () => {
       const { data, error } = await getSupabase().rpc("on_tap_den_han", { p_limit: 8 });
-      if (error) return setLoi("Chưa tải được lịch ôn. Em thử lại sau ít phút.");
+      if (error) return setLoi("Chưa tải được lịch ôn. Vui lòng thử lại sau ít phút.");
       const rows = (data ?? []) as Row[];
       const slugs = [...new Set(rows.map((r) => r.slug))].filter((s) => BO_ON_TAP[s]);
       const bos = await Promise.all(slugs.map((s) => BO_ON_TAP[s]()));
@@ -54,7 +54,7 @@ function OnTheDenHan() {
     return (
       <section>
         <h1 style={{ fontSize: "1.3rem", fontWeight: 700 }}>Hôm nay chưa có thẻ đến hạn</h1>
-        <p style={{ marginTop: 8 }}>Học xong bài nào thì làm “Ôn 5 phút” của bài đó — thẻ sẽ hẹn em quay lại đúng lúc sắp quên.</p>
+        <p style={{ marginTop: 8 }}>Học xong bài nào thì làm “Ôn 5 phút” của bài đó — thẻ sẽ hẹn lịch ôn lại đúng lúc sắp quên.</p>
       </section>
     );
   if (!bo) return <p>Đang tải thẻ…</p>;

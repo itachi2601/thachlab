@@ -5,7 +5,7 @@ import CncGradesSheet from "@/components/lessons/CncGradesSheet";
 
 export const metadata: Metadata = {
   title: "Gia công CNC — Bảng điểm",
-  description: "Bảng điểm học phần Gia công CNC của em: điểm Tiện và điểm Phay.",
+  description: "Bảng điểm học phần Gia công CNC: điểm Tiện và điểm Phay.",
 };
 
 // /lop-hoc/cnc/bang-diem/ — mỗi em chỉ thấy điểm của mình (RLS bảng cnc_grades).

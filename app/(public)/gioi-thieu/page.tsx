@@ -12,7 +12,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Thầy Thạch dạy Vật lí lớp 10, 11, 12 tại TP.HCM",
   description:
-    "Học thêm Vật lí lớp 10 11 12 TP.HCM cùng thầy Thạch: con dự đoán trước khi học, thầy chữa bài từng bước, trợ giảng theo dõi từng em. Đăng ký học thử 2 buổi miễn phí.",
+    "Học thêm Vật lí lớp 10 11 12 TP.HCM cùng thầy Thạch: con dự đoán trước khi học, giáo viên chữa bài từng bước, trợ giảng theo dõi từng học sinh. Đăng ký học thử 2 buổi miễn phí.",
   alternates: { canonical: "/gioi-thieu" },
   openGraph: {
     title: "Thầy Thạch dạy Vật lí lớp 10, 11, 12 tại TP.HCM | ThachLab",
@@ -28,7 +28,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Course",
   name: "Vật lí lớp 10–12 — thầy Thạch",
-  description: "Học thêm Vật lí THPT theo chương trình 2018, có trợ giảng theo dõi từng em trên ThachLab.",
+  description: "Học thêm Vật lí THPT theo chương trình 2018, có trợ giảng theo dõi từng học sinh trên ThachLab.",
   provider: { "@type": "Person", name: "Ngô Diệu Thạch", url: `${SITE_URL}/gioi-thieu` },
   areaServed: "TP.HCM",
   inLanguage: "vi",

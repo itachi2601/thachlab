@@ -33,7 +33,7 @@ export default function Error({
       <p className="font-mono text-xs uppercase tracking-widest text-cyan-500">Có lỗi xảy ra</p>
       <h1 className="text-2xl font-bold text-ink">Trang tải chưa xong</h1>
       <p className="max-w-sm text-sm text-muted">
-        Có thể do mạng chập chờn. Thử tải lại trang — nếu vẫn lỗi, báo cho thầy Thạch giúp em.
+        Có thể do mạng chập chờn. Thử tải lại trang — nếu vẫn lỗi, vui lòng báo cho giáo viên.
       </p>
       <button
         type="button"

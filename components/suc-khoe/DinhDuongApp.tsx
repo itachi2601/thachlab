@@ -287,7 +287,7 @@ export default function DinhDuongApp() {
         if (!b || b.goal === prof.goal) return null;
         return (
           <Card className="border-primary/50">
-            <p className="font-bold text-ink">Theo kiểu build của bạn: {b.label}</p>
+            <p className="font-bold text-ink">Theo kiểu build đã chọn: {b.label}</p>
             <p className="mt-1 text-sm text-ink">Gợi ý đổi mục tiêu sang <b>{GOAL_LABEL[b.goal]}</b> — {b.goalWhy}.</p>
             <button type="button" onClick={() => editProf({ goal: b.goal })} className="mt-2 min-h-11 rounded-xl bg-primary px-4 text-sm font-bold text-white">
               Dùng mục tiêu {GOAL_LABEL[b.goal]}

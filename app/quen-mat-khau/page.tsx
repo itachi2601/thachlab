@@ -29,7 +29,7 @@ function EmailReset({ onUseCode }: { onUseCode: () => void }) {
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!login.trim()) {
-      toast("error", "Nhập email hoặc tên đăng nhập của em.");
+      toast("error", "Vui lòng nhập email hoặc tên đăng nhập.");
       return;
     }
     setBusy(true);
@@ -46,9 +46,9 @@ function EmailReset({ onUseCode }: { onUseCode: () => void }) {
     return (
       <Card>
         <Mail className="mx-auto text-emerald-300" size={40} />
-        <h1 className="mt-4 text-center font-display text-xl font-bold text-white">Kiểm tra email của em</h1>
+        <h1 className="mt-4 text-center font-display text-xl font-bold text-white">Kiểm tra email</h1>
         <p className="mt-2 text-center text-sm text-slate-400">
-          Nếu tài khoản có email, em sẽ nhận được link đặt lại mật khẩu trong ít phút (xem cả mục Thư rác).
+          Nếu tài khoản có email, link đặt lại mật khẩu sẽ được gửi trong ít phút (xem cả mục Thư rác).
           Mở link bằng chính trình duyệt này.
         </p>
         <button type="button" onClick={() => setState("form")} className="mt-5 w-full text-center text-xs text-slate-400 hover:text-slate-200">
@@ -62,7 +62,7 @@ function EmailReset({ onUseCode }: { onUseCode: () => void }) {
       <Mail className="mx-auto text-primary" size={36} />
       <h1 className="mt-4 text-center font-display text-xl font-bold text-white">Quên mật khẩu</h1>
       <p className="mt-2 text-center text-sm text-slate-400">
-        Nhập email hoặc tên đăng nhập, hệ thống gửi link đặt lại mật khẩu qua email cho em.
+        Nhập email hoặc tên đăng nhập, hệ thống gửi link đặt lại mật khẩu qua email.
       </p>
       <form onSubmit={submit} className="mt-5 space-y-3">
         <input
@@ -74,7 +74,7 @@ function EmailReset({ onUseCode }: { onUseCode: () => void }) {
         />
         {state === "no_email" && (
           <p className="rounded-ui-md border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-xs text-amber-200">
-            Tài khoản này chưa có email thật nên không gửi được. Em nhờ giáo viên cấp mã rồi bấm “Đã có mã từ giáo viên” bên dưới.
+            Tài khoản này chưa có email thật nên không gửi được. Vui lòng nhờ giáo viên cấp mã rồi bấm “Đã có mã từ giáo viên” bên dưới.
           </p>
         )}
         <button
@@ -144,7 +144,7 @@ function ResetContent() {
     setBusy(true);
     try {
       const result = await claimPasswordReset(code, password);
-      setDone(result.studentName || "bạn");
+      setDone(result.studentName || "tài khoản này");
     } catch (error) {
       toast("error", errorMessage(error, "Chưa đặt lại được mật khẩu."));
     } finally {
