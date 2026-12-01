@@ -32,6 +32,11 @@ type Row = NonNullable<typeof data>[number];
 /** Gợi ý nhóm việc + agent. Chỉ là gợi ý đầu; phiên chính chốt lại sau khi đọc. */
 function route(r: Row): { nhom: string; agent: string } {
   const d = (r.description ?? "").toLowerCase(), u = r.page_url ?? "";
+  // Góp ý sách in / xin tính năng gửi từ nút chung ở trang bất kỳ (kể cả /kiem-tra/lam) — 01/12/2026
+  if (/(sách tập|sách in|góp ý)/.test(d) && r.exam_id == null)
+    return { nhom: "E. Đề xuất tính năng / góp ý sách", agent: "KHÔNG sửa — gom lại hỏi thầy" };
+  if (/(thầy (bổ sung|thêm)|cho (phép|tụi con|con)|tính năng|thêm (mục|phần|chức năng))/.test(d) && r.exam_id == null)
+    return { nhom: "E. Đề xuất tính năng / góp ý sách", agent: "KHÔNG sửa — gom lại hỏi thầy" };
   if (r.category === "cau_hoi" || r.exam_id != null || /\/kiem-tra\/lam/.test(u))
     return { nhom: "A. Nội dung đề/câu hỏi", agent: "kiem-code (tự giải) → phiên chính sửa qua /quan-tri/sua-de" };
   if (r.category === "de_xuat") return { nhom: "E. Đề xuất tính năng", agent: "KHÔNG sửa — gom lại hỏi thầy" };
