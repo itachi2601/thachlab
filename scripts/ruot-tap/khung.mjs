@@ -79,9 +79,14 @@ const tieuDeThuong = (t) => { const [a, ...r] = t.split(' · '); if (!r.length) 
 const SAO = { 'Dễ': '★', 'Trung bình': '★★', 'Khó': '★★★', 'Nâng cao': '★★★' };
 export const BAI_DAU = 14, TRANG_MOI_BAI = 12;
 export const TRANG_DAU = Number(process.env.BOOK_PAGE_START ?? 1);
+// RUOT_TAP_CHU=to (1/12/2026, HS lớp 11 góp ý Tập 3 #183–189: chữ nhỏ, ít chỗ ghi): thân chữ 10,5 pt (3,7 mm), trang tràn tự tách sang trang
+// "(tiếp)", thêm trang GHI CHÉP sau phần học bài mới, rồi đánh số lại chân trang, nhãn ô (n·k) và mọi "tr. N"/"trang N" trong bài.
+// Mỗi bài không còn cố định 12 trang → RUOT_TAP_TRANG_BAI = số trang (trong quyển) của trang đầu bài này (script dựng quyển cộng dồn).
+export const CHU_TO = process.env.RUOT_TAP_CHU === 'to';
+const TRANG_BAI = process.env.RUOT_TAP_TRANG_BAI ? Number(process.env.RUOT_TAP_TRANG_BAI) : null;
 // lop/baiDau cho chương khác (vd L10 Ch.4: lop 10, baiDau 23 → bài 23 = tr.1–12). fig trong btm.dang: khoá của `hinh` hoặc chuỗi SVG/HTML sẵn.
 export function khoiTao({ bai, lid, ten, sub = 'Vật lí 12 · Chương 4: Vật lí hạt nhân', lop = 12, baiDau = BAI_DAU }) {
-  const off = (bai - baiDau) * TRANG_MOI_BAI + TRANG_DAU - 1;
+  const off = TRANG_BAI ? TRANG_BAI - 1 : (bai - baiDau) * TRANG_MOI_BAI + TRANG_DAU - 1;
   let TT = false;   // true khi dung() có tuongTu → bố cục bài 14: 8–9 Bài tương tự, 10–11 sửa bài, 12 làm lại + QR   // + off = số trang trong quyển
   const abs = (t) => String(t).replace(/^(\d+)/, (_, a) => Number(a) + off);
   const absAll = (s) => s.replace(/(\d+)(·\d+)/g, (_, a, k) => Number(a) + off + k);
@@ -203,7 +208,10 @@ h3 i{display:none}h3{font-size:3.9mm;margin:1.5mm 0 1mm}
 .bt .hd,.tt .hd{font-size:3.5mm}.sao{color:var(--navy);letter-spacing:.3mm;font-weight:400}
 .bt .gi{border:0;padding:0}
 .rk .ck{display:none}
-.tudo{background:#fff;border:.3mm dashed var(--hint);border-radius:1.5mm;padding:1mm 3mm}` : ''}`;
+.tudo{background:#fff;border:.3mm dashed var(--hint);border-radius:1.5mm;padding:1mm 3mm}` : ''}${CHU_TO ? `
+:root{--fs-h1:4.9mm;--fs-h3:4.1mm;--fs-body:3.7mm;--fs-sm:3.3mm}
+.ghi-nhan{margin-top:3mm;padding-top:1mm;border-top:.3mm dashed var(--hint);color:var(--hint);font-size:var(--fs-sm);background:#fff;display:inline-block;padding-right:2mm}
+${MOC ? 'h3{font-size:4.3mm}.tag{font-size:2.8mm}.bt .hd,.tt .hd{font-size:3.9mm}' : ''}` : ''}`;
 
   // tuongTu (bố cục bài 14, thầy chốt 10/11): { trang: [[bài…], [bài…]], dap: ['đáp số tr.8', 'đáp số tr.9'], tieuDe: ['DẠNG 1–3', 'DẠNG 4–5'] },
   // mỗi bài { t: 'Dạng 1 · Bài 1', de: 'đề (đủ hằng số)', k: số dòng kẻ ≈ số ý }
@@ -230,7 +238,7 @@ ${fixPage(11, tra, { title: 'SỬA BÀI KIỂM TRA CHƯƠNG', lap: true, ks: [5,
 ${lamLai(12, [5, 3])}` : null;
     const html = `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>Ruột tập Vật lí ${lop} – Bài ${bai}</title>
 <link rel="stylesheet" href="${pathToFileURL(BOOK + 'node_modules/katex/dist/katex.min.css').href}">
-<style>${css}</style></head><body${TRANG_DAU % 2 === 0 ? ' class="flip"' : ''}>
+<style>${css}</style></head><body${(off + 1) % 2 === 0 ? ' class="flip"' : ''}>
 ${trang1to5}
 ${btmTrang(6, btm)}
 ${sau ?? `${fixPage(8, tra, { title: 'SỬA BÀI TRÊN LỚP' })}
@@ -248,12 +256,15 @@ ${foot(n)}</section>`).join('')}`}
 </body></html>`;
     mkdirSync(dirname(out), { recursive: true });
     // kiểu mộc: hộp viền kín viết inline trong file bài → vạch trái, cho đồng bộ với .card
-    writeFileSync(out + '.html', MOC ? html.replaceAll('border:.3mm solid var(--navy);border-radius:1.5mm', 'border:0;border-left:.7mm solid var(--navy)') : html);
+    let h = MOC ? html.replaceAll('border:.3mm solid var(--navy);border-radius:1.5mm', 'border:0;border-left:.7mm solid var(--navy)') : html;
+    if (CHU_TO) h = h.replaceAll('font-size:2.95mm', 'font-size:var(--fs-sm)');
+    writeFileSync(out + '.html', h);
     const b = await puppeteer.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--no-sandbox', '--allow-file-access-from-files'] });
     const p = await b.newPage();
     await p.goto(pathToFileURL(out + '.html').href, { waitUntil: 'networkidle0' });
     await p.evaluate(chuanHoa);
     await p.evaluate('document.fonts.ready');
+    if (CHU_TO) console.log(await p.evaluate(tachTrang, { start: off + 1, bai, ghiSau: 5, nhom: TT ? [5, 7, 9, 10, 11, 12] : [5, 7, 8, 9, 10, 12], catDong: TT ? [10, 11, 12] : [8, 9, 10, 11, 12] }));
     const diag = await p.evaluate(() => [...document.querySelectorAll('.page')].map((pg, i) => {
       // ô QR (.gt) đặt tuyệt đối ở đáy 13 mm → không tính vào dòng chảy; nội dung phải dừng trên mép ô đó ≥ 1 mm
       const gt = pg.querySelector('.page>.gt');
@@ -267,4 +278,108 @@ ${foot(n)}</section>`).join('')}`}
     console.log('→', out);
   }
   return { bai, lid, tag, foot, head, h3, card, btvn, gi, dung, gioiThieu, ten, sub, hinh };
+}
+
+// Chạy trong trang (puppeteer) khi RUOT_TAP_CHU=to. `nhom`: số trang gốc CUỐI mỗi nhóm (trang trong cùng nhóm chảy nối nhau: phần tràn
+// dồn lên đầu trang sau, trước tiêu đề trang đó; hết nhóm mới thêm trang "(tiếp)"). `catDong`: trang gốc chỉ có dòng kẻ để viết
+// (sửa bài, làm lại) — tràn thì bớt dòng kẻ ở khối nhiều dòng nhất trước. Trang GHI CHÉP chèn sau trang gốc `ghiSau`. Rồi đánh số lại.
+function tachTrang({ start, bai, ghiSau, nhom, catDong }) {
+  const MM = 3.7795;
+  const pages = () => [...document.querySelectorAll('body>section.page')];
+  const limitOf = (pg) => { const gt = pg.querySelector(':scope>.gt'); return gt ? gt.getBoundingClientRect().top - MM : pg.getBoundingClientRect().bottom - 14 * MM; };
+  const flow = (pg) => [...pg.children].filter((e) => !e.matches('.foot,.gt'));
+  // .dap (đáp số in ngược ở đáy trang Bài tương tự) đứng yên ở trang gốc, không chuyển
+  const movable = (pg) => { const f = flow(pg).filter((e) => !e.matches('.dap')); return f[0]?.matches('.top') ? f.slice(1) : f; };
+  const bottomOf = (pg) => Math.max(0, ...flow(pg).map((e) => e.getBoundingClientRect().bottom));
+  const tran = (pg) => bottomOf(pg) > limitOf(pg) + 0.5;
+  const coChu = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
+  const tachDuoc = (e) => getComputedStyle(e).display === 'block' && e.children.length > 1 && !coChu(e) && !e.matches('.katex,svg,figure,.fig,.top,.tt,.bt,.chb,.gi');   // một bài/một Dạng (đề + ô giải) đi nguyên khối
+  const old = pages();
+  old.forEach((pg, i) => { pg.dataset.goc = start + i; pg.dataset.nhom = nhom.findIndex((c) => i + 1 <= c); pg.dataset.cat = catDong.includes(i + 1) ? '1' : ''; });
+  const bao = [];
+  // chuyển con cuối của `cha` sang `dich` (đặt trước `truoc`) tới khi `pg` hết tràn; khối lớn thì tách nửa sau
+  const chuyen = (pg, cha, dich, truoc) => {
+    for (let n = 0; n < 400 && tran(pg); n++) {
+      const kids = cha === pg ? movable(pg) : [...cha.children];
+      if (!kids.length) break;
+      const last = kids.at(-1); const r = last.getBoundingClientRect();
+      if (tachDuoc(last) && r.top < limitOf(pg) - 20 * MM && r.height > 40 * MM) {
+        const v = last.cloneNode(false); v.removeAttribute('id'); dich.insertBefore(v, truoc);
+        chuyen(pg, last, v, null);
+        if (!v.children.length) v.remove(); else truoc = v;
+        if (!last.children.length) last.remove();
+        continue;
+      }
+      if (cha === pg && kids.length === 1) break;   // khối đầu trang không tách được
+      dich.insertBefore(last, truoc); truoc = last;
+    }
+    return truoc;
+  };
+  for (let i = 0, guard = 0; i < pages().length && guard < 300; i++, guard++) {
+    const pg = pages()[i];
+    if (!tran(pg)) continue;
+    if (pg.dataset.cat) {   // bớt dòng kẻ ở khối nhiều dòng nhất (giữ ≥ 2 dòng mỗi khối)
+      for (let n = 0; n < 60 && tran(pg); n++) {
+        const ks = [...pg.querySelectorAll('.ln')].map((l) => l.parentElement).filter((v, j, a) => a.indexOf(v) === j)
+          .map((b) => [b, [...b.children].filter((c) => c.matches('.ln') && !c.querySelector('b'))]).filter(([, l]) => l.length > 2).sort((a, b) => b[1].length - a[1].length);
+        if (!ks.length) break;
+        ks[0][1].at(-1).remove();
+      }
+      if (!tran(pg)) continue;
+    }
+    const sau = pages()[i + 1];
+    let dich, truoc;
+    if (sau && sau.dataset.nhom === pg.dataset.nhom) { dich = sau; truoc = sau.firstElementChild; }
+    else {
+      dich = document.createElement('section'); dich.className = pg.className; dich.dataset.goc = pg.dataset.goc; dich.dataset.nhom = pg.dataset.nhom;
+      const gt = pg.querySelector(':scope>.gt'); if (gt) dich.append(gt);
+      dich.append(pg.querySelector(':scope>.foot').cloneNode(true));
+      pg.after(dich); truoc = dich.querySelector(':scope>.gt') || dich.querySelector(':scope>.foot');
+    }
+    const moi = dich !== sau;
+    truoc = chuyen(pg, pg, dich, truoc);
+    // không để tiêu đề / nhãn ô mồ côi ở đáy trang
+    for (let k = movable(pg).at(-1); k && movable(pg).length > 1 && k.matches('h3,h4,.tag,.top'); k = movable(pg).at(-1)) { dich.insertBefore(k, truoc); truoc = k; }
+    // trang mới: nếu phần chuyển sang không mở bằng tiêu đề trang thì thêm tiêu đề "(tiếp)" của mục đang dở (tiêu đề trang cuối còn lại ở trang cũ)
+    if (moi && !dich.firstElementChild.matches('.top')) {
+      const top = [...pg.querySelectorAll(':scope>.top')].at(-1);
+      if (top) { const t = top.cloneNode(true); t.querySelector('small')?.remove(); const b = t.querySelector('b'); if (b) b.textContent = b.textContent.replace(/ \(tiếp\)$/, '') + ' (tiếp)'; dich.prepend(t); }
+    }
+    if (tran(pg)) bao.push(`! trang gốc ${pg.dataset.goc} vẫn tràn ${Math.round((bottomOf(pg) - limitOf(pg)) / MM)} mm (khối không tách được)`);
+  }
+  // chỗ ghi chép: trang cuối nhóm học bài mới thêm nhãn "Ghi chép" nếu còn ≥ 90 mm, không thì thêm nguyên trang GHI CHÉP;
+  // trang khác còn trống ≥ 45 mm ở đáy cũng gắn nhãn "Ghi chép" (nền ô ly sẵn) để HS biết chỗ đó dành để ghi
+  const nhan = (pg) => { const d = document.createElement('div'); d.className = 'ghi-nhan'; d.textContent = 'Ghi chép'; pg.insertBefore(d, pg.querySelector(':scope>.gt') || pg.querySelector(':scope>.foot')); };
+  const cuoiHoc = pages().filter((pg) => pg.dataset.nhom === '0').at(-1);
+  const du = (pg) => (limitOf(pg) - bottomOf(pg)) / MM;
+  let themTrang = false;
+  if (cuoiHoc && du(cuoiHoc) < 90) {
+    const s = document.createElement('section'); s.className = 'page'; s.dataset.nhom = 'ghi';
+    const t = cuoiHoc.querySelector(':scope>.top').cloneNode(true); t.querySelector('small')?.remove();
+    const b = t.querySelector('b'); b.textContent = /^Bài|^[A-ZĐ][a-zà-ỹ]/.test(b.textContent) && /[a-zà-ỹ]/.test(b.textContent) ? 'Ghi chép' : 'GHI CHÉP';
+    s.append(t, cuoiHoc.querySelector(':scope>.foot').cloneNode(true)); cuoiHoc.after(s); themTrang = true;
+  }
+  pages().forEach((pg) => { if (pg.dataset.nhom !== 'ghi' && du(pg) >= 45) nhan(pg); });
+  const ps = pages(), dauCua = {}, cuoiCua = {}, tagMap = {};
+  ps.forEach((pg, i) => {
+    const so = start + i;
+    if (pg.dataset.goc) { dauCua[pg.dataset.goc] ??= so; cuoiCua[pg.dataset.goc] = so; }
+    const ft = pg.querySelector(':scope>.foot span:last-child'); if (ft) ft.textContent = `Bài ${bai} · tr. ${so}`;
+    let k = 0;
+    pg.querySelectorAll('.tag').forEach((t) => {
+      const mm = t.textContent.match(/(\d+)·(\d+)/); if (!mm) return;
+      const moi = `${so}·${++k}`; tagMap[mm[0]] = moi; t.textContent = t.textContent.replace(mm[0], moi);
+    });
+  });
+  const lo = start, hi = start + old.length - 1;
+  const doi = (x, cuoi) => { const n = Number(x); return n >= lo && n <= hi ? String((cuoi ? cuoiCua : dauCua)[n] ?? n) : x; };
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let t = w.nextNode(); t; t = w.nextNode()) {
+    if (t.parentElement.closest('.katex,svg,.tag,.foot')) continue;
+    let v = t.textContent;
+    v = v.replace(/(?<![\p{L}\d,.])\d+·\d+(?![\d,])/gu, (a) => tagMap[a] ?? a);   // không đụng D5·2 (đáp số bài tương tự), 1,6·10
+    v = v.replace(/\b(tr\.\s?|trang\s)(\d+)(\s?[–-]\s?)?(\d+)?/g, (a, p, x, d, y) => p + doi(x, false) + (y ? d + doi(y, true) : d ?? ''));
+    if (v !== t.textContent) t.textContent = v;
+  }
+  return [`  chữ to: ${old.length} trang gốc → ${ps.length} trang (tr. ${start}–${start + ps.length - 1})${themTrang ? ', có trang Ghi chép riêng' : ''}`, ...bao].join('\n');
 }
