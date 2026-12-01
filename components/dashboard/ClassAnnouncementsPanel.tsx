@@ -29,13 +29,14 @@ function ExamPicker({ selected, onSelect }: { selected: ExamOption | null; onSel
     const trimmed = query.trim();
     if (!trimmed) return;
     timer.current = setTimeout(() => {
-      getSupabase()
-        .from("exams")
-        .select("id, title")
-        .ilike("title", `%${trimmed}%`)
+      // Gõ nhiều từ thì mọi từ phải có trong tên (không cần đúng thứ tự); gõ mã số đề thì tìm theo mã (báo lỗi #122).
+      let req = getSupabase().from("exams").select("id, title");
+      if (/^\d{1,9}$/.test(trimmed)) req = req.or(`id.eq.${trimmed},title.ilike.%${trimmed}%`);
+      else for (const w of trimmed.split(/\s+/).slice(0, 6)) req = req.ilike("title", `%${w.replace(/[%_]/g, "")}%`);
+      req
         .order("id", { ascending: false })
-        .limit(8)
-        .then(({ data }) => setResults((data as ExamOption[]) ?? []));
+        .limit(15)
+        .then(({ data, error }) => setResults(error ? [] : ((data as ExamOption[]) ?? [])));
     }, 300);
     return () => {
       if (timer.current) clearTimeout(timer.current);
@@ -60,7 +61,7 @@ function ExamPicker({ selected, onSelect }: { selected: ExamOption | null; onSel
       <input
         value={query}
         onChange={(event) => setQuery(event.target.value)}
-        placeholder="Tìm đề để gắn nút Làm bài (tuỳ chọn)…"
+        placeholder="Tìm đề theo tên hoặc mã để gắn nút Làm bài (tuỳ chọn)…"
         className="w-full rounded-xl border border-white/10 bg-panel-deep px-3 py-1.5 text-xs text-white placeholder:text-slate-600"
       />
       {visibleResults.length > 0 && (

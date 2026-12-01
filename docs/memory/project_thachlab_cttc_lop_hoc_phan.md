@@ -21,3 +21,4 @@ của dashboard GV và có nút "Học tiếp"; thiếu mã → lớp tạo tay 
   `trg_set_track_cttc` đổi lại `cttc`.
 - Còn treo: 25B/25C chưa nhập danh sách chính thức (mã SV/ngày sinh) từ Excel; CNCTM 2 chưa có lớp học
   phần và chưa có mã môn trong `services/subjects.ts`.
+- 2026-12-01 · Đề 1445 CNCTM1 Bài 1 "tình huống xưởng" 20 câu (script `scripts/tao-de-cnctm-bai-1-tinh-huong.mts`, đáp án `docs/de-cnctm1-bai1-1445.md`): chỉ gán lớp 23, KHÔNG gắn mục bài 203 (SV vào bằng mã/QR). Rút kinh nghiệm: câu chuỗi "ở câu trước" hỏng khi đề trộn và lộ đáp án câu kia → mỗi câu phải tự đủ dữ kiện; vật liệu/khối lượng phải thật (C45 không thấm cacbon).

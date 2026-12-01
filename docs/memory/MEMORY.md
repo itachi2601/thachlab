@@ -117,5 +117,5 @@
 - [Rà quiz + độ dài theo chương](project_thachlab_ra_soat_quiz_do_dai.md) — L12 Ch.3 xong; 8 câu mới chờ duyệt
 - [CNC thi tiện + bảng điểm SV](project_thachlab_cnc_thi_tien_diem.md) — chấm web trên điện thoại, đã deploy 28/11
 - [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
-- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — DB đã chạy, chưa deploy, chưa gửi link
+- [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
 - [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật

@@ -57,7 +57,9 @@ python3 gen.py && bash render.sh bia ban-ve-chi-tiet ban-ve-long-phoi
 - Dung sai ghi số nhỏ (`tolr=`).
 
 **Không vẽ khung dung sai hình học 3 ô** (⊥, ◎, //) và không vẽ ký hiệu chuẩn D.
-Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong **YÊU CẦU KỸ THUẬT**, ví dụ: "…so với đường tâm lỗ Ø40 không quá 0,02".
+Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong **YÊU CẦU KỸ THUẬT**. Cách ghi (thầy chốt 01/12/2026):
+- Câu bắt đầu bằng **"Dung sai độ …"** thì dùng **"là"**: "Dung sai độ đồng tâm của mặt trụ ngoài Ø56 so với đường tâm lỗ Ø40 là 0,02."
+- Câu nói **"Độ không song song / Độ không vuông góc / Độ không đồng tâm …"** thì dùng **"không quá"**: "Độ không vuông góc của mặt B so với đường tâm lỗ Ø40 không quá 0,02."
 
 **Độ nhám:**
 - Đặt ký hiệu **trực tiếp lên đường bao của mặt**, ở phía ngoài vật liệu, không dùng đường dẫn nếu đặt thẳng được.
@@ -76,7 +78,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Độ chính xác gia công:**
 - Mặt lắp k6 hoặc tương đương thì ghi **Ra 1,6**, vì tiện tinh đạt được. Không bắt mài, trừ khi thầy yêu cầu.
-- Lỗ H7: đề 3 thầy sửa Ra 0,8 thành Ra 1,6, đề 4 thầy giữ Ra 0,8 (30/11). Đề mới thì hỏi thầy.
+- Lỗ H7: Ra 1,6 (doa tinh đạt được); đề 3 và đề 4 thầy đều sửa Ra 0,8 thành Ra 1,6 (30/11, 01/12). Không ghi Ra 0,8 cho lỗ trừ khi thầy yêu cầu.
 
 **Hình cắt (giáo trình VKT mục 6.2.3):**
 - Nét cắt đậm, ngắn.
@@ -182,3 +184,5 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Dải ngắt gạch dưới kích thước kéo dài hơn nét thật 6 mm, để lại vệt trắng như mất nét → dải ngắt gạch dài đúng bằng nét vẽ, rộng 0,9 mm. Kích thước nhỏ giữa hai mặt cách 4 mm bị `_fits` kéo chữ vào giữa, nằm trên gạch → dùng `keep=True`.
 - 2026-11-30 · Lượng dư lỗ lấy 3 như mặt ngoài, thầy bảo tra lại → lỗ đúc bằng lõi lấy 4 (theo đề 2 mẫu); khối lượng phôi tự tính lại, đáp án sửa kích thước phôi.
 - 2026-11-30 · Lồng phôi vẽ lại cả vát mép và cạnh lỗ của chi tiết → nét đôi sát nhau ở vành ngoài, vành thân, mặt đầu; thầy khoanh. Lồng phôi vẽ chi tiết không vát (`ch=0`), không vẽ cạnh lỗ chi tiết; so với đề mẫu 2 trước khi gửi.
+- 2026-12-01 · Đề 4 để Ra 0,8 cho lỗ Ø32H7, thầy sửa thành Ra 1,6 → lỗ H7 mặc định Ra 1,6 (doa tinh), sửa luôn đáp án (phân tích, bước doa, thang điểm).
+- 2026-12-01 · Đề 3, 4 ghi "Dung sai độ đồng tâm/vuông góc … không quá 0,02" → "Dung sai độ …" đi với "là"; "Độ không song song/vuông góc …" đi với "không quá".

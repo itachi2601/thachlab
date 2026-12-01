@@ -45,6 +45,14 @@ def Dim(x1, y1, x2, y2, label, lx, ly, c=PURPLE, anchor="middle"):
             + chevron(x1, y1, x1 - x2, y1 - y2, c, 1.2, L=7) + T(lx, ly, label, 13, anchor, "700", c))
 
 
+def DimV(x, y1, y2, label, c=PURPLE):
+    """Kích thước đứng: đường kích thước tại x, chữ xoay -90° (đọc từ dưới lên) đặt bên trái, giữa đường."""
+    ym = (y1 + y2) / 2
+    return (Ln(x, y1, x, y2, c, 1.2) + chevron(x, y2, 0, 1, c, 1.2, L=7) + chevron(x, y1, 0, -1, c, 1.2, L=7)
+            + f'<text x="{x - 4:.1f}" y="{ym:.1f}" fill="{c}" font-size="13" font-weight="700" text-anchor="middle"'
+            f' transform="rotate(-90 {x - 4:.1f} {ym:.1f})">{label}</text>')
+
+
 def R(x, y, w, h, extra=WORK):
     return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" {extra}/>'
 
@@ -107,11 +115,14 @@ def fig_loai():
     # I. Một bậc có mayơ (l/d > 1) — ô trái trên
     x0, y0 = 40, 70
     o += gear(x0, y0, [(0, 60, 13, 24), (34, 60, 24, 40)], [(34, 60, 47)])
-    o.append(Ln(x0 - 4, y0, x0 + 74, y0, w=1, dash="8 3 2 3"))
-    o.append(Dim(x0, 136, x0 + 60, 136, "l", x0 + 30, 152))
-    o.append(Ln(x0, y0 + 24, x0, 140, PURPLE, 0.8, "2 2"))
-    o.append(Ln(x0 + 60, y0 + 47, x0 + 60, 140, PURPLE, 0.8, "2 2"))
-    o.append(Dim(x0 - 10, y0 - 13, x0 - 10, y0 + 13, "d", x0 - 14, y0 + 5, anchor="end"))
+    o.append(Ln(x0 - 6, y0, x0 + 74, y0, w=1, dash="8 3 2 3"))
+    o.append(Dim(x0, 140, x0 + 60, 140, "l", x0 + 30, 135))
+    o.append(Ln(x0, y0 + 24, x0, 144, PURPLE, 0.8))
+    o.append(Ln(x0 + 60, y0 + 47, x0 + 60, 144, PURPLE, 0.8))
+    # Ød: đường gióng từ mặt lỗ ra trái, vượt đường kích thước 4 px
+    o.append(Ln(x0, y0 - 13, x0 - 22, y0 - 13, PURPLE, 0.8))
+    o.append(Ln(x0, y0 + 13, x0 - 22, y0 + 13, PURPLE, 0.8))
+    o.append(DimV(x0 - 18, y0 - 13, y0 + 13, "Ød"))
     o.append(T(x0 + 30, 174, "I. Có mayơ", 13, "middle", "700"))
     o.append(T(x0 + 30, 190, "l/d &gt; 1", 12, "middle", c=PURPLE))
 
@@ -125,11 +136,13 @@ def fig_loai():
     # III. Dạng đĩa (l/d < 1) — ô phải trên
     x0 = 320
     o += gear(x0, y0, [(0, 20, 14, 43)], [(0, 20, 50)])
-    o.append(Ln(x0 - 14, y0, x0 + 27, y0, w=1, dash="8 3 2 3"))
-    o.append(Dim(x0, 136, x0 + 20, 136, "l", x0 + 10, 152))
-    o.append(Ln(x0, y0 + 50, x0, 140, PURPLE, 0.8, "2 2"))
-    o.append(Ln(x0 + 20, y0 + 50, x0 + 20, 140, PURPLE, 0.8, "2 2"))
-    o.append(Dim(x0 + 34, y0 - 14, x0 + 34, y0 + 14, "d", x0 + 40, y0 + 5, anchor="start"))
+    o.append(Ln(x0 - 6, y0, x0 + 27, y0, w=1, dash="8 3 2 3"))
+    o.append(Dim(x0, 140, x0 + 20, 140, "l", x0 + 10, 135))
+    o.append(Ln(x0, y0 + 50, x0, 144, PURPLE, 0.8))
+    o.append(Ln(x0 + 20, y0 + 50, x0 + 20, 144, PURPLE, 0.8))
+    o.append(Ln(x0, y0 - 14, x0 - 22, y0 - 14, PURPLE, 0.8))
+    o.append(Ln(x0, y0 + 14, x0 - 22, y0 + 14, PURPLE, 0.8))
+    o.append(DimV(x0 - 18, y0 - 14, y0 + 14, "Ød"))
     o.append(T(x0 + 10, 174, "III. Dạng đĩa", 13, "middle", "700"))
     o.append(T(x0 + 10, 190, "l/d &lt; 1", 12, "middle", c=PURPLE))
 
@@ -161,31 +174,37 @@ def fig_yeu_cau():
     o.append(ring(x0, y0, 0, 90, 26, 42, WORK))
     o.append(ring(x0, y0, 50, 90, 42, 80, WORK))
     o.append(ring(x0, y0, 50, 90, 80, 94, TEETH))
-    o.append(Ln(x0 - 30, y0, x0 + 140, y0, w=1, dash="8 3 2 3"))
+    o.append(Ln(x0 - 30, y0, x0 + 110, y0, w=1, dash="8 3 2 3"))
     o.append(T(x0 - 30, y0 - 12, "tâm lỗ", 12))
+
+    def lead(tx, ty, ky, c):
+        """Đường dẫn: mũi tên chạm mặt tại (tx, ty), đoạn chỉ vào mặt nghiêng 60° so với phương ngang,
+        gãy khúc tại độ cao ky rồi chạy ngang tới chữ (x = 258)."""
+        kx = tx + abs(ky - ty) / math.sqrt(3)
+        return Ln(kx, ky, 258, ky, c, 1) + Ar(kx, ky, tx, ty, c, 1.2, L=8)
     # đường tròn cơ sở (nét chấm gạch trong vành răng)
     rb = 84
     o.append(Ln(x0 + 50, y0 - rb, x0 + 90, y0 - rb, GREEN, 1.4, "5 3"))
     o.append(Ln(x0 + 50, y0 + rb, x0 + 90, y0 + rb, GREEN, 1.4, "5 3"))
     # nhãn đồng tâm (phải trên)
-    o.append(Ln(x0 + 86, y0 - rb, 262, 38, GREEN, 1))
+    o.append(lead(x0 + 66, y0 - rb, 22, GREEN))
     o.append(T(264, 26, "Đồng tâm lỗ – đường", 12, c=GREEN, w="700"))
     o.append(T(264, 42, "tròn cơ sở: 0,05 ÷ 0,1", 12, c=GREEN, w="700"))
     # mặt đầu phải: vuông góc
     o.append(Ln(x0 + 90, y0 - 94, x0 + 90, y0 - 26, BLUE, 3))
-    o.append(Ln(x0 + 93, y0 - 60, 262, 84, BLUE, 1))
+    o.append(lead(x0 + 90, y0 - 76, 76, BLUE))
     o.append(T(264, 80, "Mặt đầu ⊥ tâm lỗ:", 12, c=BLUE, w="700"))
     o.append(T(264, 96, "0,01 ÷ 0,015", 12, c=BLUE, w="700"))
     o.append(T(264, 112, "trên 100 mm bán kính", 12, c=BLUE))
     # lỗ
-    o.append(Ln(x0 + 30, y0 + 26, 262, 168, PURPLE, 1))
-    o.append(T(264, 164, "Lỗ: cấp 6, 7", 12, c=PURPLE, w="700"))
-    o.append(T(264, 180, "(lỗ Ø56 cấp 7: 0,030 mm)", 12, c=PURPLE))
+    o.append(lead(x0 + 66, y0 + 26, 140, PURPLE))
+    o.append(T(264, 144, "Lỗ: cấp 6, 7", 12, c=PURPLE, w="700"))
+    o.append(T(264, 160, "(lỗ Ø56 cấp 7: 0,030 mm)", 12, c=PURPLE))
     # răng
-    o.append(Ln(x0 + 70, y0 + 92, 262, 222, RED, 1))
-    o.append(T(264, 218, "Răng: 40 ÷ 45 HRC", 12, c=RED, w="700"))
-    o.append(T(264, 234, "Ra 1,25 ÷ 0,63 µm", 12, c=RED))
-    return fig(svg(246, "Yêu cầu vị trí tương quan và bề mặt của bánh răng", o),
+    o.append(lead(x0 + 66, y0 + 94, 244, RED))
+    o.append(T(264, 248, "Răng: 40 ÷ 45 HRC", 12, c=RED, w="700"))
+    o.append(T(264, 264, "Ra 1,25 ÷ 0,63 µm", 12, c=RED))
+    return fig(svg(274, "Yêu cầu vị trí tương quan và bề mặt của bánh răng", o),
                "Hình 2. Bốn con số cần nhớ trên một bánh răng có mayơ (mặt cắt). Nét xanh lá đứt: đường tròn cơ sở; nét xanh dương đậm: mặt đầu.")
 
 

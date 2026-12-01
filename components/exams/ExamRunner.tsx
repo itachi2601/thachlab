@@ -34,6 +34,7 @@ import {
   type OpenExamAttempt,
 } from "@/services/progress";
 import { checkPracticeAnswer, submitExamAttempt, toFullExam } from "@/services/exam-server";
+import { saveExamFlags } from "@/lib/exam-flags";
 import { fetchStartRpNotice, invalidateMyRankCache, type StartRpNotice } from "@/services/rank";
 
 // Màn hình sau khi nộp bài (điểm + xem lại từng câu, components/exams/ExamDoneView.tsx) kéo theo
@@ -202,6 +203,12 @@ export default function ExamRunner({
     setCur(Math.min(lastIndex, Math.max(0, idx)));
     topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }
+
+  // Nộp xong: nhớ câu đã đánh dấu theo id bài nộp để trang kết quả hiện lại (báo lỗi #146).
+  const flagResultId = result?.result_id;
+  useEffect(() => {
+    if (flagResultId) saveExamFlags(flagResultId, flags);
+  }, [flagResultId, flags]);
 
   function toggleFlag(idx: number) {
     setFlags((prev) => {

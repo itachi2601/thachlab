@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { ChevronDown, Search } from "lucide-react";
+import { examMatchesSearch } from "@/lib/exam-title";
 
 export interface PickerExam {
   id: number;
@@ -59,7 +60,7 @@ export default function ExamPicker({
     return {
       submitted: sorted.filter((e) => e.done > 0),
       empty: sorted.filter((e) => e.done === 0),
-      matches: kw ? sorted.filter((e) => e.title.toLowerCase().includes(kw) || String(e.id) === kw) : null,
+      matches: kw ? sorted.filter((e) => examMatchesSearch(e.title, e.id, kw)) : null,
     };
   }, [exams, search]);
 
@@ -113,7 +114,7 @@ export default function ExamPicker({
             setSearch(next);
             // Báo lỗi #169: tìm ra đúng một đề thì chọn luôn, kẻo nút "Trình chiếu chữa bài" vẫn mở đề đang chọn cũ.
             const kw = next.trim().toLowerCase();
-            const hits = kw ? exams.filter((x) => x.title.toLowerCase().includes(kw) || String(x.id) === kw) : [];
+            const hits = kw ? exams.filter((x) => examMatchesSearch(x.title, x.id, kw)) : [];
             if (hits.length === 1 && hits[0].id !== value) onChange(hits[0].id);
           }}
           placeholder="Tìm đề theo tên hoặc mã…"

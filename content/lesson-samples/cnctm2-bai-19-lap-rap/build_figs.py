@@ -45,10 +45,10 @@ def R(x, y, w, h, extra=WORK, rx=0):
 
 
 def dim(x1, x2, y, c, label, ly=None, size=13):
-    """Đường kích thước nằm ngang, hai đầu V hướng ra hai đường gióng, nhãn bên dưới."""
+    """Đường kích thước nằm ngang, hai đầu V hướng ra hai đường gióng, nhãn giữa, phía trên đường."""
     L = 7 if x2 - x1 < 40 else 9
     o = [Ln(x1, y, x2, y, c, 1.6), chevron(x1, y, -1, 0, c, 1.6, L=L), chevron(x2, y, 1, 0, c, 1.6, L=L)]
-    o.append(T((x1 + x2) / 2, ly if ly else y + 17, label, size, "middle", "700", c))
+    o.append(T((x1 + x2) / 2, ly if ly else y - 8, label, size, "middle", "700", c))
     return "".join(o)
 
 
@@ -144,9 +144,9 @@ def fig_chuoi():
     o.append(dim(x2, x3, 186, RED, sub("A", "Δ")))
     o.append(dim(x3, x4, 186, "currentColor", sub("A", "3")))
     # kích thước hàng 2
-    o.append(dim(WL, WR, 228, "currentColor", sub("A", "4"), ly=248))
-    o.append(T(12, 268, "đỏ: khâu khép kín (khe hở)", 12, c=RED, w="700"))
-    return fig(svg(276, "Chuỗi kích thước trong cụm thân hộp, bạc, bánh răng", o),
+    o.append(dim(WL, WR, 228, "currentColor", sub("A", "4")))
+    o.append(T(12, 258, "đỏ: khâu khép kín (khe hở)", 12, c=RED, w="700"))
+    return fig(svg(266, "Chuỗi kích thước trong cụm thân hộp, bạc, bánh răng", o),
                "Hình 3. Cụm thân hộp – bạc – bánh răng (không theo tỉ lệ, khe hở vẽ phóng to). "
                "Khâu nào tăng, khâu nào giảm: em tự xác định ở Bài toán mẫu.")
 
@@ -229,36 +229,47 @@ def fig_vong_dem():
     o.append(R(10, 100, 232, 20, 'fill="#94a3b8" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"'))
     o.append(Ln(6, 110, 330, 110, w=0.8, dash="8 3 2 3"))
     # thân hộp (mặt cắt) có lỗ lắp ổ
-    o.append(hatch(200, 40, 90, 52))
-    o.append(hatch(200, 128, 90, 52))
+    o.append(hatch(200, 40, 90, 40))
+    o.append(hatch(200, 140, 90, 40))
     # ổ lăn
-    o.append(R(205, 92, 37, 36, 'fill="#64748b" fill-opacity="0.30" stroke="currentColor" stroke-width="1.4"'))
-    o.append(f'<circle cx="223.5" cy="110" r="9" fill="none" stroke="currentColor" stroke-width="1.3"/>')
+    # ổ lăn (mặt cắt): hai nửa ổ trên/dưới trục, mỗi nửa một viên bi — không vẽ đè lên trục
+    for y0 in (80, 120):
+        o.append(R(205, y0, 37, 20, 'fill="#64748b" fill-opacity="0.30" stroke="currentColor" stroke-width="1.4"'))
+        o.append(f'<circle cx="223.5" cy="{y0 + 10}" r="6.5" fill="#fff" stroke="currentColor" stroke-width="1.3"/>')
     # nắp ổ: gờ + mặt bích
-    o.append(R(270, 94, 30, 32))
+    o.append(R(270, 82, 30, 56))
     o.append(R(300, 34, 20, 152))
     # vòng đệm (khâu bồi thường)
-    o.append(R(290, 40, 10, 52, f'fill="{RED}" fill-opacity="0.45" stroke="{RED}" stroke-width="1.4"'))
-    o.append(R(290, 128, 10, 52, f'fill="{RED}" fill-opacity="0.45" stroke="{RED}" stroke-width="1.4"'))
+    o.append(R(290, 40, 10, 40, f'fill="{RED}" fill-opacity="0.45" stroke="{RED}" stroke-width="1.4"'))
+    o.append(R(290, 140, 10, 40, f'fill="{RED}" fill-opacity="0.45" stroke="{RED}" stroke-width="1.4"'))
     # khe hở
-    o.append(Ln(242, 102, 270, 102, RED, 1.4))
-    o.append(chevron(242, 102, -1, 0, RED, 1.4, L=6))
-    o.append(chevron(270, 102, 1, 0, RED, 1.4, L=6))
-    o.append(T(256, 122, sub("A", "Δ"), 13, "middle", "700", RED))
+    o.append(Ln(242, 100, 270, 100, RED, 1.4))
+    o.append(chevron(242, 100, -1, 0, RED, 1.4, L=6))
+    o.append(chevron(270, 100, 1, 0, RED, 1.4, L=6))
+    o.append(T(256, 93, sub("A", "Δ"), 13, "middle", "700", RED))
+    r3 = math.sqrt(3)
+
+    def lead(tx, ty, kx, ky, c="currentColor"):
+        """Đường dẫn: đoạn nghiêng 60° so với phương ngang từ gối (kx, ky) tới mũi tên chạm mặt tại (tx, ty)."""
+        return Ln(kx, ky, tx, ty, c, 0.9) + chevron(tx, ty, tx - kx, ty - ky, c, 0.9, L=7)
     # nhãn
     o.append(T(200, 30, "thân hộp", 12, "end"))
-    o.append(Ln(202, 26, 214, 40, w=0.8))
+    o.append(lead(214, 40, 214 - 14 / r3, 26))
     o.append(T(330, 30, "nắp ổ", 12))
     o.append(T(30, 92, "trục", 12))
-    o.append(T(150, 150, "ổ lăn", 12, "end"))
-    o.append(Ln(152, 146, 205, 122, w=0.8))
-    o.append(Ln(295, 180, 300, 204, RED, 1))
-    o.append(T(300, 218, "vòng đệm s", 13, "middle", "700", RED))
-    o.append(T(300, 234, "(khâu bồi thường)", 12, "middle", c=RED))
-    o.append(T(12, 210, "Đệm dày hơn: khe hở tăng", 13))
-    o.append(T(12, 230, "Đệm mỏng hơn: khe hở giảm", 13))
-    o.append(T(12, 250, "Không cạo, mài chi tiết nào", 13, w="700"))
-    return fig(svg(260, "Lắp điều chỉnh bằng vòng đệm", o),
+    # ổ lăn: chỉ vào mặt đầu trái của ổ (phần dưới trục), gối tại y = 154 rồi chạy ngang tới chữ
+    kx = 205 - (154 - 123) / r3
+    o.append(lead(205, 123, kx, 154) + Ln(kx, 154, kx - 10, 154, w=0.9))
+    o.append(T(kx - 12, 158, "ổ lăn", 12, "end"))
+    # vòng đệm: chỉ vào mép dưới vòng đệm
+    kx = 295 - (204 - 180) / r3
+    o.append(lead(295, 180, kx, 204, RED) + Ln(kx, 204, kx - 6, 204, RED, 0.9))
+    o.append(T(kx - 8, 208, "vòng đệm s", 13, "end", "700", RED))
+    o.append(T(kx - 8, 224, "(khâu bồi thường)", 12, "end", c=RED))
+    o.append(T(12, 240, "Đệm dày hơn: khe hở tăng", 13))
+    o.append(T(12, 260, "Đệm mỏng hơn: khe hở giảm", 13))
+    o.append(T(12, 280, "Không cạo, mài chi tiết nào", 13, w="700"))
+    return fig(svg(290, "Lắp điều chỉnh bằng vòng đệm", o),
                "Hình 5. Lắp điều chỉnh: đo khe hở rồi chọn vòng đệm có bề dày phù hợp. "
                "Lắp sửa thì ngược lại: cạo, mài bớt khâu bồi thường.")
 

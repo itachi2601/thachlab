@@ -124,3 +124,13 @@ export function standardExamTitle(title: string, shelf: ExamTitleShelf, grade: s
 export function isMachineExamTitle(title: string): boolean {
   return /^(?:thi thử tn|giữa hk\d|cuối hk\d|lop\d+_thithutn_|đề phát triển đề minh)/i.test(title);
 }
+
+/** Tìm đề theo tên: không phân biệt dấu/hoa thường, gõ nhiều từ thì mọi từ phải có ("kiem tra chuong 2" khớp
+ *  "Kiểm tra chương 2"). Gõ đúng mã số đề cũng khớp. Báo lỗi #122: giáo viên tìm đề khó. */
+export function examMatchesSearch(title: string, id: number, query: string): boolean {
+  const q = fold(query.trim());
+  if (!q) return true;
+  if (String(id) === q) return true;
+  const t = fold(title);
+  return q.split(/\s+/).every((w) => t.includes(w));
+}

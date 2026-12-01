@@ -15,7 +15,7 @@ function formatClock(totalSeconds: number) {
 }
 
 /**
- * Màn sau khi nộp khi server CHƯA mở đáp án (đề đánh giá: chưa đủ 3 lượt nộp và chưa đạt điểm đạt —
+ * Màn sau khi nộp khi server CHƯA mở đáp án (đề đánh giá: chưa đủ 2 lượt nộp và chưa đạt điểm đạt —
  * submit_exam_attempt trả answers_revealed = false). Hiện điểm + đúng/sai từng câu (per_question) và chính
  * câu hỏi cùng đáp án em đã chọn; ẩn đáp án đúng và lời giải. Không tự chấm lại ở máy (không có đáp án).
  */

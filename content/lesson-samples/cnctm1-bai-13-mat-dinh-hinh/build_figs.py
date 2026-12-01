@@ -160,7 +160,9 @@ def fig_lech_u_dong():
     o.append(Ln(402, 108, 418, 108, BLUE, 1.2))
     o.append(Ar(413, 72, 413, 90, BLUE, 1.4))
     o.append(Ar(413, 126, 413, 108, BLUE, 1.4))
-    o.append(T(410, 150, "h", 14, "middle", "700", BLUE))
+    o.append(Ln(413, 90, 413, 108, BLUE, 1.2))  # đường kích thước liền giữa hai đường gióng (mũi tên đặt ngoài vì chật)
+    o.append('<text x="410.5" y="99" fill="%s" font-size="14" font-weight="700" text-anchor="middle" '
+             'transform="rotate(-90 410.5 99)">h</text>' % BLUE)
     o.append(T(12, 176, "Ụ động lệch h, trục chi tiết nghiêng α/2", 13))
     o.append(T(12, 196, "Dao chạy song song băng máy → mặt côn dài", 13))
     o.append(T(12, 216, "Sổ tay: h = L(D − d) / (2l)", 13, w="700"))
