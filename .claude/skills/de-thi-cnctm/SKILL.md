@@ -76,7 +76,7 @@ Mọi yêu cầu đồng tâm, vuông góc, song song viết thành chữ trong 
 
 **Độ chính xác gia công:**
 - Mặt lắp k6 hoặc tương đương thì ghi **Ra 1,6**, vì tiện tinh đạt được. Không bắt mài, trừ khi thầy yêu cầu.
-- Lỗ H7: đề 3 thầy sửa Ra 0,8 thành Ra 1,6, đề 4 thầy giữ Ra 0,8 (30/11). Đề mới thì hỏi thầy.
+- Lỗ H7: Ra 1,6 (doa tinh đạt được); đề 3 và đề 4 thầy đều sửa Ra 0,8 thành Ra 1,6 (30/11, 01/12). Không ghi Ra 0,8 cho lỗ trừ khi thầy yêu cầu.
 
 **Hình cắt (giáo trình VKT mục 6.2.3):**
 - Nét cắt đậm, ngắn.
@@ -182,3 +182,4 @@ Theo `dap-an-mau.md`. Gồm:
 - 2026-11-30 · Dải ngắt gạch dưới kích thước kéo dài hơn nét thật 6 mm, để lại vệt trắng như mất nét → dải ngắt gạch dài đúng bằng nét vẽ, rộng 0,9 mm. Kích thước nhỏ giữa hai mặt cách 4 mm bị `_fits` kéo chữ vào giữa, nằm trên gạch → dùng `keep=True`.
 - 2026-11-30 · Lượng dư lỗ lấy 3 như mặt ngoài, thầy bảo tra lại → lỗ đúc bằng lõi lấy 4 (theo đề 2 mẫu); khối lượng phôi tự tính lại, đáp án sửa kích thước phôi.
 - 2026-11-30 · Lồng phôi vẽ lại cả vát mép và cạnh lỗ của chi tiết → nét đôi sát nhau ở vành ngoài, vành thân, mặt đầu; thầy khoanh. Lồng phôi vẽ chi tiết không vát (`ch=0`), không vẽ cạnh lỗ chi tiết; so với đề mẫu 2 trước khi gửi.
+- 2026-12-01 · Đề 4 để Ra 0,8 cho lỗ Ø32H7, thầy sửa thành Ra 1,6 → lỗ H7 mặc định Ra 1,6 (doa tinh), sửa luôn đáp án (phân tích, bước doa, thang điểm).
