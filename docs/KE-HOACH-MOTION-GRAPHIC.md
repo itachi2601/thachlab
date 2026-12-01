@@ -39,7 +39,7 @@ Quy tắc áp dụng: `docs/QUY-TAC-THIET-KE.md` **V1–V12** (V8 rút chữ, V9
 | 4 | **Sách in** (`sach-in-tu-web`) | QR cạnh hộp thí nghiệm trỏ thẳng tới clip (`lesson-clips/...mp4`) | Đã có pipeline QR; không cần dựng thêm, chỉ in link. Clip 9:16 xem trên điện thoại khi đang cầm sách | ★★ (rẻ) |
 | 5 | **HSG KHTN 9 / KHTN 9 cơ học** | Lớp A cho thí nghiệm cơ–nhiệt khó quay (ròng rọc, bình thông nhau) | Cùng engine, số liệu từ `so_lieu_mau`; làm sau khi L10–L11 xong | ★ |
 | 6 | **Phụ huynh / tuyển sinh** (ngoài bài học) | 1 clip 30 s "thachlab học thế nào" cho `/phu-huynh`, `/loi-moi`; bản 9:16 dùng cho Zalo/Reels tuyển sinh | Hợp kế hoạch tự tuyển sinh; theo P1..P21 (chữ lớn, chậm, phụ đề). Một lần, không lặp | ★ (một lần) |
-| — | **Không làm**: hình động trong câu hỏi đề/ngân hàng (E1–E3), video lời giải bài tập mẫu (đã có `buoc[]` tương tác, V6), clip mở bài bịa cảnh (V7), autoplay/GIF (B4, V10), gắn RP cho việc xem | | | |
+| — | **Không làm**: hình động trong câu hỏi đề/ngân hàng (E1–E3), video lời giải bài tập mẫu (đã có `buoc[]` tương tác, V6), clip mở bài bịa cảnh (V7), autoplay/GIF (B4, V10), gắn RP cho việc xem, video/audio tóm tắt bài có giọng đọc (góp ý #147 "nghe lúc ngủ" — thầy chốt KHÔNG làm 1/12/2026: thụ động, trùng chữ bài N4/V8, ngủ không ghi được kiến thức) | | | |
 
 ## 3. Cách dùng (quy trình đã có, không viết lại)
 
