@@ -11,14 +11,14 @@ const WEB_KHOA = "https://ck.thachlab.id.vn";
 
 export default function AbetChuyenHuong() {
   useEffect(() => {
-    window.location.replace(`${WEB_KHOA}/abet/nop/${window.location.search}`);
+    window.location.replace(`${WEB_KHOA}/nop-abet/${window.location.search}`);
   }, []);
   return (
     <main className="mx-auto max-w-xl px-4 py-10 text-[17px] leading-relaxed">
       <p>Trang nộp dữ liệu ABET đã chuyển sang website Khoa Cơ khí. Đang mở…</p>
       <p className="mt-3">
         Nếu trang không tự mở, bấm{" "}
-        <a className="font-semibold underline" href={`${WEB_KHOA}/abet/nop/`}>
+        <a className="font-semibold underline" href={`${WEB_KHOA}/nop-abet/`}>
           vào đây
         </a>{" "}
         rồi dán lại link được gửi.
