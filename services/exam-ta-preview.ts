@@ -55,3 +55,36 @@ export async function fetchPreviewExam(examId: number) {
   if (error || !data) throw error ?? new Error("Không tìm thấy đề đã gửi.");
   return data;
 }
+
+export interface StaffExamHit {
+  id: number;
+  title: string;
+  question_count: number | null;
+}
+
+/** Mọi đề đã đăng trợ giảng được đọc kèm đáp án (view exams_staff tự lọc quyền: đề của lớp mình, đề trong bài học
+ *  của lớp, đề thầy gửi). Tải MỘT lần rồi lọc ở máy (không dấu) — view security_barrier chạy hàm quyền trên mọi
+ *  dòng nên không gọi lại mỗi lần gõ. Báo lỗi #179: trợ giảng làm trước mọi đề để chữa bài cho em. */
+export async function fetchStaffExamIndex(): Promise<StaffExamHit[]> {
+  const { data, error } = await getSupabase()
+    .from("exams_staff")
+    .select("id, title, question_count")
+    .eq("published", true)
+    .order("created_at", { ascending: false })
+    .limit(3000);
+  if (error) throw error;
+  return (data ?? []) as StaffExamHit[];
+}
+
+/** Lớp để sang trang chữa bài khi trợ giảng mở đề tự tìm (chưa được gửi): ưu tiên lớp đang mở có gắn đề,
+ *  không có thì lớp đang mở đầu tiên (mọi trợ giảng phụ trách mọi khối lớp đang mở — fetchMyAssistantClasses). */
+export async function fetchExamClassId(examId: number): Promise<number> {
+  const supabase = getSupabase();
+  const [{ data: ec }, { data: open }] = await Promise.all([
+    supabase.from("exam_classes").select("class_id").eq("exam_id", examId),
+    supabase.from("classes").select("id").eq("active", true).order("sort_order"),
+  ]);
+  const openIds = (open ?? []).map((c) => c.id as number);
+  const tagged = (ec ?? []).map((r) => r.class_id as number);
+  return tagged.find((id) => openIds.includes(id)) ?? openIds[0] ?? 0;
+}

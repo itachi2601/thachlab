@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { BookOpen, Check, RefreshCw, Users } from "lucide-react";
+import { BookOpen, Check, RefreshCw, Search, Users } from "lucide-react";
 import type { ClassStudent } from "@/services/classes";
 import TutoringFollowupReport from "@/components/dashboard/TutoringFollowupReport";
 import { useAuth } from "@/components/auth/AuthProvider";
@@ -51,6 +51,7 @@ export default function TeacherThptTutoring({
   const [coverage, setCoverage] = useState<TutoringCoverage[]>([]);
   const [outcomes, setOutcomes] = useState<OutcomeGap[]>([]);
   const [filter, setFilter] = useState<"active" | "all">("active");
+  const [query, setQuery] = useState("");
   const [busy, setBusy] = useState(false);
 
   const studentIds = useMemo(() => students.map((s) => s.id), [students]);
@@ -93,6 +94,13 @@ export default function TeacherThptTutoring({
         return open(b.list) - open(a.list) || a.name.localeCompare(b.name, "vi");
       });
   }, [needs, nameById]);
+
+  // Tìm tên em (bỏ dấu, không phân biệt hoa thường) — báo lỗi #159: trợ giảng tìm nhanh em cần phụ đạo.
+  const shownStudents = useMemo(() => {
+    const fold = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+    const q = fold(query.trim());
+    return q ? byStudent.filter((s) => fold(s.name).includes(q)) : byStudent;
+  }, [byStudent, query]);
 
   // Phần cả lớp yếu nhất — để thầy xếp một buổi phụ đạo chung thay vì gọi từng em.
   const hotTopics = useMemo(() => {
@@ -192,7 +200,7 @@ export default function TeacherThptTutoring({
         </section>
       )}
 
-      <div className="flex gap-2">
+      <div className="flex flex-wrap items-center gap-2">
         {(["active", "all"] as const).map((id) => (
           <button
             key={id}
@@ -205,6 +213,17 @@ export default function TeacherThptTutoring({
             {id === "active" ? "Còn phải làm" : "Tất cả"}
           </button>
         ))}
+        <label className="flex min-w-[12rem] flex-1 items-center gap-2 rounded-full border border-white/10 bg-panel px-4 py-2">
+          <Search size={14} className="text-slate-500" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Tìm tên em…"
+            aria-label="Tìm tên học sinh"
+            className="w-full bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none"
+          />
+        </label>
       </div>
 
       {needs === null ? (
@@ -214,9 +233,13 @@ export default function TeacherThptTutoring({
           Chưa có mục phụ đạo nào. Đề phải được gắn chủ đề cho từng câu thì hệ thống mới
           chỉ ra được em hổng phần nào — gắn ở trang Quản trị → Chủ đề, rồi bấm “Rà lại cả lớp”.
         </p>
+      ) : shownStudents.length === 0 ? (
+        <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-500">
+          Không có em nào tên khớp “{query.trim()}”.
+        </p>
       ) : (
         <div className="max-h-[36rem] space-y-3 overflow-y-auto pr-1">
-          {byStudent.map((student) => (
+          {shownStudents.map((student) => (
             <article key={student.id} className="rounded-2xl border border-white/10 bg-panel p-4">
               <h3 className="font-semibold text-white">{student.name}</h3>
               <div className="mt-3 space-y-2">

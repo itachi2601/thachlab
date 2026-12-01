@@ -242,9 +242,11 @@ export type MyExamAttemptDetail = {
   score: number;
   durationSeconds: number;
   createdAt: string;
+  /** Điểm đạt của đề (null = không đặt) — để màn khoá nói rõ "đạt X điểm thì mở đáp án". */
+  passScore: number | null;
 } & (
   | { answersRevealed: true; questions: ExamQuestion[] }
-  // Đề đánh giá chưa đủ 3 lượt/chưa đạt: câu hỏi đã lược đáp án, chỉ có đúng/sai từng câu (perQuestion).
+  // Đề đánh giá chưa đủ 2 lượt/chưa đạt: câu hỏi đã lược đáp án, chỉ có đúng/sai từng câu (perQuestion).
   | { answersRevealed: false; questions: ExamQuestionPublic[]; perQuestion: { earned: number; max: number; is_correct: boolean }[] }
 );
 
@@ -254,7 +256,7 @@ export async function fetchMyExamResultDetail(
 ): Promise<MyExamAttemptDetail | null> {
   const { data, error } = await getSupabase()
     .from("exam_results")
-    .select("exam_id, score, duration_seconds, created_at, detail, exams(title)")
+    .select("exam_id, score, duration_seconds, created_at, detail, exams(title, pass_score)")
     .eq("id", resultId)
     .single();
   if (error || !data) return null;
@@ -268,6 +270,7 @@ export async function fetchMyExamResultDetail(
     score: Number(data.score),
     durationSeconds: data.duration_seconds as number,
     createdAt: data.created_at as string,
+    passScore: exam?.pass_score != null ? Number(exam.pass_score) : null,
   };
   const review = (await fetchExamReviews([base.examId])).get(base.examId);
   if (review && !review.answers_revealed) {

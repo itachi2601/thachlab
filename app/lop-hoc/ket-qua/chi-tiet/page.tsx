@@ -3,7 +3,7 @@
 import { Suspense, useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { ChevronLeft,Sparkles, Wrench } from "lucide-react";
+import { ChevronLeft, Flag, Sparkles, Wrench } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import RequireAuth from "@/components/auth/RequireAuth";
@@ -15,10 +15,41 @@ import ExamNextSteps from "@/components/exams/ExamNextSteps";
 import FixQuizModal from "@/components/rank/FixQuizModal";
 import type { FixableTopic, RankStatus } from "@/features/rank/types";
 import { fetchMyExamResultDetail, type MyExamAttemptDetail } from "@/services/analytics";
-import { gradeExam } from "@/features/exams/types";
+import { gradeExam, gradeQuestion } from "@/features/exams/types";
+import { loadExamFlags } from "@/lib/exam-flags";
 import { shouldOfferRetry } from "@/features/learning/next-steps";
 import { fetchFixableTopics, fetchMyRankStatus, fetchResultRpContext, type ResultRpContext } from "@/services/rank";
 import { supabaseConfigured } from "@/services/supabase";
+
+/** Câu em đã bấm "Đánh dấu" lúc làm (lưu ở máy, báo lỗi #146) — kèm đúng/sai để em biết câu lụi nào trúng. */
+function FlaggedNote({ resultId, count, isCorrect }: { resultId: number; count: number; isCorrect: (i: number) => boolean }) {
+  // Chỉ mount ở máy (sau khi tải xong bài làm) nên đọc localStorage ngay lúc khởi tạo được.
+  const [flags] = useState<number[]>(() => loadExamFlags(resultId).filter((i) => i < count));
+  if (!flags.length) return null;
+  return (
+    <section className="mb-4 rounded-2xl border border-amber-400/40 bg-amber-400/10 p-4">
+      <h2 className="flex items-center gap-2 text-sm font-semibold text-ink">
+        <Flag size={15} className="text-amber-500" /> Câu em đánh dấu lúc làm bài
+      </h2>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {flags.map((i) => {
+          const ok = isCorrect(i);
+          return (
+            <li
+              key={i}
+              className={`rounded-full border px-3 py-1 text-sm font-semibold ${
+                ok ? "border-emerald-500/50 text-emerald-600 dark:text-emerald-300" : "border-red-500/50 text-red-600 dark:text-red-300"
+              }`}
+            >
+              Câu {i + 1} {ok ? "✓ đúng" : "✗ sai"}
+            </li>
+          );
+        })}
+      </ul>
+      <p className="mt-2 text-xs text-muted">Câu đánh dấu mà đúng: xem lại lời giải để chắc em hiểu, không phải nhờ may.</p>
+    </section>
+  );
+}
 
 function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent: boolean }) {
   const [detail, setDetail] = useState<MyExamAttemptDetail | null | undefined>(undefined);
@@ -61,6 +92,9 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
     return (
       <>
         <p className="mb-2 text-sm text-muted">Làm ngày {dateLabel}</p>
+        {!fromParent && (
+          <FlaggedNote resultId={resultId} count={detail.questions.length} isCorrect={(i) => !!detail.perQuestion[i]?.is_correct} />
+        )}
         <ExamDoneLocked
           title={detail.examTitle}
           questions={detail.questions}
@@ -69,6 +103,8 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
           score10={detail.score}
           correctCount={correctCount}
           usedSeconds={detail.durationSeconds}
+          resultId={resultId}
+          passScore={detail.passScore}
         />
       </>
     );
@@ -81,6 +117,18 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
         <h1 className="font-display text-2xl font-bold text-ink">{detail.examTitle}</h1>
         <p className="mt-1 text-sm text-muted">Làm ngày {dateLabel}</p>
       </div>
+      {!fromParent && (
+        <FlaggedNote
+          resultId={resultId}
+          count={detail.questions.length}
+          isCorrect={(i) => {
+            const q = detail.questions[i];
+            if (!q) return false;
+            const g = gradeQuestion(q, detail.responses[i]);
+            return g.max > 0 && g.earned >= g.max;
+          }}
+        />
+      )}
 
       <ExamResultSummary
         questions={detail.questions}
