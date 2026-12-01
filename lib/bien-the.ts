@@ -443,7 +443,7 @@ export function checkTemplate(v: WorkedVariant): string[] {
     if ((v.nhieu?.length ?? 0) < 3) errs.push("kieu abcd cần ≥ 3 phương án nhiễu");
     (v.nhieu ?? []).forEach((d, i) => {
       need(`nhieu[${i}]`, d.bieu_thuc);
-      if (!d.loi?.trim()) errs.push(`nhieu[${i}]: thiếu "loi" (vì sao em chọn sai)`);
+      if (!d.loi?.trim()) errs.push(`nhieu[${i}]: thiếu "loi" (vì sao học sinh chọn sai)`);
     });
   } else if (v.kieu !== "so") errs.push(`kieu phải là "so" hoặc "abcd"`);
   for (const [label, html] of [["de", v.de], ["loi_giai", v.loi_giai ?? ""]] as const) {

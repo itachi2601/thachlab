@@ -61,28 +61,28 @@ const COPY: Record<ResultsViewer, {
   violation: string;
 }> = {
   student: {
-    subtitle: "Bài em đã làm, điểm từng bài và những chủ đề cần ôn lại.",
-    noExam: "Em chưa làm bài kiểm tra nào.",
-    noGap: "Chưa có dữ liệu — hoặc em chưa sai câu nào. Giữ phong độ nhé!",
-    needsTitle: "Chủ đề phụ đạo em đang mở khoá",
-    needsIntro: "Phần nào thầy và trợ giảng đã dạy lại, phần nào em đã làm đúng trở lại.",
-    missed: "Em còn một bài kiểm tra chưa làm — làm ngay khi có thời gian nhé.",
-    low: "Trợ giảng sẽ liên hệ để sắp lịch phụ đạo. Trong lúc chờ, ôn lại chủ đề đầu tiên bên dưới rồi thử làm lại câu sai nhé.",
-    violation: "Bài kiểm tra gần đây của em bị ghi nhận nhiều lần rời màn hình/thoát toàn màn hình. Trợ giảng sẽ kiểm tra lại kiến thức thực tế của em.",
+    subtitle: "Bài đã làm, điểm từng bài và những chủ đề cần ôn lại.",
+    noExam: "Chưa làm bài kiểm tra nào.",
+    noGap: "Chưa có dữ liệu — hoặc chưa sai câu nào. Tiếp tục giữ phong độ.",
+    needsTitle: "Chủ đề phụ đạo đang mở khoá",
+    needsIntro: "Phần nào giáo viên và trợ giảng đã dạy lại, phần nào đã làm đúng trở lại.",
+    missed: "Còn một bài kiểm tra chưa làm — nên làm ngay khi có thời gian.",
+    low: "Trợ giảng sẽ liên hệ để sắp lịch phụ đạo. Trong lúc chờ, ôn lại chủ đề đầu tiên bên dưới rồi thử làm lại câu sai.",
+    violation: "Bài kiểm tra gần đây bị ghi nhận nhiều lần rời màn hình/thoát toàn màn hình. Trợ giảng sẽ kiểm tra lại kiến thức thực tế.",
   },
   parent: {
-    subtitle: "Điểm các bài con đã làm trên web, phần con còn sai và phần thầy đang phụ đạo.",
+    subtitle: "Điểm các bài con đã làm trên web, phần con còn sai và phần giáo viên đang phụ đạo.",
     noExam:
       "Con chưa làm bài nào trên web. Khi con làm bài đầu tiên, điểm sẽ hiện ở đây — phụ huynh không phải làm gì thêm.",
     noGap: "Chưa thấy phần nào con sai nhiều. Nếu con mới vào lớp, cần vài bài mới có dữ liệu.",
     // P8: phụ huynh không biết chữ "mở khoá" của hệ thống — nói thẳng là phụ đạo.
     needsTitle: "Phần con đang được phụ đạo",
-    needsIntro: "Phần nào thầy và trợ giảng đã dạy lại, phần nào con đã làm đúng trở lại.",
+    needsIntro: "Phần nào giáo viên và trợ giảng đã dạy lại, phần nào con đã làm đúng trở lại.",
     missed: "Con còn bài kiểm tra chưa làm. Phụ huynh nhắc con vào làm cho kịp.",
     // P8/P18: không phán xét ("đang thấp", "yếu") — nói theo NGƯỠNG đạt (6,5) + việc làm tiếp.
-    low: "Điểm bài kiểm tra gần đây của con dưới 6,5 (chưa tới mức Khá). Thầy sẽ sắp lịch phụ đạo cho con — phụ huynh nhắc con ôn lại các phần ở dưới.",
+    low: "Điểm bài kiểm tra gần đây của con dưới 6,5 (chưa tới mức Khá). Giáo viên sẽ sắp lịch phụ đạo cho con — phụ huynh nhắc con ôn lại các phần ở dưới.",
     violation:
-      "Bài kiểm tra gần đây của con bị ghi nhận nhiều lần rời màn hình. Thầy sẽ kiểm tra lại kiến thức thực tế của con — phụ huynh hỏi thăm con xem có việc gì không.",
+      "Bài kiểm tra gần đây của con bị ghi nhận nhiều lần rời màn hình. Giáo viên sẽ kiểm tra lại kiến thức thực tế của con — phụ huynh hỏi thăm con xem có việc gì không.",
   },
 };
 
@@ -534,14 +534,14 @@ const NEED_TONE: Record<NeedStatus, string> = {
 /** Cách nói với chính học sinh — không dùng chữ "cảnh báo" cho em. */
 const NEED_NOTE: Record<ResultsViewer, Record<NeedStatus, string>> = {
   student: {
-    open: "Phần này đang chờ em mở khoá — ôn lại rồi tự kiểm tra, hoặc thầy sẽ sắp buổi kèm.",
-    assigned: "Đã có trợ giảng nhận kèm em phần này.",
-    tutored: "Em đã được dạy lại phần này — làm bài sau để chốt.",
-    cleared: "Em đã phục hồi phần này. Giỏi!",
+    open: "Phần này đang chờ mở khoá — ôn lại rồi tự kiểm tra, hoặc giáo viên sẽ sắp buổi kèm.",
+    assigned: "Đã có trợ giảng nhận kèm phần này.",
+    tutored: "Phần này đã được dạy lại — làm bài sau để chốt.",
+    cleared: "Đã phục hồi phần này. Hoàn thành tốt.",
     dismissed: "Phần này tạm gác lại.",
   },
   parent: {
-    open: "Thầy đã ghi nhận, sẽ sắp buổi phụ đạo cho con.",
+    open: "Giáo viên đã ghi nhận, sẽ sắp buổi phụ đạo cho con.",
     assigned: "Đã có trợ giảng nhận kèm con phần này.",
     tutored: "Con đã được dạy lại phần này — bài kiểm tra sau sẽ cho biết đã vững chưa.",
     cleared: "Con đã làm đúng lại phần này.",
@@ -717,7 +717,7 @@ function ParentSummaryPanel({
 
       <p className="parent-copy mt-2 text-ink">
         {openNeed
-          ? `Thầy đã ghi nhận và đang sắp phụ đạo phần ${needLabel(openNeed)}.`
+          ? `Giáo viên đã ghi nhận và đang sắp phụ đạo phần ${needLabel(openNeed)}.`
           : "Hiện chưa có phần nào con cần phụ đạo thêm."}
       </p>
       <p className="parent-copy mt-2 text-ink">
@@ -740,7 +740,7 @@ function ParentSummaryPanel({
               rel="noopener noreferrer"
               className="font-semibold text-primary underline-offset-2 hover:underline"
             >
-              Nhờ thầy kèm thêm phần này
+              Đề nghị giáo viên kèm thêm phần này
             </a>
             .
           </>
@@ -895,7 +895,7 @@ export default function StudentResultsDashboard({
             <h2 className="font-display font-bold text-ink">Cần chú ý</h2>
           </div>
           <p className="mt-2 text-sm text-amber-100/80">
-            Em còn <strong className="text-ink">{todoExams.length} bài chưa làm</strong> — bấm vào để làm ngay:
+            Còn <strong className="text-ink">{todoExams.length} bài chưa làm</strong> — bấm vào để làm ngay:
           </p>
           <div className="mt-3 space-y-2">
             {todoExams.map((item) => (
@@ -924,7 +924,7 @@ export default function StudentResultsDashboard({
         <section className="mt-6 rounded-2xl border border-emerald-400/25 bg-emerald-500/[.07] p-4 sm:p-5">
           <div className="flex items-center gap-2 text-emerald-300">
             <Sparkles size={18} />
-            <h2 className="font-display font-bold text-ink">Em đã làm xong bài được giao — việc nên làm tiếp</h2>
+            <h2 className="font-display font-bold text-ink">Đã làm xong bài được giao — việc nên làm tiếp</h2>
           </div>
           <div className="mt-3 space-y-2">
             {retryExam && (
@@ -953,7 +953,7 @@ export default function StudentResultsDashboard({
                   <BookOpen size={16} className="shrink-0 text-blue-300" />
                   <span className="min-w-0">
                     <strong className="block truncate text-sm text-ink">Ôn lại: {firstReviewGap.topic}</strong>
-                    <small className="text-[13px] text-muted">Chủ đề em còn sai nhiều nhất</small>
+                    <small className="text-[13px] text-muted">Chủ đề còn sai nhiều nhất</small>
                   </span>
                 </span>
                 <ArrowRight size={16} className="shrink-0 text-emerald-300" />

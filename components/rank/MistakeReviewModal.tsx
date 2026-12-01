@@ -147,7 +147,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
               </span>
               <h3 className="text-base font-semibold text-ink">Chưa có câu nào đến hạn ôn!</h3>
               <p className="mt-1 max-w-sm text-xs text-muted">
-                Em đã xử lý sạch sẽ các câu sai cần ôn đợt này. Hãy tiếp tục làm bài kiểm tra và quay lại khi đến lịch nhé.
+                Đã xử lý hết các câu sai cần ôn đợt này. Tiếp tục làm bài kiểm tra và quay lại khi đến lịch.
               </p>
               <Button type="button" variant="primary" onClick={onClose} className="mt-5 min-h-11 px-6">
                 Tuyệt vời, quay lại
@@ -194,7 +194,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
                           <XCircle className="h-4 w-4 text-rose-500" />
                         )}
                         <span className="font-semibold text-ink">Câu {i + 1}: {r.correct ? "Chính xác" : "Chưa đúng"}</span>
-                        {r.kind === "ok" && <span className="rounded-md bg-emerald-500/10 px-2 py-0.5 text-[13px] text-emerald-700">câu em đã làm được</span>}
+                        {r.kind === "ok" && <span className="rounded-md bg-emerald-500/10 px-2 py-0.5 text-[13px] text-emerald-700">câu đã làm được</span>}
                       </div>
                       <div className="exam-paper mt-2.5 text-ink">
                         <ContentHtml html={q.question} />
@@ -239,7 +239,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
                 >
                   {quizStart?.questions[cur]?.kind && (
                     <p className="mb-2 text-[13px] font-medium text-muted">
-                      {quizStart.questions[cur].kind === "ok" ? "Câu em từng làm đúng — nhớ lại cho chắc" : "Câu bẫy cần xoá"}
+                      {quizStart.questions[cur].kind === "ok" ? "Câu từng làm đúng — nhớ lại cho chắc" : "Câu bẫy cần xoá"}
                     </p>
                   )}
                   <QuestionCard

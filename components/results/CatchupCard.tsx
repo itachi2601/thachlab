@@ -89,7 +89,7 @@ export default function CatchupCard({
 
   if (!reg) return null;
 
-  const who = viewer === "parent" ? "con" : "em";
+  const who = viewer === "parent" ? "con" : "";
 
   async function toggle(slot: TutoringSlot) {
     setBusySlot(slot.id);
@@ -120,7 +120,7 @@ export default function CatchupCard({
     try {
       if (slot.registeredCount >= slot.capacity) {
         await joinWaitlist(slot.id, studentId, topicIds);
-        toast("success", `Đã vào hàng chờ ca này — có chỗ trống ${who} sẽ được xếp vào.`);
+        toast("success", `Đã vào hàng chờ ca này — có chỗ trống sẽ được xếp vào.`);
       } else {
         await registerForSlot(slot.id, studentId, topicIds);
         toast("success", "Đã đăng ký ca phụ đạo, trợ giảng đã được báo chủ đề đã chọn.");
@@ -188,7 +188,7 @@ export default function CatchupCard({
         <h2 className="font-display font-bold text-ink">Bù bài trước khi vào lớp chính thức</h2>
       </div>
       <p className="mt-1 text-sm text-ink">
-        {who === "con" ? "Con" : "Em"} vào <strong className="text-ink">{reg.courseName}</strong> sau khai giảng. Học bù theo thứ tự dưới đây:
+        {who === "con" ? "Con vào" : "Vào"} <strong className="text-ink">{reg.courseName}</strong> sau khai giảng. Học bù theo thứ tự dưới đây:
         bài lớp vừa học trước để theo kịp ngay, rồi lùi dần về các bài trước.
       </p>
 

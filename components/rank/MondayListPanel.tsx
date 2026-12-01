@@ -61,7 +61,7 @@ export default function MondayListPanel({ classId }: { classId: number }) {
         )}
       </div>
       {empty ? (
-        <p className="text-sm text-muted">Tuần vừa rồi chưa có em nào lên mức hay đủ dữ liệu để xét tiến bộ.</p>
+        <p className="text-sm text-muted">Tuần vừa rồi chưa có học sinh nào lên mức hay đủ dữ liệu để xét tiến bộ.</p>
       ) : (
         <div className="grid gap-4 md:grid-cols-2">
           <div>

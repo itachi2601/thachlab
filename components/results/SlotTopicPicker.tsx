@@ -103,7 +103,7 @@ export default function SlotTopicPicker({
       <div className="flex max-h-[88vh] w-full max-w-lg flex-col rounded-t-2xl bg-panel sm:rounded-2xl">
         <div className="flex items-start gap-2 border-b border-line p-4">
           <div className="min-w-0 flex-1">
-            <h3 className="font-display font-bold text-ink">Em muốn học chủ đề nào?</h3>
+            <h3 className="font-display font-bold text-ink">Chọn chủ đề cần học</h3>
             <p className="mt-0.5 text-sm text-muted">
               {date} · {slot.startTime.slice(0, 5)}–{slot.endTime.slice(0, 5)}
               {slot.assistantName ? ` · ${slot.assistantName}` : ""}. Chọn tối đa {REGISTER_MAX_TOPICS} chủ đề; trợ giảng sẽ được báo trước để chuẩn bị.
@@ -115,11 +115,11 @@ export default function SlotTopicPicker({
         </div>
 
         <div className="space-y-3 overflow-y-auto p-4">
-          {failed && <p className="text-sm text-warn">Chưa tải được danh sách chủ đề, thử lại sau nhé.</p>}
+          {failed && <p className="text-sm text-warn">Chưa tải được danh sách chủ đề, vui lòng thử lại sau.</p>}
           {!topics && !failed && <p className="text-sm text-muted">Đang tải…</p>}
           {mine.length > 0 && (
             <div className="space-y-1.5">
-              <p className="text-[13px] font-bold uppercase tracking-wide text-muted">Em đang cần ôn</p>
+              <p className="text-[13px] font-bold uppercase tracking-wide text-muted">Chủ đề cần ôn</p>
               {mine.map(row)}
             </div>
           )}
@@ -132,7 +132,7 @@ export default function SlotTopicPicker({
             </details>
           )}
           <p className="text-[13px] text-muted">
-            Đăng ký chốt trước giờ học {REGISTER_DEADLINE_HOURS} giờ. Cuối buổi em tự làm bài kiểm tra ngắn về đúng các chủ đề đã chọn.
+            Đăng ký chốt trước giờ học {REGISTER_DEADLINE_HOURS} giờ. Cuối buổi, học sinh tự làm bài kiểm tra ngắn về đúng các chủ đề đã chọn.
           </p>
         </div>
 

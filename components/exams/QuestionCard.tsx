@@ -184,7 +184,7 @@ export default function QuestionCard({
                       {isAnswer && <Badge tone="success">✓ Đáp án đúng</Badge>}
                       {showPick && (
                         <Badge tone={isAnswer ? "success" : "error"}>
-                          {isAnswer ? "✓ Bạn chọn" : "✗ Bạn chọn"}
+                          {isAnswer ? "✓ Đã chọn" : "✗ Đã chọn"}
                         </Badge>
                       )}
                     </span>
@@ -194,7 +194,7 @@ export default function QuestionCard({
             );
           })}
           {review && !selfCheck && r === null && (
-            <p className="text-sm text-slate-500">Em đã bỏ qua câu này.</p>
+            <p className="text-sm text-slate-500">Đã bỏ qua câu này.</p>
           )}
         </div>
       )}
@@ -269,7 +269,7 @@ export default function QuestionCard({
             <div className="flex flex-wrap items-center gap-2 text-base">
               {!selfCheck && (
                 <span className="inline-flex items-center gap-2 rounded-xl border border-line bg-surface-2 px-3 py-1.5">
-                  <span className="text-sm text-muted">Em trả lời</span>
+                  <span className="text-sm text-muted">Câu trả lời</span>
                   <span className="font-mono font-semibold text-ink">
                     {typeof r === "string" && r.trim() !== "" ? r : "—"}
                   </span>
@@ -341,7 +341,7 @@ export default function QuestionCard({
             <>
               {!selfCheck && (
                 <div className="rounded-xl border border-line bg-surface-2 p-3 text-sm text-ink">
-                  <span className="font-semibold text-muted">Bản dịch của em: </span>
+                  <span className="font-semibold text-muted">Bản dịch của tôi: </span>
                   {typeof r === "string" && r.trim() ? r : "—"}
                   {graded && (
                     <span className="mt-1 block font-mono text-xs text-muted">

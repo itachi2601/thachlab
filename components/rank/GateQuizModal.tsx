@@ -102,7 +102,7 @@ export default function GateQuizModal({
         setResponse(emptyResponses([toExamQuestion(out.next)])[0]);
       }
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa gửi được câu trả lời, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa gửi được câu trả lời. Vui lòng thử lại.");
     } finally {
       setSending(false);
     }
@@ -139,7 +139,7 @@ export default function GateQuizModal({
             <button
               type="button"
               onClick={onClose}
-              aria-label={running ? "Tạm dừng, em vào thi tiếp sau" : "Đóng"}
+              aria-label={running ? "Tạm dừng, vào thi tiếp sau" : "Đóng"}
               className="-mr-2 -mt-1 flex h-11 w-11 items-center justify-center rounded-full text-muted hover:bg-surface-2 hover:text-primary"
             >
               <X size={20} />
@@ -154,7 +154,7 @@ export default function GateQuizModal({
             {phase === "intro" && start && (
               <div className="space-y-3 text-base leading-relaxed text-ink">
                 <p>
-                  <strong className="text-ink">{start.total} câu</strong>, độ khó tự điều chỉnh theo bài làm của em: đúng thì câu sau khó hơn, sai thì dễ hơn.
+                  <strong className="text-ink">{start.total} câu</strong>, độ khó tự điều chỉnh theo bài làm: đúng thì câu sau khó hơn, sai thì dễ hơn.
                 </p>
                 <ul className="list-disc space-y-1 pl-5 text-ink">
                   <li>Cần đúng từ {start.passPct}% số câu.</li>
@@ -165,7 +165,7 @@ export default function GateQuizModal({
                     Chưa đạt thì không mất RP, thi lại sau {gate.cooldown_hours ?? 48} giờ.
                   </li>
                 </ul>
-                {start.index > 0 && <p className="text-sm text-primary">Em đang làm dở — tiếp tục từ câu {start.index + 1}.</p>}
+                {start.index > 0 && <p className="text-sm text-primary">Đang làm dở — tiếp tục từ câu {start.index + 1}.</p>}
               </div>
             )}
 
@@ -232,7 +232,7 @@ function GateResultView({ result, gate }: { result: GateResult; gate: RankGate }
       <div className={`rounded-xl border p-4 text-center ${tone}`}>
         <p className="flex items-center justify-center gap-2 text-base font-semibold text-ink">
           <Icon size={20} aria-hidden className={result.passed ? "text-emerald-300" : "text-amber-300"} />
-          {result.passed ? "Em đã qua bài thi" : "Lần này chưa đạt"}
+          {result.passed ? "Đã qua bài thi" : "Lần này chưa đạt"}
         </p>
         <p className="mt-1 text-3xl font-bold text-ink">{result.pct}%</p>
         <p className="mt-1 text-base text-ink">
@@ -242,19 +242,19 @@ function GateResultView({ result, gate }: { result: GateResult; gate: RankGate }
       </div>
 
       {result.passed && result.promoted && (
-        <p className="text-base leading-relaxed text-emerald-200">Em đã lên bậc mới. Xem huy hiệu ở trang xếp hạng.</p>
+        <p className="text-base leading-relaxed text-emerald-200">Đã lên bậc mới. Xem huy hiệu ở trang xếp hạng.</p>
       )}
       {result.passed && !result.promoted && (
         <p className="text-base leading-relaxed text-ink">
           {result.missingTitles > 0
-            ? `Bài thi đã xong. Em còn thiếu ${result.missingTitles} danh hiệu chuyên môn — luyện thêm ở bộ sưu tập là lên bậc ngay.`
+            ? `Bài thi đã xong. Còn thiếu ${result.missingTitles} danh hiệu chuyên môn — luyện thêm ở bộ sưu tập là lên bậc ngay.`
             : "Bài thi đã xong. Bậc mới sẽ cập nhật sau ít giây — tải lại trang nếu chưa thấy."}
         </p>
       )}
       {!result.passed && (
         <>
           <p className="text-base leading-relaxed text-ink">
-            {reasons.join("; ").replace(/^./, (c) => c.toUpperCase())}. Em không mất RP.
+            {reasons.join("; ").replace(/^./, (c) => c.toUpperCase())}. Không mất RP.
           </p>
           {result.weakTopics.length > 0 && (
             <p className="text-base leading-relaxed text-ink">

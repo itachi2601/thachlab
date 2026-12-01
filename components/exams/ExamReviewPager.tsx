@@ -146,7 +146,7 @@ export default function ExamReviewPager({ questions, responses, renderAbove, exa
           </span>
           <span className="flex items-center gap-1.5">
             <span className="h-3 w-3 rounded border border-warn/60 bg-warn/5" />
-            Thầy chấm
+            Giáo viên chấm
           </span>
         </div>
       </div>

@@ -36,7 +36,7 @@ export default function HonorVisibilityPicker({ className = "" }: { className?: 
     <div className={`flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl border border-line bg-panel px-4 py-3 text-xs text-muted ${className}`}>
       <Eye size={14} className="text-primary" />
       <label htmlFor="honor-visibility" className="text-ink">
-        Trên bảng vinh danh trang chủ, em hiện là
+        Trên bảng vinh danh trang chủ, hiển thị là
       </label>
       <select
         id="honor-visibility"
@@ -52,7 +52,7 @@ export default function HonorVisibilityPicker({ className = "" }: { className?: 
       </select>
       {state === "saving" && <span>Đang lưu…</span>}
       {state === "saved" && <span className="text-emerald-300">Đã lưu</span>}
-      {state === "error" && <span className="text-red-300">Chưa lưu được, thử lại nhé.</span>}
+      {state === "error" && <span className="text-red-300">Chưa lưu được. Vui lòng thử lại.</span>}
     </div>
   );
 }

@@ -64,8 +64,8 @@ export default function ExamDoneLocked({
           Đúng {correctCount}/{questions.length} câu
         </p>
         <p className="mt-3 text-sm text-muted">
-          Lời giải và đáp án đúng sẽ mở khi em {passScore != null ? `đạt ${passScore} điểm hoặc ` : ""}nộp xong lượt thứ 2.
-          Trong lúc chờ, câu nào em chọn sai có ghi chú vì sao phương án đó sai.
+          Lời giải và đáp án đúng sẽ mở khi {passScore != null ? `đạt ${passScore} điểm hoặc ` : ""}nộp xong lượt thứ 2.
+          Trong lúc chờ, câu chọn sai có ghi chú vì sao phương án đó sai.
         </p>
       </div>
 
@@ -77,7 +77,7 @@ export default function ExamDoneLocked({
           let label = "Sai";
           let tone: "success" | "warning" | "error" | "neutral" = "error";
           if (q.type === "essay" || (g && g.max === 0)) {
-            label = "Thầy chấm";
+            label = "Giáo viên chấm";
             tone = "neutral";
           } else if (!answered) {
             label = "Bỏ qua";
@@ -93,8 +93,8 @@ export default function ExamDoneLocked({
             <div key={i}>
               <div className="mb-1">
                 <Badge tone={tone}>{label}</Badge>
-                {answered && label !== "Đúng" && label !== "Thầy chấm" && (
-                  <span className="ml-2 text-sm text-muted">Màu xanh là ý em đã chọn, chưa phải đáp án đúng.</span>
+                {answered && label !== "Đúng" && label !== "Giáo viên chấm" && (
+                  <span className="ml-2 text-sm text-muted">Màu xanh là ý đã chọn, chưa phải đáp án đúng.</span>
                 )}
               </div>
               <QuestionCard index={i + 1} question={q} response={responses[i]} />

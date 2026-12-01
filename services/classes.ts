@@ -280,7 +280,7 @@ export async function requestClassJoin(classId: number): Promise<"active" | "pen
   const supabase = getSupabase();
   const { data: auth } = await supabase.auth.getUser();
   const userId = auth.user?.id;
-  if (!userId) throw new Error("Bạn cần đăng nhập.");
+  if (!userId) throw new Error("Cần đăng nhập.");
 
   const { data: target } = await supabase.from("classes").select("slug").eq("id", classId).maybeSingle();
   const status = APPROVAL_CLASS_SLUGS.includes(target?.slug ?? "") ? "pending" : "active";

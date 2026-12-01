@@ -21,11 +21,11 @@ export default function GateEntry({ next, onStart }: { next: RankNext; onStart: 
     <div className="mt-4 rounded-xl border border-line bg-surface-2 p-3 sm:p-4">
       {next.rp_needed > 0 ? (
         <p className="text-sm text-ink">
-          Bài thi thăng hạng mở khi em đạt {formatRp(next.min_rp)} RP (còn {formatRp(next.rp_needed)} RP).
+          Bài thi thăng hạng mở khi đạt {formatRp(next.min_rp)} RP (còn {formatRp(next.rp_needed)} RP).
         </p>
       ) : waiting ? (
         <p className="text-base leading-relaxed text-ink">
-          Đủ RP rồi, còn bài thi thăng hạng. Em thi lại được sau <b className="text-ink">{formatGateWhen(gate.cooldown_until!)}</b> — lúc đó ôn lại chủ đề sai nhiều rồi thử tiếp.
+          Đủ RP rồi, còn bài thi thăng hạng. Có thể thi lại sau <b className="text-ink">{formatGateWhen(gate.cooldown_until!)}</b> — lúc đó ôn lại chủ đề sai nhiều rồi thử tiếp.
         </p>
       ) : gate.can_start ? (
         <>
@@ -38,10 +38,10 @@ export default function GateEntry({ next, onStart }: { next: RankNext; onStart: 
           </Button>
         </>
       ) : (
-        <p className="text-sm text-ink">Bài thi thăng hạng chưa mở cho khối của em lúc này — em hỏi giáo viên nhé.</p>
+        <p className="text-sm text-ink">Bài thi thăng hạng chưa mở cho khối này. Vui lòng liên hệ giáo viên.</p>
       )}
       {gate.attempts !== undefined && gate.attempts > 0 && !waiting && (
-        <p className="mt-2 text-sm text-muted">Em đã thi {gate.attempts} lần ở bậc này.</p>
+        <p className="mt-2 text-sm text-muted">Đã thi {gate.attempts} lần ở bậc này.</p>
       )}
     </div>
   );

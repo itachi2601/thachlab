@@ -52,11 +52,11 @@ export interface HostState {
 
 export const QUIZ_ERRORS: Record<string, string> = {
   room_not_found: "Không thấy phòng với mã này — kiểm lại mã PIN trên màn hình.",
-  nickname_taken: "Biệt danh này đã có người dùng, chọn tên khác nhé.",
+  nickname_taken: "Biệt danh này đã có người dùng, vui lòng chọn tên khác.",
   nickname_invalid: "Biệt danh dài 1–20 ký tự.",
   not_open: "Câu này đã đóng.",
   time_up: "Hết giờ rồi.",
-  kicked: "Bạn đã bị mời ra khỏi phòng.",
+  kicked: "Đã bị mời ra khỏi phòng.",
   forbidden: "Tài khoản này không có quyền điều khiển phòng.",
   set_empty: "Bộ câu chưa có câu nào.",
   pin_busy: "Chưa tạo được mã PIN, thử lại.",

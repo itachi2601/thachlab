@@ -82,7 +82,7 @@ export default function FixQuizModal({
       if (r.rpDelta > 0) toast("success", `+${r.rpDelta} RP sửa sai!`);
       onDone(r);
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa nộp được, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa nộp được. Vui lòng thử lại.");
     } finally {
       setSubmitting(false);
     }
@@ -138,7 +138,7 @@ export default function FixQuizModal({
                 {quiz.attemptsLeft} lượt.
               </p>
               <p className="text-xs text-slate-500">
-                Câu hỏi khác với đề em đã làm, cùng chủ đề. Đạt là chủ đề này được tính đã sửa.
+                Câu hỏi khác với đề đã làm, cùng chủ đề. Đạt là chủ đề này được tính đã sửa.
               </p>
               <Button onClick={() => setPhase("running")} className="w-full">
                 Bắt đầu
@@ -190,7 +190,7 @@ export default function FixQuizModal({
                   {result.rpDelta > 0 ? ` +${result.rpDelta} RP.` : " RP sửa sai của bài này đã nhận đủ."}
                 </p>
               ) : (
-                <p className="text-sm text-amber-200">Chưa đạt — ôn lại rồi thử lượt khác nhé.</p>
+                <p className="text-sm text-amber-200">Chưa đạt. Ôn lại rồi thử lượt khác.</p>
               )}
               <Button variant="outline" onClick={onClose} className="w-full">
                 Đóng

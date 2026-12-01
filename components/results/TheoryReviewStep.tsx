@@ -266,7 +266,7 @@ export default function TheoryReviewStep({
   if (phase === "error") {
     return (
       <div className="space-y-3">
-        <p className="text-sm text-amber-200">Chưa mở được bài lý thuyết. Em kiểm tra mạng rồi mở lại bài tự kiểm tra nhé.</p>
+        <p className="text-sm text-amber-200">Chưa mở được bài lý thuyết. Vui lòng kiểm tra mạng rồi mở lại bài tự kiểm tra.</p>
       </div>
     );
   }
@@ -308,7 +308,7 @@ export default function TheoryReviewStep({
       {needMoreTime && !done && (
         <div aria-live="polite">
           <p className="text-sm text-ink">
-            Em đã xong các mục trên. Em đọc lại bài ở khung trên thêm một lát (cuộn xem lại từng phần) — nút bên dưới sẽ tự mở, em không cần bấm gì thêm.
+            Đã xong các mục trên. Đọc lại bài ở khung trên thêm một lát (cuộn xem lại từng phần) — nút bên dưới sẽ tự mở, không cần thao tác thêm.
           </p>
           <div className="mt-2 h-2 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-label="Tiến độ xem lại bài" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round((timeNow / Math.max(1, reqSec)) * 100)}>
             <div className="h-full bg-primary transition-all" style={{ width: `${Math.min(100, (timeNow / Math.max(1, reqSec)) * 100)}%` }} />
@@ -317,7 +317,7 @@ export default function TheoryReviewStep({
       )}
 
       <Button onClick={() => onReadyRef.current()} disabled={!done} className="w-full">
-        {done ? "Sang bài thoát phụ đạo" : needMoreTime ? "Em đọc kỹ thêm một chút nữa nhé" : "Hoàn thành các mục trên để mở bài thoát"}
+        {done ? "Sang bài thoát phụ đạo" : needMoreTime ? "Đọc kỹ thêm một chút nữa" : "Hoàn thành các mục trên để mở bài thoát"}
       </Button>
     </div>
   );

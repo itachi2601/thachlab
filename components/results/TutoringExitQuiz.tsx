@@ -208,7 +208,7 @@ export default function TutoringExitQuiz({
         onCleared();
       }
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa nộp được, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa nộp được. Vui lòng thử lại.");
     } finally {
       setSubmitting(false);
     }
@@ -253,8 +253,8 @@ export default function TutoringExitQuiz({
           {phase === "empty" && (
             <div className="space-y-4">
               <p className="text-sm text-ink">
-                Ngân hàng câu hỏi chưa có câu nào cho <strong className="text-ink">{needLabel(need)}</strong>. Em
-                đăng ký buổi phụ đạo bên dưới nhé.
+                Ngân hàng câu hỏi chưa có câu nào cho <strong className="text-ink">{needLabel(need)}</strong>. Vui lòng
+                đăng ký buổi phụ đạo bên dưới.
               </p>
               <Button variant="outline" onClick={onClose} className="w-full">
                 Đóng
@@ -272,9 +272,9 @@ export default function TutoringExitQuiz({
               </p>
               <p className="text-xs text-slate-500">
                 {exitWindow
-                  ? "Em tự làm một mình, một lượt duy nhất cho chủ đề này trong buổi. Kết quả giúp thầy cô biết buổi phụ đạo có hiệu quả không."
+                  ? "Học sinh tự làm một mình, một lượt duy nhất cho chủ đề này trong buổi. Kết quả giúp giáo viên biết buổi phụ đạo có hiệu quả không."
                   : easyCount > 0
-                    ? `${easyCount} câu đầu (dễ) lấy từ bộ Kiểm tra nhanh của bài em vừa xem lại; các câu sau lấy từ ngân hàng, xếp từ dễ đến khó.`
+                    ? `${easyCount} câu đầu (dễ) lấy từ bộ Kiểm tra nhanh của bài vừa xem lại; các câu sau lấy từ ngân hàng, xếp từ dễ đến khó.`
                     : "Câu hỏi lấy ngẫu nhiên từ ngân hàng, xếp từ dễ đến khó, mỗi lượt một bộ khác nhau."}
               </p>
               <Button onClick={() => setPhase("running")} className="w-full">
@@ -329,17 +329,17 @@ export default function TutoringExitQuiz({
                 </p>
               </div>
               {result.passed ? (
-                <p className="text-sm text-emerald-200">Đạt yêu cầu — chủ đề này đã được mở khoá. Em đã phục hồi!</p>
+                <p className="text-sm text-emerald-200">Đạt yêu cầu — chủ đề này đã được mở khoá. Đã phục hồi.</p>
               ) : (
                 <div className="space-y-2 text-sm text-amber-200">
                   <p>
                     {exitWindow
-                      ? `Chưa đạt ${passPct}% — chưa sao cả. Em nhờ trợ giảng giảng lại phần còn vướng; chủ đề này vẫn còn trong danh sách của em.`
-                      : `Chưa đạt ${passPct}% — chưa sao cả. Ôn lại đúng phần lý thuyết của chủ đề này, sau ${EXIT_COOLDOWN_HOURS} giờ em xem lại lý thuyết rồi thử lượt mới nhé.`}
+                      ? `Chưa đạt ${passPct}% — có thể thử lại. Nhờ trợ giảng giảng lại phần còn vướng; chủ đề này vẫn còn trong danh sách.`
+                      : `Chưa đạt ${passPct}% — có thể thử lại. Ôn lại đúng phần lý thuyết của chủ đề này, sau ${EXIT_COOLDOWN_HOURS} giờ xem lại lý thuyết rồi thử lượt mới.`}
                   </p>
                   {result.weak.length > 0 && (
                     <div className="rounded-lg border border-white/10 bg-white/5 p-3">
-                      <p className="mb-1 font-semibold text-white">Phần em cần xem lại:</p>
+                      <p className="mb-1 font-semibold text-white">Phần cần xem lại:</p>
                       <ul className="list-disc space-y-0.5 pl-5 text-slate-200">
                         {result.weak.map((w) => (
                           <li key={w.name}>

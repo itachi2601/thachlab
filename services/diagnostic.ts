@@ -5,9 +5,9 @@ import { getSupabase } from "./supabase";
 export type DiagnosticConfidence = "chac" | "hoi" | "doan";
 
 export const CONFIDENCE_LABEL: Record<DiagnosticConfidence, string> = {
-  chac: "Em chắc",
+  chac: "Chắc chắn",
   hoi: "Hơi chắc",
-  doan: "Em đoán",
+  doan: "Đoán",
 };
 
 /**

@@ -53,7 +53,7 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
         Tính RP kiếm được từ Thứ Hai {weekStart} · chốt Chủ Nhật 23:59 rồi làm lại từ đầu. Ai chăm tuần này đều lên được top.
       </p>
 
-      {/* Mục tiêu chung của lớp — hợp tác: huy hiệu của bất kỳ bạn nào cũng tính */}
+      {/* Mục tiêu chung của lớp — hợp tác: huy hiệu của bất kỳ học sinh nào cũng tính */}
       {data.class_goal && data.class_goal.target > 0 && <ClassGoalBar goal={data.class_goal} />}
 
       {/* Khối 1 — Top tuần */}
@@ -61,7 +61,7 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
         <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted">Top tuần</p>
         {data.top_week.length === 0 ? (
           <p className="rounded-xl border border-dashed border-line p-3 text-sm text-muted">
-            Chưa ai nhận RP tuần này. Bài luyện tập đầu tiên em làm sẽ đưa em lên top 1.
+            Chưa ai nhận RP tuần này. Bài luyện tập đầu tiên sẽ đưa lên top 1.
           </p>
         ) : (
           <ul className="grid gap-2 sm:grid-cols-3">
@@ -83,7 +83,7 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-semibold text-ink">
                       {m.name}
-                      {m.is_me && <span className="ml-1 text-xs font-normal text-primary">(em)</span>}
+                      {m.is_me && <span className="ml-1 text-xs font-normal text-primary">(tôi)</span>}
                     </span>
                     {m.title && <WornTitle title={m.title} className="block" />}
                     <span className="flex items-center gap-1 text-xs text-muted">
@@ -104,15 +104,15 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
           <p className="text-sm text-ink">
             {me.rp_week === 0 ? (
               <>
-                Em <b>chưa có RP tuần này</b>. Làm 1 bài luyện tập đạt từ 7,0 là có RP ngay.
+                <b>Chưa có RP tuần này</b>. Làm 1 bài luyện tập đạt từ 7,0 là có RP ngay.
               </>
             ) : (
               <>
                 Trong nhóm {me.tier_code ? <TierName code={me.tier_code} size="sm" /> : "chưa xếp bậc"}
-                {me.tier_size > 1 ? <> ({me.tier_size} bạn)</> : null}, tuần này em có <b className="text-emerald-300">+{me.rp_week} RP</b>
-                {me.tied > 0 && <span className="text-muted"> · ngang với {me.tied} bạn cùng bậc</span>}
-                {me.in_top && <span className="ml-1 text-amber-300">· Em đang trong top 3 lớp!</span>}
-                {!me.above && !me.in_top && <span className="ml-1 text-amber-300">· Em đang dẫn đầu bậc!</span>}
+                {me.tier_size > 1 ? <> ({me.tier_size} HS)</> : null}, tuần này có <b className="text-emerald-300">+{me.rp_week} RP</b>
+                {me.tied > 0 && <span className="text-muted"> · ngang với {me.tied} HS cùng bậc</span>}
+                {me.in_top && <span className="ml-1 text-amber-300">· Đang trong top 3 lớp</span>}
+                {!me.above && !me.in_top && <span className="ml-1 text-amber-300">· Đang dẫn đầu bậc</span>}
               </>
             )}
           </p>
@@ -128,7 +128,7 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
               <p className="flex items-center gap-1.5 text-muted">
                 <Flame size={12} className="text-orange-300" />
                 <Avatar url={me.below.avatar} name={me.below.name} size={16} />
-                {me.below.name} đang bám sau em {me.rp_week - me.below.rp_week} RP
+                {me.below.name} đang bám sau {me.rp_week - me.below.rp_week} RP
               </p>
             )}
           </div>
@@ -141,7 +141,7 @@ export default function ClassRankBoard({ classId }: { classId: number }) {
           <Sparkles size={14} /> Ghi nhận tuần này
         </p>
         {data.improved === null && data.weekly.length === 0 ? (
-          <p className="text-xs text-slate-500">Chưa có ghi nhận nào trong tuần — là người đầu tiên nhé!</p>
+          <p className="text-xs text-slate-500">Chưa có ghi nhận nào trong tuần.</p>
         ) : (
           <ul className="space-y-1 text-sm">
             {data.improved && (
@@ -189,14 +189,14 @@ function ClassGoalBar({ goal }: { goal: ClassGoal }) {
       </div>
       <p className="mt-1.5 text-xs text-muted">
         {goal.reached ? (
-          <>Cả lớp đã đạt mục tiêu{goal.rp > 0 ? <> — mỗi bạn được <b className="text-emerald-300">+{goal.rp} RP</b></> : null}. Cảm ơn mọi người!</>
+          <>Cả lớp đã đạt mục tiêu{goal.rp > 0 ? <> — mỗi học sinh được <b className="text-emerald-300">+{goal.rp} RP</b></> : null}. Cảm ơn cả lớp.</>
         ) : (
           <>
-            Huy hiệu của <b className="text-ink">bất kỳ bạn nào</b> trong lớp đều tính
-            {goal.rp > 0 ? <>; đạt mục tiêu, mỗi bạn nhận <b className="text-emerald-300">+{goal.rp} RP</b></> : null}. Rủ nhau cùng học nhé.
+            Huy hiệu của <b className="text-ink">bất kỳ học sinh nào</b> trong lớp đều tính
+            {goal.rp > 0 ? <>; đạt mục tiêu, mỗi học sinh nhận <b className="text-emerald-300">+{goal.rp} RP</b></> : null}.
           </>
         )}
-        {goal.my_contrib > 0 && <span className="ml-1 text-primary">Em đã góp {goal.my_contrib} huy hiệu.</span>}
+        {goal.my_contrib > 0 && <span className="ml-1 text-primary">Đã góp {goal.my_contrib} huy hiệu.</span>}
       </p>
     </div>
   );

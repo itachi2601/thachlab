@@ -48,13 +48,13 @@ export default function LateNightNudge({ className = "" }: { className?: string 
       role="note"
       className={`rounded-2xl border border-line bg-panel p-4 sm:p-5 ${className}`}
     >
-      <p className="text-base font-semibold text-ink">Đã khuya rồi con ạ 🌙</p>
+      <p className="text-base font-semibold text-ink">Đã khuya 🌙</p>
       <p className="mt-2 text-sm leading-relaxed text-muted">
-        Thầy biết con đang rất cố gắng để hoàn thành bài tập. Nhưng con nhớ giữ gìn sức khoẻ để
-        mai còn đi học nữa nhé.
+        Hoàn thành bài tập là việc đáng ghi nhận, nhưng cần giữ gìn sức khoẻ để
+        hôm sau còn đi học.
       </p>
       <p className="mt-2 text-sm leading-relaxed text-muted">
-        Con còn một chặng đường dài phía trước. Nghỉ ngơi và học tập hợp lý nhé con.
+        Chặng đường học tập còn dài. Nên nghỉ ngơi và học tập hợp lý.
       </p>
       <button
         type="button"

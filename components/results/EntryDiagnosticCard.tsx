@@ -115,7 +115,7 @@ export default function EntryDiagnosticCard({ studentId, viewer }: { studentId: 
         <h2 className="font-display font-bold text-ink">Kiểm tra đầu vào</h2>
       </div>
       <p className="mt-2 text-sm text-ink">
-        Em vào lớp sau nên chưa có dữ liệu để biết em cần kèm phần nào. Làm bài này khoảng 10 phút, không tính điểm, không xếp hạng.
+        Vào lớp sau nên chưa có dữ liệu để biết cần kèm phần nào. Làm bài này khoảng 10 phút, không tính điểm, không xếp hạng.
       </p>
       <Button onClick={() => setOpen(true)} className="mt-3 min-h-11 w-full sm:w-auto">
         Làm kiểm tra đầu vào

@@ -64,7 +64,6 @@ function RadarView({
 }: RadarViewProps) {
   const isChapterUnit = unit === "chapter";
   const isParent = viewer === "parent";
-  const who = isParent ? "con" : "em";
   const unitWord = isChapterUnit ? "mảng" : "bài";
   const [loading, setLoading] = useState(!preloaded);
   const [currentData, setCurrentData] = useState<ChapterLessonMastery[] | null>(
@@ -332,7 +331,7 @@ function RadarView({
               </>
             ) : (
               <p className="font-medium text-ok">
-                {isChapterUnit ? `Các mảng ${who} đã làm đều vững, học tiếp mảng còn trống.` : `Chương này ${who} đã nắm vững, học tiếp bài mới.`}
+                {isChapterUnit ? `Các mảng đã làm đều vững, học tiếp mảng còn trống.` : `Chương này đã nắm vững, học tiếp bài mới.`}
               </p>
             )}
           </div>
@@ -354,7 +353,7 @@ function RadarView({
         )}
       </div>
       <p className="mt-0.5 text-[13px] text-muted">
-        {compact ? chapterTitle : (subtitle ?? `So với chính ${who} 30 ngày trước và mục tiêu 80%`)}
+        {compact ? chapterTitle : (subtitle ?? `So với 30 ngày trước và mục tiêu 80%`)}
       </p>
       {!compact && headerSlot}
 
@@ -566,7 +565,7 @@ function RadarView({
                     strokeDasharray="3 3"
                   />
                 </svg>
-                <span>Chính {who} 30 ngày trước</span>
+                <span>30 ngày trước</span>
               </div>
             )}
           </div>}
@@ -687,7 +686,7 @@ function RadarView({
                   <div className="mt-1 rounded-xl bg-surface-2 p-3">
                     {topics === undefined && <p className="text-[13px] text-muted">Đang tải kỹ năng…</p>}
                     {topics === "error" && (
-                      <p className="text-[13px] text-muted">Chưa tải được chi tiết kỹ năng. Em thử lại sau nhé.</p>
+                      <p className="text-[13px] text-muted">Chưa tải được chi tiết kỹ năng. Vui lòng thử lại sau.</p>
                     )}
                     {Array.isArray(topics) &&
                       (() => {
@@ -769,7 +768,7 @@ function RadarView({
           )
         ) : (
           <p className="text-sm font-medium text-ok">
-            {isChapterUnit ? `Các mảng ${who} đã làm đều vững, học tiếp mảng còn trống.` : `Chương này ${who} đã nắm vững, học tiếp bài mới.`}
+            {isChapterUnit ? `Các mảng đã làm đều vững, học tiếp mảng còn trống.` : `Chương này đã nắm vững, học tiếp bài mới.`}
           </p>
         )}
       </div>
@@ -1005,7 +1004,7 @@ function CourseRadar({ studentId, onLoaded, compact = false, courseData, viewer 
         <h2 className="font-display font-semibold text-ink">Năng lực chương</h2>
         {switcher}
         <p className="mt-3 text-sm text-muted">
-          {viewer === "parent" ? "Con" : "Em"} chưa làm bài nào của chương này nên chưa có sơ đồ.
+          {viewer === "parent" ? "Con chưa" : "Chưa"} làm bài nào của chương này nên chưa có sơ đồ.
         </p>
       </section>
     );
@@ -1023,7 +1022,7 @@ function CourseRadar({ studentId, onLoaded, compact = false, courseData, viewer 
       title={effScope === "course" ? (isHsg ? "theo mảng kiến thức" : "cả khoá") : undefined}
       subtitle={
         effScope === "course"
-          ? `Mỗi đỉnh là một chương; so với chính ${viewer === "parent" ? "con" : "em"} 30 ngày trước và mục tiêu 80%`
+          ? `Mỗi đỉnh là một chương; so với 30 ngày trước và mục tiêu 80%`
           : undefined
       }
       viewer={viewer}

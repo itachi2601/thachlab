@@ -146,7 +146,7 @@ export default function EntryDiagnosticQuiz({
       setPhase("done");
       onSubmitted();
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa nộp được, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa nộp được. Vui lòng thử lại.");
     } finally {
       setSubmitting(false);
     }
@@ -181,7 +181,7 @@ export default function EntryDiagnosticQuiz({
     try {
       ok = await checkDiagnosticAnswer(item.bankId, responses[cur]);
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa gửi được câu trả lời, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa gửi được câu trả lời. Vui lòng thử lại.");
       return;
     } finally {
       checkingRef.current = false;
@@ -257,7 +257,7 @@ export default function EntryDiagnosticQuiz({
 
         {phase === "empty" && (
           <div className="space-y-4">
-            <p className="text-sm text-ink">Ngân hàng câu hỏi chưa có câu nào cho các bài này. Em nhờ trợ giảng giúp nhé.</p>
+            <p className="text-sm text-ink">Ngân hàng câu hỏi chưa có câu nào cho các bài này. Vui lòng nhờ trợ giảng hỗ trợ.</p>
             <Button variant="outline" onClick={onClose} className="w-full">
               Đóng
             </Button>
@@ -267,11 +267,11 @@ export default function EntryDiagnosticQuiz({
         {phase === "intro" && (
           <div className="space-y-4">
             <p className="text-sm text-ink">
-              {topicCount} bài lớp đã học trước khi em vào · khoảng {Math.max(5, Math.round(items.length * 0.7))} phút.
+              {topicCount} bài lớp đã học trước khi vào lớp · khoảng {Math.max(5, Math.round(items.length * 0.7))} phút.
             </p>
             <p className="text-sm text-ink">
-              Không tính điểm, không xếp hạng. Bài này để thầy cô biết em đã vững gì (khỏi học lại) và nên kèm phần nào.
-              Sau mỗi câu em chọn mức chắc chắn: chọn thật nhé, “đoán” cũng được. Sai nhiều ở một bài thì hệ thống tự chuyển bài.
+              Không tính điểm, không xếp hạng. Bài này để giáo viên biết phần đã vững (khỏi học lại) và nên kèm phần nào.
+              Sau mỗi câu, chọn mức chắc chắn đúng với thực tế; chọn “đoán” cũng được. Sai nhiều ở một bài thì hệ thống tự chuyển bài.
             </p>
             <Button onClick={() => setPhase("running")} className="w-full">
               Bắt đầu
@@ -291,7 +291,7 @@ export default function EntryDiagnosticQuiz({
             />
             {isAnswered(items[cur].question, responses[cur]) && (
               <fieldset className="space-y-2">
-                <legend className="text-sm font-semibold text-ink">Em chắc đến đâu về câu này?</legend>
+                <legend className="text-sm font-semibold text-ink">Mức chắc chắn về câu này</legend>
                 <div className="grid grid-cols-3 gap-2">
                   {CONFIDENCE_ORDER.map((c) => (
                     <button
@@ -307,7 +307,7 @@ export default function EntryDiagnosticQuiz({
                     </button>
                   ))}
                 </div>
-                <p className="text-xs text-muted">Chọn “Em đoán” cũng không sao, thầy cô cần biết thật để kèm đúng chỗ.</p>
+                <p className="text-xs text-muted">Chọn “Đoán” cũng không sao; giáo viên cần biết đúng thực tế để kèm đúng chỗ.</p>
               </fieldset>
             )}
             <Button
@@ -343,7 +343,7 @@ function DoneSummary({
     <div className="space-y-4">
       {skip.length > 0 ? (
         <div className="space-y-1.5">
-          <p className="text-sm font-semibold text-ink">Em đã vững {skip.length} bài, phần này không phải học lại:</p>
+          <p className="text-sm font-semibold text-ink">Đã vững {skip.length} bài, phần này không phải học lại:</p>
           <ul className="space-y-1">
             {skip.map((r) => (
               <li key={r.topicId} className="text-sm text-ink">
@@ -353,7 +353,7 @@ function DoneSummary({
           </ul>
         </div>
       ) : (
-        <p className="text-sm text-ink">Cảm ơn em đã làm bài thật. Nhờ vậy thầy cô biết bắt đầu kèm em từ đâu.</p>
+        <p className="text-sm text-ink">Cảm ơn đã làm bài nghiêm túc. Kết quả giúp giáo viên biết bắt đầu kèm từ đâu.</p>
       )}
       {first ? (
         <div className="space-y-1.5 rounded-xl border border-line bg-primary/5 p-3">
@@ -365,10 +365,10 @@ function DoneSummary({
               Sau đó: {order.slice(1, 4).map((r) => `${name(r.topicId)} (${LEVEL_LABEL[levelOf(r)]})`).join(" · ")}
             </p>
           )}
-          <p className="text-xs text-muted">Em xem khối “Phụ đạo” trên trang chủ để đăng ký buổi hoặc tự kiểm tra nhé.</p>
+          <p className="text-xs text-muted">Xem khối “Phụ đạo” trên trang chủ để đăng ký buổi hoặc tự kiểm tra.</p>
         </div>
       ) : (
-        <p className="text-sm text-ink">Nền tảng của em ổn, chưa có phần nào cần phụ đạo gấp.</p>
+        <p className="text-sm text-ink">Nền tảng ổn, chưa có phần nào cần phụ đạo gấp.</p>
       )}
       <p className="text-xs text-muted">Kết quả đã được gửi cho phụ huynh và trợ giảng.</p>
       <Button onClick={onClose} className="w-full">

@@ -200,7 +200,7 @@ export default function TierLadder({ status }: { status: RankStatus | null }) {
             type="button"
             onClick={() => setSelected(PARAGON_KEY)}
             aria-pressed={showParagon}
-            aria-label={`${PARAGON_META.en} · ${PARAGON_META.name} (danh vị đặc biệt)${paragon ? " — em đang giữ" : ""}`}
+            aria-label={`${PARAGON_META.en} · ${PARAGON_META.name} (danh vị đặc biệt)${paragon ? " — đang giữ" : ""}`}
             className="group relative flex w-10 flex-col items-center gap-1 outline-none sm:w-20"
           >
             <span
@@ -255,7 +255,7 @@ export default function TierLadder({ status }: { status: RankStatus | null }) {
                   <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
                     {paragon ? (
                       <span className="rounded-full px-2 py-0.5 font-bold uppercase tracking-wider" style={{ background: `${PARAGON_META.color}44`, color: PARAGON_META.light }}>
-                        Danh vị của em
+                        Danh vị của tôi
                       </span>
                     ) : (
                       <span className="rounded-full bg-surface-2 px-2 py-0.5 font-bold uppercase tracking-wider text-ink">Danh vị đặc biệt</span>
@@ -264,7 +264,7 @@ export default function TierLadder({ status }: { status: RankStatus | null }) {
                   </p>
                 </div>
               </div>
-              <p className="mt-3 text-[13px] text-muted">Không phải bậc thứ tám: huy hiệu độc quyền gắn thêm khi em đã ở Cao Thủ và sưu tập trọn bộ danh hiệu. Không có phân bậc.</p>
+              <p className="mt-3 text-[13px] text-muted">Không phải bậc thứ tám: huy hiệu độc quyền gắn thêm khi đã ở Cao Thủ và sưu tập trọn bộ danh hiệu. Không có phân bậc.</p>
               <div className="mt-4">
                 <p className="text-[13px] font-bold uppercase tracking-wider text-muted">Điều kiện đạt danh vị</p>
                 <ul className="mt-2 space-y-2">
@@ -288,7 +288,7 @@ export default function TierLadder({ status }: { status: RankStatus | null }) {
               <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
                 {isCurrent && (
                   <span className="rounded-full px-2 py-0.5 font-bold uppercase tracking-wider" style={{ background: `${meta.color}44`, color: meta.light }}>
-                    Bậc hiện tại của em
+                    Bậc hiện tại của tôi
                   </span>
                 )}
                 {reached && <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 font-bold uppercase tracking-wider text-emerald-300">Đã đạt</span>}

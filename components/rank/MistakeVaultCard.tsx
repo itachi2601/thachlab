@@ -36,9 +36,9 @@ export default function MistakeVaultCard() {
             <Sparkles className="h-5 w-5" />
           </span>
           <div>
-            <h3 className="text-sm font-semibold text-ink">Kho bẫy: câu em từng sai</h3>
+            <h3 className="text-sm font-semibold text-ink">Kho bẫy: câu từng sai</h3>
             <p className="text-[13px] text-muted">
-              Kho đang trống. Câu nào em làm sai trong bài kiểm tra sẽ tự vào đây, rồi tới hạn ôn cách quãng để em làm lại.
+              Kho đang trống. Câu làm sai trong bài kiểm tra sẽ tự vào đây, rồi tới hạn ôn cách quãng để làm lại.
             </p>
           </div>
         </div>
@@ -55,12 +55,12 @@ export default function MistakeVaultCard() {
               <Sparkles className="h-5 w-5" />
             </span>
             <div>
-              <h3 className="text-sm font-semibold text-ink">Kho bẫy: câu em từng sai</h3>
+              <h3 className="text-sm font-semibold text-ink">Kho bẫy: câu từng sai</h3>
               <p className="text-xs text-muted">
                 {stats.due_count > 0
                   ? `Có ${stats.due_count} câu đã đến hạn ôn tập để nhận +RP thưởng`
                   : stats.total_active > 0
-                  ? `Đang theo dõi ${stats.total_active} câu — chưa câu nào đến hạn, em vẫn luyện nhẹ được xen cả câu đã làm đúng`
+                  ? `Đang theo dõi ${stats.total_active} câu — chưa câu nào đến hạn, vẫn có thể luyện nhẹ, xen cả câu đã làm đúng`
                   : `Đã chinh phục thành công ${stats.cleared_count} câu bẫy!`}
               </p>
             </div>

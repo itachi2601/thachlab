@@ -92,7 +92,7 @@ export default function ExamAdaptiveFeedback({
       ? "Nền tảng khá vững — chỉ cần vá đúng chỗ hổng nhỏ bên dưới là lên mức cao."
       : "Kết quả tốt. Xem lại các câu sai để chốt chắc.";
   } else if (pct >= 0.5) {
-    lead = "Em nắm được một nửa. Ưu tiên ôn từng chủ đề bên dưới, từ trên xuống, rồi làm lại đề.";
+    lead = "Đã nắm được một nửa. Ưu tiên ôn từng chủ đề bên dưới, từ trên xuống, rồi làm lại đề.";
   } else {
     lead = "Phần lớn kiến thức chưa chắc. Đừng làm lại đề ngay — đọc lại lý thuyết từng chủ đề bên dưới trước, rồi mới luyện.";
   }
@@ -109,12 +109,12 @@ export default function ExamAdaptiveFeedback({
       aria-label="Nhận xét và gợi ý ôn tập"
       className="mt-4 rounded-2xl border border-line bg-surface-2 p-4 sm:p-5"
     >
-      <h2 className="font-display text-lg font-semibold text-ink">Nhận xét cho em</h2>
+      <h2 className="font-display text-lg font-semibold text-ink">Nhận xét</h2>
       <p className="mt-1 text-sm leading-relaxed text-ink">{lead}</p>
 
       {blank > 0 && (
         <p className="mt-2 text-sm text-muted">
-          Có {blank} câu để trống. Lần sau cứ chọn đáp án em nghĩ gần đúng nhất rồi đánh dấu quay lại — câu trống chắc chắn không có điểm.
+          Có {blank} câu để trống. Lần sau cứ chọn đáp án gần đúng nhất rồi đánh dấu quay lại — câu trống chắc chắn không có điểm.
         </p>
       )}
 
