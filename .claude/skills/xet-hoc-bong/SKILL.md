@@ -22,13 +22,25 @@ Trước khi chấm, **đọc Thông báo xét học bổng của đợt** (th�
 
 Bộ trọng số bám thông báo Linh Phong 2026 (7 tiêu chí, thang 100): Hoàn cảnh 30 · Ý chí vượt khó 10 · Học tập 20 · Rèn luyện, nội quy 5 · Hoạt động học thuật, phong trào 15 · Rèn luyện chuyên môn, kỹ năng nghề 15 · Hồ sơ, minh chứng 5. Học tập quy đổi: ≥9.0→20; 8.5–8.99→18; 8.0–8.49→15; 7.5–7.99→12; 7.0–7.49→9; <7.0→6; tạm tính XS 16, Giỏi 13. Hồ sơ: đơn + bảng điểm đủ 2 (đơn đánh máy 1), giấy tờ hoàn cảnh +2, minh chứng thành tích +1. Chi tiết từng mức: tab "Cách chấm" của file Excel. Thang 6 tiêu chí ở dưới là bản tổng quát dùng khi thông báo không nêu ý nào cụ thể.
 
+## Sinh viên năm nhất chưa có điểm (thầy chốt 1/12/2026)
+
+Dùng kết quả đầu vào thay điểm cao đẳng, **tối đa 18/20** (thang 6 tiêu chí: tối đa 22/25) để không vượt em năm 2 có điểm thật. Mỗi em ghi "Học tập tạm tính theo <nguồn>".
+
+- **Học tập** — lấy nguồn đầu tiên có được: (1) điểm HK1 đã có, kể cả một phần (giữa kỳ, môn đã thi) → quy đổi như thang chính; (2) điểm thi TN THPT, TB các môn xét tuyển; (3) TB học bạ lớp 12 (hệ 9+/trung cấp: TB lớp 9 hoặc TB trung cấp); (4) chỉ có xếp loại tự khai → XS 16, Giỏi 13. Quy đổi (2)(3): ≥8.5→18; 8.0–8.49→15; 7.0–7.99→12; 6.0–6.99→9; <6.0→6.
+- **Hoạt động học thuật, phong trào**: HSG tỉnh/quốc gia, KHKT, Olympic, cán bộ Đoàn/lớp ở THPT — **hạ một bậc** so với giải cùng cấp ở cao đẳng; cộng hoạt động Khoa từ đầu năm (CLB, tình nguyện, cuộc thi).
+- **Chuyên môn, kỹ năng nghề**: đã học nghề/chứng chỉ (hàn, tiện, AutoCAD), sản phẩm KHKT liên quan cơ khí, làm thêm đúng nghề; không có → 0, không suy đoán.
+- **Rèn luyện**: hạnh kiểm lớp 12 (Tốt → 4); có điểm rèn luyện HK1 do GVCN cho thì dùng điểm đó.
+- **Hồ sơ**: học bạ, giấy chứng nhận tốt nghiệp hoặc giấy báo trúng tuyển tính như bảng điểm.
+- Hoàn cảnh, Vượt khó: chấm như mọi em.
+- Cả nhóm năm nhất chỉ có xếp loại tự khai mà rơi vào sát ngưỡng suất → báo thầy xin học bạ/điểm thi THPT trước khi chốt. Cách thay thế (xếp riêng nhóm năm nhất theo thứ hạng trong nhóm) chỉ dùng khi thầy chọn.
+
 ## Thang chấm (tổng quát, 6 tiêu chí)
 
 | Tiêu chí | Tối đa | Cách chấm |
 |---|---|---|
 | Hoàn cảnh gia đình | 30 | Hộ nghèo/cận nghèo, mồ côi, cha mẹ mất sức lao động, bệnh nặng: 27–30. Thu nhập bấp bênh, thất nghiệp, nợ nần, nhiều con đi học: 20–26. "Khó khăn" chung chung: 12–19. Tự ghi "bình thường": 5–11. Bỏ trống: 0. Có giấy xác nhận thì giữ điểm; chỉ khai miệng thì chấm thận trọng |
 | Khu vực / chi phí sinh hoạt | 10 | Theo khoảng cách nhà–trường: tỉnh xa (Gia Lai, Nghệ An, Quảng Ngãi): 10; Tây Nam Bộ, Tây Nguyên, Cà Mau: 7–9; Đồng Nai, Vĩnh Long, Lâm Đồng: 5–9; ngoại thành, Tây Ninh: 4–6; nội thành gần trường: 2–3. Ước lượng, chưa đối chiếu tên hành chính sau sáp nhập |
-| Học tập | 25 | TB ≥9.0: 25; 8.5–8.99: 22; 8.0–8.49: 19; 7.5–7.99: 16; 7.0–7.49: 13; <7.0: 10. Chưa có điểm số (chỉ ghi Tốt/Giỏi/Xuất sắc): tạm Xuất sắc 20, Giỏi 17 và **đánh dấu "Học tập tạm tính"** |
+| Học tập | 25 | TB ≥9.0: 25; 8.5–8.99: 22; 8.0–8.49: 19; 7.5–7.99: 16; 7.0–7.49: 13; <7.0: 10. Chưa có điểm số: xem mục "Sinh viên năm nhất chưa có điểm"; chỉ có xếp loại tự khai thì tạm Xuất sắc 20, Giỏi 17 và **đánh dấu "Học tập tạm tính"** |
 | Thành tích / hoạt động | 20 | Quốc tế/quốc gia: 17–20; cấp tỉnh, nghiên cứu có sản phẩm: 12–16; cấp trường, đội tuyển, học bổng khuyến khích: 6–11; chỉ tham gia: 2–5; không: 0 |
 | Rèn luyện | 5 | Xuất sắc 5, Tốt 4, Khá 3 |
 | Động lực / kế hoạch dùng tiền | 10 | Nêu cụ thể mua gì, mục tiêu nghề: 8–10; có nêu nhưng chung: 5–7; rất ngắn: 1–4 |
