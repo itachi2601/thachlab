@@ -230,7 +230,7 @@ export default function ReviewHome() {
         <h1 className="font-display text-2xl font-bold text-ink">Ôn tập theo chặng</h1>
         <p className="mt-1 text-sm text-muted">
           Cả lớp ôn cùng nhịp: mỗi chặng là một đề (Kiểm tra nhanh để ôn lý thuyết, đề bài tập để ôn các dạng), có đồng hồ chung. Giáo viên và trợ giảng thấy
-          từng em chưa mở, đang làm hay đã đạt; học sinh chỉ thấy tiến độ của mình và số liệu chung của lớp.
+          từng học sinh chưa mở, đang làm hay đã đạt; học sinh chỉ thấy tiến độ của mình và số liệu chung của lớp.
         </p>
       </header>
 
@@ -241,7 +241,7 @@ export default function ReviewHome() {
           <legend className="text-sm font-semibold text-ink">Hình thức</legend>
           <div className="grid gap-2 sm:grid-cols-2">
             {([
-              ["live", "Ôn trên lớp", "Cả lớp cùng nhịp: thầy mở từng chặng, có đồng hồ chung và màn hình chiếu."],
+              ["live", "Ôn trên lớp", "Cả lớp cùng nhịp: giáo viên mở từng chặng, có đồng hồ chung và màn hình chiếu."],
               ["self", "Tự học ở nhà", "Mọi chặng mở sẵn, không đồng hồ, có hạn nộp. Thầy xem tiến độ và dạng cả lớp vướng vào hôm sau."],
             ] as const).map(([key, label, hint]) => (
               <label
@@ -451,7 +451,7 @@ export default function ReviewHome() {
               <input type="checkbox" checked={sequential} onChange={(e) => setSequential(e.target.checked)} className="mt-1 size-5 shrink-0" />
               <span>
                 <span className="font-semibold">Làm lần lượt từng chặng</span>
-                <span className="block text-muted">Chặng sau mở khi chặng trước đạt; em nộp 2 lượt chưa đạt vẫn được qua để không kẹt.</span>
+                <span className="block text-muted">Chặng sau mở khi chặng trước đạt; học sinh nộp 2 lượt chưa đạt vẫn được qua để không kẹt.</span>
               </span>
             </label>
           </div>

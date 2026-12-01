@@ -142,16 +142,16 @@ export default function StudentNoteFab({
   return (
     <div className="student-note-float">
       {!open && (
-        <button type="button" className="student-note-fab" onClick={openBox} aria-label="Ghi chú của em cho bài này">
+        <button type="button" className="student-note-fab" onClick={openBox} aria-label="Ghi chú của tôi cho bài này">
           <NotebookPen size={18} aria-hidden />
           <span>Ghi chú</span>
         </button>
       )}
       {open && (
-        <section className="student-note" role="dialog" aria-label="Ghi chú của em">
+        <section className="student-note" role="dialog" aria-label="Ghi chú của tôi">
           <header className="student-note-head">
             <p>
-              <strong>Ghi chú của em</strong>
+              <strong>Ghi chú của tôi</strong>
               <span>{target.heading ? `Ở mục: ${target.heading}` : ""}</span>
             </p>
             <button type="button" onClick={() => setOpen(false)} aria-label="Đóng ghi chú">
@@ -159,7 +159,7 @@ export default function StudentNoteFab({
             </button>
           </header>
           <label className="student-note-label" htmlFor="student-note-body">
-            Em còn chưa chắc ở…
+            Phần còn chưa chắc…
           </label>
           <textarea
             id="student-note-body"
@@ -170,7 +170,7 @@ export default function StudentNoteFab({
             placeholder="Viết ngắn thôi, một dòng cũng được"
           />
           <p className="student-note-status" role="status">
-            {status || "Tự lưu khi em gõ; đăng nhập thì đổi máy vẫn còn."}
+            {status || "Tự lưu khi nhập; đăng nhập thì đổi máy vẫn còn."}
           </p>
           {others.length > 0 && (
             <ul className="student-note-others" aria-label="Ghi chú ở các mục khác">

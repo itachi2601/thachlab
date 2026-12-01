@@ -291,7 +291,7 @@ function FeedbackText({ fb }: { fb: NonNullable<Feedback> }) {
   const w = item.word;
   return (
     <div>
-      <p className="avcn-lt-fb-head">{ok ? "Đúng!" : item.retry >= 2 ? "Chưa đúng — ghi nhớ từ này nhé:" : "Chưa đúng. Câu này sẽ quay lại cuối lượt."}</p>
+      <p className="avcn-lt-fb-head">{ok ? "Đúng!" : item.retry >= 2 ? "Chưa đúng — ghi nhớ từ này:" : "Chưa đúng. Câu này sẽ quay lại cuối lượt."}</p>
       <p className="avcn-lt-fb-word">
         <strong lang="en">{w.term}</strong>
         {w.ipa && <span className="avcn-lt-ipa"> {w.ipa}</span>} = {w.vi}

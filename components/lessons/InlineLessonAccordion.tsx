@@ -322,7 +322,7 @@ export default function InlineLessonAccordion({
               {percent === 100 ? (
                 <div className="rounded-xl border border-emerald-400/20 bg-emerald-500/10 p-4 text-sm text-emerald-200">
                   <strong className="flex items-center gap-2"><Check size={17} /> Đã hoàn thành bài học</strong>
-                  <p className="mt-1 text-emerald-200/70">Em có thể thu gọn bài và chuyển sang bài tiếp theo.</p>
+                  <p className="mt-1 text-emerald-200/70">Có thể thu gọn bài và chuyển sang bài tiếp theo.</p>
                 </div>
               ) : nextIncompleteItem ? (
                 <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-blue-400/20 bg-blue-500/5 p-4">

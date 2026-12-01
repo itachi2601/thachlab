@@ -27,7 +27,7 @@ export default function StudySessionSummary({
           <SummaryItem icon={<CheckCircle2 size={16} />} value={String(summary.completed)} label="Mục vừa hoàn thành" />
           <SummaryItem icon={<Flag size={16} />} value={currentLesson ?? "Chưa mở bài"} label="Điểm dừng" compact />
         </div>
-        <p className="mt-4 text-sm text-ink">Tiến độ đã được lưu. Lần sau em có thể tiếp tục từ đúng bài này.</p>
+        <p className="mt-4 text-sm text-ink">Tiến độ đã được lưu. Lần sau có thể tiếp tục từ đúng bài này.</p>
         <button type="button" onClick={() => setSummary(null)} className="mt-3 text-xs font-semibold text-emerald-300 hover:underline">Tiếp tục học</button>
       </section>
     );

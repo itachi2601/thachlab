@@ -23,17 +23,17 @@ function MyAction({ stage, index, threshold }: { stage: MyStage; index: number; 
   if (state === "passed") {
     return (
       <div className="space-y-2">
-        <p className="text-lg font-bold text-ok">✓ Em đạt {m?.best_pct}%</p>
-        <p className="text-muted">Chờ giáo viên mở chặng tiếp theo. Em có thể xem lại câu sai trong mục Kết quả.</p>
-        <Link href="/lop-hoc/ket-qua/" className="inline-flex min-h-11 items-center font-semibold text-primary underline">Xem kết quả của em</Link>
+        <p className="text-lg font-bold text-ok">✓ Đạt {m?.best_pct}%</p>
+        <p className="text-muted">Chờ giáo viên mở chặng tiếp theo. Có thể xem lại câu sai trong mục Kết quả.</p>
+        <Link href="/lop-hoc/ket-qua/" className="inline-flex min-h-11 items-center font-semibold text-primary underline">Xem kết quả của tôi</Link>
       </div>
     );
   }
   if (state === "failed") {
     return (
       <div className="space-y-3">
-        <p className="text-lg font-bold text-warn">Em được {m?.best_pct}% — cần từ {threshold}% để qua chặng</p>
-        <p className="text-muted">Làm lại để đạt, điểm tốt nhất của em sẽ được tính.</p>
+        <p className="text-lg font-bold text-warn">Điểm {m?.best_pct}% — cần từ {threshold}% để qua chặng</p>
+        <p className="text-muted">Làm lại để đạt, điểm tốt nhất sẽ được tính.</p>
         <Link href={href} className={BTN}>Làm lại chặng {index + 1}</Link>
       </div>
     );
@@ -41,7 +41,7 @@ function MyAction({ stage, index, threshold }: { stage: MyStage; index: number; 
   if (state === "doing") {
     return (
       <div className="space-y-3">
-        <p className="font-semibold text-ink">Em đã trả lời {m?.answered}/{m?.total} câu</p>
+        <p className="font-semibold text-ink">Đã trả lời {m?.answered}/{m?.total} câu</p>
         <Bar value={m?.answered ?? 0} max={m?.total ?? 0} />
         <Link href={href} className={BTN}>Tiếp tục làm</Link>
       </div>
@@ -49,7 +49,7 @@ function MyAction({ stage, index, threshold }: { stage: MyStage; index: number; 
   }
   return (
     <div className="space-y-3">
-      <p className="text-ink">Em chưa mở đề của chặng này.</p>
+      <p className="text-ink">Chưa mở đề của chặng này.</p>
       <Link href={href} className={BTN}>Vào làm chặng {index + 1}</Link>
     </div>
   );
@@ -79,7 +79,7 @@ function HomeView({ data, finished }: { data: MyReviewState; finished: boolean }
         <h1 className="font-display text-xl font-bold text-ink sm:text-2xl">{data.title}</h1>
         {data.due_at && (
           <p className={`mt-1 ${overdue ? "font-semibold text-warn" : "text-muted"}`}>
-            {finished ? "Đã kết thúc" : overdue ? `Quá hạn từ ${dueText(data.due_at)} — em vẫn làm được, giáo viên sẽ thấy khi em nộp` : `Hạn nộp: ${dueText(data.due_at)}`}
+            {finished ? "Đã kết thúc" : overdue ? `Quá hạn từ ${dueText(data.due_at)} — vẫn làm được, giáo viên sẽ thấy khi nộp bài` : `Hạn nộp: ${dueText(data.due_at)}`}
           </p>
         )}
       </div>
@@ -89,8 +89,8 @@ function HomeView({ data, finished }: { data: MyReviewState; finished: boolean }
         return clip ? <ClipOnCard clip={clip} /> : null;
       })()}
 
-      <section className="space-y-2" aria-label="Tiến độ của em">
-        <p className="font-semibold text-ink">Em đã qua {passedCount}/{n} chặng</p>
+      <section className="space-y-2" aria-label="Tiến độ của tôi">
+        <p className="font-semibold text-ink">Đã qua {passedCount}/{n} chặng</p>
         <Bar value={passedCount} max={n} tone="ok" />
         <p className="text-sm text-muted">
           Đạt từ {data.threshold}% là qua chặng. Chưa đạt thì làm lại, điểm tốt nhất được tính.
@@ -125,7 +125,7 @@ function HomeView({ data, finished }: { data: MyReviewState; finished: boolean }
               </div>
               {state === "doing" && (
                 <div className="space-y-2">
-                  <p className="text-sm text-ink">Em đã trả lời {s.mine?.answered}/{s.mine?.total} câu</p>
+                  <p className="text-sm text-ink">Đã trả lời {s.mine?.answered}/{s.mine?.total} câu</p>
                   <Bar value={s.mine?.answered ?? 0} max={s.mine?.total ?? 0} />
                 </div>
               )}
@@ -134,7 +134,7 @@ function HomeView({ data, finished }: { data: MyReviewState; finished: boolean }
                   {s.open_at && Date.parse(s.open_at) > Date.parse(data.now)
                     ? `Mở lúc ${openText(s.open_at)}.`
                     : data.stages[i - 1]?.mine?.state === "failed" && data.stages[i - 1]?.mine?.tries === 1
-                      ? `Chặng ${i} em được ${data.stages[i - 1]?.mine?.best_pct ?? 0}%: làm lại đạt ${data.threshold}% hoặc nộp thêm 1 lượt để mở chặng này.`
+                      ? `Chặng ${i} đạt ${data.stages[i - 1]?.mine?.best_pct ?? 0}%: làm lại đạt ${data.threshold}% hoặc nộp thêm 1 lượt để mở chặng này.`
                       : `Làm chặng ${i} đạt ${data.threshold}% (hoặc nộp 2 lượt) để mở chặng này.`}
                 </p>
               ) : finished ? null : state === "passed" ? (
@@ -145,7 +145,7 @@ function HomeView({ data, finished }: { data: MyReviewState; finished: boolean }
                 </Link>
               )}
               {s.class_submitted != null && s.class_total ? (
-                <p className="text-xs text-muted">{s.class_submitted}/{s.class_total} bạn đã nộp chặng này</p>
+                <p className="text-xs text-muted">{s.class_submitted}/{s.class_total} HS đã nộp chặng này</p>
               ) : null}
             </li>
           );
@@ -181,13 +181,13 @@ export default function ReviewStudent() {
   const offline = Boolean(error) && data === undefined;
 
   if (data === undefined) {
-    return <p className="text-muted">{offline ? "Chưa kết nối được. Em thử tải lại trang." : "Đang tìm buổi ôn của lớp em…"}</p>;
+    return <p className="text-muted">{offline ? "Chưa kết nối được. Vui lòng tải lại trang." : "Đang tìm buổi ôn của lớp…"}</p>;
   }
   if (data === null) {
     return (
       <div className="rounded-2xl border border-line bg-panel p-6 text-center">
-        <p className="text-lg font-semibold text-ink">Lớp em chưa có buổi ôn nào đang diễn ra</p>
-        <p className="mt-1 text-muted">Khi giáo viên mở buổi ôn, trang này sẽ tự hiện chặng cho em.</p>
+        <p className="text-lg font-semibold text-ink">Lớp chưa có buổi ôn nào đang diễn ra</p>
+        <p className="mt-1 text-muted">Khi giáo viên mở buổi ôn, trang này sẽ tự hiện chặng.</p>
         <Link href="/lop-hoc/" className="mt-4 inline-flex min-h-11 items-center font-semibold text-primary underline">Về Lớp học</Link>
       </div>
     );
@@ -232,13 +232,13 @@ export default function ReviewStudent() {
       {finished ? (
         <section className="rounded-2xl border border-line bg-panel p-5">
           <p className="text-lg font-bold text-ink">Buổi ôn đã kết thúc</p>
-          <p className="mt-1 text-muted">Cảm ơn em. Dưới đây là kết quả từng chặng của em.</p>
+          <p className="mt-1 text-muted">Dưới đây là kết quả từng chặng.</p>
         </section>
       ) : !stage ? (
         <>
           <section className="rounded-2xl border border-line bg-panel p-5">
             <p className="text-lg font-bold text-ink">Chờ giáo viên mở chặng 1</p>
-            <p className="mt-1 text-muted">Em giữ trang này mở, chặng sẽ tự hiện ra.</p>
+            <p className="mt-1 text-muted">Giữ trang này mở, chặng sẽ tự hiện ra.</p>
           </section>
           {waitClip && <ClipOnCard clip={waitClip} />}
         </>
@@ -253,7 +253,7 @@ export default function ReviewStudent() {
             {left > 0 ? clock(left) : <span className="text-2xl text-warn">Hết giờ chặng</span>}
           </p>
           {left <= 0 && (
-            <p className="text-muted">Em nộp bài đang làm dở rồi chờ giáo viên mở chặng tiếp theo.</p>
+            <p className="text-muted">Nộp bài đang làm dở rồi chờ giáo viên mở chặng tiếp theo.</p>
           )}
           <MyAction stage={stage} index={idx} threshold={data.threshold} />
         </section>
@@ -261,7 +261,7 @@ export default function ReviewStudent() {
 
       {data.class && !finished && stage && (
         <section aria-label="Cả lớp" className="space-y-2">
-          <p className="font-semibold text-ink">{data.class.submitted}/{data.class.total} bạn đã nộp chặng này</p>
+          <p className="font-semibold text-ink">{data.class.submitted}/{data.class.total} HS đã nộp chặng này</p>
           <Bar value={data.class.submitted} max={data.class.total} tone="ok" />
           <p className="text-sm text-muted">Đạt từ {data.threshold}% là qua chặng. Chưa đạt thì làm lại để đạt.</p>
         </section>
@@ -269,7 +269,7 @@ export default function ReviewStudent() {
 
       {(finished ? data.stages.map((s, i) => ({ s, i })) : earlier).length > 0 && (
         <section aria-label="Các chặng trước" className="space-y-2">
-          <h2 className="text-base font-bold text-ink">{finished ? "Kết quả của em" : "Các chặng trước"}</h2>
+          <h2 className="text-base font-bold text-ink">{finished ? "Kết quả của tôi" : "Các chặng trước"}</h2>
           <ul className="divide-y divide-line rounded-2xl border border-line bg-panel">
             {(finished ? data.stages.map((s, i) => ({ s, i })) : earlier).map(({ s, i }) => (
               <li key={i} className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-3">

@@ -20,7 +20,7 @@ export default function ContinueLearningCard({
       <div className="flex flex-wrap items-center gap-4">
         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary-soft text-primary"><BookOpen size={21} /></span>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold uppercase tracking-wider text-primary">Tiếp tục từ nơi em đã dừng</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-primary">Tiếp tục từ nơi đã dừng</p>
           <h3 className="mt-1 truncate font-display font-bold text-ink">{lessonTitle}</h3>
           <p className="mt-1 truncate text-xs text-muted">{chapterTitle}{percent !== null ? ` · ${percent}% hoàn thành` : ""}</p>
         </div>

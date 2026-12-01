@@ -18,11 +18,11 @@ type Mode = "loading" | "first" | "review" | "wait" | "maxed" | "off";
 type Result = { ok?: boolean; reason?: string; awarded?: number; correct?: number; total?: number; pct?: number };
 
 const REASON_TEXT: Record<string, string> = {
-  below_pass: "Chưa đủ 70% câu đúng ở lượt này nên chưa có RP. Em đọc lại phần giải thích rồi học tiếp nhé.",
-  too_fast: "Em trả lời nhanh hơn thời gian đọc bài, nên lần này chưa tính RP.",
-  capped: "Hôm nay hoặc tuần này em đã đạt trần RP bài lý thuyết.",
+  below_pass: "Chưa đủ 70% câu đúng ở lượt này nên chưa có RP. Đọc lại phần giải thích rồi học tiếp.",
+  too_fast: "Trả lời nhanh hơn thời gian đọc bài nên lần này chưa tính RP.",
+  capped: "Hôm nay hoặc tuần này đã đạt trần RP bài lý thuyết.",
   no_season: "Chưa có mùa xếp hạng đang mở nên chưa cộng RP.",
-  already: "Em đã nộp bài này rồi, lượt đầu mới tính RP.",
+  already: "Bài này đã nộp, chỉ lượt đầu được tính RP.",
 };
 
 function fmtDay(iso: string): string {
@@ -112,9 +112,9 @@ export function TheoryRpHint({ rp }: { rp: RpState }) {
   const { mode, availableAt } = rp;
   let text = "";
   if (mode === "first") text = "Làm đúng từ 70% các câu tự kiểm tra trong bài để nhận RP. Mỗi bài tính một lần.";
-  else if (mode === "review") text = "Em đang học lại bài này: làm đúng từ 70% các câu tự kiểm tra để nhận RP ôn lại.";
+  else if (mode === "review") text = "Đang học lại bài này: làm đúng từ 70% các câu tự kiểm tra để nhận RP ôn lại.";
   else if (mode === "wait") text = `Học lại bài này từ ngày ${availableAt ? fmtDay(availableAt) : "sau"} sẽ nhận thêm RP ôn lại.`;
-  else if (mode === "maxed") text = "Em đã nhận đủ RP ôn lại của bài này trong mùa.";
+  else if (mode === "maxed") text = "Đã nhận đủ RP ôn lại của bài này trong mùa.";
   if (!text) return null;
   return <p className="mb-3 text-sm text-muted">{text}</p>;
 }

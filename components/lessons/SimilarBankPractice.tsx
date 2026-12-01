@@ -168,7 +168,7 @@ export default function SimilarBankPractice({
       {phase === "empty" && (
         <p className="text-sm text-ink" role="status">
           {error
-            ? "Chưa tải được bài tương tự, thử lại sau nhé."
+            ? "Chưa tải được bài tương tự, vui lòng thử lại sau."
             : seen.length > 0
               ? source === "chu_de"
                 ? "Đã hết câu cùng chủ đề trong ngân hàng."
@@ -216,7 +216,7 @@ export default function SimilarBankPractice({
               </div>
               {goRoi && stepTitles && onGoRoi && (
                 <div className="rounded-lg border border-line p-3" role="region" aria-label="Gỡ rối">
-                  <p className="mb-2 text-sm text-ink">Em tính đến bước nào thì kẹt? Chọn để mở lại đúng bước đó trong bài mẫu.</p>
+                  <p className="mb-2 text-sm text-ink">Kẹt ở bước nào? Chọn để mở lại đúng bước đó trong bài mẫu.</p>
                   <div className="grid gap-2">
                     {stepTitles.map((t, i) => (
                       <button

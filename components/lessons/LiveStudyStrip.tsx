@@ -38,7 +38,7 @@ export default function LiveStudyStrip({ className = "" }: { className?: string 
           <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ok opacity-60" />
           <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-ok" />
         </span>
-        {data.few ? "Vài bạn đang học cùng bạn" : `${data.total} bạn đang học cùng bạn`}
+        {data.few ? "Vài học sinh đang học cùng" : `${data.total} học sinh đang học cùng`}
       </p>
       {data.topics.length > 0 && (
         <ul className="mt-2 space-y-1">
@@ -46,7 +46,7 @@ export default function LiveStudyStrip({ className = "" }: { className?: string 
             <li key={t.lessonId}>
               <Link href={`/lop-hoc/bai?id=${t.lessonId}`} className="flex min-h-11 items-center justify-between gap-3 rounded-lg px-1 text-sm text-muted hover:text-ink">
                 <span className="min-w-0 truncate">{t.title}</span>
-                <span className="shrink-0 text-xs">{t.n} bạn</span>
+                <span className="shrink-0 text-xs">{t.n} HS</span>
               </Link>
             </li>
           ))}

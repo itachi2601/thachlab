@@ -99,14 +99,14 @@ export default function CncGradesSheet() {
       <div className="mx-auto w-full max-w-[680px] px-4 py-6">
         <Link href="/lop-hoc/cnc" className="lesson-link min-h-[44px]">← Về lớp CNC</Link>
         <h1 className="mt-2 text-2xl font-bold" style={{ color: "var(--cnc-title)" }}>Bảng điểm CNC</h1>
-        <p className="mt-1 text-base" style={{ color: "var(--cnc-muted)" }}>Học phần có 2 điểm: Tiện và Phay. Chỉ mình em xem được trang này.</p>
+        <p className="mt-1 text-base" style={{ color: "var(--cnc-muted)" }}>Học phần có 2 điểm: Tiện và Phay. Trang chỉ hiển thị điểm của tài khoản đang đăng nhập.</p>
         <div className="mt-4 grid gap-4">
           {loading ? (
             <p style={{ color: "var(--cnc-muted)" }}>Đang tải…</p>
           ) : !session ? (
             <a className="lesson-btn" href={`/dang-nhap?next=${encodeURIComponent(here)}&lop=cnc`}>Đăng nhập để xem điểm</a>
           ) : error ? (
-            <p style={{ color: "var(--cnc-bad)" }}>Chưa tải được điểm. Em tải lại trang giúp thầy nhé.</p>
+            <p style={{ color: "var(--cnc-bad)" }}>Chưa tải được điểm. Vui lòng tải lại trang.</p>
           ) : grades === null ? (
             <p style={{ color: "var(--cnc-muted)" }}>Đang tải…</p>
           ) : (

@@ -49,7 +49,7 @@ export default function CrossCheckChecklist({ machine, lessonId, courseId }: { m
       .catch((cause) => { setSessions([]); setLoadError(cause instanceof Error ? cause.message : "Không tải được phiên chấm."); });
     classmatesRequest
       .then(setClassmates)
-      .catch((cause) => { setClassmates([]); setLoadError(cause instanceof Error ? cause.message : "Không tải được danh sách bạn học."); });
+      .catch((cause) => { setClassmates([]); setLoadError(cause instanceof Error ? cause.message : "Không tải được danh sách sinh viên."); });
   }, [courseId, lessonId]);
   useEffect(() => { load(); }, [load]);
   useEffect(()=>{const timer=window.setInterval(()=>setNow(Date.now()),1000);return()=>window.clearInterval(timer)},[]);
@@ -107,8 +107,8 @@ export default function CrossCheckChecklist({ machine, lessonId, courseId }: { m
       <div className="cnc-checklist-locked">
         <UserRound size={19} />
         <div>
-          <strong>Không có bạn học nào để chọn</strong>
-          <p>Không tìm thấy bạn học nào khác đang hoạt động (trạng thái “active”) trong khóa học này. Kiểm tra lại danh sách ghi danh của khóa học hoặc bấm làm mới.</p>
+          <strong>Không có sinh viên nào để chọn</strong>
+          <p>Không tìm thấy sinh viên nào khác đang hoạt động (trạng thái “active”) trong khóa học này. Kiểm tra lại danh sách ghi danh của khóa học hoặc bấm làm mới.</p>
         </div>
         <button type="button" onClick={load} className="cnc-checklist-refresh"><RefreshCw size={15} /> Làm mới</button>
       </div>
@@ -116,12 +116,12 @@ export default function CrossCheckChecklist({ machine, lessonId, courseId }: { m
       <label className="cnc-cross-check-picker">
         <span><UserRound size={16} /> Đang chấm cho</span>
         <select value={targetId} onChange={(event) => void chooseTarget(event.target.value)}>
-          <option value="">— Chọn bạn học —</option>
+          <option value="">— Chọn sinh viên —</option>
           {classmates.map((item) => <option key={item.student_id} value={item.student_id}>{item.full_name} · {item.class_name}</option>)}
         </select>
       </label>
 
-      {!target && <p className="cnc-checklist-hint">Chọn 1 bạn học ở trên để bắt đầu chấm.</p>}
+      {!target && <p className="cnc-checklist-hint">Chọn 1 sinh viên ở trên để bắt đầu chấm.</p>}
     </>}
 
     {target && <>
@@ -138,7 +138,7 @@ export default function CrossCheckChecklist({ machine, lessonId, courseId }: { m
         </section>)}
       </div>
       <section className="cnc-zero-tolerance">
-        <header><AlertTriangle size={20} /><div><strong>Lỗi loại trực tiếp (Zero-tolerance)</strong><p>Xác nhận bạn học không vi phạm đầy đủ {zeroTolerance.length} điều kiện dưới đây.</p></div></header>
+        <header><AlertTriangle size={20} /><div><strong>Lỗi loại trực tiếp (Zero-tolerance)</strong><p>Xác nhận sinh viên được chấm không vi phạm đầy đủ {zeroTolerance.length} điều kiện dưới đây.</p></div></header>
         {zeroTolerance.map((item, index) => <label key={item}>
           <input type="checkbox" checked={Boolean(zeroToleranceClear[index])} onChange={(event) => setZeroToleranceClear((current) => ({ ...current, [index]: event.target.checked }))} />
           <i><Check size={13} /></i><span><b>{index + 1}</b>{item}</span>

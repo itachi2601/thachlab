@@ -6,7 +6,7 @@ import QuickPractice, { type QuickPracticeRequest } from "@/components/mastery/Q
 import { fetchMyWeakestTopics, type WeakTopic } from "@/services/mastery";
 
 /**
- * Hàng "Dành cho em" đầu trang Luyện tập (thầy chốt 8/10/2026): tối đa 3 kỹ năng yếu nhất của em, bấm là luyện nhanh 10 câu
+ * Hàng "Gợi ý luyện tập" đầu trang Luyện tập (thầy chốt 8/10/2026): tối đa 3 kỹ năng yếu nhất của em, bấm là luyện nhanh 10 câu
  * ngay tại trang. Cùng nguồn dữ liệu (get_my_weakest_topics) với thẻ "Hôm nay em làm gì" nên hai nơi không gợi hai việc khác nhau.
  * Không có dữ liệu / RPC lỗi → ẩn hẳn (N3); chế độ tự chọn bên dưới giữ nguyên.
  */
@@ -18,12 +18,12 @@ export default function ForYouRow() {
   }, []);
   if (items.length === 0) return null;
   return (
-    <section className="mt-5 rounded-2xl border border-white/10 bg-panel p-4" aria-label="Dành cho em">
+    <section className="mt-5 rounded-2xl border border-white/10 bg-panel p-4" aria-label="Gợi ý luyện tập">
       <h2 className="flex items-center gap-2 font-display font-bold text-white">
         <Target size={18} className="text-amber-300" aria-hidden />
-        Dành cho em
+        Gợi ý luyện tập
       </h2>
-      <p className="mt-1 text-[13px] text-slate-400">Những kỹ năng em đang cần luyện thêm, mỗi lần 10 câu, khoảng 5 phút.</p>
+      <p className="mt-1 text-[13px] text-slate-400">Những kỹ năng cần luyện thêm, mỗi lần 10 câu, khoảng 5 phút.</p>
       <ul className="mt-3 space-y-2">
         {items.map((t) => (
           <li key={t.topicId}>

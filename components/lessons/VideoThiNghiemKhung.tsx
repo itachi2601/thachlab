@@ -528,7 +528,7 @@ export default function VideoThiNghiemKhung({
   const chuaXem = t === 0 && reached === 0 && asking === null && chose === null && !boQua;
   const chiDan = (
     <p className="text-[15px] leading-snug text-ink" style={{ margin: "0 0 10px" }}>
-      Bấm ▶ xem video. Video tự dừng ở câu dự đoán để em đoán trước; các ô 🔒 mở dần khi video chạy tới.
+      Bấm ▶ xem video. Video tự dừng ở câu dự đoán để dự đoán trước; các ô 🔒 mở dần khi video chạy tới.
     </p>
   );
 
@@ -576,9 +576,9 @@ export default function VideoThiNghiemKhung({
       >
         {chu(o)}
         {i === duDoanIdx && chose !== null && (
-          <span className="mt-1 block text-[14px] font-semibold text-ink">Em đã chọn: {dd.chon[chose]}</span>
+          <span className="mt-1 block text-[14px] font-semibold text-ink">Đã chọn: {dd.chon[chose]}</span>
         )}
-        {i === duDoanIdx && boQua && <span className="mt-1 block text-[14px] text-muted">Em chưa đoán.</span>}
+        {i === duDoanIdx && boQua && <span className="mt-1 block text-[14px] text-muted">Chưa dự đoán.</span>}
       </p>
     );
   };

@@ -277,7 +277,7 @@ export default function RandomCallFab({
     <>
       {!open && (
         <div className={s.float}>
-          <button type="button" className={s.fab} onClick={() => setOpen(true)} title="Quay số gọi một em trả lời (G)">
+          <button type="button" className={s.fab} onClick={() => setOpen(true)} title="Quay số gọi một học sinh trả lời (G)">
             <Dices size={16} aria-hidden />
             <span>Gọi tên</span>
           </button>
@@ -322,7 +322,7 @@ export default function RandomCallFab({
               {loadError ? (
                 <p className={s.hint}>{loadError}</p>
               ) : !list ? (
-                <p className={s.hint}>Chưa có danh sách nào thầy được gọi.</p>
+                <p className={s.hint}>Chưa có danh sách nào để gọi.</p>
               ) : !roster ? (
                 <p className={s.hint}>Đang tải danh sách…</p>
               ) : roster.length === 0 ? (
@@ -333,19 +333,19 @@ export default function RandomCallFab({
                   <span>{shown.name}</span>
                 </div>
               ) : exhausted ? (
-                <p className={s.hint}>Đã gọi hết các em có mặt. Bấm “Buổi mới” để gọi lại từ đầu.</p>
+                <p className={s.hint}>Đã gọi hết học sinh có mặt. Bấm “Buổi mới” để gọi lại từ đầu.</p>
               ) : (
-                <p className={s.hint}>Bấm Quay (hoặc phím cách) để chọn một em.</p>
+                <p className={s.hint}>Bấm Quay (hoặc phím cách) để chọn một học sinh.</p>
               )}
             </div>
 
             <div className={s.actions}>
               <button type="button" className={s.spin} onClick={spin} disabled={spinning || pool.length === 0}>
-                <Dices size={22} aria-hidden /> {spinning ? "Đang quay…" : shown ? "Quay em khác" : "Quay"}
+                <Dices size={22} aria-hidden /> {spinning ? "Đang quay…" : shown ? "Quay học sinh khác" : "Quay"}
               </button>
               {shown && !spinning && (
-                <button type="button" className={s.ghost} onClick={markShownAbsent} title="Em này vắng — bỏ khỏi lượt quay">
-                  Em này vắng
+                <button type="button" className={s.ghost} onClick={markShownAbsent} title="Học sinh này vắng — bỏ khỏi lượt quay">
+                  Học sinh này vắng
                 </button>
               )}
             </div>
@@ -355,10 +355,10 @@ export default function RandomCallFab({
                 <div className={s.meta}>
                   <label className={s.toggle}>
                     <input type="checkbox" checked={noRepeat} onChange={(e) => setNoRepeat(e.target.checked)} />
-                    Không gọi lại em đã gọi trong buổi
+                    Không gọi lại học sinh đã gọi trong buổi
                   </label>
                   <span>
-                    Còn {pool.length}/{present.length} em · vắng {session.absent.length}
+                    Còn {pool.length}/{present.length} HS · vắng {session.absent.length}
                   </span>
                 </div>
 

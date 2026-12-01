@@ -340,14 +340,14 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
               {meta?.due_at
                 ? new Date(meta.due_at).toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit" })
                 : "—"}
-              {meta?.sequential ? " · làm lần lượt từng chặng" : ""}. Bấm từng chặng ở trên để xem em nào chưa làm và dạng cả lớp vướng.
+              {meta?.sequential ? " · làm lần lượt từng chặng" : ""}. Bấm từng chặng ở trên để xem học sinh nào chưa làm và dạng cả lớp vướng.
             </p>
             <Button variant="outline" onClick={() => setConfirmNext(n)} disabled={busy}>Kết thúc buổi</Button>
           </div>
         ) : idx < 0 ? (
           <div className="flex flex-wrap items-center gap-3">
             <p className="flex-1 basis-60 text-ink">
-              Chưa bắt đầu · {counts.total} em trong lớp. Học sinh vào <strong>Lớp học → Buổi ôn</strong> hoặc quét mã trên màn hình chiếu.
+              Chưa bắt đầu · {counts.total} HS trong lớp. Học sinh vào <strong>Lớp học → Buổi ôn</strong> hoặc quét mã trên màn hình chiếu.
             </p>
             <Button onClick={() => void go(0)} disabled={busy}>Bắt đầu chặng 1</Button>
           </div>
@@ -389,7 +389,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
           {reviewing && !homework && (
             <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-primary bg-primary-soft px-4 py-3">
               <p className="flex-1 basis-60 text-ink">
-                Đang xem lại <strong>Chặng {viewed + 1}</strong> — số liệu tính đến bây giờ, các em vẫn có thể nộp thêm.
+                Đang xem lại <strong>Chặng {viewed + 1}</strong> — số liệu tính đến bây giờ, học sinh vẫn có thể nộp thêm.
               </p>
               {sess.status !== "finished" && (
                 <Button variant="outline" onClick={() => setView(null)}>Về chặng {idx + 1} đang mở</Button>
@@ -423,7 +423,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
             </div>
             {!reviewing && counts.stalled > 0 && (
               <p className="text-sm font-semibold text-warn">
-                ● {counts.stalled} em đang làm nhưng đã {Math.round(STALL_SECS / 60)} phút chưa có đáp án mới — nên đến hỏi thăm.
+                ● {counts.stalled} HS đang làm nhưng đã {Math.round(STALL_SECS / 60)} phút chưa có đáp án mới — nên đến hỏi thăm.
               </p>
             )}
           </section>
@@ -431,7 +431,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
           {/* Từng em */}
           <section aria-label="Từng học sinh">
             {rows.length === 0 ? (
-              <p className="text-muted">Không có em nào ở nhóm này.</p>
+              <p className="text-muted">Không có học sinh nào ở nhóm này.</p>
             ) : (
               <ul className="divide-y divide-line rounded-2xl border border-line bg-panel">
                 {rows.map((s) => {
@@ -488,8 +488,8 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
               </ul>
             )}
             <p className="mt-2 text-xs text-muted">
-              “Đang sai” = lượt làm mới nhất của em vẫn sai câu đó; em làm lại đúng thì hết hiện.
-              {!reviewing && " Dấu “Hỏi thăm” chỉ lưu trên máy này, để trợ giảng không đến trùng một em."}
+              “Đang sai” = lượt làm mới nhất của học sinh vẫn sai câu đó; làm lại đúng thì hết hiện.
+              {!reviewing && " Dấu “Hỏi thăm” chỉ lưu trên máy này, để trợ giảng không đến trùng một học sinh."}
             </p>
           </section>
 
@@ -507,14 +507,14 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
                       <strong>{shortDang(d.label)}</strong>
                     </p>
                     <p className="text-sm text-muted">
-                      sai {d.pct}% ({d.wrong}/{d.total} lượt) · {d.students_wrong}/{d.students} em sai ít nhất một câu của dạng này
+                      sai {d.pct}% ({d.wrong}/{d.total} lượt) · {d.students_wrong}/{d.students} HS sai ít nhất một câu của dạng này
                       {d.pct >= 50 && <span className="ml-2 font-semibold text-warn">nên sửa chung</span>}
                     </p>
                     <div className="mt-2"><Bar value={d.pct} max={100} /></div>
                     {who && who.size > 0 && (
                       <>
                         <Toggle open={openKeys.has(key)} onClick={() => toggleKey(key)}>
-                          Xem {who.size} em đang sai dạng này
+                          Xem {who.size} HS đang sai dạng này
                         </Toggle>
                         {openKeys.has(key) && (
                           <NameChips items={[...who.entries()].map(([id, v]) => ({ id, name: v.name, note: `câu ${v.qs.join(", ")}` }))} />
@@ -532,7 +532,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
           <section aria-label="Câu sai nhiều nhất" className="space-y-3">
             <h2 className="text-lg font-bold text-ink">Câu sai nhiều nhất</h2>
             {board.wrongest.length === 0 ? (
-              <p className="text-sm text-muted">Chưa có câu nào bị sai — sẽ hiện khi có em nộp bài.</p>
+              <p className="text-sm text-muted">Chưa có câu nào bị sai — sẽ hiện khi có học sinh nộp bài.</p>
             ) : (
               <ul className="space-y-2">
                 {board.wrongest.slice(0, showAllQ ? board.wrongest.length : 5).map((q) => {
@@ -563,14 +563,14 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
                       {who && who.length > 0 ? (
                         <>
                           <Toggle open={openKeys.has(key)} onClick={() => toggleKey(key)}>
-                            Xem {who.length} em đang sai câu này
+                            Xem {who.length} HS đang sai câu này
                           </Toggle>
                           {openKeys.has(key) && (
                             <NameChips items={who.map((w) => ({ id: w.student_id, name: w.name, note: w.tries > 1 ? `lần ${w.tries}` : undefined }))} />
                           )}
                         </>
                       ) : (
-                        wrong && <p className="mt-1 text-sm text-muted">Các em từng sai câu này đã làm lại đúng.</p>
+                        wrong && <p className="mt-1 text-sm text-muted">Học sinh từng sai câu này đã làm lại đúng.</p>
                       )}
                     </li>
                   );
@@ -584,7 +584,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
                 aria-pressed={showAllQ}
                 className="inline-flex min-h-11 items-center rounded-full border border-line px-4 text-sm font-semibold text-ink hover:bg-surface-2"
               >
-                {showAllQ ? "Chỉ 5 câu sai nhiều nhất" : `Mọi câu có em sai (${board.wrongest.length})`}
+                {showAllQ ? "Chỉ 5 câu sai nhiều nhất" : `Mọi câu có học sinh sai (${board.wrongest.length})`}
               </button>
             )}
           </section>
@@ -594,7 +594,7 @@ export default function ReviewConsole({ sessionId }: { sessionId: number }) {
       <ConfirmDialog
         open={confirmNext !== null}
         title={last || homework ? "Kết thúc buổi ôn?" : `Mở chặng ${idx + 2}?`}
-        description={`Còn ${counts.doing} em đang làm dở. Các em vẫn nộp được bài đang làm, nhưng màn hình của lớp sẽ chuyển sang ${last || homework ? "kết thúc" : "chặng mới"}.`}
+        description={`Còn ${counts.doing} HS đang làm dở. Học sinh vẫn nộp được bài đang làm, nhưng màn hình của lớp sẽ chuyển sang ${last || homework ? "kết thúc" : "chặng mới"}.`}
         confirmLabel={last || homework ? "Kết thúc" : "Mở chặng mới"}
         onConfirm={() => confirmNext !== null && void go(confirmNext)}
         onCancel={() => setConfirmNext(null)}

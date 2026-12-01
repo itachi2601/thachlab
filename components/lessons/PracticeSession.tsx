@@ -104,7 +104,7 @@ function PracticeDoneView(props: ComponentProps<typeof PracticeDoneViewLazy>) {
     <LazyErrorBoundary
       fallback={
         <p className="rounded-2xl border border-line bg-panel p-5 text-sm text-muted">
-          Kết quả luyện tập của em đã được lưu, nhưng trang không hiện được phần xem lại (có thể
+          Kết quả luyện tập đã được lưu, nhưng trang không hiện được phần xem lại (có thể
           do mạng chập chờn). Thử tải lại trang.
         </p>
       }
@@ -307,13 +307,13 @@ export default function PracticeSession({
         if (next.moved) {
           writeLadderLevel(session.user.id, ladderScope, next.level);
           setLevelOverride(next.level);
-          setLadderNote(`🎉 Đạt ${Math.round(ratio * 100)}% — em được lên mức ${DIFFICULTY_LABELS[next.level]}!`);
+          setLadderNote(`🎉 Đạt ${Math.round(ratio * 100)}% — lên mức ${DIFFICULTY_LABELS[next.level]}!`);
         } else if (next.atTop) {
-          setLadderNote(`🏆 Đạt ${Math.round(ratio * 100)}% ở mức cao nhất (Khó) — em đã leo hết thang.`);
+          setLadderNote(`🏆 Đạt ${Math.round(ratio * 100)}% ở mức cao nhất (Khó) — đã đạt mức cao nhất.`);
         } else if (finalPicks.length < LADDER_MIN_QUESTIONS) {
           setLadderNote(`Phiên dưới ${LADDER_MIN_QUESTIONS} câu chưa tính để lên mức. Mức hiện tại: ${DIFFICULTY_LABELS[played]}.`);
         } else {
-          setLadderNote(`Đạt ${Math.round(LADDER_PASS_RATIO * 100)}% mới lên mức tiếp — em ở mức ${DIFFICULTY_LABELS[played]}, luyện thêm một phiên nữa nhé.`);
+          setLadderNote(`Đạt ${Math.round(LADDER_PASS_RATIO * 100)}% mới lên mức tiếp — đang ở mức ${DIFFICULTY_LABELS[played]}, luyện thêm một phiên nữa.`);
         }
       });
     },
@@ -507,7 +507,7 @@ export default function PracticeSession({
         </div>
 
         <fieldset>
-          <legend className="text-base font-bold text-ink">1. Em muốn luyện kiểu nào?</legend>
+          <legend className="text-base font-bold text-ink">1. Chọn kiểu luyện</legend>
           <div role="radiogroup" aria-label="Cách luyện" className="mt-2 grid gap-2 sm:grid-cols-2">
             {(
               [
@@ -577,7 +577,7 @@ export default function PracticeSession({
           <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-t border-line pt-3 text-sm text-ink">
             {ladderOn ? (
               <p>
-                Mức của em: <span className="font-bold text-ink">{DIFFICULTY_LABELS[level]}</span>
+                Mức hiện tại: <span className="font-bold text-ink">{DIFFICULTY_LABELS[level]}</span>
                 {" "}· đạt {Math.round(LADDER_PASS_RATIO * 100)}% thì lên mức.
               </p>
             ) : (
@@ -644,7 +644,7 @@ export default function PracticeSession({
           <>
             <p className="text-base font-semibold text-ink">Chưa chấm được bài.</p>
             <p className="mt-2 text-sm text-muted">
-              Bài làm của em vẫn được giữ trên trang này. Kiểm tra mạng rồi bấm Thử lại — đừng tắt hay tải lại trang.
+              Bài làm vẫn được giữ trên trang này. Kiểm tra mạng rồi bấm Thử lại — đừng tắt hay tải lại trang.
             </p>
             <button
               type="button"
