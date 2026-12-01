@@ -183,3 +183,10 @@ Trong lúc làm không viết tin nhắn tiến độ/"đang làm X"; làm im l�
 **Lô chờ duyệt → kèm link mở xem ngay** (thầy chốt 6/11/2026): mỗi mục một dòng `tên · link (URL Storage / trang /dev / file) · điều cần quyết`; link đã kiểm mở được.
 # Route mới cần đăng nhập phải có `layout.tsx` bọc `AuthedShell` (30/11/2026)
 Layout gốc không có AuthProvider; thiếu layout thì `useAuth()` rỗng → trang luôn báo "Em cần đăng nhập" dù đã đăng nhập, không gửi request Supabase nào. Chép `app/thong-bao/layout.tsx`.
+# Giọng văn chữ giao diện & thông báo hệ thống (thầy chốt 1/12/2026)
+Viết như văn bản hướng dẫn của trường (đối chiếu e-learning ĐH Cần Thơ, ĐH Luật TP.HCM, Khoa Tự động hoá Cao Thắng; web Khoa Cơ khí đã áp):
+ngôi thứ ba ("Học sinh…", "Giáo viên…", "Phụ huynh…") hoặc lược chủ ngữ; **không xưng "em"/"bạn"**, không "thầy" thay cho "giáo viên"; câu ngắn, chỉ dẫn; lịch sự bằng "Vui lòng…", "Liên hệ…"; thuật ngữ LMS quen (ghi danh, mã lớp, Khoá học của tôi, nộp bài, hạn nộp); không kể chuyện nội bộ ("đang được nối…", "đang đưa lên…", "sẽ có sớm") → "tạm thời chưa sẵn sàng", "thời gian mở sẽ được thông báo". "Của em" → "của tôi" (nhãn mục) hoặc bỏ.
+- "Em nhập sai quá nhiều lần. Chờ 15 phút…" → "Nhập sai quá số lần cho phép. Vui lòng thử lại sau 15 phút."
+- "Phần sinh hoạt lớp đang được đưa lên web khoa; giáo viên chủ nhiệm sẽ báo khi mở." → "Mục Sinh hoạt lớp tạm thời chưa sẵn sàng. Thời gian mở sẽ được thông báo."
+- "Mã lớp thầy cô đưa cho em" → "Mã lớp (do giáo viên cung cấp)"; "Chưa em nào nộp" → "Chưa có học sinh nộp bài".
+Áp cho chuỗi trong `app/`, `components/`, `lib/`, `features/`, `services/` và `raise exception` trong hàm CSDL (chỉ qua migration mới). **Không áp** (thầy quyết riêng): nội dung bài học/bài tập/lý thuyết, mô phỏng trong bài, prompt/giọng AI Tutor, lời nhắc trợ giảng giọng "thầy – con", blog/tin tức, nội dung lưu DB.
