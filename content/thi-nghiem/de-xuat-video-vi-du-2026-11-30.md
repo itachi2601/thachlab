@@ -12,7 +12,7 @@ Kết luận: **thí nghiệm Vật lí đã đủ clip**. Phần thiếu là h�
 nên dưới đây chỉ lọc những hộp mà hiện tượng **nhìn thấy được** và clip giúp hơn chữ. Thầy đánh `x` dòng duyệt.
 
 ## A. Gắn ngay clip có sẵn (không tốn gì)
-- [ ] L12 `l12-tu-truong-ngoai-sgk` · hộp "hai lá nhôm mỏng song song" chưa có `data-exp` → gắn `data-exp="tn-l12-luctu-06"` (clip "hai lá nhôm mang dòng điện" đã có).
+- [x] L12 `l12-tu-truong-ngoai-sgk` · hộp "hai lá nhôm mỏng song song" chưa có `data-exp` → gắn `data-exp="tn-l12-luctu-06"` (clip "hai lá nhôm mang dòng điện" đã có).
 
 ## B. Quay thật dễ (điện thoại, 10–20 s, đồ có sẵn) — 16 clip phủ 24 hộp
 | | Lớp · bài (lesson_id) | tn-id | Cảnh quay |
