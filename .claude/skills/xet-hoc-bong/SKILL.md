@@ -5,7 +5,7 @@ description: Xét học bổng cho sinh viên từ Google Sheet đơn đăng ký
 
 # Xét học bổng sinh viên (Cao Thắng)
 
-Việc tư vấn, không đụng schema thachlab. Dữ liệu định danh sinh viên chỉ đi qua Claude, không gửi dịch vụ ngoài. Làm lần đầu cho "Học bổng Công ty Linh Phong 2026" (30/11/2026, 42 hồ sơ).
+Việc tư vấn, không đụng schema thachlab. Dữ liệu định danh sinh viên chỉ đi qua Claude, không gửi dịch vụ ngoài. Làm lần đầu cho "Học bổng Công ty Linh Phong 2026" (30/11/2026, 42 hồ sơ, 14 suất).
 
 ## Quy trình
 
@@ -16,7 +16,13 @@ Việc tư vấn, không đụng schema thachlab. Dữ liệu định danh sinh 
 5. **Xếp hạng**; cùng điểm thì em có Hoàn cảnh cao hơn xếp trước (quỹ ưu tiên hỗ trợ khó khăn).
 6. **Báo cáo + xuất Excel** (mục dưới). Ghi vào Sheet chỉ khi tài khoản có quyền sửa và thầy bảo; nếu không thì giao file .xlsx, nói rõ Sheet chưa được ghi.
 
-## Thang chấm
+## Bước 0: bám thông báo của đợt (thầy chốt 1/12/2026)
+
+Trước khi chấm, **đọc Thông báo xét học bổng của đợt** (thầy thường để trong `~/Documents/CTTC/4 - Quản lý bộ môn/Học bổng sinh viên/`, kèm file xlsx tổng hợp). Tiêu chí chấm phải bám từng ý ở mục "Đối tượng và tiêu chí xét chọn"; ý nào có trong thông báo thì thành một tiêu chí có điểm, ý nào không có thì không chấm (bản đầu có "Khu vực" và "Động lực" nhưng thông báo không nhắc nên bỏ: khoảng cách xa gộp vào Hoàn cảnh, tối đa +2). Lấy **số suất và giá trị suất từ thông báo** (Linh Phong 2026: 14 suất × 5 triệu), không tự đặt. Điều kiện bắt buộc trong thông báo (chưa nhận học bổng năm nay, hồ sơ viết tay có chữ ký, chấp hành nội quy) là cổng loại/trừ điểm, không phải tiêu chí.
+
+Bộ trọng số bám thông báo Linh Phong 2026 (7 tiêu chí, thang 100): Hoàn cảnh 30 · Ý chí vượt khó 10 · Học tập 20 · Rèn luyện, nội quy 5 · Hoạt động học thuật, phong trào 15 · Rèn luyện chuyên môn, kỹ năng nghề 15 · Hồ sơ, minh chứng 5. Học tập quy đổi: ≥9.0→20; 8.5–8.99→18; 8.0–8.49→15; 7.5–7.99→12; 7.0–7.49→9; <7.0→6; tạm tính XS 16, Giỏi 13. Hồ sơ: đơn + bảng điểm đủ 2 (đơn đánh máy 1), giấy tờ hoàn cảnh +2, minh chứng thành tích +1. Chi tiết từng mức: tab "Cách chấm" của file Excel. Thang 6 tiêu chí ở dưới là bản tổng quát dùng khi thông báo không nêu ý nào cụ thể.
+
+## Thang chấm (tổng quát, 6 tiêu chí)
 
 | Tiêu chí | Tối đa | Cách chấm |
 |---|---|---|
@@ -68,6 +74,8 @@ Quy tắc con:
 Công thức chưa mở thử bằng Excel/Sheets thì nói thẳng "chưa kiểm". Đưa vào Sheet: File → Import → Insert new sheet(s).
 
 ## Nhật ký rút kinh nghiệm
+
+- 2026-12-01 · Chấm xong mới được thầy chỉ ra phải bám Thông báo: bản đầu tự đặt Khu vực/Động lực (thông báo không có), bỏ sót "hoạt động Khoa/Trường" và "huấn luyện kỹ năng nghề", và xếp top 16 trong khi thông báo ghi 14 suất → mở thông báo trước, lấy số suất và tiêu chí từ đó rồi mới chọn trọng số.
 
 - 2026-11-30 · Sheet gốc chỉ cho tài khoản kết nối quyền xem, ghi "Permission denied" → đừng hứa "thêm tab vào Sheet"; kiểm quyền (thử một lệnh ghi nhỏ) hoặc nói ngay sẽ giao .xlsx.
 - 2026-11-30 · Context bị nén giữa chừng làm mất lý do chấm của các em ngoài top 16 → lưu bảng điểm (tuple tên/6 điểm/cờ) ra file trong scratchpad ngay sau khi chấm, và viết lý giải từng em vào file luôn, đừng để trong lời giải thích.
