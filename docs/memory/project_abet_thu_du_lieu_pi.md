@@ -1,9 +1,11 @@
 ---
 name: project_abet_thu_du_lieu_pi
-description: Module ABET trên thachlab (link nộp điểm câu PI cho chủ PI + /quan-tri/abet); chặng 1 đã chạy DB 27/11, deploy 28/11/2026
+description: Module ABET đã CHUYỂN sang web Khoa (ck-caothang) 01/12/2026; thachlab chỉ còn trang /abet/nop chuyển hướng + bảng abet_* cũ để đối chiếu
 metadata:
   type: project
 ---
+
+**01/12/2026: chuyển sang repo ck-caothang** (`/quan-tri/abet`, `/abet/nop`, migration `20261201200000_abet_thu_du_lieu_pi`, script `npm run chuyen-abet` chép dữ liệu + giữ token). Bên thachlab đã gỡ trang điều phối, `lib/abet.ts`, `services/abet.ts`; `/abet/nop` chỉ chuyển hướng sang ck.thachlab.id.vn giữ nguyên `?ma=`. Bảng abet_* + bucket trong CSDL thachlab KHÔNG xoá tới khi thầy xác nhận dữ liệu bên khoa đủ. Việc ABET mới làm ở ck-caothang. Phần dưới là lịch sử.
 
 Thầy Thạch điều phối ABET ngành CĐ CNKT Cơ khí (Cao Thắng). Hồ sơ gốc: `~/Documents/CTTC/3 - ABET và Kiểm định/Hồ sơ gốc ABET MET/0-ABET MET/` (01 Assessment Plan … 04 Evaluation; `02. SO Attainment Data/<năm>/<SO>/<PI>/du-lieu|de-dap-an|bai-mau`). File Excel theo dõi cũ: `02…/_Mau/ABET-MET-theo-doi (…).xlsx`. Chu kì: 2025-2026 đo SO1, SO2, SO4; 2026-2027 đo SO3, SO5.
 
