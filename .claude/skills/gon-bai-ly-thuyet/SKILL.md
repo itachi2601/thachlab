@@ -70,3 +70,8 @@ Chạy trong tab terminal (Bash sandbox chặn supabase). Báo thầy: tên bài
 ## Nhật ký rút kinh nghiệm
 - 2026-12-02 · Hai bài mẫu đều có chú thích/hình/thí dụ lộ đáp án quiz (Ma sát Hình 2 "N = 19,4 N"; Hạt nhân Hình 2 Cu-65 → 36 neutron, thí dụ Al-27 = bài mẫu a) → bước 3 bắt buộc.
 - 2026-12-02 · `git pull` trong repo chính dừng vì thay đổi chưa commit của phiên khác → `--no-rebase --ff-only`, không stash.
+- 2026-12-02 · Lô 85 bài: `build_figs.py` nhiều bài ghi đè `content/thi-nghiem/tn-*.json` (mất khối video, ghi_chu) → sau mỗi lần dựng `git checkout HEAD -- content/thi-nghiem`, không commit thư mục đó.
+- 2026-12-02 · `build_preview.py` chỉ tách mục theo `<h3>` trơn; h3 có `data-tap` → ra 1 mục và xoá sec-* cũ → chạy trên bản tạm bỏ thuộc tính h3 (đừng sửa script dùng chung khi lô song song).
+- 2026-12-02 · `lint_do_dai.py` đếm cả trạng thái ẩn `.tl-sim__st` của mô phỏng (thực hành cảm ứng từ: 2.285 máy vs 2.115 thật) → đo lại bằng bản bỏ `st-*` ≠ st-0 trước khi cắt thêm.
+- 2026-12-02 · Lỗi hay gặp nhất khi soát (≈ 1/4 bài): ⚠/🔑/tiêu đề Bẫy đặt ngay trên câu hỏi nêu sẵn đáp án; hình có số kết quả đứng trước câu; 🎯 hỏi ý không có trong ô Tập → soát 3 điểm này trước khi gửi kiem-code.
+- 2026-12-02 · Điều phối lô lớn: worker Opus 4 bài/agent + kiem-code (sonnet) tự commit bài ĐẠT bằng `ci.sh` (mảng bash, `git add -A -- <bài>`); zsh không tách từ biến → đừng `git add $P`.
