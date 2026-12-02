@@ -13,6 +13,12 @@
   "congsuat.kwh_cong_to"
  ],
  "muc_tieu": "Thấy công tơ đo điện năng theo kWh; số tăng thêm khớp A = P·t với P tính bằng kW, t tính bằng giờ.",
+ "gia_thuyet": "Công tơ điện đếm điện năng (kWh) = công suất × thời gian bật, không đếm công suất (W).",
+ "du_doan_neu_dung": "Ấm 1000 W bật 30 phút làm công tơ tăng 0,5 số, nhiều hơn ấm 1800 W bật 10 phút (0,3 số).",
+ "khong_chung_minh": [
+  "Công tơ chỉ hiện tới 0,1 kWh nên không đọc được phần lẻ nhỏ hơn.",
+  "Chưa kiểm được ấm có chạy đúng 1000 W suốt 30 phút hay không."
+ ],
  "dung_cu": [
   {
    "ten": "Công tơ điện của gia đình (có ô số lẻ phần mười)",
@@ -95,7 +101,7 @@
     0.5
    ]
   ],
-  "ghi_chu": "Số liệu minh hoạ tính từ A = P·t, chưa phải số đọc thật."
+  "ghi_chu": "Số liệu minh hoạ tính từ A = P·t, chưa phải số đọc thật. Clip congto (dùng chung với tn-l11-nang-luong-dien-01): ấm này đặt cạnh ấm 1800 W bật 10 phút (1234,5 → 1234,8, số kho L11). Ca tự suy cho câu chốt clip: chỉ bật ấm 1800 W, công tơ tăng 1,5 kWh sau 1,5/1,8 h = 5/6 h = 50 phút."
  },
  "ket_qua_ky_vong": "Công tơ tăng 0,5 số trong 30 phút.",
  "hien_tuong_hay_sai": [
