@@ -18,7 +18,7 @@ Chỉ 4 mốc giờ, đều tròn giờ hoặc 17:30/19:30:
 | **Phụ đạo** (ca riêng) | T7, CN **16:00 – 18:00**, nhóm ≤4 em theo lời mời | cùng ca |
 
 - Lớp 10, 11 tan 19:30 (sớm hơn hiện tại 1h45′).
-- 12L1 không xuống 17:30 được: T4 đã có 10L4 lúc 17:30, mà 6 buổi chỉ có 5 tối nên phải có một tối hai ca. Giữ cả hai nhóm 12L1 ở 19:30 (giờ các em đang học) để quy tắc "lớp 12 tối 19:30" không bị lệch giữa hai nhóm.
+- **Thầy chốt 02/12/2026: giữ hai nhóm 12L1 riêng, lớp 12 học 19:30–21:30.** 12L1 không xuống 17:30 được: T4 đã có 10L4 lúc 17:30, mà 6 buổi chỉ có 5 tối nên phải có một tối hai ca. Giữ cả hai nhóm 12L1 ở 19:30 (giờ các em đang học) để quy tắc "lớp 12 tối 19:30" không bị lệch giữa hai nhóm.
 - Giờ ca theo khung thường gặp ở trung tâm TP.HCM (giả định, chưa có TKB giáo viên khác). HS tan trường ~17:00–17:15 tới 17:30 hơi sát — hỏi các em khi gửi lịch.
 
 ## Buổi của thầy (T2–T6)
