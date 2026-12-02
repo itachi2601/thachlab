@@ -36,8 +36,8 @@ b += arrow("f1", "r", 350, 147, 350, WY + 5, 2, "5 4") + arrow("f1", "r", 350, 1
 b += text(340, 140, "dây – đất (cột):", RED, 14, "end", "700") + text(340, 160, "U cỡ hàng trăm kV", RED, 14, "end", "700")
 b += text(428, 234, "cột nối đất: V = 0", "currentColor", 14, "end", "400")
 b += text(14, 78, "dây 500 kV", "currentColor", 14, "start", "400")
-fig1 = wrap("0 0 440 242", "Chim đậu trên dây 500 kV: hai chân cùng điện thế nên hiệu điện thế gần bằng 0; giữa dây và cột nối đất hiệu điện thế cỡ hàng trăm kV",
-            b, "Hình 1. Hai chân chim cùng trên một dây: hiệu điện thế giữa A và B gần bằng 0.<br>Nguy hiểm là chạm cùng lúc dây và cột (V = 0).")
+fig1 = wrap("0 0 440 242", "Chim đậu trên dây 500 kV, hai chân tại A và B; cột điện nối đất có điện thế 0",
+            b, "Hình 1. Chim đậu trên dây 500 kV, hai chân tại A và B.<br>Nguy hiểm là chạm cùng lúc dây và cột (V = 0).")
 fig1 = fig1.replace('<figure class="fig" data-tl="1">', '<figure class="fig" data-tl="1" data-exp="tn-l11-dien-the-03">')
 
 # ---- Hình 2: điện trường đều giữa hai bản, M, N, hai đường đi, hình chiếu d
