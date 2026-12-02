@@ -1,11 +1,11 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Giải thích vì sao pin "còn 1,5 V" vẫn không chạy nổi đồ chơi.</li>
-<li>Thiết kế phương án đo $\mathcal{E}$ và $r$: dụng cụ, sơ đồ, các bước, chỗ dễ sai.</li>
-<li>Từ bảng $(I, U)$ vẽ đồ thị, suy ra $\mathcal{E}$, $r$, viết kết quả kèm sai số.</li>
+<li>Vì sao pin "còn 1,5 V" vẫn không chạy nổi đồ chơi.</li>
+<li>Phương án đo $\mathcal{E}$ và $r$: dụng cụ, sơ đồ, các bước.</li>
+<li>Từ bảng $(I, U)$ suy ra $\mathcal{E}$, $r$ kèm sai số.</li>
 </ul>
-<p>Cuối bài em tự trả lời được <strong>6 câu ở các ô Chốt mục và mục Trả bài</strong>. Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~40 phút · 8 câu tự kiểm tra.</p>
+<p>Cuối bài em tự trả lời được <strong>6 câu ở các ô Chốt mục và mục Trả bài</strong>. Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~37 phút · 8 câu tự kiểm tra.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: pin "còn 1,5 V" mà xe không chạy</h3>
@@ -32,10 +32,9 @@
 <h3 data-tap="1.4">II. Cơ sở lý thuyết và phương án đo</h3>
 
 <h4 data-tap="1.4-5">1. Nhắc lại: $U = \mathcal{E} - Ir$ là một đường thẳng</h4>
-<p class="tl-claim">Đồ thị U theo I là đường thẳng dốc xuống.</p>
 <p><strong>🔑 Dốc xuống · cắt trục U tại $\mathcal{E}$ · hệ số góc $-r$</strong></p>
 
-<p>Bài 24 (Nguồn điện) đã có định luật Ohm toàn mạch. Mạch ngoài gồm điện trở $R_0$ đã biết nối tiếp biến trở $R_x$:</p>
+<p>Định luật Ohm toàn mạch (Bài 24), mạch ngoài gồm $R_0$ đã biết nối tiếp biến trở $R_x$:</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Đường thẳng $U$–$I$ của pin</p>
@@ -46,20 +45,13 @@
 <p class="tl-fx-cond">Hiệu điện thế hai cực pin</p>
 <p>$$U = I(R_0 + R_x) = \mathcal{E} - Ir$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$U$</span><span>hiệu điện thế hai cực pin, cũng là hai đầu mạch ngoài (V), vôn kế đọc</span></li>
+<li><span class="tl-sym">$U$</span><span>hiệu điện thế hai cực pin (V), vôn kế đọc</span></li>
 <li><span class="tl-sym">$I$</span><span>dòng mạch (A), ampe kế đọc</span></li>
-<li><span class="tl-sym">$\mathcal{E}$</span><span>suất điện động của pin (V)</span></li>
-<li><span class="tl-sym">$r$</span><span>điện trở trong của pin (Ω)</span></li>
-<li><span class="tl-sym">$R_0$</span><span>điện trở đã biết (Ω)</span></li>
-<li><span class="tl-sym">$R_x$</span><span>biến trở (Ω)</span></li>
+<li><span class="tl-sym">$\mathcal{E},\ r$</span><span>suất điện động (V), điện trở trong (Ω) của pin</span></li>
 </ul>
 </div>
 
-<ul>
-<li>Vẽ $U$ theo $I$: <strong>đường thẳng</strong> dốc xuống.</li>
-<li>Cắt trục $U$ ($I = 0$, mạch hở) tại $\mathcal{E}$.</li>
-<li>Hệ số góc $-r$: thêm $1$ A thì $U$ tụt thêm $r$ vôn.</li>
-</ul>
+<p>Hệ số góc $-r$: thêm $1$ A thì $U$ tụt thêm $r$ vôn.</p>
 
 <p>Hai điểm trên đường: $U_1 = \mathcal{E} - I_1 r$ và $U_2 = \mathcal{E} - I_2 r$. Trừ vế: $U_1 - U_2 = (I_2 - I_1)\,r$, nên:</p>
 
@@ -67,15 +59,11 @@
 <p class="tl-fx-name">Điện trở trong từ hai điểm trên đường thẳng</p>
 <p>$$r = \dfrac{U_1 - U_2}{I_2 - I_1}$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$r$</span><span>điện trở trong của pin (Ω)</span></li>
-<li><span class="tl-sym">$U_1,\ U_2$</span><span>hiệu điện thế hai cực ở hai điểm trên đường (V)</span></li>
-<li><span class="tl-sym">$I_1,\ I_2$</span><span>dòng điện tương ứng (A)</span></li>
+<li><span class="tl-sym">$(I_1, U_1),\ (I_2, U_2)$</span><span>hai điểm trên đường thẳng</span></li>
 </ul>
 </div>
 
 <p>Mẹo nhớ: <strong>"Vôn tụt chia ampe tăng"</strong>.</p>
-
-<p>⚠ Đừng lấy $U/I$ của một điểm: đó là điện trở mạch ngoài, không phải $r$.</p>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -92,11 +80,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Viết hệ thức giữa $U$ hai cực pin và $I$. Đồ thị $U$–$I$ có dạng gì?</summary>
-<p>$U = \mathcal{E} - Ir$ · đường thẳng dốc xuống · cắt trục $U$ tại $\mathcal{E}$ · hệ số góc $-r$.</p>
-</details>
+<p class="tl-chot-h">🎯 Đồ thị $U$–$I$ của pin có dạng gì? Đọc $\mathcal{E}$ và tính $r$ từ đồ thị thế nào?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 1·4 · đối chiếu 2 dòng</summary>
 <ul>
@@ -108,9 +92,9 @@
 
 <h4 data-tap="2.1-4">2. Phương án đo: dụng cụ và sơ đồ</h4>
 
-<p><strong>🔑 Biến trở đổi I · vôn kế đọc U · nhiều cặp · vẽ đường thẳng</strong></p>
+<p><strong>🔑 Biến trở đổi I · vôn kế đọc U · vẽ đường thẳng</strong></p>
 
-<p>Vẽ đường thẳng cần nhiều điểm $(I, U)$ của cùng một pin. Cách tạo nhiều $I$: <strong>đổi điện trở mạch ngoài</strong> bằng biến trở.</p>
+<p>Cần nhiều điểm $(I, U)$ của cùng một pin: <strong>đổi điện trở mạch ngoài</strong> bằng biến trở.</p>
 
 <ul>
 <li><strong>Nguồn cần đo:</strong> pin AA đã dùng (pin cũ) và một pin mới cùng loại để so sánh.</li>
@@ -126,11 +110,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Kể tên dụng cụ của phương án đo và vai trò từng thứ.</summary>
-<p>Pin (cần đo) · biến trở (đổi $I$) · $R_0$ (chống đoản mạch) · ampe kế nối tiếp (đọc $I$) · vôn kế song song pin (đọc $U$) · khoá K (chỉ đóng lúc đọc) · dây, bảng lắp mạch.</p>
-</details>
+<p class="tl-chot-h">🎯 Kể dụng cụ và cách mắc. Bỏ $R_0$ thì sao?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·1 + 2·2 · đối chiếu 2 dòng</summary>
 <ul>
@@ -142,15 +122,17 @@
 
 <h4 data-tap="3.1">3. Các bước đo và an toàn</h4>
 
-<p><strong>🔑 Đóng K · đọc nhanh · ngắt ngay · giảm Rx · lặp 6 lần</strong></p>
+<p><strong>🔑 Đóng K · đọc nhanh · ngắt ngay · giảm Rx</strong></p>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-do-sdd-pin-01">
 <p class="tl-label">🔬 Thí nghiệm đo: $\mathcal{E}$ và $r$ của pin cũ</p>
+<details class="tl-details tl-more"><summary>Xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> lắp mạch theo hình 2, kiểm tra cực đồng hồ, chọn đúng thang đo. Vặn biến trở về $R_x = 100\ \Omega$. Đóng K, đọc nhanh $U$ và $I$, ghi bảng, <strong>ngắt K ngay</strong>. Lặp lại với $R_x$ giảm dần: $20$; $10$; $5$; $2$; $0\ \Omega$ — tổng cộng 6 lần đo. Thay pin mới, làm lại 6 lần như vậy.</li>
 <li><strong>Quan sát:</strong> đọc cặp số ampe kế – vôn kế ở mỗi nấc $R_x$, ghi bảng; so mức $U$ tụt giữa hai nấc liền nhau, và so pin cũ với pin mới.</li>
 <li><strong>Rút ra:</strong> chấm các điểm $(I, U)$ rồi nhận xét hình dạng; giao trục $U$ cho $\mathcal{E}$, độ dốc cho $r$. So độ dốc của pin cũ và pin mới.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l11-do-sdd-pin-01-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-do-sdd-pin-01&quot;,&quot;ten&quot;:&quot;Pin cũ nối với biến trở, ampe kế và vôn kế&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-do-sdd-pin-01-20261127.mp4&quot;,&quot;tong_giay&quot;:49.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Pin có điện trở trong nên vôn kế ở hai cực tụt khi dòng tăng.&quot;,&quot;kiem&quot;:&quot;Giảm Rx thì vôn kế chỉ ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Giảm Rx từng nấc: 100, 20, 10, 5, 2, 0 Ω. Mỗi nấc vôn kế tụt đều hay không đều?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.7,&quot;chu&quot;:&quot;Pin cũ, biến trở Rx, điện trở R0 = 2 Ω, khoá K, ampe kế nối tiếp, vôn kế ở hai cực pin.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.7,&quot;chu&quot;:&quot;Rx giảm: I từ 0,014 tới 0,534 A, U từ 1,48 xuống 1,06 V; mỗi nấc U tụt 0,04 → 0,19 V, mạnh dần ở cuối.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.5,&quot;chu&quot;:&quot;Vẽ U theo I: sáu điểm gần một đường thẳng dốc xuống; kéo dài cắt trục U tại ℰ ≈ 1,50 V.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38,&quot;chu&quot;:&quot;Dòng lớn hơn 0,53 A thì các điểm còn thẳng hàng không?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.55,&quot;cau_hoi&quot;:&quot;Giảm Rx từng nấc: 100, 20, 10, 5, 2, 0 Ω. Số chỉ vôn kế ở hai cực pin tụt thế nào qua từng nấc?&quot;,&quot;chon&quot;:[&quot;A. Tụt đều, mỗi nấc như nhau&quot;,&quot;B. Tụt ít lúc đầu, mạnh ở các nấc cuối&quot;,&quot;C. Tụt mạnh lúc đầu, ít ở các nấc cuối&quot;,&quot;D. Không đổi, vẫn 1,50 V&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Mỗi nấc U tụt 0,04; 0,04; 0,05; 0,10; 0,19 V: Rx càng nhỏ dòng tăng càng mạnh, nên U tụt càng nhiều.&quot;,&quot;giai_thich_sai&quot;:&quot;Lấy U ở nấc trước trừ U ở nấc sau: 0,04; 0,04; 0,05; 0,10; 0,19 V. Các nấc cuối dòng tăng mạnh nên U tụt mạnh.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.8,&quot;cau_hoi&quot;:&quot;Vẫn pin cũ đó, thay R0 = 2 Ω bằng R0 = 5 Ω rồi đo lại 6 nấc. Đường U–I mới so với đường cũ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Thấp hơn, cùng độ dốc&quot;,&quot;B. Cùng điểm cắt trục U, dốc hơn&quot;,&quot;C. Trùng đường cũ, cùng độ dốc&quot;,&quot;D. Cao hơn, cùng độ dốc&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Đường U–I chỉ phụ thuộc pin: U = ℰ − Ir. Đổi R0 không đổi ℰ, r nên đường không dời xuống; chỉ dòng nhỏ đi, các điểm dồn về I ≤ 0,26 A.&quot;,&quot;Độ dốc là r của pin, không phải của mạch ngoài. R0 lớn hơn không làm pin có r lớn hơn: đường giữ nguyên độ dốc và trùng đường cũ, chỉ các điểm dồn về I ≤ 0,26 A.&quot;,&quot;Pin không đổi nên ℰ, r không đổi: U = ℰ − Ir vẫn là đường cũ, cùng độ dốc. R0 = 5 Ω chỉ làm dòng lớn nhất còn 1,50/(5,0 + 0,80) ≈ 0,26 A, các điểm dồn về phía I nhỏ.&quot;,&quot;Giao trục U là ℰ của pin, không phụ thuộc R0. Đường không dời lên; nó trùng đường cũ, chỉ các điểm dồn về phía I nhỏ.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-do-sdd-pin-01-20261127.webp&quot;}">
@@ -184,11 +166,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Nêu các bước đo. Vì sao cần nhiều cặp $(I, U)$?</summary>
-<p>Lắp mạch · chọn thang · $R_x = 100\ \Omega$ · đóng K, đọc $U$, $I$, ngắt K · giảm $R_x$, lặp lại · vẽ đồ thị · kéo dài cắt trục $U$ · hai điểm tính $r$ · ước lượng sai số. Nhiều cặp vì hai ẩn và mỗi số đo đều lệch; đường thẳng "đi gần nhất" bù trừ sai số.</p>
-</details>
+<p class="tl-chot-h">🎯 Nêu các bước đo cho pin cũ và pin mới.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
 <ul>
@@ -202,7 +180,7 @@
 
 <p><strong>🔑 Đọc bảng · nhận ra xu hướng · hỏi sai số từ đâu</strong></p>
 
-<p>Pin cũ, $R_0 = 2{,}0\ \Omega$. Vôn kế $\pm 0{,}01$ V, ampe kế $\pm 0{,}002$ A (lấy theo cấp chính xác của máy, lớn hơn chữ số cuối hiển thị $0{,}001$ A).</p>
+<p>Pin cũ, $R_0 = 2{,}0\ \Omega$. Vôn kế $\pm 0{,}01$ V, ampe kế $\pm 0{,}002$ A (theo cấp chính xác của máy).</p>
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -218,19 +196,16 @@
 </table>
 </div>
 
-<p>Nhìn bảng: $I$ tăng $0{,}52$ A thì $U$ tụt $0{,}42$ V. Ước nhanh $r \approx 0{,}42/0{,}52 \approx 0{,}8\ \Omega$.</p>
-
 <details class="tl-details tl-more">
 <summary>👀 Sai số đến từ đâu?</summary>
 <ul>
-<li><strong>Dụng cụ:</strong> vôn kế $\pm 0{,}01$ V, ampe kế $\pm 0{,}002$ A.</li>
-<li><strong>Điện trở tiếp xúc:</strong> chuôi cắm, dây nối giữa pin và chỗ kẹp vôn kế cộng thêm vào $r$ đo được (ra lớn hơn thật một chút).<br>Ampe kế không nằm giữa M, N (hai điểm vôn kế kẹp sát cực pin) nên điện trở của nó không cộng vào $r$.</li>
-<li><strong>Chuôi cắm, khoá K lỏng:</strong> số nhảy.</li>
-<li><strong>Đọc – ghi nhầm</strong> (mA với A, nhầm cột): bảng sai.</li>
-<li><strong>Thang đo quá lớn:</strong> mất chữ số lẻ.</li>
-<li><strong>Đóng K lâu:</strong> pin nóng, $\mathcal{E}$ và $r$ trôi giữa các lần đo.</li>
+<li><strong>Dụng cụ:</strong> vôn kế $\pm 0{,}01$ V, ampe kế $\pm 0{,}002$ A → tính $r$ từ hai điểm xa nhau.</li>
+<li><strong>Điện trở tiếp xúc:</strong> chuôi cắm, dây nối giữa pin và chỗ kẹp vôn kế cộng thêm vào $r$ đo được (ra lớn hơn thật một chút) → dây ngắn, kẹp vôn kế sát cực pin.<br>Ampe kế không nằm giữa M, N (hai điểm vôn kế kẹp sát cực pin) nên điện trở của nó không cộng vào $r$.</li>
+<li><strong>Chuôi cắm, khoá K lỏng:</strong> số nhảy → thay.</li>
+<li><strong>Đọc – ghi nhầm</strong> (mA với A, nhầm cột) → đọc lại đơn vị, ghi ngay vào đúng cột.</li>
+<li><strong>Thang đo quá lớn:</strong> mất chữ số lẻ → chọn thang 2 V, 2 A.</li>
+<li><strong>Đóng K lâu:</strong> pin nóng, $\mathcal{E}$ và $r$ trôi → đọc nhanh, ngắt ngay.</li>
 </ul>
-<p>Cách khắc phục từng nguyên nhân: ô Chốt mục cuối mục này.</p>
 </details>
 
 <p>Nếu chỉ dùng <strong>hai</strong> trong sáu điểm đo để tính $r$ (chưa vẽ đường), muốn sai số nhỏ nhất thì chọn hai điểm nào?</p>
@@ -258,15 +233,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Các nguyên nhân sai số và cách khắc phục?</summary>
-<p>Chuôi cắm, khoá K lỏng → thay.<br>
-Thang đo không hợp → chọn thang 2 V, 2 A.<br>
-Đóng K lâu, pin nóng → đọc nhanh, ngắt ngay.<br>
-Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, kẹp vôn kế sát cực pin.<br>
-Đọc – ghi nhầm → đọc lại đơn vị mA/A, ghi ngay vào đúng cột.</p>
-</details>
+<p class="tl-chot-h">🎯 Kể các nguồn sai số và hai cách giảm sai số chính.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 4·2 + 4·3 · đối chiếu 2 dòng</summary>
 <ul>
@@ -281,20 +248,8 @@ Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, k
 <div class="tl-trap">
 <h4>Bẫy 1: "Vôn kế đọc 1,5 V nên pin cấp 1,5 V"</h4>
 
-<p>Vôn kế lúc <strong>hở mạch</strong> đọc $\mathcal{E}$. Có tải, hai đầu pin chỉ còn $U = \mathcal{E} - Ir$.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>Mạch hở ($I = 0$)</th><th>Có tải ($I \gt 0$)</th></tr></thead>
-<tbody>
-<tr><td>Vôn kế đọc $\mathcal{E}$</td><td>Vôn kế đọc $U \lt \mathcal{E}$</td></tr>
-<tr><td>Không biết gì về $r$</td><td>$U$ tụt $Ir$: lộ ra $r$</td></tr>
-<tr><td>Pin cũ, pin mới đọc gần nhau</td><td>Pin cũ tụt nhiều hơn hẳn</td></tr>
-</tbody>
-</table>
-</div>
-
-<p>⚠ $Ir$ là phần mất ngay trong pin, tải chỉ nhận phần còn lại $U = \mathcal{E} - Ir$.</p>
+<p><strong>🔑 Hở mạch đọc $\mathcal{E}$ · có tải đọc $U$</strong></p>
+<p>Hở mạch, pin cũ và pin mới đọc gần nhau; có tải, pin cũ tụt nhiều hơn hẳn.</p>
 
 <p>Pin $\mathcal{E} = 1{,}50$ V, $r = 0{,}8\ \Omega$ nối động cơ kéo dòng $0{,}50$ A. Hiệu điện thế hai đầu động cơ là:</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl45-sure5" value="chac"> Chắc</label> <label><input type="radio" name="tl45-sure5" value="khong"> Không chắc</label></p>
@@ -311,18 +266,8 @@ Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, k
 <div class="tl-trap">
 <h4>Bẫy 2: mắc nhầm chỗ ampe kế và vôn kế</h4>
 
-<p>Ampe kế điện trở <strong>rất nhỏ</strong>, vôn kế điện trở <strong>rất lớn</strong>. Mắc ngược vai là hỏng ngay.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>Ampe kế</th><th>Vôn kế</th></tr></thead>
-<tbody>
-<tr><td>Nối tiếp, dòng chạy qua</td><td>Song song hai cực pin</td></tr>
-<tr><td>Điện trở rất nhỏ</td><td>Điện trở rất lớn</td></tr>
-<tr><td>Mắc song song pin: đoản mạch</td><td>Mắc nối tiếp: mạch gần như hở</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 Ampe kế nhỏ: nối tiếp · vôn kế lớn: song song</strong></p>
+<p>Ampe kế điện trở rất nhỏ, vôn kế điện trở rất lớn: mắc ngược vai là hỏng phép đo.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -341,19 +286,8 @@ Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, k
 <div class="tl-trap">
 <h4>Bẫy 3: lấy một cặp số rồi tính $r = U/I$</h4>
 
-<p>$U/I$ là điện trở <strong>mạch ngoài</strong> $R_0 + R_x$, không phải $r$. Muốn ra $r$ phải lấy $\mathcal{E} - U$ rồi mới chia cho $I$, hoặc dùng cặp số thứ hai.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>Phép tính</th><th>Ra đại lượng gì</th></tr></thead>
-<tbody>
-<tr><td>$U/I$ từ một cặp</td><td>$R_{\text{ngoài}} = R_0 + R_x$</td></tr>
-<tr><td>$\mathcal{E}/I$</td><td>$R_0 + R_x + r$ (toàn mạch, chưa tách được $r$)</td></tr>
-<tr><td>$(\mathcal{E} - U)/I$</td><td>$r$ (cần biết $\mathcal{E}$)</td></tr>
-<tr><td>$\dfrac{U_1 - U_2}{I_2 - I_1}$</td><td>$r$ (hai cặp, không cần $\mathcal{E}$)</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 Một cặp $(I, U)$ chưa đủ ra $r$</strong></p>
+<p>$U/I$ là điện trở <strong>mạch ngoài</strong> $R_0 + R_x$. Muốn ra $r$ phải lấy $(\mathcal{E} - U)/I$, hoặc dùng cặp số thứ hai.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -389,7 +323,6 @@ Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, k
 <p>b) Xác định $\mathcal{E}$ và $r$ của pin.</p>
 <p>c) Ước lượng sai số và viết kết quả dạng $\mathcal{E} = \ldots \pm \ldots$; $r = \ldots \pm \ldots$</p>
 </div>
-<!--FIG3-->
 
 <p>Mỗi cụm của đề: <strong>dữ liệu gì</strong>, <strong>kiến thức nào</strong>?</p>
 
@@ -414,6 +347,7 @@ Chuôi cắm, dây giữa pin và vôn kế có điện trở → dây ngắn, k
 $$r = \dfrac{U_A - U_B}{I_B - I_A}$$
 $$= \dfrac{1{,}50 - 1{,}09}{0{,}500 - 0} = 0{,}82\ \Omega$$</li>
 </ol>
+<!--FIG3-->
 </details>
 
 <details class="tl-details tl-more">
@@ -434,11 +368,14 @@ Cách bằng đồ thị (chặt hơn): quanh mỗi điểm vẽ hình chữ nh�
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-do-sdd-pin-02">
 <p class="tl-label">🔬 Lặp lại với pin mới</p>
+<p>Pin "hết" là do $\mathcal{E}$ giảm hay $r$ tăng?</p>
+<details class="tl-details tl-more"><summary>Xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> thay pin mới, giữ nguyên mạch và 6 giá trị $R_x$ ($100$ → $0\ \Omega$).</li>
 <li><strong>Quan sát:</strong> ghi 6 cặp $(I, U)$ (video bên dưới), chấm lên cùng đồ thị với pin cũ, so độ dốc hai đường.</li>
 <li><strong>Rút ra:</strong> so $\mathcal{E}$ và $r$ của pin cũ với pin mới: pin "hết" là do đại lượng nào?</li>
 </ol>
+</details>
 <details class="tl-details"><summary>Số đọc và rút ra (xem sau video)</summary>
 <p>6 cặp $(I, U)$: $(0{,}015;\ 1{,}58)$, $(0{,}073;\ 1{,}56)$, $(0{,}129;\ 1{,}55)$, $(0{,}217;\ 1{,}53)$, $(0{,}372;\ 1{,}49)$, $(0{,}701;\ 1{,}40)$. Đường thoải hơn hẳn.</p>
 <p>$\mathcal{E}$ gần nhau, $r$ khác nhau nhiều — pin "hết" là do $r$ tăng, không phải mất $\mathcal{E}$.</p>
@@ -453,7 +390,6 @@ Cách bằng đồ thị (chặt hơn): quanh mỗi điểm vẽ hình chữ nh�
 </div>
 
 
-<!--FIG4-->
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Điền bước còn thiếu</p>
@@ -466,6 +402,7 @@ Cách bằng đồ thị (chặt hơn): quanh mỗi điểm vẽ hình chữ nh�
 <details class="tl-details tl-more">
 <summary>Bấm xem bước 2 và 3</summary>
 <p>$r = \dfrac{1{,}58 - 1{,}45}{0{,}500} = 0{,}26\ \Omega$. Nhỏ hơn pin cũ hơn 3 lần. Với dòng $0{,}5$ A, pin mới chỉ tụt $0{,}13$ V, pin cũ tụt $0{,}41$ V: động cơ nhận $1{,}45$ V thay vì $1{,}09$ V nên chạy khoẻ.</p>
+<!--FIG4-->
 </details>
 </div>
 
@@ -485,11 +422,7 @@ Cách bằng đồ thị (chặt hơn): quanh mỗi điểm vẽ hình chữ nh�
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Công thức tính $r$ từ hai điểm trên đường thẳng?</summary>
-<p>$r = \dfrac{U_1 - U_2}{I_2 - I_1}$ · chọn hai điểm xa nhau · "vôn tụt chia ampe tăng".</p>
-</details>
+<p class="tl-chot-h">🎯 Từ đường thẳng $U$–$I$, đọc $\mathcal{E}$ và tính $r$ thế nào?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 5·2 · đối chiếu 2 dòng</summary>
 <ul>

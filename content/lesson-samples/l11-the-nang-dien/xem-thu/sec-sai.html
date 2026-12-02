@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,15 +1761,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Tính <strong>công của lực điện</strong> trong điện trường đều $A = qEd$, đặt đúng <strong>dấu của $q$ và $d$</strong>.</li>
-<li>Giải thích vì sao công của lực điện <strong>không phụ thuộc đường đi</strong>.</li>
-<li>Nêu ý nghĩa <strong>thế năng điện</strong>, biết <strong>chọn mốc</strong> và tính $W_M$.</li>
-<li>Dùng $A_{MN} = W_M - W_N$ để nối công, thế năng và động năng.</li>
+<li><strong>Công của lực điện</strong> $A = qEd$, đúng dấu $q$ và $d$.</li>
+<li><strong>Thế năng điện</strong>, chọn mốc, tính $W_M$.</li>
+<li>Nối công, thế năng, động năng: $A_{MN} = W_M - W_N$.</li>
 </ul>
-<p>Cuối bài em tự trả lời được <strong>6 câu ở mục Trả bài</strong>. Khoảng 18 phút với 1 câu dự đoán và 7 câu tự kiểm tra.</p>
+<p>Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~31 phút, gồm 1 câu dự đoán, 7 câu tự kiểm tra và 6 câu nhớ lại.</p>
 </div>
 
-<h3>I. Mở bài: hạt bụi bay vòng trong máy lọc không khí</h3>
+<h3 data-tap="1.2-3">I. Mở bài: hạt bụi bay vòng trong máy lọc không khí</h3>
 <p>Trong <strong>máy lọc không khí</strong>, đầu kim phóng điện làm hạt bụi mang điện âm, rồi tấm thu nối đất hút chúng về. Có hạt bay thẳng, có hạt lượn cong rồi mới bám vào.</p>
 <p>Hai hạt bụi giống hệt cùng rời đầu kim, cùng bám vào điểm N.</p>
 <figure class="fig" data-tl="1"><svg viewBox="0 0 440 234" role="img" aria-label="Máy lọc không khí: hai hạt bụi cùng rời đầu kim, cùng tới điểm N theo đường thẳng và đường cong"><rect x="20" y="104" width="62" height="22" rx="5" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2"/><rect x="40" y="126" width="14" height="34" rx="3" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2"/><line x1="82" y1="115" x2="95" y2="115" stroke="currentColor" stroke-width="4" opacity="1"/><text x="16" y="184" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">đầu kim</text><text x="16" y="94" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">hạt bụi (−)</text><rect x="340" y="40" width="44" height="150" rx="4" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2"/><text x="362" y="30" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">tấm thu</text><line x1="362" y1="190" x2="362" y2="206" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="348" y1="206" x2="376" y2="206" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="353" y1="211" x2="371" y2="211" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="358" y1="216" x2="366" y2="216" stroke="currentColor" stroke-width="2" opacity="1"/><text x="342" y="224" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">nối đất</text><line x1="95" y1="115" x2="333.02805204369855" y2="93.62605246954544" stroke="#f87171" stroke-width="2.5"/><path d="M323.0,89.0 L333.0,93.6 L324.0,100.0" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M95,115 Q200,250 335.3,98.2" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M324.9,101.7 L335.3,98.2 L333.1,109.0" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="95" cy="115" r="6" fill="#38bdf8"/><circle cx="340" cy="93" r="5" fill="currentColor"/><text x="336" y="79" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">N</text><text x="205" y="84" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">đường 1: bay thẳng</text><text x="190" y="206" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">đường 2: lượn cong, dài hơn</text></svg><figcaption>Hình 1. Hai hạt bụi mang điện âm cùng rời đầu kim, cùng bám vào điểm N: một hạt bay thẳng (đỏ), một hạt lượn cong (xanh).</figcaption></figure>
@@ -1532,15 +1785,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>II. Kiến thức: công của lực điện và thế năng điện</h3>
+<h3 data-tap="1.4">II. Kiến thức: công của lực điện và thế năng điện</h3>
 
-<h4>1. Công của lực điện trong điện trường đều</h4>
-<p class="tl-claim">Công bằng q nhân E nhân d, d có dấu.</p>
+<h4 data-tap="1.4">1. Công của lực điện trong điện trường đều</h4>
 <p><strong>🔑 $A = qEd$ · $d$ là hình chiếu · có dấu</strong></p>
-<ul>
-<li>Điện trường đều (giữa hai bản phẳng tích điện trái dấu): lực $\vec F = q\vec E$ không đổi.</li>
-<li>Công khi điện tích $q$ đi từ M đến N:</li>
-</ul>
+<p>Điện trường đều (giữa hai bản phẳng tích điện trái dấu): lực $\vec F = q\vec E$ không đổi.</p>
 <div class="tl-fx">
 <p class="tl-fx-name">Công của lực điện trong điện trường đều</p>
 <p>$$A_{MN} = qEd$$</p>
@@ -1551,12 +1800,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><span class="tl-sym">$d$</span><span>độ dài đại số <strong>hình chiếu của MN lên một đường sức</strong> (m)</span></li>
 </ul>
 </div>
-<ul>
-<li>$d \gt 0$: <span class="tl-term"><input type="checkbox" id="tl38-t1"><label for="tl38-t1">hình chiếu</label><span class="tl-def">bóng của đoạn MN khi chiếu vuông góc lên đường sức.</span></span> cùng chiều đường sức. $d \lt 0$: ngược chiều.</li>
-<li>MN vuông góc đường sức: $d = 0$, $A = 0$.</li>
-</ul>
+<p>$d \gt 0$: <span class="tl-term"><input type="checkbox" id="tl38-t1"><label for="tl38-t1">hình chiếu</label><span class="tl-def">bóng của đoạn MN khi chiếu vuông góc lên đường sức.</span></span> cùng chiều đường sức; $d \lt 0$: ngược chiều; vuông góc: $d = 0$.</p>
 <figure class="fig" data-tl="1" data-exp="tn-l11-the-nang-dien-02"><svg viewBox="0 0 440 262" role="img" aria-label="Điện trường đều giữa hai bản: ba đường đi từ M tới N cùng hình chiếu d lên đường sức"><line x1="30" y1="32" x2="410" y2="32" stroke="#f87171" stroke-width="5" opacity="1"/><line x1="30" y1="228" x2="410" y2="228" stroke="#38bdf8" stroke-width="5" opacity="1"/><text x="30" y="22" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">bản (+)</text><text x="30" y="252" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">bản (−)</text><g opacity=".7"><line x1="50" y1="42" x2="50" y2="216" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 4"/><path d="M56.0,205.6 L50.0,216.0 L44.0,205.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity=".7"><line x1="400" y1="42" x2="400" y2="216" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 4"/><path d="M406.0,205.6 L400.0,216.0 L394.0,205.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><text x="60" y="140" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">E</text><line x1="110" y1="80" x2="293.8055724433261" y2="176.73977497017165" stroke="#f87171" stroke-width="2.5"/><path d="M287.9,167.4 L293.8,176.7 L282.8,177.2" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="110" y1="80" x2="294.0" y2="80.0" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M284.5,74.5 L294.0,80.0 L284.5,85.5" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="300" y1="80" x2="300.0" y2="173.0" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="7 4"/><path d="M305.5,163.5 L300.0,173.0 L294.5,163.5" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M110,80 Q240,240 295.1,184.9" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="3 4"/><path d="M284.4,187.8 L295.1,184.9 L292.2,195.6" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="110" cy="80" r="5" fill="currentColor"/><circle cx="300" cy="80" r="4" fill="currentColor"/><circle cx="300" cy="180" r="5" fill="currentColor"/><text x="102" y="72" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">M</text><text x="302" y="70" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">P</text><text x="308" y="202" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">N</text><line x1="306" y1="80" x2="362" y2="80" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/><line x1="306" y1="180" x2="362" y2="180" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/><line x1="352" y1="130" x2="352" y2="83" stroke="#fb923c" stroke-width="2.2"/><path d="M347.3,91.2 L352.0,83.0 L356.7,91.2" fill="none" stroke="#fb923c" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="352" y1="130" x2="352" y2="177" stroke="#fb923c" stroke-width="2.2"/><path d="M356.7,168.8 L352.0,177.0 L347.3,168.8" fill="none" stroke="#fb923c" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="362" y="136" fill="#fb923c" font-size="16" font-weight="700" text-anchor="start">d</text></svg><figcaption>Hình 2. Ba đường từ M tới N: thẳng (đỏ), gấp khúc M → P → N (xanh), cong (lục). Cả ba có cùng hình chiếu d lên đường sức (cam), nên công của lực điện bằng nhau.</figcaption></figure>
-<p><strong>Ví dụ:</strong> proton ($q = 1{,}6\cdot10^{-19}$ C) đi đoạn MN dài 5 cm trong điện trường $E = 1000$ V/m. Hình chiếu lên đường sức dài 3 cm, cùng chiều: $A = 1{,}6\cdot10^{-19}\cdot1000\cdot0{,}03 = 4{,}8\cdot10^{-18}$ J.</p>
+<details class="tl-details tl-more">
+<summary>👀 Ví dụ tính: proton đi 5 cm, hình chiếu 3 cm</summary>
+<p>Proton ($q = 1{,}6\cdot10^{-19}$ C) đi đoạn MN dài 5 cm trong điện trường $E = 1000$ V/m. Hình chiếu lên đường sức dài 3 cm, cùng chiều: $A = 1{,}6\cdot10^{-19}\cdot1000\cdot0{,}03 = 4{,}8\cdot10^{-18}$ J.</p>
+</details>
 <div class="tl-nums">
 <details class="tl-num"><summary>Điện tích proton</summary><p>$+1{,}6\cdot10^{-19}\ \text{C}$</p></details>
 <details class="tl-num"><summary>Điện tích electron</summary><p>$-1{,}6\cdot10^{-19}\ \text{C}$</p></details>
@@ -1574,21 +1823,29 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>2. Công không phụ thuộc đường đi — lực thế</h4>
-<p class="tl-claim">Công chỉ phụ thuộc điểm đầu, điểm cuối.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Viết công thức công của lực điện trong điện trường đều. $d$ là gì, lấy dấu thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4, 2·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$A_{MN} = qEd$: $q$ lấy cả dấu.</li>
+<li>$d$: hình chiếu MN lên đường sức, có dấu (cùng chiều $+$, ngược chiều $-$); vuông góc thì $d = 0$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.2">2. Công không phụ thuộc đường đi — lực thế</h4>
 <p><strong>🔑 Chỉ phụ thuộc đầu – cuối · Vòng kín: $A = 0$ · Lực thế</strong></p>
 <ul>
-<li>Công của lực điện từ M đến N <strong>không phụ thuộc hình dạng đường đi</strong>, chỉ phụ thuộc vị trí M và N.</li>
 <li>Đúng cho <strong>mọi điện trường tĩnh</strong>, không riêng điện trường đều.</li>
-<li>Lực có tính chất này gọi là <strong>lực thế</strong>: trọng lực, lực đàn hồi, lực điện.</li>
-<li>Lực ma sát <strong>không</strong> phải lực thế: công của nó phụ thuộc quãng đường.</li>
-<li>Hệ quả: đi một <strong>vòng kín</strong> về chỗ cũ thì $A = 0$.</li>
+<li>Lực như vậy gọi là <strong>lực thế</strong> (trọng lực, lực đàn hồi, lực điện); ma sát thì không.</li>
 </ul>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-the-nang-dien-02">
 <p class="tl-label">🔬 Ví dụ: ba đường từ M tới N (Hình 2)</p>
 <ol class="tl-steps">
-<li><strong>Làm:</strong> tính công trên đường gấp khúc M → P → N. Đoạn MP vuông góc đường sức; đoạn PN dọc đường sức, dài đúng bằng $d$.</li>
-<li><strong>Quan sát:</strong> $A_{MP} = 0$, $A_{PN} = qEd$. Tổng $qEd$, đúng bằng đi thẳng MN.</li>
+<li><strong>Làm:</strong> đi gấp khúc M → P → N: MP vuông góc đường sức, PN dọc đường sức dài đúng $d$.</li>
+<li><strong>Quan sát:</strong> $A_{MP} = 0$, $A_{PN} = qEd$: bằng đi thẳng MN.</li>
 <li><strong>Rút ra:</strong> chỉ hình chiếu tổng cộng $d$ quyết định công.</li>
 </ol>
 </div>
@@ -1597,32 +1854,44 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Chia đường cong thành rất nhiều bậc thang nhỏ: bậc ngang (vuông góc đường sức) cho công bằng 0, bậc dọc cộng lại đúng bằng $d$. Nên đường cong cũng cho $A = qEd$.</p>
 </details>
 
-<h4>3. Thế năng điện</h4>
-<p class="tl-claim">Thế năng là công từ điểm đó tới mốc.</p>
-<p><strong>🔑 Khả năng sinh công · Phải chọn mốc · $W_M$ = công từ M tới mốc</strong></p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Công của lực điện phụ thuộc gì, không phụ thuộc gì? Kể các lực thế.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Công chỉ phụ thuộc điểm đầu, điểm cuối; không phụ thuộc đường đi; vòng kín $A = 0$.</li>
+<li>Lực thế: trọng lực, lực đàn hồi, lực điện (ma sát không phải).</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.3">3. Thế năng điện</h4>
+<p><strong>🔑 Phải chọn mốc · $W_M$ = công từ M tới mốc</strong></p>
 <ul>
 <li><strong>Thế năng điện</strong> của $q$ tại M: đặc trưng cho khả năng sinh công của điện trường khi đặt $q$ tại M.</li>
 <li>Số đo: $W_M$ = công của lực điện khi $q$ đi từ M tới <strong>điểm mốc</strong> thế năng.</li>
-<li>Điện trường đều: $W_M = qEd$, với $d$ là <strong>hình chiếu có dấu</strong> của đoạn từ M tới mốc lên đường sức. Mốc ở <strong>bản âm</strong> thì từ M về mốc là xuôi đường sức, nên $d \gt 0$ và bằng khoảng cách từ M tới bản âm.</li>
-<li>Điện trường bất kì, mốc ở <strong>vô cực</strong>: $W_M = A_{M\infty} = V_M\,q$ ($V_M$: điện thế tại M, học ở mục 6).</li>
-<li>Điện tích $q$ cách điện tích điểm $Q$ một đoạn $r$ (mốc vô cực): $W = k\dfrac{qQ}{r}$ với $k = 9\cdot10^9$ N·m²/C²<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>. Lấy cả dấu của $q$ và $Q$.</li>
 </ul>
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem thêm: điện trường bất kì · mẹo "qEd như mgh"</summary>
+<p>Điện trường bất kì, mốc ở vô cực: $W_M = A_{M\infty} = V_M\,q$ ($V_M$: điện thế tại M, xem mục 6).</p>
+<p>Mẹo <strong>"qEd như mgh"</strong>: $q$ giống khối lượng, $E$ giống $g$, $d$ giống độ cao tính từ mốc. Nhưng $m$ luôn dương còn $q$ có dấu: với $q \lt 0$, càng xa mốc thế năng càng âm.</p>
+</details>
 <div class="tl-fx">
 <p class="tl-fx-name">Thế năng điện của điện tích $q$ tại M</p>
 <p class="tl-fx-cond">Điện trường đều, mốc ở bản âm</p>
 <p>$$W_M = qEd$$</p>
 <p class="tl-fx-cond">Điện tích điểm $Q$, mốc ở vô cực</p>
-<p>$$W = k\dfrac{qQ}{r}$$</p>
+<p>$$W = k\dfrac{qQ}{r}$$<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup></p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$W_M,\ W$</span><span>thế năng điện của $q$ (J)</span></li>
 <li><span class="tl-sym">$q,\ Q$</span><span>điện tích (C), lấy cả dấu</span></li>
 <li><span class="tl-sym">$E$</span><span>cường độ điện trường đều (V/m)</span></li>
-<li><span class="tl-sym">$d$</span><span>hình chiếu có dấu của đoạn từ M tới mốc lên đường sức (m)</span></li>
+<li><span class="tl-sym">$d$</span><span>hình chiếu của đoạn từ M tới mốc lên đường sức (m); mốc bản âm thì $d \gt 0$, bằng khoảng cách M tới bản âm</span></li>
 <li><span class="tl-sym">$k$</span><span>$9\cdot10^9\ \text{N·m}^2/\text{C}^2$</span></li>
 <li><span class="tl-sym">$r$</span><span>khoảng cách giữa $q$ và $Q$ (m)</span></li>
 </ul>
 </div>
-<p>Mẹo <strong>"qEd như mgh"</strong>: $q$ giống khối lượng, $E$ giống $g$, $d$ giống độ cao tính từ mốc. Nhưng $m$ luôn dương còn $q$ có dấu: với $q \lt 0$, càng xa mốc thế năng càng âm.</p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 2.</strong> Chọn mốc thế năng ở bản âm. Một electron đặt cách bản âm 2 cm trong điện trường đều có thế năng điện:</p>
@@ -1636,25 +1905,43 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>4. Đo thử: thế năng tăng đều theo khoảng cách tới bản âm</h4>
-<p class="tl-claim">Với q dương, xa bản âm thì thế năng tăng đều.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Thế năng điện $W_M$ đo bằng gì? Viết công thức cho hai loại điện trường.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$W_M$ = công lực điện khi $q$ đi từ M tới mốc.</li>
+<li>Đều, mốc bản âm: $W_M = qEd$; điện tích điểm, mốc vô cực: $W = k\dfrac{qQ}{r}$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1">4. Đo thử: thế năng tăng đều theo khoảng cách tới bản âm</h4>
 <p><strong>🔑 Với $q \gt 0$: xa bản âm, thế năng lớn · tỉ lệ thuận</strong></p>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-the-nang-dien-01">
 <p class="tl-label">🔬 Thí nghiệm đo: khay nước muối, hai lá đồng</p>
+<p>Số chỉ vôn kế (cực âm nối lá âm) = thế năng của 1 C tại que đo, mốc ở lá âm. Thế năng phụ thuộc $x$ thế nào?</p>
+<details class="tl-details tl-more"><summary>Xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> khay nước muối loãng, hai lá đồng song song cách nhau $10{,}0$ cm, nối nguồn $6{,}0$ V. Cực âm vôn kế nối lá âm; que đo đặt tại $x = 2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ cm tính từ lá âm.</li>
-<li><strong>Quan sát:</strong> số chỉ tăng đều theo $x$; tỉ số $V/x$ gần như không đổi (bảng).</li>
-<li><strong>Rút ra:</strong> tạm nhận số chỉ vôn kế là công lực điện làm 1 C dương đi từ que đo về lá âm (mục 6 gọi là hiệu điện thế), tức thế năng của 1 C tại đó với mốc ở lá âm.<br>Thay $q = 1$ C, $d = x$ vào $W = qEd$ được $W = Ex$: tỉ lệ $x$, với $E \approx 60$ V/m.</li>
+<li><strong>Quan sát:</strong> ghi số chỉ ở mỗi $x$ (video bên dưới).</li>
+<li><strong>Rút ra:</strong> tạm nhận số chỉ vôn kế là công lực điện làm 1 C dương đi từ que đo về lá âm (mục 6 gọi là hiệu điện thế), tức thế năng của 1 C tại đó với mốc ở lá âm.</li>
 </ol>
+</details>
+<details class="tl-details" open><summary>Số đọc và rút ra (xem sau video)</summary>
+<p>Số chỉ tăng đều theo $x$; tỉ số $V/x$ gần như không đổi. Thay $q = 1$ C, $d = x$ vào $W = qEd$ được $W = Ex$: tỉ lệ $x$, với $E \approx 60$ V/m.</p>
+</details>
 </div>
 <!--video:tn-l11-the-nang-dien-01-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-the-nang-dien-01&quot;,&quot;ten&quot;:&quot;Khay nước muối, hai lá đồng: thế năng của 1 C ở mỗi điểm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261030-2.mp4&quot;,&quot;tong_giay&quot;:48.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Mốc ở lá âm: thế năng của 1 C tỉ lệ khoảng cách x tới lá âm, W = qEx.&quot;,&quot;kiem&quot;:&quot;Thế năng của 1 C đổi theo vị trí ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Đi từ lá âm sang lá dương, thế năng của 1 C thay đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.4,&quot;chu&quot;:&quot;Hai lá đồng cách 10,0 cm, nguồn 6,0 V. Vôn kế nối lá âm và que đo cách lá âm x.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.2,&quot;chu&quot;:&quot;Số chỉ tăng đều theo x: 1,18; 2,43; 3,57; 4,84 V.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.4,&quot;chu&quot;:&quot;Với 1 C, số vôn bằng số jun: thế năng tăng tỉ lệ x.\nE đều giữa hai lá: W = qEx, E ≈ 60 V/m.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.6,&quot;chu&quot;:&quot;Vùng gần mép lá chưa đo. Lực lên 1 C không đo trực tiếp.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10,&quot;cau_hoi&quot;:&quot;Đi từ lá âm sang lá dương, thế năng của 1 C (mốc ở lá âm)…&quot;,&quot;chon&quot;:[&quot;A. như nhau ở mọi điểm vì điện trường đều&quot;,&quot;B. tăng tỉ lệ với khoảng cách tới lá âm&quot;,&quot;C. giảm dần khi ra xa lá âm&quot;,&quot;D. lớn nhất ở chính giữa hai lá&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Số chỉ vôn kế là thế năng của 1 C (mốc ở lá âm): 1,18; 2,43; 3,57; 4,84 V ở x = 2; 4; 6; 8 cm, tỉ số V/x gần như không đổi quanh 60 V/m.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng ở đoạn kế: so số chỉ ở x = 2 cm với x = 8 cm. Điện trường đều là lực như nhau ở mọi điểm, không phải thế năng như nhau.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261030-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-the-nang-dien-01&quot;,&quot;ten&quot;:&quot;Khay nước muối, hai lá đồng: thế năng của 1 C ở mỗi điểm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261127.mp4&quot;,&quot;tong_giay&quot;:48.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Mốc ở lá âm: thế năng của 1 C tỉ lệ khoảng cách x tới lá âm, W = qEx.&quot;,&quot;kiem&quot;:&quot;Thế năng của 1 C đổi theo vị trí ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Đi từ lá âm sang lá dương, thế năng của 1 C thay đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.3,&quot;chu&quot;:&quot;Hai lá đồng cách 10 cm, nguồn 6,0 V.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.6,&quot;chu&quot;:&quot;x = 2; 4; 6; 8 cm: số chỉ 1,18; 2,43; 3,57; 4,84 V.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.3,&quot;chu&quot;:&quot;Với 1 C, số vôn bằng số jun: thế năng tăng tỉ lệ x.\nE đều giữa hai lá: W = qEx, E ≈ 60 V/m.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.7,&quot;chu&quot;:&quot;Que chỉ dời giữa hai lá: vùng sát mép lá chưa đo.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.7,&quot;cau_hoi&quot;:&quot;Đi từ lá âm sang lá dương, thế năng của 1 C (mốc ở lá âm)…&quot;,&quot;chon&quot;:[&quot;A. như nhau ở mọi điểm vì điện trường đều&quot;,&quot;B. tăng tỉ lệ với khoảng cách tới lá âm&quot;,&quot;C. giảm dần khi ra xa lá âm&quot;,&quot;D. lớn nhất ở chính giữa hai lá&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Số chỉ vôn kế là thế năng của 1 C (mốc ở lá âm): 1,18; 2,43; 3,57; 4,84 V ở x = 2; 4; 6; 8 cm, tỉ số V/x gần như không đổi quanh 60 V/m.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng ở đoạn kế: so số chỉ ở x = 2 cm với x = 8 cm. Điện trường đều là lực như nhau ở mọi điểm, không phải thế năng như nhau.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41.2,&quot;cau_hoi&quot;:&quot;Đổi mốc thế năng sang lá dương. Tại x = 2 cm (cách lá âm), thế năng của 1 C là…&quot;,&quot;chon&quot;:[&quot;A. +1,2 J&quot;,&quot;B. −4,8 J&quot;,&quot;C. +4,8 J&quot;,&quot;D. −1,2 J&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;1,18 J là thế năng khi mốc ở lá âm. Đổi mốc thì con số đổi theo.&quot;,&quot;Lá dương có W = 6,0 J khi mốc ở lá âm. Mốc mới ở lá dương: W = 1,18 − 6,0 ≈ −4,8 J.&quot;,&quot;Độ lớn đúng nhưng điểm x = 2 cm thấp hơn lá dương, nên W so với lá dương phải âm.&quot;,&quot;Đổi mốc là trừ đi thế năng của lá dương (6,0 J), không phải chỉ đổi dấu số 1,18 J.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261127.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 48 giây</p>
 <p class="tl-video-ten">Khay nước muối hai lá đồng</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261030-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261030-2.webp" controls preload="none" playsinline title="khay nước muối hai lá đồng" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-the-nang-dien-01-20261127.webp" controls preload="none" playsinline title="khay nước muối hai lá đồng" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Đi từ lá âm sang lá dương: thế năng của 1 C đổi thế nào?</p>
 </div>
 
+<details class="tl-details" open><summary>Bảng số liệu (xem sau video)</summary>
 <div class="table-scroll"><table class="tl-table">
 <thead><tr><th>$x$ (cm)</th><th>$V$ đo (V)</th><th>$V/x$ (V/m, $x$ đổi ra m)</th></tr></thead>
 <tbody>
@@ -1666,11 +1953,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table></div>
 <figure class="fig" data-tl="1" data-exp="tn-l11-the-nang-dien-01"><svg viewBox="0 0 440 250" role="img" aria-label="Đồ thị điện thế V theo khoảng cách x tới lá âm: bốn số đo nằm sát đường thẳng V = 0,60x"><line x1="50" y1="200" x2="425" y2="200" stroke="currentColor" stroke-width="1.6"/><path d="M415.5,194.5 L425.0,200.0 L415.5,205.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="50" y1="200" x2="50" y2="14" stroke="currentColor" stroke-width="1.6"/><path d="M44.5,23.5 L50.0,14.0 L55.5,23.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="50" y1="200" x2="50" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="50" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">0</text><line x1="122" y1="200" x2="122" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="122" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">2</text><line x1="194" y1="200" x2="194" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="194" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">4</text><line x1="266" y1="200" x2="266" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="266" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">6</text><line x1="338" y1="200" x2="338" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="338" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">8</text><line x1="410" y1="200" x2="410" y2="205" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="410" y="220" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">10</text><line x1="45" y1="200.0" x2="50" y2="200.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="41" y="205.0" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">0</text><line x1="45" y1="143.3" x2="50" y2="143.3" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="41" y="148.3" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">2</text><line x1="45" y1="86.7" x2="50" y2="86.7" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="41" y="91.7" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">4</text><line x1="45" y1="30.0" x2="50" y2="30.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="41" y="35.0" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">6</text><line x1="50" y1="200.0" x2="410" y2="30.0" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4" opacity="1"/><circle cx="122.0" cy="166.6" r="5" fill="#f87171"/><circle cx="194.0" cy="131.1" r="5" fill="#f87171"/><circle cx="266.0" cy="98.9" r="5" fill="#f87171"/><circle cx="338.0" cy="62.9" r="5" fill="#f87171"/><text x="425" y="188" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">x (cm)</text><text x="60" y="22" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">V (V)</text><line x1="80" y1="44" x2="104" y2="44" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4" opacity="1"/><text x="112" y="49" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">lý thuyết V = 0,60·x</text><circle cx="92" cy="68" r="5" fill="#f87171"/><text x="112" y="73" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">số đo</text><text x="50" y="240" fill="#38bdf8" font-size="14" font-weight="400" text-anchor="start">lá âm (x = 0)</text><text x="410" y="240" fill="#f87171" font-size="14" font-weight="400" text-anchor="end">lá dương (x = 10)</text></svg><figcaption>Hình 3. Bốn số đo (đỏ) nằm sát đường thẳng qua gốc: V tỉ lệ với x. Thế năng của q tại đó W = qV cũng tỉ lệ với x, đúng W = qEd.</figcaption></figure>
 <details class="tl-details tl-more">
-<summary>🤏 Câu hỏi về sai số: lý thuyết là $6{,}0/10{,}0 = 0{,}60$ V/cm, sao bảng lệch tới 2%?</summary>
+<summary>🤏 Lý thuyết $6{,}0/10{,}0 = 0{,}60$ V/cm, sao bảng lệch tới 2%?</summary>
 <p><strong>Đặt que lệch</strong> 1 mm: ở $x = 2$ cm đã sai 5%. <strong>Gần mép lá đồng</strong> điện trường không còn đều. <strong>Bọt khí</strong> bám điện cực làm hiệu điện thế giữa hai lá hơi khác 6,0 V. Mỗi tỉ số lệch dưới 2% so với trung bình $60$ V/m: vẫn kết luận $V$ tỉ lệ $x$.</p>
 </details>
-<h4>5. Công bằng độ giảm thế năng</h4>
-<p class="tl-claim">Công dương thì thế năng giảm.</p>
+</details>
+<h4 data-tap="3.2">5. Công bằng độ giảm thế năng</h4>
 <p><strong>🔑 $A$ = $W$ đầu − $W$ cuối · Công dương, thế năng giảm</strong></p>
 <div class="tl-fx">
 <p class="tl-fx-name">Công của lực điện và độ giảm thế năng</p>
@@ -1682,12 +1969,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </ul>
 </div>
 <ul>
-<li>$A \gt 0$: thế năng <strong>giảm</strong>. $A \lt 0$: thế năng <strong>tăng</strong>.</li>
 <li>Chỉ có lực điện: thế năng giảm bao nhiêu, động năng tăng bấy nhiêu.</li>
 <li>Từ nghỉ, chỉ có lực điện: điện tích tự đi theo hướng lực (proton xuôi, electron ngược đường sức) nên $A = qEd \gt 0$, và $A = \tfrac12 mv^2 \Rightarrow v = \sqrt{\dfrac{2A}{m}}$.</li>
 </ul>
-<p><strong>Ví dụ:</strong> ống tia X trong máy chụp X-quang răng. Electron rời <span class="tl-term"><input type="checkbox" id="tl38-t2"><label for="tl38-t2">catôt</label><span class="tl-def">cực âm của ống, nơi electron bay ra.</span></span> gần như đứng yên; thế năng điện giảm, động năng tăng, tốc độ đạt cỡ $10^8$ m/s<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup> rồi đập vào <span class="tl-term"><input type="checkbox" id="tl38-t3"><label for="tl38-t3">anôt</label><span class="tl-def">cực dương của ống, nơi electron đập vào.</span></span> tạo ra tia X.</p>
-<p>⚠ Đổi mốc thì từng giá trị $W$ đổi, nhưng hiệu $W_M - W_N$ thì không đổi.</p>
+<details class="tl-details tl-more">
+<summary>👀 Ví dụ đời sống: ống tia X trong máy chụp X-quang răng</summary>
+<p>Electron rời <span class="tl-term"><input type="checkbox" id="tl38-t2"><label for="tl38-t2">catôt</label><span class="tl-def">cực âm của ống, nơi electron bay ra.</span></span> gần như đứng yên; thế năng điện giảm, động năng tăng, tốc độ đạt cỡ $10^8$ m/s rồi đập vào <span class="tl-term"><input type="checkbox" id="tl38-t3"><label for="tl38-t3">anôt</label><span class="tl-def">cực dương của ống, nơi electron đập vào.</span></span> tạo ra tia X.</p>
+<p>Tốc độ này ứng với hiệu điện thế cỡ vài chục kV giữa catôt và anôt (30 kV cho $v \approx 1\cdot10^8$ m/s); ở tốc độ này công thức cổ điển đã lệch vài phần trăm.</p>
+</details>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Điện tích đi từ M đến N, lực điện sinh công $A_{MN} = +2$ mJ. Thế năng điện của nó:</p>
@@ -1701,30 +1990,36 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>6. Nối sang Bài 20: điện thế, hiệu điện thế</h4>
-<p class="tl-claim">Điện thế là thế năng trên mỗi culông.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Công liên hệ với thế năng thế nào? Thế năng giảm thì động năng ra sao?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$A_{MN} = W_M - W_N$: $A \gt 0$ thế năng giảm, $A \lt 0$ tăng.</li>
+<li>Chỉ có lực điện: thế năng giảm bao nhiêu, động năng tăng bấy nhiêu.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.3">6. Nối sang Bài 20: điện thế, hiệu điện thế</h4>
 <p><strong>🔑 $V = W/q$ · $U_{MN} = V_M - V_N$ · Xuôi đường sức, $V$ giảm</strong></p>
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem trước: điện thế, hiệu điện thế (học kĩ ở Bài 20)</summary>
 <ul>
 <li>Điện thế: $V_M = \dfrac{W_M}{q} = \dfrac{A_{M\infty}}{q}$ (V). Chỉ phụ thuộc vị trí M, không phụ thuộc $q$.</li>
 <li>Hiệu điện thế: $U_{MN} = V_M - V_N = \dfrac{A_{MN}}{q}$, nên $A_{MN} = qU_{MN}$.</li>
 <li>$\vec E$ hướng từ M đến N thì $U_{MN} \gt 0$: điện thế giảm theo chiều đường sức.</li>
 <li>Điện trường đều: $U = Ed$ ($d$: hình chiếu lên đường sức).</li>
 </ul>
+</details>
 
-<h3>III. Ba cái bẫy sập nhiều nhất</h3>
+<h3 data-tap="3.4">III. Ba cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: lấy $d$ là độ dài đường đi</h4>
 <p><strong>🔑 $d$ = hình chiếu · có dấu · vuông góc thì 0</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Đường đi</th><th>Nhầm</th><th>Đúng</th></tr></thead>
-<tbody>
-<tr><td>MN 5 cm, chiếu lên đường sức 3 cm</td><td>5 cm</td><td>$+3$ cm</td></tr>
-<tr><td>MN dài $s$, hợp với chiều đường sức góc $\alpha$</td><td>$s$ hoặc $s\sin\alpha$</td><td>$s\cos\alpha$</td></tr>
-<tr><td>4 cm vuông góc đường sức</td><td>4 cm</td><td>$0$</td></tr>
-<tr><td>2 cm ngược chiều đường sức</td><td>2 cm</td><td>$-2$ cm</td></tr>
-</tbody>
-</table></div>
+<p>Đi đoạn dài $s$ hợp với chiều đường sức góc $\alpha$: $d = s\cos\alpha$, không phải $s$ hay $s\sin\alpha$.</p>
 <p><strong>Câu 4.</strong> Điện trường đều $E = 2000$ V/m. Proton đi đoạn MN dài 5 cm, MN hợp với chiều đường sức góc $60^\circ$. Công của lực điện:</p>
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl38-q4conf" value="chac"> Chắc</label>
@@ -1742,76 +2037,42 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: bỏ dấu của điện tích</h4>
 <p><strong>🔑 Electron: lực ngược $\vec E$ · dấu $q$ đi theo công</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Đi xuôi đường sức</th><th>Proton</th><th>Electron</th></tr></thead>
-<tbody>
-<tr><td>Lực điện so với $\vec E$</td><td>Cùng chiều</td><td>Ngược chiều</td></tr>
-<tr><td>Dấu của công</td><td>$A \gt 0$</td><td>$A \lt 0$</td></tr>
-<tr><td>Thế năng</td><td>Giảm</td><td>Tăng</td></tr>
-</tbody>
-</table></div>
-</div>
-
+<p>Đi xuôi đường sức: proton có $A \gt 0$, thế năng giảm; electron có $A \lt 0$, thế năng tăng.</p>
 <details class="tl-details tl-more">
 <summary>💡 Mẹo nhớ dấu</summary>
 <p>Viết $q$ kèm dấu vào công thức trước, rồi mới xét $d$. Dấu của $A$ là tích hai dấu: cùng dấu thì dương, khác dấu thì âm.</p>
 </details>
+</div>
 
 <div class="tl-trap">
 <h4>Bẫy 3: tưởng thế năng có một giá trị "tuyệt đối"</h4>
-</div>
-
-<div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>🔑 $W$ đổi theo mốc · hiệu $W$ thì không</strong></p>
+<p>Mốc ở O: $W_M = 6$ mJ, $W_N = 2$ mJ. Dời mốc về N: $4$ mJ và $0$. Hiệu vẫn $4$ mJ.</p>
 <p><strong>Câu 5.</strong> Một bạn đổi mốc thế năng từ bản âm sang bản dương rồi tính lại cho electron đi từ M đến N. Đại lượng nào <strong>không đổi</strong>?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl38-q5" id="tl38-q5a"><label for="tl38-q5a" class="tl-opt tl-no">A. $W_M$</label>
-<input type="radio" name="tl38-q5" id="tl38-q5b"><label for="tl38-q5b" class="tl-opt tl-no">B. $W_N$</label>
-<input type="radio" name="tl38-q5" id="tl38-q5c"><label for="tl38-q5c" class="tl-opt tl-no">C. Cả $W_M$ và $W_N$</label>
-<input type="radio" name="tl38-q5" id="tl38-q5d"><label for="tl38-q5d" class="tl-opt tl-ok">D. $A_{MN} = W_M - W_N$</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đổi mốc thì mọi $W$ cùng cộng thêm một hằng số; hiệu hai thế năng, tức công $A_{MN}$, giữ nguyên.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A, B, C đều coi thế năng tại một điểm là cố định. Thế năng đo bằng công từ điểm đó <em>tới mốc</em>, nên đổi mốc thì $W_M$, $W_N$ đổi; chỉ hiệu của chúng không đổi.</p></div>
+<input type="radio" name="tl38-q5" id="tl38-q5b"><label for="tl38-q5b" class="tl-opt tl-ok">B. $W_M - W_N$</label>
+<input type="radio" name="tl38-q5" id="tl38-q5c"><label for="tl38-q5c" class="tl-opt tl-no">C. $W_M + W_N$</label>
+<input type="radio" name="tl38-q5" id="tl38-q5d"><label for="tl38-q5d" class="tl-opt tl-no">D. $W_N$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đổi mốc thì mọi $W$ cùng cộng thêm một hằng số; hiệu $W_M - W_N$, tức công $A_{MN}$, giữ nguyên.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A và D coi thế năng tại một điểm là cố định, nhưng thế năng đo bằng công từ điểm đó <em>tới mốc</em> nên đổi mốc thì $W_M$, $W_N$ đổi. C: tổng bị cộng thêm hai lần hằng số nên cũng đổi. Chỉ hiệu không đổi.</p></div>
 </div>
 </div>
-<p><strong>🔑 $W$ đổi theo mốc · hiệu $W$ thì không</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Mốc đặt ở</th><th>$W_M$; $W_N$</th><th>$W_M-W_N$</th></tr></thead>
-<tbody>
-<tr><td>Điểm O</td><td>$6$ mJ; $2$ mJ</td><td>$4$ mJ</td></tr>
-<tr><td>Điểm N</td><td>$4$ mJ; $0$</td><td>$4$ mJ</td></tr>
-</tbody>
-</table></div>
 
-<h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+<h3 data-tap="4.1">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
 <details class="tl-details tl-more">
-<summary>1. Công thức công của lực điện trong điện trường đều? $d$ là gì?</summary>
-<p>$A_{MN} = qEd$<br>$q$ có dấu.<br>$d$ = hình chiếu MN lên đường sức, có dấu.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>2. Công của lực điện phụ thuộc gì, không phụ thuộc gì?</summary>
-<p>Phụ thuộc điểm đầu, điểm cuối.<br>Không phụ thuộc đường đi.<br>Lực điện là lực thế.<br>Vòng kín: $A = 0$.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>3. Thế năng điện đặc trưng cho gì? Số đo bằng gì?</summary>
-<p>Khả năng sinh công của điện trường tại M.<br>Bằng công lực điện từ M tới mốc.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>4. Viết $W_M$ trong điện trường đều và trong điện trường điện tích điểm.</summary>
+<summary>1. Viết $W_M$ trong điện trường đều và trong điện trường điện tích điểm.</summary>
 <p>Đều, mốc bản âm: $W_M = qEd$.<br>Điện tích điểm, mốc vô cực: $W = k\dfrac{qQ}{r} = V_M q$.</p>
 </details>
 <details class="tl-details tl-more">
-<summary>5. Công liên hệ với thế năng thế nào? $A \gt 0$ thì thế năng ra sao?</summary>
-<p>$A_{MN} = W_M - W_N$<br>Công dương: thế năng giảm.<br>Công âm: thế năng tăng.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>6. Khi nào điện tích di chuyển mà lực điện vẫn không sinh công?</summary>
+<summary>2. Khi nào điện tích di chuyển mà lực điện vẫn không sinh công?</summary>
 <p>Đi vuông góc đường sức ($d = 0$).<br>Đi vòng kín về chỗ cũ.</p>
 </details>
 </div>
 
-<h3>V. Bài toán mẫu: đọc đề đến đâu, nghĩ kiến thức đến đó</h3>
+<h3 data-tap="4.3">V. Bài toán mẫu: đọc đề đến đâu, nghĩ kiến thức đến đó</h3>
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
 <p>Hai bản kim loại phẳng nằm ngang, song song, cách nhau 4 cm; bản trên tích điện dương, bản dưới âm. Điện trường giữa hai bản đều, $E = 2000$ V/m. Một electron ($q = -1{,}6\cdot10^{-19}$ C, $m = 9{,}1\cdot10^{-31}$ kg) đi từ M (cách bản âm 1 cm) sang ngang 3 cm tới P, rồi đi thẳng lên 2 cm tới N.</p>
@@ -1831,28 +2092,21 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><td>"rời M từ trạng thái nghỉ"</td><td>$v_0 = 0$</td><td>$A = \tfrac12 mv^2$</td></tr>
 </tbody>
 </table></div>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>MP vuông góc đường sức: $A_{MP} = 0$.</li>
-<li>PN ngược chiều đường sức, $d = -0{,}02$ m:<br>$A_{PN} = (-1{,}6\cdot10^{-19})\cdot2000\cdot(-0{,}02) = 6{,}4\cdot10^{-18}$ J.</li>
-<li>a) $A_{MPN} = 0 + 6{,}4\cdot10^{-18} = 6{,}4\cdot10^{-18}$ J.</li>
-<li>b) Từ M hay từ N đi xuống bản âm (mốc) đều xuôi đường sức nên $d \gt 0$: $d_M = +0{,}01$ m, $d_N = +0{,}03$ m.<br>$W_M = (-1{,}6\cdot10^{-19})\cdot2000\cdot0{,}01 = -3{,}2\cdot10^{-18}$ J.<br>$W_N = (-1{,}6\cdot10^{-19})\cdot2000\cdot0{,}03 = -9{,}6\cdot10^{-18}$ J.</li>
-<li>Kiểm lại: $W_M - W_N = -3{,}2\cdot10^{-18} + 9{,}6\cdot10^{-18} = 6{,}4\cdot10^{-18}$ J, khớp câu a.</li>
-<li>c) Electron từ nghỉ bị kéo thẳng lên, tới điểm ngay trên M, cùng độ cao với N (cách bản âm 3 cm). Hình chiếu từ M tới điểm đó cũng là $d = -0{,}02$ m nên công cũng bằng $6{,}4\cdot10^{-18}$ J:<br>$v = \sqrt{\dfrac{2A}{m}} = \sqrt{\dfrac{2\cdot6{,}4\cdot10^{-18}}{9{,}1\cdot10^{-31}}} \approx 3{,}75\cdot10^{6}$ m/s.</li>
-<li><strong>Kiểm tra kết quả:</strong> electron bị bản dương hút lên, đi lên thì lực cùng hướng đi, công phải dương ✓. Thế năng giảm, động năng tăng ✓. Tốc độ nhỏ hơn tốc độ ánh sáng rất nhiều ✓.</li>
-</ol>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Xác định chiều $\vec E$ từ bản dương sang bản âm, tách đường đi thành từng đoạn và xét góc giữa mỗi đoạn với đường sức trước khi tính $A = qEd$, giữ dấu của $q$ và $d$.</p>
 </details>
-<div class="tl-box tl-box--think tl-note">
-<p><strong>✍️ Điền bước còn thiếu</strong> — cùng hình, thay electron bằng <strong>proton</strong> ($q = +1{,}6\cdot10^{-19}$ C), đi M → P → N.</p>
-<ol class="tl-steps">
-<li>$A_{MP} = 0$ vì MP vuông góc đường sức.</li>
-<li><strong>Bước 2 (em điền):</strong> $d = \;?$ và $A_{PN} = \;?$ — gợi ý: proton đi lên, đường sức hướng xuống.</li>
-<li>Kết luận: thế năng của proton tăng hay giảm, bao nhiêu?</li>
-</ol>
-<details class="tl-details tl-more"><summary>Xem bước 2–3</summary>
-<p>$d = -0{,}02$ m; $A_{PN} = 1{,}6\cdot10^{-19}\cdot2000\cdot(-0{,}02) = -6{,}4\cdot10^{-18}$ J. Công âm nên thế năng proton <strong>tăng</strong> $6{,}4\cdot10^{-18}$ J: phải có lực khác đẩy nó đi ngược lực điện.</p>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $A_{MPN} = 6{,}4\cdot10^{-18}$ J (đoạn MP sinh công bằng 0)</p>
+<p>b) $W_M = -3{,}2\cdot10^{-18}$ J; $W_N = -9{,}6\cdot10^{-18}$ J</p>
+<p>c) $v \approx 3{,}75\cdot10^{6}$ m/s</p>
+<p>Tự kiểm: $W_M - W_N$ phải bằng đúng công ở câu a. Electron bị bản dương hút lên, đi lên thì công dương, thế năng giảm, động năng tăng.</p>
 </details>
+<p>Bí câu nào → xem Bài mẫu: <a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (a) · <a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (b) · <a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (c).</p>
 </div>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: đổi đường, đổi mốc</p>
@@ -1871,19 +2125,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Câu 7.</strong> Vẫn đề trên, nhưng chọn mốc thế năng ở <strong>bản dương</strong>. Thế năng của electron tại M là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl38-q7" id="tl38-q7a"><label for="tl38-q7a" class="tl-opt tl-no">A. $-3{,}2\cdot10^{-18}$ J</label>
-<input type="radio" name="tl38-q7" id="tl38-q7b"><label for="tl38-q7b" class="tl-opt tl-ok">B. $+9{,}6\cdot10^{-18}$ J</label>
+<input type="radio" name="tl38-q7" id="tl38-q7b"><label for="tl38-q7b" class="tl-opt tl-no">B. $+3{,}2\cdot10^{-18}$ J</label>
 <input type="radio" name="tl38-q7" id="tl38-q7c"><label for="tl38-q7c" class="tl-opt tl-no">C. $-9{,}6\cdot10^{-18}$ J</label>
-<input type="radio" name="tl38-q7" id="tl38-q7d"><label for="tl38-q7d" class="tl-opt tl-no">D. $+3{,}2\cdot10^{-18}$ J</label>
+<input type="radio" name="tl38-q7" id="tl38-q7d"><label for="tl38-q7d" class="tl-opt tl-ok">D. $+9{,}6\cdot10^{-18}$ J</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Từ M lên bản dương: đi 3 cm ngược đường sức, $d = -0{,}03$ m. $W_M = (-1{,}6\cdot10^{-19})\cdot2000\cdot(-0{,}03) = +9{,}6\cdot10^{-18}$ J.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A vẫn dùng mốc cũ ở bản âm. C lấy $d = +0{,}03$ m, quên rằng đi lên là ngược đường sức. D lấy 1 cm của mốc cũ nhưng gán dấu âm ($d = -0{,}01$ m) của hướng đi lên.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A vẫn dùng mốc cũ ở bản âm. C lấy $d = +0{,}03$ m, quên rằng đi lên là ngược đường sức. B lấy 1 cm của mốc cũ nhưng gán dấu âm ($d = -0{,}01$ m) của hướng đi lên.</p></div>
 </div>
 </div>
 
-<h3>VI. Thế năng điện trong đời sống</h3>
-<ul>
-<li><strong>Tia sét:</strong> giữa mây và đất có hiệu điện thế rất lớn; thế năng điện giảm, hoá thành nhiệt, ánh sáng và tiếng nổ.</li>
-<li><strong>Máy in laser, máy photocopy:</strong> bột mực tích điện bị hút vào đúng vùng ảnh trên trống nhờ chênh lệch điện thế.</li>
-</ul>
+<h3 data-tap="5.4">VI. Thế năng điện trong đời sống</h3>
+<p><strong>Tia sét:</strong> giữa mây và đất có hiệu điện thế rất lớn; thế năng điện giảm, hoá thành nhiệt, ánh sáng và tiếng nổ.</p>
+<details class="tl-details tl-more">
+<summary>👀 Ví dụ khác: máy in laser, máy photocopy</summary>
+<p>Bột mực tích điện bị hút vào đúng vùng ảnh trên trống nhờ chênh lệch điện thế.</p>
+</details>
 <details class="tl-details tl-more">
 <summary>⭐ Thử thách cơ bản: điện tích $5\ \mu$C đi một vòng kín. Công của lực điện?</summary>
 <p>$A = 0$: điểm đầu trùng điểm cuối, hình chiếu tổng cộng bằng 0.</p>
@@ -1893,28 +2148,21 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Chiếu lên chiều B → C: AB có $d = -5$ cm, BC có $d = +10$ cm, CA có $d = -5$ cm.<br>$A_{AB} = -3\cdot10^{-4}$ J<br>$A_{BC} = 6\cdot10^{-4}$ J<br>$A_{CA} = -3\cdot10^{-4}$ J<br>Tổng bằng 0: đúng tính chất vòng kín.</p>
 </details>
 <details class="tl-details tl-more">
-<summary>⭐⭐⭐ Thách đấu: nếu công lực điện phụ thuộc đường đi thì có chế được "máy chạy mãi" không?</summary>
+<summary>⭐⭐⭐ Thách đấu: công lực điện phụ thuộc đường đi thì chế được "máy chạy mãi" không?</summary>
 <p>Giả sử đi đường 1 từ M tới N lực điện sinh 5 J, quay về theo đường 2 chỉ tốn 3 J. Mỗi vòng dư 2 J mà không mất gì: trái định luật bảo toàn năng lượng. Vậy công lực điện phải không phụ thuộc đường đi, và mới định nghĩa được thế năng.</p>
 </details>
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Công lực điện:</strong> $A = qEd$ · $d$ là hình chiếu có dấu lên đường sức · không phụ thuộc đường đi.</li>
-<li><strong>Thế năng điện:</strong> $W_M$ = công từ M tới mốc · phải chọn mốc · $W = qEd$ khi mốc ở bản âm.</li>
-<li><strong>Liên hệ:</strong> $A_{MN} = W_M - W_N$ · công dương thì thế năng giảm.</li>
-<li><strong>Dấu:</strong> luôn lấy cả dấu của $q$ (electron: $q \lt 0$).</li>
-<li><strong>Năng lượng:</strong> chỉ có lực điện: thế năng giảm bao nhiêu, động năng tăng bấy nhiêu.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·2, 2·3, 3·2</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 
 <ol class="tl-fns">
 <li id="tl-fn-1">Đúng cho điện tích điểm đặt trong chân không (không khí coi như chân không); trong điện môi, mẫu số có thêm $\varepsilon$.</li>
-<li id="tl-fn-2">Ứng với hiệu điện thế cỡ vài chục kV giữa catôt và anôt (30 kV cho $v \approx 1\cdot10^8$ m/s); ở tốc độ này công thức cổ điển đã lệch vài phần trăm.</li>
 </ol>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>
