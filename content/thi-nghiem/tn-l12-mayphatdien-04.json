@@ -58,7 +58,7 @@
       "hệ số công suất cos_phi = 1",
       "bỏ qua hao phí do vầng quang điện và rò điện qua cách điện trên đường dây cao thế"
     ],
-    "ghi_chu": "Mô phỏng nên vẽ đường dây có điện trở R, cho kéo ba thanh trượt P, U, R và hiện ΔP, H theo thời gian thực; thêm đồ thị ΔP theo U dạng hypebol để thấy rõ quy luật nghịch với bình phương."
+    "ghi_chu": "Mô phỏng nên vẽ đường dây có điện trở R, cho kéo ba thanh trượt P, U, R và hiện ΔP, H theo thời gian thực; thêm đồ thị ΔP theo U dạng hypebol để thấy rõ quy luật nghịch với bình phương. Ca tự suy cho clip (vi_du, mô phỏng): R_dây = 10 Ω (2 cuộn × 5 Ω), đèn coi R = 12²/5 = 28,8 Ω không đổi, máy tăng áp 1:4 và hạ áp 4:1 lí tưởng. Không máy: I = 12/38,8 ≈ 0,31 A, U_đèn ≈ 8,9 V, sụt áp dây 3,1 V. Có máy: dây 48 V, tải quy đổi 460,8 Ω, I_dây ≈ 0,10 A, sụt áp dây 1,0 V, U_đèn ≈ 11,7 V. Câu chốt: R giữ nguyên, I 0,31 A → 0,10 A nên hao phí giảm (0,31/0,10)² ≈ 9,6 lần, gần 10 lần (0,96 W → 0,10 W; số chưa làm tròn 0,309/0,102 cho ≈ 9,2); không phải 16 = 4² vì công suất truyền đi không giữ nguyên (đèn sáng hơn)."
   },
   "so_lieu_mau": {
     "cot": ["U (V)", "I (A)", "ΔP (W)", "H (%)"],
@@ -71,6 +71,13 @@
     "ghi_chu": "Số liệu minh hoạ tính từ mô hình với P = 20 kW, R = 2 Ω, cos_phi = 1. Chú ý: từ 500 V lên 5000 V (tăng 10 lần), hao phí giảm từ 3200 W xuống 32 W, đúng 100 lần = 10²."
   },
   "ket_qua_ky_vong": "Đèn sáng yếu khi dây dài; trong bảng số liệu, hao phí giảm theo bình phương điện áp: tăng U lên k lần thì ΔP giảm k² lần, hiệu suất truyền tải tiến gần 100%.",
+  "gia_thuyet": "Hao phí trên dây do dòng điện qua điện trở dây; giảm dòng trên dây (bằng cách tăng điện áp truyền đi) thì dây toả nhiệt ít hơn và tải nhận được gần đủ điện áp.",
+  "du_doan_neu_dung": "Lắp máy tăng áp ở đầu dây và máy hạ áp ở cuối dây (cùng nguồn 12 V, cùng hai cuộn dây) thì dòng trên dây nhỏ đi, sụt áp trên dây giảm và đèn sáng gần bằng lúc nối dây ngắn.",
+  "khong_chung_minh": [
+    "Máy biến áp được coi là lí tưởng; máy thật cũng hao phí một phần (lõi thép, cuộn dây) nên đèn sáng kém hơn mô phỏng một chút.",
+    "Độ sáng đèn chỉ định tính; điện trở dây tóc thay đổi theo nhiệt độ nên số liệu chính xác phải đo U và I.",
+    "Quy luật ΔP giảm k² lần chỉ đúng khi công suất truyền đi P giữ nguyên; ở mô hình đèn, P thay đổi khi lắp máy."
+  ],
   "hien_tuong_hay_sai": [
     "Nghĩ rằng tăng điện áp thì hao phí cũng tăng theo (thực ra hao phí tỉ lệ nghịch với bình phương điện áp).",
     "Nghĩ rằng muốn giảm hao phí chỉ có cách làm dây to hơn — cách đó tốn rất nhiều kim loại, nên thực tế tăng điện áp.",

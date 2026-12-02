@@ -1,0 +1,70 @@
+{
+  "id": "tn-l12-mayphatdien-04",
+  "ten": "Đèn 12 V ở cuối hai cuộn dây dài: lắp máy tăng áp, hạ áp thì sao?",
+  "video": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-mayphatdien-04-20261203.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-mayphatdien-04-20261203.webp",
+  "tong_giay": 49.9,
+  "o": [
+    {
+      "khoa": "gia_thuyet",
+      "giay": 0,
+      "chu": "Dây dài có điện trở nên toả nhiệt; dòng trên dây nhỏ đi thì dây mất ít hơn.",
+      "kiem": "Phần điện năng hụt mất trên dây phụ thuộc vào đại lượng nào?"
+    },
+    {
+      "khoa": "du_doan",
+      "giay": 6.3,
+      "chu": "Thêm máy tăng áp ở đầu dây, máy hạ áp ở cuối dây: đèn sáng thế nào?"
+    },
+    {
+      "khoa": "dung_cu",
+      "giay": 11.9,
+      "chu": "Nguồn 12 V, đèn 12 V – 5 W, hai cuộn dây 20 m, hai máy biến áp, đồng hồ đo."
+    },
+    {
+      "khoa": "quan_sat",
+      "giay": 19.2,
+      "chu": "Không máy: đèn 8,9 V, dây 0,31 A. Có máy: đèn 11,7 V, dây 0,10 A."
+    },
+    {
+      "khoa": "rut_ra",
+      "giay": 25.4,
+      "chu": "Dây truyền ở 48 V nên dòng nhỏ, sụt áp và toả nhiệt trên dây ít; đèn nhận gần đủ 12 V."
+    },
+    {
+      "khoa": "chua_noi",
+      "giay": 36.5,
+      "chu": "Máy biến áp coi là lí tưởng; máy thật cũng hao phí một phần nên đèn sáng kém mô phỏng một chút."
+    }
+  ],
+  "dung_dua": {
+    "giay": 8.6,
+    "cau_hoi": "Đèn 12 V – 5 W nối với nguồn 12 V qua hai cuộn dây dài 20 m thì sáng mờ. Lắp máy tăng áp 1:4 ở đầu dây và máy hạ áp 4:1 ở cuối dây, giữ nguyên nguồn và hai cuộn dây. Đèn sáng thế nào?",
+    "chon": [
+      "A. Mờ hơn lúc chưa lắp máy",
+      "B. Vẫn mờ như lúc chưa lắp",
+      "C. Gần bằng lúc nối dây ngắn",
+      "D. Sáng hơn hẳn lúc dây ngắn"
+    ],
+    "dung": 2,
+    "giai_thich_dung": "Trên dây là 48 V nên dòng chỉ còn khoảng 0,10 A thay vì 0,31 A. Dây sụt áp ít, máy hạ áp trả lại cho đèn khoảng 11,7 V, gần đủ 12 V.",
+    "giai_thich_sai": "Máy tăng áp làm dòng trên dây nhỏ đi nên dây sụt áp và toả nhiệt ít hơn. Máy biến áp không sinh thêm năng lượng, nên đèn không thể sáng hơn lúc nối thẳng 12 V; đèn nhận khoảng 11,7 V."
+  },
+  "cau_chot": {
+    "giay": 40.6,
+    "cau_hoi": "Hai cuộn dây có tổng điện trở 10 Ω. Không máy biến áp, dòng trên dây là 0,31 A; có máy tăng áp – hạ áp, dòng trên dây là 0,10 A. So với lúc không máy, công suất hao phí trên dây giảm khoảng bao nhiêu lần?",
+    "chon": [
+      "A. Khoảng 3 lần",
+      "B. Gần 10 lần",
+      "C. Đúng 16 lần",
+      "D. Tăng khoảng 4 lần"
+    ],
+    "dung": 1,
+    "giai_thich": [
+      "3 lần chỉ là tỉ số hai dòng điện. Hao phí bằng R·I², R không đổi nên giảm theo bình phương tỉ số dòng: (0,31/0,10)² ≈ 9,6, tức gần 10 lần.",
+      "Hao phí trên dây bằng R·I², R không đổi nên giảm (0,31/0,10)² ≈ 9,6 lần, tức gần 10 lần (khoảng 0,96 W còn 0,10 W).",
+      "16 = 4² chỉ đúng khi công suất truyền đi giữ nguyên. Ở đây đèn sáng hơn nên công suất truyền đi tăng; tính theo dòng: (0,31/0,10)² ≈ 9,6, gần 10 lần.",
+      "Điện áp trên dây tăng nhưng dòng trên dây giảm, mà hao phí bằng R·I². Hao phí giảm (0,31/0,10)² ≈ 9,6 lần, không tăng."
+    ]
+  }
+}
