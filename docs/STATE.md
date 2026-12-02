@@ -83,6 +83,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - P2/P4 xong 26–27/11: L10–12, KHTN 9, CNC (file nguồn CNC đã khớp DB, có neo `muc-N`), bài 31, 38, 39; P3 đã lên site. Sao lưu `scripts/logs/p2p4-2026-11-26/`, `ly-thuyet-bai*-backup-17957*`.
 - Clip L9 cổng mới (nhánh `claude/clip-cong-moi-l9-896df8`): đợt 1 12/36 ĐÃ GHI DB 27/11 17:53 (bài 89–92, 129); đợt 2 14 clip ĐÃ GHI DB 27/11 22:53 (bài 84–88, 92–94); đợt 3 10 clip ĐÃ GHI DB 28/11 10:07 (bài 95, 128, 130, 131, 150) — XONG 36/36, kèm sửa hộp exp (sổ clip mục "Cổng mới — L9").
 - Cổng mới L11b: 26 clip (L11 bài 34–45 + tdhphantu-04) ĐÃ GHI DB 30/11 09:33 (13/13 bài, kèm sửa hộp exp). Treo: đề luyện tập bài 42 câu NTC 25→45 °C trùng clip; bản chiếu tren-lop chưa soát.
+- Nhóm C vi_du (7 clip tự dựng, 3/12): đã vào main, 8 bài 4·17·64·54·77·70·71·41 CHƯA GHI DB → sau 22h `cap-nhat-ly-thuyet.sh … --chi-video --cho-phep-khac` (dry-run trước); bảng ở `content/thi-nghiem/so-clip-anh-dong.md`.
 
 ## CHƯA làm (roadmap)
 - `/luyen-tap` lọc Lớp → Chương → Bài → YCCĐ → mức; `/lo-trinh`; Động học 10 ≥30 câu/bài.

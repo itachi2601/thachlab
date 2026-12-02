@@ -107,9 +107,16 @@
     5.0
    ]
   ],
-  "ghi_chu": "Số minh hoạ tính từ mô hình."
+  "ghi_chu": "Số minh hoạ tính từ mô hình. Clip ctbdd2 (tự suy từ mô hình, a = 5 m/s²): xe B 108 km/h = 30 m/s (v0 lớn nhất của tham_so) → d = 90 m, t = 6 s, gấp 4 quãng phanh của xe A 54 km/h (22,5 m); Dự đoán clip: lúc A dừng (3 s) B đã đi 30·3 − 5·9/2 = 67,5 m, còn 15 m/s → trượt thêm 15²/10 = 22,5 m; bẫy thay thẳng 108 không đổi đơn vị → 108²/10 ≈ 1166 m. Ca tự suy cho câu chốt clip: xe A 54 km/h trên đường ướt, gia tốc phanh 2,5 m/s² → d = 15²/(2·2,5) = 45 m, gấp 2 lần 22,5 m."
  },
  "ket_qua_ky_vong": "72 km/h phanh mất 40 m, gấp 4 lần 10 m ở 36 km/h.",
+ "gia_thuyet": "Phanh với gia tốc không đổi thì quãng phanh tỉ lệ với bình phương tốc độ lúc bắt đầu phanh.",
+ "du_doan_neu_dung": "Lúc A vừa dừng, B giảm còn đúng tốc độ đầu của A nên phần B trượt thêm bằng quãng phanh của A (22,5 m); cả quãng B gồm 4 phần như thế.",
+ "khong_chung_minh": [
+  "Chưa tính quãng đường xe đi trong lúc người lái phản xạ.",
+  "Gia tốc phanh 5 m/s² là giả định cho đường khô; đường ướt, lốp mòn thì khác.",
+  "Số là minh hoạ từ mô hình, không đo trên xe thật."
+ ],
  "hien_tuong_hay_sai": [
   "Nghĩ tốc độ gấp đôi thì quãng phanh gấp đôi.",
   "Quên đổi km/h sang m/s."
@@ -118,5 +125,15 @@
   "loai": "2d_dong_hoc+do_thi",
   "y_tuong": "Hai làn xe chạy song song ở hai tốc độ, cùng phanh; vẽ vạch dừng và đồ thị v–t (tam giác) của mỗi xe.",
   "diem_nhan": "Diện tích tam giác dưới đồ thị v–t gấp 4 khi chiều cao (v0) và đáy (t) cùng gấp đôi."
+ },
+ "video": {
+  "mp4": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-ctbdd-02-20261202.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-ctbdd-02-20261202.webp",
+  "giay": 50,
+  "nguon": "tự dựng",
+  "da_kiem": "2026-12-02",
+  "tieu_de_hop": "Xem thí nghiệm dựng lại",
+  "nhan": "Hai xe cùng phanh ở vạch đỏ",
+  "nhin_vao": "Khi A vừa dừng, B còn trượt bao xa?"
  }
 }

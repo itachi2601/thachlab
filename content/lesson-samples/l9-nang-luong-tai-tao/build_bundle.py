@@ -26,9 +26,9 @@ exam = {
         {"type": MC, "question": "Nguồn nào dưới đây không có gốc từ năng lượng Mặt Trời?",
          "options": ["Năng lượng gió", "Thuỷ điện trên sông", "Năng lượng sinh khối từ trấu", "Năng lượng địa nhiệt"],
          "answer": 3, "explanation": "Địa nhiệt là nhiệt từ lòng Trái Đất. Gió do Mặt Trời nung mặt đất không đều; nước hồ thuỷ điện do Mặt Trời làm bốc hơi rồi mưa trên núi; lúa quang hợp nhờ ánh sáng."},
-        {"type": MC, "question": "Mái trường lắp 20 tấm pin, mỗi tấm 500 W khi nắng đủ. Mỗi ngày tương đương 4 giờ nắng đủ. Điện năng hệ pin tạo ra mỗi ngày là",
-         "options": ["10 kWh", "40 kWh", "40 000 kWh", "2 kWh"],
-         "answer": 1, "explanation": "P = 20 · 0,5 kW = 10 kW; A = P·t = 10 · 4 = 40 kWh. 10 là công suất chưa nhân giờ; 40 000 là quên đổi W ra kW; 2 là chỉ một tấm."},
+        {"type": MC, "question": "Mái trường lắp 16 tấm pin, mỗi tấm 500 W khi nắng đủ. Mỗi ngày tương đương 5 giờ nắng đủ. Điện năng hệ pin tạo ra mỗi ngày là",
+         "options": ["8 kWh", "40 kWh", "40 000 kWh", "2,5 kWh"],
+         "answer": 1, "explanation": "P = 16 · 0,5 kW = 8 kW; A = P·t = 8 · 5 = 40 kWh. 8 là công suất chưa nhân giờ; 40 000 là quên đổi W ra kW; 2,5 là chỉ một tấm."},
     ],
 }
 bundle = {
