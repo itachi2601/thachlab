@@ -180,7 +180,7 @@ b += (f'<path d="M{BOT[0]-ar:.1f},{BOT[1]:.1f} A{ar},{ar} 0 0 1 {BOT[0]-ar*math.
 b += text(BOT[0] - ar - 6, BOT[1] - 6, "α", "currentColor", 15, "end", "700", True)
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Vật trên mặt nghiêng góc alpha: trọng lực P tách thành Px dọc dốc và Py vuông góc dốc; phản lực N cân bằng Py; ma sát hướng lên dốc", b,
-            "Hình 3. Vật trượt xuống dốc ($\\alpha = 30^\\circ$): $N$ cân bằng $P_y$, ma sát hướng lên dốc.")
+            "Hình 3. Vật trượt xuống dốc ($\\alpha = 30^\\circ$): $N$ cân bằng với thành phần $P_y$; ma sát hướng lên dốc.")
 # kiểm tỉ lệ: N = Py, Px = P sinα, đỉnh mũi P nằm trên đường chéo hình chữ nhật Px–Py
 assert abs(math.hypot(Px, Py) - SP) < 1e-6
 for (x, y) in corners:

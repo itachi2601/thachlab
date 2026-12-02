@@ -26,6 +26,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro"
 .top{display:flex;align-items:center;gap:.8em;font-size:.62em;color:var(--muted);font-weight:700}
 .top .so{color:var(--accent);text-transform:uppercase;letter-spacing:.03em}
 .top .tap{margin-left:auto}
+/* Đ6.1 (2/12/2026): mốc phút/điểm dừng là việc của thầy — ẩn trên tivi, phím G bật/tắt. Giữ .so (màn) và .tap (ô Tập HS cần ghi). */
+.top>span:not(.so):not(.tap){display:none}
+body.hien-gio .top>span:not(.so):not(.tap){display:inline}
 .tap{display:inline-block;font-weight:800;color:var(--warn);background:var(--warn-bg);border:3px solid #e8b04a;border-radius:999px;padding:.05em .7em;white-space:nowrap;font-size:1.15em}
 h1,h2{margin:0;line-height:1.15}
 h1{font-size:2.4em} h2{font-size:1.3em}
@@ -519,6 +522,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
     else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
+    else if(e.key==='g'||e.key==='G'){ document.body.classList.toggle('hien-gio'); }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

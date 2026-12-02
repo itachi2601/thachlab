@@ -5,15 +5,15 @@ Chạy sau build_figs.py. Không đăng DB."""
 import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
-assert len(svgs) == 3, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 # cắt lề trắng của Hình 2, 4 (viewBox 440 rộng, hình vẽ nằm giữa) để hình to ra trong cột 44–48% màn
 CAT = {2: ('viewBox="0 0 440 260"', 'viewBox="100 18 300 242"'), 3: ('viewBox="0 0 440 240"', 'viewBox="30 28 390 214"')}
 for n in (2, 3):
     assert h.count(f"<!--FIG{n}-->") == 1, n
     cu, moi = CAT[n]
-    assert svgs[n - 1].count(cu) == 1, n
-    h = h.replace(f"<!--FIG{n}-->", svgs[n - 1].replace(cu, moi))
+    hinh = [s for s in svgs if cu in s]   # chọn theo viewBox, không theo thứ tự (theory.html có thể thêm SVG)
+    assert len(hinh) == 1, (n, len(hinh))
+    h = h.replace(f"<!--FIG{n}-->", hinh[0].replace(cu, moi))
 assert "<!--FIG" not in h
 qr = (HERE / "tren-lop-qr.svg").read_text(encoding="utf8")   # sinh bằng build_qr.mts (đề 1239, mục 123)
 assert h.count("<!--QR-->") == 1
