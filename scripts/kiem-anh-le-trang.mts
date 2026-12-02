@@ -25,10 +25,11 @@ const supabase = createClient(url, key, { auth: { autoRefreshToken: false, persi
 const arg = (n: string) => { const i = process.argv.indexOf(n); return i >= 0 ? process.argv[i + 1] : undefined; };
 const EXAM = arg("--exam");
 const BANK = process.argv.includes("--bank");
+const EXAMS = process.argv.includes("--exams"); // mọi đề trong kho (exams.questions), đọc từng đề
 const MAX_FRAC = Number(arg("--max") ?? 0.35);
 const ALL = process.argv.includes("--all"); // đo mọi ảnh (chậm); mặc định chỉ đo ảnh cao ≥ --min-h (900 px)
 const MIN_H = Number(arg("--min-h") ?? 900);
-if (!EXAM && !BANK) { console.error("cần --exam <id> hoặc --bank"); process.exit(1); }
+if (!EXAM && !BANK && !EXAMS) { console.error("cần --exam <id>, --exams hoặc --bank"); process.exit(1); }
 
 const SITE = "https://thachlab.id.vn";
 const IMG_RE = /<img\b[^>]*?src="([^"]+)"/gi;
@@ -47,6 +48,25 @@ if (EXAM) {
   const { data, error } = await supabase.from("exams").select("id, title, questions").eq("id", Number(EXAM)).single();
   if (error) { console.error(error.message); process.exit(1); }
   ((data.questions ?? []) as Q[]).forEach((q, i) => srcsOf(q).forEach((src) => jobs.push({ label: `đề ${data.id}`, id: data.id, idx: i + 1, src })));
+} else if (EXAMS) {
+  const ids: { id: number }[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase.from("exams").select("id").order("id").range(from, from + 999);
+    if (error) { console.error(error.message); process.exit(1); }
+    ids.push(...(data ?? []));
+    if (!data || data.length < 1000) break;
+  }
+  let k = 0;
+  async function readEx() {
+    for (;;) {
+      const it = ids![k++]; if (!it) return;
+      const { data } = await supabase.from("exams").select("id, questions").eq("id", it.id).single();
+      ((data?.questions ?? []) as Q[]).forEach((q, i) => srcsOf(q).forEach((src) => jobs.push({ label: `đề ${it.id}`, id: it.id, idx: i + 1, src })));
+      process.stderr.write(`\rđọc ${k}/${ids!.length} đề, ${jobs.length} ảnh`);
+    }
+  }
+  await Promise.all(Array.from({ length: 6 }, readEx));
+  process.stderr.write("\n");
 } else {
   for (let from = 0; ; from += 1000) {
     const { data, error } = await supabase.from("question_bank").select("id, question").eq("archived", false)
@@ -112,9 +132,10 @@ process.stderr.write("\n");
 const dir = path.join(scriptDir, "data", "kiem-ke-anh-ngan-hang");
 fs.mkdirSync(dir, { recursive: true });
 hits.sort((a, b) => (a as { frac: number }).frac - (b as { frac: number }).frac);
-fs.writeFileSync(path.join(dir, "anh-le-trang.json"), JSON.stringify({ nguong: MAX_FRAC, hits, errs }, null, 1));
+const OUT = EXAMS ? "anh-le-trang-de" : "anh-le-trang";
+fs.writeFileSync(path.join(dir, `${OUT}.json`), JSON.stringify({ nguong: MAX_FRAC, hits, errs }, null, 1));
 const md = [`# Ảnh có lề trắng quá lớn (nét vẽ < ${Math.round(MAX_FRAC * 100)}% khung)`, "", `Quét ${jobs.length} ảnh (${cache.size} file khác nhau), ${hits.length} ảnh bị báo, ${errs.length} lỗi tải.`, "",
   "| Nguồn | Câu | Khung (px) | Nét vẽ / khung | Ảnh |", "|---|---|---|---|---|",
   ...hits.map((h) => { const r = h as Extract<Res, { frac: number }>; return `| ${h.label} | ${h.idx ?? h.id} | ${r.w}×${r.h} | ${Math.round(r.frac * 100)}% (rộng ${Math.round(r.wFrac * 100)}%, cao ${Math.round(r.hFrac * 100)}%) | ${r.src} |`; })].join("\n");
-fs.writeFileSync(path.join(dir, "anh-le-trang.md"), md + "\n");
+fs.writeFileSync(path.join(dir, `${OUT}.md`), md + "\n");
 console.log(md.split("\n").slice(0, 40).join("\n"));
