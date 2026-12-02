@@ -7,7 +7,7 @@ assert len(svgs) == 3, len(svgs)  # Hình 1, 2, 4 (Hình 3 là ảnh OpenStax; m
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 for n in (1, 2):   # Hình 4 (svgs[2]) không dùng: nhãn chồng nhau khi phóng; màn 5d dùng hình soSanhNL của hinh-ch4.mjs
     assert h.count(f"<!--FIG{n}-->") == 1, n
-    s = svgs[n - 1]
+    s = next(x for x in svgs if {1: 'viewBox="0 0 420 244"', 2: 'viewBox="0 0 420 288"'}[n] in x)   # chọn theo viewBox: Hình 2 đã dời vào ô đáp số bài mẫu (2/12)
     if n == 2:   # màn 4a: che "toả 28,30 MeV" + dòng tính tới khi lớp trả lời "đi đâu?" (góp ý lớp ảo)
         s, k = re.subn(r'<text (?=[^>]*>(?:toả|28,30 MeV|0,030377 u × 931,5 MeV/u = 28,30 MeV)</text>)', '<text class="an-o" data-o="a4a" ', s)
         assert k == 3, k

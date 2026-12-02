@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -182,6 +184,10 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-quiz > input:checked + .tl-opt.tl-no { border-color: #f87171; background: rgba(248,113,113,.16); }
 .exam-content .tl-fb { display: none; padding: 10px 14px; border-radius: 10px; }
 .exam-content .tl-fb p { margin: 0; text-align: left; }
+.exam-content .tl-fb p + p, .exam-content .tl-fb ul + p, .exam-content .tl-fb p + ul { margin-top: 6px; }
+.exam-content .tl-fb ul.tl-fb-list { margin: 6px 0 0; padding-left: 1.3em; list-style: disc; text-align: left; }
+.exam-content .tl-fb ul.tl-fb-list > li { margin: 0 0 4px; padding-left: 2px; }
+.exam-content .tl-fb ul.tl-fb-list > li::marker { color: currentColor; }
 .exam-content .tl-fb--ok { background: rgba(52,211,153,.14); }
 .exam-content .tl-fb--no { background: rgba(248,113,113,.12); }
 .exam-content .tl-quiz:has(input:checked + .tl-ok) > .tl-fb--ok { display: block; }
@@ -207,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -279,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -288,6 +309,41 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 html[data-theme="light"] .exam-content .tl-box--video .tl-label { color: #6d28d9; }
 .exam-content .tl-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 10px; border-radius: 8px; overflow: hidden; background: #000; }
 .exam-content .tl-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Clip thí nghiệm tự dựng 9:16 (chen-video-thi-nghiem.mts): khung DỌC thay vì ép vào 16:9 (hết hai dải đen),
+   tên thí nghiệm là tiêu đề, nhãn "Video thí nghiệm" chỉ là dòng phụ. Màn hẹp: xếp chồng, video rộng tối đa 340px
+   (cao ~600px, vừa một màn điện thoại — D1). Màn ≥640px: video cột trái, chữ cột phải (B1, N1). */
+.exam-content .tl-box--video:has(> .tl-video--doc) { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; column-gap: 20px; }
+.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.exam-content .tl-video-ten { margin: 0 0 12px; font-size: 1.12em; font-weight: 700; line-height: 1.35; color: #f1f5f9; }
+.exam-content .tl-video--doc { aspect-ratio: 9 / 16; width: 100%; max-width: 340px; justify-self: center; margin: 0; border-radius: 12px; box-shadow: 0 6px 20px rgba(2,6,23,.28); }
+.exam-content .tl-video--doc video { display: block; object-fit: contain; }
+.exam-content .tl-video-goi-y { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid rgba(167,139,250,.6); border-radius: 0 6px 6px 0; background: rgba(167,139,250,.1); font-size: .94em; line-height: 1.5; }
+html[data-theme="light"] .exam-content .tl-video-ten { color: #1e1b4b; }
+html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3aed; background: rgba(124,58,237,.07); }
+/* Khung video tương tác (components/lessons/VideoThiNghiemKhung.tsx, gắn bằng KhungPortals): mount xong mới ẩn hộp
+   tĩnh (label, <video>, "Nhìn vào") và bỏ viền/nền hộp để khung tự có thẻ riêng. Chunk lỗi thì hộp tĩnh còn nguyên. */
+.exam-content .tl-box--khung.tl-khung-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-box--khung.tl-khung-on > :not(.tl-khung-host) { display: none; }
+.exam-content .tl-khung-host ol { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-khung-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-khung-host li::marker { content: none; }
+.exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
+.exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
+@media (min-width: 640px) {
+  .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > :not(.tl-video--doc) { grid-column: 2; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin-top: 4px; }
+  .exam-content .tl-video-goi-y { margin-top: 4px; }
+}
 /* Ảnh bìa + nút phát: chỉ nhúng player YouTube khi học sinh bấm (ContentHtml.tsx) —
    trang bài không cõng ~1 MB JS player cho mỗi video mà em không xem. */
 .exam-content .tl-video--facade .tl-video-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
@@ -474,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -487,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -770,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -790,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -812,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1109,6 +1226,532 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
+
+/* ============================================================================================
+   KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
+   Rail trái luôn là "mình đang ở đâu" (B5): trang chương = danh sách chương, trang bài = mục lục bài.
+   Đầu trang cùng mẫu: đường dẫn + công cụ một hàng, H1 cùng cỡ (C3), một dòng meta. Một điểm nổi mỗi trang (B2).
+   4 cỡ: ≥1024 (máy tính, iPad ngang) 2 cột · 640–1023 (iPad dọc) 1 cột + thanh đáy + ngăn kéo trái · <640 điện thoại.
+   ============================================================================================ */
+
+/* ---- Đầu trang bài: một lưới cho mọi cỡ ---- */
+.lesson-page .lesson-head {
+  position: relative; display: grid; align-items: center; column-gap: 8px; row-gap: 2px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  grid-template-areas: "back crumb present aa drawer" "title title title title title" "meta meta meta meta meta";
+}
+.lesson-page .lesson-head-text { display: contents; }
+.lesson-page .lesson-head-back { grid-area: back; }
+.lesson-page .lesson-head .lesson-breadcrumb { grid-area: crumb; min-width: 0; align-self: center; }
+.lesson-page .lesson-head h1 { grid-area: title; margin-top: 4px; }
+.lesson-page .lesson-head .lesson-meta { grid-area: meta; }
+.lesson-page .lesson-head .lesson-tool-toggle { grid-area: aa; display: inline-flex; width: 44px; height: 44px; }
+.lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
+.lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
+/* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
+.lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
+.lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
+.lesson-page .lesson-head .lesson-tools .lesson-tool { justify-content: flex-start; min-height: 44px; }
+.lesson-page .lesson-head .lesson-fonttools button { min-height: 44px; }
+
+/* ---- Bài trước / Bài sau ở cuối bài ---- */
+.lesson-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0 8px; }
+.lesson-pager-link { display: grid; gap: 2px; min-height: 56px; align-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 16px; color: var(--color-ink); font-size: 15px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-pager-link small { color: var(--color-muted); font-size: 13px; font-weight: 500; }
+.lesson-pager-link:hover { border-color: var(--lesson-accent-line); }
+.lesson-pager-link--next { grid-column: 2; border-color: var(--lesson-accent-line); text-align: right; color: var(--lesson-accent-text); }
+
+/* ---- Rail trái trang bài ---- */
+.lesson-rail-back { display: flex; min-height: 44px; align-items: center; gap: 6px; color: var(--color-muted); font-size: 14px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-rail-back:hover { color: var(--lesson-accent-text); }
+.lesson-nav--rail { display: grid; gap: 12px; align-content: start; }
+.lesson-nav--rail .lesson-toc ol { max-height: none; }
+.lesson-nav--rail .lesson-toc a { min-height: 40px; align-content: center; padding: 8px 10px; border-radius: 0 8px 8px 0; font-size: 14px; }
+
+/* Cột chữ ≤ ~62 ký tự (C2): giới hạn đoạn văn, không giới hạn hình/bảng. */
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 36em; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail { grid-template-columns: 248px minmax(0, 1fr); gap: 40px; max-width: 1200px; }
+  .lesson-layout--rail .lesson-nav--rail { position: sticky; top: 92px; max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-bottom: 72px; }
+  .lesson-layout--rail .lesson-main { max-width: 760px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 760px; max-width: 760px; }
+  .lesson-page .lesson-head { margin: 0 0 16px; }
+  .lesson-page .lesson-head-back { display: none; }
+  .lesson-page .lesson-head h1, .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 32px; line-height: 1.2; }
+}
+/* iPad ngang (1024–1279): rail hẹp lại, nút Trình chiếu chỉ còn icon. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-layout--rail { grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding-inline: 24px; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+
+/* ---- < 1024 (iPad dọc + điện thoại): thanh bài thay thanh site, thanh đáy + ngăn kéo ---- */
+@media (max-width: 1023px) {
+  body:has(.lesson-page) header[data-site-navbar] { display: none; }
+  /* Chỉ khi bài đã dựng (.lesson-page có mặt) — lúc tải/lỗi navbar vẫn hiện nên phải giữ khoảng đệm. */
+  body:has(.lesson-page) main.lesson-page-main { padding-top: 0 !important; }
+  .lesson-layout--rail .lesson-nav--rail { display: none; }
+  .lesson-page .lesson-tabs { top: 0; }
+  .lesson-page .lesson-review-banner { top: 56px; }
+  .lesson-page .lesson-head { padding-top: 8px; }
+  .lesson-page .lesson-head .lesson-tools { top: 56px; }
+  .lesson-page .lesson-head-back { display: inline-flex; width: 44px; height: 44px; }
+  /* Tên chương nhỏ ở hàng đầu thay cho cả đường dẫn (biết mình ở chương nào, không lặp tên bài — N4). */
+  .lesson-page .lesson-breadcrumb { display: flex; flex-wrap: nowrap; overflow: hidden; }
+  .lesson-page .lesson-crumb-class { display: none !important; }
+  .lesson-page .lesson-crumb-chapter { display: block !important; overflow: hidden; color: var(--color-muted); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-pager { display: none; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trước đây Bài trước/Bài sau treo ở đầu trang tablet; giờ là thanh đáy giống điện thoại, rộng tối đa 560px (D3/B6). */
+  .lesson-page .lesson-head h1 { font-size: 26px; }
+  .lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-tabs ol { justify-content: center; }
+  body:has(.lesson-page) { padding-bottom: calc(var(--lesson-bottombar-h, 72px) + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottombar { position: fixed; inset: auto 0 0; z-index: 45; display: grid; grid-template-columns: 48px repeat(3, minmax(0, 1fr)); align-items: center; gap: 10px; border-top: 1px solid var(--lesson-line); background: var(--color-panel); padding: 10px max(16px, calc((100vw - 600px) / 2)) calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottom-link, .lesson-page .lesson-bottom-done { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .lesson-page .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+  .lesson-page .lesson-bottom-done { border-color: var(--lesson-accent-line); background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-page .lesson-bottom-done.is-done { color: var(--color-ok, #047857); }
+  .lesson-page .lesson-checkbox { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 5px; }
+  .lesson-page .lesson-bottom-step { display: none; }
+  .lesson-page.is-drawer-open .lesson-bottombar { display: none; }
+  /* Đề kiểm tra: Bài trước/Bài sau đã ở thanh đáy — bỏ hàng lặp ở đầu trang (D3). */
+  .lesson-layout--exam .lesson-nav--compact { display: none; }
+  /* Ngăn kéo mục lục trượt từ cạnh TRÁI — đúng cạnh của rail trên máy tính (B5/B7). */
+  .lesson-page .lesson-drawer { display: block; position: fixed; inset: 0; z-index: 60; }
+  .lesson-page .lesson-drawer-scrim { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(2, 6, 15, .45); cursor: pointer; }
+  .lesson-page .lesson-drawer-sheet { position: absolute; inset: 0 auto 0 0; display: flex; width: min(380px, 86vw); flex-direction: column; border-right: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--lesson-line); padding: 14px 16px 12px; }
+  .lesson-page .lesson-drawer-title { margin: 0; color: var(--color-ink); font-size: 16px; font-weight: 700; }
+  .lesson-page .lesson-drawer-head small { display: block; margin-top: 3px; color: var(--color-muted); font-size: 13px; }
+  .lesson-page .lesson-drawer-head button { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); cursor: pointer; }
+  .lesson-page .lesson-drawer-body { overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 24px; }
+  .lesson-page .lesson-bottom-link.is-empty { opacity: .35; }
+  body:has(.lesson-bottombar) .bug-fab { bottom: calc(var(--lesson-bottombar-h, 72px) + 12px); z-index: 46; }
+  .lesson-page .lesson-drawer-body .lesson-toc ol { max-height: none; }
+  .lesson-page .lesson-drawer-body .lesson-toc a { min-height: 44px; align-content: center; font-size: 15px; }
+}
+@media (max-width: 639px) {
+  .lesson-page .lesson-head h1 { font-size: 22px; }
+}
+
+/* Cây chương, ô tìm, thẻ tiến độ trong ngăn kéo: dùng chung điện thoại + iPad dọc (ngăn kéo có ở mọi cỡ < 1024px từ 26/10/2026). */
+@media (max-width: 1023px) {
+  /* Hộp trong ngăn kéo (mục lục bài, mức nắm vững, cây khoá) cách nhau đều 14px. */
+  .lesson-page .lesson-drawer-body { display: grid; gap: 14px; align-content: start; }
+  .lesson-drawer-body .lesson-panel { border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 14px; }
+  .lesson-drawer-body .lesson-nav-search { display: flex; align-items: center; gap: 8px; margin: 10px 0; border: 1px solid var(--lesson-line); border-radius: 10px; background: var(--lesson-surface); padding: 8px 10px; color: var(--color-muted); }
+  .lesson-drawer-body .lesson-nav-search input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--color-ink); font-size: 16px; }
+  .lesson-drawer-body .lesson-toc a { font-size: 13.5px; }
+  .lesson-drawer-body .lesson-progress-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 12px; }
+  .lesson-drawer-body .lesson-progress-summary > div:last-child { flex: 1 1 140px; min-width: 0; }
+  .lesson-drawer-body .lesson-continue-btn { display: flex; width: max-content; max-width: 100%; min-height: 36px; align-items: center; gap: 6px; margin-top: 10px; border-radius: 9px; background: var(--lesson-accent); padding: 8px 12px; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+  .lesson-drawer-body .lesson-progress-summary p { margin: 0; color: var(--color-ink); font-size: 14px; font-weight: 700; }
+  .lesson-drawer-body .lesson-progress-summary small { display: block; margin-top: 2px; color: var(--color-muted); font-size: 12px; }
+  .lesson-drawer-body .lesson-tree-chapter { width: 100%; display: grid; grid-template-columns: auto minmax(0,1fr) auto auto; align-items: center; gap: 6px; border: 0; background: none; padding: 10px 2px; color: var(--color-ink); font-family: var(--font-display), sans-serif; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .lesson-drawer-body .lesson-tree-chapter em { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 50%; color: var(--color-muted); font-size: 12px; font-style: normal; font-weight: 700; }
+  .lesson-drawer-body .lesson-tree-chapter small { color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lesson-drawer-body .lesson-tree-chapter.is-current { background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-drawer-body .lesson-tree ol { display: grid; gap: 1px; margin: 2px 0 8px; padding: 0; list-style: none; }
+  .lesson-drawer-body .lesson-tree a, .lesson-drawer-body .lesson-tree .lesson-tree-current { display: grid; min-height: 44px; grid-template-columns: 18px minmax(0,1fr); align-items: center; gap: 8px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; padding: 8px; color: var(--color-muted); font-size: 13.5px; line-height: 1.35; text-decoration: none; }
+  .lesson-drawer-body .lesson-tree .is-current { border-left-color: var(--lesson-accent); background: var(--lesson-accent-soft); color: var(--color-ink); font-weight: 700; }
+  .lesson-drawer-body .lesson-tree .is-done i { color: #34d399; }
+  .lesson-drawer-body .lesson-tree .is-exam i { font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .lesson-drawer-body .lesson-section h2 { font-size: 14px; }
+  .lesson-drawer-body .lesson-note-panel { padding: 0; }
+}
+
+/* ---- Trang chương ---- */
+/* "Học tiếp": khối màu đặc, điểm nổi duy nhất (B2/L5). */
+.lesson-shell .class-next-line:not(.class-next-line--done) { min-height: 64px; gap: 14px; border: 0; background: var(--color-primary, #1d4ed8); padding: 14px 18px; color: #fff; }
+.lesson-shell .class-next-line:not(.class-next-line--done):hover { background: var(--color-primary-dark, #1e40af); }
+.class-next-line-text { display: grid; flex: 1 1 auto; min-width: 0; gap: 1px; }
+.lesson-shell .class-next-line-label { color: rgba(255,255,255,.85); font-size: 12px; letter-spacing: .08em; }
+.lesson-shell .class-next-line-title { color: #fff; font-size: 17px; }
+.lesson-shell .class-next-line-why { color: rgba(255,255,255,.9); font-size: 14px; white-space: normal; }
+.class-next-line-go { display: inline-flex; flex: 0 0 auto; min-height: 44px; align-items: center; gap: 6px; border-radius: 10px; background: #fff; padding: 0 14px; color: var(--color-primary, #1d4ed8); font-size: 15px; font-weight: 700; }
+.lesson-shell .class-next-line:not(.class-next-line--done) svg { color: inherit; }
+/* Buổi ôn ở nhà: một dòng phụ, hạn nộp màu cần-chú-ý. */
+.class-task-row { display: flex; flex-wrap: wrap; min-height: 48px; align-items: center; gap: 4px 10px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 14px; color: var(--color-ink); font-size: 14px; text-decoration: none; }
+.class-task-row:hover { border-color: var(--lesson-accent-line); }
+.class-task-title { font-weight: 600; }
+.class-task-sub { color: var(--color-muted); }
+.class-task-due { margin-left: auto; color: var(--color-warn, #b45309); font-weight: 600; white-space: nowrap; }
+/* "Ôn thêm:" — lối tắt cuối danh sách; tự ẩn khi không còn chip. */
+.class-more { align-items: center; }
+.class-more-label { color: var(--color-muted); font-size: 14px; }
+.class-more:not(:has(.class-chip, a, button)) { display: none; }
+/* Dải chương cho iPad dọc. */
+.class-chapter-chips { display: none; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trang chương iPad dọc: dải chương thay thanh đáy site, như bản duyệt (B1/N3). */
+  body:has(.lesson-layout--pick) .mobile-tabbar { display: none; }
+  body:has(.lesson-layout--pick) { padding-bottom: 0; }
+  body:has(.lesson-layout--pick) .bug-fab { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .class-chapter-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .class-chapter-chips button { flex: 0 0 auto; min-height: 44px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 0 14px; color: var(--color-ink); font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+  .class-chapter-chips button.is-active { border-color: transparent; background: var(--lesson-accent-soft); color: var(--lesson-accent-text); font-weight: 700; }
+  .lesson-layout--pick .class-pick-desktop { display: grid; gap: 20px; }
+  .lesson-layout--pick .class-pick-mobile { display: none; }
+  .lesson-layout--pick .class-toc-toolbar { display: none; }
+  .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 28px; }
+}
+
+/* ============================================================================================
+   VÙNG ĐỌC LÝ THUYẾT — 6 cách trình bày lấy từ trang iPad mini của Apple (thầy duyệt 26/10/2026)
+   Khối mới chỉ cần HTML + CSS (không JS, lọt qua DOMPurify). Cách soạn: skill soan-bai-ly-thuyet-tuong-tac.
+   ============================================================================================ */
+/* (5) Nhịp: giữa hai mục (mốc h3) ~56px, giữa hai đoạn ~14px — tỉ lệ ≥ 1:3 (B3). */
+.lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 56px; }
+@media (max-width: 639px) { .lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 40px; } }
+
+/* (1) Câu chốt đầu mục: <p class="tl-claim"> ngay sau <h3>. h3 thu thành nhãn nhỏ, câu chốt là chữ to (N5, G3). */
+.exam-content h3:has(+ .tl-claim) { margin-bottom: 4px; color: var(--color-primary, #1d4ed8); font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.exam-content .tl-claim, .lesson-body .lesson-prose .exam-content p.tl-claim { margin: 0 0 16px; color: var(--color-ink); font-size: 1.45rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; text-wrap: balance; }
+
+/* (2) Một chỗ in đậm mỗi đoạn — không có CSS, kiểm bằng scripts/kiem-dam-moi-doan.mts. */
+
+/* (3) Ô "Số cần nhớ": <div class="tl-nums"><details class="tl-num"><summary>nhãn</summary><b>giá trị</b></details>…</div>
+   Che sẵn, học sinh nhớ lại rồi bấm để kiểm (L1 — truy xuất). */
+.exam-content .tl-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 16px; }
+.exam-content .tl-num { display: flex; min-height: 96px; flex-direction: column; justify-content: space-between; gap: 6px; border: 1px solid var(--lesson-line, rgba(15,23,42,.1)); border-radius: 12px; background: var(--color-bg); padding: 12px 14px; }
+.exam-content .tl-num > summary { list-style: none; cursor: pointer; color: var(--color-muted); font-size: .9rem; line-height: 1.4; }
+.exam-content .tl-num > summary::-webkit-details-marker { display: none; }
+.exam-content .tl-num > summary::after { content: "Bấm để hiện"; display: block; margin-top: 8px; color: var(--color-primary, #1d4ed8); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-num[open] > summary::after { content: none; }
+.exam-content .tl-num > :not(summary) { margin: 0; color: var(--color-ink); font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.exam-content .tl-num:hover { border-color: var(--lesson-accent-line, #1d4ed8); }
+
+/* (4) Bảng đặt cạnh nhau cho bẫy: <table class="tl-table tl-cmp">, ô khác nhau <td class="tl-diff">. */
+.exam-content .tl-cmp tbody th { width: 30%; color: var(--color-muted); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-cmp .tl-diff { background: rgba(245, 158, 11, .12); }
+.exam-content .tl-cmp :is(th, td) { padding: 10px 12px; }
+
+/* (6) Thuật ngữ mở tại chỗ (N8): <span class="tl-term"><input type="checkbox" id="…"><label for="…">từ</label><span class="tl-def">định nghĩa</span></span>
+   Chú thích số mũ chỉ cho nguồn/điều kiện: <sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> … <ol class="tl-fns"><li id="tl-fn-1">…</li></ol> */
+.exam-content .tl-term > input { position: absolute; opacity: 0; pointer-events: none; }
+.exam-content .tl-term > label { border-bottom: 1.5px dashed currentColor; color: var(--color-primary, #1d4ed8); font-weight: 500; cursor: pointer; }
+.exam-content .tl-term > input:focus-visible + label { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; border-radius: 3px; }
+.exam-content .tl-term > .tl-def { display: none; }
+.exam-content .tl-term > input:checked ~ .tl-def { display: block; margin: 8px 0 4px; border-radius: 10px; background: var(--color-surface-2, rgba(15,23,42,.05)); padding: 10px 14px; color: var(--color-ink); font-size: .92em; line-height: 1.6; }
+.exam-content .tl-fn { margin-left: 1px; font-size: .7em; font-weight: 700; line-height: 0; }
+.exam-content .tl-fn a { color: var(--color-primary, #1d4ed8); text-decoration: none; }
+.exam-content .tl-fns { margin: 36px 0 0; border-top: 1px solid var(--lesson-line, rgba(15,23,42,.1)); padding: 12px 0 0 20px; color: var(--color-muted); font-size: .82rem; line-height: 1.6; }
+
+/* ============================================================================================
+   TRANG BÀI KHỚP BẢN DUYỆT 26/10/2026 (đợt 2) — số đo lấy đúng CSS của bản xem thử "Trang chương và trang bài".
+   ============================================================================================ */
+/* Thân bài 17px (iPad dọc 18px), dòng ≤ 62 ký tự (C1/C2). */
+.lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 62ch; }
+/* .lesson-page .exam-content đặt 1rem cứng (16px, bỏ qua cả nút A−/A+) — trong thẻ lý thuyết theo cỡ của thân bài. */
+.lesson-page .lesson-prose .exam-content { font-size: 1em; }
+/* Hộp mục tiêu: viền trái màu nhấn, nhãn in hoa, không in đậm bên trong (N7); dòng ⏱ đã bỏ lúc render (N4). */
+.lesson-page .exam-content .tl-box.tl-goal { margin: 0 0 24px; border: 0; border-left: 3px solid var(--color-primary, #1d4ed8); border-radius: 0 10px 10px 0; background: var(--color-primary-soft, #eef2ff); padding: 12px 16px; font-size: 1rem; line-height: 1.65; }
+.lesson-page .exam-content .tl-goal > .tl-label { display: block; margin: 0 0 4px; color: var(--color-primary, #1d4ed8); font-size: .875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lesson-page .exam-content .tl-goal :is(strong, b) { font-weight: inherit; }
+.lesson-page .exam-content .tl-goal ul { margin: 0; padding-left: 18px; }
+/* Nhịp B3 khi vẫn giữ mốc gập: nút "Tiếp" (đầu mục sau) cách cuối mục đang mở như khoảng giữa hai mục mở. */
+.lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 56px; }
+/* Dòng meta: ngay dưới H1; bản dưới dải tab chỉ dùng < 1024. */
+.lesson-page .lesson-meta { gap: 6px 10px; font-size: 14px; }
+.lesson-page .lesson-meta--below-tabs { display: none; }
+/* Rail mục lục: khung, tiêu đề in hoa + số đếm, ✓ mục đã đọc, tô mục đang đọc (B5/B7). */
+.lesson-page .lesson-toc { border: 1px solid var(--lesson-line); border-radius: 14px; background: var(--color-panel); padding: 10px; }
+.lesson-page .lesson-toc-title { display: flex; justify-content: space-between; margin: 0; padding: 6px 10px 8px; color: var(--color-slate-500, #64748b); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.lesson-page .lesson-toc-title span { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.lesson-page .lesson-toc a, .lesson-nav--rail .lesson-toc a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 8px; border: 0; border-radius: 9px; padding: 9px 10px; color: var(--color-ink); font-size: 14px; line-height: 1.4; }
+.lesson-page .lesson-toc-n { padding-top: 1px; color: var(--color-slate-500, #64748b); font-size: 12px; font-style: normal; font-variant-numeric: tabular-nums; }
+.lesson-page .lesson-toc a.is-done .lesson-toc-n { color: var(--color-ok, #047857); }
+.lesson-page .lesson-toc a.is-active { background: var(--color-primary-soft, #eef2ff); color: var(--color-primary, #1d4ed8); font-weight: 600; }
+.lesson-page .lesson-toc a.is-active .lesson-toc-n { color: inherit; }
+.lesson-page .lesson-toc .lesson-toc-item { display: block; color: var(--color-muted); font-size: 12px; font-weight: 500; }
+.lesson-page .lesson-nav--rail .lesson-side-link { min-height: 32px; padding: 0 10px; color: var(--color-primary, #1d4ed8); font-size: 14px; font-weight: 500; }
+/* Cuối bài: Mức độ thành thạo + Ghi chú của em (dời khỏi rail). */
+.lesson-endpanels { display: grid; gap: 12px; margin: 28px 0 0; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail .lesson-main { max-width: 720px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 720px; max-width: 720px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 28px 36px 32px; }
+}
+.lesson-page .lesson-meta-time { color: var(--color-muted); }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { padding: 26px 30px 30px; }
+}
+
+/* < 1024: tên bài nằm trong thanh bài (2 dòng: tên chương nhỏ / tên bài), bỏ H1 lớn (B1/B6). */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-head { grid-template-areas: "back crumb present aa drawer" "back title present aa drawer"; row-gap: 0; align-items: center; border-bottom: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-head-back { grid-area: back; grid-row: 1 / 3; border: 0; }
+  .lesson-page .lesson-head .lesson-breadcrumb { align-self: end; }
+  .lesson-page .lesson-head h1 { overflow: hidden; margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-crumb-chapter { font-size: 12px; line-height: 1.3; }
+  .lesson-page .lesson-head > .lesson-head-text > .lesson-meta { display: none; }
+  .lesson-page .lesson-meta--below-tabs { display: flex; margin: 0; padding: 12px 0 0; }
+  .lesson-page .lesson-tabs { top: 56px; background: var(--color-panel); }
+  /* Thanh bài dính trên cùng như bản duyệt (thanh site đã ẩn) — luôn biết đang ở bài nào; dải tab dính ngay dưới. */
+  .lesson-page .lesson-head { position: sticky; top: 0; z-index: 8; }
+  .lesson-page .lesson-layout--rail { padding-top: 0; }
+  .lesson-page .lesson-progressbar { margin-top: 0; border-radius: 0; }
+  .lesson-page .lesson-bottombar--3 { grid-template-columns: 1fr 1fr 1.3fr; }
+  .lesson-page .lesson-bottombar--3 .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+}
+.lesson-page .lesson-progressbar > small { font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .lesson-page .lesson-body { font-size: calc(1.125rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-head { min-height: 60px; padding: 0 16px 0 8px; }
+  .lesson-page .lesson-tabs { top: 60px; }
+  .lesson-page .lesson-meta--below-tabs { padding-inline: 4px; }
+  .lesson-page .lesson-head h1 { font-size: 17px; }
+  .lesson-page .lesson-crumb-chapter { font-size: 13px; }
+  .lesson-page .lesson-head-back { width: 48px; height: 48px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 30px 40px 34px; }
+}
+.lesson-page .lesson-endpanels:empty { display: none; }
+@media (max-width: 639px) {
+  .lesson-page .lesson-head { min-height: 56px; padding: 0 6px; }
+  .lesson-page .lesson-meta--below-tabs { padding-top: 12px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-inline: -16px; border-inline: 0; border-radius: 0; padding: 18px 16px; }
+  .lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 40px; }
+}
+/* Màn cảm ứng (iPad ngang 1024–1279 vẫn có rail): đích chạm ≥ 44px cho mục lục, lối về, link phụ (D2). */
+@media (pointer: coarse) {
+  .lesson-page .lesson-toc a, .lesson-rail-back, .lesson-page .lesson-nav--rail .lesson-side-link, .class-rail-item, .class-rail .lesson-rail-back { min-height: 44px; }
+}
+
+/* ============================================================================================
+   MÀN RỘNG ≥ 1280px (27/10/2026): chữ giữ cột ≤ 62 ký tự (C2), còn bảng, mô phỏng, video, hình khổ rộng
+   lan sang khoảng trống bên phải — ngay tại chỗ câu nhắc tới chúng (N8). Rail và vị trí cột chữ không đổi.
+   Mép phải chung của phần lan = 100vw − 72px (trang bài và trang chương cùng mép; chừa nút Báo lỗi nổi ở góc phải). < 1280 không đổi gì.
+   ============================================================================================ */
+.lesson-layout--rail { --wide-bleed: 0px; }
+@media (min-width: 1280px) {
+  /* Cột giữa bắt đầu ở (100vw − 1200)/2 + 24 + 248 + 40, rộng 720 → phần thêm = 50vw − 504, tối đa 320px. */
+  .lesson-layout--rail { --wide-bleed: clamp(0px, calc(50vw - 504px), 320px); }
+  /* Thẻ lý thuyết nới sang phải nhưng vùng chữ bên trong giữ nguyên bề rộng (padding phải nuốt phần nới). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-right: calc(-1 * var(--wide-bleed)); padding-right: calc(36px + var(--wide-bleed)); }
+  /* Chỉ khối media đứng trực tiếp trong mạch bài mới lan; nằm trong hộp (.tl-box, .tl-quiz…) thì theo hộp.
+     Hình .fig vẽ ở khổ 420–460 giữ 420px (phóng to chữ trong hình sẽ to hơn chữ bài); chỉ hình vẽ khổ ≥ 600 lan —
+     liệt kê đúng bề rộng kèm dấu cách để "0 0 60 40" không khớp nhầm; khổ khác thì gắn .fig--wide khi soạn. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > :is(.tl-video, iframe, details.tl-details:has(> iframe), .tl-box--khung.tl-khung-on) { width: calc(100% + var(--wide-bleed)); max-width: none; }
+  /* Bảng (ContentHtml bọc mọi <table> trong .table-scroll): chỉ nới khi nội dung cần — bảng ngắn 3 cột vẫn
+     rộng bằng cột chữ như cũ, bảng nhiều cột/câu dài/có ảnh mới lan, tránh ô trống dàn ngang 900px. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll { width: max-content; min-width: 100%; max-width: calc(100% + var(--wide-bleed)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll > table { width: auto; min-width: 100%; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > figure.fig:is(.fig--wide, :has(> svg:is([viewBox^="0 0 600 "], [viewBox^="0 0 640 "], [viewBox^="0 0 700 "], [viewBox^="0 0 720 "], [viewBox^="0 0 750 "], [viewBox^="0 0 800 "], [viewBox^="0 0 900 "], [viewBox^="0 0 960 "], [viewBox^="0 0 1000 "], [viewBox^="0 0 1200 "]))) { width: min(calc(100% + var(--wide-bleed)), 860px); max-width: none; margin-left: 0; }
+}
+
+/* ============================================================================================
+   CỘT LỀ PHẢI ≥ 1280px (thầy duyệt 27/10/2026, trang mẫu https://claude.ai/artifact/BXikspAiK5RZ9EteMUEc8C).
+   features/lessons/margin-notes.ts chép chú thích số, định nghĩa thuật ngữ và ô "Số cần nhớ" của mỗi đoạn cấp đầu
+   vào <div class="tl-sn"> đặt ngay trước đoạn. ≥ 1280: khối đó float sang phần thẻ đã nới (--wide-bleed), bản gốc
+   trong bài ẩn; < 1280: khối lề ẩn, bài như cũ. Chữ 13,5px màu phụ, kẻ mảnh trái, không nền, không màu nhấn (N1, G1, M3).
+   ============================================================================================ */
+.exam-content .tl-sn { display: none; }
+@media (min-width: 1280px) {
+  /* flow-root chỉ cho mục có ghi chú lề (giữ float trong mục); mục khác không đổi gộp lề so với trước. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content { --sn-w: min(240px, calc(var(--wide-bleed) + 4px)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) { display: flow-root; }
+  /* Hộp lề có bề rộng lề âm bằng chính nó → chiếm 0px trong dòng, chữ đoạn văn không bị ép hẹp (kỹ thuật Tufte). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] :is(.exam-content, .exam-content > details.tl-more) > .tl-sn { display: grid; gap: 10px; float: right; clear: right; width: var(--sn-w); margin: 4px calc(-1 * (var(--sn-w) + 24px)) 14px 0; border-left: 1px solid var(--lesson-line); padding-left: 12px; color: var(--color-muted); font-size: 13.5px; font-weight: 400; line-height: 1.55; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn:has(+ p:hover) { color: var(--color-ink); }
+  .lesson-page .exam-content .tl-sn-n { margin-right: 5px; color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lesson-page .exam-content .tl-sn-item b { color: var(--color-ink); font-weight: 600; }
+  /* Ô số ở lề: mỗi ô một dòng, không khung (cột lề 1280px chỉ ~140px) — vẫn che, bấm nhãn để hiện giá trị (L1). */
+  .lesson-page .exam-content .tl-sn-nums { display: grid; gap: 2px; margin-top: 4px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num { display: block; min-height: 0; border: 0; border-radius: 0; background: none; padding: 2px 0; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { display: inline-block; min-height: 28px; padding-top: 4px; color: var(--color-ink); font-size: 13px; line-height: 1.5; text-decoration: underline dotted var(--color-muted); text-underline-offset: 3px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary::after { content: none; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > :not(summary) { display: block; font-size: 15px; }
+  /* Bản gốc trong bài: đã có ở lề thì ẩn (mỗi cỡ màn chỉ đúng một bản, trình đọc màn hình không nghe lặp). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content :is(.tl-nums--sn, .tl-fn--placed, .tl-fns--placed) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > :is(input, .tl-def) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > label { border-bottom-color: var(--color-muted); color: inherit; cursor: default; }
+  /* Số mũ đã có chữ ngay bên lề: không còn là liên kết (đích trong danh sách cuối bài đang ẩn). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn + p .tl-fn a { color: var(--color-muted); pointer-events: none; }
+  /* Mốc mục và khối lan rộng bắt đầu dưới ghi chú lề, không bao giờ đè lên nhau. */
+  /* Chỉ trong mục có ghi chú lề (đã flow-root): mục khác có float sẵn của thẻ (nút Thu gọn) sẽ bị đẩy xuống nếu clear. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) > :is(h3, h4, .table-scroll, .tl-video, iframe, details.tl-details:has(> iframe), figure.fig--wide, .tl-box--khung) { clear: right; }
+}
+/* iPad ngang / laptop cảm ứng ≥ 1280: nhãn ô số ở lề đủ đích chạm 44px (D2). */
+@media (min-width: 1280px) and (pointer: coarse) {
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
+}
+
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
 
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
@@ -1118,18 +1761,547 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Nêu được <strong>nội năng</strong> là gì, đơn vị, phụ thuộc <strong>nhiệt độ</strong> và <strong>thể tích (khối lượng)</strong>.</li>
-<li>Kể được <strong>hai cách làm biến đổi nội năng</strong>: thực hiện công và truyền nhiệt.</li>
-<li>Tính được nhiệt lượng $Q = mc\Delta t$; hiểu <strong>nhiệt dung riêng</strong>.</li>
-<li>Vận dụng <strong>định luật I</strong> $\Delta U = A + Q$ với đúng <strong>quy ước dấu</strong>.</li>
+<li>Nêu được <strong>nội năng</strong> và hai cách làm nó biến đổi.</li>
+<li>Tính được nhiệt lượng $Q = mc\Delta t$.</li>
+<li>Vận dụng <strong>định luật I</strong> $\Delta U = A + Q$ đúng dấu.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>7 câu ở mục Trả bài</strong>.</p>
-<p>⏱ Khoảng 17 phút · 6 mục · 6 câu tự kiểm — học 2 mục rồi quay lại cũng được.</p>
+<p>⏱ Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~38 phút · 6 mục · 6 câu tự kiểm — học 2 mục rồi quay lại cũng được.</p>
 </div>
 
+<h3 data-tap="1.2-3">I. Mở bài: hai thanh chạm vào lúc 6 giờ sáng</h3>
+
+<p>Sáng sớm, <strong>thanh chắn kim loại</strong> lạnh buốt tay, <strong>ghế gỗ</strong> cạnh đó chỉ hơi mát, dù nhiệt kế đều chỉ <strong>5 °C</strong>. Vậy buốt ấy từ đâu?</p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 298" role="img" aria-label="Bàn tay đặt lên thanh kim loại 5 độ C và thanh gỗ 5 độ C: kim loại rút nhiệt từ tay nhanh hơn nên thấy buốt hơn"><defs><marker id="f1-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f1-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f1-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f1-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="16" y="24" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Cùng 5 °C — vì sao kim loại buốt hơn gỗ?</text><rect x="30" y="140" width="170" height="46" rx="8" fill="rgba(56,189,248,.18)" stroke="#38bdf8" stroke-width="2.5"/><rect x="56" y="112" width="104" height="27" rx="13" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2"/><path d="M96 112 L62 50 L36 60 L66 112" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><text x="76" y="62" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tay em 33 °C</text><line x1="82" y1="142" x2="82" y2="180" stroke="#f87171" stroke-width="2.8"/><path d="M87.8,170.0 L82.0,180.0 L76.2,170.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="108" y1="142" x2="108" y2="180" stroke="#f87171" stroke-width="2.8"/><path d="M113.8,170.0 L108.0,180.0 L102.2,170.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="134" y1="142" x2="134" y2="180" stroke="#f87171" stroke-width="2.8"/><path d="M139.8,170.0 L134.0,180.0 L128.2,170.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="116" y="88" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">rút nhiệt</text><text x="116" y="106" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">rất nhanh</text><text x="115" y="208" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">kim loại</text><text x="115" y="228" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">5 °C</text><rect x="240" y="140" width="170" height="46" rx="8" fill="rgba(251,146,60,.20)" stroke="#fb923c" stroke-width="2.5"/><line x1="240" y1="152" x2="410" y2="152" stroke="#fb923c" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/><line x1="240" y1="174" x2="410" y2="174" stroke="#fb923c" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/><rect x="266" y="112" width="104" height="27" rx="13" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2"/><path d="M306 112 L272 50 L246 60 L276 112" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><line x1="318" y1="142" x2="318" y2="162" stroke="#f87171" stroke-width="2.8"/><path d="M323.8,152.0 L318.0,162.0 L312.2,152.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="326" y="88" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">rút nhiệt</text><text x="326" y="106" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">chậm</text><text x="325" y="208" fill="#fb923c" font-size="15" font-weight="700" text-anchor="middle">gỗ</text><text x="325" y="228" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">5 °C</text><line x1="16" y1="244" x2="424" y2="244" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><text x="16" y="266" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Cùng nhiệt độ, khác tốc độ dẫn nhiệt</text><text x="16" y="286" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">→ khác cảm giác</text></svg><figcaption>Hình 1. Cùng 5 °C, kim loại rút nhiệt từ tay nhanh hơn gỗ.</figcaption></figure>
+
+<div class="tl-box tl-box--think tl-note">
+<p class="tl-label">🤔 Dự đoán trước khi học</p>
+<p>Hai ấm nước đều ở <strong>60 °C</strong>: ấm A chứa 200 g, ấm B chứa 2 kg. So với ấm A, ấm B có nội năng</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q0" id="tl4-q0a"><label for="tl4-q0a" class="tl-opt tl-no">A. Bằng nhau — nội năng chỉ do nhiệt độ quyết định</label>
+<input type="radio" name="tl4-q0" id="tl4-q0b" checked><label for="tl4-q0b" class="tl-opt tl-ok">B. Lớn hơn — cùng nhiệt độ nhưng nhiều phân tử hơn</label>
+<input type="radio" name="tl4-q0" id="tl4-q0c"><label for="tl4-q0c" class="tl-opt tl-no">C. Nhỏ hơn — nhiều nước thì phân tử chậm hơn</label>
+<input type="radio" name="tl4-q0" id="tl4-q0d"><label for="tl4-q0d" class="tl-opt tl-no">D. Không so được</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Nhiệt độ cho biết mức chuyển động <em>trung bình</em> của mỗi phân tử, còn nội năng là <em>tổng</em> năng lượng của tất cả phân tử. Ấm B nhiều nước gấp 10 lần nên ở cùng nhiệt độ, tổng ấy gấp khoảng 10 lần.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Em đang cho nhiệt độ quyết định tất cả. Nhiệt độ chỉ nói mức chuyển động trung bình của <em>mỗi</em> phân tử; nội năng là <em>tổng</em> của cả khối. Cùng 60 °C, khối lượng càng lớn thì tổng càng lớn. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h3 data-tap="1.4">II. Kiến thức</h3>
+
+<h4 data-tap="1.4-5">1. Nội năng</h4>
+
+<p><strong>🔑 Nội năng = tổng động năng + thế năng phân tử</strong></p>
+
+<ul>
+<li>Nội năng $U$ (đơn vị <strong>J</strong>): tổng <em>động năng</em> và <em>thế năng</em> của các phân tử cấu tạo nên vật.</li>
+<li>Phụ thuộc <strong>nhiệt độ</strong> và <strong>thể tích</strong> (thể tích đổi thì khoảng cách, nên thế năng phân tử đổi).<br>Cùng chất, khối lượng càng lớn thì nội năng càng lớn.</li>
+<li>Không đo trực tiếp được — chỉ đo <em>phần biến thiên</em> qua công, nhiệt lượng.</li>
+</ul>
+
+<p>Thanh kim loại không lạnh hơn ghế gỗ, nhưng <em>dẫn nhiệt nhanh hơn</em> — tay mất năng lượng nhanh thì buốt.</p>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 1.</strong> Hai miếng sắt cùng khối lượng: miếng ngoài nắng 45 °C, miếng trong bóng râm 30 °C. Kết luận nào đúng về nội năng?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q1" id="tl4-q1a"><label for="tl4-q1a" class="tl-opt tl-no">A. Miếng trong bóng râm lớn hơn — giữ nhiệt tốt hơn</label>
+<input type="radio" name="tl4-q1" id="tl4-q1b"><label for="tl4-q1b" class="tl-opt tl-no">B. Bằng nhau — cùng là sắt, cùng khối lượng</label>
+<input type="radio" name="tl4-q1" id="tl4-q1c" checked><label for="tl4-q1c" class="tl-opt tl-ok">C. Miếng ngoài nắng lớn hơn — phân tử chuyển động nhanh hơn</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cùng chất, cùng khối lượng nên số phân tử như nhau; nội năng lúc này chỉ còn phụ thuộc nhiệt độ. 45 °C ứng với mức chuyển động phân tử nhanh hơn 30 °C.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> "Cùng chất, cùng khối lượng" chỉ loại bỏ khác nhau về <em>số phân tử</em>, không loại bỏ nhiệt độ. Hai miếng đang ở 45 °C và 30 °C nên nội năng khác nhau. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nội năng của một vật là gì? Đơn vị? Nó phụ thuộc những gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Nội năng $U$: tổng động năng và thế năng của các phân tử; đơn vị jun (J).</li>
+<li>Phụ thuộc nhiệt độ và thể tích; cùng chất, cùng nhiệt độ, khối lượng càng lớn thì nội năng càng lớn.</li>
+<li>Không đo trực tiếp được, chỉ đo được độ biến thiên của nội năng.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.1-2">2. Hai cách làm biến đổi nội năng</h4>
+
+<p><strong>🔑 Thực hiện công · Truyền nhiệt</strong></p>
+
+<ul>
+<li><strong>Thực hiện công:</strong> có lực làm vật dịch chuyển hoặc đổi thể tích. Nhận công → nội năng tăng; sinh công → giảm.</li>
+<li><strong>Truyền nhiệt:</strong> hai vật chênh nhiệt độ. Thu nhiệt → nội năng tăng; toả nhiệt → giảm.</li>
+</ul>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 316" role="img" aria-label="Hai cách làm biến đổi nội năng: nén khí bằng công và hơ nóng bằng truyền nhiệt, cùng làm nội năng tăng"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="16" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Hai cách làm biến đổi nội năng</text><text x="16" y="48" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">a) Thực hiện công</text><rect x="42" y="144" width="62" height="48" rx="0" fill="rgba(56,189,248,.16)" stroke="none" stroke-width="0"/><path d="M40 106 L40 188 Q40 194 46 194 L100 194 Q106 194 106 188 L106 106" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="54" cy="156" r="3.4" fill="#38bdf8"/><circle cx="73" cy="156" r="3.4" fill="#38bdf8"/><circle cx="92" cy="156" r="3.4" fill="#38bdf8"/><circle cx="54" cy="170" r="3.4" fill="#38bdf8"/><circle cx="73" cy="170" r="3.4" fill="#38bdf8"/><circle cx="92" cy="170" r="3.4" fill="#38bdf8"/><circle cx="54" cy="184" r="3.4" fill="#38bdf8"/><circle cx="73" cy="184" r="3.4" fill="#38bdf8"/><circle cx="92" cy="184" r="3.4" fill="#38bdf8"/><rect x="42" y="130" width="62" height="14" rx="3" fill="rgba(148,163,184,.35)" stroke="currentColor" stroke-width="2"/><line x1="73" y1="62" x2="73" y2="128" stroke="#f87171" stroke-width="2.8"/><path d="M78.8,118.0 L73.0,128.0 L67.2,118.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="84" y="92" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">đẩy xuống</text><text x="73" y="216" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">khí bị nén</text><text x="73" y="236" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">A dương</text><text x="162" y="48" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">b) Truyền nhiệt</text><rect x="176" y="104" width="66" height="90" rx="8" fill="rgba(248,113,113,.10)" stroke="currentColor" stroke-width="2.5"/><circle cx="188" cy="128" r="3.4" fill="#f87171"/><circle cx="209" cy="128" r="3.4" fill="#f87171"/><circle cx="230" cy="128" r="3.4" fill="#f87171"/><circle cx="188" cy="158" r="3.4" fill="#f87171"/><circle cx="209" cy="158" r="3.4" fill="#f87171"/><circle cx="230" cy="158" r="3.4" fill="#f87171"/><line x1="209" y1="220" x2="209" y2="178" stroke="#f87171" stroke-width="2.8"/><path d="M203.2,188.0 L209.0,178.0 L214.8,188.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="200" y="214" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">nhiệt</text><path d="M209 252 q-14 -14 0 -27 q14 13 0 27 z" fill="#fb923c" stroke="#fb923c" stroke-width="2"/><text x="224" y="246" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">ngọn lửa</text><text x="209" y="274" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">Q dương</text><text x="146" y="304" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">cùng một kết quả: nội năng tăng</text><line x1="294" y1="36" x2="294" y2="282" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/><text x="304" y="62" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Xoa hai bàn tay</text><text x="304" y="80" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">→ công ma sát</text><text x="304" y="114" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Hơ ống nghiệm</text><text x="304" y="132" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">trên ngọn lửa</text><text x="304" y="150" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">→ nhiệt truyền vào</text><text x="304" y="186" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Cách phân biệt:</text><text x="304" y="204" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">có lực làm vật</text><text x="304" y="222" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">dịch chuyển</text><text x="304" y="240" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">hay không?</text></svg><figcaption>Hình 2. Hai đường làm đổi nội năng: thực hiện công (có lực làm dịch chuyển) và truyền nhiệt (chênh nhiệt độ).</figcaption></figure>
+
+<!--video:tn-l12-noinang-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-noinang-01&quot;,&quot;ten&quot;:&quot;Bơm xe bằng tay: đo nhiệt độ thân bơm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-01-20261126.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Bơm nóng lên vì khí bị nén nhận công (A &gt; 0) nên nội năng khí tăng, không phải chủ yếu do ma sát giữa pit-tông và thành ống.&quot;,&quot;kiem&quot;:&quot;Bơm nhanh, chỗ nào nóng lên?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Bơm nhanh 45 lần. Chỗ nào trên thân bơm nóng nhất?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.3,&quot;chu&quot;:&quot;Ấn nhanh; đo nhiệt độ thân bơm, ở đáy, sau 0, 10, 20, 30, 45 lần ấn.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.9,&quot;chu&quot;:&quot;Đáy, gần van nóng nhất: 26,0 → 34,0 °C sau 45 lần ấn.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.9,&quot;chu&quot;:&quot;Nhận công A &gt; 0, ấn nhanh Q ≈ 0 nên ΔU &gt; 0; khí bị nén ở đáy truyền nhiệt ra thành.\nMa sát dọc cả ống không giải thích đáy nóng nhất.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38.9,&quot;chu&quot;:&quot;Chưa đo được nhiệt độ khí bên trong.\nChưa biết ma sát góp bao nhiêu.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.1,&quot;cau_hoi&quot;:&quot;Bơm xe nhanh 45 lần. Chỗ nào trên thân bơm nóng nhất?&quot;,&quot;chon&quot;:[&quot;A. Phần trên, gần tay cầm&quot;,&quot;B. Đều dọc cả thân bơm&quot;,&quot;C. Phần đáy, gần van&quot;,&quot;D. Không chỗ nào nóng lên&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Thân bơm nóng lên rõ rệt, nhất là phần đáy gần van. Xem số đo ở đoạn kế.&quot;,&quot;giai_thich_sai&quot;:&quot;Số đo cho thấy nhiệt độ thân bơm có tăng và không đồng đều dọc ống. Xem số đo ở đoạn kế rồi so với dự đoán của em.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.7,&quot;cau_hoi&quot;:&quot;Cùng bơm đó, ấn nhanh 60 lần thì đáy thân bơm lên 37,0 °C. Ấn chậm 60 lần, mỗi lần cách vài giây. Đáy thân bơm lên tới:&quot;,&quot;chon&quot;:[&quot;A. Cao hơn 37,0 °C&quot;,&quot;B. Đúng 37,0 °C&quot;,&quot;C. Thấp hơn 37,0 °C&quot;,&quot;D. Vẫn 26,0 °C&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Bơm lâu hơn không làm khí nhận thêm công: vẫn 60 lần nén. Ấn chậm thì trong lúc nén khí kịp toả nhiệt (Q âm), nên ΔU = A + Q nhỏ hơn và thân bơm nóng ít hơn.&quot;,&quot;Công nén như nhau, nhưng ấn chậm thì Q không còn ≈ 0: khí toả bớt nhiệt ra ngoài trong lúc nén, nên đáy thân bơm nóng ít hơn 37,0 °C.&quot;,&quot;Ấn chậm thì khí kịp toả nhiệt ra ngoài trong lúc nén (Q âm), nên ΔU = A + Q nhỏ hơn, thân bơm lên thấp hơn 37,0 °C.&quot;,&quot;Khí vẫn nhận công A &gt; 0 ở mỗi lần nén nên vẫn nóng lên một ít; chỉ là ấn chậm thì nhiệt kịp thoát nên thấp hơn 37,0 °C.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-01-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Bơm xe đạp, ấn nhanh nhiều lần</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-01-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-01-20261126.webp" controls preload="none" playsinline title="bơm xe đạp, ấn nhanh nhiều lần" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Ấn bơm nhanh: chỗ nào trên thân bơm nóng nhất?</p>
+</div>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-noinang-01">
+<p class="tl-label">🔬 Thí nghiệm: bơm xe bằng tay — nóng ở đâu?</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và điều rút ra</summary>
+<ol class="tl-steps">
+<li><strong>Giả thuyết cần kiểm:</strong> bơm nóng vì khí bị nén <em>nhận công</em>, không phải chủ yếu do ma sát pit-tông.</li>
+<li><strong>Dự đoán nếu đúng:</strong> nếu do nén khí thì nhiệt độ thân bơm tăng theo mức khí bị nén ở chỗ đó; nếu do ma sát thì tăng đều dọc đoạn pit-tông trượt. Bơm nhanh nóng hơn bơm chậm.</li>
+<li><strong>Dụng cụ và cách đo:</strong>
+<details class="tl-details tl-more">
+<summary>Bấm xem dụng cụ và các bước</summary>
+<p>(1) Bơm xe đạp tay; (2) bánh xe non hơi; (3) đồng hồ bấm giây.</p>
+<p><strong>Làm:</strong> bơm nhanh khoảng 30 giây (40–50 lần ấn), sờ dọc thân ống bơm từ trên xuống đáy, rồi sờ lại sau 2 phút nghỉ. Chờ bơm và tay nguội, lặp lại với cùng số lần ấn nhưng ấn thật chậm.</p>
+<p><strong>Coi rằng</strong> mỗi lần ấn nhanh khí không kịp trao đổi nhiệt ($Q \approx 0$). <strong>Bỏ qua</strong> nhiệt từ tay truyền sang thân bơm.</p>
+</details></li>
+<li><strong>Quan sát:</strong> sờ (hoặc đo bằng nhiệt kế hồng ngoại) phần trên, phần giữa và phần đáy thân bơm; ghi chỗ nào nóng nhất. So độ nóng sau khi bơm nhanh và sau khi bơm chậm.</li>
+<li><strong>Rút ra:</strong> chỗ nóng nhất là chỗ khí bị nén nhiều nhất thì ủng hộ giả thuyết: khí nhận công ($A \gt 0$) nên nội năng tăng, khí nóng rồi truyền nhiệt ra thân bơm; bơm chậm thì nhiệt kịp thoát ra. Ma sát xảy ra dọc cả đoạn pit-tông trượt nên chỉ làm nóng đều.</li>
+<li><strong>Chưa nói được gì:</strong> nhiệt độ khí bên trong; ma sát góp bao nhiêu phần.</li>
+</ol>
+</details>
+</div>
+
+<!--video:sau:tn-l12-noinang-01-->
+<div class="tl-box tl-box--video tl-note">
+<p class="tl-label">🎬 Xem video: bơm xe đạp nóng lên</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/Ow1rL1MzsBI?rel=0&start=0&end=30" title="bơm xe đạp nóng lên" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nếu không xem được video:</strong><br>
+Video tiếng Anh: hoạt hình khí trong thân bơm bị nén lại.<br>
+Phần đáy bơm, gần van, được tô màu cam đỏ vì khí bị nén mạnh nhất ở đó.</p>
+<p><strong>Nhìn vào:</strong> Chỗ nào của bơm nóng nhất, và vì sao?</p>
+</div>
+
+
+<h4 data-tap="2.3">Thí nghiệm Joule: công làm nóng nước</h4>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-noinang-03">
+<p class="tl-label">🔬 Thí nghiệm Joule: quả nặng quay cánh khuấy</p>
+<ol class="tl-steps">
+<li><strong>Giả thuyết cần kiểm:</strong> công cơ học làm tăng nội năng y như nhiệt lượng.</li>
+<li><strong>Dự đoán nếu đúng:</strong> không đun mà nước vẫn nóng; công gấp đôi thì $\Delta t$ gấp đôi.</li>
+<li><strong>Dụng cụ và cách đo:</strong>
+<details class="tl-details tl-more">
+<summary>Bấm xem dụng cụ, cách đo, bảng số liệu</summary>
+<p>(1) Quả nặng khối lượng $M$ treo dây vắt qua ròng rọc; (2) trục quấn dây gắn cánh khuấy; (3) bình nước cách nhiệt có vách chắn để nước không quay theo; (4) nhiệt kế chính xác.</p>
+<figure class="fig" data-tl="1"><img src="/assets/hinh/l12-noi-nang-dl1/may-joule.webp" alt="Tranh khắc máy Joule: quả nặng treo dây qua ròng rọc, trục quay cánh khuấy trong bình nước, nhiệt kế bên trái, thước bên phải" loading="lazy" width="900" height="742" style="max-width:100%;height:auto"><figcaption>Quả nặng rơi → dây quay cánh khuấy → nước nóng lên.<br>Nhiệt kế đo độ tăng nhiệt độ.<br>Thước đo độ cao rơi.<br>Tranh khắc thế kỉ 19, J. Abbott, Wikimedia Commons, phạm vi công cộng</figcaption></figure>
+<p><strong>Làm:</strong> thả quả nặng rơi độ cao $h$, dây kéo trục quay cánh khuấy; cuộn dây lại, thả lặp $n$ lần; đọc nhiệt độ nước trước và sau. <strong>Coi rằng</strong> toàn bộ công $A = nMgh$ truyền cho nước. <strong>Bỏ qua</strong> nhiệt dung của bình và cánh khuấy.</p>
+<div class="table-scroll"><table class="tl-table tl-table--data">
+<thead><tr><th>$n$</th><th>$A = nMgh$ (J)</th><th>$\Delta t$ (K)</th><th>$\dfrac{A}{m\Delta t}$ (J/(kg·K))</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>1 960</td><td>1,13</td><td>4 336</td></tr>
+<tr><td>10</td><td>3 920</td><td>2,25</td><td>4 356</td></tr>
+<tr><td>15</td><td>5 880</td><td>3,38</td><td>4 349</td></tr>
+<tr><td>20</td><td>7 840</td><td>4,50</td><td>em tự tính</td></tr>
+</tbody></table></div>
+<p>Em tự tính ô cuối: có gần các ô trên không? So với nhiệt dung riêng của nước thì sao?</p>
+<p><strong>Sai số:</strong> một phần công mất cho ma sát ròng rọc, động năng quả nặng lúc chạm sàn và nhiệt sang bình, nên $\Delta t$ đo được nhỏ hơn mức lí tưởng → tỉ số <em>lớn hơn</em> 4 180. Giảm bằng cách trừ động năng $\tfrac{1}{2}Mv^2$ lúc chạm sàn và tính thêm phần nhiệt bình nhận.</p>
+<p><small>Số liệu minh hoạ, không phải số đo của Joule: tính từ $\Delta t = 0{,}96\,nMgh/(mc)$ với $M = 20$ kg, $h = 2{,}00$ m, $g = 9{,}8$ m/s², $m = 0{,}400$ kg nước, $c = 4\,180$ J/(kg·K), coi 4% công bị hao.</small></p>
+</details></li>
+<li><strong>Quan sát:</strong> nước nóng dần theo số lần thả; tỉ số $A/(m\Delta t)$ gần như không đổi qua các lần.</li>
+<li><strong>Rút ra:</strong> cánh khuấy làm các lớp nước cọ xát, chuyển động có hướng thành hỗn loạn của phân tử: nội năng tăng. Công và nhiệt lượng tương đương nên cộng được thành $\Delta U = A + Q$.</li>
+<li><strong>Chưa nói được gì:</strong> nội năng ban đầu của nước — chỉ đo được phần biến thiên.</li>
+</ol>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 2.</strong> Về hai thí nghiệm trên, phát biểu nào <strong>sai</strong>?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q2" id="tl4-q2a"><label for="tl4-q2a" class="tl-opt tl-no">A. Bơm nhanh, đáy ống bơm nóng nhất</label>
+<input type="radio" name="tl4-q2" id="tl4-q2b"><label for="tl4-q2b" class="tl-opt tl-no">B. Công và nhiệt lượng tương đương, cộng được với nhau</label>
+<input type="radio" name="tl4-q2" id="tl4-q2c" checked><label for="tl4-q2c" class="tl-opt tl-ok">C. Ống bơm nóng chủ yếu do pit-tông cọ xát thành ống</label>
+<input type="radio" name="tl4-q2" id="tl4-q2d"><label for="tl4-q2d" class="tl-opt tl-no">D. Sờ thân bơm không biết được nhiệt độ khí bên trong</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng — C sai.</strong> Ma sát có, nhưng pit-tông cọ dọc cả ống, vậy mà đáy ống (chỗ khí bị nén mạnh nhất) mới nóng nhất. Nguyên nhân chính là khí <em>nhận công</em> khi bị nén: $A \gt 0$ nên nội năng tăng. A là hiện tượng, B là kết luận của Joule, D là giới hạn của phép sờ tay — cả ba đều đúng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Em đang chọn một phát biểu đúng.<br>A là <em>hiện tượng</em> thấy được: đáy ống nóng nhất.<br>B là <em>kết luận</em> của Joule: công và nhiệt lượng tương đương.<br>D là <em>giới hạn</em>: tay chỉ cảm nhận thân bơm.<br>Phát biểu sai nằm ở <em>cơ chế</em>. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Kể hai cách làm biến đổi nội năng và dấu hiệu phân biệt.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1–2·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Thực hiện công: có lực làm vật dịch chuyển hoặc đổi thể tích; nhận công thì nội năng tăng, sinh công thì giảm.</li>
+<li>Truyền nhiệt: hai vật chênh nhiệt độ; thu nhiệt thì nội năng tăng, toả nhiệt thì giảm.</li>
+<li>Bơm nóng chủ yếu vì khí bị nén nhận công; Joule: công và nhiệt lượng tương đương, cộng được.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1">3. Nhiệt lượng – nhiệt dung riêng</h4>
+
+<p><strong>🔑 Q = mcΔt · c là "sức ì" của chất với nhiệt</strong></p>
+
+<ul>
+<li><strong>Nhiệt dung riêng</strong> = nhiệt lượng cho 1 kg chất tăng thêm 1 K. Nước 4180 · nhôm 880 · đồng 380 · chì ~130, đơn vị J/(kg·K).</li>
+<li>Mẹo nhớ: <strong>c lớn = khó nóng, khó nguội</strong>.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Nhiệt lượng vật thu vào hoặc toả ra</p>
+<p>$$Q = mc\left(t_2 - t_1\right) = mc\Delta t$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$Q$</span><span>nhiệt lượng (J)</span></li>
+<li><span class="tl-sym">$m$</span><span>khối lượng vật (kg)</span></li>
+<li><span class="tl-sym">$c$</span><span>nhiệt dung riêng của chất (J/(kg·K))</span></li>
+<li><span class="tl-sym">$\Delta t$</span><span>độ biến thiên nhiệt độ, $t_2 - t_1$ (K hoặc °C)</span></li>
+</ul>
+</div>
+
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-noi-nang-dl1/hinh-nhiet-luong-3-yeu-to.webp" alt="Ba cặp hình trụ nhận nhiệt: (a) nhiệt gấp đôi thì độ tăng nhiệt độ gấp đôi, (b) khối lượng gấp đôi thì cần nhiệt gấp đôi, (c) cùng khối lượng và cùng độ tăng nhiệt độ, nước cần nhiệt gấp 10,8 lần đồng" loading="lazy" width="708" height="858"><figcaption></figcaption></figure>
+<ol class="tl-fns"><li id="tl-fn-h3">Hình 3. Q tăng theo (a) độ tăng nhiệt độ, (b) khối lượng, (c) chất: nước cần nhiệt gấp 10,8 lần đồng.<details class="tl-details tl-more"><summary>Nhãn tiếng Anh</summary>Q = nhiệt lượng · m = khối lượng · ΔT = độ tăng nhiệt độ · Cu = đồng · water = nước.</details>Hình: OpenStax College Physics 2e, Hình 14.4, CC BY‑NC‑SA 4.0</li></ol>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 3.</strong> Cần bao nhiêu nhiệt lượng để đun 2 kg nước từ 25 °C lên 100 °C? Lấy $c = 4200\ \text{J/(kg·K)}$.</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q3" id="tl4-q3a"><label for="tl4-q3a" class="tl-opt tl-no">A. $210\ 000\ \text{J}$</label>
+<input type="radio" name="tl4-q3" id="tl4-q3b" checked><label for="tl4-q3b" class="tl-opt tl-ok">B. $630\ 000\ \text{J}$</label>
+<input type="radio" name="tl4-q3" id="tl4-q3c"><label for="tl4-q3c" class="tl-opt tl-no">C. $840\ 000\ \text{J}$</label>
+<input type="radio" name="tl4-q3" id="tl4-q3d"><label for="tl4-q3d" class="tl-opt tl-no">D. $8\ 400\ \text{J}$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $Q = mc\Delta t = 4200 \times 2 \times \left(100 - 25\right) = 630\ 000\ \text{J} = 630\ \text{kJ}$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> $\Delta t$ là <em>độ tăng</em> nhiệt độ, phải lấy $100 - 25 = 75\ \text{K}$. Ra 210 000 J là lấy $\Delta t = 25$.<br>Ra 840 000 J là lấy $\Delta t = 100$.<br>Ra 8 400 J là quên nhân độ tăng nhiệt độ, mới lấy $c \times m$.<br>Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nhiệt dung riêng là gì? Viết công thức tính nhiệt lượng khi vật đổi nhiệt độ.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Nhiệt dung riêng $c$: nhiệt lượng cần để 1 kg chất tăng thêm 1 K; nước $4180$ J/(kg·K).</li>
+<li>$Q = mc\Delta t$, $\Delta t = t_2 - t_1$ tính theo °C hay K như nhau.</li>
+<li>$c$ lớn thì khó nóng, khó nguội.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.2-3">4. Định luật I Nhiệt động lực học</h4>
+
+<p><strong>🔑 ΔU = A + Q · Nhận vào thì dương</strong></p>
+
+<ul>
+<li>Phát biểu: <strong>Độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được.</strong></li>
+<li>Quy ước dấu: $A \gt 0$ hệ <em>nhận</em> công, $A \lt 0$ hệ <em>sinh</em> công; $Q \gt 0$ hệ <em>thu</em> nhiệt, $Q \lt 0$ hệ <em>toả</em> nhiệt.<br>$\Delta U \gt 0$: nội năng tăng.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Định luật I Nhiệt động lực học</p>
+<p>$$\Delta U = A + Q$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$\Delta U$</span><span>độ biến thiên nội năng của hệ (J)</span></li>
+<li><span class="tl-sym">$A$</span><span>công hệ nhận được (J)</span></li>
+<li><span class="tl-sym">$Q$</span><span>nhiệt lượng hệ nhận được (J)</span></li>
+</ul>
+</div>
+
+
+<!--video:tn-l12-noinang-04-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-noinang-04&quot;,&quot;ten&quot;:&quot;Xilanh cách nhiệt: kéo pit-tông ra và rút vách ngăn&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-04-20261121.mp4&quot;,&quot;tong_giay&quot;:50,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Một bạn cho rằng: xilanh đã cách nhiệt thì nội năng khí không đổi, nên nhiệt độ khí giữ nguyên dù nén hay cho dãn.&quot;,&quot;kiem&quot;:&quot;Cách nhiệt: nhiệt độ khí có đổi?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.3,&quot;chu&quot;:&quot;Khí đã nén ở 50 cm³, 476 K. Kéo pit-tông ra tới 100 cm³. Nhiệt độ khí thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.8,&quot;chu&quot;:&quot;Xilanh, pit-tông cách nhiệt; khí argon.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:15.3,&quot;chu&quot;:&quot;Kéo ra: T về 300 K. Đẩy vào: T lại ≈ 476 K. Hai lần đều Q = 0.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:23.4,&quot;chu&quot;:&quot;Cách nhiệt chỉ có nghĩa Q = 0. Khí sinh công nên ΔU = A âm, T giảm.\nPhân tử va pit-tông đang lùi thì bật ra chậm hơn.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.3,&quot;chu&quot;:&quot;Xilanh thật vẫn dẫn nhiệt chậm.\nSố liệu từ mô hình, không phải số đo thật.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.6,&quot;cau_hoi&quot;:&quot;Xilanh và pit-tông cách nhiệt chứa khí argon đã bị nén: 50 cm³, 476 K. Kéo pit-tông ra tới 100 cm³. Nhiệt độ khí sẽ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Không đổi, vì xilanh cách nhiệt&quot;,&quot;B. Tăng&quot;,&quot;C. Giảm&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Cách nhiệt chỉ có nghĩa Q = 0. Khí đẩy pit-tông ra là sinh công, A ≈ −8,8 J, nên ΔU = A âm: nhiệt độ giảm từ khoảng 476 K về 300 K.&quot;,&quot;giai_thich_sai&quot;:&quot;Cách nhiệt chỉ chặn trao đổi nhiệt (Q = 0), không chặn công. Khí đẩy pit-tông ra là sinh công (A âm), nên ΔU = A + Q = A, âm: nội năng giảm, nhiệt độ giảm.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:42.1,&quot;cau_hoi&quot;:&quot;Khí lí tưởng trong xilanh dẫn nhiệt (không cách nhiệt) bị nén chậm, nhiệt độ khí giữ 300 K. Nhiệt lượng Q khí nhận dương hay âm?&quot;,&quot;chon&quot;:[&quot;A. Q = 0, không trao đổi nhiệt&quot;,&quot;B. Q dương, khí nhận nhiệt&quot;,&quot;C. Q âm, khí toả nhiệt&quot;,&quot;D. Chưa đủ dữ kiện để biết&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;T không đổi nên ΔU = 0, nhưng khí bị nén vẫn nhận công (A dương). Từ ΔU = A + Q = 0 suy ra Q = −A, âm: khí toả nhiệt. ΔU = 0 không có nghĩa Q = 0.&quot;,&quot;Khí bị nén nhận công A dương; T giữ 300 K nên ΔU = 0. Từ ΔU = A + Q suy ra Q = −A, âm: khí toả nhiệt chứ không nhận nhiệt.&quot;,&quot;T giữ 300 K nên nội năng khí lí tưởng không đổi, ΔU = 0. Khí nhận công A dương nên Q = −A, âm: khí toả ra ngoài đúng bằng công nhận được.&quot;,&quot;Đủ dữ kiện: T không đổi nên ΔU = 0 (khí lí tưởng); bị nén nên A dương. Từ ΔU = A + Q suy ra Q = −A, âm.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-04-20261121.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Xilanh cách nhiệt, nén và rút vách</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-04-20261121.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-04-20261121.webp" controls preload="none" playsinline title="xilanh cách nhiệt, nén và rút vách" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Kéo pit-tông ra trong xilanh cách nhiệt: nhiệt độ khí có đổi không?</p>
+</div>
+
+<details class="tl-details tl-more" data-exp="tn-l12-noinang-04">
+<summary>📋 Bấm xem: dấu $A$, $Q$ ở ba quá trình</summary>
+<div class="table-scroll"><table class="tl-table">
+<thead>
+<tr><th>Quá trình</th><th>$A$ và $Q$</th><th>Dấu hiệu nhận biết</th></tr>
+</thead>
+<tbody>
+<tr><td>Nén khí nhanh, không kịp trao đổi nhiệt</td><td>$A \gt 0$, $Q = 0$</td><td>$\Delta U \gt 0$ — khí nóng lên</td></tr>
+<tr><td>Khí giãn nở, không trao đổi nhiệt</td><td>$A \lt 0$, $Q = 0$</td><td>$\Delta U \lt 0$ — khí lạnh đi</td></tr>
+<tr><td>Đun khí trong bình kín, thể tích không đổi</td><td>$A = 0$, $Q \gt 0$</td><td>$\Delta U \gt 0$ — khí nóng lên</td></tr>
+</tbody>
+</table></div>
+</details>
+
+
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Phát biểu định luật I Nhiệt động lực học và viết hệ thức.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$\Delta U = A + Q$: độ biến thiên nội năng bằng tổng công và nhiệt lượng hệ nhận được.</li>
+<li>$A \gt 0$ hệ nhận công, $A \lt 0$ hệ sinh công; $Q \gt 0$ hệ thu nhiệt, $Q \lt 0$ hệ toả nhiệt.</li>
+<li>Nén nhanh: $A \gt 0$, $Q = 0$ nên khí nóng lên; giãn nở không trao đổi nhiệt thì khí lạnh đi.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.4">5. Đo nhiệt lượng bằng số liệu thực</h4>
+
+<p><strong>🔑 P·τ là nhiệt đưa vào · c là ẩn cần tìm</strong></p>
+
+<!--video:tn-l12-noinang-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-noinang-02&quot;,&quot;ten&quot;:&quot;Bình nước trên bếp điện có oát kế: tính c từ số đo&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-02-20261126.mp4&quot;,&quot;tong_giay&quot;:48.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Nhiệt lượng bếp đưa vào Q = P·τ làm nước nóng lên theo Q = m·c·Δt, nên c = P·τ/(m·Δt) là hằng số của nước (4 180 J/(kg·K)).&quot;,&quot;kiem&quot;:&quot;Đo c: so với sách ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Sách ghi c = 4 180 J/(kg·K). c đo được so với 4 180 thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.9,&quot;chu&quot;:&quot;Bếp điện, oát kế, nhiệt kế, bình nước đậy nắp; khuấy đều, ghi mỗi 20 s.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.5,&quot;chu&quot;:&quot;c ≈ 4 348 → 4 412, lớn hơn 4 180 (sách), tăng dần theo τ.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.5,&quot;chu&quot;:&quot;Một phần nhiệt ra bình và không khí: Δt đo nhỏ hơn lí tưởng (18,1 so với 19,1 K) nên c tính ra lớn hơn.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38.3,&quot;chu&quot;:&quot;Chưa biết nhiệt mất bao nhiêu.\nChưa biết c có đổi theo khối lượng m không.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.7,&quot;cau_hoi&quot;:&quot;Đo nhiệt dung riêng của nước bằng bình này. c tính ra so với 4 180 J/(kg·K) thế nào?&quot;,&quot;chon&quot;:[&quot;A. Nhỏ hơn 4 180&quot;,&quot;B. Bằng đúng 4 180&quot;,&quot;C. Lớn hơn 4 180&quot;,&quot;D. Lúc lớn hơn, lúc nhỏ hơn 4 180&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Cả các mốc đo đều cho c lớn hơn 4 180. Xem số đo ở đoạn kế.&quot;,&quot;giai_thich_sai&quot;:&quot;Số liệu thật đi theo một hướng rõ rệt chứ không đúng hay lệch lúc này lúc khác. Xem số đo ở đoạn kế rồi so với dự đoán của em.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:42.7,&quot;cau_hoi&quot;:&quot;Vẫn bình đó, ở mốc 20 s, nhưng đầu nhiệt kế đặt sát dây đốt. c tính ra so với 4 348 J/(kg·K):&quot;,&quot;chon&quot;:[&quot;A. Lớn hơn 4 348&quot;,&quot;B. Bằng 4 348&quot;,&quot;C. Nhỏ hơn 4 348&quot;,&quot;D. Không tính được&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Sát dây đốt nước nóng hơn chỗ khác, nhiệt kế chỉ cao hơn nhiệt độ trung bình của nước. Δt đọc được lớn hơn nên c = P·τ/(m·Δt) nhỏ hơn 4 348.&quot;,&quot;Chỗ sát dây đốt nóng hơn phần còn lại của nước, nên Δt đọc được lớn hơn và c = P·τ/(m·Δt) nhỏ hơn 4 348.&quot;,&quot;Nhiệt kế sát dây đốt chỉ cao hơn nhiệt độ trung bình của nước, Δt đọc được lớn hơn nên c = P·τ/(m·Δt) nhỏ hơn 4 348.&quot;,&quot;Vẫn có P, τ, m và Δt đọc được nên vẫn tính được c. Chỉ là Δt đọc sát dây đốt lớn hơn, nên c ra nhỏ hơn 4 348.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Nhiệt lượng kế, dây điện trở 500 W</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-02-20261126.webp" controls preload="none" playsinline title="nhiệt lượng kế, dây điện trở 500 W" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> c tính ra từ số đo so với 4 180 J/(kg·K) thế nào?</p>
+</div>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-noinang-02">
+<p class="tl-label">📊 Số liệu: đo $c$ của nước bằng bếp điện</p>
+<p>Đun <strong>0,500 kg</strong> nước, oát kế chỉ <strong>$P = 500\ \text{W}$</strong> nên sau $\tau$ giây bếp đưa vào $Q = P\tau$.</p>
+<ol class="tl-steps">
+<li><strong>Làm:</strong>
+<details class="tl-details tl-more">
+<summary>Bấm xem cách đo và bảng số liệu</summary>
+<p>Cân nước, cho vào nhiệt lượng kế, bật bếp, khuấy nhẹ, đọc nhiệt độ mỗi 20 s.</p>
+<div class="table-scroll"><table class="tl-table tl-table--data">
+<thead>
+<tr><th>$\tau$ (s)</th><th>$t$ (°C)</th><th>$Q = P\tau$ (J)</th><th>$c = \dfrac{Q}{m\Delta t}$</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>25,0</td><td>—</td><td>—</td></tr>
+<tr><td>20</td><td>29,6</td><td>10 000</td><td>4 348</td></tr>
+<tr><td>40</td><td>34,1</td><td>20 000</td><td>4 396</td></tr>
+<tr><td>60</td><td>38,6</td><td>30 000</td><td>4 412</td></tr>
+<tr><td>80</td><td>43,1</td><td>40 000</td><td>em tự tính</td></tr>
+</tbody>
+</table></div>
+<p>Em tự tính ô cuối ($\Delta t$ so với 25,0 °C).</p>
+<p><small>Số liệu minh hoạ, tính từ mô hình có hao nhiệt tăng dần (khoảng 4% → 5,5%), không phải số đo thật.</small></p>
+</details></li>
+<li><strong>Quan sát:</strong> nhiệt độ tăng gần đều; $c$ tính ra quanh <strong>4,4.10³ J/(kg·K)</strong>, tăng dần theo $\tau$; sách tra 4 180.</li>
+<li><strong>Rút ra:</strong> một phần nhiệt mất ra môi trường và làm nóng bình nên $\Delta t$ đo nhỏ hơn lí tưởng, $c$ ra <em>lớn hơn</em> giá trị thật; nước càng nóng thì mất càng nhiều nên $c$ tăng dần.</li>
+<li><strong>Giảm sai số:</strong> đậy nắp, khuấy đều, chỉ đun $\Delta t$ chừng 10 K; hoặc bắt đầu thấp hơn nhiệt độ phòng chừng ấy để phần nhận lúc đầu bù phần mất lúc sau.</li>
+</ol>
+</div>
+
+
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl4-q4-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl4-q4-conf" value="khong"> Không chắc</label></p>
+<p><strong>Câu 4.</strong> Khí trong xilanh nhận nhiệt 100 J; khí giãn nở sinh công 60 J. Độ biến thiên nội năng của khí là</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q4" id="tl4-q4a"><label for="tl4-q4a" class="tl-opt tl-no">A. $+160\ \text{J}$</label>
+<input type="radio" name="tl4-q4" id="tl4-q4b"><label for="tl4-q4b" class="tl-opt tl-no">B. $-40\ \text{J}$</label>
+<input type="radio" name="tl4-q4" id="tl4-q4c"><label for="tl4-q4c" class="tl-opt tl-no">C. $+60\ \text{J}$</label>
+<input type="radio" name="tl4-q4" id="tl4-q4d" checked><label for="tl4-q4d" class="tl-opt tl-ok">D. $+40\ \text{J}$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Khí <em>thu</em> nhiệt: $Q = +100\ \text{J}$; khí <em>sinh</em> công: $A = -60\ \text{J}$. Vậy $\Delta U = -60 + 100 = +40\ \text{J}$ — nội năng tăng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Nhiệt 100 J khí <em>nhận</em> → $Q = +100$.<br>Công 60 J khí <em>sinh ra, mất đi</em> → $A = -60$, không phải $+60$.<br>Ra $+160$ là quên đổi dấu công.<br>Ra $-40$ là đổi dấu nhầm cả nhiệt.<br>Ra $+60$ là chỉ lấy phần công, bỏ sót nhiệt khí nhận.<br>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.<br>Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🧪 Thử với mô phỏng: đun các vật cùng lúc</summary>
+<iframe src="https://phet.colorado.edu/sims/html/energy-forms-and-changes/latest/energy-forms-and-changes_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Năng lượng: các dạng và sự chuyển hoá"></iframe>
+<p><strong>Thử:</strong></p>
+<ol class="tl-steps">
+<li>Chọn màn hình <strong>Phần giới thiệu</strong>. Tích ô <strong>Mở 2 bếp</strong>. Kéo <strong>Sắt</strong> và <strong>Gạch</strong> đặt lên hai bếp. Theo em, vật nào nóng lên nhanh hơn khi nhận cùng nhiệt lượng?</li>
+<li>Kéo nhiệt kế sang từng vật để đọc nhiệt độ. Đặt thanh <strong>Nóng – Mát</strong> của hai bếp ở cùng mức rồi theo dõi.</li>
+<li>Làm lại với <strong>Nước</strong> và <strong>Dầu Olive</strong> (đặt cốc lên bếp). Tích <strong>Biểu tượng năng lượng</strong> để thấy năng lượng đi vào vật. Rút ra điều gì về nhiệt dung riêng $c$?</li>
+</ol>
+<p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đo $c$ của nước bằng bếp điện thế nào? Vì sao $c$ đo được lớn hơn 4 180?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Bếp công suất $P$ đưa vào $Q = P\tau$; tính $c = \dfrac{Q}{m\Delta t}$.</li>
+<li>$c$ đo được lớn hơn $4180$ vì một phần nhiệt mất ra môi trường và làm nóng bình.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.1">III. Ba cái bẫy sập nhiều nhất</h3>
+
+<div class="tl-trap">
+<h4>Bẫy 1: "Vật nhiều nội năng hơn thì nóng hơn"</h4>
+
+<p>Nội năng là <em>tổng</em>; nhiệt độ chỉ là <em>mức trung bình mỗi phân tử</em>. Chậu nước ấm có thể chứa nội năng lớn hơn hẳn một giọt nước sôi.</p>
+
+<details class="tl-details tl-more">
+<summary>📋 Bấm xem: bảng so nhiệt độ với nội năng, kèm ví dụ</summary>
+<table class="tl-table">
+<thead>
+<tr><th>Nhiệt độ</th><th>Nội năng</th></tr>
+</thead>
+<tbody>
+<tr><td>Mức chuyển động <em>trung bình</em> của phân tử</td><td><em>Tổng</em> động năng và thế năng của mọi phân tử</td></tr>
+<tr><td>Không phụ thuộc khối lượng</td><td>Tăng theo khối lượng (số phân tử)</td></tr>
+<tr><td>Quyết định chiều truyền nhiệt</td><td>Không quyết định chiều truyền nhiệt</td></tr>
+</tbody>
+</table>
+
+<p>Ví dụ: miếng sắt nhỏ 1 000 °C có ít phân tử nên tổng nội năng có thể nhỏ hơn bể nước 30 °C có vô số phân tử. <strong>Không so nội năng chỉ bằng nhiệt độ</strong> khi khối lượng khác nhau.</p>
+</details>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 2: "Nhiệt lượng là năng lượng chứa trong vật"</h4>
+
+<p>Vật <em>chứa</em> nội năng $U$, không chứa nhiệt lượng. Nhiệt lượng $Q$ chỉ tồn tại <em>trong lúc truyền</em>: hết truyền thì không còn $Q$ để nói tới.</p>
+
+<details class="tl-details tl-more">
+<summary>📋 Bấm xem: bảng so nhiệt lượng với nội năng, kèm ví dụ</summary>
+<table class="tl-table">
+<thead>
+<tr><th>Nhiệt lượng $Q$</th><th>Nội năng $U$</th></tr>
+</thead>
+<tbody>
+<tr><td>Năng lượng <em>truyền đi</em> trong một quá trình</td><td>Năng lượng <em>vật đang có</em> ở một trạng thái</td></tr>
+<tr><td>Chỉ có khi hai vật chênh nhiệt độ</td><td>Luôn có, kể cả khi vật đứng yên một mình</td></tr>
+<tr><td>"Vật có nhiệt lượng 500 J" — sai</td><td>"Vật có nội năng 500 J" — đúng</td></tr>
+</tbody>
+</table>
+
+<p>Ví dụ: hộp sữa trong tủ lạnh không "có nhiệt lượng lạnh". Sữa <em>toả</em> nhiệt tới khi bằng nhiệt độ tủ rồi dừng; cái còn lại là nội năng nhỏ hơn lúc đầu.</p>
+</details>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 3: dấu của $A$ trong $\Delta U = A + Q$</h4>
+
+<p><strong>🔑 Hệ nhận vào thì +, mất đi thì −</strong></p>
+<p>Khí bị nén (nhận công) hay thu nhiệt: $A$, $Q$ dương; khí giãn nở (sinh công) hay toả nhiệt: âm.</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 5.</strong> Khí bị nén, nhận công 90 J, đồng thời toả ra môi trường 30 J. Độ biến thiên nội năng của khí là</p>
+<div class="tl-quiz">
+<input type="radio" name="tl4-q5" id="tl4-q5a"><label for="tl4-q5a" class="tl-opt tl-no">A. $+120\ \text{J}$</label>
+<input type="radio" name="tl4-q5" id="tl4-q5b" checked><label for="tl4-q5b" class="tl-opt tl-ok">B. $+60\ \text{J}$</label>
+<input type="radio" name="tl4-q5" id="tl4-q5c"><label for="tl4-q5c" class="tl-opt tl-no">C. $-60\ \text{J}$</label>
+<input type="radio" name="tl4-q5" id="tl4-q5d"><label for="tl4-q5d" class="tl-opt tl-no">D. $-120\ \text{J}$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Nhận công: $A = +90\ \text{J}$. Toả nhiệt: $Q = -30\ \text{J}$. $\Delta U = 90 - 30 = +60\ \text{J}$ — nội năng tăng, khí nóng lên.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> <em>Nhận</em> công 90 J → $A = +90$.<br><em>Toả</em> nhiệt 30 J → $Q = -30$.<br>Ra $+120$ là coi khí cũng nhận nhiệt ($Q = +30$).<br>Ra $-120$ là đổi dấu phần công ($A = -90$).<br>Ra $-60$ là đảo dấu cả hai ($A = -90$, $Q = +30$).<br>Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h3 data-tap="4.2">IV. Trả bài</h3>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Trả bài</p>
+
+<details class="tl-details tl-more">
+<summary>1. Vì sao khí bị nén nhanh lại nóng lên?</summary>
+<p><strong>Từ khoá:</strong> nén → $A \gt 0$ · nhanh nên $Q \approx 0$ · $\Delta U = A + Q \gt 0$ → nhiệt độ tăng. Lời: pit-tông ập xuống truyền động năng cho phân tử khí, phân tử nhanh hơn thì khí nóng hơn.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>2. Nhiệt kế đo °C thì $\Delta t$ trong $Q = mc\Delta t$ có phải đổi sang K không?</summary>
+<p><strong>Từ khoá:</strong> không cần · 1 độ chia °C = 1 độ chia K nên $\Delta t = \Delta T$ · chỉ đổi khi dùng nhiệt độ tuyệt đối.</p>
+</details>
+</div>
+
+<h3 data-tap="5.1-2">V. Bài toán mẫu: bơm xe đạp</h3>
+
+<div class="tl-box tl-box--rule tl-note">
+<p class="tl-label">📄 Đề bài</p>
+<p>Một người bơm xe đạp bằng bơm tay. Trong <strong>một lần ấn pit-tông</strong>, người đó thực hiện công <strong>60 J</strong> lên khối khí trong bơm; cùng lúc khối khí <strong>truyền ra ngoài 15 J</strong> nhiệt lượng qua thành ống bơm.</p>
+<p>a) Tính độ biến thiên nội năng của khối khí trong lần bơm đó.</p>
+<p>b) Khối khí nóng lên hay lạnh đi? Vì sao?</p>
+</div>
+
+<div class="table-scroll"><table class="tl-table tl-table--data">
+<thead>
+<tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
+</thead>
+<tbody>
+<tr><td>"công 60 J lên khối khí"</td><td>Khí <em>nhận</em> công → $A = +60\ \text{J}$</td><td>Quy ước dấu định luật I</td></tr>
+<tr><td>"truyền ra ngoài 15 J nhiệt lượng"</td><td>Khí <em>toả</em> nhiệt → $Q = -15\ \text{J}$</td><td>Quy ước dấu: mất đi thì âm</td></tr>
+<tr><td>"độ biến thiên nội năng"</td><td>Cần tìm $\Delta U$</td><td>$\Delta U = A + Q$</td></tr>
+<tr><td><em>ngầm hiểu</em>: bơm kín</td><td>Hệ xét là <strong>khối khí</strong>, không phải tay người</td><td>Xác định đúng hệ trước khi đặt dấu</td></tr>
+</tbody>
+</table></div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
+<details class="tl-details tl-more">
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Chọn hệ là khối khí trong bơm, rồi xét khí nhận hay mất công, nhận hay mất nhiệt để đặt dấu theo quy ước trước khi dùng định luật I.</p>
+</details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $\Delta U = +45\ \text{J}$</p>
+<p>b) $\Delta U \gt 0$: nội năng tăng, khí nóng lên</p>
+<p>Tự kiểm: ra $75$ J là đã quên dấu âm của nhiệt lượng toả ra.</p>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 316" role="img" aria-label="Sơ đồ định luật I cho một lần ấn bơm: công 60 J truyền vào khí, khí toả ra 15 J, độ biến thiên nội năng bằng 45 J"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="16" y="24" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Định luật I cho một lần ấn bơm</text><rect x="120" y="100" width="84" height="116" rx="8" fill="rgba(56,189,248,.12)" stroke="currentColor" stroke-width="2.5"/><circle cx="136" cy="140" r="3.4" fill="#38bdf8"/><circle cx="162" cy="140" r="3.4" fill="#38bdf8"/><circle cx="188" cy="140" r="3.4" fill="#38bdf8"/><circle cx="136" cy="176" r="3.4" fill="#38bdf8"/><circle cx="162" cy="176" r="3.4" fill="#38bdf8"/><circle cx="188" cy="176" r="3.4" fill="#38bdf8"/><rect x="112" y="84" width="100" height="15" rx="4" fill="rgba(148,163,184,.35)" stroke="currentColor" stroke-width="2"/><line x1="162" y1="40" x2="162" y2="82" stroke="#f87171" stroke-width="2.8"/><path d="M167.8,72.0 L162.0,82.0 L156.2,72.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="176" y="54" fill="#f87171" font-size="15" font-weight="700" text-anchor="start">công 60 J</text><text x="176" y="74" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tay truyền cho khí</text><text x="162" y="240" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">khối khí</text><line x1="208" y1="150" x2="276" y2="128" stroke="#38bdf8" stroke-width="2.8"/><path d="M264.7,125.6 L276.0,128.0 L268.3,136.6" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="284" y="116" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start">toả ra 15 J</text><text x="284" y="136" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">qua thành ống</text><rect x="284" y="156" width="144" height="86" rx="8" fill="rgba(52,211,153,.14)" stroke="#34d399" stroke-width="2.5"/><text x="356" y="182" fill="currentColor" font-size="15" font-weight="700" text-anchor="middle">ΔU = A + Q</text><text x="356" y="206" fill="currentColor" font-size="15" font-weight="600" text-anchor="middle">= 60 + (−15)</text><text x="356" y="231" fill="#34d399" font-size="16" font-weight="700" text-anchor="middle">= +45 J</text><line x1="16" y1="262" x2="424" y2="262" stroke="currentColor" stroke-width="1.5" opacity="0.5"/><text x="16" y="284" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Nhận vào thì dương: công +60 J</text><text x="16" y="304" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Mất đi thì âm: nhiệt −15 J</text></svg><figcaption>Hình 4. Một lần bơm: ΔU = 60 + (−15) = +45 J.</figcaption></figure>
+</details>
+<p>Sai hoặc bí → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (đặt dấu $A$, $Q$ khi khí vừa nhận vừa mất năng lượng).</p>
+</div>
+
+<div class="tl-box tl-box--think tl-note">
+<p><strong>✍️ Thử sức — đổi chiều quá trình.</strong> Khí trong xilanh <strong>nhận nhiệt 200 J</strong> và <strong>giãn nở sinh công 120 J</strong>. Tính $\Delta U$ và cho biết nhiệt độ khí sau cao hơn hay thấp hơn lúc đầu.</p>
+<details class="tl-details tl-more">
+<summary>🧮 Bấm xem lời giải biến thể</summary>
+<ol class="tl-steps">
+<li>Khí <em>nhận</em> nhiệt: $Q = +200\ \text{J}$.</li>
+<li>Khí <em>sinh</em> công: $A = -120\ \text{J}$ (mất đi).</li>
+<li>$\Delta U = -120 + 200 = +80\ \text{J}$ → nội năng tăng → nhiệt độ sau <strong>cao hơn</strong>.</li>
+<li><strong>Kiểm tra:</strong> khí nhận 200 J mà chỉ sinh ra 120 J công, phần dư 80 J ở lại trong khí — đúng trực giác.</li>
+</ol>
+</details>
+</div>
+
+<h3 data-tap="5.4">VI. Đời sống và tổng kết</h3>
+
+<h4>Bốn chỗ gặp lại bài này</h4>
+
+<details class="tl-details tl-more">
+<summary>🏭 Bấm xem: bốn chỗ dùng bài này và ba đường nhiệt</summary>
+<ul>
+<li><strong>Bơm lốp ô tô:</strong> nén khí nhanh làm lốp nóng, áp suất tăng thêm.</li>
+<li><strong>Tủ lạnh, điều hoà:</strong> dàn nóng toả nhiệt ($Q \lt 0$), dàn lạnh thu nhiệt ($Q \gt 0$), máy nén thực hiện công lên gas (gas nhận công, $A \gt 0$).</li>
+<li><strong>Phanh xe máy, xe đạp:</strong> lực ma sát của má phanh thực hiện công lên đĩa phanh, làm đĩa phanh nóng lên — nội năng tăng.</li>
+<li><strong>Phích nước nóng:</strong> chặn ba đường mất nhiệt — dẫn nhiệt (vỏ chân không), đối lưu (nút kín), bức xạ (lớp tráng bạc phản xạ tia nhiệt).</li>
+</ul>
+<p>🌡️ Ba đường nhiệt rời khỏi một vật:</p>
+<ul>
+<li><em>Dẫn nhiệt</em>: qua vật rắn tiếp xúc.</li>
+<li><em>Đối lưu</em>: dòng khí/chất lỏng nóng bốc lên.</li>
+<li><em>Bức xạ</em>: phát tia hồng ngoại.</li>
+</ul>
+</details>
+
+<h4>Thử thách phân tầng</h4>
+
+<details class="tl-details tl-more">
+<summary>⭐ Cơ bản và ⭐⭐ Khá — bấm xem đề và lời giải</summary>
+<p><strong>⭐ Cơ bản.</strong> Đun 1,5 kg nước từ 20 °C lên 80 °C, $c = 4200\ \text{J/(kg·K)}$. Tính nhiệt lượng cần.</p>
+<p>$Q = mc\Delta t = 4200 \times 1{,}5 \times 60 = 378\ 000\ \text{J}$.<br>Lỗi hay gặp: lấy $\Delta t = 20$ hoặc 80.<br>Vật thu nhiệt: lấy nhiệt độ cuối trừ đầu.<br>Vật toả nhiệt: nhiệt lượng toả ra $= mc\left(t_1 - t_2\right)$, đầu trừ cuối để số luôn dương (như bài ⭐⭐ dưới).</p>
+<p><strong>⭐⭐ Khá.</strong> Nhôm 400 g ở 250 °C nhúng vào 0,80 kg nước ở 25 °C. Bỏ qua mất mát, tính nhiệt độ cân bằng. $c_\text{nhôm} = 880$, $c_\text{nước} = 4200\ \text{J/(kg·K)}$.</p>
+<p>Cân bằng nhiệt: bỏ qua mất mát thì nhiệt nhôm toả ra bằng nhiệt nước thu vào.<br>
+$0{,}4 \times 880\left(250 - t\right) = 0{,}8 \times 4200\left(t - 25\right)$<br>
+$352\left(250 - t\right) = 3360\left(t - 25\right)$ → $88\ 000 + 84\ 000 = 3712\,t$ → $t = \dfrac{172\ 000}{3712} \approx 46\ ^\circ\text{C}$.<br>
+<b>Kiểm tra:</b> kết quả nằm giữa 25 °C và 250 °C, gần 25 °C hơn vì $m_\text{nước}c_\text{nước} = 3360$ lớn gần 10 lần $m_\text{nhôm}c_\text{nhôm} = 352$.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐⭐ Thách đấu — bấm xem đề và lời giải</summary>
+<p><strong>⭐⭐⭐ Thách đấu.</strong> 0,500 kg nước đá ở 0 °C đun bằng bếp 500 W: tan hết sau 334 s, rồi đun tiếp lên 40 °C mất thêm 168 s. Vì sao suốt 334 s tan đá nhiệt độ đứng yên ở 0 °C, còn 168 s sau lại đủ tăng 40 °C? Tính nhiệt nóng chảy riêng của nước đá.</p>
+<p><strong>Tính:</strong> nhiệt nóng chảy riêng $\lambda$ là nhiệt lượng làm 1 kg chất nóng chảy hoàn toàn ở nhiệt độ nóng chảy, nên $\lambda = Q/m$.<br>$Q = 500 \times 334 = 167\ 000\ \text{J}$ → $\lambda = 167\ 000 / 0{,}5 = 3{,}34 \times 10^5\ \text{J/kg}$.</p>
+<p><strong>Vì sao:</strong> nhiệt kế đứng ở 0 °C nhưng bếp vẫn đưa nhiệt vào — phần nhiệt đó phá liên kết mạng tinh thể, không làm phân tử nhanh thêm (bài sau sẽ học kĩ đại lượng $\lambda$ này).</p>
+<p><strong>Kiểm tra chéo:</strong> đun nước 0 °C → 40 °C cần $4200 \times 0{,}5 \times 40 = 84\ 000\ \text{J}$ = 168 s ở 500 W — khớp số đề cho.</p>
+</details>
+
+<div class="tl-box tl-box--rule tl-keep">
+<p class="tl-label">Mang về sau bài học</p>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1–2·3, 3·1, 3·2, 3·4</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
+</div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

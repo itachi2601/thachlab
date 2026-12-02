@@ -10,10 +10,8 @@ sys.path.insert(0, str(ROOT / ".claude/skills/soan-bai-ly-thuyet-tuong-tac/scrip
 from svg_lib import RED, BLUE, ORG, GRN, wrap, chevron
 COL = {"r": RED, "b": BLUE, "o": ORG, "g": GRN, "k": "currentColor"}
 
-
 def vn(x, nd=2):
     return f"{x:.{nd}f}".replace(".", ",")
-
 
 class Canvas:
     def __init__(self, name, w, h):
@@ -82,17 +80,14 @@ class Canvas:
             s = s.replace('<figure class="fig" data-tl="1">', f'<figure class="fig" data-tl="1" data-exp="{exp}">', 1)
         return s
 
-
 ERR = []
 G = 9.8
 SYS = 0.002          # trễ hệ thống do từ dư (s)
 DS, DT_DC = 0.001, 0.001
 
-
 def ok(cond, msg):
     if not cond:
         ERR.append(msg)
-
 
 # ================= Mô hình số liệu
 # TN1: s = 0,500 m, 5 lần thả; t = sqrt(2s/g) + SYS + nhiễu cố định (không ngẫu nhiên, để tái lập)
@@ -198,7 +193,7 @@ ok(y2_ < y1_, "f1: mũi tên s1 phải hướng lên tới mép dưới bi")
 ok(c.arrows["s2"][3] > c.arrows["s2"][1], "f1: mũi tên s2 phải hướng xuống tới tia sáng")
 ok(abs(c.arrows["s1"][3] - 88) < 1e-9 and abs(c.arrows["s2"][3] - 246) < 1e-9, "f1: đầu mũi tên s phải tại mép dưới bi và tia sáng")
 fig1 = c.svg("Sơ đồ bố trí đo gia tốc rơi tự do: giá đỡ thẳng đứng, nam châm điện giữ viên bi thép ở trên, cổng quang gắn vào giá bằng tay kẹp, tia sáng nét đứt đỏ giữa hai càng, hai dây nối tới đồng hồ hiện số; mũi tên hai đầu s đo từ mép dưới bi tới tia sáng",
-             "Hình 1. Bố trí thí nghiệm.<br>Ngắt điện nam châm: bi rơi, đồng hồ bắt đầu đếm.<br>Bi che tia sáng (nét đỏ đứt): đồng hồ dừng.<br><em>s</em> đo từ mép dưới bi (lúc còn ở nam châm) tới tia sáng.")
+             "Hình 1. Bố trí thí nghiệm. Tia sáng cổng quang: nét đỏ đứt.")
 ERR += c.check()
 
 # ================= Hình 2: đồ thị s theo t²
@@ -265,7 +260,6 @@ def table(head, rows):
     return ('<div class="table-scroll">\n<table class="tl-table">\n<thead>\n<tr>' + "".join(f"<th>{h}</th>" for h in head)
             + "</tr>\n</thead>\n<tbody>\n" + "\n".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows)
             + "\n</tbody>\n</table>\n</div>")
-
 
 bang1 = table(["Lần đo", "$t$ (s)", "$\\Delta t_i$ (s)"],
               [[i + 1, vn(t, 3), vn(d, 3)] for i, (t, d) in enumerate(zip(T1, D1))])

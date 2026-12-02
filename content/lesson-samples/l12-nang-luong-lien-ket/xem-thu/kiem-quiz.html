@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,24 +1761,23 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Nêu được <strong>lực hạt nhân</strong> giữ các nuclôn lại, và vì sao hạt nhân không bị lực đẩy tĩnh điện làm bung ra.</li>
-<li>Từ khối lượng đo được, tính <strong>năng lượng liên kết</strong> của một hạt nhân.</li>
-<li>Tính <strong>năng lượng liên kết riêng</strong> và dùng nó để so <strong>độ bền vững</strong> của các hạt nhân.</li>
-<li>Đọc bảng khối lượng để tính năng lượng, hiểu vì sao phép đo phải chính xác.</li>
+<li>Nêu đặc điểm <strong>lực hạt nhân</strong>.</li>
+<li>Từ khối lượng đo được, tính <strong>năng lượng liên kết</strong>.</li>
+<li>Dùng <strong>năng lượng liên kết riêng</strong> so <strong>độ bền vững</strong> hạt nhân.</li>
 </ul>
-<p>Cuối bài, em tự trả lời được <strong>6 câu ở mục Trả bài</strong>. Khoảng 17 phút · 6 mục · 8 câu tự kiểm tra.</p>
+<p>Cuối bài, em tự trả lời được <strong>6 câu nhớ lại</strong> (ô Chốt mục và Trả bài). Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~34 phút · 6 mục · 8 câu tự kiểm tra.</p>
 </div>
 
-<h3>I. Mở bài: khối sắt nặng bất thường</h3>
+<h3 data-tap="1.2-3">I. Mở bài: khối sắt nặng bất thường</h3>
 
-<p>Một thỏi sắt nhỏ nằm gọn trong lòng bàn tay mà nặng trịch. Gần như toàn bộ khối lượng nguyên tử dồn vào hạt nhân, dù hạt nhân chiếm phần rất nhỏ thể tích. Hạt nhân lại do prôtôn và nơtron ghép thành — vậy khối lượng của nó so với tổng các hạt ghép lại thì thế nào?</p>
+<p>Thỏi sắt nhỏ trong lòng bàn tay mà nặng trịch: gần như toàn bộ khối lượng dồn vào hạt nhân. Hạt nhân do proton và neutron ghép thành — khối lượng của nó so với tổng các hạt ghép lại thì sao?</p>
 
-<figure class="fig" data-tl="1" data-exp="tn-l12-nllk-01"><svg viewBox="0 0 420 244" role="img" aria-label="Mô hình hạt nhân heli-4 gồm hai prôtôn đẩy nhau và hai nơtron, được lực hạt nhân hút lại"><defs><marker id="f1-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f1-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f1-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f1-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Trong hạt nhân: đẩy và hút cùng tồn tại</text><rect x="20" y="44" width="186" height="142" rx="12" fill="rgba(248,113,113,.10)" stroke="#f87171" stroke-width="1.6"/><text x="113" y="57" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">hạt nhân heli-4</text><circle cx="113" cy="119" r="57" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="6 5" opacity=".85"/><circle cx="70" cy="119" r="13" fill="#f87171"/><circle cx="156" cy="119" r="13" fill="#f87171"/><circle cx="113" cy="157" r="13" fill="#38bdf8"/><circle cx="113" cy="81" r="13" fill="#38bdf8"/><text x="70" y="124" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="156" y="124" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="113" y="162" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="113" y="86" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><line x1="80.9" y1="109.4" x2="89.9" y2="101.5" stroke="#fb923c" stroke-width="2"/><path d="M82.9,102.9 L89.9,101.5 L87.6,108.3" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="102.1" y1="90.6" x2="93.1" y2="98.5" stroke="#fb923c" stroke-width="2"/><path d="M100.1,97.1 L93.1,98.5 L95.4,91.7" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="145.1" y1="109.4" x2="136.1" y2="101.5" stroke="#fb923c" stroke-width="2"/><path d="M138.4,108.3 L136.1,101.5 L143.1,102.9" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="123.9" y1="90.6" x2="132.9" y2="98.5" stroke="#fb923c" stroke-width="2"/><path d="M130.6,91.7 L132.9,98.5 L125.9,97.1" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="80.9" y1="128.6" x2="89.9" y2="136.5" stroke="#fb923c" stroke-width="2"/><path d="M87.6,129.7 L89.9,136.5 L82.9,135.1" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="102.1" y1="147.4" x2="93.1" y2="139.5" stroke="#fb923c" stroke-width="2"/><path d="M95.4,146.3 L93.1,139.5 L100.1,140.9" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="145.1" y1="128.6" x2="136.1" y2="136.5" stroke="#fb923c" stroke-width="2"/><path d="M143.1,135.1 L136.1,136.5 L138.4,129.7" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="123.9" y1="147.4" x2="132.9" y2="139.5" stroke="#fb923c" stroke-width="2"/><path d="M125.9,140.9 L132.9,139.5 L130.6,146.3" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="55" y1="119" x2="28" y2="119" stroke="#34d399" stroke-width="2.2"/><path d="M36.2,123.7 L28.0,119.0 L36.2,114.3" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="171" y1="119" x2="198" y2="119" stroke="#34d399" stroke-width="2.2"/><path d="M189.8,114.3 L198.0,119.0 L189.8,123.7" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="113" y="210" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">hai prôtôn đẩy nhau</text><text x="214" y="84" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">lực hạt nhân:</text><text x="214" y="104" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">mũi tên cam</text><text x="214" y="124" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">hút các nuclôn</text><text x="214" y="144" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">kề nhau</text><text x="214" y="172" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">mạnh hơn lực đẩy</text><text x="214" y="192" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tầm 10⁻¹⁵ m</text><text x="14" y="232" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">4 nuclôn = 2 prôtôn (p) + 2 nơtron (n)</text></svg><figcaption>Hình 1. Hạt nhân heli-4: hai prôtôn đẩy nhau, nhưng lực hạt nhân hút mọi cặp nuclôn mạnh hơn hẳn nên hạt nhân vẫn đứng vững.</figcaption></figure>
+<figure class="fig" data-tl="1" data-exp="tn-l12-nllk-01"><svg viewBox="0 0 420 244" role="img" aria-label="Mô hình hạt nhân heli-4 gồm hai proton đẩy nhau và hai neutron, được lực hạt nhân hút lại"><defs><marker id="f1-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f1-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f1-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f1-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Trong hạt nhân: đẩy và hút cùng tồn tại</text><rect x="20" y="44" width="186" height="142" rx="12" fill="rgba(248,113,113,.10)" stroke="#f87171" stroke-width="1.6"/><text x="113" y="57" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">hạt nhân heli-4</text><circle cx="113" cy="119" r="57" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="6 5" opacity=".85"/><circle cx="70" cy="119" r="13" fill="#f87171"/><circle cx="156" cy="119" r="13" fill="#f87171"/><circle cx="113" cy="157" r="13" fill="#38bdf8"/><circle cx="113" cy="81" r="13" fill="#38bdf8"/><text x="70" y="124" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="156" y="124" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="113" y="162" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="113" y="86" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><line x1="80.9" y1="109.4" x2="89.9" y2="101.5" stroke="#fb923c" stroke-width="2"/><path d="M82.9,102.9 L89.9,101.5 L87.6,108.3" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="102.1" y1="90.6" x2="93.1" y2="98.5" stroke="#fb923c" stroke-width="2"/><path d="M100.1,97.1 L93.1,98.5 L95.4,91.7" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="145.1" y1="109.4" x2="136.1" y2="101.5" stroke="#fb923c" stroke-width="2"/><path d="M138.4,108.3 L136.1,101.5 L143.1,102.9" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="123.9" y1="90.6" x2="132.9" y2="98.5" stroke="#fb923c" stroke-width="2"/><path d="M130.6,91.7 L132.9,98.5 L125.9,97.1" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="80.9" y1="128.6" x2="89.9" y2="136.5" stroke="#fb923c" stroke-width="2"/><path d="M87.6,129.7 L89.9,136.5 L82.9,135.1" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="102.1" y1="147.4" x2="93.1" y2="139.5" stroke="#fb923c" stroke-width="2"/><path d="M95.4,146.3 L93.1,139.5 L100.1,140.9" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="145.1" y1="128.6" x2="136.1" y2="136.5" stroke="#fb923c" stroke-width="2"/><path d="M143.1,135.1 L136.1,136.5 L138.4,129.7" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="123.9" y1="147.4" x2="132.9" y2="139.5" stroke="#fb923c" stroke-width="2"/><path d="M125.9,140.9 L132.9,139.5 L130.6,146.3" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="55" y1="119" x2="28" y2="119" stroke="#34d399" stroke-width="2.2"/><path d="M36.2,123.7 L28.0,119.0 L36.2,114.3" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="171" y1="119" x2="198" y2="119" stroke="#34d399" stroke-width="2.2"/><path d="M189.8,114.3 L198.0,119.0 L189.8,123.7" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="113" y="210" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">hai proton đẩy nhau</text><text x="214" y="84" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">lực hạt nhân:</text><text x="214" y="104" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">mũi tên cam</text><text x="214" y="124" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">hút các nuclôn</text><text x="214" y="144" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">kề nhau</text><text x="214" y="172" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">mạnh hơn lực đẩy</text><text x="214" y="192" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tầm 10⁻¹⁵ m</text><text x="14" y="232" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">4 nuclôn = 2 proton (p) + 2 neutron (n)</text></svg><figcaption>Hình 1. Heli-4: hai proton đẩy nhau, nhưng lực hạt nhân hút mọi cặp nuclôn mạnh hơn hẳn.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-note">
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl16-q1-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl16-q1-conf" value="khong"> Không chắc</label></p>
-<p><strong>Câu 1.</strong> Hạt nhân heli-4 gồm 2 prôtôn và 2 nơtron. Đo thật chính xác thì khối lượng hạt nhân so với tổng khối lượng 2 prôtôn và 2 nơtron để riêng là</p>
+<p><strong>Câu 1.</strong> Hạt nhân heli-4 gồm 2 proton và 2 neutron. Đo thật chính xác thì khối lượng hạt nhân so với tổng khối lượng 2 proton và 2 neutron để riêng là</p>
 <div class="tl-quiz">
 <input type="radio" name="tl16-q1" id="tl16-q1a"><label for="tl16-q1a" class="tl-opt tl-no">A. Lớn hơn một chút</label>
 <input type="radio" name="tl16-q1" id="tl16-q1b"><label for="tl16-q1b" class="tl-opt tl-no">B. Bằng đúng nhau</label>
@@ -1534,9 +1787,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>II. Kiến thức</h3>
+<h3 data-tap="1.4">II. Kiến thức</h3>
 
-<h4>1. Lực hạt nhân — thứ keo dính giữ hạt nhân</h4>
+<h4 data-tap="1.4">1. Lực hạt nhân — thứ keo dính giữ hạt nhân</h4>
 
 <p><strong>🔑 Hút rất mạnh · Không phụ thuộc điện tích · Tầm cỡ 10⁻¹⁵ m</strong></p>
 
@@ -1549,10 +1802,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <details class="tl-details tl-more">
 <summary>🧲 Bấm xem ví dụ: hai nam châm đẩy nhau, một vòng đai bó lại</summary>
 <!--video:tn-l12-nllk-01-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-nllk-01&quot;,&quot;ten&quot;:&quot;Hai nam châm vòng trên một que: vòng trên sẽ làm gì?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261028-2.mp4&quot;,&quot;tong_giay&quot;:51.3,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Các phần đẩy nhau chỉ đứng yên được khi có cơ chế hút đủ mạnh, như lực hạt nhân thắng lực đẩy giữa prôtôn.&quot;,&quot;kiem&quot;:&quot;Hai vòng nam châm cùng cực: vòng trên làm gì khi buông?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.6,&quot;chu&quot;:&quot;Hai mặt N đối nhau trên một que thẳng đứng; buông tay. Vòng trên sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10,&quot;chu&quot;:&quot;Hai nam châm vòng, que thẳng đứng, đai siết; đo khoảng cách d.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.8,&quot;chu&quot;:&quot;Thả: lơ lửng cách 18 mm. Ép sát, buông: bật về 18 mm. Có đai: đứng yên, cách 5 mm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.4,&quot;chu&quot;:&quot;Hai vật đẩy nhau chỉ đứng yên khi có lực giữ. Trong hạt nhân, lực hạt nhân hút mạnh hơn lực đẩy tĩnh điện, hút trực tiếp từng cặp nuclôn ở sát nhau.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37,&quot;chu&quot;:&quot;Đai bó ngoài khác lực hạt nhân; nam châm đẩy bằng lực từ, còn prôtôn đẩy bằng lực tĩnh điện.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.65,&quot;cau_hoi&quot;:&quot;Hai nam châm vòng luồn trên que thẳng đứng, hai mặt N đối nhau. Buông tay, vòng trên sẽ làm gì?&quot;,&quot;chon&quot;:[&quot;A. Dính vào vòng dưới&quot;,&quot;B. Bật lên, lơ lửng&quot;,&quot;C. Bay khỏi que&quot;,&quot;D. Trượt xuống sát&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Lực đẩy từ cân bằng với trọng lượng vòng trên ở khoảng cách khoảng 18 mm, nên vòng lơ lửng.&quot;,&quot;giai_thich_sai&quot;:&quot;Hai mặt cùng cực đẩy nhau; hãy nghĩ lực đẩy và trọng lượng cân bằng nhau ở khoảng cách nào.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261028-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-nllk-01&quot;,&quot;ten&quot;:&quot;Hai nam châm vòng trên một que: vòng trên sẽ làm gì?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261126-2.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Các phần đẩy nhau chỉ đứng yên được khi có cơ chế hút đủ mạnh, như lực hạt nhân thắng lực đẩy giữa prôtôn.&quot;,&quot;kiem&quot;:&quot;Ép sát rồi buông: vòng trên làm gì?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Hai mặt N đối nhau trên một que thẳng đứng; ép sát rồi buông tay. Vòng trên sẽ làm gì?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.4,&quot;chu&quot;:&quot;Hai nam châm vòng, que thẳng đứng, đai siết; đo khoảng cách d.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17,&quot;chu&quot;:&quot;Ép sát, buông: bật về 18 mm. Có đai: đứng yên, cách 5 mm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.2,&quot;chu&quot;:&quot;Hai prôtôn đẩy nhau bằng lực điện; lực hạt nhân hút mạnh hơn giữ chúng lại, như chiếc đai.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:39.2,&quot;chu&quot;:&quot;Đai bó bên ngoài, khác lực hạt nhân; lực hấp dẫn giữa nuclôn quá nhỏ, không giữ nổi.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.3,&quot;cau_hoi&quot;:&quot;Hai nam châm vòng luồn trên que thẳng đứng, hai mặt N đối nhau. Ép sát rồi buông tay, vòng trên sẽ làm gì?&quot;,&quot;chon&quot;:[&quot;A. Dính vào vòng dưới&quot;,&quot;B. Bật lên, lơ lửng&quot;,&quot;C. Bay khỏi que&quot;,&quot;D. Trượt xuống sát&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Lực đẩy từ cân bằng với trọng lượng vòng trên ở khoảng cách khoảng 18 mm, nên vòng lơ lửng.&quot;,&quot;giai_thich_sai&quot;:&quot;Hai mặt cùng cực đẩy nhau; hãy nghĩ lực đẩy và trọng lượng cân bằng nhau ở khoảng cách nào.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.6,&quot;cau_hoi&quot;:&quot;Có đai, hai vòng đang cách nhau 5 mm. Tháo đai ra thì vòng trên sẽ làm gì?&quot;,&quot;chon&quot;:[&quot;A. Đứng yên, vẫn cách 5 mm&quot;,&quot;B. Bật lên, về cách 18 mm&quot;,&quot;C. Hút sát vào vòng dưới&quot;,&quot;D. Bay hẳn ra khỏi que&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Đai là thứ giữ hai vòng ở 5 mm. Bỏ đai thì không còn gì cân bằng lực đẩy lớn ở khoảng cách đó.&quot;,&quot;Bỏ lực giữ, lực đẩy thắng trọng lượng nên vòng bật lên rồi về cân bằng 18 mm, như lúc ép sát rồi buông.&quot;,&quot;Hai mặt cùng cực N chỉ đẩy nhau, không hút; ép gần hơn thì lực đẩy càng lớn.&quot;,&quot;Que giữ vòng trên đi thẳng đứng; lên cao thì lực đẩy giảm dần, tới 18 mm thì bằng trọng lượng.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261126-2.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
 <p class="tl-video-ten">Hai nam châm vòng và chiếc đai</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261028-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261028-2.webp" controls preload="none" playsinline title="hai nam châm vòng và chiếc đai" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261126-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-nllk-01-20261126-2.webp" controls preload="none" playsinline title="hai nam châm vòng và chiếc đai" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Bỏ đai ra thì hai nam châm làm gì, đai đang giữ cái gì?</p>
 </div>
 
@@ -1564,44 +1817,56 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 2.</strong> Điều nào <em>đúng</em> về lực hạt nhân?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl16-q2" id="tl16-q2a"><label for="tl16-q2a" class="tl-opt tl-no">A. Lực hút tĩnh điện giữa prôtôn và êlectron</label>
+<input type="radio" name="tl16-q2" id="tl16-q2a"><label for="tl16-q2a" class="tl-opt tl-no">A. Lực hút tĩnh điện giữa proton và electron</label>
 <input type="radio" name="tl16-q2" id="tl16-q2b"><label for="tl16-q2b" class="tl-opt tl-no">B. Lực đẩy giữa các nuclôn, chống lại lực hút tĩnh điện</label>
 <input type="radio" name="tl16-q2" id="tl16-q2c"><label for="tl16-q2c" class="tl-opt tl-ok">C. Lực hút giữa các nuclôn, tầm tác dụng cỡ 10⁻¹⁵ m</label>
-<input type="radio" name="tl16-q2" id="tl16-q2d"><label for="tl16-q2d" class="tl-opt tl-no">D. Chỉ tác dụng giữa hai prôtôn, không với nơtron</label>
+<input type="radio" name="tl16-q2" id="tl16-q2d"><label for="tl16-q2d" class="tl-opt tl-no">D. Chỉ tác dụng giữa hai proton, không với neutron</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Lực hạt nhân hút mọi cặp nuclôn, không phân biệt điện tích, và bán kính tác dụng chỉ cỡ $10^{-15}\ \text{m}$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Lực hạt nhân không phải lực tĩnh điện (A), không phải lực đẩy (B), và không chỉ dành cho prôtôn (D) — nơtron không mang điện nhưng vẫn hút nuclôn mạnh như prôtôn.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Lực hạt nhân không phải lực tĩnh điện (A), không phải lực đẩy (B), và không chỉ dành cho proton (D) — neutron không mang điện nhưng vẫn hút nuclôn mạnh như proton.</p></div>
 </div>
 </div>
 
-<h4>2. Đo khối lượng hạt nhân bằng phổ kế khối lượng</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Lực hạt nhân là gì? Ba đặc điểm?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Lực hạt nhân: lực hút giữa các nuclôn, không phụ thuộc điện tích (p–p, p–n, n–n đều hút).</li>
+<li>Rất mạnh nhưng tầm rất ngắn, cỡ $10^{-15}$ m; không phải lực tĩnh điện hay lực hấp dẫn.</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Khối lượng nguyên tử · Một nuclôn ≈ 1 u · Chính xác tới phần triệu</strong></p>
+<h4 data-tap="1.5">2. Đo khối lượng hạt nhân bằng phổ kế khối lượng</h4>
+
+<p><strong>🔑 Đo khối lượng nguyên tử, chính xác tới phần triệu u</strong></p>
 
 <ul>
-<li>Đơn vị <strong>u</strong>: $1\ \text{u} = 1{,}66054 \cdot 10^{-27}\ \text{kg} \approx 931{,}5\ \text{MeV}/c^2$. Khối lượng nuclôn rời $m_p = 1{,}007276\ \text{u}$, $m_n = 1{,}008665\ \text{u}$; êlectron chỉ $0{,}000549\ \text{u}$. Nguyên tử hiđrô (1 prôtôn, 1 êlectron) có $m_H = 1{,}007825\ \text{u}$ trong bảng.</li>
+<li>Đơn vị <strong>u</strong>: $1\ \text{u} = 1{,}66054 \cdot 10^{-27}\ \text{kg} \approx 931{,}5\ \text{MeV}/c^2$. Khối lượng nuclôn rời $m_p = 1{,}007276\ \text{u}$, $m_n = 1{,}008665\ \text{u}$; electron chỉ $0{,}000549\ \text{u}$. Nguyên tử hiđrô (1 proton, 1 electron) có $m_H = 1{,}007825\ \text{u}$ trong bảng.</li>
 </ul>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-nllk-02">
 <p class="tl-label">🔬 Thí nghiệm: phổ kế khối lượng đo khối lượng nguyên tử heli-4</p>
 <ol class="tl-steps">
 <li><strong>Giả thuyết cần kiểm:</strong> khối lượng hạt nhân bằng tổng khối lượng các nuclôn tạo nên nó (cộng dồn).</li>
-<li><strong>Dự đoán nếu đúng:</strong> nguyên tử $^{4}_{2}\text{He}$ nặng đúng bằng 2 nguyên tử $^{1}_{1}\text{H}$ cộng 2 nơtron, tức $4{,}032980\ \text{u}$ trong phạm vi sai số đo.</li>
+<li><strong>Dự đoán nếu đúng:</strong> nguyên tử $^{4}_{2}\text{He}$ nặng bằng 2 nguyên tử $^{1}_{1}\text{H}$ cộng 2 neutron: $4{,}032980\ \text{u}$.</li>
 <li><strong>Dụng cụ và cách đo:</strong>
 <details class="tl-details tl-more">
 <summary>Bấm xem 4 bộ phận và các bước</summary>
 <p>(1) Buồng ion hoá biến nguyên tử thành ion dương; (2) hai bản tăng tốc ion bằng hiệu điện thế $U$ cho trước; (3) buồng từ trường đều $B$ bẻ ion thành cung tròn; (4) đầu thu ghi chỗ ion tới.</p>
 <p><strong>Làm:</strong> (a) hiệu chuẩn máy bằng cacbon-12, đúng 12 u theo định nghĩa; (b) cho ion heli vào, đo bán kính quỹ đạo $r = \dfrac{mv}{qB}$ trên đầu thu; (c) từ $qU = \tfrac{1}{2}mv^2$ và $r$ tính khối lượng ion, cộng thêm $m_e$ ra khối lượng nguyên tử; (d) lặp lại vài lần.</p>
-</details>
-<strong>Coi rằng</strong> mỗi ion chỉ mất một êlectron. <strong>Bỏ qua</strong> năng lượng liên kết của êlectron trong nguyên tử (chỉ vài chục eV).</li>
+<p><strong>Coi rằng</strong> mỗi ion chỉ mất một electron. <strong>Bỏ qua</strong> năng lượng liên kết của electron trong nguyên tử (chỉ vài chục eV).</p>
+</details></li>
 <li><strong>Quan sát:</strong> nguyên tử $^{4}_{2}\text{He}$ đo được $4{,}002603\ \text{u}$, nhỏ hơn tổng $4{,}032980\ \text{u}$ một lượng cỡ $0{,}03\ \text{u}$ (sai số dụng cụ ±0,000005 u); đơteri, cacbon-12 cũng vậy (bảng dưới).</li>
-<li><strong>Rút ra:</strong> giả thuyết cộng dồn bị bác bỏ: hạt nhân <strong>nhẹ hơn</strong> tổng các nuclôn rời, phần chênh là <strong>độ hụt khối</strong> $\Delta m$. Cơ chế: lực hạt nhân kéo các nuclôn lại thì hệ toả năng lượng, năng lượng ấy mang đi khối lượng $\Delta m$ — đó là <strong>năng lượng liên kết</strong> (mục 3–4).</li>
-<li><strong>Chưa nói được gì:</strong> phổ kế đo ion và nguyên tử, không đo thẳng hạt nhân, nên phải tính tới êlectron; cũng không cho biết lực hạt nhân là lực gì.</li>
+<li><strong>Rút ra:</strong> giả thuyết cộng dồn sai: hạt nhân <strong>nhẹ hơn</strong> tổng nuclôn rời, phần chênh là <strong>độ hụt khối</strong> $\Delta m$. Cơ chế: nuclôn kết hợp thì hệ toả năng lượng, mang đi khối lượng $\Delta m$ (mục 3–4).</li>
+<li><strong>Chưa nói được gì:</strong> phổ kế không đo thẳng hạt nhân (phải tính electron); không cho biết lực hạt nhân là lực gì.</li>
 </ol>
 </div>
 
 <details class="tl-details tl-more">
 <summary>📋 Bấm xem: bảng khối lượng ba nguyên tử và hai lỗi tính có chiều</summary>
-<p>Tổng nuclôn rời tính bằng $Z m_H + (A - Z) m_n$; dùng $m_H$ thì êlectron ở hai bên triệt tiêu.</p>
+<p>Tổng nuclôn rời tính bằng $Z m_H + (A - Z) m_n$; dùng $m_H$ thì electron ở hai bên triệt tiêu.</p>
 <div class="table-scroll">
 <table class="tl-table tl-table--data">
 <thead>
@@ -1615,7 +1880,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table>
 </div>
 <p>Ba hạt đều có $\Delta m \gt 0$, giả thuyết cộng dồn sai với cả ba. Em tự tính ô cuối rồi so với heli-4: hạt nào bền hơn (mục 5)?</p>
-<p><strong>Lỗi 1:</strong> dùng khối lượng nguyên tử mà cộng $Z m_p$ (quên êlectron) thì $\Delta m$ ra <strong>nhỏ hơn</strong> thật đúng $Z m_e$: heli-4 chỉ còn 0,029279 u, tức 27,27 MeV thay vì 28,30 MeV. Tránh: dùng $m_H$, hoặc cộng thêm $Z m_e$ vào tổng.</p>
+<p><strong>Lỗi 1:</strong> dùng khối lượng nguyên tử mà cộng $Z m_p$ (quên electron) thì $\Delta m$ ra <strong>nhỏ hơn</strong> thật đúng $Z m_e$: heli-4 chỉ còn 0,029279 u, tức 27,27 MeV thay vì 28,30 MeV. Tránh: dùng $m_H$, hoặc cộng thêm $Z m_e$ vào tổng.</p>
 <p><strong>Lỗi 2:</strong> làm tròn khối lượng còn 3 chữ số (4,00 u; 1,01 u) thì heli-4 ra 0,04 u, <strong>lớn hơn</strong> thật khoảng 32 %, vì $\Delta m$ là hiệu nhỏ của hai số lớn gần bằng nhau: ở heli-4 nó chỉ bằng khoảng 0,75 % tổng khối lượng, nên phải đo tới phần triệu u. Tránh: giữ đủ 6 chữ số thập phân.</p>
 <p><small>Số liệu: bảng khối lượng nguyên tử AME2020 (Wang và cộng sự, <em>Chinese Physics C</em> 45, 030003, 2021), $m_n$, $m_p$, $m_e$ theo CODATA 2018, làm tròn tới $10^{-6}\ \text{u}$; $1\ \text{u} = 931{,}5\ \text{MeV}/c^2$.</small></p>
 </details>
@@ -1623,18 +1888,17 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Về thí nghiệm phổ kế khối lượng với heli-4, phát biểu nào <strong>sai</strong>?</p>
-<p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p>
 <div class="tl-quiz">
-<input type="radio" name="tl16-q3" id="tl16-q3a"><label for="tl16-q3a" class="tl-opt tl-no">A. Nguyên tử heli-4 đo được nhẹ hơn tổng 2 nguyên tử hiđrô và 2 nơtron rời</label>
+<input type="radio" name="tl16-q3" id="tl16-q3a"><label for="tl16-q3a" class="tl-opt tl-no">A. Nguyên tử heli-4 đo được nhẹ hơn tổng 2 nguyên tử hiđrô và 2 neutron rời</label>
 <input type="radio" name="tl16-q3" id="tl16-q3b"><label for="tl16-q3b" class="tl-opt tl-no">B. Khối lượng hạt nhân không bằng tổng khối lượng các nuclôn tạo nên nó</label>
 <input type="radio" name="tl16-q3" id="tl16-q3c"><label for="tl16-q3c" class="tl-opt tl-no">C. Khối lượng hụt ứng với năng lượng toả ra khi các nuclôn liên kết lại</label>
-<input type="radio" name="tl16-q3" id="tl16-q3d"><label for="tl16-q3d" class="tl-opt tl-ok">D. Phổ kế đo thẳng khối lượng hạt nhân, không cần tính tới êlectron</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý D sai.</strong> Phổ kế đo ion và nguyên tử, nên phải tính tới khối lượng êlectron (dùng $m_H$ để êlectron triệt tiêu). A là hiện tượng, B là kết luận, C là cơ chế — cả ba đúng.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A đúng — hiện tượng đọc từ bảng. B đúng — kết luận bác bỏ giả thuyết cộng dồn. C đúng — cơ chế: năng lượng liên kết toả ra mang theo khối lượng hụt. Ý sai là D, nói quá giới hạn của phép đo: phổ kế không đo thẳng hạt nhân, quên êlectron làm độ hụt khối ra nhỏ hơn thật.</p></div>
+<input type="radio" name="tl16-q3" id="tl16-q3d"><label for="tl16-q3d" class="tl-opt tl-ok">D. Phổ kế đo thẳng khối lượng hạt nhân, không cần tính tới electron</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý D sai.</strong> Phổ kế đo ion và nguyên tử, nên phải tính tới khối lượng electron (dùng $m_H$ để electron triệt tiêu). A là hiện tượng, B là kết luận, C là cơ chế — cả ba đúng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A đúng — hiện tượng đọc từ bảng. B đúng — kết luận bác bỏ giả thuyết cộng dồn. C đúng — cơ chế: năng lượng liên kết toả ra mang theo khối lượng hụt. Ý sai là D, nói quá giới hạn của phép đo: phổ kế không đo thẳng hạt nhân, quên electron làm độ hụt khối ra nhỏ hơn thật.</p></div>
 </div>
 </div>
 
-<h4>3. Khối lượng và năng lượng — hệ thức Einstein</h4>
+<h4 data-tap="2.1">3. Khối lượng và năng lượng — hệ thức Einstein</h4>
 
 <p><strong>🔑 Vật có khối lượng thì có năng lượng · $E = mc^2$</strong></p>
 
@@ -1646,7 +1910,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$E$</span><span>năng lượng của vật (J)</span></li>
 <li><span class="tl-sym">$m$</span><span>khối lượng của vật (kg)</span></li>
-<li><span class="tl-sym">$c$</span><span>tốc độ ánh sáng trong chân không, $c = 3 \cdot 10^8\ \text{m/s}$</span></li>
+<li><span class="tl-sym">$c$</span><span>tốc độ ánh sáng trong chân không</span></li>
 </ul>
 </div>
 
@@ -1655,13 +1919,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </ul>
 
 <details class="tl-details tl-more">
-<summary>🔢 Bấm xem: một prôtôn ứng với bao nhiêu năng lượng?</summary>
-<p>Năng lượng nghỉ của một prôtôn: $1{,}007276 \times 931{,}5 = 938{,}3\ \text{MeV}$. Chỉ cần "mất" 0,001 u là đã giải phóng gần 1 MeV — hơn hẳn một phản ứng hoá học.</p>
+<summary>🔢 Bấm xem: một proton ứng với bao nhiêu năng lượng?</summary>
+<p>Năng lượng nghỉ của một proton: $1{,}007276 \times 931{,}5 = 938{,}3\ \text{MeV}$. Chỉ cần "mất" 0,001 u là đã giải phóng gần 1 MeV — hơn hẳn một phản ứng hoá học.</p>
 </details>
 
-<h4>4. Độ hụt khối, năng lượng liên kết và năng lượng liên kết riêng</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Vì sao tính $E_{lk}$ bằng 931,5 MeV/u mà không nhân $c^2$ nữa?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·5, 2·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Đo khối lượng nguyên tử (gồm cả electron) rồi suy ra hạt nhân, chính xác tới phần triệu.</li>
+<li>$1\ \text{u} = 1{,}66054 \cdot 10^{-27}$ kg; $m_p = 1{,}007276$ u, $m_n = 1{,}008665$ u, $m_e = 0{,}000549$ u.</li>
+<li>$E = mc^2$: $1\ \text{u} \cdot c^2 = 931{,}5$ MeV; một proton $\approx 938{,}3$ MeV.</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Tách ra tốn năng lượng · Tạo thành toả năng lượng · Chia cho A để so bền</strong></p>
+<h4 data-tap="2.2-3">4. Độ hụt khối, năng lượng liên kết và năng lượng liên kết riêng</h4>
+
+<p><strong>🔑 Tạo thành toả năng lượng · tách ra tốn năng lượng</strong></p>
 
 <p>Hạt nhân luôn nhẹ hơn tổng các nuclôn rời; phần chênh là <strong>độ hụt khối</strong>.</p>
 
@@ -1670,14 +1947,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$$\begin{aligned}\Delta m =\;& Z m_p + (A - Z)m_n \\ &- m_X\end{aligned}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$\Delta m$</span><span>độ hụt khối (u)</span></li>
-<li><span class="tl-sym">$Z$</span><span>số prôtôn (không có đơn vị)</span></li>
-<li><span class="tl-sym">$A - Z$</span><span>số nơtron (không có đơn vị)</span></li>
-<li><span class="tl-sym">$m_p$, $m_n$</span><span>khối lượng prôtôn, nơtron (u)</span></li>
+<li><span class="tl-sym">$Z$</span><span>số proton</span></li>
+<li><span class="tl-sym">$A - Z$</span><span>số neutron</span></li>
+<li><span class="tl-sym">$m_p$, $m_n$</span><span>khối lượng proton, neutron (u)</span></li>
 <li><span class="tl-sym">$m_X$</span><span>khối lượng hạt nhân (u)</span></li>
 </ul>
 </div>
 
-<p>Nếu bảng cho <strong>khối lượng nguyên tử</strong> (đã gồm $Z$ êlectron) thì cộng thêm $Z m_e$ vào tổng hạt rời.</p>
+<p>Nếu bảng cho <strong>khối lượng nguyên tử</strong> (đã gồm $Z$ electron) thì cộng thêm $Z m_e$ vào tổng hạt rời.</p>
 
 <p><strong>Năng lượng liên kết</strong> $E_{lk}$ là năng lượng tối thiểu để tách hạt nhân thành các nuclôn rời, cũng bằng năng lượng toả ra khi chúng kết hợp lại.</p>
 
@@ -1687,11 +1964,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$E_{lk}$</span><span>năng lượng liên kết (J hoặc MeV)</span></li>
 <li><span class="tl-sym">$\Delta m$</span><span>độ hụt khối (kg; hoặc u, khi đó $c^2 = 931{,}5\ \text{MeV/u}$)</span></li>
-<li><span class="tl-sym">$c$</span><span>tốc độ ánh sáng trong chân không (m/s)</span></li>
 </ul>
 </div>
-
-<figure class="fig" data-tl="1"><svg viewBox="0 0 420 288" role="img" aria-label="Bốn nuclôn rời có tổng khối lượng 4,032980 u kết hợp thành hạt nhân heli-4 khối lượng 4,002603 u, hụt 0,030377 u và toả 28,30 MeV"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Các hạt rời kết hợp lại: hụt khối, toả năng lượng</text><rect x="12" y="46" width="138" height="116" rx="10" fill="rgba(56,189,248,.10)" stroke="#38bdf8" stroke-width="1.6"/><circle cx="48" cy="86" r="14" fill="#f87171"/><circle cx="114" cy="86" r="14" fill="#f87171"/><circle cx="48" cy="122" r="14" fill="#38bdf8"/><circle cx="114" cy="122" r="14" fill="#38bdf8"/><text x="48" y="91" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="114" y="91" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="48" y="127" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="114" y="127" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="81" y="186" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">4 nuclôn rời</text><text x="81" y="205" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">4,032980 u</text><text x="81" y="224" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">kể cả 2 êlectron</text><line x1="164" y1="104" x2="256" y2="104" stroke="#34d399" stroke-width="2.6"/><path d="M246.6,98.6 L256.0,104.0 L246.6,109.4" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="210" y="90" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">kết hợp</text><text x="210" y="128" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">toả</text><text x="210" y="146" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">28,30 MeV</text><circle cx="320" cy="104" r="46" fill="rgba(52,211,153,.12)" stroke="#34d399" stroke-width="2"/><circle cx="307" cy="91" r="12" fill="#f87171"/><circle cx="333" cy="91" r="12" fill="#f87171"/><circle cx="307" cy="117" r="12" fill="#38bdf8"/><circle cx="333" cy="117" r="12" fill="#38bdf8"/><text x="307" y="96" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="333" y="96" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="307" y="122" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="333" y="122" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="320" y="186" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">nguyên tử heli-4</text><text x="320" y="205" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">4,002603 u</text><text x="320" y="224" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">nhẹ hơn 0,030377 u</text><text x="14" y="256" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">khối lượng hụt (tính theo khối lượng nguyên tử):</text><text x="14" y="276" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">0,030377 u × 931,5 MeV/u = 28,30 MeV</text></svg><figcaption>Hình 2. Tổng khối lượng bốn nuclôn rời (kể cả hai êlectron) là 4,032980 u, còn nguyên tử heli-4 chỉ 4,002603 u: phần hụt 0,030377 u đã toả ra 28,30 MeV khi hạt nhân hình thành.</figcaption></figure>
 
 <p><strong>Năng lượng liên kết riêng</strong> là năng lượng cho <strong>một nuclôn</strong>; càng lớn thì hạt nhân càng <strong>bền vững</strong>.</p>
 
@@ -1701,7 +1975,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$E_{lkr}$</span><span>năng lượng liên kết riêng (MeV/nuclôn)</span></li>
 <li><span class="tl-sym">$E_{lk}$</span><span>năng lượng liên kết (MeV)</span></li>
-<li><span class="tl-sym">$A$</span><span>số nuclôn, tức số khối (không có đơn vị)</span></li>
+<li><span class="tl-sym">$A$</span><span>số khối</span></li>
 </ul>
 </div>
 
@@ -1714,24 +1988,37 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <input type="radio" name="tl16-q4" id="tl16-q4c"><label for="tl16-q4c" class="tl-opt tl-no">C. $18{,}9\ \text{MeV}$ cho mỗi nuclôn</label>
 <input type="radio" name="tl16-q4" id="tl16-q4d"><label for="tl16-q4d" class="tl-opt tl-ok">D. $8{,}79\ \text{MeV}$ cho mỗi nuclôn</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $E_{lkr} = 492/56 = 8{,}79\ \text{MeV}$ cho mỗi nuclôn. Chia chứ không nhân.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba lỗi cần gọi tên: A — chưa chia, vẫn là năng lượng liên kết; B — làm phép nhân $492 \times 56$; C — chia cho 26 prôtôn thay vì cả 56 nuclôn.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba lỗi cần gọi tên: A — chưa chia, vẫn là năng lượng liên kết; B — làm phép nhân $492 \times 56$; C — chia cho 26 proton thay vì cả 56 nuclôn.</p></div>
 </div>
 </div>
 
-<h4>5. Độ bền vững của hạt nhân — đọc đường cong</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Độ hụt khối là gì? Viết công thức.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2, 2·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$\Delta m = Z m_p + (A - Z) m_n - m_X$; đề cho khối lượng nguyên tử thì cộng $Z m_e$ vào tổng hạt rời.</li>
+<li>$E_{lk} = \Delta m\,c^2 = \Delta m(\text{u}) \times 931{,}5$ MeV; tạo thành toả, tách ra tốn.</li>
+<li>$E_{lkr} = E_{lk}/A$ (MeV/nuclôn), càng lớn càng bền.</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Tăng nhanh · Đỉnh ở Fe-56 · Giảm dần về urani</strong></p>
+<h4 data-tap="2.4">5. Độ bền vững của hạt nhân — đọc đường cong</h4>
+
+<p><strong>🔑 Tăng nhanh · Đỉnh ở Fe-56 · Giảm dần về uranium</strong></p>
 
 <ul>
-<li>Hạt nhân nhẹ: năng lượng liên kết riêng <strong>tăng rất nhanh</strong> theo $A$; heli-4 chỉ 4 nuclôn mà đạt $7{,}07\ \text{MeV}$/nuclôn.</li>
+<li>Hạt nhân nhẹ: năng lượng liên kết riêng <strong>tăng rất nhanh</strong> theo $A$; liti-6 chỉ cỡ $5{,}3\ \text{MeV}$/nuclôn.</li>
 <li>Vùng $A$ khoảng 50–80: cực đại cỡ $8{,}8\ \text{MeV}$/nuclôn, quanh <strong>sắt-56</strong> — bền vững nhất.</li>
-<li>Hạt nhân nặng hơn: <strong>giảm dần</strong>; urani-235 chỉ còn $7{,}59\ \text{MeV}$/nuclôn.</li>
+<li>Hạt nhân nặng hơn: <strong>giảm dần</strong>; uranium-235 chỉ còn $7{,}59\ \text{MeV}$/nuclôn.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-nang-luong-lien-ket/hinh-nang-luong-lk-rieng-theo-so-khoi.webp" alt="Đồ thị năng lượng liên kết riêng theo số khối: tăng nhanh ở hạt nhân nhẹ, đạt đỉnh quanh sắt và niken (khoảng 8,8 MeV mỗi nuclôn), rồi giảm chậm tới urani-238 (7,6)" loading="lazy" width="750" height="590"><figcaption>Hình 3. Năng lượng liên kết riêng đạt đỉnh quanh sắt-56 (cỡ 8,8–9 MeV/nuclôn).<br>Trái đỉnh: hợp hạt nhân nhẹ lại toả năng lượng.<br>Phải đỉnh: hạt nhân nặng vỡ ra cũng toả năng lượng.</figcaption></figure>
-<ol class="tl-fns"><li id="tl-fn-h3"><strong>Nhãn trong hình:</strong> BE/A = năng lượng liên kết riêng (MeV per nucleon = MeV/nuclôn).<br>Atomic mass = số khối A. Fe = sắt, Ni = niken, U = urani, He = heli, Li = liti, C = cacbon, O = oxi.<br>Hình: OpenStax, College Physics 2e, Hình 31.24 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-nang-luong-lien-ket/hinh-nang-luong-lk-rieng-theo-so-khoi.webp" alt="Đồ thị năng lượng liên kết riêng theo số khối: tăng nhanh ở hạt nhân nhẹ, đạt đỉnh quanh sắt và niken (khoảng 8,8 MeV mỗi nuclôn), rồi giảm chậm tới uranium-238 (7,6)" loading="lazy" width="750" height="590"><figcaption></figcaption></figure>
+<ol class="tl-fns"><li id="tl-fn-h3">Hình 3. Đỉnh quanh sắt-56: trái đỉnh hợp hạt nhân nhẹ lại, phải đỉnh vỡ hạt nhân nặng ra đều toả năng lượng.<details class="tl-details tl-more"><summary>Nhãn tiếng Anh</summary>BE/A = năng lượng liên kết riêng (MeV per nucleon = MeV/nuclôn). Atomic mass = số khối A. Fe = sắt, Ni = niken, U = uranium, He = heli, Li = liti, C = cacbon, O = oxi.</details>Hình: OpenStax College Physics 2e (31.24), CC BY‑NC‑SA 4.0, openstax.org</li></ol>
 
-<p><strong>Mẹo nhớ:</strong> <em>"Bền nhất ở giữa — hai đầu đều toả"</em>.<sup class="tl-fn"><a href="#tl-fn-h3">H3</a></sup></p>
+<p><strong>Mẹo nhớ:</strong> <em>"Bền nhất ở giữa — hai đầu đều toả"</em>.</p>
 
 <details class="tl-details tl-more">
 <summary>📊 Bấm xem: bảng độ hụt khối và năng lượng của bốn hạt nhân</summary>
@@ -1741,14 +2028,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><th>Hạt nhân</th><th>$\Delta m$ (u) · $E_{lk}$ · $E_{lkr}$ (MeV)</th></tr>
 </thead>
 <tbody>
-<tr><td>$^{4}_{2}\text{He}$</td><td>0,030377 · 28,30 · 7,07</td></tr>
-<tr><td>$^{16}_{\ 8}\text{O}$</td><td>0,137005 · 127,62 · 7,98</td></tr>
+<tr><td>$^{6}_{3}\text{Li}$</td><td>0,034347 · 31,99 · 5,33</td></tr>
+<tr><td>$^{14}_{\ 7}\text{N}$</td><td>0,112356 · 104,66 · 7,48</td></tr>
 <tr><td>$^{56}_{26}\text{Fe}$</td><td>0,528462 · 492,26 · 8,79</td></tr>
 <tr><td>$^{235}_{\ 92}\text{U}$</td><td>1,915057 · 1783,88 · 7,59</td></tr>
 </tbody>
 </table>
 </div>
-<p>Hai phép tính theo đúng thứ tự: nhân độ hụt khối với 931,5 ra $E_{lk}$; lấy $E_{lk}$ chia số khối ra $E_{lkr}$. Urani cho $1783{,}88/235 = 7{,}59\ \text{MeV}$, thấp hơn sắt-56 ($8{,}79\ \text{MeV}$) dù tổng lớn hơn gần bốn lần.</p>
+<p>Hai phép tính theo đúng thứ tự: nhân độ hụt khối với 931,5 ra $E_{lk}$; lấy $E_{lk}$ chia số khối ra $E_{lkr}$. Uranium cho $1783{,}88/235 = 7{,}59\ \text{MeV}$, thấp hơn sắt-56 ($8{,}79\ \text{MeV}$) dù tổng lớn hơn gần bốn lần.</p>
 </details>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1764,16 +2051,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>6. Vì sao năng lượng hạt nhân lớn hơn năng lượng hoá học</h4>
+<h4 data-tap="3.1">6. Vì sao năng lượng hạt nhân lớn hơn năng lượng hoá học</h4>
 
-<p><strong>🔑 Hoá học: vài eV · Hạt nhân: vài MeV · Hơn nhau cả triệu lần</strong></p>
+<p><strong>🔑 Hoá học vài eV, hạt nhân vài MeV</strong></p>
 
 <ul>
-<li>Đốt cháy một phân tử chỉ giải phóng cỡ vài eV, vì chỉ lớp êlectron ngoài cùng tham gia.</li>
-<li>Tạo thành một hạt nhân heli-4 từ nuclôn rời toả $28{,}3\ \text{MeV}$, gấp hơn <strong>ba triệu lần</strong> $8\ \text{eV}$ của một phân tử khi đốt.</li>
+<li>Đốt cháy chỉ đổi lớp electron ngoài: cỡ vài eV mỗi phân tử.</li>
+<li>Liên kết hạt nhân cỡ vài MeV mỗi nuclôn: gấp <strong>cả triệu lần</strong>.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 420 390" role="img" aria-label="So sánh thang năng lượng hoá học cỡ vài eV với năng lượng liên kết hạt nhân cỡ vài MeV"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Hai thang năng lượng, cách nhau cả triệu lần</text><line x1="22" y1="252" x2="22" y2="70" stroke="#f87171" stroke-width="2"/><path d="M17.6,77.6 L22.0,70.0 L26.4,77.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="42" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">năng lượng</text><text x="14" y="58" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tăng lên</text><line x1="40" y1="260" x2="410" y2="260" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="104" y1="74" x2="410" y2="74" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.3"/><line x1="104" y1="240" x2="410" y2="240" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.3"/><text x="98" y="79" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">28,3 MeV</text><text x="98" y="245" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">8 eV</text><rect x="108" y="240" width="36" height="20" rx="4" fill="rgba(251,146,60,.35)" stroke="#fb923c" stroke-width="1.6"/><text x="126" y="282" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">hoá học</text><text x="126" y="298" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">≈ 8 eV</text><text x="126" y="314" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">một phân tử</text><rect x="262" y="74" width="36" height="186" rx="4" fill="rgba(56,189,248,.35)" stroke="#38bdf8" stroke-width="1.6"/><text x="280" y="282" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">hạt nhân</text><text x="280" y="298" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">≈ 28,3 MeV</text><text x="280" y="314" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">một nguyên tử He-4</text><line x1="318" y1="157" x2="318" y2="79" stroke="#f87171" stroke-width="2"/><path d="M313.6,86.6 L318.0,79.0 L322.4,86.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="318" y1="157" x2="318" y2="235" stroke="#f87171" stroke-width="2"/><path d="M322.4,227.4 L318.0,235.0 L313.6,227.4" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="324" y="150" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">lớn hơn cỡ</text><text x="324" y="166" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">ba triệu lần</text><text x="14" y="340" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">hai cột không đúng tỉ lệ: cột hoá học vẽ phóng đại</text><text x="14" y="360" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cùng khối lượng: năng lượng hạt nhân</text><text x="14" y="380" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">lớn hơn hoá học rất nhiều</text></svg><figcaption>Hình 4. Năng lượng hoá học cỡ vài eV cho một phân tử, năng lượng liên kết hạt nhân cỡ vài MeV — lớn hơn khoảng ba triệu lần.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 420 390" role="img" aria-label="So sánh thang năng lượng hoá học cỡ vài eV với năng lượng liên kết hạt nhân cỡ vài MeV"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Hai thang năng lượng, cách nhau cả triệu lần</text><line x1="22" y1="252" x2="22" y2="70" stroke="#f87171" stroke-width="2"/><path d="M17.6,77.6 L22.0,70.0 L26.4,77.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="42" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">năng lượng</text><text x="14" y="58" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">tăng lên</text><line x1="40" y1="260" x2="410" y2="260" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="104" y1="74" x2="410" y2="74" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.3"/><line x1="104" y1="240" x2="410" y2="240" stroke="currentColor" stroke-width="1" stroke-dasharray="5 4" opacity="0.3"/><text x="98" y="79" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">28,3 MeV</text><text x="98" y="245" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">8 eV</text><rect x="108" y="240" width="36" height="20" rx="4" fill="rgba(251,146,60,.35)" stroke="#fb923c" stroke-width="1.6"/><text x="126" y="282" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">hoá học</text><text x="126" y="298" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">≈ 8 eV</text><text x="126" y="314" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">một phân tử</text><rect x="262" y="74" width="36" height="186" rx="4" fill="rgba(56,189,248,.35)" stroke="#38bdf8" stroke-width="1.6"/><text x="280" y="282" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">hạt nhân</text><text x="280" y="298" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">≈ 28,3 MeV</text><text x="280" y="314" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">một nguyên tử He-4</text><line x1="318" y1="157" x2="318" y2="79" stroke="#f87171" stroke-width="2"/><path d="M313.6,86.6 L318.0,79.0 L322.4,86.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="318" y1="157" x2="318" y2="235" stroke="#f87171" stroke-width="2"/><path d="M322.4,227.4 L318.0,235.0 L313.6,227.4" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="324" y="150" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">lớn hơn cỡ</text><text x="324" y="166" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">ba triệu lần</text><text x="14" y="340" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">hai cột không đúng tỉ lệ: cột hoá học vẽ phóng đại</text><text x="14" y="360" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cùng khối lượng: năng lượng hạt nhân</text><text x="14" y="380" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">lớn hơn hoá học rất nhiều</text></svg><figcaption>Hình 4. Hoá học cỡ vài eV mỗi phân tử, hạt nhân cỡ vài MeV: lớn hơn cỡ triệu lần.</figcaption></figure>
 
 <details class="tl-details tl-more">
 <summary>🔢 Bấm xem ví dụ: tạo thành 1 gam heli-4 toả bao nhiêu?</summary>
@@ -1787,22 +2074,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </details>
 
-<h3>III. Ba cái bẫy sập nhiều nhất</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Xu hướng năng lượng liên kết riêng hai bên đỉnh sắt?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·4, 3·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$E_{lkr}$ lớn nhất quanh sắt-56, cỡ $8{,}8$ MeV/nuclôn.</li>
+<li>Nhẹ hợp lại, nặng vỡ ra: đều tiến về đỉnh nên toả năng lượng.</li>
+<li>Hoá học vài eV, hạt nhân vài MeV: hơn nhau cỡ triệu lần.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="3.2">III. Ba cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: "hạt nhân nhẹ hơn thì khối lượng đã mất đi"</h4>
 
-<p>Khối lượng không mất; nó chuyển thành <strong>năng lượng liên kết</strong> theo $E = \Delta m\,c^2$.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Độ hụt khối $\Delta m$</th><th>Năng lượng liên kết $E_{lk}$</th></tr>
-</thead>
-<tbody>
-<tr><td>Không cho biết hạt nhân có bền không</td><td>$E_{lk} = \Delta m\,c^2$ — đã toả ra lúc hình thành</td></tr>
-<tr><td>Nhân 931,5 ra MeV (đã gồm $c^2$), hoặc đổi u sang kg rồi nhân $c^2$ ra J</td><td>Đã ở dạng năng lượng, đọc trực tiếp</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Khối lượng hụt đã toả ra thành năng lượng</strong></p>
+<p>$E_{lk} = \Delta m\,c^2$: nhân $\Delta m$ (u) với 931,5 ra MeV (đã gồm $c^2$).</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1820,28 +2111,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: "năng lượng liên kết lớn là bền"</h4>
 
-<p>Năng lượng liên kết phụ thuộc số nuclôn nên hạt nhân to đương nhiên có con số lớn. So độ bền phải dùng <strong>năng lượng liên kết riêng</strong>.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Năng lượng liên kết $E_{lk}$</th><th>Năng lượng liên kết riêng $E_{lkr}$</th></tr>
-</thead>
-<tbody>
-<tr><td>Toàn bộ năng lượng giữ cả hạt nhân</td><td>Năng lượng tính cho một nuclôn</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 So độ bền bằng $E_{lkr}$, không bằng $E_{lk}$</strong></p>
+<p>Hạt nhân to đương nhiên có $E_{lk}$ lớn; phải chia cho số nuclôn.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl16-q7-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl16-q7-conf" value="khong"> Không chắc</label></p>
-<p><strong>Câu 7.</strong> Urani-235 có năng lượng liên kết $1783{,}9\ \text{MeV}$, sắt-56 có $492{,}3\ \text{MeV}$. So sánh nào đúng?</p>
+<p><strong>Câu 7.</strong> Uranium-235 có năng lượng liên kết $1783{,}9\ \text{MeV}$, sắt-56 có $492{,}3\ \text{MeV}$. So sánh nào đúng?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl16-q7" id="tl16-q7a"><label for="tl16-q7a" class="tl-opt tl-no">A. Urani bền hơn vì năng lượng liên kết lớn hơn gần 4 lần</label>
+<input type="radio" name="tl16-q7" id="tl16-q7a"><label for="tl16-q7a" class="tl-opt tl-no">A. Uranium bền hơn vì năng lượng liên kết lớn hơn gần 4 lần</label>
 <input type="radio" name="tl16-q7" id="tl16-q7b"><label for="tl16-q7b" class="tl-opt tl-no">B. Sắt bền hơn vì khối lượng hạt nhân nhỏ hơn nên dễ giữ hơn</label>
 <input type="radio" name="tl16-q7" id="tl16-q7c"><label for="tl16-q7c" class="tl-opt tl-no">C. Không so được vì hai hạt nhân khác số khối</label>
 <input type="radio" name="tl16-q7" id="tl16-q7d"><label for="tl16-q7d" class="tl-opt tl-ok">D. Sắt bền hơn, vì $1783{,}9/235 = 7{,}59$ nhỏ hơn $492{,}3/56 = 8{,}79\ \text{MeV}$</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Phải chia năng lượng liên kết cho số nuclôn rồi mới so. Đây cũng là lí do urani có thể phân hạch toả năng lượng.</p></div>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Phải chia năng lượng liên kết cho số nuclôn rồi mới so. Đây cũng là lí do uranium có thể phân hạch toả năng lượng.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Lỗi ở A là so năng lượng liên kết thô — hạt nhân nhiều nuclôn hơn thì con số đương nhiên lớn hơn. Câu B sai lí do: nhỏ hơn không tự động bền hơn. Câu C sai: năng lượng liên kết riêng dùng được cho mọi hạt nhân. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
@@ -1849,17 +2132,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 3: "hạt nhân càng lớn càng bền"</h4>
 
-<p>Sau vùng sắt thì ngược lại: càng nặng càng <strong>kém bền</strong>.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Hạt nhân nhẹ ($A \lt 20$)</th><th>Hạt nhân nặng ($A \gt 200$)</th></tr>
-</thead>
-<tbody>
-<tr><td>Tăng nhanh theo $A$</td><td>Giảm dần theo $A$</td></tr>
-<tr><td>He-4: $7{,}07$; O-16: $7{,}98\ \text{MeV}$</td><td>U-235 chỉ còn $7{,}59\ \text{MeV}$</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Sau đỉnh sắt: càng nặng càng kém bền</strong></p>
+<p>Nhẹ thì $E_{lkr}$ tăng nhanh theo $A$; quá sắt thì giảm dần.</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1867,44 +2141,23 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Vì hai hiệu ứng ngược chiều gặp nhau. Với hạt nhân rất nhẹ, thêm nuclôn vào là thêm được nhiều mối liên kết mới, nên năng lượng liên kết riêng tăng. Với hạt nhân nặng, lực đẩy tĩnh điện cộng dồn trên toàn hạt nhân trong khi lực hạt nhân chỉ tác dụng cục bộ, nên mỗi nuclôn thêm vào bị giữ lỏng lẻo hơn. Hai xu hướng ấy cân bằng ở vùng $A \approx 50$–80, tạo đỉnh quanh sắt-56.</p>
 </details>
 
-<h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+<h3 data-tap="3.3">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-
-
 <details class="tl-details tl-more">
-<summary>1. Lực hạt nhân là gì? Ba đặc điểm?</summary>
-<p><strong>Hút giữa các nuclôn · Không phụ thuộc điện tích · Tầm cỡ 10⁻¹⁵ m.</strong> Không phải lực tĩnh điện, không phải lực hấp dẫn; cường độ rất lớn nhưng chỉ tác dụng khi các nuclôn ở sát nhau trong phạm vi kích thước hạt nhân.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>2. Độ hụt khối là gì? Viết công thức.</summary>
-<p><strong>Tổng nuclôn rời trừ khối lượng hạt nhân.</strong> $\Delta m = Z m_p + (A - Z)m_n - m_X$, đơn vị u. Nếu đề cho khối lượng <em>nguyên tử</em> thì cộng thêm $Z m_e$ vào tổng các hạt rời.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>3. Năng lượng liên kết là gì? Toả hay thu khi hạt nhân hình thành?</summary>
+<summary>1. Năng lượng liên kết là gì? Toả hay thu khi hạt nhân hình thành?</summary>
 <p><strong>Năng lượng tối thiểu để tách hạt nhân thành các nuclôn rời · Bằng $\Delta m\,c^2$.</strong> Khi các nuclôn rời kết hợp thành hạt nhân thì năng lượng này <strong>toả ra</strong>; muốn tách hạt nhân ra phải cấp lại đúng bằng ấy.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>4. Năng lượng liên kết riêng là gì? Vì sao dùng để so độ bền?</summary>
+<summary>2. Năng lượng liên kết riêng là gì? Vì sao dùng để so độ bền?</summary>
 <p><strong>$E_{lkr} = E_{lk}/A$ · Năng lượng cho một nuclôn.</strong> Năng lượng liên kết thô tăng theo số nuclôn nên không so được giữa các hạt nhân khác kích thước. Chia cho $A$ thì mọi hạt nhân về cùng một thước đo: $E_{lkr}$ càng lớn, hạt nhân càng bền vững.</p>
 </details>
 
-<details class="tl-details tl-more">
-<summary>5. Xu hướng năng lượng liên kết riêng hai bên đỉnh sắt?</summary>
-<p><strong>Đỉnh quanh sắt-56, $E_{lkr} \approx 8{,}8\ \text{MeV}$.</strong> Bên trái đỉnh, năng lượng liên kết riêng tăng theo $A$ nên hạt nhân nhẹ <em>hợp lại</em> thì toả năng lượng. Bên phải đỉnh, nó giảm theo $A$ nên hạt nhân nặng <em>vỡ ra</em> thì toả năng lượng.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>6. Vì sao tính $E_{lk}$ bằng 931,5 MeV/u mà không nhân $c^2$ nữa?</summary>
-<p><strong>Vì 931,5 MeV/u đã chứa sẵn $c^2$.</strong> Từ $E = \Delta m\,c^2$ với $\Delta m$ tính theo u, người ta gộp $c^2$ và hệ số đổi kg thành một con số duy nhất: $1\ \text{u} \cdot c^2 = 931{,}5\ \text{MeV}$.</p>
-</details>
 </div>
 
-<h3>V. Bài toán mẫu: năng lượng liên kết của heli-4</h3>
+<h3 data-tap="4">V. Bài toán mẫu: năng lượng liên kết của heli-4</h3>
 
 <details class="tl-details tl-more">
 <summary>📝 Bấm xem: đề bài và bảng đọc đề</summary>
@@ -1922,9 +2175,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
 </thead>
 <tbody>
-<tr><td>"khối lượng nguyên tử $m_{\text{He}}$"</td><td>khối lượng nguyên tử, đã gồm 2 êlectron</td><td>cộng $Z m_e$</td></tr>
+<tr><td>"khối lượng nguyên tử $m_{\text{He}}$"</td><td>khối lượng nguyên tử, đã gồm 2 electron</td><td>cộng $Z m_e$</td></tr>
 <tr><td>"$m_p$, $m_n$, $m_e$"</td><td>khối lượng hạt rời</td><td>khối lượng các hạt rời</td></tr>
-<tr><td>"$^{4}_{2}\text{He}$"</td><td>$Z = 2$, $A = 4$</td><td>số khối, số nơtron</td></tr>
+<tr><td>"$^{4}_{2}\text{He}$"</td><td>$Z = 2$, $A = 4$</td><td>số khối, số neutron</td></tr>
 <tr><td>"$1\ \text{u} = 931{,}5\ \text{MeV}/c^2$"</td><td>hệ số đổi đã gồm $c^2$</td><td>$E = \Delta m\,c^2$</td></tr>
 <tr><td>"tách thành các nuclôn rời"</td><td>ngược với tạo thành hạt nhân</td><td>phải cấp năng lượng</td></tr>
 </tbody>
@@ -1932,32 +2185,22 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </details>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Tổng khối lượng hạt rời: $2 \times 1{,}007276 + 2 \times 1{,}008665 + 2 \times 0{,}000549 = 4{,}032980\ \text{u}$.</li>
-<li>Câu a: $\Delta m = 4{,}032980 - 4{,}002603 = 0{,}030377\ \text{u}$ — chỉ chiếm $0{,}76\ \%$ khối lượng, nên làm tròn về 4,00 u là mất sạch kết quả.</li>
-<li>Câu b: $E_{lk} = 0{,}030377 \times 931{,}5 = 28{,}30\ \text{MeV}$; $E_{lkr} = 28{,}30/4 = 7{,}07\ \text{MeV}$ cho mỗi nuclôn.</li>
-<li>Câu c: phải <em>cấp vào</em> tối thiểu $28{,}30\ \text{MeV}$ cho mỗi hạt nhân, đúng bằng năng lượng đã toả ra lúc nó hình thành.</li>
-<li>Kiểm tra: $E_{lk} = 28{,}30\ \text{MeV} \approx 4{,}5 \cdot 10^{-12}\ \text{J}$, nên $E_{lk}/c^2 = 4{,}5 \cdot 10^{-12}/(3 \cdot 10^8)^2 \approx 5 \cdot 10^{-29}\ \text{kg}$; chia cho $1{,}66 \cdot 10^{-27}\ \text{kg/u}$ được $0{,}030\ \text{u}$ — khớp độ hụt khối vừa tính.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu (làm trên giấy rồi mới bấm xem)</p>
-<p>Cũng dạng bài đó với đơteri $^{2}_{1}\text{H}$, biết khối lượng nguyên tử $m_{\text{H}} = 2{,}014102\ \text{u}$.</p>
-<ol class="tl-steps">
-<li>Bước 1: tổng khối lượng hạt rời $m_p + m_n + m_e = 2{,}016490\ \text{u}$.</li>
-<li><strong>Em điền bước 2:</strong> độ hụt khối $\Delta m = \;?$</li>
-<li><strong>Em điền bước 3:</strong> $E_{lk} = \;?$ và $E_{lkr} = \;?$</li>
-<li><strong>Em điền bước 4:</strong> so với $7{,}07\ \text{MeV}$ của heli-4 thì đơteri bền hơn hay kém hơn?</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem bước 2–4</summary>
-<p><strong>Bước 2:</strong> $\Delta m = 2{,}016490 - 2{,}014102 = 0{,}002388\ \text{u}$ — nhỏ hơn heli-4 hơn mười lần.</p>
-<p><strong>Bước 3:</strong> $E_{lk} = 0{,}002388 \times 931{,}5 = 2{,}22\ \text{MeV}$; $E_{lkr} = 2{,}22/2 = 1{,}11\ \text{MeV}$ cho mỗi nuclôn.</p>
-<p><strong>Bước 4:</strong> $1{,}11 \ll 7{,}07\ \text{MeV}$ nên <em>đơteri kém bền hơn heli-4 rất nhiều</em> — vì thế nó là nhiên liệu tốt cho phản ứng nhiệt hạch.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Xác định khối lượng đề cho là của hạt nhân hay của cả nguyên tử, rồi đưa về khối lượng hạt nhân trước khi tính độ hụt khối.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $\Delta m = 0{,}030377\ \text{u}$</p>
+<p>b) $E_{lk} \approx 28{,}30\ \text{MeV}$; $E_{lkr} \approx 7{,}07\ \text{MeV}$/nuclôn</p>
+<p>c) Phải cấp vào ít nhất $28{,}30\ \text{MeV}$ cho mỗi hạt nhân</p>
+<p>Tự kiểm: đề cho khối lượng <em>nguyên tử</em> nên phải cộng $2m_e$ vào khối lượng hạt rời. Độ hụt khối chỉ khoảng $0{,}76\%$ khối lượng, nên phải giữ đủ 6 chữ số thập phân khi trừ.</p>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 420 288" role="img" aria-label="Bốn nuclôn rời có tổng khối lượng 4,032980 u kết hợp thành hạt nhân heli-4 khối lượng 4,002603 u, hụt 0,030377 u và toả 28,30 MeV"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Các hạt rời kết hợp lại: hụt khối, toả năng lượng</text><rect x="12" y="46" width="138" height="116" rx="10" fill="rgba(56,189,248,.10)" stroke="#38bdf8" stroke-width="1.6"/><circle cx="48" cy="86" r="14" fill="#f87171"/><circle cx="114" cy="86" r="14" fill="#f87171"/><circle cx="48" cy="122" r="14" fill="#38bdf8"/><circle cx="114" cy="122" r="14" fill="#38bdf8"/><text x="48" y="91" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="114" y="91" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="48" y="127" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="114" y="127" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="81" y="186" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">4 nuclôn rời</text><text x="81" y="205" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">4,032980 u</text><text x="81" y="224" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">kể cả 2 electron</text><line x1="164" y1="104" x2="256" y2="104" stroke="#34d399" stroke-width="2.6"/><path d="M246.6,98.6 L256.0,104.0 L246.6,109.4" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="210" y="90" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">kết hợp</text><text x="210" y="128" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">toả</text><text x="210" y="146" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">28,30 MeV</text><circle cx="320" cy="104" r="46" fill="rgba(52,211,153,.12)" stroke="#34d399" stroke-width="2"/><circle cx="307" cy="91" r="12" fill="#f87171"/><circle cx="333" cy="91" r="12" fill="#f87171"/><circle cx="307" cy="117" r="12" fill="#38bdf8"/><circle cx="333" cy="117" r="12" fill="#38bdf8"/><text x="307" y="96" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="333" y="96" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">p</text><text x="307" y="122" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="333" y="122" fill="#0f172a" font-size="14" font-weight="700" text-anchor="middle">n</text><text x="320" y="186" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">nguyên tử heli-4</text><text x="320" y="205" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">4,002603 u</text><text x="320" y="224" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">nhẹ hơn 0,030377 u</text><text x="14" y="256" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">khối lượng hụt (tính theo khối lượng nguyên tử):</text><text x="14" y="276" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">0,030377 u × 931,5 MeV/u = 28,30 MeV</text></svg><figcaption>Hình 2. Bốn nuclôn rời (kể cả hai electron) kết hợp thành nguyên tử heli-4: phần hụt khối toả ra thành năng lượng liên kết.</figcaption></figure>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu a, b: đề cho khối lượng nguyên tử)<br><a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (năng lượng liên kết riêng).</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1974,10 +2217,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>VI. Đời sống, thử thách và mang về</h3>
+<h3 data-tap="5">VI. Đời sống, thử thách và mang về</h3>
 
 <ul>
-<li><strong>Điện hạt nhân:</strong> urani-235 có năng lượng liên kết riêng thấp hơn sắt nên vỡ ra là toả nhiệt.</li>
+<li><strong>Điện hạt nhân:</strong> uranium-235 có năng lượng liên kết riêng thấp hơn sắt nên vỡ ra là toả nhiệt.</li>
 <li><strong>Nhiệt hạch:</strong> hạt nhân rất nhẹ có $E_{lkr}$ nhỏ; ép hợp lại thì toả năng lượng — cách Mặt Trời phát sáng.</li>
 <li><strong>Y học:</strong> máy PET dùng đồng vị phóng xạ đánh dấu; hiểu năng lượng tia giúp chọn tấm chắn dày vừa đủ.</li>
 </ul>
@@ -1991,8 +2234,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </details>
 
 <details class="tl-details tl-more">
-<summary>⭐⭐ Khá: vì sao urani có năng lượng liên kết lớn hơn sắt-56 mà lại kém bền hơn?</summary>
-<p>Năng lượng liên kết là năng lượng cho <em>cả</em> hạt nhân nên lớn lên theo số nuclôn: 235 nuclôn đương nhiên cho con số lớn hơn 56. Chia đều thì urani chỉ được $7{,}59\ \text{MeV}$, còn sắt $8{,}79\ \text{MeV}$ — độ bền nằm ở <em>mức chia đều</em>.</p>
+<summary>⭐⭐ Khá: vì sao uranium có năng lượng liên kết lớn hơn sắt-56 mà lại kém bền hơn?</summary>
+<p>Năng lượng liên kết là năng lượng cho <em>cả</em> hạt nhân nên lớn lên theo số nuclôn: 235 nuclôn đương nhiên cho con số lớn hơn 56. Chia đều thì uranium chỉ được $7{,}59\ \text{MeV}$, còn sắt $8{,}79\ \text{MeV}$ — độ bền nằm ở <em>mức chia đều</em>.</p>
 </details>
 
 <details class="tl-details tl-more">
@@ -2003,19 +2246,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Lực hạt nhân:</strong> hút rất mạnh · không phụ thuộc điện tích · tầm cỡ 10⁻¹⁵ m.</li>
-<li><strong>Độ hụt khối:</strong> tổng nuclôn rời trừ khối lượng hạt nhân · đơn vị u · đo tới phần triệu.</li>
-<li><strong>Năng lượng:</strong> $E = mc^2$ · $1\ \text{u} = 931{,}5\ \text{MeV}/c^2$.</li>
-<li><strong>Năng lượng liên kết:</strong> $E_{lk} = \Delta m\,c^2$ · tách ra tốn, tạo thành toả.</li>
-<li><strong>Năng lượng liên kết riêng:</strong> $E_{lkr} = E_{lk}/A$ · càng lớn càng bền · đỉnh quanh sắt-56 cỡ $8{,}8\ \text{MeV}$.</li>
-<li><strong>Hai đầu đều toả:</strong> hạt nhân nhẹ hợp lại · nặng vỡ ra · cùng tiến về vùng quanh sắt.</li>
-<li><strong>Đọc đề:</strong> gặp "khối lượng nguyên tử" thì cộng $Z m_e$ trước khi tính độ hụt khối; đừng làm tròn khối lượng về 1 u.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 2·3, 2·4, 3·1</strong>. Ô trống thì mở dòng ✍️ ở Chốt mục.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

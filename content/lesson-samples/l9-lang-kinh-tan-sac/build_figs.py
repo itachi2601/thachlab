@@ -98,7 +98,7 @@ def fig1():
     b += T(224, 226, "Đáy (mặt dưới)", "currentColor", FS, "middle", "700")
     b += T(130, 178, "Tiết diện", ORG, FS, "middle", "700")
     return wrap("0 0 420 248", "Lăng kính tam giác: hai mặt bên, cạnh, đáy, góc chiết quang A ở đỉnh tiết diện",
-                b, "Hình 1. Lăng kính: hai mặt bên gặp nhau ở cạnh; mặt đối diện là đáy. Góc <em>A</em> giữa hai mặt bên là góc chiết quang. Trên tiết diện (tam giác), mỗi mặt bên chỉ hiện ra là một cạnh của tam giác.")
+                b, "Hình 1. Lăng kính và tiết diện tam giác của nó: mỗi mặt bên hiện ra là một cạnh của tam giác.")
 
 # ---------- lăng kính đều A = 60° dùng cho hình 2, 3 ----------
 def prism60(apex, side):
@@ -176,7 +176,7 @@ def fig3():
     ys = [e[1] for e in ends]
     assert ys == sorted(ys), ys
     return wrap("0 0 420 300", "Chùm sáng trắng qua lăng kính tách thành dải màu từ đỏ (trên, lệch ít) đến tím (dưới, lệch nhiều)",
-                b, "Hình 3. Ánh sáng trắng tách thành dải màu trên màn: đỏ lệch ít nhất (trên cùng), tím lệch nhiều nhất (sát phía đáy). Trên màn, từ trên xuống: đỏ, cam, vàng, lục, lam, chàm, tím. Chiết suất giả định từ $1{,}50$ (đỏ) đến $1{,}62$ (tím), phóng đại để dễ nhìn; thuỷ tinh thật chỉ khoảng $1{,}51$ đến $1{,}53.$")
+                b, "Hình 3. Ánh sáng trắng tách thành dải màu trên màn: đỏ lệch ít nhất (trên cùng), tím lệch nhiều nhất (sát phía đáy). Chiết suất giả định từ $1{,}50$ (đỏ) đến $1{,}62$ (tím), phóng đại để dễ nhìn; thuỷ tinh thật chỉ khoảng $1{,}51$ đến $1{,}53.$")
 
 # ---------- Hình 4: bài toán mẫu, lăng kính vuông tại B, A = 30° ----------
 def fig4():

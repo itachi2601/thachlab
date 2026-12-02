@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-12-1abeb7/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,15 +1761,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Kể lại được <strong>thí nghiệm Oersted</strong>: giả thuyết, quan sát, kết luận; nêu được các cặp <strong>tương tác từ</strong>.</li>
-<li>Phát biểu được <strong>từ trường</strong> là gì và cách xác định hướng bằng kim nam châm nhỏ.</li>
-<li>Nêu được tính chất của <strong>đường sức từ</strong>; nhận ra <strong>từ trường đều</strong>.</li>
-<li>Biết <strong>từ trường Trái Đất</strong> định hướng kim la bàn.</li>
+<li>Thí nghiệm <strong>Oersted</strong>, các cặp <strong>tương tác từ</strong>.</li>
+<li><strong>Từ trường</strong>, hướng của nó; <strong>đường sức từ</strong>.</li>
+<li><strong>Từ trường Trái Đất</strong> và kim la bàn.</li>
 </ul>
-<p>Cuối bài, em tự trả lời được <strong>4 câu ở mục Trả bài</strong>. Khoảng 18 phút · 8 câu tự kiểm tra.</p>
+<p>Đọc ~18 phút · học kỹ (làm câu, mở ô, xem clip) ~37 phút · 8 câu tự kiểm tra.</p>
 </div>
 
-<h3>I. Mở bài: chiếc la bàn trong điện thoại</h3>
+<h3 data-tap="1.2-3">I. Mở bài: chiếc la bàn trong điện thoại</h3>
 
 <p>Em mở la bàn trong điện thoại, xoay máy đủ kiểu: kim đỏ vẫn chỉ một phía. Nhưng đặt máy lên cửa sắt, kim quay ngoắt.</p>
 
@@ -1527,24 +1780,23 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Kim la bàn luôn chỉ về hướng bắc vì:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q0" id="tl10-q0a"><label for="tl10-q0a" class="tl-opt tl-no">A. Nam châm trong điện thoại hút kim về một phía</label>
-<input type="radio" name="tl10-q0" id="tl10-q0b"><label for="tl10-q0b" class="tl-opt tl-ok">B. Trái Đất là nam châm khổng lồ, từ trường của nó định hướng kim</label>
-<input type="radio" name="tl10-q0" id="tl10-q0c"><label for="tl10-q0c" class="tl-opt tl-no">C. Không khí quanh Trái Đất đẩy kim quay</label>
-<input type="radio" name="tl10-q0" id="tl10-q0d"><label for="tl10-q0d" class="tl-opt tl-no">D. Trọng lực kéo đầu nặng của kim về phía bắc</label>
+<input type="radio" name="tl10-q0" id="tl10-q0a"><label for="tl10-q0a" class="tl-opt tl-no">A. Nam châm trong điện thoại hút đầu đỏ của kim về một phía</label>
+<input type="radio" name="tl10-q0" id="tl10-q0b"><label for="tl10-q0b" class="tl-opt tl-ok">B. Trái Đất là một nam châm lớn, từ trường của nó định hướng kim</label>
+<input type="radio" name="tl10-q0" id="tl10-q0c"><label for="tl10-q0c" class="tl-opt tl-no">C. Luồng không khí quanh Trái Đất luôn đẩy kim quay về một phía</label>
+<input type="radio" name="tl10-q0" id="tl10-q0d"><label for="tl10-q0d" class="tl-opt tl-no">D. Trọng lực kéo đầu nặng hơn của kim nghiêng dần về phía bắc</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Kim chỉ gần hướng bắc ở nơi từ trường Trái Đất mạnh hơn từ trường các vật quanh đó — vì thế đặt cạnh cửa sắt thì kim lệch.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Xoay máy thì kim không xoay theo, nên không phải do điện thoại hay trọng lực. Chỉ Trái Đất luôn ở cùng một phía dù em đứng đâu. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h3>II. Kiến thức</h3>
+<h3 data-tap="1.4">II. Kiến thức</h3>
 
-<h4>1. Tương tác từ và thí nghiệm Oersted</h4>
+<h4 data-tap="1.4">1. Tương tác từ và thí nghiệm Oersted</h4>
 
 <p><strong>🔑 Cùng cực đẩy · Khác cực hút · Ba cặp tương tác</strong></p>
 
 <ul>
-<li><strong>Nam châm</strong> hút được sắt vụn (sắt, thép, niken, coban), có hai cực <strong>bắc (N)</strong>, <strong>nam (S)</strong>; không có nam châm một cực.</li>
-<li><strong>Cùng cực đẩy, khác cực hút</strong> — lực đó là <strong>lực từ</strong>.</li>
+<li><strong>Nam châm</strong> có hai cực <strong>bắc (N)</strong>, <strong>nam (S)</strong>; không có nam châm một cực. Lực giữa các cực là <strong>lực từ</strong>.</li>
 </ul>
 
 <figure class="fig" data-tl="1"><img src="/assets/openstax/l12-khai-niem-tu-truong/hinh-2.webp" alt="Hai cặp nam châm thanh: hai cực khác tên đặt gần nhau thì hút nhau, hai cực cùng tên đặt gần nhau thì đẩy nhau; mũi tên đỏ chỉ chiều lực" loading="lazy" width="640" height="593" style="display:block;margin:0 auto;max-width:min(100%,420px);height:auto;border-radius:8px"><figcaption>Hình 2. Mũi tên đỏ: chiều lực.<br>Unlikes attract = khác tên hút; likes repel = cùng tên đẩy.</figcaption></figure>
@@ -1575,7 +1827,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 
 <ul>
-<li>Ba cặp có tương tác từ: <strong>nam châm – nam châm</strong> · <strong>nam châm – dòng điện</strong> · <strong>dòng điện – dòng điện</strong> (hai dây song song cùng chiều hút nhau; dây không có cực N, S).</li>
+<li>Ba cặp tương tác từ: <strong>nam châm – nam châm</strong> · <strong>nam châm – dòng điện</strong> · <strong>dòng điện – dòng điện</strong> (hai dây song song cùng chiều hút nhau).</li>
 </ul>
 
 
@@ -1585,43 +1837,76 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-quiz">
 <input type="radio" name="tl10-q1" id="tl10-q1a"><label for="tl10-q1a" class="tl-opt tl-no">A. Đóng mạch thì kim lệch, ngắt mạch thì kim về hướng cũ</label>
 <input type="radio" name="tl10-q1" id="tl10-q1b"><label for="tl10-q1b" class="tl-opt tl-no">B. Dòng điện có tác dụng từ: điện và từ có liên hệ</label>
-<input type="radio" name="tl10-q1" id="tl10-q1c"><label for="tl10-q1c" class="tl-opt tl-ok">C. Kim lệch vì dây đồng bị nhiễm từ, không do dòng điện</label>
-<input type="radio" name="tl10-q1" id="tl10-q1d"><label for="tl10-q1d" class="tl-opt tl-no">D. Thí nghiệm chưa cho biết độ lớn cảm ứng từ của dây</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý C sai.</strong> C nói sai <em>cơ chế</em>: khi chưa có dòng, kim vẫn nằm yên song song với dây, nên chính dòng điện sinh ra từ trường làm kim quay. A là hiện tượng, B là kết luận, D là giới hạn — cả ba đều đúng.</p><p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Phương án em chọn là một phát biểu đúng. A là <em>hiện tượng</em> mắt thấy; B là <em>kết luận</em> rút ra; D là <em>giới hạn</em> — muốn biết độ lớn cảm ứng từ phải đo. Xét lại phương án nói về <em>nguyên nhân</em> kim lệch: lúc chưa đóng mạch kim có lệch không? Chọn lại nhé.</p><p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p></div>
+<input type="radio" name="tl10-q1" id="tl10-q1c"><label for="tl10-q1c" class="tl-opt tl-no">C. Thí nghiệm chưa cho biết độ lớn cảm ứng từ của dây</label>
+<input type="radio" name="tl10-q1" id="tl10-q1d"><label for="tl10-q1d" class="tl-opt tl-ok">D. Kim lệch vì dây đồng bị nhiễm từ, không do dòng điện</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý D sai.</strong> D nói sai <em>cơ chế</em>: khi chưa có dòng, kim vẫn nằm yên song song với dây, nên chính dòng điện sinh ra từ trường làm kim quay. A là hiện tượng, B là kết luận, C là giới hạn — cả ba đều đúng.</p><p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Phương án em chọn là một phát biểu đúng. A là <em>hiện tượng</em> mắt thấy; B là <em>kết luận</em> rút ra; C là <em>giới hạn</em> — muốn biết độ lớn cảm ứng từ phải đo. Xét lại phương án nói về <em>nguyên nhân</em> kim lệch: lúc chưa đóng mạch kim có lệch không? Chọn lại nhé.</p><p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p></div>
 </div>
 </div>
 
-<h4>2. Từ trường và hướng của từ trường</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nam châm có mấy cực? Oersted cho thấy gì? Kể ba cặp tương tác từ.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4, 2·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Hai cực N, S; không có nam châm một cực. Cùng tên đẩy, khác tên hút: lực từ.</li>
+<li>Oersted: dòng điện sinh ra từ trường, tác dụng lực từ lên kim nên kim quay.</li>
+<li>Ba cặp: nam châm – nam châm · nam châm – dòng điện · dòng điện – dòng điện.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.2">2. Từ trường và hướng của từ trường</h4>
 
 <p><strong>🔑 Tác dụng lực từ · Không nhìn thấy · Kim N chỉ chiều</strong></p>
 
 <ul>
-<li><strong>Từ trường</strong> là dạng vật chất tồn tại quanh nam châm và quanh dòng điện, biểu hiện bằng <strong>lực từ</strong> tác dụng lên nam châm hay dòng điện đặt trong nó.</li>
+<li><strong>Từ trường</strong> là dạng vật chất quanh nam châm, dòng điện; biểu hiện bằng <strong>lực từ</strong> lên nam châm hay dòng điện đặt trong nó.</li>
 <li>Hướng từ trường tại một điểm: <strong>chiều nam → bắc của kim nam châm nhỏ nằm cân bằng tại đó</strong>.</li>
 </ul>
 
 <details class="tl-details" data-exp="tn-l12-tutruong-02">
 <summary>🔬 Bấm xem thí nghiệm: kim nam châm làm "đầu dò" hướng từ trường</summary>
-<p><strong>Làm:</strong> đặt kim nam châm nhỏ ở nhiều vị trí quanh thanh nam châm, chờ kim đứng yên rồi ghi đầu N. <strong>Quan sát:</strong> đầu N luôn quay ra xa cực bắc, hướng về cực nam của thanh nam châm. <strong>Rút ra:</strong> kim nam châm nhỏ xác định <em>hướng</em> từ trường.</p>
+<p><strong>Làm:</strong> đặt kim nam châm nhỏ ở nhiều vị trí quanh thanh nam châm, chờ kim đứng yên rồi ghi đầu N. <strong>Quan sát:</strong> ở mỗi điểm kim đứng yên theo một hướng xác định; nối các hướng đầu N lại được những đường cong đi ra từ cực bắc, vòng sang cực nam của thanh (phía ngoài thanh). <strong>Rút ra:</strong> kim nam châm nhỏ xác định <em>hướng</em> từ trường.</p>
 </details>
+<!--video:tn-l12-tutruong-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-tutruong-02&quot;,&quot;ten&quot;:&quot;Kim nam châm nhỏ quanh thanh nam châm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-02-20261126.mp4&quot;,&quot;tong_giay&quot;:49.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Tại mỗi điểm quanh nam châm, từ trường có một hướng xác định; kim nam châm nhỏ đặt ở đó sẽ nằm theo hướng ấy.&quot;,&quot;kiem&quot;:&quot;Đầu N của kim chỉ hướng nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Đặt kim nhỏ tại X (cạnh thân, ngang giữa thanh). Đầu N của kim chỉ đâu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.3,&quot;chu&quot;:&quot;Thanh nam châm trên tờ giấy; kim nhỏ đặt lần lượt 8 điểm, kẻ theo đầu N.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19.8,&quot;chu&quot;:&quot;Tại X: kim dọc thân, đầu N chỉ về S.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.2,&quot;chu&quot;:&quot;Nối các đoạn: đường sức ra ở N, vào ở S; đặt lại kim vẫn chỉ hướng ấy.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:31.7,&quot;chu&quot;:&quot;Kim chỉ cho hướng, không đo được độ lớn B; không thấy đường sức trong thanh.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.6,&quot;cau_hoi&quot;:&quot;Đặt kim tại X (cạnh thân, ngang giữa thanh). Đầu N của kim:&quot;,&quot;chon&quot;:[&quot;A. Chéo xuống, chỉ thẳng vào cực N của thanh&quot;,&quot;B. Song song thân thanh, chỉ về phía cực S&quot;,&quot;C. Song song thân thanh, chỉ về phía cực N&quot;,&quot;D. Vuông góc thân thanh, chỉ ra xa thanh&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Kim nằm dọc đường sức tại X; ngoài thanh đường sức đi từ N vòng sang S nên đầu N của kim chỉ về phía S.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử nghĩ: kim nằm theo hướng từ trường tại chỗ đặt, hay luôn chỉ về một cực?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:42.9,&quot;cau_hoi&quot;:&quot;Thanh nam châm nằm ngang, cực N bên phải; kim tại X (cạnh thân, ngang giữa) chỉ sang trái. Quay thanh nửa vòng cho N và S đổi chỗ, kim vẫn ở X. Đầu N của kim:&quot;,&quot;chon&quot;:[&quot;A. Vẫn chỉ sang trái như cũ&quot;,&quot;B. Quay nửa vòng, chỉ sang phải&quot;,&quot;C. Chỉ thẳng vào thân thanh&quot;,&quot;D. Đứng yên ở hướng bất kì&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Kim không giữ hướng cũ: từ trường tại X đổi chiều khi hai cực đổi chỗ, kim quay theo.&quot;,&quot;Ngoài thanh, đường sức đi từ N sang S; N giờ ở bên trái nên tại X đường sức hướng sang phải, đầu N của kim quay nửa vòng, vẫn chỉ về phía S.&quot;,&quot;Tại X (ngang giữa thân), đường sức chạy song song thân thanh, không đâm vào thân.&quot;,&quot;Tại X vẫn có từ trường, nên kim luôn nằm theo một hướng xác định.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Kim nam châm nhỏ quanh thanh nam châm</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-02-20261126.webp" controls preload="none" playsinline title="Kim nam châm nhỏ quanh thanh nam châm" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Đầu N của kim chỉ hướng nào ở mỗi vị trí?</p>
+</div>
+
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 2.</strong> Hướng của từ trường tại một điểm được quy ước là:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q2" id="tl10-q2a"><label for="tl10-q2a" class="tl-opt tl-no">A. Chiều bắc → nam của kim nam châm nhỏ cân bằng tại đó</label>
-<input type="radio" name="tl10-q2" id="tl10-q2b"><label for="tl10-q2b" class="tl-opt tl-ok">B. Chiều nam → bắc của kim nam châm nhỏ cân bằng tại đó</label>
-<input type="radio" name="tl10-q2" id="tl10-q2c"><label for="tl10-q2c" class="tl-opt tl-no">C. Hướng từ vật nặng sang vật nhẹ đặt gần đó</label>
+<input type="radio" name="tl10-q2" id="tl10-q2a"><label for="tl10-q2a" class="tl-opt tl-ok">A. Chiều nam → bắc của kim nam châm nhỏ cân bằng tại đó</label>
+<input type="radio" name="tl10-q2" id="tl10-q2b"><label for="tl10-q2b" class="tl-opt tl-no">B. Chiều bắc → nam của kim nam châm nhỏ cân bằng tại đó</label>
+<input type="radio" name="tl10-q2" id="tl10-q2c"><label for="tl10-q2c" class="tl-opt tl-no">C. Luôn là hướng bắc địa lí, ở bất kì điểm nào trong không gian</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Từ trường định hướng cho kim nam châm nhỏ; lấy chiều từ cực nam sang cực bắc của kim lúc kim đã đứng yên làm chiều của từ trường tại điểm đó.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Phương án A lấy ngược chiều: chiều từ trường là chiều <em>nam → bắc</em> của kim, tức chiều đầu N đang chỉ. Phương án C lẫn sang khối lượng, không liên quan. Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Phương án B lấy ngược chiều: chiều từ trường là chiều <em>nam → bắc</em> của kim, tức chiều đầu N đang chỉ. Phương án C sai vì gần nam châm hay dòng điện, kim quay lệch khỏi hướng bắc — hướng từ trường thay đổi theo từng điểm. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>3. Đường sức từ</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Từ trường là gì? Hướng từ trường tại một điểm quy ước thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Từ trường: dạng vật chất quanh nam châm, dòng điện; biểu hiện bằng lực từ.</li>
+<li>Hướng từ trường: chiều nam → bắc của kim nam châm nhỏ nằm cân bằng tại đó.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1-2">3. Đường sức từ</h4>
 
 <ul>
-<li><strong>Đường sức từ</strong> là đường vẽ sao cho <strong>tiếp tuyến tại mỗi điểm trùng hướng từ trường</strong> (tiếp tuyến: hướng đường cong đang đi tại điểm đó).</li>
+<li><strong>Đường sức từ</strong> là đường vẽ sao cho <strong>tiếp tuyến tại mỗi điểm trùng hướng từ trường</strong>.</li>
 <li>Ra ở <strong>cực bắc</strong>, vào ở <strong>cực nam</strong>; trong nam châm chúng đi tiếp từ nam sang bắc nên đường sức <strong>cong kín</strong>.</li>
 <li>Qua mỗi điểm chỉ vẽ được <strong>một</strong> đường (không cắt nhau); <strong>mau</strong> thì mạnh, <strong>thưa</strong> thì yếu.</li>
 <li><strong>Từ trường đều</strong>: đường sức thẳng, song song, cách đều — ở khe giữa hai cực nam châm chữ U, trong ống dây dài.</li>
@@ -1646,8 +1931,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Điều nào <em>không</em> phải là tính chất của đường sức từ?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q3" id="tl10-q3a"><label for="tl10-q3a" class="tl-opt tl-no">A. Qua mỗi điểm chỉ vẽ được một đường sức</label>
-<input type="radio" name="tl10-q3" id="tl10-q3b"><label for="tl10-q3b" class="tl-opt tl-no">B. Chỗ đường sức mau thì từ trường mạnh</label>
+<input type="radio" name="tl10-q3" id="tl10-q3a"><label for="tl10-q3a" class="tl-opt tl-no">A. Qua mỗi điểm trong từ trường chỉ vẽ được một đường sức</label>
+<input type="radio" name="tl10-q3" id="tl10-q3b"><label for="tl10-q3b" class="tl-opt tl-no">B. Chỗ đường sức vẽ mau hơn thì từ trường tại đó mạnh hơn</label>
 <input type="radio" name="tl10-q3" id="tl10-q3c"><label for="tl10-q3c" class="tl-opt tl-ok">C. Đường sức từ là đường cong hở, từ cực bắc tới cực nam</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đường sức từ là đường cong <em>kín</em>: ra khỏi cực bắc ở ngoài nam châm, vào cực nam, rồi đi tiếp bên trong nam châm từ nam sang bắc. Vì thế không có điểm đầu và điểm cuối.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Hai phương án còn lại đều đúng: tại mỗi điểm chỉ có một hướng từ trường nên chỉ vẽ được một đường sức, và mật độ đường sức thể hiện độ mạnh yếu. Hãy xét lại phương án nói đường sức là đường cong <em>hở</em> — bên trong nam châm đường sức vẫn đi tiếp. Chọn lại nhé.</p></div>
@@ -1655,7 +1940,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 
 <p class="tl-meo">🧠 <b>Tiếp – Kín – Không Cắt – Mau</b></p>
-<p><strong>🔑 Tiếp tuyến chỉ hướng · Khép kín · Không cắt · Mau thì mạnh</strong></p>
 
 <details class="tl-details tl-more">
 <summary>🌀 Từ trường của dòng điện thẳng, dòng điện tròn, ống dây — bấm xem</summary>
@@ -1664,14 +1948,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Ống dây dài:</strong> bên trong là từ trường đều.</p>
 </details>
 
-<h4>4. Đo từ trường: mật độ đường sức và độ mạnh</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nêu định nghĩa và tính chất của đường sức từ; thế nào là từ trường đều?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Đường sức từ: tiếp tuyến tại mỗi điểm trùng hướng từ trường.</li>
+<li>Ra ở cực N, vào ở cực S, cong kín; không cắt nhau; mau thì mạnh.</li>
+<li>Từ trường đều: đường sức thẳng, song song, cách đều (khe nam châm chữ U, lòng ống dây).</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Mau thì mạnh · Đơn vị tesla · Cỡ µT ở Trái Đất</strong></p>
+<h4 data-tap="3.3">4. Đo từ trường: mật độ đường sức và độ mạnh</h4>
+
+<p><strong>🔑 Mau thì mạnh · Đơn vị tesla · Trái Đất vài chục µT</strong></p>
 
 <ul>
 <li>Cảm ứng từ $\vec B$ là vectơ: hướng là hướng từ trường, độ lớn $B$ cho biết từ trường mạnh hay yếu; đơn vị <strong>tesla</strong> ($\text{T}$): $1\ \text{mT} = 10^{-3}\ \text{T}$, $1\ \mu\text{T} = 10^{-6}\ \text{T}$.</li>
-<li>Ở nước ta, từ trường Trái Đất cỡ vài chục $\mu\text{T}$.</li>
-<li>Nhiều nguồn cùng tác dụng: <strong>từ trường tổng hợp</strong> tại một điểm là tổng vectơ các từ trường thành phần. Hai từ trường cùng phương thì cộng đại số; hai từ trường vuông góc thì dùng công thức dưới đây.</li>
+<li><strong>Từ trường tổng hợp</strong> là tổng vectơ các từ trường thành phần: cùng phương thì cộng đại số, vuông góc thì:</li>
 </ul>
 <div class="tl-fx">
 <p class="tl-fx-name">Tổng hợp hai từ trường vuông góc</p>
@@ -1681,16 +1977,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$$\tan\alpha=\dfrac{B_1}{B_2}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$B$</span><span>cảm ứng từ tổng hợp (T)</span></li>
-<li><span class="tl-sym">$B_1,\ B_2$</span><span>cảm ứng từ của hai từ trường thành phần, vuông góc nhau (T)</span></li>
+<li><span class="tl-sym">$B_1,\ B_2$</span><span>cảm ứng từ thành phần, vuông góc nhau (T)</span></li>
 <li><span class="tl-sym">$\alpha$</span><span>góc giữa vectơ tổng hợp và $\vec B_2$ (độ)</span></li>
 </ul>
 </div>
 
 <!--video:tn-l12-tutruong-04-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-tutruong-04&quot;,&quot;ten&quot;:&quot;Ra xa nam châm gấp đôi, cảm biến đọc bao nhiêu?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261028-2.mp4&quot;,&quot;tong_giay&quot;:53.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cảm ứng từ của nam châm giảm nhanh khi ra xa; chỗ đường sức vẽ mau là chỗ từ trường mạnh.&quot;,&quot;kiem&quot;:&quot;Số đọc đổi thế nào khi ra xa nam châm?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Máy đọc 1000 µT ở 2 cm. Ra 4 cm (xa gấp đôi), máy đọc khoảng bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.2,&quot;chu&quot;:&quot;Điện thoại làm cảm biến, thước, nam châm trụ.\nĐặt cảm biến trên trục nam châm, cách mặt cực bắc 2, 4, 6, 8, 10 cm; mỗi chỗ đọc ba lần.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:14.4,&quot;chu&quot;:&quot;Số đọc tụt nhanh: 1000 µT (2 cm) còn 31 µT (10 cm).&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:19.4,&quot;chu&quot;:&quot;Gấp đôi khoảng cách thì B còn khoảng 1/8, nhanh hơn tỉ lệ 1/d và 1/d².\nGần cực số đọc lớn nhất, mạt sắt cũng dày nhất: mật độ đường sức biểu diễn độ mạnh từ trường.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:31.9,&quot;chu&quot;:&quot;Ba lần đọc ở mỗi chỗ lệch 1–2 µT; số đọc sai số vài µT. Số liệu là minh hoạ.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.05,&quot;cau_hoi&quot;:&quot;Máy đọc 1000 µT ở 2 cm. Ra 4 cm (xa gấp đôi), máy đọc khoảng:&quot;,&quot;chon&quot;:[&quot;A. 500 µT&quot;,&quot;B. 250 µT&quot;,&quot;C. 125 µT&quot;,&quot;D. 1000 µT&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Cảm ứng từ giảm nhanh hơn tỉ lệ nghịch với khoảng cách: gấp đôi khoảng cách còn khoảng 1/8, tức cỡ 125 µT.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem kỹ số đọc ở 2 cm và 4 cm trong đoạn đo phía sau.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261028-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-tutruong-04&quot;,&quot;ten&quot;:&quot;Ra xa nam châm gấp đôi, cảm biến đọc bao nhiêu?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261126.mp4&quot;,&quot;tong_giay&quot;:46.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cảm ứng từ của nam châm giảm nhanh khi ra xa; chỗ đường sức vẽ mau là chỗ từ trường mạnh.&quot;,&quot;kiem&quot;:&quot;Số đọc đổi thế nào khi ra xa nam châm?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Ở 2 cm máy đọc 1000 µT. Ra 4 cm (xa gấp đôi), máy đọc khoảng bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.1,&quot;chu&quot;:&quot;Điện thoại cảm biến, thước, nam châm trụ; đọc 3 lần.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:14.4,&quot;chu&quot;:&quot;Số đọc tụt nhanh: 1000 µT (2 cm), 129 µT (4 cm), rồi chững quanh 31 µT (10 cm).&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:23.1,&quot;chu&quot;:&quot;Từ 2 cm ra 4 cm, B còn khoảng 1/8: giảm nhanh hơn chia 2, khớp mô hình lưỡng cực.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35,&quot;chu&quot;:&quot;Ở xa, số đọc lẫn từ trường Trái Đất (≈ 30 µT) nên chưa tách được B nam châm; số liệu là minh hoạ.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.5,&quot;cau_hoi&quot;:&quot;Máy đọc 1000 µT ở 2 cm. Ra 4 cm (xa gấp đôi), máy đọc khoảng:&quot;,&quot;chon&quot;:[&quot;A. 500 µT&quot;,&quot;B. 250 µT&quot;,&quot;C. 125 µT&quot;,&quot;D. 1000 µT&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Cảm ứng từ giảm nhanh hơn tỉ lệ nghịch với khoảng cách: gấp đôi khoảng cách còn khoảng 1/8, tức cỡ 125 µT.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem kỹ số đọc ở 2 cm và 4 cm trong đoạn đo phía sau.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:39.8,&quot;cau_hoi&quot;:&quot;Cảm biến đặt trên trục nam châm trụ. Theo mô hình đã khớp với số đo gần nam châm, đưa cảm biến từ 4 cm ra 12 cm (xa gấp 3) thì cảm ứng từ của riêng nam châm còn khoảng:&quot;,&quot;chon&quot;:[&quot;A. 1/3&quot;,&quot;B. 1/9&quot;,&quot;C. 1/27&quot;,&quot;D. 1/81&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;1/3 ứng với B tỉ lệ nghịch d; số đo cho thấy gấp đôi d thì B còn 1/8, nhanh hơn nhiều.&quot;,&quot;1/9 ứng với B tỉ lệ nghịch d²; gấp đôi d khi ấy chỉ còn 1/4, không khớp 1000 → 129 µT.&quot;,&quot;Gấp đôi d còn 1/8 = 1/2³ nên B tỉ lệ 1/d³; xa gấp 3 thì còn 1/3³ = 1/27 (theo mô hình: 125 µT → khoảng 4,6 µT).&quot;,&quot;1/81 ứng với 1/d⁴, giảm nhanh hơn mức số đo cho thấy.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261126.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 48 giây</p>
 <p class="tl-video-ten">Cảm biến từ trường lùi xa nam châm</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261028-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261028-2.webp" controls preload="none" playsinline title="cảm biến từ trường lùi xa nam châm" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-tutruong-04-20261126.webp" controls preload="none" playsinline title="cảm biến từ trường lùi xa nam châm" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Lùi xa gấp đôi thì B giảm còn bao nhiêu phần?</p>
 </div>
 
@@ -1698,7 +1994,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 
 <details class="tl-details tl-more">
-<summary>📊 Bấm xem số liệu mẫu (minh hoạ): ba lần đọc mỗi khoảng cách</summary>
+<summary>📊 Số liệu mẫu: ba lần đọc mỗi khoảng cách</summary>
 <div class="table-scroll">
 <table class="tl-table tl-table--data">
 <thead>
@@ -1716,7 +2012,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </details>
 
 <details class="tl-details tl-more">
-<summary>🤏 Câu hỏi về sai số: vì sao ba lần đọc không giống nhau, và số nào đáng tin?</summary>
+<summary>🤏 Vì sao ba lần đọc lệch nhau, số nào đáng tin?</summary>
 <p><strong>Nguồn lệch:</strong> cảm biến điện thoại có sai số vài $\mu\text{T}$, tay đặt lệch vài milimét, từ trường của chính điện thoại cũng góp vào. Vì vậy đọc ba lần lấy trung bình, ghi kèm sai số như $(1000 \pm 2)\ \mu\text{T}$.</p>
 <p><strong>Đáng tin nhất</strong> là <em>xu hướng</em>: khi nam châm còn lấn át từ trường Trái Đất (cặp $2 \to 4$ cm), $d$ gấp đôi thì cảm ứng từ còn khoảng <em>một phần tám</em> ($1000 \to 129\ \mu\text{T}$) — quy luật này là của nam châm; nguồn khác (dây dẫn thẳng) giảm chậm hơn.</p>
 <p>Cặp $4 \to 8$ cm <strong>không</strong> theo quy luật ấy ($129 \to 34\ \mu\text{T}$, chỉ giảm gần 4 lần) vì số đọc đã chạm nền từ trường Trái Đất cỡ $30\ \mu\text{T}$; ra xa nữa số đọc chững lại chứ không về 0.</p>
@@ -1727,16 +2023,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl10-q4c" value="chac"> Chắc</label> <label><input type="radio" name="tl10-q4c" value="khong"> Không chắc</label></p>
 <p><strong>Câu 4.</strong> Trên một hình vẽ đường sức từ, vùng A có đường sức mau hơn hẳn vùng B. Kết luận nào đúng?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q4" id="tl10-q4a"><label for="tl10-q4a" class="tl-opt tl-ok">A. Vùng có đường sức mau thì từ trường mạnh hơn</label>
-<input type="radio" name="tl10-q4" id="tl10-q4b"><label for="tl10-q4b" class="tl-opt tl-no">B. Vùng có đường sức mau thì yếu hơn, vì chỗ đó chật</label>
+<input type="radio" name="tl10-q4" id="tl10-q4a"><label for="tl10-q4a" class="tl-opt tl-no">A. Vùng có đường sức mau thì yếu hơn, vì chỗ đó chật</label>
+<input type="radio" name="tl10-q4" id="tl10-q4b"><label for="tl10-q4b" class="tl-opt tl-ok">B. Vùng có đường sức mau thì từ trường mạnh hơn</label>
 <input type="radio" name="tl10-q4" id="tl10-q4c"><label for="tl10-q4c" class="tl-opt tl-no">C. Mau hay thưa không liên quan đến độ mạnh từ trường</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Quy ước vẽ: đường sức mau ở chỗ từ trường mạnh, thưa ở chỗ yếu. Bảng số liệu ở thí nghiệm trên cũng cho thấy điều đó — gần cực nam châm, số đo lớn và đường sức dày.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đừng đọc "mau" theo nghĩa chật chội. Đây là quy ước biểu diễn: <em>mật độ</em> đường sức thể hiện <em>độ lớn</em> cảm ứng từ. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: la bàn quanh nam châm</summary>
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Đọc thêm (không thi): thử mô phỏng PhET la bàn quanh nam châm</summary>
 <iframe src="https://phet.colorado.edu/sims/html/magnet-and-compass/latest/magnet-and-compass_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Nam châm và la bàn"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -1747,23 +2043,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
 </details>
 
-<h3>III. Ba cái bẫy sập nhiều nhất</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đơn vị cảm ứng từ? Tính từ trường tổng hợp của hai từ trường thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Cảm ứng từ $\vec B$ là vectơ, đơn vị tesla; $1\ \mu\text{T} = 10^{-6}\ \text{T}$.</li>
+<li>Cùng phương: cùng chiều thì cộng, ngược chiều thì trừ.</li>
+<li>Vuông góc: $B=\sqrt{B_1^2+B_2^2}$, $\tan\alpha = \dfrac{B_1}{B_2}$.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.2">III. Ba cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: từ trường "hết" khi ra xa</h4>
 
-<p>Ra xa nam châm, từ trường yếu dần chứ không "hết"; ở đủ xa, dụng cụ thường không phát hiện ra.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Từ trường</th><th>Lực từ</th></tr>
-</thead>
-<tbody>
-<tr><td>Tồn tại quanh nam châm, dòng điện, Trái Đất</td><td>Chỉ xuất hiện khi có vật đặt trong từ trường</td></tr>
-<tr><td>Không nhìn thấy, là dạng vật chất</td><td>Là tác dụng cụ thể, đo được</td></tr>
-<tr><td>Yếu dần theo khoảng cách</td><td>Bằng không khi không có vật chịu lực</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Ra xa: yếu dần, không "hết"</strong></p>
+<p>Ở đủ xa, dụng cụ không đo được; không có vật chịu lực thì không có lực từ, nhưng từ trường vẫn còn.</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1774,17 +2073,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: đường sức từ có thật?</h4>
 
-<p>Mạt sắt xếp thành chuỗi là chuyện có thật, nhưng đường sức từ là <em>đường vẽ theo quy ước</em>. Vẽ ít hay nhiều đường đều được, miễn chỗ mạnh mau hơn chỗ yếu trên cùng hình.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Từ phổ (mạt sắt)</th><th>Đường sức từ (hình vẽ)</th></tr>
-</thead>
-<tbody>
-<tr><td>Ảnh thật, mỗi lần rắc một khác</td><td>Đường vẽ theo quy ước</td></tr>
-<tr><td>Cho biết hình dạng, mật độ tương đối</td><td>Cho biết hình dạng, chiều, độ mạnh</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Mạt sắt là thật, đường sức là quy ước</strong></p>
+<p>Vẽ ít hay nhiều đường đều được, miễn chỗ mạnh mau hơn chỗ yếu trên cùng hình.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1792,8 +2082,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Câu 5.</strong> Hai đường sức từ <em>cắt nhau</em> tại một điểm. Điều đó có nghĩa gì?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl10-q5" id="tl10-q5a"><label for="tl10-q5a" class="tl-opt tl-no">A. Bình thường, chỗ giao nhau là nơi từ trường mạnh nhất</label>
-<input type="radio" name="tl10-q5" id="tl10-q5b"><label for="tl10-q5b" class="tl-opt tl-ok">B. Không thể xảy ra, vì mỗi điểm chỉ có một hướng từ trường</label>
-<input type="radio" name="tl10-q5" id="tl10-q5c"><label for="tl10-q5c" class="tl-opt tl-no">C. Xảy ra khi hai nam châm gần nhau, lúc đó có hai từ trường</label>
+<input type="radio" name="tl10-q5" id="tl10-q5b"><label for="tl10-q5b" class="tl-opt tl-no">B. Xảy ra khi hai nam châm gần nhau, lúc đó có hai từ trường</label>
+<input type="radio" name="tl10-q5" id="tl10-q5c"><label for="tl10-q5c" class="tl-opt tl-ok">C. Không thể xảy ra, vì mỗi điểm chỉ có một hướng từ trường</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Nếu hai đường sức cắt nhau thì tại điểm đó từ trường có hai hướng khác nhau, mà kim nam châm nhỏ tại một điểm chỉ đứng yên theo <em>một</em> hướng. Kết quả từ trường tổng hợp vẫn là vectơ tổng của hai từ trường thành phần — nhưng vẫn chỉ có một hướng.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Hai nam châm gần nhau thì có hai từ trường thành phần thật, nhưng tại mỗi điểm vẫn chỉ có <em>một</em> từ trường tổng hợp, tức một hướng. Vẽ ra hai đường sức cắt nhau là vẽ sai. Đọc lại tính chất "qua mỗi điểm chỉ một đường sức" rồi chọn lại nhé.</p></div>
 </div>
@@ -1802,64 +2092,50 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 3: cực từ trùng cực địa lí?</h4>
 
-<p>La bàn chỉ hướng bắc — nhưng không đúng cực bắc địa lí, cũng chưa chắc đúng phương bắc thật.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Cực địa lí</th><th>Cực từ của Trái Đất</th></tr>
-</thead>
-<tbody>
-<tr><td>Trục quay của Trái Đất, cố định</td><td>Lệch trục quay khoảng $10^\circ$ theo mô hình địa từ, vị trí còn dịch chuyển</td></tr>
-<tr><td>Bắc địa lí ở Bắc Băng Dương</td><td>Gần đó là <em>cực từ nam</em></td></tr>
-</tbody>
-</table>
-
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 334" role="img" aria-label="Trái Đất như một nam châm khổng lồ có trục từ lệch trục quay: gần bắc địa lí là cực từ nam, đường sức ngoài Trái Đất đi vào đó; kim la bàn nằm theo đường sức"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><circle cx="200" cy="168" r="72" fill="rgba(56,189,248,.10)" stroke="currentColor" stroke-width="2"/><line x1="200" y1="32" x2="200" y2="300" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.5"/><text x="200" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Bắc địa lí</text><text x="200" y="322" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Nam địa lí</text><path d="M254,120 L258,120 L263,121 L267,122 L271,123 L275,124 L279,126 L282,129 L285,131 L288,134 L291,139 L294,143 L295,148 L296,153 L296,159 L295,164 L293,169 L292,172 L289,176 L287,179 L284,182 L281,185 L277,188 L273,190 L269,192 L268,192" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M292.2,158.9 L295.4,149.5 L302.0,157.0" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M132,144 L128,146 L124,148 L121,150 L117,153 L114,156 L111,159 L109,162 L107,166 L106,170 L104,175 L104,180 L104,185 L106,190 L108,195 L110,200 L114,204 L117,206 L120,209 L124,211 L128,213 L132,214 L136,215 L140,216 L145,216 L146,216" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M101.3,196.0 L104.6,186.5 L111.1,194.1" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M239,107 L245,104 L251,101 L258,98 L264,96 L271,95 L278,94 L285,94 L292,94 L299,95 L306,96 L312,98 L318,101 L324,104 L329,108 L334,112 L338,117 L342,122 L345,128 L347,133 L348,139 L349,145 L349,151 L349,157 L347,164 L345,169 L342,175 L339,181 L335,186 L330,191 L325,195 L319,199 L313,202 L307,205 L300,207 L293,209 L286,210 L279,211 L272,211 L265,211 L259,210" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M345.2,148.6 L348.4,139.1 L355.0,146.7" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M141,126 L135,125 L128,125 L121,125 L114,126 L107,127 L100,129 L93,131 L87,134 L81,137 L75,141 L70,145 L65,150 L61,155 L58,161 L55,167 L53,172 L51,179 L51,185 L51,191 L52,197 L53,203 L55,208 L58,214 L62,219 L66,224 L71,228 L76,232 L82,235 L88,238 L94,240 L101,241 L108,242 L115,242 L122,242 L129,241 L136,240 L142,238 L149,235 L155,232 L161,229" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M48.3,206.3 L51.6,196.9 L58.1,204.4" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M233,104 L236,101 L240,98 L244,96 L248,93 L252,91 L256,89 L260,86 L264,84 L269,83 L274,81 L278,80 L283,79 L288,78 L293,77 L297,76 L302,76 L307,76 L312,76 L317,76 L321,77 L326,78 L331,79 L335,80 L339,82 L344,84 L348,86 L352,88 L356,90 L359,93 L363,96 L366,99 L369,102 L372,105 L374,109 L376,113 L378,116 L380,120 L382,124 L383,128 L384,132 L384,136 L385,141 L385,145 L385,149 L384,153 L383,158 L382,162 L381,166 L380,170 L378,174 L376,178 L373,182 L371,185 L368,189 L365,192 L362,196 L358,199 L354,202 L351,204 L347,207 L342,209 L338,211 L334,213 L329,215 L325,217 L320,218 L315,219 L310,220 L306,221 L301,221 L296,221 L291,221 L286,221 L282,221 L277,220 L272,220 L268,219 L263,218 L259,216 L255,215" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M380.5,141.7 L383.8,132.3 L390.3,139.8" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M145,121 L141,120 L137,118 L132,117 L128,116 L123,116 L118,115 L114,115 L109,115 L104,115 L99,115 L94,115 L90,116 L85,117 L80,118 L75,119 L71,121 L66,123 L62,125 L58,127 L53,129 L49,132 L46,134 L42,137 L38,140 L35,144 L32,147 L29,151 L27,154 L24,158 L22,162 L20,166 L19,170 L18,174 L17,178 L16,183 L15,187 L15,191 L15,195 L16,200 L16,204 L17,208 L18,212 L20,216 L22,220 L24,223 L26,227 L28,231 L31,234 L34,237 L37,240 L41,243 L44,246 L48,248 L52,250 L56,252 L61,254 L65,256 L69,257 L74,258 L79,259 L83,260 L88,260 L93,260 L98,260 L103,260 L107,259 L112,258 L117,257 L122,256 L126,255 L131,253 L136,252 L140,250 L144,247 L148,245 L152,243 L156,240 L160,238 L164,235 L167,232" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M13.0,213.2 L16.2,203.7 L22.8,211.3" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="191.2" y1="122.8" x2="200.0" y2="168.0" stroke="#38bdf8" stroke-width="10"/><line x1="200.0" y1="168.0" x2="208.8" y2="213.2" stroke="#f87171" stroke-width="10"/><text x="175" y="129" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">S</text><text x="225" y="219" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">N</text><text x="14" y="24" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">S: cực từ nam</text><text x="14" y="322" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">N: cực từ bắc</text><polygon points="343.8,115.6 356.3,137.6 340.6,140.7" fill="#f87171"/><polygon points="353.0,162.7 356.3,137.6 340.6,140.7" fill="#38bdf8"/><circle cx="348.4" cy="139.1" r="2.5" fill="currentColor"/><circle cx="348.4" cy="139.1" r="28" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6"/><text x="426" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">kim la bàn</text><text x="426" y="42" fill="#34d399" font-size="14" font-weight="600" text-anchor="end">nằm theo đường sức</text></svg><figcaption>Hình 5. Gần bắc địa lí là <strong>cực từ nam</strong>, nên cực bắc của kim bị hút về đó.</figcaption></figure>
-
-<p>Kim la bàn nằm theo phương từ trường Trái Đất, không theo đúng kinh tuyến (đường nối hai cực địa lí); góc lệch đó là <strong>độ từ thiên</strong>.</p>
+<p><strong>🔑 Gần bắc địa lí là cực từ nam</strong></p>
+<p>Trục từ lệch trục quay khoảng $10^\circ$; góc giữa kim la bàn và kinh tuyến địa lí là <strong>độ từ thiên</strong>.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 6.</strong> Vì sao kim la bàn chỉ gần về phía bắc (gần bắc địa lí)?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q6" id="tl10-q6a"><label for="tl10-q6a" class="tl-opt tl-no">A. Gần bắc địa lí có cực bắc từ, hút cực nam của kim</label>
-<input type="radio" name="tl10-q6" id="tl10-q6b"><label for="tl10-q6b" class="tl-opt tl-ok">B. Gần bắc địa lí có cực từ nam, hút cực bắc của kim</label>
-<input type="radio" name="tl10-q6" id="tl10-q6c"><label for="tl10-q6c" class="tl-opt tl-no">C. Vì Trái Đất quay quanh trục kéo kim quay theo</label>
+<input type="radio" name="tl10-q6" id="tl10-q6a"><label for="tl10-q6a" class="tl-opt tl-ok">A. Gần bắc địa lí có cực từ nam, hút cực bắc của kim</label>
+<input type="radio" name="tl10-q6" id="tl10-q6b"><label for="tl10-q6b" class="tl-opt tl-no">B. Gần bắc địa lí có cực từ bắc, hút cực nam của kim</label>
+<input type="radio" name="tl10-q6" id="tl10-q6c"><label for="tl10-q6c" class="tl-opt tl-no">C. Trái Đất tự quay quanh trục, kéo kim quay theo về phía bắc</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cực bắc của kim la bàn bị hút về phía cực <em>từ nam</em> của Trái Đất, mà cực từ nam đó nằm gần bắc địa lí. Đây là chỗ dễ lẫn nhất của cả bài: tên cực từ ngược với tên vùng địa lí.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Để ý tên gọi: hai cực khác tên mới hút nhau. Cực bắc của kim bị hút, vậy phía bắc địa lí phải là cực <em>từ nam</em> của Trái Đất. Phương án C lẫn chuyển động quay với tương tác từ. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 334" role="img" aria-label="Trái Đất như một nam châm khổng lồ có trục từ lệch trục quay: gần bắc địa lí là cực từ nam, đường sức ngoài Trái Đất đi vào đó; kim la bàn nằm theo đường sức"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><circle cx="200" cy="168" r="72" fill="rgba(56,189,248,.10)" stroke="currentColor" stroke-width="2"/><line x1="200" y1="32" x2="200" y2="300" stroke="currentColor" stroke-width="1.2" stroke-dasharray="6 5" opacity="0.5"/><text x="200" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Bắc địa lí</text><text x="200" y="322" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Nam địa lí</text><path d="M254,120 L258,120 L263,121 L267,122 L271,123 L275,124 L279,126 L282,129 L285,131 L288,134 L291,139 L294,143 L295,148 L296,153 L296,159 L295,164 L293,169 L292,172 L289,176 L287,179 L284,182 L281,185 L277,188 L273,190 L269,192 L268,192" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M292.2,158.9 L295.4,149.5 L302.0,157.0" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M132,144 L128,146 L124,148 L121,150 L117,153 L114,156 L111,159 L109,162 L107,166 L106,170 L104,175 L104,180 L104,185 L106,190 L108,195 L110,200 L114,204 L117,206 L120,209 L124,211 L128,213 L132,214 L136,215 L140,216 L145,216 L146,216" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M101.3,196.0 L104.6,186.5 L111.1,194.1" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M239,107 L245,104 L251,101 L258,98 L264,96 L271,95 L278,94 L285,94 L292,94 L299,95 L306,96 L312,98 L318,101 L324,104 L329,108 L334,112 L338,117 L342,122 L345,128 L347,133 L348,139 L349,145 L349,151 L349,157 L347,164 L345,169 L342,175 L339,181 L335,186 L330,191 L325,195 L319,199 L313,202 L307,205 L300,207 L293,209 L286,210 L279,211 L272,211 L265,211 L259,210" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M345.2,148.6 L348.4,139.1 L355.0,146.7" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M141,126 L135,125 L128,125 L121,125 L114,126 L107,127 L100,129 L93,131 L87,134 L81,137 L75,141 L70,145 L65,150 L61,155 L58,161 L55,167 L53,172 L51,179 L51,185 L51,191 L52,197 L53,203 L55,208 L58,214 L62,219 L66,224 L71,228 L76,232 L82,235 L88,238 L94,240 L101,241 L108,242 L115,242 L122,242 L129,241 L136,240 L142,238 L149,235 L155,232 L161,229" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M48.3,206.3 L51.6,196.9 L58.1,204.4" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M233,104 L236,101 L240,98 L244,96 L248,93 L252,91 L256,89 L260,86 L264,84 L269,83 L274,81 L278,80 L283,79 L288,78 L293,77 L297,76 L302,76 L307,76 L312,76 L317,76 L321,77 L326,78 L331,79 L335,80 L339,82 L344,84 L348,86 L352,88 L356,90 L359,93 L363,96 L366,99 L369,102 L372,105 L374,109 L376,113 L378,116 L380,120 L382,124 L383,128 L384,132 L384,136 L385,141 L385,145 L385,149 L384,153 L383,158 L382,162 L381,166 L380,170 L378,174 L376,178 L373,182 L371,185 L368,189 L365,192 L362,196 L358,199 L354,202 L351,204 L347,207 L342,209 L338,211 L334,213 L329,215 L325,217 L320,218 L315,219 L310,220 L306,221 L301,221 L296,221 L291,221 L286,221 L282,221 L277,220 L272,220 L268,219 L263,218 L259,216 L255,215" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M380.5,141.7 L383.8,132.3 L390.3,139.8" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M145,121 L141,120 L137,118 L132,117 L128,116 L123,116 L118,115 L114,115 L109,115 L104,115 L99,115 L94,115 L90,116 L85,117 L80,118 L75,119 L71,121 L66,123 L62,125 L58,127 L53,129 L49,132 L46,134 L42,137 L38,140 L35,144 L32,147 L29,151 L27,154 L24,158 L22,162 L20,166 L19,170 L18,174 L17,178 L16,183 L15,187 L15,191 L15,195 L16,200 L16,204 L17,208 L18,212 L20,216 L22,220 L24,223 L26,227 L28,231 L31,234 L34,237 L37,240 L41,243 L44,246 L48,248 L52,250 L56,252 L61,254 L65,256 L69,257 L74,258 L79,259 L83,260 L88,260 L93,260 L98,260 L103,260 L107,259 L112,258 L117,257 L122,256 L126,255 L131,253 L136,252 L140,250 L144,247 L148,245 L152,243 L156,240 L160,238 L164,235 L167,232" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="6 4" opacity="1" stroke-linecap="round"/><path d="M13.0,213.2 L16.2,203.7 L22.8,211.3" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="191.2" y1="122.8" x2="200.0" y2="168.0" stroke="#38bdf8" stroke-width="10"/><line x1="200.0" y1="168.0" x2="208.8" y2="213.2" stroke="#f87171" stroke-width="10"/><text x="175" y="129" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">S</text><text x="225" y="219" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">N</text><text x="14" y="24" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">S: cực từ nam</text><text x="14" y="322" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">N: cực từ bắc</text><polygon points="343.8,115.6 356.3,137.6 340.6,140.7" fill="#f87171"/><polygon points="353.0,162.7 356.3,137.6 340.6,140.7" fill="#38bdf8"/><circle cx="348.4" cy="139.1" r="2.5" fill="currentColor"/><circle cx="348.4" cy="139.1" r="28" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".6"/><text x="426" y="24" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">kim la bàn</text><text x="426" y="42" fill="#34d399" font-size="14" font-weight="600" text-anchor="end">nằm theo đường sức</text></svg><figcaption>Hình 5. Gần bắc địa lí là <strong>cực từ nam</strong>, nên cực bắc của kim bị hút về đó.</figcaption></figure>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Ra xa, từ trường có "hết" không? Đường sức có thật không? Gần bắc địa lí là cực từ nào; độ từ thiên là gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 4·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Ra xa, từ trường yếu dần chứ không "hết".</li>
+<li>Mạt sắt (từ phổ) là thật; đường sức từ là đường vẽ theo quy ước.</li>
+<li>Gần bắc địa lí là cực từ nam; góc lệch khỏi kinh tuyến là độ từ thiên.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.3">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
 
-
 <details class="tl-details tl-more">
-<summary>1. Nam châm có mấy cực? Hai nam châm tương tác với nhau thế nào?</summary>
-<p><strong>Hai cực N và S · Cùng tên đẩy · Khác tên hút.</strong> Lực đó gọi là lực từ.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>2. Từ trường là gì? Làm sao biết có từ trường ở một chỗ?</summary>
-<p><strong>Dạng vật chất · Biểu hiện bằng lực từ.</strong> Có lực từ tức là có từ trường.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>3. Hướng của từ trường tại một điểm được quy ước thế nào?</summary>
+<summary>1. Hướng của từ trường tại một điểm được quy ước thế nào?</summary>
 <p><strong>Kim nam châm nhỏ · Nằm cân bằng · Chiều nam → bắc của kim.</strong></p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>4. Nêu định nghĩa và bốn tính chất của đường sức từ; thế nào là từ trường đều?</summary>
-<p><strong>Tiếp – Kín – Không Cắt – Mau.</strong> Tiếp: tiếp tuyến tại mỗi điểm trùng hướng từ trường (định nghĩa). Kín: cong kín, ra ở bắc, vào ở nam. Không Cắt: qua mỗi điểm chỉ một đường. Mau: mau mạnh, thưa yếu. <strong>Từ trường đều:</strong> đường sức thẳng, song song, cách đều.</p>
 </details>
 
 </div>
 
-<h3>V. Bài toán mẫu: la bàn đặt cạnh dây dẫn</h3>
+<h3 data-tap="5.1-2">V. Bài toán mẫu: la bàn đặt cạnh dây dẫn</h3>
 
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
@@ -1882,46 +2158,51 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table>
 </div>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 240" role="img" aria-label="Hai từ trường thành phần vuông góc: 30 microtesla hướng bắc và 40 microtesla hướng đông, tổng hợp 50 microtesla lệch 53 độ"><defs><marker id="f5-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f5-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f5-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f5-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><line x1="40" y1="204" x2="400" y2="204" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="150" y1="204" x2="150" y2="46" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="400" y="228" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">đông</text><text x="150" y="36" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">bắc</text><circle cx="150" cy="204" r="5" fill="currentColor"/><line x1="150" y1="204" x2="150" y2="132.0" stroke="#34d399" stroke-width="2.8"/><path d="M144.2,142.0 L150.0,132.0 L155.8,142.0" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="204" x2="246.0" y2="204" stroke="#f87171" stroke-width="2.8"/><path d="M236.0,198.2 L246.0,204.0 L236.0,209.8" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="204" x2="246.0" y2="132.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M234.6,133.4 L246.0,132.0 L241.5,142.6" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="136" y="138.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">B<tspan font-size="14" baseline-shift="sub">đ</tspan> = 30 µT</text><text x="198.0" y="228" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">B<tspan font-size="14" baseline-shift="sub">1</tspan> = 40 µT</text><text x="254.0" y="128.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">B = 50 µT</text><line x1="246.0" y1="132.0" x2="246.0" y2="204" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.45"/><line x1="246.0" y1="132.0" x2="150" y2="132.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.45"/><path d="M150,162 A42,42 0 0,1 183.6,178.8" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="156" y="152" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">53°</text></svg><figcaption>Hình 6. Kim chỉ theo vectơ tổng hợp $B = 50\ \mu\text{T}$, lệch $53^\circ$.</figcaption></figure>
-
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Câu a: kim chỉ theo <em>từ trường tổng hợp</em>; góc lệch là góc giữa $\vec B$ tổng hợp và $\vec B_\text{đ}$; trong tam giác vuông, $B_1$ là cạnh đối, $B_\text{đ}$ là cạnh kề nên $\tan 53^\circ = \dfrac{B_1}{B_\text{đ}}$, suy ra $B_1 = 30\tan 53^\circ \approx 40\ \mu\text{T}$.</li>
-<li>Câu b: hai từ trường cùng phương, cùng chiều nên $B = 70\ \mu\text{T}$, vectơ tổng hợp vẫn hướng bắc — kim <strong>không lệch</strong>. Đảo chiều dòng (vẫn cùng phương): lấy bắc làm dương, $30 - 40 = -10$, tức $B = 10\ \mu\text{T}$ hướng nam, kim quay nửa vòng. Hai từ trường vuông góc thì khác — xem Câu 7.</li>
-<li>Câu c: $B = \sqrt{30^2 + 30^2} = 30\sqrt{2} \approx 42\ \mu\text{T}$ và $\tan\alpha = 30/30 = 1$, cho $\alpha = 45^\circ$.</li>
-<li>Kiểm tra: $B_2$ nhỏ hơn $B_1$ nên kim lệch ít hơn câu a ($45^\circ \lt 53^\circ$); hai cạnh bằng nhau thì vectơ tổng là đường chéo hình vuông, lệch đúng $45^\circ$.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu (làm trên giấy rồi mới bấm xem)</p>
-<p>Vẫn la bàn đó, $B_\text{đ} = 30\ \mu\text{T}$ hướng bắc. Lần này có hai dây: dây thứ nhất tạo từ trường $40\ \mu\text{T}$ hướng bắc, dây thứ hai tạo từ trường $30\ \mu\text{T}$ hướng đông.</p>
-<ol class="tl-steps">
-<li>Bước 1: chia ba từ trường theo hai trục <em>bắc</em> và <em>đông</em>, cộng riêng từng trục. Trục bắc (dây thứ nhất và Trái Đất): $40 + 30 = ?\ \mu\text{T}$.</li>
-<li><strong>Em điền:</strong> tổng thành phần bắc, thành phần đông, rồi tính cảm ứng từ tổng hợp.</li>
-<li><strong>Em điền:</strong> kim la bàn lệch bao nhiêu độ so với hướng bắc?</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem bước 2–3</summary>
-<p>Cộng luôn các thành phần cùng hướng bắc: $40 + 30 = 70\ \mu\text{T}$ (dây thứ nhất và Trái Đất); thành phần đông chỉ có $30\ \mu\text{T}$ của dây thứ hai. Hai thành phần vuông góc nên $B = \sqrt{70^2 + 30^2} \approx 76\ \mu\text{T}$ và $\tan\alpha = 30/70$, cho $\alpha \approx 23^\circ$. Kim <strong>lệch khoảng $23^\circ$</strong> về phía đông.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Vẽ hai vectơ cảm ứng từ (của Trái Đất và của dòng điện) chung gốc, nhận ra kim la bàn chỉ theo hướng nào rồi mới liên hệ góc lệch với hai thành phần.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $B_1 \approx 40\ \mu\text{T}$</p>
+<p>b) $B = 70\ \mu\text{T}$, vẫn hướng bắc: kim không lệch</p>
+<p>c) $B = 30\sqrt{2} \approx 42\ \mu\text{T}$; kim lệch $45^\circ$</p>
+<p>Tự kiểm: $B_2 \lt B_1$ nên kim ở câu c phải lệch ít hơn câu a ($45^\circ \lt 53^\circ$).</p>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (câu a, c)<br><a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu b).</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: đổi số, đổi chiều</p>
 <p><strong>Câu 7.</strong> Vẫn la bàn đó ($B_\text{đ} = 30\ \mu\text{T}$), từ trường của dây vuông góc $B_\text{đ}$, độ lớn $40\ \mu\text{T}$. Nếu <em>đảo chiều dòng điện</em> thì kim la bàn:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl10-q7" id="tl10-q7a"><label for="tl10-q7a" class="tl-opt tl-ok">A. Lệch $53^\circ$ sang phía đối diện</label>
+<input type="radio" name="tl10-q7" id="tl10-q7a"><label for="tl10-q7a" class="tl-opt tl-no">A. Lệch $127^\circ$ sang phía đối diện</label>
 <input type="radio" name="tl10-q7" id="tl10-q7b"><label for="tl10-q7b" class="tl-opt tl-no">B. Trở về đúng hướng bắc, không lệch nữa</label>
 <input type="radio" name="tl10-q7" id="tl10-q7c"><label for="tl10-q7c" class="tl-opt tl-no">C. Lệch $37^\circ$ sang phía đối diện</label>
-<input type="radio" name="tl10-q7" id="tl10-q7d"><label for="tl10-q7d" class="tl-opt tl-no">D. Lệch $127^\circ$ sang phía đối diện</label>
+<input type="radio" name="tl10-q7" id="tl10-q7d"><label for="tl10-q7d" class="tl-opt tl-ok">D. Lệch $53^\circ$ sang phía đối diện</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Đảo chiều dòng điện thì từ trường của dây đổi chiều, vectơ tổng hợp lấy đối xứng qua phương bắc – nam, nên độ lệch giữ nguyên $53^\circ$ nhưng sang phía kia. Hình chiếu lên phương bắc vẫn là $30\ \mu\text{T}$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba lỗi hay gặp nằm trong ba phương án còn lại: cho rằng hai từ trường triệt tiêu nhau (B — chỉ xảy ra khi hai vectơ cùng phương, ngược chiều và bằng nhau), lấy góc của tam giác vuông còn lại $90^\circ - 53^\circ = 37^\circ$ (C), và lấy $180^\circ - 53^\circ = 127^\circ$ (D — sai vì kim chỉ lệch về phía đối diện chứ không quay nửa vòng). Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba lỗi hay gặp nằm trong ba phương án còn lại: cho rằng hai từ trường triệt tiêu nhau (B — chỉ xảy ra khi hai vectơ cùng phương, ngược chiều và bằng nhau), lấy góc của tam giác vuông còn lại $90^\circ - 53^\circ = 37^\circ$ (C), và lấy $180^\circ - 53^\circ = 127^\circ$ (A — sai vì kim chỉ lệch về phía đối diện chứ không quay nửa vòng). Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h3>VI. Đời sống, thử thách và mang về</h3>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 240" role="img" aria-label="Hai từ trường thành phần vuông góc: 30 microtesla hướng bắc và 40 microtesla hướng đông, tổng hợp 50 microtesla lệch 53 độ"><defs><marker id="f5-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f5-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f5-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f5-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><line x1="40" y1="204" x2="400" y2="204" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="150" y1="204" x2="150" y2="46" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="400" y="228" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">đông</text><text x="150" y="36" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">bắc</text><circle cx="150" cy="204" r="5" fill="currentColor"/><line x1="150" y1="204" x2="150" y2="132.0" stroke="#34d399" stroke-width="2.8"/><path d="M144.2,142.0 L150.0,132.0 L155.8,142.0" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="204" x2="246.0" y2="204" stroke="#f87171" stroke-width="2.8"/><path d="M236.0,198.2 L246.0,204.0 L236.0,209.8" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="204" x2="246.0" y2="132.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M234.6,133.4 L246.0,132.0 L241.5,142.6" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="136" y="138.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">B<tspan font-size="14" baseline-shift="sub">đ</tspan> = 30 µT</text><text x="198.0" y="228" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">B<tspan font-size="14" baseline-shift="sub">1</tspan> = 40 µT</text><text x="254.0" y="128.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">B = 50 µT</text><line x1="246.0" y1="132.0" x2="246.0" y2="204" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.45"/><line x1="246.0" y1="132.0" x2="150" y2="132.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.45"/><path d="M150,162 A42,42 0 0,1 183.6,178.8" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="156" y="152" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">53°</text></svg><figcaption>Hình 6. Kim chỉ theo vectơ tổng hợp $B = 50\ \mu\text{T}$, lệch $53^\circ$.</figcaption></figure>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Kim la bàn cạnh dây có dòng điện chỉ hướng nào? Góc lệch tính ra sao; khi nào không lệch?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 5·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Kim chỉ theo từ trường tổng hợp; vuông góc: $\tan\alpha = \dfrac{B_1}{B_\text{đ}}$.</li>
+<li>Hai từ trường cùng phương, cùng chiều: $B = B_1 + B_\text{đ}$, kim không lệch.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="5.4">VI. Đời sống, thử thách và mang về</h3>
 
 <details class="tl-details tl-more">
 <summary>🌍 Bấm xem: từ trường quanh em (cực quang, động vật di cư, thiết bị)</summary>
@@ -1953,20 +2234,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Tương tác từ:</strong> nam châm – nam châm · nam châm – dòng điện · dòng điện – dòng điện.</li>
-<li><strong>Từ trường:</strong> dạng vật chất quanh nam châm, dòng điện · biểu hiện bằng lực từ.</li>
-<li><strong>Hướng từ trường:</strong> chiều nam → bắc của kim nam châm nhỏ.</li>
-<li><strong>Tiếp – Kín – Không Cắt – Mau:</strong> bốn ý của đường sức từ.</li>
-<li><strong>Từ trường đều:</strong> đường sức thẳng, song song, cách đều (nam châm chữ U, ống dây).</li>
-<li><strong>Trái Đất:</strong> một nam châm khổng lồ · gần bắc địa lí là cực từ nam · la bàn lệch khỏi kinh tuyến.</li>
-<li><strong>Đọc đề:</strong> gặp hai từ trường, tự hỏi ngay — chúng <em>cùng phương</em> (cộng đại số) hay <em>vuông góc</em> (dùng $\sqrt{B_1^2 + B_2^2}$)?</li>
-<li><strong>6 hình = cả bài:</strong> la bàn lệch cạnh cửa sắt, cùng cực đẩy – khác cực hút, đường sức khép kín, chữ U – từ phổ – đường quy ước, Trái Đất là nam châm, tổng hợp hai từ trường vuông góc.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·2, 3·1, 3·3, 4·2, 5·1</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-12-1abeb7/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-12-1abeb7/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

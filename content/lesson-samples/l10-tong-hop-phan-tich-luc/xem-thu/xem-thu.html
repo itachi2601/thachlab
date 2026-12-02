@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,13 +1761,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li><strong>Tổng hợp</strong> hai lực đồng quy bằng quy tắc hình bình hành.</li>
-<li>Tìm hợp lực của <strong>hai lực song song cùng chiều</strong>: độ lớn và vị trí giá.</li>
-<li><strong>Phân tích</strong> một lực thành hai thành phần vuông góc: $F_x = F\cos\alpha$, $F_y = F\sin\alpha$.</li>
-<li>Dùng <strong>điều kiện cân bằng lực</strong> để tìm lực căng dây.</li>
-<li>Phân biệt <strong>hai lực cân bằng</strong> với <strong>cặp lực – phản lực</strong>.</li>
+<li><strong>Tổng hợp</strong> hai lực: cùng phương, đồng quy, song song cùng chiều.</li>
+<li><strong>Phân tích</strong> một lực thành hai thành phần vuông góc.</li>
+<li>Dùng <strong>điều kiện cân bằng</strong> tìm lực căng dây.</li>
 </ul>
-<p>Đọc khoảng 18 phút. Cuối bài, cần tự trả lời được <strong>7 câu ở mục Trả bài</strong> mà không mở sách.</p>
+<p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~37 phút. Cuối bài, tự trả lời được <strong>7 câu 🎯</strong> (ô Chốt mục, Trả bài) không mở sách.</p>
 </div>
 
 <h3>I. Mở bài: hai dây kéo một chiếc xe</h3>
@@ -1541,14 +1793,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <svg class="k-a90" viewBox="0 0 420 280" role="img" aria-label="Hai lực kéo 100 niutơn hợp góc 90 độ; đường chéo hình bình hành là hợp lực 141 niutơn"><rect x="14" y="10" width="392" height="236" rx="12" fill="rgba(56,189,248,.08)" stroke="currentColor" stroke-width="1.4"/><line x1="153.4" y1="149.4" x2="210.0" y2="93.2" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.6"/><line x1="266.6" y1="149.4" x2="210.0" y2="93.2" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.6"/><rect x="182" y="206" width="56" height="30" rx="6" fill="rgba(251,146,60,.22)" stroke="currentColor" stroke-width="2.4"/><circle cx="194" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="226" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="210" y1="206" x2="153.4" y2="149.4" stroke="#f87171" stroke-width="2.8"/><path d="M156.5,161.0 L153.4,149.4 L165.0,152.5" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210" y1="206" x2="266.6" y2="149.4" stroke="#38bdf8" stroke-width="2.8"/><path d="M255.0,152.5 L266.6,149.4 L263.5,161.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210" y1="206" x2="210" y2="93.2" stroke="#34d399" stroke-width="2.8"/><path d="M204.0,103.6 L210.0,93.2 L216.0,103.6" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="224" y="101.19999999999999" fill="#34d399" font-size="18" font-weight="700" text-anchor="start">F</text><text x="141.4314575050762" y="145.4314575050762" fill="#f87171" font-size="18" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">1</tspan></text><text x="278.5685424949238" y="145.4314575050762" fill="#38bdf8" font-size="18" font-weight="700" text-anchor="start">F<tspan dy="4" font-size="14">2</tspan></text><path d="M229.8,186.2 A28,28 0 0 0 190.2,186.2" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="215" y="172" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">α</text><text x="30" y="36" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">α = 90°</text><text x="210" y="268" fill="#34d399" font-size="17" font-weight="700" text-anchor="middle">F<tspan dy="4" font-size="14">1</tspan><tspan dy="-4"> = F</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"> = 100 N  →  hợp lực F = 141 N</tspan></text></svg>
 <svg class="k-a120" viewBox="0 0 420 280" role="img" aria-label="Hai lực kéo 100 niutơn hợp góc 120 độ; đường chéo hình bình hành là hợp lực 100 niutơn"><rect x="14" y="10" width="392" height="236" rx="12" fill="rgba(56,189,248,.08)" stroke="currentColor" stroke-width="1.4"/><line x1="140.7" y1="166.0" x2="210.0" y2="126.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.6"/><line x1="279.3" y1="166.0" x2="210.0" y2="126.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.6"/><rect x="182" y="206" width="56" height="30" rx="6" fill="rgba(251,146,60,.22)" stroke="currentColor" stroke-width="2.4"/><circle cx="194" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="226" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="210" y1="206" x2="140.7" y2="166.0" stroke="#f87171" stroke-width="2.8"/><path d="M146.7,176.4 L140.7,166.0 L152.7,166.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210" y1="206" x2="279.3" y2="166.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M267.3,166.0 L279.3,166.0 L273.3,176.4" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210" y1="206" x2="210" y2="126.0" stroke="#34d399" stroke-width="2.8"/><path d="M204.0,136.4 L210.0,126.0 L216.0,136.4" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="224" y="134.0" fill="#34d399" font-size="18" font-weight="700" text-anchor="start">F</text><text x="128.71796769724492" y="162.0" fill="#f87171" font-size="18" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">1</tspan></text><text x="291.28203230275506" y="162.0" fill="#38bdf8" font-size="18" font-weight="700" text-anchor="start">F<tspan dy="4" font-size="14">2</tspan></text><path d="M234.2,192.0 A28,28 0 0 0 185.8,192.0" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="215" y="172" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">α</text><text x="30" y="36" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">α = 120°</text><text x="210" y="268" fill="#34d399" font-size="17" font-weight="700" text-anchor="middle">F<tspan dy="4" font-size="14">1</tspan><tspan dy="-4"> = F</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"> = 100 N  →  hợp lực F = 100 N</tspan></text></svg>
 <svg class="k-a180" viewBox="0 0 420 280" role="img" aria-label="Hai lực kéo 100 niutơn hợp góc 180 độ; đường chéo hình bình hành là hợp lực 0 niutơn"><rect x="14" y="10" width="392" height="236" rx="12" fill="rgba(56,189,248,.08)" stroke="currentColor" stroke-width="1.4"/><rect x="182" y="206" width="56" height="30" rx="6" fill="rgba(251,146,60,.22)" stroke="currentColor" stroke-width="2.4"/><circle cx="194" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="226" cy="240" r="5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="210" y1="206" x2="130.0" y2="206.0" stroke="#f87171" stroke-width="2.8"/><path d="M140.4,212.0 L130.0,206.0 L140.4,200.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="210" y1="206" x2="290.0" y2="206.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M279.6,200.0 L290.0,206.0 L279.6,212.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="210.0" cy="206.0" r="5" fill="#34d399"/><text x="118.0" y="202.0" fill="#f87171" font-size="18" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">1</tspan></text><text x="302.0" y="202.0" fill="#38bdf8" font-size="18" font-weight="700" text-anchor="start">F<tspan dy="4" font-size="14">2</tspan></text><path d="M238.0,206.0 A28,28 0 0 0 182.0,206.0" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="215" y="172" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">α</text><text x="30" y="36" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">α = 180°</text><text x="210" y="268" fill="#34d399" font-size="17" font-weight="700" text-anchor="middle">F<tspan dy="4" font-size="14">1</tspan><tspan dy="-4"> = F</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"> = 100 N  →  hợp lực F = 0 N</tspan></text></svg>
-<p><strong>Quy tắc hình bình hành:</strong> lấy <span class="lg-F">F₁</span>, <span class="lg-B">F₂</span> làm hai cạnh; <strong class="lg-N">đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>
+<p><strong class="lg-N">Đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>
 </div>
 
 
 <!--hanh-trang-->
 <div class="tl-box tl-box--think tl-hanh-trang">
 <p class="tl-label">🧰 Kiểm tra hành trang</p>
-<p>Bài này dùng lại tỉ số lượng giác và cộng vectơ.<br>Sai câu nào thì mở <strong>Nhắc nhanh</strong> ngay dưới.</p>
+<p>Sai câu nào thì mở <strong>Nhắc nhanh</strong> ngay dưới.</p>
 <p><strong>Câu 1.</strong> Tam giác $ABC$ vuông tại $A$, cạnh huyền $BC = 10$ cm, góc $B = 30^\circ$. Cạnh $AB$ (cạnh kề góc $B$) dài bao nhiêu?</p>
 <div class="tl-quiz">
 <input type="radio" name="ht58-q1" id="ht58-q1a"><label for="ht58-q1a" class="tl-opt tl-no">A. $5$ cm</label>
@@ -1577,25 +1829,21 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <h3>II. Kiến thức: tổng hợp, phân tích, cân bằng</h3>
 
-<h4>1. Tổng hợp lực</h4>
-
-<p class="tl-claim">Thay nhiều lực bằng một lực tác dụng y hệt.</p>
+<h4 data-tap="1.4-5">1. Tổng hợp lực</h4>
 
 <p><strong>🔑 Thay nhiều lực · bằng một lực · tác dụng y hệt</strong></p>
 
-<ul>
-<li><strong>Tổng hợp lực</strong>: thay các lực tác dụng đồng thời lên một vật bằng <strong>một lực</strong> có tác dụng giống hệt.</li>
-<li>Lực thay thế là <strong>hợp lực</strong>, các lực bị thay là <strong>lực thành phần</strong>.</li>
-<li>Hệ thức: $\vec F = \vec F_1 + \vec F_2 + \dots$ (cộng <em>vectơ</em>, không cộng số).</li>
-</ul>
+<p>Đó là <strong>tổng hợp lực</strong>. Lực thay thế là <strong>hợp lực</strong>, các lực bị thay là <strong>lực thành phần</strong>: $\vec F = \vec F_1 + \vec F_2 + \dots$ (cộng <em>vectơ</em>, không cộng số).</p>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-tonghopluc-01">
 <p class="tl-label">🔬 Thí nghiệm: ba lực kế và chiếc vòng nhẫn</p>
+<details class="tl-details tl-more"><summary>Bấm xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> buộc ba dây vào một vòng nhẫn, mỗi dây móc một lực kế. Kéo lực kế 1, 2 hợp góc $\alpha$, kéo lực kế 3 cho vòng nằm yên. Đọc ba số, vạch ba hướng dây.</li>
 <li><strong>Quan sát:</strong> đường chéo hình bình hành dựng từ $\vec F_1$, $\vec F_2$ (theo tỉ lệ) bằng số đọc lực kế 3 và <strong>ngược hướng</strong> dây thứ ba.</li>
 <li><strong>Rút ra:</strong> quy tắc hình bình hành đúng với lực.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l10-tonghopluc-01-->
 <div class="tl-box tl-box--video tl-note">
@@ -1635,9 +1883,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </details>
 
-<h4>2. Hai lực cùng phương</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tổng hợp lực là gì? Hợp lực và lực thành phần là gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Tổng hợp lực: thay các lực tác dụng đồng thời bằng <em>một</em> lực có tác dụng giống hệt.</li>
+<li>Lực thay thế: hợp lực; các lực bị thay: lực thành phần.</li>
+<li>$\vec F = \vec F_1 + \vec F_2 + \dots$ (cộng vectơ, không cộng số).</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Cùng chiều thì cộng, ngược chiều thì trừ.</p>
+<h4 data-tap="2.1">2. Hai lực cùng phương</h4>
 
 <p><strong>🔑 Cùng chiều: cộng · Ngược chiều: trừ</strong></p>
 
@@ -1658,28 +1917,23 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Đội trái kéo 800 N, đội phải kéo 750 N: hợp lực $800 - 750 = 50$ N, hướng về đội trái, dây trượt dần về bên ấy.</p>
 </details>
 
-<h4>3. Hai lực đồng quy: quy tắc hình bình hành</h4>
-
-<p class="tl-claim">Hợp lực là đường chéo của hình bình hành.</p>
+<h4 data-tap="2.2-3">3. Hai lực đồng quy: quy tắc hình bình hành</h4>
 
 <p><strong>🔑 Dựng hình bình hành · đường chéo là hợp lực</strong></p>
 
 <ul>
-<li>Hai lực <strong>đồng quy</strong> có <strong>giá</strong> (đường thẳng chứa vectơ lực) cắt nhau tại một điểm. Trượt chúng về điểm đó để vẽ $\vec F_1$, $\vec F_2$ chung gốc, hợp nhau góc $\alpha$.</li>
-<li>Dựng hình bình hành nhận hai vectơ đó làm cạnh: <strong>đường chéo xuất phát từ gốc</strong> chính là hợp lực $\vec F$.</li>
+<li>Hai lực <strong>đồng quy</strong> có <strong>giá</strong> (đường thẳng chứa vectơ lực) cắt nhau tại một điểm; vẽ $\vec F_1$, $\vec F_2$ chung gốc tại điểm đó.</li>
 </ul>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Hợp lực hai lực đồng quy</p>
 <p>$$F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos\alpha$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$F$</span><span>độ lớn hợp lực (N)</span></li>
-<li><span class="tl-sym">$F_1,\ F_2$</span><span>độ lớn hai lực thành phần (N)</span></li>
 <li><span class="tl-sym">$\alpha$</span><span>góc giữa hai vectơ $\vec F_1$, $\vec F_2$ chung gốc (độ)</span></li>
 </ul>
 </div>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 220" role="img" aria-label="Quy tắc hình bình hành: hai lực F1, F2 hợp nhau góc alpha, đường chéo là hợp lực F"><line x1="273.5" y1="140.8" x2="284.0" y2="21.3" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/><line x1="100.5" y1="70.5" x2="284.0" y2="21.3" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/><line x1="90" y1="190" x2="273.5" y2="140.8" stroke="#f87171" stroke-width="2.8"/><path d="M261.9,137.7 L273.5,140.8 L265.0,149.3" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="90" y1="190" x2="100.5" y2="70.5" stroke="#38bdf8" stroke-width="2.8"/><path d="M93.6,80.3 L100.5,70.5 L105.6,81.4" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="90" y1="190" x2="284.0" y2="21.3" stroke="#34d399" stroke-width="2.8"/><path d="M272.2,23.6 L284.0,21.3 L280.1,32.6" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M134.4,178.1 A46,46 0 0 0 94.0,144.2" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="116" y="146" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">α</text><path d="M165.3,169.8 A78,78 0 0 0 148.9,138.8" fill="none" stroke="#34d399" stroke-width="1.5"/><text x="172" y="150" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">θ</text><text x="239.525906994923" y="170.82438143052104" fill="#f87171" font-size="15" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">1</tspan></text><text x="90.45868912971898" y="74.45663622899053" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">2</tspan></text><text x="293.98459612464194" y="29.281017659511576" fill="#34d399" font-size="16" font-weight="700" text-anchor="start">F</text><circle cx="90.0" cy="190.0" r="4" fill="currentColor"/><text x="84" y="208" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">O</text></svg><figcaption>Hình 1. Quy tắc hình bình hành: đường chéo xuất phát từ O (xanh lá) là hợp lực <em>F</em>; α là góc giữa hai lực.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 220" role="img" aria-label="Quy tắc hình bình hành: hai lực F1, F2 hợp nhau góc alpha, đường chéo là hợp lực F"><line x1="273.5" y1="140.8" x2="284.0" y2="21.3" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/><line x1="100.5" y1="70.5" x2="284.0" y2="21.3" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.6"/><line x1="90" y1="190" x2="273.5" y2="140.8" stroke="#f87171" stroke-width="2.8"/><path d="M261.9,137.7 L273.5,140.8 L265.0,149.3" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="90" y1="190" x2="100.5" y2="70.5" stroke="#38bdf8" stroke-width="2.8"/><path d="M93.6,80.3 L100.5,70.5 L105.6,81.4" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="90" y1="190" x2="284.0" y2="21.3" stroke="#34d399" stroke-width="2.8"/><path d="M272.2,23.6 L284.0,21.3 L280.1,32.6" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M134.4,178.1 A46,46 0 0 0 94.0,144.2" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="116" y="146" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">α</text><path d="M165.3,169.8 A78,78 0 0 0 148.9,138.8" fill="none" stroke="#34d399" stroke-width="1.5"/><text x="172" y="150" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">θ</text><text x="239.525906994923" y="170.82438143052104" fill="#f87171" font-size="15" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">1</tspan></text><text x="90.45868912971898" y="74.45663622899053" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="end">F<tspan dy="4" font-size="14">2</tspan></text><text x="293.98459612464194" y="29.281017659511576" fill="#34d399" font-size="16" font-weight="700" text-anchor="start">F</text><circle cx="90.0" cy="190.0" r="4" fill="currentColor"/><text x="84" y="208" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">O</text></svg><figcaption>Hình 1. Hợp lực <em>F</em> (xanh lá) là đường chéo xuất phát từ O.</figcaption></figure>
 
 <p><strong>🔑 Góc càng mở · hợp lực càng nhỏ</strong></p>
 
@@ -1689,8 +1943,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><th>Trường hợp đặc biệt</th><th>Hợp lực</th></tr>
 </thead>
 <tbody>
-<tr><td>$\alpha = 0^\circ$ (cùng chiều)</td><td>$F = F_1 + F_2$ — <strong>lớn nhất</strong></td></tr>
-<tr><td>$\alpha = 180^\circ$ (ngược chiều)</td><td>$F = \lvert F_1 - F_2 \rvert$ — <strong>nhỏ nhất</strong></td></tr>
 <tr><td>$\alpha = 90^\circ$ (vuông góc)</td><td>$F = \sqrt{F_1^2 + F_2^2}$</td></tr>
 <tr><td>$F_1 = F_2$</td><td>$F = 2F_1\cos\dfrac{\alpha}{2}$</td></tr>
 </tbody>
@@ -1705,8 +1957,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 <p>Trường hợp hai lực vuông góc: $\cos\theta = \dfrac{F_1}{F}$. Nếu $F_2 \gt F_1$ thì $\dfrac{F_1}{F} \lt \dfrac{1}{\sqrt 2}$, nên $\theta \gt 45^\circ$: hợp lực lệch về phía lực lớn hơn.</p>
 </details>
-
-<p>⚠ Góc tù có cos âm: $\cos 120^\circ = -0{,}5$, không phải $+0{,}5$.</p>
 
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl58-q2-conf" value="chac"> Chắc</label>
@@ -1724,21 +1974,30 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 </div>
 </div>
 
-<h4>4. Hai lực song song cùng chiều</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Viết hợp lực hai lực cùng phương, hai lực đồng quy; góc mở rộng thì hợp lực đổi thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1, 2·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Cùng chiều: $F = F_1 + F_2$. Ngược chiều: $F = \lvert F_1 - F_2 \rvert$, cùng chiều lực lớn hơn.</li>
+<li>Đồng quy: hợp lực là đường chéo hình bình hành, $F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos\alpha$.</li>
+<li>Góc $\alpha$ càng mở thì hợp lực càng nhỏ.</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Cộng độ lớn; giá chia khoảng cách tỉ lệ nghịch.</p>
+<h4 data-tap="3.1">4. Hai lực song song cùng chiều</h4>
 
 <p><strong>🔑 Cộng độ lớn · giá chia tỉ lệ nghịch</strong></p>
 
-<p>Hợp lực <strong>song song, cùng chiều</strong> với hai lực. Giá của hợp lực nằm giữa hai giá, chia khoảng cách theo tỉ lệ <strong>nghịch</strong>.</p>
+<p>Hợp lực cùng chiều hai lực, giá nằm <strong>giữa</strong> hai giá, gần lực lớn hơn.</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Hợp lực hai lực song song cùng chiều</p>
 <p>$$F = F_1 + F_2$$</p>
 <p>$$\dfrac{F_1}{F_2} = \dfrac{d_2}{d_1}$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$F$</span><span>độ lớn hợp lực (N)</span></li>
-<li><span class="tl-sym">$F_1,\ F_2$</span><span>độ lớn hai lực thành phần (N)</span></li>
 <li><span class="tl-sym">$d_1,\ d_2$</span><span>khoảng cách từ giá của $\vec F_1$, $\vec F_2$ tới <strong>giá của hợp lực</strong> (m)</span></li>
 </ul>
 </div>
@@ -1748,26 +2007,34 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 <p>Thùng 30 N ở đầu trái, thùng 20 N ở đầu phải, đòn dài 1 m. Vai đỡ tổng $30 + 20 = 50$ N, đặt gần thùng nặng hơn: $\dfrac{30}{20} = \dfrac{d_2}{d_1}$, tức $d_2 = 1{,}5d_1$, và vai nằm giữa hai thùng nên $d_1 + d_2 = 1$ m. Suy ra $d_1 = 0{,}4$ m tính từ thùng 30 N, $d_2 = 0{,}6$ m tính từ thùng 20 N.</p>
 </details>
 
-<h4>5. Phân tích lực</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Hợp lực của hai lực song song cùng chiều có độ lớn bao nhiêu, giá nằm ở đâu?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$F = F_1 + F_2$, cùng chiều hai lực.</li>
+<li>Giá nằm giữa hai giá, gần lực lớn hơn: $\dfrac{F_1}{F_2} = \dfrac{d_2}{d_1}$ (tỉ lệ nghịch).</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Một lực phân tích thành hai thành phần vuông góc.</p>
+<h4 data-tap="3.2-3">5. Phân tích lực</h4>
 
 <p><strong>🔑 Một lực · thành hai lực vuông góc · cùng tác dụng</strong></p>
 
-<p><strong>Phân tích lực</strong> là việc ngược với tổng hợp: thay một lực bằng hai lực thành phần cùng tác dụng. Chọn hai phương <strong>vuông góc</strong> $Ox$, $Oy$ rồi <span class="tl-term"><input type="checkbox" id="tl58-t1"><label for="tl58-t1">chiếu</label><span class="tl-def">Hạ vuông góc từ ngọn lực xuống một phương để lấy thành phần.</span></span> lực lên từng phương.</p>
+<p><strong>Phân tích lực</strong> ngược với tổng hợp: chọn hai phương <strong>vuông góc</strong> $Ox$, $Oy$ rồi <span class="tl-term"><input type="checkbox" id="tl58-t1"><label for="tl58-t1">chiếu</label><span class="tl-def">Hạ vuông góc từ ngọn lực xuống một phương để lấy thành phần.</span></span> lực lên từng phương.</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Phân tích lực thành hai thành phần vuông góc</p>
 <p>$$F_x = F\cos\alpha$$</p>
 <p>$$F_y = F\sin\alpha$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$F$</span><span>độ lớn lực cần phân tích (N)</span></li>
-<li><span class="tl-sym">$F_x,\ F_y$</span><span>độ lớn thành phần theo $Ox$, $Oy$ (N)</span></li>
 <li><span class="tl-sym">$\alpha$</span><span>góc giữa $\vec F$ và $Ox$ (độ)</span></li>
 </ul>
 </div>
 
-<p>Kéo xe bằng dây chếch lên. $F_x$ nằm ngang làm xe chạy.<br>$F_y$ thẳng đứng nhấc bớt xe lên.<sup class="tl-fn"><a href="#tl-fn-h2">H2</a></sup></p>
+<p>Kéo xe bằng dây chếch lên: $F_x$ làm xe chạy, $F_y$ nhấc bớt xe lên.<sup class="tl-fn"><a href="#tl-fn-h2">H2</a></sup></p>
 
 <figure class="fig"><img src="/assets/openstax/l10-tong-hop-phan-tich-luc/hinh-phan-tich-vecto.webp" alt="Vectơ A hợp góc theta với trục x, phân tích thành thành phần nằm ngang A x bằng A cos theta và thành phần thẳng đứng A y bằng A sin theta trên tam giác vuông" loading="lazy" width="347" height="400"><figcaption>Hình 2. Sách ghi A, θ, A<sub>x</sub>, A<sub>y</sub>; bài ghi <em>F</em>, α, <em>F<sub>x</sub></em>, <em>F<sub>y</sub></em>.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h2">Hình: OpenStax, College Physics 2e, Hình 3.25 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
@@ -1776,17 +2043,19 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-tonghopluc-02">
 <p class="tl-label">🔬 Thí nghiệm: vật trên mặt phẳng nghiêng</p>
+<details class="tl-details tl-more"><summary>Bấm xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> quả nặng $P = 2{,}0$ N trên ván trơn nghiêng góc $\alpha$, lực kế <strong>song song với ván</strong> giữ vật đứng yên. Đọc ở $\alpha = 15^\circ, 30^\circ, 45^\circ$.</li>
-<li><strong>Quan sát:</strong> lực kế chỉ khoảng $0{,}5$; $1{,}0$; $1{,}4$ N, luôn nhỏ hơn $P$.</li>
-<li><strong>Rút ra:</strong> góc giữa $\vec P$ và ván là $90^\circ - \alpha$ ($\alpha$ là góc nghiêng ván), nên lực kéo bằng $P_x = P\cos(90^\circ - \alpha) = P\sin\alpha$ (xem Bẫy 3).<br>Thành phần $P_y = P\cos\alpha$ ép vuông góc vào ván.</li>
+<li><strong>Quan sát:</strong> ghi số chỉ lực kế ở $15^\circ$, $30^\circ$, $45^\circ$ (xem video bên dưới) rồi so với $P$.</li>
+<li><strong>Rút ra:</strong> viết biểu thức thành phần $P_x$ của $\vec P$ dọc ván theo góc nghiêng $\alpha$ (xem Bẫy 3) rồi so với số chỉ lực kế.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l10-tonghopluc-02-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-tonghopluc-02&quot;,&quot;ten&quot;:&quot;Quả nặng trên ván nghiêng: lực kế kéo dọc ván chỉ bao nhiêu?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261030-2.mp4&quot;,&quot;tong_giay&quot;:48,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lực kế dọc ván chỉ cân bằng P·sin α, nhỏ hơn P.&quot;,&quot;kiem&quot;:&quot;Giữ vật yên trên ván nghiêng cần lực kéo bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.2,&quot;chu&quot;:&quot;Ván trơn nghiêng 30°, quả nặng 2,0 N. Lực kế kéo dọc ván chỉ bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:11.2,&quot;chu&quot;:&quot;Quả nặng 2,0 N trên ván trơn; lực kế kéo song song ván, đọc ở 15°, 30°, 45°.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.8,&quot;chu&quot;:&quot;Ở 15°, 30°, 45° lực kế chỉ 0,5; 1,0; 1,4 N, đều nhỏ hơn P = 2,0 N.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.6,&quot;chu&quot;:&quot;Lực kế cân bằng thành phần dọc ván của trọng lực: F = P·sin α. Thành phần còn lại ép vuông góc vào ván.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:34.7,&quot;chu&quot;:&quot;Ván nhám, có ma sát thì lực kế chỉ bao nhiêu? Thí nghiệm chưa đo; xét ở bài Ma sát.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.85,&quot;cau_hoi&quot;:&quot;Ván trơn nghiêng 30°, quả nặng 2,0 N. Lực kế kéo dọc ván giữ quả nặng đứng yên chỉ bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 0,5 N&quot;,&quot;B. Khoảng 1,0 N&quot;,&quot;C. Khoảng 1,7 N&quot;,&quot;D. Khoảng 2,0 N&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Lực kế chỉ cân bằng thành phần dọc ván của trọng lực: P·sin 30° = 2,0 × 0,5 = 1,0 N.&quot;,&quot;giai_thich_sai&quot;:&quot;Lực kế không giữ cả trọng lượng: ván đỡ phần ép vuông góc. Thành phần dọc ván là cạnh đối góc α nên dùng sin, không dùng cos.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261030-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-tonghopluc-02&quot;,&quot;ten&quot;:&quot;Quả nặng trên ván nghiêng: nâng ván dốc hơn, lực kế đổi thế nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261127.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261127.webp&quot;,&quot;tong_giay&quot;:48.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lực kế dọc ván chỉ cân bằng phần dọc ván của trọng lực, P·sin α, nhỏ hơn P.&quot;,&quot;kiem&quot;:&quot;Giữ vật yên trên ván nghiêng cần lực kéo bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.2,&quot;chu&quot;:&quot;Nâng ván từ 15° lên 45°: số chỉ lực kế thế nào so với P = 2,0 N?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.1,&quot;chu&quot;:&quot;Quả nặng, ván trơn, lực kế đặt dọc ván.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:21,&quot;chu&quot;:&quot;Ở 15°, 30°, 45° lực kế chỉ 0,5; 1,0; 1,4 N, đều nhỏ hơn P = 2,0 N.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26,&quot;chu&quot;:&quot;Lực kế cân bằng thành phần dọc ván của trọng lực: F = P·sin α. Thành phần còn lại ép vuông góc vào ván.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.7,&quot;chu&quot;:&quot;Ván nhám, có ma sát thì lực kế chỉ bao nhiêu? Thí nghiệm chưa đo; xét ở bài Ma sát.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.95,&quot;cau_hoi&quot;:&quot;Quả nặng P = 2,0 N trên ván trơn, lực kế kéo dọc ván giữ vật đứng yên. Nâng ván từ 15° lên 45°, số chỉ lực kế thế nào so với P?&quot;,&quot;chon&quot;:[&quot;A. Tăng dần, luôn nhỏ hơn P&quot;,&quot;B. Tăng dần, vượt P ở 45°&quot;,&quot;C. Giảm dần, luôn nhỏ hơn P&quot;,&quot;D. Không đổi, luôn bằng P&quot;],&quot;dung&quot;:0,&quot;giai_thich_dung&quot;:&quot;Lực kế chỉ 0,5; 1,0; 1,4 N ở 15°, 30°, 45°: dốc hơn thì phần kéo vật trượt xuống lớn hơn, nhưng ván vẫn đỡ phần ép vuông góc nên số chỉ luôn nhỏ hơn P = 2,0 N.&quot;,&quot;giai_thich_sai&quot;:&quot;Lực kế không giữ cả trọng lượng: ván đỡ phần ép vuông góc. Ván càng dốc, phần dọc ván của trọng lực càng lớn. Xem bảng ở đoạn Tiến hành.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.6,&quot;cau_hoi&quot;:&quot;Ván trơn nghiêng 15°, quả nặng P = 2,0 N nằm yên. Vật ép vuông góc lên ván một lực khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 0,5 N&quot;,&quot;B. Khoảng 1,5 N&quot;,&quot;C. Khoảng 1,9 N&quot;,&quot;D. Khoảng 2,0 N&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;0,5 N là phần dọc ván P·sin 15° (số lực kế chỉ). Phần ép vuông góc là P·cos 15° = 2,0 × 0,966 ≈ 1,9 N.&quot;,&quot;Số này ra khi lấy 2,0 − 0,5: hai thành phần vuông góc nhau nên không trừ số được. Py = P·cos 15° ≈ 1,9 N (hoặc √(2,0² − 0,52²) ≈ 1,9 N).&quot;,&quot;Góc giữa P và phương vuông góc với ván bằng góc nghiêng 15°, nên phần ép là cạnh kề: Py = P·cos 15° = 2,0 × 0,966 ≈ 1,9 N.&quot;,&quot;2,0 N là cả trọng lượng, chỉ đúng khi ván nằm ngang. Ván nghiêng 15° thì phần ép là P·cos 15° ≈ 1,9 N, nhỏ hơn P một chút.&quot;]}}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 48 giây</p>
 <p class="tl-video-ten">Quả nặng trên ván nghiêng và lực kế</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261030-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261030-2.webp" controls preload="none" playsinline title="quả nặng trên ván nghiêng và lực kế" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-02-20261127.webp" controls preload="none" playsinline title="quả nặng trên ván nghiêng và lực kế" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Nâng ván dốc hơn, lực kế đổi thế nào?</p>
 </div>
 
@@ -1803,29 +2072,31 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 
 
 <p class="tl-figlead">Quan sát Hình 3 dưới đây.<sup class="tl-fn"><a href="#tl-fn-h3">H3</a></sup></p>
-<figure class="fig"><img src="/assets/openstax/l10-tong-hop-phan-tich-luc/hinh-mat-phang-nghieng.webp" alt="Vật trên mặt phẳng nghiêng góc theta: trọng lực w hướng thẳng xuống tách thành w song song dốc bằng w sin theta và w vuông góc dốc bằng w cos theta" loading="lazy" width="798" height="323"><figcaption>Hình 3. Tách trọng lực trên dốc:<br>w∥ = w sin θ: dọc dốc.<br>w⊥ = w cos θ: ép vào dốc.<br>Sách ghi w, θ; bài này ghi <em>P</em>, α.</figcaption></figure>
+<figure class="fig"><img src="/assets/openstax/l10-tong-hop-phan-tich-luc/hinh-mat-phang-nghieng.webp" alt="Vật trên mặt phẳng nghiêng góc theta: trọng lực w hướng thẳng xuống tách thành w song song dốc bằng w sin theta và w vuông góc dốc bằng w cos theta" loading="lazy" width="798" height="323"><figcaption>Hình 3. Tách trọng lực trên dốc. Sách ghi w, θ; bài này ghi <em>P</em>, α.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h3">Hình: OpenStax, College Physics 2e, Hình 4.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 
-<h4>6. Cân bằng lực</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Viết $F_x$, $F_y$, nói $\alpha$ là góc nào; trên dốc thì thành phần nào dùng sin?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2, 3·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$F_x = F\cos\alpha$, $F_y = F\sin\alpha$; $\alpha$ là góc giữa $\vec F$ và $Ox$.</li>
+<li>Thành phần kề góc dùng cos, đối góc dùng sin.</li>
+<li>Trên dốc: $P_x = P\sin\alpha$ (dọc dốc), $P_y = P\cos\alpha$ (ép vào dốc).</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Cân bằng khi tổng các lực bằng không.</p>
+<h4 data-tap="3.4">6. Cân bằng lực</h4>
 
 <p><strong>🔑 Đứng yên hoặc thẳng đều · hợp lực bằng không</strong></p>
 
-<p><span class="tl-term"><input type="checkbox" id="tl58-t2"><label for="tl58-t2">Chất điểm</label><span class="tl-def">Vật nhỏ so với quãng đường nó đi, coi như một điểm.</span></span> <strong>cân bằng</strong> (đứng yên hoặc chuyển động thẳng đều) khi tổng các lực tác dụng lên nó bằng $\vec 0$.</p>
-
 <div class="tl-fx">
-<p class="tl-fx-name">Điều kiện cân bằng của chất điểm</p>
+<p class="tl-fx-name">Điều kiện cân bằng của <span class="tl-term"><input type="checkbox" id="tl58-t2"><label for="tl58-t2">chất điểm</label><span class="tl-def">Vật nhỏ so với quãng đường nó đi, coi như một điểm.</span></span></p>
 <p>$$\vec F_1 + \vec F_2 + \dots = \vec 0$$</p>
-<ul class="tl-fx-def">
-<li><span class="tl-sym">$\vec F_1,\ \vec F_2,\ \dots$</span><span>các lực tác dụng lên chất điểm (N)</span></li>
-</ul>
-<p class="tl-fx-note">Với ba lực: hợp của hai lực bằng và ngược chiều lực thứ ba.</p>
+<p class="tl-fx-note">Với ba lực: hợp của hai lực bằng và ngược chiều lực thứ ba; nối đuôi nhau thành tam giác lực khép kín.</p>
 </div>
-
-<ul>
-<li>Ba lực <strong>đồng quy, đồng phẳng</strong>. Đặt nối đuôi nhau (gốc vectơ sau trùng ngọn vectơ trước) thì chúng tạo thành tam giác lực khép kín.</li>
-</ul>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -1840,22 +2111,24 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 </div>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Điều kiện cân bằng của chất điểm? Với ba lực thì thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Cân bằng (đứng yên hoặc thẳng đều): $\vec F_1 + \vec F_2 + \dots = \vec 0$.</li>
+<li>Ba lực: hợp của hai lực cân bằng với lực thứ ba; nối đuôi thành tam giác lực khép kín.</li>
+</ul>
+</details>
+</div>
+
 <h3>III. Ba cái bẫy của bài này</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: hợp lực luôn bằng tổng hai lực</h4>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Cộng số (sai)</th><th>Cộng vectơ (đúng)</th></tr>
-</thead>
-<tbody>
-<tr><td>$F = F_1 + F_2$ với mọi góc</td><td>$F$ thay đổi theo góc $\alpha$</td></tr>
-<tr><td>Hợp lực luôn lớn hơn từng lực</td><td>Có thể nhỏ hơn cả hai lực thành phần</td></tr>
-</tbody>
-</table>
-</div>
+<p>Lực cộng theo vectơ: hợp lực đổi theo góc $\alpha$, có thể nhỏ hơn cả hai lực thành phần.</p>
 
 <p><strong>🔑 $\lvert F_1 - F_2 \rvert \le F \le F_1 + F_2$</strong></p>
 
@@ -1880,26 +2153,9 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 <div class="tl-trap">
 <h4>Bẫy 2: hai lực cân bằng và cặp lực – phản lực</h4>
 
-<p>Sách nằm yên trên bàn: trọng lực $\vec P$ và lực đỡ $\vec N$ của bàn cùng độ lớn, ngược chiều, nên nhiều bạn tưởng ngay "đó là cặp lực – phản lực".</p>
-
-<p>Định luật III Newton (học kĩ ở bài sau): hai vật tác dụng lên nhau hai lực cùng độ lớn, ngược chiều: cặp lực – phản lực.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Hai lực cân bằng</th><th>Lực – phản lực (Newton III)</th></tr>
-</thead>
-<tbody>
-<tr><td>Cùng đặt lên <strong>một vật</strong></td><td>Đặt lên <strong>hai vật khác nhau</strong></td></tr>
-<tr><td>Triệt tiêu nhau</td><td>Không triệt tiêu</td></tr>
-<tr><td>Có thể khác bản chất (hút, đỡ)</td><td>Luôn cùng loại, xuất hiện cùng lúc</td></tr>
-</tbody>
-</table>
-</div>
-
 <p><strong>🔑 Cùng vật: cân bằng · Khác vật: lực – phản lực</strong></p>
 
-<p>⚠ Đặt lên vật khác chưa đủ: phải đúng cặp "A lên B" và "B lên A".</p>
+<p>Cùng độ lớn, ngược chiều chưa chắc là lực – phản lực. Cặp này (định luật III, học ở bài sau) luôn là "A lên B" và "B lên A", không triệt tiêu nhau.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1918,7 +2174,7 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 <div class="tl-trap">
 <h4>Bẫy 3: nhầm sin và cos khi phân tích lực</h4>
 
-<p>Trong tam giác vuông có cạnh huyền $\vec F$, gọi $\alpha$ là góc giữa $\vec F$ và phương chiếu: thành phần <strong>kề</strong> góc dùng $\cos$, thành phần <strong>đối</strong> góc dùng $\sin$.<br>Trên dốc nghiêng $\alpha$, góc giữa $\vec P$ và phương vuông góc dốc cũng bằng $\alpha$ (hai cặp cạnh tương ứng vuông góc).<br>Thành phần song song dốc đối diện góc ấy nên bằng $P\sin\alpha$, <em>không phải</em> $P\cos\alpha$.</p>
+<p>Trên dốc nghiêng $\alpha$, góc giữa $\vec P$ và phương vuông góc dốc cũng bằng $\alpha$. Thành phần dọc dốc đối diện góc ấy nên bằng $P\sin\alpha$, <em>không phải</em> $P\cos\alpha$.</p>
 
 <p><strong>🔑 Dốc: song song = sin · vuông góc = cos</strong></p>
 </div>
@@ -1936,44 +2192,34 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 </div>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Hợp lực nằm trong khoảng nào? Cân bằng khác lực – phản lực ở đâu? Dọc dốc: sin hay cos?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 4·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$\lvert F_1 - F_2 \rvert \le F \le F_1 + F_2$.</li>
+<li>Hai lực cân bằng: cùng một vật, triệt tiêu. Lực – phản lực: hai vật khác nhau, không triệt tiêu.</li>
+<li>Trên dốc $\alpha$: dọc dốc $P\sin\alpha$; dốc gần nằm ngang thì $P_x \to 0$.</li>
+</ul>
+</details>
+</div>
+
 <h3>IV. Trả bài</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài — nhớ lại trước khi giải</p>
 
 <details class="tl-details tl-more">
-<summary>1. Tổng hợp lực là gì? Hợp lực và lực thành phần là gì?</summary>
-<p><strong>Thay nhiều lực · bằng một lực · tác dụng y hệt.</strong> Lực thay thế = hợp lực; các lực bị thay = lực thành phần.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>2. Viết công thức độ lớn hợp lực hai lực đồng quy và bốn trường hợp đặc biệt.</summary>
-<p>$F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos\alpha$. Cùng chiều: $F_1 + F_2$. Ngược chiều: $\lvert F_1 - F_2 \rvert$. Vuông góc: $\sqrt{F_1^2 + F_2^2}$. Hai lực bằng nhau: $2F_1\cos\dfrac{\alpha}{2}$.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>3. Độ lớn hợp lực của hai lực $F_1$, $F_2$ nằm trong khoảng nào?</summary>
+<summary>1. Độ lớn hợp lực của hai lực $F_1$, $F_2$ nằm trong khoảng nào?</summary>
 <p>$\lvert F_1 - F_2 \rvert \le F \le F_1 + F_2$. Góc càng mở, hợp lực càng nhỏ.</p>
 </details>
-<details class="tl-details tl-more">
-<summary>4. Phân tích lực là gì? Viết $F_x$, $F_y$ và nói $\alpha$ là góc nào.</summary>
-<p>Thay một lực bằng hai thành phần vuông góc.<br>$F_x = F\cos\alpha$, $F_y = F\sin\alpha$, với $\alpha$ là góc giữa $\vec F$ và trục $Ox$.<br>Thành phần kề góc dùng cos, đối góc dùng sin.<br>Trên dốc, $\alpha$ là góc nghiêng nên thành phần dọc dốc là $P\sin\alpha$, vuông góc dốc là $P\cos\alpha$.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>5. Điều kiện cân bằng của chất điểm? Với ba lực thì thế nào?</summary>
-<p>Tổng các lực bằng $\vec 0$. Ba lực: hợp của hai lực <strong>bằng và ngược chiều</strong> lực thứ ba; ba lực đồng quy.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>6. Hai lực cân bằng khác cặp lực – phản lực ở điểm nào?</summary>
-<p><strong>Cân bằng: cùng một vật, triệt tiêu.</strong> Lực – phản lực: hai vật khác nhau, không triệt tiêu.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>7. Hợp lực của hai lực song song cùng chiều có độ lớn bao nhiêu, giá nằm ở đâu?</summary>
-<p>$F = F_1 + F_2$, cùng chiều hai lực.<br>Giá nằm giữa hai giá, gần lực lớn hơn: $\dfrac{F_1}{F_2} = \dfrac{d_2}{d_1}$ (tỉ lệ <strong>nghịch</strong>).</p>
-</details>
+
 </div>
 
 <h3>V. Bài toán mẫu</h3>
 
-<h4>Bài 1: hai bạn kéo xe trượt</h4>
+<h4 data-tap="5.2">Bài 1: hai bạn kéo xe trượt</h4>
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
@@ -1994,27 +2240,25 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 </table>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem lời giải</summary>
-<ol class="tl-steps">
-<li><strong>Độ lớn:</strong> $F = \sqrt{30^2 + 40^2} = \sqrt{2500} = 50$ N.</li>
-<li><strong>Hướng:</strong> $\cos\theta = \dfrac{30}{50} = 0{,}6$, suy ra $\theta \approx 53^\circ$ so với hướng đông, lệch về phía bắc.</li>
-<li><strong>Kiểm tra:</strong> $\lvert 40 - 30 \rvert = 10 \le 50 \le 70 = 40 + 30$, nằm trong khoảng cho phép.<br>Hợp lực lệch về phía lực lớn hơn: $\theta \approx 53^\circ \gt 45^\circ$, tức gần hướng bắc hơn hướng đông.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu</p>
-<p>Cùng đề, nhưng hai bạn kéo mỗi người $50$ N và hai dây hợp nhau góc $120^\circ$.</p>
-<ol class="tl-steps">
-<li>Hai lực bằng nhau nên dùng $F = 2F_1\cos\dfrac{\alpha}{2}$.</li>
-<li><strong>Bước 2 (em điền):</strong> $\dfrac{\alpha}{2} = \;?$ và $\cos\dfrac{\alpha}{2} = \;?$</li>
-<li><strong>Bước 3 (em điền):</strong> $F = \;?$</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Xem bước 2–3</summary>
-<p>$\dfrac{\alpha}{2} = 60^\circ$, $\cos 60^\circ = 0{,}5$, nên $F = 2 \cdot 50 \cdot 0{,}5 = 50$ N. Hai dây mở rộng khiến hợp lực chỉ còn bằng mỗi lực thành phần.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Vẽ hai lực $\vec F_1$ hướng đông, $\vec F_2$ hướng bắc chung gốc, nhận ra chúng vuông góc nên hợp lực là đường chéo hình chữ nhật, tính $F$ bằng định lí Pythagore rồi tìm góc $\theta$ so với hướng đông.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<ul>
+<li>$F = 50$ N, hợp với hướng đông góc $\theta \approx 53^\circ$, lệch về phía bắc</li>
+</ul>
+<p><strong>Tự kiểm:</strong></p>
+<ul>
+<li>$F$ phải nằm giữa $\lvert 40 - 30 \rvert = 10$ N và $40 + 30 = 70$ N.</li>
+<li>Hợp lực lệch về phía lực lớn hơn nên $\theta \gt 45^\circ$.</li>
+</ul>
+</details>
+<p>Sai hoặc bí ở câu nào → <a href="#muc=bai-tap-mau&amp;dang=1">xem giải từng bước cùng kiểu ở Bài mẫu · Dạng 1</a> (độ lớn hợp lực); hướng $\theta$ thì làm theo hàng "độ lớn và hướng" của bảng trên.</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -2022,7 +2266,7 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 <p>Vẫn hai lực $50$ N. Hai dây <strong>song song</strong> ($\alpha = 0^\circ$): $F = 100$ N. Hai bạn đứng đối diện ($\alpha = 180^\circ$): $F = 0$, xe không nhúc nhích. Góc càng mở, hợp lực càng nhỏ.</p>
 </details>
 
-<h4>Bài 2: chiếc đèn treo bằng hai dây</h4>
+<h4 data-tap="5.3">Bài 2: chiếc đèn treo bằng hai dây</h4>
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
@@ -2045,15 +2289,25 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 </table>
 </div>
 
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem lời giải</summary>
-<ol class="tl-steps">
-<li><strong>Cân bằng:</strong> hợp lực của $\vec T_1$, $\vec T_2$ phải cân bằng $\vec P$, nên $F_{12} = P = 20$ N, hướng lên.</li>
-<li><strong>Hợp lực:</strong> $F_{12} = 2T\cos 30^\circ = T\sqrt{3}$.</li>
-<li><strong>Giải:</strong> $T = \dfrac{20}{\sqrt{3}} \approx 11{,}5$ N.</li>
-<li><strong>Kiểm tra:</strong> mỗi dây gánh hơn nửa trọng lượng ($11{,}5 \gt 10$ N) vì kéo nghiêng, hợp lý.</li>
-</ol>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Vẽ các lực tác dụng lên đèn, xác định góc mỗi dây hợp với phương thẳng đứng (đừng nhầm với góc giữa hai dây), rồi viết điều kiện cân bằng theo phương thẳng đứng.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<ul>
+<li>$T = \dfrac{20}{\sqrt{3}} \approx 11{,}5$ N mỗi dây</li>
+</ul>
+<p><strong>Tự kiểm:</strong></p>
+<ul>
+<li>Mỗi dây gánh hơn nửa trọng lượng ($11{,}5 \gt 10$ N) vì kéo nghiêng; dùng $\cos 30^\circ$ (nửa góc giữa hai dây), không dùng $\cos 60^\circ$.</li>
+</ul>
+</details>
+<p>Sai hoặc bí ở câu nào → <a href="#muc=bai-tap-mau&amp;dang=6">xem giải từng bước cùng kiểu ở Bài mẫu · Dạng 6</a>.</p>
+</div>
 
 <details class="tl-details tl-more">
 <summary>🔁 Thử sức đổi số: mở rộng hai dây ra</summary>
@@ -2098,23 +2352,15 @@ $$\cos\theta = \frac{F^2 + F_1^2 - F_2^2}{2FF_1}$$
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Tổng hợp</strong>: nhiều lực → một lực, cộng <em>vectơ</em>.</li>
-<li><strong>Hình bình hành</strong>: đường chéo = hợp lực, góc càng mở thì hợp lực càng nhỏ.</li>
-<li>$\lvert F_1 - F_2 \rvert \le F \le F_1 + F_2$.</li>
-<li><strong>Phân tích</strong>: kề góc dùng cos, đối góc dùng sin.</li>
-<li><strong>Cân bằng</strong>: tổng lực $= \vec 0$, ba lực đồng quy.</li>
-<li>Cân bằng: <strong>cùng vật</strong>. Lực – phản lực: <strong>khác vật</strong>.</li>
-<li>Đọc đề: "đứng yên", "đều", "bỏ qua ma sát" là dữ kiện ngầm.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·2, 3·1, 3·2, 3·4, 4·1</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 
 <ol class="tl-fns">
 <li id="tl-fn-1">Sai số của lực kế lấy bằng một độ chia nhỏ nhất của nó.</li>
 </ol>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

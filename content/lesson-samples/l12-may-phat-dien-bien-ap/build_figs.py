@@ -43,26 +43,23 @@ def wrap(vb, label, body, cap, exp=""):
 
 def wrap_img(img, alt, w, h, cap, src):
     return (f'<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-may-phat-dien-bien-ap/{img}.webp" alt="{alt}" '
-            f'loading="lazy" width="{w}" height="{h}"><figcaption>{cap}<br><small>Hình: OpenStax, College Physics 2e, '
-            f'Hình {src} — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
+            f'loading="lazy" width="{w}" height="{h}"><figcaption>{cap}<br><small>Hình: OpenStax College Physics 2e ({src}), '
+            f'CC BY‑NC‑SA 4.0, openstax.org</small></figcaption></figure>')
 
 
 fig1 = wrap_img("hinh-he-thong-truyen-tai-d2",
     "Sơ đồ truyền tải điện: nhà máy phát điện, máy biến áp tăng áp, đường dây cao áp trên các cột tháp, trạm hạ áp, đường dây phân phối, máy biến áp hạ áp tới ngôi nhà",
     1000, 313,
-    "Hình 1. Máy phát → tăng áp → đường dây cao áp → hạ áp → nhà em.<br>"
-    "Số liệu trong ảnh là của sách; bài này dùng 500 kV và 220 V.<br>"
-    "Nhãn: Power plant = nhà máy · Step-up = tăng áp · High-voltage transmission line = đường dây cao áp · Step-down = hạ áp · substation = trạm biến áp.",
+    "Hình 1. Máy phát → tăng áp → đường dây cao áp → hạ áp → nhà em (số trong ảnh là của sách)."
+    "<details class='tl-details tl-more'><summary>Nhãn tiếng Anh</summary>Power plant = nhà máy · Step-up = tăng áp · High-voltage transmission line = đường dây cao áp · Step-down = hạ áp · substation = trạm biến áp.</details>",
     "23.26")
 
 fig2 = wrap_img("hinh-may-phat-khung-quay-d2",
     "Máy phát điện xoay chiều một pha: khung dây quay quanh trục giữa hai cực N và S của nam châm, hai vành khuyên và hai chổi quét nối với bóng đèn, bên phải là đồ thị suất điện động hình sin theo thời gian",
     1000, 554,
-    "Hình 2. Máy phát một pha: khung dây quay với tốc độ góc ω giữa hai cực N, S.<br>"
-    "Mỗi đầu khung nối một vành khuyên riêng.<br>"
-    "Chổi quét lấy điện ra bóng đèn.<br>"
-    "Suất điện động biến thiên hình sin, T = 2π/ω.<br>"
-    "Nhãn: Brushes = chổi quét · ℰ = suất điện động · ℰ₀ = giá trị cực đại · T = chu kì.",
+    "Hình 2. Máy phát một pha: mỗi đầu khung nối một vành khuyên; chổi quét lấy điện ra đèn.<br>"
+    "Suất điện động hình sin, T = 2π/ω."
+    "<details class='tl-details tl-more'><summary>Nhãn tiếng Anh</summary>Brushes = chổi quét · ℰ = suất điện động · ℰ₀ = giá trị cực đại · T = chu kì.</details>",
     "23.21")
 
 # ------------------------------------------------- Hình 3: ba pha — ba cuộn dây và ba suất điện động
@@ -101,15 +98,13 @@ b += text(246, 204, "lệch nhau 1/3 chu kì", "currentColor", 14, "start", "600
 fig3 = wrap("0 0 440 244",
             "Máy phát ba pha: ba cuộn dây đặt lệch nhau 120 độ trên stato và ba suất điện động lệch pha nhau một phần ba chu kì",
             b,
-            "Hình 3. Ba cuộn dây lệch 120° trên stato cho ba suất điện động lệch pha một phần ba chu kì.")
+            "Hình 3. Ba cuộn lệch 120° cho ba suất điện động lệch pha một phần ba chu kì.")
 
 fig4 = wrap_img("hinh-may-bien-ap-d2",
     "Máy biến áp: hai cuộn dây quấn trên hai cạnh của một lõi thép kín ghép từ các lá mỏng, đường sức từ khép kín trong lõi; bên dưới là kí hiệu máy biến áp",
     660, 768,
-    "Hình 4. Máy biến áp: hai cuộn dây quấn trên một lõi thép kín, đường sức từ (hồng) khép kín trong lõi.<br>"
-    "Cuộn sơ cấp (bên trái) ít vòng, cuộn thứ cấp (bên phải) nhiều vòng hơn.<br>"
-    "Điện áp tỉ lệ với số vòng.<br>"
-    "Nhãn: V<sub>p</sub> = điện áp cuộn sơ cấp (tương ứng U₁) · V<sub>s</sub> = điện áp cuộn thứ cấp (U₂) · N<sub>p</sub> = số vòng cuộn sơ cấp (N₁) · Transformer symbol = kí hiệu máy biến áp.",
+    "Hình 4. Máy biến áp: đường sức từ (hồng) khép kín trong lõi thép; sơ cấp (trái) ít vòng, thứ cấp (phải) nhiều vòng."
+    "<details class='tl-details tl-more'><summary>Nhãn tiếng Anh</summary>V<sub>p</sub> = điện áp cuộn sơ cấp (tương ứng U₁) · V<sub>s</sub> = điện áp cuộn thứ cấp (U₂) · N<sub>p</sub> = số vòng cuộn sơ cấp (N₁) · Transformer symbol = kí hiệu máy biến áp.</details>",
     "23.27")
 
 # ------------------------------------------------- thay vào theory.html

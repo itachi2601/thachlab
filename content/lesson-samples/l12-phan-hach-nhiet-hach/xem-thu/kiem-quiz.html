@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,17 +1761,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Nêu được <strong>phản ứng hạt nhân</strong> và bốn đại lượng bảo toàn.</li>
-<li>Tính <strong>năng lượng toả ra</strong> của phản ứng từ độ hụt khối.</li>
-<li>Mô tả <strong>phân hạch</strong>, <strong>phản ứng dây chuyền</strong> và hệ số nhân $k$.</li>
-<li>Trình bày <strong>lò phản ứng</strong> và <strong>nhiệt hạch</strong> trong Mặt trời, các sao.</li>
+<li>Viết phản ứng hạt nhân, tính <strong>năng lượng toả ra</strong>.</li>
+<li>Mô tả <strong>phân hạch</strong>, <strong>dây chuyền</strong> ($k$) và lò phản ứng.</li>
+<li>Nêu <strong>nhiệt hạch</strong> và điều kiện xảy ra.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong>. Khoảng 17 phút · 8 câu tự kiểm tra.</p>
+<p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~36 phút · 8 câu tự kiểm tra.</p>
 </div>
 
-<h3>I. Mở bài: nhà máy không có ngọn lửa nào</h3>
+<h3 data-tap="1.2-3">I. Mở bài: nhà máy không có ngọn lửa nào</h3>
 
-<p>Đêm, cả khu phố sáng đèn. Dòng điện ấy đến từ một nhà máy không đốt than, không đốt khí: trong lò chỉ có những thanh urani ngâm trong nước. Không có lửa, nhiệt lấy từ đâu?<sup class="tl-fn"><a href="#tl-fn-h1">H1</a></sup></p>
+<p>Đêm, cả khu phố sáng đèn. Dòng điện ấy đến từ một nhà máy không đốt than, không đốt khí: trong lò chỉ có những thanh uranium ngâm trong nước. Không có lửa, nhiệt lấy từ đâu?<sup class="tl-fn"><a href="#tl-fn-h1">H1</a></sup></p>
 
 <figure class="fig" data-tl="1"><img src="/assets/openstax/l12-phan-hach-nhiet-hach/hinh-lo-ap-luc-d2.webp" alt="Sơ đồ nhà máy điện hạt nhân lò nước áp lực: thanh nhiên liệu và thanh điều khiển trong lò, bộ trao đổi nhiệt, tua bin hơi, máy phát điện, bình ngưng" loading="lazy" width="1000" height="611"><figcaption>Hình 1. Nhà máy điện hạt nhân: nhiệt sinh ra trong lò.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h1"><strong>Nhãn trong hình:</strong> control rods = thanh điều khiển; fuel rods = nhiên liệu; heat exchanger = bộ trao đổi nhiệt; steam turbine = tua bin hơi; condenser = bình ngưng; electric generator = máy phát; primary/secondary system = vòng sơ cấp/thứ cấp.<br>Hình: OpenStax, College Physics 2e, Hình 32.23 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
@@ -1526,24 +1779,24 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Trong lò, thứ gì biến đổi để sinh ra nhiệt?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl17-q0" id="tl17-q0a"><label for="tl17-q0a" class="tl-opt tl-no">A. Phản ứng hoá học giữa urani với nước</label>
-<input type="radio" name="tl17-q0" id="tl17-q0b"><label for="tl17-q0b" class="tl-opt tl-ok">B. Bản thân hạt nhân urani</label>
+<input type="radio" name="tl17-q0" id="tl17-q0a"><label for="tl17-q0a" class="tl-opt tl-no">A. Phản ứng hoá học giữa uranium với nước</label>
+<input type="radio" name="tl17-q0" id="tl17-q0b"><label for="tl17-q0b" class="tl-opt tl-ok">B. Bản thân hạt nhân uranium</label>
 <input type="radio" name="tl17-q0" id="tl17-q0c"><label for="tl17-q0c" class="tl-opt tl-no">C. Nhiệt còn lại trong lòng đất</label>
 <input type="radio" name="tl17-q0" id="tl17-q0d"><label for="tl17-q0d" class="tl-opt tl-no">D. Ma sát giữa nước và thanh nhiên liệu</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Phản ứng hạt nhân không phải phản ứng hoá học: nó đụng tới <em>hạt nhân</em>, nơi tập trung gần như toàn bộ khối lượng nguyên tử. Một phần khối lượng nghỉ hụt đi biến thành năng lượng theo $W = \Delta m\,c^2$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đốt cháy chỉ đụng tới lớp êlectron ngoài cùng nên toả rất ít. Năng lượng ở đây lớn gấp hàng triệu lần vì nó lấy từ <em>bên trong hạt nhân</em> urani. Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đốt cháy chỉ đụng tới lớp electron ngoài cùng nên toả rất ít. Năng lượng ở đây lớn gấp hàng triệu lần vì nó lấy từ <em>bên trong hạt nhân</em> uranium. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h3>II. Kiến thức</h3>
+<h3 data-tap="1.4">II. Kiến thức</h3>
 
-<h4>1. Phản ứng hạt nhân và những gì bảo toàn</h4>
+<h4 data-tap="1.4">1. Phản ứng hạt nhân và những gì bảo toàn</h4>
 
 <p><strong>🔑 Biến hạt nhân này thành hạt nhân khác</strong></p>
 
 <ul>
 <li><strong>Tự phát:</strong> hạt nhân không bền tự vỡ ra — ví dụ phân rã phóng xạ.</li>
-<li><strong>Kích thích:</strong> tương tác với hạt khác rồi biến đổi — ví dụ phân hạch (nơtron bắn vào), nhiệt hạch (hạt nhân nhẹ va chạm nhau ở nhiệt độ rất cao).</li>
+<li><strong>Kích thích:</strong> tương tác với hạt khác rồi biến đổi — ví dụ phân hạch (neutron bắn vào), nhiệt hạch (hạt nhân nhẹ va chạm nhau ở nhiệt độ rất cao).</li>
 </ul>
 
 <p>Xét phản ứng $A + B \to C + D$, hạt thứ $i$ có số nuclôn $A_i$ và điện tích $Z_i$. Luôn có:</p>
@@ -1555,8 +1808,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-fx-cond">Bảo toàn số nuclôn</p>
 <p>$$A_1 + A_2 = A_3 + A_4$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$Z_i$</span><span>điện tích của hạt thứ $i$, tính theo $e$ (không có đơn vị)</span></li>
-<li><span class="tl-sym">$A_i$</span><span>số nuclôn của hạt thứ $i$ (không có đơn vị)</span></li>
+<li><span class="tl-sym">$Z_i$</span><span>điện tích của hạt thứ $i$, tính theo $e$</span></li>
+<li><span class="tl-sym">$A_i$</span><span>số nuclôn của hạt thứ $i$</span></li>
 </ul>
 </div>
 
@@ -1570,22 +1823,21 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Câu 1.</strong> Cho phản ứng phân hạch:</p>
 <p>${}^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \to {}^{144}_{56}\text{Ba} + {}^{89}_{36}\text{Kr} + x\,{}^{1}_{0}\text{n}$</p>
 <p>Giá trị của $x$ là:</p>
-<p>⚠ Cộng đủ nuclôn cả hai vế, kể cả nơtron bắn vào ở vế trái.</p>
 <div class="tl-quiz">
-<input type="radio" name="tl17-q1" id="tl17-q1a"><label for="tl17-q1a" class="tl-opt tl-no">A. $x = 2$</label>
-<input type="radio" name="tl17-q1" id="tl17-q1b"><label for="tl17-q1b" class="tl-opt tl-ok">B. $x = 3$</label>
-<input type="radio" name="tl17-q1" id="tl17-q1c"><label for="tl17-q1c" class="tl-opt tl-no">C. $x = 4$</label>
-<input type="radio" name="tl17-q1" id="tl17-q1d"><label for="tl17-q1d" class="tl-opt tl-no">D. $x = 1$</label>
+<input type="radio" name="tl17-q1" id="tl17-q1a"><label for="tl17-q1a" class="tl-opt tl-no">A. $x = 1$</label>
+<input type="radio" name="tl17-q1" id="tl17-q1b"><label for="tl17-q1b" class="tl-opt tl-no">B. $x = 2$</label>
+<input type="radio" name="tl17-q1" id="tl17-q1c"><label for="tl17-q1c" class="tl-opt tl-ok">C. $x = 3$</label>
+<input type="radio" name="tl17-q1" id="tl17-q1d"><label for="tl17-q1d" class="tl-opt tl-no">D. $x = 4$</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $235 + 1 = 144 + 89 + x \Rightarrow x = 3$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đừng quên nơtron bắn vào ở vế trái, còn bên phải có cả Ba, Kr <em>và</em> $x$ nơtron. Tổng nuclôn hai bên phải bằng nhau: $235 + 1 = 144 + 89 + x$. Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Cộng đủ nuclôn cả hai vế. Đừng quên neutron bắn vào ở vế trái, còn bên phải có cả Ba, Kr <em>và</em> $x$ neutron. Tổng nuclôn hai bên phải bằng nhau: $235 + 1 = 144 + 89 + x$. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>2. Năng lượng toả ra của phản ứng hạt nhân</h4>
+<h4 data-tap="1.5">2. Năng lượng toả ra của phản ứng hạt nhân</h4>
 
 <p><strong>🔑 Trước nặng hơn thì toả</strong></p>
 
-<p>Với $m_A, m_B$ là khối lượng hai hạt trước, $m_C, m_D$ là hai hạt sau (sau có nhiều hạt thì cộng đủ, kể cả các nơtron):</p>
+<p>Với $m_A, m_B$ là khối lượng hai hạt trước, $m_C, m_D$ là hai hạt sau (sau có nhiều hạt thì cộng đủ, kể cả các neutron):</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Năng lượng toả ra của phản ứng</p>
@@ -1600,30 +1852,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <ul>
 <li>$\Delta m = \sum m_{\text{trước}} - \sum m_{\text{sau}}$ là độ hụt khối <em>của phản ứng</em>, khác độ hụt khối của một hạt nhân.</li>
-<li>$W \gt 0$: khối lượng nghỉ giảm, phản ứng <strong>toả</strong> năng lượng.</li>
-<li>$W \lt 0$: khối lượng nghỉ tăng, phản ứng <strong>thu</strong> năng lượng.</li>
 <li>$1\ \text{u} = 931{,}5\ \text{MeV}/c^2$; $1\ \text{MeV} = 1{,}6\cdot10^{-13}\ \text{J}$.</li>
 </ul>
-
-<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-phanbach-04">
-<p class="tl-label">📝 Ví dụ: từ bảng khối lượng tìm năng lượng toả ra</p>
-<p>Khối lượng nghỉ lấy từ bảng đã công bố. Tính $W$ cho phản ứng ở Câu 1 rồi đối chiếu mục V, câu b.</p>
-<table class="tl-table">
-<thead>
-<tr><th>Hạt</th><th>Khối lượng (u)</th><th>Sai số (±u)</th></tr>
-</thead>
-<tbody>
-<tr><td>${}^{235}_{92}\text{U}$</td><td>235,0439</td><td>0,0002</td></tr>
-<tr><td>${}^{1}_{0}\text{n}$</td><td>1,0087</td><td>0,0001</td></tr>
-<tr><td>${}^{144}_{56}\text{Ba}$</td><td>143,9230</td><td>0,0003</td></tr>
-<tr><td>${}^{89}_{36}\text{Kr}$</td><td>88,9176</td><td>0,0003</td></tr>
-</tbody>
-</table>
-<details class="tl-details tl-more">
-<summary>🤏 Câu hỏi sai số: làm tròn khối lượng tới 1–2 chữ số sau dấu phẩy thì $W$ lệch về phía nào?</summary>
-<p>Tổng trước và sau đều cỡ $236\ \text{u}$ mà chỉ chênh $0{,}1859\ \text{u}$: $\Delta m$ là hiệu hai số gần bằng nhau, nên lệch nhỏ ở từng khối lượng thành lệch lớn ở $\Delta m$ và ở $W$.<br>Làm tròn tới 2 chữ số: $W \approx 167{,}7\ \text{MeV}$ — <em>nhỏ hơn</em> giá trị $173{,}2\ \text{MeV}$ khoảng 3%.<br>Làm tròn tới 1 chữ số: $W \approx 186{,}3\ \text{MeV}$ — <em>lớn hơn</em> khoảng 8%.<br>Làm tròn tới số nguyên: $W = 0$ — mất hẳn kết quả.<br><strong>Cách giảm:</strong> giữ đủ 4 chữ số sau dấu phẩy như bảng, chỉ làm tròn $W$ ở bước cuối. Sai số của bảng cộng dồn vẫn cỡ $1\ \text{MeV}$ nên ghi $W \approx 173 \pm 1\ \text{MeV}$ là vừa.</p>
-</details>
-</div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -1638,45 +1868,56 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>3. Phân hạch: hạt nhân nặng vỡ ra</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Phản ứng hạt nhân bảo toàn những gì? Viết hệ thức năng lượng; khi nào toả, khi nào thu?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4, 1·5 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Phản ứng hạt nhân: tự phát hoặc kích thích; bảo toàn điện tích, số nuclôn, năng lượng toàn phần, động lượng — <em>không</em> bảo toàn khối lượng nghỉ.</li>
+<li>$A_1 + A_2 = A_3 + A_4$; $Z_1 + Z_2 = Z_3 + Z_4$.</li>
+<li>$W = (m_A + m_B - m_C - m_D)c^2$: khối lượng nghỉ giảm thì $W \gt 0$, toả; tăng thì $W \lt 0$, thu.</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Nơtron chậm làm vỡ urani</strong></p>
+<h4 data-tap="2.1">3. Phân hạch: hạt nhân nặng vỡ ra</h4>
+
+<p><strong>🔑 Neutron chậm làm vỡ uranium</strong></p>
 
 <ul>
-<li><strong>Phản ứng phân hạch</strong>: hạt nhân rất nặng hấp thụ nơtron rồi vỡ thành hai hạt nhân nhẹ hơn.</li>
-<li>Ví dụ: ${}^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \to {}^{144}_{56}\text{Ba} + {}^{89}_{36}\text{Kr} + 3\,{}^{1}_{0}\text{n}$, toả cỡ $173\ \text{MeV}$.</li>
-<li>Mỗi phân hạch nhả 2–3 nơtron và tia $\gamma$; toả vì hai mảnh vỡ bền hơn: năng lượng liên kết riêng tăng nên tổng khối lượng nghỉ giảm.</li>
-<li>1 g U-235 toả cỡ $7\cdot10^{10}\ \text{J}$, bằng đốt chừng 2,6 tấn than.</li>
+<li><strong>Phản ứng phân hạch</strong>: hạt nhân rất nặng hấp thụ neutron rồi vỡ thành hai hạt nhân nhẹ hơn.</li>
+<li>Mỗi phân hạch U-235 toả trung bình cỡ $200$ MeV (tính cả năng lượng hai mảnh phân rã về sau).</li>
+<li>Mỗi phân hạch nhả 2–3 neutron và tia $\gamma$; toả vì hai mảnh vỡ bền hơn: năng lượng liên kết riêng tăng nên tổng khối lượng nghỉ giảm.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-phan-hach-nhiet-hach/hinh-phan-hach-4-buoc-d2.webp" alt="Bốn bước phân hạch: nơtron đến gần hạt nhân nặng, hạt nhân biến dạng thắt ở giữa, tách thành hai mảnh mang điện dương đẩy nhau, rồi hai mảnh vỡ bay ra cùng nơtron mới" loading="lazy" width="661" height="1000"><figcaption>Hình 2. Phân hạch: hạt nhân thắt giữa rồi vỡ thành hai mảnh (FF).</figcaption></figure>
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-phan-hach-nhiet-hach/hinh-phan-hach-4-buoc-d2.webp" alt="Bốn bước phân hạch: neutron đến gần hạt nhân nặng, hạt nhân biến dạng thắt ở giữa, tách thành hai mảnh mang điện dương đẩy nhau, rồi hai mảnh vỡ bay ra cùng neutron mới" loading="lazy" width="661" height="1000"><figcaption>Hình 2. Phân hạch: hạt nhân thắt giữa rồi vỡ thành hai mảnh (FF).</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h2">Hình: OpenStax, College Physics 2e, Hình 32.21 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Phân hạch U-235 toả năng lượng vì:</p>
-<p>⚠ Nơtron bị hấp thụ chỉ mồi phản ứng, không phải nguồn năng lượng.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl17-q3" id="tl17-q3a"><label for="tl17-q3a" class="tl-opt tl-ok">A. Tổng khối lượng nghỉ sau phản ứng nhỏ hơn trước</label>
-<input type="radio" name="tl17-q3" id="tl17-q3b"><label for="tl17-q3b" class="tl-opt tl-no">B. Nơtron bị hấp thụ, thành nhiệt</label>
-<input type="radio" name="tl17-q3" id="tl17-q3c"><label for="tl17-q3c" class="tl-opt tl-no">C. Hai hạt nhân urani kết hợp lại</label>
-<input type="radio" name="tl17-q3" id="tl17-q3d"><label for="tl17-q3d" class="tl-opt tl-no">D. Êlectron chuyển mức, phát sáng</label>
+<input type="radio" name="tl17-q3" id="tl17-q3b"><label for="tl17-q3b" class="tl-opt tl-no">B. Neutron bắn vào bị hấp thụ, động năng của nó thành nhiệt</label>
+<input type="radio" name="tl17-q3" id="tl17-q3c"><label for="tl17-q3c" class="tl-opt tl-no">C. Hai hạt nhân uranium kết hợp lại thành hạt nhân nặng hơn</label>
+<input type="radio" name="tl17-q3" id="tl17-q3d"><label for="tl17-q3d" class="tl-opt tl-no">D. Electron của nguyên tử uranium chuyển mức, phát sáng</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Năng lượng lấy từ phần khối lượng nghỉ hụt của cả phản ứng.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Năng lượng bằng phần <em>hụt khối của cả phản ứng</em>.<br>B: nơtron chậm chỉ mồi phản ứng, động năng của nó rất nhỏ.<br>C: hạt nhân kết hợp lại là chiều ngược với phân hạch.<br>D: chuyển mức êlectron chỉ cỡ eV, quá nhỏ so với cỡ MeV.<br>Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Năng lượng bằng phần <em>hụt khối của cả phản ứng</em>.<br>B: neutron bị hấp thụ chỉ mồi phản ứng, không phải nguồn năng lượng — động năng của neutron chậm rất nhỏ.<br>C: hạt nhân kết hợp lại là chiều ngược với phân hạch.<br>D: chuyển mức electron chỉ cỡ eV, quá nhỏ so với cỡ MeV.<br>Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>4. Phản ứng dây chuyền và hệ số nhân nơtron</h4>
+<h4 data-tap="2.2">4. Phản ứng dây chuyền và hệ số nhân neutron</h4>
 
-<p><strong>🔑 Mỗi nơtron sinh thêm vài nơtron</strong></p>
+<p><strong>🔑 Mỗi neutron sinh thêm vài neutron</strong></p>
 
 <ul>
-<li><strong>Phản ứng dây chuyền</strong>: nơtron mới lại mồi phân hạch tiếp theo.</li>
-<li><strong>Hệ số nhân</strong> $k$ = nơtron thế hệ sau chia thế hệ trước.</li>
+<li><strong>Phản ứng dây chuyền</strong>: neutron mới lại mồi phân hạch tiếp theo.</li>
+<li><strong>Hệ số nhân</strong> $k$ = neutron thế hệ sau chia thế hệ trước.</li>
 </ul>
 
 <div class="tl-fx">
-<p class="tl-fx-name">Hệ số nhân nơtron</p>
+<p class="tl-fx-name">Hệ số nhân neutron</p>
 <p>$$k = \dfrac{N_{\mathrm{sau}}}{N_{\mathrm{truoc}}}$$</p>
 <p class="tl-fx-cond">Tắt dần</p>
 <p>$$k \lt 1$$</p>
@@ -1685,9 +1926,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-fx-cond">Tăng nhanh</p>
 <p>$$k \gt 1$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$k$</span><span>hệ số nhân nơtron (không có đơn vị)</span></li>
-<li><span class="tl-sym">$N_{\mathrm{truoc}}$</span><span>số nơtron của một thế hệ (nơtron)</span></li>
-<li><span class="tl-sym">$N_{\mathrm{sau}}$</span><span>số nơtron của thế hệ kế tiếp (nơtron)</span></li>
+<li><span class="tl-sym">$k$</span><span>hệ số nhân neutron</span></li>
+<li><span class="tl-sym">$N_{\mathrm{truoc}}$</span><span>số neutron của một thế hệ (neutron)</span></li>
+<li><span class="tl-sym">$N_{\mathrm{sau}}$</span><span>số neutron của thế hệ kế tiếp (neutron)</span></li>
 </ul>
 </div>
 
@@ -1695,15 +1936,15 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><strong>Khối lượng tới hạn</strong>: lượng nhiên liệu tối thiểu để giữ $k \ge 1$.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 298" role="img" aria-label="Đồ thị số nơtron theo thế hệ, cùng xuất phát 4 nơtron: k bằng 1,5 tăng 4, 6, 9; k bằng 1 giữ 4; k bằng 0,5 giảm 4, 2, 1"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Số nơtron theo từng thế hệ</text><line x1="60" y1="220" x2="300" y2="220" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="60" y1="220" x2="60" y2="56" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="60" y1="56" x2="60" y2="48" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M55.5,55.8 L60.0,48.0 L64.5,55.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="300" y1="220" x2="306" y2="220" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M298.2,215.5 L306.0,220.0 L298.2,224.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="70" y="54" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">số nơtron</text><line x1="56" y1="188" x2="60" y2="188" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="188" x2="290" y2="188" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="193" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">2</text><line x1="56" y1="156" x2="60" y2="156" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="156" x2="290" y2="156" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="161" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">4</text><line x1="56" y1="124" x2="60" y2="124" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="124" x2="290" y2="124" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="129" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">6</text><line x1="56" y1="92" x2="60" y2="92" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="92" x2="290" y2="92" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="97" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">8</text><text x="50" y="225" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">0</text><line x1="110" y1="220" x2="110" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="110" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">1</text><line x1="200" y1="220" x2="200" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="200" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">2</text><line x1="290" y1="220" x2="290" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="290" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">3</text><text x="316" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">thế hệ</text><polyline fill="none" stroke="#f87171" stroke-width="2.6" points="110,156 200,124 290,76"/><circle cx="110" cy="156" r="4" fill="#f87171"/><circle cx="200" cy="124" r="4" fill="#f87171"/><circle cx="290" cy="76" r="4" fill="#f87171"/><polyline fill="none" stroke="#34d399" stroke-width="2.6" points="110,156 200,156 290,156"/><circle cx="110" cy="156" r="4" fill="#34d399"/><circle cx="200" cy="156" r="4" fill="#34d399"/><circle cx="290" cy="156" r="4" fill="#34d399"/><polyline fill="none" stroke="#38bdf8" stroke-width="2.6" points="110,156 200,188 290,204"/><circle cx="110" cy="156" r="4" fill="#38bdf8"/><circle cx="200" cy="188" r="4" fill="#38bdf8"/><circle cx="290" cy="204" r="4" fill="#38bdf8"/><circle cx="110" cy="156" r="4.5" fill="currentColor"/><text x="316" y="81" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">k = 1,5</text><text x="316" y="99" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">tăng nhanh</text><text x="316" y="152" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">k = 1</text><text x="316" y="170" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">giữ nguyên</text><text x="316" y="196" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">k = 0,5</text><text x="316" y="214" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">tắt dần</text><text x="14" y="268" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Mỗi chấm: số nơtron của một thế hệ.</text><text x="14" y="288" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">k = số nơtron thế hệ sau ÷ thế hệ trước.</text></svg><figcaption>Hình 3. Số nơtron theo từng thế hệ: ba kiểu phát triển.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 298" role="img" aria-label="Đồ thị số neutron theo thế hệ, cùng xuất phát 4 neutron: k bằng 1,5 tăng 4, 6, 9; k bằng 1 giữ 4; k bằng 0,5 giảm 4, 2, 1"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Số neutron theo từng thế hệ</text><line x1="60" y1="220" x2="300" y2="220" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="60" y1="220" x2="60" y2="56" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="60" y1="56" x2="60" y2="48" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M55.5,55.8 L60.0,48.0 L64.5,55.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="300" y1="220" x2="306" y2="220" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M298.2,215.5 L306.0,220.0 L298.2,224.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="70" y="54" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">số neutron</text><line x1="56" y1="188" x2="60" y2="188" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="188" x2="290" y2="188" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="193" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">2</text><line x1="56" y1="156" x2="60" y2="156" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="156" x2="290" y2="156" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="161" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">4</text><line x1="56" y1="124" x2="60" y2="124" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="124" x2="290" y2="124" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="129" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">6</text><line x1="56" y1="92" x2="60" y2="92" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="60" y1="92" x2="290" y2="92" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.25"/><text x="50" y="97" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">8</text><text x="50" y="225" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">0</text><line x1="110" y1="220" x2="110" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="110" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">1</text><line x1="200" y1="220" x2="200" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="200" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">2</text><line x1="290" y1="220" x2="290" y2="224" stroke="currentColor" stroke-width="1.6" opacity="1"/><text x="290" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">3</text><text x="316" y="241" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">thế hệ</text><polyline fill="none" stroke="#f87171" stroke-width="2.6" points="110,156 200,124 290,76"/><circle cx="110" cy="156" r="4" fill="#f87171"/><circle cx="200" cy="124" r="4" fill="#f87171"/><circle cx="290" cy="76" r="4" fill="#f87171"/><polyline fill="none" stroke="#34d399" stroke-width="2.6" points="110,156 200,156 290,156"/><circle cx="110" cy="156" r="4" fill="#34d399"/><circle cx="200" cy="156" r="4" fill="#34d399"/><circle cx="290" cy="156" r="4" fill="#34d399"/><polyline fill="none" stroke="#38bdf8" stroke-width="2.6" points="110,156 200,188 290,204"/><circle cx="110" cy="156" r="4" fill="#38bdf8"/><circle cx="200" cy="188" r="4" fill="#38bdf8"/><circle cx="290" cy="204" r="4" fill="#38bdf8"/><circle cx="110" cy="156" r="4.5" fill="currentColor"/><text x="316" y="81" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">k = 1,5</text><text x="316" y="99" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">tăng nhanh</text><text x="316" y="152" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">k = 1</text><text x="316" y="170" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">giữ nguyên</text><text x="316" y="196" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">k = 0,5</text><text x="316" y="214" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">tắt dần</text><text x="14" y="268" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Mỗi chấm: số neutron của một thế hệ.</text><text x="14" y="288" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">k = số neutron thế hệ sau ÷ thế hệ trước.</text></svg><figcaption>Hình 3. Số neutron theo từng thế hệ: ba kiểu phát triển.</figcaption></figure>
 
 <details class="tl-details" data-exp="tn-l12-phanbach-01">
 <summary>🔬 Bấm xem: bàn ghim — mô hình phản ứng dây chuyền</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> cắm 49 ghim thành lưới, thả bi thép từ độ cao cố định và đếm ghim đổ, lặp với ba khoảng cách.</li>
 <li><strong>Quan sát:</strong> ghim càng sát nhau, số ghim đổ càng nhiều (bảng dưới).</li>
-<li><strong>Rút ra:</strong> mỗi ghim đổ làm đổ ghim bên cạnh như nơtron mồi phân hạch tiếp theo; ghim càng sát thì "hệ số nhân" của mô hình càng lớn.</li>
-<li><strong>Chưa nói được gì:</strong> mô hình không có nơtron, không có khối lượng tới hạn thật và không toả năng lượng hạt nhân; nó chỉ bắt chước cách dây chuyền lan, kết luận ở mức định tính.</li>
+<li><strong>Rút ra:</strong> mỗi ghim đổ làm đổ ghim bên cạnh như neutron mồi phân hạch tiếp theo; ghim càng sát thì "hệ số nhân" của mô hình càng lớn.</li>
+<li><strong>Chưa nói được gì:</strong> mô hình không có neutron, không có khối lượng tới hạn thật và không toả năng lượng hạt nhân; nó chỉ bắt chước cách dây chuyền lan, kết luận ở mức định tính.</li>
 </ol>
 <p><em>Số liệu minh hoạ từ mô hình, không phải đo thật.</em></p>
 <table class="tl-table">
@@ -1730,24 +1971,36 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl17-q4-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl17-q4-conf" value="khong"> Không&nbsp;chắc</label></p>
 <p><strong>Câu 4.</strong> Về mô hình bàn ghim, phát biểu nào <strong>sai</strong>?</p>
-<p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl17-q4" id="tl17-q4a"><label for="tl17-q4a" class="tl-opt tl-no">A. Ghim cắm càng sát, số ghim đổ càng nhiều</label>
 <input type="radio" name="tl17-q4" id="tl17-q4b"><label for="tl17-q4b" class="tl-opt tl-no">B. Ghim cắm sát hơn giống $k$ lớn hơn: khi $k \gt 1$ thì dây chuyền lan rộng dần</label>
-<input type="radio" name="tl17-q4" id="tl17-q4c"><label for="tl17-q4c" class="tl-opt tl-no">C. Ghim đổ làm đổ ghim bên cạnh, như nơtron mồi phân hạch tiếp theo</label>
-<input type="radio" name="tl17-q4" id="tl17-q4d"><label for="tl17-q4d" class="tl-opt tl-ok">D. Từ bàn ghim tìm được khối lượng tới hạn của urani</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý D sai.</strong> Bàn ghim không có nơtron, không có urani nên không cho con số nào về khối lượng tới hạn thật — đó là giới hạn của mô hình. A là hiện tượng (xem bảng trong mục bàn ghim ở trên: 2 cm đổ nhiều nhất), B là kết luận nối mô hình với $k$, C là cơ chế; cả ba đúng. Nhớ thêm: $k$ so với 1, không so với 2 — lò có $k = 1{,}002$ thì số nơtron vẫn tăng dần.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ý em chọn là phát biểu đúng.<br>A (hiện tượng): đúng, bảng trong mục bàn ghim ở trên cho ghim càng sát càng đổ nhiều.<br>B (kết luận): đúng, ghim sát hơn giống $k$ lớn hơn; $k$ so với 1, không so với 2, nên lò có $k = 1{,}002$ thì số nơtron vẫn tăng dần.<br>C (cơ chế): đúng, đó chính là cách mô hình bắt chước nơtron sinh thêm nơtron.<br>Tìm ý nói vượt quá điều một mô hình bằng ghim làm được (giới hạn). Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<input type="radio" name="tl17-q4" id="tl17-q4c"><label for="tl17-q4c" class="tl-opt tl-no">C. Ghim đổ làm đổ ghim bên cạnh, như neutron mồi phân hạch tiếp theo</label>
+<input type="radio" name="tl17-q4" id="tl17-q4d"><label for="tl17-q4d" class="tl-opt tl-ok">D. Từ bàn ghim tìm được khối lượng tới hạn của uranium</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý D sai.</strong> Bàn ghim không có neutron, không có uranium nên không cho con số nào về khối lượng tới hạn thật — đó là giới hạn của mô hình. A là hiện tượng (xem bảng trong mục bàn ghim ở trên: 2 cm đổ nhiều nhất), B là kết luận nối mô hình với $k$, C là cơ chế; cả ba đúng. Nhớ thêm: $k$ so với 1, không so với 2 — lò có $k = 1{,}002$ thì số neutron vẫn tăng dần.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ý em chọn là phát biểu đúng. Soát theo khung hiện tượng – kết luận – cơ chế – giới hạn.<br>A (hiện tượng): đúng, bảng trong mục bàn ghim ở trên cho ghim càng sát càng đổ nhiều.<br>B (kết luận): đúng, ghim sát hơn giống $k$ lớn hơn; $k$ so với 1, không so với 2, nên lò có $k = 1{,}002$ thì số neutron vẫn tăng dần.<br>C (cơ chế): đúng, đó chính là cách mô hình bắt chước neutron sinh thêm neutron.<br>Tìm ý nói vượt quá điều một mô hình bằng ghim làm được (giới hạn). Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
-<h4>5. Lò phản ứng và nhà máy điện hạt nhân</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Phân hạch là gì, vì sao toả năng lượng? Hệ số nhân $k$ có ý nghĩa gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1, 2·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Phân hạch: hạt nhân rất nặng hấp thụ neutron chậm, vỡ thành 2 mảnh, nhả 2–3 neutron và tia $\gamma$; một phân hạch U-235 cỡ $200$ MeV.</li>
+<li>Toả vì hai mảnh bền hơn: $E_{lkr}$ tăng, tổng khối lượng nghỉ giảm.</li>
+<li>$k$ = neutron thế hệ sau / thế hệ trước: $k \lt 1$ tắt dần, $k = 1$ tự duy trì, $k \gt 1$ tăng nhanh.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.3">5. Lò phản ứng và nhà máy điện hạt nhân</h4>
 
 <p><strong>🔑 Giữ $k = 1$ bằng thanh điều khiển</strong></p>
 
 <ul>
-<li><strong>Thanh nhiên liệu</strong>: urani đã làm giàu (tăng tỉ lệ U-235 lên vài phần trăm), ngâm trong chất tải nhiệt.</li>
-<li><strong>Thanh điều khiển</strong> (bo, cađimi) hấp thụ nơtron mạnh: đẩy vào thì $k$ giảm, kéo ra thì $k$ tăng.</li>
+<li><strong>Thanh nhiên liệu</strong>: uranium đã làm giàu (tăng tỉ lệ U-235 lên vài phần trăm), ngâm trong chất tải nhiệt.</li>
+<li><strong>Thanh điều khiển</strong> (bo, cađimi) hấp thụ neutron mạnh: đẩy vào thì $k$ giảm, kéo ra thì $k$ tăng.</li>
 <li><strong>Chất tải nhiệt</strong> mang nhiệt sang bộ trao đổi nhiệt để đun nước thành hơi.</li>
 <li><strong>Tua bin và máy phát điện</strong> biến nhiệt thành điện (Hình 1).</li>
 </ul>
@@ -1756,67 +2009,85 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <details class="tl-details" data-exp="tn-l12-phanbach-02">
 <summary>🔬 Bấm xem: chèn tấm chắn vào bàn ghim — mô hình thanh điều khiển</summary>
-<p><strong>Làm:</strong> giữ khoảng cách 2 cm, đặt tấm bìa che 0%, 30% rồi 60% lưới, thả bi và đếm ghim đổ. <strong>Quan sát:</strong> số ghim đổ tụt nhanh. <strong>Rút ra:</strong> vật cản "nuốt" ghim đang lan ra như thanh điều khiển hấp thụ nơtron — đẩy thanh vào sâu là hạ $k$ xuống dưới 1 để tắt lò.</p>
+<p><strong>Làm:</strong> giữ khoảng cách 2 cm, đặt tấm bìa che 0%, 30% rồi 60% lưới, thả bi và đếm ghim đổ. <strong>Quan sát:</strong> số ghim đổ tụt nhanh. <strong>Rút ra:</strong> vật cản "nuốt" ghim đang lan ra như thanh điều khiển hấp thụ neutron — đẩy thanh vào sâu là hạ $k$ xuống dưới 1 để tắt lò.</p>
 </details>
+<!--video:tn-l12-phanbach-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-phanbach-02&quot;,&quot;ten&quot;:&quot;Che dần bàn ghim: dây chuyền thay đổi thế nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-phanbach-02-20261126.mp4&quot;,&quot;tong_giay&quot;:45.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Thanh điều khiển làm phản ứng dây chuyền yếu đi vì nó lấy bớt neutron đang lan truyền (giảm hệ số nhân k), không phải vì làm nguội lò.&quot;,&quot;kiem&quot;:&quot;Che bớt lưới, số ghim đổ ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.2,&quot;chu&quot;:&quot;Bìa che 3/10 rồi 6/10 lưới ghim. Số ghim đổ thay đổi ra sao?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.2,&quot;chu&quot;:&quot;Bàn ghim 7 × 7 cách 2 cm; bìa che bớt lưới.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:13.2,&quot;chu&quot;:&quot;Không che: 36 · 34 · 37 ghim. Che 3/10: 12 · 10 · 11. Che 6/10: 4 · 5 · 3.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:20.4,&quot;chu&quot;:&quot;Bìa lấy đi các ghim đang lan: k giảm từ ≈ 1,6 xuống ≈ 0,6, dây chuyền tắt sớm. Bìa đóng vai thanh điều khiển.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:31.6,&quot;chu&quot;:&quot;Thanh hấp thụ neutron chứ không làm nguội lò. Bàn ghim chỉ định tính, không cho k thật của lò.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9,&quot;cau_hoi&quot;:&quot;Lấy bìa che 30 % rồi 60 % lưới ghim. Số ghim đổ sẽ:&quot;,&quot;chon&quot;:[&quot;A. Giảm theo đúng tỉ lệ phần bị che&quot;,&quot;B. Gần như không đổi cho tới khi che kín&quot;,&quot;C. Giảm mạnh, có mức che làm dây chuyền tắt sớm&quot;,&quot;D. Tăng lên vì bi chỉ rơi vào phần còn hở&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Mỗi ghim bị che không chỉ mất đi một mà còn cắt mọi nhánh lan tiếp từ nó, nên k tụt dưới 1 và dây chuyền tắt sớm.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử nghĩ: ghim bị che còn kích được những ghim phía sau nó không?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:39,&quot;cau_hoi&quot;:&quot;Làm lại với ghim cách 3 cm (chưa che đã k ≈ 1), rồi che 30 % lưới. Dây chuyền sẽ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Lan rộng hơn lúc chưa che&quot;,&quot;B. Vẫn giữ, không lan thêm&quot;,&quot;C. Tắt dần sau vài thế hệ&quot;,&quot;D. Đổ hết cả 49 ghim&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Bìa chỉ lấy bớt ghim đang lan, không thể làm dây chuyền mạnh hơn lúc chưa che.&quot;,&quot;Chưa che đã k ≈ 1; che thêm lấy bớt ghim đang lan nên k tụt dưới 1, không giữ được.&quot;,&quot;3 cm chưa che đã k ≈ 1; che 30 % làm k &lt; 1 nên mỗi thế hệ ít ghim đổ hơn và dây chuyền tắt dần.&quot;,&quot;Ngay cả 2 cm không che cũng chỉ đổ khoảng 36/49 ghim; ghim thưa hơn lại bị che thì càng ít đổ.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-phanbach-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Bàn ghim và tấm bìa che lưới</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-phanbach-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-phanbach-02-20261126.webp" controls preload="none" playsinline title="Bàn ghim và tấm bìa che lưới" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Che nhiều hơn thì số ghim đổ thay đổi thế nào?</p>
+</div>
+
 
 <details class="tl-details tl-more">
 <summary>🤔 Nghĩ tiếp: nếu rút hết thanh điều khiển ra khỏi lò thì sao?</summary>
-<p>Không còn gì hấp thụ nơtron nên $k$ vượt trên 1: số nơtron, công suất và nhiệt độ tăng vọt. Trong lò thật, thanh điều khiển tự động đẩy vào khi công suất vượt ngưỡng.</p>
+<p>Không còn gì hấp thụ neutron nên $k$ vượt trên 1: số neutron, công suất và nhiệt độ tăng vọt. Trong lò thật, thanh điều khiển tự động đẩy vào khi công suất vượt ngưỡng.</p>
 </details>
 
-<h4>6. Nhiệt hạch: hạt nhân nhẹ kết hợp lại</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Thanh điều khiển giữ $k = 1$ thế nào? Nhiệt từ lò tới tua bin ra sao?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Thanh điều khiển (bo, cađimi) hấp thụ neutron: đẩy vào thì $k$ giảm, kéo ra thì $k$ tăng.</li>
+<li>Giữ $k = 1$ để công suất không đổi; chất tải nhiệt mang nhiệt sang bộ trao đổi nhiệt, đun nước thành hơi quay tua bin.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.4">6. Nhiệt hạch: hạt nhân nhẹ kết hợp lại</h4>
 
 <p><strong>🔑 Nhiệt độ cực cao · Mật độ lớn · Đủ lâu</strong></p>
 
 <ul>
 <li><strong>Phản ứng nhiệt hạch</strong>: các hạt nhân rất nhẹ kết hợp thành hạt nhân nặng hơn.</li>
 <li>Ví dụ: ${}^{2}_{1}\text{H} + {}^{3}_{1}\text{H} \to {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n}$, toả cỡ $17{,}6\ \text{MeV}$.</li>
-<li><strong>Điều kiện</strong> (với lò trên Trái Đất): $10^8$–$10^9\ \text{K}$, mật độ đủ lớn, duy trì đủ lâu — hạt nhân cùng dấu đẩy nhau. Trong Mặt trời: $4\,{}^{1}_{1}\text{H} \to {}^{4}_{2}\text{He} + 2\,\text{e}^{+} + 2\nu$, toả $26{,}7\ \text{MeV}$.<br>$\text{e}^{+}$: pôzitron, điện tích $+1$.<br>$\nu$: nơtrinô, không mang điện.</li>
+<li><strong>Điều kiện</strong> (với lò trên Trái Đất): $10^8$–$10^9\ \text{K}$, mật độ đủ lớn, duy trì đủ lâu — hạt nhân cùng dấu đẩy nhau. Trong Mặt trời: $4\,{}^{1}_{1}\text{H} \to {}^{4}_{2}\text{He} + 2\,\text{e}^{+} + 2\nu$, toả $26{,}7\ \text{MeV}$.<br>$\text{e}^{+}$: positron, điện tích $+1$.<br>$\nu$: neutrino, không mang điện.</li>
 <li>Trên Trái Đất chưa phát điện bằng nhiệt hạch; JET, ITER giam plasma (khí đã ion hoá) bằng từ trường.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 212" role="img" aria-label="a) Bốn prôtôn kết hợp thành hạt nhân heli gồm 2 prôtôn và 2 nơtron, phát ra 2 pôzitron và 2 nơtrinô, toả 26,7 MeV. b) Mặt trời: lõi khoảng 15 triệu K, lực hấp dẫn ép khối khí vào lõi"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">a) Phản ứng nhiệt hạch</text><circle cx="24" cy="84" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="24" y="89" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="50" cy="84" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="50" y="89" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="24" cy="110" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="24" y="115" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="50" cy="110" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="50" y="115" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><line x1="68" y1="97" x2="108" y2="97" stroke="#f87171" stroke-width="2.4"/><path d="M99.2,91.9 L108.0,97.0 L99.2,102.1" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="88" y="62" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">kết hợp</text><circle cx="146" cy="97" r="31" fill="rgba(52,211,153,.12)" stroke="#34d399" stroke-width="2"/><circle cx="134" cy="85" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="134" y="90" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="158" cy="85" r="11" fill="rgba(148,163,184,.25)" stroke="#94a3b8" stroke-width="1.8"/><text x="158" y="90" fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">n</text><circle cx="134" cy="109" r="11" fill="rgba(148,163,184,.25)" stroke="#94a3b8" stroke-width="1.8"/><text x="134" y="114" fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">n</text><circle cx="158" cy="109" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="158" y="114" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><text x="146" y="150" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">He-4 = 2p + 2n</text><line x1="179" y1="84" x2="198" y2="70" stroke="#38bdf8" stroke-width="2.2"/><path d="M188.6,71.1 L198.0,70.0 L194.2,78.7" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="202" y="74" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">2e<tspan baseline-shift="super" font-size="11">+</tspan></text><line x1="179" y1="110" x2="198" y2="124" stroke="#38bdf8" stroke-width="2.2"/><path d="M194.2,115.3 L198.0,124.0 L188.6,122.9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="202" y="130" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">2 nơtrinô</text><text x="14" y="182" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">toả 26,7 MeV</text><text x="14" y="202" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">điện tích: 4 = 2 (He) + 2 (e⁺)</text><text x="366" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="middle">b) Mặt trời</text><circle cx="366" cy="100" r="42" fill="rgba(251,146,60,.16)" stroke="#fb923c" stroke-width="2"/><line x1="409.4" y1="118.0" x2="417.7" y2="121.4" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="384.0" y1="143.4" x2="387.4" y2="151.7" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="348.0" y1="143.4" x2="344.6" y2="151.7" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="322.6" y1="118.0" x2="314.3" y2="121.4" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="322.6" y1="82.0" x2="314.3" y2="78.6" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="348.0" y1="56.6" x2="344.6" y2="48.3" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="384.0" y1="56.6" x2="387.4" y2="48.3" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="409.4" y1="82.0" x2="417.7" y2="78.6" stroke="#fb923c" stroke-width="2.4" opacity="1"/><circle cx="366" cy="100" r="16" fill="rgba(251,146,60,.40)" stroke="#fb923c" stroke-width="1.8"/><text x="366" y="105" fill="currentColor" font-size="13" font-weight="700" text-anchor="middle">lõi</text><line x1="393.6" y1="127.6" x2="380.8" y2="114.8" stroke="#f87171" stroke-width="2.2"/><path d="M383.3,124.0 L380.8,114.8 L390.0,117.3" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="338.4" y1="127.6" x2="351.2" y2="114.8" stroke="#f87171" stroke-width="2.2"/><path d="M342.0,117.3 L351.2,114.8 L348.7,124.0" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="338.4" y1="72.4" x2="351.2" y2="85.2" stroke="#f87171" stroke-width="2.2"/><path d="M348.7,76.0 L351.2,85.2 L342.0,82.7" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="393.6" y1="72.4" x2="380.8" y2="85.2" stroke="#f87171" stroke-width="2.2"/><path d="M390.0,82.7 L380.8,85.2 L383.3,76.0" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="366" y="182" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">lõi ~15 triệu K</text><text x="366" y="202" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">hấp dẫn ép vào lõi</text></svg><figcaption>Hình 4. Nhiệt hạch: hạt nhân nhẹ kết hợp lại; Mặt trời là lò tự nhiên.</figcaption></figure>
-
-<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-phanbach-03">
-<p class="tl-label">🌞 Ví dụ: Mặt trời là lò nhiệt hạch tự nhiên</p>
-<p>Lõi Mặt trời chỉ cỡ $1{,}5\cdot10^7\ \text{K}$, thấp hơn điều kiện $10^8\ \text{K}$ của con người. Nó vẫn cháy được nhờ mật độ lõi cực lớn và lực hấp dẫn giam khối khí hàng tỉ năm.</p>
-</div>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 212" role="img" aria-label="a) Bốn proton kết hợp thành hạt nhân heli gồm 2 proton và 2 neutron, phát ra 2 positron và 2 neutrino, toả 26,7 MeV. b) Mặt trời: lõi khoảng 15 triệu K, lực hấp dẫn ép khối khí vào lõi"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">a) Phản ứng nhiệt hạch</text><circle cx="24" cy="84" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="24" y="89" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="50" cy="84" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="50" y="89" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="24" cy="110" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="24" y="115" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="50" cy="110" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="50" y="115" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><line x1="68" y1="97" x2="108" y2="97" stroke="#f87171" stroke-width="2.4"/><path d="M99.2,91.9 L108.0,97.0 L99.2,102.1" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="88" y="62" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">kết hợp</text><circle cx="146" cy="97" r="31" fill="rgba(52,211,153,.12)" stroke="#34d399" stroke-width="2"/><circle cx="134" cy="85" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="134" y="90" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><circle cx="158" cy="85" r="11" fill="rgba(148,163,184,.25)" stroke="#94a3b8" stroke-width="1.8"/><text x="158" y="90" fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">n</text><circle cx="134" cy="109" r="11" fill="rgba(148,163,184,.25)" stroke="#94a3b8" stroke-width="1.8"/><text x="134" y="114" fill="#94a3b8" font-size="13" font-weight="700" text-anchor="middle">n</text><circle cx="158" cy="109" r="11" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="1.8"/><text x="158" y="114" fill="#38bdf8" font-size="13" font-weight="700" text-anchor="middle">p</text><text x="146" y="150" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">He-4 = 2p + 2n</text><line x1="179" y1="84" x2="198" y2="70" stroke="#38bdf8" stroke-width="2.2"/><path d="M188.6,71.1 L198.0,70.0 L194.2,78.7" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="202" y="74" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">2e<tspan baseline-shift="super" font-size="11">+</tspan></text><line x1="179" y1="110" x2="198" y2="124" stroke="#38bdf8" stroke-width="2.2"/><path d="M194.2,115.3 L198.0,124.0 L188.6,122.9" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="202" y="130" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">2 neutrino</text><text x="14" y="182" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">toả 26,7 MeV</text><text x="14" y="202" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">điện tích: 4 = 2 (He) + 2 (e⁺)</text><text x="366" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="middle">b) Mặt trời</text><circle cx="366" cy="100" r="42" fill="rgba(251,146,60,.16)" stroke="#fb923c" stroke-width="2"/><line x1="409.4" y1="118.0" x2="417.7" y2="121.4" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="384.0" y1="143.4" x2="387.4" y2="151.7" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="348.0" y1="143.4" x2="344.6" y2="151.7" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="322.6" y1="118.0" x2="314.3" y2="121.4" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="322.6" y1="82.0" x2="314.3" y2="78.6" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="348.0" y1="56.6" x2="344.6" y2="48.3" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="384.0" y1="56.6" x2="387.4" y2="48.3" stroke="#fb923c" stroke-width="2.4" opacity="1"/><line x1="409.4" y1="82.0" x2="417.7" y2="78.6" stroke="#fb923c" stroke-width="2.4" opacity="1"/><circle cx="366" cy="100" r="16" fill="rgba(251,146,60,.40)" stroke="#fb923c" stroke-width="1.8"/><text x="366" y="105" fill="currentColor" font-size="13" font-weight="700" text-anchor="middle">lõi</text><line x1="393.6" y1="127.6" x2="380.8" y2="114.8" stroke="#f87171" stroke-width="2.2"/><path d="M383.3,124.0 L380.8,114.8 L390.0,117.3" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="338.4" y1="127.6" x2="351.2" y2="114.8" stroke="#f87171" stroke-width="2.2"/><path d="M342.0,117.3 L351.2,114.8 L348.7,124.0" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="338.4" y1="72.4" x2="351.2" y2="85.2" stroke="#f87171" stroke-width="2.2"/><path d="M348.7,76.0 L351.2,85.2 L342.0,82.7" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="393.6" y1="72.4" x2="380.8" y2="85.2" stroke="#f87171" stroke-width="2.2"/><path d="M390.0,82.7 L380.8,85.2 L383.3,76.0" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="366" y="182" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">lõi ~15 triệu K</text><text x="366" y="202" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">hấp dẫn ép vào lõi</text></svg><figcaption>Hình 4. Nhiệt hạch: hạt nhân nhẹ kết hợp lại; Mặt trời là lò tự nhiên.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 5.</strong> Điều kiện để phản ứng nhiệt hạch xảy ra là:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl17-q6" id="tl17-q6a"><label for="tl17-q6a" class="tl-opt tl-ok">A. $10^8$–$10^9\ \text{K}$, mật độ lớn, đủ lâu</label>
-<input type="radio" name="tl17-q6" id="tl17-q6b"><label for="tl17-q6b" class="tl-opt tl-no">B. Có nơtron chậm bắn vào hạt nhẹ</label>
-<input type="radio" name="tl17-q6" id="tl17-q6c"><label for="tl17-q6c" class="tl-opt tl-no">C. Nhiệt độ phòng, áp suất thấp</label>
-<input type="radio" name="tl17-q6" id="tl17-q6d"><label for="tl17-q6d" class="tl-opt tl-no">D. Chỉ cần đặt hai hạt nhân sát nhau</label>
+<input type="radio" name="tl17-q6" id="tl17-q6a"><label for="tl17-q6a" class="tl-opt tl-no">A. Có neutron chậm bắn vào các hạt nhân nhẹ</label>
+<input type="radio" name="tl17-q6" id="tl17-q6b"><label for="tl17-q6b" class="tl-opt tl-no">B. Nhiệt độ phòng, áp suất thấp, đủ lâu</label>
+<input type="radio" name="tl17-q6" id="tl17-q6c"><label for="tl17-q6c" class="tl-opt tl-ok">C. $10^8$–$10^9\ \text{K}$, mật độ lớn, đủ lâu</label>
+<input type="radio" name="tl17-q6" id="tl17-q6d"><label for="tl17-q6d" class="tl-opt tl-no">D. Chỉ cần đặt hai hạt nhân nhẹ sát nhau</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Ba điều kiện phải đủ cùng lúc.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B: mô tả cách mồi <em>phân hạch</em>, không phải nhiệt hạch.<br>C: ở nhiệt độ phòng, hai hạt nhân không đủ động năng để thắng lực đẩy Cu-lông.<br>D: đặt sát nhau là chưa đủ — vẫn còn lực đẩy Cu-lông giữa hai hạt nhân cùng dấu.<br>Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: mô tả cách mồi <em>phân hạch</em>, không phải nhiệt hạch.<br>B: ở nhiệt độ phòng, hai hạt nhân không đủ động năng để thắng lực đẩy Cu-lông.<br>D: đặt sát nhau là chưa đủ — vẫn còn lực đẩy Cu-lông giữa hai hạt nhân cùng dấu.<br>Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h3>III. Ba cái bẫy sập nhiều nhất</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nhiệt hạch là gì? Điều kiện xảy ra và một nơi có nhiệt hạch tự nhiên?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Nhiệt hạch: hạt nhân rất nhẹ kết hợp thành hạt nhân nặng hơn (D + T → He-4 + n, cỡ $17{,}6$ MeV).</li>
+<li>Điều kiện: $10^8$–$10^9$ K, mật độ đủ lớn, duy trì đủ lâu; tự nhiên: Mặt trời và các ngôi sao.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="3.1">III. Ba cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: "U-235 tự vỡ như chất phóng xạ"</h4>
 
-<p>Phân hạch hầu như không tự xảy ra: phải có nơtron bắn vào.</p>
+<p>Phân hạch hầu như không tự xảy ra: phải có neutron bắn vào.</p>
 
-<table class="tl-table">
-<thead>
-<tr><th>Phân rã phóng xạ</th><th>Phân hạch</th></tr>
-</thead>
-<tbody>
-<tr><td>Tự phát, không cần bắn phá</td><td>Cần hấp thụ nơtron</td></tr>
-<tr><td>Không điều khiển được</td><td>Điều khiển được bằng hệ số $k$</td></tr>
-<tr><td>Phát ra tia α, β, γ</td><td>Vỡ thành hai mảnh và thêm nơtron</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Phóng xạ: tự phát · Phân hạch: cần neutron, điều khiển được</strong></p>
 </div>
 
 <details class="tl-details tl-more">
 <summary>👀 Bấm xem: vì sao trong lò không thể "nổ như bom"?</summary>
-<p>Vì nhiên liệu lò được làm giàu thấp (vài phần trăm U-235) và luôn có thanh điều khiển giữ $k = 1$. Bom cần urani giàu cao, $k \gt 1$ không kiểm soát và phải đạt khối lượng tới hạn trong tích tắc. Cùng một phản ứng, khác nhau ở cách giữ $k$.</p>
+<p>Vì nhiên liệu lò được làm giàu thấp (vài phần trăm U-235) và luôn có thanh điều khiển giữ $k = 1$. Bom cần uranium giàu cao, $k \gt 1$ không kiểm soát và phải đạt khối lượng tới hạn trong tích tắc. Cùng một phản ứng, khác nhau ở cách giữ $k$.</p>
 </details>
 
 <div class="tl-trap">
@@ -1824,17 +2095,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <p>Bảo toàn khối lượng của hoá học không dùng được ở đây: khối lượng nghỉ <em>thay đổi</em> — đó là nguồn năng lượng.</p>
 
-<table class="tl-table">
-<thead>
-<tr><th>Đại lượng</th><th>Bảo toàn?</th><th>Vì sao</th></tr>
-</thead>
-<tbody>
-<tr><td>Điện tích</td><td>Có</td><td>tổng $Z$ hai bên bằng nhau</td></tr>
-<tr><td>Số nuclôn</td><td>Có</td><td>tổng $A$ hai bên bằng nhau</td></tr>
-<tr><td>Năng lượng, động lượng</td><td>Có</td><td>hệ hạt nhân là hệ cô lập</td></tr>
-<tr><td>Khối lượng nghỉ</td><td>Không</td><td>phần hụt biến thành năng lượng</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Bảo toàn: Z, A, năng lượng toàn phần, động lượng · Không: khối lượng nghỉ</strong></p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1846,17 +2107,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <h4>Bẫy 3: "phân hạch và nhiệt hạch là một"</h4>
 
 <p>Hai phản ứng ngược chiều nhau, điều kiện xảy ra cũng khác hẳn.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Phân hạch</th><th>Nhiệt hạch</th></tr>
-</thead>
-<tbody>
-<tr><td>Hạt nhân nặng vỡ thành nhẹ hơn</td><td>Hạt nhân nhẹ kết hợp lại</td></tr>
-<tr><td>Mồi bằng nơtron chậm</td><td>Cần nhiệt độ $10^8$–$10^9\ \text{K}$</td></tr>
-<tr><td>Lò phản ứng, bom urani</td><td>Mặt trời, các sao, lò thử ITER</td></tr>
-</tbody>
-</table>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1864,57 +2114,36 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl17-q7-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl17-q7-conf" value="khong"> Không&nbsp;chắc</label></p>
 <p><strong>Câu 6.</strong> Phân hạch khác nhiệt hạch ở chỗ:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl17-q7" id="tl17-q7a"><label for="tl17-q7a" class="tl-opt tl-ok">A. Phân hạch: hạt nhân nặng vỡ ra; nhiệt hạch: hạt nhân nhẹ kết hợp lại</label>
-<input type="radio" name="tl17-q7" id="tl17-q7b"><label for="tl17-q7b" class="tl-opt tl-no">B. Phân hạch toả năng lượng, còn nhiệt hạch thu năng lượng</label>
-<input type="radio" name="tl17-q7" id="tl17-q7c"><label for="tl17-q7c" class="tl-opt tl-no">C. Phân hạch cần nhiệt độ cao, nhiệt hạch ở nhiệt độ thường</label>
-<input type="radio" name="tl17-q7" id="tl17-q7d"><label for="tl17-q7d" class="tl-opt tl-no">D. Phân hạch chỉ xảy ra trong lòng sao, nhiệt hạch chỉ xảy ra trong lò phản ứng</label>
+<input type="radio" name="tl17-q7" id="tl17-q7a"><label for="tl17-q7a" class="tl-opt tl-no">A. Phân hạch toả năng lượng, còn nhiệt hạch thu năng lượng</label>
+<input type="radio" name="tl17-q7" id="tl17-q7b"><label for="tl17-q7b" class="tl-opt tl-no">B. Phân hạch cần nhiệt độ rất cao, nhiệt hạch xảy ra ở nhiệt độ thường</label>
+<input type="radio" name="tl17-q7" id="tl17-q7c"><label for="tl17-q7c" class="tl-opt tl-no">C. Phân hạch chỉ có trong lòng sao, nhiệt hạch chỉ có trong lò phản ứng</label>
+<input type="radio" name="tl17-q7" id="tl17-q7d"><label for="tl17-q7d" class="tl-opt tl-ok">D. Phân hạch: hạt nhân nặng vỡ ra; nhiệt hạch: hạt nhân nhẹ kết hợp lại</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Một bên là <em>vỡ ra</em> (hạt nhân nặng), một bên là <em>kết hợp lại</em> (hạt nhân nhẹ). Cả hai đều toả năng lượng với các hạt nhân thông thường, nhưng điều kiện xảy ra hoàn toàn khác nhau.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai là ba lỗi rất hay gặp: coi nhiệt hạch thu năng lượng (B), đổi chỗ điều kiện nhiệt độ của hai phản ứng (C), và đổi chỗ nơi xảy ra (D). Cả hai phản ứng đều <em>toả</em> năng lượng khi đi về phía hạt nhân bền hơn. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai là ba lỗi rất hay gặp: coi nhiệt hạch thu năng lượng (A), đổi chỗ điều kiện nhiệt độ của hai phản ứng (B), và đổi chỗ nơi xảy ra (C). Cả hai phản ứng đều <em>toả</em> năng lượng khi đi về phía hạt nhân bền hơn. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
-<h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+<h3 data-tap="3.2">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-
-
 <details class="tl-details tl-more">
 <summary>1. Phản ứng hạt nhân là gì? Bốn đại lượng nào bảo toàn?</summary>
 <p><strong>Biến hạt nhân này thành hạt nhân khác · Tự phát và kích thích.</strong> Bảo toàn: điện tích, số nuclôn, năng lượng toàn phần, động lượng. Khối lượng nghỉ <em>không</em> bảo toàn.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>2. Viết hệ thức tính năng lượng phản ứng. Khi nào toả, khi nào thu?</summary>
-<p><strong>$W = (m_A + m_B - m_C - m_D)c^2$.</strong> Khối lượng nghỉ giảm thì $W \gt 0$: phản ứng toả năng lượng. Khối lượng nghỉ tăng thì $W \lt 0$: phản ứng thu năng lượng.</p>
+<summary>2. Phân hạch là gì? Vì sao phân hạch U-235 toả năng lượng?</summary>
+<p><strong>Hạt nhân rất nặng hấp thụ neutron rồi vỡ thành hai mảnh nhẹ hơn.</strong> Hai mảnh vỡ bền hơn nên năng lượng liên kết riêng tăng, tổng khối lượng nghỉ giảm; phần hụt thành động năng các mảnh và bức xạ.</p>
 </details>
 
-<details class="tl-details tl-more">
-<summary>3. Phân hạch là gì? Vì sao phân hạch U-235 toả năng lượng?</summary>
-<p><strong>Hạt nhân rất nặng hấp thụ nơtron rồi vỡ thành hai mảnh nhẹ hơn.</strong> Hai mảnh vỡ bền hơn nên năng lượng liên kết riêng tăng, tổng khối lượng nghỉ giảm; phần hụt thành động năng các mảnh và bức xạ.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>4. Hệ số nhân nơtron $k$ là gì? Ý nghĩa ba trường hợp?</summary>
-<p><strong>Tỉ số nơtron thế hệ sau chia thế hệ trước.</strong> $k \lt 1$: tắt dần. $k = 1$: tự duy trì, công suất không đổi. $k \gt 1$: tăng nhanh theo từng thế hệ.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>5. Nhà máy điện hạt nhân gồm những bộ phận nào? Thanh điều khiển để làm gì?</summary>
-<p><strong>Thanh nhiên liệu · Thanh điều khiển · Chất tải nhiệt · Tua bin và máy phát.</strong> Thanh điều khiển hấp thụ nơtron để giữ $k = 1$; đẩy vào sâu thì giảm công suất, đẩy đủ sâu thì tắt lò.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>6. Nhiệt hạch là gì? Điều kiện xảy ra và một nơi có nhiệt hạch tự nhiên?</summary>
-<p><strong>Hạt nhân rất nhẹ kết hợp thành hạt nhân nặng hơn.</strong> Điều kiện: nhiệt độ $10^8$–$10^9\ \text{K}$, mật độ đủ lớn, duy trì đủ lâu. Nơi tự nhiên: Mặt trời và các ngôi sao — lực hấp dẫn thay con người giam plasma.</p>
-</details>
 </div>
 
-<h3>V. Bài toán mẫu: một gam urani bằng mấy tấn than?</h3>
+<h3 data-tap="4">V. Bài toán mẫu: một gam uranium bằng mấy tấn than?</h3>
 
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
-<p>Hạt nhân ${}^{235}_{92}\text{U}$ hấp thụ một nơtron chậm rồi phân hạch:</p>
+<p>Hạt nhân ${}^{235}_{92}\text{U}$ hấp thụ một neutron chậm rồi phân hạch:</p>
 $${}^{235}_{92}\text{U} + {}^{1}_{0}\text{n} \to {}^{144}_{56}\text{Ba} + {}^{89}_{36}\text{Kr} + x\,{}^{1}_{0}\text{n}$$
 <ul>
 <li>$m_{\text{U}} = 235{,}0439\ \text{u}$; $m_{\text{n}} = 1{,}0087\ \text{u}$; $m_{\text{Ba}} = 143{,}9230\ \text{u}$; $m_{\text{Kr}} = 88{,}9176\ \text{u}$.</li>
@@ -1934,7 +2163,7 @@ d) Năng lượng đó bằng đốt cháy bao nhiêu kilôgam than?</p>
 <tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
 </thead>
 <tbody>
-<tr><td>"U-235 hấp thụ nơtron chậm"</td><td>$A = 235$, $Z = 92$; thêm 1 nơtron</td><td>bảo toàn $A$, $Z$</td></tr>
+<tr><td>"U-235 hấp thụ neutron chậm"</td><td>$A = 235$, $Z = 92$; thêm 1 neutron</td><td>bảo toàn $A$, $Z$</td></tr>
 <tr><td>"khối lượng các hạt"</td><td>$m_{\text{U}}$, $m_{\text{n}}$, $m_{\text{Ba}}$, $m_{\text{Kr}}$</td><td>$W = \Delta m\,c^2$</td></tr>
 <tr><td>"một gam U-235"</td><td>$m = 1\ \text{g}$, $M = 235\ \text{g/mol}$</td><td>đếm số hạt nhân</td></tr>
 <tr><td>"than toả $2{,}7\cdot10^{7}$ J/kg"</td><td>năng suất toả nhiệt</td><td>so sánh năng lượng</td></tr>
@@ -1942,30 +2171,40 @@ d) Năng lượng đó bằng đốt cháy bao nhiêu kilôgam than?</p>
 </table>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Câu a: bảo toàn số nuclôn $235 + 1 = 144 + 89 + x \Rightarrow x = 3$. Kiểm tra điện tích: $92 + 0 = 56 + 36 + 0$, khớp.</li>
-<li>Câu b: khối lượng trước $= 235{,}0439 + 1{,}0087 = 236{,}0526\ \text{u}$; khối lượng sau $= 143{,}9230 + 88{,}9176 + 3 \times 1{,}0087 = 235{,}8667\ \text{u}$. Độ hụt khối $\Delta m = 0{,}1859\ \text{u}$.</li>
-<li>Câu b (tiếp): $W = \Delta m\,c^2 = 0{,}1859\ \text{u}\cdot c^2$; thay $1\ \text{u} = 931{,}5\ \text{MeV}/c^2$ thì $c^2$ tự triệt tiêu: $W = 0{,}1859 \times 931{,}5 \approx 173{,}2\ \text{MeV}$, tức $W \approx 173\ \text{MeV}$.</li>
-<li>Câu c: $N = \dfrac{m}{M}N_A = \dfrac{1}{235} \times 6{,}02\cdot10^{23} \approx 2{,}56\cdot10^{21}$ hạt; $W_{1g} = 2{,}56\cdot10^{21} \times 173{,}2 \times 1{,}6\cdot10^{-13} \approx 7{,}1\cdot10^{10}\ \text{J}$.</li>
-<li>Câu d: $m_{\text{than}} = \dfrac{7{,}1\cdot10^{10}}{2{,}7\cdot10^{7}} \approx 2{,}6\cdot10^{3}\ \text{kg} \approx 2{,}6$ tấn than.</li>
-<li>Kiểm tra: $173{,}2\ \text{MeV} = 2{,}77\cdot10^{-11}\ \text{J}$; nhân $2{,}56\cdot10^{21}$ hạt cho lại $7{,}1\cdot10^{10}\ \text{J}$ — khớp câu c.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu (làm trên giấy rồi mới bấm xem)</p>
-<p>Trung bình trên mọi cặp mảnh vỡ (không riêng Ba–Kr ở trên), mỗi phân hạch U-235 toả $200\ \text{MeV}$.</p>
-<ol class="tl-steps">
-<li>Bước 1: đổi ra jun — $200 \times 1{,}6\cdot10^{-13} = 3{,}2\cdot10^{-11}\ \text{J}$.</li>
-<li><strong>Em điền:</strong> muốn có đúng $1\ \text{J}$ thì cần bao nhiêu phân hạch?</li>
-<li><strong>Em điền:</strong> con số đó nói lên điều gì về mật độ năng lượng của nhiên liệu hạt nhân?</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem bước 2–3</summary>
-<p>Số phân hạch cần: $1 \div 3{,}2\cdot10^{-11} \approx 3{,}1\cdot10^{10}$ hạt. Chừng ba chục tỉ hạt nhân — nhỏ hơn một hạt bụi — đã đủ cho một jun. Đó là lí do một gam urani thay được cả tấn than.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Viết bảo toàn số khối $A$ và bảo toàn điện tích $Z$ cho hai vế của phản ứng, nhớ tính cả neutron chậm bị hấp thụ ở vế trái, để tìm số neutron $x$ sinh ra.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $x = 3$; điện tích $92 = 56 + 36$, khớp</p>
+<p>b) $\Delta m = 0{,}1859\ \text{u}$; $W \approx 173\ \text{MeV}$</p>
+<p>c) $W_{1g} \approx 7{,}1\cdot10^{10}\ \text{J}$</p>
+<p>d) $\approx 2{,}6\cdot10^{3}\ \text{kg}$, tức khoảng $2{,}6$ tấn than</p>
+<p>Tự kiểm: một gam U-235 có khoảng $2{,}56\cdot10^{21}$ hạt nhân; nhân với năng lượng một phân hạch (đổi ra J) phải ra lại kết quả câu c.</p>
+</details>
+<details class="tl-details tl-more">
+<summary>🤏 Câu hỏi sai số: làm tròn khối lượng tới 1–2 chữ số sau dấu phẩy thì $W$ lệch về phía nào?</summary>
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-phanbach-04">
+<p class="tl-label">📝 Sai số: khối lượng nghỉ lấy từ bảng đã công bố</p>
+<table class="tl-table">
+<thead>
+<tr><th>Hạt</th><th>Khối lượng (u)</th><th>Sai số (±u)</th></tr>
+</thead>
+<tbody>
+<tr><td>${}^{235}_{92}\text{U}$</td><td>235,0439</td><td>0,0002</td></tr>
+<tr><td>${}^{1}_{0}\text{n}$</td><td>1,0087</td><td>0,0001</td></tr>
+<tr><td>${}^{144}_{56}\text{Ba}$</td><td>143,9230</td><td>0,0003</td></tr>
+<tr><td>${}^{89}_{36}\text{Kr}$</td><td>88,9176</td><td>0,0003</td></tr>
+</tbody>
+</table>
+<p>Tổng trước và sau đều cỡ $236\ \text{u}$ mà chỉ chênh $0{,}1859\ \text{u}$: $\Delta m$ là hiệu hai số gần bằng nhau, nên lệch nhỏ ở từng khối lượng thành lệch lớn ở $\Delta m$ và ở $W$.<br>Làm tròn tới 2 chữ số: $W \approx 167{,}7\ \text{MeV}$ — <em>nhỏ hơn</em> giá trị $173{,}2\ \text{MeV}$ khoảng 3%.<br>Làm tròn tới 1 chữ số: $W \approx 186{,}3\ \text{MeV}$ — <em>lớn hơn</em> khoảng 8%.<br>Làm tròn tới số nguyên: $W = 0$ — mất hẳn kết quả.<br><strong>Cách giảm:</strong> giữ đủ 4 chữ số sau dấu phẩy như bảng, chỉ làm tròn $W$ ở bước cuối. Sai số của bảng cộng dồn vẫn cỡ $1\ \text{MeV}$ nên ghi $W \approx 173 \pm 1\ \text{MeV}$ là vừa.</p>
+</div>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (câu a)<br><a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (câu b)<br><a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu c, d).</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1981,50 +2220,44 @@ d) Năng lượng đó bằng đốt cháy bao nhiêu kilôgam than?</p>
 </div>
 </div>
 
-<h3>VI. Đời sống, thử thách và mang về</h3>
+<h3 data-tap="5">VI. Đời sống, thử thách và mang về</h3>
 
+<details class="tl-details tl-more">
+<summary>🌍 Đời sống: an ninh, tàu ngầm, y học, Mặt trời</summary>
 <ul>
 <li><strong>An ninh và hướng phát triển:</strong> nhà máy phải được bảo vệ nghiêm ngặt; tương lai là lò thế hệ IV an toàn hơn.</li>
 <li><strong>Tàu ngầm, tàu phá băng nguyên tử:</strong> nạp nhiên liệu một lần, chạy hàng chục năm.</li>
-<li><strong>Y học:</strong> nơtron trong lò tạo đồng vị phóng xạ để chẩn đoán và xạ trị ung thư.</li>
+<li><strong>Y học:</strong> neutron trong lò tạo đồng vị phóng xạ để chẩn đoán và xạ trị ung thư.</li>
 <li><strong>Mặt trời và các sao:</strong> lò nhiệt hạch tự nhiên nuôi gần như mọi sự sống.</li>
 </ul>
+</details>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử thách phân tầng</p>
 
 <details class="tl-details tl-more">
 <summary>⭐ Cơ bản: kể bốn bộ phận chính của nhà máy điện hạt nhân và vai trò thanh điều khiển.</summary>
-<p>Thanh nhiên liệu · thanh điều khiển · chất tải nhiệt · tua bin và máy phát điện. Thanh điều khiển hấp thụ nơtron để giữ $k = 1$, nhờ đó công suất phát ra không đổi.</p>
+<p>Thanh nhiên liệu · thanh điều khiển · chất tải nhiệt · tua bin và máy phát điện. Thanh điều khiển hấp thụ neutron để giữ $k = 1$, nhờ đó công suất phát ra không đổi.</p>
 </details>
 
 <details class="tl-details tl-more">
 <summary>⭐⭐ Khá: vì sao trong lò phải giữ $k = 1$ mà không để $k$ lớn hơn một chút?</summary>
-<p>Vì $k \gt 1$ làm số nơtron tăng theo cấp số nhân: công suất và nhiệt độ vùng tâm lò tăng vọt ngoài tầm kiểm soát, có thể làm hỏng thanh nhiên liệu và gây sự cố. Giữ $k = 1$ nghĩa là mỗi thế hệ nơtron vừa đủ thay thế thế hệ trước, công suất đứng yên ở mức mong muốn. Muốn tăng công suất thì rút thanh điều khiển ra một chút cho $k$ hơi lớn hơn 1, đạt công suất mới thì đẩy thanh vào lại để $k$ trở về 1.</p>
+<p>Vì $k \gt 1$ làm số neutron tăng theo cấp số nhân: công suất và nhiệt độ vùng tâm lò tăng vọt ngoài tầm kiểm soát, có thể làm hỏng thanh nhiên liệu và gây sự cố. Giữ $k = 1$ nghĩa là mỗi thế hệ neutron vừa đủ thay thế thế hệ trước, công suất đứng yên ở mức mong muốn. Muốn tăng công suất thì rút thanh điều khiển ra một chút cho $k$ hơi lớn hơn 1, đạt công suất mới thì đẩy thanh vào lại để $k$ trở về 1.</p>
 </details>
 
 <details class="tl-details tl-more">
 <summary>⭐⭐⭐ Thách đấu: Mặt trời chỉ $1{,}5\cdot10^7\ \text{K}$, thấp hơn điều kiện $10^8\ \text{K}$; vì sao nó vẫn cháy?</summary>
-<p>Vì nhiệt độ không phải điều kiện duy nhất. Ở lõi Mặt trời, mật độ cỡ $1{,}5\cdot10^5\ \text{kg/m}^3$ gấp hàng trăm lần nước, nên số cặp prôtôn va vào nhau mỗi giây cực lớn; lực hấp dẫn giam khối khí ấy lại hàng tỉ năm. Nhờ vậy, dù phần lớn prôtôn không đủ năng lượng vượt hàng rào Cu-lông, một tỉ lệ rất nhỏ "xuyên hầm" được vẫn đủ duy trì phản ứng. Con người không có lực hấp dẫn đó, nên phải đền bằng nhiệt độ cao hơn và giam plasma bằng từ trường.</p>
+<p>Vì nhiệt độ không phải điều kiện duy nhất. Ở lõi Mặt trời, mật độ cỡ $1{,}5\cdot10^5\ \text{kg/m}^3$ gấp hàng trăm lần nước, nên số cặp proton va vào nhau mỗi giây cực lớn; lực hấp dẫn giam khối khí ấy lại hàng tỉ năm. Nhờ vậy, dù phần lớn proton không đủ năng lượng vượt hàng rào Cu-lông, một tỉ lệ rất nhỏ "xuyên hầm" được vẫn đủ duy trì phản ứng. Con người không có lực hấp dẫn đó, nên phải đền bằng nhiệt độ cao hơn và giam plasma bằng từ trường.</p>
 </details>
 </div>
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Phản ứng hạt nhân:</strong> tự phát hoặc kích thích.</li>
-<li><strong>Bảo toàn:</strong> $Z$, $A$, năng lượng, động lượng.</li>
-<li><strong>Năng lượng:</strong> khối lượng nghỉ đổi, trước nặng hơn thì toả.</li>
-<li><strong>Phân hạch:</strong> nơtron chậm làm vỡ hạt nhân nặng.</li>
-<li><strong>Dây chuyền:</strong> $k \lt 1$ tắt, $k = 1$ giữ, $k \gt 1$ tăng nhanh.</li>
-<li><strong>Lò phản ứng:</strong> thanh điều khiển giữ $k = 1$; chất tải nhiệt sang tua bin.</li>
-<li><strong>Nhiệt hạch:</strong> $10^8$–$10^9\ \text{K}$, mật độ lớn, đủ lâu; Mặt trời, các sao.</li>
-<li><strong>Đọc đề:</strong> phản ứng lạ thì viết hai phương trình $A$, $Z$ trước.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 2·3, 2·4</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

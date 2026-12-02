@@ -84,8 +84,7 @@ b += text(14, 232, "4 nuclôn = 2 proton (p) + 2 neutron (n)", "currentColor", 1
 fig1 = wrap_fig("0 0 420 244",
                 "Mô hình hạt nhân heli-4 gồm hai proton đẩy nhau và hai neutron, được lực hạt nhân hút lại",
                 b,
-                "Hình 1. Hạt nhân heli-4: hai proton đẩy nhau, nhưng lực hạt nhân hút mọi cặp nuclôn mạnh hơn hẳn "
-                "nên hạt nhân vẫn đứng vững.", exp="tn-l12-nllk-01")
+                "Hình 1. Heli-4: hai proton đẩy nhau, nhưng lực hạt nhân hút mọi cặp nuclôn mạnh hơn hẳn.", exp="tn-l12-nllk-01")
 
 # ------------------------------------------------- Hình 2: các nuclôn rời kết hợp thành hạt nhân (mục 4)
 b = defs("f2")
@@ -117,17 +116,15 @@ b += text(14, 276, "0,030377 u × 931,5 MeV/u = 28,30 MeV", "currentColor", 14, 
 fig2 = wrap_fig("0 0 420 288",
                 "Bốn nuclôn rời có tổng khối lượng 4,032980 u kết hợp thành hạt nhân heli-4 khối lượng 4,002603 u, hụt 0,030377 u và toả 28,30 MeV",
                 b,
-                "Hình 2. Tổng khối lượng bốn nuclôn rời (kể cả hai electron) là 4,032980 u, còn nguyên tử heli-4 chỉ 4,002603 u: phần hụt 0,030377 u đã toả ra 28,30 MeV khi hạt nhân hình thành.")
+                "Hình 2. Bốn nuclôn rời (kể cả hai electron) kết hợp thành nguyên tử heli-4: phần hụt khối toả ra thành năng lượng liên kết.")
 
 # ------------------------------------------------- Hình 3: ảnh OpenStax Hình 31.24 (đợt 2, 27/10/2026)
 fig3 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-nang-luong-lien-ket/hinh-nang-luong-lk-rieng-theo-so-khoi.webp" '
         'alt="Đồ thị năng lượng liên kết riêng theo số khối: tăng nhanh ở hạt nhân nhẹ, đạt đỉnh quanh sắt và niken (khoảng 8,8 MeV mỗi nuclôn), rồi giảm chậm tới uranium-238 (7,6)" '
-        'loading="lazy" width="750" height="590"><figcaption>Hình 3. Năng lượng liên kết riêng đạt đỉnh quanh sắt-56 (cỡ 8,8–9 MeV/nuclôn).<br>'
-        'Trái đỉnh: hợp hạt nhân nhẹ lại toả năng lượng.<br>'
-        'Phải đỉnh: hạt nhân nặng vỡ ra cũng toả năng lượng.<br>'
-        'Nhãn: BE/A = năng lượng liên kết riêng (MeV per nucleon = MeV/nuclôn).<br>'
-        'Atomic mass = số khối A. Fe = sắt, Ni = niken, U = uranium, He = heli, Li = liti, C = cacbon, O = oxi.<br>'
-        '<small>Hình: OpenStax, College Physics 2e, Hình 31.24 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>'
+        'loading="lazy" width="750" height="590"><figcaption>Hình 3. Đỉnh quanh sắt-56: trái đỉnh hợp hạt nhân nhẹ lại, phải đỉnh vỡ hạt nhân nặng ra đều toả năng lượng.'
+        '<details class="tl-details tl-more"><summary>Nhãn tiếng Anh</summary>BE/A = năng lượng liên kết riêng (MeV per nucleon = MeV/nuclôn). '
+        'Atomic mass = số khối A. Fe = sắt, Ni = niken, U = uranium, He = heli, Li = liti, C = cacbon, O = oxi.</details>'
+        '<small>Hình: OpenStax College Physics 2e (31.24), CC BY‑NC‑SA 4.0, openstax.org</small>'
         '</figcaption></figure>')
 
 # ------------------------------------------------- Hình 4: hai thang năng lượng (hoá học vs hạt nhân, mục 6)
@@ -164,8 +161,7 @@ b += text(14, 380, "lớn hơn hoá học rất nhiều", "currentColor", 14, "s
 fig4 = wrap_fig("0 0 420 390",
                 "So sánh thang năng lượng hoá học cỡ vài eV với năng lượng liên kết hạt nhân cỡ vài MeV",
                 b,
-                "Hình 4. Năng lượng hoá học cỡ vài eV cho một phân tử, năng lượng liên kết hạt nhân cỡ vài MeV — "
-                "lớn hơn khoảng ba triệu lần.")
+                "Hình 4. Hoá học cỡ vài eV mỗi phân tử, hạt nhân cỡ vài MeV: lớn hơn cỡ triệu lần.")
 
 # ------------------------------------------------- thay vào theory.html
 src = open("theory.src.html", encoding="utf8").read()

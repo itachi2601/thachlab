@@ -44,14 +44,14 @@ b += text(320, 240, "đoạn không rung", "currentColor", 14, "middle", "400")
 fig1 = wrap("0 0 440 256",
             "Dây đàn buông rung thành 1 bó; bấm phím ở giữa dây cho đoạn rung ngắn còn một nửa, vẫn 1 bó nên tần số gấp đôi",
             b,
-            "Hình 1. Bấm phím ở giữa dây làm đoạn rung <strong>ngắn còn một nửa</strong>.<br>Vẫn một bó sóng nhưng bước sóng giảm một nửa, nên tần số tăng gấp đôi.<br>Nốt cao hơn một quãng tám.")
+            "Hình 1. Bấm phím ở giữa dây làm đoạn rung <strong>ngắn còn một nửa</strong>.<br>Vẫn một bó sóng nhưng bước sóng giảm một nửa, nên tần số tăng gấp đôi.")
 fig1 = fig1.replace('<figure class="fig" data-tl="1">',
                     '<figure class="fig" data-tl="1" data-exp="tn-l11-songdung-04">', 1)
 
 # Ảnh OpenStax College Physics 2e (28/10/2026): thay SVG Hình 2, xem nguon.md
 fig2 = (
     '<figure class="fig"><img src="/assets/openstax/l11-song-dung/hinh-song-dung-hai-song-nguoc-chieu.webp" alt="Hai sóng ngược chiều (Wave 1 sang trái, Wave 2 sang phải) và tổng của chúng ở năm thời điểm từ 0 đến T: tổng là sóng dừng, tại các nút luôn bằng 0" loading="lazy" width="975" height="395">'
-    '<figcaption>Hình 2. Wave 1, 2 ngược chiều cộng thành sóng dừng (Resultant); t: thời điểm.<br>Nút–nút: λ/2; nút–bụng: λ/4.<br>'
+    '<figcaption>Hình 2. Wave 1, 2 ngược chiều cộng thành sóng dừng (Resultant); t: thời điểm.<br>'
     + '<small>Hình: OpenStax, College Physics 2e, Hình 16.36 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>' + '</figcaption></figure>')
 
 # ---------------- Hình 3: hai trường hợp điều kiện
@@ -112,7 +112,7 @@ b += text(200, yl + 22, "4A: bề rộng vùng dao động", ORG, 14, "start", "
 fig4 = wrap("0 0 440 210",
             "Đường bao biên độ của sóng dừng: bằng 0 tại nút, lớn nhất 2A tại bụng; bụng vung từ +2A tới −2A nên bề rộng là 4A",
             b,
-            "Hình 4. Đường bao biên độ: tại nút biên độ bằng 0, tại bụng biên độ bằng 2A.<br>Bụng vung từ +2A xuống −2A nên <strong>bề rộng</strong> vùng dao động của bụng là 4A.")
+            "Hình 4. Đường bao biên độ: tại nút bằng 0, tại bụng bằng 2A.")
 
 h = open("theory.src.html", encoding="utf8").read()
 for n, f in enumerate((fig1, fig2, fig3, fig4), 1):

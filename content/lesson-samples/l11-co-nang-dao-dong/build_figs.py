@@ -210,7 +210,7 @@ assert Yed(0.22) + 10 < yW + 36 - FS and yW + 36 + 10 < Yet(0.22)
 VB2 = "0 0 440 256"
 fig2 = wrap(VB2,
             "Đồ thị thế năng lõm lên và động năng lõm xuống theo li độ, cắt nhau tại cộng trừ A trên căn hai",
-            b, "Hình 3. $E_t$ lõm lên, $E_d$ lõm xuống.<br>Cắt nhau tại x = ±A/√2.")
+            b, "Hình 3. $E_t$ lõm lên (đáy ở VTCB), $E_d$ lõm xuống (đỉnh ở VTCB).")
 kiem_nhan(VB2, "hình 2")
 
 # ---------- Hình 3 (Hình 4 trong bài): Et(t), Ed(t), W ----------

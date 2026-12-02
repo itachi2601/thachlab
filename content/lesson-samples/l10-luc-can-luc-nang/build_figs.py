@@ -89,7 +89,7 @@ b += text(BX + 14, BY - 16, sub("F", "c") + " nhỏ", BLUE, 15)
 b += text(BX, BY + PL + 28, "viên giấy vo tròn", "currentColor", 14, "middle", "600")
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
             "Tờ giấy phẳng và viên giấy vo tròn cùng trọng lượng P; lực cản lên tờ phẳng lớn hơn nhiều nên nó rơi chậm hơn", b,
-            "Hình 1. Cùng trọng lượng <em>P</em> (mũi tên đỏ dài bằng nhau). Cùng một lúc sau khi thả, lực cản lên tờ phẳng (xanh) lớn hơn nhiều nên nó còn ở cao hơn.")
+            "Hình 1. Cùng trọng lượng <em>P</em> (mũi tên đỏ bằng nhau); lực cản lên tờ phẳng (xanh) lớn hơn nhiều nên nó còn ở cao hơn.")
 
 # ---------------- Hình 2: lực lên vật rơi ở ba giai đoạn ----------------
 CUR["fig"] = 2
@@ -149,7 +149,7 @@ b += text(424, OY - 10, "t (s)", "currentColor", 14, "end")
 b += text(OX + 8, 26, "v (m/s)", "currentColor", 14, "start")
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Đồ thị tốc độ theo thời gian của người nhảy dù chưa mở dù: lúc đầu tăng gần như đều, sau chậm lại, rồi đi ngang ở tốc độ giới hạn khoảng 50 m/s", b,
-            "Hình 3. Tốc độ người nhảy dù chưa mở dù (giả định tốc độ giới hạn 50 m/s). Đầu tiên đồ thị bám đường <em>v</em> = <em>gt</em> (cam), sau cong dần, cuối cùng nằm ngang.")
+            "Hình 3. Người nhảy dù chưa mở dù (giả định tốc độ giới hạn 50 m/s): đồ thị bám đường <em>v</em> = <em>gt</em> (cam), cong dần rồi nằm ngang.")
 fig3 = fig3.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-luc-can-luc-nang-04"', 1)
 
 # ---------------- Hình 4: ảnh OpenStax College Physics 2e, Hình 11.18 (đợt 28/10/2026) ----------------

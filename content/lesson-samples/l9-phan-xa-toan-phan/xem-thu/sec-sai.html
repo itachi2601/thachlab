@@ -1,12 +1,12 @@
-<!doctype html><html lang="vi"><meta charset="utf-8">
+<!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
-:root{color-scheme:dark}
-body{margin:0;background:#0f172a;color:#e2e8f0;font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:light}
+body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:20px 16px 64px}
 .exam-content{display:block}
-h1{font-size:20px;margin:0 0 4px} .sub{color:#94a3b8;font-size:13px;margin:0 0 16px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:var(--color-ink-muted,#475569);font-size:13px;margin:0 0 16px}
 /* ---------- Nội dung đề thi (chuyển từ Azota/Word) ---------- */
 /* Cỡ chữ lớn hơn mặc định để câu hỏi/bài tập dễ đọc hơn */
 .exam-content {
@@ -14,6 +14,22 @@ h1{font-size:20px;margin:0 0 4px} .sub{color:#94a3b8;font-size:13px;margin:0 0 1
   line-height: 1.65;
   overflow-wrap: break-word;
   word-break: break-word;
+}
+/* Vùng ĐỀ giống đề giấy (thầy chốt 11/10/2026): serif Tinos (= Times New Roman về số đo), chữ ≥ 17px, dòng ≥ 1,6.
+   Chỉ bọc câu hỏi + phương án + lời giải (ExamRunner, xem trước Đăng đề), KHÔNG bọc thanh điều hướng/nút. KaTeX giữ font riêng.
+   Quy tắc: C1 (chữ 17–18px, line-height ≥ 1,55), C3 (không thêm cỡ chữ: 17px mobile / 18px desktop như thang cũ). */
+.exam-paper .exam-content { font-family: var(--font-exam); }
+/* KaTeX mặc định phóng công thức 1,21em (chữ Latin Modern cao hơn Times) ⇒ ở vùng đề dùng Times, $R = 20\,\Omega$ to hơn chữ quanh nó
+   (17px → 20,6px). 1,05em cho công thức cùng cỡ chữ với Times của đề giấy. (E4) */
+.exam-paper .exam-content .katex { font-size: 1.05em; }
+/* Hộp "Đề bài" của bài toán mẫu trong lý thuyết: riêng phần đề dùng font đề thi thật (E4); nhãn, bảng phân tích, lời giải giữ Inter. */
+.exam-content .tl-box--de > :not(.tl-label) { font-family: var(--font-exam); font-size: 1rem; line-height: 1.65; }
+.exam-content .tl-box--de .katex { font-size: 1.05em; }
+/* Lý thuyết (nền Inter): công thức cùng cỡ chữ quanh nó — 1,1em để chỉ số dưới còn đọc được ở 375px. (C3) */
+.lesson-page .exam-content .katex { font-size: 1.1em; }
+.exam-paper .exam-content { font-size: 1.125rem; line-height: 1.65; }
+@media (max-width: 640px) {
+  .exam-paper .exam-content { font-size: 1.0625rem; line-height: 1.6; }
 }
 /* Điện thoại: 18px + KaTeX 1,21em ≈ 22px cho công thức là quá to trên màn 375px (dòng ngắn, xuống dòng nhiều).
    16px khớp chữ đáp án (text-base) và bài lý thuyết; công thức còn ≈ 19px, vẫn đọc rõ. */
@@ -135,8 +151,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 }
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
-  font-size: 0.85em;
-  color: #94a3b8;
+  font-size: var(--fs-sm);
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -145,7 +161,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-box { margin: 16px 0; padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(34,211,238,.3); background: rgba(34,211,238,.07); }
 .exam-content .tl-box--rule { border-color: rgba(250,204,21,.35); background: rgba(250,204,21,.08); }
 .exam-content .tl-box > p:last-child, .exam-content .tl-box > ul:last-child { margin-bottom: 0; }
-.exam-content .tl-label { margin: 0 0 8px; font-size: var(--fs-cap); font-weight: 700; letter-spacing: .02em; color: #22d3ee; text-align: left; }
+.exam-content .tl-label { margin: 0 0 8px; font-size: 1rem; font-weight: 700; letter-spacing: .02em; color: #22d3ee; text-align: left; }
 .exam-content .tl-box--rule .tl-label { color: #fbbf24; }
 .exam-content .tl-details { margin: 14px 0; border: 1px solid rgba(148,163,184,.35); border-radius: 12px; background: rgba(148,163,184,.08); }
 .exam-content .tl-details > summary { cursor: pointer; padding: 11px 14px; font-weight: 700; list-style: none; }
@@ -154,7 +170,12 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-details[open] > summary::after { transform: rotate(180deg); }
 .exam-content .tl-details > :not(summary) { margin-left: 14px; margin-right: 14px; }
 .exam-content .tl-details > :last-child { margin-bottom: 14px; }
+.exam-content .tl-conf { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 10px 0 4px; color: var(--color-muted, #475569); font-size: .92em; }
+.exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
+.exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -163,21 +184,46 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-quiz > input:checked + .tl-opt.tl-no { border-color: #f87171; background: rgba(248,113,113,.16); }
 .exam-content .tl-fb { display: none; padding: 10px 14px; border-radius: 10px; }
 .exam-content .tl-fb p { margin: 0; text-align: left; }
+.exam-content .tl-fb p + p, .exam-content .tl-fb ul + p, .exam-content .tl-fb p + ul { margin-top: 6px; }
+.exam-content .tl-fb ul.tl-fb-list { margin: 6px 0 0; padding-left: 1.3em; list-style: disc; text-align: left; }
+.exam-content .tl-fb ul.tl-fb-list > li { margin: 0 0 4px; padding-left: 2px; }
+.exam-content .tl-fb ul.tl-fb-list > li::marker { color: currentColor; }
 .exam-content .tl-fb--ok { background: rgba(52,211,153,.14); }
 .exam-content .tl-fb--no { background: rgba(248,113,113,.12); }
 .exam-content .tl-quiz:has(input:checked + .tl-ok) > .tl-fb--ok { display: block; }
 .exam-content .tl-quiz:has(input:checked + .tl-no) > .tl-fb--no { display: block; }
-.exam-content .tl-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: .95em; }
+.exam-content .tl-quiz[data-answered="ok"] > .tl-fb--ok { display: block; }
+.exam-content .tl-quiz[data-answered="no"] > .tl-fb--no { display: block; }
+.exam-content .tl-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 1rem; }
 .exam-content .tl-table :is(th, td) { padding: 8px 10px; border: 1px solid rgba(148,163,184,.4); text-align: left; vertical-align: top; }
 .exam-content .tl-table th { background: rgba(148,163,184,.14); }
 html[data-theme="light"] .exam-content .tl-label { color: #0e7490; }
 html[data-theme="light"] .exam-content .tl-box--rule .tl-label { color: #b45309; }
-html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.25); }
+/* Mẹo vài chữ 🧠 ngay trên dòng 🔑 (G1: 3–5 khối nhớ; C-nhóm: hoa chữ đầu, không viết HOA cả dòng).
+   1.05rem (không 1.1rem): đo 375px, mẹo 4–5 chữ có dấu " – " mới nằm một dòng. Danh sách mẹo: docs/BANG-MEO-TU-KHOA.md. */
+.exam-content .tl-meo, .lesson-body .lesson-prose p.tl-meo { margin: 0 0 2px; font-size: 1.05rem; letter-spacing: .02em; color: #93c5fd; text-align: left; }
+.exam-content .tl-meo b { font-weight: 800; }
+html[data-theme="light"] .exam-content .tl-meo, .lesson-presenter[data-bg="light"] .presenter-prose .tl-meo { color: var(--color-primary); }
+/* K5 (14/10/2026, B2/B3): hộp Mục tiêu · hộp Dự đoán · nút TIẾP từng cùng một tông xanh lơ nên không cái nào nổi.
+   Mục tiêu = nền trung tính; Dự đoán = tông primary nhạt (điểm nhấn duy nhất của hộp); nút TIẾP = primary đặc, chữ trắng. */
+.exam-content .tl-box:not([class*="tl-box--"]) { border-color: var(--color-line); background: var(--color-surface-2); }
+html .exam-content .tl-box:not([class*="tl-box--"]) .tl-label { color: var(--color-ink); }
+.exam-content .tl-box--think { border-color: rgba(37,99,235,.35); background: rgba(37,99,235,.07); }
+html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
+html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
+html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
+html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
+html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
+html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
+html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
+html[data-theme="light"] .exam-content .tl-details { border-color: rgba(15,23,42,.3); }
+html[data-theme="light"] .lesson-shell :is(.theory-section-toggle, .theory-next) { border-color: rgba(15,23,42,.3); }
 /* Mô phỏng cân dòng điện (bài L12 Thực hành cảm ứng từ): chỉ radio + CSS, không JS.
    --i: cường độ (A), --s: +1/−1 theo chiều dòng; mỗi mũi tên có --L (độ dài có dấu, + là hướng lên) và --sg (dấu). */
 .exam-content .tl-sim { --i: 0; --s: 1; margin: 14px 0; padding: 12px; border: 1px solid rgba(148,163,184,.4); border-radius: 12px; }
 .exam-content .tl-sim__row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0; }
-.exam-content .tl-sim__row > b { flex: 0 0 100%; font-size: .95rem; }
+.exam-content .tl-sim__row > b { flex: 0 0 100%; font-size: 1rem; }
 .exam-content .tl-sim__row > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-sim__chip { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 44px; padding: 0 14px; border: 1px solid rgba(148,163,184,.5); border-radius: 10px; cursor: pointer; font-weight: 600; }
 .exam-content .tl-sim__chip:hover { border-color: #22d3ee; }
@@ -188,7 +234,7 @@ html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.25
 .exam-content .tl-sim__st p { margin: 2px 0; }
 .exam-content .tl-sim__fbd { display: none; margin-top: 10px; }
 .exam-content .tl-sim:has(.tls-force:checked) .tl-sim__fbd { display: block; }
-.exam-content .tl-sim__leg { margin: 6px 0 0; padding-left: 0; list-style: none; font-size: .95rem; line-height: 1.55; }
+.exam-content .tl-sim__leg { margin: 6px 0 0; padding-left: 0; list-style: none; font-size: 1rem; line-height: 1.55; }
 .exam-content .tl-sim__leg li { margin: 2px 0; }
 .exam-content .tl-sim .lg-F { color: #f87171; } .exam-content .tl-sim .lg-Fp { color: #fb923c; } .exam-content .tl-sim .lg-Q { color: #a78bfa; }
 .exam-content .tl-sim .lg-N { color: #34d399; } .exam-content .tl-sim .lg-B { color: #38bdf8; } .exam-content .tl-sim .lg-P { color: #94a3b8; }
@@ -239,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -248,6 +309,41 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 html[data-theme="light"] .exam-content .tl-box--video .tl-label { color: #6d28d9; }
 .exam-content .tl-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 10px; border-radius: 8px; overflow: hidden; background: #000; }
 .exam-content .tl-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Clip thí nghiệm tự dựng 9:16 (chen-video-thi-nghiem.mts): khung DỌC thay vì ép vào 16:9 (hết hai dải đen),
+   tên thí nghiệm là tiêu đề, nhãn "Video thí nghiệm" chỉ là dòng phụ. Màn hẹp: xếp chồng, video rộng tối đa 340px
+   (cao ~600px, vừa một màn điện thoại — D1). Màn ≥640px: video cột trái, chữ cột phải (B1, N1). */
+.exam-content .tl-box--video:has(> .tl-video--doc) { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; column-gap: 20px; }
+.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.exam-content .tl-video-ten { margin: 0 0 12px; font-size: 1.12em; font-weight: 700; line-height: 1.35; color: #f1f5f9; }
+.exam-content .tl-video--doc { aspect-ratio: 9 / 16; width: 100%; max-width: 340px; justify-self: center; margin: 0; border-radius: 12px; box-shadow: 0 6px 20px rgba(2,6,23,.28); }
+.exam-content .tl-video--doc video { display: block; object-fit: contain; }
+.exam-content .tl-video-goi-y { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid rgba(167,139,250,.6); border-radius: 0 6px 6px 0; background: rgba(167,139,250,.1); font-size: .94em; line-height: 1.5; }
+html[data-theme="light"] .exam-content .tl-video-ten { color: #1e1b4b; }
+html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3aed; background: rgba(124,58,237,.07); }
+/* Khung video tương tác (components/lessons/VideoThiNghiemKhung.tsx, gắn bằng KhungPortals): mount xong mới ẩn hộp
+   tĩnh (label, <video>, "Nhìn vào") và bỏ viền/nền hộp để khung tự có thẻ riêng. Chunk lỗi thì hộp tĩnh còn nguyên. */
+.exam-content .tl-box--khung.tl-khung-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-box--khung.tl-khung-on > :not(.tl-khung-host) { display: none; }
+.exam-content .tl-khung-host ol { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-khung-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-khung-host li::marker { content: none; }
+.exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
+.exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
+@media (min-width: 640px) {
+  .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > :not(.tl-video--doc) { grid-column: 2; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin-top: 4px; }
+  .exam-content .tl-video-goi-y { margin-top: 4px; }
+}
 /* Ảnh bìa + nút phát: chỉ nhúng player YouTube khi học sinh bấm (ContentHtml.tsx) —
    trang bài không cõng ~1 MB JS player cho mỗi video mà em không xem. */
 .exam-content .tl-video--facade .tl-video-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
@@ -288,46 +384,39 @@ html[data-theme="light"] .exam-content .tl-table--data td:nth-child(2) { color: 
   .lesson-layout--pick .lesson-main--single > .lesson-head { margin: 0 0 16px; }
 }
 
-/* Điện thoại: thẻ "Nên làm tiếp" chỉ nói bài nào. Nút nằm ở thanh đáy (vùng ngón cái). */
+/* Tiêu đề trang lớp: không dùng nền/lề tràn của đầu trang bài học (nền đen lệch với nền trang) — chỉ là chữ trên nền chung. */
+.lesson-layout--pick .lesson-main--single > .lesson-head { margin-inline: 0; background: none; padding: 4px 0 0; }
+.lesson-layout--pick .lesson-main--single > .lesson-head h1 { margin-top: 0; font-size: 26px; }
+.lesson-layout--pick .class-streak-chip { padding: 2px 10px; border-radius: 999px; background: rgba(251,191,36,.12); }
+
+/* Điện thoại: học sinh vào đây để TÌM bài — phần đầu gọn (tiêu đề, bài nên làm tiếp, ô tìm), mục lục chương → bài lên ngay màn đầu.
+   "Tiếp theo" là một dòng bấm được; mỗi bài một hàng: số · tên · trạng thái. */
 @media (max-width: 639px) {
-  .lesson-layout--pick .lesson-main--single { padding: 12px 16px 24px; }
-  .lesson-layout--pick .lesson-main--single > .lesson-head { margin: 0 0 12px; }
-  .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 22px; }
-  .lesson-layout--pick .lesson-lead { margin-top: 4px; font-size: 14px; }
-  .lesson-layout--pick .class-continue--main {
-    gap: 2px;
-    border: 0;
-    border-radius: 0;
-    background: none;
-    padding: 0;
-  }
-  .lesson-layout--pick .class-continue--main .lesson-btn { display: none; }
-  .lesson-layout--pick .class-toc-toolbar { display: none; }
-  .lesson-bottombar--pick .lesson-bottom-link { font-size: 14px; }
+  .lesson-layout--pick .lesson-main--single { padding: 8px 16px 24px; }
+  .lesson-layout--pick .lesson-main--single > .lesson-head { margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+    .lesson-layout--pick .lesson-main--single > .lesson-head .lesson-lead { display: none; }
+  .lesson-layout--pick .class-toc { gap: 12px; }
+  /* Không còn thanh đáy riêng (18/10/2026): "Mở tất cả / Thu gọn" về lại toolbar nhỏ trên mục lục. */
+  .lesson-layout--pick .class-toc-toolbar { display: flex; }
+  .lesson-layout--pick .class-chapter-progress small { display: none; }
+  .lesson-layout--pick .class-chapter-progress { margin-top: 2px; }
+  .lesson-layout--pick .class-chapter-progress-bar { max-width: none; }
+  .lesson-layout--pick .class-lessons { gap: 6px; margin-top: 8px; }
   .lesson-layout--pick .class-lesson {
     display: grid;
-    grid-template-columns: 26px minmax(0, 1fr);
-    column-gap: 12px;
-    row-gap: 2px;
-    align-items: start;
+    grid-template-columns: 26px minmax(0, 1fr) auto;
+    column-gap: 10px;
+    align-items: center;
+    padding: 8px 12px;
   }
-  .lesson-layout--pick .class-num { grid-row: 1 / span 2; align-self: center; }
-  .lesson-layout--pick .class-lesson-title,
-  .lesson-layout--pick .class-meta { grid-column: 2; }
-  .lesson-layout--pick .class-meta { justify-self: start; }
+  .lesson-layout--pick .class-lesson-title small { display: none; }
+  .lesson-layout--pick .class-meta { font-size: 13px; }
+  .lesson-layout--pick .class-meta--idle { display: none; }
 }
 
 /* Chưa có rail bên phải (đợt 4) -> giữ 2 cột kể cả >= 1320px, không để trống cột 3. */
 @media (min-width: 1320px) {
   .lesson-layout--pick { grid-template-columns: 272px minmax(0, 1fr); }
-}
-
-/* ---------- < 640px: thanh đáy 3 nút của trang chương thay tabbar toàn site ----------
-   Hai thanh đều position:fixed ở đáy nên không thể cùng hiện; chọn thanh của trang chương
-   (giống trang bài: nơi có thanh riêng thì tabbar tự ẩn). Chừa đúng 62px như trang bài. */
-@media (max-width: 639px) {
-  body:has(.lesson-bottombar--pick) .mobile-tabbar { display: none; }
-  body:has(.lesson-bottombar--pick) { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* Trang bài học (tối) — phong cách đọc phẳng theo trang mẫu: nền xanh đen #0f172a không quầng sáng,
@@ -374,6 +463,10 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
   --pres-line: rgba(148,163,184,.24);
   --pres-surface: rgba(15,23,42,.86);
   --pres-panel: #101a2e;
+  /* Token site đặt lại theo nền chiếu, không theo theme của trang: khung .tl-trap/.tl-check/.tl-fx
+     dùng color-mix(var(--color-panel)) nên theme tối của trang + nền chiếu sáng = hộp đen chữ mờ. */
+  --color-panel: #101a2e; --color-ink: #f1f5f9; --color-warn: #fbbf24; --color-primary: #60a5fa;
+  --color-surface-2: rgba(255,255,255,.06); --color-line-strong: rgba(255,255,255,.34);
   position: fixed; inset: 0; z-index: 120; display: flex; flex-direction: column; overflow: hidden;
   background: #0b1220; color: var(--pres-text); font-family: var(--font-body);
 }
@@ -385,6 +478,8 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
   --pres-line: rgba(15,23,42,.16);
   --pres-surface: rgba(255,255,255,.92);
   --pres-panel: #fff;
+  --color-panel: #fff; --color-ink: #0f172a; --color-warn: #b45309; --color-primary: #1d4ed8;
+  --color-surface-2: #eef1f6; --color-line-strong: #8b93a1;
   background: #f4f6fb;
 }
 
@@ -432,7 +527,10 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 @keyframes presenter-slide-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .presenter-slide { animation: none; } }
 
-.presenter-kicker { margin: 0 0 8px; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
+.presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
+.presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
+.presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -446,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -487,6 +585,44 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-keys dd { margin: 0; font-size: 13.5px; line-height: 1.45; }
 .presenter-keys kbd { border: 1px solid var(--pres-line); border-bottom-width: 2px; border-radius: 6px; background: rgba(148,163,184,.14); padding: 2px 7px; font-family: var(--font-mono), monospace; font-size: 12px; }
 .presenter-help-note { margin: 14px 0 0; border-top: 1px solid var(--pres-line); padding-top: 12px; color: var(--pres-muted); font-size: 12px; line-height: 1.55; }
+
+/* Ghi chú nhanh ngay trên trang bài học (nút nổi, chỉ giáo viên): mượn bộ kiểu của hộp ghi chú trình chiếu. */
+.lesson-note-float { --pres-text: #17233a; --pres-muted: #59678a; --pres-accent: #1d4ed8; --pres-line: rgba(15,23,42,.18); --pres-surface: rgba(255,255,255,.96); position: fixed; z-index: 45; right: 76px; bottom: 20px; }
+.lesson-note-float .presenter-note, .lesson-note-float .presenter-note-saved { right: 0; bottom: 0; }
+.lesson-note-fab { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; border: 1px solid var(--pres-line); border-radius: 999px; background: var(--pres-surface); padding: 0 14px; color: var(--pres-text); font-family: inherit; font-size: 13px; font-weight: 700; box-shadow: 0 6px 18px rgba(0,0,0,.18); cursor: pointer; }
+.lesson-note-fab:hover { border-color: var(--pres-accent); color: var(--pres-accent); }
+/* Ghi chú của HỌC SINH (StudentNoteFab): góc TRÁI để cách xa nút Báo lỗi ở góc phải (D3); nền theo token site. */
+.lesson-note-open { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; padding: 0 14px; color: var(--color-ink); font-family: inherit; font-size: 13px; font-weight: 700; cursor: pointer; text-align: left; }
+.lesson-note-open::after { content: "›"; color: var(--color-muted); font-size: 16px; }
+.student-note-float { position: fixed; z-index: 45; left: 12px; bottom: 20px; max-width: calc(100vw - 24px); }
+body:has(.lesson-bottombar) .student-note-float { bottom: calc(var(--lesson-bottombar-h, 62px) + 12px + env(safe-area-inset-bottom, 0px)); }
+.student-note-fab { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; border: 2px solid var(--color-primary, #1d4ed8); border-radius: 999px; background: var(--color-panel, #fff); padding: 0 16px 0 13px; color: var(--color-primary, #1d4ed8); font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 6px 18px -8px rgba(15,23,42,.35); }
+.student-note { width: min(360px, calc(100vw - 24px)); border: 1px solid var(--color-line-strong, #8b93a1); border-radius: 16px; background: var(--color-panel, #fff); padding: 12px 14px 14px; color: var(--color-ink, #0f172a); box-shadow: 0 16px 40px -16px rgba(15,23,42,.45); }
+.student-note-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.student-note-head p { display: grid; gap: 2px; min-width: 0; margin: 0; font-size: 15px; }
+.student-note-head p span { overflow: hidden; color: var(--color-muted, #475569); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+.student-note-head button { display: grid; width: 44px; height: 44px; margin: -8px -8px 0 0; place-items: center; border: 0; background: none; color: var(--color-muted, #475569); cursor: pointer; }
+.student-note-label { display: block; margin-bottom: 4px; font-size: 14px; font-weight: 700; }
+.student-note-body { width: 100%; min-height: 96px; resize: vertical; border: 1px solid var(--color-line-strong, #8b93a1); border-radius: 10px; background: var(--color-bg, #f5f7fa); padding: 9px 10px; color: var(--color-ink, #0f172a); font: inherit; font-size: 16px; line-height: 1.5; }
+.student-note-status { margin: 6px 0 0; color: var(--color-muted, #475569); font-size: 12.5px; }
+.student-note-others { display: grid; gap: 4px; margin: 10px 0 0; padding: 0; list-style: none; }
+.student-note-others button { display: grid; width: 100%; min-height: 44px; gap: 1px; border: 1px solid var(--color-line, rgba(15,23,42,.1)); border-radius: 10px; background: none; padding: 6px 10px; color: var(--color-ink, #0f172a); font-family: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.student-note-others button span { overflow: hidden; color: var(--color-muted, #475569); text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 767px) { .lesson-note-float { bottom: 78px; right: 12px; } .lesson-note-fab span { display: none; } .lesson-note-fab { width: 44px; justify-content: center; padding: 0; } }
+
+/* Ghi chú nhanh lúc dạy (phím N) — góc phải dưới, không che giữa trang chiếu. */
+.presenter-note { position: absolute; z-index: 40; right: clamp(12px, 2vw, 28px); bottom: clamp(76px, 11vh, 100px); display: flex; width: min(420px, calc(100vw - 24px)); flex-direction: column; gap: 8px; border: 1px solid var(--pres-line); border-radius: 14px; background: var(--pres-surface); backdrop-filter: blur(10px); padding: 12px; color: var(--pres-text); box-shadow: 0 10px 30px rgba(0,0,0,.28); }
+.presenter-note-where { margin: 0; color: var(--pres-muted); font-size: 12px; line-height: 1.4; }
+.presenter-note-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.presenter-note button { min-height: 36px; border: 1px solid var(--pres-line); border-radius: 999px; background: transparent; padding: 0 11px; color: var(--pres-text); font-family: inherit; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.presenter-note button:hover:not(:disabled) { border-color: var(--pres-accent); color: var(--pres-accent); }
+.presenter-note button.is-on { border-color: var(--pres-accent); background: rgba(96,165,250,.18); color: var(--pres-accent); }
+.presenter-note button:disabled { opacity: .4; cursor: default; }
+.presenter-note textarea { width: 100%; resize: none; border: 1px solid var(--pres-line); border-radius: 10px; background: transparent; padding: 8px 10px; color: var(--pres-text); font-family: inherit; font-size: 15px; line-height: 1.45; }
+.presenter-note textarea:focus { outline: 2px solid var(--pres-accent); outline-offset: 1px; }
+.presenter-note-error { margin: 0; color: #f87171; font-size: 12.5px; }
+.presenter-note-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.presenter-note-saved { position: absolute; z-index: 41; right: clamp(12px, 2vw, 28px); bottom: clamp(76px, 11vh, 100px); margin: 0; border: 1px solid var(--pres-accent); border-radius: 999px; background: var(--pres-surface); padding: 6px 14px; color: var(--pres-accent); font-size: 13px; font-weight: 600; }
 
 .presenter-progress { position: absolute; z-index: 25; inset: auto 0 0; height: 3px; background: var(--pres-line); }
 .presenter-progress > span { display: block; height: 100%; background: var(--pres-accent); transition: width .2s; }
@@ -547,6 +683,15 @@ html[data-theme="light"] .read-zone-tools { --lesson-line: rgba(15,23,42,.18); -
 /* Dịu mắt TOÀN TRANG (khác .lesson-page.is-dim chỉ phủ khối nội dung): ReadingZone bật theme sáng
    rồi phủ tông kem/nâu lên biến — cùng bộ màu với bài học: #33291a/#f5efe0 = 12,4:1, #6b5a3e = 5,8:1. */
 html.is-dim[data-theme="light"] { --color-bg: #f5efe0; --color-panel: #fbf7ea; --color-panel-deep: #fbf7ea; --color-ink: #33291a; --color-muted: #6b5a3e; --color-line: rgba(120,96,40,.24); }
+/* Trang phụ huynh + Dịu mắt: giữ AAA 7:1 trên nền kem #f5efe0 (token chung chỉ 5,8:1; khối `html:not(.is-dim) .parent-page` không áp khi Dịu mắt bật). */
+html.is-dim[data-theme="light"] .parent-page {
+  --color-muted: #57492f;
+  --color-primary: #1e40af;
+  --color-primary-dark: #1e3a8a;
+  --color-ok: #064e3b;
+  --color-warn: #78350f;
+  --color-danger: #991b1b;
+}
 html.is-dim[data-theme="light"] body { background-color: #f5efe0; color: #33291a; }
 html.is-dim[data-theme="light"] .text-white { color: #33291a; }
 html.is-dim[data-theme="light"] :is(.text-slate-200, .text-slate-300, .text-slate-400, .text-slate-500) { color: #6b5a3e; }
@@ -682,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -696,20 +845,927 @@ html[data-theme="light"] .exam-content .bt-note { color: #475569; }
 .exam-content .bt-run:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
 html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3); background: rgba(15,23,42,.04); }
 
+/* Bài tập mẫu — tự giải từng bước (components/lessons/StepwiseSolution.tsx, 9/10/2026). D2 đích chạm ≥ 44px, L1 phản hồi tức thì, N7 một kiểu nhấn. */
+.exam-content .bt-step--ask { padding: 12px 12px 12px; border: 1px dashed rgba(255,255,255,.22); border-radius: 10px; }
+.exam-content .bt-step--locked { opacity: .45; margin: 0 0 14px; }
+.exam-content .bt-ask { margin: 8px 0 0 36px; }
+.exam-content .bt-ask + .bt-ask { margin-top: 14px; }
+.exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
+.exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
+.exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
+.exam-content .bt-ask-unit { color: #94a3b8; }
+.exam-content .bt-ask-row .lesson-btn-ghost { min-height: 44px; }
+.exam-content .bt-choice { display: block; width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid rgba(255,255,255,.22); border-radius: 9px; background: rgba(255,255,255,.03); color: inherit; font-size: inherit; text-align: left; cursor: pointer; }
+.exam-content .bt-choice:hover { background: rgba(255,255,255,.07); }
+.exam-content .bt-choice:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; }
+.exam-content .bt-feedback { margin: 8px 0 0; padding: 8px 12px; border-radius: 8px; font-size: 15px; }
+.exam-content .bt-feedback--wrong { background: rgba(248,113,113,.12); }
+.exam-content .bt-feedback--ok { background: rgba(52,211,153,.10); }
+.exam-content .bt-show-all { display: block; margin: 4px 0 18px 36px; min-height: 44px; padding: 0; border: 0; background: none; color: #94a3b8; font-size: 14px; text-decoration: underline; cursor: pointer; }
+.exam-content .bt-flash { border-radius: 10px; box-shadow: 0 0 0 3px rgba(251,191,36,.6); transition: box-shadow .4s; }
+.bt-goroi-btn { display: block; width: 100%; min-height: 44px; white-space: normal; text-align: left; }
+.bt-nhan-dang { margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid currentColor; border-radius: 0 8px 8px 0; background: rgba(255,255,255,.04); font-size: 15px; line-height: 1.6; }
+.bt-nhan-dang .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .exam-content :is(.bt-step--ask, .bt-ask-input, .bt-choice) { border-color: rgba(15,23,42,.28); background: rgba(15,23,42,.03); }
+html[data-theme="light"] .exam-content .bt-choice:hover { background: rgba(15,23,42,.07); }
+html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: #475569; }
+html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
+html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
+html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
+
+/* ==========================================================================
+   NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
+   ==========================================================================
+   Vì sao có khối này: trước đây theme TỐI là mặc định, nên hàng trăm chỗ trong JSX viết
+   thẳng class màu của nền tối — `bg-[#0B1020]`, `bg-white/5` (ô sáng mờ trên nền đen),
+   `border-white/10`, gradient `from-[#172c46]`, quầng sáng `shadow-[0_0_24px_…]`. Bật nền
+   sáng lên thì những chỗ đó thành mảng xám bết hoặc mảng tối lẫn trong trang trắng — đúng
+   cảm giác "màu không đẹp" mà thầy thấy.
+
+   Cách xử lý ở đây là LƯỚI AN TOÀN theo token, không phải nguồn màu:
+   · quét bằng attribute selector KHÔNG phân biệt hoa/thường (`i`) vì JSX viết lẫn
+     `bg-[#0B1020]` và `bg-[#0b1020]`, kèm cả biến thể mờ `/80`, `/[0.98]`;
+   · `[class~="…"]` (khớp ĐÚNG một token class) cho các idiom `bg-white/10` để KHÔNG đụng
+     `hover:bg-white/20` — biến thể hover xử riêng, nếu không nút mất phản hồi khi trỏ;
+   · mọi giá trị lấy từ token ở @theme, nên đổi bảng màu chỉ sửa một nơi.
+   Sửa gốc vẫn phải làm ở component (bỏ hex, dùng bg-panel/text-ink/border-line) — lưới này
+   chỉ để không còn ô tối nào lọt ra ngoài. Khi component đã sạch thì các rule dưới thành vô hại.
+   ========================================================================== */
+
+/* (1) Nền tối hard-code → mặt thẻ. Mọi biến thể hoa/thường + độ mờ đều khớp. */
+html[data-theme="light"] [class*="bg-[#04060a]" i],
+html[data-theme="light"] [class*="bg-[#05070b]" i],
+html[data-theme="light"] [class*="bg-[#050914]" i],
+html[data-theme="light"] [class*="bg-[#070b16]" i],
+html[data-theme="light"] [class*="bg-[#080d18]" i],
+html[data-theme="light"] [class*="bg-[#080d1a]" i],
+html[data-theme="light"] [class*="bg-[#080d1d]" i],
+html[data-theme="light"] [class*="bg-[#0a1020]" i],
+html[data-theme="light"] [class*="bg-[#0b1020]" i],
+html[data-theme="light"] [class*="bg-[#0b1220]" i],
+html[data-theme="light"] [class*="bg-[#0b1324]" i],
+html[data-theme="light"] [class*="bg-[#10192a]" i],
+html[data-theme="light"] [class*="bg-[#111a2e]" i],
+html[data-theme="light"] [class*="bg-[#172033]" i] {
+  background-color: var(--color-panel) !important;
+}
+
+/* (2) Ô sáng mờ trên nền tối (`bg-white/5`) → ô xám nhạt trên nền sáng. Giữ nguyên thứ bậc
+   đậm/nhạt giữa các mức để chỗ nào đậm hơn vẫn nổi hơn. */
+html[data-theme="light"] [class~="bg-white/5"],
+html[data-theme="light"] [class~="hover:bg-white/5"]:hover,
+html[data-theme="light"] [class~="bg-white/[.01]"],
+html[data-theme="light"] [class~="bg-white/[0.01]"] { background-color: rgba(15, 23, 42, .035) !important; }
+html[data-theme="light"] [class~="bg-white/[.02]"],
+html[data-theme="light"] [class~="bg-white/[0.02]"],
+html[data-theme="light"] [class~="bg-white/[.025]"],
+html[data-theme="light"] [class~="bg-white/[0.025]"],
+html[data-theme="light"] [class~="bg-white/[.03]"],
+html[data-theme="light"] [class~="bg-white/[0.03]"],
+html[data-theme="light"] [class~="bg-white/[.035]"],
+html[data-theme="light"] [class~="bg-white/[0.035]"],
+html[data-theme="light"] [class~="bg-white/[.04]"],
+html[data-theme="light"] [class~="bg-white/[0.04]"],
+html[data-theme="light"] [class~="bg-white/[.05]"],
+html[data-theme="light"] [class~="bg-white/[0.05]"],
+html[data-theme="light"] [class~="bg-white/[.06]"],
+html[data-theme="light"] [class~="bg-white/[0.06]"],
+html[data-theme="light"] [class~="bg-white/[.07]"],
+html[data-theme="light"] [class~="bg-white/[0.07]"],
+html[data-theme="light"] [class~="bg-white/[.08]"],
+html[data-theme="light"] [class~="bg-white/[0.08]"] { background-color: rgba(15, 23, 42, .05) !important; }
+html[data-theme="light"] [class~="bg-white/10"],
+html[data-theme="light"] [class~="hover:bg-white/10"]:hover { background-color: rgba(15, 23, 42, .055) !important; }
+html[data-theme="light"] [class~="bg-white/[0.14]"],
+html[data-theme="light"] [class~="bg-white/15"],
+html[data-theme="light"] [class~="hover:bg-white/15"]:hover { background-color: rgba(15, 23, 42, .075) !important; }
+html[data-theme="light"] [class~="bg-white/20"],
+html[data-theme="light"] [class~="hover:bg-white/20"]:hover { background-color: rgba(15, 23, 42, .09) !important; }
+
+/* (3) Viền trắng mờ trên nền tối → viền xám trên nền sáng. Không đụng /60 và /70: đó là khung
+   trắng cố ý đè LÊN ảnh/camera (QrScannerCard), phải giữ trắng. */
+html[data-theme="light"] [class~="border-white/5"],
+html[data-theme="light"] [class~="hover:border-white/5"]:hover { border-color: rgba(15, 23, 42, .06) !important; }
+html[data-theme="light"] [class~="border-white/10"],
+html[data-theme="light"] [class~="hover:border-white/10"]:hover { border-color: rgba(15, 23, 42, .10) !important; }
+html[data-theme="light"] [class~="border-white/15"],
+html[data-theme="light"] [class~="hover:border-white/15"]:hover { border-color: rgba(15, 23, 42, .14) !important; }
+html[data-theme="light"] [class~="border-white/20"],
+html[data-theme="light"] [class~="hover:border-white/20"]:hover { border-color: rgba(15, 23, 42, .18) !important; }
+html[data-theme="light"] [class~="border-white/25"],
+html[data-theme="light"] [class~="hover:border-white/25"]:hover { border-color: rgba(15, 23, 42, .22) !important; }
+html[data-theme="light"] [class~="border-white/30"],
+html[data-theme="light"] [class~="hover:border-white/30"]:hover { border-color: rgba(15, 23, 42, .26) !important; }
+html[data-theme="light"] [class~="border-white/40"],
+html[data-theme="light"] [class~="hover:border-white/40"]:hover { border-color: rgba(15, 23, 42, .34) !important; }
+html[data-theme="light"] [class~="divide-white/5"] > :not([hidden]) ~ :not([hidden]) { border-color: rgba(15, 23, 42, .06) !important; }
+html[data-theme="light"] [class~="divide-white/10"] > :not([hidden]) ~ :not([hidden]) { border-color: rgba(15, 23, 42, .10) !important; }
+
+/* (4) Gradient nền tối + quầng sáng neon (M6: không gradient/glow ở vùng đọc và làm bài).
+   `background-image: none` là cách chắc nhất vì Tailwind dựng gradient qua biến --tw-gradient-*. */
+html[data-theme="light"] [class*="from-[#172c46]" i],
+html[data-theme="light"] [class*="via-[#0e1c32]" i],
+html[data-theme="light"] [class*="to-[#071426]" i],
+html[data-theme="light"] [class*="to-[#091627]" i],
+html[data-theme="light"] [class*="to-[#101a3a]" i],
+html[data-theme="light"] [class*="from-[#183a4a]" i],
+html[data-theme="light"] [class*="from-[#0b1020]" i],
+html[data-theme="light"] [class*="to-[#0b1020]" i] { background-image: none !important; }
+html[data-theme="light"] [class*="shadow-[0_0_"],
+html[data-theme="light"] [class*="shadow-[0_2px_4px_rgba(0,0,0"] { box-shadow: 0 1px 2px rgb(15 23 42 / .06) !important; }
+
+/* (5) Hai chỗ đặc biệt, phải đổi cả nền lẫn chữ vì chữ thừa hưởng màu của nền tối:
+   · badge 📖 của bài học (nền navy đậm, không đặt màu chữ) → chip nhấn nhạt;
+   · dải cảnh báo rời trang khi làm bài (nền nâu đậm + chữ amber) → nền amber rất nhạt. */
+html[data-theme="light"] [class*="bg-[#1d3461]" i] {
+  background-color: var(--color-primary-soft) !important;
+  color: var(--color-primary-dark) !important;
+}
+html[data-theme="light"] [class*="bg-[#2a2210]" i] {
+  background-color: #fffbeb !important;
+  border-color: #fcd34d !important;
+}
+/* Nút đặc màu teal đậm ở trang chủ (bg-[#155e75] + chữ trắng, hover bg-[#0e7490]): theo M3 chỉ
+   giữ MỘT màu nhấn cho hành động, nên đưa về primary thay vì thêm sắc độ bão hoà thứ hai. */
+html[data-theme="light"] [class*="bg-[#155e75]" i],
+html[data-theme="light"] [class*="bg-[#0e7490]" i] { background-color: var(--color-primary) !important; }
+
+/* (6) Không gian học CNC: vài mảng tối viết trong CSS (không phải class JSX) nên lưới ở trên
+   không với tới. Khung code thì CỐ Ý giữ tối (như trình soạn thảo) — chỉ đổi các mảng UI. */
+html[data-theme="light"] .cnc-embedded .cnc-programming-tabs button,
+html[data-theme="light"] .cnc-embedded .cnc-programming-suite > div.grid > div.bg-white,
+html[data-theme="light"] .cnc-embedded .cnc-rubric-group {
+  border-color: var(--color-line) !important;
+  background: var(--color-panel) !important;
+  color: var(--color-muted);
+}
+html[data-theme="light"] .cnc-embedded .cnc-rubric-group > header { background: var(--color-surface-2) !important; color: var(--color-ink); }
+
+/* ==========================================================================
+   PHẠM VI THEO NHÓM NGƯỜI XEM — cùng một bảng màu, khác số đo thị giác
+   ==========================================================================
+   Không phải "mỗi trang một bộ màu" (như vậy là phá N4/M3 và làm site rối), mà là: cùng hệ
+   thần, đổi đúng những chỗ nghiên cứu nói phải đổi cho từng lứa tuổi. */
+
+/* PHỤ HUYNH 45–60 — docs/QUY-TAC-THIET-KE-PHU-HUYNH.md (P1, P2, P5, P6).
+   Nền hơi ngả ấm (không dùng trắng tinh để giảm chói với người lão thị), chữ phụ tối hơn để
+   đạt ≥7:1 (AAA), nhấn dùng xanh navy đậm cho trang trọng và đủ tương phản. Cỡ chữ và đích
+   chạm đã có ở khối "P1/P2/P4 — khối PHỤ HUYNH" phía trên.
+
+   `html:not(.is-dim)` là BẮT BUỘC: "Dịu mắt" đặt token trên <html>, mà token khai ở phần tử con
+   luôn thắng token thừa hưởng — thiếu điều kiện này thì bật Dịu mắt ở /phu-huynh vẫn ra nền trắng
+   ấm thay vì nền kem, tức là vô hiệu hoá đúng tính năng dành cho người lão thị. */
+html:not(.is-dim) .parent-page {
+  --color-bg: #f7f7f4;
+  --color-panel: #ffffff;
+  --color-surface-2: #f1f1ec;
+  --color-ink: #14181f;          /* 15,9:1 trên #f7f7f4 */
+  --color-muted: #3d4653;        /* 8,9:1 trên #f7f7f4, 9,8:1 trên trắng — vượt AAA 7:1 */
+  --color-line: rgba(20, 24, 31, .14);
+  /* Phụ huynh phải thấy rõ ô nhập/viền hơn học sinh ⇒ viền đậm hơn (4,2:1 trên trắng). */
+  --color-line-strong: #767f8d;
+  --color-primary: #1e40af;      /* 8,7:1 với chữ trắng */
+  --color-primary-dark: #1e3a8a;
+  --color-primary-soft: #eef1f8;
+  /* P2 đòi 7:1 (AAA) cho khối phụ huynh, mà tông chung của ba màu trạng thái chỉ đạt
+     5,1 / 4,7 / 6,0 trên nền ấm #f7f7f4 — vẫn qua AA nhưng hụt mức tài liệu đặt ra. Ba mã dưới
+     đây là bản đậm hơn, đo lại trên #f7f7f4: ok 7,4 · warn 8,5 · danger 7,7:1. */
+  --color-ok: #065f46;
+  --color-warn: #78350f;
+  --color-danger: #991b1b;
+}
+/* Nền ấm của trang phụ huynh phải phủ hết chiều cao màn hình, nếu không mép dưới lộ nền trung
+   tính của site và trang trông "lai" hai tông. Để RIÊNG ngoài khối token trên, nhờ vậy chế độ
+   Dịu mắt vẫn đổi được nền sang kem. */
+.parent-page { background: var(--color-bg); }
+
+/* KHU GIÁO VIÊN / QUẢN TRỊ — mật độ cao, nhiều bảng, không cần "không khí" của trang học sinh:
+   nền xám trung tính hơn một bậc để vùng dữ liệu (bảng trắng) tách khỏi nền, và cỡ chữ gốc
+   nhỏ hơn (14px, đã đặt ở .admin-shell) vì người dùng là giáo viên trên laptop. */
+html[data-theme="light"] .teacher-dashboard {
+  --color-bg: #f4f5f7;
+  --color-panel: #ffffff;
+  --color-surface-2: #eceef2;
+  --color-line: rgba(15, 23, 42, .12);
+}
+
+/* RP bài lý thuyết: thanh nộp câu tự chấm (đích chạm >=44px) */
+.theory-rp-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: var(--fs-sm); color: #cbd5e1; }
+.theory-rp-bar .lesson-done { min-height: 44px; color: #6ee7b7; border-color: rgba(16,185,129,.5); }
+.theory-rp-bar .lesson-done:disabled { opacity: .5; cursor: not-allowed; }
+html[data-theme="light"] .theory-rp-bar { color: #334155; }
+
+/* Bảng dữ liệu trong câu hỏi (lib/question-table.ts): kẻ ô, giãn ô, cuộn ngang trên điện thoại (N1, M2). */
+.q-table-wrap { overflow-x: auto; margin: 10px 0; max-width: 100%; }
+.q-table { border-collapse: collapse; font-size: .95em; min-width: 50%; }
+.q-table :is(th, td) { border: 1px solid rgba(100,116,139,.55); padding: 7px 14px; text-align: center; vertical-align: middle; white-space: nowrap; }
+.q-table th { background: rgba(148,163,184,.18); font-weight: 600; }
+.q-table :is(th, td):has(br) { white-space: normal; }
+
+/* Bài Anh văn chuyên ngành (AVCN, lớp avcn): thẻ từ vựng có ảnh, câu đọc chạm hiện dịch, nút nghe 🔊
+   (<button data-tl-speak> — trang bài học xử lý uỷ quyền, HTML lưu DB không chứa JS). Mẫu: content/lesson-samples/avcn-*. */
+.exam-content .avcn-photo img { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; border-radius: 12px; }
+.exam-content .avcn-photo figcaption { opacity: .85; }
+.exam-content .avcn-cards { display: grid; gap: 10px; margin: 10px 0 14px; }
+.exam-content .avcn-card { display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: start; padding: 10px; border: 1px solid rgba(148,163,184,.35); border-radius: 12px; }
+.exam-content .avcn-card--noimg { grid-template-columns: 1fr; }
+.exam-content .avcn-card img { width: 112px; height: 84px; object-fit: cover; border-radius: 8px; }
+.exam-content .avcn-card__body p { margin: 0 0 4px; text-align: left; }
+.exam-content .avcn-term { font-weight: 700; font-size: 1.1rem; }
+.exam-content .avcn-term small { font-weight: 400; font-size: .9rem; opacity: .8; }
+.exam-content .avcn-star { font-size: .8rem; }
+.exam-content .avcn-vi { color: #22d3ee; font-weight: 600; }
+html[data-theme="light"] .exam-content .avcn-vi { color: #0e7490; }
+.exam-content .avcn-def { font-size: .95rem; }
+.exam-content .tl-speak { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; padding: 0 6px; border: 1px solid rgba(148,163,184,.4); border-radius: 8px; background: transparent; color: inherit; cursor: pointer; font-size: 1rem; vertical-align: middle; }
+.exam-content .tl-speak:hover { border-color: #22d3ee; }
+.exam-content .avcn-sent { margin: 6px 0; }
+.exam-content .avcn-sent > summary { font-weight: 400; line-height: 1.6; }
+.exam-content .avcn-n { font-weight: 700; opacity: .7; margin-right: 4px; }
+.exam-content .avcn-trans { opacity: .9; }
+.exam-content .avcn-list { padding-left: 18px; }
+.exam-content .avcn-list li { margin: 6px 0; text-align: left; }
+.exam-content .avcn-box { padding: 8px 12px; border: 1px dashed rgba(148,163,184,.6); border-radius: 10px; text-align: left; }
+.exam-content .avcn-passage { padding: 12px 14px; border-left: 3px solid #22d3ee; background: rgba(148,163,184,.08); border-radius: 0 10px 10px 0; margin: 10px 0; }
+.exam-content .avcn-passage p { margin: 0; text-align: left; line-height: 1.7; }
+@media (max-width: 420px) { .exam-content .avcn-card { grid-template-columns: 88px 1fr; } .exam-content .avcn-card img { width: 88px; height: 66px; } }
+.exam-content .avcn-card.avcn-card--noimg { grid-template-columns: 1fr; }
+.exam-content .avcn-tbl :is(th, td):first-child { white-space: nowrap; }
+.exam-content .avcn-sent > summary::after { font-size: 1.3rem; line-height: 1; }
+.exam-content .avcn-term .tl-speak { margin-left: 2px; }
+.exam-content .avcn-photo figcaption { font-size: .9rem; }
+
+/* Vinh danh tuần: hiệu ứng chạy MỘT lần khi cuộn tới bục (sao băng + pháo hoa quanh hạng 1); tắt khi giảm chuyển động (B4). */
+.honor-fx { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .honor-fx { display: block; }
+  .honor-play .honor-shoot { animation: honor-shoot 1.4s ease-out 0.3s 1 both; }
+  .honor-play .honor-shoot-2 { animation-delay: 1.1s; }
+  .honor-play .honor-spark { animation: honor-spark 1.6s ease-out 0.5s 1 both; }
+  .honor-play .honor-glint { animation: honor-glint 1.2s ease-in-out 0.4s 2 both; }
+}
+@keyframes honor-shoot {
+  0% { transform: translate(0, 0) rotate(35deg); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translate(190px, 130px) rotate(35deg); opacity: 0; }
+}
+@keyframes honor-spark {
+  0% { transform: rotate(var(--a)) translateX(0) scale(1); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: rotate(var(--a)) translateX(var(--d)) scale(0.2); opacity: 0; }
+}
+@keyframes honor-glint {
+  0%, 100% { opacity: 0; transform: scale(0.4); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+/* Nhãn đã làm/điểm cao nhất dưới tên đề ở kệ đề lớp (ExamShelf, 17/10/2026, N3). */
+.class-done-tag { display: block; margin-top: 2px; color: #94a3b8; font-size: 13px; font-weight: 600; }
+.class-done-tag.is-pass { color: #6ee7b7; }
+.class-done-tag.is-fail { color: #fbbf24; }
+html[data-theme="light"] .class-done-tag { color: #475569; }
+html[data-theme="light"] .class-done-tag.is-pass { color: #047857; }
+html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
+
+/* Danh sách "Dạng" trong bài lý thuyết: mỗi dạng một khối, mỗi ý một dòng, có khoảng thở giữa các dạng (N1, N5, B2) */
+.exam-content ul.tl-dang { padding-left: 1.1em; }
+.exam-content ul.tl-dang > li { margin: 0 0 1em; line-height: 1.7; }
+.exam-content ul.tl-dang > li:last-child { margin-bottom: 0; }
+
+/* Khối công thức của bài lý thuyết (.tl-fx): tên → công thức giữa khung → bảng "trong đó" canh cột (thầy chốt 21/10/2026).
+   Mayer: tiệm cận không gian (công thức và chú giải liền nhau), báo hiệu một cấp (N1, N7, B2). */
+.exam-content .tl-fx > p { margin: 0; }
+.exam-content .tl-fx-name { font-weight: 700; margin-bottom: 6px !important; text-align: left; }
+.exam-content .tl-fx-cond { margin-top: 10px !important; font-size: .9em; opacity: .85; text-align: center; }
+.exam-content .tl-fx .katex-display { margin: 4px 0; padding: 6px 0; border: 0; background: none; text-align: center; overflow-x: auto; overflow-y: hidden; }
+.exam-content .tl-fx .katex-display > .katex { display: block; }
+.exam-content ul.tl-fx-def { list-style: none; margin: 12px 0 0; padding: 10px 0 0; border-top: 1px dashed var(--color-line, rgba(148,163,184,.4)); display: grid; grid-template-columns: max-content 1fr; gap: 6px 10px; align-items: baseline; text-align: left; }
+.exam-content ul.tl-fx-def > li { display: contents; }
+.exam-content ul.tl-fx-def .tl-sym { text-align: right; white-space: nowrap; }
+.exam-content ul.tl-fx-def .tl-sym::after { content: " :"; }
+.exam-content .tl-fx-note { margin-top: 10px !important; font-size: .95em; text-align: left; }
+/* Dòng có công thức nội dòng cần dòng cao hơn để phân số (cao ~2,4 dòng chữ) không đè dòng kề */
+.lesson-page .exam-content :where(p, li):has(.katex) { line-height: 2; }
+.lesson-page .exam-content :where(p, li) .katex { line-height: 1.3; }
+
+/* Hệ khung có nghĩa (thầy chốt 21/10/2026, bài mới chọn dùng bằng cách thêm lớp; bài cũ không đổi).
+   CHỈ BA loại khung, icon tròn ở góc phải trên, màu theo ĐÚNG token của docs/MAU-NEN-SANG.md (M3):
+     📌 phải nhớ (.tl-fx công thức, .tl-keep mang về) — viền trung tính đậm (màu mực), KHÔNG dùng màu nhấn/trạng thái
+     ⚠️ bẫy mất điểm (.tl-trap) — --color-warn (cần chú ý); không dùng đỏ vì đỏ chỉ để "sai" ở phản hồi quiz bên trong
+     ✍️ tự kiểm tra (.tl-check) — --color-primary (khối có thứ bấm được)
+   Mọi thứ còn lại là ghi chú: .tl-note (vạch trái mỏng trung tính), .tl-more (mục bấm xem). Không để khung nằm trong khung.
+   Tương phản viền ≥ 3:1 ở cả hai theme (WCAG 1.4.11); nghĩa nằm ở icon + nhãn, không chỉ ở màu (M4). */
+.exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) { --kc: var(--color-ink, #0f172a); position: relative; margin: 30px 0 18px; padding: 16px 14px 14px; border: 2px solid var(--kc); border-radius: 16px; background: var(--color-surface-2, rgba(148,163,184,.08)); }
+.exam-content :is(.tl-fx, .tl-keep)::before { content: "📌"; }
+.exam-content .tl-trap { --kc: var(--color-warn, #b45309); background: color-mix(in srgb, var(--kc) 7%, var(--color-panel, #fff)); }
+.exam-content .tl-trap::before { content: "⚠️"; }
+.exam-content .tl-check { --kc: var(--color-primary, #1d4ed8); background: color-mix(in srgb, var(--kc) 6%, var(--color-panel, #fff)); }
+.exam-content .tl-check::before { content: "✍️"; }
+.exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check)::before { position: absolute; top: -17px; right: 14px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--color-panel, #fff); border: 2px solid var(--kc); font-size: 17px; line-height: 1; transform: rotate(8deg); }
+.exam-content :is(.tl-trap, .tl-check) > :is(h4, .tl-label):first-child { margin-top: 0; }
+.exam-content .tl-box.tl-note { border: 0; border-left: 3px solid var(--color-line-strong, #8b93a1); border-radius: 0; background: none; padding: 2px 0 2px 14px; margin: 18px 0; }
+.exam-content .tl-details.tl-more { border: 0; border-left: 3px solid var(--color-line-strong, #8b93a1); border-radius: 0; background: none; margin: 12px 0; }
+.exam-content .tl-more > summary { padding: 6px 12px; }
+.exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
+.exam-content .tl-more > :last-child { margin-bottom: 6px; }
+.exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
+
+/* ============================================================================================
+   KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
+   Rail trái luôn là "mình đang ở đâu" (B5): trang chương = danh sách chương, trang bài = mục lục bài.
+   Đầu trang cùng mẫu: đường dẫn + công cụ một hàng, H1 cùng cỡ (C3), một dòng meta. Một điểm nổi mỗi trang (B2).
+   4 cỡ: ≥1024 (máy tính, iPad ngang) 2 cột · 640–1023 (iPad dọc) 1 cột + thanh đáy + ngăn kéo trái · <640 điện thoại.
+   ============================================================================================ */
+
+/* ---- Đầu trang bài: một lưới cho mọi cỡ ---- */
+.lesson-page .lesson-head {
+  position: relative; display: grid; align-items: center; column-gap: 8px; row-gap: 2px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  grid-template-areas: "back crumb present aa drawer" "title title title title title" "meta meta meta meta meta";
+}
+.lesson-page .lesson-head-text { display: contents; }
+.lesson-page .lesson-head-back { grid-area: back; }
+.lesson-page .lesson-head .lesson-breadcrumb { grid-area: crumb; min-width: 0; align-self: center; }
+.lesson-page .lesson-head h1 { grid-area: title; margin-top: 4px; }
+.lesson-page .lesson-head .lesson-meta { grid-area: meta; }
+.lesson-page .lesson-head .lesson-tool-toggle { grid-area: aa; display: inline-flex; width: 44px; height: 44px; }
+.lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
+.lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
+/* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
+.lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
+.lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
+.lesson-page .lesson-head .lesson-tools .lesson-tool { justify-content: flex-start; min-height: 44px; }
+.lesson-page .lesson-head .lesson-fonttools button { min-height: 44px; }
+
+/* ---- Bài trước / Bài sau ở cuối bài ---- */
+.lesson-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0 8px; }
+.lesson-pager-link { display: grid; gap: 2px; min-height: 56px; align-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 16px; color: var(--color-ink); font-size: 15px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-pager-link small { color: var(--color-muted); font-size: 13px; font-weight: 500; }
+.lesson-pager-link:hover { border-color: var(--lesson-accent-line); }
+.lesson-pager-link--next { grid-column: 2; border-color: var(--lesson-accent-line); text-align: right; color: var(--lesson-accent-text); }
+
+/* ---- Rail trái trang bài ---- */
+.lesson-rail-back { display: flex; min-height: 44px; align-items: center; gap: 6px; color: var(--color-muted); font-size: 14px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-rail-back:hover { color: var(--lesson-accent-text); }
+.lesson-nav--rail { display: grid; gap: 12px; align-content: start; }
+.lesson-nav--rail .lesson-toc ol { max-height: none; }
+.lesson-nav--rail .lesson-toc a { min-height: 40px; align-content: center; padding: 8px 10px; border-radius: 0 8px 8px 0; font-size: 14px; }
+
+/* Cột chữ ≤ ~62 ký tự (C2): giới hạn đoạn văn, không giới hạn hình/bảng. */
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 36em; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail { grid-template-columns: 248px minmax(0, 1fr); gap: 40px; max-width: 1200px; }
+  .lesson-layout--rail .lesson-nav--rail { position: sticky; top: 92px; max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-bottom: 72px; }
+  .lesson-layout--rail .lesson-main { max-width: 760px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 760px; max-width: 760px; }
+  .lesson-page .lesson-head { margin: 0 0 16px; }
+  .lesson-page .lesson-head-back { display: none; }
+  .lesson-page .lesson-head h1, .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 32px; line-height: 1.2; }
+}
+/* iPad ngang (1024–1279): rail hẹp lại, nút Trình chiếu chỉ còn icon. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-layout--rail { grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding-inline: 24px; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+
+/* ---- < 1024 (iPad dọc + điện thoại): thanh bài thay thanh site, thanh đáy + ngăn kéo ---- */
+@media (max-width: 1023px) {
+  body:has(.lesson-page) header[data-site-navbar] { display: none; }
+  /* Chỉ khi bài đã dựng (.lesson-page có mặt) — lúc tải/lỗi navbar vẫn hiện nên phải giữ khoảng đệm. */
+  body:has(.lesson-page) main.lesson-page-main { padding-top: 0 !important; }
+  .lesson-layout--rail .lesson-nav--rail { display: none; }
+  .lesson-page .lesson-tabs { top: 0; }
+  .lesson-page .lesson-review-banner { top: 56px; }
+  .lesson-page .lesson-head { padding-top: 8px; }
+  .lesson-page .lesson-head .lesson-tools { top: 56px; }
+  .lesson-page .lesson-head-back { display: inline-flex; width: 44px; height: 44px; }
+  /* Tên chương nhỏ ở hàng đầu thay cho cả đường dẫn (biết mình ở chương nào, không lặp tên bài — N4). */
+  .lesson-page .lesson-breadcrumb { display: flex; flex-wrap: nowrap; overflow: hidden; }
+  .lesson-page .lesson-crumb-class { display: none !important; }
+  .lesson-page .lesson-crumb-chapter { display: block !important; overflow: hidden; color: var(--color-muted); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-pager { display: none; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trước đây Bài trước/Bài sau treo ở đầu trang tablet; giờ là thanh đáy giống điện thoại, rộng tối đa 560px (D3/B6). */
+  .lesson-page .lesson-head h1 { font-size: 26px; }
+  .lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-tabs ol { justify-content: center; }
+  body:has(.lesson-page) { padding-bottom: calc(var(--lesson-bottombar-h, 72px) + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottombar { position: fixed; inset: auto 0 0; z-index: 45; display: grid; grid-template-columns: 48px repeat(3, minmax(0, 1fr)); align-items: center; gap: 10px; border-top: 1px solid var(--lesson-line); background: var(--color-panel); padding: 10px max(16px, calc((100vw - 600px) / 2)) calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottom-link, .lesson-page .lesson-bottom-done { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .lesson-page .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+  .lesson-page .lesson-bottom-done { border-color: var(--lesson-accent-line); background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-page .lesson-bottom-done.is-done { color: var(--color-ok, #047857); }
+  .lesson-page .lesson-checkbox { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 5px; }
+  .lesson-page .lesson-bottom-step { display: none; }
+  .lesson-page.is-drawer-open .lesson-bottombar { display: none; }
+  /* Đề kiểm tra: Bài trước/Bài sau đã ở thanh đáy — bỏ hàng lặp ở đầu trang (D3). */
+  .lesson-layout--exam .lesson-nav--compact { display: none; }
+  /* Ngăn kéo mục lục trượt từ cạnh TRÁI — đúng cạnh của rail trên máy tính (B5/B7). */
+  .lesson-page .lesson-drawer { display: block; position: fixed; inset: 0; z-index: 60; }
+  .lesson-page .lesson-drawer-scrim { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(2, 6, 15, .45); cursor: pointer; }
+  .lesson-page .lesson-drawer-sheet { position: absolute; inset: 0 auto 0 0; display: flex; width: min(380px, 86vw); flex-direction: column; border-right: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--lesson-line); padding: 14px 16px 12px; }
+  .lesson-page .lesson-drawer-title { margin: 0; color: var(--color-ink); font-size: 16px; font-weight: 700; }
+  .lesson-page .lesson-drawer-head small { display: block; margin-top: 3px; color: var(--color-muted); font-size: 13px; }
+  .lesson-page .lesson-drawer-head button { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); cursor: pointer; }
+  .lesson-page .lesson-drawer-body { overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 24px; }
+  .lesson-page .lesson-bottom-link.is-empty { opacity: .35; }
+  body:has(.lesson-bottombar) .bug-fab { bottom: calc(var(--lesson-bottombar-h, 72px) + 12px); z-index: 46; }
+  .lesson-page .lesson-drawer-body .lesson-toc ol { max-height: none; }
+  .lesson-page .lesson-drawer-body .lesson-toc a { min-height: 44px; align-content: center; font-size: 15px; }
+}
+@media (max-width: 639px) {
+  .lesson-page .lesson-head h1 { font-size: 22px; }
+}
+
+/* Cây chương, ô tìm, thẻ tiến độ trong ngăn kéo: dùng chung điện thoại + iPad dọc (ngăn kéo có ở mọi cỡ < 1024px từ 26/10/2026). */
+@media (max-width: 1023px) {
+  /* Hộp trong ngăn kéo (mục lục bài, mức nắm vững, cây khoá) cách nhau đều 14px. */
+  .lesson-page .lesson-drawer-body { display: grid; gap: 14px; align-content: start; }
+  .lesson-drawer-body .lesson-panel { border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 14px; }
+  .lesson-drawer-body .lesson-nav-search { display: flex; align-items: center; gap: 8px; margin: 10px 0; border: 1px solid var(--lesson-line); border-radius: 10px; background: var(--lesson-surface); padding: 8px 10px; color: var(--color-muted); }
+  .lesson-drawer-body .lesson-nav-search input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--color-ink); font-size: 16px; }
+  .lesson-drawer-body .lesson-toc a { font-size: 13.5px; }
+  .lesson-drawer-body .lesson-progress-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 12px; }
+  .lesson-drawer-body .lesson-progress-summary > div:last-child { flex: 1 1 140px; min-width: 0; }
+  .lesson-drawer-body .lesson-continue-btn { display: flex; width: max-content; max-width: 100%; min-height: 36px; align-items: center; gap: 6px; margin-top: 10px; border-radius: 9px; background: var(--lesson-accent); padding: 8px 12px; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+  .lesson-drawer-body .lesson-progress-summary p { margin: 0; color: var(--color-ink); font-size: 14px; font-weight: 700; }
+  .lesson-drawer-body .lesson-progress-summary small { display: block; margin-top: 2px; color: var(--color-muted); font-size: 12px; }
+  .lesson-drawer-body .lesson-tree-chapter { width: 100%; display: grid; grid-template-columns: auto minmax(0,1fr) auto auto; align-items: center; gap: 6px; border: 0; background: none; padding: 10px 2px; color: var(--color-ink); font-family: var(--font-display), sans-serif; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .lesson-drawer-body .lesson-tree-chapter em { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 50%; color: var(--color-muted); font-size: 12px; font-style: normal; font-weight: 700; }
+  .lesson-drawer-body .lesson-tree-chapter small { color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lesson-drawer-body .lesson-tree-chapter.is-current { background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-drawer-body .lesson-tree ol { display: grid; gap: 1px; margin: 2px 0 8px; padding: 0; list-style: none; }
+  .lesson-drawer-body .lesson-tree a, .lesson-drawer-body .lesson-tree .lesson-tree-current { display: grid; min-height: 44px; grid-template-columns: 18px minmax(0,1fr); align-items: center; gap: 8px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; padding: 8px; color: var(--color-muted); font-size: 13.5px; line-height: 1.35; text-decoration: none; }
+  .lesson-drawer-body .lesson-tree .is-current { border-left-color: var(--lesson-accent); background: var(--lesson-accent-soft); color: var(--color-ink); font-weight: 700; }
+  .lesson-drawer-body .lesson-tree .is-done i { color: #34d399; }
+  .lesson-drawer-body .lesson-tree .is-exam i { font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .lesson-drawer-body .lesson-section h2 { font-size: 14px; }
+  .lesson-drawer-body .lesson-note-panel { padding: 0; }
+}
+
+/* ---- Trang chương ---- */
+/* "Học tiếp": khối màu đặc, điểm nổi duy nhất (B2/L5). */
+.lesson-shell .class-next-line:not(.class-next-line--done) { min-height: 64px; gap: 14px; border: 0; background: var(--color-primary, #1d4ed8); padding: 14px 18px; color: #fff; }
+.lesson-shell .class-next-line:not(.class-next-line--done):hover { background: var(--color-primary-dark, #1e40af); }
+.class-next-line-text { display: grid; flex: 1 1 auto; min-width: 0; gap: 1px; }
+.lesson-shell .class-next-line-label { color: rgba(255,255,255,.85); font-size: 12px; letter-spacing: .08em; }
+.lesson-shell .class-next-line-title { color: #fff; font-size: 17px; }
+.lesson-shell .class-next-line-why { color: rgba(255,255,255,.9); font-size: 14px; white-space: normal; }
+.class-next-line-go { display: inline-flex; flex: 0 0 auto; min-height: 44px; align-items: center; gap: 6px; border-radius: 10px; background: #fff; padding: 0 14px; color: var(--color-primary, #1d4ed8); font-size: 15px; font-weight: 700; }
+.lesson-shell .class-next-line:not(.class-next-line--done) svg { color: inherit; }
+/* Buổi ôn ở nhà: một dòng phụ, hạn nộp màu cần-chú-ý. */
+.class-task-row { display: flex; flex-wrap: wrap; min-height: 48px; align-items: center; gap: 4px 10px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 14px; color: var(--color-ink); font-size: 14px; text-decoration: none; }
+.class-task-row:hover { border-color: var(--lesson-accent-line); }
+.class-task-title { font-weight: 600; }
+.class-task-sub { color: var(--color-muted); }
+.class-task-due { margin-left: auto; color: var(--color-warn, #b45309); font-weight: 600; white-space: nowrap; }
+/* "Ôn thêm:" — lối tắt cuối danh sách; tự ẩn khi không còn chip. */
+.class-more { align-items: center; }
+.class-more-label { color: var(--color-muted); font-size: 14px; }
+.class-more:not(:has(.class-chip, a, button)) { display: none; }
+/* Dải chương cho iPad dọc. */
+.class-chapter-chips { display: none; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trang chương iPad dọc: dải chương thay thanh đáy site, như bản duyệt (B1/N3). */
+  body:has(.lesson-layout--pick) .mobile-tabbar { display: none; }
+  body:has(.lesson-layout--pick) { padding-bottom: 0; }
+  body:has(.lesson-layout--pick) .bug-fab { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .class-chapter-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .class-chapter-chips button { flex: 0 0 auto; min-height: 44px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 0 14px; color: var(--color-ink); font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+  .class-chapter-chips button.is-active { border-color: transparent; background: var(--lesson-accent-soft); color: var(--lesson-accent-text); font-weight: 700; }
+  .lesson-layout--pick .class-pick-desktop { display: grid; gap: 20px; }
+  .lesson-layout--pick .class-pick-mobile { display: none; }
+  .lesson-layout--pick .class-toc-toolbar { display: none; }
+  .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 28px; }
+}
+
+/* ============================================================================================
+   VÙNG ĐỌC LÝ THUYẾT — 6 cách trình bày lấy từ trang iPad mini của Apple (thầy duyệt 26/10/2026)
+   Khối mới chỉ cần HTML + CSS (không JS, lọt qua DOMPurify). Cách soạn: skill soan-bai-ly-thuyet-tuong-tac.
+   ============================================================================================ */
+/* (5) Nhịp: giữa hai mục (mốc h3) ~56px, giữa hai đoạn ~14px — tỉ lệ ≥ 1:3 (B3). */
+.lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 56px; }
+@media (max-width: 639px) { .lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 40px; } }
+
+/* (1) Câu chốt đầu mục: <p class="tl-claim"> ngay sau <h3>. h3 thu thành nhãn nhỏ, câu chốt là chữ to (N5, G3). */
+.exam-content h3:has(+ .tl-claim) { margin-bottom: 4px; color: var(--color-primary, #1d4ed8); font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.exam-content .tl-claim, .lesson-body .lesson-prose .exam-content p.tl-claim { margin: 0 0 16px; color: var(--color-ink); font-size: 1.45rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; text-wrap: balance; }
+
+/* (2) Một chỗ in đậm mỗi đoạn — không có CSS, kiểm bằng scripts/kiem-dam-moi-doan.mts. */
+
+/* (3) Ô "Số cần nhớ": <div class="tl-nums"><details class="tl-num"><summary>nhãn</summary><b>giá trị</b></details>…</div>
+   Che sẵn, học sinh nhớ lại rồi bấm để kiểm (L1 — truy xuất). */
+.exam-content .tl-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 16px; }
+.exam-content .tl-num { display: flex; min-height: 96px; flex-direction: column; justify-content: space-between; gap: 6px; border: 1px solid var(--lesson-line, rgba(15,23,42,.1)); border-radius: 12px; background: var(--color-bg); padding: 12px 14px; }
+.exam-content .tl-num > summary { list-style: none; cursor: pointer; color: var(--color-muted); font-size: .9rem; line-height: 1.4; }
+.exam-content .tl-num > summary::-webkit-details-marker { display: none; }
+.exam-content .tl-num > summary::after { content: "Bấm để hiện"; display: block; margin-top: 8px; color: var(--color-primary, #1d4ed8); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-num[open] > summary::after { content: none; }
+.exam-content .tl-num > :not(summary) { margin: 0; color: var(--color-ink); font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.exam-content .tl-num:hover { border-color: var(--lesson-accent-line, #1d4ed8); }
+
+/* (4) Bảng đặt cạnh nhau cho bẫy: <table class="tl-table tl-cmp">, ô khác nhau <td class="tl-diff">. */
+.exam-content .tl-cmp tbody th { width: 30%; color: var(--color-muted); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-cmp .tl-diff { background: rgba(245, 158, 11, .12); }
+.exam-content .tl-cmp :is(th, td) { padding: 10px 12px; }
+
+/* (6) Thuật ngữ mở tại chỗ (N8): <span class="tl-term"><input type="checkbox" id="…"><label for="…">từ</label><span class="tl-def">định nghĩa</span></span>
+   Chú thích số mũ chỉ cho nguồn/điều kiện: <sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> … <ol class="tl-fns"><li id="tl-fn-1">…</li></ol> */
+.exam-content .tl-term > input { position: absolute; opacity: 0; pointer-events: none; }
+.exam-content .tl-term > label { border-bottom: 1.5px dashed currentColor; color: var(--color-primary, #1d4ed8); font-weight: 500; cursor: pointer; }
+.exam-content .tl-term > input:focus-visible + label { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; border-radius: 3px; }
+.exam-content .tl-term > .tl-def { display: none; }
+.exam-content .tl-term > input:checked ~ .tl-def { display: block; margin: 8px 0 4px; border-radius: 10px; background: var(--color-surface-2, rgba(15,23,42,.05)); padding: 10px 14px; color: var(--color-ink); font-size: .92em; line-height: 1.6; }
+.exam-content .tl-fn { margin-left: 1px; font-size: .7em; font-weight: 700; line-height: 0; }
+.exam-content .tl-fn a { color: var(--color-primary, #1d4ed8); text-decoration: none; }
+.exam-content .tl-fns { margin: 36px 0 0; border-top: 1px solid var(--lesson-line, rgba(15,23,42,.1)); padding: 12px 0 0 20px; color: var(--color-muted); font-size: .82rem; line-height: 1.6; }
+
+/* ============================================================================================
+   TRANG BÀI KHỚP BẢN DUYỆT 26/10/2026 (đợt 2) — số đo lấy đúng CSS của bản xem thử "Trang chương và trang bài".
+   ============================================================================================ */
+/* Thân bài 17px (iPad dọc 18px), dòng ≤ 62 ký tự (C1/C2). */
+.lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 62ch; }
+/* .lesson-page .exam-content đặt 1rem cứng (16px, bỏ qua cả nút A−/A+) — trong thẻ lý thuyết theo cỡ của thân bài. */
+.lesson-page .lesson-prose .exam-content { font-size: 1em; }
+/* Hộp mục tiêu: viền trái màu nhấn, nhãn in hoa, không in đậm bên trong (N7); dòng ⏱ đã bỏ lúc render (N4). */
+.lesson-page .exam-content .tl-box.tl-goal { margin: 0 0 24px; border: 0; border-left: 3px solid var(--color-primary, #1d4ed8); border-radius: 0 10px 10px 0; background: var(--color-primary-soft, #eef2ff); padding: 12px 16px; font-size: 1rem; line-height: 1.65; }
+.lesson-page .exam-content .tl-goal > .tl-label { display: block; margin: 0 0 4px; color: var(--color-primary, #1d4ed8); font-size: .875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lesson-page .exam-content .tl-goal :is(strong, b) { font-weight: inherit; }
+.lesson-page .exam-content .tl-goal ul { margin: 0; padding-left: 18px; }
+/* Nhịp B3 khi vẫn giữ mốc gập: nút "Tiếp" (đầu mục sau) cách cuối mục đang mở như khoảng giữa hai mục mở. */
+.lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 56px; }
+/* Dòng meta: ngay dưới H1; bản dưới dải tab chỉ dùng < 1024. */
+.lesson-page .lesson-meta { gap: 6px 10px; font-size: 14px; }
+.lesson-page .lesson-meta--below-tabs { display: none; }
+/* Rail mục lục: khung, tiêu đề in hoa + số đếm, ✓ mục đã đọc, tô mục đang đọc (B5/B7). */
+.lesson-page .lesson-toc { border: 1px solid var(--lesson-line); border-radius: 14px; background: var(--color-panel); padding: 10px; }
+.lesson-page .lesson-toc-title { display: flex; justify-content: space-between; margin: 0; padding: 6px 10px 8px; color: var(--color-slate-500, #64748b); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.lesson-page .lesson-toc-title span { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.lesson-page .lesson-toc a, .lesson-nav--rail .lesson-toc a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 8px; border: 0; border-radius: 9px; padding: 9px 10px; color: var(--color-ink); font-size: 14px; line-height: 1.4; }
+.lesson-page .lesson-toc-n { padding-top: 1px; color: var(--color-slate-500, #64748b); font-size: 12px; font-style: normal; font-variant-numeric: tabular-nums; }
+.lesson-page .lesson-toc a.is-done .lesson-toc-n { color: var(--color-ok, #047857); }
+.lesson-page .lesson-toc a.is-active { background: var(--color-primary-soft, #eef2ff); color: var(--color-primary, #1d4ed8); font-weight: 600; }
+.lesson-page .lesson-toc a.is-active .lesson-toc-n { color: inherit; }
+.lesson-page .lesson-toc .lesson-toc-item { display: block; color: var(--color-muted); font-size: 12px; font-weight: 500; }
+.lesson-page .lesson-nav--rail .lesson-side-link { min-height: 32px; padding: 0 10px; color: var(--color-primary, #1d4ed8); font-size: 14px; font-weight: 500; }
+/* Cuối bài: Mức độ thành thạo + Ghi chú của em (dời khỏi rail). */
+.lesson-endpanels { display: grid; gap: 12px; margin: 28px 0 0; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail .lesson-main { max-width: 720px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 720px; max-width: 720px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 28px 36px 32px; }
+}
+.lesson-page .lesson-meta-time { color: var(--color-muted); }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { padding: 26px 30px 30px; }
+}
+
+/* < 1024: tên bài nằm trong thanh bài (2 dòng: tên chương nhỏ / tên bài), bỏ H1 lớn (B1/B6). */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-head { grid-template-areas: "back crumb present aa drawer" "back title present aa drawer"; row-gap: 0; align-items: center; border-bottom: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-head-back { grid-area: back; grid-row: 1 / 3; border: 0; }
+  .lesson-page .lesson-head .lesson-breadcrumb { align-self: end; }
+  .lesson-page .lesson-head h1 { overflow: hidden; margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-crumb-chapter { font-size: 12px; line-height: 1.3; }
+  .lesson-page .lesson-head > .lesson-head-text > .lesson-meta { display: none; }
+  .lesson-page .lesson-meta--below-tabs { display: flex; margin: 0; padding: 12px 0 0; }
+  .lesson-page .lesson-tabs { top: 56px; background: var(--color-panel); }
+  /* Thanh bài dính trên cùng như bản duyệt (thanh site đã ẩn) — luôn biết đang ở bài nào; dải tab dính ngay dưới. */
+  .lesson-page .lesson-head { position: sticky; top: 0; z-index: 8; }
+  .lesson-page .lesson-layout--rail { padding-top: 0; }
+  .lesson-page .lesson-progressbar { margin-top: 0; border-radius: 0; }
+  .lesson-page .lesson-bottombar--3 { grid-template-columns: 1fr 1fr 1.3fr; }
+  .lesson-page .lesson-bottombar--3 .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+}
+.lesson-page .lesson-progressbar > small { font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .lesson-page .lesson-body { font-size: calc(1.125rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-head { min-height: 60px; padding: 0 16px 0 8px; }
+  .lesson-page .lesson-tabs { top: 60px; }
+  .lesson-page .lesson-meta--below-tabs { padding-inline: 4px; }
+  .lesson-page .lesson-head h1 { font-size: 17px; }
+  .lesson-page .lesson-crumb-chapter { font-size: 13px; }
+  .lesson-page .lesson-head-back { width: 48px; height: 48px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 30px 40px 34px; }
+}
+.lesson-page .lesson-endpanels:empty { display: none; }
+@media (max-width: 639px) {
+  .lesson-page .lesson-head { min-height: 56px; padding: 0 6px; }
+  .lesson-page .lesson-meta--below-tabs { padding-top: 12px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-inline: -16px; border-inline: 0; border-radius: 0; padding: 18px 16px; }
+  .lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 40px; }
+}
+/* Màn cảm ứng (iPad ngang 1024–1279 vẫn có rail): đích chạm ≥ 44px cho mục lục, lối về, link phụ (D2). */
+@media (pointer: coarse) {
+  .lesson-page .lesson-toc a, .lesson-rail-back, .lesson-page .lesson-nav--rail .lesson-side-link, .class-rail-item, .class-rail .lesson-rail-back { min-height: 44px; }
+}
+
+/* ============================================================================================
+   MÀN RỘNG ≥ 1280px (27/10/2026): chữ giữ cột ≤ 62 ký tự (C2), còn bảng, mô phỏng, video, hình khổ rộng
+   lan sang khoảng trống bên phải — ngay tại chỗ câu nhắc tới chúng (N8). Rail và vị trí cột chữ không đổi.
+   Mép phải chung của phần lan = 100vw − 72px (trang bài và trang chương cùng mép; chừa nút Báo lỗi nổi ở góc phải). < 1280 không đổi gì.
+   ============================================================================================ */
+.lesson-layout--rail { --wide-bleed: 0px; }
+@media (min-width: 1280px) {
+  /* Cột giữa bắt đầu ở (100vw − 1200)/2 + 24 + 248 + 40, rộng 720 → phần thêm = 50vw − 504, tối đa 320px. */
+  .lesson-layout--rail { --wide-bleed: clamp(0px, calc(50vw - 504px), 320px); }
+  /* Thẻ lý thuyết nới sang phải nhưng vùng chữ bên trong giữ nguyên bề rộng (padding phải nuốt phần nới). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-right: calc(-1 * var(--wide-bleed)); padding-right: calc(36px + var(--wide-bleed)); }
+  /* Chỉ khối media đứng trực tiếp trong mạch bài mới lan; nằm trong hộp (.tl-box, .tl-quiz…) thì theo hộp.
+     Hình .fig vẽ ở khổ 420–460 giữ 420px (phóng to chữ trong hình sẽ to hơn chữ bài); chỉ hình vẽ khổ ≥ 600 lan —
+     liệt kê đúng bề rộng kèm dấu cách để "0 0 60 40" không khớp nhầm; khổ khác thì gắn .fig--wide khi soạn. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > :is(.tl-video, iframe, details.tl-details:has(> iframe), .tl-box--khung.tl-khung-on) { width: calc(100% + var(--wide-bleed)); max-width: none; }
+  /* Bảng (ContentHtml bọc mọi <table> trong .table-scroll): chỉ nới khi nội dung cần — bảng ngắn 3 cột vẫn
+     rộng bằng cột chữ như cũ, bảng nhiều cột/câu dài/có ảnh mới lan, tránh ô trống dàn ngang 900px. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll { width: max-content; min-width: 100%; max-width: calc(100% + var(--wide-bleed)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll > table { width: auto; min-width: 100%; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > figure.fig:is(.fig--wide, :has(> svg:is([viewBox^="0 0 600 "], [viewBox^="0 0 640 "], [viewBox^="0 0 700 "], [viewBox^="0 0 720 "], [viewBox^="0 0 750 "], [viewBox^="0 0 800 "], [viewBox^="0 0 900 "], [viewBox^="0 0 960 "], [viewBox^="0 0 1000 "], [viewBox^="0 0 1200 "]))) { width: min(calc(100% + var(--wide-bleed)), 860px); max-width: none; margin-left: 0; }
+}
+
+/* ============================================================================================
+   CỘT LỀ PHẢI ≥ 1280px (thầy duyệt 27/10/2026, trang mẫu https://claude.ai/artifact/BXikspAiK5RZ9EteMUEc8C).
+   features/lessons/margin-notes.ts chép chú thích số, định nghĩa thuật ngữ và ô "Số cần nhớ" của mỗi đoạn cấp đầu
+   vào <div class="tl-sn"> đặt ngay trước đoạn. ≥ 1280: khối đó float sang phần thẻ đã nới (--wide-bleed), bản gốc
+   trong bài ẩn; < 1280: khối lề ẩn, bài như cũ. Chữ 13,5px màu phụ, kẻ mảnh trái, không nền, không màu nhấn (N1, G1, M3).
+   ============================================================================================ */
+.exam-content .tl-sn { display: none; }
+@media (min-width: 1280px) {
+  /* flow-root chỉ cho mục có ghi chú lề (giữ float trong mục); mục khác không đổi gộp lề so với trước. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content { --sn-w: min(240px, calc(var(--wide-bleed) + 4px)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) { display: flow-root; }
+  /* Hộp lề có bề rộng lề âm bằng chính nó → chiếm 0px trong dòng, chữ đoạn văn không bị ép hẹp (kỹ thuật Tufte). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] :is(.exam-content, .exam-content > details.tl-more) > .tl-sn { display: grid; gap: 10px; float: right; clear: right; width: var(--sn-w); margin: 4px calc(-1 * (var(--sn-w) + 24px)) 14px 0; border-left: 1px solid var(--lesson-line); padding-left: 12px; color: var(--color-muted); font-size: 13.5px; font-weight: 400; line-height: 1.55; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn:has(+ p:hover) { color: var(--color-ink); }
+  .lesson-page .exam-content .tl-sn-n { margin-right: 5px; color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lesson-page .exam-content .tl-sn-item b { color: var(--color-ink); font-weight: 600; }
+  /* Ô số ở lề: mỗi ô một dòng, không khung (cột lề 1280px chỉ ~140px) — vẫn che, bấm nhãn để hiện giá trị (L1). */
+  .lesson-page .exam-content .tl-sn-nums { display: grid; gap: 2px; margin-top: 4px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num { display: block; min-height: 0; border: 0; border-radius: 0; background: none; padding: 2px 0; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { display: inline-block; min-height: 28px; padding-top: 4px; color: var(--color-ink); font-size: 13px; line-height: 1.5; text-decoration: underline dotted var(--color-muted); text-underline-offset: 3px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary::after { content: none; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > :not(summary) { display: block; font-size: 15px; }
+  /* Bản gốc trong bài: đã có ở lề thì ẩn (mỗi cỡ màn chỉ đúng một bản, trình đọc màn hình không nghe lặp). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content :is(.tl-nums--sn, .tl-fn--placed, .tl-fns--placed) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > :is(input, .tl-def) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > label { border-bottom-color: var(--color-muted); color: inherit; cursor: default; }
+  /* Số mũ đã có chữ ngay bên lề: không còn là liên kết (đích trong danh sách cuối bài đang ẩn). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn + p .tl-fn a { color: var(--color-muted); pointer-events: none; }
+  /* Mốc mục và khối lan rộng bắt đầu dưới ghi chú lề, không bao giờ đè lên nhau. */
+  /* Chỉ trong mục có ghi chú lề (đã flow-root): mục khác có float sẵn của thẻ (nút Thu gọn) sẽ bị đẩy xuống nếu clear. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) > :is(h3, h4, .table-scroll, .tl-video, iframe, details.tl-details:has(> iframe), figure.fig--wide, .tl-box--khung) { clear: right; }
+}
+/* iPad ngang / laptop cảm ứng ≥ 1280: nhãn ô số ở lề đủ đích chạm 44px (D2). */
+@media (min-width: 1280px) and (pointer: coarse) {
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
+}
+
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
 
 </style>
-<div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box">
+<div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Mô tả <strong>hiện tượng phản xạ toàn phần</strong> qua thí nghiệm khối bán trụ.</li>
-<li>Nêu đủ <strong>hai điều kiện</strong> để có phản xạ toàn phần.</li>
-<li>Tính <strong>góc tới hạn</strong>: $\sin i_{th} = \dfrac{n_2}{n_1}$.</li>
-<li>Giải thích vì sao <strong>cáp quang</strong> dẫn được ánh sáng đi rất xa.</li>
+<li>Mô tả <strong>phản xạ toàn phần</strong>, nêu đủ <strong>hai điều kiện</strong>.</li>
+<li>Tính <strong>góc tới hạn</strong>.</li>
+<li>Giải thích cách <strong>cáp quang</strong> dẫn sáng.</li>
 </ul>
-<p>Đọc khoảng 16 phút. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
+<p>Đọc ~18 phút · học kỹ (làm câu, mở ô, xem clip) ~34 phút. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
 </div>
 
 <h3>I. Mở bài: mặt nước biến thành gương</h3>
@@ -718,7 +1774,7 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 
 <p>Cùng một mặt nước, sao lúc thì "trong suốt", lúc lại "thành gương"?</p>
 
-<div class="tl-box tl-box--think">
+<div class="tl-box tl-box--think tl-note">
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Chiếu một tia laser từ <strong>trong nước</strong> chếch lên mặt nước, rồi tăng dần góc tới. Tia sáng đi ra không khí sẽ thế nào?</p>
 <div class="tl-quiz">
@@ -738,25 +1794,38 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 <p><strong>🔑 Tia khúc xạ tắt · ánh sáng bật lại hết</strong></p>
 
 <ul>
-<li><strong>Phản xạ toàn phần</strong>: toàn bộ ánh sáng tới bị phản xạ tại mặt phân cách hai môi trường trong suốt.</li>
+<li><strong>Phản xạ toàn phần</strong>: toàn bộ ánh sáng tới bị phản xạ tại <span class="tl-term"><input type="checkbox" id="tl84-t1"><label for="tl84-t1">mặt phân cách</label><span class="tl-def">Mặt tiếp giáp giữa hai chất, ví dụ mặt nước.</span></span> hai môi trường trong suốt.</li>
 <li>Lúc đó <strong>không còn tia khúc xạ</strong>.</li>
 <li><strong>Góc tới hạn</strong> $i_{th}$: góc tới mà tia khúc xạ đi <strong>sát mặt phân cách</strong> ($r = 90^\circ$).</li>
 </ul>
 
-<div class="tl-box tl-box--exp" data-exp="tn-l9-pxtp-01">
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-pxtp-01">
 <p class="tl-label">🔬 Thí nghiệm: khối bán trụ thủy tinh</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đặt khối bán trụ trên vòng chia độ, mặt phẳng hướng lên. Chiếu tia laser vào <strong>mặt cong</strong>, hướng đúng vào tâm I (xem Hình 1). Tăng dần góc tới $i$ tại I.</li>
-<li><strong>Quan sát:</strong> $i$ nhỏ: có cả tia khúc xạ ra không khí lẫn tia phản xạ mờ. $i$ tăng: tia khúc xạ lệch dần ra xa pháp tuyến và mờ đi, tia phản xạ sáng dần. Khoảng $42^\circ$: tia khúc xạ đi sát mặt phẳng. Vượt quá: chỉ còn tia phản xạ, sáng gần bằng tia tới.</li>
+<li><strong>Quan sát:</strong> tăng dần $i,$ ghi góc khúc xạ $r$ và độ sáng của tia khúc xạ, tia phản xạ; ghi góc $i$ mà tia khúc xạ không còn (xem video bên dưới).<details class="tl-details" open><summary>Kết quả (xem sau video)</summary>$i$ nhỏ: có cả tia khúc xạ ra không khí lẫn tia phản xạ mờ. $i$ tăng: tia khúc xạ lệch dần ra xa pháp tuyến và mờ đi, tia phản xạ sáng dần. Tới một góc nào đó: tia khúc xạ đi sát mặt phẳng. Vượt quá: chỉ còn tia phản xạ, sáng gần bằng tia tới.</details></li>
 <li><strong>Rút ra:</strong> vượt góc tới hạn, ánh sáng không ló ra được nữa, bị phản xạ toàn phần.</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l9-pxtp-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l9-pxtp-01&quot;,&quot;ten&quot;:&quot;Khối bán trụ thuỷ tinh: tăng dần góc tới&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l9-pxtp-01-20261127.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l9-pxtp-01-20261127.webp&quot;,&quot;tong_giay&quot;:49.3,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Ánh sáng đi từ thuỷ tinh ra không khí: góc tới vượt khoảng 42° thì không còn tia ló, ánh sáng phản xạ toàn phần.&quot;,&quot;kiem&quot;:&quot;Tăng góc tới, tia ló ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4,&quot;chu&quot;:&quot;Tăng dần góc tới i. Khoảng bao nhiêu độ thì tia ló ra không khí mất?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.9,&quot;chu&quot;:&quot;Khối bán trụ thuỷ tinh, vòng chia độ, laser.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.9,&quot;chu&quot;:&quot;r tăng nhanh hơn i; ở 42° không còn tia ló, chỉ còn tia phản xạ.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.5,&quot;chu&quot;:&quot;Vượt góc tới hạn (khoảng 42°), ánh sáng bật lại hết vào thuỷ tinh: phản xạ toàn phần.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:36.5,&quot;chu&quot;:&quot;Số liệu minh hoạ tính từ n = 1,5, chưa phải số đo thật.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.75,&quot;cau_hoi&quot;:&quot;Khối bán trụ thuỷ tinh, tia laser đi trong thuỷ tinh ra không khí. Tăng dần góc tới i: khoảng bao nhiêu độ thì tia ló ra không khí biến mất?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 30°&quot;,&quot;B. Khoảng 42°&quot;,&quot;C. Khoảng 60°&quot;,&quot;D. Không mất, gần 90° vẫn còn&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Ra không khí, r lớn hơn i và tăng rất nhanh; tới 42° tia ló không còn, chỉ còn tia phản xạ.&quot;,&quot;giai_thich_sai&quot;:&quot;Ở 20° đã có r = 31°, và r tăng nhanh hơn i nhiều: 35° cho 60°, 41° cho 80°. Góc khúc xạ chạm 90° khi i mới khoảng 42°; vượt đó tia ló biến mất.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41.2,&quot;cau_hoi&quot;:&quot;Cùng khối bán trụ, chiếu tia tới tâm I với góc tới i = 38°. Góc khúc xạ r vào khoảng nào?&quot;,&quot;chon&quot;:[&quot;A. Nhỏ hơn 38°&quot;,&quot;B. Từ 49° đến 60°&quot;,&quot;C. Từ 60° đến 74°&quot;,&quot;D. Từ 74° đến 90°&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Ra không khí tia lệch xa pháp tuyến nên r luôn lớn hơn i; r không thể nhỏ hơn 38°.&quot;,&quot;49° đến 60° ứng với i từ 30° đến 35°; 38° lớn hơn 35° nên r lớn hơn 60°.&quot;,&quot;38° nằm giữa 35° (r = 60°) và 40° (r = 74°) nên r cũng nằm giữa: khoảng 67° theo mô hình.&quot;,&quot;Từ 74° trở lên ứng với i từ 40° tới góc tới hạn; 38° nhỏ hơn 40° nên r chưa tới 74°.&quot;]}}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Tia sáng từ khối nhựa ra không khí</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l9-pxtp-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l9-pxtp-01-20261127.webp" controls preload="none" playsinline title="tia sáng từ khối nhựa ra không khí" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Tăng góc tới, khi nào tia khúc xạ biến mất?</p>
+</div>
+
+
+
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 420 330" role="img" aria-label="Khối bán trụ thủy tinh trên vòng chia độ; tia laser tới tâm I với góc tới 30 độ, tia khúc xạ ló ra với góc 48,6 độ, tia phản xạ mờ"><circle cx="200" cy="150" r="128" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 5" opacity=".55"/><line x1="328.0" y1="150.0" x2="338.0" y2="150.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="326.1" y1="172.2" x2="332.0" y2="173.3" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="320.3" y1="193.8" x2="325.9" y2="195.8" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="310.9" y1="214.0" x2="319.5" y2="219.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="298.1" y1="232.3" x2="302.6" y2="236.1" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="282.3" y1="248.1" x2="286.1" y2="252.6" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="264.0" y1="260.9" x2="269.0" y2="269.5" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="243.8" y1="270.3" x2="245.8" y2="275.9" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="222.2" y1="276.1" x2="223.3" y2="282.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="200.0" y1="278.0" x2="200.0" y2="288.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="177.8" y1="276.1" x2="176.7" y2="282.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="156.2" y1="270.3" x2="154.2" y2="275.9" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="136.0" y1="260.9" x2="131.0" y2="269.5" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="117.7" y1="248.1" x2="113.9" y2="252.6" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="101.9" y1="232.3" x2="97.4" y2="236.1" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="89.1" y1="214.0" x2="80.5" y2="219.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="79.7" y1="193.8" x2="74.1" y2="195.8" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="73.9" y1="172.2" x2="68.0" y2="173.3" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="72.0" y1="150.0" x2="62.0" y2="150.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="73.9" y1="127.8" x2="68.0" y2="126.7" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="79.7" y1="106.2" x2="74.1" y2="104.2" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="89.1" y1="86.0" x2="80.5" y2="81.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="101.9" y1="67.7" x2="97.4" y2="63.9" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="117.7" y1="51.9" x2="113.9" y2="47.4" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="136.0" y1="39.1" x2="131.0" y2="30.5" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="156.2" y1="29.7" x2="154.2" y2="24.1" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="177.8" y1="23.9" x2="176.7" y2="18.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="200.0" y1="22.0" x2="200.0" y2="12.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="222.2" y1="23.9" x2="223.3" y2="18.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="243.8" y1="29.7" x2="245.8" y2="24.1" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="264.0" y1="39.1" x2="269.0" y2="30.5" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="282.3" y1="51.9" x2="286.1" y2="47.4" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="298.1" y1="67.7" x2="302.6" y2="63.9" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="310.9" y1="86.0" x2="319.5" y2="81.0" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="320.3" y1="106.2" x2="325.9" y2="104.2" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><line x1="326.1" y1="127.8" x2="332.0" y2="126.7" stroke="currentColor" stroke-width="1.2" opacity="0.55"/><path d="M90,150 A110,110 0 0 0 310,150 Z" fill="rgba(56,189,248,.12)" stroke="currentColor" stroke-width="2"/><line x1="200.0" y1="25.0" x2="200.0" y2="275.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><line x1="102.0" y1="319.7" x2="115.0" y2="297.2" stroke="currentColor" stroke-width="9" opacity="0.8"/><g opacity="1"><line x1="115.0" y1="297.2" x2="200.0" y2="150.0" stroke="#f87171" stroke-width="2.8" opacity="1"/><path d="M151.4,222.3 L161.8,216.3 L161.8,228.3" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="200.0" y1="150.0" x2="293.8" y2="67.3" stroke="#38bdf8" stroke-width="2.6" opacity="1"/><path d="M239.8,106.9 L251.6,104.5 L247.7,115.9" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="0.5"><line x1="200.0" y1="150.0" x2="262.5" y2="258.3" stroke="#fb923c" stroke-width="2" opacity="1"/><path d="M234.4,197.5 L234.4,209.5 L224.0,203.5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><path d="M200.0,192.0 A42,42 0 0 1 179.0,186.4" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="185.0" y="212.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">i</text><path d="M200.0,108.0 A42,42 0 0 1 231.5,122.2" fill="none" stroke="#38bdf8" stroke-width="1.6"/><text x="224.7" y="101.3" fill="#38bdf8" font-size="17" font-weight="600" text-anchor="middle">r</text><text x="192.0" y="142.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="end">I</text><text x="208.0" y="42.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">N</text><text x="12.0" y="34.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">không khí</text><text x="299.8" y="71.3" fill="#38bdf8" font-size="17" font-weight="600" text-anchor="start">tia khúc xạ</text><text x="268.5" y="280.3" fill="#fb923c" font-size="17" font-weight="600" text-anchor="start">tia phản xạ</text><text x="81.0" y="327.2" fill="currentColor" font-size="17" font-weight="600" text-anchor="end">laser</text><line x1="140.0" y1="210.0" x2="50.0" y2="228.0" stroke="currentColor" stroke-width="1.2" opacity="0.7"/><text x="12.0" y="248.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">thủy tinh</text></svg><figcaption>Hình 1. Tia laser vào mặt cong theo bán kính nên đi thẳng tới tâm I, không bị gãy.<br>Với $i = 30^\circ$ ($n = 1{,}5$): tia khúc xạ ló ra với $r \approx 48{,}6^\circ$.<br>Tia phản xạ còn mờ.</figcaption></figure>
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 420 380" role="img" aria-label="Hai trường hợp: góc tới bằng góc tới hạn, tia khúc xạ đi sát mặt phân cách; góc tới 60 độ, chỉ còn tia phản xạ"><rect x="20" y="80" width="380" height="95" fill="rgba(56,189,248,.12)"/><line x1="20.0" y1="80.0" x2="400.0" y2="80.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="210.0" y1="14.0" x2="210.0" y2="176.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><g opacity="1"><line x1="129.5" y1="170.0" x2="210.0" y2="80.0" stroke="#f87171" stroke-width="2.8" opacity="1"/><path d="M162.4,124.2 L173.8,120.5 L171.3,132.2" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="0.85"><line x1="210.0" y1="80.0" x2="290.5" y2="170.0" stroke="#fb923c" stroke-width="2.8" opacity="1"/><path d="M251.8,117.8 L254.3,129.5 L242.9,125.8" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="0.45"><line x1="210.0" y1="77.0" x2="395.0" y2="77.0" stroke="#38bdf8" stroke-width="1.8" opacity="1"/><path d="M329.1,71.0 L339.5,77.0 L329.1,83.0" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><text x="395.0" y="68.0" fill="#38bdf8" font-size="17" font-weight="600" text-anchor="end">r = 90°</text><path d="M210.0,116.0 A36,36 0 0 1 186.0,106.8" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="191.4" y="134.6" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">i</text><text x="30.0" y="106.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">thủy tinh</text><text x="30.0" y="66.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">không khí</text><text x="20.0" y="30.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">i = i<tspan baseline-shift="sub" font-size="13">th</tspan> ≈ 42°</text><line x1="10.0" y1="190.0" x2="410.0" y2="190.0" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/><rect x="20" y="270" width="380" height="95" fill="rgba(56,189,248,.12)"/><line x1="20.0" y1="270.0" x2="400.0" y2="270.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="210.0" y1="204.0" x2="210.0" y2="366.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><g opacity="1"><line x1="54.1" y1="360.0" x2="210.0" y2="270.0" stroke="#f87171" stroke-width="2.8" opacity="1"/><path d="M127.9,310.5 L139.9,310.5 L133.9,320.9" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="210.0" y1="270.0" x2="365.9" y2="360.0" stroke="#fb923c" stroke-width="2.8" opacity="1"/><path d="M289.7,309.1 L295.7,319.5 L283.7,319.5" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><path d="M210.0,306.0 A36,36 0 0 1 178.8,288.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="184.0" y="321.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">i</text><text x="30.0" y="296.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">thủy tinh</text><text x="30.0" y="256.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">không khí</text><text x="20.0" y="220.0" fill="currentColor" font-size="17" font-weight="700" text-anchor="start">i = 60° &gt; i<tspan baseline-shift="sub" font-size="13">th</tspan></text><text x="400.0" y="220.0" fill="#fb923c" font-size="17" font-weight="600" text-anchor="end">chỉ còn tia phản xạ</text></svg><figcaption>Hình 2. Trên: $i = i_{th} \approx 41{,}8^\circ$, tia khúc xạ rất mờ, đi sát mặt phân cách.<br>Dưới: $i = 60^\circ$, chỉ còn tia phản xạ, sáng gần bằng tia tới.</figcaption></figure>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>📊 Bấm xem: bảng số liệu mẫu và câu hỏi về sai số</summary>
 <p>Số liệu minh hoạ (tính từ mô hình $n = 1{,}5$, vòng chia độ chia tới $1^\circ$):</p>
 <div class="table-scroll">
@@ -774,7 +1843,7 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 </tbody>
 </table>
 </div>
-<div class="tl-box tl-box--think">
+<div class="tl-box tl-box--think tl-note">
 <p class="tl-label">✍️ Đọc số liệu</p>
 <p>Cột "đọc" lệch cột "tính" tối đa bao nhiêu? Góc tới hạn nằm trong khoảng nào?</p>
 <p><strong>Nhận xét:</strong> lệch tối đa $0{,}6^\circ$, nhỏ hơn một vạch chia ($1^\circ$), nên số đo khớp định luật khúc xạ. Góc tới hạn nằm giữa $41^\circ$ và $42^\circ$ (tính đúng là $41{,}8^\circ$).</p>
@@ -782,10 +1851,8 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 </div>
 </details>
 
-<p>Thử với một khối khác:</p>
-
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 1.</strong> Một khối nhựa trong có góc tới hạn $40^\circ$ (ánh sáng đi từ nhựa ra không khí). Chiếu tia sáng trong nhựa tới mặt phân cách với góc tới $25^\circ$. Em thấy:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q2" id="tl84-q2a"><label for="tl84-q2a" class="tl-opt tl-ok">A. Cả tia khúc xạ lẫn tia phản xạ</label>
@@ -793,7 +1860,7 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 <input type="radio" name="tl84-q2" id="tl84-q2c"><label for="tl84-q2c" class="tl-opt tl-no">C. Chỉ tia khúc xạ, không có phản xạ</label>
 <input type="radio" name="tl84-q2" id="tl84-q2d"><label for="tl84-q2d" class="tl-opt tl-no">D. Không thấy tia nào ló ra khỏi nhựa</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $25^\circ \lt 40^\circ$: chưa tới góc tới hạn nên vẫn có tia ló ra. Nhưng mặt phân cách nào cũng phản xạ một phần, nên còn một tia phản xạ mờ.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Chọn B hoặc D là đã coi $25^\circ$ vượt góc tới hạn; so lại $25^\circ$ với $40^\circ$. Chọn C là quên rằng khi có khúc xạ vẫn luôn có <em>một phần</em> ánh sáng phản xạ (như tia phản xạ mờ ở Hình 1).</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong></p><ul class="tl-fb-list"><li>Chọn B hoặc D là đã coi $25^\circ$ vượt góc tới hạn; so lại $25^\circ$ với $40^\circ$.</li><li>Chọn C là quên rằng khi có khúc xạ vẫn luôn có <em>một phần</em> ánh sáng phản xạ (như tia phản xạ mờ ở Hình 1).</li></ul></div>
 </div>
 </div>
 
@@ -802,22 +1869,31 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 <p><strong>🔑 Từ chiết quang hơn · sang chiết quang kém · góc tới đủ lớn</strong></p>
 
 <ul>
-<li><strong>Điều kiện 1:</strong> ánh sáng đi từ môi trường chiết suất <strong>lớn</strong> $n_1$ sang môi trường chiết suất <strong>nhỏ</strong> $n_2$ ($n_1 \gt n_2$).</li>
+<li><strong>Điều kiện 1:</strong> ánh sáng đi từ môi trường <span class="tl-term"><input type="checkbox" id="tl84-t3"><label for="tl84-t3">chiết suất</label><span class="tl-def">Số cho biết ánh sáng chậm hơn bao nhiêu lần so với trong chân không.</span></span> <strong>lớn</strong> $n_1$ (chiết quang hơn) sang môi trường chiết suất <strong>nhỏ</strong> $n_2$ (chiết quang kém), tức $n_1 \gt n_2$.</li>
 <li><strong>Điều kiện 2:</strong> góc tới $i \ge i_{th}$.</li>
-<li>Thiếu một trong hai điều kiện là <strong>không</strong> có phản xạ toàn phần.</li>
 </ul>
 
-$$\sin i_{th} = \frac{n_2}{n_1} = \frac{n_{nhỏ}}{n_{lớn}}$$
+<div class="tl-fx">
+<p class="tl-fx-name">Góc tới hạn</p>
+<p class="tl-fx-cond">Ánh sáng đi từ môi trường chiết suất lớn sang chiết suất nhỏ ($n_1 \gt n_2$)</p>
+<p>$$\sin i_\mathrm{th} = \dfrac{n_2}{n_1}$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$i_\mathrm{th}$</span><span>góc tới hạn (độ)</span></li>
+<li><span class="tl-sym">$n_1$</span><span>chiết suất của môi trường chứa tia tới, lớn hơn (không có đơn vị)</span></li>
+<li><span class="tl-sym">$n_2$</span><span>chiết suất của môi trường kia, nhỏ hơn (không có đơn vị)</span></li>
+</ul>
+</div>
 
 <p>Mẹo nhớ: <strong>"nhỏ trên lớn"</strong>, nên $\sin i_{th}$ luôn nhỏ hơn 1. Ra không khí ($n_2 = 1$) thì $\sin i_{th} = \dfrac{1}{n_1}$.</p>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>📐 Bấm xem: công thức này từ đâu ra?</summary>
 <p>Định luật khúc xạ: $n_1 \sin i = n_2 \sin r$. Tại góc tới hạn, tia khúc xạ đi sát mặt phân cách nên $r = 90^\circ$, $\sin r = 1$:</p>
 $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
+<p>Đúng tại $i = i_{th}$ là trường hợp giới hạn: tia khúc xạ đi sát mặt phân cách và rất mờ.<br>Chỉ khi $i$ vượt $i_{th}$ thì tia khúc xạ mất hẳn, ánh sáng phản xạ toàn bộ.</p>
 </details>
 
-<div class="tl-box tl-box--exp" data-exp="tn-l9-pxtp-03">
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-pxtp-03">
 <p class="tl-label">🔬 Thử ở nhà: cốc nước thành gương</p>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> rót đầy nước vào cốc thủy tinh trong, nâng cốc cao hơn mắt. Nhúng ngón tay vào nước. Nhìn chếch từ dưới lên mặt nước qua thành cốc. Sau đó nhìn từ trên xuống.</li>
@@ -825,11 +1901,20 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <li><strong>Rút ra:</strong> lớp bạc chỉ có khi ánh sáng đi <strong>từ nước ra không khí</strong> với góc tới lớn: đúng hai điều kiện.</li>
 </ol>
 </div>
+<!--video:tn-l9-pxtp-03-->
+<div class="tl-box tl-box--video">
+<p class="tl-label">🎬 Xem thí nghiệm thật: phản xạ toàn phần cốc nước</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/eG5sEPrt1Dk?rel=0" title="phản xạ toàn phần cốc nước" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nhìn vào:</strong> Nhìn từ dưới lên thành cốc, mặt nước như gương khi nào?</p>
+</div>
 
-<details class="tl-details" open>
+
+
+
+<details class="tl-details tl-more">
 <summary>📋 Bấm xem: góc tới hạn của vài chất (ra không khí)</summary>
 <ul>
-<li>Nước ($n = 1{,}33$): $i_{th} \approx 48{,}8^\circ$.</li>
+<li>Nước ($n = 1{,}33$)<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>: $i_{th} \approx 48{,}8^\circ$.</li>
 <li>Thủy tinh ($n = 1{,}5$): $i_{th} \approx 41{,}8^\circ$.</li>
 <li>Kim cương ($n = 2{,}42$): $i_{th} \approx 24{,}4^\circ$.</li>
 </ul>
@@ -839,8 +1924,8 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl84-q3-conf" value="chac"> Chắc</label>
 <label><input type="radio" name="tl84-q3-conf" value="khong"> Không chắc</label></p>
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 2.</strong> Bể cá kính: ánh sáng đi từ <strong>thủy tinh</strong> ($n = 1{,}5$) sang <strong>nước</strong> ($n = 1{,}33$). Góc tới hạn gần nhất với giá trị nào?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q3" id="tl84-q3a"><label for="tl84-q3a" class="tl-opt tl-no">A. $41{,}8^\circ$</label>
@@ -848,7 +1933,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <input type="radio" name="tl84-q3" id="tl84-q3c"><label for="tl84-q3c" class="tl-opt tl-no">C. $48{,}8^\circ$</label>
 <input type="radio" name="tl84-q3" id="tl84-q3d"><label for="tl84-q3d" class="tl-opt tl-ok">D. $62{,}5^\circ$</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\sin i_{th} = \dfrac{1{,}33}{1{,}5} \approx 0{,}887$, bấm máy $\sin^{-1}$ ra $i_{th} \approx 62{,}5^\circ$. Hai chất có chiết suất gần nhau thì góc tới hạn lớn. Em giải thích được cho bạn ngồi cạnh chưa?</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Chọn A là đã coi môi trường thứ hai là không khí ($n_2 = 1$). Chọn C là đã dùng $\dfrac{1}{1{,}33}$ của nước ra không khí. Chọn B là đã lấy $90^\circ - 62{,}5^\circ$, tức góc với mặt phân cách. Thế đúng $n_2 = 1{,}33$, $n_1 = 1{,}5$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong></p><ul class="tl-fb-list"><li>Chọn A là đã coi môi trường thứ hai là không khí ($n_2 = 1$).</li><li>Chọn C là đã dùng $\dfrac{1}{1{,}33}$ của nước ra không khí.</li><li>Chọn B là đã lấy $90^\circ - 62{,}5^\circ$, tức góc với mặt phân cách. Thế đúng $n_2 = 1{,}33$, $n_1 = 1{,}5$.</li></ul><p>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
@@ -857,18 +1942,16 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p><strong>🔑 Lõi chiết quang hơn vỏ · phản xạ toàn phần liên tiếp</strong></p>
 
 <ul>
-<li>Cáp quang là một <strong>bó sợi quang</strong>.</li>
-<li>Mỗi sợi có <strong>lõi</strong> thủy tinh hoặc nhựa trong suốt.</li>
-<li>Lõi được bọc <strong>lớp vỏ</strong> có chiết suất <strong>nhỏ hơn</strong> lõi.</li>
+<li>Cáp quang là bó <strong>sợi quang</strong>: <strong>lõi</strong> trong suốt bọc <strong>lớp vỏ</strong> chiết suất <strong>nhỏ hơn</strong>.</li>
 <li>Ánh sáng trong lõi gặp mặt lõi – vỏ với góc tới lớn hơn $i_{th}$, phản xạ toàn phần hết lần này tới lần khác, nên đi theo sợi dù sợi uốn cong nhẹ.</li>
 <li>Dùng để: truyền Internet, truyền hình, điện thoại; <strong>ống nội soi</strong> trong y học.</li>
 </ul>
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 420 250" role="img" aria-label="Sợi quang: tia sáng trong lõi phản xạ toàn phần liên tiếp tại mặt lõi và vỏ"><rect x="20" y="75" width="380" height="120" rx="6" fill="rgba(148,163,184,.14)" stroke="currentColor" stroke-width="1.6"/><rect x="20" y="100" width="380" height="70" fill="rgba(56,189,248,.16)"/><line x1="20.0" y1="100.0" x2="400.0" y2="100.0" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="20.0" y1="170.0" x2="400.0" y2="170.0" stroke="currentColor" stroke-width="1.6" opacity="1"/><g opacity="1"><line x1="20.0" y1="150.0" x2="127.2" y2="100.0" stroke="#f87171" stroke-width="2.6" opacity="1"/><path d="M67.0,121.5 L79.0,122.5 L72.1,132.3" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="127.2" y1="100.0" x2="277.3" y2="170.0" stroke="#f87171" stroke-width="2.6" opacity="1"/><path d="M202.9,128.7 L209.8,138.5 L197.8,139.5" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="277.3" y1="170.0" x2="400.0" y2="112.8" stroke="#f87171" stroke-width="2.6" opacity="1"/><path d="M332.8,137.5 L344.8,138.5 L337.9,148.4" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><line x1="127.2" y1="100.0" x2="127.2" y2="152.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><path d="M127.2,130.0 A30,30 0 0 1 100.0,112.7" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="102.5" y="144.8" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">i</text><line x1="300.0" y1="88.0" x2="318.0" y2="50.0" stroke="currentColor" stroke-width="1.2" opacity="0.7"/><text x="318.0" y="44.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">vỏ n<tspan baseline-shift="sub" font-size="13">2</tspan> = 1,20</text><line x1="330.0" y1="160.0" x2="318.0" y2="216.0" stroke="currentColor" stroke-width="1.2" opacity="0.7"/><text x="318.0" y="236.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">lõi n<tspan baseline-shift="sub" font-size="13">1</tspan> = 1,50</text><text x="24.0" y="214.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">ánh sáng vào</text><line x1="40.0" y1="196.0" x2="26.0" y2="156.0" stroke="currentColor" stroke-width="1.2" opacity="0.7"/></svg><figcaption>Hình 3. Chiết suất minh hoạ: lõi 1,50, vỏ 1,20 (sợi thật chỉ chênh vài phần trăm).<br>Mỗi lần chạm thành: $i = 65^\circ \gt i_{th} \approx 53{,}1^\circ$, nên phản xạ toàn phần.</figcaption></figure>
 
-<p>Đường Internet cáp quang về nhà em là những sợi mảnh cỡ sợi tóc, chở tín hiệu ánh sáng chớp tắt rất nhanh, yếu đi rất ít sau mỗi kilômét.</p>
+<p>Sợi quang mảnh cỡ sợi tóc, ánh sáng chạy hàng kilômét trong đó mà yếu đi rất ít.</p>
 
-<div class="tl-box tl-box--exp" data-exp="tn-l9-pxtp-02">
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l9-pxtp-02">
 <p class="tl-label">🔬 Thí nghiệm: dòng nước dẫn ánh sáng</p>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> chai nhựa trong, đục một lỗ nhỏ gần đáy, đổ đầy nước cho tia nước chảy ra chậu. Tắt đèn phòng. Chiếu bút laser xuyên qua chai, thẳng vào lỗ, từ phía đối diện.</li>
@@ -876,9 +1959,18 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <li><strong>Rút ra:</strong> dòng nước là một "sợi quang" bằng nước (nước chiết quang hơn không khí). Ánh sáng phản xạ toàn phần nhiều lần trên mặt dòng nước nên đi cong theo nó.</li>
 </ol>
 </div>
+<!--video:tn-l9-pxtp-02-->
+<div class="tl-box tl-box--video">
+<p class="tl-label">🎬 Xem thí nghiệm thật: tia laser đi cong theo dòng nước</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/Z9O5xY3Z1WE?rel=0&start=0&end=18" title="tia laser đi cong theo dòng nước" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nhìn vào:</strong> Vệt sáng có đi thẳng ra ngoài không, hay cong theo dòng nước? Điểm cuối dòng nước sáng thế nào?</p>
+</div>
 
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+
+
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Thợ lắp mạng dặn: không được gập sợi quang thành góc quá gắt, nếu không tín hiệu sẽ yếu hẳn. Lý do đúng nhất là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q4" id="tl84-q4a"><label for="tl84-q4a" class="tl-opt tl-no">A. Ánh sáng đi chậm lại ở chỗ bị gập</label>
@@ -890,14 +1982,28 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 </div>
 </div>
 
+<details class="tl-details tl-more">
+<summary>🧪 Thử với mô phỏng: tia sáng đi từ chất chiết quang hơn ra không khí</summary>
+<iframe src="https://phet.colorado.edu/sims/html/bending-light/latest/bending-light_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Khúc xạ ánh sáng"></iframe>
+<p><strong>Thử:</strong></p>
+<ol class="tl-steps">
+<li>Chọn màn hình <strong>Giới thiệu</strong> và bật đèn laser. Đặt môi trường trên là <strong>thuỷ tinh</strong>, môi trường dưới là <strong>không khí</strong> (chọn ở ô <strong>Vật chất</strong> của từng môi trường). Theo em, khi tăng góc tới thì tia ló ra không khí còn mãi không?</li>
+<li>Tích <strong>Pháp tuyến</strong>, tăng dần góc tới bằng cách xoay đèn laser. Quan sát tia khúc xạ và tia phản xạ: cái nào mờ đi, cái nào sáng lên?</li>
+<li>Tìm góc tới mà tia khúc xạ biến mất. Rút ra: điều kiện để xảy ra phản xạ toàn phần là gì? Đổi sang nước thì góc này thay đổi thế nào?</li>
+</ol>
+<p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
+</details>
+
 <h3>III. Ba cái bẫy của bài này</h3>
 
+<div class="tl-trap">
 <h4>Bẫy 1</h4>
 
 <p>Nhiều bạn nghĩ: "cứ chiếu thật xiên là ánh sáng bật lại hết". Thử xem:</p>
+</div>
 
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 4.</strong> Đứng trên bờ, em chiếu đèn pin xuống mặt hồ, xiên rất sát mặt nước (góc tới $85^\circ$). Ánh sáng có bị phản xạ toàn phần không?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q5" id="tl84-q5a"><label for="tl84-q5a" class="tl-opt tl-ok">A. Không, vì ánh sáng đi từ không khí vào nước</label>
@@ -905,25 +2011,14 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <input type="radio" name="tl84-q5" id="tl84-q5c"><label for="tl84-q5c" class="tl-opt tl-no">C. Có, nhưng chỉ khi mặt hồ phẳng lặng như gương</label>
 <input type="radio" name="tl84-q5" id="tl84-q5d"><label for="tl84-q5d" class="tl-opt tl-no">D. Không, vì nước hấp thụ hết ánh sáng</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Ánh sáng đi từ không khí ($n = 1$) <em>vào</em> nước ($n = 1{,}33$): sai điều kiện 1. Góc khúc xạ luôn nhỏ hơn góc tới nên luôn có tia khúc xạ; mặt nước chỉ phản xạ một phần (mặt hồ loá chói khi nắng chiều).</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Chọn B hoặc C là chỉ xét góc mà quên <strong>chiều truyền</strong>: $48{,}8^\circ$ là góc tới hạn khi ánh sáng đi <em>từ nước ra</em>, không áp dụng cho chiều ngược lại. Chọn D: ánh sáng vẫn vào được nước, đáy hồ nông vẫn sáng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong></p><ul class="tl-fb-list"><li>Chọn B hoặc C là chỉ xét góc mà quên <strong>chiều truyền</strong>: $48{,}8^\circ$ là góc tới hạn khi ánh sáng đi <em>từ nước ra</em>, không áp dụng cho chiều ngược lại.</li><li>Chọn D: ánh sáng vẫn vào được nước, đáy hồ nông vẫn sáng.</li></ul></div>
 </div>
 </div>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Ra môi trường kém ($n_1 \gt n_2$)</th><th>Vào môi trường hơn ($n_1 \lt n_2$)</th></tr>
-</thead>
-<tbody>
-<tr><td>Tia khúc xạ lệch <strong>xa</strong> pháp tuyến ($r \gt i$)</td><td>Tia khúc xạ lệch <strong>gần</strong> pháp tuyến ($r \lt i$)</td></tr>
-<tr><td>Có góc tới hạn</td><td>Không có góc tới hạn</td></tr>
-<tr><td>Có thể phản xạ toàn phần</td><td><strong>Không bao giờ</strong> phản xạ toàn phần</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 Góc tới hạn chỉ có một chiều: chiết quang hơn ra kém</strong></p>
+<p>Đi vào môi trường chiết quang hơn thì $r \lt i$, luôn có tia khúc xạ, không bao giờ phản xạ toàn phần.</p>
 
-<p><strong>🔑 Góc tới hạn chỉ có một chiều: đặc ra loãng</strong></p>
-
+<div class="tl-trap">
 <h4>Bẫy 2</h4>
 
 <p>Đề bài hay cho góc theo nhiều cách. Thử xem:</p>
@@ -931,29 +2026,31 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl84-q6-conf" value="chac"> Chắc</label>
 <label><input type="radio" name="tl84-q6-conf" value="khong"> Không chắc</label></p>
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 5.</strong> Trong một khối thủy tinh ($i_{th} \approx 42^\circ$ khi ra không khí), tia sáng hợp với mặt phân cách thủy tinh – không khí một góc $30^\circ$. Có phản xạ toàn phần không?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q6" id="tl84-q6a"><label for="tl84-q6a" class="tl-opt tl-no">A. Không, vì $30^\circ$ nhỏ hơn $42^\circ$</label>
 <input type="radio" name="tl84-q6" id="tl84-q6b"><label for="tl84-q6b" class="tl-opt tl-ok">B. Có, vì góc tới là $60^\circ$</label>
-<input type="radio" name="tl84-q6" id="tl84-q6c"><label for="tl84-q6c" class="tl-opt tl-no">C. Không, vì $30^\circ + 42^\circ \lt 90^\circ$</label>
+<input type="radio" name="tl84-q6" id="tl84-q6c"><label for="tl84-q6c" class="tl-opt tl-no">C. Không, vì góc tới phải nhỏ hơn $42^\circ$ mới phản xạ toàn phần</label>
 <input type="radio" name="tl84-q6" id="tl84-q6d"><label for="tl84-q6d" class="tl-opt tl-no">D. Có, vì thủy tinh luôn phản xạ toàn phần</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Góc tới $i = 90^\circ - 30^\circ = 60^\circ \gt 42^\circ$, và ánh sáng đi từ thủy tinh ra không khí: đủ cả hai điều kiện.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> $30^\circ$ là góc với <em>mặt</em> phân cách, không phải góc tới. Vẽ pháp tuyến rồi đổi: $i = 90^\circ - 30^\circ$. Thủy tinh cũng không phải lúc nào cũng phản xạ toàn phần (xem Hình 1). Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong></p><ul class="tl-fb-list"><li>Chọn A là lấy $30^\circ$, góc với <em>mặt</em> phân cách, làm góc tới. Vẽ pháp tuyến rồi đổi: $i = 90^\circ - 30^\circ$.</li><li>Chọn C là nhớ ngược điều kiện 2: cần $i \ge i_{th}$. Thủy tinh cũng không phải lúc nào cũng phản xạ toàn phần (xem Hình 1).</li></ul><p>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
 <p><strong>🔑 Góc tới = góc với pháp tuyến · không phải với mặt</strong></p>
 
-<p>Đề hay cho góc giữa tia sáng và <em>mặt</em> phân cách để bẫy: đổi ra $i = 90^\circ - \text{góc với mặt}$.</p>
-
+<div class="tl-trap">
 <h4>Bẫy 3</h4>
 
-<p>Cả hai đều là phản xạ, nhưng không giống hệt nhau. Ống nhòm và kính tiềm vọng tốt dùng <strong>lăng kính phản xạ toàn phần</strong> thay cho gương phẳng.</p>
+<p>Cả hai đều là phản xạ, nhưng không giống hệt nhau. Ống nhòm và kính tiềm vọng tốt dùng <strong>lăng kính phản xạ toàn phần</strong> thay cho gương phẳng. Đó là khối thủy tinh tam giác vuông cân: tia sáng tới mặt huyền với góc tới $45^\circ \gt 41{,}8^\circ$ nên phản xạ toàn phần, đổi hướng $90^\circ$.</p>
+</div>
 
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 6.</strong> Lợi ích chính của lăng kính phản xạ toàn phần so với gương phẳng tráng bạc trong ống nhòm là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q7" id="tl84-q7a"><label for="tl84-q7a" class="tl-opt tl-no">A. Ảnh to hơn, vì lăng kính phóng đại</label>
@@ -965,48 +2062,36 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 </div>
 </div>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Phản xạ toàn phần</th><th>Phản xạ trên gương</th></tr>
-</thead>
-<tbody>
-<tr><td>Ở mặt phân cách hai chất trong suốt</td><td>Ở mặt nhẵn bóng</td></tr>
-<tr><td>Cần đủ hai điều kiện</td><td>Xảy ra với mọi góc tới</td></tr>
-<tr><td>Tia phản xạ sáng gần bằng tia tới</td><td>Tia phản xạ luôn yếu hơn tia tới</td></tr>
-</tbody>
-</table>
-</div>
-
 <p><strong>🔑 Giống: góc phản xạ = góc tới · Khác: điều kiện, độ sáng</strong></p>
+<p>Gương phản xạ với mọi góc tới nhưng luôn hấp thụ một phần; phản xạ toàn phần cần đủ hai điều kiện, tia phản xạ sáng gần bằng tia tới.</p>
 
 <h3>IV. Trả bài</h3>
 
-<div class="tl-box tl-box--think">
-<p class="tl-label">🎤 Trả bài — nhớ lại trước khi giải</p>
-<p>Với mỗi câu: nói bằng lời của em trước, rồi mới bấm xem đáp án.</p>
-<details class="tl-details" open>
-<summary>1. Phản xạ toàn phần là gì? <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Trả bài — nhớ lại trước khi giải</p>
+
+<details class="tl-details tl-more">
+<summary>1. Phản xạ toàn phần là gì?</summary>
 <p><strong>Toàn bộ ánh sáng bật lại · không còn tia khúc xạ</strong>, tại mặt phân cách hai môi trường trong suốt.</p>
 </details>
-<details class="tl-details" open>
-<summary>2. Góc tới hạn là góc nào? <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<details class="tl-details tl-more">
+<summary>2. Góc tới hạn là góc nào?</summary>
 <p>Góc tới ứng với <strong>tia khúc xạ sát mặt phân cách</strong> ($r = 90^\circ$).</p>
 </details>
-<details class="tl-details" open>
-<summary>3. Hai điều kiện để có phản xạ toàn phần? <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<details class="tl-details tl-more">
+<summary>3. Hai điều kiện để có phản xạ toàn phần?</summary>
 <p>$n_1 \gt n_2$ (chiết quang hơn ra chiết quang kém). $i \ge i_{th}$.</p>
 </details>
-<details class="tl-details" open>
-<summary>4. Viết công thức góc tới hạn và mẹo nhớ. <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<details class="tl-details tl-more">
+<summary>4. Viết công thức góc tới hạn và mẹo nhớ.</summary>
 <p>$\sin i_{th} = \dfrac{n_2}{n_1}$: <strong>nhỏ trên lớn</strong>. Ra không khí: $\sin i_{th} = \dfrac{1}{n}$.</p>
 </details>
-<details class="tl-details" open>
-<summary>5. Sợi quang cấu tạo thế nào, dẫn sáng nhờ đâu? <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<details class="tl-details tl-more">
+<summary>5. Sợi quang cấu tạo thế nào, dẫn sáng nhờ đâu?</summary>
 <p>Lõi chiết suất lớn, vỏ chiết suất nhỏ hơn. Phản xạ toàn phần liên tiếp tại mặt lõi – vỏ.</p>
 </details>
-<details class="tl-details" open>
-<summary>6. Phản xạ toàn phần giống và khác phản xạ gương ở đâu? <small>(nói bằng lời của em trước, rồi mới bấm xem)</small></summary>
+<details class="tl-details tl-more">
+<summary>6. Phản xạ toàn phần giống và khác phản xạ gương ở đâu?</summary>
 <p>Giống: góc phản xạ = góc tới. Khác: cần hai điều kiện; tia phản xạ sáng gần bằng tia tới.</p>
 </details>
 </div>
@@ -1015,7 +2100,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 
 <h4>Bài 1: đèn dưới đáy bể bơi</h4>
 
-<div class="tl-box">
+<div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
 <p>Một đèn LED nhỏ đặt dưới đáy bể bơi phát ánh sáng về mọi phía. Chiết suất của nước là $1{,}33$, của không khí là $1$.</p>
 <p>a) Tính góc tới hạn khi ánh sáng đi từ nước ra không khí.</p>
@@ -1038,7 +2123,7 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 </table>
 </div>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>🧮 Bấm xem lời giải</summary>
 <ol class="tl-steps">
 <li><strong>Góc tới hạn:</strong> $\sin i_{th} = \dfrac{1}{1{,}33} \approx 0{,}752$, nên $i_{th} \approx 48{,}8^\circ$.</li>
@@ -1049,21 +2134,21 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <figure class="fig" data-tl="1"><svg viewBox="0 0 420 300" role="img" aria-label="Đèn dưới đáy bể: tia tới 40 độ ló ra với góc 58,7 độ; tia tới 60 độ phản xạ toàn phần"><rect x="0" y="110" width="420" height="190" fill="rgba(56,189,248,.12)"/><line x1="0.0" y1="110.0" x2="420.0" y2="110.0" stroke="currentColor" stroke-width="2" opacity="1"/><circle cx="40" cy="270" r="7" fill="#fb923c"/><text x="54.0" y="292.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">đèn</text><line x1="174.3" y1="30.0" x2="174.3" y2="205.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><g opacity="1"><line x1="40.0" y1="270.0" x2="174.3" y2="110.0" stroke="#f87171" stroke-width="2.6" opacity="1"/><path d="M102.6,186.1 L113.8,182.0 L111.8,193.8" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="174.3" y1="110.0" x2="322.6" y2="20.0" stroke="#38bdf8" stroke-width="2.6" opacity="1"/><path d="M243.8,60.8 L255.8,60.5 L250.1,71.0" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="0.45"><line x1="174.3" y1="110.0" x2="209.5" y2="152.0" stroke="#fb923c" stroke-width="1.8" opacity="1"/><path d="M189.8,119.2 L191.9,131.0 L180.6,126.9" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><path d="M174.3,144.0 A34,34 0 0 1 152.4,136.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="153.1" y="174.3" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">40°</text><path d="M174.3,76.0 A34,34 0 0 1 203.3,92.4" fill="none" stroke="#38bdf8" stroke-width="1.6"/><text x="202.7" y="65.5" fill="#38bdf8" font-size="17" font-weight="600" text-anchor="middle">58,7°</text><text x="328.6" y="30.0" fill="#38bdf8" font-size="17" font-weight="600" text-anchor="start">ló ra</text><line x1="317.1" y1="50.0" x2="317.1" y2="172.0" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.75"/><g opacity="1"><line x1="40.0" y1="270.0" x2="317.1" y2="110.0" stroke="#f87171" stroke-width="2.6" opacity="1"/><path d="M180.4,182.0 L192.4,182.0 L186.4,192.4" fill="none" stroke="#f87171" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><g opacity="1"><line x1="317.1" y1="110.0" x2="412.0" y2="164.8" stroke="#fb923c" stroke-width="2.6" opacity="1"/><path d="M363.3,129.7 L369.3,140.1 L357.3,140.1" fill="none" stroke="#fb923c" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><path d="M317.1,144.0 A34,34 0 0 1 287.7,127.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="286.1" y="169.7" fill="currentColor" font-size="17" font-weight="600" text-anchor="middle">60°</text><text x="412.0" y="200.0" fill="#fb923c" font-size="17" font-weight="600" text-anchor="end">phản xạ toàn phần</text><text x="12.0" y="40.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">không khí</text><text x="12.0" y="146.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">nước</text><text x="12.0" y="168.0" fill="currentColor" font-size="17" font-weight="600" text-anchor="start">n = 1,33</text></svg><figcaption>Hình 4. Tia $40^\circ$ ló ra với $r \approx 58{,}7^\circ$ (kèm tia phản xạ mờ).<br>Tia $60^\circ$ phản xạ toàn phần.</figcaption></figure>
 </details>
 
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Điền bước còn thiếu</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Điền bước còn thiếu</p>
 <p>Cùng câu a, nhưng đèn đặt trong một khối thủy tinh ($n = 1{,}5$) và ánh sáng đi ra không khí.</p>
 <ol class="tl-steps">
 <li>Đủ điều kiện 1 vì $1{,}5 \gt 1$.</li>
 <li><strong>Bước 2 (em điền):</strong> $\sin i_{th} = \;?$</li>
 <li><strong>Bước 3 (em điền):</strong> $i_{th} = \;?$ Tia tới $45^\circ$ có ló ra không?</li>
 </ol>
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>Xem bước 2–3</summary>
 <p>$\sin i_{th} = \dfrac{1}{1{,}5} \approx 0{,}667$, nên $i_{th} \approx 41{,}8^\circ$. Tia $45^\circ \gt 41{,}8^\circ$: phản xạ toàn phần, không ló ra.</p>
 </details>
 </div>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>🔁 Thử sức đổi chiều và đổi số</summary>
 <ul>
 <li><strong>Đổi chiều:</strong> đèn đặt trên bờ, chiếu xuống nước. Không có góc tới hạn, mọi tia đều khúc xạ vào nước.</li>
@@ -1074,8 +2159,8 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl84-q8-conf" value="chac"> Chắc</label>
 <label><input type="radio" name="tl84-q8-conf" value="khong"> Không chắc</label></p>
-<div class="tl-box tl-box--think">
-<p class="tl-label">✍️ Tự kiểm tra ngay</p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 7.</strong> Vẫn chiếc đèn dưới đáy bể ($n = 1{,}33$). Một tia tới mặt nước với góc tới $50^\circ$. Tia đó:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl84-q8" id="tl84-q8a"><label for="tl84-q8a" class="tl-opt tl-no">A. Ló ra với góc khúc xạ $50^\circ$</label>
@@ -1083,33 +2168,33 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <input type="radio" name="tl84-q8" id="tl84-q8c"><label for="tl84-q8c" class="tl-opt tl-ok">C. Bị phản xạ toàn phần vào nước</label>
 <input type="radio" name="tl84-q8" id="tl84-q8d"><label for="tl84-q8d" class="tl-opt tl-no">D. Ló ra với góc khúc xạ nhỏ hơn $50^\circ$</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $50^\circ \gt 48{,}8^\circ$. Kiểm lại: $1{,}33 \cdot \sin 50^\circ \approx 1{,}02 \gt 1$, không có góc $r$ nào thoả, nên không có tia ló.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Chọn A là quên khúc xạ; chọn D là lệch nhầm chiều (ra không khí thì $r \gt i$). Chọn B là nhầm $50^\circ$ với góc tới hạn: $r = 90^\circ$ chỉ đúng khi $i = 48{,}8^\circ$. So $50^\circ$ với $48{,}8^\circ$ trước. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong></p><ul class="tl-fb-list"><li>Chọn A là quên khúc xạ.</li><li>Chọn D là lệch nhầm chiều (ra không khí thì $r \gt i$).</li><li>Chọn B là nhầm $50^\circ$ với góc tới hạn: $r = 90^\circ$ chỉ đúng khi $i = 48{,}8^\circ$. So $50^\circ$ với $48{,}8^\circ$ trước.</li></ul><p>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
 <h3>VI. Đời sống và tổng kết</h3>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>💎 Bấm xem: bốn nơi em gặp phản xạ toàn phần</summary>
 <ul>
 <li><strong>Kim cương lấp lánh:</strong> góc tới hạn chỉ $24{,}4^\circ$. Thợ mài cắt mặt sao cho ánh sáng vào rồi phản xạ toàn phần nhiều lần, chỉ thoát ra ở mặt trên.</li>
 <li><strong>Bọt khí dưới nước sáng như bạc:</strong> ánh sáng trong nước gặp mặt bọt khí với góc tới lớn thì phản xạ toàn phần.</li>
-<li><strong>Đường nhựa "ướt" lúc trưa nắng:</strong> lớp không khí nóng sát mặt đường có chiết suất nhỏ hơn lớp trên. Ánh sáng từ trời đi xiên xuống bị bẻ ngược lên mắt. Thực ra đó là khúc xạ qua nhiều lớp không khí, trông giống phản xạ toàn phần, nên em thấy "vũng nước" phản chiếu bầu trời.</li>
+<li><strong>Đường nhựa "ướt" lúc trưa nắng:</strong> lớp không khí nóng sát mặt đường có chiết suất nhỏ hơn lớp trên. Ánh sáng từ trời đi xiên xuống qua các lớp có chiết suất nhỏ dần nên góc tới tăng dần.<br>Tới lớp sát mặt đường, góc tới vượt góc tới hạn: tia bị phản xạ toàn phần và hắt ngược lên mắt, nên em thấy "vũng nước" phản chiếu bầu trời.</li>
 <li><strong>Cáp quang và nội soi:</strong> Internet tốc độ cao; ống nội soi đưa ánh sáng vào dạ dày và đưa hình ảnh ra ngoài.</li>
 </ul>
 </details>
 
-<details class="tl-details" open>
+<details class="tl-details tl-more">
 <summary>⭐ Thử thách phân tầng</summary>
 <ul>
 <li><strong>⭐</strong> Một chất lỏng có chiết suất $1{,}25$. Tính góc tới hạn khi ánh sáng đi từ chất lỏng ra không khí. <br><em>Đáp số: $\sin i_{th} = 0{,}8$</em><br><em>$i_{th} \approx 53{,}1^\circ$</em></li>
 <li><strong>⭐⭐</strong> Ánh sáng đi từ một chất lỏng ra không khí có góc tới hạn $45^\circ$. Tìm chiết suất chất lỏng. <br><em>Đáp số: $n = 1/\sin 45^\circ \approx 1{,}41$</em></li>
-<li><strong>⭐⭐⭐</strong> Sợi quang có lõi $n_1 = 1{,}50$, vỏ $n_2 = 1{,}41$. Tia sáng trong lõi được hợp với trục sợi góc lớn nhất bao nhiêu để vẫn phản xạ toàn phần ở thành? <br><em>Gợi ý: góc với trục $= 90^\circ - i$.</em><br><em>$\sin i_{th} = 0{,}94$, $i_{th} \approx 70{,}1^\circ$</em><br><em>Góc với trục tối đa $\approx 19{,}9^\circ$</em></li>
+<li><strong>⭐⭐⭐</strong> Sợi quang có lõi $n_1 = 1{,}50$, vỏ $n_2 = 1{,}41$. Tia sáng trong lõi hợp với trục sợi góc lớn nhất bao nhiêu để vẫn phản xạ toàn phần ở thành? <br><em>Gợi ý: góc với trục $= 90^\circ - i$.</em><br><em>Góc với trục càng lớn thì $i$ càng nhỏ, mà $i$ nhỏ nhất được phép là $i_{th}$.</em><br><em>$\sin i_{th} = 0{,}94$, $i_{th} \approx 70{,}1^\circ$</em><br><em>Góc với trục tối đa $\approx 19{,}9^\circ$</em></li>
 </ul>
 </details>
 
-<div class="tl-box tl-box--rule">
-<p class="tl-label">✅ Mang về sau bài học</p>
+<div class="tl-box tl-box--rule tl-keep">
+<p class="tl-label">Mang về sau bài học</p>
 <ul>
 <li><strong>Phản xạ toàn phần</strong>: ánh sáng bật lại hết, không còn tia khúc xạ.</li>
 <li><strong>Góc tới hạn</strong>: tia khúc xạ sát mặt, $r = 90^\circ$.</li>
@@ -1120,9 +2205,13 @@ $$n_1 \sin i_{th} = n_2 \;\Rightarrow\; \sin i_{th} = \frac{n_2}{n_1}$$
 <li>Đọc đề: gạch <strong>chiều truyền</strong> trước, đổi góc với mặt thành góc với pháp tuyến.</li>
 </ul>
 </div>
+
+<ol class="tl-fns">
+<li id="tl-fn-1">Các chiết suất đo với ánh sáng vàng ở nhiệt độ phòng. Ánh sáng màu khác, hoặc loại thủy tinh khác, cho giá trị hơi khác.</li>
+</ol>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

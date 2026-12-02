@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-chuong-2-lop-11-014673/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,17 +1761,489 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Chỉ ra <strong>cái gì truyền đi</strong>, <strong>cái gì ở nguyên tại chỗ</strong>.</li>
-<li>Dùng thành thạo chuỗi công thức $\lambda = vT = \dfrac{v}{f}$; $v = \lambda f$; $T = \dfrac{1}{f}$.</li>
-<li>Viết phương trình dao động tại M cách nguồn đoạn $d$; tính trễ pha $\Delta\varphi = \dfrac{2\pi d}{\lambda}$.</li>
-<li>Phân biệt <strong>đồ thị $u - t$</strong> (một điểm, theo thời gian) với <strong>đồ thị $u - x$</strong> (một lúc, theo không gian).</li>
+<li>Chỉ ra cái gì truyền đi, cái gì ở tại chỗ; dùng $\lambda = vT = \dfrac{v}{f}$.</li>
+<li>Viết phương trình sóng tại M; tính trễ pha $\dfrac{2\pi d}{\lambda}$.</li>
+<li>Phân biệt đồ thị $u - t$ với $u - x$.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
+<p>Cuối bài, em phải tự trả lời được <strong>2 câu ở mục Trả bài</strong> mà không mở sách.</p>
 </div>
 
+<h3 data-tap="1.2-3">I. Mở bài: làn sóng người trên khán đài</h3>
+
+<p>Trận bóng tối qua, cả khán đài đứng lên rồi ngồi xuống theo một làn sóng chạy vòng quanh sân. <strong>Không ai rời chỗ ngồi cả</strong>. Người ghế A đứng lên rồi ngồi xuống; người ghế B làm y hệt, chỉ chậm hơn một nhịp.</p>
+
+<p>Thử tại lớp: tổ 1 giơ tay, mỗi tổ sau chậm hơn nửa nhịp. Tay ai vẫn ở trên vai người đó, nhưng một làn sóng tay chạy hết lớp.</p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 232" role="img" aria-label="Khán đài: làn sóng người chạy sang phải, mỗi người chỉ đứng lên rồi ngồi xuống tại ghế của mình"><text x="14" y="26" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Mỗi người chỉ đứng lên rồi ngồi xuống tại ghế</text><rect x="12" y="166" width="416" height="8" rx="2" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="1.4"/><line x1="12" y1="192" x2="428" y2="192" stroke="currentColor" stroke-width="1.6" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="26.0,163.0 39.0,163.0 37.0,191"/><line x1="26" y1="162.99999741968978" x2="26" y2="132.99999741968978" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="26.0" cy="126.0" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="26" y1="138.99999741968978" x2="36" y2="156.99999741968978" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="61.0,163.0 74.0,163.0 72.0,191"/><line x1="61" y1="162.9997566306467" x2="61" y2="132.9997566306467" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="61.0" cy="126.0" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="61" y1="138.9997566306467" x2="71" y2="156.9997566306467" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="96.0,163.0 109.0,163.0 107.0,191"/><line x1="96" y1="162.9889193984682" x2="96" y2="132.9889193984682" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="96.0" cy="126.0" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="96" y1="138.9889193984682" x2="106" y2="156.9889193984682" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="131.0,162.8 144.0,162.8 142.0,191"/><line x1="131" y1="162.7564633819486" x2="131" y2="132.7564633819486" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="131.0" cy="125.8" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="131" y1="138.7564633819486" x2="141" y2="156.7564633819486" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="166.0,160.4 178.5,161.4 177.0,191"/><line x1="166" y1="160.41614173158297" x2="166" y2="130.41614173158297" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="166.0" cy="123.4" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="166" y1="136.41614173158297" x2="176" y2="154.41614173158297" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="201.0,149.8 211.7,156.8 212.0,191"/><line x1="201" y1="149.7664431169617" x2="201" y2="119.76644311696171" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="201.0" cy="112.8" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="201" y1="125.76644311696171" x2="211" y2="143.7664431169617" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="236.0,130.3 243.3,155.5 247.0,191"/><line x1="236" y1="130.28190772109733" x2="236" y2="100.28190772109733" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="236.0" cy="93.3" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="236" y1="106.28190772109733" x2="219" y2="96.28190772109733" stroke="currentColor" stroke-width="2.2" opacity="1"/><line x1="236" y1="106.28190772109733" x2="253" y2="96.28190772109733" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="271.0,124.0 277.2,157.2 282.0,191"/><line x1="271" y1="123.95163616752194" x2="271" y2="93.95163616752194" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="271.0" cy="87.0" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="271" y1="99.95163616752194" x2="254" y2="89.95163616752194" stroke="currentColor" stroke-width="2.2" opacity="1"/><line x1="271" y1="99.95163616752194" x2="288" y2="89.95163616752194" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="306.0,140.5 315.1,155.0 317.0,191"/><line x1="306" y1="140.50317690775557" x2="306" y2="110.50317690775557" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="306.0" cy="103.5" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="306" y1="116.50317690775557" x2="289" y2="106.50317690775557" stroke="currentColor" stroke-width="2.2" opacity="1"/><line x1="306" y1="116.50317690775557" x2="323" y2="106.50317690775557" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="341.0,156.7 352.9,159.5 352.0,191"/><line x1="341" y1="156.74333317467415" x2="341" y2="126.74333317467415" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="341.0" cy="119.7" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="341" y1="132.74333317467415" x2="351" y2="150.74333317467415" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="376.0,162.2 388.9,162.5 387.0,191"/><line x1="376" y1="162.16002115505012" x2="376" y2="132.16002115505012" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="376.0" cy="125.2" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="376" y1="138.16002115505012" x2="386" y2="156.16002115505012" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" points="411.0,162.9 424.0,163.0 422.0,191"/><line x1="411" y1="162.94556262794387" x2="411" y2="132.94556262794387" stroke="currentColor" stroke-width="2.2" opacity="1"/><circle cx="411.0" cy="125.9" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="411" y1="138.94556262794387" x2="421" y2="156.94556262794387" stroke="currentColor" stroke-width="2.2" opacity="1"/><polyline fill="none" stroke="#f87171" stroke-width="2.2" stroke-dasharray="6 4" points="16.0,107.0 19.0,107.0 22.0,107.0 25.0,107.0 28.0,107.0 31.0,107.0 34.0,107.0 37.0,107.0 40.0,107.0 43.0,107.0 46.0,107.0 49.0,107.0 52.0,107.0 55.0,107.0 58.0,107.0 61.0,107.0 64.0,107.0 67.0,107.0 70.0,107.0 73.0,107.0 76.0,107.0 79.0,107.0 82.0,107.0 85.0,107.0 88.0,107.0 91.0,107.0 94.0,107.0 97.0,107.0 100.0,107.0 103.0,107.0 106.0,107.0 109.0,107.0 112.0,107.0 115.0,106.9 118.0,106.9 121.0,106.9 124.0,106.9 127.0,106.8 130.0,106.8 133.0,106.7 136.0,106.6 139.0,106.6 142.0,106.4 145.0,106.3 148.0,106.2 151.0,106.0 154.0,105.8 157.0,105.5 160.0,105.2 163.0,104.8 166.0,104.4 169.0,103.9 172.0,103.4 175.0,102.8 178.0,102.1 181.0,101.3 184.0,100.4 187.0,99.5 190.0,98.4 193.0,97.3 196.0,96.0 199.0,94.7 202.0,93.3 205.0,91.8 208.0,90.2 211.0,88.5 214.0,86.8 217.0,85.1 220.0,83.3 223.0,81.5 226.0,79.8 229.0,78.1 232.0,76.4 235.0,74.8 238.0,73.3 241.0,71.9 244.0,70.7 247.0,69.6 250.0,68.7 253.0,68.0 256.0,67.4 259.0,67.1 262.0,67.0 265.0,67.1 268.0,67.4 271.0,68.0 274.0,68.7 277.0,69.6 280.0,70.7 283.0,71.9 286.0,73.3 289.0,74.8 292.0,76.4 295.0,78.1 298.0,79.8 301.0,81.5 304.0,83.3 307.0,85.1 310.0,86.8 313.0,88.5 316.0,90.2 319.0,91.8 322.0,93.3 325.0,94.7 328.0,96.0 331.0,97.3 334.0,98.4 337.0,99.5 340.0,100.4 343.0,101.3 346.0,102.1 349.0,102.8 352.0,103.4 355.0,103.9 358.0,104.4 361.0,104.8 364.0,105.2 367.0,105.5 370.0,105.8 373.0,106.0 376.0,106.2 379.0,106.3 382.0,106.4 385.0,106.6 388.0,106.6 391.0,106.7 394.0,106.8 397.0,106.8 400.0,106.9 403.0,106.9 406.0,106.9 409.0,106.9 412.0,107.0 415.0,107.0 418.0,107.0 421.0,107.0 424.0,107.0"/><text x="262" y="57" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">trạng thái đứng lên</text><line x1="30" y1="216" x2="290" y2="216" stroke="#34d399" stroke-width="2.8"/><path d="M280.0,210.2 L290.0,216.0 L280.0,221.8" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="300" y="221" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">chiều làn sóng</text></svg><figcaption>Hình 1. Làn sóng người.<br>Đường đỏ: “trạng thái đứng lên” đang chạy qua.<br>Không ai rời ghế.</figcaption></figure>
+
+
+
+
+<!--video:mo_bai-->
+<div class="tl-box tl-box--video tl-note">
+<p class="tl-label">🎬 Xem thực tế: khán đài làm sóng người</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/hq387m0PRac?rel=0&start=15&end=24" title="khán đài làm sóng người" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nhìn vào:</strong> Làn sóng chạy từ đầu nào sang đầu nào?</p>
+</div>
+<div class="tl-box tl-box--think tl-note">
+<p class="tl-label">🤔 Dự đoán trước khi học</p>
+<p>Khi làn sóng người chạy hết khán đài, thứ gì đã "đi" từ đầu này sang đầu kia?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q1" id="tl8-q1a"><label for="tl8-q1a" class="tl-opt tl-no">A. Mọi khán giả đi sang khán đài bên kia rồi quay về</label>
+<input type="radio" name="tl8-q1" id="tl8-q1b" checked><label for="tl8-q1b" class="tl-opt tl-ok">B. Chỉ <em>trạng thái đứng lên – ngồi xuống</em> truyền đi; mỗi người vẫn ở ghế của mình</label>
+<input type="radio" name="tl8-q1" id="tl8-q1c"><label for="tl8-q1c" class="tl-opt tl-no">C. Không khí trong sân chuyển động thành một dòng chảy</label>
+<input type="radio" name="tl8-q1" id="tl8-q1d"><label for="tl8-q1d" class="tl-opt tl-no">D. Cả khán đài rung lên rồi dừng lại</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Chính xác.</strong> Thứ truyền đi là <strong>nhịp</strong> đứng lên – ngồi xuống, tức là <strong>pha dao động</strong>. Mỗi người chỉ dao động tại chỗ quanh vị trí cân bằng là chiếc ghế của mình. Đây là câu trả lời cho <em>mọi</em> loại sóng: <strong>sóng truyền pha và năng lượng, không truyền vật chất</strong>.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Em có thấy ai rời ghế không? Nếu không ai rời ghế mà "sóng" vẫn chạy hết khán đài, thì cái chạy phải là <em>trạng thái đứng lên</em>, không phải con người. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h3 data-tap="1.4">II. Kiến thức: sóng truyền pha, không truyền vật chất</h3>
+
+<h4 data-tap="1.4-5">1. Sóng cơ và sự truyền sóng</h4>
+<p><strong>🔑 Nguồn dao động · lực liên kết · pha lan đi</strong></p>
+
+<ul>
+<li><strong>Sóng cơ</strong> là dao động cơ lan truyền trong một môi trường.</li>
+<li>Cần <strong>nguồn dao động</strong> và <strong>lực liên kết</strong> giữa các phần tử; chân không không có phần tử nên không truyền được.</li>
+<li>Phần tử chỉ dao động quanh vị trí cân bằng; lan ra xa là pha và năng lượng.</li>
+</ul>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-motasong-01">
+<p class="tl-label">🔬 Thí nghiệm: khay nước và miếng xốp</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
+<ol class="tl-steps">
+<li><strong>Làm:</strong> đổ nước vào khay, thả miếng xốp nhỏ C lên mặt nước, chấm đầu một vật nhọn O xuống nước theo nhịp đều tay.</li>
+<li><strong>Quan sát:</strong> gợn tròn lan ra từ O; miếng xốp C chỉ nhấp nhô tại chỗ, <strong>không trôi ra xa</strong>. Ngừng chấm, gợn vẫn lan tiếp rồi yếu dần.</li>
+<li><strong>Rút ra:</strong> thứ lan ra xa là <strong>pha dao động</strong>, không phải nước.</li>
+</ol>
+</details>
+</div>
+<!--video:tn-l11-motasong-01-->
+<div class="tl-box tl-box--video tl-note">
+<p class="tl-label">🎬 Xem thí nghiệm thật: bóng nổi tại chỗ</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/RRvgdqqcrcE?rel=0" title="bóng nổi tại chỗ" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nhìn vào:</strong> Bóng có trôi ra xa khi sóng chạy qua không?</p>
+</div>
+
+
+
+
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l11-mo-ta-song/hinh-hai-au-nhap-nho.webp" alt="Sóng nước lan sang phải; chim hải âu chỉ nhấp nhô lên xuống tại chỗ; λ là khoảng cách hai đỉnh liên tiếp, X là biên độ" loading="lazy" width="875" height="404"><figcaption>Hình 2. Hải âu chỉ nhấp nhô tại chỗ.<br>λ: hai đỉnh liên tiếp. X: biên độ.</figcaption></figure>
+<ol class="tl-fns"><li id="tl-fn-h2">Hình: OpenStax, College Physics 2e, Hình 16.28 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Sóng cơ là gì? Cần những điều kiện nào để có sóng cơ? Sóng cơ có truyền được trong chân không không?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Sóng cơ: dao động cơ lan truyền trong một môi trường.</li>
+<li>Cần <strong>nguồn dao động</strong> và <strong>lực liên kết</strong>; không truyền trong chân không.</li>
+<li>Phần tử chỉ dao động quanh vị trí cân bằng; lan ra xa là pha và năng lượng.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.1-3">2. Năm đại lượng đặc trưng (bảng tra nhanh)</h4>
+
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Đại lượng</th><th>Ký hiệu, đơn vị và nghĩa</th></tr>
+</thead>
+<tbody>
+<tr><td>Biên độ sóng $A$ (m, cm)</td><td>độ lệch lớn nhất khỏi vị trí cân bằng</td></tr>
+<tr><td>Chu kì sóng $T$ (s)</td><td>thời gian một phần tử làm xong một dao động toàn phần: $T = \dfrac{1}{f}$</td></tr>
+<tr><td>Tần số sóng $f$ (Hz)</td><td>số dao động toàn phần trong một giây</td></tr>
+<tr><td>Bước sóng $\lambda$ (m, cm)</td><td>quãng đường sóng truyền trong một chu kì, cũng là khoảng cách hai điểm gần nhau nhất trên cùng một phương truyền dao động cùng pha: $\lambda = vT$</td></tr>
+<tr><td>Tốc độ truyền sóng $v$ (m/s)</td><td>tốc độ lan truyền pha; mỗi môi trường cho $v$ một giá trị xác định</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>🔑 $T = \dfrac{1}{f}$ · $\lambda = vT = \dfrac{v}{f}$ · $v = \lambda f$</strong></p>
+
+<details class="tl-details tl-more" data-exp="tn-l11-motasong-02">
+<summary>🔬 Bấm xem: thí nghiệm đo bước sóng trên dây lò xo (làm được ở lớp)</summary>
+<ol class="tl-steps">
+<li><strong>Làm:</strong> căng một dây lò xo mềm trên sàn: một đầu buộc vào giá cố định, đầu kia móc lực kế do một bạn giữ, kéo nhẹ (không quá $10$ N); đọc $F$ trước khi gảy và giữ nguyên lực kéo. Một bạn khác gảy ngang gần đầu móc lực kế theo nhịp đều tay, một bạn quay chậm (240 fps). Đo khoảng cách hai đỉnh liên tiếp để được $\lambda$; đếm số khung hình giữa hai lần dây đạt đỉnh tại cùng một điểm để suy ra $T$. Quay 240 fps là 240 khung hình mỗi giây, nên $T = \dfrac{N}{240}$ s với $N$ là số khung hình đếm được. Làm lại với nhịp gảy khác, rồi với lực căng khác.</li>
+<li><strong>Quan sát:</strong> sóng chạy từ đầu gảy sang đầu cố định, biên độ giảm dần. Ở mỗi lần, ghi $F$, $\lambda$ và $T$ vào bảng.</li>
+<li><strong>Rút ra:</strong> tính $v = \dfrac{\lambda}{T}$ cho từng lần và nêu nhận xét từ bảng.</li>
+</ol>
+</details>
+<!--video:tn-l11-motasong-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-motasong-02&quot;,&quot;ten&quot;:&quot;Dây lò xo trên sàn: đo bước sóng và chu kì khi đổi nhịp gảy, lực căng&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-motasong-02-20261120.mp4&quot;,&quot;tong_giay&quot;:49.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cùng nhịp gảy, kéo căng hơn thì λ dài ra, T như cũ.&quot;,&quot;kiem&quot;:&quot;Kéo căng dây hơn, λ và T thay đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.2,&quot;chu&quot;:&quot;Giữ nhịp gảy, kéo căng từ 2 N lên 4,5 N. Bước sóng λ và chu kì T đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.9,&quot;chu&quot;:&quot;Dây lò xo 3 m, lực kế, thước, quay 240 khung/s.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:14.5,&quot;chu&quot;:&quot;Chấm đỏ đi từ đỉnh tới đỉnh: lần 1 mất 120 khung ở 240 khung/s, T = 0,5 s; λ = 1,0 m.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.2,&quot;chu&quot;:&quot;Kéo 2 N lên 4,5 N: λ từ 1,0 lên 1,5 m, T vẫn 0,5 s. Gảy nhanh hơn: T ≈ 0,33 s.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38.1,&quot;chu&quot;:&quot;Chưa đo ảnh hưởng của độ mạnh tay gảy (biên độ). Để dành cho mô phỏng.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.4,&quot;cau_hoi&quot;:&quot;Giữ nhịp gảy, kéo căng dây từ 2 N lên 4,5 N. Bước sóng λ và chu kì T đổi thế nào?&quot;,&quot;chon&quot;:[&quot;A. λ dài ra, T như cũ&quot;,&quot;B. λ như cũ, T dài ra&quot;,&quot;C. λ và T cùng dài ra&quot;],&quot;dung&quot;:0,&quot;giai_thich_dung&quot;:&quot;λ dài ra từ 1,0 lên 1,5 m còn T vẫn 0,5 s. Xem số đo thật ở đoạn kế.&quot;,&quot;giai_thich_sai&quot;:&quot;Kéo căng dây thì λ dài ra (1,0 lên 1,5 m) còn T vẫn 0,5 s. Xem số đo thật ở đoạn kế rồi so với dự đoán của em.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.8,&quot;cau_hoi&quot;:&quot;Kéo 4,5 N, gảy nhanh hơn, đo được λ = 0,75 m. Quay 240 khung/s, một chu kì mất bao nhiêu khung?&quot;,&quot;chon&quot;:[&quot;A. 120 khung&quot;,&quot;B. 80 khung&quot;,&quot;C. 60 khung&quot;,&quot;D. 180 khung&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;T vẫn 0,5 s chỉ khi nhịp gảy không đổi. Lần này gảy nhanh hơn nên T ngắn đi: v = 3,0 m/s, T = 0,25 s, tức 60 khung.&quot;,&quot;80 khung ứng với lần kéo 2 N, gảy 3 lần/s; lần này lực căng khác nên v khác. Với 4,5 N, v = 3,0 m/s, T = 0,25 s, tức 60 khung.&quot;,&quot;Tốc độ v = 1,5 : 0,5 = 3,0 m/s ở lần 4,5 N, lực căng không đổi nên v vẫn 3,0 m/s. T = 0,75 : 3,0 = 0,25 s, tức 0,25 × 240 = 60 khung.&quot;,&quot;λ tính bằng mét, T tính bằng giây, hai số này không bằng nhau. T = λ : v = 0,75 : 3,0 = 0,25 s, tức 0,25 × 240 = 60 khung.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-motasong-02-20261120.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Gảy dây căng, quay chậm 240 khung/giây</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-motasong-02-20261120.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-motasong-02-20261120.webp" controls preload="none" playsinline title="gảy dây căng, quay chậm 240 khung/giây" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Giữ nhịp gảy, kéo dây căng hơn: bước sóng và chu kì thay đổi thế nào?</p>
+</div>
+
+
+<details class="tl-details tl-more">
+<summary>📐 Bấm xem: hai điểm lệch pha bao nhiêu thì cách nhau bao xa</summary>
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Hai điểm trên cùng phương truyền ($k$ nguyên)</th><th>Khoảng cách</th></tr>
+</thead>
+<tbody>
+<tr><td>Cùng pha ($\Delta\varphi = 2k\pi$), gần nhau nhất</td><td>$d = \lambda$</td></tr>
+<tr><td>Ngược pha ($\Delta\varphi = (2k+1)\pi$), gần nhau nhất</td><td>$d = \dfrac{\lambda}{2}$</td></tr>
+<tr><td>Vuông pha ($\Delta\varphi = (2k+1)\dfrac{\pi}{2}$), gần nhau nhất</td><td>$d = \dfrac{\lambda}{4}$</td></tr>
+<tr><td>Từ đỉnh thứ nhất đến đỉnh thứ $n$ (các đỉnh liên tiếp)</td><td>$d = (n-1)\lambda$</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+
+<details class="tl-details tl-more">
+<summary>🌊 Bấm xem: sóng đổi môi trường thì đại lượng nào đổi, vì sao</summary>
+<p><strong>🔑 $f$ và $T$ giữ nguyên · $v$ và $\lambda$ thay đổi</strong></p>
+<p>Môi trường quyết định <em>tốc độ</em> lan truyền; nguồn quyết định <em>nhịp</em> dao động. Nguồn không đổi thì $f$, $T$ không đổi, nên $\lambda = \dfrac{v}{f}$ đổi theo $v$.</p>
+<p>Tốc độ truyền: chất rắn nhanh nhất, rồi chất lỏng, chất khí chậm nhất. Ví dụ: áp tai vào đường ray, em nghe tiếng tàu sớm hơn khi nghe qua không khí — vẫn sóng âm đó, nhưng $v_{\text{rắn}} \gt v_{\text{khí}}$.</p>
+</details>
+
+<p>Ví dụ: sóng biển đập vào bờ cách nhau 5 s → $T = 5$ s; hai đỉnh liên tiếp cách nhau 12 m → $\lambda = 12$ m, nên $v = \dfrac{\lambda}{T} = 2{,}4$ m/s.</p>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 1.</strong> Một sóng cơ có chu kì $T = 0{,}4$ s lan truyền với tốc độ $v = 2{,}5$ m/s. Bước sóng của sóng này là:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q2" id="tl8-q2a"><label for="tl8-q2a" class="tl-opt tl-no">A. $0{,}16$ m</label>
+<input type="radio" name="tl8-q2" id="tl8-q2b" checked><label for="tl8-q2b" class="tl-opt tl-ok">B. $1$ m</label>
+<input type="radio" name="tl8-q2" id="tl8-q2c"><label for="tl8-q2c" class="tl-opt tl-no">C. $6{,}25$ m</label>
+<input type="radio" name="tl8-q2" id="tl8-q2d"><label for="tl8-q2d" class="tl-opt tl-no">D. $0{,}4$ m</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\lambda = vT = 2{,}5 \times 0{,}4 = 1$ m. Nhớ kiểm đơn vị: (m/s) nhân (s) ra mét.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Công thức cần dùng là $\lambda = vT$.<br>Ra $6{,}25$ là đã lấy $\dfrac{v}{T}$.<br>Ra $0{,}16$ là đã lấy $\dfrac{T}{v}$.<br>Thử lại nhé.</p></div>
+</div>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🧪 Thử với mô phỏng: sóng trên sợi dây</summary>
+<iframe src="https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Sóng trên một sợi dây"></iframe>
+<p><strong>Thử:</strong></p>
+<ol class="tl-steps">
+<li>Chọn <strong>Dao động</strong>, <strong>Không vật cản</strong>, bật <strong>Thước</strong>. Giữ biên độ, tăng tần số. Bước sóng $\lambda$ trên dây dài ra hay ngắn lại?</li>
+<li>Giữ tần số, tăng biên độ. $\lambda$ có đổi không? Sóng cao hơn có chạy nhanh hơn không?</li>
+<li>Tăng <strong>Sức căng dây</strong>. Tốc độ truyền $v$ đổi thế nào, và $\lambda = v/f$ khi $f$ giữ nguyên?</li>
+<li>Bật <strong>Đồng hồ</strong>, đếm thời gian một đỉnh sóng chạy hết một đoạn đã biết để tính $v$ rồi so với $\lambda f$.</li>
+</ol>
+<p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Phát biểu hai định nghĩa của bước sóng.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1, 2·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$T = \dfrac{1}{f}$; $\lambda = vT = \dfrac{v}{f}$; $v = \lambda f$.</li>
+<li>Bước sóng: quãng sóng truyền trong một chu kì; khoảng cách gần nhất hai điểm cùng phương truyền dao động cùng pha.</li>
+<li>Đổi môi trường: $f$, $T$ giữ nguyên; $v$, $\lambda$ đổi.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1">3. Độ trễ pha và phương trình sóng</h4>
+<p>Nguồn O dao động $u_O = A\cos(\omega t)$, sóng truyền theo chiều dương với tốc độ $v$; điểm M cách O đoạn $d$.</p>
+
+<p>Sóng mất thêm $t_0 = \dfrac{d}{v}$ mới tới M (trước lúc đó M còn đứng yên), nên M dao động "chậm" hơn O đúng khoảng đó:</p>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Phương trình sóng tại M (sóng truyền theo chiều dương)</p>
+<p>$$u_M = A\cos\left[\omega\left(t - \dfrac{d}{v}\right)\right]$$</p>
+</div>
+
+<p>Thay $\omega = \dfrac{2\pi}{T}$ và $v = \dfrac{\lambda}{T}$: $\omega\dfrac{d}{v} = \dfrac{2\pi}{T}\cdot\dfrac{dT}{\lambda} = \dfrac{2\pi d}{\lambda}$, ta được dạng hay dùng nhất:</p>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Dạng hay dùng nhất</p>
+<p>$$u_M = A\cos\left(\omega t - \dfrac{2\pi d}{\lambda}\right)$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$u_M$</span><span>li độ của M tại thời điểm $t$ (cm)</span></li>
+<li><span class="tl-sym">$A$</span><span>biên độ sóng (cm)</span></li>
+<li><span class="tl-sym">$\omega$</span><span>tần số góc của nguồn (rad/s)</span></li>
+<li><span class="tl-sym">$d$</span><span>khoảng cách từ M tới nguồn (cm)</span></li>
+<li><span class="tl-sym">$\lambda$</span><span>bước sóng (cm)</span></li>
+</ul>
+</div>
+
+<p><strong>🔑 Xa nguồn $d$ · trễ pha $\Delta\varphi = \dfrac{2\pi d}{\lambda}$ · theo chiều truyền thì trừ pha</strong></p>
+
+<p>Xa thêm $\lambda$ thì trễ thêm $2\pi$; xa thêm $\dfrac{\lambda}{2}$ thì trễ $\pi$, hai điểm ngược pha.</p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 294" role="img" aria-label="Điểm M cách nguồn O đoạn d: sóng tới M chậm hơn d/v, dao động tại M trễ pha hơn O đúng Δφ = 2πd/λ"><line x1="20" y1="60" x2="420" y2="60" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="300" y1="24" x2="400" y2="24" stroke="#34d399" stroke-width="2.6"/><path d="M390.6,18.6 L400.0,24.0 L390.6,29.4" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="292" y="29" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">chiều truyền</text><circle cx="80" cy="60" r="6" fill="#fb923c"/><circle cx="330" cy="60" r="6" fill="#38bdf8"/><text x="80" y="84" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">O (nguồn)</text><text x="330" y="84" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">M</text><line x1="80" y1="104" x2="330" y2="104" stroke="#34d399" stroke-width="1.6"/><path d="M87,100 L80,104 L87,108" fill="none" stroke="#34d399" stroke-width="1.6"/><path d="M323,100 L330,104 L323,108" fill="none" stroke="#34d399" stroke-width="1.6"/><text x="205" y="97" fill="#34d399" font-size="15" font-weight="700" text-anchor="middle">d</text><line x1="40" y1="200" x2="418" y2="200" stroke="currentColor" stroke-width="1.6"/><path d="M411.6,196.3 L418.0,200.0 L411.6,203.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="416" y="220" fill="currentColor" font-size="15" font-weight="700" text-anchor="end">t</text><line x1="40" y1="240" x2="40" y2="138" stroke="currentColor" stroke-width="1.6"/><path d="M36.3,144.4 L40.0,138.0 L43.7,144.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="48" y="148" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">u</text><polyline fill="none" stroke="#f87171" stroke-width="2.4" points="40.0,200.0 41.0,198.5 42.0,197.1 43.0,195.6 44.0,194.2 45.0,192.8 46.0,191.3 47.0,190.0 48.0,188.6 49.0,187.3 50.0,186.0 51.0,184.8 52.0,183.5 53.0,182.4 54.0,181.3 55.0,180.2 56.0,179.2 57.0,178.2 58.0,177.3 59.0,176.5 60.0,175.8 61.0,175.1 62.0,174.4 63.0,173.9 64.0,173.4 65.0,173.0 66.0,172.6 67.0,172.3 68.0,172.2 69.0,172.0 70.0,172.0 71.0,172.0 72.0,172.2 73.0,172.3 74.0,172.6 75.0,173.0 76.0,173.4 77.0,173.9 78.0,174.4 79.0,175.1 80.0,175.8 81.0,176.5 82.0,177.3 83.0,178.2 84.0,179.2 85.0,180.2 86.0,181.3 87.0,182.4 88.0,183.5 89.0,184.8 90.0,186.0 91.0,187.3 92.0,188.6 93.0,190.0 94.0,191.3 95.0,192.8 96.0,194.2 97.0,195.6 98.0,197.1 99.0,198.5 100.0,200.0 101.0,201.5 102.0,202.9 103.0,204.4 104.0,205.8 105.0,207.2 106.0,208.7 107.0,210.0 108.0,211.4 109.0,212.7 110.0,214.0 111.0,215.2 112.0,216.5 113.0,217.6 114.0,218.7 115.0,219.8 116.0,220.8 117.0,221.8 118.0,222.7 119.0,223.5 120.0,224.2 121.0,224.9 122.0,225.6 123.0,226.1 124.0,226.6 125.0,227.0 126.0,227.4 127.0,227.7 128.0,227.8 129.0,228.0 130.0,228.0 131.0,228.0 132.0,227.8 133.0,227.7 134.0,227.4 135.0,227.0 136.0,226.6 137.0,226.1 138.0,225.6 139.0,224.9 140.0,224.2 141.0,223.5 142.0,222.7 143.0,221.8 144.0,220.8 145.0,219.8 146.0,218.7 147.0,217.6 148.0,216.5 149.0,215.2 150.0,214.0 151.0,212.7 152.0,211.4 153.0,210.0 154.0,208.7 155.0,207.2 156.0,205.8 157.0,204.4 158.0,202.9 159.0,201.5 160.0,200.0 161.0,198.5 162.0,197.1 163.0,195.6 164.0,194.2 165.0,192.8 166.0,191.3 167.0,190.0 168.0,188.6 169.0,187.3 170.0,186.0 171.0,184.8 172.0,183.5 173.0,182.4 174.0,181.3 175.0,180.2 176.0,179.2 177.0,178.2 178.0,177.3 179.0,176.5 180.0,175.8 181.0,175.1 182.0,174.4 183.0,173.9 184.0,173.4 185.0,173.0 186.0,172.6 187.0,172.3 188.0,172.2 189.0,172.0 190.0,172.0 191.0,172.0 192.0,172.2 193.0,172.3 194.0,172.6 195.0,173.0 196.0,173.4 197.0,173.9 198.0,174.4 199.0,175.1 200.0,175.8 201.0,176.5 202.0,177.3 203.0,178.2 204.0,179.2 205.0,180.2 206.0,181.3 207.0,182.4 208.0,183.5 209.0,184.8 210.0,186.0 211.0,187.3 212.0,188.6 213.0,190.0 214.0,191.3 215.0,192.8 216.0,194.2 217.0,195.6 218.0,197.1 219.0,198.5 220.0,200.0 221.0,201.5 222.0,202.9 223.0,204.4 224.0,205.8 225.0,207.2 226.0,208.7 227.0,210.0 228.0,211.4 229.0,212.7 230.0,214.0 231.0,215.2 232.0,216.5 233.0,217.6 234.0,218.7 235.0,219.8 236.0,220.8 237.0,221.8 238.0,222.7 239.0,223.5 240.0,224.2 241.0,224.9 242.0,225.6 243.0,226.1 244.0,226.6 245.0,227.0 246.0,227.4 247.0,227.7 248.0,227.8 249.0,228.0 250.0,228.0 251.0,228.0 252.0,227.8 253.0,227.7 254.0,227.4 255.0,227.0 256.0,226.6 257.0,226.1 258.0,225.6 259.0,224.9 260.0,224.2 261.0,223.5 262.0,222.7 263.0,221.8 264.0,220.8 265.0,219.8 266.0,218.7 267.0,217.6 268.0,216.5 269.0,215.2 270.0,214.0 271.0,212.7 272.0,211.4 273.0,210.0 274.0,208.7 275.0,207.2 276.0,205.8 277.0,204.4 278.0,202.9 279.0,201.5 280.0,200.0 281.0,198.5 282.0,197.1 283.0,195.6 284.0,194.2 285.0,192.8 286.0,191.3 287.0,190.0 288.0,188.6 289.0,187.3 290.0,186.0 291.0,184.8 292.0,183.5 293.0,182.4 294.0,181.3 295.0,180.2 296.0,179.2 297.0,178.2 298.0,177.3 299.0,176.5 300.0,175.8 301.0,175.1 302.0,174.4 303.0,173.9 304.0,173.4 305.0,173.0 306.0,172.6 307.0,172.3 308.0,172.2 309.0,172.0 310.0,172.0 311.0,172.0 312.0,172.2 313.0,172.3 314.0,172.6 315.0,173.0 316.0,173.4 317.0,173.9 318.0,174.4 319.0,175.1 320.0,175.8 321.0,176.5 322.0,177.3 323.0,178.2 324.0,179.2 325.0,180.2 326.0,181.3 327.0,182.4 328.0,183.5 329.0,184.8 330.0,186.0 331.0,187.3 332.0,188.6 333.0,190.0 334.0,191.3 335.0,192.8 336.0,194.2 337.0,195.6 338.0,197.1 339.0,198.5 340.0,200.0 341.0,201.5 342.0,202.9 343.0,204.4 344.0,205.8 345.0,207.2 346.0,208.7 347.0,210.0 348.0,211.4 349.0,212.7 350.0,214.0 351.0,215.2 352.0,216.5 353.0,217.6 354.0,218.7 355.0,219.8 356.0,220.8 357.0,221.8 358.0,222.7 359.0,223.5 360.0,224.2 361.0,224.9 362.0,225.6 363.0,226.1 364.0,226.6 365.0,227.0 366.0,227.4 367.0,227.7 368.0,227.8 369.0,228.0 370.0,228.0 371.0,228.0 372.0,227.8 373.0,227.7 374.0,227.4 375.0,227.0 376.0,226.6 377.0,226.1 378.0,225.6 379.0,224.9 380.0,224.2 381.0,223.5 382.0,222.7 383.0,221.8 384.0,220.8 385.0,219.8 386.0,218.7 387.0,217.6 388.0,216.5 389.0,215.2 390.0,214.0"/><line x1="40" y1="200" x2="70" y2="200" stroke="#38bdf8" stroke-width="3.2" opacity="1"/><polyline fill="none" stroke="#38bdf8" stroke-width="2.4" points="70.0,200.0 71.0,198.5 72.0,197.1 73.0,195.6 74.0,194.2 75.0,192.8 76.0,191.3 77.0,190.0 78.0,188.6 79.0,187.3 80.0,186.0 81.0,184.8 82.0,183.5 83.0,182.4 84.0,181.3 85.0,180.2 86.0,179.2 87.0,178.2 88.0,177.3 89.0,176.5 90.0,175.8 91.0,175.1 92.0,174.4 93.0,173.9 94.0,173.4 95.0,173.0 96.0,172.6 97.0,172.3 98.0,172.2 99.0,172.0 100.0,172.0 101.0,172.0 102.0,172.2 103.0,172.3 104.0,172.6 105.0,173.0 106.0,173.4 107.0,173.9 108.0,174.4 109.0,175.1 110.0,175.8 111.0,176.5 112.0,177.3 113.0,178.2 114.0,179.2 115.0,180.2 116.0,181.3 117.0,182.4 118.0,183.5 119.0,184.8 120.0,186.0 121.0,187.3 122.0,188.6 123.0,190.0 124.0,191.3 125.0,192.8 126.0,194.2 127.0,195.6 128.0,197.1 129.0,198.5 130.0,200.0 131.0,201.5 132.0,202.9 133.0,204.4 134.0,205.8 135.0,207.2 136.0,208.7 137.0,210.0 138.0,211.4 139.0,212.7 140.0,214.0 141.0,215.2 142.0,216.5 143.0,217.6 144.0,218.7 145.0,219.8 146.0,220.8 147.0,221.8 148.0,222.7 149.0,223.5 150.0,224.2 151.0,224.9 152.0,225.6 153.0,226.1 154.0,226.6 155.0,227.0 156.0,227.4 157.0,227.7 158.0,227.8 159.0,228.0 160.0,228.0 161.0,228.0 162.0,227.8 163.0,227.7 164.0,227.4 165.0,227.0 166.0,226.6 167.0,226.1 168.0,225.6 169.0,224.9 170.0,224.2 171.0,223.5 172.0,222.7 173.0,221.8 174.0,220.8 175.0,219.8 176.0,218.7 177.0,217.6 178.0,216.5 179.0,215.2 180.0,214.0 181.0,212.7 182.0,211.4 183.0,210.0 184.0,208.7 185.0,207.2 186.0,205.8 187.0,204.4 188.0,202.9 189.0,201.5 190.0,200.0 191.0,198.5 192.0,197.1 193.0,195.6 194.0,194.2 195.0,192.8 196.0,191.3 197.0,190.0 198.0,188.6 199.0,187.3 200.0,186.0 201.0,184.8 202.0,183.5 203.0,182.4 204.0,181.3 205.0,180.2 206.0,179.2 207.0,178.2 208.0,177.3 209.0,176.5 210.0,175.8 211.0,175.1 212.0,174.4 213.0,173.9 214.0,173.4 215.0,173.0 216.0,172.6 217.0,172.3 218.0,172.2 219.0,172.0 220.0,172.0 221.0,172.0 222.0,172.2 223.0,172.3 224.0,172.6 225.0,173.0 226.0,173.4 227.0,173.9 228.0,174.4 229.0,175.1 230.0,175.8 231.0,176.5 232.0,177.3 233.0,178.2 234.0,179.2 235.0,180.2 236.0,181.3 237.0,182.4 238.0,183.5 239.0,184.8 240.0,186.0 241.0,187.3 242.0,188.6 243.0,190.0 244.0,191.3 245.0,192.8 246.0,194.2 247.0,195.6 248.0,197.1 249.0,198.5 250.0,200.0 251.0,201.5 252.0,202.9 253.0,204.4 254.0,205.8 255.0,207.2 256.0,208.7 257.0,210.0 258.0,211.4 259.0,212.7 260.0,214.0 261.0,215.2 262.0,216.5 263.0,217.6 264.0,218.7 265.0,219.8 266.0,220.8 267.0,221.8 268.0,222.7 269.0,223.5 270.0,224.2 271.0,224.9 272.0,225.6 273.0,226.1 274.0,226.6 275.0,227.0 276.0,227.4 277.0,227.7 278.0,227.8 279.0,228.0 280.0,228.0 281.0,228.0 282.0,227.8 283.0,227.7 284.0,227.4 285.0,227.0 286.0,226.6 287.0,226.1 288.0,225.6 289.0,224.9 290.0,224.2 291.0,223.5 292.0,222.7 293.0,221.8 294.0,220.8 295.0,219.8 296.0,218.7 297.0,217.6 298.0,216.5 299.0,215.2 300.0,214.0 301.0,212.7 302.0,211.4 303.0,210.0 304.0,208.7 305.0,207.2 306.0,205.8 307.0,204.4 308.0,202.9 309.0,201.5 310.0,200.0 311.0,198.5 312.0,197.1 313.0,195.6 314.0,194.2 315.0,192.8 316.0,191.3 317.0,190.0 318.0,188.6 319.0,187.3 320.0,186.0 321.0,184.8 322.0,183.5 323.0,182.4 324.0,181.3 325.0,180.2 326.0,179.2 327.0,178.2 328.0,177.3 329.0,176.5 330.0,175.8 331.0,175.1 332.0,174.4 333.0,173.9 334.0,173.4 335.0,173.0 336.0,172.6 337.0,172.3 338.0,172.2 339.0,172.0 340.0,172.0 341.0,172.0 342.0,172.2 343.0,172.3 344.0,172.6 345.0,173.0 346.0,173.4 347.0,173.9 348.0,174.4 349.0,175.1 350.0,175.8 351.0,176.5 352.0,177.3 353.0,178.2 354.0,179.2 355.0,180.2 356.0,181.3 357.0,182.4 358.0,183.5 359.0,184.8 360.0,186.0 361.0,187.3 362.0,188.6 363.0,190.0 364.0,191.3 365.0,192.8 366.0,194.2 367.0,195.6 368.0,197.1 369.0,198.5 370.0,200.0 371.0,201.5 372.0,202.9 373.0,204.4 374.0,205.8 375.0,207.2 376.0,208.7 377.0,210.0 378.0,211.4 379.0,212.7 380.0,214.0 381.0,215.2 382.0,216.5 383.0,217.6 384.0,218.7 385.0,219.8 386.0,220.8 387.0,221.8 388.0,222.7 389.0,223.5 390.0,224.2"/><line x1="70.0" y1="172" x2="70.0" y2="154" stroke="#f87171" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="100.0" y1="172" x2="100.0" y2="154" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="70.0" y1="156" x2="100.0" y2="156" stroke="#34d399" stroke-width="1.6"/><path d="M77.0,152 L70.0,156 L77.0,160" fill="none" stroke="#34d399" stroke-width="1.6"/><path d="M93.0,152 L100.0,156 L93.0,160" fill="none" stroke="#34d399" stroke-width="1.6"/><text x="108.0" y="161" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">trễ d/v</text><text x="398" y="172" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">u<tspan baseline-shift="sub" font-size="14">O</tspan></text><text x="398" y="244" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">u<tspan baseline-shift="sub" font-size="14">M</tspan></text><text x="20" y="264" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">M dao động chậm hơn O khoảng d/v</text><text x="20" y="284" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">→ trễ pha Δφ = 2πd/λ</text></svg><figcaption>Hình 3. Sóng đi thêm đoạn d mới tới M, nên u(t) tại M trễ pha hơn O đúng Δφ = 2πd/λ.</figcaption></figure>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem thêm: sóng truyền ngược chiều, hoặc nguồn đã có pha ban đầu</summary>
+<ul>
+<li>Sóng truyền ngược chiều dương (từ phải sang trái), viết theo toạ độ $x$ của M: $u_M = A\cos\left(\omega t + \dfrac{2\pi x}{\lambda}\right)$. Lúc này nguồn nằm xa về phía $x$ dương, O chỉ là gốc toạ độ có $u_O = A\cos(\omega t)$ đã biết, nên điểm có $x \gt 0$ gần nguồn hơn, nhận sóng trước O và sớm pha hơn O. Còn tính theo khoảng cách $d$ tới nguồn thì luôn trừ pha.</li>
+<li>Nguồn có pha ban đầu $\varphi_0$: $u_M = A\cos\left(\omega t + \varphi_0 - \dfrac{2\pi d}{\lambda}\right)$.</li>
+<li>Cách nhớ dấu: điểm nào sóng tới <strong>sau</strong> thì bị <strong>trừ</strong> pha.</li>
+</ul>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Điểm M cách nguồn O đoạn $d$ theo chiều truyền thì trễ pha bao nhiêu? Viết phương trình dao động tại M.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Sóng tới M sau $t_0 = \dfrac{d}{v}$; $u_M = A\cos\left(\omega t - \dfrac{2\pi d}{\lambda}\right)$.</li>
+<li>Trễ pha $\Delta\varphi = \dfrac{2\pi d}{\lambda}$: điểm nào sóng tới sau thì trừ pha.</li>
+<li>Đi thêm $\lambda$: trễ thêm $2\pi$; thêm $\dfrac{\lambda}{2}$: trễ $\pi$, ngược pha.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.2">4. Đồ thị sóng: hai loại, đừng lẫn</h4>
+<p><strong>🔑 $u-t$: một bước = $T$ · $u-x$: một bước = $\lambda$</strong></p>
+
+<ul>
+<li>$u - t$ (MỘT điểm): cho $T$, $f$, $A$ và điểm đó đang lên hay xuống.</li>
+<li>$u - x$ (MỘT lúc): cho $\lambda$, dạng sợi dây. Chiều truyền: biết một điểm đang lên hay xuống, thử dịch dạng dây sang phải hoặc trái; chiều nào khớp là chiều truyền.</li>
+</ul>
+
+<p>Luôn đọc nhãn trục hoành trước.</p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 222" role="img" aria-label="Hai loại đồ thị sóng: bên trái u theo thời gian (hai đỉnh liên tiếp cách nhau T), bên phải u theo không gian (hai đỉnh liên tiếp cách nhau λ)"><line x1="220" y1="8" x2="220" y2="214" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.35"/><text x="112" y="24" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">Tại MỘT điểm</text><text x="112" y="44" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">theo thời gian</text><line x1="22" y1="132" x2="202" y2="132" stroke="currentColor" stroke-width="1.6"/><path d="M195.6,128.3 L202.0,132.0 L195.6,135.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="202" y="154" fill="currentColor" font-size="15" font-weight="700" text-anchor="end">t</text><line x1="22" y1="174" x2="22" y2="72" stroke="currentColor" stroke-width="1.6"/><path d="M18.3,78.4 L22.0,72.0 L25.7,78.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="30" y="80" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">u</text><polyline fill="none" stroke="#f87171" stroke-width="2.4" points="22.0,132.0 23.0,129.6 24.0,127.3 25.0,125.0 26.0,122.7 27.0,120.5 28.0,118.4 29.0,116.3 30.0,114.4 31.0,112.5 32.0,110.8 33.0,109.2 34.0,107.7 35.0,106.4 36.0,105.3 37.0,104.3 38.0,103.5 39.0,102.8 40.0,102.4 41.0,102.1 42.0,102.0 43.0,102.1 44.0,102.4 45.0,102.8 46.0,103.5 47.0,104.3 48.0,105.3 49.0,106.4 50.0,107.7 51.0,109.2 52.0,110.8 53.0,112.5 54.0,114.4 55.0,116.3 56.0,118.4 57.0,120.5 58.0,122.7 59.0,125.0 60.0,127.3 61.0,129.6 62.0,132.0 63.0,134.4 64.0,136.7 65.0,139.0 66.0,141.3 67.0,143.5 68.0,145.6 69.0,147.7 70.0,149.6 71.0,151.5 72.0,153.2 73.0,154.8 74.0,156.3 75.0,157.6 76.0,158.7 77.0,159.7 78.0,160.5 79.0,161.2 80.0,161.6 81.0,161.9 82.0,162.0 83.0,161.9 84.0,161.6 85.0,161.2 86.0,160.5 87.0,159.7 88.0,158.7 89.0,157.6 90.0,156.3 91.0,154.8 92.0,153.2 93.0,151.5 94.0,149.6 95.0,147.7 96.0,145.6 97.0,143.5 98.0,141.3 99.0,139.0 100.0,136.7 101.0,134.4 102.0,132.0 103.0,129.6 104.0,127.3 105.0,125.0 106.0,122.7 107.0,120.5 108.0,118.4 109.0,116.3 110.0,114.4 111.0,112.5 112.0,110.8 113.0,109.2 114.0,107.7 115.0,106.4 116.0,105.3 117.0,104.3 118.0,103.5 119.0,102.8 120.0,102.4 121.0,102.1 122.0,102.0 123.0,102.1 124.0,102.4 125.0,102.8 126.0,103.5 127.0,104.3 128.0,105.3 129.0,106.4 130.0,107.7 131.0,109.2 132.0,110.8 133.0,112.5 134.0,114.4 135.0,116.3 136.0,118.4 137.0,120.5 138.0,122.7 139.0,125.0 140.0,127.3 141.0,129.6 142.0,132.0 143.0,134.4 144.0,136.7 145.0,139.0 146.0,141.3 147.0,143.5 148.0,145.6 149.0,147.7 150.0,149.6 151.0,151.5 152.0,153.2 153.0,154.8 154.0,156.3 155.0,157.6 156.0,158.7 157.0,159.7 158.0,160.5 159.0,161.2 160.0,161.6 161.0,161.9 162.0,162.0 163.0,161.9 164.0,161.6 165.0,161.2 166.0,160.5 167.0,159.7 168.0,158.7 169.0,157.6 170.0,156.3 171.0,154.8 172.0,153.2 173.0,151.5 174.0,149.6 175.0,147.7 176.0,145.6 177.0,143.5 178.0,141.3 179.0,139.0 180.0,136.7 181.0,134.4 182.0,132.0 183.0,129.6 184.0,127.3 185.0,125.0 186.0,122.7 187.0,120.5"/><line x1="42.0" y1="102" x2="42.0" y2="196" stroke="#34d399" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="122.0" y1="102" x2="122.0" y2="196" stroke="#34d399" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="42.0" y1="190" x2="122.0" y2="190" stroke="#34d399" stroke-width="1.8"/><path d="M49.0,186 L42.0,190 L49.0,194" fill="none" stroke="#34d399" stroke-width="1.8"/><path d="M115.0,186 L122.0,190 L115.0,194" fill="none" stroke="#34d399" stroke-width="1.8"/><text x="82.0" y="214" fill="#34d399" font-size="16" font-weight="700" text-anchor="middle">T</text><text x="328" y="24" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">Tại MỘT lúc</text><text x="328" y="44" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">theo không gian</text><line x1="238" y1="132" x2="418" y2="132" stroke="currentColor" stroke-width="1.6"/><path d="M411.6,128.3 L418.0,132.0 L411.6,135.7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="418" y="154" fill="currentColor" font-size="15" font-weight="700" text-anchor="end">x</text><line x1="238" y1="174" x2="238" y2="72" stroke="currentColor" stroke-width="1.6"/><path d="M234.3,78.4 L238.0,72.0 L241.7,78.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="246" y="80" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">u</text><polyline fill="none" stroke="#38bdf8" stroke-width="2.4" points="238.0,132.0 239.0,129.6 240.0,127.3 241.0,125.0 242.0,122.7 243.0,120.5 244.0,118.4 245.0,116.3 246.0,114.4 247.0,112.5 248.0,110.8 249.0,109.2 250.0,107.7 251.0,106.4 252.0,105.3 253.0,104.3 254.0,103.5 255.0,102.8 256.0,102.4 257.0,102.1 258.0,102.0 259.0,102.1 260.0,102.4 261.0,102.8 262.0,103.5 263.0,104.3 264.0,105.3 265.0,106.4 266.0,107.7 267.0,109.2 268.0,110.8 269.0,112.5 270.0,114.4 271.0,116.3 272.0,118.4 273.0,120.5 274.0,122.7 275.0,125.0 276.0,127.3 277.0,129.6 278.0,132.0 279.0,134.4 280.0,136.7 281.0,139.0 282.0,141.3 283.0,143.5 284.0,145.6 285.0,147.7 286.0,149.6 287.0,151.5 288.0,153.2 289.0,154.8 290.0,156.3 291.0,157.6 292.0,158.7 293.0,159.7 294.0,160.5 295.0,161.2 296.0,161.6 297.0,161.9 298.0,162.0 299.0,161.9 300.0,161.6 301.0,161.2 302.0,160.5 303.0,159.7 304.0,158.7 305.0,157.6 306.0,156.3 307.0,154.8 308.0,153.2 309.0,151.5 310.0,149.6 311.0,147.7 312.0,145.6 313.0,143.5 314.0,141.3 315.0,139.0 316.0,136.7 317.0,134.4 318.0,132.0 319.0,129.6 320.0,127.3 321.0,125.0 322.0,122.7 323.0,120.5 324.0,118.4 325.0,116.3 326.0,114.4 327.0,112.5 328.0,110.8 329.0,109.2 330.0,107.7 331.0,106.4 332.0,105.3 333.0,104.3 334.0,103.5 335.0,102.8 336.0,102.4 337.0,102.1 338.0,102.0 339.0,102.1 340.0,102.4 341.0,102.8 342.0,103.5 343.0,104.3 344.0,105.3 345.0,106.4 346.0,107.7 347.0,109.2 348.0,110.8 349.0,112.5 350.0,114.4 351.0,116.3 352.0,118.4 353.0,120.5 354.0,122.7 355.0,125.0 356.0,127.3 357.0,129.6 358.0,132.0 359.0,134.4 360.0,136.7 361.0,139.0 362.0,141.3 363.0,143.5 364.0,145.6 365.0,147.7 366.0,149.6 367.0,151.5 368.0,153.2 369.0,154.8 370.0,156.3 371.0,157.6 372.0,158.7 373.0,159.7 374.0,160.5 375.0,161.2 376.0,161.6 377.0,161.9 378.0,162.0 379.0,161.9 380.0,161.6 381.0,161.2 382.0,160.5 383.0,159.7 384.0,158.7 385.0,157.6 386.0,156.3 387.0,154.8 388.0,153.2 389.0,151.5 390.0,149.6 391.0,147.7 392.0,145.6 393.0,143.5 394.0,141.3 395.0,139.0 396.0,136.7 397.0,134.4 398.0,132.0 399.0,129.6 400.0,127.3 401.0,125.0 402.0,122.7 403.0,120.5"/><line x1="258.0" y1="102" x2="258.0" y2="196" stroke="#34d399" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="338.0" y1="102" x2="338.0" y2="196" stroke="#34d399" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/><line x1="258.0" y1="190" x2="338.0" y2="190" stroke="#34d399" stroke-width="1.8"/><path d="M265.0,186 L258.0,190 L265.0,194" fill="none" stroke="#34d399" stroke-width="1.8"/><path d="M331.0,186 L338.0,190 L331.0,194" fill="none" stroke="#34d399" stroke-width="1.8"/><text x="298.0" y="214" fill="#34d399" font-size="16" font-weight="700" text-anchor="middle">λ</text></svg><figcaption>Hình 4. Cùng một sóng, khác trục hoành.<br>u–t (một điểm): một bước là T.<br>u–x (một lúc): một bước là λ.</figcaption></figure>
+
+<details class="tl-details tl-more">
+<summary>⚡ Bấm xem thêm (bài 28 học sâu): sóng mang năng lượng, cường độ sóng $I = \dfrac{P}{S}$</summary>
+<p>Sóng mang năng lượng từ nguồn ra xa. Càng xa nguồn, năng lượng càng trải trên diện tích lớn nên sóng càng yếu: cường độ $I = \dfrac{P}{S}$ (W/m²), với $P$ là công suất của nguồn (W), $S$ là diện tích vuông góc với phương truyền. Sóng lan đều mọi hướng ở khoảng cách $r$ có $S = 4\pi r^2$, nên $I = \dfrac{P}{4\pi r^2}$: xa gấp đôi thì cường độ chỉ còn một phần tư.</p>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đồ thị $u - t$ và đồ thị $u - x$ khác nhau ở đâu? Mỗi đồ thị cho em biết gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$u - t$ (MỘT điểm): hai đỉnh liên tiếp cách $T$.</li>
+<li>$u - x$ (MỘT lúc): hai đỉnh liên tiếp cách $\lambda$.</li>
+<li>Đọc nhãn trục hoành trước; chiều truyền: biết một điểm lên hay xuống, thử dịch dạng dây.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="3.3">III. Ba cái bẫy sập nhiều nhất</h3>
+
+<div class="tl-trap">
+<h4>Bẫy 1: "sóng đến thì vật trôi theo sóng"</h4>
+
+<p>Sai. Sóng tới đâu, phần tử môi trường chỉ dao động tại chỗ tới đó. Sóng biển đánh vào bờ mang năng lượng và gây xói lở, nhưng một chiếc lá trên mặt nước chỉ nhấp nhô lên xuống.</p>
+
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl8-q3c" value="chac"> Chắc</label> <label><input type="radio" name="tl8-q3c" value="khong"> Không chắc</label></p>
+<p>Sóng lan tới, chiếc lá sẽ:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q3" id="tl8-q3a" checked><label for="tl8-q3a" class="tl-opt tl-ok">A. Nhấp nhô tại chỗ, gần như không dịch chuyển theo sóng</label>
+<input type="radio" name="tl8-q3" id="tl8-q3b"><label for="tl8-q3b" class="tl-opt tl-no">B. Trôi ra xa theo chiều sóng truyền</label>
+<input type="radio" name="tl8-q3" id="tl8-q3c"><label for="tl8-q3c" class="tl-opt tl-no">C. Đứng yên tuyệt đối vì lá rất nhẹ</label>
+<input type="radio" name="tl8-q3" id="tl8-q3d"><label for="tl8-q3d" class="tl-opt tl-no">D. Bị sóng kéo chìm xuống đáy hồ</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Sóng truyền pha và năng lượng; chiếc lá dao động tại chỗ quanh vị trí cân bằng của nó.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Để ý: nước ở chỗ chiếc lá <em>không chảy ra xa</em>. Nếu nước chảy ra xa thì cả hồ sẽ dồn về một phía. Vậy cái gì đã lan truyền? Chọn lại nhé. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 2: lẫn tốc độ truyền sóng với tốc độ dao động của phần tử</h4>
+
+<p>$v$ là tốc độ lan truyền pha; $v_{max}$ là tốc độ lớn nhất của một phần tử khi qua vị trí cân bằng.</p>
+
+<p><strong>🔑 $v$ theo môi trường · $v_{max} = \omega A$ theo nguồn · không có quy luật "cái nào lớn hơn"</strong></p>
+
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl8-q4c" value="chac"> Chắc</label> <label><input type="radio" name="tl8-q4c" value="khong"> Không chắc</label></p>
+<p>Sóng có $A = 2$ cm, $f = 50$ Hz, tốc độ truyền sóng $v = 2$ m/s. Phát biểu nào đúng?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q4" id="tl8-q4a"><label for="tl8-q4a" class="tl-opt tl-no">A. Hai tốc độ này bằng nhau vì cùng ký hiệu $v$</label>
+<input type="radio" name="tl8-q4" id="tl8-q4b"><label for="tl8-q4b" class="tl-opt tl-no">B. Hai đại lượng này chỉ khác nhau về đơn vị đo</label>
+<input type="radio" name="tl8-q4" id="tl8-q4c"><label for="tl8-q4c" class="tl-opt tl-no">C. Tốc độ dao động cực đại luôn nhỏ hơn tốc độ truyền sóng</label>
+<input type="radio" name="tl8-q4" id="tl8-q4d" checked><label for="tl8-q4d" class="tl-opt tl-ok">D. $v_{max} = \omega A \approx 6{,}28$ m/s, khác với $v = 2$ m/s</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\omega = 2\pi f = 100\pi$ rad/s và $A = 0{,}02$ m, nên $v_{max} = 100\pi \times 0{,}02 = 2\pi \approx 6{,}28$ m/s.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Nhớ $\omega = 2\pi f$ và đổi $A$ ra mét trước khi nhân. Hai đại lượng này đo hai chuyện khác nhau nên không có chuyện "luôn lớn hơn" hay "luôn nhỏ hơn". Thử lại nhé. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 3: nhìn đồ thị mà không đọc nhãn trục hoành</h4>
+
+<p>Đường sin thì giống nhau, nhưng trục hoành ghi $t$ hay ghi $x$ lại cho hai kết luận khác nhau.</p>
+
+<p>Một đồ thị sin có hai đỉnh liên tiếp cách nhau 4 (đơn vị trên trục hoành), nhưng chưa thấy nhãn trục. Có thể kết luận gì?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q5" id="tl8-q5a"><label for="tl8-q5a" class="tl-opt tl-no">A. Bước sóng bằng 4 cm</label>
+<input type="radio" name="tl8-q5" id="tl8-q5b"><label for="tl8-q5b" class="tl-opt tl-no">B. Chu kì bằng 4 s</label>
+<input type="radio" name="tl8-q5" id="tl8-q5c" checked><label for="tl8-q5c" class="tl-opt tl-ok">C. Chưa kết luận được: nếu trục hoành là $x$ thì đó là bước sóng, nếu là $t$ thì đó là chu kì</label>
+<input type="radio" name="tl8-q5" id="tl8-q5d"><label for="tl8-q5d" class="tl-opt tl-no">D. Cả bước sóng và chu kì đều bằng 4</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Việc đầu tiên khi gặp một đồ thị sóng là đọc nhãn trục hoành và đơn vị trên trục.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Hỏi lại: trục hoành của đồ thị đó ghi gì? Chưa biết trục hoành thì chưa kết luận được gì. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🧨 Bẫy phụ: tưởng rằng đổi môi trường thì tần số đổi</summary>
+<p>Sóng âm truyền từ nước ra không khí: nguồn vẫn dao động đúng nhịp cũ nên $f$ và $T$ không đổi; nhưng $v$ giảm nên $\lambda = \dfrac{v}{f}$ giảm theo. Đề cho "đổi môi trường" thì phải hỏi ngay: <strong>đại lượng nào bị khoá?</strong> Trả lời: $f$, $T$ bị khoá theo nguồn.</p>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tốc độ truyền sóng $v$ và tốc độ dao động cực đại $v_{max}$ khác nhau ở đâu?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Sóng tới: vật chỉ nhấp nhô tại chỗ; sóng mang pha và năng lượng đi.</li>
+<li>$v$ do môi trường; $v_{max} = \omega A$ do nguồn; không có "cái nào luôn lớn hơn".</li>
+<li>Đổi môi trường: $f$, $T$ khoá theo nguồn; chỉ $v$, $\lambda$ đổi.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.1-2">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+
+<p>Em đọc to câu trả lời trước, rồi mới bấm xem đáp án.</p>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Trả bài</p>
+
+<details class="tl-details tl-more">
+<summary>1. Viết các công thức liên hệ giữa bước sóng, chu kì, tần số, tốc độ truyền sóng và nêu đơn vị. <small>(nói trước rồi mới bấm)</small></summary>
+<p>$\lambda = vT = \dfrac{v}{f}$; $v = \lambda f = \dfrac{\lambda}{T}$; $T = \dfrac{1}{f}$. Đơn vị: $\lambda$ (m, cm), $v$ (m/s), $T$ (s), $f$ (Hz).</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>2. Sóng truyền từ môi trường này sang môi trường khác: đại lượng nào không đổi, đại lượng nào đổi? Vì sao? <small>(nói trước rồi mới bấm)</small></summary>
+<p>$f$ và $T$ <strong>không đổi</strong> vì do nguồn quyết định. $v$ <strong>đổi</strong> vì do môi trường quyết định, kéo theo $\lambda = \dfrac{v}{f}$ cũng đổi.</p>
+</details>
+
+</div>
+
+<h3 data-tap="4.3">V. Bài toán mẫu: đọc đề đến đâu, gọi kiến thức đến đó</h3>
+
+<div class="tl-box tl-box--rule tl-note">
+<p class="tl-label">📝 Đề bài</p>
+<p>Sóng truyền trên mặt nước từ nguồn O theo chiều dương trục Ox với tốc độ $v = 60$ cm/s. Nguồn O dao động theo phương trình $u_O = 2\cos(40\pi t)$ cm.</p>
+<p>a) Tính chu kì, tần số và bước sóng.</p>
+<p>b) Viết phương trình dao động của điểm M cách O 9 cm.</p>
+<p>c) Tại $t = 0{,}1625$ s, M có li độ bao nhiêu và đang đi theo chiều nào?</p>
+<p>d) So sánh tốc độ truyền sóng với tốc độ dao động cực đại của phần tử nước.</p>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🔍 Bảng đọc đề từng câu</summary>
+<p>Mỗi câu của đề, tự hỏi: <strong>cho dữ liệu gì?</strong> và <strong>gọi ra kiến thức nào?</strong></p>
+<div class="table-scroll">
+<table class="tl-table tl-table--data">
+<thead>
+<tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
+</thead>
+<tbody>
+<tr><td>"từ nguồn O theo chiều dương trục Ox"</td><td>chiều truyền $+Ox$</td><td>sóng tới sau thì trừ pha: dùng dấu $-$</td></tr>
+<tr><td>"tốc độ $v = 60$ cm/s"</td><td>$v = 60$ cm/s</td><td>$\lambda = \dfrac{v}{f}$</td></tr>
+<tr><td>"$u_O = 2\cos(40\pi t)$ cm"</td><td>$A = 2$ cm, $\omega = 40\pi$ rad/s</td><td>$\omega = 2\pi f$; $T = \dfrac{1}{f}$</td></tr>
+<tr><td>"M cách O 9 cm"</td><td>$d = 9$ cm</td><td>độ trễ pha $\Delta\varphi = \dfrac{2\pi d}{\lambda}$; so $\dfrac{d}{\lambda}$</td></tr>
+<tr><td>"tại $t = 0{,}1625$ s"</td><td>$t = 0{,}1625$ s; khi đã có $T = 0{,}05$ s (câu a) thì $\dfrac{t}{T} = 3{,}25$, tức $t = 3T + \dfrac{T}{4}$</td><td>kiểm sóng đã tới M chưa: $t \ge \dfrac{d}{v} = 0{,}15$ s<br>thay $t$ vào $u_M$<br>xét dấu vận tốc dao động $v_M$</td></tr>
+<tr><td>"so sánh hai tốc độ"</td><td>cần tính $v$ và $\omega A$</td><td>tính cả hai rồi so số<br>không có quy luật chung cái nào luôn lớn hơn</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
+<details class="tl-details tl-more">
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Đọc tần số góc $\omega$ trong phương trình nguồn để suy ra tần số $f$ và chu kì $T$, rồi lấy tốc độ $v$ chia $f$ để có bước sóng $\lambda$.</p>
+</details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $f = 20$ Hz, $T = 0{,}05$ s, $\lambda = 3$ cm.</p>
+<p>b) $u_M = 2\cos(40\pi t)$ cm (dùng khi $t \ge 0{,}15$ s): M cùng pha với O vì $d = 3\lambda$.</p>
+<p>c) $u_M = 0$ (ở vị trí cân bằng), đang đi theo chiều âm.</p>
+<p>d) $v_{max} = \omega A = 80\pi \approx 251$ cm/s, lớn hơn $v = 60$ cm/s.</p>
+<p>Tự kiểm: trước khi thay $t$, so $t$ với lúc sóng tới M là $\dfrac{d}{v} = 0{,}15$ s. Tốc độ truyền sóng và tốc độ dao động là hai đại lượng khác nhau, không có cái nào luôn lớn hơn.</p>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu: <a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu a, b, c) · <a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (câu d).</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Thử sức</p>
+
+<p><strong>Câu 2.</strong> Sóng có $v = 40$ cm/s, $f = 20$ Hz. Điểm M cách nguồn O đoạn $5$ cm. Dao động của M so với O là:</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl8-q6c" value="chac"> Chắc</label> <label><input type="radio" name="tl8-q6c" value="khong"> Không chắc</label></p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q6" id="tl8-q6a"><label for="tl8-q6a" class="tl-opt tl-no">A. Cùng pha</label>
+<input type="radio" name="tl8-q6" id="tl8-q6b" checked><label for="tl8-q6b" class="tl-opt tl-ok">B. Ngược pha</label>
+<input type="radio" name="tl8-q6" id="tl8-q6c"><label for="tl8-q6c" class="tl-opt tl-no">C. Vuông pha</label>
+<input type="radio" name="tl8-q6" id="tl8-q6d"><label for="tl8-q6d" class="tl-opt tl-no">D. Không xác định được vì thiếu biên độ</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\lambda = \dfrac{v}{f} = \dfrac{40}{20} = 2$ cm. Tỉ số $\dfrac{d}{\lambda} = \dfrac{5}{2} = 2{,}5$ — nguyên cộng $\dfrac{1}{2}$, tức trễ pha $5\pi$, nên M <strong>ngược pha</strong> với O. Độ lệch pha không phụ thuộc biên độ.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Tính $\lambda$ trước, rồi lấy $\dfrac{d}{\lambda}$:<br>nguyên → cùng pha<br>nguyên cộng $\dfrac{1}{2}$ → ngược pha<br>nguyên cộng $\dfrac{1}{4}$ hoặc $\dfrac{3}{4}$ → vuông pha.<br>Thử lại nhé. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+
+<p><strong>Câu 3.</strong> Sóng truyền trên dây từ trái sang phải; tại một thời điểm, điểm P ở <strong>sườn bên phải</strong> của một đỉnh sóng (phía trước theo chiều truyền). Ngay sau đó P sẽ:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl8-q7" id="tl8-q7a" checked><label for="tl8-q7a" class="tl-opt tl-ok">A. Đi lên</label>
+<input type="radio" name="tl8-q7" id="tl8-q7b"><label for="tl8-q7b" class="tl-opt tl-no">B. Đi xuống</label>
+<input type="radio" name="tl8-q7" id="tl8-q7c"><label for="tl8-q7c" class="tl-opt tl-no">C. Đứng yên vì đang ở sườn dốc</label>
+<input type="radio" name="tl8-q7" id="tl8-q7d"><label for="tl8-q7d" class="tl-opt tl-no">D. Chạy sang phải cùng với đỉnh sóng</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Sóng truyền sang phải thì đỉnh sóng dịch sang phải. Điểm P nằm ngay trước đỉnh nên bị "đẩy" lên. Quy tắc nhớ: <strong>sườn trước đi lên, sườn sau đi xuống</strong> (với sóng truyền sang phải).</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đừng đoán theo hình dạng. Hãy tưởng tượng một thoáng rất ngắn sau: đỉnh sóng dịch sang phải một chút, và dạng dây bị kéo theo. Điểm nằm trước đỉnh sẽ bị nâng lên. Thử lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Trước khi thay $t$ vào $u_M$, phải kiểm điều gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 5·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Từ $u_O$: $\omega \to f$, $T$; rồi $\lambda = \dfrac{v}{f}$.</li>
+<li>So $\dfrac{d}{\lambda}$: cùng, ngược hay vuông pha; kiểm $t \ge \dfrac{d}{v}$ rồi mới thay $t$.</li>
+<li>Chiều chuyển động: dấu của $v_M = -\omega A\sin(\text{pha})$; $v_{max} = \omega A$ khác $v$.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="5.4-5">VI. Sóng trong đời sống, thử thách phân tầng và mang về</h3>
+
+<details class="tl-details tl-more">
+<summary>🌍 Bấm xem: sóng thần, siêu âm y tế, dây đàn</summary>
+<ul>
+<li><strong>Cảnh báo sóng thần:</strong> trạm đo áp suất dưới đáy biển phát hiện sóng lan qua cả nghìn km; sóng mang năng lượng khổng lồ tới bờ.</li>
+<li><strong>Siêu âm y tế:</strong> đo thời gian xung siêu âm dội về để tính khoảng cách tới khối u, thai nhi — nhờ $v$ xác định trong mô.</li>
+<li><strong>Dây đàn:</strong> không có tay hay máy áp nhịp từ ngoài như khi gảy lò xo, nên $f$ không bị khoá; chính chiều dài dây quy định $\lambda$. Lên dây căng hơn làm $v$ tăng, bấm phím cho dây ngắn lại làm $\lambda$ giảm, cả hai đều làm $f = \dfrac{v}{\lambda}$ tăng nên nốt cao hơn.</li>
+</ul>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Thử thách phân tầng</p>
+
+<details class="tl-details tl-more">
+<summary>⭐ Cơ bản: một sóng có $T = 0{,}4$ s và $\lambda = 2$ m. Tính tốc độ truyền sóng.</summary>
+<p>$v = \dfrac{\lambda}{T} = \dfrac{2}{0{,}4} = 5$ m/s.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐ Khá: hai điểm M, N trên cùng phương truyền cách nhau $\dfrac{3\lambda}{4}$. Chúng lệch pha bao nhiêu?</summary>
+<p>$\Delta\varphi = \dfrac{2\pi d}{\lambda} = 2\pi \cdot \dfrac{3}{4} = \dfrac{3\pi}{2}$ (ba phần tư vòng pha).<br>Đây vẫn là vuông pha vì $\dfrac{3\pi}{2}$ là số lẻ lần $\dfrac{\pi}{2}$.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐⭐ Thách đấu: sóng truyền sang phải, điểm P ở sườn bên trái của một đỉnh sóng (phía sau theo chiều truyền) — P đi lên hay đi xuống? Vì sao?</summary>
+<p>P <strong>đi xuống</strong>. Lập luận: một thoáng rất ngắn sau, đỉnh sóng dịch sang phải một chút, phần dây phía sau đỉnh bị hạ xuống để "nhường" đỉnh cho vị trí mới. Quy tắc gọn: <strong>sườn trước đi lên, sườn sau đi xuống</strong> khi sóng truyền sang phải (đổi chiều truyền thì đảo lại).</p>
+</details>
+</div>
+
+<div class="tl-box tl-box--rule tl-keep">
+<p class="tl-label">Mang về sau bài học</p>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·2, 3·1, 3·2, 3·3, 5·1</strong>.</p>
+</div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-chuong-2-lop-11-014673/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-chuong-2-lop-11-014673/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>
