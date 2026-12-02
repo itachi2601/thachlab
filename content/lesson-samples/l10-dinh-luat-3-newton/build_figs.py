@@ -140,12 +140,12 @@ b += arrow("f4", "r", 320, 150, 320 + F_PX, 150, 3.2, "F_AB")      # lực lên 
 b += text(334, 140, "120 N", RED, 14, "start")
 A_A, A_B = 90, 60       # a_A = 3, a_B = 2 -> 30 px cho 1 m/s²; gốc đặt trên đầu từng bạn
 b += arrow("f4", "g", 110, 64, 110 - A_A, 64, 3.4, "aA")
-b += text(70, 46, sub("a", "A") + " = 3 m/s²", GRN, 14, "middle")
+b += text(70, 46, sub("a", "A"), GRN, 14, "middle")
 b += arrow("f4", "g", 310, 52, 310 + A_B, 52, 3.4, "aB")
-b += text(350, 34, sub("a", "B") + " = 2 m/s²", GRN, 14, "middle")
+b += text(350, 34, sub("a", "B"), GRN, 14, "middle")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
             "Hai bạn đẩy nhau trên giày trượt: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A nhẹ hơn dài hơn", b,
-            "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A nhẹ hơn <em>dài hơn</em> (3 : 2).")
+            "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A nhẹ hơn <em>dài hơn</em>.")
 
 fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-02"', 1)
 fig2 = fig2.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-01"', 1)

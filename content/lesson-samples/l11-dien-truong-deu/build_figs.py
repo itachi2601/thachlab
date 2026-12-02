@@ -132,12 +132,12 @@ xm = XA + L4 / 2; ym = YC - k4 * (L4 / 2) ** 2
 b += dot(xm, ym, 5, BLUE)
 b += arrow("", "r", xm, ym - 6, xm, ym - 34) + text(xm + 10, ym - 18, "F", RED)
 b += text(xm - 12, ym + 24, "electron", BLUE, anchor="end")
-b += dim_v(XB + 16, YC, ye) + text(XB + 24, YC + 20, "y = 2,5 mm")
+b += dim_v(XB + 16, YC, ye) + text(XB + 24, YC + 20, "y = ?")
 b += line(XA, 196, XB, 196, "currentColor", 1.5) + line(XA, 190, XA, 202, "currentColor", 1.5) + line(XB, 190, XB, 202, "currentColor", 1.5)
 b += text((XA + XB) / 2, 218, "L = 5,0 cm", anchor="middle")
 b += dim_v(432, TOP, BOT) + text(424, BOT + 22, "d = 2,0 cm", anchor="end")
-fig4 = fig("0 0 440 226", "Bài toán mẫu vẽ đúng tỉ lệ: hai bản dài 5 cm cách nhau 2 cm, bản trên dương. Electron bay vào chính giữa với v0, lực điện hướng lên, lệch 2,5 mm khi ra khỏi bản rồi đi thẳng",
-           b, "Hình 4. Bài toán mẫu, vẽ đúng tỉ lệ. Electron lệch lên về bản dương; ra khỏi bản lệch $2{,}5$ mm, nhỏ hơn $10$ mm từ đường giữa tới bản trên nên không chạm.",
+fig4 = fig("0 0 440 226", "Bài toán mẫu vẽ đúng tỉ lệ: hai bản dài 5 cm cách nhau 2 cm, bản trên dương. Electron bay vào chính giữa với v0, lệch một đoạn y khi ra khỏi bản rồi đi thẳng",
+           b, "Hình 4. Bài toán mẫu, vẽ đúng tỉ lệ. Độ lệch $y$ lúc ra khỏi bản là câu c) cần tính.",
            exp="tn-l11-dien-truong-deu-03")
 
 # ---------- Kiểm toạ độ: chấm nằm trên parabol, mép ra đúng độ lệch, chiều lực đúng

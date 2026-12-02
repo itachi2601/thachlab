@@ -1,16 +1,16 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Giải thích <strong>ba cách nhiễm điện</strong> bằng thuyết electron; dùng <strong>bảo toàn điện tích</strong>.</li>
-<li>Phát biểu và tính <strong>$F = k\dfrac{|q_1q_2|}{\varepsilon r^2}$</strong>, đổi đúng đơn vị SI.</li>
-<li><strong>Tổng hợp lực điện</strong> lên một điện tích; tìm vị trí để điện tích <strong>cân bằng</strong>.</li>
+<li>Giải thích <strong>nhiễm điện</strong> bằng thuyết electron.</li>
+<li>Tính lực bằng <strong>định luật Coulomb</strong>.</li>
+<li><strong>Tổng hợp lực</strong>, tìm vị trí <strong>cân bằng</strong>.</li>
 </ul>
-<p>Đọc ~18 phút · học kỹ (làm câu, mở ô, xem clip) ~37 phút. Cuối bài phải trả lời được <strong>6 câu nhớ lại</strong>: 🎯 cuối mỗi mục và mục Trả bài.</p>
+<p>Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~35 phút. Cuối bài phải trả lời được <strong>6 câu nhớ lại</strong>: 🎯 cuối mỗi mục và mục Trả bài.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: tách! — tia lửa nhỏ ở siêu thị</h3>
 <p>Em đẩy xe qua sàn nhựa của siêu thị, đưa tay chạm vào kệ sắt: <strong>tách!</strong> một cú giật nhẹ, đôi khi thấy cả tia lửa nhỏ.</p>
-<p>Hai câu hỏi: <strong>điện đó từ đâu ra</strong>, khi em đâu cắm vào ổ điện nào? Và vì sao tia lửa chỉ nhảy khi tay <strong>còn rất gần</strong> kệ sắt, chứ không phải ở xa?</p>
+<p><strong>Điện đó từ đâu ra</strong>, khi em đâu cắm vào ổ điện nào? Vì sao tia lửa chỉ nhảy khi tay <strong>rất gần</strong> kệ sắt?</p>
 <div class="tl-box tl-box--think tl-note">
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Điện làm em bị giật khi chạm vào kệ sắt đến từ đâu?</p>
@@ -28,16 +28,15 @@
 <h4 data-tap="1.4">1. Nhiễm điện và thuyết electron</h4>
 <p><strong>🔑 Thừa electron: âm · Thiếu electron: dương · $|q| = n|e|$</strong></p>
 <ul>
-<li><strong>Vật nhiễm điện:</strong> hút, đẩy vật khác hoặc phóng tia lửa điện.</li>
 <li><strong>Thuyết electron:</strong> nguyên tử bình thường <span class="tl-term"><input type="checkbox" id="tl35-t1"><label for="tl35-t1">trung hoà</label><span class="tl-def">có tổng điện tích bằng 0, không nhiễm điện.</span></span>; electron nhẹ, linh động, dễ rời nguyên tử.</li>
 <li>Điện tích luôn là bội của $|e| = 1{,}6\cdot10^{-19}$ C.</li>
 </ul>
 <div class="table-scroll"><table class="tl-table">
 <thead><tr><th>Cách nhiễm điện</th><th>Kết quả · electron</th></tr></thead>
 <tbody>
-<tr><td>Cọ xát</td><td>Hai vật <strong>trái dấu</strong> · electron chuyển từ vật này sang vật kia</td></tr>
-<tr><td>Tiếp xúc</td><td><strong>Cùng dấu</strong> vật đã nhiễm · electron chuyển qua chỗ chạm</td></tr>
-<tr><td>Hưởng ứng</td><td>Hai đầu trái dấu, đầu gần ngược dấu vật kia · electron chỉ dời chỗ</td></tr>
+<tr><td>Cọ xát</td><td>Hai vật <strong>trái dấu</strong> · electron sang vật kia</td></tr>
+<tr><td>Tiếp xúc</td><td><strong>Cùng dấu</strong> vật đã nhiễm · electron qua chỗ chạm</td></tr>
+<tr><td>Hưởng ứng</td><td>Đầu gần ngược dấu vật kia · electron chỉ dời chỗ</td></tr>
 </tbody>
 </table></div>
 <p><strong>🔑 Hệ cô lập · tổng đại số điện tích không đổi</strong></p>
@@ -50,7 +49,7 @@
 <p>$$q' = \dfrac{q_1 + q_2 + \dots + q_n}{n}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$q'$</span><span>điện tích mỗi quả sau khi tách (C)</span></li>
-<li><span class="tl-sym">$q_i$</span><span>điện tích mỗi quả trước khi chạm (C), kể cả dấu</span></li>
+<li><span class="tl-sym">$q_i$</span><span>điện tích trước khi chạm, kể cả dấu</span></li>
 <li><span class="tl-sym">$n$</span><span>số quả cầu giống hệt nhau</span></li>
 </ul>
 </div>
@@ -60,11 +59,14 @@
 </details>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-coulomb-01">
 <p class="tl-label">🔬 Thí nghiệm: thước nhựa và giấy vụn</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> cọ thước nhựa vào tóc khô, đưa lại gần giấy vụn; rồi đưa lại gần (không chạm) lon nhôm rỗng nằm ngang.</li>
 <li><strong>Quan sát:</strong> giấy vụn, rồi lon nhôm khi thước lại gần (video dưới).</li>
 <li><strong>Rút ra:</strong> cọ xát làm thước nhiễm điện. Lon không được cọ: thước có tác dụng lực lên lon không? Xem giải thích dưới video.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l11-coulomb-01-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-coulomb-01&quot;,&quot;ten&quot;:&quot;Thước nhựa đã cọ tóc, giấy vụn và lon nhôm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-coulomb-01-20261127.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-coulomb-01-20261127.webp&quot;,&quot;tong_giay&quot;:49.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Thước nhựa cọ tóc hút giấy vụn. Lon nhôm trung hoà vẫn bị hút nhờ nhiễm điện do hưởng ứng.&quot;,&quot;kiem&quot;:&quot;Lon không chạm thước sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Thước đã cọ lại gần lon nhôm, không chạm. Lon sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.9,&quot;chu&quot;:&quot;Thước nhựa, tóc khô, giấy vụn, lon nhôm.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.2,&quot;chu&quot;:&quot;Giấy vụn bay lên bám thước. Lon nhôm lăn về phía thước dù không bị chạm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:34.1,&quot;chu&quot;:&quot;Hưởng ứng: đầu gần hút mạnh hơn đầu xa.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.4,&quot;chu&quot;:&quot;Chỉ thấy hút thì chưa biết thước mang dấu gì.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.7,&quot;cau_hoi&quot;:&quot;Thước đã cọ lại gần lon nhôm, không chạm. Lon sẽ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Đứng yên tại chỗ&quot;,&quot;B. Lăn về phía thước&quot;,&quot;C. Lăn ra xa thước&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Lon trung hoà vẫn nhiễm điện do hưởng ứng: đầu gần thước bị hút mạnh hơn đầu xa bị đẩy, nên lon lăn về phía thước dù không bị chạm.&quot;,&quot;giai_thich_sai&quot;:&quot;Không cần chạm: lon trung hoà vẫn bị hút về phía thước đã cọ, nên đứng yên hay lăn ra xa đều không khớp thí nghiệm.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.8,&quot;cau_hoi&quot;:&quot;Thước đã cọ đặt gần làm lon nhôm nhiễm điện do hưởng ứng. Đưa thước ra thật xa, không chạm lon. Lúc này lon nhôm:&quot;,&quot;chon&quot;:[&quot;A. Vẫn nhiễm điện như khi thước ở gần&quot;,&quot;B. Trung hoà trở lại như lúc đầu&quot;,&quot;C. Nhiễm điện âm, cùng dấu với thước&quot;,&quot;D. Nhiễm điện dương, trái dấu với thước&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Điện tích hai đầu lon chỉ có khi thước còn ở gần: thước hút electron về một đầu. Thước đi xa thì không còn gì giữ electron ở đó.&quot;,&quot;Hưởng ứng chỉ làm electron dời chỗ trong lon, không thêm hay bớt electron. Thước ra xa, electron trở về phân bố đều, lon trung hoà như lúc đầu.&quot;,&quot;Lon chỉ nhiễm điện cùng dấu thước khi electron đi qua chỗ chạm (nhiễm điện do tiếp xúc). Ở đây lon không chạm thước nên không nhận thêm electron.&quot;,&quot;Lon không mất electron nào ra ngoài vì không chạm vật gì. Tổng điện tích của lon vẫn bằng 0, nên khi thước đi xa lon trung hoà.&quot;]}}">
@@ -81,11 +83,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Ba cách nhiễm điện, mỗi cách cho kết quả gì?</summary>
-<p>Cọ xát: trái dấu · Tiếp xúc: cùng dấu · Hưởng ứng: hai đầu trái dấu, electron chỉ dời chỗ.</p>
-</details>
+<p class="tl-chot-h">🎯 Ba cách nhiễm điện, mỗi cách cho kết quả gì?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 1·4 · 2·1 · đối chiếu 3 dòng</summary>
 <ul>
@@ -99,29 +97,23 @@
 <h4 data-tap="2.3">2. Định luật Coulomb</h4>
 <p><strong>🔑 Phương nối hai điện tích · Tỉ lệ tích $|q_1q_2|$ · Nghịch bình phương $r$</strong></p>
 <ul>
-<li><strong>Điện tích điểm:</strong> vật tích điện rất nhỏ so với khoảng cách đang xét. Lực hút, đẩy giữa các điện tích đứng yên gọi là <strong>lực tĩnh điện</strong> (lực Coulomb).</li>
+<li><strong>Điện tích điểm:</strong> vật tích điện rất nhỏ so với khoảng cách đang xét. Lực giữa các điện tích đứng yên là <strong>lực tĩnh điện</strong> (lực Coulomb).</li>
 <li>Cùng dấu thì <strong>đẩy</strong>, trái dấu thì <strong>hút</strong>.</li>
 </ul>
 <p>Lực hút hay đẩy giữa hai điện tích điểm trong chân không có phương trùng đường thẳng nối hai điện tích, độ lớn tỉ lệ thuận với tích độ lớn hai điện tích, tỉ lệ nghịch với bình phương khoảng cách.</p>
-<div class="tl-nums">
-<details class="tl-num"><summary>Hằng số Coulomb $k$</summary><p>$9\cdot10^9\ \text{N·m}^2/\text{C}^2$</p></details>
-<details class="tl-num"><summary>Điện tích nguyên tố $|e|$</summary><p>$1{,}6\cdot10^{-19}\ \text{C}$</p></details>
-<details class="tl-num"><summary>Hằng số điện môi của chân không</summary><p>$\varepsilon = 1$</p></details>
-</div>
 <div class="tl-fx">
 <p class="tl-fx-name">Định luật Coulomb</p>
 <p>$$F = k\dfrac{|q_1q_2|}{\varepsilon r^2}$$</p>
 <p>$$k = \dfrac{1}{4\pi\varepsilon_0} = 9\cdot10^9\ \text{N·m}^2/\text{C}^2$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$F$</span><span>độ lớn lực tương tác giữa hai điện tích (N)</span></li>
+<li><span class="tl-sym">$F$</span><span>độ lớn lực tương tác (N)</span></li>
 <li><span class="tl-sym">$q_1,\ q_2$</span><span>điện tích của hai vật (C)</span></li>
 <li><span class="tl-sym">$r$</span><span>khoảng cách giữa hai điện tích (m)</span></li>
 <li><span class="tl-sym">$\varepsilon$</span><span>hằng số điện môi, $\varepsilon \ge 1$ (không có đơn vị)</span></li>
-<li><span class="tl-sym">$\varepsilon_0$</span><span>$8{,}85\cdot10^{-12}\ \text{C}^2/(\text{N·m}^2)$, chỉ dùng để tính ra $k$, không thay vào chỗ $\varepsilon$</span></li>
+<li><span class="tl-sym">$\varepsilon_0$</span><span>$8{,}85\cdot10^{-12}\ \text{C}^2/(\text{N·m}^2)$, chỉ để tính ra $k$</span></li>
 </ul>
 </div>
 <ul>
-<li><strong>Vectơ lực:</strong> đặt tại mỗi điện tích, phương nối hai điện tích.</li>
 <li>Chân không ($\varepsilon = 1$), không khí ($\varepsilon \approx 1$<sup class="tl-fn"><a href="#tl-fn-1">1</a></sup>): bỏ $\varepsilon$, còn $F = k\dfrac{|q_1q_2|}{r^2}$.</li>
 <li>Trong <span class="tl-term"><input type="checkbox" id="tl35-t2"><label for="tl35-t2">điện môi</label><span class="tl-def">chất cách điện, đặt giữa hai điện tích thì làm lực giảm.</span></span> (như dầu, thuỷ tinh, nước nguyên chất) lực <strong>giảm $\varepsilon$ lần</strong>.</li>
 <li>Chỉ đúng cho điện tích điểm, hoặc quả cầu tích điện đều (coi điện tích đặt ở tâm).</li>
@@ -130,11 +122,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Phát biểu định luật Coulomb, viết công thức và đơn vị?</summary>
-<p>Phương nối hai điện tích · tỉ lệ $|q_1q_2|$ · nghịch $r^2$ · $F = k\dfrac{|q_1q_2|}{\varepsilon r^2}$, $k = 9\cdot10^9$ N·m²/C², SI.</p>
-</details>
+<p class="tl-chot-h">🎯 Phát biểu định luật Coulomb, viết công thức và đơn vị?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·3 · đối chiếu 3 dòng</summary>
 <ul>
@@ -148,11 +136,14 @@
 <h4 data-tap="3.1">3. Số liệu minh hoạ: lực giảm theo $r^2$</h4>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-coulomb-02">
 <p class="tl-label">🔬 Thí nghiệm (số liệu mô phỏng): cân điện tử "cân" lực điện</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> quả cầu A tích điện $+20$ nC trên trụ cách điện, đặt trên cân điện tử (đọc đến 0,01 g), bấm trừ bì. Hạ quả cầu B cũng $+20$ nC thẳng phía trên A; đọc cân ở 5 khoảng cách tâm–tâm $r = 2$; 3; 4; 5; 6 cm.</li>
 <li><strong>Quan sát:</strong> số cân <strong>tăng</strong> (B đẩy A xuống). Lực đẩy $F = (\text{số cân})\cdot g$, $g = 9{,}8\ \text{m/s}^2$, với số cân đổi ra kg, $r$ đổi ra m.</li>
 <li><strong>Rút ra:</strong> so tỉ số $F$ với tỉ số $r$ ở các hàng: $F$ phụ thuộc $r$ thế nào?</li>
 </ol>
+</details>
 <details class="tl-details"><summary>Bảng số liệu và rút ra (xem sau video)</summary>
 <p><strong>Rút ra:</strong> tích $F r^2$ gần như không đổi, nên $F$ tỉ lệ nghịch với $r^2$.</p>
 <div class="table-scroll"><table class="tl-table">
@@ -197,14 +188,14 @@
 
 <h4 data-tap="3.2">4. Tổng hợp lực điện</h4>
 <p><strong>🔑 Vẽ từng lực · Cộng vectơ · Hình bình hành</strong></p>
-<p>Điện tích $q_0$ chịu lực của nhiều điện tích khác: $\vec F = \vec F_1 + \vec F_2 + \dots$ Tính từng lực bằng Coulomb, vẽ đúng chiều hút/đẩy.</p>
+<p>$q_0$ chịu lực của nhiều điện tích: $\vec F = \vec F_1 + \vec F_2 + \dots$, mỗi lực vẽ đúng chiều hút/đẩy.</p>
 <div class="table-scroll"><table class="tl-table">
 <thead><tr><th>Hai lực</th><th>Hợp lực</th></tr></thead>
 <tbody>
 <tr><td>Cùng chiều</td><td>$F = F_1 + F_2$</td></tr>
 <tr><td>Ngược chiều</td><td>$F = |F_1 - F_2|$</td></tr>
 <tr><td>Vuông góc</td><td>$F = \sqrt{F_1^2 + F_2^2}$</td></tr>
-<tr><td>Góc $\alpha$ bất kì giữa $\vec F_1$ và $\vec F_2$ (chung gốc tại $q_0$)</td><td>$F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos\alpha$</td></tr>
+<tr><td>Góc $\alpha$ bất kì (chung gốc tại $q_0$)</td><td>$F^2 = F_1^2 + F_2^2 + 2F_1F_2\cos\alpha$</td></tr>
 <tr><td>$F_1 = F_2$, góc $\alpha$</td><td>$F = 2F_1\cos\dfrac{\alpha}{2}$</td></tr>
 </tbody>
 </table></div>
@@ -235,11 +226,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Hai lực vuông góc, hai lực bằng nhau góc $\alpha$: hợp lực?</summary>
-<p>$F = \sqrt{F_1^2 + F_2^2}$ · $F = 2F_1\cos\dfrac{\alpha}{2}$.</p>
-</details>
+<p class="tl-chot-h">🎯 Hai lực vuông góc, hai lực bằng nhau góc $\alpha$: hợp lực?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·2 · đối chiếu 3 dòng</summary>
 <ul>
@@ -255,9 +242,9 @@
 <p>Đặt $q_0$ ở C để nó đứng yên dưới lực của $q_1$ (tại A) và $q_2$ (tại B): $\vec F_{10} + \vec F_{20} = \vec 0$.</p>
 <ul>
 <li>C nằm <strong>trên đường thẳng AB</strong>, gần điện tích có độ lớn <strong>nhỏ hơn</strong>.</li>
-<li>$q_1, q_2$ <strong>cùng dấu</strong>: C ở <strong>giữa</strong> A và B, $r_1 + r_2 = AB$. <strong>Trái dấu</strong>: C ở <strong>ngoài</strong> đoạn AB, $|r_1 - r_2| = AB$ (nếu bằng độ lớn thì không có điểm cân bằng).</li>
+<li><strong>Cùng dấu</strong>: C ở <strong>giữa</strong> A và B, $r_1 + r_2 = AB$. <strong>Trái dấu</strong>: C ở <strong>ngoài</strong> đoạn AB, $|r_1 - r_2| = AB$.</li>
 <li>Bằng độ lớn: $\dfrac{|q_1|}{r_1^2} = \dfrac{|q_2|}{r_2^2}$, tức $\dfrac{r_1}{r_2} = \sqrt{\dfrac{|q_1|}{|q_2|}}$. Kết quả <strong>không phụ thuộc</strong> dấu và độ lớn của $q_0$.</li>
-<li>Vật còn chịu trọng lực, lực căng: điều kiện vẫn là <strong>tổng mọi lực bằng 0</strong>.</li>
+<li>Có thêm trọng lực, lực căng: <strong>tổng mọi lực bằng 0</strong>.</li>
 </ul>
 <!--FIG3-->
 <p>Cho $AB = 8$ cm, $q_1 = +9\ \mu$C tại A, $q_2 = +1\ \mu$C tại B. Đặt $q_0$ ở đâu để nó cân bằng?</p>
@@ -270,25 +257,9 @@
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A đặt C gần điện tích <em>lớn</em> (ngược quy tắc); B quên hai điện tích khác độ lớn; D ở ngoài đoạn thì hai lực đẩy cùng chiều, không thể triệt tiêu. Cùng dấu thì ở giữa, gần điện tích nhỏ.</p></div>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: lực giữa hai điện tích</summary>
-<iframe src="https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Định luật Coulomb"></iframe>
-<p><strong>Thử:</strong></p>
-<ol class="tl-steps">
-<li>Chọn màn hình <strong>Thang đo vĩ mô</strong>. Tích ô <strong>Cường độ lực</strong>. Theo em, đưa hai điện tích lại gần nhau một nửa khoảng cách thì lực tăng bao nhiêu lần? Dự đoán rồi thử.</li>
-<li>Kéo hai quả cầu để đổi khoảng cách và ghi lực. Rồi đổi <strong>Điện tích 1</strong> và <strong>Điện tích 2</strong> bằng thanh trượt: lực thay đổi thế nào khi một điện tích tăng gấp đôi?</li>
-<li>Đổi dấu của một điện tích. Lực đổi chiều thế nào? Đối chiếu với $F = k\dfrac{|q_1q_2|}{\varepsilon r^2}$.</li>
-</ol>
-<p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
-</details>
-
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Đặt $q_0$ ở đâu để cân bằng giữa $q_1$, $q_2$?</summary>
-<p>Trên đường AB · gần điện tích nhỏ · cùng dấu: giữa · trái dấu: ngoài · $\dfrac{r_1}{r_2} = \sqrt{\dfrac{|q_1|}{|q_2|}}$.</p>
-</details>
+<p class="tl-chot-h">🎯 Đặt $q_0$ ở đâu để cân bằng giữa $q_1$, $q_2$?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·3 · đối chiếu 3 dòng</summary>
 <ul>
@@ -299,18 +270,24 @@
 </details>
 </div>
 
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Đọc thêm (không thi): mô phỏng PhET lực giữa hai điện tích</summary>
+<iframe src="https://phet.colorado.edu/sims/html/coulombs-law/latest/coulombs-law_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Định luật Coulomb"></iframe>
+<p><strong>Thử:</strong></p>
+<ol class="tl-steps">
+<li>Chọn màn hình <strong>Thang đo vĩ mô</strong>. Tích ô <strong>Cường độ lực</strong>. Theo em, đưa hai điện tích lại gần nhau một nửa khoảng cách thì lực tăng bao nhiêu lần? Dự đoán rồi thử.</li>
+<li>Kéo hai quả cầu để đổi khoảng cách và ghi lực. Rồi đổi <strong>Điện tích 1</strong> và <strong>Điện tích 2</strong> bằng thanh trượt: lực thay đổi thế nào khi một điện tích tăng gấp đôi?</li>
+<li>Đổi dấu của một điện tích. Lực đổi chiều thế nào? Đối chiếu với $F = k\dfrac{|q_1q_2|}{\varepsilon r^2}$.</li>
+</ol>
+<p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
+</details>
+
 <h3 data-tap="4.1">III. Ba cái bẫy hay sập</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: quên đổi đơn vị, quên bình phương</h4>
 <p><strong>🔑 Đổi SI trước · Bình phương $r$ sau</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Đề cho</th><th>Đổi sang SI</th></tr></thead>
-<tbody>
-<tr><td>$\mu$C · nC · pC</td><td>$10^{-6}$ · $10^{-9}$ · $10^{-12}$ C</td></tr>
-<tr><td>$r = 5$ cm</td><td>$r = 0{,}05$ m, $r^2 = 2{,}5\cdot10^{-3}\ \text{m}^2$</td></tr>
-</tbody>
-</table></div>
+<p>$\mu$C, nC, pC là $10^{-6}$, $10^{-9}$, $10^{-12}$ C; cm đổi ra m rồi mới bình phương.</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl35-q4-chac" value="chac"> Chắc</label> <label><input type="radio" name="tl35-q4-chac" value="khong"> Không chắc</label></p>
 <p>Hai điện tích $q_1 = q_2 = 2\ \mu$C đặt cách nhau 3 cm trong không khí. Lực tương tác là:</p>
 <div class="tl-quiz">
@@ -326,13 +303,7 @@
 <div class="tl-trap">
 <h4>Bẫy 2: chạm nhau rồi tách ra, cộng có dấu</h4>
 <p><strong>🔑 Cộng đại số · Chia đều · Xét lại dấu</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Trước khi chạm</th><th>Sau khi tách</th></tr></thead>
-<tbody>
-<tr><td>$+8\ \mu$C và $+4\ \mu$C (cùng dấu)</td><td>Mỗi quả $+6\ \mu$C</td></tr>
-<tr><td>$+8\ \mu$C và $-4\ \mu$C (trái dấu)</td><td>Mỗi quả $\dfrac{8 + (-4)}{2} = +2\ \mu$C, <strong>không phải</strong> $6\ \mu$C</td></tr>
-</tbody>
-</table></div>
+<p>Ví dụ $+8\ \mu$C chạm $-4\ \mu$C: mỗi quả $\dfrac{8 + (-4)}{2} = +2\ \mu$C, <strong>không phải</strong> $6\ \mu$C.</p>
 <p>Hai quả cầu giống hệt mang $+6\ \mu$C và $-2\ \mu$C, cho chạm nhau rồi đặt lại đúng khoảng cách cũ. So với lúc đầu:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl35-q5" id="tl35-q5a"><label for="tl35-q5a" class="tl-opt tl-no">A. Vẫn hút nhau, lực giảm 3 lần</label>
@@ -347,14 +318,7 @@
 <div class="tl-trap">
 <h4>Bẫy 3: "điện tích lớn hơn đẩy mạnh hơn"</h4>
 <p><strong>🔑 Cặp lực · Bằng độ lớn · Ngược chiều · Hai vật khác nhau</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Lực $q_1$ lên $q_2$</th><th>Lực $q_2$ lên $q_1$</th></tr></thead>
-<tbody>
-<tr><td>Đặt tại $q_2$</td><td>Đặt tại $q_1$</td></tr>
-<tr><td>Độ lớn $k\dfrac{|q_1q_2|}{\varepsilon r^2}$</td><td><strong>Cùng</strong> độ lớn đó</td></tr>
-</tbody>
-</table></div>
-<p>Đây là cặp lực–phản lực (định luật III Newton).</p>
+<p>Đây là cặp lực–phản lực (định luật III Newton): cùng độ lớn $k\dfrac{|q_1q_2|}{\varepsilon r^2}$, đặt lên hai vật khác nhau.</p>
 <p>$q_1 = 4\ \mu$C, $q_2 = 1\ \mu$C đặt gần nhau. So sánh lực $q_1$ tác dụng lên $q_2$ và lực $q_2$ tác dụng lên $q_1$.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl35-q6" id="tl35-q6a"><label for="tl35-q6a" class="tl-opt tl-ok">A. Hai lực bằng nhau</label>
@@ -368,11 +332,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Phát biểu định luật bảo toàn điện tích; quả cầu giống nhau chạm rồi tách?</summary>
-<p>Hệ cô lập: tổng đại số không đổi · Chia đều: $q' = \dfrac{q_1 + q_2 + \dots}{n}$, cộng có dấu.</p>
-</details>
+<p class="tl-chot-h">🎯 Đổi đơn vị gì trước khi thay số? Chạm rồi tách thì cộng thế nào? Hai lực của một cặp so với nhau ra sao?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 4·1 · đối chiếu 3 dòng</summary>
 <ul>

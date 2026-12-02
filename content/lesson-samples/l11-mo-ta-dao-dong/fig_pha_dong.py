@@ -1,4 +1,4 @@
-"""Hình 5 (động, SMIL): M chạy đều trên vòng tròn, P là hình chiếu; dừng ở pha 0, π/3, π/2, π, −π/2, −π/3.
+"""Hình 5 (động, SMIL): M chạy đều trên vòng tròn, P là hình chiếu; dừng ở pha 0, π/2, 2π/3, π, −2π/3, −π/2.
 Bấm nút "▶ Chạy" mới chạy MỘT vòng rồi dừng ở pha 0 (V10). Chạy độc lập: python3 fig_pha_dong.py"""
 import math
 import importlib.util as _iu
@@ -17,11 +17,11 @@ ID = "l11pd"
 # (góc độ theo chiều quay, nhãn pha, dòng 1, dòng 2)
 STOPS = [
     (0,   "0",    "x = +A (biên dương)", "v = 0"),
-    (60,  "π/3",  "x = A/2", "đi theo chiều âm"),
     (90,  "π/2",  "x = 0 (VTCB)", "đi theo chiều âm, tốc độ cực đại"),
+    (120, "2π/3", "x = −A/2", "đi theo chiều âm"),
     (180, "π",    "x = −A (biên âm)", "v = 0"),
+    (240, "−2π/3 (≡ 4π/3)", "x = −A/2", "đi theo chiều dương"),
     (270, "−π/2 (≡ 3π/2)", "x = 0 (VTCB)", "đi theo chiều dương, tốc độ cực đại"),
-    (300, "−π/3 (≡ 5π/3)", "x = A/2", "đi theo chiều dương"),
 ]
 
 def pos(deg):
@@ -39,6 +39,7 @@ for deg, lab, l1, l2 in STOPS:
     assert (My < cy - 1e-6) == (v < -1e-6)                     # M nửa trên <=> v < 0
     assert (My > cy + 1e-6) == (v > 1e-6)                      # M nửa dưới <=> v > 0
     if abs(x - 0.5) < 1e-9: assert "A/2" in l1
+    if abs(x + 0.5) < 1e-9: assert "−A/2" in l1
     if abs(x) < 1e-9: assert "VTCB" in l1 and "tốc độ cực đại" in l2 and abs(abs(v) - 1) < 1e-9
     if abs(abs(x) - 1) < 1e-9: assert "v = 0" in l2 and abs(v) < 1e-9
     if x == 1 or abs(x - 1) < 1e-9: assert "+A" in l1
@@ -67,7 +68,7 @@ for (deg, *_), (s, dx) in zip(STOPS, ARR):
 
 # ---- dòng thời gian
 HOLD, HOLD0, TAIL = 1.4, 1.0, 0.3
-SEG = [0.6, 0.3, 0.9, 0.9, 0.3, 0.6]             # thời gian đi tới điểm dừng kế: quay ĐỀU 100°/s
+SEG = [0.9, 0.3, 0.6, 0.6, 0.3, 0.9]             # thời gian đi tới điểm dừng kế: quay ĐỀU 100°/s
 angs = [s[0] for s in STOPS] + [360]
 for i in range(6): assert abs((angs[i+1] - angs[i]) / SEG[i] - 100) < 1e-9
 keys = [(0.0, 0)]

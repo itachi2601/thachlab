@@ -18,15 +18,12 @@ BAD = []
 CUR = {"fig": 0}
 VB = {}
 
-
 def defs(p):
     """Không còn marker tam giác: mũi tên vẽ đầu V 30° bằng chevron (thầy chốt 7/10/2026)."""
     return ""
 
-
 def seg(x1, y1, x2, y2):
     SEGS.append((CUR["fig"], x1, y1, x2, y2))
-
 
 def arrow(p, c, x1, y1, x2, y2, w=3, dash=""):
     seg(x1, y1, x2, y2)
@@ -36,17 +33,14 @@ def arrow(p, c, x1, y1, x2, y2, w=3, dash=""):
     return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{COL[c]}" stroke-width="{ww}"{d}/>'
             + chevron(x2, y2, x2 - x1, y2 - y1, COL[c], ww, L))
 
-
 def line(x1, y1, x2, y2, c="currentColor", w=2, dash="", op=1, track=True):
     if track:
         seg(x1, y1, x2, y2)
     d = f' stroke-dasharray="{dash}"' if dash else ""
     return f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{c}" stroke-width="{w}"{d} opacity="{op}"/>'
 
-
 def sub(base, s):
     return f'{base}<tspan baseline-shift="sub" font-size="14">{s}</tspan>'
-
 
 def text(x, y, s, c="currentColor", size=14, anchor="start", weight="700", italic=False):
     plain = re.sub(r"<[^>]+>", "", s).replace("&lt;", "<").replace("&gt;", ">")
@@ -56,7 +50,6 @@ def text(x, y, s, c="currentColor", size=14, anchor="start", weight="700", itali
     it = ' font-style="italic" font-family="serif"' if italic else ""
     return (f'<text x="{x:.1f}" y="{y:.1f}" fill="{c}" font-size="{size}" font-weight="{weight}" '
             f'text-anchor="{anchor}"{it}>{s}</text>')
-
 
 def person(x, ground, arm_to=None, track=True):
     """Người que đi giày trượt. Trả (svg, toạ độ vai)."""
@@ -72,16 +65,13 @@ def person(x, ground, arm_to=None, track=True):
         g += line(x, sh, arm_to[0], arm_to[1], w=2.5, track=track)
     return g, (x, sh)
 
-
 def expect(cond, msg):
     if not cond:
         BAD.append(msg)
 
-
 def angle_between(ux, uy, vx, vy):
     c = (ux * vx + uy * vy) / (math.hypot(ux, uy) * math.hypot(vx, vy))
     return math.degrees(math.acos(max(-1.0, min(1.0, c))))
-
 
 # ---------------- Hình 1: ảnh OpenStax College Physics 2e, Hình 7.2 (a, c, e) (đợt 1 + đợt 2, 28/10/2026) ----------------
 fig1 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l10-nang-luong-cong-co-hoc/hinh-cong-luc-goc.webp" '
@@ -89,8 +79,8 @@ fig1 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l10-nang-luo
         'loading="lazy" width="875" height="910">'
         '<figcaption>Hình 1. Ba tình huống về công:<br>'
         '(a) đẩy xe cắt cỏ, như Lan đẩy Hà: <em>F</em>·<em>d</em>·cosθ.<br>'
-        '(c) xách cặp đi ngang: θ = 90°, không sinh công.<br>'
-        '(e) hạ cặp xuống: <em>F</em> ngược <em>d</em>, công âm.<br>'
+        '(c) xách cặp đi ngang.<br>'
+        '(e) hạ cặp xuống.<br>'
         'Nhãn: <em>F</em>: lực.<br>'
         '<em>d</em>: độ dịch chuyển.<br>'
         'θ: góc giữa <em>F</em> và <em>d</em> (trong bài là α).<br>'
@@ -211,12 +201,10 @@ def limb(pts, w=3.2, c="currentColor"):
                 f'stroke-linecap="round" stroke-linejoin="round"/>')
     return out
 
-
 def head(x, y, r):
     seg(x - r, y - r, x + r, y + r); seg(x - r, y + r, x + r, y - r)
     return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="currentColor" fill-opacity=".12" '
             f'stroke="currentColor" stroke-width="2.4"/>')
-
 
 # em nhỏ ngồi trên ván: lưng thẳng, chân duỗi về trước, tay đặt lên gối
 b += head(165, G4 - 60, 9)
@@ -266,7 +254,6 @@ fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
             "Hình 4. Các lực lên ván: $\\vec F$ chếch lên $30^\\circ$, $\\vec P$, $\\vec N$ và $\\vec F_{ms}$ ngược hướng chuyển động. $\\vec N$ ngắn hơn $\\vec P$ đúng tỉ lệ; $\\vec F$, $\\vec F_{ms}$ không theo tỉ lệ.")
 fig4 = fig4.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-nang-luong-cong-03"', 1)
 
-
 # ---------------- Kiểm toạ độ nhãn ----------------
 def seg_hits_box(x1, y1, x2, y2, bx0, by0, bx1, by1):
     dx, dy = x2 - x1, y2 - y1
@@ -284,7 +271,6 @@ def seg_hits_box(x1, y1, x2, y2, bx0, by0, bx1, by1):
             if t0 > t1:
                 return False
     return True
-
 
 for i, (f, x0, y0, x1, y1, s) in enumerate(LABELS):
     W, H = VB[f]

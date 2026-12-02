@@ -159,7 +159,9 @@ FILES=(
   "supabase/migrations/20261130170000_cham_thuc_hanh_rubric.sql|Chấm thực hành theo rubric dùng chung (trang /giang-vien): 2 bảng mới practicum_rubrics/practicum_scores (RLS can_manage_course, SV đọc điểm đã gửi); rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới)"
   "supabase/migrations/20261130180000_ta_phan_b_thang_11.sql|Lương TA tháng 11 theo Phần B: đơn giá bậc theo giờ tích luỹ (không hạ), Tập sự phụ đạo không hệ số, thưởng tháng +50k/+100k, thưởng mốc 360h/1.080h (chỉ thay hàm ta_monthly_policy)|lúc nào cũng được, chỉ đổi 1 hàm; TRƯỚC khi chốt công T11|chạy lại hàm trong 20261030230000_ta_he_so_1_15_1_3_1_5.sql"
   "supabase/migrations/20261201120000_giong_van_thong_bao_loi.sql|Giọng văn thông báo lỗi: thay ~56 chuỗi raise exception xưng em/bạn/thầy trong hàm public đang chạy (đọc pg_get_functiondef, replace, create or replace); rollback perf/rollback/20261201120000_giong_van_thong_bao_loi.down.sql|lúc nào cũng được (chỉ thay hàm, không quét bảng)"
+  "supabase/migrations/20261202150000_ta_ban_giao_buoi.sql|Bàn giao buổi trợ giảng: RPC ta_handover_feed (GV xem mọi lớp, TA chỉ khối mình) + trigger gửi thông báo cho TA buổi cùng khối diễn ra sau trong tuần khi phiếu lên lớp được nộp; chỉ tạo hàm/trigger mới, rollback cuối file|lúc nào cũng được (không quét bảng)"
 )
+# ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
 # ĐÃ CHẠY 28/11/2026 09:54: 20261128100000_cnc_grades_giang_vien_ghi
 # ĐÃ CHẠY 27/11/2026: 20261127200000_abet_thu_du_lieu_pi

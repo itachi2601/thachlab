@@ -54,7 +54,7 @@ b += text(xf + 10, yf + 8, "F", GRN, 16, "start", "700")
 b += dot(ox, oy, 4)
 b += text(ox - 6, oy + 18, "O", "currentColor", 14, "end", "600")
 fig1 = wrap("0 0 440 220", "Quy tắc hình bình hành: hai lực F1, F2 hợp nhau góc alpha, đường chéo là hợp lực F",
-            b, "Hình 1. Quy tắc hình bình hành: đường chéo xuất phát từ O (xanh lá) là hợp lực <em>F</em>; α là góc giữa hai lực.")
+            b, "Hình 1. Hợp lực <em>F</em> (xanh lá) là đường chéo xuất phát từ O.")
 
 # ---- Hình 2: ảnh OpenStax College Physics 2e Hình 3.25 (đợt 2, 28/10/2026): thay SVG phân tích lực kéo xe, xem nguon.md
 fig2 = (
@@ -185,7 +185,7 @@ def sim_keo():
     h += '<p class="tl-label">🎛️ Mô phỏng: hai dây kéo xe (nhìn từ trên xuống)</p>\n'
     h += _chips("Góc giữa hai dây", "k", (0, 60, 90, 120, 180), 0)
     h += "\n".join(parts) + "\n"
-    h += '<p><strong>Quy tắc hình bình hành:</strong> lấy <span class="lg-F">F₁</span>, <span class="lg-B">F₂</span> làm hai cạnh; <strong class="lg-N">đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>\n</div>\n'
+    h += '<p><strong class="lg-N">Đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>\n</div>\n'
     return h
 
 def sim_doc():
@@ -273,7 +273,7 @@ def sim_doc():
 # ---- Ảnh OpenStax College Physics 2e (28/10/2026): thay SVG vẽ lại bằng ảnh sách, xem nguon.md
 fig3 = (
         '<figure class="fig"><img src="/assets/openstax/l10-tong-hop-phan-tich-luc/hinh-mat-phang-nghieng.webp" alt="Vật trên mặt phẳng nghiêng góc theta: trọng lực w hướng thẳng xuống tách thành w song song dốc bằng w sin theta và w vuông góc dốc bằng w cos theta" loading="lazy" width="798" height="323">'
-        '<figcaption>Hình 3. Tách trọng lực trên dốc:<br>w∥ = w sin θ: dọc dốc.<br>w⊥ = w cos θ: ép vào dốc.<br>Sách ghi w, θ; bài này ghi <em>P</em>, α.<br><small>Hình: OpenStax, College Physics 2e, Hình 4.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
+        '<figcaption>Hình 3. Tách trọng lực trên dốc. Sách ghi w, θ; bài này ghi <em>P</em>, α.<br><small>Hình: OpenStax, College Physics 2e, Hình 4.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
 
 h = open("theory.src.html", encoding="utf8").read()
 assert "<!--SIMKEO-->" in h and "<!--SIMDOC-->" in h

@@ -141,7 +141,7 @@ b += text(16, 34, "ảnh ảo A'B'", BLUE, 17, "start", "700")
 b += text(16, 56, "(nét đứt)", BLUE, 17, "start", "600")
 b += text(300, 34, "mắt ở phía", "currentColor", 17, "start", "600") + text(300, 56, "này →", "currentColor", 17, "start", "600")
 fig2 = wrap("0 0 420 320", "Vật AB nằm trong khoảng tiêu cự của kính lúp; tia song song trục chính ló qua F', tia qua O đi thẳng; kéo dài ngược hai tia ló gặp nhau tại B', ảnh ảo A'B' cùng chiều, lớn hơn vật", b,
-            "Hình 2. Vật AB trong khoảng tiêu cự. Hai tia ló loe ra; đường kéo dài ngược (nét đứt xanh) gặp nhau ở B'. Ảnh A'B' là ảnh ảo, cùng chiều, lớn hơn vật.")
+            "Hình 2. Vật AB trong khoảng tiêu cự: ảnh ảo A'B' (nét đứt xanh), cùng chiều, lớn hơn vật.")
 
 # ---------- Hình 3: ba trường hợp của bài mẫu 1 (f = 10 cm; d = 30, 15, 6 cm). Hình nằm trong <details> (~290 px) → chữ 20.
 F3, H_NEN = 10, 6

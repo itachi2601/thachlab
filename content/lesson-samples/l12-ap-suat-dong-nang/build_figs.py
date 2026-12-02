@@ -66,7 +66,7 @@ b += dot(340, 142, 4, BLUE) + arrow("f1", "b", 334, 144, 304, 152, 2.4)
 b += text(315, 188, "bay nhanh, va chạm dày", BLUE, 14, "middle", "600")
 fig1 = wrap("0 0 420 204",
             "Hai trạng thái của quả bóng bàn: khí nguội thì phân tử đập thưa và nhẹ, khí nóng thì phân tử đập dày và mạnh nên đẩy vỏ bóng phồng ra",
-            b, "Hình 1. Khí nguội: phân tử đập thưa nên vỏ bẹp. Khí nóng: phân tử bay nhanh hơn, đập dày và mạnh hơn nên đẩy vỏ phồng lại.",
+            b, "Hình 1. Khí nguội: phân tử đập thưa, vỏ bẹp.<br>Khí nóng: phân tử bay nhanh, đập dày và mạnh, vỏ phồng.",
             exp="tn-l12-apsuatdongnang-03")
 
 # ------------------------------------------------- Hình 2: một phân tử va chạm vào thành
@@ -139,7 +139,7 @@ b += text(66, 84, "gấp đôi T thì gấp đôi động năng", ORG, 11, "star
 b += text(60, 234, "Mọi chất khí đều nằm trên cùng một đường — chỉ phụ thuộc T.", "currentColor", 11, "start", "600")
 fig4 = wrap("0 0 420 244",
             "Đồ thị động năng tịnh tiến trung bình theo nhiệt độ tuyệt đối là đường thẳng qua gốc toạ độ, dùng chung cho mọi chất khí",
-            b, "Hình 4. Động năng trung bình tỉ lệ thuận với nhiệt độ tuyệt đối: đường thẳng qua gốc, dùng chung cho mọi chất khí.")
+            b, "Hình 4. Động năng trung bình theo T (K): đường thẳng qua gốc, chung cho mọi khí.")
 
 
 # ------------------------------------------------- Hình 5: ảnh OpenStax Hình 13.25 (đợt 2, 27/10/2026)
