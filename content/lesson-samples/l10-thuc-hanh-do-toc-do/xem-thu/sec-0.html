@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-thuc-hanh-do-toc-do-47c8b7/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -873,7 +899,7 @@ html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: 
 .bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
 .bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
 .bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
-.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(42svh - 96px - var(--cc-tim, 40px)); }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
 .bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
 .bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 .bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
@@ -886,10 +912,10 @@ html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: 
   /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
   .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
   .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
-  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(42svh - 96px); }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
   .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
 }
-.cc-fig { display: block; width: 100%; height: calc(42svh - 96px); min-height: 150px; max-height: 340px; }
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
 .cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
 .cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
 .cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
@@ -1200,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1223,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1594,8 +1629,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .cc-dong-nut:disabled { opacity: .55; cursor: default; }
 .cc-sticky .cc-dong { margin-top: 2px; }
 .cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
-.cc-sticky:has(.cc-dong) .cc-fig { height: calc(42svh - 136px); }
-.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(42svh - 136px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
 
 /* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
 .shcn-prose { font-size: 1.0625rem; }
@@ -1621,6 +1656,103 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .shcn-prose ol li { margin: 0.5rem 0; }
 .shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
 
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1629,16 +1761,446 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Dùng được <strong>đồng hồ đo thời gian hiện số</strong> và cổng quang điện: chọn đúng MODE cho từng phép đo.</li>
-<li>Thiết kế và làm được hai phương án đo <strong>tốc độ trung bình và tốc độ tức thời</strong> của viên bi trên máng nghiêng.</li>
-<li>Xử lý bảng số liệu và viết <strong>kết quả có sai số</strong> vào báo cáo thực hành.</li>
+<li>Dùng <strong>đồng hồ hiện số</strong> và cổng quang điện, chọn đúng MODE.</li>
+<li>Đo <strong>tốc độ trung bình và tốc độ tức thời</strong> của viên bi trên máng nghiêng.</li>
+<li>Viết <strong>kết quả có sai số</strong> vào báo cáo thực hành.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>5 câu ở mục Trả bài</strong> mà không mở sách. Đọc khoảng 18 phút.</p>
+<p>Cuối bài, em phải tự trả lời được <strong>5 câu nhớ lại</strong> (ô Chốt mục và Trả bài) mà không mở sách. Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~32 phút.</p>
+</div>
+
+<h3 data-tap="1.2-3">I. Mở bài: chưa đầy một giây</h3>
+
+<p>Thả viên bi thép từ đỉnh một máng nghiêng, bi lăn qua đoạn $0{,}500\ \text{m}$ hết chưa đầy $1\ \text{s}$. Một bạn cầm đồng hồ bấm giây, định bấm lúc bi vào đoạn đo và bấm lần nữa lúc bi ra. Tay người bấm thường lệch cỡ $0{,}1$ đến $0{,}2\ \text{s}$ mỗi lần đo.</p>
+
+<div class="tl-box tl-box--think tl-note">
+<p class="tl-label">🤔 Dự đoán trước khi học</p>
+<p>Bấm tay để đo đoạn này thì kết quả tin được tới đâu?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q1" id="tl51-q1a"><label for="tl51-q1a" class="tl-opt tl-no">A. Tin được: đồng hồ hiện tới $0{,}01\ \text{s}$ nên kết quả chính xác tới phần trăm giây</label>
+<input type="radio" name="tl51-q1" id="tl51-q1b"><label for="tl51-q1b" class="tl-opt tl-no">B. Tin được nếu bấm thật tập trung: quen tay rồi thì không còn lệch nữa</label>
+<input type="radio" name="tl51-q1" id="tl51-q1c" checked><label for="tl51-q1c" class="tl-opt tl-ok">C. Khó tin: lệch $0{,}2\ \text{s}$ trên chưa đầy $1\ \text{s}$ là sai hơn $20\ \%$, phải để máy tự bấm</label>
+<input type="radio" name="tl51-q1" id="tl51-q1d"><label for="tl51-q1d" class="tl-opt tl-no">D. Không đo được: bi lăn nhanh dần nên trên đoạn này không có tốc độ xác định</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Chính xác.</strong> Thời gian cần đo quá ngắn so với độ lệch của tay người. Bài thực hành này thay người bấm bằng <strong>cổng quang điện</strong>: bi chắn tia sáng thì đồng hồ tự chạy, tự dừng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A: số chữ số trên màn hình là của đồng hồ, còn độ lệch là của tay người bấm. B: tập trung mấy thì phản xạ vẫn trễ hoặc sớm ngẫu nhiên. D: bi nhanh dần vẫn có tốc độ trung bình trên cả đoạn và tốc độ tức thời tại từng điểm; bài này đo cả hai.</p></div>
+</div>
+</div>
+
+<h3 data-tap="1.4">II. Kiến thức: dụng cụ và hai phương án đo</h3>
+
+<h4 data-tap="1.4">1. Đồng hồ hiện số và cổng quang điện</h4>
+
+<p><strong>🔑 Cổng quang: công tắc · MODE: chọn cách đếm · RESET: về 0</strong></p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 420 222" role="img" aria-label="Bên trái là cổng quang điện hình chữ U úp, giữa hai trụ có tia hồng ngoại nét đứt màu đỏ; bên phải là đồng hồ đo thời gian hiện số có màn hình 0,000, nút RESET, núm MODE và hai ổ cắm A, B; dây nối cổng quang vào ổ A"><defs></defs><text x="90.0" y="30.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Cổng quang điện</text><path d="M50,150 L50,56 L130,56 L130,150" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><line x1="56.0" y1="112.0" x2="124.0" y2="112.0" stroke="#f87171" stroke-width="2.5" stroke-dasharray="6 5" opacity="1"/><circle cx="56.0" cy="112.0" r="4" fill="#f87171"/><circle cx="124.0" cy="112.0" r="4" fill="#f87171"/><text x="90.0" y="136.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">tia sáng</text><line x1="30.0" y1="152.0" x2="150.0" y2="152.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="305.0" y="30.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Đồng hồ hiện số</text><rect x="212" y="50" width="190" height="126" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="226" y="62" width="100" height="38" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="276.0" y="89.0" fill="#34d399" font-size="22" font-weight="700" text-anchor="middle">0,000</text><circle cx="366" cy="78" r="11" fill="none" stroke="currentColor" stroke-width="2"/><text x="366.0" y="110.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">RESET</text><circle cx="250" cy="130" r="15" fill="none" stroke="currentColor" stroke-width="2"/><line x1="250.0" y1="130.0" x2="259.0" y2="120.0" stroke="#fb923c" stroke-width="3" opacity="1"/><text x="250.0" y="164.0" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">MODE</text><circle cx="330" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="2"/><text x="330.0" y="136.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">A</text><circle cx="372" cy="150" r="7" fill="none" stroke="currentColor" stroke-width="2"/><text x="372.0" y="136.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">B</text><path d="M130,70 C175,70 170,205 250,200 C310,196 330,190 330,157" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/><text x="170.0" y="214.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">dây nối vào ổ A</text></svg><figcaption>Hình 1. Cổng quang điện và đồng hồ đo thời gian hiện số.</figcaption></figure>
+
+<ul>
+<li><strong>Cổng quang điện:</strong> một bên phát tia hồng ngoại, một bên thu. Vật chắn tia thì cổng báo cho đồng hồ, như một công tắc không cần tay.</li>
+<li><strong>Đồng hồ đo thời gian hiện số:</strong> hai ổ cắm A, B cho hai cổng quang; thang $9{,}999\ \text{s}$ chia tới $0{,}001\ \text{s}$.</li>
+<li><strong>Nút RESET:</strong> đưa số chỉ về $0{,}000$ trước mỗi lần đo.</li>
+</ul>
+
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>MODE</th><th>Đồng hồ đếm khoảng thời gian nào</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>A ↔ B</strong></td><td>Từ lúc vật chắn cổng A tới lúc vật chắn cổng B</td></tr>
+<tr><td><strong>A</strong> hoặc <strong>B</strong></td><td>Trong lúc vật đang chắn cổng nối với ổ đó</td></tr>
+<tr><td><strong>A + B</strong></td><td>Tổng thời gian vật chắn cổng A và chắn cổng B</td></tr>
+
+</tbody>
+</table>
+</div>
+
+<div class="tl-box tl-note tl-mo-phong" data-mo-phong="dong-ho-hien-so">
+<p class="tl-label">🧪 Tự làm: thả bi qua hai cổng quang, thử từng MODE</p>
+<p><strong>Nhìn vào:</strong> cùng một lần lăn, bốn MODE cho bốn số khác nhau. Dự đoán MODE nào cho số lớn nhất rồi mới thả.</p>
+<p><small>Mô phỏng chưa hiện thì tải lại trang.</small></p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 1.</strong> Cổng E nối ổ A, cổng F nối ổ B. Muốn biết viên bi đi từ E tới F hết bao lâu, vặn núm MODE về vị trí nào?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q2" id="tl51-q2a"><label for="tl51-q2a" class="tl-opt tl-no">A. MODE A</label>
+<input type="radio" name="tl51-q2" id="tl51-q2b" checked><label for="tl51-q2b" class="tl-opt tl-ok">B. MODE A ↔ B</label>
+<input type="radio" name="tl51-q2" id="tl51-q2c"><label for="tl51-q2c" class="tl-opt tl-no">C. MODE A + B</label>
+<input type="radio" name="tl51-q2" id="tl51-q2d"><label for="tl51-q2d" class="tl-opt tl-no">D. MODE T</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> A ↔ B bắt đầu đếm khi bi chắn cổng nối ổ A và dừng khi bi chắn cổng nối ổ B: đúng thời gian đi hết đoạn EF.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> MODE A chỉ đếm lúc bi đang che tia của cổng E. A + B cộng hai khoảng che tia ở E và F, không tính quãng giữa. T dùng cho vật dao động.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Cổng quang điện làm việc gì? MODE A ↔ B và MODE B đếm khoảng thời gian nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Vật chắn tia hồng ngoại thì cổng báo cho đồng hồ, như công tắc không cần tay · chia tới $0{,}001$ s, RESET về $0{,}000$.</li>
+<li>MODE A ↔ B: từ lúc chắn cổng A tới lúc chắn cổng B.</li>
+<li>MODE A hoặc B: thời gian vật chắn tia của một cổng.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.1-2">2. Phương án 1: đo tốc độ trung bình</h4>
+
+<p><strong>🔑 Hai cổng E, F · $s = EF$ · MODE A ↔ B · $v = s/t$</strong></p>
+
+<figure class="fig" data-tl="1" data-exp="tn-l10-do-toc-do-01"><svg viewBox="0 0 420 214" role="img" aria-label="Máng nghiêng dốc từ trái xuống phải; ở đỉnh máng có nam châm điện giữ viên bi thép; dọc máng có hai cổng quang E ở trên và F ở dưới, chấm đỏ ở mỗi cổng là tia sáng; mũi tên hai đầu màu xanh lá dọc máng chỉ quãng đường s bằng EF; mũi tên cam chỉ chiều bi lăn"><defs></defs><line x1="40.0" y1="70.0" x2="390.0" y2="180.0" stroke="currentColor" stroke-width="4" opacity="1"/><line x1="40.0" y1="70.0" x2="40.0" y2="190.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="30.0" y1="190.0" x2="400.0" y2="190.0" stroke="currentColor" stroke-width="2" opacity="1"/><circle cx="64.0" cy="67.1" r="9" fill="#fb923c"/><rect x="40.8" y="52.0" width="14" height="20" fill="none" stroke="currentColor" stroke-width="2" transform="rotate(17.4 47.8 62.0)"/><text x="16.0" y="34.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Nam châm điện</text><line x1="89.6" y1="85.6" x2="101.6" y2="47.4" stroke="#38bdf8" stroke-width="4" opacity="1"/><circle cx="92.6" cy="76.1" r="3.5" fill="#f87171"/><text x="106.9" y="68.8" fill="#38bdf8" font-size="16" font-weight="700" text-anchor="start">E</text><line x1="232.7" y1="130.6" x2="244.7" y2="92.4" stroke="#38bdf8" stroke-width="4" opacity="1"/><circle cx="235.7" cy="121.0" r="3.5" fill="#f87171"/><text x="250.0" y="113.8" fill="#38bdf8" font-size="16" font-weight="700" text-anchor="start">F</text><line x1="156.4" y1="123.3" x2="86.2" y2="101.3" stroke="#34d399" stroke-width="2.5"/><path d="M92.2,109.0 L84.8,100.9 L95.5,98.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="156.4" y1="123.3" x2="226.5" y2="145.4" stroke="#34d399" stroke-width="2.5"/><path d="M220.5,137.7 L227.9,145.8 L217.2,148.2" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="138.4" y="153.3" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">s = EF</text><line x1="149.3" y1="79.2" x2="200.3" y2="95.2" stroke="#fb923c" stroke-width="2.5"/><path d="M194.3,87.6 L201.7,95.7 L191.0,98.1" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></svg><figcaption>Hình 2. Bố trí thí nghiệm đo tốc độ trung bình.<br>Cổng E nối ổ A, cổng F nối ổ B của đồng hồ.<br>Chấm đỏ: tia sáng của cổng, đi ngang tâm viên bi.</figcaption></figure>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Tốc độ trung bình trên đoạn EF</p>
+<p>$$v_{\text{tb}} = \dfrac{s}{t}$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$v_{\text{tb}}$</span><span>tốc độ trung bình trên EF (m/s)</span></li>
+<li><span class="tl-sym">$s$</span><span>khoảng cách hai cổng, đọc trên thước của máng (m)</span></li>
+<li><span class="tl-sym">$t$</span><span>thời gian đi từ E tới F, MODE A ↔ B (s)</span></li>
+</ul>
+</div>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-do-toc-do-01">
+<p class="tl-label">🔬 Thí nghiệm 1: viên bi qua hai cổng quang</p>
+<details class="tl-details tl-more">
+<summary>Dụng cụ, cách làm và kết quả</summary>
+<p><strong>Dụng cụ:</strong> (1) máng nghiêng có thước chia mm · (2) nam châm điện và công tắc · (3) viên bi thép · (4) hai cổng quang E, F · (5) đồng hồ hiện số.</p>
+<ol class="tl-steps">
+<li><strong>Làm:</strong> đặt E, F cách nhau $s = 0{,}500\ \text{m}$; nối E vào ổ A, F vào ổ B; chọn MODE A ↔ B. Nam châm điện giữ bi ở đỉnh máng. Bấm RESET rồi ngắt công tắc cho bi lăn. Lặp 3 lần.</li>
+<li><strong>Quan sát:</strong> ghi ba số chỉ của đồng hồ rồi so chúng với nhau (bảng dưới, số liệu minh hoạ).</li>
+<li><strong>Rút ra:</strong> $v_{\text{tb}} = \dfrac{0{,}500}{0{,}837} \approx 0{,}597\ \text{m/s}$.</li>
+</ol>
+</details>
+<p>Nam châm điện giúp lần nào bi cũng rời từ <strong>cùng một chỗ</strong>, không có tốc độ đầu.</p>
+</div>
+<!--video:tn-l10-do-toc-do-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-do-toc-do-01&quot;,&quot;ten&quot;:&quot;Ba lần thả bi qua hai cổng quang E, F&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-01-20261127.mp4&quot;,&quot;tong_giay&quot;:49.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Nam châm điện thả bi từ cùng một chỗ, hai cổng quang tự bấm giờ thay tay người.&quot;,&quot;kiem&quot;:&quot;Ba lần đo khớp nhau tới đâu?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:2.9,&quot;chu&quot;:&quot;Ba số chỉ của đồng hồ lệch nhau cỡ nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.5,&quot;chu&quot;:&quot;Máng nghiêng có thước chia mm, nam châm điện, hai cổng E, F cách 0,500 m; đồng hồ MODE A ↔ B.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.3,&quot;chu&quot;:&quot;Ba số chỉ: 0,835; 0,838; 0,837 s.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:21.4,&quot;chu&quot;:&quot;t trung bình 0,837 s, v_tb = 0,500 m : 0,837 s ≈ 0,597 m/s; thước mm: Δs = 0,0005 m.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:31.8,&quot;chu&quot;:&quot;0,597 m/s là tốc độ trung bình cả đoạn EF; tốc độ tại F phải đo cách khác.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.95,&quot;cau_hoi&quot;:&quot;Thả bi 3 lần bằng nam châm điện, đồng hồ đo thời gian bi đi từ E tới F. Ba số chỉ lệch nhau cỡ nào?&quot;,&quot;chon&quot;:[&quot;A. Trùng nhau tới từng phần nghìn giây&quot;,&quot;B. Lệch nhau vài phần nghìn giây&quot;,&quot;C. Lệch nhau vài phần mười giây&quot;,&quot;D. Lệch nhau khoảng 1 s&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;0,835; 0,838; 0,837 s: cả ba nằm trong 0,003 s. Nam châm thả bi cùng một chỗ, cổng quang tự bấm giờ nên các lần gần như lặp lại.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem đoạn kế: ba số không trùng hẳn nhau nhưng chỉ lệch vài phần nghìn giây, vì không còn tay người bấm.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:45,&quot;cau_hoi&quot;:&quot;Dời cổng F lại gần để s = 0,250 m, vẫn đọc trên thước chia mm. Sai số tỉ đối δs của phép đo s bằng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 0,05 %&quot;,&quot;B. 0,10 %&quot;,&quot;C. 0,20 %&quot;,&quot;D. 0,50 %&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;0,05 % là lấy s dài gấp đôi chứ không phải ngắn đi một nửa.&quot;,&quot;0,10 % là của s = 0,500 m; s ngắn đi thì nửa vạch chiếm phần lớn hơn.&quot;,&quot;Δs vẫn là nửa vạch 0,0005 m, nên δs = 0,0005 : 0,250 = 0,20 %, gấp đôi khi s = 0,500 m.&quot;,&quot;0,50 % ứng với Δs = 0,00125 m, lớn hơn nửa vạch mm.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-01-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Ba lần thả bi qua hai cổng quang E, F</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-01-20261127.webp" controls preload="none" playsinline title="Ba lần thả bi qua hai cổng quang E, F" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Ba lần đo khớp nhau tới đâu?</p>
+</div>
+
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Lần</th><th>$t$ (s)</th><th>$|t - \bar t|$ (s)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,835</td><td>0,002</td></tr>
+<tr><td>2</td><td>0,838</td><td>0,001</td></tr>
+<tr><td>3</td><td>0,837</td><td>0,000</td></tr>
+<tr><td><strong>Trung bình</strong></td><td><strong>0,837</strong></td><td><strong>0,001</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 2.</strong> Về Thí nghiệm 1, phát biểu nào sau đây SAI?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q3" id="tl51-q3a"><label for="tl51-q3a" class="tl-opt tl-no">A. Ba số đo lệch nhau ít hơn nhiều so với bấm đồng hồ bằng tay</label>
+<input type="radio" name="tl51-q3" id="tl51-q3b"><label for="tl51-q3b" class="tl-opt tl-no">B. Nam châm điện giúp lần nào bi cũng lăn từ cùng một vị trí</label>
+<input type="radio" name="tl51-q3" id="tl51-q3c"><label for="tl51-q3c" class="tl-opt tl-no">C. Dời cổng F ra xa cổng E hơn thì số chỉ của đồng hồ lớn hơn</label>
+<input type="radio" name="tl51-q3" id="tl51-q3d" checked><label for="tl51-q3d" class="tl-opt tl-ok">D. Kết quả $s/t$ là tốc độ của viên bi đúng lúc nó đi qua cổng F</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng, D là câu sai.</strong> $s/t$ là tốc độ trung bình trên cả đoạn EF. Bi lăn nhanh dần nên lúc qua F nó nhanh hơn con số này.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng, phát biểu em chọn là đúng.</strong> A: cổng quang không có độ trễ phản xạ. B: đó là lí do dùng nam châm điện. C: quãng đường dài hơn thì bi đi lâu hơn. Câu sai là D: $s/t$ chỉ là tốc độ trung bình trên EF.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đo tốc độ trung bình của viên bi: cần đo gì, bằng dụng cụ nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1–2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Cổng E nối ổ A, F nối ổ B, MODE A ↔ B · $s = EF$ đọc trên thước của máng · $v_{\text{tb}} = s/t$.</li>
+<li>Nam châm điện: lần nào bi cũng rời từ cùng một chỗ, tốc độ đầu bằng 0.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1-2">3. Phương án 2: đo tốc độ tức thời</h4>
+
+<p><strong>🔑 Một cổng · MODE B · $v = d/t$ · $d$ đo bằng thước kẹp</strong></p>
+
+<ul>
+<li>Từ lúc mép trước chạm tia tới lúc mép sau rời tia, bi đi được đúng <strong>một đường kính</strong> $d$.</li>
+<li>$d$ chỉ cỡ $2\ \text{cm}$, tốc độ chưa kịp đổi: coi $d/t$ là tốc độ tức thời tại cổng.</li>
+</ul>
+
+<figure class="fig" data-tl="1" data-exp="tn-l10-do-toc-do-02"><svg viewBox="0 0 420 256" role="img" aria-label="Hai hàng hình. Hàng trên: tia sáng là chấm đỏ nằm ngang tâm viên bi; vòng tròn nét đứt là viên bi lúc bắt đầu chắn tia, vòng tròn nét liền là lúc hết chắn; hai tâm cách nhau đúng một đường kính d bằng 20 mm. Hàng dưới: tia sáng lệch lên trên tâm 6 mm; hai vị trí của bi chỉ cách nhau 16 mm"><defs></defs><circle cx="170.0" cy="72" r="30" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5"/><circle cx="230.0" cy="72" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="170.0" cy="72.0" r="2.5" fill="currentColor"/><circle cx="230.0" cy="72.0" r="2.5" fill="currentColor"/><circle cx="200.0" cy="72.0" r="5" fill="#f87171"/><line x1="200.0" y1="114.0" x2="171.5" y2="114.0" stroke="#34d399" stroke-width="2.5"/><path d="M177.8,118.5 L170.0,114.0 L177.8,109.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="114.0" x2="228.5" y2="114.0" stroke="#34d399" stroke-width="2.5"/><path d="M222.2,109.5 L230.0,114.0 L222.2,118.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="200.0" y="133.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">d = 20 mm</text><text x="286.0" y="68.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Tia qua tâm:</text><text x="286.0" y="88.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">bi đi được d</text><circle cx="176.0" cy="190" r="30" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5"/><circle cx="224.0" cy="190" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="176.0" cy="190.0" r="2.5" fill="currentColor"/><circle cx="224.0" cy="190.0" r="2.5" fill="currentColor"/><circle cx="200.0" cy="172.0" r="5" fill="#f87171"/><line x1="200.0" y1="232.0" x2="177.5" y2="232.0" stroke="#34d399" stroke-width="2.5"/><path d="M183.8,236.5 L176.0,232.0 L183.8,227.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="232.0" x2="222.5" y2="232.0" stroke="#34d399" stroke-width="2.5"/><path d="M216.2,227.5 L224.0,232.0 L216.2,236.5" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="200.0" y="251.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">16 mm</text><text x="286.0" y="186.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Tia lệch tâm:</text><text x="286.0" y="206.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">bi chỉ đi 16 mm</text><text x="200.0" y="24.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">tia sáng</text></svg><figcaption>Hình 3. Viên bi chắn tia sáng (tia vuông góc với trang giấy).<br>Nét đứt: lúc bắt đầu chắn. Nét liền: lúc hết chắn.<br>Tia lệch tâm thì quãng đường chắn tia ngắn hơn $d$.</figcaption></figure>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Tốc độ tức thời tại cổng quang</p>
+<p>$$v = \dfrac{d}{t}$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$v$</span><span>tốc độ của bi khi qua cổng (m/s)</span></li>
+<li><span class="tl-sym">$d$</span><span>đường kính viên bi, đo bằng thước kẹp (m)</span></li>
+<li><span class="tl-sym">$t$</span><span>thời gian bi chắn tia, MODE A hoặc B (s)</span></li>
+</ul>
+</div>
+
+<div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-do-toc-do-02">
+<p class="tl-label">🔬 Thí nghiệm 2: viên bi chắn một cổng quang</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và kết quả</summary>
+<ol class="tl-steps">
+<li><strong>Làm:</strong> đo đường kính bi bằng thước kẹp: $d = 20{,}0\ \text{mm}$. Giữ cổng F của Thí nghiệm 1, chuyển sang MODE B. Chỉnh cho tia sáng đi ngang tâm bi. Thả bi, lặp 3 lần.</li>
+<li><strong>Quan sát:</strong> số chỉ chỉ vài phần trăm giây (bảng dưới, số liệu minh hoạ).</li>
+<li><strong>Rút ra:</strong> $v_F = \dfrac{0{,}0200}{0{,}024} \approx 0{,}83\ \text{m/s}$, lớn hơn tốc độ trung bình $0{,}597\ \text{m/s}$ trên EF.</li>
+</ol>
+<p>Chưa nói được tốc độ ở điểm khác trên máng: muốn biết tại đâu phải dời cổng tới đó.</p>
+</details>
+</div>
+<!--video:tn-l10-do-toc-do-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-do-toc-do-02&quot;,&quot;ten&quot;:&quot;Tia sáng ở đâu trên viên bi?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-02-20261127.mp4&quot;,&quot;tong_giay&quot;:48.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Một cổng quang đo thời gian bi che tia sáng; tốc độ tính bằng v = d/t với d = 20,0 mm.&quot;,&quot;kiem&quot;:&quot;Độ cao tia sáng ảnh hưởng gì tới d/t?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:2.9,&quot;chu&quot;:&quot;Tia cao hơn tâm 6 mm: bi che tia trên đoạn dài bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.5,&quot;chu&quot;:&quot;Một cổng F, MODE B; bi d = 20,0 mm đo bằng thước kẹp; chiếu chậm 40 lần.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:22.8,&quot;chu&quot;:&quot;Lệch 6 mm: bi che tia 16 mm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26,&quot;chu&quot;:&quot;t ngắn lại, vẫn chia d = 20,0 mm: d/t lớn hơn thật.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:30.1,&quot;chu&quot;:&quot;Một cổng chỉ cho tốc độ tại F; chỗ khác phải dời cổng tới đó.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.95,&quot;cau_hoi&quot;:&quot;Tia sáng của cổng F đi cao hơn tâm viên bi 6 mm (bi đường kính 20,0 mm). Bi che tia trên một đoạn dài thế nào?&quot;,&quot;chon&quot;:[&quot;A. Đúng 20 mm, bằng đường kính&quot;,&quot;B. Dài hơn 20 mm&quot;,&quot;C. Ngắn hơn 20 mm&quot;,&quot;D. Chỉ dài 6 mm&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Tia cắt bi ở trên tâm nên đoạn bị che là một dây cung, ngắn hơn đường kính: nửa dây cung 8 mm (tam giác 6–8–10), cả dây 16 mm.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem đoạn kế: chỉ khi tia qua tâm bi mới che đủ 20 mm; tia càng xa tâm, đoạn che càng ngắn.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.4,&quot;cau_hoi&quot;:&quot;Tia sáng đi cao hơn tâm bi 8 mm (bi đường kính 20,0 mm). Bi che tia trên đoạn dài bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 16 mm&quot;,&quot;B. 14 mm&quot;,&quot;C. 12 mm&quot;,&quot;D. 6 mm&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;16 mm là đoạn che khi tia cao hơn tâm 6 mm; tia cao hơn thì đoạn che còn ngắn hơn.&quot;,&quot;14 mm là đoán giữa chừng, chưa tính theo tam giác vuông bán kính 10 mm.&quot;,&quot;Theo mô hình: nửa đoạn che = √(10² − 8²) = 6 mm, nên cả đoạn 12 mm.&quot;,&quot;6 mm mới là một nửa đoạn che; bi che tia cả hai phía của điểm giữa.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-02-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Tia sáng ở đâu trên viên bi?</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-do-toc-do-02-20261127.webp" controls preload="none" playsinline title="Tia sáng ở đâu trên viên bi?" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Độ cao tia sáng ảnh hưởng gì tới d/t?</p>
+</div>
+
+<div class="table-scroll">
+<table class="tl-table">
+<thead>
+<tr><th>Lần</th><th>$t$ (s)</th><th>$|t - \bar t|$ (s)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,024</td><td>0,000</td></tr>
+<tr><td>2</td><td>0,023</td><td>0,001</td></tr>
+<tr><td>3</td><td>0,024</td><td>0,000</td></tr>
+<tr><td><strong>Trung bình</strong></td><td><strong>0,024</strong></td><td><strong>0,000</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đo tốc độ tức thời của viên bi: cần đo gì, bằng dụng cụ nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1–3·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Bi chắn tia trên đúng đường kính $d$, đo bằng thước kẹp · $v = d/t$, MODE A hoặc B.</li>
+<li>$d$ chỉ cỡ 2 cm nên coi là tốc độ tức thời tại cổng.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="4.1-3">4. Từ bảng số tới báo cáo</h4>
+
+<p><strong>🔑 $\bar t$ · $\Delta t$ = lệch trung bình + dụng cụ · chia thì cộng phần trăm</strong></p>
+
+<ul>
+<li><strong>Sai số dụng cụ:</strong> đồng hồ hiện số lấy một độ chia ($0{,}001\ \text{s}$); thước có vạch lấy nửa độ chia. Đo một lần ($s$, $d$) thì sai số tuyệt đối bằng sai số dụng cụ.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Sai số của phép đo tốc độ</p>
+<p>$$\Delta t = \overline{\Delta t} + \Delta t_{\text{dc}}$$</p>
+<p class="tl-fx-cond">Thương hai đại lượng: chia thì cộng phần trăm</p>
+<p>$$\delta v = \delta s + \delta t = \dfrac{\Delta s}{s} + \dfrac{\Delta t}{\bar t}$$</p>
+<p class="tl-fx-cond">Kết quả ghi vào báo cáo</p>
+<p>$$v = \bar v \pm \Delta v, \quad \Delta v = \bar v \cdot \delta v$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$\overline{\Delta t}$</span><span>trung bình các độ lệch $|t_i - \bar t|$ (s)</span></li>
+<li><span class="tl-sym">$\Delta t_{\text{dc}}$</span><span>sai số dụng cụ của đồng hồ (s)</span></li>
+<li><span class="tl-sym">$\delta s$, $\delta t$, $\delta v$</span><span>sai số tỉ đối (đổi ra phần trăm)</span></li>
+<li><span class="tl-sym">$\bar v$, $\Delta v$</span><span>giá trị trung bình và sai số tuyệt đối của $v$ (m/s)</span></li>
+</ul>
+</div>
+
+<details class="tl-details tl-more">
+<summary>📊 Đọc bảng Thí nghiệm 1: viết kết quả tốc độ trung bình (tự tính trước, rồi bấm xem)</summary>
+<ul>
+<li>$\bar t = 0{,}837\ \text{s}$; $\Delta t = 0{,}001 + 0{,}001 = 0{,}002\ \text{s}$, nên $\delta t = \dfrac{0{,}002}{0{,}837} \approx 0{,}24\ \%$.</li>
+<li>Thước mm: $\delta s = \dfrac{0{,}0005}{0{,}500} = 0{,}10\ \%$.</li>
+<li>$\delta v = 0{,}10 + 0{,}24 = 0{,}34\ \%$, nên $\Delta v = 0{,}597 \cdot 0{,}0034 \approx 0{,}002\ \text{m/s}$.</li>
+<li><strong>Kết quả:</strong> $v_{\text{tb}} = 0{,}597 \pm 0{,}002\ \text{m/s}$.</li>
+</ul>
+</details>
+
+<details class="tl-details tl-more">
+<summary>📊 Đọc bảng Thí nghiệm 2: vì sao tốc độ tức thời kém chính xác hơn? (nghĩ rồi bấm)</summary>
+<ul>
+<li>$\bar t = 0{,}024\ \text{s}$; $\Delta t = 0{,}000 + 0{,}001 = 0{,}001\ \text{s}$, nên $\delta t = \dfrac{0{,}001}{0{,}024} \approx 4{,}17\ \%$.</li>
+<li>Thước kẹp chia $0{,}1\ \text{mm}$: $\delta d = \dfrac{0{,}05}{20{,}0} = 0{,}25\ \%$.</li>
+<li>$\delta v \approx 4{,}4\ \%$, $\Delta v \approx 0{,}04\ \text{m/s}$. <strong>Kết quả:</strong> $v_F = 0{,}83 \pm 0{,}04\ \text{m/s}$.</li>
+</ul>
+<p>Thời gian chắn tia chỉ dài bằng khoảng 24 độ chia của đồng hồ, nên riêng một độ chia đã là hơn $4\ \%$. Bi lăn càng nhanh thì $t$ càng ngắn, sai số tỉ đối càng lớn.</p>
+</details>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Sai số tuyệt đối của $t$ và sai số tỉ đối của $v$ tính thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 4·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Sai số dụng cụ: đồng hồ hiện số lấy một độ chia ($0{,}001$ s); thước có vạch lấy nửa độ chia.</li>
+<li>$\Delta t$ = lệch trung bình + dụng cụ · chia thì cộng phần trăm: $\delta v = \delta s + \delta t$.</li>
+<li>Ghi $v = \bar v \pm \Delta v$, $\Delta v$ giữ một chữ số khác 0.</li>
+</ul>
+</details>
+</div>
+
+<div class="tl-box tl-note tl-mo-phong" data-mo-phong="thuc-hanh-toc-do">
+<p class="tl-label">🧪 Tự làm: thí nghiệm ảo đo tốc độ</p>
+<p><strong>Nhìn vào:</strong> tự tính $v = \bar v \pm \Delta v$, rồi dùng một cổng với tia lệch tâm xem $d/t$ lệch về phía nào.</p>
+<p><small>Mô phỏng chưa hiện thì tải lại trang.</small></p>
+</div>
+
+<h3 data-tap="3.3-4">III. Ba cái bẫy của bài này</h3>
+
+<div class="tl-trap">
+<h4>Bẫy 1: "$s/t$ và $d/t$ cùng là tốc độ của viên bi, số nào cũng như nhau"</h4>
+
+<p><strong>🔑 Cả đoạn: $s/t$ · Một điểm: $d/t$</strong></p>
+
+<p>Bi lăn <strong>nhanh dần</strong> nên hai con số khác nhau thật: $0{,}597\ \text{m/s}$ trên cả đoạn EF, $0{,}83\ \text{m/s}$ tại F.</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 3.</strong> Nhóm em cần biết viên bi đang lăn nhanh bao nhiêu đúng lúc nó tới chân máng. Cách làm nào đúng?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q5" id="tl51-q5a"><label for="tl51-q5a" class="tl-opt tl-no">A. Hai cổng ở đỉnh và chân máng, MODE A ↔ B, lấy chiều dài máng chia số chỉ</label>
+<input type="radio" name="tl51-q5" id="tl51-q5b" checked><label for="tl51-q5b" class="tl-opt tl-ok">B. Một cổng ở chân máng, MODE của ổ nối cổng đó, lấy đường kính bi chia số chỉ</label>
+<input type="radio" name="tl51-q5" id="tl51-q5c"><label for="tl51-q5c" class="tl-opt tl-no">C. Một cổng ở chân máng, MODE của ổ nối cổng đó, lấy chiều dài máng chia số chỉ</label>
+<input type="radio" name="tl51-q5" id="tl51-q5d"><label for="tl51-q5d" class="tl-opt tl-no">D. Hai cổng ở đỉnh và chân máng, MODE A + B, lấy đường kính bi chia số chỉ</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Tốc độ tại một điểm là tốc độ tức thời: một cổng đặt tại điểm đó, đo thời gian bi chắn tia, lấy $d/t$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A cho tốc độ trung bình trên cả máng, nhỏ hơn tốc độ ở chân máng. C ghép nhầm: thời gian chắn tia phải đi với đường kính bi. D cộng hai khoảng chắn tia ở hai nơi bi có tốc độ khác nhau.</p></div>
+</div>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 2: "Tia sáng qua chỗ nào của viên bi cũng được"</h4>
+
+<p><strong>🔑 Lệch tâm · $t$ ngắn · $v$ tính ra lớn hơn thật</strong></p>
+
+<p>Tia lệch tâm $6\ \text{mm}$ thì bi chỉ chắn tia trên một <strong>dây cung</strong> $16\ \text{mm}$, ngắn hơn đường kính $20\ \text{mm}$ (Hình 3, phần dưới). Thời gian chắn ngắn lại, mà phép tính vẫn lấy cả $d$: lệch $25\ \%$.</p>
+</div>
+
+<p class="tl-conf">Em chắc bao nhiêu?
+<label><input type="radio" name="tl51-q6-conf" value="chac"> Chắc</label>
+<label><input type="radio" name="tl51-q6-conf" value="khong"> Không chắc</label></p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 4.</strong> Cổng quang đặt hơi cao nên tia sáng chỉ cắt phần trên của viên bi. So với tốc độ thật của bi, kết quả $d/t$ sẽ</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q6" id="tl51-q6a" checked><label for="tl51-q6a" class="tl-opt tl-ok">A. lớn hơn, vì thời gian chắn tia ngắn hơn thời gian bi đi hết đường kính</label>
+<input type="radio" name="tl51-q6" id="tl51-q6b"><label for="tl51-q6b" class="tl-opt tl-no">B. nhỏ hơn, vì tia chỉ gặp một phần nhỏ của bi nên đồng hồ đếm chậm lại</label>
+<input type="radio" name="tl51-q6" id="tl51-q6c"><label for="tl51-q6c" class="tl-opt tl-no">C. không đổi, vì đường kính $d$ vẫn là con số đã đo bằng thước kẹp</label>
+<input type="radio" name="tl51-q6" id="tl51-q6d"><label for="tl51-q6d" class="tl-opt tl-no">D. lúc lớn hơn lúc nhỏ hơn, nên chỉ cần đo nhiều lần rồi lấy trung bình</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Bi chỉ chắn tia trên một dây cung ngắn hơn $d$, nên $t$ nhỏ đi. Chia $d$ cho một $t$ nhỏ hơn thì ra tốc độ lớn hơn thật.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B: đồng hồ không đếm chậm, chỉ là lúc tia bị chắn ngắn hơn. C: $d$ không đổi nhưng quãng đường bi đi khi chắn tia đã ngắn hơn $d$. D: độ lệch luôn về một phía nên trung bình không bù được. Đã chọn <em>Chắc</em> mà vẫn sai thì xem lại phần dưới Hình 3.</p></div>
+</div>
+</div>
+
+<div class="tl-trap">
+<h4>Bẫy 3: "Sai số tuyệt đối nhỏ hơn là đo tốt hơn"</h4>
+
+<p><strong>🔑 So với giá trị đo · dùng phần trăm</strong></p>
+
+<p>Thí nghiệm 2 có $\Delta t$ nhỏ hơn Thí nghiệm 1 nhưng $\delta t$ lớn hơn nhiều ($4{,}17\ \%$ so với $0{,}24\ \%$). Phải so sai số với <strong>chính giá trị đo</strong>.</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 5.</strong> Phép đo (I): $t = 0{,}800\ \text{s}$, sai số $0{,}004\ \text{s}$. Phép đo (II): $t = 0{,}020\ \text{s}$, sai số $0{,}001\ \text{s}$. Phép đo nào chính xác hơn?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q7" id="tl51-q7a"><label for="tl51-q7a" class="tl-opt tl-no">A. (II), vì sai số $0{,}001\ \text{s}$ nhỏ hơn sai số $0{,}004\ \text{s}$</label>
+<input type="radio" name="tl51-q7" id="tl51-q7b"><label for="tl51-q7b" class="tl-opt tl-no">B. Như nhau, vì hai phép đo dùng cùng một đồng hồ hiện số</label>
+<input type="radio" name="tl51-q7" id="tl51-q7c"><label for="tl51-q7c" class="tl-opt tl-no">C. (II), vì thời gian đo càng ngắn thì càng ít bị lệch</label>
+<input type="radio" name="tl51-q7" id="tl51-q7d" checked><label for="tl51-q7d" class="tl-opt tl-ok">D. (I), vì sai số tỉ đối của (I) nhỏ hơn của (II)</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> (I): $\dfrac{0{,}004}{0{,}800} = 0{,}5\ \%$. (II): $\dfrac{0{,}001}{0{,}020} = 5\ \%$. (I) chính xác hơn mười lần.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A so hai sai số tuyệt đối mà chưa chia cho giá trị đo. B: cùng đồng hồ chỉ là cùng sai số dụng cụ. C nói ngược: thời gian càng ngắn thì một độ chia càng chiếm phần lớn.</p></div>
+</div>
+</div>
+
+<h3 data-tap="5.1">IV. Trả bài</h3>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Trả bài — nhớ lại trước khi giải</p>
+
+<details class="tl-details tl-more">
+<summary>1. Vì sao phải thả bi bằng nam châm điện, và vì sao tia sáng phải qua tâm bi?</summary>
+<p>Nam châm điện: lần nào cũng cùng vị trí, không tốc độ đầu · tia lệch tâm: chắn trên dây cung ngắn hơn $d$, tốc độ tính ra lớn hơn thật.</p>
+</details>
+</div>
+
+<h3 data-tap="5.2">V. Bài toán mẫu</h3>
+
+<div class="tl-box tl-note">
+<p class="tl-label">📝 Đề bài (số liệu minh hoạ)</p>
+<p>Hai cổng quang đặt cách nhau $0{,}600\ \text{m}$ trên máng nghiêng có thước chia mm. Ở MODE A ↔ B, ba lần thả bi đồng hồ hiện $0{,}776\ \text{s}$; $0{,}780\ \text{s}$; $0{,}778\ \text{s}$. Viết kết quả đo tốc độ trung bình kèm sai số.</p>
+</div>
+
+<div class="table-scroll">
+<table class="tl-table tl-table--data">
+<thead>
+<tr><th>Câu trong đề</th><th>Dữ liệu → kiến thức</th></tr>
+</thead>
+<tbody>
+<tr><td>"cách nhau $0{,}600\ \text{m}$"</td><td>$s = 0{,}600\ \text{m}$, đo một lần</td></tr>
+<tr><td>"thước chia mm"</td><td>$\Delta s$ = nửa độ chia = $0{,}0005\ \text{m}$</td></tr>
+<tr><td>"MODE A ↔ B"</td><td>Số chỉ là thời gian đi hết $s$ → tốc độ trung bình $s/t$</td></tr>
+<tr><td>"ba lần… $0{,}776$; $0{,}780$; $0{,}778$"</td><td>Lấy $\bar t$, rồi trung bình các độ lệch</td></tr>
+<tr><td>"đồng hồ hiện"</td><td>Đồng hồ hiện số: sai số dụng cụ $0{,}001\ \text{s}$</td></tr>
+</tbody>
+</table>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🧮 Bấm xem lời giải</summary>
+<ol class="tl-steps">
+<li><strong>Trung bình:</strong> $\bar t = \dfrac{0{,}776 + 0{,}780 + 0{,}778}{3} = 0{,}778\ \text{s}$.</li>
+<li><strong>Sai số của $t$:</strong> các độ lệch là $0{,}002$; $0{,}002$; $0{,}000$, trung bình $\approx 0{,}001\ \text{s}$. Cộng sai số dụng cụ: $\Delta t = 0{,}001 + 0{,}001 = 0{,}002\ \text{s}$.</li>
+<li><strong>Tốc độ:</strong> $\bar v = \dfrac{0{,}600}{0{,}778} \approx 0{,}771\ \text{m/s}$.</li>
+<li><strong>Chia thì cộng phần trăm:</strong> $\delta s = \dfrac{0{,}0005}{0{,}600} \approx 0{,}08\ \%$; $\delta t = \dfrac{0{,}002}{0{,}778} \approx 0{,}26\ \%$; $\delta v = 0{,}34\ \%$.</li>
+<li><strong>Kết quả:</strong> $\Delta v = 0{,}771 \cdot 0{,}0034 \approx 0{,}003\ \text{m/s}$, nên $v_{\text{tb}} = 0{,}771 \pm 0{,}003\ \text{m/s}$.</li>
+<li><strong>Kiểm tra:</strong> ba số đo đều cho $s/t$ nằm trong khoảng $0{,}769$ đến $0{,}773\ \text{m/s}$, khớp với kết quả.</li>
+</ol>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Điền bước còn thiếu</p>
+<p>Nhóm khác đặt hai cổng cách nhau $0{,}500\ \text{m}$ trên máng dốc hơn; ba lần đo được $0{,}612\ \text{s}$; $0{,}615\ \text{s}$; $0{,}618\ \text{s}$.</p>
+<ol class="tl-steps">
+<li>$\bar t = 0{,}615\ \text{s}$, nên $\bar v = \dfrac{0{,}500}{0{,}615} \approx 0{,}813\ \text{m/s}$.</li>
+<li><strong>Bước 2 (em điền):</strong> $\Delta t = \;?$ — nhớ cộng sai số dụng cụ.</li>
+<li><strong>Bước 3 (em điền):</strong> $\delta v = \;?$ và kết quả $v_{\text{tb}} = \;?$</li>
+</ol>
+<details class="tl-details tl-more">
+<summary>Xem bước 2–3</summary>
+<p>Các độ lệch $0{,}003$; $0{,}000$; $0{,}003$, trung bình $0{,}002\ \text{s}$, nên $\Delta t = 0{,}003\ \text{s}$. $\delta t \approx 0{,}49\ \%$, $\delta s = 0{,}10\ \%$, $\delta v \approx 0{,}59\ \%$. $\Delta v \approx 0{,}005\ \text{m/s}$: $v_{\text{tb}} = 0{,}813 \pm 0{,}005\ \text{m/s}$.</p>
+</details>
+</div>
+
+<details class="tl-details tl-more">
+<summary>🔁 Thử sức đổi phương án: cùng máng, đo tốc độ tức thời tại E</summary>
+<p>Dời cổng quang về E, chọn MODE của ổ nối với nó. Bi đường kính $20{,}0\ \text{mm}$ chắn tia trong $0{,}058\ \text{s}$, nên $v_E = \dfrac{0{,}0200}{0{,}058} \approx 0{,}345\ \text{m/s}$. Thời gian chắn tia ở E dài hơn ở F nên $\delta t$ chỉ còn khoảng $1{,}7\ \%$: bi càng chậm, phép đo tức thời càng chính xác.</p>
+</details>
+
+<p class="tl-conf">Em chắc bao nhiêu?
+<label><input type="radio" name="tl51-q8-conf" value="chac"> Chắc</label>
+<label><input type="radio" name="tl51-q8-conf" value="khong"> Không chắc</label></p>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 6.</strong> Một phép đo tốc độ có $\bar v = 0{,}800\ \text{m/s}$, $\delta s = 0{,}1\ \%$ và $\delta t = 0{,}4\ \%$. Kết quả ghi vào báo cáo là</p>
+<div class="tl-quiz">
+<input type="radio" name="tl51-q8" id="tl51-q8a"><label for="tl51-q8a" class="tl-opt tl-no">A. $v = 0{,}800 \pm 0{,}5\ \text{m/s}$</label>
+<input type="radio" name="tl51-q8" id="tl51-q8b"><label for="tl51-q8b" class="tl-opt tl-no">B. $v = 0{,}800 \pm 0{,}002\ \text{m/s}$</label>
+<input type="radio" name="tl51-q8" id="tl51-q8c" checked><label for="tl51-q8c" class="tl-opt tl-ok">C. $v = 0{,}800 \pm 0{,}004\ \text{m/s}$</label>
+<input type="radio" name="tl51-q8" id="tl51-q8d"><label for="tl51-q8d" class="tl-opt tl-no">D. $v = 0{,}800 \pm 0{,}0004\ \text{m/s}$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $\delta v = 0{,}1 + 0{,}4 = 0{,}5\ \%$, nên $\Delta v = 0{,}800 \cdot 0{,}005 = 0{,}004\ \text{m/s}$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A viết thẳng $0{,}5\ \%$ thành $0{,}5\ \text{m/s}$, chưa nhân với $\bar v$. B lấy hiệu $0{,}4 - 0{,}1 = 0{,}3\ \%$: chia thì sai số tỉ đối cộng lại, không trừ. D cộng đúng nhưng đổi $0{,}5\ \%$ thành $0{,}0005$, thiếu mười lần. Đã chọn <em>Chắc</em> mà vẫn sai thì xem lại bước 4 và 5 của lời giải.</p></div>
+</div>
 </div>
 
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-thuc-hanh-do-toc-do-47c8b7/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-thuc-hanh-do-toc-do-47c8b7/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

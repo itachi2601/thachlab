@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/chuong-2-lop-10-57be28/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,15 +1761,14 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Giải thích vì sao trong không khí các vật rơi nhanh, chậm khác nhau; nêu được thế nào là <strong>rơi tự do</strong>.</li>
-<li>Nêu <strong>đặc điểm</strong> của rơi tự do: phương, chiều, tính chất chuyển động.</li>
-<li>Dùng $v = gt$, $s = \tfrac{1}{2}gt^2$, $v^2 = 2gs$ để tính <strong>thời gian, quãng đường, vận tốc</strong> khi rơi.</li>
-<li>Nêu được <strong>gia tốc rơi tự do</strong> $g$: như nhau cho mọi vật tại một nơi, phụ thuộc vĩ độ và độ cao.</li>
+<li>Nêu được thế nào là <strong>rơi tự do</strong> và các <strong>đặc điểm</strong> của nó.</li>
+<li>Tính <strong>thời gian, quãng đường, vận tốc</strong> khi rơi.</li>
+<li>Nêu được <strong>gia tốc rơi tự do</strong> $g$ phụ thuộc vào gì.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách. Đọc khoảng 18 phút.</p>
+<p>Cuối bài, em phải tự trả lời được <strong>6 câu nhớ lại</strong> mà không mở sách. Đọc ~14 phút · học kỹ (làm câu, mở ô, xem clip) ~32 phút.</p>
 </div>
 
-<h3>I. Mở bài: tờ giấy và hòn bi</h3>
+<h3 data-tap="1.2-3">I. Mở bài: tờ giấy và hòn bi</h3>
 
 <p>Cầm một tờ giấy A4 và một hòn bi thép, thả cùng lúc từ ngang vai. Hòn bi "cộp" xuống sàn, tờ giấy còn chao lượn mãi mới chạm đất. Dễ kết luận: vật nặng rơi nhanh hơn. Gần hai nghìn năm, người ta cũng nghĩ như vậy.</p>
 
@@ -1532,27 +1785,28 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>II. Kiến thức: sự rơi tự do</h3>
+<h3 data-tap="1.4">II. Kiến thức: sự rơi tự do</h3>
 
-<h4>1. Rơi trong không khí và rơi tự do</h4>
+<h4 data-tap="1.4">1. Rơi trong không khí và rơi tự do</h4>
 
 <p><strong>🔑 Lực cản quyết định · Chỉ trọng lực = rơi tự do</strong></p>
 
 <ul>
-<li>Trong không khí, các vật rơi nhanh, chậm khác nhau do <strong>lực cản của không khí</strong>.</li>
-<li>Lực cản càng nhỏ so với trọng lượng (độ lớn của trọng lực) thì vật rơi càng nhanh, và ngược lại.</li>
-<li>Loại bỏ được không khí: mọi vật rơi <strong>nhanh như nhau</strong>.</li>
+<li>Trong không khí, các vật rơi nhanh, chậm khác nhau do <strong>lực cản của không khí</strong>: lực cản càng nhỏ so với trọng lượng thì vật rơi càng nhanh. Không có không khí: mọi vật rơi <strong>nhanh như nhau</strong>.</li>
 <li><strong>Rơi tự do:</strong> sự rơi <strong>chỉ dưới tác dụng của trọng lực</strong>.</li>
 <li>Rơi trong không khí mà lực cản <strong>không đáng kể</strong> so với trọng lượng: cũng coi là rơi tự do.</li>
 </ul>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-roi-tu-do-01">
 <p class="tl-label">🔬 Thí nghiệm: ba lần thả và ống Newton</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và kết quả</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> (1) thả cùng lúc tờ giấy phẳng và quyển sách; (2) đặt tờ giấy (nhỏ hơn bìa sách) nằm phẳng trên quyển sách rồi thả; (3) vo tròn tờ giấy, thả cùng hòn bi.</li>
 <li><strong>Quan sát:</strong> (1) sách chạm sàn trước; (2) tờ giấy rơi sát theo sách, không tách ra; (3) viên giấy và hòn bi chạm sàn gần như cùng lúc.</li>
-<li><strong>Rút ra:</strong> nhanh hay chậm do lực cản so với trọng lượng. Ở (2), quyển sách "che gió": không bị không khí cản, tờ giấy nhẹ vẫn rơi nhanh như sách. Trong ống Newton đã hút hết không khí, lông chim và hòn bi rơi như nhau; Hình 1 cho thấy điều tương tự với lông chim và búa.</li>
+<li><strong>Rút ra:</strong> nhanh hay chậm do lực cản so với trọng lượng. Ở (2), quyển sách "che gió": không bị không khí cản, tờ giấy nhẹ vẫn rơi nhanh như sách. Trong ống Newton đã hút hết không khí, lông chim và hòn bi rơi như nhau.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l10-roi-tu-do-01-->
 <div class="tl-box tl-box--video">
@@ -1567,7 +1821,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/Fozw1n196p0?rel=0&start=25&end=80" title="hai ống: có không khí và hút chân không" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
 <p><strong>Nhìn vào:</strong> Trong ống chân không, bi thép và lá cây chạm đáy lúc nào so với nhau? Trong ống có không khí thì sao?</p>
 </div>
-
 
 <figure class="fig" data-tl="1" data-exp="tn-l10-roi-tu-do-01"><img src="/assets/openstax/l10-su-roi-tu-do/hinh-long-chim-bua-chan-khong.webp" alt="Lông chim và cái búa thả cùng lúc: trong không khí lông chim rơi chậm hơn nhiều; trong chân không hai vật rơi ngang nhau, như phi hành gia thử trên Mặt Trăng" loading="lazy" width="1000" height="489"><figcaption>Hình 1. Lông chim và búa.<br>in air = có không khí<br>in a vacuum = chân không<br>the hard way = thử thật trên Mặt Trăng</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h1">Hình: OpenStax, College Physics 2e, Hình 2.37 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
@@ -1585,7 +1838,19 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>2. Đặc điểm của chuyển động rơi tự do</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Rơi tự do là gì? Khi nào rơi trong không khí cũng coi là rơi tự do?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Trong không khí: nhanh, chậm do lực cản; lực cản càng nhỏ so với trọng lượng thì rơi càng nhanh.</li>
+<li>Rơi tự do: chỉ dưới tác dụng của trọng lực; lực cản không đáng kể so với trọng lượng cũng coi là rơi tự do.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.2">2. Đặc điểm của chuyển động rơi tự do</h4>
 
 <p><strong>🔑 Thẳng đứng · Trên xuống · Nhanh dần đều</strong></p>
 
@@ -1597,18 +1862,38 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-roi-tu-do-02">
 <p class="tl-label">🔬 Thí nghiệm: dây dọi và video quay chậm</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> treo dây dọi cạnh thước dài $1{,}5$ m dựng đứng. Thả hòn bi sát dây, quay video chậm bằng điện thoại. Dừng hình mỗi $0{,}1\ \text{s}$, đánh dấu vị trí bi.</li>
 <li><strong>Quan sát:</strong> bi rơi dọc theo dây dọi. Các khoảng giữa hai vị trí liền nhau dài dần, mỗi khoảng dài hơn khoảng trước đúng $9{,}8\ \text{cm}$ (Hình 2, số liệu minh hoạ).</li>
 <li><strong>Rút ra:</strong> phương thẳng đứng, chiều từ trên xuống. Mỗi khoảng chia cho $0{,}1\ \text{s}$ là tốc độ trung bình trong khoảng đó, nên các khoảng dài thêm đều đặn nghĩa là vận tốc tăng đều: nhanh dần đều.</li>
 </ol>
+</details>
+</div>
+<!--video:tn-l10-roi-tu-do-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-roi-tu-do-02&quot;,&quot;ten&quot;:&quot;Dây dọi và video quay chậm: đánh dấu dày hơn thì các khoảng đổi thế nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-02-20261127.mp4&quot;,&quot;tong_giay&quot;:49.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Hiệu hai khoảng liền nhau = g·T²: T nhỏ 2 lần thì hiệu nhỏ 4 lần.&quot;,&quot;kiem&quot;:&quot;Đánh dấu dày hơn, các khoảng đổi sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.2,&quot;chu&quot;:&quot;Đánh dấu mỗi 0,1 s: khoảng sau dài thêm 9,8 cm. Đánh dấu mỗi 0,05 s thì mỗi khoảng dài thêm bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.5,&quot;chu&quot;:&quot;Thước, dây dọi, bi thép, máy quay chậm.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:16.8,&quot;chu&quot;:&quot;Mỗi 0,05 s: 1,225; 3,675; 6,125 cm, dài thêm 2,45 cm. Mỗi 0,1 s: dài thêm 9,8 cm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.1,&quot;chu&quot;:&quot;Hiệu không đổi: nhanh dần đều. Hiệu = g·T²: T nhỏ 2 lần, hiệu nhỏ 4 lần.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:39.1,&quot;chu&quot;:&quot;Mới thử một viên bi: bi nặng hơn có rơi khác không?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.95,&quot;cau_hoi&quot;:&quot;Thả bi sát dây dọi. Đánh dấu mỗi 0,1 s thì mỗi khoảng dài hơn khoảng trước 9,8 cm. Đánh dấu mỗi 0,05 s thì mỗi khoảng dài hơn khoảng trước bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 2,45 cm&quot;,&quot;B. 4,9 cm&quot;,&quot;C. 9,8 cm&quot;,&quot;D. 19,6 cm&quot;],&quot;dung&quot;:0,&quot;giai_thich_dung&quot;:&quot;Hiệu hai khoảng liền nhau = g·T² = 9,8 · 0,05² = 0,0245 m = 2,45 cm: T nhỏ 2 lần thì hiệu nhỏ 4 lần.&quot;,&quot;giai_thich_sai&quot;:&quot;Hiệu = g·T² tỉ lệ với T², không tỉ lệ với T: T giảm 2 lần thì hiệu giảm 4 lần, 9,8 : 4 = 2,45 cm.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.6,&quot;cau_hoi&quot;:&quot;Thả bi sát dây dọi, đánh dấu đều đặn. Hai khoảng liền nhau chênh nhau 22,05 cm (g ≈ 9,8 m/s²). Mỗi lần đánh dấu cách nhau bao nhiêu giây?&quot;,&quot;chon&quot;:[&quot;A. 0,0225 s&quot;,&quot;B. 0,10 s&quot;,&quot;C. 0,15 s&quot;,&quot;D. 1,5 s&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;0,0225 là T², chưa lấy căn: T = √(0,2205 : 9,8) = √0,0225 = 0,15 s.&quot;,&quot;0,10 s cho hiệu 9,8 cm, nhỏ hơn 22,05 cm. Từ g·T² = 0,2205 m: T² = 0,0225, T = 0,15 s.&quot;,&quot;g·T² = 22,05 cm = 0,2205 m → T² = 0,2205 : 9,8 = 0,0225 → T = 0,15 s.&quot;,&quot;1,5 s là quên đổi cm ra m (√(22,05 : 9,8)). Đổi 22,05 cm = 0,2205 m: T = 0,15 s.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-02-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Dây dọi và video quay chậm: bi ở đâu sau mỗi 0,1 s?</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-02-20261127.webp" controls preload="none" playsinline title="Dây dọi và video quay chậm: bi ở đâu sau mỗi 0,1 s?" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Khoảng giữa hai vị trí liền nhau của bi thay đổi thế nào?</p>
 </div>
 
 <figure class="fig" data-tl="1" data-exp="tn-l10-roi-tu-do-02"><svg viewBox="0 0 400 396" role="img" aria-label="Vị trí viên bi rơi sau mỗi 0,1 giây cạnh thước dựng đứng và dây dọi: bi rơi dọc dây dọi, các khoảng 4,9; 14,7; 24,5; 34,3; 44,1 cm dài dần, mỗi khoảng dài hơn khoảng trước 9,8 cm"><line x1="72.0" y1="44.0" x2="72.0" y2="374.0" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="72.0" y1="44.0" x2="82.0" y2="44.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="49.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">0</text><line x1="72.0" y1="88.0" x2="82.0" y2="88.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="93.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">20</text><line x1="72.0" y1="132.0" x2="82.0" y2="132.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="137.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">40</text><line x1="72.0" y1="176.0" x2="82.0" y2="176.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="181.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">60</text><line x1="72.0" y1="220.0" x2="82.0" y2="220.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="225.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">80</text><line x1="72.0" y1="264.0" x2="82.0" y2="264.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="269.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">100</text><line x1="72.0" y1="308.0" x2="82.0" y2="308.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="313.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">120</text><line x1="72.0" y1="352.0" x2="82.0" y2="352.0" stroke="currentColor" stroke-width="2" opacity="1"/><text x="64.0" y="357.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">140</text><line x1="72.0" y1="66.0" x2="78.0" y2="66.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="110.0" x2="78.0" y2="110.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="154.0" x2="78.0" y2="154.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="198.0" x2="78.0" y2="198.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="242.0" x2="78.0" y2="242.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="286.0" x2="78.0" y2="286.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="330.0" x2="78.0" y2="330.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="72.0" y1="374.0" x2="78.0" y2="374.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="14.0" y="22.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">s (cm)</text><line x1="136.0" y1="18.0" x2="136.0" y2="372.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.6"/><path d="M129,372 L143,372 L136,386 Z" fill="currentColor" opacity=".6"/><circle cx="136.0" cy="44.0" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><circle cx="136.0" cy="54.8" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><circle cx="136.0" cy="87.1" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><circle cx="136.0" cy="141.0" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><circle cx="136.0" cy="216.5" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><circle cx="136.0" cy="313.5" r="4" fill="#fb923c" stroke="currentColor" stroke-width="1.2" opacity="1"/><path d="M150.0,44.0 H158.0 V54.8 H150.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="166.0" y="54.4" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">4,9 cm</text><path d="M150.0,54.8 H158.0 V87.1 H150.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="166.0" y="76.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">14,7 cm</text><text x="234.0" y="76.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">+9,8</text><path d="M150.0,87.1 H158.0 V141.0 H150.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="166.0" y="119.1" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">24,5 cm</text><text x="234.0" y="119.1" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">+9,8</text><path d="M150.0,141.0 H158.0 V216.5 H150.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="166.0" y="183.8" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">34,3 cm</text><text x="234.0" y="183.8" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">+9,8</text><path d="M150.0,216.5 H158.0 V313.5 H150.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="166.0" y="270.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">44,1 cm</text><text x="234.0" y="270.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">+9,8</text><text x="232.0" y="318.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">Mỗi khoảng dài hơn</text><text x="232.0" y="338.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">khoảng trước 9,8 cm</text><line x1="350.0" y1="110.0" x2="350.0" y2="190.0" stroke="#34d399" stroke-width="2.8"/><path d="M355.5,180.5 L350.0,190.0 L344.5,180.5" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="362.0" y="156.0" fill="#34d399" font-size="18" font-weight="700" text-anchor="start" font-style="italic" font-family="serif">g</text><text x="150.0" y="386.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">dây dọi</text></svg><figcaption>Hình 2. Ảnh chụp nhiều lần (số liệu minh hoạ): vị trí bi sau mỗi 0,1&nbsp;s.<br>Bi rơi dọc dây dọi.<br>Các khoảng dài dần đều đặn, tỉ lệ 1 : 3 : 5 : 7 : 9.<br>Chuyển động nhanh dần đều.</figcaption></figure>
 
-<p>Mẹo: các khoảng liên tiếp tỉ lệ <strong>1 : 3 : 5 : 7…</strong> — dấu hiệu của chuyển động nhanh dần đều xuất phát từ nghỉ.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Ba đặc điểm của chuyển động rơi tự do?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Phương thẳng đứng · chiều từ trên xuống · thẳng nhanh dần đều.</li>
+<li>Các khoảng rơi liên tiếp sau mỗi khoảng thời gian bằng nhau: $1 : 3 : 5 : 7 : 9$.</li>
+</ul>
+</details>
+</div>
 
-<h4>3. Công thức rơi tự do</h4>
+<h4 data-tap="2.3">3. Công thức rơi tự do</h4>
 
 <p><strong>🔑 v₀ = 0 · a = g · chiều dương hướng xuống</strong></p>
 
@@ -1636,7 +1921,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><span class="tl-sym">$s$</span><span>quãng đường đã rơi (m)</span></li>
 <li><span class="tl-sym">$h$</span><span>độ cao thả, tức quãng đường rơi tới đất (m)</span></li>
 </ul>
-<p class="tl-fx-note">Hay quên hệ số $\tfrac{1}{2}$: quãng đường là $\tfrac{1}{2}gt^2$, không phải $gt^2$.</p>
+
 </div>
 
 <p>Mẹo nhớ với $g = 10\ \text{m/s}^2$: rơi 1, 2, 3, 4 giây được <strong>5 – 20 – 45 – 80 m</strong>.</p>
@@ -1654,7 +1939,19 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>4. Gia tốc rơi tự do</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Công thức vận tốc, quãng đường và hệ thức không có thời gian?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$v_0 = 0$, chiều dương hướng xuống: $v = gt$ · $s = \tfrac12 gt^2$ · $v^2 = 2gs$.</li>
+<li>Chạm đất ($s = h$): $t = \sqrt{2h/g}$ · $v = \sqrt{2gh}$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.1-2">4. Gia tốc rơi tự do</h4>
 
 <p><strong>🔑 Cùng nơi, cùng g · ≈ 9,8 m/s² · đổi theo vĩ độ, độ cao</strong></p>
 
@@ -1682,8 +1979,15 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <ol class="tl-steps">
 <li><strong>Làm:</strong> nam châm điện giữ hòn bi thép ở đầu một thước dựng đứng. Đặt cổng quang lần lượt cách điểm thả $s =$ 0,20; 0,40; 0,60; 0,80; 1,00 m, mỗi vị trí thả một lần. Ngắt điện: bi rơi, đồng hồ hiện số bắt đầu đếm; bi qua cổng quang thì đồng hồ dừng (đọc tới $0{,}001\ \text{s}$).</li>
 <li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ). Từ $s = \tfrac{1}{2}gt^2$ suy ra ${g = 2s/t^2}$.</li>
-<li><strong>Rút ra:</strong> năm lần đo cho $g$ từ $9{,}52$ đến $9{,}66\ \text{m/s}^2$, sát nhau và gần ${9{,}8\ \text{m/s}^2}$: tại một nơi, bi rơi với cùng một gia tốc. Các giá trị $g$ nhích dần theo $s$ là do sai số đo (xem ô dưới bảng), không do độ cao: chênh nhau vài chục cm thì $g$ gần như không đổi.</li>
+<li><strong>Rút ra:</strong> năm giá trị $g$ (từ $9{,}52$ đến $9{,}66\ \text{m/s}^2$) sát nhau, gần ${9{,}8\ \text{m/s}^2}$. Điều đó nói gì về gia tốc rơi của bi tại một nơi?</li>
 </ol>
+</div>
+<!--video:tn-l10-roi-tu-do-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-roi-tu-do-03&quot;,&quot;ten&quot;:&quot;Đo g bằng nam châm điện, cổng quang và đồng hồ hiện số&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-03-20261127.mp4&quot;,&quot;tong_giay&quot;:49.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Bi rơi nhanh dần: mỗi 20 cm sau mất ít thời gian hơn. Từ s = ½gt² suy ra g = 2s/t².&quot;,&quot;kiem&quot;:&quot;20 cm cuối mất bao lâu?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.2,&quot;chu&quot;:&quot;20 cm đầu mất 0,205 s. 20 cm cuối (0,80 → 1,00 m) mất bao lâu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.5,&quot;chu&quot;:&quot;Nam châm điện, cổng quang, đồng hồ hiện số.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:16.9,&quot;chu&quot;:&quot;Mỗi 20 cm: 0,205; 0,084; 0,064; 0,054; 0,048 s. 20 cm cuối: 0,455 − 0,407 = 0,048 s.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.1,&quot;chu&quot;:&quot;g = 2s/t²: 9,52; 9,58; 9,63; 9,66; 9,66 m/s², sát nhau, gần 9,8: cùng một gia tốc.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:39.1,&quot;chu&quot;:&quot;Cả năm giá trị g đều nhỏ hơn 9,8: vì sao? Clip chưa giải thích.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.95,&quot;cau_hoi&quot;:&quot;Cổng quang ở s = 0,20 m: đồng hồ hiện 0,205 s (20 cm đầu). Bi đi 20 cm cuối, từ 0,80 m tới 1,00 m, mất bao lâu?&quot;,&quot;chon&quot;:[&quot;A. 0,05 s&quot;,&quot;B. 0,10 s&quot;,&quot;C. 0,21 s&quot;,&quot;D. 0,41 s&quot;],&quot;dung&quot;:0,&quot;giai_thich_dung&quot;:&quot;Đồng hồ hiện 0,407 s ở 0,80 m và 0,455 s ở 1,00 m: 20 cm cuối mất 0,455 − 0,407 = 0,048 s ≈ 0,05 s, ngắn hơn 20 cm đầu khoảng 4 lần vì bi rơi nhanh dần.&quot;,&quot;giai_thich_sai&quot;:&quot;Bi rơi nhanh dần nên càng xuống, mỗi 20 cm càng mất ít thời gian: 0,455 − 0,407 = 0,048 s, không phải bằng hay dài hơn 0,205 s.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.6,&quot;cau_hoi&quot;:&quot;Lấy g = 9,8 m/s². Đặt cổng quang cách điểm thả 1,20 m. Theo mô hình rơi tự do, bi tới cổng mất bao lâu?&quot;,&quot;chon&quot;:[&quot;A. 0,24 s&quot;,&quot;B. 0,35 s&quot;,&quot;C. 0,49 s&quot;,&quot;D. 0,55 s&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;0,24 là 2s : g, chưa lấy căn: t = √(2 · 1,20 : 9,8) = √0,245 ≈ 0,49 s.&quot;,&quot;0,35 s là quên số 2 (√(1,20 : 9,8)). Đúng: t = √(2s : g) = √(2,40 : 9,8) ≈ 0,49 s.&quot;,&quot;s = ½gt² → t = √(2s : g) = √(2,40 : 9,8) ≈ 0,495 s ≈ 0,49 s.&quot;,&quot;0,55 s là coi t tỉ lệ với s (0,455 × 1,2). t tỉ lệ với √s: t = √(2,40 : 9,8) ≈ 0,49 s.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-03-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Đo g bằng nam châm điện, cổng quang và đồng hồ hiện số</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-03-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-roi-tu-do-03-20261127.webp" controls preload="none" playsinline title="Đo g bằng nam châm điện, cổng quang và đồng hồ hiện số" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Năm giá trị g đo được so với 9,8 m/s² ra sao?</p>
 </div>
 
 <div class="table-scroll">
@@ -1706,27 +2010,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Lệch nhiều nhất ở hàng ${s = 0{,}20\ \text{m}}$ ($g \approx 9{,}52\ \text{m/s}^2$). Sai số <strong>cùng một phía</strong> là sai số hệ thống: nam châm còn dư từ nên nhả bi chậm một chút, đồng hồ đếm dư vài phần nghìn giây. Thời gian đo dài hơn thật, nên $g$ tính ra nhỏ hơn. Quãng rơi càng ngắn, phần dư đó chiếm tỉ lệ càng lớn. <strong>Cách giảm:</strong> đo ở quãng rơi dài, hoặc (mở rộng, không bắt buộc) đo ở nhiều quãng rồi vẽ $\sqrt{s}$ theo $t$. Nếu thời gian đo dư một lượng $\delta$ thì $s = \tfrac{1}{2}g(t - \delta)^2$, tức $\sqrt{s} = \sqrt{g/2}\,(t - \delta)$: đồ thị là đường thẳng có hệ số góc (độ dốc) bằng $\sqrt{g/2}$, còn phần trễ $\delta$ chỉ làm đường thẳng dịch sang một bên mà không đổi hệ số góc.</p>
 </details>
 
-<h3>III. Ba cái bẫy của bài này</h3>
-
-<div class="tl-trap">
-<h4>Bẫy 1: "Vật nặng rơi nhanh hơn"</h4>
-
-<p>Ở mở bài, hòn bi thắng tờ giấy phẳng vì lực cản, không vì nặng. Khi không còn lực cản, mọi vật có cùng gia tốc $g$.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Rơi trong không khí</th><th>Rơi tự do</th></tr>
-</thead>
-<tbody>
-<tr><td>Có lực cản đáng kể</td><td>Chỉ có trọng lực</td></tr>
-<tr><td>Vật rơi nhanh, chậm khác nhau</td><td>Mọi vật cùng gia tốc $g$</td></tr>
-<tr><td>Tờ giấy, chiếc lá, cánh dù</td><td>Hòn bi, viên đá rơi quãng ngắn</td></tr>
-</tbody>
-</table>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Gia tốc rơi tự do: như nhau khi nào, phụ thuộc gì, thường lấy bao nhiêu?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Cùng một nơi, mọi vật rơi tự do cùng gia tốc $g$ (m/s²).</li>
+<li>$g$ lớn dần về địa cực, nhỏ đi khi lên cao; thường lấy $9{,}8\ \text{m/s}^2$, làm tròn $10$.</li>
+</ul>
+</details>
 </div>
 
+<h3 data-tap="3.3">III. Ba cái bẫy của bài này</h3>
+
+<div class="tl-trap">
+<h4 data-tap="1.5">Bẫy 1: "Vật nặng rơi nhanh hơn"</h4>
+
 <p><strong>🔑 Nhanh chậm do lực cản, không do khối lượng</strong></p>
+
+<p>Ở mở bài, hòn bi thắng tờ giấy phẳng vì lực cản, không vì nặng. Khi không còn lực cản, mọi vật có cùng gia tốc $g$.</p>
 
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl55-q4-conf" value="chac"> Chắc</label>
@@ -1749,21 +2052,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: "Giây thứ n" lẫn với "n giây đầu"</h4>
 
-<p>"Trong 3 giây đầu" là cả quãng từ lúc thả. "Trong giây thứ 3" chỉ là quãng từ ${t = 2\ \text{s}}$ đến ${t = 3\ \text{s}}$.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Trong n giây đầu</th><th>Trong giây thứ n</th></tr>
-</thead>
-<tbody>
-<tr><td>Từ ${t = 0}$ đến ${t = n}$</td><td>Từ ${t = n - 1}$ đến ${t = n}$</td></tr>
-<tr><td>$s_n = \tfrac{1}{2}gn^2$</td><td>$\Delta s = s_n - s_{n-1}$</td></tr>
-</tbody>
-</table>
-</div>
-
 <p><strong>🔑 Giây thứ n = sₙ trừ sₙ₋₁ · "giây cuối" cũng vậy</strong></p>
+
+<p>"Trong 3 giây đầu" là cả quãng từ lúc thả. "Trong giây thứ 3" chỉ là quãng từ ${t = 2\ \text{s}}$ đến ${t = 3\ \text{s}}$.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1784,22 +2075,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 3: "Độ cao gấp đôi thì thời gian gấp đôi"</h4>
 
-<p>Quãng đường tăng theo <strong>bình phương</strong> thời gian, nên thời gian rơi chỉ tăng theo <strong>căn bậc hai</strong> của độ cao.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Nếu</th><th>Thì</th></tr>
-</thead>
-<tbody>
-<tr><td>Thời gian rơi gấp 2</td><td>$v$ gấp 2, $s$ gấp 4</td></tr>
-<tr><td>Độ cao gấp 4</td><td>$t$ và $v$ chạm đất gấp 2</td></tr>
-<tr><td>Độ cao gấp 2</td><td>$t$ và $v$ chạm đất gấp ${\sqrt{2} \approx 1{,}41}$</td></tr>
-</tbody>
-</table>
-</div>
-
 <p><strong>🔑 s theo t² · t và v theo √h</strong></p>
+
+<p>Quãng đường tăng theo <strong>bình phương</strong> thời gian, nên thời gian rơi chỉ tăng theo <strong>căn bậc hai</strong> của độ cao.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1815,7 +2093,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>IV. Trả bài</h3>
+<h3 data-tap="5.2">IV. Trả bài</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài — nhớ lại trước khi giải</p>
@@ -1825,28 +2103,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Do lực cản không khí.<br>Lực cản nhỏ so với trọng lượng thì rơi nhanh.<br>Bỏ không khí: mọi vật rơi như nhau.</p>
 </details>
 <details class="tl-details tl-more">
-<summary>2. Rơi tự do là gì? Khi nào rơi trong không khí cũng coi là rơi tự do?</summary>
-<p>Chỉ dưới tác dụng của trọng lực.<br>Lực cản không đáng kể so với trọng lượng.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>3. Ba đặc điểm của chuyển động rơi tự do?</summary>
-<p>Phương thẳng đứng.<br>Chiều từ trên xuống.<br>Thẳng nhanh dần đều.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>4. Công thức vận tốc, quãng đường và hệ thức không có thời gian?</summary>
-<p>$v_0 = 0$, chiều dương hướng xuống.<br>$v = gt$<br>$s = \tfrac{1}{2}gt^2$<br>$v^2 = 2gs$</p>
-</details>
-<details class="tl-details tl-more">
-<summary>5. Thời gian rơi và vận tốc chạm đất khi thả từ độ cao $h$?</summary>
+<summary>2. Thời gian rơi và vận tốc chạm đất khi thả từ độ cao $h$?</summary>
 <p>$t = \sqrt{2h/g}$<br>$v = \sqrt{2gh} = gt$</p>
-</details>
-<details class="tl-details tl-more">
-<summary>6. Gia tốc rơi tự do: như nhau khi nào, phụ thuộc gì, thường lấy bao nhiêu?</summary>
-<p>Cùng nơi, mọi vật cùng $g$.<br>Phụ thuộc vĩ độ và độ cao.<br>Thường lấy ${9{,}8\ \text{m/s}^2}$ (làm tròn 10).</p>
 </details>
 </div>
 
-<h3>V. Bài toán mẫu: chậu hoa rơi từ ban công</h3>
+<h3 data-tap="4.2">V. Bài toán mẫu: chậu hoa rơi từ ban công</h3>
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
@@ -1870,36 +2132,33 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 400 300" role="img" aria-label="Chậu hoa treo ở móc ban công cao 20 m so với mặt đất, rơi thẳng xuống; trục dương hướng xuống; đánh dấu vị trí lúc t trừ 1 giây và lúc chạm đất, ngoặc 'giây cuối' chưa biết"><rect x="40" y="26" width="290" height="10" fill="currentColor" opacity=".45"/><line x1="170.0" y1="36.0" x2="170.0" y2="54.0" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M170,54 q-7,0 -7,6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="170" cy="66" r="8" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><line x1="170.0" y1="76.0" x2="170.0" y2="266.0" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.5"/><circle cx="170" cy="116.0" r="8" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-dasharray="3 2"/><line x1="182.0" y1="116.0" x2="196.0" y2="116.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="202.0" y="121.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">lúc t − 1</text><line x1="30.0" y1="266.0" x2="370.0" y2="266.0" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="36.0" y1="268.0" x2="28.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="50.0" y1="268.0" x2="42.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="64.0" y1="268.0" x2="56.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="78.0" y1="268.0" x2="70.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="92.0" y1="268.0" x2="84.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="106.0" y1="268.0" x2="98.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="120.0" y1="268.0" x2="112.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="134.0" y1="268.0" x2="126.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="148.0" y1="268.0" x2="140.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="162.0" y1="268.0" x2="154.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="176.0" y1="268.0" x2="168.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="190.0" y1="268.0" x2="182.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="204.0" y1="268.0" x2="196.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="218.0" y1="268.0" x2="210.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="232.0" y1="268.0" x2="224.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="246.0" y1="268.0" x2="238.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="260.0" y1="268.0" x2="252.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="274.0" y1="268.0" x2="266.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="288.0" y1="268.0" x2="280.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="302.0" y1="268.0" x2="294.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="316.0" y1="268.0" x2="308.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="330.0" y1="268.0" x2="322.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="344.0" y1="268.0" x2="336.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><line x1="358.0" y1="268.0" x2="350.0" y2="276.0" stroke="currentColor" stroke-width="1" opacity="0.5"/><text x="202.0" y="258.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">chạm đất: lúc t</text><path d="M112.0,66.0 H118.0 V266.0 H112.0" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="106.0" y="171.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">h = 20 m</text><path d="M346.0,116.0 H352.0 V266.0 H346.0" fill="none" stroke="#fb923c" stroke-width="1.6"/><text x="344.0" y="196.0" fill="#fb923c" font-size="14" font-weight="700" text-anchor="end">giây cuối: ?</text><line x1="40.0" y1="60.0" x2="40.0" y2="118.0" stroke="currentColor" stroke-width="2"/><path d="M45.0,109.3 L40.0,118.0 L35.0,109.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14.0" y="136.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">chiều (+)</text><text x="186.0" y="71.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">chậu hoa</text><line x1="300.0" y1="52.0" x2="300.0" y2="96.0" stroke="#34d399" stroke-width="2.8"/><path d="M305.5,86.5 L300.0,96.0 L294.5,86.5" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="310.0" y="82.0" fill="#34d399" font-size="18" font-weight="700" text-anchor="start" font-style="italic" font-family="serif">g</text></svg><figcaption>Hình 4. Chậu hoa tuột khỏi móc ở ban công cao 20 m. Chiều dương hướng xuống, gốc tại móc. Quãng "giây cuối" là từ vị trí lúc <em>t</em> − 1 tới mặt đất.</figcaption></figure>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem lời giải</summary>
-<ol class="tl-steps">
-<li><strong>Thời gian rơi:</strong> $$t = \sqrt{\dfrac{2h}{g}} = \sqrt{\dfrac{2 \cdot 20}{10}} = 2\ \text{s}$$</li>
-<li><strong>Vận tốc chạm đất:</strong> ${v = gt = 10 \cdot 2 = 20\ \text{m/s}}$</li>
-<li><strong>Giây cuối</strong> là từ ${t = 1\ \text{s}}$ đến ${t = 2\ \text{s}}$. Lúc ${t = 1\ \text{s}}$ chậu đã rơi ${\tfrac{1}{2} \cdot 10 \cdot 1^2 = 5\ \text{m}}$ nên giây cuối rơi ${20 - 5 = 15\ \text{m}}$.</li>
-<li><strong>Kiểm tra:</strong> ${v^2 = 400}$ và ${2gh = 2 \cdot 10 \cdot 20 = 400}$ ✓. Hai giây liên tiếp được ${5\ \text{m}}$ rồi ${15\ \text{m}}$, đúng tỉ lệ ${1 : 3}$ ✓</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu</p>
-<p>Cùng đề, nhưng chậu rơi từ độ cao ${45\ \text{m}}$.</p>
-<ol class="tl-steps">
-<li>${t = \sqrt{\dfrac{2 \cdot 45}{10}} = 3\ \text{s}}$</li>
-<li><strong>Bước 2 (em điền):</strong> $v = \;?$ — gợi ý: mỗi giây vận tốc tăng $10\ \text{m/s}$.</li>
-<li><strong>Bước 3 (em điền):</strong> quãng đường giây cuối $= \;?$ — gợi ý: lúc ${t = 2\ \text{s}}$ chậu đã rơi bao xa?</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Xem bước 2–3</summary>
-<p>Bước 2: ${v = 10 \cdot 3 = 30\ \text{m/s}}$<br>Bước 3: ${45 - \tfrac{1}{2} \cdot 10 \cdot 2^2 = 45 - 20 = 25\ \text{m}}$<br>Kiểm: ba giây được 5, 15, 25 m, đúng tỉ lệ 1 : 3 : 5 ✓.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Chọn gốc tại chỗ chậu tuột, chiều dương hướng xuống, gốc thời gian lúc tuột với $v_0$ bằng không, rồi cho quãng đường rơi tự do theo $t$ bằng độ cao $h$ để tìm thời gian rơi $t$.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<ul>
+<li>a) ${t = 2\ \text{s}}$</li>
+<li>b) ${v = 20\ \text{m/s}}$</li>
+<li>c) Giây cuối rơi ${15\ \text{m}}$</li>
+</ul>
+<p><strong>Tự kiểm:</strong></p>
+<ul>
+<li>${v^2 = 400}$ phải bằng ${2gh = 2 \cdot 10 \cdot 20}$.</li>
+<li>Giây đầu ${5\ \text{m}}$, giây sau ${15\ \text{m}}$: đúng tỉ lệ ${1 : 3}$.</li>
+</ul>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu: <a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (câu a, c) · <a href="#muc=bai-tap-mau&amp;dang=1">Dạng 1</a> (câu b).</p>
 </div>
 
 <details class="tl-details tl-more">
 <summary>🔁 Thử sức đổi số: độ cao gấp 4 đề gốc 20 m (tức 80 m) thì thời gian rơi có gấp 4?</summary>
 <p>${t = \sqrt{\dfrac{2 \cdot 80}{10}} = 4\ \text{s}}$ — chỉ gấp đôi đề gốc 20 m (Bẫy 3). Vận tốc chạm đất ${40\ \text{m/s}}$, cũng gấp đôi. Giây cuối: ${80 - 45 = 35\ \text{m}}$.</p>
 </details>
-
-<p>⚠ Rút $h$ từ $v^2 = 2gh$: đừng quên số 2 ở mẫu.</p>
 
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl55-q7-conf" value="chac"> Chắc</label>
@@ -1917,7 +2176,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>VI. Đời sống và tổng kết</h3>
+<h3 data-tap="5.3">VI. Đời sống và tổng kết</h3>
 
 <details class="tl-details tl-more">
 <summary>🏗️ Bấm xem: bốn nơi sự rơi tự do đang có mặt</summary>
@@ -1940,19 +2199,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Rơi trong không khí</strong>: nhanh chậm do lực cản, không do nặng nhẹ.</li>
-<li><strong>Rơi tự do</strong>: chỉ trọng lực · lực cản không đáng kể cũng tính.</li>
-<li><strong>Đặc điểm</strong>: thẳng đứng · trên xuống · nhanh dần đều.</li>
-<li><strong>Công thức</strong>: $v = gt$ · $s = \tfrac{1}{2}gt^2$ · $v^2 = 2gs$</li>
-<li><strong>Chạm đất</strong>: $t = \sqrt{2h/g}$ · $v = \sqrt{2gh}$</li>
-<li><strong>Gia tốc $g$</strong>: cùng nơi cùng $g$ · ≈ 9,8 m/s² · đổi theo vĩ độ, độ cao.</li>
-<li>Đọc đề: "thả, tuột" là $v_0 = 0$ · "giây thứ n" khác "n giây" · $h$ gấp 4 thì $t$ gấp 2.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·2, 2·3, 3·1</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/chuong-2-lop-10-57be28/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/chuong-2-lop-10-57be28/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

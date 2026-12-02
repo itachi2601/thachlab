@@ -12,16 +12,13 @@ sys.path.insert(0, str(ROOT / ".claude/skills/soan-bai-ly-thuyet-tuong-tac/scrip
 from svg_lib import RED, BLUE, ORG, GRN, wrap, chevron
 COL = {"r": RED, "b": BLUE, "o": ORG, "g": GRN, "k": "currentColor"}
 
-
 def fmt(x, nd=2):
     """Làm tròn nửa lên, trả chuỗi dấu phẩy thập phân kiểu Việt."""
     q = Decimal(1).scaleb(-nd)
     return str(Decimal(repr(round(x, 10))).quantize(q, rounding=ROUND_HALF_UP)).replace(".", ",")
 
-
 def mth(s):
     return s.replace(",", "{,}")
-
 
 class Canvas:
     def __init__(self, name, w, h):
@@ -81,8 +78,6 @@ class Canvas:
             s = s.replace('<figure class="fig" data-tl="1">', f'<figure class="fig" data-tl="1" data-exp="{exp}">', 1)
         return s
 
-
-
 ERR = []
 
 # ================= Mô hình số liệu (dùng chung cho hình, bảng, lời văn và file thí nghiệm). Thời gian tính bằng mili-giây (số nguyên).
@@ -93,10 +88,8 @@ VE_T, VF_T = math.sqrt(2 * A_ * NE), math.sqrt(2 * A_ * (NE + S1))       # tốc
 TEF_T = (VF_T - VE_T) / A_                                               # thời gian thật E -> F
 DS_MM, DD_MM = 0.5, 0.05                                                 # nửa ĐCNN: thước mm, thước kẹp 0,1 mm
 
-
 def r_half(x, nd=0):
     return float(Decimal(repr(round(x, 9))).quantize(Decimal(1).scaleb(-nd), rounding=ROUND_HALF_UP))
-
 
 def bao_cao(L_m, dL_mm, t_ms):
     """Xử lý như báo cáo thực hành: t̄ làm tròn tới 1 ms, độ lệch tính từ t̄ đã làm tròn, Δt = lệch TB + 1 ms (đồng hồ hiện số)."""
@@ -107,7 +100,6 @@ def bao_cao(L_m, dL_mm, t_ms):
     v = L_m / (tb / 1000)
     dll, dlt = dL_mm / 1000 / L_m * 100, dt / tb * 100
     return dict(tb=tb, dev=dev, dtb=dtb, dt=dt, v=v, dll=dll, dlt=dlt, dlv=dll + dlt, dv=v * (dll + dlt) / 100)
-
 
 T1 = [835, 838, 837]                       # MODE A<->B, đoạn EF
 T2 = [24, 23, 24]                          # MODE B, bi chắn cổng F
@@ -176,7 +168,7 @@ for x, n in ((330, "A"), (372, "B")):
 c.add('<path d="M130,70 C175,70 170,205 250,200 C310,196 330,190 330,157" fill="none" stroke="' + BLUE + '" stroke-width="2" stroke-dasharray="5 4"/>')
 c.text(170, 214, "dây nối vào ổ A", BLUE, anchor="middle")
 fig1 = c.svg("Bên trái là cổng quang điện hình chữ U úp, giữa hai trụ có tia hồng ngoại nét đứt màu đỏ; bên phải là đồng hồ đo thời gian hiện số có màn hình 0,000, nút RESET, núm MODE và hai ổ cắm A, B; dây nối cổng quang vào ổ A",
-              "Hình 1. Cổng quang điện và đồng hồ đo thời gian hiện số.<br>Vật chắn tia hồng ngoại thì cổng báo cho đồng hồ.<br>Núm MODE có năm vị trí: A, B, A + B, A ↔ B, T.")
+              "Hình 1. Cổng quang điện và đồng hồ đo thời gian hiện số.")
 ERR += c.check()
 
 # ================= Hình 2: bố trí máng nghiêng, nam châm điện, hai cổng E, F
