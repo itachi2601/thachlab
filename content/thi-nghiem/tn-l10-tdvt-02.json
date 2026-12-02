@@ -57,12 +57,19 @@
    [10, 2, 31.42, 20, 15.71, 10.0],
    [30, 4, 94.25, 60, 23.56, 15.0]
   ],
-  "ghi_chu": "Tính từ mô hình (không đo). Hàng 1 là ví dụ trong bài."
+  "ghi_chu": "Tính từ mô hình (không đo). Hàng 1 là ví dụ trong bài. Ca tự suy cho clip xedkb (v2): R = 30 cm, t = 5 s → s = 94,25 cm, d = 60 cm, tốc độ trung bình 18,85 cm/s, |v_tb| = 12 cm/s; Dự đoán ngược: biết t = 5 s, |v_tb| = 12 cm/s → d = 60 cm → R = 30 cm. Ca tự suy cho câu chốt clip: xe 2 đi gấp khúc A → C → B (C là đỉnh cung, hai đoạn R√2 ≈ 42,43 cm), cũng 5 s → s2 ≈ 84,85 cm, tốc độ trung bình ≈ 16,97 cm/s < 18,85 cm/s; d vẫn 60 cm nên |v_tb| = 12 cm/s, bằng xe 1."
  },
  "ket_qua_ky_vong": "Tốc độ trung bình ≈ 15,7 cm/s lớn hơn độ lớn vận tốc trung bình 10 cm/s; tỉ số luôn 2/π với nửa vòng tròn.",
  "hien_tuong_hay_sai": [
   "Lấy quãng đường cung chia thời gian làm độ lớn vận tốc trung bình.",
   "Vẽ vận tốc tức thời theo hướng A → B (hướng của vận tốc trung bình) thay vì tiếp tuyến cung."
+ ],
+ "gia_thuyet": "Tốc độ trung bình lấy quãng đường chia thời gian; độ lớn vận tốc trung bình lấy độ dịch chuyển (đoạn thẳng từ điểm đầu tới điểm cuối) chia thời gian. Trên đường cong, quãng đường dài hơn độ dịch chuyển nên tốc độ trung bình lớn hơn.",
+ "du_doan_neu_dung": "Nếu đúng thì với nửa vòng tròn, tốc độ trung bình bằng πR/t, độ lớn vận tốc trung bình bằng 2R/t, tỉ số luôn 2/π ≈ 0,64 với mọi R, t; một xe đi thẳng từ A tới B trong cùng thời gian có cùng vận tốc trung bình.",
+ "khong_chung_minh": [
+  "Số liệu tính từ mô hình xe chạy đều trên cung, chưa đo xe thật.",
+  "Vận tốc trung bình không cho biết xe chạy đều hay lúc nhanh lúc chậm trên đường đi.",
+  "Không nói gì về hướng vận tốc tức thời tại từng điểm của cung."
  ],
  "goi_y_mo_phong": {
   "loai": "2d_dong_hoc",
