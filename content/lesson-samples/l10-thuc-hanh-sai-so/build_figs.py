@@ -175,7 +175,7 @@ ERR += [] if all(abs((X1(v + 1) - X1(v)) - 55) < 1e-9 for v in range(9, 15)) els
 ERR += [] if abs((X1(12) - b1) - (b2 - X1(12))) < 1e-9 and abs((b2 - b1) - 55) < 1e-9 else ["f1: khoảng ±0,5 mm lệch tâm"]
 ERR += [] if (c.arrows["l"][2] > X1(13) and c.arrows["r"][2] < X1(14)) else ["f1: mũi tên ĐCNN ra ngoài hai vạch"]
 fig1 = c.svg("Thước kẻ vạch chia 1 milimét; mép cục tẩy nằm đúng vạch 12; dưới thước là khoảng ± 0,5 mm quanh vạch 12 cho đầu này",
-             "Hình 1. Thước vạch 1 mm (ĐCNN = 1 mm). Mép cục tẩy nằm đúng vạch 12, đầu này sai tối đa nửa ĐCNN (đoạn xanh). Đầu kia đặt ở vạch 0 cũng vậy, nên kết quả ghi (12 ± 1) mm: sai số dụng cụ bằng một ĐCNN.",
+             "Hình 1. Thước vạch 1 mm. Mỗi đầu cục tẩy sai tối đa nửa ĐCNN (đoạn xanh), nên ghi (12 ± 1) mm.",
              exp="tn-l10-sai-so-02")
 ERR += c.check()
 
@@ -205,7 +205,7 @@ ngoai = [i + 1 for i, x in enumerate(TC) if not (X2(LO) <= X2(x / 100) <= X2(HI)
 ERR += [] if ngoai == [2, 5] else [f"f2: chấm ngoài đoạn {ngoai} khác lần 2, 5"]
 ERR += [] if all(X2(19.7) >= 30 - 1e-9 and 24 <= X2(x / 100) <= 396 for x in TC) else ["f2: chấm ra ngoài trục"]
 fig2 = c.svg("Trục thời gian: năm chấm là năm lần đo, vạch xanh dương là giá trị trung bình 20,07 s, đoạn xanh lá từ 19,92 s đến 20,22 s là kết quả 20,07 ± 0,15 s",
-             "Hình 2. Năm lần đo thời gian 10 dao động (chấm cam) và kết quả <em>t</em> = (20,07 ± 0,15) s (đoạn xanh lá). Lần 2 (19,85 s) và lần 5 (20,23 s) nằm ngoài đoạn: Δ<em>t</em> là sai số trung bình, không phải sai số lớn nhất. Số liệu minh hoạ.",
+             "Hình 2. Năm lần đo (chấm cam) và <em>t</em> = (20,07 ± 0,15) s (đoạn xanh lá).<br>Hai lần nằm ngoài đoạn: Δ<em>t</em> là sai số trung bình, không phải lớn nhất.",
              exp="tn-l10-sai-so-01")
 ERR += c.check()
 
@@ -236,7 +236,7 @@ ERR += [] if any(x < XT for x in RB) and any(x > XT for x in RB) and abs(mB - XT
 ERR += [] if all(abs(x - m) >= 8 for x in RA for m in [mA]) and all(abs(x - mB) >= 8 for x in RB) else ["f3: chấm che vạch trung bình"]
 ERR += [] if c.arrows["gap"][2] > c.arrows["gap"][0] and abs(c.arrows["gap"][2] - mA) < 3 else ["f3: mũi tên 'vẫn lệch' sai chiều"]
 fig3 = c.svg("Hai hàng năm lần đo quanh đường nét đứt giá trị thật: hàng trên cả năm chấm nằm lệch về bên phải nên trung bình vẫn lệch; hàng dưới các chấm tản hai bên và trung bình trùng giá trị thật",
-             "Hình 3. Năm lần đo (chấm cam) so với giá trị thật (nét đứt). Vạch đỏ là trung bình. Hàng trên: sai số hệ thống, trung bình vẫn lệch. Hàng dưới: sai số ngẫu nhiên, trung bình sát giá trị thật. Số liệu minh hoạ.")
+             "Hình 3. Chấm cam: năm lần đo; nét đứt: giá trị thật; vạch đỏ: trung bình.<br>Trên: hệ thống, trung bình vẫn lệch. Dưới: ngẫu nhiên, trung bình sát giá trị thật.")
 ERR += c.check()
 
 if ERR:
