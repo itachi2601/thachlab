@@ -181,17 +181,17 @@ A_GIO = P_GIO * H_GIO
 A_CON = A_DAO - A_GIO
 N_CON = A_CON / A1
 assert A_GIO == 600 and A_CON == 600 and N_CON == 300
-N_MAI = 20
-Q8 = {"A": N_MAI * P_TAM / 1000, "B": N_MAI * P_TAM / 1000 * H_NANG, "C": N_MAI * P_TAM * H_NANG, "D": P_TAM / 1000 * H_NANG}
-assert Q8 == {"A": 10, "B": 40, "C": 40000, "D": 2} and len(set(Q8.values())) == 4
+N_MAI, H_Q8 = 16, 5
+Q8 = {"A": N_MAI * P_TAM / 1000, "B": N_MAI * P_TAM / 1000 * H_Q8, "C": N_MAI * P_TAM * H_Q8, "D": P_TAM / 1000 * H_Q8}
+assert Q8 == {"A": 8, "B": 40, "C": 40000, "D": 2.5} and len(set(Q8.values())) == 4
 
 TOK = {"__BANG_TN1__": bang1, "__P_OK__": P_OK, "__NHAN_XET_TN1__": NX1, "__PHUT__": str(PHUT),
        "__A_DAO__": vn(A_DAO, 0), "__H_NANG__": str(H_NANG), "__P_TAM__": str(P_TAM), "__P_TAM_KW__": vn(P_TAM / 1000, 1),
        "__A1__": vn(A1, 0), "__N_TAM__": vn(N_TAM, 0), "__P_HE__": vn(P_HE, 0), "__S_TAM__": vn(S_TAM, 1),
        "__S_HE__": vn(S_HE, 0), "__SAN__": str(math.floor(SAN)), "__H_MUA__": str(H_MUA), "__A1_MUA__": vn(A1_MUA, 1),
        "__N_MUA__": vn(N_MUA, 0), "__P_GIO__": vn(P_GIO, 0), "__H_GIO__": str(H_GIO), "__A_GIO__": vn(A_GIO, 0),
-       "__A_CON__": vn(A_CON, 0), "__N_CON__": vn(N_CON, 0), "__N_MAI__": str(N_MAI),
-       "__Q8_A__": vn(Q8["A"], 0), "__Q8_B__": vn(Q8["B"], 0), "__Q8_C__": vn(Q8["C"], 0), "__Q8_D__": vn(Q8["D"], 0)}
+       "__A_CON__": vn(A_CON, 0), "__N_CON__": vn(N_CON, 0), "__N_MAI__": str(N_MAI), "__H_Q8__": str(H_Q8),
+       "__Q8_A__": vn(Q8["A"], 0), "__Q8_B__": vn(Q8["B"], 0), "__Q8_C__": vn(Q8["C"], 0), "__Q8_D__": vn(Q8["D"], 1)}
 
 # ---------- Dựng theory.html
 h = (HERE / "theory.src.html").read_text(encoding="utf8")
