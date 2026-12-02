@@ -14,6 +14,12 @@
   "giaothoa.khoang_van"
  ],
  "muc_tieu": "Thấy giao thoa sóng âm và hiểu cực tiểu là do hai sóng triệt tiêu, không phải không có sóng.",
+ "gia_thuyet": "Hai loa chung một máy phát là hai nguồn kết hợp; trên đường đi ngang, chỗ mức âm nhỏ là chỗ hai sóng tới ngược pha triệt tiêu, vị trí các chỗ đó phụ thuộc bước sóng.",
+ "du_doan_neu_dung": "Mức âm đo được lên xuống xen kẽ khi đi ngang; giảm tần số 680 → 340 Hz (bước sóng 0,5 → 1 m) thì các chỗ nhỏ dời xa vị trí giữa, thưa ra; bịt một loa ở chỗ nhỏ thì mức âm tăng lên.",
+ "khong_chung_minh": [
+  "Bỏ qua tiếng dội từ tường, trần, sàn: phòng thật có phản xạ nên chỗ nhỏ không về đúng 0.",
+  "Coi biên độ hai sóng bằng nhau; thực tế loa xa hơn cho sóng yếu hơn nên cực tiểu không triệt tiêu hẳn."
+ ],
  "dung_cu": [
   {
    "ten": "Máy phát âm tần số",
@@ -144,7 +150,7 @@
     2.5
    ]
   ],
-  "ghi_chu": "Tính từ mô hình; thực tế phòng có phản xạ nên lệch."
+  "ghi_chu": "Tính từ mô hình; thực tế phòng có phản xạ nên lệch. i = λD/a chỉ gần đúng khi λ ≪ a; với a = 1 m, D = 3 m cực đại thật ≈ 1,75 m. Clip tính theo hiệu đường đi đúng (cực tiểu gần giữa ±0,785 m ở 680 Hz, ±1,75 m ở 340 Hz), không ghi i. Ca tự suy cho câu chốt clip: f = 680 Hz, v = 340 m/s → λ = 0,5 m; cực tiểu gần giữa nhất có hiệu đường đi λ/2 = 0,25 m."
  },
  "ket_qua_ky_vong": "f = 680 Hz, a = 1 m, D = 3 m: lam = 0,5 m, i = 1,5 m.",
  "hien_tuong_hay_sai": [
