@@ -127,14 +127,14 @@ b += line(60, 195, 400, 195, "currentColor", 2)
 b += line(60, 195, 60, 40, "currentColor", 2)
 b += text(400, 214, "T (K)", "currentColor", 11, "end", "600")
 b += f'<polyline fill="none" stroke="{GRN}" stroke-width="2.6" points="60,195 350,54"/>'
-for x, y, nhan in ((197, 128, "300"), (334, 62, "600")):
+for x, y, nhan in ((197, 128, "200"), (334, 62, "400")):
     b += line(x, y, x, 195, "currentColor", 1.2, "5 4", .55)
     b += line(60, y, x, y, "currentColor", 1.2, "5 4", .55)
     b += line(x, 190, x, 200, "currentColor", 1.8)
     b += text(x, 214, nhan, "currentColor", 11, "middle", "600")
 b += dot(197, 128, 5, GRN) + dot(334, 62, 5, GRN)
-b += text(203, 142, "6,2", GRN, 11, "start", "700")
-b += text(352, 48, "12,4", GRN, 11, "start", "700")
+b += text(203, 142, "4,1", GRN, 11, "start", "700")
+b += text(352, 48, "8,3", GRN, 11, "start", "700")
 b += text(66, 84, "gấp đôi T thì gấp đôi động năng", ORG, 11, "start", "700")
 b += text(60, 234, "Mọi chất khí đều nằm trên cùng một đường — chỉ phụ thuộc T.", "currentColor", 11, "start", "600")
 fig4 = wrap("0 0 420 244",
