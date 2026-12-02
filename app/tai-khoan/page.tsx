@@ -221,7 +221,9 @@ function Account(){
   const records:CncLearningRecord[]=activeCourseId!==null&&recordsState!==null&&recordsState.courseId===activeCourseId?recordsState.items:[];
 
   if(!session)return <p className="rounded-2xl border border-line bg-panel p-6 text-muted">Đang tải không gian học tập…</p>;
-  const welcome=(v:WelcomeVariant)=><WelcomePanel variant={v} userId={session.user.id} name={profile?.full_name} loginKey={v==="welcome_back"?session.user.last_sign_in_at:undefined}/>;
+  // SV CTTC: nút chính của bảng chào vào trang học của đúng môn đang chọn (AVCN → /lop-hoc/avcn), không về /khoa-hoc (lớp Vật lí).
+  const cttcHref=enrollment&&enrollment.status==="active"&&learningHrefOf(enrollment.subjectCode)!=="/tai-khoan"?learningHrefOf(enrollment.subjectCode):undefined;
+  const welcome=(v:WelcomeVariant)=><WelcomePanel variant={v} userId={session.user.id} name={profile?.full_name} loginKey={v==="welcome_back"?session.user.last_sign_in_at:undefined} primaryHref={v==="cttc_active"?cttcHref:undefined}/>;
   if(isStaff&&wantedSubject)return <p className="rounded-2xl border border-line bg-panel p-6 text-muted">Đang mở bảng điều khiển lớp…</p>;
   if(isStaff)return <>{welcome(profile?.role==="admin"?"admin":"instructor")}<StaffAccountCard/><LazyErrorBoundary><StaffWeekPlan/></LazyErrorBoundary></>;
   if(isParent)return <>{welcome("parent")}<ParentAccountCard/></>;

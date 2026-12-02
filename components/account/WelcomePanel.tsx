@@ -70,20 +70,21 @@ const CONTENT: Record<WelcomeVariant, Content> = {
   cttc_join: {
     tone: "orange",
     title: "Nhập mã khóa để vào lớp thực hành",
-    lead: "Mã dạng CNC-XXXXXX hoặc TP-XXXXXX do giảng viên cung cấp. Gửi yêu cầu xong, chờ giảng viên duyệt.",
-    primary: { label: "Xem học liệu", href: "/khoa-hoc" },
+    lead: "Mã khóa (ví dụ AVCN-CK23A, CNC-XXXXXX) do giảng viên cung cấp. Gửi yêu cầu xong, chờ giảng viên duyệt.",
+    primary: { label: "Xem các học phần CTTC", href: "/lop-hoc/cttc" },
   },
   cttc_pending: {
     tone: "orange",
     title: "Yêu cầu vào khóa đang chờ duyệt",
-    lead: "Giảng viên sẽ duyệt sớm. Trong lúc chờ, xem trước danh sách khóa học của ThachLab.",
-    primary: { label: "Xem khóa học", href: "/khoa-hoc" },
+    lead: "Giảng viên sẽ duyệt yêu cầu. Trong lúc chờ, có thể xem trước các học phần CTTC.",
+    primary: { label: "Xem các học phần CTTC", href: "/lop-hoc/cttc" },
   },
   cttc_active: {
     tone: "orange",
-    title: "Buổi thực hành",
-    lead: "Trước giờ máy: đọc lại bài, xem video thao tác, tự đánh giá theo rubric. Nhớ an toàn lao động trước khi vận hành.",
-    primary: { label: "Vào khóa học", href: "/khoa-hoc" },
+    title: "Học phần đang học",
+    lead: "Trước buổi học: đọc lại bài, làm câu tự kiểm. Học phần xưởng: xem video thao tác và nhớ an toàn lao động trước khi vận hành.",
+    // /tai-khoan truyền primaryHref = trang học của đúng môn (learningHrefOf); không có thì về hub CTTC.
+    primary: { label: "Vào bài học", href: "/lop-hoc/cttc" },
     secondary: [{ label: "Đổi mật khẩu", href: "/tai-khoan/doi-mat-khau" }],
   },
   instructor: {
@@ -154,8 +155,11 @@ export default function WelcomePanel({
   userId,
   name,
   loginKey,
+  primaryHref,
 }: {
   variant: WelcomeVariant;
+  /** Ghi đè đích nút chính (vd. SV CTTC → trang học của môn đang ghi danh, 03/12/2026: trước đó trỏ /khoa-hoc = lớp Vật lí). */
+  primaryHref?: string;
   userId: string;
   name?: string | null;
   /** Dấu của lần đăng nhập (user.last_sign_in_at): đổi mỗi lần đăng nhập lại nên bảng hiện lại; làm mới token không đổi. */
@@ -199,7 +203,7 @@ export default function WelcomePanel({
         </div>
       )}
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <Link href={c.primary.href} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-bold text-white">
+        <Link href={primaryHref ?? c.primary.href} className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-bold text-white">
           {c.primary.label}
           <ArrowRight size={15} />
         </Link>
