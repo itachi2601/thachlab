@@ -15,7 +15,7 @@ exam = {
          "options": ["Một chấm sáng nhỏ, rất chói", "Một vùng tối hình tròn, viền rất rõ", "Vùng sáng loang rộng dần, không lúc nào thu nhỏ", "Chỉ có bóng của chiếc kính, không có vết sáng"],
          "answer": 0, "explanation": "Giữa dày, rìa mỏng là thấu kính hội tụ: chùm nắng gần song song gom về một chấm nhỏ tại tiêu điểm."},
         {"type": MC, "question": "Dựng ảnh qua thấu kính hội tụ bằng tia qua quang tâm và tia song song trục chính, hai tia ló loe xa nhau, không cắt nhau sau thấu kính. Vật đang nằm ở đâu?",
-         "options": ["Xa hơn 2f kể từ thấu kính", "Đúng tại khoảng cách 2f", "Giữa F và vị trí cách O một đoạn 2f", "Giữa quang tâm O và F"],
+         "options": ["Xa hơn 2f kể từ thấu kính", "Đúng tại khoảng cách 2f", "Trong khoảng từ F đến 2f (f < d < 2f)", "Giữa quang tâm O và F"],
          "answer": 3, "explanation": "Khi d < f, tia qua O dốc hơn tia qua F' nên hai tia ló loe ra; phải kéo dài ngược mới gặp nhau, cho ảnh ảo."},
         {"type": MC, "question": "Thấu kính hội tụ có f = 8 cm, vật đặt cách thấu kính 12 cm. Ảnh cách thấu kính:",
          "options": ["4,8 cm", "24 cm", "20 cm", "4 cm"],

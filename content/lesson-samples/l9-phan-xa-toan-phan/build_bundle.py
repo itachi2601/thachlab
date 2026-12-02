@@ -55,11 +55,11 @@ exam = {
          "answer": 3,
          "explanation": "Phản xạ toàn phần trả lại gần như toàn bộ ánh sáng, còn lớp bạc của gương luôn hấp thụ một phần."},
         {"type": MC,
-         "question": "Đèn dưới đáy bể bơi (nước n = 1,33). Một tia tới mặt nước với góc tới 50°. Tia đó:",
-         "options": ["Ló ra với góc khúc xạ 50°", "Ló ra, đi sát mặt nước (r = 90°)",
-                     "Bị phản xạ toàn phần vào nước", "Ló ra với góc khúc xạ nhỏ hơn 50°"],
+         "question": "Đèn dưới đáy bể bơi (nước n = 1,33). Một tia tới mặt nước với góc tới 47°. Tia đó:",
+         "options": ["Ló ra với góc khúc xạ 47°", "Bị phản xạ toàn phần vào nước",
+                     "Ló ra với góc khúc xạ khoảng 77°", "Ló ra với góc khúc xạ nhỏ hơn 47°"],
          "answer": 2,
-         "explanation": "Góc tới hạn ≈ 48,8° < 50°; thử 1,33·sin 50° ≈ 1,02 > 1 nên không có tia ló, ánh sáng phản xạ toàn phần."},
+         "explanation": "Góc tới hạn ≈ 48,8° > 47° nên tia ló ra; sin r = 1,33·sin 47° ≈ 0,973, r ≈ 77° (lệch xa pháp tuyến)."},
     ],
 }
 
