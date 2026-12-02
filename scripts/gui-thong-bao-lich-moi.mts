@@ -56,9 +56,9 @@ const ids = [...hocSinh.map((p) => p.id), ...troGiang.map((t) => t.user_id)];
 const { data: daGui } = await sb.from("notifications").select("user_id,kind").in("kind", [KIND_HS, KIND_TG]).in("user_id", ids);
 const da = new Set((daGui ?? []).map((n) => `${n.user_id}|${n.kind}`));
 
-const rows: { user_id: string; kind: string; title: string; body: string; href: string | null }[] = [];
+const rows: { user_id: string; kind: string; title: string; body: string; href: string }[] = [];
 for (const p of hocSinh) if (!da.has(`${p.id}|${KIND_HS}`))
-  rows.push({ user_id: p.id, kind: KIND_HS, title: "Lịch học Vật lí dự kiến – xin ý kiến", body: bodyHS(p.class_name), href: null });
+  rows.push({ user_id: p.id, kind: KIND_HS, title: "Lịch học Vật lí dự kiến – xin ý kiến", body: bodyHS(p.class_name), href: "/thong-bao" });
 for (const t of troGiang) if (!da.has(`${t.user_id}|${KIND_TG}`))
   rows.push({ user_id: t.user_id, kind: KIND_TG, title: "Lịch dạy dự kiến – thầy xin ý kiến con", body: bodyTG(t.short_name || t.full_name), href: "/tro-giang" });
 
