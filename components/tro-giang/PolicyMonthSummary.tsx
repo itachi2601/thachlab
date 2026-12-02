@@ -29,7 +29,7 @@ export default function PolicyMonthSummary({ score }: { score: MonthPolicy }) {
    <div className="flex justify-between border-t border-white/10 pt-3 text-lg font-bold text-white"><dt>{score.closed_at?'Tiền đã chốt':'Tiền tạm tính'}</dt><dd>{money(score.total_pay)}</dd></div>
   </dl>
   <p className="text-xs text-slate-400">Video, thưởng lượt xem và giới thiệu học sinh tính riêng ở mục Video TikTok. Không có thưởng hiệu suất theo giờ.</p>
-  {score.note && <p className="rounded-xl bg-white/5 p-3 text-sm text-slate-300">Ghi chú của thầy: {score.note}</p>}
-  {score.closed_at && <p className="text-xs text-slate-400">Công bố {new Date(score.closed_at).toLocaleString('vi-VN')}. Báo thầy trong 3 ngày nếu cần đối chiếu.</p>}
+  {score.note && <p className="rounded-xl bg-white/5 p-3 text-sm text-slate-300">Ghi chú của giáo viên: {score.note}</p>}
+  {score.closed_at && <p className="text-xs text-slate-400">Công bố {new Date(score.closed_at).toLocaleString('vi-VN')}. Báo giáo viên trong 3 ngày nếu cần đối chiếu.</p>}
  </div>;
 }

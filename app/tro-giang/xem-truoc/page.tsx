@@ -33,10 +33,10 @@ function List() {
   return (
     <div className="space-y-5">
       <Link href="/tro-giang" className="text-sm text-blue-300 underline">← Trang trợ giảng</Link>
-      <h1 className="text-xl font-bold text-white">Đề thầy gửi xem trước</h1>
+      <h1 className="text-xl font-bold text-white">Đề giáo viên gửi xem trước</h1>
       <p className="text-sm text-slate-400">Làm thử từng câu, đáp án hiện ngay sau mỗi câu. Làm xong sẽ sang phân tích tình hình lớp.</p>
       {rows.length === 0 ? (
-        <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-500">Thầy chưa gửi đề nào.</p>
+        <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-500">Giáo viên chưa gửi đề nào.</p>
       ) : (
         <ul className="space-y-2">
           {rows.map((r) => (
@@ -83,7 +83,7 @@ function ExamSearch() {
   return (
     <section className="space-y-3 border-t border-white/10 pt-5">
       <h2 className="text-lg font-bold text-white">Tìm đề khác của lớp</h2>
-      <p className="text-sm text-slate-400">Mọi đề đã đăng trong lớp em trợ giảng — làm thử để chữa bài cho các em.</p>
+      <p className="text-sm text-slate-400">Mọi đề đã đăng trong lớp trợ giảng phụ trách — làm thử để chữa bài cho học sinh.</p>
       <label className="flex items-center gap-2 rounded-2xl border border-white/10 bg-panel px-4 py-3">
         <Search size={16} className="text-slate-500" />
         <input
@@ -140,7 +140,7 @@ function Preview({ examId, classParam }: { examId: number; classParam: number })
         if (!questions.length) return setError("Đề này chưa có câu hỏi.");
         setState({ title: exam.title as string, questions, classId });
       })
-      .catch(() => !cancelled && setError("Không mở được đề — đề chưa đăng hoặc không thuộc lớp em trợ giảng."));
+      .catch(() => !cancelled && setError("Không mở được đề — đề chưa đăng hoặc không thuộc lớp trợ giảng phụ trách."));
     return () => {
       cancelled = true;
     };

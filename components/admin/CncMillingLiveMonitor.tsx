@@ -106,7 +106,7 @@ export default function CncMillingLiveMonitor() {
       <div>
         <span><Radio size={15} /> PHÒNG THI ĐANG TRỰC TIẾP</span>
         <h2>Vận hành máy phay CNC</h2>
-        <p>Học sinh chỉ cần nhập họ tên trong bài kiểm tra. Màn hình tự cập nhật khi các em chọn đáp án hoặc nộp bài.</p>
+        <p>Học sinh chỉ cần nhập họ tên trong bài kiểm tra. Màn hình tự cập nhật khi học sinh chọn đáp án hoặc nộp bài.</p>
       </div>
       <div className="cnc-live-actions">
         <div className="cnc-live-pulse"><i /><strong>LIVE</strong><small>Cập nhật realtime</small></div>

@@ -72,7 +72,7 @@ function Picker() {
       </Link>
       <h1 className="text-xl font-bold text-white">Chữa bài</h1>
       <p className="text-sm text-slate-400">
-        Chọn lớp và đề để xem đáp án, lời giải và tỉ lệ làm đúng từng câu — hỗ trợ thầy chữa bài.
+        Chọn lớp và đề để xem đáp án, lời giải và tỉ lệ làm đúng từng câu — hỗ trợ giáo viên chữa bài.
       </p>
       <select
         aria-label="Chọn lớp"
@@ -104,7 +104,7 @@ function Picker() {
                 <span className="flex-1">
                   {e.title}
                   <span className="block text-xs text-slate-400">
-                    {e.done} em nộp · gần nhất {agoLabel(e.last)}
+                    {e.done} HS nộp · gần nhất {agoLabel(e.last)}
                   </span>
                 </span>
               </button>

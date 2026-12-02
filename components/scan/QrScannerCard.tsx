@@ -33,11 +33,11 @@ function loadJsQr() {
 function messageFor(err: unknown): string {
   const name = err instanceof DOMException ? err.name : "";
   if (name === "NotAllowedError" || name === "SecurityError")
-    return "Em chưa cho phép dùng camera. Bấm vào ổ khoá trên thanh địa chỉ → cho phép Camera, rồi thử lại.";
+    return "Chưa cấp quyền dùng camera. Bấm vào ổ khoá trên thanh địa chỉ → cho phép Camera, rồi thử lại.";
   if (name === "NotFoundError" || name === "OverconstrainedError")
-    return "Không tìm thấy camera sau trên máy này. Em gõ mã đề ở ô bên dưới nhé.";
+    return "Không tìm thấy camera sau trên máy này. Vui lòng nhập mã đề ở ô bên dưới.";
   if (name === "NotReadableError") return "Camera đang bị ứng dụng khác chiếm. Đóng ứng dụng đó rồi thử lại.";
-  return "Không mở được camera. Em gõ mã đề ở ô bên dưới nhé.";
+  return "Không mở được camera. Vui lòng nhập mã đề ở ô bên dưới.";
 }
 
 /** Thời gian giữa hai lần đọc khung hình — 5 lần/giây là đủ bắt mã, không nóng máy. */
@@ -70,7 +70,7 @@ export default function QrScannerCard({ onResult }: { onResult: (text: string) =
     setPhase("starting");
     if (!navigator.mediaDevices?.getUserMedia) {
       setPhase("error");
-      setError("Trình duyệt này không cho mở camera (cần trang https). Em gõ mã đề ở ô bên dưới nhé.");
+      setError("Trình duyệt này không cho mở camera (cần trang https). Vui lòng nhập mã đề ở ô bên dưới.");
       return;
     }
     try {

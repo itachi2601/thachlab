@@ -365,7 +365,7 @@ function ItemForm({
         <div className="space-y-1">
           {isWorkedKind && (
             <p className="text-xs text-muted">
-              Đề gắn ở đây hiện thành từng bài mẫu: em chọn đáp án, bấm &quot;Kiểm tra&quot;
+              Đề gắn ở đây hiện thành từng bài mẫu: học sinh chọn đáp án, bấm &quot;Kiểm tra&quot;
               mới mở lời giải chi tiết.
             </p>
           )}

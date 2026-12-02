@@ -49,7 +49,7 @@ function Inbox() {
             <span className="text-xs text-slate-500">
               {new Date(m.created_at).toLocaleString("vi-VN")} ·{" "}
               {m.recipient_id
-                ? "Gửi riêng cho em"
+                ? "Gửi riêng"
                 : m.class_name
                   ? `Lớp ${m.class_name}`
                   : "Toàn trường"}
@@ -74,7 +74,7 @@ export default function MessagesPage() {
           Tin <span className="text-gradient">nhắn</span>
         </h1>
         <p className="mt-3 mb-10 text-slate-400">
-          Thông báo từ thầy — gửi riêng cho em, cho lớp hoặc toàn trường.
+          Thông báo từ giáo viên: gửi riêng, theo lớp hoặc toàn trường.
         </p>
         <RequireAuth>
           <Inbox />

@@ -5,7 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 const steps = [
   {
     title: "Lý thuyết tương tác",
-    desc: "Mở bằng mục tiêu bài học (khoảng 15–20 phút) và một tình huống đời thường, em dự đoán trước rồi mới học. Mỗi kiến thức có hình vẽ, thí nghiệm để em tự đổi thông số, và câu tự kiểm tra chấm ngay. Có mục \"Những cái bẫy hay gặp\" và \"Trả bài\" để nhớ lại trước khi sang bài tập.",
+    desc: "Mở bằng mục tiêu bài học (khoảng 15–20 phút) và một tình huống đời thường; học sinh dự đoán trước rồi mới học. Mỗi kiến thức có hình vẽ, thí nghiệm để tự đổi thông số, và câu tự kiểm tra chấm ngay. Có mục \"Những cái bẫy hay gặp\" và \"Trả bài\" để nhớ lại trước khi sang bài tập.",
   },
   {
     title: "Bài tập mẫu",
@@ -13,7 +13,7 @@ const steps = [
   },
   {
     title: "Luyện tập và bài tập về nhà",
-    desc: "Mỗi câu hỏi được gắn nhãn theo chủ đề và dạng bài. Làm sai câu nào, em biết ngay cần ôn lại phần nào.",
+    desc: "Mỗi câu hỏi được gắn nhãn theo chủ đề và dạng bài. Làm sai câu nào, biết ngay cần ôn lại phần nào.",
   },
   {
     title: "Kiểm tra",
@@ -31,7 +31,7 @@ export default function Features() {
             Một bài học trên ThachLab diễn ra thế nào
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted">
-            Mỗi bài bắt đầu bằng một câu hỏi từ đời thường rồi mới đến lý thuyết. Phần còn lại em làm ngay trên web: bài tập
+            Mỗi bài bắt đầu bằng một câu hỏi từ đời thường rồi mới đến lý thuyết. Phần còn lại làm ngay trên web: bài tập
             mẫu, luyện tập, bài về nhà và kiểm tra đều được chấm tự động.
           </p>
           <Link

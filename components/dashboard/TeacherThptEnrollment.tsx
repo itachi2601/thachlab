@@ -351,13 +351,13 @@ function CourseBlock({ course, students, topics, onChanged }: { course: ThptCour
               onChange={(e) => setCurrentTopic(e.target.value ? Number(e.target.value) : null)}
               className={`${inputCls} mt-2 w-full max-w-md`}
             >
-              <option value="">— chưa đặt (em vào trễ sẽ không có danh sách bù) —</option>
+              <option value="">— chưa đặt (HS vào trễ sẽ không có danh sách bù) —</option>
               {topics.map((t) => (
                 <option key={t.id} value={t.id}>{t.name}</option>
               ))}
             </select>
             <p className="mt-1 text-xs text-slate-500">
-              Mọi bài từ đầu tới mốc này là phần em vào trễ phải bù (trừ bài em đã học nơi khác). Cập nhật mỗi khi qua bài mới.
+              Mọi bài từ đầu tới mốc này là phần HS vào trễ phải bù (trừ bài HS đã học nơi khác). Cập nhật mỗi khi qua bài mới.
             </p>
           </div>
 
@@ -511,7 +511,7 @@ export default function TeacherThptEnrollment({ classId, className, students, on
       <section className="rounded-2xl border border-white/10 bg-panel p-5">
         <h3 className="font-display text-lg font-bold text-white">Ghi danh · khối {className}</h3>
         <p className="mt-1 text-sm text-slate-400">
-          Mở lớp kèm lịch tuần, phụ huynh và học sinh tự đăng ký ở trang <span className="text-slate-200">/khoa-hoc</span>. Duyệt xong là em vào khối
+          Mở lớp kèm lịch tuần, phụ huynh và học sinh tự đăng ký ở trang <span className="text-slate-200">/khoa-hoc</span>. Duyệt xong là học sinh vào khối
           (như duyệt yêu cầu vào lớp). Học phí đóng tại trung tâm — tích tay ở cột phí sau khi trung tâm báo.
         </p>
         <div className="mt-4">

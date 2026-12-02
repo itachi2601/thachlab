@@ -24,7 +24,7 @@ function Group({ title, tone, list, empty }: { title: string; tone: "ok" | "doin
           {list.map((s) => (
             <li key={s.id} className={`inline-flex min-h-8 items-center gap-1 rounded-full px-3 py-1 text-sm ${cls} ${s.me ? "font-bold ring-2 ring-primary" : "font-medium"}`}>
               <span aria-hidden>{mark}</span>
-              {s.me ? "Em" : shortName(s.name)}
+              {s.me ? "Tôi" : shortName(s.name)}
               <span className="sr-only">{tone === "ok" ? " đã nộp" : tone === "doing" ? " đang làm" : " chưa làm"}</span>
             </li>
           ))}
@@ -61,7 +61,7 @@ export default function ClassRoster({ sessionId, stages, now }: { sessionId: num
     <section className="space-y-3 rounded-2xl border border-line bg-panel p-4" aria-label="Cả lớp đang làm bài">
       <div>
         <h2 className="text-base font-bold text-ink">Cả lớp hôm nay</h2>
-        <p className="text-sm text-muted">Tự cập nhật mỗi 20 giây. Chỉ thấy bạn đã nộp hay chưa, không thấy điểm.</p>
+        <p className="text-sm text-muted">Tự cập nhật mỗi 20 giây. Chỉ hiển thị trạng thái đã nộp hay chưa, không hiển thị điểm.</p>
       </div>
       {opened.length > 1 && (
         <div className="flex flex-wrap gap-2" role="tablist" aria-label="Chọn ngày">
@@ -84,10 +84,10 @@ export default function ClassRoster({ sessionId, stages, now }: { sessionId: num
       ) : (
         <>
           <p className="font-semibold text-ink">
-            {done.length}/{all.length} bạn đã nộp
+            {done.length}/{all.length} học sinh đã nộp
           </p>
           <Bar value={done.length} max={all.length} tone="ok" />
-          <Group title="Đã nộp" tone="ok" list={done} empty="Chưa có bạn nào nộp." />
+          <Group title="Đã nộp" tone="ok" list={done} empty="Chưa có học sinh nào nộp." />
           <Group title="Đang làm" tone="doing" list={doing} />
           <Group title="Chưa làm" tone="none" list={none} empty="Cả lớp đã nộp." />
         </>

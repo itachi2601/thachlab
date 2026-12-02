@@ -178,7 +178,7 @@ export default function BugReportWidget() {
         reporterEmail: session ? "" : reporterEmail,
         file,
       });
-      toast("success", "Đã gửi, cảm ơn bạn!");
+      toast("success", "Đã gửi. Cảm ơn góp ý.");
       close();
     } catch (cause) {
       // Lỗi của Supabase là object thường (không phải Error) nên đọc .message thay vì rơi về câu chung chung.
@@ -253,7 +253,7 @@ export default function BugReportWidget() {
                 required
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
-                placeholder="Mô tả lỗi bạn gặp phải, hoặc tính năng bạn muốn đề xuất…"
+                placeholder="Mô tả lỗi gặp phải hoặc tính năng đề xuất…"
                 rows={4}
                 className={inputCls}
               />

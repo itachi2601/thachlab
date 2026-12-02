@@ -267,8 +267,8 @@ export default function ContentSearch({ variant = "public", autoFocus = false }:
         {ready && failed && (
           <p className="mt-2 text-base text-ink">
             {variant === "account"
-              ? "Chưa tải được danh sách bài. Em mở Lớp học để xem."
-              : "Chưa tải được danh sách bài. Em chọn lớp ở phía trên để xem."}
+              ? "Chưa tải được danh sách bài. Mở Lớp học để xem."
+              : "Chưa tải được danh sách bài. Chọn lớp ở phía trên để xem."}
           </p>
         )}
         {ready && !failed && hits && shown.length === 0 && (

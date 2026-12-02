@@ -37,12 +37,12 @@ const SEES = [
   {
     icon: Eye,
     title: "Con đang được phụ đạo phần nào",
-    desc: "Thầy đã nhận phần nào, đã dạy lại chưa, con đã làm đúng lại chưa — cùng bài tập thầy giao.",
+    desc: "Giáo viên đã nhận phần nào, đã dạy lại chưa, con đã làm đúng lại chưa — cùng bài tập giáo viên giao.",
   },
   {
     icon: HeartHandshake,
-    title: "Thầy đã làm gì cho con",
-    desc: "Nhật ký từng việc thầy và trợ giảng làm riêng cho con, ngày nào con tự học, con nắm bài nào vững.",
+    title: "Giáo viên đã làm gì cho con",
+    desc: "Nhật ký từng việc giáo viên và trợ giảng làm riêng cho con, ngày nào con tự học, con nắm bài nào vững.",
   },
 ];
 
@@ -68,9 +68,9 @@ function ResultsTable() {
   const total = TNTHPT_2025.reduce((n, r) => n + r.hs.length, 0);
   return (
     <section id="ket-qua" className="scroll-mt-24">
-      <h2 className="font-display text-lg font-bold text-ink">Kết quả học sinh của thầy</h2>
+      <h2 className="font-display text-lg font-bold text-ink">Kết quả học sinh của thầy Thạch</h2>
       <p className="mt-1 text-ink">
-        Điểm môn Vật lí kì thi tốt nghiệp THPT 2025 của {total} em đạt từ 9,1 trở lên (lớp ôn thầy Thạch dạy tại Trung tâm Tri thức NP).
+        Điểm môn Vật lí kì thi tốt nghiệp THPT 2025 của {total} học sinh đạt từ 9,1 trở lên (lớp ôn thầy Thạch dạy tại Trung tâm Tri thức NP).
       </p>
       <div className="mt-3 overflow-hidden rounded-xl border border-line bg-panel">
         <table className="w-full border-collapse text-left">
@@ -78,7 +78,7 @@ function ResultsTable() {
           <thead>
             <tr className="border-b border-line text-muted">
               <th scope="col" className="w-24 px-4 py-2 text-[15px] font-semibold">Điểm</th>
-              <th scope="col" className="px-4 py-2 text-[15px] font-semibold">Các em đạt mức này</th>
+              <th scope="col" className="px-4 py-2 text-[15px] font-semibold">Học sinh đạt mức này</th>
             </tr>
           </thead>
           <tbody>
@@ -86,7 +86,7 @@ function ResultsTable() {
               <tr key={row.diem} className="border-b border-line align-top last:border-b-0">
                 <th scope="row" className="px-4 py-3 font-display text-2xl font-bold tabular-nums text-primary">{row.diem}</th>
                 <td className="px-4 py-3 text-ink">
-                  <span className="font-semibold">{row.hs.length} em</span>
+                  <span className="font-semibold">{row.hs.length} HS</span>
                   <span className="text-muted"> — {row.hs.map(shortName).join(", ")}</span>
                 </td>
               </tr>
@@ -95,7 +95,7 @@ function ResultsTable() {
         </table>
       </div>
       <p className="mt-2 text-muted">
-        Tên các em được viết tắt họ và tên đệm. Sau khi đăng ký, phụ huynh chỉ thấy điểm của con mình — không thấy điểm của em khác và điểm của con không hiện công khai.
+        Tên học sinh được viết tắt họ và tên đệm. Sau khi đăng ký, phụ huynh chỉ thấy điểm của con mình — không thấy điểm của học sinh khác và điểm của con không hiện công khai.
       </p>
     </section>
   );
@@ -109,7 +109,7 @@ export default function ParentGuestLanding() {
         <h1 className="font-display text-2xl font-bold text-ink sm:text-3xl">Theo dõi việc học của con</h1>
         <p className="parent-copy mt-3 text-ink">
           Đây là trang riêng cho phụ huynh. Phụ huynh xem được con đang học tới đâu, mạnh yếu phần nào —
-          không cần mượn tài khoản của con và không phải nhắn hỏi thầy mỗi tuần.
+          không cần mượn tài khoản của con và không phải nhắn hỏi giáo viên mỗi tuần.
         </p>
       </div>
 
@@ -145,10 +145,10 @@ export default function ParentGuestLanding() {
             </>,
             <>
               Điền <b>họ tên, ngày sinh của con</b> và <b>số điện thoại phụ huynh đã ghi khi đăng ký học</b>. Khớp là nối
-              ngay; thầy và con đều nhận thông báo.
+              ngay; giáo viên và con đều nhận thông báo.
             </>,
             <>
-              Chưa khớp? Bấm gửi yêu cầu để thầy xác nhận, hoặc nhắn Zalo/gọi <b>{phone}</b> để thầy gửi link mời dạng{" "}
+              Chưa khớp? Bấm gửi yêu cầu để giáo viên xác nhận, hoặc nhắn Zalo/gọi <b>{phone}</b> để giáo viên gửi link mời dạng{" "}
               <code className="rounded bg-surface-2 px-1.5 py-0.5 text-[.95em] text-ink">thachlab.id.vn/loi-moi?ma=PH…</code>
             </>,
           ].map((step, i) => (
@@ -196,8 +196,8 @@ export default function ParentGuestLanding() {
           </Link>
         </div>
         <p className="mt-3 text-muted">
-          Tài khoản phụ huynh chỉ để xem: không sửa được điểm, không thấy điểm của bạn khác, không thấy
-          tin nhắn riêng giữa thầy và con.
+          Tài khoản phụ huynh chỉ để xem: không sửa được điểm, không thấy điểm của học sinh khác, không thấy
+          tin nhắn riêng giữa giáo viên và con.
         </p>
       </section>
 
@@ -218,7 +218,7 @@ export default function ParentGuestLanding() {
           />
         )}
         <div>
-          <h2 className="font-display text-lg font-bold text-ink">Thầy đứng lớp</h2>
+          <h2 className="font-display text-lg font-bold text-ink">Giáo viên đứng lớp</h2>
           <p className="mt-1 text-ink">
             Thầy Thạch — hơn {CONTACT.years} năm luyện Vật lý THPT và KHTN 9, thạc sĩ Đại học Bách khoa
             TP.HCM, á khoa đầu vào Đại học Sư phạm Kỹ thuật TP.HCM.

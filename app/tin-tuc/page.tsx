@@ -122,7 +122,7 @@ export default function NewsPage() {
         </h1>
         <p className="mt-3 mb-6 text-slate-400">
           Nội dung ngắn theo lớp và môn học. Các bài kiến thức chuyên sâu nằm trong mục Blog
-          {effectiveClassIds !== null && " — hiển thị theo lớp của em"}.
+          {effectiveClassIds !== null && " — hiển thị theo lớp của tôi"}.
         </p>
         <input
           value={search}

@@ -9,7 +9,7 @@ export const UPDATED = "16/10/2026";
 
 export const PAGE_TITLE = "Quy chế học tập & cách dùng website";
 export const PAGE_INTRO =
-  "Trang này nói em cần làm gì để học tốt ở lớp thầy và dùng ThachLab thế nào cho đỡ mất công. Viết ngắn, đọc một lần là nhớ.";
+  "Trang này nêu những việc học sinh cần thực hiện để học tốt ở lớp và cách sử dụng ThachLab. Nội dung viết ngắn gọn, dễ nhớ.";
 
 const linkCls = "font-medium text-primary underline-offset-2 hover:underline";
 
@@ -40,11 +40,11 @@ export const SECTIONS: Section[] = [
     id: "tren-lop",
     title: "Trên lớp",
     items: [
-      "Mỗi 20 em có một trợ giảng đi cùng thầy.",
-      "10 phút đầu buổi, trợ giảng kiểm bài tập về nhà của cả lớp và ghi lỗi cụ thể lên bài của em.",
-      "Em không làm bài hai buổi liên tiếp thì thầy sẽ hỏi riêng em.",
-      "Khi cả lớp làm bài, trợ giảng đi từng bàn. Trợ giảng gợi ý để em tự làm, không đọc lời giải cho em chép. Em cứ hỏi, đừng ngại.",
-      "Trợ giảng không bàn điểm số hay năng lực của một em trước các em khác.",
+      "Mỗi 20 học sinh có một trợ giảng hỗ trợ giáo viên.",
+      "10 phút đầu buổi, trợ giảng kiểm bài tập về nhà của cả lớp và ghi lỗi cụ thể lên bài của học sinh.",
+      "Học sinh không làm bài hai buổi liên tiếp sẽ được giáo viên trao đổi riêng.",
+      "Khi cả lớp làm bài, trợ giảng đi từng bàn. Trợ giảng gợi ý để học sinh tự làm, không đọc lời giải cho chép. Học sinh được khuyến khích hỏi khi chưa hiểu.",
+      "Trợ giảng không trao đổi về điểm số hay năng lực của một học sinh trước các học sinh khác.",
     ],
   },
   {
@@ -62,18 +62,18 @@ export const SECTIONS: Section[] = [
     id: "kiem-tra",
     title: "Làm bài kiểm tra",
     items: [
-      "Bài kiểm tra mở lúc nào, thầy báo qua chuông thông báo. Quét mã QR trên bảng hoặc bấm link thì em vẫn phải đăng nhập, đăng nhập xong sẽ vào đúng bài.",
+      "Thời gian mở bài kiểm tra được giáo viên thông báo qua chuông thông báo. Khi quét mã QR trên bảng hoặc mở liên kết, học sinh vẫn phải đăng nhập; đăng nhập xong sẽ vào đúng bài.",
       "Câu hỏi có nhãn như đề thi thật: A. B. C. D.; ý a) b) c) d) chọn Đúng hoặc Sai; phần cuối ghi đáp số.",
       "Bài được lưu tiến độ tự động, mất mạng hay tắt trang thì mở lại làm tiếp.",
-      "Website ghi nhận khi em rời khỏi màn hình bài thi hoặc thoát toàn màn hình. Bài không tự nộp, nhưng thầy và trợ giảng xem được. Rời nhiều lần thì thầy sẽ hỏi lại kiến thức của em.",
-      "Làm bài một mình, bằng sức mình.",
+      "Website ghi nhận khi học sinh rời khỏi màn hình bài thi hoặc thoát toàn màn hình. Bài không tự nộp, nhưng giáo viên và trợ giảng xem được. Rời nhiều lần thì giáo viên sẽ kiểm tra lại kiến thức.",
+      "Học sinh tự làm bài, không trao đổi với người khác.",
     ],
   },
   {
     id: "cau-sai",
     title: "Ôn câu đã sai",
     items: [
-      "Câu em làm sai được gom vào “Kho câu sai”. Website nhắc ôn theo lịch cách quãng: ôn đúng lúc sắp quên thì nhớ lâu hơn ôn dồn một lần.",
+      "Câu làm sai được gom vào “Kho câu sai”. Website nhắc ôn theo lịch cách quãng: ôn đúng lúc sắp quên thì nhớ lâu hơn ôn dồn một lần.",
       "Mỗi lần ôn chỉ vài câu, vào phần Luyện tập để làm.",
       "Ôn đúng thì câu đó được gỡ khỏi kho. Đây là cách nhanh nhất để thôi mắc lại cùng một lỗi.",
     ],
@@ -81,35 +81,35 @@ export const SECTIONS: Section[] = [
   {
     id: "phu-dao",
     title: "Phụ đạo",
-    lead: "Phụ đạo là kèm nhóm nhỏ để lấp đúng chỗ em còn hổng, không phải phạt.",
+    lead: "Phụ đạo là hình thức kèm nhóm nhỏ nhằm bổ sung phần kiến thức còn hổng, không phải hình thức xử phạt.",
     items: [
-      <><b>Khi nào em được xếp:</b> trong 2 bài gần nhất, em sai từ một nửa số câu của một chủ đề (tối thiểu 3 câu). Chủ đề đó hiện ở trang chủ học sinh với trạng thái “Đang mở khoá”.</>,
-      <><b>Đặt chỗ:</b> chọn 1 đến 3 chủ đề rồi đăng ký buổi. Đăng ký chốt trước giờ học 6 tiếng. Mỗi buổi tối đa 4 em. Buổi đầy thì vào hàng chờ, có bạn huỷ là được xếp vào.</>,
-      <><b>Trong buổi:</b> trợ giảng dò bài cũ, mỗi em được hỏi ít nhất một lần.</>,
-      <><b>Bài cuối buổi:</b> 10 câu, mở 20 phút, đạt từ 70%. Em tự đăng nhập tài khoản của mình để làm, không dùng tài khoản hay máy của bạn.</>,
-      <><b>Tự kiểm tra ở nhà để mở khoá chủ đề:</b> 20 câu, đạt từ 80%. Chưa đạt thì chưa sao, ôn lại lý thuyết của đúng chủ đề đó, sau 24 giờ thử lượt mới.</>,
-      <><b>Chủ đề tự mở khoá</b> khi bài sau em làm đúng từ 75% phần đó.</>,
-      "Em vào trễ so với lớp thì làm bài kiểm tra đầu vào ngắn. Kết quả giúp trợ giảng bắt đầu đúng chỗ, không dạy lại phần em đã vững.",
+      <><b>Điều kiện xếp phụ đạo:</b> trong 2 bài gần nhất, học sinh sai từ một nửa số câu của một chủ đề (tối thiểu 3 câu). Chủ đề đó hiện ở trang chủ học sinh với trạng thái “Đang mở khoá”.</>,
+      <><b>Đặt chỗ:</b> chọn 1 đến 3 chủ đề rồi đăng ký buổi. Đăng ký chốt trước giờ học 6 tiếng. Mỗi buổi tối đa 4 học sinh. Buổi đầy thì vào hàng chờ, có học sinh huỷ sẽ được xếp vào.</>,
+      <><b>Trong buổi:</b> trợ giảng dò bài cũ, mỗi học sinh được hỏi ít nhất một lần.</>,
+      <><b>Bài cuối buổi:</b> 10 câu, mở 20 phút, đạt từ 70%. Học sinh tự đăng nhập tài khoản của mình để làm, không dùng tài khoản hay máy của người khác.</>,
+      <><b>Tự kiểm tra ở nhà để mở khoá chủ đề:</b> 20 câu, đạt từ 80%. Chưa đạt thì ôn lại lý thuyết của chủ đề đó, sau 24 giờ làm lượt mới.</>,
+      <><b>Chủ đề tự mở khoá</b> khi bài sau làm đúng từ 75% phần đó.</>,
+      "Học sinh vào lớp muộn làm bài kiểm tra đầu vào ngắn. Kết quả giúp trợ giảng bắt đầu đúng chỗ, không dạy lại phần đã vững.",
     ],
   },
   {
     id: "xep-hang",
     title: "Điểm RP và xếp hạng",
     items: [
-      "RP là điểm kinh nghiệm theo mùa. Em có RP khi làm bài lần đầu đạt điểm tối thiểu, giữ chuỗi mỗi ngày, đủ bài trong tuần và sửa lại chủ đề đã sai.",
-      "Bảng xếp hạng chỉ để em thấy mình đã tiến được bao nhiêu. Em đi chậm hơn bạn cũng không sao, miễn tuần này hơn tuần trước.",
+      "RP là điểm kinh nghiệm theo mùa. Học sinh nhận RP khi làm bài lần đầu đạt điểm tối thiểu, giữ chuỗi mỗi ngày, đủ bài trong tuần và sửa lại chủ đề đã sai.",
+      "Bảng xếp hạng chỉ nhằm cho học sinh thấy mức tiến bộ của bản thân; điều quan trọng là tuần này tiến bộ hơn tuần trước.",
       "Con số cụ thể của mùa này xem ở mục “Cách tăng RP” trên thẻ “Việc hôm nay” và ở trang Xếp hạng.",
     ],
   },
   {
     id: "tai-khoan",
-    title: "Tài khoản và dữ liệu của em",
+    title: "Tài khoản và dữ liệu học tập",
     items: [
-      "Mỗi em một tài khoản riêng. Không cho bạn mượn, không đăng nhập hộ bạn.",
-      "Thầy và trợ giảng xem được kết quả học tập, bài đã làm và các chủ đề em còn hổng để kèm cho đúng.",
-      <>Phụ huynh xem được kết quả của em ở <Link href="/phu-huynh" className={linkCls}>trang dành cho phụ huynh</Link>.</>,
-      "Gặp lỗi hay câu hỏi sai, bấm nút báo lỗi trên website để thầy sửa.",
-      <>Bài giảng và đề trên ThachLab thuộc bản quyền của thầy và các nguồn đã ghi, xem <Link href="/dieu-khoan" className={linkCls}>Điều khoản &amp; Bản quyền</Link>.</>,
+      "Mỗi học sinh có một tài khoản riêng. Không cho người khác mượn, không đăng nhập hộ người khác.",
+      "Giáo viên và trợ giảng xem được kết quả học tập, bài đã làm và các chủ đề còn hổng để kèm đúng nội dung.",
+      <>Phụ huynh xem được kết quả của học sinh ở <Link href="/phu-huynh" className={linkCls}>trang dành cho phụ huynh</Link>.</>,
+      "Gặp lỗi hay câu hỏi sai, bấm nút báo lỗi trên website để giáo viên xử lý.",
+      <>Bài giảng và đề trên ThachLab thuộc bản quyền của giáo viên biên soạn và các nguồn đã ghi, xem <Link href="/dieu-khoan" className={linkCls}>Điều khoản &amp; Bản quyền</Link>.</>,
     ],
   },
 ];

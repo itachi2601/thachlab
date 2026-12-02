@@ -892,7 +892,7 @@ function ClassHubContent({ classSlug }: { classSlug?: string }) {
                         )}
                         {isParent && parentChildren?.length === 0 && (
                           <p className="class-parent-band">
-                            Tài khoản chưa nối với em nào. <Link prefetch={false} href="/phu-huynh">Nối mã phụ huynh ở đây</Link> để xem tiến độ của con.
+                            Tài khoản chưa nối với học sinh nào. <Link prefetch={false} href="/phu-huynh">Nối mã phụ huynh ở đây</Link> để xem tiến độ của con.
                           </p>
                         )}
                         {isParent && session && progressMarks && (
@@ -1037,7 +1037,7 @@ function ClassHubContent({ classSlug }: { classSlug?: string }) {
                 Chọn lớp để <span className="text-gradient">bắt đầu học.</span>
               </h1>
               <p className="lesson-lead">
-                Vật lý 10–12 và Khoa học tự nhiên 9 theo chương trình GDPT 2018. Mở lớp của bạn để xem
+                Vật lý 10–12 và Khoa học tự nhiên 9 theo chương trình GDPT 2018. Mở lớp để xem
                 chương trình và lưu tiến độ.
               </p>
             </header>
@@ -1074,7 +1074,7 @@ function ClassHubContent({ classSlug }: { classSlug?: string }) {
               </div>
             )}
             <p className="hub-switch">
-              Bạn là sinh viên CTTC?
+              Sinh viên CTTC?
               <Link prefetch={false} href="/lop-hoc/cttc" className="lesson-link">
                 Sang không gian CTTC <ArrowRight size={14} />
               </Link>

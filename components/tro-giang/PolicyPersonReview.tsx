@@ -84,20 +84,20 @@ function Facts({ item }: { item: Item }) {
         <>
           <p>
             {ATTENDANCE[p.attendance] ?? p.attendance} · {s.student_touches ?? 0}/12 lượt tiếp xúc
-            {p.homework_missing ? ` · ${p.homework_missing} em chưa làm bài` : ""}
+            {p.homework_missing ? ` · ${p.homework_missing} HS chưa làm bài` : ""}
           </p>
           <div className="flex flex-wrap gap-1.5">
             <Tick ok={p.arrived_early} label="Đến sớm" />
             <Tick ok={p.homework_checked} label="Kiểm bài tập" />
             <Tick ok={p.walked_tables} label="Đi các bàn" />
-            <Tick ok={p.reported_students} label="Báo em cần chú ý" />
+            <Tick ok={p.reported_students} label="Báo học sinh cần chú ý" />
           </div>
           {p.teaching_minutes > 0 && (
             <p>
               Chữa bài {p.teaching_minutes} phút{p.teaching_note ? `: ${p.teaching_note}` : ""}
             </p>
           )}
-          {p.attention_note && <p>Em cần chú ý: {p.attention_note}</p>}
+          {p.attention_note && <p>Học sinh cần chú ý: {p.attention_note}</p>}
         </>
       )}
       {s.session_type === "phudao" && (
@@ -106,8 +106,8 @@ function Facts({ item }: { item: Item }) {
             {passRatio == null
               ? "Bài cuối buổi: chưa gắn chủ đề, không đối chiếu được"
               : passRatio === 0
-                ? "Bài cuối buổi: chưa em nào đạt trong ngày"
-                : `Bài cuối buổi: ${Math.round(passRatio * 100)}% cặp em–chủ đề đạt`}
+                ? "Bài cuối buổi: chưa có học sinh nào đạt trong ngày"
+                : `Bài cuối buổi: ${Math.round(passRatio * 100)}% cặp học sinh–chủ đề đạt`}
           </p>
           <ul className="space-y-1">
             {s.phudao_students.map((name) => {
@@ -315,7 +315,7 @@ export default function PolicyPersonReview({ id, month }: { id: string; month: s
                   <span className="text-sm text-slate-300">
                     {meta.label}
                     {s.class_label ? ` · ${s.class_label}` : ""}
-                    {s.session_type === "phudao" ? ` · ${s.phudao_students.length} em` : ""}
+                    {s.session_type === "phudao" ? ` · ${s.phudao_students.length} HS` : ""}
                   </span>
                   <span className="text-xs text-slate-500">{s.hours ? `${formatHours(s.hours)} giờ` : ""}</span>
                   <span className={`rounded-full px-2 py-0.5 text-xs ${status.className}`}>{status.label}</span>

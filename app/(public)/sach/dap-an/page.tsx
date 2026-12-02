@@ -111,8 +111,8 @@ function AnswersView({ id, ban }: { id: string; ban: string }) {
       </p>
       {wantBan != null && data.ban != null && data.ban !== wantBan && (
         <p className="mt-3 rounded-xl border border-line bg-panel p-4 text-sm text-ink">
-          Sách của em là bản {wantBan}, trang này đang hiện đáp án bản {data.ban}. Nếu số thứ tự không khớp với số in trong
-          sách, hỏi thầy cô bản đáp án đúng.
+          Sách đang dùng là bản {wantBan}, trang này đang hiện đáp án bản {data.ban}. Nếu số thứ tự không khớp với số in trong
+          sách, liên hệ giáo viên để biết bản đáp án đúng.
         </p>
       )}
       <Link
@@ -151,7 +151,7 @@ function AnswersView({ id, ban }: { id: string; ban: string }) {
               {k.ok && <ContentHtml html={k.ok} className={`mt-3 block ${BODY}`} />}
               {k.no && (
                 <div className="mt-2 border-t border-line pt-2">
-                  <p className="text-xs font-semibold text-muted">Nếu em chọn sai</p>
+                  <p className="text-xs font-semibold text-muted">Nếu chọn sai</p>
                   <ContentHtml html={k.no} className={`mt-1 block ${BODY}`} />
                 </div>
               )}
@@ -161,7 +161,7 @@ function AnswersView({ id, ban }: { id: string; ban: string }) {
       )}
 
       {selfs.length > 0 && (
-        <Section title="Câu tự hỏi, trả bài & thử thách" hint="Đối chiếu với câu em đã viết trong sách.">
+        <Section title="Câu tự hỏi, trả bài & thử thách" hint="Đối chiếu với câu đã viết trong sách.">
           {selfs.map((k) => (
             <article key={k.n} className="rounded-xl border border-line bg-panel p-4">
               <div className="flex items-center gap-3">
@@ -178,7 +178,7 @@ function AnswersView({ id, ban }: { id: string; ban: string }) {
       )}
 
       {data.worked.length > 0 && (
-        <Section title="Lời giải bài tập mẫu" hint="Xem sau khi em đã tự điền bảng phân tích đề.">
+        <Section title="Lời giải bài tập mẫu" hint="Xem sau khi đã tự điền bảng phân tích đề.">
           {data.worked.map((w) => (
             <details key={w.n} className="rounded-xl border border-line bg-panel p-4">
               <summary className="cursor-pointer text-sm font-semibold text-ink">

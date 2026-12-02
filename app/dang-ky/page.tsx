@@ -200,7 +200,7 @@ export default function RegisterPage() {
         next
           ? "Đăng ký thành công. Đăng nhập để vào học tiếp."
           : needsApproval
-            ? "Đăng ký thành công! Yêu cầu vào lớp Học sinh giỏi & Chuyên đang chờ thầy duyệt."
+            ? "Đăng ký thành công! Yêu cầu vào lớp Học sinh giỏi & Chuyên đang chờ giáo viên duyệt."
             : "Đăng ký thành công! Hồ sơ đang chờ giáo viên duyệt vào lớp.",
       );
 
@@ -320,7 +320,7 @@ export default function RegisterPage() {
             </select>
             {APPROVAL_CLASS_SLUGS.includes(classes.find((item) => String(item.id) === classId)?.slug ?? "") && (
               <p className="mt-2 text-sm text-amber-300">
-                Lớp này thầy duyệt từng em. Đăng ký xong, em chờ thầy duyệt mới vào học được.
+                Lớp này duyệt từng học sinh. Sau khi đăng ký, cần chờ giáo viên duyệt mới vào học được.
               </p>
             )}
           </div>

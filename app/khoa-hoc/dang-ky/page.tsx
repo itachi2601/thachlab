@@ -226,7 +226,7 @@ function RegisterForm({ courses }: { courses: ThptCourse[] }) {
         )}
         {started && taught.length > 0 && (
           <div className="rounded-2xl border border-amber-500/25 bg-amber-500/[.05] p-4">
-            <p className="text-sm font-semibold text-white">Lớp đã học tới bài dưới đây. {isParent ? "Con" : "Em"} đã học bài nào ở nơi khác rồi?</p>
+            <p className="text-sm font-semibold text-white">Lớp đã học tới bài dưới đây. {isParent ? "Con" : "Học sinh"} đã học bài nào ở nơi khác chưa?</p>
             <p className="mt-1 text-xs text-slate-400">
               Bài chưa tick sẽ được phụ đạo bù trước khi vào lớp chính thức, bài lớp vừa học trước. Chưa học ở đâu thì bỏ qua.
             </p>

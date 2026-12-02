@@ -29,7 +29,7 @@ export default function ClassRankGroups({ classId }: { classId: number }) {
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h2>Bậc trong lớp</h2>
         <Link href="/lop-hoc/xep-hang/" className="text-xs text-primary hover:underline">
-          Xếp hạng của em →
+          Xếp hạng của tôi →
         </Link>
       </div>
       <p className="lesson-muted mb-3 text-xs">Mùa {data.season.name} · cùng bậc là ngang nhau, không xếp thứ tự.</p>
@@ -45,7 +45,7 @@ export default function ClassRankGroups({ classId }: { classId: number }) {
                 <div className="mb-2 flex items-center gap-2">
                   <RankBadge code={t.code} size={28} />
                   <TierName code={t.code} size="sm" />
-                  <span className="text-xs text-slate-500">· {t.members.length} bạn</span>
+                  <span className="text-xs text-slate-500">· {t.members.length} HS</span>
                 </div>
                 <ul className="flex flex-wrap gap-2">
                   {t.members.map((m, i) => (
@@ -62,7 +62,7 @@ export default function ClassRankGroups({ classId }: { classId: number }) {
           })}
           {data.unranked.length > 0 && (
             <div className="rounded-2xl border border-dashed border-line p-3 sm:p-4">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Chưa nhận RP · {data.unranked.length} bạn</p>
+              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-500">Chưa nhận RP · {data.unranked.length} HS</p>
               <ul className="flex flex-wrap gap-2">
                 {data.unranked.map((m, i) => (
                   <li key={`${m.name}-${i}`} className="flex items-center gap-1.5 rounded-full border border-line py-1 pl-1 pr-3 text-xs text-slate-500">
@@ -81,7 +81,7 @@ export default function ClassRankGroups({ classId }: { classId: number }) {
           <TrendingUp size={14} /> Tuần này
         </p>
         {data.weekly.length === 0 ? (
-          <p className="text-xs text-slate-500">Chưa có ghi nhận nào trong tuần — là người đầu tiên nhé!</p>
+          <p className="text-xs text-slate-500">Chưa có ghi nhận nào trong tuần.</p>
         ) : (
           <ul className="space-y-1 text-sm">
             {data.weekly.slice(0, 12).map((e, i) => (

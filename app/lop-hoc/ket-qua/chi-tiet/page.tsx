@@ -29,7 +29,7 @@ function FlaggedNote({ resultId, count, isCorrect }: { resultId: number; count: 
   return (
     <section className="mb-4 rounded-2xl border border-amber-400/40 bg-amber-400/10 p-4">
       <h2 className="flex items-center gap-2 text-sm font-semibold text-ink">
-        <Flag size={15} className="text-amber-500" /> Câu em đánh dấu lúc làm bài
+        <Flag size={15} className="text-amber-500" /> Câu đã đánh dấu lúc làm bài
       </h2>
       <ul className="mt-2 flex flex-wrap gap-2">
         {flags.map((i) => {
@@ -46,7 +46,7 @@ function FlaggedNote({ resultId, count, isCorrect }: { resultId: number; count: 
           );
         })}
       </ul>
-      <p className="mt-2 text-xs text-muted">Câu đánh dấu mà đúng: xem lại lời giải để chắc em hiểu, không phải nhờ may.</p>
+      <p className="mt-2 text-xs text-muted">Câu đánh dấu mà đúng: xem lại lời giải để chắc chắn đã hiểu, không phải nhờ may.</p>
     </section>
   );
 }
@@ -169,7 +169,7 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
             </span>
           </div>
           <p className="mt-2 text-sm text-muted">
-            Với mỗi chủ đề em sai, làm một bài ngắn gồm câu <em>khác</em> cùng chủ đề từ ngân hàng. Đạt từ 80% là chủ đề đó được tính đã sửa. Tối đa 3 lượt mỗi chủ đề.
+            Với mỗi chủ đề làm sai, làm một bài ngắn gồm câu <em>khác</em> cùng chủ đề từ ngân hàng. Đạt từ 80% là chủ đề đó được tính đã sửa. Tối đa 3 lượt mỗi chủ đề.
           </p>
           <ul className="mt-3 space-y-2">
             {topics.map((t) => (
@@ -199,7 +199,7 @@ function AttemptDetail({ resultId, fromParent }: { resultId: number; fromParent:
         Xem lại từng câu
       </h2>
       <p className="mb-4 text-sm text-slate-500">
-        Bấm số câu ở bảng bên dưới để xem nhanh — bảng luôn ghim trên đầu khi em cuộn trang.
+        Bấm số câu ở bảng bên dưới để xem nhanh — bảng luôn ghim trên đầu khi cuộn trang.
       </p>
       <ExamReviewPager
         questions={detail.questions}

@@ -10,7 +10,7 @@ export default function FlagLegend({ defaultOpen = false }: { defaultOpen?: bool
       <summary className="cursor-pointer font-semibold text-slate-200">Cờ đỏ, cờ vàng là gì?</summary>
       <div className="mt-3 space-y-3">
         <p className="text-xs text-slate-400">
-          Cờ do hệ thống tự gắn khi đối chiếu phiếu với dữ liệu có sẵn. Cờ chỉ nhắc thầy xem, không tự trừ điểm hay chặn duyệt.
+          Cờ do hệ thống tự gắn khi đối chiếu phiếu với dữ liệu có sẵn. Cờ chỉ nhắc giáo viên xem, không tự trừ điểm hay chặn duyệt.
         </p>
         {(["red", "amber"] as const).map((level) => (
           <div key={level} className="flex gap-2">

@@ -46,7 +46,7 @@ export default function QuizHostHome() {
   }
 
   if (loading) return <p className="text-muted">Đang tải…</p>;
-  if (!allowed) return <p className="text-ink">Trang này dành cho thầy/cô và trợ giảng.</p>;
+  if (!allowed) return <p className="text-ink">Trang này dành cho giáo viên và trợ giảng.</p>;
 
   if (view.kind === "edit")
     return (

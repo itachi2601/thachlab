@@ -151,7 +151,7 @@ export default function PracticeStepView({
       onQuit();
       return;
     }
-    if (confirm(`Kết thúc phiên ở đây? Em đã làm ${items.length} câu — các câu chưa làm sẽ không tính.`)) onFinish(items);
+    if (confirm(`Kết thúc phiên ở đây? Đã làm ${items.length} câu — các câu chưa làm sẽ không tính.`)) onFinish(items);
   }
 
   const doneFirst = items.length;
@@ -197,7 +197,7 @@ export default function PracticeStepView({
       </div>
 
       {slot.retry && stage === "answering" && (
-        <p className="text-sm text-ink">Câu này em đã làm sai ở trên. Thử lại — lần này không tính điểm.</p>
+        <p className="text-sm text-ink">Câu này đã làm sai ở trên. Thử lại — lần này không tính điểm.</p>
       )}
 
       <QuestionCard
@@ -213,7 +213,7 @@ export default function PracticeStepView({
         <ul className="space-y-2 border-l-2 border-amber-400/60 pl-3 text-base leading-relaxed text-ink">
           {hints.map((h) => (
             <li key={h.label}>
-              <b className="text-ink">Vì sao em chọn {h.label} chưa đúng:</b> <Html html={h.note} />
+              <b className="text-ink">Vì sao chọn {h.label} chưa đúng:</b> <Html html={h.note} />
             </li>
           ))}
         </ul>
@@ -224,8 +224,8 @@ export default function PracticeStepView({
           <BookOpen size={20} className="mt-0.5 shrink-0" aria-hidden />
           <div className="space-y-2">
             <p>
-              {topicKey ? <>Phần <b>{topicKey}</b> em đã sai {wrongByTopic[topicKey]} lần.</> : <>Em đã sai liên tiếp mấy câu.</>}{" "}
-              Xem lại lý thuyết tương tác của bài rồi quay lại làm tiếp nhé — bài làm của em vẫn giữ nguyên.
+              {topicKey ? <>Phần <b>{topicKey}</b> đã sai {wrongByTopic[topicKey]} lần.</> : <>Đã sai liên tiếp mấy câu.</>}{" "}
+              Xem lại lý thuyết tương tác của bài rồi quay lại làm tiếp. Bài làm vẫn được giữ nguyên.
             </p>
             <a
               href={`${typeof window !== "undefined" ? window.location.pathname + window.location.search : ""}#muc=ly-thuyet`}

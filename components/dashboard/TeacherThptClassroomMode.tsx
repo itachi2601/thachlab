@@ -129,7 +129,7 @@ export default function TeacherThptClassroomMode({ classId, students }: { classI
                     "Đủ cả lớp đã nộp"
                   ) : (
                     <>
-                      <strong>{notSubmitted.length}</strong> em chưa nộp{" "}
+                      <strong>{notSubmitted.length}</strong> HS chưa nộp{" "}
                       <button type="button" onClick={() => setShowMissing((v) => !v)} className="font-semibold text-blue-300 underline">
                         {showMissing ? "Ẩn danh sách" : "Xem danh sách"}
                       </button>

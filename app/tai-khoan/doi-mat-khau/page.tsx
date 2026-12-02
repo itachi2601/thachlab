@@ -94,7 +94,7 @@ function ChangePasswordForm() {
       </h1>
       <p className="mt-2 text-center text-sm text-muted">
         {forced
-          ? "Mật khẩu của em đang là mã số học sinh — ai biết mã số cũng vào được tài khoản. Mật khẩu hiện tại chính là mã số; đặt mật khẩu mới chỉ em biết."
+          ? "Mật khẩu hiện tại là mã số học sinh — ai biết mã số cũng vào được tài khoản. Vui lòng đặt mật khẩu mới mà chỉ mình biết."
           : "Nhập mật khẩu hiện tại và mật khẩu mới muốn dùng từ giờ."}
       </p>
       <form onSubmit={submit} className="mt-5 space-y-3">

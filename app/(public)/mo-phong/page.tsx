@@ -25,7 +25,7 @@ export default function MoPhongPage() {
       <main className="mx-auto min-h-screen w-full max-w-6xl px-4 pb-24 pt-28 lg:px-8">
         <h1 className="font-display text-3xl font-semibold text-ink">Thư viện mô phỏng và thí nghiệm</h1>
         <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink">
-          Xem miễn phí, không cần đăng nhập. Mỗi thẻ có một câu “Nhìn vào:” để biết cần quan sát điều gì. Mô phỏng chỉ chạy khi bạn bấm.
+          Xem miễn phí, không cần đăng nhập. Mỗi thẻ có một câu “Nhìn vào:” để biết cần quan sát điều gì. Mô phỏng chỉ chạy khi bấm.
         </p>
         <div className="mt-6">
           <ThuVienMoPhong />

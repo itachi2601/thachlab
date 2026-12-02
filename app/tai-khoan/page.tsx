@@ -102,12 +102,12 @@ function StudentTrackChooser({onSubmitted}:{onSubmitted:()=>void}){
   if(track==="thpt")return <section className="rounded-3xl border border-dashed border-line bg-panel p-10 text-center">
     <GraduationCap className="mx-auto text-blue-300" size={36}/>
     <h1 className="mt-4 font-display text-2xl font-bold text-ink">Chọn khối lớp</h1>
-    <p className="mt-2 text-muted">Chọn khối lớp của bạn để vào lớp ngay, không cần chờ duyệt.</p>
+    <p className="mt-2 text-muted">Chọn khối lớp để vào lớp ngay, không cần chờ duyệt.</p>
     <ClassJoinPicker onSubmitted={onSubmitted}/>
     <button onClick={()=>setTrack(null)} className="mt-4 text-xs text-slate-500 hover:text-ink">← Chọn lại luồng học</button>
   </section>;
   return <section className="rounded-3xl border border-dashed border-line bg-panel p-10 text-center">
-    <h1 className="font-display text-2xl font-bold text-ink">Bạn đang học ở đâu?</h1>
+    <h1 className="font-display text-2xl font-bold text-ink">Chọn luồng học</h1>
     <p className="mt-2 text-muted">Chọn đúng luồng học để vào đúng lớp / khóa của mình.</p>
     <div className="mx-auto mt-6 grid max-w-md gap-3 sm:grid-cols-2">
       <button type="button" onClick={()=>setTrack("thpt")} className="rounded-2xl border border-blue-400/20 bg-blue-500/[.06] p-5 text-left transition-colors hover:border-blue-400/40">
@@ -261,7 +261,7 @@ function Account(){
     return <section className="rounded-3xl border border-dashed border-blue-400/20 bg-panel p-10 text-center">
       <GraduationCap className="mx-auto text-blue-300" size={36}/>
       <h1 className="mt-4 font-display text-2xl font-bold text-ink">Chọn khối lớp</h1>
-      <p className="mt-2 text-muted">Chọn khối lớp của bạn để vào lớp ngay, không cần chờ duyệt.</p>
+      <p className="mt-2 text-muted">Chọn khối lớp để vào lớp ngay, không cần chờ duyệt.</p>
       <ClassJoinPicker onSubmitted={reload}/>
     </section>;
   }

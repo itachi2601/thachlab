@@ -68,7 +68,7 @@ function JoinForm({ initialPin, onJoined }: { initialPin: string; onJoined: (s: 
         />
       </label>
       <label className="block">
-        <span className="mb-1 block text-center text-sm text-ink">Biệt danh của em</span>
+        <span className="mb-1 block text-center text-sm text-ink">Biệt danh</span>
         <input className={inputCls} maxLength={20} value={nick} onChange={(e) => setNick(e.target.value)} placeholder="Ví dụ: Newton" />
       </label>
       {err && <p role="alert" className="rounded-xl bg-red-500/15 px-4 py-3 text-center text-sm text-danger">{err}</p>}
@@ -79,7 +79,7 @@ function JoinForm({ initialPin, onJoined }: { initialPin: string; onJoined: (s: 
       >
         {busy ? "Đang vào…" : "Vào phòng"}
       </button>
-      <p className="text-center text-xs text-muted">Không cần đăng nhập. Đừng dùng tên thật của bạn khác.</p>
+      <p className="text-center text-xs text-muted">Không cần đăng nhập. Không dùng tên thật của người khác.</p>
     </form>
   );
 }
@@ -140,7 +140,7 @@ function Game({ session, onLeave }: { session: Session; onLeave: () => void }) {
   if (state.phase === "kicked" || state.phase === "gone")
     return (
       <div className="mx-auto max-w-sm space-y-4 text-center">
-        <p className="text-lg text-ink">{state.phase === "kicked" ? "Bạn không còn trong phòng này." : "Phòng đã đóng."}</p>
+        <p className="text-lg text-ink">{state.phase === "kicked" ? "Không còn trong phòng này." : "Phòng đã đóng."}</p>
         <button onClick={onLeave} className="min-h-12 rounded-2xl bg-primary px-6 font-bold text-white">Vào phòng khác</button>
       </div>
     );
@@ -156,7 +156,7 @@ function Game({ session, onLeave }: { session: Session; onLeave: () => void }) {
         <div className="space-y-2 py-10 text-center">
           <p className="text-2xl font-extrabold text-ink">Đã vào phòng!</p>
           <p className="text-ink">{s.title}</p>
-          <p className="text-muted">{s.players} bạn đang chờ · chờ thầy/cô bắt đầu…</p>
+          <p className="text-muted">{s.players} người chơi đang chờ · chờ giáo viên bắt đầu…</p>
         </div>
       )}
 
@@ -195,7 +195,7 @@ function Game({ session, onLeave }: { session: Session; onLeave: () => void }) {
         <>
           <div className={`rounded-2xl py-6 text-center ${myChoice === null ? "bg-surface-2" : s.my_correct ? "bg-emerald-600" : "bg-rose-600"}`}>
             <p className="text-3xl font-extrabold text-ink">
-              {myChoice === null ? "Em chưa trả lời" : s.my_correct ? "Chính xác!" : "Chưa đúng"}
+              {myChoice === null ? "Chưa trả lời" : s.my_correct ? "Chính xác!" : "Chưa đúng"}
             </p>
             {s.my_correct && <p className="mt-1 font-mono text-xl font-bold text-ink">+{s.my_points} điểm</p>}
           </div>
@@ -208,7 +208,7 @@ function Game({ session, onLeave }: { session: Session; onLeave: () => void }) {
             {s.explanation ? <div className="text-ink"><ContentHtml html={s.explanation} /></div> : null}
           </div>
           <Top top={s.top ?? []} me={s.nickname} />
-          <p className="text-center text-sm text-muted">Chờ thầy/cô sang câu tiếp…</p>
+          <p className="text-center text-sm text-muted">Chờ giáo viên chuyển câu tiếp…</p>
         </>
       )}
 

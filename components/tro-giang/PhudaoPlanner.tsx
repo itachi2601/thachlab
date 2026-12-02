@@ -105,7 +105,7 @@ export default function PhudaoPlanner({
           setLoaded({
             classId,
             list: [],
-            error: "Chưa đọc được danh sách lớp. Nhờ thầy gán lớp này cho bạn ở trang Nhân sự.",
+            error: "Chưa đọc được danh sách lớp. Liên hệ giáo viên để được gán lớp này ở trang Nhân sự.",
           }),
       );
     return () => {
@@ -179,7 +179,7 @@ export default function PhudaoPlanner({
       setWin(w);
       setNowMs(Date.now());
       setAttempts([]);
-      toast("success", `Đã mở bài kiểm tra cuối buổi — các em làm trong ${EXIT_WINDOW_MINUTES} phút.`);
+      toast("success", `Đã mở bài kiểm tra cuối buổi — học sinh làm trong ${EXIT_WINDOW_MINUTES} phút.`);
     } catch (e) {
       toast("error", e instanceof Error ? e.message : "Chưa mở được bài kiểm tra, thử lại.");
     } finally {
@@ -245,24 +245,24 @@ export default function PhudaoPlanner({
   return (
     <div>
       <div className="mb-2 flex items-center justify-between">
-        <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">Các em được phụ đạo</p>
+        <p className="text-xs font-semibold uppercase tracking-wide text-slate-400">Học sinh được phụ đạo</p>
         {badge && <span className="text-xs font-bold text-amber-300">{badge}</span>}
       </div>
 
       {students.length > 0 && (
         <div className="mb-3 space-y-3 rounded-2xl border border-sky-400/25 bg-sky-500/10 px-3.5 py-3 text-xs text-sky-100">
           <div>
-            <p className="font-semibold text-sky-50">Kiểm tra cuối buổi — các em tự làm trên điện thoại/máy của mình</p>
+            <p className="font-semibold text-sky-50">Kiểm tra cuối buổi — học sinh tự làm trên điện thoại/máy của mình</p>
             <p className="mt-1">
-              Cuối buổi, tick chủ đề đã dạy rồi bấm <strong>“Mở bài kiểm tra cuối buổi”</strong>. Mỗi em tự đăng nhập tài
+              Cuối buổi, tick chủ đề đã dạy rồi bấm <strong>“Mở bài kiểm tra cuối buổi”</strong>. Mỗi học sinh tự đăng nhập tài
               khoản của mình, mở trang chủ sẽ thấy bài ({WINDOW_QUIZ_QUESTION_COUNT} câu, đạt từ {WINDOW_QUIZ_PASS_PCT}%,
-              làm trong {EXIT_WINDOW_MINUTES} phút). <strong>Không cần đưa máy cho em</strong> — bạn chỉ ngồi cạnh để em tự
-              làm một mình, không tra cứu hay hỏi nhau. Em không có điện thoại thì mượn máy tính của lớp, vẫn đăng nhập
-              tài khoản của em.
+              làm trong {EXIT_WINDOW_MINUTES} phút). <strong>Không cần đưa máy cho học sinh</strong> — trợ giảng chỉ ngồi cạnh để học sinh tự
+              làm một mình, không tra cứu hay hỏi nhau. Học sinh không có điện thoại thì mượn máy tính của lớp, vẫn đăng nhập
+              tài khoản của mình.
             </p>
             <p className="mt-1">
               Điểm phụ đạo của buổi tính theo <strong>tỉ lệ cả nhóm đạt</strong>: từ 60% số bài đạt thì đủ 25đ, 40–59% được
-              một nửa, dưới 40% thì không có điểm này. Lượt tự ôn của em ở nhà <strong>không</strong> tính vào điểm của bạn.
+              một nửa, dưới 40% thì không có điểm này. Lượt tự ôn của học sinh ở nhà <strong>không</strong> tính vào điểm của trợ giảng.
             </p>
           </div>
 
@@ -278,7 +278,7 @@ export default function PhudaoPlanner({
                 {windowOpen ? `Đang mở — còn ${minutesLeft} phút` : win ? "Mở lại bài kiểm tra" : "Mở bài kiểm tra cuối buổi"}
               </button>
               {taughtPairs.length === 0 && (
-                <span className="text-sky-200/80">Tick ít nhất một chủ đề đã dạy (trong danh sách em đang hổng) để mở.</span>
+                <span className="text-sky-200/80">Tick ít nhất một chủ đề đã dạy (trong danh sách học sinh đang hổng) để mở.</span>
               )}
               {win && (
                 <button
@@ -304,7 +304,7 @@ export default function PhudaoPlanner({
 
       {!classId && !demo ? (
         <p className="rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-slate-400">
-          Chọn lớp ở trên trước, rồi chọn em trong danh sách lớp.
+          Chọn lớp ở trên trước, rồi chọn học sinh trong danh sách lớp.
         </p>
       ) : (
         <>
@@ -325,7 +325,7 @@ export default function PhudaoPlanner({
                       <p className="font-semibold text-white">{student.name}</p>
                       <p className="text-xs text-slate-400">
                         {list.length > 0
-                          ? `${list.length} phần đang hổng — tick phần em vừa được dạy`
+                          ? `${list.length} phần đang hổng — tick phần học sinh vừa được dạy`
                           : "Chưa có phần nào hệ thống ghi là hổng"}
                       </p>
                     </div>
@@ -469,7 +469,7 @@ export default function PhudaoPlanner({
                 <input
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Tìm tên em trong lớp…"
+                  placeholder="Tìm tên học sinh trong lớp…"
                   className="w-full bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none"
                 />
               </div>
@@ -482,8 +482,8 @@ export default function PhudaoPlanner({
               ) : candidates.length === 0 ? (
                 <p className="mt-3 text-sm text-slate-400">
                   {roster.length === 0
-                    ? "Lớp này chưa có em nào đăng ký tài khoản."
-                    : "Không tìm thấy em nào khớp."}
+                    ? "Lớp này chưa có học sinh nào đăng ký tài khoản."
+                    : "Không tìm thấy học sinh nào khớp."}
                 </p>
               ) : (
                 <div className="mt-3 max-h-56 space-y-1.5 overflow-y-auto">

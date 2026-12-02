@@ -36,7 +36,7 @@ export default function StudentAccountCard({ studentId }: { studentId: string })
       await navigator.clipboard.writeText(text);
       toast("success", "Đã chép.");
     } catch {
-      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay nhé.");
+      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay.");
     }
   }
 
@@ -81,7 +81,7 @@ export default function StudentAccountCard({ studentId }: { studentId: string })
           <p className="mt-4 rounded-xl border border-white/10 bg-white/[.02] p-3 text-xs text-slate-400">
             <strong className="text-slate-300">Mật khẩu</strong> được mã hoá một chiều nên không ai xem lại được.
             {info.from_roster && info.student_code
-              ? " Tài khoản này tạo từ danh sách Excel: mật khẩu ban đầu là mã học sinh, nếu em chưa tự đổi."
+              ? " Tài khoản này tạo từ danh sách Excel: mật khẩu ban đầu là mã học sinh, nếu chưa tự đổi."
               : ""}{" "}
             Cần thì đặt lại ở thẻ &quot;Mật khẩu&quot; bên dưới.
           </p>

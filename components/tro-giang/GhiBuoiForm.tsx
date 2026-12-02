@@ -293,13 +293,13 @@ export default function GhiBuoiForm({
       try {
         const slot = await fetchSlotById(initialSlotId);
         if (!slot || slot.assistantId !== assistant.id) {
-          setSlotNote("Không tìm thấy buổi này trong lịch của bạn.");
+          setSlotNote("Không tìm thấy buổi này trong lịch của trợ giảng.");
           return;
         }
         const regs = (await fetchRegistrationsForSlots([slot.id])).filter((r) => r.attended === true);
         const cls = myClasses.find((c) => c.class_id === slot.classId);
         setLinkedSlot(slot);
-        if (regs.length === 0) setSlotNote("Chưa có em nào được điểm danh có mặt. Vào Lịch phụ đạo để điểm danh trước.");
+        if (regs.length === 0) setSlotNote("Chưa có học sinh nào được điểm danh có mặt. Vào Lịch phụ đạo để điểm danh trước.");
         const coverage: Record<string, number[]> = {};
         for (const r of regs) coverage[r.studentId] = r.topicIds;
         setDraft((d) => ({
@@ -385,18 +385,18 @@ export default function GhiBuoiForm({
     if (newPolicy && ["lop", "phudao"].includes(draft.sessionType) && !draft.classLabel.trim()) return "Chọn lớp.";
     if (newPolicy && draft.sessionType === "lop") {
       if (!/^\d+$/.test(draft.touchCount)) return "Số lượt tiếp xúc phải là số nguyên không âm.";
-      if (!(draft.policy.lesson_content ?? "").trim() && !draft.policy.attendance.includes('absence')) return "Ghi nội dung thầy đã dạy buổi hôm đó.";
+      if (!(draft.policy.lesson_content ?? "").trim() && !draft.policy.attendance.includes('absence')) return "Ghi nội dung giáo viên đã dạy buổi hôm đó.";
       const minutes = draft.policy.teaching_minutes;
       const timeMinutes = (t: string) => Number(t.slice(0,2))*60+Number(t.slice(3,5));
       if (!Number.isInteger(minutes) || minutes < 0 || (draft.startTime && draft.endTime && minutes > timeMinutes(draft.endTime)-timeMinutes(draft.startTime))) return "Phút chữa bài phải nằm trong thời lượng buổi.";
-      if (minutes > 0 && !draft.policy.teaching_note.trim()) return "Ghi nội dung chữa bài thay thầy.";
+      if (minutes > 0 && !draft.policy.teaching_note.trim()) return "Ghi nội dung chữa bài thay giáo viên.";
       if (draft.policy.attendance.includes('absence') && (minutes > 0 || Number(draft.touchCount) > 0)) return "Buổi vắng không ghi lượt tiếp xúc hoặc chữa bài.";
     }
-    if (newPolicy && draft.sessionType === "phudao" && draft.phudaoStudents.length < 1) return "Buổi phụ đạo phải có ít nhất 1 em.";
+    if (newPolicy && draft.sessionType === "phudao" && draft.phudaoStudents.length < 1) return "Buổi phụ đạo phải có ít nhất 1 học sinh.";
     if (newPolicy && ["phudao", "chambai"].includes(draft.sessionType) && !(draft.policy.lesson_content ?? "").trim())
       return draft.sessionType === "phudao" ? "Ghi tên bài / nội dung buổi phụ đạo." : "Ghi tên bài / đề đã chấm.";
     if (newPolicy && draft.sessionType === "phudao" && draft.phudaoStudentIds.length !== draft.phudaoStudents.length)
-      return "Chọn từng em trong danh sách lớp (em chưa có tài khoản thì đăng ký trước).";
+      return "Chọn từng học sinh trong danh sách lớp (học sinh chưa có tài khoản thì đăng ký trước).";
     if (needsTime && (!draft.startTime || !draft.endTime)) return "Chọn giờ bắt đầu và kết thúc.";
     if (needsTime && draft.startTime && draft.endTime && draft.endTime <= draft.startTime)
       return "Giờ kết thúc phải sau giờ bắt đầu.";
@@ -458,7 +458,7 @@ export default function GhiBuoiForm({
           try {
             await saveSessionCoverage(sessionId, items);
           } catch {
-            toast("error", "Đã ghi buổi, nhưng chưa lưu được phần đã phụ đạo. Báo thầy giúp bạn.");
+            toast("error", "Đã ghi buổi, nhưng chưa lưu được phần đã phụ đạo. Vui lòng báo giáo viên.");
           }
         }
         toast("success", "Đã ghi buổi làm việc — chờ giáo viên duyệt.");
@@ -563,7 +563,7 @@ export default function GhiBuoiForm({
 
         {draft.sessionType === "lop" && (
           <>
-            {newPolicy && <label className="block text-sm text-slate-300">Số lượt tiếp xúc (mục tiêu 12 lượt/buổi)<input type="number" min="0" step="1" value={draft.touchCount} onChange={e=>patch({touchCount:e.target.value})} className="mt-2 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white"/><span className="mt-1 block text-xs text-slate-400">Một em được giúp 3 lần tính 3 lượt. Danh sách tên bên dưới chỉ để đối chiếu.</span></label>}
+            {newPolicy && <label className="block text-sm text-slate-300">Số lượt tiếp xúc (mục tiêu 12 lượt/buổi)<input type="number" min="0" step="1" value={draft.touchCount} onChange={e=>patch({touchCount:e.target.value})} className="mt-2 w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white"/><span className="mt-1 block text-xs text-slate-400">Một học sinh được giúp 3 lần tính 3 lượt. Danh sách tên bên dưới chỉ để đối chiếu.</span></label>}
             <NameChipsInput
               label="Học sinh đã hỗ trợ"
               names={draft.touchNames}
@@ -592,7 +592,7 @@ export default function GhiBuoiForm({
                 {linkedSlot && (
                   <p>
                     Phiếu của buổi {linkedSlot.workDate.split("-").reverse().join("/")} · {linkedSlot.startTime.slice(0, 5)}–
-                    {linkedSlot.endTime.slice(0, 5)}. Chỉ ghi được các em đã đăng ký và được điểm danh có mặt.
+                    {linkedSlot.endTime.slice(0, 5)}. Chỉ ghi được học sinh đã đăng ký và được điểm danh có mặt.
                   </p>
                 )}
                 {slotNote && <p className="text-amber-200">{slotNote}</p>}

@@ -27,7 +27,7 @@ export default function TaAppeals({ assistantId, month, canSubmit, admin }: { as
     try {
       await submitAppeal(month, body);
       setBody("");
-      toast("success", "Đã gửi khiếu nại cho thầy.");
+      toast("success", "Đã gửi khiếu nại cho giáo viên.");
       load();
     } catch (e) {
       toast("error", (e as { message?: string })?.message ?? "Không gửi được");
@@ -58,7 +58,7 @@ export default function TaAppeals({ assistantId, month, canSubmit, admin }: { as
           <p className="whitespace-pre-line text-white">{a.body}</p>
           <p className="mt-1 text-xs text-slate-400">Gửi {when(a.created_at)}</p>
           {a.resolved_at ? (
-            <p className="mt-2 text-emerald-300">Thầy: {a.reply ?? "Đã xem."}</p>
+            <p className="mt-2 text-emerald-300">Giáo viên: {a.reply ?? "Đã xem."}</p>
           ) : admin ? (
             <div className="mt-2 flex flex-col gap-2 sm:flex-row">
               <input className={cls} placeholder="Trả lời (tuỳ chọn)" value={replies[a.id] ?? ""} onChange={(e) => setReplies({ ...replies, [a.id]: e.target.value })} />
@@ -67,7 +67,7 @@ export default function TaAppeals({ assistantId, month, canSubmit, admin }: { as
               </button>
             </div>
           ) : (
-            <p className="mt-2 text-amber-300">Chờ thầy xem</p>
+            <p className="mt-2 text-amber-300">Chờ giáo viên xem</p>
           )}
         </div>
       ))}

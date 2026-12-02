@@ -12,7 +12,7 @@ export default function OfflinePage() {
       <p className="font-mono text-xs uppercase tracking-widest text-cyan-500">Đang offline</p>
       <h1 className="text-2xl font-bold text-ink">Chưa có mạng</h1>
       <p className="max-w-sm text-sm text-muted">
-        Trang này em chưa mở lần nào nên chưa lưu trên máy. Bài em đã xem vẫn đọc lại được. Kết quả luyện tập em làm lúc
+        Trang này chưa được mở lần nào nên chưa lưu trên máy. Bài đã xem vẫn đọc lại được. Kết quả luyện tập làm lúc
         này được giữ trên máy và tự gửi khi có mạng.
       </p>
       <div className="mt-2 flex flex-wrap items-center justify-center gap-3">

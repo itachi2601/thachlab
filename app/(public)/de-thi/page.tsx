@@ -26,13 +26,13 @@ export default function DeThiPage() {
       <main className="mx-auto min-h-screen w-full max-w-6xl px-6 pb-20 pt-28 lg:px-8">
         <h1 className="font-display text-3xl font-bold tracking-tight text-ink sm:text-4xl">Đề thi Vật lý các năm</h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink">
-          Chọn lớp và loại đề, hoặc gõ tên trường, tỉnh. Em đăng nhập rồi làm bài, hệ thống chấm điểm ngay.
+          Chọn lớp và loại đề, hoặc gõ tên trường, tỉnh. Đăng nhập rồi làm bài, hệ thống chấm điểm ngay.
         </p>
         <div className="mt-8">
           {exams.length > 0 ? (
             <ExamIndexBrowser exams={exams} />
           ) : (
-            <p className="text-base text-ink">Danh sách đề đang được cập nhật. Em quay lại sau nhé.</p>
+            <p className="text-base text-ink">Danh sách đề đang được cập nhật. Vui lòng quay lại sau.</p>
           )}
         </div>
       </main>

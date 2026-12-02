@@ -41,9 +41,9 @@ export default function PolicyMonthSessions({ assistantId, month, onChanged }: {
       <h2 className="text-lg font-bold text-white">Các buổi đã ghi trong tháng</h2>
       {reopenThisMonth && (
         <p className="rounded-xl border border-amber-400/40 bg-amber-500/10 p-4 text-sm text-amber-100">
-          Thầy mở lại tháng {month.slice(5, 7)}/{month.slice(0, 4)} để các bạn rà lần cuối, hạn đến <b>{fmtUntil(reopenThisMonth.until)}</b>.
-          Kiểm từng buổi: ngày, lớp, giờ, số lượt/số bài. Sai thì bấm &quot;Sửa buổi này&quot;; buổi đã duyệt mà sửa sẽ về Chờ duyệt để thầy duyệt lại.
-          Thiếu buổi thì <Link href="/tro-giang/ghi" className="underline">ghi thêm</Link>; thắc mắc khác thì gửi khiếu nại cuối mục. Hết hạn, công tháng này khoá để thầy chốt sổ.
+          Giáo viên mở lại tháng {month.slice(5, 7)}/{month.slice(0, 4)} để trợ giảng rà lần cuối, hạn đến <b>{fmtUntil(reopenThisMonth.until)}</b>.
+          Kiểm từng buổi: ngày, lớp, giờ, số lượt/số bài. Sai thì bấm &quot;Sửa buổi này&quot;; buổi đã duyệt mà sửa sẽ về Chờ duyệt để giáo viên duyệt lại.
+          Thiếu buổi thì <Link href="/tro-giang/ghi" className="underline">ghi thêm</Link>; thắc mắc khác thì gửi khiếu nại cuối mục. Hết hạn, công tháng này khoá để giáo viên chốt sổ.
         </p>
       )}
       {sessions === null ? (

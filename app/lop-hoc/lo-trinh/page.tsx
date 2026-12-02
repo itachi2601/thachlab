@@ -97,7 +97,7 @@ function BanDo({ chapterId }: { chapterId: number }) {
         setChuong(ch);
         setBai(dungBanDo({ lessons, items, dau, the, mastery }));
       } catch {
-        if (!huy) setLoi("Chưa tải được lộ trình. Em thử lại sau ít phút.");
+        if (!huy) setLoi("Chưa tải được lộ trình. Vui lòng thử lại sau ít phút.");
       }
     })();
     return () => {
@@ -139,7 +139,7 @@ function BanDo({ chapterId }: { chapterId: number }) {
           <ArrowRight size={22} aria-hidden />
         </Link>
       ) : tong > 0 ? (
-        <p className={s.xongChuong}>Em đã đi hết các bước của chương này.</p>
+        <p className={s.xongChuong}>Đã hoàn thành các bước của chương này.</p>
       ) : !session ? (
         <Link
           href={`/dang-nhap?next=${encodeURIComponent(`/lop-hoc/lo-trinh?chuong=${chapterId}`)}`}
@@ -147,7 +147,7 @@ function BanDo({ chapterId }: { chapterId: number }) {
         >
           <span>
             <span className={s.hocTiepNhan}>Đăng nhập để đi lộ trình</span>
-            <span className={s.hocTiepTen}>Lộ trình nhớ em đã đi tới bước nào</span>
+            <span className={s.hocTiepTen}>Lộ trình ghi nhớ bước đã học tới</span>
           </span>
           <ArrowRight size={22} aria-hidden />
         </Link>

@@ -102,7 +102,7 @@ export function analyzeBuild(m: Measurement, sex: Sex): BuildInfo | null {
   }
   const expect =
     !frame
-      ? "Đo thêm vòng cổ tay để biết cỡ khung xương — khung quyết định nhịp lên cơ bạn nên kỳ vọng."
+      ? "Đo thêm vòng cổ tay để biết cỡ khung xương — khung quyết định nhịp lên cơ có thể kỳ vọng."
       : frame.size === "nho"
       ? "Khung nhỏ: tăng cơ chậm hơn người khung lớn và nhìn rõ nhất ở vai, ngực — kiên nhẫn, đừng ăn dư quá tay để rồi tăng mỡ."
       : frame.size === "lon"

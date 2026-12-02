@@ -62,7 +62,7 @@ export default function DailyStreakCard({
               ? "Chuỗi vừa được đóng băng cứu một ngày trống — tuần này hết lượt."
               : freezeLeft > 0
                 ? `Có ${freezeLeft} lượt đóng băng tuần này: lỡ 1 ngày chuỗi vẫn không gãy.`
-                : "Tuần này đã dùng lượt đóng băng, đừng bỏ ngày nữa nhé."}
+                : "Tuần này đã dùng lượt đóng băng, tránh bỏ ngày."}
             {typeof reset_hour === "number" && reset_hour > 0 && (
               <span className="text-slate-500"> · Ngày mới tính từ {reset_hour}h sáng.</span>
             )}

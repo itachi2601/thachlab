@@ -50,7 +50,7 @@ export default function VariantPractice({
     return (
       <div className="mt-4 rounded-xl border border-line p-4">
         <p className="text-sm text-ink">
-          <strong className="text-ink">Luyện đổi số:</strong> cùng dạng này, số liệu mới mỗi lần — làm bao nhiêu câu tuỳ em.
+          <strong className="text-ink">Luyện đổi số:</strong> cùng dạng này, số liệu mới mỗi lần — làm bao nhiêu câu tuỳ ý.
         </p>
         <Button onClick={next} className="mt-3" style={{ background: color }}>
           Làm câu đổi số
@@ -95,7 +95,7 @@ export default function VariantPractice({
       />
       {phase === "done" && numeric?.dung && !numeric.khopChuoi && (
         <p className="text-xs text-muted">
-          Em ghi {String(resp)}, đáp án làm tròn là {qq.type === "short_answer" ? qq.answer : ""} — lệch trong sai số cho phép
+          Đã ghi {String(resp)}, đáp án làm tròn là {qq.type === "short_answer" ? qq.answer : ""} — lệch trong sai số cho phép
           {bt.sai_so ? ` (±${(bt.sai_so * 100).toLocaleString("vi-VN")} %)` : ""} nên tính đúng.
         </p>
       )}
@@ -117,7 +117,7 @@ export default function VariantPractice({
           </div>
           {goRoi && stepTitles && onGoRoi && (
             <div className="rounded-lg border border-line p-3" role="region" aria-label="Gỡ rối">
-              <p className="mb-2 text-sm text-ink">Em tính đến bước nào thì kẹt? Chọn để mở lại đúng bước đó trong bài mẫu.</p>
+              <p className="mb-2 text-sm text-ink">Kẹt ở bước nào? Chọn để mở lại đúng bước đó trong bài mẫu.</p>
               <div className="grid gap-2">
                 {stepTitles.map((t, i) => (
                   <button

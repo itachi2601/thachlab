@@ -445,7 +445,7 @@ export function cncGradeNotificationBody(rubric: RubricDefinition, row: CncGrade
   const lines = row.detail.criteria.map((c) =>
     `• ${c.name}: ${c.level ? `${RUBRIC_LEVEL_LABEL[c.level]} (${vn(c.points ?? 0)}/${vn(c.max)})` : "chưa chấm"}`);
   const v = row.detail.violations;
-  return `Điểm bài thi ${mod} CNC của em:\n${lines.join("\n")}` +
+  return `Điểm bài thi ${mod} CNC của tôi:\n${lines.join("\n")}` +
     `\nI. Kỹ thuật: ${vn(row.ky_thuat)}/7` + (row.ky_thuat < rubric.gateThreshold ? " (dưới 3,5 nên nhóm II tính 0)" : "") +
     `\nLỗi loại trực tiếp: ${v.length ? `${v.join("; ")} → bài tính Không đạt` : "không vi phạm"}` +
     `\nTổng: ${vn(row.total)}/10 · ${row.grade}`;

@@ -776,7 +776,7 @@ export default function CncCourseWorkspace({ embedded = false, courseId, initial
 
                   {active && !locked && (
                     <div id={`cnc-lesson-panel-${item.id}`} className="cnc-lesson-panel">
-                      {theoryOnly && <p className="cnc-theory-only-note"><LockKeyhole size={16} aria-hidden /> Em đọc trước phần Lý thuyết. Video, luyện tập và kiểm tra của bài mở khi giảng viên duyệt năng lực {item.id === "lesson-5" ? "gia công tiện" : "gia công phay"}.</p>}
+                      {theoryOnly && <p className="cnc-theory-only-note"><LockKeyhole size={16} aria-hidden /> Đọc trước phần Lý thuyết. Video, luyện tập và kiểm tra của bài mở khi giảng viên duyệt năng lực {item.id === "lesson-5" ? "gia công tiện" : "gia công phay"}.</p>}
                       <div className="cnc-lesson-hero">
                         <div className="cnc-title-row">
                           <div>
@@ -911,7 +911,7 @@ function DrawingSubmissionTest({ lessonId, lessonTitle, courseId, onApproved }: 
       <div className="cnc-drawing-copy">
         <span>{isSimulation ? "MINH CHỨNG MÔ PHỎNG" : "HỒ SƠ GIA CÔNG"} · {lessonTitle.toUpperCase()}</span>
         <h3>{status === "approved" ? (isSimulation ? "Kết quả mô phỏng đã được duyệt" : "Bản vẽ đã được giảng viên duyệt") : status === "pending" ? (isSimulation ? "Kết quả mô phỏng đang chờ duyệt" : "Bản vẽ đang chờ giảng viên duyệt") : status === "rejected" ? "Giảng viên yêu cầu nộp lại" : (isSimulation ? "Nộp kết quả mô phỏng" : "Nộp bản vẽ gia công")}</h3>
-        <p>{status === "approved" ? (isSimulation ? "Bài mô phỏng và kiểm chứng đã đạt yêu cầu." : `Sinh viên đã được mở khóa và được phép tiến hành gia công ${machine} trên máy CNC.`) : status === "pending" ? "Bạn sẽ nhận được kết quả ngay tại đây sau khi giảng viên kiểm tra." : status === "rejected" ? (submission?.teacher_feedback || "Hãy chỉnh sửa theo yêu cầu và nộp lại.") : (isSimulation ? "Chấp nhận NC, TXT, PDF, Word, ảnh hoặc video; dung lượng tối đa 25 MB." : "Chấp nhận PDF, DWG, DXF, Word hoặc ảnh; dung lượng tối đa 25 MB.")}</p>
+        <p>{status === "approved" ? (isSimulation ? "Bài mô phỏng và kiểm chứng đã đạt yêu cầu." : `Sinh viên đã được mở khóa và được phép tiến hành gia công ${machine} trên máy CNC.`) : status === "pending" ? "Kết quả hiển thị tại đây sau khi giảng viên kiểm tra." : status === "rejected" ? (submission?.teacher_feedback || "Hãy chỉnh sửa theo yêu cầu và nộp lại.") : (isSimulation ? "Chấp nhận NC, TXT, PDF, Word, ảnh hoặc video; dung lượng tối đa 25 MB." : "Chấp nhận PDF, DWG, DXF, Word hoặc ảnh; dung lượng tối đa 25 MB.")}</p>
         {submission && <small>{submission.file_name} · Nộp lúc {new Date(submission.updated_at).toLocaleString("vi-VN")}</small>}
       </div>
       <b>{status === "approved" ? "ĐÃ DUYỆT" : status === "pending" ? "CHỜ DUYỆT" : status === "rejected" ? "NỘP LẠI" : "CHƯA NỘP"}</b>
@@ -1048,7 +1048,7 @@ function StandardTest({ lessonId, lessonTitle, quizBanks, onPassed, onResult, sh
       ))}
     </div>
     <button className="cnc-submit" disabled={Object.keys(answers).length < quiz.length} onClick={() => { const didPass=score>=requiredScore; setSubmitted(true); onResult?.(score,quiz.length,didPass,answers); if (didPass) onPassed(); }}><FileQuestion size={18} /> Nộp bài kiểm tra Bài {lessonNumber}</button>
-    {submitted && <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Bạn trả lời đúng ${score}/${total} câu và đã hoàn thành bài kiểm tra.` : `Chưa đạt — Bạn trả lời đúng ${score}/${total} câu. Cần ít nhất ${requiredScore} câu đúng; hãy xem giải thích và làm lại.`}</div>}
+    {submitted && <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Trả lời đúng ${score}/${total} câu và đã hoàn thành bài kiểm tra.` : `Chưa đạt — Trả lời đúng ${score}/${total} câu. Cần ít nhất ${requiredScore} câu đúng; hãy xem giải thích và làm lại.`}</div>}
   </>;
 }
 
@@ -1114,7 +1114,7 @@ function RandomMcQuiz({ quiz, kicker, title, onResult }: { quiz: QuizQuestion[];
 
   if (finished) return <>
     <div className="cnc-gate-banner"><FileQuestion size={26} /><div><span>{kicker}</span><h3>{title}</h3><p>Đạt từ <strong>{required}/{total} câu (80%)</strong></p></div><b className={passed ? "passed" : ""}>{score}/{total}<small>{passed ? "ĐÃ ĐẠT" : "YÊU CẦU"}</small></b></div>
-    <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Bạn trả lời đúng ${score}/${total} câu.` : `Chưa đạt — Bạn trả lời đúng ${score}/${total} câu. Cần ít nhất ${required}/${total} câu đúng.`}</div>
+    <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Trả lời đúng ${score}/${total} câu.` : `Chưa đạt — Trả lời đúng ${score}/${total} câu. Cần ít nhất ${required}/${total} câu đúng.`}</div>
     <button className="cnc-submit" onClick={restart}><FileQuestion size={18} /> Làm lại với câu hỏi ngẫu nhiên mới</button>
   </>;
 
@@ -1228,12 +1228,12 @@ function ShortAnswerTranslationQuiz({ machine, bank, onResult }: { machine: "tur
 
   if (finished) return <>
     <div className="cnc-gate-banner"><FileQuestion size={26} /><div><span>BÀI TẬP 3 · DỊCH LỆNH (TRẢ LỜI NGẮN)</span><h3>Kết quả dịch lệnh</h3><p>Đạt từ <strong>{required}/{total} câu (80%)</strong></p></div><b className={passed ? "passed" : ""}>{score}/{total}<small>{passed ? "ĐÃ ĐẠT" : "YÊU CẦU"}</small></b></div>
-    <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Bạn dịch đúng ${score}/${total} câu.` : `Chưa đạt — Bạn dịch đúng ${score}/${total} câu. Cần ít nhất ${required}/${total} câu đúng.`}</div>
+    <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đạt — Dịch đúng ${score}/${total} câu.` : `Chưa đạt — Dịch đúng ${score}/${total} câu. Cần ít nhất ${required}/${total} câu đúng.`}</div>
     <button className="cnc-submit" onClick={restart}><FileQuestion size={18} /> Làm lại với câu hỏi ngẫu nhiên mới</button>
   </>;
 
   return <>
-    <div className="cnc-gate-banner"><FileQuestion size={26} /><div><span>BÀI TẬP 3 · DỊCH LỆNH (TRẢ LỜI NGẮN)</span><h3>Dịch block lệnh sang ngôn ngữ công nghệ</h3><p>Câu {step + 1}/{total} · mỗi lượt 1 câu ngẫu nhiên · gõ câu trả lời của bạn · Đạt từ <strong>{required}/{total} câu (80%)</strong></p></div><b>{Math.round((required / total) * 100)}%<small>YÊU CẦU</small></b></div>
+    <div className="cnc-gate-banner"><FileQuestion size={26} /><div><span>BÀI TẬP 3 · DỊCH LỆNH (TRẢ LỜI NGẮN)</span><h3>Dịch block lệnh sang ngôn ngữ công nghệ</h3><p>Câu {step + 1}/{total} · mỗi lượt 1 câu ngẫu nhiên · gõ câu trả lời · Đạt từ <strong>{required}/{total} câu (80%)</strong></p></div><b>{Math.round((required / total) * 100)}%<small>YÊU CẦU</small></b></div>
     <div className="cnc-quiz">
       <fieldset className={checked && grading && !grading.correct ? "wrong" : ""}>
         <legend><span>{step + 1}</span>Dịch câu lệnh sau sang ngôn ngữ công nghệ</legend>
@@ -1241,7 +1241,7 @@ function ShortAnswerTranslationQuiz({ machine, bank, onResult }: { machine: "tur
         <textarea
           className="cnc-answer-input"
           rows={3}
-          placeholder="Nhập bản dịch của bạn (ví dụ: nội dung chuyển động, tọa độ đích, tốc độ/lượng chạy dao...)"
+          placeholder="Nhập bản dịch (ví dụ: nội dung chuyển động, tọa độ đích, tốc độ/lượng chạy dao...)"
           value={draft}
           disabled={checked}
           onChange={(event) => setDraft(event.target.value)}
@@ -1453,7 +1453,7 @@ function SafetyGate({ quiz, answers, setAnswers, submitted, setSubmitted, score,
       </fieldset>)}
     </div>
     <button className="cnc-submit" disabled={Object.keys(answers).length < quiz.length} onClick={submitSafetyQuiz}><ShieldCheck size={18} /> Nộp bài kiểm tra an toàn máy {machine}</button>
-    {submitted && <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? (machine === "phay" ? "Đạt — Bạn đã được phép thực hiện Checklist vận hành máy phay CNC." : "Đạt — Bài Gia công tiện CNC đã được mở khóa.") : `Chưa đạt — Bạn trả lời đúng ${score}/${quiz.length} câu, cần tối thiểu ${requiredScore}/${quiz.length}. Hãy xem giải thích và làm lại.`}</div>}
+    {submitted && <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? (machine === "phay" ? "Đạt — Được phép thực hiện Checklist vận hành máy phay CNC." : "Đạt — Bài Gia công tiện CNC đã được mở khóa.") : `Chưa đạt — Trả lời đúng ${score}/${quiz.length} câu, cần tối thiểu ${requiredScore}/${quiz.length}. Hãy xem giải thích và làm lại.`}</div>}
   </>;
 }
 
@@ -1530,7 +1530,7 @@ function OperationChecklist({ lessonId, machine, enabled, lockedMessage, onPasse
         <p>{!enabled ? "Checklist đang khóa." : score < 8 ? `Cần thêm ${(8 - score).toFixed(1)} điểm để đạt ngưỡng.` : !criticalPassed ? "Chưa đạt một hoặc nhiều bước an toàn trọng yếu." : !zeroTolerancePassed ? "Chưa xác nhận đầy đủ các mốc chặn Zero-tolerance." : "Đã đạt điểm và không vi phạm mốc chặn."}</p>
       </div>
     </div>
-    {passed && <div className="cnc-checklist-congratulations"><Check size={25} /><p>Chúc mừng bạn đã vượt qua {config.title.toLowerCase()} trên máy {machine} CNC.</p></div>}
+    {passed && <div className="cnc-checklist-congratulations"><Check size={25} /><p>Đã vượt qua {config.title.toLowerCase()} trên máy {machine} CNC.</p></div>}
     <button type="button" disabled={!enabled} onClick={submitAttempt} className="cnc-submit"><ClipboardCheck size={18} /> Nộp kết quả tự luyện</button>
     {submittedScore !== null && <div className={`cnc-result ${passed ? "passed" : ""}`}>{passed ? `Đã ghi nhận lượt làm — ${submittedScore.toFixed(1)}/10 điểm, ĐẠT.` : `Đã ghi nhận lượt làm — ${submittedScore.toFixed(1)}/10 điểm, chưa đạt. Xem lịch sử số lần làm ở tab Điểm & tiến độ.`}</div>}
   </>;

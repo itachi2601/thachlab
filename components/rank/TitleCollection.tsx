@@ -74,7 +74,7 @@ export default function TitleCollection({
   onWear?: (code: string | null, level: TitleLevel | null) => void;
 }) {
   const [showHidden, setShowHidden] = useState(false);
-  // Danh hiệu đã nhận luôn hiện, kể cả ngoài chương trình lớp em (em đã có công thì phải thấy và đeo được).
+  // Danh hiệu đã nhận luôn hiện, kể cả ngoài chương trình của lớp (em đã có công thì phải thấy và đeo được).
   const isHidden = (t: RankTitle) => !t.visible && !t.level;
   const hiddenCount = titles.filter(isHidden).length;
   const shown = titles.filter((t) => !isHidden(t) || showHidden);
@@ -181,7 +181,7 @@ export default function TitleCollection({
       })}
       {hiddenCount > 0 && (
         <button type="button" onClick={() => setShowHidden((v) => !v)} className="text-xs text-slate-500 underline-offset-2 hover:text-ink hover:underline">
-          {showHidden ? "Ẩn" : "Hiện"} {hiddenCount} danh hiệu ngoài chương trình lớp em
+          {showHidden ? "Ẩn" : "Hiện"} {hiddenCount} danh hiệu ngoài chương trình của lớp
         </button>
       )}
     </div>

@@ -52,7 +52,7 @@ export default function TaHomeworkOverview({ classId }: { classId: number }) {
               <div key={examId} className="rounded-xl bg-white/[.02] p-3">
                 <p className="text-sm font-semibold text-slate-100">{group.title}</p>
                 <p className="mt-0.5 text-[12px] text-slate-400">
-                  Hạn {dateText(group.dueAt)} · đã làm {done}/{group.items.length} em
+                  Hạn {dateText(group.dueAt)} · đã làm {done}/{group.items.length} HS
                 </p>
                 <ul className="mt-2 space-y-1">
                   {group.items.map((item) => (

@@ -14,7 +14,7 @@ export default function StudentAttendancePanel({courseId,studentId}:{courseId:nu
   {otherOpenRows.map(row=>{const session=sessionOf(row);return <div key={`open-${row.session_id}`}><p className="mt-4 text-xs font-bold text-orange-300">Giáo viên đang cho chọn máy cho buổi {session?.title??""} · {session?.session_date?new Date(`${session.session_date}T00:00:00`).toLocaleDateString("vi-VN"):""}</p><MachineDutyPanel sessionId={row.session_id} machineCode={row.machine_code} open={true} onMachineChosen={load}/></div>})}
   <div className="mt-3 grid gap-2 sm:grid-cols-2">{visibleRows.map(row=>{const session=Array.isArray(row.attendance_sessions)?row.attendance_sessions[0]:row.attendance_sessions;return <div key={row.session_id} className="flex items-center justify-between rounded-xl border border-white/5 bg-black/15 p-3"><div className="min-w-0"><strong className="block text-xs text-white">{session?.title??"Buổi học CNC"}</strong><small className="text-slate-500">{session?.session_date?new Date(`${session.session_date}T00:00:00`).toLocaleDateString("vi-VN"):""}</small>{(row.bonus_points!==0||row.note)&&<div className="mt-1 flex flex-wrap items-center gap-1.5">{row.bonus_points!==0&&<span className={`rounded-full px-1.5 py-0.5 text-[12px] font-bold ${row.bonus_points>0?"bg-emerald-500/15 text-emerald-300":"bg-red-500/15 text-red-300"}`}>{row.bonus_points>0?`+${row.bonus_points}`:row.bonus_points} điểm</span>}{row.note&&<small className="truncate text-slate-500" title={row.note}>{row.note}</small>}</div>}</div><div className="flex shrink-0 flex-col items-end gap-1"><span className={`flex items-center gap-1 text-xs font-bold ${row.status==="present"?"text-emerald-300":row.status==="late"?"text-amber-300":row.status==="excused"?"text-blue-300":"text-red-300"}`}>{row.status==="present"?<CheckCircle2 size={14}/>:<Clock3 size={14}/>} {labels[row.status]}</span>{row.machine_code&&<span className="flex items-center gap-1 rounded-full bg-orange-500/10 px-1.5 py-0.5 text-[12px] font-bold text-orange-200"><Wrench size={10}/>{row.machine_code}</span>}</div></div>})}</div>{rows.length>4&&<button type="button" onClick={()=>setExpanded(value=>!value)} className="mt-3 flex w-full items-center justify-center gap-1 rounded-lg border border-white/5 py-2 text-xs font-bold text-slate-400 hover:text-cyan-200">{expanded?<>Thu gọn<ChevronUp size={14}/></>:<>Xem tất cả {rows.length} buổi<ChevronDown size={14}/></>}</button>}</section><StudentPracticumScores courseId={courseId} studentId={studentId}/></>}
 
-function DutyBadge(){return <span className="flex items-center gap-1 rounded-full bg-fuchsia-500/15 px-1.5 py-0.5 text-[12px] font-bold text-fuchsia-200"><Dices size={9}/>Bạn được chọn</span>}
+function DutyBadge(){return <span className="flex items-center gap-1 rounded-full bg-fuchsia-500/15 px-1.5 py-0.5 text-[12px] font-bold text-fuchsia-200"><Dices size={9}/>Được chọn nộp ảnh</span>}
 
 function MachineDutyPanel({sessionId,machineCode,open,onMachineChosen}:{sessionId:number;machineCode:string|null;open:boolean;onMachineChosen:()=>void}){
   const[pickedState,setPickedState]=useState<{code:string|null;value:string}>({code:machineCode,value:machineCode??""});
@@ -36,7 +36,7 @@ function MachineDutyPanel({sessionId,machineCode,open,onMachineChosen}:{sessionI
   async function chooseMachine(){if(!picked||!open)return;setBusy(true);setError("");try{await selectAttendanceMachine(sessionId,picked);setEditing(false);onMachineChosen()}catch(cause){setError(cause instanceof Error?cause.message:"Không chọn được máy.")}finally{setBusy(false)}}
 
   if(!machineCode||editing)return <div className="mt-3 rounded-xl border border-orange-400/20 bg-orange-500/5 p-3">
-    <div className="flex items-center gap-2 text-sm font-bold text-white"><Wrench size={15} className="text-orange-300"/>{machineCode?"Đổi máy đã chọn":"Chọn máy bạn đã dùng buổi này"}</div>
+    <div className="flex items-center gap-2 text-sm font-bold text-white"><Wrench size={15} className="text-orange-300"/>{machineCode?"Đổi máy đã chọn":"Chọn máy đã dùng buổi này"}</div>
     {machinesError?<p role="alert" className="mt-2 text-xs text-red-300">{machinesError}</p>:!machines.length?<p className="mt-2 text-xs text-slate-500">Giáo viên chưa chọn máy cho buổi học này.</p>:open?<div className="mt-2 flex flex-wrap gap-2">
       <select value={picked} onChange={e=>setPicked(e.target.value)} className="min-w-40 flex-1 rounded-lg border border-white/10 bg-panel-deep px-3 py-2 text-sm text-white">
         <option value="">Chọn máy…</option>
@@ -50,7 +50,7 @@ function MachineDutyPanel({sessionId,machineCode,open,onMachineChosen}:{sessionI
 
   return <div className="mt-3 rounded-xl border border-orange-400/20 bg-orange-500/5 p-3">
     <div className="flex items-center justify-between gap-2"><div className="flex items-center gap-2 text-sm font-bold text-white"><Wrench size={15} className="text-orange-300"/>Vệ sinh máy {machineCode}{machineDuty&&<DutyBadge/>}</div>{open&&<button type="button" onClick={()=>setEditing(true)} className="flex items-center gap-1 text-xs font-bold text-orange-300 hover:text-orange-200"><Pencil size={12}/>Đổi máy</button>}</div>
-    <p className="mt-0.5 text-xs text-slate-400">{machineDuty?"Hệ thống đã chọn ngẫu nhiên bạn phụ trách nộp ảnh máy cho cả nhóm.":"Hệ thống đã chọn ngẫu nhiên 1 bạn trong nhóm phụ trách nộp ảnh; bạn có thể xem trạng thái bên dưới."}</p>
+    <p className="mt-0.5 text-xs text-slate-400">{machineDuty?"Hệ thống đã chọn ngẫu nhiên người phụ trách nộp ảnh máy cho cả nhóm.":"Hệ thống đã chọn ngẫu nhiên 1 thành viên trong nhóm phụ trách nộp ảnh; trạng thái hiển thị bên dưới."}</p>
     <div className="mt-2 grid gap-2 sm:grid-cols-2">
       <MachineCheckpointSlot sessionId={sessionId} machineCode={machineCode} checkpoint="start" label="Đầu ca" photos={photos} onUploaded={load} canUpload={machineDuty}/>
       <MachineCheckpointSlot sessionId={sessionId} machineCode={machineCode} checkpoint="end" label="Cuối ca" photos={photos} onUploaded={load} canUpload={machineDuty}/>
@@ -80,12 +80,12 @@ function MachineCheckpointSlot({sessionId,machineCode,checkpoint,label,icon:Icon
       <span className="flex items-center gap-1.5 text-xs font-bold text-white"><Icon size={13}/>{label}{duty&&<DutyBadge/>}</span>
       {photo?<span className="flex items-center gap-1 text-[12px] font-bold text-emerald-300"><Check size={12}/>Đã nộp</span>:<span className="text-[12px] text-slate-500">Chưa nộp</span>}
     </div>
-    {photo?<div className="mt-1.5 flex items-center justify-between gap-2 text-[12px] text-slate-500"><span className="truncate">{photo.profiles?.full_name??"Bạn học"} · {new Date(photo.created_at).toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"})}</span><button type="button" onClick={viewPhoto} className="shrink-0 font-bold text-cyan-300">Xem</button></div>
+    {photo?<div className="mt-1.5 flex items-center justify-between gap-2 text-[12px] text-slate-500"><span className="truncate">{photo.profiles?.full_name??"Thành viên nhóm"} · {new Date(photo.created_at).toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"})}</span><button type="button" onClick={viewPhoto} className="shrink-0 font-bold text-cyan-300">Xem</button></div>
     :canUpload?<label className="mt-1.5 flex cursor-pointer items-center justify-center gap-1.5 rounded-md border border-dashed border-white/15 py-1.5 text-[12px] font-bold text-slate-400 hover:border-cyan-400/40 hover:text-cyan-200">
       {uploading?<Loader2 size={12} className="animate-spin"/>:<Camera size={12}/>}{uploading?"Đang nộp…":"Chụp / chọn ảnh"}
       <input type="file" accept="image/*" capture="environment" disabled={uploading} className="hidden" onChange={e=>{void selectFile(e.target.files?.[0]);e.currentTarget.value=""}}/>
     </label>
-    :<p className="mt-1.5 rounded-md border border-dashed border-white/10 py-1.5 text-center text-[12px] text-slate-600">Đang chờ bạn phụ trách nộp</p>}
+    :<p className="mt-1.5 rounded-md border border-dashed border-white/10 py-1.5 text-center text-[12px] text-slate-600">Đang chờ người phụ trách nộp</p>}
     {error&&<p className="mt-1 text-[12px] text-red-300">{error}</p>}
     {previewUrl&&<a href={previewUrl} target="_blank" rel="noreferrer" className="mt-1 block truncate text-[12px] font-bold text-cyan-300 underline">Mở ảnh trong tab mới</a>}
   </div>;

@@ -11,7 +11,7 @@ export function taskRpMessage(input: {
 }): string | null {
   if (!input.enabled || input.maxRp <= 0) return "Bài này không tính RP.";
   if (input.awarded !== null && input.firstOnly) {
-    return `Em đã nhận ${input.awarded} RP cho bài này ở lượt đầu. Làm lại để ôn, không cộng thêm RP.`;
+    return `Đã nhận ${input.awarded} RP cho bài này ở lượt đầu. Làm lại để ôn, không cộng thêm RP.`;
   }
   if (!input.firstOnly) {
     return `Bài này tối đa ${input.maxRp} RP theo điểm. Làm lại điểm cao hơn thì được cộng thêm phần chênh.`;

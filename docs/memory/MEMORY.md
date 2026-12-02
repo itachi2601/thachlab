@@ -26,6 +26,7 @@
 - [Skill có 2 bản](feedback_skill_two_copies.md) — sửa cả hai
 - [Rà ảnh bằng mắt](feedback_content_images_eyeball.md)
 - [Giọng văn bài lý thuyết](feedback_giong-van-bai-ly-thuyet.md) — không dùng vai "thầy"
+- [Giọng văn giao diện](feedback_giong_van_giao_dien.md) — ngôi thứ ba, không em/bạn
 - [Quy tắc thiết kế](feedback_design_research_rules.md) — nêu mã quy tắc
 - [Đăng ngay sau duyệt](feedback_thachlab_dang_ngay_sau_duyet.md) — duyệt là đăng
 - [Không in lệnh hoàn tác](feedback_khong_in_lenh_hoan_tac.md) — chỉ nêu file sao lưu

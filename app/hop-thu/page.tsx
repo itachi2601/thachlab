@@ -103,7 +103,7 @@ function Feed() {
           kind: "tin_nhan",
           at: m.created_at,
           title: m.subject || "(Không có tiêu đề)",
-          sub: m.recipient_id ? "Gửi riêng cho em" : m.class_name ? `Lớp ${m.class_name}` : "Toàn trường",
+          sub: m.recipient_id ? "Gửi riêng" : m.class_name ? `Lớp ${m.class_name}` : "Toàn trường",
           full: m.body,
           unread: false,
         })),
@@ -178,7 +178,7 @@ function Feed() {
       {items === null ? (
         <p className="text-muted">Đang tải…</p>
       ) : shown.length === 0 ? (
-        <EmptyState title="Chưa có gì ở đây" description="Bài mới, kết quả chấm và tin từ thầy sẽ hiện ở hộp thư này." />
+        <EmptyState title="Chưa có gì ở đây" description="Bài mới, kết quả chấm và tin từ giáo viên sẽ hiện ở hộp thư này." />
       ) : (
         <ul className="overflow-hidden rounded-2xl border border-line bg-panel">
           {shown.map((item) => {

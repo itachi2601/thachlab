@@ -37,7 +37,7 @@ function List() {
   }
 
   if (reports.length === 0) {
-    return <p className="rounded-2xl border border-dashed border-white/10 p-8 text-center text-sm text-slate-500">Bạn chưa gửi báo lỗi hay đề xuất nào.</p>;
+    return <p className="rounded-2xl border border-dashed border-white/10 p-8 text-center text-sm text-slate-500">Chưa có báo lỗi hay đề xuất nào được gửi.</p>;
   }
 
   return (
@@ -74,7 +74,7 @@ export default function MyBugReportsPage() {
             <Bug size={22} className="text-amber-300" />
             Báo lỗi &amp; góp ý của tôi
           </h1>
-          <p className="mt-1 text-sm text-slate-400">Danh sách các báo lỗi, đề xuất bạn đã gửi và trạng thái xử lý.</p>
+          <p className="mt-1 text-sm text-slate-400">Danh sách báo lỗi, đề xuất đã gửi và trạng thái xử lý.</p>
           <div className="mt-6">
             <List />
           </div>

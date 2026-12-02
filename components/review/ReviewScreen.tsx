@@ -87,7 +87,7 @@ export default function ReviewScreen({ sessionId }: { sessionId: number }) {
           <section className="grid flex-1 place-items-center text-center">
             <div>
               <p className="text-5xl font-bold">Hết buổi ôn</p>
-              <p className="mt-4 text-2xl text-slate-600">Cảm ơn cả lớp. Chặng cuối: {stat.passed}/{stat.total} bạn đạt.</p>
+              <p className="mt-4 text-2xl text-slate-600">Cảm ơn cả lớp. Chặng cuối: {stat.passed}/{stat.total} HS đạt.</p>
             </div>
           </section>
         ) : !stage ? (
@@ -114,7 +114,7 @@ export default function ReviewScreen({ sessionId }: { sessionId: number }) {
               </p>
               {left <= 0 && <p className="mt-2 text-2xl text-slate-600">Nộp bài đang làm rồi chờ chặng tiếp theo.</p>}
               <div className="mt-8 max-w-xl">
-                <p className="mb-2 text-2xl font-semibold">{stat.submitted}/{stat.total} bạn đã nộp</p>
+                <p className="mb-2 text-2xl font-semibold">{stat.submitted}/{stat.total} HS đã nộp</p>
                 <Bar value={stat.submitted} max={stat.total} tone="ok" />
               </div>
               <p className="mt-6 text-xl text-slate-600">

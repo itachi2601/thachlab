@@ -47,7 +47,7 @@ export default function TaSessionQuickEdit({
         ...(session.session_type === "lop" ? { student_touches: touches } : {}),
         ...(session.session_type === "chambai" ? { papers_graded: papers } : {}),
       });
-      toast("success", "Đã sửa buổi. Thầy sẽ duyệt theo thông tin mới.");
+      toast("success", "Đã sửa buổi. Giáo viên sẽ duyệt theo thông tin mới.");
       onSaved();
     } catch (e) {
       toast("error", (e as { message?: string })?.message ?? "Không lưu được");
@@ -58,7 +58,7 @@ export default function TaSessionQuickEdit({
 
   return (
     <div className="mt-3 space-y-3 rounded-2xl border border-blue-400/30 bg-blue-500/5 p-4">
-      <p className="text-xs text-slate-400">{hint ?? `Sửa được đến khi thầy duyệt, tối đa ${TA_EDIT_WINDOW_DAYS} ngày kể từ ngày làm.`}</p>
+      <p className="text-xs text-slate-400">{hint ?? `Sửa được đến khi giáo viên duyệt, tối đa ${TA_EDIT_WINDOW_DAYS} ngày kể từ ngày làm.`}</p>
       <label className="block text-sm text-slate-300">
         Ngày làm
         <input type="date" className={cls} min={minDate ?? isoDay(-TA_EDIT_WINDOW_DAYS)} max={isoDay(0)} value={date} onChange={(e) => setDate(e.target.value)} />

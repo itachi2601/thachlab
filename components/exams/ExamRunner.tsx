@@ -57,7 +57,7 @@ function ExamDoneView(props: ComponentProps<typeof ExamDoneViewLazy>) {
       fallback={
         <div className="mx-auto max-w-xl rounded-2xl border border-line bg-panel p-6 text-center">
           <p className="text-sm text-ink">
-            Điểm của em đã được lưu, nhưng trang không hiện được phần xem lại bài làm (có thể do
+            Điểm đã được lưu, nhưng trang không hiện được phần xem lại bài làm (có thể do
             mạng chập chờn). Thử tải lại trang.
           </p>
           <Button variant="outline" size="sm" className="mt-3" onClick={() => window.location.reload()}>
@@ -339,7 +339,7 @@ export default function ExamRunner({
       pushViolation(
         "tab_switch",
         away,
-        `Đã ghi nhận em rời khỏi bài thi lúc ${new Date().toLocaleTimeString("vi-VN")} (rời ${secs}s)`,
+        `Đã ghi nhận rời khỏi bài thi lúc ${new Date().toLocaleTimeString("vi-VN")} (rời ${secs}s)`,
       );
     }
 
@@ -353,7 +353,7 @@ export default function ExamRunner({
       pushViolation(
         "fullscreen_exit",
         0,
-        `Đã ghi nhận em thoát toàn màn hình lúc ${new Date().toLocaleTimeString("vi-VN")}`,
+        `Đã ghi nhận thoát toàn màn hình lúc ${new Date().toLocaleTimeString("vi-VN")}`,
       );
     }
 
@@ -400,8 +400,8 @@ export default function ExamRunner({
       const code = (e as { code?: string } | null)?.code;
       setCheckError(
         code === "42501" || code === "P0002"
-          ? "Đề này chưa mở xem đáp án từng câu. Em tải lại bài học và mở quiz từ mục lý thuyết nhé. Đáp án của em vẫn được giữ."
-          : "Chưa kiểm tra được câu này — kiểm tra mạng rồi bấm Kiểm tra lại. Đáp án của em vẫn được giữ.",
+          ? "Đề này chưa mở xem đáp án từng câu. Vui lòng tải lại bài học và mở quiz từ mục lý thuyết. Đáp án vẫn được giữ."
+          : "Chưa kiểm tra được câu này — kiểm tra mạng rồi bấm Kiểm tra lại. Đáp án vẫn được giữ.",
       );
     } finally {
       setCheckBusy(false);
@@ -411,7 +411,7 @@ export default function ExamRunner({
   if (teacherView && !isFullExam(exam)) {
     return (
       <p className="text-center text-muted">
-        Em chưa có quyền xem đáp án của đề này (chỉ đề của lớp mình trợ giảng hoặc đề đã gửi xem trước).
+        Chưa có quyền xem đáp án của đề này (chỉ đề của lớp mình trợ giảng hoặc đề đã gửi xem trước).
       </p>
     );
   }
@@ -509,15 +509,15 @@ export default function ExamRunner({
             {!rpNotice.counts
               ? "Bài này không tính RP — làm để luyện tập."
               : rpNotice.earned >= rpNotice.maxRp
-                ? `Em đã nhận đủ ${rpNotice.maxRp} RP từ bài này. Làm lại vẫn để ôn tập, nhưng không cộng thêm RP.`
+                ? `Đã nhận đủ ${rpNotice.maxRp} RP từ bài này. Làm lại vẫn để ôn tập, nhưng không cộng thêm RP.`
                 : rpNotice.earned > 0
-                  ? `Bài này tính RP (tối đa ${rpNotice.maxRp}). Em đã nhận ${rpNotice.earned} RP — làm lại đạt điểm cao hơn sẽ được cộng phần chênh lệch.`
-                  : `Bài này tính RP (tối đa ${rpNotice.maxRp}, theo điểm em đạt). Làm lại đạt điểm cao hơn sẽ được cộng phần chênh lệch.`}
+                  ? `Bài này tính RP (tối đa ${rpNotice.maxRp}). Đã nhận ${rpNotice.earned} RP — làm lại đạt điểm cao hơn sẽ được cộng phần chênh lệch.`
+                  : `Bài này tính RP (tối đa ${rpNotice.maxRp}, theo điểm đạt được). Làm lại đạt điểm cao hơn sẽ được cộng phần chênh lệch.`}
           </p>
         )}
         {resumable && (
           <p className="mt-3 rounded-xl border border-amber-400/30 bg-amber-400/10 px-4 py-2.5 text-sm text-amber-200">
-            Em có một lượt làm dở còn {formatClock(savedSecondsLeft ?? fullSeconds)} — bấm bên dưới để làm tiếp, không mất bài.
+            Có một lượt làm dở còn {formatClock(savedSecondsLeft ?? fullSeconds)} — bấm bên dưới để làm tiếp, không mất bài.
           </p>
         )}
         <Button
@@ -557,7 +557,7 @@ export default function ExamRunner({
           title={unanswered === 0 ? "Nộp bài?" : "Nộp bài luôn?"}
           description={
             unanswered === 0
-              ? `Em đã làm đủ ${exam.questions.length}/${exam.questions.length} câu. Nộp rồi thì không sửa được nữa — muốn xem lại thì bấm Xem lại.`
+              ? `Đã làm đủ ${exam.questions.length}/${exam.questions.length} câu. Nộp rồi thì không sửa được nữa — muốn xem lại thì bấm Xem lại.`
               : `Còn ${unanswered} câu chưa làm. Nộp rồi thì không sửa được nữa.`
           }
           confirmLabel="Nộp bài"
@@ -733,7 +733,7 @@ export default function ExamRunner({
               <ul className="space-y-2 border-l-2 border-amber-400/60 pl-3 text-base leading-relaxed text-ink">
                 {curHints.map((h) => (
                   <li key={h.label}>
-                    <b>Vì sao em chọn {h.label} chưa đúng:</b> <Html html={h.note} />
+                    <b>Vì sao chọn {h.label} chưa đúng:</b> <Html html={h.note} />
                   </li>
                 ))}
               </ul>
@@ -804,7 +804,7 @@ export default function ExamRunner({
           <>
             <p className="text-base font-semibold text-ink">Chưa nộp được bài lên hệ thống.</p>
             <p className="mt-2 text-sm text-muted">
-              Bài làm của em vẫn được giữ trên trang này. Kiểm tra mạng rồi bấm Thử lại — đừng tắt hay tải lại trang. Điểm và
+              Bài làm vẫn được giữ trên trang này. Kiểm tra mạng rồi bấm Thử lại — đừng tắt hay tải lại trang. Điểm và
               đáp án sẽ hiện ngay khi hệ thống chấm xong.
             </p>
             <Button className="mt-4 min-h-11" onClick={save}>

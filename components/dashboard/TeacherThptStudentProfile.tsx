@@ -217,7 +217,7 @@ export default function TeacherThptStudentProfile({
             onClick={() => setFilter("nodiag")}
             className="mb-3 w-full rounded-xl border border-amber-400/40 bg-amber-500/10 px-3 py-2 text-left text-sm font-bold text-amber-200"
           >
-            {noDiagCount} em mới vào chưa làm kiểm tra đầu vào — bấm để xem và giao trợ giảng
+            {noDiagCount} HS mới vào chưa làm kiểm tra đầu vào — bấm để xem và giao trợ giảng
           </button>
         )}
         <div className="mb-3 flex flex-wrap gap-1.5" role="group" aria-label="Lọc học sinh">
@@ -274,7 +274,7 @@ export default function TeacherThptStudentProfile({
               </small>
             </button>
           ))}
-          {!visibleStudents.length && <p className="p-3 text-center text-sm text-slate-500">{filter === "all" ? "Không tìm thấy học sinh." : "Không có em nào khớp bộ lọc này."}</p>}
+          {!visibleStudents.length && <p className="p-3 text-center text-sm text-slate-500">{filter === "all" ? "Không tìm thấy học sinh." : "Không có học sinh nào khớp bộ lọc này."}</p>}
         </div>
       </aside>
 
@@ -408,7 +408,7 @@ export default function TeacherThptStudentProfile({
                       await navigator.clipboard.writeText(selected.student_code ?? "");
                       toast("success", "Đã chép tài khoản đăng nhập.");
                     } catch {
-                      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay nhé.");
+                      toast("error", "Trình duyệt không cho chép tự động — bôi đen rồi chép tay.");
                     }
                   }}
                   className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-white/10 px-4 text-sm font-semibold text-slate-300 hover:text-white"
@@ -421,7 +421,7 @@ export default function TeacherThptStudentProfile({
                 <h4 className="font-display text-lg font-bold text-red-200">Khu vực nguy hiểm</h4>
                 {cttcIds.has(selected.id) && (
                   <p className="mt-2 text-xs text-amber-200">
-                    Em này cũng có tài khoản CTTC (CNC/tiện phay) — có thể đã bị gán nhầm vào lớp THPT này.
+                    HS này cũng có tài khoản CTTC (CNC/tiện phay) — có thể đã bị gán nhầm vào lớp THPT này.
                   </p>
                 )}
                 <button

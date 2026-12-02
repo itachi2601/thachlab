@@ -72,7 +72,7 @@ export default function ParentDigestCard({ studentId, studentName }: { studentId
         <MessageCircle size={18} aria-hidden /> Tin Zalo cho phụ huynh
       </h4>
       <p className="mt-1 text-sm text-slate-400">
-        Soạn sẵn từ điểm, điểm danh và phần còn sai của em. Thầy đọc lại, sửa nếu cần rồi gửi.
+        Soạn sẵn từ điểm, điểm danh và phần còn sai của học sinh. Giáo viên đọc lại, sửa nếu cần rồi gửi.
       </p>
       <button
         type="button"
@@ -109,7 +109,7 @@ export default function ParentDigestCard({ studentId, studentName }: { studentId
                 <MessageCircle size={16} aria-hidden /> Mở Zalo {zaloPhone}
               </a>
             ) : (
-              <span className="self-center text-sm text-slate-400">Chưa có SĐT phụ huynh trong hồ sơ em.</span>
+              <span className="self-center text-sm text-slate-400">Chưa có SĐT phụ huynh trong hồ sơ học sinh.</span>
             )}
           </div>
         </>

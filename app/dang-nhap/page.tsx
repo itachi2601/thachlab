@@ -122,7 +122,7 @@ export default function LoginPage() {
 
         {authLoading || session ? (
           <p className="mt-6 text-muted">
-            {session ? "Bạn đã đăng nhập — đang chuyển hướng…" : "Đang kiểm tra đăng nhập…"}
+            {session ? "Đã đăng nhập — đang chuyển hướng…" : "Đang kiểm tra đăng nhập…"}
             {session && !authLoading && (
               <>
                 {" "}

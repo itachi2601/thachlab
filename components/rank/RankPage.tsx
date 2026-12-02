@@ -197,7 +197,7 @@ export default function RankPage({ studentId, studentName, classId = null }: { s
             ) : (
               <>
                 <h1 className="font-display text-xl font-bold text-ink">Chưa mở mùa xếp hạng</h1>
-                <p className="mt-1 text-sm text-muted">RP sẽ bắt đầu tính khi giáo viên mở mùa cho lớp em. Danh hiệu đã sưu tập vẫn giữ nguyên.</p>
+                <p className="mt-1 text-sm text-muted">RP sẽ bắt đầu tính khi giáo viên mở mùa cho lớp. Danh hiệu đã sưu tập vẫn giữ nguyên.</p>
               </>
             )}
           </div>
@@ -267,8 +267,8 @@ export default function RankPage({ studentId, studentName, classId = null }: { s
             ) : (
               <p className="text-sm text-ink">
                 {paragon
-                  ? "Em đã đạt danh vị Thách Đấu — không còn điều kiện nào phía trước. Giữ trọn bộ danh hiệu tới hết mùa để danh vị được ghi vào thành tích mùa."
-                  : "Em đang ở bậc cao nhất của mùa này. Giữ vững phong độ!"}
+                  ? "Đã đạt danh vị Thách Đấu — không còn điều kiện nào phía trước. Giữ trọn bộ danh hiệu tới hết mùa để danh vị được ghi vào thành tích mùa."
+                  : "Đang ở bậc cao nhất của mùa này. Tiếp tục giữ phong độ."}
               </p>
             )}
           </Section>
@@ -281,7 +281,7 @@ export default function RankPage({ studentId, studentName, classId = null }: { s
                   <b className="text-ink">{String(status.weekly.min_score).replace(".", ",")}</b> điểm trong tuần (Thứ Hai – Chủ Nhật).
                 </p>
                 {status.weekly.personal && (
-                  <p className="mt-1 text-xs text-primary/80">Mục tiêu đặt riêng cho em, dựa trên nhịp học 2 tuần gần nhất của chính em.</p>
+                  <p className="mt-1 text-xs text-primary/80">Mục tiêu đặt riêng, dựa trên nhịp học 2 tuần gần nhất.</p>
                 )}
                 <div className="mt-3 flex items-center gap-2">
                   {Array.from({ length: status.weekly.target }).map((_, i) => (
@@ -306,7 +306,7 @@ export default function RankPage({ studentId, studentName, classId = null }: { s
 
       <Section icon={Medal} title="Bộ sưu tập danh hiệu" aside={`${status?.titles_count ?? 0} đã mở`}>
         {titles.length === 0 ? (
-          <EmptyState title="Chưa có dữ liệu danh hiệu" description="Danh hiệu tính từ các bài kiểm tra em đã làm." />
+          <EmptyState title="Chưa có dữ liệu danh hiệu" description="Danh hiệu tính từ các bài kiểm tra đã làm." />
         ) : (
           <>
             <p className="mb-2 flex flex-wrap items-center gap-2 text-sm text-ink">
@@ -417,7 +417,7 @@ export default function RankPage({ studentId, studentName, classId = null }: { s
       </div>
 
       {gateOpen && (
-        <LazyErrorBoundary fallback={<p className="text-sm text-red-300">Không mở được bài thi. Em tải lại trang rồi thử lại nhé.</p>}>
+        <LazyErrorBoundary fallback={<p className="text-sm text-red-300">Không mở được bài thi. Vui lòng tải lại trang rồi thử lại.</p>}>
           <GateQuizModal
             tierCode={gateOpen.tierCode}
             gate={gateOpen.gate}

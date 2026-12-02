@@ -17,7 +17,7 @@ export default function InAppBrowserNotice() {
   if (!show) return null;
   return (
     <p className="mb-4 rounded-xl border border-amber-400/40 bg-amber-500/10 px-4 py-3 text-base leading-relaxed text-amber-50">
-      Trang đang mở trong Messenger hoặc Zalo. Em sao chép địa chỉ rồi dán vào Safari hoặc Chrome để đăng nhập được.
+      Trang đang mở trong Messenger hoặc Zalo. Sao chép địa chỉ rồi dán vào Safari hoặc Chrome để đăng nhập.
     </p>
   );
 }

@@ -88,9 +88,9 @@ export default function ParentSelfLinkForm({ onLinked }: { onLinked: () => void 
     return (
       <div className="rounded-2xl border border-primary/30 bg-primary/5 p-5 text-ink" role="status">
         <Send className="text-primary" size={24} aria-hidden />
-        <p className="mt-2 font-display text-lg font-bold">Đã gửi yêu cầu cho thầy</p>
+        <p className="mt-2 font-display text-lg font-bold">Đã gửi yêu cầu cho giáo viên</p>
         <p className="mt-1">
-          Thầy xem và xác nhận trong ngày. Khi xong, phụ huynh nhận thông báo ở biểu tượng chuông, rồi vào lại trang này là
+          Giáo viên xem và xác nhận trong ngày. Khi xong, phụ huynh nhận thông báo ở biểu tượng chuông, rồi vào lại trang này là
           thấy kết quả của con.
         </p>
       </div>
@@ -106,7 +106,7 @@ export default function ParentSelfLinkForm({ onLinked }: { onLinked: () => void 
         <h2 className="font-display text-lg font-bold text-ink">Tự nối với con</h2>
       </div>
       <p className="parent-copy mt-2 text-muted">
-        Điền đúng ba thông tin như lúc đăng ký học cho con. Nối xong, thầy và con đều nhận được thông báo.
+        Điền đúng ba thông tin như lúc đăng ký học cho con. Nối xong, giáo viên và con đều nhận được thông báo.
       </p>
 
       {result?.status !== "locked" && (
@@ -181,17 +181,17 @@ export default function ParentSelfLinkForm({ onLinked }: { onLinked: () => void 
         <div className="mt-5 rounded-xl border border-warn/30 bg-warn/10 p-4 text-ink" role="alert">
           {result?.status === "locked" ? (
             <p>
-              Thông tin chưa khớp 5 lần trong 24 giờ nên tạm khoá việc tự nối. Phụ huynh gửi yêu cầu để thầy xác nhận,
-              hoặc nhắn Zalo cho thầy.
+              Thông tin chưa khớp 5 lần trong 24 giờ nên tạm khoá việc tự nối. Phụ huynh gửi yêu cầu để giáo viên xác nhận,
+              hoặc nhắn Zalo cho giáo viên.
             </p>
           ) : (
             <p>
               Thông tin chưa khớp với hồ sơ đăng ký học. Phụ huynh xem lại cách viết họ tên, ngày sinh, và số điện
-              thoại đã ghi khi đăng ký. Nếu vẫn chưa được, gửi yêu cầu để thầy xác nhận.
+              thoại đã ghi khi đăng ký. Nếu vẫn chưa được, gửi yêu cầu để giáo viên xác nhận.
             </p>
           )}
           <label className="mt-3 block">
-            <span className="text-[15px] text-muted">Lời nhắn cho thầy (không bắt buộc)</span>
+            <span className="text-[15px] text-muted">Lời nhắn cho giáo viên (không bắt buộc)</span>
             <input
               className={input}
               value={note}
@@ -206,7 +206,7 @@ export default function ParentSelfLinkForm({ onLinked }: { onLinked: () => void 
               disabled={busy || name.trim() === "" || phoneDigits.length < 9}
               className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-3 font-semibold text-white hover:bg-primary-dark disabled:opacity-50"
             >
-              <Send size={18} /> Gửi yêu cầu cho thầy
+              <Send size={18} /> Gửi yêu cầu cho giáo viên
             </button>
             {CONTACT.zalo && (
               <a

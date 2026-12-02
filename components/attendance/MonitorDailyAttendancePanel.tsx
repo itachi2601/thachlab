@@ -24,7 +24,7 @@ function formatDate(value: string) {
 }
 
 /**
- * Điểm danh nhanh cho lớp trưởng/lớp phó: mặc định cả lớp có mặt, chỉ tick bạn vắng.
+ * Điểm danh nhanh cho lớp trưởng/lớp phó: mặc định cả lớp có mặt, chỉ tick học sinh vắng.
  * Chỉ nhập/sửa được trong ngày hôm nay — RLS chặn ngày cũ, giao diện cũng không mở form ngày cũ.
  */
 export default function MonitorDailyAttendancePanel({ courseId, role }: { courseId: number; role: MonitorRole }) {
@@ -118,7 +118,7 @@ export default function MonitorDailyAttendancePanel({ courseId, role }: { course
             <CalendarCheck size={19} className="text-orange-300" />Điểm danh ngày {formatDate(today)}
           </h3>
           <p className="mt-1 text-xs text-muted">
-            Mặc định cả lớp có mặt — chỉ tick bạn vắng và ghi lý do. Chỉ nhập/sửa được trong ngày hôm nay.
+            Mặc định cả lớp có mặt — chỉ tick học sinh vắng và ghi lý do. Chỉ nhập/sửa được trong ngày hôm nay.
           </p>
         </div>
         <div className="rounded-xl border border-line bg-panel px-4 py-2 text-right">
@@ -152,7 +152,7 @@ export default function MonitorDailyAttendancePanel({ courseId, role }: { course
         <input
           value={search}
           onChange={(event) => setSearch(event.target.value)}
-          placeholder="Tìm bạn trong lớp…"
+          placeholder="Tìm tên trong lớp…"
           className="w-full bg-transparent text-sm text-ink placeholder:text-slate-500 focus:outline-none"
         />
       </div>
@@ -180,7 +180,7 @@ export default function MonitorDailyAttendancePanel({ courseId, role }: { course
         })}
         {!visible.length && (
           <p className="sm:col-span-2 rounded-xl border border-dashed border-line p-6 text-center text-sm text-slate-500">
-            {classmates.length ? "Không tìm thấy bạn nào phù hợp." : "Danh sách lớp trống — nhờ thầy/cô nhập danh sách lớp trước."}
+            {classmates.length ? "Không tìm thấy kết quả phù hợp." : "Danh sách lớp trống — liên hệ giáo viên để nhập danh sách lớp trước."}
           </p>
         )}
       </div>

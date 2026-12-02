@@ -465,7 +465,7 @@ function AnswerSpread({ question, stat }: { question: ExamQuestion; stat?: Revie
     const misconception = counts[topWrong] / stat.attempted >= 0.3 ? topWrong : -1;
     return (
       <div className="mt-4 space-y-1.5 border-t border-white/10 pt-3">
-        <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Lớp đã chọn ({stat.attempted} em)</p>
+        <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Lớp đã chọn ({stat.attempted} HS)</p>
         {counts.map((n, i) => {
           const p = Math.round((n / stat.attempted) * 100);
           const right = i === answer;
@@ -475,7 +475,7 @@ function AnswerSpread({ question, stat }: { question: ExamQuestion; stat?: Revie
               <span className="h-2.5 flex-1 overflow-hidden rounded-full bg-white/10">
                 <span className={`block h-full rounded-full ${right ? "bg-emerald-400" : i === misconception ? "bg-red-400" : "bg-slate-500"}`} style={{ width: `${p}%` }} />
               </span>
-              <span className="w-20 shrink-0 text-right tabular-nums text-slate-300">{p}% · {n} em</span>
+              <span className="w-20 shrink-0 text-right tabular-nums text-slate-300">{p}% · {n} HS</span>
             </div>
           );
         })}
@@ -491,7 +491,7 @@ function AnswerSpread({ question, stat }: { question: ExamQuestion; stat?: Revie
     const wrongIdx = stat.statementCorrectN.map((n, i) => ({ i, p: Math.round((n / stat.attempted) * 100) }));
     return (
       <div className="mt-4 space-y-1.5 border-t border-white/10 pt-3">
-        <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Tỉ lệ đúng từng ý ({stat.attempted} em)</p>
+        <p className="text-xs font-bold uppercase tracking-wide text-slate-400">Tỉ lệ đúng từng ý ({stat.attempted} HS)</p>
         {wrongIdx.map(({ i, p }) => (
           <div key={i} className="flex items-center gap-2 text-xs">
             <span className="w-5 shrink-0 font-semibold text-slate-300">{"abcd"[i]})</span>

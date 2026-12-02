@@ -53,7 +53,7 @@ function InviteContent() {
       <Card>
         <h1 className="font-display text-xl font-bold text-ink">Đã có tài khoản</h1>
         <p className="mt-2 text-sm text-muted">
-          Bạn đang đăng nhập bằng <strong className="text-ink">{session.user.email}</strong>. Vào trang phụ huynh để nối
+          Đang đăng nhập bằng <strong className="text-ink">{session.user.email}</strong>. Vào trang phụ huynh để nối
           với con.
         </p>
         <Link href="/phu-huynh" className="mt-6 flex items-center justify-center rounded-xl bg-primary py-3 text-sm font-bold text-white">
@@ -68,7 +68,7 @@ function InviteContent() {
       <Card>
         <h1 className="font-display text-xl font-bold text-ink">Thiếu mã mời</h1>
         <p className="mt-2 text-sm text-muted">
-          Mở đúng đường dẫn thầy cô gửi cho bạn, dạng <code className="text-ink">/loi-moi?ma=ABC12345</code>.
+          Vui lòng mở đúng đường dẫn do giáo viên gửi, dạng <code className="text-ink">/loi-moi?ma=ABC12345</code>.
         </p>
       </Card>
     );
@@ -126,7 +126,7 @@ function InviteContent() {
       }
       const result = await claimStaffInvite(code);
       setDone(
-        `Bạn được cấp quyền ${roleLabel(result.role, result.tier)}${result.class_name ? ` · lớp ${result.class_name}` : ""}.`,
+        `Đã được cấp quyền ${roleLabel(result.role, result.tier)}${result.class_name ? ` · lớp ${result.class_name}` : ""}.`,
       );
     } catch (error) {
       // Giữ lý do thật trên màn hình: toast biến mất sau vài giây, người dùng ở xa
@@ -177,11 +177,11 @@ function InviteContent() {
       }
       const granted = userId ? await fetchGrantedStaffRole(userId) : null;
       if (granted) {
-        setDone(`Tài khoản đã tạo xong và bạn được cấp quyền ${roleLabel(granted.role, granted.tier)}.`);
+        setDone(`Tài khoản đã tạo xong và đã được cấp quyền ${roleLabel(granted.role, granted.tier)}.`);
       } else {
         setFailed(
           "Tài khoản đã được tạo nhưng mã mời không còn hiệu lực, nên chưa có quyền nào được cấp. " +
-            "Nhắn thầy cô gửi mã mới, đăng nhập rồi mở lại link mời để nhận quyền.",
+            "Liên hệ giáo viên để nhận mã mới, đăng nhập rồi mở lại link mời để nhận quyền.",
         );
       }
     } catch (error) {
@@ -218,7 +218,7 @@ function InviteContent() {
       <Card>
         <h1 className="font-display text-xl font-bold text-ink">{parent ? "Nối với con" : "Nhận lời mời"}</h1>
         <p className="mt-2 text-sm text-muted">
-          Bạn đang đăng nhập bằng <strong className="text-ink">{session.user.email}</strong>. Bấm nút dưới để
+          Đang đăng nhập bằng <strong className="text-ink">{session.user.email}</strong>. Bấm nút dưới để
           {parent ? " nối tài khoản này với con theo mã " : " nhận quyền theo mã "}
           <strong className="font-mono text-ink">{code.toUpperCase()}</strong>.
         </p>

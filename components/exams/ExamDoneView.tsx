@@ -121,7 +121,7 @@ export default function ExamDoneView({
       />
       {hasEssay && !memoryOnly && (
         <p className="mt-3 text-center text-xs text-warn">
-          Đề có {exam.questions.filter((q) => q.type === "essay").length} câu tự luận — thầy/cô chấm xong,
+          Đề có {exam.questions.filter((q) => q.type === "essay").length} câu tự luận — giáo viên chấm xong,
           điểm sẽ được cập nhật.
         </p>
       )}
@@ -154,7 +154,7 @@ export default function ExamDoneView({
         Xem lại bài làm
       </h2>
       <p className="mb-4 text-sm text-slate-500">
-        Bấm số câu ở bảng bên dưới để xem nhanh — bảng luôn ghim trên đầu khi em cuộn trang.
+        Bấm số câu ở bảng bên dưới để xem nhanh — bảng luôn ghim trên đầu khi cuộn trang.
       </p>
       {(() => {
         // Gom TẤT CẢ câu sai có gắn theorySection trong lượt này — bấm "Ôn ngay" ở BẤT KỲ câu

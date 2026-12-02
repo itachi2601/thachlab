@@ -68,7 +68,7 @@ export default function TeacherChecklistPanel({ courseId, students }: { courseId
       <div>
         <p className="text-xs font-bold uppercase tracking-[.16em] text-violet-300">Chấm chéo checklist thực hành</p>
         <h3 className="mt-1 font-display text-2xl font-bold text-white">Phiên chấm thực hành</h3>
-        <p className="mt-1 text-sm text-slate-500">Mở phiên theo ca máy để học sinh đã qua checklist chấm chéo cho bạn; mục trọng yếu vẫn cần giáo viên xác nhận qua tab Năng lực.</p>
+        <p className="mt-1 text-sm text-slate-500">Mở phiên theo ca máy để học sinh đã qua checklist chấm chéo cho nhau; mục trọng yếu vẫn cần giáo viên xác nhận qua tab Năng lực.</p>
       </div>
       <button onClick={() => setCreating((value) => !value)} className="inline-flex items-center gap-2 rounded-xl bg-orange-500 px-4 py-2.5 text-sm font-bold text-white"><Plus size={17} />Mở phiên chấm</button>
     </div>

@@ -168,7 +168,7 @@ export async function fetchClassRankBoard(classId: number): Promise<ClassRankBoa
   const { data: p } = u?.user
     ? await sb.from("profiles").select("full_name, avatar_url").eq("id", u.user.id).maybeSingle()
     : { data: null };
-  return unlockBoard(board, p?.full_name ?? "Em", p?.avatar_url ?? null);
+  return unlockBoard(board, p?.full_name ?? "Tôi", p?.avatar_url ?? null);
 }
 
 // ============================================================

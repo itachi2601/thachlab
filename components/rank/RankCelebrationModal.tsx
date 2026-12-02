@@ -139,7 +139,7 @@ export default function RankCelebrationModal({ event, remaining, onNext }: { eve
         <h2 className="rcl-rise relative mt-4 text-3xl font-extrabold text-white" style={{ animationDelay: "1.5s" }}>{headline}</h2>
         <p className="rcl-rise relative mt-1 text-xl font-bold" style={{ color: accent, animationDelay: "1.65s" }}>{isRank ? rankName : event.name}</p>
         <p className="rcl-rise relative mx-auto mt-2 max-w-[28ch] text-base leading-relaxed text-white/90" style={{ animationDelay: "1.8s" }}>
-          {isRank ? "Nỗ lực bền bỉ của em đã được ghi nhận. Giữ nhịp này và chạm tới bậc kế tiếp nhé!" : event.description || "Em vừa chinh phục thêm một danh hiệu chuyên môn."}
+          {isRank ? "Nỗ lực bền bỉ đã được ghi nhận. Tiếp tục giữ nhịp để đạt bậc kế tiếp." : event.description || "Đã chinh phục thêm một danh hiệu chuyên môn."}
         </p>
 
         <div className="rcl-rise relative mt-6 flex flex-col gap-2" style={{ animationDelay: "1.95s" }}>
@@ -147,7 +147,7 @@ export default function RankCelebrationModal({ event, remaining, onNext }: { eve
             {remaining > 0 ? `Tiếp theo (còn ${remaining})` : "Tuyệt vời!"}
           </button>
           <Link href="/lop-hoc/xep-hang" onClick={onNext} className="inline-flex min-h-11 items-center justify-center text-sm font-semibold text-white/90 underline-offset-4 hover:underline">
-            Xem hành trình rank của em
+            Xem hành trình rank của tôi
           </Link>
         </div>
       </div>

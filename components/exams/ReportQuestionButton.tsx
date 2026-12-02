@@ -36,7 +36,7 @@ export default function ReportQuestionButton({ examId, questionIndex }: { examId
         examId,
         questionIndex,
       });
-      toast("success", "Đã gửi, thầy sẽ xem lại câu này!");
+      toast("success", "Đã gửi. Giáo viên sẽ xem lại câu này.");
       setSent(true);
       setOpen(false);
       setDescription("");
@@ -83,7 +83,7 @@ export default function ReportQuestionButton({ examId, questionIndex }: { examId
                 autoFocus
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}
-                placeholder="Em nghĩ đáp án/lời giải câu này sai ở đâu, hoặc câu bị lỗi gì?"
+                placeholder="Mô tả chỗ sai của đáp án/lời giải, hoặc lỗi của câu hỏi"
                 rows={4}
                 className="w-full rounded-xl border border-line-strong bg-surface-2 px-4 py-2.5 text-sm text-ink placeholder:text-slate-500 focus:border-primary focus:outline-none"
               />

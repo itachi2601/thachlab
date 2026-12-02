@@ -69,7 +69,7 @@ export default function DatLaiMatKhauPage() {
           <Card>
             <Check className="mx-auto text-emerald-300" size={40} />
             <h1 className="mt-4 text-center font-display text-xl font-bold text-white">Đã đặt lại mật khẩu</h1>
-            <p className="mt-2 text-center text-sm text-slate-400">Lần đăng nhập sau em dùng mật khẩu vừa đặt.</p>
+            <p className="mt-2 text-center text-sm text-slate-400">Lần đăng nhập sau dùng mật khẩu vừa đặt.</p>
             <Link href="/tai-khoan" className="mt-6 flex items-center justify-center rounded-xl bg-primary py-3 text-sm font-bold text-white">
               Vào Tài khoản của tôi
             </Link>
@@ -80,7 +80,7 @@ export default function DatLaiMatKhauPage() {
           <Card>
             <h1 className="text-center font-display text-xl font-bold text-white">Link không dùng được</h1>
             <p className="mt-2 text-center text-sm text-slate-400">
-              Link đã hết hạn, đã dùng rồi, hoặc mở bằng trình duyệt khác. Em gửi lại link mới nhé.
+              Link đã hết hạn, đã dùng rồi, hoặc mở bằng trình duyệt khác. Vui lòng gửi lại yêu cầu để nhận link mới.
             </p>
             <Link href="/quen-mat-khau" className="mt-6 flex items-center justify-center rounded-xl bg-primary py-3 text-sm font-bold text-white">
               Gửi lại link

@@ -95,7 +95,7 @@ export default function AdminOverviewPage() {
     <div className="admin-stack" style={{ gap: 28 }}>
       <section>
         <p className="admin-eyebrow">Tổng quan</p>
-        <h2 className="mt-1 text-xl font-bold">Chào {profile?.full_name?.split(" ").slice(-1)[0] ?? "thầy"} 👋</h2>
+        <h2 className="mt-1 text-xl font-bold">Chào {profile?.full_name?.split(" ").slice(-1)[0] ?? "giáo viên"} 👋</h2>
         <p className="admin-lead">Số liệu nhanh của hệ thống và các việc hay làm nhất.</p>
       </section>
 
@@ -103,7 +103,7 @@ export default function AdminOverviewPage() {
         <h3 className="admin-h2">Cần xử lý</h3>
         <div className="admin-grid mt-3" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))" }}>
           <Stat icon={Bug} label="Báo lỗi mới" value={todo?.newBugs ?? null} href="/quan-tri/bao-loi" tone="warn" />
-          <Stat icon={UserCheck} label="Em chờ duyệt vào lớp" value={todo?.pendingJoins ?? null} href="/quan-tri/hoc-sinh?tab=pending" tone="warn" />
+          <Stat icon={UserCheck} label="Học sinh chờ duyệt vào lớp" value={todo?.pendingJoins ?? null} href="/quan-tri/hoc-sinh?tab=pending" tone="warn" />
           <Stat icon={ClipboardList} label="Đăng ký khoá chờ duyệt" value={todo?.pendingEnrollments ?? null} href="/dashboard-thpt?tab=enrollment" tone="warn" />
           <Stat icon={UserCheck} label="Phiếu trợ giảng chờ duyệt" value={todo?.pendingTaSessions ?? null} href="/quan-tri/tro-giang" tone="warn" />
           <Stat icon={GraduationCap} label="Mục phụ đạo đang mở" value={todo?.openTutoring ?? null} href="/dashboard-thpt?tab=alerts" tone="warn" />

@@ -45,12 +45,12 @@ export default function DiagnosticStartMap({
             <span className="font-semibold text-white">Bắt đầu từ: {name(first.topicId)}</span> · {LEVEL_LABEL[levelOf(first)]}
             {skip.length > 0 && (
               <span className="block text-xs text-slate-400">
-                Gợi ý mở đầu: “Em làm tốt {name(skip[0].topicId)} rồi, mình qua {name(first.topicId)} nhé.”
+                Gợi ý mở đầu: “Phần {name(skip[0].topicId)} đã làm tốt, chuyển sang {name(first.topicId)}.”
               </span>
             )}
           </p>
         ) : (
-          <p className="font-semibold text-white">Em đã vững các bài đã kiểm tra, không cần dạy lại.</p>
+          <p className="font-semibold text-white">Học sinh đã vững các bài đã kiểm tra, không cần dạy lại.</p>
         )}
 
         {order.length > 0 && (
@@ -73,7 +73,7 @@ export default function DiagnosticStartMap({
 
         {skip.length > 0 && (
           <div>
-            <p className="text-xs font-semibold text-emerald-300">Bỏ qua, đã vững (chỉ ôn nhanh vài phút cho em vui):</p>
+            <p className="text-xs font-semibold text-emerald-300">Bỏ qua, đã vững (chỉ ôn nhanh vài phút):</p>
             <ul className="mt-1 space-y-0.5 text-xs text-slate-400">
               {skip.map((r) => (
                 <li key={r.topicId}>{name(r.topicId)}</li>
@@ -84,7 +84,7 @@ export default function DiagnosticStartMap({
 
         {order.some((r) => levelOf(r) === "hieu_sai") && (
           <p className="rounded-lg border border-rose-400/30 bg-rose-500/10 p-2 text-xs text-rose-100">
-            “Hiểu chưa đúng” = em sai mà tự thấy chắc chắn. Đừng giảng ngay: cho em tự giải một câu của phần này trước, để em tự thấy chỗ lệch.
+            “Hiểu chưa đúng” = học sinh sai mà tự thấy chắc chắn. Không giảng ngay: cho học sinh tự giải một câu của phần này trước để tự nhận ra chỗ lệch.
           </p>
         )}
       </div>

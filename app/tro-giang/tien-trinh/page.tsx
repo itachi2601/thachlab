@@ -17,7 +17,7 @@ function Loader() {
       <div className="mb-6">
         <h1 className="font-display text-2xl font-bold text-white">Tiến trình bài dạy</h1>
         <p className="mt-1 text-sm text-slate-400">
-          Tick bài lớp đã học trong tuần và ghi chú để cải tiến cho năm sau. Thầy cũng thấy đúng bảng này.
+          Tick bài lớp đã học trong tuần và ghi chú để cải tiến cho năm sau. Giáo viên cũng thấy đúng bảng này.
         </p>
       </div>
       <TeachingProgressTree />

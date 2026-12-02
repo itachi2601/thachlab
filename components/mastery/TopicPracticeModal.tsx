@@ -248,7 +248,7 @@ export default function TopicPracticeModal({
       setChecked((p) => p.map((v, i) => (i === idx ? true : v)));
       setOk((p) => p.map((v, i) => (i === idx ? res.is_correct : v)));
     } catch {
-      toast("error", "Chưa kiểm tra được câu này, kiểm tra mạng rồi bấm lại nhé.");
+      toast("error", "Chưa kiểm tra được câu này. Kiểm tra mạng rồi bấm lại.");
     } finally {
       setChecking(false);
     }
@@ -324,7 +324,7 @@ export default function TopicPracticeModal({
       setPhase("done");
       onFinished?.();
     } catch {
-      toast("error", "Chưa chấm/lưu được kết quả — bài của em vẫn giữ, kiểm tra mạng rồi bấm Nộp bài lại nhé.");
+      toast("error", "Chưa chấm/lưu được kết quả. Bài làm vẫn được giữ. Kiểm tra mạng rồi bấm Nộp bài lại.");
     } finally {
       submitting.current = false;
       setSaving(false);
@@ -352,7 +352,7 @@ export default function TopicPracticeModal({
   // Đang làm bài có bấm giờ: chạm nhầm ra ngoài không được làm mất bài; nút đóng hỏi lại một lần.
   const lockedRun = phase === "running" && !!timeLimitMinutes;
   function requestClose() {
-    if (lockedRun && !window.confirm("Thoát bây giờ sẽ bỏ bài đang làm. Em vẫn muốn thoát?")) return;
+    if (lockedRun && !window.confirm("Thoát bây giờ sẽ bỏ bài đang làm. Vẫn thoát?")) return;
     onClose();
   }
 
@@ -390,8 +390,8 @@ export default function TopicPracticeModal({
             <div className="space-y-4">
               <p className="text-sm text-slate-300">
                 {multi
-                  ? "Các bài em chọn chưa có câu trắc nghiệm để ôn. Hãy chọn thêm bài khác nhé."
-                  : "Chưa có đủ câu hỏi cho yêu cầu này trong các đề của bài học. Hãy hỏi thầy/cô nhé."}
+                  ? "Các bài đã chọn chưa có câu trắc nghiệm để ôn. Chọn thêm bài khác."
+                  : "Chưa có đủ câu hỏi cho yêu cầu này trong các đề của bài học. Vui lòng liên hệ giáo viên."}
               </p>
               <Button variant="outline" onClick={onClose} className="w-full">
                 Đóng
@@ -403,11 +403,11 @@ export default function TopicPracticeModal({
             <div className="space-y-4">
               <p className="text-sm text-slate-300">
                 <strong className="text-white">{label}</strong> · {questions.length} câu bốc ngẫu nhiên từ
-                {multi ? " các bài em chọn." : " các đề của bài học."}
+                {multi ? " các bài đã chọn." : " các đề của bài học."}
               </p>
               {multi && questions.length < count && (
                 <p className="text-sm text-amber-300">
-                  Chỉ có {questions.length} câu phù hợp (em chọn {count} câu).
+                  Chỉ có {questions.length} câu phù hợp (đã chọn {count} câu).
                 </p>
               )}
               {timeLimitMinutes && (
@@ -416,7 +416,7 @@ export default function TopicPracticeModal({
                   nộp, câu chưa làm tính là sai.
                 </p>
               )}
-              <p className="text-xs text-slate-500">Làm xong sẽ tính vào mức độ thành thạo của em ở phần này.</p>
+              <p className="text-xs text-slate-500">Làm xong sẽ tính vào mức độ thành thạo ở phần này.</p>
               <Button onClick={start} className="w-full">
                 Bắt đầu
               </Button>
@@ -553,7 +553,7 @@ function TheoryNudge({ lessonId, topicName, wrong, newTab = false }: { lessonId:
       <BookOpen size={18} className="mt-0.5 shrink-0" aria-hidden />
       <div className="space-y-2">
         <p>
-          Phần <b>{topicName}</b> em còn sai {wrong > 0 ? `${wrong} câu` : "nhiều"}. Xem lại lý thuyết tương tác của bài rồi quay lại luyện nhé
+          Phần <b>{topicName}</b> còn sai {wrong > 0 ? `${wrong} câu` : "nhiều"}. Xem lại lý thuyết tương tác của bài rồi quay lại luyện
           {newTab ? " — bài đang làm vẫn giữ nguyên." : "."}
         </p>
         <a

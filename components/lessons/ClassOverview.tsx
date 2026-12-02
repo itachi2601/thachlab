@@ -22,7 +22,7 @@ export function ParentBand({ childList, selectedId, onSelect }: ParentBandProps)
   return (
     <div className="class-parent-band" role="status">
       <p>
-        Bạn đang xem tiến độ học của <b>{selected.fullName}</b>. Phụ huynh chỉ xem được tiến độ, không mở bài giảng.
+        Đang xem tiến độ học của <b>{selected.fullName}</b>. Phụ huynh chỉ xem được tiến độ, không mở bài giảng.
       </p>
       {childList.length > 1 && (
         <label>

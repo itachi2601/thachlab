@@ -29,42 +29,42 @@ interface Content { title: string; lead: string; note?: string[]; primary: Tip; 
 const CONTENT: Record<WelcomeVariant, Content> = {
   student_new: {
     tone: "blue",
-    title: "Chào mừng em đến ThachLab",
-    lead: "Em chọn THPT hoặc CTTC bên dưới, rồi chọn môn học hoặc lớp học: em vào lớp ngay, không cần chờ duyệt. Riêng CTTC cần mã khóa do giảng viên cấp.",
+    title: "Chào mừng đến ThachLab",
+    lead: "Chọn THPT hoặc CTTC bên dưới, rồi chọn môn học hoặc lớp học để vào lớp ngay, không cần chờ duyệt. Riêng CTTC cần mã khóa do giảng viên cấp.",
     note: [
-      "Website còn rất mới nên chắc chắn còn lỗi. Thầy mong em thông cảm.",
-      "Gặp lỗi hay thấy chỗ khó dùng, bấm nút “Báo lỗi / Góp ý” ở góc màn hình. Mỗi góp ý của em giúp ThachLab tốt lên từng ngày.",
-      "Thấy hay thì rủ bạn bè cùng học nhé!",
+      "Website còn mới nên có thể còn lỗi. Mong người dùng thông cảm.",
+      "Gặp lỗi hay thấy chỗ khó dùng, bấm nút “Báo lỗi / Góp ý” ở góc màn hình. Mỗi góp ý giúp ThachLab được hoàn thiện hơn.",
+      "Giới thiệu ThachLab cho bạn bè cùng học.",
     ],
     primary: { label: "Xem các bài học mẫu", href: "/lop-hoc" },
   },
   thpt_pick_class: {
     tone: "blue",
-    title: "Bước 1: chọn khối lớp của em",
-    lead: "Chọn đúng khối lớp bên dưới là em vào lớp ngay, không cần chờ duyệt. Em sẽ thấy bài học, đề kiểm tra và bảng xếp hạng của lớp.",
+    title: "Bước 1: chọn khối lớp",
+    lead: "Chọn đúng khối lớp bên dưới để vào lớp ngay, không cần chờ duyệt. Học sinh xem được bài học, đề kiểm tra và bảng xếp hạng của lớp.",
     primary: { label: "Xem trước nội dung các lớp", href: "/lop-hoc" },
   },
   thpt_pending: {
     tone: "blue",
-    title: "Yêu cầu của em đang chờ duyệt",
-    lead: "Trong lúc chờ, em có thể xem qua bài học để biết trước ThachLab học như thế nào. Bấm “Kiểm tra lại” để cập nhật khi thầy đã duyệt.",
+    title: "Yêu cầu đang chờ duyệt",
+    lead: "Trong lúc chờ, có thể xem qua bài học. Bấm “Kiểm tra lại” để cập nhật khi giáo viên đã duyệt.",
     primary: { label: "Xem bài học", href: "/lop-hoc" },
   },
   thpt_active: {
     tone: "blue",
-    title: "Hôm nay em học gì?",
+    title: "Hôm nay học gì?",
     lead: "Mỗi ngày một ít: làm nhiệm vụ ngày để giữ chuỗi và tích RP, rồi ôn lại các bài đang “Cần luyện thêm”.",
     primary: { label: "Vào lớp học", href: "/lop-hoc" },
     secondary: [
       { label: "Xem bảng xếp hạng", href: "/lop-hoc/xep-hang" },
-      { label: "Kết quả của em", href: "/lop-hoc/ket-qua" },
+      { label: "Kết quả của tôi", href: "/lop-hoc/ket-qua" },
     ],
   },
   // Học sinh đã vào lớp, mỗi lần đăng nhập lại: ngắn, một việc, một nút (khác thpt_active: gợi ý dài, đóng một lần).
   welcome_back: {
     tone: "blue",
-    title: "Chào mừng em quay lại",
-    lead: "Mỗi ngày một ít là đủ. Vào lớp và làm tiếp bài đang dở nhé.",
+    title: "Chào mừng quay lại",
+    lead: "Mỗi ngày một ít là đủ. Vào lớp và làm tiếp bài đang dở.",
     primary: { label: "Vào lớp học", href: "/lop-hoc" },
   },
   cttc_join: {
@@ -81,14 +81,14 @@ const CONTENT: Record<WelcomeVariant, Content> = {
   },
   cttc_active: {
     tone: "orange",
-    title: "Chào em, vào buổi thực hành",
+    title: "Buổi thực hành",
     lead: "Trước giờ máy: đọc lại bài, xem video thao tác, tự đánh giá theo rubric. Nhớ an toàn lao động trước khi vận hành.",
     primary: { label: "Vào khóa học", href: "/khoa-hoc" },
     secondary: [{ label: "Đổi mật khẩu", href: "/tai-khoan/doi-mat-khau" }],
   },
   instructor: {
     tone: "cyan",
-    title: "Chào thầy/cô",
+    title: "Chào giáo viên",
     lead: "Việc nên xem trước: học sinh cần phụ đạo, bài nộp chưa chấm, rồi mới đến đăng nội dung mới.",
     primary: { label: "Vào Dashboard giáo viên", href: "/dashboard-thpt" },
     secondary: [
@@ -108,7 +108,7 @@ const CONTENT: Record<WelcomeVariant, Content> = {
   },
   tro_giang: {
     tone: "cyan",
-    title: "Chào bạn, trợ giảng",
+    title: "Chào trợ giảng",
     lead: "Xem việc được giao hôm nay, ghi chép buổi học và các mẫu, quy chế dành cho trợ giảng.",
     primary: { label: "Vào trang trợ giảng", href: "/tro-giang" },
   },

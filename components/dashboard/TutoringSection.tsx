@@ -108,7 +108,7 @@ export default function TutoringSection({
             <div key={w.id} className="rounded-xl border border-primary/40 bg-primary-soft p-3">
               <p className="text-sm font-bold text-ink">Bài kiểm tra cuối buổi đã mở</p>
               <p className="mt-0.5 text-sm text-ink">
-                Em tự làm một mình, {WINDOW_QUIZ_QUESTION_COUNT} câu, đạt từ {WINDOW_QUIZ_PASS_PCT}%. Còn khoảng {minutesLeft} phút.
+                Tự làm một mình, {WINDOW_QUIZ_QUESTION_COUNT} câu, đạt từ {WINDOW_QUIZ_PASS_PCT}%. Còn khoảng {minutesLeft} phút.
               </p>
               <div className="mt-2 space-y-2">
                 {mine.map((need) => {
@@ -177,11 +177,11 @@ export default function TutoringSection({
                     </div>
                     {slot.note && <p className="mt-1 text-[13px] text-muted">{slot.note}</p>}
                     {registered && (myRegistrationTopics?.get(slot.id)?.length ?? 0) > 0 && (
-                      <p className="mt-1 text-[13px] text-ink">Em đã chọn: {myRegistrationTopics!.get(slot.id)!.join(", ")}</p>
+                      <p className="mt-1 text-[13px] text-ink">Đã chọn: {myRegistrationTopics!.get(slot.id)!.join(", ")}</p>
                     )}
                     {waiting && (
                       <p className="mt-1 text-[13px] text-warn">
-                        Em đang ở hàng chờ: thứ {waiting.position}/{waiting.total}. Có chỗ trống em sẽ được xếp vào tự động.
+                        Đang ở hàng chờ: thứ {waiting.position}/{waiting.total}. Có chỗ trống sẽ được xếp vào tự động.
                       </p>
                     )}
                     <button

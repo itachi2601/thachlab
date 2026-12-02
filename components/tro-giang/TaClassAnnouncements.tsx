@@ -30,7 +30,7 @@ export default function TaClassAnnouncements({ assistant }: { assistant: TaAssis
   if (classes.length === 0) {
     return (
       <p className="rounded-2xl border border-dashed border-white/10 p-6 text-center text-sm text-slate-400">
-        Bạn chưa được gán lớp nào. Nhờ thầy gán lớp ở trang Nhân sự để đăng thông báo.
+        Chưa được gán lớp nào. Liên hệ giáo viên để được gán lớp ở trang Nhân sự để đăng thông báo.
       </p>
     );
   }

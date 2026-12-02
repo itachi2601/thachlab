@@ -18,7 +18,7 @@ function tone(pct: number) {
       stroke: "#10B981",
       text: "text-emerald-300",
       soft: "bg-emerald-500/10",
-      message: "🏆 Xuất sắc! Em nắm rất chắc phần này.",
+      message: "🏆 Xuất sắc! Nắm rất chắc phần này.",
     };
   if (pct >= 70)
     return {
@@ -32,13 +32,13 @@ function tone(pct: number) {
       stroke: "#F59E0B",
       text: "text-amber-300",
       soft: "bg-amber-500/10",
-      message: "💪 Em đã qua nửa đường, ôn lại các câu sai nhé!",
+      message: "💪 Đã qua nửa đường. Ôn lại các câu sai.",
     };
   return {
     stroke: "#F43F5E",
     text: "text-red-300",
     soft: "bg-red-500/10",
-    message: "🌱 Em đang bắt đầu, luyện thêm sẽ tiến bộ rất nhanh!",
+    message: "🌱 Mới bắt đầu, luyện thêm sẽ tiến bộ nhanh.",
   };
 }
 
@@ -217,7 +217,7 @@ export default function ExamResultSummary({
                 </div>
               ) : s.max > 0 ? null : (
                 <p className="rounded-xl bg-warn/5 px-4 py-2 text-xs text-warn">
-                  Thầy chấm tay
+                  Giáo viên chấm tay
                 </p>
               )}
             </div>

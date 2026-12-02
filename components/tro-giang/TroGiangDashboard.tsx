@@ -135,7 +135,7 @@ function LegacyDashboard({ assistant, month }: { assistant: TaAssistant; month: 
         className="flex items-center justify-center gap-2 rounded-2xl border border-white/15 py-3 text-sm font-bold text-slate-200"
       >
         <ClipboardCheck size={16} />
-        Đề thầy gửi · làm thử có đáp án
+        Đề giáo viên gửi · làm thử có đáp án
       </Link>
 
       <Link
@@ -219,7 +219,7 @@ function LegacyDashboard({ assistant, month }: { assistant: TaAssistant; month: 
                     <p className="font-medium text-white">
                       {typeMeta.label}
                       {s.phudao_students?.length
-                        ? ` · ${s.phudao_students.length} em: ${s.phudao_students.join(", ")}`
+                        ? ` · ${s.phudao_students.length} HS: ${s.phudao_students.join(", ")}`
                         : s.class_label
                           ? ` · ${s.class_label}`
                           : ""}

@@ -18,7 +18,7 @@ function PhongVanLoader() {
       <div className="mb-6">
         <h1 className="font-display text-2xl font-bold text-white">Phỏng vấn học sinh</h1>
         <p className="mt-1 text-sm text-slate-400">
-          Chào {assistant.short_name} — hỏi trực tiếp từng em về bài tự kiểm tra để thoát &quot;đang mở khoá&quot;, rồi ghi lại tại đây.
+          Chào {assistant.short_name} — hỏi trực tiếp từng học sinh về bài tự kiểm tra để thoát &quot;đang mở khoá&quot;, rồi ghi lại tại đây.
         </p>
       </div>
       <PhongVanForm />

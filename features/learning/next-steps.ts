@@ -122,7 +122,7 @@ export function shouldOfferRetry(score10: number): boolean {
 export const MAX_STEPS = 4;
 
 /** Lời động viên khi em không có chỗ hổng nào: bài kế thành việc đầu, kèm lời này. */
-export const ENCOURAGE = "Em đang học rất tốt, hãy tiếp tục tăng tốc. Thử sức mình với những bài thầy chưa dạy nhé.";
+export const ENCOURAGE = "Đang học rất tốt. Tiếp tục tăng tốc và thử sức với các bài giáo viên chưa dạy.";
 
 /**
  * Thứ tự: BTVN trợ giảng giao riêng → đề kiểm tra lớp chưa làm (chung 2 suất) → mở khoá chủ đề phụ đạo → kỹ năng yếu (tối đa 2) → làm lại đề điểm thấp → học bài kế.
@@ -143,7 +143,7 @@ export function rankNextSteps(input: NextStepInput): NextStep[] {
       title: q.title,
       hint:
         q.mode === "self"
-          ? [`Em đã qua ${q.passed}/${q.total} chặng`, homeworkDueText(q.dueAt)].filter(Boolean).join(". ")
+          ? [`Đã qua ${q.passed}/${q.total} chặng`, homeworkDueText(q.dueAt)].filter(Boolean).join(". ")
           : `Đang ở chặng ${q.stage}/${q.total}. Vào làm cùng cả lớp`,
       href: "/lop-hoc/on-tap/",
     });
@@ -172,7 +172,7 @@ export function rankNextSteps(input: NextStepInput): NextStep[] {
       key: `assigned-${a.examId}`,
       action: "Kiểm tra của lớp",
       title: a.examTitle,
-      hint: [a.kindLabel, `Thầy giao ngày ${day}, em chưa làm`].filter(Boolean).join(". "),
+      hint: [a.kindLabel, `Giáo viên giao ngày ${day}, chưa làm`].filter(Boolean).join(". "),
       href: `/kiem-tra/lam?id=${a.examId}`,
     });
   }

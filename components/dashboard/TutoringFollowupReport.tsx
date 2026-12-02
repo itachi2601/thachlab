@@ -62,9 +62,9 @@ export default function TutoringFollowupReport({ classId }: { classId: number })
 
   return (
     <section className="rounded-3xl border border-white/10 bg-panel p-4 sm:p-6">
-      <h2 className="font-display text-xl font-bold text-white">Em đã đăng ký phụ đạo — 30 ngày qua</h2>
+      <h2 className="font-display text-xl font-bold text-white">Học sinh đã đăng ký phụ đạo — 30 ngày qua</h2>
       <p className="mt-1 text-sm text-slate-400">
-        Mỗi dòng: em, chủ đề đã chọn, có mặt hay vắng, kết quả bài kiểm tra cuối buổi.
+        Mỗi dòng: học sinh, chủ đề đã chọn, có mặt hay vắng, kết quả bài kiểm tra cuối buổi.
       </p>
       {(warnings.noRoll > 0 || warnings.noSession > 0) && (
         <div className="mt-3 space-y-1 rounded-xl border border-warn/40 bg-surface-2 p-3 text-sm text-warn">
@@ -75,7 +75,7 @@ export default function TutoringFollowupReport({ classId }: { classId: number })
           )}
           {warnings.noSession > 0 && (
             <p className="flex items-center gap-2">
-              <AlertTriangle size={14} /> {warnings.noSession} buổi có em có mặt nhưng chưa có phiếu ghi buổi.
+              <AlertTriangle size={14} /> {warnings.noSession} buổi có học sinh có mặt nhưng chưa có phiếu ghi buổi.
             </p>
           )}
         </div>

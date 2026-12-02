@@ -736,7 +736,7 @@ export default function LessonImporter() {
               <p className="mt-2 text-amber-200">
                 ⚠ Còn gắn ở mức cả bài:{" "}
                 {audit.coarse.map((t) => `${t.name} (${t.count} câu)`).join(", ")} — các bài này đã
-                tách yêu cầu cần đạt, gắn vào đúng yêu cầu thì mới biết em hổng phần nào. Sửa ở
+                tách yêu cầu cần đạt, gắn vào đúng yêu cầu thì mới biết học sinh hổng phần nào. Sửa ở
                 Quản trị → Chủ đề câu hỏi sau khi đăng cũng được, nhưng nhãn chốt lúc nộp bài.
               </p>
             )}

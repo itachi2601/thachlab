@@ -46,7 +46,7 @@ export default function TodayCard({
         {steps.length > 0 && <span className="text-[13px] text-muted">còn {steps.length} việc</span>}
       </div>
       {doneToday > 0 && (
-        <p className="mt-1 text-[13px] font-semibold text-ok">✓ Hôm nay em đã xong {doneToday} bài</p>
+        <p className="mt-1 text-[13px] font-semibold text-ok">✓ Hôm nay đã xong {doneToday} bài</p>
       )}
       {steps.length > 0 && (
         <ul className="mt-1">
@@ -102,7 +102,7 @@ function RpFoot({ rank }: { rank?: RankStatus | null }) {
       <details>
         <summary className="flex min-h-11 cursor-pointer items-center text-primary hover:underline">Cách tăng RP</summary>
         <ul className="space-y-1.5 pb-1 pl-4 text-ink">
-          <li className="list-disc">Bài tính RP: RP theo điểm em đạt. Làm lại điểm cao hơn thì được cộng phần chênh.</li>
+          <li className="list-disc">Bài tính RP: RP theo điểm đạt được. Làm lại điểm cao hơn thì được cộng phần chênh.</li>
           <li className="list-disc">Đọc lý thuyết rồi làm đúng phần lớn câu kiểm tra nhanh cuối bài.</li>
           <li className="list-disc">Mỗi ngày làm ít nhất một bài đạt điểm tối thiểu để giữ chuỗi.</li>
           <li className="list-disc">Đủ số bài trong tuần để nhận RP mục tiêu tuần.</li>

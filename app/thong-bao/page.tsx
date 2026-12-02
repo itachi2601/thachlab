@@ -71,7 +71,7 @@ function Inbox() {
           description={
             previewing
               ? "Đang xem thử: thông báo riêng của tài khoản quản trị không hiện ở đây. Học sinh chỉ thấy thông báo của chính mình."
-              : "Khi có bài mới, kết quả chấm hay tin từ thầy cô, em sẽ thấy ở đây."
+              : "Khi có bài mới, kết quả chấm hoặc tin từ giáo viên sẽ hiện ở đây."
           }
         />
       ) : (

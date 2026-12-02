@@ -99,7 +99,7 @@ export default function DailyReminderCard() {
       if (error) throw error;
       setPhase("on");
     } catch {
-      setMsg("Chưa bật được nhắc. Em thử lại sau nhé.");
+      setMsg("Chưa bật được nhắc. Vui lòng thử lại sau.");
     } finally {
       setBusy(false);
     }
@@ -117,7 +117,7 @@ export default function DailyReminderCard() {
       }
       setPhase("off");
     } catch {
-      setMsg("Chưa tắt được nhắc. Em thử lại sau nhé.");
+      setMsg("Chưa tắt được nhắc. Vui lòng thử lại sau.");
     } finally {
       setBusy(false);
     }
@@ -134,17 +134,17 @@ export default function DailyReminderCard() {
         if (error) throw error;
       }
     } catch {
-      setMsg("Chưa lưu được giờ nhắc. Em thử lại sau nhé.");
+      setMsg("Chưa lưu được giờ nhắc. Vui lòng thử lại sau.");
     }
   };
 
   const hint =
     phase === "ios-needs-install"
-      ? "Để nhận nhắc trên iPhone, em thêm ThachLab vào Màn hình chính trước (nút Chia sẻ trên Safari → “Thêm vào Màn hình chính”), rồi mở ThachLab từ biểu tượng đó."
+      ? "Để nhận nhắc trên iPhone, thêm ThachLab vào Màn hình chính trước (nút Chia sẻ trên Safari → “Thêm vào Màn hình chính”), rồi mở ThachLab từ biểu tượng đó."
       : phase === "denied"
-        ? "Thông báo đang bị chặn. Em bật lại trong phần cài đặt của trình duyệt cho trang này nếu muốn nhận nhắc."
+        ? "Thông báo đang bị chặn. Bật lại trong phần cài đặt của trình duyệt cho trang này nếu muốn nhận nhắc."
         : phase === "unsupported"
-          ? "Trình duyệt này chưa hỗ trợ nhắc. Em thử bằng Chrome trên điện thoại."
+          ? "Trình duyệt này chưa hỗ trợ nhắc. Vui lòng thử bằng Chrome trên điện thoại."
           : phase === "no-sw"
             ? "Mở lại trang này sau vài giây rồi thử lại."
             : null;
@@ -153,7 +153,7 @@ export default function DailyReminderCard() {
     <section className="mt-6 rounded-3xl border border-white/10 bg-panel p-6" aria-label="Nhắc luyện mỗi ngày">
       <h2 className="font-display text-lg font-bold text-white">Nhắc luyện 5 phút mỗi ngày</h2>
       <p className="mt-1 text-sm leading-relaxed text-slate-300">
-        Mỗi ngày một tin duy nhất, vào giờ em chọn, chỉ khi hôm nay em chưa luyện.
+        Mỗi ngày một tin duy nhất, vào giờ đã chọn, chỉ khi hôm nay chưa luyện.
       </p>
 
       {hint && <p className="mt-3 text-sm leading-relaxed text-slate-300">{hint}</p>}

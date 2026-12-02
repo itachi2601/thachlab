@@ -99,12 +99,12 @@ export default function PushOptInPrompt() {
     <div role="dialog" aria-label="Bật thông báo" className="fixed inset-x-3 bottom-24 z-[90] sm:left-auto sm:right-4 sm:w-96">
       <div className="rounded-2xl border border-blue-400/40 bg-panel p-4 shadow-2xl shadow-black/50">
         {done ? (
-          <p className="text-base font-semibold text-ink">Đã bật. Có bài mới hay lời nhắn, điện thoại sẽ rung báo em nhé.</p>
+          <p className="text-base font-semibold text-ink">Đã bật. Có bài mới hay lời nhắn, điện thoại sẽ rung để báo.</p>
         ) : (
           <>
             <p className="text-base font-semibold text-ink">Bật thông báo để không lỡ bài?</p>
             <p className="mt-1 text-sm leading-relaxed text-muted">
-              Có bài mới, lời nhắn của thầy hoặc trợ giảng, điện thoại sẽ rung và hiện ngay trên màn hình, không cần mở web. Tối đa 3 tin mỗi ngày.
+              Có bài mới, lời nhắn của giáo viên hoặc trợ giảng, điện thoại sẽ rung và hiện ngay trên màn hình, không cần mở web. Tối đa 3 tin mỗi ngày.
             </p>
             <div className="mt-3 flex flex-wrap items-center gap-3">
               <button

@@ -82,7 +82,7 @@ export default function ParentUpcoming({ classId, courses }: { classId: number; 
       )}
       {freshTask && (
         <div className="mt-4 rounded-xl border border-cyan-400/25 bg-cyan-400/[.06] p-3">
-          <p className="text-muted">Thầy nhắn con</p>
+          <p className="text-muted">Giáo viên nhắn con</p>
           <p className="parent-copy mt-0.5 whitespace-pre-wrap text-ink">{freshTask.body}</p>
         </div>
       )}

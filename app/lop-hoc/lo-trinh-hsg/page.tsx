@@ -130,7 +130,7 @@ export default function LoTrinhHsgPage() {
           <h1 className="mt-2 text-2xl font-bold text-ink">Lộ trình 18 buổi thứ Bảy</h1>
           <p className="mt-1 text-sm text-muted">
             Thi cấp thành phố {HSG9_EXAM_LABEL}
-            {daysToExam > 0 && ` · còn ${Math.ceil(daysToExam / 7)} tuần`}. Lý thuyết và bài tập mẫu em tự học ở nhà
+            {daysToExam > 0 && ` · còn ${Math.ceil(daysToExam / 7)} tuần`}. Lý thuyết và bài tập mẫu tự học ở nhà
             khoảng 1 giờ mỗi ngày; thứ Bảy trên lớp chỉ làm bài khó.
           </p>
 
@@ -165,13 +165,13 @@ export default function LoTrinhHsgPage() {
               </div>
               <p className="mt-2 text-xs text-muted">
                 {userId
-                  ? "Dấu tick là ghi chép riêng của em, lưu trên máy này. Tiến độ bài (số mục) tự cập nhật khi em học trên web."
+                  ? "Dấu tick là ghi chép riêng, lưu trên máy này. Tiến độ bài (số mục) tự cập nhật khi học trên web."
                   : "Đăng nhập để đánh dấu việc đã làm và xem tiến độ bài."}{" "}
                 Sau 22 giờ thì nghỉ, việc còn lại làm bù ngày hôm sau.
               </p>
             </section>
           ) : (
-            <p className="mt-6 text-sm text-muted">Khoá đã kết thúc. Chúc các em thi tốt!</p>
+            <p className="mt-6 text-sm text-muted">Khoá đã kết thúc.</p>
           )}
 
           {review.length > 0 && (
@@ -180,7 +180,7 @@ export default function LoTrinhHsgPage() {
                 Ôn lại tuần này
               </h2>
               <p className="mt-1 text-sm text-muted">
-                Học cách đây khoảng 4 tuần. Làm lại 3 bài em từng sai, gập lời giải trước khi làm — nhớ lâu hơn đọc lại.
+                Học cách đây khoảng 4 tuần. Làm lại 3 bài từng sai, gập lời giải trước khi làm — nhớ lâu hơn đọc lại.
               </p>
               {review.map((s) => (
                 <div key={s.buoi} className="mt-2">
@@ -227,7 +227,7 @@ export default function LoTrinhHsgPage() {
             <ul className="mt-2 space-y-1 text-sm text-ink">
               <li>0:00–0:30: đề mini 3 câu làm giấy (2 câu bài cũ, 1 câu bài tuần này), chấm chéo.</li>
               <li>0:30–1:00: chữa đề mini, ghi sổ lỗi.</li>
-              <li>1:00–2:15: chuyên đề mới, 3–4 bài khó; em giải trước rồi mới chữa.</li>
+              <li>1:00–2:15: chuyên đề mới, 3–4 bài khó; tự giải trước rồi mới chữa.</li>
               <li>2:15–2:50: một bài tự luận kiểu đề thật, hoặc bài thí nghiệm – xử lý số liệu.</li>
               <li>2:50–3:00: chốt từ khoá, nhận việc tuần sau trên web.</li>
             </ul>

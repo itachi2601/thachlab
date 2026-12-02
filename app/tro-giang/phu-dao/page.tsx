@@ -32,8 +32,8 @@ function PhuDaoLoader() {
         <h1 className="font-display text-2xl font-bold text-white">Phụ đạo</h1>
         <p className="mt-1 text-sm text-slate-400">
           {tab === "needs"
-            ? "Em nào đang hổng phần nào, phần nào đã được dạy lại. Ghi buổi phụ đạo xong nhớ tick đúng phần đã dạy."
-            : "Đăng buổi phụ đạo sắp tới để học sinh trong lớp tự đăng ký từ trang chủ của các em."}
+            ? "Học sinh nào đang hổng phần nào, phần nào đã được dạy lại. Sau khi ghi buổi phụ đạo, tick đúng phần đã dạy."
+            : "Đăng buổi phụ đạo sắp tới để học sinh trong lớp tự đăng ký từ trang chủ của mình."}
         </p>
       </div>
 

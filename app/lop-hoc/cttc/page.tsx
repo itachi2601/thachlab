@@ -95,7 +95,7 @@ export default function CttcHubPage() {
               );
             })}
             <p className="hub-switch">
-              Bạn là học sinh THPT · THCS?
+              Học sinh THPT · THCS?
               <Link href="/lop-hoc" className="lesson-link">
                 Sang không gian THPT <ArrowRight size={14} />
               </Link>

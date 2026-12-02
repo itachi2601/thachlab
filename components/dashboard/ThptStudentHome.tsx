@@ -394,7 +394,7 @@ export default function ThptStudentHome({
   const alertText =
     attentionReady && alert && alert.kind !== "missed_assessment"
       ? alert.kind === "exam_violation"
-        ? "Bài kiểm tra gần đây bị ghi nhận rời màn hình nhiều lần — trợ giảng sẽ kiểm tra lại kiến thức của em."
+        ? "Bài kiểm tra gần đây bị ghi nhận rời màn hình nhiều lần — trợ giảng sẽ kiểm tra lại kiến thức."
         : "Điểm kiểm tra đang thấp — trợ giảng sẽ liên hệ sắp lịch phụ đạo."
       : null;
   const showToday = attentionReady && (primaryStep !== null || alertText !== null);
@@ -423,7 +423,7 @@ export default function ThptStudentHome({
       }
       reloadTutoring();
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa thực hiện được, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa thực hiện được. Vui lòng thử lại.");
     } finally {
       setBusySlotId(null);
     }
@@ -436,15 +436,15 @@ export default function ThptStudentHome({
     try {
       if (slot.registeredCount >= slot.capacity) {
         await joinWaitlist(slot.id, studentId, topicIds);
-        toast("success", "Đã vào hàng chờ — có bạn huỷ hoặc trợ giảng mở lượt tiếp, em sẽ được xếp vào.");
+        toast("success", "Đã vào hàng chờ. Khi có học sinh huỷ hoặc trợ giảng mở thêm lượt, sẽ được xếp vào tự động.");
       } else {
         await registerForSlot(slot.id, studentId, topicIds);
-        toast("success", "Đã đăng ký buổi phụ đạo, trợ giảng đã được báo chủ đề em chọn.");
+        toast("success", "Đã đăng ký buổi phụ đạo, trợ giảng đã được báo chủ đề đã chọn.");
       }
       setPickerSlot(null);
       reloadTutoring();
     } catch (e) {
-      toast("error", e instanceof Error ? e.message : "Chưa thực hiện được, thử lại nhé.");
+      toast("error", e instanceof Error ? e.message : "Chưa thực hiện được. Vui lòng thử lại.");
     } finally {
       setBusySlotId(null);
     }
@@ -471,7 +471,7 @@ export default function ThptStudentHome({
           </RankAvatarFrame>
           <div className="min-w-0">
             <h1 className="font-display text-xl font-bold leading-tight text-ink sm:text-3xl">
-              {profile?.full_name || "Bạn"}
+              {profile?.full_name || "Học sinh"}
             </h1>
             <p className="mt-0.5 text-[13px] text-muted sm:text-sm">Lớp {className}</p>
             {rank?.display_title && <WornTitle title={rank.display_title} size="md" className="mt-1 max-w-full" />}

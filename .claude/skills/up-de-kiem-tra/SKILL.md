@@ -474,3 +474,6 @@ một bước phía trên sai/thiếu thì sửa luôn bước đó. Phiên khô
 
 
 - 2026-10-11 · Trang soạn đề giờ chạy `lib/question-lint.ts` (cờ "loi" chặn Đăng/Lưu, "canhBao" chỉ vàng; "Bỏ qua cảnh báo" ghi `lint_ignored`) → câu bị chặn thì sửa nội dung, đừng bỏ qua trừ khi chắc đúng; quy tắc mới chỉ thêm ở lib rồi chạy `cap-nhat-lint-flags.mts`. Cờ chặn phải đo tỉ lệ bắt nhầm trên cả ngân hàng trước (deCutCuoi bắt 30% câu "…là" hợp lệ).
+- 2026-12-02 · Thầy nói "soạn đề chủ đề ngoài … từ trường", đề soạn theo SGK; tới lúc chọn Bài mới thấy bài "Chủ đề thêm. Từ trường ngoài SGK hay gặp trong đề thi" (lesson 201) → đề tự soạn: mở danh sách Bài của chương (ô Bài ở `/quan-tri/dang-de`) TRƯỚC khi soạn, khớp nội dung bài đích (đọc `content/lesson-samples/<bài>/bundle.json`).
+- 2026-12-02 · "AI gắn nhãn" gắn sai chương (11/14 câu Từ trường thành "Cường độ điện trường của điện tích điểm") dù đã chọn Bài → sau khi bấm, đọc `selectedOptions` cột chủ đề từng câu, sai thì chọn tay theo optgroup của chương rồi mới Đăng.
+- 2026-12-02 · Relay: gán textarea khi trang chưa hydrate thì trang tự tải lại, mất văn bản → đợi ~8 s (thấy thanh bên quản trị) rồi mới chạy JS giải mã; gỡ `#b64` sau khi gán, không trước.

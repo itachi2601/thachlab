@@ -314,7 +314,7 @@ export default function ReviewBoard({ data, examId, classId, canCreateHomework =
           {aiNote && (
             <details className="rb-ai-note">
               <summary>
-                <Sparkles size={14} /> Ghi chú AI cho thầy/cô
+                <Sparkles size={14} /> Ghi chú AI cho giáo viên
               </summary>
               <ContentHtml html={escapeText(aiNote.misconception)} />
               {aiNote.teachingTip && (
@@ -342,7 +342,7 @@ export default function ReviewBoard({ data, examId, classId, canCreateHomework =
                     <span className="rb-body">
                       <ContentHtml html={opt} />
                       <span className="rb-stat">
-                        <span>{n} em</span>
+                        <span>{n} HS</span>
                         <span className="rb-bar">
                           <i style={{ width: `${optPct}%` }} />
                         </span>

@@ -23,7 +23,7 @@ export default function ClipOnCard({ clip }: { clip: ClipOn }) {
         <p className="text-[13px] font-bold uppercase tracking-wide text-muted">🎬 Ôn nhanh · {clip.giay} giây</p>
         <p className="mt-1 text-base font-semibold text-ink">{clip.nhan}</p>
         <p className="mt-2 text-muted">{clip.nhinVao}</p>
-        <p className="mt-2 text-[13px] text-muted">Xem hay không tuỳ em — vào làm chặng 1 bất cứ lúc nào.</p>
+        <p className="mt-2 text-[13px] text-muted">Xem hay không tuỳ chọn — vào làm chặng 1 bất cứ lúc nào.</p>
       </figcaption>
     </figure>
   );

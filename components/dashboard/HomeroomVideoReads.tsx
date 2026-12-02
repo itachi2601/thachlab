@@ -50,7 +50,7 @@ export default function HomeroomVideoReads({ courseId }: { courseId: number }) {
 
   const chuaXong = [...groups.chua_xem, ...groups.chua_het, ...groups.chua_dung];
   const copy = async () => {
-    const text = `Tuần ${week}: các em chưa xem/chưa trả lời đúng video thông báo SHCN (tab Sinh hoạt lớp trên ThachLab):\n` + chuaXong.map((r, i) => `${i + 1}. ${r.full_name}`).join("\n");
+    const text = `Tuần ${week}: học sinh chưa xem/chưa trả lời đúng video thông báo SHCN (tab Sinh hoạt lớp trên ThachLab):\n` + chuaXong.map((r, i) => `${i + 1}. ${r.full_name}`).join("\n");
     await navigator.clipboard.writeText(text).catch(() => {});
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
@@ -81,7 +81,7 @@ export default function HomeroomVideoReads({ courseId }: { courseId: number }) {
       {chuaXong.length > 0 && (
         <button type="button" onClick={copy} className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/10 px-4 py-2 text-sm font-bold text-slate-200">
           <Copy size={14} />
-          {copied ? "Đã chép" : `Chép danh sách ${chuaXong.length} em chưa xong để nhắc`}
+          {copied ? "Đã chép" : `Chép danh sách ${chuaXong.length} HS chưa xong để nhắc`}
         </button>
       )}
       {(["chua_xem", "chua_het", "chua_dung", "dat"] as Nhom[]).map(

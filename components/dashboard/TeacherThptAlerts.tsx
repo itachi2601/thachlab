@@ -102,7 +102,7 @@ export default function TeacherThptAlerts({
     setReminding(null);
     const failed = results.filter((r) => r.error).length;
     if (failed === results.length) toast("error", "Không gửi được lời nhắc.");
-    else toast("success", `Đã nhắc ${results.length - failed} em${failed ? `, lỗi ${failed}` : ""}.`);
+    else toast("success", `Đã nhắc ${results.length - failed} HS${failed ? `, lỗi ${failed}` : ""}.`);
   }
   async function dismissGroup(group: StudentAlert[]) {
     try {
@@ -190,7 +190,7 @@ export default function TeacherThptAlerts({
                 <div className="flex flex-wrap items-center gap-3">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <strong className="text-white">{group.length} em chưa làm {label}</strong>
+                      <strong className="text-white">{group.length} HS chưa làm {label}</strong>
                       {urgent && (
                         <span className="rounded-full bg-red-500/15 px-2 py-0.5 text-[12px] font-bold text-red-300">KHẨN</span>
                       )}

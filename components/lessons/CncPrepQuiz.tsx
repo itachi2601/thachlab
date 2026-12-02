@@ -210,7 +210,7 @@ export function PrepForm({
       </div>
       {lastScore !== null && !submitted && (
         <p className="mt-2 text-sm text-slate-500">
-          Em đã nộp {previous.length} lượt, lượt gần nhất đúng {lastScore}/{total}. Làm lại nếu muốn.
+          Đã nộp {previous.length} lượt, lượt gần nhất đúng {lastScore}/{total}. Làm lại nếu muốn.
         </p>
       )}
 
@@ -250,7 +250,7 @@ export function PrepForm({
       {!submitted ? (
         <>
           <label className="mt-4 block text-sm font-semibold text-ink" htmlFor={`prep-note-${session.no}`}>
-            Chỗ em chưa rõ (không bắt buộc)
+            Nội dung chưa rõ (không bắt buộc)
           </label>
           <textarea
             id={`prep-note-${session.no}`}
@@ -258,7 +258,7 @@ export function PrepForm({
             maxLength={500}
             rows={3}
             onChange={(e) => setChuaRo(e.target.value)}
-            placeholder="Ví dụ: em chưa hiểu vì sao X ghi theo đường kính…"
+            placeholder="Ví dụ: chưa hiểu vì sao X ghi theo đường kính…"
             className="mt-1 w-full rounded-xl border border-line bg-surface-2 p-3 text-base text-ink"
           />
           <button type="button" className="cnc-submit" disabled={!allAnswered || busy} onClick={submit}>
@@ -280,7 +280,7 @@ export function PrepForm({
           <div className={`cnc-result ${score >= pass ? "passed" : ""}`} role="status">
             {score >= pass ? (
               <>
-                <CheckCircle2 size={16} className="inline" aria-hidden /> Đúng {score}/{total}: em sẵn sàng vào máy buổi{" "}
+                <CheckCircle2 size={16} className="inline" aria-hidden /> Đúng {score}/{total}: sẵn sàng vào máy buổi{" "}
                 {session.no}.
               </>
             ) : (

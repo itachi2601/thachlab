@@ -92,7 +92,7 @@ export default function BlogIndexPage() {
         <section id="vat-ly-quanh-ta" className="scroll-mt-24 mt-12">
           <h2 className="font-display text-2xl font-bold text-ink">Vật lý quanh ta</h2>
           <p className="mt-2 mb-6 max-w-2xl text-sm leading-relaxed text-muted">
-            Vì sao một việc em vẫn gặp lại xảy ra như vậy. Mỗi bài một câu hỏi.
+            Vì sao một việc quen thuộc xảy ra như vậy. Mỗi bài một câu hỏi.
           </p>
           <ul className="grid gap-4 sm:grid-cols-2">
             {physics.map((card) => (

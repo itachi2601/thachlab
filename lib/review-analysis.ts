@@ -62,7 +62,7 @@ function commonWrongOf(q: ExamQuestion, stat: ReviewQuestionStat): string {
   }
   if (q.type === "short_answer" && stat.wrongAnswers) {
     const top = Object.entries(stat.wrongAnswers).sort((a, b) => b[1] - a[1])[0];
-    return top && top[1] >= 2 ? `${top[1]} em ghi ${top[0]}` : "";
+    return top && top[1] >= 2 ? `${top[1]} HS ghi ${top[0]}` : "";
   }
   return "";
 }

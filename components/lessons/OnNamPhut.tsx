@@ -280,7 +280,7 @@ export default function OnNamPhut({
         <p className={styles.kicker}>{tron ? "Ôn thẻ đến hạn" : "Ôn 5 phút"}</p>
         <h2 className={styles.title}>{bo.lesson_title}</h2>
         <p className={styles.lead}>
-          {all.length} thẻ · khoảng {Math.max(3, Math.round(all.length * 0.7))} phút. Mỗi thẻ: gõ vài chữ em nhớ được,
+          {all.length} thẻ · khoảng {Math.max(3, Math.round(all.length * 0.7))} phút. Mỗi thẻ: gõ vài chữ nhớ được,
           rồi mới lật so đáp án.
         </p>
         {hanToi && <p className={styles.lead}>Bài này chưa tới hạn ôn — lần tới: {ngayVN(hanToi)}.</p>}
@@ -336,7 +336,7 @@ export default function OnNamPhut({
             </ul>
           </>
         ) : (
-          <p className={styles.lead}>Em nhớ chắc cả lượt. Lần ôn tới sẽ giãn xa hơn.</p>
+          <p className={styles.lead}>Đã nhớ chắc cả lượt. Lần ôn tới sẽ giãn xa hơn.</p>
         )}
       </section>
     );
@@ -376,7 +376,7 @@ export default function OnNamPhut({
                 }}
               >
                 <label className={styles.ghiLabel} htmlFor={`on-ghi-${pos}`}>
-                  Em nhớ được gì? Gõ vài chữ khoá
+                  Nhớ được gì? Gõ vài chữ khoá
                 </label>
                 <input
                   id={`on-ghi-${pos}`}
@@ -409,7 +409,7 @@ export default function OnNamPhut({
               <ContentHtml html={t.hoi} className={styles.qSmall} />
               {ghi.trim() && (
                 <p className={styles.emGhi}>
-                  <span>Em ghi:</span> {ghi.trim()}
+                  <span>Đã ghi:</span> {ghi.trim()}
                 </p>
               )}
               <ContentHtml html={t.dap} className={styles.a} />
@@ -418,7 +418,7 @@ export default function OnNamPhut({
           {lat &&
             (!rated ? (
               <>
-                <p className={styles.hint}>So với đáp án, em nhớ tới đâu?</p>
+                <p className={styles.hint}>So với đáp án, nhớ được tới đâu?</p>
                 <div className={styles.rate}>
                   <button type="button" onClick={() => cham("nho")}>
                     😀 Nhớ rõ
