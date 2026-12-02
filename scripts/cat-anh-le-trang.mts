@@ -1,5 +1,7 @@
 // Cắt lề trắng của ảnh nguyên trang A4 trong ngân hàng câu hỏi + các đề đã tạo, rồi trỏ câu sang ảnh mới.
-// Đầu vào: scripts/data/kiem-ke-anh-ngan-hang/anh-le-trang.json (do kiem-anh-le-trang.mts sinh ra).
+// Đầu vào: scripts/data/kiem-ke-anh-ngan-hang/anh-le-trang.json (--bank) + anh-le-trang-de.json (--exams) do kiem-anh-le-trang.mts sinh ra.
+// Chọn ảnh: trên Storage, khung ≥ 150.000 px, nét vẽ < 15% khung (bỏ ảnh trống: hộp nét vẽ < 5% cả hai chiều).
+// Ghi DB qua RPC bank_apply_question_fix (sửa câu ngân hàng + content_hash + mọi đề dùng câu đó, trigger không sinh câu trùng).
 //   npx tsx scripts/cat-anh-le-trang.mts            # DRY-RUN: cắt thử, ghi xem-thu vào scripts/data/cat-anh-le-trang/, KHÔNG ghi gì lên mạng
 //   npx tsx scripts/cat-anh-le-trang.mts --apply    # tải ảnh mới lên Storage (lesson-media/<thư mục cũ>/cat-<tên>.webp) + sửa src trong question_bank và exams
 //   thêm --exam-only <id> để chỉ sửa một đề (bỏ qua duyệt cả bảng exams)
@@ -30,7 +32,13 @@ const PAD = 16;
 // ---------- hoàn tác ----------
 const rbIdx = process.argv.indexOf("--rollback");
 if (rbIdx >= 0) {
-  const bk = JSON.parse(fs.readFileSync(process.argv[rbIdx + 1], "utf8")) as { bank: { id: number; question: unknown }[]; exams: { id: number; questions: unknown }[] };
+  const bk = JSON.parse(fs.readFileSync(process.argv[rbIdx + 1], "utf8")) as { pairs?: { old: unknown; new: unknown }[]; bank: { id: number; question: unknown }[]; exams: { id: number; questions: unknown }[] };
+  if (bk.pairs) { // bản mới (RPC): đảo cặp cũ ↔ mới
+    for (const pr of bk.pairs) { const { data, error } = await supabase.rpc("bank_apply_question_fix", { p_old: pr.new, p_new: pr.old }); if (error) console.error(error.message); else console.log(data); }
+    for (const r of bk.exams) { const { error } = await supabase.from("exams").update({ questions: r.questions }).eq("id", r.id); if (error) console.error("exam", r.id, error.message); }
+    console.log(`đã đảo ${bk.pairs.length} cặp, trả ${bk.exams.length} đề`);
+    process.exit(0);
+  }
   for (const r of bk.bank) { const { error } = await supabase.from("question_bank").update({ question: r.question }).eq("id", r.id); if (error) console.error("bank", r.id, error.message); }
   for (const r of bk.exams) { const { error } = await supabase.from("exams").update({ questions: r.questions }).eq("id", r.id); if (error) console.error("exam", r.id, error.message); }
   console.log(`đã trả ${bk.bank.length} câu ngân hàng, ${bk.exams.length} đề về bản cũ`);
@@ -38,8 +46,11 @@ if (rbIdx >= 0) {
 }
 
 // ---------- chọn ảnh cần cắt ----------
-const rep = JSON.parse(fs.readFileSync(path.join(scriptDir, "data", "kiem-ke-anh-ngan-hang", "anh-le-trang.json"), "utf8")) as { hits: { src: string; w: number; h: number; frac: number }[] };
-const todo = [...new Map(rep.hits.filter((x) => x.w === 794 && x.h === 1123 && x.frac > 0.002 && x.src.startsWith(PUBLIC)).map((x) => [x.src, x])).values()];
+type Hit = { src: string; w: number; h: number; frac: number; wFrac: number; hFrac: number; label: string; id: number };
+const readRep = (f: string): Hit[] => { const p = path.join(scriptDir, "data", "kiem-ke-anh-ngan-hang", f); return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")).hits as Hit[]) : []; };
+const bankHits = readRep("anh-le-trang.json"), examHits = readRep("anh-le-trang-de.json");
+const pick = (x: Hit) => x.src.startsWith(PUBLIC) && x.w * x.h >= 150000 && x.frac < 0.15 && (x.wFrac >= 0.05 || x.hFrac >= 0.05);
+const todo = [...new Map([...bankHits, ...examHits].filter(pick).map((x) => [x.src, x])).values()];
 console.log(`${todo.length} ảnh A4 cần cắt`);
 
 const outDir = path.join(scriptDir, "data", "cat-anh-le-trang");
@@ -102,44 +113,56 @@ console.log(`cắt xong ${map.size}/${todo.length} (lỗi ${fail}); ảnh mới 
 if (!APPLY) { console.log("DRY-RUN: chưa tải lên, chưa sửa DB. Xem scripts/data/cat-anh-le-trang/"); process.exit(0); }
 
 // ---------- sửa DB (có sao lưu) ----------
-const swap = (json: unknown): { out: unknown; n: number } => {
-  let s = JSON.stringify(json), n = 0;
+const swapQ = (q: unknown): { out: unknown; n: number } => {
+  let s = JSON.stringify(q), n = 0;
   for (const [o, nw] of map) if (s.includes(o)) { s = s.split(o).join(nw); n++; }
   return { out: JSON.parse(s), n };
 };
-const backup = { bank: [] as { id: number; question: unknown }[], exams: [] as { id: number; questions: unknown }[] };
+const backup = { pairs: [] as { old: unknown; new: unknown }[], bank: [] as { id: number; question: unknown }[], exams: [] as { id: number; questions: unknown }[] };
 const logDir = path.join(scriptDir, "logs"); fs.mkdirSync(logDir, { recursive: true });
 const stamp = new Date().toISOString().replace(/[:.]/g, "-");
 const bkFile = path.join(logDir, `cat-anh-le-trang-${stamp}.backup.json`);
-
-// ngân hàng: chỉ các câu có ảnh trong danh sách
-const ids = [...new Set(rep.hits.map((h) => h as unknown as { id?: number }).map((h) => h.id).filter((x): x is number => !!x))];
-for (let from = 0; from < ids.length; from += 50) {
-  const { data, error } = await supabase.from("question_bank").select("id, question").in("id", ids.slice(from, from + 50));
-  if (error) { console.error(error.message); break; }
-  for (const r of data ?? []) {
-    const { out, n } = swap(r.question);
-    if (!n) continue;
-    backup.bank.push({ id: r.id, question: r.question });
-    fs.writeFileSync(bkFile, JSON.stringify(backup));
-    const u = await supabase.from("question_bank").update({ question: out }).eq("id", r.id);
-    if (u.error) console.error("bank", r.id, u.error.message);
+const save = () => fs.writeFileSync(bkFile, JSON.stringify(backup));
+const runStart = new Date().toISOString();
+const examIds = [...new Set(examHits.filter(pick).map((h) => h.id))];
+// sao lưu nguyên jsonb các đề + câu ngân hàng trước khi sửa
+for (const id of examIds) { const { data } = await supabase.from("exams").select("id, questions").eq("id", id).single(); if (data) backup.exams.push({ id: data.id, questions: data.questions }); }
+const bankIds = [...new Set(bankHits.filter(pick).map((h) => h.id))];
+if (bankIds.length) { const { data } = await supabase.from("question_bank").select("id, question").in("id", bankIds); backup.bank.push(...(data ?? []).map((r) => ({ id: r.id, question: r.question }))); }
+save();
+const stat: Record<string, number> = {};
+async function fix(old: unknown): Promise<string> {
+  const { out, n } = swapQ(old);
+  if (!n) return "khong-doi";
+  const { data, error } = await supabase.rpc("bank_apply_question_fix", { p_old: old, p_new: out });
+  if (error) { console.error("RPC lỗi:", error.message); return "loi"; }
+  const st = (data as { status: string }).status;
+  if (st === "fixed") { backup.pairs.push({ old, new: out }); save(); }
+  console.log(st, JSON.stringify(data));
+  return st;
+}
+// 1) câu ngân hàng
+for (const r of backup.bank) { const st = await fix(r.question); stat[`bank:${st}`] = (stat[`bank:${st}`] ?? 0) + 1; }
+// 2) câu trong đề còn ảnh cũ (câu có trong ngân hàng dạng lưu trữ / hash khác)
+for (const id of examIds) {
+  const { data } = await supabase.from("exams").select("id, questions").eq("id", id).single();
+  for (const q of (data?.questions ?? []) as unknown[]) {
+    if (!swapQ(q).n) continue;
+    const st = await fix(q); stat[`de:${st}`] = (stat[`de:${st}`] ?? 0) + 1;
   }
 }
-// đề: duyệt từng đề (questions là jsonb lớn nên đọc nhỏ giọt)
-const onlyExam = process.argv.indexOf("--exam-only") >= 0 ? Number(process.argv[process.argv.indexOf("--exam-only") + 1]) : null;
-const { data: exIds } = onlyExam ? { data: [{ id: onlyExam }] } : await supabase.from("exams").select("id").order("id");
-for (const { id } of exIds ?? []) {
-  const { data, error } = await supabase.from("exams").select("id, questions").eq("id", id).single();
-  if (error || !data) continue;
-  const { out, n } = swap(data.questions);
+// 3) còn sót (not_in_bank / duplicate): thay thẳng trong đề
+for (const id of examIds) {
+  const { data } = await supabase.from("exams").select("id, questions").eq("id", id).single();
+  const { out, n } = swapQ(data?.questions);
   if (!n) continue;
-  backup.exams.push({ id: data.id, questions: data.questions });
-  fs.writeFileSync(bkFile, JSON.stringify(backup));
-  let u = await supabase.from("exams").update({ questions: out }).eq("id", data.id);
-  for (let t = 1; u.error && t <= 4; t++) { console.error("exam", data.id, u.error.message, `— thử lại ${t}/4`); await new Promise((r) => setTimeout(r, 5000 * t)); u = await supabase.from("exams").update({ questions: out }).eq("id", data.id); }
-  if (u.error) console.error("exam", data.id, "THẤT BẠI:", u.error.message);
+  const u = await supabase.from("exams").update({ questions: out }).eq("id", id);
+  console.log(`đề ${id}: thay thẳng ${n} ảnh`, u.error?.message ?? "ok"); stat["de:thay-thang"] = (stat["de:thay-thang"] ?? 0) + 1;
 }
-fs.writeFileSync(bkFile, JSON.stringify(backup));
-console.log(`đã sửa ${backup.bank.length} câu ngân hàng, ${backup.exams.length} đề. Sao lưu: ${bkFile}`);
-console.log(`Hoàn tác: npx tsx scripts/cat-anh-le-trang.mts --rollback ${bkFile}`);
+// 4) cập nhật đề làm trigger sync_exam_to_bank chép lại các câu KHÁC của đề đã bị dọn khỏi ngân hàng (2/12/2026: 4 câu) → lưu trữ ngay
+const { data: reborn } = await supabase.from("question_bank").update({ archived: true, note: `${runStart.slice(0, 10)} cat-anh-le-trang: trigger sync sinh lại câu đã dọn → lưu trữ` })
+  .in("source_exam_id", examIds).gte("created_at", runStart).select("id");
+console.log(`lưu trữ ${reborn?.length ?? 0} câu do trigger sinh lại:`, (reborn ?? []).map((r) => r.id).join(", "));
+save();
+console.log(stat);
+console.log(`Sao lưu: ${bkFile}`);

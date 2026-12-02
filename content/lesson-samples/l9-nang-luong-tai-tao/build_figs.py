@@ -161,7 +161,7 @@ P_OK = (f"$U$ trung bình từ ${vn(U_TB[0], 2)}$ lên ${vn(U_TB[2], 2)}\\ \\tex
 NX1 = (f"Ba lần đo ở cùng tốc độ gió lệch nhau tới ${vn(spread, 2)}\\ \\text{{V}}{{:}}$ gió quạt thổi không đều, cánh quay lúc nhanh lúc chậm, kim vôn kế dao động.<br>"
        f"Lấy trung bình ba lần đo để giảm sai số ngẫu nhiên.<br>"
        f"Muốn tin hơn: đo nhiều lần hơn, giữ khoảng cách tua-bin – quạt cố định, đo tốc độ gió ngay trước cánh.<br>"
-       f"Tua-bin thật cũng vậy: gió mạnh gấp đôi thì công suất tăng cỡ $8$ lần. Vì vậy trang trại gió đặt ở nơi gió mạnh và đều, như ven biển.<br>"
+       f"Tua-bin thật cũng tăng mạnh như vậy: gió mạnh gấp đôi thì công suất tăng cỡ $8$ lần. Vì vậy trang trại gió đặt ở nơi gió mạnh và đều, như ven biển.<br>"
        f"Dưới khoảng ${vn(V0, 1)}\\ \\text{{m/s}}$ cánh không quay nổi: gió quá yếu thì không có điện.")
 
 # ---------- Tình huống mẫu: đảo dùng pin mặt trời (số liệu giả định)

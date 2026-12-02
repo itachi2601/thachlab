@@ -2,24 +2,17 @@
 
 | Cũ | Mới | KB |
 |---|---|---|
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422525652-hinh-18.jpg) | ![](132-cat-1790422525652-hinh-18.webp) | 9 (435×381) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422518094-hinh-3.png) | ![](132-cat-1790422518094-hinh-3.webp) | 2 (375×366) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422518467-hinh-4.png) | ![](132-cat-1790422518467-hinh-4.webp) | 3 (375×369) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422517516-hinh-2.png) | ![](132-cat-1790422517516-hinh-2.webp) | 2 (375×366) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422526216-hinh-19.jpg) | ![](132-cat-1790422526216-hinh-19.webp) | 8 (384×381) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422516227-hinh-1.png) | ![](132-cat-1790422516227-hinh-1.webp) | 4 (375×369) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422524874-hinh-17.jpg) | ![](132-cat-1790422524874-hinh-17.webp) | 8 (441×381) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422526759-hinh-20.jpg) | ![](132-cat-1790422526759-hinh-20.webp) | 10 (384×384) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422528600-hinh-24.jpg) | ![](132-cat-1790422528600-hinh-24.webp) | 8 (520×325) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422523981-hinh-15.png) | ![](132-cat-1790422523981-hinh-15.webp) | 6 (520×369) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422524424-hinh-16.png) | ![](132-cat-1790422524424-hinh-16.webp) | 6 (520×352) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422523221-hinh-13.png) | ![](132-cat-1790422523221-hinh-13.webp) | 6 (520×361) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422523619-hinh-14.png) | ![](132-cat-1790422523619-hinh-14.webp) | 5 (520×352) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422520740-hinh-9.jpg) | ![](132-cat-1790422520740-hinh-9.webp) | 13 (450×543) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422521475-hinh-10.jpg) | ![](132-cat-1790422521475-hinh-10.webp) | 10 (450×543) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422520286-hinh-8.jpg) | ![](132-cat-1790422520286-hinh-8.webp) | 8 (450×543) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422522284-hinh-11.jpg) | ![](132-cat-1790422522284-hinh-11.webp) | 12 (450×546) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422527226-hinh-21.jpg) | ![](132-cat-1790422527226-hinh-21.webp) | 9 (520×395) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422519017-hinh-5.png) | ![](132-cat-1790422519017-hinh-5.webp) | 1 (520×313) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422519895-hinh-7.jpg) | ![](132-cat-1790422519895-hinh-7.webp) | 13 (520×338) |
-| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422528095-hinh-23.jpg) | ![](132-cat-1790422528095-hinh-23.webp) | 16 (520×339) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045546005-hinh-8.png) | ![](132-cat-1791045546005-hinh-8.webp) | 5 (366×354) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790496467395-hinh-1.png) | ![](132-cat-1790496467395-hinh-1.webp) | 2 (393×153) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045448105-hinh-10.png) | ![](132-cat-1791045448105-hinh-10.webp) | 9 (492×546) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045544291-hinh-1.png) | ![](132-cat-1791045544291-hinh-1.webp) | 4 (435×414) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791095323263-hinh-9.png) | ![](113-cat-1791095323263-hinh-9.webp) | 25 (520×428) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045603030-hinh-2.png) | ![](132-cat-1791045603030-hinh-2.webp) | 11 (520×359) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045469660-hinh-15.png) | ![](132-cat-1791045469660-hinh-15.webp) | 12 (520×357) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/3/1790155176839-cd5-fig13.png) | ![](3-cat-1790155176839-cd5-fig13.webp) | 8 (399×999) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045546401-hinh-10.png) | ![](132-cat-1791045546401-hinh-10.webp) | 4 (369×354) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045546186-hinh-9.png) | ![](132-cat-1791045546186-hinh-9.webp) | 4 (369×354) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045545793-hinh-7.png) | ![](132-cat-1791045545793-hinh-7.webp) | 5 (369×354) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045392551-hinh-10.png) | ![](132-cat-1791045392551-hinh-10.webp) | 4 (480×354) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045545363-hinh-6.png) | ![](132-cat-1791045545363-hinh-6.webp) | 7 (462×414) |
+| ![](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045278358-hinh-1.png) | ![](132-cat-1791045278358-hinh-1.webp) | 21 (520×382) |
