@@ -75,3 +75,7 @@ Chạy trong tab terminal (Bash sandbox chặn supabase). Báo thầy: tên bài
 - 2026-12-02 · `lint_do_dai.py` đếm cả trạng thái ẩn `.tl-sim__st` của mô phỏng (thực hành cảm ứng từ: 2.285 máy vs 2.115 thật) → đo lại bằng bản bỏ `st-*` ≠ st-0 trước khi cắt thêm.
 - 2026-12-02 · Lỗi hay gặp nhất khi soát (≈ 1/4 bài): ⚠/🔑/tiêu đề Bẫy đặt ngay trên câu hỏi nêu sẵn đáp án; hình có số kết quả đứng trước câu; 🎯 hỏi ý không có trong ô Tập → soát 3 điểm này trước khi gửi kiem-code.
 - 2026-12-02 · Điều phối lô lớn: worker Opus 4 bài/agent + kiem-code (sonnet) tự commit bài ĐẠT bằng `ci.sh` (mảng bash, `git add -A -- <bài>`); zsh không tách từ biến → đừng `git add $P`.
+- 2026-12-02 · HS ảo L12 (19 bài): kiem-code/HS báo "lộ" ở 🔑, gạch đầu dòng, bảng Bẫy mà thật ra là cặp trình bày + hỏi lại, hoặc quiz T9 hỏi ô Rút ra → xem vị trí và vai trò trước khi sửa; chỉ sửa khi chữ chép gần nguyên đáp án hoặc nêu số kết quả.
+- 2026-12-02 · Sửa 🎯 khi bài sát trần đã đẩy ap-suat lên 2.212 → thay chữ, đừng thêm; đo lint_do_dai ngay sau mỗi bài.
+- 2026-12-02 · Bảng phân tích bài toán mẫu hay in sẵn kết quả trung gian trùng quiz (T'=360 K, A=+60 J, Δt=170 °C, 7,59 MeV/nuclôn) → mẫu lỗi chung, đưa thầy duyệt cả loạt, không tự sửa (bài mẫu là vùng cấm).
+- 2026-12-02 · Lô 19 bài: prompt HS ảo ≤400 từ, kết quả ghi vào file ghi chú, giao sửa cho worker Opus theo lô → phiên chính không phình context.
