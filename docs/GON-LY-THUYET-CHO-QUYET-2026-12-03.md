@@ -4,6 +4,17 @@
 Mỗi dòng: `bài · vấn đề · đề xuất`. Chưa sửa vì đụng một trong ba thứ cấm tự đổi:
 số liệu bài toán mẫu, số câu / phương án quiz, dòng ✍️ Tập (đã in giấy).
 
+## Cách sửa đã chốt (thầy: "chờ sửa xong" rồi đăng, 3/12/2026)
+- **A1 🔑/Bẫy:** giữ "dạy rồi hỏi lại". Chỉ sửa khi dòng 🔑/Bẫy/chú thích đứng NGAY trên câu hỏi và nêu đúng phương án đúng của câu đó → đổi thành câu hỏi trung tính (kiểu L11) hoặc dời ý xuống phản hồi.
+- **A2 bảng bài mẫu:** giữ (bài mẫu là để dạy cách giải); chỉ sửa khi bảng chứa đáp số của một câu quiz/⭐ phía sau.
+- **A3 gia_thuyet clip:** sửa trong `content/thi-nghiem/*.json` thành dự đoán chưa kết luận (giả thuyết, không phải kết quả). Mỗi phiên chỉ sửa clip của lớp mình.
+- **A4:** "N câu tự kiểm" → ghi rõ số câu trắc nghiệm, không tính Dự đoán.
+- **B:** đổi số ở quiz / thí nghiệm / ⭐ (KHÔNG đổi bài toán mẫu — ruột tập in `bai*-btm.mjs`), tính lại đáp án + phản hồi; kiem-code tính lại độc lập.
+- **C:** không bỏ câu, không đổi đánh số Câu (ruột tập + bản chiếu trỏ theo số). Câu 3 phương án → thêm phương án nhiễu thứ 4. Phương án sai/mơ hồ/mâu thuẫn → sửa. Câu trùng số "Trả bài" → đổi nhãn Trả bài, không đổi số Câu.
+- **D Tập:** chỉ sửa dòng Tập khi SAI vật lí (l11-nguon-dien −r): sửa cả bài và `scripts/ruot-tap/*.mjs`, ghi "cần in lại" vào báo cáo. Tập thiếu ý → sửa câu 🎯 / thân bài cho khớp, không đụng Tập.
+- **E:** làm theo đề xuất ở từng dòng; l10-thuc-hanh-sai-so chuyển thước kẹp/panme vào 📚 Đọc thêm cho ≤ 2.200; l12-noi-nang mở hộp bơm xe; "nhôm không nhiễm từ…" soát lại vật lí rồi viết lại cho đúng.
+- Mọi bài vẫn ≤ 2.200 từ hiện ngay; dựng lại, lint, kiem-code, commit theo đường dẫn, push main. Đăng DB sau khi cả 4 lớp xong.
+
 ## A. Quy ước chung (một quyết định áp cho cả lô)
 - Tất cả bài · 🔑 / tiêu đề Bẫy đặt ngay trên câu hỏi, nêu sẵn quan niệm đúng → HS ảo coi là lộ đáp án. L11 đã đổi ~18 bài thành câu hỏi trung tính; L9, L10, L12 giữ nguyên · **chốt: giữ "dạy rồi hỏi lại", hay đổi 🔑 thành câu hỏi cho mọi bài?**
 - Bảng "Câu trong đề → Dữ liệu → Kiến thức" ở bài mẫu (L9: cảm ứng, đoạn mạch, xoay chiều, vòng năng lượng, mở đầu; L12: áp suất, Boyle) nêu sẵn cách giải · để trống cột kiến thức ở dòng then chốt?
