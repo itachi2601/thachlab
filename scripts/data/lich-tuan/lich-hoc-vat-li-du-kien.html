@@ -105,7 +105,7 @@ td.daycell{font-weight:600;white-space:nowrap}
   <header class="lead">
     <span class="badge">Bản dự kiến · xin ý kiến</span>
     <h1>Lịch học Vật lí dự kiến</h1>
-    <p class="muted">Mỗi lớp học 2 buổi một tuần, mỗi buổi 2 giờ. Buổi giữa tuần (thứ 2 – thứ 6) học bài mới với giáo viên. Buổi cuối tuần (thứ 7, chủ nhật) học với trợ giảng: trả bài, sửa bài tập về nhà, phụ đạo. Thời gian áp dụng sẽ được thông báo.</p>
+    <p class="muted">Mỗi lớp học 2 buổi một tuần, mỗi buổi 2 giờ. Buổi giữa tuần (thứ 2 – thứ 6) học bài mới với giáo viên. Buổi cuối tuần (thứ 7, chủ nhật) học với trợ giảng: trả bài, sửa bài tập về nhà. Phụ đạo là ca riêng, chỉ dành cho học sinh được mời. Thời gian áp dụng sẽ được thông báo.</p>
   </header>
 
   <section aria-labelledby="h-rule" style="display:grid;gap:10px">
@@ -115,7 +115,8 @@ td.daycell{font-weight:600;white-space:nowrap}
         <thead><tr><th></th><th>Lớp 10, 11</th><th>Lớp 12</th></tr></thead>
         <tbody>
           <tr><td class="daycell">Giữa tuần</td><td class="t"><b>17:30 – 19:30</b></td><td class="t"><b>19:30 – 21:30</b></td></tr>
-          <tr><td class="daycell">Cuối tuần</td><td class="t">Buổi sáng<br><b>08:00 – 10:00</b> hoặc <b>10:00 – 12:00</b></td><td class="t">Buổi chiều<br><b>14:00 – 16:00</b></td></tr>
+          <tr><td class="daycell">Cuối tuần</td><td class="t">Lớp 10: <b>08:00 – 10:00</b><br>Lớp 11: <b>10:00 – 12:00</b></td><td class="t"><b>14:00 – 16:00</b></td></tr>
+          <tr><td class="daycell">Phụ đạo</td><td class="t" colspan="2">Thứ 7, chủ nhật <b>16:00 – 18:00</b> · theo lời mời của trợ giảng</td></tr>
         </tbody>
       </table>
     </div>
@@ -139,7 +140,7 @@ td.daycell{font-weight:600;white-space:nowrap}
         <span class="who">Trợ giảng · củng cố</span>
         <span class="day" id="tg-day"></span>
         <span class="time" id="tg-time"></span>
-        <span class="what">Trả bài, sửa bài tập về nhà, phụ đạo nhóm nhỏ.</span>
+        <span class="what">Trả bài, sửa bài tập về nhà, luyện lại các dạng còn sai.</span>
       </article>
     </div>
     <p class="note" id="cls-note"></p>
@@ -163,15 +164,18 @@ td.daycell{font-weight:600;white-space:nowrap}
     <div class="bar-block">
       <span class="bar-title">Buổi trợ giảng · 120 phút</span>
       <div class="bar" aria-hidden="true">
-        <span class="tg-1" style="flex:25"></span><span class="tg-2" style="flex:40"></span>
-        <span class="tg-3" style="flex:45"></span><span class="tg-4" style="flex:10"></span>
+        <span class="tg-1" style="flex:30"></span><span class="tg-2" style="flex:60"></span>
+        <span class="tg-3" style="flex:30"></span>
       </div>
       <ul class="legend">
-        <li><b>25′</b><span>Trả bài: nhắc lại từ khoá, công thức của bài vừa học</span></li>
-        <li><b>40′</b><span>Sửa bài tập về nhà: chữa các câu nhiều học sinh làm sai</span></li>
-        <li><b>45′</b><span>Phụ đạo nhóm nhỏ (tối đa 4 học sinh); các học sinh khác luyện đề trên thachlab</span></li>
-        <li><b>10′</b><span>Bài kiểm tra cuối buổi 10 câu</span></li>
+        <li><b>30′</b><span>Trả bài: nhắc lại từ khoá, công thức của bài vừa học</span></li>
+        <li><b>60′</b><span>Sửa bài tập về nhà: chữa các câu nhiều học sinh làm sai</span></li>
+        <li><b>30′</b><span>Luyện lại các dạng còn sai trên thachlab</span></li>
       </ul>
+    </div>
+    <div class="bar-block">
+      <span class="bar-title">Phụ đạo · ca riêng, nhóm tối đa 4 học sinh</span>
+      <p class="note">Thứ 7 và chủ nhật, 16:00 – 17:00 hoặc 17:00 – 18:00. Trợ giảng mời học sinh còn vướng sau buổi sửa bài (danh sách "Cần phụ đạo" trên thachlab). Cuối ca có bài kiểm tra 10 câu; đạt từ 7/10 trở lên là xong phần vướng.</p>
     </div>
   </section>
 
@@ -180,7 +184,7 @@ td.daycell{font-weight:600;white-space:nowrap}
     <ol class="cycle">
       <li><span>Học bài mới với giáo viên (giữa tuần).</span></li>
       <li><span>Làm bài tập về nhà trên thachlab, nộp trước buổi trợ giảng.</span></li>
-      <li><span>Trả bài, sửa bài và phụ đạo với trợ giảng (cuối tuần).</span></li>
+      <li><span>Trả bài, sửa bài với trợ giảng (cuối tuần). Học sinh còn vướng được mời học thêm ca phụ đạo cùng ngày.</span></li>
       <li><span>Tuần sau học bài tiếp theo với giáo viên.</span></li>
     </ol>
   </section>
@@ -208,10 +212,10 @@ td.daycell{font-weight:600;white-space:nowrap}
 
 <script>
 const CLASSES=[
-  {id:"10l3",name:"10L3",gv:["Thứ 3","17:30 – 19:30"],tg:["Thứ 7","10:00 – 12:00"]},
+  {id:"10l3",name:"10L3",gv:["Thứ 3","17:30 – 19:30"],tg:["Thứ 7","08:00 – 10:00"]},
   {id:"10l4",name:"10L4",gv:["Thứ 4","17:30 – 19:30"],tg:["Chủ nhật","08:00 – 10:00"],
    note:"Lớp 10L4 chuyển buổi học chính từ sáng chủ nhật sang tối thứ 4. Buổi sáng chủ nhật vẫn giữ, học với trợ giảng."},
-  {id:"11l4",name:"11L4",gv:["Thứ 2","17:30 – 19:30"],tg:["Thứ 7","08:00 – 10:00"]},
+  {id:"11l4",name:"11L4",gv:["Thứ 2","17:30 – 19:30"],tg:["Thứ 7","10:00 – 12:00"]},
   {id:"11l5",name:"11L5",gv:["Thứ 6","17:30 – 19:30"],tg:["Chủ nhật","10:00 – 12:00"]},
   {id:"12l1-t4",name:"12L1 · nhóm thứ 4",gv:["Thứ 4","19:30 – 21:30"],tg:["Thứ 7","14:00 – 16:00"],
    note:"Học sinh 12L1 nhóm thứ 4 học buổi trợ giảng chiều thứ 7 (giờ cũ của buổi thứ 7)."},

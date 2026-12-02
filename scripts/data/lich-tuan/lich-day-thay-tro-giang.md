@@ -2,7 +2,7 @@
 
 Nguyên tắc (thầy giao 02/12/2026):
 - **Thầy** dạy T2–T6, mỗi buổi 2 giờ: **lý thuyết bài mới + các dạng bài tập mới**, giao BTVN cuối buổi.
-- **Trợ giảng** dạy T7–CN: **trả bài, sửa BTVN, phụ đạo**.
+- **Trợ giảng** dạy T7–CN: **trả bài, sửa BTVN**; **phụ đạo là ca riêng** (thầy chốt 02/12/2026), chỉ HS được mời.
 - Nhịp tuần mỗi lớp: thầy dạy bài mới → (2–5 ngày) trợ giảng trả bài + sửa BTVN + phụ đạo → tuần sau thầy dạy bài tiếp. Khối 60′ đầu buổi cũ (tự ôn → kiểm tra bài cũ → sửa bài) chuyển hết sang buổi trợ giảng, nên 120′ của thầy dành trọn cho bài mới.
 
 Lớp và giờ hiện tại lấy từ `thpt_course_schedules` (lịch tuần 07/12/2026).
@@ -14,7 +14,8 @@ Chỉ 4 mốc giờ, đều tròn giờ hoặc 17:30/19:30:
 | | Lớp 10, 11 | Lớp 12 |
 |---|---|---|
 | **Giữa tuần** (giáo viên) | **17:30 – 19:30** | **19:30 – 21:30** |
-| **Cuối tuần** (trợ giảng) | **Sáng**: 08:00 – 10:00 hoặc 10:00 – 12:00 | **Chiều 14:00 – 16:00** |
+| **Cuối tuần** (trợ giảng) | Lớp 10: **08:00 – 10:00** · Lớp 11: **10:00 – 12:00** | **14:00 – 16:00** |
+| **Phụ đạo** (ca riêng) | T7, CN **16:00 – 18:00**, nhóm ≤4 em theo lời mời | cùng ca |
 
 - Lớp 10, 11 tan 19:30 (sớm hơn hiện tại 1h45′).
 - 12L1 không xuống 17:30 được: T4 đã có 10L4 lúc 17:30, mà 6 buổi chỉ có 5 tối nên phải có một tối hai ca. Giữ cả hai nhóm 12L1 ở 19:30 (giờ các em đang học) để quy tắc "lớp 12 tối 19:30" không bị lệch giữa hai nhóm.
@@ -47,22 +48,24 @@ Lớp 10/11 trước đây có 135′ cho bài mới, nay còn 120′ → bài d
 
 | Thứ | Giờ | Lớp | Buổi thầy trước đó | Cách |
 |---|---|---|---|---|
-| Thứ 7 | 08:00–10:00 | 11L4 | T2 | 5 ngày |
-| Thứ 7 | 10:00–12:00 | 10L3 | T3 | 4 ngày |
+| Thứ 7 | 08:00–10:00 | 10L3 | T3 | 4 ngày |
+| Thứ 7 | 10:00–12:00 | 11L4 | T2 | 5 ngày |
 | Thứ 7 | 14:00–16:00 | 12L1 nhóm thứ 4 (thay B7) | T4 | 3 ngày |
 | Chủ nhật | 08:00–10:00 | 10L4 | T4 | 4 ngày |
 | Chủ nhật | 10:00–12:00 | 11L5 | T6 | 2 ngày |
 | Chủ nhật | 14:00–16:00 | 12L1 nhóm thứ 5 (thay B8) | T5 | 3 ngày |
 
-Trợ giảng: 6 buổi · 12 giờ/tuần, mỗi ngày giống nhau 08:00–12:00 + 14:00–16:00 (nghỉ 5′ giữa hai lớp sáng). Một người làm được hết; hai người thì chia mỗi người một ngày. 10L4 và 12L1 giữ khung giờ cuối tuần các em đang học.
+Trợ giảng: 6 buổi lớp · 12 giờ/tuần + ca phụ đạo; mỗi ngày giống nhau (nghỉ 5′ giữa hai lớp sáng). Cùng khối cùng giờ: lớp 10 luôn 08:00, lớp 11 luôn 10:00, lớp 12 luôn 14:00. Một người làm được hết; hai người thì chia mỗi người một ngày. 10L4 và 12L1 giữ khung giờ cuối tuần các em đang học.
 
-### Khung 120′ một buổi của trợ giảng
+### Khung 120′ một buổi của trợ giảng (cả lớp)
 | Phút | Việc | Gắn quy chế trợ giảng |
 |---|---|---|
-| 0–25 | **Trả bài**: HS tự ôn 5′ → gọi từng em trả lời từ khoá/công thức bài thầy vừa dạy, hoặc quiz "Kiểm tra nhanh" trên web | Tiếp xúc ≥12 lượt/buổi |
-| 25–65 | **Sửa BTVN**: chữa các câu sai nhiều nhất (xem thống kê đề trên web), HS sửa vào vở | Kiểm tra BTVN |
-| 65–110 | **Phụ đạo**: nhóm ≤4 em vướng (danh sách "Cần phụ đạo"), cả lớp còn lại làm đề luyện tập trên web | Phụ đạo ×1,15 (1–2 em) / ×1,3 (3–4 em) |
-| 110–120 | Bài cuối buổi 10 câu (đạt ≥7/10) + ghi phiếu buổi | Điểm phụ đạo |
+| 0–30 | **Trả bài**: HS tự ôn 5′ → gọi từng em trả lời từ khoá/công thức bài thầy vừa dạy, hoặc quiz "Kiểm tra nhanh" | Tiếp xúc ≥12 lượt/buổi |
+| 30–90 | **Sửa BTVN**: chữa các câu sai nhiều nhất (thống kê đề trên web), HS sửa vào vở | Kiểm tra BTVN |
+| 90–120 | Luyện lại các dạng còn sai trên web; trợ giảng ghi tên em cần mời phụ đạo | — |
+
+### Ca phụ đạo (riêng)
+T7 và CN 16:00–17:00, 17:00–18:00 (4 nhóm/tuần), mỗi nhóm ≤4 em do trợ giảng mời từ danh sách "Cần phụ đạo". Cuối ca bài 10 câu (đạt ≥7/10) → tính điểm phụ đạo, hệ số ×1,15 (1–2 em) / ×1,3 (3–4 em). Trợ giảng mỗi ngày: 08:00–12:00, 14:00–16:00, phụ đạo 16:00–18:00 (tổng 16 giờ/tuần nếu đủ 4 nhóm).
 
 Phiếu buổi trợ giảng ghi "Nội dung đã dạy" theo bài thầy dạy giữa tuần → script `lich-tuan` tự cập nhật mốc bài.
 
