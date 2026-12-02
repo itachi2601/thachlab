@@ -201,7 +201,7 @@ for xs in (240, 280, 320, 360, 400):
     assert abs(dict(bump)[xs] - Y0) < 1e-6
 assert bump[0][0] == 240 and bump[-1][0] == 400
 fig3 = f.html("Hai đồ thị cường độ dòng điện theo thời gian: bên trái đường nằm ngang là dòng không đổi, bên phải các bướu nửa sin nằm trên trục thời gian là dòng một chiều có cường độ thay đổi.",
-              "Hình 3. Trái: dòng không đổi. Phải: dòng một chiều sau chỉnh lưu, chỉ chiều không đổi.")
+              "Hình 3. Trái: dòng không đổi. Phải: dòng một chiều, cường độ thay đổi.")
 
 # ============================================================ Hình 4: hình trụ v·Δt trước tiết diện S
 f = Fig("f4", 420, 200)
