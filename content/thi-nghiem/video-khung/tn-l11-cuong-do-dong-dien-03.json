@@ -1,0 +1,70 @@
+{
+  "id": "tn-l11-cuong-do-dong-dien-03",
+  "ten": "Bật công tắc: electron đi đâu, đèn sáng lúc nào?",
+  "video": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.webp",
+  "tong_giay": 49.9,
+  "o": [
+    {
+      "khoa": "gia_thuyet",
+      "giay": 0,
+      "chu": "Đóng mạch thì điện trường lan dọc dây, mọi electron tự do cùng bắt đầu trôi.",
+      "kiem": "Electron trôi nhanh hay chậm?"
+    },
+    {
+      "khoa": "du_doan",
+      "giay": 3.4,
+      "chu": "Đóng mạch 20 giây. Electron ở công tắc trôi được bao xa?"
+    },
+    {
+      "khoa": "dung_cu",
+      "giay": 9.1,
+      "chu": "Dây đồng 1,5 mm², dài 5 m, dòng 1 A."
+    },
+    {
+      "khoa": "quan_sat",
+      "giay": 22.4,
+      "chu": "Đèn sáng sau ≈ 2·10⁻⁸ s. Sau 20 s, electron trôi được 0,98 mm, chưa tới 1 mm."
+    },
+    {
+      "khoa": "rut_ra",
+      "giay": 31.4,
+      "chu": "Điện trường lan cực nhanh; electron trôi chậm, từ công tắc tới đèn mất ≈ 28 giờ."
+    },
+    {
+      "khoa": "chua_noi",
+      "giay": 37.6,
+      "chu": "Mô phỏng theo mô hình, chỉ vẽ phần trôi có hướng; electron thật còn chuyển động nhiệt hỗn loạn."
+    }
+  ],
+  "dung_dua": {
+    "giay": 8.9,
+    "cau_hoi": "Dây đồng 1,5 mm², dòng 1 A, dây dài 5 m từ công tắc tới đèn. Đóng mạch đúng 20 giây. Một electron đang ở công tắc trôi được quãng đường cỡ bao nhiêu?",
+    "chon": [
+      "A. Cỡ một mét",
+      "B. Cỡ một xentimét",
+      "C. Cỡ vài milimét",
+      "D. Chưa tới 1 mm"
+    ],
+    "dung": 3,
+    "giai_thich_dung": "Electron chỉ trôi v = I/(Sne) ≈ 0,049 mm/s, nên 20 s được 0,98 mm, chưa tới 1 mm. Muốn đi hết 5 m tới đèn phải mất ≈ 28 giờ, vậy mà đèn sáng gần như ngay.",
+    "giai_thich_sai": "Đèn sáng ngay không có nghĩa electron chạy nhanh: thứ lan nhanh là điện trường, còn electron trôi rất chậm. Xem đoạn kế."
+  },
+  "cau_chot": {
+    "giay": 43.4,
+    "cau_hoi": "Đổi sang dây đồng 4 mm², dòng 16 A, vẫn 5 m từ công tắc tới đèn (n = 8,5·10²⁸ m⁻³, e = 1,6·10⁻¹⁹ C). So với lần dây 1,5 mm², 1 A (≈ 28 giờ), electron ở công tắc tới đèn sau khoảng bao lâu?",
+    "chon": [
+      "A. ≈ 1,8 giờ",
+      "B. ≈ 4,7 giờ",
+      "C. ≈ 28 giờ",
+      "D. ≈ 76 giờ"
+    ],
+    "dung": 1,
+    "giai_thich": [
+      "1,8 giờ là quên đổi tiết diện, vẫn dùng 1,5 mm². Với 4 mm²: Sne = 4·10⁻⁶·8,5·10²⁸·1,6·10⁻¹⁹ = 5,44·10⁴ C/m, v = 16/5,44·10⁴ ≈ 0,29 mm/s, t = 5/(2,94·10⁻⁴) ≈ 17 000 s ≈ 4,7 giờ.",
+      "Sne = 4·10⁻⁶·8,5·10²⁸·1,6·10⁻¹⁹ = 5,44·10⁴ C/m, v = I/(Sne) = 16/5,44·10⁴ ≈ 0,29 mm/s. Thời gian t = 5/(2,94·10⁻⁴) ≈ 17 000 s ≈ 4,7 giờ: dòng tăng 16 lần nhưng dây to gấp 2,7 lần.",
+      "28 giờ là coi tốc độ trôi không đổi (như nghĩ dòng tăng do n tăng). n là của đồng, không đổi; v = I/(Sne) = 16/5,44·10⁴ ≈ 0,29 mm/s, nên t ≈ 17 000 s ≈ 4,7 giờ.",
+      "76 giờ là đổi tiết diện nhưng quên dòng vẫn 1 A. Với 16 A: v = 16/5,44·10⁴ ≈ 0,29 mm/s, t = 5/(2,94·10⁻⁴) ≈ 17 000 s ≈ 4,7 giờ."
+    ]
+  }
+}
