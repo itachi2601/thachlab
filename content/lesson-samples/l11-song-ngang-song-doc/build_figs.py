@@ -9,7 +9,7 @@ from svg_lib import *
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-PHUT = 18   # = làm tròn LÊN số phút do lint_do_dai.py đo trên theory.html (script kiểm ở cuối)
+PHUT = 16   # = làm tròn LÊN số phút do lint_do_dai.py đo trên theory.html (script kiểm ở cuối)
 
 subprocess.run([sys.executable, str(HERE / "build_thi_nghiem.py")], check=True, cwd=HERE)
 
@@ -107,7 +107,7 @@ fig4 = wrap("0 0 420 290",
             "Đồ thị li độ u theo x của sóng dọc và hàng phần tử bên dưới: vùng nén và vùng dãn nằm ở các điểm u bằng 0",
             b,
             "Hình 4. Trên: đồ thị u – x của sóng dọc.<br>"
-            "Dưới: vị trí thật của các phần tử.<br>Nén và dãn đều ở chỗ u = 0.")
+            "Dưới: vị trí thật của các phần tử.")
 
 # ---------------- Bảng thí nghiệm đo (từ tn-03)
 tn3 = json.loads((ROOT / "content/thi-nghiem/tn-l11-songngangdoc-03.json").read_text(encoding="utf8"))
