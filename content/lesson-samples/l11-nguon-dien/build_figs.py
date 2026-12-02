@@ -291,7 +291,7 @@ c3.t(428, 210, "đoản mạch", RED, 14, "end", "700")
 c3.t(428, 227, "1,5 A", RED, 14, "end", "700")
 c3.t(136, 52, f"Δ{it('I')} = 0,50 A", "currentColor", 14, "middle", "600")
 c3.t(197, 95, f"Δ{it('U')} = −0,50 V", "currentColor", 14, "start", "600")
-c3.t(197, 113, f"độ dốc = −{it('r')} = −1,0 Ω", GRN, 14, "start", "700")
+c3.t(197, 113, f"độ dốc = −{it('r')} = Δ{it('U')}/Δ{it('I')}", GRN, 14, "start", "700")
 c3.obstacle_seg("truc-x", OX, OY, 420, OY, 1)
 c3.obstacle_seg("truc-y", OX, OY, OX, 22, 1)
 c3.obstacle_pts("cham-do", [(px(0), py(EMFV)), (px(I_sc), py(0))], 5)
@@ -306,7 +306,7 @@ assert [round(px(I), 1) for I, _ in xt] == [169.4, 278.8, 388.1]
 assert [round(py(U), 2) for U, _ in yt] == [181.25, 112.5, 43.75]
 c3.check()
 fig3 = fig("0 0 440 300",
-           "Đồ thị hiệu điện thế hai cực U theo cường độ dòng điện I của pin: năm điểm đo nằm trên đường thẳng dốc xuống, cắt trục U tại 1,50 vôn là suất điện động và cắt trục I tại 1,5 ampe là dòng đoản mạch; độ dốc bằng trừ r bằng trừ 1,0 ôm.",
+           "Đồ thị hiệu điện thế hai cực U theo cường độ dòng điện I của pin: năm điểm đo nằm trên đường thẳng dốc xuống, cắt trục U tại 1,50 vôn là suất điện động và cắt trục I tại 1,5 ampe là dòng đoản mạch; độ dốc bằng trừ r.",
            c3.svg_body(), "Hình 3. U giảm tuyến tính theo I", exp="tn-l11-nguon-dien-02")
 
 # =====================================================================================
