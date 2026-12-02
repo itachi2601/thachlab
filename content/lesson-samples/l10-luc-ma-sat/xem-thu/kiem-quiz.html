@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1512,10 +1766,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li>Đọc bảng số liệu để tìm hệ số ma sát và nhận xét sai số.</li>
 <li>Giải bài toán động lực học có ma sát, kể cả vật trượt trên mặt phẳng nghiêng.</li>
 </ul>
-<p>Thời gian đọc khoảng <strong>18 phút</strong>. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
+<p>Đọc ~<strong>15 phút</strong> · học kỹ (làm câu, mở ô, xem clip) ~<strong>35 phút</strong>. Cuối bài, em phải tự trả lời được <strong>6 câu 🎯 ở các ô Chốt mục và mục Trả bài</strong> mà không mở sách.</p>
 </div>
 
-<h3>I. Mở bài: thùng nước không chịu nhúc nhích</h3>
+<h3 data-tap="1.2-3">I. Mở bài: thùng nước không chịu nhúc nhích</h3>
 
 <p>Ở nhà, An cần đẩy một thùng nước khoáng sát vào góc tường. An đẩy ngang $50$ N: thùng đứng im. Đẩy mạnh dần, tới một lúc thùng "bật" ra và trượt; lạ là lúc đó giữ thùng trượt tiếp lại <strong>nhẹ tay hơn</strong>.</p>
 
@@ -1562,11 +1816,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 <!--/hanh-trang-->
 
-<h3>II. Kiến thức: ba loại lực ma sát</h3>
+<h3 data-tap="1.4">II. Kiến thức: ba loại lực ma sát</h3>
 
-<h4>1. Ma sát nghỉ</h4>
-
-<p class="tl-claim">Chưa trượt: ma sát nghỉ cân bằng lực gây trượt.</p>
+<h4 data-tap="1.4">1. Ma sát nghỉ</h4>
 
 <p><strong>🔑 Chưa trượt · cân bằng lực gây trượt · ngược xu hướng trượt</strong></p>
 
@@ -1574,7 +1826,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li>Xuất hiện khi có ngoại lực kéo/đẩy mà vật <strong>vẫn đứng yên</strong> trên mặt tiếp xúc.</li>
 <li>Điểm đặt: trên vật, tại mặt tiếp xúc. Phương: song song mặt tiếp xúc.</li>
 <li>Chiều: <strong>ngược xu hướng chuyển động</strong> tương đối của vật.</li>
-<li>Độ lớn: <strong>bằng</strong> thành phần ngoại lực song song mặt tiếp xúc.</li>
 <li>Có giới hạn: <strong>ma sát nghỉ cực đại</strong>. Lực đẩy vượt mức này thì vật bắt đầu trượt.</li>
 </ul>
 
@@ -1588,7 +1839,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><span class="tl-sym">$F_{\parallel}$</span><span>thành phần ngoại lực song song mặt tiếp xúc (N)</span></li>
 <li><span class="tl-sym">$F_{\mathrm{msn\,max}}$</span><span>ma sát nghỉ cực đại (N)</span></li>
 </ul>
-<p class="tl-fx-note">Ma sát nghỉ tự điều chỉnh theo ngoại lực, không có công thức $\mu N$.</p>
+<p class="tl-fx-note">Ma sát nghỉ tự điều chỉnh theo ngoại lực, không tính bằng $\mu N$.</p>
+<p class="tl-fx-note">Chỉ mức cực đại mới tính được: $F_{\mathrm{msn\,max}} = \mu_n N$, với $\mu_n$ là hệ số ma sát nghỉ (không đơn vị, đo ở mục 4).</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1598,9 +1850,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <figure class="fig" data-exp="tn-l10-luc-ma-sat-01" data-tl="1"><svg viewBox="0 0 440 250" role="img" aria-label="Đồ thị lực ma sát theo lực kéo: đứng yên thì ma sát bằng lực kéo, tăng tới 2,1 N; khi trượt ma sát tụt xuống 1,7 N và không đổi"><line x1="60.0" y1="215.0" x2="420.0" y2="215.0" stroke="currentColor" stroke-width="2"/><path d="M412.4,210.6 L420.0,215.0 L412.4,219.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60.0" y1="215.0" x2="60.0" y2="18.0" stroke="currentColor" stroke-width="2"/><path d="M55.6,25.6 L60.0,18.0 L64.4,25.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="170.0" y1="211.0" x2="170.0" y2="219.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="170.0" y="235.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">1</text><line x1="280.0" y1="211.0" x2="280.0" y2="219.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="280.0" y="235.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">2</text><line x1="390.0" y1="211.0" x2="390.0" y2="219.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="390.0" y="235.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">3</text><text x="52.0" y="235.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">0</text><line x1="56.0" y1="143.0" x2="64.0" y2="143.0" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52.0" y="148.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">1,0</text><line x1="56.0" y1="92.6" x2="64.0" y2="92.6" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52.0" y="97.6" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">1,7</text><line x1="56.0" y1="63.8" x2="64.0" y2="63.8" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52.0" y="68.8" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">2,1</text><line x1="60.0" y1="63.8" x2="291.0" y2="63.8" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity="0.4"/><line x1="60.0" y1="92.6" x2="291.0" y2="92.6" stroke="currentColor" stroke-width="1" stroke-dasharray="3 5" opacity="0.4"/><line x1="60.0" y1="215.0" x2="291.0" y2="63.8" stroke="#fb923c" stroke-width="3" opacity="1"/><line x1="291.0" y1="63.8" x2="291.0" y2="92.6" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 4" opacity="1"/><line x1="291.0" y1="92.6" x2="390.0" y2="92.6" stroke="#f87171" stroke-width="3" opacity="1"/><circle cx="291.0" cy="63.8" r="4.5" fill="#fb923c"/><text x="420.0" y="205.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">F kéo (N)</text><text x="68.0" y="26.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">F<tspan baseline-shift="sub" font-size="14">ms</tspan> (N)</text><text x="291.0" y="51.8" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">nghỉ cực đại</text><text x="311.0" y="114.6" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">trượt: μN</text><text x="214.0" y="172.0" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">đứng yên:</text><text x="214.0" y="190.0" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">F<tspan baseline-shift="sub" font-size="14">ms</tspan> = F kéo</text></svg><figcaption>Hình 1. Kéo hộp gỗ 0,60 kg tăng dần (số đo ở mục 3). Còn đứng yên: ma sát nghỉ bằng đúng lực kéo, tăng tới cực đại 2,1 N. Bắt đầu trượt: ma sát tụt xuống 1,7 N và giữ nguyên dù kéo mạnh hơn.</figcaption></figure>
 
-<h4>2. Ma sát trượt</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Ma sát nghỉ xuất hiện khi nào, chiều và độ lớn thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Có lực kéo/đẩy mà vật vẫn đứng yên; phương song song mặt tiếp xúc, ngược chiều xu hướng chuyển động.</li>
+<li>$F_{\text{msn}}$ bằng lực gây xu hướng trượt, $0 \le F_{\text{msn}} \le F_{\text{msn max}}$.</li>
+<li>$F_{\text{msn max}} = \mu_n N$; $\mu_n$ không đơn vị.</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Đang trượt: ngược chiều trượt, bằng hệ số nhân áp lực.</p>
+<h4 data-tap="2.1-2">2. Ma sát trượt</h4>
 
 <p><strong>🔑 Đang trượt · ngược chiều trượt · $F = \mu N$</strong></p>
 
@@ -1620,17 +1883,27 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><span class="tl-sym">$\mu$</span><span>hệ số ma sát trượt, <strong>không có đơn vị</strong></span></li>
 <li><span class="tl-sym">$N$</span><span>độ lớn áp lực, bằng độ lớn phản lực của mặt lên vật (N)</span></li>
 </ul>
-<p class="tl-fx-note">Ký hiệu $N$ in nghiêng là áp lực; chữ N đứng sau con số là đơn vị niutơn.</p>
 </div>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-luc-ma-sat-02">
 <p class="tl-label">🔬 Thí nghiệm: đổi mặt tiếp xúc, đổi tốc độ, cho lăn</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> hộp $0{,}40$ kg. Kéo trượt đều khi hộp nằm (mặt rộng), rồi dựng đứng (mặt hẹp), rồi kéo nhanh hơn. Cuối cùng kê hộp lên hai bút chì tròn cho lăn; lực cản lúc này là <strong>ma sát lăn</strong> (mục 5).</li>
-<li><strong>Quan sát:</strong> ba lần trượt lực kế đều chỉ khoảng $1{,}2$ N; khi lăn chỉ dưới $0{,}1$ N.</li>
-<li><strong>Rút ra:</strong> ma sát trượt không đổi theo diện tích, tốc độ; ma sát lăn nhỏ hơn rất nhiều.</li>
+<li><strong>Quan sát:</strong> đọc lực kế ở ba lần trượt và ở lần lăn (xem video bên dưới).</li>
+<li><strong>Rút ra:</strong> so ba lần trượt: đổi diện tích, đổi tốc độ thì số chỉ có đổi không? So lần lăn với lần trượt: lớn hơn hay nhỏ hơn, cỡ mấy lần?</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l10-luc-ma-sat-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-luc-ma-sat-02&quot;,&quot;ten&quot;:&quot;Trượt hay lăn?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-02-20261127.mp4&quot;,&quot;tong_giay&quot;:48.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lăn thì lực cản nhỏ hơn trượt rất nhiều; còn đổi mặt tiếp xúc hay tốc độ thì ma sát trượt gần như không đổi.&quot;,&quot;kiem&quot;:&quot;Cho hộp lăn thì số chỉ lực kế ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Hộp lăn trên bút chì. So với lúc trượt, số chỉ lực kế ra sao?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.6,&quot;chu&quot;:&quot;Hộp gỗ 0,40 kg, lực kế, hai bút chì.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19.7,&quot;chu&quot;:&quot;Nằm, dựng đứng, kéo nhanh hơn: đều 1,2 N. Lăn: dưới 0,1 N.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.8,&quot;chu&quot;:&quot;Ba lần trượt cùng 1,2 N; lăn nhỏ hơn trượt rất nhiều.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.9,&quot;chu&quot;:&quot;Mặt bàn ướt hay đánh sáp thì sao: chưa thử.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.4,&quot;cau_hoi&quot;:&quot;Kê hộp gỗ lên hai bút chì cho lăn, kéo đều. So với lúc kéo trượt, số chỉ lực kế thế nào?&quot;,&quot;chon&quot;:[&quot;A. Như lúc trượt&quot;,&quot;B. Lớn hơn&quot;,&quot;C. Khoảng một nửa&quot;,&quot;D. Nhỏ hơn rất nhiều&quot;],&quot;dung&quot;:3,&quot;giai_thich_dung&quot;:&quot;Lúc trượt lực kế chỉ 1,2 N, lúc lăn chỉ dưới 0,1 N: ma sát lăn nhỏ hơn ma sát trượt rất nhiều.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem cột thứ tư ở đoạn kế, so với ba cột trượt.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43,&quot;cau_hoi&quot;:&quot;Thêm 0,10 kg gia trọng lên hộp (tổng 0,50 kg), hộp nằm, kéo trượt đều trên cùng mặt bàn. Lực kế chỉ khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 1,2 N&quot;,&quot;B. 1,5 N&quot;,&quot;C. 2,4 N&quot;,&quot;D. 0,1 N&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;1,2 N là của hộp 0,40 kg. Thêm khối lượng thì áp lực tăng, ma sát trượt tăng theo: 1,2 × 0,50 : 0,40 = 1,5 N.&quot;,&quot;Ma sát trượt tỉ lệ với áp lực: 0,50 kg gấp 1,25 lần 0,40 kg, nên 1,2 × 1,25 = 1,5 N.&quot;,&quot;2,4 N là gấp đôi, ứng với 0,80 kg. Tổng 0,50 kg chỉ gấp 1,25 lần: 1,2 × 1,25 = 1,5 N.&quot;,&quot;Dưới 0,1 N là lúc lăn. Hộp nằm trượt trên bàn nên ma sát trượt: 1,2 × 0,50 : 0,40 = 1,5 N.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-02-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Đổi mặt tiếp xúc, tốc độ, cho lăn</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-02-20261127.webp" controls preload="none" playsinline title="đổi mặt tiếp xúc, tốc độ, cho lăn" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> So số lực kế giữa các lần kéo.</p>
+</div>
+
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -1645,9 +1918,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>3. Đo hệ số ma sát</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Ma sát trượt phụ thuộc và không phụ thuộc vào gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1-2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Vật trượt trên bề mặt; ngược chiều trượt tương đối.</li>
+<li>Phụ thuộc vật liệu, tình trạng mặt, áp lực $N$.</li>
+<li>Không phụ thuộc diện tích tiếp xúc, tốc độ; ma sát lăn nhỏ hơn rất nhiều.</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Kéo đều, đọc lực kế, chia cho áp lực.</p>
+<h4 data-tap="2.3">3. Đo hệ số ma sát</h4>
 
 <p><strong>🔑 Kéo đều · đọc lực kế · μ = F/N</strong></p>
 
@@ -1655,10 +1939,18 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">🔬 Thí nghiệm: đo hệ số ma sát bằng lực kế</p>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> hộp gỗ $0{,}20$ kg trên mặt bàn gỗ; móc lực kế (chia độ $0{,}1$ N), kéo ngang tăng dần. Ghi số chỉ <em>lúc hộp vừa bật đi</em> (ma sát nghỉ cực đại) và <em>lúc hộp trượt đều</em> (ma sát trượt). Thêm gia trọng cho tổng khối lượng $0{,}40$; $0{,}60$; $0{,}80$ kg: đo 4 lần. Áp lực $N = mg$, $g = 9{,}8\ \text{m/s}^2$.</li>
-<li><strong>Quan sát:</strong> số chỉ tăng dần rồi tụt xuống khi hộp bắt đầu trượt; hộp càng nặng, cả hai số chỉ càng lớn.</li>
-<li><strong>Rút ra:</strong> ma sát trượt tỉ lệ với $N$, và nhỏ hơn ma sát nghỉ cực đại.</li>
+<li><strong>Quan sát:</strong> theo dõi số chỉ từ lúc bắt đầu kéo, khi hộp còn yên, tới lúc hộp trượt đều (xem video bên dưới). Ghi hai số chỉ ở mỗi khối lượng.</li>
+<li><strong>Rút ra:</strong> ma sát trượt phụ thuộc $N$ thế nào? So với ma sát nghỉ cực đại thì lớn hơn hay nhỏ hơn?</li>
 </ol>
 </div>
+<!--video:tn-l10-luc-ma-sat-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-luc-ma-sat-01&quot;,&quot;ten&quot;:&quot;Kéo hộp gỗ bằng lực kế&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-01-20261127.mp4&quot;,&quot;tong_giay&quot;:49.4,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Hộp còn yên thì ma sát nghỉ bằng lực kéo, tăng tới một mức cực đại; khi hộp trượt, ma sát trượt nhỏ hơn mức đó.&quot;,&quot;kiem&quot;:&quot;Lúc hộp bật đi, số chỉ lực kế ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Kéo tăng dần. Lúc hộp vừa bật đi, số chỉ lực kế ra sao?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.6,&quot;chu&quot;:&quot;Hộp gỗ, gia trọng, lực kế 5 N.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:16.4,&quot;chu&quot;:&quot;Hộp 0,20 kg: số chỉ tăng tới 0,7 N thì hộp bật đi, rồi tụt xuống 0,6 N khi trượt đều.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:28.5,&quot;chu&quot;:&quot;Ma sát trượt tỉ lệ với áp lực; ma sát nghỉ cực đại lớn hơn ma sát trượt.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:39,&quot;chu&quot;:&quot;Đổi diện tích tiếp xúc hay tốc độ kéo thì sao: chưa thử.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.4,&quot;cau_hoi&quot;:&quot;Kéo hộp gỗ tăng dần. Ngay lúc hộp vừa bật đi, số chỉ lực kế thay đổi thế nào?&quot;,&quot;chon&quot;:[&quot;A. Tăng vọt lên&quot;,&quot;B. Giữ nguyên&quot;,&quot;C. Tụt xuống một chút&quot;,&quot;D. Tụt về 0&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Hộp 0,20 kg bật đi ở 0,7 N rồi chỉ cần 0,6 N để trượt đều: ma sát trượt nhỏ hơn ma sát nghỉ cực đại.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem đồ thị số chỉ lực kế ở đoạn kế: đỉnh 0,7 N lúc hộp bật đi, rồi số chỉ đổi thế nào.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43.7,&quot;cau_hoi&quot;:&quot;Cùng mặt bàn, chất gia trọng cho tổng khối lượng hộp 1,00 kg. Kéo khoảng bao nhiêu thì hộp vừa bật đi?&quot;,&quot;chon&quot;:[&quot;A. 0,7 N&quot;,&quot;B. 2,9 N&quot;,&quot;C. 3,5 N&quot;,&quot;D. 5,0 N&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;0,7 N là của hộp 0,20 kg. Tổng 1,00 kg thì áp lực gấp 5, ma sát nghỉ cực đại cũng gấp 5: khoảng 3,5 N.&quot;,&quot;2,9 N là lần đo 0,80 kg. Thêm khối lượng thì áp lực tăng, lực để hộp bật đi tăng tiếp: khoảng 5 × 0,7 = 3,5 N.&quot;,&quot;Áp lực gấp 5 lần hộp 0,20 kg, nên lực để hộp bật đi cũng gấp 5: 5 × 0,7 ≈ 3,5 N.&quot;,&quot;5,0 N là cả thang lực kế. Lực để hộp bật đi tỉ lệ với áp lực: 1,00 kg gấp 5 lần 0,20 kg, nên khoảng 3,5 N.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-01-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Kéo hộp gỗ bằng lực kế</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-01-20261127.webp" controls preload="none" playsinline title="kéo hộp gỗ bằng lực kế" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Số chỉ lực kế ngay lúc hộp bắt đầu trượt.</p>
+</div>
+
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -1684,14 +1976,23 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$F_{\text{trượt}}/N \approx$ 0,31; 0,31; 0,29; 0,31, trung bình $\mu \approx 0{,}30$. Trong cả 4 lần đo, nghỉ cực đại đều lớn hơn trượt; $F_{\text{nghỉ max}}/N \approx$ 0,36–0,38 (đó là $\mu_n$). </p><p>Lần đo đầu ($N = 1{,}96$ N) kém tin cậy nhất: lực kế đọc sai cỡ $\pm 0{,}05$ N (nửa vạch chia), so với $0{,}6$ N đã là $8\,\%$; ở lần cuối chỉ còn $2\,\%$. Lần 3 có tỉ số thấp nhất (0,29) nhưng sai số tương đối chỉ $\approx 3\,\%$, nên vẫn tin cậy hơn lần đầu. Kéo không thật đều hoặc dây lực kế hơi chếch cũng làm số chỉ dao động.</p>
 </details>
 
-<h4>4. Áp lực $N$: không phải lúc nào cũng bằng $mg$</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Viết công thức ma sát trượt, nói tên và đơn vị từng ký hiệu.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$F_{\text{mst}} = \mu N$: $\mu$ không đơn vị, $N$ là áp lực (N).</li>
+<li>Đo: $\mu = F_{\text{trượt}}/N$ mỗi lần, lấy trung bình.</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Áp lực lấy theo phương vuông góc mặt tiếp xúc.</p>
+<h4 data-tap="2.4">4. Áp lực $N$: không phải lúc nào cũng bằng $mg$</h4>
 
 <p><strong>🔑 Chiếu lên phương vuông góc mặt tiếp xúc</strong></p>
 
 <ul>
-<li><strong>Mặt ngang, lực kéo ngang:</strong> $N$ cân bằng trọng lượng $P$.</li>
 <li><strong>Mặt ngang, kéo chếch lên góc $\alpha$ so với phương ngang:</strong> chiếu lên phương thẳng đứng, $N + F\sin\alpha - mg = 0$.</li>
 <li><strong>Mặt nghiêng góc $\alpha$:</strong> tách $P$ thành $P_x = mg\sin\alpha$ (dọc dốc, kéo vật xuống) và $P_y = mg\cos\alpha$ (ép vào dốc). $N$ cân bằng $P_y$.</li>
 <li>$N$ vuông góc mặt dốc nên <strong>không kéo</strong> vật xuống dốc.</li>
@@ -1707,29 +2008,37 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$$N = mg\cos\alpha$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$N$</span><span>áp lực lên mặt tiếp xúc (N)</span></li>
-<li><span class="tl-sym">$m$</span><span>khối lượng (kg)</span></li>
-<li><span class="tl-sym">$g$</span><span>gia tốc rơi tự do (m/s²)</span></li>
 <li><span class="tl-sym">$F$</span><span>lực kéo chếch (N)</span></li>
 <li><span class="tl-sym">$\alpha$</span><span>góc kéo hoặc góc nghiêng (độ)</span></li>
 </ul>
 </div>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 260" role="img" aria-label="Vật trên sàn ngang bị kéo chếch lên góc alpha: các lực F, P, N, ma sát đặt ở trọng tâm; thành phần F sin alpha đỡ bớt vật"><line x1="30.0" y1="127.0" x2="410.0" y2="127.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="180" y="93" width="40" height="34" rx="3" fill="rgba(251,146,60,.18)" stroke="currentColor" stroke-width="2"/><line x1="200.0" y1="110.0" x2="269.3" y2="110.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="269.3" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="200.0" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="2.8"/><path d="M257.8,70.0 L269.3,70.0 L263.5,80.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="227.6" stroke="currentColor" stroke-width="2.6"/><path d="M205.4,218.2 L200.0,227.6 L194.6,218.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="32.4" stroke="#38bdf8" stroke-width="2.6"/><path d="M194.6,41.8 L200.0,32.4 L205.4,41.8" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="161.2" y2="110.0" stroke="#fb923c" stroke-width="2.8"/><path d="M171.2,115.8 L161.2,110.0 L171.2,104.2" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="200" cy="110" r="3.5" fill="currentColor"/><path d="M226,110 A26,26 0 0 0 222.5,97.0" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="234.0" y="107.0" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">α</text><text x="275.3" y="66.0" fill="#f87171" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">F</text><text x="277.3" y="100.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">F sinα</text><text x="208.0" y="223.6" fill="currentColor" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">P</text><text x="208.0" y="42.4" fill="#38bdf8" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">N</text><text x="155.2" y="102.0" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">F<tspan baseline-shift="sub" font-size="14">ms</tspan></text><text x="200.0" y="252.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">N + F sinα = P</text></svg><figcaption>Hình 2. Kéo chếch lên góc α (vẽ theo tỉ lệ với $m$ = 3 kg, $F$ = 20 N, α = 30°, μ = 0,5). Các lực vẽ chung gốc ở trọng tâm. Thành phần $F\sin\alpha$ đỡ bớt vật nên $N$ = 19,4 N, nhỏ hơn $P$ = 29,4 N.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 260" role="img" aria-label="Vật trên sàn ngang bị kéo chếch lên góc alpha: các lực F, P, N, ma sát đặt ở trọng tâm; thành phần F sin alpha đỡ bớt vật"><line x1="30.0" y1="127.0" x2="410.0" y2="127.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="180" y="93" width="40" height="34" rx="3" fill="rgba(251,146,60,.18)" stroke="currentColor" stroke-width="2"/><line x1="200.0" y1="110.0" x2="269.3" y2="110.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="269.3" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="1.4" stroke-dasharray="4 4" opacity="1"/><line x1="200.0" y1="110.0" x2="269.3" y2="70.0" stroke="#f87171" stroke-width="2.8"/><path d="M257.8,70.0 L269.3,70.0 L263.5,80.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="227.6" stroke="currentColor" stroke-width="2.6"/><path d="M205.4,218.2 L200.0,227.6 L194.6,218.2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="200.0" y2="32.4" stroke="#38bdf8" stroke-width="2.6"/><path d="M194.6,41.8 L200.0,32.4 L205.4,41.8" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="200.0" y1="110.0" x2="161.2" y2="110.0" stroke="#fb923c" stroke-width="2.8"/><path d="M171.2,115.8 L161.2,110.0 L171.2,104.2" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="200" cy="110" r="3.5" fill="currentColor"/><path d="M226,110 A26,26 0 0 0 222.5,97.0" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="234.0" y="107.0" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">α</text><text x="275.3" y="66.0" fill="#f87171" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">F</text><text x="277.3" y="100.0" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">F sinα</text><text x="208.0" y="223.6" fill="currentColor" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">P</text><text x="208.0" y="42.4" fill="#38bdf8" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">N</text><text x="155.2" y="102.0" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">F<tspan baseline-shift="sub" font-size="14">ms</tspan></text><text x="200.0" y="252.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">N + F sinα = P</text></svg><figcaption>Hình 2. Kéo chếch lên góc α (lực vẽ chung gốc ở trọng tâm). Thành phần $F\sin\alpha$ đỡ bớt vật nên $N$ nhỏ hơn $P$.</figcaption></figure>
 
-<figure class="fig"><img src="/assets/openstax/l10-luc-ma-sat/hinh-mat-nghieng-luc-ma-sat.webp" alt="Người trượt tuyết trên dốc 25 độ: trọng lực w tách thành w song song và w vuông góc với dốc, phản lực N vuông góc dốc, ma sát f hướng lên dốc, kèm sơ đồ lực" loading="lazy" width="875" height="416"><figcaption>Hình 3. $w = P$; $w_\parallel = P_x$; $w_\perp = P_y$.<br>$N$ cân bằng $P_y$; $f = F_{\text{ms}}$ hướng lên dốc.<br>Chỉ minh hoạ dạng lực: sách 25°, bài $\alpha = 30^\circ$.<br><small>Hình: OpenStax, College Physics 2e, Hình 5.4 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 320" role="img" aria-label="Vật trên mặt nghiêng góc alpha: trọng lực P tách thành Px dọc dốc và Py vuông góc dốc; phản lực N cân bằng Py; ma sát hướng lên dốc"><path d="M30,80 L400.0,293.6 L30,293.6 Z" fill="rgba(148,163,184,.15)" stroke="currentColor" stroke-width="2"/><path d="M144.3,146.0 L175.5,164.0 L193.5,132.8 L162.3,114.8 Z" fill="rgba(251,146,60,.2)" stroke="currentColor" stroke-width="2"/><line x1="168.9" y1="139.4" x2="168.9" y2="279.4" stroke="currentColor" stroke-width="2.6"/><path d="M174.3,270.0 L168.9,279.4 L163.5,270.0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="168.9" y1="139.4" x2="229.5" y2="174.4" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="1"/><line x1="168.9" y1="139.4" x2="108.3" y2="244.4" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 4" opacity="1"/><line x1="229.5" y1="174.4" x2="168.9" y2="279.4" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/><line x1="108.3" y1="244.4" x2="168.9" y2="279.4" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/><line x1="168.9" y1="139.4" x2="229.5" y2="34.4" stroke="#38bdf8" stroke-width="2.6"/><path d="M220.1,39.8 L229.5,34.4 L229.5,45.3" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="168.9" y1="139.4" x2="147.9" y2="127.3" stroke="#fb923c" stroke-width="2.8"/><path d="M153.7,137.3 L147.9,127.3 L159.4,127.3" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><circle cx="168.9" cy="139.4" r="3.5" fill="currentColor"/><text x="176.9" y="281.4" fill="currentColor" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">P</text><text x="237.5" y="44.4" fill="#38bdf8" font-size="16" font-weight="700" font-style="italic" font-family="serif" text-anchor="start">N</text><text x="235.5" y="166.4" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">P<tspan baseline-shift="sub" font-size="14">x</tspan></text><text x="100.3" y="250.4" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">P<tspan baseline-shift="sub" font-size="14">y</tspan></text><text x="139.9" y="119.3" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">F<tspan baseline-shift="sub" font-size="14">ms</tspan></text><path d="M360.0,293.6 A40,40 0 0 1 365.4,273.6" fill="none" stroke="currentColor" stroke-width="1.4"/><text x="354.0" y="287.6" fill="currentColor" font-size="15" font-weight="700" font-style="italic" font-family="serif" text-anchor="end">α</text></svg><figcaption>Hình 3. Vật trượt xuống dốc ($\alpha = 30^\circ$): $N$ cân bằng $P_y$, ma sát hướng lên dốc.</figcaption></figure><details class="tl-details tl-more"><summary>📷 Bấm xem ảnh thật: người trượt tuyết trên dốc</summary><figure class="fig"><img src="/assets/openstax/l10-luc-ma-sat/hinh-mat-nghieng-luc-ma-sat.webp" alt="Người trượt tuyết trên dốc 25 độ: trọng lực w tách thành w song song và w vuông góc với dốc, phản lực N vuông góc dốc, ma sát f hướng lên dốc, kèm sơ đồ lực" loading="lazy" width="875" height="416"><figcaption>Sách ghi $w$ cho $P$, $f$ cho $F_{\text{ms}}$; dốc 25°.<br><small>Hình: OpenStax, College Physics 2e, Hình 5.4 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure></details>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-luc-ma-sat-03">
 <p class="tl-label">🔬 Thí nghiệm: nâng dần tấm ván</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đặt hộp gỗ trên tấm ván gỗ dài $L = 1{,}00$ m, nâng dần một đầu, đo độ cao $h$ lúc hộp bắt đầu trượt. Sau đó hạ ván, búng nhẹ hộp, tìm $h$ để hộp trượt đều.</li>
-<li><strong>Quan sát:</strong> hộp bắt đầu trượt khi $h \approx 0{,}34$ m ($\sin\alpha = h/L$, $\alpha \approx 20^\circ$); trượt đều khi $h \approx 0{,}29$ m ($\alpha \approx 17^\circ$).</li>
-<li><strong>Rút ra:</strong> lúc sắp trượt, ma sát nghỉ đạt cực đại $F_{\text{msn max}} = \mu_n N$ và cân bằng $P_x$: $mg\sin\alpha = \mu_n\, mg\cos\alpha$, nên hệ số ma sát nghỉ $\mu_n = \tan\alpha \approx 0{,}36$. Trượt đều thì ma sát trượt cân bằng $P_x$: $mg\sin\alpha = \mu\, mg\cos\alpha$, nên $\mu = \tan 17^\circ \approx 0{,}30$, khớp bảng đo bằng lực kế.</li>
+<li><strong>Quan sát:</strong> ghi $h$ lúc hộp bắt đầu trượt và $h$ lúc hộp trượt đều (xem video bên dưới); tính $\sin\alpha = h/L$ rồi suy ra $\alpha$. <details class="tl-details tl-more"><summary>Số đo (xem sau video)</summary>Bắt đầu trượt khi $h \approx 0{,}34$ m ($\alpha \approx 20^\circ$); trượt đều khi $h \approx 0{,}29$ m ($\alpha \approx 17^\circ$).</details></li>
+<li><strong>Rút ra:</strong> lúc sắp trượt, ma sát nghỉ đạt cực đại $F_{\text{msn max}} = \mu_n N$. Viết điều kiện cân bằng dọc ván để tìm $\mu_n$ theo $\alpha$. Trượt đều thì $\mu$ tính theo góc nào? Tính $\mu_n$, $\mu$ từ số đo rồi so với bảng lực kế.</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l10-luc-ma-sat-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-luc-ma-sat-03&quot;,&quot;ten&quot;:&quot;Nâng dần tấm ván&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-03-20261127.mp4&quot;,&quot;tong_giay&quot;:45.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Ma sát trượt nhỏ hơn ma sát nghỉ cực đại, nên hộp trượt đều được trên dốc thoải hơn dốc lúc nó bắt đầu trượt.&quot;,&quot;kiem&quot;:&quot;h lúc trượt đều so với lúc bắt đầu trượt?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Lúc hộp trượt đều, h so với lúc hộp bắt đầu trượt?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.6,&quot;chu&quot;:&quot;Ván dài 1,00 m, hộp gỗ, thước.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20,&quot;chu&quot;:&quot;Bắt đầu trượt: h 0,34 m; trượt đều: h 0,29 m.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:23.2,&quot;chu&quot;:&quot;Trượt đều cần dốc thoải hơn: ma sát trượt nhỏ hơn ma sát nghỉ cực đại.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35,&quot;chu&quot;:&quot;Dốc cao hơn 0,34 m thì hộp nhanh dần ra sao: chưa đo.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.4,&quot;cau_hoi&quot;:&quot;Nâng dần đầu ván tới lúc hộp bắt đầu trượt. Hạ bớt, búng nhẹ cho hộp trượt đều. Độ cao h lúc trượt đều so với lúc bắt đầu trượt?&quot;,&quot;chon&quot;:[&quot;A. Cao hơn&quot;,&quot;B. Bằng nhau&quot;,&quot;C. Thấp hơn&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Bắt đầu trượt ở h = 0,34 m, trượt đều ở h = 0,29 m: ma sát trượt nhỏ hơn ma sát nghỉ cực đại nên dốc thoải hơn đã đủ.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng h ở đoạn kế: so độ cao lúc bắt đầu trượt và lúc trượt đều.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:40.2,&quot;cau_hoi&quot;:&quot;Hộp 0,20 kg nằm yên trên ván dài 1,00 m có đầu cao 0,20 m; g = 9,8 m/s². Lực ma sát ván tác dụng lên hộp khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 0,39 N&quot;,&quot;B. 0,69 N&quot;,&quot;C. 1,96 N&quot;,&quot;D. 0 N&quot;],&quot;dung&quot;:0,&quot;giai_thich&quot;:[&quot;Hộp yên nên ma sát nghỉ cân bằng thành phần trọng lực dọc ván: mg·h/L = 0,20 · 9,8 · 0,20 ≈ 0,39 N.&quot;,&quot;0,69 N là ma sát nghỉ cực đại; hộp chưa trượt nên ma sát chỉ bằng thành phần trọng lực dọc ván, mg·h/L ≈ 0,39 N.&quot;,&quot;1,96 N là cả trọng lượng hộp. Chỉ phần dọc ván, mg·h/L ≈ 0,39 N, mới cần ma sát giữ lại.&quot;,&quot;Hộp yên vẫn có ma sát nghỉ: nó giữ hộp khỏi tụt xuống, bằng mg·h/L ≈ 0,39 N.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-03-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 47 giây</p>
+<p class="tl-video-ten">Nâng dần tấm ván</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-03-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-ma-sat-03-20261127.webp" controls preload="none" playsinline title="nâng dần tấm ván" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Độ cao h lúc hộp bắt đầu trượt và lúc trượt đều.</p>
+</div>
+
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p>⚠ Lực kéo chếch làm giảm $N$ bằng thành phần thẳng đứng $F\sin\alpha$, không phải $F\cos\alpha$ (nằm ngang).</p>
 <p><strong>Câu 2.</strong> Kéo vật $3$ kg trên sàn ngang bằng lực $20$ N chếch lên $30^\circ$. Lấy $g = 9{,}8\ \text{m/s}^2$. Áp lực của vật lên sàn là:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl63-q3" id="tl63-q3a"><label for="tl63-q3a" class="tl-opt tl-no">A. $29{,}4$ N</label>
@@ -1741,9 +2050,19 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h4>5. Ma sát lăn; ma sát có lợi và có hại</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Áp lực $N$ trong ba trường hợp?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Lấy $N$ theo phương vuông góc mặt tiếp xúc.</li>
+<li>Ngang: $N = mg$; kéo chếch lên góc $\alpha$: $N = mg - F\sin\alpha$; mặt nghiêng: $N = mg\cos\alpha$.</li>
+</ul>
+</details>
+</div>
 
-<p class="tl-claim">Lăn nhẹ hơn trượt; ma sát vừa có lợi vừa có hại.</p>
+<h4 data-tap="3.2">5. Ma sát lăn; ma sát có lợi và có hại</h4>
 
 <p><strong>🔑 Lăn nhẹ hơn trượt · lợi cũng có, hại cũng có</strong></p>
 
@@ -1773,23 +2092,22 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table>
 </div>
 
-<h3>III. Ba cái bẫy của bài này</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 So sánh ma sát nghỉ cực đại, ma sát trượt, ma sát lăn.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Ma sát lăn: vật lăn trên bề mặt, nhỏ hơn ma sát trượt rất nhiều.</li>
+<li>Nghỉ cực đại ≥ trượt ≫ lăn (đẩy cho "bật" khó hơn giữ cho trượt); ma sát có lợi và có hại.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.1">III. Ba cái bẫy của bài này</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: ma sát lúc nào cũng bằng $\mu N$</h4>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Ma sát nghỉ</th><th>Ma sát trượt</th></tr>
-</thead>
-<tbody>
-<tr><td>Vật đứng yên</td><td>Vật đang trượt</td></tr>
-<tr><td>Bằng lực gây xu hướng trượt</td><td>$F = \mu N$, không đổi theo lực kéo nếu $N$ giữ nguyên</td></tr>
-<tr><td>Từ 0 đến $F_{\text{msn max}}$</td><td>Thường nhỏ hơn $F_{\text{msn max}}$</td></tr>
-</tbody>
-</table>
-</div>
 
 <p><strong>🔑 Nghỉ (đứng yên): dùng cân bằng lực, không dùng $\mu N$</strong></p>
 
@@ -1814,18 +2132,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: áp lực luôn bằng $mg$</h4>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Tình huống</th><th>Áp lực $N$</th></tr>
-</thead>
-<tbody>
-<tr><td>Mặt ngang, kéo ngang</td><td>$mg$</td></tr>
-<tr><td>Mặt ngang, kéo chếch lên</td><td>$mg - F\sin\alpha$</td></tr>
-<tr><td>Mặt nghiêng góc $\alpha$</td><td>$mg\cos\alpha$</td></tr>
-</tbody>
-</table>
-</div>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -1848,18 +2154,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <figure class="fig" data-tl="1"><svg viewBox="0 0 440 240" role="img" aria-label="Người bước đi: chân sau đẩy mặt đất ra sau, mặt đất tác dụng lên chân lực ma sát nghỉ hướng tới trước"><line x1="20.0" y1="190.0" x2="420.0" y2="190.0" stroke="currentColor" stroke-width="2" opacity="0.6"/><rect x="20" y="190" width="400" height="8" fill="rgba(148,163,184,.18)"/><circle cx="220" cy="50" r="14" fill="none" stroke="currentColor" stroke-width="2.6"/><line x1="214.0" y1="110.0" x2="218.0" y2="68.0" stroke="currentColor" stroke-width="2.8" opacity="1"/><polyline points="214,110 196,148 170,180" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="214,110 236,146 254,180" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="218,76 234,98 246,114" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><polyline points="218,76 202,98 190,114" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><line x1="160.0" y1="187.0" x2="184.0" y2="187.0" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="250.0" y1="185.0" x2="274.0" y2="187.0" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="182.0" y1="178.0" x2="246.0" y2="178.0" stroke="#f87171" stroke-width="2.8"/><path d="M236.0,172.2 L246.0,178.0 L236.0,183.8" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="184.0" y1="206.0" x2="120.0" y2="206.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M130.0,211.8 L120.0,206.0 L130.0,200.2" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="300.0" y1="60.0" x2="380.0" y2="60.0" stroke="#34d399" stroke-width="2.8"/><path d="M370.0,54.2 L380.0,60.0 L370.0,65.8" fill="none" stroke="#34d399" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="340.0" y="46.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">hướng đi</text><text x="216.0" y="162.0" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">F<tspan baseline-shift="sub" font-size="14">msn</tspan></text><text x="40.0" y="228.0" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">chân đẩy đất lùi</text></svg><figcaption>Hình 4. Chân sau có xu hướng trượt ra sau nên đất tác dụng lên chân ma sát nghỉ $F_{\text{msn}}$ hướng tới trước (đỏ), cùng chiều em đi. Mũi xanh dương là lực chân đẩy đất (đặt lên mặt đất).</figcaption></figure>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Hiểu sai</th><th>Hiểu đúng</th></tr>
-</thead>
-<tbody>
-<tr><td>Ngược chiều vật chạy</td><td>Ngược chiều mặt tiếp xúc trượt (hoặc muốn trượt)</td></tr>
-<tr><td>Ma sát chỉ có hại</td><td>Không có ma sát nghỉ thì không đi bộ được</td></tr>
-</tbody>
-</table>
-</div>
-
 <p><strong>🔑 Chân đẩy đất lùi · đất đẩy chân tới</strong></p>
 </div>
 
@@ -1876,37 +2170,17 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>IV. Trả bài</h3>
+<h3 data-tap="3.3">IV. Trả bài</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
 <details class="tl-details tl-more">
-<summary>1. Ma sát nghỉ xuất hiện khi nào, chiều và độ lớn thế nào?</summary>
-<p>Có ngoại lực, vật chưa trượt<br>Ngược xu hướng trượt<br><strong>Bằng lực gây xu hướng trượt</strong><br>Tối đa $F_{\text{msn max}}$.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>2. Viết công thức ma sát trượt, nói tên và đơn vị từng ký hiệu.</summary>
-<p>$F_{\text{mst}} = \mu N$<br>$\mu$: hệ số ma sát trượt, không đơn vị<br>$N$: áp lực (N).</p>
-</details>
-<details class="tl-details tl-more">
-<summary>3. Ma sát trượt phụ thuộc và không phụ thuộc vào gì?</summary>
-<p>Phụ thuộc: vật liệu, tình trạng mặt, áp lực.<br>Không phụ thuộc: diện tích tiếp xúc, tốc độ.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>4. Áp lực $N$ trong ba trường hợp?</summary>
-<p>Ngang: $mg$<br>Kéo chếch lên góc $\alpha$ so với phương ngang: $mg - F\sin\alpha$<br>Mặt nghiêng góc $\alpha$: $mg\cos\alpha$.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>5. So sánh ma sát nghỉ cực đại, ma sát trượt, ma sát lăn.</summary>
-<p><strong>Nghỉ – Trượt – Lăn.</strong> Nghỉ: bằng lực gây xu hướng trượt, tối đa $F_{\text{msn max}}$. Trượt: $\mu N$. Lăn: nhẹ nhất. Ma sát nghỉ cực đại ≥ ma sát trượt (thường hơn một chút) ≫ ma sát lăn. Vì vậy đẩy cho "bật" khó hơn giữ cho trượt; bánh xe nhẹ hơn kéo lê.</p>
-</details>
-<details class="tl-details tl-more">
-<summary>6. Ma sát luôn ngược chiều chuyển động của vật — đúng hay sai?</summary>
+<summary>1. Ma sát luôn ngược chiều chuyển động của vật — đúng hay sai?</summary>
 <p>Sai. Ngược chiều <strong>trượt tương đối</strong> của mặt tiếp xúc. Ví dụ: ma sát nghỉ đẩy bàn chân tới trước khi đi.</p>
 </details>
 </div>
 
-<h3>V. Bài toán mẫu</h3>
+<h3 data-tap="4.3">V. Bài toán mẫu</h3>
 
 <div class="tl-box tl-note">
 <p class="tl-label">📝 Đề bài</p>
@@ -1928,32 +2202,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem lời giải</summary>
-<ol class="tl-steps">
-<li><strong>Vẽ lực, chọn trục:</strong> $\vec P$, $\vec N$, $\vec F_{\text{ms}}$ (Hình 3). Trục $Ox$ dọc mặt trượt hướng xuống, $Oy$ vuông góc mặt trượt.</li>
-<li><strong>Chiếu lên $Oy$:</strong> $N - mg\cos\alpha = 0 \Rightarrow N = mg\cos\alpha$.</li>
-<li><strong>Chiếu lên $Ox$:</strong> ma sát trượt $F_{\text{ms}} = \mu N = \mu mg\cos\alpha$ hướng lên dốc, ngược chiều $Ox$, nên mang dấu trừ:<br>$mg\sin\alpha - \mu mg\cos\alpha = ma$, nên $m$ triệt tiêu:
-$$a = g(\sin\alpha - \mu\cos\alpha)$$
-Với $\mu\cos\alpha = 0{,}20 \cdot 0{,}866 \approx 0{,}173$:
-$$a \approx 9{,}8\,(0{,}5 - 0{,}173) \approx 3{,}2\ \text{m/s}^2$$</li>
-<li><strong>Tốc độ chân cầu trượt:</strong> $v^2 - v_0^2 = 2as$ với $v_0 = 0$<br>$v = \sqrt{2as} = \sqrt{2 \cdot 3{,}2 \cdot 2{,}0} \approx 3{,}6$ m/s.</li>
-<li><strong>Kiểm tra:</strong> muốn bắt đầu trượt cần $\tan\alpha \gt \mu_n$; ở đây $\tan 30^\circ \approx 0{,}58$ lớn hơn nhiều so với $\mu = 0{,}20$ (mà $\mu_n$ thường chỉ lớn hơn $\mu$ một chút) nên bạn nhỏ chắc chắn trượt được.<br>$a$ nhỏ hơn $g\sin\alpha = 4{,}9\ \text{m/s}^2$ (cầu trượt không ma sát) — hợp lí.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu</p>
-<p>Cùng đề, nhưng cầu trượt cũ bị nhám nên $\mu = 0{,}40$.</p>
-<ol class="tl-steps">
-<li>$N = mg\cos 30^\circ$, phương trình trên $Ox$ như cũ.</li>
-<li><strong>Bước 2 (em điền):</strong> $a = \;?$</li>
-<li><strong>Bước 3 (em điền):</strong> $v = \;?$</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Xem bước 2–3</summary>
-<p>$a = 9{,}8\,(0{,}5 - 0{,}40 \cdot 0{,}866) \approx 1{,}5\ \text{m/s}^2$<br>$v = \sqrt{2as} \approx 2{,}45$ m/s (thế $a$ chưa làm tròn, $a \approx 1{,}505$).</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Vẽ ba lực tác dụng lên bạn nhỏ, chọn trục dọc mặt trượt hướng xuống, rồi tìm áp lực $N$ từ phương vuông góc mặt trượt trước khi viết định luật II Newton theo trục dọc.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<ul>
+<li>$a \approx 3{,}2\ \text{m/s}^2$</li>
+<li>$v \approx 3{,}6$ m/s</li>
+</ul>
+<p><strong>Tự kiểm:</strong></p>
+<ul>
+<li>$a$ phải nhỏ hơn $g\sin\alpha = 4{,}9\ \text{m/s}^2$ (cầu trượt không ma sát).</li>
+<li>$\tan 30^\circ \approx 0{,}58$ lớn hơn nhiều $\mu = 0{,}20$ nên bạn nhỏ chắc chắn trượt được.</li>
+</ul>
+</details>
+<p>Sai hoặc bí ở câu nào → <a href="#muc=bai-tap-mau&amp;dang=4">xem giải từng bước cùng kiểu ở Bài mẫu · Dạng 4</a>.</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1966,7 +2234,6 @@ $$a \approx 9{,}8\,(0{,}5 - 0{,}173) \approx 3{,}2\ \text{m/s}^2$$</li>
 <label><input type="radio" name="tl63-q7-conf" value="khong"> Không chắc</label></p>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p>⚠ Vật đang trượt: lấy lực đẩy trừ ma sát trượt, rồi mới chia cho $m$.</p>
 <p><strong>Câu 6.</strong> Đẩy thùng $55$ kg <strong>đang trượt</strong> trên sàn ngang bằng lực ngang $220$ N; $\mu = 0{,}35$; $g = 9{,}8\ \text{m/s}^2$. Gia tốc của thùng khoảng:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl63-q7" id="tl63-q7a"><label for="tl63-q7a" class="tl-opt tl-ok">A. $0{,}57\ \text{m/s}^2$</label>
@@ -1978,7 +2245,7 @@ $$a \approx 9{,}8\,(0{,}5 - 0{,}173) \approx 3{,}2\ \text{m/s}^2$$</li>
 </div>
 </div>
 
-<h3>VI. Đời sống và tổng kết</h3>
+<h3 data-tap="5.2-4">VI. Đời sống và tổng kết</h3>
 
 <details class="tl-details tl-more">
 <summary>🚗 Bấm xem: ba nơi đang dùng bài này</summary>
@@ -2003,20 +2270,11 @@ $$a \approx 9{,}8\,(0{,}5 - 0{,}173) \approx 3{,}2\ \text{m/s}^2$$</li>
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li>Đứng yên → <strong>ma sát nghỉ</strong> = lực gây xu hướng trượt.</li>
-<li>Đang trượt → $F = \mu N$; $\mu$ không đơn vị.</li>
-<li>Không phụ thuộc diện tích, tốc độ.</li>
-<li>$N$: ngang $mg$<br>kéo chếch góc $\alpha$ với phương ngang: $mg - F\sin\alpha$<br>dốc nghiêng góc $\alpha$: $mg\cos\alpha$.</li>
-<li><strong>Nghỉ – Trượt – Lăn:</strong> nghỉ cực đại ≥ trượt (hơn chút) ≫ lăn.</li>
-<li>Ngược chiều <strong>trượt tương đối</strong>, có lúc giúp vật đi.</li>
-<li>Đọc đề: "đứng yên", "trượt đều", "khoá bánh" quyết định dùng loại ma sát nào.</li>
-<li><strong>4 hình = cả bài:</strong> đồ thị ma sát theo lực kéo, kéo chếch, dốc nghiêng, bàn chân đạp đất khi đi.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·3, 2·4, 3·2</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>
