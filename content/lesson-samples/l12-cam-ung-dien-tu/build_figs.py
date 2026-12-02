@@ -30,8 +30,8 @@ fig2 = ('<figure class="fig" data-tl="1" data-exp="tn-l12-camungdt-01"><img src=
 
 # ---- Hình 3: ảnh OpenStax Hình 23.7 (phần a, cắt bỏ tay phải RHR-2), đợt 2
 fig3 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-cam-ung-dien-tu/hinh-lenz-nam-cham-tien-lai.webp" '
-        'alt="Cực Bắc của thanh nam châm tiến lại cuộn dây; từ trường cảm ứng của cuộn hướng ngược lại, đẩy ra" loading="lazy" width="700" height="215">'
-        '<figcaption>Hình 3. Từ thông tăng: cuộn dây sinh từ trường ngược, <em>đẩy</em> nam châm ra.<br>'
+        'alt="Cực Bắc của thanh nam châm tiến lại cuộn dây; từ trường của nam châm và của cuộn dây" loading="lazy" width="700" height="215">'
+        '<figcaption>Hình 3. Nam châm tiến lại: từ thông qua cuộn dây tăng.<br>'
         'B<sub>mag</sub>, B<sub>coil</sub> = từ trường nam châm, cuộn dây<br>'
         + OSX.format(n="23.7 (phần a)") + '</figcaption></figure>')
 

@@ -121,8 +121,8 @@ fig2 = wrap("0 0 440 316", "Hai cách làm biến đổi nội năng: nén khí 
 # ======================================================= Hình 3: ảnh OpenStax College Physics 2e, Hình 14.4 (đợt 2, 27/10/2026)
 fig3 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-noi-nang-dl1/hinh-nhiet-luong-3-yeu-to.webp" '
         'alt="Ba cặp hình trụ nhận nhiệt: (a) nhiệt gấp đôi thì độ tăng nhiệt độ gấp đôi, (b) khối lượng gấp đôi thì cần nhiệt gấp đôi, '
-        '(c) cùng khối lượng và cùng độ tăng nhiệt độ, nước cần nhiệt gấp 10,8 lần đồng" loading="lazy" width="708" height="858">'
-        '<figcaption>Hình 3. Q tăng theo (a) độ tăng nhiệt độ, (b) khối lượng, (c) chất: nước cần nhiệt gấp 10,8 lần đồng.'
+        '(c) cùng khối lượng và cùng độ tăng nhiệt độ, nước cần nhiệt gấp khoảng 11 lần đồng" loading="lazy" width="708" height="858">'
+        '<figcaption>Hình 3. Q tăng theo (a) độ tăng nhiệt độ, (b) khối lượng, (c) chất: nước cần nhiệt gấp khoảng 11 lần đồng.'
         '<details class="tl-details tl-more"><summary>Nhãn tiếng Anh</summary>'
         'Q = nhiệt lượng · m = khối lượng · ΔT = độ tăng nhiệt độ · Cu = đồng · water = nước.</details>'
         '<small>Hình: OpenStax College Physics 2e, Hình 14.4, CC BY‑NC‑SA 4.0</small>'
