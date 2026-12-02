@@ -84,6 +84,8 @@ p{margin:0}
 /* lưới cả tuần */
 .grid-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
 table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+table.rule{min-width:0;font-size:.95rem}
+table.rule td.t{white-space:normal}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 tr:last-child td{border-bottom:0}
 th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -105,6 +107,19 @@ td.daycell{font-weight:600;white-space:nowrap}
     <h1>Lịch học Vật lí dự kiến</h1>
     <p class="muted">Mỗi lớp học 2 buổi một tuần, mỗi buổi 2 giờ. Buổi giữa tuần (thứ 2 – thứ 6) học bài mới với giáo viên. Buổi cuối tuần (thứ 7, chủ nhật) học với trợ giảng: trả bài, sửa bài tập về nhà, phụ đạo. Thời gian áp dụng sẽ được thông báo.</p>
   </header>
+
+  <section aria-labelledby="h-rule" style="display:grid;gap:10px">
+    <h2 id="h-rule">Giờ học dễ nhớ</h2>
+    <div class="grid-wrap">
+      <table class="rule">
+        <thead><tr><th></th><th>Lớp 10, 11</th><th>Lớp 12</th></tr></thead>
+        <tbody>
+          <tr><td class="daycell">Giữa tuần</td><td class="t"><b>17:30 – 19:30</b></td><td class="t"><b>19:30 – 21:30</b></td></tr>
+          <tr><td class="daycell">Cuối tuần</td><td class="t">Buổi sáng<br><b>08:00 – 10:00</b> hoặc <b>10:00 – 12:00</b></td><td class="t">Buổi chiều<br><b>14:00 – 16:00</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
 
   <section class="pick" aria-labelledby="h-pick">
     <h2 id="h-pick">Chọn lớp</h2>
@@ -193,11 +208,11 @@ td.daycell{font-weight:600;white-space:nowrap}
 
 <script>
 const CLASSES=[
-  {id:"10l3",name:"10L3",gv:["Thứ 3","18:00 – 20:00"],tg:["Thứ 7","16:00 – 18:00"]},
+  {id:"10l3",name:"10L3",gv:["Thứ 3","17:30 – 19:30"],tg:["Thứ 7","10:00 – 12:00"]},
   {id:"10l4",name:"10L4",gv:["Thứ 4","17:30 – 19:30"],tg:["Chủ nhật","08:00 – 10:00"],
    note:"Lớp 10L4 chuyển buổi học chính từ sáng chủ nhật sang tối thứ 4. Buổi sáng chủ nhật vẫn giữ, học với trợ giảng."},
-  {id:"11l4",name:"11L4",gv:["Thứ 2","18:00 – 20:00"],tg:["Thứ 7","08:00 – 10:00"]},
-  {id:"11l5",name:"11L5",gv:["Thứ 6","18:00 – 20:00"],tg:["Chủ nhật","16:00 – 18:00"]},
+  {id:"11l4",name:"11L4",gv:["Thứ 2","17:30 – 19:30"],tg:["Thứ 7","08:00 – 10:00"]},
+  {id:"11l5",name:"11L5",gv:["Thứ 6","17:30 – 19:30"],tg:["Chủ nhật","10:00 – 12:00"]},
   {id:"12l1-t4",name:"12L1 · nhóm thứ 4",gv:["Thứ 4","19:30 – 21:30"],tg:["Thứ 7","14:00 – 16:00"],
    note:"Học sinh 12L1 nhóm thứ 4 học buổi trợ giảng chiều thứ 7 (giờ cũ của buổi thứ 7)."},
   {id:"12l1-t5",name:"12L1 · nhóm thứ 5",gv:["Thứ 5","19:30 – 21:30"],tg:["Chủ nhật","14:00 – 16:00"],

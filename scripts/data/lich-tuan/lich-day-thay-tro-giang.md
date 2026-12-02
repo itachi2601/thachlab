@@ -7,35 +7,31 @@ Nguyên tắc (thầy giao 02/12/2026):
 
 Lớp và giờ hiện tại lấy từ `thpt_course_schedules` (lịch tuần 07/12/2026).
 
-## Khớp giờ với lớp của giáo viên khác (giả định, chưa có TKB trung tâm)
+## Quy tắc giờ dễ nhớ (thầy chốt 02/12/2026: không lệch 30′ lên xuống, ưu tiên tan 19:30)
 
-Chưa có thời khoá biểu của giáo viên khác (thachlab chỉ có 8 khoá của thầy). Thầy chọn xếp theo khung ca thường gặp ở trung tâm TP.HCM — **giả định, cần đối chiếu khi có TKB thật**:
+Chỉ 4 mốc giờ, đều tròn giờ hoặc 17:30/19:30:
 
-| | Ca 1 | Ca 2 |
+| | Lớp 10, 11 | Lớp 12 |
 |---|---|---|
-| Tối T2–T6 | 17:30–19:30 | 19:30–21:30 |
-| Sáng T7–CN | 08:00–10:00 | 10:00–12:00 |
-| Chiều T7–CN | 14:00–16:00 | 16:00–18:00 |
+| **Giữa tuần** (giáo viên) | **17:30 – 19:30** | **19:30 – 21:30** |
+| **Cuối tuần** (trợ giảng) | **Sáng**: 08:00 – 10:00 hoặc 10:00 – 12:00 | **Chiều 14:00 – 16:00** |
 
-HS THPT tan trường khoảng 16:30–17:15. Cách xếp:
-- **Lớp 10/11 tối trong tuần: 18:00–20:00.** Giữ giờ vào các em đã quen (kịp ăn tối sau giờ tan trường); tan 20:00, sớm hơn 1h15′ so với hiện tại, tránh giờ tan ca 2 (21:00–21:30) đông xe đón.
-- **12L1: giữ 19:30–21:30** (ca 2). HS 12 thường học ca 1 môn khác (Toán, Hoá, Anh) rồi sang thẳng.
-- **10L4: 17:30–19:30** (ca 1, bỏ giờ 17:15 vì sớm hơn giờ tan trường + đi lại).
-- **Cuối tuần: mọi buổi trợ giảng đúng mốc ca chẵn** (08:00, 14:00, 16:00) để HS nối được ca trước/sau của giáo viên khác. Hai buổi chiều liền nhau (14:00–16:00 rồi 16:00–18:00) là hai lớp khác nhau nên không HS nào học liền 4 giờ.
-- Nếu lớp khác học ở **địa điểm khác** (không chung trung tâm), cần ≥15′ đi lại → chỉ áp khi có TKB thật.
+- Lớp 10, 11 tan 19:30 (sớm hơn hiện tại 1h45′).
+- 12L1 không xuống 17:30 được: T4 đã có 10L4 lúc 17:30, mà 6 buổi chỉ có 5 tối nên phải có một tối hai ca. Giữ cả hai nhóm 12L1 ở 19:30 (giờ các em đang học) để quy tắc "lớp 12 tối 19:30" không bị lệch giữa hai nhóm.
+- Giờ ca theo khung thường gặp ở trung tâm TP.HCM (giả định, chưa có TKB giáo viên khác). HS tan trường ~17:00–17:15 tới 17:30 hơi sát — hỏi các em khi gửi lịch.
 
 ## Buổi của thầy (T2–T6)
 
 | Thứ | Giờ | Lớp | Hiện tại |
 |---|---|---|---|
-| Thứ 2 | 18:00–20:00 | 11L4 | T2 18:00–21:15 |
-| Thứ 3 | 18:00–20:00 | 10L3 | T3 18:00–21:15 |
-| Thứ 4 | 17:30–19:30 | **10L4** ⚠ | CN 08:00–11:15 → chuyển vào giữa tuần (ca 1 chuẩn) |
-| Thứ 4 | 19:30–21:30 | 12L1 nhóm A4 | giữ nguyên |
-| Thứ 5 | 19:30–21:30 | 12L1 nhóm A5 | giữ nguyên |
-| Thứ 6 | 18:00–20:00 | 11L5 | T6 18:00–21:15 |
+| Thứ 2 | 17:30–19:30 | 11L4 | T2 18:00–21:15 |
+| Thứ 3 | 17:30–19:30 | 10L3 | T3 18:00–21:15 |
+| Thứ 4 | 17:30–19:30 | **10L4** ⚠ | CN 08:00–11:15 → chuyển vào giữa tuần |
+| Thứ 4 | 19:30–21:30 | 12L1 nhóm thứ 4 (A4) | giữ nguyên |
+| Thứ 5 | 19:30–21:30 | 12L1 nhóm thứ 5 (A5) | giữ nguyên |
+| Thứ 6 | 17:30–19:30 | 11L5 | T6 18:00–21:15 |
 
-Thầy: 6 buổi · 12 giờ/tuần (hiện 4 × 3h15′ + 2 × 2h = 17 giờ, chưa kể B7/B8). Không trùng TKB Cao Thắng (dạy sáng T3, T5, T6).
+Thầy: 6 buổi · 12 giờ/tuần (hiện 4 × 3h15′ + 2 × 2h = 17 giờ, chưa kể B7/B8). Không trùng TKB Cao Thắng (dạy sáng T3, T5, T6). T4 dạy liền 17:30–21:30.
 
 ### Khung 120′ một buổi của thầy
 | Phút | Việc |
@@ -52,13 +48,13 @@ Lớp 10/11 trước đây có 135′ cho bài mới, nay còn 120′ → bài d
 | Thứ | Giờ | Lớp | Buổi thầy trước đó | Cách |
 |---|---|---|---|---|
 | Thứ 7 | 08:00–10:00 | 11L4 | T2 | 5 ngày |
-| Thứ 7 | 14:00–16:00 | 12L1 nhóm A4 (thay B7) | T4 | 3 ngày |
-| Thứ 7 | 16:00–18:00 | 10L3 | T3 | 4 ngày |
+| Thứ 7 | 10:00–12:00 | 10L3 | T3 | 4 ngày |
+| Thứ 7 | 14:00–16:00 | 12L1 nhóm thứ 4 (thay B7) | T4 | 3 ngày |
 | Chủ nhật | 08:00–10:00 | 10L4 | T4 | 4 ngày |
-| Chủ nhật | 14:00–16:00 | 12L1 nhóm A5 (thay B8) | T5 | 3 ngày |
-| Chủ nhật | 16:00–18:00 | 11L5 | T6 | 2 ngày |
+| Chủ nhật | 10:00–12:00 | 11L5 | T6 | 2 ngày |
+| Chủ nhật | 14:00–16:00 | 12L1 nhóm thứ 5 (thay B8) | T5 | 3 ngày |
 
-Trợ giảng: 6 buổi · 12 giờ/tuần. Một trợ giảng làm được hết (không buổi nào trùng; chiều T7/CN dạy liền 14:00–18:00, nghỉ 5′ giữa hai lớp); có hai người thì chia mỗi người một ngày. 10L4 và 12L1 giữ khung giờ cuối tuần HS đang học; 11L5 xếp CN chiều cho kịp 2 ngày làm BTVN.
+Trợ giảng: 6 buổi · 12 giờ/tuần, mỗi ngày giống nhau 08:00–12:00 + 14:00–16:00 (nghỉ 5′ giữa hai lớp sáng). Một người làm được hết; hai người thì chia mỗi người một ngày. 10L4 và 12L1 giữ khung giờ cuối tuần các em đang học.
 
 ### Khung 120′ một buổi của trợ giảng
 | Phút | Việc | Gắn quy chế trợ giảng |
@@ -72,8 +68,8 @@ Phiếu buổi trợ giảng ghi "Nội dung đã dạy" theo bài thầy dạy 
 
 ## Cần thầy chốt
 
-1. **10L4** chuyển từ CN sáng sang T4 17:30–19:30 (ca 1, liền trước 12L1, thầy dạy 4 giờ tối T4). Nếu HS 10L4 không kịp 17:30: phương án khác T5 17:30–19:30.
+1. **10L4** chuyển từ CN sáng sang T4 17:30–19:30 (thầy dạy 4 giờ tối T4).
 2. **12L1**: hiểu nhóm A4 học tiếp B7, nhóm A5 học tiếp B8 — đúng không? B7/B8 hiện là buổi ôn thi HK1 của thầy; theo lịch mới thành buổi trợ giảng.
-3. HS 10L3, 11L4, 11L5 hiện chỉ học tối trong tuần — cần hỏi các em có đi được cuối tuần không.
-4. Có TKB trung tâm (ảnh/bảng) thì gửi để đối chiếu lại các mốc giả định ở trên.
+3. HS 10L3, 11L4, 11L5 hiện chỉ học tối trong tuần — cần hỏi các em có đi được sáng cuối tuần không, và tới kịp 17:30 không.
+4. Có TKB trung tâm (ảnh/bảng) thì gửi để đối chiếu lại các mốc giả định.
 5. Mấy trợ giảng nhận các buổi này, và áp lịch mới từ tuần nào (gợi ý: sau thi HK1).
