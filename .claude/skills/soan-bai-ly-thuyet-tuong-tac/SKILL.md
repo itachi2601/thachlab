@@ -218,3 +218,6 @@ một bước phía trên sai/thiếu thì sửa luôn bước đó trong SKILL.
 - 2026-12-02 · Chú thích Hình 2 ghi "N = 19,4 N" — đúng đáp án Câu 2 (hình vẽ theo số liệu quiz) → chú thích hình không ghi số kết quả của bất kỳ quiz nào; soát caption khi hình dùng chung số với quiz.
 - 2026-12-02 · Cắt bảng trong Bẫy để gọn làm Bẫy 2 chỉ còn tiêu đề (kiem-code bắt) → mỗi hộp Bẫy tối thiểu giữ một dòng 🔑 nói ý đúng; cắt xong grep hộp rỗng (`</h4>\s*</div>`).
 - 2026-12-02 · `build_tren_lop.py` chọn hình theo thứ tự SVG (`svgs[n-1]`, assert đếm) gãy khi theory.html thêm SVG → chọn theo viewBox. Tràn 4 màn (m3d, m5a–c) có sẵn từ bản trước, chờ Đ6.2.
+- 2026-12-02 · L12 Bài 14 Hạt nhân: Hình 2 tính sẵn Cu-65 → 36 neutron ngay trước Câu 1 (hỏi đúng Cu-65), thí dụ Al-27 trong thân bài trùng bài toán mẫu a) → ví dụ trong hình/thân bài phải dùng hạt khác mọi quiz và bài mẫu; grep số liệu quiz trong build_figs.py trước khi đăng.
+- 2026-12-02 · Bỏ ô hỏi-đáp Chốt mục, 🎯 "Thomson và Rutherford khác nhau ở đâu?" mà ô Tập 2·2 chỉ ghi Rutherford (kiem-code bắt) → câu 🎯 phải trả lời được bằng chính các dòng ô Tập; sửa câu hỏi, không sửa dòng Tập (đã in giấy).
+- 2026-12-02 · `build_preview.py` dựng lại chỉ ra sec-0.html (bài không còn tách mục), ảnh sec-1..6 cũ vẫn nằm đó và bị gửi soát nhầm → xoá ảnh/HTML mục cũ trước khi chụp lại.
