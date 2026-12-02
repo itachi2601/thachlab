@@ -1,11 +1,11 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Định nghĩa <strong>điện trở</strong> $R = U/I$, đơn vị ôm; đổi đúng kΩ, mA.</li>
-<li>Phát biểu <strong>định luật Ohm</strong>; đọc <strong>đường đặc trưng vôn – ampe</strong>.</li>
-<li>Giải thích vì sao kim loại có điện trở; nóng thì $R$ tăng, điện trở nhiệt NTC thì giảm.</li>
+<li>Tính <strong>điện trở</strong>, dùng <strong>định luật Ohm</strong>.</li>
+<li>Đọc <strong>đường đặc trưng vôn – ampe</strong>.</li>
+<li>Giải thích $R$ đổi theo nhiệt độ.</li>
 </ul>
-<p>Cuối bài em tự trả lời được <strong>6 câu ở các ô Chốt mục và mục Trả bài</strong>. Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~39 phút · 8 câu tự kiểm tra.</p>
+<p>Cuối bài em tự trả lời được <strong>6 câu ở các ô Chốt mục và mục Trả bài</strong>. Đọc ~15 phút · học kỹ (làm câu, mở ô, xem clip) ~36 phút · 8 câu tự kiểm tra.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: bóng đèn hay "chết" đúng lúc bật</h3>
@@ -30,10 +30,9 @@
 <h3 data-tap="1.4">II. Kiến thức: điện trở, định luật Ohm, nhiệt độ</h3>
 
 <h4 data-tap="1.4-5">1. Điện trở là gì</h4>
-<p class="tl-claim">R bằng U chia I, đơn vị ôm.</p>
 <p><strong>🔑 R bằng U chia I · đơn vị ôm (Ω)</strong></p>
 
-<p>Cùng đặt 12 V vào hai sợi dây: dây A cho dòng 2 A, dây B chỉ 0,5 A. Dây B "cản" mạnh hơn; đại lượng đo mức cản đó là <strong>điện trở</strong>.</p>
+<p>Cùng 12 V: dây A cho 2 A, dây B chỉ 0,5 A. Mức "cản" dòng của vật dẫn là <strong>điện trở</strong>.</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Điện trở</p>
@@ -47,15 +46,13 @@
 </div>
 
 <ul>
-<li>Dây A: $R = 12/2 = 6\ \Omega$; dây B: $24\ \Omega$, cản gấp 4 lần.</li>
-<li>Bội số: $1\ \text{k}\Omega = 1000\ \Omega$; $1\ \text{M}\Omega = 10^{6}\ \Omega$</li>
-<li>Ước số của ampe: $1\ \text{mA} = 10^{-3}\ \text{A} = 0{,}001$ A.</li>
+<li>Dây A: $6\ \Omega$; dây B: $24\ \Omega$, cản gấp 4 lần.</li>
+<li>$1\ \text{k}\Omega = 10^{3}\ \Omega$; $1\ \text{M}\Omega = 10^{6}\ \Omega$; $1\ \text{mA} = 10^{-3}$ A.</li>
 </ul>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p>Điện trở 2,2 kΩ mắc vào hiệu điện thế 11 V. Dòng điện qua nó là:</p>
-<p>⚠ Bẫy hay gặp: thế thẳng số kΩ vào $I = U/R$, quên đổi ra Ω.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl42-q2" id="tl42-q2a"><label for="tl42-q2a" class="tl-opt tl-no">A. 5 A</label>
 <input type="radio" name="tl42-q2" id="tl42-q2b"><label for="tl42-q2b" class="tl-opt tl-ok">B. 5 mA</label>
@@ -68,11 +65,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Điện trở là gì? Công thức, đơn vị?</summary>
-<p>Mức cản dòng của vật dẫn<br>$R = U/I$<br>$U$ (V), $I$ (A), $R$ (Ω)<br>$1\ \text{k}\Omega = 10^3\ \Omega$, $1\ \text{M}\Omega = 10^6\ \Omega$<br>$1\ \text{mA} = 10^{-3}$ A</p>
-</details>
+<p class="tl-chot-h">🎯 Điện trở là gì? Công thức, đơn vị?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 1·4 · đối chiếu 2 dòng</summary>
 <ul>
@@ -90,11 +83,14 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-dien-tro-ohm-01">
 <p class="tl-label">🔬 Thí nghiệm đo: U và I của điện trở 10 Ω</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> mắc điện trở công suất 10 Ω (loại chịu dòng lớn, ít nóng nên $R$ gần như không đổi) vào nguồn điều chỉnh được; ampe kế nối tiếp (±0,01 A), vôn kế song song (±0,1 V). Tăng $U$ từ 1,0 V tới 5,0 V từng 1,0 V, ghi $I$ (5 lần đo).</li>
 <li><strong>Quan sát:</strong> đọc số chỉ hai đồng hồ ở mỗi mốc $U$, tính $U/I$ từng hàng rồi so các hàng với nhau.</li>
 <li><strong>Rút ra:</strong> vẽ $I$ theo $U$ từ bảng, nhận xét hình dạng đường và tỉ số $U/I$.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l11-dien-tro-ohm-01-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-dien-tro-ohm-01&quot;,&quot;ten&quot;:&quot;Đo U và I của điện trở 10 Ω&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-01-20261127.mp4&quot;,&quot;tong_giay&quot;:48,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Với một điện trở, U/I không đổi và đồ thị I theo U là đường thẳng qua gốc.&quot;,&quot;kiem&quot;:&quot;Tăng U thì tỉ số U/I đổi ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Ở 1,0 V: U/I = 10 Ω. Tăng dần U lên 5,0 V. Tỉ số U/I sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.7,&quot;chu&quot;:&quot;Nguồn chỉnh được, điện trở 10 Ω, ampe kế, vôn kế.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19.8,&quot;chu&quot;:&quot;U/I = 10 Ω ở cả 5 hàng; năm điểm thẳng hàng.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.1,&quot;chu&quot;:&quot;I tỉ lệ thuận với U (khi R không đổi); đồ thị I–U là đường thẳng qua gốc.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.7,&quot;chu&quot;:&quot;Thay bằng bóng đèn, đường I–U còn thẳng không?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.9,&quot;cau_hoi&quot;:&quot;Ở 1,0 V: U/I = 10 Ω. Tăng dần U lên 5,0 V. Tỉ số U/I sẽ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Tăng dần theo U&quot;,&quot;B. Giảm dần theo U&quot;,&quot;C. Vẫn là 10 Ω, không đổi&quot;,&quot;D. Lúc tăng lúc giảm, không theo quy luật&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;U/I ở cả 5 hàng đều là 10 Ω: U gấp mấy lần thì I gấp bấy nhiêu lần.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng kết quả: chia U cho I ở từng hàng rồi so các hàng với nhau.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:40.3,&quot;cau_hoi&quot;:&quot;Thay bằng một điện trở 40 Ω và chỉnh nguồn để vôn kế chỉ 6,0 V. Ampe kế chỉ bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 0,60 A&quot;,&quot;B. 0,15 A&quot;,&quot;C. 6,7 A&quot;,&quot;D. 0,125 A&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;0,60 A là 6,0 V chia cho 10 Ω của điện trở cũ. Điện trở đã đổi thành 40 Ω, cản dòng mạnh hơn nên I nhỏ hơn.&quot;,&quot;R không đổi thì I = U/R: I = 6,0/40 = 0,15 A. So với 10 Ω ở cùng 6,0 V, R gấp 4 thì I còn một phần tư.&quot;,&quot;6,7 là 40/6,0, chia ngược R cho U. Đúng ra I = U/R, U (V) chia R (Ω).&quot;,&quot;0,125 A là 5,0/40, dùng 5,0 V của lần đo cuối trong clip thay vì 6,0 V đề cho.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-01-20261127.webp&quot;}">
@@ -103,7 +99,6 @@
 <div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-01-20261127.webp" controls preload="none" playsinline title="đồ thị U–I của điện trở" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Tỉ số U/I qua năm lần đo.</p>
 </div>
-
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -122,11 +117,9 @@
 
 <ul>
 <li><strong>Đường đặc trưng vôn – ampe:</strong> đồ thị $I$ theo $U$ của một linh kiện.</li>
-<li>Điện trở: thẳng qua gốc, $I = kU$; $k = 1/R$ không đổi, gọi là <strong>độ dẫn điện</strong>.</li>
-<li>Dốc hơn là $R$ nhỏ hơn: đường 10 Ω dốc gấp đôi đường 20 Ω.</li>
+<li>Điện trở: thẳng qua gốc, $I = kU$; $k = 1/R$ gọi là <strong>độ dẫn điện</strong>.</li>
 </ul>
 
-<p>⚠ Cùng ra 10 Ω chưa chắc tin cậy như nhau: sai số dụng cụ ($\pm 0{,}1$ V, $\pm 0{,}01$ A) cố định, dù số đo lớn hay nhỏ.</p>
 <p>Muốn tính $R$ chính xác nhất từ <strong>một</strong> hàng, chọn hàng nào?</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl42-sure3" value="chac"> Chắc</label> <label><input type="radio" name="tl42-sure3" value="khong"> Không chắc</label></p>
 <div class="tl-quiz">
@@ -160,8 +153,7 @@
 </div>
 
 <ul>
-<li>Ví dụ: LED cần 20 mA $= 0{,}02$ A, hiệu điện thế hai đầu riêng điện trở nối tiếp là 3 V: $R = 3/0{,}02 = 150\ \Omega$.</li>
-<li>"$I$ tỉ lệ thuận $U$" chỉ đúng khi $R$ không đổi. Với dây tóc, $I = U/R$ vẫn dùng được ở từng trạng thái, lấy $R$ ở nhiệt độ lúc đó (phần 5).</li>
+<li>"$I$ tỉ lệ thuận $U$" chỉ đúng khi $R$ không đổi. Với dây tóc, lấy $R$ ở nhiệt độ lúc đó (mục 5).</li>
 </ul>
 
 <details class="tl-details tl-more">
@@ -175,11 +167,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Phát biểu định luật Ohm. Khi nào dùng được?</summary>
-<p>$I$ tỉ lệ thuận $U$, tỉ lệ nghịch $R$<br>$I = U/R$<br>Đoạn mạch chỉ có điện trở, $R$ không đổi (nhiệt độ vật dẫn không đổi khi $U$ thay đổi)<br>Với đèn: vẫn tính $I = U/R$ ở từng trạng thái, nhưng $I$ không còn tỉ lệ thuận $U$</p>
-</details>
+<p class="tl-chot-h">🎯 Phát biểu định luật Ohm. Khi nào dùng được?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·1 + 2·2 · đối chiếu 3 dòng</summary>
 <ul>
@@ -209,11 +197,14 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-dien-tro-ohm-02">
 <p class="tl-label">🔬 Thí nghiệm đo: U và I của bóng đèn 6 V – 3 W</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> thay điện trở 10 Ω bằng đèn 6 V – 3 W; tăng $U$ từ 1,0 V tới 6,0 V từng 1,0 V, chờ ổn định rồi ghi $I$ (6 lần đo).</li>
 <li><strong>Quan sát:</strong> chờ đèn ổn định rồi đọc $I$ ở mỗi mốc $U$; so $I$ ở 3,0 V với $I$ ở 6,0 V, tính $U/I$ từng hàng.</li>
 <li><strong>Rút ra:</strong> vẽ đường đặc trưng $I$–$U$ của đèn, so hình dạng với đường của điện trở 10 Ω.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l11-dien-tro-ohm-02-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-dien-tro-ohm-02&quot;,&quot;ten&quot;:&quot;Đo U và I của bóng đèn sợi đốt 6 V – 3 W&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-02-20261127.mp4&quot;,&quot;tong_giay&quot;:47.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Với đèn sợi đốt, U/I tăng dần khi đèn sáng hơn; đồ thị I theo U không thẳng.&quot;,&quot;kiem&quot;:&quot;Tăng U thì I tăng thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Ở 6,0 V: I = 0,50 A. Hạ U còn một nửa: 3,0 V. I so với 0,50 A thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.7,&quot;chu&quot;:&quot;Nguồn 0–6 V, đèn 6 V – 3 W, ampe kế, vôn kế.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19.5,&quot;chu&quot;:&quot;U gấp đôi, I chỉ từ 0,33 lên 0,50 A.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:23.6,&quot;chu&quot;:&quot;Đèn: U/I tăng dần theo U (5,9 Ω → 12,0 Ω), I không tỉ lệ thuận với U.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.1,&quot;chu&quot;:&quot;Vì sao U/I của đèn tăng? Dưới 1,0 V thì sao?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.9,&quot;cau_hoi&quot;:&quot;Ở 6,0 V: I = 0,50 A. Hạ U còn một nửa: 3,0 V. I so với 0,50 A thế nào?&quot;,&quot;chon&quot;:[&quot;A. Đúng một nửa, 0,25 A&quot;,&quot;B. Hơn một nửa, lớn hơn 0,25 A&quot;,&quot;C. Ít hơn một nửa, nhỏ hơn 0,25 A&quot;,&quot;D. Không đổi, vẫn 0,50 A&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Ở 3,0 V dòng là 0,33 A, hơn một nửa của 0,50 A: U giảm một nửa mà I giảm ít hơn thế.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem hai cột 3,0 V và 6,0 V trong bảng, so I ở 3,0 V với một nửa của 0,50 A.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:40,&quot;cau_hoi&quot;:&quot;Mắc chính đèn này nối tiếp với điện trở 10 Ω rồi nối vào nguồn. Vôn kế mắc song song với đèn chỉ 4,0 V, ampe kế chỉ 0,39 A. Hiệu điện thế của nguồn khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 3,9 V&quot;,&quot;B. Khoảng 7,9 V&quot;,&quot;C. Khoảng 4,4 V&quot;,&quot;D. Khoảng 14 V&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;3,9 V mới là hiệu điện thế trên điện trở (0,39 · 10). Nguồn còn phải cấp thêm 4,0 V cho đèn.&quot;,&quot;Cùng dòng 0,39 A chạy qua điện trở: U = I · R = 0,39 · 10 = 3,9 V. Nối tiếp nên nguồn = 4,0 + 3,9 ≈ 7,9 V.&quot;,&quot;4,4 là cộng 4,0 V với 0,39 A: không cộng được vôn với ampe. Phải đổi dòng ra hiệu điện thế trên điện trở trước.&quot;,&quot;14 là cộng 4,0 V với 10 Ω: không cộng được vôn với ôm. Hiệu điện thế trên điện trở là I · R = 3,9 V.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-02-20261127.webp&quot;}">
@@ -222,7 +213,6 @@
 <div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-tro-ohm-02-20261127.webp" controls preload="none" playsinline title="đồ thị U–I của bóng đèn" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> So I ở 3,0 V với I ở 6,0 V.</p>
 </div>
-
 
 <div class="table-scroll">
 <table class="tl-table">
@@ -272,11 +262,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Công thức điện trở kim loại theo nhiệt độ, ý nghĩa ký hiệu?</summary>
-<p>$R = R_0[1 + \alpha(t - t_0)]$<br>$R_0$ ở $t_0$<br>$\alpha$ hệ số nhiệt điện trở (K⁻¹), dương với kim loại<br>$\rho$ cũng theo công thức đó</p>
-</details>
+<p class="tl-chot-h">🎯 Công thức điện trở kim loại theo nhiệt độ, ý nghĩa ký hiệu?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·1 + 3·2 + 3·3 · đối chiếu 3 dòng</summary>
 <ul>
@@ -294,16 +280,19 @@
 <ul>
 <li><strong>Điện trở nhiệt</strong>: $R$ đổi rất mạnh theo nhiệt độ, dùng làm cảm biến.</li>
 <li><strong>NTC</strong> (hệ số âm): nóng thì $R$ giảm mạnh.</li>
-<li><strong>PTC</strong> (hệ số dương): nóng thì $R$ tăng vọt, dùng làm cầu chì tự phục hồi trong sạc. Quá dòng làm PTC nóng, $R$ tăng vọt nên dòng gần như bị chặn. Nguội lại thì $R$ nhỏ, mạch dẫn bình thường.</li>
+<li><strong>PTC</strong> (hệ số dương): nóng thì $R$ tăng vọt, chặn dòng; dùng làm cầu chì tự phục hồi.</li>
 </ul>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-dien-tro-ohm-03">
 <p class="tl-label">🔬 Thí nghiệm: NTC trong cốc nước ấm</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đồng hồ vạn năng thang Ω kẹp hai chân NTC 10 kΩ; nhúng NTC cùng nhiệt kế vào nước 25, 35, 45, 55 °C (4 lần đo), chờ ổn định rồi ghi.</li>
 <li><strong>Quan sát:</strong> ghi $R$ ở mỗi nhiệt độ, so mức giảm sau mỗi 10 °C (video bên dưới).</li>
 <li><strong>Rút ra:</strong> đo $R$ là suy ra nhiệt độ: đó là cảm biến nhiệt.</li>
 </ol>
+</details>
 <details class="tl-details"><summary>Số đọc (xem sau video)</summary>
 <p>10,0 kΩ → 6,5 → 4,3 → 3,0 kΩ: nóng thêm 30 °C, $R$ giảm hơn 3 lần.</p>
 </details>
@@ -316,9 +305,20 @@
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Nước nóng lên, điện trở NTC đổi ra sao?</p>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 NTC, PTC khác kim loại ở chỗ nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 4·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Điện trở nhiệt dùng làm cảm biến nhiệt.</li>
+<li>NTC (hệ số âm): nóng thì $R$ giảm mạnh. PTC (hệ số dương): nóng thì $R$ tăng vọt.</li>
+</ul>
+</details>
+</div>
 
-<details class="tl-details tl-more">
-<summary>👀 Xem thêm: siêu dẫn và cặp nhiệt điện</summary>
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Đọc thêm (không thi): siêu dẫn, cặp nhiệt điện, mô phỏng PhET</summary>
 <p><strong>Siêu dẫn.</strong> Hạ nhiệt độ, điện trở suất kim loại giảm liên tục; gần 0 K điện trở của kim loại sạch rất nhỏ. Với một số kim loại và hợp kim, khi nhiệt độ xuống dưới <strong>nhiệt độ tới hạn</strong> $T_c$, điện trở đột ngột bằng 0: trạng thái siêu dẫn. Dòng điện trong vòng dây siêu dẫn chạy rất lâu sau khi ngắt nguồn. Ứng dụng: nam châm siêu dẫn trong máy chụp cộng hưởng từ (MRI), tạo từ trường mạnh mà không hao phí nhiệt.</p>
 <div class="table-scroll">
 <table class="tl-table">
@@ -334,10 +334,7 @@
 </table>
 </div>
 <p><strong>Hiện tượng nhiệt điện.</strong> Mạch kín gồm hai kim loại khác nhau, hai mối hàn giữ ở nhiệt độ $T_1 \neq T_2$ thì xuất hiện suất điện động nhiệt điện $\mathcal{E} = \alpha_T(T_1 - T_2)$; $\alpha_T$ là hệ số nhiệt điện động (μV/K), phụ thuộc cặp vật liệu. Cặp nhiệt điện đo được nhiệt độ lò nung hàng nghìn độ.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: hiệu điện thế, điện trở và cường độ</summary>
+<p><strong>🧪 Mô phỏng PhET: định luật Ohm.</strong></p>
 <iframe src="https://phet.colorado.edu/sims/html/ohms-law/latest/ohms-law_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Định luật Ohm"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -348,36 +345,13 @@
 <p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
 </details>
 
-<div class="tl-box tl-keep tl-chot">
-<p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>NTC, PTC khác kim loại ở chỗ nào?</summary>
-<p>NTC: điện trở nhiệt hệ số âm, nóng thì $R$ giảm mạnh<br>Dùng làm cảm biến nhiệt<br>PTC thì ngược lại: nóng thì $R$ tăng vọt<br>Kim loại: nóng thì $R$ tăng từ từ</p>
-</details>
-<details class="tl-details tl-more tl-chot-ghi">
-<summary>✍️ Tập ô 4·1 · đối chiếu 2 dòng</summary>
-<ul>
-<li>Điện trở nhiệt dùng làm cảm biến nhiệt.</li>
-<li>NTC (hệ số âm): nóng thì $R$ giảm mạnh. PTC (hệ số dương): nóng thì $R$ tăng vọt.</li>
-</ul>
-</details>
-</div>
-
 <h3 data-tap="4.2">III. Ba cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: "U tăng thì R tăng, vì R = U/I"</h4>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>$R$ do cái gì quyết định</th><th>$R = U/I$ nói gì</th></tr></thead>
-<tbody>
-<tr><td>Vật liệu, kích thước, nhiệt độ</td><td>Cách đo: $U$ chia $I$</td></tr>
-<tr><td>Ví dụ: dây 5 Ω chịu 3,0 V rồi 6,0 V</td><td>$I$ từ 0,60 A lên 1,20 A, $U/I$ vẫn 5 Ω</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 $R$ do vật liệu, kích thước, nhiệt độ quyết định</strong></p>
+<p>$R = U/I$ chỉ là cách đo: $U$ tăng thì $I$ tăng theo, $U/I$ không đổi.</p>
 
 <p>Điện trở 10 Ω (nhiệt độ ổn định) đang chịu 2,0 V. Tăng lên 4,0 V thì:</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl42-sure5" value="chac"> Chắc</label> <label><input type="radio" name="tl42-sure5" value="khong"> Không chắc</label></p>
@@ -394,17 +368,8 @@
 <div class="tl-trap">
 <h4>Bẫy 2: "Cái gì nóng lên cũng tăng điện trở"</h4>
 
-<p>Đúng với kim loại, sai với NTC.</p>
-
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>Kim loại (đồng, vonfram)</th><th>Điện trở nhiệt NTC</th></tr></thead>
-<tbody>
-<tr><td>Nóng → $R$ tăng từ từ, vài phần nghìn mỗi độ</td><td>Nóng → $R$ giảm mạnh, 3 lần trong 30 °C</td></tr>
-<tr><td>$R = R_0[1 + \alpha(t - t_0)]$, $\alpha \gt 0$</td><td>Hệ số nhiệt âm, không bậc nhất</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 NTC ngược kim loại: nóng thì $R$ giảm mạnh</strong></p>
+<p>Kim loại nóng lên thì $R$ chỉ tăng từ từ, vài phần nghìn mỗi độ.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -423,15 +388,8 @@
 <div class="tl-trap">
 <h4>Bẫy 3: "Đường dốc hơn là điện trở lớn hơn"</h4>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead><tr><th>Đồ thị $I$ theo $U$</th><th>Đồ thị $U$ theo $I$</th></tr></thead>
-<tbody>
-<tr><td>Độ dốc $= 1/R$</td><td>Độ dốc $= R$</td></tr>
-<tr><td>Trục đứng là $I$: dốc đọc ra $1/R$</td><td>Trục đứng là $U$: dốc đọc ra $R$</td></tr>
-</tbody>
-</table>
-</div>
+<p><strong>🔑 Đồ thị $I$ theo $U$: dốc bằng $1/R$, không phải $R$</strong></p>
+<p>Đồ thị $U$ theo $I$ thì ngược lại, dốc bằng $R$.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
@@ -449,11 +407,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Đường đặc trưng V–A của điện trở và của đèn khác nhau thế nào?</summary>
-<p>Đồ thị $I$ theo $U$<br>Điện trở: thẳng qua gốc, dốc $= 1/R$<br>Đèn: cong, dốc giảm dần vì $R$ tăng khi nóng<br>Điốt: không thẳng, chỉ dẫn một chiều</p>
-</details>
+<p class="tl-chot-h">🎯 $U$ tăng thì $R$ có tăng? Nóng lên thì $R$ luôn tăng? Dốc của đồ thị $I$ theo $U$ là gì?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 4·2 · đối chiếu 3 dòng</summary>
 <ul>
