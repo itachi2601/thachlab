@@ -1,0 +1,72 @@
+---
+name: gon-bai-ly-thuyet
+description: Làm GỌN bài lý thuyết thachlab đã đăng theo quy ước "một ý, hai lần" (trình bày 1 lần + hỏi lại 1 lần) để dưới trần 2.200 từ hiện ngay; vá chỗ lộ đáp án; 3 HS ảo (yếu/TB/khá) học lại; kiem-code soát; đăng cap-nhat-ly-thuyet.sh sau 22h. Dùng khi thầy nói "làm gọn bài X", "gọn chương Y", "bài này dài quá", "/gon-bai-ly-thuyet".
+---
+
+# Làm gọn bài lý thuyết: "một ý, hai lần"
+
+Nguồn: `docs/DE-XUAT-GON-NOI-DUNG-2026-12-01.md` (Đ1–Đ7, thầy duyệt 2/12/2026). Bài mẫu đã làm và đăng:
+`content/lesson-samples/l10-luc-ma-sat` (2.580 → 2.193 từ) và `l12-hat-nhan-mo-hinh-nguyen-tu` (2.420 → 2.174).
+Mã quy tắc ghi vào commit: N4 (không lặp, Mayer redundancy), N5, N7 (signaling 1 cấp).
+
+## 0. Chọn bài
+- Đo cả lô: `python3 .claude/skills/soan-bai-ly-thuyet-tuong-tac/scripts/lint_do_dai.py content/lesson-samples/*/theory.html`
+  — ✗ (>2.200) làm trước, rồi ⚠ (>1.800) nhiều nhất. Mỗi phiên ≤ 3–4 bài (context: đọc `theory.src.html` ~15–30k token/bài).
+- lesson_id: số trong tên quiz (`tl15-q…` → 15) hoặc bảng trong `docs/memory/project_*.md`; dry-run ở bước 6 in tên bài để đối chiếu.
+
+## 1. Đọc và lập bảng lặp (trước khi sửa)
+Với mỗi mục h4, liệt kê một ý xuất hiện ở đâu: `tl-claim` · 🔑 · gạch đầu dòng · `tl-fx` · thí dụ · bảng · chú thích hình ·
+hộp thí nghiệm · clip khung (`data-khung` có sẵn giả thuyết/quan sát/rút ra) · quiz + phản hồi · Chốt mục · ✍️ Tập · Bẫy · Mục tiêu.
+Ý nào ≥ 3 chỗ HIỆN NGAY → giữ 1 chỗ trình bày + 1 chỗ hỏi lại.
+
+## 2. Cắt (thứ tự an toàn)
+1. `p.tl-claim` trùng dòng 🔑 → bỏ. Mỗi mục một dòng 🔑 (≤ 14 chữ); 🔑 thứ hai trùng tên hộp fx → bỏ.
+2. Gạch đầu dòng nhắc lại hộp fx / bảng → gộp hoặc bỏ. `tl-fx-def` bỏ "(không có đơn vị)" lặp.
+3. Thí dụ trong thân bài trùng quiz hay bài toán mẫu → bỏ (đó là lộ đáp án, xem 3).
+4. Bảng trong hộp Bẫy → một dòng 🔑 + một câu thường. **Hộp Bẫy không được còn trơ tiêu đề** (grep `</h4>\s*</div>`).
+5. Gợi ý ⚠ đặt trước câu hỏi → bỏ (phản hồi đã giải thích).
+6. Hộp thí nghiệm có clip khung: `<ol class="tl-steps">` bọc vào `<details class="tl-details tl-more"><summary>…cách làm…</summary>`.
+7. Mục tiêu bài: 3 gạch ngắn, không kể lại nội dung.
+8. Ô tuỳ chọn chen giữa bài (PhET, số liệu lịch sử, mô hình thêm, "Em có biết") → gom MỘT ô
+   `<details class="tl-details tl-more tl-doc-them"><summary>📚 Đọc thêm (không thi): …</summary>` trước mục Bẫy.
+9. **Chốt mục**: `<p class="tl-chot-h">🎯 {câu hỏi}</p>` + đúng một `<details class="tl-details tl-more tl-chot-ghi"><summary>✍️ Tập ô …`
+   (bỏ ô hỏi–đáp riêng). GIỮ NGUYÊN chuỗi class và chữ "✍️ Tập ô": `features/lessons/an-ruot-tap.ts`, `components/exams/ContentHtml.tsx` dò đúng chuỗi.
+   Câu 🎯 phải trả lời được bằng chính các dòng ô Tập — lệch thì **sửa câu hỏi, không sửa dòng Tập** (đã in giấy, `scripts/ruot-tap/*.mjs`).
+KHÔNG đổi: đánh số Câu (ruột tập + bản chiếu trỏ theo số), dòng Tập, `data-tap`, quiz/đáp án, clip, bài toán mẫu (trừ ghi rõ chuỗi đổi đơn vị trong đáp số).
+
+## 3. Soát lộ đáp án (lỗi gặp ở CẢ hai bài mẫu)
+- Chú thích hình, chữ trong SVG (`build_figs.py`), thí dụ thân bài không được chứa kết quả của quiz / bài toán mẫu.
+  Grep số liệu từng câu hỏi trong `build_figs.py` + `theory.src.html`. Ví dụ minh hoạ dùng hạt/vật khác mọi quiz và bài mẫu,
+  kiểm cả `scripts/ruot-tap/bai*-btm.mjs`.
+- Câu khẳng định đặt cạnh ví dụ phải đúng cho chính ví dụ đó (bẫy: "trung bình đồng vị" cạnh nhôm, Al chỉ một đồng vị).
+
+## 4. Dựng và đo
+```
+cd content/lesson-samples/<bài> && python3 build_figs.py && python3 build_bundle.py
+python3 .claude/skills/soan-bai-ly-thuyet-tuong-tac/scripts/dat_phut_hai_moc.py content/lesson-samples/<bài>   # rồi build_figs + build_bundle lại
+lint_do_dai.py · lint_theory.py · check_quizzes.py <theory.html>; npx tsx …/validate_bundle.mts <bundle.json>
+python3 build_tren_lop.py   # nếu có; script chọn SVG theo thứ tự sẽ gãy khi đếm hình đổi → chọn theo viewBox
+node scripts/tren-lop/kiem.mjs <slug>   # so với bản HEAD: tràn có từ trước thì ghi lại, không phải lỗi mới
+```
+Xem thử: xoá `xem-thu/sec-*` cũ → `build_preview.py <theory.html>` → `chup_anh.py <xem-thu> --rong 375` (cần pillow; venv scratchpad).
+Mở trong pane: `preview_start {name: "xem-thu"}` → `http://localhost:8787/content/lesson-samples/<bài>/xem-thu/xem-thu.html`.
+
+## 5. Soát độc lập
+- Agent `kiem-code` (nền): diff `theory.src.html` + `build_figs.py`, ý nào mất hẳn, cân thẻ, 🎯 ↔ ô Tập, lộ đáp án, ảnh 375px MỚI.
+- 3 agent `general-purpose` model sonnet song song, vai HS yếu / TB / khá giỏi, tự chọn đáp án trước khi xem `tl-ok`;
+  trả bảng câu–chọn–đúng/sai, chỗ bỏ cuộc, thiếu/thừa, 3 góp ý (prompt mẫu: phiên 2/12/2026). Kiểm lại MỌI con số agent báo sai
+  trước khi sửa (2/12: agent bịa "0,004535" trong bảng). Ca chắc → sửa; ca cần quyết (thêm câu, bỏ câu, đổi số câu) → đưa thầy.
+- Commit theo đường dẫn sau mỗi chặng (`git add <bài>/xem-thu` cho ảnh mới), push nhánh + `HEAD:main`.
+
+## 6. Đăng (Mac, sau 22h hoặc trước 6h, thầy đã duyệt)
+Repo chính hay có thay đổi chưa commit của phiên khác → KHÔNG stash/reset:
+```
+cd /Users/MAC/Projects/thachlab && git pull --no-rebase --ff-only origin main
+echo n | bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<bài>/bundle.json <lesson_id>   # chạy thử: đúng tên bài, chỉ mục ly_thuyet, khác biệt bắt đầu đúng chỗ mình sửa
+bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<bài>/bundle.json <lesson_id> --yes
+```
+Chạy trong tab terminal (Bash sandbox chặn supabase). Báo thầy: tên bài, mục, file sao lưu `scripts/logs/ly-thuyet-bai<id>-backup-*.json`.
+
+## Nhật ký rút kinh nghiệm
+- 2026-12-02 · Hai bài mẫu đều có chú thích/hình/thí dụ lộ đáp án quiz (Ma sát Hình 2 "N = 19,4 N"; Hạt nhân Hình 2 Cu-65 → 36 neutron, thí dụ Al-27 = bài mẫu a) → bước 3 bắt buộc.
+- 2026-12-02 · `git pull` trong repo chính dừng vì thay đổi chưa commit của phiên khác → `--no-rebase --ff-only`, không stash.
