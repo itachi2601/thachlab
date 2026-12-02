@@ -9,6 +9,12 @@
       "autoPort": true
     },
     {
+      "name": "xem-thu",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/xem-thu-tinh.mjs"],
+      "port": 8787
+    },
+    {
       "name": "thachlab-attach",
       "url": "http://localhost:3000"
     }
