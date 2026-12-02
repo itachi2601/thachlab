@@ -58,8 +58,8 @@ fig2 = (
 # Vẽ lại 30/10/2026: chữ 14, tách tiêu đề thành 2 dòng (bỏ nối "·"), vòng đầu tự do nằm trên cọc.
 b = ""
 # (a) hai đầu cố định, l = 400 px = 3·λ/2 → λ = 266,7; nút cách 133,3; bụng xen kẽ trên/dưới
-b += text(20, 18, "Hai đầu cố định: 3 bó", "currentColor", 14, "start")
-b += text(20, 37, "4 nút (chấm đen), 3 bụng (chấm cam)", "currentColor", 14, "start", "400")
+b += text(20, 18, "Hai đầu cố định", "currentColor", 14, "start")
+b += text(20, 37, "nút (chấm đen), bụng (chấm cam)", "currentColor", 14, "start", "400")
 ya = 92
 b += seg(20, ya - 40, 420, ya - 40, "currentColor", 1, "3 3", .3) + seg(20, ya + 40, 420, ya + 40, "currentColor", 1, "3 3", .3)
 b += poly(sine(20, 420, ya, 40, 266.7), GRN, 2.4)
@@ -68,12 +68,12 @@ for k in range(4):
     b += dot(20 + k * 133.3, ya, 4.5)
 for k in range(3):
     b += dot(20 + 66.7 + k * 133.3, ya - 40 if k % 2 == 0 else ya + 40, 5, ORG)
-b += text(20, ya + 62, "l = 3·λ/2", GRN, 14, "start", "700")
+b += text(20, ya + 62, "l = k·λ/2", GRN, 14, "start", "700")
 # (b) một đầu cố định (x=20), đầu tự do (x=410) trên cọc: l = 390 px = 3·λ/4 → λ = 520
 # nút: 20 và 20+λ/2 = 280; bụng: 20+λ/4 = 150 (trên) và 410 (dưới, đầu tự do)
 yb = 262
 b += text(20, 190, "Một đầu cố định, một đầu tự do:", "currentColor", 14, "start")
-b += text(20, 209, "2 nút, 2 bụng", "currentColor", 14, "start", "400")
+b += text(20, 209, "nút (chấm đen), bụng (chấm cam)", "currentColor", 14, "start", "400")
 b += seg(20, yb - 40, 410, yb - 40, "currentColor", 1, "3 3", .3) + seg(20, yb + 40, 410, yb + 40, "currentColor", 1, "3 3", .3)
 b += poly(sine(20, 410, yb, 40, 520, 2), RED, 2.4)
 b += seg(20, yb - 25, 20, yb + 25, "currentColor", 3)
@@ -81,11 +81,11 @@ b += dot(20, yb, 4.5) + dot(280, yb, 4.5) + dot(150, yb - 40, 5, ORG)
 b += seg(410, yb - 50, 410, yb + 52, "currentColor", 2.4, "", .6)
 b += f'<circle cx="410" cy="{yb + 40}" r="8" fill="none" stroke="{ORG}" stroke-width="2.2"/>' + dot(410, yb + 40, 4, ORG)
 b += text(398, yb + 70, "đầu tự do = bụng", ORG, 14, "end", "700")
-b += text(20, yb + 70, "l = 3·λ/4", RED, 14, "start", "700")
+b += text(20, yb + 70, "l = (2k+1)·λ/4", RED, 14, "start", "700")
 fig3 = wrap("0 0 440 342",
             "Hai trường hợp sóng dừng: hai đầu cố định chiều dài bằng số nguyên lần λ/2; một đầu tự do chiều dài bằng số lẻ lần λ/4",
             b,
-            "Hình 3. Trên: hai đầu cố định, dây có 3 bó (l = 3·λ/2).<br>Dưới: một đầu cố định, một đầu tự do, đầu tự do là bụng (l&nbsp;=&nbsp;3·λ/4).<br>Đây là k = 1 trong l = (2k+1)·λ/4.")
+            "Hình 3. Trên: hai đầu cố định, dây có k bó (l = k·λ/2).<br>Dưới: một đầu cố định, một đầu tự do, đầu tự do là bụng (l&nbsp;=&nbsp;(2k+1)·λ/4).")
 
 # ---------------- Hình 4: đường bao biên độ
 # Vẽ lại 30/10/2026: chữ 14, mũi tên đầu V (bỏ marker tam giác), nhãn không đè đường, chú giải 2A/4A mỗi ý một dòng.
@@ -99,20 +99,18 @@ for k in range(5):
     b += dot(x0 + k * (per // 2), axis, 4.5)
 b += dot(70, axis - amp, 5, ORG) + dot(170, axis + amp, 5, ORG)
 b += arrow("f4", "o", 70, axis, 70, axis - amp + 3, 2.4)
-b += text(78, axis - 8, "2A", ORG, 14, "start", "700")
 b += arrow("f4", "o", 170, axis, 170, axis - amp + 2, 2.4)
 b += arrow("f4", "o", 170, axis, 170, axis + amp - 3, 2.4)
-b += text(177, axis - 12, "4A", ORG, 14, "start", "700")
 b += text(426, axis + 5, "x", "currentColor", 14, "start", "700")
 yl = 176
 b += seg(x0, yl - 6, x0, yl + 6, "currentColor", 1.4) + seg(x0 + per // 2, yl - 6, x0 + per // 2, yl + 6, "currentColor", 1.4) + seg(x0, yl, x0 + per // 2, yl, "currentColor", 1.4)
 b += text(x0 + per // 4, yl + 22, "λ/2", "currentColor", 14, "middle", "700")
-b += text(200, yl + 2, "2A: biên độ tại bụng", ORG, 14, "start", "400")
-b += text(200, yl + 22, "4A: bề rộng vùng dao động", ORG, 14, "start", "400")
+b += text(200, yl + 2, "mũi tên ngắn: biên độ tại bụng", ORG, 14, "start", "400")
+b += text(200, yl + 22, "mũi tên dài: bề rộng vùng dao động", ORG, 14, "start", "400")
 fig4 = wrap("0 0 440 210",
-            "Đường bao biên độ của sóng dừng: bằng 0 tại nút, lớn nhất 2A tại bụng; bụng vung từ +2A tới −2A nên bề rộng là 4A",
+            "Đường bao biên độ của sóng dừng: bằng 0 tại nút, lớn nhất tại bụng; biên độ tại bụng là nửa khoảng vung, bề rộng là cả khoảng vung",
             b,
-            "Hình 4. Đường bao biên độ: tại nút bằng 0, tại bụng bằng 2A.")
+            "Hình 4. Đường bao biên độ: tại nút bằng 0, tại bụng lớn nhất.")
 
 h = open("theory.src.html", encoding="utf8").read()
 for n, f in enumerate((fig1, fig2, fig3, fig4), 1):

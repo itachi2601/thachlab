@@ -127,9 +127,16 @@
     0.78
    ]
   ],
-  "ghi_chu": "Tính từ v = I/(Sne) với S = 1,5·10^-6 m², n = 8,5·10^28 m^-3, e = 1,6·10^-19 C."
+  "ghi_chu": "Tính từ v = I/(Sne) với S = 1,5·10^-6 m², n = 8,5·10^28 m^-3, e = 1,6·10^-19 C. Ca tự suy cho clip (dây 5 m từ công tắc tới đèn, S = 1,5 mm², I = 1 A): electron ở công tắc tới đèn sau 5 m ÷ 0,049 mm/s ≈ 102 000 s ≈ 28 giờ (cỡ một ngày); tín hiệu điện trường lan 5 m ÷ 3·10^8 m/s ≈ 2·10^-8 s; sau 20 s electron trôi 0,98 mm. Ca tự suy cho câu chốt clip: dây đồng 4 mm², I = 16 A, vẫn 5 m → Sne = 5,44·10^4 C/m, v ≈ 0,29 mm/s, electron tới đèn sau ≈ 17 000 s ≈ 4,7 giờ (quên đổi S: 1,8 giờ; coi v không đổi: 28 giờ; đổi S quên đổi I: 76 giờ)."
  },
  "ket_qua_ky_vong": "v tỉ lệ thuận với I; với S = 1,5 mm² và I = 10 A thì v ≈ 0,49 mm/s.",
+ "gia_thuyet": "Đóng mạch thì điện trường lan dọc dây gần tốc độ ánh sáng, mọi electron tự do trong dây (kể cả ở dây tóc đèn) cùng bắt đầu trôi; bản thân electron trôi rất chậm, v = I/(Sne).",
+ "du_doan_neu_dung": "Dây đồng 1,5 mm², dòng 1 A, dây dài 5 m từ công tắc tới đèn: đèn sáng sau khoảng 2·10^-8 s, còn một electron ở công tắc sau 20 s mới trôi được 0,98 mm (chưa tới 1 mm) và phải mất khoảng 28 giờ mới tới đèn.",
+ "khong_chung_minh": [
+  "Đây là mô phỏng dựng hình theo mô hình, không phải số đo thật.",
+  "Electron thật còn chuyển động nhiệt hỗn loạn rất nhanh; hình chỉ vẽ phần trôi có hướng.",
+  "Tín hiệu trong dây thật lan chậm hơn ánh sáng trong chân không một chút; thời gian vẫn cỡ 10^-8 s."
+ ],
  "hien_tuong_hay_sai": [
   "Nghĩ electron chạy gần tốc độ ánh sáng vì đèn sáng ngay.",
   "Để S bằng mm² khi tính (v sai 10^6 lần).",
@@ -148,5 +155,15 @@
   ],
   "hinh_trong_bai": "Hình 4 và bảng ở mục II.4",
   "y_tuong": "Kéo I: hạt trôi nhanh hơn, số hạt không đổi; kéo S to: hạt trôi chậm lại dù I giữ nguyên. Đặt cạnh một đồng hồ thật để thấy 1 mm/s chậm thế nào."
+ },
+ "video": {
+  "mp4": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.webp",
+  "giay": 50,
+  "nguon": "tự dựng",
+  "da_kiem": "2026-12-02",
+  "tieu_de_hop": "Xem thí nghiệm dựng lại",
+  "nhan": "Bật công tắc: electron đi đâu, đèn sáng lúc nào?",
+  "nhin_vao": "Electron trôi nhanh hay chậm?"
  }
 }
