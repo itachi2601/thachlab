@@ -730,3 +730,18 @@ Kèm theo (thầy đã quyết ở lô trước): hộp exp lộ đáp án sửa
 
 Sau duyệt (28–30/11): ohm3 — câu Tự kiểm tra NTC đổi 25→45 °C/4 kΩ thành 25→50 °C/3,6 kΩ; nguondien2 — gập hình 3 (U–I); `doi-ban-l11b.py --apply` 26/26 (8062e403bd); dry-run 2 lần khác biệt ngoài khối video chỉ ở hộp exp đã sửa; ghi `--chi-video --cho-phep-khac`, mỗi bài đối chiếu 2 mục khác không đổi.
 Còn treo (ngoài lô): bản chiếu `tren-lop` các bài này chưa soát chỗ lộ đáp án; câu đề luyện tập bài 42 (`exam.json`, DB + ngân hàng) vẫn hỏi NTC 25→45 °C/4,3 kΩ trùng mốc clip — chờ thầy quyết.
+
+## Nhóm C vi_du (đề xuất 30/11): 7 clip tự dựng, cổng mới (2–3/12/2026). Thầy duyệt trước cả nhóm. Chưa ghi DB.
+Mỗi clip đều qua cổng A + A2 (0 LỖI) + B: kiem-code 1–2 vòng. Mỗi clip có một file khung 6 ô; riêng chaotruot dùng chung cho 2 kho/2 bài.
+
+| Clip | tn | Từ/phút | LỖI | Giây | KB | mp4 | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| noinang3 | tn-l12-noinang-03 | 158 | 0 | 49,4 | 1661 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-noinang-03-20261202.mp4) | bài 4 · máy Joule; chốt 1,2 kg nước → 0,75 K; hộp bỏ "A = nMgh" |
+| phanbach3 | tn-l12-phanbach-03 | 161 | 0 | 49,5 | 2092 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-phanbach-03-20261202.mp4) | bài 17 · tự dựng thay NASA SDO (tải file ngoài cần thầy cho phép); main bỏ hộp "Mặt trời" (lộ ⭐⭐⭐) → khối clip đứng sau Hình 4 |
+| luccan4 | tn-l10-luc-can-luc-nang-04 | 162 | 0 | 50,0 | 1590 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-can-luc-nang-04-20261202.mp4) | bài 64 · giữ YouTube nhảy dù sau clip; hộp bỏ Quan sát nói sẵn 50→5 m/s |
+| ctbdd2 | tn-l10-ctbdd-02 | 153 | 0 | 49,6 | 1948 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-ctbdd-02-20261202.mp4) | bài 54 · Dự đoán "B trượt thêm bao xa" (bằng quãng A); chốt đường ướt 45 m |
+| huongtam1 | tn-l10-huongtam-01 | 161 | 0 | 49,9 | 1683 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-huongtam-01-20261202.mp4) | bài 77 · hộp exp MỚI trước mục V; chốt đường ướt 10 m/s → vẫn bám (2400 < 3000 N) |
+| chaotruot | tn-l10-dong-nang-the-nang-03 (+ co-nang-bao-toan-03) | 147 | 0 | 49,4 | 1336 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-dong-nang-the-nang-03-20261202.mp4) | bài 70 + 71 · cuối mục V (sau Thử sức); bài 70 nhãn "cùng kiểu toa tàu lượn" |
+| cddd3 | tn-l11-cuong-do-dong-dien-03 | 156 | 0 | 49,9 | 1379 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.mp4) | bài 41 · ô 👀 rút 1 câu; ⭐⭐⭐ đổi thành bài ngược 1 700 A |
+
+Đăng DB sau 22h: `bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<slug>/bundle.json <id> --chi-video --cho-phep-khac` cho 8 bài 4, 17, 64, 54, 77, 70, 71, 41. Dry-run trước, đối chiếu khác biệt ngoài khối video chỉ ở hộp đã sửa (main còn có bản gọn "một ý, hai lần" chưa đăng thì khác biệt rộng hơn).
