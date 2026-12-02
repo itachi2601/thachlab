@@ -1,0 +1,230 @@
+<title>Lịch học Vật lí dự kiến</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+/* Bố cục: chọn lớp → 2 thẻ buổi học trong tuần → nhịp mỗi buổi → lưới cả tuần. Một cột trên điện thoại. */
+:root{
+  --bg:#f5f7fa; --panel:#ffffff; --ink:#0f172a; --muted:#475569; --line:#d9dee6;
+  --primary:#1d4ed8; --primary-soft:#eef2ff;
+  --gv:#1d4ed8; --gv-soft:#eef2ff;          /* buổi giáo viên */
+  --tg:#047857; --tg-soft:#e7f6ef;          /* buổi trợ giảng */
+  --warn:#b45309; --warn-soft:#fff6e6;
+  --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#05070b; --panel:#0b1020; --ink:#f1f5f9; --muted:#94a3b8; --line:rgba(255,255,255,.12);
+  --primary:#60a5fa; --primary-soft:rgba(37,99,235,.2);
+  --gv:#93b4ff; --gv-soft:rgba(37,99,235,.18);
+  --tg:#34d399; --tg-soft:rgba(16,185,129,.14);
+  --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#05070b; --panel:#0b1020; --ink:#f1f5f9; --muted:#94a3b8; --line:rgba(255,255,255,.12);
+  --primary:#60a5fa; --primary-soft:rgba(37,99,235,.2);
+  --gv:#93b4ff; --gv-soft:rgba(37,99,235,.18);
+  --tg:#34d399; --tg-soft:rgba(16,185,129,.14);
+  --warn:#fbbf24; --warn-soft:rgba(251,191,36,.12); color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 48px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  display:grid;gap:28px}
+h1{font-size:1.6rem;line-height:1.25;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:1.15rem;margin:0;text-wrap:balance;font-weight:700}
+p{margin:0}
+.muted{color:var(--muted)}
+.lead{display:grid;gap:10px}
+.badge{justify-self:start;font-size:.78rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--warn);background:var(--warn-soft);padding:4px 10px;border-radius:999px}
+
+/* chọn lớp */
+.pick{display:grid;gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-weight:600;font-size:.95rem;min-height:44px;padding:0 16px;border-radius:999px;
+  border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#05070b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#05070b}}
+.chip:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+
+/* hai buổi */
+.week{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (max-width:620px){.week{grid-template-columns:1fr}}
+.slot{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:6px;min-width:0}
+.slot .who{font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.slot.gv .who{color:var(--gv)} .slot.tg .who{color:var(--tg)}
+.slot .day{font-size:1.35rem;font-weight:700;line-height:1.2}
+.slot .time{font-size:1.15rem;font-weight:600;font-variant-numeric:tabular-nums}
+.slot .what{color:var(--muted);font-size:.95rem}
+.slot.gv{border-top:4px solid var(--gv)} .slot.tg{border-top:4px solid var(--tg)}
+.note{font-size:.92rem;color:var(--muted)}
+
+/* nhịp buổi */
+.flow{display:grid;gap:16px}
+.bar-block{display:grid;gap:8px}
+.bar-title{font-weight:600}
+.bar{display:flex;border-radius:10px;overflow:hidden;min-height:14px}
+.bar span{display:block}
+.legend{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.legend li{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:baseline}
+.legend b{font-variant-numeric:tabular-nums;font-weight:600}
+.gv-1{background:var(--gv)} .gv-2{background:color-mix(in srgb,var(--gv) 70%,var(--panel))}
+.gv-3{background:color-mix(in srgb,var(--gv) 45%,var(--panel))} .gv-4{background:color-mix(in srgb,var(--gv) 25%,var(--panel))}
+.tg-1{background:var(--tg)} .tg-2{background:color-mix(in srgb,var(--tg) 70%,var(--panel))}
+.tg-3{background:color-mix(in srgb,var(--tg) 45%,var(--panel))} .tg-4{background:color-mix(in srgb,var(--tg) 25%,var(--panel))}
+
+/* chu trình */
+.cycle{display:grid;gap:0;margin:0;padding:0;list-style:none;counter-reset:s}
+.cycle li{display:grid;grid-template-columns:32px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cycle li:last-child{border-bottom:0}
+.cycle li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;background:var(--primary-soft);color:var(--primary)}
+
+/* lưới cả tuần */
+.grid-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.t{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;font-size:.78rem;font-weight:600;padding:2px 8px;border-radius:999px}
+.tag.gv{background:var(--gv-soft);color:var(--gv)} .tag.tg{background:var(--tg-soft);color:var(--tg)}
+tr.me td{background:var(--primary-soft)}
+tr.me td:first-child{box-shadow:inset 4px 0 0 var(--primary)}
+td.daycell{font-weight:600;white-space:nowrap}
+
+.ask{background:var(--warn-soft);border-radius:14px;padding:16px;display:grid;gap:8px}
+.ask ul{margin:0;padding-left:20px;display:grid;gap:4px}
+@media (prefers-reduced-motion:no-preference){.slot{transition:border-color .2s}}
+</style>
+
+<div class="wrap">
+  <header class="lead">
+    <span class="badge">Bản dự kiến · xin ý kiến</span>
+    <h1>Lịch học Vật lí dự kiến</h1>
+    <p class="muted">Mỗi lớp học 2 buổi một tuần, mỗi buổi 2 giờ. Buổi giữa tuần (thứ 2 – thứ 6) học bài mới với giáo viên. Buổi cuối tuần (thứ 7, chủ nhật) học với trợ giảng: trả bài, sửa bài tập về nhà, phụ đạo. Thời gian áp dụng sẽ được thông báo.</p>
+  </header>
+
+  <section class="pick" aria-labelledby="h-pick">
+    <h2 id="h-pick">Chọn lớp</h2>
+    <div class="chips" role="group" aria-label="Lớp" id="chips"></div>
+  </section>
+
+  <section aria-labelledby="h-week" style="display:grid;gap:12px">
+    <h2 id="h-week">Lịch một tuần của lớp <span id="cls-name"></span></h2>
+    <div class="week">
+      <article class="slot gv">
+        <span class="who">Giáo viên · bài mới</span>
+        <span class="day" id="gv-day"></span>
+        <span class="time" id="gv-time"></span>
+        <span class="what">Lý thuyết bài mới và các dạng bài tập mới. Cuối buổi giao bài tập về nhà.</span>
+      </article>
+      <article class="slot tg">
+        <span class="who">Trợ giảng · củng cố</span>
+        <span class="day" id="tg-day"></span>
+        <span class="time" id="tg-time"></span>
+        <span class="what">Trả bài, sửa bài tập về nhà, phụ đạo nhóm nhỏ.</span>
+      </article>
+    </div>
+    <p class="note" id="cls-note"></p>
+  </section>
+
+  <section class="flow" aria-labelledby="h-flow">
+    <h2 id="h-flow">Trong mỗi buổi học</h2>
+    <div class="bar-block">
+      <span class="bar-title">Buổi giáo viên · 120 phút</span>
+      <div class="bar" aria-hidden="true">
+        <span class="gv-1" style="flex:5"></span><span class="gv-2" style="flex:60"></span>
+        <span class="gv-3" style="flex:45"></span><span class="gv-4" style="flex:10"></span>
+      </div>
+      <ul class="legend">
+        <li><b>5′</b><span>Mở bài: tình huống, câu hỏi dự đoán</span></li>
+        <li><b>60′</b><span>Lý thuyết bài mới: thí nghiệm, từ khoá, câu hỏi tự kiểm tra</span></li>
+        <li><b>45′</b><span>Dạng bài tập mới: giáo viên giải mẫu, học sinh tự làm bài tương tự</span></li>
+        <li><b>10′</b><span>Chốt từ khoá, giao bài tập về nhà trên thachlab</span></li>
+      </ul>
+    </div>
+    <div class="bar-block">
+      <span class="bar-title">Buổi trợ giảng · 120 phút</span>
+      <div class="bar" aria-hidden="true">
+        <span class="tg-1" style="flex:25"></span><span class="tg-2" style="flex:40"></span>
+        <span class="tg-3" style="flex:45"></span><span class="tg-4" style="flex:10"></span>
+      </div>
+      <ul class="legend">
+        <li><b>25′</b><span>Trả bài: nhắc lại từ khoá, công thức của bài vừa học</span></li>
+        <li><b>40′</b><span>Sửa bài tập về nhà: chữa các câu nhiều học sinh làm sai</span></li>
+        <li><b>45′</b><span>Phụ đạo nhóm nhỏ (tối đa 4 học sinh); các học sinh khác luyện đề trên thachlab</span></li>
+        <li><b>10′</b><span>Bài kiểm tra cuối buổi 10 câu</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cycle" style="display:grid;gap:10px">
+    <h2 id="h-cycle">Một vòng học trong tuần</h2>
+    <ol class="cycle">
+      <li><span>Học bài mới với giáo viên (giữa tuần).</span></li>
+      <li><span>Làm bài tập về nhà trên thachlab, nộp trước buổi trợ giảng.</span></li>
+      <li><span>Trả bài, sửa bài và phụ đạo với trợ giảng (cuối tuần).</span></li>
+      <li><span>Tuần sau học bài tiếp theo với giáo viên.</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="h-all" style="display:grid;gap:10px">
+    <h2 id="h-all">Lịch cả tuần các lớp</h2>
+    <div class="grid-wrap">
+      <table>
+        <thead><tr><th>Thứ</th><th>Giờ</th><th>Lớp</th><th>Buổi</th></tr></thead>
+        <tbody id="all"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="ask" aria-labelledby="h-ask">
+    <h2 id="h-ask">Xin ý kiến học sinh và phụ huynh</h2>
+    <p>Đây là lịch dự kiến. Vui lòng báo lại giáo viên hoặc trợ giảng của lớp:</p>
+    <ul>
+      <li>Giờ mới có trùng lịch học khác không (ghi rõ thứ và giờ).</li>
+      <li>Buổi cuối tuần có đi học được không.</li>
+      <li>Thời gian đi lại từ trường hoặc lớp học khác tới lớp có kịp không.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const CLASSES=[
+  {id:"10l3",name:"10L3",gv:["Thứ 3","18:00 – 20:00"],tg:["Thứ 7","16:00 – 18:00"]},
+  {id:"10l4",name:"10L4",gv:["Thứ 4","17:30 – 19:30"],tg:["Chủ nhật","08:00 – 10:00"],
+   note:"Lớp 10L4 chuyển buổi học chính từ sáng chủ nhật sang tối thứ 4. Buổi sáng chủ nhật vẫn giữ, học với trợ giảng."},
+  {id:"11l4",name:"11L4",gv:["Thứ 2","18:00 – 20:00"],tg:["Thứ 7","08:00 – 10:00"]},
+  {id:"11l5",name:"11L5",gv:["Thứ 6","18:00 – 20:00"],tg:["Chủ nhật","16:00 – 18:00"]},
+  {id:"12l1-t4",name:"12L1 · nhóm thứ 4",gv:["Thứ 4","19:30 – 21:30"],tg:["Thứ 7","14:00 – 16:00"],
+   note:"Học sinh 12L1 nhóm thứ 4 học buổi trợ giảng chiều thứ 7 (giờ cũ của buổi thứ 7)."},
+  {id:"12l1-t5",name:"12L1 · nhóm thứ 5",gv:["Thứ 5","19:30 – 21:30"],tg:["Chủ nhật","14:00 – 16:00"],
+   note:"Học sinh 12L1 nhóm thứ 5 học buổi trợ giảng chiều chủ nhật (giờ cũ của buổi chủ nhật)."}
+];
+const DAYS=["Thứ 2","Thứ 3","Thứ 4","Thứ 5","Thứ 6","Thứ 7","Chủ nhật"];
+const rows=[];
+CLASSES.forEach(c=>{rows.push({d:c.gv[0],t:c.gv[1],c,k:"gv"});rows.push({d:c.tg[0],t:c.tg[1],c,k:"tg"})});
+rows.sort((a,b)=>DAYS.indexOf(a.d)-DAYS.indexOf(b.d)||a.t.localeCompare(b.t));
+
+const chips=document.getElementById("chips"), tbody=document.getElementById("all");
+CLASSES.forEach(c=>{const b=document.createElement("button");b.className="chip";b.type="button";b.id="chip-"+c.id;
+  b.textContent=c.name;b.addEventListener("click",()=>{location.hash=c.id});chips.appendChild(b)});
+
+function render(id){
+  const c=CLASSES.find(x=>x.id===id)||CLASSES[0];
+  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(b.id==="chip-"+c.id)));
+  document.getElementById("cls-name").textContent=c.name;
+  document.getElementById("gv-day").textContent=c.gv[0];document.getElementById("gv-time").textContent=c.gv[1];
+  document.getElementById("tg-day").textContent=c.tg[0];document.getElementById("tg-time").textContent=c.tg[1];
+  const n=document.getElementById("cls-note");n.textContent=c.note||"";n.hidden=!c.note;
+  tbody.innerHTML="";let last="";
+  rows.forEach(r=>{const tr=document.createElement("tr");if(r.c.id===c.id)tr.className="me";
+    tr.innerHTML=`<td class="daycell">${r.d===last?"":r.d}</td><td class="t">${r.t}</td><td>${r.c.name}</td>`+
+      `<td><span class="tag ${r.k}">${r.k==="gv"?"Giáo viên":"Trợ giảng"}</span></td>`;
+    last=r.d;tbody.appendChild(tr)});
+}
+const go=()=>render(location.hash.slice(1));
+window.addEventListener("hashchange",go);go();
+</script>
