@@ -15,11 +15,11 @@
  "muc_tieu": "Một vật dừng lại với cùng Δp trên mặt cứng (Δt ngắn) và mặt mềm (Δt dài): diện tích dưới đồ thị F–t bằng nhau, lực cực đại trên mặt mềm nhỏ hơn nhiều.",
  "dung_cu": [
   {
-   "ten": "Quả bóng hoặc túi cát nhỏ",
+   "ten": "Quả bóng nước nhỏ",
    "so_luong": 1
   },
   {
-   "ten": "Mặt bàn cứng và tấm đệm xốp",
+   "ten": "Sàn cứng và gối",
    "so_luong": 1
   },
   {
@@ -29,10 +29,10 @@
  ],
  "cac_buoc": {
   "lam": [
-   "Thả cùng một túi cát từ cùng độ cao xuống mặt cứng rồi xuống tấm đệm xốp (nếu có cảm biến lực thì đặt dưới mặt đỡ)."
+   "Thả cùng một bóng nước từ cùng độ cao xuống sàn cứng rồi xuống gối (nếu có cảm biến lực thì đặt dưới mặt đỡ)."
   ],
   "quan_sat": [
-   "Trên mặt cứng: tiếng 'bộp' gọn, đồ thị F–t là xung hẹp và cao. Trên đệm: lún sâu, đồ thị thấp và rộng."
+   "Trên mặt cứng: tiếng 'bộp' gọn, đồ thị F–t là xung hẹp và cao. Trên gối: lún sâu, đồ thị thấp và rộng."
   ],
   "rut_ra": [
    "Δp như nhau nên diện tích dưới hai đồ thị bằng nhau; kéo dài Δt thì lực trung bình giảm."
@@ -98,12 +98,19 @@
     17.7
    ]
   ],
-  "ghi_chu": "Số minh hoạ cho Δp = 0,45 kg·m/s; hai dòng ứng với hai đồ thị của Hình 3 trong bài."
+  "ghi_chu": "Số minh hoạ cho Δp = 0,45 kg·m/s; hai dòng ứng với mặt cứng và mặt mềm. Ca tự suy cho clip dongluong3: bóng nước 0,15 kg chạm 3 m/s, dừng hẳn → Δp = 0,45 kg·m/s. Ca tự suy cho Dự đoán clip (v3): gối dừng bóng trong 0,03 s → F_tb = 0,45/0,03 = 15 N, F_max = π·0,45/(2·0,03) ≈ 23,6 N. Ca tự suy cho câu chốt clip: tốc độ chạm gấp đôi, vẫn dừng trên gối trong 0,03 s → Δp = 0,90 kg·m/s → F_tb = 0,90/0,03 = 30 N."
  },
  "ket_qua_ky_vong": "Kéo Δt dài gấp 4 thì lực trung bình và lực cực đại đều nhỏ đi 4 lần; Δp không đổi.",
  "hien_tuong_hay_sai": [
   "Cho rằng đệm mềm làm giảm độ biến thiên động lượng.",
   "Cho rằng đệm mềm làm vật dừng 'nhẹ nhàng' vì xung lượng nhỏ hơn."
+ ],
+ "gia_thuyet": "Cùng một vật dừng hẳn từ cùng tốc độ thì độ biến thiên động lượng như nhau, bằng xung lượng của lực (diện tích dưới đồ thị F–t). Mặt mềm kéo dài thời gian va chạm nên lực trung bình nhỏ đi.",
+ "du_doan_neu_dung": "Nếu đúng thì thời gian va chạm dài gấp 4 lần cho lực trung bình chỉ còn 1/4, còn diện tích dưới hai đồ thị F–t bằng nhau; tốc độ chạm gấp đôi thì Δp gấp đôi và lực trung bình gấp đôi khi Δt giữ nguyên.",
+ "khong_chung_minh": [
+  "Dạng xung nửa hình sin chỉ để vẽ minh hoạ; dạng thật cần cảm biến lực đo.",
+  "Số liệu dựng hình, chưa đo bóng nước thật; bỏ qua trọng lực so với lực va chạm.",
+  "Bóng coi như bẹp rồi dừng hẳn trên cả hai mặt, không vỡ, không nảy; độ bền vỏ bóng là chuyện khác."
  ],
  "goi_y_mo_phong": {
   "loai": "do_thi+bang_so_lieu",
