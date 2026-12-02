@@ -74,7 +74,7 @@ b += line(16, 244, 424, 244, "currentColor", 1.5, "", .5)
 b += text(16, 266, "Cùng nhiệt độ, khác tốc độ dẫn nhiệt", "currentColor", 14, "start", "600")
 b += text(16, 286, "→ khác cảm giác", "currentColor", 14, "start", "600")
 fig1 = wrap("0 0 440 298", "Bàn tay đặt lên thanh kim loại 5 độ C và thanh gỗ 5 độ C: kim loại rút nhiệt từ tay nhanh hơn nên thấy buốt hơn",
-            b, "Hình 1. Cùng 5 °C, nhưng kim loại rút nhiệt từ tay nhanh hơn gỗ. Cảm giác không phải là nhiệt độ.")
+            b, "Hình 1. Cùng 5 °C, kim loại rút nhiệt từ tay nhanh hơn gỗ.")
 
 # ======================================================= Hình 2: hai cách làm biến đổi nội năng (vẽ lại 31/10/2026: chữ >= 14)
 b = defs("f2")
@@ -122,12 +122,10 @@ fig2 = wrap("0 0 440 316", "Hai cách làm biến đổi nội năng: nén khí 
 fig3 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-noi-nang-dl1/hinh-nhiet-luong-3-yeu-to.webp" '
         'alt="Ba cặp hình trụ nhận nhiệt: (a) nhiệt gấp đôi thì độ tăng nhiệt độ gấp đôi, (b) khối lượng gấp đôi thì cần nhiệt gấp đôi, '
         '(c) cùng khối lượng và cùng độ tăng nhiệt độ, nước cần nhiệt gấp 10,8 lần đồng" loading="lazy" width="708" height="858">'
-        '<figcaption>Hình 3. Nhiệt lượng cần để vật nóng lên phụ thuộc ba yếu tố:<br>'
-        '(a) độ tăng nhiệt độ: tăng gấp đôi thì cần nhiệt gấp đôi.<br>'
-        '(b) khối lượng: gấp đôi thì cần nhiệt gấp đôi.<br>'
-        '(c) chất: cùng khối lượng, cùng độ tăng nhiệt độ, nước cần nhiệt gấp 10,8 lần đồng — nên nước “khó nóng, khó nguội”.<br>'
-        'Nhãn: Q = nhiệt lượng · m = khối lượng · ΔT = độ tăng nhiệt độ · Cu = đồng · water = nước.<br>'
-        '<small>Hình: OpenStax, College Physics 2e, Hình 14.4 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>'
+        '<figcaption>Hình 3. Q tăng theo (a) độ tăng nhiệt độ, (b) khối lượng, (c) chất: nước cần nhiệt gấp 10,8 lần đồng.'
+        '<details class="tl-details tl-more"><summary>Nhãn tiếng Anh</summary>'
+        'Q = nhiệt lượng · m = khối lượng · ΔT = độ tăng nhiệt độ · Cu = đồng · water = nước.</details>'
+        '<small>Hình: OpenStax College Physics 2e, Hình 14.4, CC BY‑NC‑SA 4.0</small>'
         '</figcaption></figure>')
 
 # ======================================================= Hình 4: sơ đồ định luật I cho bài toán bơm (vẽ lại 31/10/2026: chữ >= 14)
@@ -159,7 +157,7 @@ b += line(16, 262, 424, 262, "currentColor", 1.5, "", .5)
 b += text(16, 284, "Nhận vào thì dương: công +60 J", "currentColor", 14, "start", "600")
 b += text(16, 304, "Mất đi thì âm: nhiệt −15 J", "currentColor", 14, "start", "600")
 fig4 = wrap("0 0 440 316", "Sơ đồ định luật I cho một lần ấn bơm: công 60 J truyền vào khí, khí toả ra 15 J, độ biến thiên nội năng bằng 45 J",
-            b, "Hình 4. Một lần bơm: công 60 J vào khí, nhiệt 15 J ra khỏi khí: ΔU = 60 + (−15) = +45 J.")
+            b, "Hình 4. Một lần bơm: ΔU = 60 + (−15) = +45 J.")
 
 # ------------------------------------------------------- thay vào theory.html
 src = open("theory.src.html", encoding="utf8").read()
