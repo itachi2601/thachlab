@@ -75,3 +75,8 @@ Chạy trong tab terminal (Bash sandbox chặn supabase). Báo thầy: tên bài
 - 2026-12-02 · `lint_do_dai.py` đếm cả trạng thái ẩn `.tl-sim__st` của mô phỏng (thực hành cảm ứng từ: 2.285 máy vs 2.115 thật) → đo lại bằng bản bỏ `st-*` ≠ st-0 trước khi cắt thêm.
 - 2026-12-02 · Lỗi hay gặp nhất khi soát (≈ 1/4 bài): ⚠/🔑/tiêu đề Bẫy đặt ngay trên câu hỏi nêu sẵn đáp án; hình có số kết quả đứng trước câu; 🎯 hỏi ý không có trong ô Tập → soát 3 điểm này trước khi gửi kiem-code.
 - 2026-12-02 · Điều phối lô lớn: worker Opus 4 bài/agent + kiem-code (sonnet) tự commit bài ĐẠT bằng `ci.sh` (mảng bash, `git add -A -- <bài>`); zsh không tách từ biến → đừng `git add $P`.
+- 2026-12-02 · HS ảo lô L11 (24 bài): ~17/24 bài còn dòng 🔑 hoặc thân Bẫy nêu sẵn đáp án câu ngay dưới (kể cả sau khi kiem-code đã ĐẠT) → mẫu sửa rẻ, không thêm chữ: đổi 🔑 thành câu hỏi ("Nối nguồn hay đã ngắt: cái gì giữ nguyên?"), bỏ vế kết luận trong thân Bẫy.
+- 2026-12-02 · Agent HS ảo báo "1,496 sai, đúng là 1,499" (sdd-pin) — tự tính hồi quy lại ra 1,4957, bản bài đúng; agent cộng sai ΣI → luôn chạy lại phép tính bằng python trước khi sửa số.
+- 2026-12-02 · "N câu nhớ lại" ở Mục tiêu hay lệch (6 ô Chốt + 1 câu Trả bài = 7) → đếm `grep -c tl-chot-h` + số câu trong hộp Trả bài.
+- 2026-12-02 · Lộ đáp án nằm trong clip `data-khung` (gia_thuyet nói sẵn dung_dua) và trong nhãn hình của bài sát trần 2.200 từ không sửa được trong lô → đưa thầy, đừng tốn lượt thử.
+- 2026-12-02 · Báo cáo HS ảo dài (>1.000 từ/bài) làm phiên chính chạm ~260k context sau 20 bài → prompt ngay từ đầu: ≤ 350 từ, mục A chỉ câu có vai sai, B/C ≤ 3 gạch.
