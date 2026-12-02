@@ -137,9 +137,16 @@
     "có"
    ]
   ],
-  "ghi_chu": "Số liệu tính từ mô hình (minh hoạ), m = 1200 kg, r = 50 m, k = 0,5. Bài toán mẫu dùng hàng v = 10 m/s; biến thể trời mưa k = 0,16 cho F_max = 1920 N, v_max ≈ 8,9 m/s."
+  "ghi_chu": "Số liệu tính từ mô hình (minh hoạ), m = 1200 kg, r = 50 m, k = 0,5. Bài toán mẫu dùng hàng v = 10 m/s; biến thể đường trơn k = 0,16 cho F_max = 1920 N, v_max ≈ 8,9 m/s. Clip: thanh 'ma sát cần có' tỉ lệ v², không hiện số N; đường trượt vẽ gần đúng: rời vòng cua gần theo tiếp tuyến (cung bán kính 3 r tiếp tuyến tại chỗ bắt đầu trượt, minh hoạ). Dự đoán clip: 15 m/s dùng 5400/6000 = 90 % ma sát tối đa; 17 m/s cần 6936 N = ×1,28 > 6000 N → trượt. Ca tự suy cho câu chốt clip: đường ướt, k = 0,25 (ma sát nghỉ tối đa còn một nửa, 3000 N); xe 10 m/s cùng khúc cua cần 2400 N < 3000 N nên vẫn bám (v_max = √(0,25·10·50) ≈ 11,2 m/s)."
  },
  "ket_qua_ky_vong": "F_ht tăng theo v²; xe trượt khi v > √(k·g·r) ≈ 15.8 m/s, không phụ thuộc khối lượng xe.",
+ "gia_thuyet": "Trên đường phẳng, chỉ ma sát nghỉ giữa lốp và mặt đường giữ xe đi theo vòng cua; ma sát này có giá trị tối đa.",
+ "du_doan_neu_dung": "Ma sát cần có tăng theo v²: từ 15 lên 17 m/s (×1,13) thì ma sát cần có ×1,28, vượt mức tối đa nên xe trượt ra ngoài vòng cua.",
+ "khong_chung_minh": [
+  "Số liệu là tính từ mô hình, chưa đo trên xe thật.",
+  "Hình dạng đúng của đường trượt (phụ thuộc ma sát trượt, phanh, đánh lái).",
+  "Đường có nghiêng hoặc có gờ chắn."
+ ],
  "hien_tuong_hay_sai": [
   "Cho rằng tốc độ không đổi thì không có gia tốc.",
   "Vẽ thêm một 'lực hướng tâm' bên cạnh ma sát (đếm một lực hai lần).",
@@ -149,5 +156,15 @@
   "loai": "2d_dong_hoc+so_do_luc",
   "y_tuong": "Xe nhìn từ trên chạy trên cung tròn; thanh trượt v, r, k; mũi tên v (tiếp tuyến), F_ms và a_ht (vào tâm) cập nhật; vượt F_max thì xe trượt theo hướng gần tiếp tuyến.",
   "diem_nhan": "Hỏi trước: tăng tốc độ gấp đôi thì lực cần có gấp mấy (4, không phải 2)."
+ },
+ "video": {
+  "mp4": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-huongtam-01-20261202.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-huongtam-01-20261202.webp",
+  "giay": 50,
+  "nguon": "tự dựng",
+  "da_kiem": "2026-12-02",
+  "tieu_de_hop": "Xem thí nghiệm dựng lại",
+  "nhan": "Ô tô qua cua phẳng: nhanh thêm 2 m/s",
+  "nhin_vao": "Lực đó có giới hạn không?"
  }
 }

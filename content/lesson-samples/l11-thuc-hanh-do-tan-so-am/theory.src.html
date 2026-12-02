@@ -298,8 +298,8 @@
 <div class="tl-trap">
 <h4 data-tap="3.2">Bẫy 1: đếm đỉnh thay vì đếm chu kì</h4>
 
-<p><strong>🔑 $n$ đỉnh liên tiếp = $n - 1$ chu kì</strong></p>
-<p>Giữa hai đỉnh liên tiếp là <strong>một</strong> chu kì.</p>
+<p><strong>🔑 Đếm đỉnh hay đếm khoảng giữa các đỉnh?</strong></p>
+<p>Một chu kì nằm giữa hai điểm nào trên màn?</p>
 
 <p>Núm TIME/DIV ở $0{,}5\ \text{ms/ô}$. Em đếm được $6$ đỉnh dương liên tiếp, từ đỉnh đầu tới đỉnh cuối cách nhau $8{,}0$ ô. Tần số là:</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl29-sure5" value="chac"> Chắc</label> <label><input type="radio" name="tl29-sure5" value="khong"> Không chắc</label></p>
@@ -336,7 +336,7 @@
 <div class="tl-trap">
 <h4 data-tap="5.2">Bẫy 3: lấy biên độ làm tần số</h4>
 
-<p><strong>🔑 Biên độ: to – nhỏ · tần số: cao – trầm</strong></p>
+<p><strong>🔑 Trục dọc hay trục ngang?</strong></p>
 <p>“Sóng cao” trên màn (trục dọc) không có nghĩa là “âm cao”; độ cao đọc ở độ dày sóng theo trục ngang.</p>
 </div>
 
@@ -433,15 +433,15 @@
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: đổi độ chia và số chu kì</p>
-<p>Âm thoa $440\ \text{Hz}$, TIME/DIV đổi sang $0{,}5\ \text{ms/ô}$, đếm $2$ chu kì liên tiếp. Hai chu kì chiếm khoảng:</p>
+<p>Âm thoa $440\ \text{Hz}$, TIME/DIV đổi sang $1\ \text{ms/ô}$, đếm $3$ chu kì liên tiếp. Từ $T = \dfrac{L\,k}{N}$, ba chu kì chiếm khoảng:</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl29-sure8" value="chac"> Chắc</label> <label><input type="radio" name="tl29-sure8" value="khong"> Không chắc</label></p>
 <div class="tl-quiz">
-<input type="radio" name="tl29-q8" id="tl29-q8a"><label for="tl29-q8a" class="tl-opt tl-no">A. $4{,}5$ ô</label>
-<input type="radio" name="tl29-q8" id="tl29-q8b"><label for="tl29-q8b" class="tl-opt tl-no">B. $2{,}3$ ô</label>
-<input type="radio" name="tl29-q8" id="tl29-q8c"><label for="tl29-q8c" class="tl-opt tl-ok">C. $9{,}1$ ô</label>
-<input type="radio" name="tl29-q8" id="tl29-q8d"><label for="tl29-q8d" class="tl-opt tl-no">D. $0{,}57$ ô</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $T = 2{,}27\ \text{ms}$, nên $L = \dfrac{N\,T}{k} = \dfrac{2 \cdot 2{,}27}{0{,}5} \approx 9{,}1$ ô. Độ chia càng nhỏ thì cùng một khoảng thời gian chiếm càng nhiều ô.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A — $4{,}5$ ô chỉ đủ cho một chu kì. B — $2{,}3$ là $T$ tính bằng ms, em lấy làm số ô mà chưa chia cho độ chia. D — $0{,}57$ ô là chép khuôn công thức thành $L = \dfrac{T\,k}{N}$, đúng phải là $L = \dfrac{N\,T}{k}$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<input type="radio" name="tl29-q8" id="tl29-q8a"><label for="tl29-q8a" class="tl-opt tl-no">A. $2{,}3$ ô</label>
+<input type="radio" name="tl29-q8" id="tl29-q8b"><label for="tl29-q8b" class="tl-opt tl-no">B. $4{,}5$ ô</label>
+<input type="radio" name="tl29-q8" id="tl29-q8c"><label for="tl29-q8c" class="tl-opt tl-ok">C. $6{,}8$ ô</label>
+<input type="radio" name="tl29-q8" id="tl29-q8d"><label for="tl29-q8d" class="tl-opt tl-no">D. $0{,}76$ ô</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $T = 2{,}27\ \text{ms}$, nên $L = \dfrac{N\,T}{k} = \dfrac{3 \cdot 2{,}27}{1} \approx 6{,}8$ ô. Độ chia càng nhỏ thì cùng một khoảng thời gian chiếm càng nhiều ô.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A — $2{,}3$ là $T$ tính bằng ms, chỉ đủ cho một chu kì. B — $4{,}5$ ô là hai chu kì, thiếu một. D — $0{,}76$ ô là chép khuôn công thức thành $L = \dfrac{T\,k}{N}$, đúng phải là $L = \dfrac{N\,T}{k}$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 

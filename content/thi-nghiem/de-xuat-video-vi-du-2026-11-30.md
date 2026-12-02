@@ -35,13 +35,13 @@ nên dưới đây chỉ lọc những hộp mà hiện tượng **nhìn thấy 
 | [ ] | 12 · 125 | mayphatdien-04 | mô hình đường dây dài: đèn mờ; qua máy tăng–hạ áp: đèn sáng (cần bộ máy biến áp) |
 
 ## C. Không quay được → ảnh động SVG (`ve-hinh-dong`) hoặc clip tự dựng
-- [ ] 12 · 4 · noinang-03 — thí nghiệm Joule (quả nặng rơi quay cánh khuấy)
-- [ ] 10 · 64 · luc-can-luc-nang-04 — nhảy dù 3 giai đoạn + đồ thị v–t
-- [ ] 10 · 54 · ctbdd-02 — quãng đường phanh gấp 4 khi tốc độ gấp đôi
-- [ ] 10 · 77 · huongtam-01 — xe qua khúc cua, mũi tên ma sát nghỉ hướng tâm
-- [ ] 10 · 70, 71 · dong-nang-the-nang-03, co-nang-bao-toan-03 — tàu lượn / ván trượt trong lòng chảo (một hình, hai bài)
-- [ ] 11 · 41 · cuong-do-dong-dien-03 — electron trôi rất chậm dù đèn sáng tức thì
-- [ ] 12 · 17 · phanbach-03 — Mặt Trời (clip NASA SDO, miền công cộng, ghi nguồn)
+- [x] 12 · 4 · noinang-03 — thí nghiệm Joule (quả nặng rơi quay cánh khuấy)
+- [x] 10 · 64 · luc-can-luc-nang-04 — nhảy dù 3 giai đoạn + đồ thị v–t
+- [x] 10 · 54 · ctbdd-02 — quãng đường phanh gấp 4 khi tốc độ gấp đôi
+- [x] 10 · 77 · huongtam-01 — xe qua khúc cua, mũi tên ma sát nghỉ hướng tâm
+- [x] 10 · 70, 71 · dong-nang-the-nang-03, co-nang-bao-toan-03 — tàu lượn / ván trượt trong lòng chảo (một hình, hai bài)
+- [x] 11 · 41 · cuong-do-dong-dien-03 — electron trôi rất chậm dù đèn sáng tức thì
+- [x] 12 · 17 · phanbach-03 — Mặt Trời (clip NASA SDO, miền công cộng, ghi nguồn)
 
 ## D. Không cần video (~33 hộp)
 Bài toán mẫu / đọc số / tính toán / tình huống tĩnh: an-toan-03, cong-suat-02/03, ctbdd-03, dl1-newton-03, dl2-newton-03,
