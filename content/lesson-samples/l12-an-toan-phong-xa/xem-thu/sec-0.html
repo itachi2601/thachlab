@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,17 +1761,566 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học</p>
 <ul>
-<li>Nêu được <strong>tác hại của tia phóng xạ</strong> và bốn yếu tố quyết định.</li>
-<li>Phân biệt <strong>liều hấp thụ (Gy)</strong> với <strong>liều tương đương (Sv)</strong>.</li>
-<li>Vận dụng ba nguyên tắc <strong>thời gian – khoảng cách – che chắn</strong> để tính liều.</li>
-<li>Nêu được <strong>ứng dụng y tế</strong>, biển cảnh báo, cách <strong>xử lí chất thải phóng xạ</strong>.</li>
+<li>Nêu <strong>tác hại của tia phóng xạ</strong>; phân biệt <strong>Gy</strong> với <strong>Sv</strong>.</li>
+<li>Dùng ba nguyên tắc <strong>thời gian – khoảng cách – che chắn</strong> để tính liều.</li>
+<li>Nêu <strong>ứng dụng y tế</strong>, biển cảnh báo, <strong>xử lí chất thải phóng xạ</strong>.</li>
 </ul>
-<p>Cuối bài, em trả lời được <strong>6 câu Trả bài</strong>; khoảng 17 phút · 8 câu tự kiểm tra.</p>
+<p>Cuối bài, em trả lời được <strong>6 câu nhớ lại</strong> (ô Chốt mục và Trả bài); khoảng 16 phút · 8 câu tự kiểm tra.</p>
 </div>
 
+<h3 data-tap="1.2-3">I. Mở bài: người đứng sau tấm chắn chì</h3>
+
+<p>Bệnh viện xạ trị áp sát: nguồn $^{192}_{77}\text{Ir}$ đặt sát khối u; kỹ thuật viên bấm nút từ xa, đứng sau tấm chắn chì.</p>
+
+<p>Vì sao phải lùi xa và che chắn?</p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 72 440 172" role="img" aria-label="Sơ đồ xạ trị áp sát trong bệnh viện: nguồn đặt sát khối u, tấm chắn chì ở giữa, kỹ thuật viên đứng xa 3 m, ở ít phút, đeo liều kế"><defs><marker id="f1-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f1-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f1-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f1-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><line x1="14" y1="196" x2="426" y2="196" stroke="currentColor" stroke-width="2" opacity="0.9"/><rect x="16" y="166" width="104" height="26" rx="4" fill="rgba(148,163,184,.18)" stroke="currentColor" stroke-width="2"/><text x="68" y="184" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">bệnh nhân</text><circle cx="68" cy="158" r="7" fill="#fb923c"/><text x="14" y="122" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">nguồn Ir-192</text><line x1="44" y1="128" x2="62" y2="151" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.9"/><line x1="78" y1="158" x2="234" y2="114" stroke="#fb923c" stroke-width="2.4"/><path d="M224.2,111.5 L234.0,114.0 L226.9,121.3" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="78" y1="158" x2="234" y2="150" stroke="#fb923c" stroke-width="2.4"/><path d="M225.0,145.4 L234.0,150.0 L225.5,155.5" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="78" y1="158" x2="234" y2="186" stroke="#fb923c" stroke-width="2.4"/><path d="M226.2,179.4 L234.0,186.0 L224.4,189.4" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="118" y="100" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">tia gamma</text><rect x="240" y="100" width="16" height="96" rx="3" fill="rgba(148,163,184,.45)" stroke="currentColor" stroke-width="2"/><text x="248" y="90" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">tấm chắn chì</text><circle cx="340" cy="114" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="340" y1="124" x2="340" y2="156" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="340" y1="132" x2="328" y2="154" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="340" y1="132" x2="352" y2="154" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="340" y1="156" x2="329" y2="195" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="340" y1="156" x2="351" y2="195" stroke="currentColor" stroke-width="2.5" opacity="1"/><rect x="350" y="127" width="13" height="11" rx="2" fill="rgba(52,211,153,.45)" stroke="#34d399" stroke-width="1.6"/><text x="368" y="137" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">liều kế</text><circle cx="412" cy="162" r="13" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="412" y1="162" x2="412" y2="153" stroke="#38bdf8" stroke-width="2" opacity="1"/><line x1="412" y1="162" x2="419" y2="165" stroke="#38bdf8" stroke-width="2" opacity="1"/><text x="432" y="192" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="end">ở ít phút</text><line x1="68" y1="214" x2="340" y2="214" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.8"/><line x1="68" y1="208" x2="68" y2="220" stroke="currentColor" stroke-width="1.2" opacity="1"/><line x1="340" y1="208" x2="340" y2="220" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="204" y="234" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">khoảng cách 3 m</text></svg><figcaption>Hình 1. Xạ trị áp sát: nguồn sát khối u; người đứng xa, sau tấm chắn chì, ở ít phút và đeo liều kế — đủ ba nguyên tắc an toàn.</figcaption></figure>
+
+<div class="tl-box tl-box--think tl-note">
+<p class="tl-label">🤔 Dự đoán trước khi học</p>
+<p>Kỹ thuật viên lùi từ 1 m ra 3 m. Suất liều ở chỗ mới sẽ:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q0" id="tl19-q0a"><label for="tl19-q0a" class="tl-opt tl-no">A. Giảm 3 lần</label>
+<input type="radio" name="tl19-q0" id="tl19-q0b" checked><label for="tl19-q0b" class="tl-opt tl-ok">B. Giảm 9 lần</label>
+<input type="radio" name="tl19-q0" id="tl19-q0c"><label for="tl19-q0c" class="tl-opt tl-no">C. Không đổi, chỉ cần đứng lâu hơn</label>
+<input type="radio" name="tl19-q0" id="tl19-q0d"><label for="tl19-q0d" class="tl-opt tl-no">D. Tăng lên vì nguồn phát mọi hướng</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng hướng.</strong> Bức xạ toả ra mọi hướng nên lùi xa thì cùng lượng tia trải trên diện tích lớn hơn nhiều. Mục II.3 đo nhịp đếm theo khoảng cách để kiểm dự đoán này.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Bức xạ toả ra mọi hướng: lùi xa thì cùng một lượng tia trải trên diện tích lớn hơn, mà diện tích tăng nhanh hơn khoảng cách. Mục II.3 có thí nghiệm kiểm. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h3 data-tap="1.4">II. Kiến thức</h3>
+
+<h4 data-tap="1.4">1. Tia phóng xạ gây hại cho cơ thể thế nào</h4>
+
+<p><strong>🔑 Không thấy · Ion hoá · Phá tế bào</strong></p>
+
+<ul>
+<li><strong>Tia phóng xạ không nhìn thấy được</strong>; nó <strong>ion hoá</strong> môi trường, gây <strong>hiệu ứng quang điện, phát xạ thứ cấp</strong>, xuyên qua lớp vật chất mỏng và làm đen kính ảnh.</li>
+<li>Trong cơ thể, tia phá huỷ phân tử sinh học, làm hỏng <strong>tế bào</strong> — nặng nhất ở tế bào phân chia nhanh.</li>
+<li>Bốn yếu tố quyết định: <strong>cường độ</strong> chùm tia, <strong>khả năng ion hoá</strong>, <strong>khả năng đâm xuyên</strong>, <strong>thời gian chiếu</strong>.</li>
+</ul>
+
+<p>Liều thấp gây đỏ da, rụng tóc; liều cao gây bỏng xạ, suy tuỷ xương.</p>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: vì sao tia phóng xạ "ưa" tế bào đang phân chia?</summary>
+<p>Tế bào phân chia phải mở xoắn ADN để sao chép, nên ADN dễ đứt và ít có thời gian sửa chữa hơn tế bào đã biệt hoá. Vì vậy các cơ quan thay tế bào nhanh — tuỷ xương, niêm mạc ruột, tuyến sinh dục, nang tóc — phản ứng sớm nhất với phóng xạ. Cùng một liều, trẻ em và thai nhi chịu ảnh hưởng nặng hơn người lớn.</p>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 1.</strong> Hai kỹ thuật viên cùng đứng cách nguồn 2 m; A vào 5 phút, B vào 20 phút. Vì sao B nhận liều hơn?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q1" id="tl19-q1a" checked><label for="tl19-q1a" class="tl-opt tl-ok">A. Vì thời gian chiếu xạ dài hơn</label>
+<input type="radio" name="tl19-q1" id="tl19-q1b"><label for="tl19-q1b" class="tl-opt tl-no">B. Vì đứng lâu thì khả năng đâm xuyên mạnh dần</label>
+<input type="radio" name="tl19-q1" id="tl19-q1c"><label for="tl19-q1c" class="tl-opt tl-no">C. Vì nguồn phóng xạ mạnh dần trong lúc chiếu</label>
+<input type="radio" name="tl19-q1" id="tl19-q1d"><label for="tl19-q1d" class="tl-opt tl-no">D. Không ai nhận nhiều hơn, vì cùng khoảng cách</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cùng khoảng cách thì liều nhận được tỉ lệ thuận với <em>thời gian</em> phơi nhiễm: B ở trong 20 phút nên nhận gấp 4 lần A.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Khả năng đâm xuyên và độ mạnh của nguồn là <em>tính chất của nguồn và loại tia</em>, không đổi theo thời gian đứng gần. Thứ duy nhất tăng lên khi đứng lâu là thời gian chiếu xạ, và liều tỉ lệ thuận với nó. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tia phóng xạ gây hại cho cơ thể thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Tia phóng xạ ion hoá môi trường, phá huỷ phân tử sinh học, hỏng tế bào; nặng nhất ở tế bào phân chia nhanh.</li>
+<li>Bốn yếu tố: cường độ chùm tia, khả năng ion hoá, khả năng đâm xuyên, thời gian chiếu.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="1.5-2.1">2. Liều hấp thụ (Gy) và liều tương đương (Sv)</h4>
+
+<p><strong>🔑 Gy đo năng lượng · Sv đo nguy cơ</strong></p>
+
+<ul>
+<li><strong>Liều hấp thụ</strong>: năng lượng mỗi kg mô hấp thụ; đơn vị <strong>gray</strong>, $1\ \text{Gy} = 1\ \text{J/kg}$.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Liều hấp thụ</p>
+<p>$$D = \dfrac{E}{m}$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$D$</span><span>liều hấp thụ (Gy)</span></li>
+<li><span class="tl-sym">$E$</span><span>năng lượng bức xạ mô hấp thụ (J)</span></li>
+<li><span class="tl-sym">$m$</span><span>khối lượng mô (kg)</span></li>
+</ul>
+</div>
+
+<ul>
+<li><strong>Hệ số chất lượng</strong> $w_R$: tia X, gamma, beta có $w_R = 1$; neutron 5–20; alpha $w_R = 20$.</li>
+<li><strong>Liều tương đương</strong>: mức nguy hiểm quy về tia X; đơn vị <strong>sievert</strong> (Sv), thường dùng mSv.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Liều tương đương</p>
+<p>$$H = w_R\,D$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$H$</span><span>liều tương đương (Sv)</span></li>
+<li><span class="tl-sym">$w_R$</span><span>hệ số chất lượng của loại tia, không có đơn vị</span></li>
+<li><span class="tl-sym">$D$</span><span>liều hấp thụ (Gy)</span></li>
+</ul>
+</div>
+
+<ul>
+<li><strong>Suất liều</strong> $\dot H$ (đọc "H chấm"): liều trong một đơn vị thời gian.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Liều từ suất liều</p>
+<p>$$H = \dot H\,t$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$H$</span><span>liều nhận được (µSv hoặc mSv)</span></li>
+<li><span class="tl-sym">$\dot H$</span><span>suất liều (µSv/h hoặc mSv/h)</span></li>
+<li><span class="tl-sym">$t$</span><span>thời gian phơi nhiễm (h)</span></li>
+</ul>
+</div>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 230" role="img" aria-label="Thang liều lôgarit với các mốc: chụp X-quang ngực, phông tự nhiên, chụp CT, giới hạn nghề nghiệp và liều gây chết"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="20" fill="currentColor" font-size="13" font-weight="600" text-anchor="start">liều (mSv), thang lôgarit</text><rect x="206" y="98" width="220" height="24" rx="4" fill="rgba(248,113,113,.13)" stroke="#f87171" stroke-width="1" stroke-dasharray="4 3"/><line x1="30" y1="110" x2="426" y2="110" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="40" y1="104" x2="40" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="40" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">0,1</text><line x1="112" y1="104" x2="112" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="112" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1</text><line x1="184" y1="104" x2="184" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="184" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10</text><line x1="256" y1="104" x2="256" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="256" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">100</text><line x1="328" y1="104" x2="328" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="328" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">1000</text><line x1="400" y1="104" x2="400" y2="116" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="400" y="140" fill="currentColor" font-size="13" font-weight="600" text-anchor="middle">10000</text><circle cx="40" cy="110" r="4" fill="#38bdf8"/><line x1="40" y1="102" x2="40" y2="58" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="32" y="50" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">X-quang ngực 0,1</text><circle cx="139" cy="110" r="4" fill="#34d399"/><line x1="139" y1="118" x2="139" y2="154" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="143" y="170" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">phông 2,4/năm</text><circle cx="173" cy="110" r="4" fill="#fb923c"/><line x1="173" y1="102" x2="173" y2="58" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="165" y="50" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">chụp CT 7</text><circle cx="206" cy="110" r="4" fill="#f87171"/><line x1="206" y1="118" x2="206" y2="154" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="200" y="170" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">giới hạn nghề 20/năm</text><circle cx="371" cy="110" r="4" fill="#f87171"/><line x1="371" y1="102" x2="371" y2="58" stroke="#f87171" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/><text x="432" y="50" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">gây chết 4000</text><text x="432" y="196" fill="#f87171" font-size="13" font-weight="700" text-anchor="end">vùng đỏ: vượt giới hạn nghề</text><text x="14" y="220" fill="currentColor" font-size="13" font-weight="500" text-anchor="start">mỗi vạch gấp 10 lần vạch trước</text></svg><figcaption>Hình 2. Thang liều lôgarit, từ X-quang ngực 0,1 mSv tới liều gây chết khoảng 4 000 mSv.</figcaption></figure>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: bảng tra nhanh và vài mốc liều nên nhớ</summary>
+<table class="tl-table">
+<thead>
+<tr><th>Đại lượng (đơn vị)</th><th>Nghĩa ngắn và cách dùng</th></tr>
+</thead>
+<tbody>
+<tr><td>Liều hấp thụ $D$ (Gy)</td><td>năng lượng mô nhận được trên mỗi kg; không phân biệt loại tia</td></tr>
+<tr><td>Liều tương đương $H$ (Sv)</td><td>mức nguy hiểm sinh học; dùng để so với giới hạn an toàn</td></tr>
+<tr><td>Suất liều (µSv/h)</td><td>liều trong mỗi giờ; máy đo hiện con số này</td></tr>
+</tbody>
+</table>
+<ul>
+<li>Phông bức xạ tự nhiên: khoảng <strong>2,4 mSv/năm</strong>.</li>
+<li>Một lần chụp X-quang ngực: khoảng <strong>0,1 mSv</strong>; một lần chụp cắt lớp CT: khoảng <strong>7 mSv</strong>.</li>
+<li>Giới hạn nghề nghiệp: <strong>20 mSv/năm</strong>; dân thường <strong>1 mSv/năm</strong>.</li>
+<li>Chiếu toàn thân khoảng <strong>4 000 mSv</strong> làm chết một nửa số người nếu không cấp cứu.</li>
+</ul>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl19-q2conf" value="chac"> Chắc</label> <label><input type="radio" name="tl19-q2conf" value="khong"> Không chắc</label></p>
+<p><strong>Câu 2.</strong> Mẫu mô phơi nhiễm tia alpha, nhận liều hấp thụ $D = 0{,}05\ \text{Gy}$. Liều tương đương là:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q2" id="tl19-q2a"><label for="tl19-q2a" class="tl-opt tl-no">A. $0{,}05\ \text{Sv}$</label>
+<input type="radio" name="tl19-q2" id="tl19-q2b" checked><label for="tl19-q2b" class="tl-opt tl-ok">B. $1\ \text{Sv}$</label>
+<input type="radio" name="tl19-q2" id="tl19-q2c"><label for="tl19-q2c" class="tl-opt tl-no">C. $0{,}05\ \text{Gy}$ — vì Sv và Gy là một</label>
+<input type="radio" name="tl19-q2" id="tl19-q2d"><label for="tl19-q2d" class="tl-opt tl-no">D. $0{,}0025\ \text{Sv}$</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $H = w_R D = 20 \times 0{,}05 = 1\ \text{Sv}$. Alpha có $w_R = 20$ nên cùng một liều hấp thụ, nó gây hại gấp 20 lần tia X.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba lỗi nằm ở ba phương án còn lại:<br>A là quên <em>hệ số chất lượng</em> $w_R$.<br>C là gộp Gy với Sv (Gy đo năng lượng, Sv đo nguy cơ).<br>D là <em>chia</em> cho 20 thay vì nhân.<br>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Liều hấp thụ và liều tương đương khác nhau thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·5, 2·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$D = E/m$ (Gy), $1\ \text{Gy} = 1$ J/kg; $H = w_R D$ (Sv): X, $\gamma$, $\beta$ có $w_R = 1$, $\alpha$ có $w_R = 20$, neutron 5–20.</li>
+<li>Suất liều $\dot H$ (µSv/h): liều = suất liều × thời gian.</li>
+<li>Mốc: phông 2,4 mSv/năm · X-quang ngực 0,1 mSv · CT 7 mSv · nghề nghiệp 20, dân thường 1 mSv/năm.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.2-3">3. Ba nguyên tắc: thời gian – khoảng cách – che chắn</h4>
+
+<p><strong>🔑 Nhanh · Xa · Chắn đủ</strong></p>
+
+<!--video:tn-l12-antoanpx-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-antoanpx-01&quot;,&quot;ten&quot;:&quot;Lùi xa nguồn phóng xạ: máy Geiger đếm thế nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-01-20261121.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-01-20261121.webp&quot;,&quot;tong_giay&quot;:49.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Nhịp đếm tỉ lệ nghịch với bình phương khoảng cách.&quot;,&quot;kiem&quot;:&quot;Lùi xa nguồn thì nhịp đếm ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:2.7,&quot;chu&quot;:&quot;Ở 0,5 m máy đếm 1454 xung/phút. Lùi ra 1 m thì còn bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.4,&quot;chu&quot;:&quot;Nguồn gamma, máy Geiger, thước dây.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:11.8,&quot;chu&quot;:&quot;Từ 0,5 m ra 1 m, nhịp thực giảm từ 1454 còn 360 xung/phút, khoảng 4 lần.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:20.9,&quot;chu&quot;:&quot;Nhịp thực tỉ lệ nghịch với d²: cùng số hạt trải trên diện tích tăng theo d².&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:27.8,&quot;chu&quot;:&quot;Không cho biết tác hại lên cơ thể: máy chỉ đếm xung, cần liều tương đương Sv.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.25,&quot;cau_hoi&quot;:&quot;Ở 0,5 m: 1454 xung/phút (đã trừ phông). Lùi ra 1 m thì còn bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Còn khoảng 1/2&quot;,&quot;B. Còn khoảng 1/4&quot;,&quot;C. Còn khoảng 1/8&quot;,&quot;D. Gần như không đổi&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Xa gấp 2 thì cùng số hạt trải trên diện tích gấp 4, nên nhịp thực còn khoảng 1/4: từ 1454 xuống 360 xung/phút.&quot;,&quot;giai_thich_sai&quot;:&quot;Xa gấp 2 thì diện tích hạt trải ra tăng mấy lần? Xem số đếm ở 1 m ngay đoạn kế.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:45.2,&quot;cau_hoi&quot;:&quot;Lùi đầu dò từ 1 m ra 6 m. Nhịp thực (đã trừ phông) giảm khoảng mấy lần?&quot;,&quot;chon&quot;:[&quot;A. 6 lần&quot;,&quot;B. 25 lần&quot;,&quot;C. 12 lần&quot;,&quot;D. 36 lần&quot;],&quot;dung&quot;:3,&quot;giai_thich&quot;:[&quot;6 là tỉ số khoảng cách (6 : 1). Nhịp thực tỉ lệ nghịch với d², nên phải bình phương tỉ số này: 6² = 36 lần.&quot;,&quot;25 = 5², tức lấy hiệu 6 − 1 = 5 m rồi bình phương. Phải lấy tỉ số khoảng cách mới/cũ: 6 : 1 = 6, nên giảm 6² = 36 lần.&quot;,&quot;12 = 2 × 6 là nhân đôi tỉ số chứ chưa bình phương. Tỉ số khoảng cách là 6, bình phương được 36 lần.&quot;,&quot;Khoảng cách gấp 6 : 1 = 6 lần nên nhịp thực giảm 6² = 36 lần. Theo mô hình 1/r² (không phải số đo thật): từ 360 còn khoảng 10 xung/phút, đã nhỏ hơn cả phông 30 xung/phút.&quot;]}}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Đo suất liều ở 1 m, 2 m, 3 m</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-01-20261121.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-01-20261121.webp" controls preload="none" playsinline title="đo suất liều ở 1 m, 2 m, 3 m" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Lùi xa gấp đôi thì số đếm giảm còn bao nhiêu phần?</p>
+</div>
+
+
+
+
+<details class="tl-details tl-more">
+<summary>📊 Bấm xem: bảng số đếm, em tự tính một ô</summary>
+<p>Mỗi chỗ đếm 5 phút; phông đếm 10 phút được 304 xung, tức 30 xung/phút.</p>
+<div class="table-scroll"><table class="tl-table tl-table--data">
+<thead><tr><th>$d$ (m)</th><th>Nhịp đo (xung/phút)</th><th>Nhịp thực $N$ (xung/phút)</th><th>$N d^2$</th></tr></thead>
+<tbody>
+<tr><td>0,5</td><td>1484</td><td>1454</td><td>364</td></tr>
+<tr><td>1,0</td><td>390</td><td>360</td><td>360</td></tr>
+<tr><td>1,5</td><td>196</td><td>166</td><td>374</td></tr>
+<tr><td>2,0</td><td>119</td><td>89</td><td>em tự tính</td></tr>
+<tr><td>3,0</td><td>71</td><td>41</td><td>369</td></tr>
+</tbody></table></div>
+<p>Em tự tính ô $N d^2$ ở dòng 2,0 m rồi so với các ô còn lại.</p>
+<p>Các ô không bằng nhau tuyệt đối vì phép đếm là ngẫu nhiên: đếm được $N$ xung thì độ lệch cỡ $\sqrt{N}$ xung. Ở 3 m, 5 phút đếm được tổng cộng khoảng 355 xung (gồm cả phông), lệch cỡ ±19 xung, tức khoảng 5%.</p>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 236" role="img" aria-label="Đồ thị suất liều còn lại theo khoảng cách: giảm nhanh theo bình phương khoảng cách, ở 2 m còn 25 phần trăm"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><line x1="56" y1="190" x2="420" y2="190" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="56" y1="190" x2="56" y2="40" stroke="currentColor" stroke-width="2" opacity="1"/><text x="6" y="16" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">suất liều tương đối (%)</text><text x="420" y="228" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">d (m)</text><line x1="50" y1="190.0" x2="56" y2="190.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="44" y="195.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">0</text><line x1="50" y1="152.5" x2="56" y2="152.5" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="44" y="157.5" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">25</text><line x1="50" y1="115.0" x2="56" y2="115.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="44" y="120.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">50</text><line x1="50" y1="77.5" x2="56" y2="77.5" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="44" y="82.5" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">75</text><line x1="50" y1="40.0" x2="56" y2="40.0" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="44" y="45.0" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">100</text><line x1="85.66" y1="190" x2="85.66" y2="196" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="159.81" y1="190" x2="159.81" y2="196" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="233.96" y1="190" x2="233.96" y2="196" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="308.11" y1="190" x2="308.11" y2="196" stroke="currentColor" stroke-width="1.4" opacity="1"/><line x1="382.26000000000005" y1="190" x2="382.26000000000005" y2="196" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="85.66" y="212" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">1</text><text x="233.96" y="212" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">2</text><text x="382.26000000000005" y="212" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">3</text><polyline fill="none" stroke="#34d399" stroke-width="2.4" points="85.7,40.0 93.1,53.9 100.5,66.0 107.9,76.6 115.3,85.8 122.7,94.0 130.2,101.2 137.6,107.7 145.0,113.5 152.4,118.7 159.8,123.3 167.2,127.6 174.6,131.4 182.1,134.9 189.5,138.1 196.9,141.0 204.3,143.7 211.7,146.2 219.1,148.4 226.5,150.6 234.0,152.5 241.4,154.3 248.8,156.0 256.2,157.6 263.6,159.0 271.0,160.4 278.4,161.6 285.9,162.8 293.3,164.0 300.7,165.0 308.1,166.0 315.5,166.9 322.9,167.8 330.4,168.6 337.8,169.4 345.2,170.2 352.6,170.9 360.0,171.5 367.4,172.2 374.8,172.8 382.3,173.3 389.7,173.9 397.1,174.4 404.5,174.9 411.9,175.4"/><circle cx="85.66" cy="40.0" r="4" fill="#34d399"/><text x="92.66" y="36.0" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">100%</text><circle cx="159.81" cy="123.33333333333333" r="4" fill="#34d399"/><text x="166.81" y="119.33333333333333" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">44%</text><circle cx="233.96" cy="152.5" r="4" fill="#34d399"/><text x="240.96" y="148.5" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">25%</text><circle cx="382.26000000000005" cy="173.33333333333334" r="4" fill="#34d399"/><text x="389.26000000000005" y="169.33333333333334" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">11%</text><line x1="85.66" y1="44" x2="233.96" y2="44" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.8"/><line x1="233.96" y1="44" x2="233.96" y2="148" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 4" opacity="0.8"/><text x="150" y="36" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">d gấp đôi → suất liều còn 1/4</text></svg><figcaption>Hình 3. Suất liều giảm theo bình phương khoảng cách: ở 2 m còn 25%, ở 3 m còn 11%.</figcaption></figure>
+<p><small>Số liệu minh hoạ, không phải số đo thật: tính từ mô hình nhịp thực bằng $360/d^2$ xung/phút ($d$ tính bằng m), phông 30 xung/phút, số đếm rút ngẫu nhiên theo phân bố Poisson.</small></p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⚖ Bấm xem: sai số làm $N d^2$ lệch theo chiều nào</summary>
+<p><strong>Quên trừ phông:</strong> ở xa, nhịp thực nhỏ nên phông chiếm phần lớn nhịp đo. Tích tính bằng nhịp đo <em>tăng</em> dần theo $d$ (ở 3 m thành $71 \times 9 \approx 640$ thay vì khoảng 370), dễ tưởng quy luật sai.</p>
+<p><strong>Đo $d$ tới bề mặt nguồn thay vì tâm nguồn:</strong> $d$ ghi nhỏ hơn thật, lệch tương đối lớn nhất ở gần, nên $N d^2$ ở gần <em>nhỏ hơn</em> các ô ở xa.</p>
+<p><strong>Cách giảm:</strong> đo phông rồi trừ; đếm lâu hơn để độ lệch tương đối nhỏ đi; đo $d$ tới tâm nguồn.</p>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 3.</strong> Về thí nghiệm trên, phát biểu nào <strong>sai</strong>?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q3" id="tl19-q3a"><label for="tl19-q3a" class="tl-opt tl-no">A. Từ 1 m ra 2 m, nhịp đếm thực còn khoảng một phần tư</label>
+<input type="radio" name="tl19-q3" id="tl19-q3b"><label for="tl19-q3b" class="tl-opt tl-no">B. $N d^2$ gần không đổi nên suất liều tỉ lệ nghịch bình phương khoảng cách</label>
+<input type="radio" name="tl19-q3" id="tl19-q3c" checked><label for="tl19-q3c" class="tl-opt tl-ok">C. Nhịp đếm giảm chủ yếu do không khí hấp thụ tia</label>
+<input type="radio" name="tl19-q3" id="tl19-q3d"><label for="tl19-q3d" class="tl-opt tl-no">D. Sát nguồn lớn, không phải nguồn điểm, quy luật không dùng được</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý C sai.</strong> Nhịp đếm giảm vì cùng số hạt trải trên mặt cầu diện tích $4\pi d^2$ ngày càng lớn. Không khí chặn tia gamma rất ít trên vài mét, nên thí nghiệm mới bỏ qua được. A là hiện tượng, B là kết luận, D là giới hạn: ba ý đó đúng.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A, B, D lần lượt là hiện tượng, kết luận, giới hạn: đều đúng. Ý sai nằm ở <em>cơ chế</em>. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<ul>
+<li><strong>Giảm thời gian:</strong> liều tỉ lệ thuận thời gian.</li>
+<li><strong>Tăng khoảng cách:</strong> xem công thức dưới.</li>
+</ul>
+
+<div class="tl-fx">
+<p class="tl-fx-name">Suất liều theo khoảng cách (nguồn điểm)</p>
+<p>$$\dot H \sim \dfrac{1}{r^2}$$</p>
+<p>$$\dfrac{\dot H_2}{\dot H_1} = \left(\dfrac{r_1}{r_2}\right)^2$$</p>
+<ul class="tl-fx-def">
+<li><span class="tl-sym">$\dot H_1$, $\dot H_2$</span><span>suất liều (µSv/h)</span></li>
+<li><span class="tl-sym">$r_1$, $r_2$</span><span>khoảng cách tới nguồn (m)</span></li>
+</ul>
+</div>
+
+<ul>
+<li><strong>Che chắn:</strong> giấy chặn alpha; nhôm chặn beta; chì, bê tông dày chặn gamma và tia X.</li>
+</ul>
+
+
+<details class="tl-details" data-exp="tn-l12-antoanpx-02">
+<summary>🔬 Bấm xem: ba tấm chắn — giấy, nhôm, chì</summary>
+<figure class="fig" data-tl="1"><img src="/assets/hinh/l12-an-toan-phong-xa/xuyen-qua-che-chan.webp" alt="Ba mũi tên alpha, beta, gamma tới tờ giấy, tấm nhôm và khối chì: alpha dừng ở giấy, beta dừng ở nhôm, gamma yếu đi sau chì" loading="lazy" width="900" height="476" style="max-width:100%;height:auto"><figcaption>α dừng ở giấy, β dừng ở nhôm, γ yếu đi qua chì.<br>Hình: Stannered, Ehamberg, Wikimedia Commons, CC BY 2.5</figcaption></figure>
+<p><strong>Làm:</strong> giữ máy đo cách nguồn 1 m, lần lượt chèn vào giữa tờ giấy, tấm nhôm 3 mm và tấm chì 5 mm; mỗi lần đếm 1 phút. <strong>Quan sát:</strong> bảng dưới. <strong>Rút ra:</strong> "có tấm chắn" chưa đủ — phải đúng vật liệu và đủ dày mới giảm được liều.</p>
+<table class="tl-table">
+<thead>
+<tr><th>Vật liệu chèn (dày)</th><th>Số đếm/phút còn lại</th></tr>
+</thead>
+<tbody>
+<tr><td>không chắn</td><td>360</td></tr>
+<tr><td>giấy (0,1 mm)</td><td>355</td></tr>
+<tr><td>nhôm (3 mm)</td><td>335</td></tr>
+<tr><td>chì (5 mm)</td><td>154</td></tr>
+</tbody>
+</table>
+</details>
+<!--video:tn-l12-antoanpx-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-antoanpx-02&quot;,&quot;ten&quot;:&quot;Giấy, nhôm, chì chắn trước chùm gamma&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-02-20261126.mp4&quot;,&quot;tong_giay&quot;:48.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Gamma xuyên qua giấy và nhôm mỏng; chỉ tấm chì đủ dày làm yếu rõ, mỗi 5 mm chì nhân số đếm khoảng 0,43.&quot;,&quot;kiem&quot;:&quot;Tấm chắn nào làm giảm rõ số đếm gamma?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Chèn giấy, nhôm 3 mm, chì 5 mm. Số đếm đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.8,&quot;chu&quot;:&quot;Nguồn gamma, đầu dò cách 1 m, đếm 1 phút.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.4,&quot;chu&quot;:&quot;Không chắn 360; giấy 355; nhôm 335; chì 154.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:22.4,&quot;chu&quot;:&quot;Giấy lệch trong sai số; nhôm 3 mm giảm ít (còn 0,93); chì 5 mm giảm rõ (còn 0,43).&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:30.2,&quot;chu&quot;:&quot;Nguồn chỉ phát gamma: chưa thử giấy có chặn α.\nChưa đo liều trên cơ thể người.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.7,&quot;cau_hoi&quot;:&quot;Chùm gamma cho 360 xung/phút ở đầu dò cách nguồn 1 m. Lần lượt chèn giấy, nhôm 3 mm, chì 5 mm. Số đếm đổi thế nào?&quot;,&quot;chon&quot;:[&quot;A. Giấy làm giảm mạnh nhất&quot;,&quot;B. Ba tấm giảm gần bằng nhau&quot;,&quot;C. Chỉ tấm chì làm giảm rõ&quot;,&quot;D. Tấm nào cũng chặn hết&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Giấy còn 355 (lệch trong sai số ±19), nhôm 3 mm còn 335 (giảm ít), chì 5 mm còn 154 (khoảng 0,43 lần). Gamma xuyên tốt, cần chì đủ dày.&quot;,&quot;giai_thich_sai&quot;:&quot;Gamma xuyên giấy và nhôm mỏng gần như nguyên vẹn (355, 335); chì 5 mm giảm rõ nhưng không chặn hết (còn 154).&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43,&quot;cau_hoi&quot;:&quot;Thay tấm chì 5 mm bằng tấm chì cùng độ dày nhưng hẹp hơn chùm tia, một phần tia lọt qua mép tới đầu dò. Số đếm khi đó thế nào?&quot;,&quot;chon&quot;:[&quot;A. Nhỏ hơn 154 xung/phút&quot;,&quot;B. Đúng bằng 154 xung/phút&quot;,&quot;C. Lớn hơn 154 xung/phút&quot;,&quot;D. Bằng 0 xung/phút&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Tia lọt qua mép không bị chì làm yếu, nên cộng thêm vào số đếm chứ không bớt đi.&quot;,&quot;154 là khi chì phủ kín chùm; phần tia lọt qua mép đến thẳng đầu dò làm số đếm tăng thêm.&quot;,&quot;Phần tia lọt mép không qua chì, đến thẳng đầu dò; cộng với phần xuyên qua chì nên số đếm lớn hơn 154.&quot;,&quot;Chì phủ kín cũng chỉ làm yếu (còn 154), không chặn hết; tia lọt mép còn làm số đếm lớn hơn nữa.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Tấm chắn giấy, nhôm, chì</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-02-20261126.webp" controls preload="none" playsinline title="tấm chắn giấy, nhôm, chì" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Số đếm sau mỗi tấm chắn.</p>
+</div>
+
+<!--video:sau:tn-l12-antoanpx-02-->
+<div class="tl-box tl-box--video tl-note">
+<p class="tl-label">🎬 Xem video: ba tia, ba tấm chắn</p>
+<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/bPF2dKzEHac?rel=0&start=10&end=45" title="ba tia, ba tấm chắn" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p><strong>Nhìn vào:</strong> Tấm nào chặn được tia alpha, beta, gamma?</p>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Phát biểu ba nguyên tắc an toàn phóng xạ.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2, 2·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Thời gian: liều tỉ lệ thuận với $t$.</li>
+<li>Khoảng cách: $\dot H \sim 1/r^2$, $\dfrac{\dot H_2}{\dot H_1} = \left(\dfrac{r_1}{r_2}\right)^2$.</li>
+<li>Che chắn: giấy chặn $\alpha$; nhôm chặn $\beta$; chì, bê tông dày chặn $\gamma$ và tia X.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.4">4. Biển cảnh báo và liều kế cá nhân</h4>
+
+<p><strong>🔑 Ba cánh · Nền vàng · Đeo liều kế</strong></p>
+
+<ul>
+<li><strong>Biển cảnh báo phóng xạ</strong> (ba cánh quạt): đặt <strong>tại khu vực có thiết bị phát tia phóng xạ</strong>, <strong>trên thiết bị</strong> và <strong>trên vật chứa nguồn</strong>.</li>
+<li>Mục đích: cảnh báo mọi người <strong>không tiếp cận</strong>, không làm hỏng thiết bị; kèm vạch giới hạn, khoá liên động.</li>
+<li><strong>Liều kế cá nhân</strong> (phim, TLD) đeo trên ngực, đọc định kì, ghi sổ để so với giới hạn liều.</li>
+</ul>
+
+<details class="tl-details" data-exp="tn-l12-antoanpx-04">
+<summary>🔬 Bấm xem thí nghiệm: đọc liều kế cá nhân sau bốn tuần</summary>
+<p><strong>Làm:</strong> một kỹ thuật viên đeo liều kế TLD trong phòng chụp; mỗi tuần gửi đọc một tấm, ghi kết quả đã trừ liều phông phòng đọc. <strong>Quan sát:</strong> bảng dưới, tổng bốn tuần khoảng 0,46 mSv. <strong>Rút ra:</strong> liều nghề nghiệp phải <em>đo</em> và <em>ghi sổ</em>, không đoán; lấy liều trung bình mỗi tuần nhân với số tuần làm việc trong năm (khoảng 50 tuần) rồi so với 20 mSv/năm.</p>
+<p><strong>Tính thử:</strong> trung bình $0{,}46/4 \approx 0{,}115$ mSv/tuần.<br>Nhân 50 tuần được khoảng $5{,}8$ mSv/năm, dưới giới hạn 20 mSv/năm.</p>
+<table class="tl-table">
+<thead>
+<tr><th>Tuần</th><th>Liều đọc trên liều kế (mSv)</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>0,12</td></tr>
+<tr><td>2</td><td>0,09</td></tr>
+<tr><td>3</td><td>0,15</td></tr>
+<tr><td>4</td><td>0,10</td></tr>
+</tbody>
+</table>
+</details>
+<!--video:tn-l12-antoanpx-04-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-antoanpx-04&quot;,&quot;ten&quot;:&quot;Đọc liều kế cá nhân 4 tuần, ước liều năm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-04-20261126-2.mp4&quot;,&quot;tong_giay&quot;:49.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Liều nghề nghiệp phải đo bằng liều kế, cộng dồn rồi so với 20 mSv/năm: 4 tuần 0,46 mSv cho liều năm khoảng 5,8 mSv.&quot;,&quot;kiem&quot;:&quot;Từ liều 4 tuần, ước liều cả năm thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Đeo 4 tuần, tổng 0,46 mSv. Làm như vậy 50 tuần, liều năm khoảng bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.8,&quot;chu&quot;:&quot;Liều kế TLD đeo ngực, máy đọc, liều kế chuẩn.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:13.8,&quot;chu&quot;:&quot;Bốn tuần: 0,12; 0,09; 0,15; 0,10 mSv. Tổng 0,46 mSv.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:17.4,&quot;chu&quot;:&quot;0,46 : 4 = 0,115 mSv/tuần; × 50 tuần ≈ 5,8 mSv/năm, dưới giới hạn 20 mSv/năm.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:29.6,&quot;chu&quot;:&quot;Dự báo giả sử công việc giữ nguyên; tuần có sự cố làm số thật khác hẳn.\nLiều ở tay, ở mắt chưa đo.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.7,&quot;cau_hoi&quot;:&quot;Kỹ thuật viên đeo liều kế 4 tuần, tổng 0,46 mSv. Làm như vậy suốt 50 tuần, liều năm khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 0,46 mSv&quot;,&quot;B. Khoảng 5,8 mSv&quot;,&quot;C. Khoảng 23 mSv&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Trung bình 0,46 : 4 = 0,115 mSv/tuần; nhân 50 tuần được khoảng 5,8 mSv, dưới giới hạn 20 mSv/năm.&quot;,&quot;giai_thich_sai&quot;:&quot;0,46 mSv chỉ là 4 tuần, chưa phải cả năm. Phải lấy liều một tuần (0,115 mSv) nhân 50, không nhân tổng 4 tuần.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:43,&quot;cau_hoi&quot;:&quot;Một kỹ thuật viên khác đọc được 0,5 mSv mỗi tuần, làm việc 50 tuần trong năm. Liều năm có vượt giới hạn 20 mSv/năm không?&quot;,&quot;chon&quot;:[&quot;A. Không, khoảng 2,5 mSv&quot;,&quot;B. Không, khoảng 10 mSv&quot;,&quot;C. Không, vừa đúng 20 mSv&quot;,&quot;D. Có, khoảng 25 mSv&quot;],&quot;dung&quot;:3,&quot;giai_thich&quot;:[&quot;2,5 mSv là lấy 0,5 nhân 5, không phải 50 tuần.&quot;,&quot;10 mSv ứng với 0,2 mSv mỗi tuần; ở đây mỗi tuần 0,5 mSv.&quot;,&quot;Muốn vừa đúng 20 mSv thì mỗi tuần chỉ được 0,4 mSv.&quot;,&quot;0,5 × 50 = 25 mSv, lớn hơn 20 mSv/năm: phải giảm thời gian gần nguồn hoặc tăng che chắn.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-04-20261126-2.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Liều kế cá nhân bốn tuần</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-04-20261126-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-antoanpx-04-20261126-2.webp" controls preload="none" playsinline title="liều kế cá nhân bốn tuần" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Cộng bốn tuần rồi suy ra liều năm.</p>
+</div>
+
+
+<h4 data-tap="2.4">5. Ứng dụng y tế: chẩn đoán và điều trị</h4>
+
+<p><strong>🔑 Liều thấp để xem · Liều cao để diệt</strong></p>
+
+<ul>
+<li><strong>Chẩn đoán:</strong> đưa <strong>dược chất phóng xạ</strong> vào cơ thể (uống, tiêm, hít) rồi theo dõi <strong>vết phóng xạ</strong> — xem gan mật, tuyến giáp, xương; PET tìm khối u.</li>
+<li><strong>Điều trị ung thư:</strong> dược chất phóng xạ (Xofigo chứa $^{223}_{88}\text{Ra}$, Lutathera chứa $^{177}_{71}\text{Lu}$) theo mạch máu tới tế bào ung thư; hoặc <strong>máy xạ trị</strong> chiếu tia từ ngoài.</li>
+<li><strong>Nguyên tắc:</strong> liều đủ ích, thấp nhất cho mô lành.</li>
+</ul>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: chụp X-quang ngực khác chụp CT thế nào?</summary>
+<p>Chụp X-quang ngực dùng một chùm tia rất ngắn, liều cỡ 0,1 mSv — cỡ phông tự nhiên của hai tuần (khoảng 0,09 mSv). Chụp CT ghi nhiều lớp cắt nên liều cỡ 7 mSv, gấp hàng chục lần; vì vậy bác sĩ chỉ định CT khi thật cần và ghi lại số lần chụp. Với một chỉ định đúng, lợi ích của việc chẩn đoán thường lớn hơn rủi ro của liều đó.</p>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 4.</strong> Khác nhau cơ bản giữa chẩn đoán hình ảnh phóng xạ và xạ trị ung thư là:</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q4" id="tl19-q4a"><label for="tl19-q4a" class="tl-opt tl-no">A. Chẩn đoán dùng đồng vị phóng xạ, xạ trị thì không</label>
+<input type="radio" name="tl19-q4" id="tl19-q4b"><label for="tl19-q4b" class="tl-opt tl-no">B. Chẩn đoán đưa nguồn vào trong, xạ trị chiếu từ ngoài</label>
+<input type="radio" name="tl19-q4" id="tl19-q4c" checked><label for="tl19-q4c" class="tl-opt tl-ok">C. Chẩn đoán liều thấp để ghi hình, xạ trị liều cao để diệt tế bào</label>
+<input type="radio" name="tl19-q4" id="tl19-q4d"><label for="tl19-q4d" class="tl-opt tl-no">D. Chẩn đoán không gây liều, chỉ xạ trị gây liều</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cả hai đều dùng bức xạ, khác nhau ở <em>mục đích và mức liều</em>: chẩn đoán cần liều thấp nhất còn đủ ghi hình, xạ trị cần liều cao đủ diệt tế bào ung thư.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong><br>A sai vì xạ trị cũng dùng đồng vị phóng xạ (dược chất uống, tiêm).<br>B sai vì chẩn đoán cũng có nhiều cách chiếu từ ngoài, và xạ trị cũng có cách đưa nguồn vào trong.<br>D sai vì chẩn đoán <em>có</em> gây liều, chỉ là liều thấp.<br>Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h4 data-tap="2.4">6. Chất thải phóng xạ: phân loại, cố định, cách li</h4>
+
+<p><strong>🔑 Tách theo chu kì · Cô lập · Không pha loãng</strong></p>
+
+<ul>
+<li>Chất thải <strong>phân loại theo mức phóng xạ</strong> và <strong>chu kì bán rã</strong>: thấp (găng tay, giấy lau), trung bình, cao (thanh nhiên liệu đã dùng).</li>
+<li>Ba bước: <strong>giảm thể tích</strong> (nén, cô đặc) → <strong>cố định</strong> (xi măng hoá, thuỷ tinh hoá) → <strong>cách li</strong> (bể nước, kho khô, chôn sâu).</li>
+<li>Đồng vị <strong>chu kì ngắn</strong>: lưu chờ phân rã rồi thải theo quy định. Đồng vị <strong>chu kì dài</strong> ($^{137}\text{Cs}$ 30 năm, $^{239}\text{Pu}$ hàng chục nghìn năm) phải cách li lâu dài, <em>không</em> pha loãng rồi xả ra sông, biển.</li>
+<li>Nguồn hết hạn phải thu hồi về kho lưu giữ.</li>
+</ul>
+
+<details class="tl-details" data-exp="tn-l12-antoanpx-03">
+<summary>🔬 Bấm xem: chờ bao lâu để chất thải ¹³¹I tự phân rã?</summary>
+<p><strong>Làm:</strong> lấy chất thải y tế chứa $^{131}\text{I}$ (chu kì bán rã $T = 8$ ngày), đo độ phóng xạ ban đầu rồi tính theo từng chu kì. <strong>Quan sát:</strong> bảng dưới. <strong>Rút ra:</strong> sau 10 chu kì (khoảng 80 ngày) độ phóng xạ còn dưới một phần nghìn, đủ xử lí như chất thải y tế thường; còn $^{137}\text{Cs}$ ($T$ khoảng 30 năm) thì không thể "chờ" trong đời một người.</p>
+<table class="tl-table">
+<thead>
+<tr><th>Số chu kì bán rã</th><th>Độ phóng xạ còn lại</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td>100%</td></tr>
+<tr><td>1</td><td>50%</td></tr>
+<tr><td>3</td><td>12,5%</td></tr>
+<tr><td>5</td><td>3,1%</td></tr>
+<tr><td>10</td><td>0,1%</td></tr>
+</tbody>
+</table>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p><strong>Câu 5.</strong> Cách làm nào <em>không</em> phù hợp với chất thải mức cao?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q5" id="tl19-q5a"><label for="tl19-q5a" class="tl-opt tl-no">A. Thuỷ tinh hoá, bọc thép rồi chôn sâu trong tầng địa chất</label>
+<input type="radio" name="tl19-q5" id="tl19-q5b"><label for="tl19-q5b" class="tl-opt tl-no">B. Lưu trong bể nước để chắn tia nhiều năm</label>
+<input type="radio" name="tl19-q5" id="tl19-q5c" checked><label for="tl19-q5c" class="tl-opt tl-ok">C. Pha loãng với nước rồi xả ra sông</label>
+<input type="radio" name="tl19-q5" id="tl19-q5d"><label for="tl19-q5d" class="tl-opt tl-no">D. Phân loại theo chu kì bán rã trước khi lưu giữ</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Pha loãng chỉ làm nồng độ thấp đi trong chốc lát, chất phóng xạ vẫn vào nước, vào sinh vật rồi tích tụ dần theo chuỗi thức ăn. Nguyên tắc đúng là <em>cô lập</em> và <em>cô đặc</em>, không phải pha loãng rồi xả ra môi trường.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án còn lại đều là việc đang làm thật:<br>A là cố định trong khối bền rồi chôn sâu.<br>B là cách li trong bể nước để chắn tia.<br>D là phân loại theo chu kì bán rã trước khi lưu giữ.<br>Việc <em>không</em> được phép là đưa chất thải mức cao ra môi trường dưới bất kì dạng nào. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Biển cảnh báo đặt ở đâu? Y tế dùng liều thế nào? Xử lí chất thải phóng xạ theo bước nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Biển ba cánh đặt tại khu vực, trên thiết bị và vật chứa nguồn; liều kế đeo trên ngực, đọc định kì.</li>
+<li>Y tế: liều thấp để xem (chẩn đoán), liều cao để diệt (điều trị ung thư).</li>
+<li>Chất thải: phân loại theo mức phóng xạ và chu kì → giảm thể tích → cố định → cách li; không pha loãng.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="3.1">III. Ba cái bẫy sập nhiều nhất</h3>
+
+<div class="tl-trap">
+<h4>Bẫy 1: "Gy và Sv là một"</h4>
+
+<p><strong>🔑 Gy đo năng lượng · Sv đo nguy cơ</strong></p>
+
+<p>Liều xạ trị kê theo Gy; giới hạn an toàn và máy đo môi trường (µSv/h) dùng Sv, đã nhân $w_R$ của loại tia.</p>
+</div>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: cùng 1 Gy, loại tia nào nguy hiểm hơn?</summary>
+<p>1 Gy tia X cho 1 Sv, còn 1 Gy hạt alpha cho 20 Sv. Alpha mất năng lượng rất nhanh trên một quãng đường ngắn nên dồn tổn thương vào một dải tế bào hẹp. Đó cũng là lí do một nguồn alpha ở ngoài cơ thể chỉ cần tờ giấy chắn, nhưng hít phải bụi alpha thì cực kì nguy hiểm.</p>
+</details>
+
+<div class="tl-trap">
+<h4>Bẫy 2: "xa gấp đôi thì liều giảm một nửa"</h4>
+
+<p><strong>🔑 Xa gấp k lần · suất liều chia k²</strong></p>
+
+<p>Chia theo <strong>tỉ số</strong> khoảng cách, không theo số mét: đo ở 3 m, lùi tới 6 m là xa gấp 2, nên chia 4 chứ không chia 36.</p>
+</div>
+
+<details class="tl-details tl-more">
+<summary>👀 Bấm xem: vì sao lại là bình phương?</summary>
+<p>Nguồn phát ra mọi hướng, nên ở khoảng cách $r$ cùng một lượng bức xạ trải trên mặt cầu diện tích $4\pi r^2$. Diện tích tăng theo $r^2$ thì mật độ năng lượng — tức suất liều — giảm theo $1/r^2$.</p>
+</details>
+
+<div class="tl-trap">
+<h4>Bẫy 3: "alpha bị tờ giấy chắn nên vô hại"</h4>
+
+<p>Chỉ đúng khi nguồn ở <em>ngoài</em> cơ thể. Nguy hiểm nhất là lúc nguồn đã vào <em>bên trong</em>.</p>
+
+<p>Hít, nuốt vào thì alpha dồn hết năng lượng vào mô sống; tấm chắn hết tác dụng.</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Tự kiểm tra ngay</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl19-q6conf" value="chac"> Chắc</label> <label><input type="radio" name="tl19-q6conf" value="khong"> Không chắc</label></p>
+<p><strong>Câu 6.</strong> Phòng thí nghiệm nhận nguồn alpha hở (dạng bột). Cách phòng tránh đúng nhất?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q6" id="tl19-q6a"><label for="tl19-q6a" class="tl-opt tl-no">A. Đặt nguồn sau tấm chì dày</label>
+<input type="radio" name="tl19-q6" id="tl19-q6b" checked><label for="tl19-q6b" class="tl-opt tl-ok">B. Làm trong tủ hút, đeo khẩu trang và găng tay</label>
+<input type="radio" name="tl19-q6" id="tl19-q6c"><label for="tl19-q6c" class="tl-opt tl-no">C. Đứng xa trên 5 m là an toàn tuyệt đối</label>
+<input type="radio" name="tl19-q6" id="tl19-q6d"><label for="tl19-q6d" class="tl-opt tl-no">D. Mở cửa cho tia alpha bay ra ngoài</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Với nguồn hở, đường nguy hiểm nhất là <em>hít</em> và <em>nuốt</em> bụi phóng xạ; khi nguồn đã vào trong cơ thể thì lùi xa hay tấm chắn đều vô nghĩa. Vì vậy phải chặn ở đường vào: tủ hút, khẩu trang, găng tay, và kiểm tra nhiễm bẩn bề mặt.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong><br>A và D xử lí như thể alpha chỉ nguy hiểm khi ở ngoài cơ thể — trong khi rủi ro chính của nguồn hở là bụi phóng xạ vào phổi.<br>C sai ở chữ "tuyệt đối": ra xa chỉ làm liều giảm, không về 0; bụi alpha còn có thể theo gió, bám lên da, quần áo.<br>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất. Chọn lại nhé.</p></div>
+</div>
+</div>
+
+<h3 data-tap="3.2">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Trả bài</p>
+<details class="tl-details tl-more">
+<summary>1. Vì sao lùi xa gấp đôi thì liều còn một phần tư?</summary>
+<p>Vì nguồn phát ra mọi hướng: cùng lượng bức xạ trải trên mặt cầu có diện tích $4\pi r^2$, nên mật độ năng lượng tỉ lệ nghịch với $r^2$. Lùi gấp đôi, diện tích tăng 4 lần, liều còn $1/4$.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>2. Biển cảnh báo phóng xạ đặt ở đâu, để làm gì?</summary>
+<p>Đặt <strong>tại khu vực có thiết bị phát tia phóng xạ</strong>, <strong>trên thiết bị</strong> và <strong>trên vật chứa nguồn</strong>; mục đích là cảnh báo mọi người không tiếp cận và không làm hỏng thiết bị.</p>
+</details>
+
+</div>
+
+<h3 data-tap="4">V. Bài toán mẫu: suất liều 90 µSv/h tại 1 m</h3>
+
+<div class="tl-box tl-box--rule tl-note">
+<p class="tl-label">📝 Đề bài</p>
+<p>Máy xạ trị áp sát dùng nguồn $^{192}_{77}\text{Ir}$; máy đo cho <strong>90 µSv/h tại 1 m</strong>. Kỹ thuật viên đứng ở <strong>3 m, mỗi ca 30 phút</strong>, cả năm tổng cộng <strong>2 000 giờ</strong>; giới hạn nghề nghiệp <strong>20 mSv/năm</strong>.</p>
+<p>a) Suất liều ở 3 m? b) Liều trong 30 phút ở 3 m? c) Ở 1 m trong 30 phút, liều gấp mấy lần? d) 2 000 giờ/năm ở 3 m có vượt giới hạn?</p>
+</div>
+
+<div class="table-scroll">
+<table class="tl-table tl-table--data">
+<thead>
+<tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
+</thead>
+<tbody>
+<tr><td>"90 µSv/h tại 1 m"</td><td>$\dot H_1 = 90\ \mu\text{Sv/h}$</td><td>suất liều gốc</td></tr>
+<tr><td>"đứng cách nguồn 3 m"</td><td>$r = 3$ m</td><td>$\dot H_3 = \dot H_1/9$</td></tr>
+<tr><td>"30 phút mỗi ca điều trị"</td><td>$t = 0{,}5$ h</td><td>liều = suất liều × $t$</td></tr>
+<tr><td>"cả năm tổng cộng 2 000 giờ"</td><td>$t_{\text{năm}} = 2\,000$ h</td><td>so với 20 mSv/năm</td></tr>
+<tr><td>(ngầm hiểu)</td><td>nguồn điểm</td><td>chỉ theo khoảng cách, thời gian</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
+<details class="tl-details tl-more">
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Coi nguồn iridi là nguồn điểm nên suất liều tỉ lệ nghịch với bình phương khoảng cách; lấy chỗ kỹ thuật viên đứng so với chỗ đặt máy đo để biết suất liều giảm mấy lần.</p>
+</details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $\dot H_3 = 10\ \mu\text{Sv/h}$</p>
+<p>b) $H = 5\ \mu\text{Sv} = 0{,}005\ \text{mSv}$</p>
+<p>c) $H = 45\ \mu\text{Sv}$, gấp 9 lần câu b</p>
+<p>d) $H_{\text{năm}} = 20\ \text{mSv}$: bằng đúng giới hạn, chưa vượt nhưng không còn dư an toàn</p>
+<p>Tự kiểm: khoảng cách gấp 3 thì suất liều giảm $3^2 = 9$ lần, nên tỉ số liều ở câu c phải đúng bằng 9.</p>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (câu a)<br><a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu b, c)<br><a href="#muc=bai-tap-mau&amp;dang=6">Dạng 6</a> (câu d).</p>
+</div>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Thử sức: đổi số, đổi khoảng cách</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl19-q7conf" value="chac"> Chắc</label> <label><input type="radio" name="tl19-q7conf" value="khong"> Không chắc</label></p>
+<p><strong>Câu 7.</strong> Máy đo cho 120 µSv/h tại 2 m. Muốn liều không quá 20 µSv, ở 4 m đứng tối đa bao lâu?</p>
+<div class="tl-quiz">
+<input type="radio" name="tl19-q7" id="tl19-q7a" checked><label for="tl19-q7a" class="tl-opt tl-ok">A. 40 phút</label>
+<input type="radio" name="tl19-q7" id="tl19-q7b"><label for="tl19-q7b" class="tl-opt tl-no">B. 10 phút</label>
+<input type="radio" name="tl19-q7" id="tl19-q7c"><label for="tl19-q7c" class="tl-opt tl-no">C. 20 phút</label>
+<input type="radio" name="tl19-q7" id="tl19-q7d"><label for="tl19-q7d" class="tl-opt tl-no">D. 2 giờ 40 phút</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Ở 4 m, khoảng cách gấp đôi so với 2 m nên suất liều giảm 4 lần: $120/4 = 30\ \mu\text{Sv/h}$. Thời gian tối đa $t = 20/30$ h $= 40$ phút.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai ứng với ba lỗi cụ thể:<br>B (10 phút) là quên đổi khoảng cách, vẫn dùng 120 µSv/h.<br>C (20 phút) là dùng $1/r$ thay vì $1/r^2$, được 60 µSv/h.<br>D (2 giờ 40 phút) là chia cho $4^2 = 16$ thay vì chia cho 4.<br>Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+</div>
+
+<h3 data-tap="5">VI. Đời sống, thử thách và mang về</h3>
+
+<details class="tl-details tl-more">
+<summary>🌾 Bấm xem: phóng xạ ngoài bệnh viện</summary>
+<ul>
+<li><strong>Đời sống – an ninh:</strong> soi hành lý sân bay bằng tia X; đầu báo khói dùng nguồn phóng xạ nhỏ.</li>
+<li><strong>Nông nghiệp – sinh học:</strong> gây đột biến tạo giống mới (kháng sâu bệnh, năng suất cao, không hạt); đánh dấu $^{32}_{15}\text{P}$ theo dõi phân bón.</li>
+<li><strong>Bảo quản thực phẩm:</strong> chiếu xạ diệt vi trùng, kéo dài hạn dùng, tránh mọc mầm; nhược điểm: đổi màu, hương vị, giá cao.</li>
+</ul>
+</details>
+
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">Thử thách phân tầng</p>
+
+<details class="tl-details tl-more">
+<summary>⭐ Cơ bản: đổi 0,1 mSv ra µSv; liều chụp X-quang ngực gấp mấy lần 5 µSv một ca?</summary>
+<p>$0{,}1\ \text{mSv} = 100\ \mu\text{Sv}$; $100/5 = 20$ lần. Một lần chụp X-quang ngực cho liều gấp 20 lần liều kỹ thuật viên nhận trong một ca (5 µSv).</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐ Khá: vì sao cùng 1 Gy, tia alpha gây hại gấp 20 lần tia X?</summary>
+<p>Vì alpha mất năng lượng rất nhanh: nó chỉ đi được vài xentimét trong không khí và vài chục micrômét trong mô, nên toàn bộ năng lượng dồn vào một dải tế bào rất hẹp, gây đứt gãy ADN tập trung khó sửa. Tia X thì để lại năng lượng rải rác trên cả đường đi. Hệ số chất lượng $w_R$ chính là cách quy mức hại đó về cùng một thang Sv.</p>
+</details>
+
+<details class="tl-details tl-more">
+<summary>⭐⭐⭐ Thách đấu: vì sao ¹³¹I ($T = 8$ ngày) lưu vài tháng được, còn thanh nhiên liệu phải cách li hàng nghìn năm?</summary>
+<p>Vì độ phóng xạ giảm theo $2^{-t/T}$: ¹³¹I sau 10 chu kì (80 ngày) còn dưới 0,1%, sau khoảng một năm còn không đáng kể, nên chỉ cần lưu trong bể chờ phân rã rồi xử lí như chất thải y tế. Thanh nhiên liệu chứa $^{239}\text{Pu}$ ($T$ khoảng 24 000 năm) và các sản phẩm phân hạch chu kì dài: muốn giảm 1000 lần cũng phải chờ hàng trăm nghìn năm, nên con người buộc phải <em>cách li</em> nó khỏi sinh quyển — cố định trong khối thuỷ tinh, bọc thép, chôn sâu trong tầng địa chất ổn định và giám sát lâu dài.</p>
+</details>
+</div>
+
+<div class="tl-box tl-box--rule tl-keep">
+<p class="tl-label">Mang về sau bài học</p>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 2·3, 2·4</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
+</div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>
