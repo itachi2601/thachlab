@@ -158,11 +158,11 @@ b += f'<circle cx="{HEAD[0]}" cy="{HEAD[1]}" r="11" {st}/>'
 b += arrow("f4", "g", 50, 36, 150, 36, 3)
 b += text(4, 160, 41, "xe phanh: v giảm", GRN, 14, weight="700")
 b += arrow("f4", "b", 205, 182, 145, 182, 3.2)
-b += text(4, 44, 168, "sàn giữ chân lại", BLUE, 14, weight="700")
+b += text(4, 44, 168, "chân chạm sàn xe", BLUE, 14, weight="700")
 b += arrow("f4", "o", 272, 82, 350, 82, 3, "6 4")
-b += text(4, 272, 70, "thân giữ vận tốc cũ", ORG, 14, weight="700")
-fig4 = wrap("0 0 440 224", "Xe buýt phanh gấp: sàn giữ chân hành khách chậm lại, thân người giữ vận tốc cũ nên chúi về phía trước",
-            b, "Hình 4. Phanh gấp: sàn chỉ giữ <em>chân</em> chậm lại cùng xe; phần thân trên (không có gì giữ riêng) có xu hướng giữ vận tốc cũ nên vẫn đi tới. Không có \"lực quán tính\" nào đẩy người.")
+b += text(4, 272, 70, "thân trên", ORG, 14, weight="700")
+fig4 = wrap("0 0 440 224", "Xe buýt phanh gấp: hành khách chúi về phía trước; chân chạm sàn xe, thân trên không chạm sàn",
+            b, "Hình 4. Xe phanh gấp: chân chạm sàn xe, thân trên không chạm sàn. Theo phương ngang, vật nào tác dụng lực lên người, hướng nào?")
 
 
 # ---------------------------------------------------------------- kiểm nhãn

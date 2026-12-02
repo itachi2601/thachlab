@@ -144,8 +144,8 @@ b += text(70, 46, sub("a", "A"), GRN, 14, "middle")
 b += arrow("f4", "g", 310, 52, 310 + A_B, 52, 3.4, "aB")
 b += text(350, 34, sub("a", "B"), GRN, 14, "middle")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
-            "Hai bạn đẩy nhau trên giày trượt: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A nhẹ hơn dài hơn", b,
-            "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A nhẹ hơn <em>dài hơn</em>.")
+            "Hai bạn đẩy nhau trên giày trượt: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A (40 kg) và bạn B (60 kg)", b,
+            "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A và bạn B. So sánh hai mũi tên xanh.")
 
 fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-02"', 1)
 fig2 = fig2.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-01"', 1)

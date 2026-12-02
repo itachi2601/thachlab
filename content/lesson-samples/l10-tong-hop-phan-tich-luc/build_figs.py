@@ -136,12 +136,15 @@ fig4 = wrap("0 0 440 322", "Đèn treo bằng hai dây: hai lực căng T1, T2 c
 
 fig4 = fig4.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-tonghopluc-03"', 1)
 
+SLOT = {100: 120}   # CSS (app/globals.css) chỉ biết lớp k-a120: góc 100° dùng chỗ của lớp 120
+
 def _chips(name, cls, angles, checked):
     row = f'<div class="tl-sim__row"><b>{name}</b>'
     for a in angles:
-        cid = f"tl58-{cls}{a}"
+        sl = SLOT.get(a, a) if cls == "k" else a
+        cid = f"tl58-{cls}{sl}"
         on = " checked" if a == checked else ""
-        row += f'<input type="radio" name="tl58-{cls}" class="{cls}-a{a}" id="{cid}"{on}>'
+        row += f'<input type="radio" name="tl58-{cls}" class="{cls}-a{sl}" id="{cid}"{on}>'
         row += f'<label for="{cid}" class="tl-sim__chip">{a}°</label>'
     return row + "</div>\n"
 
@@ -149,7 +152,7 @@ def sim_keo():
     """Nhìn từ trên xuống: F1, F2 vẽ từ xe; hai nét đứt khép thành hình bình hành; đường chéo là hợp lực F."""
     parts = []
     ox, oy, sc = 210, 206, 0.8
-    for alpha, F in ((0, 200), (60, 173), (90, 141), (120, 100), (180, 0)):
+    for alpha, F in ((0, 200), (60, 173), (90, 141), (100, 129), (180, 0)):
         h = math.radians(alpha / 2)
         nud = 7 if alpha == 0 else 0
         t1 = (ox - 100 * sc * math.sin(h) - nud, oy - 100 * sc * math.cos(h))
@@ -178,12 +181,12 @@ def sim_keo():
         b += text(30, 36, f"α = {alpha}°", "currentColor", 17, "start", "700")
         b += text(210, 268, f"F{sub('','1')}<tspan dy=\"-4\"> = F</tspan>{sub('','2')}<tspan dy=\"-4\"> = 100 N  →  hợp lực F = {F} N</tspan>", GRN, 17, "middle", "700")
         parts.append(
-            f'<svg class="k-a{alpha}" viewBox="0 0 420 280" role="img" '
+            f'<svg class="k-a{SLOT.get(alpha, alpha)}" viewBox="0 0 420 280" role="img" '
             f'aria-label="Hai lực kéo 100 niutơn hợp góc {alpha} độ; đường chéo hình bình hành là hợp lực {F} niutơn">{b}</svg>'
         )
     h = '<div class="tl-box tl-sim tl-sim--keo">\n'
     h += '<p class="tl-label">🎛️ Mô phỏng: hai dây kéo xe (nhìn từ trên xuống)</p>\n'
-    h += _chips("Góc giữa hai dây", "k", (0, 60, 90, 120, 180), 0)
+    h += _chips("Góc giữa hai dây", "k", (0, 60, 90, 100, 180), 0)
     h += "\n".join(parts) + "\n"
     h += '<p><strong class="lg-N">Đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>\n</div>\n'
     return h
@@ -266,7 +269,7 @@ def sim_doc():
         )
     h = '<div class="tl-box tl-box--exp tl-sim tl-sim--doc">\n'
     h += '<p class="tl-label">🎛️ Thí nghiệm: đổi góc, đọc lực kế</p>\n'
-    h += _chips("Góc nghiêng", "n", (0, 15, 30, 45, 60), 30)
+    h += _chips("Góc nghiêng", "n", (0, 15, 30, 45, 60), 15)
     h += "\n".join(parts) + "\n</div>\n"
     return h
 
