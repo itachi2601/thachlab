@@ -106,7 +106,7 @@ b += text(246, 274, "không đẩy suốt vòng", "currentColor", 14, "start", "
 fig1 = fig("0 0 440 288",
            "Xích đu bên trái điểm treo đang đi xuống sang phải: lực nhún cùng chiều chuyển động, chỉ một phần nhịp",
            b,
-           "Hình 1. Xích đu đang đi xuống: nhún cùng chiều, chỉ một phần nhịp.",
+           "Hình 1. Xích đu đang đi xuống, người ngồi trên đu nhún.",
            "tn-l11-tatdan-03")
 
 # ---- Hình 2: biên độ giảm, ba môi trường. Cùng A0, T, chỉ đổi beta.

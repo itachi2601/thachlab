@@ -9,7 +9,7 @@ from svg_lib import *
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
-PHUT = 18   # = làm tròn LÊN số phút do lint_do_dai.py đo trên theory.html (script kiểm ở cuối)
+PHUT = 16   # = làm tròn LÊN số phút do lint_do_dai.py đo trên theory.html (script kiểm ở cuối)
 
 subprocess.run([sys.executable, str(HERE / "build_thi_nghiem.py")], check=True, cwd=HERE)
 
@@ -228,8 +228,7 @@ kiem_nhan(boxes4 + [hop(xl(lg), 132, s, "middle") for lg, s in ten_l.items()] + 
 fig4 = wrap(f"0 0 {W4} {H4}",
             "Thang sóng điện từ vẽ trên trục chia theo luỹ thừa 10 của bước sóng, từ 1 km bên trái tới dưới 1 pm bên phải: vô tuyến, vi sóng, hồng ngoại, dải rất hẹp ánh sáng nhìn thấy, tử ngoại, tia X, tia gamma; hàng dưới ghi tần số tương ứng",
             b,
-            "Hình 4. Thang sóng điện từ, trục chia theo luỹ thừa 10, cắt từ 1 km.<br>"
-            "Ánh sáng nhìn thấy chỉ là một vạch hẹp.")
+            "Hình 4. Thang sóng điện từ, trục chia theo luỹ thừa 10, cắt từ 1 km.")
 
 # ---------------- Bảng thí nghiệm đo (từ tn-02)
 tn2 = json.loads((ROOT / "content/thi-nghiem/tn-l11-songdientu-02.json").read_text(encoding="utf8"))
