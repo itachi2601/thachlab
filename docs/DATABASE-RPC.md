@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 462 hàm, sinh tự động 2026-11-30
+# Hàm SQL / RPC (schema public) — 464 hàm, sinh tự động 2026-12-02
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -265,8 +265,8 @@ repo — xem trên Supabase Dashboard).
 - `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `request_course_enrollment(p_join_code text)` → jsonb
 - `request_parent_link_review(p_name text, p_birth date, p_phone text, p_note text)` → bigint
-- `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text, p_resolved_by uuid)` → void
 - `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text)` → void
+- `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text, p_resolved_by uuid)` → void
 - `resolve_login_email(p_login text)` → text
 - `review_board(p_session bigint)` → jsonb
 - `review_board_stage(p_session bigint, p_stage integer)` → jsonb
@@ -339,6 +339,7 @@ repo — xem trên Supabase Dashboard).
 - `ta_handoff_can_assign(p_student uuid)` → boolean
 - `ta_handoff_clear(p_student uuid)` → void
 - `ta_handoff_options(p_student uuid)` → jsonb
+- `ta_handover_feed(p_from date, p_to date)` → TABLE(id uuid, work_date date, start_time time without time zone, class_id bigint, class_name text, course_name text, assistant_name text, status text, lesson_content text, error_note text, teaching_note text, attention_note text, followups jsonb, homework_checked boolean, student_touches integer, note text)
 - `ta_homework_assign(p_class_id bigint, p_student_ids uuid[], p_exam_id bigint, p_due_at timestamp with time zone, p_note text)` → integer
 - `ta_homework_overview(p_class_id bigint, p_days integer)` → TABLE(id bigint, student_id uuid, student_name text, exam_id bigint, exam_title text, due_at timestamp with time zone, assigned_at timestamp with time zone, done boolean, best_score numeric, late boolean)
 - `ta_interview_list()` → jsonb
@@ -359,6 +360,7 @@ repo — xem trên Supabase Dashboard).
 - `ta_session_slot_guard()` → trigger
 - `ta_session_student_count(p_students text[])` → integer
 - `ta_session_student_link_guard()` → trigger
+- `ta_sessions_handover_notify()` → trigger
 - `ta_submit_appeal(p_month date, p_body text)` → bigint
 - `ta_team_monthly_hours(p_months integer)` → TABLE(month date, converted_hours numeric, session_count integer)
 - `ta_topic_exploitation_rate(p_days integer)` → TABLE(eligible_count integer, used_count integer, rate numeric)
