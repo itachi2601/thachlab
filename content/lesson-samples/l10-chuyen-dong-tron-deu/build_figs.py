@@ -285,7 +285,7 @@ f.text(236, 238, "vận tốc thay đổi", RED, FS, "start", "700")
 f.text(20, 280, "Vật quay ngược chiều kim đồng hồ", "currentColor", FS, "start", "400")
 f.check("Hình 4")
 fig4 = f.svg("Đường tròn quỹ đạo với ba vectơ vận tốc màu đỏ dài bằng nhau, mỗi vectơ tiếp tuyến với đường tròn và vuông góc với bán kính, hướng khác nhau",
-             "Hình 4. Ở mọi vị trí, $\\vec v$ tiếp tuyến với quỹ đạo, vuông góc với bán kính. Độ dài không đổi, hướng thì đổi liên tục.")
+             "Hình 4. Ở mọi vị trí, $\\vec v$ tiếp tuyến với quỹ đạo: độ dài không đổi, hướng đổi liên tục.")
 
 # ================= Số liệu thí nghiệm đo (lấy từ build_thi_nghiem.py — một nguồn) =================
 from build_thi_nghiem import DO_3_VONG, xu_li_do
