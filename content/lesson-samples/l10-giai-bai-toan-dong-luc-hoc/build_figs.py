@@ -120,7 +120,7 @@ for i, (rb, rh, lab, lx) in enumerate(((9, 6, "em", None), (13, 8, "bạn nặng
 assert abs(slope_deg - math.degrees(math.atan2(130, 166))) < 1e-9   # hai làn cùng độ dốc
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
             "Hai làn cầu trượt giống hệt nhau, cùng độ dốc; bên trái là em, bên phải là bạn nặng gấp đôi, cả hai ngồi ở đỉnh sắp buông tay",
-            b, "Hình 1. Hai làn trượt giống hệt nhau. Cùng buông tay: ai tới chân trước?")
+            b, "Hình 1. Hai làn trượt giống hệt nhau.")
 fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-giaibt-dlh-01"', 1)
 
 # ---------------- Hình 2: gia tốc là cầu nối ----------------
@@ -143,7 +143,7 @@ b += text(12, 196, "Lực ↔ a: định luật II, ΣF = ma", size=17, weight="
 b += text(12, 224, "a ↔ chuyển động: công thức v, s, t", size=17, weight="600")
 fig2 = wrap(f"0 0 {VB[2][0]} {VB[2][1]}",
             "Sơ đồ ba ô: các lực, gia tốc a, chuyển động. Bài toán thuận đi từ lực qua a tới chuyển động; bài toán ngược đi chiều ngược lại",
-            b, "Hình 2. Gia tốc <em>a</em> nằm giữa: định luật II nối lực với <em>a</em>, công thức chuyển động nối <em>a</em> với <em>v</em>, <em>s</em>, <em>t</em>.")
+            b, "Hình 2. Gia tốc <em>a</em> là cầu nối giữa lực và chuyển động.")
 
 # ---------------- Hình 3: thùng kéo xiên trên sàn (sơ đồ lực) ----------------
 CUR["fig"] = 3
@@ -183,7 +183,7 @@ b += arrow("f3", "k", *OX, OX[0] + 58, OX[1], 2, name="Ox") + arrow("f3", "k", *
 b += text(OX[0] + 62, OX[1] + 6, it("x"), size=18) + text(OX[0] + 8, OX[1] - 52, it("y"), size=18)
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Thùng trên sàn kéo bằng dây xiên lên góc alpha: trọng lực P hướng xuống, phản lực N hướng lên ngắn hơn P, lực kéo F xiên lên, ma sát hướng ngược chiều kéo; trục x theo chiều kéo, y hướng lên",
-            b, "Hình 3. Kéo xiên lên góc α: bốn lực vẽ chung gốc ở trọng tâm. Phản lực <em>N</em> (xanh) ngắn hơn trọng lực <em>P</em> vì dây nhấc bớt thùng.")
+            b, "Hình 3. Kéo xiên lên góc α: bốn lực chung gốc ở trọng tâm; <em>N</em> (xanh) ngắn hơn <em>P</em>.")
 fig3 = fig3.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-giaibt-dlh-03"', 1)
 
 # ---------------- Hình 4: vật trượt xuống mặt phẳng nghiêng ----------------
@@ -298,7 +298,7 @@ b += arrow("f5", "g", 404, 176, 404, 238, 2.6, name="+dung", dash="7 5")
 b += text(400, 262, "(+)", GRN, 17, "middle")
 fig5 = wrap(f"0 0 {VB[5][0]} {VB[5][1]}",
             "Khối m1 trên mặt bàn nằm ngang nối dây qua ròng rọc ở mép bàn với quả nặng m2 treo thẳng đứng. Lên m1: P1 xuống, N1 lên bằng P1, lực căng T sang phải, ma sát sang trái. Lên m2: T hướng lên, P2 hướng xuống dài hơn T. Chiều dương: m1 sang phải, m2 hướng xuống",
-            b, "Hình 5. Hai vật nối dây: lực căng <em>T</em> (cam) như nhau ở hai đầu dây. Chiều dương (xanh lá) đi vòng theo dây: <em>m</em><sub>1</sub> sang phải, <em>m</em><sub>2</sub> xuống dưới.")
+            b, "Hình 5. Lực căng <em>T</em> (cam). Chiều dương (xanh lá): <em>m</em><sub>1</sub> sang phải, <em>m</em><sub>2</sub> xuống dưới.")
 fig5 = fig5.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-giaibt-dlh-02"', 1)
 
 

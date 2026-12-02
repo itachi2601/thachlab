@@ -225,7 +225,7 @@ b += text(210, 228, "áp suất ở đáy như nhau", anchor="middle", weight="6
 b += text(210, 40, "cùng mực nước", anchor="middle", weight="600")
 fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
             "Ba bình cùng diện tích đáy: thành thẳng, loe miệng và thắt miệng, nước cùng cao h; áp suất ở đáy ba bình như nhau",
-            b, "Hình 4. Thành thẳng, loe miệng, thắt miệng: lượng nước khác nhau nhưng cùng độ sâu nên áp suất ở đáy như nhau.")
+            b, "Hình 4. Thành thẳng, loe miệng, thắt miệng: lượng nước khác nhau, cùng độ sâu.")
 
 # ================= Hình 5: bể cá của bài toán mẫu =================
 CUR["fig"] = 5
