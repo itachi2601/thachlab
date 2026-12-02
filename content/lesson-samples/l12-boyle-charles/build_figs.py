@@ -117,16 +117,16 @@ b += line(XR, 216, XR, Y_BLUE, "currentColor", 1.2, "6 5", .5)
 b += line(XR, Y_BLUE, X_RED, Y_BLUE, "currentColor", 1.2, "6 5", .5)
 b += dot(XR, Y_BLUE, 4, BLUE) + dot(X_RED, Y_BLUE, 4, RED)
 b += text(240, 58, "cùng một p:", "currentColor", 10.5, "start", "600")
-b += text(240, 74, "đường đỏ cho V lớn hơn", "currentColor", 10.5, "start", "600")
-b += text(240, 92, "→ khí nóng hơn", RED, 10.5, "start", "700")
-b += text(240, 122, "hai nhiệt độ khác nhau,", "currentColor", 10.5, "start", "600")
-b += text(240, 138, "cùng một lượng khí", "currentColor", 10.5, "start", "600")
+b += text(240, 74, "hai đường cho V khác nhau", "currentColor", 10.5, "start", "600")
+b += text(240, 92, "→ hai nhiệt độ khác nhau", RED, 10.5, "start", "700")
+b += text(240, 122, "T₁ và T₂, cùng một", "currentColor", 10.5, "start", "600")
+b += text(240, 138, "lượng khí", "currentColor", 10.5, "start", "600")
 b += sub(344, 172, "T", "2", RED, 12)
 b += sub(344, 210, "T", "1", BLUE, 12)
 fig2 = fig("0 0 400 242",
-           "Đồ thị áp suất theo thể tích ở nhiệt độ không đổi: hai nhánh hypebol, đường ứng với nhiệt độ cao hơn nằm xa gốc toạ độ hơn",
+           "Đồ thị áp suất theo thể tích ở nhiệt độ không đổi: hai nhánh hypebol ứng với hai nhiệt độ khác nhau",
            b,
-           "Hình 2. Đường đẳng nhiệt trên đồ thị $p$–$V$ là một nhánh hypebol. Cùng một lượng khí, đường ứng với nhiệt độ cao hơn ($T_2$) nằm xa gốc toạ độ hơn.",
+           "Hình 2. Đường đẳng nhiệt trên đồ thị $p$–$V$ là một nhánh hypebol. Cùng một lượng khí ở hai nhiệt độ $T_1$, $T_2$: mỗi nhiệt độ cho một đường riêng.",
            exp="tn-l12-boylecharles-03")
 
 # ---------------------------------------------------------------- Hình 3: đường đẳng áp trên V–T
