@@ -2056,7 +2056,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .review-board .exam-content {
   font-size: inherit !important; line-height: inherit !important;
 }
-.review-board .exam-content :where(p, li, h1, h2, h3, h4, span, strong, em, b, i) {
+/* Chừa KaTeX ra: span trong công thức tự đặt cỡ (số mũ, tử/mẫu phân số) — ép inherit làm 10^{-8} to bằng 10 (2/12/2026). */
+.review-board .exam-content :where(p, li, h1, h2, h3, h4, span, strong, em, b, i):not(.katex, .katex *) {
   font-size: inherit !important; line-height: inherit !important;
 }
 
