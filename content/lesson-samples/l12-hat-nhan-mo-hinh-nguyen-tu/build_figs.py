@@ -48,7 +48,7 @@ def wrap2(vb, label, body, cap, exp=""):
 # ---------------------------------------------- Hình 1: thí nghiệm lá vàng (ảnh OpenStax, đợt 2 27/10/2026)
 fig1 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-hat-nhan-mo-hinh-nguyen-tu/hinh-tan-xa-alpha.webp" '
         'alt="Thí nghiệm lá vàng: nguồn hạt alpha bắn vào lá vàng đặt giữa màn hình trụ; bên phải, hầu hết hạt xuyên thẳng qua các nguyên tử, vài hạt lệch hoặc bật ngược khi gặp hạt nhân" '
-        'loading="lazy" width="1000" height="481"><figcaption>Hình 1. Thí nghiệm lá vàng: hạt alpha xuyên qua phần trống, chỉ hạt sát hạt nhân mới lệch mạnh hoặc bật ngược. Bên phải là hình phóng to các nguyên tử trong lá vàng.<br>'
+        'loading="lazy" width="1000" height="481"><figcaption>Hình 1. Thí nghiệm lá vàng; bên phải phóng to các nguyên tử trong lá.<br>'
         'Nhãn: Source of α particles = nguồn hạt α; Gold foil = lá vàng; Screen = màn dò; Atoms = nguyên tử; Nuclei = hạt nhân; 10<sup>−10</sup> m = đường kính nguyên tử; 10<sup>−15</sup> m = đường kính hạt nhân.<br>'
         '<small>Hình: OpenStax, College Physics 2e, Hình 30.10 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
 
@@ -90,9 +90,9 @@ fig2 = wrap2("0 0 440 306", "Ba mô hình nguyên tử đặt cạnh nhau: Thoms
 b = defs("f3")
 b += text(14, 24, "Đọc kí hiệu hạt nhân", "currentColor", 15, "start", "700")
 # kí hiệu lớn ở giữa-phải
-b += text(252, 122, "Cu", "currentColor", 56, "start", "700")
-b += text(246, 94, "65", RED, 30, "end", "700")
-b += text(246, 146, "29", BLUE, 30, "end", "700")
+b += text(252, 122, "Na", "currentColor", 56, "start", "700")
+b += text(246, 94, "23", RED, 30, "end", "700")
+b += text(246, 146, "11", BLUE, 30, "end", "700")
 # nhãn trái + mũi tên chỉ vào hai chỉ số
 b += text(14, 84, "A = số nuclôn", RED, 15, "start", "700")
 b += text(14, 103, "proton + neutron", RED, 14, "start", "500")
@@ -104,11 +104,10 @@ b += arrow("f3", "b", 150, 136, 200, 136, 2)
 b += text(352, 104, "kí hiệu", "currentColor", 14, "start", "500")
 b += text(352, 122, "hoá học X", "currentColor", 14, "start", "500")
 # ví dụ trong khung
-b += rect(10, 178, 420, 84, "rgba(148,163,184,.10)", "currentColor", 1.2, 8)
-b += text(22, 200, "Ví dụ: hạt nhân đồng có 29 proton, 65 nuclôn", "currentColor", 14, "start", "600")
-b += text(22, 222, "Số neutron N = A − Z = 65 − 29 = 36", "currentColor", 14, "start", "600")
-b += text(22, 246, "Cùng Z = 29, khác N: hai đồng vị của đồng", "currentColor", 14, "start", "600")
-fig3 = wrap2("0 0 440 272", "Kí hiệu hạt nhân đồng: chỉ số trên là số nuclôn A bằng 65, chỉ số dưới là số proton Z bằng 29, nên có 36 neutron",
+b += rect(10, 178, 420, 62, "rgba(148,163,184,.10)", "currentColor", 1.2, 8)
+b += text(22, 200, "Ví dụ: hạt nhân natri có 11 proton, 23 nuclôn", "currentColor", 14, "start", "600")
+b += text(22, 222, "Số neutron N = A − Z = 23 − 11 = 12", "currentColor", 14, "start", "600")
+fig3 = wrap2("0 0 440 250", "Kí hiệu hạt nhân natri: chỉ số trên là số nuclôn A bằng 23, chỉ số dưới là số proton Z bằng 11, nên có 12 neutron",
              b, "Hình 2. Kí hiệu hạt nhân $^A_Z X$: $A$ là số nuclôn, $Z$ là số proton.")
 
 # ---------------------------------------------- FIG4 (hiện là Hình 3): vạch quang phổ của hai đồng vị hiđrô

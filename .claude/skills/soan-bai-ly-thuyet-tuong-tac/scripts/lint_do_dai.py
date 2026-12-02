@@ -30,7 +30,7 @@ import argparse, html, json, re, sys
 
 WPM = 140                     # từ/phút khi đọc chữ Việt trên điện thoại, có công thức phải dừng nghĩ
 
-TONG_WARN, TONG_ERR = 2000, 2500      # từ hiện ngay cả bài     (~14 phút / ~18 phút)
+TONG_WARN, TONG_ERR = 1800, 2200      # từ hiện ngay cả bài     (~13 phút / ~16 phút) — hạ 2/12/2026, docs/DE-XUAT-GON-NOI-DUNG-2026-12-01.md Đ2
 MUC_WARN, MUC_ERR = 350, 480          # từ hiện ngay một mục    (~2,5 phút / ~3,4 phút)
 BTM_WARN, BTM_ERR = 500, 700          # mục "Bài toán mẫu" — đoạn BUỘC đọc liền có chủ đích nên nới
 LIEN_WARN, LIEN_ERR = 300, 400        # từ liền không có nhịp   (~2 phút / ~2,9 phút)

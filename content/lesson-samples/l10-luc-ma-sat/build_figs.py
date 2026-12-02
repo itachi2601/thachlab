@@ -133,8 +133,7 @@ b += text(CX - K * Fms2 - 6, CY - 8, sub("F", "ms"), ORG, 16, "end", "700")
 b += text(CX, 252, "N + F sinα = P", "currentColor", 14, "middle")
 fig2 = wrap(f"0 0 {VB[2][0]} {VB[2][1]}",
             "Vật trên sàn ngang bị kéo chếch lên góc alpha: các lực F, P, N, ma sát đặt ở trọng tâm; thành phần F sin alpha đỡ bớt vật", b,
-            f"Hình 2. Kéo chếch lên góc α (vẽ theo tỉ lệ với $m$ = 3 kg, $F$ = 20 N, α = 30°, μ = 0,5). Các lực vẽ chung gốc ở trọng tâm. "
-            f"Thành phần $F\\sin\\alpha$ đỡ bớt vật nên $N$ = {num(N2)} N, nhỏ hơn $P$ = {num(P2)} N.")
+            "Hình 2. Kéo chếch lên góc α (lực vẽ chung gốc ở trọng tâm). Thành phần $F\\sin\\alpha$ đỡ bớt vật nên $N$ nhỏ hơn $P$.")
 assert abs(K * N2 + K * F2 * math.sin(al2) - K * P2) < 1e-6
 
 # ---------------- Hình 3: mặt nghiêng α = 30°, μ = 0,20 ----------------
@@ -181,8 +180,7 @@ b += (f'<path d="M{BOT[0]-ar:.1f},{BOT[1]:.1f} A{ar},{ar} 0 0 1 {BOT[0]-ar*math.
 b += text(BOT[0] - ar - 6, BOT[1] - 6, "α", "currentColor", 15, "end", "700", True)
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Vật trên mặt nghiêng góc alpha: trọng lực P tách thành Px dọc dốc và Py vuông góc dốc; phản lực N cân bằng Py; ma sát hướng lên dốc", b,
-            "Hình 3. Vật trượt xuống dốc ($\\alpha = 30^\\circ$).<br>$P_x = P\\sin\\alpha$ kéo vật xuống dốc.<br>"
-            "$P_y = P\\cos\\alpha$ ép vào dốc, $N$ cân bằng $P_y$.<br>$F_{\\text{ms}} = \\mu N$ hướng lên dốc.")
+            "Hình 3. Vật trượt xuống dốc ($\\alpha = 30^\\circ$): $N$ cân bằng với thành phần $P_y$; ma sát hướng lên dốc.")
 # kiểm tỉ lệ: N = Py, Px = P sinα, đỉnh mũi P nằm trên đường chéo hình chữ nhật Px–Py
 assert abs(math.hypot(Px, Py) - SP) < 1e-6
 for (x, y) in corners:

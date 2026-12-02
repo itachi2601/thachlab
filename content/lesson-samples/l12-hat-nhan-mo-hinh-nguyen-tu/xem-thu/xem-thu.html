@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1507,17 +1761,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Nêu được <strong>cấu tạo hạt nhân</strong>: prôtôn, nơtron, nuclôn và <strong>lực hạt nhân</strong>.</li>
-<li>Viết và đọc đúng <strong>kí hiệu hạt nhân</strong> $^A_Z X$; tính số prôtôn, số nơtron.</li>
-<li>Hiểu <strong>đồng vị</strong> là gì; tính khối lượng nguyên tử theo <strong>đơn vị khối lượng nguyên tử u</strong>.</li>
-<li>Phân biệt ba <strong>mô hình nguyên tử</strong> Thomson – Rutherford – Bohr; kể lại <strong>thí nghiệm tán xạ hạt alpha</strong> theo khung giả thuyết – quan sát – kết luận – giới hạn.</li>
+<li>Cấu tạo hạt nhân, <strong>lực hạt nhân</strong>; đọc <strong>kí hiệu</strong> $^A_Z X$.</li>
+<li><strong>Đồng vị</strong>; đơn vị khối lượng nguyên tử <strong>u</strong>; bán kính hạt nhân.</li>
+<li><strong>Mô hình Rutherford</strong> rút ra từ thí nghiệm tán xạ hạt alpha.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>5 câu ở mục Trả bài</strong>. Khoảng 18 phút · 6 mục · 1 câu dự đoán + 7 câu tự kiểm tra.</p>
+<p>Cuối bài, em phải tự trả lời được <strong>5 câu nhớ lại</strong> (ô Chốt mục và Trả bài). Đọc ~18 phút · học kỹ (làm câu, mở ô, xem clip) ~38 phút · 6 mục · 1 câu dự đoán + 7 câu tự kiểm tra.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: chuyện lạ trong phòng thí nghiệm năm 1909</h3>
 
-<p>Năm 1904, Thomson đề xuất mô hình nguyên tử: khối cầu <strong>điện dương phân bố đều</strong>, êlectron nằm rải rác bên trong. Để kiểm tra, Rutherford cùng hai cộng sự bắn chùm <strong>hạt alpha</strong> (mang điện $+2e$) vào một <strong>lá vàng mỏng</strong>.</p>
+<p>Năm 1904, Thomson đề xuất mô hình nguyên tử: khối cầu <strong>điện dương phân bố đều</strong>, electron nằm rải rác bên trong. Để kiểm tra, Rutherford cùng hai cộng sự bắn chùm <strong>hạt alpha</strong> (mang điện $+2e$) vào một <strong>lá vàng mỏng</strong>.</p>
 
 <p><strong>Nếu Thomson đúng</strong>, điện dương loãng chỉ đẩy nhẹ hạt alpha: mọi hạt đi gần thẳng.</p>
 
@@ -1533,23 +1786,22 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-hat-nhan-mo-hinh-nguyen-tu/hinh-tan-xa-alpha.webp" alt="Thí nghiệm lá vàng: nguồn hạt alpha bắn vào lá vàng đặt giữa màn hình trụ; bên phải, hầu hết hạt xuyên thẳng qua các nguyên tử, vài hạt lệch hoặc bật ngược khi gặp hạt nhân" loading="lazy" width="1000" height="481"><figcaption>Hình 1. Thí nghiệm lá vàng: hạt alpha xuyên qua phần trống, chỉ hạt sát hạt nhân mới lệch mạnh hoặc bật ngược. Bên phải là hình phóng to các nguyên tử trong lá vàng.</figcaption></figure>
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-hat-nhan-mo-hinh-nguyen-tu/hinh-tan-xa-alpha.webp" alt="Thí nghiệm lá vàng: nguồn hạt alpha bắn vào lá vàng đặt giữa màn hình trụ; bên phải, hầu hết hạt xuyên thẳng qua các nguyên tử, vài hạt lệch hoặc bật ngược khi gặp hạt nhân" loading="lazy" width="1000" height="481"><figcaption>Hình 1. Thí nghiệm lá vàng; bên phải phóng to các nguyên tử trong lá.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h1"><strong>Nhãn trong hình:</strong> Source of α particles = nguồn hạt α; Gold foil = lá vàng; Screen = màn dò; Atoms = nguyên tử; Nuclei = hạt nhân; 10<sup>−10</sup> m = đường kính nguyên tử; 10<sup>−15</sup> m = đường kính hạt nhân.<br>Hình: OpenStax, College Physics 2e, Hình 30.10 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 
-<h3>II. Kiến thức</h3>
+<h3 data-tap="1.4">II. Kiến thức</h3>
 
 <h4 data-tap="1.4">II.1. Cấu tạo hạt nhân, lực hạt nhân và kí hiệu hạt nhân</h4>
 
-<p><strong>🔑 Prôtôn · Nơtron · Nuclôn · Lực hạt nhân rất mạnh</strong></p>
+<p><strong>🔑 Proton · Neutron · Nuclôn · Lực hạt nhân rất mạnh</strong></p>
 
 <ul>
-<li>Hạt nhân gồm <strong>prôtôn</strong> $p$ ($+e$) và <strong>nơtron</strong> $n$ (không mang điện).</li>
-<li>Hai loại hạt gọi chung là <strong>nuclôn</strong>: số nuclôn = prôtôn + nơtron.</li>
-<li>Hạt nhân mang <strong>điện dương</strong>; nguyên tử trung hoà nên số êlectron ở vỏ bằng số prôtôn.</li>
+<li>Hạt nhân gồm <strong>proton</strong> $p$ ($+e$) và <strong>neutron</strong> $n$ (không mang điện), gọi chung là <strong>nuclôn</strong>.</li>
+<li>Nguyên tử trung hoà nên số electron ở vỏ bằng số proton.</li>
 <li><strong>Lực hạt nhân</strong> liên kết các nuclôn: rất mạnh, thắng lực đẩy tĩnh điện, chỉ tác dụng trong phạm vi $10^{-15}$ m.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-hat-nhan-mo-hinh-nguyen-tu/hinh-1.webp" alt="Mô hình hạt nhân gồm các quả cầu prôtôn (xanh sẫm) và nơtron (xanh lá) xếp sát nhau" loading="lazy" width="500" height="194"><figcaption>Hạt nhân là một khối nhỏ gồm prôtôn và nơtron xếp sát nhau.<br>Proton = prôtôn (xanh sẫm); Neutron = nơtron (xanh lá).</figcaption></figure>
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-hat-nhan-mo-hinh-nguyen-tu/hinh-1.webp" alt="Mô hình hạt nhân gồm các quả cầu proton (xanh sẫm) và neutron (xanh lá) xếp sát nhau" loading="lazy" width="500" height="194"><figcaption>Proton (xanh sẫm) và neutron (xanh lá) xếp sát nhau trong hạt nhân.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h2">Hình: OpenStax, College Physics 2e, Hình 31.11 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 
 <table class="tl-table">
@@ -1557,40 +1809,36 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><th>Hạt</th><th>Khối lượng và điện tích</th></tr>
 </thead>
 <tbody>
-<tr><td>Prôtôn $p = ^1_1\text{H}$</td><td>$m_p \approx 1{,}67262 \cdot 10^{-27}$ kg $\approx 1{,}00728\ \text{u}$ · điện tích $+e$</td></tr>
-<tr><td>Nơtron $n = ^1_0\text{n}$</td><td>$m_n \approx 1{,}67493 \cdot 10^{-27}$ kg $\approx 1{,}00866\ \text{u}$ · không mang điện</td></tr>
+<tr><td>Proton $p = ^1_1\text{H}$</td><td>$m_p \approx 1{,}67262 \cdot 10^{-27}$ kg $\approx 1{,}00728\ \text{u}$ · điện tích $+e$</td></tr>
+<tr><td>Neutron $n = ^1_0\text{n}$</td><td>$m_n \approx 1{,}67493 \cdot 10^{-27}$ kg $\approx 1{,}00866\ \text{u}$ · không mang điện</td></tr>
 </tbody>
 </table>
 
 
-<p><strong>🔑 A trên · Z dưới · N = A − Z</strong></p>
-
 <div class="tl-fx">
-<p class="tl-fx-name">Kí hiệu hạt nhân và số nơtron</p>
+<p class="tl-fx-name">Kí hiệu hạt nhân và số neutron</p>
 <p>$$^A_Z X$$</p>
 <p>$$A = Z + N \quad\Longleftrightarrow\quad N = A - Z$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$X$</span><span>kí hiệu hoá học của nguyên tố</span></li>
-<li><span class="tl-sym">$Z$</span><span>số prôtôn, bằng điện tích hạt nhân tính theo $e$ (nguyên tử số; không có đơn vị)</span></li>
-<li><span class="tl-sym">$A$</span><span>số nuclôn, tức số khối (không có đơn vị)</span></li>
-<li><span class="tl-sym">$N$</span><span>số nơtron (không có đơn vị)</span></li>
+<li><span class="tl-sym">$Z$</span><span>số proton, bằng điện tích hạt nhân tính theo $e$ (nguyên tử số)</span></li>
+<li><span class="tl-sym">$A$</span><span>số nuclôn, tức số khối</span></li>
+<li><span class="tl-sym">$N$</span><span>số neutron</span></li>
 </ul>
 </div>
 
-<p>Thí dụ $^{27}_{13}\text{Al}$: $Z = 13$ prôtôn, $A = 27$ nuclôn, $N = 27 - 13 = 14$ nơtron.</p>
-
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 272" role="img" aria-label="Kí hiệu hạt nhân đồng: chỉ số trên là số nuclôn A bằng 65, chỉ số dưới là số prôtôn Z bằng 29, nên có 36 nơtron"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Đọc kí hiệu hạt nhân</text><text x="252" y="122" fill="currentColor" font-size="56" font-weight="700" text-anchor="start">Cu</text><text x="246" y="94" fill="#f87171" font-size="30" font-weight="700" text-anchor="end">65</text><text x="246" y="146" fill="#38bdf8" font-size="30" font-weight="700" text-anchor="end">29</text><text x="14" y="84" fill="#f87171" font-size="15" font-weight="700" text-anchor="start">A = số nuclôn</text><text x="14" y="103" fill="#f87171" font-size="14" font-weight="500" text-anchor="start">prôtôn + nơtron</text><line x1="150" y1="84" x2="200" y2="84" stroke="#f87171" stroke-width="2"/><path d="M192.4,79.6 L200.0,84.0 L192.4,88.4" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="136" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start">Z = số prôtôn</text><text x="14" y="155" fill="#38bdf8" font-size="14" font-weight="500" text-anchor="start">điện tích hạt nhân</text><line x1="150" y1="136" x2="200" y2="136" stroke="#38bdf8" stroke-width="2"/><path d="M192.4,131.6 L200.0,136.0 L192.4,140.4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="352" y="104" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">kí hiệu</text><text x="352" y="122" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">hoá học X</text><rect x="10" y="178" width="420" height="84" rx="8" fill="rgba(148,163,184,.10)" stroke="currentColor" stroke-width="1.2"/><text x="22" y="200" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Ví dụ: hạt nhân đồng có 29 prôtôn, 65 nuclôn</text><text x="22" y="222" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Số nơtron N = A − Z = 65 − 29 = 36</text><text x="22" y="246" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Cùng Z = 29, khác N: hai đồng vị của đồng</text></svg><figcaption>Hình 2. Kí hiệu hạt nhân $^A_Z X$: $A$ là số nuclôn, $Z$ là số prôtôn.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 250" role="img" aria-label="Kí hiệu hạt nhân natri: chỉ số trên là số nuclôn A bằng 23, chỉ số dưới là số proton Z bằng 11, nên có 12 neutron"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="24" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Đọc kí hiệu hạt nhân</text><text x="252" y="122" fill="currentColor" font-size="56" font-weight="700" text-anchor="start">Na</text><text x="246" y="94" fill="#f87171" font-size="30" font-weight="700" text-anchor="end">23</text><text x="246" y="146" fill="#38bdf8" font-size="30" font-weight="700" text-anchor="end">11</text><text x="14" y="84" fill="#f87171" font-size="15" font-weight="700" text-anchor="start">A = số nuclôn</text><text x="14" y="103" fill="#f87171" font-size="14" font-weight="500" text-anchor="start">proton + neutron</text><line x1="150" y1="84" x2="200" y2="84" stroke="#f87171" stroke-width="2"/><path d="M192.4,79.6 L200.0,84.0 L192.4,88.4" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="136" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start">Z = số proton</text><text x="14" y="155" fill="#38bdf8" font-size="14" font-weight="500" text-anchor="start">điện tích hạt nhân</text><line x1="150" y1="136" x2="200" y2="136" stroke="#38bdf8" stroke-width="2"/><path d="M192.4,131.6 L200.0,136.0 L192.4,140.4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="352" y="104" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">kí hiệu</text><text x="352" y="122" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">hoá học X</text><rect x="10" y="178" width="420" height="62" rx="8" fill="rgba(148,163,184,.10)" stroke="currentColor" stroke-width="1.2"/><text x="22" y="200" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Ví dụ: hạt nhân natri có 11 proton, 23 nuclôn</text><text x="22" y="222" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">Số neutron N = A − Z = 23 − 11 = 12</text></svg><figcaption>Hình 2. Kí hiệu hạt nhân $^A_Z X$: $A$ là số nuclôn, $Z$ là số proton.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 1.</strong> Hạt nhân $^{65}_{29}\text{Cu}$ có:</p>
 <div class="tl-quiz">
-<input type="radio" name="tl15-q2" id="tl15-q2a"><label for="tl15-q2a" class="tl-opt tl-no">A. 65 prôtôn và 29 nơtron</label>
-<input type="radio" name="tl15-q2" id="tl15-q2b"><label for="tl15-q2b" class="tl-opt tl-no">B. 29 nuclôn và 36 nơtron</label>
-<input type="radio" name="tl15-q2" id="tl15-q2c"><label for="tl15-q2c" class="tl-opt tl-ok">C. 29 prôtôn và 36 nơtron</label>
-<input type="radio" name="tl15-q2" id="tl15-q2d"><label for="tl15-q2d" class="tl-opt tl-no">D. 29 prôtôn và 65 nơtron</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Chỉ số dưới luôn là số prôtôn: $Z = 29$. Chỉ số trên là số nuclôn: $A = 65$. Vậy số nơtron $N = A - Z = 65 - 29 = 36$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Xem lại từng phương án: A đọc ngược hai chỉ số (65 prôtôn, 29 nơtron); B lấy chỉ số dưới $Z = 29$ làm số nuclôn trong khi 29 chỉ là số prôtôn (còn 36 nơtron thì đúng); D lấy số nuclôn $A = 65$ làm số nơtron. Nhớ thứ tự: <em>trên là tổng, dưới là prôtôn</em>. Chọn lại nhé.</p></div>
+<input type="radio" name="tl15-q2" id="tl15-q2a"><label for="tl15-q2a" class="tl-opt tl-no">A. 65 proton và 29 neutron</label>
+<input type="radio" name="tl15-q2" id="tl15-q2b"><label for="tl15-q2b" class="tl-opt tl-no">B. 29 nuclôn và 36 neutron</label>
+<input type="radio" name="tl15-q2" id="tl15-q2c"><label for="tl15-q2c" class="tl-opt tl-ok">C. 29 proton và 36 neutron</label>
+<input type="radio" name="tl15-q2" id="tl15-q2d"><label for="tl15-q2d" class="tl-opt tl-no">D. 29 proton và 65 neutron</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Chỉ số dưới luôn là số proton: $Z = 29$. Chỉ số trên là số nuclôn: $A = 65$. Vậy số neutron $N = A - Z = 65 - 29 = 36$.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Xem lại từng phương án: A đọc ngược hai chỉ số (65 proton, 29 neutron); B lấy chỉ số dưới $Z = 29$ làm số nuclôn trong khi 29 chỉ là số proton (còn 36 neutron thì đúng); D lấy số nuclôn $A = 65$ làm số neutron. Nhớ thứ tự: <em>trên là tổng, dưới là proton</em>. Chọn lại nhé.</p></div>
 </div>
 </div>
 
@@ -1606,18 +1854,31 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Hạt nhân gồm những loại hạt nào? Vì sao hạt nhân không bị vỡ ra?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Hạt nhân: proton và neutron, gọi chung là nuclôn.</li>
+<li>Lực hạt nhân rất mạnh, thắng lực đẩy tĩnh điện, tầm tác dụng cỡ $10^{-15}$ m.</li>
+<li>$^A_Z X$: $A$ = số nuclôn = $Z + N$; $Z$ = số proton; $N = A - Z$.</li>
+</ul>
+</details>
+</div>
+
 <h4 data-tap="2.1">II.2. Đồng vị</h4>
 
 <p><strong>🔑 Cùng Z · Khác N · Cùng tính chất hoá học</strong></p>
 
 <ul>
-<li><strong>Đồng vị</strong> là những nguyên tử cùng số prôtôn $Z$, khác số nơtron $N$ (nên khác $A)$.</li>
-<li>Cùng $Z$ là cùng nguyên tố, cùng số êlectron ở vỏ nên <strong>tính chất hoá học giống nhau</strong>; chỉ khác khối lượng.</li>
+<li><strong>Đồng vị</strong> là những nguyên tử cùng số proton $Z$, khác số neutron $N$ (nên khác $A)$.</li>
+<li>Cùng $Z$ là cùng nguyên tố, cùng số electron ở vỏ nên <strong>tính chất hoá học giống nhau</strong>; chỉ khác khối lượng.</li>
 <li>Hiđrô có ba đồng vị: $^1_1\text{H}$, $^2_1\text{H}$ (đơteri), $^3_1\text{H}$ (triti).</li>
 <li>Một nguyên tố có thể có cả đồng vị bền lẫn phóng xạ: tự nhiên ($^{14}\text{C}$) hoặc nhân tạo ($^{131}\text{I}$).</li>
 </ul>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 348" role="img" aria-label="Hai bộ vạch quang phổ của hiđrô và đơteri gần như trùng nhau; phóng to quanh vạch đỏ thấy vạch đơteri 656,10 nm nằm lệch 0,18 nm về phía bước sóng ngắn hơn vạch hiđrô 656,28 nm"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Hai đồng vị hiđrô, hai bộ vạch quang phổ</text><text x="14" y="42" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">đơteri D có thêm 1 nơtron trong hạt nhân</text><text x="14" y="86" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">λ (nm)</text><line x1="80" y1="80" x2="420" y2="80" stroke="currentColor" stroke-width="1.6" opacity="0.6"/><line x1="80.0" y1="76" x2="80.0" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="80.0" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">400</text><line x1="193.33333333333331" y1="76" x2="193.33333333333331" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="193.33333333333331" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">500</text><line x1="306.66666666666663" y1="76" x2="306.66666666666663" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="306.66666666666663" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">600</text><line x1="420.0" y1="76" x2="420.0" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="420.0" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">700</text><text x="62" y="117" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">H</text><line x1="80" y1="112" x2="420" y2="112" stroke="currentColor" stroke-width="1" opacity="0.3"/><line x1="177.6" y1="100" x2="177.6" y2="124" stroke="#38bdf8" stroke-width="3" opacity="1"/><line x1="370.5" y1="100" x2="370.5" y2="124" stroke="#f87171" stroke-width="3" opacity="1"/><text x="62" y="153" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">D</text><line x1="80" y1="148" x2="420" y2="148" stroke="currentColor" stroke-width="1" opacity="0.3"/><line x1="177.5" y1="136" x2="177.5" y2="160" stroke="#38bdf8" stroke-width="3" opacity="1"/><line x1="370.2" y1="136" x2="370.2" y2="160" stroke="#f87171" stroke-width="3" opacity="1"/><rect x="354.4" y="94" width="32" height="72" rx="4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3" opacity=".7"/><line x1="354.4" y1="166" x2="20" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.45"/><line x1="386.4" y1="166" x2="420" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.45"/><rect x="20" y="190" width="400" height="126" rx="8" fill="rgba(148,163,184,.08)" stroke="currentColor" stroke-width="1.2"/><text x="32" y="210" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Phóng to quanh vạch đỏ Hα</text><text x="295.9999999999809" y="234" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">H: 656,28</text><text x="170.00000000001592" y="234" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">D: 656,10</text><line x1="295.9999999999809" y1="242" x2="295.9999999999809" y2="282" stroke="#f87171" stroke-width="3" opacity="1"/><line x1="170.00000000001592" y1="242" x2="170.00000000001592" y2="282" stroke="#f87171" stroke-width="3" opacity="1"/><line x1="289.9999999999809" y1="268" x2="176.00000000001592" y2="268" stroke="#fb923c" stroke-width="2"/><path d="M183.6,272.4 L176.0,268.0 L183.6,263.6" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="232.9999999999984" y="260" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">lệch ≈ 0,18 nm</text><line x1="100" y1="288" x2="380" y2="288" stroke="currentColor" stroke-width="1.4" opacity="0.6"/><line x1="100.0" y1="284" x2="100.0" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="100.0" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,0</text><line x1="170.00000000001592" y1="284" x2="170.00000000001592" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="170.00000000001592" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,1</text><line x1="240.00000000003183" y1="284" x2="240.00000000003183" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="240.00000000003183" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,2</text><line x1="309.99999999996817" y1="284" x2="309.99999999996817" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="309.99999999996817" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,3</text><line x1="379.9999999999841" y1="284" x2="379.9999999999841" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="379.9999999999841" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,4</text><text x="14" y="338" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">D nặng hơn: vạch dịch về phía bước sóng ngắn hơn</text></svg><figcaption>Hình 3. Hai đồng vị hiđrô cho hai bộ vạch quang phổ gần như trùng nhau; phóng to mới thấy vạch của đơteri dịch về phía bước sóng ngắn hơn.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 348" role="img" aria-label="Hai bộ vạch quang phổ của hiđrô và đơteri gần như trùng nhau; phóng to quanh vạch đỏ thấy vạch đơteri 656,10 nm nằm lệch 0,18 nm về phía bước sóng ngắn hơn vạch hiđrô 656,28 nm"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="22" fill="currentColor" font-size="15" font-weight="700" text-anchor="start">Hai đồng vị hiđrô, hai bộ vạch quang phổ</text><text x="14" y="42" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">đơteri D có thêm 1 neutron trong hạt nhân</text><text x="14" y="86" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">λ (nm)</text><line x1="80" y1="80" x2="420" y2="80" stroke="currentColor" stroke-width="1.6" opacity="0.6"/><line x1="80.0" y1="76" x2="80.0" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="80.0" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">400</text><line x1="193.33333333333331" y1="76" x2="193.33333333333331" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="193.33333333333331" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">500</text><line x1="306.66666666666663" y1="76" x2="306.66666666666663" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="306.66666666666663" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">600</text><line x1="420.0" y1="76" x2="420.0" y2="84" stroke="currentColor" stroke-width="1.4" opacity="0.8"/><text x="420.0" y="70" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">700</text><text x="62" y="117" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">H</text><line x1="80" y1="112" x2="420" y2="112" stroke="currentColor" stroke-width="1" opacity="0.3"/><line x1="177.6" y1="100" x2="177.6" y2="124" stroke="#38bdf8" stroke-width="3" opacity="1"/><line x1="370.5" y1="100" x2="370.5" y2="124" stroke="#f87171" stroke-width="3" opacity="1"/><text x="62" y="153" fill="currentColor" font-size="16" font-weight="700" text-anchor="end">D</text><line x1="80" y1="148" x2="420" y2="148" stroke="currentColor" stroke-width="1" opacity="0.3"/><line x1="177.5" y1="136" x2="177.5" y2="160" stroke="#38bdf8" stroke-width="3" opacity="1"/><line x1="370.2" y1="136" x2="370.2" y2="160" stroke="#f87171" stroke-width="3" opacity="1"/><rect x="354.4" y="94" width="32" height="72" rx="4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 3" opacity=".7"/><line x1="354.4" y1="166" x2="20" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.45"/><line x1="386.4" y1="166" x2="420" y2="190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" opacity="0.45"/><rect x="20" y="190" width="400" height="126" rx="8" fill="rgba(148,163,184,.08)" stroke="currentColor" stroke-width="1.2"/><text x="32" y="210" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Phóng to quanh vạch đỏ Hα</text><text x="295.9999999999809" y="234" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">H: 656,28</text><text x="170.00000000001592" y="234" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">D: 656,10</text><line x1="295.9999999999809" y1="242" x2="295.9999999999809" y2="282" stroke="#f87171" stroke-width="3" opacity="1"/><line x1="170.00000000001592" y1="242" x2="170.00000000001592" y2="282" stroke="#f87171" stroke-width="3" opacity="1"/><line x1="289.9999999999809" y1="268" x2="176.00000000001592" y2="268" stroke="#fb923c" stroke-width="2"/><path d="M183.6,272.4 L176.0,268.0 L183.6,263.6" fill="none" stroke="#fb923c" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="232.9999999999984" y="260" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">lệch ≈ 0,18 nm</text><line x1="100" y1="288" x2="380" y2="288" stroke="currentColor" stroke-width="1.4" opacity="0.6"/><line x1="100.0" y1="284" x2="100.0" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="100.0" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,0</text><line x1="170.00000000001592" y1="284" x2="170.00000000001592" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="170.00000000001592" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,1</text><line x1="240.00000000003183" y1="284" x2="240.00000000003183" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="240.00000000003183" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,2</text><line x1="309.99999999996817" y1="284" x2="309.99999999996817" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="309.99999999996817" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,3</text><line x1="379.9999999999841" y1="284" x2="379.9999999999841" y2="292" stroke="currentColor" stroke-width="1.2" opacity="0.8"/><text x="379.9999999999841" y="308" fill="currentColor" font-size="13" font-weight="500" text-anchor="middle">656,4</text><text x="14" y="338" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">D nặng hơn: vạch dịch về phía bước sóng ngắn hơn</text></svg><figcaption>Hình 3. Hai đồng vị hiđrô cho hai bộ vạch quang phổ gần như trùng nhau; phóng to mới thấy vạch của đơteri dịch về phía bước sóng ngắn hơn.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -1627,20 +1888,34 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <input type="radio" name="tl15-q6" id="tl15-q6a"><label for="tl15-q6a" class="tl-opt tl-ok">A. $^{16}_{8}\text{O}$ và $^{17}_{8}\text{O}$</label>
 <input type="radio" name="tl15-q6" id="tl15-q6b"><label for="tl15-q6b" class="tl-opt tl-no">B. $^{14}_{6}\text{C}$ và $^{14}_{7}\text{N}$ — cùng số khối 14</label>
 <input type="radio" name="tl15-q6" id="tl15-q6c"><label for="tl15-q6c" class="tl-opt tl-no">C. $^{3}_{1}\text{H}$ và $^{3}_{2}\text{He}$ — cùng số khối 3</label>
-<input type="radio" name="tl15-q6" id="tl15-q6d"><label for="tl15-q6d" class="tl-opt tl-no">D. $^{13}_{6}\text{C}$ và $^{14}_{7}\text{N}$ — cùng 7 nơtron</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $^{16}_{8}\text{O}$ và $^{17}_{8}\text{O}$ cùng $Z = 8$, khác số nơtron (8 và 9) nên là hai đồng vị của oxi.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B và C chỉ giống nhau ở <em>số khối</em>, còn D chỉ giống nhau ở <em>số nơtron</em> — cả ba cặp đều khác số prôtôn nên không phải đồng vị. Điều kiện duy nhất cần kiểm là chỉ số dưới $Z$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<input type="radio" name="tl15-q6" id="tl15-q6d"><label for="tl15-q6d" class="tl-opt tl-no">D. $^{13}_{6}\text{C}$ và $^{14}_{7}\text{N}$ — cùng 7 neutron</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $^{16}_{8}\text{O}$ và $^{17}_{8}\text{O}$ cùng $Z = 8$, khác số neutron (8 và 9) nên là hai đồng vị của oxi.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> B và C chỉ giống nhau ở <em>số khối</em>, còn D chỉ giống nhau ở <em>số neutron</em> — cả ba cặp đều khác số proton nên không phải đồng vị. Điều kiện duy nhất cần kiểm là chỉ số dưới $Z$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
-<h4 data-tap="2.2">II.3. Mô hình nguyên tử Rutherford – Bohr</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đồng vị là gì? Kể tên ba đồng vị của hiđrô và chỉ rõ chúng giống, khác nhau ở đâu.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Đồng vị: cùng số proton $Z$, khác số neutron $N$; tính chất hoá học giống nhau.</li>
+<li>Hiđrô: $^1_1\text{H}$, $^2_1\text{H}$ (đơteri), $^3_1\text{H}$ (triti): cùng 1 proton, neutron 0 / 1 / 2.</li>
+</ul>
+</details>
+</div>
 
-<p><strong>🔑 Vỏ êlectron · Hạt nhân nhỏ nặng · Quỹ đạo lượng tử hoá</strong></p>
+<h4 data-tap="2.2">II.3. Mô hình nguyên tử Rutherford</h4>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 306" role="img" aria-label="Ba mô hình nguyên tử đặt cạnh nhau: Thomson cầu đặc, Rutherford có hạt nhân nhỏ ở giữa, Bohr thêm các quỹ đạo cho phép"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="66" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Thomson 1904</text><text x="202" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Rutherford 1911</text><text x="352" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Bohr 1913</text><circle cx="66" cy="112" r="56" fill="rgba(251,146,60,.16)" stroke="#fb923c" stroke-width="1.8"/><circle cx="40" cy="86" r="4" fill="#38bdf8"/><circle cx="92" cy="86" r="4" fill="#38bdf8"/><circle cx="66" cy="112" r="4" fill="#38bdf8"/><circle cx="40" cy="138" r="4" fill="#38bdf8"/><circle cx="92" cy="138" r="4" fill="#38bdf8"/><text x="66" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">cầu dương đặc</text><text x="66" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">êlectron rải rác</text><circle cx="202" cy="112" r="56" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.5"/><circle cx="202" cy="112" r="13" fill="#f87171"/><text x="202" y="117" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><ellipse cx="202" cy="112" rx="42" ry="42" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4 4"/><circle cx="160" cy="112" r="4" fill="#38bdf8"/><circle cx="244" cy="112" r="4" fill="#38bdf8"/><text x="202" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">hạt nhân nhỏ, nặng</text><text x="202" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">êlectron quay</text><text x="202" y="228" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">quanh hạt nhân</text><circle cx="352" cy="112" r="13" fill="#f87171"/><text x="352" y="117" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><circle cx="352" cy="112" r="24" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="352" cy="112" r="46" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="328" cy="112" r="4.5" fill="#38bdf8"/><circle cx="352" cy="66" r="4.5" fill="#38bdf8"/><text x="352" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">quỹ đạo cho phép,</text><text x="352" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">năng lượng xác định</text><text x="16" y="258" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Nguyên tử gần như trống: hạt nhân chiếm</text><text x="16" y="276" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">cỡ một phần mười nghìn tỉ thể tích</text><text x="16" y="296" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Hạt nhân vẽ phóng to, không đúng tỉ lệ</text></svg><figcaption>Hình 4. Ba mô hình nguyên tử: Thomson bị thí nghiệm lá vàng bác bỏ; Rutherford có hạt nhân nhỏ, nặng; Bohr thêm các quỹ đạo xác định.</figcaption></figure>
+<p><strong>🔑 Vỏ electron · Hạt nhân nhỏ nặng · Nguyên tử gần như trống</strong></p>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 306" role="img" aria-label="Ba mô hình nguyên tử đặt cạnh nhau: Thomson cầu đặc, Rutherford có hạt nhân nhỏ ở giữa, Bohr thêm các quỹ đạo cho phép"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="66" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Thomson 1904</text><text x="202" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Rutherford 1911</text><text x="352" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Bohr 1913</text><circle cx="66" cy="112" r="56" fill="rgba(251,146,60,.16)" stroke="#fb923c" stroke-width="1.8"/><circle cx="40" cy="86" r="4" fill="#38bdf8"/><circle cx="92" cy="86" r="4" fill="#38bdf8"/><circle cx="66" cy="112" r="4" fill="#38bdf8"/><circle cx="40" cy="138" r="4" fill="#38bdf8"/><circle cx="92" cy="138" r="4" fill="#38bdf8"/><text x="66" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">cầu dương đặc</text><text x="66" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">electron rải rác</text><circle cx="202" cy="112" r="56" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.5"/><circle cx="202" cy="112" r="13" fill="#f87171"/><text x="202" y="117" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><ellipse cx="202" cy="112" rx="42" ry="42" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4 4"/><circle cx="160" cy="112" r="4" fill="#38bdf8"/><circle cx="244" cy="112" r="4" fill="#38bdf8"/><text x="202" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">hạt nhân nhỏ, nặng</text><text x="202" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">electron quay</text><text x="202" y="228" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">quanh hạt nhân</text><circle cx="352" cy="112" r="13" fill="#f87171"/><text x="352" y="117" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><circle cx="352" cy="112" r="24" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="352" cy="112" r="46" fill="none" stroke="#38bdf8" stroke-width="1.8"/><circle cx="328" cy="112" r="4.5" fill="#38bdf8"/><circle cx="352" cy="66" r="4.5" fill="#38bdf8"/><text x="352" y="192" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">quỹ đạo cho phép,</text><text x="352" y="210" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">năng lượng xác định</text><text x="16" y="258" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Nguyên tử gần như trống: hạt nhân chiếm</text><text x="16" y="276" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">cỡ một phần mười nghìn tỉ thể tích</text><text x="16" y="296" fill="currentColor" font-size="14" font-weight="500" text-anchor="start">Hạt nhân vẽ phóng to, không đúng tỉ lệ</text></svg><figcaption>Hình 4. Ba mô hình nguyên tử: Thomson bị thí nghiệm lá vàng bác bỏ; Rutherford có hạt nhân nhỏ, nặng; Bohr thêm các quỹ đạo xác định.</figcaption></figure>
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-hatnhan-03">
 <p class="tl-label">🔬 Thí nghiệm tán xạ hạt alpha của Rutherford (1909–1911)</p>
+<details class="tl-details tl-more">
+<summary>Giả thuyết – cách đo – quan sát – rút ra – giới hạn</summary>
 <ol class="tl-steps">
 <li><strong>Giả thuyết cần kiểm:</strong> mô hình Thomson, điện dương phân bố đều.</li>
 <li><strong>Dự đoán nếu đúng:</strong> hạt alpha chỉ lệch nhẹ vài độ, không hạt nào bật ngược.</li>
@@ -1651,10 +1926,19 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Làm:</strong> đặt kính ở góc $\theta$, đếm số chớp trong cùng một khoảng thời gian; lặp lại ở nhiều góc từ $15^\circ$ tới $150^\circ$. <strong>Bỏ qua</strong> va chạm của hạt alpha với không khí (nhờ chân không) và tán xạ nhiều lần trong lá mỏng.</p>
 </details></li>
 <li><strong>Quan sát:</strong> phần lớn hạt đi thẳng qua; một số ít bị lệch với các góc khác nhau; khoảng 1/8 000 hạt lệch quá $90^\circ$; vài hạt bật ngược.</li>
-<li><strong>Rút ra:</strong> mô hình Thomson bị bác bỏ. Hạt alpha lệch mạnh do lực điện đẩy từ một vùng điện dương rất nhỏ, mang gần hết khối lượng — <strong>hạt nhân</strong>; êlectron quá nhẹ, không làm hạt alpha đổi hướng được. Phần còn lại gần như trống rỗng.</li>
-<li><strong>Chưa nói được gì:</strong> êlectron chuyển động thế nào. Quỹ đạo có năng lượng xác định là Bohr bổ sung năm 1913, không phải kết quả thí nghiệm này.</li>
+<li><strong>Rút ra:</strong> mô hình Thomson bị bác bỏ. Hạt alpha lệch mạnh do lực điện đẩy từ một vùng điện dương rất nhỏ, mang gần hết khối lượng — <strong>hạt nhân</strong>; electron quá nhẹ, không làm hạt alpha đổi hướng được. Phần còn lại gần như trống rỗng.</li>
+<li><strong>Chưa nói được gì:</strong> electron chuyển động thế nào. Quỹ đạo có năng lượng xác định là Bohr bổ sung năm 1913, không phải kết quả thí nghiệm này.</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l12-hatnhan-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-hatnhan-03&quot;,&quot;ten&quot;:&quot;Bắn hạt alpha vào lá vàng: cái gì làm hạt alpha bật lại?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-03-20261121.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-03-20261121.webp&quot;,&quot;tong_giay&quot;:49.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Mô hình Thomson: điện dương rải đều, êlectron nằm rải rác. Nếu đúng, không hạt alpha nào bật ngược.&quot;,&quot;kiem&quot;:&quot;Cái gì trong lá vàng làm hạt alpha đổi hướng?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Êlectron nhẹ hơn hạt alpha hơn 7 000 lần. Hạt alpha va vào một êlectron: alpha đi tiếp thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:15.1,&quot;chu&quot;:&quot;Nguồn alpha, lá vàng mỏng, màn ZnS chớp sáng; đếm chớp ở mỗi góc.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:23.9,&quot;chu&quot;:&quot;Phần lớn hạt đi thẳng; số ít lệch; khoảng 1/8 000 hạt lệch quá 90°.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:31.3,&quot;chu&quot;:&quot;Nguyên tử gần như rỗng. Hạt nhân nhỏ, nặng, mang điện dương, đẩy ngược alpha bằng lực điện.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38.3,&quot;chu&quot;:&quot;Êlectron chuyển động thế nào: quỹ đạo dừng là Bohr bổ sung năm 1913, không phải kết quả thí nghiệm này.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.5,&quot;cau_hoi&quot;:&quot;Êlectron nhẹ hơn hạt alpha hơn 7 000 lần. Hạt alpha va vào một êlectron. Alpha đi tiếp thế nào?&quot;,&quot;chon&quot;:[&quot;A. Bật ngược trở lại&quot;,&quot;B. Lệch mạnh sang một bên&quot;,&quot;C. Gần như không lệch, đi tiếp&quot;,&quot;D. Dừng lại, nằm yên trong lá vàng&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Vật rất nhẹ không đẩy lùi được vật nặng gấp hàng nghìn lần: êlectron văng đi, hạt alpha gần như giữ nguyên hướng. Vậy hạt alpha bật ngược trong thí nghiệm là do vật gì? Xem tiếp video.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử nghĩ quả bóng bàn lăn vào quả tạ: quả nào đổi hướng? Êlectron nhẹ hơn hạt alpha hơn 7 000 lần. Xem video: alpha có lệch không?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.5,&quot;cau_hoi&quot;:&quot;Thay lá vàng bằng lá nhôm cùng bề dày. Số hạt alpha bật ngược nhiều hơn hay ít hơn?&quot;,&quot;chon&quot;:[&quot;A. Nhiều hơn trước&quot;,&quot;B. Ít hơn trước&quot;,&quot;C. Vẫn như cũ&quot;,&quot;D. Không còn hạt nào&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Hạt nhân nhôm ít prôtôn hơn nên đẩy hạt alpha yếu hơn, không mạnh hơn. Lực đẩy yếu thì alpha phải đi sát hơn nữa mới bị đẩy ngược, nên ít hạt bật ngược hơn.&quot;,&quot;Hạt nhân nhôm ít prôtôn hơn vàng nên lực điện đẩy hạt alpha yếu hơn. Chỉ hạt đi rất sát mới còn bị đẩy ngược, nên số hạt bật ngược ít hơn.&quot;,&quot;Cùng bề dày thì số hạt nhân trên đường bay gần như không đổi, nhưng mỗi hạt nhân nhôm ít prôtôn hơn nên đẩy yếu hơn: ít hạt bật ngược hơn.&quot;,&quot;Hạt nhân nhôm vẫn mang điện dương và nặng hơn hạt alpha, nên vẫn có hạt đi đủ sát để bị đẩy ngược, chỉ ít hơn so với vàng.&quot;]}}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 64 giây</p>
+<p class="tl-video-ten">Bắn hạt alpha vào lá vàng</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-03-20261121.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-03-20261121.webp" controls preload="none" playsinline title="bắn hạt alpha vào lá vàng" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Chớp sáng hiện ở những góc nào, và mỗi kiểu đường đi cho biết gì về nguyên tử?</p>
+</div>
+
 
 <details class="tl-details tl-more">
 <summary>📊 Bấm xem: số chớp Geiger và Marsden đếm năm 1913 — kiểm mô hình hạt nhân</summary>
@@ -1674,10 +1958,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <details class="tl-details tl-more">
 <summary>🎲 Bấm xem: mô hình "bắn bi mù" làm được ngay tại lớp</summary>
 <!--video:tn-l12-hatnhan-01-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-hatnhan-01&quot;,&quot;ten&quot;:&quot;Bắn bi qua tấm che: bi ra theo hướng nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261028-2.mp4&quot;,&quot;tong_giay&quot;:51.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Chùm bi bị lệch cho biết có vật nhỏ, cứng khuất bên trong, như Rutherford với hạt nhân.&quot;,&quot;kiem&quot;:&quot;Bi lăn 60 lượt qua tấm che: hướng ra đổi không?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4.2,&quot;chu&quot;:&quot;Bi 10 mm lăn 60 lượt qua vùng rộng 20 cm có tấm che. Hướng bi đi ra thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.8,&quot;chu&quot;:&quot;Bi thép 10 mm lăn 60 lượt; ghi hướng vào và hướng ra trên giấy kẻ ô.\nĐinh nhỏ dán trên mặt bàn, tấm bìa che khuất nó; bi vẫn lăn lọt dưới bìa.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20.7,&quot;chu&quot;:&quot;57 lượt đi thẳng, 3 lượt lệch mạnh (0,05).&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.6,&quot;chu&quot;:&quot;Bi lệch chỉ điểm vật nhỏ, cứng dưới tấm che, chắn rất hẹp.\nHạt alpha bật ngược cũng chỉ điểm cho hạt nhân: rất nhỏ, rất nặng, mang điện dương.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:36.6,&quot;chu&quot;:&quot;Bi va chạm cứng. Tỉ lệ lệch còn phụ thuộc cỡ vật chắn.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.45,&quot;cau_hoi&quot;:&quot;Bi 10 mm lăn 60 lượt qua vùng rộng 20 cm, dưới tấm che có một chiếc đinh 2 mm. Hướng bi đi ra thế nào?&quot;,&quot;chon&quot;:[&quot;A. Lượt nào cũng lệch nhẹ&quot;,&quot;B. Khoảng nửa số lượt lệch&quot;,&quot;C. Đa số thẳng, vài lượt lệch mạnh&quot;,&quot;D. Không lượt nào lệch&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Đinh 2 mm chỉ chắn một dải hẹp của vùng 20 cm, nên phần lớn bi đi thẳng qua; chỉ vài lượt trúng đinh mới bật lệch mạnh.&quot;,&quot;giai_thich_sai&quot;:&quot;Đinh rất nhỏ so với vùng lăn. Nghĩ xem bao nhiêu phần bề rộng bị chắn, rồi xem 60 lượt trong video.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261028-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-hatnhan-01&quot;,&quot;ten&quot;:&quot;Bắn bi qua tấm che: bi ra theo hướng nào?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261126.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Chùm bi bị lệch cho biết có vật nhỏ, cứng khuất bên trong, như Rutherford với hạt nhân.&quot;,&quot;kiem&quot;:&quot;Bi qua tấm che: hướng ra có đổi không?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Bi 10 mm lăn 60 lượt qua vùng rộng 20 cm có tấm che. Hướng bi đi ra thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.9,&quot;chu&quot;:&quot;Bi thép 10 mm lăn 60 lượt, ghi hướng vào và ra. Đinh nhỏ dưới tấm bìa che; bi lăn lọt dưới bìa.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:18.2,&quot;chu&quot;:&quot;57 lượt đi thẳng, 3 lượt lệch mạnh (tỉ lệ 0,05). Nhấc tấm che: một chiếc đinh 2 mm.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:25.8,&quot;chu&quot;:&quot;Chỉ 3/60 lượt lệch: vật chắn rất hẹp. Lá vàng: alpha bật ngược hiếm, hạt nhân rất nhỏ.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:39.3,&quot;chu&quot;:&quot;Bi phải chạm đinh mới lệch; alpha bị đẩy từ xa bởi lực điện.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.75,&quot;cau_hoi&quot;:&quot;Bi 10 mm lăn 60 lượt qua vùng rộng 20 cm, giữa đường có tấm che. Hướng bi đi ra thế nào?&quot;,&quot;chon&quot;:[&quot;A. Lượt nào cũng lệch nhẹ&quot;,&quot;B. Khoảng nửa số lượt lệch&quot;,&quot;C. Đa số thẳng, vài lượt lệch mạnh&quot;,&quot;D. Không lượt nào lệch&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Đinh 2 mm chỉ chắn một dải hẹp của vùng 20 cm, nên phần lớn bi đi thẳng qua; chỉ vài lượt trúng đinh mới bật lệch mạnh.&quot;,&quot;giai_thich_sai&quot;:&quot;Đinh rất nhỏ so với vùng lăn. Nghĩ xem bao nhiêu phần bề rộng bị chắn, rồi xem 60 lượt trong video.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.6,&quot;cau_hoi&quot;:&quot;Đinh 4 mm, bi 10 mm, 60 lượt. Nới vùng lăn từ 20 cm lên 40 cm. Tỉ lệ lượt bi lệch thay đổi thế nào?&quot;,&quot;chon&quot;:[&quot;A. Tăng gấp đôi, khoảng 0,13&quot;,&quot;B. Giữ nguyên, khoảng 0,07&quot;,&quot;C. Giảm một nửa, khoảng 0,03&quot;,&quot;D. Về 0, không lượt nào lệch&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Vùng rộng hơn thì đinh chắn phần nhỏ hơn của bề rộng, nên tỉ lệ lệch không thể tăng.&quot;,&quot;Đinh giữ nguyên cỡ nhưng vùng lăn rộng gấp đôi, nên phần bề rộng bị chắn không còn như cũ.&quot;,&quot;Dải bị chắn vẫn hẹp như cũ, vùng lăn rộng gấp đôi: tỉ lệ còn một nửa, khoảng 2/60 lượt.&quot;,&quot;Đinh vẫn nằm trên đường lăn, nên vẫn có vài lượt trúng; tỉ lệ chỉ giảm, không về 0.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261126.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
 <p class="tl-video-ten">Bắn bi mù tìm vật chắn</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261028-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261028-2.webp" controls preload="none" playsinline title="bắn bi mù tìm vật chắn" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-01-20261126.webp" controls preload="none" playsinline title="bắn bi mù tìm vật chắn" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Bao nhiêu phần lượt bắn bị lệch, và từ đó đoán vật chắn ở đâu?</p>
 </div>
 
@@ -1688,15 +1972,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 4.</strong> Về thí nghiệm tán xạ hạt alpha, phát biểu nào <strong>sai</strong>?</p>
-<p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl15-q4" id="tl15-q4a"><label for="tl15-q4a" class="tl-opt tl-no">A. Phần lớn hạt alpha đi thẳng qua lá vàng, số ít bị lệch với các góc khác nhau</label>
 <input type="radio" name="tl15-q4" id="tl15-q4b"><label for="tl15-q4b" class="tl-opt tl-no">B. Kết quả cho thấy nguyên tử không có cấu tạo như mô hình Thomson</label>
-<input type="radio" name="tl15-q4" id="tl15-q4c"><label for="tl15-q4c" class="tl-opt tl-ok">C. Hạt alpha tán xạ góc lớn là do tương tác điện với các êlectron</label>
-<input type="radio" name="tl15-q4" id="tl15-q4d"><label for="tl15-q4d" class="tl-opt tl-no">D. Thí nghiệm không chứng minh êlectron có quỹ đạo dừng; đó là của Bohr</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng, C sai.</strong> Êlectron nhẹ hơn hạt alpha hơn 7 000 lần, gặp nó chỉ như bi sắt gặp hạt bụi. Chỉ hạt nhân nặng, điện dương tập trung mới đẩy được hạt alpha quay ngược. Ba ý còn lại đúng và chính là kiểu bốn ý a)–d) của một câu Phần II trong đề thi tốt nghiệp.</p></div>
+<input type="radio" name="tl15-q4" id="tl15-q4c"><label for="tl15-q4c" class="tl-opt tl-ok">C. Hạt alpha tán xạ góc lớn là do tương tác điện với các electron</label>
+<input type="radio" name="tl15-q4" id="tl15-q4d"><label for="tl15-q4d" class="tl-opt tl-no">D. Thí nghiệm không chứng minh electron có quỹ đạo dừng; đó là của Bohr</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng, C sai.</strong> Electron nhẹ hơn hạt alpha hơn 7 000 lần, gặp nó chỉ như bi sắt gặp hạt bụi. Chỉ hạt nhân nặng, điện dương tập trung mới đẩy được hạt alpha quay ngược. Ba ý còn lại đúng và chính là kiểu bốn ý a)–d) của một câu Phần II trong đề thi tốt nghiệp.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là hiện tượng quan sát được; B là kết luận bác bỏ Thomson; D nói đúng giới hạn của thí nghiệm: quỹ đạo dừng là của Bohr (1913). Vậy ý sai nằm ở <em>cơ chế</em>. Chọn lại nhé.</p></div>
 </div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Theo mô hình Rutherford, nguyên tử cấu tạo thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Rutherford: hạt nhân rất nhỏ mang điện dương ở giữa, electron ở vỏ; nguyên tử gần như trống.</li>
+<li>Bohr (đọc thêm): electron chỉ ở những quỹ đạo có năng lượng xác định.</li>
+</ul>
+</details>
 </div>
 
 <h4 data-tap="2.3">II.4. Kích thước hạt nhân và đơn vị khối lượng nguyên tử</h4>
@@ -1713,7 +2008,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 
 <ul>
-<li><strong>Đơn vị khối lượng nguyên tử</strong> $u$ bằng $1/12$ khối lượng nguyên tử $^{12}_6\text{C}$ ($\text{MeV}/c^2$ suy từ $E = mc^2$).</li>
+<li><strong>Đơn vị khối lượng nguyên tử</strong> $u$ bằng $1/12$ khối lượng nguyên tử $^{12}_6\text{C}$.</li>
 </ul>
 
 <div class="tl-fx">
@@ -1721,17 +2016,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$$1\ \text{u} \approx 1{,}66054 \cdot 10^{-27}\ \text{kg} \approx 931{,}5\ \text{MeV}/c^2$$</p>
 <p>$$1\ \text{MeV} = 1{,}6 \cdot 10^{-13}\ \text{J}$$</p>
 <ul class="tl-fx-def">
-<li><span class="tl-sym">$\text{u}$</span><span>đơn vị khối lượng nguyên tử</span></li>
 <li><span class="tl-sym">$\text{MeV}/c^2$</span><span>đơn vị khối lượng suy từ $E = mc^2$, $c$ là tốc độ ánh sáng trong chân không (m/s)</span></li>
-<li><span class="tl-sym">$\text{MeV}$</span><span>mêga êlectron vôn, đơn vị năng lượng; đổi sang jun (J)</span></li>
+<li><span class="tl-sym">$\text{MeV}$</span><span>mêga electron vôn, đơn vị năng lượng; đổi sang jun (J)</span></li>
 </ul>
 </div>
 
 <!--video:tn-l12-hatnhan-02-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-hatnhan-02&quot;,&quot;ten&quot;:&quot;Lá nhôm dày mấy lớp nguyên tử?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261028-2.mp4&quot;,&quot;tong_giay&quot;:53.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cân và đo lá nhôm cho số lớp nguyên tử; công thức thực nghiệm cho cỡ hạt nhân.&quot;,&quot;kiem&quot;:&quot;Cân lá nhôm thì biết gì về bề dày?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.3,&quot;chu&quot;:&quot;Lá nhôm 100 × 100 mm, 0,27 g, nguyên tử cỡ 2,8.10⁻¹⁰ m. Bề dày chứa bao nhiêu lớp nguyên tử?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:12.9,&quot;chu&quot;:&quot;Thước kẹp (±0,1 mm), cân điện tử (±0,01 g): đo a, b, m của lá; tính d = m/(D·a·b), D = 2 700 kg/m³.\nChia d cho đường kính nguyên tử nhôm (2 × 1,4·10⁻¹⁰ m), không chia cho đường kính hạt nhân 2R.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:23.5,&quot;chu&quot;:&quot;Ba lá cho d cùng cỡ 10 µm, khoảng 36 000 lớp nguyên tử.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:30.9,&quot;chu&quot;:&quot;Mỗi lớp là một nguyên tử. Lá nhôm này dày cỡ 3,6·10⁴ lớp nguyên tử, nhiều hơn lá vàng của Rutherford. Sai số của d ≈ tổng sai số tương đối của m, a, b: lá 1 ≈ 3,9 %, lá 2 ≈ 7,4 %, lá 3 ≈ 2,6 % → lá 3 (nặng nhất) đáng tin nhất; ba d lệch nhau cỡ 4 % nên số lớp vẫn cùng cỡ 3,6–3,7·10⁴.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.9,&quot;chu&quot;:&quot;R tính từ công thức thực nghiệm gần đúng, không đo bằng cân; ghi kết quả kèm sai số.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:12.8,&quot;cau_hoi&quot;:&quot;Lá nhôm 100 × 100 mm nặng 0,27 g, D = 2700 kg/m³, nguyên tử nhôm cỡ 2,8.10⁻¹⁰ m. Dọc bề dày lá có bao nhiêu lớp nguyên tử?&quot;,&quot;chon&quot;:[&quot;A. Chỉ vài lớp&quot;,&quot;B. Khoảng 36 lớp&quot;,&quot;C. Khoảng 36 000 lớp&quot;,&quot;D. Khoảng 1,4 tỉ lớp&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Bề dày d cỡ 10 µm; chia cho 2,8.10⁻¹⁰ m ra khoảng 36 000 lớp.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử tính d = m/(D·a·b) cho lá 100 × 100 mm, rồi chia cho cỡ một nguyên tử, chú ý đổi g sang kg và mm sang m.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261028-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-hatnhan-02&quot;,&quot;ten&quot;:&quot;Lá nhôm dày mấy lớp nguyên tử?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261126.mp4&quot;,&quot;tong_giay&quot;:47.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cân và đo lá nhôm cho số lớp nguyên tử; công thức thực nghiệm cho cỡ hạt nhân.&quot;,&quot;kiem&quot;:&quot;Cân lá nhôm thì biết gì về bề dày?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.8,&quot;chu&quot;:&quot;Lá nhôm 100 × 100 mm, 0,27 g, nguyên tử cỡ 2,8.10⁻¹⁰ m. Bề dày chứa bao nhiêu lớp nguyên tử?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.5,&quot;chu&quot;:&quot;Thước đo a, b; cân lá được m. Tính d = m/(D·a·b) với D = 2700 kg/m³, rồi chia d cho cỡ nguyên tử 2,8·10⁻¹⁰ m.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19.4,&quot;chu&quot;:&quot;Ba lá: d cỡ 10 µm, khoảng 36 000 lớp.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:22.3,&quot;chu&quot;:&quot;Lá mỏng vẫn dày hàng vạn lớp nguyên tử; hạt nhân nhỏ hơn nguyên tử hàng vạn lần.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:29.5,&quot;chu&quot;:&quot;R tính từ công thức thực nghiệm gần đúng, không đo bằng cân; R tỉ lệ với A^(1/3), không tỉ lệ thuận với A.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.35,&quot;cau_hoi&quot;:&quot;Lá nhôm 100 × 100 mm nặng 0,27 g, D = 2700 kg/m³, nguyên tử nhôm cỡ 2,8.10⁻¹⁰ m. Dọc bề dày lá có bao nhiêu lớp nguyên tử?&quot;,&quot;chon&quot;:[&quot;A. Chỉ vài lớp&quot;,&quot;B. Khoảng 36 lớp&quot;,&quot;C. Khoảng 36 000 lớp&quot;,&quot;D. Khoảng 1,4 tỉ lớp&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Bề dày d cỡ 10 µm; chia cho 2,8.10⁻¹⁰ m ra khoảng 36 000 lớp.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử tính d = m/(D·a·b) cho lá 100 × 100 mm, rồi chia cho cỡ một nguyên tử, chú ý đổi g sang kg và mm sang m.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41.6,&quot;cau_hoi&quot;:&quot;Lá nhôm 100 × 100 mm nặng 0,54 g (D = 2700 kg/m³, nguyên tử cỡ 2,8·10⁻¹⁰ m). Dọc bề dày có khoảng bao nhiêu lớp?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 18 000 lớp&quot;,&quot;B. Khoảng 36 000 lớp&quot;,&quot;C. Khoảng 71 000 lớp&quot;,&quot;D. Khoảng 144 000 lớp&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Khối lượng tăng mà diện tích giữ nguyên thì lá dày hơn, số lớp phải tăng chứ không giảm.&quot;,&quot;36 000 lớp là của lá 0,27 g. Lá này nặng gấp đôi trên cùng diện tích nên dày hơn.&quot;,&quot;d = 0,54·10⁻³ / (2700 · 0,1 · 0,1) ≈ 2,0·10⁻⁵ m; chia 2,8·10⁻¹⁰ m được khoảng 71 000 lớp.&quot;,&quot;Khối lượng chỉ gấp đôi, nên bề dày và số lớp cũng chỉ gấp đôi, không gấp bốn.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261126.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
 <p class="tl-video-ten">Đếm lớp nguyên tử trong lá nhôm</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261028-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261028-2.webp" controls preload="none" playsinline title="đếm lớp nguyên tử trong lá nhôm" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-hatnhan-02-20261126.webp" controls preload="none" playsinline title="đếm lớp nguyên tử trong lá nhôm" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Lá nhôm dày khoảng bao nhiêu lớp nguyên tử, hạt nhân nhỏ cỡ nào?</p>
 </div>
 
@@ -1779,8 +2073,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
 <li>Chọn màn <strong>Mẫu Nguyên tử bánh pudding</strong> (mô hình Thomson) rồi bấm nút đỏ <strong>Hạt Alpha</strong>. Đây là dự đoán của Thomson: có hạt nào lệch rõ hay bật ngược không?</li>
-<li>Sang màn <strong>Mẫu Nguyên tử Rutherford</strong> (mặc định 79 prôtôn, 118 nơtron), bắn lại. Khác màn trước ở đâu? Hạt nào lệch mạnh, và nó đi qua gần cái gì?</li>
-<li>Kéo thanh số prôtôn xuống thấp rồi tăng dần, bắn lại mỗi lần. Hạt lệch mạnh hơn hay yếu hơn khi điện tích hạt nhân tăng? Vì sao?</li>
+<li>Sang màn <strong>Mẫu Nguyên tử Rutherford</strong> (mặc định 79 proton, 118 neutron), bắn lại. Khác màn trước ở đâu? Hạt nào lệch mạnh, và nó đi qua gần cái gì?</li>
+<li>Kéo thanh số proton xuống thấp rồi tăng dần, bắn lại mỗi lần. Hạt lệch mạnh hơn hay yếu hơn khi điện tích hạt nhân tăng? Vì sao?</li>
 </ol>
 <p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
 </details>
@@ -1809,23 +2103,26 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
 </details>
 
-<h3 data-tap="3.1">III. Ba cái bẫy sập nhiều nhất</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Đơn vị $u$ được định nghĩa thế nào? Viết công thức bán kính hạt nhân và nói rõ các kí hiệu.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$R = 1{,}2 \cdot 10^{-15} A^{1/3}$ (m), $A$ là số khối.</li>
+<li>$1\ \text{u} = 1/12$ khối lượng nguyên tử $^{12}_6\text{C}$ $\approx 1{,}66054 \cdot 10^{-27}$ kg $\approx 931{,}5$ MeV/$c^2$.</li>
+<li>$1\ \text{MeV} = 1{,}6 \cdot 10^{-13}$ J.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="3.1">III. Hai cái bẫy sập nhiều nhất</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: lấy số khối $A$ làm khối lượng</h4>
 
-<p>Số khối là số <em>đếm</em>, không phải khối lượng.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Số khối $A$</th><th>Khối lượng nguyên tử theo u</th></tr>
-</thead>
-<tbody>
-<tr><td>Số nuclôn, là số nguyên</td><td>Là số thực, thường có hai chữ số thập phân</td></tr>
-<tr><td>Nhôm luôn là 27; đồng là 63 hoặc 65</td><td>Nhôm: 26,98 u; đồng: 63,54 u; neon: 20,18 u</td></tr>
-<tr><td>Không phụ thuộc tỉ lệ đồng vị</td><td>Là trung bình theo tỉ lệ đồng vị</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 $A$ là số đếm · Khối lượng (u) là trung bình đồng vị</strong></p>
+<p>Nhôm có $A = 27$ nhưng nặng $26{,}98$ u; neon ghi $20{,}18$ u.</p>
 </div>
 
 <details class="tl-details tl-more">
@@ -1834,28 +2131,17 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </details>
 
 <div class="tl-trap">
-<h4>Bẫy 2: "đồng vị khác số prôtôn"</h4>
+<h4>Bẫy 2: "đồng vị khác số proton"</h4>
 
-<table class="tl-table">
-<thead>
-<tr><th>Đồng vị — cùng $Z$</th><th>Không phải đồng vị — khác $Z$</th></tr>
-</thead>
-<tbody>
-<tr><td>$^{12}_{6}\text{C}$ và $^{14}_{6}\text{C}$: cùng 6 prôtôn</td><td>$^{14}_{6}\text{C}$ và $^{14}_{7}\text{N}$: 6 và 7 prôtôn</td></tr>
-<tr><td>Cùng một nguyên tố, cùng tính chất hoá học</td><td>Hai nguyên tố khác nhau</td></tr>
-</tbody>
-</table>
+<p><strong>🔑 Đồng vị: chỉ kiểm cùng $Z$</strong></p>
+<p>Cùng số khối hay cùng số neutron mà khác $Z$ thì vẫn là hai nguyên tố khác nhau.</p>
 </div>
 
+
 <details class="tl-details tl-more">
-<summary>👀 Bấm xem: vì sao $^{14}_{6}\text{C}$ và $^{14}_{7}\text{N}$ không phải đồng vị?</summary>
-<p>Hai hạt nhân này chỉ giống nhau ở <em>số khối</em> $A = 14$. Số prôtôn khác nhau ($Z = 6$ và $Z = 7$) nên chúng thuộc hai nguyên tố khác nhau; đồng vị bắt buộc phải cùng số prôtôn. Tương tự, cặp $^{13}_{6}\text{C}$ và $^{14}_{7}\text{N}$ giống nhau ở số nơtron nhưng cũng khác số prôtôn, nên cũng không phải đồng vị.</p>
-</details>
+<summary>📌 Em có biết: Bohr bổ sung gì cho mô hình Rutherford? (đọc thêm, ngoài chương trình)</summary>
 
-<div class="tl-trap">
-<h4>Bẫy 3: tưởng êlectron quay ở khoảng cách nào cũng được</h4>
-
-<p>Bohr giữ mô hình Rutherford, chỉ bổ sung một điều kiện: êlectron chỉ ở các quỹ đạo cho phép, mỗi quỹ đạo có bán kính và năng lượng xác định.</p>
+<p>Năm 1913, Bohr giữ mô hình Rutherford, chỉ bổ sung một điều kiện: electron chỉ ở các quỹ đạo cho phép, mỗi quỹ đạo có bán kính và năng lượng xác định.</p>
 
 <table class="tl-table">
 <thead>
@@ -1863,21 +2149,22 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </thead>
 <tbody>
 <tr><td>Hạt nhân nhỏ, nặng, mang điện dương</td><td>Giữ nguyên hạt nhân đó</td></tr>
-<tr><td>Êlectron quay quanh hạt nhân</td><td>Êlectron chỉ nằm trên các <strong>quỹ đạo cho phép</strong></td></tr>
+<tr><td>Electron quay quanh hạt nhân</td><td>Electron chỉ nằm trên các <strong>quỹ đạo cho phép</strong></td></tr>
 <tr><td>Không giải thích được vạch quang phổ</td><td>Giải thích được vạch quang phổ</td></tr>
 </tbody>
 </table>
-</div>
+<p>Ngày nay, sách giáo khoa vẽ vỏ nguyên tử như một <strong>đám mây electron</strong> quanh hạt nhân thay cho các quỹ đạo tròn.</p>
+</details>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
-<p><strong>Câu 6.</strong> Điểm khác nhau cốt lõi giữa mô hình Bohr và mô hình Rutherford là:</p>
+<p><strong>Câu 6.</strong> Theo mô hình Rutherford, phát biểu nào đúng?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl15-q7" id="tl15-q7a"><label for="tl15-q7a" class="tl-opt tl-no">A. Bohr phủ nhận hạt nhân, cho rằng điện tích dương rải đều</label>
-<input type="radio" name="tl15-q7" id="tl15-q7b"><label for="tl15-q7b" class="tl-opt tl-ok">B. Bohr thêm điều kiện êlectron chỉ ở những quỹ đạo có năng lượng xác định</label>
-<input type="radio" name="tl15-q7" id="tl15-q7c"><label for="tl15-q7c" class="tl-opt tl-no">C. Bohr thay êlectron bằng nơtron quay quanh hạt nhân</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Bohr giữ nguyên hạt nhân của Rutherford và bổ sung quy tắc lượng tử hoá quỹ đạo. Nhờ điều kiện đó mới giải thích được vì sao mỗi nguyên tố phát ra một bộ vạch quang phổ riêng, rời rạc.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Rutherford chính là người <em>phát hiện</em> hạt nhân, Bohr không phủ nhận nó (A). Nơtron mãi tới 1932 mới được tìm ra, và nó nằm <em>trong</em> hạt nhân chứ không quay quanh (C). Chọn lại nhé.</p></div>
+<input type="radio" name="tl15-q7" id="tl15-q7a"><label for="tl15-q7a" class="tl-opt tl-no">A. Điện tích dương rải đều khắp nguyên tử, electron cắm rải rác bên trong</label>
+<input type="radio" name="tl15-q7" id="tl15-q7b"><label for="tl15-q7b" class="tl-opt tl-ok">B. Nguyên tử gần như trống; hạt nhân rất nhỏ ở tâm mang toàn bộ điện tích dương và gần hết khối lượng</label>
+<input type="radio" name="tl15-q7" id="tl15-q7c"><label for="tl15-q7c" class="tl-opt tl-no">C. Electron nằm trong hạt nhân, neutron chuyển động quanh hạt nhân</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Phần lớn hạt alpha đi thẳng qua lá vàng nên nguyên tử gần như trống; vài hạt bật ngược nên điện tích dương và gần hết khối lượng dồn vào một vùng rất nhỏ ở tâm: hạt nhân.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là mô hình Thomson, đã bị thí nghiệm lá vàng bác bỏ. Electron ở vỏ nguyên tử, còn neutron nằm <em>trong</em> hạt nhân (C). Chọn lại nhé.</p></div>
 </div>
 </div>
 
@@ -1885,32 +2172,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-
-
 <details class="tl-details tl-more">
-<summary>1. Hạt nhân gồm những loại hạt nào? Vì sao hạt nhân không bị vỡ ra?</summary>
-<p><strong>Prôtôn · Nơtron · Lực hạt nhân.</strong> Hạt nhân gồm prôtôn (điện tích $+e$) và nơtron (không mang điện), gọi chung là nuclôn. Các prôtôn đẩy nhau bằng lực tĩnh điện, nhưng lực hạt nhân hút rất mạnh, chỉ tác dụng trong phạm vi cỡ $10^{-15}$ m, đủ giữ các nuclôn lại với nhau.</p>
+<summary>1. Viết kí hiệu hạt nhân $^A_Z X$ và nói rõ từng chữ.</summary>
+<p><strong>Trên là tổng · Dưới là proton · $N = A - Z$.</strong> $Z$ là số proton (điện tích hạt nhân), $A$ là số nuclôn (số khối), $N$ là số neutron.</p>
 </details>
 
-<details class="tl-details tl-more">
-<summary>2. Viết kí hiệu hạt nhân $^A_Z X$ và nói rõ từng chữ.</summary>
-<p><strong>Trên là tổng · Dưới là prôtôn · $N = A - Z$.</strong> $Z$ là số prôtôn (điện tích hạt nhân), $A$ là số nuclôn (số khối), $N$ là số nơtron.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>3. Đồng vị là gì? Kể tên ba đồng vị của hiđrô và chỉ rõ chúng giống, khác nhau ở đâu.</summary>
-<p><strong>Cùng $Z$ · Khác $N$.</strong> Ba đồng vị: $^1_1\text{H}$, $^2_1\text{H}$ (đơteri), $^3_1\text{H}$ (triti). Cả ba đều có 1 prôtôn nên cùng là hiđrô, tính chất hoá học giống nhau; số nơtron lần lượt là 0, 1, 2 nên khối lượng khác nhau.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>4. Ba mô hình nguyên tử Thomson – Rutherford – Bohr khác nhau ở đâu?</summary>
-<p><strong>Đặc · Rỗng có hạt nhân · Quỹ đạo lượng tử hoá.</strong> Thomson: cầu điện dương đặc, êlectron cắm rải rác. Rutherford: nguyên tử gần như trống, hạt nhân nhỏ và nặng ở giữa. Bohr: thêm điều kiện êlectron chỉ ở những quỹ đạo có năng lượng xác định nên nguyên tử hấp thụ và phát xạ theo từng lượng tử.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>5. Đơn vị $u$ được định nghĩa thế nào? Viết công thức bán kính hạt nhân và nói rõ các kí hiệu.</summary>
-<p><strong>$u$ là 1/12 khối lượng $^{12}_6\text{C}$ · $1\ \text{u} \approx 1{,}66054 \cdot 10^{-27}$ kg $\approx 931{,}5$ MeV/$c^2$ · $1\ \text{MeV} = 1{,}6 \cdot 10^{-13}$ J.</strong> Bán kính hạt nhân $R = 1{,}2 \cdot 10^{-15} A^{1/3}$ (m), trong đó $A$ là số nuclôn; đơn vị của $R$ là mét.</p>
-</details>
 </div>
 
 <h3 data-tap="4">V. Bài toán mẫu: đọc nhãn hai mẫu kim loại</h3>
@@ -1918,7 +2184,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
 <p>Một phòng thí nghiệm nhận hai mẫu kim loại: mẫu thứ nhất ghi $^{27}_{13}\text{Al}$, mẫu thứ hai ghi "đồng tự nhiên". Sổ tay ghi: khối lượng mol nguyên tử nhôm là $26{,}98$ g/mol; đồng tự nhiên gồm $^{63}_{29}\text{Cu}$ và $^{65}_{29}\text{Cu}$; $N_A = 6{,}022 \cdot 10^{23}$ mol$^{-1}$.</p>
-<p>a) Xác định số prôtôn, số nơtron của hạt nhân nhôm.</p>
+<p>a) Xác định số proton, số neutron của hạt nhân nhôm.</p>
 <p>b) Tính bán kính hạt nhân nhôm.</p>
 <p>c) Tính khối lượng một nguyên tử nhôm ra đơn vị u và ra kilôgam.</p>
 <p>d) Hai đồng vị của đồng khác nhau ở đại lượng nào?</p>
@@ -1939,41 +2205,34 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Câu a: $Z = 13$ prôtôn và $N = A - Z = 27 - 13 = 14$ nơtron.</li>
-<li>Câu b: $R = 1{,}2 \cdot 10^{-15} \cdot 27^{1/3}$. Vì $27^{1/3} = 3$ nên $R = 3{,}6 \cdot 10^{-15}$ m.</li>
-<li>Câu c: khối lượng một nguyên tử $= \dfrac{26{,}98}{6{,}022 \cdot 10^{23}} \approx 4{,}48 \cdot 10^{-23}$ g $= 4{,}48 \cdot 10^{-26}$ kg. Đổi sang u: $\dfrac{4{,}48 \cdot 10^{-26}}{1{,}66054 \cdot 10^{-27}} \approx 26{,}98\ \text{u}$.</li>
-<li>Câu d: hai hạt nhân có cùng 29 prôtôn nhưng khác số nơtron (34 và 36), nên khác số nuclôn (63 và 65). Đó đúng là định nghĩa hai đồng vị của đồng.</li>
-<li>Nhận xét: khối lượng một nguyên tử theo u luôn cùng con số với khối lượng mol theo g/mol, nên 26,98 u chỉ là phép đối chiếu chứ chưa phải kiểm tra độc lập.<br>Nhôm tự nhiên chỉ có một đồng vị bền $^{27}_{13}\text{Al}$, nên 26,98 lệch 27 không do trộn đồng vị mà do khối lượng từng nuclôn khác 1 u và độ hụt khối (bài sau).<br>$27^{1/3} = 3$ là số nguyên nên câu b không có sai số làm tròn căn, nhưng kết quả vẫn mang sai số của công thức thực nghiệm.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu (làm trên giấy rồi mới bấm xem)</p>
-<ol class="tl-steps">
-<li>Bước 1: đồng có khối lượng mol $63{,}54$ g/mol; $R_{\text{Cu}} = 1{,}2 \cdot 10^{-15} \cdot 63^{1/3} \approx 4{,}8 \cdot 10^{-15}$ m.</li>
-<li><strong>Em điền bước 2:</strong> khối lượng một nguyên tử đồng $= \dfrac{63{,}54}{N_A} = \;?$ g $= \;?$ kg.</li>
-<li><strong>Em điền bước 3:</strong> đổi sang u và so với hai số khối 63 và 65.</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem bước 2–3</summary>
-<p><strong>Bước 2:</strong> $63{,}54 / (6{,}022 \cdot 10^{23}) \approx 1{,}055 \cdot 10^{-22}$ g $= 1{,}055 \cdot 10^{-25}$ kg.</p>
-<p><strong>Bước 3:</strong> $1{,}055 \cdot 10^{-25} / (1{,}66054 \cdot 10^{-27}) \approx 63{,}5$ u — nằm giữa 63 và 65 vì đồng tự nhiên là hỗn hợp $^{63}\text{Cu}$ (nhiều hơn) và $^{65}\text{Cu}$.<br>Đây là khối lượng trung bình, không phải số khối.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Đọc số khối $A$ ở chỉ số trên và số proton $Z$ ở chỉ số dưới của kí hiệu hạt nhân nhôm, rồi lấy hiệu $N = A - Z$ để có số neutron.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $13$ proton, $14$ neutron</p>
+<p>b) $R = 3{,}6 \cdot 10^{-15}$ m</p>
+<p>c) $\approx 4{,}48 \cdot 10^{-26}$ kg $\approx 26{,}98$ u</p>
+<p>d) Cùng $29$ proton, khác số neutron ($34$ và $36$) nên khác số khối ($63$ và $65$)</p>
+<p>Tự kiểm: khối lượng một nguyên tử tính ra u luôn cùng con số với khối lượng mol tính ra g/mol. $27^{1/3} = 3$ nên câu b không có sai số làm tròn căn.</p>
+</details>
+<p>Sai câu nào → xem giải từng bước ở Bài mẫu:<br>a) <a href="#muc=bai-tap-mau&amp;dang=1">Dạng 1</a><br>b) <a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a><br>c) <a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a>, <a href="#muc=bai-tap-mau&amp;dang=5">Dạng 5</a><br>d) <a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a></p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: đổi số, đổi chất</p>
-<p><strong>Câu 7.</strong> Hạt nhân urani $^{238}_{92}\text{U}$ có bao nhiêu nuclôn, prôtôn, nơtron?</p>
+<p><strong>Câu 7.</strong> Hạt nhân uranium $^{238}_{92}\text{U}$ có bao nhiêu nuclôn, proton, neutron?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl15-q8" id="tl15-q8a"><label for="tl15-q8a" class="tl-opt tl-no">A. 238 nuclôn · 238 prôtôn · 92 nơtron</label>
-<input type="radio" name="tl15-q8" id="tl15-q8b"><label for="tl15-q8b" class="tl-opt tl-no">B. 238 nuclôn · 92 prôtôn · 92 nơtron</label>
-<input type="radio" name="tl15-q8" id="tl15-q8c"><label for="tl15-q8c" class="tl-opt tl-ok">C. 238 nuclôn · 92 prôtôn · 146 nơtron</label>
-<input type="radio" name="tl15-q8" id="tl15-q8d"><label for="tl15-q8d" class="tl-opt tl-no">D. 330 nuclôn · 92 prôtôn · 238 nơtron</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $A = 238$ nuclôn, $Z = 92$ prôtôn, $N = 238 - 92 = 146$ nơtron. Với hạt nhân nặng, nơtron thường nhiều hơn prôtôn — vì thêm nơtron làm các prôtôn xa nhau hơn (lực đẩy tĩnh điện yếu đi) và thêm lực hạt nhân giữ các nuclôn lại.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là tổng số nuclôn chứ không phải số prôtôn; B là lỗi lấy nơtron bằng đúng số prôtôn; D là lỗi cộng $A + Z$. Luôn nhớ một hệ thức duy nhất: $A = Z + N$. Chọn lại nhé.</p></div>
+<input type="radio" name="tl15-q8" id="tl15-q8a"><label for="tl15-q8a" class="tl-opt tl-no">A. 238 nuclôn · 238 proton · 92 neutron</label>
+<input type="radio" name="tl15-q8" id="tl15-q8b"><label for="tl15-q8b" class="tl-opt tl-no">B. 238 nuclôn · 92 proton · 92 neutron</label>
+<input type="radio" name="tl15-q8" id="tl15-q8c"><label for="tl15-q8c" class="tl-opt tl-ok">C. 238 nuclôn · 92 proton · 146 neutron</label>
+<input type="radio" name="tl15-q8" id="tl15-q8d"><label for="tl15-q8d" class="tl-opt tl-no">D. 330 nuclôn · 92 proton · 238 neutron</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $A = 238$ nuclôn, $Z = 92$ proton, $N = 238 - 92 = 146$ neutron. Với hạt nhân nặng, neutron thường nhiều hơn proton — vì thêm neutron làm các proton xa nhau hơn (lực đẩy tĩnh điện yếu đi) và thêm lực hạt nhân giữ các nuclôn lại.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là tổng số nuclôn chứ không phải số proton; B là lỗi lấy neutron bằng đúng số proton; D là lỗi cộng $A + Z$. Luôn nhớ một hệ thức duy nhất: $A = Z + N$. Chọn lại nhé.</p></div>
 </div>
 </div>
 
@@ -1982,7 +2241,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <ul>
 <li><strong>Y học hạt nhân:</strong> đồng vị phóng xạ chụp hình, xạ trị trong cơ thể.</li>
 <li><strong>Xác định tuổi cổ vật:</strong> theo tỉ lệ $^{14}\text{C}$ còn lại trong di vật hữu cơ.</li>
-<li><strong>Nhiên liệu hạt nhân:</strong> urani tự nhiên chủ yếu $^{238}\text{U}$, phải tách tăng $^{235}\text{U}$.</li>
+<li><strong>Nhiên liệu hạt nhân:</strong> uranium tự nhiên chủ yếu $^{238}\text{U}$, phải tách tăng $^{235}\text{U}$.</li>
 <li><strong>Chế tạo máy:</strong> tia gamma của đồng vị phóng xạ $^{60}\text{Co}$ soi kiểm mối hàn.</li>
 </ul>
 
@@ -1990,13 +2249,13 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">Thử thách phân tầng</p>
 
 <details class="tl-details tl-more">
-<summary>⭐ Cơ bản: hạt nhân $^{4}_{2}\text{He}$ có bao nhiêu prôtôn và nơtron?</summary>
-<p>$Z = 2$ prôtôn và $N = 4 - 2 = 2$ nơtron — đây chính là hạt alpha trong thí nghiệm lá vàng. Bán kính $R = 1{,}2 \cdot 4^{1/3} \approx 1{,}9 \cdot 10^{-15}$ m, nhỏ hơn hạt nhân vàng gần bốn lần.</p>
+<summary>⭐ Cơ bản: hạt nhân $^{4}_{2}\text{He}$ có bao nhiêu proton và neutron?</summary>
+<p>$Z = 2$ proton và $N = 4 - 2 = 2$ neutron — đây chính là hạt alpha trong thí nghiệm lá vàng. Bán kính $R = 1{,}2 \cdot 4^{1/3} \approx 1{,}9 \cdot 10^{-15}$ m, nhỏ hơn hạt nhân vàng gần bốn lần.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>⭐⭐ Khá: vì sao nơtron có mặt trong hạt nhân lại làm hạt nhân bền hơn?</summary>
-<p>Nơtron không mang điện nên <em>không</em> thêm lực đẩy tĩnh điện, nhưng vẫn hút các nuclôn bằng lực hạt nhân — thêm nơtron là thêm "chất keo" mà không thêm "lực đẩy". Hạt nhân nhẹ có $N \approx Z$; hạt nhân càng nặng thì $N/Z$ càng lớn: $^{238}_{92}\text{U}$ có $146/92 \approx 1{,}6$.</p>
+<summary>⭐⭐ Khá: vì sao neutron có mặt trong hạt nhân lại làm hạt nhân bền hơn?</summary>
+<p>Neutron không mang điện nên <em>không</em> thêm lực đẩy tĩnh điện, nhưng vẫn hút các nuclôn bằng lực hạt nhân — thêm neutron là thêm "chất keo" mà không thêm "lực đẩy". Hạt nhân nhẹ có $N \approx Z$; hạt nhân càng nặng thì $N/Z$ càng lớn: $^{238}_{92}\text{U}$ có $146/92 \approx 1{,}6$.</p>
 </details>
 
 <details class="tl-details tl-more">
@@ -2007,20 +2266,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Hạt nhân:</strong> prôtôn $+e$ · nơtron không điện · gọi chung nuclôn.</li>
-<li><strong>Lực hạt nhân:</strong> hút rất mạnh · chỉ trong phạm vi $10^{-15}$ m · thắng lực đẩy tĩnh điện.</li>
-<li><strong>Kí hiệu:</strong> $^A_Z X$ · trên là tổng nuclôn · dưới là prôtôn · $N = A - Z$.</li>
-<li><strong>Đồng vị:</strong> cùng $Z$, khác $N$ · cùng tính chất hoá học · khác khối lượng.</li>
-<li><strong>Mô hình:</strong> Thomson đặc · Rutherford có hạt nhân, nguyên tử gần như trống · Bohr thêm quỹ đạo lượng tử.</li>
-<li><strong>Kích thước:</strong> $R = 1{,}2 \cdot 10^{-15} A^{1/3}$ m · tăng chậm theo căn bậc ba.</li>
-<li><strong>Khối lượng:</strong> $1\ \text{u} \approx 1{,}66054 \cdot 10^{-27}$ kg $\approx 931{,}5$ MeV/$c^2$; $1\ \text{MeV} = 1{,}6 \cdot 10^{-13}$ J.</li>
-<li><strong>Đọc đề:</strong> "số khối" là số đếm nuclôn, không phải khối lượng.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1, 2·2, 2·3</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/laughing-wozniak-3cb1e2/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>
