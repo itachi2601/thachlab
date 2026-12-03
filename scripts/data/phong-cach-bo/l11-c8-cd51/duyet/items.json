@@ -1,0 +1,412 @@
+[
+ {
+  "id": 13599,
+  "ghiChu": "HỎI THẦY · B1, B9 · Phân bố điện tích trên vật dẫn, cột chống sét không thấy trong YCCĐ Vật lí 11 GDPT 2018 (nghi ngoài chương trình); nếu giữ thì 3 đúng 1 sai và ý ứng dụng (cột chống sét) đứng trước ý khái niệm — cần thầy quyết giữ/ẩn."
+ },
+ {
+  "id": 13602,
+  "ghiChu": "VIẾT LẠI · B8, B9, B11 · Đề không nói q1, q2 đặt ở A, B; ý b là phủ định của ý a và ý d là phủ định của ý c nên mỗi cặp lộ đáp án nhau — thay ý b, d bằng ý kiểm hiểu lầm khác.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thế năng điện. Điện thế",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích điểm $q_1 = 10^{-8}$ C và $q_2 = 4.10^{-8}$ C đặt lần lượt tại hai điểm A và B cách nhau 12 cm trong không khí. Gọi M là điểm có cường độ điện trường tổng hợp bằng không. Lấy $k = 9.10^{9}$ N.m²/C², mốc điện thế ở vô cực.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điểm M nằm trên đoạn thẳng AB.",
+     "answer": true
+    },
+    {
+     "text": "Điểm M cách A một khoảng 8 cm.",
+     "answer": false
+    },
+    {
+     "text": "Điện thế tại M là 6750 V.",
+     "answer": true
+    },
+    {
+     "text": "Thế năng điện của điện tích $q_0 = 2.10^{-9}$ C đặt tại M bằng 0.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích cùng dấu nên tại M có $\\vec{E}_1+\\vec{E}_2=\\vec{0}$ khi hai vectơ ngược chiều, cùng độ lớn: $\\dfrac{kq_1}{MA^{2}}=\\dfrac{kq_2}{MB^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{MB}{MA}=\\sqrt{\\dfrac{q_2}{q_1}}=2$; với $MA+MB=12$ cm được $MA=4$ cm, $MB=8$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai điện tích cùng dấu nên $\\vec{E}_1$, $\\vec{E}_2$ chỉ ngược chiều nhau tại các điểm nằm trong đoạn AB.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. M cách A là 4 cm chứ không phải 8 cm; M nằm gần điện tích có độ lớn nhỏ hơn ($q_1$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $V_M=k\\left(\\dfrac{q_1}{MA}+\\dfrac{q_2}{MB}\\right)=9.10^{9}\\left(\\dfrac{10^{-8}}{0{,}04}+\\dfrac{4.10^{-8}}{0{,}08}\\right)=6750$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W_M=q_0V_M=2.10^{-9}.6750=1{,}35.10^{-5}$ J chứ không bằng 0; cường độ điện trường bằng không không có nghĩa điện thế bằng không.</p>",
+   "difficultySource": null,
+   "distractorNotes": {
+    "1": "Đặt M gần điện tích lớn hơn; thực ra M gần $q_1$ nhỏ hơn, MA = 4 cm.",
+    "3": "Nhầm E = 0 thì V = 0; điện thế tại M là 6750 V nên thế năng khác 0."
+   }
+  }
+ },
+ {
+  "id": 13610,
+  "ghiChu": "HỎI THẦY · B1, B8, B12 · Đáp án sai: điện thế quả cầu $V=kq/R=9.10^9.1,6286.10^{-10}/0,03\\approx48,9$ V (không phải 1,164 V), năng lượng $W=qV/2\\approx4.10^{-9}$ J (không phải 48,8 J); ý b \"điện trường của môi trường\" mơ hồ, bối cảnh số đo 230–440 V/m không dùng được; năng lượng tích điện quả cầu ngoài YCCĐ — đề nghị ẩn."
+ },
+ {
+  "id": 1176174,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"điện thế đặc trưng cho điện trường về thế năng\" với câu 1181305 (giữ 1181305, nhiễu hiệu điện thế/động năng/điện năng tốt hơn)."
+ },
+ {
+  "id": 1181554,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Nhiễu tốt (nhầm thế năng với điện thế, với công giữa hai điểm, cho rằng luôn dương) nhưng \"q\" chưa trong công thức và lời giải lặp \"Đáp án: A.\" với \"Chọn A.\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 0,
+   "options": [
+    "đặc trưng cho khả năng sinh công của điện trường để di chuyển điện tích $q$ từ điểm đó ra xa vô cùng.",
+    "luôn có giá trị dương tại mọi điểm trong vùng không gian có điện trường.",
+    "đặc trưng cho khả năng sinh công của điện trường để di chuyển điện tích $q$ giữa hai điểm A và B bất kì.",
+    "được xác định bằng công cần thực hiện để di chuyển một đơn vị điện tích dương từ vô cực về điểm đó."
+   ],
+   "question": "Thế năng điện của một điện tích $q$ tại một điểm trong điện trường",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng điện của điện tích $q$ tại điểm $M$ được định nghĩa bằng công của lực điện khi điện tích $q$ di chuyển từ $M$ ra vô cùng (chọn mốc thế năng tại vô cùng):</p><p class=\"text-base leading-relaxed my-2\">$W_M = A_{M\\infty}$</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Đúng, khớp với định nghĩa trên.</p><p class=\"text-base leading-relaxed my-2\">B. Sai. Thế năng $W_M = qV_M$ có thể âm hoặc dương, tùy dấu của $q$ và $V_M$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai. Công của lực điện giữa hai điểm $A$, $B$ bất kỳ là hiệu thế năng $A_{AB} = W_A - W_B$, đó không phải là thế năng tại một điểm.</p><p class=\"text-base leading-relaxed my-2\">D. Sai. Công đưa một đơn vị điện tích dương từ vô cực về điểm đó bằng điện thế $V_M$, không phải thế năng của điện tích $q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1182039,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B11 · Bốn phương án viết lệch dạng (\"Oát (W)\", \"V (Vôn)\", \"Cu-lông (C)\"); đưa về cùng dạng \"tên (kí hiệu)\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 3,
+   "options": [
+    "oát (W).",
+    "vôn (V).",
+    "culông (C).",
+    "jun (J)."
+   ],
+   "question": "Thế năng điện của một điện tích q tại một điểm trong điện trường có đơn vị là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng điện của điện tích $q$ tại một điểm trong điện trường được xác định bởi công thức $W = qV$, trong đó $V$ là điện thế tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: $[W] = [q]\\cdot[V] = \\text{C}\\cdot\\text{V} = \\text{J}$, vì $1\\ \\text{V} = 1\\ \\text{J/C}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: thế năng điện có đơn vị là jun (J), đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1182347,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng số liệu với câu 1187114 (W = −32.10^-19 J, ra 20 V) và trùng ý với 1181805; đề có đoạn dẫn thừa và \"(0,5 điểm)\" — giữ 1187114, 1181805."
+ },
+ {
+  "id": 1183451,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý \"thế năng đặc trưng cho khả năng sinh công\" với câu 1178254 (giữ 1178254, phương án cân hơn); ở đây đáp án dài nhất và nhiễu \"trọng lực\" bịa."
+ },
+ {
+  "id": 1183569,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý và gần trùng chữ với câu 1181305 (giữ 1181305); phương án ở đây còn viết hoa lệch kiểu."
+ },
+ {
+  "id": 1183576,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý công thức $W_M = qV_M$ với câu 1186914 (giữ 1186914, nhiễu Ed, qE là nhầm lẫn thật); ở đây nhiễu \"q2VM\" bịa, kí hiệu không trong công thức."
+ },
+ {
+  "id": 1184851,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý với câu 1181305; đáp án B dài nhất và nhiễu D \"khả năng sinh công tại một điểm\" là cách định nghĩa cũ nên gây tranh cãi."
+ },
+ {
+  "id": 1184858,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu \"VM = qEAM\", \"VM = AM\" vô nghĩa, kí hiệu lẫn chữ trơn và LaTeX; lời giải gọi điện thế là \"khả năng tích điện\" — thay nhiễu bằng lỗi nhân thay chia, đảo tỉ số, quên chia q.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 2,
+   "options": [
+    "$V_M = q.A_{M\\infty}$.",
+    "$V_M = \\dfrac{q}{A_{M\\infty}}$.",
+    "$V_M = \\dfrac{A_{M\\infty}}{q}$.",
+    "$V_M = A_{M\\infty}$."
+   ],
+   "question": "Chọn mốc điện thế tại vô cực. Gọi $A_{M\\infty}$ là công của lực điện khi điện tích $q$ dịch chuyển từ điểm M ra vô cực. Điện thế tại M được xác định bởi biểu thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại M (mốc ở vô cực) bằng công của lực điện khi dịch chuyển điện tích $q$ từ M ra vô cực chia cho $q$: $V_M = \\dfrac{A_{M\\infty}}{q}$, đơn vị J/C = V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $V_M = q.A_{M\\infty}$ nhân thay vì chia, đơn vị J.C không phải vôn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $V_M = \\dfrac{q}{A_{M\\infty}}$ đảo ngược tỉ số, đơn vị C/J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $A_{M\\infty}$ chính là thế năng $W_M$ của điện tích $q$ tại M, chưa chia cho $q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Nhân công với điện tích thay vì chia; đơn vị J.C không phải vôn.",
+    "B": "Đảo ngược tỉ số giữa công và điện tích.",
+    "D": "Đó là thế năng $W_M$ của điện tích q, chưa chia cho q."
+   }
+  }
+ },
+ {
+  "id": 1185046,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"thế năng đặc trưng cho khả năng sinh công của điện trường\" với câu 1178254 (giữ 1178254)."
+ },
+ {
+  "id": 1185047,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý công thức $V_M = A/q$ với câu 1184858 (giữ 1184858); nhiễu \"$Aq^2$\" bịa."
+ },
+ {
+  "id": 1186052,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý tính $W = qV$ với câu 1181568 (giữ 1181568); chỉ đổi điện tích thành electron."
+ },
+ {
+  "id": 1186914,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · \"WM\", \"q\" chưa trong công thức, phương án có dấu cách thừa trước dấu chấm; lời giải lặp \"Kết luận: đáp án A\" với \"Chọn A.\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 0,
+   "options": [
+    "$W_M=q.V_M$.",
+    "$W_M=E.d$.",
+    "$W_M=\\dfrac{V_M}{q}$.",
+    "$W_M=q.E$."
+   ],
+   "question": "Thế năng $W_M$ của một điện tích $q$ tại điểm M trong điện trường được tính bằng công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q$ đặt tại điểm $M$ trong điện trường được xác định bằng công thức: $W_M = q\\cdot V_M$, trong đó $V_M$ là điện thế tại $M$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án: $E.d$ là hiệu điện thế giữa hai điểm trong điện trường đều, không phải thế năng; $V_M/q$ không đúng thứ nguyên của thế năng; $q.E$ là lực điện tác dụng lên điện tích, không phải thế năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1187106,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B7 · Câu phủ định chưa in đậm \"không\"; đáp án \"khối lượng của điện tích q\" dài nhất — cân lại độ dài các phương án. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 3,
+   "options": [
+    "độ lớn của điện tích $q$.",
+    "vị trí của điểm M.",
+    "điện trường đang xét.",
+    "khối lượng của điện tích."
+   ],
+   "question": "Thế năng điện của một điện tích $q$ đặt tại điểm M trong một điện trường bất kì <b>không</b> phụ thuộc vào",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng điện của điện tích $q$ đặt tại điểm $M$ trong điện trường được xác định bởi công thức $W_M = qV_M$, trong đó $V_M$ là điện thế tại $M$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng phụ thuộc vào điện tích $q$ (đại lượng A), vào vị trí điểm $M$ (đại lượng B, qua $V_M$) và vào điện trường (đại lượng C, qua $V_M$).</p><p class=\"text-base leading-relaxed my-2\">Trong công thức không có khối lượng của điện tích, nên thế năng điện không phụ thuộc vào khối lượng của điện tích $q$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1187114,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Dấu trừ unicode, đơn vị đặt trong công thức (\"$−20 V.$\"); đáp án và lời giải giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 2,
+   "options": [
+    "$-20$ V.",
+    "$32$ V.",
+    "$20$ V.",
+    "$-32$ V."
+   ],
+   "question": "Thế năng điện của một electron tại điểm M trong điện trường của một điện tích điểm là $-32.10^{-19}$ J. Mốc thế năng ở vô cực. Điện thế tại M bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với mốc thế năng ở vô cực, thế năng của điện tích $q$ tại điểm có điện thế $V$ là $W=qV$, nên $V=\\dfrac Wq$; cần giữ nguyên dấu của $q$.</p><p class=\"text-base leading-relaxed my-2\">Electron có $q=-1{,}6.10^{-19}\\ \\text{C}$: $V_M=\\dfrac{-32.10^{-19}}{-1{,}6.10^{-19}}=20\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-20\\ \\text{V}$ ra khi lấy $q=+1{,}6.10^{-19}\\ \\text{C}$, quên electron mang điện âm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $\\pm32\\ \\text{V}$ chỉ là phần hệ số $32$ của $W$ nếu coi $q=\\pm10^{-19}\\ \\text{C}$; điện tích electron là $1{,}6.10^{-19}\\ \\text{C}$ nên $\\dfrac{32}{1{,}6}=20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1187678,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · \"lực điện thực hiện là 10 J\" thiếu chữ \"một công\"; dấu trừ viết \"- 5 V\" tách rời. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 3,
+   "options": [
+    "5 V.",
+    "20 V.",
+    "$-20$ V.",
+    "$-5$ V."
+   ],
+   "question": "Khi đưa một điện tích 2 C từ vô cực về điểm X trong điện trường, lực điện thực hiện một công 10 J. Chọn mốc điện thế tại vô cực. Điện thế tại X là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện khi điện tích dời từ M đến N là $A_{MN}=q(V_M-V_N)$, với mốc điện thế ở vô cực $V_\\infty=0$.</p><p class=\"text-base leading-relaxed my-2\">Đưa điện tích từ vô cực về X: $A=q(V_\\infty-V_X)=-qV_X=10\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_X=-\\dfrac{A}{q}=-\\dfrac{10}{2}=-5\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $5\\ \\text{V}$ nhầm dấu: công dương khi đưa điện tích về X nghĩa là $V_\\infty\\gt V_X$, nên $V_X$ phải âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\pm20\\ \\text{V}$ là tích $A\\cdot q=10\\cdot2$, lấy nhân thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191934,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 1181305; đáp án \"sinh công tại một điểm\" là cách nói cũ, không khớp định nghĩa SGK hiện hành \"phương diện tạo ra thế năng\"."
+ },
+ {
+  "id": 1193579,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng ý \"điện thế đặc trưng cho điện trường về thế năng\" với câu 1181305 (giữ 1181305); phương án \"điện tích.\" lệch dấu chấm."
+ },
+ {
+  "id": 1195394,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu dùng đơn vị oát (W) và số gấp 100 lần là bịa, kết quả viết \"−191.10^−19\"; đề ghi điện tích electron dương và không nêu chiều điện trường.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 2,
+   "options": [
+    "$1{,}91\\cdot10^{-17}$ J.",
+    "$-1{,}84\\cdot10^{-17}$ J.",
+    "$-1{,}91\\cdot10^{-17}$ J.",
+    "$-1{,}77\\cdot10^{-17}$ J."
+   ],
+   "question": "Một electron ở độ cao 1,04 m so với mặt đất, tại nơi điện trường Trái Đất hướng thẳng đứng xuống và có cường độ 115 V/m. Chọn mốc thế năng điện tại mặt đất, điện tích electron $q_e = -1{,}6\\cdot10^{-19}$ C. Thế năng điện của electron bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, thế năng tại M so với mốc ở mặt đất là $W_M = qEd$, với $d$ là độ cao tính theo phương đường sức; điện trường hướng xuống nên điểm cao hơn có điện thế lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">$W_M = q_eEd = (-1{,}6\\cdot10^{-19})\\cdot115\\cdot1{,}04 \\approx -1{,}91\\cdot10^{-17}\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}91\\cdot10^{-17}$ J là kết quả khi quên điện tích electron âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-1{,}84\\cdot10^{-17}$ J là kết quả $q_eE$, quên nhân với độ cao $d = 1{,}04$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-1{,}77\\cdot10^{-17}$ J là kết quả khi lấy $E$ chia cho $d$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Quên dấu âm của điện tích electron nên thế năng ra dương.",
+    "B": "Tính $q_eE$, quên nhân với độ cao $d = 1{,}04$ m.",
+    "D": "Lấy $E/d$ thay vì $Ed$ khi tính điện thế tại M."
+   }
+  }
+ },
+ {
+  "id": 1196108,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · Trùng ý công thức $W_M = qV_M$ với câu 1186914 (giữ 1186914); đề và phương án là LaTeX hỏng (\"$W_{}=qVM2.$\", \"$V{}_{}^{}{}$\")."
+ },
+ {
+  "id": 1474889,
+  "ghiChu": "VIẾT LẠI · B3, B12 · Đề bỏ lửng thiếu chữ \"là\", chưa nói $d$ là gì; lời giải gọi thế năng là công \"ra vô cực\" trong khi điện trường đều chọn mốc riêng. (Phiên chính: làm rõ d trong đề = thêm giả thiết → thầy duyệt.) · MÁY BÁO: phương án trùng nhau",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 0,
+   "options": [
+    "$W_M=qEd$",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218887509-hinh-16.png\" alt=\"Hình 16\" class=\"eq\" style=\"width:100.1px;height:23.6px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218887669-hinh-17.png\" alt=\"Hình 17\" class=\"eq\" style=\"width:91.3px;height:24.5px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218887855-hinh-18.png\" alt=\"Hình 18\" class=\"eq\" style=\"width:100.1px;height:19.5px\" />"
+   ],
+   "question": "Trong điện trường đều có cường độ $E$, thế năng của điện tích $q$ tại điểm M cách mốc thế năng một đoạn $d$ (tính dọc theo đường sức) được tính bằng biểu thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của $q$ tại M bằng công của lực điện khi $q$ dịch chuyển từ M về mốc thế năng; trong điện trường đều công này là $A = qEd$, nên $W_M = qEd$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $W_M = mgh$ là thế năng trọng trường, không chứa điện tích hay điện trường.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $W_M = Ed$ thiếu điện tích $q$; tích $Ed$ có đơn vị V, là điện thế chứ không phải thế năng.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $W_M = V_M/q$ đảo quan hệ; đúng là $V_M = \\dfrac{W_M}{q}$, tức $W_M = qV_M$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475135,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"thế năng đặc trưng cho khả năng sinh công của điện trường\" với câu 1178254 (giữ 1178254)."
+ },
+ {
+  "id": 1506127,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn đề và phương án với câu 1178254 (giữ 1178254), chỉ đảo thứ tự phương án."
+ },
+ {
+  "id": 1506260,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn đề và phương án với câu 1178254 (giữ 1178254), chỉ đảo thứ tự phương án."
+ },
+ {
+  "id": 1506268,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý tính $V_M = W_M/q$ cho electron với câu 1187114 (giữ 1187114); số liệu trong đề là ảnh chụp công thức."
+ },
+ {
+  "id": 1506341,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý với câu 1178254 (giữ 1178254); đáp án lại là phương án dài nhất \"…khi đặt điện tích tại điểm đang xét\"."
+ },
+ {
+  "id": 1506471,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"thế năng không phụ thuộc khối lượng\" với câu 1187106 (giữ 1187106)."
+ },
+ {
+  "id": 1506507,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 1181305 (giữ 1181305); đáp án \"khả năng sinh công tại một điểm\" là cách nói cũ, các nhiễu B, D gần như một ý."
+ },
+ {
+  "id": 1506642,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý và gần trùng chữ \"điện thế đặc trưng cho điện trường về thế năng\" với câu 1181305 (giữ 1181305)."
+ },
+ {
+  "id": 1506670,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"thế năng không phụ thuộc khối lượng\" với câu 1187106 (giữ 1187106)."
+ },
+ {
+  "id": 1507986,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng câu hỏi đơn vị điện thế với câu 1179186 (giữ 1179186); phương án C chứa ảnh \"(V/m)\"."
+ },
+ {
+  "id": 1513791,
+  "ghiChu": "VIẾT LẠI · B3, B6, B12 · \"Công dịch chuyển\" không nói công của lực điện nên \"từ vô cùng về M\" (công ngoại lực) cũng đúng; đề có dấu ngoặc kép, \"…..\" thừa, phương án lệch dấu chấm.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thế năng điện. Điện thế",
+   "answer": 3,
+   "options": [
+    "từ M đến N.",
+    "từ N đến M.",
+    "từ vô cùng về M.",
+    "từ M ra vô cùng."
+   ],
+   "question": "Điện thế tại điểm M trong điện trường được xác định bằng công của lực điện làm dịch chuyển một đơn vị điện tích dương",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn mốc điện thế ở vô cùng, điện thế tại M bằng công của lực điện khi dịch chuyển điện tích $q$ từ M ra vô cùng chia cho $q$: $V_M = \\dfrac{A_{M\\infty}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì công của lực điện từ M đến N (hoặc N đến M) chia cho $q$ là hiệu điện thế giữa hai điểm, không phải điện thế tại M.</p><p class=\"text-base leading-relaxed my-2\">Sai vì công của lực điện từ vô cùng về M bằng $-qV_M$, trái dấu với điện thế tại M.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Công từ M đến N chia cho q là hiệu điện thế $U_{MN}$, cần hai điểm.",
+    "B": "Công từ N đến M chia cho q là $U_{NM}$, không phải điện thế tại M.",
+    "C": "Công lực điện từ vô cùng về M bằng $-qV_M$, ngược dấu với định nghĩa."
+   }
+  }
+ },
+ {
+  "id": 1540425,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý công thức $W_M = qV_M$ với câu 1186914 (giữ 1186914); phương án viết lẫn chữ trơn \"WM\", \"q.VM\"."
+ },
+ {
+  "id": 1540493,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên số liệu ($8\\cdot10^{-5}$ J, $1{,}6\\cdot10^{-4}$ C, đáp số 0,5 V) với câu 1181315 (giữ 1181315)."
+ },
+ {
+  "id": 1551162,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"điện thế đặc trưng cho điện trường về phương diện tạo ra thế năng\" với câu 1181305 (giữ 1181305)."
+ },
+ {
+  "id": 1551179,
+  "ghiChu": "VIẾT LẠI · B8, B9, B12 · Ý \"$V_M = qW_M$\" sai chỉ vì trái với ý \"$W_M = qV_M$\" nên lộ đáp án; đề chưa nêu mốc ở vô cực; lời giải một dòng, distractorNotes ghi cho cả ý đúng.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thế năng điện. Điện thế",
+   "question": "Đặt điện tích $q$ tại điểm M của một điện trường, chọn mốc thế năng và mốc điện thế ở vô cực. Gọi $W_M$ là thế năng của $q$ tại M, $V_M$ là điện thế tại M, $A_{M\\infty}$ là công của lực điện khi $q$ dịch chuyển từ M ra vô cực. Xét các phát biểu sau:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Điện thế tại M được tính bằng $V_M=\\dfrac{A_{M\\infty}}{q}$.",
+     "answer": true
+    },
+    {
+     "text": "Thế năng điện $W_M$ có đơn vị là vôn (V).",
+     "answer": false
+    },
+    {
+     "text": "Thế năng của điện tích tại M là $W_M=qV_M$.",
+     "answer": true
+    },
+    {
+     "text": "Thay $q$ bằng điện tích $2q$ đặt tại M thì điện thế tại M tăng gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo định nghĩa, với mốc ở vô cực $V_M = \\dfrac{A_{M\\infty}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Thế năng là năng lượng nên đo bằng jun (J), chứ không phải vôn (V); vôn là đơn vị của điện thế.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thế năng tại M bằng công $A_{M\\infty}$, nên $W_M = A_{M\\infty} = qV_M$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Điện thế tại M chỉ phụ thuộc điện trường và vị trí M nên giữ nguyên; chỉ thế năng $W_M = qV_M$ tăng gấp đôi.</p>",
+   "theorySection": 1,
+   "distractorNotes": {
+    "1": "Nhầm đơn vị: vôn là của điện thế, thế năng đo bằng jun.",
+    "3": "Nhầm điện thế với thế năng: điện thế tại M không phụ thuộc điện tích đặt vào."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552803,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn 4 ý với câu 1551179 (giữ 1551179), chỉ đảo thứ tự ý."
+ }
+]

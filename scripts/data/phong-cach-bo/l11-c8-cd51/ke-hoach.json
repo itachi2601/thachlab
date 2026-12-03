@@ -1,0 +1,454 @@
+{
+ "chac": [
+  {
+   "id": 13449,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu làm tròn ghi \"hai chữ số thập phân, ghi số\", số thập phân dùng dấu phẩy trần trong công thức, đơn vị in nghiêng; \"lại gần\" mâu thuẫn với thứ tự r0 → 4r0.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "3,08",
+    "question": "<p>Một hạt proton điện tích $+e$, khối lượng $1,6726.10^{-27}\\,kg$ chuyển động lại gần một hạt nhân silic đứng yên, điện tích $+14e$ ($e=1,6.10^{-19}\\,C$, $k=9.10^{9}\\,\\mathrm{N.m^2/C^2}$). Khi khoảng cách bằng $r_0=0,53.10^{-10}\\,m$ thì tốc độ proton bằng $2.10^{5}\\,m/s$. Lúc hai hạt cách nhau $4r_0$ thì tốc độ proton xấp xỉ $X.10^{5}\\,m/s$. Giá trị của $X$ là bao nhiêu? (làm tròn hai chữ số thập phân, ghi số)</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn năng lượng với lực đẩy Coulomb giữa proton và hạt nhân: $\\dfrac{1}{2}mv_1^{2}+\\dfrac{k.14e.e}{4r_0}=\\dfrac{1}{2}mv_0^{2}+\\dfrac{k.14e.e}{r_0}$ (với $v_1$ tại $4r_0$, $v_0=2.10^{5}\\,m/s$ tại $r_0$).</p><p class=\"text-base leading-relaxed my-2\">Động năng tại $r_0$: $\\dfrac{1}{2}mv_0^{2}=\\dfrac{1}{2}.1{,}6726.10^{-27}.\\left(2.10^{5}\\right)^{2}=3{,}345.10^{-17}\\,J$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng giảm khi ra xa: $\\dfrac{14ke^{2}}{r_0}\\left(1-\\dfrac{1}{4}\\right)=\\dfrac{14.9.10^{9}.\\left(1{,}6.10^{-19}\\right)^{2}}{0{,}53.10^{-10}}.0{,}75\\approx 4{,}565.10^{-17}\\,J$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv_1^{2}=3{,}345.10^{-17}+4{,}565.10^{-17}=7{,}910.10^{-17}\\,J$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_1=\\sqrt{\\dfrac{2.7{,}910.10^{-17}}{1{,}6726.10^{-27}}}\\approx 3{,}08.10^{5}\\,m/s$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}08$</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "3,08",
+    "question": "<p>Một proton (điện tích $+e$, khối lượng $1{,}6726.10^{-27}$ kg) chuyển động trong điện trường của một hạt nhân silic đứng yên có điện tích $+14e$. Khi hai hạt cách nhau $r_0 = 0{,}53.10^{-10}$ m thì tốc độ của proton là $2.10^{5}$ m/s. Lấy $e = 1{,}6.10^{-19}$ C, $k = 9.10^{9}$ N.m²/C². Khi hai hạt cách nhau $4r_0$ thì tốc độ của proton là bao nhiêu $10^{5}$ m/s (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn năng lượng với lực đẩy Coulomb giữa proton và hạt nhân: $\\dfrac{1}{2}mv_1^{2}+\\dfrac{k.14e.e}{4r_0}=\\dfrac{1}{2}mv_0^{2}+\\dfrac{k.14e.e}{r_0}$ (với $v_1$ tại $4r_0$, $v_0=2.10^{5}\\,m/s$ tại $r_0$).</p><p class=\"text-base leading-relaxed my-2\">Động năng tại $r_0$: $\\dfrac{1}{2}mv_0^{2}=\\dfrac{1}{2}.1{,}6726.10^{-27}.\\left(2.10^{5}\\right)^{2}=3{,}345.10^{-17}\\,J$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng giảm khi ra xa: $\\dfrac{14ke^{2}}{r_0}\\left(1-\\dfrac{1}{4}\\right)=\\dfrac{14.9.10^{9}.\\left(1{,}6.10^{-19}\\right)^{2}}{0{,}53.10^{-10}}.0{,}75\\approx 4{,}565.10^{-17}\\,J$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv_1^{2}=3{,}345.10^{-17}+4{,}565.10^{-17}=7{,}910.10^{-17}\\,J$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_1=\\sqrt{\\dfrac{2.7{,}910.10^{-17}}{1{,}6726.10^{-27}}}\\approx 3{,}08.10^{5}\\,m/s$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}08$</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13601,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý b ghi \"Hiệu điện thế tại O\" (một điểm) là sai thuật ngữ, phải là điện thế; lời giải ý b chia cho ε thừa và dùng dấu phẩy trần trong công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Thế năng điện. Điện thế",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Tại hai điểm $A, B$ trong không khí cách nhau $10\\text{ cm}$, người ta đặt hai điện tích điểm $q_1=10\\text{ nC}$ và $q_2=-10\\text{ nC}.$</p><figure class=\"fig\">\n<svg viewBox=\"0 0 320 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"40\" y1=\"160\" x2=\"280\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1.5\"/>\n<line x1=\"150\" y1=\"55\" x2=\"40\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<line x1=\"150\" y1=\"55\" x2=\"280\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<path d=\"M160,160 Q230,105 150,55\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\"/>\n<polygon points=\"150,55 162,63 156,70\" fill=\"#F59E0B\"/>\n<circle cx=\"40\" cy=\"160\" r=\"13\" fill=\"#F43F5E\" stroke=\"currentColor\"/>\n<text x=\"36\" y=\"165\" fill=\"#0B1020\" font-size=\"14\" font-weight=\"bold\">+</text>\n<circle cx=\"280\" cy=\"160\" r=\"13\" fill=\"#60A5FA\" stroke=\"currentColor\"/>\n<text x=\"276\" y=\"165\" fill=\"#0B1020\" font-size=\"14\" font-weight=\"bold\">−</text>\n<circle cx=\"160\" cy=\"160\" r=\"3\" fill=\"currentColor\"/>\n<circle cx=\"150\" cy=\"55\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"14\" y=\"182\" fill=\"currentColor\" font-size=\"14\" font-weight=\"bold\">A (q₁)</text>\n<text x=\"255\" y=\"182\" fill=\"currentColor\" font-size=\"14\" font-weight=\"bold\">B (q₂)</text>\n<text x=\"150\" y=\"178\" fill=\"currentColor\" font-size=\"13\">O</text>\n<text x=\"128\" y=\"48\" fill=\"currentColor\" font-size=\"13\">M</text>\n</svg>\n<figcaption>Hai điện tích trái dấu tại A, B; M cách A 6 cm, cách B 8 cm; đường đi O→M là nửa đường tròn</figcaption>\n</figure>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Lực tương tác giữa hai điện tích điểm tại A, B là $9\\ \\mu\\text{N}.$",
+      "answer": false
+     },
+     {
+      "text": "Hiệu điện thế tại O (trung điểm của AB) là $360\\text{ V}.$",
+      "answer": false
+     },
+     {
+      "text": "Điện thế tại điểm M cách A $6\\text{ cm}$ và cách B $8\\text{ cm}$ là $375\\text{ V}.$",
+      "answer": true
+     },
+     {
+      "text": "Công của lực điện trường khi di chuyển điện tích $q_0=-1\\text{ nC}$ từ O đến M theo quỹ đạo là nửa đường tròn đường kính OM là $375\\cdot10^{-9}\\text{ J}.$",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $F=\\dfrac{k|q_1q_2|}{r^{2}}=\\dfrac{9\\cdot10^{9}\\cdot|10\\cdot10^{-9}\\cdot(-10\\cdot10^{-9})|}{0,1^{2}}=9\\cdot10^{-5}\\text{ N}=90\\ \\mu\\text{N}$ (không phải 9 μN).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điện thế tại O do $q_1,q_2$ gây ra: $V=V_1+V_2=\\dfrac{k}{\\varepsilon}\\left(\\dfrac{q_1}{OA}+\\dfrac{q_2}{OB}\\right)=9\\cdot10^{9}\\cdot\\dfrac{10\\cdot10^{-9}-10\\cdot10^{-9}}{0,05}=0\\text{ V}$ (do OA = OB và $q_1=-q_2$), không phải 360 V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $V_M=\\dfrac{kq_1}{AM}+\\dfrac{kq_2}{BM}=9\\cdot10^{9}\\left(\\dfrac{10\\cdot10^{-9}}{0,06}+\\dfrac{-10\\cdot10^{-9}}{0,08}\\right)=375\\text{ V}.$</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công của lực điện không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và điểm cuối: $A_{OM}=q_0(V_O-V_M)=-1\\cdot10^{-9}(0-375)=375\\cdot10^{-9}\\text{ J}$ (dùng $V_O=0$ V tính ở ý b).</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Thế năng điện. Điện thế",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Tại hai điểm $A, B$ trong không khí cách nhau $10\\text{ cm}$, người ta đặt hai điện tích điểm $q_1=10\\text{ nC}$ và $q_2=-10\\text{ nC}.$</p><figure class=\"fig\">\n<svg viewBox=\"0 0 320 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"40\" y1=\"160\" x2=\"280\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1.5\"/>\n<line x1=\"150\" y1=\"55\" x2=\"40\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<line x1=\"150\" y1=\"55\" x2=\"280\" y2=\"160\" stroke=\"currentColor\" stroke-opacity=\"0.6\" stroke-width=\"1.5\" stroke-dasharray=\"4,3\"/>\n<path d=\"M160,160 Q230,105 150,55\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\"/>\n<polygon points=\"150,55 162,63 156,70\" fill=\"#F59E0B\"/>\n<circle cx=\"40\" cy=\"160\" r=\"13\" fill=\"#F43F5E\" stroke=\"currentColor\"/>\n<text x=\"36\" y=\"165\" fill=\"#0B1020\" font-size=\"14\" font-weight=\"bold\">+</text>\n<circle cx=\"280\" cy=\"160\" r=\"13\" fill=\"#60A5FA\" stroke=\"currentColor\"/>\n<text x=\"276\" y=\"165\" fill=\"#0B1020\" font-size=\"14\" font-weight=\"bold\">−</text>\n<circle cx=\"160\" cy=\"160\" r=\"3\" fill=\"currentColor\"/>\n<circle cx=\"150\" cy=\"55\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"14\" y=\"182\" fill=\"currentColor\" font-size=\"14\" font-weight=\"bold\">A (q₁)</text>\n<text x=\"255\" y=\"182\" fill=\"currentColor\" font-size=\"14\" font-weight=\"bold\">B (q₂)</text>\n<text x=\"150\" y=\"178\" fill=\"currentColor\" font-size=\"13\">O</text>\n<text x=\"128\" y=\"48\" fill=\"currentColor\" font-size=\"13\">M</text>\n</svg>\n<figcaption>Hai điện tích trái dấu tại A, B; M cách A 6 cm, cách B 8 cm; đường đi O→M là nửa đường tròn</figcaption>\n</figure>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Lực tương tác giữa hai điện tích điểm tại A, B là $9\\ \\mu\\text{N}.$",
+      "answer": false
+     },
+     {
+      "text": "Điện thế tại O (trung điểm của AB) là $360\\text{ V}.$",
+      "answer": false
+     },
+     {
+      "text": "Điện thế tại điểm M cách A $6\\text{ cm}$ và cách B $8\\text{ cm}$ là $375\\text{ V}.$",
+      "answer": true
+     },
+     {
+      "text": "Công của lực điện trường khi di chuyển điện tích $q_0=-1\\text{ nC}$ từ O đến M theo quỹ đạo là nửa đường tròn đường kính OM là $375\\cdot10^{-9}\\text{ J}.$",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $F=\\dfrac{k|q_1q_2|}{r^{2}}=\\dfrac{9\\cdot10^{9}\\cdot|10\\cdot10^{-9}\\cdot(-10\\cdot10^{-9})|}{0{,}1^{2}}=9\\cdot10^{-5}\\text{ N}=90\\ \\mu\\text{N}$ (không phải 9 μN).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điện thế tại O do $q_1,q_2$ gây ra: $V_O=\\dfrac{kq_1}{OA}+\\dfrac{kq_2}{OB}=9\\cdot10^{9}\\cdot\\dfrac{10\\cdot10^{-9}-10\\cdot10^{-9}}{0{,}05}=0\\text{ V}$ (do OA = OB và $q_1=-q_2$), không phải 360 V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $V_M=\\dfrac{kq_1}{AM}+\\dfrac{kq_2}{BM}=9\\cdot10^{9}\\left(\\dfrac{10\\cdot10^{-9}}{0{,}06}+\\dfrac{-10\\cdot10^{-9}}{0{,}08}\\right)=375\\text{ V}.$</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công của lực điện không phụ thuộc hình dạng đường đi, chỉ phụ thuộc điểm đầu và điểm cuối: $A_{OM}=q_0(V_O-V_M)=-1\\cdot10^{-9}(0-375)=375\\cdot10^{-9}\\text{ J}$ (dùng $V_O=0$ V tính ở ý b).</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1178254,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải có dòng \"Đáp án: C.\" lặp với dòng chốt \"Chọn C.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 2,
+    "options": [
+     "khả năng tác dụng lực của điện trường.",
+     "phương chiều của cường độ điện trường.",
+     "khả năng sinh công của điện trường.",
+     "độ lớn nhỏ của vùng không gian có điện trường."
+    ],
+    "question": "Thế năng của điện tích trong điện trường đặc trưng cho",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q$ tại một điểm trong điện trường được xác định bằng công mà lực điện trường thực hiện khi đưa điện tích từ điểm đó ra vô cực (hoặc về mốc thế năng đã chọn).</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện trường khi điện tích di chuyển: $A_{MN} = W_M - W_N$, tức công của lực điện bằng độ giảm thế năng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Thế năng đo bằng khả năng sinh công của điện trường khi đặt điện tích tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Phân tích các phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai: khả năng tác dụng lực được đặc trưng bởi cường độ điện trường $\\vec{E}$, không phải thế năng.</p><p class=\"text-base leading-relaxed my-2\">B. Sai: phương chiều được đặc trưng bởi vectơ $\\vec{E}$.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng: thế năng đặc trưng cho khả năng sinh công của điện trường.</p><p class=\"text-base leading-relaxed my-2\">D. Sai: độ lớn vùng không gian có điện trường không liên quan trực tiếp đến thế năng.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đáp án: C.</strong></p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 2,
+    "options": [
+     "khả năng tác dụng lực của điện trường.",
+     "phương chiều của cường độ điện trường.",
+     "khả năng sinh công của điện trường.",
+     "độ lớn nhỏ của vùng không gian có điện trường."
+    ],
+    "question": "Thế năng của điện tích trong điện trường đặc trưng cho",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q$ tại một điểm trong điện trường được xác định bằng công mà lực điện trường thực hiện khi đưa điện tích từ điểm đó ra vô cực (hoặc về mốc thế năng đã chọn).</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện trường khi điện tích di chuyển: $A_{MN} = W_M - W_N$, tức công của lực điện bằng độ giảm thế năng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Thế năng đo bằng khả năng sinh công của điện trường khi đặt điện tích tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Phân tích các phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai: khả năng tác dụng lực được đặc trưng bởi cường độ điện trường $\\vec{E}$, không phải thế năng.</p><p class=\"text-base leading-relaxed my-2\">B. Sai: phương chiều được đặc trưng bởi vectơ $\\vec{E}$.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng: thế năng đặc trưng cho khả năng sinh công của điện trường.</p><p class=\"text-base leading-relaxed my-2\">D. Sai: độ lớn vùng không gian có điện trường không liên quan trực tiếp đến thế năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1181315,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Số mũ dùng thẻ sup ngoài công thức, \"Vôn\" viết hoa; lời giải gọi công ngoại lực là $A_{\\infty M}$ dễ nhầm với công của lực điện.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "0,5",
+    "question": "Ta cần thực hiện một công 8.10<sup>−5</sup> J để dịch chuyển điện tích 1,6.10<sup>−4</sup> C từ vô cực đến điểm M. Chọn gốc điện thế tại vô cực. Điện thế tại M bằng bao nhiêu Vôn (V)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gốc điện thế ở vô cực: $V_M=\\dfrac{A_{\\infty M}}{q}$ (công dịch chuyển điện tích từ vô cực đến M).</p><p class=\"text-base leading-relaxed my-2\">$V_M=\\dfrac{8\\cdot10^{-5}}{1{,}6\\cdot10^{-4}}=0{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5 V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "0,5",
+    "question": "Để dịch chuyển điện tích $q = 1{,}6.10^{-4}$ C từ vô cực đến điểm M cần thực hiện một công $8.10^{-5}$ J. Chọn mốc điện thế tại vô cực. Điện thế tại M bằng bao nhiêu vôn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn mốc điện thế tại vô cực. Công của ngoại lực dịch chuyển điện tích từ vô cực đến M bằng độ tăng thế năng: $A = W_M = qV_M$.</p><p class=\"text-base leading-relaxed my-2\">$V_M=\\dfrac{A}{q}=\\dfrac{8.10^{-5}}{1{,}6.10^{-4}}=0{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5 V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1181568,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Số liệu, số mũ viết bằng thẻ sup ngoài công thức; đáp số $-9$ và lời giải giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "-9",
+    "question": "Một điện tích q = −1,5.10<sup>−8</sup> C đặt tại điểm M có điện thế bằng 600 V. Thế năng điện của điện tích q tại M bằng x.10<sup>−6</sup> J. Tìm x.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng điện của điện tích tại điểm có điện thế $V$: $W=qV$</p><p class=\"text-base leading-relaxed my-2\">$W_M=(-1{,}5\\cdot10^{-8})\\cdot 600=-9\\cdot10^{-6}$ J</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-9$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "-9",
+    "question": "Một điện tích $q = -1{,}5.10^{-8}$ C đặt tại điểm M có điện thế 600 V. Thế năng điện của điện tích tại M là $x.10^{-6}$ J. Tìm $x$.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng điện của điện tích tại điểm có điện thế $V$: $W=qV$</p><p class=\"text-base leading-relaxed my-2\">$W_M=(-1{,}5\\cdot10^{-8})\\cdot 600=-9\\cdot10^{-6}$ J</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-9$</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1181805,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Dấu trừ unicode và đơn vị dính số trong công thức \"−3,2.10^{−19}J\"; thiếu nêu mốc thế năng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "2",
+    "question": "Thế năng của một electron tại điểm M trong điện trường của một điện tích điểm là  $−3,2.10^{−19}J$  . Điện thế tại điểm M bằng bao nhiêu Vôn? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích trong điện trường: $W = qV$, với electron $q = -1{,}6\\cdot10^{-19}$ C.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_M = \\dfrac{W}{q} = \\dfrac{-3{,}2\\cdot10^{-19}}{-1{,}6\\cdot10^{-19}} = 2\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "2",
+    "question": "Thế năng điện của một electron tại điểm M trong điện trường của một điện tích điểm là $-3{,}2.10^{-19}$ J. Chọn mốc thế năng ở vô cực. Điện thế tại M bằng bao nhiêu vôn (làm tròn kết quả đến chữ số hàng đơn vị)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích trong điện trường: $W = qV$, với electron $q = -1{,}6\\cdot10^{-19}$ C.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_M = \\dfrac{W}{q} = \\dfrac{-3{,}2\\cdot10^{-19}}{-1{,}6\\cdot10^{-19}} = 2\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1182701,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"WN\", \"q\" chưa đặt trong công thức, số mũ dùng thẻ sup; số liệu và đáp số 4 giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "4",
+    "question": "Một hạt bụi mang điện tích q đặt tại điểm N nằm giữa hai bản kim loại phẳng song song, tích điện trái dấu và cách bản âm 1,2 cm. Chọn mốc điện thế tại bản âm, người ta đo được thế năng điện tại điểm N là WN = 0,024 J. Biết cường độ điện trường giữa hai bản kim loại có độ lớn là 5.10<sup>4</sup> V/m. Điện tích q có độ lớn là X.10<sup>−5</sup> C. Tìm giá trị của X.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn mốc điện thế tại bản âm: $V_N = Ed_N$, với $d_N = 1{,}2\\ \\text{cm}$; thế năng $W_N = qV_N$.</p><p class=\"text-base leading-relaxed my-2\">$V_N = 5\\cdot10^4\\cdot0{,}012 = 600\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |q| = \\dfrac{W_N}{V_N} = \\dfrac{0{,}024}{600} = 4\\cdot10^{-5}\\ \\text{C}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $X = 4$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "4",
+    "question": "Một hạt bụi mang điện tích $q$ nằm tại điểm N giữa hai bản kim loại phẳng song song tích điện trái dấu, cách bản âm 1,2 cm. Cường độ điện trường giữa hai bản là $5.10^{4}$ V/m. Chọn mốc điện thế tại bản âm, thế năng điện của hạt bụi tại N là $W_N = 0{,}024$ J. Độ lớn điện tích $q$ là $X.10^{-5}$ C. Tìm $X$.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn mốc điện thế tại bản âm: $V_N = Ed_N$, với $d_N = 1{,}2\\ \\text{cm}$; thế năng $W_N = qV_N$.</p><p class=\"text-base leading-relaxed my-2\">$V_N = 5\\cdot10^4\\cdot0{,}012 = 600\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |q| = \\dfrac{W_N}{V_N} = \\dfrac{0{,}024}{600} = 4\\cdot10^{-5}\\ \\text{C}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $X = 4$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1183459,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Dấu trừ unicode và đơn vị dính số trong công thức; cụm \"khối lượng siêu nhỏ\" thừa.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "115",
+    "question": "Một hạt bụi mịn có khối lượng siêu nhỏ mang điện, độ lớn điện tích của nó bằng $10^{−8}$ C. Nó đang lơ lửng tại điểm M ở độ cao 10 m so với mặt đất, trong vùng điện trường đều của Trái Đất. Nếu chọn mặt đất là mốc tính thế năng điện thì nó có thế năng điện bằng  $1,15.10^{−5}J.$  Độ lớn cường độ điện trường tại M là bao nhiêu V/m?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, thế năng điện so với mốc ở mặt đất: $W = |q|Ed$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E = \\dfrac{W}{|q|d} = \\dfrac{1{,}15\\cdot10^{-5}}{10^{-8}\\cdot10} = 115\\ \\text{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 115 V/m.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "115",
+    "question": "Một hạt bụi mịn mang điện tích có độ lớn $10^{-8}$ C lơ lửng tại điểm M ở độ cao 10 m so với mặt đất, trong vùng điện trường đều của Trái Đất. Chọn mặt đất làm mốc thế năng điện, thế năng điện của hạt bụi tại M là $1{,}15.10^{-5}$ J. Độ lớn cường độ điện trường tại M là bao nhiêu V/m?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, thế năng điện so với mốc ở mặt đất: $W = |q|Ed$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E = \\dfrac{W}{|q|d} = \\dfrac{1{,}15\\cdot10^{-5}}{10^{-8}\\cdot10} = 115\\ \\text{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 115 V/m.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1540476,
+   "tieu_chi": [
+    "B3",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Dữ kiện \"cách bản âm 4cm\" thừa, số mũ dùng thẻ sup, \"Vôn\" viết hoa, có <br> giữa câu; đáp số 1000 giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "1000",
+    "question": "Xét một điện trường đều giữa hai bản kim loại phẳng đặt song song, gần nhau,cách điện, tích điện trái dấu, mốc điện thế tại bản âm. Điểm M trong điện trường cách bản âm 4cm. Một điện tích<br>q = 2.10<sup>−4</sup>C chuyển động từ M về bản âm thì công của lực điện là A = 0,2J. Tính điện thế của điện trường tại M ra đơn vị Vôn.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện khi điện tích dịch chuyển từ M về bản âm: $A=q(V_M-V_{\\text{âm}})$, với mốc điện thế tại bản âm nên $V_{\\text{âm}}=0$.</p><p class=\"text-base leading-relaxed my-2\">$V_M=\\dfrac{A}{q}=\\dfrac{0{,}2}{2\\cdot10^{-4}}=1000\\ \\text{V}$ (khoảng cách 4 cm không cần dùng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1000\\ \\text{V}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": "1000",
+    "question": "Giữa hai bản kim loại phẳng song song, tích điện trái dấu có điện trường đều; chọn mốc điện thế tại bản âm. Một điện tích $q = 2\\cdot10^{-4}$ C dịch chuyển từ điểm M về bản âm thì công của lực điện là $A = 0{,}2$ J. Tính điện thế tại M theo đơn vị vôn (V).",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện khi điện tích dịch chuyển từ M về bản âm: $A = q(V_M - V_{-})$, mốc điện thế tại bản âm nên $V_{-} = 0$.</p><p class=\"text-base leading-relaxed my-2\">$V_M = \\dfrac{A}{q} = \\dfrac{0{,}2}{2\\cdot10^{-4}} = 1000\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1000 V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551163,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, không bọc <p>, thiếu \"Sai vì…\" và dòng chốt \"Chọn B.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 1,
+    "options": [
+     "N/C",
+     "J/C",
+     "C/J",
+     "J·C"
+    ],
+    "question": "Đơn vị vôn (V) của điện thế tương đương với đơn vị nào sau đây?",
+    "difficulty": "de",
+    "explanation": "Từ $V_M=\\dfrac{W_M}{q}$: năng lượng (J) chia điện tích (C), nên $1\\ \\text{V}=1\\ \\text{J/C}$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "N/C là đơn vị của cường độ điện trường E (bằng V/m), không phải của điện thế.",
+     "C": "Đảo tử và mẫu: điện thế là thế năng chia điện tích, $V=W/q$, nên đơn vị là J chia C.",
+     "D": "Điện thế là thương $W/q$ chứ không phải tích, nên đơn vị không thể là J nhân C."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 1,
+    "options": [
+     "N/C",
+     "J/C",
+     "C/J",
+     "J·C"
+    ],
+    "question": "Đơn vị vôn (V) của điện thế tương đương với đơn vị nào sau đây?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định nghĩa $V_M = \\dfrac{W_M}{q}$: thế năng đo bằng jun (J), điện tích đo bằng culông (C), nên $1\\ \\text{V} = 1\\ \\text{J/C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì N/C là đơn vị của cường độ điện trường (bằng V/m), không phải của điện thế.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C/J đảo tử và mẫu; J·C là tích, trong khi điện thế là thương $W/q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "N/C là đơn vị của cường độ điện trường E (bằng V/m), không phải của điện thế.",
+     "C": "Đảo tử và mẫu: điện thế là thế năng chia điện tích, $V=W/q$, nên đơn vị là J chia C.",
+     "D": "Điện thế là thương $W/q$ chứ không phải tích, nên đơn vị không thể là J nhân C."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551166,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, không bọc <p>, thiếu \"Sai vì…\" và dòng chốt \"Chọn A.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 0,
+    "options": [
+     "không thay đổi",
+     "đổi thành âm",
+     "trở thành bằng 0",
+     "tăng theo độ lớn điện tích"
+    ],
+    "question": "Tại điểm M đang đặt một điện tích dương. Thay nó bằng một electron đặt đúng tại M thì điện thế tại M",
+    "difficulty": "trung-binh",
+    "explanation": "Điện thế là của điểm, do điện trường và mốc quyết định; đổi dấu q thì W cũng đổi dấu nên $V=W/q$ không đổi.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Quên rằng q đổi dấu thì thế năng W cũng đổi dấu theo, nên tỉ số $W/q$ giữ nguyên.",
+     "C": "Điện thế chỉ bằng 0 tại mốc đã chọn, không phụ thuộc loại điện tích đặt vào điểm đó.",
+     "D": "Nhầm điện thế với thế năng: chỉ $W=qV$ thay đổi theo q, còn V của điểm M giữ nguyên."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 0,
+    "options": [
+     "không thay đổi",
+     "đổi thành âm",
+     "trở thành bằng 0",
+     "tăng theo độ lớn điện tích"
+    ],
+    "question": "Tại điểm M đang đặt một điện tích dương. Thay nó bằng một electron đặt đúng tại M thì điện thế tại M",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại M chỉ phụ thuộc điện trường và vị trí M (với mốc đã chọn), không phụ thuộc điện tích đặt tại đó.</p><p class=\"text-base leading-relaxed my-2\">Thay điện tích dương bằng electron thì $q$ đổi dấu, thế năng $W_M = qV_M$ đổi dấu theo, còn tỉ số $V_M = \\dfrac{W_M}{q}$ giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"đổi thành âm\" là nhầm điện thế với thế năng: chỉ $W_M$ đổi dấu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì điện thế chỉ bằng 0 tại mốc đã chọn và không tăng theo độ lớn điện tích đặt vào.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Quên rằng q đổi dấu thì thế năng W cũng đổi dấu theo, nên tỉ số $W/q$ giữ nguyên.",
+     "C": "Điện thế chỉ bằng 0 tại mốc đã chọn, không phụ thuộc loại điện tích đặt vào điểm đó.",
+     "D": "Nhầm điện thế với thế năng: chỉ $W=qV$ thay đổi theo q, còn V của điểm M giữ nguyên."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551167,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, không bọc <p>, thiếu \"Sai vì…\" và dòng chốt \"Chọn B.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 1,
+    "options": [
+     "không thay đổi",
+     "tăng gấp đôi",
+     "giảm một nửa",
+     "tăng gấp bốn"
+    ],
+    "question": "Tại điểm M có điện thế $V_M$ khác 0, thay điện tích q bằng điện tích 2q. Thế năng điện của điện tích tại M",
+    "difficulty": "de",
+    "explanation": "$V_M$ không đổi, $W_M=qV_M$ tỉ lệ thuận với q nên q tăng gấp đôi thì thế năng tăng gấp đôi.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm thế năng với điện thế: $V_M$ không đổi nhưng thế năng $W=qV_M$ thay đổi theo q.",
+     "C": "Đảo tỉ lệ: thế năng tỉ lệ thuận với q chứ không tỉ lệ nghịch.",
+     "D": "Thế năng tỉ lệ bậc nhất với q trong $W=qV$, không có bình phương."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Thế năng điện. Điện thế",
+    "answer": 1,
+    "options": [
+     "không thay đổi",
+     "tăng gấp đôi",
+     "giảm một nửa",
+     "tăng gấp bốn"
+    ],
+    "question": "Tại điểm M có điện thế $V_M$ khác 0, thay điện tích q bằng điện tích 2q. Thế năng điện của điện tích tại M",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế $V_M$ của điểm M không đổi khi thay điện tích; thế năng $W_M = qV_M$ tỉ lệ thuận với $q$.</p><p class=\"text-base leading-relaxed my-2\">$W'_M = 2qV_M = 2W_M$, thế năng tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"không thay đổi\" là nhầm thế năng với điện thế; \"giảm một nửa\" đảo tỉ lệ; \"tăng gấp bốn\" coi thế năng tỉ lệ với $q^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm thế năng với điện thế: $V_M$ không đổi nhưng thế năng $W=qV_M$ thay đổi theo q.",
+     "C": "Đảo tỉ lệ: thế năng tỉ lệ thuận với q chứ không tỉ lệ nghịch.",
+     "D": "Thế năng tỉ lệ bậc nhất với q trong $W=qV$, không có bình phương."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}
