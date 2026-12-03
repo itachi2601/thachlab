@@ -1,0 +1,792 @@
+[
+ {
+  "id": 1239246,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Chất điểm dao động điều hoà có phương trình  $x=10cos\\left(2\\pi t−\\frac{\\pi }{6}\\right) cm.$  Lấy  $\\pi^2=10$",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Pha ban đầu của dao động là $-\\frac{\\pi }{6}rad.$",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc của vật khi có li độ  $x=5cm$  là  $v=\\pm 10\\pi (cm/s)$",
+     "answer": false
+    },
+    {
+     "text": "Kể từ thời điểm ban đầu, thời điểm vật đạt tốc độ cực đại lần 2 là  $t=\\frac{5}{6} s.$",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc cực đại của vật có giá trị 4 ($m/s^2$)",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động có dạng $x=A\\cos(\\omega t+\\varphi)$ với $A=10\\ \\text{cm}$, $\\omega=2\\pi\\ \\text{rad/s}$, $\\varphi=-\\frac{\\pi}{6}\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Pha ban đầu là $\\varphi=-\\frac{\\pi}{6}\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Công thức độc lập thời gian: $v=\\pm\\omega\\sqrt{A^2-x^2}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $v=\\pm 2\\pi\\sqrt{10^2-5^2}=\\pm 2\\pi\\cdot 5\\sqrt{3}=\\pm 10\\sqrt{3}\\pi\\ \\text{cm/s}\\approx \\pm 54{,}4\\ \\text{cm/s}$, không phải $\\pm 10\\pi\\ \\text{cm/s}$.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Tốc độ cực đại khi $x=0$, tức $\\cos\\theta=0$ với $\\theta=2\\pi t-\\frac{\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $\\theta=-\\frac{\\pi}{6}$, $x=5\\sqrt{3}\\ \\text{cm}\\gt 0$ và $v=-A\\omega\\sin\\varphi=10\\pi\\ \\text{cm/s}\\gt 0$, vật chuyển động theo chiều dương.</p><p class=\"text-base leading-relaxed my-2\">Các thời điểm $x=0$ sau $t=0$ ứng với $\\theta=\\frac{\\pi}{2}$ (lần 1, $t=\\frac{1}{3}\\ \\text{s}$) và $\\theta=\\frac{3\\pi}{2}$ (lần 2):</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2\\pi t-\\frac{\\pi}{6}=\\frac{3\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\frac{5}{6}\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Gia tốc cực đại: $a_{max}=\\omega^2 A=4\\pi^2\\cdot 0{,}1$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\pi^2=10$: $a_{max}=40\\cdot 0{,}1=4\\ \\text{m/s}^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1239248,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": "2,0",
+   "question": "Một con lắc lò xo dao động điều hòa theo phương thẳng đứng. Khi vật nặng của con lắc ở vị trí thấp nhất thì lò xo bị dãn 9 cm, còn khi vật nặng của con lắc ở vị trí cao nhất thì lò xo bị nén 3 cm. Tỉ số của biên độ dao động của vật so với độ dãn của lò xo ở vị trí cân bằng là? (kết quả được lấy tới một chữ số sau dấu phảy)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc lò xo thẳng đứng: biên độ $A$ bằng nửa độ chênh giữa hai vị trí biên, và $\\Delta\\ell_0 = \\Delta\\ell_{\\max} - A$.</p><p class=\"text-base leading-relaxed my-2\">Vị trí thấp nhất lò xo dãn 9 cm, vị trí cao nhất lò xo nén 3 cm nên chiều dài quỹ đạo $2A = 9 + 3 = 12$ cm, suy ra $A = 6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Độ dãn tại vị trí cân bằng: $\\Delta\\ell_0 = 9 - 6 = 3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số: $\\dfrac{A}{\\Delta\\ell_0} = \\dfrac{6}{3} = 2{,}0$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}0$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245653,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "−5 cm.",
+    "$5\\sqrt3$ cm.",
+    "$−5\\sqrt3$ cm.",
+    "5 cm."
+   ],
+   "question": "Một vật nhỏ đang dao động điều hòa trên trục Ox với vận tốc  $v=20\\pi cos\\left(2\\pi t+\\frac{2\\pi }{3}\\right)$  (cm/s) (t tính bằng s). Tại thời điểm ban đầu (t = 0), vật ở li độ",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc sớm pha $\\dfrac\\pi2$ so với li độ: $x=A\\cos(\\omega t+\\varphi)$ thì $v=\\omega A\\cos(\\omega t+\\varphi+\\dfrac\\pi2)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi$ rad/s, $A=\\dfrac{20\\pi}{2\\pi}=10$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\varphi+\\dfrac\\pi2=\\dfrac{2\\pi}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\varphi=\\dfrac\\pi6$.</p><p class=\"text-base leading-relaxed my-2\">$x(0)=10\\cos\\dfrac\\pi6=5\\sqrt3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-5$ cm là $10\\cos\\dfrac{2\\pi}3$, lấy pha của vận tốc làm pha li độ; $-5\\sqrt3$ cm là $10\\cos\\dfrac{7\\pi}6$, cộng $\\dfrac\\pi2$ thay vì trừ; $5$ cm là $10\\cos\\dfrac\\pi3$, không khớp.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1249245,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$a=\\frac{1000}{9}cos\\left(\\frac{5\\pi t}{3}+\\frac{4\\pi }{3}\\right)\\left(cm/s^2\\right).$",
+    "$a=\\frac{1000}{9}cos\\left(\\frac{5\\pi t}{3}−\\frac{\\pi }{3}\\right)\\left(cm/s^2\\right).$",
+    "$a=\\frac{250}{9}cos\\left(\\frac{5\\pi t}{6}+\\frac{4\\pi }{3}\\right)\\left(cm/s^2\\right).$",
+    "$a=\\frac{250}{9}cos\\left(\\frac{5\\pi t}{6}−\\frac{4\\pi }{3}\\right)\\left(cm/s^2\\right).$"
+   ],
+   "question": "Một vật dao động điều hòa theo phương trình  $x=4cos\\left(\\frac{5\\pi }{3}t+\\frac{\\pi }{3}\\right)\\left(cm,s\\right)$ . Lấy π2 = 10.<br>Phương trình gia tốc của vật là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm bậc hai của li độ: $a = -\\omega^2x = \\omega^2A\\cos(\\omega t + \\varphi + \\pi)$; biên độ gia tốc $\\omega^2A$ và pha ban đầu hơn li độ $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\dfrac{5\\pi}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega^2 = \\dfrac{25\\pi^2}{9} = \\dfrac{250}{9}$ (với $\\pi^2 = 10$)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a_{max} = \\omega^2A = \\dfrac{250}{9}\\cdot4 = \\dfrac{1000}{9}\\ \\text{cm/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$\\varphi_a = \\dfrac{\\pi}{3} + \\pi = \\dfrac{4\\pi}{3}$ nên $a = \\dfrac{1000}{9}\\cos\\left(\\dfrac{5\\pi t}{3} + \\dfrac{4\\pi}{3}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B có pha $-\\dfrac{\\pi}{3}$; pha đúng là $\\dfrac{4\\pi}{3}$, hai giá trị lệch nhau $\\dfrac{5\\pi}{3}$, không phải bội của $2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: C, D có $\\omega = \\dfrac{5\\pi}{6}$ (một nửa giá trị $\\dfrac{5\\pi}{3}$ của đề); biên độ $\\dfrac{250}{9}$ chỉ đúng với $\\omega = \\dfrac{5\\pi}{6}$, không với $\\omega$ của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1249934,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "li độ  $x=\\frac{A}{2}$  và chất điểm đang chuyển động hướng về vị trí cân bằng.",
+    "li độ  $x=\\frac{A}{2}$ và chất điểm đang chuyển động hướng ra xa vị trí cân bằng.",
+    "li độ  $x=−\\frac{A}{2}$ và chất điểm đang chuyển động hướng về vị trí cân bằng.",
+    "li độ  $x=−\\frac{A}{2}$ và chất điểm đang chuyển động hướng ra xa vị trí cân bằng."
+   ],
+   "question": "Phương trình  $x=Acos\\left(\\omega t−\\frac{\\pi }{3}\\right) cm$  biểu diễn dao động điều hòa của một chất điểm. Gốc thời gian đã được chọn khi",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái tại gốc thời gian xác định từ $x_0 = A\\cos\\varphi$ và $v_0 = -A\\omega\\sin\\varphi$ với $\\varphi = -\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$x_0 = A\\cos\\left(-\\dfrac{\\pi}{3}\\right) = \\dfrac{A}{2}$</p><p class=\"text-base leading-relaxed my-2\">$v_0 = -A\\omega\\sin\\left(-\\dfrac{\\pi}{3}\\right) = A\\omega\\dfrac{\\sqrt{3}}{2} \\gt 0$</p><p class=\"text-base leading-relaxed my-2\">$x_0 \\gt 0$ và $v_0 \\gt 0$ nên vật đang đi theo chiều dương, ra xa vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có $x_0 = \\dfrac{A}{2}$ đúng nhưng chọn hướng về vị trí cân bằng; điều đó cần $v_0 \\lt 0$, trái với dấu tính được.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C, D có $x_0 = -\\dfrac{A}{2}$; $\\cos\\left(-\\dfrac{\\pi}{3}\\right) = +\\dfrac{1}{2}$ (hàm cos chẵn) nên $x_0 = +\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1341438,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$x=10cos\\left(\\pi t+0,5\\pi \\right)\\left(cm\\right)$",
+    "$x=10cos\\left(\\pi t\\right)\\left(cm\\right)$",
+    "$x=10cos\\left(2\\pi t+0,5\\pi \\right)\\left(cm\\right)$",
+    "$x=10cos\\left(\\pi t−0,5\\pi \\right)\\left(cm\\right)$"
+   ],
+   "question": "Một vật dao động điều hòa với biên độ 10 cm, chu kỳ là 2s. Chọn gốc thời gian là lúc vật đi qua vị trí cân bằng theo chiều âm. Phương trình dao động của vật là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dạng $x = A\\cos(\\omega t + \\varphi)$, $v = -A\\omega\\sin(\\omega t + \\varphi)$; xác định $\\omega$ từ chu kì và $\\varphi$ từ điều kiện đầu.</p><p class=\"text-base leading-relaxed my-2\">$A = 10\\ \\text{cm}$ và $\\omega = \\dfrac{2\\pi}{2} = \\pi\\ \\text{rad/s}$</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 0$: $x_0 = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\varphi = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi = \\pm\\dfrac{\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">Chiều âm: $v_0 = -A\\omega\\sin\\varphi \\lt 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\sin\\varphi \\gt 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi = +\\dfrac{\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có $\\varphi = 0$ cho $x_0 = 10\\ \\text{cm}$ (ở biên dương), không ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C có $\\omega = 2\\pi$ ứng với chu kì $1\\ \\text{s}$, trong khi đề cho $T = 2\\ \\text{s}$ thì $\\omega = \\pi$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D có $\\varphi = -\\dfrac{\\pi}{2}$ cho $v_0 = -10\\pi\\sin\\left(-\\dfrac{\\pi}{2}\\right) = +10\\pi \\gt 0$, tức đi theo chiều dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1341439,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một vật dao động điều hoà có phương trình li độ là:  $x=20cos\\left(\\pi t−0,5\\pi \\right)$  (cm)",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Biên độ dao động của vật là 20 (cm).",
+     "answer": true
+    },
+    {
+     "text": "Pha ban đầu của của li độ là 0,5π (rad).",
+     "answer": false
+    },
+    {
+     "text": "Li độ của vật tại thời điểm 0,25s là  $10\\sqrt2$  (cm).",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ của vật tại thời điểm t = 1,5s là 20π (cm/s).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình có dạng $x=A\\cos(\\omega t+\\varphi)$ và $v=-A\\omega\\sin(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $x=20\\cos(\\pi t-0{,}5\\pi)$ cm có $A=20\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Pha ban đầu là $\\varphi=-0{,}5\\pi\\ \\text{rad}$ chứ không phải $+0{,}5\\pi\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tại $t=0{,}25\\ \\text{s}$: pha $=0{,}25\\pi-0{,}5\\pi=-0{,}25\\pi$, nên $x=20\\cos\\left(-\\dfrac{\\pi}{4}\\right)=20\\cdot\\dfrac{\\sqrt2}{2}=10\\sqrt2\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v=-20\\pi\\sin(\\pi t-0{,}5\\pi)$. Tại $t=1{,}5\\ \\text{s}$ pha $=\\pi$ nên $v=-20\\pi\\sin\\pi=0$: vật ở biên, tốc độ bằng $0$ chứ không phải $20\\pi\\ \\text{cm/s}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1342469,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "x =10cos( $\\frac{\\pi }{2}$ t) cm.",
+    "x =10cos(4t +  $\\frac{\\pi }{2}$ ) cm.",
+    "x = 4cos(10t) cm.",
+    "x =10cos(8πt) cm."
+   ],
+   "question": "Đồ thị dưới đây biểu diễn x = Acos(ωt + φ). Phương trình dao động là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791224739913-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:247px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị đọc $A$, $T$ và pha ban đầu rồi viết $x=A\\cos(\\omega t+\\varphi)$ với $\\omega=\\dfrac{2\\pi}T$.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: $x(0)=10$ cm là cực đại nên $A=10$ cm, $\\varphi=0$; về 0 ở $t=1$ s, cực tiểu ở $t=2$ s, cực đại lại ở $t=4$ s.</p><p class=\"text-base leading-relaxed my-2\">$T=4$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega=\\dfrac\\pi2$ rad/s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=10\\cos\\left(\\dfrac\\pi2t\\right)$ cm</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $10\\cos\\left(4t+\\dfrac\\pi2\\right)$ có $\\omega=4$ rad/s và $x(0)=0$, trái với $x(0)=10$ cm; $4\\cos(10t)$ có $A=4$ cm, không khớp biên độ 10 cm; $10\\cos(8\\pi t)$ có $T=0{,}25$ s, không phải 4 s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1342887,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một chất điểm dao động điều hòa dọc theo trục Ox với phương trình  $x=2cos(4\\pi t−\\frac{\\pi }{3})$   trong đó: x tính bằng cm, t tính bằng giây.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lúc  $t=0$ chất điểm chuyển động theo chiều âm trục Ox.",
+     "answer": false
+    },
+    {
+     "text": "Quỹ đạo chuyển động của vật là một đoạn thẳng.",
+     "answer": true
+    },
+    {
+     "text": "Chất điểm dao động với chu kỳ 2 s.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ trung bình của chất điểm trong nửa chu kỳ là  $16 cm/s.$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $v=-A\\omega\\sin\\left(4\\pi t-\\dfrac{\\pi}{3}\\right)$. Tại $t=0$: $v=-2\\cdot4\\pi\\cdot\\sin\\left(-\\dfrac{\\pi}{3}\\right)=4\\pi\\sqrt3\\ \\text{cm/s}\\gt0$, vật chuyển động theo chiều dương chứ không phải chiều âm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Dao động điều hoà trên trục Ox có quỹ đạo là đoạn thẳng dài $2A=4\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{4\\pi}=0{,}5\\ \\text{s}$ chứ không phải $2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Trong nửa chu kì vật đi được $2A=4\\ \\text{cm}$ trong $\\dfrac T2=0{,}25\\ \\text{s}$ nên $v_{tb}=\\dfrac{4}{0{,}25}=16\\ \\text{cm/s}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1342889,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một vật dao động điều hòa với tần số  $f=1 Hz$ . Tại thời điểm ban đầu vật đi qua vị trí có li độ  $x=5 cm$  , với tốc độ  $v=10\\pi cm/s$ theo chiều dương.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vật dao động trên quỹ đạo dài  $5\\sqrt2 cm$ .",
+     "answer": false
+    },
+    {
+     "text": "Vật dao động với tần số góc  $\\omega =2\\pi rad/s$ .",
+     "answer": true
+    },
+    {
+     "text": "Phương trình gia tốc của vật là  $a=20\\pi^2\\sqrt2cos(2\\pi t−\\frac{\\pi }{4}) cm/s^2$ .",
+     "answer": false
+    },
+    {
+     "text": "Khi chất điểm qua VTCB thì vận tốc có độ lớn bằng  $10\\pi \\sqrt2 cm/s$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Biên độ $A=\\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}=\\sqrt{25+25}=5\\sqrt2\\ \\text{cm}$, nên quỹ đạo dài $2A=10\\sqrt2\\ \\text{cm}$ chứ không phải $5\\sqrt2\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\omega=2\\pi f=2\\pi\\cdot1=2\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tại $t=0$: $\\cos\\varphi=\\dfrac{x}{A}=\\dfrac{\\sqrt2}{2}$ và $v\\gt0$ nên $\\sin\\varphi\\lt0$, suy ra $\\varphi=-\\dfrac{\\pi}{4}$. Gia tốc $a=-\\omega^2x=\\omega^2A\\cos(\\omega t+\\varphi+\\pi)=20\\sqrt2\\pi^2\\cos\\left(2\\pi t+\\dfrac{3\\pi}{4}\\right)\\ \\text{cm/s}^2$ chứ không phải $\\cos\\left(2\\pi t-\\dfrac{\\pi}{4}\\right)$ (kiểm tra $t=0$: đúng phải là $a=-\\omega^2x=-20\\pi^2\\ \\text{cm/s}^2$, biểu thức đề cho ra $+20\\pi^2$).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại vị trí cân bằng tốc độ cực đại: $v_{max}=\\omega A=2\\pi\\cdot5\\sqrt2=10\\sqrt2\\pi\\ \\text{cm/s}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1473074,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "<p>Một vật nhỏ dao động điều hoà trên quỹ đạo dài 40 cm. Tại thời điểm ban đầu $t=0$, vật ở vị trí $x=10\\ \\mathrm{cm}$ và có vận tốc $20\\pi\\sqrt{3}\\ \\mathrm{cm/s}$. Xét các phát biểu sau:</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tần số dao động của vật là $0,5\\ \\mathrm{Hz}$.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình dao động điều hoà của vật có dạng $x=20\\cos\\left(2\\pi t-\\dfrac{\\pi}{3}\\right)$ (cm, s).",
+     "answer": true
+    },
+    {
+     "text": "Phương trình vận tốc của vật có dạng $v=40\\pi\\cos\\left(2\\pi t-\\dfrac{\\pi}{6}\\right)$ (cm/s).",
+     "answer": false
+    },
+    {
+     "text": "Phương trình gia tốc của vật có dạng $a=80\\pi^2\\cos\\left(2\\pi t+\\dfrac{2\\pi}{3}\\right)$ (cm/s²).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Biên độ $A=\\dfrac L2=20\\ \\text{cm}$. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$: $400=100+\\dfrac{1200\\pi^2}{\\omega^2}$ nên $\\omega=2\\pi\\ \\text{rad/s}$, $f=\\dfrac{\\omega}{2\\pi}=1\\ \\text{Hz}$ chứ không phải $0{,}5\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại $t=0$: $\\cos\\varphi=\\dfrac{10}{20}=\\dfrac12$ và $v\\gt0$ nên $\\sin\\varphi\\lt0$, suy ra $\\varphi=-\\dfrac{\\pi}{3}$ và $x=20\\cos\\left(2\\pi t-\\dfrac{\\pi}{3}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $v=A\\omega\\cos\\left(\\omega t+\\varphi+\\dfrac{\\pi}{2}\\right)=40\\pi\\cos\\left(2\\pi t+\\dfrac{\\pi}{6}\\right)\\ \\text{cm/s}$ chứ không phải pha $-\\dfrac{\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $a=A\\omega^2\\cos(\\omega t+\\varphi+\\pi)=20\\cdot4\\pi^2\\cos\\left(2\\pi t+\\dfrac{2\\pi}{3}\\right)=80\\pi^2\\cos\\left(2\\pi t+\\dfrac{2\\pi}{3}\\right)\\ \\text{cm/s}^2$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1473172,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "−2π/3",
+    "2π/3",
+    "π/3",
+    "−π/3"
+   ],
+   "question": "A = 4 cm. Lúc t = 0 vật ở x = −2 cm và đang đi về biên âm. Pha ban đầu là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Viết $x = A\\cos(\\omega t + \\varphi)$, $v = -A\\omega\\sin(\\omega t + \\varphi)$; tại $t = 0$ dùng cả $x_0$ và dấu của $v_0$ để xác định $\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">$x_0 = A\\cos\\varphi = -2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\varphi = -\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Đi về biên âm nên $v_0 \\lt 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow -A\\omega\\sin\\varphi \\lt 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\sin\\varphi \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\varphi = -\\dfrac12$ và $\\sin\\varphi \\gt 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi = \\dfrac{2\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($-\\dfrac{2\\pi}{3}$) cũng có $\\cos = -\\dfrac12$ nhưng $\\sin \\lt 0$ nên $v_0 \\gt 0$ (đi về biên dương), ngược đề. C ($\\dfrac{\\pi}{3}$) và D ($-\\dfrac{\\pi}{3}$) có $\\cos = +\\dfrac12$ nên $x_0 = +2$ cm, không phải $-2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1505127,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "4cm",
+    "-4cm",
+    "2cm",
+    "0"
+   ],
+   "question": "Một chất điểm dao động điều hoà có phương trình li độ theo thời gian là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218846758-hinh-20.png\" alt=\"Hình 20\" class=\"eq\" style=\"width:147px;height:41.1px\" /> , li độ của vật ở thời điểm t = 0,5s là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ tại thời điểm $t$ tính bằng cách thay thẳng $t$ vào phương trình $x=4\\cos\\left(5\\pi t-\\dfrac{\\pi}{2}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Pha tại $t=0{,}5$ s: $5\\pi\\cdot0{,}5-\\dfrac{\\pi}{2}=\\dfrac{5\\pi}{2}-\\dfrac{\\pi}{2}=2\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=4\\cos 2\\pi=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $-4$ cm: cần pha bằng $\\pi$ (mod $2\\pi$), ví dụ khi cộng nhầm $+\\dfrac{\\pi}{2}$ thì pha là $3\\pi$, $\\cos3\\pi=-1$; nhưng pha đúng là $2\\pi$. Không đúng vì 0: được khi bỏ pha ban đầu, pha chỉ còn $\\dfrac{5\\pi}{2}$ và $\\cos\\dfrac{5\\pi}{2}=0$. Không đúng vì 2 cm: cần $\\cos(\\text{pha})=0{,}5$, mà pha là $2\\pi$ nên $\\cos=1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1505367,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "x = -10cos(10 $\\pi t-\\frac{\\pi }{2}) cm.$",
+    "x = 10cos(10 $\\pi t+\\frac{\\pi }{2}) cm.$",
+    "x = 10cos( $\\frac{\\pi }{2}t-\\frac{\\pi }{2}) cm.$",
+    "x = cos( $\\frac{2\\pi }{5}t+\\frac{\\pi }{2}) cm.$"
+   ],
+   "question": "Đồ thị dao động điều hòa của một vật như hình vẽ. Phương trình dao động của vật là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215937142-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị $x$–$t$ của dao động điều hòa $x=A\\cos(\\omega t+\\varphi)$ đọc biên độ, chu kì, rồi tìm pha ban đầu từ trạng thái lúc $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $A=10$ cm. Vật ở biên dương lúc $t=1$ s và lần kế tiếp lúc $t=5$ s nên $T=5-1=4$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{T}=\\dfrac{\\pi}{2}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Lúc $t=0$: $x=0$ và li độ đang tăng ($v\\gt0$) nên $\\cos\\varphi=0$, $\\sin\\varphi\\lt0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\varphi=-\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $x(1)=10\\cos(0)=10$ cm đúng với đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: $\\omega=10\\pi$ ứng với $T=0{,}2$ s, không phải $4$ s; B còn có $\\varphi=+\\dfrac{\\pi}{2}$ nên vật đi xuống lúc $t=0$, trái đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: biên độ $1$ cm, không phải $10$ cm; $\\omega=\\dfrac{2\\pi}{5}$ ứng với $T=5$ s do lấy mốc $5$ s làm chu kì (khoảng giữa hai đỉnh là $4$ s).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1505602,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "qua vị trí <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218872129-hinh-1.png\" alt=\"Hình 1\" class=\"eq\" style=\"width:53px;height:37.6px\" /> và chuyển động cùng chiều dương của trục Ox.",
+    "qua vị trí <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218872300-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:43px;height:38.4px\" /> và chuyển động  ngược chiều dương của trục Ox.",
+    "qua vị trí <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218872129-hinh-1.png\" alt=\"Hình 1\" class=\"eq\" style=\"width:53px;height:37.6px\" /> và chuyển động  ngược chiều dương của trục Ox.",
+    "qua vị trí <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218872300-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:43px;height:38.4px\" /> và chuyển động cùng chiều dương của trục Ox."
+   ],
+   "question": "Một vật dao động điều hoà dọc theo trục Ox với phương trình  $$  $x=Acos(\\omega t+\\frac{\\pi }{3})$ . Nếu chọn gốc toạ độ O tại vị trí cân bằng của vật thì gốc thời gian t = 0 là lúc vật",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gốc thời gian $t=0$ ứng với pha ban đầu $\\varphi=\\dfrac{\\pi}{3}$. Li độ lấy từ $x$, chiều chuyển động lấy từ dấu của vận tốc $v=x^{\\prime}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $x=A\\cos\\dfrac{\\pi}{3}=\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v=-\\omega A\\sin\\dfrac{\\pi}{3}\\lt0$, nên vật đang đi theo chiều âm (ngược chiều dương).</p><p class=\"text-base leading-relaxed my-2\">Vậy lúc $t=0$ vật ở $x=\\dfrac{A}{2}$ và chuyển động theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và C: các phương án này cho $x=-\\dfrac{A}{2}$, nhưng $A\\cos\\dfrac{\\pi}{3}=+\\dfrac{A}{2}$ (cos của góc nhọn dương). Sai vì D: $x=\\dfrac{A}{2}$ đúng, nhưng $v=-\\omega A\\sin\\dfrac{\\pi}{3}\\lt0$ nên chiều chuyển động là chiều âm, không phải chiều dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1505648,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$x=4cos\\left(\\frac{5\\pi t}{3}+\\frac{\\pi }{3}\\right) cm$",
+    "$x=4cos\\left(\\frac{5\\pi t}{6}+\\frac{\\pi }{3}\\right) cm$ .",
+    "$x=4cos\\left(\\frac{5\\pi t}{6}−\\frac{\\pi }{3}\\right) cm$",
+    "$x=4cos\\left(\\frac{5\\pi t}{3}−\\frac{\\pi }{3}\\right) cm$ ."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216107620-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Đồ thị dao động điều hòa của một vật như hình vẽ.<br>Phương trình dao động của vật là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị $x$–$t$ đọc biên độ, li độ ban đầu, thời điểm vật tới biên rồi suy ra $\\omega$, $\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $A=4$ cm. Tại $t=0$: $x=2$ cm $=\\dfrac A2$ và li độ đang giảm ($v\\lt0$) nên $\\cos\\varphi=\\dfrac12$, $\\sin\\varphi\\gt0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\varphi=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Vật tới biên âm lần đầu lúc $t=0{,}4$ s: pha đi từ $\\dfrac{\\pi}{3}$ đến $\\pi$, tức $\\omega\\cdot0{,}4=\\dfrac{2\\pi}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega=\\dfrac{5\\pi}{3}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và C: $\\omega=\\dfrac{5\\pi}{6}$ cho pha lúc $0{,}4$ s là $\\dfrac{5\\pi}{6}\\cdot0{,}4+\\varphi=\\dfrac{\\pi}{3}+\\varphi$, nên với $\\varphi=\\dfrac{\\pi}{3}$ được $\\dfrac{2\\pi}{3}$ ($x=-2$ cm) và với $\\varphi=-\\dfrac{\\pi}{3}$ được $0$ ($x=4$ cm), đều không phải biên âm $-4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $\\omega=\\dfrac{5\\pi}{3}$ đúng nhưng $\\varphi=-\\dfrac{\\pi}{3}$ cho $x(0)=2$ cm với vật đang đi lên, còn pha lúc $0{,}4$ s là $\\dfrac{\\pi}{3}$ ($x=2$ cm, không phải $-4$ cm).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1505744,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "x = -2 cm.",
+    "x = 2cm.",
+    "$x=−2\\sqrt3cm$",
+    "$x=2\\sqrt3cm$"
+   ],
+   "question": "Một vật dao động điều hòa có phương trình x = 4 cos(10πt + π/3) cm. Tại thời điểm t = 0 vật có tọa độ bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại $t=0$ thay trực tiếp vào phương trình li độ $x=A\\cos(\\omega t+\\varphi)$ để có tọa độ ban đầu.</p><p class=\"text-base leading-relaxed my-2\">$x=4\\cos\\left(10\\pi\\cdot 0+\\dfrac{\\pi}{3}\\right)=4\\cos\\dfrac{\\pi}{3}=4\\cdot\\dfrac12=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($-2$ cm) và C ($-2\\sqrt3$ cm) là số âm, mà $\\cos\\dfrac{\\pi}{3}\\gt 0$ nên $x$ phải dương; D ($2\\sqrt3$ cm) là $4\\sin\\dfrac{\\pi}{3}$, tức nhầm $\\cos\\dfrac{\\pi}{3}$ với $\\sin\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506927,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "$x=4cos\\left(50\\pi t+\\frac{\\pi }{2}\\right)\\left(cm\\right)$",
+    "$x=4cos\\left(50\\pi t\\right)\\left(cm\\right)$",
+    "$x=4cos\\left(100\\pi t\\right)\\left(cm\\right)$",
+    "$x=4cos\\left(50\\pi t+\\pi \\right)\\left(cm\\right)$"
+   ],
+   "question": "Đồ thị dao động điều hòa của một vật như hình vẽ. Phương trình dao động của vật là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218149018-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị $x(t)$ đọc biên độ, pha ban đầu và chu kì rồi tính $\\omega=\\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Biên độ: li độ lớn nhất là $4$ cm nên $A=4$ cm. Tại $t=0$: $x=4$ cm $=A$ nên $\\cos\\varphi=1$, $\\varphi=0$.</p><p class=\"text-base leading-relaxed my-2\">Chu kì: vật xuống $-4$ cm (biên âm) tại $t=20$ ms, đây là nửa chu kì: $\\dfrac{T}{2}=20$ ms, $T=40$ ms $=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{0{,}04}=50\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Phương trình: $x=4\\cos(50\\pi t)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $\\omega=100\\pi$ rad/s ứng $T=20$ ms, tức đã coi 20 ms là cả chu kì, trong khi đó chỉ là nửa chu kì (từ biên dương tới biên âm). Sai vì A: pha $\\dfrac{\\pi}{2}$ cho $x(0)=0$, còn đồ thị có $x(0)=4$ cm. Sai vì D: pha $\\pi$ cho $x(0)=-4$ cm, ngược với đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506949,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$x=8\\cos\\left(5\\pi t-\\dfrac{\\pi}{2}\\right)$ (cm)",
+    "$x=8\\cos\\left(10\\pi t+\\dfrac{\\pi}{2}\\right)$ (cm)",
+    "$x=8\\cos\\left(5\\pi t+\\dfrac{\\pi}{2}\\right)$ (cm)",
+    "$x=8\\cos\\left(10\\pi t-\\dfrac{\\pi}{2}\\right)$ (cm)"
+   ],
+   "question": "Đồ thị dao động điều hòa của một vật như hình vẽ. Phương trình dao động của vật là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218154777-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ $A=8$ cm; tại $t=0$ vật ở $x=0$ và li độ đang tăng (đi theo chiều dương).</p><p class=\"text-base leading-relaxed my-2\">Từ VTCB đi theo chiều dương tới biên âm lần đầu mất $\\dfrac{3T}{4}$; trên đồ thị thời điểm đó là $0{,}3$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=0{,}4$ s và $\\omega=\\dfrac{2\\pi}{T}=5\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $x=8\\cos\\varphi=0$ và $v=-8\\omega\\sin\\varphi\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi=-\\dfrac{\\pi}{2}$, phương trình $x=8\\cos\\left(5\\pi t-\\dfrac{\\pi}{2}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p><p class=\"text-base leading-relaxed my-2\">B và D sai vì $\\omega=10\\pi$ rad/s ứng với $T=0{,}2$ s, khi đó vật tới biên âm lần đầu lúc $0{,}15$ s chứ không phải $0{,}3$ s.</p><p class=\"text-base leading-relaxed my-2\">C sai vì $\\varphi=+\\dfrac{\\pi}{2}$ cho $v\\lt0$ lúc $t=0$ (vật đi theo chiều âm), trái với đồ thị.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1507771,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$x=Acos\\left(\\omega t+\\varphi \\right).$",
+    "$x=\\omega Acos\\left(t\\varphi +A\\right).$",
+    "$x=tcos\\left(\\omega A+\\varphi \\right).$",
+    "$x=\\varphi cos\\left(\\omega A+t\\right).$"
+   ],
+   "question": "Một vật dao động điều hòa trên trục Ox quanh vị trí cân bằng O. Gọi A, ω và φ lần lượt là biên độ, tần số góc và pha ban đầu của dao động. Biểu thức li độ của vật theo thời gian t là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biểu thức li độ của dao động điều hoà: $x=A\\cos(\\omega t+\\varphi)$ với $A$ biên độ, $\\omega$ tần số góc, $\\varphi$ pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. B, C, D đặt sai vai trò các đại lượng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1513636,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một vật dao động điều hòa có biên độ 10 cm, tần số 4 Hz. Mốc thời gian được chọn vào lúc vật đi qua vị trí cân bằng theo chiều dương.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lúc t = 0 vật đang chuyển động chậm dần.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động của vật là 0,25 s.",
+     "answer": true
+    },
+    {
+     "text": "Tính từ thời điểm ban đầu, thời gian ngắn nhất vật đến vị trí biên là 1/8 s.",
+     "answer": false
+    },
+    {
+     "text": "Li độ của vật tại thời điểm t = 1,25 s là x = 0.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$A=10$ cm, $f=4$ Hz nên $T=\\dfrac1f=0{,}25$ s, $\\omega=2\\pi f=8\\pi$ rad/s; tại $t=0$ vật qua VTCB theo chiều dương: $x=10\\cos\\left(8\\pi t-\\dfrac\\pi2\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t=0$ vật ở VTCB với tốc độ cực đại và đang đi ra biên, tốc độ giảm dần nên chuyển động chậm dần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac1f=\\dfrac14=0{,}25$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thời gian ngắn nhất từ VTCB ra biên là $\\dfrac T4=\\dfrac1{16}$ s chứ không phải $\\dfrac18$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $t=1{,}25$ s $=5T$ nên vật trở lại VTCB: $x=10\\cos\\left(10\\pi-\\dfrac\\pi2\\right)=0$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514013,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "$\\frac{62}{3}s.$",
+    "$\\frac{125}{6}s.$",
+    "$\\frac{61}{3}s.$",
+    "$\\frac{127}{6}s.$"
+   ],
+   "question": "Một chất điểm dao động điều hòa trên trục Ox xung quanh gốc O với biên độ 6 cm và chu kì 2 s. Mốc để tính thời gian là khi vật đi qua vị trí x = 3 cm theo chiều dương. Khoảng thời gian để chất điểm đi được quãng đường 249 cm kể từ thời điểm ban đầu là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết $A = 6$ cm, $T = 2$ s ($\\omega = \\pi$ rad/s). Một chu kì đi được $4A = 24$ cm, và sau mỗi chu kì vật trở về đúng trạng thái ban đầu.</p><p class=\"text-base leading-relaxed my-2\">$249 = 10\\cdot 24 + 9$: $10$ chu kì tốn $10T = 20$ s, cuối đó vật lại ở $x = 3$ cm theo chiều dương; còn phải đi thêm $9$ cm.</p><p class=\"text-base leading-relaxed my-2\">Từ $x = 3$ cm ($= A/2$) theo chiều dương: đi tới biên $x = 6$ cm được $3$ cm, mất $\\dfrac{T}{6} = \\dfrac13$ s (pha từ $-\\dfrac{\\pi}{3}$ đến $0$).</p><p class=\"text-base leading-relaxed my-2\">Sau đó từ biên quay về O được $6$ cm, mất $\\dfrac{T}{4} = \\dfrac12$ s; tổng $3 + 6 = 9$ cm, thời gian $\\dfrac13 + \\dfrac12 = \\dfrac56$ s.</p><p class=\"text-base leading-relaxed my-2\">$t = 20 + \\dfrac56 = \\dfrac{125}{6}\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\dfrac{62}{3} = 20 + \\dfrac23$) và C ($\\dfrac{61}{3} = 20 + \\dfrac13$) không đúng vì phần dư phải là $\\dfrac56$ s; $\\dfrac13$ s chỉ đủ đi $3$ cm. D ($\\dfrac{127}{6} = 20 + \\dfrac76$) dư $\\dfrac76$ s, lớn hơn $\\dfrac56$ s, ứng với quãng đường $\\gt 9$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514242,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": "-5",
+   "question": "Một chất điểm dao động điều hoà theo phương trình  $x=5cos(4\\pi +\\frac{\\pi }{5})$  ( $x$  tính bằng cm,  $t$  tính bằng s). Tại thời điểm  $t=\\frac{1}{5}$ s chất điểm có li độ bằng bao nhiêu cm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình (đề thiếu $t$): $x=5\\cos\\left(4\\pi t+\\dfrac\\pi5\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=\\dfrac15$ s: $x=5\\cos\\left(4\\pi\\cdot\\dfrac15+\\dfrac\\pi5\\right)=5\\cos\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=-5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-5$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540341,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một chất điểm dao động điều hòa với phương trình  $x=10\\cos\\left(\\left(\\pi t-\\pi /3\\right)\\right)$  (x tính bằng cm, t tính bằng s).",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chiều dài quỹ đạo của chất điểm là 40 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ cực đại của chất điểm trong quá trình dao động là  $10\\pi$  cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động của chất điểm là 2 s.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm t = 0, chất điểm đi qua vị trí có li độ 10 cm theo chiều dương",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hòa có dạng chuẩn $x=A\\cos(\\omega t+\\varphi)$. So sánh với đề bài: $A=10$ cm, $\\omega=\\pi$ rad/s, $\\varphi=-\\dfrac{\\pi}{3}$ rad.</p>\n<p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> Chiều dài quỹ đạo là $L=2A$. Ta có $L=2\\cdot 10=20$ cm, không phải 40 cm.</p>\n<p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Tốc độ cực đại: $v_{max}=\\omega A=\\pi\\cdot 10=10\\pi$ cm/s.</p>\n<p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Chu kì: $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{\\pi}=2$ s.</p>\n<p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Tại $t=0$: $x=10\\cos\\left(-\\dfrac{\\pi}{3}\\right)=10\\cdot\\dfrac{1}{2}=5$ cm. Chất điểm đi qua vị trí $x=5$ cm, không phải 10 cm. Ngoài ra, $v=-\\omega A\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\gt 0$ nên chất điểm chuyển động theo chiều dương, nhưng li độ không bằng 10 cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540370,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": "1,5",
+   "question": "Một vật dao động điều hoà theo phương trình  $x=3cos\\left(2\\pi t−\\frac{\\pi }{3}\\right)\\left(cm\\right).$  Ở thời điểm  $t=0,$  vật có ly độ bằng bao nhiêu cm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t=0$ vào phương trình: $x=3\\cos\\left(-\\dfrac{\\pi}{3}\\right)=3\\cdot 0{,}5=1{,}5\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}5$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540590,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "$1A.$",
+    "$2A.$",
+    "$4A.$",
+    "$\\frac{A}{2}$  ."
+   ],
+   "question": "Phương trình dđđh của một chất điểm có dạng x = Acos(ωt + φ). Quãng đường của chất điểm dao động trong một chu kỳ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong một chu kì, vật đi từ biên này sang biên kia rồi trở lại, gồm 4 đoạn dài $A$.</p><p class=\"text-base leading-relaxed my-2\">$s=4A$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $A$ chỉ là một phần tư chu kì; $2A$ chỉ là nửa chu kì; $A/2$ không phải quãng đường đầy đủ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540605,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "5 cm/s",
+    "-50 cm/s",
+    "-5 cm/s",
+    "50 cm/s"
+   ],
+   "question": "Vật dao động điều hòa với phương trình  $x=5cos\\left(5\\pi t+\\frac{\\pi }{3}\\right)cm.$  Tính tốc độ trung bình của vật trong khoảng thời gian từ t = 0 đến t = 1s?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ trung bình là quãng đường chia thời gian: $v_{tb}=\\dfrac{S}{\\Delta t}$, luôn dương.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{5\\pi}=0{,}4\\ \\text{s}$, nên $\\Delta t=1\\ \\text{s}=2{,}5T$.</p><p class=\"text-base leading-relaxed my-2\">2 chu kì đầu đi $2\\cdot4A=40$ cm. Nửa chu kì cuối: pha từ $\\pi/3$ đến $4\\pi/3$, vật từ $x=2{,}5$ cm ra biên $-5$ cm ($7{,}5$ cm) rồi về $-2{,}5$ cm ($2{,}5$ cm): 10 cm.</p><p class=\"text-base leading-relaxed my-2\">$S=40+10=50\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">$v_{tb}=\\dfrac{50}{1}=50\\ \\text{cm/s}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-50$ và $-5$ cm/s mang dấu âm, trong khi tốc độ trung bình (quãng đường/thời gian) không âm; 5 cm/s thiếu một bậc 10.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540619,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết phương trình dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "3 cm.",
+    "2 cm.",
+    "4 cm.",
+    "5 cm."
+   ],
+   "question": "Một vật dao động điều hoà với phương trình  $x=Acos\\left(\\frac{2\\pi t}{T}+\\frac{\\pi }{3}\\right)$ (cm) (A>0, t đo bằng giây). Sau thời gian  $\\frac{19T}{12}$  kể từ thời điểm ban đầu vật đi được quãng đường 19,5 cm. Biên độ dao động là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động điều hoà tương ứng chuyển động tròn đều của pha $\\theta=\\frac{2\\pi t}{T}+\\frac{\\pi}{3}$, nên chia quãng đường theo các lần vật đi qua biên $\\pm A$ (cách này đúng với mọi pha ban đầu).</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $x_0=A\\cos\\frac{\\pi}{3}=\\frac{A}{2}$ và $v_0\\lt 0$, vật đi theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">Trong $\\Delta t=\\frac{19T}{12}$ pha tăng $\\Delta\\theta=2\\pi\\cdot\\frac{19}{12}=\\frac{19\\pi}{6}$, nên $\\theta$ chạy từ $\\frac{\\pi}{3}$ đến $\\frac{7\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\theta=\\frac{\\pi}{3}$ đến $\\pi$ (từ $\\frac{A}{2}$ đến $-A$): $s_1=\\frac{A}{2}+A=\\frac{3A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\theta=\\pi$ đến $2\\pi$ (từ $-A$ đến $A$): $s_2=2A$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\theta=2\\pi$ đến $\\frac{7\\pi}{2}$ (từ $A$ về $0$, sang $-A$, về $0$): $s_3=3A$.</p><p class=\"text-base leading-relaxed my-2\">Tổng: $s=\\frac{3A}{2}+2A+3A=\\frac{13A}{2}=19{,}5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: với $A=2$ cm thì $s=6{,}5\\cdot 2=13$ cm; với $A=4$ cm thì $s=26$ cm; với $A=5$ cm thì $s=32{,}5$ cm, đều khác $19{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540761,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Cho phương trình dao động điều hòa của một vật có dạng:  $x = 6 cos(4\\pi t−\\frac{\\pi }{3})$  cm.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chiều dài quỹ đạo của vật là 10 cm.",
+     "answer": false
+    },
+    {
+     "text": "Chu kỳ dao động của vật bằng 0,5 s.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ cực đại của vật bằng 40π cm/s.",
+     "answer": false
+    },
+    {
+     "text": "Khi pha dao động bằng  $\\frac{2\\pi }{3} rad$  thì gia tốc của vật bằng 80π2 $cm/s^2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình $x=6\\cos\\left(4\\pi t-\\dfrac{\\pi}{3}\\right)$ cm: $A=6\\ cm$, $\\omega=4\\pi\\ rad/s$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Chiều dài quỹ đạo $L=2A=12\\ cm$, không phải 10 cm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{4\\pi}=0{,}5\\ s$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $v_{max}=A\\omega=6\\cdot4\\pi=24\\pi\\ cm/s$, không phải $40\\pi$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $a=-\\omega^2x=-16\\pi^2\\cdot6\\cos\\dfrac{2\\pi}{3}=48\\pi^2\\ cm/s^2$, không phải $80\\pi^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540980,
+  "chu_de": "Viết phương trình dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết phương trình dao động điều hoà",
+   "question": "Một vật dao động điều hòa với phương trình:  $x=5\\cos\\left((\\right)10\\pi t-\\frac{\\pi }{4})$  cm.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Khi vật ở vị trí cân bằng,  tốc độ đạt giá trị lớn nhất.",
+     "answer": true
+    },
+    {
+     "text": "Pha ban đầu của vật là π/4.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động của vật là 5cm.",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc của vật tại thời điểm t = 0 có giá trị âm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình $x=5\\cos\\left(10\\pi t-\\dfrac{\\pi}{4}\\right)$ cm: $A=5\\ cm$, $\\varphi=-\\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại vị trí cân bằng tốc độ cực đại.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Pha ban đầu là $-\\dfrac{\\pi}{4}$ rad, không phải $\\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Biên độ là 5 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v=-50\\pi\\sin\\left(10\\pi t-\\dfrac{\\pi}{4}\\right)$; tại $t=0$: $v=-50\\pi\\sin\\left(-\\dfrac{\\pi}{4}\\right)\\gt0$, vận tốc dương.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

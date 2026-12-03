@@ -1,0 +1,852 @@
+[
+ {
+  "id": 104,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đồ thị li độ theo thời gian $x_1$, $x_2$ của hai chất điểm dao động điều hoà được mô tả như hình vẽ:</p><figure class=\"fig\">\n  <svg viewBox=\"0 0 430 235\" xmlns=\"http://www.w3.org/2000/svg\">\n    <line x1=\"44.0\" y1=\"115\" x2=\"417.7\" y2=\"115\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"54\" y1=\"215.0\" x2=\"54\" y2=\"11.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <path d=\"M417.7 115 l-6 -3 l0 6 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <path d=\"M54 11.0 l-3 6 l6 0 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <line x1=\"50\" y1=\"43.0\" x2=\"58\" y2=\"43.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"79.0\" x2=\"58\" y2=\"79.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"151.0\" x2=\"58\" y2=\"151.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"187.0\" x2=\"58\" y2=\"187.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"111.0\" y1=\"111\" x2=\"111.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"168.0\" y1=\"111\" x2=\"168.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"225.0\" y1=\"111\" x2=\"225.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"282.0\" y1=\"111\" x2=\"282.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"339.0\" y1=\"111\" x2=\"339.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <polyline points=\"54,115 56.3,110.5 58.6,106 60.8,101.5 63.1,97.1 65.4,92.8 67.7,88.5 70,84.3 72.2,80.3 74.5,76.4 76.8,72.7 79.1,69.1 81.4,65.7 83.6,62.5 85.9,59.5 88.2,56.8 90.5,54.2 92.8,51.9 95,49.9 97.3,48.1 99.6,46.5 101.9,45.3 104.2,44.3 106.4,43.6 108.7,43.1 111,43 113.3,43.1 115.6,43.6 117.8,44.3 120.1,45.3 122.4,46.5 124.7,48.1 127,49.9 129.2,51.9 131.5,54.2 133.8,56.8 136.1,59.5 138.4,62.5 140.6,65.7 142.9,69.1 145.2,72.7 147.5,76.4 149.8,80.3 152,84.3 154.3,88.5 156.6,92.8 158.9,97.1 161.2,101.5 163.4,106 165.7,110.5 168,115 170.3,119.5 172.6,124 174.8,128.5 177.1,132.9 179.4,137.2 181.7,141.5 184,145.7 186.2,149.7 188.5,153.6 190.8,157.3 193.1,160.9 195.4,164.3 197.6,167.5 199.9,170.5 202.2,173.2 204.5,175.8 206.8,178.1 209,180.1 211.3,181.9 213.6,183.5 215.9,184.7 218.2,185.7 220.4,186.4 222.7,186.9 225,187 227.3,186.9 229.6,186.4 231.8,185.7 234.1,184.7 236.4,183.5 238.7,181.9 241,180.1 243.2,178.1 245.5,175.8 247.8,173.2 250.1,170.5 252.4,167.5 254.6,164.3 256.9,160.9 259.2,157.3 261.5,153.6 263.8,149.7 266,145.7 268.3,141.5 270.6,137.2 272.9,132.9 275.2,128.5 277.4,124 279.7,119.5 282,115 284.3,110.5 286.6,106 288.8,101.5 291.1,97.1 293.4,92.8 295.7,88.5 298,84.3 300.2,80.3 302.5,76.4 304.8,72.7 307.1,69.1 309.4,65.7 311.6,62.5 313.9,59.5 316.2,56.8 318.5,54.2 320.8,51.9 323,49.9 325.3,48.1 327.6,46.5 329.9,45.3 332.2,44.3 334.4,43.6 336.7,43.1 339,43 341.3,43.1 343.6,43.6 345.8,44.3 348.1,45.3 350.4,46.5 352.7,48.1 355,49.9 357.2,51.9 359.5,54.2 361.8,56.8 364.1,59.5 366.4,62.5 368.6,65.7 370.9,69.1 373.2,72.7 375.5,76.4 377.8,80.3 380,84.3 382.3,88.5 384.6,92.8 386.9,97.1 389.2,101.5 391.4,106 393.7,110.5 396,115\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"54,151 56.3,150.9 58.6,150.7 60.8,150.4 63.1,149.9 65.4,149.2 67.7,148.5 70,147.6 72.2,146.5 74.5,145.4 76.8,144.1 79.1,142.7 81.4,141.2 83.6,139.6 85.9,137.9 88.2,136.2 90.5,134.3 92.8,132.3 95,130.3 97.3,128.3 99.6,126.1 101.9,124 104.2,121.7 106.4,119.5 108.7,117.3 111,115 113.3,112.7 115.6,110.5 117.8,108.3 120.1,106 122.4,103.9 124.7,101.7 127,99.7 129.2,97.7 131.5,95.7 133.8,93.8 136.1,92.1 138.4,90.4 140.6,88.8 142.9,87.3 145.2,85.9 147.5,84.6 149.8,83.5 152,82.4 154.3,81.5 156.6,80.8 158.9,80.1 161.2,79.6 163.4,79.3 165.7,79.1 168,79 170.3,79.1 172.6,79.3 174.8,79.6 177.1,80.1 179.4,80.8 181.7,81.5 184,82.4 186.2,83.5 188.5,84.6 190.8,85.9 193.1,87.3 195.4,88.8 197.6,90.4 199.9,92.1 202.2,93.8 204.5,95.7 206.8,97.7 209,99.7 211.3,101.7 213.6,103.9 215.9,106 218.2,108.3 220.4,110.5 222.7,112.7 225,115 227.3,117.3 229.6,119.5 231.8,121.7 234.1,124 236.4,126.1 238.7,128.3 241,130.3 243.2,132.3 245.5,134.3 247.8,136.2 250.1,137.9 252.4,139.6 254.6,141.2 256.9,142.7 259.2,144.1 261.5,145.4 263.8,146.5 266,147.6 268.3,148.5 270.6,149.2 272.9,149.9 275.2,150.4 277.4,150.7 279.7,150.9 282,151 284.3,150.9 286.6,150.7 288.8,150.4 291.1,149.9 293.4,149.2 295.7,148.5 298,147.6 300.2,146.5 302.5,145.4 304.8,144.1 307.1,142.7 309.4,141.2 311.6,139.6 313.9,137.9 316.2,136.2 318.5,134.3 320.8,132.3 323,130.3 325.3,128.3 327.6,126.1 329.9,124 332.2,121.7 334.4,119.5 336.7,117.3 339,115 341.3,112.7 343.6,110.5 345.8,108.3 348.1,106 350.4,103.9 352.7,101.7 355,99.7 357.2,97.7 359.5,95.7 361.8,93.8 364.1,92.1 366.4,90.4 368.6,88.8 370.9,87.3 373.2,85.9 375.5,84.6 377.8,83.5 380,82.4 382.3,81.5 384.6,80.8 386.9,80.1 389.2,79.6 391.4,79.3 393.7,79.1 396,79\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"415.7\" y=\"131.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">t (s)</text>\n    <text x=\"61.0\" y=\"13.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x (cm)</text>\n    <text x=\"45.0\" y=\"128.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">O</text>\n    <text x=\"46.0\" y=\"46.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">20</text>\n    <text x=\"46.0\" y=\"82.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">10</text>\n    <text x=\"46.0\" y=\"154.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">-10</text>\n    <text x=\"46.0\" y=\"190.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">-20</text>\n    <text x=\"111.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,2</text>\n    <text x=\"168.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,4</text>\n    <text x=\"225.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,6</text>\n    <text x=\"282.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,8</text>\n    <text x=\"339.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">1,0</text>\n    <text x=\"111.0\" y=\"30.4\" fill=\"#60A5FA\" font-size=\"11.5\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x₁</text>\n    <text x=\"173.7\" y=\"66.4\" fill=\"#F59E0B\" font-size=\"11.5\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x₂</text>\n  </svg>\n  <figcaption>Đồ thị li độ – thời gian của hai chất điểm</figcaption>\n</figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Biên độ của dao động $x_2$ là 10 cm.",
+     "answer": true
+    },
+    {
+     "text": "Hai dao động $x_1$ và $x_2$ có cùng tần số là 1,25 Hz.",
+     "answer": true
+    },
+    {
+     "text": "Độ dịch chuyển của chất điểm thứ hai từ thời điểm $t_1 = 0{,}2$ s đến $t_2 = 0{,}6$ s là 20 cm.",
+     "answer": false
+    },
+    {
+     "text": "Dao động $x_1$ sớm pha hơn dao động $x_2$ là $\\dfrac{\\pi}{2}$ rad.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: $x_1 = 20\\sin(2{,}5\\pi t)$ cm và $x_2 = -10\\cos(2{,}5\\pi t)$ cm, cùng chu kì $T = 0{,}8$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đường $x_2$ có giá trị lớn nhất 10 cm nên $A_2 = 10$ cm — <strong class=\"font-bold\">Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">b) $f = \\dfrac{1}{T} = \\dfrac{1}{0{,}8} = 1{,}25$ Hz cho cả hai — <strong class=\"font-bold\">Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">c) Ở $t = 0{,}2$ s và $t = 0{,}6$ s đường $x_2$ đều cắt trục hoành, tức $x_2 = 0$ ở cả hai thời điểm. Độ dịch chuyển bằng $0 - 0 = 0$, không phải 20 cm (20 cm là quãng đường đi được) — <strong class=\"font-bold\">Sai</strong>.</p><p class=\"text-base leading-relaxed my-2\">d) $x_1$ đạt cực đại tại $t = 0{,}2$ s còn $x_2$ đạt cực đại tại $t = 0{,}4$ s, chậm hơn $\\dfrac{T}{4}$, nên $x_1$ sớm pha hơn $x_2$ góc $\\dfrac{\\pi}{2}$ — <strong class=\"font-bold\">Đúng</strong>.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 111,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": "0,03",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đồ thị li độ theo thời gian của 2 vật dao động điều hoà được mô tả như hình vẽ. Tại thời điểm $t = 0{,}2$ s thì khoảng cách giữa 2 vật bằng bao nhiêu mét?</p><figure class=\"fig\">\n  <svg viewBox=\"0 0 430 235\" xmlns=\"http://www.w3.org/2000/svg\">\n    <line x1=\"44.0\" y1=\"115\" x2=\"409.5\" y2=\"115\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"54\" y1=\"216.8\" x2=\"54\" y2=\"9.2\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <path d=\"M409.5 115 l-6 -3 l0 6 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <path d=\"M54 9.2 l-3 6 l6 0 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <line x1=\"50\" y1=\"47.0\" x2=\"58\" y2=\"47.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"81.0\" x2=\"58\" y2=\"81.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"149.0\" x2=\"58\" y2=\"149.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"50\" y1=\"183.0\" x2=\"58\" y2=\"183.0\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"127.0\" y1=\"111\" x2=\"127.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"200.0\" y1=\"111\" x2=\"200.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"273.0\" y1=\"111\" x2=\"273.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"346.0\" y1=\"111\" x2=\"346.0\" y2=\"119\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <polyline points=\"54,47 56.2,47.1 58.4,47.5 60.6,48.2 62.8,49.1 65,50.3 67.1,51.8 69.3,53.5 71.5,55.4 73.7,57.6 75.9,60 78.1,62.6 80.3,65.4 82.5,68.5 84.7,71.7 86.8,75 89,78.6 91.2,82.2 93.4,86 95.6,90 97.8,94 100,98.1 102.2,102.3 104.4,106.5 106.6,110.7 108.8,115 110.9,119.3 113.1,123.5 115.3,127.7 117.5,131.9 119.7,136 121.9,140 124.1,144 126.3,147.8 128.5,151.4 130.6,155 132.8,158.3 135,161.5 137.2,164.6 139.4,167.4 141.6,170 143.8,172.4 146,174.6 148.2,176.5 150.4,178.2 152.6,179.7 154.7,180.9 156.9,181.8 159.1,182.5 161.3,182.9 163.5,183 165.7,182.9 167.9,182.5 170.1,181.8 172.3,180.9 174.4,179.7 176.6,178.2 178.8,176.5 181,174.6 183.2,172.4 185.4,170 187.6,167.4 189.8,164.6 192,161.5 194.2,158.3 196.3,155 198.5,151.4 200.7,147.8 202.9,144 205.1,140 207.3,136 209.5,131.9 211.7,127.7 213.9,123.5 216.1,119.3 218.2,115 220.4,110.7 222.6,106.5 224.8,102.3 227,98.1 229.2,94 231.4,90 233.6,86 235.8,82.2 238,78.6 240.2,75 242.3,71.7 244.5,68.5 246.7,65.4 248.9,62.6 251.1,60 253.3,57.6 255.5,55.4 257.7,53.5 259.9,51.8 262,50.3 264.2,49.1 266.4,48.2 268.6,47.5 270.8,47.1 273,47 275.2,47.1 277.4,47.5 279.6,48.2 281.8,49.1 283.9,50.3 286.1,51.8 288.3,53.5 290.5,55.4 292.7,57.6 294.9,60 297.1,62.6 299.3,65.4 301.5,68.5 303.7,71.7 305.9,75 308,78.6 310.2,82.2 312.4,86 314.6,90 316.8,94 319,98.1 321.2,102.3 323.4,106.5 325.6,110.7 327.8,115 329.9,119.3 332.1,123.5 334.3,127.7 336.5,131.9 338.7,136 340.9,140 343.1,144 345.3,147.8 347.5,151.4 349.7,155 351.8,158.3 354,161.5 356.2,164.6 358.4,167.4 360.6,170 362.8,172.4 365,174.6 367.2,176.5 369.4,178.2 371.6,179.7 373.7,180.9 375.9,181.8 378.1,182.5 380.3,182.9 382.5,183\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <polyline points=\"54,98 56.2,96.2 58.4,94.4 60.6,92.8 62.8,91.2 65,89.7 67.1,88.4 69.3,87.1 71.5,85.9 73.7,84.9 75.9,83.9 78.1,83.1 80.3,82.5 82.5,81.9 84.7,81.5 86.8,81.2 89,81 91.2,81 93.4,81.1 95.6,81.4 97.8,81.7 100,82.3 102.2,82.9 104.4,83.7 106.6,84.5 108.8,85.6 110.9,86.7 113.1,87.9 115.3,89.3 117.5,90.7 119.7,92.2 121.9,93.9 124.1,95.6 126.3,97.4 128.5,99.2 130.6,101.2 132.8,103.1 135,105.2 137.2,107.2 139.4,109.3 141.6,111.4 143.8,113.6 146,115.7 148.2,117.8 150.4,120 152.6,122.1 154.7,124.1 156.9,126.2 159.1,128.2 161.3,130.1 163.5,132 165.7,133.8 167.9,135.6 170.1,137.2 172.3,138.8 174.4,140.3 176.6,141.6 178.8,142.9 181,144.1 183.2,145.1 185.4,146.1 187.6,146.9 189.8,147.5 192,148.1 194.2,148.5 196.3,148.8 198.5,149 200.7,149 202.9,148.9 205.1,148.6 207.3,148.3 209.5,147.7 211.7,147.1 213.9,146.3 216.1,145.5 218.2,144.4 220.4,143.3 222.6,142.1 224.8,140.7 227,139.3 229.2,137.8 231.4,136.1 233.6,134.4 235.8,132.6 238,130.8 240.2,128.8 242.3,126.9 244.5,124.8 246.7,122.8 248.9,120.7 251.1,118.6 253.3,116.4 255.5,114.3 257.7,112.2 259.9,110 262,107.9 264.2,105.9 266.4,103.8 268.6,101.8 270.8,99.9 273,98 275.2,96.2 277.4,94.4 279.6,92.8 281.8,91.2 283.9,89.7 286.1,88.4 288.3,87.1 290.5,85.9 292.7,84.9 294.9,83.9 297.1,83.1 299.3,82.5 301.5,81.9 303.7,81.5 305.9,81.2 308,81 310.2,81 312.4,81.1 314.6,81.4 316.8,81.7 319,82.3 321.2,82.9 323.4,83.7 325.6,84.5 327.8,85.6 329.9,86.7 332.1,87.9 334.3,89.3 336.5,90.7 338.7,92.2 340.9,93.9 343.1,95.6 345.3,97.4 347.5,99.2 349.7,101.2 351.8,103.1 354,105.2 356.2,107.2 358.4,109.3 360.6,111.4 362.8,113.6 365,115.7 367.2,117.8 369.4,120 371.6,122.1 373.7,124.1 375.9,126.2 378.1,128.2 380.3,130.1 382.5,132\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <text x=\"407.5\" y=\"131.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">t (s)</text>\n    <text x=\"61.0\" y=\"11.2\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x (cm)</text>\n    <text x=\"45.0\" y=\"128.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">O</text>\n    <text x=\"46.0\" y=\"50.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">4</text>\n    <text x=\"46.0\" y=\"84.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">2</text>\n    <text x=\"46.0\" y=\"152.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">-2</text>\n    <text x=\"46.0\" y=\"186.5\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">-4</text>\n    <text x=\"127.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,2</text>\n    <text x=\"200.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,4</text>\n    <text x=\"273.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,6</text>\n    <text x=\"346.0\" y=\"130.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">0,8</text>\n    <text x=\"273.0\" y=\"31.7\" fill=\"#60A5FA\" font-size=\"11.5\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x₁</text>\n    <text x=\"145.2\" y=\"65.7\" fill=\"#F59E0B\" font-size=\"11.5\" text-anchor=\"middle\" font-style=\"italic\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">x₂</text>\n  </svg>\n  <figcaption>Đồ thị li độ – thời gian của hai vật</figcaption>\n</figure>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: $x_1 = 4\\cos\\dfrac{10\\pi}{3}t$ (cm) và $x_2 = 2\\cos\\left(\\dfrac{10\\pi}{3}t - \\dfrac{\\pi}{3}\\right)$ (cm), cùng chu kì $T = 0{,}6$ s. Tại $t = 0{,}2$ s: $x_1 = 4\\cos\\dfrac{2\\pi}{3} = -2$ cm, $x_2 = 2\\cos\\dfrac{\\pi}{3} = 1$ cm. Khoảng cách $|x_1 - x_2| = 3$ cm $= 0{,}03$ m.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3368,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 2,
+   "options": [
+    "đoạn thẳng",
+    "đường thẳng",
+    "đường hình sin",
+    "đường tròn."
+   ],
+   "question": "<p>Đồ thị li độ theo thời gian của dao động điều hòa là một</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình li độ của dao động điều hòa: $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Đây là hàm côsin theo thời gian $t$, biến thiên tuần hoàn, lên xuống đối xứng quanh vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Do đó đồ thị $x$ theo $t$ có dạng đường hình sin (đường cosin), không phải đoạn thẳng hay đường thẳng vì $x$ không tỉ lệ bậc nhất với $t$.</p><p class=\"text-base leading-relaxed my-2\">Đường tròn là quỹ đạo của hình chiếu chuyển động tròn đều lên một trục, không phải đồ thị $x$–$t$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <strong>C</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn đồ thị dao động với một đoạn thẳng; li độ biến thiên điều hòa theo $\\cos$, không tuyến tính theo thời gian.",
+    "B": "Nhầm li độ biến thiên điều hòa với hàm bậc nhất theo $t$, nên cho rằng đồ thị là đường thẳng.",
+    "D": "Lẫn đồ thị $x(t)$ với quỹ đạo của chuyển động tròn đều mà dao động điều hòa được chiếu từ đó."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3399,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "0,5$\\pi$ rad.",
+    "- 0,5$\\pi$ rad.",
+    "0,25$\\pi$ rad.",
+    "$\\pi$ rad."
+   ],
+   "question": "<p>Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của li độ x vào thời gian t. Pha ban đầu của dao động là</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><g stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.15\"><line x1=\"81.5\" y1=\"26\" x2=\"81.5\" y2=\"220\"/><line x1=\"229.0\" y1=\"26\" x2=\"229.0\" y2=\"220\"/><line x1=\"52\" y1=\"48.4\" x2=\"406\" y2=\"48.4\"/><line x1=\"52\" y1=\"197.6\" x2=\"406\" y2=\"197.6\"/></g><line x1=\"81.5\" y1=\"26\" x2=\"81.5\" y2=\"123.0\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4,3\" opacity=\"0.6\"/><line x1=\"44\" y1=\"123.0\" x2=\"420\" y2=\"123.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"420,123.0 411,119.0 411,127.0\" fill=\"currentColor\"/><line x1=\"81.5\" y1=\"228\" x2=\"81.5\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"81.5,14 77.5,23 85.5,23\" fill=\"currentColor\"/><text x=\"422.0\" y=\"116.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">t (s)</text><text x=\"89.5\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >x (cm)</text><text x=\"69.5\" y=\"137.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><line x1=\"229.0\" y1=\"119.0\" x2=\"229.0\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"229.0\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">T</text><line x1=\"77.5\" y1=\"48.4\" x2=\"85.5\" y2=\"48.4\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"74.5\" y=\"52.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">A</text><line x1=\"77.5\" y1=\"197.6\" x2=\"85.5\" y2=\"197.6\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"74.5\" y=\"201.6\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">-A</text><polyline points=\"52.0,79.1 54.2,82.0 56.4,85.0 58.6,88.1 60.8,91.2 63.1,94.4 65.3,97.7 67.5,101.1 69.7,104.4 71.9,107.9 74.1,111.3 76.3,114.8 78.5,118.3 80.8,121.8 83.0,125.3 85.2,128.9 87.4,132.4 89.6,135.8 91.8,139.3 94.0,142.7 96.3,146.1 98.5,149.4 100.7,152.6 102.9,155.8 105.1,158.9 107.3,162.0 109.5,164.9 111.7,167.8 114.0,170.6 116.2,173.2 118.4,175.8 120.6,178.2 122.8,180.5 125.0,182.7 127.2,184.7 129.4,186.6 131.6,188.4 133.9,190.0 136.1,191.5 138.3,192.8 140.5,194.0 142.7,195.0 144.9,195.8 147.1,196.5 149.4,197.0 151.6,197.4 153.8,197.6 156.0,197.6 158.2,197.5 160.4,197.2 162.6,196.7 164.8,196.1 167.0,195.3 169.3,194.3 171.5,193.2 173.7,191.9 175.9,190.5 178.1,188.9 180.3,187.2 182.5,185.4 184.8,183.4 187.0,181.2 189.2,179.0 191.4,176.6 193.6,174.1 195.8,171.5 198.0,168.7 200.2,165.9 202.4,163.0 204.7,160.0 206.9,156.9 209.1,153.7 211.3,150.5 213.5,147.2 215.7,143.8 217.9,140.4 220.2,137.0 222.4,133.5 224.6,130.0 226.8,126.5 229.0,123.0 231.2,119.5 233.4,116.0 235.6,112.5 237.8,109.0 240.1,105.6 242.3,102.2 244.5,98.8 246.7,95.5 248.9,92.3 251.1,89.1 253.3,86.0 255.6,83.0 257.8,80.1 260.0,77.3 262.2,74.5 264.4,71.9 266.6,69.4 268.8,67.0 271.0,64.8 273.3,62.6 275.5,60.6 277.7,58.8 279.9,57.1 282.1,55.5 284.3,54.1 286.5,52.8 288.7,51.7 291.0,50.7 293.2,49.9 295.4,49.3 297.6,48.8 299.8,48.5 302.0,48.4 304.2,48.4 306.4,48.6 308.6,49.0 310.9,49.5 313.1,50.2 315.3,51.0 317.5,52.0 319.7,53.2 321.9,54.5 324.1,56.0 326.3,57.6 328.6,59.4 330.8,61.3 333.0,63.3 335.2,65.5 337.4,67.8 339.6,70.2 341.8,72.8 344.1,75.4 346.3,78.2 348.5,81.1 350.7,84.0 352.9,87.1 355.1,90.2 357.3,93.4 359.5,96.6 361.8,99.9 364.0,103.3 366.2,106.7 368.4,110.2 370.6,113.6 372.8,117.1 375.0,120.7 377.2,124.2 379.4,127.7 381.7,131.2 383.9,134.7 386.1,138.1 388.3,141.6 390.5,144.9 392.7,148.3 394.9,151.6 397.1,154.8 399.4,157.9 401.6,161.0 403.8,164.0 406.0,166.9\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dạng tổng quát $x=A\\cos(\\omega t+\\varphi)$, vận tốc $v=-A\\omega\\sin(\\omega t+\\varphi)$. Pha ban đầu tìm từ trạng thái tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Trên đồ thị, tại $t=0$ vật ở gốc $x=0$ và đồ thị đang đi xuống (li độ giảm, $v\\lt 0$).</p><p class=\"text-base leading-relaxed my-2\">Từ $x(0)=A\\cos\\varphi=0$ suy ra $\\cos\\varphi=0$, tức $\\varphi=\\pm\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $v(0)=-A\\omega\\sin\\varphi\\lt 0$ suy ra $\\sin\\varphi\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\varphi=+0{,}5\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. B ứng với vật đi lên qua gốc; C và D cho $x(0)\\neq 0$ nên sai.</p>",
+   "distractorNotes": {
+    "B": "Đổi dấu chiều chuyển động: tại $x_0=0$ vật đi theo chiều âm nên $\\sin\\varphi\\gt0$, không phải $-0,5\\pi$.",
+    "C": "Nhầm $\\cos\\varphi=0$ với $\\cos\\varphi=\\frac{\\sqrt2}{2}$, lẫn vị trí cân bằng với $\\frac{A}{\\sqrt2}$.",
+    "D": "Lẫn $x_0=0$ với $x_0=-A$: $\\varphi=\\pi$ ứng với vật ở biên âm, không phải vị trí cân bằng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3647,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 3,
+   "options": [
+    "thẳng.",
+    "elip.",
+    "parabol.",
+    "hình sin."
+   ],
+   "question": "<p>Đồ thị quan hệ giữa li độ, vận tốc, gia tốc với thời gian là đường</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong dao động điều hòa, li độ, vận tốc, gia tốc đều biến đổi theo hàm sin hoặc cosin theo thời gian nên đồ thị của chúng theo thời gian đều là đường hình sin.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm với đồ thị quan hệ tuyến tính: $x$, $v$, $a$ biến thiên điều hòa theo $t$, không tỉ lệ bậc nhất.",
+    "B": "Nhầm đồ thị theo thời gian với đồ thị giữa hai đại lượng như $v$–$x$ có dạng elip.",
+    "C": "Nhầm với đồ thị bậc hai như $a$–$t$ trong chuyển động biến đổi đều: ở đây là hàm lượng giác."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684054,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "4 cm.",
+    "-2 cm.",
+    "2cm.",
+    "-4 cm."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791107159232-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Cho một chất điểm dao động điều hòa quanh vị trí cân bằng O. Li độ biến thiên theo thời gian như mô tả trong đồ thị. Biên độ dao động là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ $A$ là độ lớn của li độ cực đại, luôn dương; đọc từ đỉnh (hoặc đáy) của đồ thị $x-t$.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị đạt cực đại $+4$ cm và cực tiểu $-4$ cm nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D là giá trị âm; $-4$ cm là li độ cực tiểu, còn biên độ không có dấu âm. C (2 cm) không khớp đồ thị, không có đỉnh nào ở 2 cm (chỉ bằng nửa biên độ).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1151141,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 2,
+   "options": [
+    "vật ở vị trí có li độ cực đại.",
+    "vật đi ngược chiều dương qua vị trí có li độ - 0,5cm.",
+    "vật đi theo chiều dương qua vị trí có li độ 0,5cm.",
+    "vật đi theo chiều dương qua vị trí cân bằng."
+   ],
+   "question": "Hình vẽ bên là đồ thị biểu diễn sự phụ thuộc của li độ vào thời gian t của một vật dao động điều hòa dọc theo trục Ox. Lúc t = 0<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215757600-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ $A=1\\ \\text{cm}$, đồ thị cắt trục tung tại $x\\approx 0{,}5\\ \\text{cm}$ ở $t=0$ và đang đi lên tiếp tới cực đại.</p><p class=\"text-base leading-relaxed my-2\">Vì $x(0)=0{,}5\\ \\text{cm}\\gt 0$ và $x$ tăng nên vật đi theo chiều dương qua li độ $0{,}5\\ \\text{cm}$ (khoảng một nửa biên độ).</p><p class=\"text-base leading-relaxed my-2\">Chọn C. A sai vì $x(0)\\ne A$; B sai vì đồ thị đang đi lên; D sai vì $x(0)\\ne 0$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1151153,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "5π(cm/s).",
+    "10π(cm/s).",
+    "5(cm/s).",
+    "2,5π(cm/s)."
+   ],
+   "question": "Một vật dao động điều hòa có đồ thị (x-t) như hình bên. Tốc độ của vật khi qua vị trí cân bằng là<br>Tài liệu được chia sẻ bởi Website VnTeach.Com<br>https://www.vnteach.com<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215764083-hinh-26.png\" alt=\"Hình 26\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ khi qua vị trí cân bằng là tốc độ cực đại $v_{\\max}=\\omega A$ với $\\omega=\\dfrac{2\\pi}{T}$; cần $A$ và $T$ từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: $x=+10$ cm ở $t=0$ và $t=4$ s (hai đỉnh liên tiếp), $x=-10$ cm ở $t=2$ s nên $A=10$ cm, $T=4$ s, $\\omega=\\dfrac{2\\pi}{4}=\\dfrac\\pi2$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$v_{\\max}=\\omega A=\\dfrac\\pi2\\cdot10$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$v_{\\max}=5\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $10\\pi$ cm/s ứng với $\\omega=\\pi$ rad/s, tức lấy $T=2$ s (mốc tới đáy, chỉ là $\\dfrac T2$); $5$ cm/s bằng $\\dfrac{\\omega A}{\\pi}$, thiếu thừa số $\\pi$ của $\\omega$; $2{,}5\\pi$ cm/s chỉ bằng một nửa kết quả (ứng với $\\omega=\\dfrac\\pi4$, $T=8$ s), không khớp đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1151450,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 1,
+   "options": [
+    "cơ năng bằng thế năng.",
+    "cơ năng bằng động năng.",
+    "động năng cực tiểu.",
+    "thế năng cực đại."
+   ],
+   "question": "Cho một chất điểm dao động điều hòa quanh vị trí cân bằng O. Li độ biến thiên theo thời gian như mô tả trong đồ thị hình dưới. Tại thời điểm t = 1 (s)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215785034-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: tại $t=0$, $x=40\\ \\text{cm}$ (biên dương); $x=0$ lần đầu tại $t=1\\ \\text{s}$, rồi tới biên âm tại $t=2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=1\\ \\text{s}$ vật ở vị trí cân bằng: $W_t=\\dfrac{1}{2}kx^2=0$ (cực tiểu) và $W_d$ cực đại, bằng cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B. A, D sai vì thế năng bằng 0; C sai vì động năng cực đại.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1151459,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 1,
+   "options": [
+    "4 cm;  $−\\frac{\\pi }{2} rad.$",
+    "4 cm;  $\\frac{\\pi }{2} rad.$",
+    "8 cm;  $\\frac{\\pi }{2} rad.$",
+    "8 cm;  $−\\frac{\\pi }{2} rad.$"
+   ],
+   "question": "Cho một chất điểm dao động điều hòa, sự phụ thuộc của li độ vào thời gian được biểu diễn trên đồ thị như hình vẽ. Biên độ và pha ban đầu của dao động lần lượt là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215785795-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ đọc ở đỉnh đồ thị; pha ban đầu tìm từ li độ và chiều chuyển động tại $t=0$ với $x=A\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: đỉnh trên của $x$ là $4$ cm nên $A=4$ cm. Tại $t=0$ có $x=0$ và đồ thị đi xuống: $\\cos\\varphi=0$ và $v=-\\omega A\\sin\\varphi\\lt 0$, tức $\\sin\\varphi\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\varphi=\\dfrac\\pi2$ rad.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $8$ cm là khoảng cách giữa hai mức $+4$ cm và $-4$ cm (bằng $2A$, chiều dài quỹ đạo) chứ không phải biên độ; các phương án có $\\varphi=-\\dfrac\\pi2$ ứng với $x=A\\sin\\omega t$ đi lên lúc $t=0$, ngược với đồ thị đi xuống.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152860,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 1,
+   "options": [
+    "Hai dao động cùng pha",
+    "Dao động 1 sớm pha hơn dao động 2",
+    "Dao động 1 trễ pha hơn dao động 2",
+    "Hai dao động vuông pha."
+   ],
+   "question": "Có hai dao động cùng phương, cùng tần số được mô tả trong đồ thị sau. Dựa vào đồ thị có thể kết luận<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215820934-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng chu kì (khoảng cách giữa hai đỉnh liên tiếp của mỗi đường bằng nhau).</p><p class=\"text-base leading-relaxed my-2\">Hai đường cắt nhau tại những điểm nằm ngoài trục thời gian (khoảng $x\\approx 2$ cm) nên chúng không cùng pha; nếu cùng pha thì chỉ cắt nhau khi cùng qua $x=0$.</p><p class=\"text-base leading-relaxed my-2\">Đỉnh, đáy và điểm qua vị trí cân bằng của dao động (1) (đường xanh) đều đến sớm hơn của dao động (2) (đường đỏ) một khoảng nhỏ, nhỏ hơn nhiều so với $\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Dao động (1) sớm pha hơn dao động (2) một góc nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B. A sai vì không cùng pha; D sai vì vuông pha thì đỉnh của đường này trùng chỗ qua vị trí cân bằng của đường kia; C nói ngược chiều lệch pha.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152868,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Đồ thị dao động điều hòa của một vật được mô tả như hình như hình 4.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215822138-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "(NB) Dao động điều hòa là dao động trong đó li độ của vật là một hàm cosin (hay sin) của thời gian.",
+     "answer": true
+    },
+    {
+     "text": "(NB) Phương trình li độ của dao động điều hòa có dạng : x = A cos (ωt +φ)",
+     "answer": true
+    },
+    {
+     "text": "(TH) Quãng đường vật đi được trong nữa chu kì là 8 cm",
+     "answer": true
+    },
+    {
+     "text": "(VD) Tại thời điểm  $t=\\frac{5}{12}s$ , tốc độ của vật có là 16π m/s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đây là định nghĩa dao động điều hoà.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phương trình li độ có dạng $x=A\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ đồ thị $A=4$ cm; vật qua $x=0$ tại $t=\\dfrac{5}{12}$ s và $\\dfrac{11}{12}$ s nên $\\dfrac{T}{2}=\\dfrac{1}{2}$ s, $T=1$ s. Quãng đường nửa chu kì là $2A=8$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\omega=\\dfrac{2\\pi}{T}=2\\pi$ rad/s; tại $t=\\dfrac{5}{12}$ s vật qua vị trí cân bằng nên $v=v_{max}=A\\omega=8\\pi$ cm/s, không phải $16\\pi$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153501,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "25 (Hz).",
+    "50 (Hz).",
+    "33 (Hz).",
+    "42 (Hz)."
+   ],
+   "question": "Hình vẽ bên là đồ thị biểu diễn sự phụ thuộc của thế năng đàn hồi Wt của một con lắc lò xo vào thời gian t. Tần số dao động của con lắc bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215832069-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng đàn hồi $W_t=\\dfrac{1}{2}kx^2$ tỉ lệ $x^2$ nên dao động với chu kì bằng nửa chu kì dao động của vật: $T_W=\\dfrac{T}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình: $W_t$ cực đại tại $t=5\\ \\text{ms}$ và cực tiểu tại $t=15\\ \\text{ms}$; từ cực đại đến cực tiểu là nửa chu kì của $W_t$, nên $\\dfrac{T_W}{2}=10\\ \\text{ms}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T_W=20\\ \\text{ms}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T=2T_W=40\\ \\text{ms}=0{,}04\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{1}{T}=\\dfrac{1}{0{,}04}=25\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 50 Hz: là $\\dfrac{1}{T_W}$, tức tần số biến thiên của thế năng, không phải tần số dao động. Không đúng vì 33 Hz và 42 Hz: ứng với $T\\approx30\\ \\text{ms}$ và $\\approx24\\ \\text{ms}$, không khớp mốc $5$ và $15\\ \\text{ms}$ trên hình.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153504,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 2,
+   "options": [
+    "$\\frac{\\pi }{3}(rad)$ .",
+    "$\\frac{\\pi }{6}(rad)$ .",
+    "$\\frac{\\pi }{4}(rad)$ .",
+    "$\\frac{\\pi }{2}(rad)$ ."
+   ],
+   "question": "Hai dao động điều hòa cùng tần số được biểu diễn bởi đồ thị li độ - thời gian như hình vẽ. Độ lệch pha của hai dao động bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215832614-hinh-2.webp\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng tần số: độ lệch pha $\\Delta\\varphi=2\\pi\\dfrac{\\Delta t}{T}$, với $\\Delta t$ là độ lệch thời gian giữa hai lần chúng cùng qua một vị trí theo cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình (mỗi ô ngang là $2{,}5\\ \\text{s}$): đường biên độ lớn qua $x=0$ theo chiều đi xuống tại $t=2{,}5\\ \\text{s}$, đường biên độ nhỏ tại $t=5\\ \\text{s}$, nên $\\Delta t=2{,}5\\ \\text{s}$; chu kì $T=20\\ \\text{s}$ (hai đáy liên tiếp của đường lớn ở $7{,}5\\ \\text{s}$ và $27{,}5\\ \\text{s}$).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi=2\\pi\\cdot\\dfrac{2{,}5}{20}=\\dfrac{\\pi}{4}\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{\\pi}{2}$: ứng với $\\Delta t=5\\ \\text{s}$, tức lấy thời điểm cắt trục $5\\ \\text{s}$ của đường nhỏ mà quên trừ $2{,}5\\ \\text{s}$ của đường lớn. Không đúng vì $\\dfrac{\\pi}{3}$ và $\\dfrac{\\pi}{6}$: ứng $\\Delta t\\approx3{,}3\\ \\text{s}$ và $\\approx1{,}7\\ \\text{s}$, không trùng hiệu hai mốc trên hình.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153509,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 3,
+   "options": [
+    "20 (cm/s).",
+    "10 (cm/s).",
+    "20π (cm/s).",
+    "10π (cm/s)."
+   ],
+   "question": "Một vật dao động điều hòa có đồ thị li độ phụ thuộc thời gian như hình bên. Vận tốc cực đại của vật trong quá trình dao động là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215832845-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc cực đại $v_{max}=\\omega A$, nên cần $A$ và $\\omega=\\dfrac{2\\pi}{T}$ từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình: biên độ $A=2\\ \\text{cm}$; vật qua $x=0$ tại $t=0{,}2\\ \\text{s}$, $0{,}4\\ \\text{s}$, $0{,}6\\ \\text{s}$ nên hai lần liên tiếp cách nhau $0{,}2\\ \\text{s}$ là nửa chu kì, $T=0{,}4\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{0{,}4}=5\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{max}=\\omega A=5\\pi\\cdot2=10\\pi\\ \\text{cm/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $20\\pi$ cm/s: ứng $\\omega=10\\pi$, tức lấy $0{,}2\\ \\text{s}$ làm chu kì ($10\\pi\\cdot2=20\\pi$). Sai vì 10 cm/s: là $\\omega A$ với $\\omega=5$, thiếu hệ số $\\pi$. Không đúng vì 20 cm/s: ứng $\\omega=10\\ \\text{rad/s}$, không khớp $T=0{,}4\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153514,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 1,
+   "options": [
+    "φ = π (rad).",
+    "φ = 0,5π (rad).",
+    "φ = – 0,5π (rad).",
+    "φ = 0 (rad)."
+   ],
+   "question": "Dựa vào đồ thị li độ - thời gian của một vật dao động điều hoà ở hình vẽ, pha ban đầu của dao động là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215834498-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $x=A\\cos(\\omega t+\\varphi)$ và $v=-\\omega A\\sin(\\omega t+\\varphi)$: $\\varphi$ được xác định từ li độ và chiều chuyển động tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình: tại $t=0$ đồ thị ở $x=0$ rồi đi xuống (li độ giảm), nên $v\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">$x(0)=0$ nên $\\cos\\varphi=0$, tức $\\varphi=\\pm\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$v(0)=-\\omega A\\sin\\varphi\\lt0$ nên $\\sin\\varphi\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\varphi=\\dfrac{\\pi}{2}=0{,}5\\pi\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-0{,}5\\pi$: cũng có $x(0)=0$ nhưng vật đi lên ($v\\gt0$), đó là đồ thị bắt đầu bằng đoạn đi lên. Không đúng vì $\\varphi=\\pi$ và $\\varphi=0$: cho $x(0)=-A$ và $x(0)=A$ (biên), không phải $x(0)=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153518,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Một con lắc đơn gồm vật nhỏ treo vào sợi dây có chiều dài l và dao động điều hoà tại nơi có gia tốc trọng trường 9,81 $m/s^2$. Đồ thị li độ – thời gian của vật được cho như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215837274-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Chu kì của dao động của con lắc đơn là 6 (s).",
+     "answer": false
+    },
+    {
+     "text": "Chiều dài dây treo của con lắc đơn l ≈ 3,98 (m).",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm t = 2 (s), vận tốc của vật có giá trị v = π (cm/s).",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm t = 5 (s), gia tốc của vật có giá trị a ≈ 4,93 ($cm/s^2$).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị: $A=2$ cm; vật qua $x=0$ tại $t=0$ rồi tại $t=4$ s (cùng chiều), nên $T=4$ s, $\\omega=\\dfrac{\\pi}{2}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $T=4$ s, không phải 6 s.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=2\\pi\\sqrt{\\dfrac{\\ell}{g}}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\ell=\\dfrac{gT^2}{4\\pi^2}=\\dfrac{9,81\\cdot16}{4\\pi^2}\\approx3,98$ m.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tại $t=2$ s vật qua $x=0$ theo chiều âm: $v=-A\\omega=-\\pi$ cm/s, nên $v=+\\pi$ cm/s sai dấu.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $t=5$ s vật ở biên dương: $a=-\\omega^2A=-\\dfrac{\\pi^2}{4}\\cdot2\\approx-4,93$ cm/s$^2$ (âm), không phải $+4,93$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153668,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "ngược pha.",
+    "cùng pha.",
+    "lệch pha 2π.",
+    "lệch pha π/2."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215844638-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Đồ thị biễu diễn hai dao động điều hòa như hình vẽ. Hai dao động này",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch pha của hai dao động cùng chu kì đọc bằng cách so trạng thái của chúng tại cùng một thời điểm, ví dụ $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình: đồ thị (1) tại $t=0$ ở biên dương $+A$; đồ thị (2) tại $t=0$ ở biên âm $-A$, và hai đường luôn đối xứng nhau qua trục $t$, cắt trục cùng lúc nhưng theo hai chiều ngược nhau.</p><p class=\"text-base leading-relaxed my-2\">Hai dao động ở hai biên đối nhau tại mọi thời điểm cắt trục thì lệch pha $\\pi$, tức ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Sai vì cùng pha: cùng pha thì hai đồ thị phải đạt biên cùng phía cùng lúc. Sai vì lệch pha $2\\pi$: lệch $2\\pi$ tương đương cùng pha, hai đồ thị chồng lên nhau. Không đúng vì lệch $\\dfrac{\\pi}{2}$: khi đó một đồ thị ở biên thì đồ thị kia phải ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153675,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": "4",
+   "question": "Hình dưới đây là đồ thị toạ độ theo thời gian của một vật dao động do một nhóm học sinh vẽ được bằng phần mềm phân tích video.<br>Trong khoảng thời gian từ lúc t = 6 s đến lúc t = 15 s, vật thực hiện được gần đúng bao nhiêu dao động toàn phần? (làm tròn kết quả đến chữ số hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215845683-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: các đỉnh liên tiếp tại $t\\approx6,05;\\,8,35;\\,10,6;\\,12,9;\\,15,2$ s nên $T\\approx2,3$ s.</p><p class=\"text-base leading-relaxed my-2\">Số dao động toàn phần từ $t=6$ s đến $t=15$ s: $n=\\dfrac{\\Delta t}{T}=\\dfrac{9}{2,3}\\approx3,9$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Gần đúng 4 dao động toàn phần.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1154029,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của li độ x vào thời gian t.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215854323-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Biên độ dao động của vật là 4 cm",
+     "answer": true
+    },
+    {
+     "text": "Tại t =1s  thì  $v=2\\pi (cm/s)$",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động là 4 s",
+     "answer": true
+    },
+    {
+     "text": "Phương trình dao động của vật có dạng  $x=4cos(\\frac{\\pi }{2}t)$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị: $A=4$ cm; $x(0)=-4$ cm, qua $x=0$ tại $t=1$ s theo chiều dương, đạt $+4$ cm tại $t=2$ s nên $T=4$ s và $\\omega=\\dfrac{\\pi}{2}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại $t=1$ s vật ở vị trí cân bằng: $v=A\\omega=4\\cdot\\dfrac{\\pi}{2}=2\\pi$ cm/s (chiều dương).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $T=4$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $x=4\\cos(\\dfrac{\\pi}{2}t)$ cho $x(0)=4$ cm, nhưng đồ thị có $x(0)=-4$ cm; phương trình đúng là $x=4\\cos(\\dfrac{\\pi}{2}t+\\pi)$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1154332,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Một vật dao động điều hòa trên trục Ox có đồ thị li độ phụ thuộc thời gian như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215859823-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tốc độ cực đại của vật là  $\\frac{10}{3}\\pi$  m/s.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ của vật là -5 cm.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình dao động của vật là  $x=5cos\\left(\\frac{10}{3}\\pi t+\\frac{\\pi }{6}\\right)\\left(cm\\right)$ .",
+     "answer": true
+    },
+    {
+     "text": "Nửa chu kì dao động của vật có giá trị là 0,3 s.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ $A = 5$ cm; x cắt trục Ox tại $t = 0,1$ s (đang đi xuống) và $t = 0,4$ s (đang đi lên), hai lần liên tiếp qua vị trí cân bằng cách nhau nửa chu kì.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{T}{2} = 0,4 - 0,1 = 0,3$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T = 0,6$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\omega = \\dfrac{2\\pi}{T} = \\dfrac{10\\pi}{3}$ rad/s</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $v_{max} = \\omega A = \\dfrac{10\\pi}{3}\\cdot 5 = \\dfrac{50\\pi}{3}$ cm/s $\\approx 0,52$ m/s, không phải $\\dfrac{10\\pi}{3}$ m/s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biên độ luôn dương, $A = 5$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A = 5$ cm, $\\omega = \\dfrac{10\\pi}{3}$ rad/s. Tại $t = 0,1$ s pha là $\\dfrac{10\\pi}{3}\\cdot 0,1 + \\dfrac{\\pi}{6} = \\dfrac{\\pi}{2}$ nên $x = 0$ và đang giảm, khớp đồ thị; tại $t = 0$ có $x = 5\\cos\\dfrac{\\pi}{6} \\approx 4,3$ cm đang giảm, cũng khớp.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nửa chu kì là $0,3$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1155439,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Cho đồ thị li độ theo thời gian của một vật dao động dọc theo trục Ox như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215887084-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong 1 giây đều tiên vật đang chuyển động nhanh dần.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc của vật được tính bằng biểu thức  $\\omega =\\frac{2\\pi }{T}$ , với T là chu kì của vật.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì của dao động là 4s.",
+     "answer": true
+    },
+    {
+     "text": "Khi vật đi qua ví trí cân bằng tốc độ của vật đạt giá trị cực đại và có giá trị bằng  $10\\pi$  cm/s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $A = 10$ cm; $x = 10$ cm tại $t = 0$ (biên dương), qua vị trí cân bằng tại $t = 1$ s, tới biên âm tại $t = 2$ s. Vậy $\\dfrac{T}{2} = 2$ s, $T = 4$ s, $\\omega = \\dfrac{\\pi}{2}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Trong 1 s đầu vật đi từ biên về vị trí cân bằng nên tốc độ tăng dần, chuyển động nhanh dần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\omega = \\dfrac{2\\pi}{T}$ là hệ thức giữa tần số góc và chu kì.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $T = 4$ s đọc trực tiếp từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v_{max} = \\omega A = \\dfrac{\\pi}{2}\\cdot 10 = 5\\pi$ cm/s, không phải $10\\pi$ cm/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1155703,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Một chất điểm thực hiện dao động điều hòa có đồ thị được biểu diễn như hình bên. Em hãy nhận định đúng, sai các ý sau:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215891800-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đồ thị dao động điều hòa của chất điểm là một hình sin.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ dao động của chất điểm là  $10 cm$ .",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động của chất điểm là  $0,3 s$ .",
+     "answer": false
+    },
+    {
+     "text": "Tần số góc của dao động là  $\\frac{10\\pi }{3} rad/s$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1157365,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 0,
+   "options": [
+    "A = 4 cm.",
+    "A = - 4 cm.",
+    "A = 52 cm.",
+    "A = 366 cm."
+   ],
+   "question": "Một vật dao động điều hòa trên trục Ox có đồ thị như hình vẽ.<br>Biên độ của vật là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215936925-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ là li độ cực đại (giá trị lớn nhất của $|x|$). Trên đồ thị, đường li độ chạm đường nét đứt $x = -4$ cm ở đáy và $+4$ cm ở đỉnh nên $A = 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. B sai vì biên độ không âm. C, D sai vì $52$ và $366$ là các mốc thời gian (ms) chứ không phải li độ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1158861,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Hình dưới đây thể hiện đồ thị li độ - thời gian của một vật dao động điều hòa,<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215975747-hinh-30.png\" alt=\"Hình 30\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "li độ của vật tại thời điểm t = 2 s là x = -10 cm.",
+     "answer": true
+    },
+    {
+     "text": "chu kì dao động của vật bằng 2 s.",
+     "answer": false
+    },
+    {
+     "text": "độ dịch chuyển của vật kể từ thời điểm t = 0 đến thời điểm t = 1 s là 10 cm.",
+     "answer": false
+    },
+    {
+     "text": "gia tốc lớn nhất của vật bằng 24,67 $cm/s^2$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $A = 10$ cm; $x = 10$ cm tại $t = 0$, $x = 0$ tại $t = 1$ s, $x = -10$ cm tại $t = 2$ s, $x = 0$ tại $t = 3$ s, $x = 10$ cm tại $t = 4$ s. Vậy $T = 4$ s, $\\omega = \\dfrac{\\pi}{2}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t = 2$ s vật ở biên âm, $x = -10$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chu kì $T = 4$ s, không phải $2$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Độ dịch chuyển có hướng: $\\Delta x = x(1) - x(0) = 0 - 10 = -10$ cm (độ lớn $10$ cm nhưng có dấu âm), không phải $+10$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $a_{max} = \\omega^2 A = \\left(\\dfrac{\\pi}{2}\\right)^2\\cdot 10 \\approx 24,67$ cm/s$^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1158862,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Hình dưới đây thể hiện đồ thị vận tốc - thời gian của một vật dao động điều hòa,<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215975941-hinh-31.png\" alt=\"Hình 31\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "tại thời điểm t = 0,3 s, vật đang ở vị trí biên.",
+     "answer": true
+    },
+    {
+     "text": "tại thời điểm t = 0,6 s, vật đang ở vị trí cân bằng.",
+     "answer": true
+    },
+    {
+     "text": "vận tốc và li độ của vật dao động điều hòa có cùng chu kì T.",
+     "answer": true
+    },
+    {
+     "text": "tần số biến đổi điều hòa của vận tốc là 1,2 Hz.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $v$–$t$: $v_{max} = 0,4$ m/s tại $t = 0$; $v = 0$ tại $t = 0,3$ s; $v = -0,4$ m/s tại $t = 0,6$ s; $v = 0$ tại $t = 0,9$ s; trở lại cực đại tại $t = 1,2$ s. Vậy $T = 1,2$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t = 0,3$ s, $v = 0$ nên vật ở vị trí biên.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại $t = 0,6$ s, $|v|$ cực đại nên vật qua vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v$ và $x$ đều là hàm điều hòa cùng tần số nên cùng chu kì $T$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $f = \\dfrac{1}{T} = \\dfrac{1}{1,2} \\approx 0,83$ Hz, không phải $1,2$ Hz ($1,2$ là chu kì, đơn vị giây).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1159270,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": 3,
+   "options": [
+    "1,5 Hz",
+    "0,5 Hz",
+    "0,75 Hz",
+    "1,0 Hz."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215981068-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một vật dao động điều hòa trên trục Ox. Hình bên là đồ thị biểu diễn sự phụ thuộc của vận tốc v vào thời gian t. Tần số của dao động là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $v(t)$ lặp lại sau mỗi chu kì; nếu $v$ bắt đầu từ $0$ và đang tăng thì đạt cực đại sau $\\dfrac{T}{4}$, về $0$ sau $\\dfrac{T}{2}$ và đạt cực tiểu sau $\\dfrac{3T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc hình: $v=0$ tại $t=0$ rồi đi lên; cực tiểu nằm ở $t=0{,}75\\ \\text{s}$ (ba vạch lưới cách đều nhau theo thời gian: đỉnh, điểm cắt trục, đáy), nên $\\dfrac{3T}{4}=0{,}75\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T=1\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$f=\\dfrac{1}{T}=1{,}0\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,75 Hz: lấy thẳng số $0{,}75$ trên hình làm tần số, trong khi đó là thời gian (đơn vị s) ứng $\\dfrac{3T}{4}$. Không đúng vì 1,5 Hz và 0,5 Hz: ứng $T=\\dfrac{2}{3}\\ \\text{s}$ và $T=2\\ \\text{s}$, khi đó $\\dfrac{3T}{4}$ bằng $0{,}5\\ \\text{s}$ và $1{,}5\\ \\text{s}$, khác $0{,}75\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1159275,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": "3,14",
+   "question": "Đồ thị li độ - thời gian của một vật dao động được mô tả như hình vẽ. Tốc độ cực đại mà vật đạt được là bao nhiêu m/s? Kết quả làm tròn đến 2 chữ số sau dấu phẩy thập phân.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215982306-hinh-13.webp\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: biên độ $A = 0,2$ m; $x = 0$ tại $t = 0$, cực đại tại $t = 0,1$ s nên $\\dfrac{T}{4} = 0,1$ s, $T = 0,4$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\omega = \\dfrac{2\\pi}{T} = \\dfrac{2\\pi}{0,4} = 5\\pi$ rad/s</p><p class=\"text-base leading-relaxed my-2\">Tốc độ cực đại: $v_{max} = \\omega A = 5\\pi\\cdot 0,2 = \\pi \\approx 3,14$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3,14$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1159930,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "question": "Hình 3.4 là đồ thị li độ - thời gian của một vật dao động điều hòa. Từ đồ thị:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216000393-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm t= 0 vật có li độ x = 40cm.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động là T = 3s",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm t = 1s vật đi qua vị trí cân bằng.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ dao động là 40cm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $x = 40$ cm tại $t = 0$ (biên dương), $x = 0$ tại $t = 1$ s, $x = -40$ cm tại $t = 2$ s, $x = 0$ tại $t = 3$ s. Vậy $T = 4$ s, $A = 40$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t = 0$, $x = 40$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ biên dương đến VTCB mất $\\dfrac{T}{4} = 1$ s nên $T = 4$ s, không phải $3$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tại $t = 1$ s đồ thị cắt trục hoành, vật qua vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Biên độ $A = 40$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1161661,
+  "chu_de": "Đọc đồ thị li độ – thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Đọc đồ thị li độ – thời gian",
+   "answer": "0,02",
+   "question": "Cho đồ thị của một dao động điều hòa như hình vẽ. Xác li độ dao động của vật tại thời điểm ban đầu t=0? (li độ của vật tính theo đơn vị mét)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216050903-hinh-31.jpg\" alt=\"Hình 31\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: biên độ $A=4$ cm, hai đỉnh liên tiếp cách nhau một chu kì. Đỉnh thứ hai ở $t=7$ s, li độ lúc $t=0$ là $x_0=2$ cm và tăng dần tới đỉnh đầu tiên.</p><p class=\"text-base leading-relaxed my-2\">Với $x_0=A\\cos\\varphi=2$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\cos\\varphi=\\frac{1}{2}$, vật đang đi lên nên $\\varphi=\\frac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Đỉnh đầu tiên ở $t_1=\\frac{\\varphi}{\\omega}=\\frac{T}{6}$, đỉnh thứ hai ở $t_1+T=\\frac{7T}{6}=7$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T=6$ s, đỉnh đầu tiên ở $t=1$ s, khớp với hình.</p><p class=\"text-base leading-relaxed my-2\">Li độ ban đầu là $x_0=2$ cm $=0{,}02$ m.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
