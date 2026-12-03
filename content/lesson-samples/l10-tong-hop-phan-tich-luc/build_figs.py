@@ -134,7 +134,6 @@ b += arc(ox, oy, 36, 90 - half, 90 + half, "currentColor") + text(ox + 6, oy - 4
 fig4 = wrap("0 0 440 322", "Đèn treo bằng hai dây: hai lực căng T1, T2 có hợp lực F12 cân bằng với trọng lực P",
             b, "Hình 4. Đèn đứng yên: hợp lực <em>F</em><sub>12</sub> của hai lực căng <em>T</em><sub>1</sub>, <em>T</em><sub>2</sub> cân bằng với trọng lực <em>P</em>; α là góc giữa hai dây.")
 
-fig4 = fig4.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-tonghopluc-03"', 1)
 
 def _chips(name, cls, angles, checked):
     row = f'<div class="tl-sim__row"><b>{name}</b>'
