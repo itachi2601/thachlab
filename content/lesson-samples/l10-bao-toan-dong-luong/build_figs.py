@@ -124,7 +124,6 @@ b += text(xb + 24, 150, "Bình", "currentColor", 15, "start")
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
             "An đang trượt tới trên mặt băng, Bình đứng yên phía trước; sau cú ôm hai bạn cùng lướt đi", b,
             "Hình 1. Trước cú ôm: An trượt tới, Bình đứng yên. Sau cú ôm hai bạn cùng lướt — nhanh bao nhiêu?")
-fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-baotoandl-04"', 1)
 
 # ---------------- Hình 2: ray đệm khí, va chạm mềm (vẽ theo lần đo 1) ----------------
 CUR["fig"] = 2
