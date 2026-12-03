@@ -7,6 +7,7 @@ import QuestionCard from "@/components/exams/QuestionCard";
 import { emptyResponses, isAnswered, QUESTION_TYPE_LABELS } from "@/features/exams/types";
 import type { ExamQuestionPublic, QuestionResponse } from "@/features/exams/types";
 import { getSupabase } from "@/services/supabase";
+import { chumListProps } from "@/features/exams/cau-chum";
 
 /**
  * /thi/?ma=XXXX — làm đề bằng mã, KHÔNG cần tài khoản. Mỗi lượt em nhập họ tên + MSSV + lớp; server xáo câu và
@@ -216,7 +217,7 @@ function GuestExam() {
             return (
               <div key={i}>
                 {head && <h2 className="mb-2 mt-4 text-sm font-semibold uppercase tracking-wide text-muted">{head}</h2>}
-                <QuestionCard index={i + 1} question={q} response={run.responses[i]} onChange={(r) => answer(i, r)} />
+                <QuestionCard index={i + 1} question={q} response={run.responses[i]} onChange={(r) => answer(i, r)} {...chumListProps(run.questions, i)} />
               </div>
             );
           })}

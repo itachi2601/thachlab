@@ -9,6 +9,7 @@ import {
 } from "@/features/exams/types";
 import { derivePracticeStatus } from "@/features/progress/types";
 import QuestionCard from "@/components/exams/QuestionCard";
+import { chumListProps } from "@/features/exams/cau-chum";
 
 /**
  * Màn hình sau khi nộp phiên luyện tập (điểm + xem lại từng câu) — tách khỏi
@@ -120,7 +121,7 @@ export default function PracticeDoneView({
                   )}
                 </div>
               )}
-              <QuestionCard index={i + 1} question={q} response={responses[i]} review />
+              <QuestionCard index={i + 1} question={q} response={responses[i]} review {...chumListProps(questions, i)} />
             </li>
           );
         })}

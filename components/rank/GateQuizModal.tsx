@@ -23,11 +23,12 @@ type Phase = "loading" | "error" | "intro" | "running" | "result";
 
 /** QuestionCard cần đủ shape ExamQuestion; ở chế độ làm bài nó không đọc `answer`/`explanation`, nên điền giá trị rỗng. */
 function toExamQuestion(q: GateQuestion): ExamQuestion {
-  if (q.type === "multiple_choice") return { type: "multiple_choice", question: q.question, options: q.options, answer: -1, explanation: "" };
+  const dan = q.dan || undefined;
+  if (q.type === "multiple_choice") return { type: "multiple_choice", question: q.question, dan, options: q.options, answer: -1, explanation: "" };
   if (q.type === "true_false") {
-    return { type: "true_false", question: q.question, statements: q.statements.map((s) => ({ text: s.text, answer: false })), explanation: "" };
+    return { type: "true_false", question: q.question, dan, statements: q.statements.map((s) => ({ text: s.text, answer: false })), explanation: "" };
   }
-  return { type: "short_answer", question: q.question, answer: "", explanation: "" };
+  return { type: "short_answer", question: q.question, dan, answer: "", explanation: "" };
 }
 
 /**

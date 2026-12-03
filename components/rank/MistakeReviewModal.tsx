@@ -49,6 +49,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
             return {
               type: "multiple_choice",
               question: q.question,
+              dan: q.dan,
               options: q.options || [],
               answer: 0,
               explanation: "",
@@ -58,6 +59,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
             return {
               type: "true_false",
               question: q.question,
+              dan: q.dan,
               statements: (q.statements || []).map((s) => ({ text: s.text, answer: true })),
               explanation: "",
             };
@@ -65,6 +67,7 @@ export default function MistakeReviewModal({ onClose, onFinished }: MistakeRevie
           return {
             type: "short_answer",
             question: q.question,
+            dan: q.dan,
             answer: "",
             explanation: "",
           };

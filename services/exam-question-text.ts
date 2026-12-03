@@ -38,7 +38,7 @@ function plainForAi(html: string): string {
 
 /** Gộp nội dung một câu thành văn bản gọn để gửi AI phân loại (không kèm HTML/ảnh). */
 export function questionTextForAi(q: ExamQuestion): string {
-  const parts = [plainForAi(q.question)];
+  const parts = q.dan ? [`Thông tin chung: ${plainForAi(q.dan)}`, plainForAi(q.question)] : [plainForAi(q.question)];
   if (q.type === "multiple_choice") {
     parts.push(q.options.map((o, j) => `${LETTERS[j]}. ${plainForAi(o)}${j === q.answer ? " (đáp án đúng)" : ""}`).join("\n"));
   } else if (q.type === "true_false") {
