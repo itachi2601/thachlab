@@ -111,7 +111,7 @@ x1, y1, x2, y2 = c.arrows["duoi"]; ERR += [] if x2 > x1 else ["f1: mũi dưới 
 x1, y1, x2, y2 = c.arrows["tren"]; ERR += [] if x2 < x1 else ["f1: mũi trên sai chiều"]
 fig1 = c.svg("Sân băng hình bầu dục, đường trượt một vòng sát rào, xuất phát và dừng ở cùng cửa vào",
              "Hình 1. Trượt một vòng sát rào chắn: chỗ xuất phát và chỗ dừng là cùng một điểm (cửa vào).",
-             exp="tn-l10-dd-qd-03")
+             )
 ERR += c.check()
 
 # ---------------- Hình 2: xe điều khiển trên trục Ox: 20 -> 80 -> 50 cm
@@ -150,7 +150,7 @@ ERR += [] if abs((xb - xa) / K - (x2 - x1)) < 1e-9 else ["f2: độ dài d sai t
 ERR += [] if abs((c.arrows["toi"][2] - c.arrows["toi"][0]) / K - 60) < 1e-9 and abs((c.arrows["lui"][0] - c.arrows["lui"][2]) / K - 30) < 1e-9 else ["f2: đoạn cam sai"]
 fig2 = c.svg("Trục Ox dọc thước: xe đi từ 20 cm tới 80 cm rồi lùi về 50 cm; mũi tên xanh lá d nối 20 cm tới 50 cm",
              "Hình 2. Đường cam: xe đi tới rồi lùi, tổng $90\\ \\text{cm}$. Mũi tên xanh lá: độ dịch chuyển chỉ nối điểm đầu với điểm cuối.",
-             exp="tn-l10-dd-qd-02")
+             )
 ERR += c.check()
 
 # ---------------- Hình 3: nhà -> ngã tư (1,2 km Đông) -> trường (0,5 km Bắc). KHÔNG ghi độ lớn d (đề hỏi)
