@@ -1,0 +1,768 @@
+[
+ {
+  "id": 5900,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 3,
+   "options": [
+    "$2f_1.$",
+    "$\\frac{f_1}{2}.$",
+    "$f_1.$",
+    "$4f_1.$"
+   ],
+   "question": "<p>Một con lắc lò xo dao động điều hòa với tần số $2f_1$. Động năng của con lắc biến thiên tuần hoàn theo thời gian với tần số $f_2$ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng biến thiên tuần hoàn với tần số gấp đôi tần số dao động của vật (vì $W_d\\sim\\sin^2$).</p><p class=\"text-base leading-relaxed my-2\">Vật dao động với tần số $2f_1$ nên $f_2=2\\cdot2f_1=4f_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2f_1$) là tần số của chính con lắc, chưa nhân thêm 2; B ($\\dfrac{f_1}{2}$) và C ($f_1$) nhỏ hơn tần số dao động, còn động năng phải biến thiên nhanh hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn tần số động năng với tần số dao động: quên động năng biến thiên gấp đôi tần số dao động.",
+    "B": "Chia đôi thay vì nhân đôi: nhầm chiều của quan hệ giữa $f_2$ và tần số dao động.",
+    "C": "Chỉ nhân đôi $f_1$ mà quên rằng tần số dao động đã là $2f_1$, cần nhân đôi lần nữa."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5902,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 0,
+   "options": [
+    "$\\frac{5}{9}W.$",
+    "$\\frac{4}{9}W.$",
+    "$\\frac{2}{9}W.$",
+    "$\\frac{7}{9}W.$"
+   ],
+   "question": "<p>Một vật dao động điều hòa với biên độ $A$ và cơ năng $W$. Mốc thế năng ở vị trí cân bằng. Khi vật đi qua vị trí có li độ $\\frac{2}{3}A$ thì động năng của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng tỉ lệ $x^2$: $W_t=\\dfrac{1}{2}kx^2$ và $W=\\dfrac{1}{2}kA^2$ nên $W_t=\\left(\\dfrac{x}{A}\\right)^2W$.</p><p class=\"text-base leading-relaxed my-2\">Với $x=\\dfrac{2}{3}A$: $W_t=\\dfrac{4}{9}W$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_d=W-W_t=\\dfrac{5}{9}W$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($\\dfrac{4}{9}W$) chính là thế năng tại vị trí đó; C và D ($\\dfrac{2}{9}W$, $\\dfrac{7}{9}W$) ứng với $W_t=\\dfrac{2}{9}W$ hoặc $\\dfrac{7}{9}W$, không khớp $W_t=\\left(\\dfrac{2}{3}\\right)^2W=\\dfrac{4}{9}W$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm thế năng với động năng: lấy $W_t=\\frac{4}{9}W$ làm kết quả, quên trừ khỏi cơ năng.",
+    "C": "Quên bình phương tỉ số li độ: lấy $\\frac{2}{3}\\cdot\\frac{1}{3}$ thay vì $\\left(\\frac{2}{3}\\right)^2$.",
+    "D": "Tính sai thế năng thành $\\frac{2}{9}W$ rồi trừ khỏi $W$, thay vì dùng $W_t=\\frac{4}{9}W$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5903,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 0,
+   "options": [
+    "1.",
+    "4.",
+    "3.",
+    "2."
+   ],
+   "question": "<p>Một vật nhỏ khối lượng 100 gam dao động điều hòa với chu kì 0,2 s và cơ năng 0,18 J (mốc thế năng tại vị trí cân bằng). Lấy $\\pi^2=10$. Tại li độ $3\\sqrt2$ cm, tỉ số động năng và thế năng là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$ với $\\omega=\\dfrac{2\\pi}{T}=10\\pi$ rad/s, suy ra $A$; rồi so $x$ với $A$.</p><p class=\"text-base leading-relaxed my-2\">$A=\\sqrt{\\dfrac{2W}{m\\omega^2}}=\\sqrt{\\dfrac{0{,}36}{0{,}1\\cdot1000}}=0{,}06$ m $=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $x=3\\sqrt2$ cm $=\\dfrac{A}{\\sqrt2}$ nên $W_t=\\left(\\dfrac{1}{\\sqrt2}\\right)^2W=\\dfrac{W}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_d=\\dfrac{W}{2}$ nên $\\dfrac{W_d}{W_t}=1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: với $|x|=\\dfrac{A}{\\sqrt{n+1}}$ ($n=\\dfrac{W_d}{W_t}$), tỉ số 4, 3, 2 ứng với $|x|=\\dfrac{A}{\\sqrt5},\\dfrac{A}{2},\\dfrac{A}{\\sqrt3}$ khác $\\dfrac{A}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm li độ với biên độ hoặc tính sai $A$, làm tỉ số động năng trên thế năng lệch.",
+    "C": "Tính sai tỉ số $\\frac{x^2}{A^2}$ nên $W_t$ lệch khỏi $\\frac{W}{2}$, suy ra tỉ số sai.",
+    "D": "Quên bình phương li độ khi tính $W_t$, nên tỉ số $\\frac{W_d}{W_t}$ bị lệch."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5905,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 0,
+   "options": [
+    "0,04 J.",
+    "$10^{-3}$ J.",
+    "$5.10^{-3}$ J.",
+    "0,02 J."
+   ],
+   "question": "<p>Một con lắc lò xo dao động điều hòa theo phương ngang với biên độ 4 cm, mốc thế năng ở vị trí cân bằng. Lò xo của con lắc có độ cứng 50 N/m. Thế năng cực đại của con lắc là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng tại vị trí cân bằng thì thế năng cực đại bằng cơ năng, đạt khi $x=\\pm A$: $W_{t,max}=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$W_{t,max}=\\dfrac{1}{2}\\cdot50\\cdot0{,}04^2=0{,}04$ J.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: D (0,02 J) bằng một nửa do dùng thừa hệ số $\\dfrac{1}{2}$ hai lần; B ($10^{-3}$ J) và C ($5\\cdot10^{-3}$ J) nhỏ hơn $0{,}04$ J hàng chục lần, không khớp phép tính với $A=0{,}04$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Sai lũy thừa khi đổi 4 cm sang mét, nên $A^2$ nhỏ hơn thực tế rất nhiều.",
+    "C": "Quên bình phương $A$ khi đổi đơn vị: dùng $\\frac{1}{2}kA\\cdot$ thừa số sai về mét.",
+    "D": "Bỏ sót hệ số $\\frac{1}{2}$ nhầm sang tính $kA^2$ hoặc chia đôi hai lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5907,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Cho các phát biểu sau về đồ thị năng lượng theo li độ $x$ trong dao động điều hoà, phát biểu nào <strong>đúng</strong>, phát biểu nào <strong>sai</strong>?</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 160\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"140\" x2=\"280\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"150\" y1=\"150\" x2=\"150\" y2=\"20\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 30 Q 150 140 280 30\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2.5\"/>\n<path d=\"M20 140 Q 150 20 280 140\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2.5\"/>\n<text x=\"270\" y=\"155\" fill=\"currentColor\" font-size=\"11\">x</text>\n<text x=\"230\" y=\"45\" fill=\"#F59E0B\" font-size=\"11\">E_d</text>\n<text x=\"230\" y=\"150\" fill=\"#60A5FA\" font-size=\"11\">E_t</text>\n</svg><figcaption>Đồ thị $E_d(x)$ và $E_t(x)$</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đồ thị chỉ sự biến thiên của động năng theo li độ $x$ là một đường parabol có bề lõm hướng lên.",
+     "answer": false
+    },
+    {
+     "text": "Khi vật đi từ vị trí cân bằng tới vị trí biên thì động năng của vật từ cực đại giảm đến không.",
+     "answer": true
+    },
+    {
+     "text": "Khi đi từ vị trí biên về vị trí cân bằng thì động năng của vật tăng từ không đến giá trị cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị biến thiên của thế năng theo li độ $x$ cũng là một đường parabol có bề lõm hướng xuống.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai — $E_d(x)$ là parabol bề lõm <strong>hướng xuống</strong> (cực đại tại $x=0$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai — $E_t(x)$ là parabol bề lõm <strong>hướng lên</strong> (cực tiểu tại $x=0$).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5908,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Mô tả sự biến đổi động năng và thế năng của con lắc đơn khi quả cầu đi từ vị trí biên $A$, qua vị trí cân bằng $O$, sang vị trí biên $B$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại vị trí $A$ thế năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Tại vị trí $B$ động năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Tại vị trí cân bằng $O$ thế năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng thời gian con lắc đi qua hai vị trí $A$ và $B$ là một phần hai chu kì dao động.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $A$ là vị trí biên, vật dừng tạm thời ($v=0$) nên động năng bằng 0 và thế năng cực đại.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại biên $B$ vận tốc bằng 0 nên động năng bằng 0 (cực tiểu); động năng cực đại ở vị trí cân bằng $O$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tại vị trí cân bằng $O$ thế năng bằng 0 (cực tiểu), còn động năng cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đi từ biên này sang biên kia mất nửa chu kì: $t = \\dfrac{T}{2}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5909,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Dựa vào công thức $W_t=\\frac{1}{2}kx^2=\\frac{1}{2}m\\omega^2A^2\\cos^2(\\omega t+\\varphi_0)$ (chọn $\\varphi_0=0$), mô tả sự thay đổi của thế năng trong một chu kì dao động của vật.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"120\" x2=\"20\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 20 Q 55 120 90 20 Q 125 120 160 20 Q 195 120 230 20 Q 250 60 265 20\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"265\" y=\"135\" fill=\"currentColor\" font-size=\"11\">t</text>\n<text x=\"6\" y=\"15\" fill=\"currentColor\" font-size=\"11\">E_t</text>\n</svg><figcaption>Đồ thị thế năng theo thời gian ($\\varphi_0=0$)</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm ban đầu thế năng cực đại, sau thời gian $\\frac{T}{4}$ thế năng bằng không.",
+     "answer": true
+    },
+    {
+     "text": "Từ thời điểm $\\frac{T}{4}$ đến thời điểm $\\frac{T}{2}$ thế năng giảm từ cực đại về không.",
+     "answer": false
+    },
+    {
+     "text": "Từ thời điểm $\\frac{T}{2}$ đến thời điểm $\\frac{3T}{4}$ thế năng giảm từ cực đại về không.",
+     "answer": true
+    },
+    {
+     "text": "Từ thời điểm $\\frac{3T}{4}$ đến thời điểm $T$ thế năng tăng từ không đến cực đại.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\varphi_0=0$: $E_t$ cực đại tại $t=0$, giảm về 0 tại $T/4$ (a đúng); từ $T/4$ đến $T/2$, $E_t$ lại <strong>tăng</strong> từ 0 lên cực đại (b sai); từ $T/2$ đến $3T/4$, $E_t$ giảm từ cực đại về 0 (c đúng); từ $3T/4$ đến $T$, $E_t$ tăng từ 0 lên cực đại (d đúng).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5910,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Dựa vào công thức $W_d=\\frac{1}{2}mv^2=\\frac{1}{2}m\\omega^2A^2\\sin^2(\\omega t+\\varphi_0)$ (chọn $\\varphi_0=0$), mô tả sự thay đổi của động năng trong một chu kì dao động của vật.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"120\" x2=\"20\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 120 Q 55 20 90 120 Q 125 20 160 120 Q 195 20 230 120 Q 250 70 265 120\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\"/>\n<text x=\"265\" y=\"135\" fill=\"currentColor\" font-size=\"11\">t</text>\n<text x=\"6\" y=\"15\" fill=\"currentColor\" font-size=\"11\">E_d</text>\n</svg><figcaption>Đồ thị động năng theo thời gian ($\\varphi_0=0$)</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm ban đầu động năng cực đại, sau thời gian $\\frac{T}{4}$ động năng giảm về cực tiểu.",
+     "answer": false
+    },
+    {
+     "text": "Từ thời điểm $\\frac{T}{4}$ đến thời điểm $\\frac{T}{2}$ động năng giảm từ cực đại về không.",
+     "answer": true
+    },
+    {
+     "text": "Từ thời điểm $\\frac{T}{2}$ đến thời điểm $\\frac{3T}{4}$ động năng giảm từ cực đại về cực tiểu.",
+     "answer": false
+    },
+    {
+     "text": "Từ thời điểm $\\frac{3T}{4}$ đến thời điểm $T$ động năng giảm từ cực đại về 0.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\varphi_0=0$: tại $t=0$, $E_d=0$ (không phải cực đại), sau $T/4$ tăng lên cực đại (a sai); từ $T/4$ đến $T/2$, $E_d$ giảm từ cực đại về 0 (b đúng); từ $T/2$ đến $3T/4$, $E_d$ <strong>tăng</strong> từ 0 lên cực đại (c sai); từ $3T/4$ đến $T$, $E_d$ giảm từ cực đại về 0 (d đúng).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5911,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Hình dưới đây là đồ thị động năng và thế năng của một vật dao động điều hoà theo thời gian.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"120\" x2=\"20\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 120 Q 55 20 90 120 Q 125 20 160 120 Q 195 20 230 120 Q 250 70 265 120\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\"/>\n<path d=\"M20 20 Q 55 120 90 20 Q 125 120 160 20 Q 195 120 230 20 Q 250 60 265 20\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"265\" y=\"135\" fill=\"currentColor\" font-size=\"11\">t</text>\n<text x=\"105\" y=\"15\" fill=\"#60A5FA\" font-size=\"11\">E_t</text>\n<text x=\"105\" y=\"135\" fill=\"#F59E0B\" font-size=\"11\">E_d</text>\n</svg><figcaption>Đồ thị $E_d(t)$, $E_t(t)$ ($\\varphi_0=0$)</figcaption></figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tại thời điểm $t=0$ thì động năng bằng không, thế năng bằng cơ năng.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm $t=\\frac{T}{8}$ thì động năng bằng một nửa thế năng.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm $t=\\frac{T}{4}$ động năng bằng cơ năng, thế năng bằng không.",
+     "answer": true
+    },
+    {
+     "text": "Tại các thời điểm $t=\\frac{T}{4},\\frac{T}{2},\\frac{3T}{4},T$ thế năng có giá trị cực đại.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng, $t=0$ là vị trí biên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai — tại $t=T/8$ (giữa $0$ và $T/4$), $\\omega t=\\pi/4$ nên $E_d=E_t$ (bằng nhau, không phải $E_d=\\frac12 E_t$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng, $t=T/4$ là vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai theo đồ thị chuẩn ($\\varphi_0=0$) — thế năng cực đại tại $t=0,\\frac{T}{2},T,...$ chứ không phải $\\frac{T}{4},\\frac{3T}{4}$ (đó là các thời điểm thế năng cực tiểu); đã sửa lại nhận định d theo đúng vị trí cực trị.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5913,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Đồ thị hình dưới mô tả sự thay đổi động năng theo li độ của quả cầu khối lượng 0,4 kg trong một con lắc lò xo treo thẳng đứng: $E_{d\\,max}=80$ mJ tại $x=0$ và $E_d=0$ tại $x=\\pm4$ cm.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M40 120 Q 150 15 260 120\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2.5\"/>\n<text x=\"270\" y=\"135\" fill=\"currentColor\" font-size=\"11\">x (cm)</text>\n<text x=\"6\" y=\"15\" fill=\"currentColor\" font-size=\"11\">E_d (mJ)</text>\n<text x=\"35\" y=\"135\" fill=\"currentColor\" font-size=\"10\">-4</text>\n<text x=\"255\" y=\"135\" fill=\"currentColor\" font-size=\"10\">4</text>\n<text x=\"6\" y=\"20\" fill=\"currentColor\" font-size=\"10\">80</text>\n</svg><figcaption>Đồ thị $E_d(x)$: parabol, $E_{d\\,max}=80$ mJ, $A=4$ cm</figcaption></figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Cơ năng của con lắc lò xo là 80 mJ.",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc cực đại của quả cầu là $\\frac{\\sqrt{10}}{5}$ cm/s.",
+     "answer": false
+    },
+    {
+     "text": "Thế năng của con lắc lò xo khi quả cầu ở vị trí có li độ 2 cm là 40 mJ.",
+     "answer": false
+    },
+    {
+     "text": "Động năng của con lắc lò xo khi quả cầu ở vị trí có li độ -4 cm bằng không.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: $W=E_{d\\,max}=80$ mJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai — đơn vị đúng: $v_{max}=\\sqrt{\\dfrac{2W}{m}}=\\sqrt{\\dfrac{2.0,08}{0,4}}=\\dfrac{\\sqrt{10}}{5}\\approx 0,632$ <strong>m/s</strong> (không phải cm/s).</p><p class=\"text-base leading-relaxed my-2\">c) Sai — tại $x=2$ cm, từ đồ thị $E_d=\\dfrac{3}{4}.80=60$ mJ (vì parabol đối xứng, $E_d=E_{d\\,max}(1-\\frac{x^2}{A^2})$), nên $E_t=80-60=20$ mJ, không phải 40 mJ.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng — tại biên $x=\\pm4$ cm, $E_d=0$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5915,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Động năng, thế năng của vật dao động",
+   "question": "<p>Hình dưới là đồ thị động năng theo thời gian của một vật khối lượng 0,4 kg dao động điều hoà: $E_d(0)=0,015$ J, $E_{d\\,max}=0,02$ J, $E_d=0$ tại $t=\\frac{1}{6}$ s. Tại thời điểm ban đầu vật đang chuyển động theo chiều dương. Lấy $\\pi^2=10$.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"120\" x2=\"280\" y2=\"120\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"120\" x2=\"20\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 40 Q 55 120 90 40 Q 125 120 160 40\" fill=\"none\" stroke=\"#F59E0B\" stroke-width=\"2\"/>\n<text x=\"6\" y=\"42\" fill=\"currentColor\" font-size=\"10\">0,02</text>\n<text x=\"6\" y=\"55\" fill=\"currentColor\" font-size=\"10\">0,015</text>\n<text x=\"270\" y=\"135\" fill=\"currentColor\" font-size=\"11\">t(s)</text>\n<text x=\"6\" y=\"15\" fill=\"currentColor\" font-size=\"11\">E_d(J)</text>\n</svg><figcaption>Đồ thị $E_d(t)$</figcaption></figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Ở thời điểm ban đầu $t=0$ động năng của vật là 0,015 J.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc dao động của vật là 2 rad/s.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động của vật là 5 cm.",
+     "answer": true
+    },
+    {
+     "text": "Phương trình dao động điều hoà của vật có dạng $x=5\\cos\\left(2\\pi t-\\frac{\\pi}{4}\\right)$ cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng (đọc từ đồ thị).</p><p class=\"text-base leading-relaxed my-2\">b) Sai: $E_t(0)=E-E_d(0)=0,02-0,015=0,005$ J $=\\dfrac{E}{4}\\Rightarrow x_0=\\dfrac{A}{2}$; tại $t_1=\\dfrac16$ s có $E_d=0\\Rightarrow x_1=A$; $\\Delta t=\\dfrac16=\\dfrac{T}{6}\\Rightarrow T=1$ s $\\Rightarrow \\omega=2\\pi$ rad/s (không phải 2 rad/s).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng: $A=\\sqrt{\\dfrac{2E_{d\\,max}}{m\\omega^2}}=\\sqrt{\\dfrac{2.0,02}{0,4.(2\\pi)^2}}\\approx0,05$ m $=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai — tại $t=0$: $x_0=\\frac{A}{2}\\Rightarrow\\cos\\varphi=\\frac12$, vật chuyển động chiều dương nên $\\sin\\varphi<0\\Rightarrow\\varphi=-\\dfrac{\\pi}{3}$, phương trình đúng là $x=5\\cos\\left(2\\pi t-\\dfrac{\\pi}{3}\\right)$ cm (không phải $-\\pi/4$).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5923,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "17,3",
+   "question": "<p>Một con lắc lò xo dao động điều hoà với biên độ $A$ trên mặt phẳng nằm ngang. Khi thế năng của vật gấp đôi động năng thì vận tốc của vật là 10 cm/s. Vận tốc cực đại của vật trong quá trình dao động là bao nhiêu cm/s? (làm tròn 1 chữ số thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W = W_d + W_t$ và $W_d = \\dfrac{1}{2}mv^2$, $W = \\dfrac{1}{2}mv_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = 2W_d$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = 3W_d$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{v^2}{v_{max}^2} = \\dfrac{1}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{max} = v\\sqrt{3} = 10\\sqrt{3} \\approx 17{,}3$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $17{,}3$ cm/s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5925,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "0,03",
+   "question": "<p>Một con lắc lò xo gồm vật nhỏ có độ cứng 20 N/m dao động điều hoà với chu kỳ 2 s. Tại thời điểm pha dao động là $\\frac{\\pi}{2}$ thì vận tốc của vật là $-20\\sqrt3$ cm/s. Lấy $\\pi^2=10$. Khi vật đi qua vị trí có li độ $3\\pi$ cm thì động năng của con lắc là bao nhiêu J?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $\\omega = \\dfrac{2\\pi}{T}$, $m = \\dfrac{k}{\\omega^2}$ và $W_d = \\dfrac{1}{2}k(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\dfrac{2\\pi}{2} = \\pi$ rad/s. Tại pha $\\dfrac{\\pi}{2}$ vật ở vị trí cân bằng nên $|v| = \\omega A = 20\\sqrt{3}$ cm/s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = \\dfrac{20\\sqrt{3}}{\\pi}$ cm, $A^2 = \\dfrac{1200}{\\pi^2} = 120$ cm².</p><p class=\"text-base leading-relaxed my-2\">Tại $x = 3\\pi$ cm: $x^2 = 9\\pi^2 = 90$ cm².</p><p class=\"text-base leading-relaxed my-2\">$W_d = \\dfrac{1}{2}\\cdot20\\cdot(120-90).10^{-4} = 0{,}03$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}03$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5930,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "10",
+   "question": "<p>Khi con lắc đơn dao động với phương trình $s=5\\cos(10\\pi t)$ mm thì thế năng của nó biến thiên với tần số là bao nhiêu Hz?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng biến thiên tuần hoàn với tần số gấp đôi tần số dao động: $f' = 2f$.</p><p class=\"text-base leading-relaxed my-2\">$f = \\dfrac{\\omega}{2\\pi} = \\dfrac{10\\pi}{2\\pi} = 5$ Hz.</p><p class=\"text-base leading-relaxed my-2\">$f' = 2\\cdot5 = 10$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $10$ Hz.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5931,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "3",
+   "question": "<p>Một con lắc đơn dao động với biên độ góc $\\alpha_0=6°$. Con lắc có động năng bằng 3 lần thế năng tại vị trí có li độ góc hợp với phương thẳng đứng là bao nhiêu độ?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W = W_d + W_t$ và với góc nhỏ $W_t \\sim \\alpha^2$, $W \\sim \\alpha_0^2$.</p><p class=\"text-base leading-relaxed my-2\">$W_d = 3W_t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = 4W_t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\alpha^2 = \\dfrac{\\alpha_0^2}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\alpha = \\dfrac{\\alpha_0}{2} = 3^\\circ$ (lấy độ lớn).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3$ độ.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5933,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "60",
+   "question": "<p>Một con lắc đơn có chiều dài 0,8 m dao động tại nơi có $g=10$ m/s$^2$. Khi con lắc qua vị trí cân bằng nó có tốc độ 4 m/s. Khi con lắc qua vị trí có thế năng bằng động năng thì dây treo lệch phương thẳng đứng một góc là bao nhiêu độ?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn cơ năng, mốc tại vị trí cân bằng: $\\dfrac{1}{2}mv_{max}^2 = mgl(1-\\cos\\alpha_0)$; tại góc $\\alpha$ có $W_t = mgl(1-\\cos\\alpha)$.</p><p class=\"text-base leading-relaxed my-2\">$1-\\cos\\alpha_0 = \\dfrac{v_{max}^2}{2gl} = \\dfrac{16}{2\\cdot10\\cdot0{,}8} = 1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\alpha_0 = 0$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = W_d$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_t = \\dfrac{W}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 1-\\cos\\alpha = \\dfrac{1-\\cos\\alpha_0}{2} = 0{,}5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\alpha = 0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $\\alpha = 60$ độ.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5934,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "0,35",
+   "question": "<p>Con lắc đơn có chiều dài $l=1$ m, lấy $g=10$ m/s$^2$, chọn gốc thế năng tại vị trí cân bằng. Con lắc dao động với biên độ góc $\\alpha_0=9°$. Giá trị vận tốc của vật tại vị trí động năng bằng thế năng là bao nhiêu m/s? (làm tròn 2 chữ số thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W = \\dfrac{1}{2}mv_{max}^2$ với $v_{max} = \\sqrt{2gl(1-\\cos\\alpha_0)} \\approx \\alpha_0\\sqrt{gl}$; khi $W_d = W_t$ thì $W_d = \\dfrac{W}{2}$ nên $v = \\dfrac{v_{max}}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{max} = \\sqrt{2\\cdot10\\cdot1\\cdot(1-\\cos9^\\circ)} \\approx 0{,}496$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{0{,}496}{\\sqrt{2}} \\approx 0{,}35$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}35$ m/s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5935,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "2,73",
+   "question": "<p>Một con lắc đơn gồm vật nặng khối lượng $m=100$ gam, dao động tại nơi có $g=10$ m/s$^2$. Bỏ qua ma sát, trong quá trình dao động lực căng dây cực tiểu là 0,5 N. Gốc thế năng tại vị trí cân bằng. Khi dây treo hợp với phương thẳng đứng một góc $30°$ thì tỉ số giữa động năng và thế năng là bao nhiêu? (làm tròn 2 chữ số thập phân)</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực căng dây $T = mg(3\\cos\\alpha - 2\\cos\\alpha_0)$, nhỏ nhất tại biên: $T_{min} = mg\\cos\\alpha_0$. Cơ năng bảo toàn nên $\\dfrac{W_d}{W_t} = \\dfrac{\\cos\\alpha - \\cos\\alpha_0}{1-\\cos\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\alpha_0 = \\dfrac{T_{min}}{mg} = \\dfrac{0{,}5}{0{,}1\\cdot10} = 0{,}5$ nên $\\alpha_0 = 60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Tại $\\alpha = 30^\\circ$: $\\dfrac{W_d}{W_t} = \\dfrac{0{,}866 - 0{,}5}{1 - 0{,}866} = \\dfrac{0{,}366}{0{,}134} \\approx 2{,}73$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}73$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5937,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "0,8",
+   "question": "<p>Con lắc lò xo dao động điều hòa. Đồ thị biểu diễn sự biến đổi động năng và thế năng theo thời gian cho thấy khoảng thời gian giữa hai thời điểm liên tiếp động năng bằng thế năng là 0,2 s. Chu kỳ dao động của con lắc là bao nhiêu giây?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lần liên tiếp $W_d=W_t$ cách nhau một phần tư chu kì: $\\Delta t=\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$T=4\\Delta t=4\\cdot0{,}2=0{,}8$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,8 s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684037,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 2,
+   "options": [
+    "4,39 J.",
+    "0,40 J.",
+    "0,16 J.",
+    "0,04 J."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791107157347-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một vật có khối lượng 2 kg dao động điều hòa có đồ thị vận tốc theo thời gian như hình vẽ. Động năng cực đại của vật trong quá trình dao động bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong dao động điều hoà, vận tốc cực đại khi qua vị trí cân bằng, và động năng cực đại $W_{đ,max}=\\dfrac12mv_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị $v-t$: đỉnh của đường hình sin ở 0,40 m/s nên $v_{max}=0{,}40$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$W_{đ,max}=\\dfrac12\\cdot2\\cdot0{,}40^2=0{,}16$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (0,04 J) là $\\tfrac12\\cdot2\\cdot0{,}20^2$, đọc nhầm vạch 0,20 thay vì đỉnh 0,40. B (0,40 J) là $\\tfrac12\\cdot2\\cdot0{,}40$, quên bình phương $v$. A (4,39 J) không ra từ dữ kiện ($v_{max}=0{,}40$ m/s, $m=2$ kg) nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684041,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 2,
+   "options": [
+    "$W_{\\text{đ}}=\\frac{1}{2}m\\omega^2A^2\\cos^2\\left(\\omega t+\\varphi_0\\right).$",
+    "$W_{\\text{đ}}=\\frac{1}{2}m\\omega^2(A-x)^2.$",
+    "$W_{\\text{đ}}=\\frac{1}{2}m\\omega^2(A^2-x^2).$",
+    "$W_{\\text{đ}}=\\frac{1}{2}\\omega A^2\\sin^2\\left(\\omega t+\\varphi_0\\right).$"
+   ],
+   "question": "Một chất điểm có khối lượng m, dao động điều hòa với phương trình $x=A\\cos\\left(\\omega t+\\varphi_0\\right)$. Động năng của vật dao động điều hòa được tính bằng công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng $W_đ=\\dfrac12mv^2$. Với $x=A\\cos(\\omega t+\\varphi_0)$ thì $v=-\\omega A\\sin(\\omega t+\\varphi_0)$, và hệ thức độc lập thời gian cho $v^2=\\omega^2(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_đ=\\dfrac12m\\omega^2(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p><p class=\"text-base leading-relaxed my-2\">A sai vì $\\dfrac12m\\omega^2A^2\\cos^2(\\omega t+\\varphi_0)=\\dfrac12m\\omega^2x^2$ là thế năng, không phải động năng.</p><p class=\"text-base leading-relaxed my-2\">B sai vì $(A-x)^2\\ne A^2-x^2$: chẳng hạn $A=2$, $x=1$ thì $(A-x)^2=1$ còn $A^2-x^2=3$.</p><p class=\"text-base leading-relaxed my-2\">D sai vì thiếu khối lượng $m$ và $\\omega$ chỉ ở bậc một, nên biểu thức không có đơn vị của năng lượng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684050,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 3,
+   "options": [
+    "Vận tốc của vật",
+    "Thế năng của vật",
+    "Gia tốc của vật",
+    "Động năng của vật"
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791107158601-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Cho một vật dao động điều hòa với biên độ A dọc theo trục Ox và quanh gốc tọa độ O. Một đại lượng Y nào đó của vật phụ thuộc vào li độ x của vật theo đồ thị có dạng một phần của đường pa-ra-bôn như hình vẽ bên. Y là đại lượng nào trong số các đại lượng sau?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $Y(x)$ là một phần parabol quay bề lõm xuống, cực đại tại $x=0$ và bằng $0$ tại $x=\\pm A$.</p><p class=\"text-base leading-relaxed my-2\">Động năng: $W_d=\\tfrac12 k(A^2-x^2)$: cực đại $\\tfrac12 kA^2$ tại $x=0$ và bằng 0 ở biên, đúng với dạng đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn D. Thế năng $W_t=\\tfrac12kx^2$ là parabol bề lõm lên (loại B); vận tốc và gia tốc phụ thuộc $x$ theo đường elip hoặc đường thẳng (loại A, C).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684924,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 0,
+   "options": [
+    "$W_t=\\frac{1}{2}{kx}^2$ .",
+    "$W_t=\\frac{1}{2}kx$ .",
+    "$W_t={kx}^2$ .",
+    "$W_t=kx$ ."
+   ],
+   "question": "Một con lắc lò xo gồm vật nhỏ và lò xo nhẹ có độ cứng  $k$ , đang dao động điều hòa theo phương nằm ngang. Mốc thế năng ở vị trí cân bằng. Khi vật đi qua vị trí có li độ  $x$  thì thế năng của con lắc là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn mốc thế năng tại vị trí cân bằng, khi đó thế năng đàn hồi của con lắc lò xo ngang ở li độ $x$ được xác định bởi công thức:</p><p class=\"text-base leading-relaxed my-2\">$W_t=\\frac{1}{2}kx^2$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $k$ là độ cứng của lò xo (N/m), $x$ là li độ của vật (m), $W_t$ là thế năng (J).</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1151165,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 1,
+   "options": [
+    "Niu-tơn(N).",
+    "Jun(J).",
+    "$m/s^2$.",
+    "kg."
+   ],
+   "question": "Động năng của vật dao động điều hòa có đơn vị là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng của vật được tính theo công thức $W_d = \\frac{1}{2}mv^2$, trong đó $m$ là khối lượng (đơn vị kg) và $v$ là vận tốc (đơn vị m/s).</p><p class=\"text-base leading-relaxed my-2\">Đơn vị của động năng là $\\text{kg}\\cdot\\text{(m/s)}^2 = \\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Vì $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$ nên $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m} = 1\\,\\text{kg}\\cdot\\text{m}^2/\\text{s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Vậy đơn vị của động năng là jun (J), đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152555,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 1,
+   "options": [
+    "40 mJ.",
+    "20 mJ.",
+    "60 mJ.",
+    "10 mJ."
+   ],
+   "question": "Hình bên là đồ thị mô tả sự biến đổi của động năng theo li độ của một vật dao động điều hòa. Thế năng của vật khi đi qua li độ x = 2 cm là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215815958-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $W_d(x)$ là parabol úp: $W_d$ cực đại tại $x=0$ bằng cơ năng $W$, và $W_d=0$ ở biên $x=\\pm A$. Thế năng $W_t=W\\dfrac{x^2}{A^2}$ (tỉ lệ với $x^2$).</p><p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $W=W_{d,\\max}=80$ mJ và $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $x=2$ cm: $W_t=W\\dfrac{x^2}{A^2}=80\\cdot\\dfrac{2^2}{4^2}$ mJ.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_t=20$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: tại $x=2$ cm đồ thị cho $W_d=60$ mJ và $W_t+W_d=20+60=80$ mJ $=W$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $60$ mJ là động năng tại $x=2$ cm (đọc thẳng trên đường cong), không phải thế năng; $40$ mJ ra khi coi $W_t$ tỉ lệ với $x$ ($80\\cdot\\dfrac24=40$) thay vì $x^2$; $10$ mJ ứng với $W_t=\\dfrac W8$, tức $x^2=\\dfrac{A^2}{8}$, $x\\approx1{,}41$ cm, không phải $2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152560,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 1,
+   "options": [
+    "$x=−A$ .",
+    "$x=0$ .",
+    "$x=\\frac{\\sqrt2A}{2}$ .",
+    "$x=+A$ ."
+   ],
+   "question": "Động năng của con lắc lò xo có giá trị lớn nhất khi con lắc ở li độ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo dao động điều hòa được bảo toàn: $W = W_t + W_đ = \\frac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng đàn hồi: $W_t = \\frac{1}{2}kx^2$, với $x$ là li độ.</p><p class=\"text-base leading-relaxed my-2\">Động năng: $W_đ = W - W_t = \\frac{1}{2}k(A^2 - x^2)$.</p><p class=\"text-base leading-relaxed my-2\">Vì $\\frac{1}{2}k \\gt  0$ và $A^2 - x^2 \\le A^2$ với mọi $x$, động năng đạt giá trị lớn nhất khi $x^2$ nhỏ nhất, tức $x^2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $W_{đ,max} = \\frac{1}{2}kA^2$ khi $x = 0$, tức vật ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152567,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 0,
+   "options": [
+    "0,32mJ.",
+    "3,2J.",
+    "3200J.",
+    "0,32J."
+   ],
+   "question": "Một chất điểm có khối lượng m = 100g, dao động điều hòa dọc theo trục Ox với phương trình<br>x = 4cos2t cm. Động năng cực đại của chất điểm bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại bằng cơ năng (vật qua vị trí cân bằng): $W_{d,max}=\\dfrac12 m\\omega^2A^2$. Phải đổi về đơn vị SI trước khi thay.</p><p class=\"text-base leading-relaxed my-2\">Từ $x=4\\cos 2t$ cm: $A=0{,}04$ m, $\\omega=2$ rad/s; $m=0{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$W_{d,max}=\\dfrac12\\cdot 0{,}1\\cdot 2^2\\cdot 0{,}04^2=3{,}2\\cdot10^{-4}$ J $=0{,}32$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $3{,}2$ J là khi để $A=4$ (không đổi cm sang m): $\\dfrac12\\cdot0{,}1\\cdot4\\cdot 16=3{,}2$. $0{,}32$ J là khi để $m=100$ (không đổi g sang kg): $\\dfrac12\\cdot100\\cdot4\\cdot0{,}04^2=0{,}32$. $3200$ J là khi để cả $m=100$ và $A=4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152579,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": "0,7",
+   "question": "Một vật dao động điều hòa, nếu tại một thời điểm  $t$  nào đó vật có động năng bằng 9/16 thế năng và động năng đang giảm dần thì  $0,5 s$  ngay sau đó động năng lại gấp 16/9 lần thế năng. Kể từ thời điểm t thì sau khoảng thời gian ngắn nhất là bao nhiêu giây, động năng của vật có giá trị cực đại? (kết quả lấy đến phần mười)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=W_đ+W_t$ với $W_t=\\dfrac{1}{2}kx^2$ nên $\\dfrac{W_t}{W}=\\dfrac{x^2}{A^2}$.</p><p class=\"text-base leading-relaxed my-2\">Tại thời điểm $t$: $W_đ=\\dfrac{9}{16}W_t$ nên $W_t=\\dfrac{16}{25}W$, suy ra $|x_1|=0{,}8A$. Động năng đang giảm nên vật đang đi ra biên.</p><p class=\"text-base leading-relaxed my-2\">Sau $0{,}5$ s: $W_đ=\\dfrac{16}{9}W_t$ nên $W_t=\\dfrac{9}{25}W$, suy ra $|x_2|=0{,}6A$.</p><p class=\"text-base leading-relaxed my-2\">Vật đi từ $0{,}8A$ ra biên $A$ rồi về $0{,}6A$: góc quét $\\Delta\\varphi=\\arccos 0{,}8+\\arccos 0{,}6=0{,}6435+0{,}9273=\\dfrac{\\pi}{2}$ rad, tức $0{,}5=\\dfrac{T}{4}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$T=2$ s.</p><p class=\"text-base leading-relaxed my-2\">Động năng cực đại khi vật qua vị trí cân bằng. Từ $0{,}8A$ đi ra biên (góc $0{,}6435$ rad) rồi về vị trí cân bằng (góc $\\dfrac{\\pi}{2}$): $\\Delta\\varphi'=0{,}6435+1{,}5708=2{,}2143$ rad.</p><p class=\"text-base leading-relaxed my-2\">Thời gian: $\\Delta t=\\dfrac{\\Delta\\varphi'}{2\\pi}T=\\dfrac{2{,}2143}{2\\pi}\\cdot 2\\approx 0{,}70$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}7$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152862,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 2,
+   "options": [
+    "90 mJ.",
+    "90 J.",
+    "52,5 mJ.",
+    "120 J."
+   ],
+   "question": "Sử dụng đồ thị và dữ kiện Hình 2. Khi quả cầu có li độ x = 3 cm thì động năng của vật là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215821243-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bằng giá trị cực đại của động năng hoặc thế năng; $W_t=W\\dfrac{x^2}{A^2}$ (mốc ở vị trí cân bằng) và $W_d=W-W_t$.</p><p class=\"text-base leading-relaxed my-2\">Hình 2: $W_t$ và $W_d$ đều đạt cực đại $120$ mJ nên $W=120$ mJ; đồ thị chạm trục tại $x=\\pm4$ cm nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$W_t=W\\dfrac{x^2}{A^2}=120\\cdot\\dfrac{3^2}{4^2}=67{,}5$ mJ.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_d=W-W_t=120-67{,}5=52{,}5$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $90$ mJ $=120\\cdot\\dfrac34$ ra khi dùng $\\dfrac xA$ thay cho $\\dfrac{x^2}{A^2}$; $90$ J và $120$ J có đơn vị lớn gấp $1000$ lần, trong khi toàn bộ cơ năng chỉ là $120$ mJ $=0{,}12$ J nên động năng không thể là $90$ J hay $120$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152863,
+  "chu_de": "Động năng, thế năng của vật dao động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng, thế năng của vật dao động",
+   "answer": 3,
+   "options": [
+    "2 mJ.",
+    "4 mJ.",
+    "0 mJ.",
+    "8 mJ."
+   ],
+   "question": "(TH) Hình vẽ bên dưới mô tả sự phụ thuộc của thế năng theo li độ của một con lắc lò xo. Tại vị trí vật có li độ 4 cm thì thế năng của vật bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215821615-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $W_t(x)$ là parabol đi qua gốc, đối xứng qua trục tung; thế năng tại li độ $x$ đọc trực tiếp trên trục tung.</p><p class=\"text-base leading-relaxed my-2\">Tại $x=4$ cm (vật ở biên) đường cong chạm mức $8$ mJ, đúng bằng cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra bằng $W_t\\propto x^2$: tại $x=2$ cm, $W_t=8\\cdot\\dfrac{2^2}{4^2}=2$ mJ, khớp điểm $(2;\\,2)$ trên đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $2$ mJ là thế năng tại $x=2$ cm (đọc nhầm li độ); $0$ mJ là thế năng tại $x=0$; $4$ mJ chỉ ứng với $x\\approx2{,}83$ cm (vì $8\\cdot\\dfrac{x^2}{16}=4$ cho $x^2=8$ cm$^2$), không phải $x=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

@@ -1,0 +1,580 @@
+[
+ {
+  "id": 7262,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Bối cảnh chỉ nói 'như trong bài thực hành' không mô tả thí nghiệm; ý 'không thể đo trực tiếp bước sóng' và 'chính bằng sai số tỉ đối của bước sóng' không dứt khoát.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thí nghiệm đo tốc độ truyền âm trong không khí: một loa nối với máy phát tần số đặt ở miệng ống cộng hưởng, pit-tông trong ống dịch chuyển được. Dịch pit-tông, tìm được hai vị trí liên tiếp nghe âm to nhất, cách miệng ống lần lượt $l_1$ và $l_2$.</p>",
+   "statements": [
+    {
+     "text": "Sóng âm truyền trong cột không khí của ống là sóng ngang.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ truyền âm được tính theo công thức $v = \\lambda f$, với $f$ là tần số của máy phát.",
+     "answer": true
+    },
+    {
+     "text": "Hai vị trí liên tiếp nghe âm to nhất cách nhau một bước sóng.",
+     "answer": false
+    },
+    {
+     "text": "Sai số tỉ đối của tốc độ truyền âm bằng tổng sai số tỉ đối của bước sóng và sai số tỉ đối của tần số.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Trong chất khí, các phần tử dao động dọc theo phương truyền sóng nên sóng âm là sóng dọc chứ không phải sóng ngang.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong một chu kì sóng truyền được một bước sóng nên $v = \\lambda f$; $f$ đọc trên máy phát tần số.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hai vị trí cộng hưởng liên tiếp cách nhau nửa bước sóng: $l_2 - l_1 = \\dfrac{\\lambda}{2}$, nên $\\lambda = 2(l_2 - l_1)$ chứ không phải $\\lambda = l_2 - l_1$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ $v = \\lambda f$ suy ra $\\dfrac{\\Delta v}{\\bar v} = \\dfrac{\\Delta \\lambda}{\\bar \\lambda} + \\dfrac{\\Delta f}{\\bar f}$.</p>",
+   "distractorNotes": {
+    "0": "Nhầm sóng âm trong chất khí là sóng ngang; thực ra là sóng dọc.",
+    "2": "Hai vị trí âm to nhất liên tiếp cách nhau $\\lambda/2$, không phải một bước sóng."
+   }
+  }
+ },
+ {
+  "id": 684932,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (hoạ âm bậc 2 có tần số 2f), bốn phương án là bốn đại lượng của âm, đáp án ở C."
+ },
+ {
+  "id": 684936,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án dùng dấu trừ Unicode '−' và hai khoảng trắng trong lũy thừa, đề có khoảng trắng kép trước $I_0$.",
+  "moi": {
+   "question": "Cho cường độ âm chuẩn $I_0 = 10^{-12}$ W/m². Cường độ âm của sóng âm có mức cường độ âm 80 dB là",
+   "options": [
+    "$10^{-4}$ W/m².",
+    "$10^{-2}$ W/m².",
+    "$10^{-3}$ W/m².",
+    "$10^{-1}$ W/m²."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1227138,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ba nhiễu 3992/2992/1992 m/s cách đều 1000 m/s là số bịa, không ứng với lỗi tính nào; đơn vị viết dính số '4992m/s'.",
+  "moi": {
+   "options": [
+    "171 m/s",
+    "353 m/s",
+    "4992 m/s",
+    "5882 m/s"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Âm truyền trong thép nhanh hơn trong không khí nên đến tai trước; $2{,}83$ s là hiệu hai thời gian: $\\Delta t = t_{kk} - t_{th} = 2{,}83$ s.</p><p class=\"text-base leading-relaxed my-2\">$t_{kk} = \\dfrac{s}{v_{kk}} = \\dfrac{1000}{330} \\approx 3{,}030$ s.</p><p class=\"text-base leading-relaxed my-2\">$t_{th} = t_{kk} - \\Delta t = 3{,}030 - 2{,}83 \\approx 0{,}2003$ s.</p><p class=\"text-base leading-relaxed my-2\">$v_{th} = \\dfrac{s}{t_{th}} = \\dfrac{1000}{0{,}2003} \\approx 4992$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $353$ m/s $= \\dfrac{1000}{2{,}83}$, coi $2{,}83$ s là thời gian âm truyền trong thép. $171$ m/s $= \\dfrac{1000}{3{,}030 + 2{,}83}$, cộng hai thời gian thay vì trừ. $5882$ m/s do làm tròn $t_{kk} \\approx 3$ s quá sớm nên $t_{th} = 0{,}17$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cộng hai thời gian thay vì trừ: $1000/(3{,}030+2{,}83)\\approx171$ m/s.",
+    "B": "Coi 2,83 s là thời gian âm truyền trong thép: $1000/2{,}83\\approx353$ m/s.",
+    "D": "Làm tròn $t_{kk}\\approx3$ s quá sớm nên $t_{th}=0{,}17$ s, ra 5882 m/s."
+   }
+  }
+ },
+ {
+  "id": 1228077,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu hỏi phủ định nhưng chữ 'không' chưa in đậm.",
+  "moi": {
+   "question": "Sóng âm <strong>không</strong> truyền được trong"
+  }
+ },
+ {
+  "id": 1228152,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đề cho miệng thổi của sáo là nút sóng, trái thực tế (miệng thổi hở là bụng; khi đó λ/2 = 19 cm, f = 331/0,38 ≈ 871 Hz, khớp nốt La cao ~880 Hz); theo giả thiết đề thì λ/4 = 19 cm, f ≈ 435,5 Hz khớp đáp án B. Ngoài ra nhiễu 129/130/85 Hz là số bịa. Thầy quyết giữ giả thiết (viết lại nhiễu 871/1742 Hz) hay ẩn."
+ },
+ {
+  "id": 1229392,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Khoảng cách 1/√π thiếu đơn vị m, '1W' dính số; nhiễu 1,5 là số bịa; lời giải có hai dòng chốt trùng.",
+  "moi": {
+   "question": "Một cái loa có công suất 1 W khi mở hết công suất, coi là nguồn âm điểm phát đều theo mọi hướng. Cường độ âm tại điểm cách loa $\\dfrac{1}{\\sqrt{\\pi}}$ m là bao nhiêu W/m²?",
+   "options": [
+    "0,14",
+    "0,25",
+    "0,50",
+    "1,00"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguồn âm điểm phát đều mọi hướng, năng lượng trải đều trên mặt cầu bán kính $r$: $I = \\dfrac{P}{4\\pi r^2}$.</p><p class=\"text-base leading-relaxed my-2\">$4\\pi r^2 = 4\\pi \\cdot \\dfrac{1}{\\pi} = 4$ m$^2$.</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{P}{4\\pi r^2} = \\dfrac{1}{4} = 0{,}25$ W/m$^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}50$ ứng với $I = \\dfrac{P}{2\\pi r^2}$ (diện tích nửa mặt cầu); $1{,}00$ ứng với $I = \\dfrac{P}{\\pi r^2}$ (diện tích hình tròn); $0{,}14$ ứng với $I = \\dfrac{P}{4\\pi r}$ (quên bình phương $r$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương $r$: $I=P/(4\\pi r)\\approx0{,}14$ W/m².",
+    "C": "Dùng diện tích nửa mặt cầu $2\\pi r^2$ thay cho $4\\pi r^2$.",
+    "D": "Dùng diện tích hình tròn $\\pi r^2$ thay cho mặt cầu $4\\pi r^2$."
+   }
+  }
+ },
+ {
+  "id": 1229393,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hỏi đơn vị cường độ âm, nhiễu là đơn vị của mức cường độ âm, áp suất và W/m dễ nhầm; đáp án A."
+ },
+ {
+  "id": 1229623,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính 1 bước theo I ~ 1/r², đáp số 0,08 chính xác, đề đã nêu đơn vị W/m² nên không cần làm tròn."
+ },
+ {
+  "id": 1230694,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Phương án D 'truyền được trong chân không' khác cấu trúc ba phương án phân loại âm còn lại; lời giải chưa có dòng 'Chọn B.'.",
+  "moi": {
+   "options": [
+    "âm nghe được.",
+    "hạ âm.",
+    "siêu âm.",
+    "sóng điện từ."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số dao động của lá thép: $f = \\dfrac{1}{T} = \\dfrac{1}{0{,}1} = 10$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Âm có tần số dưới $16$ Hz là hạ âm; từ $16$ Hz đến $20\\,000$ Hz là âm nghe được; trên $20\\,000$ Hz là siêu âm.</p><p class=\"text-base leading-relaxed my-2\">Vì $10$ Hz $\\lt 16$ Hz nên âm do lá thép phát ra là hạ âm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 10 Hz nằm ngoài dải âm nghe được và dải siêu âm; lá thép dao động tạo sóng cơ trong không khí, không phải sóng điện từ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Âm nghe được có tần số từ 16 Hz đến 20 000 Hz; 10 Hz nhỏ hơn 16 Hz.",
+    "C": "Siêu âm có tần số trên 20 000 Hz, ngược hẳn với 10 Hz.",
+    "D": "Lá thép dao động tạo sóng cơ trong không khí, không phải sóng điện từ."
+   }
+  }
+ },
+ {
+  "id": 1230695,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ảnh đầu dò siêu âm rõ; một ý (siêu âm là sóng âm), nhiễu là ba loại sóng điện từ dễ nhầm."
+ },
+ {
+  "id": 1231037,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết '2 chữ số thập phân', '1W' dính số; lời giải bỏ bước đổi cm sang m và tính 4πr².",
+  "moi": {
+   "question": "Một cái loa có công suất 1 W khi mở hết công suất, coi là nguồn âm điểm phát đều theo mọi hướng. Cường độ âm tại điểm cách loa 56,4 cm là bao nhiêu W/m²? (Làm tròn kết quả đến chữ số hàng phần trăm.)",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Loa là nguồn âm điểm phát đều mọi hướng: $I = \\dfrac{P}{4\\pi r^2}$, với $r$ tính bằng mét.</p><p class=\"text-base leading-relaxed my-2\">$r = 56{,}4$ cm $= 0{,}564$ m; $4\\pi r^2 = 4\\pi \\cdot 0{,}564^2 \\approx 4{,}00$ m$^2$.</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{1}{4{,}00} \\approx 0{,}25$ W/m$^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}25$ W/m$^2$.</p>"
+  }
+ },
+ {
+  "id": 1231333,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,974/1,113/1,311 W/m² là số bịa không ứng với lỗi nào; phương án A có khoảng trắng thừa trước dấu chấm.",
+  "moi": {
+   "question": "Một cái loa có công suất 1 W, coi là nguồn âm điểm phát đều theo mọi hướng. Cường độ âm tại điểm cách loa 40 cm là",
+   "options": [
+    "0,199 W/m².",
+    "0,497 W/m².",
+    "0,995 W/m².",
+    "1,989 W/m²."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguồn âm điểm phát đều mọi hướng: $I = \\dfrac{P}{4\\pi r^2}$, với $r$ tính bằng mét.</p><p class=\"text-base leading-relaxed my-2\">$r = 40$ cm $= 0{,}4$ m; $4\\pi r^2 = 4\\pi \\cdot 0{,}16 \\approx 2{,}011$ m$^2$.</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{1}{2{,}011} \\approx 0{,}497$ W/m$^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}995$ W/m$^2$ ứng với $\\dfrac{P}{2\\pi r^2}$ (nửa mặt cầu); $1{,}989$ W/m$^2$ ứng với $\\dfrac{P}{\\pi r^2}$ (diện tích hình tròn); $0{,}199$ W/m$^2$ ứng với $\\dfrac{P}{4\\pi r}$ (quên bình phương $r$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương $r$: $I=P/(4\\pi r)\\approx0{,}199$ W/m².",
+    "C": "Dùng diện tích nửa mặt cầu $2\\pi r^2$ thay cho $4\\pi r^2$.",
+    "D": "Dùng diện tích hình tròn $\\pi r^2$ thay cho mặt cầu $4\\pi r^2$."
+   }
+  }
+ },
+ {
+  "id": 1232292,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 340 km và 204 km không ứng với lỗi tính thật; '340km' dính số; đề viết 'v = 340 m/s' ngoài $…$.",
+  "moi": {
+   "question": "Tốc độ truyền âm trong không khí là $v = 340$ m/s. Khoảng thời gian từ lúc nhìn thấy tia sét đến lúc nghe thấy tiếng sấm là 1 phút. Khoảng cách từ nơi sét đánh đến người quan sát là",
+   "options": [
+    "5,67 m",
+    "340 m",
+    "2,04 km",
+    "20,4 km"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ánh sáng đến gần như tức thì nên 1 phút là thời gian âm truyền từ nơi sét đánh đến người quan sát; âm truyền đều: $s = vt$.</p><p class=\"text-base leading-relaxed my-2\">$t = 1$ phút $= 60$ s; $s = 340 \\cdot 60 = 20\\,400$ m $= 20{,}4$ km.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $340$ m ứng với $t = 1$ s (không đổi phút ra giây); $5{,}67$ m $= \\dfrac{340}{60}$ (chia thay vì nhân); $2{,}04$ km do đổi $20\\,400$ m sang km sai một chữ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy $v/t = 340/60$ thay vì $s = vt$.",
+    "B": "Không đổi 1 phút ra 60 s, coi t = 1 s.",
+    "C": "Đổi 20 400 m sang km sai một chữ số; đúng là 20,4 km."
+   }
+  }
+ },
+ {
+  "id": 1232561,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Bối cảnh có câu thừa, '250kHz' dính số, '1500 mét mỗi giây' viết chữ; ý d diễn đạt lủng củng, lời giải ý d tách hai đoạn và có ⇒.",
+  "moi": {
+   "question": "Cá heo phát ra sóng âm có tần số khoảng 250 kHz để giao tiếp và định vị vật cản, con mồi. Xét tính đúng/sai của các phát biểu sau:",
+   "statements": [
+    {
+     "text": "Sóng âm do cá heo phát ra là sóng siêu âm.",
+     "answer": true
+    },
+    {
+     "text": "Con người có thể nghe được sóng siêu âm.",
+     "answer": false
+    },
+    {
+     "text": "Lấy tốc độ truyền âm trong nước là 1500 m/s. Bước sóng của sóng âm do cá heo phát ra là 0,6 cm.",
+     "answer": true
+    },
+    {
+     "text": "Cá heo bơi thẳng về phía một dãy đá ngầm với tốc độ 72 km/h. Từ lúc phát đến lúc nhận lại tín hiệu phản xạ mất 5 s. Khoảng cách từ cá heo tới dãy đá ngầm lúc nhận lại tín hiệu là 3,8 km.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tần số $250$ kHz lớn hơn $20$ kHz nên là siêu âm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tai người chỉ nghe được âm có tần số từ khoảng $16$ Hz đến $20$ kHz nên không nghe được siêu âm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda = \\dfrac{v}{f} = \\dfrac{1500}{250 \\cdot 10^3} = 6 \\cdot 10^{-3}$ m $= 0{,}6$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $72$ km/h $= 20$ m/s. Gọi $d_0$ là khoảng cách lúc phát; âm đi tới đá rồi quay về gặp cá heo: $1500 \\cdot 5 = d_0 + (d_0 - 20 \\cdot 5)$, nên $d_0 = 3800$ m. Lúc nhận tín hiệu, khoảng cách còn $3800 - 100 = 3700$ m $= 3{,}7$ km chứ không phải $3{,}8$ km.</p>"
+  }
+ },
+ {
+  "id": 1235169,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phân loại âm theo tần số 1200 Hz, bốn phương án ngắn cùng dạng, đáp án A."
+ },
+ {
+  "id": 1236491,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt 'Chọn C.' giữa đoạn rồi mới nêu lý do loại nhiễu; nhiễu chưa nêu lỗi đọc hình tương ứng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên màn hình, một chu kì là khoảng cách giữa hai đỉnh liên tiếp, chiếm 5 ô theo phương ngang; mỗi ô ứng với 1 ms.</p><p class=\"text-base leading-relaxed my-2\">$T = 5 \\cdot 1 = 5$ ms $= 5 \\cdot 10^{-3}$ s.</p><p class=\"text-base leading-relaxed my-2\">$f = \\dfrac{1}{T} = \\dfrac{1}{5 \\cdot 10^{-3}} = 200$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 100 Hz ứng với $T = 10$ ms (coi cả 10 ô là một chu kì); 400 Hz ứng với $T = 2{,}5$ ms (lấy khoảng đỉnh–đáy, chỉ là nửa chu kì); 1000 Hz ứng với $T = 1$ ms (coi một ô là một chu kì).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi cả 10 ô màn hình là một chu kì, T = 10 ms.",
+    "B": "Lấy khoảng đỉnh–đáy (nửa chu kì) làm chu kì, T = 2,5 ms.",
+    "D": "Coi một ô 1 ms là một chu kì."
+   }
+  }
+ },
+ {
+  "id": 1236936,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11"
+  ],
+  "ly_do": "Đề lẫn dòng rác '<br>E.<br>' trước hình; phương án B sai chính tả 'tín hiêu', D thiếu dấu chấm.",
+  "moi": {
+   "question": "Hình bên là bộ thí nghiệm đo tần số sóng âm. Thiết bị số (1) là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218447288-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:293.4px;height:auto\" />",
+   "options": [
+    "Dao động kí điện tử và dây đo.",
+    "Bộ khuếch đại tín hiệu.",
+    "Âm thoa và búa cao su.",
+    "Kẹp giữ âm thoa."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1237236,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề còn hai nhãn rời 'Hình 3<br>Hình 4' không gắn với ảnh (alt Hình 8, 9), 'chu kỳ', phân số 1/4 viết thô; nội dung bốn ý giữ nguyên.",
+  "moi": {
+   "question": "Một cái loa tạo ra sóng âm. Một micro nối với dao động kí điện tử (hình thứ nhất) để ghi tín hiệu của sóng âm này. Dao động kí chuyển tín hiệu từ micro thành hiệu điện thế dao động theo thời gian, cùng chu kì với sóng âm, có biên độ tỉ lệ với biên độ sóng âm. Màn hình dao động kí thu được như hình thứ hai, mỗi ô trên trục đứng ứng với 10 mV, mỗi ô trên trục ngang ứng với 0,50 ms.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218460057-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:166.6px;height:auto\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218460270-hinh-9.webp\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:255.3px;height:auto\" />",
+   "statements": [
+    {
+     "text": "Biên độ của tín hiệu hiệu điện thế hiển thị trên màn hình dao động kí là 80 mV.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tốc độ truyền âm trong không khí là 330 m/s thì bước sóng của sóng âm là 0,495 m.",
+     "answer": true
+    },
+    {
+     "text": "Điều chỉnh loa để năng lượng sóng âm đến micro giảm còn $\\dfrac{1}{4}$ giá trị ban đầu, giữ nguyên các chế độ đo thì biên độ tín hiệu hiệu điện thế giảm còn 20 mV.",
+     "answer": true
+    },
+    {
+     "text": "Điều chỉnh loa để năng lượng sóng âm đến micro giảm còn $\\dfrac{1}{2}$ giá trị ban đầu, giữ nguyên các chế độ đo thì hình trên màn hình có kích thước theo trục ngang như lúc đầu.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1237382,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1236936 (dụng cụ số (1) là dao động kí); hình là nguyên trang SGK thu nhỏ 75 px, có sẵn danh sách 'Dao động kí điện tử và dây đo (1)' nên lộ đáp án."
+ },
+ {
+  "id": 1237602,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải viết 'chọn A' giữa đoạn, thiếu dòng chốt cuối 'Chọn A.'; nội dung đọc hình đúng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đồ thị dao động âm, biên độ là độ cao của đường sóng, tần số là số chu kì trong cùng khoảng thời gian.</p><p class=\"text-base leading-relaxed my-2\">Hình b có đường sóng cao hơn hình a và cùng số chu kì: biên độ tăng, tần số không đổi.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: hình c biên độ giảm; hình d nhiều chu kì hơn (tần số tăng); hình e ít chu kì hơn (tần số giảm).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1241973,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu hỏi phủ định nhưng chữ 'không' chưa in đậm, diễn đạt 'không sử dụng dụng cụ nào trong các dụng cụ dưới đây' dài.",
+  "moi": {
+   "question": "Trong thí nghiệm đo tần số âm, dụng cụ nào sau đây <strong>không</strong> được sử dụng?"
+  }
+ },
+ {
+  "id": 1247590,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "'vật lý', '0,02125' và '2,1' trong $…$ chưa dùng {,}; câu 'âm cơ bản mà tai người này nghe được là 4000 Hz' dễ hiểu nhầm là giới hạn nghe.",
+  "moi": {
+   "question": "Xét về phương diện vật lí, ống tai người có thể xem như một ống chứa không khí dài $L$, một đầu kín (màng nhĩ) và một đầu hở (hình bên). Tần số âm cơ bản cộng hưởng trong ống tai là 4000 Hz. Cho tốc độ truyền âm trong không khí là 340 m/s. Xác định chiều dài $L$ của ống tai theo đơn vị centimét (làm tròn kết quả đến chữ số hàng phần mười).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218724473-hinh-16.jpg\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:227px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ống tai coi như ống khí một đầu kín (màng nhĩ là nút), một đầu hở (bụng). Với âm cơ bản, chiều dài ống bằng một phần tư bước sóng: $L = \\dfrac{\\lambda}{4} = \\dfrac{v}{4f}$.</p><p class=\"text-base leading-relaxed my-2\">$L = \\dfrac{340}{4 \\cdot 4000} = 0{,}02125$ m $\\approx 2{,}1$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}1$ cm.</p>"
+  }
+ },
+ {
+  "id": 1346885,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý tính bước sóng đứng trước ý nhận biết 'sóng dọc'; '$\\lambda =3,4 m.$' để đơn vị trong $…$ và dấu phẩy không {,}; lời giải ý c tách hai đoạn.",
+  "moi": {
+   "question": "Một chiếc loa bluetooth mini phát ra âm có tần số 100 Hz. Tốc độ truyền âm trong không khí khoảng 340 m/s.",
+   "statements": [
+    {
+     "text": "Sóng âm do chiếc loa phát ra có bản chất là sóng cơ.",
+     "answer": true
+    },
+    {
+     "text": "Con người không thể nghe được sóng âm có tần số 100 Hz.",
+     "answer": false
+    },
+    {
+     "text": "Sóng âm này truyền trong không khí là sóng dọc.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng của sóng âm này trong không khí là $\\lambda = 3{,}4$ m.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sóng âm là sóng cơ: dao động lan truyền trong môi trường vật chất (rắn, lỏng, khí).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tai người nghe được âm có tần số từ khoảng $16$ Hz đến $20\\,000$ Hz; $100$ Hz nằm trong dải này nên nghe được.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong chất khí, các phần tử dao động theo phương trùng với phương truyền sóng nên sóng âm là sóng dọc.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\lambda = \\dfrac{v}{f} = \\dfrac{340}{100} = 3{,}4$ m.</p>"
+  }
+ },
+ {
+  "id": 1473181,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính 2 bước từ dao động kí, ba nhiễu đúng là ba lỗi tính đã kiểm (167, 0,5, 56 Hz), đáp án D."
+ },
+ {
+  "id": 1473182,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề xưng 'Em đếm được', thiếu chủ thể 'của dao động kí'; nhiễu đã kiểm đúng lỗi (1500, 625, 250 Hz).",
+  "moi": {
+   "question": "Núm TIME/DIV của dao động kí đặt ở 0,5 ms/ô. Đếm được 6 đỉnh dương liên tiếp; từ đỉnh đầu đến đỉnh cuối cách nhau 8,0 ô. Tần số của âm là"
+  }
+ },
+ {
+  "id": 1473183,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề cụt 'Núm TIME/DIV ở…' không nói của dao động kí, 'Tần số là' thiếu chủ thể; nhiễu đã kiểm đúng lỗi.",
+  "moi": {
+   "question": "Núm TIME/DIV của dao động kí đặt ở 0,2 ms/ô. Bốn chu kì liên tiếp chiếm 8,0 ô. Tần số của âm là"
+  }
+ },
+ {
+  "id": 1473184,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề mở bằng 'Giữ nguyên âm thoa…' dựa vào câu trước, đứng riêng thì thiếu bối cảnh dao động kí.",
+  "moi": {
+   "question": "Một âm thoa có tần số 440 Hz. Núm TIME/DIV của dao động kí đặt ở 0,5 ms/ô. Trên màn hình, hai chu kì liên tiếp của tín hiệu chiếm khoảng"
+  }
+ },
+ {
+  "id": 1551064,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn không có <p>, dẫn 'Theo bài', thiếu 'Chọn A.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ cao của âm là đặc trưng sinh lí gắn với tần số $f$: tần số lớn thì âm nghe thanh (cao), tần số nhỏ thì âm nghe trầm (thấp).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: mức cường độ âm gắn với độ to; dạng đồ thị dao động âm gắn với âm sắc; tốc độ truyền âm do môi trường quyết định.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551065,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chữ trơn không có <p>, thiếu dòng chốt 'Chọn B.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng một nốt nên cùng tần số âm cơ bản (cùng độ cao); đề cho cùng độ to nên độ to và cường độ âm không giúp phân biệt.</p><p class=\"text-base leading-relaxed my-2\">Hai nhạc cụ có các hoạ âm với tỉ lệ khác nhau nên đồ thị dao động âm khác nhau; tai phân biệt hai âm nhờ âm sắc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1551066,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn dẫn 'Bài ghi', không <p>, thiếu 'Chọn C.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mức cường độ âm $L = 10\\lg\\dfrac{I}{I_0}$ có đơn vị đêxiben (dB).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $\\text{W/m}^2$ là đơn vị của cường độ âm $I$; Hz là đơn vị tần số; W là đơn vị công suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551071,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề 'Giữ nguyên ống' dựa vào bài học, đứng riêng không rõ ống nào; lời giải chữ trơn thiếu 'Chọn C.'.",
+  "moi": {
+   "question": "Trong thí nghiệm đo tốc độ truyền âm trong không khí, giữ nguyên nhiệt độ phòng, tăng tần số máy phát từ $500$ Hz lên $1000$ Hz. Khi đó tốc độ truyền âm $v$ và bước sóng $\\lambda$ thay đổi như thế nào?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ truyền âm do môi trường và nhiệt độ quyết định; hai yếu tố này giữ nguyên nên $v$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Từ $v = \\lambda f$: $\\lambda = \\dfrac{v}{f}$, $f$ tăng gấp đôi thì $\\lambda$ giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: âm có tần số cao không truyền nhanh hơn nên $v$ không tăng; $\\lambda$ tỉ lệ nghịch với $f$ nên không giữ nguyên hay tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551072,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chữ trơn dẫn 'Bài nêu', không <p>, thiếu 'Chọn D.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ truyền âm do tính chất của môi trường (rắn, lỏng, khí) và nhiệt độ của môi trường quyết định.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: đổi tần số của nguồn chỉ làm bước sóng $\\lambda = \\dfrac{v}{f}$ đổi theo; biên độ và độ to liên quan đến năng lượng sóng, không làm âm truyền nhanh hay chậm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551076,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một câu chữ trơn, không nêu lý do loại nhiễu, thiếu 'Chọn C.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tiếng rót do cột không khí phía trên mặt nước cộng hưởng; cột khí càng ngắn thì bước sóng cộng hưởng càng ngắn, tần số càng lớn.</p><p class=\"text-base leading-relaxed my-2\">Rót thêm nước, cột khí ngắn dần nên tần số tăng, tiếng nghe cao dần.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: khối lượng nước không quyết định độ cao; âm vẫn truyền trong không khí nên tốc độ truyền âm không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551077,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải Đ–S gộp một đoạn, không tách a)–d) mỗi ý một <p> theo quy tắc mục 7.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Luồng hơi thổi ngang miệng chai làm cột không khí trong chai dao động và phát âm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ cao do tần số của cột khí quyết định, không do khối lượng nước; chai nhiều nước có cột khí ngắn nên kêu cao hơn chứ không thấp hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cột khí càng ngắn thì bước sóng cộng hưởng càng ngắn, $f = \\dfrac{v}{\\lambda}$ càng lớn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mỗi chai một nốt khác nghĩa là khác tần số, tức khác độ cao, chứ không chỉ khác độ to.</p>"
+  }
+ },
+ {
+  "id": 1551078,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải Đ–S gộp hai câu, không tách a)–d) và không nói ý a, c đúng vì sao.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tai người nghe được âm có tần số từ khoảng $16$ Hz đến $20\\,000$ Hz.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tần số càng lớn thì âm nghe càng thanh (cao) chứ không trầm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhạc cụ phát âm cơ bản tần số $f_0$ kèm các hoạ âm $2f_0$, $3f_0$, … với cường độ khác nhau tuỳ nhạc cụ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Âm sắc phụ thuộc tỉ lệ các hoạ âm (dạng đồ thị dao động), nên hai âm cùng $f_0$ vẫn có thể khác âm sắc.</p>"
+  }
+ },
+ {
+  "id": 1551080,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải Đ–S hai câu chung, không tách a)–d), ý c chưa có số so sánh.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trong một chu kì sóng truyền được một bước sóng nên $v = \\lambda f$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong không khí, $v \\approx 331 + 0{,}6\\,t$ (m/s) với $t$ tính bằng °C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở $30$ °C: $v \\approx 331 + 0{,}6 \\cdot 30 = 349$ m/s, lớn hơn $v \\approx 343$ m/s ở $20$ °C, nên âm truyền nhanh hơn chứ không chậm hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v$ do môi trường và nhiệt độ quyết định; tần số tăng gấp đôi thì $\\lambda$ giảm một nửa, $v$ không đổi.</p>"
+  }
+ },
+ {
+  "id": 1552701,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên bốn ý với câu 1551077 (chỉ đảo thứ tự, đặt ý thông hiểu 'cột ngắn → tần số lớn' lên đầu)."
+ },
+ {
+  "id": 1552702,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên bốn ý với câu 1551078 (chỉ đảo thứ tự ý b, c)."
+ },
+ {
+  "id": 1552704,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên bốn ý với câu 1551080; thứ tự đặt ý so sánh 30 °C trước công thức $v \\approx 331 + 0{,}6t$ kém hơn bản gốc."
+ }
+]

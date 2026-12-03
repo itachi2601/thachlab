@@ -1,0 +1,764 @@
+[
+ {
+  "id": 1193587,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "Một điện tích điểm Q = -8.10<sup>−10</sup> C đặt trong chân không. Điểm A cách Q một khoảng<br>20 cm",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trường xung quanh điện tích Q là điện trường đều",
+     "answer": false
+    },
+    {
+     "text": "Vectơ cường độ điện trường tại A có chiều hướng lại gần điện tích Q.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường tại A là 1,8 V/m.",
+     "answer": false
+    },
+    {
+     "text": "Lực điện tác dụng lên điện tích q = 2.10<sup>−9</sup> C tại A là 36.10<sup>−5</sup> N",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích điểm $Q = -8.10^{-10}$ C, điểm A cách Q một đoạn $r = 0{,}2$ m nên $E_A = k\\dfrac{|Q|}{r^2} = 9.10^9\\cdot\\dfrac{8.10^{-10}}{0{,}2^2} = 180\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Điện trường của điện tích điểm có độ lớn giảm theo khoảng cách ($E \\sim 1/r^2$) và hướng thay đổi theo vị trí, nên không phải điện trường đều.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q \\lt 0$ nên vectơ cường độ điện trường tại A hướng về phía Q (lại gần Q).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E_A = 180\\ \\text{V/m}$, chứ không phải $1{,}8$ V/m.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $F = |q|E = 2.10^{-9}\\cdot 180 = 3{,}6.10^{-7}\\ \\text{N} = 36.10^{-8}\\ \\text{N}$, chứ không phải $36.10^{-5}$ N.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194575,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "$E=\\frac{\\left|Q\\right|}{4\\pi \\varepsilon_0r}$ .",
+    "$E=k\\frac{\\left|Q\\right|}{4\\pi \\varepsilon_0r^2}$ .",
+    "$E=\\frac{\\left|Q\\right|}{4\\pi \\varepsilon_0r^2}$ .",
+    "$E=\\frac{\\left|Q\\right|}{k.r^2}$ ."
+   ],
+   "question": "Cường độ điện trường do một điện tích điểm Q đặt trong chân không gây ra tại một điểm cách nó một khoảng r được tính bằng công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường của điện tích điểm là lực tác dụng lên một đơn vị điện tích thử: $E = \\dfrac{F}{|q|}$, với $F = k\\dfrac{|Qq|}{r^2}$ và $k = \\dfrac{1}{4\\pi\\varepsilon_0}$ trong chân không.</p><p class=\"text-base leading-relaxed my-2\">$E = \\dfrac{k|Q|}{r^2} = \\dfrac{|Q|}{4\\pi\\varepsilon_0r^2}$</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A có $r$ bậc một ở mẫu; điện trường của điện tích điểm giảm theo bình phương khoảng cách.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B có thêm hệ số $k$ dù mẫu đã có $4\\pi\\varepsilon_0$ (tức $k$ đã có sẵn); như vậy $k$ xuất hiện hai lần và sai thứ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: D đưa $k$ xuống mẫu số; nhưng $k = \\dfrac{1}{4\\pi\\varepsilon_0}$ ở tử số: $E = k\\dfrac{|Q|}{r^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194784,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 3,
+   "options": [
+    "$E=\\frac{q}{F}$ .",
+    "$E=\\frac{m}{q}$ .",
+    "$E=\\frac{F}{m}$ .",
+    "$E=\\frac{F}{q}$ ."
+   ],
+   "question": "Một điện tích dương q có khối lượng m đặt tại một điểm trong điện trường thì chịu một lực điện có độ lớn F. Cường độ điện trường tại điểm đó có độ lớn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường tại một điểm được xác định bằng tỉ số giữa độ lớn lực điện tác dụng lên điện tích thử đặt tại điểm đó và độ lớn của điện tích đó.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: $E = \\dfrac{F}{|q|}$</p><p class=\"text-base leading-relaxed my-2\">Với điện tích dương $q$, ta có $E = \\dfrac{F}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng $m$ không liên quan đến định nghĩa cường độ điện trường nên loại các phương án A, B, C.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>D</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196106,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "$q_1$  là điện tích dương,  $q_2$  là điện tích âm.",
+    "$q_1$  là điện tích âm,  $q_2$  là điện tích dương.",
+    "$q_1$  và  $q_2$  cùng là điện tích dương.",
+    "$q_1$  và  $q_2$  cùng là điện tích âm."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217108144-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Hình bên là đường sức điện của điện trường gây ra bởi hai điện tích  $q_1$ và  $q_2.$ Phát biểu nào sau đây đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường sức điện đi ra từ điện tích dương và đi vào điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">Quanh $q_2$ các mũi tên đều hướng ra xa $q_2$ (kể cả đoạn thẳng nối hai điện tích hướng từ $q_2$ sang $q_1$)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow q_2\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">Quanh $q_1$ các mũi tên đều hướng vào $q_1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow q_1\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $q_1\\gt0;q_2\\lt0$ đảo chiều mũi tên; cùng dương hay cùng âm thì đường sức không thể có đường đi từ điện tích này sang điện tích kia như trên hình.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196637,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 3,
+   "options": [
+    "I và IV.",
+    "II và IV.",
+    "III và IV.",
+    "I và II."
+   ],
+   "question": "Các hình dưới đây mô tả vector cường độ điện trường  $\\vec{E}$  tại một điểm M trong điện trường của một điện tích Q. Hãy xác định hình vẽ không chính xác.<br>I<br>II<br>III<br>IV<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217121908-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217122086-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217122258-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217122486-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường của điện tích điểm $Q$ có phương là đường thẳng nối $Q$ với điểm M; chiều hướng ra xa $Q$ nếu $Q\\gt0$ và hướng về phía $Q$ nếu $Q\\lt0$. Đề hỏi hình vẽ KHÔNG chính xác.</p><p class=\"text-base leading-relaxed my-2\">Hình I: $Q\\gt0$ nằm phía dưới bên trái M, $\\vec E_M$ phải hướng lên trên bên phải (ra xa $Q$ dọc đường $QM$) nhưng vẽ hướng thẳng xuống, nên sai.</p><p class=\"text-base leading-relaxed my-2\">Hình II: $Q\\lt0$ nằm phía trên M, $\\vec E_M$ phải hướng lên (về phía $Q$) nhưng vẽ hướng sang phải, nên sai.</p><p class=\"text-base leading-relaxed my-2\">Hình III: $Q\\gt0$ nằm bên trái M, $\\vec E_M$ hướng sang phải (ra xa $Q$), đúng. Hình IV: $Q\\lt0$ nằm dưới M, $\\vec E_M$ hướng xuống (về phía $Q$), đúng.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: các phương án A, B, C đều có chứa hình IV hoặc hình III, mà hai hình này vẽ đúng; chỉ cặp I và II đều sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1348463,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": "108",
+   "question": "Một điện tích điểm <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791224944459-hinh-12.png\" alt=\"Hình 12\" class=\"eq\" style=\"width:98.8px;height:16.9px\" /> Độ lớn cường độ điện trường do điện tích đó gây ra tại điểm cách nó <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791224944632-hinh-13.png\" alt=\"Hình 13\" class=\"eq\" style=\"width:36.9px;height:12.8px\" />trong không khí là bao nhiêu kV/m?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường của điện tích điểm trong không khí: $E=\\dfrac{k|Q|}{r^2}$ (không phụ thuộc dấu của Q).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=\\dfrac{9\\cdot10^{9}\\cdot3\\cdot10^{-8}}{(0{,}05)^2}=1{,}08\\cdot10^{5}\\ \\text{V/m}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=108\\ \\text{kV/m}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1474897,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218888903-hinh-23.png\" alt=\"Hình 23\" class=\"eq\" style=\"width:76.9px;height:31.6px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216573947-hinh-24.png\" alt=\"Hình 24\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218889061-hinh-25.png\" alt=\"Hình 25\" class=\"eq\" style=\"width:77px;height:32.8px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218889324-hinh-26.png\" alt=\"Hình 26\" class=\"eq\" style=\"width:85.1px;height:32.5px\" />"
+   ],
+   "question": "Công thức xác định cường độ điện trường gây ra bởi điện tích điểm Q > 0, tại một điểm trong chân không cách điện tích điểm một khoảng r là: (lấy chiều của véctơ khoảng cách làm chiều dương):",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường của điện tích điểm $Q$ trong chân không tại điểm cách nó $r$: $E=k\\dfrac{|Q|}{r^2}=9.10^9\\dfrac{|Q|}{r^2}$. Với $Q\\gt 0$ véctơ $\\vec E$ hướng ra xa Q, cùng chiều dương đã chọn nên $E\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B có dấu trừ nên cho $E\\lt 0$, trái với chiều dương đã chọn.</p><p class=\"text-base leading-relaxed my-2\">Phương án C và D có $r$ ở mẫu số (không bình phương) nên sai, D còn có dấu trừ.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506000,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "Hình 3.",
+    "Hình 2.",
+    "Hình 4.",
+    "Hình 1."
+   ],
+   "question": "Đồ thị nào trong hình vẽ phản ánh sự phụ thuộc của độ lớn cường độ điện trường E của một điện tích điểm vào khoảng cách r từ điện tích đó đến điểm mà ta xét?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218885797-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:123.5px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506098,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": "4500",
+   "question": "Một điện tích điểm <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218894669-hinh-24.png\" alt=\"Hình 24\" class=\"eq\" style=\"width:87px;height:17.2px\" /> đặt tại điểm O trong chân không. Cường độ điện trường do Q gây ra tại M cách O một đoạn 10 cm có độ lớn là bao nhiêu Vôn/mét (V/m)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường của điện tích điểm trong chân không: $E=k\\dfrac{|Q|}{r^2}$ với $Q=5.10^{-9}\\ C$, $r=10\\ cm=0,1\\ m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=9.10^9\\cdot\\dfrac{5.10^{-9}}{0,1^2}=4500\\ V/m$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506220,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B5_tat_ca_dap_an_khac"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 3,
+   "options": [
+    "A là điện tích dương, B là điện tích âm.",
+    "A là điện tích âm, B là điện tích dương.",
+    "Cả A và B là điện tích dương.",
+    "Cả A và B là điện tích âm."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218898345-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:154.9px;height:auto\" />Trên hình bên có vẽ một số đường sức của hệ thống hai điện tích điểm A và B. Chọn kết luận đúng.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường sức điện đi ra từ điện tích dương và đi vào điện tích âm.</p><p class=\"text-base leading-relaxed my-2\">Trong hình, các mũi tên của đường sức đều hướng vào cả hai điện tích A và B, và các đường sức đẩy nhau ở khoảng giữa nên A, B cùng dấu.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Cả A và B là điện tích âm. Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506269,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "Đặt một điện tích <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218903142-hinh-19.png\" alt=\"Hình 19\" class=\"eq\" style=\"width:89.1px;height:17.2px\" />đặt tại điểm A trong không khí. Hai điểm M và N cùng nằm trên môt đường sức điện lần lượt cách A 5 cm và 10 cm. Lấy <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218903302-hinh-20.png\" alt=\"Hình 20\" class=\"eq\" style=\"width:124.7px;height:14.1px\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện tích Q thiếu electron.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường do <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218903454-hinh-21.png\" alt=\"Hình 21\" class=\"eq\" style=\"width:16.2px;height:20.1px\" /> gây ra tại điểm M nhỏ hơn tại điểm <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218903697-hinh-22.png\" alt=\"Hình 22\" class=\"eq\" style=\"width:19.9px;height:15.5px\" />",
+     "answer": false
+    },
+    {
+     "text": "Véctơ cường độ điện trường do Q gây ra tại M và N luôn cùng hướng.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn cường độ điện trường do <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218903843-hinh-23.png\" alt=\"Hình 23\" class=\"eq\" style=\"width:16.2px;height:20.1px\" /> gây ra tại M  là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218904108-hinh-24.png\" alt=\"Hình 24\" class=\"eq\" style=\"width:77.1px;height:12px\" />",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q=5.10^{-8}\\ C\\gt0$ nên Q là điện tích dương, thiếu electron.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E=k\\dfrac{|Q|}{r^2}$ giảm khi $r$ tăng: $E_M=9.10^9\\cdot\\dfrac{5.10^{-8}}{0,05^2}=1,8.10^5\\ V/m$ lớn hơn $E_N=\\dfrac{1,8.10^5}{4}=4,5.10^4\\ V/m$ vì M gần A hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. M, N nằm trên cùng một đường sức xuất phát từ điện tích dương nên véctơ cường độ điện trường tại hai điểm cùng hướng ra xa A.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E_M=1,8.10^5\\ V/m$, khác $2880\\ V/m$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506582,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218920687-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:22.5px;height:45px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218920884-hinh-3.png\" alt=\"Hình 3\" class=\"eq\" style=\"width:41.5px;height:48px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218921301-hinh-4.png\" alt=\"Hình 4\" class=\"eq\" style=\"width:34.8px;height:45px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218921460-hinh-5.png\" alt=\"Hình 5\" class=\"eq\" style=\"width:41.9px;height:44px\" />."
+   ],
+   "question": "Đặt điện tích điểm Q trong chân không, điểm M cách Q một đoạn r. Biểu thức xác định cường độ điện trường do điện tích Q gây ra tại M là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường do điện tích điểm $Q$ gây ra tại điểm cách $Q$ đoạn $r$ trong chân không được suy ra từ định luật Cu-lông: $E=\\dfrac{F}{|q|}=k\\dfrac{|Q|}{r^2}$ (giảm theo bình phương khoảng cách).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: phương án A là $\\dfrac{|Q|}{kr}$, đơn vị $\\text{C}^3/(\\text{N}\\cdot\\text{m}^3)$ chứ không phải $\\text{N/C}$ và $k$ phải nằm ở tử số; phương án B là $k\\dfrac{|Q|^2}{r}$, đơn vị $\\text{N}\\cdot\\text{m}$ (năng lượng), không phải $\\text{N/C}$; phương án D có $k^2$ và hệ số $2$ vô nghĩa, đơn vị $\\text{N}^2\\text{m}^3/\\text{C}^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1513115,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "18000 V/m, hướng về phía nó.",
+    "18000 V/m, hướng ra xa nó.",
+    "18.10<sup>9</sup> V/m, hướng về phía nó.",
+    "18.10<sup>9</sup> V/m, hướng ra xa nó."
+   ],
+   "question": "Một điện tích 2 μC đặt trong chân không sinh ra điện trường tại một điểm cách nó 1 m có độ lớn và hướng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường của điện tích điểm trong chân không: $E = k\\dfrac{|q|}{r^2}$; điện tích dương thì $\\vec E$ hướng ra xa điện tích.</p><p class=\"text-base leading-relaxed my-2\">$E = k\\dfrac{|q|}{r^2} = 9\\cdot 10^{9}\\cdot \\dfrac{2\\cdot 10^{-6}}{1^2} = 18000$ V/m.</p><p class=\"text-base leading-relaxed my-2\">A sai vì hướng về phía điện tích chỉ đúng với điện tích âm, còn $q = 2\\ \\mu\\text{C} \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">C và D sai vì $18\\cdot 10^{9}$ V/m là thay $q = 2$ C, quên đổi $2\\ \\mu\\text{C} = 2\\cdot 10^{-6}$ C.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540384,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "Điện tích Q.",
+    "Điện tích thử q.",
+    "Khoảng cách r từ Q đến q.",
+    "Hằng số điện môi của môi trường."
+   ],
+   "question": "Đại lượng nào dưới đây không liên quan đến cường độ điện trường của một điện tích điểm Q tại một điểm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường do điện tích điểm $Q$ gây ra tại một điểm cách nó khoảng $r$ trong môi trường có hằng số điện môi $\\varepsilon$ được xác định bởi:</p><p class=\"text-base leading-relaxed my-2\">$E = k\\dfrac{|Q|}{\\varepsilon r^2}$ với $k = 9.10^9 \\, \\text{N.m}^2/\\text{C}^2$.</p><p class=\"text-base leading-relaxed my-2\">Công thức này cho thấy $E$ phụ thuộc vào điện tích nguồn $Q$, khoảng cách $r$ và hằng số điện môi $\\varepsilon$ của môi trường.</p><p class=\"text-base leading-relaxed my-2\">Điện tích thử $q$ chỉ dùng để nhận biết điện trường (lực $\\vec{F} = q\\vec{E}$), không xuất hiện trong biểu thức của $E$.</p><p class=\"text-base leading-relaxed my-2\">Vậy đại lượng không liên quan là điện tích thử $q$, đáp án <b>B</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540388,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "rA = 2rB",
+    "rB = 2rA",
+    "rA = 4rB",
+    "rB = 4rA"
+   ],
+   "question": "Cường độ điện trường của một điện tích điểm tại A bằng 36 V/m, tại B bằng 9 V/m. Nếu hai điểm A, B nằm trên cùng một đường sức cách điện tích Q một khoảng rA và rB thì kết luận nào sau đây đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường điểm điện tích: $E = k\\dfrac{|Q|}{r^2}$, tức $E\\sim 1/r^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{E_A}{E_B} = \\dfrac{r_B^2}{r_A^2} = \\dfrac{36}{9} = 4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{r_B}{r_A} = 2$ nên $r_B = 2r_A$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $r_A=2r_B$ đảo tỉ lệ (điểm có E lớn hơn thì gần Q hơn); $r_A=4r_B$ hay $r_B=4r_A$ là lấy tỉ số 4 mà quên khai căn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540408,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "534.10<sup>5</sup> V/m",
+    "5625 V/m",
+    "5625 V/m<sup>2</sup>",
+    "3.10<sup>4</sup> V/m"
+   ],
+   "question": "Một quả cầu nhỏ mang điện tích 10<sup>−9</sup> C đặt trong không khí. Một con muỗi bay ngang qua một điểm cách tâm quả cầu 4 cm. Hỏi tại điểm này, cường độ điện trường do quả cầu gây ra là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quả cầu nhỏ mang điện coi như điện tích điểm đặt trong không khí ($\\varepsilon\\approx 1$), nên dùng $E=k\\dfrac{|q|}{r^2}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi: $r=4\\ \\text{cm}=0{,}04\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$E=k\\dfrac{|q|}{r^2}=9\\cdot 10^{9}\\cdot\\dfrac{10^{-9}}{(0{,}04)^2}=5625\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">C sai vì đúng con số 5625 nhưng ghi đơn vị V/m$^2$: cường độ điện trường có đơn vị V/m.</p><p class=\"text-base leading-relaxed my-2\">A, D không đúng vì $534\\cdot 10^{5}\\ \\text{V/m}$ và $3\\cdot 10^{4}\\ \\text{V/m}$ đều lớn hơn nhiều so với $5625\\ \\text{V/m}$ tính được.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540429,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "[TF] Hai điểm A và B cách nhau 10 cm trong chân không. Đặt điện tích điểm Q = 4.$10^{-8}$C tại điểm A.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trường do điện tích Q gây ra xung quanh nó là điện trường đều.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do điện tích Q gây ra tại điểm B có chiều hướng về phía điện tích Q.",
+     "answer": false
+    },
+    {
+     "text": "Gọi M là trung điểm của AB. Cường độ điện trường do Q gây ra tại M có độ lớn gấp đôi cường độ điện trường do Q gây ra tại B.",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn cường độ điện trường do Q gây ra tại B là 36000 V/m.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích $Q=4\\cdot10^{-8}\\ C\\gt0$ đặt tại A, $AB=0{,}1\\ m$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Điện trường của điện tích điểm không đều (độ lớn giảm theo khoảng cách, phương thay đổi).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q\\gt0$ nên vectơ cường độ điện trường tại B hướng ra xa Q, không hướng về phía Q.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E\\sim\\dfrac{1}{r^2}$ và $r_M=\\dfrac{r_B}{2}$ nên $E_M=4E_B$, không phải gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_B=9\\cdot10^9\\cdot\\dfrac{4\\cdot10^{-8}}{0{,}1^2}=36000\\ V/m$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540432,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": "4500",
+   "question": "Một điện tích điểm q = 5.$10^{-9}$ C đặt tại điểm A trong chân không. Cường độ điện trường của q gây ra tại điểm B cách A một khoảng 10cm có độ lớn bằng bao nhiêu V/m?<br>[[4500]]",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ điện trường của điện tích điểm: $E=k\\dfrac{|q|}{r^2}$ với $r=10\\ cm=0{,}1\\ m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=9\\cdot10^9\\cdot\\dfrac{5\\cdot10^{-9}}{0{,}1^2}=4500\\ V/m$. Đáp số: 4500.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540507,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "q = - 40 μC.",
+    "q = + 40 μC.",
+    "q = - 36 μC.",
+    "q = + 36 μC."
+   ],
+   "question": "Một điện tích điểm q được đặt trong điện môi đồng tính vô hạn có hằng số điện môi là 2,5. Tại một điểm M cách q một đoạn 0,4 m, điện trường có cường độ  $9.10^5$ V/m và hướng về phía điện tích q. Dấu và độ lớn của q là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường của điện tích điểm trong điện môi: $E=\\dfrac{k|q|}{\\varepsilon r^2}$; điện trường hướng về phía $q$ thì $q\\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$|q|=\\dfrac{E\\varepsilon r^2}{k}=\\dfrac{9.10^5\\cdot 2{,}5\\cdot 0{,}4^2}{9.10^9}=4.10^{-5}\\ \\text{C}=40\\ \\mu\\text{C}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $+40\\ \\mu$C sai dấu (điện trường hướng vào điện tích thì điện tích âm); 36 μC không đúng vì phép tính cho đúng 40 μC.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542851,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "Dạng vật chất tồn tại xung quanh điện tích và truyền tương tác giữa các điện tích",
+    "Một đường tưởng tượng nối các điện tích với nhau",
+    "Lực tác dụng giữa hai điện tích đứng yên",
+    "Dòng các hạt mang điện chuyển động có hướng"
+   ],
+   "question": "Điện trường là gì?",
+   "difficulty": "de",
+   "explanation": "Bài nêu: điện trường là dạng vật chất tồn tại xung quanh điện tích, truyền tương tác giữa các điện tích.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542852,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "Làm nóng các vật đặt trong nó",
+    "Tác dụng lực điện lên các điện tích khác đặt trong nó",
+    "Làm các điện tích đứng yên mất điện",
+    "Làm các vật trung hoà bị phân rã"
+   ],
+   "question": "Tính chất cơ bản của điện trường là gì?",
+   "difficulty": "de",
+   "explanation": "Tính chất cơ bản của điện trường là tác dụng lực điện lên các điện tích đặt trong nó.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542853,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "các điện tích chuyển động đều gây ra",
+    "các điện tích đứng yên gây ra",
+    "dòng điện không đổi gây ra",
+    "các vật trung hoà về điện gây ra"
+   ],
+   "question": "Điện trường tĩnh là điện trường do",
+   "difficulty": "de",
+   "explanation": "Điện trường tĩnh là điện trường do các điện tích đứng yên gây ra.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542854,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 1,
+   "options": [
+    "Cùng phương, cùng chiều với $\\vec{E}$",
+    "Cùng phương, ngược chiều với $\\vec{E}$",
+    "Vuông góc với $\\vec{E}$",
+    "Hợp với $\\vec{E}$ một góc bất kì"
+   ],
+   "question": "Đặt điện tích thử $q<0$ trong điện trường có vector cường độ $\\vec{E}$. Lực điện $\\vec{F}$ tác dụng lên $q$ có hướng thế nào so với $\\vec{E}$?",
+   "difficulty": "de",
+   "explanation": "Bài nêu: nếu $q<0$ thì $\\vec{F}\\uparrow \\downarrow \\vec{E}$.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542855,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "tiếp tuyến tại mỗi điểm của nó là giá của vector cường độ điện trường tại điểm đó",
+    "điện tích thử luôn chuyển động dọc theo nó với vận tốc không đổi",
+    "có hình tròn bao quanh điện tích",
+    "nối hai điện tích cùng dấu với nhau"
+   ],
+   "question": "Đường sức điện là đường mà",
+   "difficulty": "de",
+   "explanation": "Đường sức điện có tiếp tuyến tại mỗi điểm là giá của $\\vec{E}$ tại điểm đó.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542856,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 2,
+   "options": [
+    "Là đường khép kín",
+    "Đi ra từ điện tích âm và kết thúc ở điện tích dương",
+    "Đi ra từ điện tích dương và kết thúc ở điện tích âm",
+    "Có thể cắt nhau tại điểm có điện trường mạnh"
+   ],
+   "question": "Đường sức của điện trường tĩnh có đặc điểm nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "Đường sức điện tĩnh không khép kín, đi ra từ điện tích dương và kết thúc ở điện tích âm; các đường sức không cắt nhau.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542857,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "Xét các phát biểu về đường sức điện:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Các đường sức điện không cắt nhau.",
+     "answer": true
+    },
+    {
+     "text": "Nơi đường sức mau (dày) thì cường độ điện trường lớn.",
+     "answer": true
+    },
+    {
+     "text": "Đường sức điện của điện trường tĩnh là đường khép kín.",
+     "answer": false
+    },
+    {
+     "text": "Nơi đường sức thưa thì cường độ điện trường nhỏ.",
+     "answer": true
+    }
+   ],
+   "explanation": "Đường sức không cắt nhau, mau thì E lớn, thưa thì E nhỏ; đường sức điện tĩnh không khép kín.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542858,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "question": "Xét vector cường độ điện trường do điện tích điểm $Q$ gây ra tại điểm $M$:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phương của $\\vec{E}$ là đường thẳng nối $Q$ và $M$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $Q>0$ thì $\\vec{E}$ hướng ra xa $Q$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $Q<0$ thì $\\vec{E}$ hướng ra xa $Q$.",
+     "answer": false
+    },
+    {
+     "text": "Điểm đặt của $\\vec{E}$ là tại điểm $M$ đang xét.",
+     "answer": true
+    }
+   ],
+   "explanation": "Bài nêu: điểm đặt tại điểm xét, phương là đường nối $Q$ và $M$, chiều ra xa $Q$ nếu $Q>0$ và hướng về $Q$ nếu $Q<0$.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542859,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": "1",
+   "question": "Tại mỗi điểm trong điện trường vẽ được bao nhiêu đường sức điện đi qua? (nhập một số)",
+   "difficulty": "de",
+   "explanation": "Bài nêu: tại mỗi điểm chỉ vẽ được một và chỉ một đường sức đi qua.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542860,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": "1",
+   "question": "Hằng số điện môi $\\varepsilon$ của chân không (và không khí) xấp xỉ bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "Bài nêu: với chân không và không khí $\\varepsilon \\approx 1$.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542861,
+  "chu_de": "Cường độ điện trường của điện tích điểm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cường độ điện trường của điện tích điểm",
+   "answer": 0,
+   "options": [
+    "$E=k\\dfrac{\\left| Q \\right|}{\\varepsilon r^{2}}$",
+    "$E=k\\dfrac{\\left| Q \\right|}{\\varepsilon r}$",
+    "$E=k\\dfrac{\\varepsilon r^{2}}{\\left| Q \\right|}$",
+    "$E=k\\dfrac{\\left| Q \\right|r^{2}}{\\varepsilon}$"
+   ],
+   "question": "Độ lớn cường độ điện trường do điện tích điểm $Q$ gây ra tại điểm cách nó khoảng $r$ trong môi trường có hằng số điện môi $\\varepsilon$ là",
+   "difficulty": "de",
+   "explanation": "Công thức trong bài: $E=k\\dfrac{\\left| Q \\right|}{\\varepsilon r^{2}}$.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ }
+]

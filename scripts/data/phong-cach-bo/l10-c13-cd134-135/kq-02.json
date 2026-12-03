@@ -1,0 +1,542 @@
+[
+ {
+  "id": 682205,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án C, D viết sai chính tả 'nhiêu liệu'; sửa thành 'nhiên liệu', nội dung giữ nguyên.",
+  "moi": {
+   "options": [
+    "thay đổi lực phát động và tốc độ của xe.",
+    "duy trì lực phát động và tốc độ của xe.",
+    "duy trì ổn định lượng nhiên liệu của xe.",
+    "thay đổi hiệu suất sử dụng nhiên liệu của xe."
+   ]
+  }
+ },
+ {
+  "id": 682226,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng hoàn toàn với câu 331078 (xô/gàu 10 kg kéo đều lên 5 m trong 1 phút 40 giây, đáp số 5 W)."
+ },
+ {
+  "id": 682231,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 1 s, 100 s, 1000 s không ứng lỗi nào (lời giải chỉ kiểm số); thay bằng lỗi lấy ngược P/E, nhân thay chia và coi W là J/h.",
+  "moi": {
+   "options": [
+    "10 s.",
+    "0,1 s.",
+    "10 giờ.",
+    "$10^{5}$ s."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất là năng lượng tiêu thụ trong một đơn vị thời gian: $P=\\dfrac{E}{t}$ nên $t=\\dfrac{E}{P}$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{1000}{100}=10$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B (0,1 s) là $\\dfrac{100}{1000}$, lấy ngược $\\dfrac{P}{E}$; C (10 giờ) coi 1 W là 1 J mỗi giờ thay vì mỗi giây; D ($10^{5}$ s) nhân $E$ với $P$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy ngược công suất chia năng lượng.",
+    "C": "Coi 1 W là 1 J mỗi giờ thay vì 1 J mỗi giây.",
+    "D": "Nhân năng lượng với công suất thay vì chia."
+   }
+  }
+ },
+ {
+  "id": 682281,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B8"
+  ],
+  "ly_do": "Ý và đề còn dính nhãn '<br>a)'… (E2); ý d '200 W' không ứng lỗi nào, thay bằng 12,5 W — lỗi quên nhân g.",
+  "moi": {
+   "question": "Một gàu nước có khối lượng 5 kg được kéo chuyển động theo phương thẳng đứng lên cao. Bỏ qua sức cản của không khí. Lấy $g = 10\\ m/s^2$.",
+   "statements": [
+    {
+     "text": "Công của lực kéo là công phát động.",
+     "answer": true
+    },
+    {
+     "text": "Nếu gàu nước chuyển động thẳng đều thì độ lớn lực kéo lớn hơn trọng lượng của vật.",
+     "answer": false
+    },
+    {
+     "text": "Để gàu nước chuyển động thẳng đều lên cao 6 m thì công của lực kéo bằng 300 J.",
+     "answer": true
+    },
+    {
+     "text": "Để gàu nước chuyển động thẳng đều lên cao 10 m trong 4 s thì công suất của lực kéo bằng 12,5 W.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>Dữ kiện:</b> $m = 5\\ \\text{kg}$, $g = 10\\ \\text{m/s}^2$, trọng lượng $P = mg = 5 \\cdot 10 = 50\\ \\text{N}$. Bỏ qua sức cản không khí, lực kéo $F$ hướng thẳng đứng lên trên, chiều dương hướng lên.</p><p class=\"text-base leading-relaxed my-2\"><b>Công của lực:</b> $A = F \\cdot s \\cdot \\cos\\alpha$, với $\\alpha$ là góc giữa lực và độ dời. Công phát động là công có $A \\gt 0$ ($\\cos\\alpha \\gt 0$, $\\alpha \\lt 90^\\circ$).</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Lực kéo cùng chiều chuyển động (lên trên) nên $\\alpha = 0^\\circ$, $A \\gt 0$: đây là công phát động.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Chuyển động thẳng đều thì gia tốc bằng 0, theo định luật II Newton: $F - P = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F = P = 50\\ \\text{N}$. Lực kéo bằng trọng lượng, không lớn hơn.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Lên cao $h = 6\\ \\text{m}$ với $F = P = 50\\ \\text{N}$ cùng hướng độ dời:</p><p class=\"text-base leading-relaxed my-2\">$A = F \\cdot h = 50 \\cdot 6 = 300\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Lên cao $h = 10\\ \\text{m}$ trong $t = 4\\ \\text{s}$:</p><p class=\"text-base leading-relaxed my-2\">$A = F \\cdot h = 50 \\cdot 10 = 500\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mathcal{P} = \\dfrac{A}{t} = \\dfrac{500}{4} = 125\\ \\text{W} \\neq 12{,}5\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">(Giá trị $12{,}5$ W là do quên nhân $g$: $\\dfrac{5\\cdot 10}{4}$.)</p>",
+   "distractorNotes": {
+    "1": "Chuyển động đều thì hợp lực bằng 0, lực kéo bằng trọng lượng.",
+    "3": "Quên nhân g: lấy 5·10/4 = 12,5 W; đúng là 125 W."
+   }
+  }
+ },
+ {
+  "id": 682314,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Ý 'gia tốc bằng 0' và 'ma sát sinh công âm' là nhận biết nhưng xếp sau ý tính; đưa lên đầu, số cách đơn vị ('1,2m', '12J').",
+  "moi": {
+   "statements": [
+    {
+     "text": "Gia tốc chuyển động của vật bằng 0.",
+     "answer": true
+    },
+    {
+     "text": "Lực ma sát thực hiện công âm.",
+     "answer": true
+    },
+    {
+     "text": "Khi vật di chuyển $1{,}2$ m trên sàn, lực kéo thực hiện được công là $12$ J.",
+     "answer": true
+    },
+    {
+     "text": "Nếu vật di chuyển quãng đường $0{,}8$ m trong thời gian $5$ s thì công suất của lực kéo là $2{,}4$ W.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực kéo: $A = Fs\\cos\\alpha$ với $F = 20\\ \\text{N}$, $\\alpha = 60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Vật được kéo đều (vận tốc không đổi) nên gia tốc bằng $0$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lực ma sát ngược chiều chuyển động ($\\alpha = 180^\\circ$, $\\cos\\alpha \\lt 0$) nên công của nó âm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A = 20\\cdot 1{,}2\\cdot\\cos 60^\\circ = 12\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công khi đi $0{,}8\\ \\text{m}$ là $A = 20\\cdot 0{,}8\\cdot 0{,}5 = 8\\ \\text{J}$, công suất $\\mathcal{P} = \\dfrac{8}{5} = 1{,}6\\ \\text{W}$ chứ không phải $2{,}4\\ \\text{W}$ ($2{,}4$ W là lấy công 12 J của quãng 1,2 m chia 5 s).</p>"
+  }
+ },
+ {
+  "id": 682316,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Đề lủng củng '(lấy theo đơn vị 10^8 W)… để duy trì tốc độ này?' và yêu cầu làm tròn thừa (đáp số đúng bằng 5); viết gọn.",
+  "moi": {
+   "question": "Một máy bay bay đều với tốc độ $250\\ \\text{m/s}$, động cơ sinh ra lực kéo $2.10^{6}\\ \\text{N}$. Công suất của động cơ máy bay là bao nhiêu (tính theo đơn vị $10^{8}\\ \\text{W}$)?"
+  }
+ },
+ {
+  "id": 682475,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý với 330448 (công suất P = Fv); các nhiễu t/A, A/s, s/A là biểu thức bịa không ứng hiểu lầm nào."
+ },
+ {
+  "id": 682514,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng dạng với 330988 (động cơ thực hiện công … J trong 10 s, P = A/t), chỉ đổi 1000 J thành 1200 J."
+ },
+ {
+  "id": 683552,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án B viết dính '1giây'; xem hình bảng thông số ghi 200 W, đáp án B khớp.",
+  "moi": {
+   "options": [
+    "Trong 1 ngày máy bơm tiêu thụ năng lượng điện 200 J.",
+    "Trong 1 giây máy bơm tiêu thụ năng lượng điện 200 J.",
+    "Trong 1 giờ máy bơm tiêu thụ năng lượng điện 200 J.",
+    "Trong 1 phút máy bơm tiêu thụ năng lượng điện 200 J."
+   ]
+  }
+ },
+ {
+  "id": 683560,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề viết 'kilo Jun', '( kết quả làm tròn đến phần nguyên)', 'ngày – đêm'; đổi về cách ghi như đề Bộ, đáp số 259 giữ nguyên.",
+  "moi": {
+   "question": "Biết công suất trung bình của trái tim người là $3\\ \\text{W}$. Trong một ngày đêm, trái tim thực hiện một công bằng bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 683570,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "F = P/v, ba nhiễu đều là lỗi thật: không đổi kW, không đổi cả hai đơn vị, nhân thay chia."
+ },
+ {
+  "id": 683581,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "A = Fh rồi P = A/t, số gọn, đáp số 25 W khớp."
+ },
+ {
+  "id": 683582,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Nâng đều, P = Fv = 2000·0,2 = 400 W, một bước."
+ },
+ {
+  "id": 683615,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với 682205 (tác dụng của hộp số: thay đổi lực phát động); lời giải dẫn mômen, tỉ số truyền vượt yêu cầu cần đạt."
+ },
+ {
+  "id": 683621,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Góc ghi '300' (mất dấu độ, thực là 30°) và các ý còn dính nhãn '<br>b)'…; sửa trình bày, đáp án các ý giữ nguyên.",
+  "moi": {
+   "question": "Một con ngựa kéo một chiếc xe bằng lực không đổi $200\\sqrt3$ N theo hướng hợp với phương ngang góc $\\alpha = 30^{\\circ}$, xe chuyển động với tốc độ 36 km/h.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100446760-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Công kéo xe của ngựa thực hiện gọi là công cản.",
+     "answer": false
+    },
+    {
+     "text": "Công ngựa kéo chiếc xe đi quãng đường 100 m là 30 000 J.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình của ngựa là 2 000 W.",
+     "answer": false
+    },
+    {
+     "text": "Công suất còn có đơn vị là mã lực (HP).",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 683688,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 50 W và 75 W không ứng lỗi nào (lời giải chỉ kiểm số); thay bằng 1200 W (quên đổi phút ra giây) và 1,8.10^6 W (nhân thay chia).",
+  "moi": {
+   "options": [
+    "1200 W.",
+    "100 W.",
+    "$1{,}8.10^{6}$ W.",
+    "20 W."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trung bình $P=\\dfrac{A}{t}$; công $A=Fd$ vì lực kéo không đổi và cùng hướng với độ dịch chuyển của vật.</p><p class=\"text-base leading-relaxed my-2\">Đổi $t=5\\ \\text{phút}=300\\ \\text{s}$; $A=Fd=300\\cdot20=6000\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{6000}{300}=20\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (1200 W) là $\\dfrac{6000}{5}$, quên đổi phút ra giây; B (100 W) là $\\dfrac{6000}{60}$, coi 5 phút là 60 s; C ($1{,}8.10^{6}$ W) là $6000\\cdot300$, nhân công với thời gian thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 5 phút ra 300 s.",
+    "B": "Coi 5 phút là 60 s.",
+    "C": "Nhân công với thời gian thay vì chia."
+   }
+  }
+ },
+ {
+  "id": 683721,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số dính đơn vị ('8m', '20000N', 'g=10$m/s^2$'), ý thiếu dấu chấm; chuẩn hoá trình bày, đáp án giữ nguyên.",
+  "moi": {
+   "question": "Một cần cẩu nâng một vật có khối lượng 2 tấn làm cho vật chuyển động nhanh dần đều theo phương thẳng đứng lên cao 8 m trong 4 s. Lấy $g = 10\\ m/s^2$.",
+   "statements": [
+    {
+     "text": "Trọng lượng của vật bằng 20 000 N.",
+     "answer": true
+    },
+    {
+     "text": "Công của trọng lực khi vật lên cao 8 m là 160 kJ.",
+     "answer": false
+    },
+    {
+     "text": "Công của lực kéo thực hiện khi vật lên cao 8 m là 176 kJ.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình của lực kéo khi kéo vật lên cao 8 m trong 4 s là 44 000 W.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 683735,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đề và các ý còn dính nhãn '<br>a)', '<br>b)'… (E2); bỏ nhãn, nội dung giữ nguyên.",
+  "moi": {
+   "question": "Một con ngựa dùng một lực không đổi 120 N kéo một chiếc xe chuyển động thẳng nhanh dần đều trên mặt đường nằm ngang với vận tốc ban đầu bằng không. Sau 10 giây đầu tiên, xe đi được quãng đường 50 m. Biết lực kéo của con ngựa có phương nằm ngang.",
+   "statements": [
+    {
+     "text": "Công mà con ngựa đã thực hiện là công phát động.",
+     "answer": true
+    },
+    {
+     "text": "Trong 10 giây đầu tiên, con ngựa đã thực hiện một công bằng 1200 J.",
+     "answer": false
+    },
+    {
+     "text": "Công suất trung bình của con ngựa trong 10 giây đầu tiên bằng 600 W.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình kéo xe, công suất của con ngựa luôn không đổi.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 683742,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7"
+  ],
+  "ly_do": "Ngày lập kỉ lục và số tầng là dữ kiện thừa; nhiễu 265,58/312,23/428,42 W là số bịa. Thay bằng lỗi đổi 20 cm sai, đọc 9 phút 33 giây thành 9,33 phút, bỏ 33 giây.",
+  "moi": {
+   "question": "Một vận động viên nặng 70 kg leo hết 1576 bậc cầu thang trong 9 phút 33 giây. Mỗi bậc cầu thang cao 20 cm. Lấy $g = 9{,}8\\ m/s^2$. Công suất trung bình của vận động viên này là",
+   "options": [
+    "37,74 W.",
+    "386,26 W.",
+    "400,42 W.",
+    "377,36 W."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trung bình $\\mathscr P=\\dfrac{A}{t}$. Leo đều nên công của người bằng độ tăng thế năng: $A=mgh$.</p><p class=\"text-base leading-relaxed my-2\">Độ cao: $h=1576\\cdot0{,}2=315{,}2$ m; thời gian: $t=9\\cdot60+33=573$ s.</p><p class=\"text-base leading-relaxed my-2\">$A=mgh=70\\cdot9{,}8\\cdot315{,}2=216\\,227{,}2$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\mathscr P=\\dfrac{216\\,227{,}2}{573}\\approx377{,}36$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (37,74 W) đổi 20 cm thành 0,02 m; B (386,26 W) đọc 9 phút 33 giây thành 9,33 phút $=559{,}8$ s; C (400,42 W) bỏ 33 giây, lấy $t=540$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đổi sai 20 cm thành 0,02 m.",
+    "B": "Đọc 9 phút 33 giây thành 9,33 phút = 559,8 s.",
+    "C": "Bỏ quên 33 giây, lấy t = 540 s."
+   }
+  }
+ },
+ {
+  "id": 683787,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 2000/1000/100 N không ứng lỗi nào (lời giải chỉ kiểm số); thay bằng lỗi không đổi km/h, không đổi kW, nhân thay chia.",
+  "moi": {
+   "options": [
+    "139 N.",
+    "500 N.",
+    "0,5 N.",
+    "$2.10^{5}$ N."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe chạy thẳng đều nên công suất của lực kéo $\\mathscr P=Fv$ (lực kéo cùng hướng chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Đổi: $\\mathscr P=10$ kW $=10\\,000$ W; $v=72$ km/h $=20$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$F=\\dfrac{\\mathscr P}{v}=\\dfrac{10\\,000}{20}=500$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (139 N) là $\\dfrac{10\\,000}{72}$, không đổi km/h sang m/s; C (0,5 N) là $\\dfrac{10}{20}$, không đổi kW sang W; D ($2.10^{5}$ N) nhân công suất với vận tốc thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Không đổi 72 km/h sang 20 m/s.",
+    "C": "Không đổi 10 kW sang 10 000 W.",
+    "D": "Nhân công suất với vận tốc thay vì chia."
+   }
+  }
+ },
+ {
+  "id": 683801,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng gần như nguyên văn với 330448 (lực F kéo vật với vận tốc v, công suất là Fv; cùng bộ phương án Ft, Fvt, Fv²)."
+ },
+ {
+  "id": 683806,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải thiếu bước đổi 1 kJ = 1000 J và dòng 'Đáp số: 200' thiếu đơn vị.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trung bình bằng công chia thời gian thực hiện công: $\\mathcal{P} = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $A = 1\\ \\text{kJ} = 1000\\ \\text{J}$; $\\mathcal{P} = \\dfrac{1000}{5} = 200\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $200\\ \\text{W}$.</p>"
+  }
+ },
+ {
+  "id": 683918,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng tình huống trâu–máy cày với 683972 (câu đó hỏi thêm tỉ số); phương án D 'không thể so sánh' viết thường, lệch cấu trúc."
+ },
+ {
+  "id": 683936,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 20 kW, 40 kW không ứng lỗi nào; số dính đơn vị '10kW', '3m/s'. Thay bằng lỗi quên nhân v, quên nhân g, chia thay nhân.",
+  "moi": {
+   "question": "Thang máy khối lượng một tấn đi lên đều với vận tốc $3\\ m/s$, cho $g=10\\ m/s^2$. Công suất của động cơ thang máy tối thiểu là",
+   "options": [
+    "10 kW.",
+    "30 kW.",
+    "3 kW.",
+    "3,33 kW."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất tối thiểu ứng với thang máy đi lên đều: lực kéo bằng trọng lượng, $F=mg$; công suất $\\mathscr P=Fv$.</p><p class=\"text-base leading-relaxed my-2\">$\\mathscr P=mgv=1000\\cdot10\\cdot3=30\\,000\\ \\text{W}=30\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (10 kW) chỉ tính trọng lượng $mg=10^{4}$ N mà quên nhân $v$; C (3 kW) là $mv=1000\\cdot3$, quên nhân $g$; D (3,33 kW) là $\\dfrac{mg}{v}$, chia thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy trọng lượng 10^4 N làm công suất, quên nhân v.",
+    "C": "Quên nhân g, tính m·v.",
+    "D": "Chia trọng lượng cho vận tốc thay vì nhân."
+   }
+  }
+ },
+ {
+  "id": 683972,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Bốn phương án cùng 'máy cày lớn hơn', chỉ khác số lần 3/5/10 bịa; thay bằng hiểu lầm thật: coi công suất tỉ lệ thuận với thời gian, quên đổi giờ ra phút, nhầm công với công suất.",
+  "moi": {
+   "question": "Để cày một sào đất, nếu dùng trâu cày thì mất 2 giờ, nếu dùng máy cày thì mất 20 phút. So sánh công suất của máy cày và của trâu.",
+   "options": [
+    "Máy cày có công suất lớn hơn, gấp 6 lần.",
+    "Trâu có công suất lớn hơn, gấp 6 lần.",
+    "Trâu có công suất lớn hơn, gấp 10 lần.",
+    "Máy cày và trâu có công suất bằng nhau."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất $P=\\dfrac{A}{t}$. Cùng cày một sào đất thì công $A$ như nhau, nên công suất tỉ lệ nghịch với thời gian.</p><p class=\"text-base leading-relaxed my-2\">Đổi về cùng đơn vị: $t_{trâu}=2\\ \\text{h}=120$ phút, $t_{máy}=20$ phút.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{P_{máy}}{P_{trâu}}=\\dfrac{t_{trâu}}{t_{máy}}=\\dfrac{120}{20}=6$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B coi công suất tỉ lệ thuận với thời gian; C quên đổi 2 giờ ra phút nên so 2 với 20; D nhầm công (bằng nhau) với công suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi công suất tỉ lệ thuận với thời gian làm việc.",
+    "C": "Không đổi 2 giờ ra 120 phút, so 2 với 20.",
+    "D": "Nhầm công bằng nhau thành công suất bằng nhau."
+   }
+  }
+ },
+ {
+  "id": 683973,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 100/108/216 s không ứng lỗi nào; đáp số thật 50,4 s. Thay bằng lỗi s = vt, quên ½ trong động năng, không đổi kW sang W.",
+  "moi": {
+   "options": [
+    "31,7 s.",
+    "50,4 s.",
+    "63,5 s.",
+    "504 s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát, đường ngang: công của động cơ bằng độ tăng động năng, $\\mathscr P_{tb}t=\\dfrac12mv^2$. Nhanh dần đều từ nghỉ nên $s=\\dfrac v2t$, tức $v=\\dfrac{2s}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay vào: $\\mathscr P_{tb}t=\\dfrac{2ms^2}{t^2}$ nên $t^3=\\dfrac{2ms^2}{\\mathscr P_{tb}}=\\dfrac{2\\cdot400\\cdot2000^2}{25\\,000}=128\\,000$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t\\approx50{,}4$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (31,7 s) dùng $s=vt$ nên $t^3=\\dfrac{ms^2}{2\\mathscr P_{tb}}=32\\,000$; C (63,5 s) quên $\\dfrac12$ trong động năng, $t^3=256\\,000$; D (504 s) giữ $\\mathscr P_{tb}=25$ mà không đổi kW sang W.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng s = vt thay cho s = vt/2 của chuyển động từ nghỉ.",
+    "C": "Quên hệ số ½ trong động năng.",
+    "D": "Không đổi 25 kW sang 25 000 W."
+   }
+  }
+ },
+ {
+  "id": 685618,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B2",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề hỏi 'Tính công và công suất' nhưng phương án chỉ có công suất; không cho g; nhiễu 2.10^5 W bịa. Hỏi riêng công suất, thêm g, thay nhiễu bằng F·v0.",
+  "moi": {
+   "question": "Một ô tô khối lượng 20 tấn chuyển động chậm dần đều trên đường nằm ngang dưới tác dụng của lực ma sát, với hệ số ma sát $\\mu = 0{,}3$. Vận tốc đầu của ô tô là 54 km/h, sau một khoảng thời gian thì ô tô dừng. Lấy $g = 10\\ m/s^2$. Độ lớn công suất trung bình của lực ma sát trong thời gian đó là",
+   "options": [
+    "$2{,}25.10^{6}$ W.",
+    "$9.10^{5}$ W.",
+    "$4{,}5.10^{5}$ W.",
+    "$1{,}125.10^{7}$ W."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực ma sát $F_{ms}=\\mu mg=0{,}3\\cdot2.10^{4}\\cdot10=6.10^{4}$ N; gia tốc $a=\\mu g=3\\ \\text{m/s}^2$; $v_0=54$ km/h $=15$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Quãng đường đến khi dừng: $s=\\dfrac{v_0^2}{2a}=\\dfrac{15^2}{2\\cdot3}=37{,}5$ m; thời gian $t=\\dfrac{v_0}{a}=\\dfrac{15}{3}=5$ s.</p><p class=\"text-base leading-relaxed my-2\">Độ lớn công của lực ma sát: $|A|=F_{ms}s=6.10^{4}\\cdot37{,}5=2{,}25.10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\mathscr P_{tb}=\\dfrac{|A|}{t}=\\dfrac{2{,}25.10^{6}}{5}=4{,}5.10^{5}$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($2{,}25.10^{6}$ W) là độ lớn công, quên chia thời gian; B ($9.10^{5}$ W) là $F_{ms}v_0$, công suất tức thời lúc đầu chứ không phải trung bình; D ($1{,}125.10^{7}$ W) nhân công với thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy công làm công suất, quên chia cho 5 s.",
+    "B": "Tính công suất tức thời lúc đầu F·v0, không phải trung bình.",
+    "D": "Nhân công với thời gian thay vì chia."
+   }
+  }
+ },
+ {
+  "id": 685663,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số dính đơn vị '300kJ'; chuẩn hoá trình bày, phương án và đáp án giữ nguyên.",
+  "moi": {
+   "question": "Máy thứ nhất sinh ra công 300 kJ trong 1 phút. Máy thứ hai sinh ra công 720 kJ trong 30 phút. Máy nào có công suất lớn hơn?"
+  }
+ },
+ {
+  "id": 685708,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 400/500/700 W bịa (lời giải chỉ kiểm số); thay bằng lỗi quên nhân g, nhân công với thời gian, không đổi cm.",
+  "moi": {
+   "question": "Một học sinh nâng tạ có khối lượng 80 kg lên cao 60 cm trong 0,8 s. Lấy $g = 10\\ m/s^2$. Học sinh đã hoạt động với công suất là",
+   "options": [
+    "60 W.",
+    "384 W.",
+    "600 W.",
+    "$60\\,000$ W."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nâng tạ đều nên lực nâng bằng trọng lượng, công của người là $A=mgh$, công suất trung bình $\\mathcal P=\\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $h=60\\ \\text{cm}=0{,}6\\ \\text{m}$: $A=80\\cdot10\\cdot0{,}6=480\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\mathcal P=\\dfrac{480}{0{,}8}=600\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (60 W) là $\\dfrac{80\\cdot0{,}6}{0{,}8}$, quên nhân $g$; B (384 W) là $480\\cdot0{,}8$, nhân công với thời gian; D ($60\\,000$ W) giữ $h=60$ mà không đổi cm sang m.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên nhân g, tính mh/t.",
+    "B": "Nhân công với thời gian thay vì chia.",
+    "D": "Không đổi 60 cm sang 0,6 m."
+   }
+  }
+ },
+ {
+  "id": 685756,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Phương án 'Nhỏ hơn 0,2 s', 'Lớn hơn 5 s' lệch cấu trúc và không ứng lỗi nào; thay bằng lỗi nhân thay chia và coi W là J/phút.",
+  "moi": {
+   "options": [
+    "5 s.",
+    "0,2 s.",
+    "5 phút.",
+    "$5.10^{6}$ s."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất là công thực hiện trong một đơn vị thời gian: $P=\\dfrac{A}{t}$ nên $t=\\dfrac{A}{P}$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{5000}{1000}=5\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B (0,2 s) lấy ngược $\\dfrac{P}{A}=\\dfrac{1000}{5000}$; C (5 phút) coi 1 W là 1 J mỗi phút; D ($5.10^{6}$ s) nhân $A$ với $P$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy ngược công suất chia công.",
+    "C": "Coi 1 W là 1 J mỗi phút thay vì mỗi giây.",
+    "D": "Nhân công với công suất thay vì chia."
+   }
+  }
+ }
+]

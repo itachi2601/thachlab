@@ -1,0 +1,339 @@
+[
+ {
+  "id": 1551896,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "answer": 0,
+   "options": [
+    "cùng tốc độ góc, tốc độ lớn hơn",
+    "cùng tốc độ, tốc độ góc lớn hơn",
+    "tốc độ góc và tốc độ đều lớn hơn",
+    "cùng tốc độ góc và cùng tốc độ"
+   ],
+   "question": "Cánh quạt trần quay đều. So với một điểm gần trục, điểm ở đầu cánh có",
+   "difficulty": "trung-binh",
+   "explanation": "Mọi điểm trên cùng vật quay có cùng $\\omega$, $T$, $f$; theo $v = \\omega r$, điểm xa trục có tốc độ lớn hơn.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "B": "Hai điểm trên cùng cánh quét cùng góc trong cùng thời gian nên tốc độ góc bằng nhau.",
+    "C": "Tốc độ góc là chung cho mọi điểm của vật quay, không tăng theo khoảng cách tới trục.",
+    "D": "Nhầm cùng vật quay thì cùng tốc độ; điểm xa trục đi cung dài hơn nên $v = \\omega r$ lớn hơn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551899,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "answer": 2,
+   "options": [
+    "$v = \\dfrac{\\omega}{r}$",
+    "$v = \\dfrac{r}{\\omega}$",
+    "$v = \\omega r$",
+    "$v = \\omega r^2$"
+   ],
+   "question": "Hệ thức liên hệ tốc độ $v$ và tốc độ góc $\\omega$ của một điểm cách tâm quay khoảng $r$ là",
+   "difficulty": "de",
+   "explanation": "Cung $\\Delta s = \\Delta\\theta \\cdot r$, chia cho $\\Delta t$ được $v = \\omega r$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Chia cho $r$ sẽ khiến điểm xa tâm chạy chậm hơn, trái với việc cung ngoài dài hơn trong cùng thời gian.",
+    "B": "Đảo vai trò: tốc độ tăng khi quay nhanh hơn, không tỉ lệ nghịch với $\\omega$.",
+    "D": "Thừa bình phương: cung $\\Delta s = \\Delta\\theta \\cdot r$ nên tốc độ tỉ lệ bậc nhất với bán kính."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551902,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{1}{3}$",
+    "$9$",
+    "$3$",
+    "$1$"
+   ],
+   "question": "Hai điểm M và N trên cùng một đĩa quay đều; M cách trục gấp 3 lần N. Tỉ số tốc độ $v_M/v_N$ bằng",
+   "difficulty": "trung-binh",
+   "explanation": "Cùng một đĩa nên cùng $\\omega$; $v = \\omega r$ tỉ lệ với $r$, nên $v_M/v_N = 3$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Đảo tỉ lệ: cùng $\\omega$, điểm xa trục có $v = \\omega r$ lớn hơn chứ không nhỏ hơn.",
+    "B": "Tưởng tốc độ tỉ lệ với bình phương bán kính, trong khi $v = \\omega r$ chỉ tỉ lệ bậc nhất.",
+    "D": "Nhầm cùng một đĩa thì cùng tốc độ; thực ra chỉ chung tốc độ góc, còn $v$ theo $r$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551904,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Trên sân băng, một nhóm người nắm tay thành một hàng thẳng, cả hàng quay đều quanh người đứng trụ ở đầu hàng. Xét người thứ hai (gần tâm) và người ngoài cùng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Hai người có cùng tốc độ góc.",
+     "answer": true
+    },
+    {
+     "text": "Người ngoài cùng có chu kì quay nhỏ hơn người thứ hai.",
+     "answer": false
+    },
+    {
+     "text": "Người ngoài cùng có tốc độ lớn hơn người thứ hai.",
+     "answer": true
+    },
+    {
+     "text": "Vì nắm tay nhau nên hai người có cùng tốc độ.",
+     "answer": false
+    }
+   ],
+   "explanation": "Hàng luôn thẳng nên mọi người quét cùng góc trong cùng thời gian: cùng $\\omega$, cùng $T$. Theo $v = \\omega r$, người xa tâm hơn có tốc độ lớn hơn.",
+   "theorySection": 0,
+   "distractorNotes": {
+    "0": "Hàng luôn thẳng nên mọi người quét cùng góc trong cùng thời gian; tốc độ góc không thể khác nhau.",
+    "1": "Cả hàng quay hết một vòng cùng lúc nên chu kì như nhau, không phụ thuộc vị trí trong hàng.",
+    "2": "Vòng tròn ngoài dài hơn nhưng đi hết trong cùng thời gian, nên tốc độ người ngoài chắc chắn lớn hơn.",
+    "3": "Nắm tay chỉ làm chung tốc độ góc; tốc độ $v = \\omega r$ vẫn khác theo khoảng cách tới tâm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551907,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Xét một điểm trên vành một bánh xe quay đều; bán kính quỹ đạo $r$ của điểm đó giữ nguyên.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tần số quay tăng gấp đôi thì tốc độ góc tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì quay tăng gấp đôi thì tốc độ góc tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Tần số quay tăng gấp đôi thì tốc độ của điểm đó tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc tăng gấp đôi thì chu kì cũng tăng gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "$\\omega = 2\\pi f$ tỉ lệ thuận với $f$ và tỉ lệ nghịch với $T$; với $r$ không đổi, $v = \\omega r = 2\\pi f r$ tỉ lệ thuận với $f$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$\\omega = 2\\pi f$ là quan hệ tỉ lệ thuận, nên tần số gấp đôi thì tốc độ góc chắc chắn gấp đôi.",
+    "1": "Đảo tỉ lệ: $\\omega = 2\\pi/T$ tỉ lệ nghịch với $T$, chu kì gấp đôi thì tốc độ góc giảm một nửa.",
+    "2": "Với $r$ giữ nguyên, $v = 2\\pi f r$ tỉ lệ thuận với $f$, nên tốc độ đúng là gấp đôi.",
+    "3": "Quay nhanh hơn thì một vòng tốn ít thời gian hơn; $T = 2\\pi/\\omega$ giảm một nửa chứ không tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551909,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Một bánh xe đạp có đường kính $d$, quay đều $n$ vòng/phút quanh trục. Xét một điểm trên vành bánh.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Bán kính quỹ đạo của điểm đó là $r = \\dfrac{d}{2}$.",
+     "answer": true
+    },
+    {
+     "text": "Tần số quay của bánh là $f = \\dfrac{n}{60}$ (Hz).",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc tính bằng rad/s là $\\omega = 2\\pi n$.",
+     "answer": false
+    },
+    {
+     "text": "Muốn giữ nguyên tốc độ điểm trên vành, bánh có đường kính bằng một nửa phải quay chậm đi một nửa.",
+     "answer": false
+    }
+   ],
+   "explanation": "Gặp đường kính thì chia đôi, gặp vòng/phút thì chia 60 rồi nhân $2\\pi$: $\\omega = 2\\pi n/60$. Giữ $v = \\omega r$ mà $r$ giảm một nửa thì $\\omega$ phải gấp đôi.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Điểm trên vành cách trục đúng một nửa đường kính, nên bán kính quỹ đạo chắc chắn là $d/2$.",
+    "1": "Một phút có 60 giây, chia số vòng mỗi phút cho 60 được đúng số vòng mỗi giây, tức tần số.",
+    "2": "Quên chia 60: $n$ là số vòng mỗi phút, phải đổi ra vòng/s rồi mới nhân $2\\pi$.",
+    "3": "Làm ngược: giữ $v = \\omega r$ không đổi mà $r$ giảm một nửa thì $\\omega$ phải gấp đôi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553528,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Trên sân băng, một nhóm người nắm tay thành một hàng thẳng, cả hàng quay đều quanh người đứng trụ ở đầu hàng. Xét người thứ hai (gần tâm) và người ngoài cùng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Người ngoài cùng có chu kì quay nhỏ hơn người thứ hai.",
+     "answer": false
+    },
+    {
+     "text": "Vì nắm tay nhau nên hai người có cùng tốc độ.",
+     "answer": false
+    },
+    {
+     "text": "Hai người có cùng tốc độ góc.",
+     "answer": true
+    },
+    {
+     "text": "Người ngoài cùng có tốc độ lớn hơn người thứ hai.",
+     "answer": true
+    }
+   ],
+   "explanation": "Hàng luôn thẳng nên mọi người quét cùng góc trong cùng thời gian: cùng $\\omega$, cùng $T$. Theo $v = \\omega r$, người xa tâm hơn có tốc độ lớn hơn.",
+   "theorySection": 0,
+   "distractorNotes": {
+    "0": "Cả hàng quay hết một vòng cùng lúc nên chu kì như nhau, không phụ thuộc vị trí trong hàng.",
+    "1": "Nắm tay chỉ làm chung tốc độ góc; tốc độ $v = \\omega r$ vẫn khác theo khoảng cách tới tâm.",
+    "2": "Hàng luôn thẳng nên mọi người quét cùng góc trong cùng thời gian; tốc độ góc không thể khác nhau.",
+    "3": "Vòng tròn ngoài dài hơn nhưng đi hết trong cùng thời gian, nên tốc độ người ngoài chắc chắn lớn hơn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553531,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Xét một điểm trên vành một bánh xe quay đều; bán kính quỹ đạo $r$ của điểm đó giữ nguyên.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chu kì quay tăng gấp đôi thì tốc độ góc tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Tần số quay tăng gấp đôi thì tốc độ của điểm đó tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc tăng gấp đôi thì chu kì cũng tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Tần số quay tăng gấp đôi thì tốc độ góc tăng gấp đôi.",
+     "answer": true
+    }
+   ],
+   "explanation": "$\\omega = 2\\pi f$ tỉ lệ thuận với $f$ và tỉ lệ nghịch với $T$; với $r$ không đổi, $v = \\omega r = 2\\pi f r$ tỉ lệ thuận với $f$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Đảo tỉ lệ: $\\omega = 2\\pi/T$ tỉ lệ nghịch với $T$, chu kì gấp đôi thì tốc độ góc giảm một nửa.",
+    "1": "Với $r$ giữ nguyên, $v = 2\\pi f r$ tỉ lệ thuận với $f$, nên tốc độ đúng là gấp đôi.",
+    "2": "Quay nhanh hơn thì một vòng tốn ít thời gian hơn; $T = 2\\pi/\\omega$ giảm một nửa chứ không tăng.",
+    "3": "$\\omega = 2\\pi f$ là quan hệ tỉ lệ thuận, nên tần số gấp đôi thì tốc độ góc chắc chắn gấp đôi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553533,
+  "chu_de": "Liên hệ tốc độ dài và tốc độ góc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Liên hệ tốc độ dài và tốc độ góc",
+   "question": "Một bánh xe đạp có đường kính $d$, quay đều $n$ vòng/phút quanh trục. Xét một điểm trên vành bánh.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tần số quay của bánh là $f = \\dfrac{n}{60}$ (Hz).",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc tính bằng rad/s là $\\omega = 2\\pi n$.",
+     "answer": false
+    },
+    {
+     "text": "Muốn giữ nguyên tốc độ điểm trên vành, bánh có đường kính bằng một nửa phải quay chậm đi một nửa.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính quỹ đạo của điểm đó là $r = \\dfrac{d}{2}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Gặp đường kính thì chia đôi, gặp vòng/phút thì chia 60 rồi nhân $2\\pi$: $\\omega = 2\\pi n/60$. Giữ $v = \\omega r$ mà $r$ giảm một nửa thì $\\omega$ phải gấp đôi.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Một phút có 60 giây, chia số vòng mỗi phút cho 60 được đúng số vòng mỗi giây, tức tần số.",
+    "1": "Quên chia 60: $n$ là số vòng mỗi phút, phải đổi ra vòng/s rồi mới nhân $2\\pi$.",
+    "2": "Làm ngược: giữ $v = \\omega r$ không đổi mà $r$ giảm một nửa thì $\\omega$ phải gấp đôi.",
+    "3": "Điểm trên vành cách trục đúng một nửa đường kính, nên bán kính quỹ đạo chắc chắn là $d/2$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
