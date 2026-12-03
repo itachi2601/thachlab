@@ -1,0 +1,573 @@
+[
+ {
+  "id": 1544688,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": "0,05",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô có khối lượng là 4 tấn đang chuyển động đều trên đường thẳng nằm ngang với vận tốc 10 m/s và có công suất của động cơ ô tô là 20 kW. Hệ số ma sát giữa ô tô và mặt đường là bao nhiêu\\></p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ô tô chuyển động đều trên đường nằm ngang nên hợp lực theo phương chuyển động bằng 0. Lực kéo của động cơ cân bằng với lực ma sát: $F_k = F_{ms}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất của lực kéo: $P = F_k \\cdot v$ suy ra $F_k = \\dfrac{P}{v}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $P = 20\\ \\text{kW} = 20000\\ \\text{W}$ và $v = 10\\ \\text{m/s}$:</p><p class=\"text-base leading-relaxed my-2\">$F_k = \\dfrac{20000}{10} = 2000\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Lực ma sát trượt: $F_{ms} = \\mu mg$. Vì $F_{ms} = F_k$ nên $\\mu mg = F_k$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mu = \\dfrac{F_k}{mg}$</p><p class=\"text-base leading-relaxed my-2\">Thay $m = 4\\ \\text{tấn} = 4000\\ \\text{kg}$, $g = 10\\ \\text{m/s}^2$:</p><p class=\"text-base leading-relaxed my-2\">$\\mu = \\dfrac{2000}{4000 \\cdot 10} = 0,05$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: hệ số ma sát giữa ô tô và mặt đường là $\\mu = 0,05$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544689,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "1,31",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi chuyển động giữa hai điểm A và B cách nhau 2 km, tốc độ của đoàn tàu có khối lượng 800 tấn tăng từ 54 km/h đến 72 km/h. Cho rằng hệ số ma sát lăn giữa bánh xe và đường ray là $m=0,005,$ chuyển động của đoàn tàu giữa hai điểm AB là chuyển động nhanh dần đều và lấy g = 10 m/s$^{2}$. Công suất trung bình của đầu máy trên đoạn đường đó là bao nhiêu MW? (kết quả làm tròn đến hai chữ số thập phân sau dấu phẩy).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m = 800\\text{ tấn} = 8\\cdot 10^{5}\\text{ kg}$; $v_1 = 54\\text{ km/h} = 15\\text{ m/s}$; $v_2 = 72\\text{ km/h} = 20\\text{ m/s}$; $s = 2\\text{ km} = 2000\\text{ m}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động. Định luật II Newton: $\\vec{F} + \\vec{F_{ms}} = m\\vec{a}$, chiếu lên chiều dương: $F - \\mu mg = ma$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc (nhanh dần đều): $v_2^2 - v_1^2 = 2as$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = \\dfrac{v_2^2 - v_1^2}{2s} = \\dfrac{20^2 - 15^2}{2\\cdot 2000} = 0,04375\\text{ m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Lực kéo của đầu máy: $F = ma + \\mu mg = 8\\cdot 10^{5}\\cdot 0,04375 + 0,005\\cdot 8\\cdot 10^{5}\\cdot 10 = 35000 + 40000 = 75000\\text{ N}$.</p><p class=\"text-base leading-relaxed my-2\">Thời gian chuyển động: $s = \\dfrac{v_1 + v_2}{2}t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = \\dfrac{2s}{v_1 + v_2} = \\dfrac{2\\cdot 2000}{35} \\approx 114,29\\text{ s}$.</p><p class=\"text-base leading-relaxed my-2\">Công của đầu máy: $A = Fs = 75000\\cdot 2000 = 1,5\\cdot 10^{8}\\text{ J}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình: $\\overline{P} = \\dfrac{A}{t} = \\dfrac{1,5\\cdot 10^{8}}{114,29} \\approx 1,3125\\cdot 10^{6}\\text{ W} \\approx 1,31\\text{ MW}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544692,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": "0,58",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô khối lượng là 2 tấn đang lên dốc với vận tốc 10,8 km/h và có độ nghiêng α = 30° so với mặt phẳng nằm ngang. Biết công suất của động cơ lúc này là 60 kW. Hệ số ma sát giữa ô tô và mặt đường là bao nhiêu? (kết quả làm tròn đến hai chữ số thập phân sau dấu phẩy).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $v = 10{,}8$ km/h $= 3$ m/s; $m = 2000$ kg; $P = 60000$ W; lấy $g = 10$ m/s². Ô tô chuyển động thẳng đều lên dốc nên hợp lực dọc mặt dốc bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Lực kéo của động cơ: $F = \\dfrac{P}{v} = \\dfrac{60000}{3} = 20000$ N.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương dọc mặt dốc hướng lên: $F - mg\\sin\\alpha - \\mu mg\\cos\\alpha = 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mu = \\dfrac{F - mg\\sin\\alpha}{mg\\cos\\alpha}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mu = \\dfrac{20000 - 2000\\cdot 10\\cdot 0{,}5}{2000\\cdot 10\\cdot \\frac{\\sqrt3}{2}} = \\dfrac{10000}{17320{,}5} \\approx 0{,}577$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: $\\mu \\approx 0{,}58$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551753,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 1,
+   "options": [
+    "$P = A\\cdot t$",
+    "$P = \\dfrac{A}{t}$",
+    "$P = \\dfrac{t}{A}$",
+    "$P = F\\cdot d$"
+   ],
+   "question": "Một lực sinh công $A$ trong thời gian $t$. Công suất trung bình của lực là",
+   "difficulty": "de",
+   "explanation": "Công suất trung bình bằng công chia thời gian thực hiện công: $P = \\dfrac{A}{t}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhân công với thời gian là sai, vì công suất là công chia thời gian, còn $A = P t$.",
+    "C": "Đảo tử và mẫu khiến thời gian dài hơn lại cho công suất lớn hơn, trái với định nghĩa.",
+    "D": "Tích $F d$ là công của lực cùng hướng dịch chuyển, chưa chia cho thời gian nên chưa phải công suất."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551757,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 2,
+   "options": [
+    "$P = \\dfrac{F}{v_{tb}}$",
+    "$P = \\dfrac{v_{tb}}{F}$",
+    "$P = F\\,v_{tb}$",
+    "$P = F\\,v_{tb}\\,t$"
+   ],
+   "question": "Lực $F$ không đổi, cùng hướng với độ dịch chuyển, làm vật chuyển động với vận tốc trung bình $v_{tb}$. Công suất trung bình của lực là",
+   "difficulty": "de",
+   "explanation": "$A = F d = F v_{tb} t$, chia cho $t$ được $P = F v_{tb}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Chia lực cho vận tốc là đảo phép tính, vì ở cùng lực thì vận tốc lớn hơn phải cho công suất lớn hơn.",
+    "B": "Đảo ngược công thức, vì ở cùng vận tốc thì lực lớn hơn phải cho công suất lớn hơn.",
+    "D": "Tích $F v_{tb} t$ chính là công $A$, chưa chia cho thời gian nên chưa phải công suất."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551759,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 3,
+   "options": [
+    "lực $F$ vuông góc với vận tốc của vật",
+    "lực $F$ giữ nguyên độ lớn trong suốt quá trình",
+    "vật bắt buộc phải chuyển động thẳng đều",
+    "lực $F$ cùng hướng với vận tốc của vật"
+   ],
+   "question": "Công thức công suất tức thời $P = F v$ (với $v$ là vận tốc tức thời) được dùng khi",
+   "difficulty": "trung-binh",
+   "explanation": "Bài nêu $P = F v$ tại đúng một thời điểm, đúng cả khi $F$ thay đổi, miễn là lực cùng hướng với vận tốc.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lực vuông góc với vận tốc không sinh công, nên công suất của nó bằng không chứ không bằng $F v$.",
+    "B": "Điều kiện lực không đổi chỉ cần cho công suất trung bình; công suất tức thời vẫn đúng khi $F$ thay đổi.",
+    "C": "Công suất tức thời dùng vận tốc tại từng lúc, nên không đòi hỏi vật chuyển động thẳng đều."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551760,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 2,
+   "options": [
+    "lên dốc động cơ yếu đi nên công suất tối đa giảm",
+    "giảm số làm công suất vượt mức tối đa của động cơ",
+    "công suất có hạn, cần lực kéo lớn nên vận tốc nhỏ",
+    "đi chậm thì trọng lực kéo xe xuống dốc yếu đi"
+   ],
+   "question": "Xe máy đang chạy hết công suất trên đường bằng thì gặp dốc dài. Người lái giữ ga hết cỡ và giảm số, xe chạy chậm lại. Giải thích đúng là",
+   "difficulty": "trung-binh",
+   "explanation": "Công suất tối đa gần như cố định; lên dốc cần $F$ lớn hơn nên $v = \\dfrac{P}{F}$ phải nhỏ lại. Giảm số đổi vận tốc lấy lực kéo.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Động cơ vẫn chạy ở công suất tối đa như trước; xe chậm lại vì cần lực kéo lớn hơn chứ không phải động cơ yếu đi.",
+    "B": "Hộp số không tạo thêm công suất: lực kéo tăng thì vận tốc phải giảm để $F v$ không vượt mức tối đa.",
+    "D": "Thành phần trọng lực dọc mặt dốc không phụ thuộc vào vận tốc của xe."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551762,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 1,
+   "options": [
+    "$t = \\dfrac{P}{A}$",
+    "$t = \\dfrac{A}{P}$",
+    "$t = A\\cdot P$",
+    "$t = \\dfrac{d}{P}$"
+   ],
+   "question": "Động cơ có công suất $P$ cần thực hiện công $A$. Thời gian thực hiện công là",
+   "difficulty": "de",
+   "explanation": "Đổi vế từ $P = \\dfrac{A}{t}$ được $t = \\dfrac{A}{P}$.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "A": "Đảo tử và mẫu khi chuyển vế, vì công suất lớn hơn phải cho thời gian ngắn hơn.",
+    "C": "Nhân công với công suất không ra đơn vị giây, nên đây là phép chuyển vế sai.",
+    "D": "Lấy quãng đường thay cho công, trong khi phải chia công $A$ cho công suất mới ra thời gian."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551763,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 3,
+   "options": [
+    "tăng gấp đôi",
+    "tăng gấp bốn",
+    "không thay đổi",
+    "giảm một nửa"
+   ],
+   "question": "Động cơ xe chạy với công suất không đổi. Nếu vận tốc của xe tăng gấp đôi thì lực kéo của động cơ",
+   "difficulty": "de",
+   "explanation": "Từ $P = F v$, giữ $P$ không đổi thì $F$ tỉ lệ nghịch với $v$: $v$ gấp đôi thì $F$ giảm một nửa.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Coi lực tỉ lệ thuận với vận tốc, trong khi giữ $P = F v$ cố định thì $F$ tỉ lệ nghịch với $v$.",
+    "B": "Thêm bình phương không có trong $P = F v$, vì quan hệ giữa $F$ và $v$ ở đây là bậc nhất và nghịch.",
+    "C": "Quên rằng tích $F v$ phải luôn bằng $P$, nên khi $v$ thay đổi thì $F$ cũng phải đổi theo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551767,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "Xét công thức công suất trung bình $P = \\dfrac{A}{t}$ của một máy.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Với cùng một công, thời gian thực hiện tăng gấp đôi thì công suất giảm một nửa.",
+     "answer": true
+    },
+    {
+     "text": "Trong cùng thời gian, công tăng gấp ba thì công suất tăng gấp ba.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tỉ lệ thuận với thời gian thực hiện công.",
+     "answer": false
+    },
+    {
+     "text": "Từ công thức suy ra công bằng công suất nhân thời gian, $A = P t$.",
+     "answer": true
+    }
+   ],
+   "explanation": "$P$ tỉ lệ thuận với $A$ và tỉ lệ nghịch với $t$; đổi vế được $A = P t$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$t$ nằm ở mẫu số nên $t$ gấp đôi thì $P$ giảm một nửa, không thể coi ý này là sai.",
+    "1": "$A$ ở tử số và $t$ cố định nên $P$ tăng đúng theo tỉ lệ của $A$.",
+    "2": "$t$ ở mẫu số nên công suất tỉ lệ nghịch chứ không tỉ lệ thuận với thời gian.",
+    "3": "Nhân hai vế của $P = A/t$ với $t$ được ngay $A = P t$, đây là phép biến đổi đúng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551769,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Một xe máy chạy với công suất tối đa không đổi, lực kéo cùng hướng chuyển động. Người lái lần lượt chạy trên đường bằng rồi lên dốc.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất của động cơ liên hệ với lực kéo và vận tốc theo $P = F v$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ nguyên công suất, vận tốc càng nhỏ thì lực kéo lớn nhất càng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Giữ nguyên công suất, lực kéo lớn nhất tỉ lệ thuận với vận tốc.",
+     "answer": false
+    },
+    {
+     "text": "Chuyển sang số nhẹ làm tăng công suất tối đa của động cơ.",
+     "answer": false
+    }
+   ],
+   "explanation": "Với $P$ cố định, $F = \\dfrac{P}{v}$ nên $F$ tỉ lệ nghịch với $v$. Giảm số chỉ đổi vận tốc lấy lực kéo, không tạo thêm công suất.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khi lực cùng hướng chuyển động, công suất tức thời đúng bằng $F v$ như công thức trong bài.",
+    "1": "Từ $F = P/v$ với $P$ cố định, $v$ giảm thì $F$ tăng, nên không thể coi ý này là sai.",
+    "2": "$v$ nằm ở mẫu số của $F = P/v$, nên lực kéo tỉ lệ nghịch chứ không tỉ lệ thuận với vận tốc.",
+    "3": "Công suất tối đa do động cơ quyết định; chuyển số chỉ đổi vận tốc lấy lực kéo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551770,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Thang máy chở cabin cùng người nâng đều lên một độ cao xác định, bỏ qua ma sát và đối trọng.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vì nâng đều nên lực kéo bằng trọng lượng của cabin cùng người, $F = mg$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình có thể kiểm lại bằng $F v$ với $v = d/t$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu thang chạy chậm hơn thì công của lực kéo nhỏ hơn.",
+     "answer": false
+    },
+    {
+     "text": "Nếu thang chạy chậm hơn thì công suất của lực kéo nhỏ hơn.",
+     "answer": true
+    }
+   ],
+   "explanation": "Nâng đều nên $a = 0$, $F = mg$; công $A = F d$ không đổi theo thời gian, còn $P = \\dfrac{A}{t}$ giảm khi $t$ tăng.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Nâng đều nghĩa là gia tốc bằng không nên lực kéo cân bằng trọng lực, không thể khác $mg$.",
+    "1": "Lực không đổi và cùng hướng dịch chuyển nên $P = F v_{tb}$ với $v_{tb} = d/t$, cách kiểm này hợp lệ.",
+    "2": "Cùng lực kéo và cùng độ cao thì $A = F d$ không đổi, nên chạy chậm không làm giảm công.",
+    "3": "Công không đổi mà thời gian dài hơn thì $A/t$ nhỏ hơn, nên công suất chắc chắn giảm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551771,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "Một ô tô chạy trên đường, lực kéo của động cơ luôn cùng hướng chuyển động nhưng vận tốc thay đổi theo thời gian.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất trung bình được tính cho cả khoảng thời gian bằng $\\dfrac{A}{t}$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời tại một lúc bằng $F v$ với $v$ là vận tốc tức thời lúc đó.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời chỉ tính được khi lực kéo không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Công suất tức thời tại mọi lúc luôn bằng công suất trung bình của cả quá trình.",
+     "answer": false
+    }
+   ],
+   "explanation": "Trung bình tính cho cả khoảng thời gian, tức thời tính tại đúng một lúc bằng $F v$, đúng cả khi $F$ thay đổi miễn cùng hướng $v$; vận tốc thay đổi nên hai giá trị nói chung khác nhau.",
+   "theorySection": 3,
+   "distractorNotes": {
+    "0": "Công suất trung bình được định nghĩa bằng tổng công chia tổng thời gian, nên ý này đúng.",
+    "1": "Khi lấy khoảng thời gian rất nhỏ, $v_{tb}$ trở thành vận tốc tức thời và cho $P = F v$ tại lúc đó.",
+    "2": "Điều kiện lực không đổi chỉ cần cho $P = F v_{tb}$; công suất tức thời vẫn đúng khi $F$ thay đổi.",
+    "3": "Vận tốc thay đổi nên $F v$ thay đổi theo từng lúc, không thể lúc nào cũng bằng giá trị trung bình."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553391,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "Xét công thức công suất trung bình $P = \\dfrac{A}{t}$ của một máy.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Công suất tỉ lệ thuận với thời gian thực hiện công.",
+     "answer": false
+    },
+    {
+     "text": "Từ công thức suy ra công bằng công suất nhân thời gian, $A = P t$.",
+     "answer": true
+    },
+    {
+     "text": "Trong cùng thời gian, công tăng gấp ba thì công suất tăng gấp ba.",
+     "answer": true
+    },
+    {
+     "text": "Với cùng một công, thời gian thực hiện tăng gấp đôi thì công suất giảm một nửa.",
+     "answer": true
+    }
+   ],
+   "explanation": "$P$ tỉ lệ thuận với $A$ và tỉ lệ nghịch với $t$; đổi vế được $A = P t$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$t$ ở mẫu số nên công suất tỉ lệ nghịch chứ không tỉ lệ thuận với thời gian.",
+    "1": "Nhân hai vế của $P = A/t$ với $t$ được ngay $A = P t$, đây là phép biến đổi đúng.",
+    "2": "$A$ ở tử số và $t$ cố định nên $P$ tăng đúng theo tỉ lệ của $A$.",
+    "3": "$t$ nằm ở mẫu số nên $t$ gấp đôi thì $P$ giảm một nửa, không thể coi ý này là sai."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553393,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Một xe máy chạy với công suất tối đa không đổi, lực kéo cùng hướng chuyển động. Người lái lần lượt chạy trên đường bằng rồi lên dốc.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất của động cơ liên hệ với lực kéo và vận tốc theo $P = F v$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ nguyên công suất, vận tốc càng nhỏ thì lực kéo lớn nhất càng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Chuyển sang số nhẹ làm tăng công suất tối đa của động cơ.",
+     "answer": false
+    },
+    {
+     "text": "Giữ nguyên công suất, lực kéo lớn nhất tỉ lệ thuận với vận tốc.",
+     "answer": false
+    }
+   ],
+   "explanation": "Với $P$ cố định, $F = \\dfrac{P}{v}$ nên $F$ tỉ lệ nghịch với $v$. Giảm số chỉ đổi vận tốc lấy lực kéo, không tạo thêm công suất.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khi lực cùng hướng chuyển động, công suất tức thời đúng bằng $F v$ như công thức trong bài.",
+    "1": "Từ $F = P/v$ với $P$ cố định, $v$ giảm thì $F$ tăng, nên không thể coi ý này là sai.",
+    "2": "Công suất tối đa do động cơ quyết định; chuyển số chỉ đổi vận tốc lấy lực kéo.",
+    "3": "$v$ nằm ở mẫu số của $F = P/v$, nên lực kéo tỉ lệ nghịch chứ không tỉ lệ thuận với vận tốc."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553394,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Thang máy chở cabin cùng người nâng đều lên một độ cao xác định, bỏ qua ma sát và đối trọng.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu thang chạy chậm hơn thì công suất của lực kéo nhỏ hơn.",
+     "answer": true
+    },
+    {
+     "text": "Vì nâng đều nên lực kéo bằng trọng lượng của cabin cùng người, $F = mg$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình có thể kiểm lại bằng $F v$ với $v = d/t$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu thang chạy chậm hơn thì công của lực kéo nhỏ hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "Nâng đều nên $a = 0$, $F = mg$; công $A = F d$ không đổi theo thời gian, còn $P = \\dfrac{A}{t}$ giảm khi $t$ tăng.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Công không đổi mà thời gian dài hơn thì $A/t$ nhỏ hơn, nên công suất chắc chắn giảm.",
+    "1": "Nâng đều nghĩa là gia tốc bằng không nên lực kéo cân bằng trọng lực, không thể khác $mg$.",
+    "2": "Lực không đổi và cùng hướng dịch chuyển nên $P = F v_{tb}$ với $v_{tb} = d/t$, cách kiểm này hợp lệ.",
+    "3": "Cùng lực kéo và cùng độ cao thì $A = F d$ không đổi, nên chạy chậm không làm giảm công."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553395,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "Một ô tô chạy trên đường, lực kéo của động cơ luôn cùng hướng chuyển động nhưng vận tốc thay đổi theo thời gian.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất trung bình được tính cho cả khoảng thời gian bằng $\\dfrac{A}{t}$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời tại mọi lúc luôn bằng công suất trung bình của cả quá trình.",
+     "answer": false
+    },
+    {
+     "text": "Công suất tức thời tại một lúc bằng $F v$ với $v$ là vận tốc tức thời lúc đó.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời chỉ tính được khi lực kéo không đổi.",
+     "answer": false
+    }
+   ],
+   "explanation": "Trung bình tính cho cả khoảng thời gian, tức thời tính tại đúng một lúc bằng $F v$, đúng cả khi $F$ thay đổi miễn cùng hướng $v$; vận tốc thay đổi nên hai giá trị nói chung khác nhau.",
+   "theorySection": 3,
+   "distractorNotes": {
+    "0": "Công suất trung bình được định nghĩa bằng tổng công chia tổng thời gian, nên ý này đúng.",
+    "1": "Vận tốc thay đổi nên $F v$ thay đổi theo từng lúc, không thể lúc nào cũng bằng giá trị trung bình.",
+    "2": "Khi lấy khoảng thời gian rất nhỏ, $v_{tb}$ trở thành vận tốc tức thời và cho $P = F v$ tại lúc đó.",
+    "3": "Điều kiện lực không đổi chỉ cần cho $P = F v_{tb}$; công suất tức thời vẫn đúng khi $F$ thay đổi."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
