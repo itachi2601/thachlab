@@ -785,10 +785,10 @@ Lý do: chiếu bản dọc 1080×1920 lên tivi 50" (màn ngang) thì phần m�
 - Vẽ lại ở cột phải x 765–1880: thanh tiến trình (cả bề ngang, trên cùng), nhãn đầu + "thachlab", tiêu đề cảnh 58 px (≤ 2 dòng), phụ đề 74 px trong thẻ xanh đậm quanh y 590, xuống dòng đều (không mồ côi chữ cuối); chân trang 30 px ở y 1030 (vùng bị che, không quan trọng).
 - Không phóng ảnh chữ của bản dọc; chữ cột phải vẽ lại bằng cùng font.
 
-**3 mp4 thử** (bucket `lesson-clips`, HEAD 200):
-- boyle · tn-l12-boylecharles-01 · LINK_BOYLE
-- chuyenthe · tn-l12-chuyenthe-01 · LINK_CHUYENTHE
-- camungdt · tn-l12-camungdt-01 · LINK_CAMUNGDT
+**3 mp4 thử** (bucket `lesson-clips`, HEAD 200; ngày trong tên là ngày UTC; boyle 48,7 s 2,05 MB · chuyenthe 49,8 s 1,53 MB · camungdt 49,5 s 1,48 MB):
+- boyle · tn-l12-boylecharles-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-boylecharles-01-20261203-ngang.mp4)
+- chuyenthe · tn-l12-chuyenthe-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-chuyenthe-01-20261203-ngang.mp4)
+- camungdt · tn-l12-camungdt-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-camungdt-01-20261203-ngang.mp4)
 
 **Quét 253 kịch bản** (đo biên nội dung 3 khung/cảnh mọi clip, không render):
 - Không clip nào tự ghi đè `frame`/`chrome` hay dùng `SRC0/SRC1/DST0/SCALE/TITLE_Y/CAP_Y1`; `IMG_REF` riêng (camungdt, bay_chung lớp RGBA) vẫn chạy đúng vì thân được vẽ trước khi cắt. → về cấu trúc **251/251 clip import được chạy thẳng**.
@@ -802,6 +802,6 @@ Lý do: chiếu bản dọc 1080×1920 lên tivi 50" (màn ngang) thì phần m�
 - Các khe hẹp thẻ–hình (Dự đoán sát điện kế camungdt, "600 vòng" đè đường sức) có sẵn ở bản dọc, bản ngang chỉ giữ nguyên.
 - Nửa dưới thân trống ở cảnh có hình thấp (bản dọc cũng vậy).
 
-**Ước lượng cả kho** (251 clip): render ~0,8 s/khung/tiến trình; 3 clip song song ≈ 7 phút cho 3 clip (≈ 2,3 phút/clip) → cả kho ≈ 9–10 giờ máy với 3 tiến trình (chạy đêm); dung lượng 1,5–2,1 MB/clip (≈ cùng mức bản dọc 1,1–1,4 MB) → ≈ 430 MB, dưới trần 3 MB/clip của `tai-clip-len-storage`.
+**Ước lượng cả kho** (251 clip): 3 clip song song trên máy rảnh ≈ 200 s cho cả 3 (≈ 67 s/clip, ~0,13 s/khung mỗi tiến trình) → cả kho ≈ 4,5–5 giờ với 3 tiến trình, ~3 giờ với 6 (chạy đêm; máy đang bận việc khác thì gấp đôi); dung lượng 1,5–2,1 MB/clip (≈ cùng mức bản dọc 1,1–1,4 MB) → ≈ 430 MB, dưới trần 3 MB/clip của `tai-clip-len-storage`.
 
 **Quy ước clip soạn mới**: mọi thứ cần thấy (hình, thẻ, câu hỏi) vẽ trong y 200..1690; không vẽ chữ phụ thuộc vị trí phụ đề/tiêu đề; chữ thân ≥ 55 px để bản ngang còn ≥ 35 px.
