@@ -148,19 +148,24 @@ const logDir = path.join(d, "logs"); fs.mkdirSync(logDir, { recursive: true });
 const bkFile = path.join(logDir, `phong-cach-bo-${dot}-${new Date().toISOString().replace(/[:.]/g, "-")}.backup.json`);
 const backup = { dot, pairs: [] as { id: number; old: Q; new: Q; cach: string }[] };
 const runStart = new Date().toISOString(), deNguon = new Set<number>(), kqGhi: Record<string, number> = {};
+const chiBank: Viec[] = [];
 for (const [i, v] of ghi.entries()) {
   const { data, error } = await sb.rpc("bank_apply_question_fix", { p_old: v.old, p_new: v.nw });
-  let st = error ? "loi" : (data as { status: string }).status, cach = "rpc";
-  if (st === "unchanged") { // chỉ đổi lời giải / ghi chú nhiễu: hash không đổi → chỉ ghi ngân hàng (quy tắc lời giải)
-    const u = await sb.from("question_bank").update({ question: v.nw }).eq("id", v.id);
-    st = u.error ? "loi" : "chi_ngan_hang"; cach = "bank";
-    if (u.error) console.error(`#${v.id}`, u.error.message);
-  }
+  const st = error ? "loi" : (data as { status: string }).status, cach = "rpc";
+  if (st === "unchanged") { chiBank.push(v); continue; } // chỉ đổi lời giải / ghi chú nhiễu → ghi ngân hàng SAU CÙNG (xem dưới)
   if (error) console.error(`#${v.id} RPC:`, error.message);
-  if (st === "fixed" || st === "chi_ngan_hang") { backup.pairs.push({ id: v.id, old: v.old, new: v.nw, cach }); fs.writeFileSync(bkFile, JSON.stringify(backup)); const s = cur.get(v.id)!.source_exam_id; if (s) deNguon.add(s); }
+  if (st === "fixed") { backup.pairs.push({ id: v.id, old: v.old, new: v.nw, cach }); fs.writeFileSync(bkFile, JSON.stringify(backup)); const s = cur.get(v.id)!.source_exam_id; if (s) deNguon.add(s); }
   else console.log(`#${v.id}: ${st} ${JSON.stringify(data ?? "")}`);
   kqGhi[st] = (kqGhi[st] ?? 0) + 1;
   if ((i + 1) % 25 === 0) console.log(`… ${i + 1}/${ghi.length}`);
+}
+// Hash không đổi → chỉ ghi question_bank. Phải làm SAU mọi RPC: RPC sửa exams.questions làm trigger sync_exam_to_bank chép bản sao đề
+// (lời giải cũ) đè lên các câu khác cùng đề trong ngân hàng (3/12/2026: #736028 bị trả lời giải cũ khi ghi xen kẽ).
+for (const v of chiBank) {
+  const u = await sb.from("question_bank").update({ question: v.nw }).eq("id", v.id);
+  if (u.error) { console.error(`#${v.id}`, u.error.message); kqGhi.loi = (kqGhi.loi ?? 0) + 1; continue; }
+  backup.pairs.push({ id: v.id, old: v.old, new: v.nw, cach: "bank" }); fs.writeFileSync(bkFile, JSON.stringify(backup));
+  kqGhi.chi_ngan_hang = (kqGhi.chi_ngan_hang ?? 0) + 1;
 }
 console.log("Kết quả ghi:", JSON.stringify(kqGhi));
 // đối chiếu lại bản đã ghi
