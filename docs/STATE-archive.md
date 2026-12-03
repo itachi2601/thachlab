@@ -3,6 +3,9 @@
 Lịch sử các đợt migration đã chạy xong trên production, chuyển sang đây để STATE.md chỉ còn việc
 đang chờ/đang treo. Log chạy thực tế ở `scripts/logs/`, rollback ở `perf/rollback/`.
 
+## Migration — 03/12/2026 13:51 (đã chạy, log `scripts/logs/20261203-135138-20261203100000_cau_chum_dan_nhom.log`)
+- `20261203100000_cau_chum_dan_nhom` — câu chùm kiểu đề Bộ: exam_q_public/mistake_q_public giữ `dan` (+`nhom`, `noiCauTruoc`), question_content_hash bỏ nhom/noiCauTruoc (hash câu cũ không đổi), guest_exam_start xáo theo khối chùm. Thử trong giao dịch rollback trước; kiểm sau chạy 5/5 đạt. Giao diện deploy cùng ngày. Rollback: chạy lại định nghĩa cũ ghi cuối file migration.
+
 ## Migration — 25/11/2026 10:56 (đã chạy, log `scripts/logs/20261125-105626-20261125180000_rank_my_status_on_tap.log`)
 - `20261125180000_rank_my_status_on_tap` — rank_my_status() thêm trường on_tap_den_han (Ôn 5 phút, trần 99), chữ ký/grant giữ nguyên; thử trong giao dịch rollback trước (có trường mới); nhánh claude/ecstatic-curie-d02642. Rollback `perf/rollback/20261125180000_rank_my_status_on_tap.down.sql`.
 
