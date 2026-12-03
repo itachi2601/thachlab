@@ -4,6 +4,7 @@
 //   npx tsx scripts/thay-anh-ve-lai.mts            # DRY-RUN: ghi ảnh xử lý vào scripts/data/ve-lai-anh-xau/ra/, không ghi mạng
 //   npx tsx scripts/thay-anh-ve-lai.mts --apply    # tải lên lesson-media/<thư mục cũ>/ve-<tên>.webp + sửa src (RPC bank_apply_question_fix → đề còn sót thay thẳng → lưu trữ câu trigger sinh lại)
 //   npx tsx scripts/thay-anh-ve-lai.mts --rollback <file sao lưu>
+// Vẽ lại lần 2 một ảnh đã thay: MAP=map-lan2.json PFX=ve2 npx tsx scripts/thay-anh-ve-lai.mts (tên mới khác tên cũ, không ghi đè file trên Storage)
 import { createClient } from "@supabase/supabase-js";
 import sharp from "sharp";
 import fs from "node:fs";
@@ -26,7 +27,7 @@ if (rbI >= 0) {
 }
 
 const dataDir = path.join(scriptDir, "data", "ve-lai-anh-xau");
-const items = JSON.parse(fs.readFileSync(path.join(dataDir, "map.json"), "utf8")) as { src: string; file: string; crop?: [number, number, number, number] }[];
+const items = JSON.parse(fs.readFileSync(path.join(dataDir, process.env.MAP ?? "map.json"), "utf8")) as { src: string; file: string; crop?: [number, number, number, number]; uses?: { nguon: string; id: number }[] }[];
 const rep = JSON.parse(fs.readFileSync(path.join(scriptDir, "data", "kiem-ke-anh-ngan-hang", "anh-nen-xam.json"), "utf8")) as { hits: { src: string; uses: { nguon: string; id: number }[] }[] };
 const outDir = path.join(dataDir, "ra"); fs.mkdirSync(outDir, { recursive: true });
 
@@ -48,11 +49,11 @@ async function prep(file: string, crop?: [number, number, number, number]): Prom
 const map = new Map<string, string>();
 for (const it of items) {
   const buf = await prep(it.file, it.crop);
-  const rel = it.src.slice(PUBLIC.length), dir = path.dirname(rel), base = path.basename(rel).replace(/\.\w+$/, "").replace(/^(cat|sach|mang|ve)-/, "");
-  const newRel = `${dir}/ve-${base}.webp`;
+  const rel = it.src.slice(PUBLIC.length), dir = path.dirname(rel), base = path.basename(rel).replace(/\.\w+$/, "").replace(/^(cat|sach|mang|ve\d*)-/, "");
+  const newRel = `${dir}/${process.env.PFX ?? "ve"}-${base}.webp`;
   fs.writeFileSync(path.join(outDir, `${dir.replace(/\//g, "_")}-${base}.webp`), buf);
   const m = await sharp(buf).metadata();
-  console.log(`${path.basename(it.src)} → ve-${base}.webp ${m.width}×${m.height} ${(buf.length / 1024).toFixed(0)} KB · ${it.file}`);
+  console.log(`${path.basename(it.src)} → ${process.env.PFX ?? "ve"}-${base}.webp ${m.width}×${m.height} ${(buf.length / 1024).toFixed(0)} KB · ${it.file}`);
   if (APPLY) {
     const { error } = await sb.storage.from(BUCKET).upload(newRel, buf, { contentType: "image/webp", upsert: false });
     if (error && !/exists|Duplicate/i.test(error.message)) { console.error(error.message); process.exit(1); }
@@ -63,7 +64,7 @@ for (const it of items) {
 if (!APPLY) { console.log(`DRY-RUN: ${map.size} ảnh, xem scripts/data/ve-lai-anh-xau/ra/`); process.exit(0); }
 
 const swapQ = (q: unknown) => { let s = JSON.stringify(q), k = 0; for (const [o, nw] of map) if (s.includes(o)) { s = s.split(o).join(nw); k++; } return { out: JSON.parse(s), k }; };
-const uses = items.flatMap((it) => rep.hits.find((h) => h.src === it.src)?.uses ?? []);
+const uses = items.flatMap((it) => it.uses ?? rep.hits.find((h) => h.src === it.src)?.uses ?? []);
 const bankIds = [...new Set(uses.filter((u) => u.nguon === "bank").map((u) => u.id))];
 const examIds = [...new Set(uses.filter((u) => u.nguon === "de").map((u) => u.id))];
 const logDir = path.join(scriptDir, "logs"); fs.mkdirSync(logDir, { recursive: true });
