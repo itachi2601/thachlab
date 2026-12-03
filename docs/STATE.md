@@ -10,7 +10,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
 - **Bàn giao buổi trợ giảng (2/12)**: migration `20261202150000` ĐÃ CHẠY 2/12 (RPC `ta_handover_feed`, trigger thông báo `ta_handover`); trang `/quan-tri/tro-giang/ban-giao` + `/tro-giang/ban-giao` ĐÃ DEPLOY 2/12 (200); chưa xem bằng tài khoản đăng nhập, chưa có thông báo thật nào.
-- **Câu chùm kiểu đề Bộ (3/12)**: migration `20261203100000_cau_chum_dan_nhom` CHƯA CHẠY (chỉ thay 4 hàm, chạy TRƯỚC deploy); giao diện `dan`/`nhom` + bộ tách "Nội dung câu 1 và 2:" chưa deploy.
+- **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
 - **Trang giảng viên Ca thực hành `/giang-vien` (30/11)**: điểm danh · máy · cuối ca (`attendance_machine_scores.equipment_status`) · chấm rubric dùng chung (`practicum_rubrics/_scores`, migration `20261130170000` ĐÃ CHẠY 30/11 14:27, RLS + chặn anon đã kiểm); cán bộ xem tab "Cuối ca" ở `/quan-tri/tinh-trang-may`. ĐÃ DEPLOY 30/11, admin xem đủ 4 bước trên web thật; chưa thử GV role instructor/SV thật, chưa mở ca/chấm thật.
 - **Video thông báo SHCN + kiểm tra (30/11)**: migration `20261130120000` ĐÃ CHẠY 30/11 09:20, web đã deploy 30/11; chưa có video tuần nào trên DB (tuần 14 chỉ làm mẫu) → tuần 15 chạy `/video-thong-bao-shcn` sau `bien-ban-shcn`; chưa thử bằng tài khoản SV thật.
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
@@ -82,8 +82,6 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 
 
 - Cổng mới L11b: 26 clip (L11 bài 34–45 + tdhphantu-04) ĐÃ GHI DB 30/11 09:33 (13/13 bài, kèm sửa hộp exp). Treo: đề luyện tập bài 42 câu NTC 25→45 °C trùng clip; bản chiếu tren-lop chưa soát.
-- Nhóm C vi_du (7 clip tự dựng, 3/12): đã vào main, 8 bài 4·17·64·54·77·70·71·41 CHƯA GHI DB → sau 22h `cap-nhat-ly-thuyet.sh … --chi-video --cho-phep-khac` (dry-run trước); bảng ở `content/thi-nghiem/so-clip-anh-dong.md`.
-- Nhóm B vi_du (18 clip tự dựng thay quay thật, 23 tn-id, 3/12): nhánh `claude/recursing-mirzakhani-5cac96`; 21 bài 9·125·127·31·35·36·44·45·88·91·49·50·52·58·61·66·67·73·74·76·78 CHƯA GHI DB → sau 22h `cap-nhat-ly-thuyet.sh … --chi-video --cho-phep-khac` (dry-run trước); bảng + link ở `so-clip-anh-dong.md`. Treo: kho giaothoa-02 so_lieu_mau i sai; bài 67 src/html lệch vị trí clip thuchanhthl-01; build_figs bài 67/74/88/91 ghi đè kho tn-*.json (mất `video`).
 
 ## CHƯA làm (roadmap)
 - `/luyen-tap` lọc Lớp → Chương → Bài → YCCĐ → mức; `/lo-trinh`; Động học 10 ≥30 câu/bài.
