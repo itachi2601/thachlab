@@ -167,7 +167,6 @@ for d, y0, cap in CASES:
 b += line(10, 158, 410, 158, "currentColor", 1, "", .3) + line(10, 340, 410, 340, "currentColor", 1, "", .3)
 fig3 = wrap("0 0 420 580", "Ba trường hợp vật đặt trước thấu kính hội tụ f = 10 cm: d = 30 cm cho ảnh thật nhỏ hơn, d = 15 cm cho ảnh thật lớn hơn, d = 6 cm cho ảnh ảo cùng chiều lớn hơn", b,
             "Hình 3. Ngọn nến (cam) và ảnh (xanh) qua thấu kính f = 10 cm. Ảnh thật vẽ nét liền ở bên kia thấu kính; ảnh ảo vẽ nét đứt, cùng phía vật.")
-fig3 = fig3.replace('<figure class="fig" data-tl="1">', '<figure class="fig" data-tl="1" data-exp="tn-l9-kinhlup-03">', 1)
 
 TINH_CHAT = {30: "thật, ngược chiều, nhỏ hơn vật", 15: "thật, ngược chiều, lớn hơn vật", 6: "ảo, cùng chiều, lớn hơn vật"}
 VUNG = {30: "d \\gt 2f", 15: "f \\lt d \\lt 2f", 6: "d \\lt f"}
