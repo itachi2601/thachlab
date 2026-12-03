@@ -1,0 +1,732 @@
+[
+ {
+  "id": 13028,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<p>Mô hình nguyên tử hydro của Niels Bohr: hạt nhân là một proton mang điện tích $1{,}6.10^{-19}C$ và một electron mang điện tích $-1{,}6.10^{-19}C$ chuyển động tròn đều quanh hạt nhân. Ở trạng thái cơ bản, bán kính quỹ đạo electron là $r_{0}=0{,}5.10^{-8}cm.$ Biết khối lượng electron $m=9{,}1.10^{-31}kg,$ khối lượng proton lớn hơn rất nhiều khối lượng electron.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Lực hút tĩnh điện giữa proton và electron đóng vai trò là lực hướng tâm gây ra chuyển động tròn đều của electron quanh hạt nhân.",
+     "answer": true
+    },
+    {
+     "text": "Ở trạng thái cơ bản, electron và proton tương tác tĩnh điện với nhau bằng một lực $9{,}216.10^{-12}N.$",
+     "answer": false
+    },
+    {
+     "text": "Ở trạng thái cơ bản, tốc độ chuyển động của electron là $2{,}25.10^{6}m/s.$",
+     "answer": true
+    },
+    {
+     "text": "Khi nguyên tử hydro nhận năng lượng kích thích để electron nhảy sang quỹ đạo có bán kính $4r_{0}$ thì lực tương tác tĩnh điện giữa electron và proton tăng $16$ lần so với trạng thái cơ bản.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Electron chuyển động tròn đều quanh hạt nhân nên lực hút tĩnh điện đóng vai trò lực hướng tâm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $r_{0}=0{,}5.10^{-10}\\ m$ nên $F=k\\dfrac{e^{2}}{r_{0}^{2}}=9.10^{9}.\\dfrac{(1{,}6.10^{-19})^{2}}{(0{,}5.10^{-10})^{2}}=9{,}216.10^{-8}\\ N$, chứ không phải $9{,}216.10^{-12}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $F=\\dfrac{m v^{2}}{r_{0}}$ nên $v=\\sqrt{\\dfrac{F r_{0}}{m}}=\\sqrt{\\dfrac{9{,}216.10^{-8}.0{,}5.10^{-10}}{9{,}1.10^{-31}}}\\approx 2{,}25.10^{6}\\ m/s$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $F\\sim\\dfrac{1}{r^{2}}$ nên khi $r$ tăng $4$ lần thì lực giảm $16$ lần, chứ không tăng.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13029,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<p>Hai điện tích điểm $q_{1}=10^{-8}C,q_{2}=-3.10^{-8}C$ đặt trong không khí tại hai điểm A và B cách nhau $8cm.$ Đặt điện tích điểm $q=10^{-8}C$ tại điểm M trên đường trung trực của AB và cách AB một khoảng $3cm.$ Lấy $k=9.10^{9}Nm^{2}/C^{2}.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vector lực điện tổng hợp tại M cùng phương với đoạn thẳng nối từ M đến B.",
+     "answer": false
+    },
+    {
+     "text": "Lực điện tại M do điện tích $q_{1}$ tác dụng lên điện tích $q$ có độ lớn là $3{,}6.10^{-4}N.$",
+     "answer": true
+    },
+    {
+     "text": "Lực điện tại M do điện tích $q_{2}$ tác dụng lên điện tích $q$ có độ lớn là $1{,}1.10^{-3}N.$",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn lực điện tổng hợp tại M là $1{,}23.10^{-4}N.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại M: $MA=MB=\\sqrt{4^{2}+3^{2}}=5\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $q_{1}$ đẩy $q$ (hướng từ A tới M), $q_{2}$ hút $q$ (hướng từ M tới B); hai lực không cùng phương và khác độ lớn nên hợp lực không cùng phương với MB.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $F_{1}=k\\dfrac{|q_{1}q|}{MA^{2}}=9.10^{9}.\\dfrac{10^{-8}.10^{-8}}{0{,}05^{2}}=3{,}6.10^{-4}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $F_{2}=k\\dfrac{|q_{2}q|}{MB^{2}}=9.10^{9}.\\dfrac{3.10^{-8}.10^{-8}}{0{,}05^{2}}\\approx 1{,}1.10^{-3}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Chọn trục Ox dọc AB: thành phần dọc AB bằng $(F_{1}+F_{2})\\cos\\varphi=(3{,}6+10{,}8).10^{-4}.0{,}8=11{,}52.10^{-4}\\ N$, thành phần vuông góc bằng $(F_{1}-F_{2})\\sin\\varphi=-4{,}32.10^{-4}\\ N$ (với $\\cos\\varphi=0{,}8$, $\\sin\\varphi=0{,}6$). Vậy $F=\\sqrt{11{,}52^{2}+4{,}32^{2}}.10^{-4}\\approx 1{,}23.10^{-3}\\ N$, chứ không phải $1{,}23.10^{-4}\\ N$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13031,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<p>Ba điện tích điểm $q_{1}=4.10^{-8}C,q_{2}=-4.10^{-8}C,q_{3}=5.10^{-8}C$ đặt trong không khí tại ba đỉnh của một tam giác đều cạnh $2cm.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đặt riêng hai điện tích $q_{1},q_{3}$ lại gần nhau, và hai điện tích $q_{1},q_{2}$ lại gần nhau, thì cả hai cặp đều hút nhau.",
+     "answer": false
+    },
+    {
+     "text": "Lực tương tác giữa hai điện tích điểm $q_{1},q_{2}$ là $0{,}036N.$",
+     "answer": true
+    },
+    {
+     "text": "Lực điện do $q_{1},q_{2}$ tác dụng lên $q_{3}$ bằng nhau và bằng $0{,}045N.$",
+     "answer": true
+    },
+    {
+     "text": "Lực điện tổng hợp do $q_{1},q_{2}$ tác dụng lên $q_{3}$ là $0{,}06N.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $q_{1}$ và $q_{3}$ cùng dấu nên đẩy nhau; $q_{1}$ và $q_{2}$ trái dấu nên hút nhau, không phải cả hai cặp đều hút.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $F_{12}=k\\dfrac{|q_{1}q_{2}|}{r^{2}}=9.10^{9}.\\dfrac{4.10^{-8}.4.10^{-8}}{0{,}02^{2}}=0{,}036\\ N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $F_{13}=F_{23}=k\\dfrac{|q_{3}|\\,|q_{1}|}{r^{2}}=9.10^{9}.\\dfrac{5.10^{-8}.4.10^{-8}}{0{,}02^{2}}=0{,}045\\ N$ vì $|q_{1}|=|q_{2}|$ và cùng khoảng cách $r$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\vec{F}_{13}$ (đẩy, hướng ra xa $q_{1}$) và $\\vec{F}_{23}$ (hút, hướng về $q_{2}$) hợp nhau góc $120^{\\circ}$ nên $F=2F_{13}\\cos60^{\\circ}=2.0{,}045.0{,}5=0{,}045\\ N$, chứ không phải $0{,}06\\ N$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13034,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<p>Khoảng cách trung bình giữa electron và proton trong nguyên tử hydrogen là $5{,}3.10^{-11}m.$ Cho $G=6{,}67.10^{-11}Nm^{2}/kg^{2},m_{e}=9{,}11.10^{-31}kg,m_{p}=1{,}67.10^{-27}kg.$</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Độ lớn lực điện $F_{e}$ giữa electron và proton là $8{,}2.10^{-8}N.$",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn lực hấp dẫn $F_{g}=G\\dfrac{m_{e}m_{p}}{r^{2}}$ giữa electron và proton là $6{,}3.10^{-47}N.$",
+     "answer": false
+    },
+    {
+     "text": "Tỉ số giữa lực điện $F_{e}$ và lực hấp dẫn $F_{g}$ là $2{,}3.10^{39}.$",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc gây ra bởi lực điện và gia tốc gây ra bởi lực hấp dẫn của proton lên electron lần lượt có giá trị $4{,}0.10^{-17}m/s^{2}$ và $9{,}0.10^{22}m/s^{2}.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $F_{e}=k\\dfrac{e^{2}}{r^{2}}=9.10^{9}.\\dfrac{(1{,}6.10^{-19})^{2}}{(5{,}3.10^{-11})^{2}}\\approx 8{,}2.10^{-8}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $F_{g}=G\\dfrac{m_{e}m_{p}}{r^{2}}=6{,}67.10^{-11}.\\dfrac{9{,}11.10^{-31}.1{,}67.10^{-27}}{(5{,}3.10^{-11})^{2}}\\approx 3{,}6.10^{-47}\\ N$, chứ không phải $6{,}3.10^{-47}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{F_{e}}{F_{g}}=\\dfrac{8{,}2.10^{-8}}{3{,}6.10^{-47}}\\approx 2{,}3.10^{39}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Gia tốc do lực điện là $a_{e}=\\dfrac{F_{e}}{m_{e}}\\approx 9{,}0.10^{22}\\ m/s^{2}$, gia tốc do lực hấp dẫn là $a_{g}=\\dfrac{F_{g}}{m_{e}}\\approx 4{,}0.10^{-17}\\ m/s^{2}$; phát biểu đã đảo hai giá trị.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13035,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<p>Khoảng cách từ electron đến hạt nhân của nguyên tử helium là $2{,}94.10^{-11}m,$ điện tích electron là $-1{,}6.10^{-19}C.$ Coi electron chuyển động tròn đều dưới tác dụng của lực hút tĩnh điện. Khối lượng electron là $9{,}1.10^{-31}kg.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện tích của hạt nhân nguyên tử helium là $3{,}2.10^{-19}C.$",
+     "answer": true
+    },
+    {
+     "text": "Lực hút tĩnh điện giữa hạt nhân helium với electron đang xét là $3{,}55.10^{-7}N.$",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ góc của electron chuyển động quanh hạt nhân là $1{,}41.10^{17}rad/s.$",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ chuyển động của electron là $4{,}15.10^{6}m/s.$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hạt nhân helium có $2$ proton nên $q=2.1{,}6.10^{-19}=3{,}2.10^{-19}\\ C$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $F=k\\dfrac{|q_{hn}q_{e}|}{r^{2}}=9.10^{9}.\\dfrac{3{,}2.10^{-19}.1{,}6.10^{-19}}{(2{,}94.10^{-11})^{2}}\\approx 5{,}33.10^{-7}\\ N$, chứ không phải $3{,}55.10^{-7}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Lực hút là lực hướng tâm: $F=m\\omega^{2}r$ nên $\\omega=\\sqrt{\\dfrac{F}{m r}}=\\sqrt{\\dfrac{5{,}33.10^{-7}}{9{,}1.10^{-31}.2{,}94.10^{-11}}}\\approx 1{,}41.10^{17}\\ rad/s$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v=\\omega r=1{,}41.10^{17}.2{,}94.10^{-11}\\approx 4{,}15.10^{6}\\ m/s$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13036,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,34",
+   "question": "<p>Độ lớn lực tương tác điện giữa hai điện tích $-2{,}4\\mu C$ và $5{,}3\\mu C$ đặt cách nhau $58cm$ trong chân không là bao nhiêu Newton? (làm tròn đến hai chữ số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Coulomb trong chân không: $F=k\\dfrac{|q_{1}q_{2}|}{r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$F=9.10^{9}.\\dfrac{2{,}4.10^{-6}.5{,}3.10^{-6}}{0{,}58^{2}}\\approx 0{,}34\\ N$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}34\\ N$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13037,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "45",
+   "question": "<p>Xác định lực tương tác điện giữa hai điện tích $q_{1}=3.10^{-6}C,q_{2}=3.10^{-6}C$ cách nhau $3cm,$ đặt trong dầu hoả với hằng số điện môi $\\varepsilon=2.$ (kết quả theo đơn vị Newton, ghi số nguyên)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện môi: $F=k\\dfrac{|q_{1}q_{2}|}{\\varepsilon r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$F=9.10^{9}.\\dfrac{3.10^{-6}.3.10^{-6}}{2.0{,}03^{2}}=45\\ N$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $45\\ N$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13038,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "2,25",
+   "question": "<p>Nếu khoảng cách giữa hai điện tích điểm tăng lên hai lần và giá trị của mỗi điện tích điểm tăng lên $3$ lần thì lực tương tác giữa chúng tăng bao nhiêu lần? (ghi số, dùng dấu phẩy nếu là số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực Coulomb $F\\sim\\dfrac{|q_{1}q_{2}|}{r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{F'}{F}=\\dfrac{3.3}{2^{2}}=\\dfrac{9}{4}=2{,}25$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}25$ lần.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13039,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_dap_an_qua_4_ky_tu",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "92,08",
+   "question": "<p>Xác định lực điện tương tác giữa electron và proton của nguyên tử hydrogen theo đơn vị nN. Biết khoảng cách từ electron đến hạt nhân là $5.10^{-11}m,$ điện tích electron và proton có độ lớn bằng nhau $1{,}6.10^{-19}C.$ Lấy $\\varepsilon_{0}=8{,}85.10^{-12}\\dfrac{C^{2}}{N.m^{2}}.$ (làm tròn đến hai chữ số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực Coulomb: $F=\\dfrac{|q_{e}q_{p}|}{4\\pi\\varepsilon_{0}r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$F=\\dfrac{(1{,}6.10^{-19})^{2}}{4\\pi.8{,}85.10^{-12}.(5.10^{-11})^{2}}\\approx 9{,}208.10^{-8}\\ N$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $1\\ nN=10^{-9}\\ N$ nên $F\\approx 92{,}08\\ nN$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $92{,}08\\ nN$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13040,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,8",
+   "question": "<p>Lực tương tác điện giữa điện tích $4\\mu C$ và điện tích $-3\\mu C$ là $1{,}7.10^{-1}N.$ Khoảng cách giữa hai điện tích là bao nhiêu mét? (làm tròn một chữ số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $F=k\\dfrac{|q_{1}q_{2}|}{r^{2}}$ suy ra $r=\\sqrt{\\dfrac{k|q_{1}q_{2}|}{F}}$.</p><p class=\"text-base leading-relaxed my-2\">$r=\\sqrt{\\dfrac{9.10^{9}.4.10^{-6}.3.10^{-6}}{1{,}7.10^{-1}}}\\approx 0{,}8\\ m$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}8\\ m$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13041,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,5",
+   "question": "<p>Hai vật tích điện giống hệt nhau tác dụng lên nhau một lực $2.10^{-2}N$ khi đặt cách nhau $34cm.$ Độ lớn điện tích của mỗi vật là bao nhiêu micro Coulomb? (làm tròn một chữ số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích bằng nhau: $F=k\\dfrac{q^{2}}{r^{2}}$ nên $|q|=\\sqrt{\\dfrac{F r^{2}}{k}}$.</p><p class=\"text-base leading-relaxed my-2\">$|q|=\\sqrt{\\dfrac{2.10^{-2}.0{,}34^{2}}{9.10^{9}}}\\approx 5.10^{-7}\\ C=0{,}5\\ \\mu C$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}5\\ \\mu C$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13042,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,1",
+   "question": "<p>Hai quả cầu nhỏ mang điện tích có độ lớn bằng nhau, đặt cách nhau $10cm$ trong chân không thì tác dụng lên nhau một lực $9.10^{-3}N.$ Độ lớn điện tích của mỗi quả cầu là bao nhiêu micro Coulomb? (làm tròn một chữ số thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích có độ lớn bằng nhau: $F=k\\dfrac{q^{2}}{r^{2}}$ nên $|q|=\\sqrt{\\dfrac{F r^{2}}{k}}$.</p><p class=\"text-base leading-relaxed my-2\">$|q|=\\sqrt{\\dfrac{9.10^{-3}.0{,}1^{2}}{9.10^{9}}}=10^{-7}\\ C=0{,}1\\ \\mu C$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}1\\ \\mu C$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13043,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "2,25",
+   "question": "<p>Hai điện tích điểm có độ lớn bằng nhau đặt trong không khí cách nhau $12cm$ thì lực tương tác giữa chúng bằng $F.$ Đặt chúng trong dầu và cách nhau $8cm$ thì lực tương tác vẫn bằng $F.$ Hằng số điện môi của dầu là bao nhiêu? (ghi số, dùng dấu phẩy nếu thập phân)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực trong không khí $F=k\\dfrac{|q_{1}q_{2}|}{r^{2}}$, lực trong dầu $F=k\\dfrac{|q_{1}q_{2}|}{\\varepsilon r'^{2}}$; hai lực bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Cho hai biểu thức bằng nhau: $r^{2}=\\varepsilon r'^{2}$ nên $\\varepsilon=\\left(\\dfrac{r}{r'}\\right)^{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon=\\left(\\dfrac{12}{8}\\right)^{2}=2{,}25$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}25$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13044,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,1",
+   "question": "<p>Trong không khí, khi hai điện tích điểm đặt cách nhau lần lượt là $d$ và $d+10cm$ thì lực tương tác điện có độ lớn tương ứng là $2.10^{-6}N$ và $5.10^{-7}N.$ Giá trị của $d$ là bao nhiêu mét? (ghi số, dùng dấu phẩy nếu thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực tỉ lệ nghịch với bình phương khoảng cách: $\\dfrac{F_{2}}{F_{1}}=\\left(\\dfrac{d}{d+0{,}1}\\right)^{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{5.10^{-7}}{2.10^{-6}}=0{,}25$ nên $\\dfrac{d}{d+0{,}1}=0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Giải ra $d=0{,}1\\ m$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}1\\ m$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13045,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "44",
+   "question": "<p>Hai điện tích điểm $q_{1}=8.10^{-8}C,q_{2}=-3.10^{-8}C$ đặt trong không khí tại hai điểm A và B cách nhau $3cm.$ Đặt điện tích điểm $q_{0}=10^{-8}C$ tại điểm M là trung điểm của AB. Lấy $k=9.10^{9}N.m^{2}/C^{2}.$ Lực tĩnh điện tổng hợp do $q_{1}$ và $q_{2}$ tác dụng lên $q_{0}$ là bao nhiêu mili Newton? (ghi số nguyên)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">M là trung điểm AB nên $MA=MB=1{,}5\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">$F_{1}=k\\dfrac{|q_{1}q_{0}|}{MA^{2}}=9.10^{9}.\\dfrac{8.10^{-8}.10^{-8}}{0{,}015^{2}}=0{,}032\\ N$ và $F_{2}=k\\dfrac{|q_{2}q_{0}|}{MB^{2}}=9.10^{9}.\\dfrac{3.10^{-8}.10^{-8}}{0{,}015^{2}}=0{,}012\\ N$.</p><p class=\"text-base leading-relaxed my-2\">$q_{1}$ dương đẩy $q_{0}$ ra xa A (hướng A tới B), $q_{2}$ âm hút $q_{0}$ về phía B (cũng hướng A tới B), hai lực cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">$F=F_{1}+F_{2}=0{,}044\\ N$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $44\\ mN$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13183,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "$14^{\\circ}$.",
+    "$30^{\\circ}$.",
+    "$45^{\\circ}$.",
+    "$60^{\\circ}$."
+   ],
+   "question": "<p>Hai quả cầu nhỏ giống nhau, khối lượng $m=2,5\\,\\mathrm{g}$, điện tích $q=5.10^{-7}\\,\\mathrm{C}$, treo tại cùng một điểm bằng hai dây mảnh. Do lực đẩy tĩnh điện, hai quả cầu tách ra xa nhau $a=60\\,\\mathrm{cm}$. Góc lệch của dây so với phương thẳng đứng là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi quả cầu chịu trọng lực $P=mg$, lực căng dây và lực đẩy Coulomb nằm ngang; ở vị trí cân bằng $\\tan\\alpha=\\dfrac{F_d}{mg}$, trong đó $F_d$ tính với khoảng cách giữa hai quả cầu là $a=0{,}6\\,m$.</p><p class=\"text-base leading-relaxed my-2\">$F_d=\\dfrac{kq^2}{a^2}=\\dfrac{9.10^9\\cdot(5.10^{-7})^2}{0{,}6^2}=6{,}25.10^{-3}\\,N$ và $mg=2{,}5.10^{-3}\\cdot10=0{,}025\\,N$.</p><p class=\"text-base leading-relaxed my-2\">$\\tan\\alpha=\\dfrac{6{,}25.10^{-3}}{0{,}025}=0{,}25$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\alpha\\approx14^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $45^\\circ$ ứng với $\\tan\\alpha=1$, tức kết quả khi lấy khoảng cách $\\dfrac a2=0{,}3\\,m$ (khoảng cách tới trục) thay cho $a$ làm lực tăng $4$ lần thành $0{,}025\\,N$; $30^\\circ$ và $60^\\circ$ cho $\\tan\\alpha\\approx0{,}58$ và $1{,}73$, khác $0{,}25$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm khoảng cách: dùng $\\tan\\alpha=\\dfrac{a}{2l}$ hoặc lấy góc đặc biệt thay vì tính $F/mg$.",
+    "C": "Đoán góc đặc biệt, không tính $\\tan\\alpha=\\dfrac{F_đ}{mg}$ với $F_đ=\\dfrac{kq^2}{a^2}$.",
+    "D": "Quên đổi $60\\,\\mathrm{cm}$ ra mét hoặc nhầm $\\sin$ với $\\tan$ nên góc quá lớn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 683635,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100465855-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Người ta dùng máy phát tĩnh điện để tích điện cho hai quả cầu kim loại nhỏ đặt cách nhau 10 cm trong không khí.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Trong hệ SI, điện tích của mỗi quả cầu có đơn vị là Culông (C).",
+     "answer": true
+    },
+    {
+     "text": "Nếu hai quả cầu được tích điện cùng dấu và cùng độ lớn, lực điện giữa chúng là lực hút.",
+     "answer": false
+    },
+    {
+     "text": "Nếu hai quả cầu được tích điện đến cùng độ lớn bằng 5 nC, lực điện tương tác giữa hai quả cầu bằng 22,5 µN.",
+     "answer": true
+    },
+    {
+     "text": "Nếu đưa hai quả cầu lại gần đến vị trí cách nhau 5 cm rồi tích điện cho mỗi quả cầu đến độ lớn 10 nC. Lực điện tương tác giữa hai quả cầu bằng 36.10<sup>−4</sup> N.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Coulomb: $F=k\\dfrac{\\left|q_1q_2\\right|}{r^2}$, $k=9\\cdot10^9$ N·m²/C².</p><p class=\"text-base leading-relaxed my-2\">a) Đơn vị điện tích trong hệ SI là culông (C). Ý a) Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Hai điện tích cùng dấu thì đẩy nhau, không hút. Ý b) Sai.</p><p class=\"text-base leading-relaxed my-2\">c) $F=9\\cdot10^9\\cdot\\dfrac{\\left(5\\cdot10^{-9}\\right)^2}{0{,}1^2}=2{,}25\\cdot10^{-5}$ N $=22{,}5$ µN. Ý c) Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $F=9\\cdot10^9\\cdot\\dfrac{\\left(10\\cdot10^{-9}\\right)^2}{0{,}05^2}=3{,}6\\cdot10^{-4}$ N.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Giá trị đề cho $36\\cdot10^{-4}$ N $=3{,}6\\cdot10^{-3}$ N lớn gấp 10 lần. Ý d) Sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683637,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0",
+   "question": "Trong giờ học Vật Lí, một bạn học sinh đưa một vật A nhiễm điện dương như hình lại gần một vật B không nhiễm điện. Khi đó vật B bị nhiễm điện do hưởng ứng, hãy xác định tổng điện tích của vật B.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100466856-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiễm điện do hưởng ứng: vật B ban đầu trung hoà, khi đưa vật A nhiễm điện dương lại gần, các điện tích trong B bị phân bố lại (đầu gần A mang điện âm, đầu xa mang điện dương).</p><p class=\"text-base leading-relaxed my-2\">Sự phân bố lại chỉ làm điện tích dịch chuyển trong nội bộ vật B, không có điện tích nào đi vào hay ra khỏi B.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Tổng điện tích của vật B vẫn bằng 0 (bảo toàn điện tích).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683643,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 3,
+   "options": [
+    "vật chứa rất ít điện tích.",
+    "điểm phát ra điện tích.",
+    "vật có kích thước rất nhỏ.",
+    "vật tích điện có kích thước rất nhỏ so với khoảng cách tới điểm mà ta xét."
+   ],
+   "question": "Điện tích điểm là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích điểm là vật tích điện có kích thước rất nhỏ so với khoảng cách tới điểm mà ta xét.</p><p class=\"text-base leading-relaxed my-2\">Đây là mô hình vật lí: khi kích thước của vật tích điện rất nhỏ so với khoảng cách từ vật đến điểm đang khảo sát, ta có thể coi vật như một điểm mang điện.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì điện tích điểm không phụ thuộc vào số lượng điện tích ít hay nhiều. Phương án B sai vì điện tích điểm không phải là điểm phát ra điện tích. Phương án C sai vì chỉ nói kích thước nhỏ mà không xét đến khoảng cách tới điểm khảo sát.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683644,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 3,
+   "options": [
+    "bình phương khoảng cách giữa hai điện tích.",
+    "bình phương độ lớn của hai điện tích.",
+    "căn bậc hai tích độ lớn của hai điện tích.",
+    "tích độ lớn của hai điện tích."
+   ],
+   "question": "Lực tương tác giữa hai điện tích điểm đứng yên trong chân không có độ lớn tỉ lệ thuận với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Coulomb: $F=k\\dfrac{\\left|q_1q_2\\right|}{r^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Độ lớn lực tỉ lệ thuận với tích độ lớn hai điện tích và tỉ lệ nghịch với bình phương khoảng cách. Chọn D.</p><p class=\"text-base leading-relaxed my-2\">A sai vì lực tỉ lệ nghịch với $r^2$; B, C sai vì không phải bình phương hay căn bậc hai của tích điện tích.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683645,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "hút nhau.",
+    "đẩy nhau.",
+    "có thể hút hoặc đẩy nhau.",
+    "không tương tác với nhau."
+   ],
+   "question": "Hai điện tích trái dấu sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Coulomb, lực tương tác giữa hai điện tích điểm đứng yên có phương trùng với đường thẳng nối hai điện tích.</p><p class=\"text-base leading-relaxed my-2\">Quy tắc: hai điện tích cùng dấu thì đẩy nhau, hai điện tích trái dấu thì hút nhau.</p><p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu (ví dụ $q_1 \\gt 0$, $q_2 \\lt 0$) có tích $q_1 q_2 \\lt 0$, nên lực tương tác là lực hút.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: hai điện tích trái dấu hút nhau. Đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683646,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "chân không.",
+    "không khí ở điều kiện chuẩn.",
+    "dầu hỏa.",
+    "nước nguyên chất."
+   ],
+   "question": "Cho hai điện tích có độ lớn không đổi, đặt cách nhau một khoảng không đổi. Lực tương tác giữa chúng sẽ lớn nhất khi đặt trong môi trường",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Coulomb, lực tương tác giữa hai điện tích điểm trong điện môi đồng chất:</p><p class=\"text-base leading-relaxed my-2\">$F = k\\dfrac{|q_1 q_2|}{\\varepsilon r^2}$</p><p class=\"text-base leading-relaxed my-2\">Với $|q_1|, |q_2|$ và khoảng cách $r$ không đổi, lực $F$ tỉ lệ nghịch với hằng số điện môi $\\varepsilon$ của môi trường.</p><p class=\"text-base leading-relaxed my-2\">Hằng số điện môi: chân không $\\varepsilon = 1$; không khí ở điều kiện chuẩn $\\varepsilon \\approx 1{,}0006$; dầu hỏa $\\varepsilon \\approx 2$; nước nguyên chất $\\varepsilon \\approx 81$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị $\\varepsilon$ nhỏ nhất là chân không, nên lực tương tác lớn nhất khi đặt trong chân không.</p><p class=\"text-base leading-relaxed my-2\">Đáp án: <b>A. chân không.</b></p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683647,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "Hình (a).",
+    "Hình (b).",
+    "Hình (c).",
+    "Hình (d)."
+   ],
+   "question": "Cách biểu diễn lực tương tác giữa hai điện tích đứng yên nào sau đây là sai?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100474319-hinh-1.webp\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích khác dấu thì hút nhau (lực hướng vào nhau), cùng dấu thì đẩy nhau (lực hướng ra xa nhau). Hai lực tương tác có độ lớn bằng nhau và ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">Hình (a): $q_1\\gt0$, $q_2\\lt0$ nên hút nhau, nhưng $\\vec F_{21}$ trên $q_1$ lại hướng ra xa $q_2$ và $\\vec F_{12}$ trên $q_2$ hướng ra xa $q_1$ (biểu diễn thành lực đẩy): sai.</p><p class=\"text-base leading-relaxed my-2\">Hình (b), (c): cùng dấu, các lực hướng ra xa nhau: đúng.</p><p class=\"text-base leading-relaxed my-2\">Hình (d): khác dấu, các lực hướng vào nhau: đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1173860,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 2,
+   "options": [
+    "độ lớn của mỗi điện tích.",
+    "khoảng cách giữa hai điện tích.",
+    "bình phương khoảng cách giữa hai điện tích.",
+    "tích độ lớn của hai điện tích."
+   ],
+   "question": "Trong chân không, độ lớn lực tương tác tĩnh điện giữa hai điện tích điểm tỉ lệ nghịch với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Coulomb, trong chân không, lực tương tác tĩnh điện giữa hai điện tích điểm có độ lớn:</p><p class=\"text-base leading-relaxed my-2\">$F = k\\dfrac{|q_1 q_2|}{r^2}$</p><p class=\"text-base leading-relaxed my-2\">trong đó $k = 9\\cdot 10^9\\ \\text{N·m}^2/\\text{C}^2$, $q_1, q_2$ là độ lớn hai điện tích và $r$ là khoảng cách giữa chúng.</p><p class=\"text-base leading-relaxed my-2\">Từ công thức, $F$ tỉ lệ thuận với tích $|q_1 q_2|$ và tỉ lệ nghịch với $r^2$, tức là tỉ lệ nghịch với bình phương khoảng cách.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1173872,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "F.",
+    "2F.",
+    "8F.",
+    "0,5F."
+   ],
+   "question": "Hai điện tích điểm $q_1$ = –2q, $q_2$ = 4q (q > 0) đặt cách nhau một khoảng r trong không khí. Nếu điện tích q1 tác dụng lên điện tích q2 một lực có độ lớn là F thì lực tác dụng của điện tích q2 lên q1 có độ lớn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật III Niu-tơn, hai điện tích tương tác với nhau bằng hai lực có cùng độ lớn, cùng phương, ngược chiều và đặt lên hai điện tích.</p><p class=\"text-base leading-relaxed my-2\">Lực do $q_1$ tác dụng lên $q_2$ và lực do $q_2$ tác dụng lên $q_1$ là hai lực trực đối: $\\vec{F}_{12} = -\\vec{F}_{21}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $F_{21} = F_{12} = F$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: lực của $q_2$ lên $q_1$ có độ lớn là $F$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1173904,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Coulomb",
+   "answer": "0,06",
+   "question": "Hai điện tích điểm $q_1$ = 2.10<sup>−7</sup> C và $q_2$ = –2.10<sup>−7</sup> C lần lượt đặt tại A và B cách nhau 10 cm trong không khí. Giả sử q1 đặt cố định tại A, còn q2 ở B sẽ di chuyển lần lượt trên các cạnh BC và CD của hình vuông ABCD, thì lực tương tác tĩnh điện giữa hai điện tích có độ lớn nhỏ nhất là Fmin và lớn nhất là Fmax, đồng thời ta thấy có hai vị trí của q2 (tại điểm M và N) mà tại đó độ lớn lực tương tác tĩnh điện đều bằng  $\\frac{F_{min}+F_{max}}{2}$ . Tính khoảng cách MN (tính bằng mét). (Kết quả lấy đến 1 chữ số có nghĩa).<br>Tài liệu được chia sẻ bởi Website VnTeach.Com<br>https://www.vnteach.com",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đặt $AB=a=0{,}1$ m. Lực $F=k\\dfrac{|q_1q_2|}{r^2}$ với $r$ là khoảng cách từ A đến $q_2$.</p><p class=\"text-base leading-relaxed my-2\">Trên BC và CD: $r_{min}=a$ (tại B, D) nên $F_{max}$; $r_{max}=a\\sqrt2$ (tại C) nên $F_{min}$.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện $F=\\dfrac{F_{min}+F_{max}}{2}$: $\\dfrac1{r^2}=\\dfrac12\\left(\\dfrac1{a^2}+\\dfrac1{2a^2}\\right)=\\dfrac3{4a^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r=\\dfrac{2a}{\\sqrt3}$.</p><p class=\"text-base leading-relaxed my-2\">M trên BC: $a^2+y^2=\\dfrac{4a^2}3$ nên $y=\\dfrac{a}{\\sqrt3}$ (cách B). N trên CD: cách D cũng bằng $\\dfrac{a}{\\sqrt3}$.</p><p class=\"text-base leading-relaxed my-2\">$MN=\\sqrt2\\left(a-\\dfrac{a}{\\sqrt3}\\right)=\\sqrt2\\cdot0{,}1\\cdot(1-0{,}577)\\approx0{,}0598$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,06 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1176170,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 3,
+   "options": [
+    "Thiếu  $3.10^{12}$ êlectron.",
+    "Thiếu  $4.10^{13}$  êlectron.",
+    "Thừa $4.10^{12}$  êlectron.",
+    "Thừa  $3.10^{12}$  êlectron."
+   ],
+   "question": "Một quả cầu tích điện  $− 4,8.10^{−7} C$ . Trên quả cầu thừa hay thiếu bao nhiêu êlectron so với số prôton khi quả cầu trung hoà về điện?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật nhiễm điện âm thì thừa êlectron; điện tích nguyên tố $|e|=1{,}6\\cdot10^{-19}$ C nên $|q|=n|e|$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{|q|}{|e|}=\\dfrac{4{,}8\\cdot10^{-7}}{1{,}6\\cdot10^{-19}}=3\\cdot10^{12}$ (êlectron), quả cầu thừa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (A) thiếu $3\\cdot10^{12}$: nhầm dấu, điện tích âm là thừa êlectron, không phải thiếu.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì (B), (C): $4{,}8\\cdot10^{-7}/(1{,}6\\cdot10^{-19})=3\\cdot10^{12}$, không phải $4\\cdot10^{13}$ hay $4\\cdot10^{12}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1176180,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 3,
+   "options": [
+    "Kim loại.",
+    "Nước muối.",
+    "Nước biển.",
+    "Cao su."
+   ],
+   "question": "Môi trường nào sau đây là môi trường điện môi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Môi trường điện môi là môi trường cách điện, tức là hầu như không dẫn điện vì không có các hạt mang điện tự do chuyển động.</p><p class=\"text-base leading-relaxed my-2\">Kim loại có electron tự do nên là chất dẫn điện, không phải điện môi.</p><p class=\"text-base leading-relaxed my-2\">Nước muối và nước biển chứa các ion tự do (do muối tan trong nước) nên dẫn điện, không phải điện môi.</p><p class=\"text-base leading-relaxed my-2\">Cao su là chất cách điện, không chứa hạt mang điện tự do, nên là môi trường điện môi.</p><p class=\"text-base leading-relaxed my-2\">Đáp án: D. Cao su.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1176188,
+  "chu_de": "Định luật Coulomb",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Coulomb",
+   "question": "Hai quả cầu kim loại giống hệt nhau tích điện có độ lớn khác nhau  $\\left|q_1\\right|=2.10^{−6}C$ và  $\\left|q_2\\right|=4.10^{−6}C$ đặt tại hai điểm A và B cách nhau 10 cm thì thấy chúng hút nhau.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$q_1$ và q2 trái dấu",
+     "answer": true
+    },
+    {
+     "text": "Lực điện do q1 tác dụng lên q2 lớn hơn lực điện do q2 tác dụng lên q1.",
+     "answer": false
+    },
+    {
+     "text": "Nếu cho hai điện tích chạm vào nhau rồi đưa chúng lại vị trí cũ thì chúng sẽ đẩy nhau bằng lực 0,9N",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn điện lực điện do q1 tác dụng lên q2 là 7,2 N",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai quả cầu hút nhau nên hai điện tích trái dấu.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Theo định luật III Newton, hai lực này cùng độ lớn (ngược chiều, đặt vào hai vật khác nhau) chứ không phải lực này lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Chạm nhau, điện tích chia đều: $q'=\\dfrac{q_1+q_2}{2}=\\dfrac{-2\\cdot10^{-6}+4\\cdot10^{-6}}{2}=10^{-6}$ C (cùng dấu nên đẩy nhau), $F'=9\\cdot10^9\\cdot\\dfrac{(10^{-6})^2}{0{,}1^2}=0{,}9$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $F=k\\dfrac{|q_1q_2|}{r^2}=9\\cdot10^9\\cdot\\dfrac{2\\cdot10^{-6}\\cdot4\\cdot10^{-6}}{0{,}1^2}=7{,}2$ N.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1178234,
+  "chu_de": "Định luật Coulomb",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Coulomb",
+   "answer": 0,
+   "options": [
+    "$F=k\\frac{\\left|q_1q_2\\right|}{r^2}$ .",
+    "$F=k\\frac{\\left|q_1q_2\\right|}{r}$ .",
+    "$F=k\\frac{q_1q_2}{r}$ .",
+    "$F=\\frac{q_1q_2}{kr}$ ."
+   ],
+   "question": "Chỉ ra công thức đúng của định luật Cu-lông trong chân không",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Cu-lông: lực tương tác tĩnh điện giữa hai điện tích điểm đứng yên trong chân không có độ lớn tỉ lệ thuận với tích độ lớn hai điện tích và tỉ lệ nghịch với bình phương khoảng cách giữa chúng.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: $F = k\\dfrac{|q_1 q_2|}{r^2}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $k = 9.10^9\\ \\text{N.m}^2/\\text{C}^2$, $q_1, q_2$ là điện tích (C), $r$ là khoảng cách (m).</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu các phương án: B và C sai vì khoảng cách phải bình phương ($r^2$), không phải $r$; D sai vì lực tỉ lệ nghịch với $r^2$ và tỉ lệ thuận với tích điện tích, không phải chia cho $kr$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
