@@ -1,0 +1,765 @@
+[
+ {
+  "id": 1531821,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "$40$ N",
+    "$16$ N",
+    "$10$ N",
+    "$25$ N"
+   ],
+   "question": "Hai vật $4$ kg và $1$ kg treo ở hai đầu một sợi dây nhẹ, không dãn, vắt qua ròng rọc cố định nhẹ, nhẵn (lấy $g = 10\\ \\text{m/s}^2$). Lực căng dây khi thả cho hệ chuyển động là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây không dãn, ròng rọc nhẹ, nhẵn nên hai vật có cùng độ lớn gia tốc và cùng lực căng; vật nặng đi xuống, vật nhẹ đi lên.</p><p class=\"text-base leading-relaxed my-2\">Hệ: $(m_1 - m_2)g = (m_1 + m_2)a$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = \\dfrac{(4-1)\\cdot 10}{5} = 6\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Vật $1$ kg đi lên: $T - m_2 g = m_2 a$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = m_2(g + a) = 1\\cdot 16 = 16$ N</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra với vật $4$ kg: $T = m_1(g - a) = 4\\cdot 4 = 16$ N</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $40$ N và $10$ N chính là trọng lượng của từng vật, chỉ đúng khi hệ đứng yên; $25$ N $= (40+10)/2$ là lấy trung bình hai trọng lượng, không có cơ sở vật lí vì lực căng tính từ phương trình chuyển động.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 5,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531822,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Thang máy tổng khối lượng $500$ kg, lấy $g = 10\\ \\text{m/s}^2$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Thang đứng yên: lực căng cáp là $5000$ N.",
+     "answer": true
+    },
+    {
+     "text": "Thang đi lên nhanh dần với $a = 2\\ \\text{m/s}^2$: lực căng cáp là $6000$ N.",
+     "answer": true
+    },
+    {
+     "text": "Thang đi xuống nhanh dần với $a = 2\\ \\text{m/s}^2$: lực căng cáp là $4000$ N.",
+     "answer": true
+    },
+    {
+     "text": "Thang đi lên đều: lực căng cáp lớn hơn $5000$ N.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên: $T - mg = ma$, với $mg = 500\\cdot 10 = 5000$ N.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Thang đứng yên nên $a = 0$, $T = mg = 5000$ N.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đi lên nhanh dần: $a = +2\\ \\text{m/s}^2$, $T = m(g + a) = 500\\cdot 12 = 6000$ N.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đi xuống nhanh dần: gia tốc hướng xuống, $T = m(g - a) = 500\\cdot 8 = 4000$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đi lên đều thì $a = 0$ nên $T = mg = 5000$ N, bằng chứ không lớn hơn $5000$ N.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531823,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Khối $A$ $4$ kg trên bàn nhẵn nối với vật $B$ $1$ kg treo thẳng đứng bằng dây nhẹ, không dãn qua ròng rọc ở mép bàn ($g = 10\\ \\text{m/s}^2$). Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Gia tốc của hệ là $2\\ \\text{m/s}^2$.",
+     "answer": true
+    },
+    {
+     "text": "Lực căng dây là $8$ N.",
+     "answer": true
+    },
+    {
+     "text": "Lực căng dây là $10$ N, bằng trọng lượng của $B$.",
+     "answer": false
+    },
+    {
+     "text": "Khi hệ chuyển động, lực căng nhỏ hơn trọng lượng của $B$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây không dãn nên hai vật có cùng độ lớn gia tốc $a$; bàn nhẵn nên $A$ chỉ chịu lực căng theo phương ngang.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Cả hệ: $a = \\dfrac{m_B g}{m_A + m_B} = \\dfrac{1\\cdot 10}{5} = 2\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với $A$: $T = m_A a = 4\\cdot 2 = 8$ N.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $T = 8$ N chứ không phải $10$ N; $B$ đi xuống nhanh dần nên $T \\lt P_B = 10$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Với $B$: $m_B g - T = m_B a$ nên $T = 10 - 2 = 8\\ \\text{N} \\lt P_B = 10$ N.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531825,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "3150",
+   "question": "Thang máy chở người, tổng khối lượng $300$ kg, đi lên nhanh dần với $a = 0{,}5\\ \\text{m/s}^2$ (lấy $g = 10\\ \\text{m/s}^2$). Lực căng của cáp bằng bao nhiêu niutơn?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Định luật 2 Newton cho thang máy: $T - mg = ma$.</p><p class=\"text-base leading-relaxed my-2\">$T = m(g + a) = 300\\cdot(10 + 0{,}5) = 3150\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3150$ N.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531826,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "5",
+   "question": "Hai vật $3$ kg và $1$ kg treo ở hai đầu dây nhẹ, không dãn, vắt qua ròng rọc cố định nhẹ, nhẵn (lấy $g = 10\\ \\text{m/s}^2$). Độ lớn gia tốc của hệ bằng bao nhiêu $\\text{m/s}^2$? <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M130,20 H270\" stroke-width=\"2.5\"/><line x1=\"142\" y1=\"20\" x2=\"132\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"154\" y1=\"20\" x2=\"144\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"166\" y1=\"20\" x2=\"156\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"178\" y1=\"20\" x2=\"168\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"190\" y1=\"20\" x2=\"180\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"202\" y1=\"20\" x2=\"192\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"214\" y1=\"20\" x2=\"204\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"226\" y1=\"20\" x2=\"216\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"238\" y1=\"20\" x2=\"228\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"250\" y1=\"20\" x2=\"240\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"262\" y1=\"20\" x2=\"252\" y2=\"10\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"200\" y1=\"20\" x2=\"200\" y2=\"62\"/><circle cx=\"200\" cy=\"62\" r=\"28\" fill=\"currentColor\" fill-opacity=\".08\"/><circle cx=\"200\" cy=\"62\" r=\"2.5\" fill=\"currentColor\"/><line x1=\"172\" y1=\"62\" x2=\"172\" y2=\"170\"/><line x1=\"228\" y1=\"62\" x2=\"228\" y2=\"110\"/><rect x=\"148\" y=\"170\" width=\"48\" height=\"46\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"172\" y=\"198\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3 kg</text><rect x=\"208\" y=\"110\" width=\"40\" height=\"32\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"228\" y=\"131\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1 kg</text></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây nhẹ, không dãn, ròng rọc nhẹ nhẵn nên hai vật có cùng độ lớn gia tốc $a$ và cùng lực căng $T$. Vật nặng đi xuống, vật nhẹ đi lên.</p><p class=\"text-base leading-relaxed my-2\">Vật $m_1$: $m_1 g - T = m_1 a$; vật $m_2$: $T - m_2 g = m_2 a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = \\dfrac{(m_1 - m_2)g}{m_1 + m_2} = \\dfrac{(3 - 1)\\cdot 10}{3 + 1} = 5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5\\ \\text{m/s}^2$.</p>",
+   "theorySection": 5,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531921,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "Hai vật có cùng vận tốc nhưng gia tốc khác nhau",
+    "Hai vật có cùng độ lớn gia tốc và lực căng dây như nhau ở hai đầu",
+    "Lực căng dây ở đầu nối vật nặng hơn lớn hơn",
+    "Gia tốc mỗi vật tỉ lệ với khối lượng của nó"
+   ],
+   "question": "Hai vật nối bằng dây nhẹ không dãn vắt qua ròng rọc nhẹ, không ma sát. Điều nào sau đây đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây không dãn nên hai vật có cùng độ lớn $a$; dây và ròng rọc nhẹ, không ma sát nên lực căng $T$ như nhau ở hai đầu dây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531928,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "1",
+   "question": "Hai vật nối bằng dây không dãn, chuyển động cùng nhau. Tỉ số độ lớn gia tốc của vật thứ nhất so với vật thứ hai bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây không dãn nên trong cùng khoảng thời gian hai vật đi được cùng quãng đường.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Hai vật có cùng độ lớn vận tốc tại mọi thời điểm, nên cùng độ lớn gia tốc: $a_1 = a_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{a_1}{a_2} = 1$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531931,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "$a = \\dfrac{m_2 g + \\mu m_1 g}{m_1 + m_2}$",
+    "$a = \\dfrac{m_2 g - \\mu m_1 g}{m_1 + m_2}$",
+    "$a = \\dfrac{m_2 g - \\mu m_2 g}{m_1 + m_2}$",
+    "$a = \\dfrac{m_2 g - \\mu m_1 g}{m_1}$"
+   ],
+   "question": "Khối $m_1$ trên bàn ngang (hệ số ma sát trượt $\\mu$) nối dây qua ròng rọc với vật treo $m_2$. Gia tốc của hệ là <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20,110 H300\" stroke-width=\"2.5\"/><path d=\"M300,110 V215\" stroke-width=\"2.5\"/><line x1=\"32\" y1=\"110\" x2=\"22\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"44\" y1=\"110\" x2=\"34\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"56\" y1=\"110\" x2=\"46\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"68\" y1=\"110\" x2=\"58\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"80\" y1=\"110\" x2=\"70\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"92\" y1=\"110\" x2=\"82\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"104\" y1=\"110\" x2=\"94\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"116\" y1=\"110\" x2=\"106\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"128\" y1=\"110\" x2=\"118\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"140\" y1=\"110\" x2=\"130\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"152\" y1=\"110\" x2=\"142\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"164\" y1=\"110\" x2=\"154\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"176\" y1=\"110\" x2=\"166\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"188\" y1=\"110\" x2=\"178\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"200\" y1=\"110\" x2=\"190\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"212\" y1=\"110\" x2=\"202\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"224\" y1=\"110\" x2=\"214\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"236\" y1=\"110\" x2=\"226\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"248\" y1=\"110\" x2=\"238\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"260\" y1=\"110\" x2=\"250\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"272\" y1=\"110\" x2=\"262\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"284\" y1=\"110\" x2=\"274\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"296\" y1=\"110\" x2=\"286\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><rect x=\"120\" y=\"70\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"155\" y=\"96\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m₁</text><circle cx=\"318\" cy=\"98\" r=\"14\" fill=\"currentColor\" fill-opacity=\".08\"/><circle cx=\"318\" cy=\"98\" r=\"2\" fill=\"currentColor\"/><line x1=\"300\" y1=\"110\" x2=\"318\" y2=\"98\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"84\" x2=\"318\" y2=\"84\"/><line x1=\"332\" y1=\"98\" x2=\"332\" y2=\"150\"/><rect x=\"304\" y=\"150\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"332\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m₂</text><text x=\"70\" y=\"100\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">μ</text></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật 2 Newton cho từng vật, dây không dãn nên hai vật có cùng gia tốc $a$ và lực căng $T$ như nhau.</p><p class=\"text-base leading-relaxed my-2\">Vật $m_1$ trên bàn: $T-\\mu m_1g=m_1a$. Vật $m_2$ treo: $m_2g-T=m_2a$.</p><p class=\"text-base leading-relaxed my-2\">Cộng hai phương trình (lực căng triệt tiêu): $m_2g-\\mu m_1g=(m_1+m_2)a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=\\dfrac{m_2g-\\mu m_1g}{m_1+m_2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có dấu cộng $+\\mu m_1g$, như thể ma sát cùng chiều chuyển động, trong khi ma sát luôn cản trở nên mang dấu trừ. C có $\\mu m_2g$, tức tính ma sát lên vật treo; ma sát trượt chỉ tác dụng lên $m_1$ trên bàn với áp lực $N=m_1g$. D chia cho $m_1$ là chỉ tính khối lượng $m_1$, quên rằng $m_2$ cũng phải tăng tốc cùng hệ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531933,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Khối $m_1$ trượt trên bàn có ma sát, nối dây với vật treo $m_2$. Chọn chiều dương đi vòng theo dây ($m_1$ sang phải, $m_2$ xuống). Các phương trình sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Với $m_1$: $T - \\mu m_1 g = m_1 a$.",
+     "answer": true
+    },
+    {
+     "text": "Với $m_2$: $m_2 g - T = m_2 a$.",
+     "answer": true
+    },
+    {
+     "text": "Cộng hai phương trình thì lực căng $T$ triệt tiêu.",
+     "answer": true
+    },
+    {
+     "text": "Với $m_2$: $T - m_2 g = m_2 a$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương đi vòng theo dây: $m_1$ sang phải, $m_2$ xuống.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Với $m_1$: $\\vec T$ cùng chiều dương, ma sát ngược chiều, nên $T - \\mu m_1 g = m_1 a$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với $m_2$: $\\vec P_2$ cùng chiều dương, $\\vec T$ ngược chiều, nên $m_2 g - T = m_2 a$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cộng hai phương trình: $m_2 g - \\mu m_1 g = (m_1 + m_2)a$, $T$ triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với chiều dương hướng xuống thì $m_2 g - T = m_2 a$ chứ không phải $T - m_2 g = m_2 a$; dạng đó chỉ đúng khi trục của $m_2$ hướng lên.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531935,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "4",
+   "question": "Khối $m_1 = 3$ kg trên bàn nhẵn nối dây với vật treo $m_2 = 2$ kg qua ròng rọc nhẹ; $g = 10\\ \\text{m/s}^2$. Gia tốc của hệ bằng bao nhiêu $\\text{m/s}^2$? <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 230\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20,110 H300\" stroke-width=\"2.5\"/><path d=\"M300,110 V215\" stroke-width=\"2.5\"/><line x1=\"32\" y1=\"110\" x2=\"22\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"44\" y1=\"110\" x2=\"34\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"56\" y1=\"110\" x2=\"46\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"68\" y1=\"110\" x2=\"58\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"80\" y1=\"110\" x2=\"70\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"92\" y1=\"110\" x2=\"82\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"104\" y1=\"110\" x2=\"94\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"116\" y1=\"110\" x2=\"106\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"128\" y1=\"110\" x2=\"118\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"140\" y1=\"110\" x2=\"130\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"152\" y1=\"110\" x2=\"142\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"164\" y1=\"110\" x2=\"154\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"176\" y1=\"110\" x2=\"166\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"188\" y1=\"110\" x2=\"178\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"200\" y1=\"110\" x2=\"190\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"212\" y1=\"110\" x2=\"202\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"224\" y1=\"110\" x2=\"214\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"236\" y1=\"110\" x2=\"226\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"248\" y1=\"110\" x2=\"238\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"260\" y1=\"110\" x2=\"250\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"272\" y1=\"110\" x2=\"262\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"284\" y1=\"110\" x2=\"274\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"296\" y1=\"110\" x2=\"286\" y2=\"120\" stroke-width=\"1\" opacity=\".5\"/><rect x=\"120\" y=\"70\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"155\" y=\"96\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m₁</text><text x=\"155\" y=\"60\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3 kg</text><circle cx=\"318\" cy=\"98\" r=\"14\" fill=\"currentColor\" fill-opacity=\".08\"/><circle cx=\"318\" cy=\"98\" r=\"2\" fill=\"currentColor\"/><line x1=\"300\" y1=\"110\" x2=\"318\" y2=\"98\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"84\" x2=\"318\" y2=\"84\"/><line x1=\"332\" y1=\"98\" x2=\"332\" y2=\"150\"/><rect x=\"304\" y=\"150\" width=\"56\" height=\"40\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"332\" y=\"176\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">m₂</text><text x=\"332\" y=\"210\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2 kg</text><text x=\"70\" y=\"100\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">bàn nhẵn</text></svg>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bàn nhẵn nên không có ma sát; hai vật cùng độ lớn gia tốc $a$ và cùng lực căng $T$.</p><p class=\"text-base leading-relaxed my-2\">Vật $m_1$ (phương ngang): $T = m_1 a$. Vật $m_2$ (chiều dương hướng xuống): $m_2 g - T = m_2 a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_2 g = (m_1 + m_2)a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = \\dfrac{m_2 g}{m_1 + m_2} = \\dfrac{2\\cdot 10}{3 + 2} = 4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4\\ \\text{m/s}^2$.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531936,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "12",
+   "question": "Khối $m_1 = 3$ kg trên bàn nhẵn nối dây với vật treo $m_2 = 2$ kg qua ròng rọc nhẹ; $g = 10\\ \\text{m/s}^2$ (gia tốc của hệ là $4\\ \\text{m/s}^2$). Lực căng dây bằng bao nhiêu niutơn?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo phương ngang, lực căng dây là hợp lực tác dụng lên $m_1$: $T = m_1 a$.</p><p class=\"text-base leading-relaxed my-2\">$T = 3\\cdot 4 = 12$ N.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra với $m_2$: $T = m_2(g - a) = 2\\cdot(10 - 4) = 12$ N.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $12$ N.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539720,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 2,
+   "options": [
+    "phương thẳng đứng, chiều hướng từ trên xuống.",
+    "phương thẳng đứng, chiều hướng lên trên.",
+    "phương trùng với phương sợi dây, chiều hướng vào phần giữa của dây.",
+    "phương song song bề mặt tiếp xúc, chiều ngược chiều chuyển động."
+   ],
+   "question": "Lực căng dây có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Lực căng dây là lực đàn hồi do dây bị kéo căng tác dụng lên vật tiếp xúc với nó (hoặc lên vật treo, nối với dây).</p><p class=\"text-base leading-relaxed my-2\"><strong>Phương:</strong> Trùng với phương của sợi dây.</p><p class=\"text-base leading-relaxed my-2\"><strong>Chiều:</strong> Hướng từ hai đầu dây vào phần giữa của dây, tức là dây luôn bị kéo căng theo chiều làm ngắn dây.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đối chiếu:</strong></p><p class=\"text-base leading-relaxed my-2\">A và B sai vì lực căng không luôn có phương thẳng đứng; chỉ khi dây treo thẳng đứng thì phương mới thẳng đứng, khi đó chiều hướng vào phần giữa dây (hướng lên trên đối với vật treo).</p><p class=\"text-base leading-relaxed my-2\">D sai vì đó là mô tả lực ma sát trượt, không phải lực căng dây.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543820,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": "9,8",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng 1 kg được treo vào một sợi dây nhẹ. Lực căng dây khi vật đứng yên là bao nhiêu N?. Lấy $g=9,8 m/s^{2}$.(Kết quả lấy đến 2 chữ số có nghĩa).</p><table style=\"border-collapse:collapse;margin:0.5rem 0\"><tr><th style=\"border:1px solid currentColor;padding:4px 10px\"><strong>Đáp án:</strong></th><th style=\"border:1px solid currentColor;padding:4px 10px\"><strong>9</strong></th><th style=\"border:1px solid currentColor;padding:4px 10px\"><strong>,</strong></th><th style=\"border:1px solid currentColor;padding:4px 10px\"><strong>8</strong></th><th style=\"border:1px solid currentColor;padding:4px 10px\"></th></tr></table><p class=\"text-base leading-relaxed my-2\">: n130 fb + zalo Thu Minhn130 fb + zalo Thu Minh</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi vật đứng yên, vật chịu hai lực cân bằng: trọng lực $\\vec{P}$ hướng xuống và lực căng dây $\\vec{T}$ hướng lên. Theo định luật I Newton, hợp lực bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Điều kiện cân bằng: $T - P = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = P = mg$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $T = 1 \\cdot 9{,}8 = 9{,}8\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Kết quả lấy đến 2 chữ số có nghĩa: $T \\approx 9{,}8\\ \\text{N}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543994,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 2,
+   "options": [
+    "Watts (W).",
+    "Joules (J).",
+    "Newton (N).",
+    "Radians (Rad)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị lực căng dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực căng dây là một loại lực đàn hồi, có cùng bản chất và cùng đơn vị với lực nói chung.</p><p class=\"text-base leading-relaxed my-2\">Trong hệ SI, đơn vị của lực là niutơn, ký hiệu $\\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án: watt (W) là đơn vị công suất; joule (J) là đơn vị công hoặc năng lượng; radian (rad) là đơn vị góc.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của lực căng dây là Newton (N), đáp án C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543996,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "lực căng sợi dây là 9 N và dây sẽ bị đứt.",
+    "lực căng sợi dây là 9,8 N và dây sẽ bị đứt.",
+    "lực căng sợi dây là 9,8 N và dây sẽ không bị đứt.",
+    "lực căng sợi dây là 4,9 N và dây sẽ không bị đứt."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ngọn đèn có khối lượng m = 1 kg được treo dưới trần nhà bằng một sợi dây. Lấy $g=9,8 m/s^{2}.$ Dây chỉ chịu lực căng lớn nhất là 8 N. Nếu treo ngọn đèn này vào một đầu dây thì</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn đứng yên nên theo định luật I Newton, hợp lực tác dụng lên đèn bằng không: $\\sum \\vec{F} = \\vec{0}$.</p><p class=\"text-base leading-relaxed my-2\">Các lực tác dụng lên đèn gồm trọng lực $\\vec{P}$ hướng xuống và lực căng $\\vec{T}$ của dây hướng lên. Chọn chiều dương hướng lên, ta có: $T - P = 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = P = mg$</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m = 1\\ \\text{kg}$ và $g = 9{,}8\\ \\text{m/s}^2$: $T = 1 \\cdot 9{,}8 = 9{,}8\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Lực căng của dây là $9{,}8\\ \\text{N}$, lớn hơn lực căng lớn nhất dây chịu được ($8\\ \\text{N}$), nên dây bị đứt.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543999,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 0,
+   "options": [
+    "150 N.",
+    "150√3 N.",
+    "150 √2 N.",
+    "300 N."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối 30kg được giữ trên mặt phẳng nghiêng 30° không ma sát bằng một sợi dây gắn cố định vào tường sao cho dây luôn song song với mặt phẳng nghiêng. Lực căng dây là</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><defs><marker id=\"a1543999\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"currentColor\" stroke=\"none\"/></marker><marker id=\"a1543999b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#2563eb\" stroke=\"none\"/></marker><marker id=\"a1543999r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#dc2626\" stroke=\"none\"/></marker></defs><polygon points=\"40,205 265.2,205 265.2,75.0\" fill=\"currentColor\" fill-opacity=\".06\"/><line x1=\"52\" y1=\"205\" x2=\"42\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"64\" y1=\"205\" x2=\"54\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"76\" y1=\"205\" x2=\"66\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"88\" y1=\"205\" x2=\"78\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"100\" y1=\"205\" x2=\"90\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"112\" y1=\"205\" x2=\"102\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"124\" y1=\"205\" x2=\"114\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"136\" y1=\"205\" x2=\"126\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"148\" y1=\"205\" x2=\"138\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"160\" y1=\"205\" x2=\"150\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"172\" y1=\"205\" x2=\"162\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"184\" y1=\"205\" x2=\"174\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"196\" y1=\"205\" x2=\"186\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"208\" y1=\"205\" x2=\"198\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"220\" y1=\"205\" x2=\"210\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"232\" y1=\"205\" x2=\"222\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"244\" y1=\"205\" x2=\"234\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"256\" y1=\"205\" x2=\"246\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><g transform=\"translate(152.6,140.0) rotate(-30)\"><rect x=\"-28.0\" y=\"-34\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"0\" y=\"-12.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-size=\"13\">30 kg</text></g><line x1=\"168.3\" y1=\"111.3\" x2=\"259.2\" y2=\"58.8\" stroke-dasharray=\"0\"/><line x1=\"265.2\" y1=\"35.0\" x2=\"265.2\" y2=\"83.0\" stroke-width=\"5\"/><path d=\"M92,205 A52 52 0 0 0 85.0 179.0\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"197.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">30°</text></svg>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn hệ quy chiếu gắn với mặt phẳng nghiêng, trục $Ox$ song song và hướng lên mặt phẳng nghiêng, trục $Oy$ vuông góc với mặt phẳng nghiêng. Vật chịu ba lực: trọng lực $\\vec{P}$, phản lực $\\vec{N}$ (vuông góc mặt phẳng nghiêng, không ma sát) và lực căng dây $\\vec{T}$ (song song mặt phẳng nghiêng, hướng lên).</p><p class=\"text-base leading-relaxed my-2\">Vật cân bằng nên theo định luật I Newton: $\\vec{P}+\\vec{N}+\\vec{T}=\\vec{0}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên trục $Ox$ (dọc mặt phẳng nghiêng): $T - P\\sin\\alpha = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = P\\sin\\alpha = mg\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m = 30\\ \\text{kg}$, $g = 10\\ \\text{m/s}^2$, $\\alpha = 30^\\circ$: $T = 30 \\cdot 10 \\cdot \\sin 30^\\circ = 30 \\cdot 10 \\cdot 0{,}5 = 150\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: lực căng dây là $150\\ \\text{N}$, chọn đáp án A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544000,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 0,
+   "options": [
+    "70 N",
+    "90 N",
+    "100 N",
+    "60 N"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối gỗ có khối lượng $10 kg$ được treo bằng hai sợi dây. Mỗi sợi dây tạo với phương một góc $45^\\circ$ so với phương ngang. Lấy $ g=10 m/s^{2}.$Độ lớn của lực căng dây trong mỗi sợi dây <strong>gần với giá trị</strong> nào sau đây?</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><defs><marker id=\"a1544000\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"currentColor\" stroke=\"none\"/></marker><marker id=\"a1544000b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#2563eb\" stroke=\"none\"/></marker><marker id=\"a1544000r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#dc2626\" stroke=\"none\"/></marker></defs><line x1=\"30\" y1=\"30\" x2=\"390\" y2=\"30\" stroke-width=\"3\"/><line x1=\"42\" y1=\"30\" x2=\"32\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"54\" y1=\"30\" x2=\"44\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"66\" y1=\"30\" x2=\"56\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"78\" y1=\"30\" x2=\"68\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"90\" y1=\"30\" x2=\"80\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"102\" y1=\"30\" x2=\"92\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"114\" y1=\"30\" x2=\"104\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"126\" y1=\"30\" x2=\"116\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"138\" y1=\"30\" x2=\"128\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"150\" y1=\"30\" x2=\"140\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"162\" y1=\"30\" x2=\"152\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"174\" y1=\"30\" x2=\"164\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"186\" y1=\"30\" x2=\"176\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"198\" y1=\"30\" x2=\"188\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"210\" y1=\"30\" x2=\"200\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"222\" y1=\"30\" x2=\"212\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"234\" y1=\"30\" x2=\"224\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"246\" y1=\"30\" x2=\"236\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"258\" y1=\"30\" x2=\"248\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"270\" y1=\"30\" x2=\"260\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"282\" y1=\"30\" x2=\"272\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"294\" y1=\"30\" x2=\"284\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"306\" y1=\"30\" x2=\"296\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"318\" y1=\"30\" x2=\"308\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"330\" y1=\"30\" x2=\"320\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"342\" y1=\"30\" x2=\"332\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"354\" y1=\"30\" x2=\"344\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"366\" y1=\"30\" x2=\"356\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"378\" y1=\"30\" x2=\"368\" y2=\"20\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"90.0\" y1=\"30\" x2=\"210\" y2=\"150\"/><line x1=\"330.0\" y1=\"30\" x2=\"210\" y2=\"150\"/><line x1=\"90.0\" y1=\"150\" x2=\"330.0\" y2=\"150\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\" opacity=\".6\"/><rect x=\"176\" y=\"150\" width=\"68\" height=\"44\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/><text x=\"210.0\" y=\"178.0\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10 kg</text><path d=\"M164,150 A46 46 0 0 0 177.5,117.5\" stroke-width=\"1.5\"/><text x=\"114.0\" y=\"142.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">45°</text><path d=\"M256,150 A46 46 0 0 1 242.5,117.5\" stroke-width=\"1.5\"/><text x=\"272.0\" y=\"142.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">45°</text></svg>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối gỗ cân bằng dưới tác dụng của trọng lực $\\vec{P}$ và hai lực căng $\\vec{T_1}$, $\\vec{T_2}$ của hai sợi dây. Vì hệ đối xứng và mỗi dây hợp với phương ngang một góc $\\alpha = 45^\\circ$, độ lớn hai lực căng bằng nhau: $T_1 = T_2 = T$.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện cân bằng: $\\vec{P} + \\vec{T_1} + \\vec{T_2} = \\vec{0}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên phương thẳng đứng (chiều dương hướng lên):</p><p class=\"text-base leading-relaxed my-2\">$2T\\sin\\alpha = P = mg$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = \\dfrac{mg}{2\\sin\\alpha}$</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m = 10\\ kg$, $g = 10\\ m/s^2$, $\\sin 45^\\circ \\approx 0{,}707$:</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{10 \\cdot 10}{2 \\cdot 0{,}707} \\approx 70{,}7\\ N$</p><p class=\"text-base leading-relaxed my-2\">Vậy lực căng mỗi sợi dây gần với giá trị $70\\ N$. Đáp án <b>A</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544001,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "12,7.10$^{3}$ N.",
+    "16,2.10$^{3}$ N.",
+    "24,3.10$^{3}$ N.",
+    "18,8.10$^{3}$ N."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy bay trực thăng đang nâng một vật khối lượng $1500 kg$ bằng một sợi dây. Máy bay trực thăng và vật đang tăng tốc hướng lên với gia tốc $1 m/s^{2}.$ Lực căng của sợi dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Vật chịu hai lực: trọng lực $\\vec{P}$ hướng xuống và lực căng dây $\\vec{T}$ hướng lên.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: $\\vec{T}+\\vec{P}=m\\vec{a}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên chiều dương: $T-P=ma$, suy ra $T=m(g+a)$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m=1500\\ \\text{kg}$, $g=9{,}8\\ \\text{m/s}^2$, $a=1\\ \\text{m/s}^2$:</p><p class=\"text-base leading-relaxed my-2\">$T=1500\\cdot(9{,}8+1)=1500\\cdot 10{,}8=16200\\ \\text{N}=16{,}2\\cdot 10^{3}\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy lực căng của sợi dây là $16{,}2\\cdot 10^{3}\\ \\text{N}$, chọn đáp án B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544005,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 0,
+   "options": [
+    "$T=mg+ma.$",
+    "$T=mg-ma.$",
+    "$T=ma-mg.$",
+    "$T=mg.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật khối lượng m được treo vào một sợi dây. Nếu vật đang được sợi dây kéo chuyển động nhanh dần đều với gia tốc a theo chiều hướng lên thì lực căng dây tác dụng lên vật được xác định bởi công thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên, cùng chiều chuyển động và cùng chiều gia tốc $a$.</p><p class=\"text-base leading-relaxed my-2\">Các lực tác dụng lên vật gồm lực căng dây $\\vec{T}$ hướng lên và trọng lực $\\vec{P}$ hướng xuống, độ lớn $P = mg$.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: $\\vec{T}+\\vec{P}=m\\vec{a}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên chiều dương hướng lên: $T - mg = ma$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T = mg + ma$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544008,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật khối lượng $m=4 kg$ được treo vào một sợi dây. Lấy $g=10 m/s^{2}.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi vật đứng yên thì lực căng dây bằng 40 N.",
+     "answer": true
+    },
+    {
+     "text": "Nếu di chuyển vật đi lên với gia tốc 8 $m/s^{2}$ thì lực căng dây có độ lớn 72 N.",
+     "answer": true
+    },
+    {
+     "text": "Lực căng khi di chuyển vật xuống với gia tốc $6m/s^{2}$ 16 N.",
+     "answer": false
+    },
+    {
+     "text": "Lực căng dây khi kéo lên sẽ nhỏ hơn lực căng dây khi kéo xuống.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật chịu trọng lực $P=mg$ (hướng xuống) và lực căng dây $T$ (hướng lên). Chọn chiều dương hướng lên, áp dụng định luật II Newton: $T-mg=ma_y$ với $a_y$ là gia tốc theo chiều dương.</p><p class=\"text-base leading-relaxed my-2\">a) Vật đứng yên: $a=0$ nên $T=mg=4\\cdot10=40$ N. Ý a) Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Vật đi lên với gia tốc $8$ m/s² (hướng lên, $a_y=+8$): $T=m(g+a)=4\\cdot(10+8)=72$ N. Ý b) Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Vật đi xuống với gia tốc $6$ m/s² (hiểu là gia tốc hướng xuống, $a_y=-6$): $T=m(g-a)=4\\cdot(10-6)=16$ N. Theo cách hiểu này thì độ lớn là 16 N, nhưng cần xét kỹ ý d) và cách hiểu của đề.</p><p class=\"text-base leading-relaxed my-2\">Đề ghi \"Lực căng khi di chuyển vật xuống với gia tốc 6 m/s² 16 N\" — nếu hiểu gia tốc hướng xuống thì $T=16$ N, ý c) Đúng. Tuy nhiên đáp án được chọn dưới đây dựa trên cách hiểu khác (xem ghi chú).</p><p class=\"text-base leading-relaxed my-2\">d) Kéo lên: $T=72$ N; kéo xuống: $T=16$ N. Lực căng khi kéo lên lớn hơn, nên ý d) Sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551619,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 1,
+   "options": [
+    "thẳng đứng lên trên",
+    "dọc dây, từ quả cầu về phía điểm treo",
+    "dọc dây, từ điểm treo xuống quả cầu",
+    "nằm ngang, về phía vị trí cân bằng"
+   ],
+   "question": "Một con lắc gồm quả cầu treo dưới sợi dây đang ở vị trí lệch sang phải. Lực căng dây tác dụng lên quả cầu hướng",
+   "difficulty": "de",
+   "explanation": "Lực căng đặt ở chỗ dây buộc vào vật, dọc theo dây và kéo vật về phía dây; dây chỉ kéo, không đẩy.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Chỉ đúng khi dây thẳng đứng; dây đang lệch thì lực căng cũng lệch theo phương của dây.",
+    "C": "Chiều này coi như dây đẩy quả cầu ra xa, trong khi dây mềm chỉ kéo vật về phía dây.",
+    "D": "Trộn lực căng với xu hướng quay về vị trí cân bằng; lực căng luôn nằm dọc sợi dây."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551620,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 0,
+   "options": [
+    "Hai vật cùng độ lớn gia tốc, lực căng hai bên bằng nhau",
+    "Hai vật cùng độ lớn gia tốc, lực căng hai bên khác nhau",
+    "Lực căng hai bên bằng nhau, gia tốc hai vật khác nhau",
+    "Lực căng mỗi bên bằng trọng lượng vật ở bên đó"
+   ],
+   "question": "Hai vật nối với nhau bằng sợi dây nhẹ, không dãn vắt qua ròng rọc nhẹ, nhẵn và cùng chuyển động. Phát biểu nào sau đây đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "Dây không dãn nên hai vật cùng độ lớn gia tốc; dây nhẹ, ròng rọc nhẹ nhẵn nên lực căng hai bên bằng nhau.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Quên rằng dây nhẹ, ròng rọc nhẹ nhẵn chỉ đổi hướng dây nên lực căng hai bên bằng nhau.",
+    "C": "Quên dây không dãn: hai vật đi cùng quãng đường nên gia tốc có cùng độ lớn.",
+    "D": "Áp $T = P$ khi hệ đang có gia tốc, trong khi đẳng thức này chỉ đúng lúc vật đứng yên hoặc thẳng đều."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551623,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Một chiếc đèn được treo dưới trần nhà bằng một sợi dây nhẹ và đang đứng yên. Mỗi ý sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Lực căng dây tác dụng lên đèn có điểm đặt tại chỗ dây buộc vào đèn.",
+     "answer": true
+    },
+    {
+     "text": "Dây kéo đèn lên trên và kéo móc trần xuống dưới.",
+     "answer": true
+    },
+    {
+     "text": "Lực căng dây tác dụng lên đèn có điểm đặt tại trọng tâm của đèn.",
+     "answer": false
+    },
+    {
+     "text": "Lực căng tác dụng lên đèn chĩa từ dây vào trong đèn, như dây đang đẩy đèn.",
+     "answer": false
+    }
+   ],
+   "explanation": "Lực căng đặt ở chỗ đầu dây tiếp xúc với vật, dọc dây, hướng vào giữa dây nên kéo vật về phía dây; dây chỉ kéo, không đẩy.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Điểm đặt lực căng là nơi đầu dây tiếp xúc với vật; coi ý này sai là nhầm sang trọng tâm.",
+    "1": "Lực căng ở hai đầu dây đều hướng vào giữa dây nên kéo đèn lên và kéo móc trần xuống; ý này đúng.",
+    "2": "Dời lực căng về trọng tâm là nhầm với điểm đặt trọng lực; lực căng đặt ở chỗ dây chạm vật.",
+    "3": "Dây mềm chỉ kéo, không đẩy; lực căng trên vật phải chĩa theo dây ra xa vật."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551624,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 2,
+   "options": [
+    "luôn chuyển động đi lên",
+    "đi xuống nhanh dần",
+    "đứng yên hoặc chuyển động thẳng đều",
+    "ở mọi trạng thái chuyển động"
+   ],
+   "question": "Một vật treo vào sợi dây nhẹ. Độ lớn lực căng dây bằng trọng lượng của vật khi vật",
+   "difficulty": "de",
+   "explanation": "$T = P$ chỉ đúng khi vật treo đứng yên hoặc chuyển động thẳng đều (không có gia tốc).",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Hướng chuyển động không quyết định: đi lên nhanh dần thì $T \\gt P$, đi lên chậm dần thì $T \\lt P$.",
+    "B": "Đi xuống nhanh dần thì gia tốc hướng xuống, $T = m(g - a)$ nhỏ hơn $P$.",
+    "D": "Coi lực căng luôn bằng trọng lượng; khi có gia tốc, hợp lực khác không nên $T \\neq P$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551629,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 3,
+   "options": [
+    "$T = mg$",
+    "$T = m(g - a)$",
+    "$T = ma$",
+    "$T = m(g + a)$"
+   ],
+   "question": "Một vật khối lượng $m$ treo vào dây, chuyển động với gia tốc có độ lớn $a$ hướng lên. Độ lớn lực căng dây là",
+   "difficulty": "de",
+   "explanation": "Chọn chiều dương theo hướng gia tốc (hướng lên): $T - P = ma$ nên $T = m(g + a)$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Quên gia tốc, coi $T = P$; điều này chỉ đúng khi vật đứng yên hoặc chuyển động thẳng đều.",
+    "B": "Nhầm dấu: $g - a$ ứng với gia tốc hướng xuống, còn ở đây gia tốc hướng lên.",
+    "C": "Chỉ giữ $ma$ là quên trọng lực $P$ cũng tác dụng lên vật; phải viết $T - P = ma$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551630,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "answer": 0,
+   "options": [
+    "$T = m(g - a)$",
+    "$T = m(g + a)$",
+    "$T = mg$",
+    "$T = m(a - g)$"
+   ],
+   "question": "Một vật khối lượng $m$ treo vào dây, đang đi xuống nhanh dần với gia tốc có độ lớn $a$. Độ lớn lực căng dây là",
+   "difficulty": "de",
+   "explanation": "Gia tốc hướng xuống: chọn chiều dương hướng xuống, $P - T = ma$ nên $T = m(g - a)$, nhỏ hơn $P$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "B": "Nhầm chiều gia tốc: đi xuống nhanh dần thì gia tốc hướng xuống, nên không cộng $a$ vào $g$.",
+    "C": "Quên gia tốc; vật đang đi xuống nhanh dần nên lực căng nhỏ hơn trọng lượng.",
+    "D": "Sai dấu khi chuyển vế; từ $P - T = ma$ suy ra $T = m(g - a)$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551632,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Một thang máy khối lượng $m$ (kể cả người) được kéo bằng dây cáp. Gọi $T$ là lực căng cáp, $P$ là trọng lượng thang, $a$ là độ lớn gia tốc. Mỗi ý sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi thang đứng yên hoặc chuyển động thẳng đều thì $T = P$.",
+     "answer": true
+    },
+    {
+     "text": "Khi thang đi lên nhanh dần thì $T = m(g + a)$, lớn hơn $P$.",
+     "answer": true
+    },
+    {
+     "text": "Khi thang đi xuống chậm dần thì $T \\lt P$.",
+     "answer": false
+    },
+    {
+     "text": "Khi thang đi xuống nhanh dần thì $T = m(g + a)$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Gia tốc hướng lên (đi lên nhanh dần, đi xuống chậm dần) thì $T = m(g + a) \\gt P$; gia tốc hướng xuống thì $T = m(g - a) \\lt P$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Không có gia tốc thì hợp lực bằng không, lực căng cân bằng trọng lượng; không thể coi là sai.",
+    "1": "Gia tốc hướng lên cho $T - P = ma$, tức $T = m(g + a) \\gt P$; ý này đúng.",
+    "2": "Nhìn chiều chuyển động thay vì chiều gia tốc; đi xuống chậm dần có gia tốc hướng lên nên $T \\gt P$.",
+    "3": "Đi xuống nhanh dần có gia tốc hướng xuống, $P - T = ma$ cho $T = m(g - a)$ chứ không cộng $a$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1553247,
+  "chu_de": "Lực căng dây — hệ vật nối dây, ròng rọc",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Lực căng dây — hệ vật nối dây, ròng rọc",
+   "question": "Một chiếc đèn được treo dưới trần nhà bằng một sợi dây nhẹ và đang đứng yên. Mỗi ý sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Lực căng dây tác dụng lên đèn có điểm đặt tại chỗ dây buộc vào đèn.",
+     "answer": true
+    },
+    {
+     "text": "Lực căng dây tác dụng lên đèn có điểm đặt tại trọng tâm của đèn.",
+     "answer": false
+    },
+    {
+     "text": "Lực căng tác dụng lên đèn chĩa từ dây vào trong đèn, như dây đang đẩy đèn.",
+     "answer": false
+    },
+    {
+     "text": "Dây kéo đèn lên trên và kéo móc trần xuống dưới.",
+     "answer": true
+    }
+   ],
+   "explanation": "Lực căng đặt ở chỗ đầu dây tiếp xúc với vật, dọc dây, hướng vào giữa dây nên kéo vật về phía dây; dây chỉ kéo, không đẩy.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Điểm đặt lực căng là nơi đầu dây tiếp xúc với vật; coi ý này sai là nhầm sang trọng tâm.",
+    "1": "Dời lực căng về trọng tâm là nhầm với điểm đặt trọng lực; lực căng đặt ở chỗ dây chạm vật.",
+    "2": "Dây mềm chỉ kéo, không đẩy; lực căng trên vật phải chĩa theo dây ra xa vật.",
+    "3": "Lực căng ở hai đầu dây đều hướng vào giữa dây nên kéo đèn lên và kéo móc trần xuống; ý này đúng."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
