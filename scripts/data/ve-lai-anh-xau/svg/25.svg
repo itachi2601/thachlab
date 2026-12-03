@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="525" height="683" viewBox="0 0 525 683" font-family="Arial, Helvetica, sans-serif">
+<rect width="525" height="683" fill="#fff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#111"/></marker></defs>
+<g transform="scale(1.25)" stroke="#111" fill="none" stroke-linecap="round">
+<!-- giá treo -->
+<line x1="0" y1="12" x2="215" y2="12" stroke-width="3"/>
+<path d="M10,12 l-8,-8 M30,12 l-8,-8 M50,12 l-8,-8 M70,12 l-8,-8 M90,12 l-8,-8 M110,12 l-8,-8 M130,12 l-8,-8 M150,12 l-8,-8 M170,12 l-8,-8 M190,12 l-8,-8 M210,12 l-8,-8" stroke-width="1"/>
+<line x1="62" y1="12" x2="62" y2="282" stroke-width="1.4"/>
+<!-- nam châm -->
+<rect x="24" y="282" width="78" height="30" fill="#888" stroke-width="1.6"/>
+<!-- hướng dao động -->
+<path d="M8,350 Q67,330 126,350" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<!-- cuộn dây trên giá -->
+<line x1="276" y1="234" x2="276" y2="378" stroke-width="2"/>
+<line x1="373" y1="234" x2="373" y2="378" stroke-width="2"/>
+<rect x="282" y="238" width="86" height="130" stroke-width="1.6"/>
+<path d="M287,240 V366 M293,240 V366 M299,240 V366 M305,240 V366 M311,240 V366 M317,240 V366 M323,240 V366 M329,240 V366 M335,240 V366 M341,240 V366 M347,240 V366 M353,240 V366 M359,240 V366 M365,240 V366" stroke-width="2.2"/>
+<rect x="270" y="378" width="112" height="9" stroke-width="1.6"/>
+<!-- chân đỡ -->
+<path d="M290,378 l-8,-10 M290,378 l8,-10 M357,378 l-8,-10 M357,378 l8,-10" stroke-width="1.2"/>
+<!-- đầu nối -->
+<rect x="284" y="387" width="10" height="10" stroke-width="1.4"/>
+<rect x="351" y="387" width="10" height="10" stroke-width="1.4"/>
+<!-- mạch -->
+<polyline points="289,397 289,432 240,432 240,520 306,520" stroke-width="1.6"/>
+<polyline points="356,397 356,432 410,432 410,520 344,520" stroke-width="1.6"/>
+<line x1="240" y1="480" x2="240" y2="462" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="410" y1="462" x2="410" y2="480" stroke-width="1.6" marker-end="url(#ah)"/>
+<!-- điện kế -->
+<circle cx="325" cy="520" r="19" fill="#fff" stroke-width="1.8"/>
+<path d="M311,524 A15,15 0 0 1 339,524" stroke-width="1"/>
+<line x1="325" y1="526" x2="334" y2="511" stroke-width="1.6"/>
+</g>
+<g fill="#111" font-size="17" transform="scale(1.25)">
+<text x="14" y="303" text-anchor="middle">S</text>
+<text x="118" y="303" text-anchor="middle">N</text>
+<text x="152" y="285">Trục</text>
+<text x="152" y="322">cuộn dây</text>
+<text x="6" y="390">Hướng</text>
+<text x="6" y="420">dao động</text>
+<text x="44" y="518">Hình 1</text>
+</g>
+</svg>
