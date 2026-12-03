@@ -293,6 +293,9 @@ export default function VideoThiNghiemKhung({
   }); // đã xem hết clip (sau khi trả lời Dự đoán) một lần: mở cả sáu ô để ôn lại, nhớ theo id khung
   const reached = xong ? data.o.length - 1 : reachedRaw;
   const [asking, setAskingState] = useState<Hoi>(null);
+  // Bản ngang đang phát (không hỏi): video rộng nhất có thể (giới hạn bởi chiều cao vùng nhìn), các bước thu thành một dải dưới video.
+  // Lúc dừng hỏi: video thu về cột trái, câu hỏi + lựa chọn to ở cột phải.
+  const dangPhat = ngang && !asking;
   const setAsking = useCallback((b: Hoi) => {
     askingRef.current = b;
     setAskingState(b);
@@ -638,7 +641,11 @@ export default function VideoThiNghiemKhung({
         style={
           chieu
             ? {
-                gridTemplateColumns: ngang ? "minmax(0,1.8fr) minmax(0,1fr)" : "auto minmax(0,1fr)",
+                gridTemplateColumns: dangPhat
+                  ? "minmax(0,1fr)"
+                  : ngang
+                    ? "minmax(0,1.8fr) minmax(0,1fr)"
+                    : "auto minmax(0,1fr)",
                 columnGap: ".8em",
               }
             : undefined
@@ -646,7 +653,7 @@ export default function VideoThiNghiemKhung({
       >
         {/* Phần tương tác (câu hỏi, sáu ô): bên phải ở màn rộng cho dễ bấm, dưới video ở điện thoại */}
         <div className="order-2 min-w-0">
-          {chieu && (
+          {chieu && !dangPhat && (
             <h3
               className="font-display font-bold leading-snug text-ink"
               style={{ margin: "0 0 .35em", fontSize: ".85em" }}
@@ -695,7 +702,31 @@ export default function VideoThiNghiemKhung({
 
           {/* Màn rộng: stepper dọc — một ray nối sáu bước, chỉ bước hiện tại mở nội dung (B3 nhóm bằng ray thay viền,
               C6 nhãn chữ thường, N4 không lặp "Xem lại": mốc giây ở phải là lời mời bấm tua tới) */}
-          <ol className={chieu ? "block" : "hidden lg:block"} aria-label="Các bước thí nghiệm">
+          {dangPhat && (
+            <ol className="flex flex-wrap items-center justify-center gap-[.3em]" aria-label="Các bước thí nghiệm">
+              {data.o.map((o, i) => (
+                <li key={o.khoa}>
+                  <button
+                    type="button"
+                    disabled={i > reached}
+                    onClick={() => seekTo(i)}
+                    aria-current={i === shown ? "step" : undefined}
+                    className={
+                      "flex min-h-[1.6em] items-center gap-[.3em] rounded-full px-[.6em] text-[.6em] font-semibold " +
+                      (i === shown
+                        ? "bg-primary text-white"
+                        : i <= reached
+                          ? "bg-primary-soft text-ink"
+                          : "bg-surface-2 text-muted")
+                    }
+                  >
+                    {i <= reached ? i + 1 : <Lock className="size-[.8em]" aria-hidden />} {nhan(o)}
+                  </button>
+                </li>
+              ))}
+            </ol>
+          )}
+          <ol className={chieu ? (dangPhat ? "hidden" : "block") : "hidden lg:block"} aria-label="Các bước thí nghiệm">
             {data.o.map((o, i) => {
               const open = i <= reached;
               const on = i === shown;
@@ -795,7 +826,14 @@ export default function VideoThiNghiemKhung({
           ref={wrapRef}
           style={
             chieu
-              ? { width: ngang ? "min(100%, calc(var(--kd-vh) * 16 / 9))" : "calc(var(--kd-vh) * 9 / 16)" }
+              ? {
+                  width: dangPhat
+                    ? "min(100%, calc((var(--kd-vh) - 2.4em) * 16 / 9))"
+                    : ngang
+                      ? "min(100%, calc(var(--kd-vh) * 16 / 9))"
+                      : "calc(var(--kd-vh) * 9 / 16)",
+                  margin: dangPhat ? "0 auto" : undefined,
+                }
               : undefined
           }
           className={
