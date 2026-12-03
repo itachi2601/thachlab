@@ -3242,7 +3242,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
   /* Token site đặt lại theo nền chiếu, không theo theme của trang: khung .tl-trap/.tl-check/.tl-fx
      dùng color-mix(var(--color-panel)) nên theme tối của trang + nền chiếu sáng = hộp đen chữ mờ. */
   --color-panel: #101a2e; --color-ink: #f1f5f9; --color-warn: #fbbf24; --color-primary: #60a5fa;
-  --color-surface-2: rgba(255,255,255,.06); --color-line-strong: rgba(255,255,255,.34);
+  --color-surface-2: rgba(255,255,255,.06); --color-line-strong: rgba(255,255,255,.34); --color-primary-soft: rgba(96,165,250,.18);
   position: fixed; inset: 0; z-index: 120; display: flex; flex-direction: column; overflow: hidden;
   background: #0b1220; color: var(--pres-text); font-family: var(--font-body);
 }
@@ -3255,7 +3255,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
   --pres-surface: rgba(255,255,255,.92);
   --pres-panel: #fff;
   --color-panel: #fff; --color-ink: #0f172a; --color-warn: #b45309; --color-primary: #1d4ed8;
-  --color-surface-2: #eef1f6; --color-line-strong: #8b93a1;
+  --color-surface-2: #eef1f6; --color-line-strong: #8b93a1; --color-primary-soft: #e3ecff;
   background: #f4f6fb;
 }
 
@@ -3299,7 +3299,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 /* Trang chiếu dùng hết bề ngang còn lại của khung (không cap max-width): trên tivi 1920
    chữ chạy tới sát hai mép, chỉ chừa lề của .presenter-stage. Muốn chữ to/nhỏ thì dùng
    Ctrl +/− (--presenter-zoom) chứ không thu hẹp cột nội dung. */
-.presenter-slide { max-width: none; margin: 0 auto; color: var(--pres-text); font-size: calc(1.3rem * var(--presenter-zoom, 1)); line-height: 1.68; animation: presenter-slide-in .22s ease-out; }
+.presenter-slide { max-width: none; margin: 0 auto; color: var(--pres-text); font-size: calc(clamp(1.3rem, min(3.4vh, 1.9vw), 3rem) * var(--presenter-zoom, 1)); line-height: 1.68; animation: presenter-slide-in .22s ease-out; }
 @keyframes presenter-slide-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .presenter-slide { animation: none; } }
 
@@ -3322,6 +3322,15 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
 .presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
+/* Hình/bảng to theo chữ: ảnh và SVG nội tuyến co về bề ngang cột, bảng cuộn ngang thay vì tràn. */
+.presenter-prose :is(img, svg) { height: auto; }
+.presenter-prose table { max-width: 100%; }
+.presenter-prose .table-scroll { overflow-x: auto; }
+/* Video dọc tĩnh (hộp .tl-video--doc, chưa có khung tương tác): cao theo màn hình thay vì max-width 340px. */
+.lesson-presenter .presenter-prose.exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: .8em; }
+.lesson-presenter .presenter-prose.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; width: auto; max-width: none; height: calc(100svh - clamp(64px, 9vh, 108px) - clamp(96px, 13vh, 150px)); aspect-ratio: 9 / 16; }
+.lesson-presenter .presenter-prose.exam-content .tl-box--video:has(> .tl-video--doc) > :not(.tl-video--doc) { grid-column: 2; font-size: .9em; }
+.lesson-presenter .presenter-prose.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { font-size: .6em; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
 .lesson-presenter[data-bg="light"] .presenter-prose img.eq { filter: none; }
