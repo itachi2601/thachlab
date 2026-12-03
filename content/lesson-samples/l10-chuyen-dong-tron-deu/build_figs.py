@@ -180,7 +180,7 @@ f.text(xg + 27, yg + 6, "lúc trước", "currentColor", FS, "start", "400")
 f.check("Hình 1")
 fig1 = f.svg("Sân băng nhìn từ trên: bốn người nắm tay thành một hàng thẳng, người trụ ở tâm, bốn người nhìn từ trên (vai và đầu) nắm tay thành hàng thẳng xoay ngược chiều kim đồng hồ quanh người trụ; vị trí lúc trước của hàng vẽ mờ, vẫn thẳng",
              "Hình 1. Đội hình xoay: cả hàng luôn thẳng, quay quanh người trụ.",
-             "tn-l10-trondeu-01")
+             None)
 
 # ================= Hình 2: độ dịch chuyển góc và radian =================
 f = Fig("f2", 420, 250)
