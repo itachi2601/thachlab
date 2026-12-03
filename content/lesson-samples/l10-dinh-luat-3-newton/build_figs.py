@@ -147,7 +147,6 @@ fig4 = wrap(f"0 0 {VB[4][0]} {VB[4][1]}",
             "Hai bạn đẩy nhau trên giày trượt: lực đỏ bằng nhau 120 N, gia tốc xanh của bạn A nhẹ hơn dài hơn", b,
             "Hình 4. Lực (đỏ) bằng nhau; gia tốc (xanh lá) của bạn A nhẹ hơn <em>dài hơn</em> (3 : 2).")
 
-fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-02"', 1)
 fig2 = fig2.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-01"', 1)
 fig3 = fig3.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-03"', 1)
 fig4 = fig4.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-newton3-04"', 1)
