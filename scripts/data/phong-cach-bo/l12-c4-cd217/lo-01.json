@@ -1,0 +1,846 @@
+[
+ {
+  "id": 482,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "$\\Phi = BS\\sin\\alpha.$",
+    "$\\Phi = BS\\cos\\alpha.$",
+    "$\\Phi = BS\\tan\\alpha.$",
+    "$\\Phi = BS\\cot\\alpha.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Với $\\Phi$ là từ thông, $B$ là độ lớn cảm ứng từ, $S$ là diện tích mạch kín và $\\alpha$ là góc hợp bởi vectơ pháp tuyến mạch kín và vectơ cảm ứng từ. Từ thông qua một mạch kín được xác định bằng công thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một diện tích $S$ đặt trong từ trường đều $\\vec{B}$ được định nghĩa là đại lượng đo bằng số đường sức từ xuyên qua diện tích đó.</p><p class=\"text-base leading-relaxed my-2\">Công thức tổng quát: $\\Phi = BS\\cos\\alpha$, trong đó $\\alpha$ là góc giữa vectơ pháp tuyến $\\vec{n}$ của mặt phẳng khung dây và vectơ cảm ứng từ $\\vec{B}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: khi $\\alpha = 0$ (pháp tuyến cùng chiều $\\vec{B}$) thì $\\Phi = BS$ là cực đại; khi $\\alpha = 90^\\circ$ (mặt phẳng khung song song đường sức) thì $\\Phi = 0$. Hai trường hợp này phù hợp với $\\cos\\alpha$, không phù hợp với $\\sin\\alpha$, $\\tan\\alpha$ hay $\\cot\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: $\\Phi = BS\\cos\\alpha$, chọn đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn $\\sin\\alpha$ với $\\cos\\alpha$: góc $\\alpha$ tính từ pháp tuyến, không phải từ mặt phẳng mạch.",
+    "C": "Dùng nhầm $\\tan\\alpha$: từ thông là hình chiếu của $B$ lên pháp tuyến nên phải dùng cosin.",
+    "D": "Dùng nhầm $\\cot\\alpha$: công thức từ thông chỉ chứa hàm cosin của góc giữa pháp tuyến và $\\vec B$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 484,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "1 Tm$^{2}$.",
+    "1 T/m.",
+    "1 T.m.",
+    "1 T/$m^{2}$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong hệ đơn vị SI, 1 Weber được định nghĩa bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông xác định bởi $\\Phi = BS\\cos\\alpha$, nên đơn vị của $\\Phi$ bằng đơn vị của $B$ nhân đơn vị của $S$.</p><p class=\"text-base leading-relaxed my-2\">$1\\ \\text{Wb} = 1\\ \\text{T}\\cdot1\\ \\text{m}^2 = 1\\ \\text{T.m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: T/m và T/m$^2$ là phép chia, trong khi $\\Phi$ là tích $B\\cdot S$; T.m có diện tích chỉ mũ 1 (thiếu $\\text{m}^2$) nên là thứ nguyên của tích $B\\cdot l$ (độ dài), không phải $B\\cdot S$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chia $B$ cho $m$ thay vì nhân với diện tích: từ thông $\\Phi=BS$ có thứ nguyên tesla nhân mét vuông.",
+    "C": "Lấy diện tích thành $m$ thay vì $m^2$: bỏ sót bình phương của độ dài trong $S$.",
+    "D": "Chia $B$ cho $S$ thay vì nhân: nhầm phép nhân trong $\\Phi=BS$ thành phép chia."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 485,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "Từ thông là đại lượng vectơ, được xác định bằng số đường sức từ xuyên qua tiết diện của cuộn dây.",
+    "Từ thông là đại lượng vô hướng, được sử dụng để diễn tả số đường sức từ xuyên qua diện tích <em>S</em> nào đó.",
+    "Đơn vị của từ thông là weber, kí hiệu là Wb.",
+    "Từ thông qua diện tích <em>S</em> nào đó bằng không khi vectơ pháp tuyến của diện tích <em>S</em> vuông góc với vectơ cảm ứng từ của từ trường."
+   ],
+   "question": "Phát biểu nào sau đây về từ thông là <strong>không đúng</strong>?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua diện tích $S$ được định nghĩa: $\\Phi = B.S.\\cos\\alpha$, trong đó $\\alpha$ là góc giữa vectơ pháp tuyến $\\vec{n}$ của mặt phẳng $S$ và vectơ cảm ứng từ $\\vec{B}$.</p><p class=\"text-base leading-relaxed my-2\">Từ thông là đại lượng vô hướng, không phải vectơ, vì nó chỉ có giá trị đại số (có thể dương hoặc âm), không có phương và chiều riêng. Do đó phát biểu A là <strong>không đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án còn lại:</p><p class=\"text-base leading-relaxed my-2\">B đúng: từ thông biểu thị số đường sức từ xuyên qua diện tích $S$, là đại lượng vô hướng.</p><p class=\"text-base leading-relaxed my-2\">C đúng: đơn vị của từ thông là weber, ký hiệu Wb ($1\\,\\text{Wb} = 1\\,\\text{T.m}^2$).</p><p class=\"text-base leading-relaxed my-2\">D đúng: khi $\\vec{n} \\perp \\vec{B}$ thì $\\alpha = 90^\\circ$, suy ra $\\Phi = B.S.\\cos 90^\\circ = 0$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu không đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: từ thông là đại lượng vô hướng, diễn tả số đường sức xuyên qua $S$.",
+    "C": "Phát biểu này đúng: đơn vị từ thông trong SI là weber, kí hiệu Wb.",
+    "D": "Phát biểu này đúng: pháp tuyến vuông góc $\\vec B$ thì $\\cos\\alpha=0$ nên $\\Phi=0$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 486,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
+   "options": [
+    "1.",
+    "2.",
+    "3.",
+    "4."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét một cuộn dây kín đặt trong từ trường đều. Trong các trường hợp sau: 1. Tăng số vòng dây. 2. Tăng đường kính dây dẫn. 3. Tăng tiết diện cuộn dây. 4. Tăng độ lớn cảm ứng từ của từ trường. Số trường hợp làm tăng từ thông qua cuộn dây là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua cuộn dây gồm $N$ vòng, mỗi vòng diện tích $S$: $\\Phi = NBS\\cos\\alpha$. Xét từng yếu tố làm tăng $N$, $B$, $S$ (khi $\\cos\\alpha$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">1. Tăng số vòng dây: tăng $N$ nên $\\Phi$ tăng.</p><p class=\"text-base leading-relaxed my-2\">2. Tăng đường kính dây dẫn: chỉ đổi độ dày sợi dây, không đổi diện tích vòng dây nên $\\Phi$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">3. Tăng tiết diện cuộn dây: tăng $S$ nên $\\Phi$ tăng.</p><p class=\"text-base leading-relaxed my-2\">4. Tăng độ lớn cảm ứng từ: tăng $B$ nên $\\Phi$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Có 3 trường hợp (1, 3, 4).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đáp án 4 đếm thêm trường hợp 2 do nhầm tiết diện của sợi dây với tiết diện (diện tích) của cuộn dây; đáp án 1 và 2 thiếu, vì cả ba yếu tố $N$, $S$, $B$ đều làm $\\Phi$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "B": "Đếm thiếu số trường hợp: tiết diện cuộn dây và $B$ cũng làm từ thông tăng, nên không chỉ có hai.",
+    "C": "Đếm thiếu một trường hợp: ngoài tiết diện cuộn dây còn các yếu tố khác làm tăng từ thông.",
+    "D": "Đếm thừa: đường kính dây dẫn không ảnh hưởng đến $S$ của cuộn nên không làm tăng từ thông."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 487,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 3,
+   "options": [
+    "độ nghiêng của mặt <em>S</em> so với vectơ cảm ứng từ.",
+    "độ lớn của vectơ cảm ứng từ.",
+    "độ lớn của diện tích mặt <em>S</em>.",
+    "độ lớn của tiết diện dây dẫn."
+   ],
+   "question": "Từ thông qua mặt kín <em>S</em> đặt trong từ trường <strong>không</strong> phụ thuộc vào",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em>Từ thông qua mặt kín S phụ thuộc vào B (ý B), S (ý C) và góc</em> $\\alpha$ <em>(ý A). Từ thông không phụ thuộc vào tiết diện của dây dẫn.</em></p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: độ nghiêng quyết định góc $\\alpha$ nên từ thông phụ thuộc vào nó.",
+    "B": "Phát biểu này đúng: $\\Phi=BS\\cos\\alpha$ tỉ lệ thuận với độ lớn $B$.",
+    "D": "Lẫn tiết diện dây dẫn với diện tích mặt $S$: phát biểu này đúng, tiết diện dây không nằm trong công thức."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 490,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "bán kính sợi dây.",
+    "diện tích vòng dây.",
+    "góc được tạo giữa mặt phẳng vòng dây và phương của $\\vec{B}$",
+    "độ lớn của cảm ứng từ."
+   ],
+   "question": "Từ thông đi qua vòng dây trong từ trường đều có vectơ cảm ứng từ $\\vec{B}$ <strong>không</strong> phụ thuộc vào",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một diện tích $S$ đặt trong từ trường đều $\\vec{B}$ là $\\Phi = BS\\cos\\alpha$, trong đó $\\alpha$ là góc giữa $\\vec{B}$ và vectơ pháp tuyến $\\vec{n}$ của mặt phẳng vòng dây.</p><p class=\"text-base leading-relaxed my-2\">Từ công thức trên, từ thông phụ thuộc vào:</p><p class=\"text-base leading-relaxed my-2\">- Độ lớn cảm ứng từ $B$ (đáp án D).</p><p class=\"text-base leading-relaxed my-2\">- Diện tích vòng dây $S$ (đáp án B).</p><p class=\"text-base leading-relaxed my-2\">- Góc $\\alpha$ giữa $\\vec{B}$ và pháp tuyến của vòng dây (đáp án C).</p><p class=\"text-base leading-relaxed my-2\">Từ thông không phụ thuộc vào bán kính tiết diện của sợi dây tạo nên vòng dây, vì tiết diện sợi dây không xuất hiện trong công thức $\\Phi = BS\\cos\\alpha$. Đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên $S$ nằm trong công thức $\\Phi = BS\\cos\\alpha$, nên tưởng diện tích không ảnh hưởng.",
+    "C": "Bỏ sót thừa số $\\cos\\alpha$: góc giữa vòng dây và $\\vec{B}$ quyết định từ thông.",
+    "D": "Quên $B$ là thừa số trực tiếp trong $\\Phi = BS\\cos\\alpha$, từ thông tỉ lệ thuận với $B$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 492,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "vuông góc với diện tích đã cho.",
+    "song song với diện tích đã cho.",
+    "tạo với diện tích đã cho một góc không đổi.",
+    "tạo với diện tích đã cho một góc 180$^\\circ$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Vectơ pháp tuyến của diện tích S là vectơ có phương</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vectơ pháp tuyến của một mặt phẳng (diện tích $S$) là vectơ vuông góc với mặt phẳng đó.</p><p class=\"text-base leading-relaxed my-2\">Trong từ liệu cảm ứng điện từ, vectơ pháp tuyến $\\vec{n}$ của diện tích $S$ được dùng để xác định góc $\\alpha$ giữa $\\vec{n}$ và $\\vec{B}$ trong công thức từ thông $\\Phi = BS\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Do đó vectơ pháp tuyến có phương vuông góc với diện tích đã cho.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn vectơ pháp tuyến với vectơ nằm trong mặt phẳng, tức phương song song với diện tích.",
+    "C": "Chỉ nói góc không đổi mà không xác định giá trị: pháp tuyến luôn tạo với mặt góc $90^\\circ$.",
+    "D": "Nhầm góc $180^\\circ$ giữa hai chiều ngược nhau của pháp tuyến với góc giữa pháp tuyến và mặt phẳng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 493,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "vuông góc với mặt phẳng khung dây.",
+    "song song với mặt phẳng khung dây.",
+    "hợp với mặt phẳng khung dây góc 0$^\\circ$.",
+    "hợp với mặt phẳng khung dây góc 40$^\\circ$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung dây có diện tích S đặt trong từ trường đều đạt giá trị cực đại khi các đường sức từ</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em>Khi các đường sức từ vuông góc với mặt phẳng khung dây thì</em> $\\cos\\alpha = 1$ <em>nên từ thông qua khung dây đạt cực đại</em> $\\Phi_{max} = BS$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đường sức song song mặt phẳng thì $\\alpha = 90^\\circ$ so với pháp tuyến, $\\cos\\alpha = 0$ nên $\\Phi = 0$.",
+    "C": "Lẫn góc giữa đường sức và mặt phẳng với góc giữa $\\vec{B}$ và pháp tuyến: góc $0^\\circ$ cho $\\Phi = 0$.",
+    "D": "Hợp mặt phẳng $40^\\circ$ nghĩa là $\\alpha = 50^\\circ$ với pháp tuyến, nên $\\cos\\alpha \\lt 1$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 497,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "tăng 3 lần.",
+    "tăng 9 lần.",
+    "giảm 3 lần.",
+    "không đổi."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây kín nằm trong mặt phẳng vuông góc với các đường cảm ứng từ. Nếu độ lớn cảm ứng từ tăng 3 lần thì từ thông qua các vòng dây</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em>Theo định nghĩa, từ thông</em> $\\Phi = BS\\cos\\alpha$ <em>, tức từ thông tỉ lệ thuận với độ lớn cảm ứng từ.</em></p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bình phương hệ số tăng một cách vô cớ, trong khi $\\Phi$ tỉ lệ bậc nhất với $B$.",
+    "C": "Nhầm tỉ lệ thuận thành tỉ lệ nghịch giữa $\\Phi$ và $B$.",
+    "D": "Cho rằng $S$ và góc không đổi thì $\\Phi$ không đổi, quên $B$ thay đổi."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 498,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "$(C)$ đứng yên, nam châm chuyển động xuống dưới.",
+    "$(C)$ và nam châm cùng chuyển động đều lên trên cùng vận tốc.",
+    "$(C)$ và nam châm cùng chuyển động đều xuống dưới cùng vận tốc.",
+    "$(C)$ và nam châm cùng đứng yên."
+   ],
+   "question": "Bố trí nam châm và mạch kín $(C)$ như hình vẽ. Từ thông qua vòng dây dẫn $(C)$ biến thiên khi <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig20.png\" alt=\"Hình minh họa\">",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em>Từ thông qua vòng dây dẫn biến thiên khi vòng dây và nam châm chuyển động tương đối với nhau.</em></p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm chuyển động cùng vận tốc với chuyển động tương đối: vị trí tương đối giữa nam châm và vòng dây không đổi.",
+    "C": "Chỉ thấy có chuyển động mà quên xét chuyển động tương đối: hai vật cùng vận tốc thì từ thông giữ nguyên.",
+    "D": "Bỏ sót điều kiện từ thông biến thiên: không có chuyển động tương đối thì $\\Phi$ không đổi, không có chuyển động nào cả."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 500,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "Quay vòng dây cắt ngang các đường cảm ứng từ của nam châm vĩnh cửu.",
+    "Dịch chuyển nam châm sao cho các đường sức từ dịch chuyển song song với mặt phẳng khung dây.",
+    "Đặt mặt phẳng cuộn dây cạnh nam châm điện xoay chiều.",
+    "Cho nam châm vĩnh cửu rơi qua lòng cuộn dây."
+   ],
+   "question": "Cách nào sau đây <strong>không</strong> làm cho từ thông qua tiết diện vòng dây dẫn kín biến thiên?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em>Khi dịch chuyển nam châm sao cho các đường sức từ dịch chuyển song song với mặt phẳng khung dây thì số đường sức từ xuyên qua khung dây không đổi $\\to$ từ thông không thay đổi.</em></p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: quay vòng dây cắt các đường sức làm góc $\\alpha$ đổi, nên từ thông biến thiên.",
+    "C": "Phát biểu này đúng: nam châm điện xoay chiều tạo từ trường biến thiên, nên từ thông qua cuộn dây biến thiên.",
+    "D": "Phát biểu này đúng: nam châm rơi qua lòng cuộn dây làm số đường sức xuyên qua thay đổi, từ thông biến thiên."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 505,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 3,
+   "options": [
+    "$4\\pi R^2 B.$",
+    "$\\pi RB.$",
+    "$2\\pi RB.$",
+    "$\\pi R^2 B.$"
+   ],
+   "question": "Mặt bán cầu đường kính 2<em>R</em> đặt trong một từ trường đều có cảm ứng từ $\\vec{B}$ song song với trục đối xứng của mặt bán cầu. Từ thông qua mặt bán cầu là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một mặt phẳng đặt trong từ trường đều được tính theo công thức $\\Phi = B \\cdot S \\cdot \\cos\\alpha$, trong đó $\\alpha$ là góc giữa $\\vec{B}$ và pháp tuyến $\\vec{n}$ của mặt.</p><p class=\"text-base leading-relaxed my-2\">Mặt bán cầu có đường kính $2R$, tức bán kính $R$. Từ trường $\\vec{B}$ song song với trục đối xứng, nên ta xét mặt đáy phẳng của bán cầu (hình tròn bán kính $R$) để tính.</p><p class=\"text-base leading-relaxed my-2\">Theo định lí về từ thông qua một mặt kín: mặt kín gồm mặt cầu bán cầu và đáy phẳng có tổng từ thông bằng 0. Vì vậy từ thông qua bán cầu bằng về độ lớn và ngược dấu với từ thông qua đáy phẳng, và độ lớn này là giá trị cần tìm.</p><p class=\"text-base leading-relaxed my-2\">Diện tích đáy phẳng: $S = \\pi R^2$.</p><p class=\"text-base leading-relaxed my-2\">Vì $\\vec{B}$ song song với trục nên pháp tuyến của đáy cùng phương với $\\vec{B}$, do đó $\\alpha = 0$ và $\\cos\\alpha = 1$.</p><p class=\"text-base leading-relaxed my-2\">Từ thông qua mặt bán cầu có độ lớn: $\\Phi = B \\cdot \\pi R^2 \\cdot 1 = \\pi R^2 B$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: từ thông qua mặt bán cầu là $\\pi R^2 B$, đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy diện tích mặt cầu $4\\pi R^2$ làm diện tích tính từ thông, bỏ qua việc chỉ tính hình chiếu vuông góc với $\\vec{B}$.",
+    "B": "Nhầm công thức diện tích: dùng $\\pi R$ thay cho $\\pi R^2$, thiếu bình phương bán kính.",
+    "C": "Lẫn chu vi đường tròn $2\\pi R$ với diện tích tiết diện $\\pi R^2$ khi tính từ thông."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 506,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "4.",
+    "2.",
+    "1.",
+    "3."
+   ],
+   "question": "Trong hình vẽ nào sau đây, từ thông gửi qua diện tích của khung dây dẫn có giá trị <strong>lớn nhất</strong>? <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig22.png\" alt=\"Hình minh họa\">",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến khung; về hình ảnh, $\\Phi$ càng lớn khi càng nhiều đường sức xuyên vuông góc qua khung.</p><p class=\"text-base leading-relaxed my-2\">Hình 1 và Hình 2: đường sức nằm ngang, song song với mặt phẳng khung, không xuyên qua khung nên $\\Phi\\approx0$.</p><p class=\"text-base leading-relaxed my-2\">Hình 3: đường sức thẳng đứng vuông góc khung, có 4 đường xuyên qua. Hình 4: cũng vuông góc khung nhưng có 6 đường xuyên qua, nhiều hơn nên $\\Phi$ lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (Hình 2) và C (Hình 1) có $\\vec B$ song song mặt khung nên $\\Phi=0$; D (Hình 3) có đường sức xuyên qua nhưng chỉ 4 đường, ít hơn 6 đường ở Hình 4.</p><p class=\"text-base leading-relaxed my-2\">Chọn A (Hình 4).</p>",
+   "distractorNotes": {
+    "B": "Chưa so sánh số đường sức xuyên qua khung giữa các hình: hình 2 có ít đường sức xuyên qua hơn.",
+    "C": "Chưa đếm số đường sức xuyên qua khung ở các hình: hình 1 có từ thông nhỏ hơn hình có nhiều đường sức nhất.",
+    "D": "Bỏ sót việc xét góc giữa đường sức và mặt khung: hình 3 có số đường sức xuyên qua chưa nhiều nhất."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 538,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "tăng thêm một lượng <em>BS</em>.",
+    "tăng thêm một lượng 2<em>BS</em>.",
+    "giảm đi một lượng <em>BS</em>.",
+    "giảm đi một lượng 2<em>BS.</em>"
+   ],
+   "question": "Một khung dây có diện tích <em>S</em> đặt song song với đường sức từ của từ trường đều có độ lớn cảm ứng từ <em>B.</em> Quay khung dây một góc 90$^\\circ$ thì từ thông qua khung dây sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Từ thông qua diện tích $S$ đặt trong từ trường đều: $\\Phi = BS\\cos\\alpha$, với $\\alpha$ là góc giữa vectơ pháp tuyến $\\vec{n}$ của khung và vectơ cảm ứng từ $\\vec{B}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>Trạng thái đầu:</strong> Khung dây song song với đường sức từ, tức mặt phẳng khung chứa các đường sức, nên pháp tuyến $\\vec{n}$ vuông góc với $\\vec{B}$, suy ra $\\alpha_1 = 90^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_1 = BS\\cos 90^\\circ = 0$</p><p class=\"text-base leading-relaxed my-2\"><strong>Trạng thái sau:</strong> Quay khung một góc $90^\\circ$ thì mặt phẳng khung vuông góc với đường sức, pháp tuyến $\\vec{n}$ song song với $\\vec{B}$, suy ra $\\alpha_2 = 0^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_2 = BS\\cos 0^\\circ = BS$</p><p class=\"text-base leading-relaxed my-2\"><strong>Độ biến thiên từ thông:</strong> $\\Delta\\Phi = \\Phi_2 - \\Phi_1 = BS - 0 = BS \\gt  0$</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Từ thông qua khung tăng thêm một lượng $BS$. Chọn đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi từ thông ban đầu là $-BS$ rồi đổi dấu, nên độ biến thiên bị tính gấp đôi.",
+    "C": "Đảo dấu hiệu $\\Phi_2-\\Phi_1$ và nhầm khung song song với đường sức có $\\Phi=BS$.",
+    "D": "Nhầm $\\Phi$ ban đầu là $BS$ và đổi dấu thành $-BS$, nên được độ giảm $2BS$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 544,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
+   "options": [
+    "$-20.10^{-6}\\,\\mathrm{Wb}.$",
+    "$-15.10^{-6}\\,\\mathrm{Wb}.$",
+    "$-25.10^{-6}\\,\\mathrm{Wb}.$",
+    "$-30.10^{-6}\\,\\mathrm{Wb}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông cạnh 5 cm được đặt trong từ trường đều $0,01\\,\\mathrm{T}.$ Đường sức từ vuông góc với mặt khung. Quay khung cho mặt phẳng khung song song với các đừng sức từ. Độ biến thiên từ thông bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung: $\\Phi = BS\\cos\\alpha$, với $\\alpha$ là góc giữa pháp tuyến và $\\vec B$. Độ biến thiên $\\Delta\\Phi = \\Phi_2 - \\Phi_1$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu đường sức vuông góc mặt khung nên pháp tuyến song song $\\vec B$: $\\alpha_1 = 0^\\circ$. Sau khi quay mặt khung song song với đường sức: $\\alpha_2 = 90^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S = 5^2 = 25\\ \\text{cm}^2 = 25\\cdot10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi = BS(\\cos90^\\circ - \\cos0^\\circ) = 0{,}01\\cdot25\\cdot10^{-4}\\cdot(0 - 1) = -25\\cdot10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-20\\cdot10^{-6}$, $-15\\cdot10^{-6}$ và $-30\\cdot10^{-6}$ Wb đều không đúng vì $BS = 0{,}01\\cdot25\\cdot10^{-4} = 25\\cdot10^{-6}$ Wb và $\\Phi$ giảm từ $BS$ xuống 0, nên $|\\Delta\\Phi|$ phải bằng đúng $BS$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tính sai diện tích hoặc độ biến thiên từ thông, cho ra kết quả nhỏ hơn thực tế.",
+    "B": "Tính sai diện tích hoặc độ biến thiên từ thông, cho ra kết quả nhỏ hơn thực tế.",
+    "D": "Tính sai diện tích hoặc độ biến thiên từ thông, cho ra kết quả lớn hơn thực tế."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 545,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 3,
+   "options": [
+    "$3\\sqrt{3}.10^{-4}\\,\\mathrm{Wb}.$",
+    "$3.10^{-4}\\,\\mathrm{Wb}.$",
+    "$3\\sqrt{3}.10^{-5}\\,\\mathrm{Wb}.$",
+    "$3.10^{-5}\\,\\mathrm{Wb}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng diện tích 12 cm$^{2}$ đặt trong từ trường đều cảm ứng từ $5.10^{-2}\\,\\mathrm{T}.$ Mặt phẳng của khung dây hợp với véc tơ cảm ứng từ một góc 30$^\\circ$. Từ thông qua diện tích S bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến của khung. Mặt phẳng khung hợp với $\\vec B$ góc $30^\\circ$ nên pháp tuyến hợp với $\\vec B$ góc $\\alpha=90^\\circ-30^\\circ=60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S=12\\ \\text{cm}^2=12.10^{-4}\\ \\text{m}^2$; $\\Phi=5.10^{-2}\\cdot12.10^{-4}\\cdot\\cos60^\\circ=3.10^{-5}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($3\\sqrt3.10^{-5}$ Wb) là kết quả khi lấy $\\cos30^\\circ$, tức dùng nhầm góc giữa mặt phẳng và $\\vec B$ làm $\\alpha$. A và B không đúng vì lớn gấp $10$ lần các giá trị $3\\sqrt3.10^{-5}$ và $3.10^{-5}$ Wb, ứng với diện tích $12.10^{-3}\\ \\text{m}^2$ (đổi sai $1\\ \\text{cm}^2$), mà $1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng $\\cos 30^\\circ$ thay cho $\\cos 60^\\circ$ và đổi 12 cm² sang m² sai lũy thừa.",
+    "B": "Đổi 12 cm² sang m² sai lũy thừa: nhân $10^{-4}$ rồi lại nhầm thêm một bậc.",
+    "C": "Lẫn góc giữa mặt phẳng khung với góc giữa pháp tuyến: dùng $\\cos 30^\\circ$ thay vì $\\cos 60^\\circ$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 546,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
+   "options": [
+    "$1,5\\sqrt{3}.10^{-7}\\,\\mathrm{Wb}.$",
+    "$1,5.10^{-7}\\,\\mathrm{Wb}.$",
+    "$3.10^{-7}\\,\\mathrm{Wb}.$",
+    "$2.10^{-7}\\,\\mathrm{Wb}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình chữ nhật kích thước 3 cm $\\times$ 4 cm đặt trong từ trường đều có cảm ứng từ $5.10^{-4}\\,\\mathrm{T}.$ Vector cảm ứng từ hợp với pháp tuyến của mặt phẳng khung một góc 60$^\\circ$. Từ thông qua khung dây đó là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông: $\\Phi = BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến; đề cho đúng góc này là $60^\\circ$ nên dùng cos.</p><p class=\"text-base leading-relaxed my-2\">$S = 3\\cdot4 = 12\\ \\text{cm}^2 = 12\\cdot10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = 5\\cdot10^{-4}\\cdot12\\cdot10^{-4}\\cdot\\cos60^\\circ = 6\\cdot10^{-7}\\cdot0{,}5 = 3\\cdot10^{-7}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\cdot10^{-7}$ Wb và $1{,}5\\cdot10^{-7}$ Wb không đúng vì $BS\\cos60^\\circ = 3\\cdot10^{-7}$ Wb; $1{,}5\\sqrt3\\cdot10^{-7} \\approx 2{,}6\\cdot10^{-7}$ Wb cũng không đúng ($BS\\sin60^\\circ$ sẽ là $5{,}2\\cdot10^{-7}$, mà đề cần dùng cos).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Dùng $\\cos 30^\\circ$ hoặc nhầm hệ số, kết quả có $\\sqrt{3}$ không đúng với góc 60° đã cho.",
+    "B": "Tính sai tích $BS\\cos\\alpha$, bị lệch hệ số so với kết quả đúng.",
+    "D": "Tính sai tích $BS\\cos\\alpha$, bị lệch hệ số so với kết quả đúng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 547,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 3,
+   "options": [
+    "$2.10^{-3}\\,\\mathrm{m}.$",
+    "$4.10^{-3}\\,\\mathrm{m}.$",
+    "$6.10^{-3}\\,\\mathrm{m}.$",
+    "$8.10^{-3}\\,\\mathrm{m}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây đặt trong từ trường đều có cảm ứng từ $0,061\\,\\mathrm{T}$ sao cho mặt phẳng khung dây vuông góc với các đường sức từ. Từ thông qua khung dây là $1,2.10^{-5}\\,\\mathrm{Wb}.$ Bán kính vòng dây có giá trị xấp xỉ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung vuông góc với đường sức từ nên pháp tuyến song song với $\\vec B$, $\\cos\\alpha=1$ và $\\Phi=BS=B\\pi R^2$.</p><p class=\"text-base leading-relaxed my-2\">$R^2=\\dfrac{\\Phi}{\\pi B}=\\dfrac{1{,}2.10^{-5}}{\\pi\\cdot0{,}061}\\approx6{,}26.10^{-5}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$R\\approx7{,}9.10^{-3}\\ \\text{m}$, gần nhất $8.10^{-3}\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: kiểm ngược bằng $\\Phi=0{,}061\\,\\pi R^2$. Với $R=6.10^{-3}$ m (C): $\\Phi\\approx6{,}9.10^{-6}$ Wb. Với $R=4.10^{-3}$ m (B): $\\Phi\\approx3{,}1.10^{-6}$ Wb. Cả hai nhỏ hơn nhiều so với $1{,}2.10^{-5}$ Wb (A còn nhỏ hơn nữa).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên lấy căn bậc hai khi giải $R^2$, hoặc tính sai $S=\\pi R^2$ nên bán kính bị lệch.",
+    "B": "Giải ngược từ $\\Phi=BS$ nhưng sai bước chia hoặc lấy căn, nên bán kính bị lệch.",
+    "C": "Giải ngược từ $\\Phi=BS$ nhưng sai bước chia hoặc lấy căn, nên bán kính bị lệch."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 548,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
+   "options": [
+    "$54\\,\\mathrm{Wb}.$",
+    "$5,4\\,\\mathrm{Wb}.$",
+    "$0,54\\,\\mathrm{Wb}.$",
+    "$540\\,\\mathrm{Wb}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng dẹt hình chữ nhật có 500 vòng dây, diện tích mỗi vòng $54\\,\\mathrm{cm}^2.$ Khung dây quay đều quanh một trục đối xứng (thuộc mặt phẳng của khung), trong từ trường đều có vector cảm ứng từ vuông góc với trục quay với độ lớn $0,2\\,\\mathrm{T}.$ Từ thông cực đại qua khung dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông cực đại khi $\\cos\\alpha = 1$ (pháp tuyến song song $\\vec B$): $\\Phi_0 = NBS$; khung quay quanh trục vuông góc $\\vec B$ thì $\\Phi$ dao động giữa $-NBS$ và $NBS$.</p><p class=\"text-base leading-relaxed my-2\">$S = 54\\ \\text{cm}^2 = 54\\cdot10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0 = 500\\cdot0{,}2\\cdot54\\cdot10^{-4} = 0{,}54$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 5,4 Wb, 54 Wb và 540 Wb lớn hơn 10, 100 và 1000 lần đáp số, nghĩa là chúng ứng với việc đổi sai $1\\ \\text{cm}^2$ ra $\\text{m}^2$ (đúng là $10^{-4}$) hoặc nhân sai số vòng dây.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Sai lũy thừa khi đổi 54 cm² sang m²: nhân $10^{-4}$ bị thiếu một bậc.",
+    "B": "Đổi 54 cm² sang m² sai lũy thừa, kết quả lớn hơn đúng 10 lần.",
+    "D": "Đổi 54 cm² sang m² sai lũy thừa, kết quả lớn hơn đúng 1000 lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 549,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "$8\\,\\mathrm{cm}.$",
+    "$4\\,\\mathrm{cm}.$",
+    "$2\\,\\mathrm{cm}.$",
+    "$6\\,\\mathrm{cm}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng hình vuông đặt trong từ trường đều $5.10^{-2}\\,\\mathrm{T},$ mặt phẳng khung dây hợp với đường cảm ứng từ một góc 30$^\\circ$. Độ lớn từ thông qua khung là $4.10^{-5}\\,\\mathrm{Wb}.$ Độ dài cạnh khung dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung hợp với $\\vec B$ góc $30^\\circ$ nên góc giữa pháp tuyến và $\\vec B$ là $60^\\circ$; từ thông $\\Phi=Ba^2\\cos60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$a^2=\\dfrac{\\Phi}{B\\cos60^\\circ}=\\dfrac{4.10^{-5}}{5.10^{-2}\\cdot0{,}5}=1{,}6.10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$a=0{,}04\\ \\text{m}=4\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: kiểm ngược bằng $\\Phi=Ba^2\\cos60^\\circ$. Với $a=2$ cm (C): $\\Phi=1.10^{-5}$ Wb. Với $a=6$ cm (D): $\\Phi=9.10^{-5}$ Wb. Với $a=8$ cm (A): $\\Phi=1{,}6.10^{-4}$ Wb. Không giá trị nào bằng $4.10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng $\\cos 30^\\circ$ thay vì $\\cos 60^\\circ$ và bỏ sót phép lấy căn cho diện tích.",
+    "C": "Dùng $\\cos 30^\\circ$ thay vì $\\cos 60^\\circ$, hoặc sai bước lấy căn ra cạnh.",
+    "D": "Dùng $\\cos 30^\\circ$ thay vì $\\cos 60^\\circ$ và bỏ sót phép lấy căn cho diện tích."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 550,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "0$^\\circ$.",
+    "30$^\\circ$.",
+    "60$^\\circ$.",
+    "90$^\\circ$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một hình vuông cạnh 5 cm, đặt trong từ trường đều có cảm ứng từ $4.10^{-4}\\,\\mathrm{T}.$ Từ thông qua diện tích hình vuông đó bằng $10^{-6}\\,\\mathrm{Wb}.$ Góc hợp giữa vector cảm ứng từ và vector pháp tuyến của hình vuông đó là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến (đúng như đề hỏi).</p><p class=\"text-base leading-relaxed my-2\">$S=(0{,}05)^2=25.10^{-4}\\ \\text{m}^2$; $BS=4.10^{-4}\\cdot25.10^{-4}=10^{-6}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\alpha=\\dfrac{\\Phi}{BS}=\\dfrac{10^{-6}}{10^{-6}}=1$ nên $\\alpha=0^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($90^\\circ$) là góc giữa $\\vec B$ và mặt phẳng nếu coi $\\Phi=BS\\sin\\beta$ với $\\sin\\beta=1$; đề hỏi góc với pháp tuyến nên $\\alpha=0^\\circ$. B và C không đúng vì $\\cos30^\\circ\\approx0{,}87$ và $\\cos60^\\circ=0{,}5$ cho $\\Phi=0{,}87.10^{-6}$ Wb và $0{,}5.10^{-6}$ Wb, khác $10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Không tính đúng $\\cos\\alpha=\\frac{\\Phi}{BS}$ với $S=25\\,\\mathrm{cm}^2$ đã đổi sang m²: $\\cos 30^\\circ$ không bằng 1.",
+    "C": "Không tính đúng $\\cos\\alpha=\\frac{\\Phi}{BS}$ với $S$ đã đổi sang m²: $\\cos 60^\\circ=0,5$ không phải giá trị cần tìm.",
+    "D": "Nhầm $\\cos\\alpha=0$ với $\\cos\\alpha=1$: góc 90° cho từ thông bằng 0, trái với $\\Phi=10^{-6}\\,\\mathrm{Wb}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 551,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "60 mWb.",
+    "120 mWb.",
+    "15 mWb.",
+    "7,5 mWb."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai khung dây tròn có mặt phẳng song song với nhau đặt trong từ trường đều. Khung dây 1 có đường kính $20\\,\\mathrm{cm}$ và từ thông qua nó là 30 mWb. Cuộn dây 2 có đường kính 40 cm từ thông qua nó là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai khung cùng đặt trong từ trường đều, mặt phẳng song song nên $B$ và $\\cos\\alpha$ như nhau; khi đó $\\Phi = BS\\cos\\alpha \\propto S$, với $S = \\dfrac{\\pi d^2}{4} \\propto d^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Phi_2}{\\Phi_1} = \\dfrac{d_2^2}{d_1^2} = \\left(\\dfrac{40}{20}\\right)^2 = 4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Phi_2 = 4\\cdot30 = 120$ mWb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 60 mWb là $2\\cdot30$, tức coi $\\Phi \\propto d$ thay vì $\\propto d^2$; 15 mWb là $30/2$ và 7,5 mWb là $30/4$, tức lấy tỉ số ngược (khung lớn hơn mà từ thông lại nhỏ hơn).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "B": "Nhầm tỉ số đường kính với tỉ số diện tích: từ thông tỉ lệ $d^2$, không phải $d$ nhân thêm lần nữa.",
+    "C": "Đảo tỉ số $\\frac{\\Phi_2}{\\Phi_1}$ và dùng $d$ thay vì $d^2$: từ thông khung lớn hơn lại bị làm nhỏ đi.",
+    "D": "Đảo tỉ số $\\frac{d_1^2}{d_2^2}$: khung đường kính lớn hơn phải có từ thông lớn hơn, không nhỏ hơn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 552,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "$\\sqrt{3}.10^{-5}\\,\\mathrm{Wb}.$",
+    "$10^{-5}\\,\\mathrm{Wb}.$",
+    "$\\sqrt{3}.10^{-4}\\,\\mathrm{Wb}.$",
+    "$10^{-4}\\,\\mathrm{Wb}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây dẫn tròn, phẳng có đường kính 2 cm đặt trong từ trường đều có cảm ứng từ $\\frac{1}{5\\pi}\\,\\mathrm{T}.$ Từ thông qua vòng dây khi vector cảm ứng từ hợp với pháp tuyến của mặt phẳng vòng dây góc 60$^\\circ$ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vòng dây một vòng ($N=1$), góc $60^\\circ$ đã cho là góc giữa $\\vec B$ và pháp tuyến nên dùng thẳng $\\Phi = BS\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Bán kính $r = d/2 = 1\\ \\mathrm{cm} = 10^{-2}\\ \\mathrm{m}$, diện tích $S = \\pi r^2 = \\pi\\cdot10^{-4}\\ \\mathrm{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = BS\\cos60^\\circ = \\dfrac{1}{5\\pi}\\cdot\\pi\\cdot10^{-4}\\cdot 0{,}5 = 10^{-5}\\ \\mathrm{Wb}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>A.</strong> Sai vì $\\sqrt3\\cdot10^{-5}$ Wb là $BS\\sin60^\\circ$ ($BS = 2\\cdot10^{-5}$ Wb, nhân $\\sin60^\\circ=\\sqrt3/2$): nhầm góc với pháp tuyến thành góc với mặt phẳng khung.</p><p class=\"text-base leading-relaxed my-2\"><strong>C.</strong> Không đúng vì $\\sqrt3\\cdot10^{-4}$ Wb lớn gấp 10 lần phương án A và gấp hơn 17 lần kết quả $10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\"><strong>D.</strong> Không đúng vì $10^{-4}$ Wb gấp 10 lần $10^{-5}$ Wb; $BS\\cos60^\\circ$ chỉ bằng $10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng $\\cos 30^\\circ$ thay cho $\\cos 60^\\circ$, đồng thời tính sai lũy thừa mười của diện tích.",
+    "C": "Dùng $\\cos 30^\\circ$ và quên đổi đường kính 2 cm sang bán kính 0,01 m, dẫn tới sai bậc lũy thừa.",
+    "D": "Quên nhân $\\cos 60^\\circ$ và đổi 1 cm sang mét sai bậc lũy thừa."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 553,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "$-60.10^{-6}\\,\\mathrm{Wb}.$",
+    "$-45.10^{-6}\\,\\mathrm{Wb}.$",
+    "$54.10^{-6}\\,\\mathrm{Wb}.$",
+    "$-56.10^{-6}\\,\\mathrm{Wb}.$"
+   ],
+   "question": "Một khung dây hình chữ nhật <em>ABCD</em> gồm 20 vòng cạnh 5 cm và 4 cm. Khung dây đặt trong từ trường đều có cảm ứng từ $3.10^{-3}\\,\\mathrm{T},$ có đường sức vuông góc với mặt phẳng khung làm khung quay góc 60$^\\circ$ quanh cạnh AB, độ biến thiên từ thông qua khung bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $N$ vòng là $\\Phi = NBS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến; khung quay quanh AB làm $\\alpha$ đổi từ $0^\\circ$ sang $60^\\circ$ còn $B$, $S$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$S = 5\\cdot 4 = 20\\ \\mathrm{cm}^2 = 2\\cdot 10^{-3}\\ \\mathrm{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi = NBS(\\cos 60^\\circ - \\cos 0^\\circ) = 20\\cdot 3\\cdot 10^{-3}\\cdot 2\\cdot 10^{-3}\\cdot(0{,}5 - 1) = -6\\cdot 10^{-5}\\ \\mathrm{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\Phi = -60\\cdot 10^{-6}\\ \\mathrm{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dấu dương ở C không hợp lí, vì $\\cos\\alpha$ giảm từ 1 xuống 0,5 nên từ thông giảm, $\\Delta\\Phi\\lt 0$. B và D không đúng vì $NBS = 1{,}2\\cdot 10^{-4}$ Wb nhân hệ số $-0{,}5$ cho đúng $-60\\cdot 10^{-6}$ Wb, không ra $-45\\cdot 10^{-6}$ hay $-56\\cdot 10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm công thức biến thiên: tính sai hiệu $\\cos\\alpha_2-\\cos\\alpha_1$, không ra đúng giá trị tuyệt đối cần có.",
+    "C": "Đổi dấu hiệu $\\cos\\alpha_2-\\cos\\alpha_1$ thành dương và tính sai độ lớn; từ thông giảm nên $\\Delta\\Phi\\lt 0$.",
+    "D": "Bỏ sót hoặc làm tròn sai một bước: phải nhân đủ $N$, $B$, $S$ rồi nhân hiệu $\\cos$, không xấp xỉ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 554,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
+   "options": [
+    "1 cm.",
+    "10 cm.",
+    "1 m.",
+    "10 m."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình chữ nhật có chiều dài 25 cm được đặt vuông góc với các đường sức từ của một từ trường đều có cảm ứng từ $4.10^{-3}\\,\\mathrm{T}.$ Từ thông xuyên qua khung dây là $10^{-4}\\,\\mathrm{Wb},$ chiều rộng của khung dây nói trên là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung vuông góc với đường sức từ nên $\\cos\\alpha=1$ và $\\Phi=BS=B\\cdot a\\cdot b$ ($a=0{,}25$ m là chiều dài, $b$ là chiều rộng).</p><p class=\"text-base leading-relaxed my-2\">$b=\\dfrac{\\Phi}{Ba}=\\dfrac{10^{-4}}{4.10^{-3}\\cdot0{,}25}=0{,}1\\ \\text{m}=10\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: kiểm ngược bằng $\\Phi=B\\cdot0{,}25\\cdot b$. Với $b=1$ cm (A): $\\Phi=10^{-5}$ Wb. Với $b=1$ m (C): $\\Phi=10^{-3}$ Wb. Với $b=10$ m (D): $\\Phi=10^{-2}$ Wb. Chỉ $b=10$ cm cho đúng $10^{-4}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "B": "Phương án này đúng đơn vị nhưng nhầm: $b=\\frac{\\Phi}{B\\cdot 0{,}25}$ cho 0,01 m, không phải 0,1 m.",
+    "C": "Sai bậc lũy thừa khi chia $\\frac{10^{-4}}{4.10^{-3}\\cdot 0{,}25}$, ra 1 m thay vì 0,01 m.",
+    "D": "Sai bậc lũy thừa nặng khi chia, và không kiểm tra độ hợp lý của chiều rộng so với chiều dài 25 cm."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 555,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "30$^\\circ$.",
+    "45$^\\circ$.",
+    "60$^\\circ$.",
+    "0$^\\circ$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một hình vuông cạnh 5 cm đặt trong từ trường đều có cảm ứng từ $8.10^{-4}\\,\\mathrm{T}.$ Từ thông qua hình vuông đó bằng $10^{-6}\\,\\mathrm{Wb}.$ Góc hợp bởi vector cảm ứng từ với mặt phẳng hình vuông đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đề hỏi góc $\\beta$ giữa $\\vec B$ và mặt phẳng hình vuông, nên pháp tuyến hợp với $\\vec B$ góc $90^\\circ-\\beta$ và $\\Phi=BS\\cos(90^\\circ-\\beta)=BS\\sin\\beta$.</p><p class=\"text-base leading-relaxed my-2\">$S=25.10^{-4}\\ \\text{m}^2$; $BS=8.10^{-4}\\cdot25.10^{-4}=2.10^{-6}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">$\\sin\\beta=\\dfrac{\\Phi}{BS}=\\dfrac{10^{-6}}{2.10^{-6}}=0{,}5$ nên $\\beta=30^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($60^\\circ$) là góc giữa $\\vec B$ và pháp tuyến ($\\cos\\alpha=0{,}5$), nhầm với góc so với mặt phẳng. B không đúng vì $\\sin45^\\circ\\approx0{,}71$ cho $\\Phi\\approx1{,}41.10^{-6}$ Wb. D không đúng vì $\\beta=0^\\circ$ (đường sức song song mặt phẳng) cho $\\Phi=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Giải $\\cos$ sai: không ra được góc 45° từ tỉ số $\\frac{\\Phi}{BS}$; lẫn góc với pháp tuyến và góc với mặt phẳng.",
+    "C": "Lẫn góc với pháp tuyến và góc với mặt phẳng: lấy $\\alpha$ làm góc với mặt phẳng, bỏ bước $90^\\circ-\\beta$.",
+    "D": "Cho rằng $\\Phi$ cực đại khi $\\beta=0^\\circ$: nhầm, vì khi đó vector $B$ nằm trong mặt phẳng, từ thông bằng 0."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 556,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 3,
+   "options": [
+    "$3.10^{-2}\\,\\mathrm{T}.$",
+    "$4.10^{-2}\\,\\mathrm{T}.$",
+    "$5.10^{-2}\\,\\mathrm{T}.$",
+    "$6.10^{-2}\\,\\mathrm{T}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng có diện tích 10 cm$^{2}$ đặt trong từ trường đều, mặt phẳng khung dây hợp với đường cảm ứng từ một góc 30$^\\circ$. Độ lớn từ thông qua khung là $3.10^{-5}\\,\\mathrm{Wb}.$ Cảm ứng từ có giá trị là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức $\\Phi = BS\\cos\\alpha$ có $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến, nên phải đổi từ góc giữa mặt phẳng khung và đường sức.</p><p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung hợp với $\\vec B$ góc $30^\\circ$ nên pháp tuyến hợp với $\\vec B$ góc $\\alpha = 90^\\circ-30^\\circ = 60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S = 10\\ \\mathrm{cm}^2 = 10^{-3}\\ \\mathrm{m}^2$, do đó $B = \\dfrac{\\Phi}{S\\cos 60^\\circ} = \\dfrac{3\\cdot10^{-5}}{10^{-3}\\cdot 0{,}5} = 6\\cdot10^{-2}\\ \\mathrm{T}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>A.</strong> Sai vì $3\\cdot10^{-2}$ T là $\\Phi/S$, bỏ mất thừa số $\\cos\\alpha = 0{,}5$ (hoặc coi mặt phẳng khung vuông góc với $\\vec B$).</p><p class=\"text-base leading-relaxed my-2\"><strong>B.</strong> Không đúng vì với $B = 4\\cdot10^{-2}$ T thì $\\Phi = 4\\cdot10^{-2}\\cdot10^{-3}\\cdot0{,}5 = 2\\cdot10^{-5}$ Wb, không bằng $3\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\"><strong>C.</strong> Không đúng vì với $B = 5\\cdot10^{-2}$ T thì $\\Phi = 2{,}5\\cdot10^{-5}$ Wb, không bằng $3\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng $\\cos 30^\\circ$ trực tiếp, quên góc với pháp tuyến là $60^\\circ$, rồi tính sai cả đơn vị.",
+    "B": "Nhầm góc mặt phẳng với pháp tuyến: dùng $\\cos 30^\\circ$ thay $\\cos 60^\\circ$ và làm tròn sai.",
+    "C": "Tính sai khi đổi 10 cm² sang m² hoặc lấy $\\cos$ sai, không dùng đúng $\\cos 60^\\circ=0,5$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 574,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "$\\frac{S^2|\\Delta B|^2}{R\\Delta t}.$",
+    "$RS^2\\frac{(\\Delta B)^2}{\\Delta t}.$",
+    "$RS\\frac{\\Delta B}{\\Delta t}.$",
+    "$S^2\\left(\\frac{\\Delta B}{\\Delta t}\\right)^2.$"
+   ],
+   "question": "Một khung dây có điện trở <em>R</em> diện tích <em>S,</em> đặt trong từ trường đều có đường cảm ứng từ vuông góc mặt phẳng khung, cảm ứng từ có độ lớn <em>B</em> biến đổi đều một lượng là $\\Delta B$ trong thời gian $\\Delta t.$ Công thức được dùng để tính nhiệt lượng toả ra trong khung dây trong thời gian $\\Delta t$ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$$|e_c| = \\left|-\\frac{\\Delta\\Phi}{\\Delta t}\\right| = \\left|\\frac{\\Delta B}{\\Delta t}\\right|.S.\\cos 0^\\circ$$ $$Q = \\frac{|e_c|^2}{R}.\\Delta t = \\frac{S^2}{R}\\frac{|\\Delta B|^2}{\\Delta t}.$$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm $Q=\\frac{e^2}{R}\\Delta t$: nhân với $R$ thay vì chia, và sai lũy thừa của $\\Delta t$.",
+    "C": "Dùng $e$ bậc nhất rồi nhân $R$: lẫn công thức nhiệt lượng với định luật Ôm.",
+    "D": "Bỏ sót $R$ và $\\Delta t$: lấy $e^2$ làm nhiệt lượng, thiếu bước $Q=\\frac{e^2}{R}\\Delta t$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 575,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "1 T/s.",
+    "0,5 T/s.",
+    "2 T/s.",
+    "4 T/s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có 200 vòng điện trở 3 Ω, diện tích mỗi vòng là 30 cm$^{2}$ đặt cố định trong từ trường đều, véc tơ cảm ứng từ vuông góc với mặt phẳng tiết diện cuộn dây. Để cường độ dòng điện trong mạch là $0,2 A$ thì tốc độ biến thiên cảm ứng từ qua mạch là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện trong cuộn là dòng cảm ứng: $i=\\dfrac{|e|}{R}$ với $|e|=NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$ ($\\vec B$ vuông góc tiết diện nên $\\cos0^\\circ=1$).</p><p class=\"text-base leading-relaxed my-2\">$|e|=iR=0{,}2\\cdot3=0{,}6\\ \\text{V}$; $S=30\\ \\text{cm}^2=3.10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|=\\dfrac{|e|}{NS}=\\dfrac{0{,}6}{200\\cdot3.10^{-3}}=1\\ \\text{T/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: kiểm ngược bằng $i=\\dfrac{NS}{R}\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|=0{,}2\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$. Với $0{,}5$ T/s (B) thì $i=0{,}1$ A; với $2$ T/s (C) thì $i=0{,}4$ A; với $4$ T/s (D) thì $i=0{,}8$ A. Cả ba đều khác $0{,}2$ A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ sót đổi 30 cm² sang m² đúng: chia thừa hệ số 2 khi rút $\\left|\\frac{\\Delta B}{\\Delta t}\\right|$.",
+    "C": "Nhân thừa hệ số 2 khi rút $\\left|\\frac{\\Delta B}{\\Delta t}\\right|$ từ $i=\\frac{NS}{R}\\left|\\frac{\\Delta B}{\\Delta t}\\right|$.",
+    "D": "Quên chia điện trở hoặc nhân sai: lệch hệ số 4 so với tính đúng suất điện động."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 579,
+  "chu_de": "Từ thông qua khung dây",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
+   "options": [
+    "$1,96.10^{-7} C.$",
+    "$2,45.10^{-7} C.$",
+    "$3,18.10^{-8} C.$",
+    "$1,6.10^{-8} C.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một xôlênôit đường kính 5 cm và gồm 1000 vòng/dây bằng đồng. Xolênôit được đặt trong một từ trường đều có vectơ cảm ứng từ nằm dọc theo trục của xôlênôit, cảm ứng từ biến thiên đều với tốc độ $\\frac{\\Delta B}{\\Delta t} = 10^{-2} T/s.$ Nếu mắc vào hai đầu xôlênôit một tụ điện có điện dung $10\\ \\muF$ thì điện tích trên tụ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng trong ống dây $N$ vòng: $|e|=NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$ ($\\vec B$ dọc trục nên $\\cos0^\\circ=1$); tụ mắc vào hai đầu ống dây được tích điện tới hiệu điện thế $|e|$ nên $q=C|e|$.</p><p class=\"text-base leading-relaxed my-2\">$S=\\pi\\left(\\dfrac{d}{2}\\right)^2=\\pi\\cdot(0{,}025)^2\\approx1{,}96.10^{-3}\\ \\text{m}^2$; $|e|=1000\\cdot10^{-2}\\cdot1{,}96.10^{-3}\\approx0{,}0196\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$q=C|e|=10.10^{-6}\\cdot0{,}0196\\approx1{,}96.10^{-7}\\ \\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các giá trị $2{,}45.10^{-7}$, $3{,}18.10^{-8}$ và $1{,}6.10^{-8}$ C không đúng vì không khớp với $q=1{,}96.10^{-7}$ C tính từ $S=\\pi r^2$ với $r=2{,}5$ cm. Ví dụ nếu lấy nhầm $r=5$ cm (đường kính) thì $q\\approx7{,}85.10^{-7}$ C, cũng không trùng phương án nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Dùng sai diện tích: lấy $S$ theo đường kính $5$ cm nhưng nhầm công thức, thay $d^2/4$ bằng cách khác.",
+    "C": "Bỏ sót hệ số $N$ hoặc đổi sai cm sang m, làm $e_c$ lệch nhiều bậc.",
+    "D": "Nhầm công thức tụ: dùng $q=C\\,e$ nhưng sai $S$ hoặc đổi $\\mu F$ sai bậc."
+   },
+   "difficultySource": null
+  }
+ }
+]

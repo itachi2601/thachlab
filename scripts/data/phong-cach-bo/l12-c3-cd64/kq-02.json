@@ -1,0 +1,63 @@
+[
+ {
+  "id": 1550689,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bối cảnh SGK và 4 ý đúng/sai dứt khoát (2 đúng, 2 sai) đạt; lời giải một đoạn chữ trơn, chưa tách từng ý a) b) c) d) thành thẻ <p> như QUY-TAC-LOI-GIAI mục 7.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Mô hình khí lí tưởng coi kích thước phân tử rất nhỏ so với khoảng cách giữa chúng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Mô hình bỏ qua lực tương tác giữa các phân tử khi chưa va chạm, chứ không phải tính đến.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Không có lực tương tác giữa hai va chạm nên phân tử chuyển động thẳng đều.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Va chạm của phân tử với thành bình là hoàn toàn đàn hồi, phân tử bật ngược với tốc độ cũ nên không mất động năng.</p>"
+  }
+ },
+ {
+  "id": 1550690,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý a và b cùng kiểm một khái niệm (động lượng đổi chiều, $\\Delta p=0$ hay $2mv$), 3 ý đúng + 1 ý sai; lời giải chưa tách theo từng ý.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Vì tốc độ không đổi nên độ biến thiên động lượng của phân tử bằng 0.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian giữa hai lần phân tử đập vào cùng một thành là $\\dfrac{l}{v}$.",
+     "answer": false
+    },
+    {
+     "text": "Lực trung bình do phân tử này tác dụng lên thành là $F=\\dfrac{mv^2}{l}$.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất do một phân tử này gây ra lên thành là $p_m=\\dfrac{m}{V}v^2$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tốc độ không đổi nhưng vectơ động lượng đổi từ $+mv$ sang $-mv$, nên $|\\Delta p|=2mv$ chứ không bằng $0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Phân tử đi sang thành đối diện rồi quay lại, quãng đường $2l$ với tốc độ $v$ nên thời gian là $\\dfrac{2l}{v}$ chứ không phải $\\dfrac{l}{v}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $F=\\dfrac{|\\Delta p|}{\\Delta t}=\\dfrac{2mv}{2l/v}=\\dfrac{mv^2}{l}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p_m=\\dfrac{F}{S}=\\dfrac{mv^2/l}{l^2}=\\dfrac{mv^2}{l^3}=\\dfrac{m}{V}v^2$.</p>",
+   "distractorNotes": {
+    "0": "Lẫn tốc độ với động lượng: vectơ động lượng đổi chiều nên biến thiên có độ lớn $2mv$.",
+    "1": "Quên rằng phân tử phải đi và về: quãng đường giữa hai lần va chạm là $2l$."
+   }
+  }
+ },
+ {
+  "id": 1552214,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng y hệt 1550689 (cùng bối cảnh, cùng bốn ý, chỉ đổi thứ tự); giữ câu 1550689."
+ },
+ {
+  "id": 1552215,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng y hệt 1550690 (cùng bối cảnh, bốn ý gốc, chỉ đổi thứ tự); giữ câu 1550690."
+ }
+]

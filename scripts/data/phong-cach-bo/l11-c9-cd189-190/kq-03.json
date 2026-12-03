@@ -1,0 +1,166 @@
+[
+ {
+  "id": 1551236,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bốn ý đèn sợi đốt đúng/sai dứt khoát nhưng lời giải viết gộp một đoạn, chưa tách từng ý a)–d) Đúng/Sai theo QUY-TAC-LOI-GIAI mục 7.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bảng đo cho $U/I$ tăng dần nên các điểm $(U, I)$ không nằm trên một đường thẳng qua gốc; đường đặc trưng vôn – ampe của đèn là đường cong.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Dòng điện tăng làm dây tóc nóng lên; điện trở kim loại tăng theo nhiệt độ nên $U/I$ tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $R = U/I$ chỉ là cách tính điện trở; nguyên nhân điện trở đèn tăng là nhiệt độ dây tóc tăng, chứ không phải do $U$ tăng (điện trở 10 Ω ở nhiệt độ không đổi thì $U$ tăng mà $R$ vẫn không đổi).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I$ tỉ lệ thuận với $U$ chỉ khi $R$ không đổi; điện trở dây tóc tăng nên $I$ tăng chậm hơn $U$.</p>"
+  }
+ },
+ {
+  "id": 1551237,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý b) \"dòng lúc vừa bật bằng dòng lúc sáng\" là phủ định trực tiếp của ý c) nên hai ý thực chất là một; thay bằng ý công suất toả nhiệt $P = U^2/R$ (hiểu lầm \"đèn chưa sáng nên công suất nhỏ\").",
+  "moi": {
+   "statements": [
+    {
+     "text": "Lúc vừa bật, dây tóc còn nguội nên điện trở nhỏ hơn lúc đèn sáng.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện qua dây tóc lúc vừa bật lớn hơn nhiều so với lúc sáng ổn định.",
+     "answer": true
+    },
+    {
+     "text": "Công suất toả nhiệt trên dây tóc lúc vừa bật nhỏ hơn lúc đèn sáng ổn định.",
+     "answer": false
+    },
+    {
+     "text": "Dây tóc nóng sáng có ít electron tự do hơn hẳn nên điện trở lớn hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Điện trở kim loại tăng theo nhiệt độ; dây tóc nguội có điện trở nhỏ hơn nhiều so với lúc nóng sáng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cùng hiệu điện thế $U$, cường độ $I = \\dfrac{U}{R}$; lúc vừa bật $R$ nhỏ nên $I$ lớn hơn nhiều.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công suất toả nhiệt $P = \\dfrac{U^2}{R}$ với $U$ không đổi; lúc vừa bật $R$ nhỏ nên $P$ lớn hơn, chứ không nhỏ hơn. Đây là lí do dây tóc dễ đứt lúc bật.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số electron tự do trong kim loại hầu như không đổi theo nhiệt độ; điện trở tăng vì các ion dao động mạnh hơn, electron va chạm nhiều hơn.</p>",
+   "distractorNotes": {
+    "0": "Kim loại nguội thì ion dao động ít, cản trở ít, nên điện trở nhỏ hơn lúc nóng sáng.",
+    "1": "Cùng $U$, $I$ tỉ lệ nghịch với $R$; $R$ lúc nguội nhỏ hơn nhiều nên dòng lúc bật lớn hơn nhiều.",
+    "2": "Nhầm \"đèn chưa sáng thì công suất nhỏ\"; với $U$ không đổi, $P = U^2/R$ lớn khi $R$ nhỏ.",
+    "3": "Số electron tự do hầu như không đổi theo nhiệt độ; cái tăng là mức va chạm."
+   }
+  }
+ },
+ {
+  "id": 1551238,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý b) \"mọi vật dẫn nóng lên đều tăng điện trở, kể cả NTC\" phủ định thẳng ý a) nên lộ đáp án; ý c) về PTC làm cầu chì tự phục hồi lệch bối cảnh NTC trong cốc nước, vượt yêu cầu cần đạt.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi nước nóng lên, điện trở của NTC giảm.",
+     "answer": true
+    },
+    {
+     "text": "NTC dùng được làm cảm biến nhiệt độ vì điện trở của nó thay đổi rõ rệt theo nhiệt độ.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở NTC theo nhiệt độ tuân theo $R = R_0[1 + \\alpha(t - t_0)]$ với $\\alpha \\gt 0$.",
+     "answer": false
+    },
+    {
+     "text": "Mắc NTC nối tiếp với pin và ampe kế; khi nước nóng lên, số chỉ ampe kế giảm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. NTC là điện trở nhiệt có hệ số nhiệt điện trở âm: nhiệt độ tăng thì điện trở giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điện trở NTC thay đổi rõ rệt theo nhiệt độ nên đo điện trở suy ra được nhiệt độ; vì vậy NTC được dùng làm cảm biến nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công thức bậc nhất với $\\alpha \\gt 0$ áp dụng cho kim loại (điện trở tăng khi nóng); NTC có điện trở giảm khi nóng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nước nóng lên thì điện trở NTC giảm, điện trở toàn mạch giảm nên cường độ dòng điện tăng: số chỉ ampe kế tăng, chứ không giảm.</p>",
+   "distractorNotes": {
+    "0": "NTC là điện trở nhiệt hệ số âm, nên nóng thì điện trở giảm đúng định nghĩa.",
+    "1": "Điện trở đổi rõ theo nhiệt độ nên đo điện trở suy ra nhiệt độ; đó là nguyên tắc cảm biến.",
+    "2": "Công thức bậc nhất với $\\alpha \\gt 0$ là của kim loại; NTC có điện trở giảm khi nóng.",
+    "3": "Quen quy luật kim loại \"nóng thì dòng giảm\"; NTC nóng thì $R$ giảm nên $I$ tăng."
+   }
+  }
+ },
+ {
+  "id": 1551240,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bốn ý về công thức $R = R_0[1 + \\alpha(t - t_0)]$ đúng/sai dứt khoát nhưng lời giải chỉ nói ý c), d) và viết gộp, chưa tách từng ý a)–d).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thay $t = t_0$ vào công thức được $R = R_0$: $R_0$ là điện trở của dây tóc ở nhiệt độ mốc $t_0$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phá ngoặc: $R = R_0 + R_0\\alpha(t - t_0)$ nên $R - R_0 = R_0\\alpha(t - t_0)$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Độ chênh nhiệt độ theo kelvin bằng độ chênh theo độ C ($\\Delta T = \\Delta t$), không cộng thêm 273 vào hiệu số.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Biến đổi đúng là $t = t_0 + \\dfrac{R - R_0}{R_0\\alpha}$, chứ không phải $t_0 + \\dfrac{R - R_0}{\\alpha}$ (thiếu chia cho $R_0$).</p>"
+  }
+ },
+ {
+  "id": 1552860,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 1551236 (cùng đề đèn 6 V – 3 W, cùng 4 ý, chỉ đảo thứ tự); giữ lại 1551236."
+ },
+ {
+  "id": 1552861,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551237 (cùng đề đèn đứt lúc bật, cùng 4 ý, chỉ đảo thứ tự); giữ lại 1551237."
+ },
+ {
+  "id": 1552862,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551238 (cùng đề NTC trong cốc nước, cùng 4 ý, chỉ đảo thứ tự); giữ lại 1551238."
+ },
+ {
+  "id": 1552864,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551240 (cùng công thức dây tóc vonfram, cùng 4 ý, chỉ đảo thứ tự); giữ lại 1551240."
+ },
+ {
+  "id": 1556221,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm (đặc trưng vôn – ampe điện trở thuần), bốn phương án cùng cấu trúc \"đường… \", nhiễu đường cong là hiểu lầm với đèn/điện trở nhiệt."
+ },
+ {
+  "id": 1556222,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính $U/I = 0{,}5$ kΩ đúng; nhiễu B là lỗi lấy $I/U$, C và D là kết luận sai về loại linh kiện; đáp án đúng không phải phương án dài nhất."
+ },
+ {
+  "id": 1556223,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Đáp án đúng B dài, chi tiết nhất trong khi A, D ngắn (\"đường nằm ngang.\"); cân lại chữ A, D cùng cấu trúc \"đường…, đặc điểm\", nghĩa giữ nguyên.",
+  "moi": {
+   "options": [
+    "đường thẳng đi qua gốc, độ dốc không đổi.",
+    "đường cong đi qua gốc, càng về sau càng dốc lên.",
+    "đường cong đi qua gốc, càng về sau càng thoải.",
+    "đường thẳng nằm ngang, $I$ không đổi theo $U$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">NTC nóng lên thì điện trở giảm; $I=\\dfrac{U}{R}$ với $R$ giảm dần nên $I$ tăng nhanh hơn tỉ lệ thuận.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị cong, độ dốc tăng dần khi $U$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai A vì $R$ không đổi mới cho đường thẳng qua gốc; C là dạng của linh kiện có điện trở tăng khi nóng (đèn sợi đốt); D sai vì $I$ tăng khi $U$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1556224,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh bảng đo hai linh kiện, 2 đúng + 2 sai, ý tính $U/I$ của X và Y đi từ nhận biết đến vận dụng; lời giải tách từng ý đúng quy tắc."
+ }
+]
