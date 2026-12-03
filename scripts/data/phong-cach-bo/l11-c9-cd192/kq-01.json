@@ -1,0 +1,639 @@
+[
+ {
+  "id": 298057,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 13 V và 14 V không ứng với lỗi tính nào; thay bằng $IR=13{,}5$ V và $Ir=1{,}5$ V, giữ 12 V là lỗi $I(R-r)$.",
+  "moi": {
+   "options": [
+    "12 V.",
+    "13,5 V.",
+    "1,5 V.",
+    "15 V."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Ôm cho toàn mạch: $I=\\dfrac{\\xi}{R+r}$, nên $\\xi=I(R+r)$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi=1{,}5\\cdot(9+1)=15$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 13,5 V: đó là $IR=1{,}5\\cdot9$, hiệu điện thế mạch ngoài, còn thiếu độ giảm thế $Ir$ trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 1,5 V: đó là $Ir=1{,}5\\cdot1$, chỉ là độ giảm thế bên trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 12 V: lấy $I(R-r)=1{,}5\\cdot8$, trừ điện trở trong thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Trừ điện trở trong: $I(R-r)=12$ V; điện trở toàn mạch là $R+r$.",
+    "B": "Lấy $IR=13{,}5$ V là hiệu điện thế mạch ngoài, quên độ giảm thế $Ir$.",
+    "C": "Lấy $Ir=1{,}5$ V là độ giảm thế trong nguồn, quên phần mạch ngoài."
+   }
+  }
+ },
+ {
+  "id": 298261,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 1 Ω, 2 Ω, 3 Ω không ứng lỗi tính nào, thiếu nhiễu kinh điển $\\xi/I=6\\ \\Omega$ (quên trừ $r$); '$\\xi$ = 3 V' viết lệch ngoài công thức.",
+  "moi": {
+   "question": "<p>Cho mạch điện gồm nguồn có suất điện động $\\xi=3$ V, điện trở trong $r=1\\ \\Omega$ nối với điện trở $R$ và một ampe kế lí tưởng mắc nối tiếp, bỏ qua điện trở dây nối. Ampe kế chỉ 0,5 A. Giá trị của điện trở $R$ là</p>",
+   "options": [
+    "6 Ω.",
+    "0,5 Ω.",
+    "5 Ω.",
+    "7 Ω."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế lí tưởng không có điện trở nên dòng trong mạch là 0,5 A; áp dụng định luật Ôm cho toàn mạch $\\xi=I(R+r)$.</p><p class=\"text-base leading-relaxed my-2\">$R=\\dfrac{\\xi}{I}-r=\\dfrac{3}{0{,}5}-1=5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 6 Ω: $\\dfrac{\\xi}{I}=6\\ \\Omega$ là điện trở toàn mạch, chưa trừ điện trở trong $r$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 7 Ω: cộng thêm $r$ thay vì trừ, $\\dfrac{\\xi}{I}+r=6+1=7\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,5 Ω: nhân thay vì chia, $\\xi I-r=1{,}5-1=0{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy $\\dfrac{\\xi}{I}=6\\ \\Omega$ là điện trở toàn mạch, quên trừ điện trở trong $r$.",
+    "B": "Nhân $\\xi$ với $I$ thay vì chia: $\\xi I-r=0{,}5\\ \\Omega$.",
+    "D": "Cộng thêm $r$ thay vì trừ: $\\dfrac{\\xi}{I}+r=7\\ \\Omega$."
+   }
+  }
+ },
+ {
+  "id": 298329,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 15 V không ứng lỗi nào; thay bằng 10 V (lấy $U-Ir$, trừ thay vì cộng độ giảm thế trong), giữ 12 V và 13 V.",
+  "moi": {
+   "options": [
+    "14 V.",
+    "12 V.",
+    "13 V.",
+    "10 V."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế 12 V giữa hai cực nguồn là hiệu điện thế mạch ngoài, nên tính dòng điện qua $R$ rồi dùng $\\xi=U+Ir$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{U}{R}=\\dfrac{12}{6}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$\\xi=U+Ir=12+2\\cdot1=14$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 12 V: lẫn hiệu điện thế hai cực với suất điện động, bỏ độ giảm thế $Ir=2$ V trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 13 V: lấy $U+r=12+1$, quên nhân $r$ với cường độ dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 10 V: lấy $U-Ir=12-2$, trừ độ giảm thế trong nguồn thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn hiệu điện thế hai cực $U$ với suất điện động, bỏ qua độ giảm thế $Ir$.",
+    "C": "Lấy $U+r$, quên nhân điện trở trong với cường độ dòng điện.",
+    "D": "Lấy $U-Ir$; suất điện động lớn hơn hiệu điện thế hai cực một lượng $Ir$."
+   }
+  }
+ },
+ {
+  "id": 298465,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề ghi 'vôn kế lí tưởng $R_V=10\\ \\Omega$' tự mâu thuẫn; nhiễu 0,55 V, 0,80 V, 1,00 V không ứng lỗi tính nào; thay bằng $U_1$, quên $r$, coi vôn kế lí tưởng.",
+  "moi": {
+   "question": "<p>Cho mạch điện gồm nguồn $\\xi=2$ V, $r=1\\ \\Omega$ nối với mạch ngoài gồm $R_1$ nối tiếp với ($R_2$ song song vôn kế có điện trở $R_V$), $R_1=R_2=R_V=10\\ \\Omega$, bỏ qua điện trở dây nối. Số chỉ vôn kế là</p>",
+   "options": [
+    "1,25 V.",
+    "0,67 V.",
+    "0,95 V.",
+    "0,63 V."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vôn kế có điện trở $R_V$ nên mắc song song với $R_2$ như một điện trở; gộp mạch ngoài rồi dùng định luật Ôm cho toàn mạch.</p><p class=\"text-base leading-relaxed my-2\">$R_{2V}=\\dfrac{R_2R_V}{R_2+R_V}=\\dfrac{10\\cdot10}{20}=5\\ \\Omega$; $R_N=R_1+R_{2V}=15\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{\\xi}{R_N+r}=\\dfrac{2}{15+1}=0{,}125$ A.</p><p class=\"text-base leading-relaxed my-2\">$U_V=IR_{2V}=0{,}125\\cdot5\\approx0{,}63$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 1,25 V: đó là $IR_1=0{,}125\\cdot10$, hiệu điện thế trên $R_1$ chứ không phải trên vôn kế.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,67 V: quên điện trở trong, $I=\\dfrac{2}{15}$ A nên $U_V=\\dfrac{2}{15}\\cdot5\\approx0{,}67$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,95 V: coi vôn kế không có dòng đi qua nên $R_N=20\\ \\Omega$, $U_V=\\dfrac{2}{21}\\cdot10\\approx0{,}95$ V; ở đây $R_V=10\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy hiệu điện thế trên $R_1$: $IR_1=1{,}25$ V, không phải trên đoạn có vôn kế.",
+    "B": "Quên điện trở trong $r$ khi tính dòng mạch chính.",
+    "C": "Coi vôn kế lí tưởng, bỏ qua $R_V=10\\ \\Omega$ song song với $R_2$."
+   }
+  }
+ },
+ {
+  "id": 298533,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Theo chữ đề A, B là hai đầu đoạn $R_1$ nt $R_2$ thì $U_{AB}=U_{123}=0{,}2\\cdot1{,}5=0{,}3$ V, không có trong phương án; lời giải lại tính $U_{AN}+U_{NB}=U_2+U_4=1$ V theo hình gốc đã mất — cần thầy xem hình để sửa mô tả."
+ },
+ {
+  "id": 298601,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 1,5 A và 0,5 A không ứng lỗi tính nào; thay bằng 2,0 A (quên $r_b$ khi K đóng) và 0,86 A (nối tắt nhầm $R_1$), giữ 0,6 A.",
+  "moi": {
+   "options": [
+    "2,0 A.",
+    "0,6 A.",
+    "0,86 A.",
+    "1,2 A."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ 4 nguồn nối tiếp: $\\xi_b=4\\cdot3=12$ V, $r_b=4\\cdot1=4\\ \\Omega$. Dùng định luật Ôm cho toàn mạch cho cả hai trạng thái của khoá K.</p><p class=\"text-base leading-relaxed my-2\">K mở: $12=0{,}6\\,(R_1+10+4)$ nên $R_1+14=20$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_1=6\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">K đóng (nối tắt $R_2$): $I=\\dfrac{\\xi_b}{R_1+r_b}=\\dfrac{12}{6+4}=1{,}2$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 2,0 A: quên điện trở trong bộ nguồn khi K đóng, $\\dfrac{12}{6}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,6 A: giữ nguyên số chỉ lúc K mở, trong khi nối tắt $R_2$ làm điện trở toàn mạch giảm từ $20\\ \\Omega$ xuống $10\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,86 A: nối tắt nhầm $R_1$ thay vì $R_2$, $\\dfrac{12}{10+4}\\approx0{,}86$ A.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên điện trở trong $r_b=4\\ \\Omega$ của bộ nguồn khi K đóng.",
+    "B": "Giữ nguyên số chỉ lúc K mở; nối tắt $R_2$ làm điện trở toàn mạch giảm.",
+    "C": "Nối tắt nhầm $R_1$ thay vì $R_2$: $\\dfrac{12}{10+4}\\approx0{,}86$ A."
+   }
+  }
+ },
+ {
+  "id": 298669,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,65 A, 0,75 A, 1,00 A bịa, đều lớn hơn dòng mạch chính nên loại ngay; thay bằng dòng mạch chính, dòng qua $R_2$, kết quả quên $r$.",
+  "moi": {
+   "options": [
+    "0,60 A.",
+    "0,15 A.",
+    "0,47 A.",
+    "0,45 A."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gộp ($R_1$ // $R_2$) rồi nối tiếp $R_3$, dùng định luật Ôm cho toàn mạch, sau đó tính dòng qua nhánh $R_1$.</p><p class=\"text-base leading-relaxed my-2\">$R_{12}=\\dfrac{12\\cdot36}{12+36}=9\\ \\Omega$; $R_N=9+15=24\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{\\xi}{R_N+r}=\\dfrac{15}{24+1}=0{,}6$ A.</p><p class=\"text-base leading-relaxed my-2\">$U_{12}=IR_{12}=0{,}6\\cdot9=5{,}4$ V.</p><p class=\"text-base leading-relaxed my-2\">$I_1=\\dfrac{U_{12}}{R_1}=\\dfrac{5{,}4}{12}=0{,}45$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,60 A: đó là dòng mạch chính, ampe kế chỉ đo dòng qua nhánh $R_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,15 A: đó là dòng qua $R_2$, $\\dfrac{5{,}4}{36}=0{,}15$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,47 A: quên điện trở trong, $I=\\dfrac{15}{24}=0{,}625$ A nên $I_1=\\dfrac{0{,}625\\cdot9}{12}\\approx0{,}47$ A.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy dòng mạch chính 0,6 A làm dòng qua nhánh $R_1$.",
+    "B": "Chia $U_{12}$ cho $R_2$, ra dòng qua nhánh $R_2$ thay vì $R_1$.",
+    "C": "Quên điện trở trong $r$ khi tính dòng mạch chính."
+   }
+  }
+ },
+ {
+  "id": 298941,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh mạch hỗn hợp, 2 đúng 2 sai; ý b sai do quên $r$ (1,5 A), ý c sai do dùng dòng 1,5 A, xếp từ điện trở đến dòng nhánh."
+ },
+ {
+  "id": 299077,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Mạch cầu không cân bằng, 4 ý đi từ $R_N$, $I$ đến $U_{MN}$ và hệ quả chập M–N; 2 đúng 2 sai, đáp án tính lại khớp."
+ },
+ {
+  "id": 299213,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "'pin 11 V' chưa nói rõ là suất điện động; câu hỏi gắn '(Ω)' cuối câu thay vì hỏi rõ đơn vị và cách làm tròn.",
+  "moi": {
+   "question": "<p>Một nguồn điện có suất điện động 11 V được mắc với điện trở mạch ngoài 3 Ω thành mạch kín. Cường độ dòng điện trong mạch là 2 A. Điện trở trong của nguồn bằng bao nhiêu Ω (làm tròn kết quả đến chữ số hàng phần mười)?</p>"
+  }
+ },
+ {
+  "id": 299349,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Câu hỏi 'Tính … (A)' ghi đơn vị trong ngoặc; đổi thành câu hỏi rõ đơn vị như đề Bộ.",
+  "moi": {
+   "question": "<p>Cho mạch điện gồm hai nguồn giống nhau ghép song song, mỗi nguồn $\\xi=26$ V, $r=4$ Ω, mạch ngoài gồm $R_1=5$ Ω nối tiếp $R_2=6$ Ω. Cường độ dòng điện chạy trong mạch chính bằng bao nhiêu A?</p>"
+  }
+ },
+ {
+  "id": 299893,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Câu 'Khi đó suất điện động là 12 V' đặt sai chỗ; nhiễu 2,5 A và 25 A bịa, thay bằng 2,7 A (quên $r$) và 3,0 A (lấy $R-r$).",
+  "moi": {
+   "question": "<p>Một nguồn điện có suất điện động 12 V và điện trở trong 0,5 Ω được mắc với điện trở 4,5 Ω thành mạch kín. Cường độ dòng điện trong mạch là</p>",
+   "options": [
+    "2,4 A.",
+    "24 A.",
+    "2,7 A.",
+    "3,0 A."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật Ôm cho toàn mạch: $I=\\dfrac{\\xi}{R+r}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{12}{4{,}5+0{,}5}=2{,}4$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 24 A: $\\dfrac{12}{0{,}5}$, chỉ chia cho điện trở trong, quên điện trở ngoài $R$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 2,7 A: $\\dfrac{12}{4{,}5}\\approx2{,}7$ A, quên điện trở trong $r$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 3,0 A: $\\dfrac{12}{4{,}5-0{,}5}=3$ A, trừ điện trở trong thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chỉ chia cho điện trở trong $r$, bỏ điện trở ngoài $R$.",
+    "C": "Quên điện trở trong: $\\dfrac{12}{4{,}5}\\approx2{,}7$ A.",
+    "D": "Trừ điện trở trong thay vì cộng: $\\dfrac{12}{4{,}5-0{,}5}=3$ A."
+   }
+  }
+ },
+ {
+  "id": 300029,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu $2I$ và $2{,}5I$ không ứng lỗi nào; thay bằng $0{,}5I$ (quên tăng suất điện động) và $4{,}5I$ (lấy $r_b=r/3$ như ghép song song).",
+  "moi": {
+   "options": [
+    "bằng $3I$.",
+    "bằng $0{,}5I$.",
+    "bằng $1{,}5I$.",
+    "bằng $4{,}5I$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở ngoài $R=r$ giữ nguyên; viết định luật Ôm cho toàn mạch ở hai trường hợp rồi lập tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $I=\\dfrac{\\xi}{R+r}=\\dfrac{\\xi}{2r}$.</p><p class=\"text-base leading-relaxed my-2\">Ghép 3 nguồn nối tiếp: $\\xi_b=3\\xi$, $r_b=3r$ nên $I'=\\dfrac{3\\xi}{r+3r}=\\dfrac{3\\xi}{4r}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{I'}{I}=\\dfrac{3\\xi/(4r)}{\\xi/(2r)}=1{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $3I$: nhân suất điện động lên 3 nhưng quên điện trở trong cũng tăng thành $3r$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}5I$: giữ suất điện động $\\xi$ mà điện trở trong tăng $3r$, được $\\dfrac{\\xi}{4r}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $4{,}5I$: lấy $r_b=\\dfrac{r}{3}$ của cách ghép song song, được $\\dfrac{3\\xi}{4r/3}=\\dfrac{9\\xi}{4r}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhân suất điện động lên 3 nhưng quên điện trở trong bộ nguồn cũng tăng thành $3r$.",
+    "B": "Quên suất điện động bộ nguồn nối tiếp tăng thành $3\\xi$.",
+    "D": "Dùng $r_b=r/3$ của cách ghép song song thay cho $r_b=3r$."
+   }
+  }
+ },
+ {
+  "id": 300301,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "'vôn kế lí tưởng $R_V=9\\ \\Omega$' tự mâu thuẫn; nhiễu 2 V (số ampe) và 15 V bịa, thay bằng 27 V ($U_N$) và 13,6 V (coi vôn kế lí tưởng).",
+  "moi": {
+   "question": "<p>Cho mạch điện gồm nguồn $\\xi=28$ V, $r=0{,}5\\ \\Omega$, mạch ngoài gồm $R_1$ nối tiếp ($R_2$ song song vôn kế có điện trở $R_V$), $R_1=R_2=R_V=9\\ \\Omega$, bỏ qua điện trở dây nối. Số chỉ vôn kế là</p>",
+   "options": [
+    "18 V.",
+    "27 V.",
+    "9 V.",
+    "13,6 V."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vôn kế có điện trở $R_V$ nên gộp với $R_2$ thành một đoạn song song; vôn kế đo hiệu điện thế trên đoạn này.</p><p class=\"text-base leading-relaxed my-2\">$R_{2V}=\\dfrac{9\\cdot9}{18}=4{,}5\\ \\Omega$; $R_N=9+4{,}5=13{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{\\xi}{R_N+r}=\\dfrac{28}{13{,}5+0{,}5}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$U_V=IR_{2V}=2\\cdot4{,}5=9$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 18 V: đó là $IR_1=2\\cdot9$, hiệu điện thế trên $R_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 27 V: đó là $U_N=\\xi-Ir=28-1$, hiệu điện thế cả mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 13,6 V: coi vôn kế không có dòng đi qua nên $R_N=18\\ \\Omega$, $U_V=\\dfrac{28}{18{,}5}\\cdot9\\approx13{,}6$ V; ở đây $R_V=9\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy hiệu điện thế trên $R_1$: $IR_1=18$ V.",
+    "B": "Lấy hiệu điện thế cả mạch ngoài $\\xi-Ir=27$ V.",
+    "D": "Coi vôn kế lí tưởng, bỏ qua $R_V=9\\ \\Omega$ song song với $R_2$."
+   }
+  }
+ },
+ {
+  "id": 300505,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 4 V (lấy số ôm của $R_N$) và 6 V ($\\xi-R_N$) là phép tính vô nghĩa đơn vị; thay bằng 2 V ($Ir$) và 7,1 V (coi ba điện trở song song).",
+  "moi": {
+   "options": [
+    "10 V.",
+    "2 V.",
+    "7,1 V.",
+    "8 V."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch ngoài: $R_2$ nối tiếp $R_3$ rồi song song $R_1$, nên hiệu điện thế trên $R_1$ bằng hiệu điện thế mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">$R_{23}=R_2+R_3=20\\ \\Omega$; $R_N=\\dfrac{R_1R_{23}}{R_1+R_{23}}=\\dfrac{5\\cdot20}{25}=4\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{\\xi}{R_N+r}=\\dfrac{10}{4+1}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$U_1=U_N=\\xi-Ir=10-2\\cdot1=8$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 10 V: lấy hiệu điện thế mạch ngoài bằng suất điện động, bỏ qua độ giảm thế $Ir=2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 2 V: đó là độ giảm thế $Ir$ bên trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 7,1 V: coi ba điện trở song song, $R_N=2{,}5\\ \\Omega$, $I=\\dfrac{10}{3{,}5}$ A nên $U\\approx7{,}1$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Bỏ qua điện trở trong: lấy hiệu điện thế mạch ngoài bằng suất điện động.",
+    "B": "Lấy độ giảm thế trong nguồn $Ir=2$ V thay cho hiệu điện thế mạch ngoài.",
+    "C": "Coi cả ba điện trở song song nên $R_N=2{,}5\\ \\Omega$, sai sơ đồ mạch."
+   }
+  }
+ },
+ {
+  "id": 300709,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a chỉ nhắc lại sơ đồ đã cho trong đề; ý d 0,74 A là số bịa; thay a bằng $R_N=23{,}5\\ \\Omega$, d bằng 0,15 A (dòng qua $R_2$); 'hiệu điện thế qua $R_1$' sai thuật ngữ.",
+  "moi": {
+   "question": "<p>Cho mạch điện (bỏ qua điện trở dây nối và ampe kế): $\\xi=12$ V, $r=0{,}5\\ \\Omega$, mạch ngoài gồm ($R_2$ song song $R_3$) nối tiếp $R_1$, $R_1=13\\ \\Omega$, $R_2=35\\ \\Omega$, $R_3=15\\ \\Omega$; ampe kế đo dòng qua $R_3$.</p>",
+   "statements": [
+    {
+     "text": "Điện trở tương đương của mạch ngoài là 23,5 Ω.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ dòng điện chạy trong mạch chính là 0,5 A.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế giữa hai đầu $R_1$ là 5,25 V.",
+     "answer": false
+    },
+    {
+     "text": "Số chỉ ampe kế là 0,15 A.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $R_{23}=\\dfrac{R_2R_3}{R_2+R_3}=\\dfrac{35\\cdot15}{50}=10{,}5\\ \\Omega$; $R_N=R_1+R_{23}=13+10{,}5=23{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $I=\\dfrac{\\xi}{R_N+r}=\\dfrac{12}{23{,}5+0{,}5}=0{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $U_1=IR_1=0{,}5\\cdot13=6{,}5$ V, chứ không phải 5,25 V (5,25 V là hiệu điện thế $U_{23}=IR_{23}$ của cụm song song).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ampe kế đo dòng qua $R_3$: $I_3=\\dfrac{U_{23}}{R_3}=\\dfrac{5{,}25}{15}=0{,}35$ A, chứ không phải 0,15 A (0,15 A là dòng qua $R_2$).</p>",
+   "distractorNotes": {
+    "2": "Lấy $IR_{23}=5{,}25$ V của cụm song song thay cho $U_1=IR_1=6{,}5$ V.",
+    "3": "Chia $U_{23}$ cho $R_2$ ra dòng qua $R_2$; ampe kế đo dòng qua $R_3$ là 0,35 A."
+   }
+  }
+ },
+ {
+  "id": 300981,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai nguồn nối tiếp, tính 2 bước ra đáp số chẵn 2,5; đề đã hỏi rõ 'bằng bao nhiêu Ω', cờ thiếu làm tròn là bắt nhầm."
+ },
+ {
+  "id": 301049,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "'Tìm số chỉ ampe kế (A)' ghi đơn vị trong ngoặc; đổi thành câu hỏi rõ đơn vị.",
+  "moi": {
+   "question": "<p>Cho mạch điện, bỏ qua điện trở của dây nối: $\\xi=4$ V; $r=2$ Ω; mạch ngoài gồm $R_1$ nối tiếp [($R_2$ nối tiếp $R_3$) song song $R_4$], $R_1=1$ Ω; $R_2=R_3=2$ Ω; $R_4=4$ Ω. Một ampe kế lí tưởng đo dòng qua $R_4$. Số chỉ của ampe kế bằng bao nhiêu A?</p>"
+  }
+ },
+ {
+  "id": 301117,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B10"
+  ],
+  "ly_do": "Bốn nguồn khác suất điện động mắc song song phải dùng định luật Ôm cho đoạn mạch chứa nguồn và định luật nút, SGK Vật lí 11 (GDPT 2018) không dạy; số liệu lẻ $U_{AB}=4{,}8384$ V."
+ },
+ {
+  "id": 303250,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 724,5 J, 274 J, 452,7 J chỉ là hoán vị chữ số; thay bằng 540 J (toàn mạch), 315 J (quên bình phương $I$), 7,9 J (không đổi phút ra giây).",
+  "moi": {
+   "question": "<p>Mắc hai cực của một nguồn điện không đổi có suất điện động 6,0 V và điện trở trong $0{,}5\\ \\Omega$ vào hai đầu một điện trở $R=3{,}5\\ \\Omega$ để tạo thành mạch kín. Bỏ qua điện trở dây nối. Nhiệt lượng toả ra trên điện trở $R$ trong 1 phút là</p>",
+   "options": [
+    "540 J.",
+    "472,5 J.",
+    "315 J.",
+    "7,9 J."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch kín đơn giản: $I=\\dfrac{\\xi}{R+r}$; nhiệt lượng trên $R$ theo định luật Joule: $Q=I^2Rt$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{6{,}0}{3{,}5+0{,}5}=1{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">$Q=I^2Rt=1{,}5^2\\cdot3{,}5\\cdot60=472{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 540 J: đó là nhiệt lượng toàn mạch $I^2(R+r)t$, đề chỉ hỏi trên $R$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 315 J: quên bình phương cường độ, $IRt=1{,}5\\cdot3{,}5\\cdot60$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 7,9 J: không đổi 1 phút ra 60 s, $1{,}5^2\\cdot3{,}5\\cdot1\\approx7{,}9$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính nhiệt lượng toàn mạch $I^2(R+r)t$ thay vì chỉ trên $R$.",
+    "C": "Quên bình phương cường độ dòng điện: $IRt=315$ J.",
+    "D": "Không đổi thời gian ra giây, lấy $t=1$."
+   }
+  }
+ },
+ {
+  "id": 303680,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 17 W và 9,7 W bịa; thay bằng 60 W ($UR$) và 2,4 W (dừng ở $U/R$); đáp số 28,8 W làm tròn 29 W nên đề phải hỏi 'gần nhất'.",
+  "moi": {
+   "question": "<p>Một thiết bị làm nóng trong phòng thí nghiệm có điện trở 5,0 Ω, được nối với bộ acquy 12 V. Bỏ qua điện trở trong của acquy. Công suất của thiết bị này gần nhất với giá trị nào sau đây?</p>",
+   "options": [
+    "29 W.",
+    "60 W.",
+    "2,4 W.",
+    "12 W."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua điện trở trong của acquy nên hiệu điện thế đặt vào thiết bị là $U=12$ V; với điện trở thuần, $P=\\dfrac{U^2}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{12^2}{5{,}0}=28{,}8$ W, gần nhất với 29 W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 60 W: nhân $U$ với $R$ ($12\\cdot5$) thay vì lấy $\\dfrac{U^2}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 2,4 W: $\\dfrac{U}{R}=2{,}4$ là cường độ dòng điện (A), chưa nhân với $U$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 12 W: lấy luôn số vôn của acquy làm công suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhân hiệu điện thế với điện trở: $UR=60$, không phải công thức công suất.",
+    "C": "Dừng ở cường độ $I=\\dfrac{U}{R}=2{,}4$ A, chưa nhân với $U$.",
+    "D": "Lẫn công suất với hiệu điện thế: lấy số 12 V làm công suất."
+   }
+  }
+ },
+ {
+  "id": 303852,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 18,0 kJ và 12,8 kJ bịa, 8,0 kJ lệch lỗi thật (8,1 kJ); thay bằng 8,1 kJ (chỉ tính đèn), 2,7 kJ (chỉ biến trở), 0,18 kJ (để thời gian theo phút); bỏ 'ampe kế' không có trong đề.",
+  "moi": {
+   "question": "<p>Một đoạn mạch gồm một bóng đèn có ghi 9 V – 4,5 W mắc nối tiếp với một biến trở, được đặt vào hiệu điện thế không đổi 12 V. Bỏ qua điện trở của dây nối. Bóng đèn sáng bình thường. Năng lượng điện tiêu thụ của toàn mạch trong 30 phút là</p>",
+   "options": [
+    "8,1 kJ.",
+    "2,7 kJ.",
+    "10,8 kJ.",
+    "0,18 kJ."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn sáng bình thường nên dòng trong mạch bằng dòng định mức của đèn; năng lượng toàn mạch $A=UIt$ với $U=12$ V.</p><p class=\"text-base leading-relaxed my-2\">Dòng định mức của đèn: $I=\\dfrac{P_{dm}}{U_{dm}}=\\dfrac{4{,}5}{9}=0{,}5$ A; $t=30\\cdot60=1800$ s.</p><p class=\"text-base leading-relaxed my-2\">$A=UIt=12\\cdot0{,}5\\cdot1800=10\\,800$ J $=10{,}8$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 8,1 kJ: chỉ tính điện năng của đèn $4{,}5\\cdot1800$ J, bỏ phần tiêu thụ trên biến trở.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 2,7 kJ: chỉ tính phần trên biến trở $(12-9)\\cdot0{,}5\\cdot1800$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,18 kJ: để thời gian 30 phút mà không đổi ra giây, $12\\cdot0{,}5\\cdot30=180$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính điện năng của đèn, bỏ phần tiêu thụ trên biến trở.",
+    "B": "Chỉ tính điện năng trên biến trở với hiệu điện thế $12-9=3$ V.",
+    "D": "Không đổi 30 phút ra 1800 s."
+   }
+  }
+ },
+ {
+  "id": 303938,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 5,5 Ω không ứng lỗi tính nào; thay bằng 8 Ω ($R_{12}$ chưa trừ $R_1$), giữ cấu trúc 2 cách mắc × 2 giá trị; số thập phân viết '0,5' trong công thức.",
+  "moi": {
+   "question": "<p>Nguồn điện có điện trở trong $r=2\\ \\Omega$ cung cấp công suất $P$ cho mạch ngoài là điện trở $R_1=0{,}5\\ \\Omega$. Mắc thêm vào mạch ngoài điện trở $R_2$ thì công suất tiêu thụ mạch ngoài không đổi. Cần mắc $R_2$ nối tiếp hay song song với $R_1$ và giá trị bao nhiêu?</p>",
+   "options": [
+    "Mắc nối tiếp và $R_2=7{,}5\\ \\Omega$.",
+    "Mắc nối tiếp và $R_2=8\\ \\Omega$.",
+    "Mắc song song và $R_2=7{,}5\\ \\Omega$.",
+    "Mắc song song và $R_2=8\\ \\Omega$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất mạch ngoài $P=\\dfrac{\\xi^2R}{(R+r)^2}$; hai giá trị điện trở ngoài cho cùng công suất khi tích của chúng bằng $r^2$.</p><p class=\"text-base leading-relaxed my-2\">$R_1R_{12}=r^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_{12}=\\dfrac{2^2}{0{,}5}=8\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$R_{12}=8\\ \\Omega\\gt R_1$ nên $R_2$ mắc nối tiếp: $R_2=8-0{,}5=7{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì nối tiếp với $R_2=8\\ \\Omega$: 8 Ω là điện trở tương đương cần có, chưa trừ $R_1$; khi đó $R_{12}=8{,}5\\ \\Omega$ và $R_1R_{12}=4{,}25\\ne r^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì hai phương án mắc song song: điện trở tương đương khi song song luôn nhỏ hơn $R_1=0{,}5\\ \\Omega$, không thể bằng $8\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy luôn $R_{12}=8\\ \\Omega$ làm $R_2$, quên trừ $R_1$.",
+    "C": "Mắc song song làm điện trở tương đương nhỏ hơn $R_1$, không thể đạt $8\\ \\Omega$.",
+    "D": "Sai cách mắc và lấy $R_{12}$ làm $R_2$; song song không thể cho $8\\ \\Omega$."
+   }
+  }
+ },
+ {
+  "id": 304024,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 24/48, 10/24, 6/24 không ứng lỗi nào; lời giải còn ghi chú nội bộ 'Đề gốc lặp nhãn A.'; thay nhiễu bằng cặp đảo, cặp $R_{ss}$/$R_{nt}$, cặp chỉ thoả tổng.",
+  "moi": {
+   "question": "<p>Có hai điện trở mắc giữa hai điểm có hiệu điện thế 12 V. Khi $R_1$ nối tiếp $R_2$ thì công suất mạch là 4 W. Khi $R_1$ song song $R_2$ thì công suất mạch là 18 W. Nếu $R_2\\gt R_1$ thì $R_1$ và $R_2$ có giá trị là</p>",
+   "options": [
+    "$R_1=24\\ \\Omega$ và $R_2=12\\ \\Omega$.",
+    "$R_1=8\\ \\Omega$ và $R_2=36\\ \\Omega$.",
+    "$R_1=18\\ \\Omega$ và $R_2=18\\ \\Omega$.",
+    "$R_1=12\\ \\Omega$ và $R_2=24\\ \\Omega$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế không đổi nên $P=\\dfrac{U^2}{R}$; tìm điện trở tương đương ở từng cách mắc.</p><p class=\"text-base leading-relaxed my-2\">Nối tiếp: $R_1+R_2=\\dfrac{U^2}{P_{nt}}=\\dfrac{144}{4}=36\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Song song: $\\dfrac{R_1R_2}{R_1+R_2}=\\dfrac{144}{18}=8\\ \\Omega$ nên $R_1R_2=8\\cdot36=288$.</p><p class=\"text-base leading-relaxed my-2\">$R_1$, $R_2$ là nghiệm của $x^2-36x+288=0$, được $12\\ \\Omega$ và $24\\ \\Omega$; vì $R_2\\gt R_1$ nên $R_1=12\\ \\Omega$, $R_2=24\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R_1=24\\ \\Omega$, $R_2=12\\ \\Omega$: đúng cặp nghiệm nhưng trái điều kiện $R_2\\gt R_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R_1=8\\ \\Omega$, $R_2=36\\ \\Omega$: đó là điện trở tương đương khi song song và khi nối tiếp, không phải từng điện trở.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R_1=R_2=18\\ \\Omega$: chỉ thoả tổng $36\\ \\Omega$; khi song song được $9\\ \\Omega$, công suất 16 W khác 18 W.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đúng cặp nghiệm nhưng gán ngược, trái điều kiện $R_2\\gt R_1$.",
+    "B": "Lấy điện trở tương đương song song (8 Ω) và nối tiếp (36 Ω) làm từng điện trở.",
+    "C": "Chỉ dùng tổng $R_1+R_2=36\\ \\Omega$, bỏ điều kiện công suất khi song song."
+   }
+  }
+ },
+ {
+  "id": 304282,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đề chép lại cách đọc đồ thị đã mất ('4 ô', '2,5 ô') rườm rà; nhiễu 1,5 Ω và 3,5 Ω bịa, thay bằng 2,5 Ω ($R_M+r$), 2,0 Ω ($R=r$), 4,4 Ω (đảo tỉ số).",
+  "moi": {
+   "question": "<p>Một biến trở được mắc vào hai cực của một nguồn điện không đổi có điện trở trong $2{,}0\\ \\Omega$. Khi thay đổi biến trở, công suất toả nhiệt trên biến trở đạt cực đại khi cường độ dòng điện là $I_0$. Khi biến trở có giá trị $R_M$ thì cường độ dòng điện là $1{,}6I_0$. Giá trị của $R_M$ là</p>",
+   "options": [
+    "$4{,}4\\ \\Omega$.",
+    "$0{,}5\\ \\Omega$.",
+    "$2{,}5\\ \\Omega$.",
+    "$2{,}0\\ \\Omega$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trên biến trở $P=\\xi I-rI^2$ cực đại khi $R=r$, tức $I_0=\\dfrac{\\xi}{2r}$; còn $I_M=\\dfrac{\\xi}{R_M+r}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{I_M}{I_0}=\\dfrac{2r}{R_M+r}=1{,}6$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_M+r=\\dfrac{2\\cdot2{,}0}{1{,}6}=2{,}5\\ \\Omega$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_M=2{,}5-2{,}0=0{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}5\\ \\Omega$: đó là $R_M+r$, chưa trừ điện trở trong.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}0\\ \\Omega$: $R=r$ ứng với công suất cực đại, khi đó dòng là $I_0$ chứ không phải $1{,}6I_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $4{,}4\\ \\Omega$: đảo tỉ số, lấy $R_M+r=1{,}6\\cdot2r=6{,}4\\ \\Omega$, ứng với dòng nhỏ hơn $I_0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đảo tỉ số dòng điện: $R_M+r=1{,}6\\cdot2r$; dòng lớn hơn $I_0$ thì $R_M\\lt r$.",
+    "C": "Dừng ở $R_M+r=2{,}5\\ \\Omega$, quên trừ điện trở trong.",
+    "D": "Lấy $R=r$ của điểm cực đại; tại đó dòng là $I_0$, không phải $1{,}6I_0$."
+   }
+  }
+ },
+ {
+  "id": 304540,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3,5 Ω không ứng lỗi nào; thay bằng $R=0$ (hiểu lầm dòng lớn nhất thì công suất lớn nhất); ký hiệu $U$, $R$ chưa trong công thức; dời đáp án khỏi vị trí A.",
+  "moi": {
+   "question": "<p>Mạch điện gồm nguồn có hiệu điện thế $U$ không đổi mắc nối tiếp với điện trở $R_0=5\\ \\Omega$ và biến trở $R$. Để công suất tiêu thụ trên biến trở $R$ cực đại thì</p>",
+   "options": [
+    "$R=10\\ \\Omega$.",
+    "$R=5\\ \\Omega$.",
+    "$R=2{,}5\\ \\Omega$.",
+    "$R=0$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trên biến trở $P_R=\\dfrac{U^2R}{(R_0+R)^2}=\\dfrac{U^2}{R+\\dfrac{R_0^2}{R}+2R_0}$; mẫu nhỏ nhất khi $R+\\dfrac{R_0^2}{R}$ nhỏ nhất (bất đẳng thức Cauchy), tức $R=R_0$.</p><p class=\"text-base leading-relaxed my-2\">$R=R_0=5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R=0$: dòng điện lớn nhất nhưng hiệu điện thế trên $R$ bằng 0 nên $P_R=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R=10\\ \\Omega$ và $R=2{,}5\\ \\Omega$: $\\dfrac{P_R}{U^2}=\\dfrac{10}{225}\\approx0{,}044$ và $\\dfrac{2{,}5}{56{,}25}\\approx0{,}044$, nhỏ hơn $\\dfrac{5}{100}=0{,}05$ khi $R=5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm điều kiện cực đại thành $R=2R_0$; cực đại khi $R=R_0$.",
+    "C": "Lấy $R=\\dfrac{R_0}{2}$; Cauchy cho dấu bằng khi $R=R_0$.",
+    "D": "Cho rằng dòng lớn nhất thì công suất lớn nhất; khi $R=0$ thì $P_R=0$."
+   }
+  }
+ },
+ {
+  "id": 304626,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 4,5 W, 9,0 W, 6,0 W không ứng lỗi tính nào; thay bằng 17,3 W (quên $r$), 3,0 W (dùng dòng nhánh), 24,0 W (công suất nguồn); đơn vị V trong công thức.",
+  "moi": {
+   "question": "<p>Mạch điện có $E=12$ V; $r=1\\ \\Omega$; $R_1=3\\ \\Omega$ mắc nối tiếp với cụm $R_2$ song song $R_3$ (với $R_2=R_3=4\\ \\Omega$). Bỏ qua điện trở dây nối. Công suất tiêu thụ điện của $R_1$ là</p>",
+   "options": [
+    "17,3 W.",
+    "12,0 W.",
+    "3,0 W.",
+    "24,0 W."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$R_1$ nối tiếp nên dòng qua $R_1$ là dòng mạch chính; tìm $I$ bằng định luật Ôm cho toàn mạch rồi $P_1=R_1I^2$.</p><p class=\"text-base leading-relaxed my-2\">$R_{23}=\\dfrac{4\\cdot4}{4+4}=2\\ \\Omega$; $R_N=R_1+R_{23}=5\\ \\Omega$; $I=\\dfrac{E}{R_N+r}=\\dfrac{12}{5+1}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$P_1=R_1I^2=3\\cdot2^2=12$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 17,3 W: quên điện trở trong, $I=\\dfrac{12}{5}=2{,}4$ A nên $P_1=3\\cdot2{,}4^2\\approx17{,}3$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 3,0 W: lấy dòng một nhánh song song $\\dfrac{I}{2}=1$ A làm dòng qua $R_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 24,0 W: đó là công suất của nguồn $EI=12\\cdot2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên điện trở trong $r$ khi tính dòng mạch chính.",
+    "C": "Lấy dòng một nhánh song song (1 A) làm dòng qua $R_1$ nối tiếp.",
+    "D": "Tính công suất của nguồn $EI$ thay vì công suất trên $R_1$."
+   }
+  }
+ },
+ {
+  "id": 304970,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3;1 không thoả điều kiện nào và các phương án thiếu đơn vị; thay bằng cặp chỉ thoả tổng (2;3), chỉ thoả tích (0,5;8), giữ cặp $R=r$.",
+  "moi": {
+   "question": "<p>Một nguồn điện có suất điện động $E=6$ V, điện trở trong $r=2\\ \\Omega$, mạch ngoài có biến trở $R$. Thay đổi $R$ thì thấy khi $R=R_1$ hoặc $R=R_2$, công suất tiêu thụ mạch ngoài đều bằng 4 W. $R_1$ và $R_2$ bằng</p>",
+   "options": [
+    "$R_1=2\\ \\Omega$; $R_2=2\\ \\Omega$.",
+    "$R_1=2\\ \\Omega$; $R_2=3\\ \\Omega$.",
+    "$R_1=1\\ \\Omega$; $R_2=4\\ \\Omega$.",
+    "$R_1=0{,}5\\ \\Omega$; $R_2=8\\ \\Omega$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất mạch ngoài $P=\\dfrac{E^2R}{(R+r)^2}$; đặt $P=4$ W để tìm $R$.</p><p class=\"text-base leading-relaxed my-2\">$4=\\dfrac{36R}{(R+2)^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R^2-5R+4=0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_1=1\\ \\Omega$, $R_2=4\\ \\Omega$ (tích $R_1R_2=4=r^2$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $R_1=R_2=2\\ \\Omega$: $R=r$ cho công suất cực đại $P=\\dfrac{36\\cdot2}{16}=4{,}5$ W, khác 4 W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì cặp 2 Ω; 3 Ω: chỉ thoả tổng hai nghiệm bằng 5; $R=3\\ \\Omega$ cho $P=\\dfrac{108}{25}=4{,}32$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì cặp 0,5 Ω; 8 Ω: chỉ thoả tích bằng $r^2$; $R=8\\ \\Omega$ cho $P=\\dfrac{288}{100}=2{,}88$ W.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy $R=r$ của công suất cực đại 4,5 W, không phải 4 W.",
+    "B": "Chỉ thoả tổng hai nghiệm bằng 5, không thoả tích $R_1R_2=4$.",
+    "D": "Chỉ thoả tích $R_1R_2=r^2$, không thoả tổng hai nghiệm bằng 5."
+   }
+  }
+ },
+ {
+  "id": 305056,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3 Ω và 1 Ω bịa, note gán cho lỗi không ra đúng số; thay bằng 5 Ω (trung bình cộng), 1,6 Ω (công thức song song), 6 Ω (hiệu $R_2-R_1$).",
+  "moi": {
+   "options": [
+    "$5\\ \\Omega$.",
+    "$1{,}6\\ \\Omega$.",
+    "$4\\ \\Omega$.",
+    "$6\\ \\Omega$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện trở ngoài cho cùng công suất khi $\\dfrac{R_1}{(R_1+r)^2}=\\dfrac{R_2}{(R_2+r)^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r^2=R_1R_2$.</p><p class=\"text-base leading-relaxed my-2\">$r=\\sqrt{2\\cdot8}=4\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $5\\ \\Omega$: lấy trung bình cộng $\\dfrac{R_1+R_2}{2}$; khi đó $\\dfrac{2}{49}\\approx0{,}041$ khác $\\dfrac{8}{169}\\approx0{,}047$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}6\\ \\Omega$: dùng công thức điện trở song song $\\dfrac{R_1R_2}{R_1+R_2}$, không xuất phát từ $P_1=P_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $6\\ \\Omega$: lấy hiệu $R_2-R_1$; khi đó $\\dfrac{2}{64}\\approx0{,}031$ khác $\\dfrac{8}{196}\\approx0{,}041$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy trung bình cộng $\\dfrac{R_1+R_2}{2}$; điều kiện đúng là $r^2=R_1R_2$.",
+    "B": "Dùng công thức điện trở song song, không xuất phát từ $P_1=P_2$.",
+    "D": "Lấy hiệu $R_2-R_1$; điều kiện đúng là $r^2=R_1R_2$."
+   }
+  }
+ },
+ {
+  "id": 305142,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 1,4 và 1,6 bịa, các phương án thiếu đơn vị Ω; thay bằng 1,1 Ω (quên $R_1$), 0,1 Ω (lấy $R_1$), giữ 1,0 Ω (điều kiện công suất mạch ngoài cực đại).",
+  "moi": {
+   "question": "<p>Cho mạch điện gồm nguồn $(E,r)$ với $r=1{,}1\\ \\Omega$ mắc nối tiếp với điện trở $R_1=0{,}1\\ \\Omega$ và biến trở $R$, bỏ qua điện trở dây nối. Để công suất tiêu thụ trên biến trở $R$ cực đại thì $R$ bằng</p>",
+   "options": [
+    "$1{,}0\\ \\Omega$.",
+    "$1{,}2\\ \\Omega$.",
+    "$1{,}1\\ \\Omega$.",
+    "$0{,}1\\ \\Omega$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi $R_1$ như một phần điện trở trong: công suất trên biến trở cực đại khi $R$ bằng tổng điện trở còn lại, $R=R_1+r$.</p><p class=\"text-base leading-relaxed my-2\">$R=0{,}1+1{,}1=1{,}2\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}0\\ \\Omega$: $R+R_1=r$ là điều kiện công suất cả mạch ngoài cực đại, không phải công suất trên riêng $R$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}1\\ \\Omega$: lấy $R=r$, quên $R_1$ nối tiếp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}1\\ \\Omega$: lấy $R=R_1$, bỏ qua điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng điều kiện công suất mạch ngoài cực đại $R+R_1=r$, không phải trên riêng $R$.",
+    "C": "Lấy $R=r$, quên điện trở $R_1$ nối tiếp.",
+    "D": "Lấy $R=R_1$, bỏ qua điện trở trong của nguồn."
+   }
+  }
+ }
+]

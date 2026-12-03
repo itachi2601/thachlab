@@ -1,0 +1,46 @@
+[
+ {
+  "id": 1551807,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Bối cảnh in sẵn công thức $W=\\frac12mv^2+mgz$ làm lộ ý động năng; ý nhận biết về động năng đứng cuối; lời giải gộp một câu chữ trơn, không tách từng ý.",
+  "moi": {
+   "question": "Một quả táo khối lượng $m$ treo yên trên cành ở độ cao $z$ so với mặt đất, sau đó rụng xuống. Bỏ qua lực cản của không khí. Xét các phát biểu sau.",
+   "statements": [
+    {
+     "text": "Động năng của táo khi đang rơi với tốc độ $v$ bằng $mv^2$.",
+     "answer": false
+    },
+    {
+     "text": "Chọn mốc thế năng tại mặt đất, khi táo còn treo yên trên cành thì cơ năng của táo bằng $mgz$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu đổi mốc thế năng lên ngang cành thì giá trị cơ năng của táo thay đổi.",
+     "answer": true
+    },
+    {
+     "text": "Đổi mốc thế năng thì tốc độ chạm đất tính ra cũng thay đổi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Động năng $W_đ=\\dfrac12mv^2$, chứ không phải $mv^2$ (thiếu hệ số $\\dfrac12$ làm giá trị gấp đôi).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Táo treo yên nên $W_đ=0$; với mốc tại mặt đất, $W=W_t=mgz$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thế năng phụ thuộc mốc: mốc ngang cành thì lúc treo $W_t=0$ nên $W=0$, khác giá trị $mgz$ khi mốc ở mặt đất.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đổi mốc chỉ cộng thêm cùng một hằng số vào thế năng ở mọi vị trí, hiệu thế năng giữa cành và mặt đất vẫn là $mgz$ nên tốc độ chạm đất $v=\\sqrt{2gz}$ không đổi.</p>",
+   "distractorNotes": {
+    "0": "Quên hệ số ½ trong động năng nên giá trị bị gấp đôi.",
+    "3": "Đổi mốc không đổi hiệu thế năng giữa hai vị trí nên tốc độ chạm đất tính ra không đổi."
+   }
+  }
+ },
+ {
+  "id": 1553431,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn bối cảnh và bốn ý của 1551807 (chỉ xáo thứ tự ý); giữ 1551807."
+ }
+]
