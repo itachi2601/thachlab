@@ -1,7 +1,7 @@
 // Dựng trang HTML để thầy duyệt tay các câu ngân hàng nghi lỗi: xem câu (KaTeX), chọn Sửa theo đề xuất / Sửa theo ý thầy / Bỏ / Giữ,
 // ghi yêu cầu sửa; trang TỰ LƯU ra file JSON (Chrome/Edge: bấm "Chọn file lưu" một lần, sau đó mỗi thay đổi ghi thẳng vào file).
 //   npx tsx scripts/lap-duyet-html.mts scripts/data/duyet/<tên-đợt>      # đọc <thư-mục>/items.json → ghi <thư-mục>/duyet.html
-// items.json: [{ id, ghiChu, deXuat? }]. Thầy lưu kết quả thành <thư-mục>/phan-hoi.json; Claude đọc rồi chạy
+// items.json: [{ id, ghiChu, deXuat?, deXuatQ? }] (deXuatQ = câu viết lại đầy đủ, hiện ngay dưới câu gốc). Thầy lưu kết quả thành <thư-mục>/phan-hoi.json; Claude đọc rồi chạy
 //   npx tsx scripts/ap-dung-duyet.mts <thư-mục>      # "Bỏ" → ẩn câu (archived=true, có sao lưu); "Sửa" → in ra để Claude sửa
 import { createClient } from "@supabase/supabase-js";
 import fs from "node:fs";
@@ -11,7 +11,7 @@ const d = path.dirname(fileURLToPath(import.meta.url));
 const env = (k: string) => fs.readFileSync(path.resolve(d, "..", ".env.local"), "utf8").split("\n").find((l) => l.startsWith(`${k}=`))?.slice(k.length + 1).trim();
 const sb = createClient(env("NEXT_PUBLIC_SUPABASE_URL")!, env("SUPABASE_SERVICE_ROLE_KEY")!, { auth: { persistSession: false } });
 const dir = path.resolve(process.argv[2] ?? "");
-const items: { id: number; ghiChu: string; deXuat?: string }[] = JSON.parse(fs.readFileSync(path.join(dir, "items.json"), "utf8"));
+const items: { id: number; ghiChu: string; deXuat?: string; deXuatQ?: unknown }[] = JSON.parse(fs.readFileSync(path.join(dir, "items.json"), "utf8"));
 const { data, error } = await sb.from("question_bank").select("id, grade, qtype, question").in("id", items.map((i) => i.id));
 if (error) { console.error(error.message); process.exit(1); }
 const rows = items.map((it) => ({ ...it, grade: data!.find((r) => r.id === it.id)?.grade, qtype: data!.find((r) => r.id === it.id)?.qtype, q: data!.find((r) => r.id === it.id)?.question }));
@@ -51,7 +51,7 @@ function blocks(q){let h='<div class="q">'+(q.question||"")+'</div>';
  if(q.answer!==undefined&&!Array.isArray(q.statements))h+='<div class="blk"><b>Đáp án:</b> '+esc(JSON.stringify(q.answer))+'</div>';
  if(q.explanation)h+='<div class="blk"><b>Lời giải:</b><br>'+q.explanation+'</div>';return h}
 document.getElementById("m").innerHTML=D.rows.map(r=>{const s=state[r.id]||{};return '<section data-id="'+r.id+'"><h2>#'+r.id+' <span class="mut">lớp '+esc(r.grade)+' · '+esc(r.qtype)+'</span></h2>'
- +'<div class="note"><b>Nghi ngờ:</b> '+esc(r.ghiChu)+(r.deXuat?'<br><b>Đề xuất:</b> '+esc(r.deXuat):'')+'</div>'+blocks(r.q||{})
+ +'<div class="note"><b>Nghi ngờ:</b> '+esc(r.ghiChu)+(r.deXuat?'<br><b>Đề xuất:</b> '+esc(r.deXuat):'')+'</div>'+blocks(r.q||{})+(r.deXuatQ?'<div class="note"><b>Bản viết lại đề xuất:</b></div>'+blocks(r.deXuatQ):'')
  +'<div class="blk">'+ACT.map(([v,t])=>'<label class="opt"><input type="radio" name="a'+r.id+'" value="'+v+'"'+(s.action===v?" checked":"")+'> '+t+'</label>').join("")
  +'<textarea placeholder="Yêu cầu sửa / ghi chú cho Claude (ví dụ: V₁ = 10.10^-3 m³, đổi cả phần đề lẫn đáp án)">'+esc(s.note||"")+'</textarea></div></section>'}).join("");
 function out(){return JSON.stringify({batch:D.batch,savedAt:new Date().toISOString(),items:Object.fromEntries(Object.entries(state).map(([k,v])=>[k,v]))},null,2)}

@@ -1,0 +1,56 @@
+---
+name: cap-nhat-ngan-hang-phong-cach-bo
+description: Rà và cập nhật câu question_bank của MỘT chương theo phong cách ra đề TN THPT của Bộ GD&ĐT (tiêu chí B1–B12) — xuất lô, agent phân loại đạt/sửa/viết lại/ẩn, ca chắc ghi thẳng, ca đổi nội dung thầy duyệt HTML, ghi cả ngân hàng lẫn đề. Dùng khi thầy nói "cập nhật ngân hàng theo phong cách đề Bộ", "rà câu hỏi chương X theo đề Bộ", "/cap-nhat-ngan-hang-phong-cach-bo".
+---
+
+# Cập nhật ngân hàng câu hỏi theo phong cách ra đề của Bộ GD&ĐT
+
+Chuẩn phong cách (đúc từ đề TN THPT 2025, 2026): `.claude/skills/soan-quiz-ly-thuyet/references/phong-cach-de-bo-gd.md` — **đọc trước, không chép sang đây** (một nguồn duy nhất). Có đề Bộ mới (minh hoạ, chính thức) thì cập nhật file đó trước rồi mới rà.
+KHÁC: `soan-quiz-ly-thuyet` (soạn bộ 20 câu mới cuối bài), `ve-hinh-cau-hoi` (thêm hình), quy trình giải lại lời giải (`docs/QUY-TAC-LOI-GIAI.md`). Skill này sửa **đề + phương án + ý Đ–S** của câu đã có.
+
+## Phạm vi và nguyên tắc
+- Mỗi đợt **một chủ đề hoặc ≤300 câu** của một chương (L12: một chương có 1.500–2.500 câu, một chủ đề 30–460 câu → chia nhiều đợt, `--toi-da=300`); tên đợt `l<lớp>-c<chương>-cd<chủ đề>`; dữ liệu ở `scripts/data/phong-cach-bo/<đợt>/`. Câu đã xuất ở đợt trước tự bị bỏ qua.
+- Chỉ Vật lí THPT (`subject_code` vat-ly, lớp 10–12). Lớp 10–11 không thi TN THPT nhưng dùng cùng **hình thức** (B3–B12); B1–B2 xét theo yêu cầu cần đạt của chính lớp đó.
+- Sửa **tối thiểu**: câu đạt thì không đụng. Không đổi loại câu, không đổi chủ đề/mức độ, không thêm bớt hình.
+- Câu mơ hồ/lỗi không cứu được → đề nghị **ẩn**, không giải lại hộ (thầy chốt 19/10/2026).
+- Không viết câu mới từ SGK nguyên văn; câu trích đề trường/sở giữ ghi nguồn (bản quyền).
+- Mọi lần ghi: dry-run → sao lưu → ghi → đối chiếu lại (script đã làm đủ). Trên 200 câu chỉ ghi **sau 22h**.
+
+## Bảng tiêu chí B1–B12 (mã ghi vào `tieu_chi` và commit)
+| Mã | Tiêu chí | Xử lý khi lệch |
+|---|---|---|
+| B1 | Trong chương trình GDPT 2018 (6 quy tắc loại câu ở file phong cách: không hỏi năm, tên người, số liệu phải nhớ, phần "Em có biết") | `an` |
+| B2 | Mỗi câu kiểm đúng MỘT yêu cầu cần đạt; không ghép 2 ý không liên quan | `viet_lai` hoặc `an` |
+| B3 | Phần I: đề 1–2 dòng, câu hỏi/câu bỏ lửng rõ; dữ kiện thừa bỏ | `sua` |
+| B4 | Đúng 4 phương án, không mang nhãn "A." trong chữ (E1) | `sua` |
+| B5 | Không "Tất cả đều đúng", "Cả A và B", "Đáp án khác" | `viet_lai` |
+| B6 | Bốn phương án cùng cấu trúc câu, cùng cỡ dài; đáp án đúng không phải câu dài/chi tiết nhất | `sua` (chỉ sửa chữ nhiễu) / `viet_lai` |
+| B7 | Nhiễu là hiểu lầm kinh điển hoặc kết quả của một lỗi tính thật (quên đổi đơn vị, nhầm công thức), không phải số bịa; câu phủ định in đậm chữ **không** | `viet_lai` (nhiễu) / `sua` (in đậm) |
+| B8 | Phần II: một bối cảnh SGK/thí nghiệm + đúng 4 ý, mỗi ý một khái niệm, đúng/sai dứt khoát, không 4 ý cùng đáp án; ý không mang nhãn "a)" (E2) | `viet_lai` |
+| B9 | Phần II: các ý xếp từ nhận biết → vận dụng; ý sau không lộ đáp án ý trước | `sua` (đổi thứ tự = đổi mảng answer theo) |
+| B10 | Phần III: đáp số ≤4 ký tự; đề ghi rõ đơn vị kết quả và yêu cầu làm tròn; tính 1–2 bước, số gọn | `sua` (thêm câu làm tròn/đơn vị, đáp số không đổi) |
+| B11 | Trình bày như đề Bộ: số thập phân dấu phẩy, đơn vị cách số một khoảng, đại lượng trong `$…$`, hằng số được cho trong đề, "Lấy $g = 9{,}8$ m/s²" | `sua` |
+| B12 | Lời giải theo `docs/QUY-TAC-LOI-GIAI.md`; viết lại phương án thì viết lại cả "Sai vì…" và `distractorNotes` | kèm theo `sua`/`viet_lai` |
+
+## Quy trình
+1. **Chọn chương** (tab terminal, repo chính `/Users/MAC/Projects/thachlab` — Bash bị chặn Supabase):
+   `npx tsx scripts/xuat-phong-cach-bo.mts --lop=12 --liet-ke` → báo thầy số câu từng chương nếu thầy chưa chỉ định.
+2. **Xuất lô (chỉ đọc)**: `npx tsx scripts/xuat-phong-cach-bo.mts <đợt> --lop=12 --chuong=<id> [--chu-de=..] [--loai=..] [--co-lo=30]` → `lo-NN.json` + `tom-tat.txt`. Mỗi câu có `co_may` (cờ máy dò chữ — chỉ là gợi ý; câu không cờ vẫn phải đọc).
+3. **Rà bằng agent** (mỗi lô một agent, tối đa 6 song song; model Opus cho lô nhiều cờ B5/B7/B8, Sonnet cho lô chủ yếu B3/B4/B10/B11). Prompt = nội dung `references/huong-dan-agent.md` + đường dẫn lô. Agent tự giải từng câu **trước** khi sửa, ghi `kq-NN.json`. Lô có hình: agent đọc ảnh trong agent, không ở phiên chính.
+4. **Kiểm máy + phân nhóm (dry-run)**: `npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt>` → in đếm theo kết luận/tiêu chí, ghi `ke-hoach.json` (nhóm CHẮC: `sua`, đáp án đúng không đổi, qua kiểm KaTeX/nhãn/hình/đáp số) và `duyet/items.json` (mọi `viet_lai`, `an`, `hoi_thay`, và `sua` máy chưa cho qua). Thiếu kết luận hoặc agent trả lý do rập khuôn → giao lại lô đó.
+5. **Dò lần 2**: agent `kiem-code` soát độc lập `ke-hoach.json` (mẫu 30 câu hoặc toàn bộ nếu <60): đáp án còn đúng không, nhiễu có vô tình thành đúng không, có lộ đáp án không. Ca kiem-code chê → chuyển sang `hoi_thay` trong kq rồi chạy lại bước 4.
+6. **Ghi nhóm CHẮC**: `npx tsx scripts/ap-dung-phong-cach-bo.mts <đợt> --apply` (thử 5–10 câu đầu bằng lô nhỏ, mở 2 câu trên web, rồi chạy hết). Ghi qua RPC `bank_apply_question_fix` (ngân hàng + `content_hash` + mọi đề dùng câu); cuối lượt tự đối chiếu và lưu trữ câu trigger chép lại. Sao lưu `scripts/logs/phong-cach-bo-<đợt>-*.backup.json`.
+7. **Thầy duyệt nhóm còn lại**: `npx tsx scripts/lap-duyet-html.mts scripts/data/phong-cach-bo/<đợt>/duyet` → `duyet.html` (câu gốc + bản viết lại; >512 KB mở bằng `open -a "Google Chrome"`). Gửi thầy **link file + số câu từng nhóm + điều cần quyết**. Thầy lưu `phan-hoi.json` cùng thư mục.
+8. **Áp phản hồi**: `… ap-dung-phong-cach-bo.mts <đợt> --duyet` (dry-run) → `--apply --duyet` (ghi câu "Sửa theo đề xuất"); "Bỏ" → `npx tsx scripts/ap-dung-duyet.mts scripts/data/phong-cach-bo/<đợt>/duyet`; "Sửa theo ý thầy" → sửa `moi` trong kq theo ghi chú rồi lặp bước 4.
+9. **Kiểm cuối**: `npx tsx scripts/so-dap-an-exams-ngan-hang.mts` (đề ↔ ngân hàng 0 lệch do đợt này); chạy lại bước 2 với tên đợt khác để xem cờ máy còn bao nhiêu; ghi số liệu vào `docs/memory/project_thachlab_phong_cach_de_bo_gd.md`.
+10. Commit theo đường dẫn: `kq-*.json`, `tom-tat.txt`, `ke-hoach.json`, `duyet/items.json` (không commit `lo-*.json` nếu >1 MB). Mô tả commit ghi mã B đã áp.
+
+## Giới hạn đã biết
+- RPC quét mọi đề nên chậm giờ học (vài giây–2 phút/câu): báo thầy trước, mặc định chạy sau 22h.
+- RPC trả `duplicate` khi bản mới trùng một câu khác trong ngân hàng → không ghi; đưa vào danh sách ẩn câu thừa.
+- Học sinh đã làm đề trước khi sửa giữ điểm cũ; không chấm lại.
+- Cờ máy `B7_phu_dinh…`, `B10_thieu_don_vi…` bắt nhầm nhiều — luôn để agent đọc câu.
+
+## Nhật ký rút kinh nghiệm
+- 2026-12-03 · Tạo skill; đã thử `--liet-ke` (L12: 10.912 câu chưa lưu trữ), xuất chủ đề 73 (47 câu, 23 không cờ máy) và dry-run với kq giả (máy bắt đúng nhãn "A.", KaTeX hỏng, `sua` mà đổi đáp án). CHƯA có đợt ghi thật → đợt đầu chọn chủ đề nhỏ (≤60 câu, vd 73/70/68), ghi tỉ lệ đạt/sửa/viết lại/ẩn và thời gian RPC mỗi câu vào đây.
+- 2026-12-03 · Sửa chỉ khoảng trắng vẫn bị tính là một lượt `sua` → dặn agent không trả `moi` khi không đổi chữ nào.
