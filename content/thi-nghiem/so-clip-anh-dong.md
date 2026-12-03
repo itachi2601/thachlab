@@ -745,3 +745,29 @@ Mỗi clip đều qua cổng A + A2 (0 LỖI) + B: kiem-code 1–2 vòng. Mỗi 
 | cddd3 | tn-l11-cuong-do-dong-dien-03 | 156 | 0 | 49,9 | 1379 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-cuong-do-dong-dien-03-20261202.mp4) | bài 41 · ô 👀 rút 1 câu; ⭐⭐⭐ đổi thành bài ngược 1 700 A |
 
 Đăng DB sau 22h: `bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<slug>/bundle.json <id> --chi-video --cho-phep-khac` cho 8 bài 4, 17, 64, 54, 77, 70, 71, 41. Dry-run trước, đối chiếu khác biệt ngoài khối video chỉ ở hộp đã sửa (main còn có bản gọn "một ý, hai lần" chưa đăng thì khác biệt rộng hơn).
+
+## Nhóm B vi_du (đề xuất 30/11): 18 clip tự dựng thay quay thật, cổng mới (2–3/12/2026), phủ 23 tn-id / 21 bài. Thầy duyệt trước cả nhóm. Chưa ghi DB.
+Mỗi clip qua cổng A + A2 (0 LỖI) + B (kiem-code 2–3 vòng). Đã tải `-20261203.{mp4,webp}` HEAD 200 (36/36); clip dùng chung: một mp4, khung riêng mỗi tn-id.
+
+| Clip | tn | Giây | KB | mp4 | Ghi chú |
+|---|---|---|---|---|---|
+| apsuatdn3 | tn-l12-apsuatdongnang-03 | 49,0 | 1970 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-apsuatdongnang-03-20261203.mp4) | bài 9 · bóng bàn bẹp kín/thủng trong nước 80 °C; giữ YouTube cũ sau clip |
+| dttruong3 | tn-l12-dttruong-03 | 49,1 | 2333 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-dttruong-03-20261203.mp4) | bài 127 · radio cạnh bếp từ, chắn tấm tôn |
+| mayphat4 | tn-l12-mayphatdien-04 | 49,9 | 1775 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-mayphatdien-04-20261203.mp4) | bài 125 · đèn cuối dây dài, tăng áp – hạ áp |
+| dientruong1 | tn-l11-dien-truong-01 | 49,7 | 1255 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-dien-truong-01-20261203.mp4) | bài 36 · hộp exp mới cuối II.3; chốt Q gấp đôi ở 4 cm |
+| coulomb3 | tn-l11-coulomb-03 | 46,6 | 1238 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-coulomb-03-20261203.mp4) | bài 35 · Dự đoán 2q·2m vs q·m; chốt cùng q, m vs 3m → quả nhẹ lệch nhiều; clip ở mục V (sau bảng phân tích đề, trước YouTube cũ) |
+| sddpin3 | tn-l11-do-sdd-pin-03 | 49,7 | 1250 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-do-sdd-pin-03-20261203.mp4) | bài 45 · pin cũ 1,50 V hở mạch; chốt hai đèn 16 Ω song song; sau quiz mở bài |
+| giaothoa2 | tn-l11-giaothoa-02 | 47,3 | 2957 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-giaothoa-02-20261203.mp4) | bài 31 · hai loa một máy phát + đồ thị mức âm (không tiếng thật); crf 30; kho so_lieu_mau i = 1,5/3,0 m sai (thật ≈ 1,75 m) — chờ thầy |
+| congto | tn-l11-nang-luong-dien-01 (+ l9-congsuat-02) | 49,8 | 1316 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-nang-luong-dien-01-20261203.mp4) | bài 44 + L9 bài 91 · chốt 1,5 số → 50 phút; L9 giấu số công tơ Hình 3 vào details |
+| kinhlup3 | tn-l9-kinhlup-03 | 49,9 | 1242 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l9-kinhlup-03-20261203.mp4) | L9 bài 88 · nến f = 10 cm ở 30/15/6 cm; trong details lời giải BTM 1; chốt 30 cm → 12 cm |
+| xedk | tn-l10-dd-qd-02 (+ dt-dctg-03) | 49,6 | 1313 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-dd-qd-02-20261203.mp4) | bài 49 + 52 · 30→90→10, d = −20 cm; bẫy đoạn đi xuống chỉ nói về d |
+| xedkb | tn-l10-tdvt-02 | 48,5 | 1485 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tdvt-02-20261203.mp4) | bài 50 · nửa vòng R = 30 cm; chốt xe 2 A→C→B |
+| dongluong3 | tn-l10-dongluong-03 | 49,1 | 1466 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-dongluong-03-20261203.mp4) | bài 73 · bóng nước rơi sàn/gối, Δt 0,03 s → 15 N; chốt 30 N |
+| haiday | tn-l10-tonghopluc-03 (+ thuchanhthl-03) | 49,2 | 1508 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-tonghopluc-03-20261203.mp4) | bài 58 + 67 · 150° gần 4 N; chốt 90°/3,0 N → 2,12 N; bảng TN3 bài 67 sau clip |
+| moment4 | tn-l10-moment-luc-04 | 49,5 | 1391 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-moment-luc-04-20261203.mp4) | bài 66 · sau 'Tự giải trước', trước Thử sức; chốt OA 0,2 m → 120 N |
+| biendang4 | tn-l10-biendang-04 | 47,5 | 1237 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-biendang-04-20261203.mp4) | bài 78 · cân treo ở chợ; chốt 27 cm → 700 g; hộp sau Câu 3 |
+| sanbang | tn-l10-newton3-02 (+ baotoandl-04) | 49,8 | 1420 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-newton3-02-20261203.mp4) | bài 61 + 74 · đẩy nhau trên sân băng; hộp mới trước II; bỏ exp Hình 1 |
+| sanbangb | tn-l10-trondeu-01 (+ dd-qd-03) | 47,9 | 1456 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-trondeu-01-20261203.mp4) | bài 76 + 49 · một vòng sân; chốt người 3 m → 3,8 m/s |
+| trondeu4 | tn-l10-trondeu-04 | 47,3 | 2211 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-trondeu-04-20261203.mp4) | bài 76 · giọt nước văng tiếp tuyến; Quan sát/Rút ra gập 'Xem sau video'; crf 27 |
+
+Đăng DB sau 22h: `bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<slug>/bundle.json <id> --chi-video --cho-phep-khac` cho 21 bài 9, 125, 127, 31, 35, 36, 44, 45, 88, 91, 49, 50, 52, 58, 61, 66, 67, 73, 74, 76, 78 (dry-run trước; main có bản gọn chưa đăng thì khác biệt rộng hơn).

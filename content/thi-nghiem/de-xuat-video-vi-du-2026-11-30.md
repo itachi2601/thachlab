@@ -17,22 +17,24 @@ nên dưới đây chỉ lọc những hộp mà hiện tượng **nhìn thấy 
 ## B. Quay thật dễ (điện thoại, 10–20 s, đồ có sẵn) — 16 clip phủ 24 hộp
 | | Lớp · bài (lesson_id) | tn-id | Cảnh quay |
 |---|---|---|---|
-| [ ] | 10 · 61, 76, 74, 49 | newton3-02, trondeu-01, baotoandl-04, dd-qd-03 | **một buổi ở sân băng**: đẩy thành trượt lùi; đội hình xoay; cú ôm; một vòng sân |
-| [ ] | 10 · 49, 52, 50 | dd-qd-02, dt-dctg-03, tdvt-02 | **một buổi xe điều khiển** trên nền có thước: tới–lùi, đồ thị d–t nhiều đoạn, nửa vòng tròn |
-| [ ] | 12 · 9 | apsuatdongnang-03 | bóng bàn bẹp thả vào nước nóng, phồng lại |
-| [ ] | 11 · 36 | dien-truong-01 | thước nhựa cọ tóc hút mẩu giấy khi chưa chạm |
-| [ ] | 11 · 35 | coulomb-03 | hai quả cầu (hoặc bóng bay) tích điện treo chung điểm, dạt ra |
-| [ ] | 10 · 76 | trondeu-04 | quay chậm giọt nước văng khỏi bánh xe đạp — theo tiếp tuyến |
-| [ ] | 10 · 73 | dongluong-03 | trứng/quả bóng nước rơi xuống gối và xuống sàn |
-| [ ] | 10 · 78 | biendang-04 | cân treo lò xo, treo thêm từng quả nặng |
-| [ ] | 10 · 58, 67 | tonghopluc-03, thuchanhthl-03 | vật treo hai dây có lực kế, mở rộng góc → số lực kế tăng (một clip, hai bài) |
-| [ ] | 10 · 66 | moment-luc-04 | thanh gỗ cân bằng trên giá nhọn, dịch điểm đỡ |
-| [ ] | 9 · 88 | kinhlup-03 | ảnh ngọn nến qua thấu kính f = 10 cm ở 3 vị trí (thật ngược / không hứng được / ảo) |
-| [ ] | 11 · 45 | do-sdd-pin-03 | vôn kế đo pin cũ: hở mạch 1,5 V, nối xe đồ chơi tụt hẳn |
-| [ ] | 11 · 44 + 9 · 91 | nang-luong-dien-01, congsuat-02 | công tơ nhảy số khi chỉ bật ấm điện (một clip, hai bài) |
-| [ ] | 11 · 31 | giaothoa-02 | hai loa cùng máy phát, đi ngang nghe to–nhỏ (clip có tiếng — ngoại lệ "không giọng") |
-| [ ] | 12 · 127 | dttruong-03 | radio AM rè khi bật bếp từ |
-| [ ] | 12 · 125 | mayphatdien-04 | mô hình đường dây dài: đèn mờ; qua máy tăng–hạ áp: đèn sáng (cần bộ máy biến áp) |
+| [x] | 10 · 61, 76, 74, 49 | newton3-02, trondeu-01, baotoandl-04, dd-qd-03 | **một buổi ở sân băng**: đẩy thành trượt lùi; đội hình xoay; cú ôm; một vòng sân |
+| [x] | 10 · 49, 52, 50 | dd-qd-02, dt-dctg-03, tdvt-02 | **một buổi xe điều khiển** trên nền có thước: tới–lùi, đồ thị d–t nhiều đoạn, nửa vòng tròn |
+| [x] | 12 · 9 | apsuatdongnang-03 | bóng bàn bẹp thả vào nước nóng, phồng lại |
+| [x] | 11 · 36 | dien-truong-01 | thước nhựa cọ tóc hút mẩu giấy khi chưa chạm |
+| [x] | 11 · 35 | coulomb-03 | hai quả cầu (hoặc bóng bay) tích điện treo chung điểm, dạt ra |
+| [x] | 10 · 76 | trondeu-04 | quay chậm giọt nước văng khỏi bánh xe đạp — theo tiếp tuyến |
+| [x] | 10 · 73 | dongluong-03 | trứng/quả bóng nước rơi xuống gối và xuống sàn |
+| [x] | 10 · 78 | biendang-04 | cân treo lò xo, treo thêm từng quả nặng |
+| [x] | 10 · 58, 67 | tonghopluc-03, thuchanhthl-03 | vật treo hai dây có lực kế, mở rộng góc → số lực kế tăng (một clip, hai bài) |
+| [x] | 10 · 66 | moment-luc-04 | thanh gỗ cân bằng trên giá nhọn, dịch điểm đỡ |
+| [x] | 9 · 88 | kinhlup-03 | ảnh ngọn nến qua thấu kính f = 10 cm ở 3 vị trí (thật ngược / không hứng được / ảo) |
+| [x] | 11 · 45 | do-sdd-pin-03 | vôn kế đo pin cũ: hở mạch 1,5 V, nối xe đồ chơi tụt hẳn |
+| [x] | 11 · 44 + 9 · 91 | nang-luong-dien-01, congsuat-02 | công tơ nhảy số khi chỉ bật ấm điện (một clip, hai bài) |
+| [x] | 11 · 31 | giaothoa-02 | hai loa cùng máy phát, đi ngang nghe to–nhỏ (clip có tiếng — ngoại lệ "không giọng") |
+| [x] | 12 · 127 | dttruong-03 | radio AM rè khi bật bếp từ |
+| [x] | 12 · 125 | mayphatdien-04 | mô hình đường dây dài: đèn mờ; qua máy tăng–hạ áp: đèn sáng (cần bộ máy biến áp) |
+
+→ 3/12/2026: cả nhóm B TỰ DỰNG (18 clip, không quay) theo thầy duyệt; bảng ở `so-clip-anh-dong.md` mục "Nhóm B vi_du". Chưa ghi DB.
 
 ## C. Không quay được → ảnh động SVG (`ve-hinh-dong`) hoặc clip tự dựng
 - [x] 12 · 4 · noinang-03 — thí nghiệm Joule (quả nặng rơi quay cánh khuấy)
