@@ -1,0 +1,247 @@
+[
+ {
+  "id": 1544688,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không cho g, cuối câu có ký tự lạ \"\\>\", thiếu yêu cầu làm tròn; lời giải không có dòng Đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô có khối lượng 4 tấn chuyển động thẳng đều trên đường nằm ngang với tốc độ 10 m/s, công suất của động cơ là 20 kW. Lấy $g = 10$ m/s². Hệ số ma sát giữa ô tô và mặt đường bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ô tô chuyển động thẳng đều trên đường ngang nên lực kéo cân bằng lực ma sát: $F_k = F_{ms} = \\mu mg$.</p><p class=\"text-base leading-relaxed my-2\">Lực kéo tính từ công suất: $F_k = \\dfrac{P}{v} = \\dfrac{20\\,000}{10} = 2000$ N.</p><p class=\"text-base leading-relaxed my-2\">Hệ số ma sát: $\\mu = \\dfrac{F_k}{mg} = \\dfrac{2000}{4000\\cdot 10} = 0{,}05$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,05.</p>"
+  }
+ },
+ {
+  "id": 1544689,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Hệ số ma sát ghi nhầm \"m=0,005,\" thay cho μ, g không đặt trong $…$; lời giải dài, không có dòng Đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đoàn tàu khối lượng 800 tấn chuyển động nhanh dần đều giữa hai điểm A và B cách nhau 2 km, tốc độ tăng từ 54 km/h đến 72 km/h. Hệ số ma sát lăn giữa bánh xe và đường ray là $\\mu = 0{,}005$; lấy $g = 10$ m/s². Công suất trung bình của đầu máy trên đoạn AB bằng bao nhiêu MW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m = 8\\cdot 10^{5}$ kg; $v_1 = 15$ m/s; $v_2 = 20$ m/s; $s = 2000$ m.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc của chuyển động nhanh dần đều: $a = \\dfrac{v_2^2 - v_1^2}{2s} = \\dfrac{20^2 - 15^2}{2\\cdot 2000} = 0{,}04375$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Định luật II Newton theo chiều chuyển động: $F - \\mu mg = ma$, nên $F = m(a + \\mu g) = 8\\cdot 10^{5}\\cdot(0{,}04375 + 0{,}05) = 75\\,000$ N.</p><p class=\"text-base leading-relaxed my-2\">Lực kéo không đổi nên công suất trung bình $P = F v_{tb}$ với $v_{tb} = \\dfrac{v_1 + v_2}{2} = 17{,}5$ m/s: $P = 75\\,000\\cdot 17{,}5 = 1{,}3125\\cdot 10^{6}$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,31 MW.</p>"
+  }
+ },
+ {
+  "id": 1544692,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không nói ô tô lên dốc đều và không cho g mà lời giải dùng a = 0, g = 10; α chưa đặt trong $…$; lời giải thiếu dòng Đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô khối lượng 2 tấn chuyển động thẳng đều lên một dốc nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang với tốc độ 10,8 km/h. Công suất của động cơ lúc này là 60 kW. Lấy $g = 10$ m/s². Hệ số ma sát giữa ô tô và mặt đường bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ô tô lên dốc thẳng đều nên hợp lực dọc mặt dốc bằng 0: $F = mg\\sin\\alpha + \\mu mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $v = 10{,}8$ km/h $= 3$ m/s; lực kéo: $F = \\dfrac{P}{v} = \\dfrac{60\\,000}{3} = 20\\,000$ N.</p><p class=\"text-base leading-relaxed my-2\">Hệ số ma sát: $\\mu = \\dfrac{F - mg\\sin\\alpha}{mg\\cos\\alpha} = \\dfrac{20\\,000 - 2000\\cdot 10\\cdot 0{,}5}{2000\\cdot 10\\cdot \\frac{\\sqrt{3}}{2}} \\approx 0{,}577$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,58.</p>"
+  }
+ },
+ {
+  "id": 1551753,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn, không có \"Sai vì…\" cho A, D và không có dòng Chọn B.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trung bình là công thực hiện được trong một đơn vị thời gian: $P = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $P = A\\cdot t$ cho thời gian càng dài thì công suất càng lớn, trái định nghĩa; đó là dạng sai của $A = Pt$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $P = F\\cdot d$ chính là công của lực, chưa chia cho thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1551757,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ một dòng công thức, thiếu giải thích phương án D, A và dòng Chọn C.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực không đổi, cùng hướng dịch chuyển nên công $A = Fd = F v_{tb} t$.</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình: $P = \\dfrac{A}{t} = F v_{tb}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $F v_{tb} t$ chính là công $A$, chưa chia cho thời gian; còn $\\dfrac{F}{v_{tb}}$ đảo phép tính, vận tốc lớn lại cho công suất nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551759,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn \"Bài nêu\", không nêu vì sao A, B, C sai và thiếu dòng Chọn D.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất tức thời $P = Fv$ áp dụng tại từng thời điểm khi lực cùng hướng với vận tốc, kể cả khi độ lớn của lực thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì lực vuông góc với vận tốc không sinh công nên công suất của nó bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì công thức dùng vận tốc tại từng lúc nên không đòi hỏi lực giữ nguyên độ lớn hay vật chuyển động thẳng đều.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551760,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đúng ý nhưng gộp một đoạn, chưa bác bỏ các phương án A, B, D và thiếu dòng Chọn C.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất tối đa của động cơ gần như cố định; từ $P = Fv$ suy ra $v = \\dfrac{P}{F}$.</p><p class=\"text-base leading-relaxed my-2\">Lên dốc cần lực kéo lớn hơn để thắng thêm thành phần trọng lực dọc dốc, nên vận tốc phải nhỏ lại; giảm số là đổi vận tốc lấy lực kéo.</p><p class=\"text-base leading-relaxed my-2\">Sai vì động cơ không yếu đi và hộp số không làm công suất vượt mức tối đa; thành phần trọng lực dọc dốc $mg\\sin\\alpha$ không phụ thuộc vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551762,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng, thiếu phần bác bỏ t = P/A, t = A·P và dòng Chọn B.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ định nghĩa công suất $P = \\dfrac{A}{t}$, chuyển vế được thời gian thực hiện công: $t = \\dfrac{A}{P}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $t = \\dfrac{P}{A}$ đảo tử và mẫu: công suất lớn hơn lại cho thời gian dài hơn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $t = A\\cdot P$ có đơn vị J·W, không phải giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1551763,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng, chưa nêu lỗi của phương án tăng gấp đôi và không đổi, thiếu dòng Chọn D.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất không đổi nên từ $P = Fv$ suy ra $F = \\dfrac{P}{v}$: lực kéo tỉ lệ nghịch với vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc tăng gấp đôi thì lực kéo giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"tăng gấp đôi\" coi $F$ tỉ lệ thuận với $v$; \"không thay đổi\" quên rằng tích $Fv$ phải luôn bằng $P$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551767,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên 4 ý với câu 1553391 trong cùng lô, chỉ đảo thứ tự; giữ 1553391 vì thứ tự ý đi từ nhận biết đến vận dụng."
+ },
+ {
+  "id": 1551769,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9"
+  ],
+  "ly_do": "Ý \"vận tốc nhỏ thì lực kéo lớn\" và ý \"lực kéo tỉ lệ thuận với vận tốc\" là một khái niệm, ý này lộ đáp án ý kia; bối cảnh lên dốc không được dùng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Công suất của động cơ liên hệ với lực kéo và vận tốc theo $P = Fv$.",
+     "answer": true
+    },
+    {
+     "text": "Với công suất không đổi, vận tốc càng nhỏ thì lực kéo càng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Khi lên dốc, xe vẫn giữ được tốc độ như trên đường bằng vì công suất không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Chuyển sang số nhẹ làm tăng công suất tối đa của động cơ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Lực kéo cùng hướng chuyển động nên công suất của động cơ $P = Fv$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với $P$ không đổi, $F = \\dfrac{P}{v}$ nên vận tốc càng nhỏ thì lực kéo càng lớn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lên dốc cần lực kéo lớn hơn để thắng thêm thành phần trọng lực dọc dốc, nên với cùng công suất tối đa xe phải chạy chậm hơn chứ không giữ được tốc độ cũ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công suất tối đa do động cơ quyết định; chuyển số chỉ đổi vận tốc lấy lực kéo chứ không tăng công suất.</p>",
+   "distractorNotes": {
+    "2": "Lên dốc cần lực kéo lớn hơn mà $F = P/v$ với $P$ đã tối đa, nên tốc độ phải giảm.",
+    "3": "Hộp số không tạo thêm công suất, chỉ đổi vận tốc lấy lực kéo."
+   }
+  }
+ },
+ {
+  "id": 1551770,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ý b dùng chữ \"kiểm lại\" mơ hồ; lời giải gộp một đoạn, không tách a)–d) Đúng/Sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Vì nâng đều nên lực kéo bằng trọng lượng của cabin cùng người, $F = mg$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình của lực kéo có thể tính bằng $P = Fv$ với $v = d/t$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu thang chạy chậm hơn thì công của lực kéo nhỏ hơn.",
+     "answer": false
+    },
+    {
+     "text": "Nếu thang chạy chậm hơn thì công suất của lực kéo nhỏ hơn.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nâng đều nên gia tốc bằng 0, lực kéo cân bằng trọng lực: $F = mg$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lực không đổi, cùng hướng dịch chuyển nên $P = \\dfrac{Fd}{t} = Fv$ với $v = \\dfrac{d}{t}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công $A = Fd = mgd$ chỉ phụ thuộc lực kéo và độ cao, không phụ thuộc thời gian nên công không đổi chứ không nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công không đổi mà thời gian dài hơn nên $P = \\dfrac{A}{t}$ nhỏ hơn.</p>"
+  }
+ },
+ {
+  "id": 1551771,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý d \"công suất tức thời luôn bằng công suất trung bình\" không sai dứt khoát: ô tô chạy với công suất không đổi (lực giảm khi vận tốc tăng) thì hai giá trị bằng nhau.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Công suất trung bình được tính cho cả khoảng thời gian bằng $\\dfrac{A}{t}$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời tại một lúc bằng $F v$ với $v$ là vận tốc tức thời lúc đó.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời chỉ tính được khi lực kéo không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Nếu lực kéo không đổi thì công suất tức thời lúc vận tốc lớn nhỏ hơn lúc vận tốc nhỏ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Công suất trung bình bằng tổng công chia tổng thời gian: $P_{tb} = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lực kéo cùng hướng chuyển động nên công suất tức thời $P = Fv$, với $v$ là vận tốc tại lúc đó.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $P = Fv$ áp dụng tại từng thời điểm nên vẫn đúng khi lực kéo thay đổi, không cần lực không đổi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $F$ không đổi, $P = Fv$ tỉ lệ thuận với $v$ nên lúc vận tốc lớn công suất tức thời lớn hơn chứ không nhỏ hơn.</p>",
+   "distractorNotes": {
+    "2": "Điều kiện lực không đổi chỉ cần cho $P = F v_{tb}$; công suất tức thời vẫn đúng khi $F$ thay đổi.",
+    "3": "Lực không đổi thì $P = Fv$ tăng theo $v$, đảo chiều tỉ lệ là sai."
+   }
+  }
+ },
+ {
+  "id": 1553391,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một câu gộp, không tách từng ý a)–d) với Đúng/Sai và lý do.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Thời gian $t$ ở mẫu số nên công suất tỉ lệ nghịch với thời gian chứ không tỉ lệ thuận.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nhân hai vế của $P = \\dfrac{A}{t}$ với $t$ được $A = Pt$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t$ không đổi, $A$ ở tử số nên $A$ tăng 3 lần thì $P$ tăng 3 lần.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $A$ không đổi, $t$ tăng 2 lần thì $P = \\dfrac{A}{t}$ giảm 2 lần.</p>"
+  }
+ },
+ {
+  "id": 1553393,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên bối cảnh và 4 ý với câu 1551769 (chỉ đảo hai ý cuối); giữ 1551769 bản viết lại."
+ },
+ {
+  "id": 1553394,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên 4 ý thang máy với câu 1551770, chỉ đảo thứ tự và đưa ý vận dụng lên đầu."
+ },
+ {
+  "id": 1553395,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên bối cảnh ô tô và 4 ý với câu 1551771, chỉ đảo thứ tự ý."
+ }
+]
