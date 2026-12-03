@@ -11,6 +11,7 @@ import {
   type QuestionStatus,
 } from "@/features/exams/types";
 import QuestionCard from "@/components/exams/QuestionCard";
+import { chumOf } from "@/features/exams/cau-chum";
 import ReportQuestionButton from "@/components/exams/ReportQuestionButton";
 
 /** Ô số trong bảng câu hỏi — cùng tông màu với thẻ trạng thái của QuestionCard. */
@@ -154,7 +155,7 @@ export default function ExamReviewPager({ questions, responses, renderAbove, exa
       {renderAbove?.(cur)}
       {/* Bọc .exam-paper như màn làm bài (ExamRunner): cùng font Tinos, cùng cỡ chữ 17–18px. */}
       <div className="exam-paper">
-        <QuestionCard index={cur + 1} question={questions[cur]} response={responses[cur]} review />
+        <QuestionCard index={cur + 1} question={questions[cur]} response={responses[cur]} review chum={chumOf(questions, cur)} />
       </div>
 
       {examId != null && (

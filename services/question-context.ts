@@ -44,7 +44,8 @@ export function contextDependencyWarning(nums: number[]): string | null {
  *  Gồm cả phương án/ý/đáp án để hai câu cùng đề bài nhưng khác lựa chọn không bị coi là một. */
 export function questionKey(q: AnyQuestion): string {
   const clean = (t: string) => t.replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim().toLowerCase();
-  const parts = [q.question];
+  // Câu chùm: hai chùm khác thông tin chung mà câu hỏi giống chữ ("Tính cường độ dòng điện…") không phải một câu.
+  const parts = q.dan ? [q.dan, q.question] : [q.question];
   if (q.type === "multiple_choice") parts.push(...q.options);
   else if (q.type === "true_false") parts.push(...(q.statements ?? []).map((s) => s.text));
   // Bản lược đáp án không có `answer` → khoá chỉ dựa vào đề bài (đủ để khử câu trùng giữa các đề).

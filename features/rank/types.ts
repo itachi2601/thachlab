@@ -471,11 +471,13 @@ export const GATE_LEVEL_LABELS: Record<GateLevel, string> = {
   kho: "Khó",
 };
 
-/** Câu hỏi RPC gửi cho em: không có đáp án, lời giải, nhãn chủ đề/mức; đúng–sai chỉ còn chữ từng ý. */
-export type GateQuestion =
+/** Câu hỏi RPC gửi cho em: không có đáp án, lời giải, nhãn chủ đề/mức; đúng–sai chỉ còn chữ từng ý.
+ *  `dan`: thông tin chung của câu chùm (rank_gate_public_question giữ mọi khoá không phải đáp án). */
+export type GateQuestion = { dan?: string } & (
   | { qid: number; type: "multiple_choice"; question: string; options: string[] }
   | { qid: number; type: "true_false"; question: string; statements: { text: string }[] }
-  | { qid: number; type: "short_answer"; question: string };
+  | { qid: number; type: "short_answer"; question: string }
+);
 
 export interface GateStart {
   attemptId: number;

@@ -33,6 +33,13 @@ interface QuestionTags {
   /** Giáo viên đã bấm "Bỏ qua cảnh báo" cho câu này (lib/question-lint.ts bắt nhầm) — câu không còn bị chặn Lưu/Đăng.
    *  question_content_hash() loại khoá này (migration 20261011…_question_bank_lint_flags) để không sinh câu trùng. */
   lint_ignored?: boolean;
+  /** Câu chùm kiểu đề Bộ ("Nội dung câu 1 và 2: …"): html THÔNG TIN CHUNG, chép giống hệt vào mọi câu
+   *  của chùm để câu rút lẻ (luyện tập, phụ đạo, thăng hạng) vẫn tự đủ. `question` chỉ còn phần hỏi riêng. */
+  dan?: string;
+  /** Mã chùm trong đề ("g1", "g2"…): câu LIỀN NHAU cùng mã được gói chung một khung. Xem features/exams/cau-chum.ts. */
+  nhom?: string;
+  /** Câu dùng kết quả câu trước trong chùm (vd câu 6 tính từ đáp số câu 5) — để phân tích "đúng câu 1, sai câu 2". */
+  noiCauTruoc?: boolean;
 }
 
 export interface MultipleChoiceQuestion extends QuestionTags {

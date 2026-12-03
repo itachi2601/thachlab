@@ -11,6 +11,7 @@ import ConfirmDialog from "@/components/ui/ConfirmDialog";
 import Button from "@/components/ui/Button";
 import QuestionCard from "@/components/exams/QuestionCard";
 import QuestionSlide from "@/components/exams/QuestionSlide";
+import { chumListProps, chumOf, runsByChum } from "@/features/exams/cau-chum";
 import { LazyErrorBoundary } from "@/components/ui/LazyErrorBoundary";
 import type {
   ExamForTaking,
@@ -442,6 +443,7 @@ export default function ExamRunner({
                     response={blanks[i]}
                     review
                     selfCheck
+                    {...chumListProps(exam.questions, i)}
                   />
                 ))}
               </div>
@@ -626,7 +628,9 @@ export default function ExamRunner({
                       {QUESTION_TYPE_LABELS[section.type]} · {section.indices.length} câu
                     </div>
                     <div className="flex flex-wrap gap-2">
-                      {section.indices.map((i) => {
+                      {runsByChum(exam.questions, section.indices).map((run) => {
+                        // Câu chùm: các ô cùng thông tin chung nằm trong một viền đứt để HS biết chúng đi cùng nhau.
+                        const chips = run.map((i) => {
                         const item = exam.questions[i];
                         const state = answerState(item, responses[i]);
                         const flagged = flags.has(i);
@@ -657,6 +661,18 @@ export default function ExamRunner({
                               <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-amber-400" />
                             )}
                           </button>
+                        );
+                        });
+                        return run.length > 1 ? (
+                          <span
+                            key={`chum-${run[0]}`}
+                            title={`Câu ${run[0] + 1}–${run[run.length - 1] + 1} dùng chung thông tin`}
+                            className="flex gap-1 rounded-xl border border-dashed border-line-strong p-0.5"
+                          >
+                            {chips}
+                          </span>
+                        ) : (
+                          chips
                         );
                       })}
                     </div>
@@ -693,6 +709,7 @@ export default function ExamRunner({
         <QuestionSlide slideKey={cur}>
           <QuestionCard
             index={cur + 1}
+            chum={chumOf(exam.questions, cur)}
             question={check ? check.question : q}
             response={responses[cur]}
             review={isChecked}

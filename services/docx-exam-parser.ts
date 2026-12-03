@@ -20,7 +20,7 @@
  * điền nốt trong trình sửa — không tự đoán đáp án.
  */
 
-import { parseExamLatex } from "@/services/exam-latex-parser";
+import { CHUM_HEAD_RE, parseExamLatex } from "@/services/exam-latex-parser";
 import { estimateDuration } from "@/features/exams/duration";
 import { BUNDLE_SCHEMA, type LessonBundle } from "@/services/lesson-import";
 import type { RasterImageInput } from "@/services/lesson-media";
@@ -76,7 +76,9 @@ function applyStarAnswers(text: string): { text: string; count: number } {
   };
 
   for (const line of text.split("\n")) {
-    if (QUESTION_LINE.test(line) || PART_LINE.test(line)) flush();
+    // Dòng mở đầu câu chùm ("Nội dung câu 1 và 2: …") cũng khép câu trước — "Đáp án" của câu trước phải nằm TRƯỚC
+    // đoạn thông tin chung, không thì bị cuốn vào đoạn đó.
+    if (QUESTION_LINE.test(line) || PART_LINE.test(line) || CHUM_HEAD_RE.test(line)) flush();
     out.push(
       line.replace(/(^|[\s\t(])\*\s*([A-Da-d])([.)])/g, (_m, before: string, letter: string, punct: string) => {
         if (letter === letter.toUpperCase()) upper.push(letter);

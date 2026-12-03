@@ -383,13 +383,88 @@ function parseBlock(
   return q;
 }
 
-/** Cắt một vùng văn bản theo mốc "Câu n." thành từng khối câu. */
-function splitQuestions(section: string): string[] {
-  const marker = /(?:^|\n)\s*(?:\\textbf\{)?\s*C[âa]u\s*\d+\s*[.:)]\s*\}?/i;
+/**
+ * Dòng mở đầu THÔNG TIN CHUNG của câu chùm kiểu đề Bộ (đứng riêng trước "Câu n."):
+ *   "Nội dung câu 1 và 2: Một thanh kim loại…"   "Sử dụng các thông tin sau cho Câu 3 và Câu 4:"
+ *   "Dùng dữ kiện sau để trả lời câu 5 đến câu 7:"
+ * Bắt buộc ≥ 2 số câu nối bằng "và / , / đến / –" + dấu hai chấm, và (ở splitQuestionsWithChum) số đầu phải đúng số của
+ * mốc "Câu n." ngay sau — lời giải "Dùng dữ kiện câu 1: …" không bị bắt nhầm.
+ */
+export const CHUM_HEAD_RE =
+  /^\s*(?:\\text(?:bf|it)\{|\\emph\{)?\s*(?:N[ộo]i\s+dung\s+(?:cho\s+|c[ủu]a\s+)?c[âa]u|(?:S[ửu]\s+d[ụu]ng|D[ùu]ng|[ĐD][ọo]c)\s+(?:c[áa]c\s+)?(?:th[ôo]ng\s+tin|d[ữu]\s+ki[ệe]n|d[ữu]\s+li[ệe]u|s[ốo]\s+li[ệe]u|[đd]o[ạa]n\s+(?:v[ăa]n|th[ôo]ng\s+tin)|n[ộo]i\s+dung)[^\n:：]{0,60}?c[âa]u)\s*\d+\s*(?:,|v[àa]|[đd][ếe]n|t[ớo]i|[-–—])\s*(?:c[âa]u\s*)?\d+[^\n:：]{0,40}?\}?\s*[:：]\s*\}?/i;
+
+/** Số câu dùng chung thông tin, đọc từ dòng mở đầu: "câu 1 và 2" → 2, "câu 5 đến câu 7" / "5–7" → 3. */
+function chumSize(head: string): number {
+  const nums = (head.match(/\d+/g) ?? []).map(Number);
+  if (nums.length >= 2 && /\d\s*(?:đến|tới|[-–—])\s*(?:c[âa]u\s*)?\d/i.test(head)) {
+    const n = nums[nums.length - 1] - nums[0] + 1;
+    if (n >= 1 && n <= 6) return n;
+  }
+  const n = new Set(nums).size;
+  return n >= 1 && n <= 6 ? n : 2;
+}
+
+/** Cắt đoạn thông tin chung khỏi cuối một khối (lời dẫn / lời giải câu trước). Dòng "Đáp án:" / nhãn "Chủ đề:"
+ *  nằm sau đoạn đó (docx thêm "Đáp án" từ dấu * vào cuối khối) vẫn thuộc câu trước nên trả lại. */
+function cutChum(
+  block: string,
+  fromLine: number,
+  nextNum: number | null,
+): { rest: string; chum: { dan: string; size: number } | null } {
+  const lines = block.split("\n");
+  for (let k = fromLine; k < lines.length; k += 1) {
+    const m = lines[k].match(CHUM_HEAD_RE);
+    // Số câu đầu của chùm phải đúng số mốc "Câu n." kế tiếp; không thì đây là câu văn thường (lời giải…), để nguyên.
+    if (!m || nextNum === null || Number(m[0].match(/\d+/)?.[0]) !== nextNum) continue;
+    const back: string[] = [];
+    const danLines: string[] = [lines[k].slice(m[0].length)];
+    for (const l of lines.slice(k + 1)) {
+      if (ANSWER_FIELD_RE.test(l.trim()) || TAG_LINE_RE.test(l.trim())) back.push(l);
+      else danLines.push(l);
+    }
+    const dan = inlineLatex(danLines.join("\n"));
+    return { rest: [...lines.slice(0, k), ...back].join("\n"), chum: dan ? { dan, size: chumSize(m[0]) } : null };
+  }
+  return { rest: block, chum: null };
+}
+
+/**
+ * Như splitQuestions nhưng nhận câu chùm: đoạn "Nội dung câu 1 và 2: …" (đứng trước câu đầu của chùm — nên bị
+ * dính vào cuối khối câu trước, hoặc nằm ở phần mở đầu PHẦN) được cắt ra, gắn `dan` + `nhom` cho đúng số câu
+ * kế tiếp. Không còn kiểu "đoạn dẫn lạc" dính vào câu trước (scripts/sua-de-dan-lac.mts).
+ */
+function splitQuestionsWithChum(section: string, nextGroup: () => string): { block: string; dan?: string; nhom?: string }[] {
+  const marker = /(?:^|\n)\s*(?:\\textbf\{)?\s*C[âa]u\s*(\d+)\s*[.:)]\s*\}?/i;
+  // split có nhóm bắt số câu: [mở đầu, số1, khối1, số2, khối2, …]
+  const pieces = section.split(new RegExp(marker.source, "gi"));
   const hasMarker = marker.test(section);
-  const parts = section.split(new RegExp(marker.source, "gi"));
-  const body = hasMarker ? parts.slice(1) : parts;
-  return body.map((p) => p.trim()).filter(Boolean);
+  const nums: number[] = [];
+  const parts: string[] = [pieces[0] ?? ""];
+  for (let k = 1; k < pieces.length; k += 2) {
+    nums.push(Number(pieces[k]));
+    parts.push(pieces[k + 1] ?? "");
+  }
+  let pending: { dan: string; left: number; nhom: string } | null = null;
+  const take = (c: { dan: string; size: number } | null) => {
+    if (c) pending = { dan: c.dan, left: c.size, nhom: nextGroup() };
+  };
+  if (hasMarker) take(cutChum(parts[0] ?? "", 0, nums[0] ?? null).chum);
+  const body = hasMarker ? parts.slice(1) : [section];
+  const out: { block: string; dan?: string; nhom?: string }[] = [];
+  for (const [k, raw] of body.entries()) {
+    // Dòng 0 là chính đề câu này ("Câu 3. Sử dụng thông tin…" thì đó là lời dẫn của câu 3) — chỉ dò từ dòng 1.
+    const { rest, chum } = hasMarker ? cutChum(raw.trim(), 1, nums[k + 1] ?? null) : { rest: raw.trim(), chum: null };
+    const block = rest.trim();
+    if (!block) continue;
+    const cur = pending as { dan: string; left: number; nhom: string } | null;
+    if (cur && cur.left > 0) {
+      out.push({ block, dan: cur.dan, nhom: cur.nhom });
+      cur.left -= 1;
+      if (cur.left === 0) pending = null;
+    } else out.push({ block });
+    take(chum);
+  }
+  return out;
 }
 
 export function parseExamLatex(latexInput: string, opts: ExamParseOptions = {}): ExamParseResult {
@@ -437,6 +512,8 @@ export function parseExamLatex(latexInput: string, opts: ExamParseOptions = {}):
   // dẫn bình thường bắt đầu đoạn văn bằng "Phần trăm…"/"Phần công…"/"Phần ứng…" cũng bị nhận
   // nhầm thành ranh giới PHẦN mới, cắt đôi đề và làm sai loại câu (trắc nghiệm/đúng-sai/ngắn)
   // của mọi câu phía sau mốc giả đó.
+  let groupCount = 0;
+  const nextGroup = () => `g${++groupCount}`;
   const partSplit = latex.split(/(?:^|\n)\s*(?:\\(?:sub)?section\*?\{)?\s*(PH[ẦA]N\s+(?:[IVXivx]+|\d+)\b[^\n}]*)\}?/i);
   if (partSplit.length >= 3) {
     for (let i = 1; i < partSplit.length; i += 2) {
@@ -445,9 +522,14 @@ export function parseExamLatex(latexInput: string, opts: ExamParseOptions = {}):
         warnings.push(`Không nhận ra loại phần: "${partSplit[i].trim().slice(0, 40)}"`);
         continue;
       }
-      for (const block of splitQuestions(partSplit[i + 1] ?? "")) {
+      for (const { block, dan, nhom } of splitQuestionsWithChum(partSplit[i + 1] ?? "", nextGroup)) {
         const q = parseBlock(block, kind, questions.length + 1, warnings, lenient);
-        if (q) questions.push(q);
+        if (!q) continue;
+        if (dan && nhom) {
+          q.dan = dan;
+          q.nhom = nhom;
+        }
+        questions.push(q);
       }
     }
   } else {

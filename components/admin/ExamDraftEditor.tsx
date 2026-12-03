@@ -29,7 +29,14 @@ const TYPE_LABELS: Record<EditableType, string> = {
 
 /** Đổi loại câu nhưng giữ lại đề bài và lời giải đã có. */
 function changeType(q: ExamQuestion, type: EditableType): ExamQuestion {
-  const base = { question: q.question, explanation: q.explanation, topic: q.topic, form: q.form };
+  const base = {
+    question: q.question,
+    explanation: q.explanation,
+    topic: q.topic,
+    form: q.form,
+    // Câu chùm: đổi loại câu vẫn giữ thông tin chung + mã chùm.
+    ...(q.dan ? { dan: q.dan, nhom: q.nhom, noiCauTruoc: q.noiCauTruoc } : {}),
+  };
   if (type === "multiple_choice")
     return { ...base, type, options: ["", "", "", ""], answer: -1 } as MultipleChoiceQuestion;
   if (type === "true_false")
@@ -134,7 +141,14 @@ export default function ExamDraftEditor({
     setExam({ questions: next });
   }
   function update(index: number, next: ExamQuestion) {
-    setQuestions(questions.map((q, i) => (i === index ? next : q)));
+    const prev = questions[index];
+    // Sửa thông tin chung của câu chùm ở một câu → chép sang mọi câu cùng `nhom` (các bản sao phải giống hệt).
+    const danChanged = !!prev?.nhom && next.nhom === prev.nhom && next.dan !== prev.dan;
+    setQuestions(
+      questions.map((q, i) =>
+        i === index ? next : danChanged && q.nhom === prev.nhom ? ({ ...q, dan: next.dan } as ExamQuestion) : q,
+      ),
+    );
   }
   function move(index: number, delta: number) {
     const target = index + delta;
@@ -407,6 +421,17 @@ function QuestionCardEditor({
 
       {issues.length > 0 && <p className="text-[12px] text-amber-300">Còn thiếu: {issues.join(" · ")}</p>}
 
+      {q.dan !== undefined && (
+        <label className="block text-xs font-semibold text-slate-400">
+          Thông tin chung (câu chùm {q.nhom ?? ""}) — sửa ở đây áp cho mọi câu cùng chùm
+          <textarea
+            value={htmlToEditable(q.dan)}
+            onChange={(e) => onChange({ ...q, dan: editableToHtml(e.target.value) })}
+            rows={3}
+            className={`${inputCls} mt-1 font-mono text-xs`}
+          />
+        </label>
+      )}
       <textarea
         value={htmlToEditable(q.question)}
         onChange={(e) => onChange({ ...q, question: editableToHtml(e.target.value) })}

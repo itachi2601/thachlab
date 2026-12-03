@@ -2,6 +2,7 @@
 
 import { Flag } from "lucide-react";
 import QuestionCard from "@/components/exams/QuestionCard";
+import { chumOf } from "@/features/exams/cau-chum";
 import {
   isAnswered,
   questionSeconds,
@@ -102,7 +103,7 @@ export default function PracticeRunningView({
         })}
       </div>
 
-      <QuestionCard index={cur + 1} question={q} response={responses[cur]} onChange={onAnswer} />
+      <QuestionCard index={cur + 1} question={q} response={responses[cur]} onChange={onAnswer} chum={chumOf(questions, cur)} />
 
       <div className="flex flex-wrap items-center gap-2">
         <button

@@ -11,6 +11,7 @@ import {
 import Html from "@/components/exams/ContentHtml";
 import { allDistractorHints, distractorHints } from "@/features/lessons/practice-step";
 import Badge from "@/components/ui/Badge";
+import type { ChumInfo } from "@/features/exams/cau-chum";
 
 const LETTERS = ["A", "B", "C", "D"];
 const TF_LABELS = ["a)", "b)", "c)", "d)"];
@@ -93,6 +94,10 @@ interface Props {
   selfCheck?: boolean;
   /** Giáo viên/trợ giảng: hiện lý do của MỌI phương án sai, không chỉ phương án người xem chọn. Tự bật khi `selfCheck`. */
   showAllNotes?: boolean;
+  /** Câu chùm (features/exams/cau-chum.ts `chumOf`): nhãn "Sử dụng thông tin sau cho Câu 1 và Câu 2". Thiếu → nhãn chung. */
+  chum?: ChumInfo | null;
+  /** Danh sách nhiều câu: câu thứ hai trở đi của chùm thu gọn thông tin chung (đã hiện ở câu đầu). Mặc định mở. */
+  danCollapsed?: boolean;
 }
 
 export default function QuestionCard({
@@ -103,6 +108,8 @@ export default function QuestionCard({
   review = false,
   selfCheck = false,
   showAllNotes = false,
+  chum = null,
+  danCollapsed = false,
 }: Props) {
   // Chỗ duy nhất ép kiểu: khi review=false thẻ không đọc answer/explanation (xem các nhánh `review &&` bên dưới),
   // còn review=true thì nơi gọi luôn đưa câu đủ đáp án (sau khi nộp / staff / check_practice_answer).
@@ -116,6 +123,22 @@ export default function QuestionCard({
 
   return (
     <div className={`exam-paper rounded-2xl border bg-panel p-5 ${border}`}>
+      {q.dan && (
+        // Thông tin chung của câu chùm nằm NGAY trên câu hỏi, cùng màn (N8 – chữ và hình cạnh nhau);
+        // <details> để câu sau của chùm thu gọn được mà vẫn mở lại bằng một chạm (D2: summary ≥ 44px).
+        <details
+          open={!danCollapsed}
+          className="group mb-4 rounded-xl border border-line border-l-4 border-l-primary/60 bg-bg"
+        >
+          <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 px-4 py-2 text-sm font-semibold text-muted [&::-webkit-details-marker]:hidden">
+            <ChevronDown size={16} className="shrink-0 -rotate-90 transition-transform group-open:rotate-0" aria-hidden />
+            <span className="italic">{chum?.label ?? "Sử dụng thông tin sau"}</span>
+          </summary>
+          <div className="exam-content px-4 pb-4 text-ink">
+            <Html html={q.dan} />
+          </div>
+        </details>
+      )}
       <div className="flex items-start gap-3">
         <p className="exam-content min-w-0 flex-1 font-medium text-ink">
           <span className="mr-1 font-semibold text-primary">Câu {index}.</span>

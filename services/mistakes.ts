@@ -22,6 +22,8 @@ export interface MistakeQuestionItem {
   kind?: "trap" | "ok";
   type: "multiple_choice" | "true_false" | "short_answer";
   question: string;
+  /** Thông tin chung của câu chùm (mistake_q_public từ migration 20261203100000). */
+  dan?: string;
   options: string[];
   statements: { text: string }[];
 }

@@ -79,7 +79,7 @@ async function rasterize(src: string): Promise<AiImage | null> {
 
 /** Hình của câu `q` theo thứ tự xuất hiện (đề → phương án/ý → lời giải), tối đa MAX_PER_QUESTION. */
 export async function questionImagesForAi(q: ExamQuestion, fixSrc: (html: string) => string = (h) => h): Promise<AiImage[]> {
-  const parts = [q.question];
+  const parts = q.dan ? [q.dan, q.question] : [q.question];
   if (q.type === "multiple_choice") parts.push(...q.options);
   else if (q.type === "true_false") parts.push(...q.statements.map((s) => s.text));
   parts.push(q.explanation);

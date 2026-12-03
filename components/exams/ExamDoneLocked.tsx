@@ -6,6 +6,7 @@ import { useAuth } from "@/components/auth/AuthProvider";
 import Badge from "@/components/ui/Badge";
 import Html from "@/components/exams/ContentHtml";
 import { fetchWrongNotes, type WrongNote } from "@/services/exam-server";
+import { chumListProps } from "@/features/exams/cau-chum";
 import { isAnswered, type ExamQuestionPublic, type QuestionResponse } from "@/features/exams/types";
 
 function formatClock(totalSeconds: number) {
@@ -97,7 +98,7 @@ export default function ExamDoneLocked({
                   <span className="ml-2 text-sm text-muted">Màu xanh là ý đã chọn, chưa phải đáp án đúng.</span>
                 )}
               </div>
-              <QuestionCard index={i + 1} question={q} response={responses[i]} />
+              <QuestionCard index={i + 1} question={q} response={responses[i]} {...chumListProps(questions, i)} />
               {notes
                 .filter((n) => n.question_index === i)
                 .map((n) => (
