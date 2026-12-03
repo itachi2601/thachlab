@@ -1,0 +1,221 @@
+[
+ {
+  "id": 1549187,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "1/300 s và 5/300 s.",
+    "5/300 s.",
+    "1/600 s và 3/500 s.",
+    "1/300 s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện chạy qua một đoạn mạch có biểu thức i = $I_{0}$cos100πt (u đo bằng vôn, t đo bằng giây). Trong khoảng thời gian từ 0 đến 0,01 (s) cường độ dòng điện tức thời có giá trị bằng 0,5.$I_{0}$ vào những thời điểm</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng $0\\to0{,}01$ s ứng với $100\\pi t\\in[0;\\pi]$.</p><p class=\"text-base leading-relaxed my-2\">$i=0{,}5I_0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\cos100\\pi t=\\frac{1}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow100\\pi t=\\frac{\\pi}{3}$ (nghiệm $\\frac{5\\pi}{3}$ nằm ngoài khoảng).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\frac{1}{300}$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549188,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "$\\frac{3}{200}\\left( s \\right)$ và $\\frac{5}{600}\\left( s \\right)$.",
+    "$\\frac{1}{400}\\left( s \\right)$ và $\\frac{2}{400}\\left( s \\right)$",
+    "$\\frac{1}{500}\\left( s \\right)$ và $\\frac{3}{500}\\left( s \\right)$.",
+    "$\\frac{1}{200}\\left( s \\right)$ và $\\frac{7}{600}\\left( s \\right)$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp hai đầu đoạn mạch có biểu thức $u=200cos\\left( 100\\pi t+5\\pi/6 \\right)$ (U đo bằng vôn, t đo bằng giây). Trong khoảng thời gian từ 0 đến 0,02 s điện áp tức thời có giá trị bằng 100V vào những thời điểm?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=100$ V</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\cos(100\\pi t+\\frac{5\\pi}{6})=\\frac{1}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow100\\pi t+\\frac{5\\pi}{6}=\\pm\\frac{\\pi}{3}+2k\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Trong $0\\to0{,}02$ s pha $100\\pi t\\in[0;2\\pi]$.</p><p class=\"text-base leading-relaxed my-2\">Nghiệm 1: $100\\pi t=-\\frac{\\pi}{2}+2\\pi=\\frac{3\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\frac{3}{200}$ s.</p><p class=\"text-base leading-relaxed my-2\">Nghiệm 2: $100\\pi t=-\\frac{7\\pi}{6}+2\\pi=\\frac{5\\pi}{6}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\frac{5}{600}$ s.</p><p class=\"text-base leading-relaxed my-2\">Các nghiệm khác ngoài khoảng $[0;0{,}02]$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549189,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$12089\\cdot\\frac{T}{6}$.",
+    "$12055\\cdot\\frac{T}{6}$.",
+    "$12059\\cdot\\frac{T}{6}$.",
+    "$12083\\cdot\\frac{T}{6}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp giữa hai đầu một đoạn mạch có biểu thức$u=U_{0}cos\\left( 2\\pi t/T \\right)$. Tính từ thời điểm $ t=0$, thì thời điểm lần thứ 2014 mà $ u=0,5\\cdot U_{0}$ và đang tăng là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=0{,}5U_0$ và đang tăng ứng với pha $\\frac{2\\pi t}{T}=-\\frac{\\pi}{3}+2k\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=T(k-\\frac{1}{6})$, lần đầu tiên ứng với $k=1$: $t=\\frac{5T}{6}$.</p><p class=\"text-base leading-relaxed my-2\">Lần thứ 2014 ứng với $k=2014$: $t=T(2014-\\frac{1}{6})=\\frac{12083T}{6}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549190,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\frac{12049}{1440}\\left( s \\right)$.",
+    "$\\frac{24097}{1200}\\left( s \\right)$.",
+    "$\\frac{24113}{1440}\\left( s \\right)$.",
+    "$\\frac{22049}{1440}\\left( s \\right)$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều qua một đoạn mạch có biểu thức $i=I_{0}cos\\left( 100\\pi t-\\pi/3 \\right)(A)$ (t đo bằng giây). Thời điểm thứ 2009 cường độ dòng điện tức thời $ I=I_{0}/\\sqrt{2}$ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=\\frac{I_0}{\\sqrt{2}}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\cos(100\\pi t-\\frac{\\pi}{3})=\\frac{\\sqrt{2}}{2}$, pha $=\\pm\\frac{\\pi}{4}+2k\\pi$. Mỗi chu kì có 2 lần.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$ pha là $-\\frac{\\pi}{3}$, lần thứ nhất pha $=-\\frac{\\pi}{4}$; lần lẻ thứ $2n+1$ có pha $-\\frac{\\pi}{4}+2n\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Lần thứ 2009 ứng với $n=1004$: $100\\pi t-\\frac{\\pi}{3}=-\\frac{\\pi}{4}+2008\\pi$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow100\\pi t=2008\\pi+\\frac{\\pi}{12}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=20{,}08+\\frac{1}{1200}=\\frac{24097}{1200}$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549191,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "0,004 s.",
+    "0,005 s.",
+    "0,006s.",
+    "0,007 s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một thiết bị điện được đặt dưới điện áp xoay chiều tần số 50 (Hz) có giá trị hiệu dụng 220 (V) và pha ban đầu không. Thiết bị chỉ hoạt động khi điện áp tức thời có độ lớn không nhỏ hơn 220 (V). Xác định thời gian thiết bị hoạt động trong nửa chu kì của dòng điện xoay chiều.</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$U_0=220\\sqrt{2}$ V, thiết bị hoạt động khi $|u|\\ge220$ V</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow|\\cos\\varphi|\\ge\\frac{1}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Trong nửa chu kì, pha nằm trong $[\\frac{\\pi}{4};\\frac{3\\pi}{4}]$, ứng với thời gian $\\frac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\frac{1}{50}=0{,}02$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta t=0{,}005$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549220,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "−100 V.",
+    "$100\\sqrt{3}V$",
+    "$-100\\sqrt{2}V$",
+    "200 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Tại thời điểm t, điện áp $u=200\\sqrt{2}cos\\left( 100\\pi t-\\frac{\\pi}{2} \\right)$ (trong đó u tính bằng V, t tính bằng s) có giá trị bằng $100\\sqrt{2} V$ và đang giảm. Sau thời điểm đó $\\frac{1}{300}s$, điện áp này có giá trị là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=100\\sqrt{2}=\\frac{U_0}{2}$ ($U_0=200\\sqrt{2}$) và đang giảm nên pha hiện tại là $\\frac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Sau $\\frac{1}{300}$ s pha tăng thêm $100\\pi\\cdot\\frac{1}{300}=\\frac{\\pi}{3}$, thành $\\frac{2\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow u=200\\sqrt{2}\\cos\\frac{2\\pi}{3}=-100\\sqrt{2}$ V.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549977,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều được sử dụng để cấp điện cho hộ gia đình sử dụng. Biết rằng dòng điện xoay chiều cung cấp có biểu thức $i=5\\sqrt{2}cos\\left( 100\\pi t \\right)$ trong đó $i$ tính bằng ampe, $ t$tính bằng giây.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tần số của dòng điện là $f=0,02 Hz.$",
+     "answer": false
+    },
+    {
+     "text": "Thời điểm ban đầu dòng điện có độ lớn $5 A.$",
+     "answer": false
+    },
+    {
+     "text": "Thời gian ngắn nhất để cường độ dòng điện giảm từ $5\\sqrt{2} \\left( A \\right)$ về $0\\left( A \\right)$ là $ t=0,005 s.$",
+     "answer": true
+    },
+    {
+     "text": "Trong một chu kì, khoảng thời gian để cường độ dòng điện có độ lớn không vượt quá $5\\left( A \\right)$ là $0,01\\left( s \\right)$",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552316,
+  "chu_de": "Viết biểu thức u, i theo thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "question": "Cho dòng điện xoay chiều $i=I_0\\cos(\\omega t+\\varphi)$ với $I_0\\gt 0$ và $\\varphi\\neq 0$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm $t=0$, cường độ tức thời bằng $I_0$.",
+     "answer": false
+    },
+    {
+     "text": "$\\varphi$ là pha ban đầu của dòng điện.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện $i=I_0\\cos\\left(\\omega t-\\dfrac{\\pi}{3}\\right)$ có pha ban đầu bằng $+\\dfrac{\\pi}{3}$.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ cực đại bằng $I\\sqrt{2}$, với $I$ là cường độ hiệu dụng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Thay $t=0$ được $i=I_0\\cos\\varphi$. Giá trị này chỉ bằng $I_0$ khi $\\varphi=0$. Dấu trừ đứng sau $\\omega t$ cho biết pha ban đầu là $-\\dfrac{\\pi}{3}$ (lỗi đọc dấu ở Câu 2, mục II.2).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Thay $t=0$ được $I_0\\cos\\varphi$, chỉ bằng $I_0$ khi $\\varphi=0$, trái với giả thiết $\\varphi\\neq0$.",
+    "1": "Pha ban đầu là giá trị của pha $\\omega t+\\varphi$ tại $t=0$, đúng bằng $\\varphi$.",
+    "2": "Đọc sai dấu: dấu trừ đứng sau $\\omega t$ nghĩa là pha ban đầu $\\varphi=-\\dfrac{\\pi}{3}$.",
+    "3": "Từ $I=\\dfrac{I_0}{\\sqrt{2}}$ suy ra $I_0=I\\sqrt{2}$, tức nhân $\\sqrt{2}$ là ra đỉnh."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
