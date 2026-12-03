@@ -51,3 +51,7 @@ giới hạn số ảnh; `question_bank` đọc toàn bộ cột `question` rấ
 - Ảnh công thức MathType (PNG nhỏ) → chữ LaTeX: `duyet-cong-thuc.html` (agent chep-de đọc contact sheet, thầy duyệt) → `thay-anh-cong-thuc.mts` (RPC `bank_replace_question_imgs`, migration 20261011140000). 91/96 câu đã thay; **#1246425 (trùng #684056) và #1254950 (trùng #1191945) chưa thay** vì sau thay thành câu y hệt — chờ thầy lưu trữ bản trùng. Sao lưu ở `scripts/logs/cong-thuc-sao-luu-*.json`.
 - Kiểm kê cũ chỉ đo dung lượng/kích thước nên sót ảnh trống/chỉ còn khung trục; dùng `xem-anh-nghi-hong.mts` (ảnh < 1200 B, thầy ghi chú từng ảnh) thay vì tiêu chí độ lệch chuẩn. Thầy ghi "bỏ câu này" cho 25 câu — chưa lưu trữ (chờ thầy xác nhận).
 - Kỹ thuật: tải ảnh nhỏ nhanh bằng `curl -P32`, node fetch rất chậm; chụp contact sheet cho agent phải đủ cao (cửa sổ 800 px cắt hàng cuối); mẫu prompt agent phải điền hết chỗ trống.
+
+## Vẽ lại SVG 31 hình xấu còn lại (3/12/2026, đã ghi DB)
+21 hình vẽ lại (24 vị trí ảnh) bằng `scripts/data/ve-lai-anh-xau/` (HUONG-DAN.md, render.mjs, so-sanh.mjs) + `scripts/thay-anh-ve-lai.mts` (SVG → webp `ve-*.webp`); kiem-code soát đạt; còn src cũ 0, lưu trữ 4 câu trigger sinh lại; sao lưu `scripts/logs/thay-anh-ve-lai-2026-12-03T04-44-01-665Z.backup.json`.
+Chờ thầy quyết 7 ảnh minh hoạ (`de-xuat-bo-giu.webp`): bỏ #21 đồng hồ AI, #22 quang phổ khối AI, #29 bộ TN AI chữ sai, #33 logo FM90; giữ #23 lò sưởi, #24 đèn Halogen, #28 y tá. Treo: #31 số trục suy ra (chữ gốc mất), #30 gốc không có nhãn P/Q/R/S, câu NH 456314 mô tả "tiệm cận 15" ngược hình.
