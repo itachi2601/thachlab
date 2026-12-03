@@ -305,7 +305,6 @@ expect(moment_sign(xO, BY, xA, BY, 0, 1) < 0 and moment_sign(xO, BY, xG, BY, 0, 
 fig5 = wrap(f"0 0 {VB[5][0]} {VB[5][1]}",
             "Thanh gỗ AB dài 1,2 m kê trên giá đỡ O cách A 0,4 m; trọng lượng 40 N đặt tại trung điểm G; túi gạo P1 treo ở A; lực giá đỡ N hướng lên", b,
             "Hình 5. Ba lực lên thanh:<br><em>P</em><sub>1</sub>: túi gạo, đặt ở <em>A</em>.<br><em>P</em>: trọng lượng thanh, đặt ở <em>G</em>.<br><em>N</em>: lực giá đỡ, đặt ở <em>O</em>.<br>Mũi tên vẽ tỉ lệ độ lớn lực.")
-fig5 = fig5.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-moment-luc-04"', 1)
 
 
 # ---------------- Kiểm toạ độ nhãn ----------------
