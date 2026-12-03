@@ -382,6 +382,17 @@ export default function LessonPresenter({
       if (handleZoomKey(e, z)) return;
       if (ink.handleKey(e.key)) return;
 
+      // Tiêu điểm trong khung video thí nghiệm: ←/→/PageUp/PageDown không lật trang; phím cách = phát/dừng video
+      // (nút đáp án và thanh video gốc giữ hành vi riêng của chúng).
+      if (target?.closest?.(".tl-khung-host") && ["ArrowRight", "ArrowLeft", "PageDown", "PageUp", " ", "Spacebar"].includes(e.key)) {
+        if ((e.key === " " || e.key === "Spacebar") && target.tagName !== "BUTTON" && target.tagName !== "VIDEO") {
+          e.preventDefault();
+          const v = target.closest(".tl-khung-host")?.querySelector("video");
+          if (v) void (v.paused ? v.play().catch(() => {}) : v.pause());
+        }
+        return;
+      }
+
       switch (e.key) {
         case "ArrowRight":
         case "PageDown":

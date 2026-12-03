@@ -99,7 +99,7 @@ export type VideoKhungLuot = {
 };
 
 /** Chế độ chiếu: chiều cao vùng nhìn của trang chiếu = màn hình trừ đệm trên/dưới của `.presenter-stage` (globals.css). */
-const CAO_CHIEU = "calc(100svh - clamp(64px, 9vh, 108px) - clamp(96px, 13vh, 150px))";
+const CAO_CHIEU = "calc(100svh - 1.2em)"; // khung được cuộn lên đầu vùng nhìn khi phát/hỏi nên chỉ trừ viền + đệm của khung
 
 const uuid = () => {
   if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") return crypto.randomUUID();
@@ -139,8 +139,9 @@ function KhoiChon(p: {
   /** Chế độ chiếu: mọi cỡ chữ/đích chạm theo em của trang chiếu (Ctrl ± phóng được), không px cố định. */
   chieu?: boolean;
 }) {
-  const dung = p.daChon === p.dungIdx;
   const c = !!p.chieu;
+  // Chế độ chiếu: daChon chỉ là lựa chọn của lớp (đổi được tới khi bấm Xem tiếp); chưa hiện đúng/sai.
+  const dung = !c && p.daChon === p.dungIdx;
   const ic = c ? "size-[.9em]" : "size-5";
   return (
     <div role="group" aria-live="polite" aria-label={p.nhanNhom} data-hoi>
@@ -148,13 +149,13 @@ function KhoiChon(p: {
       <div className={(c ? "mt-[.5em] gap-[.4em]" : "mt-3 gap-2") + " grid"}>
         {p.chon.map((s, k) => {
           const picked = p.daChon === k;
-          const laDung = !!p.hienDapAn && p.daChon !== null && k === p.dungIdx;
+          const laDung = !c && !!p.hienDapAn && p.daChon !== null && k === p.dungIdx;
           return (
             <button
               key={s}
               type="button"
               data-chon
-              disabled={p.daChon !== null}
+              disabled={!c && p.daChon !== null}
               onClick={() => p.onChon(k)}
               aria-label={laDung ? `${s} (đáp án)` : undefined}
               className={
@@ -170,12 +171,34 @@ function KhoiChon(p: {
             >
               <span className="flex-1">{s}</span>
               {laDung && <Check className={ic + " shrink-0 text-ok"} aria-hidden />}
-              {p.hienDapAn && picked && !laDung && <Target className={ic + " shrink-0 text-warn"} aria-hidden />}
+              {!c && p.hienDapAn && picked && !laDung && <Target className={ic + " shrink-0 text-warn"} aria-hidden />}
             </button>
           );
         })}
       </div>
-      {p.daChon === null && (
+      {c && (
+        <div className="mt-[.4em] flex flex-wrap items-center gap-[.5em]">
+          <button
+            type="button"
+            disabled={p.daChon === null}
+            onClick={p.onXemTiep}
+            className="inline-flex min-h-[2.2em] items-center gap-[.4em] rounded-[.6em] bg-primary px-[.9em] text-[.9em] font-bold text-white hover:bg-primary-dark disabled:opacity-40"
+          >
+            <Play className="size-[.8em]" aria-hidden /> Xem tiếp
+          </button>
+          <button
+            type="button"
+            onClick={p.onBoQua}
+            className="min-h-[2.2em] rounded-[.6em] border border-line-strong px-[.8em] text-[.8em] font-semibold text-ink hover:bg-primary-soft"
+          >
+            {p.chuBoQua}
+          </button>
+          {p.daChon !== null && (
+            <span className="text-[.8em] font-semibold text-muted">Lớp chọn: {p.chon[p.daChon].slice(0, 1)}</span>
+          )}
+        </div>
+      )}
+      {!c && p.daChon === null && (
         <button
           type="button"
           onClick={p.onBoQua}
@@ -187,7 +210,7 @@ function KhoiChon(p: {
           {p.chuBoQua}
         </button>
       )}
-      {p.daChon !== null && (
+      {!c && p.daChon !== null && (
         <div className={(c ? "mt-[.5em] rounded-[.6em] p-[.5em]" : "mt-3 rounded-xl p-3") + " bg-surface-2"}>
           <p
             className={
@@ -296,6 +319,9 @@ export default function VideoThiNghiemKhung({
   // Bản ngang đang phát (không hỏi): video rộng nhất có thể (giới hạn bởi chiều cao vùng nhìn), các bước thu thành một dải dưới video.
   // Lúc dừng hỏi: video thu về cột trái, câu hỏi + lựa chọn to ở cột phải.
   const dangPhat = ngang && !asking;
+  const gon = chieu && !!asking; // lúc dừng hỏi ở chế độ chiếu: chỉ còn video + câu hỏi (ẩn tiêu đề, danh sách bước)
+  const [nhapDD, setNhapDD] = useState<number | null>(null); // chế độ chiếu: lớp chọn nháp, chốt khi bấm Xem tiếp
+  const [nhapCC, setNhapCC] = useState<number | null>(null);
   const setAsking = useCallback((b: Hoi) => {
     askingRef.current = b;
     setAskingState(b);
@@ -359,8 +385,9 @@ export default function VideoThiNghiemKhung({
       v.pause();
       moLuot();
       const w = v as HTMLVideoElement & { webkitExitFullscreen?: () => void };
-      if (document.fullscreenElement) void document.exitFullscreen().catch(() => {});
-      else w.webkitExitFullscreen?.();
+      // Chỉ thoát toàn màn hình khi chính video đang toàn màn (không động vào toàn màn của bản trình chiếu).
+      if (document.fullscreenElement === v) void document.exitFullscreen().catch(() => {});
+      else if (!document.fullscreenElement) w.webkitExitFullscreen?.();
       setAsking(loai);
       const once = loai === "du_doan" ? askedOnce : chotAskedOnce;
       if (!once.current) {
@@ -411,6 +438,7 @@ export default function VideoThiNghiemKhung({
       return;
     }
     setAsking(null);
+    if (chieu) sectionRef.current?.scrollIntoView({ block: "start", behavior: "instant" }); // video dùng trọn vùng nhìn
     moLuot();
     document.querySelectorAll("video").forEach((o) => o !== videoRef.current && o.pause()); // một video phát một lúc
     cancelAnimationFrame(raf.current);
@@ -458,6 +486,20 @@ export default function VideoThiNghiemKhung({
     const sec = sectionRef.current;
     const wrap = wrapRef.current;
     const grp = sec?.querySelector<HTMLElement>("[data-hoi]");
+    if (chieu && sec) {
+      // Chế độ chiếu: cuộn khung lên đầu vùng nhìn, rồi thu cỡ chữ khối câu hỏi cho vừa trong màn (sàn ~2,6vh).
+      sec.scrollIntoView({ block: "start", behavior: "instant" });
+      const g = sec.querySelector<HTMLElement>("[data-hoi]");
+      if (g) {
+        g.style.fontSize = "";
+        const base = parseFloat(getComputedStyle(g).fontSize) || 36;
+        const sanScale = Math.min(1, (0.026 * window.innerHeight) / base);
+        for (let sc = 1; sc >= sanScale; sc -= 0.05) {
+          g.style.fontSize = `${Math.round(sc * 100) / 100}em`;
+          if (g.getBoundingClientRect().bottom <= window.innerHeight - 30) break;
+        }
+      }
+    }
     const hep = !chieu && !window.matchMedia("(min-width: 1024px)").matches;
     if (hep && wrap && grp && grp.offsetParent !== null) {
       // Điện thoại: video thu còn 36svh (đã đổi bằng class), vẫn dính; cuộn để câu hỏi nằm NGAY DƯỚI đáy video,
@@ -486,7 +528,7 @@ export default function VideoThiNghiemKhung({
       (b) => b.offsetParent !== null && !b.disabled,
     );
     nut?.focus({ preventScroll: true });
-  }, [asking, dinh, chieu]);
+  }, [asking, dinh, chieu, nhapDD, nhapCC]);
 
   const seekTo = (i: number) => {
     const v = videoRef.current;
@@ -555,6 +597,26 @@ export default function VideoThiNghiemKhung({
   const chu = (o: VideoKhungO) => (an(o) ? o.kiem : o.chu);
 
   const cur = curOf(t);
+  // Chế độ chiếu: đúng/sai + giải thích chỉ hiện SAU khi clip đã chạy qua đoạn kết quả (không lộ trước khi lớp xem).
+  const rutRaIdx = data.o.findIndex((o) => o.khoa === "rut_ra");
+  const hienKq = (ok: boolean, chon: number, nhan: string[], tx: string) => (
+    <div className="mt-[.4em] rounded-[.6em] bg-surface-2 p-[.5em] text-[.7em] leading-snug text-ink">
+      <b>
+        Lớp chọn {nhan[chon].slice(0, 1)} — {ok ? "đúng hướng" : "chưa khớp"}.{" "}
+      </b>
+      {tx}
+    </div>
+  );
+  const phanHoi = chieu ? (
+    <>
+      {chose !== null && reached >= rutRaIdx && !asking
+        ? hienKq(chose === dd.dung, chose, dd.chon, chose === dd.dung ? dd.giai_thich_dung : dd.giai_thich_sai)
+        : null}
+      {cc && chotChose !== null && (xong || t >= cc.giay + 3) && !asking
+        ? hienKq(chotChose === cc.dung, chotChose, cc.chon, cc.giai_thich[chotChose] ?? "")
+        : null}
+    </>
+  ) : null;
   const shown = asking === "du_doan" ? duDoanIdx : cur;
   // Chưa bấm phát: "Cần kiểm tra · 1/6 · 0:00" + 5 ổ khoá không nói phải làm gì → một câu chỉ dẫn (HS học thử 26/11, N1, L4).
   const chuaXem = t === 0 && reached === 0 && asking === null && chose === null && !boQua;
@@ -575,13 +637,16 @@ export default function VideoThiNghiemKhung({
           nhanNhom={"Câu dự đoán"}
           cauHoi={dd.cau_hoi}
           chon={dd.chon}
-          daChon={chose}
+          daChon={chieu ? nhapDD : chose}
           dungIdx={dd.dung}
-          onChon={(k) => choose(k)}
+          onChon={(k) => (chieu ? setNhapDD(k) : choose(k))}
           onBoQua={() => boQuaCau()}
           chuBoQua={"Chưa muốn đoán, xem luôn"}
           giaiThich={(k) => (k === dd.dung ? dd.giai_thich_dung : dd.giai_thich_sai)}
-          onXemTiep={resume}
+          onXemTiep={() => {
+            if (chieu && nhapDD !== null) choose(nhapDD);
+            resume();
+          }}
           chieu={chieu}
         />
       );
@@ -592,14 +657,17 @@ export default function VideoThiNghiemKhung({
           nhanNhom={"Câu chốt"}
           cauHoi={cc.cau_hoi}
           chon={cc.chon}
-          daChon={chotChose}
+          daChon={chieu ? nhapCC : chotChose}
           dungIdx={cc.dung}
-          onChon={(k) => chooseChot(k)}
+          onChon={(k) => (chieu ? setNhapCC(k) : chooseChot(k))}
           onBoQua={() => boQuaChot()}
           chuBoQua={"Chưa muốn trả lời, xem tiếp"}
           giaiThich={(k) => cc.giai_thich[k] ?? ""}
           hienDapAn={true}
-          onXemTiep={resume}
+          onXemTiep={() => {
+            if (chieu && nhapCC !== null) chooseChot(nhapCC);
+            resume();
+          }}
           chieu={chieu}
         />
       );
@@ -629,7 +697,7 @@ export default function VideoThiNghiemKhung({
       ref={sectionRef}
       aria-label={`Video thí nghiệm: ${data.ten}`}
       className={chieu ? "rounded-[.6em] border border-line bg-panel p-[.5em]" : "rounded-2xl border border-line bg-panel p-4 sm:p-5"}
-      style={chieu ? ({ "--kd-vh": CAO_CHIEU } as CSSProperties) : undefined}
+      style={chieu ? ({ "--kd-vh": CAO_CHIEU, minHeight: "100svh" } as CSSProperties) : undefined}
     >
       {!chieu && (
         <h3 className="font-display font-bold leading-snug text-ink" style={{ margin: "0 0 16px", fontSize: 18 }}>
@@ -653,7 +721,7 @@ export default function VideoThiNghiemKhung({
       >
         {/* Phần tương tác (câu hỏi, sáu ô): bên phải ở màn rộng cho dễ bấm, dưới video ở điện thoại */}
         <div className="order-2 min-w-0">
-          {chieu && !dangPhat && (
+          {chieu && !dangPhat && !gon && (
             <h3
               className="font-display font-bold leading-snug text-ink"
               style={{ margin: "0 0 .35em", fontSize: ".85em" }}
@@ -726,7 +794,13 @@ export default function VideoThiNghiemKhung({
               ))}
             </ol>
           )}
-          <ol className={chieu ? (dangPhat ? "hidden" : "block") : "hidden lg:block"} aria-label="Các bước thí nghiệm">
+          {gon && (
+            <div className="rounded-[.6em] bg-primary-soft px-[.6em] py-[.4em]">{body(shown, true)}</div>
+          )}
+          <ol
+            className={chieu ? (dangPhat || gon ? "hidden" : "block") : "hidden lg:block"}
+            aria-label="Các bước thí nghiệm"
+          >
             {data.o.map((o, i) => {
               const open = i <= reached;
               const on = i === shown;
@@ -820,6 +894,7 @@ export default function VideoThiNghiemKhung({
               );
             })}
           </ol>
+          {phanHoi}
         </div>
 
         <div
@@ -828,7 +903,7 @@ export default function VideoThiNghiemKhung({
             chieu
               ? {
                   width: dangPhat
-                    ? "min(100%, calc((var(--kd-vh) - 2.4em) * 16 / 9))"
+                    ? "min(100%, calc((var(--kd-vh) - 1.6em) * 16 / 9))"
                     : ngang
                       ? "min(100%, calc(var(--kd-vh) * 16 / 9))"
                       : "calc(var(--kd-vh) * 9 / 16)",
@@ -839,7 +914,7 @@ export default function VideoThiNghiemKhung({
           className={
             chieu
               ? // Chế độ chiếu: video cao hết vùng nhìn (trừ thanh trên/dưới của trình chiếu), giữ tỉ lệ; không thu lúc dừng hỏi
-                "order-1 sticky top-0 z-10 self-start"
+                "kd-chieu-wrap order-1 sticky top-0 z-10 self-start"
               : "order-1 mx-auto w-full self-start lg:mx-0 " +
             // Video dọc cao theo màn hình: điện thoại ≤ 50svh để ô câu hỏi bên dưới vẫn trong tầm mắt;
             // màn rộng bề rộng cố định (cột tương tác lấy phần còn lại), dính dưới thanh tab, cao vừa khung nhìn.
