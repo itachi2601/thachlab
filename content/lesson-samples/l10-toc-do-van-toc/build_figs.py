@@ -150,7 +150,7 @@ c.text(OX, OY - R - 14, "quãng đường s = πR", ORG, 14, "middle", "600")
 c.text(OX, OY + 50, "độ dịch chuyển d = AB = 2R", RED, 14, "middle", "600")
 fig2 = c.svg("Nửa đường tròn tâm O bán kính R từ A tới B: cung màu cam là quãng đường, mũi tên đỏ từ A tới B là độ dịch chuyển, điểm M trên cung",
              "Hình 2. Xe đi nửa vòng tròn từ <em>A</em> tới <em>B</em>: quãng đường là cung cam ($s = \\pi R$), độ dịch chuyển là mũi tên đỏ thẳng ($d = 2R$).",
-             exp="tn-l10-tdvt-02")
+             )
 ERR += c.check()
 ERR += c.label_hits_arrow(["d"])
 
