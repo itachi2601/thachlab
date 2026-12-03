@@ -1,0 +1,631 @@
+[
+ {
+  "id": 424,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "$Q \\approx 2{,}2\\cdot10^{2}\\ \\mathrm{J}$.",
+    "$Q \\approx 1{,}8\\cdot10^{2}\\ \\mathrm{J}$.",
+    "$Q \\approx 2{,}5\\cdot10^{2}\\ \\mathrm{J}$.",
+    "$Q \\approx 3{,}0\\cdot10^{2}\\ \\mathrm{J}$."
+   ],
+   "question": "<p>Một quả bóng hình cầu có bán kính ban đầu $r_0 = 20\\ \\mathrm{cm}$. Khi nhiệt độ ngoài trời tăng vào buổi trưa, khí trong bóng giãn nở làm bán kính tăng thêm $\\Delta r = 2\\ \\mathrm{mm}$ và nội năng của khí tăng $\\Delta U = 150\\ \\mathrm{J}$. Xem quá trình xảy ra ở áp suất khí trong bóng không đổi và bằng áp suất khí quyển $p_0 = 10^{5}\\ \\mathrm{N/m^2}$. Nhiệt lượng $Q$ mà khí trong bóng đã nhận gần giá trị nào nhất?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp: khí giãn nở sinh công $A' = p_0\\Delta V$; nguyên lí I: $\\Delta U = Q - A'$, nên $Q = \\Delta U + A'$. Bán kính tăng rất ít nên $\\Delta V \\approx 4\\pi r_0^2\\Delta r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta V \\approx 4\\pi\\cdot0{,}2^2\\cdot0{,}002 \\approx 1{,}005\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$A' = 10^5\\cdot1{,}005\\cdot10^{-3} \\approx 100{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q = 150 + 100{,}5 \\approx 250{,}5\\ \\text{J} \\approx 2{,}5\\cdot10^2$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}8\\cdot10^2$ J, $2{,}2\\cdot10^2$ J và $3{,}0\\cdot10^2$ J đều không đúng vì chúng lệch khỏi $150 + 100{,}5 = 250{,}5$ J (hai số đầu thiếu 70 và 30 J, số sau thừa 50 J).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 434,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "17",
+   "question": "<p>Một vật M được đẩy ra tới miệng ống nhờ sự giãn nở vì nhiệt của khối khí bên trong (hình a). Ban đầu chiều cao cột khí là $h_i = 8\\ \\mathrm{cm}$; vật M còn cách miệng ống 32 cm. Hình (b) biểu diễn đường quá trình $p-V$ gần như tuyến tính từ trạng thái đầu ($p_i = 11\\cdot10^{5}\\ \\mathrm{Pa}$) đến trạng thái cuối khi vật ra tới miệng ống ($p_f = p_0 = 10^{5}\\ \\mathrm{Pa}$). Bỏ qua ma sát giữa vật và thành ống, nhưng coi lực cản của không khí lên vật là đáng kể.</p><figure class=\"fig\">\n  <svg viewBox=\"0 0 400 175\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path d=\"M366 54 L44 54 Q34 54 34 64 L34 120 Q34 130 44 130 L366 130\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.55\" stroke-width=\"2\"/>\n    <path d=\"M366 62 L46 62 Q42 62 42 68 L42 116 Q42 122 46 122 L366 122\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-width=\"1\"/>\n    <rect x=\"40\" y=\"62\" width=\"56\" height=\"60\" fill=\"#F59E0B\" fill-opacity=\"0.22\"/>\n    <rect x=\"96\" y=\"62\" width=\"12\" height=\"60\" rx=\"2\" fill=\"#60A5FA\" fill-opacity=\"0.55\" stroke=\"#60A5FA\"/>\n    <line x1=\"124\" y1=\"38\" x2=\"104.0\" y2=\"60\" stroke=\"currentColor\" stroke-opacity=\"0.45\"/>\n    <line x1=\"40\" y1=\"148\" x2=\"96\" y2=\"148\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n    <path d=\"M40 148 l6 -3 l0 6 z\" fill=\"currentColor\" fill-opacity=\"0.5\"/>\n    <line x1=\"40\" y1=\"126\" x2=\"40\" y2=\"154\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n    <path d=\"M96 148 l-6 -3 l0 6 z\" fill=\"currentColor\" fill-opacity=\"0.5\"/>\n    <line x1=\"96\" y1=\"126\" x2=\"96\" y2=\"154\" stroke=\"currentColor\" stroke-opacity=\"0.3\"/>\n    <line x1=\"108\" y1=\"36\" x2=\"366\" y2=\"36\" stroke=\"#60A5FA\" stroke-opacity=\"0.8\"/>\n    <path d=\"M108 36 l6 -3 l0 6 z\" fill=\"#60A5FA\"/>\n    <line x1=\"108\" y1=\"30\" x2=\"108\" y2=\"58\" stroke=\"#60A5FA\" stroke-opacity=\"0.35\"/>\n    <path d=\"M366 36 l-6 -3 l0 6 z\" fill=\"#60A5FA\"/>\n    <line x1=\"366\" y1=\"30\" x2=\"366\" y2=\"58\" stroke=\"#60A5FA\" stroke-opacity=\"0.35\"/>\n    <text x=\"68.0\" y=\"164.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">8 cm</text>\n    <text x=\"237.0\" y=\"29.0\" fill=\"#60A5FA\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">32 cm</text>\n    <text x=\"128.0\" y=\"35.0\" fill=\"currentColor\" font-size=\"11.5\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">M</text>\n    <text x=\"66.0\" y=\"96.0\" fill=\"#F59E0B\" font-size=\"10.5\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">khí</text>\n    <text x=\"370.0\" y=\"96.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">miệng ống</text>\n  </svg>\n  <figcaption>Hình a — vật M trong ống nằm ngang, phía sau là cột khí</figcaption>\n</figure><figure class=\"fig\">\n  <svg viewBox=\"0 0 330 215\" xmlns=\"http://www.w3.org/2000/svg\">\n    <line x1=\"46.0\" y1=\"170\" x2=\"286.2\" y2=\"170\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <line x1=\"56\" y1=\"180.0\" x2=\"56\" y2=\"17.4\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>\n    <path d=\"M286.2 170 l-6 -3 l0 6 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <path d=\"M56 17.4 l-3 6 l6 0 z\" fill=\"currentColor\" fill-opacity=\"0.45\"/>\n    <polyline points=\"90,49 166.5,104 243,159\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n    <circle cx=\"90.0\" cy=\"49.0\" r=\"2.8\" fill=\"#60A5FA\"/>\n    <line x1=\"56\" y1=\"49.0\" x2=\"90.0\" y2=\"49.0\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"90.0\" y1=\"170\" x2=\"90.0\" y2=\"49.0\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 3\"/>\n    <circle cx=\"243.0\" cy=\"159.0\" r=\"2.8\" fill=\"#60A5FA\"/>\n    <line x1=\"56\" y1=\"159.0\" x2=\"243.0\" y2=\"159.0\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"243.0\" y1=\"170\" x2=\"243.0\" y2=\"159.0\" stroke=\"currentColor\" stroke-opacity=\"0.3\" stroke-dasharray=\"4 3\"/>\n    <text x=\"284.2\" y=\"186.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">V</text>\n    <text x=\"63.0\" y=\"19.4\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"start\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">p</text>\n    <text x=\"47.0\" y=\"183.0\" fill=\"currentColor\" font-size=\"10\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">O</text>\n    <text x=\"48.0\" y=\"53.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">p<tspan font-size=\"7.5\" dy=\"2\">i</tspan></text>\n    <text x=\"48.0\" y=\"163.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"end\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">p<tspan font-size=\"7.5\" dy=\"2\">f</tspan></text>\n    <text x=\"90.0\" y=\"185.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">V<tspan font-size=\"7.5\" dy=\"2\">i</tspan></text>\n    <text x=\"243.0\" y=\"185.0\" fill=\"currentColor\" font-size=\"11\" text-anchor=\"middle\" paint-order=\"stroke\" stroke=\"#0B1020\" stroke-width=\"3.2\" stroke-linejoin=\"round\">V<tspan font-size=\"7.5\" dy=\"2\">f</tspan></text>\n  </svg>\n  <figcaption>Đường quá trình p – V của khối khí (hình b)</figcaption>\n</figure><p>Công $W_{\\text{cản}}$ mà vật dùng để thắng lực cản không khí chiếm khoảng bao nhiêu phần trăm công $W_{\\text{nhận}}$ mà vật thu được từ khí trong quá trình giãn nở? (Làm tròn đến phần nguyên)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công khí sinh ra bằng diện tích hình thang dưới đường $p-V$:</p><p class=\"text-base leading-relaxed my-2\">$W_{\\text{nhận}} = \\dfrac{1}{2}(p_i + p_f)(V_f - V_i)$.</p><p class=\"text-base leading-relaxed my-2\">Phần công vật phải bỏ ra để đẩy không khí phía trước (thắng lực cản) ứng với áp suất khí quyển $p_f = p_0$ trên cùng độ biến thiên thể tích:</p><p class=\"text-base leading-relaxed my-2\">$W_{\\text{cản}} = p_f\\,(V_f - V_i)$.</p><p class=\"text-base leading-relaxed my-2\">Lập tỉ số, $(V_f - V_i)$ triệt tiêu:</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{W_{\\text{cản}}}{W_{\\text{nhận}}} = \\dfrac{p_f}{\\frac{1}{2}(p_i + p_f)} = \\dfrac{10^{5}}{\\frac{1}{2}(11\\cdot10^{5} + 10^{5})} = \\dfrac{1}{6} \\approx 16{,}7\\% \\approx 17\\%$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5745,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
+   "options": [
+    "2,56 kJ.",
+    "1,03 kJ.",
+    "1,25 kJ.",
+    "2,47 kJ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi nung nóng một lượng không khí chứa trong một xilanh, khối khí nhận một nhiệt lượng 1,75 kJ làm nội năng của khí tăng thêm 720 J. Khí giãn nở và sinh công làm pít-tông dịch chuyển. Khối khí đã thực hiện một công có độ lớn là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng nguyên lí I nhiệt động lực học $\\Delta U=Q+A$, với $A$ là công khối khí NHẬN (khí sinh công thì $A\\lt 0$).</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt $Q=1{,}75\\text{ kJ}=1750\\text{ J}$, nội năng tăng $\\Delta U=720\\text{ J}$: $A=\\Delta U-Q=720-1750=-1030\\text{ J}$.</p><p class=\"text-base leading-relaxed my-2\">Độ lớn công khí thực hiện: $|A|=1030\\text{ J}=1{,}03\\text{ kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $2{,}47\\text{ kJ}$ (D): đó là $Q+\\Delta U=1{,}75+0{,}72$, tức cộng thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $2{,}56\\text{ kJ}$ (A) và $1{,}25\\text{ kJ}$ (C): kiểm số, nếu khí sinh công $2{,}56\\text{ kJ}$ thì $\\Delta U=1{,}75-2{,}56=-0{,}81\\text{ kJ}$, nếu $1{,}25\\text{ kJ}$ thì $\\Delta U=0{,}50\\text{ kJ}$; cả hai đều khác $0{,}72\\text{ kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5756,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "60",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Truyền cho khí trong xilanh một nhiệt lượng 200 J. Khí nở ra và thực hiện công 140 J đẩy pittông lên. Độ biến thiên nội năng của khí là bao nhiêu J?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U = A + Q$, với $A$ là công khí nhận, $Q$ là nhiệt khí nhận.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt $Q = 200$ J; khí thực hiện công 140 J nên công khí nhận $A = -140$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = -140 + 200 = 60$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $60$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 313298,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "750",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng khí nhận nhiệt lượng 250 kJ do được đun nóng; đồng thời nhận công 500 kJ do bị nén. Độ tăng nội năng của lượng khí bằng bao nhiêu kJ?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật I nhiệt động lực học: $\\Delta U=A+Q$, với $A$, $Q$ dương khi hệ nhận.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt $Q=+250$ kJ và nhận công $A=+500$ kJ.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=500+250=750\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $750$ kJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 313376,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "4,0 J",
+    "2,0 J",
+    "0,5 J",
+    "2,5 J"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Người ta cung cấp nhiệt lượng 1,5 J cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông đi một đoạn 5 cm. Biết lực ma sát giữa pit-tông và xilanh có độ lớn là 20 N. Tính độ biến thiên nội năng của chất khí.</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng nguyên lí I: $\\Delta U = A + Q$, trong đó $A$ là công khí nhận vào; khí nở ra đẩy pit-tông nên $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$|A| = F\\,s = 20\\cdot 0{,}05 = 1\\ \\text{J}$, nên $A = -1\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = Q + A = 1{,}5 - 1 = 0{,}5\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}5\\ \\text{J} = 1{,}5 + 1$: lấy công $A = +1\\ \\text{J}$ (như khí nhận công), trong khi khí giãn nở thắng ma sát nên sinh công, $A = -1\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $2{,}0\\ \\text{J}$ đòi $A = 2{,}0 - 1{,}5 = +0{,}5\\ \\text{J}$, trong khi $|A| = 1\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $4{,}0\\ \\text{J}$ đòi $A = 4{,}0 - 1{,}5 = +2{,}5\\ \\text{J}$, trong khi $|A| = 1\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 313610,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "94",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi một lượng nước nhất định chuyển từ trạng thái lỏng sang trạng thái hơi, công do các phân tử thực hiện chống lại áp suất bên ngoài là 450 J. Trong quá trình này, nhiệt lượng cung cấp cho hệ thống là 7100 J. Bao nhiêu \\% tổng nhiệt lượng làm tăng nội năng của các phân tử (làm tròn đến phần nguyên)?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật I: $\\Delta U=A+Q$, khí hoá hơi sinh công nên $A=-450$ J, nhiệt nhận $Q=7100$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=-450+7100=6650\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ lệ nhiệt lượng làm tăng nội năng: $\\dfrac{\\Delta U}{Q}=\\dfrac{6650}{7100}\\approx0{,}937$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $94\\%$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 313649,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "5",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một người thực hiện công 500 J và trong quá trình đó nhiệt lượng truyền ra môi trường là 9500</p><p class=\"text-base leading-relaxed my-2\">J. Hiệu suất chuyển hóa năng lượng của người này bằng bao nhiêu \\%? Coi trong khi người đó thực hiện quá trình trên không có sự trao đổi năng lượng nào khác</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn năng lượng: năng lượng cơ thể tiêu hao bằng công có ích cộng nhiệt toả ra: $E=A+Q_{\\text{toả}}$; hiệu suất $H=\\dfrac{A}{E}$.</p><p class=\"text-base leading-relaxed my-2\">$E=500+9500=10000\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{500}{10000}=0{,}05$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5\\%$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 313688,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "320",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một người uống một cốc sữa chua có năng lượng 650 kJ và thực hiện một công 25 kJ thì nội năng của người đó tăng thêm 305 kJ. Nhiệt lượng mà người đó đã tỏa ra môi trường có độ lớn bằng bao nhiêu kJ? Coi trong suốt quá trình trên không còn sự trao đổi năng lượng nào giữa người đó và môi trường</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật I: $\\Delta U=A+Q$, người thực hiện công nên $A=-25$ kJ; nhiệt lượng nhận được là năng lượng sữa chua trừ phần toả ra môi trường: $Q=650-Q'$.</p><p class=\"text-base leading-relaxed my-2\">$305=-25+(650-Q')$.</p><p class=\"text-base leading-relaxed my-2\">$Q'=650-25-305=320\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $320$ kJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 380643,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
+   "options": [
+    "sinh công 20 J.",
+    "nhận công 50 J.",
+    "nhận công 20 J.",
+    "sinh công 50 J."
+   ],
+   "question": "Trong một quá trình biến đổi, nội năng của một khối khí giảm đi 15 J. Nếu trong quá trình đó khối khí nhận vào một nhiệt lượng là 35 J thì khối khí đã",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng nguyên lí I nhiệt động lực học $\\Delta U=A+Q$, với $A\\gt0$ khi khí nhận công, $Q\\gt0$ khi khí nhận nhiệt. Nội năng giảm 15 J nên $\\Delta U=-15\\ \\text{J}$; nhận nhiệt nên $Q=+35\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$A=\\Delta U-Q=-15-35=-50\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A\\lt0$: khí sinh công 50 J.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $35-15=20$: coi nội năng tăng 15 J ($\\Delta U=+15$) thì $A=15-35=-20\\ \\text{J}$, nhưng đề cho nội năng giảm.</p><p class=\"text-base leading-relaxed my-2\">B. Không đúng vì nhận công 50 J thì $\\Delta U=50+35=+85\\ \\text{J}$, nội năng tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì nhận công 20 J thì $\\Delta U=20+35=+55\\ \\text{J}$, nội năng tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 380993,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "1,5",
+   "question": "Khi truyền nhiệt lượng Q cho khối khí trong một xilanh hình trụ thì khí dãn nở đẩy pit-tông làm thể tích khí tăng thêm 5 lít. Biết áp suất của khối khí là 5.10<sup>5</sup> Pa và không đổi trong quá trình khí dãn nở. Nếu trong quá trình này nội năng của khối khí giảm đi 1 kJ thì Q có giá trị bằng bao nhiêu kJ?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U = A + Q$, với khí dãn nở thì khí sinh công nên $A = -p\\Delta V$ (quá trình đẳng áp).</p><p class=\"text-base leading-relaxed my-2\">Công khí nhận: $A = -p\\Delta V = -5\\cdot 10^5\\cdot 5\\cdot 10^{-3} = -2500\\ \\text{J} = -2{,}5\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Nội năng giảm $1\\ \\text{kJ}$ nên $\\Delta U = -1\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">$Q = \\Delta U - A = -1 - (-2{,}5) = 1{,}5\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}5\\ \\text{kJ}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 383962,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "4,65",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy điều hòa Panasonic CU/CS-U12XKH-8 có các thông số kĩ thuật điển hình:</p><p class=\"text-base leading-relaxed my-2\">Công suất làm lạnh (nhiệt lượng lấy ra khỏi phòng trong mỗi giây): $P_{lạnh}=3,50$ kW.</p><p class=\"text-base leading-relaxed my-2\">Công suất điện tiêu thụ của cả máy: $P=1,18$ kW.</p><p class=\"text-base leading-relaxed my-2\">Công suất quạt dàn lạnh: $P_3=32,0$ W.</p><p class=\"text-base leading-relaxed my-2\">Coi phần điện năng không dùng cho quạt dàn lạnh được máy nén chuyển hết thành công nén môi chất lạnh. Khi hoạt động, công suất nhiệt tỏa ra ở dàn nóng bằng bao nhiêu kW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy lạnh hoạt động theo chu trình nên $\\Delta U=0$: nhiệt tỏa ra ở dàn nóng bằng nhiệt lấy ở dàn lạnh cộng công máy nén thực hiện lên môi chất.</p><p class=\"text-base leading-relaxed my-2\">Công suất máy nén: $P_n=P-P_3=1{,}18-0{,}032=1{,}148$ kW.</p><p class=\"text-base leading-relaxed my-2\">Công suất nhiệt tỏa ở dàn nóng: $P_{nóng}=P_{lạnh}+P_n=3{,}50+1{,}148=4{,}648$ kW.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4{,}65$ kW.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 385531,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "400",
+   "question": "Khi truyền nhiệt lượng 2500 J cho khối khí trong một xilanh hình trụ, khối khí dãn nở đẩy pit-tông làm thể tích khối khí tăng thêm 7 lít. Biết áp suất của khối khí là  $3.10^5Pa$  và không đổi trong quá trình dãn nở. Nội năng của khối khí này tăng thêm bao nhiêu J?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 400</p><p class=\"text-base leading-relaxed my-2\">Theo nguyên lí I nhiệt động lực học:  $Q=\\Delta U+A$ .</p><p class=\"text-base leading-relaxed my-2\">Trong đó công khí thực hiện khi dãn nở đẳng áp là:  $A=p\\Delta V$ .</p><p class=\"text-base leading-relaxed my-2\">Đổi:  $\\Delta V=7lít=7.10^{−3}m^3$ .</p><p class=\"text-base leading-relaxed my-2\">Suy ra:  $A=3.10^5.7.10^{−3}=2100J$ .</p><p class=\"text-base leading-relaxed my-2\">Do đó độ tăng nội năng của khí là:  $\\Delta U=Q−A=2500−2100=400J$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 386461,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "Q < 0 và A > 0.",
+    "Q > 0 và A > 0.",
+    "Q > 0 và A < 0.",
+    "Q < 0 và A < 0."
+   ],
+   "question": "Trong quá trình chất khí nhận nhiệt và sinh công thì",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo quy ước trong $\\Delta U = A + Q$: khí nhận nhiệt thì $Q \\gt 0$; khí sinh công (thực hiện công lên bên ngoài) thì $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $Q \\gt 0$ và $A \\lt 0$, chọn C.</p><p class=\"text-base leading-relaxed my-2\">A, B, D sai vì ít nhất một dấu ngược quy ước.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 387215,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
+   "options": [
+    "ΔU = Q khi Q < 0.",
+    "ΔU = A khi A < 0.",
+    "ΔU = A khi A > 0.",
+    "ΔU = Q khi Q > 0."
+   ],
+   "question": "Theo nguyên lý 1 của Nhiệt động lực học, hệ thức nào dưới đây phù hợp với quá trình một khối khí trong bình kín bị nung nóng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U = A + Q$. Khí trong bình kín có thể tích không đổi nên không sinh công và không nhận công: $A = 0$. Bị nung nóng nghĩa là khí nhận nhiệt: $Q \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta U = Q$ với $Q \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">A. Không đúng vì nung nóng thì khí nhận nhiệt, $Q \\gt 0$; $Q \\lt 0$ là khí toả nhiệt.</p><p class=\"text-base leading-relaxed my-2\">B. Không đúng vì thể tích không đổi nên $A = 0$ chứ không thể $A \\lt 0$; nếu $\\Delta U = A = 0$ thì khí không nóng lên, trái với đề.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì $A \\gt 0$ đòi hỏi khí bị nén (thể tích giảm), trái với bình kín thể tích không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 388058,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "áp suất của khối khí không đổi.",
+    "nội năng của khối khí tăng lên.",
+    "nội năng của khối khí giảm đi.",
+    "nhiệt độ của khối khí không đổi."
+   ],
+   "question": "Khi một khối khí dãn nở và không trao đổi nhiệt với môi trường bên ngoài thì",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án C</p><p class=\"text-base leading-relaxed my-2\">Không trao đổi nhiệt với môi trường bên ngoài  $Q=0$ ; khối khí giãn nở  $A<0$</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=A+QQ=0\\rightarrow \\Delta U<0\\Rightarrow U↓$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 390178,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "160",
+   "question": "Một vật nhận nhiệt lượng 200 J, nó dãn nở và thực hiện công 40 J. Độ biến thiên nội năng của vật đó bằng bao nhiêu J?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $A$ là công nhận vào, $Q$ là nhiệt lượng nhận vào.</p><p class=\"text-base leading-relaxed my-2\">Vật nhận nhiệt: $Q=+200$ J. Vật dãn nở sinh công nên công nhận vào $A=-40$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=-40+200=160$ J (nội năng tăng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $160$ J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 392154,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
+   "options": [
+    "Giảm đi.",
+    "Tăng lên.",
+    "Giữ nguyên.",
+    "Tăng lên hoặc giảm đi."
+   ],
+   "question": "Xét một hệ nhiệt động không trao đổi nhiệt với môi trường (Q = 0). Theo quy ước trong chương trình phổ thông, công A là công do ngoại lực thực hiện lên hệ. Khi hệ nhận công (A > 0) , nội năng của hệ sẽ biến đổi như thế nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án B</p><p class=\"text-base leading-relaxed my-2\">Theo nguyên lí I nhiệt động lực học trong chương trình phổ thông,  $\\Delta U=Q+A$ , trong đó  $A$  là công do ngoại lực thực hiện lên hệ. Đề cho hệ không trao đổi nhiệt với môi trường nên  $Q=0$ . Khi hệ nhận công thì  $A>0$ , suy ra  $\\Delta U=A>0$ . Vậy nội năng của hệ tăng lên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 396277,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Vận dụng ΔU = A + Q",
+   "question": "Một khối khí Helium xem là lý tưởng đựng trong bình kín có thể tích 2 lít ở nhiệt độ  $27 ^{\\circ}C.$ Áp suất trong bình là  $10^5 Pa.$  Sau đó người ta tăng nhiệt độ khối khí lên  $127 ^{\\circ}C.$ Cho biết khối lượng mol của Helium là 4 g/mol. Cho biết công thức tính nội năng của khối khí lý tưởng trong trường hợp này là $U=\\frac{3}{2}nRT.$ Trong đó  $n, T$  lần lượt là số mol và nhiệt độ tuyệt đối của khối khí.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Giá trị căn bậc hai của trung bình của bình phương tốc độ của các nguyên tử ở trạng thái đầu là 1579 m/s.",
+     "answer": false
+    },
+    {
+     "text": "Nội năng của khí ở đầu quá trình là 300 J.",
+     "answer": true
+    },
+    {
+     "text": "Nội năng của khí ở cuối quá trình là 400 J.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cung cấp để tăng nhiệt độ của khí là 80 J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng đơn nguyên tử: $U=\\dfrac32nRT=\\dfrac32pV$; $T_1=300$ K, $T_2=400$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}=\\sqrt{\\dfrac{3\\cdot8{,}31\\cdot300}{4\\cdot10^{-3}}}\\approx1367$ m/s, chứ không phải $1579$ m/s.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U_1=\\dfrac32pV=\\dfrac32\\cdot10^5\\cdot2\\cdot10^{-3}=300$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $U\\sim T$ nên $U_2=U_1\\dfrac{T_2}{T_1}=300\\cdot\\dfrac{400}{300}=400$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bình kín (đẳng tích) nên $A=0$ và $Q=\\Delta U=400-300=100$ J, chứ không phải $80$ J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 398411,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "150",
+   "question": "Một khối khí lí tưởng nhận nhiệt lượng bằng 600 J để dãn nở đẳng áp. Trong quá trình này khí thực hiện một công 450 J. Tính độ biến thiên nội năng của khối khí theo đơn vị J (làm tròn kết quả đến chữ số hàng đơn vị).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U=A+Q$, với $A\\gt 0$ khi khí nhận công, $Q\\gt 0$ khi khí nhận nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt: $Q=+600\\ \\text{J}$; khí sinh công $450\\ \\text{J}$ nên $A=-450\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=-450+600=150\\ \\text{J}$ (nội năng tăng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 150 J</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 398641,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
+   "options": [
+    "$\\Delta U=Q+A;Q>0;A>0$",
+    "$\\Delta U=Q+A;Q<0;A>0$",
+    "$\\Delta U=A+Q;Q>0;A<0$",
+    "$\\Delta U=Q;Q>0$"
+   ],
+   "question": "Biểu thức nào diễn tả đúng độ biến thiên nội năng của khối chất khí trong quá trình vừa nhận nhiệt vừa nhận công.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U = A + Q$, quy ước nhận nhiệt thì $Q \\gt 0$, nhận công thì $A \\gt 0$. Khối khí vừa nhận nhiệt vừa nhận công nên $Q \\gt 0$ và $A \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">B. Không đúng vì $Q \\lt 0$ là khí toả nhiệt, trái với đề.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì $A \\lt 0$ là khí sinh công, trái với nhận công.</p><p class=\"text-base leading-relaxed my-2\">D. Không đúng vì $\\Delta U = Q$ bỏ qua công, chỉ đúng khi $A = 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 399338,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
+   "options": [
+    "Q < 0 và A > 0.",
+    "Q > 0 và A < 0.",
+    "Q > 0 và A > 0.",
+    "Q < 0 và A < 0."
+   ],
+   "question": "Theo định luật I của nhiệt động lực học, độ biến thiên nội năng của một khối khí được tính bằng công thức AU = A + Q, với A là kí hiệu công và Q là kí hiệu nhiệt lượng. Nếu khối khí nhận nhiệt lượng và sinh công thì quy ước thích hợp về dấu của A và Q là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\Delta U=A+Q$, $A$ và $Q$ là công và nhiệt lượng khí nhận được, nên khí nhận thì dương, khí mất đi thì âm.</p><p class=\"text-base leading-relaxed my-2\">Khối khí nhận nhiệt lượng nên $Q\\gt 0$; khối khí sinh công (mất năng lượng cho môi trường) nên $A\\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($Q\\lt0$, $A\\gt0$) đảo cả hai dấu, ứng với khí toả nhiệt và nhận công; C ($Q\\gt0$, $A\\gt0$) đúng dấu của $Q$ nhưng coi sinh công là $A\\gt0$; D ($Q\\lt0$, $A\\lt0$) là khí vừa toả nhiệt vừa sinh công.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 400499,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "Chưa đủ điều kiện để kết luận.",
+    "Tăng.",
+    "Giảm.",
+    "Không đổi."
+   ],
+   "question": "Nội năng của vật sẽ như thế nào nếu vật truyền nhiệt lượng và thực hiện công?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án C</p><p class=\"text-base leading-relaxed my-2\">Truyền nhiệt  $Q<0$</p><p class=\"text-base leading-relaxed my-2\">Thực hiện công:  $A<0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta U=\\left(−Q\\right)+\\left(−A\\right)<0$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 401109,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
+   "options": [
+    "nội năng.",
+    "nhiệt độ.",
+    "nhiệt dung riêng.",
+    "nhiệt lượng."
+   ],
+   "question": "Công thức định luật I của nhiệt động lực học là ∆U = A + Q, với A là kí hiệu công và Q là kí hiệu của",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật I nhiệt động lực học: độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng mà hệ nhận được, $\\Delta U = A + Q$.</p><p class=\"text-base leading-relaxed my-2\">Trong đó: $\\Delta U$ là độ biến thiên nội năng, $A$ là công (hệ nhận công thì $A\\gt 0$), $Q$ là nhiệt lượng hệ nhận được (đơn vị J).</p><p class=\"text-base leading-relaxed my-2\">Vậy $Q$ là kí hiệu của nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 401689,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "5268",
+   "question": "Một lượng khí trong một xilanh hình trụ bị nung nóng, khí nở ra đẩy pit-tông lên làm thể tích tăng thêm 0,02 m<sup>3</sup> và nội năng tăng thêm 1268 J. Biết áp suất của khối khí là 2.10<sup>5</sup> Pa và không đổi trong quá trình giãn nở. Nhiệt lượng đã truyền cho khí bằng bao nhiêu J (viết kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng nguyên lí I nhiệt động lực học $\\Delta U = A + Q$, quy ước $A \\gt 0$ khi khí nhận công; khí giãn nở đẳng áp sinh công $p\\Delta V$ nên $A = -p\\Delta V$.</p><p class=\"text-base leading-relaxed my-2\">$A = -p\\Delta V = -2\\cdot10^5\\cdot0{,}02 = -4000\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q = \\Delta U - A = 1268 - (-4000) = 5268\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5268 J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 402278,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": "30",
+   "question": "Truyền cho khối khí trong xilanh nhiệt lượng 100 J, khối khí nở ra và sinh một công 70 J đẩy pittông di chuyển. Độ biến thiên nội năng của khối khí bằng bao nhiêu joule (J)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 30</p><p class=\"text-base leading-relaxed my-2\">Độ biến thiên nội năng của khối khí:  $\\Delta U=A+Q=\\left(-70\\right)+100=30$  J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 402680,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
+   "options": [
+    "Q < 0; A > 0.",
+    "Q < 0; A < 0.",
+    "Q > 0; A < 0.",
+    "Q > 0; A > 0."
+   ],
+   "question": "Theo định luật 1 nhiệt động lực học, công thức tính độ biến thiên nội năng của một vật là ΔU = A + Q với Q là kí hiệu của nhiệt lượng và A là kí hiệu của công. Khi vật nhận công và truyền nhiệt ra môi trường thì",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy ước dấu trong $\\Delta U=A+Q$: $A\\gt 0$ khi vật nhận công, $A\\lt 0$ khi sinh công; $Q\\gt 0$ khi vật nhận nhiệt, $Q\\lt 0$ khi toả nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Vật nhận công nên $A\\gt 0$; truyền nhiệt ra môi trường nên $Q\\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $A\\lt 0$ là vật sinh công. C: ngược cả hai dấu (nhận nhiệt, sinh công). D: $Q\\gt 0$ là vật nhận nhiệt, trái với truyền nhiệt ra ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 405179,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
+   "options": [
+    "thể tích của vật thay đổi.",
+    "nhiệt độ của vật thay đổi.",
+    "vật truyền năng lượng nhiệt cho vật khác",
+    "nhiệt độ và thể tích của vật không đổi."
+   ],
+   "question": "Nội năng của một vật không đổi khi",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nội năng của vật là tổng động năng của các phân tử cấu tạo nên vật và thế năng tương tác giữa chúng. Nội năng phụ thuộc vào nhiệt độ (động năng trung bình của phân tử) và thể tích (thế năng tương tác).</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Thể tích thay đổi làm thế năng tương tác thay đổi, nên nội năng thay đổi. Loại.</p><p class=\"text-base leading-relaxed my-2\">B. Nhiệt độ thay đổi làm động năng phân tử thay đổi, nên nội năng thay đổi. Loại.</p><p class=\"text-base leading-relaxed my-2\">C. Vật truyền nhiệt lượng $Q$ cho vật khác thì $\\Delta U = Q \\lt 0$ (theo nguyên lí I, khi không sinh công), nên nội năng thay đổi. Loại.</p><p class=\"text-base leading-relaxed my-2\">D. Nhiệt độ và thể tích không đổi thì động năng trung bình và thế năng tương tác của các phân tử không đổi, nên nội năng không đổi. Chọn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 405615,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "Nội năng tăng thêm một lượng 700 J.",
+    "Nội năng giảm đi một lượng 700 J.",
+    "Nội năng tăng thêm một lượng 300 J.",
+    "Nội năng giảm đi một lượng 300 J."
+   ],
+   "question": "Một khối khí trong cylinder bị nén và nhận một công là 500 J. Trong quá trình này, khối khí tỏa ra môi trường một nhiệt lượng là 200 J. Nội năng của khối khí thay đổi như thế nào?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $A\\gt0$ khi khí nhận công và $Q\\lt0$ khi khí tỏa nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận công: $A=+500\\ \\text{J}$; tỏa nhiệt: $Q=-200\\ \\text{J}$. Vậy $\\Delta U=500+(-200)=+300\\ \\text{J}$, nội năng tăng $300$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (tăng $700$ J) là $500+200$, coi nhiệt tỏa ra thành nhiệt nhận vào. B (giảm $700$ J) và D (giảm $300$ J) không đúng vì kết quả $\\Delta U$ dương: công nhận vào lớn hơn nhiệt tỏa ra, nên nội năng không thể giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 406573,
+  "chu_de": "Vận dụng ΔU = A + Q",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
+   "options": [
+    "hệ tỏa nhiệt và sinh công.",
+    "hệ nhận nhiệt và nhận công.",
+    "hệ nhận nhiệt và sinh công.",
+    "nội năng của hệ giảm dần."
+   ],
+   "question": "Trong định luật I nhiệt động lực học, công A và nhiệt lượng Q trái dấu khi",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật I nhiệt động lực học: ΔU = A + Q (A là công hệ nhận, Q là nhiệt hệ nhận).</p><p class=\"text-base leading-relaxed my-2\">A và Q trái dấu nghĩa là một đại lượng dương một đại lượng âm: hệ nhận nhiệt (Q>0) đồng thời sinh công ra ngoài (hệ nhận công A<0).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: hệ nhận nhiệt và sinh công → chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

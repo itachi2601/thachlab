@@ -1,0 +1,875 @@
+[
+ {
+  "id": 456299,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
+   "options": [
+    "309,7 K.",
+    "16,5 K.",
+    "36,7 K.",
+    "289,5 K."
+   ],
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy làm nóng nước. Nước lạnh có nhiệt độ $t_1=20,2^\\circ C$ được đưa vào máy từ ống dẫn nước lạnh với lưu lượng $\\mu=2,50$ lít/phút. Khối lượng riêng của nước là $\\rho=1000$ kg/m³. Nhiệt dung riêng của nước là $c=4180$ J/(kg.K). Hiệu suất làm nóng nước là $H=90\\%$. Nhiệt độ của nước tăng một lượng bao nhiêu khi đi qua máy làm nóng nước, biết nhiệt độ nước ra là $36,7^\\circ C$?<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790390263038-de2-binh-nong-lanh.jpg\" alt=\"Sơ đồ máy làm nóng nước: đường đưa điện vào, màn hình hiển thị nhiệt độ, núm điều chỉnh, ống dẫn nước nóng ra và nước lạnh vào\" class=\"w-full h-auto rounded\" /></div><figcaption>Sơ đồ máy làm nóng nước: đường đưa điện vào, màn hình hiển thị nhiệt độ, núm điều chỉnh, ống dẫn nước nóng ra và nước lạnh vào</figcaption></figure>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ là hiệu hai nhiệt độ; một độ chia trong thang Kelvin bằng một độ chia trong thang Celsius nên $\\Delta T=\\Delta t$, không cần đổi sang kelvin rồi cộng 273.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\Delta t=36{,}7-20{,}2=16{,}5$ K. Lưu lượng, khối lượng riêng, nhiệt dung riêng và hiệu suất không cần dùng để trả lời câu này.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 309,7 K là $36{,}7+273$, tức nhiệt độ nước ra tính theo kelvin, không phải độ tăng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 36,7 K là nhiệt độ ra ở thang Celsius nhưng gán đơn vị kelvin, và vẫn không phải độ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 289,5 K là $16{,}5+273$, tức cộng 273 vào một độ chênh lệch, trong khi độ chênh lệch không cần đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456313,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "200",
+   "question": "Người ta nhỏ đều đặn các giọt nước nóng có nhiệt độ $t_0$ vào bình nhiệt lượng kế có chứa $m_0$ (g) nước. Khối lượng mỗi giọt như nhau và bằng 1 g. Đồ thị hình vẽ biểu diễn sự phụ thuộc của nhiệt độ nước trong bình nhiệt lượng kế vào số giọt nước lỏng N nhỏ vào bình. Khi nhỏ các giọt nước nóng vào luôn khuấy đều để sự cân bằng nhiệt được thiết lập ngay sau khi giọt nước nhỏ xuống. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh và với nhiệt lượng kế. Khối lượng $m_0$ ban đầu của khối chất lỏng là bao nhiêu gam?<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790390266708-de2-nhiet-do-giot.jpg\" alt=\"Đồ thị N(giọt) theo t(°C): đường cong tăng dần đi qua các điểm (30;0), (44;50), (60;150)\" class=\"w-full h-auto rounded\" /></div><figcaption>Đồ thị N(giọt) theo t(°C): đường cong tăng dần đi qua các điểm (30;0), (44;50), (60;150)</figcaption></figure>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình cân bằng nhiệt sau N giọt: $N.m_{giọt}.c.(t_0-t)=m_0.c.(t-30)$ với hai cặp dữ kiện từ đồ thị $(N=50, t=44)$ và $(N=150, t=60)$: $\\begin{cases}50(t_0-44)=m_0(44-30)\\\\150(t_0-60)=m_0(60-30)\\end{cases}$. Giải hệ được $t_0=100^\\circ C$ và $m_0=200$ g.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456331,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 3,
+   "options": [
+    "34 m.",
+    "3,4 m.",
+    "17 m.",
+    "1,7 m."
+   ],
+   "question": "Thực hiện một thí nghiệm đơn giản về quá trình chuyển hóa cơ năng thành nhiệt năng như hình vẽ. Biết quả nặng sử dụng có khối lượng 20 kg và bình chứa 1,5 kg nước. Cho nhiệt dung riêng của nước là 4186 J/(kg.K) và gia tốc trọng trường là 9,8 m/s². Coi như toàn bộ cơ năng của quả nặng được chuyển hóa thành nhiệt năng của nước bên trong bình. Để nhiệt độ nước trong bình tăng thêm 53 mK thì quả nặng phải đi xuống một quãng đường tối thiểu là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259727266-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Toàn bộ cơ năng của quả nặng chuyển thành nhiệt năng của nước nên công trọng lực bằng nhiệt lượng nước nhận: $mgh=m_nc\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">$h=\\dfrac{m_nc\\Delta T}{mg}=\\dfrac{1{,}5\\cdot4186\\cdot0{,}053}{20\\cdot9{,}8}\\approx1{,}7$ m (đổi $53$ mK $=0{,}053$ K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 17 m ứng với $\\Delta T=0{,}53$ K, tức đổi 53 mK thành 0,53 K, lệch 10 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,4 m ứng với $\\Delta T\\approx0{,}106$ K, gấp đôi giá trị 0,053 K của đề.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 34 m ứng với $\\Delta T\\approx1{,}06$ K, gấp 20 lần giá trị của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456443,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B1_hoi_ten_nguoi",
+   "B8_bon_y_cung_dap_an"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Có hai bình cách nhiệt, bình thứ nhất chứa 3 kg nước ở nhiệt độ 80 °C, bình thứ hai chứa 5 kg ở nhiệt độ 20 °C. Người ta rót một lượng nước có khối lượng m từ bình thứ nhất vào bình thứ hai. Khi nước trong bình thứ hai đã cân bằng nhiệt và có nhiệt độ là  $t_{cb}$ , người ta lại rót một lượng nước có khối lượng đúng bằng m từ bình thứ hai sang bình thứ nhất, nhiệt độ của nước ở bình thứ nhất khi cân bằng nhiệt là 77 °C. Bỏ qua sự truyền nhiệt ra môi trường. Gọi c (J/(kg.K)) là nhiệt dung riêng của nước. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259740928-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi người ta rót một lượng nước có khối lượng m từ bình thứ nhất vào bình thứ hai thì lượng nước này sẽ truyền nhiệt cho lượng nước có sẵn trong bình thứ hai.",
+     "answer": true
+    },
+    {
+     "text": "Khi rót lượng nước có khối lượng đúng bằng m từ bình thứ hai trở lại bình thứ nhất thì nhiệt lượng mà lượng nước này nhận được từ lượng nước có sẵn trong bình thứ nhất là (9c – 3mc) (J).",
+     "answer": true
+    },
+    {
+     "text": "Giá trị của  $t_{cb}$  được làm trong đến chữ số hàng đơn vị là 22 C.",
+     "answer": true
+    },
+    {
+     "text": "Giá trị của m được làm tròn đến chữ số hàng đơn vị là 155 g.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Vì nhiệt độ ban đầu của lượng nước chứa trong bình thứ nhất cao hơn nên khi người ta rót một lượng nước có khối lượng m từ bình này vào bình thứ hai thì lượng nước này sẽ truyền nhiệt cho lượng nước có sẵn trong bình thứ hai.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Khi rót lượng nước có khối lượng đúng bằng m từ bình thứ hai trở lại bình thứ nhất thì nhiệt lượng mà lượng nước này nhận được từ lượng nước có sẵn trong bình thứ nhất là:</p><p class=\"text-base leading-relaxed my-2\">$\\left|Q_{thu}\\right|=\\left|Q_{tỏa}\\right|=\\left(m_1-m\\right)c\\Delta T=\\left(3-m\\right)c\\left(80-77\\right)=9c-3mc$  (J).</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Lần rót thứ nhất, ta có:  $\\left|Q_{tỏa}\\right|=\\left|Q_{thu}\\right|$    $mc\\left(80-t_{cb}\\right)=5c\\left(t_{cb}-20\\right)$    $m=\\frac{5\\left(t_{cb}-20\\right)}{80-t_{cb}}$</p><p class=\"text-base leading-relaxed my-2\">Lần rót thứ hai, ta có:  $\\left|{Q'}_{tỏa}\\right|=\\left|{Q'}_{thu}\\right|$    $\\left(3-m\\right)c\\left(80-77\\right)=mc\\left(77-t_{cb}\\right)$    $m=\\frac{9}{80-t_{cb}}$</p><p class=\"text-base leading-relaxed my-2\">Suy ra:  $\\frac{5\\left(t_{cb}-20\\right)}{80-t_{cb}}=\\frac{9}{80-t_{cb}}$    $t=21,8\\approx 22$  C.</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Thế  $t=21,8$  C vào  $m=\\frac{9}{80-t_{cb}}$  ta được:  $m=\\frac{9}{80-21,8}\\approx 155$  g.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456453,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 3,
+   "options": [
+    "Bình 1.",
+    "Bình 2.",
+    "Bình 3.",
+    "Bình 4."
+   ],
+   "question": "Có bốn bình có cùng thể tích, được làm từ cùng một loại vật liệu dẫn nhiệt, mỗi bình chứa cùng một loại chất lỏng ở cùng nhiệt độ ban đầu. Lượng chất lỏng trong mỗi bình được biểu diễn như hình vẽ bên dưới. Người ta sử dụng bốn đèn cồn giống hệt nhau để đun nóng đồng thời các bình. Sau một khoảng thời gian đun, khi chất lỏng trong các bình vẫn chưa sôi, người ta dùng các nhiệt kế giống nhau để đo nhiệt độ của chất lỏng trong từng bình tại cùng một thời điểm. Giá trị nhiệt độ đo được ở bình nào là lớn nhất? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260238087-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bốn đèn cồn giống nhau, đun cùng thời gian nên các bình nhận cùng nhiệt lượng Q; chất lỏng cùng loại (cùng c) và cùng nhiệt độ đầu nên độ tăng nhiệt độ $\\Delta T=\\dfrac{Q}{mc}$ tỉ lệ nghịch với khối lượng m.</p><p class=\"text-base leading-relaxed my-2\">Bình 4 có lượng chất lỏng ít nhất, tức m nhỏ nhất nên $\\Delta T$ lớn nhất và nhiệt độ đo được cao nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bình 1 chứa nhiều chất lỏng nhất, m lớn nhất nên $\\Delta T$ nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bình 2 và bình 3 chứa nhiều chất lỏng hơn bình 4 nên với cùng Q nhiệt độ tăng ít hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456588,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một vòi nước nóng trong nhà bếp bạn Nam có thể cung cấp nước sôi ngay lập tức. Nước qua một bộ làm nóng bằng điện bên trong vòi.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422527654-hinh-22.jpg\" alt=\"Hình 22\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Dòng nhiệt kế đo nhiệt độ của nước trong cốc, Nam thu được kết quả thấp hơn  $100^∘C$ . Nam kết luận rằng nguyên nhân là do thất thoát nhiệt ra môi trường, một phần truyền nhiệt ở vỏ ống nước, làm vỏ cốc chứa nước nóng lên.",
+     "answer": true
+    },
+    {
+     "text": "Điểm sôi của nước luôn là  $100^∘C$  ở mọi điều kiện.",
+     "answer": false
+    },
+    {
+     "text": "Khi mở vòi nước, Nam đo được cường độ dòng điện qua bộ làm nóng là 13 A, đồng thời điện áp ổn định là 230 V. Nhiệt lượng từ bộ phận làm nóng toả ra trong 60 giây là 179400J.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng riêng của nước:  $4200 J/\\left(kg.K\\right)$ , nhiệt độ nước vào bộ phận làm nóng:  $25^\\circ\\text{C}$ , nhiệt độ nước sôi:  $100^∘C$ . Cho khối lượng riêng của nước là  $1000 kg/m^3$ . Khi đó khối lượng nước chảy ra bộ phận làm nóng trong 1s là  $9,5$ s.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Công thưc tính nhiệt lượng:</p><p class=\"text-base leading-relaxed my-2\">+ Do bộ phận làm nóng bằng điện:</p><p class=\"text-base leading-relaxed my-2\">Q = Pt = UIt</p><p class=\"text-base leading-relaxed my-2\">+ Dùng để làm nóng nước:  $Q=mc\\Delta t$</p><p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Dùng nhiệt kế để đo nhiệt độ trông cốc, Nam thu được kết quả thấp hơn 100°C.  Nam kết luận rằng do thất thoát nhiệt ra môi trường, một phần nhiệt truyền ở vỏ ống nước, làm vỏ cốc ống nước nóng lên.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Điểm sôi của nước khác nhau nếu khác áp suất.</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng do bộ phận làm nóng toả ra:</p><p class=\"text-base leading-relaxed my-2\">Q = UIt  = 13.230.60 = 179400J</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng do bộ phận làm nóng nước toả ra cung cấp để làm nóng nước:</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}U.I.t=m.c.\\Delta t\\Rightarrow \\frac{m}{t}=\\frac{U.I}{c.\\Delta t}=\\frac{230.13}{4200.\\left(100−25\\right)}\\approx 9,5.10^{−3}\\left(kg/s\\right)\\approx 9,5\\left(g/s\\right)</p><p class=\"text-base leading-relaxed my-2\">\\end{aligned}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456643,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Hệ thống làm mát đóng vai trò quan trọng trong việc duy trì nhiệt độ lí tưởng cho động cơ khi xe ô tô vận hành. Chức năng chính của hệ thống làm mát là dẫn nhiệt ra ngoài bằng cách sử dụng dung dịch làm mát để hấp thụ nhiệt từ các bộ phận sinh nhiệt trong động cơ (như xi-lanh, piston…) và sau đó giải phóng nhiệt lượng ra môi trường qua két tản nhiệt. Để đảm bảo hiệu quả và an toàn khi hoạt động trong điều kiện khắc nghiệt, hệ thống làm mát cần có những tiêu chí theo quy định. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259784181-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Dung dung dịch làm mát cần có điểm sôi cao để không bị sôi trào trong điều kiện động cơ hoạt động liên tục hoặc tải nặng và có chứa chất phụ gia ngăn ngừa hiện tượng ăn mòn kim loại.",
+     "answer": true
+    },
+    {
+     "text": "Dung dung dịch làm mát không cần thiết phải có điểm đóng băng thấp vì khi hoạt động, nhiệt tỏa ra của động cơ luôn làm nhiệt độ của dung dịch tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Để nhiệt độ dung dịch không tăng lên cao khi tiếp xúc với nguồn nhiệt từ động cơ thì cần sử dụng dung dịch làm mát có nhiệt dung riêng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Để đảm bảo khả năng truyền và tản nhiệt nhanh ra môi trường, vỏ két nước thường làm bằng kim loại có nhiệt dung riêng lớn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đ  b) S  c) Đ  d) S</p><p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Nếu mà chất có nhiệt độ sôi thấp nó sẽ nguy hiểm. Động cơ chạy rất là nhiều, hoặc chở nặng khi ấy nhiệt độ rất là cao làm cho nước sôi lên → Nó sẽ không chạy một vòng tuần hoàn được</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Nước làm mát vừa phải có điểm sôi cao, điểm đông đặc phải thấp. Nếu điểm đông đặc cao. Đi trong mùa đông lúc đỗ xe nước làm mát sẽ đóng băng sẽ hỏng động cơ</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Dung dịch làm mát có nhiệt dung riêng lớn → Để nó hấp thụ được nhiều nhiệt</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Để tản nhiệt tốt → Ngược lại. Vỏ kim loại phải có nhiệt dung riêng thấp → để thoát nhiệt ra môi tường. Nước làm mát cần có nhiệt dung riêng lớn để hấp được nhiều nhiệt từ động cơ</p><p class=\"text-base leading-relaxed my-2\">Chênh lệch nhiệt độ giữa két nước và môi trường càng lớn thì tốc độ truyền nhiệt, tản nhiệt càng nhanh</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456671,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Ba vật rắn A,B,C có cùng khối lượng, ở cùng một nhiệt độ, được thả vào ba thùng cách nhiệt giống nhau, chứa cùng một lượng nước tinh khiết như nhau và có nhiệt độ ban đầu giống nhau. Hình bên biểu diễn sự thay đổi của nhiệt độ T của các vật rắn (đường liền nét) và của nước (đường nét đứt) trong các thùng theo thời gian t . Hình (a), (b), (c) tương ứng với các thùng nước đựng vật A, B, C . <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260028641-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt độ ban đầu của nước trong ba thùng thấp hơn nhiệt độ của các vật rắn.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ của vật chất trong ba thùng khi đã cân bằng nhiệt là như nhau.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng mà A trao đổi với nước lớn hơn nhiệt lượng mà C trao đổi với nước.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt dung riêng của C gấp 3 lần nhiệt dung riêng của B .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng trao đổi $Q=mc\\Delta T$. Bỏ qua mất nhiệt: nhiệt vật rắn tỏa bằng nhiệt nước thu, nên có thể so sánh qua độ biến thiên nhiệt độ của nước và của vật.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Đường nét đứt (nước) bắt đầu thấp hơn đường liền (vật rắn) trong cả ba hình.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt độ cân bằng ở hình (a), (b), (c) khác nhau (tăng dần theo thứ tự), không bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nước cùng khối lượng nên $Q$ tỉ lệ với $\\Delta T_{nước}$; hình (c) nước nóng lên nhiều hơn hình (a), nên $Q_C\\gt Q_A$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $c_{vật}\\propto\\dfrac{\\Delta T_{nước}}{\\Delta T_{vật}}$: đọc hình, B ứng $\\dfrac22=1$, C ứng $\\dfrac31=3$ (đơn vị ô lưới).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$c_C=3c_B$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456896,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Cầu chì được sử dụng để bảo vệ mạch điện gia đình, nhằm tránh hiện tượng cháy nổ do chập mạch hoặc quá tải. Bộ phận chủ yếu của cầu chì là một sợi dây chì có kích thước phù hợp, được mắc nối tiếp để thay thế cho một đoạn dây đồng của mạch cần bảo vệ. Đoạn dây chì có khối lượng 2 g, điện trở 0,2 . Giả sử dây chì bị đứt ngay khi đạt tới nhiệt độ nóng chảy, khi đó mạch điện bị ngắt. Các thông số vật lí của chì và đồng được cho trong bảng sau: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259906148-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259907818-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi có dòng điện chạy qua mạch, dây chì sẽ nóng lên còn dây đồng thì không nóng lên.",
+     "answer": false
+    },
+    {
+     "text": "Khi đoạn dây chì và đoạn dây đồng cùng khối lượng, cùng nhiệt độ ban đầu và được cung cấp nhiệt với cùng công suất, thì dây chì tăng nhiệt độ nhanh hơn dây đồng.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp cho đoạn dây chì nói trên để tăng nhiệt độ từ 27 °C đến khi bắt đầu nóng chảy là 78 kJ.",
+     "answer": false
+    },
+    {
+     "text": "Khi mạch điện hoạt động bình thường, dây chì có nhiệt độ là 27 °C. Do xảy ra chập mạch, cuờng độ dòng điện trong mạch tăng lên 25 A. Bỏ qua mọi hao phí nhiệt. Thời gian kể từ lúc bắt đầu chập mạch đến khi dây chì bắt đầu nóng chảy xấp xỉ bằng 0,6 giây.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Khi có dòng điện chạy qua mạch, cả dây chì và dây đồng đều nóng lên.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Tốc độ tăng nhiệt:  $\\frac{\\Delta T}{\\Delta \\tau }=\\frac{℘}{mc}$</p><p class=\"text-base leading-relaxed my-2\">Do nhiệt dung riêng của chì nhỏ hơn của đồng nên tốc độ tăng nhiệt độ của dây chì nhanh hơn dây đồng.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp cho đoạn dây chì nói trên để tăng nhiệt độ từ 27 °C đến khi bắt đầu nóng chảy là:</p><p class=\"text-base leading-relaxed my-2\">$Q=m.c.\\Delta T=2.{10}^{-3}.130.\\left(327-27\\right)=78$  J.</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $Q=I^2R\\tau$    $\\tau =\\frac{Q}{I^2R}=\\frac{78}{{25}^2.0,2}\\approx 0,6$  s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457008,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một nhóm học sinh tiến hành thí nghiệm khảo sát nhiệt dung riêng của nước bằng các dụng cụ thí nghiệm như hình bên: + Một cốc nhôm có khối lượng (250 g) chứa 500 g nước, + Một nhiệt kế dùng để đo nhiệt độ + Một bếp đun có công suất tỏa nhiệt 502 W đặt phía dưới cốc nhôm. Đồng hồ bấm giây, giá đỡ, chân đế và các thiết bị cần thiết cho thí nghiệm. + Khi chưa cắm điện cho bếp, đưa nhiệt kế vào nước trong cốc thì đo được nhiệt độ là 25°C. Cắm điện cho bếp đun đồng thời cho đồng hồ hoạt động. Sau 5 phút thì nhiệt độ của nước trong cốc là 90°C. Bỏ qua mọi hao phí nhiệt. Nhiệt dung riêng của nhôm là 896 J/kg. K. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260123168-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Ban đầu cốc nhôm có nhiệt độ là 298 K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cần thiết để cốc nhôm và nước nhận được để tăng nhiệt độ từ 25°C đến 90°C có giá trị bằng nhau.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt dung riêng của nước trong thí nghiệm trên được xác định được là 4198 J/kg.K. Cho rằng bỏ qua: mọi hao phí do tỏa nhiệt ra môi trường, sự bay hơi của nước và sai số dụng cụ.",
+     "answer": false
+    },
+    {
+     "text": "Khi năng lượng của bếp bị hao phí do tỏa nhiệt ra môi trường càng nhiều thì giá trị nhiệt dung riêng của nước đo được sẽ càng lớn.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=25+273=298$ K (cốc nhôm cân bằng nhiệt với nước và nhiệt kế).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt lượng nhôm nhận $Q_1=0{,}25\\cdot896\\cdot65=14560$ J; nước nhận $Q_2=0{,}5\\cdot c\\cdot65$ với $c\\approx4186$ J/kg.K cho $Q_2\\approx136$ kJ; hai giá trị khác nhau rất nhiều.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $Pt=502\\cdot300=150600$ J $=(m_{nc}c+m_{Al}c_{Al})\\Delta t$, suy ra $c=\\frac{\\frac{150600}{65}-0{,}25\\cdot896}{0{,}5}\\approx4186$ J/kg.K, không phải $4198$ J/kg.K.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khi hao phí nhiều thì nhiệt thực sự truyền cho cốc và nước nhỏ hơn $Pt$, nhưng khi tính vẫn dùng $Pt$ nên giá trị $c$ tính ra lớn hơn giá trị thật.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457036,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy làm nóng nước có dung tích 15 lít và công suất tiêu thụ điện là 2500 W. Vào một ngày mùa đông, khi bật máy, nhiệt độ nguồn nước lạnh đưa vào là 15°C, khi nước đã làm nóng đến nhiệt độ tối đa là 70°C thì rơ-le (thiết bị bật, ngắt dòng điện) của máy tự động ngắt (trong quá trình này ống dẫn nước nóng đang khóa). Biết nước có khối lượng riêng  $\\rho =$  1000 kg/m<sup>3</sup>, nhiệt dung riêng c = 4180 J/(kg.K), hiệu suất làm nóng nước là H = 95% . <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259853528-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi nước được đưa vào máy đến lúc rơ-le ngắt thì nhiệt độ của nước đã tăng 328 K.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng cần thiết cung cấp cho nước trong máy tăng từ 15°C lên 70°C là 3448500 J.",
+     "answer": true
+    },
+    {
+     "text": "Công của dòng điện cung cấp cho máy từ khi bật máy đến khi rơ-le ngắt là 3630000 J.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để làm nóng nước từ khi bật máy đến khi rơ-le ngắt là 2,42 phút.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước nhận nhiệt để tăng nhiệt độ: $Q=mc\\Delta t$ với $m=\\rho V$; điện năng tiêu thụ lớn hơn nhiệt có ích theo hiệu suất $H=\\dfrac{Q}{A}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $\\Delta t=70-15=55$ °C; độ chênh theo kelvin bằng độ chênh theo độ C nên $\\Delta T=55$ K. Con số $328$ K là do cộng thêm $273$ vào một độ chênh lệch nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khối lượng nước $m=\\rho V=1000\\cdot15\\cdot10^{-3}=15$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=mc\\Delta t=15\\cdot4180\\cdot55=3\\,448\\,500$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A=\\dfrac{Q}{H}=\\dfrac{3\\,448\\,500}{0{,}95}=3\\,630\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t=\\dfrac{A}{P}=\\dfrac{3\\,630\\,000}{2500}=1452$ s $=24{,}2$ phút; $2{,}42$ phút nhỏ hơn 10 lần do đổi sai giây sang phút.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457097,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "964",
+   "question": "Một móng sắt bảo vệ chân ngựa có khối lượng 0,4kg vừa được rèn và rất nóng. Để làm nguội nhanh, người ta thả móng sắt vào 5kg nước ở 20°C đựng trong một chậu sắt có khối lượng 0,3kg . Biết nhiệt độ của nước khi có cân bằng nhiệt là 28°C, nhiệt dung riêng của sắt và của nước lần lượt là 450J/kg.K và 4186J/kg.K . Bỏ qua sự trao đổi nhiệt với môi trườngvà sự hóa hơi của nước. Nhiệt độ của móng sắt khi bắt đầu thả vào nước là bao nhiêu độ Celsius (làm tròn kết quả đến chữ số hàng đơn vị)? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259764527-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 964</p><p class=\"text-base leading-relaxed my-2\">$Q_{toa}=Q_{thu}$</p><p class=\"text-base leading-relaxed my-2\">$Q_{mong}=Q_{H_2O}+Q_{chau}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 0,4.450.\\left(t_0−28\\right)=\\left(5.4186+0,3.450\\right).\\left(28−20\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_0=964^\\circ\\text{C}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457121,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Để tản nhiệt cho các bộ vi xử lý (CPU) hiệu năng cao, người ta sử dụng hệ thống tản nhiệt nước \"All-in-One\" (AIO). Hệ thống này gồm một khối tản nhiệt (water block) được ép chặt vào mặt lưng CPU thông qua một lớp keo tản nhiệt, bên trong có chứa dung dịch làm mát chuyên dụng. Dung dịch này sau khi nhận nhiệt từ CPU sẽ được bơm đến bộ tản nhiệt (radiator) có gắn quạt gió để tỏa nhiệt ra môi trường, rồi tuần hoàn trở lại. Biết công suất tỏa nhiệt tối đa của một CPU là P = 250W. Nhiệt dung riêng của dung dịch làm mát là c = 3800 J/(kg.K) và khối lượng riêng là ρ = 1050 kg/m<sup>3</sup>. Bơm nước hoạt động với lưu lượng L = 2 lít/phút. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260009430-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Quá trình truyền nhiệt từ mặt lưng CPU sang khối tản nhiệt chủ yếu diễn ra nhờ hiện tượng đối lưu.",
+     "answer": false
+    },
+    {
+     "text": "Tại bộ tản nhiệt, nhiệt lượng được truyền từ dung dịch nóng ra các lá nhôm tản nhiệt và sau đó tỏa ra không khí chủ yếu nhờ quạt gió.",
+     "answer": true
+    },
+    {
+     "text": "Giả sử CPU đang hoạt động ở công suất tối đa và toàn bộ nhiệt lượng tỏa ra được dung dịch làm mát hấp thụ hoàn toàn, hệ thống đạt trạng thái ổn định. Chênh lệch nhiệt độ của dung dịch giữa đầu vào và đầu ra của khối tản nhiệt xấp xỉ 1,9°C.",
+     "answer": true
+    },
+    {
+     "text": "Nếu bơm gặp sự cố khiến lưu lượng giảm xuống 4 lần trong khi CPU vẫn hoạt động ở công suất tối đa. Khi đó, chênh lệch nhiệt độ của dung dịch giữa đầu vào và đầu ra khối tản nhiệt sẽ tăng lên đáng kể, đạt khoảng 7,5°C.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở trạng thái ổn định, mỗi giây dung dịch mang đi đúng nhiệt lượng CPU tỏa ra: $P=\\dfrac{m}{t}c\\Delta t$, với khối lượng chảy qua mỗi giây $\\dfrac{m}{t}=\\rho L$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Mặt lưng CPU và khối tản nhiệt là chất rắn tiếp xúc qua lớp keo, nhiệt truyền chủ yếu bằng dẫn nhiệt; đối lưu chỉ xảy ra trong chất lỏng, chất khí.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Dung dịch nóng truyền nhiệt cho lá nhôm, quạt thổi không khí qua lá nhôm mang nhiệt đi (đối lưu cưỡng bức).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{m}{t}=\\rho L=1050\\cdot\\dfrac{2\\cdot10^{-3}}{60}=0{,}035$ kg/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{P}{\\rho Lc}=\\dfrac{250}{0{,}035\\cdot3800}\\approx1{,}88$ °C $\\approx1{,}9$ °C.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta t$ tỉ lệ nghịch với lưu lượng; lưu lượng giảm 4 lần thì $\\Delta t'=4\\cdot1{,}88\\approx7{,}5$ °C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457150,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một hệ làm nóng nước bằng năng lượng mặt trời có hiệu suất chuyển đổi 22%, cường độ bức xạ mặt trời lên bộ thu nhiệt là 980 W/m<sup>2</sup>, diện tích bộ thu là 20 m<sup>2</sup>. Cho nhiệt dung riêng của nước là 4180 J/kg.K, khối lượng riêng của nước là 1000 kg/m<sup>3</sup>.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790516097488-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Hệ thống thu nhiệt nhận được 100 J năng lượng mặt trời thì nội năng của nước tăng thêm 22 J.",
+     "answer": true
+    },
+    {
+     "text": "Công suất bức xạ chiếu lên bộ thu nhiệt là 20 kW.",
+     "answer": false
+    },
+    {
+     "text": "Nếu hệ thống đó làm nóng 40 lít nước thì trong khoảng thời gian 30 phút, nhiệt độ của nước tăng thêm 46,4°.",
+     "answer": true
+    },
+    {
+     "text": "Trong 30 phút, năng lượng mặt trời chiếu lên bộ thu nhiệt là 35,28 MJ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất bức xạ tới bộ thu $P=IS$; hiệu suất $22\\%$ nghĩa là $22\\%$ năng lượng tới được chuyển thành nội năng của nước: $HPt=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta U=H\\cdot W=0{,}22\\cdot100=22$ J.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $P=IS=980\\cdot20=19\\,600$ W $=19{,}6$ kW, không phải $20$ kW.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nước $m=\\rho V=1000\\cdot0{,}04=40$ kg, $t=30$ phút $=1800$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{HPt}{mc}=\\dfrac{0{,}22\\cdot19\\,600\\cdot1800}{40\\cdot4180}\\approx46{,}4$ °C.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $W=Pt=19\\,600\\cdot1800=3{,}528\\cdot10^7$ J $=35{,}28$ MJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457310,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
+   "options": [
+    "“nhiệt độ sôi lớn”; “áp suất”.",
+    "“nhiệt độ sôi lớn”; “nhiệt độ”.",
+    "“nhiệt dung riêng lớn”; “nhiệt độ”.",
+    "“nhiệt dung riêng lớn”; “áp suất”."
+   ],
+   "question": "Khoảng 70% bề mặt của Trái Đất được bao phủ bởi nước. Vì có …(1)… nên lượng nước này có thể hấp thụ năng lượng nhiệt khổng lồ của năng lượng Mặt Trời mà vẫn giữ cho …(2)… của bề mặt Trái Đất tăng không nhanh và không nhiều, tạo điều kiện thuận lợi cho sự sống của con người và các sinh vật khác. Khoảng trống (1) và (2) lần lượt là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259109743-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng hấp thụ $Q=mc\\Delta t$ nên $\\Delta t=\\dfrac{Q}{mc}$: nước có nhiệt dung riêng $c$ lớn thì cùng một nhiệt lượng lớn, độ tăng nhiệt độ $\\Delta t$ vẫn nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chỗ trống (1) là \"nhiệt dung riêng lớn\", chỗ trống (2) là \"nhiệt độ\" (câu nói bề mặt Trái Đất tăng không nhanh và không nhiều).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: \"nhiệt độ sôi lớn\" liên quan điểm hoá hơi, không quyết định mức tăng nhiệt khi hấp thụ nhiệt Mặt Trời; chỗ trống (2) cần đại lượng đo độ nóng lạnh, tức nhiệt độ, không phải áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457405,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "1,16",
+   "question": "Để khi cân bằng nhiệt, ta có một bình nước ở 5 $^{\\circ}C$ thì thể tích nước cần rót vào bình là bao nhiêu lít? Làm tròn kết quả đến chữ số hàng phần trăm. Sử dụng thông tin sau cho Câu 3 và Câu 4: Một khung dây dẫn phẳng có diện tích  $S=0,005 m^2,$  gồm  $N=250$  vòng dây, đang quay đều với tần số $f=1500$ vòng/phút quanh một trục đối xứng nằm trong mặt phẳng khung dây, trong một từ trường đều với độ lớn cảm ứng từ  $B=0,5 T.$  Biết trục quay vuông góc với các đường sức từ. Hai đầu khung dây quay được nối vào hai vành khuyên, sau đó được dẫn ra ngoài qua hai chổi than (1) và (2) như mô tả trên hình vẽ. Nối hai đầu khung dây với điện trở  $R=15 \\Omega$  tạo thành một mạch kín. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260235679-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 1,16</p><p class=\"text-base leading-relaxed my-2\">Để khi cân bằng nhiệt, nước trong bình có nhiệt độ 5 $^{\\circ}C$ :</p><p class=\"text-base leading-relaxed my-2\">$m_ℓc_ℓ\\Delta t_ℓ=m_d\\left(\\lambda +c_ℓ\\Delta t_d\\right)\\Rightarrow V=\\frac{m_ℓ}{\\rho }=\\frac{m_d\\left(\\lambda +c_ℓ\\Delta t_d\\right)}{\\rho c_ℓ\\Delta t_ℓ}=\\frac{0,3\\times \\left(3,34\\times 10^5+4180\\times \\left(5−0\\right)\\right)}{1\\times 4180\\times \\left(27−5\\right)}\\approx 1,16 ℓ.$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457440,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 0,
+   "options": [
+    "có nhiệt dung riêng lớn.",
+    "có nhiệt nóng chảy riêng lớn.",
+    "có khối lượng riêng lớn.",
+    "có nhiệt độ nóng chảy lớn."
+   ],
+   "question": "Một trong những thông số cần thiết để một chất được ứng dụng làm mát của động cơ nhiệt là Sử dụng các thông tin sau cho Câu 4 và Câu 5: Trong hình vẽ bên cho biết một cảnh sát giao thông đang dùng súng bắn tốc độ Rađa để kiểm tra tốc độ của các phương tiện giao thông trên đường. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259805421-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án A</p><p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng cao giúp chất làm mát hấp thụ nhiệt lượng lớn mà nhiệt độ thay đổi ít.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457537,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
+   "options": [
+    "chất A có nhiệt dung riêng lớn nhất.",
+    "chất C có nhiệt dung riêng lớn nhất.",
+    "chất B có nhiệt dung riêng lớn nhất.",
+    "ba chất có nhiệt dung riêng bằng nhau."
+   ],
+   "question": "Ba chất A, B và C , có cùng khối lượng, được cung cấp nhiệt lượng như nhau, sự thay đổi nhiệt độ theo thời gian của ba chất được hiển thị trong đồ thị hình vẽ. Bỏ qua mọi hao phí nhiệt. So sánh nhiệt dung riêng của ba chất, ta có <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260051006-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án B</p><p class=\"text-base leading-relaxed my-2\">$Q=Pt=mcT\\Rightarrow T=\\frac{P}{mc}.t\\Rightarrow$  hệ số góc là  $\\frac{P}{mc}$   càng lớn thì c càng nhỏ  $\\Rightarrow c_A<c_B<c_C$</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457691,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "5,4",
+   "question": "Khối lượng nước ban đầu có trong hỗn hợp là bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)? Sử dụng các thông tin sau cho câu 3 và câu 4: Xe máy điện sử dụng động cơ điện một chiều. Nguyên lý hoạt động của động cơ điện một chiều được mô tả như hình vẽ. Khung dây hình chữ nhật ABCD có kích thước  AB = 30,0 cm; BC = 20,0 cm; đặt trong từ trường đều giữa hai cực của nam châm có độ lớn cảm ứng từ  B = 0,60 T. Dòng điện một chiều có cường độ I = 10,0 A chạy qua khung dây. Tại thời điểm xét, cạnh AB và CD vuông góc với các đường sức từ. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259117197-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 5,4</p><p class=\"text-base leading-relaxed my-2\">Sau khi nước đá tan hết, từ Q = 200 kJ đến Q = 225 kJ , toàn bộ nước được làm nóng từ 0°C lên 1°C.</p><p class=\"text-base leading-relaxed my-2\">Khi đó ∆Q = 225 - 200 = 25 kJ = 25000 J .</p><p class=\"text-base leading-relaxed my-2\">Khối lượng toàn bộ nước sau khi đá tan là  $m=\\frac{\\Delta Q}{c\\Delta t}=\\frac{25000}{4200.1}\\approx 5,95kg$</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước đá ban đầu là  $m_{da}=\\frac{Q_{nuoc}}{\\lambda }=\\frac{200000}{3,4.10^5}\\approx 0,59kg$  \t.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước ban đầu là:  $m_{nuoc ban dau}=5,95−0,59=5,36kg\\approx 5,4kg$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457717,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một bạn học sinh dùng một ấm điện có thông số như hình 1 để đun 1,2 lít nước ở nhiệt độ phòng. Ấm được nối với nguồn điện xoay chiều có điện áp 220 V − 50 Hz. Học sinh này dùng nhiệt kế và đồng hồ để nghiên cứu sự thay đổi nhiệt độ của nước theo thời gian và thu được đồ thị như hình 2. Biết nhiệt dung riêng của nước là 4200 J/(kg.K); nhiệt hóa hơi riêng của nước là 2,3.10<sup>6</sup> J/kg; khối lượng riêng của nước là 1,0 kg/lít. Vỏ ấm làm bằng inox có khối lượng 800 g và nhiệt dung riêng là 500 J/(kg.K). Cho rằng tỉ lệ nhiệt lượng tỏa ra môi trường so với điện năng tiêu thụ là không đổi trong quá trình đun nước. Biết ấm điện chỉ ngắt điện khi cạn nước. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260144921-hinh-19.jpg\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" /> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260145350-hinh-20.png\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Nhiệt độ phòng là 298 K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng nước thu vào để tăng đến nhiệt độ sôi là 3,87.10<sup>5</sup> J.",
+     "answer": false
+    },
+    {
+     "text": "Trong quá trình đun cho đến khi nước bắt đầu sôi thì hiệu suất làm nóng nước là 92%.",
+     "answer": false
+    },
+    {
+     "text": "Kể từ khi nước bắt đầu sôi, nếu tiếp tục đun nước thì sau khoảng thời gian 1,8 giờ ấm sẽ tự ngắt điện.",
+     "answer": false
+    }
+   ],
+   "explanation": "a) đúng<br>$T=t+273=25+273=298K$<br>b) sai<br>$m_n=D.V=1,0.1,2=1,2kg$<br>$Q_1=m_nc_n\\Delta T=1,2.4200.\\left(100−25\\right)=378000J=3,78.10^5J$<br>c) sai<br>$A_1=P_1t_1=1850.240=444000J$<br>$H=\\frac{Q_1}{A_1}=\\frac{378000}{444000}=0,8513=85,13\\%$<br>d) sai<br>* Tỉ lệ nhiệt lượng toả ra ngoài môi trường là<br>$\\Delta H_1=1−\\frac{\\left(m_nc_n+m_ic_i\\right)\\Delta T}{A_1}=0,081=8,1\\%$<br>* Ấm ngắt điện khi cạn nước tức là toàn bộ1,2 kg nước bay hơi hoàn toàn, khi đó:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260145791-hinh-21.png\" alt=\"Hình 21\" class=\"mx-auto my-2 max-w-full rounded-lg\" />giờ",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457773,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một nhóm học sinh tiến hành thí nghiệm xác định nhiệt dung riêng của nước bằng các dụng cụ thí nghiệm như hình bên: + Một cốc nhôm có khối lượng 200 g chứa 400 g nước. + Một nhiệt kế dùng để đo nhiệt độ. + Một bếp đun có công suất tỏa nhiệt 470 W đặt phía dưới cốc nhôm. + Đồng hồ bấm giây, giá đỡ, chân đế và các thiết bị cần thiết cho thí nghiệm. + Khi chưa cắm điện cho bếp, đưa nhiệt kế vào nước trong cốc thì đo được nhiệt độ là 25°C. Cắm điện cho bếp đun đồng thời cho đồng hồ hoạt động. Sau 4 phút thì nhiệt độ của nước trong cốc là 85°C. Bỏ qua mọi hao phí nhiệt. Nhiệt dung riêng của nhôm là 880 J/kg.K. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260040315-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt độ ban đầu của cốc nhôm là 298 K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt dung riêng của nước xác định được là 4160 J/kg.K.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tính thêm hao phí nhiệt thì giá trị nhiệt dung riêng đo được sẽ lớn hơn so với khi bỏ qua hao phí.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt dung riêng của nước trong thực tế là 4180 J/kg.K. Nguyên nhân gây ra sai lệch chủ yếu do: sự tỏa nhiệt của bếp, nước, và cốc nhôm ra bên ngoài môi trường; sự bay hơi của nước; sai số dụng cụ đo,…",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng bếp tỏa ra trong 4 phút: $Q=Pt=470\\cdot240=112800$ J, bỏ qua hao phí nên $Q=(m_1c_1+m_2c_2)\\Delta t$ với $\\Delta t=85-25=60$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=25+273=298$ K (cốc nhôm cùng nhiệt độ ban đầu với nước).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $c_2=\\dfrac{\\frac{Q}{\\Delta t}-m_1c_1}{m_2}=\\dfrac{1880-0{,}2\\cdot880}{0{,}4}=4260$ J/kg.K, không phải $4160$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nếu tính đến hao phí thì nhiệt lượng thực sự cung cấp cho nước và cốc nhỏ hơn $Pt$, nên giá trị $c$ tính ra nhỏ hơn (còn khi không tính hao phí thì $c$ đo được bị lớn hơn giá trị thật).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Bếp không truyền hết nhiệt cho nước và cốc (tỏa ra môi trường, bay hơi, sai số dụng cụ) nên giá trị đo lệch so với $4180$ J/kg.K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457926,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "28,6",
+   "question": "Một hệ thống làm nóng nước bằng năng lượng mặt trời có hiệu suất chuyển đổi 25%. Cường độ bức xạ mặt trời lên bộ thu nhiệt là 1000 W/m<sup>2</sup>, diện tích bộ thu là 4,00 m<sup>2</sup>. Hệ thống này sử dụng để đun nóng 30 lít nước trong khoảng thời gian 1 giờ. Nhiệt độ của nước tăng thêm bao nhiêu °C? Biết nhiệt dung riêng của nước là 4200 J/(kg.K), khối lượng riêng của nước là 1000 kg/m<sup>3</sup> (Kết quả làm tròn đến chữ số hàng phần mười).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401128818-hinh-33.jpg\" alt=\"Hình 33\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ $25\\%$ năng lượng bức xạ tới bộ thu chuyển thành nhiệt cho nước: $HPt=mc\\Delta t$ với $P=IS$.</p><p class=\"text-base leading-relaxed my-2\">$P=IS=1000\\cdot4{,}00=4000$ W; nước $m=\\rho V=1000\\cdot30\\cdot10^{-3}=30$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{HPt}{mc}=\\dfrac{0{,}25\\cdot4000\\cdot3600}{30\\cdot4200}\\approx28{,}6$ °C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $28{,}6$ °C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458000,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Trong một bình nhiệt lượng kế chứa nước, thả một quả cầu kim loại có nhiệt độ 210 °C vào bình và chìm hoàn toàn trong nước, làm cho nhiệt độ của nước tăng từ 20 °C đến 60 °C thì hệ đạt cân bằng nhiệt. Tiếp tục thả thêm một quả cầu kim loại giống như trên nhưng có nhiệt độ 150 °C vào bình và chìm hoàn toàn trong nước. Sau đó hệ đạt trạng thái cân bằng nhiệt và trong suốt quá trình truyền nhiệt không có sự chuyển thể. Bỏ qua sự trao đổi nhiệt với môi trường và bình nhiệt lượng kế. Bỏ qua sự hóa hơi của nước. Biết nhiệt dung riêng của kim loại làm quả cầu là 460 J/(kg.K) và nhiệt dung riêng của nước là 4200 J/(kg.K). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259795874-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi thả quả cầu kim loại thứ nhất vào bình nhiệt lượng kế, nhiệt độ cân bằng của hệ là 60 °C.",
+     "answer": true
+    },
+    {
+     "text": "Khi thả tiếp quả cầu kim loại thứ hai vào bình nhiệt lượng kế, nhiệt lượng do quả cầu kim loại thứ hai tỏa ra bằng nhiệt lượng thu vào của lượng nước trong bình nhiệt lượng kế.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ cần bằng của hệ sau lần thả thứ hai là 80 °C.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng của mỗi quả cầu kim loại bằng hai lần khối lượng của lượng nước chứa trong bình nhiệt lượng kế.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đ  b) S  c) S  d) S</p><p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Theo dữ kiện đề bài cho, nhiệt độ của nước tăng từ 20 °C đến 60 °C thì hệ đạt cân bằng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Vậy, khi thả quả cầu kim loại thứ nhất vào bình nhiệt lượng kế, nhiệt độ cân bằng của hệ là 60 °C.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Khi thả tiếp quả cầu kim loại thứ hai vào bình nhiệt lượng kế, nhiệt lượng do quả cầu kim loại thứ hai tỏa ra bằng tổng nhiệt lượng thu vào của lượng nước trong bình nhiệt lượng kế và quả cầu kim loại thứ nhất.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Lần thả quả cầu kim loại thứ nhất, ta có:</p><p class=\"text-base leading-relaxed my-2\">$m_c.c_c.\\Delta T_c=m_n.c_n.\\Delta T_n$    $m_c.c_c.\\left(210-60\\right)=m_n.c_n.\\left(60-20\\right)$    $m_n.c_n=3,75.m_c.c_c$  (1)</p><p class=\"text-base leading-relaxed my-2\">Lần thả quả cầu kim loại thứ hai, ta có:</p><p class=\"text-base leading-relaxed my-2\">$m_c.c_c.\\Delta {T'}_c=\\left(m_n.c_n+m_c.c_c\\right).\\Delta T^'$    $m_c.c_c.\\left(150-t_{cb2}\\right)=\\left(m_n.c_n+m_c.c_c\\right).\\left(t_{cb2}-60\\right)$  (2)</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2), suy ra:  $m_c.c_c.\\left(150-t_{cb2}\\right)=\\left(3,75.m_c.c_c+m_c.c_c\\right).\\left(t_{cb2}-60\\right)$</p><p class=\"text-base leading-relaxed my-2\">$150-t_{cb2}=\\left(3,75+1\\right).\\left(t_{cb2}-60\\right)$</p><p class=\"text-base leading-relaxed my-2\">$t_{cb2}\\approx 76$  C.</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Thay số vào biểu thức (1), ta được:  $m_n.4200=3,75.m_c.460$    $\\frac{m_c}{m_n}=\\frac{4200}{3,75.460}\\approx 2,4.$</p><p class=\"text-base leading-relaxed my-2\">Vậy khối lượng của mỗi quả cầu gấp khoảng 2,4 lần khối lượng của lượng nước chứa trong bình nhiệt lượng kế.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458029,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một bếp điện có công suất P = 1,2 kW cấp nhiệt cho một ấm nhôm có khối lượng $m_1$ = 200 g có chứa m2 kg nước. Đồ thị hình vẽ biểu diễn sự phụ thuộc nhiệt độ của ấm nước vào thời gian đun. Cho nhiệt dung riêng của nhôm là c1 = 880 J/kg.K và của nước là c2 = 4200 J/kg.K. Biết từ thời điểm 5 phút đến thời điểm 8 phút bếp bị mất điện. Coi rằng ấm nước tỏa nhiệt ra môi trường với công suất không đổi. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260101934-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khối lượng nước trong ấm là $m_2$ = 2,53 kg (làm tròn kết quả đến hàng phần trăm).",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng ấm nước tỏa ra môi trường ngoài tỉ lệ thuận với thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tỏa nhiệt ra môi trường bằng 250 W.",
+     "answer": false
+    },
+    {
+     "text": "Thời điểm t3 bằng 12 phút.",
+     "answer": false
+    }
+   ],
+   "explanation": "a) đúng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260102242-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>$Q_{toa}=Q_{thu}\\left\\{\\begin{aligned}\\left(1\\right)\\rightarrow 1200.300=\\left(0,2.880+m_2.4200\\right).25+P_0.300 <br>P_0.180=\\left(0,2.880+m_2.4200\\right)5\\end{aligned}\\right.\\Rightarrow m_2\\approx 2,53kg;P_0=300W$<br>b) đúng<br>$Q=P_0.t\\Rightarrow Q\\sim t$<br>c) sai<br>Tính ở câu a)<br>d) sai<br>$1200.\\left(t_3−8\\right).60=\\left(0,2.880+2,53.4200\\right).60+P_0.\\left(t_3−8\\right).60$<br>$P_0=300W\\rightarrow t_3=20$  phút",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458032,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "50,2",
+   "question": "Hình vẽ là sơ đồ nguyên lí hoạt động của một máy làm nóng nước có dung tích 30 lít và công suất tiêu thụ điện 2500 W. Vào một ngày mùa đông, nhiệt độ nguồn nước lạnh trong bình là 16°C, cấp điện để bình hoạt động bình thường, khi nước được đun nóng đến 70°C thì rơ le của máy tự ngắt. Trong quá trình đun lượng nước trong bình không đổi, nước có khối lượng riêng 1000 kg/m<sup>3</sup>, nhiệt dung riêng 4180 J/kg.K. Hiệu suất làm nóng nước của máy là 90%. Tính thời gian đun nước theo đơn vị phút (làm tròn kết quả đến hàng phần mười). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260103647-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ $H=90\\%$ điện năng chuyển thành nhiệt làm nóng nước: $HPt=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Nước $m=\\rho V=1000\\cdot30\\cdot10^{-3}=30$ kg; $Q=mc\\Delta t=30\\cdot4180\\cdot(70-16)=6\\,771\\,600$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{Q}{HP}=\\dfrac{6\\,771\\,600}{0{,}9\\cdot2500}\\approx3009{,}6$ s $\\approx50{,}2$ phút.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $50{,}2$ phút.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458254,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Một điện trở có khối lượng  $m=200 g$  được nối với một nguồn có suất điện động  $E=$  12V, điện trở trong  $r=2\\Omega$ . Đồ thị liên hệ giữa nhiệt độ trên điện trở và thời gian được mô tả như hình vẽ. Biết nhiệt dung riêng của chất làm điện trở là  $c=400 J/kg.K$ . Bỏ qua sự thay đổi giá trị điện trở theo nhiệt độ. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259875427-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Điện trở có giá trị là  $16\\Omega$ .",
+     "answer": false
+    },
+    {
+     "text": "Biểu thức liên hệ giữa ( $t,\\tau$ ) là  $t=\\frac{1}{5}\\tau +20$ .",
+     "answer": true
+    },
+    {
+     "text": "Sau 1 phút điện trở có nhiệt độ là  $35^∘C.$",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ ban đầu của điện trở là  $t_0=20^∘C.$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Ta thấy đồ thị có dạng đường thẳng nên phương trình tổng quát có dạng:  $t=a\\tau +b$</p><p class=\"text-base leading-relaxed my-2\">Xác định được tọa độ của các điểm đặc biệt trên đồ thị là  $\\left(0;20\\right)$  và  $\\left(50;30\\right)$</p><p class=\"text-base leading-relaxed my-2\">Thay toạ độ ở trên vào phương trình tổng quát, có:</p><p class=\"text-base leading-relaxed my-2\">Vậy phương trình đồ thị là:  $t=\\frac{1}{5}\\tau +20$</p><p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, ta thấy độ biến thiên nhiệt độ sau 20 s là  $\\Delta t=4^∘C$</p><p class=\"text-base leading-relaxed my-2\">Từ ý b) có  $t=\\frac{1}{5}.20+20=24^∘C$ ).</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $P=\\frac{mc\\left(t−t_0\\right)}{\\tau }=\\frac{0,2.400.4}{20}=16 W$ .</p><p class=\"text-base leading-relaxed my-2\">Mặt khác:  $P=I^2R={\\left(\\frac{E}{R+r}\\right)}^2.R={\\left(\\frac{12}{R+2}\\right)}^2.R=16$ .</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 144R=16(R+2)^2\\Rightarrow 9R=R^2+4R+4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R^2−5R+4=0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\left[\\right]$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Sau 1 phút = 60 s thì  $t=\\frac{1}{5}.60+20=32^∘C.$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhìn vào đồ thị, tại  $\\tau =0$  thì  $t_0=20^∘C.$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458336,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "Xét một linh kiện điện tử là một vật rắn gồm 2 bộ phận như hình. Một bộ phận làm bằng vàng có khối lượng  $m_1=3 g,$  nhiệt dung riêng của vàng là  $c_1=0,129 J/(g.K);$ một bộ phận làm bằng titanium có khối lượng  $m_2=15 g,$  nhiệt dung riêng của titanium là  $c_2=0,524 J/(g.K).$  Người ta truyền cho linh kiện này một nhiệt lượng 800 J. Biết rằng không có hợp kim của 2 kim loại trên trong vật đang xét. Cho biết nhiệt độ của vật là đồng nhất và bỏ qua sự truyền nhiệt với môi trường và nhiệt độ không đủ cao để xảy ra sự nóng chảy. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259612071-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Độ tăng nhiệt độ của linh kiện xấp xỉ 97 K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng bộ phận titanium đã hấp thụ là xấp xỉ 662,5 J.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt dung của bộ phận titanium là 7,86 J/K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt dung của linh kiện là 8,247 J/K.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung của vật: $C=m_1c_1+m_2c_2=3\\cdot0{,}129+15\\cdot0{,}524=0{,}387+7{,}86=8{,}247$ J/K.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta T=\\dfrac QC=\\dfrac{800}{8{,}247}\\approx97$ K.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q_2=m_2c_2\\Delta T=7{,}86\\cdot97{,}0\\approx762{,}5$ J, không phải $662{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt dung titanium $m_2c_2=15\\cdot0{,}524=7{,}86$ J/K.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $C=8{,}247$ J/K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458491,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 0,
+   "options": [
+    "$2,3.10^5 J$",
+    "$2,3.10^6 J$",
+    "$0,23.10^4 J$",
+    "$23.10^6 J$"
+   ],
+   "question": "Biết nhiệt hóa hơi riêng của nước là  $L=2,3.10^6 J/kg$ . Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn 100 g nước  $100^∘C$  là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm bay hơi hoàn toàn một khối lượng chất lỏng đã ở sẵn nhiệt độ sôi chỉ cần dùng nhiệt hóa hơi riêng: $Q = Lm$ (không có giai đoạn đun nóng).</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 100\\ g = 0,1\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">$Q = Lm = 2,3.10^6 \\cdot 0,1 = 2,3.10^5\\ J$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B ($2,3.10^6\\ J$) chính là $L$ nhân với $m = 1\\ kg$, tức chưa đổi khối lượng 100 g. C ($0,23.10^4 = 2300\\ J$) ứng với $m = 10^{-3}\\ kg$, tức đổi 100 g sang kg sai một bậc. D ($23.10^6\\ J$) ứng với $m = 10\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458499,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "0,11",
+   "question": "Xác định độ biến thiên nhiệt độ của nước rơi từ độ cao 96 m xuống và đập vào cánh tuabin làm quay máy phát điện, biết rằng  $50\\%$  thế năng của nước làm nước nóng lên. Cho biết nhiệt dung riêng của nước là  $4190 J/kg.K$ . Lấy  $g=10 m/s^2$ .",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của nước chuyển hoá một phần thành nhiệt: $50\\%W_t=Q$ với $W_t=mgh$ và $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng $m$ ở hai vế triệt tiêu: $0{,}5\\,gh=c\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{0{,}5\\,gh}{c}=\\dfrac{0{,}5\\cdot 10\\cdot 96}{4190}\\approx 0{,}11\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458530,
+  "chu_de": "Tính nhiệt lượng theo nhiệt dung riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "0,11",
+   "question": "Một thiết bị chuyển đổi năng lượng nước (thường từ là dòng chảy, thác nước hoặc đập nước) thành năng lượng cơ học, sau đó sử dụng để phát điện. Thiết bị này thường được gọi là máy phát điện tuabin hoặc máy phát thủy điện. Hệ thống này là thành phần quan trọng trong các nhà máy thủy điện. Ở Việt Nam, nhiều nhà máy thủy điện lớn như Hoa Bình, Sơn La hay Trị An sử dụng nguyên lý này. Độ biến thiên nhiệt độ của nước bằng bao nhiêu Kenvin khi nước rơi từ độ cao 96 m (theo hình vẽ trong đề gốc) xuống và đập vào cánh tuabin làm quay máy phát điện, biết rằng 50% thế năng của nước làm nóng nước lên. Cho biết nhiệt dung riêng của nước là 4190 J/kg.K. Cho biết gia tốc trọng trường 10 $m/s^2$ (Kết quả làm tròn đến 2 chữ số sau dấu phẩy thập phân)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phần thế năng chuyển thành nhiệt làm nóng nước: $0{,}5\\,mgh=mc\\Delta T$; khối lượng $m$ triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\dfrac{0{,}5\\,gh}{c}=\\dfrac{0{,}5\\cdot 10\\cdot 96}{4190}\\approx 0{,}1146$ K.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 K.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
