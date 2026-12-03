@@ -1,0 +1,321 @@
+[
+  {
+    "id": 299961,
+    "ket_luan": "dat",
+    "tieu_chi": [],
+    "ly_do": "Bộ nguồn hỗn hợp tính 1 bước rõ; nhiễu là quên chia đôi r ở nhóm song song và coi cả 6 ắc quy nối tiếp; lời giải có Sai vì đủ."
+  },
+  {
+    "id": 300097,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải chốt \"Kết luận: chọn <b>C</b>\" và không nêu vì sao D \"không ghép được\" sai; viết lại lời giải, giữ phương án.",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Ghép nối tiếp $n$ nguồn giống nhau thì $\\xi_b=n\\xi$; ghép song song thì $\\xi_b=\\xi$.</p><p class=\"text-base leading-relaxed my-2\">Cần bộ 9 V từ các pin 3 V: $n=\\dfrac{\\xi_b}{\\xi}=\\dfrac{9}{3}=3$, tức ghép 3 pin nối tiếp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 2 pin song song cho 3 V, nối tiếp thêm pin còn lại chỉ được $3+3=6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 3 pin song song cho $\\xi_b=\\xi=3$ V, song song không làm tăng suất điện động.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: ghép 3 pin nối tiếp cho đúng $3\\cdot3=9$ V nên ghép được.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+    }
+  },
+  {
+    "id": 300165,
+    "ket_luan": "dat",
+    "tieu_chi": [],
+    "ly_do": "Tính A = ξq một bước; nhiễu 75 J (chia thay nhân), 15 J (quên q) là lỗi thật; lời giải có Sai vì cho cả 3 phương án."
+  },
+  {
+    "id": 300233,
+    "ket_luan": "dat",
+    "tieu_chi": [],
+    "ly_do": "Chọn công thức bộ nguồn song song; 4 phương án cùng cấu trúc, nhiễu là lẫn công thức nối tiếp."
+  },
+  {
+    "id": 300369,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B11",
+      "B12"
+    ],
+    "ly_do": "Số thập phân trong $…$ viết \"6,25\" (KaTeX tách thành \"6, 25\"); lời giải thiếu phép kiểm phương án C (12,5 V; 5/12 Ω).",
+    "moi": {
+      "options": [
+        "$\\xi=6{,}25$ V, $r=5/12$ Ω.",
+        "$\\xi=6{,}25$ V, $r=1{,}2$ Ω.",
+        "$\\xi=12{,}5$ V, $r=5/12$ Ω.",
+        "$\\xi=12{,}5$ V, $r=1{,}2$ Ω."
+      ],
+      "answer": 0,
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Mắc $k$ nguồn nối tiếp: $\\xi_b=k\\xi$, $r_b=kr$. Lập hệ hai phương trình từ định luật Ôm toàn mạch với $R=10\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">6 nguồn: $\\dfrac{6\\xi}{10+6r}=3$ nên $6\\xi=30+18r$, tức $\\xi=5+3r$.</p><p class=\"text-base leading-relaxed my-2\">12 nguồn: $\\dfrac{12\\xi}{10+12r}=5$ nên $12\\xi=50+60r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 12(5+3r)=50+60r$ nên $r=\\dfrac{10}{24}=\\dfrac{5}{12}\\ \\Omega$ và $\\xi=5+3\\cdot\\dfrac{5}{12}=6{,}25$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: với $\\xi=6{,}25$ V, $r=1{,}2\\ \\Omega$ thì 6 nguồn cho $I=\\dfrac{37{,}5}{17{,}2}\\approx2{,}18$ A, khác 3 A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: với $\\xi=12{,}5$ V, $r=\\dfrac{5}{12}\\ \\Omega$ thì 6 nguồn cho $I=\\dfrac{75}{12{,}5}=6$ A, khác 3 A (lấy gấp đôi suất điện động).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: với $\\xi=12{,}5$ V, $r=1{,}2\\ \\Omega$ thì 6 nguồn cho $I=\\dfrac{75}{17{,}2}\\approx4{,}36$ A, khác 3 A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+    }
+  },
+  {
+    "id": 300437,
+    "ket_luan": "viet_lai",
+    "tieu_chi": [
+      "B7",
+      "B11"
+    ],
+    "ly_do": "Nhiễu \"2024 V\" chỉ là số pin, không ứng với lỗi nào; thay bằng 4,4 mV (chia ξ cho số pin, lẫn với quy tắc r_b = r/n); viết số 18 216 có khoảng cách.",
+    "moi": {
+      "question": "<p>Ghép song song 2024 pin giống nhau, mỗi pin có $\\xi=9$ V và $r=1$ Ω. Suất điện động của bộ nguồn là</p>",
+      "options": [
+        "18 216 V.",
+        "9 V.",
+        "4,4 mV.",
+        "18 V."
+      ],
+      "answer": 1,
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Các nguồn giống nhau ghép song song thì suất điện động của bộ bằng suất điện động của một nguồn, chỉ điện trở trong giảm: $\\xi_b=\\xi=9$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $2024\\cdot9=18\\,216$ V là suất điện động khi ghép nối tiếp 2024 pin.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $\\dfrac{9}{2024}\\approx0{,}0044$ V $=4{,}4$ mV là chia suất điện động cho số pin, áp nhầm quy tắc $r_b=\\dfrac{r}{n}$ của điện trở trong.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $2\\cdot9=18$ V là suất điện động của hai pin nối tiếp; ghép song song không làm tăng suất điện động.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+      "distractorNotes": {
+        "A": "Nhân số pin với suất điện động, dùng quy tắc ghép nối tiếp cho ghép song song.",
+        "C": "Chia suất điện động cho số pin, lẫn với quy tắc điện trở trong $r_b=r/n$ khi ghép song song.",
+        "D": "Cộng suất điện động của hai pin như ghép nối tiếp; song song không làm tăng suất điện động."
+      }
+    }
+  },
+  {
+    "id": 300573,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B8",
+      "B11",
+      "B12"
+    ],
+    "ly_do": "Ý d \"để duy trì trong 20 h cần dòng 0,5 A\" hiểu được theo hai cách (0,5 A vẫn đủ dùng 20 h); nói rõ dùng hết dung lượng trong 20 h, đáp án vẫn Sai; lời giải viết đơn vị V, A trong $…$ thành chữ nghiêng.",
+    "moi": {
+      "statements": [
+        {
+          "text": "Ắc quy giúp tạo ra và duy trì sự chênh lệch điện thế nhằm duy trì dòng điện.",
+          "answer": true
+        },
+        {
+          "text": "Suất điện động của ắc quy là 20 V.",
+          "answer": false
+        },
+        {
+          "text": "Ắc quy có dung lượng là 20 Ah.",
+          "answer": true
+        },
+        {
+          "text": "Nếu ắc quy phát dòng điện không đổi và dùng hết dung lượng trong 20 h thì cường độ dòng điện là 0,5 A.",
+          "answer": false
+        }
+      ],
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ắc quy là nguồn điện: tạo ra và duy trì hiệu điện thế giữa hai cực để duy trì dòng điện.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Suất điện động của ắc quy là 12 V; 20 Ah là dung lượng, không phải suất điện động.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thông số 20 Ah trên vỏ là dung lượng, tức điện lượng ắc quy cung cấp được.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I=\\dfrac{q}{t}=\\dfrac{20}{20}=1$ A (q tính bằng Ah, t tính bằng h), chứ không phải 0,5 A.</p>"
+    }
+  },
+  {
+    "id": 300641,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B11"
+    ],
+    "ly_do": "Ý d xưng \"ta\" và không nói mạch ngoài vẫn là bóng đèn; viết trung tính, đáp án vẫn Đúng (I = 60/12 = 5 A).",
+    "moi": {
+      "statements": [
+        {
+          "text": "Mỗi pin có suất điện động là 12 V.",
+          "answer": true
+        },
+        {
+          "text": "Điện trở trong của mỗi pin là 0,4 Ω.",
+          "answer": false
+        },
+        {
+          "text": "Hiệu điện thế đặt vào hai đầu bóng đèn là 10 V.",
+          "answer": true
+        },
+        {
+          "text": "Nếu mắc 5 pin này nối tiếp rồi nối với bóng đèn trên thì cường độ dòng điện trong mạch là 5 A.",
+          "answer": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 300845,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải ghi sai \"ξ = 4 mV/C (tức 4 V)\" — đúng là 4 mJ/C = 4 mV; viết lại bước tính, đáp số 80 giữ nguyên.",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực lạ $A=\\xi q$; nguồn có $\\xi$ không đổi nên $A$ tỉ lệ thuận với $q$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi=\\dfrac{A_1}{q_1}=\\dfrac{20\\cdot10^{-3}}{5}=4\\cdot10^{-3}$ V.</p><p class=\"text-base leading-relaxed my-2\">$A_2=\\xi q_2=4\\cdot10^{-3}\\cdot20=80\\cdot10^{-3}$ J $=80$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 80 mJ.</p>"
+    }
+  },
+  {
+    "id": 300913,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B3",
+      "B10"
+    ],
+    "ly_do": "Câu hỏi \"Tính giá trị điện tích q (C)\" ghi đơn vị trong ngoặc; nêu rõ lực lạ thực hiện công và hỏi \"bằng bao nhiêu coulomb\".",
+    "moi": {
+      "question": "<p>Suất điện động của một pin là 1,5 V. Lực lạ thực hiện một công 7,5 J để dịch chuyển điện tích $q$ từ cực âm tới cực dương bên trong nguồn điện. Điện tích $q$ bằng bao nhiêu coulomb?</p>"
+    }
+  },
+  {
+    "id": 301185,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B3",
+      "B10",
+      "B11"
+    ],
+    "ly_do": "\"Đồ thị U−I\" không nói U là hiệu điện thế nào; tọa độ \"2,5\" trong $…$; hỏi kèm \"(Ω)\" — nêu rõ U giữa hai cực bộ nguồn và hỏi \"bằng bao nhiêu ôm\".",
+    "moi": {
+      "question": "<p>Bốn pin giống nhau mắc nối tiếp thành một bộ nguồn, hai cực của bộ nguồn nối với một biến trở tạo thành mạch kín. Đồ thị hiệu điện thế $U$ giữa hai cực bộ nguồn theo cường độ dòng điện $I$ là đường thẳng đi qua hai điểm (0 A; 10 V) và (2,5 A; 0 V). Điện trở trong của mỗi pin bằng bao nhiêu ôm?</p>"
+    }
+  },
+  {
+    "id": 302132,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B6",
+      "B11",
+      "B12"
+    ],
+    "ly_do": "In đậm chữ \"đúng\" (đề Bộ chỉ in đậm phủ định); phương án A dài hơn hẳn; lời giải một dòng, không có Sai vì cho A, B, D.",
+    "moi": {
+      "question": "<p>Hai nguồn điện có ghi 20 V và 40 V. Nhận xét nào sau đây đúng?</p>",
+      "options": [
+        "Hai nguồn luôn tạo hiệu điện thế 20 V và 40 V cho mạch ngoài.",
+        "Khả năng sinh công của hai nguồn là 20 J và 40 J.",
+        "Khả năng sinh công của nguồn thứ nhất bằng một nửa nguồn thứ hai.",
+        "Nguồn thứ nhất luôn sinh công bằng một nửa nguồn thứ hai."
+      ],
+      "answer": 2,
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Số vôn ghi trên nguồn là suất điện động $\\xi=\\dfrac{A}{q}$, đặc trưng cho khả năng sinh công của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Với cùng điện lượng $q$: $\\dfrac{A_1}{A_2}=\\dfrac{\\xi_1}{\\xi_2}=\\dfrac{20}{40}=\\dfrac{1}{2}$, nên khả năng sinh công của nguồn thứ nhất bằng một nửa nguồn thứ hai.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: khi có dòng điện, hiệu điện thế mạch ngoài $U=\\xi-Ir$ nhỏ hơn suất điện động, không luôn bằng 20 V và 40 V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 20 V và 40 V là công trên mỗi coulomb (J/C), không phải công 20 J và 40 J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: công $A=\\xi q$ còn phụ thuộc điện lượng dịch chuyển; điện lượng hai nguồn khác nhau thì tỉ lệ công không còn là một nửa.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+    }
+  },
+  {
+    "id": 304110,
+    "ket_luan": "hoi_thay",
+    "tieu_chi": [],
+    "ly_do": "Tự giải: 136 = (E − 15r)·15 → E − 15r ≈ 9,067; 64,8 = (E − 6r)·6 → E − 6r = 10,8 ⇒ r ≈ 0,193 Ω, E ≈ 11,96 V; đáp án A (12 V; 0,9 Ω) cho P1 < 0, không phương án nào đúng. Bài gốc có lẽ là P1 = 135 W ⇒ E = 12 V, r = 0,2 Ω — cần thầy chọn sửa số liệu hay ẩn."
+  },
+  {
+    "id": 1196111,
+    "ket_luan": "dat",
+    "tieu_chi": [],
+    "ly_do": "Câu định nghĩa một ý; nhiễu điện trở trong, cường độ dòng, công của lực lạ là nhầm đại lượng; lời giải phân tích đủ 4 phương án."
+  },
+  {
+    "id": 1196639,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải chốt hai lần (\"Do đó chọn đáp án B.\" + \"Chọn B.\") và không nêu vì sao A, C, D sai.",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động $\\xi=\\dfrac{A}{q}$ là công của lực lạ khi dịch chuyển một đơn vị điện tích dương từ cực âm sang cực dương bên trong nguồn, nên đặc trưng cho khả năng thực hiện công của nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: nguồn điện không dự trữ điện tích; lượng điện tích ắc quy cung cấp được là dung lượng (Ah), không phải suất điện động.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: suất điện động có đơn vị V = J/C, đo công trên mỗi đơn vị điện tích chứ không đo lực.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: tích điện cho hai cực chỉ là kết quả lực lạ làm việc; suất điện động đo công của lực lạ, không đo lượng điện tích ở hai cực.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+    }
+  },
+  {
+    "id": 1196642,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B3",
+      "B11",
+      "B12"
+    ],
+    "ly_do": "Đề viết \"cục Pin\", \"1,5(V)\", \"cho ta biết thông tin về\"; lời giải gộp Sai vì của B, C, D vào câu chốt.",
+    "moi": {
+      "question": "Trên một pin có ghi các thông số R20C – D SIZE – UM1 – 1,5 V như hình bên. Thông số 1,5 V cho biết<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217123417-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Số vôn ghi trên pin là suất điện động $\\mathcal{E}=\\dfrac{A}{q}$, đặc trưng cho khả năng thực hiện công của pin.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: cường độ dòng điện pin tạo ra còn phụ thuộc điện trở mạch ngoài, không phải số cố định ghi trên vỏ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: điện trở trong đo bằng ôm ($\\Omega$), không phải vôn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: hiệu điện thế giữa hai cực $U=\\mathcal{E}-Ir$ chỉ bằng 1,5 V khi mạch hở.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+    }
+  },
+  {
+    "id": 1551242,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải không bọc <p>, mở bằng \"Theo bài\", không có Sai vì và dòng \"Chọn B.\".",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguồn điện là thiết bị tạo ra và duy trì hiệu điện thế giữa hai cực (+) và (−), nhờ đó dòng điện được duy trì trong mạch kín.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: tích sẵn điện tích rồi phóng ra đến hết là cách tụ điện hoạt động; tụ không duy trì được hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: nguồn điện không tạo ra điện tích mới, chỉ làm các điện tích có sẵn dịch chuyển.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: biến điện năng thành nhiệt năng là việc của dụng cụ tiêu thụ điện ở mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+    }
+  },
+  {
+    "id": 1551243,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải không bọc <p>, không có Sai vì cho A, B, C và dòng \"Chọn D.\".",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Electron chạy qua dây từ B sang A cho đến khi hai quả cầu trung hoà; lúc đó $V_A=V_B$, hiệu điện thế bằng 0 nên dòng điện ngừng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: điện trở dây chỉ làm dòng điện nhỏ đi, không làm dòng điện tắt hẳn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: electron không bị tiêu hao, chúng chỉ chuyển từ quả cầu B sang quả cầu A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: lực điện không đổi chiều; khi hai quả cầu trung hoà thì không còn lực điện làm electron dịch chuyển.</p><p class=\"text-base leading-relaxed my-2\">Muốn dòng điện chạy lâu dài phải duy trì $U_{AB}\\ne0$, đó là vai trò của nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+    }
+  },
+  {
+    "id": 1551244,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải không bọc <p>, không có Sai vì cho B, C, D và dòng \"Chọn A.\".",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Bên trong nguồn, điện tích dương đi từ cực âm sang cực dương là ngược chiều điện trường nên lực điện không làm được việc này; lực đó là lực lạ, trong pin có bản chất hoá học.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: lực điện trong nguồn hướng từ cực dương sang cực âm, cản điện tích dương chứ không đưa chúng lên cực dương.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: lực lạ dạng lực từ có trong máy phát điện; trong pin, lực lạ là lực hoá học.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: lực giữa các electron vẫn là lực điện, không đưa được điện tích dương ngược chiều điện trường.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+    }
+  },
+  {
+    "id": 1551245,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải gộp một đoạn, viện \"Theo bài\", không tách a)–d) Đúng/Sai theo từng ý.",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ở mạch ngoài, lực điện đưa điện tích dương theo chiều điện trường từ cực (+) qua đèn về cực (−).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bên trong nguồn, dòng điện đi từ cực (−) sang cực (+), nhờ đó dòng điện khép kín thành vòng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong nguồn, lực điện cản điện tích dương nên lực lạ phải đưa chúng đi ngược chiều điện trường.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công của lực lạ không nhỏ hơn độ lớn công cản của lực điện; nếu nhỏ hơn thì điện tích dương không tới được cực (+).</p>"
+    }
+  },
+  {
+    "id": 1551250,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải gộp một đoạn, không tách a)–d) Đúng/Sai theo từng ý.",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tụ chỉ chứa lượng điện tích nạp sẵn; xả qua điện trở thì hiệu điện thế giảm dần về gần 0.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tụ chỉ tạo dòng điện trong một thời gian ngắn; nguồn điện phải duy trì được hiệu điện thế giữa hai cực.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Lực lạ trong pin liên tục đưa điện tích về hai cực nên hiệu điện thế gần như không đổi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số chỉ nhỏ hơn 3,0 V chủ yếu do điện trở trong của pin, $U=\\mathcal{E}-Ir$, chứ không hoàn toàn do sai số dụng cụ.</p>"
+    }
+  },
+  {
+    "id": 1551252,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải một dòng không bọc <p>, không có Sai vì cho A, B, D và dòng \"Chọn C.\".",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động bằng công của lực lạ trên mỗi đơn vị điện tích dương dịch chuyển bên trong nguồn: $\\mathcal{E}=\\dfrac{A}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $Aq$ là tích của công và điện tích, không cho đơn vị vôn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $\\dfrac{q}{A}$ đảo tử và mẫu của định nghĩa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $\\dfrac{A}{t}$ là công suất của nguồn, đo bằng oát.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+    }
+  },
+  {
+    "id": 1551253,
+    "ket_luan": "sua",
+    "tieu_chi": [
+      "B12"
+    ],
+    "ly_do": "Lời giải một dòng không bọc <p>, không có Sai vì cho B, C, D và dòng \"Chọn A.\".",
+    "moi": {
+      "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\mathcal{E}=\\dfrac{A}{q}$, với $A$ đo bằng J và $q$ đo bằng C, đơn vị suất điện động là J/C, tức vôn (V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: C/s là đơn vị cường độ dòng điện (A).</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: J/s là đơn vị công suất (W).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: V/A là đơn vị điện trở ($\\Omega$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+    }
+  },
+  {
+    "id": 1552869,
+    "ket_luan": "an",
+    "tieu_chi": [
+      "B2"
+    ],
+    "ly_do": "Trùng ý: cùng bối cảnh và đúng 4 ý của câu 1551245, chỉ đổi thứ tự; giữ lại 1551245 (thứ tự ý mạch ngoài → trong nguồn hợp lí hơn)."
+  },
+  {
+    "id": 1552874,
+    "ket_luan": "an",
+    "tieu_chi": [
+      "B2"
+    ],
+    "ly_do": "Trùng ý: cùng thí nghiệm siêu tụ – pin và đúng 4 ý của câu 1551250, chỉ đổi thứ tự; giữ lại 1551250 (ý sai số dụng cụ ở cuối)."
+  }
+]
