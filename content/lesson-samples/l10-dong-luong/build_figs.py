@@ -181,7 +181,6 @@ fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Đồ thị lực theo thời gian: xung hẹp và cao trên mặt cứng, xung thấp và rộng trên đệm mềm, hai diện tích bằng nhau", b,
             "Hình 3. Cùng một vật dừng lại với cùng $\\Delta p$ (vẽ cho $0{,}45\\ \\text{kg}\\cdot\\text{m/s}$). Mặt cứng: $\\Delta t$ ngắn, lực cao (đỏ). "
             "Đệm mềm: $\\Delta t$ dài gấp 4, lực thấp gấp 4 (xanh). Diện tích dưới đồ thị là xung lượng.")
-fig3 = fig3.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-dongluong-03"', 1)
 
 # ---------------- Hình 4: vector p trước, p sau, Δp của bài toán mẫu ----------------
 CUR["fig"] = 4
