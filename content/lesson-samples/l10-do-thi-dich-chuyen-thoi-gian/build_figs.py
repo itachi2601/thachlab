@@ -240,7 +240,7 @@ if 8 + (-2) * (8 - 6) != 4:
     ERR.append("f4: vị trí lúc 8 s")
 fig4 = g.svg("Đồ thị độ dịch chuyển – thời gian của xe đồ chơi: từ O lên A tại 4 giây 8 mét, nằm ngang tới B tại 6 giây, rồi đi xuống về C tại 10 giây 0 mét",
              "Hình 4. Đồ thị độ dịch chuyển – thời gian của xe đồ chơi (chiều dương từ vạch mốc ra cọc cờ).",
-             exp="tn-l10-dt-dctg-03")
+             )
 ERR += g.check()
 
 if ERR:
