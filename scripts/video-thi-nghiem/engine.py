@@ -260,12 +260,53 @@ def sfx(total, cues):
     out = out / (np.abs(out).max() + 1e-9) * 0.5
     return (out * 32767).astype(np.int16)
 
+# ---------------- ban ngang 16:9 cho tivi (4/12/2026) ----------------
+# Canh van ve tren khung doc 1080x1920 nhu cu (khong sua kich ban). frame() khi NGANG[0] = True: vung than SRC0..SRC1
+# (moi thu canh tu ve: hinh, the Du doan, THU NGHI, keyword, chot_hoi, thanh dem) thu ti le SCALE_N dan ben trai;
+# phan chrome (thanh tien trinh, nhan dau, tieu de canh, phu de, chan trang) ve LAI bang chu lon o cot phai.
+# Vung an toan: thanh dieu khien trinh duyet che ~10% duoi (y > 972) khi dung -> than + phu de nam tren 972.
+NGANG = [False]
+WN, HN = 1920, 1080
+SCALE_N, BXN, BYN = 0.64, 24, 16        # than 691x954 tai (24, 16): ca vung 200..1690 -> y 16..970, tren vach 972
+CXN0, CXN1 = 765, 1880                  # cot chu ben phai (1115 px)
+CAP_N, TITLE_N, CAP_YC = 74, 58, 590    # co phu de, co tieu de, tam doc o phu de
+
+def chrome_ngang(d, clip, sc, t, gt):
+    d.rectangle([0, 0, WN, 12], fill=(235, 226, 210))
+    d.rectangle([0, 0, int(WN * gt / clip["TOTAL"]), 12], fill=ORANGE)
+    fh = F(30); pw = tw(d, clip["header"], fh) + 64
+    card(d, (CXN0, 44, CXN0 + pw, 104), fill=NAVY, r=30)
+    text(d, (CXN0 + pw / 2, 74), clip["header"], 30, WHITE)
+    text(d, (CXN1, 74), "thachlab", 38, ORANGE, anchor="rm")
+    k = appear(t, 0.0, 0.5); ft = F(TITLE_N)
+    for j, l in enumerate(wrap(d, sc["title"], ft, CXN1 - CXN0)[:2]):
+        dtext(d, (CXN0 + (1 - k) * 60, 196 + j * TITLE_N * 1.2), l, ft, INK, k, anchor="lm")
+    cur = cur_cap(sc, t)
+    if cur >= 0:
+        f = F(CAP_N); ls = wrap(d, sc["caps"][cur], f, CXN1 - CXN0 - 96); lh = int(CAP_N * 1.28)
+        hgt = len(ls) * lh + 76; y0 = min(CAP_YC - hgt / 2, 930 - hgt)
+        a = appear(t, sc["M"][cur] - 0.05, 0.25)
+        card(d, (CXN0, y0, CXN1, y0 + hgt), fill=A(NAVY, 0.92 * a), r=36)
+        for j, l in enumerate(ls):
+            dtext(d, (CXN0 + 48, y0 + 38 + lh / 2 + j * lh), l, f, WHITE, a, anchor="lm")
+    text(d, (CXN0, 1030), clip["footer"], 30, MUTED, bold=False, anchor="lm")
+
+def frame_ngang(img, clip, sc, t, gt):
+    bw, bh = round(W * SCALE_N), round((SRC1 - SRC0) * SCALE_N)
+    body = img.crop((0, SRC0, W, SRC1)).resize((bw, bh), Image.LANCZOS)
+    img = Image.new("RGB", (WN, HN), BG); img.paste(body, (BXN, BYN)); d = ImageDraw.Draw(img, "RGBA")
+    IMG_REF[0] = img
+    chrome_ngang(d, clip, sc, t, gt)
+    if t < 0.25: img = Image.blend(Image.new("RGB", (WN, HN), BG), img, ease(t / 0.25))
+    return img
+
 def frame(clip, gt):
     for sc in clip["scenes"]:
         if gt < sc["t0"] + sc["T"]: break
     t = gt - sc["t0"]
     img = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(img, "RGBA"); IMG_REF[0] = img
     sc["draw"](img, d, t, sc)
+    if NGANG[0]: return frame_ngang(img, clip, sc, t, gt)
     bw, bh = int(W * SCALE), int((SRC1 - SRC0) * SCALE)
     body = img.crop((0, SRC0, W, SRC1)).resize((bw, bh), Image.LANCZOS)
     img = Image.new("RGB", (W, H), BG); img.paste(body, ((W - bw) // 2, DST0)); d = ImageDraw.Draw(img, "RGBA")
@@ -303,6 +344,8 @@ def do_chu(clip):
 
 def run(clip, argv):
     build(clip); total = clip["TOTAL"]; print(f"{clip['id']}: {total:.1f}s")
+    NGANG[0] = "--ngang" in argv   # ban ngang 1920x1080: ra/<id>-ngang.mp4 (-ngang-sheet.png, -ngang-preview/)
+    sfx_ = "-ngang" if NGANG[0] else ""; VW, VH = (WN, HN) if NGANG[0] else (W, H)
     if "--kich-ban" in argv:   # cong A: kich ban dang chu (khong ve, ~1 giay) de duyet truoc khi xem hinh
         for sc in clip["scenes"]:
             print(f"[{sc['key']}] {sc['title']} · bắt đầu {sc['t0']:.1f}s · dài {sc['T']:.1f}s")
@@ -320,23 +363,24 @@ def run(clip, argv):
         ts = []
         for sc in clip["scenes"]:
             ts += [sc["t0"] + m + 1.6 for m in sc["M"]] + [sc["t0"] + sc["T"] - 0.1]
-        cols = 6; rows = (len(ts) + cols - 1) // cols
-        sheet = Image.new("RGB", (cols * 360, rows * 640), (0, 0, 0))
-        for i, t in enumerate(ts): sheet.paste(frame(clip, t).resize((360, 640)), ((i % cols) * 360, (i // cols) * 640))
-        sp = os.path.join(OUT, clip["id"] + "-sheet.png"); sheet.save(sp)
+        cols = 6 if not NGANG[0] else 4; cw, ch = (360, 640) if not NGANG[0] else (640, 360)
+        rows = (len(ts) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * cw, rows * ch), (0, 0, 0))
+        for i, t in enumerate(ts): sheet.paste(frame(clip, t).resize((cw, ch)), ((i % cols) * cw, (i // cols) * ch))
+        sp = os.path.join(OUT, clip["id"] + sfx_ + "-sheet.png"); sheet.save(sp)
         print(sp); print("khung (trái→phải, trên→dưới):", ", ".join(f"{t:.1f}s" for t in ts))
         return
     if "--preview" in argv:
-        pd = os.path.join(OUT, clip["id"] + "-preview"); os.makedirs(pd, exist_ok=True)
+        pd = os.path.join(OUT, clip["id"] + sfx_ + "-preview"); os.makedirs(pd, exist_ok=True)
         for sc in clip["scenes"]:
             for fr in (0.3, 0.6, 0.97):
-                frame(clip, sc["t0"] + sc["T"] * fr).resize((540, 960)).save(os.path.join(pd, f"{sc['key']}_{int(fr*100)}.png"))
+                frame(clip, sc["t0"] + sc["T"] * fr).resize((VW // 2, VH // 2)).save(os.path.join(pd, f"{sc['key']}_{int(fr*100)}.png"))
         return
-    wav = os.path.join(OUT, clip["id"] + ".wav"); a = sfx(total, clip["cues"](clip)) if "cues" in clip else music(total)
+    wav = os.path.join(OUT, clip["id"] + sfx_ + ".wav"); a = sfx(total, clip["cues"](clip)) if "cues" in clip else music(total)
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())
-    out = os.path.join(OUT, clip["id"] + ".mp4")
-    p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+    out = os.path.join(OUT, clip["id"] + sfx_ + ".mp4")
+    p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{VW}x{VH}", "-r", str(FPS),
         "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     N = int(total * FPS)
