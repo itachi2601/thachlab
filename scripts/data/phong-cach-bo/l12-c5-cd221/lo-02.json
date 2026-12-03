@@ -1,0 +1,789 @@
+[
+ {
+  "id": 4005,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Một hạt nhân nguyên tử có ký hiệu $_{25}^{55}Mn.$ Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nguyên tố Mn đứng ở ô số 55 trong bảng hệ thống tuần hoàn.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $_{25}^{55}Mn$ có điện tích $+25\\left| e \\right|$",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân $_{25}^{55}Mn$ chứa 30 nucleon không mang điện.",
+     "answer": true
+    },
+    {
+     "text": "Nguyên tử $_{25}^{55}Mn$ có 25 electron quay quanh hạt nhân.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Mn có $Z = 25$ nên đứng ở ô số 25 trong bảng tuần hoàn, chứ không phải ô 55 (55 là số khối).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Z = 25$ nên hạt nhân có điện tích $+25|e|$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Số neutron (không mang điện) $N = A - Z = 55 - 25 = 30$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nguyên tử trung hoà nên có $Z = 25$ electron quay quanh hạt nhân.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4006,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Các đồng vị phóng xạ đều không bền.",
+     "answer": true
+    },
+    {
+     "text": "Các nguyên tử mà hạt nhân có cùng số proton nhưng có số neutron khác nhau gọi là đồng vị.",
+     "answer": true
+    },
+    {
+     "text": "Các đồng vị của cùng một nguyên tố có số neutron khác nhau nên tính chất hoá học khác nhau.",
+     "answer": false
+    },
+    {
+     "text": "Các hạt nhân đồng vị có điện tích giống nhau.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồng vị phóng xạ là các hạt nhân không bền, tự phân rã.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đồng vị là các nguyên tử có hạt nhân cùng số proton nhưng khác số neutron.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Các đồng vị cùng số proton nên có cùng số electron ở lớp vỏ, do đó tính chất hoá học giống nhau, chứ không khác nhau; chỉ tính chất vật lí (phụ thuộc khối lượng) có khác biệt.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Các đồng vị cùng số proton $Z$ nên hạt nhân có điện tích $+Ze$ như nhau.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4007,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Cho ba hạt nhân X, Y, Z có các đặc điểm sau: Hạt nhân X có 9 proton và 10 neutron. Hạt nhân Y có tất cả 20 nucleon trong đó có 11 nucleon trung hòa. Hạt nhân Z có 10 nucleon mang điện và 10 nucleon trung hòa. Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "X và Y là hai hạt nhân đồng vị.",
+     "answer": true
+    },
+    {
+     "text": "X và Z có cùng điện tích.",
+     "answer": false
+    },
+    {
+     "text": "Y và Z có cùng số khối.",
+     "answer": true
+    },
+    {
+     "text": "Y và Z có bán kính xấp xỉ bằng nhau.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. X có $Z = 9$, $A = 19$; Y có $A = 20$, $N = 11$ nên $Z = 9$. Cùng $Z = 9$, khác $A$: X và Y là đồng vị.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. X có điện tích $+9e$; Z có $Z = 10$ nên điện tích $+10e$. Điện tích hai hạt nhân khác nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Y có $A = 20$; Z có $A = 10 + 10 = 20$: cùng số khối.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $R = 1{,}2\\cdot10^{-15}A^{1/3}$ nên cùng $A = 20$ thì bán kính xấp xỉ bằng nhau.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4008,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Một hạt nhân nguyên tử có ký hiệu $_{27}^{60}Co.$ Biết điện tích nguyên tố là 1,6.$10^{-19}$C. Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nguyên tố Co đứng ở ô số 27 trong bảng hệ thống tuần hoàn.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân $_{27}^{60}Co$ có điện tích là 4,32.$10^{-18}$C.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân $_{27}^{60}Co$ có 60 nucleon.",
+     "answer": true
+    },
+    {
+     "text": "Trong 3 gam $_{27}^{60}Co$ có 9,182.$10^{22}$ proton.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Co có $Z = 27$ nên đứng ở ô số 27.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $q = Ze = 27\\cdot1{,}6\\cdot10^{-19} = 4{,}32\\cdot10^{-18}\\ \\mathrm{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Số nucleon bằng số khối $A = 60$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N_{\\text{nguyên tử}} = \\dfrac{3}{60}\\cdot6{,}02\\cdot10^{23} = 3{,}01\\cdot10^{22}$; số proton $= 27\\cdot3{,}01\\cdot10^{22} \\approx 8{,}127\\cdot10^{23}$, chứ không phải $9{,}182\\cdot10^{22}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4009,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Một hạt nhân nguyên tử có ký hiệu $_{91}^{231}Pa$ (Protactini). Biết điện tích nguyên tố là $1,6.10^{-19}C$. Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nguyên tố Pa đứng ở ô số 231 trong bảng hệ thống tuần hoàn.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $_{91}^{231}Pa$ có số eletron là 91.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $_{91}^{231}Pa$ có 140 neutron.",
+     "answer": true
+    },
+    {
+     "text": "Trong 4,62 gam $_{91}^{231}Pa$ có 2,78124.$10^{24}$ nucleon.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Pa có $Z = 91$ nên đứng ở ô số 91, chứ không phải ô 231 (231 là số khối).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hạt nhân chỉ chứa proton và neutron, không chứa electron; 91 electron nằm ở lớp vỏ nguyên tử.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N = A - Z = 231 - 91 = 140$ neutron.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $N_{\\text{nguyên tử}} = \\dfrac{4{,}62}{231}\\cdot6{,}02\\cdot10^{23} = 1{,}204\\cdot10^{22}$; số nucleon $= 231\\cdot1{,}204\\cdot10^{22} \\approx 2{,}78124\\cdot10^{24}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4010,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Cho hạt nhân nguyên tử $_{79}^{197}Au$ (vàng). Biết điện tích nguyên tố là $1,6.10^{-19}C$. Trong các phát biểu dưới đây, phát biểu nào là <strong>đúng</strong>, phát biểu nào là <strong>sai</strong>?</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Hạt nhân $_{79}^{197}Au$ mang điện tích dương.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân $_{79}^{197}Au$ có 197 nucleon.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân $_{79}^{197}Au$ có 79 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Cho công thức tính bán kính hạt nhân $R=1,2⋅10^{-15}⋅A^{\\frac{1}{3}}\\left( m \\right).$ Khối lượng proton và neutron xấp xỉ bằng 1 amu với 1amu = 1,66054.$10^{-27}$ kg. Khối lượng riêng của hạt nhân $_{79}^{197}Au$ bằng $37,98.10^{18}kg/m^{3}.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hạt nhân chứa 79 proton mang điện dương và neutron không mang điện nên mang điện dương.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Số nucleon bằng số khối $A = 197$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $N = A - Z = 197 - 79 = 118$ neutron, chứ không phải 79 (79 là số proton).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $R = 1{,}2\\cdot10^{-15}\\cdot197^{1/3} \\approx 6{,}98\\cdot10^{-15}\\ \\mathrm{m}$; $V = \\dfrac{4}{3}\\pi R^3 \\approx 1{,}426\\cdot10^{-42}\\ \\mathrm{m}^3$; $m = 197\\cdot1{,}66054\\cdot10^{-27} \\approx 3{,}27\\cdot10^{-25}\\ \\mathrm{kg}$. Khối lượng riêng $D = \\dfrac{m}{V} \\approx 2{,}29\\cdot10^{17}\\ \\mathrm{kg/m^3}$, chứ không phải $37{,}98\\cdot10^{18}\\ \\mathrm{kg/m^3}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4011,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Hạt nhân Urani $_{92}^{238}U$ có khối lượng 119 gam. Biết số Avogadro là $6,02.10^{23}mol^{-1}$, khối lượng mol của urani $_{92}^{238}U$ là 238 g/mol.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân Urani $_{92}^{238}U$ có 238 nucleon, trong đó có 92 proton.",
+     "answer": true
+    },
+    {
+     "text": "So với hạt nhân Uranium $_{92}^{235}U$ thì hạt nhân Urani $_{92}^{238}U$ có nhiều hơn 1 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Số hạt $_{}^{238}U$ có trong 119 gam là $3,01.10^{23}$ hạt.",
+     "answer": true
+    },
+    {
+     "text": "Số neutron trong 119 gam urani $_{92}^{238}U$ là $2,2.10^{25}$ hạt.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Kí hiệu $_{92}^{238}U$ có $A = 238$ nucleon, trong đó $Z = 92$ proton.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $_{92}^{238}U$ có $238 - 92 = 146$ neutron, $_{92}^{235}U$ có $235 - 92 = 143$ neutron, nên U-238 nhiều hơn 3 neutron, chứ không phải 1.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N = \\dfrac{119}{238}\\cdot6{,}02\\cdot10^{23} = 3{,}01\\cdot10^{23}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số neutron $= 146\\cdot3{,}01\\cdot10^{23} \\approx 4{,}4\\cdot10^{25}$, chứ không phải $2{,}2\\cdot10^{25}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4012,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Một đồng vị của nguyên tử oxygen có hạt nhân là $_{8}^{17}O.$ Biết độ lớn điện tích nguyên tố là $e\\approx 1,6.10^{-19} C.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân này có $17$ neutron.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính hạt nhân xấp xỉ $3,1.10^{-15} m.$",
+     "answer": true
+    },
+    {
+     "text": "Nguyên tử này mang điện tích là $q=+1,28.10^{-18} C.$",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $_{7}^{17}X$ là đồng vị của hạt nhân $_{8}^{17}O.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $N = A - Z = 17 - 8 = 9$ neutron, chứ không phải 17 (17 là số khối).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $R = 1{,}2\\cdot10^{-15}\\cdot17^{1/3} \\approx 3{,}1\\cdot10^{-15}\\ \\mathrm{m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nguyên tử trung hoà về điện nên $q = 0$, chứ không phải $+1{,}28\\cdot10^{-18}\\ \\mathrm{C}$ (đó là điện tích hạt nhân $8e$).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đồng vị phải cùng số proton; $_{7}^{17}X$ có $Z = 7$ còn $_{8}^{17}O$ có $Z = 8$ nên không phải đồng vị (chỉ cùng số khối).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4013,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Biết số Avogadro $N_{A}=6,02.10^{23}mol^{-1}$ và khối lượng của hạt nhân bằng số khối của nó. Một hạt nhân Aluminlum ký hiệu nguyên tử $_{13}^{27}Al$ có khối lượng 0,27 gam.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân Aluminlum có số hiệu nguyên tử là 13 thì chứa 13 proton.",
+     "answer": true
+    },
+    {
+     "text": "Số neutron trong hạt nhân Aluminlum ít hơn số proton.",
+     "answer": false
+    },
+    {
+     "text": "Trong hạt nhân Aluminlum có 13 proton, 14 neutron, 27 nucleon.",
+     "answer": true
+    },
+    {
+     "text": "Số proton có trong 0,027 gam $_{13}^{27}Al$ là $7,826.10^{23}$ hạt.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a. Hạt nhân Aluminlum có số hiệu nguyên tử là 13 thì chứa 13 proton. b. $Z=13,N=14$ nên số neutron nhiều hơn số proton. c. Trong hạt nhân Aluminlum có 13 proton, 14 neutron, 27 nucleon. Ta có $Z=13,N=14,A=27$ d. Số proton có trong 0,27 gam $_{13}^{27}Al$ là $n_{p}=6,023.10^{23}.\\frac{0,027}{27}.13=7,826.10^{23}$ hạt</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4014,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Cho hai hạt nhân X và Y có các đặc điểm sau: Hạt nhân X có 11 proton và 22 nucleon. Hạt nhân Y có có tất cả 23 nucleon trong đó có 12 nucleon trung hòa.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân X có kí hiệu nguyên tử $_{11}^{22}X.$",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân Y có kí hiệu nguyên tử $_{12}^{23}Y.$",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân X và Y là hai hạt nhân đồng vị.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân X và Y có bán kính xấp xỉ nhau.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a. Hạt nhân X có $Z=11,A=22,N=11.$ Hạt nhân X có kí hiệu nguyên tử $_{11}^{22}X.$ b. Hạt nhân Y có $Z=11,A=23,N=12.$ Hạt nhân Y có kí hiệu nguyên tử $_{12}^{23}Y.$ c. Hạt nhân X và Y là hai hạt nhân đồng vị vì đều có $Z=11.$ d. Hạt nhân X và Y có số khối khác nhau nên bán kính khác nhau.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4015,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Bảng dưới đây mô tả số nucleon và điện tích của một số hạt nhân tương ứng với các nguyên tố.</p><div class=\"my-3 overflow-x-auto\"><table class=\"w-full border-collapse text-sm\" style=\"min-width:360px\"><thead><tr><th class=\"border border-white/10 p-2 text-left font-bold\">Tên nguyên tố</th><th class=\"border border-white/10 p-2 text-left font-bold\">Điện tích hạt nhân</th><th class=\"border border-white/10 p-2 text-left font-bold\">Số nucleon</th></tr></thead><tbody><tr><td class=\"border border-white/10 p-2\">Helium (He)</td><td class=\"border border-white/10 p-2\">$+2e$</td><td class=\"border border-white/10 p-2\">$4$</td></tr><tr><td class=\"border border-white/10 p-2\">Oxygen (O)</td><td class=\"border border-white/10 p-2\">$+8e$</td><td class=\"border border-white/10 p-2\">$16$</td></tr><tr><td class=\"border border-white/10 p-2\">Iron (Fe)</td><td class=\"border border-white/10 p-2\">$+26e$</td><td class=\"border border-white/10 p-2\">$56$</td></tr><tr><td class=\"border border-white/10 p-2\">Uranium (U)</td><td class=\"border border-white/10 p-2\">$+92e$</td><td class=\"border border-white/10 p-2\">$235$</td></tr></tbody></table></div>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân $He$ chứa nhiều neutron hơn hạt nhân $O.$",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $U$ chứa nhiều proton nhất trong số các hạt nhân trên.",
+     "answer": true
+    },
+    {
+     "text": "Số neutron của hạt nhân $Fe$ nhiều hơn số neutron của hạt nhân $O$ là $18$ hạt.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính hạt nhân $U$ gấp $58,75$ lần bán kính hạt nhân $He.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. He có $N = 4 - 2 = 2$ neutron, O có $N = 16 - 8 = 8$ neutron nên He ít neutron hơn O.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Số proton bằng $Z$ (điện tích hạt nhân chia $e$): U có 92 proton, lớn nhất trong bốn hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Fe có $N = 56 - 26 = 30$, O có $N = 8$: Fe nhiều hơn O là $30 - 8 = 22$ neutron, chứ không phải 18.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{R_U}{R_{He}} = \\left(\\dfrac{235}{4}\\right)^{1/3} \\approx 3{,}89$ lần, chứ không phải $58{,}75$ (đó là tỉ số số khối).</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4016,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Cho độ lớn điện tích nguyên tố là $e=1,6.10^{-19} C$ và nguyên tử radium có hạt nhân là $_{88}^{226}Ra.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân $_{88}^{226}Ra$ có $88$ proton và $226$ neutron.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân $_{88}^{226}Ra$ có thể tích xấp xỉ $10^{-44} m^{3}.$",
+     "answer": false
+    },
+    {
+     "text": "Điện tích của hạt nhân $_{88}^{226}Ra$ bằng $3,616.10^{-17}C.$",
+     "answer": false
+    },
+    {
+     "text": "Nguyên tử $_{88}^{226}Ra$ có chứa $88$ electron.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hạt nhân có 88 proton và $226 - 88 = 138$ neutron, chứ không phải 226 neutron.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $R = 1{,}2\\cdot10^{-15}\\cdot226^{1/3}$, $V = \\dfrac{4}{3}\\pi R^3 \\approx 1{,}64\\cdot10^{-42}\\ \\mathrm{m}^3$, chứ không phải xấp xỉ $10^{-44}\\ \\mathrm{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $q = 88e = 88\\cdot1{,}6\\cdot10^{-19} = 1{,}408\\cdot10^{-17}\\ \\mathrm{C}$, chứ không phải $3{,}616\\cdot10^{-17}\\ \\mathrm{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nguyên tử trung hoà nên số electron bằng số proton, $Z = 88$ electron.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4017,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "20",
+   "question": "<p>Calcium là nguyên tố đóng vai trò quan trọng trong việc hình thành nên xương và răng của con người. Số proton có trong hạt nhân $_{20}^{40}Ca$ là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kí hiệu $_Z^AX$: $Z$ là số proton, $A$ là số khối.</p><p class=\"text-base leading-relaxed my-2\">Với $_{20}^{40}Ca$: $Z = 20$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 proton.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4018,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "16",
+   "question": "<p>Số hạt neutron có trong hạt nhân phosporus $_{15}^{31}P$ là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số neutron $N = A - Z$.</p><p class=\"text-base leading-relaxed my-2\">Với $_{15}^{31}P$: $N = 31 - 15 = 16$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 16 neutron.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4019,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "20",
+   "question": "<p>Hạt nhân X có kí hiệu nguyên tử $_{Z}^{A}X$, biết hạt nhân X có 10 nucleon mang điện và 10 nucleon trung hòa. Xác định giá trị A trong biểu thức trên.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nucleon mang điện là proton: $Z = 10$; nucleon trung hoà là neutron: $N = 10$.</p><p class=\"text-base leading-relaxed my-2\">Số khối $A = Z + N = 10 + 10 = 20$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $A = 20$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4020,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "58",
+   "question": "<p>So với hạt nhân vàng $_{79}^{197}Au$ thì hạt nhân bạc $_{47}^{107}Ag$ có ít hơn bao nhiêu neutron?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số neutron $N = A - Z$.</p><p class=\"text-base leading-relaxed my-2\">Vàng $_{79}^{197}Au$: $N = 197 - 79 = 118$.</p><p class=\"text-base leading-relaxed my-2\">Bạc $_{47}^{107}Ag$: $N = 107 - 47 = 60$.</p><p class=\"text-base leading-relaxed my-2\">Chênh lệch: $118 - 60 = 58$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 58 neutron.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4021,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "69",
+   "question": "<p>Hạt nhân Natri có kí hiệu $_{11}^{23}Na.$ Số nuclon có trong 11,5 gam Na là $ab,cd.10^{23}$. Giá trị ab là bao nhiêu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol: $n = \\dfrac{m}{M} = \\dfrac{11{,}5}{23} = 0{,}5$ mol.</p><p class=\"text-base leading-relaxed my-2\">Số nguyên tử: $N = nN_A = 0{,}5\\times 6{,}02.10^{23} = 3{,}01.10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">Mỗi nguyên tử $_{11}^{23}Na$ có 23 nuclon: $N' = 23\\times 3{,}01.10^{23} = 69{,}23.10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $ab = 69$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4025,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "26",
+   "question": "<p>Tổng số hạt cơ bản của 1 nguyên tử X là 82, trong đó tổng số hạt mang điện nhiều hơn số hạt không mang điện là 22. Số điện tích hạt nhân của X là bao nhiêu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $Z$ là số proton (bằng số electron) và $N$ là số neutron. Hạt mang điện gồm proton và electron nên có $2Z$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Tổng số hạt: $2Z+N=82$. Hạt mang điện nhiều hơn hạt không mang điện: $2Z-N=22$.</p><p class=\"text-base leading-relaxed my-2\">Cộng hai phương trình: $4Z=104$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Z=26$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $26$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4026,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "2,77",
+   "question": "<p>Cho độ lớn điện tích nguyên tố là $e=1,6.10^{-19} C,$ khối lượng hạt nhân theo đơn vị $u$ xấp xỉ bằng số khối của nó và $1u=1,66055.10^{-27} kg.$ Trong $119 gam$ hạt nhân $_{92}^{238}U,$ có $x.10^{25}$ hạt proton. Tìm $x.$ (lấy đến 3 chữ số có nghĩa).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân $N=\\dfrac{m}{m_{hn}}$, mỗi hạt nhân U có $92$ proton.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{119\\cdot10^{-3}}{238\\cdot1{,}66055\\cdot10^{-27}}\\approx3{,}011\\cdot10^{23}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Số proton $N_p=92N\\approx2{,}77\\cdot10^{25}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x=2{,}77$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4027,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "1,52",
+   "question": "<p>Biết số Avogadro là $N_{A}=6,02⋅10^{23}mol^{-1}.$ Tính số hạt proton có trong $3 mol_{84}^{209}Po$ theo đơn vị $\\times 10^{26}$ và kết quả lấy đến 2 chữ số sau dấu phẩy thập phân).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân $_{84}^{209}$Po có $Z=84$ proton; số hạt nhân trong $3$ mol là $3N_A$.</p><p class=\"text-base leading-relaxed my-2\">Số proton $=3\\cdot84\\cdot6{,}02\\cdot10^{23}\\approx1{,}52\\cdot10^{26}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}52$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4028,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "1,75",
+   "question": "<p>Tìm số hạt neutron có trong $478 gam$ plutonium $_{94}^{239}Pu.$ Biết số Avogadro là $N_{A}=6,02⋅10^{23}/mol.$ (Đơn vị $\\times 10^{26}$ và kết quả lấy đến 2 chữ số sau dấu phẩy thập phân).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân Pu: $N=\\dfrac{m}{A}N_A=\\dfrac{478}{239}\\cdot6{,}02\\cdot10^{23}=1{,}204\\cdot10^{24}$.</p><p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân có $A-Z=239-94=145$ neutron.</p><p class=\"text-base leading-relaxed my-2\">Số neutron $=145\\cdot1{,}204\\cdot10^{24}\\approx1{,}75\\cdot10^{26}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}75$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 4030,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": "30",
+   "question": "<p>Hạt nhân $^{60}Ni$ có điện tích là $+28e.$ Có bao nhiêu neutron trong hạt nhân $^{58}Ni?$</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đồng vị của cùng một nguyên tố có cùng số proton: $Z=\\dfrac{+28e}{e}=28$.</p><p class=\"text-base leading-relaxed my-2\">Số neutron của $^{58}$Ni: $N=A-Z=58-28=30$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $30$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 381285,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 2,
+   "options": [
+    "11.",
+    "12.",
+    "23.",
+    "34."
+   ],
+   "question": "Số nucleon có trong hạt nhân  ${}_{11}^{23}{Na}$  là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nuclôn của hạt nhân $_Z^AX$ chính là số khối $A$ (tổng proton và neutron).</p><p class=\"text-base leading-relaxed my-2\">Với ${}_{11}^{23}\\text{Na}$: chỉ số trên $A=23$, chỉ số dưới $Z=11$, nên số nuclôn bằng 23.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì 11 là số proton $Z$ (chỉ số dưới), không phải số nuclôn.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $12=A-Z=23-11$ là số neutron.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $34=23+11=A+Z$: cộng proton hai lần, mà proton đã nằm trong $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 381343,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 3,
+   "options": [
+    "neutron nhưng khác số proton.",
+    "nucleon nhưng khác số proton.",
+    "nucleon nhưng khác số neutron.",
+    "proton nhưng khác số nucleon."
+   ],
+   "question": "Đồng vị là những nguyên nhân có cùng số",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án D</p><p class=\"text-base leading-relaxed my-2\">Các đồng vị là những nguyên tử có cùng số proton nhưng khác số neutron, do đó khác số nucleon. Vậy đồng vị có cùng số proton nhưng khác số nucleon.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 383730,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 0,
+   "options": [
+    "2 proton, 2 neutron.",
+    "2 proton, 2 electron.",
+    "4 neutron, 2 electron.",
+    "4 proton, 2 neutron."
+   ],
+   "question": "Hạt nhân  ${}_2^4He$  có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kí hiệu $_Z^AX$: $Z$ là số proton, $A$ là số khối (tổng proton và neutron) nên số neutron $N=A-Z$; hạt nhân không chứa electron.</p><p class=\"text-base leading-relaxed my-2\">Với ${}_2^4\\text{He}$: $Z=2$, $A=4$, $N=4-2=2$.</p><p class=\"text-base leading-relaxed my-2\">B. Không đúng vì electron nằm ở lớp vỏ nguyên tử, không thuộc hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì số neutron là 2, không phải 4, và hạt nhân không chứa electron.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì 4 là tổng số nuclôn $A$, không phải số proton; 4 proton cộng 2 neutron cho $A=6\\ne4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 383788,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "Tại một mỏ uranium ở Kazakhstan, người ta khai thác được 1,00 tấn quặng, trong đó uranium chiếm  $0,200\\%$  theo khối lượng. Trong uranium tự nhiên, đồng vị U- 238 chiếm  $99,3\\%$ . Biết: + U-238 phóng xạ alpha và tạo thành Th-234; + Chu kì bán rã của  $U-238:T_1=4,{47.10}^9$  năm + Chu kì bán rã của Th-234:  $T_2=24,1$  ngày + 1 năm  $=365$  ngày,  $N_A={6,022.10}^{23}{mol}^{-1}$ Xét các phát biểu sau:",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khối lượng U-238 có trong mẫu quặng là  $1,99 kg$ .",
+     "answer": true
+    },
+    {
+     "text": "Số hạt nhân U-238 trong mẫu quặng xấp xỉ  $5,03.{10}^{24}$ .",
+     "answer": true
+    },
+    {
+     "text": "Hoạt độ phóng xạ của U-238 trong mẫu quặng xấp xỉ  $2,47.{10}^7Bq$ .",
+     "answer": true
+    },
+    {
+     "text": "Số hạt nhân Th- 234 có trong mẫu xấp xỉ  $4,{70.10}^3$  hạt. Biết rằng, Th- 234 chỉ sinh ra từ U- 238.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng uranium: $m_U = 1000\\ \\text{kg}\\cdot 0{,}200\\% = 2{,}00\\ \\text{kg}$; $N = \\dfrac{m}{A}N_A$; $H = \\lambda N = \\dfrac{\\ln 2}{T}N$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $m_{U238} = 2{,}00\\cdot 99{,}3\\% = 1{,}986\\ \\text{kg} \\approx 1{,}99\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_1 = \\dfrac{1986}{238}\\cdot 6{,}022\\cdot 10^{23} \\approx 5{,}03\\cdot 10^{24}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $T_1 = 4{,}47\\cdot 10^9\\cdot 365\\cdot 86400 \\approx 1{,}41\\cdot 10^{17}\\ \\text{s}$, $H_1 = \\dfrac{\\ln 2}{T_1}N_1 \\approx 4{,}92\\cdot 10^{-18}\\cdot 5{,}03\\cdot 10^{24} \\approx 2{,}47\\cdot 10^{7}\\ \\text{Bq}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $T_1 \\gg T_2$ nên có cân bằng thế kỉ: $\\lambda_2N_2 = \\lambda_1N_1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_2 = \\dfrac{T_2}{T_1}N_1 = \\dfrac{24{,}1}{4{,}47\\cdot 10^9\\cdot 365}\\cdot 5{,}03\\cdot 10^{24} \\approx 7{,}4\\cdot 10^{13}$ hạt chứ không phải $4{,}70\\cdot 10^{3}$ hạt.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 384137,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 3,
+   "options": [
+    "Chúng có tính phóng xạ.",
+    "Chúng không bền.",
+    "Chúng có cùng số neutron.",
+    "Chúng có cùng số proton."
+   ],
+   "question": "Dưới đây là những nhận định về các đồng vị của một nguyên tố nhất định. Nhận định nào là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Các đồng vị là những nguyên tử của cùng một nguyên tố hóa học, nên chúng có cùng số proton $Z$ (cùng số hiệu nguyên tử), nhưng khác nhau về số neutron $N$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai. Không phải đồng vị nào cũng có tính phóng xạ; ví dụ $^{12}\\text{C}$ và $^{16}\\text{O}$ đều bền.</p><p class=\"text-base leading-relaxed my-2\">B. Sai. Có đồng vị bền và có đồng vị không bền.</p><p class=\"text-base leading-relaxed my-2\">C. Sai. Các đồng vị khác nhau về số neutron, vì $A = Z + N$ thay đổi khi $Z$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng. Tất cả đồng vị của một nguyên tố đều có cùng số proton $Z$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 384398,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 2,
+   "options": [
+    "${}_3^4{X.}$",
+    "${}_4^7{X.}$",
+    "${}_3^7{X.}$",
+    "${}_4^3{X.}$"
+   ],
+   "question": "Kí hiệu của hạt nhân nguyên tử X có 3 proton và 4 neutron là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $_Z^AX$ có $Z$ proton và số khối $A=Z+N$ ($N$ là số neutron); kí hiệu viết $A$ ở trên, $Z$ ở dưới.</p><p class=\"text-base leading-relaxed my-2\">$A=Z+N=3+4=7$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ kí hiệu là ${}_3^7X$</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì ${}_3^4X$ lấy $A=4$ là số neutron thay cho tổng nuclôn; khi đó $N=A-Z=1$, không phải 4.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì ${}_4^7X$ có $Z=4$, tức hoán đổi số proton và số neutron ($N=7-4=3$).</p><p class=\"text-base leading-relaxed my-2\">D. Không đúng vì ${}_4^3X$ có $Z=4\\gt A=3$, vô lí vì số proton không thể lớn hơn số nuclôn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 385008,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 2,
+   "options": [
+    "144 proton và 93 neutron.",
+    "144 proton và 93 electron.",
+    "93 proton và 144 neutron.",
+    "93 proton và 237 neutron."
+   ],
+   "question": "Hạt nhân  ${}_{93}^{237}{Np}$  có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_Z^AX$ có $Z$ proton, số neutron $N=A-Z$.</p><p class=\"text-base leading-relaxed my-2\">${}_{93}^{237}\\text{Np}$: proton $=93$, neutron $=237-93=144$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đảo số proton và neutron. B: hạt nhân không chứa electron, và proton là 93 chứ không phải 144. D: $237$ là số khối (proton + neutron), không phải số neutron.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 385967,
+  "chu_de": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 1,
+   "options": [
+    "17 hạt neutron.",
+    "9 hạt neutron.",
+    "8 hạt nucleon.",
+    "9 hạt proton."
+   ],
+   "question": "Trong hạt nhân oxygen  ${}_8^{17}O$  có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hạt nhân $_Z^AX$: số proton là $Z$, số nuclôn là $A$, số neutron $N=A-Z$.</p><p class=\"text-base leading-relaxed my-2\">Với ${}_8^{17}\\text{O}$: $Z=8$, $A=17$, $N=17-8=9$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì 17 là số nuclôn $A$, không phải số neutron.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì 8 là số proton $Z$; số nuclôn là 17.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì 9 là số neutron; số proton là 8.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
