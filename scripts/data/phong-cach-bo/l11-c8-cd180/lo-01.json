@@ -1,0 +1,843 @@
+[
+ {
+  "id": 13148,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "trung điểm của đoạn thẳng $AB$.",
+    "các điểm nằm trên đường trung trực của $AB$.",
+    "các điểm cùng với $A$ và $B$ tạo thành một tam giác đều.",
+    "các điểm cùng với $A$ và $B$ tạo thành một tam giác vuông cân."
+   ],
+   "question": "<p>Cho hai điện tích điểm nằm ở hai điểm $A$ và $B$, có cùng độ lớn, cùng dấu. Điểm có điện trường tổng hợp bị triệt tiêu là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích cùng dấu, cùng độ lớn: tại trung điểm $AB$, hai vector cường độ điện trường thành phần ngược chiều và bằng nhau nên triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm tính đối xứng với triệt tiêu: trên trung trực hai vector cùng phía nên cộng lại, không triệt tiêu.",
+    "C": "Tưởng tam giác đều làm hai vector bằng nhau là triệt tiêu, nhưng chúng hợp nhau góc $60^\\circ$ nên có tổng khác 0.",
+    "D": "Tưởng tam giác vuông cân làm hai vector triệt tiêu, nhưng chúng vuông góc nên tổng hợp khác 0."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13156,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 1,
+   "options": [
+    "Hai điện tích $Q_{1}$ và $Q_{2}$ gây ra tại cùng 1 điểm $M$ các điện trường $\\vec{E}_{1}$ và $\\vec{E}_{2}$ thì vector cường độ điện trường tổng hợp tại điểm đó được tính bằng công thức $\\vec{E} = \\vec{E}_{1}+ \\vec{E}_{2}$.",
+    "Độ lớn của cường độ điện trường tổng hợp tại $M$ bằng tổng các độ lớn của các cường độ điện trường thành phần $E = E_{1}+E_{2}$.",
+    "Nguyên lí chồng chất điện trường cho biết vector cường độ điện trường tổng hợp phải tính theo quy tắc cộng vector hình bình hành.",
+    "Điều đó có thể mở rộng cho trường hợp nhiều điện tích điểm hơn hoặc cho một hệ điện tích phân bố liên tục."
+   ],
+   "question": "<p>Phát biểu nào sau đây là sai khi nói về nguyên lí chồng chất điện trường?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lớn $E=E_{1}+E_{2}$ chỉ đúng khi $\\vec{E}_{1}$ cùng phương cùng chiều $\\vec{E}_{2}$; tổng quát phải cộng vector (hình bình hành hoặc công thức $E^{2}=E_{1}^{2}+E_{2}^{2}+2E_{1}E_{2}\\cos\\alpha$), nên phát biểu B không đúng trong mọi trường hợp.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: điện trường tổng hợp bằng tổng vector của các điện trường thành phần.",
+    "C": "Phát biểu này đúng: vector tổng hợp được xác định bằng quy tắc hình bình hành.",
+    "D": "Phát biểu này đúng: nguyên lí chồng chất áp dụng được cho nhiều điện tích điểm hoặc phân bố liên tục."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13166,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 2,
+   "options": [
+    "$1000\\,\\mathrm{V/m}$.",
+    "$7000\\,\\mathrm{V/m}$.",
+    "$5000\\,\\mathrm{V/m}$.",
+    "$6000\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Tại một điểm có $2$ cường độ điện trường thành phần vuông góc với nhau và có độ lớn $3000\\,\\mathrm{V/m}$ và $4000\\,\\mathrm{V/m}$. Độ lớn cường độ điện trường tổng hợp là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vectơ thành phần vuông góc nhau nên độ lớn hợp vectơ tính bằng định lí Pythagore: $E=\\sqrt{E_1^2+E_2^2}$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\sqrt{3000^2+4000^2}=5000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $7000\\,V/m=3000+4000$ chỉ đúng khi hai vectơ cùng phương, cùng chiều; $1000\\,V/m=4000-3000$ chỉ đúng khi ngược chiều; $6000\\,V/m$ không ứng với cách ghép nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy hiệu hai độ lớn như hai vector ngược chiều, trong khi chúng vuông góc nhau.",
+    "B": "Cộng thẳng hai độ lớn như hai vector cùng chiều, bỏ qua việc chúng vuông góc.",
+    "D": "Không áp dụng $E=\\sqrt{E_{1}^{2}+E_{2}^{2}}$ cho hai vector vuông góc, chỉ ước lượng giữa tổng và hiệu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13167,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "$8100\\,\\mathrm{kV/m}$.",
+    "$3125\\,\\mathrm{kV/m}$.",
+    "$3351\\,\\mathrm{kV/m}$.",
+    "$6519\\,\\mathrm{kV/m}$."
+   ],
+   "question": "<p>Tại hai điểm $A,B$ cách nhau $15\\,\\mathrm{cm}$ trong không khí có $q_{1}=-12.10^{-6}\\,\\mathrm{C}$, $q_{2}=3.10^{-6}\\,\\mathrm{C}$. Cường độ điện trường do hai điện tích gây ra tại $C$ với $AC=20\\,\\mathrm{cm}$, $BC=5\\,\\mathrm{cm}$ có độ lớn là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $AC=20\\,cm=AB+BC=15+5$ nên $B$ nằm giữa $A$ và $C$, ba điểm thẳng hàng. $q_1\\lt0$ gây tại $C$ trường hướng về $A$; $q_2\\gt0$ gây tại $C$ trường hướng ra xa $B$, tức hai trường ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">$E_1=\\dfrac{k|q_1|}{AC^2}=\\dfrac{9.10^9\\cdot12.10^{-6}}{0{,}2^2}=2{,}7.10^6\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E_2=\\dfrac{k|q_2|}{BC^2}=\\dfrac{9.10^9\\cdot3.10^{-6}}{0{,}05^2}=1{,}08.10^7\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E=E_2-E_1=8{,}1.10^6\\,V/m=8100\\,kV/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: hai trường ngược chiều nên không cộng (cộng sai sẽ ra $13500\\,kV/m$); các giá trị $3125$, $3351$, $6519\\,kV/m$ đều khác hiệu $10800-2700$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Tính sai khoảng cách từ điện tích đến $C$ khi tính từng thành phần $E_{1},E_{2}$.",
+    "C": "Tổng hợp theo hình bình hành với góc tuỳ ý, quên rằng $A,B,C$ thẳng hàng nên hai vector song song.",
+    "D": "Tổng hợp sai chiều hoặc dùng sai khoảng cách; phải xét hai vector cùng phương, xác định chiều từng cái trước."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13168,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 2,
+   "options": [
+    "$18000\\,\\mathrm{V/m}$.",
+    "$45000\\,\\mathrm{V/m}$.",
+    "$36000\\,\\mathrm{V/m}$.",
+    "$12500\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Có $q_{1}=5.10^{-9}\\,\\mathrm{C}$, $q_{2}=-5.10^{-9}\\,\\mathrm{C}$ đặt cách nhau $10\\,\\mathrm{cm}$. Cường độ điện trường tại điểm $M$ nằm trên đường thẳng đi qua hai điện tích và cách đều hai điện tích là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$M$ là trung điểm đoạn nối hai điện tích trái dấu nên hai trường thành phần cùng hướng (từ $q_1$ dương ra xa, về phía $q_2$ âm), cộng số học được.</p><p class=\"text-base leading-relaxed my-2\">$E_1=E_2=\\dfrac{k|q|}{r^2}=\\dfrac{9.10^9\\cdot5.10^{-9}}{0{,}05^2}=18000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E=E_1+E_2=36000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $18000\\,V/m$ mới chỉ là trường của một điện tích, bỏ quên điện tích còn lại; $45000$ và $12500\\,V/m$ không bằng $2E_1=36000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính điện trường của một điện tích, quên cộng thành phần của điện tích còn lại.",
+    "B": "Sai khi tính bình phương khoảng cách hoặc đổi cm sang m, làm mỗi thành phần lệch quá lớn.",
+    "D": "Lấy sai khoảng cách từ $M$ đến mỗi điện tích; $M$ cách đều nên $r$ bằng nửa khoảng cách hai điện tích."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13169,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 3,
+   "options": [
+    "$4500\\,\\mathrm{V/m}$.",
+    "$36000\\,\\mathrm{V/m}$.",
+    "$18000\\,\\mathrm{V/m}$.",
+    "$16000\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Có $q_{1}=5.10^{-9}\\,\\mathrm{C}$, $q_{2}=-5.10^{-9}\\,\\mathrm{C}$ đặt cách nhau $10\\,\\mathrm{cm}$. Độ lớn cường độ điện trường tại $M$ nằm trên đường thẳng đi qua hai điện tích, cách $q_{1}$ $5\\,\\mathrm{cm}$, cách $q_{2}$ $15\\,\\mathrm{cm}$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$M$ cách $q_1$ $5\\,cm$ và cách $q_2$ $15\\,cm$ trong khi $q_1q_2=10\\,cm$ nên $M$ nằm ngoài đoạn nối, phía $q_1$; hai trường thành phần ngược chiều nên lấy hiệu độ lớn.</p><p class=\"text-base leading-relaxed my-2\">$E_1=\\dfrac{k|q_1|}{0{,}05^2}=18000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E_2=\\dfrac{k|q_2|}{0{,}15^2}=2000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E=E_1-E_2=16000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $36000\\,V/m$ là đáp số của câu $M$ ở trung điểm (hai trường cùng chiều), không dùng được khi $M$ ở ngoài đoạn; $18000\\,V/m$ chỉ là $E_1$, bỏ quên $E_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng khoảng cách giữa hai điện tích làm $r$, thay vì khoảng cách từ $M$ đến từng điện tích.",
+    "B": "Nhầm với điểm cách đều: coi hai thành phần cùng độ lớn và cùng chiều rồi cộng lại.",
+    "C": "Bỏ sót điện trường của $q_{2}$, chỉ tính thành phần do $q_{1}$ gây ra tại $M$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13170,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 3,
+   "options": [
+    "$800\\,\\mathrm{V/m}$.",
+    "$1600\\,\\mathrm{V/m}$.",
+    "$160\\,\\mathrm{V/m}$.",
+    "$0\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Hai điện tích $q_{1}=q_{2}=2.10^{-9}\\,\\mathrm{C}$ đặt tại hai điểm cách nhau $30\\,\\mathrm{cm}$ trong chân không. Độ lớn cường độ điện trường tại điểm nằm trên đường thẳng đi qua hai điện tích và cách đều hai điện tích bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại điểm cách đều hai điện tích điểm cùng dấu, cùng độ lớn ($q_1=q_2$) trên đường thẳng nối chúng, hai trường thành phần có cùng độ lớn nhưng ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">$E_1=E_2=\\dfrac{k q}{r^2}=\\dfrac{9.10^9\\cdot2.10^{-9}}{0{,}15^2}=800\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$\\vec E=\\vec E_1+\\vec E_2=\\vec 0$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $800\\,V/m$ chỉ là trường của một điện tích; $1600\\,V/m=2E_1$ là kết quả khi nhầm hai trường cùng chiều (đúng với hai điện tích trái dấu); $160\\,V/m$ không bằng $0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính điện trường của một điện tích, quên rằng thành phần còn lại cùng độ lớn và ngược chiều.",
+    "B": "Cộng hai thành phần như cùng chiều; giữa hai điện tích cùng dấu chúng ngược chiều nhau nên triệt tiêu.",
+    "C": "Sai khoảng cách hoặc đổi đơn vị cm sang m khi tính, rồi bỏ qua việc hai thành phần triệt tiêu nhau."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13171,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 2,
+   "options": [
+    "$6000\\,\\mathrm{V/m}$.",
+    "$8000\\,\\mathrm{V/m}$.",
+    "$9000\\,\\mathrm{V/m}$.",
+    "$10000\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Cho $q_{1}=-4.10^{-10}\\,\\mathrm{C}$, $q_{2}=+4.10^{-10}\\,\\mathrm{C}$ đặt tại $A,B$ trong không khí, $AB=2\\,\\mathrm{cm}$. Độ lớn cường độ điện trường tại $N$ sao cho $A,B,N$ tạo thành tam giác đều là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích cùng độ lớn nên $E_1=E_2=\\dfrac{k|q|}{AN^2}=\\dfrac{9.10^9\\cdot4.10^{-10}}{0{,}02^2}=9000\\,V/m$. Trường của $q_1\\lt0$ hướng về $A$, trường của $q_2\\gt0$ hướng ra xa $B$, nên góc giữa hai vectơ là $120^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$E=2E_1\\cos\\dfrac{120^\\circ}{2}=2\\cdot9000\\cdot0{,}5=9000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: nếu nhầm góc giữa hai vectơ là $60^\\circ$ thì $E=2E_1\\cos30^\\circ\\approx15600\\,V/m$, nếu cộng số học thì $18000\\,V/m$; các giá trị $6000$, $8000$, $10000\\,V/m$ không bằng $9000\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tổng hợp hai vector hợp nhau $120^\\circ$ sai hệ số, không dùng đúng $E=2E_1\\cos 60^\\circ$.",
+    "B": "Tính sai độ lớn $E_1$: dùng không đúng $k=9.10^9$ với $r=0,02\\,\\mathrm{m}$.",
+    "D": "Tính $E_1$ hoặc tổng hợp vector bị lệch, không chặt chẽ theo quy tắc hình bình hành."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13172,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "bằng $4,32.10^{5}\\,\\mathrm{V/m}$ và hướng vuông góc với $AB$.",
+    "bằng $4,32.10^{5}\\,\\mathrm{V/m}$ và hướng song song với $AB$.",
+    "bằng $4,32\\sqrt{3}.10^{5}\\,\\mathrm{V/m}$ và hướng vuông góc với $AB$.",
+    "bằng $4,32\\sqrt{3}.10^{5}\\,\\mathrm{V/m}$ và hướng song song với $AB$."
+   ],
+   "question": "<p>Tại $A,B$ cách nhau $12\\,\\mathrm{cm}$ trong không khí đặt $q_{A}=q_{B}=3.10^{-7}\\,\\mathrm{C}$. $M$ nằm trên trung trực của $AB$, cách $AB$ $8\\,\\mathrm{cm}$. Cường độ điện trường tổng hợp do hai điện tích gây ra tại $M$ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường tổng hợp là tổng vectơ $\\vec{E}=\\vec{E}_{A}+\\vec{E}_{B}$; hai điện tích bằng nhau và $M$ nằm trên trung trực nên hai vectơ đối xứng qua trung trực.</p><p class=\"text-base leading-relaxed my-2\">$MA=MB=\\sqrt{6^{2}+8^{2}}=10\\,\\mathrm{cm}$, $E_{1}=\\dfrac{kq}{MA^{2}}=\\dfrac{9.10^{9}.3.10^{-7}}{0{,}1^{2}}=2{,}7.10^{5}\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">Hai thành phần song song $AB$ ngược chiều nhau nên triệt tiêu, hai thành phần vuông góc $AB$ cùng chiều: $E=2E_{1}\\cos\\beta=2.2{,}7.10^{5}.\\dfrac{8}{10}=4{,}32.10^{5}\\,\\mathrm{V/m}$, hướng vuông góc với $AB$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án B và D cho hướng song song $AB$, không đúng vì thành phần song song của hai vectơ đối xứng triệt tiêu. Phương án C và D có thừa hệ số $\\sqrt{3}$, không đúng vì $2E_{1}\\cos\\beta=2.2{,}7.10^{5}.0{,}8=4{,}32.10^{5}$ không chứa $\\sqrt{3}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm thành phần triệt tiêu với thành phần cộng lại: do đối xứng, thành phần song song $AB$ mới triệt tiêu.",
+    "C": "Đoán hệ số $\\sqrt{3}$ cho tổng hợp, không tính $\\cos\\beta=8/10$ từ tam giác vuông.",
+    "D": "Sai cả hai: nhân thêm hệ số $\\sqrt{3}$ vô cớ và nhầm thành phần triệt tiêu do đối xứng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13173,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{18\\sqrt{2}.10^{9}q}{a^{2}}$.",
+    "$\\dfrac{18.10^{9}q}{a^{2}}$.",
+    "$\\dfrac{9.10^{9}q}{a^{2}}$.",
+    "$\\dfrac{27.10^{9}q}{a^{2}}$."
+   ],
+   "question": "<p>Tại ba đỉnh của tam giác vuông cân $ABC$, $AB=BC=a$ đặt ba điện tích dương $q_{A}=q_{B}=q$, $q_{C}=2q$ trong chân không. Cường độ điện trường $\\vec{E}$ tại $H$ là chân đường cao hạ từ đỉnh góc vuông $A$ xuống cạnh huyền $BC$ bằng</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$BH=AH=\\dfrac{a\\sqrt{2}}{2}$; $E_{1}=E_{2}=\\dfrac{2kq}{a^{2}}$ (do $q_{A},q_{B}$), $E_{3}=\\dfrac{4kq}{a^{2}}$ (do $q_{C}=2q$). Vì $\\vec{E}_{2}\\uparrow\\downarrow\\vec{E}_{3}\\Rightarrow E_{23}=\\dfrac{2kq}{a^{2}}=E_{1}$, và $\\vec{E}_{23}\\perp\\vec{E}_{1}$ nên $E_{H}=\\sqrt{2}\\cdot\\dfrac{2kq}{a^{2}}=\\dfrac{18\\sqrt{2}.10^{9}q}{a^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ sót bước tổng hợp vuông góc: chỉ lấy $E_1$, quên cộng với $E_{23}$ theo $\\sqrt{2}$.",
+    "C": "Tính sai độ lớn từng cường độ, dùng khoảng cách hoặc điện tích không đúng trong $kq/r^2$.",
+    "D": "Cộng đại số các cường độ, bỏ qua chiều ngược nhau và quan hệ vuông góc giữa các vector."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13174,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "$1273\\,\\mathrm{kV/m}$.",
+    "$1444\\,\\mathrm{kV/m}$.",
+    "$1288\\,\\mathrm{kV/m}$.",
+    "$1285\\,\\mathrm{kV/m}$."
+   ],
+   "question": "<p>Tại hai điểm $A,B$ cách nhau $5\\,\\mathrm{cm}$ trong chân không có $q_{1}=+16.10^{-8}\\,\\mathrm{C}$, $q_{2}=-9.10^{-8}\\,\\mathrm{C}$. Độ lớn cường độ điện trường tổng hợp tại $C$ cách $A$, $B$ lần lượt $4\\,\\mathrm{cm}$ và $3\\,\\mathrm{cm}$ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$3^2+4^2=5^2$ nên tam giác $ABC$ vuông tại $C$, hai trường thành phần ($E_1$ dọc $CA$, $E_2$ dọc $CB$) vuông góc nhau.</p><p class=\"text-base leading-relaxed my-2\">$E_1=\\dfrac{k|q_1|}{0{,}04^2}=\\dfrac{9.10^9\\cdot16.10^{-8}}{0{,}04^2}=9.10^5\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E_2=\\dfrac{k|q_2|}{0{,}03^2}=\\dfrac{9.10^9\\cdot9.10^{-8}}{0{,}03^2}=9.10^5\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\sqrt{E_1^2+E_2^2}=9.10^5\\sqrt2\\approx1{,}273.10^6\\,V/m=1273\\,kV/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: hai trường vuông góc nên không cộng số học (cộng sẽ ra $1800\\,kV/m$); các giá trị $1444$, $1288$, $1285\\,kV/m$ đều khác $900\\sqrt2\\approx1273\\,kV/m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Tổng hợp sai hai vector vuông góc: không dùng đúng $E=\\sqrt{E_1^2+E_2^2}$.",
+    "C": "Làm tròn sớm các kết quả trung gian nên kết quả cuối lệch khỏi giá trị đúng.",
+    "D": "Làm tròn $E_1$, $E_2$ hoặc căn quá sớm, khiến kết quả cuối bị lệch nhẹ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13175,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 1,
+   "options": [
+    "$M$ nằm trên $AB$ giữa $q_{1}$, $q_{2}$, cách $q_{2}$ $8\\,\\mathrm{cm}$.",
+    "$M$ nằm trên $AB$ ngoài $q_{2}$, cách $q_{2}$ $40\\,\\mathrm{cm}$.",
+    "$M$ nằm trên $AB$ ngoài $q_{1}$, cách $q_{1}$ $40\\,\\mathrm{cm}$.",
+    "$M$ nằm trên $AB$, chính giữa $q_{1}$, $q_{2}$."
+   ],
+   "question": "<p>Hai điện tích điểm $q_{1}=-9\\,\\mu\\mathrm{C}$, $q_{2}=4\\,\\mu\\mathrm{C}$ nằm trên đường $AB$ cách nhau $20\\,\\mathrm{cm}$. Cường độ điện trường bằng không khi</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu thì điện trường triệt tiêu ở ngoài đoạn nối, về phía điện tích có độ lớn nhỏ hơn ($q_{2}$), vì chỉ ở đó hai vectơ ngược chiều và khoảng cách tới điện tích nhỏ hơn mới bù được độ lớn.</p><p class=\"text-base leading-relaxed my-2\">Gọi $r$ là khoảng cách từ $M$ tới $q_{2}$: $\\dfrac{k|q_{1}|}{(r+20)^{2}}=\\dfrac{k|q_{2}|}{r^{2}}$ nên $\\dfrac{9}{(r+20)^{2}}=\\dfrac{4}{r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{3}{r+20}=\\dfrac{2}{r}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r=40\\,\\mathrm{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A và D đặt $M$ trong đoạn nối, nhưng ở đó hai vectơ cùng chiều (hướng về $q_{1}$ âm và ra xa $q_{2}$ dương) nên không thể triệt tiêu. Phương án C đặt $M$ ngoài $q_{1}$, nhưng gần điện tích lớn hơn nên $E_{1}$ luôn trội hơn $E_{2}$; kiểm số: $\\dfrac{9}{40^{2}}\\neq \\dfrac{4}{60^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên rằng hai điện tích trái dấu thì trong đoạn $AB$ hai vector cùng chiều, không thể triệt tiêu.",
+    "C": "Nhầm phía: điểm triệt tiêu phải gần điện tích có độ lớn nhỏ hơn, không phải lớn hơn.",
+    "D": "Cho rằng điểm chính giữa là đối xứng, quên $|q_1|\\neq|q_2|$ và hai vector cùng chiều trong đoạn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13176,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "$538\\,\\mathrm{V/m}$.",
+    "$358\\,\\mathrm{V/m}$.",
+    "$53,8\\,\\mathrm{V/m}$.",
+    "$35,8\\,\\mathrm{V/m}$."
+   ],
+   "question": "<p>Tại ba đỉnh của một hình vuông cạnh $40\\,\\mathrm{cm}$, đặt ba điện tích điểm dương bằng nhau $q_{1}=q_{2}=q_{3}=5.10^{-9}\\,\\mathrm{C}$. Vector cường độ điện trường tại đỉnh thứ tư của hình vuông có độ lớn là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đặt $a=0{,}4\\,m$. Tại đỉnh thứ tư có hai đỉnh kề cách $a$ và một đỉnh đối diện cách $a\\sqrt2$; mọi điện tích dương nên mọi trường đều hướng ra xa điện tích.</p><p class=\"text-base leading-relaxed my-2\">$E_1=E_3=\\dfrac{kq}{a^2}=\\dfrac{9.10^9\\cdot5.10^{-9}}{0{,}4^2}=281{,}25\\,V/m$, vuông góc nhau nên $E_{13}=281{,}25\\sqrt2\\approx397{,}8\\,V/m$, nằm trên đường chéo.</p><p class=\"text-base leading-relaxed my-2\">$E_2=\\dfrac{kq}{2a^2}=140{,}625\\,V/m$, cũng nằm trên đường chéo, cùng chiều với $E_{13}$.</p><p class=\"text-base leading-relaxed my-2\">$E=E_{13}+E_2\\approx397{,}8+140{,}6\\approx538\\,V/m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: quên trường của đỉnh chéo chỉ ra $397{,}8\\,V/m$, cộng số học cả ba trường ra $703\\,V/m$; các giá trị $358$, $53{,}8$ và $35{,}8\\,V/m$ không ứng với cách tính nào đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Cộng sai các vector: bỏ sót hoặc tính nhầm một thành phần $E$ khi tổng hợp ba điện trường tại đỉnh thứ tư.",
+    "C": "Sai bậc lũy thừa khi tính $E=kq/r^2$, kết quả lệch đúng một chục lần.",
+    "D": "Cộng sai vector và sai bậc lũy thừa 10: kết quả nhỏ hơn thực tế khoảng mười lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13177,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 1,
+   "options": [
+    "$18\\,\\mathrm{cm}$.",
+    "$9\\,\\mathrm{cm}$.",
+    "$27\\,\\mathrm{cm}$.",
+    "$4,5\\,\\mathrm{cm}$."
+   ],
+   "question": "<p>Hai điện tích điểm $q_{1}=4q$ và $q_{2}=-q$ đặt tại $A,B$ cách nhau $9\\,\\mathrm{cm}$ trong chân không. Điểm $M$ có cường độ điện trường tổng hợp bằng $0$ cách $B$ một khoảng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu nên điểm có trường tổng hợp bằng $0$ nằm ngoài đoạn $AB$, phía điện tích có độ lớn nhỏ hơn ($q_2$, gần $B$), vì chỉ khi đó hai trường mới ngược chiều và cân bằng được độ lớn.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{k\\cdot4q}{r_1^2}=\\dfrac{kq}{r_2^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r_1=2r_2$ và $r_1-r_2=AB=9\\,cm$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r_2=MB=9\\,cm$ (còn $MA=18\\,cm$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $18\\,cm$ là khoảng cách $MA$, trong khi đề hỏi $MB$; $4{,}5\\,cm$ là trung điểm $AB$, tại đó hai trường cùng chiều và $E_1=4E_2$ nên không triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm khoảng cách $MA$ với $MB$: $18\\,\\mathrm{cm}$ là khoảng cách tới $q_1$, đề hỏi tới $q_2$.",
+    "C": "Lập sai quan hệ khoảng cách giữa $MA$, $MB$ và $AB$, nên ra giá trị quá lớn.",
+    "D": "Coi $M$ chính giữa $AB$, quên điện tích khác độ lớn và hai vector cùng chiều trong đoạn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13178,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 3,
+   "options": [
+    "ngoài đoạn $AB$, gần $B$ hơn, cách $B$ là $64,64\\,\\mathrm{cm}$.",
+    "ngoài đoạn $AB$, gần $A$ hơn, cách $A$ là $45,65\\,\\mathrm{cm}$.",
+    "trong đoạn $AB$, gần $B$ hơn, cách $B$ là $64,64\\,\\mathrm{cm}$.",
+    "ngoài đoạn $AB$, gần $A$ hơn, cách $A$ là $64,64\\,\\mathrm{cm}$."
+   ],
+   "question": "<p>Hai điện tích điểm $q_{1}=+3.10^{-8}\\,\\mathrm{C}$ và $q_{2}=-4.10^{-8}\\,\\mathrm{C}$ đặt tại $A,B$ cách nhau $10\\,\\mathrm{cm}$ trong chân không. Các điểm mà tại đó cường độ điện trường bằng không nằm</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu nên điểm có điện trường bằng không nằm ngoài đoạn $AB$, về phía điện tích có độ lớn nhỏ hơn là $q_{1}$ (phía $A$).</p><p class=\"text-base leading-relaxed my-2\">Gọi $x=AM$: $\\dfrac{3}{x^{2}}=\\dfrac{4}{(x+10)^{2}}$ nên $\\sqrt{3}(x+10)=2x$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\dfrac{10\\sqrt{3}}{2-\\sqrt{3}}\\approx 64{,}64\\,\\mathrm{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án C đặt điểm trong đoạn $AB$, nơi hai vectơ cùng chiều nên không triệt tiêu. Phương án A đặt điểm gần $B$ (phía điện tích lớn hơn); kiểm số với $BM=64{,}64$ thì $AM=74{,}64$ và $\\dfrac{3}{74{,}64^{2}}\\neq \\dfrac{4}{64{,}64^{2}}$. Phương án B không đúng vì $\\dfrac{3}{45{,}65^{2}}\\neq \\dfrac{4}{55{,}65^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm phía: điểm triệt tiêu nằm gần điện tích có độ lớn nhỏ hơn, không phải lớn hơn.",
+    "B": "Lập hoặc giải sai phương trình $E_1=E_2$ với $AM$ và $AM+10$, kết quả lệch.",
+    "C": "Quên rằng hai điện tích trái dấu thì trong đoạn $AB$ hai vector cùng chiều, không triệt tiêu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13179,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "nằm trong đoạn thẳng $AB$ với $MA=\\dfrac{a}{4}$.",
+    "nằm trong đoạn thẳng $AB$ với $MA=\\dfrac{a}{2}$.",
+    "nằm ngoài đoạn thẳng $AB$ với $MA=\\dfrac{a}{4}$.",
+    "nằm ngoài đoạn thẳng $AB$ với $MA=\\dfrac{a}{2}$."
+   ],
+   "question": "<p>Hai điện tích $q_{2}=9q_{1}$ đặt cố định tại $A,B$ trong không khí với $AB=a$. Tại $M$ có cường độ điện trường tổng hợp bằng $0$. Điểm $M$</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích cùng dấu thì điện trường triệt tiêu trong đoạn nối (hai vectơ ngược chiều); ngoài đoạn nối hai vectơ cùng chiều nên không thể bằng không.</p><p class=\"text-base leading-relaxed my-2\">Đặt $MA=r_{1}$, $MB=r_{2}$: $\\dfrac{kq_{1}}{r_{1}^{2}}=\\dfrac{9kq_{1}}{r_{2}^{2}}$ nên $\\dfrac{r_{1}}{r_{2}}=\\dfrac{1}{3}$ và $r_{1}+r_{2}=a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow MA=\\dfrac{a}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án B chọn trung điểm, nhưng tại đó $E_{2}=9E_{1}$ nên không triệt tiêu. Phương án C và D đặt $M$ ngoài đoạn $AB$, nơi hai vectơ của hai điện tích cùng dấu cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Cho $M$ là trung điểm, bỏ qua việc $q_2=9q_1$ nên hai khoảng cách phải khác nhau.",
+    "C": "Bỏ qua điều kiện cùng dấu: hai điện trường chỉ ngược chiều khi $M$ nằm giữa hai điện tích.",
+    "D": "Nhầm vị trí ngoài đoạn $AB$ và coi $M$ cách đều hai điện tích, không xét tỉ lệ $r_1/r_2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13180,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": 0,
+   "options": [
+    "$-2\\sqrt{2}q$.",
+    "$2\\sqrt{2}q$.",
+    "$2q$.",
+    "$-2q$."
+   ],
+   "question": "<p>Tại đỉnh $A$ và $C$ của hình vuông $ABCD$ đặt các điện tích $q_{1}=q_{3}=q$. Để cường độ điện trường tại $D$ bằng $0$, ta phải đặt ở $B$ một điện tích có độ lớn bằng</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$D$ kề $A$ và $C$, hai điện tích cùng $q$ cách $D$ cùng khoảng $a$ nên $E_1=E_3=\\dfrac{kq}{a^2}$ và vuông góc nhau; hợp của chúng nằm trên đường chéo $BD$ với độ lớn $\\dfrac{\\sqrt2kq}{a^2}$ (hướng từ $B$ tới $D$ nếu $q\\gt0$).</p><p class=\"text-base leading-relaxed my-2\">Để $\\vec E_D=\\vec0$ cần trường của $q_2$ đặt ở $B$ ngược chiều (hướng về $B$, nên $q_2\\lt0$) và cùng độ lớn: $\\dfrac{k|q_2|}{(a\\sqrt2)^2}=\\dfrac{\\sqrt2kq}{a^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |q_2|=2\\sqrt2\\,q$, tức $q_2=-2\\sqrt2\\,q$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $+2\\sqrt2\\,q$ đúng độ lớn nhưng dương thì trường cùng chiều, cộng thêm chứ không triệt tiêu; $-2q$ có trường $\\dfrac{k\\cdot2q}{2a^2}=\\dfrac{kq}{a^2}$, nhỏ hơn $\\dfrac{\\sqrt2kq}{a^2}$ cần có; $+2q$ vừa thiếu độ lớn vừa sai dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm dấu: để triệt tiêu $\\vec{E}_{13}$ thì $q_2$ phải trái dấu với $q$.",
+    "C": "Lẫn khoảng cách: dùng $a$ thay vì đường chéo $a\\sqrt{2}$ và bỏ sót dấu âm.",
+    "D": "Quên khoảng cách $B$ đến $D$ là đường chéo $a\\sqrt{2}$, nên dùng $r=a$ thay vì $r^2=2a^2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13192,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Hai điện tích $q_{1}=5.10^{-9}\\,\\mathrm{C}$, $q_{2}=-5.10^{-9}\\,\\mathrm{C}$ đặt tại $A,B$ cách nhau $10\\,\\mathrm{cm}$ trong chân không. $M$ là một điểm nằm trên đường thẳng nối hai điện tích, cách $A$ $5\\,\\mathrm{cm}$, cách $B$ $15\\,\\mathrm{cm}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đặt nguyên hệ điện tích với khoảng cách đó trong môi trường dầu thì độ lớn cường độ điện trường tại $M$ sẽ nhỏ hơn so với khi đặt trong chân không.",
+     "answer": true
+    },
+    {
+     "text": "Vector cường độ điện trường tổng hợp tại $M$ có chiều hướng ra xa $B$, cùng chiều với vector cường độ điện trường do $q_{1}$ gây ra.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường do $q_{1}, q_{2}$ gây ra tại $M$ có độ lớn lần lượt là $1800\\,\\mathrm{V/m}$ và $2000\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn cường độ điện trường tổng hợp tại $M$ là $16000\\,\\mathrm{V/m}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điểm $M$ nằm ngoài đoạn $AB$, về phía $A$: $MA=5\\,\\mathrm{cm}$, $MB=15\\,\\mathrm{cm}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $E=\\dfrac{k|q|}{\\varepsilon r^{2}}$, dầu có $\\varepsilon\\gt 1$ nên $E$ nhỏ hơn so với chân không.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E_{1}=\\dfrac{k|q_{1}|}{MA^{2}}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}05^{2}}=18000\\,\\mathrm{V/m}$ hướng ra xa $A$ (cũng là ra xa $B$); $E_{2}=2000\\,\\mathrm{V/m}$ hướng về $B$, ngược chiều $\\vec{E}_{1}$. Vì $E_{1}\\gt E_{2}$ nên $\\vec{E}$ tổng hợp cùng chiều $\\vec{E}_{1}$, hướng ra xa $B$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E_{1}=18000\\,\\mathrm{V/m}$ và $E_{2}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}15^{2}}=2000\\,\\mathrm{V/m}$ chứ không phải $1800\\,\\mathrm{V/m}$ và $2000\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Hai vectơ ngược chiều nên $E=E_{1}-E_{2}=18000-2000=16000\\,\\mathrm{V/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13193,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Trong chân không có $q_{1}=16q_{2}=12.10^{-9}\\,\\mathrm{C}$ đặt lần lượt tại $A$ và $B$ cách nhau $24\\,\\mathrm{cm}$. Gọi $M$ là trung điểm của $AB$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ gây ra tại điểm $M$ và điểm $B$ ngược hướng nhau.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ và do $q_{2}$ gây ra tại điểm $M$ ngược hướng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $M$ có độ lớn bằng $7031,25\\,\\mathrm{V/m}$.",
+     "answer": true
+    },
+    {
+     "text": "Gọi $N$ là điểm mà tại đó cường độ điện trường tổng hợp bằng $0$, thì $NA=19,2\\,\\mathrm{cm}$, $NB=4,8\\,\\mathrm{cm}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Có $q_{1}=12.10^{-9}\\,\\mathrm{C}$ tại $A$, $q_{2}=\\dfrac{q_{1}}{16}=0{,}75.10^{-9}\\,\\mathrm{C}$ tại $B$, cùng dấu dương; $MA=MB=12\\,\\mathrm{cm}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $M$ và $B$ nằm cùng một phía so với $A$, nên $\\vec{E}_{1}$ tại $M$ và tại $B$ cùng hướng (đều hướng ra xa $A$), không phải ngược hướng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hai điện tích cùng dấu, $M$ nằm giữa $AB$ nên $\\vec{E}_{1}$ (ra xa $A$) và $\\vec{E}_{2}$ (ra xa $B$) ngược hướng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $E_{1}=\\dfrac{9.10^{9}.12.10^{-9}}{0{,}12^{2}}=7500\\,\\mathrm{V/m}$, $E_{2}=\\dfrac{9.10^{9}.0{,}75.10^{-9}}{0{,}12^{2}}=468{,}75\\,\\mathrm{V/m}$; $E_{M}=E_{1}-E_{2}=7031{,}25\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại $N$: $E_{1}=E_{2}$ nên $\\dfrac{|q_{1}|}{NA^{2}}=\\dfrac{|q_{2}|}{NB^{2}}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{NA}{NB}=\\sqrt{16}=4$. Cùng dấu nên $N$ nằm trong đoạn $AB$: $NA+NB=24\\,\\mathrm{cm}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow NA=19{,}2\\,\\mathrm{cm}$, $NB=4{,}8\\,\\mathrm{cm}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13194,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Tại ba đỉnh của một hình vuông cạnh $40\\,\\mathrm{cm}$, đặt ba điện tích điểm dương bằng nhau $q_{1}=q_{2}=q_{3}=5.10^{-9}\\,\\mathrm{C}$ (tại các đỉnh $A,B,C$; $D$ là đỉnh còn lại).</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cường độ điện trường do $q_{1}$ và $q_{3}$ gây ra tại $D$ có độ lớn bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ và $q_{3}$ gây ra tại điểm $D$ ngược hướng với vector cường độ điện trường do $q_{2}$ gây ra tại $D$.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường do $q_{2}$ gây ra tại $D$ có độ lớn là $104\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $D$ có độ lớn là $538\\,\\mathrm{V/m}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cạnh $a=0{,}4\\,\\mathrm{m}$; $D$ kề với $A$ và $C$, đối diện $B$ qua đường chéo $BD$ dài $a\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $q_{1}$ và $q_{3}$ cùng độ lớn, cùng cách $D$ một khoảng $a$ nên $E_{1}=E_{3}=\\dfrac{kq}{a^{2}}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}4^{2}}=281{,}25\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\vec{E}_{1}\\perp\\vec{E}_{3}$, tổng của chúng hướng dọc đường chéo $BD$, ra xa $B$; $\\vec{E}_{2}$ cũng hướng ra xa $B$. Vậy hai vectơ này cùng hướng chứ không ngược hướng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E_{2}=\\dfrac{kq}{(a\\sqrt{2})^{2}}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}32}=140{,}6\\,\\mathrm{V/m}$ chứ không phải $104\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_{13}=281{,}25\\sqrt{2}\\approx 397{,}7\\,\\mathrm{V/m}$, cùng hướng $\\vec{E}_{2}$ nên $E_{D}=397{,}7+140{,}6\\approx 538\\,\\mathrm{V/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13195,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Hai điện tích điểm nằm dọc trục $Ox$: $q_{1}=-9.10^{-6}\\,\\mathrm{C}$ đặt tại gốc $O$, $q_{2}=4.10^{-6}\\,\\mathrm{C}$ đặt tại $A$ cách $O$ $20\\,\\mathrm{cm}$. Gọi $M$ là một điểm nằm trên đường thẳng nối hai điện tích.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu $M$ là trung điểm $OA$ thì vector cường độ điện trường do $q_{1}$ và $q_{2}$ gây ra tại $M$ cùng hướng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $M$ là trung điểm của $OA$ có độ lớn là $1,7.10^{6}\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Để cường độ điện trường tại $M$ triệt tiêu thì $M$ phải nằm ngoài $OA$ và nằm gần về phía $q_{2}$ (tại $A$).",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường tại $M$ triệt tiêu với khoảng cách $OM$ bằng $60\\,\\mathrm{cm}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $q_{1}\\lt 0$ tại $O$ nên $\\vec{E}_{1}$ tại $M$ hướng về $O$; $q_{2}\\gt 0$ tại $A$ nên $\\vec{E}_{2}$ tại $M$ hướng ra xa $A$, tức cũng về phía $O$. Hai vectơ cùng hướng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $OM=AM=0{,}1\\,\\mathrm{m}$: $E_{1}=\\dfrac{9.10^{9}.9.10^{-6}}{0{,}1^{2}}=8{,}1.10^{6}\\,\\mathrm{V/m}$, $E_{2}=\\dfrac{9.10^{9}.4.10^{-6}}{0{,}1^{2}}=3{,}6.10^{6}\\,\\mathrm{V/m}$; cùng hướng nên $E=11{,}7.10^{6}\\,\\mathrm{V/m}$ chứ không phải $1{,}7.10^{6}\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hai điện tích trái dấu nên điểm có $E=0$ nằm ngoài đoạn $OA$, về phía điện tích có độ lớn nhỏ hơn là $q_{2}$ (tại $A$).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_{1}=E_{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{OM}{AM}=\\sqrt{\\dfrac{9}{4}}=1{,}5$, với $OM=AM+20$ ($\\mathrm{cm}$)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow AM=40\\,\\mathrm{cm}$, $OM=60\\,\\mathrm{cm}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13196,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>$q_{1}=5.10^{-16}\\,\\mathrm{C}$, $q_{2}=-5.10^{-16}\\,\\mathrm{C}$ đặt tại hai đỉnh $A,B$ của tam giác đều $MAB$ cạnh $8\\,\\mathrm{cm}$ trong không khí.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cường độ điện trường do $q_{1}$ gây ra tại $M$ có độ lớn bằng $7,03.10^{-4}\\,\\mathrm{V/m}$.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường do $q_{2}$ gây ra tại $M$ bằng $5,03.10^{-4}\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ và $q_{2}$ gây ra tại $M$ cùng hướng với nhau.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $M$ có độ lớn $7,03.10^{-4}\\,\\mathrm{V/m}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tam giác $MAB$ đều cạnh $8\\,\\mathrm{cm}$ nên $MA=MB=0{,}08\\,\\mathrm{m}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $E_{1}=\\dfrac{k|q_{1}|}{MA^{2}}=\\dfrac{9.10^{9}.5.10^{-16}}{0{,}08^{2}}\\approx 7{,}03.10^{-4}\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $|q_{2}|=|q_{1}|$ và $MB=MA$ nên $E_{2}=E_{1}\\approx 7{,}03.10^{-4}\\,\\mathrm{V/m}$ chứ không phải $5{,}03.10^{-4}\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\vec{E}_{1}$ hướng ra xa $A$, $\\vec{E}_{2}$ hướng về $B$; góc giữa chúng là $120^{\\circ}$ nên không cùng hướng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_{M}=2E_{1}\\cos 60^{\\circ}=E_{1}\\approx 7{,}03.10^{-4}\\,\\mathrm{V/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13197,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Ba điện tích dương $q_{1}=q_{2}=q_{3}=q=5.10^{-9}\\,\\mathrm{C}$ đặt tại $3$ đỉnh liên tiếp $A,B,C$ của hình vuông cạnh $30\\,\\mathrm{cm}$ trong chân không; $D$ là đỉnh còn lại.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cường độ điện trường do $q_{2}$ (tại $B$) gây ra tại $D$ có độ lớn bằng $2500\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường do $q_{1}$ và $q_{3}$ gây ra tại $D$ bằng nhau và bằng $500\\sqrt{2}\\,\\mathrm{V/m}$.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{2}$ và tổng hợp của $q_{1},q_{3}$ gây ra tại $D$ cùng hướng với nhau.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $D$ có độ lớn là $957\\,\\mathrm{V/m}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cạnh $a=0{,}3\\,\\mathrm{m}$; $D$ kề $A$ và $C$, đối diện $B$ nên $BD=a\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $E_{B}=\\dfrac{kq}{(a\\sqrt{2})^{2}}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}18}=250\\,\\mathrm{V/m}$ chứ không phải $2500\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_{A}=E_{C}=\\dfrac{kq}{a^{2}}=\\dfrac{45}{0{,}09}=500\\,\\mathrm{V/m}$. Giá trị $500\\sqrt{2}\\,\\mathrm{V/m}$ là độ lớn tổng hợp của hai vectơ này chứ không phải từng vectơ.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\vec{E}_{A}\\perp\\vec{E}_{C}$, tổng của chúng hướng dọc $BD$ ra xa $B$, cùng hướng $\\vec{E}_{B}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_{AC}=500\\sqrt{2}\\approx 707\\,\\mathrm{V/m}$ cùng hướng $\\vec{E}_{B}$ nên $E_{D}=250+707\\approx 957\\,\\mathrm{V/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13198,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Tại ba đỉnh của tam giác vuông cân $ABC$, $AB=AC=a$, đặt ba điện tích dương $q_{A}=q_{B}=q$, $q_{C}=2q$ trong chân không. Gọi $H$ là chân đường cao hạ từ đỉnh góc vuông $A$ xuống cạnh huyền $BC$.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Cường độ điện trường do $q_{A}$ gây ra tại $H$ bằng cường độ điện trường do $q_{B}$ gây ra tại $H$.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường do $q_{A}$ gây ra tại $H$ bằng hai lần cường độ điện trường do $q_{C}$ gây ra tại $H$.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{B}$ và $q_{C}$ gây ra tại $H$ cùng hướng với nhau.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường tổng hợp tại $H$ có độ lớn bằng $2\\sqrt{2}E_{1}$ (với $E_{1}$ là cường độ điện trường do $q_{A}$ gây ra tại $H$).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$H$ là trung điểm $BC$ nên $HA=HB=HC=\\dfrac{a\\sqrt{2}}{2}$, $r^{2}=\\dfrac{a^{2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $q_{A}=q_{B}=q$ cùng cách $H$ một khoảng nên $E_{A}=E_{B}=\\dfrac{kq}{a^{2}/2}=\\dfrac{2kq}{a^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_{C}=\\dfrac{k.2q}{a^{2}/2}=\\dfrac{4kq}{a^{2}}=2E_{A}$, nghĩa là $E_{C}$ gấp đôi $E_{A}$ chứ $E_{A}$ không gấp đôi $E_{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H$ nằm giữa $B$ và $C$, hai điện tích đều dương nên $\\vec{E}_{B}$ hướng về $C$ còn $\\vec{E}_{C}$ hướng về $B$, ngược hướng nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E_{BC}=E_{C}-E_{B}=\\dfrac{2kq}{a^{2}}=E_{1}$ dọc $BC$, vuông góc $\\vec{E}_{A}$ (dọc $AH$) nên $E_{H}=\\sqrt{E_{1}^{2}+E_{1}^{2}}=\\sqrt{2}E_{1}$ chứ không phải $2\\sqrt{2}E_{1}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13199,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "question": "<p>Tại đỉnh $A$ và $C$ của hình vuông $ABCD$ cạnh $a$ đặt các điện tích $q_{1}=q_{3}=+q$. Cường độ điện trường tại $D$ bằng $0$.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Cường độ điện trường do $q_{1}$ gây ra tại $D$ và $q_{3}$ gây ra tại $D$ bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ và $q_{3}$ gây ra tại $D$ cùng hướng với nhau.",
+     "answer": false
+    },
+    {
+     "text": "Vector cường độ điện trường do $q_{1}$ và $q_{3}$ gây ra tại $D$ vuông góc với nhau.",
+     "answer": true
+    },
+    {
+     "text": "Để cường độ điện trường tại $D$ bằng $0$ thì điện tích tại $B$ có giá trị là $q_{2}=2\\sqrt{2}q$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$D$ cách $A$ và $C$ cùng một khoảng $a$, và $DA\\perp DC$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $E_{1}=E_{3}=\\dfrac{kq}{a^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\vec{E}_{1}$ hướng dọc $AD$ còn $\\vec{E}_{3}$ hướng dọc $CD$, hai phương vuông góc nên không cùng hướng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Như ý b), hai vectơ vuông góc nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E_{13}=\\sqrt{2}\\dfrac{kq}{a^{2}}$ hướng ra xa $B$. Để $E_{D}=0$ thì $\\vec{E}_{2}$ phải hướng về $B$, tức $q_{2}\\lt 0$, và $\\dfrac{k|q_{2}|}{(a\\sqrt{2})^{2}}=\\dfrac{\\sqrt{2}kq}{a^{2}}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow q_{2}=-2\\sqrt{2}q$ chứ không phải $+2\\sqrt{2}q$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13201,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": "36",
+   "question": "<p>Hai điện tích $q_{1}=5.10^{-9}\\,\\mathrm{C}$, $q_{2}=-5.10^{-9}\\,\\mathrm{C}$ đặt tại hai điểm cách nhau $10\\,\\mathrm{cm}$ trong chân không. Độ lớn cường độ điện trường tại điểm nằm trên đường thẳng đi qua hai điện tích và cách đều hai điện tích là bao nhiêu $\\mathrm{kV/m}$? (ghi số)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí chồng chất: $\\vec{E}=\\vec{E}_{1}+\\vec{E}_{2}$, với $E=k\\dfrac{|q|}{r^{2}}$. Điểm cần tìm là trung điểm, cách mỗi điện tích $r=5\\,\\mathrm{cm}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{1}=E_{2}=\\dfrac{9.10^{9}.5.10^{-9}}{0{,}05^{2}}=18000\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu, điểm nằm giữa nên $\\vec{E}_{1}$ và $\\vec{E}_{2}$ cùng hướng: $E=E_{1}+E_{2}=36000\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $36\\,\\mathrm{kV/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13202,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": "0,45",
+   "question": "<p>Hai điện tích $q_{1}=-10^{-6}\\,\\mathrm{C}$, $q_{2}=10^{-6}\\,\\mathrm{C}$ đặt tại $A,B$ cách nhau $40\\,\\mathrm{cm}$ trong không khí. Độ lớn cường độ điện trường tổng hợp tại trung điểm $M$ của $AB$ là bao nhiêu $\\mathrm{MV/m}$? (ghi số, dùng dấu phẩy nếu cần)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí chồng chất: $\\vec{E}=\\vec{E}_{1}+\\vec{E}_{2}$, với $E=k\\dfrac{|q|}{r^{2}}$; $M$ cách mỗi điện tích $r=0{,}2\\,\\mathrm{m}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{1}=E_{2}=\\dfrac{9.10^{9}.10^{-6}}{0{,}2^{2}}=2{,}25.10^{5}\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Hai điện tích trái dấu, $M$ nằm giữa nên hai vectơ cùng hướng: $E_{M}=E_{1}+E_{2}=4{,}5.10^{5}\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}45\\,\\mathrm{MV/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13203,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": "0,2",
+   "question": "<p>Hai điện tích điểm $q_{1}=-10^{-6}\\,\\mathrm{C}$, $q_{2}=10^{-6}\\,\\mathrm{C}$ đặt tại $A,B$ cách nhau $40\\,\\mathrm{cm}$ trong chân không. Cường độ điện trường tổng hợp tại điểm $N$ cách $A$ $20\\,\\mathrm{cm}$ và cách $B$ $60\\,\\mathrm{cm}$ có độ lớn là bao nhiêu $\\mathrm{MV/m}$? (ghi số, dùng dấu phẩy nếu cần)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí chồng chất: $\\vec{E}=\\vec{E}_{1}+\\vec{E}_{2}$, với $E=k\\dfrac{|q|}{r^{2}}$. Điểm $N$ nằm trên đường thẳng $AB$, ngoài đoạn $AB$, về phía $A$ ($NA=0{,}2\\,\\mathrm{m}$, $NB=0{,}6\\,\\mathrm{m}$).</p><p class=\"text-base leading-relaxed my-2\">$E_{1}=\\dfrac{9.10^{9}.10^{-6}}{0{,}2^{2}}=2{,}25.10^{5}\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">$E_{2}=\\dfrac{9.10^{9}.10^{-6}}{0{,}6^{2}}=2{,}5.10^{4}\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">$q_{1}\\lt 0$ nên $\\vec{E}_{1}$ hướng về $A$ (về phía $B$); $q_{2}\\gt 0$ nên $\\vec{E}_{2}$ hướng ra xa $B$. Hai vectơ ngược hướng: $E_{N}=E_{1}-E_{2}=2.10^{5}\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2\\,\\mathrm{MV/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13204,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": "5000",
+   "question": "<p>Tại một điểm có $2$ cường độ điện trường thành phần vuông góc với nhau, độ lớn $3000\\,\\mathrm{V/m}$ và $4000\\,\\mathrm{V/m}$. Độ lớn cường độ điện trường tổng hợp là bao nhiêu $\\mathrm{V/m}$? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vectơ vuông góc nên độ lớn tổng hợp tính theo định lí Pythagoras: $E=\\sqrt{E_{1}^{2}+E_{2}^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\sqrt{3000^{2}+4000^{2}}=\\sqrt{25\\,000\\,000}=5000\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5000\\,\\mathrm{V/m}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13205,
+  "chu_de": "Nguyên lí chồng chất điện trường",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên lí chồng chất điện trường",
+   "answer": "2",
+   "question": "<p>Hai điện tích điểm $q_{1}=2.10^{-2}\\,\\mu\\mathrm{C}$ và $q_{2}=-2.10^{-2}\\,\\mu\\mathrm{C}$ đặt tại $A,B$ cách nhau $a=30\\,\\mathrm{cm}$ trong không khí. Cường độ điện trường tại điểm $M$ cách đều $A$ và $B$ một khoảng bằng $a$ có độ lớn là bao nhiêu $\\mathrm{kV/m}$? (ghi số)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí chồng chất: $\\vec{E}=\\vec{E}_{1}+\\vec{E}_{2}$, với $E=k\\dfrac{|q|}{r^{2}}$. Tam giác $ABM$ đều cạnh $a$ nên góc giữa $\\vec{E}_{1}$ và $\\vec{E}_{2}$ là $120^{\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">$|q|=2.10^{-2}\\,\\mu\\mathrm{C}=2.10^{-8}\\,\\mathrm{C}$; $E_{1}=E_{2}=\\dfrac{9.10^{9}.2.10^{-8}}{0{,}3^{2}}=2000\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">$E=2E_{1}\\cos 60^{\\circ}=E_{1}=2000\\,\\mathrm{V/m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2\\,\\mathrm{kV/m}$.</p>",
+   "difficultySource": null
+  }
+ }
+]
