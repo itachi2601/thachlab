@@ -1,0 +1,548 @@
+[
+ {
+  "id": 13843,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Hiệu điện thế nạp của tụ A, B nằm rải trong từng ý khiến ý c phải dựa vào ý a, b; gom dữ kiện lên phần dẫn, sửa 'lũy được', đơn vị dính số.",
+  "moi": {
+   "question": "<p>Tụ điện A và tụ điện B đều có điện dung $5000\\ \\mu$F. Tụ A được mắc vào hai cực của nguồn điện không đổi có hiệu điện thế $3$ V; tụ B được mắc vào hai cực của nguồn điện không đổi có hiệu điện thế $230$ V.</p>",
+   "statements": [
+    {
+     "text": "Năng lượng tích trữ của tụ A là $0{,}0225$ J.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng tích trữ của tụ B là $13{,}225$ J.",
+     "answer": false
+    },
+    {
+     "text": "Năng lượng tích trữ của tụ A nhiều hơn của tụ B.",
+     "answer": false
+    },
+    {
+     "text": "Nếu hiệu điện thế giữa hai bản tụ tăng gấp đôi thì năng lượng tích trữ trong tụ tăng gấp $4$ lần.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 13844,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Ý vận dụng khó nhất (đổi d thì W_max đổi) đứng thứ hai, trước ý tính E_max mà nó cần; xếp lại nhận biết → vận dụng, sửa '1mm', '1,5.10^5'.",
+  "moi": {
+   "question": "<p>Một tụ điện phẳng có điện dung $4\\ \\mu$F, khoảng cách giữa hai bản tụ là $1$ mm. Năng lượng điện trường dự trữ trong tụ điện có giá trị lớn nhất là $0{,}045$ J.</p>",
+   "statements": [
+    {
+     "text": "Khi khoảng cách giữa hai bản tụ tăng, điện dung của tụ cũng tăng.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu điện thế tối đa giữa hai bản tụ điện là $150$ V.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường lớn nhất mà điện môi giữa hai bản tụ còn chịu được là $1{,}5\\cdot10^{5}$ V/m.",
+     "answer": true
+    },
+    {
+     "text": "Nếu khoảng cách giữa hai bản tụ tăng gấp đôi, năng lượng tối đa dự trữ trong tụ vẫn giữ nguyên.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Điện dung tụ phẳng $C=\\dfrac{\\varepsilon S}{4\\pi kd}$ tỉ lệ nghịch với $d$ nên khoảng cách tăng thì điện dung giảm chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $W_{max}=\\dfrac12CU_{max}^2$ nên $U_{max}=\\sqrt{\\dfrac{2W_{max}}{C}}=\\sqrt{\\dfrac{2\\cdot0{,}045}{4\\cdot10^{-6}}}=150$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $E_{max}=\\dfrac{U_{max}}{d}=\\dfrac{150}{10^{-3}}=1{,}5\\cdot10^{5}$ V/m.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E_{max}$ do điện môi quyết định nên khi $d$ gấp đôi thì $U_{max}=E_{max}d$ tăng gấp đôi, còn $C$ giảm một nửa; $W_{max}=\\dfrac12CU_{max}^2=\\dfrac12\\cdot\\dfrac C2\\cdot(2U_{max})^2$ tăng gấp đôi chứ không giữ nguyên.</p>"
+  }
+ },
+ {
+  "id": 13853,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết kiểu 'hai chữ số thập phân sau dấu phẩy', đơn vị 'Joule', số dính đơn vị; đổi sang cách ghi của đề Bộ.",
+  "moi": {
+   "question": "<p>Một đèn flash máy ảnh dùng tụ điện có điện dung $C=4700\\ \\mu$F, được sạc bằng pin $12$ V. Sau đó, tụ điện được ngắt khỏi pin và phóng điện qua đèn đến khi hiệu điện thế giữa hai bản tụ còn $9{,}0$ V. Năng lượng tụ điện đã chuyển qua đèn là bao nhiêu jun (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 13854,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu làm tròn ghi '(ghi số, 2 chữ số thập phân)', số mũ dạng '6,00.10^2J' dính đơn vị; chuẩn hoá cách ghi.",
+  "moi": {
+   "question": "<p>Một máy kích thích tim được sạc đầy chứa $1{,}20$ kJ năng lượng trong tụ điện của máy. Khi máy phóng điện qua một bệnh nhân, năng lượng điện $6{,}00\\cdot10^{2}$ J được truyền đi trong $2{,}50$ ms. Công suất trung bình cung cấp cho bệnh nhân là bao nhiêu MW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 13855,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị dính số ('10V', '10mJ') và ghi 'Volt'; đổi sang 'vôn', tách đơn vị.",
+  "moi": {
+   "question": "<p>Một tụ điện được tích điện bằng hiệu điện thế $10$ V thì năng lượng của tụ là $10$ mJ. Muốn năng lượng của tụ là $22{,}5$ mJ thì phải đặt vào hai bản tụ một hiệu điện thế bằng bao nhiêu vôn?</p>"
+  }
+ },
+ {
+  "id": 455841,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "3 đúng 1 sai; ý c (U'=U/2=24 V) lộ đáp án ý a (240 V), ý b về 'phụ thuộc hiệu điện thế nạp' mơ hồ; viết lại 4 ý quanh bảo toàn điện tích và hao hụt năng lượng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tổng điện tích của hai tụ sau khi ghép lớn hơn điện tích ban đầu của tụ thứ nhất.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi ghép, điện tích ban đầu của tụ thứ nhất được chia đều cho hai tụ.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế giữa hai bản mỗi tụ sau khi ghép là $24$ V.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng của bộ hai tụ sau khi ghép bằng năng lượng ban đầu của tụ thứ nhất.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi điện dung mỗi tụ là $C$; điện tích ban đầu của tụ thứ nhất $Q_0=CU=48C$. Sau khi ngắt khỏi nguồn, hệ hai tụ cô lập nên tổng điện tích được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Hệ hai tụ cô lập nên tổng điện tích sau khi ghép bằng $Q_0$ chứ không lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ghép song song nên hai tụ có cùng hiệu điện thế; hai tụ giống nhau (cùng $C$) nên điện tích $Q=CU'$ như nhau, mỗi tụ nhận $\\dfrac{Q_0}{2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $U'=\\dfrac{Q_0}{2C}=\\dfrac{48C}{2C}=24$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W_0=\\dfrac12CU^2=\\dfrac12C\\cdot48^2=1152C$ còn $W'=\\dfrac12\\cdot2C\\cdot24^2=576C$: năng lượng giảm một nửa chứ không bằng năng lượng ban đầu (phần mất đi toả nhiệt trên dây nối).</p>",
+   "distractorNotes": {
+    "0": "Hệ cô lập: tổng điện tích bảo toàn, chỉ phân bố lại giữa hai tụ.",
+    "3": "Điện tích bảo toàn nhưng năng lượng thì không: một nửa năng lượng toả nhiệt trên dây nối."
+   }
+  }
+ },
+ {
+  "id": 683632,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chốt đáp án hai lần ('Đáp án: B' và 'Chọn B'); bỏ dòng thừa, đề và phương án đạt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung của tụ điện được xác định bởi công thức $C=\\dfrac{Q}{U}$, trong đó $Q$ là điện tích một bản và $U$ là hiệu điện thế giữa hai bản.</p><p class=\"text-base leading-relaxed my-2\">Điện dung $C$ chỉ phụ thuộc cấu tạo của tụ (kích thước, hình dạng, khoảng cách và chất điện môi giữa hai bản), không phụ thuộc vào $Q$ hay $U$. Vì vậy:</p><p class=\"text-base leading-relaxed my-2\">A sai: $C$ không tỉ lệ với $Q$.</p><p class=\"text-base leading-relaxed my-2\">C sai: $U$ không tỉ lệ với $C$ mà phụ thuộc vào $Q$ và $C$ theo $U=\\dfrac{Q}{C}$ (khi $Q$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">D sai: $C$ không tỉ lệ nghịch với $U$, vì $C$ là hằng số với một tụ điện nhất định.</p><p class=\"text-base leading-relaxed my-2\">B đúng: Với tụ điện có điện dung $C$ không đổi, $Q=C\\cdot U$, nên điện tích $Q$ tỉ lệ thuận với hiệu điện thế $U$ giữa hai bản.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 683633,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11"
+  ],
+  "ly_do": "Phương án B thiếu dấu chấm cuối, '100μF' dính đơn vị; chuẩn hoá hình thức, đáp án D giữ nguyên.",
+  "moi": {
+   "options": [
+    "Điện tích giới hạn của tụ 100 μF, năng lượng giới hạn 400 V.",
+    "Điện tích giới hạn của tụ 100 μF, hiệu điện thế giới hạn 400 V.",
+    "Điện dung của tụ 100 μF, hiệu điện thế đánh thủng tụ 400 V.",
+    "Điện dung của tụ 100 μF, hiệu điện thế giới hạn 400 V."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 683634,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề không có câu hỏi (chỉ mô tả 'Đồ thị trên hình biểu diễn…'), phương án gọi 'Đồ thị a' trong khi hình ghi 'Hình a'; thêm câu hỏi, đồng bộ tên.",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/115/1791100465357-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Đồ thị nào trong hình biểu diễn sự phụ thuộc của điện tích của một tụ điện vào hiệu điện thế giữa hai bản của nó?",
+   "options": [
+    "Hình a.",
+    "Hình b.",
+    "Hình c.",
+    "Không có hình nào."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 1173899,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đại lượng, số liệu không đặt trong $…$ ('0 ≤ C ≤ 100 nF', 'Q1 = 4Q2'), dùng 'ta'; chuẩn hoá ký hiệu, nội dung bốn ý giữ nguyên.",
+  "moi": {
+   "question": "Một tụ điện không khí có ghi $100$ nF – $10$ V. Mắc tụ vào nguồn điện có hiệu điện thế $U$.",
+   "statements": [
+    {
+     "text": "Nếu $U = 10$ V thì tụ bị đánh thủng.",
+     "answer": false
+    },
+    {
+     "text": "Điện dung của tụ có giá trị nằm trong đoạn $0 \\le C \\le 100$ nF.",
+     "answer": false
+    },
+    {
+     "text": "Muốn năng lượng điện trường của tụ bằng một nửa năng lượng điện trường cực đại thì phải đặt giữa hai bản tụ hiệu điện thế $5\\sqrt2$ V.",
+     "answer": true
+    },
+    {
+     "text": "Tụ vẫn mắc vào nguồn. Nếu nhúng tụ vào điện môi để điện dung tăng 2 lần thì điện tích của tụ là $Q_1$; nếu tăng khoảng cách hai bản để điện dung giảm 2 lần thì điện tích của tụ là $Q_2$. Khi đó $Q_1 = 4Q_2$.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1173902,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [],
+  "ly_do": "Đáp số 5 μF đúng (C2 nt C3 = 2 μF, song song C1 = 3 μF), nhưng cuối đề còn ảnh thừa 'Hình 3' (điện trường đều với tam giác ABC) không liên quan; cần thầy bỏ ảnh."
+ },
+ {
+  "id": 1176193,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một phép ghép song song rồi W = ½CU², đã đổi mF sang F, đáp số 150 J gọn, có đơn vị jun."
+ },
+ {
+  "id": 1178259,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B3"
+  ],
+  "ly_do": "Nhiễu 2,5·10⁻² J, 0,4 J, 2,5 J không ứng với lỗi tính nào; thay bằng CU² (quên ½), ½CU (quên bình phương), quên đổi μF; câu bỏ lửng thiếu 'là'.",
+  "moi": {
+   "question": "Nối hai bản của một tụ điện có điện dung $50\\ \\mu$F vào hai điểm có hiệu điện thế $20$ V. Năng lượng điện trường mà tụ tích được là",
+   "options": [
+    "$2\\cdot10^{-2}$ J.",
+    "$5\\cdot10^{-4}$ J.",
+    "$10^{-2}$ J.",
+    "$10^{4}$ J."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng điện trường của tụ: $W=\\dfrac12CU^2$, với $C$ tính bằng F.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12\\cdot50\\cdot10^{-6}\\cdot20^2=10^{-2}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2\\cdot10^{-2}$ J là $CU^2$, quên hệ số $\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $5\\cdot10^{-4}$ J là $\\dfrac12CU$, quên bình phương $U$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $10^{4}$ J là kết quả khi để $C=50$ (quên đổi μF sang F).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên hệ số 1/2: $CU^2=2\\cdot10^{-2}$ J.",
+    "B": "Quên bình phương hiệu điện thế: $\\dfrac12CU=5\\cdot10^{-4}$.",
+    "D": "Quên đổi 50 μF thành $50\\cdot10^{-6}$ F."
+   }
+  }
+ },
+ {
+  "id": 1181310,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ký hiệu 'C1 = 2µF' ngoài $…$, có <br> giữa câu; lời giải để 'Đúng/Sai' cuối dòng thay vì mở đầu 'a) Đúng.'.",
+  "moi": {
+   "question": "Bộ tụ điện gồm hai tụ $C_1 = 2\\ \\mu$F và $C_2 = 4\\ \\mu$F mắc nối tiếp. Đặt vào hai đầu bộ tụ hiệu điện thế $6$ V; ban đầu các tụ chưa tích điện.",
+   "statements": [
+    {
+     "text": "Trong hệ SI, điện dung có đơn vị là fara (F).",
+     "answer": true
+    },
+    {
+     "text": "Công thức điện dung của bộ tụ điện mắc nối tiếp là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218894033-hinh-20.png\" alt=\"Hình 20\" class=\"eq\" style=\"width:90.6px;height:39.6px\" />",
+     "answer": true
+    },
+    {
+     "text": "Điện dung tương đương của bộ tụ điện đã cho là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791218894189-hinh-21.png\" alt=\"Hình 21\" class=\"eq\" style=\"width:12.7px;height:41px\" />µF.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng điện trường của bộ tụ đã cho là $24$ J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trong hệ SI, điện dung có đơn vị là fara (F).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ghép nối tiếp: các tụ có cùng điện tích và $U=U_1+U_2$ nên $\\dfrac1{C_b}=\\dfrac1{C_1}+\\dfrac1{C_2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $C_b=\\dfrac{C_1C_2}{C_1+C_2}=\\dfrac{2\\cdot4}{2+4}=\\dfrac43\\ \\mu$F.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W=\\dfrac12C_bU^2=\\dfrac12\\cdot\\dfrac43\\cdot10^{-6}\\cdot6^2=2{,}4\\cdot10^{-5}$ J $=24\\ \\mu$J chứ không phải $24$ J.</p>"
+  }
+ },
+ {
+  "id": 1181318,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ghi 'Jun (J)', ký hiệu 'C =' nằm ngoài $…$; chuẩn hoá, đáp số 0,5 J chính xác không cần làm tròn.",
+  "moi": {
+   "question": "Một tụ điện có điện dung $C = 10^{-4}$ F mắc vào hai cực của nguồn điện có hiệu điện thế $100$ V. Năng lượng của tụ điện là bao nhiêu jun?"
+  }
+ },
+ {
+  "id": 1181562,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9"
+  ],
+  "ly_do": "Ý a (Cb = C1 + C2, sai) và ý b (1/Cb = …, đúng) là hai mặt của cùng một ý, lộ đáp án cho nhau, 3 đúng 1 sai; thay bằng ý 'cùng điện tích' và ý hiệu điện thế trên C1.",
+  "moi": {
+   "question": "Bộ tụ điện gồm hai tụ $C_1 = 3\\ \\mu$F và $C_2 = 6\\ \\mu$F mắc nối tiếp. Đặt vào hai đầu bộ tụ hiệu điện thế $5$ V; ban đầu các tụ chưa tích điện.",
+   "statements": [
+    {
+     "text": "Điện dung của bộ tụ được tính theo công thức $\\dfrac{1}{C_b}=\\dfrac{1}{C_1}+\\dfrac{1}{C_2}$.",
+     "answer": true
+    },
+    {
+     "text": "Điện tích của tụ $C_2$ lớn hơn điện tích của tụ $C_1$.",
+     "answer": false
+    },
+    {
+     "text": "Điện dung tương đương của bộ tụ là $2\\ \\mu$F.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế giữa hai bản tụ $C_1$ là $\\dfrac{5}{3}$ V.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ghép nối tiếp: các tụ có cùng điện tích và $U=U_1+U_2$ nên $\\dfrac1{C_b}=\\dfrac1{C_1}+\\dfrac1{C_2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Các tụ ghép nối tiếp có cùng điện tích $Q_1=Q_2=Q_b$, tụ $C_2$ không tích nhiều điện tích hơn (cùng hiệu điện thế là đặc điểm của ghép song song).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac1{C_b}=\\dfrac13+\\dfrac16=\\dfrac12$ nên $C_b=2\\ \\mu$F.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $Q_1=Q_b=C_bU=2\\cdot5=10\\ \\mu$C nên $U_1=\\dfrac{Q_1}{C_1}=\\dfrac{10}{3}\\approx3{,}33$ V chứ không phải $\\dfrac53$ V (chia hiệu điện thế theo tỉ lệ thuận với điện dung là sai).</p>",
+   "distractorNotes": {
+    "1": "Nối tiếp thì các tụ cùng điện tích; nhầm với ghép song song (cùng hiệu điện thế).",
+    "3": "Nối tiếp: hiệu điện thế tỉ lệ nghịch với điện dung, $U_1=\\dfrac{Q}{C_1}=\\dfrac{10}{3}$ V."
+   }
+  }
+ },
+ {
+  "id": 1181569,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Hỏi kiểu 'bằng x.10⁻³ J, tìm x' với <sup> thay vì hỏi đơn vị mJ; đổi thành 'bao nhiêu mJ', đáp số 3,2 giữ nguyên.",
+  "moi": {
+   "question": "Một tụ điện có điện dung $C = 4\\cdot10^{-12}$ F được tích điện đến điện tích $16\\cdot10^{-8}$ C. Năng lượng của tụ điện bằng bao nhiêu mJ?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng của tụ điện: $W=\\dfrac{Q^2}{2C}$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{(16\\cdot10^{-8})^2}{2\\cdot4\\cdot10^{-12}}=\\dfrac{256\\cdot10^{-16}}{8\\cdot10^{-12}}=3{,}2\\cdot10^{-3}$ J $=3{,}2$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}2$ mJ.</p>"
+  }
+ },
+ {
+  "id": 1182703,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ký hiệu 'C = 4 μF', 'U = 220 V' viết ngoài $…$, có 'Giả sử 1 chiếc' thừa; chuẩn hoá, đáp số 96,8 chính xác.",
+  "moi": {
+   "question": "Một tụ điện có điện dung $C = 4\\ \\mu$F được nối vào nguồn điện có hiệu điện thế $U = 220$ V. Năng lượng được lưu trữ trong tụ điện bằng bao nhiêu mJ?"
+  }
+ },
+ {
+  "id": 1183460,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số dính đơn vị ('2µF', '12V') và ghi 'micro Jun (µJ)'; chuẩn hoá đơn vị.",
+  "moi": {
+   "question": "Một tụ điện có điện dung $2\\ \\mu$F được tích điện ở hiệu điện thế $12$ V. Năng lượng điện trường dự trữ trong tụ là bao nhiêu μJ?"
+  }
+ },
+ {
+  "id": 1183578,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Đáp án 'là năng lượng của điện trường…' khác cấu trúc ba nhiễu 'tồn tại dưới dạng…', lộ đáp án; viết cùng cấu trúc và dời đáp án sang C để rải đều.",
+  "moi": {
+   "options": [
+    "tồn tại dưới dạng nhiệt năng.",
+    "tồn tại dưới dạng cơ năng.",
+    "tồn tại dưới dạng năng lượng điện trường.",
+    "tồn tại dưới dạng quang năng."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi tụ điện được nạp điện, giữa hai bản tụ xuất hiện điện trường và năng lượng được tích trữ trong điện trường đó.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng điện trường của tụ: $W=\\dfrac{Q^2}{2C}=\\dfrac12CU^2=\\dfrac12QU$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt năng, cơ năng, quang năng chỉ xuất hiện khi tụ phóng điện qua dụng cụ tiêu thụ, không phải dạng năng lượng tụ đang tích trữ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1185043,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án có khoảng trắng trước dấu chấm, dùng \\frac nhỏ; chuẩn hoá và dời đáp án sang A để rải đều, lời giải viết lại theo nhãn mới.",
+  "moi": {
+   "options": [
+    "$W=\\dfrac{1}{2}CU^2$.",
+    "$W=\\dfrac{1}{2}CU$.",
+    "$W=\\dfrac{1}{2}\\dfrac{U^2}{C}$.",
+    "$W=\\dfrac{1}{2}UC^2$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng điện trường của tụ bằng $W=\\dfrac12QU$ (hệ số $\\dfrac12$ vì hiệu điện thế tăng dần từ 0 khi nạp).</p><p class=\"text-base leading-relaxed my-2\">Với $Q=CU$: $W=\\dfrac12CU^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (B) $\\dfrac12CU=\\dfrac12Q$, đơn vị là culông chứ không phải jun.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (C) $\\dfrac12\\dfrac{U^2}{C}$ đặt $C$ xuống mẫu số; (D) $\\dfrac12UC^2$ sai bậc của $C$ và $U$, đơn vị không phải jun.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1185053,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề kể chuyện 'Bạn Huy' với tên riêng thừa; viết gọn giọng đề thi, lời giải thêm dòng 'Đáp số', ảnh giữ nguyên.",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216757533-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Có 5 tụ điện cùng loại như hình bên. Điện dung lớn nhất của bộ tụ ghép từ 5 tụ điện này là bao nhiêu mF?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Muốn điện dung bộ tụ lớn nhất thì ghép song song cả 5 tụ: $C_b=5C$.</p><p class=\"text-base leading-relaxed my-2\">Trên vỏ tụ ghi $2200\\ \\mu$F nên $C_b=5\\cdot2200=11000\\ \\mu$F $=11$ mF.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $11$ mF.</p>"
+  }
+ },
+ {
+  "id": 1185393,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lỗi chính tả 'tủ phóng điện', số liệu ngoài $…$, 'công suất phóng điện' chưa nói là trung bình; lời giải thiếu dòng 'Đáp số'.",
+  "moi": {
+   "question": "Trong một đèn flash chụp ảnh đơn giản, người ta dùng một tụ điện để phát ra chùm sáng có cường độ đủ lớn trong thời gian ngắn. Tụ điện có điện dung $0{,}20$ F được sạc bằng pin $9{,}0$ V, sau đó phóng điện trong $0{,}001$ s. Công suất phóng điện trung bình của tụ là bao nhiêu W? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216766288-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng tụ tích được: $W=\\dfrac12CU^2=\\dfrac12\\cdot0{,}20\\cdot9{,}0^2=8{,}1$ J.</p><p class=\"text-base leading-relaxed my-2\">Công suất phóng điện trung bình: $\\mathcal P=\\dfrac{W}{t}=\\dfrac{8{,}1}{0{,}001}=8100$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $8100$ W.</p>"
+  }
+ },
+ {
+  "id": 1185434,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề hỏi 'Tính điện tích trên mỗi tụ (đơn vị μC)' và ký hiệu ngoài $…$; đổi thành câu hỏi 'bao nhiêu μC'.",
+  "moi": {
+   "question": "Hai tụ điện $C_1 = 12\\ \\mu$F và $C_2 = 6\\ \\mu$F mắc nối tiếp. Mắc bộ tụ vào hai cực của nguồn điện có hiệu điện thế $U = 4$ V. Điện tích của mỗi tụ bằng bao nhiêu μC?"
+  }
+ },
+ {
+  "id": 1186335,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề dài, 'Tỉ số giữa … bằng:' thừa chữ và dấu hai chấm, phương án D ghi '= m.n' ngoài $…$; viết gọn, phương án chỉ ghi biểu thức.",
+  "moi": {
+   "question": "Ghép nối tiếp $m$ tụ điện giống nhau, mỗi tụ có điện dung $C$, thì điện dung của bộ là $C_m$. Ghép song song $n$ tụ điện như thế thì điện dung của bộ là $C_n$. Tỉ số $\\dfrac{C_m}{C_n}$ bằng",
+   "options": [
+    "$\\dfrac{m}{n}$.",
+    "$\\dfrac{n}{m}$.",
+    "$\\dfrac{1}{mn}$.",
+    "$mn$."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1186683,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Số mũ dạng '2,025.10^{-3} C' trong $…$, lời giải ý d mô tả cách ghép 5 tụ rối và ý c chưa kiểm 400 V < 450 V; chuẩn hoá và viết lại lời giải.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Hiệu điện thế tối đa mà tụ có thể chịu được là 450 V.",
+     "answer": true
+    },
+    {
+     "text": "Điện tích tối đa mà tụ có thể tích được là $2{,}025\\cdot10^{-3}$ C.",
+     "answer": true
+    },
+    {
+     "text": "Ghép nối tiếp hai tụ điện như trên rồi mắc vào hiệu điện thế $U_0 = 800$ V. Điện tích mỗi tụ tích được là $3{,}6\\cdot10^{-3}$ C.",
+     "answer": false
+    },
+    {
+     "text": "Để ghép được bộ tụ có điện dung $12\\ \\mu$F từ các tụ điện như trên thì cần dùng tối thiểu 5 tụ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên vỏ tụ ghi 4,5 μF ±5%, 450 V: điện dung $C=4{,}5\\ \\mu$F, hiệu điện thế giới hạn 450 V.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. 450 V là hiệu điện thế tối đa tụ chịu được.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q_{max}=CU_{max}=4{,}5\\cdot10^{-6}\\cdot450=2{,}025\\cdot10^{-3}$ C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hai tụ giống nhau nối tiếp: $C_b=\\dfrac C2=2{,}25\\ \\mu$F, mỗi tụ chịu $400$ V $\\lt 450$ V; $Q=C_bU_0=2{,}25\\cdot10^{-6}\\cdot800=1{,}8\\cdot10^{-3}$ C chứ không phải $3{,}6\\cdot10^{-3}$ C (lấy nhầm $C$ thay cho $C_b$).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{12}{4{,}5}=\\dfrac83$ nên cần $C_b=\\dfrac83C=2C+\\dfrac23C$. Hai tụ song song cho $2C$; cụm hai tụ song song nối tiếp với một tụ cho $\\dfrac{2C\\cdot C}{2C+C}=\\dfrac23C$; mắc hai cụm này song song được $\\dfrac83C$, dùng 5 tụ. Mọi cách ghép từ 4 tụ trở xuống đều không cho được $\\dfrac83C$.</p>"
+  }
+ },
+ {
+  "id": 1186692,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đại lượng có đơn vị viết trong $…$ ('$W_1 = 3 mJ$'), 'Giả sử ta ghép'; chuẩn hoá, đáp số 1,2 chính xác không cần làm tròn.",
+  "moi": {
+   "question": "Khi lần lượt đặt hiệu điện thế không đổi $U$ vào hai bản tụ điện có điện dung $C_1$ và $C_2$ thì năng lượng các tụ dự trữ lần lượt là $W_1 = 3$ mJ và $W_2 = 2$ mJ. Ghép hai tụ nối tiếp rồi mắc vào hiệu điện thế $U$ trên thì năng lượng bộ tụ dự trữ là bao nhiêu mJ?"
+  }
+ },
+ {
+  "id": 1186924,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Câu dẫn lặp 'Công thức nào… là', phương án C, D viết ngoài $…$; viết gọn, dời đáp án sang D để rải đều, lời giải theo nhãn mới.",
+  "moi": {
+   "question": "Bộ tụ điện gồm tụ điện có điện dung $C_1$ ghép nối tiếp với tụ điện có điện dung $C_2$. Điện dung $C_b$ của bộ tụ được tính theo công thức",
+   "options": [
+    "$C_b=C_1+C_2$.",
+    "$C_b=\\dfrac{C_1+C_2}{C_1C_2}$.",
+    "$C_b=C_1-C_2$.",
+    "$\\dfrac{1}{C_b}=\\dfrac{1}{C_1}+\\dfrac{1}{C_2}$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ghép nối tiếp: các tụ có cùng điện tích $Q$ và $U=U_1+U_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{Q}{C_b}=\\dfrac{Q}{C_1}+\\dfrac{Q}{C_2}$ nên $\\dfrac1{C_b}=\\dfrac1{C_1}+\\dfrac1{C_2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (A) $C_1+C_2$ là công thức ghép song song.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (B) $\\dfrac{C_1+C_2}{C_1C_2}$ là $\\dfrac1{C_b}$ chứ không phải $C_b$; (C) $C_1-C_2$ có thể âm, không có ý nghĩa vật lí.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1187679,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 12 J không ứng với lỗi nào (lời giải gán sai là 'giá trị U'); thay bằng 72 J (quên đổi μF), số mũ <sup> đổi sang $…$, dời đáp án sang A.",
+  "moi": {
+   "question": "Một tụ điện có điện dung $1\\ \\mu$F được tích điện ở hiệu điện thế $12$ V. Năng lượng điện trường dự trữ trong tụ điện là",
+   "options": [
+    "$7{,}2\\cdot10^{-5}$ J.",
+    "$1{,}44\\cdot10^{-4}$ J.",
+    "$1{,}2\\cdot10^{-5}$ J.",
+    "$72$ J."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng điện trường của tụ: $W=\\dfrac12CU^2$, với $C$ tính bằng F.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12\\cdot10^{-6}\\cdot12^2=7{,}2\\cdot10^{-5}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}44\\cdot10^{-4}$ J là $CU^2$, quên hệ số $\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}2\\cdot10^{-5}$ là $CU$, tức điện tích $Q$ (đơn vị C) chứ không phải năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $72$ J là kết quả khi để $C=1$ F (quên đổi μF sang F).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên hệ số 1/2: $CU^2=1{,}44\\cdot10^{-4}$ J.",
+    "C": "Tính $CU$ là điện tích, không phải năng lượng.",
+    "D": "Quên đổi 1 μF thành $10^{-6}$ F."
+   }
+  }
+ },
+ {
+  "id": 1187691,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số liệu dính đơn vị trong $…$ ('$C_1=3 \\mu F$'), ghi 'Vôn'; chuẩn hoá, đáp số 1600 V giữ nguyên.",
+  "moi": {
+   "question": "Hai tụ điện có $C_1=3\\ \\mu$F, $C_2=1\\ \\mu$F, hiệu điện thế giới hạn lần lượt là $U_{gh1}=500$ V, $U_{gh2}=1200$ V. Ghép nối tiếp hai tụ thì hiệu điện thế giới hạn của bộ tụ là bao nhiêu vôn?"
+  }
+ }
+]

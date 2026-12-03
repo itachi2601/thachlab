@@ -1,0 +1,712 @@
+[
+ {
+  "id": 1531673,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "question": "Hai lực có cùng độ lớn $20$ N hợp nhau góc $\\alpha$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Với $\\alpha = 0^\\circ$, hợp lực bằng $40$ N.",
+     "answer": true
+    },
+    {
+     "text": "Với $\\alpha = 120^\\circ$, hợp lực bằng $20$ N.",
+     "answer": true
+    },
+    {
+     "text": "Với $\\alpha = 90^\\circ$, hợp lực bằng $20\\sqrt{2} \\approx 28{,}3$ N.",
+     "answer": true
+    },
+    {
+     "text": "Khi $\\alpha$ tăng từ $0^\\circ$ đến $180^\\circ$, hợp lực tăng dần.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực bằng nhau, hợp góc $\\alpha$: $F=2F_1\\cos\\dfrac{\\alpha}{2}$ với $F_1=20$ N.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\alpha=0^\\circ$: $F=2\\cdot20\\cdot\\cos0^\\circ=40$ N.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\alpha=120^\\circ$: $F=2\\cdot20\\cdot\\cos60^\\circ=20$ N.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\alpha=90^\\circ$: $F=2\\cdot20\\cdot\\cos45^\\circ=20\\sqrt2\\approx28{,}3$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi $\\alpha$ tăng từ $0^\\circ$ đến $180^\\circ$ thì $\\cos\\dfrac{\\alpha}{2}$ giảm nên hợp lực giảm dần (từ $40$ N xuống $0$) chứ không tăng.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531992,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "question": "Về cách bố trí và đo trong thí nghiệm tổng hợp hai lực đồng quy, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Khi nút O đứng yên, $\\vec F_3$ cân bằng với lực tổng hợp $\\vec F$.",
+     "answer": true
+    },
+    {
+     "text": "Hình bình hành vẽ với hai lực chung gốc O, đường chéo qua O là lực tổng hợp.",
+     "answer": true
+    },
+    {
+     "text": "Góc $\\alpha$ được đo ở nút O, giữa hai dây của lực kế 1 và 2.",
+     "answer": true
+    },
+    {
+     "text": "Có thể lấy $\\alpha$ là góc giữa mỗi dây và đường thẳng đứng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nút O đứng yên thì hợp lực bằng 0, nên $\\vec F_3$ cân bằng với lực tổng hợp $\\vec F$ của $\\vec F_1$ và $\\vec F_2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo quy tắc hình bình hành, hai lực chung gốc O, đường chéo xuất phát từ O biểu diễn lực tổng hợp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\alpha$ là góc giữa hai lực $\\vec F_1$, $\\vec F_2$ tại nút O, tức góc giữa hai dây của lực kế 1 và 2.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\alpha$ là góc giữa hai dây lực kế (hai lực), chứ không phải góc giữa mỗi dây với đường thẳng đứng.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531994,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": "3",
+   "question": "Thí nghiệm tổng hợp hai lực đồng quy trong bài dùng tất cả bao nhiêu lực kế?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực kế đo hai lực $F_1$, $F_2$ và một lực kế thứ ba đo lực $F_3$ cân bằng với hợp lực của chúng.</p><p class=\"text-base leading-relaxed my-2\">$2 + 1 = 3$ lực kế.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531996,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 1,
+   "options": [
+    "$F = \\sqrt{F_1^2 + F_2^2 - 2F_1F_2\\cos\\alpha}$",
+    "$F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$",
+    "$F = F_1 + F_2$",
+    "$F = \\sqrt{F_1^2 + F_2^2}$"
+   ],
+   "question": "Hai lực đồng quy $F_1$, $F_2$ vẽ chung gốc, hợp nhau góc $\\alpha$. Độ lớn của lực tổng hợp là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực chung gốc hợp nhau góc $\\alpha$, quy tắc hình bình hành (định lí cosin với góc bù $180^\\circ-\\alpha$) cho: $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $\\alpha=0^\\circ$ cho $F=F_1+F_2$, $\\alpha=180^\\circ$ cho $F=\\lvert F_1-F_2\\rvert$, hợp lý.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là công thức khi $\\alpha$ là góc giữa hai vectơ nối đuôi (góc bù); với $\\alpha$ chung gốc thì $\\alpha=0^\\circ$ cho $F=\\lvert F_1-F_2\\rvert$, vô lí. C chỉ đúng khi $\\alpha=0^\\circ$ (cùng chiều). D chỉ đúng khi $\\alpha=90^\\circ$ vì lúc đó $\\cos\\alpha=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531997,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "$5{,}6$ N",
+    "$0{,}8$ N",
+    "$4{,}0$ N",
+    "$2{,}8$ N"
+   ],
+   "question": "Hai lực $F_1 = 2{,}4$ N và $F_2 = 3{,}2$ N đồng quy, vuông góc nhau. Lực tổng hợp có độ lớn",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực đồng quy vuông góc nên hợp lực là đường chéo hình chữ nhật, tính bằng định lí Pythagoras.</p><p class=\"text-base leading-relaxed my-2\">$F = \\sqrt{F_1^2 + F_2^2} = \\sqrt{2{,}4^2 + 3{,}2^2} = \\sqrt{16} = 4{,}0$ N</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $5{,}6$ N $= F_1 + F_2$ chỉ đúng khi hai lực cùng hướng; $0{,}8$ N $= F_2 - F_1$ chỉ đúng khi ngược hướng; $2{,}8$ N là trung bình cộng, không phải cách tổng hợp vectơ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531998,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 3,
+   "options": [
+    "$6{,}0$ N",
+    "$4{,}2$ N",
+    "$5{,}2$ N",
+    "$3{,}0$ N"
+   ],
+   "question": "Hai lực bằng nhau, mỗi lực $3{,}0$ N, hợp nhau góc $\\alpha = 120^\\circ$. Độ lớn lực tổng hợp là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tổng hợp hai lực hợp góc $\\alpha$ bằng quy tắc hình bình hành: $F^2 = F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$F^2 = 3^2 + 3^2 + 2\\cdot 3\\cdot 3\\cdot\\cos 120^\\circ = 18 - 9 = 9$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F = 3{,}0$ N</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $6{,}0$ N ứng với $\\alpha = 0^\\circ$ (cộng độ lớn); $4{,}2$ N $= 3\\sqrt{2}$ ứng với $\\alpha = 90^\\circ$; $5{,}2$ N $= 3\\sqrt{3}$ ứng với $\\alpha = 60^\\circ$, tức dùng $\\cos 60^\\circ$ thay cho $\\cos 120^\\circ$ (góc bù).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531999,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 1,
+   "options": [
+    "$10{,}8$ N",
+    "$2{,}7$ N",
+    "$5{,}4$ N",
+    "$5{,}9$ N"
+   ],
+   "question": "Vẽ hình bình hành theo tỉ lệ xích $1$ cm ứng với $0{,}5$ N. Đường chéo qua O đo được $5{,}4$ cm. Lực tổng hợp \"vẽ\" là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ dài đường chéo đo trên hình nhân với tỉ lệ xích cho độ lớn lực: $1$ cm ứng với $0{,}5$ N.</p><p class=\"text-base leading-relaxed my-2\">$F = 5{,}4\\ \\text{cm}\\cdot 0{,}5\\ \\text{N/cm} = 2{,}7$ N</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $10{,}8$ N $= 5{,}4/0{,}5$ là chia cho tỉ lệ xích (lấy ngược); $5{,}4$ N là đọc số cm thành N, quên tỉ lệ xích; $5{,}9$ N $= 5{,}4 + 0{,}5$ là cộng thêm tỉ lệ xích, không có ý nghĩa vật lí.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532000,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "question": "Về các trường hợp riêng của $F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi $\\alpha = 0^\\circ$ thì $F = F_1 + F_2$.",
+     "answer": true
+    },
+    {
+     "text": "Khi $\\alpha = 180^\\circ$ thì $F = |F_1 - F_2|$.",
+     "answer": true
+    },
+    {
+     "text": "Khi $\\alpha = 90^\\circ$ thì $F = \\sqrt{F_1^2 + F_2^2}$.",
+     "answer": true
+    },
+    {
+     "text": "Khi $F_1 = F_2$ và $\\alpha = 120^\\circ$ thì $F = 2F_1$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\cos 0^\\circ = 1$ nên $F = \\sqrt{(F_1+F_2)^2} = F_1 + F_2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\cos 180^\\circ = -1$ nên $F = \\sqrt{(F_1-F_2)^2} = |F_1 - F_2|$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\cos 90^\\circ = 0$ nên $F = \\sqrt{F_1^2 + F_2^2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $F_1 = F_2$: $F = 2F_1\\cos(\\alpha/2) = 2F_1\\cos 60^\\circ = F_1$, chứ không phải $2F_1$.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532002,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": "1,5",
+   "question": "Hai lực $F_1 = 0{,}9$ N và $F_2 = 1{,}2$ N đồng quy, vuông góc nhau. Độ lớn lực tổng hợp bằng bao nhiêu niutơn? (viết dạng số thập phân)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực đồng quy vuông góc nên độ lớn hợp lực tính theo Pythagoras: $F = \\sqrt{F_1^2 + F_2^2}$.</p><p class=\"text-base leading-relaxed my-2\">$F = \\sqrt{0{,}9^2 + 1{,}2^2} = \\sqrt{0{,}81 + 1{,}44} = \\sqrt{2{,}25} = 1{,}5\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}5\\ \\text{N}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538658,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": "180",
+   "question": "Cho hai lực đồng qui có độ lớn lần lượt là F và 2F. Góc hợp bởi hai lực đồng quy bằng bao nhiêu độ thì hợp lực có độ lớn bằng F?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hợp lực của hai lực đồng quy: $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$F^2=F^2+(2F)^2+2\\cdot F\\cdot 2F\\cos\\alpha$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 1=1+4+4\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\alpha=-1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\alpha=180^\\circ$ (hai lực ngược chiều, hợp lực $2F-F=F$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $180$ độ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538911,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": "1",
+   "question": "Hai lực  $F_1$  và  $F_2$  ngược chiều nhau, có độ lớn lần lượt là 3N và 4N. Hợp lực của chúng có độ lớn là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực cùng phương, ngược chiều nên hợp lực có độ lớn bằng hiệu hai độ lớn: $F=|F_2-F_1|$.</p><p class=\"text-base leading-relaxed my-2\">$F=|4-3|=1\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ N.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538947,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "$\\sqrt{{F_1}^2+{F_2}^2}$ .",
+    "hiệu độ lớn của  $F_1$  và  $F_2$ .",
+    "tổng độ lớn của  $F_1$  và  $F_2$ .",
+    "$\\sqrt{\\left|{F_1}^2−{F_2}^2\\right|}$ ."
+   ],
+   "question": "Khi tổng hợp của hai lực song song cùng chiều  $F_1$ ,  $F_2$  thì lực tổng hợp có độ lớn bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hợp lực của hai lực song song cùng chiều có phương song song, cùng chiều với hai lực và độ lớn bằng tổng hai độ lớn: $F=F_1+F_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\sqrt{F_1^2+F_2^2}$ là hợp lực của hai lực vuông góc; hiệu độ lớn là hợp lực của hai lực song song ngược chiều; $\\sqrt{\\left|F_1^2-F_2^2\\right|}$ không ứng với trường hợp nào, và khi $F_1=F_2$ cho kết quả $0$, trong khi hai lực cùng chiều bằng nhau phải cho $2F_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539267,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "70 N.",
+    "50 N.",
+    "60 N.",
+    "40 N."
+   ],
+   "question": "Một vật chịu tác dụng của hai lực đồng quy có độ lớn $F_1$ = 40 N, $F_2$ = 30 N. Khi hai lực cùng hướng  thì độ lớn hợp lực của hai lực bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực đồng quy cùng hướng (góc giữa hai lực bằng $0^\\circ$) thì hợp lực cùng hướng với chúng và có độ lớn bằng tổng hai độ lớn: $F = F_1 + F_2 = 40 + 30 = 70\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 50 N là hợp lực khi hai lực vuông góc nhau ($\\sqrt{40^2+30^2}=50$), không phải khi cùng hướng. 60 N và 40 N không bằng $40+30$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539332,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "$\\frac{F_1}{d_2}=\\frac{F_2}{d_1};F=F_1+F_2$",
+    "$F_1.d_1=F_2.d_1;F=F_1+F_2$",
+    "$\\frac{F_1}{F_2}=\\frac{d_1}{d_2};F=F_1+F_2$",
+    "$\\frac{F_2}{F_1}=\\frac{d_2}{d_1};F_1=F−F_2$"
+   ],
+   "question": "Chọn đáp án đúng. Theo quy tắc hợp lực song song cùng chiều, ta có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hợp lực của hai lực song song cùng chiều có độ lớn $F=F_1+F_2$, cùng chiều hai lực, điểm đặt chia trong khoảng giữa hai lực theo tỉ lệ nghịch với độ lớn: $F_1d_1=F_2d_2$ ($d_1,d_2$ là khoảng cách từ điểm đặt hợp lực đến $F_1,F_2$).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{F_1}{d_2}=\\dfrac{F_2}{d_1}$ cùng $F=F_1+F_2$, khớp phương án A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có $F_1d_1=F_2d_1$ thì suy ra $F_1=F_2$, không đúng tổng quát (phải là $F_2d_2$). C cho $\\dfrac{F_1}{F_2}=\\dfrac{d_1}{d_2}$ là tỉ lệ thuận, trong khi từ $F_1d_1=F_2d_2$ phải là $\\dfrac{F_1}{F_2}=\\dfrac{d_2}{d_1}$. D cho $\\dfrac{F_2}{F_1}=\\dfrac{d_2}{d_1}$ cũng là tỉ lệ thuận (đúng ra là $\\dfrac{d_1}{d_2}$), dù $F_1=F-F_2$ là đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539689,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "$\\left|F_1−F_2\\right|\\le F\\le F_1+F_2.$",
+    "$F^2=F{}_1^2+F{}_2^2.$",
+    "$F=F_1−F_2.$",
+    "$F=F_1+F_2.$"
+   ],
+   "question": "Một chất điểm chịu tác dụng đồng thời của hai lực  $F_1$  và  $F_2$  thì hợp lực  $F$  của chúng luôn có độ lớn thoả mãn hệ thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hợp lực $\\vec F=\\vec F_1+\\vec F_2$ có độ lớn $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$, với $\\alpha$ là góc giữa hai lực. Vì $-1\\le\\cos\\alpha\\le 1$ nên $F$ biến thiên giữa hai giá trị biên.</p><p class=\"text-base leading-relaxed my-2\">Cùng chiều ($\\alpha=0^\\circ$): $F_{max}=F_1+F_2$. Ngược chiều ($\\alpha=180^\\circ$): $F_{min}=\\left|F_1-F_2\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\left|F_1-F_2\\right|\\le F\\le F_1+F_2$ với mọi góc $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B chỉ đúng khi hai lực vuông góc ($\\cos\\alpha=0$); C chỉ đúng khi ngược chiều và $F_1\\ge F_2$; D chỉ đúng khi cùng chiều. Đề hỏi hệ thức luôn đúng nên chỉ A thỏa.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539691,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "$F_{hl}=F_1+F_2$ .",
+    "$F_{hl}=2F_2$ .",
+    "$F_{hl}=\\left|F_1−F_2\\right|$ .",
+    "$F_{hl}=2F_1$ ."
+   ],
+   "question": "Cho hai lực đồng quy $\\vec{F_1}$ và $\\vec{F_2}$ hợp nhau một góc $\\alpha=180^\\circ$. Hợp lực của chúng có độ lớn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đề hiểu là $\\alpha=180^\\circ$ (hai lực ngược chiều). Độ lớn hợp lực: $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$ với $\\cos 180^\\circ=-1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F^2=F_1^2+F_2^2-2F_1F_2=(F_1-F_2)^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F=\\left|F_1-F_2\\right|$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là hợp lực khi hai lực cùng chiều ($\\alpha=0^\\circ$, $\\cos\\alpha=+1$); B và D ($2F_2$, $2F_1$) chỉ có thể đúng khi hai lực bằng nhau và cùng chiều, không phải trường hợp ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539710,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "F = F1 + F2.",
+    "F = F1 - F2.",
+    "F = F1.",
+    "F = F2."
+   ],
+   "question": "Một vật chịu tác dụng của hai lực  $F_1$ ,  $F_2$  cùng phương, cùng chiều, có thể thay thế hai lực đó bằng một lực có độ lớn",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực cùng phương, cùng chiều thì hợp lực cùng phương, cùng chiều với chúng, độ lớn bằng tổng: $F=F_1+F_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $F_1-F_2$ là hợp lực khi hai lực ngược chiều; $F=F_1$ hoặc $F=F_2$ bỏ qua tác dụng của lực còn lại.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539712,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "có độ lớn bằng tổng độ lớn của hai lực ấy.",
+    "có độ lớn bằng hiệu độ lớn của hai lực ấy.",
+    "có tác dụng giống hệt như tác dụng của hai lực ấy.",
+    "bất kì."
+   ],
+   "question": "Tổng hợp hai lực tác dụng lên một vật là thay thế hai lực bằng một lực",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tổng hợp lực là phép thay thế nhiều lực đồng thời tác dụng lên một vật bằng một lực duy nhất có tác dụng giống hệt như các lực ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Lực tổng hợp không nhất thiết có độ lớn bằng tổng hay hiệu độ lớn của hai lực. Độ lớn của hợp lực phụ thuộc vào góc giữa hai lực theo quy tắc hình bình hành: $F=\\sqrt{F_1^2+F_2^2+2F_1F_2\\cos\\alpha}$, với $\\alpha$ là góc giữa hai lực.</p><p class=\"text-base leading-relaxed my-2\">Do đó:</p><p class=\"text-base leading-relaxed my-2\">A sai, vì chỉ đúng khi hai lực cùng phương, cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">B sai, vì chỉ đúng khi hai lực cùng phương, ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">C đúng, đây là định nghĩa của tổng hợp lực.</p><p class=\"text-base leading-relaxed my-2\">D sai, vì độ lớn hợp lực không phải lúc nào cũng bất kỳ mà phụ thuộc vào hai lực thành phần và góc giữa chúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539723,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "2 m/s.",
+    "1,5 m/s.",
+    "6,0 m/s.",
+    "3,6 m/s."
+   ],
+   "question": "Một vật nhỏ có khối lượng 1 kg, lúc đầu nằm yên trên mặt ngang nhẵn. Tác dụng đồng thời hai lực $F_1$ = 4 N, $F_2$ = 3 N và góc hợp giữa hai lực bằng 900. Tốc độ của vật sau 1,2 s là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt ngang nhẵn nên trọng lực và phản lực cân bằng; hợp lực chỉ gồm hai lực $\\vec F_1$, $\\vec F_2$. Đề hiểu là góc giữa hai lực $90^\\circ$ (\"900\" mất ký hiệu độ).</p><p class=\"text-base leading-relaxed my-2\">Hai lực vuông góc nên $F=\\sqrt{F_1^2+F_2^2}=\\sqrt{4^2+3^2}=5\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $a=\\dfrac{F}{m}=\\dfrac{5}{1}=5\\ \\text{m/s}^2$. Vật xuất phát từ nghỉ nên $v=at=5\\cdot 1{,}2=6{,}0\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,6 m/s là $\\dfrac{F_2 t}{m}=3\\cdot 1{,}2$, chỉ tính lực 3 N mà bỏ lực 4 N; 2 m/s và 1,5 m/s nhỏ hơn cả vận tốc do riêng lực 3 N gây ra (3,6 m/s), nên không thể là tốc độ khi có thêm lực 4 N.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539726,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "15 N.",
+    "3 N.",
+    "21 N.",
+    "25 N."
+   ],
+   "question": "Cho hai lực tác dụng vào chất điểm có độ lớn bằng 9 N và 12 N. Biết hai lực có cùng phương, cùng chiều. Hợp lực của hai lực đó có độ lớn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực cùng phương, cùng chiều nên hợp lực có độ lớn bằng tổng: $F=F_1+F_2=9+12=21\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 15 N là $\\sqrt{9^2+12^2}$, hợp lực khi hai lực vuông góc; 3 N là $12-9$, hợp lực khi hai lực ngược chiều; 25 N vượt $9+12$, mà hợp lực không thể lớn hơn tổng hai lực.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539833,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 1,
+   "options": [
+    "hai lực thành phần hợp với nhau một góc khác không.",
+    "hai lực thành phần cùng phương, ngược chiều.",
+    "hai lực thành phần cùng phương, cùng chiều.",
+    "hai lực thành phần vuông góc với nhau."
+   ],
+   "question": "Lực tổng hợp của hai lực tác dụng vào chất điểm có giá trị nhỏ nhất khi",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lớn của hợp lực hai lực đồng quy $\\vec{F_1}$, $\\vec{F_2}$ hợp với nhau góc $\\alpha$:</p><p class=\"text-base leading-relaxed my-2\">$F = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos\\alpha}$</p><p class=\"text-base leading-relaxed my-2\">Với $F_1, F_2$ cố định, $F$ đạt giá trị nhỏ nhất khi $\\cos\\alpha$ nhỏ nhất, tức là $\\cos\\alpha = -1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\alpha = 180^\\circ$: hai lực cùng phương, ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $F_{min} = |F_1 - F_2|$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: hợp lực có giá trị nhỏ nhất khi hai lực thành phần cùng phương, ngược chiều. Đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539869,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "F luôn lớn hơn $F_1$.",
+    "F luôn nhỏ hơn $F_2$.",
+    "F thỏa: |$F_1$ – $F_2$| ≤ F ≤ $F_1$ + $F_2$.",
+    "F không thể bằng $F_1$."
+   ],
+   "question": "Hai lực thành phần $F_1$ và $F_2$ có độ lớn lần lượt là $F_1$ và $F_2$, hợp lực F của chúng có độ lớn là F. Ta có:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực đồng quy hợp nhau góc $\\alpha$ thì $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$, với $\\alpha$ biến thiên từ $0^\\circ$ đến $180^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\alpha=1$ ($\\alpha=0^\\circ$): $F_{max}=F_1+F_2$. $\\cos\\alpha=-1$ ($\\alpha=180^\\circ$): $F_{min}=|F_1-F_2|$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $|F_1-F_2|\\le F\\le F_1+F_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B không đúng vì với $F_1=5$ N, $F_2=2$ N ngược chiều thì $F=3\\ N\\lt F_1$ (bác A), còn cùng chiều thì $F=7\\ N\\gt F_2$ (bác B). D không đúng vì khi $F_1=F_2$ và $\\alpha=120^\\circ$ thì $F^2=2F_1^2(1+\\cos120^\\circ)=F_1^2$, tức $F=F_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539907,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "Thước dây, nhiệt kế.",
+    "Bảng thép, lực kế.",
+    "Thước đo góc, đế nam châm.",
+    "Lực kế, bút dùng để đánh dấu."
+   ],
+   "question": "Các dụng cụ nào sau đây không có trong bài thực hành tổng hợp lực?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài thực hành tổng hợp lực dùng các dụng cụ: bảng thép (bảng từ) để gắn giấy và giữ vị trí vòng nhẫn, đế nam châm để cố định dây, lực kế để đo độ lớn các lực, thước đo góc để xác định phương của lực, và bút để đánh dấu phương và điểm đặt trên giấy.</p><p class=\"text-base leading-relaxed my-2\">Trong các phương án, nhiệt kế không liên quan đến thí nghiệm tổng hợp lực nên không có trong bài thực hành. Vì vậy đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539916,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "Ghi số liệu 2 lực $F_1$, $F_2$ từ số chỉ của hai lực kế.",
+    "Gắn thước đo góc lên bảng bằng nam châm.",
+    "Ghi số liệu 2 lực $F_1$, $F_2$ từ số chỉ của hai ampe kế.",
+    "Ghi số liệu góc  $∝$  giữa 2 lực $F_1$, $F_2$ bằng thước đo góc."
+   ],
+   "question": "Thao tác nào sau đây không có trong bài thực hành tổng hợp lực?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong bài thực hành tổng hợp lực, các lực $F_1$, $F_2$ được đo bằng <b>lực kế</b> (dụng cụ đo lực), nên số liệu lực được đọc từ số chỉ của lực kế.</p><p class=\"text-base leading-relaxed my-2\">Ampe kế là dụng cụ đo cường độ dòng điện, không liên quan đến đo lực trong thí nghiệm này.</p><p class=\"text-base leading-relaxed my-2\">Các thao tác A, B và D đều có trong bài: đọc số chỉ lực kế (A), gắn thước đo góc lên bảng bằng nam châm (B), và đọc góc $\\alpha$ giữa hai lực bằng thước đo góc (D).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: thao tác không có trong bài là phương án <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539990,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "700 N.",
+    "250 N.",
+    "500 N.",
+    "200 N."
+   ],
+   "question": "Một người gánh một thùng ngô nặng 200 N và một thùng gạo nặng 300 N bằng một đòn gánh có khối lượng không đáng kể. Vai người chịu tác dụng một lực bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đòn gánh nhẹ (bỏ qua khối lượng) và hệ đứng yên, nên điều kiện cân bằng lực theo phương thẳng đứng (chọn chiều dương hướng lên): lực của vai cân bằng tổng trọng lượng hai thùng.</p><p class=\"text-base leading-relaxed my-2\">$F_{vai}=P_1+P_2=200+300=500$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (250 N) là trung bình cộng $\\dfrac{200+300}{2}$; hợp lực của hai lực song song cùng chiều là tổng chứ không phải trung bình. D (200 N) chỉ tính thùng ngô, bỏ thùng gạo 300 N.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1541093,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 2,
+   "options": [
+    "$\\alpha = 0^\\circ$.",
+    "$\\alpha = 90^\\circ$.",
+    "$\\alpha = 180^\\circ$.",
+    "$0^\\circ < \\alpha < 90^\\circ$."
+   ],
+   "question": "Có hai lực đồng quy $\\vec{F_{1}}$ và $\\vec{F_{2}}$. Gọi $\\alpha$ là góc hợp bởi $\\vec{F_{1}}$ và $\\vec{F_{2}}$ và $\\vec{F}=\\vec{F_{1}}+\\vec{F_{2}}$. Nếu $F=F_{1}-F_{2}$ thì:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lớn hợp lực của hai lực đồng quy: $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Với $F=F_1-F_2$: $(F_1-F_2)^2=F_1^2+F_2^2-2F_1F_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\alpha=-1$, tức $\\alpha=180^\\circ$ (hai lực cùng phương, ngược chiều).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\alpha=0^\\circ$) cho $F=F_1+F_2$. B ($\\alpha=90^\\circ$) cho $F=\\sqrt{F_1^2+F_2^2}\\gt F_1-F_2$. D ($0^\\circ\\lt\\alpha\\lt90^\\circ$) cho $\\cos\\alpha\\gt0$ nên $F\\gt\\sqrt{F_1^2+F_2^2}$, lớn hơn $F_1-F_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1541099,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 0,
+   "options": [
+    "$90^\\circ$.",
+    "$60^\\circ$.",
+    "$30^\\circ$.",
+    "$45^\\circ$."
+   ],
+   "question": "Hợp lực của hai lực có độ lớn 3N và 4N có độ lớn 5N. Góc giữa hai lực đó bằng bao nhiêu?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $F^2=F_1^2+F_2^2+2F_1F_2\\cos\\alpha$ với $F_1=3$ N, $F_2=4$ N, $F=5$ N.</p><p class=\"text-base leading-relaxed my-2\">$25=9+16+24\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\cos\\alpha=0$, tức $\\alpha=90^\\circ$ (3, 4, 5 là bộ ba Pythagoras).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: kiểm lại $F$ với từng góc: $60^\\circ$ cho $F=\\sqrt{37}\\approx6{,}08$ N, $45^\\circ$ cho $F\\approx6{,}48$ N, $30^\\circ$ cho $F\\approx6{,}77$ N, đều khác 5 N.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1543804,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 1,
+   "options": [
+    "có điểm đặt tại 1 đỉnh bất kỳ của hình bình hành.",
+    "có phương trùng với đường chéo của hình bình hành.",
+    "có độ lớn $F=F_{1}+F_{2}$.",
+    "cùng chiều với $\\overrightarrow{F_{1}}$ hoặc $\\overrightarrow{F_{2}}$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi có hai vec tơ lực $\\overrightarrow{F_{1}}$ và $\\overrightarrow{F_{2}}$ đồng quy, tạo thành hai cạnh của một hình bình hành thì vectơ tổng hợp lực $ F$ có thể</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai lực $\\overrightarrow{F_{1}}$ và $\\overrightarrow{F_{2}}$ đồng quy tại một điểm và tạo thành hai cạnh kề của một hình bình hành.</p><p class=\"text-base leading-relaxed my-2\">Theo quy tắc hình bình hành, hợp lực $\\overrightarrow{F}=\\overrightarrow{F_{1}}+\\overrightarrow{F_{2}}$ được biểu diễn bằng đường chéo của hình bình hành xuất phát từ điểm đồng quy.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A sai: hợp lực đặt tại điểm đồng quy, không phải tại một đỉnh bất kỳ của hình bình hành.</p><p class=\"text-base leading-relaxed my-2\">B đúng: hợp lực có phương là đường chéo của hình bình hành đi qua điểm đồng quy.</p><p class=\"text-base leading-relaxed my-2\">C sai: độ lớn $F=F_{1}+F_{2}$ chỉ đúng khi hai lực cùng phương, cùng chiều; ở đây hai lực tạo thành hai cạnh hình bình hành nên $F<F_{1}+F_{2}$ nói chung.</p><p class=\"text-base leading-relaxed my-2\">D sai: hợp lực nằm theo đường chéo, không trùng chiều với $\\overrightarrow{F_{1}}$ hay $\\overrightarrow{F_{2}}$ (trừ trường hợp suy biến).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543805,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 3,
+   "options": [
+    "gốc của vectơ là điểm đặt của lực.",
+    "chiều của vectơ là chiều của lực.",
+    "độ dài của vectơ biểu thị độ lớn của lực.",
+    "phương luôn vuông góc với quỹ đạo chuyển động."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chọn ý <strong>sai</strong>. Lực được biểu diễn bằng một vectơ có</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực là đại lượng vectơ, được biểu diễn bằng một mũi tên có ba yếu tố: gốc, phương-chiều và độ dài.</p><p class=\"text-base leading-relaxed my-2\">A. Đúng: gốc của vectơ đặt tại điểm đặt của lực.</p><p class=\"text-base leading-relaxed my-2\">B. Đúng: chiều của vectơ là chiều của lực.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng: độ dài vectơ tỉ lệ với độ lớn của lực theo một tỉ xích đã chọn.</p><p class=\"text-base leading-relaxed my-2\">D. Sai: phương của lực là phương của vectơ lực, không có quy định nào bắt buộc nó vuông góc với quỹ đạo chuyển động. Ví dụ, lực kéo của vật trên mặt phẳng nghiêng hay lực hướng tâm thường không vuông góc với quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: ý sai là D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543807,
+  "chu_de": "Tổng hợp hai lực đồng quy",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tổng hợp hai lực đồng quy",
+   "answer": 3,
+   "options": [
+    "Hợp lực thay thế cho nhiều lực đồng thời tác dụng vào vật và cho cùng hiệu quả.",
+    "Tổng hợp một hệ lực tác dụng đồng thời vào vật ta dùng quy tắc đa giác lực hay dùng nối tiếp quy tắc hình bình hành.",
+    "Phép tổng hợp lực là ngược lại với phép phân tích lực.",
+    "Một lực tác dụng chỉ có thể phân tích thành một cặp lực thành phần duy nhất vuông góc với nhau."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chọn phát biểu <strong>sai</strong> về tổng hợp và phân tích lực.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\"><strong>A. Đúng.</strong> Hợp lực là một lực thay thế cho các lực đồng thời tác dụng lên vật và gây ra cùng hiệu quả.</p><p class=\"text-base leading-relaxed my-2\"><strong>B. Đúng.</strong> Để tổng hợp nhiều lực đồng thời, ta dùng quy tắc đa giác lực, hoặc áp dụng liên tiếp quy tắc hình bình hành cho từng cặp lực.</p><p class=\"text-base leading-relaxed my-2\"><strong>C. Đúng.</strong> Tổng hợp lực là thay nhiều lực bằng một hợp lực. Phân tích lực là thay một lực bằng các lực thành phần. Hai phép toán này ngược nhau.</p><p class=\"text-base leading-relaxed my-2\"><strong>D. Sai.</strong> Một lực có thể phân tích thành vô số cặp lực thành phần, không nhất thiết vuông góc với nhau. Việc chọn cặp vuông góc chỉ là một cách chọn thuận tiện, không phải là cách duy nhất.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu sai là <strong>D</strong>.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

@@ -1,0 +1,767 @@
+[
+ {
+  "id": 361237,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "Lực hướng tâm có tác dụng làm thay đổi độ lớn của véc tơ vận tốc.",
+    "Lực hướng tâm có tác dụng làm thay đổi hướng của véc tơ vận tốc.",
+    "Lực hướng tâm có phương vuông góc với véc tơ vận tốc.",
+    "Lực hướng tâm có thể là hợp lực của nhiều lực."
+   ],
+   "question": "<p>Phát biểu nào sau đây <strong>sai</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm luôn vuông góc với véc tơ vận tốc nên chỉ làm thay đổi hướng chuyển động, không làm thay đổi độ lớn của vận tốc. Do đó phát biểu A là sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 361385,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "3,83.$10^{8}$ m.",
+    "3,38.$10^{8}$ m.",
+    "7,66.$10^{8}$ m.",
+    "8,33.$10^{8}$ m."
+   ],
+   "question": "<p>Mặt Trăng quay quanh Trái Đất một vòng mất 27,3 ngày. Biết lực hấp dẫn giữa các vật có khối lượng được tính theo công thức: $F_{hd}=G\\dfrac{m_{1}m_{2}}{r^{2}}$, $G=6,67.10^{-11}\\dfrac{N\\cdot m^{2}}{kg^{2}}$ là hằng số hấp dẫn, $m_{1}$ và $m_{2}$ lần lượt là khối lượng của hai vật và r là khoảng cách giữa hai khối tâm của chúng. Biết khối lượng của Trái Đất khoảng $5,97.10^{24}$ kg. Khoảng cách giữa tâm của Trái Đất và Mặt Trăng là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt Trăng chuyển động tròn đều quanh Trái Đất, lực hấp dẫn đóng vai trò lực hướng tâm: $G\\dfrac{Mm}{r^{2}}=m\\omega^{2}r$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r^{3}=\\dfrac{GMT^{2}}{4\\pi^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$T=27{,}3\\cdot86400\\approx2{,}359\\cdot10^{6}$ s; $GM=6{,}67\\cdot10^{-11}\\cdot5{,}97\\cdot10^{24}\\approx3{,}98\\cdot10^{14}$.</p><p class=\"text-base leading-relaxed my-2\">$r^{3}=\\dfrac{3{,}98\\cdot10^{14}\\cdot(2{,}359\\cdot10^{6})^{2}}{4\\pi^{2}}\\approx5{,}61\\cdot10^{25}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r\\approx3{,}83\\cdot10^{8}$ m.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $3{,}38\\cdot10^{8}$ chỉ là hoán đổi chữ số của kết quả; $7{,}66\\cdot10^{8}$ gấp đôi và $8{,}33\\cdot10^{8}$ gấp hơn hai lần $3{,}83\\cdot10^{8}$, không thoả $r^{3}=5{,}61\\cdot10^{25}$ ($7{,}66\\cdot10^{8}$ cho $r^{3}\\approx4{,}5\\cdot10^{26}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 361459,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính gia tốc hướng tâm",
+   "question": "<p>Vệ tinh Vinasat-1 có khối lượng 2637 kg chuyển động tròn đều xung quanh Trái Đất, cách mặt đất một khoảng h = 35768 km với chu kỳ 24 h, biết bán kính Trái Đất là R = 6400 km. Lấy $\\pi = 3,14$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lực giữ cho vệ tinh chuyển động tròn đều quanh Trái Đất gọi là lực hướng tâm.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc của vệ tinh là 6,27.$10^{-5}$ rad/s.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc hướng tâm của vệ tinh là 0,03 m/$s^{2}$.",
+     "answer": false
+    },
+    {
+     "text": "Lực do vệ tinh tác dụng lên Trái Đất có độ lớn là 580,14 N.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>a.</strong> Lực giữ cho vệ tinh chuyển động tròn đều quanh Trái Đất gọi là lực hướng tâm. ⟹ <strong>Đ</strong></p><p class=\"text-base leading-relaxed my-2\"><strong>b.</strong> $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\cdot 3,14}{24\\cdot 60\\cdot 60}=7,27.10^{-5}\\ rad/s$ ⟹ <strong>S</strong></p><p class=\"text-base leading-relaxed my-2\"><strong>c.</strong> $a_{ht}=\\omega^{2}(R+h)=0,22\\ m/s^{2}$ ⟹ <strong>S</strong></p><p class=\"text-base leading-relaxed my-2\"><strong>d.</strong> $F_{TĐ/VT}=ma_{ht}=2637\\cdot 0,22=580,14\\ N$ ⟹ <strong>Đ</strong></p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 453429,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "A là vectơ vận tốc, B là vectơ gia tốc.",
+    "B là vectơ vận tốc, A là vectơ gia tốc.",
+    "B là vectơ vận tốc, D là vectơ gia tốc.",
+    "C là vectơ vận tốc, D là vectơ gia tốc."
+   ],
+   "question": "<p><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/77/1790223540337-fig02.png\" alt=\"chất điểm M chuyển động tròn đều với các vectơ A, B, C, D\">Một chất điểm M thực hiện chuyển động tròn đều như hình. Nhận xét nào sau đây là đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dựa vào hình vẽ: vectơ vận tốc có phương tiếp tuyến với quỹ đạo tại M, còn vectơ gia tốc (gia tốc hướng tâm) có phương bán kính, hướng vào tâm quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 453483,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 1,
+   "options": [
+    "0,5.",
+    "2.",
+    "4.",
+    "1,5."
+   ],
+   "question": "<p><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/77/1790223545865-fig13.png\" alt=\"Thanh AB quay đều quanh trục qua điểm O\"> Cho thanh thẳng AB chiều dài L = 1,5 m quay đều xung quanh trục đi qua điểm O trên thanh và vuông góc với thanh. Tốc độ của hai đầu thanh lần lượt là $v_{A}=2\\ m/s$ và $v_{B}=4\\ m/s$. Tỉ số giữa gia tốc hướng tâm tại hai điểm B và A là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Các điểm trên thanh quay đều có cùng tốc độ góc $\\omega$ nên $v=\\omega r$ và gia tốc hướng tâm $a_{ht}=\\omega^{2}r=\\omega v$ (cùng $\\omega$, khác bán kính).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{a_B}{a_A}=\\dfrac{\\omega v_B}{\\omega v_A}=\\dfrac{v_B}{v_A}=\\dfrac{4}{2}=2$</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra bằng bán kính: $\\dfrac{v_A}{r_A}=\\dfrac{v_B}{r_B}$ và $r_A+r_B=1{,}5$ cho $r_A=0{,}5$ m, $r_B=1$ m, $\\omega=4$ rad/s; $a_A=8$ m/s$^2$, $a_B=16$ m/s$^2$, tỉ số $=2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,5 là tỉ số ngược $\\dfrac{a_A}{a_B}$. 4 là $\\left(\\dfrac{v_B}{v_A}\\right)^2$, chỉ đúng khi hai điểm có cùng bán kính ($a=v^2/r$), còn ở đây $r_B=2r_A$ nên $a_B/a_A=4/2=2$. 1,5 là chiều dài thanh $L$, không phải tỉ số gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458182,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính gia tốc hướng tâm",
+   "question": "<p>Hình bên mô tả một vệ tinh nhân tạo chuyển động quay quanh Trái đất. Biết Trái đất có bán kính 6400 km, độ cao của vệ tinh so với mặt đất bằng 35780 km. Xét tính đúng, sai của các phát biểu sau:</p><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/76/1790223502405-fig09.png\" alt=\"Vệ tinh nhân tạo quay quanh Trái Đất\">",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Quỹ đạo chuyển động của vệ tinh quanh Trái đất là quỹ đạo tròn.",
+     "answer": true
+    },
+    {
+     "text": "Lực ma sát đóng vai trò là lực hướng tâm giữ cho Vệ tinh chuyển động theo quỹ đạo tròn quanh Trái đất.",
+     "answer": false
+    },
+    {
+     "text": "Trái đất tự quay quanh trục với tốc độ góc bằng 7,3.$10^{-5}$ rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc hướng tâm của Vệ tinh quay quanh Trái đất bằng 0,034 m/$s^{2}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>a.</strong> Quỹ đạo chuyển động của vệ tinh quanh Trái Đất là quỹ đạo tròn.</p><p class=\"text-base leading-relaxed my-2\"><strong>b.</strong> Lực hấp dẫn do Trái Đất tác dụng lên vệ tinh mới là lực hướng tâm (không phải lực ma sát).</p><p class=\"text-base leading-relaxed my-2\"><strong>c.</strong> Chu kì quay của Trái Đất quanh trục của nó là $\\mathrm{T=24 h=24.60.60=86400 s.}$ Tốc độ góc tự quay của trái đất quanh trục của nó là $\\omega =\\frac{2\\pi }{\\mathrm{T}}=\\frac{2\\pi }{86400}=7,27.10^{-5}\\mathrm{rad/s}\\approx 7,3.10^{-5}\\mathrm{rad/s.}$</p><p class=\"text-base leading-relaxed my-2\"><strong>d.</strong> Gia tốc hướng tâm của Vệ tinh quay quanh Trái Đất bằng $\\mathrm{a}_{\\mathrm{ht}}=\\omega ^{2}\\mathrm{r=}\\left( 7,27.10^{-5} \\right)^{2}.\\left( 6400+35780 \\right).10^{3}\\mathrm{=0,22 m/}\\mathrm{s}^{2}$ (không phải $0,034$ m/$s^2$).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458183,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính gia tốc hướng tâm",
+   "question": "<p><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/76/1790223504163-fig10.jpeg\" alt=\"Mặt Trăng quay quanh Trái Đất\"> Chuyển động của Mặt Trăng quanh Trái Đất được xem gần đúng là chuyển động tròn đều. Thời gian Mặt Trăng quay một vòng quanh Trái Đất khoảng 27,3 ngày. Khoảng cách trung bình từ tâm của Trái Đất đến Mặt Trăng là 385.$10^{3}$ km. Xét tính đúng, sai của các phát biểu sau:</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Thời gian Mặt Trăng quay một vòng quanh Trái Đất khoảng 27,3 ngày tương đương 655,2 h.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc của Mặt Trăng quay quanh Trái Đất là $9,6.10^{-3} \\mathrm{rad/s.}$",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường Mặt Trăng chuyển động sau một ngày (t = 24 h) là $88,6.10^{3}\\,\\mathrm{km.}$",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc hướng tâm của Mặt Trăng là $\\mathrm{2,76 m/}\\mathrm{s}^{2}.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>a.</strong> Thời gian Mặt Trăng quay một vòng quanh Trái Đất khoảng 27,3 ngày $\\Rightarrow T$ = 27,3 ngày = 655,2 h.</p><p class=\"text-base leading-relaxed my-2\"><strong>b.</strong> Tần số góc của Mặt Trăng quay quanh Trái Đất $\\omega =\\frac{2\\pi }{\\mathrm{T}}=\\frac{2\\pi }{655,2}=9,6.10^{-3} \\mathrm{rad/h}$ (đơn vị là rad/h, không phải rad/s). $\\Rightarrow \\mathrm{v}=\\mathrm{\\omega R}=9,6.10^{-3}.385.10^{3}=3,69.10^{3} \\mathrm{km/h}=1,03.10^{3} \\mathrm{m/s.}$</p><p class=\"text-base leading-relaxed my-2\"><strong>c.</strong> Quãng đường Mặt Trăng chuyển động sau một ngày (t = 24h) $\\mathrm{s}=\\mathrm{vt}=3,69.10^{3}.24=88,6.10^{3}\\,\\mathrm{km.}$</p><p class=\"text-base leading-relaxed my-2\"><strong>d.</strong> Gia tốc hướng tâm của Mặt Trăng $\\mathrm{a}_{\\mathrm{ht}}=\\frac{\\mathrm{v}^{2}}{\\mathrm{R}}=\\frac{1,03.10^{3}}{385.10^{3}.10^{3}}=2,76.10^{-3} \\mathrm{m/}\\mathrm{s}^{2}$ (không phải $2,76$ m/$s^2$).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682333,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": "2,4",
+   "question": "Một đồng hồ chạy đúng thời gian, có kim phút dài 8 cm. Tính gia tốc hướng tâm của đầu kim phút theo đơn vị $10^{-7}\\ \\text{m/s}^2$? (Kết quả làm tròn đến 1 chữ số thập phân sau dấu phẩy).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kim phút quay đều với chu kì $T = 3600\\ \\text{s}$; gia tốc hướng tâm $a_{ht} = \\omega^2 r = \\dfrac{4\\pi^2}{T^2}r$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $r = 0{,}08\\ \\text{m}$: $a_{ht} = \\dfrac{4\\pi^2}{3600^2}\\cdot 0{,}08 \\approx 2{,}437\\cdot 10^{-7}\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}4$ (đơn vị $10^{-7}$ m/s$^2$).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682375,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 3,
+   "options": [
+    "452,39 N.",
+    "7539,82 N.",
+    "2,4N.",
+    "94,75 N"
+   ],
+   "question": "Một vật nhỏ khối lượng 400 g chuyển động tròn đều trên quỹ đạo bán kính 1,5m. Biết trong 3 phút vật quay được 360 vòng. Tính độ lớn lực hướng tâm gây ra chuyển động tròn của vật.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm gây chuyển động tròn đều: $F_{ht}=m\\omega^2 r$, với $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $t=3$ phút $=180$ s; $f=\\dfrac{360}{180}=2$ vòng/s nên $\\omega=2\\pi\\cdot 2=4\\pi\\approx 12{,}57$ rad/s. $m=0{,}4$ kg.</p><p class=\"text-base leading-relaxed my-2\">$F_{ht}=0{,}4\\cdot(4\\pi)^2\\cdot 1{,}5\\approx 94{,}75$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 452,39 N; 7539,82 N và 2,4 N không đúng vì khi thay vào $F_{ht}=m\\omega^2 r$ cho $\\omega$ khác $4\\pi$ rad/s (ví dụ 2,4 N ứng với $\\omega=2$ rad/s, không phải 12,57 rad/s).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682416,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính gia tốc hướng tâm",
+   "question": "Một vật nhỏ khối lượng m chuyển động tròn đều trên quỹ đạo bán kính 1 (m) với tốc độ góc không đổi. Biết trong 2 giây vật quay được 3600.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Một radian (1 rad) là số đo góc ở tâm một đường tròn chắn cung có độ dài bằng bán kính của đường tròn.",
+     "answer": true
+    },
+    {
+     "text": "Mối liên hệ giữa độ dài cung tròn s và góc quét  $\\alpha$  được xác định bởi công thức $s=\\frac{\\alpha }{R}$ .",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ góc của vật nhỏ là  $\\pi$ (rad/s).",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc hướng tâm của vật nhỏ là  $\\pi^2$ ($m/s^2$).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đề ghi \"3600\" được hiểu là $360^\\circ$ (1 vòng) trong 2 s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Đây là định nghĩa radian: góc ở tâm chắn cung có độ dài bằng bán kính.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ dài cung: $s=\\alpha R$ (với $\\alpha$ tính bằng rad), không phải $s=\\dfrac{\\alpha}{R}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\omega=\\dfrac{\\Delta\\varphi}{\\Delta t}=\\dfrac{2\\pi}{2}=\\pi$ (rad/s).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $a_{ht}=\\omega^2R=\\pi^2\\cdot 1=\\pi^2$ (m/s²).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682422,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": "1",
+   "question": "Một chiếc xe đang chạy với tốc độ dài 36 km/h trên một vòng đĩa và có bán kính 100m. Độ lớn gia tốc hướng tâm của xe là bao nhiêu $m/s^2$?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc hướng tâm: $a_{ht} = \\dfrac{v^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $v = 36\\ \\text{km/h} = 10\\ \\text{m/s}$ nên $a_{ht} = \\dfrac{10^2}{100} = 1\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ m/s$^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682455,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/116/1791098897266-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một vật có khối lượng m được gắn vào một đầu của một lò xo nhẹ có chiều dài tự nhiên là 20 cm, lò xo có độ cứng k. Đầu còn lại của lò xo được gắn vào một trục quay cố định và quay tròn đều trong mặt phẳng ngang (bỏ qua ma sát) với tốc độ góc  $\\omega$  = 60 vòng/phút.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tốc độ góc của vật là  $2\\pi$  rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của vật luôn hướng vào tâm.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình vật chuyển động, lò xo có chiều dài nhỏ hơn 20 cm.",
+     "answer": false
+    },
+    {
+     "text": "Lực đàn hồi tác dụng lên vật tỉ lệ thuận với độ biến dạng của lò xo.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lò xo nằm ngang, vật quay tròn đều cùng lò xo, lực đàn hồi đóng vai trò lực hướng tâm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\omega=60$ vòng/phút $=1$ vòng/s $=2\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Chuyển động tròn đều nên gia tốc là gia tốc hướng tâm, luôn hướng vào tâm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Để có lực hướng tâm hướng vào trục, lò xo phải bị dãn, nên chiều dài lớn hơn 20 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Trong giới hạn đàn hồi, $F_{đh}=k|\\Delta l|$ tỉ lệ thuận với độ biến dạng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682463,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "$a_{ht}=\\omega .r$ .",
+    "$a_{ht}=v^2.r$ .",
+    "$a_{ht}=\\omega^2.r$ .",
+    "$a_{ht}=v.r$ ."
+   ],
+   "question": "Một vật chuyển động tròn đều có bán kính quỹ đạo r, tốc độ và tốc độ góc tương ứng là  $v,\\omega$ . Công thức tính gia tốc hướng tâm của vật là công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chuyển động tròn đều, gia tốc hướng tâm có độ lớn bằng bình phương tốc độ góc nhân với bán kính quỹ đạo, hoặc bằng bình phương tốc độ dài chia cho bán kính:</p><p class=\"text-base leading-relaxed my-2\">$a_{ht}=\\dfrac{v^2}{r}=\\omega^2 r$</p><p class=\"text-base leading-relaxed my-2\">Ta có quan hệ $v=\\omega r$, thay vào $\\dfrac{v^2}{r}$ được $\\dfrac{(\\omega r)^2}{r}=\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Xét các phương án: $\\omega r$ và $v r$ không có đơn vị của gia tốc; $v^2 r$ không đúng công thức. Chỉ phương án C, $a_{ht}=\\omega^2 r$, là đúng.</p><p class=\"text-base leading-relaxed my-2\">Đáp án: <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682481,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "$a_{ht}=\\omega .r$ .",
+    "$a_{ht}=v.r$ .",
+    "$a_{ht}=v^2/r$ .",
+    "$a_{ht}=\\omega^2/r$ ."
+   ],
+   "question": "Một vật chuyển động tròn đều có bán kính quỹ đạo r, tốc độ và tốc độ góc tương ứng là v, ω. Công thức tính gia tốc hương tâm của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với chuyển động tròn đều, gia tốc hướng tâm có độ lớn không đổi, hướng vào tâm quỹ đạo, và được tính theo tốc độ dài $v$ và bán kính $r$.</p><p class=\"text-base leading-relaxed my-2\">Công thức gia tốc hướng tâm: $a_{ht}=\\dfrac{v^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">Liên hệ với tốc độ góc: $v=\\omega r$ nên $a_{ht}=\\dfrac{(\\omega r)^2}{r}=\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án: A ($\\omega r$) và B ($vr$) không có thứ nguyên của gia tốc; D ($\\omega^2/r$) sai vì phải là $\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là C, $a_{ht}=v^2/r$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682503,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 1,
+   "options": [
+    "vật chuyển động rơi tự do.",
+    "vật chuyển động tròn đều.",
+    "vật chuyển động thẳng biến đổi đều.",
+    "vật chuyển động thẳng đều."
+   ],
+   "question": "Vật chuyển động có gia tốc hướng tâm khi",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc hướng tâm đặc trưng cho sự thay đổi phương của vận tốc trong chuyển động tròn. Độ lớn của nó được tính bằng $a_{ht}=\\dfrac{v^2}{r}=\\omega^2 r$, luôn hướng vào tâm quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Rơi tự do: vật chuyển động thẳng nhanh dần đều với gia tốc trọng trường $g$ hướng thẳng đứng, không có gia tốc hướng tâm. Loại.</p><p class=\"text-base leading-relaxed my-2\">B. Chuyển động tròn đều: vận tốc đổi phương liên tục nên có gia tốc hướng tâm $a_{ht}\\neq 0$. Chọn.</p><p class=\"text-base leading-relaxed my-2\">C. Thẳng biến đổi đều: quỹ đạo thẳng, vận tốc chỉ đổi độ lớn, gia tốc cùng phương với vận tốc, không có thành phần hướng tâm. Loại.</p><p class=\"text-base leading-relaxed my-2\">D. Thẳng đều: gia tốc bằng 0. Loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682516,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": "25",
+   "question": "Một chất điểm chuyển động trên một đường tròn bán kính R = 16m, với vận tốc dài 72km/h. Gia tốc hướng tâm của chất điểm là bao nhiêu $m/s^2$?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất điểm chuyển động tròn đều có gia tốc hướng tâm $a_{ht} = \\dfrac{v^2}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $v = 72\\ \\text{km/h} = 20\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $a_{ht} = \\dfrac{20^2}{16} = 25\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25 m/s².</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683731,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "$F_{ht}=\\frac{mv^2}{r}$",
+    "$F_{ht}=ma_{ht}$",
+    "$F_{ht}=\\frac{m\\omega^2}{r}$",
+    "$F_{ht}=m\\omega^2r$"
+   ],
+   "question": "Một vật khối lượng m đang chuyển động tròn đều trên một quỹ đạo bán kính r với tốc độ góc   $\\omega$  và tốc độ v. Công thức nào sai khi tính độ lớn của lực hướng tâm tác dụng vào vật?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton, lực hướng tâm có độ lớn bằng tích khối lượng và gia tốc hướng tâm: $F_{ht}=m\\,a_{ht}$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc hướng tâm trong chuyển động tròn đều: $a_{ht}=\\dfrac{v^2}{r}$, và với tốc độ góc $\\omega$ thì $v=\\omega r$ nên $a_{ht}=\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $F_{ht}=\\dfrac{mv^2}{r}=m\\omega^2 r=m\\,a_{ht}$. Các phương án A, B, D đúng.</p><p class=\"text-base leading-relaxed my-2\">Phương án C: $\\dfrac{m\\omega^2}{r}$ không đúng về thứ nguyên và không khớp với biểu thức trên, vì $\\omega^2 r$ mới là gia tốc hướng tâm (nhân với $m$ cho lực).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: công thức sai là $F_{ht}=\\dfrac{m\\omega^2}{r}$, đáp án <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683739,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": "63",
+   "question": "Một vật nhỏ khối lượng 500 gam chuyển động tròn đều trên quỹ đạo bán kính 80 cm. Biết trong 2 phút vật quay được 240 vòng. Cho π = 3,14. Độ lớn lực hướng tâm gây ra chuyển động tròn của vật bằng bao nhiêu N? (kết quả làm tròn đến hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm: $F = m\\omega^2 r$, với $\\omega = 2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">Tần số: $f = \\dfrac{240}{120} = 2\\ \\text{vòng/s}$ nên $\\omega = 2\\cdot 3{,}14\\cdot 2 = 12{,}56\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">$F = 0{,}5\\cdot 12{,}56^2\\cdot 0{,}8 \\approx 63{,}1\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 63</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683752,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "$F_{ht}=m\\omega^2r.$",
+    "$F_{ht}=\\frac{mr}{\\omega }.$",
+    "$F_{ht}=\\omega^2r.$",
+    "$F_{ht}=m\\omega^2.$"
+   ],
+   "question": "Một vật khối lượng m đang chuyển động tròn đều trên đường tròn có bán kính r<br>với tốc độ góc là  $\\omega$ . Lực hướng tâm tác dụng vào vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm là lực tổng hợp tác dụng lên vật chuyển động tròn đều, hướng về tâm quỹ đạo, làm thay đổi phương của vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Công thức lực hướng tâm theo tốc độ góc: $F_{ht}=m a_{ht}$ với gia tốc hướng tâm $a_{ht}=\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra: $F_{ht}=m\\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683770,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 3,
+   "options": [
+    "vectơ vận tốc luôn không đổi, do đó gia tốc bằng 0.",
+    "gia tốc hướng vào tâm quỹ đạo, độ lớn tỉ lệ nghịch với bình phương tốc độ.",
+    "phương, chiều và độ lớn của vận tốc luôn thay đổi.",
+    "gia tốc hướng vào tâm quỹ đạo, độ lớn tỉ lệ với bình phương tốc độ góc."
+   ],
+   "question": "Phát biểu nào sau đây là đúng?<br>Trong chuyển động tròn đều<br>(Vận dụng kiến thức kĩ năng đã học, CĐTD: Hiểu)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chuyển động tròn đều, vectơ vận tốc có phương tiếp tuyến với quỹ đạo, độ lớn không đổi nhưng hướng thay đổi liên tục.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc hướng tâm có đặc điểm: hướng vào tâm quỹ đạo, độ lớn $a_{ht} = \\dfrac{v^2}{r} = \\omega^2 r$, với $v$ là tốc độ dài, $\\omega$ là tốc độ góc, $r$ là bán kính quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai. Vận tốc đổi hướng liên tục nên không phải vectơ không đổi; gia tốc $a = \\dfrac{v^2}{r} \\neq 0$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai. Gia tốc hướng tâm tỉ lệ thuận với $v^2$ (khi $r$ không đổi), không phải tỉ lệ nghịch.</p><p class=\"text-base leading-relaxed my-2\">C. Sai. Trong chuyển động tròn đều, độ lớn vận tốc không đổi; chỉ phương và chiều thay đổi.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng. Gia tốc hướng vào tâm và $a = \\omega^2 r$, nên độ lớn tỉ lệ với bình phương tốc độ góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án: <strong>D</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683789,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/116/1791100677613-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Vinasat-1 là vệ tinh viễn thông đầu tiên của Việt Nam chuyển động trong mặt phẳng xích đạo của Trái Đất với chu kì 24 h. Biết vệ tinh cách tâm Trái Đất 42 000 km, khối lượng của vệ tinh là m = 2,7 tấn và coi vệ tinh chuyển động tròn đều.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Lực hướng tâm là lực hấp dẫn do Trái Đất tác dụng lên vệ tinh.",
+     "answer": true
+    },
+    {
+     "text": "Vectơ vận tốc của vệ tinh hướng vào tâm quỹ đạo.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ góc của vệ tinh là 7,27.10<sup>−5</sup> rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Lực hướng tâm tác dụng lên vệ tinh có độ lớn là 599 N.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vệ tinh chuyển động tròn đều quanh Trái Đất với $T=24$ h $=86400$ s, bán kính quỹ đạo $r=4{,}2\\cdot10^7$ m, $m=2700$ kg.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng: lực hấp dẫn của Trái Đất đóng vai trò lực hướng tâm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai: vectơ vận tốc có phương tiếp tuyến với quỹ đạo, vuông góc với bán kính chứ không hướng vào tâm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng: $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{86400}\\approx7{,}27\\cdot10^{-5}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: $F_{ht}=m\\omega^2r=2700\\cdot(7{,}27\\cdot10^{-5})^2\\cdot4{,}2\\cdot10^7\\approx599$ N.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683802,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/116/1791100688172-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Hình bên mô tả một vệ tinh nhân tạo địa tĩnh chuyển động quay quanh Trái đất. Biết Trái đất có bán kính 6400 km, độ cao của vệ tinh so với mặt đất bằng 35780 km.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quỹ đạo chuyển động của vệ tinh quanh Trái đất là quỹ đạo tròn.",
+     "answer": true
+    },
+    {
+     "text": "Lực hấp  dẫn đóng vai trò là lực hướng tâm giữ cho vệ tinh chuyển động theo quỹ đạo tròn quanh Trái đất.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ góc của vệ tinh lớn hơn tốc độ góc tự quay của Trái đất quay quanh trục của nó.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc hướng tâm của vệ tinh quay quanh Trái đất bằng 0,034 $m/s^2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vệ tinh địa tĩnh luôn đứng yên so với mặt đất, nên có chu kì $T=24$ h bằng chu kì tự quay của Trái Đất. Bán kính quỹ đạo $r=6400+35780=42180$ km.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng: quỹ đạo của vệ tinh là đường tròn.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng: lực hấp dẫn đóng vai trò lực hướng tâm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai: vệ tinh địa tĩnh có tốc độ góc bằng tốc độ góc quay của Trái Đất.</p><p class=\"text-base leading-relaxed my-2\">d) Sai: $a_{ht}=\\omega^2r=\\left(\\dfrac{2\\pi}{86400}\\right)^2\\cdot4{,}218\\cdot10^7\\approx0{,}223$ m/s$^2$, không phải 0,034 m/s$^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683955,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 3,
+   "options": [
+    "0,13N.",
+    "0,2N.",
+    "1,0N.",
+    "0,4N"
+   ],
+   "question": "Một vật khối lượng m = 150g đang chuyển động theo đường tròn đều trên một quỹ đạo có bán kính 1,5 m với tốc độ 2 m/s. Độ lớn lực hướng tâm gây ra chuyển động tròn của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động tròn đều: hợp lực là lực hướng tâm theo định luật II Newton, $F_{ht}=m\\dfrac{v^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$m=0{,}15$ kg. $F_{ht}=0{,}15\\cdot\\dfrac{2^2}{1{,}5}=0{,}4$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,2 N là $m\\dfrac{v}{r}$, thiếu bình phương vận tốc. 0,13 N và 1,0 N không đúng vì $0{,}15\\cdot\\dfrac{4}{1{,}5}=0{,}4$ N, không bằng hai giá trị đó.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683988,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "$\\alpha =\\omega r$",
+    "$\\sqrt\\omega=\\frac{\\alpha }{r}$",
+    "$\\omega =\\sqrt{\\frac{\\alpha }{r}}$",
+    "$\\alpha =\\omega r^2$"
+   ],
+   "question": "Một vật chuyển động tròn đều với quỹ đạo có bán kính r, tốc độ góc ω. Biểu thức liên hệ giữa gia tốc hướng tâm a của vật với tốc độ góc ω và bán kính r là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chuyển động tròn đều, gia tốc hướng tâm có độ lớn: $a = \\omega^2 r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega^2 = \\dfrac{a}{r}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega = \\sqrt{\\dfrac{a}{r}}$</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là phương án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683989,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 2,
+   "options": [
+    "Vectơ gia tốc luôn hướng vào tâm quỹ đạo.",
+    "Độ lớn của gia tốc  $a=\\frac{v^2}{R}$  với v là tốc độ, R là bán kính quỹ đạo.",
+    "Gia tốc đặc trưng cho sự biến thiên về độ lớn của vận tốc.",
+    "Vectơ gia tốc luôn vuông góc với vectơ vận tốc ở mọi thời điểm"
+   ],
+   "question": "Câu nào sau đây nói về gia tốc trong chuyển động tròn đều là sai?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chuyển động tròn đều, tốc độ không đổi nên độ lớn vận tốc không đổi. Gia tốc chỉ đặc trưng cho sự biến thiên về <b>hướng</b> của vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Gia tốc hướng tâm luôn hướng vào tâm quỹ đạo. <b>Đúng.</b></p><p class=\"text-base leading-relaxed my-2\">B. Độ lớn gia tốc hướng tâm: $a_{ht}=\\dfrac{v^2}{R}$, với $v$ là tốc độ dài và $R$ là bán kính quỹ đạo. <b>Đúng.</b></p><p class=\"text-base leading-relaxed my-2\">C. Gia tốc đặc trưng cho sự biến thiên về độ lớn của vận tốc. Điều này sai: trong chuyển động tròn đều, độ lớn vận tốc không đổi, gia tốc chỉ làm thay đổi hướng vận tốc. <b>Sai.</b></p><p class=\"text-base leading-relaxed my-2\">D. Vectơ gia tốc hướng tâm luôn vuông góc với vectơ vận tốc tại mọi điểm, nên không làm thay đổi độ lớn vận tốc. <b>Đúng.</b></p><p class=\"text-base leading-relaxed my-2\"><b>Kết luận:</b> phương án sai là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 686075,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "$a_{ht}=\\frac{v^2}{r}.$",
+    "$a_{ht}=\\frac{v}{r}.$",
+    "$a_{ht}=v^2r.$",
+    "$a_{ht}=\\frac{v}{r^2}.$"
+   ],
+   "question": "Vật chuyển động tròn đều trên đường tròn bán kính  $r$  với tốc độ  $v.$  Độ lớn gia tốc hướng tâm của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động tròn đều có gia tốc hướng tâm luôn hướng vào tâm quỹ đạo và có độ lớn không đổi.</p><p class=\"text-base leading-relaxed my-2\">Công thức độ lớn gia tốc hướng tâm: $a_{ht}=\\frac{v^2}{r}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $v$ là tốc độ dài, $r$ là bán kính quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 686083,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 1,
+   "options": [
+    "$1236\\left(N\\right).$",
+    "$1280\\left(N\\right).$",
+    "$1263\\left(N\\right).$",
+    "$1208\\left(N\\right).$"
+   ],
+   "question": "Một vật có khối lượng  $4\\left(kg\\right)$  chuyển động tròn đều trên đường tròn bán kính  $50\\left(cm\\right),$  với tốc độ góc  $8\\pi \\left(rad/s\\right).$  Lấy  $\\pi^2=10.$  Lực hướng tâm tác dụng lên vật có độ lớn",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm của chuyển động tròn đều: $F_{ht}=m\\omega^2r$.</p><p class=\"text-base leading-relaxed my-2\">$r=50\\ \\text{cm}=0{,}5\\ \\text{m}$, $F_{ht}=4\\cdot(8\\pi)^2\\cdot0{,}5=128\\pi^2=128\\cdot10=1280\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đề yêu cầu lấy $\\pi^2=10$; 1263 N ứng với $\\pi^2\\approx9{,}87$; 1236 N và 1208 N ứng với $\\pi^2\\approx9{,}66$ và $9{,}44$, đều khác 10.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 686086,
+  "chu_de": "Tính gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "$15\\left(m/s^2\\right).$",
+    "$194,4\\left(m/s^2\\right).$",
+    "$1\\left(m/s^2\\right).$",
+    "$225\\left(m/s^2\\right).$"
+   ],
+   "question": "Một chất điểm chuyển động tròn đều trên đường tròn bán kính  $15\\left(m\\right),$  với tốc độ  $54\\left(km/h\\right).$  Gia tốc hướng tâm của chất điểm có độ lớn",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động tròn đều có gia tốc hướng tâm $a_{ht}=\\dfrac{v^2}{r}$, vận tốc đổi sang m/s.</p><p class=\"text-base leading-relaxed my-2\">$v=54\\ \\text{km/h}=15\\ \\text{m/s}$, $a_{ht}=\\dfrac{15^2}{15}=15\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 225 là $v^2$, quên chia cho $r$; 194,4 là $\\dfrac{54^2}{15}$, chưa đổi km/h sang m/s; 1 là $\\dfrac vr=\\dfrac{15}{15}$, tức tốc độ góc (rad/s), không phải gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 686087,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 0,
+   "options": [
+    "$F_{ht}=m.v^2/R$",
+    "$F_{ht}=m.R$",
+    "$F_{ht}=m.v^2$",
+    "$F_{ht}={m.v}^2.R$"
+   ],
+   "question": "Công thức tính lực hướng tâm là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm là lực tổng hợp tác dụng lên vật chuyển động tròn đều, luôn hướng vào tâm quỹ đạo, làm đổi hướng vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: lực hướng tâm bằng khối lượng nhân bình phương tốc độ dài chia bán kính quỹ đạo.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức: $F_{ht}=\\dfrac{m.v^2}{R}$, với $m$ là khối lượng (kg), $v$ là tốc độ dài (m/s), $R$ là bán kính quỹ đạo (m).</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra đơn vị: $\\dfrac{\\text{kg}\\cdot(\\text{m/s})^2}{\\text{m}}=\\text{kg}\\cdot\\text{m/s}^2=\\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 686102,
+  "chu_de": "Lực hướng tâm và gia tốc hướng tâm",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực hướng tâm và gia tốc hướng tâm",
+   "answer": 3,
+   "options": [
+    "0,4 N.",
+    "2,1 N.",
+    "0,13 N.",
+    "1,6 N."
+   ],
+   "question": "Một vật nhỏ khối lượng 200 g chuyển động tròn đều trên quỹ đạo bán kính 0,5 m với tốc độ dài 2 m/s. Độ lớn lực hướng tâm gây ra chuyển động tròn của vật là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hướng tâm của chuyển động tròn đều: $F_{ht}=\\dfrac{mv^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$F_{ht}=\\dfrac{0{,}2\\cdot2^2}{0{,}5}=1{,}6\\ \\text{N}$ (đổi $m=200\\ \\text{g}=0{,}2\\ \\text{kg}$)</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,4 N là $mv^2r=0{,}2\\cdot4\\cdot0{,}5$, nhân với $r$ thay vì chia; 2,1 N và 0,13 N không bằng $\\dfrac{mv^2}{r}=1{,}6$ N.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
