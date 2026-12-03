@@ -1,0 +1,127 @@
+[
+ {
+  "id": 1552820,
+  "chu_de": "Tụ điện và điện dung",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "Mắc nối tiếp pin 9 V, một tụ điện và một đèn LED. Lúc vừa nối pin, LED loé rồi tắt hẳn. Sau đó tháo pin, nối hai đầu tụ qua LED (đảo chiều LED) thì LED lại loé rồi mờ dần.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Sau khi tháo pin, LED loé lại là do tụ phóng điện tích đã tích qua LED.",
+     "answer": true
+    },
+    {
+     "text": "LED tắt hẳn dù pin còn nối vì tụ đã nạp đầy, dòng điện ngừng.",
+     "answer": true
+    },
+    {
+     "text": "Trong lúc nạp, dòng điện một chiều chạy xuyên qua lớp điện môi giữa hai bản tụ.",
+     "answer": false
+    },
+    {
+     "text": "Bản tụ nối với cực dương của pin tích điện âm.",
+     "answer": false
+    }
+   ],
+   "explanation": "Tụ nạp điện tích rồi giữ lại, sau đó phóng ra; điện môi cách điện nên dòng một chiều không qua tụ. Bản nối cực dương tích $+Q$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Tụ đã giữ điện tích từ lúc nạp và có khả năng phóng ra, nên đây đúng là nguồn làm LED loé.",
+    "1": "Không thể do pin hết điện hay LED cháy, vì LED còn loé lại; dòng ngừng chính vì tụ đã đầy.",
+    "2": "Điện môi cách điện nên điện tích không thể đi xuyên qua; dòng chỉ chạy trong dây nối lúc nạp.",
+    "3": "Bản nối cực dương của pin tích $+Q$, bản còn lại mới tích $-Q$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552821,
+  "chu_de": "Tụ điện và điện dung",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "Một tụ tự chế gồm hai tấm nhôm phẳng đặt song song, cách nhau một khoảng nhỏ. Mỗi lần chỉ thay đổi một yếu tố và đo điện dung bằng đồng hồ đo điện dung.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chèn một tấm nhựa kín khe giữa hai tấm nhôm thì điện dung tăng.",
+     "answer": true
+    },
+    {
+     "text": "Trượt lệch hai tấm cho phần đối diện còn một nửa thì điện dung không đổi, vì diện tích mỗi tấm vẫn như cũ.",
+     "answer": false
+    },
+    {
+     "text": "Tăng khoảng cách hai tấm lên gấp đôi thì điện dung giảm còn khoảng một nửa.",
+     "answer": true
+    },
+    {
+     "text": "Phải nối tụ với nguồn điện thì tụ mới có điện dung.",
+     "answer": false
+    }
+   ],
+   "explanation": "C tỉ lệ thuận với diện tích phần đối diện S và ε, tỉ lệ nghịch với d; C có sẵn từ cấu tạo, không cần nối nguồn.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Nhựa có $\\varepsilon$ lớn hơn không khí, mà $C$ tỉ lệ thuận với $\\varepsilon$ nên $C$ tăng.",
+    "1": "$S$ trong công thức là diện tích phần đối diện; trượt lệch làm phần này giảm một nửa nên $C$ giảm.",
+    "2": "$C$ tỉ lệ nghịch với $d$, khớp số đo 350 pF giảm còn khoảng 180 pF, nên không thể coi là sai.",
+    "3": "Điện dung có sẵn từ cấu tạo, đồng hồ đo được $C$ mà không cần nối nguồn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552825,
+  "chu_de": "Tụ điện và điện dung",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "Một tụ điện phẳng có điện dung $C$, khoảng cách hai bản $d$, được đặt hiệu điện thế $U$. Xét các hệ thức liên quan.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Hiệu điện thế tối đa của tụ là $U_{\\max}=\\dfrac{E_{\\max}}{d}$.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ điện trường đều giữa hai bản là $E=\\dfrac{U}{d}$.",
+     "answer": true
+    },
+    {
+     "text": "Từ $C=\\dfrac{Q}{U}$ suy ra tăng $U$ thì điện dung của tụ giảm.",
+     "answer": false
+    },
+    {
+     "text": "Điện tích của tụ là $Q=CU$.",
+     "answer": true
+    }
+   ],
+   "explanation": "$Q=CU$, $E=U/d$ nên $U_{\\max}=E_{\\max}d$; C do cấu tạo quyết định, không giảm khi U tăng.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Từ $E=U/d$ suy ra $U=Ed$, nên $U_{\\max}=E_{\\max}d$; chia cho $d$ là biến đổi sai.",
+    "1": "Điện trường giữa hai bản tụ phẳng là đều và $E=U/d$ đúng như bài nêu.",
+    "2": "Tăng $U$ thì $Q$ tăng theo, tỉ số $Q/U$ không đổi vì $C$ chỉ do cấu tạo quyết định.",
+    "3": "Biến đổi trực tiếp từ định nghĩa $C=Q/U$ cho ra $Q=CU$, nên hệ thức này đúng."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

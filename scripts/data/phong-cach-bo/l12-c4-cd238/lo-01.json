@@ -1,0 +1,860 @@
+[
+ {
+  "id": 2161,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{U_1}{U_2} = \\dfrac{N_2}{N_1}$",
+    "$\\dfrac{U_1}{U_2} = \\dfrac{N_1+N_2}{N_1}$",
+    "$\\dfrac{U_1}{U_2} = \\dfrac{N_1}{N_2}$",
+    "$\\dfrac{U_1}{U_2} = \\dfrac{N_1+N_2}{N_2}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cuộn sơ cấp và cuộn thứ cấp của một máy biến áp lí tưởng có số vòng dây lần lượt là $N_1$ và $N_2$. Đặt điện áp xoay chiều có giá trị hiệu dụng $U_1$ vào hai đầu cuộn sơ cấp thì điện áp hiệu dụng giữa hai đầu cuộn thứ cấp để hở là $U_2$. Hệ thức đúng là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: từ thông qua mỗi vòng như nhau nên điện áp tỉ lệ thuận với số vòng.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A. $\\dfrac{N_2}{N_1}$ bị đảo ngược; nếu $N_2\\gt N_1$ (tăng áp) thì $U_2\\gt U_1$, nhưng A cho $U_1\\gt U_2$.<br>B, D. Có $N_1+N_2$; nếu $N_1=N_2$ thì $U_1=U_2$ (tỉ số $1$), nhưng B và D cho tỉ số bằng $2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đảo tỉ số: viết $U_1/U_2$ bằng $N_2/N_1$ thay vì $N_1/N_2$.",
+    "B": "Cộng số vòng hai cuộn vào tử số, như thể hai cuộn nối tiếp (kiểu biến áp tự ngẫu).",
+    "D": "Cộng $N_1+N_2$ vào tử số; hệ thức máy biến áp chỉ là tỉ số số vòng từng cuộn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2164,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "tăng hiệu điện thế ở nơi sản xuất điện lên $n$ lần để giảm hao phí do toả nhiệt trên đường dây $n^2$ lần.",
+    "xây dựng nhà máy gần nơi tiêu thụ điện để giảm chiều dài đường dây truyền tải điện.",
+    "giảm hiệu điện thế máy phát điện $n$ lần để giảm cường độ dòng điện trên dây $n$ lần, giảm công suất toả nhiệt xuống $n^2$ lần.",
+    "dùng dây dẫn bằng vật liệu siêu dẫn có đường kính lớn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để giảm bớt hao phí do toả nhiệt trên đường dây khi cần tải điện năng đi xa bằng dòng điện xoay chiều, có thể dùng biện pháp</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất hao phí $P_{hp} = I^2R$ với $I = \\dfrac{P}{U}$. Khi tăng $U$ lên $n$ lần thì $I$ giảm $n$ lần, nên $P_{hp}$ giảm $n^2$ lần — đây là biện pháp thực tế, hiệu quả nhất để giảm hao phí truyền tải.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phương án này không phù hợp thực tế: xây nhà máy gần nơi tiêu thụ không khả thi, tốn kém và không phải biện pháp tối ưu.",
+    "C": "Đảo chiều điều chỉnh: giảm $U$ làm $I=P/U$ tăng chứ không giảm, hao phí tăng.",
+    "D": "Vật liệu siêu dẫn đường kính lớn không khả thi về kinh tế, không phải biện pháp thực tế khi truyền tải."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2165,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "hiện tượng tự cảm.",
+    "hiện tượng cảm ứng điện từ.",
+    "từ trường quay.",
+    "tác dụng của lực từ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hoạt động của máy biến áp dựa trên</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp gồm hai cuộn dây có số vòng khác nhau quấn trên cùng một lõi sắt từ.</p><p class=\"text-base leading-relaxed my-2\">Khi đặt điện áp xoay chiều vào cuộn sơ cấp, dòng điện xoay chiều sinh ra từ thông biến thiên trong lõi sắt.</p><p class=\"text-base leading-relaxed my-2\">Từ thông biến thiên này xuyên qua cuộn thứ cấp và gây ra suất điện động cảm ứng trong cuộn đó.</p><p class=\"text-base leading-relaxed my-2\">Đây chính là hiện tượng cảm ứng điện từ, nên đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn cảm ứng điện từ với tự cảm: tự cảm chỉ là trường hợp riêng của một cuộn dây.",
+    "C": "Lẫn máy biến áp với động cơ không đồng bộ, loại thiết bị mới dùng từ trường quay.",
+    "D": "Lẫn với động cơ điện: lực từ tác dụng lên dòng điện không phải nguyên tắc của máy biến áp."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2168,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 3,
+   "options": [
+    "500 vòng.",
+    "400 vòng.",
+    "600 vòng.",
+    "200 vòng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong cuộn thứ cấp của máy biến áp có số vòng bằng 1000 xuất hiện suất điện động bằng 600 V. Nếu máy biến áp được nối vào mạng với hiệu điện thế 120 V thì số vòng trong cuộn sơ cấp là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$; suất điện động cuộn thứ cấp để hở bằng điện áp thứ cấp $U_2=600$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{120}{600}=\\dfrac{N_1}{1000}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_1=\\dfrac{120\\cdot1000}{600}=200$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A. $N_1=500$ cho $U_1=300$ V.<br>B. $N_1=400$ cho $U_1=240$ V.<br>C. $N_1=600$ cho $U_1=360$ V; cả ba đều khác $120$ V trong đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm tỉ số: lấy $N_1$ tính theo tỉ lệ $U_1/U_2$ sai, không khớp phép tính $\\dfrac{120}{600}\\times 1000$.",
+    "B": "Tính sai phép nhân chia trong tỉ lệ $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$, không ra đúng $N_1=N_2\\cdot\\dfrac{U_1}{U_2}$.",
+    "C": "Nhầm $U_2=600$ V với $N$: lấy 600 vòng mà không áp dụng tỉ số $\\dfrac{U_1}{U_2}$ cho $N_2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2169,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "360 vòng.",
+    "180 vòng.",
+    "120 vòng.",
+    "90 vòng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp có cuộn sơ cấp gồm 3300 vòng dây. Mắc cuộn sơ cấp vào mạng điện xoay chiều có hiệu điện thế hiệu dụng 220 V thì ở hai đầu cuộn thứ cấp để hở có một hiệu điện thế hiệu dụng 12 V. Bỏ qua hao phí của máy biến áp. Số vòng dây của cuộn thứ cấp bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua hao phí, cuộn thứ cấp để hở: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{220}{12}=\\dfrac{3300}{N_2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_2=\\dfrac{3300\\cdot12}{220}=180$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A. $N_2=360$ cho $U_2=\\dfrac{220\\cdot360}{3300}=24$ V, gấp đôi $12$ V.<br>C. $N_2=120$ cho $U_2=8$ V.<br>D. $N_2=90$ cho $U_2=6$ V; đều khác $12$ V trong đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính sai hệ số: nhân với $\\dfrac{24}{220}$ thay vì $\\dfrac{12}{220}$, ra gấp đôi giá trị cần tìm.",
+    "C": "Chia nhầm tỉ số $\\dfrac{N_2}{N_1}=\\dfrac{U_2}{U_1}$, làm tròn sai khi tính $3300\\times\\dfrac{12}{220}$.",
+    "D": "Tính sai phép chia, lấy kết quả bằng nửa giá trị của $N_2=N_1\\dfrac{U_2}{U_1}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5322,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "biến đổi điện áp xoay chiều nhưng không làm thay đổi tần số dòng điện.",
+    "biến đổi điện áp xoay chiều cả về độ lớn và tần số của dòng điện.",
+    "không tiêu thụ điện năng, chỉ chuyển hoá điện áp của dòng điện.",
+    "hoạt động dựa trên hiện tượng cảm ứng điện từ có phần lõi sắt là nam châm vĩnh cửu."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp là thiết bị</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp là thiết bị biến đổi điện áp xoay chiều nhưng không làm thay đổi tần số dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn việc đổi điện áp với đổi tần số: máy biến áp giữ nguyên tần số dòng điện.",
+    "C": "Phát biểu này không đủ: máy biến áp thực tế vẫn hao phí điện năng do toả nhiệt.",
+    "D": "Nhầm lõi sắt non (từ hoá tạm thời) với nam châm vĩnh cửu: lõi là thép kĩ thuật điện."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5323,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
+   "options": [
+    "Máy biến áp có thể tăng điện áp.",
+    "Máy biến áp có thể giảm điện áp.",
+    "Máy biến áp có thể thay đổi tần số dòng điện xoay chiều.",
+    "Máy biến áp có tác dụng biến đổi cường độ dòng điện."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhận xét nào sau đây về máy biến áp là <strong class=\"font-bold\">không đúng</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp là thiết bị biến đổi điện áp xoay chiều nhưng không làm thay đổi tần số dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: máy biến áp có $N_2 \\gt N_1$ sẽ làm tăng điện áp.",
+    "B": "Phát biểu này đúng: máy biến áp có $N_2 \\lt N_1$ sẽ làm giảm điện áp.",
+    "D": "Phát biểu này đúng: điện áp đổi thì cường độ dòng điện cũng đổi theo tỉ lệ nghịch."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5325,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "$\\frac{U_{1}}{U_{2}}=\\frac{N_{2}}{N_{1}}.$",
+    "$\\frac{U_{1}}{U_{2}}=\\frac{N_{1}}{N_{2}}.$",
+    "$\\frac{U_{1}}{U_{2}}=\\sqrt{\\frac{N_{1}}{N_{2}}}.$",
+    "$\\frac{U_{1}}{U_{1}}=\\sqrt{\\frac{N_{2}}{N_{1}}}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong máy biến áp lý tưởng, với $U_{1}$ và $U_{2}$ lần lượt là điện áp hiệu dụng giữa hai đầu cuộn dây sơ cấp và cuộn dây thứ cấp, với $N_{1}$ và $N_{2}$ lần lượt là số vòng dây của cuộn sơ cấp và thứ cấp. Hệ thức liên hệ nào sau đây là <strong class=\"font-bold\">đúng</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng có hệ thức giữa điện áp và số vòng dây của cuộn sơ cấp và thứ cấp:</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_{1}}{U_{2}}=\\dfrac{N_{1}}{N_{2}}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $U_1$, $N_1$ là điện áp hiệu dụng và số vòng dây của cuộn sơ cấp; $U_2$, $N_2$ là của cuộn thứ cấp.</p><p class=\"text-base leading-relaxed my-2\">Phương án A đảo ngược tỉ số. Phương án C và D sai vì điện áp tỉ lệ thuận với số vòng dây, không tỉ lệ với căn bậc hai; riêng D còn có $U_1$ ở cả tử và mẫu nên vô nghĩa.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đảo ngược tỉ số vòng dây: lấy $\\frac{N_2}{N_1}$ thay vì $\\frac{N_1}{N_2}$ cho $\\frac{U_1}{U_2}$.",
+    "C": "Tự thêm căn bậc hai vào tỉ số: điện áp tỉ lệ trực tiếp với số vòng, không phải căn.",
+    "D": "Viết sai vế trái $\\frac{U_1}{U_1}$ và thêm căn bậc hai: sai cả đại lượng lẫn dạng tỉ lệ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5326,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
+   "options": [
+    "dòng điện xoay chiều chạy trong cuộn dây sơ cấp.",
+    "của dòng điện xoay chiều chạy từ cuộn sơ cấp sang cuộn thứ cấp.",
+    "của dòng điện cảm ứng xuất hiện trong lõi thép khi có sự biến thiên từ thông qua lõi thép.",
+    "của dòng điện xoay chiều chạy trong cuộn thứ cấp nối với mạch ngoài."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Lõi máy biến áp nóng lên khi hoạt động chủ yếu là do tác dụng nhiệt của</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hoạt động của máy biến áp dựa trên hiện tượng cảm ứng điện từ, khi từ thông qua lõi thép biến thiên làm xuất hiện dòng điện cảm ứng (dòng điện Foucault) gây ra tác dụng nhiệt trong lõi thép.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn nhiệt Jun ở cuộn dây với nhiệt trong lõi thép: lõi nóng chủ yếu do dòng Foucault.",
+    "B": "Hiểu sai dòng điện chạy từ sơ cấp sang thứ cấp: hai cuộn không nối trực tiếp, chỉ ghép qua từ thông.",
+    "D": "Lẫn nhiệt toả ở cuộn thứ cấp với nhiệt toả ngay trong lõi thép do từ thông biến thiên."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5327,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
+   "options": [
+    "không bức xạ sóng điện từ.",
+    "không tiêu thụ điện năng.",
+    "có thể tạo ra các hiệu điện thế theo yêu cầu sử dụng.",
+    "không có sự hao phí nhiệt do dòng điện Foucault."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một trong những ưu điểm của máy biến áp trong sử dụng là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp là thiết bị biến đổi điện áp xoay chiều nên <strong class=\"font-bold\">có thể</strong> tạo ra các hiệu điện thế theo yêu cầu sử dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng máy biến áp không bức xạ sóng điện từ, bỏ qua từ trường biến thiên ở xung quanh.",
+    "B": "Lẫn máy biến áp lí tưởng với thực tế: máy thật vẫn tiêu thụ điện năng do hao phí.",
+    "D": "Bỏ qua dòng Foucault: dù dùng lá thép mỏng chỉ giảm được, không triệt tiêu được hao phí nhiệt."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5328,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "Dùng lõi sắt có điện trở suất nhỏ.",
+    "Dùng dây có điện trở suất nhỏ làm dây quấn biến áp.",
+    "Dùng lõi sắt gồm nhiều lá sắt mỏng ghép cách điện với nhau.",
+    "Đặt các lá sắt của lõi sắt song song với mặt phẳng chứa các đường sức từ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biện pháp nào sau đây <strong class=\"font-bold\">không góp phần</strong> tăng hiệu suất của máy biến áp?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng lõi sắt có điện trở suất nhỏ không làm giảm dòng điện Foucault nên không góp phần tăng hiệu suất của máy biến áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: điện trở suất nhỏ làm giảm điện trở dây quấn nên giảm hao phí Jun.",
+    "C": "Phát biểu này đúng: lõi gồm nhiều lá mỏng cách điện làm tăng điện trở lõi, giảm dòng Foucault.",
+    "D": "Phát biểu này đúng: lá sắt song song với đường sức từ làm giảm dòng Foucault trong lõi."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5330,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "tăng cường dòng điện, giảm điện áp.",
+    "giảm cường độ dòng điện, tăng điện áp.",
+    "tăng cường độ dòng điện, tăng điện áp.",
+    "giảm cường độ dòng điện, giảm điện áp."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $N_{1}$ là số vòng dây của cuộn sơ cấp, $N_{2}$ là số vòng dây của cuộn thứ cấp của một máy biến áp. Biết $N_{1} >N_{2}$, máy biến áp có tác dụng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy biến áp lý tưởng ta có $\\frac{N_{1}}{N_{2}}=\\frac{U_{1}}{U_{2}}=\\frac{I_{2}}{I_{1}}>1$, tức $U_1>U_2$ (giảm điện áp ở thứ cấp) và $I_2>I_1$ (tăng cường độ dòng điện ở thứ cấp).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đảo ngược cả hai quan hệ: với $N_1 \\gt N_2$ thì dòng thứ cấp tăng còn điện áp giảm.",
+    "C": "Cho rằng điện áp và dòng điện cùng tăng, quên công suất hai cuộn xấp xỉ bằng nhau.",
+    "D": "Cho rằng điện áp và dòng điện cùng giảm, quên $U_1I_1=U_2I_2$ nên dòng và áp biến đổi ngược chiều."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5331,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "Máy biến áp có vai trò quan trọng trong chuyển đổi dòng một chiều thành dòng xoay chiều giúp dòng điện xoay chiều được sử dụng rộng rãi hiện nay.",
+    "Máy biến áp có vai trò lớn trong truyền tải điện năng đi xa, giúp giảm hao phí trên đường truyền.",
+    "Máy biến áp có vai trò quan trọng trong truyền tải dòng điện xoay chiều giúp tăng điện áp trước khi truyền và giảm điện áp ở nơi sử dụng.",
+    "Máy biến áp có vai trò lớn trong việc giảm chi phí truyền tải điện năng từ nhà máy đến nơi sử dụng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhận định nào sau đây là <strong class=\"font-bold\">không đúng</strong> khi nói về vai trò của máy biến áp trong truyền tải điện năng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp hoạt động dựa trên hiện tượng cảm ứng điện từ nên không hoạt động với dòng điện một chiều, do đó không thể biến dòng điện một chiều thành dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: tăng điện áp khi truyền đi làm giảm dòng điện nên giảm hao phí $RI^2$.",
+    "C": "Phát biểu này đúng: máy tăng áp đặt ở nhà máy, máy hạ áp đặt ở nơi tiêu thụ.",
+    "D": "Phát biểu này đúng: giảm hao phí điện năng trên đường dây nên giảm được chi phí truyền tải."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5332,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 3,
+   "options": [
+    "10 V.",
+    "$25\\sqrt{2}\\,V.$",
+    "$10\\sqrt{2}\\,V.$",
+    "25 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có tỉ số giữa số vòng dây của cuộn sơ cấp và số vòng dây của cuộn thứ cấp là 8. Đặt điện áp xoay chiều có giá trị hiệu dụng 200 V vào hai đầu cuộn sơ cấp thì điện áp hiệu dụng hai đầu cuộn thứ cấp để hở là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ (đề cho $U_1$ hiệu dụng nên $U_2$ cũng hiệu dụng).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$U_2=\\dfrac{U_1}{8}=\\dfrac{200}8=25\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($25\\sqrt2$ V) nhân thêm $\\sqrt2$ như thể đổi sang giá trị cực đại, trong khi 200 V vốn đã là hiệu dụng. A (10 V) và C ($10\\sqrt2$ V) cần tỉ số $\\dfrac{N_1}{N_2}=20$ hoặc $\\dfrac{200}{10\\sqrt2}\\approx14{,}1$, không phải $8$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chia nhầm cho 20 thay vì cho tỉ số 8, tính $U_2=U_1/20$.",
+    "B": "Lẫn điện áp hiệu dụng với biên độ, chia 8 rồi nhân thêm $\\sqrt{2}$ không cần thiết.",
+    "C": "Nhân thêm $\\sqrt{2}$ cho giá trị hiệu dụng và chia nhầm cho 20, lệch cả hai bước."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5333,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "100 vòng.",
+    "50 vòng.",
+    "500 vòng.",
+    "25 vòng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng dây, mắc vào mạng điện xoay chiều có điện áp $U_{1}$ = 200 V, khi đó điện áp ở hai đầu cuộn thứ cấp để hở là $U_{2}$ = 10 V. Số vòng dây ở cuộn thứ cấp là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$N_2=N_1\\dfrac{U_2}{U_1}=1000\\cdot\\dfrac{10}{200}=50$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tỉ số $\\dfrac{N_1}{N_2}$ phải bằng $\\dfrac{200}{10}=20$. A (100 vòng), C (500 vòng) và D (25 vòng) cho tỉ số $10$, $2$ và $40$, đều khác $20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy nhầm tỉ số điện áp là $1/10$ thay vì $1/20$ khi suy ra $N_2$.",
+    "C": "Đảo ngược tỉ số $N_2/N_1$ và tính sai bậc độ lớn, lấy $U_1/U_2$ rồi chia cho 2.",
+    "D": "Chia sai khi tính $\\frac{10}{200}\\cdot 1000$, ra nửa đáp số đúng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5334,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "2.",
+    "4.",
+    "0,25.",
+    "0,5."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp hiệu dụng giữa hai đầu cuộn thứ cấp và điện áp hiệu dụng giữa hai đầu cuộn sơ cấp của một máy biến áp lí tưởng khi không có tải lần lượt là 55 V và 220 V. Tỉ số giữa số vòng dây cuộn sơ cấp và số vòng dây cuộn thứ cấp bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng không tải: $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$, với $U_1$ ở cuộn sơ cấp.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N_1}{N_2}=\\dfrac{U_1}{U_2}=\\dfrac{220}{55}=4$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (0,25) là tỉ số ngược $\\dfrac{N_2}{N_1}=\\dfrac{55}{220}$, tức đảo sơ cấp và thứ cấp. A (2) và D (0,5) không bằng $\\dfrac{220}{55}=4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính sai phép chia $\\frac{220}{55}$, lấy kết quả 2 thay vì 4.",
+    "C": "Đảo tỉ số: tính $N_2/N_1=U_2/U_1$ thay vì $N_1/N_2$ như đề hỏi.",
+    "D": "Đảo tỉ số thành $U_2/U_1$ rồi tính sai thêm một bước, ra 0,5."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5337,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
+   "options": [
+    "có thể tăng hoặc giảm.",
+    "tăng lên.",
+    "giảm đi.",
+    "không đổi."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy tăng áp lí tưởng, nếu giữ nguyên điện áp đầu vào cuộn sơ cấp và cùng tăng số vòng dây của cuộn sơ cấp và thứ cấp lên một lượng như nhau thì điện áp đầu ra của cuộn thứ cấp khi cuộn thứ cấp để hở so với điện áp lúc đầu</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có $\\frac{U_{1}}{U_{2}}=\\frac{N_{1}}{N_{2}}\\ (1)$. Khi tăng số vòng ở mỗi cuộn dây lên n vòng thì $\\frac{U_{1}}{U_{2}'}=\\frac{N_{1}+n}{N_{2}+n}\\ (2)$.</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2) suy ra $\\frac{U'_{2}}{U_{2}}=\\frac{N_{1}}{N_{2}}\\cdot\\frac{N_{2}+n}{N_{1}+n}=\\frac{N_{1}N_{2}+N_{1}n}{N_{1}N_{2}+N_{2}n}$. Vì máy tăng áp nên $N_{2}>N_{1}\\Rightarrow \\frac{N_{1}N_{2}+N_{1}n}{N_{1}N_{2}+N_{2}n} <1\\Rightarrow U'_{2}<U_{2}$: điện áp đầu ra giảm đi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu mơ hồ, bỏ qua điều kiện máy tăng áp $N_2\\gt N_1$ nên kết quả xác định.",
+    "B": "Tưởng thêm vòng ở cả hai cuộn làm điện áp ra tăng, không so sánh $\\frac{N_1+n}{N_2+n}$ với $\\frac{N_1}{N_2}$.",
+    "D": "Nghĩ thêm cùng số vòng ở hai cuộn thì tỉ số vòng không đổi; thực ra hiệu số vòng mới không đổi."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5338,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 3,
+   "options": [
+    "440 V.",
+    "44 V.",
+    "110 V.",
+    "11 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp gồm 1000 vòng, cuộn thứ cấp gồm 50 vòng. Điện áp hiệu dụng giữa hai đầu cuộn sơ cấp là 220 V. Bỏ qua hao phí. Điện áp hiệu dụng giữa hai đầu cuộn thứ cấp để hở là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, thứ cấp để hở: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$U_2=U_1\\dfrac{N_2}{N_1}=220\\cdot\\dfrac{50}{1000}=11\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: cuộn thứ cấp ít vòng hơn nên đây là máy hạ áp, $U_2\\lt U_1$ theo tỉ lệ $\\dfrac{1}{20}$. A (440 V) lớn hơn $U_1$ nên là tăng áp, trái với $N_2\\lt N_1$. B (44 V) và C (110 V) ứng với tỉ lệ $\\dfrac15$ và $\\dfrac12$, không phải $\\dfrac1{20}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhân $U_1$ với tỉ số $N_1/N_2$ nhưng lại tính nhầm thành hạ áp thành tăng áp.",
+    "B": "Chia sai bậc độ lớn: lấy $\\frac{50}{1000}\\cdot 220$ ra 44 thay vì 11.",
+    "C": "Lấy nhầm tỉ số $N_2/N_1$ là $1/2$ thay vì $1/20$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5340,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 3,
+   "options": [
+    "240 V.",
+    "60 V.",
+    "360 V.",
+    "40 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có số vòng dây của cuộn sơ cấp nhiều hơn số vòng dây của cuộn thứ cấp là 1200 vòng, tổng số vòng dây của hai cuộn là 2400 vòng. Nếu đặt vào hai đầu cuộn sơ cấp một điện áp xoay chiều có giá trị hiệu dụng 120 V thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tìm số vòng mỗi cuộn từ hai dữ kiện, rồi dùng $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ (máy lí tưởng, thứ cấp để hở).</p><p class=\"text-base leading-relaxed my-2\">$N_1-N_2=1200$ và $N_1+N_2=2400$ nên $N_1=1800$, $N_2=600$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$U_2=U_1\\dfrac{N_2}{N_1}=120\\cdot\\dfrac{600}{1800}=40\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (360 V) $=120\\cdot\\dfrac{1800}{600}$, tức nhân với $\\dfrac{N_1}{N_2}$ thay vì $\\dfrac{N_2}{N_1}$. A (240 V) và B (60 V) ứng với tỉ lệ $2$ và $\\dfrac12$, không phải $\\dfrac13$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm $N_1\\gt N_2$ thành tăng áp: nhân $U_1$ với 2, không giải $N_1$, $N_2$ từ hệ.",
+    "B": "Lấy tỉ số $N_2/N_1=1/2$ do nhầm số vòng, bỏ qua bước giải hệ tổng và hiệu.",
+    "C": "Đảo tỉ số và dùng $N_1/N_2=3$ nhân với $U_1$, như thể máy tăng áp."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5342,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 0,
+   "options": [
+    "9,37 V.",
+    "8,33 V.",
+    "7,5 V.",
+    "7,78 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có hiệu suất bằng 1 được nối với nguồn xoay chiều có điện áp hiệu dụng 5 V. Biết số vòng dây của cuộn sơ cấp và thứ cấp lần lượt là 100 vòng và 150 vòng. Do ở cuộn sơ cấp có 10 vòng dây bị quấn ngược nên điện áp thu được ở cuộn thứ cấp là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Một vòng quấn ngược sinh suất điện động ngược chiều, triệt tiêu suất điện động của một vòng quấn đúng: mỗi vòng ngược làm mất 2 vòng. Vậy số vòng sơ cấp hiệu dụng là $N_1-2n$.</p><p class=\"text-base leading-relaxed my-2\">$N_1-2n=100-2\\cdot10=80$ vòng.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1-2n}=\\dfrac{150}{80}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_2=5\\cdot\\dfrac{150}{80}=9{,}375\\approx9{,}37\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (8,33 V) $=5\\cdot\\dfrac{150}{90}$, tức chỉ trừ 10 vòng thay vì 20. C (7,5 V) $=5\\cdot\\dfrac{150}{100}$, tức bỏ qua vòng quấn ngược. D (7,78 V) ứng với số vòng hiệu dụng $\\approx96{,}4$, không bằng $80$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chỉ trừ 10 vòng khỏi sơ cấp, quên mỗi vòng quấn ngược còn triệt tiêu thêm một vòng đúng.",
+    "C": "Bỏ qua các vòng quấn ngược, áp dụng thẳng $\\frac{U_1}{U_2}=\\frac{N_1}{N_2}$ với 100 vòng.",
+    "D": "Trừ 10 vòng ở cả thứ cấp lẫn sơ cấp, trong khi vòng quấn ngược chỉ nằm ở sơ cấp."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5343,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 1,
+   "options": [
+    "10 V",
+    "12,5 V",
+    "17,5 V",
+    "15 V"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đặt vào hai đầu cuộn sơ cấp của một máy biến áp lí tưởng (bỏ qua hao phí) một điện áp xoay chiều có giá trị hiệu dụng không đổi thì điện áp hiệu dụng giữa hai đầu cuộn thứ cấp để hở là 20 V. Ở cuộn thứ cấp, nếu tăng thêm 60 vòng thì điện áp hiệu dụng giữa hai đầu để hở của nó là 25 V, nếu giảm bớt 90 vòng thì điện áp đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, sơ cấp giữ nguyên nên $U_2$ tỉ lệ thuận với $N_2$: $\\dfrac{U_2}{N_2}=\\mathrm{const}$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $\\dfrac{20}{N_2}$; sau khi tăng 60 vòng: $\\dfrac{25}{N_2+60}$. Bằng nhau nên $25N_2=20(N_2+60)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_2=240$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Giảm 90 vòng: $N_2'=150$ vòng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$U_2'=20\\cdot\\dfrac{150}{240}=12{,}5\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (15 V) $=20-5$, tức giảm 5 V như khi tăng 60 vòng, nhưng giảm 90 vòng làm giảm $7{,}5$ V. C (17,5 V) $=25-7{,}5$, tức lấy mốc 25 V (đã tăng 60 vòng) làm giá trị gốc thay vì 20 V. A (10 V) ứng với $N_2'=120$ vòng, không bằng 150.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đoán độ giảm điện áp mà không tìm $N_2$ rồi lấy $N_2-90$ để tính tỉ lệ.",
+    "C": "Lấy mốc 25 V (ứng với $N_2+60$) rồi trừ 90 vòng, thay vì trừ từ $N_2$ ban đầu.",
+    "D": "Trừ nhầm 60 vòng (số vòng đã thêm) thay vì 90 vòng khi tính số vòng thứ cấp mới."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5344,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "là thiết bị biến đổi điện áp và tần số của dòng điện xoay chiều.",
+     "answer": false
+    },
+    {
+     "text": "có hai cuộn dây đồng với số vòng khác nhau quấn trên lõi thép.",
+     "answer": true
+    },
+    {
+     "text": "có cuộn dây nối với mạng điện xoay chiều được gọi là cuộn thứ cấp.",
+     "answer": false
+    },
+    {
+     "text": "hoạt động dựa vào hiện tượng cảm ứng điện từ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp gồm hai cuộn dây quấn trên lõi thép, hoạt động nhờ cảm ứng điện từ.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Máy biến áp chỉ biến đổi điện áp xoay chiều, tần số dòng điện ở cuộn thứ cấp bằng tần số ở cuộn sơ cấp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cấu tạo gồm hai cuộn dây đồng có số vòng khác nhau quấn trên một lõi thép kĩ thuật điện.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Cuộn nối với mạng điện xoay chiều là cuộn sơ cấp; cuộn thứ cấp nối với tải tiêu thụ.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Dòng xoay chiều ở cuộn sơ cấp tạo từ thông biến thiên trong lõi, gây ra suất điện động cảm ứng ở cuộn thứ cấp.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5345,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Máy hàn điện hoạt động theo nguyên tắc biến áp, còn gọi máy biến thế hàn. Máy biến áp này</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "là máy hạ áp.",
+     "answer": true
+    },
+    {
+     "text": "có tiết diện của dây dẫn ở cuộn sơ cấp lớn hơn so với cuộn thứ cấp.",
+     "answer": false
+    },
+    {
+     "text": "có cuộn sơ cấp nhiều vòng dây hơn so với cuộn thứ cấp.",
+     "answer": true
+    },
+    {
+     "text": "có thể sử dụng điện không đổi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hồ quang hàn cần điện áp chỉ vài chục vôn nhưng dòng rất lớn, trong khi lưới điện là 220 V, nên máy hàn là máy hạ áp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng ở cuộn thứ cấp rất lớn nên dây thứ cấp có tiết diện lớn hơn dây sơ cấp, chứ không phải sơ cấp lớn hơn thứ cấp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Máy hạ áp có $U_2\\lt U_1$ nên $N_1\\gt N_2$: cuộn sơ cấp nhiều vòng hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Máy biến áp chỉ hoạt động với dòng xoay chiều vì cần từ thông biến thiên; dòng không đổi không tạo suất điện động cảm ứng ở cuộn thứ cấp.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5346,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi nói về máy biến áp, phát biểu nào <strong class=\"font-bold\">đúng</strong>, phát biểu nào <strong class=\"font-bold\">sai</strong>?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Máy biến áp được ứng dụng trong truyền tải điện năng.",
+     "answer": true
+    },
+    {
+     "text": "Máy biến áp được ứng dụng để ổn định tần số của dòng điện.",
+     "answer": false
+    },
+    {
+     "text": "Để tránh dòng điện Foucault lõi thép của máy được làm bằng những lá thép mỏng ghép cách điện với nhau.",
+     "answer": true
+    },
+    {
+     "text": "Để tránh dòng điện Foucault cần đặt các lá thép của lõi thép song song với mặt phẳng chứa các đường sức từ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a. Máy biến áp được ứng dụng trong truyền tải điện năng.</p><p class=\"text-base leading-relaxed my-2\">b. Máy biến áp không làm thay đổi tần số của dòng điện.</p><p class=\"text-base leading-relaxed my-2\">c. Để tránh dòng điện Foucault, lõi thép của máy được làm bằng những lá thép mỏng ghép cách điện với nhau.</p><p class=\"text-base leading-relaxed my-2\">d. Khi các lá thép của lõi thép đặt song song với mặt phẳng chứa các đường sức từ thì trong các lá thép vẫn sinh ra dòng điện Foucault gây nóng máy; cần đặt các lá thép song song với đường sức từ (dọc theo đường sức) để hạn chế dòng Foucault, không phải vuông góc như trên.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5347,
+  "chu_de": "Máy biến áp",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B8_bon_y_cung_dap_an",
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đối với máy biến áp lý tưởng thì</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "từ thông qua mỗi vòng dây có giá trị tức thời bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "ở hai đầu cuộn thứ cấp điện áp hiệu dụng tăng bao nhiêu lần thì cường độ hiệu dụng qua cuộn này giảm bấy nhiêu lần.",
+     "answer": true
+    },
+    {
+     "text": "tỷ số điện áp hiệu dụng ở hai đầu cuộn thứ cấp và cuộn sơ cấp tỷ lệ với tỷ số số vòng dây của hai cuộn.",
+     "answer": true
+    },
+    {
+     "text": "dòng điện cảm ứng xoay chiều ở tải tiêu thụ biến thiên cùng tần số với dòng điện trong cuộn sơ cấp.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Máy lí tưởng không có từ thông rò nên từ thông qua mỗi vòng dây (cả hai cuộn) có giá trị tức thời bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Công suất hai cuộn bằng nhau: $U_1I_1=U_2I_2$, nên $U_2$ tăng bao nhiêu lần thì $I_2$ giảm bấy nhiêu lần.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Máy biến áp không làm đổi tần số, dòng ở tải có cùng tần số với dòng ở cuộn sơ cấp.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5348,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp có</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "số vòng dây ở cuộn dây mắc vào nguồn lớn hơn cuộn dây mắc với tải tiêu thụ là máy tăng áp.",
+     "answer": false
+    },
+    {
+     "text": "cường độ dòng điện trong cuộn dây nối với nguồn lớn hơn cường độ trong cuộn dây nối với tải là máy tăng áp.",
+     "answer": true
+    },
+    {
+     "text": "công suất ở cuộn thứ cấp gần bằng công suất ở cuộn sơ cấp.",
+     "answer": true
+    },
+    {
+     "text": "dòng điện trong cuộn dây nối với tải tiêu thụ lớn hơn trong cuộn dây nối với nguồn là máy giảm áp.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Cuộn nối nguồn là sơ cấp, có $N_1\\gt N_2$ nên $U_2=U_1\\dfrac{N_2}{N_1}\\lt U_1$: đó là máy hạ áp, không phải tăng áp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U_1I_1\\approx U_2I_2$; $I_1\\gt I_2$ thì $U_2\\gt U_1$: máy tăng áp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hao phí của máy biến áp rất nhỏ nên $P_2\\approx P_1$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $I_2\\gt I_1$ thì $U_2\\lt U_1$: máy hạ áp.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5351,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Máy biến áp",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp dùng để biến đổi điện áp xoay chiều có giá trị hiệu dụng từ 220 V về 110 V. Biết cuộn sơ cấp có số vòng 2000 vòng.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cần dùng máy hạ áp để biến đổi điện áp xoay chiều từ 220 V về 110 V.",
+     "answer": true
+    },
+    {
+     "text": "Có thể dùng máy biến áp trên để biến đổi hiệu điện thế của acquy từ 12 V lên 24 V.",
+     "answer": false
+    },
+    {
+     "text": "Số vòng dây của cuộn thứ cấp là 1000 vòng.",
+     "answer": true
+    },
+    {
+     "text": "Giả sử máy biến áp trên ở cuộn thứ cấp có 20 vòng bị quấn ngược thì tổng số vòng dây thực tế được quấn trên cuộn thứ cấp là 1020 vòng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $U_2=110\\ V\\lt U_1=220\\ V$ nên cần máy hạ áp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Máy biến áp chỉ hoạt động với dòng xoay chiều; acquy cho điện áp một chiều không đổi nên không biến đổi được từ 12 V lên 24 V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{N_2}{N_1}=\\dfrac{U_2}{U_1}$ nên $N_2=2000\\cdot\\dfrac{110}{220}=1000$ vòng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nếu có 20 vòng quấn ngược thì chúng triệt tiêu 20 vòng thuận: số vòng hiệu dụng $N_2-2\\cdot20=1000$ nên số vòng thực tế $N_2=1040$ vòng, không phải 1020 vòng.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5352,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Máy biến áp",
+   "answer": "70",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp gồm 2400 vòng dây, cuộn thứ cấp gồm 800 vòng dây. Nối hai đầu cuộn sơ cấp với điện áp xoay chiều có giá trị hiệu dụng 210 V. Điện áp hai đầu cuộn thứ cấp khi máy biến áp hoạt động không tải bằng bao nhiêu vôn?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{N_2}{N_1}=210\\cdot\\dfrac{800}{2400}=70$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 70 V.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5354,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Máy biến áp",
+   "answer": "2200",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến thế có cuộn sơ cấp 1000 vòng dây được mắc vào mạng điện xoay chiều có hiệu điện thế hiệu dụng 220 V. Khi đó hiệu điện thế hiệu dụng ở hai đầu cuộn thứ cấp để hở là 484 V. Bỏ qua mọi hao phí của máy biến thế. Số vòng dây của cuộn thứ cấp là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">$N_2=N_1\\dfrac{U_2}{U_1}=1000\\cdot\\dfrac{484}{220}=2200$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2200 vòng.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5356,
+  "chu_de": "Máy biến áp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Máy biến áp",
+   "answer": "2000",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp có lõi đối xứng gồm 4 nhánh nhưng chỉ có hai nhánh được quấn hai cuộn dây. Khi mắc một cuộn dây vào điện áp xoay chiều thì các đường sức từ do nó sinh ra không bị thoát ra ngoài và được chia đều cho các nhánh còn lại. Khi mắc cuộn 1 (có 1000 vòng) vào điện áp hiệu dụng 60 V thì ở cuộn 2 khi để hở có điện áp hiệu dụng là 40 V. Số vòng dây của cuộn 2 là bao nhiêu?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lõi 4 nhánh, cuộn 1 sinh từ thông $\\Phi$ chia đều cho 3 nhánh còn lại, nên cuộn 2 chỉ nhận $\\dfrac\\Phi3$; tỉ số điện áp là $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\cdot\\dfrac13$.</p><p class=\"text-base leading-relaxed my-2\">$N_2=3N_1\\dfrac{U_2}{U_1}=3\\cdot1000\\cdot\\dfrac{40}{60}=2000$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2000 vòng.</p>",
+   "difficultySource": null
+  }
+ }
+]
