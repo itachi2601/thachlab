@@ -1,0 +1,524 @@
+[
+ {
+  "id": 1481970,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "xuất hiện dòng điện không đổi.",
+    "không xuất hiện dòng điện.",
+    "xuất hiện dòng điện xoay chiều.",
+    "xuất hiện dòng điện có cường độ lớn dần."
+   ],
+   "question": "Nối hai đầu khung dây với điện trở  $R$  thành một mạch kín, trong mạch sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí: khung dây phẳng diện tích S quay đều quanh trục vuông góc với B trong từ trường đều làm từ thông qua khung biến thiên điều hoà theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Khi nối khung dây với điện trở R thành mạch kín, suất điện động cảm ứng biến thiên điều hoà sinh ra dòng điện biến thiên điều hoà theo thời gian trong mạch.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: trong mạch xuất hiện dòng điện xoay chiều. Chọn đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482019,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "1 hoặc 2.",
+    "2 hoặc 4.",
+    "1, 3 hoặc 5.",
+    "3."
+   ],
+   "question": "Một khung dây dẫn MNPQ quay đều quanh một trục nằm ngang vuông góc với các đường sức của một từ trường đều như hình bên. Suất điện động xoay chiều xuất hiện trong khung dây bằng 0 khi nó ở vị trí<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224562111-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:689.5px;height:auto\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\dfrac{d\\Phi}{dt}$ bằng 0 khi từ thông đạt cực trị (giá trị lớn nhất hoặc nhỏ nhất), vì lúc đó tốc độ biến thiên của từ thông bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=BS\\cos\\alpha$ cực đại khi $\\cos\\alpha=\\pm1$, tức mặt phẳng khung vuông góc với đường sức từ (vectơ pháp tuyến song song với $\\vec B$).</p><p class=\"text-base leading-relaxed my-2\">Trên hình, khung ở vị trí (2) và (4) đứng thẳng, mặt phẳng khung vuông góc với $\\vec B$ nên $\\Phi$ cực đại và $e=0$.</p><p class=\"text-base leading-relaxed my-2\">Khung ở vị trí (1), (3), (5) nằm ngang, mặt phẳng khung song song với $\\vec B$ nên $\\Phi=0$ nhưng tốc độ biến thiên của $\\Phi$ lớn nhất, khi đó $e$ cực đại.</p><p class=\"text-base leading-relaxed my-2\">A sai vì vị trí (1) là khung song song với đường sức, $e$ đang cực đại chứ không bằng 0.</p><p class=\"text-base leading-relaxed my-2\">C và D sai vì (1), (3), (5) đều là vị trí khung song song với $\\vec B$ ($\\Phi=0$, $|e|=E_0$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544916,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "bằng 0",
+    "đạt giá trị cực đại",
+    "bằng nửa giá trị cực đại",
+    "bằng giá trị hiệu dụng"
+   ],
+   "question": "Một khung dây đang quay đều trong từ trường đều. Tại thời điểm mặt khung vuông góc với $\\vec{B}$, suất điện động cảm ứng trong khung",
+   "difficulty": "de",
+   "explanation": "Mặt khung vuông góc $\\vec{B}$ thì từ thông cực đại, lúc này từ thông không biến thiên tức thời, độ dốc bằng 0. Vì $e=-\\Phi'$ nên $e=0$ (bẫy 2, mục III).",
+   "theorySection": 2,
+   "distractorNotes": {
+    "B": "Nhầm \"từ thông cực đại\" với \"từ thông biến thiên nhanh nhất\", trong khi $e$ tỉ lệ với tốc độ biến thiên của $\\Phi$.",
+    "C": "Đoán \"một nửa\" không dựa trên phép tính; tại vị trí này độ dốc của $\\Phi$ bằng 0 nên $e$ triệt tiêu.",
+    "D": "Giá trị hiệu dụng là đặc trưng về nhiệt, không phải giá trị tức thời tại vị trí $\\Phi$ cực đại, nơi $e=0$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544917,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "mặt khung vuông góc với đường sức từ",
+    "mặt khung song song với đường sức từ",
+    "từ thông qua khung đạt giá trị cực đại",
+    "pháp tuyến của khung song song với $\\vec{B}$"
+   ],
+   "question": "Khung dây quay đều quanh trục vuông góc với từ trường đều. Suất điện động cảm ứng trong khung đạt giá trị cực đại khi",
+   "difficulty": "de",
+   "explanation": "Bảng ở bẫy 2 cho thấy khi mặt khung song song $\\vec{B}$ ($\\alpha=90^\\circ$) thì $\\Phi=0$ và $e$ cực đại. Ba phương án còn lại đều ứng với vị trí $\\Phi$ cực đại, khi đó $e=0$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Mặt khung vuông góc đường sức là lúc $\\Phi$ cực đại; khi đó đồ thị $\\Phi$ nằm ngang nên $e=0$.",
+    "C": "Nhầm $e$ tỉ lệ với $\\Phi$; thực ra $e=-\\Phi'$, nên khi $\\Phi$ cực đại thì $e=0$.",
+    "D": "Pháp tuyến song song $\\vec{B}$ nghĩa là $\\alpha=0$: mặt khung vuông góc $\\vec{B}$, $\\Phi$ cực đại và $e=0$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544919,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "nhiệt điện",
+    "tác dụng từ của dòng điện",
+    "lực từ tác dụng lên dòng điện",
+    "cảm ứng điện từ"
+   ],
+   "question": "Cho khung dây quay đều trong từ trường đều để tạo ra suất điện động xoay chiều. Cách này dựa trên hiện tượng",
+   "difficulty": "de",
+   "explanation": "Khi khung quay, từ thông qua khung biến thiên tuần hoàn. Theo định luật Faraday, $e=-\\Phi'$, đó là hiện tượng cảm ứng điện từ (mục II.1).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhiệt điện là biến nhiệt thành điện, còn ở đây suất điện động sinh ra do từ thông qua khung biến thiên.",
+    "B": "Tác dụng từ là dòng điện sinh ra từ trường, ngược với việc từ thông biến thiên sinh ra $e$.",
+    "C": "Lực từ lên dòng điện là nguyên tắc của động cơ; máy phát dựa vào từ thông biến thiên sinh ra suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544923,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một khung dây quay đều quanh trục vuông góc với từ trường đều $\\vec{B}$. Từ thông qua khung là $\\Phi$ và suất điện động cảm ứng là $e$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi từ thông qua khung đạt cực đại thì $e=0$.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động $e$ tỉ lệ với độ lớn của từ thông $\\Phi$ tại cùng thời điểm.",
+     "answer": false
+    },
+    {
+     "text": "Khi mặt khung song song với $\\vec{B}$ thì $\\Phi=0$ và $e$ đạt cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động $e$ sớm pha $\\dfrac{\\pi}{2}$ so với từ thông $\\Phi$.",
+     "answer": false
+    }
+   ],
+   "explanation": "$e=-\\Phi'$ nên $e$ tỉ lệ với tốc độ biến thiên của $\\Phi$, không tỉ lệ với bản thân $\\Phi$. Hai đại lượng vuông pha, trong đó $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Khi $\\Phi$ cực đại, đồ thị $\\Phi$ nằm ngang và độ dốc bằng 0; vì $e=-\\Phi'$ nên $e=0$.",
+    "1": "$e$ tỉ lệ với tốc độ biến thiên của $\\Phi$, nên đúng lúc $\\Phi$ lớn nhất thì $e$ lại bằng 0.",
+    "2": "Mặt khung song song $\\vec{B}$ ứng với $\\alpha=90^\\circ$: $\\cos\\alpha=0$ nên $\\Phi=0$, còn $\\sin\\alpha=1$ nên $e$ cực đại.",
+    "3": "Đổi $\\sin x=\\cos\\left(x-\\dfrac{\\pi}{2}\\right)$ cho pha của $e$ là $\\varphi-\\dfrac{\\pi}{2}$, tức $e$ chậm pha chứ không sớm pha."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544924,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "$E_0=NBS$",
+    "$E_0=NBS\\omega$",
+    "$E_0=\\dfrac{NBS}{\\omega}$",
+    "$E_0=\\dfrac{NBS\\omega}{\\sqrt{2}}$"
+   ],
+   "question": "Khung dây $N$ vòng, diện tích $S$, quay đều với tốc độ góc $\\omega$ quanh trục vuông góc với từ trường đều $B$. Suất điện động cực đại trong khung là",
+   "difficulty": "de",
+   "explanation": "Theo mục II.1, $e=NBS\\omega\\sin(\\omega t+\\varphi)$, nên biên độ là $E_0=NBS\\omega$. Đại lượng $NBS$ là từ thông cực đại $\\Phi_0$, còn chia $\\sqrt{2}$ là ra giá trị hiệu dụng.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "$NBS$ là từ thông cực đại $\\Phi_0$, còn thiếu thừa số $\\omega$ xuất hiện khi đạo hàm theo thời gian.",
+    "C": "Đạo hàm $\\cos(\\omega t+\\varphi)$ làm nhân thêm $\\omega$ chứ không chia; khung quay nhanh hơn thì $E_0$ lớn hơn.",
+    "D": "Chia cho $\\sqrt{2}$ là ra suất điện động hiệu dụng $E$, không phải giá trị cực đại."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544926,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "$E_0$ gấp đôi, $f$ gấp đôi",
+    "$E_0$ gấp đôi, $f$ không đổi",
+    "$E_0$ không đổi, $f$ gấp đôi",
+    "$E_0$ gấp bốn, $f$ gấp đôi"
+   ],
+   "question": "Giữ nguyên $N$, $B$, $S$ của máy phát và tăng tốc độ quay của khung dây lên gấp đôi. Suất điện động cực đại $E_0$ và tần số $f$ thay đổi thế nào?",
+   "difficulty": "trung-binh",
+   "explanation": "$E_0=NBS\\omega$ tỉ lệ với $\\omega$. Mỗi vòng quay cho đúng một chu kì nên $f=n$. Vì vậy cả hai đại lượng đều gấp đôi (thí nghiệm máy phát mini, mục II.1).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Nhầm tần số máy phát cố định như lưới 50 Hz; thực ra $f=n$ nên tăng theo tốc độ quay.",
+    "C": "Quên rằng $E_0=NBS\\omega$ tỉ lệ với $\\omega$.",
+    "D": "$E_0$ tỉ lệ bậc nhất với $\\omega$, không tỉ lệ với bình phương, nên chỉ gấp đôi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544927,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "$E_0$ không đổi, $f$ gấp ba",
+    "$E_0$ gấp ba, $f$ gấp ba",
+    "$E_0$ gấp ba, $f$ không đổi",
+    "$E_0$ gấp chín, $f$ không đổi"
+   ],
+   "question": "Giữ nguyên tốc độ quay, $B$ và $S$, tăng số vòng dây $N$ của khung lên gấp ba. Suất điện động cực đại $E_0$ và tần số $f$ thay đổi thế nào?",
+   "difficulty": "de",
+   "explanation": "$E_0=NBS\\omega$ tỉ lệ bậc nhất với $N$ nên gấp ba. Tần số chỉ do tốc độ quay quyết định nên không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đảo vai trò: $N$ chỉ ảnh hưởng đến biên độ $E_0=NBS\\omega$, còn tần số do tốc độ quay quyết định.",
+    "B": "Tần số bằng số vòng quay mỗi giây, không phụ thuộc vào số vòng dây của khung.",
+    "D": "$E_0$ tỉ lệ bậc nhất với $N$, không tỉ lệ với bình phương, nên chỉ gấp ba."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544928,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "$e=E_0\\cos\\left(\\omega t+\\varphi+\\dfrac{\\pi}{2}\\right)$",
+    "$e=E_0\\cos\\left(\\omega t+\\varphi-\\dfrac{\\pi}{2}\\right)$",
+    "$e=E_0\\cos(\\omega t+\\varphi)$",
+    "$e=E_0\\cos(\\omega t+\\varphi+\\pi)$"
+   ],
+   "question": "Từ thông qua khung dây quay đều là $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$. Biểu thức suất điện động cảm ứng trong khung là",
+   "difficulty": "trung-binh",
+   "explanation": "$e=-\\Phi'=NBS\\omega\\sin(\\omega t+\\varphi)$. Đổi $\\sin x=\\cos\\left(x-\\dfrac{\\pi}{2}\\right)$ thì $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$ (mục II.1).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhầm chiều lệch pha: $\\sin x=\\cos\\left(x-\\dfrac{\\pi}{2}\\right)$ nên $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$, không sớm pha.",
+    "C": "Coi $e$ cùng pha $\\Phi$ là nhầm $e$ tỉ lệ với $\\Phi$, quên rằng $e=-\\Phi'$ gây lệch pha $\\dfrac{\\pi}{2}$.",
+    "D": "Chỉ để ý dấu trừ trong $e=-\\Phi'$ mà quên đạo hàm biến cos thành sin, nên lệch $\\dfrac{\\pi}{2}$ chứ không phải $\\pi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549000,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "<p class=\"text-base leading-relaxed my-2\"><strong>Các phát biểu sau về dòng điện xoay chiều là đúng hay sai?</strong></p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu mạch điện xoay chiều gồm một điện trở và một cuộn dây mắc nối tiếp, thì tần số của dòng điện không ảnh hưởng đến cảm kháng của cuộn dây.",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện xoay chiều có cường độ và điện áp thay đổi theo hàm số sin hoặc cos theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Trong mạch RLC nối tiếp, nếu tần số của dòng điện xoay chiều bằng tần số cộng hưởng của mạch, thì cảm kháng và dung kháng bằng nhau và triệt tiêu lẫn nhau.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tiêu thụ trong mạch điện xoay chiều phụ thuộc vào độ lệch pha giữa điện áp và dòng điện.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $Z_L=2\\pi fL$ phụ thuộc tần số.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Định nghĩa dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cộng hưởng: $Z_L=Z_C$, hai điện áp ngược pha nhau triệt tiêu lẫn nhau, tổng trở $Z=R$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $P=UI\\cos\\varphi$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549015,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều một pha sản xuất ra suất điện động có biểu thức: $e=8\\pi.10^{-3}cos(40\\pi t-\\frac{\\pi}{2})(V)$. Xét tính đúng sai trong các phát biểu sau:</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chu kỳ dao động của dòng điện sinh ra bằng 20s.",
+     "answer": false
+    },
+    {
+     "text": "Từ thông cực đại của máy bằng $2.10^{-4}Wb$.",
+     "answer": true
+    },
+    {
+     "text": "Giá trị hiệu dụng của suất điện động bằng $8\\sqrt{2}\\pi mV$.",
+     "answer": false
+    },
+    {
+     "text": "Nguyên tắc tạo ra dòng điện xoay chiều dựa vào hiện tượng cảm ứng điện từ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ biểu thức: $E_0=8\\pi\\cdot10^{-3}$ V, $\\omega=40\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai: $T=\\dfrac{2\\pi}{\\omega}=0,05$ s, không phải 20 s.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng: $\\Phi_0=\\dfrac{E_0}{\\omega}=\\dfrac{8\\pi\\cdot10^{-3}}{40\\pi}=2\\cdot10^{-4}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">c) Sai: $E=\\dfrac{E_0}{\\sqrt2}=4\\sqrt2\\pi$ mV, không phải $8\\sqrt2\\pi$ mV.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: máy phát xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549019,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "Sử dụng trong các thiết bị gia dụng như tủ lạnh, máy giặt.",
+    "Dùng để sạc pin điện thoại di động.",
+    "Ứng dụng trong hệ thống đèn chiếu sáng công cộng.",
+    "Dùng trong các thiết bị y tế như máy chụp X-quang."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chọn câu <strong>sai</strong> khi nói về ứng dụng của dòng điện xoay chiều trong cuộc sống:</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều dùng trong thiết bị gia dụng, chiếu sáng, thiết bị y tế (máy X-quang dùng máy biến áp).</p><p class=\"text-base leading-relaxed my-2\">Pin chỉ nạp được bằng dòng một chiều, nên 'dùng AC để sạc pin' là phát biểu sai theo cách hiểu thông thường. Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549202,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "số vòng dây N của khung dây.",
+    "tốc độ góc của khung dây.",
+    "diện tích của khung dây.",
+    "độ lớn của cảm ứng từ $B$ của từ trường."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng quay đều quanh một trục vuông góc với các đường sức từ của một cảm ứng từ trường đều $B$. Suất điện động trong khung dây có tần số phụ thuộc vào</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số suất điện động bằng tần số quay: $f=\\frac{\\omega}{2\\pi}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy tần số chỉ phụ thuộc tốc độ góc; $N$, $S$, $B$ chỉ ảnh hưởng biên độ $E_0=NBS\\omega$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549206,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "6,28 V.",
+    "15,71 V.",
+    "11,11 V",
+    "8,88 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây kim loại phẳng có diện tích $S=100 cm^{2}$, có $ N=500$ vòng dây, quay đều với tốc độ 3000 vòng/phút quay quanh trục vuông góc với đường sức của một từ trường đều $ B=0,01T$. Suất điện động cảm ứng xuất hiện trong khung dây có giá trị hiệu dụng bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ góc $\\omega=2\\pi\\cdot\\frac{3000}{60}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=NBS\\omega=500\\cdot0{,}01\\cdot0{,}01\\cdot100\\pi\\approx15{,}71$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$E=\\frac{E_0}{\\sqrt2}\\approx11{,}11$ V.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549207,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "77 rad/s",
+    "78 rad/s.",
+    "80 rad/s.",
+    "79 rad/s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có 200 vòng, diện tích mỗi vòng dây $300 cm^{2}$, được đặt trong một từ trường đều, cảm ứng từ 0,015 T. Cuộn dây có thể quay quanh một trục đối xứng của nó, vuông góc với từ trường thì suất điện động cực đại xuất hiện trong cuộn dây là 7,1 V. Tốc độ góc của khung là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$E_0=NBS\\omega$ nên $\\omega=\\frac{E_0}{NBS}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\frac{7{,}1}{200\\cdot0{,}015\\cdot300\\cdot10^{-4}}=\\frac{7{,}1}{0{,}09}\\approx79$ rad/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549213,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "Phần cảm gọi là Stato; phần ứng gọi là roto",
+    "Phần đứng yên gọi là stato, phần chuyển động gọi là roto.",
+    "Cấu tạo bởi hai bộ phận chính: phần cảm và phần ứng.",
+    "Phần cảm tạo ra từ trường, phần ứng tạo ra suất điện động cảm ứng"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi nói về máy phát điện xoay chiều, điều nào sau đây là <strong>không đúng</strong> ?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phần cảm tạo từ trường, phần ứng tạo suất điện động; phần đứng yên là stato, phần quay là roto.</p><p class=\"text-base leading-relaxed my-2\">Phần cảm có thể là roto (máy có nam châm quay) hoặc stato nên phát biểu A (phần cảm luôn là stato, phần ứng luôn là roto) là không đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552306,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một khung dây quay đều quanh trục vuông góc với từ trường đều $\\vec{B}$. Từ thông qua khung là $\\Phi$ và suất điện động cảm ứng là $e$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Suất điện động $e$ sớm pha $\\dfrac{\\pi}{2}$ so với từ thông $\\Phi$.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động $e$ tỉ lệ với độ lớn của từ thông $\\Phi$ tại cùng thời điểm.",
+     "answer": false
+    },
+    {
+     "text": "Khi mặt khung song song với $\\vec{B}$ thì $\\Phi=0$ và $e$ đạt cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Khi từ thông qua khung đạt cực đại thì $e=0$.",
+     "answer": true
+    }
+   ],
+   "explanation": "$e=-\\Phi'$ nên $e$ tỉ lệ với tốc độ biến thiên của $\\Phi$, không tỉ lệ với bản thân $\\Phi$. Hai đại lượng vuông pha, trong đó $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Đổi $\\sin x=\\cos\\left(x-\\dfrac{\\pi}{2}\\right)$ cho pha của $e$ là $\\varphi-\\dfrac{\\pi}{2}$, tức $e$ chậm pha chứ không sớm pha.",
+    "1": "$e$ tỉ lệ với tốc độ biến thiên của $\\Phi$, nên đúng lúc $\\Phi$ lớn nhất thì $e$ lại bằng 0.",
+    "2": "Mặt khung song song $\\vec{B}$ ứng với $\\alpha=90^\\circ$: $\\cos\\alpha=0$ nên $\\Phi=0$, còn $\\sin\\alpha=1$ nên $e$ cực đại.",
+    "3": "Khi $\\Phi$ cực đại, đồ thị $\\Phi$ nằm ngang và độ dốc bằng 0; vì $e=-\\Phi'$ nên $e=0$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
