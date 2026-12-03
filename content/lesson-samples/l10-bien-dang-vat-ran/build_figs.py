@@ -161,7 +161,6 @@ b += text(352, 270, "dài ? cm", ORG, 17, "middle", "600")
 fig1 = wrap(f"0 0 {VB[1][0]} {VB[1][1]}",
             "Lò xo treo thẳng đứng: chưa treo dài 20 cm, treo một túi 200 g dài 22 cm, treo hai túi chưa biết dài bao nhiêu",
             b, "Hình 1. Cùng một lò xo: chưa treo gì, treo một túi cam, và câu hỏi khi treo hai túi.")
-fig1 = fig1.replace('<figure class="fig"', '<figure class="fig" data-exp="tn-l10-biendang-04"', 1)
 
 # ---------------- Hình 2: thanh ban đầu / bị nén / bị kéo ----------------
 CUR["fig"] = 2
