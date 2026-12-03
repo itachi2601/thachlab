@@ -271,6 +271,12 @@ SCALE_N, BXN, BYN = 0.64, 24, 16        # than 691x954 tai (24, 16): ca vung 200
 CXN0, CXN1 = 765, 1880                  # cot chu ben phai (1115 px)
 CAP_N, TITLE_N, CAP_YC = 74, 58, 590    # co phu de, co tieu de, tam doc o phu de
 
+def wrap_deu(d, s, f, maxw):
+    """wrap() nhung chia dong deu nhau (khong de mot chu mo coi o dong cuoi)."""
+    ls = wrap(d, s, f, maxw); n = len(ls); w = maxw
+    while n > 1 and w > maxw * 0.4 and len(wrap(d, s, f, w - 20)) == n: w -= 20
+    return wrap(d, s, f, w)
+
 def chrome_ngang(d, clip, sc, t, gt):
     d.rectangle([0, 0, WN, 12], fill=(235, 226, 210))
     d.rectangle([0, 0, int(WN * gt / clip["TOTAL"]), 12], fill=ORANGE)
@@ -283,7 +289,7 @@ def chrome_ngang(d, clip, sc, t, gt):
         dtext(d, (CXN0 + (1 - k) * 60, 196 + j * TITLE_N * 1.2), l, ft, INK, k, anchor="lm")
     cur = cur_cap(sc, t)
     if cur >= 0:
-        f = F(CAP_N); ls = wrap(d, sc["caps"][cur], f, CXN1 - CXN0 - 96); lh = int(CAP_N * 1.28)
+        f = F(CAP_N); ls = wrap_deu(d, sc["caps"][cur], f, CXN1 - CXN0 - 96); lh = int(CAP_N * 1.28)
         hgt = len(ls) * lh + 76; y0 = min(CAP_YC - hgt / 2, 930 - hgt)
         a = appear(t, sc["M"][cur] - 0.05, 0.25)
         card(d, (CXN0, y0, CXN1, y0 + hgt), fill=A(NAVY, 0.92 * a), r=36)
