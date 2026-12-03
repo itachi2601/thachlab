@@ -1,0 +1,824 @@
+[
+ {
+  "id": 1481578,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": "4",
+   "question": "Một xưởng đúc đồng sử dụng lò nung trung tần có công suất  $100kW$ , hiệu suất  $80\\%$  (tỉ lệ chuyển hóa điện năng thành nhiệt năng để nung nóng đồng). Xưởng này muốn đúc một một pho tượng từ  $2$  tấn đồng nguyên chất ở nhiệt độ ban đầu  $33^{\\circ}C$ . Biết đồng có nhiệt độ nóng chảy là  $1083^{\\circ}C$ , nhiệt dung riêng bằng  $380J/(kg.K)$ , nhiệt nóng chảy riêng  $1,8.10^5J/kg$ .<br>Thời gian để làm đồng nóng chảy hoàn toàn từ nhiệt độ ban đầu bằng bao nhiêu giờ (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng nhận nhiệt qua hai giai đoạn: nóng lên tới nhiệt độ nóng chảy ($Q_1=mc\\Delta t$) rồi nóng chảy ở nhiệt độ không đổi ($Q_2=m\\lambda$); lò chỉ chuyển 80% điện năng thành nhiệt nên $Q=H\\mathcal{P}t$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=mc\\Delta t=2000\\cdot 380\\cdot(1083-33)=7,98\\cdot 10^{8}$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q_2=m\\lambda=2000\\cdot 1,8\\cdot 10^{5}=3,6\\cdot 10^{8}$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=1,158\\cdot 10^{9}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{Q}{H\\mathcal{P}}=\\dfrac{1,158\\cdot 10^{9}}{0,8\\cdot 100\\cdot 10^{3}}=14475\\ \\text{s}\\approx 4,02\\ \\text{h}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 giờ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481731,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B8_bon_y_cung_dap_an"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Có 100 g nước đá ở -400 đang được cấp nhiệt. Tại thời điểm P (W) t = 0, bắt đầu đóng công tắc của nguồn nhiệt, công suất của nguồn nhiệt tăng đều trong 60 s đầu tiên và giữ không đổi sau đó (được thể hiện bởi đồ thị hình vẽ). Quá trình cấp nhiệt kéo dài trong 5 phút. Cho biết nhiệt dung riêng của nước đá và của nước lần lượt là 2100 J/kg.K và 4200 J/kg.K. Nhiệt nóng chảy riêng của nước đá là 336 J/g. Nhiệt độ của nước đá tiếp tục tăng cho đến thời điểm $t_1$ và không đổi trong khoảng thời gian t với t1 ≤ t ≤ t2. Bỏ qua trao đổi nhiệt với môi trường.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224541327-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:199.4px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Nhiệt lượng mà nước đá hấp thụ được trong 60 s đầu tiên là 7560 J.",
+     "answer": true
+    },
+    {
+     "text": "$t_1$ = 65 s.",
+     "answer": true
+    },
+    {
+     "text": "$t_2$ = 265 s.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ cuối cùng của hệ là θ = 14℃.",
+     "answer": true
+    }
+   ],
+   "explanation": "a) đúng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046919066-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>$Q=Pt\\Rightarrow$  Chính là diện tích hình thang<br>$Q=\\frac{\\left(P_1+P_2\\right).\\Delta t}{2}=\\frac{\\left(84+168\\right).60}{2}=7560\\left(J\\right)$<br>b) đúng<br>$Q_{\\left(−40^\\circ \\rightarrow 0^\\circ \\right)}=m.c.\\Delta t=0,1.2100.\\left(40\\right)=8400\\left(J\\right)$<br>60(s) đầu  $=7560\\Rightarrow$  Thiếu  $8400−7560=840\\left(J\\right)$<br>$\\Rightarrow P.t=840\\Rightarrow 168.t=840\\Rightarrow t=5s$<br>Từ giây thứ 60 thêm (5s) thì tới  $t_1\\Rightarrow t_1=65s$<br>c) đúng<br>$Q_{nc}=m\\lambda =100.336=33600\\left(J\\right)$<br>$168.t=33600\\Rightarrow t=200s$<br>Vậy từ giây thứ 65 thêm 200s thì đá nóng chảy hết  $\\Rightarrow t_2=200+65=265s$<br>d) đúng<br>Bắt đầu tăng T từ (s) thứ 265<br>$\\Rightarrow$  Còn  $5.60−265=35(s)$  cấp nhiệt<br>$\\Rightarrow P.35=m.c.\\Delta t$<br>$\\Rightarrow 168.35=0,1.4200.\\left(t_{cuoi}−0\\right)$<br>$\\Rightarrow t_{cuoi}=14^\\circ\\text{C}$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481900,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": "14",
+   "question": "<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047044388-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một mẫu nước đá có khối lượng 100 g ở -  $40^{^{\\circ}}C$  được cung cấp nhiệt bằng cách sử dụng một máy sưởi. Máy sưởi được bật tại thời điểm t  $=0$ , công suất tăng tuyến tính trong 60 giây đầu tiên và sau đó nó trở nên không đổi như thể hiện trong đồ thị. Máy sưởi được giữ trong 5 phút. Nhiệt dung riêng của nước đá và nước tương ứng là  $2,1 J/g.K$  và  $4,2 J/g$ .K. Nhiệt nóng chảy của nước đá là  $336 J/g$ . Bỏ qua sự trao đổi nhiệt của nước với môi trường xung quanh.<br>Nhiệt độ cuối cùng của mẫu khi máy sưởi tắt bằng bao nhiêu  ${}^{^{\\circ}}C$  ? (Kết quả làm tròn đến phần nguyên).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: tổng nhiệt lượng cấp trong 5 phút (300s) là Q=(1/2)(P+P₀)t₁+P(t−t₁) (hình thang trong 60s đầu rồi không đổi); nhiệt lượng này dùng để làm nước đá tăng nhiệt từ −40°C lên 0°C (Qđ=mcđΔtđ), nóng chảy hoàn toàn (Qnc=mλ) rồi nước tăng nhiệt thêm Δt (Qn=mcΔt).</p><p class=\"text-base leading-relaxed my-2\">Thay số: Q=(1/2)(168+84).60+168.(300−60)=47880 J; Qđ=100.2,1.40=8400 J; Qnc=100.336=33600 J; từ 47880−8400−33600=100.4,2.Δt → Δt≈14°C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482041,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 0,
+   "options": [
+    "J/kg.",
+    "J/kg.K.",
+    "J.",
+    "J.kg."
+   ],
+   "question": "Trong hệ SI, nhiệt nóng chảy riêng có đơn vị là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ của một chất là nhiệt lượng cần cung cấp để $1\\,\\text{kg}$ chất đó chuyển hoàn toàn từ thể rắn sang thể lỏng ở nhiệt độ nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $Q = \\lambda m$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{Q}{m}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $Q$ có đơn vị J, $m$ có đơn vị kg. Do đó đơn vị của $\\lambda$ là $\\dfrac{\\text{J}}{\\text{kg}}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị nhiệt nóng chảy riêng trong hệ SI là J/kg, đáp án A. Đơn vị J/kg.K là của nhiệt dung riêng, còn J và J.kg không phù hợp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482179,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 0,
+   "options": [
+    "$\\lambda =\\frac{℘.t}{m_{dn}}.$",
+    "$\\lambda =\\frac{℘.2t}{m_{dn}}.$",
+    "$\\lambda =\\frac{℘.t}{2m_{dn}}.$",
+    "$\\lambda =\\frac{℘.3t}{m_{dn}}.$"
+   ],
+   "question": "Một nhóm học sinh thực hiện thí nghiệm xác định nhiệt nóng chảy riêng của nước đá  (J/kg). Các bạn bố trí thí nghiệm như hình bên và được thực hiện trong điều kiện môi trường xung quanh không thay đổi trong suốt quá trình làm thí nghiệm. Tiến hành thí nghiệm qua các bước sau:<br>Bước 1:<br>- Cho nước đá vào nhiệt lượng kế, nước đá nóng chảy chảy ra được hứng vào một chiếc cốc đặt trên cân.<br>- Để nước chảy vào cốc đến khi quá trình nóng chảy ổn định (khoảng một phút), xác định khối lượng  $m_0$  (kg) của nước trong cốc.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047246869-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>- Tiếp tục hứng nước chảy vào cốc trong khoảng thời gian t (s), xác định khối lượng  $m_1$  (kg) của nước trong cốc.<br>Bước 2:<br>- Bật biến áp nguồn để đun nóng nước đá trong nhiệt lượng kế.<br>- Đọc số chỉ  $℘$  (W) của oát kế.<br>- Tiếp tục hứng nước chảy vào cốc trong cùng khoảng thời gian t (s), xác định khối lượng  $m_2$  (kg) của nước trong cốc.<br>Lưu ý: Lượng nước chảy ra từ nhiệt lượng kế luôn được hứng lại trong cùng một cốc (không đổ đi trong suốt quá trình làm thí nghiệm). Xem nhiệt lượng dây nung tỏa ra chỉ truyền cho nước đá.<br>Giá trị nhiệt nóng chảy riêng của nước đá thu được từ thí nghiệm trên được xác định bằng công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có:  $\\left|Q_{tỏa}\\right|=\\left|Q_{thu}\\right|$    $℘.t=.m_{dn}$    $=\\frac{℘.t}{m_{dn}}$ .</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482203,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "nhiệt lượng cần để làm cho 1g chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+    "nhiệt độ để chất đó nóng chảy ở áp suất tiêu chuẩn.",
+    "nhiệt lượng cần để làm 1 kg chất đó tăng nhiệt độ đến nhiệt độ nóng chảy.",
+    "nhiệt lượng cần để làm 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy."
+   ],
+   "question": "Nhiệt nóng chảy riêng của một chất là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần thiết để làm 1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1492113,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "Jun trên độ (J/độ)",
+    "Jun trên kilôgam độ (J/kg.độ)",
+    "Jun (J)",
+    "Jun trên kilôgam (J/kg)"
+   ],
+   "question": "Đơn vị nào sau đây là đơn vị của nhiệt nóng chảy riêng của vật rắn?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng cho biết năng lượng nhiệt cần cung cấp 1kg chất đó nóng chảy hoàn toàn ở một nhiệt độ xác định.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1493395,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": "8,38",
+   "question": "Một cốc cách nhiệt ban đầu chứa nước đá. Đổ nước từ từ vào cốc sao cho nhiệt độ của toàn bộ các vật trong cốc tại mỗi thời điểm là như nhau, biết tốc độ dòng chảy không đổi. Cho đồ thị khối lượng nước đá phụ thuộc thời gian được thể hiện như hình vẽ bên. Bỏ qua thất thoát nhiệt ra môi trường không khí và quá trình cân bằng nhiệt diễn ra tức thời. Cho biết nhiệt dung riêng của nước là 4,2 J/(g.oC), nhiệt nóng chảy riêng của nước đá là 32 J/g. Niệt độ ban đầu (lúc  $t=0$ ) của nước đổ vào cốc là bao nhiêu độ C (kết quả làm tròn đến hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224396593-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:218.3px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lúc t = 1 phút thì khối lượng nước đá mnd = 11 g. Từ t = 1 phút đến t = 11 phút thì khối lượng nước đổ vào cốc là mn = 10 g. Phương trình cân bằng nhiệt</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">$m_2c_nt_{01}=\\lambda m_{nd}⟹{10.4,2t}_{01}=32.11⟹t_{01}\\approx 8,38℃$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1494575,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "J/K.",
+    "J.",
+    "J/kg.",
+    "J/kg.K."
+   ],
+   "question": "Đơn vị nào sau đây là đơn vị của nhiệt hoá hơi riêng của chất lỏng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Nhớ lại đơn vị của nhiệt hoá hơi riêng.</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Nhiệt hoá hơi riêng: $L=\\frac{Q}{m}$  có đơn vị là J/kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496328,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "Q = λm.",
+    "Q = mc.Δt.",
+    "Q = ΔU ‒ A",
+    "Q = Lm."
+   ],
+   "question": "Một chất lỏng có khối lượng m, nhiệt hoá hơi riêng là L, nhiệt nóng chảy riêng là λ, nhiệt dung riêng c. Nhiệt hóa hơi được xác định bằng công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để khối chất lỏng khối lượng $m$ hoá hơi hoàn toàn ở nhiệt độ sôi tỉ lệ với khối lượng: $Q=Lm$, với $L$ là nhiệt hoá hơi riêng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($Q=\\lambda m$) dùng nhiệt nóng chảy riêng, là nhiệt cho quá trình rắn thành lỏng. B ($Q=mc\\Delta t$) là nhiệt lượng làm thay đổi nhiệt độ, không có sự chuyển thể. C ($Q=\\Delta U-A$) là biểu thức của định luật I nhiệt động lực học viết theo $Q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496329,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "nhiệt lượng cần cung cấp để vật nóng chảy.",
+    "khối lượng chất cần đo trong thí nghiệm.",
+    "nhiệt lượng cần cung cấp, khối lượng và độ tăng nhiệt độ của vật cần đo trong thí nghiệm.",
+    "nhiệt lượng cần cung cấp để vật nóng chảy và khối lượng vật cần đo trong thí nghiệm."
+   ],
+   "question": "Để xác định nhiệt nóng chảy riêng của một chất bằng thực nghiệm, người ta cần phải đo các đại lượng nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng: $\\lambda=\\frac{Q}{m}$, nên cần đo nhiệt lượng cung cấp cho vật nóng chảy hoàn toàn và khối lượng của vật.</p><p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ không cần thiết vì quá trình nóng chảy diễn ra ở nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Các phương án A, B thiếu một đại lượng; C có đại lượng thừa. Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496445,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Một học sinh tiến hành đun một khối nước đá đựng trong nhiệt lượng kế từ 0 °C đến khi tan chảy hết thành nước và hóa hơi ở 100 °C. Hình bên là đồ thị biểu diễn sự phụ thuộc của nhiệt lượng mà khối nước đá nhận được từ lúc đun đến lúc bay hơi và sự thay đổi nhiệt độ của nó. Lấy nhiệt nóng chảy riêng của nước đá là 3,3.10<sup>5</sup>J/Kg và nhiệt dung riêng của nước đá là 4200J/Kg.K, nhiệt hóa hơi riêng của nước là 2,3.10<sup>6</sup>J/Kg, bỏ qua nhiệt dung của nhiệt lượng kế.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224535699-hinh-10.webp\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:203.6px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Nếu tiến hành đun đến khi lượng nước bay hơi hết cần cung cấp nhiệt lượng tổng cộng là 325KJ.",
+     "answer": false
+    },
+    {
+     "text": "Tại điểm B trên đồ thị, nước bắt đầu xảy ra sự sôi.",
+     "answer": true
+    },
+    {
+     "text": "Trong đoạn BC trên đồ thị, khối nước nhận nhiệt lượng để thực hiện quá trình hóa hơi.",
+     "answer": true
+    },
+    {
+     "text": "Tại điểm C lượng nước còn lại là 96g.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn:</p><p class=\"text-base leading-relaxed my-2\">$O\\rightarrow A:$  Nóng chảy → Cần cung cấp một nhiệt lượng mλ</p><p class=\"text-base leading-relaxed my-2\">$A\\rightarrow B:$  Tăng nhiệt → Cần cung cấp  $m.c.\\Delta t$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Tổng 2 giai đoạn:  $90.10^3=m\\lambda t+mc\\Delta t$</p><p class=\"text-base leading-relaxed my-2\">$90.10^3=m.3,3.10^5+m.4200.100\\Rightarrow m=0,12kg=120g$</p><p class=\"text-base leading-relaxed my-2\">$0,12.2,3.10^6=276kJ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 90+276=366kJ$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Tại điểm B trên đồ thị, nước bắt đầu xảy ra sự sôi</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Trong đoạn BC trên đồ thị, khối nước nhận nhiệt lượng để thực hiện quá trình hóa hơi → là quá trình sôi</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Từ  $B\\rightarrow C:\\left(145,2−90\\right).10^3=55,2.10^3=m^/.2,3.10^6\\Rightarrow m^/=0,024kg=24g$</p><p class=\"text-base leading-relaxed my-2\">Còn lại:  $120gam−24gam=96gam$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497015,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "Mỗi kilôgam đồng toả ra nhiệt lượng  $1,8\\cdot 10^5 J$  khi hoá lỏng hoàn toàn.",
+    "Khối đồng cần thu nhiệt lượng  $1,8\\cdot 10^5 J$  để hoá lỏng.",
+    "Mỗi kilôgam đồng cần thu nhiệt lượng  $1,8\\cdot 10^5 J$  để hoá lỏng hoàn toàn ở nhiệt độ nóng chảy.",
+    "Khối đồng sẽ toả ra nhiệt lượng  $1,8\\cdot 10^5 J$  khi nóng chảy hoàn toàn."
+   ],
+   "question": "Nhiệt nóng chảy riêng của đồng là  $1,8.10^5 J/kg$  có ý nghĩa gì?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cần cung cấp để 1 kg chất nóng chảy hoàn toàn ở nhiệt độ nóng chảy, theo $Q=m\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\lambda=1{,}8\\cdot10^5$ J/kg và $m=1$ kg: $Q=1{,}8\\cdot10^5$ J, đúng với phương án C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D nói \"toả ra\", nhưng nóng chảy là quá trình thu nhiệt. B chỉ nói \"khối đồng\" mà không có mốc 1 kg: với 3 kg thì $Q=3\\cdot1{,}8\\cdot10^5=5{,}4\\cdot10^5$ J, không phải $1{,}8\\cdot10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497251,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
+   "options": [
+    "J.",
+    "J/kg.",
+    "J.kg.",
+    "$kg/J$ ."
+   ],
+   "question": "Trong hệ SI, đơn vị của nhiệt nóng chảy riêng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng λ đặc trưng cho nhiệt lượng cần cung cấp để 1 kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy: λ = Q/m.</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: Q tính bằng J, m tính bằng kg, suy ra đơn vị của λ là J/kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497771,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
+   "options": [
+    "Mỗi kilôgam đồng toả ra nhiệt lượng 1,8.10<sup>5</sup> J khi hoá lỏng hoàn toàn",
+    "Mỗi kilôgam đồng cần thu nhiệt lượng 1,8.10<sup>5</sup> J để hoá lỏng hoàn toàn ở nhiệt độ nóng chảy",
+    "Khối đồng cần thu nhiệt lượng 1,8.10<sup>5</sup> J để hoá lỏng",
+    "Khối đồng sẽ toả ra 1,8.10<sup>5</sup> J khi nóng chảy hoàn toàn"
+   ],
+   "question": "Nhiệt nóng chảy riêng của đồng là 1,8.10<sup>5</sup> J/kg. Câu nào dưới đây là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cần cung cấp để 1 kg chất nóng chảy hoàn toàn ở nhiệt độ nóng chảy, theo $Q=m\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\lambda=1{,}8\\cdot10^5$ J/kg và $m=1$ kg: $Q=1{,}8\\cdot10^5$ J, đúng với phương án B.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D nói \"toả ra\", nhưng nóng chảy là quá trình thu nhiệt. C không nêu mốc 1 kg: với 2 kg thì $Q=2\\cdot1{,}8\\cdot10^5=3{,}6\\cdot10^5$ J, không phải $1{,}8\\cdot10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497869,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "Jun trên kilôgam độ (J/kg. độ)",
+    "Jun trên độ (J/ độ).",
+    "Jun trên kilôgam (J/kg).",
+    "Jun (J)"
+   ],
+   "question": "Đơn vị nào sau đây là đơn vị của nhiệt hoá hơi riêng của chất lỏng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt hoá hơi riêng được định nghĩa từ công thức $Q = Lm$, nên đơn vị suy ra từ $L = \\dfrac{Q}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đơn vị là $\\dfrac{J}{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (J/(kg.độ)) là đơn vị nhiệt dung riêng, có thêm độ do công thức $Q = mc\\Delta t$. B (J/độ) là đơn vị nhiệt dung. D (J) là đơn vị nhiệt lượng $Q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1510494,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
+   "options": [
+    "Nhiệt lượng cần để hóa hơi toàn bộ lượng nước.",
+    "Nhiệt độ.",
+    "Nhiệt dung riêng.",
+    "Khối lượng riêng."
+   ],
+   "question": "Đổ nước trong cốc (1) và cốc (2) vào cốc (3) rỗng. Đại lượng nào là không giống nhau giữa lượng nước trong cốc (3) và lượng nước trong hai cốc (1) và (2)? Bỏ qua sự trao đổi nhiệt với môi trường và với cốc nước.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi đổ nước từ cốc (1) và (2) vào cốc (3) và bỏ qua trao đổi nhiệt với môi trường và cốc, khối lượng nước được bảo toàn: $m_3 = m_1 + m_2$, năng lượng (nội năng) cũng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">A: Nhiệt lượng cần để hóa hơi toàn bộ nước bằng tổng nhiệt lượng cần cho nước ở hai cốc (do $m$ và nội năng cộng được) nên giống nhau.</p><p class=\"text-base leading-relaxed my-2\">B: Nước ở hai cốc có nhiệt độ ban đầu khác nhau; sau khi trộn có một nhiệt độ cân bằng $t$ với $t_1 \\lt t \\lt t_2$ nên khác nhiệt độ của từng cốc ban đầu. Đây là đại lượng không giống nhau.</p><p class=\"text-base leading-relaxed my-2\">C: Nhiệt dung riêng là đặc trưng của chất (nước) nên giống nhau.</p><p class=\"text-base leading-relaxed my-2\">D: Khối lượng riêng của nước coi như không đổi nên giống nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548847,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "làm tăng nhiệt độ của chất rắn khi nóng chảy.",
+    "giữ ổn định cấu trúc mạng tinh thể.",
+    "phá vỡ liên kết giữa các phân tử.",
+    "làm tăng năng lượng liên kết giữa các phân tử."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khái niệm \"ẩn nhiệt nóng chảy\" được hiểu là phần năng lượng nhận thêm để</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ẩn nhiệt nóng chảy là nhiệt lượng chất rắn nhận thêm trong lúc nóng chảy mà nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng này không làm tăng nhiệt độ mà dùng để phá vỡ liên kết giữa các phân tử (cấu trúc tinh thể), làm tăng thế năng tương tác.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548982,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "Nhiệt nóng chảy của vật rắn là nhiệt lượng cung cấp cho vật rắn trong quá trình nóng chảy.",
+    "Đơn vị của nhiệt nóng chảy là Jun (J).",
+    "Các chất có khối lượng bằng nhau thì có nhiệt độ nóng chảy như nhau.",
+    "Nhiệt nóng chảy tính bằng công thức 𝑄 = 𝜆. 𝑚 trong đó 𝜆 là nhiệt nóng chảy riêng của chất làm vật, 𝑚 là khối lượng của vật."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điều nào sau đây là sai khi nói về nhiệt nóng chảy?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">A, B, D đúng: nhiệt nóng chảy $Q = \\lambda m$, đơn vị J, $\\lambda$ là nhiệt nóng chảy riêng.</p><p class=\"text-base leading-relaxed my-2\">C sai: nhiệt độ nóng chảy phụ thuộc bản chất chất, các chất khác nhau có nhiệt độ nóng chảy khác nhau dù cùng khối lượng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548984,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B5_tat_ca_dap_an_khac"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "Nhiệt nóng chảy riêng của một chất có độ lớn bằng nhiệt lượng cần cung cấp để làm nóng chảy 1 kg chất đó ở nhiệt độ nóng chảy.",
+    "Đơn vị của nhiệt nóng chảy riêng là Jun trên kilôgam (J/kg).",
+    "Các chất khác nhau thì nhiệt nóng chảy riêng của chúng khác nhau.",
+    "Cả A, B, C đều đúng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điều nào sau đây là đúng khi nói về nhiệt nóng chảy riêng của chất rắn?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 1 kg chất rắn ở nhiệt độ nóng chảy (A đúng).</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: $\\lambda = \\dfrac{Q}{m}$ là J/kg (B đúng); mỗi chất có $\\lambda$ riêng (C đúng).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Cả A, B, C đều đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549940,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho các phát biểu sau, phát biểu nào đúng? Phát biểu nào sai?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt lượng cần cung cấp cho một lượng chất lỏng hoá hơi ở nhiệt độ không đổi không phụ thuộc vào khối lượng và bản chất của chất lỏng.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng của một chất lỏng là nhiệt lượng cần để làm cho 1 kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ xác định.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng của một chất tăng khi nhiệt độ tăng.",
+     "answer": false
+    },
+    {
+     "text": "Ứng dụng của nhiệt hoá hơi như: trong các thiết bị làm lạnh (như máy điều hoà nhiệt độ, dàn lạnh, dàn bay hơi,…), nồi hấp tiệt trùng trong y học, thiết bị xử lí rác thải ứng dựng công nghệ hoá hơi,…",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549948,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Tính nhiệt lượng cần cung cấp cho 5 kg nước đá ở −10$^{∘}$C chuyển hoàn toàn thành nước ở 0$^{∘}$C. Cho biết nhiệt dung riêng của nước đá là 2090 J/kg.K và nhiệt nóng chảy riêng của nước đá 3,4. 10$^{5}$ J/kg.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt lượng cần cung cấp cho 5 kg nước đá ở −10$^{∘}$C chuyển thành nước đá ở 0$^{∘}$C là\n\n1045000 J.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp để 5 kg nước đá ở 0$^{∘}$C chuyển thành nước là 17.10$^{5}$ J.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng cần cung cấp cho 5 kg nước đá ở −10$^{∘}$C chuyển thành nước ở 0$^{∘}$C là\n\n18045000 J.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tiếp tục cung cấp nhiệt lượng thì nước sẽ chuyển hoá thành hơi (thể khí).",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549949,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối nước đá khối lượng m = 2kg ở nhiệt độ −5$^{0}$C. Cho biết nhiệt dung riêng của nước đá và nước lần lượt là 2000 J/kg. K, 4200J/kg. K; nhiệt nóng chảy riêng của nước đá ở 0$^{0}$C là λ = 3,4.10$^{5}$J/kg; nhiệt hoá hơi của nước ở 100$^{0}$C là L = 2,3.10$^{6}$J/kg. Trong các câu sau đây, câu nào đúng, sai?</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt lượng nước đá thu vào để tăng nhiệt độ từ −5$^{0}$C đến 0$^{0}$C là 18 kJ",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng nước đá ở 0$^{0}$C thu vào để nóng chảy hoàn toàn là 840 kJ",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng nước ở 100$^{0}$C thu vào để hoá hơi hoàn toàn là 4600 kJ",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng tổng cộng cần cung cấp để nước đá ở −5$^{0}$C biến thành hơi hoàn toàn ở 100$^{0}$C là 6140 kJ",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550594,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "tăng nhiệt độ thêm 1 K khi còn ở thể rắn",
+    "hoá hơi hoàn toàn ở nhiệt độ sôi của nó",
+    "nóng lên tới đúng nhiệt độ nóng chảy",
+    "nóng chảy hoàn toàn ở nhiệt độ nóng chảy"
+   ],
+   "question": "Nhiệt nóng chảy riêng $\\lambda$ của một chất rắn là nhiệt lượng cần cung cấp cho 1 kg chất đó để",
+   "difficulty": "de",
+   "explanation": "Bài định nghĩa $\\lambda$ là nhiệt cho 1 kg chất nóng chảy hoàn toàn ở nhiệt độ nóng chảy, khi nhiệt độ không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhầm với nhiệt dung riêng, đại lượng ứng với tăng nhiệt độ chứ không ứng với chuyển thể rắn – lỏng.",
+    "B": "Nhầm với nhiệt hoá hơi riêng $L$, đại lượng ứng với chuyển thể lỏng – hơi ở nhiệt độ sôi.",
+    "C": "Nung tới nhiệt độ nóng chảy chỉ làm đổi nhiệt độ, chất chưa tan, nên chưa liên quan đến $\\lambda$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550596,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
+   "options": [
+    "Bếp đã ngừng truyền nhiệt cho nước đá",
+    "Nhiệt nhận vào làm nước đá nóng thêm",
+    "Nhiệt nhận vào dùng để làm nước đá tan",
+    "Nhiệt nhận vào bị thành cốc giữ lại hết"
+   ],
+   "question": "Đun một cốc nước đá đang tan. Trong lúc đá còn đang tan, nhiệt kế chỉ 0 °C và không đổi. Phát biểu nào sau đây đúng?",
+   "difficulty": "de",
+   "explanation": "Bẫy 1 của bài: bếp vẫn truyền nhiệt, nhiệt đó dùng để phá liên kết làm đá tan nên nhiệt độ không đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Nếu bếp ngừng truyền nhiệt thì đá không thể tan tiếp, nhưng thực tế đá vẫn tan dần ở 0 °C.",
+    "B": "Nhiệt kế đứng ở 0 °C chứng tỏ nhiệt nhận vào không làm nước đá nóng thêm.",
+    "D": "Nếu thành cốc giữ hết nhiệt thì đá đã không tan; thực ra nhiệt đi vào phá liên kết mạng tinh thể."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550600,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Đun liên tục một khối nước đá ở −10 °C bằng bếp có công suất không đổi cho tới khi nước hoá hơi hết. Đồ thị nhiệt độ $t$ theo thời gian $\\tau$ có hai đoạn nằm ngang.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Đoạn nằm ngang thứ nhất, ở 0 °C, ứng với lúc nước đá đang tan.",
+     "answer": true
+    },
+    {
+     "text": "Đoạn nằm ngang thứ hai, ở 100 °C, ứng với lúc nước nóng chảy lần thứ hai.",
+     "answer": false
+    },
+    {
+     "text": "Trên các đoạn nghiêng, nhiệt nhận vào làm tăng nhiệt độ của chất.",
+     "answer": true
+    },
+    {
+     "text": "Trên hai đoạn nằm ngang, bếp đã ngừng truyền nhiệt cho chất.",
+     "answer": false
+    }
+   ],
+   "explanation": "Đoạn ngang thấp là nóng chảy, đoạn ngang cao là sôi (hoá hơi), đoạn nghiêng là đổi nhiệt độ. Bếp vẫn cấp nhiệt suốt quá trình.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Đá tan ở 0 °C với nhiệt độ không đổi, nên đoạn ngang ở 0 °C đúng là lúc nóng chảy.",
+    "1": "Một chất chỉ nóng chảy ở một nhiệt độ; đoạn ngang ở 100 °C là lúc nước sôi, tức hoá hơi.",
+    "2": "Đoạn nghiêng cho thấy nhiệt độ đang tăng, nên nhiệt nhận vào đúng là dùng để tăng nhiệt độ.",
+    "3": "Nhiệt kế đứng yên vì nhiệt dùng để chuyển thể; nếu bếp ngừng cấp nhiệt thì chất không thể tan hay sôi tiếp."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550604,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 0,
+   "options": [
+    "J/kg",
+    "J/(kg·K)",
+    "J/K",
+    "W/kg"
+   ],
+   "question": "Trong hệ SI, đơn vị của nhiệt nóng chảy riêng $\\lambda$ là",
+   "difficulty": "de",
+   "explanation": "$\\lambda = \\dfrac{Q}{m}$ nên đơn vị là J/kg, không có K ở mẫu vì nhiệt độ không đổi khi nóng chảy.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Đây là đơn vị của $c$; $\\lambda$ không chia cho độ tăng nhiệt độ vì nóng chảy diễn ra ở nhiệt độ không đổi.",
+    "C": "Thiếu kg ở mẫu và thừa K, trong khi $\\lambda = Q/m$ chỉ là jun trên kilôgam.",
+    "D": "Nhầm oát (đơn vị công suất) với jun (đơn vị nhiệt lượng) ở tử số của $\\lambda = Q/m$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550605,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
+   "options": [
+    "$Q = mc\\Delta T$",
+    "$Q = Lm$",
+    "$Q = \\dfrac{L}{m}$",
+    "$Q = \\lambda m$"
+   ],
+   "question": "Nhiệt lượng cần cung cấp để khối lượng $m$ chất lỏng hoá hơi hoàn toàn ở nhiệt độ sôi là",
+   "difficulty": "de",
+   "explanation": "Theo bài, công thức nhiệt lượng hoá hơi là $Q = Lm$, với $L$ là nhiệt hoá hơi riêng.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Công thức này dùng cho quá trình đổi nhiệt độ, còn khi sôi nhiệt độ không đổi nên $\\Delta T = 0$.",
+    "C": "Chia thay vì nhân, trong khi nhiệt lượng hoá hơi phải tăng khi khối lượng chất lỏng tăng.",
+    "D": "Nhầm nhiệt nóng chảy riêng $\\lambda$ với nhiệt hoá hơi riêng $L$ của quá trình sôi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550606,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "giảm còn một nửa",
+    "không thay đổi",
+    "tăng gấp bốn lần",
+    "tăng gấp đôi"
+   ],
+   "question": "Đun nước đá đang tan bằng bếp có công suất không đổi, bỏ qua mất nhiệt. Nếu khối lượng nước đá tăng gấp đôi thì thời gian của đoạn nằm ngang khi đá tan sẽ",
+   "difficulty": "de",
+   "explanation": "Từ $\\lambda = \\dfrac{P\\tau_1}{m}$ suy ra $\\tau_1 = \\dfrac{\\lambda m}{P}$. Với $\\lambda$ và $P$ không đổi, $\\tau_1$ tỉ lệ thuận với $m$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đảo tỉ lệ: $\\tau_1 = \\lambda m/P$ tỉ lệ thuận với $m$, nhiều đá hơn thì tan lâu hơn.",
+    "B": "Bỏ qua vai trò của $m$: nhiệt cần để tan là $Q = \\lambda m$, tăng theo khối lượng đá.",
+    "C": "Tự thêm bình phương, trong khi $\\tau_1 = \\lambda m/P$ chỉ tỉ lệ bậc nhất với $m$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550611,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Đun khối lượng $m_1$ nước đã sôi ở 100 °C bằng bếp có oát kế chỉ $P$. Sau thời gian $\\tau$, nước còn lại khối lượng $m_2$. Bình hở và không có nước trào ra ngoài.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khối lượng nước đã hoá hơi là $m = m_1 - m_2$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt lượng bếp đã truyền là $Q = P\\tau$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng tính được là $L = \\dfrac{P\\tau}{m_1}$.",
+     "answer": false
+    },
+    {
+     "text": "Có thể dùng $Q = mc\\Delta t$ để tính nhiệt hoá hơi, vì nước đang ở 100 °C.",
+     "answer": false
+    }
+   ],
+   "explanation": "$L = \\dfrac{Q}{m}$ chỉ tính cho phần đã hoá hơi $m_1 - m_2$. Khi sôi nhiệt độ không đổi nên không dùng $Q = mc\\Delta t$.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Bình hở và không có nước trào ra, nên phần khối lượng hụt đi đúng bằng phần đã hoá hơi.",
+    "1": "Bếp cấp nhiệt với công suất không đổi đọc trên oát kế, nên nhiệt lượng bằng công suất nhân thời gian.",
+    "2": "Dùng nhầm khối lượng ban đầu $m_1$, trong khi $L$ chỉ tính cho phần đã hoá hơi $m_1 - m_2$.",
+    "3": "Khi sôi nhiệt độ đứng ở 100 °C, $\\Delta t = 0$ nên $mc\\Delta t$ bằng 0; phải dùng $Q = Lm$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
