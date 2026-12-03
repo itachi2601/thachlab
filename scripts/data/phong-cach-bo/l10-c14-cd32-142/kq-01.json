@@ -1,0 +1,585 @@
+[
+ {
+  "id": 340226,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án đúng viết 'Kg.m/s' sai hoa, phương án A '$s^{2}$' lộn xộn; lời giải thiếu 'Sai vì'.",
+  "moi": {
+   "options": [
+    "$\\text{kg.m/s}^{2}$.",
+    "kg.m.s.",
+    "kg.m/s.",
+    "kg/m.s."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có $p=mv$; trong hệ SI khối lượng tính bằng kg, vận tốc tính bằng m/s nên động lượng có đơn vị kg.m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\text{kg.m/s}^{2}$ là đơn vị của lực (N); kg.m.s nhân thêm thời gian thay vì chia; kg/m.s không xuất hiện từ tích $mv$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "kg.m/s² là đơn vị lực, nhầm động lượng với lực.",
+    "B": "Nhầm vận tốc (m/s) với tích m.s.",
+    "D": "Đảo vị trí khối lượng và độ dài, không phải tích m·v."
+   }
+  }
+ },
+ {
+  "id": 340370,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải không có 'Sai vì' cho các phương án nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\Delta\\vec p=\\vec F\\Delta t$, động lượng cùng đơn vị với xung lượng của lực là N.s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: N/s là đơn vị tốc độ biến thiên của lực; N.m là đơn vị công; N.m/s là đơn vị công suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 340442,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải không nêu vì sao phương án C sai, thiếu 'Sai vì'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $m>0$ nên $\\vec p=m\\vec v$ luôn cùng hướng với $\\vec v$; lý do là khối lượng luôn dương.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án C nói 'vận tốc luôn dương', trong khi vận tốc là đại lượng vectơ, dấu của nó phụ thuộc chiều dương đã chọn; các phương án A, B, D đều đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 340586,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Công thức viết 'sin', 'cos' không có dấu lệnh, lời giải rối ký hiệu.",
+  "moi": {
+   "options": [
+    "$p=mgt\\sin\\alpha.$",
+    "$p=mgt.$",
+    "$p=mgt\\cos\\alpha.$",
+    "$p=gt\\sin\\alpha.$"
+   ],
+   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm có khối lượng $m$ bắt đầu trượt không ma sát từ trên mặt phẳng nghiêng xuống. Gọi $\\alpha$ là góc của mặt phẳng nghiêng so với mặt phẳng nằm ngang. Động lượng của chất điểm tại thời điểm $t$ là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dọc mặt phẳng nghiêng: $ma=mg\\sin\\alpha\\Rightarrow a=g\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Với $v_0=0$: $v=at=gt\\sin\\alpha$ nên $p=mv=mgt\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $mgt$ là động lượng khi rơi tự do (bỏ qua $\\sin\\alpha$); $mgt\\cos\\alpha$ nhầm thành phần dọc mặt phẳng nghiêng với thành phần vuông góc; $gt\\sin\\alpha$ thiếu khối lượng $m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ qua góc nghiêng, coi như rơi tự do.",
+    "C": "Nhầm sin với cos của thành phần trọng lực.",
+    "D": "Là vận tốc, thiếu khối lượng m."
+   }
+  }
+ },
+ {
+  "id": 340658,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án C bị hỏng công thức, D là số bịa; câu hỏi 'thời điểm t' nhưng công thức dùng Δt.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm có khối lượng $m$ bắt đầu chuyển động từ trạng thái nghỉ, chỉ chịu tác dụng của lực $F$ không đổi. Động lượng của chất điểm sau khoảng thời gian $\\Delta t$ là</p>",
+   "options": [
+    "$p=Fm\\Delta t.$",
+    "$p=F\\Delta t.$",
+    "$p=\\dfrac{F\\Delta t}{m}.$",
+    "$p=\\dfrac{F}{\\Delta t}.$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton: $F=ma=m\\dfrac{v-v_0}{\\Delta t}$ với $v_0=0$ nên $F\\Delta t=mv=p$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $Fm\\Delta t$ nhân thừa khối lượng; $\\dfrac{F\\Delta t}{m}$ là vận tốc $v$ chứ không phải động lượng; $\\dfrac{F}{\\Delta t}$ chia cho thời gian thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân thừa khối lượng vào xung lượng của lực.",
+    "C": "Là vận tốc v, chưa nhân với m.",
+    "D": "Chia cho thời gian thay vì nhân."
+   }
+  }
+ },
+ {
+  "id": 340730,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B6",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Hai phương án A và D cùng đúng (tổng vectơ và dạng khai triển), B và C trùng nhau, công thức hỏng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Động lượng toàn phần của hệ nhiều vật, tính theo khối lượng và vận tốc của từng vật, được xác định bằng biểu thức</p>",
+   "options": [
+    "$p=(m_1+m_2+\\dots)(v_1+v_2+\\dots).$",
+    "$\\vec p=m_1\\vec v_1+m_2\\vec v_2+\\dots$",
+    "$p=m_1v_1\\cdot m_2v_2\\cdot\\dots$",
+    "$p=\\dfrac{m_1v_1+m_2v_2+\\dots}{m_1+m_2+\\dots}.$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động lượng toàn phần là tổng vectơ động lượng của từng vật: $\\vec p=\\vec p_1+\\vec p_2+\\dots=m_1\\vec v_1+m_2\\vec v_2+\\dots$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhân hai tổng không cho tổng các tích $mv$; nhân các động lượng với nhau không phải phép cộng vectơ; biểu thức cuối là vận tốc khối tâm của hệ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân tổng khối lượng với tổng vận tốc, không phải tổng các tích mv.",
+    "C": "Nhân các động lượng thay vì cộng vectơ.",
+    "D": "Là vận tốc khối tâm của hệ, không phải động lượng."
+   }
+  }
+ },
+ {
+  "id": 340802,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Biểu thức trong đề viết sai (căn chỉ bao $p_1^2$), lời giải rối ký hiệu và không có 'Sai vì'.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biểu thức $p=\\sqrt{p_1^{2}+p_2^{2}}$ là biểu thức tính độ lớn tổng động lượng của hệ hai vật trong trường hợp hai vectơ vận tốc</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tổng động lượng $\\vec p=\\vec p_1+\\vec p_2$ có độ lớn $p=\\sqrt{p_1^{2}+p_2^{2}+2p_1p_2\\cos\\alpha}$ với $\\alpha=(\\vec p_1,\\vec p_2)$.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức $p=\\sqrt{p_1^{2}+p_2^{2}}$ ứng với $\\cos\\alpha=0$, tức $\\vec v_1\\perp\\vec v_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: cùng hướng ($\\alpha=0^\\circ$) cho $p=p_1+p_2$; ngược chiều ($\\alpha=180^\\circ$) cho $p=|p_1-p_2|$; góc $60^\\circ$ cho $\\cos\\alpha=\\tfrac12\\neq0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 341162,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề dính chữ ('vận tốc.Chọn'), ký hiệu chưa chuẩn; lời giải thiếu 'Sai vì'.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai vật có cùng độ lớn động lượng nhưng khối lượng khác nhau ($m_1\\gt m_2$). Phát biểu nào sau đây về độ lớn vận tốc của hai vật là <strong>đúng</strong>?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $p_1=p_2$ nên $m_1v_1=m_2v_2\\Rightarrow\\dfrac{v_1}{v_2}=\\dfrac{m_2}{m_1}\\lt1$, tức $v_1\\lt v_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: vật khối lượng lớn hơn không thể có vận tốc lớn hơn hay bằng khi động lượng bằng nhau; dữ kiện $m_1\\gt m_2$ và $p_1=p_2$ đã đủ để kết luận.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 341234,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Phương án 'đều' mơ hồ (gồm cả chuyển động tròn đều) nên có hai đáp án; trùng ý câu 341306. Chuyển sang hỏi vectơ động lượng không đổi.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong chuyển động nào sau đây vectơ động lượng của vật không thay đổi (cả hướng và độ lớn)?</p>",
+   "options": [
+    "Chuyển động thẳng đều.",
+    "Chuyển động tròn đều.",
+    "Chuyển động thẳng nhanh dần đều.",
+    "Chuyển động rơi tự do."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $\\vec p=m\\vec v$ và $m$ không đổi, vectơ động lượng không đổi khi vectơ vận tốc không đổi, tức chuyển động thẳng đều.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chuyển động tròn đều có hướng vận tốc đổi liên tục; chuyển động thẳng nhanh dần đều và rơi tự do có độ lớn vận tốc tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Độ lớn không đổi nhưng hướng của vectơ động lượng thay đổi.",
+    "C": "Độ lớn vận tốc tăng đều nên động lượng thay đổi.",
+    "D": "Vận tốc tăng theo thời gian nên động lượng thay đổi."
+   }
+  }
+ },
+ {
+  "id": 341306,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dính chữ ('vectơvận', 'khôngthay') và thiếu 'Sai vì'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $\\vec p=m\\vec v$ nên vectơ động lượng cùng hướng với vectơ vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Trong chuyển động tròn đều, vectơ vận tốc đổi hướng liên tục nhưng độ lớn không đổi, nên động lượng đổi hướng và giữ nguyên độ lớn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chuyển động thẳng đều và tịnh tiến thẳng giữ nguyên hướng; chuyển động rơi tự do có độ lớn vận tốc tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 341594,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải lặp hai dòng chốt và thiếu 'Sai vì'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động lượng $p=mv$. Khi $m'=2m$ và $v'=2v$ thì $p'=2m\\cdot2v=4mv=4p$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 'tăng gấp đôi' chỉ đúng khi một trong hai đại lượng tăng gấp đôi; 'không thay đổi' hoặc 'giảm' trái với việc cả hai đại lượng cùng tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 341666,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Các công thức ở phương án C, D viết hỏng ngoặc, đặt $m(\\vec v_1)+\\vec v_2$ sai nghĩa.",
+  "moi": {
+   "options": [
+    "$\\vec p=2m\\vec v_1.$",
+    "$\\vec p=2m\\vec v_2.$",
+    "$\\vec p=m(\\vec v_1+\\vec v_2).$",
+    "$p=m(v_1+v_2).$"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 341810,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị chưa cách số, dùng phân số hỏng ($\\frac{kg.m}{s}$) thay vì kg.m/s.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có $m=1\\ \\text{kg}$ đang chuyển động với vận tốc $v=7{,}2\\ \\text{km/h}$ thì độ lớn động lượng của vật là</p>",
+   "options": [
+    "$2\\ \\text{kg.m/s}.$",
+    "$7{,}2\\ \\text{kg.m/s}.$",
+    "$4\\ \\text{kg.m/s}.$",
+    "$14{,}4\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 341882,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu $5,3.10^6$ và $45,5.10^7$ là số bịa, dạng chuẩn số mũ sai; thay bằng các lỗi đổi đơn vị thật (quên đổi tấn, quên đổi km/h).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy bay có khối lượng $160$ tấn bay với vận tốc $870\\ \\text{km/h}$. Độ lớn động lượng của máy bay gần đúng bằng</p>",
+   "options": [
+    "$3{,}9\\cdot10^{4}\\ \\text{kg.m/s}.$",
+    "$1{,}4\\cdot10^{8}\\ \\text{kg.m/s}.$",
+    "$3{,}9\\cdot10^{7}\\ \\text{kg.m/s}.$",
+    "$1{,}4\\cdot10^{5}\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m=160\\ \\text{tấn}=1{,}6\\cdot10^{5}\\ \\text{kg}$; $v=\\dfrac{870}{3{,}6}\\approx241{,}7\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$p=mv\\approx1{,}6\\cdot10^{5}\\cdot241{,}7\\approx3{,}9\\cdot10^{7}\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}9\\cdot10^{4}$ ứng với khối lượng $160\\ \\text{kg}$ (quên đổi tấn); $1{,}4\\cdot10^{8}$ ứng với $v=870\\ \\text{m/s}$ (quên đổi km/h); $1{,}4\\cdot10^{5}$ là $160\\cdot870$ (quên đổi cả hai).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi 160 tấn là 160 kg.",
+    "B": "Dùng 870 như m/s, quên đổi km/h.",
+    "D": "Nhân thẳng 160 và 870, quên đổi cả hai đơn vị."
+   }
+  }
+ },
+ {
+  "id": 341954,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị ghi dạng phân số lẫn lộn, chưa cách số ('6 kgm/s').",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $m=2\\ \\text{kg}$, có động lượng $6\\ \\text{kg.m/s}$. Vật đang chuyển động với vận tốc có độ lớn bằng</p>",
+   "options": [
+    "$3\\ \\text{m/s}.$",
+    "$12\\ \\text{m/s}.$",
+    "$8\\ \\text{m/s}.$",
+    "$4\\ \\text{m/s}.$"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 342026,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị chưa cách số, dùng phân số $\\frac{m}{s}$.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có trọng lượng $1\\ \\text{N}$ và động lượng $1\\ \\text{kg.m/s}$. Lấy $g=10\\ \\text{m/s}^{2}$. Độ lớn vận tốc của vật bằng</p>",
+   "options": [
+    "$1\\ \\text{m/s}.$",
+    "$10\\ \\text{m/s}.$",
+    "$5\\ \\text{m/s}.$",
+    "$15\\ \\text{m/s}.$"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 342242,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề thiếu dữ kiện '4 s' (lời giải dùng Δt=4 s) và thiếu 'Sai vì'; lời giải ghi sai đơn vị động lượng (m/s).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật nhỏ khối lượng $m=2\\ \\text{kg}$ trượt xuống một đường dốc thẳng, nhẵn. Tại một thời điểm xác định vật có vận tốc $3\\ \\text{m/s}$, sau đó $4\\ \\text{s}$ vật có vận tốc $7\\ \\text{m/s}$. Tiếp ngay sau đó $3\\ \\text{s}$, độ lớn động lượng của vật (tính bằng $\\text{kg.m/s}$) bằng</p>",
+   "options": [
+    "$6.$",
+    "$10.$",
+    "$14.$",
+    "$20.$"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc: $a=\\dfrac{7-3}{4}=1\\ \\text{m/s}^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc sau $3\\ \\text{s}$ tiếp theo: $v_3=7+1\\cdot3=10\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Động lượng: $p=mv_3=2\\cdot10=20\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $6$ là động lượng lúc vận tốc $3\\ \\text{m/s}$; $14$ là động lượng lúc vận tốc $7\\ \\text{m/s}$; $10$ là vận tốc $v_3$, quên nhân khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Là động lượng ở thời điểm đầu, v = 3 m/s.",
+    "B": "Là vận tốc v₃, quên nhân với khối lượng.",
+    "C": "Là động lượng lúc v = 7 m/s, chưa tính 3 s tiếp theo."
+   }
+  }
+ },
+ {
+  "id": 342386,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 120 và $60\\sqrt2$ là số bịa (lời giải thừa nhận không phép nào ra); đề dính dấu, thiếu cách số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một hệ gồm hai vật có khối lượng $m_1=200\\ \\text{g}$, $m_2=300\\ \\text{g}$, chuyển động với vận tốc $v_1=3\\ \\text{m/s}$, $v_2=2\\ \\text{m/s}$. Biết hai vận tốc cùng phương, ngược chiều. Độ lớn động lượng của hệ là</p>",
+   "options": [
+    "$1{,}2\\ \\text{kg.m/s}.$",
+    "$0.$",
+    "$0{,}6\\ \\text{kg.m/s}.$",
+    "$1200\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $m_1=0{,}2\\ \\text{kg}$, $m_2=0{,}3\\ \\text{kg}$. Khi đó $p_1=0{,}2\\cdot3=0{,}6\\ \\text{kg.m/s}$, $p_2=0{,}3\\cdot2=0{,}6\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Hai động lượng ngược chiều nên $p=|p_1-p_2|=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}2$ là $p_1+p_2$ (coi hai vận tốc cùng chiều); $0{,}6$ chỉ là động lượng của một vật; $1200$ là kết quả cộng khi quên đổi gam sang kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cộng số học hai độ lớn, coi hai vận tốc cùng chiều.",
+    "C": "Chỉ tính động lượng của một vật.",
+    "D": "Quên đổi gam sang kg và cộng số học."
+   }
+  }
+ },
+ {
+  "id": 342458,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị chưa cách số, đề dính dấu '.,'; lời giải chưa giải thích phương án 4.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một hệ gồm hai vật có khối lượng $m_1=1\\ \\text{kg}$, $m_2=4\\ \\text{kg}$, chuyển động với vận tốc $v_1=3\\ \\text{m/s}$, $v_2=1\\ \\text{m/s}$. Biết hai vận tốc vuông góc với nhau. Độ lớn động lượng của hệ là</p>",
+   "options": [
+    "$1\\ \\text{kg.m/s}.$",
+    "$5\\ \\text{kg.m/s}.$",
+    "$7\\ \\text{kg.m/s}.$",
+    "$4\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vận tốc vuông góc thì hai động lượng vuông góc: $p_1=1\\cdot3=3\\ \\text{kg.m/s}$, $p_2=4\\cdot1=4\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$p=\\sqrt{p_1^{2}+p_2^{2}}=\\sqrt{3^{2}+4^{2}}=5\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $7$ là $3+4$ (cộng số học, chỉ đúng khi cùng chiều); $1$ là $4-3$ (chỉ đúng khi ngược chiều); $4$ chỉ là động lượng của vật thứ hai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Là hiệu 4 − 3, chỉ đúng khi ngược chiều.",
+    "C": "Cộng số học 3 + 4, chỉ đúng khi cùng chiều.",
+    "D": "Chỉ là động lượng của vật thứ hai."
+   }
+  }
+ },
+ {
+  "id": 342530,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 200 và 400 chỉ là bậc thang số ứng với t=2 s, 4 s (bịa); lực viết '$10^2$ N' khó đọc.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm chuyển động không vận tốc đầu dưới tác dụng của lực $F=100\\ \\text{N}$ không đổi. Động lượng của chất điểm tại thời điểm $t=3\\ \\text{s}$ kể từ lúc bắt đầu chuyển động là</p>",
+   "options": [
+    "$33{,}3\\ \\text{kg.m/s}.$",
+    "$100\\ \\text{kg.m/s}.$",
+    "$300\\ \\text{kg.m/s}.$",
+    "$450\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất điểm xuất phát từ nghỉ, lực không đổi nên $p=F\\,t=100\\cdot3=300\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $33{,}3$ là $\\dfrac{F}{t}$ (chia thay vì nhân); $100$ là $F$, quên nhân thời gian; $450$ là $\\dfrac{Ft^{2}}{2}$ (nhầm với công thức quãng đường).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chia lực cho thời gian thay vì nhân.",
+    "B": "Chỉ lấy độ lớn lực, quên nhân thời gian.",
+    "D": "Dùng Ft²/2, nhầm với công thức đường đi."
+   }
+  }
+ },
+ {
+  "id": 342962,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Typo 'Xethứ'; phương án viết '$\\frac{p_1}{p_2}$ = 1' tách khỏi công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xe thứ nhất có khối lượng $m_1$ chuyển động với vận tốc $v_1$ thì có động lượng $p_1$. Xe thứ hai có khối lượng $\\dfrac{m_1}{2}$ chuyển động với vận tốc $2v_1$ thì có động lượng $p_2$. Mối quan hệ giữa $p_1$ và $p_2$ là</p>",
+   "options": [
+    "$\\dfrac{p_1}{p_2}=1.$",
+    "$\\dfrac{p_1}{p_2}=2.$",
+    "$\\dfrac{p_1}{p_2}=4.$",
+    "$\\dfrac{p_1}{p_2}=\\dfrac{1}{2}.$"
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 343250,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị chưa cách số, thiếu $\\text{}$ cho kg.m/s.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $m=1\\ \\text{kg}$ chuyển động thẳng với phương trình $x=2t^{2}+2t-5$ ($x$ tính bằng mét, $t$ tính bằng giây). Chiều dương là chiều chuyển động. Động lượng của vật tại thời điểm $t=1\\ \\text{s}$ bằng</p>",
+   "options": [
+    "$12\\ \\text{kg.m/s}.$",
+    "$6\\ \\text{kg.m/s}.$",
+    "$8\\ \\text{kg.m/s}.$",
+    "$4\\ \\text{kg.m/s}.$"
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 343466,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bối cảnh, bốn ý ngắn đúng/sai dứt khoát (2 đúng, 2 sai), lời giải có đủ đúng/sai từng ý."
+ },
+ {
+  "id": 343538,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải ý d) chỉ nêu kết quả 4/3, không kết luận Đúng/Sai và không nói vì sao ý b) sai.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $1{,}5\\ \\text{tấn}=1500\\ \\text{kg}$; $36\\ \\text{km/h}=10\\ \\text{m/s}$; $54\\ \\text{km/h}=15\\ \\text{m/s}$. Chọn chiều dương là chiều chuyển động của xe tải.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $p_1=1500\\cdot10=15000\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p_2=750\\cdot(-15)=-11250\\ \\text{kg.m/s}$ (giá trị âm vì xe ô tô ngược chiều dương), chứ không phải $11250$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $|p_1|=15000\\gt|p_2|=11250$ và hai động lượng cùng phương, ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{|p_1|}{|p_2|}=\\dfrac{15000}{11250}=\\dfrac{4}{3}$, chứ không phải $\\dfrac{3}{4}$.</p>"
+  }
+ },
+ {
+  "id": 343610,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề kết bằng câu hỏi 'bao nhiêu?' dù là câu Đúng/Sai; các ý không nói rõ mốc thời gian nên mơ hồ.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật nhỏ có khối lượng $1{,}5\\ \\text{kg}$ trượt nhanh dần đều xuống một đường dốc thẳng, nhẵn. Tại một thời điểm xác định vật có vận tốc $3\\ \\text{m/s}$, sau đó $4\\ \\text{s}$ vật có vận tốc $7\\ \\text{m/s}$.</p>",
+   "statements": [
+    {
+     "text": "Gia tốc của vật là $1\\ \\text{m/s}^{2}$.",
+     "answer": true
+    },
+    {
+     "text": "Sau $3\\ \\text{s}$ kể từ lúc vật có vận tốc $7\\ \\text{m/s}$, vận tốc của vật là $15\\ \\text{m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm đó, động lượng của vật là $10\\ \\text{kg.m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Động lượng của vật đạt $21\\ \\text{kg.m/s}$ sau $7\\ \\text{s}$ kể từ lúc vật có vận tốc $7\\ \\text{m/s}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $a=\\dfrac{7-3}{4}=1\\ \\text{m/s}^{2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $v'=7+1\\cdot3=10\\ \\text{m/s}$, chứ không phải $15\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $p=mv'=1{,}5\\cdot10=15\\ \\text{kg.m/s}$, chứ không phải $10\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v=\\dfrac{p}{m}=\\dfrac{21}{1{,}5}=14\\ \\text{m/s}$ nên $t=\\dfrac{14-7}{1}=7\\ \\text{s}$.</p>"
+  }
+ },
+ {
+  "id": 343682,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Ý a) 'vận tốc của vật khi rơi tự do' mơ hồ (vật ném ngang, không rơi tự do); đơn vị chưa cách số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ độ cao $h=80\\ \\text{m}$ so với mặt đất, tại thời điểm $t_0=0$ một vật khối lượng $m=200\\ \\text{g}$ được ném ngang với vận tốc ban đầu $v_0=10\\sqrt3\\ \\text{m/s}$. Lấy $g=10\\ \\text{m/s}^{2}$. Xét vật tại thời điểm $t=1\\ \\text{s}$.</p>",
+   "statements": [
+    {
+     "text": "Thành phần vận tốc theo phương thẳng đứng của vật là $10\\ \\text{m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn vận tốc của vật là $5\\ \\text{m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn động lượng của vật là $4\\ \\text{kg.m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Vectơ động lượng hướng xuống dưới và hợp với phương ngang một góc $\\beta=30^\\circ$.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 343754,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Chỉ 1 ý đúng/3 ý sai, gọi 'ô tô 1/ô tô 2' lệch với đề (ô tô, xe tải); ý a) 60000 là số bịa.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô khối lượng $1\\ \\text{tấn}$ đang chuyển động với tốc độ $54\\ \\text{km/h}$ và một xe tải khối lượng $2\\ \\text{tấn}$ đang chuyển động với tốc độ $10\\ \\text{m/s}$.</p>",
+   "statements": [
+    {
+     "text": "Động lượng của ô tô là $15\\,000\\ \\text{kg.m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Động lượng của xe tải là $20\\ \\text{kg.m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Động lượng của xe tải lớn hơn động lượng của ô tô.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số độ lớn động lượng của ô tô so với xe tải là $\\dfrac{4}{3}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $54\\ \\text{km/h}=15\\ \\text{m/s}$; $1\\ \\text{tấn}=1000\\ \\text{kg}$; $2\\ \\text{tấn}=2000\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $p_1=1000\\cdot15=15\\,000\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p_2=2000\\cdot10=20\\,000\\ \\text{kg.m/s}$; giá trị $20$ ứng với khối lượng $2\\ \\text{kg}$ (quên đổi tấn).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $p_2=20\\,000\\gt p_1=15\\,000$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{p_1}{p_2}=\\dfrac{15\\,000}{20\\,000}=\\dfrac{3}{4}$, chứ không phải $\\dfrac{4}{3}$ (đảo tỉ số).</p>"
+  }
+ },
+ {
+  "id": 343826,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bốn ý số liệu độc lập, đúng/sai dứt khoát (2-2), lời giải từng ý có 'Sai.' kèm giá trị đúng."
+ },
+ {
+  "id": 343898,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B8"
+  ],
+  "ly_do": "Ký hiệu vectơ trong các ý hỏng ($v\\to_2$), ý b) thiếu chữ 'là' nên khó đọc.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi $\\vec v_2$ cùng hướng với $\\vec v_1$, tổng động lượng của hệ là $14\\ \\text{kg.m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Khi $\\vec v_2$ ngược hướng với $\\vec v_1$, tổng động lượng của hệ là $6\\ \\text{kg.m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Khi $\\vec v_2$ hợp với $\\vec v_1$ góc $90^\\circ$, tổng động lượng của hệ là $2\\ \\text{kg.m/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Khi $\\vec v_2$ hợp với $\\vec v_1$ góc $60^\\circ$, tổng động lượng của hệ là $2\\sqrt{37}\\ \\text{kg.m/s}$.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 344330,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu tính một bước, đáp số 14 không cần làm tròn, đề ghi rõ đơn vị kg.m/s."
+ }
+]
