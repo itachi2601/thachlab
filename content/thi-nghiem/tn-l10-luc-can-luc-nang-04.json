@@ -68,7 +68,8 @@
   "gia_thiet": [
    "lực cản tỉ lệ v²",
    "giả định v_gh = 50 m/s khi chưa mở dù, khoảng 5 m/s khi đã mở dù",
-   "g = 9,8 m/s²"
+   "g = 9,8 m/s²",
+   "mô phỏng clip: bung dù ở t = 16 s, k tăng đều theo cấp số nhân từ m·g/50² tới m·g/5² trong 2 s"
   ]
  },
  "so_lieu_mau": {
@@ -109,9 +110,16 @@
     0.996
    ]
   ],
-  "ghi_chu": "Tính từ mô hình với v_gh = 50 m/s (giả định); dùng vẽ hình 3 của bài."
+  "ghi_chu": "Tính từ mô hình với v_gh = 50 m/s (giả định); dùng vẽ hình 3 của bài. Clip luccan4 (tự suy từ mô hình, m = 80 kg, bung dù ở 16 s trong 2 s): v ≈ 33 m/s ở 17 s, ≈ 7,5 m/s ở 18 s, ≈ 5,0 m/s từ 19 s; lực cản lớn nhất ≈ 4,5 lần trọng lượng lúc dù đang bung. Ca tự suy cho câu chốt clip: người + dù 100 kg, cùng loại dù (k không đổi) → v_gh = 5·√(100/80) ≈ 5,6 m/s, nhanh hơn 5 m/s."
  },
  "ket_qua_ky_vong": "Đồ thị bám v = gt lúc đầu, cong dần, nằm ngang sau khoảng 12 s.",
+ "gia_thuyet": "Lực cản không khí tăng theo tốc độ; vật rơi đều khi lực cản bằng trọng lượng.",
+ "du_doan_neu_dung": "Chưa mở dù: tốc độ tăng chậm dần tới khoảng 50 m/s rồi không đổi. Vừa bung dù: lực cản vượt trọng lượng nên người chậm dần mà vẫn đi xuống, tới khoảng 5 m/s thì rơi đều.",
+ "khong_chung_minh": [
+  "Số liệu là minh hoạ từ mô hình, không đo trên người nhảy thật.",
+  "Lực cản tỉ lệ v² là giả định; tình huống này không kiểm được.",
+  "Thời gian dù bung (2 s) là giả định của mô phỏng."
+ ],
  "hien_tuong_hay_sai": [
   "Rơi đều nghĩa là không còn lực nào.",
   "Lực cản lớn hơn trọng lượng nên vật thôi nhanh thêm."
@@ -120,5 +128,15 @@
   "loai": "2d_dong_hoc+do_thi+so_do_luc",
   "y_tuong": "Nút 'mở dù'; đồ thị v–t vẽ dần, mũi tên F_c lớn dần đến bằng P.",
   "diem_nhan": "Lúc vừa mở dù F_c > P: người chậm dần dù vẫn đi xuống."
+ },
+ "video": {
+  "mp4": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-can-luc-nang-04-20261202.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-luc-can-luc-nang-04-20261202.webp",
+  "giay": 50,
+  "nguon": "tự dựng",
+  "da_kiem": "2026-12-02",
+  "tieu_de_hop": "Xem thí nghiệm dựng lại",
+  "nhan": "Người nhảy dù: bung dù thì sao?",
+  "nhin_vao": "Bung dù thì chuyển động đổi ra sao?"
  }
 }

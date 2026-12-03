@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -182,6 +184,10 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-quiz > input:checked + .tl-opt.tl-no { border-color: #f87171; background: rgba(248,113,113,.16); }
 .exam-content .tl-fb { display: none; padding: 10px 14px; border-radius: 10px; }
 .exam-content .tl-fb p { margin: 0; text-align: left; }
+.exam-content .tl-fb p + p, .exam-content .tl-fb ul + p, .exam-content .tl-fb p + ul { margin-top: 6px; }
+.exam-content .tl-fb ul.tl-fb-list { margin: 6px 0 0; padding-left: 1.3em; list-style: disc; text-align: left; }
+.exam-content .tl-fb ul.tl-fb-list > li { margin: 0 0 4px; padding-left: 2px; }
+.exam-content .tl-fb ul.tl-fb-list > li::marker { color: currentColor; }
 .exam-content .tl-fb--ok { background: rgba(52,211,153,.14); }
 .exam-content .tl-fb--no { background: rgba(248,113,113,.12); }
 .exam-content .tl-quiz:has(input:checked + .tl-ok) > .tl-fb--ok { display: block; }
@@ -207,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -279,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -288,6 +309,41 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 html[data-theme="light"] .exam-content .tl-box--video .tl-label { color: #6d28d9; }
 .exam-content .tl-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 10px; border-radius: 8px; overflow: hidden; background: #000; }
 .exam-content .tl-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Clip thí nghiệm tự dựng 9:16 (chen-video-thi-nghiem.mts): khung DỌC thay vì ép vào 16:9 (hết hai dải đen),
+   tên thí nghiệm là tiêu đề, nhãn "Video thí nghiệm" chỉ là dòng phụ. Màn hẹp: xếp chồng, video rộng tối đa 340px
+   (cao ~600px, vừa một màn điện thoại — D1). Màn ≥640px: video cột trái, chữ cột phải (B1, N1). */
+.exam-content .tl-box--video:has(> .tl-video--doc) { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; column-gap: 20px; }
+.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.exam-content .tl-video-ten { margin: 0 0 12px; font-size: 1.12em; font-weight: 700; line-height: 1.35; color: #f1f5f9; }
+.exam-content .tl-video--doc { aspect-ratio: 9 / 16; width: 100%; max-width: 340px; justify-self: center; margin: 0; border-radius: 12px; box-shadow: 0 6px 20px rgba(2,6,23,.28); }
+.exam-content .tl-video--doc video { display: block; object-fit: contain; }
+.exam-content .tl-video-goi-y { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid rgba(167,139,250,.6); border-radius: 0 6px 6px 0; background: rgba(167,139,250,.1); font-size: .94em; line-height: 1.5; }
+html[data-theme="light"] .exam-content .tl-video-ten { color: #1e1b4b; }
+html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3aed; background: rgba(124,58,237,.07); }
+/* Khung video tương tác (components/lessons/VideoThiNghiemKhung.tsx, gắn bằng KhungPortals): mount xong mới ẩn hộp
+   tĩnh (label, <video>, "Nhìn vào") và bỏ viền/nền hộp để khung tự có thẻ riêng. Chunk lỗi thì hộp tĩnh còn nguyên. */
+.exam-content .tl-box--khung.tl-khung-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-box--khung.tl-khung-on > :not(.tl-khung-host) { display: none; }
+.exam-content .tl-khung-host ol { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-khung-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-khung-host li::marker { content: none; }
+.exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
+.exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
+@media (min-width: 640px) {
+  .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > :not(.tl-video--doc) { grid-column: 2; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin-top: 4px; }
+  .exam-content .tl-video-goi-y { margin-top: 4px; }
+}
 /* Ảnh bìa + nút phát: chỉ nhúng player YouTube khi học sinh bấm (ContentHtml.tsx) —
    trang bài không cõng ~1 MB JS player cho mỗi video mà em không xem. */
 .exam-content .tl-video--facade .tl-video-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
@@ -474,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -487,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -770,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -790,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -812,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1109,6 +1226,532 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
+
+/* ============================================================================================
+   KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
+   Rail trái luôn là "mình đang ở đâu" (B5): trang chương = danh sách chương, trang bài = mục lục bài.
+   Đầu trang cùng mẫu: đường dẫn + công cụ một hàng, H1 cùng cỡ (C3), một dòng meta. Một điểm nổi mỗi trang (B2).
+   4 cỡ: ≥1024 (máy tính, iPad ngang) 2 cột · 640–1023 (iPad dọc) 1 cột + thanh đáy + ngăn kéo trái · <640 điện thoại.
+   ============================================================================================ */
+
+/* ---- Đầu trang bài: một lưới cho mọi cỡ ---- */
+.lesson-page .lesson-head {
+  position: relative; display: grid; align-items: center; column-gap: 8px; row-gap: 2px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  grid-template-areas: "back crumb present aa drawer" "title title title title title" "meta meta meta meta meta";
+}
+.lesson-page .lesson-head-text { display: contents; }
+.lesson-page .lesson-head-back { grid-area: back; }
+.lesson-page .lesson-head .lesson-breadcrumb { grid-area: crumb; min-width: 0; align-self: center; }
+.lesson-page .lesson-head h1 { grid-area: title; margin-top: 4px; }
+.lesson-page .lesson-head .lesson-meta { grid-area: meta; }
+.lesson-page .lesson-head .lesson-tool-toggle { grid-area: aa; display: inline-flex; width: 44px; height: 44px; }
+.lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
+.lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
+/* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
+.lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
+.lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
+.lesson-page .lesson-head .lesson-tools .lesson-tool { justify-content: flex-start; min-height: 44px; }
+.lesson-page .lesson-head .lesson-fonttools button { min-height: 44px; }
+
+/* ---- Bài trước / Bài sau ở cuối bài ---- */
+.lesson-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0 8px; }
+.lesson-pager-link { display: grid; gap: 2px; min-height: 56px; align-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 16px; color: var(--color-ink); font-size: 15px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-pager-link small { color: var(--color-muted); font-size: 13px; font-weight: 500; }
+.lesson-pager-link:hover { border-color: var(--lesson-accent-line); }
+.lesson-pager-link--next { grid-column: 2; border-color: var(--lesson-accent-line); text-align: right; color: var(--lesson-accent-text); }
+
+/* ---- Rail trái trang bài ---- */
+.lesson-rail-back { display: flex; min-height: 44px; align-items: center; gap: 6px; color: var(--color-muted); font-size: 14px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-rail-back:hover { color: var(--lesson-accent-text); }
+.lesson-nav--rail { display: grid; gap: 12px; align-content: start; }
+.lesson-nav--rail .lesson-toc ol { max-height: none; }
+.lesson-nav--rail .lesson-toc a { min-height: 40px; align-content: center; padding: 8px 10px; border-radius: 0 8px 8px 0; font-size: 14px; }
+
+/* Cột chữ ≤ ~62 ký tự (C2): giới hạn đoạn văn, không giới hạn hình/bảng. */
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 36em; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail { grid-template-columns: 248px minmax(0, 1fr); gap: 40px; max-width: 1200px; }
+  .lesson-layout--rail .lesson-nav--rail { position: sticky; top: 92px; max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-bottom: 72px; }
+  .lesson-layout--rail .lesson-main { max-width: 760px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 760px; max-width: 760px; }
+  .lesson-page .lesson-head { margin: 0 0 16px; }
+  .lesson-page .lesson-head-back { display: none; }
+  .lesson-page .lesson-head h1, .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 32px; line-height: 1.2; }
+}
+/* iPad ngang (1024–1279): rail hẹp lại, nút Trình chiếu chỉ còn icon. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-layout--rail { grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding-inline: 24px; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+
+/* ---- < 1024 (iPad dọc + điện thoại): thanh bài thay thanh site, thanh đáy + ngăn kéo ---- */
+@media (max-width: 1023px) {
+  body:has(.lesson-page) header[data-site-navbar] { display: none; }
+  /* Chỉ khi bài đã dựng (.lesson-page có mặt) — lúc tải/lỗi navbar vẫn hiện nên phải giữ khoảng đệm. */
+  body:has(.lesson-page) main.lesson-page-main { padding-top: 0 !important; }
+  .lesson-layout--rail .lesson-nav--rail { display: none; }
+  .lesson-page .lesson-tabs { top: 0; }
+  .lesson-page .lesson-review-banner { top: 56px; }
+  .lesson-page .lesson-head { padding-top: 8px; }
+  .lesson-page .lesson-head .lesson-tools { top: 56px; }
+  .lesson-page .lesson-head-back { display: inline-flex; width: 44px; height: 44px; }
+  /* Tên chương nhỏ ở hàng đầu thay cho cả đường dẫn (biết mình ở chương nào, không lặp tên bài — N4). */
+  .lesson-page .lesson-breadcrumb { display: flex; flex-wrap: nowrap; overflow: hidden; }
+  .lesson-page .lesson-crumb-class { display: none !important; }
+  .lesson-page .lesson-crumb-chapter { display: block !important; overflow: hidden; color: var(--color-muted); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-pager { display: none; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trước đây Bài trước/Bài sau treo ở đầu trang tablet; giờ là thanh đáy giống điện thoại, rộng tối đa 560px (D3/B6). */
+  .lesson-page .lesson-head h1 { font-size: 26px; }
+  .lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-tabs ol { justify-content: center; }
+  body:has(.lesson-page) { padding-bottom: calc(var(--lesson-bottombar-h, 72px) + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottombar { position: fixed; inset: auto 0 0; z-index: 45; display: grid; grid-template-columns: 48px repeat(3, minmax(0, 1fr)); align-items: center; gap: 10px; border-top: 1px solid var(--lesson-line); background: var(--color-panel); padding: 10px max(16px, calc((100vw - 600px) / 2)) calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottom-link, .lesson-page .lesson-bottom-done { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .lesson-page .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+  .lesson-page .lesson-bottom-done { border-color: var(--lesson-accent-line); background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-page .lesson-bottom-done.is-done { color: var(--color-ok, #047857); }
+  .lesson-page .lesson-checkbox { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 5px; }
+  .lesson-page .lesson-bottom-step { display: none; }
+  .lesson-page.is-drawer-open .lesson-bottombar { display: none; }
+  /* Đề kiểm tra: Bài trước/Bài sau đã ở thanh đáy — bỏ hàng lặp ở đầu trang (D3). */
+  .lesson-layout--exam .lesson-nav--compact { display: none; }
+  /* Ngăn kéo mục lục trượt từ cạnh TRÁI — đúng cạnh của rail trên máy tính (B5/B7). */
+  .lesson-page .lesson-drawer { display: block; position: fixed; inset: 0; z-index: 60; }
+  .lesson-page .lesson-drawer-scrim { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(2, 6, 15, .45); cursor: pointer; }
+  .lesson-page .lesson-drawer-sheet { position: absolute; inset: 0 auto 0 0; display: flex; width: min(380px, 86vw); flex-direction: column; border-right: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--lesson-line); padding: 14px 16px 12px; }
+  .lesson-page .lesson-drawer-title { margin: 0; color: var(--color-ink); font-size: 16px; font-weight: 700; }
+  .lesson-page .lesson-drawer-head small { display: block; margin-top: 3px; color: var(--color-muted); font-size: 13px; }
+  .lesson-page .lesson-drawer-head button { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); cursor: pointer; }
+  .lesson-page .lesson-drawer-body { overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 24px; }
+  .lesson-page .lesson-bottom-link.is-empty { opacity: .35; }
+  body:has(.lesson-bottombar) .bug-fab { bottom: calc(var(--lesson-bottombar-h, 72px) + 12px); z-index: 46; }
+  .lesson-page .lesson-drawer-body .lesson-toc ol { max-height: none; }
+  .lesson-page .lesson-drawer-body .lesson-toc a { min-height: 44px; align-content: center; font-size: 15px; }
+}
+@media (max-width: 639px) {
+  .lesson-page .lesson-head h1 { font-size: 22px; }
+}
+
+/* Cây chương, ô tìm, thẻ tiến độ trong ngăn kéo: dùng chung điện thoại + iPad dọc (ngăn kéo có ở mọi cỡ < 1024px từ 26/10/2026). */
+@media (max-width: 1023px) {
+  /* Hộp trong ngăn kéo (mục lục bài, mức nắm vững, cây khoá) cách nhau đều 14px. */
+  .lesson-page .lesson-drawer-body { display: grid; gap: 14px; align-content: start; }
+  .lesson-drawer-body .lesson-panel { border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 14px; }
+  .lesson-drawer-body .lesson-nav-search { display: flex; align-items: center; gap: 8px; margin: 10px 0; border: 1px solid var(--lesson-line); border-radius: 10px; background: var(--lesson-surface); padding: 8px 10px; color: var(--color-muted); }
+  .lesson-drawer-body .lesson-nav-search input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--color-ink); font-size: 16px; }
+  .lesson-drawer-body .lesson-toc a { font-size: 13.5px; }
+  .lesson-drawer-body .lesson-progress-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 12px; }
+  .lesson-drawer-body .lesson-progress-summary > div:last-child { flex: 1 1 140px; min-width: 0; }
+  .lesson-drawer-body .lesson-continue-btn { display: flex; width: max-content; max-width: 100%; min-height: 36px; align-items: center; gap: 6px; margin-top: 10px; border-radius: 9px; background: var(--lesson-accent); padding: 8px 12px; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+  .lesson-drawer-body .lesson-progress-summary p { margin: 0; color: var(--color-ink); font-size: 14px; font-weight: 700; }
+  .lesson-drawer-body .lesson-progress-summary small { display: block; margin-top: 2px; color: var(--color-muted); font-size: 12px; }
+  .lesson-drawer-body .lesson-tree-chapter { width: 100%; display: grid; grid-template-columns: auto minmax(0,1fr) auto auto; align-items: center; gap: 6px; border: 0; background: none; padding: 10px 2px; color: var(--color-ink); font-family: var(--font-display), sans-serif; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .lesson-drawer-body .lesson-tree-chapter em { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 50%; color: var(--color-muted); font-size: 12px; font-style: normal; font-weight: 700; }
+  .lesson-drawer-body .lesson-tree-chapter small { color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lesson-drawer-body .lesson-tree-chapter.is-current { background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-drawer-body .lesson-tree ol { display: grid; gap: 1px; margin: 2px 0 8px; padding: 0; list-style: none; }
+  .lesson-drawer-body .lesson-tree a, .lesson-drawer-body .lesson-tree .lesson-tree-current { display: grid; min-height: 44px; grid-template-columns: 18px minmax(0,1fr); align-items: center; gap: 8px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; padding: 8px; color: var(--color-muted); font-size: 13.5px; line-height: 1.35; text-decoration: none; }
+  .lesson-drawer-body .lesson-tree .is-current { border-left-color: var(--lesson-accent); background: var(--lesson-accent-soft); color: var(--color-ink); font-weight: 700; }
+  .lesson-drawer-body .lesson-tree .is-done i { color: #34d399; }
+  .lesson-drawer-body .lesson-tree .is-exam i { font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .lesson-drawer-body .lesson-section h2 { font-size: 14px; }
+  .lesson-drawer-body .lesson-note-panel { padding: 0; }
+}
+
+/* ---- Trang chương ---- */
+/* "Học tiếp": khối màu đặc, điểm nổi duy nhất (B2/L5). */
+.lesson-shell .class-next-line:not(.class-next-line--done) { min-height: 64px; gap: 14px; border: 0; background: var(--color-primary, #1d4ed8); padding: 14px 18px; color: #fff; }
+.lesson-shell .class-next-line:not(.class-next-line--done):hover { background: var(--color-primary-dark, #1e40af); }
+.class-next-line-text { display: grid; flex: 1 1 auto; min-width: 0; gap: 1px; }
+.lesson-shell .class-next-line-label { color: rgba(255,255,255,.85); font-size: 12px; letter-spacing: .08em; }
+.lesson-shell .class-next-line-title { color: #fff; font-size: 17px; }
+.lesson-shell .class-next-line-why { color: rgba(255,255,255,.9); font-size: 14px; white-space: normal; }
+.class-next-line-go { display: inline-flex; flex: 0 0 auto; min-height: 44px; align-items: center; gap: 6px; border-radius: 10px; background: #fff; padding: 0 14px; color: var(--color-primary, #1d4ed8); font-size: 15px; font-weight: 700; }
+.lesson-shell .class-next-line:not(.class-next-line--done) svg { color: inherit; }
+/* Buổi ôn ở nhà: một dòng phụ, hạn nộp màu cần-chú-ý. */
+.class-task-row { display: flex; flex-wrap: wrap; min-height: 48px; align-items: center; gap: 4px 10px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 14px; color: var(--color-ink); font-size: 14px; text-decoration: none; }
+.class-task-row:hover { border-color: var(--lesson-accent-line); }
+.class-task-title { font-weight: 600; }
+.class-task-sub { color: var(--color-muted); }
+.class-task-due { margin-left: auto; color: var(--color-warn, #b45309); font-weight: 600; white-space: nowrap; }
+/* "Ôn thêm:" — lối tắt cuối danh sách; tự ẩn khi không còn chip. */
+.class-more { align-items: center; }
+.class-more-label { color: var(--color-muted); font-size: 14px; }
+.class-more:not(:has(.class-chip, a, button)) { display: none; }
+/* Dải chương cho iPad dọc. */
+.class-chapter-chips { display: none; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trang chương iPad dọc: dải chương thay thanh đáy site, như bản duyệt (B1/N3). */
+  body:has(.lesson-layout--pick) .mobile-tabbar { display: none; }
+  body:has(.lesson-layout--pick) { padding-bottom: 0; }
+  body:has(.lesson-layout--pick) .bug-fab { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .class-chapter-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .class-chapter-chips button { flex: 0 0 auto; min-height: 44px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 0 14px; color: var(--color-ink); font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+  .class-chapter-chips button.is-active { border-color: transparent; background: var(--lesson-accent-soft); color: var(--lesson-accent-text); font-weight: 700; }
+  .lesson-layout--pick .class-pick-desktop { display: grid; gap: 20px; }
+  .lesson-layout--pick .class-pick-mobile { display: none; }
+  .lesson-layout--pick .class-toc-toolbar { display: none; }
+  .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 28px; }
+}
+
+/* ============================================================================================
+   VÙNG ĐỌC LÝ THUYẾT — 6 cách trình bày lấy từ trang iPad mini của Apple (thầy duyệt 26/10/2026)
+   Khối mới chỉ cần HTML + CSS (không JS, lọt qua DOMPurify). Cách soạn: skill soan-bai-ly-thuyet-tuong-tac.
+   ============================================================================================ */
+/* (5) Nhịp: giữa hai mục (mốc h3) ~56px, giữa hai đoạn ~14px — tỉ lệ ≥ 1:3 (B3). */
+.lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 56px; }
+@media (max-width: 639px) { .lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 40px; } }
+
+/* (1) Câu chốt đầu mục: <p class="tl-claim"> ngay sau <h3>. h3 thu thành nhãn nhỏ, câu chốt là chữ to (N5, G3). */
+.exam-content h3:has(+ .tl-claim) { margin-bottom: 4px; color: var(--color-primary, #1d4ed8); font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.exam-content .tl-claim, .lesson-body .lesson-prose .exam-content p.tl-claim { margin: 0 0 16px; color: var(--color-ink); font-size: 1.45rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; text-wrap: balance; }
+
+/* (2) Một chỗ in đậm mỗi đoạn — không có CSS, kiểm bằng scripts/kiem-dam-moi-doan.mts. */
+
+/* (3) Ô "Số cần nhớ": <div class="tl-nums"><details class="tl-num"><summary>nhãn</summary><b>giá trị</b></details>…</div>
+   Che sẵn, học sinh nhớ lại rồi bấm để kiểm (L1 — truy xuất). */
+.exam-content .tl-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 16px; }
+.exam-content .tl-num { display: flex; min-height: 96px; flex-direction: column; justify-content: space-between; gap: 6px; border: 1px solid var(--lesson-line, rgba(15,23,42,.1)); border-radius: 12px; background: var(--color-bg); padding: 12px 14px; }
+.exam-content .tl-num > summary { list-style: none; cursor: pointer; color: var(--color-muted); font-size: .9rem; line-height: 1.4; }
+.exam-content .tl-num > summary::-webkit-details-marker { display: none; }
+.exam-content .tl-num > summary::after { content: "Bấm để hiện"; display: block; margin-top: 8px; color: var(--color-primary, #1d4ed8); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-num[open] > summary::after { content: none; }
+.exam-content .tl-num > :not(summary) { margin: 0; color: var(--color-ink); font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.exam-content .tl-num:hover { border-color: var(--lesson-accent-line, #1d4ed8); }
+
+/* (4) Bảng đặt cạnh nhau cho bẫy: <table class="tl-table tl-cmp">, ô khác nhau <td class="tl-diff">. */
+.exam-content .tl-cmp tbody th { width: 30%; color: var(--color-muted); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-cmp .tl-diff { background: rgba(245, 158, 11, .12); }
+.exam-content .tl-cmp :is(th, td) { padding: 10px 12px; }
+
+/* (6) Thuật ngữ mở tại chỗ (N8): <span class="tl-term"><input type="checkbox" id="…"><label for="…">từ</label><span class="tl-def">định nghĩa</span></span>
+   Chú thích số mũ chỉ cho nguồn/điều kiện: <sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> … <ol class="tl-fns"><li id="tl-fn-1">…</li></ol> */
+.exam-content .tl-term > input { position: absolute; opacity: 0; pointer-events: none; }
+.exam-content .tl-term > label { border-bottom: 1.5px dashed currentColor; color: var(--color-primary, #1d4ed8); font-weight: 500; cursor: pointer; }
+.exam-content .tl-term > input:focus-visible + label { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; border-radius: 3px; }
+.exam-content .tl-term > .tl-def { display: none; }
+.exam-content .tl-term > input:checked ~ .tl-def { display: block; margin: 8px 0 4px; border-radius: 10px; background: var(--color-surface-2, rgba(15,23,42,.05)); padding: 10px 14px; color: var(--color-ink); font-size: .92em; line-height: 1.6; }
+.exam-content .tl-fn { margin-left: 1px; font-size: .7em; font-weight: 700; line-height: 0; }
+.exam-content .tl-fn a { color: var(--color-primary, #1d4ed8); text-decoration: none; }
+.exam-content .tl-fns { margin: 36px 0 0; border-top: 1px solid var(--lesson-line, rgba(15,23,42,.1)); padding: 12px 0 0 20px; color: var(--color-muted); font-size: .82rem; line-height: 1.6; }
+
+/* ============================================================================================
+   TRANG BÀI KHỚP BẢN DUYỆT 26/10/2026 (đợt 2) — số đo lấy đúng CSS của bản xem thử "Trang chương và trang bài".
+   ============================================================================================ */
+/* Thân bài 17px (iPad dọc 18px), dòng ≤ 62 ký tự (C1/C2). */
+.lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 62ch; }
+/* .lesson-page .exam-content đặt 1rem cứng (16px, bỏ qua cả nút A−/A+) — trong thẻ lý thuyết theo cỡ của thân bài. */
+.lesson-page .lesson-prose .exam-content { font-size: 1em; }
+/* Hộp mục tiêu: viền trái màu nhấn, nhãn in hoa, không in đậm bên trong (N7); dòng ⏱ đã bỏ lúc render (N4). */
+.lesson-page .exam-content .tl-box.tl-goal { margin: 0 0 24px; border: 0; border-left: 3px solid var(--color-primary, #1d4ed8); border-radius: 0 10px 10px 0; background: var(--color-primary-soft, #eef2ff); padding: 12px 16px; font-size: 1rem; line-height: 1.65; }
+.lesson-page .exam-content .tl-goal > .tl-label { display: block; margin: 0 0 4px; color: var(--color-primary, #1d4ed8); font-size: .875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lesson-page .exam-content .tl-goal :is(strong, b) { font-weight: inherit; }
+.lesson-page .exam-content .tl-goal ul { margin: 0; padding-left: 18px; }
+/* Nhịp B3 khi vẫn giữ mốc gập: nút "Tiếp" (đầu mục sau) cách cuối mục đang mở như khoảng giữa hai mục mở. */
+.lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 56px; }
+/* Dòng meta: ngay dưới H1; bản dưới dải tab chỉ dùng < 1024. */
+.lesson-page .lesson-meta { gap: 6px 10px; font-size: 14px; }
+.lesson-page .lesson-meta--below-tabs { display: none; }
+/* Rail mục lục: khung, tiêu đề in hoa + số đếm, ✓ mục đã đọc, tô mục đang đọc (B5/B7). */
+.lesson-page .lesson-toc { border: 1px solid var(--lesson-line); border-radius: 14px; background: var(--color-panel); padding: 10px; }
+.lesson-page .lesson-toc-title { display: flex; justify-content: space-between; margin: 0; padding: 6px 10px 8px; color: var(--color-slate-500, #64748b); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.lesson-page .lesson-toc-title span { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.lesson-page .lesson-toc a, .lesson-nav--rail .lesson-toc a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 8px; border: 0; border-radius: 9px; padding: 9px 10px; color: var(--color-ink); font-size: 14px; line-height: 1.4; }
+.lesson-page .lesson-toc-n { padding-top: 1px; color: var(--color-slate-500, #64748b); font-size: 12px; font-style: normal; font-variant-numeric: tabular-nums; }
+.lesson-page .lesson-toc a.is-done .lesson-toc-n { color: var(--color-ok, #047857); }
+.lesson-page .lesson-toc a.is-active { background: var(--color-primary-soft, #eef2ff); color: var(--color-primary, #1d4ed8); font-weight: 600; }
+.lesson-page .lesson-toc a.is-active .lesson-toc-n { color: inherit; }
+.lesson-page .lesson-toc .lesson-toc-item { display: block; color: var(--color-muted); font-size: 12px; font-weight: 500; }
+.lesson-page .lesson-nav--rail .lesson-side-link { min-height: 32px; padding: 0 10px; color: var(--color-primary, #1d4ed8); font-size: 14px; font-weight: 500; }
+/* Cuối bài: Mức độ thành thạo + Ghi chú của em (dời khỏi rail). */
+.lesson-endpanels { display: grid; gap: 12px; margin: 28px 0 0; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail .lesson-main { max-width: 720px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 720px; max-width: 720px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 28px 36px 32px; }
+}
+.lesson-page .lesson-meta-time { color: var(--color-muted); }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { padding: 26px 30px 30px; }
+}
+
+/* < 1024: tên bài nằm trong thanh bài (2 dòng: tên chương nhỏ / tên bài), bỏ H1 lớn (B1/B6). */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-head { grid-template-areas: "back crumb present aa drawer" "back title present aa drawer"; row-gap: 0; align-items: center; border-bottom: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-head-back { grid-area: back; grid-row: 1 / 3; border: 0; }
+  .lesson-page .lesson-head .lesson-breadcrumb { align-self: end; }
+  .lesson-page .lesson-head h1 { overflow: hidden; margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-crumb-chapter { font-size: 12px; line-height: 1.3; }
+  .lesson-page .lesson-head > .lesson-head-text > .lesson-meta { display: none; }
+  .lesson-page .lesson-meta--below-tabs { display: flex; margin: 0; padding: 12px 0 0; }
+  .lesson-page .lesson-tabs { top: 56px; background: var(--color-panel); }
+  /* Thanh bài dính trên cùng như bản duyệt (thanh site đã ẩn) — luôn biết đang ở bài nào; dải tab dính ngay dưới. */
+  .lesson-page .lesson-head { position: sticky; top: 0; z-index: 8; }
+  .lesson-page .lesson-layout--rail { padding-top: 0; }
+  .lesson-page .lesson-progressbar { margin-top: 0; border-radius: 0; }
+  .lesson-page .lesson-bottombar--3 { grid-template-columns: 1fr 1fr 1.3fr; }
+  .lesson-page .lesson-bottombar--3 .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+}
+.lesson-page .lesson-progressbar > small { font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .lesson-page .lesson-body { font-size: calc(1.125rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-head { min-height: 60px; padding: 0 16px 0 8px; }
+  .lesson-page .lesson-tabs { top: 60px; }
+  .lesson-page .lesson-meta--below-tabs { padding-inline: 4px; }
+  .lesson-page .lesson-head h1 { font-size: 17px; }
+  .lesson-page .lesson-crumb-chapter { font-size: 13px; }
+  .lesson-page .lesson-head-back { width: 48px; height: 48px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 30px 40px 34px; }
+}
+.lesson-page .lesson-endpanels:empty { display: none; }
+@media (max-width: 639px) {
+  .lesson-page .lesson-head { min-height: 56px; padding: 0 6px; }
+  .lesson-page .lesson-meta--below-tabs { padding-top: 12px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-inline: -16px; border-inline: 0; border-radius: 0; padding: 18px 16px; }
+  .lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 40px; }
+}
+/* Màn cảm ứng (iPad ngang 1024–1279 vẫn có rail): đích chạm ≥ 44px cho mục lục, lối về, link phụ (D2). */
+@media (pointer: coarse) {
+  .lesson-page .lesson-toc a, .lesson-rail-back, .lesson-page .lesson-nav--rail .lesson-side-link, .class-rail-item, .class-rail .lesson-rail-back { min-height: 44px; }
+}
+
+/* ============================================================================================
+   MÀN RỘNG ≥ 1280px (27/10/2026): chữ giữ cột ≤ 62 ký tự (C2), còn bảng, mô phỏng, video, hình khổ rộng
+   lan sang khoảng trống bên phải — ngay tại chỗ câu nhắc tới chúng (N8). Rail và vị trí cột chữ không đổi.
+   Mép phải chung của phần lan = 100vw − 72px (trang bài và trang chương cùng mép; chừa nút Báo lỗi nổi ở góc phải). < 1280 không đổi gì.
+   ============================================================================================ */
+.lesson-layout--rail { --wide-bleed: 0px; }
+@media (min-width: 1280px) {
+  /* Cột giữa bắt đầu ở (100vw − 1200)/2 + 24 + 248 + 40, rộng 720 → phần thêm = 50vw − 504, tối đa 320px. */
+  .lesson-layout--rail { --wide-bleed: clamp(0px, calc(50vw - 504px), 320px); }
+  /* Thẻ lý thuyết nới sang phải nhưng vùng chữ bên trong giữ nguyên bề rộng (padding phải nuốt phần nới). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-right: calc(-1 * var(--wide-bleed)); padding-right: calc(36px + var(--wide-bleed)); }
+  /* Chỉ khối media đứng trực tiếp trong mạch bài mới lan; nằm trong hộp (.tl-box, .tl-quiz…) thì theo hộp.
+     Hình .fig vẽ ở khổ 420–460 giữ 420px (phóng to chữ trong hình sẽ to hơn chữ bài); chỉ hình vẽ khổ ≥ 600 lan —
+     liệt kê đúng bề rộng kèm dấu cách để "0 0 60 40" không khớp nhầm; khổ khác thì gắn .fig--wide khi soạn. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > :is(.tl-video, iframe, details.tl-details:has(> iframe), .tl-box--khung.tl-khung-on) { width: calc(100% + var(--wide-bleed)); max-width: none; }
+  /* Bảng (ContentHtml bọc mọi <table> trong .table-scroll): chỉ nới khi nội dung cần — bảng ngắn 3 cột vẫn
+     rộng bằng cột chữ như cũ, bảng nhiều cột/câu dài/có ảnh mới lan, tránh ô trống dàn ngang 900px. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll { width: max-content; min-width: 100%; max-width: calc(100% + var(--wide-bleed)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll > table { width: auto; min-width: 100%; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > figure.fig:is(.fig--wide, :has(> svg:is([viewBox^="0 0 600 "], [viewBox^="0 0 640 "], [viewBox^="0 0 700 "], [viewBox^="0 0 720 "], [viewBox^="0 0 750 "], [viewBox^="0 0 800 "], [viewBox^="0 0 900 "], [viewBox^="0 0 960 "], [viewBox^="0 0 1000 "], [viewBox^="0 0 1200 "]))) { width: min(calc(100% + var(--wide-bleed)), 860px); max-width: none; margin-left: 0; }
+}
+
+/* ============================================================================================
+   CỘT LỀ PHẢI ≥ 1280px (thầy duyệt 27/10/2026, trang mẫu https://claude.ai/artifact/BXikspAiK5RZ9EteMUEc8C).
+   features/lessons/margin-notes.ts chép chú thích số, định nghĩa thuật ngữ và ô "Số cần nhớ" của mỗi đoạn cấp đầu
+   vào <div class="tl-sn"> đặt ngay trước đoạn. ≥ 1280: khối đó float sang phần thẻ đã nới (--wide-bleed), bản gốc
+   trong bài ẩn; < 1280: khối lề ẩn, bài như cũ. Chữ 13,5px màu phụ, kẻ mảnh trái, không nền, không màu nhấn (N1, G1, M3).
+   ============================================================================================ */
+.exam-content .tl-sn { display: none; }
+@media (min-width: 1280px) {
+  /* flow-root chỉ cho mục có ghi chú lề (giữ float trong mục); mục khác không đổi gộp lề so với trước. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content { --sn-w: min(240px, calc(var(--wide-bleed) + 4px)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) { display: flow-root; }
+  /* Hộp lề có bề rộng lề âm bằng chính nó → chiếm 0px trong dòng, chữ đoạn văn không bị ép hẹp (kỹ thuật Tufte). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] :is(.exam-content, .exam-content > details.tl-more) > .tl-sn { display: grid; gap: 10px; float: right; clear: right; width: var(--sn-w); margin: 4px calc(-1 * (var(--sn-w) + 24px)) 14px 0; border-left: 1px solid var(--lesson-line); padding-left: 12px; color: var(--color-muted); font-size: 13.5px; font-weight: 400; line-height: 1.55; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn:has(+ p:hover) { color: var(--color-ink); }
+  .lesson-page .exam-content .tl-sn-n { margin-right: 5px; color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lesson-page .exam-content .tl-sn-item b { color: var(--color-ink); font-weight: 600; }
+  /* Ô số ở lề: mỗi ô một dòng, không khung (cột lề 1280px chỉ ~140px) — vẫn che, bấm nhãn để hiện giá trị (L1). */
+  .lesson-page .exam-content .tl-sn-nums { display: grid; gap: 2px; margin-top: 4px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num { display: block; min-height: 0; border: 0; border-radius: 0; background: none; padding: 2px 0; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { display: inline-block; min-height: 28px; padding-top: 4px; color: var(--color-ink); font-size: 13px; line-height: 1.5; text-decoration: underline dotted var(--color-muted); text-underline-offset: 3px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary::after { content: none; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > :not(summary) { display: block; font-size: 15px; }
+  /* Bản gốc trong bài: đã có ở lề thì ẩn (mỗi cỡ màn chỉ đúng một bản, trình đọc màn hình không nghe lặp). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content :is(.tl-nums--sn, .tl-fn--placed, .tl-fns--placed) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > :is(input, .tl-def) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > label { border-bottom-color: var(--color-muted); color: inherit; cursor: default; }
+  /* Số mũ đã có chữ ngay bên lề: không còn là liên kết (đích trong danh sách cuối bài đang ẩn). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn + p .tl-fn a { color: var(--color-muted); pointer-events: none; }
+  /* Mốc mục và khối lan rộng bắt đầu dưới ghi chú lề, không bao giờ đè lên nhau. */
+  /* Chỉ trong mục có ghi chú lề (đã flow-root): mục khác có float sẵn của thẻ (nút Thu gọn) sẽ bị đẩy xuống nếu clear. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) > :is(h3, h4, .table-scroll, .tl-video, iframe, details.tl-details:has(> iframe), figure.fig--wide, .tl-box--khung) { clear: right; }
+}
+/* iPad ngang / laptop cảm ứng ≥ 1280: nhãn ô số ở lề đủ đích chạm 44px (D2). */
+@media (min-width: 1280px) and (pointer: coarse) {
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
+}
+
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
 
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
@@ -1118,54 +1761,41 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Giải thích số chỉ <strong>cân điện tử</strong> đổi thế nào khi dây chịu lực từ.</li>
-<li>Tính <strong>cảm ứng từ</strong> $B = \dfrac{\Delta m\, g}{I\, l}$ từ số đo, và tìm $B$ bằng <strong>độ dốc</strong> đồ thị $\Delta m$–$I$.</li>
-<li>Đánh giá <strong>sai số</strong> và chọn lần đo cho sai số nhỏ nhất.</li>
-<li>Nhận ra hai lỗi hay gặp: <strong>đặt sai giá đỡ</strong>, <strong>dây lệch đường sức</strong>.</li>
+<li>Giải thích vì sao <strong>cân</strong> đọc được lực từ lên dây.</li>
+<li>Tính <strong>cảm ứng từ</strong> $B$ từ số đo và từ <strong>độ dốc</strong> đồ thị.</li>
+<li>Đánh giá <strong>sai số</strong>; tránh hai lỗi đặt dụng cụ.</li>
 </ul>
-<p>Cuối bài, em tự trả lời <strong>5 câu ở mục Trả bài</strong>.</p>
-<p>Khoảng 17 phút.</p>
-<p>6 mục, 7 câu tự kiểm tra.</p>
+<p>Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~39 phút · 6 mục · 7 câu tự kiểm tra.</p>
 </div>
 
 <h3>I. Mở bài: dây không chạm cân, cân có biết không?</h3>
 
 <p>Một nhóm đặt nam châm chữ U lên đĩa cân, bấm TARE cho cân về 0,00 g. Khung dây hình chữ nhật treo trên giá riêng; cạnh dưới lọt vào khe nam châm nhưng <strong>không chạm</strong> nam châm hay cân.</p>
 
-<p>Dây có dòng điện trong từ trường chịu lực từ, nhưng dây không chạm cân. Cân có "thấy" lực đó không?</p>
-
-<figure class="fig" data-tl="1"><svg viewBox="0 0 380 300" role="img" aria-label="Cân điện tử có nam châm chữ U trên đĩa; khung dây treo trên giá riêng, cạnh dưới nằm trong khe nam châm"><rect x="30" y="218" width="190" height="34" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><rect x="140" y="226" width="70" height="20" rx="4" fill="rgba(52,211,153,.18)" stroke="#34d399" stroke-width="1.5"/><text x="175" y="241" fill="#34d399" font-size="14" font-weight="700" text-anchor="middle">? g</text><line x1="34" y1="214" x2="216" y2="214" stroke="currentColor" stroke-width="4" opacity="1"/><rect x="60" y="120" width="36" height="94" rx="3" fill="rgba(248,113,113,.28)" stroke="#f87171" stroke-width="2"/><rect x="158" y="120" width="36" height="94" rx="3" fill="rgba(56,189,248,.28)" stroke="#38bdf8" stroke-width="2"/><rect x="60" y="182" width="134" height="32" rx="3" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="78" y="160" fill="#f87171" font-size="17" font-weight="700" text-anchor="middle">N</text><text x="176" y="160" fill="#38bdf8" font-size="17" font-weight="700" text-anchor="middle">S</text><line x1="346" y1="40" x2="346" y2="252" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="127" y1="40" x2="346" y2="40" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="346" y1="252" x2="300" y2="252" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="127" y1="40" x2="127" y2="150" stroke="currentColor" stroke-width="2" opacity="1"/><circle cx="127" cy="152" r="7" fill="#fb923c" stroke="#fb923c" stroke-width="2"/><text x="140" y="90" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">khung dây</text><text x="140" y="108" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">(cạnh dưới ở trong khe)</text><text x="140" y="28" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">giá đỡ riêng, không chạm cân</text><text x="206" y="170" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">nam châm</text><text x="206" y="188" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">chữ U</text><text x="30" y="272" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cân điện tử chia 0,01 g</text><text x="30" y="291" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">nguồn một chiều + ampe kế nối với khung</text></svg><figcaption>Hình 1. Bố trí cân dòng điện: nam châm chữ U nằm trên đĩa cân, khung dây treo trên giá đứng riêng với cạnh dưới trong khe.<br>Dây không chạm vào cân hay nam châm.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 380 302" role="img" aria-label="Cân điện tử có nam châm chữ U trên đĩa; khung dây treo trên giá đứng riêng trên bàn, cạnh dưới dài ℓ xuyên qua khe nam châm"><line x1="10" y1="268" x2="370" y2="268" stroke="currentColor" stroke-width="2.5" opacity="1"/><polygon points="30.0,230.0 250.0,230.0 286.0,206.0 66.0,206.0" fill="rgba(148,163,184,.30)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" opacity="1"/><polygon points="250.0,230.0 286.0,206.0 286.0,244.0 250.0,268.0" fill="rgba(148,163,184,.42)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" opacity="1"/><rect x="30" y="230" width="220" height="38" rx="2" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="42" y="255" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">cân 0,01 g</text><rect x="170" y="238" width="66" height="22" rx="4" fill="#d1fae5" stroke="#047857" stroke-width="1.5"/><text x="203" y="254" fill="#065f46" font-size="15" font-weight="800" text-anchor="middle">? g</text><line x1="168.8" y1="140.8" x2="164" y2="144" stroke="#fb923c" stroke-width="3.5" opacity="1"/><line x1="168.8" y1="140.8" x2="168.8" y2="53.6" stroke="#fb923c" stroke-width="3.5" opacity="1"/><path d="M100,100 V189.0 A21.0,21.0 0 0 0 121.0,210 H215.0 A21.0,21.0 0 0 0 236,189.0 V100 H200 V169.5 A10.5,10.5 0 0 1 189.5,180 H146.5 A10.5,10.5 0 0 1 136,169.5 V100 Z" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="212.0,116.0 236.0,100.0 236.0,189.0 212.0,205.0" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="212.0,116.0 236.0,100.0 236.0,152.0 212.0,168.0" fill="#1e40af" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="112.0,116.0 136.0,100.0 136.0,152.0 112.0,168.0" fill="#b91c1c" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="76.0,116.0 112.0,116.0 136.0,100.0 100.0,100.0" fill="#f87171" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="176.0,116.0 212.0,116.0 236.0,100.0 200.0,100.0" fill="#60a5fa" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><line x1="205.8" y1="219.8" x2="229.8" y2="203.8" stroke="#334155" stroke-width="2"/><path d="M76,116 V205.0 A21.0,21.0 0 0 0 97.0,226 H191.0 A21.0,21.0 0 0 0 212,205.0 V116 H176 V185.5 A10.5,10.5 0 0 1 165.5,196 H122.5 A10.5,10.5 0 0 1 112,185.5 V116 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><rect x="76" y="116" width="36" height="52" fill="#dc2626" stroke="#334155" stroke-width="2"/><rect x="176" y="116" width="36" height="52" fill="#2563eb" stroke="#334155" stroke-width="2"/><text x="94.0" y="148.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">N</text><text x="194.0" y="148.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">S</text><line x1="135.2" y1="163.2" x2="164" y2="144" stroke="#fb923c" stroke-width="3.5" opacity="1"/><line x1="135.2" y1="163.2" x2="135.2" y2="76" stroke="#fb923c" stroke-width="3.5" opacity="1"/><line x1="135.2" y1="76" x2="168.8" y2="53.6" stroke="#fb923c" stroke-width="3.5" opacity="1"/><text x="160" y="173" fill="#c2410c" font-size="20" font-weight="800" text-anchor="middle">ℓ</text><rect x="312" y="258" width="56" height="10" rx="2" fill="rgba(148,163,184,.45)" stroke="currentColor" stroke-width="2"/><rect x="335" y="30" width="10" height="228" rx="2" fill="rgba(148,163,184,.40)" stroke="currentColor" stroke-width="2"/><rect x="130" y="30" width="215" height="10" rx="2" fill="rgba(148,163,184,.40)" stroke="currentColor" stroke-width="2"/><line x1="152.0" y1="40" x2="152.0" y2="64.8" stroke="currentColor" stroke-width="2" opacity="1"/><text x="150" y="22" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">giá đỡ riêng, không chạm cân</text><text x="14" y="84" fill="#c2410c" font-size="14" font-weight="700" text-anchor="start">khung dây</text><line x1="88" y1="80" x2="131.2" y2="90" stroke="#c2410c" stroke-width="1.4" opacity="1"/><text x="262" y="150" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">nam châm</text><line x1="258" y1="158" x2="230" y2="176" stroke="currentColor" stroke-width="1.4" opacity="1"/><text x="262" y="168" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">chữ U</text><text x="14" y="292" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">khung nối nguồn một chiều + ampe kế</text></svg><figcaption>Hình 1. Bố trí cân dòng điện: nam châm chữ U nằm trên đĩa cân, khung dây treo trên giá đứng riêng.<br>Cạnh dưới của khung (dài $\ell$, tức $l$ trong công thức) nằm trong khe nam châm.<br>Dây không chạm vào cân hay nam châm.</figcaption></figure>
 
 
 <div class="tl-box tl-box--think tl-note">
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
 <p>Đóng công tắc cho dòng điện chạy qua dây; dây vẫn không chạm gì. Số chỉ của cân sẽ thế nào?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl12-q0" id="tl12-q0a" checked><label for="tl12-q0a" class="tl-opt tl-no">A. Không đổi, vì dây không chạm cân hay nam châm</label>
-<input type="radio" name="tl12-q0" id="tl12-q0b"><label for="tl12-q0b" class="tl-opt tl-ok">B. Đổi đi một lượng nhỏ; đảo chiều dòng điện thì số chỉ đổi theo chiều ngược lại</label>
-<input type="radio" name="tl12-q0" id="tl12-q0c"><label for="tl12-q0c" class="tl-opt tl-no">C. Tăng thêm đúng bằng khối lượng của dây</label>
-<input type="radio" name="tl12-q0" id="tl12-q0d"><label for="tl12-q0d" class="tl-opt tl-no">D. Nhảy lung tung, vì từ trường làm cân hiển thị sai</label>
+<input type="radio" name="tl12-q0" id="tl12-q0a" checked><label for="tl12-q0a" class="tl-opt tl-no">A. Không đổi, vì dây không chạm vào cân cũng không chạm nam châm</label>
+<input type="radio" name="tl12-q0" id="tl12-q0b"><label for="tl12-q0b" class="tl-opt tl-ok">B. Đổi một lượng nhỏ; đảo chiều dòng điện thì số chỉ đổi dấu</label>
+<input type="radio" name="tl12-q0" id="tl12-q0c"><label for="tl12-q0c" class="tl-opt tl-no">C. Tăng thêm đúng bằng khối lượng của dây, chiều dòng nào cũng vậy</label>
+<input type="radio" name="tl12-q0" id="tl12-q0d"><label for="tl12-q0d" class="tl-opt tl-no">D. Nhảy lung tung, vì từ trường làm màn hình cân hiển thị sai</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Với dòng 3,0 A, cân nhảy lên khoảng <strong>1,45 g</strong>; đảo chiều dòng thì cân chỉ khoảng −1,45 g. Dây chịu lực từ, và theo định luật III Newton nam châm chịu một lực <em>cùng độ lớn, ngược chiều</em>. Nam châm nằm trên đĩa cân nên cân đọc được lực đó. Đây là cách "cân dòng điện" biến một lực từ rất nhỏ thành số gam.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Dây không chạm cân nhưng vẫn tương tác với nam châm qua từ trường, nên cân không đứng yên (A). Dây không đặt lên cân nên khối lượng của dây không được tính (C). Cân cũng không bị "nhiễu" (D): số đo lặp lại được và đổi dấu theo chiều dòng. Hãy nghĩ tới <em>cặp lực – phản lực</em> giữa dây và nam châm. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<!--video:mo_bai-->
-<div class="tl-box tl-box--video tl-note">
-<p class="tl-label">🎬 Xem thực tế, kiểm tra dự đoán</p>
-<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/h8N9Un-Pp-w?rel=0&start=0&end=40" title="cân điện tử, dây dẫn và nam châm" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p><strong>Nhìn vào:</strong> số cân đổi thế nào khi nối pin vào dây?</p>
-</div>
-
 <h3>II. Kiến thức</h3>
 
-<h4>1. Nguyên lý: cân đo phản lực lên nam châm</h4>
+<h4 data-tap="1.4-5">1. Nguyên lý: cân đo phản lực lên nam châm</h4>
 
 <p><strong>🔑 Lực từ lên dây · Phản lực lên nam châm · Cân đọc Δm</strong></p>
 
 <ul>
-<li>Dây dài $l$ vuông góc đường sức, có dòng $I$ chạy qua thì chịu lực từ.</li>
-<li>Dây nằm ngang, vuông góc đường sức nên lực từ có phương thẳng đứng.</li>
+<li>Dây nằm ngang, vuông góc đường sức, có dòng $I$: lực từ có phương thẳng đứng.</li>
 <li>Nam châm chịu lực $F'$ <strong>cùng độ lớn, ngược chiều</strong> $F$, nên cân đọc được $\Delta m$.</li>
 </ul>
 <div class="tl-fx">
@@ -1188,9 +1818,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <p>Ví dụ: 1,00 g tương ứng lực ép $\approx 9{,}81 \times 10^{-3}\ \text{N}$ — cỡ một chiếc kẹp giấy.</p>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 380 290" role="img" aria-label="Mặt cắt khe nam châm: dây có dòng hướng ra khỏi trang chịu lực từ hướng lên, nam châm chịu phản lực hướng xuống làm cân tăng"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="20" y="28" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">⊙ dòng điện hướng ra khỏi trang</text><rect x="20" y="240" width="230" height="40" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="135" y="266" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">cân điện tử</text><rect x="30" y="110" width="50" height="130" rx="3" fill="rgba(248,113,113,.28)" stroke="#f87171" stroke-width="2"/><rect x="190" y="110" width="50" height="130" rx="3" fill="rgba(56,189,248,.28)" stroke="#38bdf8" stroke-width="2"/><rect x="30" y="200" width="210" height="40" rx="3" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="55" y="160" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">N</text><text x="215" y="160" fill="#38bdf8" font-size="18" font-weight="700" text-anchor="middle">S</text><line x1="88" y1="172" x2="182" y2="172" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M171.6,166.0 L182.0,172.0 L171.6,178.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="88" y1="189" x2="182" y2="189" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M171.6,183.0 L182.0,189.0 L171.6,195.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="106" y="166" fill="#34d399" font-size="16" font-weight="700" text-anchor="middle">B</text><line x1="135" y1="50" x2="135" y2="141" stroke="currentColor" stroke-width="1.5" opacity="1"/><circle cx="135" cy="150" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="135" cy="150" r="3" fill="currentColor"/><line x1="152" y1="142" x2="152" y2="92" stroke="#f87171" stroke-width="2.8"/><path d="M146.2,102.0 L152.0,92.0 L157.8,102.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="160" y="100" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">F lên dây</text><line x1="262" y1="130" x2="262" y2="195" stroke="#fb923c" stroke-width="2.8"/><path d="M267.8,185.0 L262.0,195.0 L256.2,185.0" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="272" y="150" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">F′ lên</text><text x="272" y="168" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">nam châm</text></svg><figcaption>Hình 2. Mặt cắt khe nam châm chữ U.<br>Đường sức từ đi từ cực N sang cực S.<br>Dây chịu lực $F$, nam châm chịu lực $F'$ cùng độ lớn và ngược chiều; cân chỉ cảm nhận $F'$.</figcaption></figure>
-
-<p>⚠ Cân báo cả <strong>chiều</strong> lực (dấu + hay −), không chỉ độ lớn.</p>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 380 290" role="img" aria-label="Mặt cắt khe nam châm: dây có dòng hướng ra khỏi trang chịu lực từ hướng lên, nam châm chịu phản lực hướng xuống cùng độ lớn làm cân tăng"><text x="20" y="40" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">⊙ dòng điện hướng ra khỏi trang</text><rect x="20" y="240" width="230" height="40" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="135" y="266" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">cân điện tử</text><path d="M44,100 V202.0 A28.0,28.0 0 0 0 72.0,230 H226.0 A28.0,28.0 0 0 0 254,202.0 V100 H204 V176.0 A14.0,14.0 0 0 1 190.0,190 H108.0 A14.0,14.0 0 0 1 94,176.0 V100 Z" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="240.0,110.0 254.0,100.0 254.0,202.0 240.0,212.0" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="240.0,110.0 254.0,100.0 254.0,160.0 240.0,170.0" fill="#1e40af" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="80.0,110.0 94.0,100.0 94.0,160.0 80.0,170.0" fill="#b91c1c" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="30.0,110.0 80.0,110.0 94.0,100.0 44.0,100.0" fill="#f87171" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="190.0,110.0 240.0,110.0 254.0,100.0 204.0,100.0" fill="#60a5fa" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><line x1="231.8" y1="231.8" x2="245.8" y2="221.8" stroke="#334155" stroke-width="2"/><path d="M30,110 V212.0 A28.0,28.0 0 0 0 58.0,240 H212.0 A28.0,28.0 0 0 0 240,212.0 V110 H190 V186.0 A14.0,14.0 0 0 1 176.0,200 H94.0 A14.0,14.0 0 0 1 80,186.0 V110 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><rect x="30" y="110" width="50" height="60" fill="#dc2626" stroke="#334155" stroke-width="2"/><rect x="190" y="110" width="50" height="60" fill="#2563eb" stroke="#334155" stroke-width="2"/><text x="55.0" y="146.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">N</text><text x="215.0" y="146.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">S</text><line x1="98" y1="148" x2="121" y2="148" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M110.6,142.0 L121.0,148.0 L110.6,154.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="149" y1="148" x2="184" y2="148" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M173.6,142.0 L184.0,148.0 L173.6,154.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="98" y1="164" x2="184" y2="164" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M173.6,158.0 L184.0,164.0 L173.6,170.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="102" y="136" fill="#047857" font-size="16" font-weight="800" text-anchor="start">B</text><circle cx="135" cy="148" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="135" cy="148" r="3" fill="currentColor"/><line x1="135" y1="138" x2="135" y2="88" stroke="#f87171" stroke-width="2.8"/><path d="M129.2,98.0 L135.0,88.0 L140.8,98.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="135" y="80" fill="#be123c" font-size="15" font-weight="800" text-anchor="middle">F lên dây</text><line x1="215" y1="176" x2="215" y2="226" stroke="#c2410c" stroke-width="2.8" opacity="1"/><path d="M220.8,216.0 L215.0,226.0 L209.2,216.0" fill="none" stroke="#c2410c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="264" y="200" fill="#c2410c" font-size="15" font-weight="800" text-anchor="start">F′ lên</text><text x="264" y="219" fill="#c2410c" font-size="15" font-weight="800" text-anchor="start">nam châm</text></svg><figcaption>Hình 2. Mặt cắt khe nam châm chữ U.<br>Đường sức từ đi từ cực N sang cực S.<br>Dây chịu lực $F$, nam châm chịu lực $F'$ cùng độ lớn và ngược chiều; cân chỉ cảm nhận $F'$.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
@@ -1207,21 +1835,40 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-thuchanhtu-02">
 <p class="tl-label">🧪 Thí nghiệm: đảo chiều dòng điện</p>
+<details class="tl-details tl-more">
+<summary>Cách làm – quan sát – rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> bấm TARE khi chưa có dòng; đóng mạch với $I = 3{,}0\ \text{A}$ vài giây, đọc cân rồi ngắt; đảo hai đầu nguồn, đọc lại.</li>
 <li><strong>Quan sát:</strong> cân chỉ <strong>+1,45 g</strong>, sau khi đảo chiều chỉ <strong>−1,45 g</strong>; ngắt mạch thì cân về 0,00 g.</li>
 <li><strong>Rút ra:</strong> lực từ đổi chiều theo dòng điện, độ lớn không đổi; không dòng thì không lực.</li>
 </ol>
+</details>
+</div>
+<!--video:tn-l12-thuchanhtu-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-thuchanhtu-02&quot;,&quot;ten&quot;:&quot;Cân dòng điện: đảo chiều dòng thì số cân ra sao?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-02-20261126.mp4&quot;,&quot;tong_giay&quot;:48.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lực từ lên đoạn dây đổi chiều khi dòng điện đổi chiều, còn độ lớn F = B·I·L không phụ thuộc chiều dòng.&quot;,&quot;kiem&quot;:&quot;Đảo chiều dòng điện thì lực từ thay đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:4,&quot;chu&quot;:&quot;Đảo chiều dòng, vẫn 3,0 A: lực lên nam châm hướng nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.5,&quot;chu&quot;:&quot;Nam châm trên cân, dây treo giá riêng.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:19,&quot;chu&quot;:&quot;Thuận: cân +1,45 g. Đảo chiều: −1,45 g, độ lớn như cũ. Ngắt: 0,00 g.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:24.9,&quot;chu&quot;:&quot;Đảo I thì lực lên dây đổi chiều; phản lực lên nam châm hướng lên nên cân chỉ số âm, độ lớn không đổi.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:35.6,&quot;chu&quot;:&quot;Chưa cho biết F phụ thuộc I và độ dài dây ra sao (cần thí nghiệm đổi I, đổi độ dài).&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.35,&quot;cau_hoi&quot;:&quot;Nam châm chữ U đặt trên cân; đoạn dây trong khe treo ở giá riêng. Dòng 3,0 A chiều thuận: cân chỉ +1,45 g. Đảo chiều dòng điện (vẫn 3,0 A). Lực từ lên nam châm lúc này hướng thế nào?&quot;,&quot;chon&quot;:[&quot;A. Hướng xuống, như trước&quot;,&quot;B. Hướng lên&quot;,&quot;C. Bằng 0, vì hai chiều triệt tiêu&quot;,&quot;D. Nằm ngang, dọc đường sức&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Đảo I thì lực lên dây đổi chiều, hướng xuống; theo định luật III, lực dây tác dụng lên nam châm hướng lên, nên nam châm ép đĩa cân ít hơn và cân chỉ −1,45 g.&quot;,&quot;giai_thich_sai&quot;:&quot;Cân chỉ đo lực nam châm ép lên đĩa. Xem đồ thị số cân ở cảnh Tiến hành: sau khi đảo chiều, số cân nằm phía nào của 0?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41.9,&quot;cau_hoi&quot;:&quot;Nam châm chữ U đặt trên cân, dây trong khe mang I = 3,0 A; chiều thuận cân chỉ +1,45 g. Nay đồng thời đảo chiều dòng điện và đổi chỗ hai cực nam châm. Cân chỉ:&quot;,&quot;chon&quot;:[&quot;A. +1,45 g&quot;,&quot;B. −1,45 g&quot;,&quot;C. 0,00 g&quot;,&quot;D. +2,90 g&quot;],&quot;dung&quot;:0,&quot;giai_thich&quot;:[&quot;Đảo I làm lực đổi chiều một lần, đổi chỗ hai cực (đảo B) làm lực đổi chiều thêm lần nữa, nên lực lên dây lại hướng lên như chiều thuận; nam châm bị ép xuống, cân chỉ +1,45 g.&quot;,&quot;Chỉ đúng khi đổi một thứ (I hoặc B). Ở đây đổi cả hai nên chiều lực quay lại như ban đầu.&quot;,&quot;Lực từ vẫn khác 0 vì I và B vẫn còn; đổi chiều không làm mất lực.&quot;,&quot;Độ lớn F = B·I·l không đổi khi chỉ đổi chiều I và B, nên số cân không tăng gấp đôi.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Cân dòng điện khi đảo chiều dòng</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-02-20261126.webp" controls preload="none" playsinline title="cân dòng điện khi đảo chiều dòng" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Số cân đổi thế nào khi đảo chiều dòng?</p>
 </div>
 
-<h4>Thử trên mô phỏng</h4>
 
-<div class="tl-box tl-box--exp tl-sim" data-exp="tn-l12-thuchanhtu-04">
+<h4 data-tap="2.3">Thử trên mô phỏng</h4>
+
+<!--video:tn-l12-thuchanhtu-04-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-thuchanhtu-04&quot;,&quot;ten&quot;:&quot;Cân dòng điện: đảo chiều dòng thì cân chỉ gì?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-04-20261120.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-04-20261120.webp&quot;,&quot;tong_giay&quot;:49.7,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lực từ F = BIl lên dây tỉ lệ thuận với I. Cân đọc phản lực lên nam châm, nên đảo chiều dòng điện thì số cân đổi dấu.&quot;,&quot;kiem&quot;:&quot;Số cân đổi thế nào khi đổi dòng?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:2.7,&quot;chu&quot;:&quot;Dòng 3 A ra khỏi trang: cân chỉ +1,45 g. Đảo chiều dòng thì cân chỉ bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:7.4,&quot;chu&quot;:&quot;Cân điện tử, nam châm chữ U đặt trên cân; khung dây treo giá riêng, không chạm cân.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20.6,&quot;chu&quot;:&quot;I tăng 1 → 5 A, cân tăng đều 0,50 → 2,44 g. Đảo chiều: đổi dấu.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.2,&quot;chu&quot;:&quot;Lực từ lên dây tỉ lệ thuận với I. Cân đọc phản lực lên nam châm: đảo chiều thì đổi dấu.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:41.8,&quot;chu&quot;:&quot;Chưa xét từ trường rò ở mép khe và góc khác 90°; số liệu chỉ là minh hoạ.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:7.25,&quot;cau_hoi&quot;:&quot;Dòng 3 A ra khỏi trang, cân chỉ +1,45 g. Đảo chiều dòng, cân chỉ:&quot;,&quot;chon&quot;:[&quot;A. +2,90 g&quot;,&quot;B. +1,45 g&quot;,&quot;C. 0,00 g&quot;,&quot;D. −1,45 g&quot;],&quot;dung&quot;:3,&quot;giai_thich_dung&quot;:&quot;Đảo chiều dòng thì lực từ lên dây đổi chiều, phản lực lên nam châm cũng đổi chiều: nam châm được nâng bớt nên cân chỉ âm, cùng độ lớn.&quot;,&quot;giai_thich_sai&quot;:&quot;Cân đỡ nam châm, không đỡ dây. Dòng vẫn 3 A, chỉ đổi chiều: lực lên nam châm đổi hướng hay đổi độ lớn?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:46,&quot;cau_hoi&quot;:&quot;Khung dây treo trên giá riêng, không chạm cân. Cho dòng điện qua dây thì số cân tăng. Vì sao?&quot;,&quot;chon&quot;:[&quot;A. Dây bị đẩy xuống, đè thêm lên cân&quot;,&quot;B. Dây bị đẩy lên, nam châm bị đẩy xuống&quot;,&quot;C. Dòng điện làm nam châm mạnh và nặng hơn&quot;,&quot;D. Nam châm hút dây đồng như hút sắt&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Dây treo trên giá riêng nên không đè được lên cân; cân chỉ đỡ nam châm. Ở đây lực từ đẩy dây lên, phản lực F′ ép nam châm xuống nên cân tăng.&quot;,&quot;Lực từ F lên dây hướng lên (quy tắc bàn tay trái). Theo định luật III Newton, dây đẩy ngược nam châm một lực F′ cùng độ lớn, hướng xuống; cân đỡ nam châm nên chỉ thêm F′.&quot;,&quot;B của nam châm vĩnh cửu không đổi theo I, khối lượng nam châm cũng không đổi. Cân tăng vì có thêm lực F′ ép nam châm xuống, là phản lực của lực từ lên dây.&quot;,&quot;Dây đồng không bị nam châm hút như sắt. Lực lên dây là lực từ do dòng điện, ở đây hướng lên; nếu nam châm hút dây xuống thì phản lực kéo nam châm lên, cân phải giảm.&quot;]}}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Cân dòng điện: tăng, giảm, đảo chiều I</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-04-20261120.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-04-20261120.webp" controls preload="none" playsinline title="cân dòng điện: tăng, giảm, đảo chiều I" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Đảo chiều dòng điện thì số cân và mũi tên lực đổi gì, giữ gì?</p>
+</div>
+
+<div class="tl-box tl-box--exp tl-sim tl-mo-phong" data-exp="tn-l12-thuchanhtu-04" data-mo-phong="can-dong-dien">
 <p class="tl-label">🎛️ Mô phỏng: tự chỉnh dòng điện, quan sát cân</p>
 <div class="tl-sim__row"><b>Cường độ dòng điện</b><input type="radio" name="tls12-i" class="tls-i0" id="tls12-i0" checked><label for="tls12-i0" class="tl-sim__chip">0 A</label><input type="radio" name="tls12-i" class="tls-i1" id="tls12-i1"><label for="tls12-i1" class="tl-sim__chip">1 A</label><input type="radio" name="tls12-i" class="tls-i2" id="tls12-i2"><label for="tls12-i2" class="tl-sim__chip">2 A</label><input type="radio" name="tls12-i" class="tls-i3" id="tls12-i3"><label for="tls12-i3" class="tl-sim__chip">3 A</label><input type="radio" name="tls12-i" class="tls-i4" id="tls12-i4"><label for="tls12-i4" class="tl-sim__chip">4 A</label><input type="radio" name="tls12-i" class="tls-i5" id="tls12-i5"><label for="tls12-i5" class="tl-sim__chip">5 A</label></div>
 <div class="tl-sim__row"><b>Chiều dòng điện</b><input type="radio" name="tls12-d" class="tls-dir-f" id="tls12-df" checked><label for="tls12-df" class="tl-sim__chip">⊙ ra khỏi trang</label><input type="radio" name="tls12-d" class="tls-dir-r" id="tls12-dr"><label for="tls12-dr" class="tl-sim__chip">⊗ vào trong trang</label></div>
 <div class="tl-sim__row"><input type="checkbox" class="tls-force" id="tls12-force"><label for="tls12-force" class="tl-sim__chip">Hiện các lực</label></div>
-<svg viewBox="0 0 380 346" role="img" aria-label="Mô phỏng cân dòng điện: nam châm chữ U đặt trên cân, dây gá cứng trên giá, chọn dòng điện để đổi lực và số cân"><defs><marker id="sm-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="sm-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="sm-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="sm-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="20" y="22" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">B đi từ N sang S →</text><line x1="8" y1="336" x2="372" y2="336" stroke="currentColor" stroke-width="3" opacity="1"/><line x1="14.0" y1="337" x2="5.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="27.53846153846154" y1="337" x2="18.53846153846154" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="41.07692307692308" y1="337" x2="32.07692307692308" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="54.61538461538461" y1="337" x2="45.61538461538461" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="68.15384615384616" y1="337" x2="59.15384615384616" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="81.6923076923077" y1="337" x2="72.6923076923077" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="95.23076923076923" y1="337" x2="86.23076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="108.76923076923077" y1="337" x2="99.76923076923077" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="122.3076923076923" y1="337" x2="113.3076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="135.84615384615384" y1="337" x2="126.84615384615384" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="149.3846153846154" y1="337" x2="140.3846153846154" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="162.92307692307693" y1="337" x2="153.92307692307693" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="176.46153846153845" y1="337" x2="167.46153846153845" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="190.0" y1="337" x2="181.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="203.53846153846155" y1="337" x2="194.53846153846155" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="217.07692307692307" y1="337" x2="208.07692307692307" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="230.6153846153846" y1="337" x2="221.6153846153846" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="244.15384615384616" y1="337" x2="235.15384615384616" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="257.6923076923077" y1="337" x2="248.69230769230768" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="271.2307692307692" y1="337" x2="262.2307692307692" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="284.7692307692308" y1="337" x2="275.7692307692308" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="298.3076923076923" y1="337" x2="289.3076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="311.84615384615387" y1="337" x2="302.84615384615387" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="325.38461538461536" y1="337" x2="316.38461538461536" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="338.9230769230769" y1="337" x2="329.9230769230769" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="352.46153846153845" y1="337" x2="343.46153846153845" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="366.0" y1="337" x2="357.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><rect x="20" y="292" width="230" height="44" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="135" y="311" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">cân điện tử</text><rect x="40" y="318" width="190" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1"/><rect class="sim-bar" x="135" y="318" width="95" height="10" rx="3" fill="#fb923c"/><text x="28" y="327" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">−</text><text x="242" y="327" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><rect x="40" y="112" width="40" height="64" rx="0" fill="rgba(248,113,113,.28)" stroke="none" stroke-width="0"/><rect x="190" y="112" width="40" height="64" rx="0" fill="rgba(56,189,248,.28)" stroke="none" stroke-width="0"/><path d="M40,112 H80 V252 H190 V112 H230 V292 H40 Z" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><text x="60" y="150" fill="#f87171" font-size="17" font-weight="700" text-anchor="middle">N</text><text x="210" y="150" fill="#38bdf8" font-size="17" font-weight="700" text-anchor="middle">S</text><line x1="88" y1="122" x2="122" y2="122" stroke="#34d399" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M113.3,117.0 L122.0,122.0 L113.3,127.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="148" y1="122" x2="182" y2="122" stroke="#34d399" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M173.3,117.0 L182.0,122.0 L173.3,127.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><rect x="284" y="326" width="60" height="10" rx="2" fill="rgba(148,163,184,.45)" stroke="currentColor" stroke-width="2"/><line x1="286.0" y1="337" x2="277.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="295.3333333333333" y1="337" x2="286.3333333333333" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="304.6666666666667" y1="337" x2="295.6666666666667" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="314.0" y1="337" x2="305.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="323.3333333333333" y1="337" x2="314.3333333333333" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="332.6666666666667" y1="337" x2="323.6666666666667" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="342.0" y1="337" x2="333.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><rect x="306" y="50" width="16" height="278" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><rect x="135" y="50" width="187" height="14" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><rect x="130" y="64" width="10" height="70" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><path d="M118,128 H152 V150 a17,17 0 0 1 -34,0 Z" fill="rgba(148,163,184,.55)" stroke="currentColor" stroke-width="2"/><circle cx="314" cy="58" r="3.2" fill="currentColor"/><circle cx="314" cy="100" r="3.2" fill="currentColor"/><circle cx="314" cy="300" r="3.2" fill="currentColor"/><circle cx="135" cy="98" r="3.2" fill="currentColor"/><circle cx="135" cy="124" r="3.2" fill="currentColor"/><text x="150" y="42" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">giá gá cứng xuống bàn</text><circle cx="135" cy="150" r="9" fill="rgba(251,146,60,.25)" stroke="currentColor" stroke-width="2"/><circle class="sim-wp" cx="135" cy="150" r="3" fill="currentColor"/><path class="sim-wn" d="M130,145 L140,155 M140,145 L130,155" stroke="currentColor" stroke-width="2"/><circle cx="135" cy="218" r="4" fill="currentColor"/><text x="144" y="212" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><g transform="translate(135,150)"><rect class="sim-sh a-F" x="-2.0" y="-120" width="4" height="120" fill="#f87171"/><polygon class="sim-hd a-F" points="0,0 -7,13 7,13" fill="#f87171"/></g><g transform="translate(135,218)"><rect class="sim-sh a-Fp" x="-2.0" y="-120" width="4" height="120" fill="#fb923c"/><polygon class="sim-hd a-Fp" points="0,0 -7,13 7,13" fill="#fb923c"/></g><text x="160" y="150" fill="#f87171" font-size="15" font-weight="700" text-anchor="start">F</text><text x="157" y="238" fill="#fb923c" font-size="15" font-weight="700" text-anchor="start">F′</text></svg>
+<svg viewBox="0 0 380 346" role="img" aria-label="Mô phỏng cân dòng điện: nam châm chữ U đặt trên cân, dây gá cứng trên giá, chọn dòng điện để đổi lực và số cân"><defs><marker id="sm-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="sm-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="sm-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="sm-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="20" y="22" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">B đi từ N sang S →</text><line x1="8" y1="336" x2="372" y2="336" stroke="currentColor" stroke-width="3" opacity="1"/><line x1="14.0" y1="337" x2="5.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="27.53846153846154" y1="337" x2="18.53846153846154" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="41.07692307692308" y1="337" x2="32.07692307692308" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="54.61538461538461" y1="337" x2="45.61538461538461" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="68.15384615384616" y1="337" x2="59.15384615384616" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="81.6923076923077" y1="337" x2="72.6923076923077" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="95.23076923076923" y1="337" x2="86.23076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="108.76923076923077" y1="337" x2="99.76923076923077" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="122.3076923076923" y1="337" x2="113.3076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="135.84615384615384" y1="337" x2="126.84615384615384" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="149.3846153846154" y1="337" x2="140.3846153846154" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="162.92307692307693" y1="337" x2="153.92307692307693" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="176.46153846153845" y1="337" x2="167.46153846153845" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="190.0" y1="337" x2="181.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="203.53846153846155" y1="337" x2="194.53846153846155" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="217.07692307692307" y1="337" x2="208.07692307692307" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="230.6153846153846" y1="337" x2="221.6153846153846" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="244.15384615384616" y1="337" x2="235.15384615384616" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="257.6923076923077" y1="337" x2="248.69230769230768" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="271.2307692307692" y1="337" x2="262.2307692307692" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="284.7692307692308" y1="337" x2="275.7692307692308" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="298.3076923076923" y1="337" x2="289.3076923076923" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="311.84615384615387" y1="337" x2="302.84615384615387" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="325.38461538461536" y1="337" x2="316.38461538461536" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="338.9230769230769" y1="337" x2="329.9230769230769" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="352.46153846153845" y1="337" x2="343.46153846153845" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="366.0" y1="337" x2="357.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><rect x="20" y="292" width="230" height="44" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="135" y="311" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">cân điện tử</text><rect x="40" y="318" width="190" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1"/><rect class="sim-bar" x="135" y="318" width="95" height="10" rx="3" fill="#fb923c"/><text x="28" y="327" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">−</text><text x="242" y="327" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><path d="M50,105 V257.0 A28.0,28.0 0 0 0 78.0,285 H212.0 A28.0,28.0 0 0 0 240,257.0 V105 H200 V231.0 A14.0,14.0 0 0 1 186.0,245 H104.0 A14.0,14.0 0 0 1 90,231.0 V105 Z" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="230.0,112.0 240.0,105.0 240.0,257.0 230.0,264.0" fill="#94a3b8" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="230.0,112.0 240.0,105.0 240.0,169.0 230.0,176.0" fill="#1e40af" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="80.0,112.0 90.0,105.0 90.0,169.0 80.0,176.0" fill="#b91c1c" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="40.0,112.0 80.0,112.0 90.0,105.0 50.0,105.0" fill="#f87171" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><polygon points="190.0,112.0 230.0,112.0 240.0,105.0 200.0,105.0" fill="#60a5fa" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><line x1="221.8" y1="283.8" x2="231.8" y2="276.8" stroke="#334155" stroke-width="2"/><path d="M40,112 V264.0 A28.0,28.0 0 0 0 68.0,292 H202.0 A28.0,28.0 0 0 0 230,264.0 V112 H190 V238.0 A14.0,14.0 0 0 1 176.0,252 H94.0 A14.0,14.0 0 0 1 80,238.0 V112 Z" fill="#cbd5e1" stroke="#334155" stroke-width="2" stroke-linejoin="round"/><rect x="40" y="112" width="40" height="64" fill="#dc2626" stroke="#334155" stroke-width="2"/><rect x="190" y="112" width="40" height="64" fill="#2563eb" stroke="#334155" stroke-width="2"/><text x="60.0" y="150.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">N</text><text x="210.0" y="150.12" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">S</text><line x1="94" y1="122" x2="122" y2="122" stroke="#34d399" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M113.3,117.0 L122.0,122.0 L113.3,127.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="148" y1="122" x2="182" y2="122" stroke="#34d399" stroke-width="2.2" stroke-dasharray="5 3"/><path d="M173.3,117.0 L182.0,122.0 L173.3,127.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><rect x="284" y="326" width="60" height="10" rx="2" fill="rgba(148,163,184,.45)" stroke="currentColor" stroke-width="2"/><line x1="286.0" y1="337" x2="277.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="295.3333333333333" y1="337" x2="286.3333333333333" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="304.6666666666667" y1="337" x2="295.6666666666667" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="314.0" y1="337" x2="305.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="323.3333333333333" y1="337" x2="314.3333333333333" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="332.6666666666667" y1="337" x2="323.6666666666667" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><line x1="342.0" y1="337" x2="333.0" y2="348" stroke="currentColor" stroke-width="1.6" opacity="0.7"/><rect x="306" y="50" width="16" height="278" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><rect x="135" y="50" width="187" height="14" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><rect x="130" y="64" width="10" height="70" rx="2" fill="rgba(148,163,184,.4)" stroke="currentColor" stroke-width="2"/><path d="M118,128 H152 V150 a17,17 0 0 1 -34,0 Z" fill="rgba(148,163,184,.55)" stroke="currentColor" stroke-width="2"/><circle cx="314" cy="58" r="3.2" fill="currentColor"/><circle cx="314" cy="100" r="3.2" fill="currentColor"/><circle cx="314" cy="300" r="3.2" fill="currentColor"/><circle cx="135" cy="98" r="3.2" fill="currentColor"/><circle cx="135" cy="124" r="3.2" fill="currentColor"/><text x="150" y="42" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">giá gá cứng xuống bàn</text><circle cx="135" cy="150" r="9" fill="rgba(251,146,60,.25)" stroke="currentColor" stroke-width="2"/><circle class="sim-wp" cx="135" cy="150" r="3" fill="currentColor"/><path class="sim-wn" d="M130,145 L140,155 M140,145 L130,155" stroke="currentColor" stroke-width="2"/><circle cx="135" cy="218" r="4" fill="currentColor"/><text x="144" y="212" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><g transform="translate(135,150)"><rect class="sim-sh a-F" x="-2.0" y="-120" width="4" height="120" fill="#f87171"/><polygon class="sim-hd a-F" points="0,0 -7,13 7,13" fill="#f87171"/></g><g transform="translate(135,218)"><rect class="sim-sh a-Fp" x="-2.0" y="-120" width="4" height="120" fill="#fb923c"/><polygon class="sim-hd a-Fp" points="0,0 -7,13 7,13" fill="#fb923c"/></g><text x="160" y="150" fill="#f87171" font-size="15" font-weight="700" text-anchor="start">F</text><text x="157" y="238" fill="#fb923c" font-size="15" font-weight="700" text-anchor="start">F′</text></svg>
 <div aria-live="polite">
 <div class="tl-sim__st st-0"><p>Cân: <strong>0,00 g</strong></p><p>Không có dòng điện nên không có lực từ.</p></div>
 <div class="tl-sim__st st-1p"><p>Cân: <strong>+0,50 g</strong></p><p>$F = \Delta m\, g \approx 4{,}91\ \text{mN}$</p><p>$B = \dfrac{F}{Il} \approx 0{,}123\ \text{T}$</p></div>
@@ -1235,7 +1882,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-sim__st st-5p"><p>Cân: <strong>+2,44 g</strong></p><p>$F = \Delta m\, g \approx 23{,}94\ \text{mN}$</p><p>$B = \dfrac{F}{Il} \approx 0{,}120\ \text{T}$</p></div>
 <div class="tl-sim__st st-5n"><p>Cân: <strong>−2,44 g</strong></p><p>$F = \Delta m\, g \approx 23{,}94\ \text{mN}$</p><p>$B = \dfrac{F}{Il} \approx 0{,}120\ \text{T}$</p></div>
 </div>
-<div class="tl-sim__fbd"><svg viewBox="0 0 380 300" role="img" aria-label="Biểu đồ lực tác dụng lên dây, nam châm và cân; đuôi mũi tên đặt tại trọng tâm G của từng vật"><text x="63" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Dây điện</text><text x="190" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Nam châm</text><text x="317" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Cân</text><circle cx="63" cy="180" r="9" fill="rgba(251,146,60,.25)" stroke="currentColor" stroke-width="2"/><circle class="sim-wp" cx="63" cy="180" r="3" fill="currentColor"/><path class="sim-wn" d="M58,175 L68,185 M68,175 L58,185" stroke="currentColor" stroke-width="2"/><g transform="translate(115.75,59.89) scale(0.55)"><rect x="40" y="112" width="40" height="64" rx="0" fill="rgba(248,113,113,.28)" stroke="none" stroke-width="0"/><rect x="190" y="112" width="40" height="64" rx="0" fill="rgba(56,189,248,.28)" stroke="none" stroke-width="0"/><path d="M40,112 H80 V252 H190 V112 H230 V292 H40 Z" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/></g><rect x="262" y="158" width="110" height="44" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><g transform="translate(190,180)"><rect class="sim-sh a-Pm" x="-3.0" y="-120" width="6" height="120" fill="#94a3b8"/><polygon class="sim-hd a-Pm" points="0,0 -7,13 7,13" fill="#94a3b8"/></g><g transform="translate(190,180)"><rect class="sim-sh a-N" x="-3.0" y="-120" width="6" height="120" fill="#34d399"/><polygon class="sim-hd a-N" points="0,0 -7,13 7,13" fill="#34d399"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Pc" x="-3.0" y="-120" width="6" height="120" fill="#94a3b8"/><polygon class="sim-hd a-Pc" points="0,0 -7,13 7,13" fill="#94a3b8"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Np" x="-3.0" y="-120" width="6" height="120" fill="#34d399"/><polygon class="sim-hd a-Np" points="0,0 -7,13 7,13" fill="#34d399"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Qb" x="-3.0" y="-120" width="6" height="120" fill="#38bdf8"/><polygon class="sim-hd a-Qb" points="0,0 -7,13 7,13" fill="#38bdf8"/></g><g transform="translate(63,180)"><rect class="sim-sh a-F" x="-1.8" y="-120" width="3.6" height="120" fill="#f87171"/><polygon class="sim-hd a-F" points="0,0 -7,13 7,13" fill="#f87171"/></g><g transform="translate(63,180)"><rect class="sim-sh a-Q" x="-1.8" y="-120" width="3.6" height="120" fill="#a78bfa"/><polygon class="sim-hd a-Q" points="0,0 -7,13 7,13" fill="#a78bfa"/></g><g transform="translate(190,180)"><rect class="sim-sh a-Fp" x="-1.8" y="-120" width="3.6" height="120" fill="#fb923c"/><polygon class="sim-hd a-Fp" points="0,0 -7,13 7,13" fill="#fb923c"/></g><circle cx="63" cy="180" r="4" fill="currentColor"/><circle cx="190" cy="180" r="4" fill="currentColor"/><circle cx="317" cy="180" r="4" fill="currentColor"/><text x="76" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><text x="203" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><text x="330" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text></svg><details class="tl-details tl-more"><summary>Chú giải các lực</summary><ul class="tl-sim__leg"><li><strong>Dây:</strong> <span class="lg lg-F">●</span> F lực từ</li><li><strong>Dây:</strong> <span class="lg lg-Q">●</span> Q lực giữ của giá, ngược F nên dây đứng yên</li><li><strong>Nam châm:</strong> <span class="lg lg-P">●</span> P trọng lực</li><li><strong>Nam châm:</strong> <span class="lg lg-Fp">●</span> F′ phản lực của F</li><li><strong>Nam châm:</strong> <span class="lg lg-N">●</span> N phản lực của cân (N = P + F′)</li><li><strong>Cân:</strong> <span class="lg lg-P">●</span> P trọng lực</li><li><strong>Cân:</strong> <span class="lg lg-N">●</span> N′ áp lực của nam châm, bằng N</li><li><strong>Cân:</strong> <span class="lg lg-B">●</span> phản lực của mặt bàn</li><li><strong>Dây:</strong> trọng lực rất nhỏ nên bỏ qua.</li></ul><p>G là trọng tâm của từng vật.</p><p>Dây: G ở tâm tiết diện.</p><p>Cân: G ở tâm bệ cân.</p><p>Nam châm chữ U: G nằm <em>trong khe</em>, trên gông.</p><p>Mũi tên F, F′ phóng to cho dễ thấy.</p><p>Các mũi tên còn lại không vẽ theo tỉ lệ.</p></details></div>
+<div class="tl-sim__fbd"><svg viewBox="0 0 380 300" role="img" aria-label="Biểu đồ lực tác dụng lên dây, nam châm và cân; đuôi mũi tên đặt tại trọng tâm G của từng vật"><text x="63" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Dây điện</text><text x="190" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Nam châm</text><text x="317" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Cân</text><circle cx="63" cy="180" r="9" fill="rgba(251,146,60,.25)" stroke="currentColor" stroke-width="2"/><circle class="sim-wp" cx="63" cy="180" r="3" fill="currentColor"/><path class="sim-wn" d="M58,175 L68,185 M68,175 L58,185" stroke="currentColor" stroke-width="2"/><g transform="translate(115.75,59.89) scale(0.55)"><path d="M50,105 V257.0 A28.0,28.0 0 0 0 78.0,285 H212.0 A28.0,28.0 0 0 0 240,257.0 V105 H200 V231.0 A14.0,14.0 0 0 1 186.0,245 H104.0 A14.0,14.0 0 0 1 90,231.0 V105 Z" fill="#94a3b8" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><polygon points="230.0,112.0 240.0,105.0 240.0,257.0 230.0,264.0" fill="#94a3b8" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><polygon points="230.0,112.0 240.0,105.0 240.0,169.0 230.0,176.0" fill="#1e40af" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><polygon points="80.0,112.0 90.0,105.0 90.0,169.0 80.0,176.0" fill="#b91c1c" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><polygon points="40.0,112.0 80.0,112.0 90.0,105.0 50.0,105.0" fill="#f87171" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><polygon points="190.0,112.0 230.0,112.0 240.0,105.0 200.0,105.0" fill="#60a5fa" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><line x1="221.8" y1="283.8" x2="231.8" y2="276.8" stroke="#334155" stroke-width="3.5"/><path d="M40,112 V264.0 A28.0,28.0 0 0 0 68.0,292 H202.0 A28.0,28.0 0 0 0 230,264.0 V112 H190 V238.0 A14.0,14.0 0 0 1 176.0,252 H94.0 A14.0,14.0 0 0 1 80,238.0 V112 Z" fill="#cbd5e1" stroke="#334155" stroke-width="3.5" stroke-linejoin="round"/><rect x="40" y="112" width="40" height="64" fill="#dc2626" stroke="#334155" stroke-width="3.5"/><rect x="190" y="112" width="40" height="64" fill="#2563eb" stroke="#334155" stroke-width="3.5"/><text x="60.0" y="153.36" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">N</text><text x="210.0" y="153.36" fill="#fff" font-size="26" font-weight="800" text-anchor="middle">S</text></g><rect x="262" y="158" width="110" height="44" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><g transform="translate(190,180)"><rect class="sim-sh a-Pm" x="-3.0" y="-120" width="6" height="120" fill="#94a3b8"/><polygon class="sim-hd a-Pm" points="0,0 -7,13 7,13" fill="#94a3b8"/></g><g transform="translate(190,180)"><rect class="sim-sh a-N" x="-3.0" y="-120" width="6" height="120" fill="#34d399"/><polygon class="sim-hd a-N" points="0,0 -7,13 7,13" fill="#34d399"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Pc" x="-3.0" y="-120" width="6" height="120" fill="#94a3b8"/><polygon class="sim-hd a-Pc" points="0,0 -7,13 7,13" fill="#94a3b8"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Np" x="-3.0" y="-120" width="6" height="120" fill="#34d399"/><polygon class="sim-hd a-Np" points="0,0 -7,13 7,13" fill="#34d399"/></g><g transform="translate(317,180)"><rect class="sim-sh a-Qb" x="-3.0" y="-120" width="6" height="120" fill="#38bdf8"/><polygon class="sim-hd a-Qb" points="0,0 -7,13 7,13" fill="#38bdf8"/></g><g transform="translate(63,180)"><rect class="sim-sh a-F" x="-1.8" y="-120" width="3.6" height="120" fill="#f87171"/><polygon class="sim-hd a-F" points="0,0 -7,13 7,13" fill="#f87171"/></g><g transform="translate(63,180)"><rect class="sim-sh a-Q" x="-1.8" y="-120" width="3.6" height="120" fill="#a78bfa"/><polygon class="sim-hd a-Q" points="0,0 -7,13 7,13" fill="#a78bfa"/></g><g transform="translate(190,180)"><rect class="sim-sh a-Fp" x="-1.8" y="-120" width="3.6" height="120" fill="#fb923c"/><polygon class="sim-hd a-Fp" points="0,0 -7,13 7,13" fill="#fb923c"/></g><circle cx="63" cy="180" r="4" fill="currentColor"/><circle cx="190" cy="180" r="4" fill="currentColor"/><circle cx="317" cy="180" r="4" fill="currentColor"/><text x="76" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><text x="203" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text><text x="330" y="172" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">G</text></svg><details class="tl-details tl-more"><summary>Chú giải các lực</summary><ul class="tl-sim__leg"><li><strong>Dây:</strong> <span class="lg lg-F">●</span> F lực từ</li><li><strong>Dây:</strong> <span class="lg lg-Q">●</span> Q lực giữ của giá, ngược F nên dây đứng yên</li><li><strong>Nam châm:</strong> <span class="lg lg-P">●</span> P trọng lực</li><li><strong>Nam châm:</strong> <span class="lg lg-Fp">●</span> F′ phản lực của F</li><li><strong>Nam châm:</strong> <span class="lg lg-N">●</span> N phản lực của cân (N = P + F′)</li><li><strong>Cân:</strong> <span class="lg lg-P">●</span> P trọng lực</li><li><strong>Cân:</strong> <span class="lg lg-N">●</span> N′ áp lực của nam châm, bằng N</li><li><strong>Cân:</strong> <span class="lg lg-B">●</span> phản lực của mặt bàn</li><li><strong>Dây:</strong> trọng lực rất nhỏ nên bỏ qua.</li></ul><p>G là trọng tâm của từng vật.</p><p>Dây: G ở tâm tiết diện.</p><p>Cân: G ở tâm bệ cân.</p><p>Nam châm chữ U: G nằm <em>trong khe</em>, trên gông.</p><p>Mũi tên F, F′ phóng to cho dễ thấy.</p><p>Các mũi tên còn lại không vẽ theo tỉ lệ.</p></details></div>
 <p>Thử:</p>
 <p>1. Tăng $I$ từng nấc: số cân và mũi tên đổi thế nào?</p>
 <p>2. Đảo chiều ở cùng $I$.</p>
@@ -1243,7 +1890,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Số liệu minh hoạ, khớp bảng ở mục II.3 ($l = 4{,}0\ \text{cm}$).</p>
 </div>
 
-<h4>2. Bố trí và quy trình đo</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Viết công thức tính $B$ từ số đo và đơn vị từng đại lượng.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Dây dài $l$ vuông góc đường sức, dòng $I$: lực từ $F = BIl$.</li>
+<li>Nam châm chịu phản lực của lực này nên cân đọc $F = \Delta m\, g$.</li>
+<li>$B = \dfrac{\Delta m\, g}{Il}$; đổi g sang kg, cm sang m.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.1-2">2. Bố trí và quy trình đo</h4>
 
 <p><strong>🔑 TARE trước · Dây đứng riêng · Đóng mạch ngắn</strong></p>
 
@@ -1263,22 +1923,32 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </ol>
 </details>
 
-<p>⚠ Cân đo <strong>tổng</strong> lực lên mọi vật tựa trên bệ (cộng theo chiều).</p>
-
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 2.</strong> Một nhóm lỡ để chân giá đỡ khung tựa lên chính bệ cân (cùng nam châm). Khi đóng mạch, số trên cân sẽ</p>
 <div class="tl-quiz">
-<input type="radio" name="tl12-q2" id="tl12-q2a"><label for="tl12-q2a" class="tl-opt tl-no">A. tăng gấp đôi, vì cân đo cả lực lên dây lẫn lên nam châm</label>
-<input type="radio" name="tl12-q2" id="tl12-q2b"><label for="tl12-q2b" class="tl-opt tl-no">B. báo lỗi quá tải vì có thêm giá đỡ</label>
+<input type="radio" name="tl12-q2" id="tl12-q2a"><label for="tl12-q2a" class="tl-opt tl-ok">A. gần như vẫn 0,00 g, vì hai lực ngược chiều triệt tiêu trên cân</label>
+<input type="radio" name="tl12-q2" id="tl12-q2b"><label for="tl12-q2b" class="tl-opt tl-no">B. báo lỗi quá tải, vì có thêm giá đỡ đè lên bệ cân</label>
 <input type="radio" name="tl12-q2" id="tl12-q2c"><label for="tl12-q2c" class="tl-opt tl-no">C. vẫn chỉ đúng $\Delta m$ như trước, giá đỡ không ảnh hưởng</label>
-<input type="radio" name="tl12-q2" id="tl12-q2d"><label for="tl12-q2d" class="tl-opt tl-ok">D. gần như vẫn 0,00 g như lúc chưa đóng mạch, vì hai lực ngược chiều triệt tiêu trên cân</label>
+<input type="radio" name="tl12-q2" id="tl12-q2d"><label for="tl12-q2d" class="tl-opt tl-no">D. tăng gấp đôi, vì cân đo cả lực lên dây lẫn lên nam châm</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Lực từ lên dây (hướng lên, vì nam châm bị ép xuống) truyền qua giá và kéo bệ cân lên, còn phản lực ép nam châm xuống bệ. Hai lực <em>bằng nhau, ngược chiều</em> nên cân gần như vẫn chỉ 0,00 g. Muốn cân thấy phản lực thì dây phải được giữ bằng giá đứng <strong>ngoài</strong> cân.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Cân chỉ cảm nhận <em>tổng lực</em> lên cả hệ nằm trên bệ. Khi giá đỡ tựa lên cân, cặp lực – phản lực giữa dây và nam châm đều tác dụng lên hệ đó và cân nhau, nên không có phần dư để cân báo: lực thêm chỉ cỡ 1,45 g nên không thể tăng gấp đôi (A) hay quá tải (B), cũng không giữ nguyên $\Delta m$ (C). Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Cân chỉ cảm nhận <em>tổng lực</em> lên cả hệ nằm trên bệ. Khi giá đỡ tựa lên cân, cặp lực – phản lực giữa dây và nam châm đều tác dụng lên hệ đó và cân nhau, nên không có phần dư để cân báo: lực thêm chỉ cỡ 1,45 g nên không thể tăng gấp đôi (D) hay quá tải (B), cũng không giữ nguyên $\Delta m$ (C). Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>3. Số liệu và cách tính $B$</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Cân đang đo lực nào và vì sao dây không đặt trên cân?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1–2·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Nam châm chữ U đặt trên đĩa cân; khung dây treo trên giá đứng riêng.</li>
+<li>Cân đo tổng lực lên mọi vật tựa trên bệ: giá tựa lên cân thì hai lực triệt tiêu.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="4.1">3. Số liệu và cách tính $B$</h4>
 
 <p><strong>🔑 Mỗi lần: B = Δm·g / (I·l) · Hoặc lấy độ dốc đồ thị</strong></p>
 
@@ -1292,10 +1962,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <summary>Bấm xem dụng cụ và 3 bước</summary>
 <p>Bộ cân dòng điện ở mục II.2 (Hình 1): cạnh khung trong khe $l = 4{,}0\ \text{cm}$, cân chia 0,01 g, ampe kế nối tiếp khung.</p>
 <p><strong>Làm:</strong> (1) Khi $I = 0$, bấm TARE (hoặc ghi số chỉ ban đầu để trừ). (2) Đóng mạch ở $I = 1{,}0\ \text{A}$, đọc $\Delta m$ rồi ngắt, kiểm tra cân về số ban đầu. (3) Lặp lại ở 2,0 … 5,0 A; mỗi nấc đảo chiều dòng đọc thêm một lần, lấy trung bình độ lớn của hai số đọc.</p>
-</details>
-<strong>Coi rằng</strong> từ trường trong khe đều, hướng từ cực N sang cực S, đoạn dây vuông góc đường sức. <strong>Bỏ qua</strong> lực lên hai cạnh bên và từ trường Trái Đất.</li>
+<p><strong>Coi rằng</strong> từ trường trong khe đều, đoạn dây vuông góc đường sức. <strong>Bỏ qua</strong> lực lên hai cạnh bên và từ trường Trái Đất.</p>
+</details></li>
 <li><strong>Quan sát:</strong> ngắt mạch, cân về số ban đầu; đóng mạch, cân tăng $\Delta m$ từ 0,50 g (1,0 A) đến 2,44 g (5,0 A).</li>
-<li><strong>Rút ra:</strong> $\Delta m/I$ gần không đổi nên lực từ tỉ lệ thuận với $I$, đúng giả thuyết. Lực lên dây và lực lên nam châm là cặp lực – phản lực: dây bị đẩy lên thì nam châm bị đẩy xuống, cân chỉ tăng.</li>
+<li><strong>Rút ra:</strong> $\Delta m/I$ gần không đổi nên lực từ tỉ lệ thuận với $I$, đúng giả thuyết.</li>
 <li><strong>Chưa nói được gì:</strong> lực đổi thế nào khi dây lệch góc; chưa đổi chiều dài dây nên chưa biết $F$ có tỉ lệ với $l$ không.</li>
 </ol>
 </div>
@@ -1323,14 +1993,13 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl12-q3-conf" value="chac"> Chắc</label> <label><input type="radio" name="tl12-q3-conf" value="khong"> Không chắc</label></p>
 <p><strong>Câu 3.</strong> Về thí nghiệm trên, phát biểu nào <strong>sai</strong>?</p>
-<p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p>
 <div class="tl-quiz">
-<input type="radio" name="tl12-q3" id="tl12-q3a"><label for="tl12-q3a" class="tl-opt tl-no">A. Tăng $I$ thì $\Delta m$ tăng</label>
-<input type="radio" name="tl12-q3" id="tl12-q3b"><label for="tl12-q3b" class="tl-opt tl-no">B. Lực từ tỉ lệ thuận với $I$</label>
-<input type="radio" name="tl12-q3" id="tl12-q3c"><label for="tl12-q3c" class="tl-opt tl-ok">C. Lực từ lên dây hướng lên nên cân chỉ nhỏ hơn ban đầu</label>
-<input type="radio" name="tl12-q3" id="tl12-q3d"><label for="tl12-q3d" class="tl-opt tl-no">D. Chưa biết lực đổi thế nào khi dây lệch góc</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng, C sai.</strong> Đây là ý về <em>cơ chế</em>: lực từ lên dây và lực dây tác dụng lên nam châm là cặp lực – phản lực (định luật III Newton). Dây bị đẩy lên thì nam châm bị đẩy <em>xuống</em>, nên cân chỉ <strong>tăng</strong>; chỉ khi lực lên dây hướng xuống thì cân mới giảm. A là hiện tượng, B là kết luận, D là giới hạn của phép đo: cả ba đúng, đúng kiểu bốn ý a)–d) của một câu Phần II trong đề thi tốt nghiệp.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là hiện tượng đọc từ bảng; B là kết luận rút từ tỉ số gần không đổi; D là giới hạn: chỉ đo ở góc vuông nên chưa nói được gì về góc khác. Ý sai nằm ở <em>cơ chế</em>: cân đọc lực lên nam châm hay lực lên dây, và hai lực đó cùng chiều hay ngược chiều? Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất. Chọn lại nhé.</p></div>
+<input type="radio" name="tl12-q3" id="tl12-q3a"><label for="tl12-q3a" class="tl-opt tl-no">A. Tăng $I$ thì $\Delta m$ tăng theo</label>
+<input type="radio" name="tl12-q3" id="tl12-q3b"><label for="tl12-q3b" class="tl-opt tl-no">B. Lực từ tỉ lệ thuận với cường độ $I$</label>
+<input type="radio" name="tl12-q3" id="tl12-q3c"><label for="tl12-q3c" class="tl-opt tl-no">C. Chưa biết lực đổi thế nào khi dây lệch góc</label>
+<input type="radio" name="tl12-q3" id="tl12-q3d"><label for="tl12-q3d" class="tl-opt tl-ok">D. Lực từ lên dây hướng lên nên cân chỉ giảm</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng, D sai.</strong> Đây là ý về <em>cơ chế</em>: lực từ lên dây và lực dây tác dụng lên nam châm là cặp lực – phản lực (định luật III Newton). Dây bị đẩy lên thì nam châm bị đẩy <em>xuống</em>, nên cân chỉ <strong>tăng</strong>; chỉ khi lực lên dây hướng xuống thì cân mới giảm. A là hiện tượng, B là kết luận, C là giới hạn của phép đo: cả ba đúng, đúng kiểu bốn ý a)–d) của một câu Phần II trong đề thi tốt nghiệp.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là hiện tượng đọc từ bảng; B là kết luận rút từ tỉ số gần không đổi; C là giới hạn: chỉ đo ở góc vuông nên chưa nói được gì về góc khác. Ý sai nằm ở <em>cơ chế</em>: cân đọc lực lên nam châm hay lực lên dây, và hai lực đó cùng chiều hay ngược chiều? Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất. Chọn lại nhé.</p></div>
 </div>
 </div>
 
@@ -1344,9 +2013,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <figure class="fig" data-tl="1" data-exp="tn-l12-thuchanhtu-01"><svg viewBox="0 0 380 272" role="img" aria-label="Đồ thị khối lượng tăng theo cường độ dòng điện: năm điểm đo nằm gần đường thẳng qua gốc toạ độ có độ dốc khoảng 0,489 gam trên ampe"><text x="60" y="26" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Δm (g)</text><line x1="56" y1="184.0" x2="350" y2="184.0" stroke="currentColor" stroke-width="1" opacity="0.18"/><text x="48" y="189.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">0,5</text><line x1="56" y1="153" x2="350" y2="153" stroke="currentColor" stroke-width="1" opacity="0.18"/><text x="48" y="158" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">1</text><line x1="56" y1="122.0" x2="350" y2="122.0" stroke="currentColor" stroke-width="1" opacity="0.18"/><text x="48" y="127.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">1,5</text><line x1="56" y1="91" x2="350" y2="91" stroke="currentColor" stroke-width="1" opacity="0.18"/><text x="48" y="96" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">2</text><line x1="56" y1="60.0" x2="350" y2="60.0" stroke="currentColor" stroke-width="1" opacity="0.18"/><text x="48" y="65.0" fill="currentColor" font-size="14" font-weight="500" text-anchor="end">2,5</text><line x1="112" y1="215" x2="112" y2="221" stroke="currentColor" stroke-width="2" opacity="1"/><text x="112" y="239" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">1</text><line x1="168" y1="215" x2="168" y2="221" stroke="currentColor" stroke-width="2" opacity="1"/><text x="168" y="239" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">2</text><line x1="224" y1="215" x2="224" y2="221" stroke="currentColor" stroke-width="2" opacity="1"/><text x="224" y="239" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">3</text><line x1="280" y1="215" x2="280" y2="221" stroke="currentColor" stroke-width="2" opacity="1"/><text x="280" y="239" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">4</text><line x1="336" y1="215" x2="336" y2="221" stroke="currentColor" stroke-width="2" opacity="1"/><text x="336" y="239" fill="currentColor" font-size="14" font-weight="500" text-anchor="middle">5</text><line x1="56" y1="215" x2="352" y2="215" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="56" y1="215" x2="56" y2="36" stroke="currentColor" stroke-width="2.5" opacity="1"/><text x="352" y="259" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">I (A)</text><line x1="56" y1="215" x2="341.59999999999997" y2="60.52192727272728" stroke="#34d399" stroke-width="2.6" opacity="1"/><circle cx="112" cy="184.0" r="5.5" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><circle cx="168" cy="154.9" r="5.5" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><circle cx="224" cy="125.1" r="5.5" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><circle cx="280" cy="92.9" r="5.5" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><circle cx="336" cy="63.7" r="5.5" fill="#fb923c" stroke="currentColor" stroke-width="1.2"/><text x="78" y="92" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">độ dốc ≈ 0,489 g/A</text><text x="78" y="112" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">→ B ≈ 0,12 T</text></svg><figcaption>Hình 3. Δm tăng gần tỉ lệ với $I$: năm điểm đo (số liệu minh hoạ) nằm sát đường thẳng qua gốc toạ độ.<br>Độ dốc đường thẳng bằng $Bl/g$.</figcaption></figure>
 
-<p>Cách thứ hai: độ dốc đường thẳng $\Delta m$–$I$ bằng $\dfrac{Bl}{g}$, nên $B = \dfrac{\text{độ dốc} \times g}{l}$. Độ dốc (cách tính ở Thách đấu) cho $B \approx 0{,}120\ \text{T}$, khớp cách tính từng lần.</p>
+<p>Cách thứ hai: từ độ dốc ở Hình 3, $B = \dfrac{\text{độ dốc} \times g}{l}$ (cách tính ở Thách đấu), khớp cách tính từng lần.</p>
 
-<h4>4. Sai số của phép đo</h4>
+<h4 data-tap="4.2-3">4. Sai số của phép đo</h4>
 
 <p><strong>🔑 Cộng sai số tương đối · Đo ở I lớn</strong></p>
 
@@ -1361,11 +2030,13 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li><span class="tl-sym">$\Delta m,\ I,\ l$</span><span>giá trị đo tương ứng (cùng đơn vị với sai số của nó)</span></li>
 </ul>
 </div>
-<ul>
-<li>Dụng cụ: cân $\pm 0{,}01\ \text{g}$ (1 độ chia), ampe kế $\pm 0{,}05\ \text{A}$, thước kẹp $\pm 0{,}5\ \text{mm}$.</li>
-<li>Quên TARE khi cân lệch +0,02 g: $B$ <strong>lớn hơn</strong> thật. Giảm: đọc cân lúc $I = 0$ rồi trừ, hoặc đảo chiều dòng, lấy nửa hiệu hai số đọc.</li>
-<li>Ví dụ: ở $I = 3{,}0\ \text{A}$: $\dfrac{0{,}01}{1{,}45} + \dfrac{0{,}05}{3{,}0} + \dfrac{0{,}5}{40} \approx 0{,}7\% + 1{,}7\% + 1{,}25\% \approx 3{,}6\%$.</li>
-</ul>
+<p>Dụng cụ: cân $\pm 0{,}01\ \text{g}$ (1 độ chia), ampe kế $\pm 0{,}05\ \text{A}$, thước kẹp $\pm 0{,}5\ \text{mm}$.</p>
+
+<details class="tl-details tl-more">
+<summary>Quên TARE thì sao?</summary>
+<p>Cân lệch +0,02 g mà không TARE: $B$ <strong>lớn hơn</strong> thật.</p>
+<p>Cách giảm: đọc cân lúc $I = 0$ rồi trừ, hoặc đảo chiều dòng, lấy nửa hiệu hai số đọc.</p>
+</details>
 
 <details class="tl-details tl-more">
 <summary>Ký hiệu $\Delta$ ở mục này nghĩa là gì?</summary>
@@ -1389,30 +2060,35 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tìm $B$ bằng đồ thị như thế nào và vì sao nên đo ở dòng lớn?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 5·2, 4·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Độ dốc đồ thị $\Delta m$–$I$: $k = \dfrac{Bl}{g}$, suy ra $B = \dfrac{k\,g}{l}$.</li>
+<li>$\dfrac{\Delta B}{B} \approx \dfrac{\Delta(\Delta m)}{\Delta m} + \dfrac{\Delta I}{I} + \dfrac{\Delta l}{l}$.</li>
+<li>Đo ở dòng lớn: số đo lớn, sai số tương đối nhỏ.</li>
+</ul>
+</details>
+</div>
+
 <h3>III. Hai cái bẫy của bài thực hành</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1. Tưởng cân đo lực lên dây</h4>
 
-<div class="table-scroll"><table class="tl-table">
-<thead>
-<tr><th>Đối tượng</th><th>Vai trò</th></tr>
-</thead>
-<tbody>
-<tr><td>Dây (khung)</td><td>Nhận lực từ, <em>không</em> đặt trên cân</td></tr>
-<tr><td>Nam châm</td><td>Nhận phản lực, đặt trên cân</td></tr>
-<tr><td>Cân</td><td>Chỉ đo lực lên vật nằm trên đĩa</td></tr>
-</tbody>
-</table></div>
+<p><strong>🔑 Cân chỉ đo lực lên nam châm</strong></p>
+<p>Dây nhận lực từ nhưng không nằm trên cân; nam châm nhận phản lực và nằm trên đĩa cân.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 5.</strong> Khi đóng mạch, cân <em>tăng</em> thêm 1,45 g. Lực từ lên dây hướng</p>
 <div class="tl-quiz">
-<input type="radio" name="tl12-q5" id="tl12-q5a"><label for="tl12-q5a" class="tl-opt tl-no">A. xuống, vì cân tăng nghĩa là có lực ép xuống</label>
+<input type="radio" name="tl12-q5" id="tl12-q5a"><label for="tl12-q5a" class="tl-opt tl-ok">A. lên, vì phản lực lên nam châm hướng xuống</label>
 <input type="radio" name="tl12-q5" id="tl12-q5b"><label for="tl12-q5b" class="tl-opt tl-no">B. nằm ngang, vì dây nằm ngang trong khe</label>
-<input type="radio" name="tl12-q5" id="tl12-q5c"><label for="tl12-q5c" class="tl-opt tl-ok">C. lên, vì phản lực lên nam châm hướng xuống</label>
+<input type="radio" name="tl12-q5" id="tl12-q5c"><label for="tl12-q5c" class="tl-opt tl-no">C. xuống, vì cân tăng nghĩa là có lực ép xuống</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Cân tăng nghĩa là nam châm bị ép <em>xuống</em>; đó là phản lực nên lực lên dây ngược lại, hướng <em>lên</em>. Cặp lực – phản lực luôn ngược chiều.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Số đọc của cân cho biết lực lên <em>nam châm</em>, chứ không phải lực lên dây. Nam châm bị ép xuống, nên lực lên dây (phản lực của nó) phải ngược lại. Lực từ có phương thẳng đứng (mục II.1) nên không thể nằm ngang. Chọn lại nhé.</p></div>
 </div>
@@ -1421,81 +2097,62 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2. Dây không vuông góc đường sức</h4>
 
-<p><strong>🔑 Lệch góc → F nhỏ đi · B tính ra nhỏ đi</strong></p>
+<p><strong>🔑 Dây lệch góc θ: F = BIl sin θ</strong></p>
 
-<figure class="fig" data-tl="1" data-exp="tn-l12-thuchanhtu-03"><svg viewBox="0 0 380 250" role="img" aria-label="Dây hợp với đường sức từ một góc 60 độ; lực từ hướng ra khỏi trang và có độ lớn B nhân I nhân l nhân sin theta"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><line x1="40" y1="150" x2="330" y2="150" stroke="#34d399" stroke-width="2.2" stroke-dasharray="6 4"/><path d="M319.6,144.0 L330.0,150.0 L319.6,156.0" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="342" y="157" fill="#34d399" font-size="16" font-weight="700" text-anchor="start">B</text><line x1="120" y1="150" x2="195" y2="20" stroke="currentColor" stroke-width="4" opacity="1"/><circle cx="120" cy="150" r="5" fill="currentColor"/><text x="206" y="46" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">dây dẫn</text><line x1="157" y1="41" x2="120" y2="106" stroke="#fb923c" stroke-width="2.8"/><path d="M129.9,100.2 L120.0,106.0 L119.9,94.5" fill="none" stroke="#fb923c" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="112" y="76" fill="#fb923c" font-size="16" font-weight="700" text-anchor="end">I</text><path d="M165,150 A45,45 0 0 0 142.5,111" fill="none" stroke="#fb923c" stroke-width="2.5"/><text x="176" y="134" fill="#fb923c" font-size="14" font-weight="700" text-anchor="start">θ = 60°</text><circle cx="64" cy="204" r="9" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="64" cy="204" r="3" fill="#f87171"/><text x="82" y="209" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">lực từ F hướng ra khỏi trang</text><text x="40" y="238" fill="currentColor" font-size="16" font-weight="700" text-anchor="start">F = B·I·l·sin θ</text></svg><figcaption>Hình 4. Dây hợp với đường sức góc $\theta$ (vẽ trong mặt phẳng chứa $\vec B$ và dây).<br>Lực từ vuông góc với mặt phẳng đó; độ lớn $F = BIl\sin\theta$.</figcaption></figure>
+<figure class="fig" data-tl="1" data-exp="tn-l12-thuchanhtu-03"><img src="/assets/openstax/l12-thuc-hanh-cam-ung-tu/hinh-5.webp" alt="Bàn tay phải đặt trong mặt phẳng chứa dòng điện I và cảm ứng từ B hợp nhau góc theta; lực từ F hướng vuông góc với mặt phẳng đó" loading="lazy" width="750" height="784"><figcaption>Hình 4.<br><em>RHR-1</em>: bàn tay phải.<br><em>F ⊥ plane of I and B</em>: vuông góc mặt phẳng I, B.</figcaption></figure>
+<ol class="tl-fns"><li id="tl-fn-h4">Hình: OpenStax, College Physics 2e, Hình 22.30 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
+<!--video:tn-l12-thuchanhtu-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-thuchanhtu-03&quot;,&quot;ten&quot;:&quot;Xoay dây dẫn trong từ trường: số cân tăng bao nhiêu?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-03-20261121.mp4&quot;,&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-03-20261121.webp&quot;,&quot;tong_giay&quot;:44.5,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Lực từ F = BIl·sin θ: dây lệch khỏi vuông góc thì lực nhỏ đi, còn B của nam châm không đổi.&quot;,&quot;kiem&quot;:&quot;Cân đổi thế nào khi xoay dây?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.3,&quot;chu&quot;:&quot;Dây vuông góc đường sức: cân tăng 1,45 g. Giữ I, xoay dây tới 30° thì cân tăng bao nhiêu?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.2,&quot;chu&quot;:&quot;Cân dòng điện, thước đo góc; I = 3,0 A.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:14.8,&quot;chu&quot;:&quot;Xoay 90° → 60° → 30°: cân giảm 1,45 → 1,26 → 0,73 g.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:20.2,&quot;chu&quot;:&quot;Δm tỉ lệ với sin θ: 0,73 : 1,45 ≈ 0,50 = sin 30°.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:36.7,&quot;chu&quot;:&quot;Chưa đổi chiều dài dây; số liệu là minh hoạ, chưa phải số đo thật.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.05,&quot;cau_hoi&quot;:&quot;Dây vuông góc đường sức, cân tăng 1,45 g. Giữ I = 3,0 A, xoay dây tới 30°, cân tăng:&quot;,&quot;chon&quot;:[&quot;A. 0,48 g&quot;,&quot;B. 0,73 g&quot;,&quot;C. 1,26 g&quot;,&quot;D. 1,45 g&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Lực từ tỉ lệ với sin của góc giữa dây và đường sức; sin 30° = 0,5 nên số cân còn khoảng một nửa.&quot;,&quot;giai_thich_sai&quot;:&quot;Nam châm không đổi khi xoay dây. Thử so lực ở 30° với lực khi dây vuông góc qua sin của góc.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41,&quot;cau_hoi&quot;:&quot;Giữ I = 3,0 A, nghiêng dây sang bên kia, vẫn hợp với đường sức góc 60°. Cân tăng:&quot;,&quot;chon&quot;:[&quot;A. +1,45 g&quot;,&quot;B. +1,26 g&quot;,&quot;C. +0,73 g&quot;,&quot;D. −1,26 g&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;1,45 g là lúc dây vuông góc đường sức. Ở đây dây vẫn lệch 60° nên lực từ vẫn nhỏ hơn lúc vuông góc.&quot;,&quot;Lực từ chỉ phụ thuộc góc giữa dây và đường sức, không phụ thuộc dây nghiêng về bên nào. Vẫn 60° nên cân vẫn tăng 1,26 g; dòng điện vẫn chạy từ đầu trên xuống nên lực vẫn hướng lên, cân vẫn tăng.&quot;,&quot;0,73 g là số đo ở 30°. Nghiêng sang bên kia không làm góc nhỏ đi: góc với đường sức vẫn là 60°.&quot;,&quot;Dòng điện vẫn chạy từ đầu trên xuống đầu dưới, góc với đường sức vẫn 60°, nên lực từ không đổi chiều: cân không chuyển sang số âm.&quot;]}}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Dây dẫn nghiêng góc θ với đường sức</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-03-20261121.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-thuchanhtu-03-20261121.webp" controls preload="none" playsinline title="dây dẫn nghiêng góc θ với đường sức" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Số cân đổi thế nào khi θ nhỏ dần từ 90°?</p>
+</div>
 
-<p>Khi dây hợp với đường sức góc $\theta$: $F = BIl\sin\theta$ — dùng $\sin\theta$, không dùng $\cos\theta$. Công thức $F = BIl$ chỉ đúng khi $\theta = 90^\circ$.</p>
+
+
+
+<p>Khi dây hợp với đường sức góc $\theta$: $F = BIl\sin\theta$. Công thức $F = BIl$ chỉ đúng khi $\theta = 90^\circ$.</p>
 </div>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 6.</strong> Do giá đỡ lệch, dây hợp với đường sức góc $60^\circ$ thay vì $90^\circ$, nhưng nhóm vẫn dùng $B = \dfrac{\Delta m\, g}{Il}$. Giá trị $B$ tính ra so với thật là</p>
 <div class="tl-quiz">
-<input type="radio" name="tl12-q6" id="tl12-q6a"><label for="tl12-q6a" class="tl-opt tl-no">A. lớn hơn khoảng 13%</label>
-<input type="radio" name="tl12-q6" id="tl12-q6b"><label for="tl12-q6b" class="tl-opt tl-no">B. nhỏ hơn khoảng 50%</label>
-<input type="radio" name="tl12-q6" id="tl12-q6c"><label for="tl12-q6c" class="tl-opt tl-no">C. không đổi, vì $B$ là đặc trưng của nam châm</label>
-<input type="radio" name="tl12-q6" id="tl12-q6d"><label for="tl12-q6d" class="tl-opt tl-ok">D. nhỏ hơn khoảng 13%, vì lực chỉ bằng $\sin 60^\circ \approx 0{,}87$ lần lực khi dây vuông góc</label>
+<input type="radio" name="tl12-q6" id="tl12-q6a"><label for="tl12-q6a" class="tl-opt tl-no">A. lớn hơn khoảng 13%, vì dây lệch làm lực đo được tăng</label>
+<input type="radio" name="tl12-q6" id="tl12-q6b"><label for="tl12-q6b" class="tl-opt tl-no">B. nhỏ hơn khoảng 50%, vì lực chỉ còn $\cos 60^\circ$ lần</label>
+<input type="radio" name="tl12-q6" id="tl12-q6c"><label for="tl12-q6c" class="tl-opt tl-ok">C. nhỏ hơn khoảng 13%, vì lực chỉ còn $\sin 60^\circ$ lần</label>
+<input type="radio" name="tl12-q6" id="tl12-q6d"><label for="tl12-q6d" class="tl-opt tl-no">D. không đổi, vì $B$ là đặc trưng của nam châm</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Lực đo được chỉ là $\sin 60^\circ \approx 0{,}87$ của $BIl$, nên $B$ tính theo công thức vuông góc ra nhỏ hơn thật khoảng 13%. Muốn tránh, kiểm tra dây thật vuông góc với đường sức trước khi đo.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> $B$ của nam châm không đổi, nhưng <em>lực</em> mà cân đọc được đã nhỏ đi. Vì ta lấy lực nhỏ đó chia cho $Il$ như thể dây vuông góc, nên kết quả bị kéo xuống theo hệ số $\sin 60^\circ \approx 0{,}87$, tức nhỏ hơn thật khoảng 13% — "lớn hơn 13%" (A) là ngược chiều, còn "nhỏ hơn 50%" (B) là lấy $\cos 60^\circ = 0{,}5$, nhầm $\cos$ sang $\sin$. Chọn lại nhé.</p></div>
 </div>
 </div>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Cân tăng thì lực từ lên dây hướng nào? Dây lệch đường sức thì $B$ tính ra sai thế nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2–3·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Cân tăng thì nam châm bị ép xuống, lực từ lên dây hướng lên.</li>
+<li>Dây lệch đường sức góc $\theta$: $F = BIl\sin\theta$; dùng công thức vuông góc thì $B$ ra nhỏ hơn thật.</li>
+</ul>
+</details>
+</div>
+
 <h3>IV. Trả bài</h3>
 
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Trả bài — nói bằng lời của em trước, rồi mới bấm xem</p>
+<p class="tl-label">Trả bài</p>
 
 <details class="tl-details tl-more">
-<summary>1. Cân đang đo lực nào và vì sao dây không đặt trên cân?</summary>
-<p><strong>Từ khoá:</strong></p>
-<ul>
-<li>cân đo lực lên <em>nam châm</em></li>
-<li>phản lực của lực từ lên dây</li>
-<li>dây giữ trên giá riêng</li>
-</ul>
-</details>
-
-<details class="tl-details tl-more">
-<summary>2. Viết công thức tính $B$ từ số đo và đơn vị từng đại lượng.</summary>
-<p><strong>Từ khoá:</strong></p>
-<ul>
-<li>$B = \dfrac{\Delta m\, g}{Il}$</li>
-<li>$\Delta m$ (kg)</li>
-<li>$g$ (m/s²)</li>
-<li>$I$ (A)</li>
-<li>$l$ (m) → $B$ (T)</li>
-</ul>
-</details>
-
-<details class="tl-details tl-more">
-<summary>3. Đảo chiều dòng điện thì số cân đổi thế nào, và vì sao?</summary>
+<summary>1. Đảo chiều dòng điện thì số cân đổi thế nào, và vì sao?</summary>
 <p><strong>Từ khoá:</strong></p>
 <ul>
 <li>đổi dấu</li>
 <li>cùng độ lớn</li>
 <li>lực từ đổi chiều theo $I$</li>
 <li>tính $B$ lấy $|\Delta m|$</li>
-</ul>
-</details>
-
-<details class="tl-details tl-more">
-<summary>4. Tìm $B$ bằng đồ thị như thế nào và vì sao nên đo ở dòng lớn?</summary>
-<p><strong>Từ khoá:</strong></p>
-<ul>
-<li>đường thẳng qua gốc</li>
-<li>độ dốc $=\dfrac{Bl}{g}$</li>
-<li>$B = \dfrac{\text{độ dốc}\times g}{l}$</li>
-<li>số đo lớn → sai số tương đối nhỏ</li>
-</ul>
-</details>
-
-<details class="tl-details tl-more">
-<summary>5. Kể hai lỗi làm sai kết quả và cách tránh.</summary>
-<p><strong>Từ khoá:</strong></p>
-<ul>
-<li>giá đỡ tựa lên cân → hai lực triệt tiêu → đặt giá riêng</li>
-<li>dây lệch đường sức → $F \propto \sin\theta$ → chỉnh cho vuông góc</li>
 </ul>
 </details>
 </div>
@@ -1599,21 +2256,11 @@ $B = \dfrac{k\, g}{l} = \dfrac{0{,}489 \times 10^{-3} \times 9{,}81}{0{,}040} \a
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Cân đo phản lực</strong> lên nam châm: $F = \Delta m\, g$.</li>
-<li><strong>Công thức:</strong> $B = \dfrac{\Delta m\, g}{Il}$.</li>
-<li><strong>Hoặc:</strong> độ dốc $\Delta m$–$I$ nhân $g$ chia $l$.</li>
-<li><strong>Đảo chiều dòng:</strong> số cân đổi dấu, cùng độ lớn.</li>
-<li><strong>Sai số:</strong> cộng sai số tương đối.</li>
-<li><strong>Giảm sai số:</strong> đo ở dòng lớn.</li>
-<li><strong>Lỗi 1:</strong> giá đỡ tựa cân.</li>
-<li><strong>Lỗi 2:</strong> dây lệch đường sức ($\sin\theta$).</li>
-<li><strong>Cách đọc đề:</strong> đổi g → kg, cm → m trước rồi mới thế số; ra $B$ cỡ $10^{-1}\ \text{T}$ là hợp lý.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·1–2·2, 3·2–3·3, 4·3, 5·2</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

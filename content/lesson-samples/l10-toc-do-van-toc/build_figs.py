@@ -149,7 +149,7 @@ c.text(MX - 10, MY - 8, "M", size=15, anchor="end", italic=True)
 c.text(OX, OY - R - 14, "quãng đường s = πR", ORG, 14, "middle", "600")
 c.text(OX, OY + 50, "độ dịch chuyển d = AB = 2R", RED, 14, "middle", "600")
 fig2 = c.svg("Nửa đường tròn tâm O bán kính R từ A tới B: cung màu cam là quãng đường, mũi tên đỏ từ A tới B là độ dịch chuyển, điểm M trên cung",
-             "Hình 2. Xe đi nửa vòng tròn từ <em>A</em> tới <em>B</em>: quãng đường là cung cam ($s = \\pi R$), độ dịch chuyển là mũi tên đỏ thẳng ($d = 2R$).",
+             "Hình 2. Xe đi nửa vòng tròn từ <em>A</em> tới <em>B</em>.<br>Cung cam: quãng đường. Mũi tên đỏ: độ dịch chuyển.",
              )
 ERR += c.check()
 ERR += c.label_hits_arrow(["d"])
@@ -187,7 +187,7 @@ c.arr("c13", "g", xc, yc, xc + 3 * K, yc - 4 * K, 3, 10)
 c.text(xc - 8, yc - 30, vlab("12"), BLUE, 16, anchor="end", italic=True)
 c.text(xc + 18, yc - 4 * K - 10, vlab("23"), ORG, 16, italic=True)
 c.text(xc + 38, yc - 26, vlab("13"), GRN, 16, italic=True)
-c.text(340, 40, "5² = 4² + 3²", size=14, anchor="middle", weight="600")
+c.text(340, 40, "Pythagore", size=14, anchor="middle", weight="600")
 c.text(340, 200, "(c) vuông góc", size=14, anchor="middle", weight="600")
 # kiểm tỉ lệ + tổng vectơ
 def vec(tag):

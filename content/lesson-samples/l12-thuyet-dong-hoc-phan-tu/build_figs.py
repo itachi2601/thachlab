@@ -107,7 +107,7 @@ fig3 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-thuyet-d
 # ======================================================= Hình 4: 1 mol khí ở điều kiện tiêu chuẩn
 b = defs("f4")
 b += text(14, 24, "1 mol khí ở điều kiện tiêu chuẩn", "currentColor", 12.5, "start", "700")
-for x, ten, kl in ((14, "N₂", "28 g"), (148, "O₂", "32 g"), (282, "CO₂", "44 g")):
+for x, ten, kl in ((14, "H₂", "2 g"), (148, "O₂", "32 g"), (282, "Ar", "40 g")):
     b += rect(x, 44, 124, 116, "rgba(148,163,184,.08)", BLUE, 1.8, 10)
     b += text(x + 62, 76, ten, BLUE, 15, "middle", "700")
     b += text(x + 62, 108, "22,4 lít", ORG, 12.5, "middle", "700")
@@ -115,7 +115,7 @@ for x, ten, kl in ((14, "N₂", "28 g"), (148, "O₂", "32 g"), (282, "CO₂", "
 b += text(14, 188, "Cùng thể tích · cùng số phân tử (6,02 × 10²³)", "currentColor", 11.5, "start", "600")
 b += text(14, 206, "Khác khối lượng vì khối lượng mol khác nhau.", "currentColor", 11, "start", "500")
 b += text(14, 222, "Thể tích mol không phải khối lượng mol.", "currentColor", 11, "start", "500")
-fig4 = wrap("0 0 420 238", "Ba bình khí nitrogen, oxygen, carbon dioxide ở điều kiện tiêu chuẩn: mỗi bình 1 mol, cùng thể tích 22,4 lít, khối lượng khác nhau",
+fig4 = wrap("0 0 420 238", "Ba bình khí hydrogen, oxygen, argon ở điều kiện tiêu chuẩn: mỗi bình 1 mol, cùng thể tích 22,4 lít, khối lượng khác nhau",
             b, "Hình 4. Ở điều kiện tiêu chuẩn, 1 mol khí nào cũng chiếm 22,4 lít và chứa 6,02 × 10²³ phân tử, nhưng khối lượng khác nhau.",
             exp="tn-l12-tdhphantu-03")
 

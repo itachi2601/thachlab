@@ -87,7 +87,7 @@ b += text(20, 238, "mặt đất", "currentColor", 14, "start", "400")
 fig1 = wrap("0 0 440 250",
             "Máy bay cứu hộ bay ngang thả gói hàng rơi theo parabol; trực thăng đứng yên thả gói rơi thẳng đứng từ cùng độ cao, hai gói luôn nằm ngang nhau",
             b,
-            "Hình 1. Gói thả từ máy bay rơi theo parabol (xanh), gói thả từ trực thăng rơi thẳng đứng (cam). Hai gói <strong>luôn ngang nhau</strong>: cùng hàng thì cùng lúc chạm đất.")
+            "Hình 1. Gói từ máy bay (xanh) rơi theo parabol, gói từ trực thăng (cam) rơi thẳng đứng: hai gói <strong>luôn ngang nhau</strong>.")
 
 # ================= Hình 2: hệ trục Oxy, quỹ đạo và hai chuyển động thành phần =================
 OX, OY = 40, 52          # gốc toạ độ
@@ -121,7 +121,7 @@ b += text(20, 277, "→ quỹ đạo là một phần parabol", GRN, 14, "start"
 fig2 = wrap("0 0 440 288",
             "Hệ trục Oxy: theo Ox các đoạn bằng nhau sau những khoảng thời gian bằng nhau, theo Oy các đoạn rơi tăng dần theo tỉ lệ 1:3:5:7:9, nên quỹ đạo là parabol",
             b,
-            "Hình 2. Chọn Ox ngang, Oy thẳng đứng hướng xuống. Sau những khoảng thời gian bằng nhau, vật đi được <strong>đoạn ngang bằng nhau</strong> (Ox thẳng đều) nhưng <strong>đoạn rơi tăng dần 1 : 3 : 5 : 7 : 9</strong> (Oy rơi tự do). Ghép hai chuyển động đó lại thành quỹ đạo parabol.")
+            "Hình 2. Sau những khoảng thời gian bằng nhau: <strong>đoạn ngang bằng nhau</strong> (Ox đều), <strong>đoạn rơi tăng 1 : 3 : 5 : 7 : 9</strong> (Oy rơi tự do).")
 
 # ================= Hình 3: cùng độ cao, hai vận tốc ném =================
 O3X, O3Y, G3 = 40, 45, 200
@@ -181,7 +181,7 @@ b += text(20, 264, "v là tổng hai vectơ vuông góc", RED, 14, "start", "400
 fig4 = wrap("0 0 440 276",
             "Ba thời điểm trên quỹ đạo: thành phần ngang không đổi, thành phần thẳng đứng lớn dần, vecto vận tốc tổng hợp là tổng hai vectơ vuông góc",
             b,
-            "Hình 4. Trên đường parabol: $v_x$ (xanh) <strong>không đổi</strong>, $v_y$ (cam) <strong>lớn dần</strong>, còn $\\vec v$ (đỏ) là tổng hai vectơ vuông góc nên $v=\\sqrt{v_0^2+(gt)^2}$ và ngày càng dốc xuống.")
+            "Hình 4. $v_x$ (xanh) <strong>không đổi</strong>, $v_y$ (cam) <strong>lớn dần</strong>: $\\vec v$ (đỏ) ngày càng dốc xuống.")
 
 # ================= Hình 5: ném xiên từ mặt đất — tách v₀, đỉnh, tầm cao, tầm xa =================
 G5, O5X, L5, H5 = 200, 50, 340, 130
@@ -216,14 +216,14 @@ b += text(AX, 246, "tầm xa L", ORG, 14, "middle", "700")
 fig5 = wrap("0 0 440 256",
             "Ném xiên từ mặt đất: vận tốc đầu tách thành thành phần ngang và thẳng đứng, tại đỉnh vận tốc nằm ngang, tầm cao H và tầm xa L",
             b,
-            "Hình 5. Ném xiên từ mặt đất: $\\vec v_0$ (đỏ) tách thành $v_{0x}$ (xanh) và $v_{0y}$ (cam). Ở <strong>đỉnh</strong> chỉ còn thành phần ngang; quỹ đạo đối xứng qua đỉnh nên bóng rơi xuống cùng độ cao lúc ném.")
+            "Hình 5. $\\vec v_0$ (đỏ) tách thành $v_{0x}$ (xanh), $v_{0y}$ (cam). Ở <strong>đỉnh</strong> chỉ còn thành phần ngang; quỹ đạo đối xứng qua đỉnh.")
 
 # ================= Hình 6: ảnh OpenStax College Physics 2e, Hình 3.38(b) (28/10/2026) — thay SVG 30°/60° (xem nguon.md)
 fig6 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l10-chuyen-dong-nem/hinh-goc-nem-phu-nhau.webp" '
         'alt="Cùng vận tốc đầu 50 m/s, ném ở 15, 45 và 75 độ: góc 15 và 75 độ (phụ nhau) rơi cùng một điểm, tầm xa 128 m; góc 45 độ xa nhất, 255 m" '
         'loading="lazy" width="368" height="195">'
         '<figcaption>Hình 6. Hai góc <strong>phụ nhau</strong> ($15^\\circ$, $75^\\circ$) cùng tầm xa; $45^\\circ$ xa nhất.<br>'
-        'Ảnh sách dùng $v_0 = 50$ m/s; $R$ là tầm xa ($128$ m ở $15^\\circ$ và $75^\\circ$, $255$ m ở $45^\\circ$). Ví dụ $30^\\circ$/$60^\\circ$ ở trên cùng quy luật.<br>'
+        'Ảnh sách dùng $v_0 = 50$ m/s; $R$ là tầm xa ($128$ m ở $15^\\circ$ và $75^\\circ$, $255$ m ở $45^\\circ$).<br>'
         '<small>Hình: OpenStax, College Physics 2e, Hình 3.38b — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>'
         '</figcaption></figure>')
 
@@ -231,7 +231,7 @@ fig6 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l10-chuyen-d
 fig3 = ('<figure class="fig"><img src="/assets/openstax/l10-chuyen-dong-nem/hinh-roi-va-nem-ngang.webp" '
         'alt="Hai quả bóng giống nhau chụp nhấp nháy theo khoảng thời gian bằng nhau: bóng đỏ thả rơi, bóng xanh ném ngang; ở mỗi lần chớp hai bóng cùng độ cao, mũi tên ngang bằng nhau, mũi tên xuống dài dần" '
         'loading="lazy" width="319" height="400">'
-        '<figcaption>Hình 3. Đỏ thả rơi, xanh ném ngang: <strong>luôn cùng độ cao</strong>.<br>Mũi tên đen: $v_x$ không đổi.<br>Mũi tên xanh lá: $v_y$ tăng dần.<br>'
+        '<figcaption>Hình 3. Đỏ thả rơi, xanh ném ngang: <strong>luôn cùng độ cao</strong>.<br>'
         '<small>Hình: OpenStax, College Physics 2e, Hình 3.6 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small>'
         '</figcaption></figure>')
 

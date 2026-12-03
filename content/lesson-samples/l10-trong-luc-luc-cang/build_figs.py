@@ -237,7 +237,7 @@ x1, y1, x2, y2 = c.arrows["TA"]; ERR += [] if x2 > x1 and abs(y2 - y1) < .1 else
 x1, y1, x2, y2 = c.arrows["TB"]; ERR += [] if y2 < y1 else ["f4: TB sai chiều"]
 x1, y1, x2, y2 = c.arrows["PB"]; ERR += [] if y2 > y1 and abs((y2 - y1) / (4 * K) - 5 / 4) < 1e-9 else ["f4: PB sai"]
 fig4 = c.svg("Khối A trên bàn nhẵn nối qua ròng rọc ở mép bàn với vật B treo; lực căng T kéo A về phía ròng rọc và kéo B lên, trọng lực PB kéo B xuống",
-             "Hình 4. Hệ vật nối dây qua ròng rọc: cùng gia tốc <em>a</em>, cùng lực căng <em>T</em>. Vật B đi xuống nhanh dần nên <em>T</em> &lt; <em>P</em><sub>B</sub> (mũi tên đỏ dài hơn).",
+             "Hình 4. Hệ vật nối dây qua ròng rọc: cùng gia tốc <em>a</em>, cùng lực căng <em>T</em>. Vật B đi xuống nhanh dần. So sánh độ dài hai mũi tên lực lên B.",
              exp="tn-l10-trong-luc-luc-cang-04")
 ERR += c.check()
 

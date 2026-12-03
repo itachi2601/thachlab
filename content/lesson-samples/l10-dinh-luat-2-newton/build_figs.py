@@ -134,9 +134,9 @@ for x, y in pts:
     b += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{ORG}" stroke="currentColor" stroke-width="1"/>'
 b += text(430, OY + 20, "F (N)", "currentColor", 14, "end")
 b += text(OX + 8, 30, "a (m/s<tspan baseline-shift=\"super\" font-size=\"14\">2</tspan>)", "currentColor", 14, "start")
-b += text(200, 88, "a = F/0,50", GRN, 14, "middle")
+b += text(200, 88, "đường thẳng qua gốc", GRN, 14, "middle")
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
-            "Đồ thị gia tốc theo lực: bốn điểm đo nằm sát đường thẳng qua gốc a = F/0,50", b,
+            "Đồ thị gia tốc theo lực: bốn điểm đo nằm sát một đường thẳng qua gốc", b,
             "Hình 3. Bốn điểm đo (cam) nằm sát đường thẳng qua gốc: gia tốc tỉ lệ thuận với lực.")
 
 # ---------------- Hình 4: phanh xe — a ngược chiều v ----------------

@@ -20,7 +20,7 @@ exam = {
         {"type": MC, "question": "Thấy bạn bị điện giật, tay còn dính vào dây điện hở. Việc làm đầu tiên là gì?",
          "options": ["Nắm tay bạn kéo ra thật nhanh", "Dội nước vào bạn cho tỉnh", "Ngắt aptomat hoặc rút phích để cắt điện", "Gọi to để bạn tự buông dây ra"],
          "answer": 2, "explanation": "Phải cắt điện trước. Chạm vào bạn là bị giật theo; nước dẫn điện; dòng điện làm cơ co giật nên bạn không tự buông tay được."},
-        {"type": MC, "question": "Dòng điện trong nhà bằng 0 tới 100 lần mỗi giây. Vì sao em không thấy đèn chớp tắt?",
+        {"type": MC, "question": "Dòng điện trong nhà trở về 0 tới 100 lần mỗi giây. Vì sao em không thấy đèn chớp tắt?",
          "options": ["Vì đúng lúc đó dòng điện chạy ngược chiều, vẫn đủ mạnh", "Vì mỗi lần dòng yếu đi quá ngắn, mắt không kịp nhận ra", "Vì đèn trong nhà chỉ sáng nhờ pin dự phòng", "Vì cường độ dòng xoay chiều không thay đổi"],
          "answer": 1, "explanation": "Mỗi lần dòng yếu đi chỉ vài phần nghìn giây: dây tóc không kịp nguội, mắt không tách được 100 lần mỗi giây. Đúng lúc đổi chiều dòng điện bằng 0."},
         {"type": MC, "question": "Mắc ampe kế một chiều (chốt +, −) nối tiếp đèn 6 V – 3 W vào nguồn xoay chiều 6 V. Đèn sáng bình thường. Kim ampe kế sẽ",

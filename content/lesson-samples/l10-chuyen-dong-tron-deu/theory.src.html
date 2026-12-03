@@ -1,25 +1,24 @@
 <div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Đo góc bằng <strong>radian</strong>; tính <strong>độ dịch chuyển góc</strong> $\theta = s/r$.</li>
-<li>Dùng được <strong>tốc độ góc</strong> $\omega$, <strong>chu kì</strong> $T$, <strong>tần số</strong> $f$ và đổi vòng/phút sang rad/s.</li>
-<li>Giải thích vì sao điểm xa tâm chạy nhanh hơn: $v = \omega r$.</li>
-<li>Vẽ đúng <strong>vectơ vận tốc tiếp tuyến</strong>: tốc độ không đổi nhưng vận tốc luôn đổi hướng.</li>
+<li>Đo góc bằng <strong>radian</strong>.</li>
+<li>Dùng <strong>$\omega$, $T$, $f$</strong> và <strong>$v = \omega r$</strong>.</li>
+<li>Vẽ đúng <strong>vectơ vận tốc tiếp tuyến</strong>.</li>
 </ul>
-<p>Đọc ~__PHUT__ phút · học kỹ (làm câu, mở ô, xem clip) ~34 phút. Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách.</p>
+<p>Đọc ~__PHUT__ phút · học kỹ (làm câu, mở ô, xem clip) ~31 phút. Cuối bài, em phải tự trả lời được <strong>6 câu 🎯 ở các ô Chốt mục và mục Trả bài</strong> mà không mở sách.</p>
 </div>
 
 <h3 data-tap="1.2-3">I. Mở bài: đội hình xoay trên sân băng</h3>
 
 <p>Trên sân băng, cả nhóm nắm tay thành một hàng ngang. Người đầu hàng đứng trụ, xoay tại chỗ; cả hàng quay quanh người đó như một kim đồng hồ.</p>
 
-<p>Người đứng trụ gần như chỉ xoay người. Người ngoài cùng thì phải đạp chân liên tục mới theo kịp hàng.</p>
+<p>Người đứng trụ gần như chỉ xoay người; những người còn lại vẽ nên các vòng tròn lớn nhỏ khác nhau quanh người đó.</p>
 
 <!--FIG1-->
 
 <div class="tl-box tl-box--think tl-note">
 <p class="tl-label">🤔 Dự đoán trước khi học</p>
-<p>Hàng người vẫn thẳng suốt lúc xoay. So người thứ hai (gần tâm) với người ngoài cùng, nhận xét nào đúng?</p>
+<p>Khi cả hàng xoay, so người thứ hai (gần tâm) với người ngoài cùng, nhận xét nào đúng?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl76-q0" id="tl76-q0a"><label for="tl76-q0a" class="tl-opt tl-no">A. Hai người như nhau về mọi mặt, vì nắm tay nhau</label>
 <input type="radio" name="tl76-q0" id="tl76-q0b"><label for="tl76-q0b" class="tl-opt tl-ok">B. Cùng quay hết một vòng trong cùng thời gian, nhưng người ngoài chạy nhanh hơn</label>
@@ -50,16 +49,12 @@
 
 <h4 data-tap="1.4">1. Chuyển động tròn đều và radian</h4>
 
-<p class="tl-claim">Quỹ đạo tròn, tốc độ không đổi, góc đo bằng rad.</p>
-
 <p><strong>🔑 Quỹ đạo tròn · Tốc độ không đổi · Góc đo bằng rad</strong></p>
 
 <ul>
-<li><strong>Chuyển động tròn:</strong> quỹ đạo là một đường tròn.</li>
-<li><strong>Chuyển động tròn đều:</strong> quỹ đạo tròn và <strong>tốc độ không đổi</strong>.</li>
-<li>Vị trí của vật cho bằng <strong>cung $s$</strong> đã đi tính từ một điểm mốc chọn trước, hoặc bằng <strong>độ dịch chuyển góc $\theta$</strong> — góc ở tâm mà bán kính nối vật quét được.</li>
-<li>Đo góc bằng radian. Cung dài đúng bằng bán kính thì $\theta = 1\ \text{rad}$.</li>
-<li>Đổi đơn vị: $180^\circ = \pi\ \text{rad}$, nên $1\ \text{rad} \approx 57{,}3^\circ$.</li>
+<li><strong>Chuyển động tròn đều:</strong> quỹ đạo tròn, <strong>tốc độ không đổi</strong>.</li>
+<li>Vị trí cho bằng <strong>cung $s$</strong> tính từ điểm mốc, hoặc <strong>độ dịch chuyển góc $\theta$</strong> mà bán kính quét được.</li>
+<li>Cung dài bằng bán kính thì $\theta = 1\ \text{rad}$; $180^\circ = \pi\ \text{rad}$.</li>
 </ul>
 
 <div class="tl-fx">
@@ -85,11 +80,14 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-trondeu-02">
 <p class="tl-label">🔬 Thí nghiệm: một radian dài bao nhiêu?</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đo bán kính một nắp nồi. Cắt sợi chỉ dài đúng bằng bán kính, quấn sát theo vành nắp từ điểm A, đánh dấu điểm cuối B. Nối A và B với tâm.</li>
 <li><strong>Quan sát:</strong> đo góc AOB bằng thước đo độ ở nắp to và nắp nhỏ, so các số đo (video bên dưới).</li>
 <li><strong>Rút ra:</strong> 1 rad là góc chắn cung dài bằng bán kính. Góc ấy có phụ thuộc cỡ đường tròn không? Cả vòng dài $2\pi r$ thì ứng với bao nhiêu rad?</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l10-trondeu-02-->
 <div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l10-trondeu-02&quot;,&quot;ten&quot;:&quot;Sợi chỉ dài bằng bán kính quấn quanh nắp nồi: góc ở tâm bao nhiêu?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-trondeu-02-20261127.mp4&quot;,&quot;tong_giay&quot;:49.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cung dài bằng bán kính chắn góc ở tâm 1 rad, khoảng 57°.&quot;,&quot;kiem&quot;:&quot;Cả vành nắp ứng với mấy radian?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3,&quot;chu&quot;:&quot;Quấn nối tiếp các sợi chỉ, mỗi sợi dài bằng bán kính, sát vành nắp. Bao nhiêu sợi thì kín vành?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.8,&quot;chu&quot;:&quot;Ba nắp, chỉ dài bằng r, thước đo độ.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.8,&quot;chu&quot;:&quot;Ba nắp r = 8,0; 10,0; 12,5 cm: góc AOB đo được 56°, 58°, 57°.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.5,&quot;chu&quot;:&quot;θ = s/r; 1 rad ≈ 57,3°. Cả vòng 2π ≈ 6,28 rad, nên cần hơn 6 sợi một chút.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:40.4,&quot;chu&quot;:&quot;Thước đo độ chỉ đọc tới 1°: số 57,3° có nhờ tính 180°/π, không đo ra.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.6,&quot;cau_hoi&quot;:&quot;Quấn nối tiếp các sợi chỉ sát vành một nắp nồi, mỗi sợi dài đúng bằng bán kính nắp. Bao nhiêu sợi thì kín vành?&quot;,&quot;chon&quot;:[&quot;A. Đúng 6 sợi&quot;,&quot;B. Hơn 6 sợi một chút&quot;,&quot;C. Khoảng 3 sợi&quot;,&quot;D. Tuỳ nắp to hay nhỏ&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Chu vi vành là 2πr ≈ 6,28 r, nên 6 sợi dài r chưa kín, còn hở một đoạn khoảng 0,28 r. Mỗi sợi chắn 1 rad, cả vòng là 2π rad.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem đoạn kế: quấn 6 sợi vẫn còn hở. Chu vi 2πr ≈ 6,28 r, nên cần hơn 6 sợi một chút, nắp to hay nhỏ đều vậy.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.6,&quot;cau_hoi&quot;:&quot;Nắp nồi bán kính r = 15 cm. Quấn sát vành từ A một sợi chỉ dài 30 cm, điểm cuối là B. Góc AOB khoảng bao nhiêu độ?&quot;,&quot;chon&quot;:[&quot;A. 57°&quot;,&quot;B. 115°&quot;,&quot;C. 30°&quot;,&quot;D. 180°&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;57° là góc khi chỉ dài bằng bán kính. Ở đây chỉ dài 30 cm = 2r nên θ = s/r = 2 rad ≈ 2 × 57,3° ≈ 115°.&quot;,&quot;θ = s/r = 30/15 = 2 rad, mà 1 rad ≈ 57,3° nên góc AOB ≈ 115°.&quot;,&quot;30 là độ dài chỉ (cm), không phải số đo góc. θ = s/r = 2 rad ≈ 115°.&quot;,&quot;180° = π ≈ 3,14 rad, cần chỉ dài khoảng 47 cm. Chỉ 30 cm chỉ cho 2 rad ≈ 115°.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-trondeu-02-20261127.webp&quot;}">
@@ -112,11 +110,7 @@
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>1 rad là gì? Viết công thức góc theo cung và cách đổi độ sang rad. <small>(nói bằng lời của em trước)</small></summary>
-<p>Góc chắn cung dài bằng bán kính; $\theta = s/r$; $180^\circ = \pi\ \text{rad}$.</p>
-</details>
+<p class="tl-chot-h">🎯 1 rad là gì? Viết công thức góc theo cung và cách đổi độ sang rad.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 1·4, 2·1 · đối chiếu 3 dòng</summary>
 <ul>
@@ -129,16 +123,9 @@
 
 <h4 data-tap="2.2-3">2. Tốc độ góc, chu kì, tần số</h4>
 
-<p class="tl-claim">ω là góc mỗi giây, T là thời gian một vòng.</p>
-
 <p><strong>🔑 ω: góc mỗi giây · T: một vòng · f: vòng mỗi giây</strong></p>
 
-<ul>
-<li><strong>Tốc độ góc</strong> $\omega$ (rad/s): bán kính quét góc bao nhiêu mỗi giây. Chuyển động tròn đều thì $\omega$ không đổi.</li>
-<li><strong>Chu kì</strong> $T$ (s): thời gian đi hết <strong>một vòng</strong>.</li>
-<li><strong>Tần số</strong> $f$ (Hz = vòng/s): số vòng đi được trong một giây.</li>
-<li>Một vòng là $2\pi\ \text{rad}$.</li>
-</ul>
+<p>Tròn đều thì $\omega$ không đổi. Một vòng là $2\pi\ \text{rad}$.</p>
 
 <div class="tl-fx">
 <p class="tl-fx-name">Tốc độ góc, chu kì, tần số</p>
@@ -151,8 +138,8 @@
 <li><span class="tl-sym">$\Delta\theta$</span><span>góc quét được (rad)</span></li>
 <li><span class="tl-sym">$\Delta t$</span><span>khoảng thời gian (s)</span></li>
 <li><span class="tl-sym">$n$</span><span>số vòng quay được trong $\Delta t$ (vòng)</span></li>
-<li><span class="tl-sym">$T$</span><span>chu kì (s)</span></li>
-<li><span class="tl-sym">$f$</span><span>tần số (Hz = vòng/s)</span></li>
+<li><span class="tl-sym">$T$</span><span>chu kì: thời gian một vòng (s)</span></li>
+<li><span class="tl-sym">$f$</span><span>tần số: số vòng mỗi giây (Hz)</span></li>
 </ul>
 </div>
 
@@ -161,11 +148,14 @@
 
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l10-trondeu-03">
 <p class="tl-label">🔬 Thí nghiệm đo: chu kì đĩa xoay lò vi sóng</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> đặt cốc nước nhỏ ở giữa đĩa làm tải, dán một mẩu băng dính lên mép đĩa xoay, cách tâm $r = 14{,}0\ \text{cm}$, rồi mới bật lò. Bấm đồng hồ đo thời gian đĩa quay <strong>3 vòng</strong>. Làm 5 lần.</li>
 <li><strong>Quan sát:</strong> bảng dưới (số liệu minh hoạ, chưa phải số đo thật).</li>
 <li><strong>Rút ra:</strong> từ thời gian 3 vòng suy ra $T$, rồi $f$ và $\omega$.</li>
 </ol>
+</details>
 <div class="table-scroll">
 <table class="tl-table">
 <thead>
@@ -193,8 +183,6 @@ __BANG_DO__
 </div>
 
 
-<p>⚠ Mỗi kim có chu kì riêng: xác định đúng $T$ của kim được hỏi rồi mới tính.</p>
-
 <p><strong>Câu 2.</strong> Kim phút của đồng hồ có tốc độ góc bằng:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl76-q2" id="tl76-q2a"><label for="tl76-q2a" class="tl-opt tl-ok">A. $\dfrac{\pi}{1800}\ \text{rad/s}$</label>
@@ -207,11 +195,7 @@ __BANG_DO__
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Định nghĩa tốc độ góc, chu kì, tần số kèm đơn vị. <small>(nói bằng lời của em trước)</small></summary>
-<p>$\omega = \Delta\theta/\Delta t$ (rad/s); $T$: thời gian một vòng (s); $f$: số vòng mỗi giây (Hz).</p>
-</details>
+<p class="tl-chot-h">🎯 Định nghĩa tốc độ góc, chu kì, tần số kèm đơn vị.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·2, 2·3 · đối chiếu 2 dòng</summary>
 <ul>
@@ -223,14 +207,11 @@ __BANG_DO__
 
 <h4 data-tap="2.4">3. Tốc độ và tốc độ góc: $v = \omega r$</h4>
 
-<p class="tl-claim">Cùng ω; điểm xa tâm thì chạy nhanh hơn.</p>
-
 <p><strong>🔑 Cùng ω · Xa tâm hơn thì nhanh hơn</strong></p>
 
 <ul>
 <li>Tốc độ (còn gọi là tốc độ dài) $v = \dfrac{\Delta s}{\Delta t}$ không đổi trong chuyển động tròn đều.</li>
 <li>Cung $\Delta s = \Delta\theta \cdot r$, chia cho $\Delta t$ thì được $v = \omega r$.</li>
-<li>Mọi điểm trên cùng một vật quay có cùng $\omega$, $T$, $f$; điểm xa tâm có $v$ lớn hơn.</li>
 </ul>
 
 <div class="tl-fx">
@@ -239,10 +220,7 @@ __BANG_DO__
 <p>$$v = \dfrac{2\pi r}{T} = 2\pi f r$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$v$</span><span>tốc độ (dài) của điểm (m/s)</span></li>
-<li><span class="tl-sym">$\omega$</span><span>tốc độ góc (rad/s)</span></li>
 <li><span class="tl-sym">$r$</span><span>khoảng cách tới tâm quay (m)</span></li>
-<li><span class="tl-sym">$T$</span><span>chu kì (s)</span></li>
-<li><span class="tl-sym">$f$</span><span>tần số (Hz)</span></li>
 </ul>
 </div>
 
@@ -252,11 +230,7 @@ __BANG_DO__
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Viết các hệ thức nối $\omega$, $T$, $f$, $v$. <small>(nói bằng lời của em trước)</small></summary>
-<p>$\omega = 2\pi/T = 2\pi f$; $f = 1/T$; $v = \omega r = 2\pi r/T = 2\pi f r$.</p>
-</details>
+<p class="tl-chot-h">🎯 Viết các hệ thức nối $\omega$, $T$, $f$, $v$.</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 2·4 · đối chiếu 2 dòng</summary>
 <ul>
@@ -267,8 +241,6 @@ __BANG_DO__
 </div>
 
 <h4 data-tap="3.1">4. Vectơ vận tốc: luôn tiếp tuyến</h4>
-
-<p class="tl-claim">Vận tốc luôn tiếp tuyến, hướng đổi, độ lớn không đổi.</p>
 
 <p><strong>🔑 Phương tiếp tuyến · Độ lớn không đổi · Hướng luôn đổi</strong></p>
 
@@ -302,8 +274,6 @@ __BANG_DO__
 </div>
 
 
-<p>⚠ Tìm chiều vận tốc: hình dung mặt đồng hồ trên bánh, lần theo chiều quay từ điểm đang xét.</p>
-
 <p><strong>Câu 3.</strong> Nhìn từ bên cạnh, bánh xe đạp quay ngược chiều kim đồng hồ. Giọt nước văng ra từ <strong>điểm thấp nhất</strong> của vành bánh, <strong>ngay lúc rời bánh</strong>, bay theo hướng nào? (Bỏ qua trọng lực: chỉ xét hướng vận tốc lúc vừa rời.)</p>
 <div class="tl-quiz">
 <input type="radio" name="tl76-q3" id="tl76-q3a"><label for="tl76-q3a" class="tl-opt tl-no">A. Thẳng xuống, ra xa tâm bánh</label>
@@ -316,11 +286,7 @@ __BANG_DO__
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Vectơ vận tốc trong chuyển động tròn đều có phương, chiều, độ lớn thế nào? <small>(nói bằng lời của em trước)</small></summary>
-<p>Tiếp tuyến · theo chiều chuyển động · độ lớn $v$ không đổi · hướng luôn đổi.</p>
-</details>
+<p class="tl-chot-h">🎯 Vectơ vận tốc trong chuyển động tròn đều có phương, chiều, độ lớn thế nào?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
 <ul>
@@ -337,32 +303,19 @@ __BANG_DO__
 
 <p><strong>🔑 Tốc độ: một con số · Vận tốc: có hướng</strong></p>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Tốc độ $v$</th><th>Vectơ vận tốc $\vec v$</th></tr>
-</thead>
-<tbody>
-<tr><td>Chỉ có độ lớn</td><td>Có độ lớn và hướng</td></tr>
-<tr><td>Tròn đều: <strong>không đổi</strong></td><td>Tròn đều: <strong>đổi hướng liên tục</strong></td></tr>
-<tr><td>Đồng hồ tốc độ xe đọc được</td><td>Phải vẽ mũi tên tiếp tuyến</td></tr>
-</tbody>
-</table>
-</div>
+<p>Chỉ đổi hướng thì vận tốc có đổi không? Nếu đổi, vật có gia tốc. Gia tốc đó hướng về đâu, lớn bao nhiêu — Bài 32 sẽ trả lời.</p>
 
-<p>Vận tốc đổi (dù chỉ đổi hướng) thì vật có gia tốc. Gia tốc đó hướng về đâu, lớn bao nhiêu — Bài 32 sẽ trả lời.</p>
-
-<p><strong>Câu 4.</strong> Ô tô chạy vòng xuyến với tốc độ không đổi $10\ \text{m/s}$. Sau một phần tư vòng, độ lớn của <strong>độ biến thiên vận tốc</strong> $\Delta\vec v = \vec v_2 - \vec v_1$ là:</p>
+<p><strong>Câu 4.</strong> Ô tô chạy vòng xuyến với tốc độ không đổi $10\ \text{m/s}$. Sau một phần tư vòng, so với lúc đầu:</p>
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl76-q4-chac" value="chac"> Chắc</label>
 <label><input type="radio" name="tl76-q4-chac" value="khong"> Không chắc</label></p>
 <div class="tl-quiz">
-<input type="radio" name="tl76-q4" id="tl76-q4a"><label for="tl76-q4a" class="tl-opt tl-no">A. $0$</label>
-<input type="radio" name="tl76-q4" id="tl76-q4b"><label for="tl76-q4b" class="tl-opt tl-ok">B. $14{,}1\ \text{m/s}$</label>
-<input type="radio" name="tl76-q4" id="tl76-q4c"><label for="tl76-q4c" class="tl-opt tl-no">C. $20\ \text{m/s}$</label>
-<input type="radio" name="tl76-q4" id="tl76-q4d"><label for="tl76-q4d" class="tl-opt tl-no">D. $10\ \text{m/s}$</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Sau một phần tư vòng, bán kính quay $90^\circ$ nên tiếp tuyến cũng quay $90^\circ$: $\vec v_2$ vuông góc với $\vec v_1$, cùng độ lớn $10\ \text{m/s}$. Viết $\vec v_2 - \vec v_1 = \vec v_2 + (-\vec v_1)$, mà $-\vec v_1$ vẫn vuông góc với $\vec v_2$, nên $|\Delta\vec v| = \sqrt{10^2 + 10^2} \approx 14{,}1\ \text{m/s}$.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ra $0$ là trừ hai <em>tốc độ</em> $10 - 10$ — đúng cái bẫy này. Ra $20\ \text{m/s}$ là cộng thẳng $10 + 10$, chỉ đúng khi $\vec v_2$ ngược $\vec v_1$ (nửa vòng). Ra $10\ \text{m/s}$ là tưởng độ biến thiên vận tốc bằng chính độ lớn vận tốc. Nối đuôi $-\vec v_1$ vào $\vec v_2$: hai cạnh góc vuông dài $10$, $\Delta\vec v$ là cạnh huyền. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<input type="radio" name="tl76-q4" id="tl76-q4a"><label for="tl76-q4a" class="tl-opt tl-no">A. Vận tốc không đổi, vì tốc độ vẫn $10\ \text{m/s}$</label>
+<input type="radio" name="tl76-q4" id="tl76-q4b"><label for="tl76-q4b" class="tl-opt tl-ok">B. Vận tốc đổi, vì hướng đã quay $90^\circ$</label>
+<input type="radio" name="tl76-q4" id="tl76-q4c"><label for="tl76-q4c" class="tl-opt tl-no">C. Vận tốc đổi, vì tốc độ giảm khi xe đổi hướng</label>
+<input type="radio" name="tl76-q4" id="tl76-q4d"><label for="tl76-q4d" class="tl-opt tl-no">D. Vận tốc đổi hướng $45^\circ$, vì mới đi được một phần tư vòng</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Vận tốc luôn tiếp tuyến với quỹ đạo, vuông góc bán kính. Sau một phần tư vòng, bán kính quay $90^\circ$ nên tiếp tuyến cũng quay $90^\circ$. Độ lớn vẫn $10\ \text{m/s}$ nhưng hướng khác hẳn, nên <em>vectơ</em> vận tốc đã đổi.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A coi vận tốc chỉ là con số tốc độ — đúng cái bẫy này, bỏ quên hướng. C nhầm đổi hướng với chậm lại: tốc độ không đổi theo đề. D lấy nhầm góc: một phần tư vòng ứng với $\dfrac{360^\circ}{4} = 90^\circ$, tiếp tuyến quay đúng bằng góc đó. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
@@ -381,18 +334,6 @@ __BANG_DO__
 
 <p><strong>🔑 Chung ω, T, f · Riêng v theo r</strong></p>
 
-<div class="table-scroll">
-<table class="tl-table">
-<thead>
-<tr><th>Mọi điểm trên vật quay</th><th>Khác nhau theo từng điểm</th></tr>
-</thead>
-<tbody>
-<tr><td>Tốc độ góc $\omega$</td><td>Tốc độ $v = \omega r$</td></tr>
-<tr><td>Chu kì $T$, tần số $f$</td><td>Quãng đường một vòng $2\pi r$</td></tr>
-</tbody>
-</table>
-</div>
-
 <p>Ví dụ: kim giây dài 2 cm hay 20 cm đều quay một vòng hết 60 s, nhưng đầu kim dài chạy nhanh gấp 10 lần.</p>
 </div>
 
@@ -401,12 +342,7 @@ __BANG_DO__
 
 <p><strong>🔑 Chia 60 · Nhân 2π</strong></p>
 
-<ul>
-<li>Máy móc ghi tốc độ quay bằng <strong>vòng/phút</strong> (rpm): chia 60 được vòng/s, tức là $f$.</li>
-<li>Mỗi vòng là $2\pi\ \text{rad}$: $\omega = 2\pi f$.</li>
-<li>Gộp lại: $\omega = \dfrac{2\pi n}{60}$ với $n$ là số vòng trong <strong>1 phút</strong> (khác số vòng đếm trong $\Delta t$ bất kì ở mục 2).</li>
-<li>Ví dụ: quạt $900$ vòng/phút → $f = 15\ \text{Hz}$ → $\omega = 30\pi \approx 94{,}2\ \text{rad/s}$.</li>
-</ul>
+<p>Máy ghi tốc độ quay bằng <strong>vòng/phút</strong> (rpm): $\omega = \dfrac{2\pi n}{60}$, $n$ là số vòng trong <strong>1 phút</strong> (khác $n$ ở mục 2).</p>
 
 <p><strong>Câu 6.</strong> Lồng vắt của một máy giặt quay $1500$ vòng/phút. Tốc độ góc của lồng là:</p>
 <p class="tl-conf">Em chắc bao nhiêu?
@@ -424,11 +360,7 @@ __BANG_DO__
 
 <div class="tl-box tl-keep tl-chot">
 <p class="tl-label">Chốt mục</p>
-<p class="tl-chot-h">🎯 Cần nắm</p>
-<details class="tl-details tl-more">
-<summary>Đổi $n$ vòng/phút sang rad/s thế nào? <small>(nói bằng lời của em trước)</small></summary>
-<p>Chia 60 ra $f$; nhân $2\pi$ ra $\omega$; $\omega = 2\pi n/60$.</p>
-</details>
+<p class="tl-chot-h">🎯 Đổi $n$ vòng/phút sang rad/s thế nào?</p>
 <details class="tl-details tl-more tl-chot-ghi">
 <summary>✍️ Tập ô 3·2 · đối chiếu 3 dòng</summary>
 <ul>
@@ -444,7 +376,7 @@ __BANG_DO__
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài (tự đọc to, rồi bấm xem)</p>
 <details class="tl-details tl-more">
-<summary>1. Chuyển động tròn đều là gì? Vị trí của vật cho bằng gì? <small>(nói bằng lời của em trước)</small></summary>
+<summary>1. Chuyển động tròn đều là gì? Vị trí của vật cho bằng gì?</summary>
 <p>Quỹ đạo tròn · tốc độ không đổi. Vị trí: cung $s$ hoặc độ dịch chuyển góc $\theta$.</p>
 </details>
 </div>
@@ -498,8 +430,6 @@ __BANG_DO__
 </details>
 <p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu: <a href="#muc=bai-tap-mau&amp;dang=3">Dạng 3</a> (câu a, b) · <a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu c).</p>
 </div>
-
-<p>⚠ Khi đề yêu cầu giữ nguyên tốc độ $v$: viết $v = \omega r$ ra trước, đừng đoán $n$ tăng hay giảm theo cảm giác.</p>
 
 <p><strong>Câu 7.</strong> Một chiếc xe đạp bánh nhỏ có bánh xe đường kính $30\ \text{cm}$ (bằng nửa bánh ở bài mẫu). Muốn điểm trên vành có đúng tốc độ như bài mẫu, bánh xe phải quay:</p>
 <div class="tl-quiz">

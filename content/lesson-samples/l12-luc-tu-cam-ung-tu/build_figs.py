@@ -88,7 +88,7 @@ b += f'<circle cx="190" cy="130" r="16" fill="#ffffff" stroke="none"/>'
 b += vao(190, 130, 14, RED)                                                     # lực từ F (vào trong)
 b += text(210, 122, "F", "#b91c1c", 15, "start", "700")
 fig1 = wrap("0 0 420 230", "Đoạn dây mang dòng điện đặt giữa hai cực nam châm chữ U, đường sức từ hướng xuống, lực từ hướng vuông góc vào trong mặt phẳng hình vẽ",
-            b, "Hình 1. Dây trong khe nam châm: B hướng xuống, F hướng vào mặt phẳng hình vẽ (⊗).")
+            b, "Hình 1. Dây trong khe nam châm: B hướng xuống, F hướng vào (⊗).")
 
 # ------------------------------------------------- Hình 2: quy tắc bàn tay trái
 # Lòng bàn tay hướng về người xem, bốn ngón sang phải, ngón cái thẳng lên (vuông góc 90°).
@@ -168,24 +168,24 @@ fig3 = wrap("0 0 440 312", "Nam châm chữ U đặt trên cân, cực N bên tr
 # Chèn trực tiếp Hình 22.37, 22.38, 22.39 (CC BY-NC-SA 4.0), không vẽ lại.
 def raster(file, alt, cap, w, h, hinh):
     return (f'<figure class="fig" data-tl="1"><img src="{P}{file}" alt="{alt}" loading="lazy" width="{w}" height="{h}">'
-            f'<figcaption>{cap}<br><small>Hình: OpenStax, College Physics 2e, Hình {hinh} — CC BY‑NC‑SA 4.0 — '
-            f'openstax.org/books/college-physics-2e</small></figcaption></figure>')
+            f'<figcaption>{cap}' + (f'<br><small>Hình 4a–4c: OpenStax, College Physics 2e, Hình {hinh} — CC BY‑NC‑SA 4.0 — '
+            f'openstax.org/books/college-physics-2e</small>' if hinh else '') + '</figcaption></figure>')
 
 
 P = "/assets/openstax/l12-luc-tu-cam-ung-tu/"
 fig4a = raster("hinh-day-thang-duong-suc-tron.webp",
                "Dây thẳng đứng mang dòng điện I hướng lên; các đường sức từ là những đường tròn đồng tâm quanh dây, nằm trong mặt phẳng ngang, mũi tên ngược chiều kim đồng hồ nhìn từ trên xuống; các kim la bàn xếp dọc theo đường tròn",
-               "Hình 4a. Dây thẳng: đường sức tròn.",
-               624, 440, "22.37a")
+               "Hình 4a. Dây thẳng.",
+               624, 440, None)
 fig4b = raster("hinh-vong-day-duong-suc.webp",
                "Vòng dây tròn nhìn nghiêng mang dòng điện I; đường sức từ đi lên qua lòng vòng dây, vòng ra ngoài rồi quay xuống, giống đường sức của nam châm thẳng",
-               "Hình 4b. Vòng dây: đường sức xuyên qua vòng.",
-               360, 525, "22.38b")
+               "Hình 4b. Vòng dây.",
+               360, 525, None)
 fig4c = raster("hinh-ong-day-duong-suc.webp",
                "Mặt cắt ống dây dài: dòng điện đi vào trang ở hàng vòng trên (dấu X) và đi ra khỏi trang ở hàng vòng dưới (dấu chấm); trong lòng ống các đường sức xanh song song, cách đều, đi từ cực S sang cực N; bên ngoài khép kín như nam châm thẳng",
                "Hình 4c. Ống dây: trong lòng ống đường sức song song, cách đều.<br>"
                "I<sub>in</sub> = dòng vào trang (⊗).<br>I<sub>out</sub> = dòng ra (⊙).",
-               425, 440, "22.39b")
+               425, 440, "22.37a, 22.38b, 22.39b")
 
 # ------------------------------------------------- thay vào theory.html
 src = open("theory.src.html", encoding="utf8").read()
@@ -215,7 +215,7 @@ b += text(186, 196, "f", RED, 16, "end", "700")
 b += '<circle cx="200" cy="250" r="12" fill="rgba(148,163,184,.25)" stroke="currentColor" stroke-width="2.2"/>'
 b += text(200, 256, "+", "currentColor", 17, "middle", "800")
 fig5 = wrap("0 0 400 300", "Hạt mang điện dương bay trong từ trường đều hướng vào trong mặt phẳng hình vẽ: vận tốc tiếp tuyến với quỹ đạo, lực từ hướng vào tâm, hạt chuyển động tròn ngược chiều kim đồng hồ",
-            b, "Hình 5. Hạt dương trong từ trường đều hướng vào trong (×): lực từ f luôn hướng vào tâm, vận tốc v tiếp tuyến, hạt quay tròn đều. Electron sẽ quay theo chiều ngược lại.")
+            b, "Hình 5. Hạt dương trong từ trường hướng vào (×): f hướng vào tâm, v tiếp tuyến.")
 
 for n, f in (("1", fig1), ("2", fig2), ("3", fig3), ("4A", fig4a), ("4B", fig4b), ("4C", fig4c), ("5", fig5)):
     assert f"<!--FIG{n}-->" in src, f"thiếu mốc FIG{n}"

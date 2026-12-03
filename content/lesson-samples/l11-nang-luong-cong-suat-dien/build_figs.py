@@ -261,7 +261,7 @@ assert 73 > 61 and (2 * 13) > (2 * 7) and c2.labels and True
 c2.check()
 fig2 = fig("0 0 440 210",
            "Sơ đồ dòng năng lượng: công suất nguồn EI tách thành phần có ích UI tới mạch ngoài và phần hao phí I bình phương r toả nhiệt trong nguồn",
-           c2.body, "Hình 2. Nguồn phát $\\mathcal{E}I$: mạch ngoài nhận $UI$, nguồn nóng $I^2r$.")
+           c2.body, "Hình 2. Dòng năng lượng trong mạch kín.")
 
 # =====================================================================================
 # Hình 3: H(R) = R/(R + r), r = 1 Ω
@@ -354,12 +354,12 @@ c4.t(R_ + 14, 104, f"{V('R')} = 5,0 Ω", "currentColor", 14, "start", "600")
 # chiều dòng điện: ra từ cực + (trên) -> sang phải trên cạnh trên, sang trái trên cạnh dưới
 c4.add(arrow(PFX + "f4", "r", 190, T, 270, T, 3))
 c4.add(arrow(PFX + "f4", "r", 270, B, 190, B, 3))
-c4.t(230, 24, f"{V('I')} = 2,0 A", RED, 15, "middle", "700")
+c4.t(230, 24, f"{V('I')} = ?", RED, 15, "middle", "700")
 # U hai đầu R: mũi tên hai đầu bên trái điện trở
 UX = R_ - 19
 c4.add(f'<line x1="{UX}" y1="75" x2="{UX}" y2="125" stroke="{BLUE}" stroke-width="1.8"/>'
        + chevron(UX, 75, 0, -1, BLUE, 1.8, 8) + chevron(UX, 125, 0, 1, BLUE, 1.8, 8))
-c4.t(UX - 7, 105, f"{V('U')} = 10 V", BLUE, 14, "end", "700")
+c4.t(UX - 7, 105, f"{V('U')} = ?", BLUE, 14, "end", "700")
 c4.t(L + 12, 66, f"mạch kín: {V('I')} = {EMF}/({V('R')} + {V('r')})", "currentColor", 14, "start", "400")
 c4.obstacle_seg("day-tren", L, T, R_, T, 1.5)
 c4.obstacle_seg("day-duoi", L, B, R_, B, 1.5)
@@ -380,7 +380,7 @@ rlab = [l for l in c4.labels if l[0].startswith("R = 5")][0]
 assert rlab[3] <= 440, rlab
 c4.check()
 fig4 = fig("0 0 440 200",
-           "Sơ đồ mạch kín một vòng gồm nguồn 12 vôn điện trở trong 1 ôm và điện trở ngoài 5 ôm, dòng điện 2 ampe đi ra từ cực dương, hiệu điện thế hai đầu R là 10 vôn",
+           "Sơ đồ mạch kín một vòng gồm nguồn 12 vôn điện trở trong 1 ôm và điện trở ngoài 5 ôm, dòng điện I đi ra từ cực dương, hiệu điện thế U hai đầu R chưa biết",
            c4.body, "Hình 4. Mạch kín: nguồn $\\mathcal{E}=12$ V, $r=1{,}0\\,\\Omega$ nuôi $R=5{,}0\\,\\Omega$.")
 
 # =====================================================================================

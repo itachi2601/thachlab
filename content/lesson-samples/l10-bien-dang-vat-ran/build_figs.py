@@ -226,8 +226,7 @@ for title, y, end, kind in (("Lò xo dãn: lực đàn hồi kéo vào", 28, 240
         b += text(end + 80, yc + 36, sub(it("F"), "đh"), BLUE, 19)
 fig3 = wrap(f"0 0 {VB[3][0]} {VB[3][1]}",
             "Lò xo gắn tường. Khi bị kéo dãn, lực đàn hồi lên tay hướng về phía tường; khi bị nén, lực đàn hồi lên tay hướng ra xa tường",
-            b, "Hình 3. Vạch đứt là vị trí đầu lò xo khi chưa biến dạng.<br>Lực đàn hồi (xanh) đặt lên vật ở đầu lò xo.<br>"
-               "Lực đàn hồi luôn ngược chiều biến dạng.<br>Dãn thì kéo vào, nén thì đẩy ra.")
+            b, "Hình 3. Vạch đứt là vị trí đầu lò xo khi chưa biến dạng.<br>Lực đàn hồi (xanh) đặt lên vật ở đầu lò xo.")
 
 # ---------------- Hình 4: đồ thị F theo Δl, số liệu đo + giới hạn đàn hồi ----------------
 CUR["fig"] = 4

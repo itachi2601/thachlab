@@ -58,7 +58,7 @@ b += poly([(x, SEAT - 3 - AMP * r_of(x) - TORSO - 2 * HR - 12) for x in range(16
 b += text(XC, SEAT - 3 - AMP - TORSO - 2 * HR - 22, "trạng thái đứng lên", RED, 14, "middle", "700")
 b += arrow("f1", "g", 30, 216, 290, 216, 2.8) + text(300, 221, "chiều làn sóng", GRN, 14, "start", "700")
 fig1 = wrap("0 0 440 232", "Khán đài: làn sóng người chạy sang phải, mỗi người chỉ đứng lên rồi ngồi xuống tại ghế của mình",
-            b, "Hình 1. Làn sóng người.<br>Đường đỏ: “trạng thái đứng lên” đang chạy qua.<br>Không ai rời ghế.")
+            b, "Hình 1. Làn sóng người.<br>Đường đỏ: “trạng thái đứng lên” đang chạy qua.")
 
 # ---------------- Hình 2: ảnh OpenStax College Physics 2e, Hình 16.28 (28/10/2026) — thay SVG tự vẽ
 fig2 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l11-mo-ta-song/hinh-hai-au-nhap-nho.webp" '

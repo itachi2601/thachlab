@@ -183,7 +183,7 @@ b += lab(3, 12, 28, "nửa trên: v &lt; 0", "currentColor", "start", "600", w=0
 b += lab(3, 12, 286, "nửa dưới: v &gt; 0", "currentColor", "start", "600", w=0.56 * FS * 15)
 check(3, W3, H3)
 fig3 = wrap(f"0 0 {W3} {H3}", "Vòng tròn pha bán kính A: từ O tới A/2 điểm M quét 30 độ, mất T/12; từ A/2 ra biên quét 60 độ, mất T/6",
-            b, "Hình 3. M quay ngược chiều kim đồng hồ, góc $2\\pi$ ứng với $T$.<br>Từ O tới $A/2$: quét $30^\\circ$, mất $T/12$.<br>Từ $A/2$ ra biên: quét $60^\\circ$, mất $T/6$.")
+            b, "Hình 3. M quay ngược chiều kim đồng hồ, góc $2\\pi$ ứng với $T$.<br>Từ O tới $A/2$: quét $30^\\circ$ (vì $\\cos60^\\circ=\\tfrac12$), mất $T/12$.<br>Từ $A/2$ ra biên: quét $60^\\circ$, mất $T/6$.")
 
 # =========================== Hình 4 (trong lời giải): pha −π/3 → π/2
 W4, H4 = 420, 284

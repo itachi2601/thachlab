@@ -41,7 +41,7 @@ b += f'<circle cx="266" cy="200" r="19" fill="rgba(248,113,113,.35)" stroke="{RE
 b += f'<circle cx="266" cy="200" r="12" fill="{RED}"/>'
 b += line(240, 96, 292, 96, "currentColor", 2.2)                                         # vạch mức đang đọc
 for y, col, so, ten in ((44, GRN, "38,5 °C", "thang Celsius"),
-                        (104, BLUE, "≈ 311,5 K", "thang Kelvin"),
+                        (104, BLUE, "? K", "thang Kelvin"),
                         (164, RED, "101,3 °F", "thang Fahrenheit")):
     b += rect(14, y, 170, 50, "rgba(148,163,184,.10)", col, 1.8, 8)
     b += text(26, y + 23, so, col, 18, "start", "700")
@@ -50,7 +50,7 @@ for y, col, so, ten in ((44, GRN, "38,5 °C", "thang Celsius"),
 b += text(300, 92, "cùng một", "currentColor", 14, "start", "600")
 b += text(300, 110, "mức nhiệt độ", "currentColor", 14, "start", "600")
 fig1 = wrap("0 0 420 232", "Một nhiệt kế với ba nhãn nhiệt độ theo ba thang đo cho cùng một mức nhiệt độ",
-            b, "Hình 1. Ba thang đo, một nhiệt độ: 38,5 °C = 101,3 °F ≈ 311,5 K (cộng 273, làm tròn) — chỉ khác cách chia thang.")
+            b, "Hình 1. Ba thang đo, một nhiệt độ: 38,5 °C = 101,3 °F = ? K — chỉ khác cách chia thang.")
 
 # ------------------------------------------------------- Hình 2, 3, 4: ảnh OpenStax (đợt 2, 27/10/2026)
 SRC = "<small>OpenStax College Physics 2e, Hình {n} — CC BY‑NC‑SA 4.0</small>"

@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -182,6 +184,10 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-quiz > input:checked + .tl-opt.tl-no { border-color: #f87171; background: rgba(248,113,113,.16); }
 .exam-content .tl-fb { display: none; padding: 10px 14px; border-radius: 10px; }
 .exam-content .tl-fb p { margin: 0; text-align: left; }
+.exam-content .tl-fb p + p, .exam-content .tl-fb ul + p, .exam-content .tl-fb p + ul { margin-top: 6px; }
+.exam-content .tl-fb ul.tl-fb-list { margin: 6px 0 0; padding-left: 1.3em; list-style: disc; text-align: left; }
+.exam-content .tl-fb ul.tl-fb-list > li { margin: 0 0 4px; padding-left: 2px; }
+.exam-content .tl-fb ul.tl-fb-list > li::marker { color: currentColor; }
 .exam-content .tl-fb--ok { background: rgba(52,211,153,.14); }
 .exam-content .tl-fb--no { background: rgba(248,113,113,.12); }
 .exam-content .tl-quiz:has(input:checked + .tl-ok) > .tl-fb--ok { display: block; }
@@ -207,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -279,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -288,6 +309,41 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 html[data-theme="light"] .exam-content .tl-box--video .tl-label { color: #6d28d9; }
 .exam-content .tl-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 10px; border-radius: 8px; overflow: hidden; background: #000; }
 .exam-content .tl-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* Clip thí nghiệm tự dựng 9:16 (chen-video-thi-nghiem.mts): khung DỌC thay vì ép vào 16:9 (hết hai dải đen),
+   tên thí nghiệm là tiêu đề, nhãn "Video thí nghiệm" chỉ là dòng phụ. Màn hẹp: xếp chồng, video rộng tối đa 340px
+   (cao ~600px, vừa một màn điện thoại — D1). Màn ≥640px: video cột trái, chữ cột phải (B1, N1). */
+.exam-content .tl-box--video:has(> .tl-video--doc) { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; column-gap: 20px; }
+.exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin: 0 0 2px; font-size: 12.5px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.exam-content .tl-video-ten { margin: 0 0 12px; font-size: 1.12em; font-weight: 700; line-height: 1.35; color: #f1f5f9; }
+.exam-content .tl-video--doc { aspect-ratio: 9 / 16; width: 100%; max-width: 340px; justify-self: center; margin: 0; border-radius: 12px; box-shadow: 0 6px 20px rgba(2,6,23,.28); }
+.exam-content .tl-video--doc video { display: block; object-fit: contain; }
+.exam-content .tl-video-goi-y { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid rgba(167,139,250,.6); border-radius: 0 6px 6px 0; background: rgba(167,139,250,.1); font-size: .94em; line-height: 1.5; }
+html[data-theme="light"] .exam-content .tl-video-ten { color: #1e1b4b; }
+html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3aed; background: rgba(124,58,237,.07); }
+/* Khung video tương tác (components/lessons/VideoThiNghiemKhung.tsx, gắn bằng KhungPortals): mount xong mới ẩn hộp
+   tĩnh (label, <video>, "Nhìn vào") và bỏ viền/nền hộp để khung tự có thẻ riêng. Chunk lỗi thì hộp tĩnh còn nguyên. */
+.exam-content .tl-box--khung.tl-khung-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-box--khung.tl-khung-on > :not(.tl-khung-host) { display: none; }
+.exam-content .tl-khung-host ol { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-khung-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-khung-host li::marker { content: none; }
+.exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
+.exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
+@media (min-width: 640px) {
+  .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > :not(.tl-video--doc) { grid-column: 2; }
+  .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-label { margin-top: 4px; }
+  .exam-content .tl-video-goi-y { margin-top: 4px; }
+}
 /* Ảnh bìa + nút phát: chỉ nhúng player YouTube khi học sinh bấm (ContentHtml.tsx) —
    trang bài không cõng ~1 MB JS player cho mỗi video mà em không xem. */
 .exam-content .tl-video--facade .tl-video-play { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #000; cursor: pointer; }
@@ -474,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -487,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -770,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -790,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -812,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1109,6 +1226,532 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
+
+/* ============================================================================================
+   KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
+   Rail trái luôn là "mình đang ở đâu" (B5): trang chương = danh sách chương, trang bài = mục lục bài.
+   Đầu trang cùng mẫu: đường dẫn + công cụ một hàng, H1 cùng cỡ (C3), một dòng meta. Một điểm nổi mỗi trang (B2).
+   4 cỡ: ≥1024 (máy tính, iPad ngang) 2 cột · 640–1023 (iPad dọc) 1 cột + thanh đáy + ngăn kéo trái · <640 điện thoại.
+   ============================================================================================ */
+
+/* ---- Đầu trang bài: một lưới cho mọi cỡ ---- */
+.lesson-page .lesson-head {
+  position: relative; display: grid; align-items: center; column-gap: 8px; row-gap: 2px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto auto;
+  grid-template-areas: "back crumb present aa drawer" "title title title title title" "meta meta meta meta meta";
+}
+.lesson-page .lesson-head-text { display: contents; }
+.lesson-page .lesson-head-back { grid-area: back; }
+.lesson-page .lesson-head .lesson-breadcrumb { grid-area: crumb; min-width: 0; align-self: center; }
+.lesson-page .lesson-head h1 { grid-area: title; margin-top: 4px; }
+.lesson-page .lesson-head .lesson-meta { grid-area: meta; }
+.lesson-page .lesson-head .lesson-tool-toggle { grid-area: aa; display: inline-flex; width: 44px; height: 44px; }
+.lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
+.lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+.lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
+/* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
+.lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
+.lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
+.lesson-page .lesson-head .lesson-tools .lesson-tool { justify-content: flex-start; min-height: 44px; }
+.lesson-page .lesson-head .lesson-fonttools button { min-height: 44px; }
+
+/* ---- Bài trước / Bài sau ở cuối bài ---- */
+.lesson-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 28px 0 8px; }
+.lesson-pager-link { display: grid; gap: 2px; min-height: 56px; align-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 16px; color: var(--color-ink); font-size: 15px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-pager-link small { color: var(--color-muted); font-size: 13px; font-weight: 500; }
+.lesson-pager-link:hover { border-color: var(--lesson-accent-line); }
+.lesson-pager-link--next { grid-column: 2; border-color: var(--lesson-accent-line); text-align: right; color: var(--lesson-accent-text); }
+
+/* ---- Rail trái trang bài ---- */
+.lesson-rail-back { display: flex; min-height: 44px; align-items: center; gap: 6px; color: var(--color-muted); font-size: 14px; font-weight: 600; line-height: 1.35; text-decoration: none; }
+.lesson-rail-back:hover { color: var(--lesson-accent-text); }
+.lesson-nav--rail { display: grid; gap: 12px; align-content: start; }
+.lesson-nav--rail .lesson-toc ol { max-height: none; }
+.lesson-nav--rail .lesson-toc a { min-height: 40px; align-content: center; padding: 8px 10px; border-radius: 0 8px 8px 0; font-size: 14px; }
+
+/* Cột chữ ≤ ~62 ký tự (C2): giới hạn đoạn văn, không giới hạn hình/bảng. */
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 36em; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail { grid-template-columns: 248px minmax(0, 1fr); gap: 40px; max-width: 1200px; }
+  .lesson-layout--rail .lesson-nav--rail { position: sticky; top: 92px; max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; padding-bottom: 72px; }
+  .lesson-layout--rail .lesson-main { max-width: 760px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 760px; max-width: 760px; }
+  .lesson-page .lesson-head { margin: 0 0 16px; }
+  .lesson-page .lesson-head-back { display: none; }
+  .lesson-page .lesson-head h1, .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 32px; line-height: 1.2; }
+}
+/* iPad ngang (1024–1279): rail hẹp lại, nút Trình chiếu chỉ còn icon. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-layout--rail { grid-template-columns: 220px minmax(0, 1fr); gap: 28px; padding-inline: 24px; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+
+/* ---- < 1024 (iPad dọc + điện thoại): thanh bài thay thanh site, thanh đáy + ngăn kéo ---- */
+@media (max-width: 1023px) {
+  body:has(.lesson-page) header[data-site-navbar] { display: none; }
+  /* Chỉ khi bài đã dựng (.lesson-page có mặt) — lúc tải/lỗi navbar vẫn hiện nên phải giữ khoảng đệm. */
+  body:has(.lesson-page) main.lesson-page-main { padding-top: 0 !important; }
+  .lesson-layout--rail .lesson-nav--rail { display: none; }
+  .lesson-page .lesson-tabs { top: 0; }
+  .lesson-page .lesson-review-banner { top: 56px; }
+  .lesson-page .lesson-head { padding-top: 8px; }
+  .lesson-page .lesson-head .lesson-tools { top: 56px; }
+  .lesson-page .lesson-head-back { display: inline-flex; width: 44px; height: 44px; }
+  /* Tên chương nhỏ ở hàng đầu thay cho cả đường dẫn (biết mình ở chương nào, không lặp tên bài — N4). */
+  .lesson-page .lesson-breadcrumb { display: flex; flex-wrap: nowrap; overflow: hidden; }
+  .lesson-page .lesson-crumb-class { display: none !important; }
+  .lesson-page .lesson-crumb-chapter { display: block !important; overflow: hidden; color: var(--color-muted); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-pager { display: none; }
+  .lesson-present-btn { width: 44px; justify-content: center; padding: 0; }
+  .lesson-present-btn .lesson-tool-text { display: none; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trước đây Bài trước/Bài sau treo ở đầu trang tablet; giờ là thanh đáy giống điện thoại, rộng tối đa 560px (D3/B6). */
+  .lesson-page .lesson-head h1 { font-size: 26px; }
+  .lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-tabs ol { justify-content: center; }
+  body:has(.lesson-page) { padding-bottom: calc(var(--lesson-bottombar-h, 72px) + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottombar { position: fixed; inset: auto 0 0; z-index: 45; display: grid; grid-template-columns: 48px repeat(3, minmax(0, 1fr)); align-items: center; gap: 10px; border-top: 1px solid var(--lesson-line); background: var(--color-panel); padding: 10px max(16px, calc((100vw - 600px) / 2)) calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .lesson-page .lesson-bottom-link, .lesson-page .lesson-bottom-done { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .lesson-page .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+  .lesson-page .lesson-bottom-done { border-color: var(--lesson-accent-line); background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-page .lesson-bottom-done.is-done { color: var(--color-ok, #047857); }
+  .lesson-page .lesson-checkbox { width: 17px; height: 17px; border: 2px solid currentColor; border-radius: 5px; }
+  .lesson-page .lesson-bottom-step { display: none; }
+  .lesson-page.is-drawer-open .lesson-bottombar { display: none; }
+  /* Đề kiểm tra: Bài trước/Bài sau đã ở thanh đáy — bỏ hàng lặp ở đầu trang (D3). */
+  .lesson-layout--exam .lesson-nav--compact { display: none; }
+  /* Ngăn kéo mục lục trượt từ cạnh TRÁI — đúng cạnh của rail trên máy tính (B5/B7). */
+  .lesson-page .lesson-drawer { display: block; position: fixed; inset: 0; z-index: 60; }
+  .lesson-page .lesson-drawer-scrim { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(2, 6, 15, .45); cursor: pointer; }
+  .lesson-page .lesson-drawer-sheet { position: absolute; inset: 0 auto 0 0; display: flex; width: min(380px, 86vw); flex-direction: column; border-right: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--lesson-line); padding: 14px 16px 12px; }
+  .lesson-page .lesson-drawer-title { margin: 0; color: var(--color-ink); font-size: 16px; font-weight: 700; }
+  .lesson-page .lesson-drawer-head small { display: block; margin-top: 3px; color: var(--color-muted); font-size: 13px; }
+  .lesson-page .lesson-drawer-head button { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 12px; background: none; color: var(--color-ink); cursor: pointer; }
+  .lesson-page .lesson-drawer-body { overflow-y: auto; overscroll-behavior: contain; padding: 14px 16px 24px; }
+  .lesson-page .lesson-bottom-link.is-empty { opacity: .35; }
+  body:has(.lesson-bottombar) .bug-fab { bottom: calc(var(--lesson-bottombar-h, 72px) + 12px); z-index: 46; }
+  .lesson-page .lesson-drawer-body .lesson-toc ol { max-height: none; }
+  .lesson-page .lesson-drawer-body .lesson-toc a { min-height: 44px; align-content: center; font-size: 15px; }
+}
+@media (max-width: 639px) {
+  .lesson-page .lesson-head h1 { font-size: 22px; }
+}
+
+/* Cây chương, ô tìm, thẻ tiến độ trong ngăn kéo: dùng chung điện thoại + iPad dọc (ngăn kéo có ở mọi cỡ < 1024px từ 26/10/2026). */
+@media (max-width: 1023px) {
+  /* Hộp trong ngăn kéo (mục lục bài, mức nắm vững, cây khoá) cách nhau đều 14px. */
+  .lesson-page .lesson-drawer-body { display: grid; gap: 14px; align-content: start; }
+  .lesson-drawer-body .lesson-panel { border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 14px; }
+  .lesson-drawer-body .lesson-nav-search { display: flex; align-items: center; gap: 8px; margin: 10px 0; border: 1px solid var(--lesson-line); border-radius: 10px; background: var(--lesson-surface); padding: 8px 10px; color: var(--color-muted); }
+  .lesson-drawer-body .lesson-nav-search input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--color-ink); font-size: 16px; }
+  .lesson-drawer-body .lesson-toc a { font-size: 13.5px; }
+  .lesson-drawer-body .lesson-progress-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-surface); padding: 12px; }
+  .lesson-drawer-body .lesson-progress-summary > div:last-child { flex: 1 1 140px; min-width: 0; }
+  .lesson-drawer-body .lesson-continue-btn { display: flex; width: max-content; max-width: 100%; min-height: 36px; align-items: center; gap: 6px; margin-top: 10px; border-radius: 9px; background: var(--lesson-accent); padding: 8px 12px; color: #fff; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+  .lesson-drawer-body .lesson-progress-summary p { margin: 0; color: var(--color-ink); font-size: 14px; font-weight: 700; }
+  .lesson-drawer-body .lesson-progress-summary small { display: block; margin-top: 2px; color: var(--color-muted); font-size: 12px; }
+  .lesson-drawer-body .lesson-tree-chapter { width: 100%; display: grid; grid-template-columns: auto minmax(0,1fr) auto auto; align-items: center; gap: 6px; border: 0; background: none; padding: 10px 2px; color: var(--color-ink); font-family: var(--font-display), sans-serif; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer; }
+  .lesson-drawer-body .lesson-tree-chapter em { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; border: 1px solid var(--lesson-line); border-radius: 50%; color: var(--color-muted); font-size: 12px; font-style: normal; font-weight: 700; }
+  .lesson-drawer-body .lesson-tree-chapter small { color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .lesson-drawer-body .lesson-tree-chapter.is-current { background: var(--lesson-accent-soft); color: var(--lesson-accent-text); }
+  .lesson-drawer-body .lesson-tree ol { display: grid; gap: 1px; margin: 2px 0 8px; padding: 0; list-style: none; }
+  .lesson-drawer-body .lesson-tree a, .lesson-drawer-body .lesson-tree .lesson-tree-current { display: grid; min-height: 44px; grid-template-columns: 18px minmax(0,1fr); align-items: center; gap: 8px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0; padding: 8px; color: var(--color-muted); font-size: 13.5px; line-height: 1.35; text-decoration: none; }
+  .lesson-drawer-body .lesson-tree .is-current { border-left-color: var(--lesson-accent); background: var(--lesson-accent-soft); color: var(--color-ink); font-weight: 700; }
+  .lesson-drawer-body .lesson-tree .is-done i { color: #34d399; }
+  .lesson-drawer-body .lesson-tree .is-exam i { font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+  .lesson-drawer-body .lesson-section h2 { font-size: 14px; }
+  .lesson-drawer-body .lesson-note-panel { padding: 0; }
+}
+
+/* ---- Trang chương ---- */
+/* "Học tiếp": khối màu đặc, điểm nổi duy nhất (B2/L5). */
+.lesson-shell .class-next-line:not(.class-next-line--done) { min-height: 64px; gap: 14px; border: 0; background: var(--color-primary, #1d4ed8); padding: 14px 18px; color: #fff; }
+.lesson-shell .class-next-line:not(.class-next-line--done):hover { background: var(--color-primary-dark, #1e40af); }
+.class-next-line-text { display: grid; flex: 1 1 auto; min-width: 0; gap: 1px; }
+.lesson-shell .class-next-line-label { color: rgba(255,255,255,.85); font-size: 12px; letter-spacing: .08em; }
+.lesson-shell .class-next-line-title { color: #fff; font-size: 17px; }
+.lesson-shell .class-next-line-why { color: rgba(255,255,255,.9); font-size: 14px; white-space: normal; }
+.class-next-line-go { display: inline-flex; flex: 0 0 auto; min-height: 44px; align-items: center; gap: 6px; border-radius: 10px; background: #fff; padding: 0 14px; color: var(--color-primary, #1d4ed8); font-size: 15px; font-weight: 700; }
+.lesson-shell .class-next-line:not(.class-next-line--done) svg { color: inherit; }
+/* Buổi ôn ở nhà: một dòng phụ, hạn nộp màu cần-chú-ý. */
+.class-task-row { display: flex; flex-wrap: wrap; min-height: 48px; align-items: center; gap: 4px 10px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 10px 14px; color: var(--color-ink); font-size: 14px; text-decoration: none; }
+.class-task-row:hover { border-color: var(--lesson-accent-line); }
+.class-task-title { font-weight: 600; }
+.class-task-sub { color: var(--color-muted); }
+.class-task-due { margin-left: auto; color: var(--color-warn, #b45309); font-weight: 600; white-space: nowrap; }
+/* "Ôn thêm:" — lối tắt cuối danh sách; tự ẩn khi không còn chip. */
+.class-more { align-items: center; }
+.class-more-label { color: var(--color-muted); font-size: 14px; }
+.class-more:not(:has(.class-chip, a, button)) { display: none; }
+/* Dải chương cho iPad dọc. */
+.class-chapter-chips { display: none; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  /* Trang chương iPad dọc: dải chương thay thanh đáy site, như bản duyệt (B1/N3). */
+  body:has(.lesson-layout--pick) .mobile-tabbar { display: none; }
+  body:has(.lesson-layout--pick) { padding-bottom: 0; }
+  body:has(.lesson-layout--pick) .bug-fab { bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .class-chapter-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .class-chapter-chips button { flex: 0 0 auto; min-height: 44px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--lesson-panel); padding: 0 14px; color: var(--color-ink); font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+  .class-chapter-chips button.is-active { border-color: transparent; background: var(--lesson-accent-soft); color: var(--lesson-accent-text); font-weight: 700; }
+  .lesson-layout--pick .class-pick-desktop { display: grid; gap: 20px; }
+  .lesson-layout--pick .class-pick-mobile { display: none; }
+  .lesson-layout--pick .class-toc-toolbar { display: none; }
+  .lesson-layout--pick .lesson-main--single > .lesson-head h1 { font-size: 28px; }
+}
+
+/* ============================================================================================
+   VÙNG ĐỌC LÝ THUYẾT — 6 cách trình bày lấy từ trang iPad mini của Apple (thầy duyệt 26/10/2026)
+   Khối mới chỉ cần HTML + CSS (không JS, lọt qua DOMPurify). Cách soạn: skill soan-bai-ly-thuyet-tuong-tac.
+   ============================================================================================ */
+/* (5) Nhịp: giữa hai mục (mốc h3) ~56px, giữa hai đoạn ~14px — tỉ lệ ≥ 1:3 (B3). */
+.lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 56px; }
+@media (max-width: 639px) { .lesson-page .theory-section[data-open="1"] + .theory-section[data-open="1"] { margin-top: 40px; } }
+
+/* (1) Câu chốt đầu mục: <p class="tl-claim"> ngay sau <h3>. h3 thu thành nhãn nhỏ, câu chốt là chữ to (N5, G3). */
+.exam-content h3:has(+ .tl-claim) { margin-bottom: 4px; color: var(--color-primary, #1d4ed8); font-size: .82rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.exam-content .tl-claim, .lesson-body .lesson-prose .exam-content p.tl-claim { margin: 0 0 16px; color: var(--color-ink); font-size: 1.45rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.3; text-wrap: balance; }
+
+/* (2) Một chỗ in đậm mỗi đoạn — không có CSS, kiểm bằng scripts/kiem-dam-moi-doan.mts. */
+
+/* (3) Ô "Số cần nhớ": <div class="tl-nums"><details class="tl-num"><summary>nhãn</summary><b>giá trị</b></details>…</div>
+   Che sẵn, học sinh nhớ lại rồi bấm để kiểm (L1 — truy xuất). */
+.exam-content .tl-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 16px; }
+.exam-content .tl-num { display: flex; min-height: 96px; flex-direction: column; justify-content: space-between; gap: 6px; border: 1px solid var(--lesson-line, rgba(15,23,42,.1)); border-radius: 12px; background: var(--color-bg); padding: 12px 14px; }
+.exam-content .tl-num > summary { list-style: none; cursor: pointer; color: var(--color-muted); font-size: .9rem; line-height: 1.4; }
+.exam-content .tl-num > summary::-webkit-details-marker { display: none; }
+.exam-content .tl-num > summary::after { content: "Bấm để hiện"; display: block; margin-top: 8px; color: var(--color-primary, #1d4ed8); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-num[open] > summary::after { content: none; }
+.exam-content .tl-num > :not(summary) { margin: 0; color: var(--color-ink); font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.exam-content .tl-num:hover { border-color: var(--lesson-accent-line, #1d4ed8); }
+
+/* (4) Bảng đặt cạnh nhau cho bẫy: <table class="tl-table tl-cmp">, ô khác nhau <td class="tl-diff">. */
+.exam-content .tl-cmp tbody th { width: 30%; color: var(--color-muted); font-size: .9rem; font-weight: 600; }
+.exam-content .tl-cmp .tl-diff { background: rgba(245, 158, 11, .12); }
+.exam-content .tl-cmp :is(th, td) { padding: 10px 12px; }
+
+/* (6) Thuật ngữ mở tại chỗ (N8): <span class="tl-term"><input type="checkbox" id="…"><label for="…">từ</label><span class="tl-def">định nghĩa</span></span>
+   Chú thích số mũ chỉ cho nguồn/điều kiện: <sup class="tl-fn"><a href="#tl-fn-1">1</a></sup> … <ol class="tl-fns"><li id="tl-fn-1">…</li></ol> */
+.exam-content .tl-term > input { position: absolute; opacity: 0; pointer-events: none; }
+.exam-content .tl-term > label { border-bottom: 1.5px dashed currentColor; color: var(--color-primary, #1d4ed8); font-weight: 500; cursor: pointer; }
+.exam-content .tl-term > input:focus-visible + label { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; border-radius: 3px; }
+.exam-content .tl-term > .tl-def { display: none; }
+.exam-content .tl-term > input:checked ~ .tl-def { display: block; margin: 8px 0 4px; border-radius: 10px; background: var(--color-surface-2, rgba(15,23,42,.05)); padding: 10px 14px; color: var(--color-ink); font-size: .92em; line-height: 1.6; }
+.exam-content .tl-fn { margin-left: 1px; font-size: .7em; font-weight: 700; line-height: 0; }
+.exam-content .tl-fn a { color: var(--color-primary, #1d4ed8); text-decoration: none; }
+.exam-content .tl-fns { margin: 36px 0 0; border-top: 1px solid var(--lesson-line, rgba(15,23,42,.1)); padding: 12px 0 0 20px; color: var(--color-muted); font-size: .82rem; line-height: 1.6; }
+
+/* ============================================================================================
+   TRANG BÀI KHỚP BẢN DUYỆT 26/10/2026 (đợt 2) — số đo lấy đúng CSS của bản xem thử "Trang chương và trang bài".
+   ============================================================================================ */
+/* Thân bài 17px (iPad dọc 18px), dòng ≤ 62 ký tự (C1/C2). */
+.lesson-page .lesson-body { font-size: calc(1.0625rem * var(--lesson-read-scale, 1)); }
+.lesson-page .lesson-prose :is(p, li, h3, h4) { max-width: 62ch; }
+/* .lesson-page .exam-content đặt 1rem cứng (16px, bỏ qua cả nút A−/A+) — trong thẻ lý thuyết theo cỡ của thân bài. */
+.lesson-page .lesson-prose .exam-content { font-size: 1em; }
+/* Hộp mục tiêu: viền trái màu nhấn, nhãn in hoa, không in đậm bên trong (N7); dòng ⏱ đã bỏ lúc render (N4). */
+.lesson-page .exam-content .tl-box.tl-goal { margin: 0 0 24px; border: 0; border-left: 3px solid var(--color-primary, #1d4ed8); border-radius: 0 10px 10px 0; background: var(--color-primary-soft, #eef2ff); padding: 12px 16px; font-size: 1rem; line-height: 1.65; }
+.lesson-page .exam-content .tl-goal > .tl-label { display: block; margin: 0 0 4px; color: var(--color-primary, #1d4ed8); font-size: .875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lesson-page .exam-content .tl-goal :is(strong, b) { font-weight: inherit; }
+.lesson-page .exam-content .tl-goal ul { margin: 0; padding-left: 18px; }
+/* Nhịp B3 khi vẫn giữ mốc gập: nút "Tiếp" (đầu mục sau) cách cuối mục đang mở như khoảng giữa hai mục mở. */
+.lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 56px; }
+/* Dòng meta: ngay dưới H1; bản dưới dải tab chỉ dùng < 1024. */
+.lesson-page .lesson-meta { gap: 6px 10px; font-size: 14px; }
+.lesson-page .lesson-meta--below-tabs { display: none; }
+/* Rail mục lục: khung, tiêu đề in hoa + số đếm, ✓ mục đã đọc, tô mục đang đọc (B5/B7). */
+.lesson-page .lesson-toc { border: 1px solid var(--lesson-line); border-radius: 14px; background: var(--color-panel); padding: 10px; }
+.lesson-page .lesson-toc-title { display: flex; justify-content: space-between; margin: 0; padding: 6px 10px 8px; color: var(--color-slate-500, #64748b); font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.lesson-page .lesson-toc-title span { font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.lesson-page .lesson-toc a, .lesson-nav--rail .lesson-toc a { display: grid; grid-template-columns: 22px minmax(0, 1fr); align-items: start; gap: 8px; border: 0; border-radius: 9px; padding: 9px 10px; color: var(--color-ink); font-size: 14px; line-height: 1.4; }
+.lesson-page .lesson-toc-n { padding-top: 1px; color: var(--color-slate-500, #64748b); font-size: 12px; font-style: normal; font-variant-numeric: tabular-nums; }
+.lesson-page .lesson-toc a.is-done .lesson-toc-n { color: var(--color-ok, #047857); }
+.lesson-page .lesson-toc a.is-active { background: var(--color-primary-soft, #eef2ff); color: var(--color-primary, #1d4ed8); font-weight: 600; }
+.lesson-page .lesson-toc a.is-active .lesson-toc-n { color: inherit; }
+.lesson-page .lesson-toc .lesson-toc-item { display: block; color: var(--color-muted); font-size: 12px; font-weight: 500; }
+.lesson-page .lesson-nav--rail .lesson-side-link { min-height: 32px; padding: 0 10px; color: var(--color-primary, #1d4ed8); font-size: 14px; font-weight: 500; }
+/* Cuối bài: Mức độ thành thạo + Ghi chú của em (dời khỏi rail). */
+.lesson-endpanels { display: grid; gap: 12px; margin: 28px 0 0; }
+
+@media (min-width: 1024px) {
+  .lesson-layout--rail .lesson-main { max-width: 720px; }
+  .lesson-layout--rail .lesson-body { --lesson-read-width: 720px; max-width: 720px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 28px 36px 32px; }
+}
+.lesson-page .lesson-meta-time { color: var(--color-muted); }
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { padding: 26px 30px 30px; }
+}
+
+/* < 1024: tên bài nằm trong thanh bài (2 dòng: tên chương nhỏ / tên bài), bỏ H1 lớn (B1/B6). */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-head { grid-template-areas: "back crumb present aa drawer" "back title present aa drawer"; row-gap: 0; align-items: center; border-bottom: 1px solid var(--lesson-line); background: var(--color-panel); }
+  .lesson-page .lesson-head-back { grid-area: back; grid-row: 1 / 3; border: 0; }
+  .lesson-page .lesson-head .lesson-breadcrumb { align-self: end; }
+  .lesson-page .lesson-head h1 { overflow: hidden; margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+  .lesson-page .lesson-crumb-chapter { font-size: 12px; line-height: 1.3; }
+  .lesson-page .lesson-head > .lesson-head-text > .lesson-meta { display: none; }
+  .lesson-page .lesson-meta--below-tabs { display: flex; margin: 0; padding: 12px 0 0; }
+  .lesson-page .lesson-tabs { top: 56px; background: var(--color-panel); }
+  /* Thanh bài dính trên cùng như bản duyệt (thanh site đã ẩn) — luôn biết đang ở bài nào; dải tab dính ngay dưới. */
+  .lesson-page .lesson-head { position: sticky; top: 0; z-index: 8; }
+  .lesson-page .lesson-layout--rail { padding-top: 0; }
+  .lesson-page .lesson-progressbar { margin-top: 0; border-radius: 0; }
+  .lesson-page .lesson-bottombar--3 { grid-template-columns: 1fr 1fr 1.3fr; }
+  .lesson-page .lesson-bottombar--3 .lesson-bottom-link--next { border-color: var(--lesson-accent); background: var(--lesson-accent); color: #fff; }
+}
+.lesson-page .lesson-progressbar > small { font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .lesson-page .lesson-body { font-size: calc(1.125rem * var(--lesson-read-scale, 1)); }
+  .lesson-page .lesson-head { min-height: 60px; padding: 0 16px 0 8px; }
+  .lesson-page .lesson-tabs { top: 60px; }
+  .lesson-page .lesson-meta--below-tabs { padding-inline: 4px; }
+  .lesson-page .lesson-head h1 { font-size: 17px; }
+  .lesson-page .lesson-crumb-chapter { font-size: 13px; }
+  .lesson-page .lesson-head-back { width: 48px; height: 48px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { border-radius: 16px; padding: 30px 40px 34px; }
+}
+.lesson-page .lesson-endpanels:empty { display: none; }
+@media (max-width: 639px) {
+  .lesson-page .lesson-head { min-height: 56px; padding: 0 6px; }
+  .lesson-page .lesson-meta--below-tabs { padding-top: 12px; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-inline: -16px; border-inline: 0; border-radius: 0; padding: 18px 16px; }
+  .lesson-page .theory-section[data-open="1"] > .theory-next { margin-top: 40px; }
+}
+/* Màn cảm ứng (iPad ngang 1024–1279 vẫn có rail): đích chạm ≥ 44px cho mục lục, lối về, link phụ (D2). */
+@media (pointer: coarse) {
+  .lesson-page .lesson-toc a, .lesson-rail-back, .lesson-page .lesson-nav--rail .lesson-side-link, .class-rail-item, .class-rail .lesson-rail-back { min-height: 44px; }
+}
+
+/* ============================================================================================
+   MÀN RỘNG ≥ 1280px (27/10/2026): chữ giữ cột ≤ 62 ký tự (C2), còn bảng, mô phỏng, video, hình khổ rộng
+   lan sang khoảng trống bên phải — ngay tại chỗ câu nhắc tới chúng (N8). Rail và vị trí cột chữ không đổi.
+   Mép phải chung của phần lan = 100vw − 72px (trang bài và trang chương cùng mép; chừa nút Báo lỗi nổi ở góc phải). < 1280 không đổi gì.
+   ============================================================================================ */
+.lesson-layout--rail { --wide-bleed: 0px; }
+@media (min-width: 1280px) {
+  /* Cột giữa bắt đầu ở (100vw − 1200)/2 + 24 + 248 + 40, rộng 720 → phần thêm = 50vw − 504, tối đa 320px. */
+  .lesson-layout--rail { --wide-bleed: clamp(0px, calc(50vw - 504px), 320px); }
+  /* Thẻ lý thuyết nới sang phải nhưng vùng chữ bên trong giữ nguyên bề rộng (padding phải nuốt phần nới). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .lesson-block { margin-right: calc(-1 * var(--wide-bleed)); padding-right: calc(36px + var(--wide-bleed)); }
+  /* Chỉ khối media đứng trực tiếp trong mạch bài mới lan; nằm trong hộp (.tl-box, .tl-quiz…) thì theo hộp.
+     Hình .fig vẽ ở khổ 420–460 giữ 420px (phóng to chữ trong hình sẽ to hơn chữ bài); chỉ hình vẽ khổ ≥ 600 lan —
+     liệt kê đúng bề rộng kèm dấu cách để "0 0 60 40" không khớp nhầm; khổ khác thì gắn .fig--wide khi soạn. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > :is(.tl-video, iframe, details.tl-details:has(> iframe), .tl-box--khung.tl-khung-on) { width: calc(100% + var(--wide-bleed)); max-width: none; }
+  /* Bảng (ContentHtml bọc mọi <table> trong .table-scroll): chỉ nới khi nội dung cần — bảng ngắn 3 cột vẫn
+     rộng bằng cột chữ như cũ, bảng nhiều cột/câu dài/có ảnh mới lan, tránh ô trống dàn ngang 900px. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll { width: max-content; min-width: 100%; max-width: calc(100% + var(--wide-bleed)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .table-scroll > table { width: auto; min-width: 100%; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > figure.fig:is(.fig--wide, :has(> svg:is([viewBox^="0 0 600 "], [viewBox^="0 0 640 "], [viewBox^="0 0 700 "], [viewBox^="0 0 720 "], [viewBox^="0 0 750 "], [viewBox^="0 0 800 "], [viewBox^="0 0 900 "], [viewBox^="0 0 960 "], [viewBox^="0 0 1000 "], [viewBox^="0 0 1200 "]))) { width: min(calc(100% + var(--wide-bleed)), 860px); max-width: none; margin-left: 0; }
+}
+
+/* ============================================================================================
+   CỘT LỀ PHẢI ≥ 1280px (thầy duyệt 27/10/2026, trang mẫu https://claude.ai/artifact/BXikspAiK5RZ9EteMUEc8C).
+   features/lessons/margin-notes.ts chép chú thích số, định nghĩa thuật ngữ và ô "Số cần nhớ" của mỗi đoạn cấp đầu
+   vào <div class="tl-sn"> đặt ngay trước đoạn. ≥ 1280: khối đó float sang phần thẻ đã nới (--wide-bleed), bản gốc
+   trong bài ẩn; < 1280: khối lề ẩn, bài như cũ. Chữ 13,5px màu phụ, kẻ mảnh trái, không nền, không màu nhấn (N1, G1, M3).
+   ============================================================================================ */
+.exam-content .tl-sn { display: none; }
+@media (min-width: 1280px) {
+  /* flow-root chỉ cho mục có ghi chú lề (giữ float trong mục); mục khác không đổi gộp lề so với trước. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content { --sn-w: min(240px, calc(var(--wide-bleed) + 4px)); }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) { display: flow-root; }
+  /* Hộp lề có bề rộng lề âm bằng chính nó → chiếm 0px trong dòng, chữ đoạn văn không bị ép hẹp (kỹ thuật Tufte). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] :is(.exam-content, .exam-content > details.tl-more) > .tl-sn { display: grid; gap: 10px; float: right; clear: right; width: var(--sn-w); margin: 4px calc(-1 * (var(--sn-w) + 24px)) 14px 0; border-left: 1px solid var(--lesson-line); padding-left: 12px; color: var(--color-muted); font-size: 13.5px; font-weight: 400; line-height: 1.55; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn:has(+ p:hover) { color: var(--color-ink); }
+  .lesson-page .exam-content .tl-sn-n { margin-right: 5px; color: var(--color-muted); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .lesson-page .exam-content .tl-sn-item b { color: var(--color-ink); font-weight: 600; }
+  /* Ô số ở lề: mỗi ô một dòng, không khung (cột lề 1280px chỉ ~140px) — vẫn che, bấm nhãn để hiện giá trị (L1). */
+  .lesson-page .exam-content .tl-sn-nums { display: grid; gap: 2px; margin-top: 4px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num { display: block; min-height: 0; border: 0; border-radius: 0; background: none; padding: 2px 0; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { display: inline-block; min-height: 28px; padding-top: 4px; color: var(--color-ink); font-size: 13px; line-height: 1.5; text-decoration: underline dotted var(--color-muted); text-underline-offset: 3px; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary::after { content: none; }
+  .lesson-page .exam-content .tl-sn-nums .tl-num > :not(summary) { display: block; font-size: 15px; }
+  /* Bản gốc trong bài: đã có ở lề thì ẩn (mỗi cỡ màn chỉ đúng một bản, trình đọc màn hình không nghe lặp). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content :is(.tl-nums--sn, .tl-fn--placed, .tl-fns--placed) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > :is(input, .tl-def) { display: none; }
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content .tl-term--sn > label { border-bottom-color: var(--color-muted); color: inherit; cursor: default; }
+  /* Số mũ đã có chữ ngay bên lề: không còn là liên kết (đích trong danh sách cuối bài đang ẩn). */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content > .tl-sn + p .tl-fn a { color: var(--color-muted); pointer-events: none; }
+  /* Mốc mục và khối lan rộng bắt đầu dưới ghi chú lề, không bao giờ đè lên nhau. */
+  /* Chỉ trong mục có ghi chú lề (đã flow-root): mục khác có float sẵn của thẻ (nút Thu gọn) sẽ bị đẩy xuống nếu clear. */
+  .lesson-page .lesson-section[data-kind="ly_thuyet"] .exam-content:has(> .tl-sn, > details.tl-more > .tl-sn) > :is(h3, h4, .table-scroll, .tl-video, iframe, details.tl-details:has(> iframe), figure.fig--wide, .tl-box--khung) { clear: right; }
+}
+/* iPad ngang / laptop cảm ứng ≥ 1280: nhãn ô số ở lề đủ đích chạm 44px (D2). */
+@media (min-width: 1280px) and (pointer: coarse) {
+  .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
+}
+
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
 
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
@@ -1118,16 +1761,16 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="lesson-page"><div class="wrap"><h1>Bài lý thuyết (bản xem thử)</h1><p class="sub">BẢN XEM THỬ — chưa đăng lên web.</p><span class="exam-content"><div class="tl-box tl-note">
 <p class="tl-label">🎯 Mục tiêu bài học hôm nay</p>
 <ul>
-<li>Chỉ ra <strong>cảm ứng điện từ</strong> trong đàn ghi ta điện, sạc không dây, bếp từ.</li>
-<li>Phát biểu <strong>dòng điện Foucault</strong> và hai tác dụng: lực hãm, toả nhiệt Joule.</li>
-<li>Dùng $e_c = -N\Delta\Phi/\Delta t$ để giải thích, $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$ để tính toán.</li>
+<li>Chỉ ra <strong>cảm ứng điện từ</strong> trong ghi ta điện, sạc không dây, bếp từ.</li>
+<li>Nêu <strong>dòng điện Foucault</strong> và hai tác dụng của nó.</li>
+<li>Tính điện áp sạc không dây bằng tỉ số vòng dây.</li>
 </ul>
-<p>Cuối bài, em tự trả lời được <strong>6 câu ở mục Trả bài</strong>. Khoảng 17 phút · 7 câu tự kiểm tra.</p>
+<p>Cuối bài, em tự trả lời được <strong>các câu 🎯 Chốt mục và 3 câu Trả bài</strong>. Đọc ~17 phút · học kỹ (làm câu, mở ô, xem clip) ~47 phút · 7 câu tự kiểm tra.</p>
 </div>
 
 <h3>I. Mở bài: bếp không lửa, nồi vẫn sôi</h3>
 
-<p>Bếp từ không lửa, không mâm nóng đỏ, vậy mà nồi gang chừng bốn phút đã sôi.</p>
+<p>Bếp từ không lửa, không mâm nóng đỏ, vậy mà nồi gang chỉ vài phút đã sôi.</p>
 
 <p>Điện thoại đặt lên đế sạc: không dây nào nối vào máy, pin vẫn đầy. Vậy <strong>năng lượng truyền sang bằng cách nào?</strong></p>
 
@@ -1136,38 +1779,30 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Trong bếp từ, cái gì nóng lên <em>trước tiên</em>?</p>
 <div class="tl-quiz">
 <input type="radio" name="tl126-q1" id="tl126-q1a"><label for="tl126-q1a" class="tl-opt tl-no">A. Mặt kính, rồi dẫn nhiệt sang đáy nồi</label>
-<input type="radio" name="tl126-q1" id="tl126-q1b"><label for="tl126-q1b" class="tl-opt tl-ok">B. Đáy nồi, do dòng cảm ứng toả nhiệt</label>
-<input type="radio" name="tl126-q1" id="tl126-q1c"><label for="tl126-q1c" class="tl-opt tl-no">C. Đáy nồi, do cọ xát với mặt kính</label>
+<input type="radio" name="tl126-q1" id="tl126-q1b"><label for="tl126-q1b" class="tl-opt tl-no">B. Đáy nồi, do cọ xát với mặt kính</label>
+<input type="radio" name="tl126-q1" id="tl126-q1c"><label for="tl126-q1c" class="tl-opt tl-ok">C. Đáy nồi, do dòng cảm ứng toả nhiệt</label>
 <input type="radio" name="tl126-q1" id="tl126-q1d"><label for="tl126-q1d" class="tl-opt tl-no">D. Cuộn dây, rồi chiếu hồng ngoại vào nồi</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Bếp từ không có mâm nóng nào để truyền nhiệt. Cuộn dây dưới mặt kính tạo từ trường biến thiên; từ trường xuyên qua mặt kính vào đáy nồi gang và sinh dòng điện cảm ứng ngay trong đáy nồi — chính dòng đó toả nhiệt làm nồi nóng lên.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Bếp từ không có mâm nóng nào, còn mặt kính là chất cách điện. Nếu nồi nóng vì cọ xát thì nồi nhôm cũng phải nóng như nồi gang, thực tế không phải. Phương án nói cuộn dây chiếu tia hồng ngoại là nhầm với bếp hồng ngoại — loại bếp đó mới nung nóng mặt kính trước rồi truyền nhiệt vào nồi. Nghĩ lại theo hướng: từ trường biến thiên sinh dòng điện cảm ứng trong đáy nồi.</p></div>
 </div>
 </div>
 
-<!--video:mo_bai-->
-<div class="tl-box tl-box--video tl-note">
-<p class="tl-label">🎬 Xem thực tế: nồi nước sôi, tay sờ mặt kính</p>
-<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/8SQyN0tOYw4?rel=0&start=6&end=96" title="nồi nước sôi, tay sờ mặt kính" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p><strong>Nhìn vào:</strong> nồi đang sôi, tay đặt lên đâu?</p>
-</div>
-
 <h3>II. Kiến thức</h3>
 
-<h4>1. Đàn ghi ta điện — dao động thành dòng điện</h4>
+<h4 data-tap="1.4">1. Đàn ghi ta điện — dao động thành dòng điện</h4>
 
 <p><strong>🔑 Dây thép rung · Từ thông đổi · Dòng cùng tần số</strong></p>
 
 <ul>
 <li>Dây thép nằm ngay trên nam châm có cuộn dây — bộ cảm ứng.</li>
 <li>Dây bị từ hoá; dây dao động làm từ thông qua cuộn dây biến thiên.</li>
-<li>Suất điện động cảm ứng trong cuộn dây:</li>
 </ul>
 <div class="tl-fx">
 <p class="tl-fx-name">Suất điện động cảm ứng trong cuộn dây</p>
 <p>$$e_c = -N\dfrac{\Delta\Phi}{\Delta t}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$e_c$</span><span>suất điện động cảm ứng (V)</span></li>
-<li><span class="tl-sym">$N$</span><span>số vòng dây (không đơn vị)</span></li>
+<li><span class="tl-sym">$N$</span><span>số vòng dây</span></li>
 <li><span class="tl-sym">$\Delta\Phi$</span><span>độ biến thiên từ thông qua một vòng dây (Wb)</span></li>
 <li><span class="tl-sym">$\Delta t$</span><span>khoảng thời gian (s)</span></li>
 </ul>
@@ -1176,13 +1811,36 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li>Dòng cảm ứng rất nhỏ, phải qua máy tăng âm ra loa.</li>
 </ul>
 
+<details class="tl-details" data-exp="tn-l12-udcamung-01">
+<summary>🔬 Thí nghiệm: nam châm, cuộn dây và loa (mở sau khi xem video)</summary>
+<ol class="tl-steps">
+<li><strong>Giả thuyết cần kiểm:</strong> cuộn dây chỉ có dòng điện cảm ứng khi từ thông qua nó biến thiên, chứ không phải cứ có nam châm mạnh ở gần.</li>
+<li><strong>Dự đoán nếu giả thuyết đúng:</strong> đưa nam châm vào hoặc rút ra thì loa kêu, đưa nhanh kêu to hơn; giữ nam châm yên trong cuộn thì loa im.</li>
+<li><strong>Dụng cụ và cách làm:</strong> (1) cuộn dây khoảng 500 vòng; (2) tai nghe (hoặc loa nhỏ qua bộ khuếch đại) nối hai đầu cuộn; (3) nam châm thẳng. Đưa nam châm vào cuộn chậm, rồi nhanh; rút ra nhanh; cuối cùng giữ yên trong cuộn.</li>
+<li><strong>Quan sát:</strong> đưa vào chậm: loa kêu rất khẽ; đưa vào nhanh hoặc rút ra nhanh: loa kêu rõ; giữ nam châm yên: loa im.</li>
+<li><strong>Rút ra:</strong> kết quả ủng hộ giả thuyết: có dòng qua loa chỉ khi từ thông qua cuộn đổi; đổi càng nhanh thì $|e_c| = N\dfrac{|\Delta\Phi|}{\Delta t}$ càng lớn. Nam châm nằm yên thì $\Delta\Phi = 0$ nên $e_c = 0$. <strong>Coi rằng</strong> từ thông đổi đều trong lúc đưa nam châm vào.</li>
+<li><strong>Chưa nói được gì:</strong> loa không đo được số vôn và không cho biết chiều dòng điện; muốn thấy lúc rút ra dòng ngược chiều lúc đưa vào phải dùng điện kế.</li>
+</ol>
+</details>
+<!--video:tn-l12-udcamung-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-udcamung-01&quot;,&quot;ten&quot;:&quot;Nam châm, cuộn dây và loa: lúc nào có tiếng?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-01-20261126.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cuộn dây chỉ có dòng điện cảm ứng (loa kêu) khi từ thông qua cuộn biến thiên, không phải chỉ vì có nam châm mạnh ở gần.&quot;,&quot;kiem&quot;:&quot;Lúc nào loa kêu?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Đưa nam châm vào cuộn rồi giữ yên trong đó. Trong lúc giữ yên, loa thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:8.9,&quot;chu&quot;:&quot;Cuộn 500 vòng nối loa qua bộ khuếch đại; nam châm thẳng.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:16.1,&quot;chu&quot;:&quot;Giữ yên: loa im. Rút, đưa nhanh: kêu rõ.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:19.9,&quot;chu&quot;:&quot;Loa chỉ kêu khi từ thông qua cuộn đổi: e = −N·ΔΦ/Δt. Giữ yên thì ΔΦ = 0 nên e = 0.\nĐưa vào và rút ra cho e trái dấu (−0,2 V và +0,2 V): dòng ngược chiều. Số vôn là minh hoạ.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.9,&quot;chu&quot;:&quot;Loa chỉ cho nghe to hay khẽ: không đo được số vôn, không cho biết chiều dòng điện (cần điện kế).&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:8.7,&quot;cau_hoi&quot;:&quot;Đưa nam châm vào cuộn rồi giữ yên trong đó. Trong lúc giữ yên, loa:&quot;,&quot;chon&quot;:[&quot;A. Kêu đều, không dứt&quot;,&quot;B. Im, không kêu&quot;,&quot;C. Kêu to hơn lúc đưa vào&quot;,&quot;D. Kêu khẽ, đều đều&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Giữ yên thì từ thông qua cuộn không đổi, không có suất điện động cảm ứng nên loa im.&quot;,&quot;giai_thich_sai&quot;:&quot;Nam châm mạnh nằm trong cuộn chưa đủ. Thử nghĩ: lúc giữ yên, từ thông qua cuộn có đang thay đổi không?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.6,&quot;cau_hoi&quot;:&quot;Cuộn 1000 vòng, cùng nam châm (ΔΦ mỗi vòng = 20 µWb), đưa vào trong 0,2 s. Độ lớn suất điện động cảm ứng là bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. 0,05 V&quot;,&quot;B. 0,1 V&quot;,&quot;C. 0,2 V&quot;,&quot;D. 0,4 V&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Đây là quên nhân đủ số vòng hoặc chia nhầm. Tính lại |e| = N·ΔΦ/Δt với N = 1000.&quot;,&quot;|e| = N·ΔΦ/Δt = 1000 · 20·10⁻⁶ Wb / 0,2 s = 0,1 V (ca tính từ mô hình kho, không phải số đo).&quot;,&quot;0,2 V là số của cuộn 500 vòng đưa vào nhanh trong 0,05 s. Ở đây Δt = 0,2 s lớn gấp 4 lần.&quot;,&quot;Gấp đôi số vòng làm e gấp đôi, nhưng Δt dài hơn làm e nhỏ đi; phải tính cả hai: 1000 · 20·10⁻⁶ / 0,2.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-01-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Nam châm, cuộn dây và loa</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-01-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-01-20261126.webp" controls preload="none" playsinline title="Nam châm, cuộn dây và loa" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Lúc nào loa kêu, lúc nào loa im?</p>
+</div>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 258" role="img" aria-label="Sơ đồ đàn ghi ta điện: nam châm trục dọc có một cực sát dây thép, cuộn dây quấn quanh nam châm, hai đầu cuộn nối ra máy tăng âm và loa; dây dao động làm từ thông qua cuộn biến thiên nên có dòng cảm ứng cùng tần số"><text x="12" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Đàn ghi ta điện: dao động thành dòng điện</text><line x1="30" y1="64" x2="250" y2="64" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="44" y1="76" x2="44" y2="50" stroke="#f87171" stroke-width="1.8"/><path d="M39.9,57.0 L44.0,50.0 L48.1,57.0" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60" y1="50" x2="60" y2="76" stroke="#f87171" stroke-width="1.8"/><path d="M64.1,69.0 L60.0,76.0 L55.9,69.0" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="268" y="56" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dây thép dao động</text><rect x="130" y="92" width="40" height="30" rx="2" fill="rgba(248,113,113,.22)" stroke="#f87171" stroke-width="2"/><rect x="130" y="122" width="40" height="30" rx="2" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="2"/><text x="150" y="112" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">N</text><text x="150" y="144" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">S</text><ellipse cx="150" cy="118.5" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="150" cy="123.0" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="150" cy="127.5" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><path d="M138,92 C70,-30 20,200 130,148" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M118.3,145.2 L130.0,148.0 L121.8,156.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M162,92 C230,-30 280,200 170,148" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M178.2,156.7 L170.0,148.0 L181.7,145.2" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="90" x2="150" y2="38" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M144.0,48.4 L150.0,38.0 L156.0,48.4" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="268" y="100" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">nam châm: trục dọc</text><text x="268" y="118" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cực N sát dây</text><text x="268" y="136" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">cuộn quanh nam châm</text><text x="268" y="80" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">từ trường qua dây</text><line x1="124" y1="127" x2="112" y2="127" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="112" y1="127" x2="112" y2="196" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="112" y1="196" x2="270" y2="196" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="176" y1="118.5" x2="196" y2="118.5" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="196" y1="118.5" x2="196" y2="178" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="196" y1="178" x2="270" y2="178" stroke="#f87171" stroke-width="2" opacity="1"/><rect x="270" y="168" width="160" height="38" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="350" y="192" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">máy tăng âm → loa</text><line x1="224" y1="178" x2="254" y2="178" stroke="#f87171" stroke-width="2.2"/><path d="M245.8,173.3 L254.0,178.0 L245.8,182.7" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="12" y="226" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dây dao động: từ thông qua cuộn biến thiên</text><text x="12" y="244" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">cuộn dây cho dòng cảm ứng cùng tần số dây</text></svg><figcaption>Hình 1. Bộ cảm ứng của đàn ghi ta điện.</figcaption></figure>
+
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-ungdungcutu-01">
 <p class="tl-label">🔬 Thí nghiệm: dây thép rung trên cuộn dây</p>
+<details class="tl-details tl-more"><summary>Bấm xem cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> căng dây thép 60 cm trên giá gỗ, kẹp nam châm và cuộn dây 1 000 vòng sát dưới dây, nối điện kế nhạy; gảy dây, kéo căng thêm rồi gảy lại.</li>
 <li><strong>Quan sát:</strong> kim rung đúng nhịp dây, dây căng hơn thì kim rung nhanh hơn; kim đứng yên khi dây tắt; gảy mạnh kim lệch xa hơn.</li>
 <li><strong>Rút ra:</strong> dao động cơ đã thành dòng cảm ứng <em>cùng tần số</em>.</li>
 </ol>
+</details>
 </div>
 <!--video:tn-l12-ungdungcutu-01-->
 <div class="tl-box tl-box--video tl-note">
@@ -1196,60 +1854,67 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 258" role="img" aria-label="Sơ đồ đàn ghi ta điện: nam châm trục dọc có một cực sát dây thép, cuộn dây quấn quanh nam châm, hai đầu cuộn nối ra máy tăng âm và loa; dây dao động làm từ thông qua cuộn biến thiên nên có dòng cảm ứng cùng tần số"><defs><marker id="f2-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f2-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f2-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f2-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="12" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Đàn ghi ta điện: dao động thành dòng điện</text><line x1="30" y1="64" x2="250" y2="64" stroke="currentColor" stroke-width="2.5" opacity="1"/><line x1="44" y1="76" x2="44" y2="50" stroke="#f87171" stroke-width="1.8"/><path d="M39.9,57.0 L44.0,50.0 L48.1,57.0" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60" y1="50" x2="60" y2="76" stroke="#f87171" stroke-width="1.8"/><path d="M64.1,69.0 L60.0,76.0 L55.9,69.0" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="268" y="56" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dây thép dao động</text><rect x="130" y="92" width="40" height="30" rx="2" fill="rgba(248,113,113,.22)" stroke="#f87171" stroke-width="2"/><rect x="130" y="122" width="40" height="30" rx="2" fill="rgba(56,189,248,.22)" stroke="#38bdf8" stroke-width="2"/><text x="150" y="112" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">N</text><text x="150" y="144" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">S</text><ellipse cx="150" cy="118.5" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="150" cy="123.0" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="150" cy="127.5" rx="26" ry="2.8" fill="none" stroke="#f87171" stroke-width="2"/><path d="M138,92 C70,-30 20,200 130,148" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M118.3,145.2 L130.0,148.0 L121.8,156.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M162,92 C230,-30 280,200 170,148" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M178.2,156.7 L170.0,148.0 L181.7,145.2" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="150" y1="90" x2="150" y2="38" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M144.0,48.4 L150.0,38.0 L156.0,48.4" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="268" y="100" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">nam châm: trục dọc</text><text x="268" y="118" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cực N sát dây</text><text x="268" y="136" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">cuộn quanh nam châm</text><text x="268" y="80" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">từ trường qua dây</text><line x1="124" y1="127" x2="112" y2="127" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="112" y1="127" x2="112" y2="196" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="112" y1="196" x2="270" y2="196" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="176" y1="118.5" x2="196" y2="118.5" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="196" y1="118.5" x2="196" y2="178" stroke="#f87171" stroke-width="2" opacity="1"/><line x1="196" y1="178" x2="270" y2="178" stroke="#f87171" stroke-width="2" opacity="1"/><rect x="270" y="168" width="160" height="38" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><text x="350" y="192" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">máy tăng âm → loa</text><line x1="224" y1="178" x2="254" y2="178" stroke="#f87171" stroke-width="2.2"/><path d="M245.8,173.3 L254.0,178.0 L245.8,182.7" fill="none" stroke="#f87171" stroke-width="2.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="12" y="226" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dây dao động: từ thông qua cuộn biến thiên</text><text x="12" y="244" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">cuộn dây cho dòng cảm ứng cùng tần số dây</text></svg><figcaption>Hình 2. Bộ cảm ứng: dây thép dao động trên nam châm, cuộn dây cho dòng cảm ứng cùng tần số ra loa.</figcaption></figure>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 1.</strong> Dây thép của đàn ghi ta điện dao động trên cuộn dây cảm ứng. Trong cuộn dây có gì?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl126-q2" id="tl126-q2a"><label for="tl126-q2a" class="tl-opt tl-no">A. Không có gì, vì cuộn dây đứng yên</label>
-<input type="radio" name="tl126-q2" id="tl126-q2b"><label for="tl126-q2b" class="tl-opt tl-ok">B. Dòng điện cảm ứng cùng tần số với dao động của dây</label>
+<input type="radio" name="tl126-q2" id="tl126-q2a"><label for="tl126-q2a" class="tl-opt tl-no">A. Không có dòng điện, vì cuộn dây đứng yên</label>
+<input type="radio" name="tl126-q2" id="tl126-q2b"><label for="tl126-q2b" class="tl-opt tl-no">B. Dòng điện chỉ có khi dây chạm vào cuộn dây</label>
 <input type="radio" name="tl126-q2" id="tl126-q2c"><label for="tl126-q2c" class="tl-opt tl-no">C. Dòng điện không đổi, vì dây luôn bị nam châm hút</label>
-<input type="radio" name="tl126-q2" id="tl126-q2d"><label for="tl126-q2d" class="tl-opt tl-no">D. Dòng điện chỉ có trong lúc dây chạm vào cuộn dây</label>
+<input type="radio" name="tl126-q2" id="tl126-q2d"><label for="tl126-q2d" class="tl-opt tl-ok">D. Dòng điện cảm ứng cùng tần số với dao động của dây</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Vật dẫn đứng yên vẫn có dòng cảm ứng, miễn là từ thông qua nó biến thiên. Dây thép dao động làm từ thông qua cuộn dây thay đổi liên tục, nên trong cuộn dây có dòng xoay chiều đúng bằng tần số dao động của dây.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Em đang buộc dòng cảm ứng vào chuyển động của <em>cuộn dây</em>, nhưng điều kiện là <em>từ thông biến thiên</em>. Ở đây dây thép dao động nên khoảng cách dây – cuộn dây đổi liên tục, từ thông qua cuộn dây đổi liên tục. Dây đàn không hề chạm vào cuộn dây mà vẫn có tín hiệu. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>2. Sạc không dây — một máy biến áp không lõi</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Dây đàn thép dao động thành dòng điện thế nào? Vì sao phải qua máy tăng âm?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Dây thép bị nam châm từ hoá.</li>
+<li>Dây dao động ⇒ từ thông qua cuộn dây biến thiên ⇒ trong cuộn có dòng điện cảm ứng.</li>
+<li>$e_c = -N\dfrac{\Delta\Phi}{\Delta t}$; dòng rất nhỏ, qua máy tăng âm mới ra loa.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.2-4">2. Sạc không dây — một máy biến áp không lõi</h4>
 
 <p><strong>🔑 Hai cuộn rời · Ghép qua từ trường · Cần dòng biến thiên</strong></p>
 
 <ul>
 <li>Đế sạc có cuộn <strong>sơ cấp</strong> nối dòng xoay chiều; sau lưng điện thoại là cuộn <strong>thứ cấp</strong> nối pin. Hai cuộn không chạm nhau.</li>
 <li>Từ trường biến thiên của cuộn sơ cấp sinh suất điện động cảm ứng trong cuộn thứ cấp.</li>
-<li>Coi gần đúng máy biến áp lí tưởng:</li>
 </ul>
 <div class="tl-fx">
 <p class="tl-fx-name">Máy biến áp lí tưởng</p>
 <p>$$\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$$</p>
 <ul class="tl-fx-def">
 <li><span class="tl-sym">$U_1,\ U_2$</span><span>điện áp hiệu dụng ở cuộn sơ cấp, thứ cấp (V)</span></li>
-<li><span class="tl-sym">$N_1,\ N_2$</span><span>số vòng dây của cuộn sơ cấp, thứ cấp (không đơn vị)</span></li>
+<li><span class="tl-sym">$N_1,\ N_2$</span><span>số vòng dây của cuộn sơ cấp, thứ cấp</span></li>
 </ul>
 </div>
 <ul>
 <li>Không có lõi sắt chung nên nhiều từ thông rò (không qua cuộn thứ cấp), hiệu suất thấp hơn.</li>
 </ul>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 240" role="img" aria-label="Sạc không dây: hai cuộn dây rời nhau ghép qua từ trường, và đồ thị điện áp cuộn thứ cấp giảm dần khi tăng khoảng cách"><defs><marker id="f3-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f3-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f3-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f3-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="12" y="20" fill="currentColor" font-size="11" font-weight="700" text-anchor="start">a) Hai cuộn rời nhau</text><rect x="30" y="36" width="142" height="62" rx="8" fill="rgba(56,189,248,.12)" stroke="#38bdf8" stroke-width="2"/><text x="38" y="54" fill="currentColor" font-size="11" font-weight="600" text-anchor="start">điện thoại</text><polyline points="46,84 55,93 64,84 73,93 82,84 91,93 100,84 109,93 118,84" fill="none" stroke="#f87171" stroke-width="2"/><text x="126" y="74" fill="#f87171" font-size="11" font-weight="600" text-anchor="start">cuộn</text><text x="126" y="86" fill="#f87171" font-size="11" font-weight="600" text-anchor="start">thứ cấp</text><rect x="30" y="150" width="142" height="26" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><polyline points="46,160 55,168 64,160 73,168 82,160 91,168 100,160 109,168 118,160" fill="none" stroke="#f87171" stroke-width="2"/><text x="30" y="192" fill="currentColor" font-size="11" font-weight="600" text-anchor="start">đế sạc: cuộn sơ cấp</text><line x1="70" y1="148" x2="70" y2="100" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M66.3,106.4 L70.0,100.0 L73.7,106.4" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="100" y1="148" x2="100" y2="100" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M96.3,106.4 L100.0,100.0 L103.7,106.4" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="130" y1="148" x2="130" y2="100" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 3"/><path d="M126.3,106.4 L130.0,100.0 L133.7,106.4" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="12" y="222" fill="#f87171" font-size="11" font-weight="600" text-anchor="start">~ xoay chiều → từ trường → dòng cảm ứng</text><text x="228" y="20" fill="currentColor" font-size="11" font-weight="700" text-anchor="start">b) Điện áp giảm theo khoảng cách</text><line x1="280" y1="205" x2="280" y2="56" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="280" y1="205" x2="424" y2="205" stroke="currentColor" stroke-width="2" opacity="1"/><text x="286" y="48" fill="currentColor" font-size="11" font-weight="600" text-anchor="start">U (V)</text><text x="424" y="236" fill="currentColor" font-size="11" font-weight="600" text-anchor="end">d (cm)</text><line x1="280" y1="66" x2="420" y2="66" stroke="#34d399" stroke-width="1.4" stroke-dasharray="6 5" opacity="1"/><text x="302" y="62" fill="#34d399" font-size="11" font-weight="600" text-anchor="start">lí tưởng 9,0 V</text><circle cx="280" cy="76" r="4" fill="#34d399"/><text x="280" y="220" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">0</text><circle cx="315" cy="96" r="4" fill="#34d399"/><text x="315" y="220" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">1</text><circle cx="350" cy="114" r="4" fill="#34d399"/><text x="350" y="220" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">2</text><circle cx="385" cy="131" r="4" fill="#34d399"/><text x="385" y="220" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">3</text><circle cx="420" cy="145" r="4" fill="#34d399"/><text x="420" y="220" fill="currentColor" font-size="11" font-weight="600" text-anchor="middle">4</text><polyline points="280,76 315,96 350,114 385,131 420,145" fill="none" stroke="#34d399" stroke-width="2.2"/></svg><figcaption>Hình 3. Sạc không dây = máy biến áp không lõi: hai cuộn rời ghép qua từ trường; số đo luôn thấp hơn lí tưởng 9,0 V.</figcaption></figure>
-
-<details class="tl-details" data-exp="tn-l12-ungdungcutu-02">
-<summary>🔬 Bấm xem: điện áp thứ cấp giảm theo khoảng cách</summary>
-<p><strong>Làm:</strong> quấn cuộn sơ cấp 200 vòng và cuộn thứ cấp 150 vòng trên hai ống nhựa cùng đường kính, đặt đồng trục; nối cuộn sơ cấp với máy phát xoay chiều $U_1 = 12$ V, cuộn thứ cấp với vôn kế xoay chiều; lần lượt chèn 1, 2, 3, 4 tấm bìa cứng dày 1 cm vào giữa hai cuộn. <strong>Quan sát:</strong> số đo ở bảng dưới; hai cuộn càng xa, điện áp càng tụt nhanh. <strong>Rút ra:</strong> từ thông rò tăng theo khe hở nên suất điện động cảm ứng trong cuộn thứ cấp nhỏ đi — đó là lí do sạc không dây phải áp sát.</p>
-</details>
-<!--video:tn-l12-ungdungcutu-02-->
-<div class="tl-box tl-box--video tl-note">
-<p class="tl-label">🎬 Xem thí nghiệm thật: cuộn dây này sáng bóng đèn kia, không dây nối</p>
-<div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/J45EjAyInPU?rel=0&start=141&end=191" title="cuộn dây này sáng bóng đèn kia, không dây nối" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p><strong>Nhìn vào:</strong> Hai cuộn dây không nối nhau bằng dây nào, vì sao bóng đèn vẫn sáng?</p>
+<!--video:tn-l12-udcamung-02-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-udcamung-02&quot;,&quot;ten&quot;:&quot;Hai cuộn dây cạnh nhau: kim điện kế làm gì khi bật, giữ, ngắt K?&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-02-20261126.mp4&quot;,&quot;tong_giay&quot;:49.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Cuộn 2 chỉ có suất điện động khi dòng ở cuộn 1 đang đổi; vì thế đế sạc không dây phải dùng điện xoay chiều.&quot;,&quot;kiem&quot;:&quot;Khi nào kim điện kế cuộn 2 lệch?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Bật K, giữ đóng, rồi ngắt K. Kim điện kế ở cuộn 2 sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.3,&quot;chu&quot;:&quot;Cuộn 1 nối pin 1,5 V qua K; cuộn 2 sát bên, nối điện kế.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:14.9,&quot;chu&quot;:&quot;Kim giật lúc bật và lúc ngắt, ngược phía; giữ K: kim 0.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:19.3,&quot;chu&quot;:&quot;Cuộn 2 chỉ có e₂ khi i₁ đang đổi (từ thông qua cuộn 2 đổi): e₂ = −ΔΦ₂/Δt. Giữ K đóng thì i₁ không đổi nên e₂ = 0.\nBật: i₁ tăng, e₂ âm; ngắt: i₁ giảm, e₂ dương. Số ±0,05 V là minh hoạ.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.6,&quot;chu&quot;:&quot;Chưa đo độ lớn e₂ thật; chưa thử hai cuộn đặt xa nhau.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.1,&quot;cau_hoi&quot;:&quot;Bật K, giữ đóng, rồi ngắt K. Kim điện kế sẽ:&quot;,&quot;chon&quot;:[&quot;A. lệch một phía, giữ nguyên&quot;,&quot;B. giật 2 lần, cùng phía&quot;,&quot;C. giật 2 lần, ngược phía&quot;,&quot;D. đứng yên ở số 0&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Lúc bật i₁ tăng, lúc ngắt i₁ giảm nên từ thông qua cuộn 2 lúc tăng, lúc giảm: kim giật hai lần về hai phía. Giữ K đóng thì i₁ không đổi, kim về 0.&quot;,&quot;giai_thich_sai&quot;:&quot;Hỏi riêng ba lúc: bật, giữ đóng, ngắt; lúc nào i₁ đang đổi?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44.3,&quot;cau_hoi&quot;:&quot;Đế sạc không dây nối thẳng vào pin 1,5 V (dòng một chiều không đổi). Đặt điện thoại lên đế, điện thoại có được sạc không?&quot;,&quot;chon&quot;:[&quot;A. Có, sạc liên tục&quot;,&quot;B. Không sạc được&quot;,&quot;C. Chỉ sạc khi pin mới&quot;,&quot;D. Có, nhưng sạc chậm&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;Dòng một chiều không đổi tạo từ trường không đổi; từ thông qua cuộn của điện thoại không đổi nên không có suất điện động cảm ứng.&quot;,&quot;Dòng từ pin không đổi nên từ thông qua cuộn trong điện thoại không đổi, e = 0 (trừ một xung rất ngắn lúc vừa nối): không sạc được. Đế sạc thật phải dùng dòng xoay chiều.&quot;,&quot;Pin mới hay cũ vẫn cho dòng một chiều gần như không đổi; điều quyết định là dòng có đổi hay không, không phải pin mạnh hay yếu.&quot;,&quot;Không phải chậm mà là không có: giữ K đóng ở thí nghiệm, kim đứng ở 0 dù dòng i₁ vẫn chạy.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-02-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 47 giây</p>
+<p class="tl-video-ten">Bật, giữ, ngắt công tắc ở cuộn 1</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-02-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-02-20261126.webp" controls preload="none" playsinline title="bật, giữ, ngắt công tắc ở cuộn 1" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Kim điện kế ở cuộn 2 lúc bật, lúc giữ đóng, lúc ngắt có gì khác nhau?</p>
 </div>
 
 
 
 
-
-
+<details class="tl-details" data-exp="tn-l12-ungdungcutu-02">
+<summary>🔬 Bấm xem: điện áp thứ cấp giảm theo khoảng cách</summary>
+<p><strong>Làm:</strong> quấn cuộn sơ cấp 200 vòng và cuộn thứ cấp 150 vòng trên hai ống nhựa cùng đường kính, đặt đồng trục; nối cuộn sơ cấp với máy phát xoay chiều $U_1 = 12$ V, cuộn thứ cấp với vôn kế xoay chiều; lần lượt chèn 1, 2, 3, 4 tấm bìa cứng dày 1 cm vào giữa hai cuộn. <strong>Quan sát:</strong> số đo ở bảng dưới; hai cuộn càng xa, điện áp càng tụt nhanh. <strong>Rút ra:</strong> từ thông rò tăng theo khe hở nên suất điện động cảm ứng trong cuộn thứ cấp nhỏ đi — đó là lí do sạc không dây phải áp sát.</p>
 <table class="tl-table">
 <thead>
 <tr><th>Khoảng cách $d$ (cm)</th><th>Điện áp thứ cấp (V)</th></tr>
@@ -1262,45 +1927,49 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><td>4</td><td>3,9</td></tr>
 </tbody>
 </table>
+<p><small>Số liệu minh hoạ, không phải số đo thật.</small></p>
+</details>
+
+
+<p><strong>Câu 2.</strong> $N_1 = 200$ vòng, $N_2 = 150$ vòng, $U_1 = 12$ V; coi hai cuộn ghép lí tưởng thì điện áp thứ cấp là:</p>
+<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl126-q3c" value="chac"> Chắc</label> <label><input type="radio" name="tl126-q3c" value="khong"> Không chắc</label></p>
+<div class="tl-quiz">
+<input type="radio" name="tl126-q3" id="tl126-q3a"><label for="tl126-q3a" class="tl-opt tl-no">A. 16 V</label>
+<input type="radio" name="tl126-q3" id="tl126-q3b"><label for="tl126-q3b" class="tl-opt tl-ok">B. 9,0 V</label>
+<input type="radio" name="tl126-q3" id="tl126-q3c"><label for="tl126-q3c" class="tl-opt tl-no">C. 12 V</label>
+<input type="radio" name="tl126-q3" id="tl126-q3d"><label for="tl126-q3d" class="tl-opt tl-no">D. 3 V</label>
+<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $U_2 = U_1\dfrac{N_2}{N_1} = 12 \times \dfrac{150}{200} = 9{,}0$ V — đúng hai cuộn của thí nghiệm vừa đọc.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai ứng với ba lỗi: <em>đảo tỉ số vòng</em> ($12 \times 200/150 = 16$ V), <em>tưởng máy biến áp không đổi điện áp</em> (12 V), và <em>lấy hiệu số vòng</em> ($12 \times 50/200 = 3$ V). Công thức đúng luôn là $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$, với $N_2$ là cuộn nối thiết bị cần nạp. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+</div>
+
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 480" role="img" aria-label="Sạc không dây: cuộn sơ cấp trong đế sạc và cuộn thứ cấp trong điện thoại rời nhau, ghép qua từ trường biến thiên; đồ thị số liệu minh hoạ: điện áp cuộn thứ cấp giảm từ 8,4 V xuống 3,9 V khi khoảng cách tăng từ 0 đến 4 cm, luôn dưới mức lí tưởng 9,0 V"><text x="12" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">a) Hai cuộn dây rời nhau</text><rect x="60" y="34" width="220" height="66" rx="8" fill="rgba(56,189,248,.12)" stroke="#38bdf8" stroke-width="2"/><text x="72" y="56" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">điện thoại</text><ellipse cx="170" cy="82" rx="62" ry="9" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="170" cy="82" rx="44" ry="6.5" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="170" cy="82" rx="26" ry="4" fill="none" stroke="#f87171" stroke-width="2"/><text x="292" y="72" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">cuộn thứ cấp</text><text x="292" y="90" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">(nối pin)</text><rect x="60" y="150" width="220" height="40" rx="6" fill="rgba(148,163,184,.16)" stroke="currentColor" stroke-width="2"/><ellipse cx="170" cy="168" rx="62" ry="9" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="170" cy="168" rx="44" ry="6.5" fill="none" stroke="#f87171" stroke-width="2"/><ellipse cx="170" cy="168" rx="26" ry="4" fill="none" stroke="#f87171" stroke-width="2"/><text x="292" y="164" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">cuộn sơ cấp</text><text x="292" y="182" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">(đế sạc, nối</text><text x="292" y="200" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">xoay chiều)</text><line x1="128" y1="156" x2="128" y2="96" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M123.0,104.7 L128.0,96.0 L133.0,104.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M133.0,147.3 L128.0,156.0 L123.0,147.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="170" y1="156" x2="170" y2="96" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M165.0,104.7 L170.0,96.0 L175.0,104.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M175.0,147.3 L170.0,156.0 L165.0,147.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="212" y1="156" x2="212" y2="96" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M207.0,104.7 L212.0,96.0 L217.0,104.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M217.0,147.3 L212.0,156.0 L207.0,147.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="220" y="132" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">B(t)</text><text x="12" y="240" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">b) Điện áp thứ cấp theo khoảng cách</text><line x1="70" y1="430" x2="70" y2="266" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M65.5,269.8 L70.0,262.0 L74.5,269.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="70" y1="430" x2="404" y2="430" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M400.2,425.5 L408.0,430.0 L400.2,434.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="80" y="270" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">U (V)</text><line x1="65" y1="382" x2="70" y2="382" stroke="currentColor" stroke-width="2" opacity="1"/><text x="61" y="387" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">3</text><line x1="65" y1="334" x2="70" y2="334" stroke="currentColor" stroke-width="2" opacity="1"/><text x="61" y="339" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">6</text><line x1="65" y1="286" x2="70" y2="286" stroke="currentColor" stroke-width="2" opacity="1"/><text x="61" y="291" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">9</text><text x="61" y="435" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">0</text><line x1="70" y1="286" x2="392" y2="286" stroke="#34d399" stroke-width="1.6" stroke-dasharray="6 5" opacity="1"/><text x="392" y="278" fill="#34d399" font-size="14" font-weight="700" text-anchor="end">lí tưởng 9,0 V</text><circle cx="70" cy="295.6" r="4.5" fill="#34d399"/><line x1="70" y1="430" x2="70" y2="435" stroke="currentColor" stroke-width="2" opacity="1"/><text x="70" y="452" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">0</text><circle cx="145" cy="316.4" r="4.5" fill="#34d399"/><line x1="145" y1="430" x2="145" y2="435" stroke="currentColor" stroke-width="2" opacity="1"/><text x="145" y="452" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">1</text><circle cx="220" cy="335.6" r="4.5" fill="#34d399"/><line x1="220" y1="430" x2="220" y2="435" stroke="currentColor" stroke-width="2" opacity="1"/><text x="220" y="452" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">2</text><circle cx="295" cy="353.2" r="4.5" fill="#34d399"/><line x1="295" y1="430" x2="295" y2="435" stroke="currentColor" stroke-width="2" opacity="1"/><text x="295" y="452" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">3</text><circle cx="370" cy="367.6" r="4.5" fill="#34d399"/><line x1="370" y1="430" x2="370" y2="435" stroke="currentColor" stroke-width="2" opacity="1"/><text x="370" y="452" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">4</text><polyline points="70,295.6 145,316.4 220,335.6 295,353.2 370,367.6" fill="none" stroke="#34d399" stroke-width="2.4"/><text x="226" y="394" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">số liệu minh hoạ</text><text x="428" y="470" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">d (cm)</text></svg><figcaption>Hình 2. Điện áp thứ cấp (số liệu minh hoạ) giảm khi hai cuộn xa nhau, luôn dưới mức lí tưởng.</figcaption></figure>
 
 <details class="tl-details tl-more">
 <summary>🤏 Vì sao đo 8,4 V mà tính ra 9,0 V?</summary>
-<p>Tỉ số vòng là $150/200 = 0{,}75$, nên máy biến áp lí tưởng phải cho $U_2 = 0{,}75 \times 12 = 9{,}0$ V. Đo được 8,4 V, lệch 0,6 V (khoảng 7%) — khoảng lệch này <em>có thật</em>, không phải làm sai: hai cuộn không có lõi sắt chung nên một phần từ thông của cuộn sơ cấp rò ra ngoài, không móc vòng qua cuộn thứ cấp. Thêm nữa, cuộn dây có điện trở, mối nối có điện trở tiếp xúc, và vôn kế xoay chiều có sai số ±0,1 V. Kết quả đo phải ghi kèm sai số: $U_2 = 8{,}4 \pm 0{,}1$ V. Giá trị lí tưởng 9,0 V nằm ngoài khoảng sai số, nghĩa là mô hình "máy biến áp lí tưởng" chỉ còn đúng gần đúng ở đây.</p>
+<p>Tỉ số vòng là $150/200 = 0{,}75$, nên máy biến áp lí tưởng phải cho $U_2 = 0{,}75 \times 12 = 9{,}0$ V. Đo được 8,4 V, lệch 0,6 V — khoảng lệch này <em>có thật</em>, không phải làm sai: hai cuộn không có lõi sắt chung nên một phần từ thông của cuộn sơ cấp rò ra ngoài, không móc vòng qua cuộn thứ cấp. Thêm nữa, cuộn dây có điện trở, mối nối có điện trở tiếp xúc, và vôn kế xoay chiều có sai số ±0,1 V. Kết quả đo phải ghi kèm sai số: $U_2 = 8{,}4 \pm 0{,}1$ V. Giá trị lí tưởng 9,0 V nằm ngoài khoảng sai số, nghĩa là mô hình "máy biến áp lí tưởng" chỉ còn đúng gần đúng ở đây.</p>
 </details>
 
-<p>⚠ Lỗi hay gặp: đảo tỉ số vòng — $N_2$ là cuộn nối thiết bị cần nạp.</p>
-
-<p><strong>Câu 2.</strong> $N_1 = 20$ vòng, $N_2 = 15$ vòng, $U_1 = 12$ V; coi hai cuộn ghép lí tưởng thì điện áp thứ cấp là:</p>
-<p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl126-q3c" value="chac"> Chắc</label> <label><input type="radio" name="tl126-q3c" value="khong"> Không chắc</label></p>
-<div class="tl-quiz">
-<input type="radio" name="tl126-q3" id="tl126-q3a"><label for="tl126-q3a" class="tl-opt tl-ok">A. 9,0 V</label>
-<input type="radio" name="tl126-q3" id="tl126-q3b"><label for="tl126-q3b" class="tl-opt tl-no">B. 16 V</label>
-<input type="radio" name="tl126-q3" id="tl126-q3c"><label for="tl126-q3c" class="tl-opt tl-no">C. 12 V</label>
-<input type="radio" name="tl126-q3" id="tl126-q3d"><label for="tl126-q3d" class="tl-opt tl-no">D. 3 V</label>
-<div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $U_2 = U_1\dfrac{N_2}{N_1} = 12 \times \dfrac{15}{20} = 9{,}0$ V — cùng tỉ số vòng 0,75 với thí nghiệm vừa đọc (200 và 150 vòng).</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai ứng với ba lỗi: <em>đảo tỉ số vòng</em> ($12 \times 20/15 = 16$ V), <em>tưởng máy biến áp không đổi điện áp</em> (12 V), và <em>lấy hiệu số vòng</em> ($12 \times 5/20 = 3$ V). Công thức đúng luôn là $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Sạc không dây truyền năng lượng thế nào? Hai cuộn tên gì, vì sao hiệu suất thấp?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Đế sạc: cuộn sơ cấp nối dòng xoay chiều; sau lưng điện thoại: cuộn thứ cấp nối pin; hai cuộn không chạm nhau.</li>
+<li>Từ trường biến thiên của cuộn sơ cấp sinh suất điện động cảm ứng ở cuộn thứ cấp: $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$.</li>
+<li>Không lõi sắt chung ⇒ nhiều từ thông rò ⇒ hiệu suất thấp.</li>
+</ul>
+</details>
 </div>
 
-<h4>3. Dòng điện Foucault — dòng xoáy trong khối kim loại</h4>
+<h4 data-tap="3.1-2">3. Dòng điện Foucault — dòng xoáy trong khối kim loại</h4>
 
 <p><strong>🔑 Khép kín trong khối · Hãm chuyển động · Toả nhiệt Joule</strong></p>
 
 <ul>
 <li><strong>Dòng điện Foucault</strong> (dòng xoáy) là dòng cảm ứng sinh ra trong lòng khối vật dẫn chuyển động trong từ trường hoặc nằm trong từ trường biến thiên.</li>
 <li>Dòng khép kín trong khối, cường độ lớn vì điện trở nhỏ.</li>
-<li>Hai tác dụng đi cùng nhau: <strong>lực hãm điện từ</strong> (Lenz: chống chuyển động) và <strong>toả nhiệt Joule</strong>:</li>
-</ul>
-<div class="tl-fx">
-<p class="tl-fx-name">Nhiệt Joule của dòng Foucault</p>
-<p>$$Q = I^2Rt$$</p>
-<ul class="tl-fx-def">
-<li><span class="tl-sym">$Q$</span><span>nhiệt lượng toả ra (J)</span></li>
-<li><span class="tl-sym">$I$</span><span>cường độ dòng điện (A)</span></li>
-<li><span class="tl-sym">$R$</span><span>điện trở của khối vật dẫn (Ω)</span></li>
-<li><span class="tl-sym">$t$</span><span>thời gian (s)</span></li>
-</ul>
-</div>
-<ul>
+<li>Hai tác dụng đi cùng nhau: <strong>lực hãm điện từ</strong> (Lenz: chống chuyển động) và <strong>toả nhiệt Joule</strong> $Q = I^2Rt.$</li>
 <li>Muốn giảm dòng Foucault có hại, lõi máy biến áp và lõi động cơ ghép từ lá thép mỏng sơn cách điện.</li>
 </ul>
 
@@ -1320,22 +1989,55 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 296" role="img" aria-label="Hai tấm nhôm dao động qua vùng từ trường vuông góc mặt tấm: tấm liền khối có dòng Foucault khép kín lớn nên tắt nhanh, tấm có rãnh xẻ bị cắt đường dòng nên dao động lâu hơn"><defs><marker id="f4-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f4-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f4-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f4-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="12" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">a) Tấm liền khối</text><line x1="110" y1="30" x2="110" y2="52" stroke="currentColor" stroke-width="1.5" opacity="1"/><rect x="50" y="52" width="120" height="110" rx="3" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><circle cx="110" cy="112" r="30" fill="rgba(56,189,248,.10)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 4"/><circle cx="96" cy="98" r="2.4" fill="#38bdf8"/><circle cx="96" cy="112" r="2.4" fill="#38bdf8"/><circle cx="96" cy="126" r="2.4" fill="#38bdf8"/><circle cx="110" cy="98" r="2.4" fill="#38bdf8"/><circle cx="110" cy="112" r="2.4" fill="#38bdf8"/><circle cx="110" cy="126" r="2.4" fill="#38bdf8"/><circle cx="124" cy="98" r="2.4" fill="#38bdf8"/><circle cx="124" cy="112" r="2.4" fill="#38bdf8"/><circle cx="124" cy="126" r="2.4" fill="#38bdf8"/><ellipse cx="126" cy="112" rx="34" ry="30" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M96.5,104.2 L92.0,112.0 L87.5,104.2" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M155.5,119.8 L160.0,112.0 L164.5,119.8" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60" y1="182" x2="150" y2="182" stroke="#fb923c" stroke-width="2.4"/><path d="M141.2,176.9 L150.0,182.0 L141.2,187.1" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="12" y="212" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">tấm chuyển động sang phải</text><text x="12" y="230" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">chấm: B vuông góc mặt tấm</text><text x="12" y="248" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">vòng dòng khép kín lớn</text><text x="12" y="266" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">→ hãm mạnh</text><text x="12" y="284" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">qua 6 lần · tắt 3,8 s</text><text x="232" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">b) Tấm có rãnh xẻ</text><line x1="330" y1="30" x2="330" y2="52" stroke="currentColor" stroke-width="1.5" opacity="1"/><rect x="272" y="52" width="116" height="50" rx="3" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><rect x="272" y="102" width="20" height="60" rx="2" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><rect x="296" y="102" width="20" height="60" rx="2" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><rect x="320" y="102" width="20" height="60" rx="2" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><rect x="344" y="102" width="20" height="60" rx="2" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><rect x="368" y="102" width="20" height="60" rx="2" fill="rgba(148,163,184,.22)" stroke="currentColor" stroke-width="2"/><circle cx="330" cy="112" r="30" fill="rgba(56,189,248,.10)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5 4"/><circle cx="316" cy="98" r="2.4" fill="#38bdf8"/><circle cx="316" cy="112" r="2.4" fill="#38bdf8"/><circle cx="316" cy="126" r="2.4" fill="#38bdf8"/><circle cx="330" cy="98" r="2.4" fill="#38bdf8"/><circle cx="330" cy="112" r="2.4" fill="#38bdf8"/><circle cx="330" cy="126" r="2.4" fill="#38bdf8"/><circle cx="344" cy="98" r="2.4" fill="#38bdf8"/><circle cx="344" cy="112" r="2.4" fill="#38bdf8"/><circle cx="344" cy="126" r="2.4" fill="#38bdf8"/><ellipse cx="306.0" cy="132" rx="7" ry="20" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M302.0,126.8 L299.0,132.0 L296.0,126.8" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M310.0,137.2 L313.0,132.0 L316.0,137.2" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><ellipse cx="330.0" cy="132" rx="7" ry="20" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M326.0,126.8 L323.0,132.0 L320.0,126.8" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M334.0,137.2 L337.0,132.0 L340.0,137.2" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><ellipse cx="354.0" cy="132" rx="7" ry="20" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M350.0,126.8 L347.0,132.0 L344.0,126.8" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M358.0,137.2 L361.0,132.0 L364.0,137.2" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="282" y1="182" x2="372" y2="182" stroke="#fb923c" stroke-width="2.4"/><path d="M363.2,176.9 L372.0,182.0 L363.2,187.1" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="232" y="212" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cùng khối lượng,</text><text x="232" y="230" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">cùng từ trường</text><text x="232" y="248" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">rãnh cắt đường dòng</text><text x="232" y="266" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">→ dòng nhỏ → hãm yếu</text><text x="232" y="284" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">qua 21 lần · tắt 13,3 s</text></svg><figcaption>Hình 4. Cùng khối lượng, cùng từ trường: tấm liền khối tắt nhanh, tấm có rãnh xẻ lâu hơn.</figcaption></figure>
+<!--video:tn-l12-udcamung-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l12-udcamung-03&quot;,&quot;ten&quot;:&quot;Nam châm rơi trong ống nhựa và ống đồng&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-03-20261126.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Nam châm rơi chậm trong ống đồng là do dòng điện cảm ứng (dòng Foucault) trong thành ống, không phải do ống đồng nặng hơn hay do đồng hút nam châm.&quot;,&quot;kiem&quot;:&quot;Hai ống rơi khác nhau thế nào?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Thả nam châm vào ống đồng. Nó rơi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.1,&quot;chu&quot;:&quot;Ống nhựa, ống đồng cùng cỡ; bấm giờ.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:13.5,&quot;chu&quot;:&quot;Ba lần đo: ống nhựa ≈ 0,25 s; ống đồng ≈ 1,9 s, gần 8 lần lâu hơn.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:21.6,&quot;chu&quot;:&quot;Nam châm rơi làm từ thông qua thành ống đồng đổi, sinh dòng Foucault; lực từ của dòng này hướng lên, cản nam châm. Đồng không hút nam châm: để yên sát nhau thì không có lực.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.7,&quot;chu&quot;:&quot;Chưa đo được độ lớn dòng Foucault; bấm tay khó đo chính xác 0,25 s.&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9,&quot;cau_hoi&quot;:&quot;Trong ống đồng, nam châm rơi:&quot;,&quot;chon&quot;:[&quot;A. Như trong ống nhựa&quot;,&quot;B. Chậm hẳn, vẫn ra hết đáy ống&quot;,&quot;C. Dính lại giữa ống&quot;,&quot;D. Nhanh hơn ống nhựa&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Từ thông qua thành ống đồng thay đổi sinh dòng Foucault; lực từ của dòng này cản nam châm nên nó rơi chậm hẳn nhưng vẫn ra khỏi ống.&quot;,&quot;giai_thich_sai&quot;:&quot;Thử nghĩ: khi nam châm rơi, từ thông qua thành ống đồng có thay đổi không?&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:44,&quot;cau_hoi&quot;:&quot;Lật nam châm cho cực S ở dưới rồi thả vào đúng ống đồng đó. Thời gian rơi khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 0,25 s&quot;,&quot;B. Lâu hơn 1,9 s&quot;,&quot;C. Vẫn khoảng 1,9 s&quot;,&quot;D. Dừng giữa ống&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;Lật nam châm thì dòng Foucault cũng đổi chiều theo, lực từ vẫn chống lại chuyển động rơi; nó không mất đi để nam châm rơi tự do.&quot;,&quot;Độ lớn từ trường và tốc độ không đổi khi lật, nên lực cản cũng không lớn hơn.&quot;,&quot;Đổi cực thì dòng Foucault đổi chiều, nhưng theo Lenz lực từ vẫn hướng lên, độ lớn như cũ: vẫn rơi khoảng 1,9 s.&quot;,&quot;Lực cản chỉ có khi nam châm đang chuyển động; nếu nó dừng thì hết lực cản, trọng lực lại kéo nó xuống.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-03-20261126.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Nam châm rơi trong ống nhựa và ống đồng</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-03-20261126.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-udcamung-03-20261126.webp" controls preload="none" playsinline title="Nam châm rơi trong ống nhựa và ống đồng" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Thời gian rơi qua hai ống khác nhau thế nào?</p>
+</div>
+<details class="tl-details" data-exp="tn-l12-udcamung-03">
+<summary>🔬 Thí nghiệm: nam châm rơi trong ống nhựa và ống đồng (mở sau khi xem video)</summary>
+<ol class="tl-steps">
+<li><strong>Giả thuyết cần kiểm:</strong> nam châm rơi chậm trong ống đồng là do dòng Foucault trong thành ống, không phải do ống hẹp.</li>
+<li><strong>Dự đoán nếu giả thuyết đúng:</strong> ống nhựa không dẫn điện thì nam châm rơi gần như tự do; ống đồng làm nam châm rơi chậm hẳn nhưng vẫn ra khỏi đáy ống.</li>
+<li><strong>Dụng cụ và cách đo:</strong> (1) ống nhựa và (2) ống đồng cùng dài 30 cm, cùng đường kính trong; (3) nam châm viên nhỏ lọt ống; (4) đồng hồ bấm giây (bấm tay sai khoảng ±0,1 s); (5) giá giữ ống thẳng đứng. Thả nam châm ở miệng trên, bấm giờ tới lúc nam châm ra khỏi đáy; mỗi ống làm 3 lần.</li>
+<li><strong>Quan sát</strong> (số liệu minh hoạ từ mô hình)<strong>:</strong> ống nhựa: 0,25 · 0,24 · 0,26 s; ống đồng: 1,8 · 2,1 · 1,9 s; nam châm không dính vào thành ống đồng.</li>
+<li><strong>Rút ra:</strong> kết quả ủng hộ giả thuyết. Trung bình khoảng 0,25 s và 1,9 s. Ống nhựa gần như rơi tự do: $t = \sqrt{2h/g} \approx 0{,}25$ s. Thành ống đồng dẫn điện: nam châm đi qua làm từ thông qua từng vòng thành ống đổi, sinh dòng Foucault; theo định luật Lenz lực từ chống lại chuyển động. <strong>Bỏ qua</strong> lực cản không khí; <strong>coi rằng</strong> nam châm rơi dọc trục ống, không xoay.</li>
+<li><strong>Chưa nói được gì:</strong> không đo được cường độ dòng Foucault; phép so với ống nhựa chưa loại được ý "đồng hút nam châm" (muốn loại phải đưa nam châm sát một thanh đồng đứng yên). Nam châm xoay hoặc chạm thành ống làm thời gian đo <em>dài hơn</em>.</li>
+</ol>
+</details>
+
+<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-ung-dung-cam-ung-dien-tu/hinh-tam-foucault-lien-khoi-ranh-xe.webp" alt="Ba tấm kim loại treo dao động giữa hai cực nam châm: a) tấm liền khối có dòng Foucault khép kín, b) tấm xẻ rãnh, c) tấm không dẫn điện" loading="lazy" width="1000" height="653"><figcaption>Hình 3. a) liền khối: hãm mạnh; b) xẻ rãnh: hãm ít; c) không dẫn điện: không hãm.<br>Pivot = trục treo; v = vận tốc.</figcaption></figure>
+<ol class="tl-fns"><li id="tl-fn-h3">Hình: OpenStax, College Physics 2e, Hình 23.12 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 3.</strong> Tấm nhôm liền khối dao động giữa hai cực nam châm tắt rất nhanh; thay bằng tấm có rãnh xẻ thì lâu hơn. Vì sao?</p>
 <div class="tl-quiz">
-<input type="radio" name="tl126-q4" id="tl126-q4a"><label for="tl126-q4a" class="tl-opt tl-no">A. Tấm có rãnh xẻ nhẹ hơn nên ít bị lực hãm hơn</label>
-<input type="radio" name="tl126-q4" id="tl126-q4b"><label for="tl126-q4b" class="tl-opt tl-ok">B. Rãnh cắt đường dòng Foucault, điện trở tăng nên dòng nhỏ, lực hãm yếu</label>
-<input type="radio" name="tl126-q4" id="tl126-q4c"><label for="tl126-q4c" class="tl-opt tl-no">C. Rãnh làm tấm nhôm không còn nằm trong từ trường nữa</label>
-<input type="radio" name="tl126-q4" id="tl126-q4d"><label for="tl126-q4d" class="tl-opt tl-no">D. Rãnh làm tấm dẫn điện tốt hơn nên dòng lớn hơn</label>
+<input type="radio" name="tl126-q4" id="tl126-q4a"><label for="tl126-q4a" class="tl-opt tl-ok">A. Rãnh cắt đường dòng xoáy, điện trở tăng nên lực hãm yếu</label>
+<input type="radio" name="tl126-q4" id="tl126-q4b"><label for="tl126-q4b" class="tl-opt tl-no">B. Tấm có rãnh nhẹ hơn nên lực hãm tác dụng lên nó yếu</label>
+<input type="radio" name="tl126-q4" id="tl126-q4c"><label for="tl126-q4c" class="tl-opt tl-no">C. Rãnh làm phần lớn tấm nhôm ra khỏi vùng từ trường</label>
+<input type="radio" name="tl126-q4" id="tl126-q4d"><label for="tl126-q4d" class="tl-opt tl-no">D. Rãnh làm tấm dẫn điện tốt hơn nên dòng xoáy mạnh hơn</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Lực hãm đến từ dòng điện cảm ứng, không đến từ khối lượng. Rãnh xẻ cắt đường dòng khép kín, làm điện trở tăng, dòng giảm, nên lực hãm yếu đi rõ rệt.</p></div>
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Đừng quy cho khối lượng: rãnh xẻ chỉ lấy đi vài gam nhôm, không thể làm dao động kéo dài gấp hơn ba lần. Cũng không phải tấm "ra khỏi từ trường" — phần nhôm giữa hai cực vẫn nằm nguyên trong đó. Chìa khoá là <em>điện trở của mạch dòng Foucault</em>: rãnh cắt đường dòng thì điện trở tăng, dòng giảm, lực hãm yếu. Chọn lại nhé.</p></div>
 </div>
 </div>
 
-<h4>4. Bếp từ — đun nóng không cần ngọn lửa</h4>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Dòng điện Foucault là gì, có hai tác dụng nào? Giảm dòng có hại bằng cách nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Dòng Foucault: dòng cảm ứng trong lòng khối vật dẫn chuyển động trong từ trường hoặc nằm trong từ trường biến thiên; lớn vì điện trở nhỏ.</li>
+<li>Hai tác dụng: lực hãm (Lenz, chống chuyển động) và toả nhiệt Joule $Q = I^2Rt$.</li>
+<li>Giảm dòng có hại: lõi máy biến áp, lõi động cơ ghép từ lá thép mỏng sơn cách điện.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.3">4. Bếp từ — đun nóng không cần ngọn lửa</h4>
 
 <p><strong>🔑 Từ trường đổi nhanh · Dòng xoáy trong đáy · Toả nhiệt Joule</strong></p>
 
@@ -1347,18 +2049,18 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l12-ungdungcutu-03">
 <p class="tl-label">🔬 Thí nghiệm đo: hiệu suất bếp từ khi đun 1 lít nước</p>
 <ol class="tl-steps">
-<li><strong>Giả thuyết cần kiểm:</strong> nhiệt sinh ngay trong đáy nồi kim loại do dòng điện xoáy (dòng Foucault), mặt kính chỉ ấm do nồi truyền xuống, nên bếp từ có hiệu suất cao hơn bếp điện trở.</li>
-<li><strong>Dự đoán nếu đúng:</strong> cùng nồi, cùng công suất và thời gian, nước trên bếp từ nóng hơn; mặt bếp từ sát mép nồi mát hơn hẳn bếp điện trở.</li>
+<li><strong>Giả thuyết cần kiểm:</strong> nhiệt sinh ngay trong đáy nồi (dòng Foucault), mặt kính chỉ ấm do nồi truyền xuống, nên bếp từ hiệu suất cao hơn bếp điện trở.</li>
+<li><strong>Dự đoán nếu đúng:</strong> cùng nồi, công suất, thời gian: nước trên bếp từ nóng hơn, mặt bếp sát mép nồi mát hơn hẳn.</li>
 <li><strong>Dụng cụ và cách đo:</strong>
 <details class="tl-details tl-more">
 <summary>Bấm xem dụng cụ và 3 bước</summary>
 <p>Bếp từ và bếp điện trở cùng ghi 2 000 W, oát kế cắm giữa ổ điện và bếp, nồi thép đáy nhiễm từ có nắp, 1,0 lít nước, nhiệt kế que, nhiệt kế hồng ngoại, đồng hồ bấm giây.</p>
 <p><strong>Làm:</strong> (1) Rót 1,0 lít nước ở nhiệt độ $t_1$ vào nồi, đậy nắp, bật bếp từ, đọc công suất $P$ trên oát kế. (2) Sau $\tau = 120$ s, khuấy rồi đọc nhiệt độ $t_2$ của nước, đo mặt kính sát mép nồi. (3) Đối chứng: để nồi nguội, thay nước mới, đặt lên bếp điện trở và làm lại (1), (2). Tính hiệu suất $H = \dfrac{mc\Delta t}{P\tau}$ cho mỗi bếp.</p>
-</details>
-<strong>Coi rằng</strong> $c = 4\,180$ J/(kg·K) không đổi. <strong>Bỏ qua</strong> nhiệt làm nóng nồi và nhiệt mất ra không khí.</li>
+<p><strong>Coi rằng</strong> $c = 4\,180$ J/(kg·K) không đổi. <strong>Bỏ qua</strong> nhiệt làm nóng nồi và nhiệt mất ra không khí.</p>
+</details></li>
 <li><strong>Quan sát:</strong> sau 120 s, nước lên 72,6 °C (bếp từ) và 60,2 °C (bếp điện trở); mặt bếp sát mép nồi 38 °C và 260 °C.</li>
-<li><strong>Rút ra:</strong> kết quả <strong>ủng hộ giả thuyết</strong>. Từ trường biến thiên xuyên qua mặt kính sinh dòng Foucault trong đáy nồi, dòng này toả nhiệt Joule.</li>
-<li><strong>Chưa nói được gì:</strong> hiệu suất đo được là con số gộp, không tách được nhiệt nồi giữ và nhiệt mất ra không khí; chưa thử nồi nhôm, thuỷ tinh.</li>
+<li><strong>Rút ra:</strong> kết quả <strong>ủng hộ giả thuyết</strong> (cơ chế: Hình 4).</li>
+<li><strong>Chưa nói được gì:</strong> hiệu suất đo được là con số gộp, không tách được nhiệt nồi giữ và nhiệt mất ra ngoài; chưa thử nồi nhôm, thuỷ tinh.</li>
 </ol>
 </div>
 <!--video:tn-l12-ungdungcutu-03-->
@@ -1396,22 +2098,33 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><small>Số liệu minh hoạ, không phải số đo thật: nhiệt độ nước tính từ mô hình $mc\Delta t = H P\tau$ với $c = 4\,180$ J/(kg·K), mỗi bếp một giá trị $H$ cố định; nhiệt độ mặt bếp lấy theo giá trị tiêu biểu.</small></p>
 </details>
 
-<figure class="fig" data-tl="1"><svg viewBox="0 0 440 252" role="img" aria-label="Mặt cắt bếp từ: cuộn dây dưới mặt kính tạo từ trường biến thiên xuyên vào đáy nồi gang, sinh dòng Foucault dạng vòng đồng tâm và toả nhiệt trong đáy nồi"><defs><marker id="f1-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f87171"/></marker><marker id="f1-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#38bdf8"/></marker><marker id="f1-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="f1-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker></defs><text x="14" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Bếp từ: nhiệt sinh ngay trong đáy nồi</text><rect x="130" y="50" width="180" height="54" rx="0" fill="rgba(56,189,248,.18)" stroke="none" stroke-width="0"/><text x="170" y="72" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">nước</text><rect x="120" y="44" width="10" height="66" rx="3" fill="rgba(251,146,60,.20)" stroke="#fb923c" stroke-width="2"/><rect x="310" y="44" width="10" height="66" rx="3" fill="rgba(251,146,60,.20)" stroke="#fb923c" stroke-width="2"/><rect x="120" y="104" width="200" height="16" rx="6" fill="rgba(251,146,60,.30)" stroke="#fb923c" stroke-width="2"/><text x="326" y="116" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">đáy nồi gang</text><rect x="60" y="124" width="320" height="9" rx="3" fill="rgba(148,163,184,.28)" stroke="currentColor" stroke-width="1.2"/><text x="14" y="150" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">mặt kính</text><text x="14" y="166" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">(cách điện)</text><circle cx="167.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="164.0" y1="146.5" x2="171.0" y2="153.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="164.0" y1="153.5" x2="171.0" y2="146.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="182.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="179.0" y1="146.5" x2="186.0" y2="153.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="179.0" y1="153.5" x2="186.0" y2="146.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="197.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="194.0" y1="146.5" x2="201.0" y2="153.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="194.0" y1="153.5" x2="201.0" y2="146.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="212.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="209.0" y1="146.5" x2="216.0" y2="153.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="209.0" y1="153.5" x2="216.0" y2="146.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="227.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="227.5" cy="150" r="2.2" fill="#f87171"/><circle cx="242.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="242.5" cy="150" r="2.2" fill="#f87171"/><circle cx="257.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="257.5" cy="150" r="2.2" fill="#f87171"/><circle cx="272.5" cy="150" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="272.5" cy="150" r="2.2" fill="#f87171"/><text x="296" y="160" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">cuộn dây</text><text x="296" y="176" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dòng xoay chiều</text><line x1="190" y1="138" x2="190" y2="100" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M185.0,108.7 L190.0,100.0 L195.0,108.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M195.0,129.3 L190.0,138.0 L185.0,129.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="220" y1="138" x2="220" y2="100" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M215.0,108.7 L220.0,100.0 L225.0,108.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M225.0,129.3 L220.0,138.0 L215.0,129.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="250" y1="138" x2="250" y2="100" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M245.0,108.7 L250.0,100.0 L255.0,108.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M255.0,129.3 L250.0,138.0 L245.0,129.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="262" y="94" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">B(t)</text><ellipse cx="220" cy="112" rx="86" ry="6" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M309.5,105.9 L306.0,112.0 L302.5,105.9" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M130.5,118.1 L134.0,112.0 L137.5,118.1" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><ellipse cx="220" cy="112" rx="46" ry="6" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="5 4"/><path d="M269.5,105.9 L266.0,112.0 L262.5,105.9" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M170.5,118.1 L174.0,112.0 L177.5,118.1" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="142" y1="100" x2="142" y2="82" stroke="#f87171" stroke-width="2"/><path d="M137.6,89.6 L142.0,82.0 L146.4,89.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="298" y1="100" x2="298" y2="82" stroke="#f87171" stroke-width="2"/><path d="M293.6,89.6 L298.0,82.0 L302.4,89.6" fill="none" stroke="#f87171" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="200" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">từ trường biến thiên xuyên qua mặt kính</text><text x="14" y="220" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">dòng Foucault: vòng tròn đồng tâm trong đáy nồi</text><text x="14" y="240" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dòng đó toả nhiệt (Joule) làm nồi nóng lên</text></svg><figcaption>Hình 1. Từ trường biến thiên xuyên qua mặt kính, sinh dòng Foucault toả nhiệt ngay trong đáy nồi gang.</figcaption></figure>
+<figure class="fig" data-tl="1"><svg viewBox="0 0 440 288" role="img" aria-label="Mặt cắt bếp từ: cuộn dây dưới mặt kính tạo từ trường biến thiên xuyên vào đáy nồi gang, sinh dòng Foucault dạng vòng khép kín trong đáy nồi và toả nhiệt vào nước"><text x="14" y="20" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Bếp từ: nhiệt sinh ngay trong đáy nồi</text><rect x="120" y="48" width="200" height="56" rx="0" fill="rgba(56,189,248,.16)" stroke="none" stroke-width="0"/><rect x="110" y="40" width="10" height="96" rx="3" fill="rgba(251,146,60,.20)" stroke="#fb923c" stroke-width="2"/><rect x="320" y="40" width="10" height="96" rx="3" fill="rgba(251,146,60,.20)" stroke="#fb923c" stroke-width="2"/><rect x="110" y="104" width="220" height="32" rx="3" fill="rgba(251,146,60,.28)" stroke="#fb923c" stroke-width="2"/><text x="220" y="66" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="middle">nước</text><line x1="146" y1="102" x2="146" y2="78" stroke="#f87171" stroke-width="2.4"/><path d="M140.9,86.8 L146.0,78.0 L151.1,86.8" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="146" y="72" fill="#f87171" font-size="14" font-weight="600" text-anchor="middle">nhiệt</text><line x1="294" y1="102" x2="294" y2="78" stroke="#f87171" stroke-width="2.4"/><path d="M288.9,86.8 L294.0,78.0 L299.1,86.8" fill="none" stroke="#f87171" stroke-width="2.4" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="294" y="72" fill="#f87171" font-size="14" font-weight="600" text-anchor="middle">nhiệt</text><text x="336" y="126" fill="#fb923c" font-size="14" font-weight="600" text-anchor="start">đáy nồi gang</text><rect x="100" y="140" width="280" height="10" rx="3" fill="rgba(148,163,184,.28)" stroke="currentColor" stroke-width="1.2"/><text x="14" y="150" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">mặt kính</text><text x="14" y="168" fill="currentColor" font-size="14" font-weight="600" text-anchor="start">(cách điện)</text><circle cx="167.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="164.0" y1="174.5" x2="171.0" y2="181.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="164.0" y1="181.5" x2="171.0" y2="174.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="182.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="179.0" y1="174.5" x2="186.0" y2="181.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="179.0" y1="181.5" x2="186.0" y2="174.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="197.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="194.0" y1="174.5" x2="201.0" y2="181.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="194.0" y1="181.5" x2="201.0" y2="174.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="212.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><line x1="209.0" y1="174.5" x2="216.0" y2="181.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><line x1="209.0" y1="181.5" x2="216.0" y2="174.5" stroke="#f87171" stroke-width="1.6" opacity="1"/><circle cx="227.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="227.5" cy="178" r="2.2" fill="#f87171"/><circle cx="242.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="242.5" cy="178" r="2.2" fill="#f87171"/><circle cx="257.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="257.5" cy="178" r="2.2" fill="#f87171"/><circle cx="272.5" cy="178" r="6" fill="none" stroke="#f87171" stroke-width="2"/><circle cx="272.5" cy="178" r="2.2" fill="#f87171"/><text x="292" y="184" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">cuộn dây</text><text x="292" y="202" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dòng xoay chiều</text><line x1="170" y1="168" x2="170" y2="90" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M165.0,98.7 L170.0,90.0 L175.0,98.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M175.0,159.3 L170.0,168.0 L165.0,159.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="220" y1="168" x2="220" y2="90" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M215.0,98.7 L220.0,90.0 L225.0,98.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M225.0,159.3 L220.0,168.0 L215.0,159.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="270" y1="168" x2="270" y2="90" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4"/><path d="M265.0,98.7 L270.0,90.0 L275.0,98.7" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><path d="M275.0,159.3 L270.0,168.0 L265.0,159.3" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="282" y="164" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">B(t)</text><ellipse cx="220" cy="120" rx="92" ry="11" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M184.0,125.7 L191.6,130.5 L183.6,134.7" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><ellipse cx="220" cy="120" rx="46" ry="6" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/><path d="M230.7,121.5 L238.7,125.5 L231.2,130.4" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="14" y="236" fill="#38bdf8" font-size="14" font-weight="600" text-anchor="start">từ trường B(t) đổi chiều liên tục, xuyên qua kính</text><text x="14" y="256" fill="#34d399" font-size="14" font-weight="600" text-anchor="start">dòng Foucault: vòng khép kín trong đáy nồi</text><text x="14" y="276" fill="#f87171" font-size="14" font-weight="600" text-anchor="start">dòng đó toả nhiệt Joule: nồi nóng, nước sôi</text></svg><figcaption>Hình 4. Từ trường biến thiên xuyên qua mặt kính, sinh dòng Foucault toả nhiệt ngay trong đáy nồi gang.</figcaption></figure>
 
 
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Tự kiểm tra ngay</p>
 <p><strong>Câu 4.</strong> Về thí nghiệm trên, phát biểu nào <strong>sai</strong>?</p>
-<p>⚠ Khung: hiện tượng – kết luận – cơ chế – giới hạn.</p>
 <div class="tl-quiz">
 <input type="radio" name="tl126-q5" id="tl126-q5a"><label for="tl126-q5a" class="tl-opt tl-no">A. Cùng 120 s, nước trên bếp từ nóng hơn trên bếp điện trở</label>
 <input type="radio" name="tl126-q5" id="tl126-q5b"><label for="tl126-q5b" class="tl-opt tl-no">B. Kết quả ủng hộ giả thuyết: nhiệt sinh ngay trong đáy nồi</label>
 <input type="radio" name="tl126-q5" id="tl126-q5c"><label for="tl126-q5c" class="tl-opt tl-ok">C. Từ trường không đổi cũng sinh được dòng xoáy trong đáy nồi</label>
 <input type="radio" name="tl126-q5" id="tl126-q5d"><label for="tl126-q5d" class="tl-opt tl-no">D. Phép đo không tách được nhiệt nồi giữ và nhiệt mất ra ngoài</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng: ý C sai.</strong> Dòng Foucault chỉ sinh ra khi từ thông qua đáy nồi <em>biến thiên</em>, nên cuộn dây phải nuôi bằng dòng xoay chiều tần số cao; từ trường không đổi không sinh dòng nào. A là hiện tượng đọc từ bảng, B là kết luận, D là giới hạn của phép đo: cả ba đúng, đúng kiểu bốn ý a)–d) của một câu Phần II trong đề thi tốt nghiệp.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> A là hiện tượng: 72,6 °C so với 60,2 °C trong bảng. B là kết luận rút từ hiện tượng đó và nhiệt độ mặt bếp. D là giới hạn: hiệu suất đo được là con số gộp. Ý sai nằm ở <em>cơ chế</em>: muốn có dòng cảm ứng thì từ thông phải thế nào? Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Soát theo khung hiện tượng – kết luận – cơ chế – giới hạn. A là hiện tượng: 72,6 °C so với 60,2 °C trong bảng. B là kết luận rút từ hiện tượng đó và nhiệt độ mặt bếp. D là giới hạn: hiệu suất đo được là con số gộp. Ý sai nằm ở <em>cơ chế</em>: muốn có dòng cảm ứng thì từ thông phải thế nào? Chọn lại nhé.</p></div>
 </div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Bếp từ làm nóng nồi ở đâu, nhờ đâu?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·3 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Cuộn dây nuôi bằng dòng xoay chiều tần số cao (20–30 kHz) ⇒ từ thông qua đáy nồi biến thiên ⇒ dòng Foucault trong đáy nồi toả nhiệt Joule.</li>
+<li>Nhiệt sinh ngay trong đáy nồi; mặt kính chỉ ấm nhờ nồi truyền xuống.</li>
+</ul>
+</details>
 </div>
 
 <h3>III. Ba cái bẫy sập nhiều nhất</h3>
@@ -1419,49 +2132,28 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 1: "bếp từ truyền nhiệt từ mặt bếp sang nồi"</h4>
 
-<p>Cách nghĩ này đúng với bếp điện, sai với bếp từ: bếp từ không có mâm nóng.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Bếp điện (mâm nóng)</th><th>Bếp từ (cảm ứng)</th></tr>
-</thead>
-<tbody>
-<tr><td>Mâm nóng đỏ, truyền nhiệt sang nồi</td><td>Cuộn dây tạo từ trường biến thiên</td></tr>
-<tr><td>Mặt bếp rất nóng</td><td>Mặt kính mát, chỉ ấm nhờ nồi</td></tr>
-<tr><td>Dùng được mọi loại nồi</td><td>Chỉ nồi đáy nhiễm từ: gang, thép</td></tr>
-</tbody>
-</table>
+<p>Cách nghĩ này đúng với bếp điện, sai với bếp từ: bếp từ không có mâm nóng, chủ yếu đun nồi đáy nhiễm từ (gang, thép).</p>
 </div>
 
 <details class="tl-details tl-more">
 <summary>👀 Tự kiểm tra: lon nhôm, vì sao mãi không sôi?</summary>
-<p>Nhôm không nhiễm từ (không tập trung được từ thông) và có điện trở suất thấp. Dòng Foucault vẫn sinh ra trong nhôm, nhưng công suất toả nhiệt rất nhỏ so với nồi gang, thép từ, nên không đun nóng đáng kể. Muốn đun nồi nhôm trên bếp từ phải lót thêm một tấm thép mỏng dưới đáy để tấm thép hứng từ trường và nóng lên.</p>
+<p>Nhìn $P = e^2/R$ dễ tưởng nhôm điện trở nhỏ thì nóng mạnh hơn. Nhưng $e$ trong đáy nhôm nhỏ: nhôm không nhiễm từ nên không gom được từ thông qua đáy. Bếp lại chỉnh tần số cho nồi sắt từ, nên với nhôm công suất toả nhiệt rất nhỏ, không đun nóng đáng kể. Muốn đun nồi nhôm trên bếp từ phải lót thêm một tấm thép mỏng dưới đáy để tấm thép hứng từ trường và nóng lên.</p>
 </details>
 
 <div class="tl-trap">
 <h4>Bẫy 2: "cứ ở trong từ trường là có dòng Foucault"</h4>
 
-<p>Điều kiện là <strong>từ thông qua khối phải biến thiên</strong>: nam châm mạnh đứng yên cạnh tấm nhôm cũng không gây dòng.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Từ thông không đổi</th><th>Từ thông biến thiên</th></tr>
-</thead>
-<tbody>
-<tr><td>Nam châm đứng yên, tấm nhôm đứng yên</td><td>Tấm nhôm chuyển động trong từ trường (hoặc từ trường biến thiên)</td></tr>
-<tr><td>Không có dòng cảm ứng; $\Delta\Phi/\Delta t = 0$</td><td>Có dòng Foucault: lực hãm, toả nhiệt; $\Delta\Phi/\Delta t \ne 0$</td></tr>
-</tbody>
-</table>
+<p>Nhiều bạn nghĩ: kim loại nằm trong từ trường mạnh là có dòng xoáy.</p>
 
 <p><strong>Câu 5.</strong> Trường hợp nào sau đây xuất hiện dòng điện Foucault trong một tấm kim loại?</p>
 <p class="tl-conf">Em chắc bao nhiêu? <label><input type="radio" name="tl126-q6c" value="chac"> Chắc</label> <label><input type="radio" name="tl126-q6c" value="khong"> Không chắc</label></p>
 <div class="tl-quiz">
-<input type="radio" name="tl126-q6" id="tl126-q6a"><label for="tl126-q6a" class="tl-opt tl-no">A. Tấm nhôm đặt yên cạnh nam châm đứng yên</label>
-<input type="radio" name="tl126-q6" id="tl126-q6b"><label for="tl126-q6b" class="tl-opt tl-ok">B. Tấm nhôm rơi qua từ trường mạnh giữa hai cực nam châm</label>
-<input type="radio" name="tl126-q6" id="tl126-q6c"><label for="tl126-q6c" class="tl-opt tl-no">C. Tấm nhôm đặt trong lò nướng nóng</label>
-<input type="radio" name="tl126-q6" id="tl126-q6d"><label for="tl126-q6d" class="tl-opt tl-no">D. Tấm nhôm nối hai đầu với viên pin</label>
+<input type="radio" name="tl126-q6" id="tl126-q6a"><label for="tl126-q6a" class="tl-opt tl-no">A. Tấm nhôm đặt yên giữa hai cực nam châm đứng yên</label>
+<input type="radio" name="tl126-q6" id="tl126-q6b"><label for="tl126-q6b" class="tl-opt tl-no">B. Tấm nhôm có hai đầu nối với hai cực viên pin</label>
+<input type="radio" name="tl126-q6" id="tl126-q6c"><label for="tl126-q6c" class="tl-opt tl-no">C. Tấm nhôm đặt trong lò nướng đang nóng đỏ</label>
+<input type="radio" name="tl126-q6" id="tl126-q6d"><label for="tl126-q6d" class="tl-opt tl-ok">D. Tấm nhôm rơi qua khe giữa hai cực nam châm</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> Tấm nhôm rơi qua từ trường thì từ thông qua nó biến thiên liên tục, sinh dòng Foucault và lực hãm hướng lên — tấm nhôm rơi chậm hẳn so với tấm bìa cùng kích thước.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Điều kiện là <em>từ thông biến thiên</em>, chứ không phải "có mặt trong từ trường". A: từ thông không đổi nên không có dòng. C: nóng là do truyền nhiệt, không liên quan cảm ứng. D: đó là dòng do pin đẩy qua, không phải dòng cảm ứng. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Điều kiện là <em>từ thông biến thiên</em>, chứ không phải "có mặt trong từ trường". A: từ thông không đổi nên không có dòng. B: đó là dòng do pin đẩy qua, không phải dòng cảm ứng. C: nóng là do truyền nhiệt, không liên quan cảm ứng. Nếu em đã chọn <em>Chắc</em> mà vẫn sai, đây là chỗ cần xem lại nhất.</p></div>
 </div>
 </div>
 
@@ -1469,16 +2161,6 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <h4>Bẫy 3: "phanh điện từ dừng được xe ở mọi tốc độ"</h4>
 
 <p>Suất điện động cảm ứng tỉ lệ với <em>tốc độ biến thiên</em> từ thông, nên lực hãm yếu dần khi xe chậm.</p>
-
-<table class="tl-table">
-<thead>
-<tr><th>Phanh điện từ</th><th>Phanh ma sát</th></tr>
-</thead>
-<tbody>
-<tr><td>Mạnh khi nhanh, yếu khi chậm</td><td>Gần như không đổi ở mọi tốc độ</td></tr>
-<tr><td>Không cọ vào nhau, không mòn</td><td>Má phanh mòn, nóng, phải thay</td></tr>
-</tbody>
-</table>
 </div>
 
 <details class="tl-details tl-more">
@@ -1486,39 +2168,35 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Phanh điện từ chỉ hãm mạnh khi tốc độ biến thiên từ thông còn lớn; khi xe gần dừng, lực hãm gần như triệt tiêu nên không thể giữ xe đứng yên trên dốc. Nó được dùng để hãm bớt tốc độ trên đường đèo dài (đỡ nóng má phanh), còn việc dừng hẳn và giữ xe là của phanh ma sát.</p>
 </details>
 
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Bếp từ dùng nồi gì? Khi nào có dòng Foucault? Vì sao xe vẫn cần phanh ma sát?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 4·1 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Bếp từ không có mâm nóng; dùng nồi đáy nhiễm từ (gang, thép).</li>
+<li>Có dòng Foucault chỉ khi từ thông qua khối <strong>biến thiên</strong>.</li>
+<li>Phanh điện từ yếu dần khi xe chậm; dừng hẳn, giữ xe trên dốc là việc của phanh ma sát.</li>
+</ul>
+</details>
+</div>
+
 <h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-<p>Nói bằng lời của em trước, rồi mới bấm xem.</p>
-
 <details class="tl-details tl-more">
-<summary>1. Dây đàn thép dao động thành dòng điện thế nào?</summary>
-<p><strong>Dây thép rung · Từ thông đổi · Dòng cùng tần số.</strong> Dây thép bị nam châm từ hoá và dao động ngay trên cuộn dây; từ thông qua cuộn dây biến thiên nên xuất hiện suất điện động cảm ứng, tạo dòng điện xoay chiều đúng bằng tần số dao động của dây.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>2. Sạc không dây theo nguyên lí nào? Hai cuộn dây tên gì?</summary>
-<p><strong>Nguyên lí máy biến áp.</strong> Cuộn sơ cấp nằm trong đế sạc, nối với dòng điện xoay chiều; cuộn thứ cấp nằm sau lưng điện thoại, nối với pin. Từ trường biến thiên của cuộn sơ cấp làm từ thông qua cuộn thứ cấp biến thiên, sinh suất điện động cảm ứng nạp pin.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>3. Viết công thức suất điện động cảm ứng và máy biến áp lí tưởng.</summary>
+<summary>1. Viết công thức suất điện động cảm ứng và máy biến áp lí tưởng.</summary>
 <p>$e_c = -N\dfrac{\Delta\Phi}{\Delta t}$: $e_c$ là suất điện động cảm ứng (V), $N$ là số vòng dây, $\Delta\Phi$ là độ biến thiên từ thông (Wb), $\Delta t$ là khoảng thời gian (s). Máy biến áp lí tưởng: $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$, với $U_1, U_2$ là điện áp hiệu dụng hai cuộn.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>4. Dòng điện Foucault là gì? Hai tác dụng của nó?</summary>
-<p><strong>Khép kín trong khối · Hãm chuyển động · Toả nhiệt Joule.</strong> Là dòng điện cảm ứng sinh ra trong lòng một khối vật dẫn khi khối đó chuyển động trong từ trường hoặc đặt trong từ trường biến thiên. Hai tác dụng: lực hãm điện từ chống lại chuyển động và toả nhiệt Joule $Q = I^2Rt$.</p>
-</details>
-
-<details class="tl-details tl-more">
-<summary>5. Vì sao tấm có rãnh xẻ dao động lâu hơn tấm liền khối?</summary>
+<summary>2. Vì sao tấm có rãnh xẻ dao động lâu hơn tấm liền khối?</summary>
 <p>Rãnh xẻ cắt các đường dòng Foucault khép kín, làm điện trở của mạch dòng tăng lên; cùng một suất điện động cảm ứng nhưng dòng nhỏ hơn, nên lực hãm yếu hơn và dao động tắt chậm hơn.</p>
 </details>
 
 <details class="tl-details tl-more">
-<summary>6. Vì sao lõi máy biến áp phải ghép từ lá thép mỏng cách điện?</summary>
+<summary>3. Vì sao lõi máy biến áp phải ghép từ lá thép mỏng cách điện?</summary>
 <p>Lõi nằm trong từ trường biến thiên. Nếu lõi đặc, trong lõi sinh dòng Foucault lớn gây nóng và mất năng lượng. Ghép nhiều lá thép mỏng sơn cách điện làm các đường dòng khép kín bị cắt ngắn, điện trở tăng, dòng Foucault nhỏ đi rất nhiều, tổn hao giảm.</p>
 </details>
 </div>
@@ -1527,7 +2205,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
-<p>Đế sạc: cuộn sơ cấp $N_1 = 20$ vòng nối nguồn xoay chiều $U_1 = 12$ V; cuộn sau lưng điện thoại $N_2 = 15$ vòng. Áp sát, vôn kế (±0,1 V) đo được 8,4 V; kê thêm bìa cứng 1 cm mỗi tấm (bảng số liệu ở mục II.2).</p>
+<p>Đế sạc: cuộn sơ cấp $N_1 = 200$ vòng nối nguồn xoay chiều $U_1 = 12$ V; cuộn sau lưng điện thoại $N_2 = 150$ vòng. Áp sát, vôn kế (±0,1 V) đo được 8,4 V; kê thêm bìa cứng 1 cm mỗi tấm (bảng số liệu trong ô 🔬 ở mục II.2).</p>
 <p>a) Coi hai cuộn ghép lí tưởng, $U_2$ bằng bao nhiêu? Số đo 8,4 V lệch mấy %?</p>
 <p>b) Vì sao $U_2$ giảm nhanh khi tăng $d$? Năng lượng mất thành gì?</p>
 <p>c) Ở $d = 2$ cm, điện áp còn mấy phần trăm so với lí tưởng?</p>
@@ -1540,39 +2218,30 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><th>Câu trong đề</th><th>Dữ liệu</th><th>Kiến thức liên quan</th></tr>
 </thead>
 <tbody>
-<tr><td>"sơ cấp 20 vòng; thứ cấp 15 vòng"</td><td>$N_1 = 20$; $N_2 = 15$; $U_1 = 12$ V</td><td>tỉ số vòng $N_2/N_1 = 0{,}75$</td></tr>
+<tr><td>"sơ cấp 200 vòng; thứ cấp 150 vòng"</td><td>$N_1 = 200$; $N_2 = 150$; $U_1 = 12$ V</td><td>tỉ số vòng $N_2/N_1 = 0{,}75$</td></tr>
 <tr><td>"áp sát 8,4 V; kê bìa $d$ = 1…4 cm"</td><td>$U_2 = 8{,}4 \pm 0{,}1$ V; $(d; U_2)$ ở mục II.2</td><td>so với lí tưởng; từ thông rò tăng</td></tr>
 <tr><td>"cần nhận 3 600 J", "8 W"</td><td>$A = 3\,600$ J; $P = 8$ W</td><td>$t = A/P$</td></tr>
 </tbody>
 </table>
 </div>
 
-<details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Câu a: lí tưởng thì $U_2 = U_1\dfrac{N_2}{N_1} = 12 \times \dfrac{15}{20} = 9{,}0$ V. Đo được 8,4 V, lệch $9{,}0 - 8{,}4 = 0{,}6$ V, tức $\dfrac{0{,}6}{9{,}0} \approx 6{,}7\%$.</li>
-<li>Câu b: hai cuộn rời nhau, không có lõi sắt dẫn từ nên một phần từ thông của cuộn sơ cấp rò ra ngoài, không móc vòng qua cuộn thứ cấp. Khe hở càng lớn thì phần rò càng nhiều, $\dfrac{\Delta\Phi}{\Delta t}$ qua cuộn thứ cấp càng nhỏ, suất điện động cảm ứng càng nhỏ. Năng lượng mất đi biến thành nhiệt trên dây dẫn và trong các khối kim loại gần đó (dòng Foucault) — đế sạc và điện thoại ấm lên khi sạc.</li>
-<li>Câu c: ở $d = 2$ cm, $\dfrac{5{,}9}{9{,}0} \approx 65{,}6\%$, tức mất 34,4%. Chỉ kê hai tấm bìa (2 cm) mà đã mất hơn một phần ba điện áp.</li>
-<li>Câu d: $t = \dfrac{A}{P} = \dfrac{3\,600}{8} = 450$ s $= 7{,}5$ phút.</li>
-<li>Kiểm tra kết quả: tỉ số vòng $15/20 = 0{,}75$ cho 9,0 V; số đo 8,4 V nhỏ hơn giá trị lí tưởng, đúng chiều vì luôn có rò từ thông. Lấy $9{,}0 \times 65{,}6\% = 5{,}9$ V, khớp số đo ở $d = 2$ cm. Và $8 \times 450 = 3\,600$ J, khớp dữ kiện đề cho.</li>
-</ol>
-</details>
-
 <div class="tl-box tl-box--think tl-check">
-<p class="tl-label">Điền bước còn thiếu (làm trên giấy trước)</p>
-<p>Một đế sạc khác: $N_1' = 25$ vòng, $U_1' = 10$ V, $N_2' = 10$ vòng; áp sát, vôn kế chỉ 3,6 V.</p>
-<ol class="tl-steps">
-<li>Bước 1: tỉ số vòng $\dfrac{N_2'}{N_1'} = \dfrac{10}{25} = 0{,}4$.</li>
-<li><strong>Em điền:</strong> điện áp lí tưởng trên cuộn thứ cấp?</li>
-<li><strong>Em điền:</strong> 3,6 V đạt bao nhiêu phần trăm giá trị lí tưởng?</li>
-</ol>
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>Bấm xem bước 2–3</summary>
-<p>$U_2' = 0{,}4 \times 10 = 4{,}0$ V. Số đo 3,6 V đạt $\dfrac{3{,}6}{4{,}0} = 90\%$ giá trị lí tưởng.<br>Nhận xét: tỉ lệ điện áp đo/lí tưởng này (không phải hiệu suất năng lượng) gần với 93% ở bài mẫu vì hai cuộn cũng áp sát.<br>Tỉ lệ đó chủ yếu do khe hở và cách đặt hai cuộn đồng trục quyết định, không do tỉ số vòng.</p>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Coi đế sạc như máy biến áp lí tưởng: dùng tỉ số $\dfrac{U_2}{U_1} = \dfrac{N_2}{N_1}$ để tính $U_2$ lí tưởng, rồi so số đo vôn kế với giá trị đó để ra độ lệch phần trăm.</p>
 </details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $U_2 = 9{,}0$ V; số đo lệch $\approx 6{,}7\%$</p>
+<p>b) Không có lõi sắt chung nên từ thông rò; khe càng rộng thì rò càng nhiều, suất điện động cảm ứng càng nhỏ. Phần năng lượng mất biến thành nhiệt (trên dây và do dòng Foucault)</p>
+<p>c) $\approx 65{,}6\%$ so với lí tưởng</p>
+<p>d) $t = 450$ s $= 7{,}5$ phút</p>
+<p>Tự kiểm: số đo phải nhỏ hơn giá trị lí tưởng vì luôn có từ thông rò; $8 \times 450$ phải ra lại $3\,600$ J.</p>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu:<br><a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (câu a, b, c: điện áp thứ cấp lí tưởng và số đo)<br><a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu d: thời gian theo công suất).</p>
 </div>
-
-<p>⚠ Kiểm tra chiều: $N_2 \lt N_1$ thì $U_2 \lt U_1$.</p>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: biến thể</p>
@@ -1583,18 +2252,33 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <input type="radio" name="tl126-q7" id="tl126-q7c"><label for="tl126-q7c" class="tl-opt tl-no">C. 165 V</label>
 <input type="radio" name="tl126-q7" id="tl126-q7d"><label for="tl126-q7d" class="tl-opt tl-no">D. 220 V</label>
 <div class="tl-fb tl-fb--ok"><p><strong>Đúng.</strong> $U_2 = U_1\dfrac{N_2}{N_1} = 220 \times \dfrac{150}{600} = 220 \times 0{,}25 = 55$ V. Cuộn thứ cấp ít vòng hơn nên điện áp ra nhỏ hơn điện áp vào — đây là máy hạ áp.</p></div>
-<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai là ba lỗi: đảo tỉ số vòng ($220 \times 600/150 = 880$ V), lấy hiệu số vòng ($220 \times 450/600 = 165$ V), và tưởng máy biến áp giữ nguyên điện áp (220 V). Tỉ số đúng là $\dfrac{N_2}{N_1} = \dfrac{150}{600} = 0{,}25$. Chọn lại nhé.</p></div>
+<div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ba phương án sai là ba lỗi: đảo tỉ số vòng ($220 \times 600/150 = 880$ V), lấy hiệu số vòng ($220 \times 450/600 = 165$ V), và tưởng máy biến áp giữ nguyên điện áp (220 V). Tỉ số đúng là $\dfrac{N_2}{N_1} = \dfrac{150}{600} = 0{,}25$; kiểm tra chiều: $N_2 \lt N_1$ thì $U_2 \lt U_1$. Chọn lại nhé.</p></div>
 </div>
+</div>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tính $U_2$ lí tưởng thế nào? Vì sao số đo nhỏ hơn?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 5·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Tỉ số vòng $N_2/N_1$ ⇒ $U_2 = U_1\dfrac{N_2}{N_1}$; $N_2 \lt N_1$ thì $U_2 \lt U_1$.</li>
+<li>Số đo nhỏ hơn lí tưởng vì từ thông rò; kê bìa (tăng $d$) thì $U_2$ giảm nhanh.</li>
+</ul>
+</details>
 </div>
 
 <h3>VI. Đời sống, thử thách và mang về</h3>
 
+<details class="tl-details tl-more">
+<summary>🏠 Bấm xem: cảm ứng điện từ quanh em</summary>
 <ul>
 <li><strong>Ghi ta điện, micrô điện từ:</strong> dao động cơ → dòng cảm ứng cùng tần số.</li>
 <li><strong>Sạc không dây:</strong> điện thoại, đồng hồ, bàn chải điện, xe buýt điện.</li>
 <li><strong>Bếp từ, nồi cơm cảm ứng:</strong> nhiệt sinh ngay trong đáy nồi kim loại.</li>
 <li><strong>Phanh điện từ:</strong> xe tải nặng, tàu hoả hãm bằng lực hãm điện từ. <strong>Công tơ điện:</strong> đĩa nhôm quay trong từ trường, dòng Foucault hãm đĩa.</li>
 </ul>
+</details>
 
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử thách phân tầng</p>
@@ -1617,18 +2301,11 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Ghi ta điện:</strong> dây thép rung · từ thông đổi · dòng cùng tần số.</li>
-<li><strong>Sạc không dây:</strong> hai cuộn rời · ghép qua từ trường · $U_2/U_1 = N_2/N_1$.</li>
-<li><strong>Dòng Foucault:</strong> trong khối dẫn · hãm chuyển động · toả nhiệt Joule · giảm tổn hao bằng lõi lá thép mỏng.</li>
-<li><strong>Bếp từ:</strong> đáy nồi tự nóng · mặt kính vẫn mát.</li>
-<li><strong>Phanh điện từ:</strong> mạnh khi nhanh, yếu khi chậm — cần thêm phanh ma sát.</li>
-<li><strong>Đọc đề:</strong> "bếp từ, máy biến áp" → <em>từ thông biến thiên</em>; "khối kim loại chuyển động" → <em>dòng Foucault</em>.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 2·2, 3·1, 3·3, 4·1, 5·1</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/kind-satoshi-913de4/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

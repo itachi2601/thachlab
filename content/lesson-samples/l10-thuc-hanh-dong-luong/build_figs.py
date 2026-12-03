@@ -244,7 +244,7 @@ c.text(404, 256, "băng đệm khí", size=17, anchor="end")
 ok(c.arrows["v1"][2] > c.arrows["v1"][0], "f1: mũi tên v1 phải hướng sang phải (tới cổng 1)")
 ok(68 < 140 < 218 - 28 + 28 and 218 < 300, "f1: xe 1 ở ngoài cổng 1, xe 2 giữa hai cổng")
 fig1 = c.svg("Sơ đồ bố trí thí nghiệm va chạm mềm trên băng đệm khí: xe 1 ở bên trái cổng 1, xe 2 đứng yên giữa hai cổng, mỗi xe có một tấm cản quang rộng s dựng thẳng; cổng 1 và cổng 2 phát tia sáng nét đứt đỏ, nối dây tới đồng hồ hiện số; mũi tên v1 chỉ xe 1 chạy sang phải",
-             "Hình 1. Bố trí thí nghiệm 1.<br>Xe 1 chạy qua cổng 1: đo $t_1$.<br>Xe 1 va vào xe 2 đứng yên, hai xe dính nhau.<br>Cặp xe chạy qua cổng 2: đo $t_1'$.<br>$s$ là bề rộng tấm cản quang.".replace("$t_1$", "<em>t</em><sub>1</sub>").replace("$t_1'$", "<em>t</em><sub>1</sub>′"))
+             "Hình 1. Bố trí thí nghiệm 1.<br>Cổng 1 đo $t_1$ của xe 1.<br>Cổng 2 đo $t_1'$ của hai xe đã dính nhau.".replace("$t_1$", "<em>t</em><sub>1</sub>").replace("$t_1'$", "<em>t</em><sub>1</sub>′"))
 ERR += c.check()
 
 # ================= Hình 2: tỉ số p'/p từng lần, kèm khoảng sai số ±ε
@@ -301,7 +301,7 @@ ok(c.arrows["pos"][2] > c.arrows["pos"][0], "f3: chiều dương sang phải")
 ok(c.arrows["v1"][2] < c.arrows["v1"][0] and c.arrows["v2"][2] > c.arrows["v2"][0], "f3: v1' sang trái, v2' sang phải")
 ok(c.arrows["v1"][2] > 70 and c.arrows["v2"][2] < 370, "f3: mũi tên chưa tới cổng")
 fig3 = c.svg("Sơ đồ bố trí thí nghiệm hai xe đẩy nhau: hai xe đứng yên giữa cổng 1 và cổng 2 với lò xo nén ở giữa; mũi tên chiều dương hướng sang phải; sau khi cắt dây, xe 1 chạy sang trái với vận tốc v1 phẩy, xe 2 chạy sang phải với v2 phẩy",
-             "Hình 3. Bố trí thí nghiệm 2.<br>Hai xe cùng khối lượng nên hai mũi tên dài bằng nhau.<br>Chiều dương sang phải: <em>v</em><sub>1</sub>′ ngược chiều dương nên <em>p</em><sub>1</sub>′ &lt; 0.<br><em>v</em><sub>2</sub>′ cùng chiều dương nên <em>p</em><sub>2</sub>′ &gt; 0.",
+             "Hình 3. Bố trí thí nghiệm 2, chiều dương sang phải.<br>Sau khi cắt dây, hai xe chạy ngược chiều nhau.",
              exp="tn-l10-thuchanhdl-02")
 ERR += c.check()
 

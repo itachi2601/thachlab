@@ -131,8 +131,7 @@ b += text(12, 226, "dây dao động: từ thông qua cuộn biến thiên", RED
 b += text(12, 244, "cuộn dây cho dòng cảm ứng cùng tần số dây", RED, 14)
 fig2 = wrap("0 0 440 258",
             "Sơ đồ đàn ghi ta điện: nam châm trục dọc có một cực sát dây thép, cuộn dây quấn quanh nam châm, hai đầu cuộn nối ra máy tăng âm và loa; dây dao động làm từ thông qua cuộn biến thiên nên có dòng cảm ứng cùng tần số",
-            b, "Hình 1. Bộ cảm ứng: dây thép dao động trên nam châm, cuộn dây cho dòng cảm ứng "
-               "cùng tần số ra loa.")
+            b, "Hình 1. Bộ cảm ứng của đàn ghi ta điện.")
 
 # ------------------------------------------------- FIG3 (Hình 2 trong bài): sạc không dây — vẽ lại 31/10/2026 (2 ô xếp dọc, chữ ≥ 14)
 def flat_coil(cx, cy, c=RED):
@@ -178,8 +177,7 @@ b += text(226, 394, "số liệu minh hoạ", GRN, 14, "start", "700")
 b += text(428, 470, "d (cm)", "currentColor", 14, "end", "700")
 fig3 = wrap("0 0 440 480",
             "Sạc không dây: cuộn sơ cấp trong đế sạc và cuộn thứ cấp trong điện thoại rời nhau, ghép qua từ trường biến thiên; đồ thị số liệu minh hoạ: điện áp cuộn thứ cấp giảm từ 8,4 V xuống 3,9 V khi khoảng cách tăng từ 0 đến 4 cm, luôn dưới mức lí tưởng 9,0 V",
-            b, "Hình 2. Sạc không dây = máy biến áp không lõi: hai cuộn rời ghép qua từ trường; "
-               "số liệu minh hoạ luôn thấp hơn lí tưởng 9,0 V.")
+            b, "Hình 2. Điện áp thứ cấp (số liệu minh hoạ) giảm khi hai cuộn xa nhau, luôn dưới mức lí tưởng.")
 
 # ------------------------------------------------- FIG4 (Hình 3 trong bài): ảnh OpenStax College Physics 2e, Hình 23.12 (đợt 2, 27/10/2026)
 fig4 = ('<figure class="fig" data-tl="1"><img src="/assets/openstax/l12-ung-dung-cam-ung-dien-tu/hinh-tam-foucault-lien-khoi-ranh-xe.webp" '

@@ -257,7 +257,7 @@ ok(abs(math.hypot(tip[0] - O[0], tip[1] - O[1]) / PX - 6.93) < 0.01, "f2: chéo 
 ok(c.arrows["f3"][3] - O[1] == 126, "f2: F3 vẽ 7,0 cm")
 ERR += c.check()
 fig2 = c.svg("Hình bình hành lực của lần 2: từ nút O vẽ hai vectơ F1 và F2 bằng nhau, dài 4,0 xentimet, hợp nhau góc 60 độ về hai phía của phương thẳng đứng; hai đường nét đứt hoàn thành hình thoi; đường chéo hướng lên là lực tổng hợp F; vectơ F3 hướng xuống cùng phương và bằng độ lớn với F",
-             "Hình 2. Hình bình hành lần 2, tỉ lệ xích 1 cm ứng với 0,5 N; cung nhỏ ở O là góc <em>α</em> = 60°. Đường chéo hướng lên dài 6,9 cm, tức <em>F</em> ≈ 3,45 N; <em>F</em><sub>3</sub> hướng xuống cùng phương và gần bằng độ lớn.",
+             "Hình 2. Hình bình hành lần 2 (1 cm ứng với 0,5 N, <em>α</em> = 60°).<br>Đường chéo hướng lên; <em>F</em><sub>3</sub> hướng xuống, cùng phương.",
              exp="tn-l10-thuchanhthl-01")
 
 # ================= Hình 3: độ lệch δ ba lần, đường Δ

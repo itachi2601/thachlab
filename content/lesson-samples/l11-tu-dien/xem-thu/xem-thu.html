@@ -1,6 +1,6 @@
 <!doctype html><html lang="vi" data-theme="light"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.css">
+<link rel="stylesheet" href="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.css">
 <style>
 :root{color-scheme:light}
 body{margin:0;background:var(--color-bg,#fff);color:var(--color-ink,#0f172a);font:16px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -152,7 +152,7 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content figure.fig figcaption {
   margin-top: 0.35rem;
   font-size: var(--fs-sm);
-  color: #94a3b8;
+  color: var(--color-muted); /* C2: #475569 trên nền khối mẹo sáng 6,61:1; #94a3b8 trên nền tối 7,30:1 */
   text-align: center;
 }
 
@@ -174,6 +174,8 @@ html[data-theme="light"] .review-board .exam-content img.eq {
 .exam-content .tl-conf label { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; cursor: pointer; }
 .exam-content .tl-conf input { width: 18px; height: 18px; accent-color: var(--color-primary, #1d4ed8); }
 .exam-content .tl-quiz { display: grid; gap: 8px; margin-top: 10px; }
+/* Bài toán mẫu trong lý thuyết trỏ sang "giải từng bước ở Bài mẫu · Dạng N" (25/11/2026): link phải trông bấm được. */
+.exam-content a[href^="#muc="] { color: var(--color-primary, #1d4ed8); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .exam-content .tl-quiz > input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
 .exam-content .tl-opt { display: block; padding: 10px 14px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; cursor: pointer; line-height: 1.5; transition: background-color .15s, border-color .15s; }
 .exam-content .tl-opt:hover { border-color: #22d3ee; }
@@ -211,7 +213,7 @@ html .exam-content .tl-box--think .tl-label { color: #93c5fd; }
 html[data-theme="light"] .exam-content .tl-box--think .tl-label { color: #1d4ed8; }
 html .lesson-shell .theory-next, html[data-theme="light"] .lesson-shell .theory-next { border-color: transparent; background: var(--color-primary); color: #fff; }
 html .lesson-shell .theory-next:hover { background: var(--lesson-accent-hover, #1e40af); border-color: transparent; }
-html .lesson-shell .theory-next :is(small, svg) { color: #fff; }
+html .lesson-shell .theory-next :is(small, svg), html[data-theme="light"] .lesson-shell .theory-next :is(small, svg) { color: #fff; } /* nhãn "TIẾP · 2/6" xanh ngọc trên nền xanh chỉ ~1,2:1 ở theme sáng (M2) — 25/11/2026 */
 html .lesson-page.is-dim .lesson-body .theory-next { color: #fff; }
 html .lesson-page.is-dim .lesson-body :is(.theory-next small, .theory-next svg) { color: #fff; }
 html[data-theme="light"] .exam-content .tl-opt { border-color: rgba(15,23,42,.45); }
@@ -283,6 +285,21 @@ html[data-theme="light"] .exam-content .tl-sim, html[data-theme="light"] .exam-c
 .exam-content .tl-sim--doc:has(.n-a30:checked) > svg.n-a30,
 .exam-content .tl-sim--doc:has(.n-a45:checked) > svg.n-a45,
 .exam-content .tl-sim--doc:has(.n-a60:checked) > svg.n-a60 { display: block; }
+/* Mô phỏng từng bước (CNC Bài 4 cài dao, dùng lại được): radio .tsb-sN chọn bước, .tsb-vN chọn biến thể.
+   Phần tử mang .sb-sN / .sb-vN chỉ hiện khi radio tương ứng đang chọn; phần tử không mang lớp nào thì luôn hiện. Không JS. */
+.exam-content .tl-sim--buoc .sb-txt { margin: 8px 0 0; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s1:checked)) .sb-s1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s2:checked)) .sb-s2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s3:checked)) .sb-s3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s4:checked)) .sb-s4 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s5:checked)) .sb-s5 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s6:checked)) .sb-s6 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s7:checked)) .sb-s7 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-s8:checked)) .sb-s8 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v1:checked)) .sb-v1 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v2:checked)) .sb-v2 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v3:checked)) .sb-v3 { display: none; }
+.exam-content .tl-sim--buoc:not(:has(.tsb-v4:checked)) .sb-v4 { display: none; }
 /* Bài lý thuyết tương tác — thí nghiệm/ví dụ (Làm–Quan sát–Rút ra), bảng "đề → dữ liệu → kiến thức", danh sách bước */
 .exam-content .tl-box--exp { border-color: rgba(52,211,153,.4); background: rgba(52,211,153,.08); }
 .exam-content .tl-box--exp .tl-label { color: #34d399; }
@@ -312,6 +329,14 @@ html[data-theme="light"] .exam-content .tl-video-goi-y { border-left-color: #7c3
 .exam-content .tl-khung-host li::marker { content: none; }
 .exam-content .tl-khung-host :is(p, h3), .lesson-page .exam-content .tl-khung-host :is(p, h3) { margin: 0; line-height: inherit; } /* .lesson-page đặt `p`/`h3` cùng độ ưu tiên, đứng sau; lề/cỡ riêng của khung đặt inline trong component (CSS không phân lớp thắng tiện ích Tailwind) */
 .exam-content .tl-khung-host button { font: inherit; }
+/* Mô phỏng tự kéo trong bài (MoPhongPortals): bỏ khung hộp, ẩn chữ dự phòng, gỡ lề/dấu đầu dòng của .exam-content */
+.exam-content .tl-mo-phong.tl-mo-phong-on { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.exam-content .tl-mo-phong.tl-mo-phong-on > :not(.tl-mo-phong-host) { display: none; }
+.exam-content .tl-mo-phong-host ol, .exam-content .tl-mo-phong-host ul { list-style: none; margin: 0; padding: 0; }
+.exam-content .tl-mo-phong-host li { margin: 0; padding-left: 0; }
+.exam-content .tl-mo-phong-host li::marker { content: none; }
+.exam-content .tl-mo-phong-host :is(p, h2, h3), .lesson-page .exam-content .tl-mo-phong-host :is(p, h2, h3) { margin: 0; line-height: inherit; }
+.exam-content .tl-mo-phong-host button { font: inherit; }
 @media (min-width: 640px) {
   .exam-content .tl-box--video:has(> .tl-video--doc) { grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); grid-template-rows: auto auto 1fr; }
   .exam-content .tl-box--video:has(> .tl-video--doc) > .tl-video--doc { grid-column: 1; grid-row: 1 / span 3; max-width: none; }
@@ -505,6 +530,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-kicker { margin: 0 0 .7em; line-height: 1.4; color: var(--pres-muted); font-family: var(--font-mono), monospace; font-size: .7em; letter-spacing: .12em; text-transform: uppercase; }
 .presenter-tap { display: inline-block; margin: 0 0 .5em; border: 1px solid var(--pres-line); border-radius: 999px; padding: .1em .75em; color: var(--pres-muted); font-size: .62em; font-weight: 600; line-height: 1.5; }
 .presenter-tap span { color: var(--pres-accent); }
+.presenter-tap + .presenter-tap { margin-left: .5em; }
 .presenter-heading { margin: 0 0 .62em; color: var(--pres-heading); font-family: var(--font-display), sans-serif; font-size: 1.5em; font-weight: 700; letter-spacing: -.015em; line-height: 1.24; }
 
 /* Nội dung lý thuyết trong trang chiếu. Ghi đè .exam-content (1,125rem, ảnh công thức đảo màu,
@@ -518,7 +544,7 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose :is(strong, b) { color: var(--pres-heading); }
 .presenter-prose :is(img, svg, table, .table-scroll) { max-width: 100%; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
-.presenter-prose .katex { vertical-align: baseline; }
+.presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
 /* Ảnh công thức trong bài là nét đen trên nền trắng: nền tối thì đảo màu, nền sáng để nguyên. */
 .lesson-presenter[data-bg="dark"] .presenter-prose img.eq { filter: invert(.88) hue-rotate(180deg); }
@@ -801,6 +827,10 @@ html[data-theme="light"] .parent-page :is(.text-amber-300, .text-amber-200) { co
 .exam-content .bt-step .katex-display > .katex { text-align: left; }
 .exam-content .bt-ans { margin: 8px 0 0 36px; padding: 8px 12px; border-radius: 8px; background: rgba(52,211,153,.10); }
 .exam-content .bt-ans .katex-display { margin: 0; }
+/* Công thức khối dài trong lời giải bước: cho ngắt dòng sau dấu "=", "+", "·" (KaTeX đã chia sẵn các .base tại đó; chỉ
+   .katex-display > .katex bị nowrap) thay vì cuộn ngang ngầm — điện thoại ẩn thanh cuộn nên HS tưởng bị cắt mất kết quả
+   (HS ảo Đ4 + Đ8: 70·D5 b6, 74·D4 b5, 55·D4 b5; C2, H5). Một .base dài hơn khung vẫn cuộn ngang như cũ. */
+.exam-content :is(.bt-sol, .cc-split) .katex-display > .katex { white-space: normal; }
 .exam-content .bt-final { margin: 0 0 18px; padding: 12px 14px; border-radius: 10px; background: rgba(251,191,36,.10); }
 .exam-content .bt-final p { margin: 0 0 6px; }
 .exam-content .bt-final p:last-child { margin-bottom: 0; }
@@ -821,7 +851,10 @@ html[data-theme="light"] .exam-content .bt-run { border-color: rgba(15,23,42,.3)
 .exam-content .bt-ask { margin: 8px 0 0 36px; }
 .exam-content .bt-ask + .bt-ask { margin-top: 14px; }
 .exam-content .bt-ask-q { margin: 0 0 8px; font-weight: 600; }
-.exam-content .bt-ask-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; }
+.exam-content .bt-ask-row .bt-ask-unit { flex: 0 0 auto; white-space: nowrap; }
+.exam-content .bt-ask-row .lesson-btn-ghost { flex: 0 0 auto; }
+.exam-content .bt-ask-row .bt-ask-input { flex: 1 1 7.5em; min-width: 4.5em; } /* 375px: ô nhập co lại để đơn vị dài (m/s²) + nút Kiểm tra cùng một dòng (HS ảo 3/11, D6) */
 .exam-content .bt-ask-input { min-height: 44px; width: 7.5em; max-width: 100%; padding: 0 12px; border: 1px solid rgba(255,255,255,.28); border-radius: 9px; background: rgba(255,255,255,.04); color: inherit; font-size: 16px; }
 .exam-content .bt-ask-input:focus-visible { outline: 3px solid #38bdf8; outline-offset: 1px; }
 .exam-content .bt-ask-unit { color: #94a3b8; }
@@ -843,6 +876,59 @@ html[data-theme="light"] .exam-content :is(.bt-ask-unit, .bt-show-all) { color: 
 html[data-theme="light"] .exam-content .bt-feedback--wrong { background: rgba(220,38,38,.10); }
 html[data-theme="light"] .exam-content .bt-feedback--ok { background: rgba(5,150,105,.10); }
 html[data-theme="light"] .bt-nhan-dang { background: rgba(15,23,42,.04); }
+/* 💡 Mẹo nhìn (1/11/2026): khối gập sau lời giải, trước "Làm bài tương tự" — docs/KE-HOACH-MEO-GIAI-BAI-TAP.md */
+.bt-meo { border: 1px solid rgba(251,191,36,.45); border-radius: 10px; background: rgba(251,191,36,.06); }
+.bt-meo-head { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 12px; border: 0; background: none; color: inherit; font-size: 15px; font-weight: 600; text-align: left; cursor: pointer; }
+.bt-meo-head:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 10px; }
+.bt-meo-body { padding: 0 12px 12px; }
+.bt-meo-dk { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bt-meo-dk .exam-content { display: inline; font-size: inherit; }
+html[data-theme="light"] .bt-meo { border-color: rgba(180,83,9,.4); background: rgba(180,83,9,.05); }
+
+/* 🧪 Giải từng bước cùng hình (components/lessons/cong-cu, thử 2/11/2026): hình dính nửa trên, bước ở nửa dưới — N8, N5, D2 */
+.lesson-worked-row:has(.cc-split) { overflow: clip; } /* overflow:hidden làm hình dính (sticky) mất tác dụng */
+.cc-split { --cc-halo: var(--color-panel); display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; } /* minmax(0,…): chữ dài không làm cột phình tràn ngang (HS ảo 2/11) */
+.cc-sticky { position: sticky; z-index: 5; margin: 0 -4px; padding: 6px 4px 4px; background: var(--color-panel); border-bottom: 1px solid var(--color-line); }
+.cc-sticky--off { position: relative; }
+.cc-split:has(.cc-steps :is(input, textarea):focus) .cc-sticky { position: relative; } /* đang gõ: bàn phím chiếm nửa dưới → thôi dính hình để ô nhập + phản hồi không bị che (giữ chỗ trong dòng nên không xô trang) */
+/* Tóm đề (thử 3/11/2026): < 1280 thanh "Tìm" (≤ 4 dòng, 5/11) trong khối dính, chạm mở lớp đè (không xô trang); ≥ 1280 thẻ lề phải dính theo, kiểu chữ như cột lề .tl-sn (N8, N4, D2) */
+.bt-tomde-bar { display: flex; align-items: baseline; gap: 6px; width: 100%; min-height: 40px; margin-top: 2px; border: 1px solid var(--color-line); border-radius: 10px; background: var(--color-bg); padding: 11px 10px; color: var(--color-ink); font-size: 13.5px; line-height: 1.3; text-align: left; cursor: pointer; }
+/* "Tìm" xuống tối đa 4 dòng thay vì cắt "…" một dòng (HS ảo Đ8 5/11, C2); hình co theo --cc-tim (TomDeBar đo) nên khối dính không cao thêm (N8) */
+.bt-tomde-bar > span { flex: 1; min-width: 0; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; } /* 4 dòng ≈ 150 ký tự: đủ mọi tom_de có hình đến 5/11 */
+.bt-tomde-khung .bt-tomde-bar > span { -webkit-line-clamp: 5; } /* dạng không hình: khối dính chỉ có thanh này */
+.bt-tomde-bar .exam-content { font-size: inherit; line-height: inherit; } /* .exam-content đặt 16px/1.6 → dòng 28px */
+.bt-tomde-bar .katex { display: inline; overflow: visible; vertical-align: baseline; font-size: 1.08em; } /* inline-block (luật chung .exam-content .katex) làm dòng cao ~24px → thanh cao, hình co */
+.bt-tomde-bar > i { flex: none; color: var(--color-muted); font-size: 12.5px; font-style: normal; font-weight: 600; }
+.cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px - var(--cc-tim, 40px)); }
+.bt-tomde-pop { position: absolute; top: 100%; right: 0; left: 0; z-index: 6; max-height: min(60svh, 480px); overflow: auto; border: 1px solid var(--color-line); border-radius: 0 0 12px 12px; background: var(--color-panel); padding: 12px 14px; box-shadow: 0 14px 28px rgb(0 0 0 / .18); font-size: 15px; line-height: 1.55; }
+.bt-tomde h4 { margin: 0 0 2px; color: var(--color-muted); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.bt-tomde ul { margin: 0 0 10px; padding-left: 1.1em; list-style: disc; }
+.bt-tomde-close { display: block; min-width: 88px; min-height: 44px; margin: 10px 0 0 auto; border: 1px solid var(--color-line); border-radius: 10px; background: none; color: var(--color-ink); font-weight: 600; cursor: pointer; }
+.cc-split > .bt-tomde-side { display: none; }
+@media (min-width: 1280px) {
+  .lesson-worked-row:has(.bt-tomde-side) { overflow: visible; }
+  .cc-split:has(> .bt-tomde-side) { grid-template-columns: minmax(0, 1fr) 0; column-gap: 0; }
+  .cc-split:has(> .bt-tomde-side) > * { grid-column: 1; }
+  /* cột 0px: thẻ tràn sang khoảng trống phải (--wide-bleed của trang bài; trang xem thử không có thì 240px) */
+  .cc-split > .bt-tomde-side { display: block; position: sticky; grid-column: 2; grid-row: 1 / span 3; align-self: start; width: min(240px, calc(var(--wide-bleed, 240px) + 4px)); margin-left: 28px; border-left: 1px solid var(--color-line); padding-left: 12px; color: var(--color-ink); font-size: 13.5px; line-height: 1.55; }
+  .cc-sticky :is(.bt-tomde-bar, .bt-tomde-pop) { display: none; }
+  .cc-sticky:has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 110px); }
+  .bt-tomde-khung > .cc-sticky { display: none; } /* dạng không hình: khối dính chỉ có dòng Tìm → thẻ lề thay */
+}
+.cc-fig { display: block; width: 100%; height: calc(40svh - 110px); min-height: 120px; max-height: 340px; } /* khối dính (hình + Tìm + nút bước + gợi ý) ≤ 40svh: 356px → ~325px ở 812 (HS học thử 26/11, B6) */
+.cc-stepper { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 14px; font-weight: 600; }
+.cc-step-title { flex: 1; min-width: 0; text-align: center; font-size: 13.5px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-wrap: balance; } /* 2 dòng thay vì cắt "Hướng của gia …" ở 375px (HS ảo 3/11, C2) */
+.cc-hint { margin: 2px 0 0; min-height: 2.7em; font-size: 13.5px; line-height: 1.35; text-align: center; color: var(--color-muted); text-wrap: balance; }
+.cc-stepper button { flex: 0 0 auto; min-width: 44px; min-height: 44px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 16px; cursor: pointer; }
+.cc-stepper button:disabled { opacity: .3; cursor: default; }
+.cc-next-ready { border-width: 2px !important; animation: cc-nudge 1.2s ease-in-out 2; }
+.cc-steps { min-height: 40svh; }
+.cc-pop { animation: cc-pop .35s ease-out both; transform-box: fill-box; transform-origin: center; }
+.cc-in { animation: cc-in .5s ease-out both; }
+@keyframes cc-pop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes cc-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cc-nudge { 50% { transform: translateX(3px); } }
+@media (prefers-reduced-motion: reduce) { .cc-pop, .cc-in, .cc-next-ready { animation: none; } }
 
 /* ==========================================================================
    NỀN SÁNG — QUÉT NỐT MÀU TỐI / NEON HARD-CODE TRONG JSX (11/10/2026)
@@ -1140,6 +1226,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .exam-content .tl-more > :not(summary) { margin-left: 12px; margin-right: 0; }
 .exam-content .tl-more > :last-child { margin-bottom: 6px; }
 .exam-content :is(.tl-fx, .tl-keep, .tl-trap, .tl-check) > :is(h4, .tl-label, .tl-fx-name):first-child { padding-right: 40px; }
+/* 📌 Chốt mục (thử 25/11/2026, bài Boyle–Charles): cuối mỗi mục con, ngay trước nút "Tiếp · phần …". Hai dòng chạm-mở:
+   🎯 câu tự trả lời (L1 truy xuất) và ✍️ ghi vở (nội dung vừa đọc → gập để không lặp, N4). Dùng khung .tl-keep sẵn có. */
+.exam-content .tl-chot .tl-chot-h { margin: 12px 0 0; font-weight: 600; }
+.exam-content .tl-chot .tl-more { margin: 6px 0; }
+.exam-content .tl-chot .tl-chot-ghi > summary { font-weight: 600; }
+.exam-content .tl-chot .tl-chot-ghi ul { margin: 6px 0 0; }
 
 /* ============================================================================================
    KHUNG ĐỒNG BỘ TRANG CHƯƠNG ↔ TRANG BÀI (thầy duyệt 26/10/2026, bản xem thử "Trang chương và trang bài")
@@ -1163,6 +1255,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 .lesson-page .lesson-head .lesson-drawer-toggle { display: none; }
 .lesson-present-btn { grid-area: present; display: inline-flex; height: 44px; align-items: center; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 10px; background: none; padding: 0 12px; color: var(--color-ink); font-size: 14px; font-weight: 600; cursor: pointer; }
 .lesson-present-btn:hover { border-color: var(--lesson-accent-line); }
+/* Nhóm 2 nút giáo viên (Trình chiếu + Bản chiếu lớp) chung ô lưới present. */
+.lesson-present-group { grid-area: present; display: inline-flex; gap: 8px; }
+.lesson-present-group .lesson-present-btn { text-decoration: none; }
 /* Cỡ chữ, Dịu mắt, Toàn màn hình gom vào bảng Aa (N2): bảng nổi ngay dưới nút. */
 .lesson-page .lesson-head .lesson-tools { position: absolute; top: 48px; right: 0; z-index: 30; display: none; min-width: 200px; flex-direction: column; align-items: stretch; gap: 6px; border: 1px solid var(--lesson-line); border-radius: 12px; background: var(--color-panel); padding: 8px; box-shadow: 0 14px 30px -18px rgba(15,23,42,.45); }
 .lesson-page .lesson-head .lesson-tools.is-open { display: flex; }
@@ -1499,6 +1594,165 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
   .lesson-page .exam-content .tl-sn-nums .tl-num > summary { min-height: 44px; padding-top: 11px; }
 }
 
+/* Học phần WorldSkills IM (2/11/2026): bảng nhiều cột từ bộ dịch cuộn ngang trên điện thoại thay vì bẻ từng chữ. */
+.exam-content .tl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 14px 0; }
+.exam-content .tl-scroll > .tl-table { min-width: 560px; margin: 0; }
+.exam-content .tl-scroll--rong > .tl-table { min-width: 760px; }
+.exam-content .tl-table :is(td, th).tl-nw { white-space: nowrap; }
+.exam-content .tl-table input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent, #0284c7); }
+.exam-content .tl-scroll { background: linear-gradient(to left, rgba(15, 23, 42, 0.12), transparent 28px) right / 28px 100% no-repeat; background-attachment: local; }
+
+/* WorldSkills IM: song ngữ ngang hàng (2/11/2026). EN trái | VI phải; điện thoại xếp dọc có nhãn EN/VI (đích chạm không đổi, chỉ bố cục). */
+.exam-content .tl-bi { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 10px 0; }
+.exam-content .tl-bi-en, .exam-content .tl-bi-vi { padding: 8px 12px; border-radius: 8px; border-left: 3px solid; line-height: 1.55; overflow-wrap: anywhere; }
+.exam-content .tl-bi-en { border-left-color: rgba(59, 130, 246, .7); background: rgba(59, 130, 246, .07); }
+.exam-content .tl-bi-vi { border-left-color: rgba(16, 185, 129, .75); background: rgba(16, 185, 129, .08); }
+.exam-content .tl-bi-tag { display: inline-block; margin-right: 8px; padding: 0 6px; border-radius: 4px; font-size: .72em; font-weight: 700; letter-spacing: .05em; vertical-align: .08em; background: rgba(148, 163, 184, .25); }
+.exam-content .tl-bi--vi .tl-bi-vi { grid-column: 1 / -1; }
+.exam-content li.tl-bi-li { margin: 8px 0; }
+@media (min-width: 900px) {
+  .exam-content .tl-bi:not(.tl-bi--vi) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+  .exam-content .tl-bi-tag { display: block; width: max-content; margin: 0 0 4px; }
+}
+/* Bảng thang điểm: 2 cặp cột EN | VI cạnh nhau */
+.exam-content .tl-scroll--bi > .tl-table { min-width: 980px; }
+.exam-content .tl-table--bi thead th[lang="en"], .exam-content .tl-table--bi tbody td[lang="en"] { background: rgba(59, 130, 246, .06); }
+.exam-content .tl-table--bi thead th[lang="vi"], .exam-content .tl-table--bi tbody td[lang="vi"] { background: rgba(16, 185, 129, .07); }
+.exam-content .tl-table--bi tr.tl-sub td { border-top: 2px solid rgba(148, 163, 184, .7); }
+.exam-content .tl-table--bi ol { margin: 4px 0 0; padding-left: 1.3em; }
+
+/* "Một dạng — một hình" (5/11/2026): hình cong_cu ngay dưới đề (lớp 0) + nút chạy chuyển động trên chính hình (N8, N4, H1, B4) */
+.cc-de { --cc-halo: var(--color-panel); margin: 6px 0 0; }
+.cc-de .cc-fig { height: auto; min-height: 0; max-height: 320px; margin: 0 auto; }
+.cc-dong { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px; }
+.cc-dong-nut { min-height: 40px; padding: 6px 14px; border: 1px solid var(--color-line-strong); border-radius: 9px; background: none; color: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.cc-dong-nut:disabled { opacity: .55; cursor: default; }
+.cc-sticky .cc-dong { margin-top: 2px; }
+.cc-sticky .cc-dong-nut { min-height: 36px; padding: 4px 12px; font-size: 13.5px; }
+.cc-sticky:has(.cc-dong) .cc-fig { height: calc(40svh - 150px); }
+.cc-sticky:has(.cc-dong):has(.bt-tomde-bar) .cc-fig { height: calc(40svh - 150px - var(--cc-tim, 40px)); } /* nút chạy chỉ có ở bước dùng nó: hình co lại để khối dính không cao thêm (B6, N8) */
+
+/* Bài đọc SHCN (/sinh-hoat/[hk]/[bai]) — bảng phiếu tự điền + đáp án gập (B8, C1). */
+.shcn-prose { font-size: 1.0625rem; }
+.shcn-prose .shcn-table-wrap { overflow-x: auto; margin: 1rem 0; }
+.shcn-prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.shcn-prose th,
+.shcn-prose td {
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  color: var(--color-ink);
+}
+.shcn-prose th { background: rgba(59, 130, 246, 0.08); font-weight: 600; }
+.shcn-prose td:empty::after { content: "\00a0"; }
+.shcn-prose details {
+  margin: 1rem 0;
+  border: 1px solid rgba(100, 116, 139, 0.3);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1rem;
+}
+.shcn-prose summary { cursor: pointer; font-weight: 600; color: var(--color-primary); min-height: 44px; display: flex; align-items: center; }
+.shcn-prose ol li { margin: 0.5rem 0; }
+.shcn-prose h2 { font-size: 1.2rem; margin: 1.8rem 0 0.6rem; }
+
+/* Mục Luyện từ bài AVCN (components/lessons/avcn/AvcnLuyenTu.tsx, thầy chốt 19/11/2026): lượt ngắn, một màn một câu
+   (N1, N5), phản hồi ngay ở nửa dưới cùng nút Tiếp (L1, D3), thanh tiến độ của lượt (L2), đích chạm ≥ 48px (D2). */
+/* Mục Luyện tập đã là một thẻ (.lesson-block) → không vẽ thêm khung lồng trong khung. */
+.avcn-lt { margin-bottom: 12px; }
+/* Đang trong lượt: ẩn lối sang đề trắc nghiệm cũ (N1 — một màn một việc). */
+.avcn-lt--run + .avcn-lt-old { display: none; }
+.avcn-lt-loading { min-height: 9rem; }
+.avcn-lt-title { font-weight: 700; font-size: 1.15rem; color: var(--color-ink); margin: 0 0 4px; }
+.avcn-lt-sub { color: var(--color-muted); font-size: 1rem; line-height: 1.55; margin: 0 0 14px; }
+.avcn-lt-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border: 0; border-radius: var(--radius-ui-md); background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.05rem; cursor: pointer; }
+.avcn-lt-btn:hover { background: var(--color-primary-dark); }
+.avcn-lt-btn:focus-visible, .avcn-lt-opt:focus-visible, .avcn-lt-tile:focus-visible, .avcn-lt-say:focus-visible, .avcn-lt-quit:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+.avcn-lt-top { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.avcn-lt-quit { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; background: transparent; color: var(--color-muted); border-radius: var(--radius-ui-sm); cursor: pointer; }
+.avcn-lt-bar { flex: 1; height: 12px; border-radius: 9999px; background: var(--color-line); overflow: hidden; }
+.avcn-lt-bar > span { display: block; height: 100%; background: var(--color-ok); border-radius: inherit; transition: width .3s ease; }
+.avcn-lt-body { min-height: 18rem; }
+.avcn-lt-ask { font-family: var(--font-body); font-weight: 600; color: var(--color-ink); font-size: 1rem; margin: 0 0 12px; }
+.avcn-lt-again { color: var(--color-warn); }
+.avcn-lt-prompt { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; min-height: 56px; }
+.avcn-lt-prompt--nghe { justify-content: center; }
+.avcn-lt-word { font-size: 1.5rem; font-weight: 700; color: var(--color-ink); line-height: 1.3; }
+.avcn-lt-say { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid var(--color-line-strong); background: var(--color-primary-soft); color: var(--color-primary); cursor: pointer; }
+.avcn-lt-say--big { width: 88px; height: 88px; }
+.avcn-lt-opts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.avcn-lt-opt { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 10px 14px; text-align: left; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.1rem; line-height: 1.4; cursor: pointer; }
+.avcn-lt-opt:disabled { cursor: default; }
+.avcn-lt-opt-letter { font-weight: 700; min-width: 1.4em; }
+.avcn-lt-opt.is-right, .avcn-lt-tile.is-matched { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-wrong, .avcn-lt-tile.is-wrong { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 12%, var(--color-panel)); }
+.avcn-lt-opt.is-dim { opacity: .55; }
+.avcn-lt-match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.avcn-lt-match ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; align-content: start; }
+.avcn-lt-tile { width: 100%; min-height: 56px; padding: 8px 10px; border: 2px solid var(--color-line-strong); border-radius: var(--radius-ui-md); background: var(--color-panel); color: var(--color-ink); font-family: var(--font-exam); font-size: 1.02rem; line-height: 1.3; cursor: pointer; }
+.avcn-lt-tile.is-picked { border-color: var(--color-primary); background: var(--color-primary-soft); }
+.avcn-lt-tile.is-matched { opacity: .5; cursor: default; }
+.avcn-lt-fb { margin-top: 16px; padding: 14px; border-radius: var(--radius-ui-md); border: 2px solid; display: grid; gap: 12px; }
+.avcn-lt-fb.is-ok { border-color: var(--color-ok); background: color-mix(in srgb, var(--color-ok) 10%, var(--color-panel)); }
+.avcn-lt-fb.is-no { border-color: var(--color-danger); background: color-mix(in srgb, var(--color-danger) 10%, var(--color-panel)); }
+.avcn-lt-fb-head { font-weight: 700; margin: 0; color: var(--color-ink); }
+.avcn-lt-fb.is-ok .avcn-lt-fb-head { color: var(--color-ok); }
+.avcn-lt-fb.is-no .avcn-lt-fb-head { color: var(--color-danger); }
+.avcn-lt-fb-word { margin: 4px 0 0; font-size: 1.05rem; color: var(--color-ink); }
+.avcn-lt-ipa { color: var(--color-muted); }
+.avcn-lt-missed { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; }
+.avcn-lt-missed li { display: flex; align-items: center; gap: 10px; }
+.avcn-lt-missed-term { font-weight: 700; color: var(--color-ink); }
+.avcn-lt-missed-vi { color: var(--color-muted); }
+.avcn-lt-old { margin-top: 4px; }
+.avcn-lt-old > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--color-primary); }
+.avcn-lt-old[open] > summary { margin-bottom: 10px; }
+@media (prefers-reduced-motion: reduce) { .avcn-lt-bar > span { transition: none; } }
+
+/* ---- HS học thử 26/11/2026 (khách, 375×812) — nhóm 1 ---- */
+/* (1) N1/B6: nút nổi "Ghi chú" đè nút Tiếp · mục sau, phương án quiz → < 1024 vào bảng Aa; ≥ 1024 giữ nút nổi (không có thanh đáy). */
+.lesson-tool--note { display: none; }
+@media (max-width: 1023px) {
+  .lesson-tools .lesson-tool--note { display: inline-flex; }
+  .student-note-fab { display: none; }
+}
+/* (3) B6: dải tab trượt lên sau thanh bài khi cuộn xuống (đặt class ở app/lop-hoc/bai/page.tsx), hiện lại khi cuộn lên. */
+@media (max-width: 1023px) {
+  .lesson-page .lesson-tabs { transition: transform .18s ease-out; }
+  .lesson-page.is-tabs-hidden .lesson-tabs { transform: translateY(-100%); pointer-events: none; }
+}
+@media (max-width: 1023px) and (prefers-reduced-motion: reduce) { .lesson-page .lesson-tabs { transition: none; } }
+/* (2) B6/D6: ô đáp số được cuộn tới thì nằm dưới thanh bài + khối dính, không chui dưới hình. */
+.cc-steps :is(input, textarea, .bt-ask) { scroll-margin-top: 136px; scroll-margin-bottom: 24px; }
+/* (4) H2: bảng phân tích đề "Câu trong đề | Dữ liệu | Kiến thức" 3 cột ở 375px làm KaTeX gãy dòng → dưới 480px mỗi dòng thành một thẻ,
+   nhãn cột lấy từ data-th (ContentHtml.withStackTables gắn lúc hiển thị, bài đã đăng không cần đăng lại). */
+@media (max-width: 479px) {
+  .exam-content .tl-table--stack, .exam-content .tl-table--stack :is(tbody, tr, td) { display: block; width: 100%; }
+  .exam-content .tl-table--stack thead { display: none; }
+  .exam-content .tl-table--stack { border: 0; }
+  .exam-content .tl-table--stack tr { margin: 0 0 10px; border: 1px solid rgba(148,163,184,.4); border-radius: 10px; overflow: hidden; }
+  .exam-content .tl-table--stack td { border: 0; border-top: 1px solid rgba(148,163,184,.25); padding: 6px 12px 8px; }
+  .exam-content .tl-table--stack td:first-child { border-top: 0; }
+  .exam-content .tl-table--stack td[data-th]::before { content: attr(data-th); display: block; margin-bottom: 2px; color: var(--color-muted); font-size: 12.5px; font-weight: 700; letter-spacing: .02em; }
+  .exam-content :is(.tl-scroll, .table-scroll):has(> .tl-table--stack) { overflow: visible; }
+  .exam-content :is(.tl-scroll, .table-scroll) > .tl-table--stack { min-width: 0; }
+}
+/* (10) Dòng giải thích "Tập" một lần mỗi bài (ContentHtml.withTapNote). */
+.exam-content .tl-tap-note { margin: 0 0 8px; color: var(--color-muted); font-size: 14px; line-height: 1.5; }
+/* (5) D6/D2: phím π và / dưới ô đáp số của bước có π (StepwiseSolution.needsPiKeys). */
+.exam-content .bt-ask-keys { display: flex; gap: 8px; margin-top: 8px; }
+.exam-content .bt-ask-keys .lesson-btn-ghost { min-width: 52px; min-height: 44px; justify-content: center; font-size: 18px; font-weight: 700; }
+/* "Em chắc bao nhiêu? ◯ Chắc ◯ Không chắc" giữ MỘT dòng ở 360–375px (HS học thử 26/11: rớt 2 dòng, N3) */
+/* Nút dạng viên (radio ẩn khỏi mắt, vẫn bàn phím/đọc màn hình được), đích chạm 44px (D6) */
+.exam-content .tl-conf { flex-wrap: nowrap; gap: 8px; font-size: .84em; }
+.exam-content .tl-conf label { position: relative; white-space: nowrap; min-height: 44px; padding: 0 12px; gap: 0;
+  border: 1px solid var(--color-border, #cbd5e1); border-radius: 999px; color: var(--color-text, #0f172a); }
+.exam-content .tl-conf input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.exam-content .tl-conf label:has(input:checked) { background: var(--color-primary, #1d4ed8); border-color: var(--color-primary, #1d4ed8); color: #fff; }
+.exam-content .tl-conf label:has(input:focus-visible) { outline: 2px solid var(--color-primary, #1d4ed8); outline-offset: 2px; }
+.exam-content .tl-conf { white-space: nowrap; }
+@media (max-width: 400px) { .exam-content .tl-conf { gap: 6px; font-size: .78em; } .exam-content .tl-conf label { padding: 0 8px; } }
+
 .exam-content figure.fig{max-width:min(100%,420px);margin:.9rem auto}
 .exam-content figure.fig svg{display:block;width:100%;height:auto}
 .exam-content figure.fig figcaption{margin-top:.35rem;font-size:.85em;color:#94a3b8;text-align:center}
@@ -1511,10 +1765,10 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li>Dùng <strong>C = Q/U</strong>, đổi đơn vị μF, nF, pF; biết C chỉ do <strong>cấu tạo</strong> quyết định.</li>
 <li>Tính <strong>năng lượng</strong> của tụ và giải bài <strong>ghép nối tiếp, song song</strong>.</li>
 </ul>
-<p>Cuối bài, em phải tự trả lời được <strong>6 câu ở mục Trả bài</strong> mà không mở sách. Đọc khoảng 17 phút.</p>
+<p>Cuối bài, em phải tự trả lời được <strong>6 câu nhớ lại</strong> (ô Chốt mục và Trả bài) mà không mở sách. Đọc ~16 phút · học kỹ (làm câu, mở ô, xem clip) ~35 phút.</p>
 </div>
 
-<h3>I. Mở bài: chiếc đèn flash và cục pin 3 vôn</h3>
+<h3 data-tap="1.2-3">I. Mở bài: chiếc đèn flash và cục pin 3 vôn</h3>
 <p>Đèn flash rời của máy ảnh chạy bằng hai cục pin tiểu, tổng chỉ 3 V. Vậy mà nó loé sáng chói trong khoảng một phần nghìn giây.</p>
 <p>Bấm chụp xong, đèn kêu "píííp" vài giây rồi đèn báo mới sáng lại. Câu hỏi để nghĩ: <em>trong vài giây đó, đèn đang làm gì?</em></p>
 <figure class="fig" data-tl="1"><svg viewBox="70 12 376 236" role="img" aria-label="Tụ điện phẳng: hai bản kim loại song song, giữa là điện môi, nối với hai cực nguồn; bên phải là kí hiệu tụ"><rect x="176" y="40" width="68" height="120" fill="#fb923c" opacity=".15"/><rect x="170" y="40" width="6" height="120" fill="#f87171"/><rect x="244" y="40" width="6" height="120" fill="#38bdf8"/><text x="183" y="63" fill="#f87171" font-size="15" font-weight="700" text-anchor="middle">+</text><text x="237" y="63" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">−</text><text x="183" y="91" fill="#f87171" font-size="15" font-weight="700" text-anchor="middle">+</text><text x="237" y="91" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">−</text><text x="183" y="119" fill="#f87171" font-size="15" font-weight="700" text-anchor="middle">+</text><text x="237" y="119" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">−</text><text x="183" y="147" fill="#f87171" font-size="15" font-weight="700" text-anchor="middle">+</text><text x="237" y="147" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="middle">−</text><line x1="192" y1="72" x2="226" y2="72" stroke="#34d399" stroke-width="2"/><path d="M218.4,67.6 L226.0,72.0 L218.4,76.4" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="192" y1="100" x2="226" y2="100" stroke="#34d399" stroke-width="2"/><path d="M218.4,95.6 L226.0,100.0 L218.4,104.4" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="192" y1="128" x2="226" y2="128" stroke="#34d399" stroke-width="2"/><path d="M218.4,123.6 L226.0,128.0 L218.4,132.4" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="209" y="91" fill="#34d399" font-size="15" font-weight="700" text-anchor="middle">E</text><text x="173" y="30" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">bản +Q</text><text x="250" y="30" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="middle">bản −Q</text><text x="210" y="178" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">điện môi</text><line x1="170" y1="100" x2="90" y2="100" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="90" y1="100" x2="90" y2="210" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="90" y1="210" x2="200" y2="210" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="200" y1="196" x2="200" y2="224" stroke="currentColor" stroke-width="3" opacity="1"/><line x1="212" y1="202" x2="212" y2="218" stroke="currentColor" stroke-width="5" opacity="1"/><line x1="212" y1="210" x2="330" y2="210" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="330" y1="210" x2="330" y2="100" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="330" y1="100" x2="250" y2="100" stroke="currentColor" stroke-width="2" opacity="1"/><text x="192" y="204" fill="#f87171" font-size="15" font-weight="700" text-anchor="end">+</text><text x="220" y="204" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start">−</text><text x="206" y="238" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">nguồn U</text><line x1="352" y1="30" x2="352" y2="232" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4" opacity="0.4"/><line x1="362" y1="120" x2="392" y2="120" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="392" y1="105.0" x2="392" y2="135.0" stroke="currentColor" stroke-width="3.5" opacity="1"/><line x1="402" y1="105.0" x2="402" y2="135.0" stroke="currentColor" stroke-width="3.5" opacity="1"/><line x1="402" y1="120" x2="432" y2="120" stroke="currentColor" stroke-width="2" opacity="1"/><text x="397" y="92" fill="currentColor" font-size="14" font-weight="600" text-anchor="middle">kí hiệu</text></svg><figcaption>Hình 1. Tụ điện phẳng nối với nguồn.<br>Bản nối cực dương tích +Q, bản kia −Q.<br>Điện trường E (lục) hướng từ bản + sang bản −.<br>Bên phải: kí hiệu tụ trong sơ đồ.</figcaption></figure>
@@ -1530,31 +1784,40 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>II. Kiến thức: tụ điện gom điện tích</h3>
+<h3 data-tap="1.4">II. Kiến thức: tụ điện gom điện tích</h3>
 
-<h4>1. Tụ điện là gì</h4>
-<p class="tl-claim">Tụ gồm hai vật dẫn ngăn cách bởi điện môi.</p>
+<h4 data-tap="1.4-5">1. Tụ điện là gì</h4>
 <p><strong>🔑 Hai vật dẫn · lớp điện môi · tích và phóng điện</strong></p>
 <ul>
 <li><strong>Cấu tạo:</strong> hai vật dẫn (hai <strong>bản</strong>) đặt gần nhau, ngăn cách bằng lớp <strong>điện môi</strong> (chất cách điện).</li>
 <li><strong>Tác dụng:</strong> tích trữ điện tích; trong mạch <span class="tl-term"><input type="checkbox" id="tl40-t1"><label for="tl40-t1">xoay chiều</label><span class="tl-def">dòng điện đổi chiều liên tục, khác dòng một chiều của pin.</span></span>, mạch vô tuyến thì tích và phóng điện liên tục.</li>
 <li><strong>Tích điện:</strong> nối hai bản với hai cực nguồn. Bản nối cực dương tích $+Q$, bản kia tích $-Q$.</li>
 <li><strong>Điện tích của tụ</strong> là độ lớn $Q$ trên <em>mỗi</em> bản (không cộng hai bản).</li>
-<li><strong>Tụ phẳng:</strong> hai bản kim loại phẳng, song song. Kí hiệu trong sơ đồ: hai vạch song song (Hình 1).</li>
-<li><strong>Loại tụ:</strong> theo điện môi có tụ không khí, giấy, mica, sứ, gốm, tụ hoá (lớp ôxit mỏng, điện dung lớn).</li>
+<li><strong>Tụ phẳng:</strong> hai bản kim loại phẳng, song song (Hình 1).</li>
 </ul>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-tudien-01">
 <p class="tl-label">🔬 Thí nghiệm: tụ nạp rồi tự xả qua đèn LED</p>
+<details class="tl-details tl-more">
+<summary>Cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> mắc nối tiếp pin 9 V, tụ 1000 μF và một đèn LED (có điện trở bảo vệ). Sau đó tháo pin, nối hai đầu tụ qua LED nhưng <strong>đảo chiều LED</strong> so với lúc nạp (LED chỉ cho dòng đi một chiều, mà dòng phóng ngược chiều dòng nạp).</li>
-<li><strong>Quan sát:</strong> lúc vừa nối pin, LED loé rồi tắt hẳn dù pin còn nối. Tháo pin, nối tụ với LED: LED lại loé rồi mờ dần.</li>
+<li><strong>Quan sát:</strong> nhìn đèn LED từ lúc nối pin tới vài giây sau, khi pin vẫn còn nối. Sau đó tháo pin, nối tụ với LED và nhìn LED lần nữa.</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l11-tudien-01-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-tudien-01&quot;,&quot;ten&quot;:&quot;Tụ, pin và đèn LED mắc nối tiếp&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-01-20261127.mp4&quot;,&quot;tong_giay&quot;:49.8,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Tụ nạp điện tích rồi giữ lại, và phóng ra được.&quot;,&quot;kiem&quot;:&quot;Khi nào đèn LED sáng?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Đóng K, pin vẫn nối mãi. Đèn LED sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.1,&quot;chu&quot;:&quot;Pin 9 V, tụ 1000 μF, LED, khoá K.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:17.6,&quot;chu&quot;:&quot;Còn pin: LED loé rồi tắt. Tháo pin: LED loé lại.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.4,&quot;chu&quot;:&quot;Tụ giữ điện tích rồi phóng ra được; dòng phóng ngược chiều dòng nạp.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.4,&quot;chu&quot;:&quot;Vì sao dòng về 0 dù pin còn nối?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.6,&quot;cau_hoi&quot;:&quot;Pin 9 V, tụ 1000 μF và đèn LED mắc nối tiếp. Đóng khoá K, pin vẫn nối mãi. Đèn LED sẽ thế nào?&quot;,&quot;chon&quot;:[&quot;A. Sáng đều suốt lúc pin còn nối&quot;,&quot;B. Loé lên rồi tắt hẳn&quot;,&quot;C. Mờ dần nhưng không bao giờ tắt hẳn&quot;,&quot;D. Không sáng lúc nào&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Clip chiếu dòng qua LED giảm dần về 0 rồi LED tối dù pin vẫn nối; tháo pin, nối tụ với LED đảo chiều thì LED loé lại.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem cảnh Tiến hành: nhìn độ sáng LED và đồ thị dòng điện từ lúc đóng khoá, trong khi pin vẫn nối.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:42.1,&quot;cau_hoi&quot;:&quot;Giữ tụ 1000 μF và pin 9 V, nhưng thay điện trở 1 kΩ bằng điện trở 2 kΩ. Đóng K, chờ LED tắt hẳn. Điện tích tụ giữ lúc đó là bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Còn một nửa, 4500 μC&quot;,&quot;B. Không đổi, 9000 μC&quot;,&quot;C. Gấp đôi, 18000 μC&quot;,&quot;D. Gần 0, dòng quá nhỏ&quot;],&quot;dung&quot;:1,&quot;giai_thich&quot;:[&quot;4500 μC là coi điện trở quyết định điện tích. Điện trở chỉ làm dòng nạp nhỏ đi, tụ nạp chậm hơn; khi LED tắt hẳn, hiệu điện thế giữa hai bản tụ vẫn bằng 9 V của pin.&quot;,&quot;Khi LED tắt hẳn, dòng bằng 0 nên không còn hiệu điện thế trên điện trở và LED: tụ chịu đủ U = 9 V. Q = CU = 1000 μF · 9 V = 9000 μC, như lúc dùng 1 kΩ. Điện trở chỉ đổi thời gian nạp.&quot;,&quot;18000 μC là nhân điện tích với tỉ số hai điện trở. Q = CU chỉ phụ thuộc C và U; cả hai đều giữ nguyên.&quot;,&quot;Dòng nhỏ hơn nhưng vẫn chạy tới khi tụ tích đủ điện tích, chỉ mất thời gian lâu hơn. LED tắt vì dòng về 0, không phải vì tụ không nạp.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-01-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
+<p class="tl-video-ten">Tụ nạp rồi phóng qua LED</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-01-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-01-20261127.webp" controls preload="none" playsinline title="tụ nạp rồi phóng qua LED" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Đèn LED thay đổi thế nào khi pin vẫn còn nối?</p>
+</div>
+
 <!--video:sau:tn-l11-tudien-01-->
 <div class="tl-box tl-box--video tl-note">
 <p class="tl-label">🎬 Xem video: tụ nạp rồi phóng qua đèn LED</p>
 <div class="tl-video"><iframe src="https://www.youtube-nocookie.com/embed/9PwX7eGv6yA?rel=0&start=35&end=65" title="tụ nạp rồi phóng qua đèn LED" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p><strong>Nhìn vào:</strong> Đèn LED sáng thế nào lúc đầu, rồi thay đổi ra sao cho tới khi tắt hẳn?</p>
+<p><strong>Nhìn vào:</strong> Đèn LED thay đổi thế nào từ lúc nối pin, trong khi pin vẫn còn nối?</p>
 </div>
 
 <p>Vì sao LED tắt hẳn dù pin vẫn còn nối?</p>
@@ -1571,12 +1834,21 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>Tụ <strong>nạp</strong> điện tích rồi giữ lại, sau đó <strong>phóng</strong> ra được. Dòng một chiều <strong>không đi qua</strong> tụ: giữa hai bản là chất cách điện.</p>
 </details>
 
-<h4>2. Điện dung C = Q/U</h4>
-<p class="tl-claim">Điện dung là điện tích trên mỗi vôn.</p>
-<p><strong>🔑 C = Q/U · khả năng tích điện · đơn vị fara</strong></p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tụ điện cấu tạo thế nào? Điện tích của tụ là gì? Dòng một chiều có qua tụ không?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 1·4–1·5 · đối chiếu 3 dòng</summary>
 <ul>
-<li><strong>Điện dung</strong> đặc trưng cho khả năng tích điện của tụ khi đặt hiệu điện thế $U$:</li>
+<li>Cấu tạo: hai vật dẫn gần nhau, ngăn cách bằng điện môi.</li>
+<li>Điện tích của tụ: độ lớn $Q$ trên mỗi bản (không cộng hai bản).</li>
+<li>Tụ nạp đầy thì dòng ngừng: dòng một chiều không đi qua tụ.</li>
 </ul>
+</details>
+</div>
+
+<h4 data-tap="2.1-2">2. Điện dung C = Q/U</h4>
+<p><strong>🔑 C = Q/U · khả năng tích điện · đơn vị fara</strong></p>
 <div class="tl-fx">
 <p class="tl-fx-name">Điện dung của tụ</p>
 <p>$$C=\dfrac{Q}{U}$$</p>
@@ -1588,8 +1860,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </ul>
 </div>
 <ul>
-<li><strong>1 F</strong> là điện dung của tụ tích được 1 C khi đặt vào 1 V. Đơn vị này rất lớn.</li>
-<li>Tụ thường gặp có C từ $10^{-12}$ đến $10^{-3}$ F, nên dùng ước số:</li>
+<li><strong>1 F</strong> (tích 1 C khi đặt 1 V) rất lớn; tụ thường gặp dùng ước số:</li>
 </ul>
 <div class="table-scroll"><table class="tl-table">
 <thead><tr><th>Ước số</th><th>Quy đổi</th></tr></thead>
@@ -1601,15 +1872,18 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </tbody>
 </table></div>
 <ul>
-<li><strong>Vỏ tụ ghi hai số:</strong> điện dung và hiệu điện thế tối đa. Ví dụ "1000 μF – 10 V", "0,1 μF – 10 V". Vượt số vôn đó, tụ có thể bị <strong>đánh thủng</strong> (điện môi bị phá, tụ hỏng thành vật dẫn).</li>
-<li><strong>Tụ xoay:</strong> điện dung đổi được khi xoay núm (dò đài radio).</li>
+<li><strong>Vỏ tụ ghi hai số:</strong> điện dung và hiệu điện thế tối đa, ví dụ "1000 μF – 10 V". Vượt số vôn đó, tụ bị <strong>đánh thủng</strong> (điện môi bị phá, tụ thành vật dẫn).</li>
 </ul>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-tudien-02">
 <p class="tl-label">🔬 Thí nghiệm đo: Q theo U của một tụ</p>
+<details class="tl-details tl-more">
+<summary>Cách làm</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> tụ hoá ghi "470 μF – 16 V". Nạp tụ bằng nguồn chỉnh được ở 5 mức: 2, 4, 6, 8, 10 V. Mỗi lần cho tụ phóng qua cảm biến điện tích của bộ thí nghiệm số để đọc $Q$.</li>
-<li><strong>Quan sát:</strong> bảng dưới; cột cuối là $Q/U$ tính ra.</li>
+<li><strong>Quan sát:</strong> đọc $Q$ ở mỗi mức $U$, so $Q$ khi $U$ gấp đôi (video bên dưới).</li>
 </ol>
+</details>
+<details class="tl-details"><summary>Bảng số liệu (xem sau video)</summary>
 <div class="table-scroll"><table class="tl-table">
 <thead><tr><th>U (V)</th><th>Q (μC)</th><th>Q/U (μF)</th></tr></thead>
 <tbody>
@@ -1620,12 +1894,13 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><td>10</td><td>4800</td><td>480</td></tr>
 </tbody>
 </table></div>
+</details>
 </div>
 <!--video:tn-l11-tudien-02-->
-<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-tudien-02&quot;,&quot;ten&quot;:&quot;Nạp tụ ở nhiều mức U, đo điện tích Q&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261030-2.mp4&quot;,&quot;tong_giay&quot;:49.67,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Q tỉ lệ thuận với U: tỉ số Q/U của một tụ không đổi, đó là điện dung C.&quot;,&quot;kiem&quot;:&quot;Đổi U nạp thì tỉ số Q/U của tụ ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Nạp tụ ở U càng lớn thì tỉ số Q/U tính ra thay đổi thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.8,&quot;chu&quot;:&quot;Tụ 470 μF – 16 V. Gạt K về 1 nạp tụ (vôn kế đo U), gạt về 2 cho tụ phóng qua bộ đo điện lượng để đọc Q.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:21,&quot;chu&quot;:&quot;U = 2; 4; 6; 8; 10 V cho Q = 980; 1900; 2890; 3820; 4800 μC.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.8,&quot;chu&quot;:&quot;Q tỉ lệ thuận với U; Q/U quanh 481 μF, đó là điện dung C.\nLần đo ở 2 V lệch nhiều nhất.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:36.5,&quot;chu&quot;:&quot;Mới đo một tụ: C phụ thuộc gì ở cấu tạo tụ? Tụ trữ bao nhiêu năng lượng?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:10.7,&quot;cau_hoi&quot;:&quot;Nạp tụ ở U càng lớn thì tỉ số Q/U tính ra thay đổi thế nào?&quot;,&quot;chon&quot;:[&quot;A. Tăng dần theo U&quot;,&quot;B. Giảm dần khi U tăng&quot;,&quot;C. Gần như không đổi&quot;,&quot;D. Luôn bằng đúng 470 μF ghi trên vỏ&quot;],&quot;dung&quot;:2,&quot;giai_thich_dung&quot;:&quot;Q/U ở năm lần đo là 490; 475; 481,7; 477,5; 480 μF, quanh 481 μF: U tăng bao nhiêu lần thì Q tăng bấy nhiêu lần, tỉ số đó là điện dung C của tụ.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng ở đoạn kế: chia Q cho U ở từng hàng rồi so các tỉ số với nhau, và so với 470 μF ghi trên vỏ.&quot;},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261030-2.webp&quot;}">
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-tudien-02&quot;,&quot;ten&quot;:&quot;Nạp tụ ở nhiều mức U, đo điện tích Q&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261127.mp4&quot;,&quot;tong_giay&quot;:49.6,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;Q tỉ lệ thuận với U: tỉ số Q/U của một tụ không đổi, đó là điện dung C.&quot;,&quot;kiem&quot;:&quot;Đổi U nạp thì Q của tụ thay đổi ra sao?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.4,&quot;chu&quot;:&quot;Vẽ Q theo U, năm điểm đo nằm trên đường nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:9.9,&quot;chu&quot;:&quot;Tụ 470 μF – 16 V, nguồn, bộ đo Q.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20.4,&quot;chu&quot;:&quot;U = 2; 4; 6; 8; 10 V cho Q = 980; 1900; 2890; 3820; 4800 μC.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26,&quot;chu&quot;:&quot;Q tỉ lệ thuận với U: đồ thị Q theo U là đường thẳng đi qua gốc toạ độ.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:37.2,&quot;chu&quot;:&quot;Mới đo một tụ: C phụ thuộc gì ở cấu tạo tụ?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.4,&quot;cau_hoi&quot;:&quot;Nạp tụ ở 5 mức U rồi đo điện tích Q. Vẽ các điểm Q theo U, chúng nằm trên đường nào?&quot;,&quot;chon&quot;:[&quot;A. Đường thẳng đi qua gốc toạ độ&quot;,&quot;B. Đường cong, càng lúc càng dốc&quot;,&quot;C. Đường cong, thoải dần rồi nằm ngang&quot;,&quot;D. Đường thẳng không qua gốc toạ độ&quot;],&quot;dung&quot;:0,&quot;giai_thich_dung&quot;:&quot;U gấp đôi thì Q gần gấp đôi (4 V: 1900 μC; 8 V: 3820 μC), U = 0 thì Q = 0: các điểm thẳng hàng với gốc, Q tỉ lệ thuận với U.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem bảng ở cảnh Tiến hành: so Q ở 4 V và 8 V, rồi nghĩ U = 0 thì tụ có điện tích không.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:41.9,&quot;cau_hoi&quot;:&quot;Vẫn tụ đó (ghi 470 μF – 16 V), nạp ở U = 12 V rồi phóng qua bộ đo. Điện tích Q đo được khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 40 μC&quot;,&quot;B. Khoảng 4800 μC&quot;,&quot;C. Khoảng 5760 μC&quot;,&quot;D. Khoảng 6900 μC&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;40 là lấy một số chia cho 12: nhầm Q = C/U. Q tỉ lệ thuận với U, nạp 12 V thì Q phải lớn hơn lúc 10 V (4800 μC).&quot;,&quot;4800 μC là Q ở 10 V. Tụ chưa \&quot;đầy\&quot;: 12 V vẫn dưới 16 V ghi trên vỏ, U tăng thì Q còn tăng theo.&quot;,&quot;Đồ thị là đường thẳng qua gốc: Q tỉ lệ thuận với U. U tăng từ 10 V lên 12 V (gấp 1,2 lần) thì Q cũng gấp 1,2 lần: 4800 · 12/10 = 5760 μC.&quot;,&quot;6900 μC là coi Q tăng theo U² (4800 · 1,2²). Đồ thị là đường thẳng qua gốc, Q chỉ tăng 1,2 lần: 5760 μC.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261127.webp&quot;}">
 <p class="tl-label">🎬 Xem thí nghiệm dựng lại · 50 giây</p>
 <p class="tl-video-ten">Mạch nạp và phóng tụ điện</p>
-<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261030-2.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261030-2.webp" controls preload="none" playsinline title="mạch nạp và phóng tụ điện" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-02-20261127.webp" controls preload="none" playsinline title="mạch nạp và phóng tụ điện" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
 <p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Nạp tụ ở U càng lớn: tỉ số Q/U đổi thế nào?</p>
 </div>
 
@@ -1644,8 +1919,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </details>
 <figure class="fig" data-tl="1"><svg viewBox="0 0 440 230" role="img" aria-label="Đồ thị Q theo U: năm điểm đo nằm sát đường thẳng qua gốc, hệ số góc C khoảng 480 microfara; diện tích tam giác dưới đường là năng lượng"><polygon points="64.0,200.0 332.8,200.0 332.8,69.4" fill="#fb923c" opacity=".28"/><line x1="64" y1="200" x2="433.6" y2="200" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="64" y1="200" x2="64" y2="9.599999999999994" stroke="currentColor" stroke-width="1.6" opacity="1"/><line x1="131.2" y1="200" x2="131.2" y2="205" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="131.2" y="218" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">2</text><line x1="198.4" y1="200" x2="198.4" y2="205" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="198.4" y="218" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">4</text><line x1="265.6" y1="200" x2="265.6" y2="205" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="265.6" y="218" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">6</text><line x1="332.8" y1="200" x2="332.8" y2="205" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="332.8" y="218" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">8</text><line x1="400.0" y1="200" x2="400.0" y2="205" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="400.0" y="218" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">10</text><line x1="59" y1="132.0" x2="64" y2="132.0" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="56" y="136.0" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">2000</text><line x1="59" y1="64.0" x2="64" y2="64.0" stroke="currentColor" stroke-width="1.2" opacity="1"/><text x="56" y="68.0" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">4000</text><text x="433.6" y="193" fill="currentColor" font-size="14" font-weight="700" text-anchor="end">U (V)</text><text x="70" y="13.599999999999994" fill="currentColor" font-size="14" font-weight="700" text-anchor="start">Q (μC)</text><line x1="64.0" y1="200.0" x2="420.16" y2="27.00799999999998" stroke="#f87171" stroke-width="2.2" opacity="1"/><circle cx="131.2" cy="166.7" r="4.5" fill="#38bdf8"/><circle cx="198.4" cy="135.4" r="4.5" fill="#38bdf8"/><circle cx="265.6" cy="101.7" r="4.5" fill="#38bdf8"/><circle cx="332.8" cy="70.1" r="4.5" fill="#38bdf8"/><circle cx="400.0" cy="36.8" r="4.5" fill="#38bdf8"/><text x="205.12" y="101.39999999999999" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">Q = C·U</text><text x="252.16" y="184.7" fill="#fb923c" font-size="14" font-weight="700" text-anchor="middle">W = ½QU</text><line x1="332.8" y1="69.44" x2="332.8" y2="200" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="3 3" opacity="1"/></svg><figcaption>Hình 2. Năm điểm đo (xanh) sát đường thẳng qua gốc.<br>Q tỉ lệ U.<br>Hệ số góc là C ≈ 480 μF.<br>Phần tô cam (tới U = 8 V) là năng lượng W = ½QU.</figcaption></figure>
 
-<h4>3. C do cấu tạo quyết định</h4>
-<p class="tl-claim">S lớn, d nhỏ, ε lớn thì C lớn.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Định nghĩa điện dung, đơn vị? Hai số ghi trên vỏ tụ nghĩa là gì?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·1–2·2 · đối chiếu 3 dòng</summary>
+<ul>
+<li>$C = Q/U$, đơn vị fara (F); μF, nF, pF.</li>
+<li>Vỏ ghi "1000 μF – 10 V": điện dung và hiệu điện thế tối đa; vượt thì tụ bị đánh thủng.</li>
+<li>Bảng đo: $Q$ tỉ lệ thuận với $U$, $Q/U$ không đổi là $C$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="2.3">3. C do cấu tạo quyết định</h4>
 <p><strong>🔑 S lớn · d nhỏ · ε lớn → C lớn</strong></p>
 <ul>
 <li>C <strong>chỉ phụ thuộc cấu tạo</strong> (hình dạng, kích thước, điện môi), <strong>không</strong> phụ thuộc $Q$ hay $U$.</li>
@@ -1664,16 +1951,27 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 <ul>
 <li>Điện trường giữa hai bản là đều, hướng từ bản + sang bản −: $E=\dfrac{U}{d}$.</li>
-<li>Mỗi điện môi chỉ chịu được cường độ điện trường lớn nhất $E_{\max}$, nên $U_{\max}=E_{\max}\,d$ (vì thế vỏ tụ ghi số vôn tối đa). Quá mức thì tụ bị <strong>đánh thủng</strong>.</li>
+<li>Điện môi chỉ chịu được $E_{\max}$, nên $U_{\max}=E_{\max}\,d$: đó là số vôn ghi trên vỏ.</li>
 </ul>
 <div class="tl-box tl-box--exp tl-note" data-exp="tn-l11-tudien-03">
 <p class="tl-label">🔬 Thí nghiệm: tụ tự chế từ hai tấm nhôm</p>
+<details class="tl-details tl-more">
+<summary>Cách làm và câu hỏi rút ra</summary>
 <ol class="tl-steps">
 <li><strong>Làm:</strong> hai tấm nhôm 20 cm × 20 cm, kê cách nhau 1 mm bằng hạt nhựa nhỏ; đo C bằng đồng hồ vạn năng thang đo điện dung. Trước mỗi lần đổi, đưa tụ về trạng thái gốc ($d$ = 1 mm, chồng kín 0,04 m²) rồi chỉ đổi một yếu tố: tăng $d$ lên 2 mm; trượt lệch một nửa tấm; chèn tấm nhựa dày 1 mm kín khe.</li>
-<li><strong>Quan sát:</strong> khoảng 350 pF lúc đầu. Tăng $d$ gấp đôi hoặc trượt lệch một nửa: còn khoảng 180 pF. Chèn nhựa: C tăng vài lần.</li>
-<li><strong>Rút ra:</strong> $C$ tỉ lệ thuận với $S$ đối diện và $\varepsilon$, tỉ lệ nghịch với $d$. Không cần nối nguồn: C có sẵn từ cấu tạo.</li>
+<li><strong>Quan sát:</strong> đọc số chỉ C ở lần gốc và sau mỗi lần đổi, rồi so từng số với lần gốc.</li>
+<li><strong>Rút ra:</strong> nêu $C$ đổi thế nào theo từng yếu tố đã đổi ($S$ đối diện, $d$, chất cách điện). Lưu ý: không cần nối nguồn vẫn đo được C.</li>
 </ol>
+</details>
 </div>
+<!--video:tn-l11-tudien-03-->
+<div class="tl-box tl-box--video tl-box--khung" data-khung="{&quot;id&quot;:&quot;tn-l11-tudien-03&quot;,&quot;ten&quot;:&quot;Tụ phẳng tự chế từ hai tấm nhôm&quot;,&quot;video&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-03-20261127.mp4&quot;,&quot;tong_giay&quot;:49.9,&quot;o&quot;:[{&quot;khoa&quot;:&quot;gia_thuyet&quot;,&quot;giay&quot;:0,&quot;chu&quot;:&quot;C tăng khi S đối diện hoặc ε tăng, giảm khi d tăng; C có sẵn từ cấu tạo, không cần nối nguồn.&quot;,&quot;kiem&quot;:&quot;Đổi yếu tố nào thì C thay đổi?&quot;},{&quot;khoa&quot;:&quot;du_doan&quot;,&quot;giay&quot;:3.6,&quot;chu&quot;:&quot;Trượt tấm trên lệch, chỉ còn nửa phần chồng nhau. C sẽ thế nào?&quot;},{&quot;khoa&quot;:&quot;dung_cu&quot;,&quot;giay&quot;:10.1,&quot;chu&quot;:&quot;Hai tấm nhôm, tấm nhựa, máy đo C.&quot;},{&quot;khoa&quot;:&quot;quan_sat&quot;,&quot;giay&quot;:20.6,&quot;chu&quot;:&quot;Gốc 354 pF; d = 2 mm hoặc lệch nửa tấm: 177 pF; chèn nhựa: 1061 pF.&quot;},{&quot;khoa&quot;:&quot;rut_ra&quot;,&quot;giay&quot;:26.7,&quot;chu&quot;:&quot;C tỉ lệ thuận với S đối diện và ε, tỉ lệ nghịch với d; chỉ phần hai tấm đối diện nhau mới tính.&quot;},{&quot;khoa&quot;:&quot;chua_noi&quot;,&quot;giay&quot;:38,&quot;chu&quot;:&quot;Dây đo có góp thêm điện dung không?&quot;}],&quot;dung_dua&quot;:{&quot;giay&quot;:9.6,&quot;cau_hoi&quot;:&quot;Hai tấm nhôm cách nhau 1 mm, đo được 354 pF. Trượt tấm trên lệch, chỉ còn nửa phần chồng nhau. C đo được thế nào?&quot;,&quot;chon&quot;:[&quot;A. Vẫn như lúc đầu, vì tấm không đổi&quot;,&quot;B. Còn khoảng một nửa lúc đầu&quot;,&quot;C. Gấp đôi lúc đầu&quot;,&quot;D. Về 0, vì hai tấm không còn chồng kín&quot;],&quot;dung&quot;:1,&quot;giai_thich_dung&quot;:&quot;Gốc 354 pF, lệch nửa tấm còn 177 pF, tức một nửa: chỉ phần hai tấm đối diện nhau góp vào C.&quot;,&quot;giai_thich_sai&quot;:&quot;Xem hàng lệch nửa trong bảng ở cảnh Tiến hành, so số chỉ C với 354 pF của lần gốc.&quot;},&quot;cau_chot&quot;:{&quot;giay&quot;:42.7,&quot;cau_hoi&quot;:&quot;Vẫn hai tấm nhôm chồng kín nhau như lần gốc (354 pF, khe 1 mm). Nới khe ra 4 mm rồi chèn tấm nhựa ε = 3 kín khe. Đồng hồ chỉ khoảng bao nhiêu?&quot;,&quot;chon&quot;:[&quot;A. Khoảng 1061 pF&quot;,&quot;B. Khoảng 88 pF&quot;,&quot;C. Khoảng 265 pF&quot;,&quot;D. Khoảng 4240 pF&quot;],&quot;dung&quot;:2,&quot;giai_thich&quot;:[&quot;1061 pF là chỉ tính tấm nhựa (× 3) mà quên khe đã rộng gấp 4. Khe rộng ra thì C giảm.&quot;,&quot;88 pF là chỉ tính khe 4 mm (354 : 4) mà quên tấm nhựa. Nhựa kín khe làm C gấp 3.&quot;,&quot;C tỉ lệ nghịch với d: khe gấp 4 thì C còn 1/4. Nhựa ε = 3 kín khe thì C gấp 3. 354 · 3/4 ≈ 265 pF (tự suy từ mô hình C = εS/(9·10⁹·4πd)).&quot;,&quot;4240 pF là nhân cả hai: coi khe rộng làm C tăng. Clip cho thấy khe 2 mm thì C còn một nửa, nên khe 4 mm phải chia cho 4.&quot;]},&quot;poster&quot;:&quot;https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-03-20261127.webp&quot;}">
+<p class="tl-label">🎬 Xem thí nghiệm dựng lại · 49 giây</p>
+<p class="tl-video-ten">Tụ phẳng tự chế</p>
+<div class="tl-video tl-video--doc"><video src="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-03-20261127.mp4" poster="https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-tudien-03-20261127.webp" controls preload="none" playsinline title="tụ phẳng tự chế" style="position:absolute;inset:0;width:100%;height:100%;background:#000"></video></div>
+<p class="tl-video-goi-y"><strong>Nhìn vào:</strong> Số chỉ C sau mỗi lần đổi so với lần gốc.</p>
+</div>
+
 <details class="tl-details tl-more">
 <summary>🧮 Bấm xem: tính lại số 350 pF</summary>
 <p>$S = 0{,}2\cdot0{,}2 = 0{,}04$ m², $d = 10^{-3}$ m, $\varepsilon = 1$:</p>
@@ -1681,12 +1979,22 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p>$C\approx3{,}5\cdot10^{-10}$ F $\approx 354$ pF. Thêm nhựa $\varepsilon\approx3$<sup class="tl-fn"><a href="#tl-fn-2">2</a></sup>: khoảng 1060 pF.</p>
 </details>
 
-<h4>4. Năng lượng của tụ</h4>
-<p class="tl-claim">Năng lượng của tụ bằng một nửa Q nhân U.</p>
-<p><strong>🔑 Năng lượng nằm trong điện trường · nhớ ½QU</strong></p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 C phụ thuộc vào gì? Viết công thức tụ phẳng.</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 2·3 · đối chiếu 3 dòng</summary>
 <ul>
-<li>Tụ tích điện thì giữa hai bản có điện trường. Điện trường này dự trữ <strong>năng lượng điện trường</strong>.</li>
+<li>$C$ chỉ do cấu tạo, không do $Q$ hay $U$.</li>
+<li>Tụ phẳng: $C=\dfrac{\varepsilon S}{9\cdot10^{9}\cdot4\pi d}$ ($S$ đổi ra m², $d$ ra m).</li>
+<li>$S$ lớn, $d$ nhỏ, $\varepsilon$ lớn thì $C$ lớn.</li>
 </ul>
+</details>
+</div>
+
+<h4 data-tap="3.1">4. Năng lượng của tụ</h4>
+<p><strong>🔑 Năng lượng nằm trong điện trường · nhớ ½QU</strong></p>
+<p>Tụ tích điện thì điện trường giữa hai bản dự trữ <strong>năng lượng điện trường</strong>.</p>
 <div class="tl-fx">
 <p class="tl-fx-name">Năng lượng của tụ điện</p>
 <p>$$W=\dfrac12 QU$$</p>
@@ -1700,9 +2008,9 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </ul>
 </div>
 <ul>
-<li>Mẹo: nhớ <strong>½QU</strong>, thay $Q = CU$ là ra hai dạng còn lại.<br>Khi tính, chọn dạng chứa đại lượng giữ nguyên.<br>$C$ cố định (cùng một tụ): dùng $\tfrac12CU^2$.<br>$Q$ giữ nguyên (đã ngắt nguồn): dùng $\dfrac{Q^2}{2C}$.</li>
+<li>Nhớ <strong>½QU</strong>, thay $Q = CU$ ra hai dạng kia. Chọn dạng chứa đại lượng giữ nguyên (Bẫy 3).</li>
 <li>Vì sao có ½? Lúc nạp, $U$ tăng dần từ 0. Năng lượng là diện tích tam giác dưới đường $Q$–$U$ (Hình 2).</li>
-<li>Ví dụ: tụ flash 150 μF nạp tới 300 V: $W=\tfrac12\cdot150\cdot10^{-6}\cdot300^2\approx 6{,}75$ J, xả trong 1 ms. Trong đèn có mạch tăng áp đưa 3 V lên cỡ 300 V rồi mới nạp cho tụ.</li>
+<li>Ví dụ: tụ flash 150 μF nạp tới 300 V (mạch tăng áp đưa 3 V lên): $W=\tfrac12\cdot150\cdot10^{-6}\cdot300^2\approx 6{,}75$ J, xả trong 1 ms.</li>
 </ul>
 <details class="tl-details tl-more">
 <summary>👀 Bấm xem: vì sao diện tích tam giác là năng lượng</summary>
@@ -1718,8 +2026,19 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-fb tl-fb--no"><p><strong>Chưa đúng.</strong> Ra "2 lần" là quên rằng $Q$ cũng tăng theo $U$ (dùng ½QU mà giữ $Q$). C và D đều trái công thức. Viết $W=\tfrac12 CU^2$ với $C$ cố định rồi thử lại.</p></div>
 </div>
 
-<h4>5. Ghép tụ: nối tiếp và song song</h4>
-<p class="tl-claim">Nối tiếp thì Q chung, song song thì U chung.</p>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Ba dạng công thức năng lượng của tụ? Khi nào dùng dạng nào?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·1 · đối chiếu 2 dòng</summary>
+<ul>
+<li>$W=\tfrac12QU=\tfrac12CU^2=\dfrac{Q^2}{2C}$.</li>
+<li>Còn nối nguồn ($U$ giữ): dùng $\tfrac12CU^2$ · đã ngắt ($Q$ giữ): dùng $\dfrac{Q^2}{2C}$.</li>
+</ul>
+</details>
+</div>
+
+<h4 data-tap="3.2">5. Ghép tụ: nối tiếp và song song</h4>
 <p><strong>🔑 Nối tiếp: Q chung · Song song: U chung</strong><sup class="tl-fn"><a href="#tl-fn-h3">H3</a></sup></p>
 <figure class="fig"><img src="/assets/openstax/l11-tu-dien/hinh-ghep-noi-tiep.webp" alt="Ba tụ nối tiếp, mỗi tụ có +Q và −Q (trái); tụ tương đương là một tụ có khoảng cách hai bản d lớn hơn (phải)" loading="lazy" width="378" height="640" style="max-width:min(100%,250px);height:auto"><img src="/assets/openstax/l11-tu-dien/hinh-ghep-song-song.webp" alt="Ba tụ song song, mỗi tụ có điện tích riêng (trên); tụ tương đương có diện tích bản bằng tổng, Q bằng Q1 cộng Q2 cộng Q3 (dưới)" loading="lazy" width="628" height="690" style="max-width:100%;height:auto"><figcaption>Hình 3. Nối tiếp: d lớn nên C nhỏ.<br>Song song: bản rộng nên C lớn.<br>Hình vẽ 3 tụ.</figcaption></figure>
 <ol class="tl-fns"><li id="tl-fn-h3">Hình: OpenStax, College Physics 2e, Hình 19.19 và 19.20 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</li></ol>
@@ -1735,16 +2054,30 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </table></div>
 <ul>
 <li>Hai tụ nối tiếp: $C=\dfrac{C_1C_2}{C_1+C_2}$.</li>
-<li>Mẹo: <strong>ghép tụ "ngược" ghép điện trở</strong> — song song thì cộng thẳng, nối tiếp thì cộng nghịch đảo.</li>
-<li>Các công thức trên đúng khi các tụ <strong>chưa tích điện</strong> trước lúc ghép. Tụ đã tích sẵn thì dùng <strong>bảo toàn điện tích</strong>.</li>
+<li>Ghép tụ <strong>"ngược" ghép điện trở</strong>. Công thức đúng khi các tụ <strong>chưa tích điện</strong>; tụ đã tích sẵn thì dùng bảo toàn điện tích.</li>
 </ul>
 <details class="tl-details tl-more">
 <summary>👀 Bấm xem thêm: ghép tụ đã tích điện sẵn</summary>
 <p>Tụ $C_1 = 2$ μF đã tích 20 μC, nối song song (bản dương với bản dương) với tụ $C_2 = 3$ μF chưa tích.<br>Tổng điện tích giữ nguyên: $Q_1+Q_2=20$ μC.<br>Song song nên $U$ chung: $Q_1=C_1U$, $Q_2=C_2U$, suy ra $(C_1+C_2)U=20$.<br>$U=\dfrac{20}{2+3}=4$ V.<br>$Q_1 = 2\cdot4 = 8$ μC, $Q_2 = 3\cdot4 = 12$ μC.</p>
 </details>
 
-<details class="tl-details tl-more">
-<summary>🧪 Thử với mô phỏng: điện dung của tụ điện</summary>
+
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Nối tiếp và song song: cái gì chung, C bộ tính sao?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·2 · đối chiếu 2 dòng</summary>
+<ul>
+<li>Nối tiếp: $Q$ chung, $\dfrac1C=\sum\dfrac1{C_i}$, nhỏ hơn tụ nhỏ nhất.</li>
+<li>Song song: $U$ chung, $C=\sum C_i$, lớn hơn tụ lớn nhất.</li>
+</ul>
+</details>
+</div>
+
+<details class="tl-details tl-more tl-doc-them">
+<summary>📚 Đọc thêm (không thi): loại tụ, tụ xoay, mô phỏng PhET</summary>
+<p><strong>Loại tụ:</strong> theo điện môi có tụ không khí, giấy, mica, sứ, gốm, tụ hoá (lớp ôxit mỏng, điện dung lớn). <strong>Tụ xoay:</strong> điện dung đổi được khi xoay núm (dò đài radio).</p>
+<p><strong>🧪 Thử với mô phỏng: điện dung của tụ điện</strong></p>
 <iframe src="https://phet.colorado.edu/sims/html/capacitor-lab-basics/latest/capacitor-lab-basics_all.html?locale=vi" width="100%" height="520" style="border:1px solid #ddd;border-radius:8px;box-sizing:border-box;max-width:100%;display:block" allowfullscreen loading="lazy" title="Mô phỏng PhET: Tụ điện: phần cơ bản"></iframe>
 <p><strong>Thử:</strong></p>
 <ol class="tl-steps">
@@ -1755,20 +2088,12 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <p><small>Mô phỏng: PhET Interactive Simulations, Đại học Colorado Boulder (CC BY 4.0).</small></p>
 </details>
 
-<h3>III. Ba cái bẫy</h3>
+<h3 data-tap="3.3">III. Ba cái bẫy</h3>
 
 <div class="tl-trap">
 <h4>Bẫy 1: "C = Q/U nên tăng U thì C giảm"</h4>
 <p><strong>🔑 Q/U để đo · cấu tạo quyết định</strong></p>
-<p>Công thức $C = Q/U$ là cách <strong>tính</strong> C, không phải cái <strong>làm ra</strong> C.</p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Đại lượng</th><th>Phụ thuộc vào</th><th>Khi $S$ gấp đôi, $U$ giữ nguyên</th></tr></thead>
-<tbody>
-<tr><td>$C$</td><td>$S$, $d$, $\varepsilon$</td><td>Gấp đôi</td></tr>
-<tr><td>$Q = CU$</td><td>$C$ và $U$</td><td>Gấp đôi</td></tr>
-<tr><td>$W$</td><td>$C$ và $U$</td><td>Gấp đôi</td></tr>
-</tbody>
-</table></div>
+<p>$C = Q/U$ là cách <strong>tính</strong> C, không phải cái <strong>làm ra</strong> C: đổi $U$ thì $Q$ đổi theo, $C$ giữ nguyên.</p>
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl40-q4-chac" value="chac"> Chắc</label>
 <label><input type="radio" name="tl40-q4-chac" value="khong"> Không chắc</label></p>
@@ -1786,17 +2111,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 2: nhầm nối tiếp với song song</h4>
 <p><strong>🔑 Nối tiếp: Q bằng nhau · tụ nhỏ gánh U lớn</strong></p>
-<p>Nhiều em nghĩ nối tiếp thì "U chia đều" hoặc C bộ lớn hơn. Sai cả hai. Nối tiếp thì $Q$ bằng nhau, nên $U_i = Q/C_i$: <strong>tụ nhỏ chịu hiệu điện thế lớn</strong>.</p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Ghép</th><th>Đại lượng chung</th><th>Chia nhau theo</th></tr></thead>
-<tbody>
-<tr><td>Nối tiếp</td><td>$Q$</td><td>$U$ tỉ lệ nghịch với $C$</td></tr>
-<tr><td>Song song</td><td>$U$</td><td>$Q$ tỉ lệ thuận với $C$</td></tr>
-</tbody>
-</table></div>
-<ul>
-<li><strong>Hiệu điện thế giới hạn của bộ</strong> ($U_{i,\max}$ là số vôn ghi trên vỏ tụ thứ $i$):<br>Song song: lấy $U_{i,\max}$ nhỏ nhất.<br>Nối tiếp: để <strong>không tụ nào</strong> vượt giới hạn, lấy $Q_{\max}$ là số nhỏ nhất của $C_iU_{i,\max}$, rồi $U=Q_{\max}/C_{\text{bộ}}$ (ví dụ ở Thử thách khá, mục VI).</li>
-</ul>
+<p>Nối tiếp không "chia đều U", C bộ cũng không lớn hơn. $Q$ bằng nhau nên $U_i = Q/C_i$: <strong>tụ nhỏ chịu hiệu điện thế lớn</strong>.</p>
+<p><strong>Hiệu điện thế giới hạn của bộ:</strong> song song lấy số vôn tối đa nhỏ nhất; nối tiếp lấy $Q_{\max}$ nhỏ nhất trong các $C_iU_{i,\max}$, rồi $U=Q_{\max}/C_{\text{bộ}}$ (Thử thách khá, mục VI).</p>
 <p class="tl-conf">Em chắc bao nhiêu?
 <label><input type="radio" name="tl40-q5-chac" value="chac"> Chắc</label>
 <label><input type="radio" name="tl40-q5-chac" value="khong"> Không chắc</label></p>
@@ -1814,14 +2130,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <div class="tl-trap">
 <h4>Bẫy 3: còn nối nguồn hay đã ngắt nguồn</h4>
 <p><strong>🔑 Nối nguồn: U giữ · Ngắt nguồn: Q giữ</strong></p>
-<div class="table-scroll"><table class="tl-table">
-<thead><tr><th>Tình huống</th><th>Không đổi</th><th>Chèn điện môi ($C$ tăng)</th></tr></thead>
-<tbody>
-<tr><td>Vẫn nối nguồn</td><td>$U$</td><td>$Q = CU$ tăng</td></tr>
-<tr><td>Đã ngắt nguồn</td><td>$Q$</td><td>$U = Q/C$ giảm</td></tr>
-</tbody>
-</table></div>
-<p>⚠ Bảng trên chỉ xét chèn điện môi ($C$ tăng). Kéo hai bản ra xa thì $C$ giảm: xét lại chiều đổi của $C$ rồi mới suy ra $U$.</p>
+<p>Vẫn nối nguồn thì $U$ giữ, $Q = CU$ đổi theo $C$. Đã ngắt nguồn thì $Q$ giữ, $U = Q/C$ đổi ngược chiều $C$.</p>
 <p>Tụ phẳng nạp xong thì <strong>ngắt khỏi nguồn</strong>, rồi kéo hai bản ra xa gấp đôi. Hiệu điện thế giữa hai bản:</p>
 <div class="tl-quiz">
 <input type="radio" name="tl40-q6" id="tl40-q6a"><label for="tl40-q6a" class="tl-opt tl-ok">A. Tăng gấp đôi</label>
@@ -1833,24 +2142,27 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
+<div class="tl-box tl-keep tl-chot">
+<p class="tl-label">Chốt mục</p>
+<p class="tl-chot-h">🎯 Tăng U thì C thế nào? Nối tiếp, tụ nào gánh U lớn? Nối hay ngắt nguồn, đại lượng nào giữ nguyên?</p>
+<details class="tl-details tl-more tl-chot-ghi">
+<summary>✍️ Tập ô 3·3 · đối chiếu 3 dòng</summary>
+<ul>
+<li>Tăng $U$ thì $C$ không đổi, chỉ $Q$ tăng.</li>
+<li>Nối tiếp: tụ $C$ nhỏ gánh $U$ lớn.</li>
+<li>Còn nối: $U$ giữ · đã ngắt: $Q$ giữ.</li>
+</ul>
+</details>
+</div>
+
+<h3 data-tap="4.1">IV. Trả bài: nhớ lại trước khi giải bài tập</h3>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Trả bài</p>
-<details class="tl-details tl-more"><summary>1. Tụ điện là gì? Tích điện cho tụ thế nào?</summary>
-<p>Hai vật dẫn · gần nhau · ngăn bằng điện môi. Nối hai bản với hai cực nguồn: bản nối cực dương tích $+Q$.</p></details>
-<details class="tl-details tl-more"><summary>2. Định nghĩa điện dung, đơn vị, ước số?</summary>
-<p>$C = Q/U$ · fara (F) · 1 μF = $10^{-6}$ F, 1 nF = $10^{-9}$ F, 1 pF = $10^{-12}$ F.</p></details>
-<details class="tl-details tl-more"><summary>3. C phụ thuộc vào gì? Tụ phẳng thì sao?</summary>
-<p>Chỉ cấu tạo · không phụ thuộc $Q$, $U$ · $C=\dfrac{\varepsilon S}{9\cdot10^{9}\cdot4\pi d}$.</p></details>
-<details class="tl-details tl-more"><summary>4. Ba dạng công thức năng lượng của tụ?</summary>
-<p>$W=\tfrac12QU=\tfrac12CU^2=\dfrac{Q^2}{2C}$ · năng lượng điện trường.</p></details>
-<details class="tl-details tl-more"><summary>5. Nối tiếp và song song: cái gì chung, C bộ tính sao?</summary>
-<p>Nối tiếp: $Q$ chung · $\dfrac1C=\sum\dfrac1{C_i}$. Song song: $U$ chung · $C=\sum C_i$.</p></details>
-<details class="tl-details tl-more"><summary>6. Vỏ tụ ghi "1000 μF – 10 V" nghĩa là gì? Quá 10 V thì sao?</summary>
+<details class="tl-details tl-more"><summary>1. Vỏ tụ ghi "1000 μF – 10 V" nghĩa là gì? Quá 10 V thì sao?</summary>
 <p>Điện dung 1000 μF · hiệu điện thế tối đa 10 V · vượt quá: đánh thủng, tụ thành vật dẫn.</p></details>
 </div>
 
-<h3>V. Bài toán mẫu: đọc đề đến đâu, nghĩ kiến thức đến đó</h3>
+<h3 data-tap="4.2">V. Bài toán mẫu: đọc đề đến đâu, nghĩ kiến thức đến đó</h3>
 <div class="tl-box tl-box--rule tl-note">
 <p class="tl-label">📝 Đề bài</p>
 <p>Hai tụ điện chưa tích điện, $C_1 = 3$ μF và $C_2 = 6$ μF, ghép nối tiếp rồi nối vào nguồn $U = 12$ V.</p>
@@ -1868,24 +2180,20 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <tr><td>"năng lượng của bộ"</td><td>Cần $C$ bộ và $U$</td><td>$W = \tfrac12CU^2$</td></tr>
 </tbody>
 </table></div>
+<div class="tl-box tl-box--think tl-check">
+<p class="tl-label">✍️ Tự giải trước, rồi so đáp số</p>
+<p>Viết lời giải ra nháp theo bảng trên, mỗi câu một dòng công thức.</p>
 <details class="tl-details tl-more">
-<summary>🧮 Bấm xem: lời giải</summary>
-<ol class="tl-steps">
-<li>Điện dung bộ: $C=\dfrac{C_1C_2}{C_1+C_2}=\dfrac{3\cdot6}{3+6}=2$ μF.</li>
-<li>Điện tích: $Q = CU = 2\cdot12 = 24$ μC. Nối tiếp nên $Q_1 = Q_2 = 24$ μC.</li>
-<li>Hiệu điện thế: $U_1=\dfrac{Q}{C_1}=\dfrac{24}{3}=8$ V; $U_2=\dfrac{24}{6}=4$ V.</li>
-<li>Năng lượng: $W=\tfrac12CU^2=\tfrac12\cdot2\cdot10^{-6}\cdot12^2=1{,}44\cdot10^{-4}$ J $=144$ μJ.</li>
-<li><strong>Kiểm tra:</strong> $U_1 + U_2 = 8 + 4 = 12$ V, khớp nguồn. Tụ nhỏ (3 μF) chịu $U$ lớn hơn: đúng bẫy 2. Cộng năng lượng từng tụ (giữ $C$ bằng μF thì $W$ ra μJ, vì μF·V² = μJ): $\tfrac12\cdot3\cdot8^2+\tfrac12\cdot6\cdot4^2=96+48=144$ μJ. Khớp.</li>
-</ol>
+<summary>💡 Gợi ý bước đầu</summary>
+<p>Tính điện dung của bộ tụ nối tiếp bằng cách cộng nghịch đảo $C_1$ và $C_2$ trước, rồi dùng định nghĩa điện dung với hiệu điện thế của nguồn để ra điện tích.</p>
 </details>
-<div class="tl-box tl-box--think tl-note">
-<p><strong>✍️ Điền bước còn thiếu</strong> — cùng hai tụ, nhưng ghép <strong>song song</strong> vào nguồn 12 V.</p>
-<ol class="tl-steps">
-<li>$C = C_1 + C_2 = 9$ μF; $U_1 = U_2 = 12$ V.</li>
-<li>$Q_1 = C_1U = 36$ μC; <strong>em điền:</strong> $Q_2 = \;?$</li>
-<li><strong>Em điền:</strong> $W$ của bộ $= \;?$ — gợi ý: dùng $C = 9$ μF.</li>
-</ol>
-<details class="tl-details tl-more"><summary>Xem bước 2–3</summary><p>$Q_2 = 6\cdot12 = 72$ μC (tổng $Q = 108$ μC $= 9\cdot12$, khớp). $W=\tfrac12\cdot9\cdot10^{-6}\cdot12^2=6{,}48\cdot10^{-4}$ J $= 648$ μJ.</p></details>
+<details class="tl-details tl-more">
+<summary>Bấm xem đáp số</summary>
+<p>a) $C = 2$ μF; $Q_1 = Q_2 = 24$ μC</p>
+<p>b) $U_1 = 8$ V, $U_2 = 4$ V; $W = 1{,}44\cdot10^{-4}$ J $= 144$ μJ</p>
+<p>Tự kiểm: $U_1 + U_2$ phải bằng 12 V của nguồn, tụ điện dung nhỏ chịu hiệu điện thế lớn hơn. Cộng năng lượng từng tụ $96 + 48$ μJ phải ra lại 144 μJ.</p>
+</details>
+<p>Sai hoặc bí ở câu nào → xem giải từng bước cùng kiểu ở Bài mẫu: <a href="#muc=bai-tap-mau&amp;dang=4">Dạng 4</a> (câu a, hiệu điện thế câu b) · <a href="#muc=bai-tap-mau&amp;dang=2">Dạng 2</a> (năng lượng câu b).</p>
 </div>
 <div class="tl-box tl-box--think tl-check">
 <p class="tl-label">Thử sức: đổi số</p>
@@ -1900,9 +2208,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </div>
 </div>
 
-<h3>VI. Tụ điện trong đời sống</h3>
+<h3 data-tap="5.4-5">VI. Tụ điện trong đời sống</h3>
 <ul>
-<li><strong>Đèn flash:</strong> pin nạp tụ vài giây, tụ xả vài jun trong khoảng 1 ms.</li>
 <li><strong>Màn hình cảm ứng điện dung:</strong> ngón tay dẫn điện chạm vào làm đổi điện dung tại điểm chạm; mạch đo chỗ đổi để biết em chạm đâu. Đeo găng len thì màn "không nhận".</li>
 <li><strong>Máy khử rung tim:</strong> tụ cỡ 100 μF nạp tới khoảng 2000 V, tích $\tfrac12CU^2 \approx 200$ J, xả qua lồng ngực để tim đập lại đúng nhịp.</li>
 <li><strong>Bộ nguồn tivi, nồi cơm điện:</strong> tụ lớn còn giữ điện sau khi rút phích. Chờ một lúc rồi mới mở vỏ sửa.</li>
@@ -1921,15 +2228,7 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 </details>
 <div class="tl-box tl-box--rule tl-keep">
 <p class="tl-label">Mang về sau bài học</p>
-<ul>
-<li><strong>Tụ điện:</strong> hai vật dẫn · điện môi · tích và phóng · chặn dòng một chiều.</li>
-<li><strong>Điện dung:</strong> $C = Q/U$ · fara · μF, nF, pF.</li>
-<li><strong>C do cấu tạo:</strong> S lớn · d nhỏ · ε lớn → C lớn.</li>
-<li><strong>Năng lượng:</strong> nhớ ½QU · thay $Q = CU$.</li>
-<li><strong>Ghép:</strong> nối tiếp Q chung · song song U chung.</li>
-<li><strong>Nguồn:</strong> còn nối U giữ · ngắt ra Q giữ.</li>
-<li><strong>Đọc đề:</strong> tìm chữ "nối tiếp/song song", "ngắt nguồn" trước khi tính.</li>
-</ul>
+<p>Ruột tập: điền đủ các ô <strong>1·4, 1·5, 2·1, 2·2, 2·3, 3·1, 3·2, 3·3</strong>. Ô nào còn trống, mở dòng ✍️ trong ô Chốt mục tương ứng ở trên.</p>
 </div>
 
 <ol class="tl-fns">
@@ -1937,8 +2236,8 @@ html[data-theme="light"] .class-done-tag.is-fail { color: #b45309; }
 <li id="tl-fn-2">$\varepsilon$ của nhựa thay đổi theo loại, thường từ 2 đến 4; lấy 3 để minh hoạ.</li>
 </ol>
 </span></div></div>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/katex.min.js"></script>
-<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/bai-hoc-lop-10-11-46760c/node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/katex.min.js"></script>
+<script src="file:///Users/MAC/Projects/thachlab/.claude/worktrees/thachlab-lesson-content-review-e072de/node_modules/katex/dist/contrib/auto-render.min.js"></script>
 <script>
 renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}]});
 </script>

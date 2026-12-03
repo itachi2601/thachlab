@@ -54,7 +54,7 @@ b += text(xf + 10, yf + 8, "F", GRN, 16, "start", "700")
 b += dot(ox, oy, 4)
 b += text(ox - 6, oy + 18, "O", "currentColor", 14, "end", "600")
 fig1 = wrap("0 0 440 220", "Quy tắc hình bình hành: hai lực F1, F2 hợp nhau góc alpha, đường chéo là hợp lực F",
-            b, "Hình 1. Quy tắc hình bình hành: đường chéo xuất phát từ O (xanh lá) là hợp lực <em>F</em>; α là góc giữa hai lực.")
+            b, "Hình 1. Hợp lực <em>F</em> (xanh lá) là đường chéo xuất phát từ O.")
 
 # ---- Hình 2: ảnh OpenStax College Physics 2e Hình 3.25 (đợt 2, 28/10/2026): thay SVG phân tích lực kéo xe, xem nguon.md
 fig2 = (
@@ -135,12 +135,15 @@ fig4 = wrap("0 0 440 322", "Đèn treo bằng hai dây: hai lực căng T1, T2 c
             b, "Hình 4. Đèn đứng yên: hợp lực <em>F</em><sub>12</sub> của hai lực căng <em>T</em><sub>1</sub>, <em>T</em><sub>2</sub> cân bằng với trọng lực <em>P</em>; α là góc giữa hai dây.")
 
 
+SLOT = {100: 120}   # CSS (app/globals.css) chỉ biết lớp k-a120: góc 100° dùng chỗ của lớp 120
+
 def _chips(name, cls, angles, checked):
     row = f'<div class="tl-sim__row"><b>{name}</b>'
     for a in angles:
-        cid = f"tl58-{cls}{a}"
+        sl = SLOT.get(a, a) if cls == "k" else a
+        cid = f"tl58-{cls}{sl}"
         on = " checked" if a == checked else ""
-        row += f'<input type="radio" name="tl58-{cls}" class="{cls}-a{a}" id="{cid}"{on}>'
+        row += f'<input type="radio" name="tl58-{cls}" class="{cls}-a{sl}" id="{cid}"{on}>'
         row += f'<label for="{cid}" class="tl-sim__chip">{a}°</label>'
     return row + "</div>\n"
 
@@ -148,7 +151,7 @@ def sim_keo():
     """Nhìn từ trên xuống: F1, F2 vẽ từ xe; hai nét đứt khép thành hình bình hành; đường chéo là hợp lực F."""
     parts = []
     ox, oy, sc = 210, 206, 0.8
-    for alpha, F in ((0, 200), (60, 173), (90, 141), (120, 100), (180, 0)):
+    for alpha, F in ((0, 200), (60, 173), (90, 141), (100, 129), (180, 0)):
         h = math.radians(alpha / 2)
         nud = 7 if alpha == 0 else 0
         t1 = (ox - 100 * sc * math.sin(h) - nud, oy - 100 * sc * math.cos(h))
@@ -177,14 +180,14 @@ def sim_keo():
         b += text(30, 36, f"α = {alpha}°", "currentColor", 17, "start", "700")
         b += text(210, 268, f"F{sub('','1')}<tspan dy=\"-4\"> = F</tspan>{sub('','2')}<tspan dy=\"-4\"> = 100 N  →  hợp lực F = {F} N</tspan>", GRN, 17, "middle", "700")
         parts.append(
-            f'<svg class="k-a{alpha}" viewBox="0 0 420 280" role="img" '
+            f'<svg class="k-a{SLOT.get(alpha, alpha)}" viewBox="0 0 420 280" role="img" '
             f'aria-label="Hai lực kéo 100 niutơn hợp góc {alpha} độ; đường chéo hình bình hành là hợp lực {F} niutơn">{b}</svg>'
         )
     h = '<div class="tl-box tl-sim tl-sim--keo">\n'
     h += '<p class="tl-label">🎛️ Mô phỏng: hai dây kéo xe (nhìn từ trên xuống)</p>\n'
-    h += _chips("Góc giữa hai dây", "k", (0, 60, 90, 120, 180), 0)
+    h += _chips("Góc giữa hai dây", "k", (0, 60, 90, 100, 180), 0)
     h += "\n".join(parts) + "\n"
-    h += '<p><strong>Quy tắc hình bình hành:</strong> lấy <span class="lg-F">F₁</span>, <span class="lg-B">F₂</span> làm hai cạnh; <strong class="lg-N">đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>\n</div>\n'
+    h += '<p><strong class="lg-N">Đường chéo</strong> từ xe là hợp lực <em>F</em>.</p>\n</div>\n'
     return h
 
 def sim_doc():
@@ -265,14 +268,14 @@ def sim_doc():
         )
     h = '<div class="tl-box tl-box--exp tl-sim tl-sim--doc">\n'
     h += '<p class="tl-label">🎛️ Thí nghiệm: đổi góc, đọc lực kế</p>\n'
-    h += _chips("Góc nghiêng", "n", (0, 15, 30, 45, 60), 30)
+    h += _chips("Góc nghiêng", "n", (0, 15, 30, 45, 60), 15)
     h += "\n".join(parts) + "\n</div>\n"
     return h
 
 # ---- Ảnh OpenStax College Physics 2e (28/10/2026): thay SVG vẽ lại bằng ảnh sách, xem nguon.md
 fig3 = (
         '<figure class="fig"><img src="/assets/openstax/l10-tong-hop-phan-tich-luc/hinh-mat-phang-nghieng.webp" alt="Vật trên mặt phẳng nghiêng góc theta: trọng lực w hướng thẳng xuống tách thành w song song dốc bằng w sin theta và w vuông góc dốc bằng w cos theta" loading="lazy" width="798" height="323">'
-        '<figcaption>Hình 3. Tách trọng lực trên dốc:<br>w∥ = w sin θ: dọc dốc.<br>w⊥ = w cos θ: ép vào dốc.<br>Sách ghi w, θ; bài này ghi <em>P</em>, α.<br><small>Hình: OpenStax, College Physics 2e, Hình 4.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
+        '<figcaption>Hình 3. Tách trọng lực trên dốc. Sách ghi w, θ; bài này ghi <em>P</em>, α.<br><small>Hình: OpenStax, College Physics 2e, Hình 4.13 — CC BY‑NC‑SA 4.0 — openstax.org/books/college-physics-2e</small></figcaption></figure>')
 
 h = open("theory.src.html", encoding="utf8").read()
 assert "<!--SIMKEO-->" in h and "<!--SIMDOC-->" in h

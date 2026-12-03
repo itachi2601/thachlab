@@ -188,7 +188,7 @@ if abs(tA - 3) > 1e-9 or abs(1 + tA - 4) > 1e-9:
 if (Y(1) - Y(7)) / (X(6) - X(0)) * (-p.kx / p.kv) != -1:
     ERR.append("f2: độ dốc B trên hình khác −1 m/s²")
 fig2 = c.svg("Đồ thị vận tốc theo thời gian của ba xe: A dốc lên, B dốc xuống, C nằm ngang; tam giác độ dốc trên A",
-             r"Hình 2. Đồ thị <em>v</em>–<em>t</em>: A nhanh dần đều ($v_0 = 1\ \text{m/s}$, dốc lên), B chậm dần đều ($v_0 = 7\ \text{m/s}$, dốc xuống), C thẳng đều. Tam giác nét đứt: độ dốc của A là $a = 2/2 = 1\ \text{m/s}^2$.")
+             r"Hình 2. Đồ thị <em>v</em>–<em>t</em> của ba xe A, B, C. Tam giác nét đứt: độ dốc của A là $a = 2/2 = 1\ \text{m/s}^2$.")
 ERR += c.check()
 
 # ---------------- Hình 3: diện tích dưới đồ thị v–t = độ dịch chuyển. v0 = 2, a = 1, t = 0..4
