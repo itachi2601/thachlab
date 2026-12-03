@@ -111,12 +111,18 @@
     100.0
    ]
   ],
-  "ghi_chu": "Tính từ mô hình (bài toán mẫu, bước điền trống, thử sức đổi chiều)."
+  "ghi_chu": "Tính từ mô hình (bài toán mẫu, bước điền trống, thử sức đổi chiều). Clip 2026-12-03 (tự suy từ mô hình): OA = 0,6 m → túi 0 N; OA = 0,5 m → túi 8 N (N = 48 N, không chiếu); hàng 0,3 m dùng cho Dự đoán (túi 40 N). Câu chốt v2 (03/12/2026, tự suy): OA = 0,2 m → túi 80 N, N = 120 N."
  },
  "ket_qua_ky_vong": "x = 0,4 m: P1 = 20 N, N = 60 N.",
  "hien_tuong_hay_sai": [
   "Quên trọng lượng của chính thanh.",
   "Chỉ dùng quy tắc moment mà quên tổng lực bằng 0 khi tìm N."
+ ],
+ "gia_thuyet": "Thanh nằm ngang khi moment trọng lượng túi gạo quanh giá đỡ bằng moment trọng lượng thanh đặt ở trọng tâm G; lực giá đỡ thì do tổng lực bằng 0 quyết định.",
+ "du_doan_neu_dung": "Dời giá đỡ về phía túi gạo thì cánh tay đòn của túi ngắn lại, của thanh dài ra, nên túi phải nặng hơn; khi OA = OG thì túi nặng đúng bằng thanh.",
+ "khong_chung_minh": [
+  "Không cho biết thanh không đồng chất (trọng tâm lệch khỏi giữa) thì túi gạo cần bao nhiêu.",
+  "Số liệu tính từ mô hình thanh cứng, giá đỡ nhọn, lực thẳng đứng; chưa phải số đo thật."
  ],
  "goi_y_mo_phong": {
   "loai": "so_do_luc+bang_so_lieu",
