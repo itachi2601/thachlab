@@ -1,0 +1,366 @@
+[
+ {
+  "id": 680424,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm ngẫu lực gắn hình tua-vít, 4 phương án ngắn cân, nhiễu cặp lực cân bằng/trực đối là nhầm lẫn kinh điển."
+ },
+ {
+  "id": 680427,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a chỉ đọc hình, ý d viết '3 N.m' trong $…$ và 'quay theo chiều cùng chiều'; lời giải ghi 'Đúng:' thay vì 'a) Đúng.'. · Đổi lời ý a thành \"tạo thành một ngẫu lực\" là đổi nội dung → thầy duyệt.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Hai lực $\\vec F_1$ và $\\vec F_2$ của tay tác dụng lên vô lăng tạo thành một ngẫu lực.",
+     "answer": true
+    },
+    {
+     "text": "Hai lực $\\vec F_1$ và $\\vec F_2$ song song, ngược chiều, có độ lớn bằng nhau và tác dụng vào hai vật khác nhau.",
+     "answer": false
+    },
+    {
+     "text": "Hợp lực của ngẫu lực khác $\\vec 0$.",
+     "answer": false
+    },
+    {
+     "text": "Moment của mỗi lực đối với trục quay của vô lăng có độ lớn $3$ N.m và cùng làm vô lăng quay theo chiều kim đồng hồ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ hình: $F_1 = F_2 = 15$ N, hai lực song song, ngược chiều, đặt ở hai bên tâm vô lăng, mỗi giá cách trục $0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai lực song song, ngược chiều, cùng độ lớn, khác giá, cùng tác dụng lên vô lăng nên tạo thành ngẫu lực.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hai lực của ngẫu lực cùng tác dụng lên một vật là vô lăng, không phải hai vật khác nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hai lực cùng độ lớn, ngược chiều nên hợp lực của ngẫu lực bằng $\\vec 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $M_1 = M_2 = F\\cdot d = 15\\cdot 0{,}2 = 3$ N.m; $\\vec F_1$ bên trái hướng lên, $\\vec F_2$ bên phải hướng xuống nên cả hai cùng làm vô lăng quay theo chiều kim đồng hồ.</p>"
+  }
+ },
+ {
+  "id": 680447,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Chữ 'không' chưa in đậm, khoảng trắng thừa quanh $…$; lời giải biện hộ 'về cơ bản đúng' cho A, chưa nêu rõ vì sao B sai.",
+  "moi": {
+   "question": "Hình dưới đây mô tả hai tay người lái tác dụng lên vô lăng ô tô hai lực có độ lớn $F_1 = F_2$, khoảng cách giữa hai giá của hai lực là $d$. Kết luận nào sau đây là <strong>không</strong> đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791095603497-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngẫu lực là hệ hai lực song song, ngược chiều, cùng độ lớn, có giá khác nhau, cùng tác dụng lên một vật và làm vật quay.</p><p class=\"text-base leading-relaxed my-2\">B sai vì hai lực trực đối cân bằng phải cùng giá; hai lực trên vô lăng có giá cách nhau $d$ nên không cân bằng mà làm vô lăng quay.</p><p class=\"text-base leading-relaxed my-2\">A, C, D đúng: hai lực cùng độ lớn, song song, ngược chiều tạo thành ngẫu lực; moment ngẫu lực $M = F\\cdot d$; trên hình $\\vec F_1$ bên phải hướng lên, $\\vec F_2$ bên trái hướng xuống nên vô lăng quay ngược chiều kim đồng hồ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 681907,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B1",
+   "B12"
+  ],
+  "ly_do": "Đề lộ nhãn '(NB, nhận thức vật lí)'; D 'mômen có giá là khoảng cách' là nhiễu vô nghĩa; lời giải dùng $M = I\\gamma$ ngoài chương trình lớp 10.",
+  "moi": {
+   "question": "Phát biểu nào sau đây đúng?",
+   "options": [
+    "Mômen ngẫu lực có tác dụng làm vật quay quanh trục.",
+    "Nếu không chịu mômen lực tác dụng thì vật phải đứng yên.",
+    "Khi không còn mômen lực tác dụng thì vật đang quay sẽ lập tức dừng lại.",
+    "Mômen ngẫu lực phụ thuộc vị trí trục quay vuông góc với mặt phẳng ngẫu lực."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngẫu lực có hợp lực bằng $\\vec 0$ nhưng moment $M = F\\cdot d$ khác 0, nên tác dụng của ngẫu lực là làm vật quay.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “phải đứng yên”: khi không có moment lực, vật đang đứng yên thì tiếp tục đứng yên, vật đang quay thì tiếp tục quay.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “lập tức dừng lại”: vật đang quay chỉ quay chậm dần khi có moment cản như ma sát, không tự dừng ngay.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “phụ thuộc vị trí trục quay”: $M = F\\cdot d$ chỉ phụ thuộc $F$ và khoảng cách $d$ giữa hai giá, không phụ thuộc vị trí trục.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Không có moment lực thì vật giữ nguyên trạng thái quay: đứng yên vẫn đứng yên, đang quay vẫn quay.",
+    "C": "Vật có quán tính quay, chỉ chậm dần khi có moment cản, không dừng ngay.",
+    "D": "Moment ngẫu lực $M = F\\cdot d$ không phụ thuộc vị trí trục quay vuông góc mặt phẳng ngẫu lực."
+   }
+  }
+ },
+ {
+  "id": 681916,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề hỏi 'bao nhiêu' mà không nêu đơn vị kết quả, cách ghi làm tròn chưa theo mẫu đề Bộ.",
+  "moi": {
+   "question": "Hai lực của ngẫu lực có độ lớn 6 N, khoảng cách giữa hai giá là 15 cm. Tính moment ngẫu lực theo đơn vị N.m (làm tròn kết quả đến chữ số hàng phần mười)."
+  }
+ },
+ {
+  "id": 682137,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Thiếu đơn vị kết quả, đơn vị dính số ('10cm', '10N'), câu làm tròn chưa theo mẫu đề Bộ.",
+  "moi": {
+   "question": "Một tấm tôn mỏng, phẳng, có dạng tam giác đều $ABC$ cạnh $a = 10$ cm. Tác dụng một ngẫu lực vào hai điểm $A$ và $C$, nằm trong mặt phẳng tấm tôn; lực tại $A$ có độ lớn $10$ N và song song với $BC$. Tính moment của ngẫu lực theo đơn vị N.m (làm tròn kết quả đến chữ số hàng phần trăm)."
+  }
+ },
+ {
+  "id": 682161,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: vật có trục quay cố định chịu ngẫu lực thì quay quanh chính trục đó; 4 phương án ngắn, cùng cấu trúc."
+ },
+ {
+  "id": 682201,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý định nghĩa ngẫu lực (cùng/ngược chiều, điểm đặt) với câu giữ lại id 1502388."
+ },
+ {
+  "id": 682254,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hỏi ngược định nghĩa (gọi tên hệ lực), nhiễu trực đối/cân bằng/moment lực là nhầm lẫn kinh điển, phương án cân."
+ },
+ {
+  "id": 682275,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Trùng ý định nghĩa ngẫu lực với câu giữ lại id 1502388; phương án A lệch cấu trúc."
+ },
+ {
+  "id": 682298,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính $M = Fd$ một bước, nhiễu 600/60/0,6 N.m đều là lỗi đổi đơn vị cm sang m, lời giải có 'Sai vì'."
+ },
+ {
+  "id": 682330,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý định nghĩa ngẫu lực với câu giữ lại id 1502388; dạng điền chỗ trống dài dòng."
+ },
+ {
+  "id": 683425,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý 'vật có trục quay cố định chịu ngẫu lực thì quay' với câu giữ lại id 1504140 (phương án gọn hơn)."
+ },
+ {
+  "id": 683576,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng số liệu $F = 20$ N, $d = 0{,}3$ m với câu giữ lại id 682298; dạng trả lời ngắn cùng ý đã có id 681916."
+ },
+ {
+  "id": 683674,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên số liệu và phương án ($F = 20$ N, $d = 30$ cm) với câu giữ lại id 682298."
+ },
+ {
+  "id": 683710,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu hỏi phủ định chưa in đậm 'không', thiếu dấu '?'; phương án C có khoảng trắng kép.",
+  "moi": {
+   "question": "Phát biểu nào sau đây <strong>không</strong> đúng?",
+   "options": [
+    "Moment của ngẫu lực không phụ thuộc vị trí của trục quay vuông góc với mặt phẳng chứa ngẫu lực.",
+    "Moment của ngẫu lực bằng tích độ lớn của mỗi lực với cánh tay đòn của ngẫu lực.",
+    "Ngẫu lực tác dụng vào vật chỉ làm cho vật quay chứ không tịnh tiến.",
+    "Hệ hai lực song song, cùng chiều cùng tác dụng một vật gọi là ngẫu lực."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 683726,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tình huống quen thuộc (xoay compa), nhiễu là cặp lực cùng giá/không phải ngẫu lực, phương án cân."
+ },
+ {
+  "id": 683888,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị dính số và trong ngoặc ('30N', '600(N.m)'), đại lượng chưa trong $…$.",
+  "moi": {
+   "question": "Hai lực của ngẫu lực có độ lớn $F = 30$ N, khoảng cách giữa hai giá của ngẫu lực là $d = 20$ cm. Moment của ngẫu lực là",
+   "options": [
+    "$M = 600$ N.m.",
+    "$M = 60$ N.m.",
+    "$M = 6$ N.m.",
+    "$M = 0{,}6$ N.m."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 683919,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý công thức $M = F\\cdot d$ với câu giữ lại id 1551701; phương án trộn định dạng."
+ },
+ {
+  "id": 685637,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên số liệu và phương án ($F = 20$ N, $d = 30$ cm) với câu giữ lại id 682298."
+ },
+ {
+  "id": 685715,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt 'Chọn A.' giữa đoạn, gộp các 'Sai vì' vào một dòng, thiếu lý do cho phương án C. · kiem-code: với ngẫu lực F1=F2 thì phương án C (F1d2+F2d1) cũng bằng Fd → hai đáp án đúng; cần đổi C.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trục O nằm giữa hai giá, $\\vec F_1$ và $\\vec F_2$ ngược chiều nên moment của hai lực đối với O cùng làm thanh quay một chiều; moment ngẫu lực bằng tổng hai moment.</p><p class=\"text-base leading-relaxed my-2\">$M = F_1d_1 + F_2d_2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\left|F_1d_1 - F_2d_2\\right|$: chỉ lấy hiệu khi hai moment làm vật quay ngược chiều nhau.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $(F_1 + F_2)d$: với $F_1 = F_2 = F$ biểu thức này bằng $2Fd$, gấp đôi giá trị đúng $Fd$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $F_1d_2 + F_2d_1$: ghép nhầm mỗi lực với cánh tay đòn của lực kia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 685752,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý định nghĩa ngẫu lực (chiều, độ lớn) với câu giữ lại id 1502388."
+ },
+ {
+  "id": 685795,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 100 N.m và 2,0 N.m không ứng với một lỗi tính nào; thiếu nhiễu quên đổi cm (50 N.m); đơn vị dính số '10N'.",
+  "moi": {
+   "question": "Hai lực của một ngẫu lực có độ lớn $F = 10$ N, cánh tay đòn của ngẫu lực $d = 5$ cm. Moment của ngẫu lực là",
+   "options": [
+    "$50$ N.m.",
+    "$1{,}0$ N.m.",
+    "$0{,}5$ N.m.",
+    "$0{,}25$ N.m."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Moment ngẫu lực bằng độ lớn một lực nhân cánh tay đòn: $M = F\\cdot d$, với $d$ đổi ra mét.</p><p class=\"text-base leading-relaxed my-2\">$d = 5$ cm $= 0{,}05$ m; $M = 10\\cdot 0{,}05 = 0{,}5$ N.m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $50$ N.m: lấy $10\\cdot 5$, quên đổi cm sang m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}0$ N.m: lấy $(F_1 + F_2)\\cdot d = 20\\cdot 0{,}05$, cộng cả hai lực.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}25$ N.m: lấy $F\\cdot\\dfrac{d}{2}$, chỉ tính moment của một lực đối với trục ở giữa.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy $10\\cdot 5$ mà quên đổi 5 cm thành 0,05 m.",
+    "B": "Cộng hai lực của ngẫu lực rồi nhân $d$, tính trùng.",
+    "D": "Chỉ tính moment một lực với nửa cánh tay đòn, bỏ sót lực kia."
+   }
+  }
+ },
+ {
+  "id": 685813,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ba hình tình huống SGK (vô lăng, vòi nước, đòn bẩy), đáp án khớp hình, phương án ngắn cân."
+ },
+ {
+  "id": 685862,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án D viết hoa 'Chỉ' lệch cấu trúc; lời giải dùng định lí chuyển động khối tâm ngoài chương trình lớp 10.",
+  "moi": {
+   "options": [
+    "vừa chuyển động quay vừa chuyển động tịnh tiến.",
+    "chỉ chuyển động quay.",
+    "đứng yên.",
+    "chỉ chuyển động tịnh tiến."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngẫu lực có hợp lực bằng $\\vec 0$ nên không làm vật chuyển động tịnh tiến.</p><p class=\"text-base leading-relaxed my-2\">Moment ngẫu lực $M = F\\cdot d$ khác 0 nên ngẫu lực làm vật quay.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “đứng yên”: hợp lực bằng $\\vec 0$ chỉ loại chuyển động tịnh tiến, moment khác 0 vẫn làm vật quay.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “vừa quay vừa tịnh tiến” và “chỉ tịnh tiến”: muốn tịnh tiến thì hợp lực phải khác $\\vec 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 685901,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: điều kiện cân bằng vật có trục quay cố định là quy tắc moment; nhiễu là các quy tắc tổng hợp lực cùng chương."
+ },
+ {
+  "id": 686109,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính $M = Fd$ một bước, nhiễu 100 (quên đổi cm), 2,0 ($2Fd$), 0,5 ($Fd/2$) đều là lỗi tính thật."
+ },
+ {
+  "id": 686131,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đáp án đúng dài nhất hẳn; nhiễu 'bằng hằng số', 'véctơ có giá đi qua trục' không phải hiểu lầm kinh điển.",
+  "moi": {
+   "options": [
+    "tổng cánh tay đòn của các lực làm vật quay theo một chiều phải bằng tổng cánh tay đòn của các lực làm vật quay theo chiều ngược lại.",
+    "tổng moment của các lực làm vật quay theo một chiều phải bằng tổng moment của các lực làm vật quay theo chiều ngược lại.",
+    "tổng độ lớn của các lực làm vật quay theo một chiều phải bằng tổng độ lớn của các lực làm vật quay theo chiều ngược lại.",
+    "tổng moment của các lực làm vật quay theo một chiều phải lớn hơn tổng moment của các lực làm vật quay theo chiều ngược lại."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật có trục quay cố định chỉ có thể quay, nên vật cân bằng khi tác dụng làm quay theo hai chiều triệt tiêu nhau (quy tắc moment lực).</p><p class=\"text-base leading-relaxed my-2\">$M_{\\text{thuận}} = M_{\\text{nghịch}}$, với mỗi moment $M = F\\cdot d$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì so sánh cánh tay đòn hoặc độ lớn lực: tác dụng làm quay phụ thuộc cả $F$ lẫn $d$, phải so sánh tích $F\\cdot d$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “lớn hơn”: khi đó vật quay theo chiều có tổng moment lớn hơn, không cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chỉ so cánh tay đòn, bỏ qua độ lớn lực; tác dụng làm quay là tích $F\\cdot d$.",
+    "C": "Chỉ so độ lớn lực, bỏ qua cánh tay đòn; lực nhỏ ở xa trục vẫn cân được lực lớn.",
+    "D": "Tổng moment một chiều lớn hơn thì vật quay theo chiều đó, không cân bằng."
+   }
+  }
+ },
+ {
+  "id": 686146,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 10 N.m và 20 N.m không ứng với lỗi tính nào (quên đổi cm cho 100 N.m); đơn vị dính số '10N', '20N.m'.",
+  "moi": {
+   "question": "Tác dụng một ngẫu lực có $F_1 = F_2 = F = 10$ N vào vật có trục quay, khoảng cách giữa hai giá của hai lực là $10$ cm. Độ lớn moment của ngẫu lực là",
+   "options": [
+    "$100$ N.m.",
+    "$2$ N.m.",
+    "$0{,}5$ N.m.",
+    "$1$ N.m."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Moment ngẫu lực bằng độ lớn một lực nhân khoảng cách giữa hai giá: $M = F\\cdot d$, với $d$ đổi ra mét.</p><p class=\"text-base leading-relaxed my-2\">$d = 10$ cm $= 0{,}1$ m; $M = 10\\cdot 0{,}1 = 1$ N.m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $100$ N.m: lấy $10\\cdot 10$, quên đổi cm sang m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2$ N.m: lấy $(F_1 + F_2)\\cdot d = 20\\cdot 0{,}1$, cộng cả hai lực.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}5$ N.m: lấy $F\\cdot\\dfrac{d}{2}$, chỉ tính moment của một lực đối với trục ở giữa.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy $10\\cdot 10$ mà quên đổi 10 cm thành 0,1 m.",
+    "B": "Cộng hai lực của ngẫu lực rồi nhân $d$, tính trùng.",
+    "C": "Chỉ tính moment một lực với nửa khoảng cách, bỏ sót lực kia."
+   }
+  }
+ },
+ {
+  "id": 1502388,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu định nghĩa ngẫu lực giữ lại: 4 phương án cùng cấu trúc, nhiễu đổi chiều và đổi 'một vật/hai vật'."
+ }
+]
