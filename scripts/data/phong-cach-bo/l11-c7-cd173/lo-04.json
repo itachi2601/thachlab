@@ -1,0 +1,252 @@
+[
+ {
+  "id": 1551039,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Trên một sợi dây có sóng dừng, sóng tới và sóng phản xạ đều có biên độ $A$.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tại bụng sóng, biên độ dao động bằng $2A$.",
+     "answer": true
+    },
+    {
+     "text": "Bề rộng vùng dao động của bụng sóng bằng $2A$.",
+     "answer": false
+    },
+    {
+     "text": "Tại nút sóng, biên độ dao động bằng 0.",
+     "answer": true
+    },
+    {
+     "text": "Các điểm thuộc hai bó sóng kề nhau dao động cùng pha.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bụng biên độ $2A$, vung từ $+2A$ đến $-2A$ nên bề rộng $4A$; nút biên độ 0; hai bó kề nhau dao động ngược pha.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Ở bụng hai sóng cùng pha cộng lại, biên độ gấp đôi sóng tới, tức là $2A$.",
+    "1": "Nhầm bề rộng với biên độ; bề rộng là cả khoảng vung từ $+2A$ xuống $-2A$, bằng $4A$.",
+    "2": "Ở nút hai sóng cùng biên độ, ngược pha nên triệt tiêu hoàn toàn, biên độ bằng 0.",
+    "3": "Cùng pha chỉ đúng với các điểm trong cùng một bó; hai bó kề nhau dao động ngược pha."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551040,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Trong thí nghiệm sóng dừng, đầu A của dây gắn máy rung (coi là nút), đầu B được tháo khỏi giá và gắn vào vòng nhẹ trượt trên thanh thẳng đứng; sức căng giữ nguyên.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi có sóng dừng, đầu B là một bụng sóng.",
+     "answer": true
+    },
+    {
+     "text": "Điều kiện có sóng dừng vẫn là $l=k\\dfrac{\\lambda}{2}$ như khi B cố định.",
+     "answer": false
+    },
+    {
+     "text": "Khi có sóng dừng, số nút trên dây bằng số bụng.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng trên dây do tần số máy rung quyết định.",
+     "answer": false
+    }
+   ],
+   "explanation": "Đầu tự do là bụng, điều kiện là $l=(2k+1)\\dfrac{\\lambda}{4}$ với số nút = số bụng = $k+1$; tốc độ truyền sóng do sợi dây quyết định.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Vòng trượt làm B thành đầu tự do, sóng phản xạ cùng pha nên B dao động mạnh nhất, tức là bụng.",
+    "1": "Dây một đầu tự do phải dùng $l=(2k+1)\\dfrac{\\lambda}{4}$; giữ công thức $k\\dfrac{\\lambda}{2}$ là mắc bẫy 2.",
+    "2": "Theo bảng của bài, dây một đầu cố định, một đầu tự do có số nút bằng số bụng, bằng $k+1$.",
+    "3": "Đo ở nhiều tần số khác nhau vẫn cho $v$ gần như không đổi, nên $v$ do sợi dây quyết định chứ không do máy rung."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551042,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Một sợi dây dài $l$, hai đầu cố định, tốc độ truyền sóng trên dây là $v$. Trên dây có sóng dừng với $k$ bó sóng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tần số sóng thỏa mãn $f=k\\dfrac{v}{2l}$.",
+     "answer": true
+    },
+    {
+     "text": "Tần số nhỏ nhất để có sóng dừng là $f_0=\\dfrac{v}{2l}$.",
+     "answer": true
+    },
+    {
+     "text": "Số bụng sóng trên dây bằng $k+1$.",
+     "answer": false
+    },
+    {
+     "text": "Các tần số cho sóng dừng là $f_0, 3f_0, 5f_0, \\ldots$",
+     "answer": false
+    }
+   ],
+   "explanation": "Hai đầu cố định: $f=k\\dfrac{v}{2l}$, nhỏ nhất $f_0=\\dfrac{v}{2l}$, số bụng $k$, số nút $k+1$; các tần số là $f_0, 2f_0, 3f_0, \\ldots$",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Thay $\\lambda=\\dfrac{2l}{k}$ vào $f=\\dfrac{v}{\\lambda}$ được đúng $f=k\\dfrac{v}{2l}$.",
+    "1": "Tần số nhỏ nhất ứng với $k=1$; thay vào $f=k\\dfrac{v}{2l}$ được đúng $\\dfrac{v}{2l}$.",
+    "2": "$k+1$ là số nút chứ không phải số bụng; mỗi bó có đúng một bụng nên số bụng là $k$.",
+    "3": "Dãy chỉ gồm bội lẻ là của dây một đầu tự do; dây hai đầu cố định có mọi bội nguyên của $f_0$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552663,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Trên một sợi dây có sóng dừng, sóng tới và sóng phản xạ đều có biên độ $A$.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tại bụng sóng, biên độ dao động bằng $2A$.",
+     "answer": true
+    },
+    {
+     "text": "Các điểm thuộc hai bó sóng kề nhau dao động cùng pha.",
+     "answer": false
+    },
+    {
+     "text": "Bề rộng vùng dao động của bụng sóng bằng $2A$.",
+     "answer": false
+    },
+    {
+     "text": "Tại nút sóng, biên độ dao động bằng 0.",
+     "answer": true
+    }
+   ],
+   "explanation": "Bụng biên độ $2A$, vung từ $+2A$ đến $-2A$ nên bề rộng $4A$; nút biên độ 0; hai bó kề nhau dao động ngược pha.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Ở bụng hai sóng cùng pha cộng lại, biên độ gấp đôi sóng tới, tức là $2A$.",
+    "1": "Cùng pha chỉ đúng với các điểm trong cùng một bó; hai bó kề nhau dao động ngược pha.",
+    "2": "Nhầm bề rộng với biên độ; bề rộng là cả khoảng vung từ $+2A$ xuống $-2A$, bằng $4A$.",
+    "3": "Ở nút hai sóng cùng biên độ, ngược pha nên triệt tiêu hoàn toàn, biên độ bằng 0."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552664,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Trong thí nghiệm sóng dừng, đầu A của dây gắn máy rung (coi là nút), đầu B được tháo khỏi giá và gắn vào vòng nhẹ trượt trên thanh thẳng đứng; sức căng giữ nguyên.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi có sóng dừng, đầu B là một bụng sóng.",
+     "answer": true
+    },
+    {
+     "text": "Khi có sóng dừng, số nút trên dây bằng số bụng.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng trên dây do tần số máy rung quyết định.",
+     "answer": false
+    },
+    {
+     "text": "Điều kiện có sóng dừng vẫn là $l=k\\dfrac{\\lambda}{2}$ như khi B cố định.",
+     "answer": false
+    }
+   ],
+   "explanation": "Đầu tự do là bụng, điều kiện là $l=(2k+1)\\dfrac{\\lambda}{4}$ với số nút = số bụng = $k+1$; tốc độ truyền sóng do sợi dây quyết định.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Vòng trượt làm B thành đầu tự do, sóng phản xạ cùng pha nên B dao động mạnh nhất, tức là bụng.",
+    "1": "Theo bảng của bài, dây một đầu cố định, một đầu tự do có số nút bằng số bụng, bằng $k+1$.",
+    "2": "Đo ở nhiều tần số khác nhau vẫn cho $v$ gần như không đổi, nên $v$ do sợi dây quyết định chứ không do máy rung.",
+    "3": "Dây một đầu tự do phải dùng $l=(2k+1)\\dfrac{\\lambda}{4}$; giữ công thức $k\\dfrac{\\lambda}{2}$ là mắc bẫy 2."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552666,
+  "chu_de": "Nút, bụng sóng và điều kiện có sóng dừng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nút, bụng sóng và điều kiện có sóng dừng",
+   "question": "Một sợi dây dài $l$, hai đầu cố định, tốc độ truyền sóng trên dây là $v$. Trên dây có sóng dừng với $k$ bó sóng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tần số nhỏ nhất để có sóng dừng là $f_0=\\dfrac{v}{2l}$.",
+     "answer": true
+    },
+    {
+     "text": "Các tần số cho sóng dừng là $f_0, 3f_0, 5f_0, \\ldots$",
+     "answer": false
+    },
+    {
+     "text": "Tần số sóng thỏa mãn $f=k\\dfrac{v}{2l}$.",
+     "answer": true
+    },
+    {
+     "text": "Số bụng sóng trên dây bằng $k+1$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Hai đầu cố định: $f=k\\dfrac{v}{2l}$, nhỏ nhất $f_0=\\dfrac{v}{2l}$, số bụng $k$, số nút $k+1$; các tần số là $f_0, 2f_0, 3f_0, \\ldots$",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Tần số nhỏ nhất ứng với $k=1$; thay vào $f=k\\dfrac{v}{2l}$ được đúng $\\dfrac{v}{2l}$.",
+    "1": "Dãy chỉ gồm bội lẻ là của dây một đầu tự do; dây hai đầu cố định có mọi bội nguyên của $f_0$.",
+    "2": "Thay $\\lambda=\\dfrac{2l}{k}$ vào $f=\\dfrac{v}{\\lambda}$ được đúng $f=k\\dfrac{v}{2l}$.",
+    "3": "$k+1$ là số nút chứ không phải số bụng; mỗi bó có đúng một bụng nên số bụng là $k$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

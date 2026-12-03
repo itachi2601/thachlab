@@ -1,0 +1,474 @@
+[
+ {
+  "id": 1550936,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "answer": 2,
+   "options": [
+    "$\\lambda$",
+    "$\\dfrac{\\lambda}{4}$",
+    "$\\dfrac{\\lambda}{2}$",
+    "$2\\lambda$"
+   ],
+   "question": "Trên cùng một phương truyền sóng, hai điểm gần nhau nhất dao động ngược pha cách nhau",
+   "difficulty": "de",
+   "explanation": "Đi thêm $\\dfrac{\\lambda}{2}$ thì trễ pha $\\pi$, hai điểm ngược pha. Đây là khoảng cách gần nhất cho ngược pha.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lẫn với cùng pha; hai điểm cách nhau $\\lambda$ lệch pha $2\\pi$ nên trùng pha.",
+    "B": "Lẫn với vuông pha; khoảng $\\dfrac{\\lambda}{4}$ chỉ cho lệch pha $\\dfrac{\\pi}{2}$.",
+    "D": "Khoảng $2\\lambda$ cho lệch pha $4\\pi$, hai điểm cùng pha chứ không ngược pha."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550939,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "answer": 1,
+   "options": [
+    "$T = 2\\pi f$",
+    "$T = \\dfrac{1}{f}$",
+    "$T = f$",
+    "$T = \\dfrac{2\\pi}{f}$"
+   ],
+   "question": "Hệ thức đúng giữa chu kì $T$ và tần số $f$ của sóng là",
+   "difficulty": "de",
+   "explanation": "Bài ghi $T = \\dfrac{1}{f}$; chu kì và tần số sóng bằng chu kì và tần số dao động của phần tử.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lẫn với công thức tần số góc $\\omega = 2\\pi f$.",
+    "C": "Quên chu kì và tần số là nghịch đảo nhau, đơn vị s và Hz khác hẳn nhau.",
+    "D": "Lẫn với $T = \\dfrac{2\\pi}{\\omega}$, đặt nhầm $f$ vào chỗ của $\\omega$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550941,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Một sóng âm truyền từ nước ra không khí, nguồn vẫn dao động đúng nhịp cũ. Xét các phát biểu sau:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tần số sóng không thay đổi.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì sóng giảm khi sang không khí.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ truyền sóng thay đổi.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng giữ nguyên như khi truyền trong nước.",
+     "answer": false
+    }
+   ],
+   "explanation": "Khi đổi môi trường, $f$ và $T$ bị khoá theo nguồn; $v$ đổi theo môi trường nên $\\lambda = \\dfrac{v}{f}$ cũng đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Tần số do nguồn quyết định; nguồn giữ nhịp cũ thì tần số không thể thay đổi.",
+    "1": "Chu kì $T = \\dfrac{1}{f}$ bị khoá theo nguồn giống tần số, nên không đổi khi đổi môi trường.",
+    "2": "Tốc độ truyền do môi trường quyết định, đổi môi trường thì tốc độ phải đổi.",
+    "3": "$v$ đổi còn $f$ giữ nguyên nên $\\lambda = \\dfrac{v}{f}$ bắt buộc đổi theo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550942,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Một sóng cơ do nguồn có biên độ $A$, tần số góc $\\omega$ tạo ra, truyền trong môi trường với tốc độ $v$. Xét các phát biểu về tốc độ truyền sóng và tốc độ dao động của phần tử:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tốc độ truyền sóng $v$ do môi trường quyết định.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ dao động cực đại của phần tử là $v_{max} = \\omega A$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ dao động cực đại của phần tử luôn nhỏ hơn tốc độ truyền sóng.",
+     "answer": false
+    },
+    {
+     "text": "Tăng biên độ của nguồn thì tốc độ truyền sóng tăng theo.",
+     "answer": false
+    }
+   ],
+   "explanation": "Tốc độ truyền sóng $v$ theo môi trường, còn $v_{max} = \\omega A$ theo nguồn. Đây là hai đại lượng khác nhau, chỉ tình cờ cùng ký hiệu $v$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Mỗi môi trường cho $v$ một giá trị xác định, nên không thể coi tốc độ truyền do nguồn quyết định.",
+    "1": "Tốc độ lớn nhất của phần tử khi qua vị trí cân bằng đúng là $\\omega A$, phụ thuộc biên độ và tần số.",
+    "2": "Hai đại lượng đo hai chuyện khác nhau, không có quy luật cái nào luôn nhỏ hơn.",
+    "3": "Lẫn hai chữ $v$; biên độ chỉ làm tăng $v_{max}$, còn tốc độ truyền do môi trường quyết định."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550944,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Xét một sóng cơ với các hệ thức $\\lambda = vT = \\dfrac{v}{f}$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Giữ nguyên tần số, nếu tốc độ truyền tăng gấp đôi thì bước sóng tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Giữ nguyên tốc độ truyền, nếu chu kì tăng gấp đôi thì bước sóng giảm một nửa.",
+     "answer": false
+    },
+    {
+     "text": "Trong một chu kì, sóng truyền được quãng đường bằng một bước sóng.",
+     "answer": true
+    },
+    {
+     "text": "Từ $v = \\lambda f$ suy ra tần số $f = v\\lambda$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Từ $\\lambda = vT$: $\\lambda$ tỉ lệ thuận với $v$ và với $T$. Từ $v = \\lambda f$ suy ra $f = \\dfrac{v}{\\lambda}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khi $f$ cố định, $\\lambda = \\dfrac{v}{f}$ tỉ lệ thuận với $v$, nên $v$ gấp đôi thì $\\lambda$ gấp đôi.",
+    "1": "Đảo tỉ lệ; $\\lambda = vT$ tỉ lệ thuận với $T$, chu kì gấp đôi thì bước sóng gấp đôi.",
+    "2": "Đây chính là định nghĩa thứ nhất của bước sóng: một chu kì, một bước sóng.",
+    "3": "Biến đổi sai khi chuyển vế; chia hai vế cho $\\lambda$ phải được $f = \\dfrac{v}{\\lambda}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550945,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Thí nghiệm đo bước sóng trên lò xo: căng lò xo mềm trên sàn, giữ chặt một đầu, gảy đầu kia theo nhịp đều tay và quay chậm để đo bước sóng và chu kì. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Bước sóng được đo bằng khoảng cách giữa hai đỉnh sóng liên tiếp.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng tính bằng $v = \\lambda T$.",
+     "answer": false
+    },
+    {
+     "text": "Kéo căng lò xo hơn thì $v$ tăng, $T$ gần như không đổi nên $\\lambda$ tăng.",
+     "answer": true
+    },
+    {
+     "text": "Kéo căng lò xo hơn thì chu kì sóng tăng theo.",
+     "answer": false
+    }
+   ],
+   "explanation": "Thí nghiệm rút ra $v = \\dfrac{\\lambda}{T}$; sức căng đổi làm $v$ và $\\lambda$ đổi, còn $T$ do nhịp tay nên gần như không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Hai đỉnh liên tiếp là hai điểm gần nhất cùng pha, nên khoảng cách giữa chúng đúng bằng bước sóng.",
+    "1": "Nhân thay vì chia; tích $\\lambda T$ không có đơn vị tốc độ, đúng là $v = \\dfrac{\\lambda}{T}$.",
+    "2": "Sức căng làm $v$ tăng, nhịp tay giữ $T$ gần như không đổi, nên $\\lambda = vT$ phải tăng.",
+    "3": "Lẫn vai trò môi trường và nguồn; chu kì do nhịp gảy tay quyết định, không do sức căng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552565,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Một sóng âm truyền từ nước ra không khí, nguồn vẫn dao động đúng nhịp cũ. Xét các phát biểu sau:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tốc độ truyền sóng thay đổi.",
+     "answer": true
+    },
+    {
+     "text": "Tần số sóng không thay đổi.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng giữ nguyên như khi truyền trong nước.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì sóng giảm khi sang không khí.",
+     "answer": false
+    }
+   ],
+   "explanation": "Khi đổi môi trường, $f$ và $T$ bị khoá theo nguồn; $v$ đổi theo môi trường nên $\\lambda = \\dfrac{v}{f}$ cũng đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Tốc độ truyền do môi trường quyết định, đổi môi trường thì tốc độ phải đổi.",
+    "1": "Tần số do nguồn quyết định; nguồn giữ nhịp cũ thì tần số không thể thay đổi.",
+    "2": "$v$ đổi còn $f$ giữ nguyên nên $\\lambda = \\dfrac{v}{f}$ bắt buộc đổi theo.",
+    "3": "Chu kì $T = \\dfrac{1}{f}$ bị khoá theo nguồn giống tần số, nên không đổi khi đổi môi trường."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552566,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Một sóng cơ do nguồn có biên độ $A$, tần số góc $\\omega$ tạo ra, truyền trong môi trường với tốc độ $v$. Xét các phát biểu về tốc độ truyền sóng và tốc độ dao động của phần tử:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tốc độ dao động cực đại của phần tử luôn nhỏ hơn tốc độ truyền sóng.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ dao động cực đại của phần tử là $v_{max} = \\omega A$.",
+     "answer": true
+    },
+    {
+     "text": "Tăng biên độ của nguồn thì tốc độ truyền sóng tăng theo.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ truyền sóng $v$ do môi trường quyết định.",
+     "answer": true
+    }
+   ],
+   "explanation": "Tốc độ truyền sóng $v$ theo môi trường, còn $v_{max} = \\omega A$ theo nguồn. Đây là hai đại lượng khác nhau, chỉ tình cờ cùng ký hiệu $v$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Hai đại lượng đo hai chuyện khác nhau, không có quy luật cái nào luôn nhỏ hơn.",
+    "1": "Tốc độ lớn nhất của phần tử khi qua vị trí cân bằng đúng là $\\omega A$, phụ thuộc biên độ và tần số.",
+    "2": "Lẫn hai chữ $v$; biên độ chỉ làm tăng $v_{max}$, còn tốc độ truyền do môi trường quyết định.",
+    "3": "Mỗi môi trường cho $v$ một giá trị xác định, nên không thể coi tốc độ truyền do nguồn quyết định."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552568,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Xét một sóng cơ với các hệ thức $\\lambda = vT = \\dfrac{v}{f}$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Giữ nguyên tốc độ truyền, nếu chu kì tăng gấp đôi thì bước sóng giảm một nửa.",
+     "answer": false
+    },
+    {
+     "text": "Từ $v = \\lambda f$ suy ra tần số $f = v\\lambda$.",
+     "answer": false
+    },
+    {
+     "text": "Giữ nguyên tần số, nếu tốc độ truyền tăng gấp đôi thì bước sóng tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Trong một chu kì, sóng truyền được quãng đường bằng một bước sóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Từ $\\lambda = vT$: $\\lambda$ tỉ lệ thuận với $v$ và với $T$. Từ $v = \\lambda f$ suy ra $f = \\dfrac{v}{\\lambda}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Đảo tỉ lệ; $\\lambda = vT$ tỉ lệ thuận với $T$, chu kì gấp đôi thì bước sóng gấp đôi.",
+    "1": "Biến đổi sai khi chuyển vế; chia hai vế cho $\\lambda$ phải được $f = \\dfrac{v}{\\lambda}$.",
+    "2": "Khi $f$ cố định, $\\lambda = \\dfrac{v}{f}$ tỉ lệ thuận với $v$, nên $v$ gấp đôi thì $\\lambda$ gấp đôi.",
+    "3": "Đây chính là định nghĩa thứ nhất của bước sóng: một chu kì, một bước sóng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552569,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "Thí nghiệm đo bước sóng trên lò xo: căng lò xo mềm trên sàn, giữ chặt một đầu, gảy đầu kia theo nhịp đều tay và quay chậm để đo bước sóng và chu kì. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Kéo căng lò xo hơn thì chu kì sóng tăng theo.",
+     "answer": false
+    },
+    {
+     "text": "Kéo căng lò xo hơn thì $v$ tăng, $T$ gần như không đổi nên $\\lambda$ tăng.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng tính bằng $v = \\lambda T$.",
+     "answer": false
+    },
+    {
+     "text": "Bước sóng được đo bằng khoảng cách giữa hai đỉnh sóng liên tiếp.",
+     "answer": true
+    }
+   ],
+   "explanation": "Thí nghiệm rút ra $v = \\dfrac{\\lambda}{T}$; sức căng đổi làm $v$ và $\\lambda$ đổi, còn $T$ do nhịp tay nên gần như không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Lẫn vai trò môi trường và nguồn; chu kì do nhịp gảy tay quyết định, không do sức căng.",
+    "1": "Sức căng làm $v$ tăng, nhịp tay giữ $T$ gần như không đổi, nên $\\lambda = vT$ phải tăng.",
+    "2": "Nhân thay vì chia; tích $\\lambda T$ không có đơn vị tốc độ, đúng là $v = \\dfrac{\\lambda}{T}$.",
+    "3": "Hai đỉnh liên tiếp là hai điểm gần nhất cùng pha, nên khoảng cách giữa chúng đúng bằng bước sóng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556260,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "answer": 0,
+   "options": [
+    "$300\\ \\text{Hz}$; tai người nghe được.",
+    "$1200\\ \\text{Hz}$; tai người nghe được.",
+    "$300\\ \\text{Hz}$; là hạ âm.",
+    "$300\\ \\text{Hz}$; là siêu âm."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nguồn âm thực hiện $600$ dao động trong $2\\ \\text{s}$. Tần số của âm và khả năng nghe của tai người là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số là số dao động trong $1\\ \\text{s}$: $f=\\dfrac{N}{t}=\\dfrac{600}{2}=300\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Tai người nghe được âm từ $20\\ \\text{Hz}$ đến $20\\,000\\ \\text{Hz}$ nên nghe được âm này.</p><p class=\"text-base leading-relaxed my-2\">Sai B vì nhân thay vì chia; C, D sai vì $300\\ \\text{Hz}$ nằm trong ngưỡng nghe.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556261,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "answer": 0,
+   "options": [
+    "Âm B cao hơn và to hơn âm A.",
+    "Âm A cao hơn, âm B to hơn.",
+    "Âm A cao hơn và to hơn âm B.",
+    "Âm B cao hơn, âm A to hơn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trên màn hình dao động kí, cùng một thang đo cho hai âm: đồ thị âm A có một chu kì chiếm $4$ ô theo trục ngang, biên độ $2$ ô theo trục dọc; đồ thị âm B có một chu kì chiếm $2$ ô, biên độ $3$ ô. Phát biểu nào đúng?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì của B ($2$ ô) ngắn hơn của A ($4$ ô) nên tần số của B lớn hơn: âm B cao hơn.</p><p class=\"text-base leading-relaxed my-2\">Biên độ của B ($3$ ô) lớn hơn của A ($2$ ô) nên âm B to hơn.</p><p class=\"text-base leading-relaxed my-2\">Sai B, C vì nhầm chu kì dài là âm cao; sai D vì nhầm biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556262,
+  "chu_de": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bước sóng, chu kì, tần số, tốc độ truyền sóng",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biết tai người nghe được âm có tần số từ $20\\ \\text{Hz}$ đến $20\\,000\\ \\text{Hz}$. Voi có thể giao tiếp bằng âm tần số khoảng $15\\ \\text{Hz}$; máy siêu âm y tế dùng sóng tần số $2\\ \\text{MHz}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Âm tần số $15\\ \\text{Hz}$ của voi là hạ âm.",
+     "answer": true
+    },
+    {
+     "text": "Tai người nghe được sóng âm do máy siêu âm $2\\ \\text{MHz}$ phát ra.",
+     "answer": false
+    },
+    {
+     "text": "Một màng loa dao động $3000$ lần trong $0{,}1\\ \\text{s}$ phát ra siêu âm.",
+     "answer": true
+    },
+    {
+     "text": "Gảy dây đàn mạnh hơn thì âm phát ra cao hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $15\\ \\text{Hz}\\lt20\\ \\text{Hz}$ nên là hạ âm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $2\\ \\text{MHz}=2\\,000\\,000\\ \\text{Hz}\\gt20\\,000\\ \\text{Hz}$ nên là siêu âm, tai người không nghe được.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $f=\\dfrac{N}{t}=\\dfrac{3000}{0{,}1}=30\\,000\\ \\text{Hz}\\gt20\\,000\\ \\text{Hz}$: siêu âm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Gảy mạnh làm biên độ lớn hơn nên âm to hơn, chứ không cao hơn; độ cao do tần số quyết định.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
