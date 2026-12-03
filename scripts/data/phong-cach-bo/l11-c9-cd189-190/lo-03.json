@@ -1,0 +1,433 @@
+[
+ {
+  "id": 1551236,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "Một học sinh thay điện trở 10 Ω trong mạch đo bằng bóng đèn 6 V – 3 W, tăng dần $U$ rồi ghi $I$. Kết quả: $U/I$ tăng dần khi $U$ tăng. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đường đặc trưng vôn – ampe của đèn là một đường cong, không thẳng.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số $U/I$ tăng dần vì dây tóc nóng lên khi dòng điện tăng.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở đèn tăng là do $U$ tăng, theo đúng công thức $R = U/I$.",
+     "answer": false
+    },
+    {
+     "text": "Với đèn này, $I$ vẫn tỉ lệ thuận với $U$ như với điện trở 10 Ω.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dây tóc nóng lên làm $R$ tăng nên đường đặc trưng cong. $R = U/I$ chỉ là cách tính, nguyên nhân là nhiệt độ. Vì $R$ đổi nên $I$ không còn tỉ lệ thuận $U$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Bảng đo cho $U/I$ thay đổi nên các điểm không thể nằm trên một đường thẳng qua gốc.",
+    "1": "Dòng lớn hơn làm dây tóc nóng hơn, va chạm tăng, nên đây đúng là nguyên nhân $R$ tăng.",
+    "2": "$R = U/I$ chỉ là cách tính; điện trở 10 Ω ổn nhiệt tăng $U$ mà $R$ vẫn không đổi.",
+    "3": "Tỉ lệ thuận đòi hỏi $R$ không đổi, mà $R$ dây tóc tăng theo nhiệt độ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551237,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Bóng đèn sợi đốt mắc vào ổ điện có hiệu điện thế không đổi thường bị đứt đúng lúc vừa bật công tắc. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lúc vừa bật, dây tóc còn nguội nên điện trở nhỏ hơn lúc đèn sáng.",
+     "answer": true
+    },
+    {
+     "text": "Vì hiệu điện thế ổ điện không đổi nên dòng lúc vừa bật bằng dòng lúc sáng.",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện qua dây tóc lúc vừa bật lớn hơn nhiều so với lúc sáng ổn định.",
+     "answer": true
+    },
+    {
+     "text": "Dây tóc nóng sáng có ít electron tự do hơn hẳn nên điện trở lớn hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dây tóc nguội có $R$ nhỏ, cùng $U$ nên $I = U/R$ lớn hơn nhiều. Điện trở tăng khi nóng do va chạm electron – ion tăng, không phải do mất electron tự do.",
+   "theorySection": 0,
+   "distractorNotes": {
+    "0": "Kim loại nguội thì ion rung ít, cản ít, nên điện trở nhỏ hơn lúc nóng là đúng.",
+    "1": "$U$ không đổi nhưng $R$ thay đổi theo nhiệt độ, nên dòng không thể bằng nhau.",
+    "2": "Cùng $U$, $I$ tỉ lệ nghịch $R$; $R$ lúc nguội nhỏ hơn nhiều nên dòng lúc bật lớn hơn nhiều.",
+    "3": "Số electron tự do hầu như không đổi theo nhiệt độ; cái tăng là mức va chạm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551238,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Một học sinh nhúng điện trở nhiệt NTC cùng nhiệt kế vào cốc nước có nhiệt độ tăng dần và đo điện trở bằng đồng hồ vạn năng. Xét các phát biểu sau:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Khi nước nóng lên, điện trở của NTC giảm.",
+     "answer": true
+    },
+    {
+     "text": "Mọi vật dẫn khi nóng lên đều có điện trở tăng, kể cả NTC.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở PTC tăng vọt khi nóng, nên PTC dùng làm cầu chì tự phục hồi.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở NTC theo nhiệt độ tuân theo $R = R_0[1 + \\alpha(t - t_0)]$ với $\\alpha \\gt 0$.",
+     "answer": false
+    }
+   ],
+   "explanation": "NTC có hệ số nhiệt âm, nóng thì $R$ giảm mạnh; PTC thì ngược lại. Công thức bậc nhất với $\\alpha \\gt 0$ là của kim loại.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "NTC là điện trở nhiệt hệ số âm, nên nóng thì $R$ giảm đúng định nghĩa.",
+    "1": "Quy luật nóng thì $R$ tăng chỉ đúng với kim loại; NTC thì ngược lại.",
+    "2": "Quá dòng làm PTC nóng, $R$ tăng vọt chặn dòng, nguội lại dẫn bình thường nên phát biểu đúng.",
+    "3": "Công thức bậc nhất với $\\alpha \\gt 0$ là của kim loại; NTC có hệ số nhiệt âm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551240,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Dây tóc vonfram có điện trở $R_0$ ở $t_0 = 20$ °C và điện trở $R$ ở nhiệt độ $t$, liên hệ bởi $R = R_0[1 + \\alpha(t - t_0)]$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$R_0$ là điện trở của dây tóc ở nhiệt độ $t_0$.",
+     "answer": true
+    },
+    {
+     "text": "Phần điện trở tăng thêm là $R - R_0 = R_0\\,\\alpha\\,(t - t_0)$.",
+     "answer": true
+    },
+    {
+     "text": "Khi tính $t - t_0$ bằng kelvin thì phải cộng thêm 273 vào hiệu số.",
+     "answer": false
+    },
+    {
+     "text": "Từ công thức suy ra $t = t_0 + \\dfrac{R - R_0}{\\alpha}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Hiệu nhiệt độ theo °C hay K có cùng giá trị. Biến đổi đúng: $t = t_0 + \\dfrac{R/R_0 - 1}{\\alpha}$, phải chia cho $R_0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Bài định nghĩa $R_0$ là điện trở ở $t_0$, mốc của công thức.",
+    "1": "Phá ngoặc được $R = R_0 + R_0\\alpha(t - t_0)$, nên hiệu đúng bằng $R_0\\alpha(t - t_0)$.",
+    "2": "Hiệu hai nhiệt độ theo °C và K bằng nhau, cộng 273 vào hiệu số là sai.",
+    "3": "Thiếu chia cho $R_0$; $\\alpha$ là hệ số tương đối nên phải dùng $R/R_0 - 1$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552860,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "Một học sinh thay điện trở 10 Ω trong mạch đo bằng bóng đèn 6 V – 3 W, tăng dần $U$ rồi ghi $I$. Kết quả: $U/I$ tăng dần khi $U$ tăng. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trở đèn tăng là do $U$ tăng, theo đúng công thức $R = U/I$.",
+     "answer": false
+    },
+    {
+     "text": "Tỉ số $U/I$ tăng dần vì dây tóc nóng lên khi dòng điện tăng.",
+     "answer": true
+    },
+    {
+     "text": "Đường đặc trưng vôn – ampe của đèn là một đường cong, không thẳng.",
+     "answer": true
+    },
+    {
+     "text": "Với đèn này, $I$ vẫn tỉ lệ thuận với $U$ như với điện trở 10 Ω.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dây tóc nóng lên làm $R$ tăng nên đường đặc trưng cong. $R = U/I$ chỉ là cách tính, nguyên nhân là nhiệt độ. Vì $R$ đổi nên $I$ không còn tỉ lệ thuận $U$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$R = U/I$ chỉ là cách tính; điện trở 10 Ω ổn nhiệt tăng $U$ mà $R$ vẫn không đổi.",
+    "1": "Dòng lớn hơn làm dây tóc nóng hơn, va chạm tăng, nên đây đúng là nguyên nhân $R$ tăng.",
+    "2": "Bảng đo cho $U/I$ thay đổi nên các điểm không thể nằm trên một đường thẳng qua gốc.",
+    "3": "Tỉ lệ thuận đòi hỏi $R$ không đổi, mà $R$ dây tóc tăng theo nhiệt độ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552861,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Bóng đèn sợi đốt mắc vào ổ điện có hiệu điện thế không đổi thường bị đứt đúng lúc vừa bật công tắc. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lúc vừa bật, dây tóc còn nguội nên điện trở nhỏ hơn lúc đèn sáng.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện qua dây tóc lúc vừa bật lớn hơn nhiều so với lúc sáng ổn định.",
+     "answer": true
+    },
+    {
+     "text": "Vì hiệu điện thế ổ điện không đổi nên dòng lúc vừa bật bằng dòng lúc sáng.",
+     "answer": false
+    },
+    {
+     "text": "Dây tóc nóng sáng có ít electron tự do hơn hẳn nên điện trở lớn hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dây tóc nguội có $R$ nhỏ, cùng $U$ nên $I = U/R$ lớn hơn nhiều. Điện trở tăng khi nóng do va chạm electron – ion tăng, không phải do mất electron tự do.",
+   "theorySection": 0,
+   "distractorNotes": {
+    "0": "Kim loại nguội thì ion rung ít, cản ít, nên điện trở nhỏ hơn lúc nóng là đúng.",
+    "1": "Cùng $U$, $I$ tỉ lệ nghịch $R$; $R$ lúc nguội nhỏ hơn nhiều nên dòng lúc bật lớn hơn nhiều.",
+    "2": "$U$ không đổi nhưng $R$ thay đổi theo nhiệt độ, nên dòng không thể bằng nhau.",
+    "3": "Số electron tự do hầu như không đổi theo nhiệt độ; cái tăng là mức va chạm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552862,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Một học sinh nhúng điện trở nhiệt NTC cùng nhiệt kế vào cốc nước có nhiệt độ tăng dần và đo điện trở bằng đồng hồ vạn năng. Xét các phát biểu sau:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Mọi vật dẫn khi nóng lên đều có điện trở tăng, kể cả NTC.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở NTC theo nhiệt độ tuân theo $R = R_0[1 + \\alpha(t - t_0)]$ với $\\alpha \\gt 0$.",
+     "answer": false
+    },
+    {
+     "text": "Khi nước nóng lên, điện trở của NTC giảm.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở PTC tăng vọt khi nóng, nên PTC dùng làm cầu chì tự phục hồi.",
+     "answer": true
+    }
+   ],
+   "explanation": "NTC có hệ số nhiệt âm, nóng thì $R$ giảm mạnh; PTC thì ngược lại. Công thức bậc nhất với $\\alpha \\gt 0$ là của kim loại.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Quy luật nóng thì $R$ tăng chỉ đúng với kim loại; NTC thì ngược lại.",
+    "1": "Công thức bậc nhất với $\\alpha \\gt 0$ là của kim loại; NTC có hệ số nhiệt âm.",
+    "2": "NTC là điện trở nhiệt hệ số âm, nên nóng thì $R$ giảm đúng định nghĩa.",
+    "3": "Quá dòng làm PTC nóng, $R$ tăng vọt chặn dòng, nguội lại dẫn bình thường nên phát biểu đúng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552864,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "question": "Dây tóc vonfram có điện trở $R_0$ ở $t_0 = 20$ °C và điện trở $R$ ở nhiệt độ $t$, liên hệ bởi $R = R_0[1 + \\alpha(t - t_0)]$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi tính $t - t_0$ bằng kelvin thì phải cộng thêm 273 vào hiệu số.",
+     "answer": false
+    },
+    {
+     "text": "Phần điện trở tăng thêm là $R - R_0 = R_0\\,\\alpha\\,(t - t_0)$.",
+     "answer": true
+    },
+    {
+     "text": "Từ công thức suy ra $t = t_0 + \\dfrac{R - R_0}{\\alpha}$.",
+     "answer": false
+    },
+    {
+     "text": "$R_0$ là điện trở của dây tóc ở nhiệt độ $t_0$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Hiệu nhiệt độ theo °C hay K có cùng giá trị. Biến đổi đúng: $t = t_0 + \\dfrac{R/R_0 - 1}{\\alpha}$, phải chia cho $R_0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Hiệu hai nhiệt độ theo °C và K bằng nhau, cộng 273 vào hiệu số là sai.",
+    "1": "Phá ngoặc được $R = R_0 + R_0\\alpha(t - t_0)$, nên hiệu đúng bằng $R_0\\alpha(t - t_0)$.",
+    "2": "Thiếu chia cho $R_0$; $\\alpha$ là hệ số tương đối nên phải dùng $R/R_0 - 1$.",
+    "3": "Bài định nghĩa $R_0$ là điện trở ở $t_0$, mốc của công thức."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556221,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 0,
+   "options": [
+    "đường thẳng đi qua gốc toạ độ.",
+    "đường cong đi qua gốc toạ độ.",
+    "đường thẳng song song với trục $U$.",
+    "đường thẳng song song với trục $I$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở nhiệt độ không đổi, đường đặc trưng vôn – ampe (đồ thị $I$ theo $U$) của một điện trở thuần là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở thuần có $R=\\dfrac{U}{I}$ không đổi nên $I=\\dfrac{U}{R}$ tỉ lệ thuận với $U$: đồ thị là đường thẳng qua gốc toạ độ.</p><p class=\"text-base leading-relaxed my-2\">Đường cong (B) là của linh kiện có điện trở thay đổi như đèn sợi đốt, điện trở nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556222,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 0,
+   "options": [
+    "là điện trở thuần có $R=0{,}5\\ \\text{k}\\Omega$.",
+    "là điện trở thuần có $R=2\\ \\text{k}\\Omega$.",
+    "là điện trở nhiệt NTC vì $I$ tăng khi $U$ tăng.",
+    "là đèn sợi đốt vì điện trở tăng khi $U$ tăng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đặt vào một linh kiện các hiệu điện thế $2{,}0\\ \\text{V}$; $4{,}0\\ \\text{V}$; $6{,}0\\ \\text{V}$ thì đo được cường độ dòng điện tương ứng $4{,}0\\ \\text{mA}$; $8{,}0\\ \\text{mA}$; $12{,}0\\ \\text{mA}$. Linh kiện này</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tính $U/I$ ở từng lần đo (V/mA = kΩ): $\\dfrac{2{,}0}{4{,}0}=\\dfrac{4{,}0}{8{,}0}=\\dfrac{6{,}0}{12{,}0}=0{,}5\\ \\text{k}\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$U/I$ không đổi nên đây là điện trở thuần, đường đặc trưng là đường thẳng qua gốc.</p><p class=\"text-base leading-relaxed my-2\">Sai B vì lấy $I/U$; sai C vì $I$ tăng theo $U$ chưa đủ để kết luận, phải xét $U/I$; sai D vì $U/I$ không tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556223,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 1,
+   "options": [
+    "đường thẳng đi qua gốc toạ độ.",
+    "đường cong đi qua gốc, càng về sau càng dốc lên.",
+    "đường cong đi qua gốc, càng về sau càng thoải.",
+    "đường nằm ngang."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện trở nhiệt NTC nóng lên khi hiệu điện thế đặt vào nó tăng. Vẽ đồ thị $I$ theo $U$ ($I$ trên trục tung, $U$ trên trục hoành). Đồ thị có dạng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">NTC nóng lên thì điện trở giảm; $I=\\dfrac{U}{R}$ với $R$ giảm dần nên $I$ tăng nhanh hơn tỉ lệ thuận.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị cong, độ dốc tăng dần khi $U$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai A vì $R$ không đổi mới cho đường thẳng; C là dạng của linh kiện có điện trở tăng khi nóng (đèn sợi đốt).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556224,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đo hai linh kiện X và Y. X: $U=1{,}0\\ \\text{V}$ thì $I=10\\ \\text{mA}$; $U=3{,}0\\ \\text{V}$ thì $I=30\\ \\text{mA}$; $U=5{,}0\\ \\text{V}$ thì $I=50\\ \\text{mA}$. Y: $U=1{,}0\\ \\text{V}$ thì $I=10\\ \\text{mA}$; $U=3{,}0\\ \\text{V}$ thì $I=40\\ \\text{mA}$; $U=5{,}0\\ \\text{V}$ thì $I=90\\ \\text{mA}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "X là điện trở thuần có điện trở $100\\ \\Omega$.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở của Y tăng khi hiệu điện thế tăng.",
+     "answer": false
+    },
+    {
+     "text": "Y có thể là một điện trở nhiệt NTC.",
+     "answer": true
+    },
+    {
+     "text": "Vì cường độ dòng điện qua Y tăng theo hiệu điện thế nên đường đặc trưng của Y là đường thẳng qua gốc.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\dfrac{U}{I}=\\dfrac{1{,}0}{0{,}010}=\\dfrac{3{,}0}{0{,}030}=\\dfrac{5{,}0}{0{,}050}=100\\ \\Omega$, không đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\dfrac{U}{I}$ của Y lần lượt là $100\\ \\Omega$; $75\\ \\Omega$; khoảng $56\\ \\Omega$: điện trở giảm, chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Điện trở của Y giảm khi $U$ tăng (linh kiện nóng lên), đúng đặc điểm của NTC.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đường thẳng qua gốc đòi hỏi $U/I$ không đổi; $U/I$ của Y thay đổi nên đường đặc trưng của Y là đường cong.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

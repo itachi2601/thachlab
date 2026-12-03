@@ -1,0 +1,103 @@
+[
+ {
+  "id": 1544925,
+  "chu_de": "Đại cương về dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đại cương về dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "$T=\\dfrac{\\omega}{2\\pi}$",
+    "$f=\\dfrac{2\\pi}{\\omega}$",
+    "$\\omega=\\dfrac{f}{2\\pi}$",
+    "$T=\\dfrac{2\\pi}{\\omega}$"
+   ],
+   "question": "Hệ thức nào sau đây liên hệ đúng giữa chu kì $T$, tần số $f$ và tần số góc $\\omega$ của dòng điện xoay chiều?",
+   "difficulty": "de",
+   "explanation": "Mục II.2 cho $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{1}{f}$ và $\\omega=2\\pi f$. Ba phương án còn lại đều đảo tử và mẫu.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đảo tử và mẫu: $\\dfrac{\\omega}{2\\pi}$ là tần số $f$, không phải chu kì.",
+    "B": "Đảo tử và mẫu: $\\dfrac{2\\pi}{\\omega}$ là chu kì $T$, còn tần số là $f=\\dfrac{\\omega}{2\\pi}$.",
+    "C": "Đảo phép tính: tần số góc là $\\omega=2\\pi f$, tức nhân chứ không chia cho $2\\pi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544929,
+  "chu_de": "Đại cương về dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đại cương về dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "1 lần; $f$ lần",
+    "2 lần; $f$ lần",
+    "4 lần; $4f$ lần",
+    "2 lần; $2f$ lần"
+   ],
+   "question": "Một dòng điện xoay chiều có tần số $f$. Trong mỗi chu kì dòng điện đổi chiều bao nhiêu lần, và trong 1 s dòng điện đổi chiều khoảng bao nhiêu lần?",
+   "difficulty": "trung-binh",
+   "explanation": "Mục II.2 nêu: mỗi chu kì dòng điện đổi chiều 2 lần, nên 1 s đổi chiều $2f$ lần. Với lưới điện 50 Hz là 100 lần/s.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Mỗi chu kì có hai lần $i$ đi qua 0 và đổi dấu, chứ không phải một lần.",
+    "B": "Đếm đúng 2 lần mỗi chu kì nhưng quên nhân với $f$ chu kì trong mỗi giây, nên phải là $2f$ lần.",
+    "C": "Nhầm cả lúc $i$ đạt cực đại là đổi chiều; chỉ lúc $i$ qua 0 đổi dấu mới tính, tức 2 lần mỗi chu kì."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552304,
+  "chu_de": "Đại cương về dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Đại cương về dòng điện xoay chiều",
+   "question": "Nối máy phát tín hiệu xoay chiều với hai đèn LED mắc song song, ngược chiều nhau, qua một điện trở bảo vệ. Chỉnh tần số $f=1$ Hz rồi tăng dần lên 50 Hz.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Ở 50 Hz, dòng điện qua mạch không còn đổi chiều nên hai LED sáng liên tục.",
+     "answer": false
+    },
+    {
+     "text": "Trong mỗi chu kì, dòng điện xoay chiều chỉ đổi chiều 1 lần.",
+     "answer": false
+    },
+    {
+     "text": "Ở 50 Hz, hai LED trông như sáng liên tục vì mắt không theo kịp các lần đổi chiều.",
+     "answer": true
+    },
+    {
+     "text": "Ở 1 Hz, hai LED chớp luân phiên vì dòng điện đổi chiều.",
+     "answer": true
+    }
+   ],
+   "explanation": "Mỗi chu kì mỗi LED sáng một lần, tức dòng đổi chiều 2 lần mỗi chu kì. Ở 50 Hz dòng vẫn đổi chiều 100 lần/s, chỉ là mắt không phân biệt được nên thấy đèn sáng đều.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Tăng tần số không làm dòng ngừng đổi chiều; ở 50 Hz dòng vẫn đổi chiều 100 lần/s, chỉ là mắt không phân biệt được.",
+    "1": "Mỗi LED sáng một lần mỗi chu kì và hai LED sáng luân phiên, chứng tỏ dòng đổi chiều 2 lần mỗi chu kì.",
+    "2": "Ở 50 Hz dòng đổi chiều 100 lần/s, quá nhanh so với mắt nên hai LED mới trông như sáng liên tục.",
+    "3": "Mỗi LED mắc ngược chiều chỉ sáng khi dòng đi theo chiều thuận của nó, nên chớp luân phiên chứng tỏ dòng có đổi chiều."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
