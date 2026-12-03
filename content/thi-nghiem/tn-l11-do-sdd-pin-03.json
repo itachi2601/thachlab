@@ -25,6 +25,14 @@
   {
    "ten": "Đồng hồ đa năng hiện số thang 2 V DC",
    "so_luong": 1
+  },
+  {
+   "ten": "Ampe kế hiện số và khoá K (clip mô phỏng vẽ thêm để thấy dòng)",
+   "so_luong": 1
+  },
+  {
+   "ten": "Đèn nhỏ 16 Ω (clip mô phỏng: tải nhẹ thay cho xe)",
+   "so_luong": 2
   }
  ],
  "cac_buoc": {
@@ -126,13 +134,20 @@
     0.75
    ]
   ],
-  "ghi_chu": "Tính từ I = E/(R + r), U = E·R/(R + r) với E = 1,50 V, làm tròn 3 chữ số. Hàng 1 là tình huống mở bài, ghi đúng số đọc trong bảng đo 01 (hàng Rx = 0: I = 0,534 A → 0,53 A, U = 1,06 V; mô hình lý tưởng cho 0,536 A; 1,071 V, lệch trong sai số dụng cụ). Hàng 2: pin mới cùng động cơ. Hàng 3: tải nhẹ hơn, pin cũ vẫn giữ được U. Hàng 4: pin rất cũ, động cơ không quay nổi."
+  "ghi_chu": "Tính từ I = E/(R + r), U = E·R/(R + r) với E = 1,50 V, làm tròn 3 chữ số. Hàng 1 là tình huống mở bài, ghi đúng số đọc trong bảng đo 01 (hàng Rx = 0: I = 0,534 A → 0,53 A, U = 1,06 V; mô hình lý tưởng cho 0,536 A; 1,071 V, lệch trong sai số dụng cụ). Hàng 2: pin mới cùng động cơ. Hàng 3: tải nhẹ hơn, pin cũ vẫn giữ được U. Hàng 4: pin rất cũ, động cơ không quay nổi. Clip sddpin3 vẽ thêm ampe kế nối tiếp, hiện số làm tròn 2 chữ số (hàng 2: 1,33 V). Ca tự suy cho Dự đoán clip (không dùng hàng 3 vì bảng đo 01 của bài có Rx = 10 Ω → 1,40 V): pin cũ r = 0,8 Ω nối đèn nhỏ R = 16 Ω → I = 1,50/16,8 = 0,089 A ≈ 0,09 A, U = 1,50·16/16,8 = 1,429 V ≈ 1,43 V, phần sụt trong pin 0,07 V. Bẫy của clip dùng số pin mới của bài (bảng pin mới, Rx = 0: E = 1,58 V, r = 0,26 Ω, I = 0,701 A, U = 1,40 V), không dùng hàng 2 của kho để khỏi lệch với bài. Ca tự suy cho câu chốt clip: pin cũ (r = 0,8 Ω) nối hai đèn 16 Ω mắc song song → R = 8 Ω, I = 1,50/8,8 = 0,170 A, U = 1,50·8/8,8 = 1,364 V ≈ 1,36 V."
  },
  "ket_qua_ky_vong": "Hở mạch đọc đúng E; có tải U tụt theo I·r; r càng lớn hoặc R càng nhỏ thì tụt càng nhiều.",
  "hien_tuong_hay_sai": [
   "Nghĩ vôn kế 'đo sai' khi có dòng.",
   "Nghĩ động cơ 'hút' bớt suất điện động.",
   "Nghĩ pin đọc 1,5 V nghĩa là pin còn tốt."
+ ],
+ "gia_thuyet": "Pin có điện trở trong r: khi có dòng I chạy qua, hiệu điện thế hai cực pin giảm đi một lượng I·r so với suất điện động E.",
+ "du_doan_neu_dung": "Hở mạch vôn kế chỉ đúng E; tải kéo dòng càng lớn thì số đọc tụt càng nhiều, pin cũ (r lớn) tụt sâu hơn pin mới dù hai pin cùng đọc 1,50 V khi hở mạch.",
+ "khong_chung_minh": [
+  "Không cho biết điện trở của động cơ có đổi theo tốc độ quay hay không (mô hình coi động cơ là điện trở thuần R).",
+  "Không cho biết vì sao pin cũ có r lớn hơn (thay đổi hoá chất bên trong pin).",
+  "Không đo được pin còn dùng được bao lâu."
  ],
  "goi_y_mo_phong": {
   "loai": "so_do_luc+bang_so_lieu",

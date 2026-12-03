@@ -1,0 +1,70 @@
+{
+  "id": "tn-l11-do-sdd-pin-03",
+  "ten": "Pin cũ đo lúc hở mạch và lúc có tải: vôn kế chỉ bao nhiêu?",
+  "video": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-do-sdd-pin-03-20261203.mp4",
+  "poster": "https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l11-do-sdd-pin-03-20261203.webp",
+  "tong_giay": 49.7,
+  "o": [
+    {
+      "khoa": "gia_thuyet",
+      "giay": 0,
+      "chu": "Pin có điện trở trong r: khi có dòng I, hiệu điện thế hai cực pin nhỏ hơn suất điện động E một lượng I·r.",
+      "kiem": "Số đọc vôn kế phụ thuộc gì?"
+    },
+    {
+      "khoa": "du_doan",
+      "giay": 4.0,
+      "chu": "Pin cũ: hở mạch 1,50 V, chạy xe 1,06 V. Thay xe bằng đèn nhỏ 16 Ω: vôn kế chỉ bao nhiêu?"
+    },
+    {
+      "khoa": "dung_cu",
+      "giay": 10.5,
+      "chu": "Pin cũ, vôn kế, ampe kế, khoá K."
+    },
+    {
+      "khoa": "quan_sat",
+      "giay": 19.0,
+      "chu": "Đèn 16 Ω: vôn kế 1,43 V, ampe kế 0,09 A; chạy xe: 1,06 V, 0,53 A."
+    },
+    {
+      "khoa": "rut_ra",
+      "giay": 26.0,
+      "chu": "Phần thiếu so với 1,50 V mất trong pin: 0,44 V khi chạy xe, 0,07 V khi nối đèn. Dòng càng lớn, sụt áp trong pin càng nhiều."
+    },
+    {
+      "khoa": "chua_noi",
+      "giay": 37.0,
+      "chu": "Mô hình coi động cơ là điện trở thuần; chưa biết điện trở động cơ có đổi theo tốc độ quay hay không."
+    }
+  ],
+  "dung_dua": {
+    "giay": 10.3,
+    "cau_hoi": "Pin cũ (r ≈ 0,8 Ω): hở mạch vôn kế chỉ 1,50 V, khi chạy xe đồ chơi chỉ 1,06 V. Thay xe bằng một đèn nhỏ 16 Ω. Vôn kế ở hai cực pin chỉ khoảng:",
+    "chon": [
+      "A. 1,06 V, như khi chạy xe",
+      "B. 1,43 V, gần 1,50 V",
+      "C. Đúng 1,50 V, như hở mạch",
+      "D. Dưới 1,06 V, thấp hơn khi chạy xe"
+    ],
+    "dung": 1,
+    "giai_thich_dung": "Đèn 16 Ω chỉ kéo I = 1,50/16,8 ≈ 0,09 A nên phần sụt trong pin I·r chỉ khoảng 0,07 V: vôn kế chỉ khoảng 1,43 V.",
+    "giai_thich_sai": "Số đọc khi có tải không cố định theo pin mà theo dòng: U = E − I·r. Đèn 16 Ω kéo dòng nhỏ hơn xe nhiều, sụt áp trong pin ít, nên vôn kế chỉ khoảng 1,43 V."
+  },
+  "cau_chot": {
+    "giay": 43.0,
+    "cau_hoi": "Vẫn pin cũ đó (hở mạch 1,50 V, r ≈ 0,8 Ω). Thay xe bằng hai đèn 16 Ω mắc song song với nhau. Vôn kế ở hai cực pin chỉ khoảng:",
+    "chon": [
+      "A. 1,43 V, như khi nối một đèn",
+      "B. 1,36 V, thấp hơn khi nối một đèn",
+      "C. 1,50 V, như khi hở mạch",
+      "D. 1,06 V, như khi chạy xe"
+    ],
+    "dung": 1,
+    "giai_thich": [
+      "Thêm một đèn song song làm điện trở ngoài giảm còn 8 Ω, dòng tăng gần gấp đôi nên sụt áp trong pin tăng: vôn kế thấp hơn 1,43 V, khoảng 1,36 V.",
+      "Hai đèn 16 Ω song song tương đương 8 Ω. I = 1,50/(8 + 0,8) ≈ 0,17 A, U = 1,50 − 0,17·0,8 ≈ 1,36 V.",
+      "Khi có dòng, một phần hiệu điện thế mất trong pin nên vôn kế không thể chỉ đúng 1,50 V. Với hai đèn song song (8 Ω), U ≈ 1,36 V.",
+      "Xe kéo dòng khoảng 0,53 A, hai đèn song song chỉ kéo khoảng 0,17 A nên sụt áp trong pin ít hơn: vôn kế khoảng 1,36 V, cao hơn 1,06 V."
+    ]
+  }
+}
