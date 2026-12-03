@@ -55,3 +55,4 @@ giới hạn số ảnh; `question_bank` đọc toàn bộ cột `question` rấ
 ## Vẽ lại SVG 31 hình xấu còn lại (3/12/2026, đã ghi DB)
 21 hình vẽ lại (24 vị trí ảnh) bằng `scripts/data/ve-lai-anh-xau/` (HUONG-DAN.md, render.mjs, so-sanh.mjs) + `scripts/thay-anh-ve-lai.mts` (SVG → webp `ve-*.webp`); kiem-code soát đạt; còn src cũ 0, lưu trữ 4 câu trigger sinh lại; sao lưu `scripts/logs/thay-anh-ve-lai-2026-12-03T04-44-01-665Z.backup.json`.
 Chờ thầy quyết 7 ảnh minh hoạ (`de-xuat-bo-giu.webp`): bỏ #21 đồng hồ AI, #22 quang phổ khối AI, #29 bộ TN AI chữ sai, #33 logo FM90; giữ #23 lò sưởi, #24 đèn Halogen, #28 y tá. Treo: #31 số trục suy ra (chữ gốc mất), #30 gốc không có nhãn P/Q/R/S, câu NH 456314 mô tả "tiệm cận 15" ngược hình.
+3/12: thầy duyệt → đã gỡ 4 ảnh (#21, #22, #29, #33) bằng `scripts/go-anh-minh-hoa.mts`, còn ảnh 0, lưu trữ 6 câu trigger sinh lại; giữ #23, #24, #28.
