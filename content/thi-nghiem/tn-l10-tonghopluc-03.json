@@ -15,7 +15,7 @@
  "muc_tieu": "Thấy lực căng mỗi dây tăng lên khi hai dây mở rộng dù trọng lượng đèn không đổi.",
  "dung_cu": [
   {
-   "ten": "Đèn (hoặc quả nặng) 2,0 kg, hai dây đối xứng",
+   "ten": "Đèn (hoặc quả nặng) 2,0 kg, hai dây đối xứng; clip dùng vật 0,2 kg (2,0 N) và 0,3 kg (3,0 N)",
    "so_luong": 1
   }
  ],
@@ -41,10 +41,10 @@
    "ten": "Khối lượng đèn",
    "don_vi": "kg",
    "kieu": "dieu_chinh",
-   "min": 0.5,
+   "min": 0.2,
    "max": 5,
    "mac_dinh": 2,
-   "buoc": 0.5
+   "buoc": 0.1
   },
   {
    "ky_hieu": "alpha",
@@ -111,7 +111,7 @@
     114.7
    ]
   ],
-  "ghi_chu": "Tính từ mô hình với m = 2,0 kg, g = 10 m/s²."
+  "ghi_chu": "Tính từ mô hình với m = 2,0 kg, g = 10 m/s². Clip haiday dùng chung với tn-l10-thuchanhthl-03: vật P = 2,0 N, cùng tỉ lệ T/P của mô hình: α = 30°, 90°, 150° → T = 1,04; 1,41; 3,86 N. Ca tự suy cho câu chốt clip (v2, 03/12/2026): α = 90°, vật 0,3 kg (3,0 N) → T = 2,12 N. Dự đoán clip hỏi định lượng ở α = 150° (vật 2,0 N → 3,86 N, gần 4 N). Vật trong clip ghi 0,2 kg (2,0 N), nên m min hạ từ 0,5 xuống 0,2 kg."
  },
  "ket_qua_ky_vong": "T nhỏ nhất (=P/2) khi hai dây song song thẳng đứng và tăng không giới hạn khi α → 180°.",
  "hien_tuong_hay_sai": [
@@ -122,5 +122,11 @@
   "loai": "2d_dong_hoc+do_thi",
   "y_tuong": "Kéo hai đầu dây ra xa nhau, vectơ T1, T2 và đường chéo F12 đổi theo; đồ thị T theo α.",
   "diem_nhan": "Gần 180° lực căng vọt lên; đây là lý do dây treo đèn không căng ngang."
- }
+ },
+ "gia_thuyet": "Hai lực căng của hai dây cộng theo quy tắc hình bình hành thành một lực bằng trọng lượng vật, hướng lên; mỗi dây không cứ gánh một nửa trọng lượng.",
+ "du_doan_neu_dung": "Hai dây càng mở rộng thì phần thẳng đứng của mỗi lực căng càng nhỏ, nên lực căng mỗi dây phải tăng: lớn hơn nửa trọng lượng khi dây nghiêng, lớn hơn cả trọng lượng khi góc giữa hai dây quá 120°.",
+ "khong_chung_minh": [
+  "Không cho biết dây hay lực kế chịu được lực tối đa bao nhiêu trước khi đứt hoặc hỏng.",
+  "Số liệu tính từ mô hình dây nhẹ, không dãn, đối xứng; chưa phải số đo thật."
+ ]
 }
