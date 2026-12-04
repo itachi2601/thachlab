@@ -1,0 +1,593 @@
+[
+ {
+  "id": 465339,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Cụm 'số điểm có biên độ dao động đứng yên' sai ngữ pháp; đáp số 6 cực tiểu khớp tự giải ($|k+0{,}5|\\lt3{,}33$).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn sóng A, B cách nhau 20 cm dao động cùng pha, bước sóng $\\lambda=6$ cm. Trên đoạn thẳng AB, số điểm đứng yên là bao nhiêu?</p>"
+  }
+ },
+ {
+  "id": 684935,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ký hiệu $S_2$, $S_1S_2$ viết chữ trơn 'S2', 'S1S2 = 8 cm', '1cm' dính đơn vị; tự giải 12 cực tiểu khớp.",
+  "moi": {
+   "question": "Ở mặt chất lỏng, tại hai điểm $S_1$ và $S_2$ có hai nguồn dao động cùng pha theo phương thẳng đứng phát ra hai sóng kết hợp có bước sóng 1 cm, $S_1S_2=8$ cm. Trong vùng giao thoa, M là điểm cách $S_1$ và $S_2$ lần lượt là 4 cm và 8 cm. Trên đoạn $MS_2$ có số điểm cực tiểu giao thoa là"
+  }
+ },
+ {
+  "id": 684938,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn đề với câu 7001 (dây 1 m, âm thoa 20 Hz, 4 bụng, đáp án 10 m/s); giữ 7001 vì nhiễu 10 cm/s là lỗi đơn vị thật."
+ },
+ {
+  "id": 1227480,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7"
+  ],
+  "ly_do": "Đề thiếu 'cùng pha' (lời giải lại dùng điều kiện cùng pha); nhiễu 46,5; 65,2; 18,2 cm là số bịa; thay bằng nghiệm $k=2$, $k=8$ và lỗi lấy hiệu bằng $\\lambda/2$.",
+  "moi": {
+   "question": "Hai nguồn kết hợp A và B trên mặt nước dao động cùng pha, cách nhau $AB=13$ cm, bước sóng 1,5 cm. M là điểm trên mặt nước dao động với biên độ cực đại, nằm trên đường thẳng By vuông góc với AB tại B. Khoảng cách lớn nhất từ M đến B bằng",
+   "options": [
+    "26,7 cm.",
+    "55,6 cm.",
+    "1,04 cm.",
+    "112,3 cm."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: M cực đại khi $MA-MB=k\\lambda$. Trên By, hiệu $MA-MB$ giảm dần từ $AB=13$ cm (tại B) về 0 khi M ra xa, nên BM lớn nhất ứng với cực đại có $k$ nhỏ nhất khác 0, tức $k=1$.</p><p class=\"text-base leading-relaxed my-2\">Đặt $x=BM$: $\\sqrt{13^2+x^2}-x=1{,}5$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 169+x^2=x^2+3x+2{,}25$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\dfrac{169-2{,}25}{3}\\approx55{,}6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 26,7 cm ứng với $k=2$ ($\\sqrt{169+x^2}-x=3$); 1,04 cm ứng với $k=8$, là khoảng cách nhỏ nhất chứ không phải lớn nhất; 112,3 cm là lấy hiệu đường đi bằng $\\dfrac{\\lambda}{2}$, tức điểm cực tiểu đầu tiên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy cực đại bậc $k=2$ thay vì $k=1$.",
+    "C": "Lấy $k=8$, cho khoảng cách nhỏ nhất.",
+    "D": "Lấy hiệu đường đi $\\lambda/2$, đó là cực tiểu."
+   }
+  }
+ },
+ {
+  "id": 1227481,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: hiệu 56 Hz, $84=3\\cdot28$, $140=5\\cdot28$ nên dây một đầu tự do, 3 bụng khớp; một ý vận dụng điều kiện sóng dừng."
+ },
+ {
+  "id": 1227494,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 75 cm/s và 60 cm/s lời giải chỉ gọi là 'quá nhỏ', không ứng lỗi nào; thay bằng 7,5 m/s (coi mỗi bụng dài $\\lambda$) và 30 m/s (coi dây dài một bước sóng).",
+  "moi": {
+   "options": [
+    "v = 12 m/s.",
+    "v = 15 m/s.",
+    "v = 7,5 m/s.",
+    "v = 30 m/s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu là nút, có 4 bụng nên có 4 bó sóng: $\\ell=4\\cdot\\dfrac{\\lambda}{2}=2\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{\\ell}{2}=\\dfrac{60}{2}=30$ cm $=0{,}3$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{\\lambda}{T}=\\dfrac{0{,}3}{0{,}02}=15$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12 m/s là lấy 5 bó (nhầm số nút thành số bó), $\\lambda=24$ cm; 7,5 m/s là coi mỗi bụng dài một bước sóng, $\\lambda=15$ cm; 30 m/s là coi dây dài đúng một bước sóng, $\\lambda=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm 5 nút thành 5 bó sóng.",
+    "C": "Coi mỗi bụng dài một bước sóng.",
+    "D": "Coi chiều dài dây bằng một bước sóng."
+   }
+  }
+ },
+ {
+  "id": 1228065,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: nút–bụng gần nhất cách $\\lambda/4$; nhiễu 16 cm (coi $\\lambda/2$) và 8 cm (coi $\\lambda$) là lỗi thật."
+ },
+ {
+  "id": 1228082,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ảnh xem được: dây có 2 bó, $\\lambda=50$ cm; tự giải $v=13{,}5$ m/s, 3 bó cần 40,5 Hz, 4 ý khớp."
+ },
+ {
+  "id": 1228177,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Viết '48cm', '$0,25 s.$', '$m/s?$' (đơn vị trong công thức, dính số); đáp số 0,24 chính xác nên không cần thêm làm tròn.",
+  "moi": {
+   "question": "Một sợi dây đàn hồi dài 48 cm có hai đầu cố định đang có sóng dừng. Kể cả hai đầu cố định, trên dây có 9 nút. Biết khoảng thời gian giữa hai lần liên tiếp sợi dây duỗi thẳng là 0,25 s. Tốc độ truyền sóng trên dây là bao nhiêu m/s?"
+  }
+ },
+ {
+  "id": 1228676,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề đếm số vân tối mà ghi '(Làm tròn kết quả đến chữ số hàng đơn vị)' là thừa; '$\\lambda =0,5\\mu m$' dùng dấu phẩy trong công thức và dính đơn vị.",
+  "moi": {
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, hai khe cách nhau 2 mm, khoảng cách từ hai khe tới màn quan sát là 2 m. Ánh sáng đơn sắc có bước sóng $\\lambda=0{,}5$ μm. M và N là hai điểm trong trường giao thoa, nằm khác phía nhau so với vân sáng trung tâm O, có $OM=12{,}3$ mm, $ON=5{,}2$ mm. Trên đoạn MN có bao nhiêu vân tối?"
+  }
+ },
+ {
+  "id": 1229271,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai bụng, $\\lambda=1$ m nên dây dài 100 cm khớp; nhiễu 50 cm (một bụng) và lỗi đổi mm là lỗi thật."
+ },
+ {
+  "id": 1229403,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "'2m' dính đơn vị và 'm/s ?' thừa khoảng; tự giải 4 bó, $v=100$ m/s khớp.",
+  "moi": {
+   "question": "Trên một sợi dây dài 2 m đang có sóng dừng với tần số 100 Hz, người ta thấy ngoài hai đầu dây cố định còn có 3 điểm khác luôn đứng yên. Tốc độ truyền sóng trên dây là bao nhiêu m/s?"
+  }
+ },
+ {
+  "id": 1230688,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Âm cơ bản $f_1=v/2\\ell=25$ Hz khớp; nhiễu 12,5 Hz (công thức $v/4\\ell$) và 50 Hz (coi $\\lambda=\\ell$) là lỗi thật."
+ },
+ {
+  "id": 1230709,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề bị lỗi chép: 'đo bước tốc độ', 'Học sinh nay độ sóng…', rác '10' và 'A.10' quanh hình; ảnh xem được 4 bó, $v=10$ m/s khớp.",
+  "moi": {
+   "question": "Một học sinh làm mô hình thí nghiệm đo tốc độ truyền sóng cơ trên sợi dây như hình vẽ. Sợi dây AB dài 100 cm, đầu B cố định, motor quay với tốc độ 20 vòng/s. Tốc độ truyền sóng trên dây AB bằng bao nhiêu m/s?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218222788-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 1231028,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "$f$ tỉ lệ với số bụng nên 63 Hz khớp; nhiễu 28 Hz (tỉ lệ nghịch) và 252 Hz (nhân thẳng) là lỗi thật."
+ },
+ {
+  "id": 1231034,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "$\\lambda=2$ cm, $d_2-d_1=4\\lambda$ nên M thuộc cực đại $k=4$, giữa còn 3 dãy; đáp số khớp."
+ },
+ {
+  "id": 1231352,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải thiếu dòng chốt 'Đáp số: 7,99 cm'; ảnh xem được (tam giác vuông tại M), tự giải $k=15$, $MB\\approx7{,}99$ cm khớp.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: điểm cực đại thoả mãn $d_2-d_1=k\\lambda$. M nằm trên đường tròn đường kính AB nên $MA\\perp MB$, $MA^2+MB^2=AB^2=64$.</p><p class=\"text-base leading-relaxed my-2\">Điểm cách B xa nhất là điểm cách A gần nhất, tức $|k|$ lớn nhất: $|MB-MA|\\lt AB=8$ nên $|k|\\lt \\frac{8}{0{,}5}=16$, lấy $k=15$ ($MB-MA=7{,}5$ cm).</p><p class=\"text-base leading-relaxed my-2\">Đặt $S=MA+MB$: $S^2=2(MA^2+MB^2)-(MB-MA)^2=128-56{,}25=71{,}75$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow S\\approx 8{,}4705$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$MB=\\frac{S+7{,}5}{2}\\approx 7{,}99$ cm (khi đó $MA\\approx 0{,}49$ cm, hợp lí).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,99 cm.</p>"
+  }
+ },
+ {
+  "id": 1232314,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề kết bằng mệnh lệnh 'Hãy xác định…' không có dấu câu; 'AB = L = 2 m' để ngoài công thức; ảnh 4 bó, $v=100$ m/s khớp.",
+  "moi": {
+   "question": "Trên một sợi dây đàn hồi có chiều dài $AB=L=2$ m, hai đầu cố định, người ta tạo ra sóng dừng với tần số 100 Hz như hình bên. Tốc độ truyền sóng trên dây là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218276107-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 1232556,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 1 và 6 bụng không ứng lỗi nào (6 không được giải thích); thay bằng 9 (lấy số nút) và 16 (coi mỗi bụng dài $\\lambda/4$).",
+  "moi": {
+   "options": [
+    "4.",
+    "8.",
+    "9.",
+    "16."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây có hai đầu là nút: $\\ell=k\\dfrac{\\lambda}{2}$, số bụng bằng $k$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{5}{20}=0{,}25$ m $=25$ cm.</p><p class=\"text-base leading-relaxed my-2\">$k=\\dfrac{2\\ell}{\\lambda}=\\dfrac{2\\cdot100}{25}=8$ bụng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4 là lấy $\\ell=k\\lambda$, quên mỗi bó chỉ dài $\\dfrac{\\lambda}{2}$; 9 là số nút ($k+1$), nhầm nút với bụng; 16 là coi mỗi bụng dài $\\dfrac{\\lambda}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi mỗi bó dài một bước sóng.",
+    "C": "Đếm số nút thay vì số bụng.",
+    "D": "Coi mỗi bụng dài $\\lambda/4$."
+   }
+  }
+ },
+ {
+  "id": 1232826,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 1,0 m và 2,4 m là số bịa; thay bằng 3,0 m (nhầm dây hai đầu cố định, $\\lambda=2\\ell/k$) và 6,0 m (bỏ quên điều kiện tốc độ, $k=0$).",
+  "moi": {
+   "options": [
+    "1,2 m.",
+    "3,0 m.",
+    "6,0 m.",
+    "2,0 m."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây một đầu cố định, một đầu tự do: $\\ell=(2k+1)\\dfrac{\\lambda}{4}$ ($k=0;1;2;\\dots$).</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{4\\ell}{2k+1}=\\dfrac{6}{2k+1}$ m. Từ $150\\le v\\le400$ m/s và $f=100$ Hz: $1{,}5\\le\\lambda\\le4$ m.</p><p class=\"text-base leading-relaxed my-2\">$k=0$: $\\lambda=6$ m (loại); $k=1$: $\\lambda=2$ m (nhận); $k=2$: $\\lambda=1{,}2$ m (loại).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,0 m là dùng điều kiện dây hai đầu cố định $\\ell=k\\dfrac{\\lambda}{2}$; 6,0 m ứng $v=600$ m/s, vượt 400 m/s; 1,2 m ứng $v=120$ m/s, nhỏ hơn 150 m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Ứng $v=120$ m/s, ngoài khoảng cho phép.",
+    "B": "Dùng điều kiện dây hai đầu cố định.",
+    "C": "Ứng $v=600$ m/s, ngoài khoảng cho phép."
+   }
+  }
+ },
+ {
+  "id": 1232957,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Câu bỏ lửng kết bằng dấu hai chấm; phương án '$\\lambda /4$ .' thừa khoảng trước dấu chấm.",
+  "moi": {
+   "question": "Khoảng cách giữa hai cực tiểu giao thoa gần nhau nhất trên đoạn thẳng nối hai nguồn sóng là",
+   "options": [
+    "$\\lambda/4$.",
+    "$2\\lambda$.",
+    "$\\lambda/2$.",
+    "$\\lambda$."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1232982,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Ý a (số cực đại) cần bước sóng tính ở ý b; viết chữ trơn 'S1S2', '10cm', '1,8cm'; ý d dùng dấu '.' làm phép nhân; xếp lại nhận biết → vận dụng.",
+  "moi": {
+   "question": "Thực hiện thí nghiệm về giao thoa sóng trên mặt nước bằng hai nguồn kết hợp cùng pha $S_1$, $S_2$ cách nhau 10 cm. Tại điểm M cách $S_1$ khoảng 25 cm và cách $S_2$ khoảng 20,5 cm, sóng có biên độ cực tiểu. Giữa M và đường trung trực của $S_1S_2$ còn có 2 dãy cực đại khác.",
+   "statements": [
+    {
+     "text": "Đường trung trực của đoạn $S_1S_2$ là một vân giao thoa cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Tại M, sóng có biên độ cực tiểu thì $MS_1-MS_2=\\left(k+\\dfrac{1}{2}\\right)\\dfrac{\\lambda}{2}$.",
+     "answer": false
+    },
+    {
+     "text": "Bước sóng có giá trị 1,8 cm.",
+     "answer": true
+    },
+    {
+     "text": "Trong khoảng $S_1S_2$ có 11 đường dao động cực đại.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: cực đại khi $d_1-d_2=k\\lambda$, cực tiểu khi $d_1-d_2=\\left(k+\\dfrac12\\right)\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Trên trung trực $d_1=d_2$ nên $d_1-d_2=0$, ứng với cực đại $k=0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điều kiện cực tiểu là $d_1-d_2=\\left(k+\\dfrac12\\right)\\lambda$ chứ không phải $\\left(k+\\dfrac12\\right)\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Giữa M và trung trực có 2 cực đại (bậc 1, bậc 2) nên M là cực tiểu ứng $2{,}5\\lambda$: $25-20{,}5=4{,}5=2{,}5\\lambda$, $\\lambda=1{,}8$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $|k|\\lt\\dfrac{10}{1{,}8}\\approx5{,}56$ nên $k=-5;\\dots;5$, tức 11 đường cực đại.</p>",
+   "distractorNotes": {
+    "1": "Nhầm điều kiện cực tiểu, nhân thêm $\\lambda/2$ thay vì $\\lambda$."
+   }
+  }
+ },
+ {
+  "id": 1232984,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a dùng 'Vận tốc truyền sóng' và '27m/s' dính đơn vị; lời giải ghi kết luận '<b>Sai</b>' ở cuối thay vì mở 'a) Sai.'; ảnh xem được 3 bó, $v=36$ m/s.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tốc độ truyền sóng là 27 m/s.",
+     "answer": false
+    },
+    {
+     "text": "Trong thí nghiệm trên, chiều dài sợi dây bằng một số nguyên lẻ lần một phần tư bước sóng.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách giữa hai bụng sóng liên tiếp bằng nửa bước sóng.",
+     "answer": true
+    },
+    {
+     "text": "Kể cả hai đầu sợi dây, trên dây có 3 bụng sóng và 4 nút sóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ảnh cho thấy 3 bó sóng; đầu gắn cần rung dao động với biên độ rất nhỏ nên coi là nút: $L=3\\cdot\\dfrac{\\lambda}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda=\\dfrac{2L}{3}=\\dfrac{2\\cdot1{,}2}{3}=0{,}8$ m.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $v=\\lambda f=0{,}8\\cdot45=36$ m/s chứ không phải 27 m/s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hai đầu là nút nên $L=k\\dfrac{\\lambda}{2}$, không phải số lẻ lần $\\dfrac{\\lambda}{4}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hai bụng liên tiếp cách nhau $\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. 3 bó sóng có 3 bụng và 4 nút (kể cả hai đầu).</p>"
+  }
+ },
+ {
+  "id": 1232989,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề dùng mệnh lệnh 'Tìm số điểm…?' lẫn dấu hỏi, '7cm' dính đơn vị; tự giải 10 nhánh cực tiểu × 2 = 20 khớp.",
+  "moi": {
+   "question": "Trong hiện tượng giao thoa sóng với hai nguồn kết hợp dao động cùng pha đặt tại A, B cách nhau 10 cm, bước sóng do các nguồn phát ra là 1,5 cm. Trên đường tròn có tâm là trung điểm của AB, đường kính 7 cm, có bao nhiêu điểm dao động với biên độ cực tiểu?"
+  }
+ },
+ {
+  "id": 1233089,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý công thức tần số khi có một bụng; nhiễu $v/\\ell$ (coi $\\lambda=\\ell$), $v/4\\ell$ (dây một đầu tự do) là lỗi thật."
+ },
+ {
+  "id": 1235174,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Lời giải tự nhận lỗi kinh điển (lấy 6 bó) không có trong phương án; 50 m/s là số bịa; thay bằng 4,2 m/s (6 bó), giữ 2,5 m/s (mỗi bó dài $\\lambda$) và 10 m/s (mỗi bó dài $\\lambda/4$).",
+  "moi": {
+   "options": [
+    "4,2 m/s.",
+    "2,5 m/s.",
+    "5 m/s.",
+    "10 m/s."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định: $l=k\\dfrac{\\lambda}{2}$, $k$ là số bụng, số nút bằng $k+1$ (tính cả hai đầu).</p><p class=\"text-base leading-relaxed my-2\">6 nút nên $k=5$: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot0{,}5}{5}=0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}2\\cdot25=5$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,2 m/s là lấy $k=6$, nhầm số nút bằng số bụng ($\\lambda=\\dfrac{1}{6}$ m); 2,5 m/s là coi mỗi bó dài một bước sóng ($\\lambda=0{,}1$ m); 10 m/s là coi mỗi bó dài $\\dfrac{\\lambda}{4}$ ($\\lambda=0{,}4$ m).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy số nút làm số bụng, $k=6$.",
+    "B": "Coi mỗi bó dài một bước sóng.",
+    "D": "Coi mỗi bó dài $\\lambda/4$."
+   }
+  }
+ },
+ {
+  "id": 1235177,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải ghi '<b>Đúng</b>' ở cuối mỗi ý thay vì mở 'a) Đúng.'; ảnh xem được (2 bó, A, B là hai bụng), 4 ý khớp.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hình có 2 bó sóng trên dây hai đầu cố định dài $L=80$ cm: $L=2\\cdot\\dfrac{\\lambda}{2}=\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Trên dây có 2 bó sóng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda=L=80$ cm chứ không phải 60 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. A, B là hai bụng liên tiếp nên $AB=\\dfrac{\\lambda}{2}=40$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v=\\lambda f=0{,}8\\cdot50=40$ m/s chứ không phải 40 cm/s.</p>"
+  }
+ },
+ {
+  "id": 1237235,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ảnh xem được: 5 nút, 5 bụng (đầu tự do là bụng), $\\ell=9\\lambda/4$, $\\lambda=80$ cm; ý d (tăng 10 Hz lên 100 Hz) tự kiểm khớp."
+ },
+ {
+  "id": 1237239,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "'góc 600' là lỗi chép của 60°; 'AB = 20 cm' để ngoài công thức; tự giải $k=3$, $OM\\approx18{,}4$ cm khớp.",
+  "moi": {
+   "question": "Thực hiện giao thoa sóng ở trên mặt nước với hai nguồn kết hợp đặt tại A và B. Hai nguồn dao động điều hòa theo phương thẳng đứng, cùng pha và cùng tần số 10 Hz. Biết $AB=20$ cm, tốc độ truyền sóng trên mặt nước là 30 cm/s. O là trung điểm của $AB$, Ox là nửa đường thẳng hợp với AB một góc 60°. M là điểm trên Ox mà phần tử tại M dao động với biên độ cực đại (M không trùng với O). Khoảng cách lớn nhất từ M đến O là bao nhiêu cm?<br>(Kết quả làm tròn đến chữ số hàng phần mười)"
+  }
+ },
+ {
+  "id": 1237612,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Thẻ rác '<g>' trong đề; ý a (vận dụng, gấp đôi số nút) đứng trước ý nhận biết 'số nút = số bụng + 1'; xếp lại b, c, d, a.",
+  "moi": {
+   "question": "Cho bộ thí nghiệm tạo sóng dừng trên sợi dây gồm máy phát tần số, nguồn điện và dây nối, bộ tạo rung gắn trên giá đỡ, sợi dây đàn hồi. Cố định sợi dây lên lực kế lò xo để tạo độ căng ổn định cho sợi dây. Cố định vị trí điểm treo sợi dây để chiều dài sợi dây là 1 m. Bật nguồn và bắt đầu thay đổi giá trị tần số sóng của máy phát tần số để quan sát sóng dừng. Khi điều chỉnh tần số sóng là 27 Hz thì thu được sóng trên dây có 2 bụng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218472299-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:285.8px;height:auto\" />",
+   "statements": [
+    {
+     "text": "Số nút bằng số bụng cộng 1.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng trên dây là 27 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Muốn trên dây có sóng dừng gồm 5 nút thì tần số máy phát cần điều chỉnh đến giá trị 67,5 Hz.",
+     "answer": false
+    },
+    {
+     "text": "Muốn tăng số nút trên dây lên gấp đôi thì tăng tần số gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây dài $\\ell=1$ m, hai đầu cố định, 2 bụng nên $\\ell=2\\cdot\\dfrac{\\lambda}{2}$, $\\lambda=1$ m.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai đầu cố định là nút nên số nút luôn hơn số bụng 1.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $v=\\lambda f=1\\cdot27=27$ m/s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. 5 nút ứng với 4 bụng: $f=\\dfrac{4v}{2\\ell}=\\dfrac{4\\cdot27}{2}=54$ Hz chứ không phải 67,5 Hz.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đang có 3 nút; gấp đôi là 6 nút (5 bụng) cần $f=\\dfrac{5v}{2\\ell}=67{,}5$ Hz chứ không phải gấp đôi tần số (54 Hz).</p>",
+   "distractorNotes": {
+    "2": "5 nút là 4 bụng, cần 54 Hz.",
+    "3": "Số nút không tỉ lệ thuận với tần số; 6 nút cần 67,5 Hz."
+   }
+  }
+ },
+ {
+  "id": 1237783,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Đề kết bằng 'thì:' bỏ lửng; ý a đếm cực đại cần bước sóng ở ý b; 'λ = 3 cm' ngoài công thức; xếp lại b, a, c, d.",
+  "moi": {
+   "question": "Trên mặt nước tại hai điểm A, B cách nhau 10 cm có hai nguồn sóng kết hợp cùng pha, tần số 40 Hz. Hai nguồn tạo ra sóng lan truyền với tốc độ 1,2 m/s. Hiện tượng giao thoa diễn ra ổn định.",
+   "statements": [
+    {
+     "text": "Bước sóng có giá trị $\\lambda=3$ cm.",
+     "answer": true
+    },
+    {
+     "text": "Số cực đại quan sát được trên đoạn AB là 7.",
+     "answer": true
+    },
+    {
+     "text": "Điểm có hiệu đường đi của hai sóng tới bằng 4,5 cm là cực tiểu thứ hai tính từ đường trung trực.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách giữa 3 cực đại liên tiếp trên AB là 9 cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{v}{f}=\\dfrac{120}{40}=3$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cực đại trên $AB$: $-\\dfrac{AB}{\\lambda}\\lt k\\lt\\dfrac{AB}{\\lambda}$, tức $-3{,}33\\lt k\\lt3{,}33$, có $k=-3;\\dots;3$ là 7 cực đại.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta d=4{,}5$ cm $=1{,}5\\lambda=\\left(1+\\dfrac12\\right)\\lambda$ là cực tiểu; cực tiểu đầu tiên ứng $0{,}5\\lambda$ nên đây là cực tiểu thứ hai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai cực đại liên tiếp trên $AB$ cách nhau $\\dfrac{\\lambda}{2}=1{,}5$ cm nên 3 cực đại liên tiếp cách nhau $2\\cdot1{,}5=3$ cm chứ không phải 9 cm.</p>",
+   "distractorNotes": {
+    "3": "3 cực đại liên tiếp có 2 khoảng $\\lambda/2$, tức 3 cm."
+   }
+  }
+ },
+ {
+  "id": 1237788,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề dùng câu mệnh lệnh 'Tính tốc độ… theo đơn vị m/s?' lẫn dấu hỏi; ảnh xem được 3 bó, $v=10$ m/s khớp.",
+  "moi": {
+   "question": "Thực hiện thí nghiệm sóng dừng trên một sợi dây đàn hồi dài 1,5 m, với nguồn tạo dao động cho cần rung với tần số 10 Hz. Hình ảnh các bó sóng xuất hiện trên dây được mô tả như hình vẽ. Tốc độ truyền sóng trên dây là bao nhiêu m/s?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218478648-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:368.8px;height:auto\" />"
+  }
+ },
+ {
+  "id": 1237791,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu giữ lại trong cặp trùng với 1475260; tự giải 13 đường cực đại × 2 = 26 khớp, lời giải đủ bước."
+ },
+ {
+  "id": 1238738,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 79,8 m/s lời giải tự nhận không ứng phép tính nào; thay bằng 96 m/s (lấy 5 nút làm 5 bó); ảnh xem được 4 bó.",
+  "moi": {
+   "options": [
+    "240 m/s.",
+    "96 m/s.",
+    "120 m/s.",
+    "480 m/s."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, mỗi bó sóng dài $\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Hình có 4 bó: $l=4\\cdot\\dfrac{\\lambda}{2}=2\\lambda=40$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda=20$ cm $=0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}2\\cdot600=120$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 96 m/s là đếm 5 nút thành 5 bó ($\\lambda=16$ cm); 240 m/s là coi dây dài một bước sóng ($\\lambda=0{,}4$ m); 480 m/s là coi dây chỉ có 1 bó ($\\lambda=0{,}8$ m).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi chiều dài dây bằng một bước sóng.",
+    "B": "Đếm 5 nút thành 5 bó sóng.",
+    "D": "Coi dây chỉ có một bó sóng."
+   }
+  }
+ },
+ {
+  "id": 1238964,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "'S1S2' viết chữ trơn; đáp số 2,5 cm chính xác, cờ thiếu làm tròn là bắt nhầm.",
+  "moi": {
+   "question": "Trong thí nghiệm về giao thoa sóng nước, tốc độ truyền sóng là 2 m/s, cần rung có tần số 40 Hz. Khoảng cách giữa hai điểm cực đại giao thoa liên tiếp trên đoạn thẳng $S_1S_2$ là bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1239229,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề mất ký hiệu ('bước sóng  = 1cm'), 'S2', 'CS1' chữ trơn; nhiễu 4,205; 4,315; 4,435 cm là số bịa; thay bằng nghiệm $k=3$, lỗi coi C trên đoạn $S_1S_2$ và lỗi dùng $d^2$ thay $2d^2$.",
+  "moi": {
+   "question": "Xét hiện tượng giao thoa sóng nước với hai nguồn cùng pha $S_1$, $S_2$, $S_1S_2=4{,}2$ cm, bước sóng $\\lambda=1$ cm. Điểm C di động trên mặt nước sao cho $CS_1$ luôn vuông góc với $CS_2$. Khi C nằm trên một vân giao thoa cực đại, khoảng cách lớn nhất từ $S_1$ đến C là",
+   "options": [
+    "4,063 cm.",
+    "4,100 cm.",
+    "2,640 cm.",
+    "4,195 cm."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: C cực đại khi $CS_1-CS_2=k\\lambda$. Vì $CS_1\\perp CS_2$ nên $x^2+y^2=d^2=4{,}2^2$ với $x=CS_1$, $y=CS_2$.</p><p class=\"text-base leading-relaxed my-2\">Đặt $\\delta=x-y=k\\lambda$; $\\delta\\lt4{,}2$ cm nên $k\\le4$. Giải hệ: $x=\\dfrac{\\delta+\\sqrt{2d^2-\\delta^2}}{2}$, tăng theo $\\delta$, nên $x$ lớn nhất khi $\\delta=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$x=\\dfrac{4+\\sqrt{2\\cdot4{,}2^2-16}}{2}=\\dfrac{4+\\sqrt{19{,}28}}{2}\\approx4{,}195$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,063 cm ứng với $k=3$, chưa phải bậc lớn nhất; 4,100 cm là coi C nằm trên đoạn $S_1S_2$ ($x+y=4{,}2$); 2,640 cm là viết nhầm $\\sqrt{d^2-\\delta^2}$ thay cho $\\sqrt{2d^2-\\delta^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy $k=3$, chưa phải bậc cực đại lớn nhất.",
+    "B": "Coi C nằm trên đoạn $S_1S_2$, bỏ điều kiện vuông góc.",
+    "C": "Nhầm $\\sqrt{d^2-\\delta^2}$ thay cho $\\sqrt{2d^2-\\delta^2}$."
+   }
+  }
+ },
+ {
+  "id": 1239247,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Ý a (cực đại trên đường vuông góc tại A, vận dụng) đứng đầu; 'f = 50 Hz', 'Amax', '6cm' chưa đúng trình bày; xếp lại b, c, d, a.",
+  "moi": {
+   "question": "Trên mặt nước có hai nguồn sóng A, B cách nhau 9,5 cm dao động cùng biên độ, cùng pha theo phương vuông góc với mặt nước, cùng tần số $f=50$ Hz. Biết tốc độ truyền sóng trên mặt nước là 1 m/s. Gọi I là trung điểm của AB.",
+   "statements": [
+    {
+     "text": "Phần tử nước tại trung điểm I của AB dao động với biên độ cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Trên đoạn nối hai nguồn có 12 điểm đứng yên.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách giữa 4 điểm dao động với biên độ cực đại liên tiếp trên AB là 6 cm.",
+     "answer": false
+    },
+    {
+     "text": "Trên đường thẳng vuông góc với AB tại A có 8 điểm dao động với biên độ cực đại.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng $\\lambda=\\dfrac{v}{f}=\\dfrac{100}{50}=2$ cm. Hai nguồn cùng pha: cực đại khi $d_2-d_1=k\\lambda$, cực tiểu khi $d_2-d_1=\\left(k+\\dfrac12\\right)\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại trung điểm I hiệu đường đi bằng 0 nên I là cực đại.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Cực tiểu trên AB thoả $\\left|k+\\dfrac12\\right|\\lt\\dfrac{AB}{\\lambda}=4{,}75$, cho $k+\\dfrac12=\\pm0{,}5;\\pm1{,}5;\\pm2{,}5;\\pm3{,}5;\\pm4{,}5$, tức 10 điểm đứng yên chứ không phải 12.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hai cực đại liên tiếp trên AB cách nhau $\\dfrac{\\lambda}{2}=1$ cm nên 4 cực đại liên tiếp cách nhau $3\\cdot1=3$ cm chứ không phải 6 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Điểm M trên đường vuông góc với AB tại A có $0\\lt d_2-d_1\\lt AB=9{,}5$ cm nên $k\\lambda\\lt9{,}5$, cho $k=1;2;3;4$; mỗi giá trị cho một điểm ở mỗi phía của AB, tổng cộng 8 điểm.</p>",
+   "distractorNotes": {
+    "1": "Có 10 cực tiểu trên AB, không phải 12.",
+    "2": "4 cực đại liên tiếp có 3 khoảng $\\lambda/2$, tức 3 cm."
+   }
+  }
+ },
+ {
+  "id": 1239249,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "M có hiệu 4,5 cm, 3 cực tiểu xen giữa nên $k=3$, $\\lambda=1{,}5$ cm, $v=0{,}6$ m/s chính xác; cờ làm tròn bắt nhầm."
+ },
+ {
+  "id": 1345584,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Bốn phương án là ảnh chữ (0,5 m; 2,0 m; 1,0 m; 1,5 m), không sửa được mà giữ nguyên ảnh; 1,5 m là nhiễu bịa — đề xuất thầy cho đổi thành chữ và thay 1,5 m bằng 0,4 m (lấy 5 nút làm 5 bó). Đáp án 0,5 m đúng."
+ },
+ {
+  "id": 1475260,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn đề và đáp số 26 với câu 1237791 (giữ 1237791)."
+ }
+]

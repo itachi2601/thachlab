@@ -1,7 +1,7 @@
 "use client";
 
 import { Fragment, Suspense, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, Check, ChevronDown, Network, RotateCcw, Search, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown, Network, RotateCcw, Search, Users, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import Navbar from "@/components/layout/Navbar";
@@ -901,6 +901,14 @@ function ClassHubContent({ classSlug }: { classSlug?: string }) {
                         {renderNextCard()}
                         {/* Buổi ôn tập theo chặng: một dòng ngay dưới "Học tiếp", không còn banner thứ hai ở đầu trang (B2). */}
                         <ReviewBanner compact />
+                        {/* GCPT: SV chọn nhóm thuyết trình, xem lịch và điểm nhóm — link tĩnh, không thêm round-trip. */}
+                        {!isParent && isGcpt && (
+                          <Link prefetch={false} href="/lop-hoc/nhom-thuyet-trinh?mon=gcpt" className="class-task-row">
+                            <Users size={18} className="shrink-0 text-primary" aria-hidden />
+                            <span className="class-task-title">Nhóm thuyết trình</span>
+                            <span className="class-task-sub">Chọn nhóm · lịch trình bày</span>
+                          </Link>
+                        )}
                         {/* Ôn 5 phút: một dòng khi có thẻ đến hạn (thầy chốt 25/11/2026) — số lấy sẵn từ rank_my_status,
                             không thêm round-trip; không banner, không huy hiệu (B2, L3, G2). Phụ huynh không có trường này. */}
                         {!isParent && (rank?.on_tap_den_han ?? 0) > 0 && (

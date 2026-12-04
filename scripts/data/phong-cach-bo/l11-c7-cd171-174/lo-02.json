@@ -1,0 +1,956 @@
+[
+ {
+  "id": 465339,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "6",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn sóng A, B cách nhau 20 cm dao động cùng pha, bước sóng $\\lambda = 6$ cm. Trên đoạn thẳng AB, số điểm có biên độ dao động đứng yên là bao nhiêu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: điểm đứng yên (cực tiểu) thỏa $d_1 - d_2 = (k + 0{,}5)\\lambda$, và điểm nằm trên đoạn AB thì $|d_1 - d_2| \\lt AB$.</p><p class=\"text-base leading-relaxed my-2\">Số cực tiểu là số giá trị nguyên $k$ thỏa $-\\dfrac{AB}{\\lambda} - 0{,}5 \\lt k \\lt \\dfrac{AB}{\\lambda} - 0{,}5$, tức $-\\dfrac{20}{6} - 0{,}5 \\lt k \\lt \\dfrac{20}{6} - 0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow -3{,}83 \\lt k \\lt 2{,}83$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k \\in \\{-3; -2; -1; 0; 1; 2\\}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 điểm</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684935,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": 3,
+   "options": [
+    "10.",
+    "11.",
+    "13.",
+    "12."
+   ],
+   "question": "Ở mặt chất lỏng, tại hai điểm $S_1$ và S2 có hai nguồn dao động cùng pha theo phương thẳng đứng phát ra hai sóng kết hợp có bước sóng 1cm và S1S2 = 8 cm. Trong vùng giao thoa, M là điểm cách $S_1$ và S2 lần lượt là 4 cm và 8 cm. Trên MS2 có số điểm giao thoa cực tiểu là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, điểm có hiệu đường đi $d_2-d_1=(k+\\tfrac12)\\lambda$ là cực tiểu giao thoa, $\\lambda=1$ cm.</p><p class=\"text-base leading-relaxed my-2\">Với $S_1(0;0)$, $S_2(8;0)$, $M$ có $d_1=4$, $d_2=8$ cm nên $M(1;\\sqrt{15})$. Điểm $P$ trên $MS_2$ có $\\overrightarrow{MP}=t\\overrightarrow{MS_2}$, $t\\in[0;1]$, và $PS_2=8(1-t)$, $PS_1=\\sqrt{64t^2-16t+16}$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu đường đi $f(t)=PS_2-PS_1$ giảm đơn điệu từ $f(0)=4$ cm tại $M$ xuống $f(1)=-8$ cm tại $S_2$, nên nhận mỗi giá trị trong $(-8;4)$ đúng một lần.</p><p class=\"text-base leading-relaxed my-2\">Các giá trị bán nguyên trong khoảng đó là $3{,}5;\\ 2{,}5;\\ \\ldots;\\ -7{,}5$, tổng cộng $12$ giá trị</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$12$ điểm cực tiểu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $13$ là số giá trị nguyên của $f$ từ $-8$ đến $4$, tức số điểm cực đại tính cả hai đầu, không phải cực tiểu. $11$ là số điểm cực đại nằm trong khoảng $(-8;4)$, không tính hai đầu. $10$ không ứng với cách đếm nào của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684938,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 2,
+   "options": [
+    "50 m/s.",
+    "2 cm/s.",
+    "10 m/s.",
+    "2,5 cm/s."
+   ],
+   "question": "Một sợi dây AB có chiều dài 1 m căng ngang, đầu A cố định, đầu B gắn với một nhánh của âm thoa dao động điều hoà với tần số 20 Hz. Trên dây AB có một sóng dừng ổn định với 4 bụng sóng, B được coi là nút sóng. Tốc độ truyền sóng trên dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây có hai đầu đều là nút thì $l=k\\dfrac{\\lambda}{2}$ với $k$ là số bụng sóng, và $v=\\lambda f$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot1}{4}=0{,}5$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}5\\cdot20=10$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $50$ m/s ứng với $\\lambda=2{,}5$ m, nhưng dây dài $1$ m chứa $4$ bụng nên mỗi bụng dài $\\dfrac{\\lambda}{2}=0{,}25$ m, không thể $\\lambda=2{,}5$ m. $2$ cm/s và $2{,}5$ cm/s ứng với $\\lambda=0{,}1$ cm và $0{,}125$ cm, quá nhỏ so với $0{,}5$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1227480,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": 1,
+   "options": [
+    "46,5 cm.",
+    "55,6 cm.",
+    "65,2 cm.",
+    "18,2 cm."
+   ],
+   "question": "Hai nguồn A và B trên mặt nước cách nhau một đoạn AB=13 cm, bước sóng 1,5 cm. M là điểm trên mặt nước dao động với biên độ cực đại trên đường thẳng By vuông góc với AB tại B; M cách B một khoảng lớn nhất bằng",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: M cực đại khi $d_1-d_2=k\\lambda$. Trên tia By, hiệu $MA-MB$ giảm dần từ $AB=13$ cm xuống $0$ khi M ra xa B, nên BM lớn nhất ứng với đường cực đại có $k$ nhỏ nhất khác 0, tức $k=1$.</p><p class=\"text-base leading-relaxed my-2\">Đặt $x=BM$: $\\sqrt{13^2+x^2}-x=\\lambda=1{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 169+x^2=(x+1{,}5)^2=x^2+3x+2{,}25$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\dfrac{169-2{,}25}{3}\\approx55{,}6\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (46,5 cm), C (65,2 cm), D (18,2 cm) không nằm trên đường cực đại nào: với $x=46{,}5$ thì $(MA-MB)/\\lambda\\approx1{,}19$; với $x=65{,}2$ thì $\\approx0{,}86$; với $x=18{,}2$ thì $\\approx2{,}78$, đều không nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1227481,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 1,
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "question": "Trong thí nghiệm về sóng dừng trên một sợi dây có chiều dài và tốc độ truyền sóng không đổi. Người ta điều chỉnh tần số và thấy có hai giá trị liên tiếp cùng tạo ra sóng dừng trên dây là 84 Hz và 140 Hz. Với tần số 140 Hz thì trên dây có bao nhiêu bụng sóng?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $v$ là tốc độ truyền sóng, $l$ là chiều dài dây. Hai tần số liên tiếp cùng tạo sóng dừng cách nhau một khoảng không đổi, nên khoảng cách này bằng hai lần tần số cơ bản của dây một đầu cố định, một đầu tự do.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện sóng dừng với dây một đầu cố định, một đầu tự do: $l=(2k-1)\\dfrac{\\lambda}{4}$, suy ra $f=(2k-1)f_0$ với $f_0=\\dfrac{v}{4l}$.</p><p class=\"text-base leading-relaxed my-2\">Hai tần số liên tiếp: $f_{k+1}-f_k=2f_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2f_0=140-84=56\\ \\text{Hz}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow f_0=28\\ \\text{Hz}$</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $84=3f_0$ (2k−1 = 3) và $140=5f_0$ (2k−1 = 5), đúng là hai giá trị liên tiếp.</p><p class=\"text-base leading-relaxed my-2\">Với $f=140\\ \\text{Hz}=5f_0$, ta có $2k-1=5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k=3$.</p><p class=\"text-base leading-relaxed my-2\">Số bụng sóng bằng $k$, nên trên dây có $3$ bụng sóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1227494,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 1,
+   "options": [
+    "v = 12 m/s.",
+    "v = 15 m/s.",
+    "v = 75 cm/s.",
+    "v = 60 cm/s."
+   ],
+   "question": "Một sợi dây đàn hồi dài 60 cm, được rung với chu kỳ 0,02 s, trên dây tạo thành một sóng dừng ổn định với 4 bụng sóng, hai đầu là 2 nút sóng. Tốc độ sóng trên dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, có 4 bụng nên có 4 bó sóng, chiều dài dây $\\ell=4\\cdot\\dfrac\\lambda2=2\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac\\ell2=\\dfrac{60}{2}=30\\ \\text{cm}=0{,}3\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac1T=\\dfrac1{0{,}02}=50\\ \\text{Hz}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\lambda f=0{,}3\\cdot50=15\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (12 m/s) ra khi lấy $\\ell=5\\cdot\\lambda/2$ (nhầm 5 nút thành 5 bó), khi đó $\\lambda=24$ cm và $v=0{,}24/0{,}02=12$ m/s; C (75 cm/s) và D (60 cm/s) quá nhỏ, ứng với $\\lambda=1{,}5$ cm và $1{,}2$ cm, trong khi $\\lambda=30$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1228065,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 2,
+   "options": [
+    "16 cm.",
+    "8 cm.",
+    "32 cm.",
+    "24 cm."
+   ],
+   "question": "Trên một sợi dây đàn hồi căng ngang, đang có sóng dừng ổn định. Trên dây, A là một điểm nút, B là điểm bụng gần A nhất với AB = 8 cm. Bước sóng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng dừng, khoảng cách giữa một nút và bụng liền kề bằng $\\dfrac\\lambda4$ (nút cách nút liền kề $\\tfrac\\lambda2$, nút ở giữa hai bụng).</p><p class=\"text-base leading-relaxed my-2\">$AB=\\dfrac\\lambda4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda=4\\cdot8=32\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (16 cm) là $2AB$, tức coi $AB=\\lambda/2$ (khoảng cách nút–nút); B (8 cm) coi $AB=\\lambda$; D (24 cm) là $3AB$, ứng với $AB=\\lambda/3$, không có trong sóng dừng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1228082,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "question": "Hình dưới là thí nghiệm tạo sóng dừng trên sợi dây MN dài 50 cm. Đầu M của dây gắn vào nguồn sóng có tần số 27 Hz, M được coi là một nút sóng. Đầu N của dây gắn vào một điểm cố định. Trên dây đang có sóng dừng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218138766-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tốc độ truyền sóng trên dây MN bằng 13,5 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Kể cả hai đầu dây M, N trên dây có 3 nút sóng.",
+     "answer": true
+    },
+    {
+     "text": "Để trên dây MN có 3 bó sóng thì phải tăng tần số của nguồn sóng thêm 13,5 Hz.",
+     "answer": true
+    },
+    {
+     "text": "Chiều dài dây MN bằng 2 lần bước sóng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc hình: dây MN dài 50 cm có hai bó sóng, hai đầu M, N đều là nút nên $\\ell=2\\cdot\\dfrac{\\lambda}{2}=\\lambda$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda=50\\ \\text{cm}=0{,}5\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $v=\\lambda f=0{,}5\\cdot 27=13{,}5\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hai bó sóng có 3 nút, kể cả hai đầu M và N.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. 3 bó sóng: $\\ell=3\\cdot\\dfrac{\\lambda'}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda'=\\dfrac{100}{3}\\ \\text{cm}$, $f'=\\dfrac{v}{\\lambda'}=\\dfrac{13{,}5}{1/3}=40{,}5\\ \\text{Hz}$, tăng thêm $40{,}5-27=13{,}5\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\ell=\\lambda$ (bằng 1 lần bước sóng), không phải 2 lần.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1228177,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": "0,24",
+   "question": "Một sợi dây đàn hồi dài 48cm có hai đầu cố định đang có sóng dừng. Kể cả đầu cố định, trên dây có 9 nút. Biết rằng khoảng thời gian giữa 2 lần liên tiếp sợi dây duỗi thẳng là  $0,25 s.$  Tốc độ truyền sóng trên dây là bao nhiêu $m/s?$",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, 9 nút kể cả hai đầu nên có $8$ bó sóng: $L = 8\\cdot\\dfrac{\\lambda}{2} = 4\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{L}{4} = \\dfrac{48}{4} = 12\\ \\text{cm} = 0{,}12\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Hai lần liên tiếp dây duỗi thẳng cách nhau $\\dfrac{T}{2} = 0{,}25$ s nên $T = 0{,}5$ s.</p><p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{\\lambda}{T} = \\dfrac{0{,}12}{0{,}5} = 0{,}24\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}24$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1228676,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "35",
+   "question": "Trong một thí nghiệm giao thoa ánh sáng với khe Y-âng, hai khe cách nhau 2 mm, khoảng cách từ hai khe tới màn quan sát là 2 m. Ánh sáng đơn sắc có bước sóng  $\\lambda =0,5\\mu m$ . Cho M và N là hai điểm nằm trong trường giao thoa, chúng nằm khác phía nhau so với vân chính giữa, có OM = 12,3 mm,<br>ON = 5,2 mm. Trong đoạn MN có bao nhiêu vân tối? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i=\\frac{\\lambda D}{a}=\\frac{0{,}5\\cdot10^{-6}\\cdot2}{2\\cdot10^{-3}}=0{,}5$ mm.</p><p class=\"text-base leading-relaxed my-2\">Vân tối có toạ độ $x=\\left(k+\\frac{1}{2}\\right)i$. M, N khác phía so với vân trung tâm nên MN trải từ $-5{,}2$ mm đến $+12{,}3$ mm.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện $-5{,}2\\le(k+0{,}5)\\cdot0{,}5\\le12{,}3$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$-10{,}4\\le k+0{,}5\\le24{,}6$.</p><p class=\"text-base leading-relaxed my-2\">$k+0{,}5$ nhận các giá trị bán nguyên từ $-9{,}5$ đến $24{,}5$ nên số vân tối là $24{,}5-(-9{,}5)+1=35$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 35 vân tối.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1229271,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 3,
+   "options": [
+    "50 cm",
+    "50 mm",
+    "100 mm",
+    "100 cm"
+   ],
+   "question": "Một sợi dây AB căng ngang, đầu B cố định, đầu A gắn với một nhánh của âm thoa dao động điều hòa với tần số 20 Hz. Tốc độ truyền sóng trên dây là 20 m/s. Trên dây AB có một sóng dừng ổn định, A được coi là nút sóng. Quan sát trên dây thấy có hai bụng sóng. Chiều dài của dây bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng dừng trên dây có hai đầu là nút: $\\ell=k\\dfrac{\\lambda}{2}$, với $k$ là số bụng (bó sóng).</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{20}{20}=1\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Hai bụng</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$k=2$ nên $\\ell=2\\cdot\\dfrac{\\lambda}{2}=\\lambda=1\\ \\text{m}=100\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 50 cm $=\\lambda/2$ chỉ ứng với một bụng; 50 mm và 100 mm lần lượt là 5 cm và 10 cm, sai do đổi đơn vị (1 m $=1000$ mm).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1229403,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": "100",
+   "question": "Trên một sợi dây dài 2m đang có sóng dừng với tần số 100 Hz, người ta thấy ngoài hai đầu dây cố định còn có 3 điểm khác luôn đứng yên. Tốc độ truyền sóng trên dây là bao nhiêu m/s ?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định: $L=k\\frac{\\lambda}{2}$ với $k$ là số bó sóng.</p><p class=\"text-base leading-relaxed my-2\">Có 2 đầu cố định và 3 điểm khác đứng yên nên có 5 nút, suy ra $k=5-1=4$ bó.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\frac{2L}{k}=\\frac{2\\cdot2}{4}=1$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=1\\cdot100=100$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $100$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1230688,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 0,
+   "options": [
+    "25 Hz.",
+    "20 Hz.",
+    "12,5 Hz.",
+    "50 Hz."
+   ],
+   "question": "Một sợi dây đàn dài 80 cm dao động tạo ra sóng dừng trên dây với tốc độ truyền sóng là 40 m/s. Tần số âm cơ bản do dây đàn phát ra là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây đàn hai đầu cố định (hai đầu là nút) có $\\ell=k\\dfrac{\\lambda}{2}$; âm cơ bản ứng với $k=1$, tức $\\lambda=2\\ell$.</p><p class=\"text-base leading-relaxed my-2\">$f_1=\\dfrac{v}{2\\ell}=\\dfrac{40}{2\\cdot0{,}8}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12,5 Hz là $\\dfrac{v}{4\\ell}$ (dùng công thức dây một đầu tự do); 50 Hz là $\\dfrac{v}{\\ell}$ (coi $\\lambda=\\ell$); 20 Hz không đúng vì $\\lambda=v/f=2$ m, khác $2\\ell=1{,}6$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1230709,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": "10",
+   "question": "Một học sinh làm mô hình thí nghiệm để đo bước tốc độ truyền sóng cơ trên sợi dây như hình vẽ, trong thí nghiệm một sợi dây AB dài 100 cm, đầu B cố định, motor đang quay với tốc độ 20 vòng / giây. Học sinh nay độ sóng truyền trên dây AB bằng bao nhiêu m/s?<br>10<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218222788-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />A.10",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Motor quay 20 vòng/s làm đầu A dao động với $f = 20\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Trên hình có 4 bó sóng trên dây AB hai đầu là nút: $L = 4\\cdot\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{L}{2} = \\dfrac{100}{2} = 50\\ \\text{cm} = 0{,}5\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\lambda f = 0{,}5\\cdot 20 = 10\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: <b>10</b> m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1231028,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 1,
+   "options": [
+    "126 Hz.",
+    "63 Hz.",
+    "28 Hz.",
+    "252 Hz."
+   ],
+   "question": "Thực hiện thí nghiệm khảo sát hiện tượng sóng dừng trên dây đàn hồi AB có hai đầu cố định, tốc độ truyền sóng trên dây không đổi. Khi tần số sóng trên dây là 42 Hz thì trên dây có 4 điểm bụng. Điều chỉnh tần số để trên dây có 6 điểm bụng thì tần số sóng trên dây lúc này là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định có $\\ell=k\\dfrac{\\lambda}{2}$ với $k$ là số bụng nên $f=k\\dfrac{v}{2\\ell}$; $v,\\ell$ không đổi thì $f$ tỉ lệ thuận với $k$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{f_2}{f_1}=\\dfrac{k_2}{k_1}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow f_2=42\\cdot\\dfrac{6}{4}=63$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 28 Hz $=42\\cdot\\dfrac{4}{6}$ là lấy tỉ số ngược (coi $f$ tỉ lệ nghịch với $k$); 252 Hz $=42\\cdot6$ là nhân thẳng với số bụng; 126 Hz $=42\\cdot3$ không có cơ sở từ tỉ số 6/4.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1231034,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "3",
+   "question": "Trên mặt nước có hai nguồn phát sóng ngang, hình sin, cùng pha A và B cùng phương, cùng tần số 10 Hz. Tốc độ truyền sóng là 20 cm/s. Gọi M là một điểm trên mặt nước ở cách A là 13 cm và cách B là 21 cm dao động với biên độ cực đại. Giữa M và đường trung trực của AB còn có bao nhiêu dãy cực đại khác?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: bước sóng $\\lambda=\\frac{v}{f}=\\frac{20}{10}=2$ cm; cực đại có $d_2-d_1=k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Tại M: $d_2-d_1=21-13=8$ cm $=4\\lambda$ nên M nằm trên cực đại bậc $k=4$.</p><p class=\"text-base leading-relaxed my-2\">Trung trực của AB là cực đại $k=0$, nên giữa M và trung trực còn các cực đại $k=1,2,3$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3 dãy cực đại.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1231352,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "7,99",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218243215-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Trên mặt nước có hai nguồn kết hợp A, B dao động cùng pha và cách nhau 8 cm, bước sóng do sóng từ các nguồn phát ra là 0,5 cm. Điểm M dao động với biên độ cực đại trên đường tròn đường kính AB (không trùng với A,B) cách B xa nhất một khoảng là bao nhiêu cm?<br>(Kết quả được làm tròn đến chữ số hàng phần trăm)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: điểm cực đại thoả mãn $d_2-d_1=k\\lambda$. M nằm trên đường tròn đường kính AB nên $MA\\perp MB$, $MA^2+MB^2=AB^2=64$.</p><p class=\"text-base leading-relaxed my-2\">Điểm cách B xa nhất là điểm cách A gần nhất, tức $|k|$ lớn nhất: $|MB-MA|\\lt AB=8$ nên $|k|\\lt \\frac{8}{0{,}5}=16$, lấy $k=15$ ($MB-MA=7{,}5$ cm).</p><p class=\"text-base leading-relaxed my-2\">Đặt $S=MA+MB$: $S^2=2(MA^2+MB^2)-(MB-MA)^2=128-56{,}25=71{,}75$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow S\\approx 8{,}4705$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$MB=\\frac{S+7{,}5}{2}\\approx 7{,}99$ cm (khi đó $MA\\approx 0{,}49$ cm, hợp lí).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232314,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 2,
+   "options": [
+    "200 m/s",
+    "50 m/s",
+    "100 m/s",
+    "0,01 m/s"
+   ],
+   "question": "Trên một sợi dây đàn hồi có chiều dài AB = L = 2 m người ta tạo ra sóng dừng được mô tả như Hình bên, với tần số 100 Hz. Hãy xác định tốc độ truyền sóng trên dây<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218276107-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu dây cố định: $L = k\\dfrac{\\lambda}{2}$ với $k$ là số bó sóng; tốc độ truyền sóng $v = \\lambda f$.</p><p class=\"text-base leading-relaxed my-2\">Trên hình, dây AB có 4 bó sóng (4 bụng): $L = 4\\cdot\\dfrac{\\lambda}{2} = 2\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{L}{2} = \\dfrac{2}{2} = 1$ m</p><p class=\"text-base leading-relaxed my-2\">$v = \\lambda f = 1\\cdot100 = 100$ m/s</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 200 m/s ứng với $\\lambda = 2$ m, tức coi chiều dài dây $L = \\lambda$ chứ không phải $2\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 50 m/s ứng với $\\lambda = 0{,}5$ m, tức $L = 4\\lambda$; 0,01 m/s ứng với $v = \\dfrac{\\lambda}{f}$, chia thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232556,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 1,
+   "options": [
+    "1.",
+    "8.",
+    "6.",
+    "4."
+   ],
+   "question": "Một sợi dây đàn hồi dài 100 cm được nối một đầu với âm thoa (coi là một điểm cố định), đầu kia giữ cố định. Âm thoa dao động với tần số 20 Hz thì tạo ra sóng dừng trên dây. Cho biết tốc độ truyền sóng là 5 m/s. Số bụng sóng trên dây có giá trị là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây có hai đầu là nút: $\\ell=k\\dfrac{\\lambda}{2}$, số bụng bằng $k$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{5}{20}=0{,}25$ m $=25$ cm.</p><p class=\"text-base leading-relaxed my-2\">$k=\\dfrac{2\\ell}{\\lambda}=\\dfrac{2\\cdot100}{25}=8$ bụng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4 bụng là khi lấy $\\ell=k\\lambda$ ($100/25=4$), quên mỗi bó chỉ dài $\\dfrac{\\lambda}{2}$; 1 bụng ứng với $\\ell=\\dfrac{\\lambda}{2}=12{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232826,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 3,
+   "options": [
+    "1,0 m.",
+    "1,2 m.",
+    "2,4 m.",
+    "2,0 m."
+   ],
+   "question": "Một sợi dây có chiều dài 1,5 m một đầu cố định, một đầu tự do. Kích thích cho sợi dây dao động với tần số 100 Hz thì trên dây xuất hiện sóng dừng. Tốc độ truyền sóng trên dây nằm trong khoảng từ 150 m/s đến 400 m/s. Bước sóng của sóng trên dây là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây một đầu cố định, một đầu tự do: $\\ell=(2k+1)\\dfrac{\\lambda}{4}$ ($k=0,1,2,\\dots$).</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{4\\ell}{2k+1}=\\dfrac{6}{2k+1}$ m. Từ $150\\lt v\\lt400$ m/s, $f=100$ Hz</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$1{,}5\\lt\\lambda\\lt4$ m.</p><p class=\"text-base leading-relaxed my-2\">$k=0$: $\\lambda=6$ m (loại); $k=1$: $\\lambda=2$ m (nhận); $k=2$: $\\lambda=1{,}2$ m (loại, nhỏ hơn 1,5 m).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,0 m không đúng vì $2k+1=6$ không phải số lẻ; 1,2 m ứng với $v=120$ m/s, nhỏ hơn 150 m/s; 2,4 m không đúng vì $2k+1=2{,}5$ không nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232957,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": 2,
+   "options": [
+    "$\\lambda /4$ .",
+    "$2\\lambda$ .",
+    "$\\lambda /2$ .",
+    "$\\lambda$ ."
+   ],
+   "question": "Khoảng cách giữa hai cực tiểu giao thoa gần nhau nhất trên đoạn thẳng nối hai nguồn sóng là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đoạn thẳng nối hai nguồn kết hợp cùng pha, các điểm cực tiểu giao thoa nằm xen kẽ với các điểm cực đại. Vị trí cực tiểu thỏa mãn $d_2 - d_1 = (k+0{,}5)\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Hai cực tiểu liền kề ứng với $k$ và $k+1$ có hiệu đường đi chênh nhau $\\lambda$: $\\Delta d = (k+1+0{,}5)\\lambda - (k+0{,}5)\\lambda = \\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Khoảng cách giữa hai điểm cực tiểu liền kề là $\\dfrac{\\Delta d}{2}$, vì hai điểm này nằm đối xứng qua đường trung trực và hiệu khoảng cách đến hai nguồn thay đổi theo $2x$ khi dịch chuyển dọc theo đoạn nối hai nguồn.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $d_{\\min} = \\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232982,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "question": "Thực hiện thí nghiệm về giao thoa sóng trên mặt nước bằng 2 nguồn kết hợp, cùng pha $S_1$, S2  cách nhau 10cm. Tại điểm M cách S1 khoảng 25cm và cách S2 khoảng 20,5cm sóng có biên độ cực tiểu. Giữa M và đường trung trực của S1S2  còn có 2 dãy cực đại khác.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong khoảng S1S2 có 11 đường dao động cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng có giá trị 1,8cm.",
+     "answer": true
+    },
+    {
+     "text": "Đường trung trực của đoạn S1S2 là một vân giao thoa cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Tại M, sóng có biên độ cực tiểu thì  ${MS}_1– {MS}_2 =\\left(k+\\frac{1}{2}\\right).\\frac{\\lambda }{2}$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, cực tiểu có $d_1-d_2=\\left(k+\\frac12\\right)\\lambda$. Giữa M và trung trực có 2 cực đại khác (bậc 1, bậc 2) nên M nằm giữa cực đại bậc 2 và bậc 3, ứng với $k=2$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $d_1-d_2=25-20{,}5=4{,}5$ cm $=2{,}5\\lambda$ nên $\\lambda=1{,}8$ cm. Số cực đại trên $S_1S_2$ thoả $|k|\\lt\\frac{10}{1{,}8}\\approx5{,}56$ nên $k=-5,\\dots,5$, tức 11 đường.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\lambda=\\frac{4{,}5}{2{,}5}=1{,}8$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trên trung trực $d_1=d_2$ nên $d_1-d_2=0$, thoả $k=0$ của cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Điều kiện cực tiểu là $d_1-d_2=\\left(k+\\frac12\\right)\\lambda$ chứ không phải $\\left(k+\\frac12\\right)\\frac{\\lambda}{2}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232984,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "question": "Trong hình dưới là hình ảnh sóng dừng trên sợi dây có chiều dài 1,2m, một đầu dây cố định, một đầu dây được gắn với bộ rung. Máy phát tần số 45Hz làm cần rung dao động với biên độ rất nhỏ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218304556-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vận tốc truyền sóng là 27m/s.",
+     "answer": false
+    },
+    {
+     "text": "Trong thí nghiệm trên, chiều dài sợi dây bằng một số nguyên lẻ lần một phần tư bước sóng.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách giữa hai bụng sóng liên tiếp bằng nửa bước sóng.",
+     "answer": true
+    },
+    {
+     "text": "Kể cả hai đầu sợi dây, trên dây có 3 bụng sóng và 4 nút sóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ảnh cho thấy 3 bó sóng; đầu gắn cần rung dao động với biên độ rất nhỏ nên coi là nút: $L = 3\\cdot\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{2L}{3} = \\dfrac{2\\cdot 1{,}2}{3} = 0{,}8\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">a) $v = \\lambda f = 0{,}8\\cdot 45 = 36\\ \\text{m/s}$, không phải 27 m/s. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">b) Hai đầu là nút nên $L = k\\dfrac{\\lambda}{2}$, không phải số lẻ lần $\\dfrac{\\lambda}{4}$. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">c) Khoảng cách hai bụng liên tiếp bằng $\\dfrac{\\lambda}{2}$. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">d) 3 bó sóng: 3 bụng và 4 nút (kể cả hai đầu). <b>Đúng</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232989,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "20",
+   "question": "Trong hiện tượng giao thoa sóng với hai nguồn sóng kết hợp dao động cùng pha đặt tại A, B cách nhau 10 cm. Bước sóng do các nguồn phát ra là 1,5 cm. Tìm số điểm dao động với biên độ cực tiểu trên đường tròn có tâm là trung điểm của AB, đường kính bằng 7cm?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: điểm cực tiểu thỏa $d_1 - d_2 = \\left(k+\\dfrac12\\right)\\lambda$, với $\\lambda = 1{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đường tròn tâm $O$ (trung điểm $AB$), bán kính $R = 3{,}5$ cm, nằm gọn trong đoạn $AB = 10$ cm. Điểm $M$ trên đường tròn có $|d_1 - d_2|$ lớn nhất ở hai đầu đường kính nằm trên $AB$: $|8{,}5 - 1{,}5| = 7$ cm.</p><p class=\"text-base leading-relaxed my-2\">Mỗi giá trị $d_1 - d_2$ với $|d_1 - d_2| \\lt 7$ cm ứng với một nhánh hypebol, nhánh này cắt đường tròn tại 2 điểm đối xứng qua $AB$.</p><p class=\"text-base leading-relaxed my-2\">Các giá trị cực tiểu thỏa $|d_1 - d_2| \\lt 7$ cm: $\\pm 0{,}75;\\ \\pm 2{,}25;\\ \\pm 3{,}75;\\ \\pm 5{,}25;\\ \\pm 6{,}75$ cm, tức 10 nhánh.</p><p class=\"text-base leading-relaxed my-2\">Số điểm cực tiểu: $10 \\cdot 2 = 20$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $20$ điểm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1233089,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 3,
+   "options": [
+    "$\\frac{2v}{ℓ}.$",
+    "$\\frac{v}{ℓ}.$",
+    "$\\frac{v}{4ℓ}.$",
+    "$\\frac{v}{2ℓ}.$"
+   ],
+   "question": "Trên một sợi dây có chiều dài  $ℓ,$  hai đầu cố định, đang có sóng dừng. Trên dây chỉ có một bụng sóng. Biết tốc độ truyền sóng trên dây là  $v$  không đổi. Tần số của sóng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với sợi dây hai đầu cố định, điều kiện để có sóng dừng là chiều dài dây bằng số nguyên lần nửa bước sóng: $\\ell = k\\dfrac{\\lambda}{2}$, với $k$ là số bụng sóng.</p><p class=\"text-base leading-relaxed my-2\">Trên dây chỉ có một bụng sóng nên $k = 1$, suy ra $\\ell = \\dfrac{\\lambda}{2}$, tức $\\lambda = 2\\ell$.</p><p class=\"text-base leading-relaxed my-2\">Tần số của sóng: $f = \\dfrac{v}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow f = \\dfrac{v}{2\\ell}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: tần số của sóng là $\\dfrac{v}{2\\ell}$, đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1235174,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 2,
+   "options": [
+    "50 m/s.",
+    "10 m/s.",
+    "5 m/s.",
+    "2,5 m/s."
+   ],
+   "question": "Một sợi dây thép AB dài 50 cm, đang có sóng dừng với tần số 25Hz. Nếu tính cả 2 đầu dây A, B cố định (được coi là nút sóng) thì trên dây có tổng cộng 6 nút sóng. Tốc độ truyền sóng trên dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định có sóng dừng: $l=k\\dfrac{\\lambda}{2}$, trong đó $k$ là số bụng và số nút bằng $k+1$ (tính cả hai đầu).</p><p class=\"text-base leading-relaxed my-2\">6 nút</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k=5$ bụng.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot 0{,}5}{5}=0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}2\\cdot 25=5$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nếu lấy $k=6$ (nhầm số nút bằng số bụng) thì $\\lambda=1/6$ m, $v\\approx 4{,}17$ m/s, không có trong các đáp án; 50 m/s ứng với $\\lambda=2$ m, 10 m/s ứng với $\\lambda=0{,}4$ m, 2,5 m/s ứng với $\\lambda=0{,}1$ m, đều không bằng $2l/5=0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1235177,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "question": "Trên sợi dây đàn hồi có chiều dài 80 cm, người ta tạo ra sóng dừng có hình dạng được mô tả như hình bên dưới<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218391627-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trên dây có 2 bó sóng.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng của sóng trên sợi dây là 60 cm.",
+     "answer": false
+    },
+    {
+     "text": "Hai điểm A và B cách nhau 40 cm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu sóng truyền trên dây có tần số 50 Hz thì tốc độ của sóng là 40 cm/s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hình có 2 bó sóng trên dây hai đầu cố định dài $L = 80\\ \\text{cm}$: $L = 2\\cdot\\dfrac{\\lambda}{2} = \\lambda$.</p><p class=\"text-base leading-relaxed my-2\">a) Trên dây có 2 bó sóng. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">b) $\\lambda = L = 80\\ \\text{cm}$, không phải 60 cm. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">c) A, B là hai bụng liên tiếp (hình ghi $\\dfrac{\\lambda}{2}$): $AB = \\dfrac{\\lambda}{2} = 40\\ \\text{cm}$. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">d) $v = \\lambda f = 0{,}8\\cdot 50 = 40\\ \\text{m/s}$, không phải 40 cm/s. <b>Sai</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237235,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "question": "Một dây cao su căng ngang, một đầu gắn với nguồn dao động (xem như cố định) với tần số 90 Hz, một đầu tự do. Trên dây hình thành một sóng dừng như Hình 2. Chiều dài dây khi chưa dao động là 180 cm.<br>Hình 2<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218459812-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:378.3px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trên dây đang có 4 bụng sóng.",
+     "answer": false
+    },
+    {
+     "text": "Hai nút sóng liên tiếp trên dây cách nhau 20 cm.",
+     "answer": false
+    },
+    {
+     "text": "Bước sóng của sóng đang truyền trên dây là 40 cm.",
+     "answer": false
+    },
+    {
+     "text": "Cố định đầu dây tự do, phải tăng tần số nguồn thêm ít nhất 10 Hz để lại có sóng dừng trên dây.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ hình: một đầu dây gắn nguồn (nút), đầu kia tự do (bụng). Dọc dây có 5 nút và 5 bụng, độ dài dây bằng $4{,}5$ nửa bước sóng, tức $\\ell=\\dfrac{9\\lambda}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda=\\dfrac{4\\ell}{9}=\\dfrac{4\\cdot180}{9}=80$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Sai: trên dây có 5 bụng, không phải 4.</p><p class=\"text-base leading-relaxed my-2\">b) Sai: hai nút liên tiếp cách nhau $\\dfrac{\\lambda}{2}=40$ cm, không phải 20 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai: bước sóng 80 cm, không phải 40 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: tốc độ $v=\\lambda f=0{,}8\\cdot90=72$ m/s. Khi cố định cả hai đầu, $\\ell=n\\dfrac{\\lambda}{2}$ nên $f=n\\dfrac{v}{2\\ell}=20n$ Hz. Tần số 90 Hz không thoả, giá trị thoả kế tiếp là 100 Hz, tức phải tăng ít nhất 10 Hz.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237239,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "18,4",
+   "question": "Thực hiện giao thoa sóng ở trên mặt nước với hai nguồn kết hợp đặt tại A và B. Hai nguồn dao động điều hòa theo phương thẳng đứng, cùng pha và cùng tần số 10 Hz. Biết AB = 20 cm, tốc độ truyền sóng trên mặt nước là 30 cm/s. O là trung điểm của  $AB$ , gọi Ox là đường thẳng hợp với AB một góc 600. M là điểm trên Ox mà phần tử vật chất tại M dao động với biên độ cực đại (M không trùng với O). Khoảng cách lớn nhất từ M đến O là bao nhiêu cm?<br>(Kết quả làm tròn đến 1 chữ số thập phân)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda = \\dfrac{v}{f} = \\dfrac{30}{10} = 3$ cm. Hai nguồn cùng pha nên cực đại thỏa $MA - MB = a = k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Chọn $O$ làm gốc, $A(-10; 0)$, $B(10; 0)$, $M\\left(\\dfrac r2; \\dfrac{r\\sqrt3}{2}\\right)$ với $r = OM$. Khi đó $MA^2 = r^2 + 10r + 100$ và $MB^2 = r^2 - 10r + 100$.</p><p class=\"text-base leading-relaxed my-2\">$MA^2 - MB^2 = 20r$ nên $MA + MB = \\dfrac{20r}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow MA = \\dfrac{10r}{a} + \\dfrac a2$.</p><p class=\"text-base leading-relaxed my-2\">Bình phương và rút gọn: $r^2 = \\dfrac{\\left(100 - \\dfrac{a^2}{4}\\right)a^2}{100 - a^2}$.</p><p class=\"text-base leading-relaxed my-2\">Cần $a \\lt 10$ cm nên $|k| \\le 3$; $k = 0$ bị loại vì $M$ khác $O$. Vì $r$ tăng theo $|a|$ nên $r$ lớn nhất ở $k = 3$, $a = 9$ cm.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $r^2 = \\dfrac{(100 - 20{,}25) \\cdot 81}{100 - 81} \\approx 340$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow OM_{\\max} \\approx 18{,}4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $18{,}4$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237612,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "question": "Cho bộ thí nghiệm tạo sóng dừng trên sợi dây gồm máy phát tần số, nguồn điện và dây nối, bộ tạo rung gắn trên giá đỡ, sợi dây đàn hồi. Cố định sợi dây lên lực kế lò xo để tạo độ căng ổn định cho sợi dây. Cố định vị trí điểm treo sợi dây để chiều dài sợi dây là 1 m. Bật nguồn và bắt đầu thay đổi giá trị tần số sóng của máy phát tần số để quan sát sóng dừng. Khi điều chỉnh tần số sóng là 27 Hz thì thu được sóng trên dây có 2 bụng.<br><g><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218472299-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:285.8px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Muốn tăng số nút trên dây lên gấp đôi thì tăng tần số gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Số nút = số bụng +1",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng trên dây là 27 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Muốn trên dây có sóng dừng gồm 5 nút thì tần số máy phát cần điều chỉnh đến giá trị 67,5 Hz.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây dài $\\ell=1$ m, hai đầu cố định, 2 bụng nên $\\ell=2\\dfrac{\\lambda}{2}$, suy ra $\\lambda=1$ m. Tốc độ $v=\\lambda f=1\\cdot27=27$ m/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai: 3 nút ứng với 2 bụng; gấp đôi số nút là 6 nút (5 bụng) cần $f=\\dfrac{5v}{2\\ell}=67{,}5$ Hz, không phải gấp đôi tần số (54 Hz).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng: hai đầu cố định là nút nên số nút luôn hơn số bụng 1.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng: $v=27$ m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai: 5 nút ứng với 4 bụng, $f=\\dfrac{4v}{2\\ell}=\\dfrac{4\\cdot27}{2}=54$ Hz, không phải 67,5 Hz.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237783,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "question": "Trên mặt nước tại hai điểm A, B cách nhau 10 cm có hai nguồn sóng kết hợp cùng pha, tần số 40 Hz. Hai nguồn tạo ra sóng lan truyền với tốc độ 1,2 m/s. Khi hiện tượng giao thoa diễn ra ổn định thì:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Số cực đại quan sát được trên đoạn AB là 7.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng có giá trị λ = 3 cm.",
+     "answer": true
+    },
+    {
+     "text": "Khi hiệu đường truyền do 2 nguồn sóng gửi tới tại một điểm bằng 4,5 cm thì nó là cực tiểu thứ hai.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách giữa 3 cực đại liên tiếp là 9 cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda = \\dfrac{v}{f} = \\dfrac{120}{40} = 3$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Cực đại trên $AB$: $-\\dfrac{AB}{\\lambda} \\lt k \\lt \\dfrac{AB}{\\lambda}$, tức $-3{,}33 \\lt k \\lt 3{,}33$, có $k = -3; \\dots; 3$ là 7 cực đại.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\lambda = 3$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta d = 4{,}5\\ \\text{cm} = 1{,}5\\lambda = \\left(1 + \\dfrac12\\right)\\lambda$ là cực tiểu; tính từ trung trực, cực tiểu đầu tiên ứng $0{,}5\\lambda$ nên đây là cực tiểu thứ hai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai cực đại liên tiếp trên $AB$ cách nhau $\\dfrac{\\lambda}{2} = 1{,}5$ cm, nên 3 cực đại liên tiếp cách nhau $2 \\cdot 1{,}5 = 3$ cm chứ không phải 9 cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237788,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": "10",
+   "question": "Thực hiện thí nghiệm sóng dừng trên một sợi dây đàn hồi dài 1,5 m, với nguồn tạo dao động cho cần rung với tần số 10 Hz. Hình ảnh các bó sóng xuất hiện trên dây được mô tả như hình vẽ. Tính tốc độ truyền sóng trên dây theo đơn vị m/s?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218478648-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:368.8px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hình cho thấy dây hai đầu cố định có 3 bó sóng; mỗi bó dài nửa bước sóng nên $\\ell = 3\\cdot\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{2\\ell}{3} = \\dfrac{2\\cdot 1{,}5}{3} = 1$ m.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\lambda f = 1\\cdot 10 = 10$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237791,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "26",
+   "question": "Thí nghiệm giao thoa sóng ở mặt nước với hai nguồn kết hợp đặt tại hai điểm $A$ và $B$ dao động cùng pha với tần số 10 Hz. Biết $AB = 20$ cm và tốc độ truyền sóng ở mặt nước là 30 cm/s. Xét đường tròn đường kính $AB$ ở mặt nước, số điểm cực đại giao thoa trên đường tròn này là bao nhiêu?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda = \\dfrac{v}{f} = \\dfrac{30}{10} = 3$ cm. Hai nguồn cùng pha: cực đại thỏa $d_1 - d_2 = k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Số cực đại trên đoạn $AB$: $|k| \\lt \\dfrac{AB}{\\lambda} = \\dfrac{20}{3} = 6{,}67$, tức $k = -6; \\dots; 6$, có 13 đường cực đại.</p><p class=\"text-base leading-relaxed my-2\">Đoạn $AB$ là đường kính của đường tròn nên mỗi đường cực đại cắt $AB$ tại một điểm nằm trong đường tròn, rồi cắt đường tròn tại 2 điểm (một ở mỗi nửa mặt phẳng bờ $AB$).</p><p class=\"text-base leading-relaxed my-2\">Số điểm cực đại trên đường tròn: $13 \\cdot 2 = 26$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $26$ điểm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238738,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 0,
+   "options": [
+    "120 m/s.",
+    "79,8 m/s.",
+    "240 m/s.",
+    "480 m/s."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218509126-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:284.9px;height:auto\" />Một dây đàn dài 40 cm, căng ở hai đầu cố định A, B. Khi dây dao động với tần số 600 Hz ta quan sát được hình dạng của sợi dây như hình bên.<br>Tốc độ truyền sóng trên dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, mỗi bó sóng dài $\\dfrac\\lambda2$; từ số bó và chiều dài tính $\\lambda$, rồi $v=\\lambda f$.</p><p class=\"text-base leading-relaxed my-2\">Hình có 4 bó: $l=4\\cdot\\dfrac\\lambda2=2\\lambda=40$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda=20$ cm $=0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}2\\cdot600=120$ m/s</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 480 m/s lấy $\\lambda=2l=0{,}8$ m (coi dây chỉ có 1 bó); 240 m/s lấy $\\lambda=l=0{,}4$ m (coi dây là một bước sóng); 79,8 m/s không bằng $\\lambda f$ với số bó đọc được.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238964,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "2,5",
+   "question": "Trong thí nghiệm về giao thoa sóng nước, tốc độ truyền sóng là 2 m/s, cần rung có tần số 40 Hz. Khoảng cách giữa 2 điểm cực đại giao thoa liên tiếp trên đoạn thẳng S1S2 là bao nhiêu cm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda = \\dfrac{v}{f} = \\dfrac{200}{40} = 5$ cm (đổi $v = 2\\ \\text{m/s} = 200\\ \\text{cm/s}$).</p><p class=\"text-base leading-relaxed my-2\">Trên đoạn nối hai nguồn, hai cực đại liên tiếp cách nhau $\\dfrac{\\lambda}{2} = \\dfrac{5}{2} = 2{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}5$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1239229,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": 3,
+   "options": [
+    "4,315 (cm).",
+    "4,205 (cm)",
+    "4,435 (cm).",
+    "4,195 (cm)."
+   ],
+   "question": "Xét hiện tượng giao thoa sóng với hai nguồn phát sóng nước cùng pha $S_1$, S2 với S1S2 = 4,2cm, bước sóng  = 1cm. Điểm di động C trên mặt nước sao cho CS1 luôn vuông góc với CS2. Khoảng cách lớn nhất từ S1 đến C khi C nằm trên một vân giao thoa cực đại là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, cực đại khi $|CS_1-CS_2|=k\\lambda$. $CS_1\\perp CS_2$ nên $x^2+y^2=d^2=4{,}2^2$ ($x=CS_1$, $y=CS_2$).</p><p class=\"text-base leading-relaxed my-2\">Đặt $\\delta=x-y\\ge0$, $\\delta=k$ cm, $k\\lt4{,}2$, nên $k\\le4$. Giải: $x=\\dfrac{\\delta+\\sqrt{2d^2-\\delta^2}}{2}$, tăng theo $\\delta$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x_{max}$ ứng với $\\delta=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$x=\\dfrac{4+\\sqrt{2\\cdot4{,}2^2-16}}{2}=\\dfrac{4+\\sqrt{19{,}28}}{2}\\approx4{,}195$ cm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 4,205, 4,315 và 4,435 cm không khớp kết quả $\\approx4{,}195$ cm; các giá trị $\\delta=0,1,2,3$ cho $x\\approx2{,}97;\\,3{,}43;\\,3{,}80;\\,4{,}06$ cm, đều nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1239247,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "question": "Trên mặt nước có hai nguồn sóng A, B cách nhau 9,5 cm dao động cùng biên độ, cùng pha theo phương vuông góc với mặt nước, cùng tần số f = 50 Hz. Biết tốc độ truyền sóng trên mặt nước là 1 m/s. Gọi I là trung điểm của AB.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trên đường thẳng vuông góc với AB tại A có 8 điểm dao động cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Phần tử nước tại trung điểm của AB dao động với biên độ cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Trên đoạn nối 2 nguồn có 12 điểm đứng yên.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách giữa 4 điểm liên tiếp có Amax  trên AB là 6cm",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng $\\lambda=\\dfrac{v}{f}=\\dfrac{100}{50}=2$ cm; $AB=9{,}5$ cm. Hai nguồn cùng pha: cực đại khi $d_2-d_1=k\\lambda$, cực tiểu khi $d_2-d_1=\\left(k+\\dfrac12\\right)\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điểm $M$ trên đường thẳng vuông góc với $AB$ tại $A$ có $0\\lt d_2-d_1\\lt AB=9{,}5$ cm nên $k\\lambda\\lt9{,}5$, cho $k=1;2;3;4$. Mỗi giá trị cho một điểm ở mỗi phía của $AB$, tổng cộng $4\\cdot2=8$ điểm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại trung điểm $I$ hiệu đường đi bằng 0 nên $I$ là cực đại.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Cực tiểu trên $AB$ thoả $\\left|k+\\dfrac12\\right|\\lt\\dfrac{AB}{\\lambda}=4{,}75$, cho $k+\\dfrac12=\\pm0{,}5;\\pm1{,}5;\\pm2{,}5;\\pm3{,}5;\\pm4{,}5$, tức có 10 điểm đứng yên chứ không phải 12.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai cực đại liên tiếp trên $AB$ cách nhau $\\dfrac{\\lambda}{2}=1$ cm nên 4 cực đại liên tiếp cách nhau $3\\cdot1=3$ cm chứ không phải 6 cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1239249,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "0,6",
+   "question": "Thực hiện giao thoa sóng trên mặt một chất lỏng với 2 nguồn kết hợp A, B giống hệt nhau và cách nhau 10 cm. Biết tần số của sóng là 40 Hz. Người ta thấy điểm M cách A 8 cm và cách B 3,5 cm dao động với biên độ cực đại và trong khoảng giữa M và đường trung trực của AB có 3 vân cực tiểu. Tốc độ truyền sóng trên mặt chất lỏng là bao nhiêu m/s?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cực đại giao thoa (hai nguồn giống nhau): $d_1 - d_2 = k\\lambda$; trung trực ứng $k = 0$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu đường đi của $M$: $|MA - MB| = 8 - 3{,}5 = 4{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Giữa $M$ và trung trực có 3 cực tiểu (ứng $0{,}5\\lambda; 1{,}5\\lambda; 2{,}5\\lambda$) nên $M$ ở cực đại $k = 3$, và $3\\lambda = 4{,}5$ cm, suy ra $\\lambda = 1{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ truyền sóng: $v = \\lambda f = 1{,}5 \\cdot 40 = 60\\ \\text{cm/s} = 0{,}6\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1345584,
+  "chu_de": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính bước sóng, tốc độ truyền sóng từ sóng dừng",
+   "answer": 0,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224842750-hinh-6.png\" alt=\"Hình 6\" class=\"eq\" style=\"width:45.4px;height:15px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224842919-hinh-7.png\" alt=\"Hình 7\" class=\"eq\" style=\"width:46.5px;height:15.1px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224843082-hinh-8.png\" alt=\"Hình 8\" class=\"eq\" style=\"width:44px;height:14.9px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224843267-hinh-9.png\" alt=\"Hình 9\" class=\"eq\" style=\"width:42.6px;height:14.6px\" />"
+   ],
+   "question": "Trên một sợi dây đàn hồi dài 1m, hai đầu cố định, đang có sóng dừng với 5 nút sóng (kể cả hai đầu dây). Bước sóng của sóng truyền trên dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định: hai đầu là nút, $\\ell = k\\dfrac{\\lambda}{2}$ với $k$ là số bó sóng. Số nút kể cả hai đầu bằng $k+1$.</p><p class=\"text-base leading-relaxed my-2\">5 nút kể cả hai đầu nên $k = 4$ bó: $\\ell = 4\\cdot\\dfrac{\\lambda}{2} = 2\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{\\ell}{2} = \\dfrac{1}{2} = 0{,}5$ m</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 2,0 m ứng với $\\lambda = 2\\ell$, tức dây chỉ có 1 bó sóng (2 nút).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 1,0 m ứng với $\\lambda = \\ell$, tức dây có 2 bó (3 nút).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 1,5 m không ra từ $\\ell = k\\dfrac{\\lambda}{2}$ với $\\ell = 1$ m: khi đó $k = \\dfrac{2\\cdot1}{1{,}5}$ không nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn A (0,5 m).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475260,
+  "chu_de": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Xác định số điểm cực đại, cực tiểu trên đoạn thẳng",
+   "answer": "26",
+   "question": "Thí nghiệm giao thoa sóng ở mặt nước với hai nguồn kết hợp đặt tại hai điểm  $A$  và  $B$  dao động cùng pha với tần số 10 Hz. Biết  $AB=20$ cm và tốc độ truyền sóng ở mặt nước là 30 cm/s. Xét đường tròn đường kính  $AB$  ở mặt nước, số điểm cực đại giao thoa trên đường tròn này là bao nhiêu?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng $\\lambda=\\dfrac vf=\\dfrac{30}{10}=3\\ \\text{cm}$. Hai nguồn cùng pha nên cực đại thoả $d_2-d_1=k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Trên đoạn $AB$: $-\\dfrac{AB}{\\lambda}\\lt k\\lt\\dfrac{AB}{\\lambda}$ hay $-6{,}67\\lt k\\lt6{,}67$ nên $k=-6,\\dots,6$, có $13$ cực đại.</p><p class=\"text-base leading-relaxed my-2\">Mọi điểm trong số đó nằm trong đường kính $AB$ nên mỗi đường cực đại cắt đường tròn tại $2$ điểm.</p><p class=\"text-base leading-relaxed my-2\">Số điểm cực đại trên đường tròn: $13\\cdot2=26$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $26$.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

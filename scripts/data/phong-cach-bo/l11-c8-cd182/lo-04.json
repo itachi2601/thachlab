@@ -1,0 +1,84 @@
+[
+ {
+  "id": 1552763,
+  "chu_de": "Chuyển động của điện tích trong điện trường đều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Chuyển động của điện tích trong điện trường đều",
+   "question": "Trong thí nghiệm ống lệch tia điện tử, tia electron bay ngang qua giữa hai bản, có thể thay đổi hiệu điện thế $U$ giữa hai bản. Xét các phát biểu sau.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi $U$ tăng gấp đôi, độ lệch của tia tăng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Khi đảo cực hai bản, tia vẫn cong về phía cũ.",
+     "answer": false
+    },
+    {
+     "text": "Khi tăng tốc độ ban đầu $v_0$ của electron, độ lệch của tia tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Khi $U = 0$, tia electron đi thẳng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Độ lệch $y = \\dfrac{|q|U}{2mdv_0^2}x^2$ tỉ lệ thuận với $U$, tỉ lệ nghịch với $v_0^2$; đảo cực làm đổi chiều $\\vec E$ nên tia cong sang phía kia.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Độ lệch tỉ lệ thuận với $U$ theo phương trình quỹ đạo, khớp với quan sát thí nghiệm.",
+    "1": "Đảo cực làm $\\vec E$ đổi chiều, lực lên electron đổi chiều nên tia cong sang phía kia.",
+    "2": "$v_0^2$ nằm ở mẫu số phương trình quỹ đạo, nên bay nhanh hơn thì độ lệch giảm.",
+    "3": "$U = 0$ thì không có điện trường, không có lực điện nên tia không lệch."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552764,
+  "chu_de": "Chuyển động của điện tích trong điện trường đều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Chuyển động của điện tích trong điện trường đều",
+   "question": "Điện tích $q$, khối lượng $m$ bay vào điện trường đều $E$ với $\\vec v_0$ vuông góc đường sức, bỏ qua trọng lực. Chọn gốc O tại điểm vào trường, $Ox$ theo $\\vec v_0$, $Oy$ cùng chiều lực điện. Xét các phát biểu sau.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Theo trục $Oy$: $y = \\tfrac12 at^2$ với $a = \\dfrac{|q|E}{m}$.",
+     "answer": true
+    },
+    {
+     "text": "Theo trục $Ox$: $x = v_0 t$.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn lực điện $F = |q|E$ thay đổi theo vị trí của hạt giữa hai bản.",
+     "answer": false
+    },
+    {
+     "text": "Thay $t = x/v_0$ vào biểu thức của $y$ thì $y$ tỉ lệ bậc nhất với $x$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Ngang thẳng đều, dọc nhanh dần đều với $a = |q|E/m$; thay $t = x/v_0$ được $y \\propto x^2$ (parabol); trong trường đều lực không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Theo $Oy$ lực $|q|E$ không đổi gây gia tốc không đổi $a = |q|E/m$, giống ném ngang thay $g$ bằng $a$.",
+    "1": "Theo $Ox$ không có lực, hạt chuyển động thẳng đều nên đúng là $x = v_0 t$.",
+    "2": "Trong trường đều $E$ như nhau mọi điểm, nên $F = |q|E$ không đổi theo vị trí.",
+    "3": "Thay $t = x/v_0$ được $t^2 = x^2/v_0^2$, nên $y$ tỉ lệ với $x^2$ và quỹ đạo là parabol."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

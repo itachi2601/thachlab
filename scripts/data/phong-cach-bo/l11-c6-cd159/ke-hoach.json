@@ -1,0 +1,608 @@
+{
+ "chac": [
+  {
+   "id": 103,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải đặt \"— Đúng/Sai\" ở cuối mỗi ý; đưa về dạng \"a) Đúng.\" mở đầu và nêu giá trị đúng thay thế cho ý sai (QUY-TAC-LOI-GIAI mục 7).",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm dao động điều hoà có quỹ đạo là một đoạn thẳng dài 20 cm. Trong 2 phút vật thực hiện 120 dao động toàn phần.</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Biên độ dao động là 10 cm.",
+      "answer": true
+     },
+     {
+      "text": "Tần số dao động là 0,5 Hz.",
+      "answer": false
+     },
+     {
+      "text": "Khi vật cách vị trí cân bằng 6 cm thì tốc độ của vật bằng $16\\pi$ cm/s.",
+      "answer": true
+     },
+     {
+      "text": "Nếu tại thời điểm ban đầu $t = 0$ vật đi qua vị trí có li độ 5 cm theo chiều hướng về vị trí cân bằng thì đến thời điểm $t = 2{,}25$ s vật có vận tốc $10\\pi$ cm/s.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Quỹ đạo dài $2A = 20$ cm nên $A = 10$ cm — <strong class=\"font-bold\">Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">b) $T = \\dfrac{120}{120} = 1$ s nên $f = 1$ Hz, không phải 0,5 Hz — <strong class=\"font-bold\">Sai</strong>.</p><p class=\"text-base leading-relaxed my-2\">c) $\\omega = 2\\pi$ rad/s; $v = \\omega\\sqrt{A^2 - x^2} = 2\\pi\\sqrt{10^2-6^2} = 2\\pi\\cdot 8 = 16\\pi$ cm/s — <strong class=\"font-bold\">Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">d) $x_0 = 5$ cm $= \\dfrac{A}{2}$ và đang đi về vị trí cân bằng (chiều âm) nên $\\varphi = \\dfrac{\\pi}{3}$, tức $x = 10\\cos\\left(2\\pi t + \\dfrac{\\pi}{3}\\right)$ cm. Tại $t = 2{,}25$ s: $v = -20\\pi\\sin\\left(4{,}5\\pi + \\dfrac{\\pi}{3}\\right) = -20\\pi\\sin\\dfrac{5\\pi}{6} = -10\\pi$ cm/s. Vận tốc là $-10\\pi$ cm/s (tốc độ mới là $10\\pi$ cm/s) — <strong class=\"font-bold\">Sai</strong>.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm dao động điều hoà có quỹ đạo là một đoạn thẳng dài 20 cm. Trong 2 phút vật thực hiện 120 dao động toàn phần.</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Biên độ dao động là 10 cm.",
+      "answer": true
+     },
+     {
+      "text": "Tần số dao động là 0,5 Hz.",
+      "answer": false
+     },
+     {
+      "text": "Khi vật cách vị trí cân bằng 6 cm thì tốc độ của vật bằng $16\\pi$ cm/s.",
+      "answer": true
+     },
+     {
+      "text": "Nếu tại thời điểm ban đầu $t = 0$ vật đi qua vị trí có li độ 5 cm theo chiều hướng về vị trí cân bằng thì đến thời điểm $t = 2{,}25$ s vật có vận tốc $10\\pi$ cm/s.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chiều dài quỹ đạo $L=2A=20$ cm nên $A=10$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $T=\\dfrac{\\Delta t}{N}=\\dfrac{120}{120}=1$ s nên $f=1$ Hz, chứ không phải 0,5 Hz.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\omega=2\\pi f=2\\pi$ rad/s; $|v|=\\omega\\sqrt{A^2-x^2}=2\\pi\\sqrt{10^2-6^2}=16\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $t=0$, $x_0=5$ cm $=\\dfrac{A}{2}$ và vật đi về vị trí cân bằng (chiều âm) nên $\\varphi=\\dfrac{\\pi}{3}$: $x=10\\cos\\left(2\\pi t+\\dfrac{\\pi}{3}\\right)$ cm. Tại $t=2{,}25$ s: $v=-20\\pi\\sin\\left(4{,}5\\pi+\\dfrac{\\pi}{3}\\right)=-10\\pi$ cm/s, chứ không phải $10\\pi$ cm/s.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 3702,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Câu dẫn thừa \"Xét các phát biểu sau:\"; số thập phân trong ý d viết \"4,65\" trong $…$ (KaTeX tách khoảng) → \"4{,}65\". Đã kiểm T = 6 s, A = 3√2 cm, a ≈ −4,65 cm/s².",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "<p>Một vật nhỏ dao động điều hòa với phương trình $x=A\\cos\\left(\\omega t+\\varphi\\right)$. Trong khoảng thời gian 1,75 s vật chuyển động từ vị trí có li độ $-\\dfrac{A\\sqrt3}{2}$ theo chiều dương đến vị trí có li độ $\\dfrac{A\\sqrt2}{2}$. Khi vật qua vị trí có li độ 3 cm thì vật có vận tốc $v=\\pi\\ \\mathrm{cm/s}$. Xét các phát biểu sau:</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Chu kì dao động của vật nhỏ là $6\\ \\mathrm{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Biên độ dao động của vật nhỏ là $3\\ \\mathrm{cm}$.",
+      "answer": false
+     },
+     {
+      "text": "Vật nhỏ dao động trên đoạn thẳng dài $6\\ \\mathrm{cm}$.",
+      "answer": false
+     },
+     {
+      "text": "Gia tốc của vật tại vị trí có li độ dương lớn nhất có giá trị xấp xỉ bằng $-4,65\\ \\mathrm{cm/s^2}$.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $x=-\\dfrac{A\\sqrt{3}}{2}$ theo chiều dương về vị trí cân bằng mất $\\dfrac{T}{6}$, từ vị trí cân bằng đến $x=\\dfrac{A\\sqrt{2}}{2}$ mất $\\dfrac{T}{8}$. Tổng $\\dfrac{7T}{24}=1{,}75$ s nên $T=6$ s.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $\\omega=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}$ rad/s và $A=\\sqrt{x^2+\\left(\\dfrac{v}{\\omega}\\right)^2}=\\sqrt{9+9}=3\\sqrt{2}$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biên độ là $3\\sqrt{2}\\approx 4{,}24$ cm, chứ không phải 3 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chiều dài quỹ đạo $2A=6\\sqrt{2}\\approx 8{,}49$ cm, chứ không phải 6 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại vị trí li độ dương lớn nhất $x=A$: $a=-\\omega^2A=-\\left(\\dfrac{\\pi}{3}\\right)^2\\cdot 3\\sqrt{2}\\approx -4{,}65\\ \\mathrm{cm/s^2}$.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "<p>Một vật nhỏ dao động điều hòa với phương trình $x=A\\cos\\left(\\omega t+\\varphi\\right)$. Trong khoảng thời gian 1,75 s vật chuyển động từ vị trí có li độ $-\\dfrac{A\\sqrt3}{2}$ theo chiều dương đến vị trí có li độ $\\dfrac{A\\sqrt2}{2}$. Khi vật qua vị trí có li độ 3 cm thì vật có vận tốc $v=\\pi\\ \\mathrm{cm/s}$.</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Chu kì dao động của vật nhỏ là $6\\ \\mathrm{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Biên độ dao động của vật nhỏ là $3\\ \\mathrm{cm}$.",
+      "answer": false
+     },
+     {
+      "text": "Vật nhỏ dao động trên đoạn thẳng dài $6\\ \\mathrm{cm}$.",
+      "answer": false
+     },
+     {
+      "text": "Gia tốc của vật tại vị trí có li độ dương lớn nhất có giá trị xấp xỉ bằng $-4{,}65\\ \\mathrm{cm/s^2}$.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $x=-\\dfrac{A\\sqrt{3}}{2}$ theo chiều dương về vị trí cân bằng mất $\\dfrac{T}{6}$, từ vị trí cân bằng đến $x=\\dfrac{A\\sqrt{2}}{2}$ mất $\\dfrac{T}{8}$. Tổng $\\dfrac{7T}{24}=1{,}75$ s nên $T=6$ s.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $\\omega=\\dfrac{2\\pi}{6}=\\dfrac{\\pi}{3}$ rad/s và $A=\\sqrt{x^2+\\left(\\dfrac{v}{\\omega}\\right)^2}=\\sqrt{9+9}=3\\sqrt{2}$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biên độ là $3\\sqrt{2}\\approx 4{,}24$ cm, chứ không phải 3 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chiều dài quỹ đạo $2A=6\\sqrt{2}\\approx 8{,}49$ cm, chứ không phải 6 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại vị trí li độ dương lớn nhất $x=A$: $a=-\\omega^2A=-\\left(\\dfrac{\\pi}{3}\\right)^2\\cdot 3\\sqrt{2}\\approx -4{,}65\\ \\mathrm{cm/s^2}$.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 3709,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Số thập phân \"$x = 2,5$\" trong công thức viết dấu phẩy trần → \"2{,}5\"; đã kiểm v_max = 10 cm/s.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "10",
+    "question": "<p>Một vật dao động điều hòa với biên độ $A = 5$ cm, khi vật có li độ $x = 2,5$ cm thì tốc độ của vật là $5\\sqrt{3}$ cm/s. Vận tốc cực đại của dao động là bao nhiêu cm/s?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập: $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{v_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{2{,}5}{5}\\right)^2+\\dfrac{75}{v_{max}^2}=1$ nên $v_{max}^2=\\dfrac{75}{0{,}75}=100$.</p><p class=\"text-base leading-relaxed my-2\">$v_{max}=10$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 cm/s.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "10",
+    "question": "<p>Một vật dao động điều hòa với biên độ $A = 5$ cm, khi vật có li độ $x = 2{,}5$ cm thì tốc độ của vật là $5\\sqrt{3}$ cm/s. Vận tốc cực đại của dao động là bao nhiêu cm/s?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập: $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{v_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{2{,}5}{5}\\right)^2+\\dfrac{75}{v_{max}^2}=1$ nên $v_{max}^2=\\dfrac{75}{0{,}75}=100$.</p><p class=\"text-base leading-relaxed my-2\">$v_{max}=10$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 cm/s.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 3719,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu làm tròn đặt sau dấu hỏi, ghi \"hai chữ số thập phân\"; đổi theo lời đề Bộ \"làm tròn kết quả đến chữ số hàng phần trăm\". Đã kiểm f = 5/π ≈ 1,59 Hz.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "1,59",
+    "question": "<p>Một vật dao động điều hòa, khi vật có li độ $x_{1} = 3$ cm thì vận tốc của vật là $v_{1} = 40$ cm/s, khi vật qua vị trí cân bằng thì vận tốc của vật là $v_{2} = 50$ cm/s. Tần số của dao động điều hòa là bao nhiêu Hz? (kết quả làm tròn đến hai chữ số thập phân).</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng $v_{max}=50$ cm/s. Hệ thức độc lập: $\\left(\\dfrac{x_1}{A}\\right)^2+\\left(\\dfrac{v_1}{v_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{3}{A}\\right)^2+\\left(\\dfrac{40}{50}\\right)^2=1$ nên $\\dfrac{9}{A^2}=0{,}36$, suy ra $A=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Từ $v_{max}=A\\cdot 2\\pi f$ suy ra $f=\\dfrac{v_{max}}{2\\pi A}=\\dfrac{50}{2\\pi\\cdot 5}=\\dfrac{5}{\\pi}\\approx 1{,}59$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,59 Hz.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "1,59",
+    "question": "<p>Một vật dao động điều hòa, khi vật có li độ $x_{1} = 3$ cm thì vận tốc của vật là $v_{1} = 40$ cm/s, khi vật qua vị trí cân bằng thì vận tốc của vật là $v_{2} = 50$ cm/s. Tần số của dao động điều hòa là bao nhiêu Hz (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng $v_{max}=50$ cm/s. Hệ thức độc lập: $\\left(\\dfrac{x_1}{A}\\right)^2+\\left(\\dfrac{v_1}{v_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{3}{A}\\right)^2+\\left(\\dfrac{40}{50}\\right)^2=1$ nên $\\dfrac{9}{A^2}=0{,}36$, suy ra $A=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Từ $v_{max}=A\\cdot 2\\pi f$ suy ra $f=\\dfrac{v_{max}}{2\\pi A}=\\dfrac{50}{2\\pi\\cdot 5}=\\dfrac{5}{\\pi}\\approx 1{,}59$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,59 Hz.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5901,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "distractorNotes sai: A (1/2) ghi \"đảo tỉ số\" trùng với D, thực ra 1/2 là tỉ số |a|/a_max; C ghi lỗi không ra được 2. Sửa ghi chú, đáp án 3 giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 1,
+    "options": [
+     "$\\frac{1}{2}.$",
+     "3.",
+     "2.",
+     "$\\frac{1}{3}.$"
+    ],
+    "question": "<p>Vật nhỏ của một con lắc lò xo dao động điều hòa theo phương ngang, mốc thế năng tại vị trí cân bằng. Khi gia tốc của vật có độ lớn bằng một nửa độ lớn gia tốc cực đại thì tỉ số giữa động năng và thế năng của vật là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ nên $\\dfrac{|a|}{a_{max}}=\\dfrac{|x|}{A}$; sau đó dùng $W_t=\\dfrac{x^2}{A^2}W$.</p><p class=\"text-base leading-relaxed my-2\">$|a|=\\dfrac{a_{max}}{2}$ nên $|x|=\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_t=\\dfrac{W}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_d=W-W_t=\\dfrac{3W}{4}$ nên $\\dfrac{W_d}{W_t}=3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($\\dfrac{1}{3}$) là tỉ số $\\dfrac{W_t}{W_d}$, đảo ngược; A ($\\dfrac{1}{2}$) là tỉ số $\\dfrac{|a|}{a_{max}}$ chưa dùng đến năng lượng; C (2) ứng với $W_d=2W_t$, tức $|x|=\\dfrac{A}{\\sqrt3}$, không phải $\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Đảo tỉ số: lấy $\\frac{W_t}{W_d}$ thay vì $\\frac{W_d}{W_t}$.",
+     "C": "Nhầm $|a|=\\frac{a_{max}}{2}$ thành $W_t=\\frac{W}{3}$, rồi suy ra tỉ số động năng trên thế năng sai.",
+     "D": "Đảo tỉ số động năng với thế năng, lấy $\\frac{W_t}{W_d}$ thay vì $\\frac{W_d}{W_t}$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 1,
+    "options": [
+     "$\\frac{1}{2}.$",
+     "3.",
+     "2.",
+     "$\\frac{1}{3}.$"
+    ],
+    "question": "<p>Vật nhỏ của một con lắc lò xo dao động điều hòa theo phương ngang, mốc thế năng tại vị trí cân bằng. Khi gia tốc của vật có độ lớn bằng một nửa độ lớn gia tốc cực đại thì tỉ số giữa động năng và thế năng của vật là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ nên $\\dfrac{|a|}{a_{max}}=\\dfrac{|x|}{A}$; sau đó dùng $W_t=\\dfrac{x^2}{A^2}W$.</p><p class=\"text-base leading-relaxed my-2\">$|a|=\\dfrac{a_{max}}{2}$ nên $|x|=\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_t=\\dfrac{W}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_d=W-W_t=\\dfrac{3W}{4}$ nên $\\dfrac{W_d}{W_t}=3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($\\dfrac{1}{3}$) là tỉ số $\\dfrac{W_t}{W_d}$, đảo ngược; A ($\\dfrac{1}{2}$) là tỉ số $\\dfrac{|a|}{a_{max}}$ chưa dùng đến năng lượng; C (2) ứng với $W_d=2W_t$, tức $|x|=\\dfrac{A}{\\sqrt3}$, không phải $\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Dừng ở tỉ số $\\dfrac{|a|}{a_{max}}=\\dfrac{1}{2}$, chưa chuyển sang tỉ số năng lượng.",
+     "C": "Lấy $\\dfrac{W_d}{W_t}=\\dfrac{A}{|x|}=2$, quên năng lượng tỉ lệ với bình phương li độ.",
+     "D": "Đảo tỉ số: lấy $\\dfrac{W_t}{W_d}$ thay vì $\\dfrac{W_d}{W_t}$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1161894,
+   "tieu_chi": [
+    "B7",
+    "B11"
+   ],
+   "ly_do": "Câu phủ định chưa in đậm chữ \"sai\"; A, ω, x viết chữ trơn ngoài $…$; dấu trừ Unicode \"−\" trong công thức B, D → \"-\". Đã kiểm C (A² = √…) là hệ thức sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$A^2=\\frac{a^2}{\\omega^4}+\\frac{v^2}{\\omega^2}$",
+     "$x=\\pm \\sqrt{A^2−\\frac{v^2}{\\omega^2}}$",
+     "$A^2=\\sqrt{x^2+\\frac{v^2}{\\omega^2}}$",
+     "$v=\\pm \\omega \\sqrt{A^2−x^2}$"
+    ],
+    "question": "Một vật dao động điều hòa với biên độ A và tần số góc ω. Ở li độ x, vật có vận tốc v và gia tốc a. Hệ thức nào dưới đây là sai?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dao động điều hòa, ta có các hệ thức cơ bản: $x=A\\cos(\\omega t+\\varphi)$, $v=-\\omega A\\sin(\\omega t+\\varphi)$, $a=-\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\sin^2+\\cos^2=1$ suy ra hệ thức độc lập thời gian: $A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Với $x^2=\\dfrac{a^2}{\\omega^4}$ (do $a=-\\omega^2x$), ta có $A^2=\\dfrac{a^2}{\\omega^4}+\\dfrac{v^2}{\\omega^2}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">B. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $x^2=A^2-\\dfrac{v^2}{\\omega^2}$, do đó $x=\\pm\\sqrt{A^2-\\dfrac{v^2}{\\omega^2}}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $A=\\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}$ (căn bậc hai nằm ở vế có $A$, không phải ở vế có $A^2$). Hệ thức $A^2=\\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}$ là sai.</p><p class=\"text-base leading-relaxed my-2\">D. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $v^2=\\omega^2(A^2-x^2)$, do đó $v=\\pm\\omega\\sqrt{A^2-x^2}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">Vậy hệ thức sai là phương án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$A^2=\\frac{a^2}{\\omega^4}+\\frac{v^2}{\\omega^2}$",
+     "$x=\\pm \\sqrt{A^2-\\frac{v^2}{\\omega^2}}$",
+     "$A^2=\\sqrt{x^2+\\frac{v^2}{\\omega^2}}$",
+     "$v=\\pm \\omega \\sqrt{A^2-x^2}$"
+    ],
+    "question": "Một vật dao động điều hoà với biên độ $A$ và tần số góc $\\omega$. Ở li độ $x$, vật có vận tốc $v$ và gia tốc $a$. Hệ thức nào sau đây là <strong>sai</strong>?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dao động điều hòa, ta có các hệ thức cơ bản: $x=A\\cos(\\omega t+\\varphi)$, $v=-\\omega A\\sin(\\omega t+\\varphi)$, $a=-\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\sin^2+\\cos^2=1$ suy ra hệ thức độc lập thời gian: $A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Với $x^2=\\dfrac{a^2}{\\omega^4}$ (do $a=-\\omega^2x$), ta có $A^2=\\dfrac{a^2}{\\omega^4}+\\dfrac{v^2}{\\omega^2}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">B. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $x^2=A^2-\\dfrac{v^2}{\\omega^2}$, do đó $x=\\pm\\sqrt{A^2-\\dfrac{v^2}{\\omega^2}}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $A=\\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}$ (căn bậc hai nằm ở vế có $A$, không phải ở vế có $A^2$). Hệ thức $A^2=\\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}$ là sai.</p><p class=\"text-base leading-relaxed my-2\">D. Từ $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ suy ra $v^2=\\omega^2(A^2-x^2)$, do đó $v=\\pm\\omega\\sqrt{A^2-x^2}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">Vậy hệ thức sai là phương án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1162750,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề có dữ kiện thừa \"Lấy π² = 10\", ghi sai đơn vị vận tốc \"cm\" (phải cm/s), kí tự toán Unicode 𝑥, 𝑐𝑚; viết lại gọn, đáp số 1,3 giữ nguyên (T = 2π/5 ≈ 1,26 s).",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "1,3",
+    "question": "Li độ và vận tốc của một chất điểm dao động điều hòa liên hệ với nhau theo hệ thức  $\\frac{x^2}{4}+\\frac{v^2}{100}=1$  trong đó 𝑥 là li độ của chất điểm tính bằng 𝑐𝑚, 𝑣 là vận tốc của chất điểm tính bằng 𝑐𝑚 . Lấy 𝜋2 = 10. Xác định chu kì dao động của chất điểm này. Kết quả tính bằng 𝑠 và làm tròn đến một chữ số thập phân.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập: $\\dfrac{x^2}{A^2} + \\dfrac{v^2}{\\omega^2A^2} = 1$. Đối chiếu với $\\dfrac{x^2}{4} + \\dfrac{v^2}{100} = 1$.</p><p class=\"text-base leading-relaxed my-2\">$A^2 = 4$ nên $A = 2$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\omega^2A^2 = 100$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega^2 = \\dfrac{100}{4} = 25$ nên $\\omega = 5$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{5} \\approx 1{,}257\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}3$ s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "1,3",
+    "question": "Li độ $x$ (cm) và vận tốc $v$ (cm/s) của một chất điểm dao động điều hoà liên hệ với nhau theo hệ thức $\\dfrac{x^2}{4}+\\dfrac{v^2}{100}=1$. Chu kì dao động của chất điểm là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập: $\\dfrac{x^2}{A^2} + \\dfrac{v^2}{\\omega^2A^2} = 1$. Đối chiếu với $\\dfrac{x^2}{4} + \\dfrac{v^2}{100} = 1$.</p><p class=\"text-base leading-relaxed my-2\">$A^2 = 4$ nên $A = 2$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\omega^2A^2 = 100$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega^2 = \\dfrac{100}{4} = 25$ nên $\\omega = 5$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{5} \\approx 1{,}257\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}3$ s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1342895,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề viết \"t2\", đơn vị \"cm/s\" dính trong $…$ và hai cặp số nối bằng dấu chấm phẩy trong một công thức; tách dữ kiện từng thời điểm; lời giải \"6,25\" → \"6{,}25\". Đã kiểm A = 16 cm.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "16",
+    "question": "Một vật dao động điều hòa có vận tốc và li độ tại thời điểm $t_1$ và t2 tương ứng là  $v_1 = 20 cm/s; x_1 = 8\\sqrt3 cm$  và  $v_2 = 20\\sqrt2 cm/s; x_2 = 8\\sqrt2 cm.$  Biên độ dao động của vật bằng bao nhiêu cm?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hai thời điểm, hệ thức độc lập thời gian: $A^2=x_1^2+\\dfrac{v_1^2}{\\omega^2}=x_2^2+\\dfrac{v_2^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 192+\\dfrac{400}{\\omega^2}=128+\\dfrac{800}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{400}{\\omega^2}=64$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega^2=6,25$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A^2=192+64=256$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=16\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$ cm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "16",
+    "question": "Một vật dao động điều hoà. Tại thời điểm $t_1$ vật có li độ $x_1=8\\sqrt{3}$ cm và vận tốc $v_1=20$ cm/s; tại thời điểm $t_2$ vật có li độ $x_2=8\\sqrt{2}$ cm và vận tốc $v_2=20\\sqrt{2}$ cm/s. Biên độ dao động của vật bằng bao nhiêu cm?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hai thời điểm, hệ thức độc lập thời gian: $A^2=x_1^2+\\dfrac{v_1^2}{\\omega^2}=x_2^2+\\dfrac{v_2^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 192+\\dfrac{400}{\\omega^2}=128+\\dfrac{800}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{400}{\\omega^2}=64$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega^2=6{,}25$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A^2=192+64=256$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=16\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$ cm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1540604,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "A, vmax viết chữ trơn ngoài $…$, \"nửa tốc độ\" → \"một nửa tốc độ\"; phương án A thừa dấu chấm trong công thức. Đã kiểm |x| = A√3/2.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$\\left|x\\right|=A/4.$",
+     "$\\left|x\\right|=A/2$",
+     "$\\left|x\\right|=A\\sqrt3/2$",
+     "$\\left|x\\right|=A/\\sqrt2$"
+    ],
+    "question": "Một chất điểm dao động điều hòa với biên độ A và vận tốc cực đại là vmax. Khi tốc độ của vật bằng nửa tốc độ cực đại thì li độ thỏa mãn",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $v^2=\\omega^2(A^2-x^2)$ và $v_{max}=\\omega A$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{v^2}{v_{max}^2}=1-\\dfrac{x^2}{A^2}$ với $v=\\dfrac{v_{max}}{2}$ cho $\\dfrac{x^2}{A^2}=\\dfrac{3}{4}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |x|=\\dfrac{A\\sqrt3}{2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $A/2$ ứng với $v=\\dfrac{\\sqrt3}{2}v_{max}$, tức nhầm vai trò li độ và vận tốc; $A/\\sqrt2$ ứng với $v=v_{max}/\\sqrt2$; $A/4$ cho $v=\\dfrac{\\sqrt{15}}{4}v_{max}$, đều khác $v_{max}/2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$\\left|x\\right|=A/4$",
+     "$\\left|x\\right|=A/2$",
+     "$\\left|x\\right|=A\\sqrt3/2$",
+     "$\\left|x\\right|=A/\\sqrt2$"
+    ],
+    "question": "Một chất điểm dao động điều hoà với biên độ $A$ và tốc độ cực đại $v_{max}$. Khi tốc độ của vật bằng một nửa tốc độ cực đại thì li độ $x$ của vật thoả mãn",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $v^2=\\omega^2(A^2-x^2)$ và $v_{max}=\\omega A$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{v^2}{v_{max}^2}=1-\\dfrac{x^2}{A^2}$ với $v=\\dfrac{v_{max}}{2}$ cho $\\dfrac{x^2}{A^2}=\\dfrac{3}{4}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |x|=\\dfrac{A\\sqrt3}{2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $A/2$ ứng với $v=\\dfrac{\\sqrt3}{2}v_{max}$, tức nhầm vai trò li độ và vận tốc; $A/\\sqrt2$ ứng với $v=v_{max}/\\sqrt2$; $A/4$ cho $v=\\dfrac{\\sqrt{15}}{4}v_{max}$, đều khác $v_{max}/2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542665,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Câu dẫn kết thúc bằng dấu hai chấm; lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn B.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 1,
+    "options": [
+     "$a=\\omega^{2}x$",
+     "$a=-\\omega^{2}x$",
+     "$a=-\\omega x$",
+     "$a=-\\dfrac{x}{\\omega^{2}}$"
+    ],
+    "question": "Hệ thức giữa gia tốc và li độ của dao động điều hoà là:",
+    "difficulty": "de",
+    "explanation": "Hai đại lượng ngược pha nên $a=-\\omega^{2}x$.",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 1,
+    "options": [
+     "$a=\\omega^{2}x$",
+     "$a=-\\omega^{2}x$",
+     "$a=-\\omega x$",
+     "$a=-\\dfrac{x}{\\omega^{2}}$"
+    ],
+    "question": "Hệ thức giữa gia tốc $a$ và li độ $x$ của vật dao động điều hoà là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc luôn hướng về vị trí cân bằng và có độ lớn tỉ lệ với li độ, nên gia tốc ngược pha với li độ: $a=-\\omega^2x$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A thiếu dấu trừ (gia tốc cùng chiều li độ); C thiếu bình phương của $\\omega$; D đặt $\\omega^2$ ở mẫu, sai đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542667,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Câu dẫn kết thúc bằng dấu hai chấm; lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn D.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 3,
+    "options": [
+     "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}+x^{2}}}$",
+     "$\\omega=|v|\\sqrt{A^{2}-x^{2}}$",
+     "$\\omega=\\dfrac{\\sqrt{A^{2}-x^{2}}}{|v|}$",
+     "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}-x^{2}}}$"
+    ],
+    "question": "Từ hệ thức $A^{2}=x^{2}+\\dfrac{v^{2}}{\\omega^{2}}$, tần số góc được tính bằng:",
+    "difficulty": "trung-binh",
+    "explanation": "$\\frac{v^{2}}{\\omega^{2}}=A^{2}-x^{2}$ suy ra $\\omega=\\frac{|v|}{\\sqrt{A^{2}-x^{2}}}$.",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 3,
+    "options": [
+     "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}+x^{2}}}$",
+     "$\\omega=|v|\\sqrt{A^{2}-x^{2}}$",
+     "$\\omega=\\dfrac{\\sqrt{A^{2}-x^{2}}}{|v|}$",
+     "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}-x^{2}}}$"
+    ],
+    "question": "Từ hệ thức $A^{2}=x^{2}+\\dfrac{v^{2}}{\\omega^{2}}$, tần số góc được tính bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển vế: $\\dfrac{v^2}{\\omega^2}=A^2-x^2$, suy ra $\\omega=\\dfrac{|v|}{\\sqrt{A^2-x^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A đổi dấu thành $A^2+x^2$; B nhân thay vì chia; C đảo tử và mẫu, đó là $\\dfrac{1}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542672,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B12"
+   ],
+   "ly_do": "Đề thiếu chủ ngữ (\"Chu kì dao động là…\"), đơn vị đặt trong ngoặc \"(s)\"; lời giải dẫn \"bảng quy đổi\" không nêu lí do. Đáp số 3 s giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "3",
+    "question": "Chu kì dao động là $T=24$ s. Thời gian ngắn nhất (s) để vật đi từ vị trí cân bằng đến vị trí $x=\\frac{A\\sqrt{2}}{2}$ là bao nhiêu?",
+    "difficulty": "trung-binh",
+    "explanation": "Theo bảng quy đổi, thời gian từ $x=0$ đến $\\frac{A\\sqrt2}{2}$ là $\\frac{T}{8}=3$ s.",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": "3",
+    "question": "Một vật dao động điều hoà với chu kì $T=24$ s. Thời gian ngắn nhất để vật đi từ vị trí cân bằng đến vị trí có li độ $x=\\dfrac{A\\sqrt{2}}{2}$ là bao nhiêu giây?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng mối liên hệ giữa dao động điều hoà và chuyển động tròn đều: đi từ $x=0$ đến $x=\\dfrac{A\\sqrt{2}}{2}$ ứng với góc quay $\\Delta\\varphi=\\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{\\Delta\\varphi}{2\\pi}T=\\dfrac{1}{8}\\cdot 24=3$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3 s.</p>",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550838,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn C.\"; phương án và ghi chú nhiễu đã tốt. Câu giữ lại cho nhóm trùng 3688, 1239243, 1540355, 1542669.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$A^{2}=x^{2}+v^{2}\\omega^{2}$",
+     "$A^{2}=x^{2}+v^{2}/\\omega$",
+     "$A^{2}=x^{2}+v^{2}/\\omega^{2}$",
+     "$A=x+v/\\omega$"
+    ],
+    "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Tại li độ $x$ vật có vận tốc $v$. Hệ thức đúng là",
+    "difficulty": "de",
+    "explanation": "$x$ và $v$ vuông pha nên $(x/A)^{2}+(v/\\omega A)^{2}=1$, tức $A^{2}=x^{2}+v^{2}/\\omega^{2}$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo phép chia thành phép nhân, khiến số hạng vận tốc không còn đơn vị độ dài bình phương.",
+     "B": "Thiếu bình phương của $\\omega$; phải là $v/\\omega$ bình phương mới có đơn vị độ dài bình phương.",
+     "D": "Cộng trực tiếp hai đại lượng vuông pha; hệ thức vuông pha phải cộng các bình phương."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hệ thức độc lập với thời gian",
+    "answer": 2,
+    "options": [
+     "$A^{2}=x^{2}+v^{2}\\omega^{2}$",
+     "$A^{2}=x^{2}+v^{2}/\\omega$",
+     "$A^{2}=x^{2}+v^{2}/\\omega^{2}$",
+     "$A=x+v/\\omega$"
+    ],
+    "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Tại li độ $x$ vật có vận tốc $v$. Hệ thức đúng là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ và vận tốc vuông pha, biên độ lần lượt là $A$ và $\\omega A$, nên $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{\\omega A}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A nhân thay vì chia cho $\\omega^2$; B thiếu bình phương của $\\omega$; D cộng thẳng không bình phương, sai với hai đại lượng vuông pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo phép chia thành phép nhân, khiến số hạng vận tốc không còn đơn vị độ dài bình phương.",
+     "B": "Thiếu bình phương của $\\omega$; phải là $v/\\omega$ bình phương mới có đơn vị độ dài bình phương.",
+     "D": "Cộng trực tiếp hai đại lượng vuông pha; hệ thức vuông pha phải cộng các bình phương."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550845,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp một đoạn chữ trơn, chưa tách từng ý a)–d) \"Đúng./Sai.\" và chưa nêu giá trị đúng thay thế cho ý sai. Câu giữ lại cho nhóm trùng 1542663, 1552469.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Xét các hệ thức không chứa thời gian giữa li độ $x$, vận tốc $v$, gia tốc $a$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Đồ thị biểu diễn $v$ theo $x$ là một elip.",
+      "answer": true
+     },
+     {
+      "text": "Đồ thị biểu diễn $a$ theo $x$ là đoạn thẳng qua gốc toạ độ có hệ số góc dương.",
+      "answer": false
+     },
+     {
+      "text": "Đồ thị biểu diễn $a$ theo $v$ là một elip.",
+      "answer": true
+     },
+     {
+      "text": "Tại li độ $x=A/2$, tốc độ của vật bằng $A\\omega/2$.",
+      "answer": false
+     }
+    ],
+    "explanation": "$x,v$ và $v,a$ vuông pha nên đồ thị là elip; $a=-\\omega^{2}x$ là đoạn thẳng qua gốc dốc xuống. Thế $x=A/2$ vào $(x/A)^{2}+(v/\\omega A)^{2}=1$ được $|v|=A\\omega\\sqrt{3}/2$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "$x$ và $v$ vuông pha nên thoả $(x/A)^{2}+(v/\\omega A)^{2}=1$, đúng phương trình elip.",
+     "1": "Hệ số góc của $a=-\\omega^{2}x$ là $-\\omega^{2}$, âm, nên đoạn thẳng dốc xuống.",
+     "2": "$v$ và $a$ vuông pha nên thoả hệ thức tổng hai bình phương bằng 1, đồ thị là elip.",
+     "3": "Tốc độ không giảm tuyến tính theo li độ; hệ thức vuông pha cho $|v|=A\\omega\\sqrt{3}/2$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Hệ thức độc lập với thời gian",
+    "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Xét các hệ thức không chứa thời gian giữa li độ $x$, vận tốc $v$, gia tốc $a$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Đồ thị biểu diễn $v$ theo $x$ là một elip.",
+      "answer": true
+     },
+     {
+      "text": "Đồ thị biểu diễn $a$ theo $x$ là đoạn thẳng qua gốc toạ độ có hệ số góc dương.",
+      "answer": false
+     },
+     {
+      "text": "Đồ thị biểu diễn $a$ theo $v$ là một elip.",
+      "answer": true
+     },
+     {
+      "text": "Tại li độ $x=A/2$, tốc độ của vật bằng $A\\omega/2$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $x$ và $v$ vuông pha nên $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{\\omega A}\\right)^2=1$, đồ thị $v$ theo $x$ là elip.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $a=-\\omega^2x$ nên đồ thị là đoạn thẳng qua gốc toạ độ có hệ số góc $-\\omega^2$ âm, chứ không phải dương.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v$ và $a$ vuông pha nên $\\left(\\dfrac{v}{\\omega A}\\right)^2+\\left(\\dfrac{a}{\\omega^2A}\\right)^2=1$, đồ thị $a$ theo $v$ là elip.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $x=\\dfrac{A}{2}$: $|v|=\\omega\\sqrt{A^2-x^2}=\\dfrac{\\sqrt{3}}{2}A\\omega$, chứ không phải $\\dfrac{A\\omega}{2}$.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "$x$ và $v$ vuông pha nên thoả $(x/A)^{2}+(v/\\omega A)^{2}=1$, đúng phương trình elip.",
+     "1": "Hệ số góc của $a=-\\omega^{2}x$ là $-\\omega^{2}$, âm, nên đoạn thẳng dốc xuống.",
+     "2": "$v$ và $a$ vuông pha nên thoả hệ thức tổng hai bình phương bằng 1, đồ thị là elip.",
+     "3": "Tốc độ không giảm tuyến tính theo li độ; hệ thức vuông pha cho $|v|=A\\omega\\sqrt{3}/2$."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

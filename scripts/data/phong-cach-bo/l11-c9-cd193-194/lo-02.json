@@ -1,0 +1,577 @@
+[
+ {
+  "id": 1543022,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": 1,
+   "options": [
+    "$\\dfrac{r}{R_N + r}$",
+    "$\\dfrac{R_N}{R_N + r}$",
+    "$\\dfrac{R_N + r}{R_N}$",
+    "$\\dfrac{R_N}{R_N - r}$"
+   ],
+   "question": "Hiệu suất của nguồn điện có điện trở trong $r$, mạch ngoài $R_N$ là",
+   "difficulty": "trung-binh",
+   "explanation": "Bài nêu $H=U_N/E=R_N/(R_N+r)$.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543023,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công và công suất của nguồn điện",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{U^{2}t}{R}$",
+    "$\\dfrac{Ut}{R^{2}}$",
+    "$\\dfrac{U^{2}R}{t}$",
+    "$U^{2}Rt$"
+   ],
+   "question": "Khi đoạn mạch chỉ toả nhiệt, nhiệt lượng toả ra trong thời gian $t$ có thể viết theo $U$, $R$, $t$ là",
+   "difficulty": "trung-binh",
+   "explanation": "Thay $I=U/R$ vào $Q=I^2Rt$ được $Q=U^2t/R$, đúng như bài nêu.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543024,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công và công suất của nguồn điện",
+   "question": "Xét các biểu thức công suất điện của đoạn mạch:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$P = UI$",
+     "answer": true
+    },
+    {
+     "text": "$P = I^{2}R$",
+     "answer": true
+    },
+    {
+     "text": "$P = \\dfrac{U^{2}}{R}$",
+     "answer": true
+    },
+    {
+     "text": "$P = \\dfrac{I^{2}}{R}$",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài nêu $P=UI=I^2R=U^2/R$; $I^2/R$ không phải công suất.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543025,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Công và công suất của nguồn điện",
+   "answer": "20",
+   "question": "Đoạn mạch có hiệu điện thế $U = 10\\ V$ và cường độ dòng điện $I = 2\\ A$. Công suất điện là bao nhiêu oát?",
+   "difficulty": "de",
+   "explanation": "$P=UI=10.2=20$ W.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543026,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Công và công suất của nguồn điện",
+   "answer": "200",
+   "question": "Dòng điện $I = 2\\ A$ chạy qua điện trở $R = 10\\ \\Omega$ trong $t = 5\\ s$. Nhiệt lượng toả ra là bao nhiêu jun?",
+   "difficulty": "trung-binh",
+   "explanation": "$Q=I^2Rt=2^2.10.5=200$ J.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543027,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Công và công suất của nguồn điện",
+   "answer": "6",
+   "question": "Nguồn điện có suất điện động $E = 12\\ V$, dòng điện qua nguồn $I = 0,5\\ A$. Công suất của nguồn là bao nhiêu oát?",
+   "difficulty": "de",
+   "explanation": "$P_{ng}=EI=12.0,5=6$ W.",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543028,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": "0,9",
+   "question": "Nguồn có điện trở trong $r = 1\\ \\Omega$ nối với mạch ngoài $R_N = 9\\ \\Omega$. Hiệu suất của nguồn bằng bao nhiêu (viết dạng số thập phân)?",
+   "difficulty": "trung-binh",
+   "explanation": "$H=R_N/(R_N+r)=9/10=0,9$.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551268,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công và công suất của nguồn điện",
+   "answer": 3,
+   "options": [
+    "$P_{ng} = UI$",
+    "$P_{ng} = I^{2}r$",
+    "$P_{ng} = \\mathcal{E}I + I^{2}r$",
+    "$P_{ng} = \\mathcal{E}I$"
+   ],
+   "question": "Nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$, cho dòng điện $I$ chạy trong mạch kín. Công suất của nguồn điện là",
+   "difficulty": "de",
+   "explanation": "Công của nguồn $A_{ng} = \\mathcal{E}It$ nên công suất nguồn $P_{ng} = \\mathcal{E}I$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "$UI$ chỉ là công suất mạch ngoài nhận được, tức phần có ích của nguồn.",
+    "B": "$I^2r$ chỉ là phần hao phí toả nhiệt bên trong nguồn.",
+    "C": "Cộng thêm $I^2r$ là tính hai lần, vì phần hao phí đã nằm sẵn trong $\\mathcal{E}I$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551269,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": 2,
+   "options": [
+    "$H = \\dfrac{r}{R + r}$",
+    "$H = \\dfrac{R}{r}$",
+    "$H = \\dfrac{R}{R + r}$",
+    "$H = \\dfrac{r}{R}$"
+   ],
+   "question": "Nguồn điện có điện trở trong $r$ nối với mạch ngoài thuần điện trở có điện trở tương đương $R$. Hiệu suất của nguồn là",
+   "difficulty": "de",
+   "explanation": "$H = \\dfrac{U}{\\mathcal{E}}$, thay $U = IR$ và $\\mathcal{E} = I(R + r)$ được $H = \\dfrac{R}{R + r}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đặt $r$ lên tử là tính tỉ lệ phần hao phí, không phải phần có ích.",
+    "B": "Thiếu $r$ ở mẫu nên biểu thức có thể lớn hơn 1, vô lí với hiệu suất.",
+    "D": "Biểu thức đảo ngược và thiếu tổng ở mẫu, không suy ra được từ $H = U/\\mathcal{E}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551270,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": 0,
+   "options": [
+    "$H = \\dfrac{U}{\\mathcal{E}}$",
+    "$H = \\dfrac{R}{R + r}$",
+    "$H = \\dfrac{\\mathcal{E}}{U}$",
+    "$H = \\dfrac{r}{R + r}$"
+   ],
+   "question": "Mạch ngoài của nguồn điện có một động cơ điện (không chỉ gồm điện trở). Biểu thức dùng được để tính hiệu suất của nguồn là",
+   "difficulty": "trung-binh",
+   "explanation": "$H = R/(R+r)$ chỉ đúng khi mạch ngoài thuần điện trở; khi có động cơ hay pin đang sạc, chỉ dùng $H = U/\\mathcal{E}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "$R/(R+r)$ suy ra từ $U = IR$, chỉ đúng khi mạch ngoài thuần điện trở, không áp dụng cho động cơ.",
+    "C": "Đảo tử và mẫu, cho giá trị lớn hơn 1, vô lí với hiệu suất.",
+    "D": "Đây là tỉ lệ hao phí, lại còn dùng điều kiện mạch ngoài thuần điện trở."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551271,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": 2,
+   "options": [
+    "điện trở trong của nguồn tăng vọt",
+    "suất điện động của nguồn tăng vọt",
+    "điện trở mạch ngoài gần bằng không",
+    "hiệu điện thế hai cực tăng vọt"
+   ],
+   "question": "Khi xảy ra đoản mạch ở một nguồn điện, cường độ dòng điện trở nên rất lớn vì",
+   "difficulty": "de",
+   "explanation": "Đoản mạch: hai cực nối thẳng, $R \\to 0$, dòng $I = \\mathcal{E}/r$ rất lớn vì $r$ nhỏ.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Điện trở trong lớn thì dòng phải nhỏ; dòng đoản mạch lớn chính vì $r$ nhỏ.",
+    "B": "Suất điện động là đặc trưng của nguồn, không tăng lên khi chập mạch.",
+    "D": "Khi $R \\to 0$ thì hiệu điện thế hai cực giảm về gần 0 chứ không tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551272,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "answer": 3,
+   "options": [
+    "nhỏ hơn dòng làm việc của mạch",
+    "lớn hơn rất nhiều dòng làm việc",
+    "bằng dòng đoản mạch của nguồn",
+    "hơi lớn hơn dòng làm việc của mạch"
+   ],
+   "question": "Để bảo vệ một mạch điện, nên chọn cầu chì có dòng định mức",
+   "difficulty": "de",
+   "explanation": "Cầu chì phải chịu được dòng làm việc nhưng đứt trước khi dây kịp nóng, nên chọn dòng định mức hơi lớn hơn dòng làm việc.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Cầu chì nhỏ hơn dòng làm việc sẽ đứt ngay khi vừa bật thiết bị.",
+    "B": "Cầu chì quá lớn thì dây đã cháy mà cầu chì vẫn chưa đứt.",
+    "C": "Đợi tới dòng đoản mạch mới đứt thì cầu chì mất tác dụng bảo vệ dây dẫn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551276,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công và công suất của nguồn điện",
+   "question": "Một nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$ nối với mạch ngoài, dòng điện trong mạch là $I$, hiệu điện thế giữa hai cực nguồn là $U$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất của nguồn là $\\mathcal{E}I$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất mạch ngoài nhận được cũng bằng $\\mathcal{E}I$.",
+     "answer": false
+    },
+    {
+     "text": "$I^{2}r$ là công suất hao phí toả nhiệt ngay trong nguồn.",
+     "answer": true
+    },
+    {
+     "text": "Công của nguồn trong thời gian $t$ là $A_{ng} = UIt$.",
+     "answer": false
+    }
+   ],
+   "explanation": "$\\mathcal{E}I = UI + I^2r$: nguồn phát $\\mathcal{E}I$, mạch ngoài nhận $UI$, nguồn tự nóng $I^2r$. Công của nguồn là $\\mathcal{E}It$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Công của nguồn là $\\mathcal{E}It$ nên công suất của nguồn đúng là $\\mathcal{E}I$.",
+    "1": "Mạch ngoài chỉ nhận $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^2r$ hao phí trong nguồn.",
+    "2": "Từ $\\mathcal{E}I = UI + I^2r$, phần $I^2r$ chính là nhiệt toả ra trong nguồn.",
+    "3": "Nhầm $U$ với $\\mathcal{E}$: $UIt$ là năng lượng mạch ngoài nhận, còn công của nguồn là $\\mathcal{E}It$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551277,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "question": "Thí nghiệm: hai pin AA nối tiếp (có suất điện động $\\mathcal{E}$ và điện trở trong $r$) nối với hộp điện trở $R$; lần lượt tăng $R$ và đọc $U$, $I$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi $R$ tăng, $I$ giảm còn $U$ tăng dần về phía $\\mathcal{E}$.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu suất nguồn tăng khi $R$ tăng.",
+     "answer": true
+    },
+    {
+     "text": "Khi $R$ đủ lớn, hiệu suất nguồn đạt đúng $100\\ \\%$.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu suất nguồn giảm khi $R$ tăng vì dòng điện $I$ giảm.",
+     "answer": false
+    }
+   ],
+   "explanation": "$H = U/\\mathcal{E} = R/(R + r)$ tăng theo $R$ và tiến sát $100\\ \\%$ nhưng không chạm vì luôn có $r \\gt 0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Từ $U = \\mathcal{E} - Ir$, khi $I$ giảm thì $U$ tăng dần về $\\mathcal{E}$, khớp bảng đo.",
+    "1": "$H = R/(R+r)$ tăng khi $R$ tăng, đúng như số liệu đo trong bảng.",
+    "2": "Muốn $H = 100\\ \\%$ thì phải có $r = 0$, mà nguồn thật luôn có $r \\gt 0$.",
+    "3": "Hiệu suất đi theo $U$ chứ không theo $I$; $I$ giảm nhưng $U$ tăng nên $H$ tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551279,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "question": "Một chiếc chìa khoá kim loại vô tình chạm vào hai cực của ắc quy xe máy, gây đoản mạch.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Điện trở mạch ngoài gần bằng 0 nên dòng điện xấp xỉ $I = \\mathcal{E}/r$.",
+     "answer": true
+    },
+    {
+     "text": "Vì điện trở trong của ắc quy nhỏ nên dòng điện nhỏ, không nguy hiểm.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng toả ra trong ắc quy và trong chìa khoá tăng vọt.",
+     "answer": true
+    },
+    {
+     "text": "Trong mạch điện, cầu chì phù hợp sẽ ngắt mạch trước khi dây dẫn kịp nóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Đoản mạch: $R \\to 0$, $I = \\mathcal{E}/r$ rất lớn vì $r$ nhỏ, nhiệt $I^2r$ và $I^2R_{dây}$ tăng vọt; cầu chì đứt trước để bảo vệ.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Hai cực nối thẳng qua vật dẫn gần như không có điện trở, nên chỉ còn $r$ hạn chế dòng.",
+    "1": "Ngược chiều: $r$ nằm ở mẫu của $I = \\mathcal{E}/r$, nên $r$ càng nhỏ thì dòng càng lớn.",
+    "2": "Dòng rất lớn làm $I^2r$ trong ắc quy và $I^2R$ trong chìa khoá tăng vọt, gây nóng đỏ.",
+    "3": "Cầu chì phù hợp được chế tạo để tự ngắt khi dòng vượt định mức, trước khi dây kịp cháy."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552900,
+  "chu_de": "Công và công suất của nguồn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công và công suất của nguồn điện",
+   "question": "Một nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$ nối với mạch ngoài, dòng điện trong mạch là $I$, hiệu điện thế giữa hai cực nguồn là $U$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất của nguồn là $\\mathcal{E}I$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất mạch ngoài nhận được cũng bằng $\\mathcal{E}I$.",
+     "answer": false
+    },
+    {
+     "text": "Công của nguồn trong thời gian $t$ là $A_{ng} = UIt$.",
+     "answer": false
+    },
+    {
+     "text": "$I^{2}r$ là công suất hao phí toả nhiệt ngay trong nguồn.",
+     "answer": true
+    }
+   ],
+   "explanation": "$\\mathcal{E}I = UI + I^2r$: nguồn phát $\\mathcal{E}I$, mạch ngoài nhận $UI$, nguồn tự nóng $I^2r$. Công của nguồn là $\\mathcal{E}It$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Công của nguồn là $\\mathcal{E}It$ nên công suất của nguồn đúng là $\\mathcal{E}I$.",
+    "1": "Mạch ngoài chỉ nhận $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^2r$ hao phí trong nguồn.",
+    "2": "Nhầm $U$ với $\\mathcal{E}$: $UIt$ là năng lượng mạch ngoài nhận, còn công của nguồn là $\\mathcal{E}It$.",
+    "3": "Từ $\\mathcal{E}I = UI + I^2r$, phần $I^2r$ chính là nhiệt toả ra trong nguồn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552901,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "question": "Thí nghiệm: hai pin AA nối tiếp (có suất điện động $\\mathcal{E}$ và điện trở trong $r$) nối với hộp điện trở $R$; lần lượt tăng $R$ và đọc $U$, $I$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hiệu suất nguồn giảm khi $R$ tăng vì dòng điện $I$ giảm.",
+     "answer": false
+    },
+    {
+     "text": "Khi $R$ đủ lớn, hiệu suất nguồn đạt đúng $100\\ \\%$.",
+     "answer": false
+    },
+    {
+     "text": "Khi $R$ tăng, $I$ giảm còn $U$ tăng dần về phía $\\mathcal{E}$.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu suất nguồn tăng khi $R$ tăng.",
+     "answer": true
+    }
+   ],
+   "explanation": "$H = U/\\mathcal{E} = R/(R + r)$ tăng theo $R$ và tiến sát $100\\ \\%$ nhưng không chạm vì luôn có $r \\gt 0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Hiệu suất đi theo $U$ chứ không theo $I$; $I$ giảm nhưng $U$ tăng nên $H$ tăng.",
+    "1": "Muốn $H = 100\\ \\%$ thì phải có $r = 0$, mà nguồn thật luôn có $r \\gt 0$.",
+    "2": "Từ $U = \\mathcal{E} - Ir$, khi $I$ giảm thì $U$ tăng dần về $\\mathcal{E}$, khớp bảng đo.",
+    "3": "$H = R/(R+r)$ tăng khi $R$ tăng, đúng như số liệu đo trong bảng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552903,
+  "chu_de": "Hiệu suất nguồn điện, an toàn điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hiệu suất nguồn điện, an toàn điện",
+   "question": "Một chiếc chìa khoá kim loại vô tình chạm vào hai cực của ắc quy xe máy, gây đoản mạch.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nhiệt lượng toả ra trong ắc quy và trong chìa khoá tăng vọt.",
+     "answer": true
+    },
+    {
+     "text": "Vì điện trở trong của ắc quy nhỏ nên dòng điện nhỏ, không nguy hiểm.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở mạch ngoài gần bằng 0 nên dòng điện xấp xỉ $I = \\mathcal{E}/r$.",
+     "answer": true
+    },
+    {
+     "text": "Trong mạch điện, cầu chì phù hợp sẽ ngắt mạch trước khi dây dẫn kịp nóng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Đoản mạch: $R \\to 0$, $I = \\mathcal{E}/r$ rất lớn vì $r$ nhỏ, nhiệt $I^2r$ và $I^2R_{dây}$ tăng vọt; cầu chì đứt trước để bảo vệ.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Dòng rất lớn làm $I^2r$ trong ắc quy và $I^2R$ trong chìa khoá tăng vọt, gây nóng đỏ.",
+    "1": "Ngược chiều: $r$ nằm ở mẫu của $I = \\mathcal{E}/r$, nên $r$ càng nhỏ thì dòng càng lớn.",
+    "2": "Hai cực nối thẳng qua vật dẫn gần như không có điện trở, nên chỉ còn $r$ hạn chế dòng.",
+    "3": "Cầu chì phù hợp được chế tạo để tự ngắt khi dòng vượt định mức, trước khi dây kịp cháy."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
