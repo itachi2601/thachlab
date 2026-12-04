@@ -1,0 +1,1110 @@
+{
+ "chac": [
+  {
+   "id": 6613,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Lời giải viết sai bước trung gian '3cos(40πt−11π)' (mất dấu trừ của cos π); số thập phân trong $…$ chưa dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 3,
+    "options": [
+     "$u=1,5\\cos(40\\pi t-11\\pi)$ cm.",
+     "$u=-3\\cos(40\\pi t+10\\pi)$ cm.",
+     "$u=3\\cos(40\\pi t-11\\pi)$ cm.",
+     "$u=3\\cos(40\\pi t-10\\pi)$ cm."
+    ],
+    "question": "<p>Hai điểm $S_1$ và $S_2$ trên mặt một chất lỏng dao động cùng pha với pha ban đầu bằng $0$, biên độ $1,5$ cm và tần số $20$ Hz. Tốc độ truyền sóng trên mặt chất lỏng là $1,2$ m/s. Điểm M cách $S_1$, $S_2$ các khoảng lần lượt là $30$ cm và $36$ cm dao động với phương trình là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\lambda=v/f=6$ cm, $\\omega=40\\pi$ rad/s. $u_M=2A\\cos\\left(\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\right)\\cos\\left(\\omega t-\\dfrac{\\pi(d_1+d_2)}{\\lambda}\\right)=3\\cos(40\\pi t-11\\pi)=3\\cos(40\\pi t-10\\pi)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 3,
+    "options": [
+     "$u=1{,}5\\cos(40\\pi t-11\\pi)$ cm.",
+     "$u=-3\\cos(40\\pi t+10\\pi)$ cm.",
+     "$u=3\\cos(40\\pi t-11\\pi)$ cm.",
+     "$u=3\\cos(40\\pi t-10\\pi)$ cm."
+    ],
+    "question": "<p>Hai điểm $S_1$ và $S_2$ trên mặt một chất lỏng dao động cùng pha với pha ban đầu bằng $0$, biên độ $1{,}5$ cm và tần số $20$ Hz. Tốc độ truyền sóng trên mặt chất lỏng là $1{,}2$ m/s. Điểm M cách $S_1$, $S_2$ các khoảng lần lượt là $30$ cm và $36$ cm dao động với phương trình là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, cùng biên độ $a$: $u_M=2a\\cos\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\cos\\left(\\omega t-\\dfrac{\\pi(d_1+d_2)}{\\lambda}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{120}{20}=6$ cm; $\\omega=2\\pi f=40\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\pi(d_2-d_1)}{\\lambda}=\\dfrac{6\\pi}{6}=\\pi$ nên $\\cos\\pi=-1$; $\\dfrac{\\pi(d_1+d_2)}{\\lambda}=\\dfrac{66\\pi}{6}=11\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$u_M=2\\cdot 1{,}5\\cdot(-1)\\cos(40\\pi t-11\\pi)=3\\cos(40\\pi t-10\\pi)$ cm (vì $-\\cos x=\\cos(x+\\pi)$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C giữ pha $-11\\pi$ là quên dấu trừ của $\\cos\\pi=-1$; A vừa thiếu hệ số 2 trong $2a$ vừa quên dấu trừ; B không đúng vì $-3\\cos(40\\pi t+10\\pi)=-3\\cos 40\\pi t$, ngược pha với $u_M$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 6614,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề ghi 'Vận tốc truyền sóng' thay vì tốc độ; số thập phân 2,5; 0,5; 7,5 trong $…$ chưa dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 0,
+    "options": [
+     "$u=\\cos(80\\pi t-\\pi)$ (mm).",
+     "$u=\\cos(80\\pi t)$ (mm).",
+     "$u=0,5\\cos(80\\pi t)$ (mm).",
+     "$u=0,5\\cos(80\\pi t+\\pi/2)$ (mm)."
+    ],
+    "question": "<p>Cho phương trình dao động của hai nguồn A và B trên mặt nước đều là $u=a\\cos(\\omega t)$. Biên độ sóng do A và B truyền đi đều bằng 1 mm. Vận tốc truyền sóng là 3 m/s và tần số dao động là 40 Hz. Điểm M cách A và B lần lượt là $d_1=2$ m và $d_2=2,5$ m. Phương trình dao động tại M do hai nguồn truyền tới là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, cùng biên độ $a$: $u_M=2a\\cos\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\cos\\left(\\omega t-\\dfrac{\\pi(d_1+d_2)}{\\lambda}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{300}{40}=7,5$ cm; $\\omega=2\\pi f=80\\pi$ rad/s; $d_1=200$ cm, $d_2=250$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\pi(d_2-d_1)}{\\lambda}=\\dfrac{50\\pi}{7,5}=\\dfrac{20\\pi}{3}$ nên $\\cos\\dfrac{20\\pi}{3}=\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}$; $\\dfrac{\\pi(d_1+d_2)}{\\lambda}=\\dfrac{450\\pi}{7,5}=60\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$u_M=2\\cdot 1\\cdot\\left(-\\dfrac{1}{2}\\right)\\cos(80\\pi t-60\\pi)=-\\cos(80\\pi t)=\\cos(80\\pi t-\\pi)$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là $+\\cos 80\\pi t$, quên dấu trừ của $\\cos\\dfrac{2\\pi}{3}$; C và D có biên độ 0,5 mm, không đúng vì thiếu hệ số 2 trong $2a$ (nên $2\\cdot 1\\cdot\\dfrac{1}{2}=1$ mm, không phải 0,5 mm) và D còn sai pha $+\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 0,
+    "options": [
+     "$u=\\cos(80\\pi t-\\pi)$ (mm).",
+     "$u=\\cos(80\\pi t)$ (mm).",
+     "$u=0{,}5\\cos(80\\pi t)$ (mm).",
+     "$u=0{,}5\\cos(80\\pi t+\\pi/2)$ (mm)."
+    ],
+    "question": "<p>Cho phương trình dao động của hai nguồn A và B trên mặt nước đều là $u=a\\cos(\\omega t)$. Biên độ sóng do A và B truyền đi đều bằng 1 mm. Tốc độ truyền sóng là 3 m/s và tần số dao động là 40 Hz. Điểm M cách A và B lần lượt là $d_1=2$ m và $d_2=2{,}5$ m. Phương trình dao động tại M do hai nguồn truyền tới là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, cùng biên độ $a$: $u_M=2a\\cos\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\cos\\left(\\omega t-\\dfrac{\\pi(d_1+d_2)}{\\lambda}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{v}{f}=\\dfrac{300}{40}=7{,}5$ cm; $\\omega=2\\pi f=80\\pi$ rad/s; $d_1=200$ cm, $d_2=250$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\pi(d_2-d_1)}{\\lambda}=\\dfrac{50\\pi}{7{,}5}=\\dfrac{20\\pi}{3}$ nên $\\cos\\dfrac{20\\pi}{3}=\\cos\\dfrac{2\\pi}{3}=-\\dfrac{1}{2}$; $\\dfrac{\\pi(d_1+d_2)}{\\lambda}=\\dfrac{450\\pi}{7{,}5}=60\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$u_M=2\\cdot 1\\cdot\\left(-\\dfrac{1}{2}\\right)\\cos(80\\pi t-60\\pi)=-\\cos(80\\pi t)=\\cos(80\\pi t-\\pi)$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là $+\\cos 80\\pi t$, quên dấu trừ của $\\cos\\dfrac{2\\pi}{3}$; C và D có biên độ 0,5 mm, không đúng vì thiếu hệ số 2 trong $2a$ (nên $2\\cdot 1\\cdot\\dfrac{1}{2}=1$ mm, không phải 0,5 mm) và D còn sai pha $+\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 6641,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Yêu cầu làm tròn viết '(làm tròn đến 2 chữ số thập phân)' chưa theo cách ghi của đề Bộ; câu hỏi chưa nêu rõ đơn vị kết quả.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "3,46",
+    "question": "<p>Tại $S_1$, $S_2$ trên mặt chất lỏng, người ta tạo ra hai dao động điều hòa giống nhau với phương trình $u_1=u_2=2\\cos(100\\pi t)$ cm. Sóng truyền đi với biên độ không đổi và bước sóng 12 cm. M là một điểm trên mặt chất lỏng cách $S_1$, $S_2$ lần lượt $S_1M=14$ cm và $S_2M=16$ cm. Biên độ sóng tổng hợp tại M do hai sóng truyền tới là bao nhiêu cm? (làm tròn đến 2 chữ số thập phân)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, biên độ tổng hợp $A_M=2A\\left|\\cos\\dfrac{\\Delta\\varphi}{2}\\right|$ với $\\Delta\\varphi=\\dfrac{2\\pi(d_2-d_1)}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi=\\dfrac{2\\pi\\cdot 2}{12}=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\cdot 2\\cos\\dfrac{\\pi}{6}=2\\sqrt{3}\\approx 3{,}46$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,46 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "3,46",
+    "question": "<p>Tại $S_1$, $S_2$ trên mặt chất lỏng, người ta tạo ra hai dao động điều hòa giống nhau với phương trình $u_1=u_2=2\\cos(100\\pi t)$ cm. Sóng truyền đi với biên độ không đổi và bước sóng 12 cm. M là một điểm trên mặt chất lỏng cách $S_1$, $S_2$ lần lượt $S_1M=14$ cm và $S_2M=16$ cm. Biên độ sóng tổng hợp tại M bằng bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha, biên độ tổng hợp $A_M=2A\\left|\\cos\\dfrac{\\Delta\\varphi}{2}\\right|$ với $\\Delta\\varphi=\\dfrac{2\\pi(d_2-d_1)}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi=\\dfrac{2\\pi\\cdot 2}{12}=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\cdot 2\\cos\\dfrac{\\pi}{6}=2\\sqrt{3}\\approx 3{,}46$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,46 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 6642,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Yêu cầu làm tròn ghi '(làm tròn đến 2 chữ số thập phân)' tách rời câu hỏi; đổi sang cách ghi của đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "2,83",
+    "question": "<p>Tại mặt chất lỏng có hai nguồn phát sóng kết hợp $S_1$, $S_2$ dao động theo phương vuông góc với mặt chất lỏng với cùng phương trình $u_1=u_2=2\\cos(40\\pi t)$ (cm, s). Tốc độ truyền sóng trên mặt chất lỏng là 80 cm/s. M là điểm trên mặt chất lỏng cách $S_1$, $S_2$ lần lượt là 12 cm và 9 cm. Coi biên độ sóng không đổi khi truyền đi. Phần tử chất lỏng tại M dao động với biên độ là bao nhiêu cm? (làm tròn đến 2 chữ số thập phân)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: $A_M=2A\\left|\\cos\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{\\omega}{2\\pi}=20$ Hz, $\\lambda=\\dfrac{v}{f}=\\dfrac{80}{20}=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\cdot 2\\left|\\cos\\dfrac{3\\pi}{4}\\right|=4\\cdot\\dfrac{\\sqrt{2}}{2}=2\\sqrt{2}\\approx 2{,}83$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,83 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "2,83",
+    "question": "<p>Tại mặt chất lỏng có hai nguồn phát sóng kết hợp $S_1$, $S_2$ dao động theo phương vuông góc với mặt chất lỏng với cùng phương trình $u_1=u_2=2\\cos(40\\pi t)$ (cm, s). Tốc độ truyền sóng trên mặt chất lỏng là 80 cm/s. M là điểm trên mặt chất lỏng cách $S_1$, $S_2$ lần lượt là 12 cm và 9 cm. Coi biên độ sóng không đổi khi truyền đi. Phần tử chất lỏng tại M dao động với biên độ bằng bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn cùng pha: $A_M=2A\\left|\\cos\\dfrac{\\pi(d_2-d_1)}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{\\omega}{2\\pi}=20$ Hz, $\\lambda=\\dfrac{v}{f}=\\dfrac{80}{20}=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\cdot 2\\left|\\cos\\dfrac{3\\pi}{4}\\right|=4\\cdot\\dfrac{\\sqrt{2}}{2}=2\\sqrt{2}\\approx 2{,}83$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,83 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7016,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Lời giải viết đơn vị trong công thức '60\\,cm', '5\\,cm' (hiện chữ nghiêng); đưa cm ra ngoài $…$.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "10 cm.",
+     "5 cm.",
+     "$5\\sqrt{2}$ cm.",
+     "7,5 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi OM dài 90 cm có hai đầu cố định. Khi được kích thích thì trên dây có sóng dừng với 3 bó sóng. Biên độ tại bụng sóng là 3 cm. Tại điểm N trên dây gần O nhất có biên độ dao động là 1,5 cm. Đoạn ON có giá trị là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 3 bó sóng: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot90}{3}=60\\,cm$. O là nút nên biên độ tại điểm cách O đoạn $d$ là $A=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$A_N=1{,}5$ cm, $A_b=3$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\sin\\dfrac{2\\pi d}{\\lambda}=\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">N gần O nhất nên $\\dfrac{2\\pi d}{\\lambda}=\\dfrac{\\pi}{6}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d=\\dfrac{\\lambda}{12}=5\\,cm$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 10 cm $=\\dfrac{\\lambda}{6}$ cho $A=3\\sin\\dfrac{\\pi}{3}\\approx2{,}6$ cm, không phải 1,5 cm. 7,5 cm $=\\dfrac{\\lambda}{8}$ cho $A=3\\sin\\dfrac{\\pi}{4}\\approx2{,}1$ cm. $5\\sqrt2$ cm $\\approx7{,}07$ cm cho $A=3\\sin\\dfrac{2\\pi\\cdot7{,}07}{60}\\approx2{,}0$ cm. Cả ba đều khác 1,5 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "10 cm.",
+     "5 cm.",
+     "$5\\sqrt{2}$ cm.",
+     "7,5 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi OM dài 90 cm có hai đầu cố định. Khi được kích thích thì trên dây có sóng dừng với 3 bó sóng. Biên độ tại bụng sóng là 3 cm. Tại điểm N trên dây gần O nhất có biên độ dao động là 1,5 cm. Đoạn ON có giá trị là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 3 bó sóng: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot90}{3}=60$ cm. O là nút nên biên độ tại điểm cách O đoạn $d$ là $A=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$A_N=1{,}5$ cm, $A_b=3$ cm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\sin\\dfrac{2\\pi d}{\\lambda}=\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">N gần O nhất nên $\\dfrac{2\\pi d}{\\lambda}=\\dfrac{\\pi}{6}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d=\\dfrac{\\lambda}{12}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 10 cm $=\\dfrac{\\lambda}{6}$ cho $A=3\\sin\\dfrac{\\pi}{3}\\approx2{,}6$ cm, không phải 1,5 cm. 7,5 cm $=\\dfrac{\\lambda}{8}$ cho $A=3\\sin\\dfrac{\\pi}{4}\\approx2{,}1$ cm. $5\\sqrt2$ cm $\\approx7{,}07$ cm cho $A=3\\sin\\dfrac{2\\pi\\cdot7{,}07}{60}\\approx2{,}0$ cm. Cả ba đều khác 1,5 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7017,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Cụm 'Tại M gần nguồn phát sóng tới tại A nhất' tối nghĩa; đơn vị cm nằm trong $…$ ở lời giải.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 3,
+    "options": [
+     "10 cm.",
+     "12,5 cm.",
+     "7,5 cm.",
+     "5 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi AB có chiều dài $l=60$ cm và hai đầu dây cố định. Khi được kích thích dao động, trên dây hình thành sóng dừng với 4 bó sóng và biên độ tại bụng sóng là 4 cm. Tại M gần nguồn phát sóng tới tại A nhất có biên độ dao động là $2\\sqrt{3}$ cm. Đoạn MA bằng</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 4 bó: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot60}{4}=30\\,cm$. A là nút nên biên độ tại M cách A đoạn $d$ là $A_M=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$2\\sqrt3=4\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|=\\dfrac{\\sqrt3}{2}$.</p><p class=\"text-base leading-relaxed my-2\">M gần A nhất nên $\\dfrac{2\\pi d}{\\lambda}=\\dfrac{\\pi}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d=\\dfrac{\\lambda}{6}=5\\,cm$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 10 cm cũng có biên độ $2\\sqrt3$ cm (vì $\\dfrac{2\\pi\\cdot10}{30}=\\dfrac{2\\pi}{3}$, $\\sin=\\dfrac{\\sqrt3}{2}$) nhưng xa A hơn 5 cm, không phải điểm gần nhất. 7,5 cm là bụng sóng (biên độ 4 cm). 12,5 cm cho $\\dfrac{2\\pi\\cdot12{,}5}{30}=\\dfrac{5\\pi}{6}$, biên độ $4\\cdot\\dfrac12=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 3,
+    "options": [
+     "10 cm.",
+     "12,5 cm.",
+     "7,5 cm.",
+     "5 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi AB có chiều dài $l=60$ cm và hai đầu dây cố định. Khi được kích thích dao động, trên dây hình thành sóng dừng với 4 bó sóng và biên độ tại bụng sóng là 4 cm. Điểm M trên dây gần đầu A nhất có biên độ dao động $2\\sqrt{3}$ cm. Đoạn MA bằng</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 4 bó: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot60}{4}=30$ cm. A là nút nên biên độ tại M cách A đoạn $d$ là $A_M=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$2\\sqrt3=4\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|=\\dfrac{\\sqrt3}{2}$.</p><p class=\"text-base leading-relaxed my-2\">M gần A nhất nên $\\dfrac{2\\pi d}{\\lambda}=\\dfrac{\\pi}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d=\\dfrac{\\lambda}{6}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 10 cm cũng có biên độ $2\\sqrt3$ cm (vì $\\dfrac{2\\pi\\cdot10}{30}=\\dfrac{2\\pi}{3}$, $\\sin=\\dfrac{\\sqrt3}{2}$) nhưng xa A hơn 5 cm, không phải điểm gần nhất. 7,5 cm là bụng sóng (biên độ 4 cm). 12,5 cm cho $\\dfrac{2\\pi\\cdot12{,}5}{30}=\\dfrac{5\\pi}{6}$, biên độ $4\\cdot\\dfrac12=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7018,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Cụm 'cách nguồn phát sóng tới tại A' rườm, A chỉ là đầu dây cố định; đơn vị cm nằm trong $…$ ở lời giải.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 0,
+    "options": [
+     "$\\sqrt{3}$ cm.",
+     "0 cm.",
+     "0,5 cm.",
+     "2 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi AB có chiều dài $l=60$ cm và hai đầu dây cố định. Khi được kích thích dao động, trên dây hình thành sóng dừng với 4 bó sóng và biên độ tại bụng sóng là 2 cm. Biên độ dao động tại một điểm M cách nguồn phát sóng tới tại A một khoảng 50 cm bằng</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 4 bó: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot60}{4}=30\\,cm$. A là nút nên biên độ tại M cách A đoạn $d$ là $A_M=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\left|\\sin\\dfrac{2\\pi\\cdot50}{30}\\right|=2\\left|\\sin\\dfrac{10\\pi}{3}\\right|=2\\cdot\\dfrac{\\sqrt3}{2}=\\sqrt3\\,cm$ (vì $\\dfrac{10\\pi}{3}=2\\pi+\\dfrac{4\\pi}{3}$ và $\\left|\\sin\\dfrac{4\\pi}{3}\\right|=\\dfrac{\\sqrt3}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0 cm chỉ xảy ra khi $d$ là bội của $\\dfrac{\\lambda}{2}=15$ cm, mà 50 cm không chia hết cho 15 (50 = 3·15 + 5). 2 cm là biên độ bụng, chỉ xảy ra khi $d=7{,}5+15n$, mà 50 không có dạng đó. 0,5 cm không đúng vì M cách nút gần nhất 5 cm, $A=2\\sin\\dfrac{\\pi}{3}=\\sqrt3$ cm, không phải 0,5 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 0,
+    "options": [
+     "$\\sqrt{3}$ cm.",
+     "0 cm.",
+     "0,5 cm.",
+     "2 cm."
+    ],
+    "question": "<p>Một sợi dây đàn hồi AB có chiều dài $l=60$ cm và hai đầu dây cố định. Khi được kích thích dao động, trên dây hình thành sóng dừng với 4 bó sóng và biên độ tại bụng sóng là 2 cm. Biên độ dao động tại điểm M cách đầu A một khoảng 50 cm bằng</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đầu cố định, 4 bó: $\\lambda=\\dfrac{2l}{k}=\\dfrac{2\\cdot60}{4}=30$ cm. A là nút nên biên độ tại M cách A đoạn $d$ là $A_M=A_b\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$A_M=2\\left|\\sin\\dfrac{2\\pi\\cdot50}{30}\\right|=2\\left|\\sin\\dfrac{10\\pi}{3}\\right|=2\\cdot\\dfrac{\\sqrt3}{2}=\\sqrt3$ cm (vì $\\dfrac{10\\pi}{3}=2\\pi+\\dfrac{4\\pi}{3}$ và $\\left|\\sin\\dfrac{4\\pi}{3}\\right|=\\dfrac{\\sqrt3}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0 cm chỉ xảy ra khi $d$ là bội của $\\dfrac{\\lambda}{2}=15$ cm, mà 50 cm không chia hết cho 15 (50 = 3·15 + 5). 2 cm là biên độ bụng, chỉ xảy ra khi $d=7{,}5+15n$, mà 50 không có dạng đó. 0,5 cm không đúng vì M cách nút gần nhất 5 cm, $A=2\\sin\\dfrac{\\pi}{3}=\\sqrt3$ cm, không phải 0,5 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7038,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Ghi '(làm tròn 2 chữ số thập phân, dùng dấu phẩy)' chưa theo cách ghi đề Bộ; 1,5 trong $…$ chưa dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "2,12",
+    "question": "<p>Một sợi dây đàn hồi AB dài 90 cm có hai đầu cố định. Khi được kích thích thì trên dây có sóng dừng với 3 bó sóng. Biết phương trình sóng tới tại B là $u_B=1,5\\cos(\\omega t)$ (cm). Biên độ dao động của điểm N cách B một đoạn 7,5 cm bằng bao nhiêu cm? (làm tròn 2 chữ số thập phân, dùng dấu phẩy)</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, $k$ bó sóng: $\\lambda=\\dfrac{2l}{k}$. Biên độ điểm cách nút B một đoạn $d$: $A_N=2a\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$ với $a$ là biên độ sóng tới.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2\\cdot 90}{3}=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">$A_N=2\\cdot 1{,}5\\cdot\\left|\\sin\\dfrac{2\\pi\\cdot 7{,}5}{60}\\right|=3\\sin\\dfrac{\\pi}{4}=\\dfrac{3\\sqrt2}{2}\\approx 2{,}12$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,12 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "2,12",
+    "question": "<p>Một sợi dây đàn hồi AB dài 90 cm có hai đầu cố định. Khi được kích thích thì trên dây có sóng dừng với 3 bó sóng. Biết phương trình sóng tới tại B là $u_B=1{,}5\\cos(\\omega t)$ (cm). Biên độ dao động của điểm N cách B một đoạn 7,5 cm bằng bao nhiêu xentimét (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, $k$ bó sóng: $\\lambda=\\dfrac{2l}{k}$. Biên độ điểm cách nút B một đoạn $d$: $A_N=2a\\left|\\sin\\dfrac{2\\pi d}{\\lambda}\\right|$ với $a$ là biên độ sóng tới.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2\\cdot 90}{3}=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">$A_N=2\\cdot 1{,}5\\cdot\\left|\\sin\\dfrac{2\\pi\\cdot 7{,}5}{60}\\right|=3\\sin\\dfrac{\\pi}{4}=\\dfrac{3\\sqrt2}{2}\\approx 2{,}12$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,12 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7039,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B12"
+   ],
+   "ly_do": "Đề ghi '(ghi số)', chưa nói coi đầu A là nút nên 'bề rộng bụng = 4a' chưa dứt khoát; lời giải chốt 'Kết luận' thay vì 'Đáp số'.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "6",
+    "question": "<p>Một sợi dây mảnh AB không dãn, được căng ngang có chiều dài 1,2 m, đầu B cố định, đầu A dao động theo phương thẳng đứng với phương trình $u_A=1,5\\cos(200\\pi t)$ cm, quan sát trên dây có sóng dừng. Bề rộng của một bụng sóng bằng bao nhiêu cm? (ghi số)</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng dừng trên dây có đầu B cố định, đầu A là nguồn dao động với biên độ nhỏ nên coi A gần đúng là nút sóng.</p><p class=\"text-base leading-relaxed my-2\">Biên độ sóng tới (biên độ nguồn): $a = 1,5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Biên độ dao động của phần tử tại bụng: $A_b = 2a = 2\\cdot 1,5 = 3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Bề rộng của một bụng sóng là khoảng cách giữa hai vị trí biên của phần tử tại bụng:</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d = 2A_b = 2\\cdot 3 = 6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: bề rộng một bụng sóng là 6 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "6",
+    "question": "<p>Một sợi dây mảnh AB không dãn, căng ngang, dài 1,2 m, đầu B cố định, đầu A dao động theo phương thẳng đứng với phương trình $u_A=1{,}5\\cos(200\\pi t)$ (cm). Trên dây có sóng dừng, coi A là nút sóng. Bề rộng của một bụng sóng bằng bao nhiêu xentimét?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng dừng trên dây có đầu B cố định, đầu A là nguồn dao động với biên độ nhỏ nên coi A gần đúng là nút sóng.</p><p class=\"text-base leading-relaxed my-2\">Biên độ sóng tới (biên độ nguồn): $a = 1{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Biên độ dao động của phần tử tại bụng: $A_b = 2a = 2\\cdot 1{,}5 = 3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Bề rộng của một bụng sóng là khoảng cách giữa hai vị trí biên của phần tử tại bụng:</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d = 2A_b = 2\\cdot 3 = 6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 7040,
+   "tieu_chi": [
+    "B3",
+    "B10"
+   ],
+   "ly_do": "Câu hỏi 'Vị trí gần nhất (cách một trong hai đầu dây)... (ghi số)' tối nghĩa; viết lại rõ điểm cần tìm và đơn vị.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "5",
+    "question": "<p>Cho một dây OA dài 90 cm cố định hai đầu, đang có hiện tượng sóng dừng trên dây với tần số $f$, trên dây có 3 bó sóng. Biên độ tại bụng của dao động là 4 cm. Vị trí gần nhất (cách một trong hai đầu dây) có biên độ 2 cm là bao nhiêu cm? (ghi số)</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, $k$ bó sóng: $\\lambda=\\dfrac{2l}{k}$. Biên độ điểm cách nút một đoạn $y$: $A=A_b\\left|\\sin\\dfrac{2\\pi y}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2\\cdot 90}{3}=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">$2=4\\sin\\dfrac{2\\pi y}{60}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\sin\\dfrac{2\\pi y}{60}=\\dfrac12$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{2\\pi y}{60}=\\dfrac{\\pi}{6}$ (giá trị nhỏ nhất)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow y=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sóng dừng",
+    "answer": "5",
+    "question": "<p>Một sợi dây OA dài 90 cm có hai đầu cố định, đang có sóng dừng với 3 bó sóng. Biên độ dao động tại bụng sóng là 4 cm. Điểm trên dây có biên độ 2 cm và gần một đầu dây nhất cách đầu dây đó bao nhiêu xentimét?</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định, $k$ bó sóng: $\\lambda=\\dfrac{2l}{k}$. Biên độ điểm cách nút một đoạn $y$: $A=A_b\\left|\\sin\\dfrac{2\\pi y}{\\lambda}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{2\\cdot 90}{3}=60$ cm.</p><p class=\"text-base leading-relaxed my-2\">$2=4\\sin\\dfrac{2\\pi y}{60}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\sin\\dfrac{2\\pi y}{60}=\\dfrac12$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{2\\pi y}{60}=\\dfrac{\\pi}{6}$ (giá trị nhỏ nhất)</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow y=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1229396,
+   "tieu_chi": [
+    "B3",
+    "B7",
+    "B11"
+   ],
+   "ly_do": "Đề 'tìm phát biểu sai ?' chưa in đậm chữ sai; phương án có lỗi chính tả 'giao thao', 'qua trọng', A diễn đạt lặp.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 3,
+    "options": [
+     "Hiện tượng giao thoa ánh sáng chỉ giải thích được bằng sự giao thoa của hai sóng kết hợp.",
+     "Hiện tượng giao thao là một bằng chứng thực nghiệm qua trọng khẳng định ánh sáng có tính chất sóng.",
+     "Trong miền giao thoa, những vạch sáng ứng với chỗ hai sóng gặp nhau tăng cường lẫn nhau.",
+     "Trong miền giao thoa, những vạch tối ứng với chỗ hai sóng tới không gặp được nhau."
+    ],
+    "question": "Nói về giao thoa, tìm phát biểu sai ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điều kiện để có giao thoa: hai sóng phải là hai sóng kết hợp (cùng tần số, độ lệch pha không đổi theo thời gian).</p><p class=\"text-base leading-relaxed my-2\">A đúng: hiện tượng giao thoa ánh sáng chỉ được giải thích bằng sự chồng chất của hai sóng kết hợp.</p><p class=\"text-base leading-relaxed my-2\">B đúng: giao thoa là hiện tượng đặc trưng của sóng, nên nó là bằng chứng thực nghiệm khẳng định ánh sáng có tính chất sóng.</p><p class=\"text-base leading-relaxed my-2\">C đúng: tại vị trí vạch sáng, hai sóng gặp nhau cùng pha, tăng cường lẫn nhau, biên độ tổng hợp cực đại. Hiệu đường đi thỏa mãn $\\Delta d = k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">D sai: tại vạch tối, hai sóng vẫn gặp nhau nhưng ngược pha, triệt tiêu lẫn nhau. Hiệu đường đi thỏa mãn $\\Delta d = (k+0{,}5)\\lambda$. Nói “hai sóng tới không gặp nhau” là sai.</p><p class=\"text-base leading-relaxed my-2\">Vậy phát biểu sai là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 3,
+    "options": [
+     "Hiện tượng giao thoa ánh sáng được giải thích bằng sự chồng chất của hai sóng kết hợp.",
+     "Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm khẳng định ánh sáng có tính chất sóng.",
+     "Trong miền giao thoa, những vạch sáng ứng với chỗ hai sóng gặp nhau tăng cường lẫn nhau.",
+     "Trong miền giao thoa, những vạch tối ứng với chỗ hai sóng tới không gặp được nhau."
+    ],
+    "question": "<p>Phát biểu nào sau đây về giao thoa ánh sáng là <strong>sai</strong>?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điều kiện để có giao thoa: hai sóng phải là hai sóng kết hợp (cùng tần số, độ lệch pha không đổi theo thời gian).</p><p class=\"text-base leading-relaxed my-2\">A đúng: hiện tượng giao thoa ánh sáng chỉ được giải thích bằng sự chồng chất của hai sóng kết hợp.</p><p class=\"text-base leading-relaxed my-2\">B đúng: giao thoa là hiện tượng đặc trưng của sóng, nên nó là bằng chứng thực nghiệm khẳng định ánh sáng có tính chất sóng.</p><p class=\"text-base leading-relaxed my-2\">C đúng: tại vị trí vạch sáng, hai sóng gặp nhau cùng pha, tăng cường lẫn nhau, biên độ tổng hợp cực đại. Hiệu đường đi thỏa mãn $\\Delta d = k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">D sai: tại vạch tối, hai sóng vẫn gặp nhau nhưng ngược pha, triệt tiêu lẫn nhau. Hiệu đường đi thỏa mãn $\\Delta d = (k+0{,}5)\\lambda$. Nói “hai sóng tới không gặp nhau” là sai.</p><p class=\"text-base leading-relaxed my-2\">Vậy phát biểu sai là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1229400,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề viết 'cos', 'mm', 'O1O2', 'v =  50cm/s' chưa theo cách trình bày đề Bộ; các ý thiếu dấu chấm, ý d) chưa rõ 'cực tiểu' là điểm gì.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Hai điểm O1 và O2 cách nhau 25 cm trên mặt chất lỏng dao động với phương trình  $u=4cos\\left(10\\pi t\\right)mm$ , tốc độ truyền sóng là v =  50cm/s.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Tất cả các sóng khi gặp nhau đều xảy ra giao thoa",
+      "answer": false
+     },
+     {
+      "text": "Tần số sóng 5 Hz",
+      "answer": true
+     },
+     {
+      "text": "Bước sóng là 10 cm",
+      "answer": true
+     },
+     {
+      "text": "Trên đoạn O1O2 có 7 cực tiểu",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Chỉ các sóng kết hợp (cùng tần số, độ lệch pha không đổi) khi gặp nhau mới giao thoa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\omega=10\\pi$ rad/s nên $f=\\frac{\\omega}{2\\pi}=5$ Hz.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\frac{v}{f}=\\frac{50}{5}=10$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai nguồn cùng pha, cực tiểu có $d_1-d_2=\\left(k+\\frac12\\right)\\lambda$ với $|d_1-d_2|\\lt O_1O_2=25$ cm nên $|k+0{,}5|\\lt2{,}5$, tức $k+0{,}5\\in\\{\\pm0{,}5;\\pm1{,}5\\}$. Có 4 cực tiểu, chứ không phải 7.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "<p>Hai điểm $O_1$ và $O_2$ cách nhau 25 cm trên mặt chất lỏng dao động với cùng phương trình $u=4\\cos(10\\pi t)$ (mm). Tốc độ truyền sóng là 50 cm/s.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Hai sóng bất kì khi gặp nhau đều giao thoa với nhau.",
+      "answer": false
+     },
+     {
+      "text": "Tần số của sóng là 5 Hz.",
+      "answer": true
+     },
+     {
+      "text": "Bước sóng là 10 cm.",
+      "answer": true
+     },
+     {
+      "text": "Trên đoạn $O_1O_2$ có 7 điểm dao động với biên độ cực tiểu.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Chỉ các sóng kết hợp (cùng tần số, độ lệch pha không đổi) khi gặp nhau mới giao thoa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\omega=10\\pi$ rad/s nên $f=\\frac{\\omega}{2\\pi}=5$ Hz.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\frac{v}{f}=\\frac{50}{5}=10$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai nguồn cùng pha, cực tiểu có $d_1-d_2=\\left(k+\\frac12\\right)\\lambda$ với $|d_1-d_2|\\lt O_1O_2=25$ cm nên $|k+0{,}5|\\lt2{,}5$, tức $k+0{,}5\\in\\{\\pm0{,}5;\\pm1{,}5\\}$. Có 4 cực tiểu, chứ không phải 7.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1229401,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề viết 'l=1m', '50Hz', 'v=5m/s' không cách đơn vị; ý d) chưa nói số nút kể cả hai đầu dây; các ý thiếu dấu chấm.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sóng dừng",
+    "question": "Một sợi dây l=1m được cố định ở 2 đầu AB dao động với tần số 50Hz, tốc độ truyền sóng trên dây là v=5m/s.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Để trên dây xuất hiện sóng dừng thì chiều dài dây bằng số nguyên lần nửa bước sóng",
+      "answer": true
+     },
+     {
+      "text": "Bước sóng là 0,2 m",
+      "answer": false
+     },
+     {
+      "text": "Khoảng cách giữa hai bụng sóng liên tiếp là 0,1m",
+      "answer": false
+     },
+     {
+      "text": "Trên dây có 20 bụng sóng và 21 nút sóng",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định: $l=k\\frac{\\lambda}{2}$, $k$ bó sóng gồm $k$ bụng và $k+1$ nút. Bước sóng $\\lambda=\\frac{v}{f}=\\frac{5}{50}=0{,}1$ m.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điều kiện sóng dừng trên dây hai đầu cố định là $l=k\\frac{\\lambda}{2}$, tức chiều dài bằng số nguyên lần nửa bước sóng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda=0{,}1$ m chứ không phải $0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khoảng cách hai bụng liên tiếp là $\\frac{\\lambda}{2}=0{,}05$ m, chứ không phải $0{,}1$ m.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $k=\\frac{2l}{\\lambda}=\\frac{2\\cdot1}{0{,}1}=20$ nên có 20 bụng và 21 nút.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sóng dừng",
+    "question": "<p>Một sợi dây dài $\\ell=1$ m có hai đầu A, B cố định. Trên dây có sóng dừng với tần số 50 Hz; tốc độ truyền sóng trên dây là 5 m/s.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điều kiện để trên dây có sóng dừng là chiều dài dây bằng một số nguyên lần nửa bước sóng.",
+      "answer": true
+     },
+     {
+      "text": "Bước sóng trên dây là 0,2 m.",
+      "answer": false
+     },
+     {
+      "text": "Khoảng cách giữa hai bụng sóng liên tiếp là 0,1 m.",
+      "answer": false
+     },
+     {
+      "text": "Trên dây có 20 bụng sóng và 21 nút sóng (kể cả hai đầu dây).",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây hai đầu cố định: $l=k\\frac{\\lambda}{2}$, $k$ bó sóng gồm $k$ bụng và $k+1$ nút. Bước sóng $\\lambda=\\frac{v}{f}=\\frac{5}{50}=0{,}1$ m.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điều kiện sóng dừng trên dây hai đầu cố định là $l=k\\frac{\\lambda}{2}$, tức chiều dài bằng số nguyên lần nửa bước sóng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda=0{,}1$ m chứ không phải $0{,}2$ m.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khoảng cách hai bụng liên tiếp là $\\frac{\\lambda}{2}=0{,}05$ m, chứ không phải $0{,}1$ m.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $k=\\frac{2l}{\\lambda}=\\frac{2\\cdot1}{0{,}1}=20$ nên có 20 bụng và 21 nút.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1252683,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Thiếu yêu cầu làm tròn; 'nguồn dao động' chưa nói hai nguồn cùng pha; 'mét trên giây ?' có dấu cách thừa.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "0,5",
+    "question": "Trong thí nghiệm tạo vân giao thoa sóng trên mặt nước, người ta dùng nguồn dao động có tần số 40 Hz và đo được khoảng cách giữa hai cực đại liên tiếp nằm trên đường nối hai tâm dao động là 0,625 cm. Tốc độ sóng trên mặt nước là bao nhiêu mét trên giây ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đường nối hai nguồn, hai cực đại liên tiếp cách nhau $\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\lambda}{2}=0{,}625\\ \\text{cm}$ nên $\\lambda=1{,}25\\ \\text{cm}=0{,}0125\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}0125\\cdot40=0{,}5\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}5\\ \\text{m/s}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giao thoa sóng",
+    "answer": "0,5",
+    "question": "<p>Trong thí nghiệm giao thoa sóng trên mặt nước, hai nguồn kết hợp dao động cùng pha với tần số 40 Hz. Khoảng cách giữa hai cực đại liên tiếp trên đoạn thẳng nối hai nguồn đo được là 0,625 cm. Tốc độ truyền sóng trên mặt nước bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên đường nối hai nguồn, hai cực đại liên tiếp cách nhau $\\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\lambda}{2}=0{,}625\\ \\text{cm}$ nên $\\lambda=1{,}25\\ \\text{cm}=0{,}0125\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$v=\\lambda f=0{,}0125\\cdot40=0{,}5\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}5\\ \\text{m/s}$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1473196,
+   "tieu_chi": [
+    "B9",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý c) nhận biết đặt sau ý b) vận dụng; đề chưa nói hai nguồn cùng pha; lời giải chưa theo dạng 'a) Đúng.' mỗi ý một đoạn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Trong thí nghiệm giao thoa sóng mặt nước, tốc độ truyền sóng trên mặt nước là 80 cm/s, cần rung có tần số 20 Hz.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Bước sóng của sóng mặt nước được xác định bằng công thức  $\\lambda =\\frac{v}{f}$ .",
+      "answer": true
+     },
+     {
+      "text": "Tại một điểm thuộc vùng giao thoa có hiệu khoảng cách đến hai nguồn là 9 cm sẽ dao động với biên độ cực đại.",
+      "answer": false
+     },
+     {
+      "text": "Tại những điểm hai sóng gặp nhau triệt tiêu nhau sẽ dao động mạnh nhất.",
+      "answer": false
+     },
+     {
+      "text": "Khoảng cách giữa hai cực đại liên tiếp trên đoạn nối hai nguồn là 4 cm.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Ý a)</strong></p><p class=\"text-base leading-relaxed my-2\">Bước sóng là quãng đường sóng truyền đi trong một chu kỳ, được tính theo công thức $\\lambda = \\dfrac{v}{f}$ với $v$ là tốc độ truyền sóng và $f$ là tần số.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\lambda = \\dfrac{80}{20} = 4\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: <strong>Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\"><strong>Ý b)</strong></p><p class=\"text-base leading-relaxed my-2\">Điều kiện cực đại giao thoa: hiệu khoảng cách $d_2 - d_1 = k\\lambda$ với $k \\in \\mathbb{Z}$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\lambda = 4\\ \\text{cm}$ thì $d_2 - d_1 = 4k$ (cm). Hiệu $9\\ \\text{cm}$ không là bội nguyên của $4\\ \\text{cm}$ vì $9/4$ không nguyên.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: <strong>Sai</strong>.</p><p class=\"text-base leading-relaxed my-2\"><strong>Ý c)</strong></p><p class=\"text-base leading-relaxed my-2\">Tại những điểm hai sóng gặp nhau triệt tiêu nhau (hiệu khoảng cách $= (2k+1)\\dfrac{\\lambda}{2}$) thì biên độ dao động tổng hợp bằng 0, các phần tử đứng yên.</p><p class=\"text-base leading-relaxed my-2\">Điểm dao động mạnh nhất là điểm cực đại, không phải điểm triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: <strong>Sai</strong>.</p><p class=\"text-base leading-relaxed my-2\"><strong>Ý d)</strong></p><p class=\"text-base leading-relaxed my-2\">Hai cực đại liên tiếp cách nhau một nửa bước sóng: $d = \\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $d = \\dfrac{4}{2} = 2\\ \\text{cm}$, không phải $4\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: <strong>Sai</strong>.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "<p>Trong thí nghiệm giao thoa sóng mặt nước, hai nguồn kết hợp dao động cùng pha với tần số 20 Hz; tốc độ truyền sóng trên mặt nước là 80 cm/s.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Bước sóng của sóng mặt nước được xác định bằng công thức $\\lambda=\\dfrac{v}{f}$.",
+      "answer": true
+     },
+     {
+      "text": "Tại những điểm hai sóng gặp nhau triệt tiêu nhau, phần tử dao động mạnh nhất.",
+      "answer": false
+     },
+     {
+      "text": "Khoảng cách giữa hai cực đại liên tiếp trên đoạn nối hai nguồn là 4 cm.",
+      "answer": false
+     },
+     {
+      "text": "Điểm thuộc vùng giao thoa có hiệu khoảng cách đến hai nguồn là 9 cm dao động với biên độ cực đại.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bước sóng là quãng đường sóng truyền trong một chu kì: $\\lambda=\\dfrac{v}{f}=\\dfrac{80}{20}=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại chỗ hai sóng triệt tiêu nhau, biên độ tổng hợp bằng 0, phần tử đứng yên chứ không dao động mạnh nhất.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hai cực đại liên tiếp trên đoạn nối hai nguồn cách nhau $\\dfrac{\\lambda}{2}=2$ cm chứ không phải 4 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cực đại có $d_2-d_1=k\\lambda=4k$ (cm); $\\dfrac{9}{4}=2{,}25$ không nguyên nên điểm đó không phải cực đại.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1507826,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dồn 'A sai; B, D sai; Chọn C.' vào một đoạn có ⇒; tách bước và dòng chốt riêng.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 2,
+    "options": [
+     "cùng pha với sóng tới nếu vật cản là cố định.",
+     "luôn cùng pha với sóng tới.",
+     "ngược pha với sóng tới nếu vật cản là cố định.",
+     "luôn ngược pha với sóng tới."
+    ],
+    "question": "Tại điểm phản xạ thì sóng phản xạ",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi phản xạ trên vật cản cố định, tại điểm phản xạ sóng phản xạ ngược pha với sóng tới (điểm đó là nút).</p><p class=\"text-base leading-relaxed my-2\">Khi phản xạ trên vật cản tự do, sóng phản xạ cùng pha với sóng tới.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ A sai (nhầm cố định với tự do); B, D sai vì chữ \"luôn\". Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 2,
+    "options": [
+     "cùng pha với sóng tới nếu vật cản là cố định.",
+     "luôn cùng pha với sóng tới.",
+     "ngược pha với sóng tới nếu vật cản là cố định.",
+     "luôn ngược pha với sóng tới."
+    ],
+    "question": "Tại điểm phản xạ thì sóng phản xạ",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vật cản cố định, điểm phản xạ là nút nên sóng phản xạ ngược pha với sóng tới.</p><p class=\"text-base leading-relaxed my-2\">Tại vật cản tự do, điểm phản xạ là bụng nên sóng phản xạ cùng pha với sóng tới.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nhầm vật cản cố định với vật cản tự do; B và D không đúng vì pha của sóng phản xạ phụ thuộc loại vật cản, không phải luôn cùng pha hay luôn ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1540697,
+   "tieu_chi": [
+    "B6",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án C ngắn lệch cấu trúc so với ba phương án có điều kiện vật cản; lời giải có nhãn \"Kiến thức/Kết luận\", chốt đáp án hai lần, π chưa trong $…$.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "ngược pha với sóng tới nếu vật cản là tự do.",
+     "ngược pha với sóng tới nếu vật cản là cố định.",
+     "luôn ngược pha với sóng tới.",
+     "cùng pha với sóng tới nếu vật cản là cố định."
+    ],
+    "question": "Khi truyền một sóng tới đến gặp một vật cản, tại điểm phản xạ thì sóng phản xạ sẽ",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Khi sóng tới gặp vật cản, sóng phản xạ có pha phụ thuộc vào loại vật cản.</p><p class=\"text-base leading-relaxed my-2\">Vật cản cố định (đầu cố định): sóng phản xạ ngược pha với sóng tới tại điểm phản xạ, tức là đổi dấu li độ (lệch pha π).</p><p class=\"text-base leading-relaxed my-2\">Vật cản tự do (đầu tự do): sóng phản xạ cùng pha với sóng tới tại điểm phản xạ.</p><p class=\"text-base leading-relaxed my-2\"><strong>Xét các phương án:</strong></p><p class=\"text-base leading-relaxed my-2\">A sai: vật cản tự do thì sóng phản xạ cùng pha, không ngược pha.</p><p class=\"text-base leading-relaxed my-2\">B đúng: vật cản cố định thì sóng phản xạ ngược pha với sóng tới.</p><p class=\"text-base leading-relaxed my-2\">C sai: không phải luôn ngược pha, còn phụ thuộc loại vật cản.</p><p class=\"text-base leading-relaxed my-2\">D sai: vật cản cố định thì sóng phản xạ ngược pha, không cùng pha.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "ngược pha với sóng tới nếu vật cản là tự do.",
+     "ngược pha với sóng tới nếu vật cản là cố định.",
+     "luôn ngược pha với sóng tới, dù vật cản cố định hay tự do.",
+     "cùng pha với sóng tới nếu vật cản là cố định."
+    ],
+    "question": "Khi truyền một sóng tới đến gặp một vật cản, tại điểm phản xạ thì sóng phản xạ sẽ",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha của sóng phản xạ tại điểm phản xạ do loại vật cản quyết định.</p><p class=\"text-base leading-relaxed my-2\">Vật cản cố định: điểm phản xạ không dao động (là nút), sóng phản xạ ngược pha với sóng tới (lệch pha $\\pi$).</p><p class=\"text-base leading-relaxed my-2\">Vật cản tự do: sóng phản xạ cùng pha với sóng tới tại điểm phản xạ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nhầm vật cản tự do (cùng pha); C bỏ qua trường hợp vật cản tự do; D đảo kết quả của vật cản cố định.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551006,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Câu đạt về đề và phương án; lời giải một dòng không bọc <p>, mở \"Theo bài\", thiếu phần Sai vì và dòng Chọn B.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 1,
+    "options": [
+     "một sóng gặp vật cản rồi truyền ngược trở lại môi trường cũ",
+     "hai sóng kết hợp gặp nhau tạo các điểm dao động mạnh, yếu cố định",
+     "một sóng truyền qua hai môi trường và đổi phương truyền của nó",
+     "hai sóng bất kì gặp nhau luôn làm mọi điểm dao động mạnh hơn"
+    ],
+    "question": "Giao thoa sóng là hiện tượng",
+    "difficulty": "de",
+    "explanation": "Theo bài, giao thoa là hiện tượng hai sóng kết hợp gặp nhau, tạo ra các điểm dao động mạnh và yếu cố định, xen kẽ (vân giao thoa).",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm với phản xạ sóng: chỉ một sóng bị dội lại, không có hai sóng kết hợp chồng lên nhau.",
+     "C": "Nhầm với sự đổi phương truyền khi qua mặt phân cách; chỉ có một sóng nên không tạo vân giao thoa.",
+     "D": "Cho rằng hai sóng gặp nhau luôn mạnh lên, quên chỗ ngược pha thì triệt tiêu và quên điều kiện nguồn kết hợp."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giao thoa sóng",
+    "answer": 1,
+    "options": [
+     "một sóng gặp vật cản rồi truyền ngược trở lại môi trường cũ",
+     "hai sóng kết hợp gặp nhau tạo các điểm dao động mạnh, yếu cố định",
+     "một sóng truyền qua hai môi trường và đổi phương truyền của nó",
+     "hai sóng bất kì gặp nhau luôn làm mọi điểm dao động mạnh hơn"
+    ],
+    "question": "Giao thoa sóng là hiện tượng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giao thoa sóng là hiện tượng hai sóng kết hợp gặp nhau, tạo ra những điểm dao động mạnh và những điểm dao động yếu xen kẽ, có vị trí cố định.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A mô tả phản xạ sóng (chỉ một sóng); C mô tả sóng đổi phương khi qua mặt phân cách; D sai vì tại chỗ hai sóng tới ngược pha thì dao động yếu đi, có khi đứng yên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm với phản xạ sóng: chỉ một sóng bị dội lại, không có hai sóng kết hợp chồng lên nhau.",
+     "C": "Nhầm với sự đổi phương truyền khi qua mặt phân cách; chỉ có một sóng nên không tạo vân giao thoa.",
+     "D": "Cho rằng hai sóng gặp nhau luôn mạnh lên, quên chỗ ngược pha thì triệt tiêu và quên điều kiện nguồn kết hợp."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551020,
+   "tieu_chi": [
+    "B8",
+    "B12"
+   ],
+   "ly_do": "Ý a ghi \"đường cong mạnh, yếu … đứng yên\" dễ hiểu là mặt nước đứng yên; lời giải gộp một dòng, chưa tách a)–d) Đúng/Sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Thí nghiệm khay sóng: gắn hai mũi nhọn vào cùng một cần rung, cho chạm mặt nước rồi bật rung. Sau đó nhấc một mũi lên.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Khi hai mũi cùng rung, mặt nước xuất hiện các đường cong mạnh, yếu xen kẽ và đứng yên.",
+      "answer": true
+     },
+     {
+      "text": "Khi nhấc một mũi lên, các đường vân giao thoa vẫn còn nguyên trên mặt nước.",
+      "answer": false
+     },
+     {
+      "text": "Hai mũi gắn cùng một cần rung nên là hai nguồn kết hợp.",
+      "answer": true
+     },
+     {
+      "text": "Các đường cực tiểu là những chỗ sóng từ hai mũi không truyền tới được.",
+      "answer": false
+     }
+    ],
+    "explanation": "Vân chỉ có khi hai nguồn kết hợp cùng hoạt động; nhấc một mũi thì chỉ còn sóng tròn. Tại cực tiểu cả hai sóng vẫn tới nhưng ngược pha nên triệt tiêu.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Đây đúng là quan sát trong bài: hai nguồn kết hợp cùng hoạt động cho các đường mạnh, yếu xen kẽ, đứng yên.",
+     "1": "Nhấc một mũi thì chỉ còn một sóng tròn, không còn hai sóng chồng lên nhau nên vân biến mất.",
+     "2": "Cùng một cần rung nên hai mũi cùng phương, cùng tần số, độ lệch pha không đổi, thỏa điều kiện kết hợp.",
+     "3": "Sóng của cả hai mũi vẫn tới cực tiểu; điểm đó đứng yên vì hai sóng ngược pha triệt tiêu."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Thí nghiệm khay sóng: gắn hai mũi nhọn vào cùng một cần rung, cho chạm mặt nước rồi bật rung. Sau đó nhấc một mũi lên.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Khi hai mũi cùng rung, mặt nước xuất hiện các đường dao động mạnh và các đường dao động yếu xen kẽ, có vị trí cố định.",
+      "answer": true
+     },
+     {
+      "text": "Khi nhấc một mũi lên, các đường vân giao thoa vẫn còn nguyên trên mặt nước.",
+      "answer": false
+     },
+     {
+      "text": "Hai mũi gắn cùng một cần rung nên là hai nguồn kết hợp.",
+      "answer": true
+     },
+     {
+      "text": "Các đường cực tiểu là những chỗ sóng từ hai mũi không truyền tới được.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai nguồn kết hợp cùng hoạt động tạo các đường dao động mạnh và các đường dao động yếu xen kẽ, vị trí không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhấc một mũi thì chỉ còn sóng tròn của một nguồn, không còn hai sóng chồng lên nhau nên vân giao thoa biến mất.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cùng một cần rung nên hai mũi dao động cùng phương, cùng tần số, độ lệch pha không đổi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Sóng của cả hai mũi vẫn truyền tới đường cực tiểu, nhưng tới đó ngược pha nên triệt tiêu, chứ không phải không có sóng tới.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Đây đúng là quan sát trong bài: hai nguồn kết hợp cùng hoạt động cho các đường mạnh, yếu xen kẽ, đứng yên.",
+     "1": "Nhấc một mũi thì chỉ còn một sóng tròn, không còn hai sóng chồng lên nhau nên vân biến mất.",
+     "2": "Cùng một cần rung nên hai mũi cùng phương, cùng tần số, độ lệch pha không đổi, thỏa điều kiện kết hợp.",
+     "3": "Sóng của cả hai mũi vẫn tới cực tiểu; điểm đó đứng yên vì hai sóng ngược pha triệt tiêu."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551021,
+   "tieu_chi": [
+    "B8",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Giọng đề dùng \"một bạn\", \"nhỏ xíu\" (khẩu ngữ), thiếu điều kiện máy phát tần số không đổi; lời giải gộp một dòng, chưa tách a)–d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Hai loa nối cùng một máy phát âm. Một bạn đứng ở chỗ nghe \"nhỏ xíu\", rồi nhờ người khác bịt kín một loa.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Tại chỗ nghe nhỏ xíu, sóng âm của cả hai loa đều truyền tới.",
+      "answer": true
+     },
+     {
+      "text": "Khi bịt kín một loa, bạn đó nghe tiếng to lên.",
+      "answer": true
+     },
+     {
+      "text": "Tiếng nghe được sau khi bịt loa chắc chắn to bằng tiếng ở chỗ cực đại.",
+      "answer": false
+     },
+     {
+      "text": "Các chỗ nghe to và nghe nhỏ thay đổi vị trí liên tục theo thời gian.",
+      "answer": false
+     }
+    ],
+    "explanation": "Ở chỗ nhỏ, hai sóng tới ngược pha nên triệt tiêu; bịt một loa thì hết triệt tiêu và tiếng to lên, nhưng chỉ còn biên độ một sóng. Các vị trí to, nhỏ là cố định.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Chỗ nhỏ xíu là do hai sóng ngược pha triệt tiêu, nên phải có cả hai sóng truyền tới đó.",
+     "1": "Bịt một loa thì không còn sóng thứ hai để triệt tiêu, nên tiếng tại đó mạnh lên so với trước.",
+     "2": "Sau khi bịt chỉ còn biên độ một sóng $a$, nhỏ hơn biên độ $2a$ tại chỗ cực đại.",
+     "3": "Hai loa nối cùng máy phát là nguồn kết hợp, nên các vị trí to, nhỏ cố định theo thời gian."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giao thoa sóng",
+    "question": "Hai loa đặt cách nhau, cùng nối với một máy phát âm có tần số không đổi. Một người đứng tại vị trí nghe thấy âm rất nhỏ, sau đó bịt kín một loa.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Tại vị trí nghe thấy âm rất nhỏ, sóng âm của cả hai loa đều truyền tới.",
+      "answer": true
+     },
+     {
+      "text": "Khi bịt kín một loa, người đó nghe thấy âm to hơn.",
+      "answer": true
+     },
+     {
+      "text": "Âm nghe được sau khi bịt loa chắc chắn to bằng âm tại vị trí cực đại giao thoa.",
+      "answer": false
+     },
+     {
+      "text": "Các vị trí nghe to và nghe nhỏ thay đổi liên tục theo thời gian.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Âm rất nhỏ là do hai sóng âm tới đó ngược pha, triệt tiêu nhau; vậy cả hai sóng đều tới.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bịt một loa thì không còn sóng thứ hai để triệt tiêu, âm tại đó to hơn trước.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sau khi bịt chỉ còn biên độ của một sóng $a$, nhỏ hơn biên độ $2a$ tại vị trí cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai loa nối cùng máy phát là hai nguồn kết hợp, nên các vị trí nghe to, nghe nhỏ cố định.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Chỗ nhỏ xíu là do hai sóng ngược pha triệt tiêu, nên phải có cả hai sóng truyền tới đó.",
+     "1": "Bịt một loa thì không còn sóng thứ hai để triệt tiêu, nên tiếng tại đó mạnh lên so với trước.",
+     "2": "Sau khi bịt chỉ còn biên độ một sóng $a$, nhỏ hơn biên độ $2a$ tại chỗ cực đại.",
+     "3": "Hai loa nối cùng máy phát là nguồn kết hợp, nên các vị trí to, nhỏ cố định theo thời gian."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551025,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đề và phương án đạt; lời giải một dòng không bọc <p>, mở \"Theo bài\", thiếu Sai vì và dòng Chọn A.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 0,
+    "options": [
+     "cùng biên độ, cùng bước sóng, truyền ngược chiều nhau",
+     "cùng biên độ, khác bước sóng, truyền ngược chiều nhau",
+     "cùng biên độ, cùng bước sóng, truyền cùng chiều nhau",
+     "khác biên độ, cùng bước sóng, truyền cùng chiều nhau"
+    ],
+    "question": "Sóng dừng là sóng tổng hợp của hai sóng",
+    "difficulty": "de",
+    "explanation": "Theo bài, sóng dừng là tổng hợp của hai sóng cùng biên độ, cùng bước sóng, truyền ngược chiều nhau, thường là sóng tới và sóng phản xạ.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Sóng phản xạ luôn cùng bước sóng với sóng tới; khác bước sóng thì nút, bụng không đứng yên tại chỗ.",
+     "C": "Hai sóng cùng chiều chỉ chồng lên nhau mà đi tiếp, không tạo chỗ đứng yên; sóng dừng cần sóng tới gặp sóng phản xạ ngược chiều.",
+     "D": "Vừa sai chiều truyền vừa sai biên độ; biên độ khác nhau thì tại nút hai sóng không triệt tiêu hoàn toàn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 0,
+    "options": [
+     "cùng biên độ, cùng bước sóng, truyền ngược chiều nhau",
+     "cùng biên độ, khác bước sóng, truyền ngược chiều nhau",
+     "cùng biên độ, cùng bước sóng, truyền cùng chiều nhau",
+     "khác biên độ, cùng bước sóng, truyền cùng chiều nhau"
+    ],
+    "question": "Sóng dừng là sóng tổng hợp của hai sóng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng dừng là tổng hợp của sóng tới và sóng phản xạ: hai sóng cùng biên độ, cùng bước sóng, truyền ngược chiều nhau trên cùng một phương.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B khác bước sóng thì nút, bụng không đứng yên; C, D truyền cùng chiều thì hai sóng chồng lên nhau rồi truyền tiếp, không tạo nút cố định.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Sóng phản xạ luôn cùng bước sóng với sóng tới; khác bước sóng thì nút, bụng không đứng yên tại chỗ.",
+     "C": "Hai sóng cùng chiều chỉ chồng lên nhau mà đi tiếp, không tạo chỗ đứng yên; sóng dừng cần sóng tới gặp sóng phản xạ ngược chiều.",
+     "D": "Vừa sai chiều truyền vừa sai biên độ; biên độ khác nhau thì tại nút hai sóng không triệt tiêu hoàn toàn."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551026,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đề và phương án đạt; lời giải một dòng không bọc <p>, thiếu Sai vì và dòng Chọn C.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 2,
+    "options": [
+     "cùng pha với sóng tới",
+     "vuông pha với sóng tới",
+     "ngược pha với sóng tới",
+     "lệch pha tuỳ theo tần số"
+    ],
+    "question": "Khi sóng truyền trên dây gặp đầu dây buộc chặt vào tường (vật cản cố định), tại điểm phản xạ sóng phản xạ",
+    "difficulty": "de",
+    "explanation": "Đầu cố định không được dao động nên tổng hai sóng tại đó luôn bằng 0, do đó sóng phản xạ ngược pha với sóng tới.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cùng pha là phản xạ trên vật cản tự do; nhầm loại vật cản với đầu dây buộc chặt.",
+     "B": "Vuông pha thì tổng hai sóng tại điểm phản xạ khác 0, trái với việc đầu cố định không dao động.",
+     "D": "Độ lệch pha khi phản xạ do loại vật cản quyết định, không phụ thuộc tần số sóng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 2,
+    "options": [
+     "cùng pha với sóng tới",
+     "vuông pha với sóng tới",
+     "ngược pha với sóng tới",
+     "lệch pha tuỳ theo tần số"
+    ],
+    "question": "Khi sóng truyền trên dây gặp đầu dây buộc chặt vào tường (vật cản cố định), tại điểm phản xạ sóng phản xạ",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đầu dây buộc chặt không dao động được, nên tại đó tổng li độ của sóng tới và sóng phản xạ luôn bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Do đó sóng phản xạ ngược pha với sóng tới tại điểm phản xạ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: cùng pha là trường hợp vật cản tự do; vuông pha thì tổng li độ tại đầu dây khác 0; độ lệch pha khi phản xạ không phụ thuộc tần số.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cùng pha là phản xạ trên vật cản tự do; nhầm loại vật cản với đầu dây buộc chặt.",
+     "B": "Vuông pha thì tổng hai sóng tại điểm phản xạ khác 0, trái với việc đầu cố định không dao động.",
+     "D": "Độ lệch pha khi phản xạ do loại vật cản quyết định, không phụ thuộc tần số sóng."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551029,
+   "tieu_chi": [
+    "B6",
+    "B12"
+   ],
+   "ly_do": "Phương án A dùng \"bước sóng bằng\" lệch cấu trúc \"cùng …\" của các phương án khác; lời giải không bọc <p>, mở \"Bài nêu\", thiếu dòng Chọn B.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "tần số lớn hơn, bước sóng bằng",
+     "cùng tần số, cùng bước sóng",
+     "cùng tần số, bước sóng nhỏ hơn",
+     "tần số nhỏ hơn, bước sóng lớn hơn"
+    ],
+    "question": "So với sóng tới, sóng phản xạ trên sợi dây có",
+    "difficulty": "de",
+    "explanation": "Bài nêu: sóng phản xạ có cùng tần số, cùng bước sóng với sóng tới, chỉ khác pha tuỳ loại vật cản.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Phản xạ không làm đổi tần số, vì tần số do nguồn dao động quyết định.",
+     "C": "Cùng dây thì cùng tốc độ truyền, cùng tần số nên bước sóng phải bằng nhau.",
+     "D": "Sóng phản xạ không đổi tần số, nên trên cùng sợi dây bước sóng cũng không đổi."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sóng dừng",
+    "answer": 1,
+    "options": [
+     "tần số lớn hơn, cùng bước sóng",
+     "cùng tần số, cùng bước sóng",
+     "cùng tần số, bước sóng nhỏ hơn",
+     "tần số nhỏ hơn, bước sóng lớn hơn"
+    ],
+    "question": "So với sóng tới, sóng phản xạ trên sợi dây có",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số sóng do nguồn quyết định nên phản xạ không làm đổi tần số.</p><p class=\"text-base leading-relaxed my-2\">Sóng tới và sóng phản xạ truyền trên cùng sợi dây nên cùng tốc độ $v$; từ $\\lambda = \\dfrac{v}{f}$, bước sóng cũng bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, D cho tần số thay đổi khi phản xạ; C cùng tần số, cùng tốc độ thì bước sóng không thể nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Phản xạ không làm đổi tần số, vì tần số do nguồn dao động quyết định.",
+     "C": "Cùng dây thì cùng tốc độ truyền, cùng tần số nên bước sóng phải bằng nhau.",
+     "D": "Sóng phản xạ không đổi tần số, nên trên cùng sợi dây bước sóng cũng không đổi."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551038,
+   "tieu_chi": [
+    "B8",
+    "B12"
+   ],
+   "ly_do": "Ý d chưa nêu điều kiện dây vẫn có sóng dừng và độ căng không đổi nên chưa sai dứt khoát; lời giải gộp một dòng, chưa tách a)–d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sóng dừng",
+    "question": "Một học sinh buộc một đầu dây thun vào chân ghế, tay giữ căng đầu kia và vung đầu dây lên xuống đều. Dây chia thành những múi vồng lên vồng xuống, có chỗ đứng yên hẳn.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Đầu dây buộc vào chân ghế là một nút sóng.",
+      "answer": true
+     },
+     {
+      "text": "Những chỗ dây đứng yên là nơi không có sóng truyền tới.",
+      "answer": false
+     },
+     {
+      "text": "Mỗi múi giữa hai chỗ đứng yên liên tiếp là một bó sóng dài $\\dfrac{\\lambda}{2}$.",
+      "answer": true
+     },
+     {
+      "text": "Vung tay nhanh hơn thì số múi trên dây giảm.",
+      "answer": false
+     }
+    ],
+    "explanation": "Đầu cố định là nút; nút là nơi hai sóng ngược pha triệt tiêu chứ không phải vắng sóng; mỗi bó dài $\\dfrac{\\lambda}{2}$; vung nhanh hơn (tần số lớn) thì số múi tăng.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Đầu buộc chặt không dao động được và sóng phản xạ ngược pha tại đó, nên chắc chắn đó là nút.",
+     "1": "Hai sóng vẫn truyền tới chỗ đứng yên nhưng ngược pha nhau, cộng lại bằng 0, nên đó không phải chỗ vắng sóng.",
+     "2": "Hai nút liên tiếp cách nhau đúng $\\dfrac{\\lambda}{2}$, nên mỗi múi giữa chúng dài nửa bước sóng.",
+     "3": "Vung nhanh hơn là tăng tần số, bước sóng giảm, nên cùng chiều dài dây chứa được nhiều múi hơn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sóng dừng",
+    "question": "Một học sinh buộc một đầu dây thun vào chân ghế, tay giữ căng đầu kia và vung đầu dây lên xuống đều. Dây chia thành những múi vồng lên vồng xuống, có chỗ đứng yên hẳn.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Đầu dây buộc vào chân ghế là một nút sóng.",
+      "answer": true
+     },
+     {
+      "text": "Những chỗ dây đứng yên là nơi không có sóng truyền tới.",
+      "answer": false
+     },
+     {
+      "text": "Mỗi múi giữa hai chỗ đứng yên liên tiếp là một bó sóng dài $\\dfrac{\\lambda}{2}$.",
+      "answer": true
+     },
+     {
+      "text": "Vung tay nhanh hơn mà dây vẫn có sóng dừng (độ căng dây không đổi) thì số múi trên dây giảm.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đầu buộc chặt không dao động được, sóng phản xạ ngược pha tại đó nên đó là nút.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sóng tới và sóng phản xạ vẫn truyền tới chỗ đứng yên nhưng ngược pha, triệt tiêu nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hai nút liên tiếp cách nhau $\\dfrac{\\lambda}{2}$ nên mỗi múi dài nửa bước sóng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vung nhanh hơn là tăng tần số $f$; tốc độ $v$ không đổi nên $\\lambda = \\dfrac{v}{f}$ giảm, cùng chiều dài dây có nhiều múi hơn, chứ không phải ít hơn.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Đầu buộc chặt không dao động được và sóng phản xạ ngược pha tại đó, nên chắc chắn đó là nút.",
+     "1": "Hai sóng vẫn truyền tới chỗ đứng yên nhưng ngược pha nhau, cộng lại bằng 0, nên đó không phải chỗ vắng sóng.",
+     "2": "Hai nút liên tiếp cách nhau đúng $\\dfrac{\\lambda}{2}$, nên mỗi múi giữa chúng dài nửa bước sóng.",
+     "3": "Vung nhanh hơn là tăng tần số, bước sóng giảm, nên cùng chiều dài dây chứa được nhiều múi hơn."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

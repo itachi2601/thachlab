@@ -1,0 +1,395 @@
+[
+ {
+  "id": 95,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý đọc phương trình, bốn phương án cùng cấu trúc, nhiễu là lỗi nhầm A với v_max, 2A, T."
+ },
+ {
+  "id": 3350,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu x=ωAcos(tφ+A), x=tcos(ωA+φ) xếp đại lượng vô nghĩa, không ứng lỗi hiểu nào; \"Acos\" chưa viết \\cos.",
+  "moi": {
+   "options": [
+    "$x=A\\cos(\\omega t+\\varphi)$.",
+    "$x=\\omega A\\cos(\\omega t+\\varphi)$.",
+    "$x=A\\cos(\\varphi t+\\omega)$.",
+    "$x=A\\cos(\\omega t)+\\varphi$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ của dao động điều hoà là hàm côsin của thời gian: biên độ $A$ đứng trước hàm côsin, pha dao động $(\\omega t+\\varphi)$ nằm trong hàm côsin.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức đúng: $x=A\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\omega A$ là tốc độ cực đại, không phải biên độ của li độ; $\\varphi t+\\omega$ đảo vai trò tần số góc và pha ban đầu; đặt $\\varphi$ ra ngoài hàm côsin thì $\\varphi$ không còn là pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm biên độ li độ với tốc độ cực đại $\\omega A$.",
+    "C": "Đảo vai trò tần số góc $\\omega$ và pha ban đầu $\\varphi$ trong pha dao động.",
+    "D": "Đặt pha ban đầu ra ngoài hàm côsin; $\\varphi$ phải nằm trong pha $(\\omega t+\\varphi)$."
+   }
+  }
+ },
+ {
+  "id": 3400,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp án A đúng (A=4 cm, T=0,2 s, φ=2π/3) nhưng nhãn trục t trên hình ghi \"2,2/12\" (đúng ra 11/60 s) và đề viết \"độ dời của dao động x\"; cần vẽ lại nhãn hình — không sửa được trong phạm vi chữ."
+ },
+ {
+  "id": 3407,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Biên độ, chu kì viết trong \\mathrm{} dính chữ (A=8cm, 0,2s); ý c lặp lại bối cảnh; lời giải ý c tách hai đoạn.",
+  "moi": {
+   "question": "<p>Một vật dao động điều hoà với biên độ $A = 8$ cm và chu kì $T = 0{,}2$ s. Chọn gốc thời gian lúc vật qua vị trí cân bằng theo chiều âm.</p>",
+   "statements": [
+    {
+     "text": "Chiều dài quỹ đạo của dao động là 16 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc của dao động là $5\\pi$ rad/s.",
+     "answer": false
+    },
+    {
+     "text": "Pha ban đầu của dao động là $-\\dfrac{\\pi}{2}$ rad.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình dao động của vật là $x=8\\cos\\left(10\\pi t+\\dfrac{\\pi}{2}\\right)$ (cm).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Có $A = 8$ cm, $T = 0{,}2$ s; pha ban đầu xác định từ $x_0$ và dấu của $v_0$ lúc $t=0$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Chiều dài quỹ đạo $L = 2A = 16$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\omega = \\dfrac{2\\pi}{T} = \\dfrac{2\\pi}{0{,}2} = 10\\pi$ rad/s, chứ không phải $5\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lúc $t = 0$ có $x_0 = 0$ và $v_0 = -\\omega A\\sin\\varphi \\lt 0$ nên $\\sin\\varphi \\gt 0$, pha ban đầu $\\varphi = +\\dfrac{\\pi}{2}$ rad, chứ không phải $-\\dfrac{\\pi}{2}$ rad.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $x = 8\\cos\\left(10\\pi t + \\dfrac{\\pi}{2}\\right)$ cm.</p>"
+  }
+ },
+ {
+  "id": 3409,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a, b, d viết đơn vị trong \\mathrm{} dính số (\"4cm\", \"50Hz\", \"4cos\"); lời giải dồn bốn ý trong một đoạn, ghi \"a.\" thay \"a)\".",
+  "moi": {
+   "question": "<p>Hình bên là đồ thị li độ $x$ theo thời gian $t$ của một vật dao động điều hoà.</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><g stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.15\"><line x1=\"108.3\" y1=\"26\" x2=\"108.3\" y2=\"220\"/><line x1=\"148.5\" y1=\"26\" x2=\"148.5\" y2=\"220\"/><line x1=\"188.8\" y1=\"26\" x2=\"188.8\" y2=\"220\"/><line x1=\"229.0\" y1=\"26\" x2=\"229.0\" y2=\"220\"/><line x1=\"269.2\" y1=\"26\" x2=\"269.2\" y2=\"220\"/><line x1=\"309.5\" y1=\"26\" x2=\"309.5\" y2=\"220\"/><line x1=\"349.7\" y1=\"26\" x2=\"349.7\" y2=\"220\"/><line x1=\"389.9\" y1=\"26\" x2=\"389.9\" y2=\"220\"/><line x1=\"52\" y1=\"45.4\" x2=\"406\" y2=\"45.4\"/><line x1=\"52\" y1=\"200.6\" x2=\"406\" y2=\"200.6\"/></g><line x1=\"44\" y1=\"123.0\" x2=\"420\" y2=\"123.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"420,123.0 411,119.0 411,127.0\" fill=\"currentColor\"/><line x1=\"68.1\" y1=\"228\" x2=\"68.1\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"68.1,14 64.1,23 72.1,23\" fill=\"currentColor\"/><text x=\"422.0\" y=\"116.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">t (ms)</text><text x=\"76.1\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >x (cm)</text><text x=\"56.1\" y=\"137.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><line x1=\"108.3\" y1=\"119.0\" x2=\"108.3\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"108.3\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">5</text><line x1=\"148.5\" y1=\"119.0\" x2=\"148.5\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"148.5\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">10</text><line x1=\"188.8\" y1=\"119.0\" x2=\"188.8\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"188.8\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">15</text><line x1=\"229.0\" y1=\"119.0\" x2=\"229.0\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"229.0\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">20</text><line x1=\"269.2\" y1=\"119.0\" x2=\"269.2\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"269.2\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">25</text><line x1=\"309.5\" y1=\"119.0\" x2=\"309.5\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"309.5\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">30</text><line x1=\"349.7\" y1=\"119.0\" x2=\"349.7\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"349.7\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">35</text><line x1=\"389.9\" y1=\"119.0\" x2=\"389.9\" y2=\"127.0\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"389.9\" y=\"138.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"middle\">40</text><line x1=\"64.1\" y1=\"45.4\" x2=\"72.1\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"61.1\" y=\"49.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"64.1\" y1=\"200.6\" x2=\"72.1\" y2=\"200.6\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"61.1\" y=\"204.6\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">-4</text><polyline points=\"52.0,49.2 54.2,48.2 56.4,47.4 58.6,46.7 60.9,46.2 63.1,45.8 65.3,45.5 67.5,45.4 69.7,45.4 71.9,45.6 74.1,45.9 76.3,46.4 78.5,47.0 80.8,47.8 83.0,48.7 85.2,49.7 87.4,50.8 89.6,52.2 91.8,53.6 94.0,55.1 96.3,56.8 98.5,58.6 100.7,60.6 102.9,62.6 105.1,64.8 107.3,67.1 109.5,69.4 111.7,71.9 114.0,74.5 116.2,77.1 118.4,79.9 120.6,82.7 122.8,85.6 125.0,88.6 127.2,91.6 129.4,94.7 131.7,97.9 133.9,101.1 136.1,104.3 138.3,107.6 140.5,110.9 142.7,114.2 144.9,117.5 147.1,120.9 149.3,124.2 151.6,127.6 153.8,130.9 156.0,134.2 158.2,137.5 160.4,140.8 162.6,144.1 164.8,147.3 167.1,150.4 169.3,153.5 171.5,156.6 173.7,159.6 175.9,162.5 178.1,165.3 180.3,168.1 182.5,170.8 184.8,173.4 187.0,175.9 189.2,178.3 191.4,180.6 193.6,182.8 195.8,184.9 198.0,186.8 200.2,188.7 202.4,190.4 204.7,192.0 206.9,193.5 209.1,194.8 211.3,196.0 213.5,197.1 215.7,198.0 217.9,198.8 220.2,199.4 222.4,199.9 224.6,200.3 226.8,200.5 229.0,200.6 231.2,200.5 233.4,200.3 235.6,199.9 237.8,199.4 240.1,198.8 242.3,198.0 244.5,197.1 246.7,196.0 248.9,194.8 251.1,193.5 253.3,192.0 255.6,190.4 257.8,188.7 260.0,186.8 262.2,184.9 264.4,182.8 266.6,180.6 268.8,178.3 271.0,175.9 273.3,173.4 275.5,170.8 277.7,168.1 279.9,165.3 282.1,162.5 284.3,159.6 286.5,156.6 288.7,153.5 290.9,150.4 293.2,147.3 295.4,144.1 297.6,140.8 299.8,137.5 302.0,134.2 304.2,130.9 306.4,127.6 308.6,124.2 310.9,120.9 313.1,117.5 315.3,114.2 317.5,110.9 319.7,107.6 321.9,104.3 324.1,101.1 326.4,97.9 328.6,94.7 330.8,91.6 333.0,88.6 335.2,85.6 337.4,82.7 339.6,79.9 341.8,77.1 344.1,74.5 346.3,71.9 348.5,69.4 350.7,67.1 352.9,64.8 355.1,62.6 357.3,60.6 359.5,58.6 361.8,56.8 364.0,55.1 366.2,53.6 368.4,52.2 370.6,50.8 372.8,49.7 375.0,48.7 377.2,47.8 379.4,47.0 381.7,46.4 383.9,45.9 386.1,45.6 388.3,45.4 390.5,45.4 392.7,45.5 394.9,45.8 397.1,46.2 399.4,46.7 401.6,47.4 403.8,48.2 406.0,49.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+   "statements": [
+    {
+     "text": "Biên độ dao động là 4 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tần số của dao động là 50 Hz.",
+     "answer": false
+    },
+    {
+     "text": "Pha ban đầu của dao động là 0 rad.",
+     "answer": true
+    },
+    {
+     "text": "Phương trình dao động của vật là $x = 4\\cos(50\\pi t)$ ($x$ tính bằng cm, $t$ tính bằng s).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ là li độ cực đại; chu kì là khoảng thời gian giữa hai lần liên tiếp vật ở biên dương.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Li độ cực đại là 4 cm nên $A = 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Vật ở biên dương lúc $t = 0$ và lúc $t = 40$ ms nên $T = 0{,}04$ s, $f = \\dfrac{1}{T} = 25$ Hz, chứ không phải 50 Hz.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Lúc $t = 0$ vật ở biên dương: $x_0 = A$ nên $\\cos\\varphi = 1$, $\\varphi = 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\omega = 2\\pi f = 50\\pi$ rad/s nên $x = 4\\cos(50\\pi t)$ cm.</p>"
+  }
+ },
+ {
+  "id": 3530,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý đọc trạng thái ban đầu từ φ=0, nhiễu đối xứng biên/VTCB và chiều; lời giải đủ."
+ },
+ {
+  "id": 3542,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp án tự giải khớp (A=10 cm, T=0,5 s, φ=-2π/3); nhiễu lấy li độ cuối làm biên độ và đổi dấu pha."
+ },
+ {
+  "id": 3543,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Nhiễu lấy chiều dài quỹ đạo làm biên độ và đổi dấu pha — lỗi thật; trình bày chuẩn."
+ },
+ {
+  "id": 3544,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp án B khớp (A=4 cm, ω=20π, φ=2π/3); nhiễu nhầm quỹ đạo với biên độ, nhầm dấu pha."
+ },
+ {
+  "id": 3559,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý b \"Sau một phần tư chu kì\" mơ hồ mốc thời gian; lời giải ý b lập luận chung (vuông pha vẫn có lúc cùng li độ) thay vì tính.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Ở cùng một thời điểm, hai con lắc đơn dao động vuông pha nhau.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm $t = \\dfrac{T}{4}$, hai con lắc có cùng li độ.",
+     "answer": false
+    },
+    {
+     "text": "Nếu con lắc thứ hai dao động sớm pha hơn con lắc thứ nhất thì pha ban đầu của con lắc thứ hai là $\\pi$ rad.",
+     "answer": true
+    },
+    {
+     "text": "Nếu con lắc thứ hai dao động trễ pha hơn con lắc thứ nhất thì phương trình dao động của con lắc thứ hai là $x=20\\cos(20\\pi t)$ (cm).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lệch thời gian $\\dfrac{T}{4}$ ứng với độ lệch pha $\\Delta\\varphi=2\\pi\\dfrac{\\Delta t}{T}=\\dfrac{\\pi}{2}$ rad.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Độ lệch pha $\\dfrac{\\pi}{2}$ nên hai dao động vuông pha.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại $t=\\dfrac{T}{4}$ pha của con lắc thứ nhất là $\\dfrac{\\pi}{2}+\\dfrac{\\pi}{2}=\\pi$ nên $x_1=-20$ cm; pha của con lắc thứ hai là $\\dfrac{\\pi}{2}$ hoặc $\\dfrac{3\\pi}{2}$ nên $x_2=0$; li độ khác nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Sớm pha hơn: $\\varphi_2=\\varphi_1+\\dfrac{\\pi}{2}=\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Trễ pha hơn: $\\varphi_2=\\varphi_1-\\dfrac{\\pi}{2}=0$ nên $x_2=20\\cos(20\\pi t)$ cm.</p>"
+  }
+ },
+ {
+  "id": 3560,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề viết \"biên độ bằng quỹ đạo chuyển động\" thiếu chữ \"chiều dài\", dễ hiểu sai.",
+  "moi": {
+   "question": "<p>Cho hai con lắc đơn dao động điều hòa. Phương trình dao động của con lắc thứ nhất là $x=5\\cos\\left(10\\pi t-\\dfrac{\\pi}{6}\\right)$ (cm). Con lắc thứ hai có cùng tần số, biên độ bằng chiều dài quỹ đạo của con lắc thứ nhất, nhưng sớm pha $\\dfrac{\\pi}{2}$ so với con lắc thứ nhất.</p>"
+  }
+ },
+ {
+  "id": 3659,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức vận tốc, nhiễu là lỗi đạo hàm cos (mất dấu, giữ cos) — đúng kiểu đề Bộ."
+ },
+ {
+  "id": 3701,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh một vật + 4 ý từ nhận biết tới vận dụng, 3 đúng 1 sai, tự tính khớp (A=5√2 cm, φ=-π/4)."
+ },
+ {
+  "id": 3723,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Yêu cầu làm tròn ghi \"một chữ số thập phân\" chưa theo cách nói đề Bộ.",
+  "moi": {
+   "question": "<p>Phương trình vận tốc của một vật dao động điều hoà là $v = 120\\cos(20t)$ (cm/s), với $t$ đo bằng giây. Vào thời điểm $t = \\dfrac{T}{6}$ ($T$ là chu kì dao động) thì vật có li độ là bao nhiêu cm? (làm tròn kết quả đến chữ số hàng phần mười).</p>"
+  }
+ },
+ {
+  "id": 684040,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu \"0\" không ứng lỗi nào; phương trình viết \"4cos\", dấu trừ Unicode. Thay bằng π/6 (lỗi lấy hiệu bỏ dấu âm của φ1).",
+  "moi": {
+   "question": "Hai dao động điều hoà có phương trình lần lượt là $x_1=4\\cos\\left(2\\pi t-\\dfrac{\\pi}{3}\\right)$ (cm) và $x_2=3\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)$ (cm). Độ lệch pha giữa hai dao động là",
+   "options": [
+    "$\\dfrac{5\\pi}{6}$.",
+    "$-\\dfrac{\\pi}{3}$.",
+    "$\\dfrac{\\pi}{6}$.",
+    "$\\dfrac{\\pi}{2}$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng tần số, độ lệch pha bằng hiệu hai pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi=\\varphi_2-\\varphi_1=\\dfrac{\\pi}{2}-\\left(-\\dfrac{\\pi}{3}\\right)=\\dfrac{5\\pi}{6}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{3}$ là bỏ dấu âm của $\\varphi_1$; $-\\dfrac{\\pi}{3}$ và $\\dfrac{\\pi}{2}$ chỉ là pha ban đầu của từng dao động.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy pha ban đầu $\\varphi_1$ làm độ lệch pha.",
+    "C": "Trừ hai pha nhưng bỏ dấu âm của $\\varphi_1=-\\dfrac{\\pi}{3}$.",
+    "D": "Lấy pha ban đầu $\\varphi_2$ làm độ lệch pha."
+   }
+  }
+ },
+ {
+  "id": 684913,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Tổng hợp hai dao động cùng phương cùng tần số không thuộc yêu cầu cần đạt chương Dao động lớp 11 (GDPT 2018)."
+ },
+ {
+  "id": 1152572,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B3"
+  ],
+  "ly_do": "Đề viết \"0,5m\", \"π2=10\", \"ta đưa\"; câu mở đầu thiếu chủ ngữ rõ.",
+  "moi": {
+   "question": "Hình bên mô tả thí nghiệm con lắc lò xo nằm ngang. Bỏ qua ma sát và lực cản. Ban đầu, đưa vật nặng đến vị trí lò xo biến dạng 0,5 m rồi thả nhẹ. Lấy $\\pi^2=10$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215817250-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Tốc độ của vật nặng khi qua vị trí cân bằng có giá trị 50π cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Vật nặng dao động điều hòa với biên độ 5 cm.",
+     "answer": false
+    },
+    {
+     "text": "Khi vật qua vị trí lò xo nén 40 cm thì tốc độ của vật có giá trị là 30π cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Vật nặng dao động điều hòa với chu kì 2 s.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1152580,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề trộn chữ trơn và LaTeX (S2, S1/$S_2$, <br> giữa câu); lời giải kiểm \"2θ<π\" sai điều kiện, phải là 2θ≤π/2.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x=A\\cos\\left(2\\pi t-\\dfrac{\\pi}{2}\\right)$, $t$ tính bằng giây. Gọi $S_1$ là quãng đường vật đi được trong khoảng thời gian $\\Delta t$ kể từ thời điểm ban đầu, $S_2$ là quãng đường vật đi được trong khoảng thời gian $\\Delta t$ tiếp theo. Biết trong cả hai khoảng thời gian vật chưa đổi chiều chuyển động và $\\dfrac{S_1}{S_2}=2$. Giá trị của $\\Delta t$ bằng bao nhiêu ms (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình $x=A\\cos\\left(2\\pi t-\\dfrac{\\pi}{2}\\right)=A\\sin(2\\pi t)$: $\\omega=2\\pi$ rad/s, tại $t=0$ vật ở vị trí cân bằng và đi theo chiều dương.</p><p class=\"text-base leading-relaxed my-2\">Đặt $\\theta=\\omega\\Delta t$. Vật chưa đổi chiều nên quãng đường bằng độ biến thiên li độ: $S_1=A\\sin\\theta$, $S_2=A(\\sin 2\\theta-\\sin\\theta)$.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện $S_1=2S_2$: $3\\sin\\theta=2\\sin 2\\theta=4\\sin\\theta\\cos\\theta$, suy ra $\\cos\\theta=\\dfrac{3}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\theta=\\arccos 0{,}75\\approx 0{,}7227$ rad. Kiểm tra: $2\\theta\\approx 1{,}445$ rad $\\lt\\dfrac{\\pi}{2}$ nên vật chưa tới biên, chưa đổi chiều, thoả đề.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{\\theta}{\\omega}=\\dfrac{0{,}7227}{2\\pi}\\approx 0{,}115$ s $=115$ ms.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 115 ms.</p>"
+  }
+ },
+ {
+  "id": 1153505,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình viết \"10cos\", dấu trừ Unicode, đơn vị (cm) nằm trong công thức.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x=10\\cos\\left(2\\pi t-\\dfrac{\\pi}{6}\\right)$ (cm), $t$ tính bằng s. Quãng đường vật đi được kể từ lúc $t = 0$ đến lúc $t = 2{,}5$ s là"
+  }
+ },
+ {
+  "id": 1153513,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Nhiễu nhầm ω=2π với T=2 s và đổi dấu pha — lỗi thật; đáp án D tự giải khớp."
+ },
+ {
+  "id": 1154023,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B11"
+  ],
+  "ly_do": "Hai phương án viết \"x = 2cm.\", hai phương án chỉ có số dính đơn vị \"2√3cm\" — không cùng cấu trúc; đề hỏi \"tọa độ\" thay vì li độ.",
+  "moi": {
+   "question": "Một vật dao động điều hoà có phương trình $x = 4\\cos\\left(10\\pi t + \\dfrac{\\pi}{3}\\right)$ (cm). Tại thời điểm $t = 0$, li độ của vật là",
+   "options": [
+    "$-2\\sqrt{3}$ cm.",
+    "$2\\sqrt{3}$ cm.",
+    "2 cm.",
+    "$-2$ cm."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1159266,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn câu 3350 (biểu thức li độ); giữ 3350."
+ },
+ {
+  "id": 1159379,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Thay t vào phương trình, đáp án D khớp (pha π); trình bày đủ."
+ },
+ {
+  "id": 1161640,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 3350 (nhận dạng biểu thức li độ), nhiễu tan/cot không phải hiểu lầm kinh điển; giữ 3350."
+ },
+ {
+  "id": 1161892,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Công thức bị cắt: \"x = Acos(ωt +  $\\frac{\\pi }{2})$\" nửa chữ trơn nửa LaTeX.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x = A\\cos\\left(\\omega t + \\dfrac{\\pi}{2}\\right)$. Nếu chọn gốc toạ độ O tại vị trí cân bằng của vật thì gốc thời gian $t = 0$ là lúc vật"
+  }
+ },
+ {
+  "id": 1161899,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp án A khớp (pha π/6); nhiễu 2 cm là li độ lúc t=0 — lỗi quên ωt thật."
+ },
+ {
+  "id": 1161906,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B8"
+  ],
+  "ly_do": "Ý c lặp vị trí thả (\"Ở vị trí lò xo giãn 4,5 cm\") gây rối; đơn vị $m/s^2$ in nghiêng.",
+  "moi": {
+   "question": "Một lò xo có độ cứng k = 40 N/m một đầu được treo cố định, đầu kia gắn một vật nặng có khối lượng 0,1 kg. Từ vị trí cân bằng, kéo vật theo phương thẳng đứng xuống dưới để lò xo giãn 4,5 cm rồi thả cho vật dao động điều hòa. Lấy $g = 10$ m/s².",
+   "statements": [
+    {
+     "text": "Chu kì của con lắc lò xo được tính bởi công thức  $T=2\\pi \\sqrt{\\frac{m}{k}}$ .",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc của dao động có giá trị là 20 rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ dao động của vật là 4,5 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ của vật khi lò xo giãn 1,5 cm có giá trị là  $20\\sqrt3$  cm/s.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1162740,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đáp án D khớp (Δθ=7π/6); nhiễu 1/8 s là đi ngược chiều, 5/24 s thiếu đoạn đầu — lỗi thật."
+ },
+ {
+  "id": 1163094,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải mỗi ý tách 2–3 đoạn và in đậm, trái quy tắc mỗi ý một đoạn.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=5\\sqrt2\\cos\\left(\\dfrac{\\pi}{2}t+\\dfrac{\\pi}{4}\\right)$ cm: $A=5\\sqrt2$ cm, $\\omega=\\dfrac{\\pi}{2}$ rad/s, $\\varphi=\\dfrac{\\pi}{4}$ rad, $T=\\dfrac{2\\pi}{\\omega}=4$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Pha ban đầu là $\\varphi=\\dfrac{\\pi}{4}$ rad.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại $t=0$: $v=-A\\omega\\sin\\dfrac{\\pi}{4}\\lt 0$ nên vật chuyển động theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trong một chu kì vật đi được $s=4A=20\\sqrt2$ cm, chứ không phải $10\\sqrt2$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vật qua vị trí cân bằng lần đầu khi pha bằng $\\dfrac{\\pi}{2}$, tức $t=0{,}5$ s; lúc $t=2{,}5$ s pha bằng $\\dfrac{3\\pi}{2}$, đó là lần thứ hai chứ không phải lần đầu.</p>"
+  }
+ },
+ {
+  "id": 1163100,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phần III một dữ kiện, có yêu cầu làm tròn và đơn vị; đáp số 42 cm/s tự tính khớp."
+ }
+]

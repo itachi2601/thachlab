@@ -1,0 +1,707 @@
+[
+ {
+  "id": 5929,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "1",
+   "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=200$ gam, dây treo chiều dài $l=100$ cm. Kéo con lắc ra khỏi vị trí cân bằng một góc $60°$ rồi buông ra không vận tốc đầu. Lấy $g=10$ m/s$^2$. Năng lượng dao động của vật là bao nhiêu J?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 0{,}2$ kg, $l = 1$ m, $\\alpha_0 = 60^\\circ$ nên $\\cos60^\\circ = 0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}2\\cdot10\\cdot1\\cdot(1-0{,}5) = 1$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5932,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "2,5",
+   "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=0,2$ kg, dao động nhỏ với biên độ $s_0=5$ cm và chu kì $T=2$ s. Lấy $g=\\pi^2=10$ m/s$^2$. Cơ năng của con lắc là bao nhiêu mJ?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc đơn dao động nhỏ: $W = \\dfrac{1}{2}m\\omega^2s_0^2$ với $\\omega = \\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\dfrac{2\\pi}{2} = \\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot0{,}2\\cdot\\pi^2\\cdot0{,}05^2 = \\dfrac{1}{2}\\cdot0{,}2\\cdot10\\cdot0{,}0025 = 2{,}5.10^{-3}$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}5$ mJ.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5936,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "2,25",
+   "question": "<p>Hai chất điểm có khối lượng lần lượt là $m_1$, $m_2$ dao động điều hòa cùng phương, cùng tần số. Đồ thị biểu diễn động năng của $m_1$ và thế năng của $m_2$ theo li độ như hình vẽ: đường ứng với $E_{d1}$ (parabol lõm xuống) cắt trục hoành tại $x=\\pm4$ cm ($A_1=4$ cm), đường ứng với $E_{t2}$ (parabol lõm lên) mở rộng tới $x=\\pm6$ cm ($A_2=6$ cm).</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 160\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"150\" y1=\"140\" x2=\"150\" y2=\"15\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"140\" x2=\"280\" y2=\"140\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M55 140 Q 150 20 245 140\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/>\n<path d=\"M20 140 Q 150 -10 280 140\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\" opacity=\"0.9\"/>\n<text x=\"255\" y=\"155\" fill=\"currentColor\" font-size=\"11\">x</text>\n<text x=\"6\" y=\"15\" fill=\"currentColor\" font-size=\"11\">E</text>\n<text x=\"190\" y=\"60\" fill=\"#34D399\" font-size=\"11\">E_d1</text>\n<text x=\"240\" y=\"120\" fill=\"#60A5FA\" font-size=\"11\">E_t2</text>\n</svg><figcaption>$A_1=4$ cm (đường $E_{d1}$), $A_2=6$ cm (đường $E_{t2}$)</figcaption></figure>\n<p>Tỉ số $m_1/m_2$ là bao nhiêu? (lấy số thập phân)</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng hai vật bằng nhau (cùng điểm cực trị trên đồ thị): $\\frac12m_1\\omega^2A_1^2=\\frac12m_2\\omega^2A_2^2\\Rightarrow \\frac{m_1}{m_2}=\\frac{A_2^2}{A_1^2}=\\left(\\frac64\\right)^2=2,25$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5938,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,16",
+   "question": "<p>Một vật có khối lượng 2 kg dao động điều hòa có đồ thị vận tốc - thời gian cho thấy tốc độ cực đại của vật là 0,4 m/s. Động năng cực đại của vật trong quá trình dao động là bao nhiêu J?</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><g stroke=\"currentColor\" stroke-width=\"0.6\" opacity=\"0.15\"><line x1=\"52\" y1=\"45.4\" x2=\"406\" y2=\"45.4\"/><line x1=\"52\" y1=\"200.6\" x2=\"406\" y2=\"200.6\"/></g><line x1=\"44\" y1=\"123.0\" x2=\"420\" y2=\"123.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"420,123.0 411,119.0 411,127.0\" fill=\"currentColor\"/><line x1=\"52.0\" y1=\"228\" x2=\"52.0\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"52.0,14 48.0,23 56.0,23\" fill=\"currentColor\"/><text x=\"422.0\" y=\"116.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">t (s)</text><text x=\"60.0\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >v (m/s)</text><text x=\"40.0\" y=\"137.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><line x1=\"48.0\" y1=\"45.4\" x2=\"56.0\" y2=\"45.4\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"45.0\" y=\"49.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">0,4</text><line x1=\"48.0\" y1=\"200.6\" x2=\"56.0\" y2=\"200.6\" stroke=\"currentColor\" stroke-width=\"1.4\"/><text x=\"45.0\" y=\"204.6\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">-0,4</text><polyline points=\"52.0,45.4 54.2,45.6 56.4,46.4 58.6,47.5 60.9,49.2 63.1,51.3 65.3,53.9 67.5,56.8 69.7,60.2 71.9,64.0 74.1,68.1 76.3,72.6 78.5,77.4 80.8,82.5 83.0,87.8 85.2,93.3 87.4,99.0 89.6,104.9 91.8,110.9 94.0,116.9 96.3,123.0 98.5,129.1 100.7,135.1 102.9,141.1 105.1,147.0 107.3,152.7 109.5,158.2 111.7,163.5 113.9,168.6 116.2,173.4 118.4,177.9 120.6,182.0 122.8,185.8 125.0,189.2 127.2,192.1 129.4,194.7 131.7,196.8 133.9,198.5 136.1,199.6 138.3,200.4 140.5,200.6 142.7,200.4 144.9,199.6 147.1,198.5 149.4,196.8 151.6,194.7 153.8,192.1 156.0,189.2 158.2,185.8 160.4,182.0 162.6,177.9 164.8,173.4 167.1,168.6 169.3,163.5 171.5,158.2 173.7,152.7 175.9,147.0 178.1,141.1 180.3,135.1 182.5,129.1 184.8,123.0 187.0,116.9 189.2,110.9 191.4,104.9 193.6,99.0 195.8,93.3 198.0,87.8 200.2,82.5 202.4,77.4 204.7,72.6 206.9,68.1 209.1,64.0 211.3,60.2 213.5,56.8 215.7,53.9 217.9,51.3 220.2,49.2 222.4,47.5 224.6,46.4 226.8,45.6 229.0,45.4 231.2,45.6 233.4,46.4 235.6,47.5 237.8,49.2 240.1,51.3 242.3,53.9 244.5,56.8 246.7,60.2 248.9,64.0 251.1,68.1 253.3,72.6 255.5,77.4 257.8,82.5 260.0,87.8 262.2,93.3 264.4,99.0 266.6,104.9 268.8,110.9 271.0,116.9 273.3,123.0 275.5,129.1 277.7,135.1 279.9,141.1 282.1,147.0 284.3,152.7 286.5,158.2 288.7,163.5 291.0,168.6 293.2,173.4 295.4,177.9 297.6,182.0 299.8,185.8 302.0,189.2 304.2,192.1 306.4,194.7 308.6,196.8 310.9,198.5 313.1,199.6 315.3,200.4 317.5,200.6 319.7,200.4 321.9,199.6 324.1,198.5 326.4,196.8 328.6,194.7 330.8,192.1 333.0,189.2 335.2,185.8 337.4,182.0 339.6,177.9 341.8,173.4 344.1,168.6 346.3,163.5 348.5,158.2 350.7,152.7 352.9,147.0 355.1,141.1 357.3,135.1 359.5,129.1 361.8,123.0 364.0,116.9 366.2,110.9 368.4,104.9 370.6,99.0 372.8,93.3 375.0,87.8 377.2,82.5 379.4,77.4 381.7,72.6 383.9,68.1 386.1,64.0 388.3,60.2 390.5,56.8 392.7,53.9 394.9,51.3 397.1,49.2 399.4,47.5 401.6,46.4 403.8,45.6 406.0,45.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dao động điều hòa, động năng cực đại bằng cơ năng và $W_{đ,max}=\\dfrac12 m v_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị $v-t$: $v_{max}=0{,}4$ m/s; khối lượng $m=2$ kg.</p><p class=\"text-base leading-relaxed my-2\">$W_{đ,max}=\\dfrac12\\cdot 2\\cdot 0{,}4^2=0{,}16$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}16$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684055,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "mωA2.",
+    "mω2A2.",
+    "$\\frac{1}{2}m\\omega^2A^2$ .",
+    "$\\frac{1}{2}m\\omega A^2$ ."
+   ],
+   "question": "Một vật có khối lượng m dao động điều hòa theo phương ngang với phương trình $x=Acos\\omega t.$ Mốc tính thế năng ở vị trí cân bằng. Cơ năng của con lắc là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc lò xo ngang, bỏ qua ma sát nên cơ năng bảo toàn, bằng thế năng cực đại tại biên (mốc ở vị trí cân bằng): $W=\\dfrac{1}{2}kA^2$ với $k=m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án $m\\omega A^2$ có đơn vị kg·s$^{-1}$·m$^2$, không phải jun. $m\\omega^2A^2$ thiếu hệ số $\\dfrac12$, lớn gấp hai lần cơ năng thật. $\\dfrac12m\\omega A^2$ lại không bình phương $\\omega$ nên cũng sai thứ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152573,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Một con lắc đơn dao động điều hòa.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cơ năng của vật năng luôn bảo toàn trong quá trình vật dao động.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì dao động của vật tỉ lệ thuận với chiều dài dây treo.",
+     "answer": false
+    },
+    {
+     "text": "Khi vật nặng đi từ vị trí thấp nhất lên vị trí cao nhất thì vật nặng sẽ chuyển động nhanh dần.",
+     "answer": false
+    },
+    {
+     "text": "Khi động năng của vật tăng lên thì thế năng của vật sẽ giảm đi.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Khi bỏ qua ma sát và lực cản của môi trường, con lắc đơn chỉ chịu tác dụng của trọng lực (thế) và lực căng dây (không sinh công), nên cơ năng $W = W_d + W_t$ được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Chu kì của con lắc đơn là $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, tức $T$ tỉ lệ với $\\sqrt{l}$ (căn bậc hai của chiều dài), không tỉ lệ thuận với $l$.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi đi từ vị trí thấp nhất (vận tốc cực đại) lên vị trí biên (vận tốc bằng 0), động năng giảm nên vật chuyển động chậm dần, không phải nhanh dần.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Vì cơ năng không đổi: $W_d + W_t = W$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_t = W - W_d$. Khi $W_d$ tăng thì $W_t$ giảm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152855,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "cực đại.",
+    "cực tiểu.",
+    "bằng động năng.",
+    "bằng thế năng."
+   ],
+   "question": "(NB) Khi vật dao động điều hoà chuyển động qua vị trí cân bằng, cơ năng của vật",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc dao động điều hòa được bảo toàn: $W = W_t + W_d = \\text{const}$, không phụ thuộc vị trí của vật.</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng, li độ $x = 0$ nên thế năng $W_t = \\dfrac{1}{2}kx^2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $W = W_d$, tức cơ năng bằng động năng (đạt giá trị cực đại $W_{d,\\max}$).</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là C. Phương án A sai vì cơ năng luôn không đổi, không phải \"cực đại\" riêng tại vị trí cân bằng. Phương án B sai vì cơ năng không bao giờ bằng cực tiểu (bằng 0) trừ khi biên độ bằng 0. Phương án D sai vì tại vị trí cân bằng thế năng bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153507,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "0,06 (J).",
+    "0,09 (J).",
+    "0,10 (J).",
+    "0,12 (J)."
+   ],
+   "question": "Một con lắc lò xo gồm vật nhỏ m và lò xo có độ cứng k đang dao động điều hòa. Mốc thế năng tại vị trí cân bằng. Khi vật nhỏ ở biên thì thế năng của con lắc bằng 0,12 (J). Khi vật qua vị trí cân bằng thì động năng của vật nhỏ bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc dao động điều hòa, bỏ qua ma sát, nên cơ năng bảo toàn: $W=W_t+W_d$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Ở biên $v=0$ nên $W_d=0$ và $W=W_{t,max}=0{,}12$ J.</p><p class=\"text-base leading-relaxed my-2\">Qua vị trí cân bằng (mốc thế năng ở đây) $W_t=0$: $W_d=W=0{,}12$ J.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $0{,}06$ J, $0{,}09$ J, $0{,}10$ J đều nhỏ hơn cơ năng $0{,}12$ J; nếu động năng ở vị trí cân bằng nhỏ hơn $0{,}12$ J thì thế năng còn dư, mà thế năng ở đó bằng $0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1155692,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "Luôn luôn là một hằng số.",
+    "Bằng động năng của vật khi qua vị trí cân bằng.",
+    "Bằng thế năng của vật khi qua vị trí  biên.",
+    "Biến thiên tuần hoàn theo thời gian với chu kì  $T$ ."
+   ],
+   "question": "Chọn câu sai: Năng lượng của một vật dao động điều hòa:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét vật dao động điều hòa không ma sát (dao động riêng, cơ năng bảo toàn). Cơ năng: $W = W_d + W_t = \\dfrac{1}{2}m\\omega^2A^2 = \\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Phương án A: cơ năng không đổi theo thời gian, đúng.</p><p class=\"text-base leading-relaxed my-2\">Phương án B: tại vị trí cân bằng $x = 0$ nên $W_t = \\dfrac{1}{2}kx^2 = 0$, do đó $W = W_{d,max}$, tức bằng động năng của vật khi qua vị trí cân bằng. Đúng.</p><p class=\"text-base leading-relaxed my-2\">Phương án C: tại vị trí biên $|x| = A$ nên $v = 0$, $W_d = 0$, do đó $W = W_{t,max}$, tức bằng thế năng của vật ở biên. Đúng.</p><p class=\"text-base leading-relaxed my-2\">Phương án D: động năng và thế năng biến thiên tuần hoàn với chu kì $T' = \\dfrac{T}{2}$ (hoặc tần số $2f$), còn cơ năng thì không đổi, không biến thiên theo thời gian. Phát biểu này sai.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1155693,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "bình phương biên độ dao động.",
+    "li độ của dao động.",
+    "biên độ dao động.",
+    "chu kỳ dao động."
+   ],
+   "question": "Cơ năng của một chất điểm dao động điều hoà tỷ lệ thuận với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của chất điểm dao động điều hoà bằng tổng động năng và thế năng, và được bảo toàn trong quá trình dao động (bỏ qua ma sát).</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí biên, vận tốc bằng 0 nên cơ năng bằng thế năng cực đại:</p><p class=\"text-base leading-relaxed my-2\">$W = W_{t,max} = \\dfrac{1}{2}kA^2 = \\dfrac{1}{2}m\\omega^2A^2$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $m$ là khối lượng, $\\omega$ là tần số góc (không đổi với hệ cho trước) và $A$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Vậy cơ năng tỉ lệ thuận với bình phương biên độ $A^2$, không phụ thuộc trực tiếp vào li độ tại thời điểm xét, và không tỉ lệ thuận với $A$ hay chu kỳ $T$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1159364,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "biên độ, tần số, năng lượng toàn phần.",
+    "lực, vận tốc, năng lượng toàn phần.",
+    "động năng, tần số, lực.",
+    "biên độ, tần số, gia tốc."
+   ],
+   "question": "Trong dao động điều hoà của một vật thì tập hợp ba đại lượng nào sau đây là không thay đổi theo thời gian?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong dao động điều hoà, biên độ $A$, tần số $f$ và năng lượng toàn phần $E$ là những đại lượng không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $A$ là độ lệch cực đại, phụ thuộc vào điều kiện kích thích ban đầu, không đổi trong quá trình dao động lí tưởng.</p><p class=\"text-base leading-relaxed my-2\">Tần số $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}$ chỉ phụ thuộc đặc tính hệ, không đổi.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toàn phần $E=\\dfrac{1}{2}kA^2$ bảo toàn, không đổi.</p><p class=\"text-base leading-relaxed my-2\">Các đại lượng còn lại đều biến thiên theo thời gian:</p><p class=\"text-base leading-relaxed my-2\">- Lực $F=-kx$ và gia tốc $a=-\\omega^2x$ đổi chiều và độ lớn theo li độ $x$.</p><p class=\"text-base leading-relaxed my-2\">- Vận tốc $v$ biến thiên theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">- Động năng $W_d=\\dfrac{1}{2}mv^2$ biến thiên theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Do đó chỉ phương án A gồm toàn đại lượng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1161890,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "biên độ dao động.",
+    "bình phương biên độ dao động.",
+    "bình phương li độ dao động.",
+    "tần số dao động."
+   ],
+   "question": "Cơ năng của một con lắc lò xo tỉ lệ thuận với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo dao động điều hòa được bảo toàn (bỏ qua ma sát) và có biểu thức:</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}kA^2$</p><p class=\"text-base leading-relaxed my-2\">với $k$ là độ cứng của lò xo và $A$ là biên độ dao động.</p><p class=\"text-base leading-relaxed my-2\">Vì $k$ không đổi nên $W$ tỉ lệ thuận với $A^2$, tức là với bình phương biên độ dao động.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1166482,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "$\\frac{5W}{4}.$",
+    "$5W.$",
+    "$\\frac{4W}{5}.$",
+    "$\\frac{W}{5}.$"
+   ],
+   "question": "Một vật dao động điều hoà với cơ năng là $W$ . Khi động năng có giá trị bằng  $\\frac{W}{5}$  thì thế năng sẽ có giá trị bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của dao động điều hòa bảo toàn: $W = W_d + W_t$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = W - W_d = W - \\dfrac{W}{5}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_t = \\dfrac{4W}{5}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{W}{5}$ chính là động năng đề đã cho, không phải thế năng; $\\dfrac{W}{5} + \\dfrac{W}{5} \\neq W$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{5W}{4}$ và $5W$ đều lớn hơn cơ năng $W$, trong khi thế năng không thể vượt cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1228391,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "Thế năng của vật biến thiên tuần hoàn theo thời gian.",
+    "Động năng của vật biến thiên tuần hoàn theo thời gian.",
+    "Vận tốc của vật biến thiên điều hòa theo thời gian.",
+    "Cơ năng của vật biến thiên tuần hoàn theo thời gian."
+   ],
+   "question": "Khi nói về một vật dao động điều hòa, phát biểu nào sau đây sai?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Với dao động điều hòa, không có ma sát, cơ năng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = W_t + W_d = \\dfrac{1}{2}kA^2 = \\text{const}$</p><p class=\"text-base leading-relaxed my-2\">Thế năng: $W_t = \\dfrac{1}{2}kx^2 = \\dfrac{1}{2}kA^2\\cos^2(\\omega t+\\varphi)$, biến thiên tuần hoàn theo thời gian. Phát biểu A đúng.</p><p class=\"text-base leading-relaxed my-2\">Động năng: $W_d = W - W_t$, cũng biến thiên tuần hoàn với tần số gấp đôi tần số dao động. Phát biểu B đúng.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = -\\omega A\\sin(\\omega t+\\varphi)$, là hàm điều hòa theo thời gian. Phát biểu C đúng.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng không đổi theo thời gian, không biến thiên tuần hoàn. Phát biểu D sai.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đáp án: D</strong></p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232301,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Tại vị trí bất kì, tổng động năng và thế năng bằng W.",
+    "Tại vị trí bất kì, động năng lớn hơn W.",
+    "Tại vị trí cân bằng động năng bằng W.",
+    "Tại vị trí biên thế năng bằng W."
+   ],
+   "question": "Một vật dao động điều hòa có năng lượng toàn phần là W. Kết luận nào sau đây sai?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của dao động điều hòa được bảo toàn: $W = W_d + W_t$ tại mọi vị trí.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Đúng. Tại vị trí bất kì, $W_d + W_t = W$ theo bảo toàn cơ năng.</p><p class=\"text-base leading-relaxed my-2\">B. Sai. Vì $W_t \\geq 0$ nên $W_d = W - W_t \\leq W$. Động năng không thể lớn hơn $W$ tại mọi vị trí; nó chỉ đạt giá trị lớn nhất bằng $W$ khi $W_t = 0$.</p><p class=\"text-base leading-relaxed my-2\">C. Đúng. Tại vị trí cân bằng $x = 0$, thế năng $W_t = \\dfrac{1}{2}kx^2 = 0$, nên $W_d = W$.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng. Tại vị trí biên $x = \\pm A$, vận tốc $v = 0$ nên $W_d = 0$, do đó $W_t = W$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phương án sai là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232733,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "W =  $\\frac{1}{2}$ 𝑚𝜔2A2",
+    "W =  $\\frac{1}{2}$ 𝑚𝜔2A",
+    "W =  $\\frac{1}{2}$ 𝑚𝜔A2",
+    "W =  $\\frac{1}{2}$ 𝑚𝜔A"
+   ],
+   "question": "Cơ năng của một vật dao động điều hoà được xác định bởi công thức:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bằng thế năng cực đại tại biên (vận tốc bằng 0): $W=\\dfrac{1}{2}kA^2$, mà $k=m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có $\\dfrac{1}{2}m\\omega^2A$ với đơn vị kg$\\cdot$s$^{-2}\\cdot$m $=$ N, không phải J; C và D có $\\omega$ không bình phương, đơn vị kg$\\cdot$m$^2$/s và kg$\\cdot$m/s, không phải J.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1232956,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "tỉ lệ với bình phương biên độ dao động.",
+    "tỉ lệ với bình phương li độ.",
+    "bằng thế năng của vật tại vị trí cân bằng.",
+    "đạt giá trị cực đại khi vật đi qua vị trí cân bằng."
+   ],
+   "question": "Cơ năng của vật dao động điều hòa",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hòa là tổng động năng và thế năng, và được bảo toàn (không đổi) nếu bỏ qua ma sát.</p><p class=\"text-base leading-relaxed my-2\">Công thức cơ năng: $W = \\dfrac{1}{2}kA^2 = \\dfrac{1}{2}m\\omega^2A^2$, trong đó $A$ là biên độ dao động.</p><p class=\"text-base leading-relaxed my-2\">Từ công thức, cơ năng tỉ lệ thuận với bình phương biên độ $A^2$ (với $k$ hoặc $m\\omega^2$ không đổi). Đáp án A đúng.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án còn lại:</p><p class=\"text-base leading-relaxed my-2\">B sai: cơ năng là đại lượng không đổi, không phụ thuộc li độ $x$ tức thời; li độ thay đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">C sai: tại vị trí cân bằng, $x = 0$ nên thế năng $W_t = \\dfrac{1}{2}kx^2 = 0$; cơ năng khi đó bằng động năng cực đại, không bằng thế năng.</p><p class=\"text-base leading-relaxed my-2\">D sai: cơ năng không đổi theo thời gian, không đạt cực đại tại vị trí cân bằng. Chỉ động năng đạt cực đại tại vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1236302,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "thế năng.",
+    "cơ năng.",
+    "động năng.",
+    "động lượng."
+   ],
+   "question": "Trong dao động của một con lắc đơn, nếu bỏ qua mọi ma sát thì đại lượng nào sau đây của con lắc được bảo toàn?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Điều kiện áp dụng:</strong> con lắc đơn dao động, bỏ qua mọi ma sát và lực cản của môi trường, chỉ chịu tác dụng của trọng lực và lực căng dây; lực căng dây luôn vuông góc với phương chuyển động nên không sinh công.</p><p class=\"text-base leading-relaxed my-2\"><strong>Định luật bảo toàn cơ năng:</strong> khi chỉ có trọng lực (lực thế) sinh công thì cơ năng của con lắc được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">$W = W_đ + W_t = \\text{hằng số}$</p><p class=\"text-base leading-relaxed my-2\"><strong>Xét các phương án:</strong></p><p class=\"text-base leading-relaxed my-2\">Thế năng $W_t$ và động năng $W_đ$ đều biến thiên liên tục trong quá trình dao động (chuyển hóa qua lại cho nhau), nên không bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Động lượng $\\vec{p}$ thay đổi về hướng và độ lớn trong dao động, và hợp lực ngoài (trọng lực cộng lực căng) không bằng không, nên động lượng không bảo toàn.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> đại lượng được bảo toàn là cơ năng. Đáp án <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245656,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Tại vị trí bất kì: thế năng lớn hơn W.",
+    "Tại vị trí cân bằng: động năng bằng W.",
+    "Tại vị trí biên dao động: động năng bằng W.",
+    "Tại vị trí bất kì: động năng lớn hơn W."
+   ],
+   "question": "Một vật dao động điều hoà, cơ năng toàn phần có giá trị là W thì:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng toàn phần của dao động điều hoà được bảo toàn: $W = W_t + W_đ$, với $W_t = \\frac{1}{2}kx^2$ và $W_đ = \\frac{1}{2}mv^2$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai. Thế năng $W_t = W - W_đ \\le W$ nên thế năng không lớn hơn $W$ tại mọi vị trí.</p><p class=\"text-base leading-relaxed my-2\">B. Đúng. Tại vị trí cân bằng $x = 0$ nên $W_t = 0$, suy ra $W_đ = W$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai. Tại biên $|x| = A$, vận tốc $v = 0$ nên $W_đ = 0$ (còn $W_t = W$).</p><p class=\"text-base leading-relaxed my-2\">D. Sai. Vì $W_đ = W - W_t \\le W$ nên động năng không thể lớn hơn $W$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1248386,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Biến thiên tuần hoàn theo thời gian với chu kỳ bằng một nửa chu kỳ dao động của vật.",
+    "Bằng động năng của vật khi vật tới vị trí cân bằng.",
+    "Tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi.",
+    "Biến thiên tuần hoàn theo thời gian với chu kỳ bằng chu kỳ dao động của vật."
+   ],
+   "question": "Cơ năng của một vật dao động điều hoà",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của một vật dao động điều hoà: $W = W_đ + W_t = \\dfrac{1}{2}kA^2 = \\dfrac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng được bảo toàn (bỏ qua ma sát), nên $W$ là đại lượng không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A sai: cơ năng không biến thiên tuần hoàn mà không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">B đúng: tại vị trí cân bằng, $x = 0$ nên thế năng bằng 0, khi đó $W = W_{đ,max} = \\dfrac{1}{2}mv_{max}^2$. Vậy cơ năng bằng động năng của vật khi qua vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">C sai: $W \\propto A^2$, nếu $A$ tăng gấp đôi thì $W$ tăng gấp 4 lần.</p><p class=\"text-base leading-relaxed my-2\">D sai: cơ năng không biến thiên theo thời gian, nên không có chu kỳ.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>B</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1254996,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$\\frac{1}{2}m\\omega^2(A^2−x^2)$ .",
+    "$\\frac{1}{2}m\\omega A^2$ .",
+    "$m\\omega^2A^2$ .",
+    "$\\frac{1}{2}m\\omega^2A^2$ ."
+   ],
+   "question": "Một vật nhỏ có khối lượng là m dao động điều hòa theo phương trình x = Acosωt. Mốc tính thế năng ở vị trí cân bằng. Cơ năng của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng ở vị trí cân bằng: cơ năng bằng thế năng cực đại tại biên $W=\\dfrac12kA^2$, với $k=m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $\\frac12m\\omega^2(A^2-x^2)=W_d$, động năng tại li độ $x$, không phải cơ năng; B chỉ có $\\omega$ mũ 1, thứ nguyên $\\text{kg}\\cdot\\text{m}^2/\\text{s}$, không phải J.</p><p class=\"text-base leading-relaxed my-2\">C gấp đôi đáp án vì bỏ hệ số $\\frac12$ ở thế năng $\\frac12kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1473178,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "2,16 m/s",
+    "3,36 m/s",
+    "4,69 m/s",
+    "127 m/s"
+   ],
+   "question": "Con lắc đơn dài 0,8 m, thả từ góc 45°, g = 10 m/s². Tốc độ khi qua vị trí cân bằng là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn: thế năng ở góc $\\alpha_0$ (mốc tại VTCB) chuyển hết thành động năng ở VTCB.</p><p class=\"text-base leading-relaxed my-2\">$mgl(1 - \\cos\\alpha_0) = \\dfrac12 mv^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\sqrt{2gl(1 - \\cos\\alpha_0)}$.</p><p class=\"text-base leading-relaxed my-2\">$v = \\sqrt{2\\cdot 10\\cdot 0{,}8\\cdot(1 - \\cos 45^\\circ)} = \\sqrt{16\\cdot 0{,}2929} \\approx 2{,}16\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($3{,}36$ m/s) $= \\sqrt{16\\cos 45^\\circ}$, dùng $\\cos\\alpha_0$ thay cho $1 - \\cos\\alpha_0$ (độ cao tính từ điểm treo, không phải từ VTCB). C ($4{,}69$) $= 16\\cdot 0{,}2929$, quên lấy căn. D ($127$ m/s) vô lý: độ cao thả $h = 0{,}8(1 - \\cos 45^\\circ) \\approx 0{,}23$ m chỉ cho $v \\approx 2{,}2$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1473179,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "1,10 m/s",
+    "0,63 m/s",
+    "0,32 m/s",
+    "63 m/s"
+   ],
+   "question": "Con lắc lò xo m = 100 g, k = 100 N/m, biên độ 4 cm (π² = 10). Tại vị trí thế năng bằng 3 lần động năng, tốc độ của vật là:",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_t + W_đ$, và động năng liên hệ tốc độ qua $W_đ = \\dfrac12 mv^2$ với $W = \\dfrac12 m v_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\sqrt{k/m} = \\sqrt{100/0{,}1} = \\sqrt{1000} = 10\\pi\\ \\text{rad/s}$ (do $\\pi^2 = 10$); $v_{max} = \\omega A = 10\\pi\\cdot 0{,}04 \\approx 1{,}26\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = 3W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = 4W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v^2 = \\dfrac{v_{max}^2}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\dfrac{v_{max}}{2} \\approx 0{,}63\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}10$ m/s) $= v_{max}\\dfrac{\\sqrt3}{2}$, ứng với $W_đ = 3W_t$ (đọc ngược đề). C ($0{,}32$ m/s) $= v_{max}/4$, quên lấy căn của tỉ số $\\dfrac14$. D ($63$ m/s) $= 63$ cm/s, sai đơn vị: $\\omega A = 126$ cm/s, một nửa là $63$ cm/s, tức $0{,}63$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1505409,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng một nửa chu kỳ dao động của vật.",
+    "bằng thế năng của vật khi vật tới vị trí biên.",
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng chu kỳ dao động của vật.",
+    "tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi."
+   ],
+   "question": "Cơ năng của một vật dao động điều hòa",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac12kA^2$ không đổi theo thời gian (bỏ qua ma sát), nên A và C (biến thiên tuần hoàn) sai.</p><p class=\"text-base leading-relaxed my-2\">Ở biên $v=0$ nên cơ năng bằng thế năng cực đại: B đúng. D sai vì $W\\sim A^2$, biên độ gấp đôi thì cơ năng gấp bốn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506991,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "Biến thiên liên tục  theo thời gian .",
+    "Là đại lượng bảo toàn.",
+    "Bằng động năng của vật khi qua vị trí cân bằng.",
+    "Bằng thế năng của vật khi qua vị trí cân biên."
+   ],
+   "question": "Chọn câu sai: Năng lượng của một vật dao động điều hòa:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hoà (bỏ qua ma sát) bảo toàn: $W=W_d+W_t=\\frac{1}{2}kA^2=const$.</p><p class=\"text-base leading-relaxed my-2\">B đúng (bảo toàn). C đúng: ở vị trí cân bằng $W_t=0$ nên $W=W_{d\\,max}$. D đúng: ở biên $W_d=0$ nên $W=W_{t\\,max}$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì năng lượng (cơ năng) không biến thiên theo thời gian, chỉ có động năng và thế năng biến thiên. Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1507736,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Luôn luôn là một hằng số.",
+    "Biến thiên tuần hoàn theo thời gian với chu kì T.",
+    "Bằng thế năng của vật khi qua vị trí cân biên.",
+    "Bằng động năng của vật khi qua vị trí cân bằng"
+   ],
+   "question": "Chọn câu sai: Năng lượng của một vật dao động điều hòa:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hoà bảo toàn: $W=\\frac{1}{2}kA^2=const$.</p><p class=\"text-base leading-relaxed my-2\">A đúng (hằng số). C đúng: ở biên $W=W_t$. D đúng: ở vị trí cân bằng $W=W_d$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì cơ năng không biến thiên theo thời gian (chỉ động năng, thế năng biến thiên với chu kì $\\frac{T}{2}$). Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1507859,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi.",
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng chu kỳ dao động của vật.",
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng một nửa chu kỳ dao động của vật.",
+    "bằng động năng của vật khi vật tới vị trí cân bằng."
+   ],
+   "question": "Cơ năng của một vật dao động điều hòa",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hoà $W=\\dfrac12kA^2$, không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">A sai: $A$ tăng gấp đôi thì $W$ tăng 4 lần. B, C sai vì cơ năng không biến thiên (động năng, thế năng mới biến thiên với chu kì $T/2$).</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng thế năng bằng 0 nên $W=W_{d\\,max}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540330,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "động năng ở thời điểm ban đầu.",
+    "động năng ở vị trí cân bằng.",
+    "tổng động năng và thế năng ở thời điểm bất kì.",
+    "thể năng ở vị trí biên."
+   ],
+   "question": "Khi nói về cơ năng của chất điểm dao động điều hòa, phát biểu nào sau đây là sai? Cơ năng của chất điểm dao động điều hòa luôn bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của chất điểm dao động điều hòa là đại lượng bảo toàn (không đổi) khi bỏ qua ma sát: $W = W_t + W_d = \\text{const}$, với $W = \\frac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">- B đúng: tại vị trí cân bằng, $x = 0$ nên thế năng bằng 0, động năng cực đại và bằng $W$. Do đó $W = W_{d,\\max}$ = động năng ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">- C đúng: theo định luật bảo toàn cơ năng, tại mọi thời điểm $W = W_d + W_t$.</p><p class=\"text-base leading-relaxed my-2\">- D đúng: tại vị trí biên, vận tốc bằng 0 nên động năng bằng 0, thế năng cực đại và bằng $W$.</p><p class=\"text-base leading-relaxed my-2\">- A sai: động năng ở thời điểm ban đầu phụ thuộc vào vận tốc ban đầu $v_0$ (có thể bằng 0, có thể khác $W$), nên nói chung không bằng cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu sai là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542677,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "độ cứng $k$ và biên độ $A$",
+    "khối lượng $m$ và biên độ $A$",
+    "khối lượng $m$ và độ cứng $k$",
+    "chỉ khối lượng $m$"
+   ],
+   "question": "Bỏ qua ma sát, cơ năng của con lắc lò xo phụ thuộc vào:",
+   "difficulty": "de",
+   "explanation": "Bài nêu cơ năng phụ thuộc độ cứng $k$ và biên độ $A$, không phụ thuộc khối lượng vật nặng.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542678,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "không đổi theo thời gian",
+    "biến thiên tuần hoàn theo thời gian",
+    "luôn tăng dần theo thời gian",
+    "luôn giảm dần theo thời gian"
+   ],
+   "question": "Khi bỏ qua ma sát, cơ năng của vật dao động điều hoà:",
+   "difficulty": "de",
+   "explanation": "Cơ năng là hằng số theo thời gian (khi bỏ qua ma sát).",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ }
+]

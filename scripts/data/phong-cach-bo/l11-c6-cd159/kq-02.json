@@ -1,0 +1,175 @@
+[
+ {
+  "id": 1255504,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Đáp án dùng gia tốc a nhưng đề chỉ định nghĩa v; nhiễu B, D (\"x²/ω² + x²\", \"x²/ω² + a²\") vô nghĩa; trùng ý 3651. Giữ 3651."
+ },
+ {
+  "id": 1342895,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết \"t2\", đơn vị \"cm/s\" dính trong $…$ và hai cặp số nối bằng dấu chấm phẩy trong một công thức; tách dữ kiện từng thời điểm; lời giải \"6,25\" → \"6{,}25\". Đã kiểm A = 16 cm.",
+  "moi": {
+   "question": "Một vật dao động điều hoà. Tại thời điểm $t_1$ vật có li độ $x_1=8\\sqrt{3}$ cm và vận tốc $v_1=20$ cm/s; tại thời điểm $t_2$ vật có li độ $x_2=8\\sqrt{2}$ cm và vận tốc $v_2=20\\sqrt{2}$ cm/s. Biên độ dao động của vật bằng bao nhiêu cm?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hai thời điểm, hệ thức độc lập thời gian: $A^2=x_1^2+\\dfrac{v_1^2}{\\omega^2}=x_2^2+\\dfrac{v_2^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 192+\\dfrac{400}{\\omega^2}=128+\\dfrac{800}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{400}{\\omega^2}=64$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega^2=6{,}25$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A^2=192+64=256$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=16\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$ cm.</p>"
+  }
+ },
+ {
+  "id": 1540355,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với 1550838 (hệ thức giữa A, x, v); chính tả \"ly độ\". Giữ 1550838."
+ },
+ {
+  "id": 1540597,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết tắt \"dđđh\", gọi biên độ là B và li độ là a₁, a₂ (dễ lẫn với gia tốc), dấu trừ Unicode; đổi kí hiệu về A, x₁, x₂ giữ nguyên cấu trúc 4 phương án; đáp án D không đổi.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với tần số góc $\\omega$. Tại thời điểm $t_1$ vật có li độ $x_1$ và tốc độ $v_1$; tại thời điểm $t_2$ vật có li độ $x_2$ và tốc độ $v_2$. Tần số góc $\\omega$ được xác định bởi công thức",
+   "options": [
+    "$\\omega=\\sqrt{\\dfrac{x_1^2-x_2^2}{v_2^2-v_1^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{x_1^2-x_2^2}{v_1^2-v_2^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_1^2-x_2^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}}$"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ và vận tốc vuông pha nên ở mọi thời điểm $v^2=\\omega^2\\left(A^2-x^2\\right)$; viết cho hai thời điểm rồi trừ vế để khử $A$.</p><p class=\"text-base leading-relaxed my-2\">$v_1^2-v_2^2=\\omega^2\\left(x_2^2-x_1^2\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: biểu thức dưới căn bằng $\\dfrac{1}{\\omega^2}$, tử và mẫu bị đổi chỗ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và C: biểu thức dưới căn lần lượt bằng $-\\dfrac{1}{\\omega^2}$ và $-\\omega^2$, luôn âm do sai dấu khi chuyển vế.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1540604,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "A, vmax viết chữ trơn ngoài $…$, \"nửa tốc độ\" → \"một nửa tốc độ\"; phương án A thừa dấu chấm trong công thức. Đã kiểm |x| = A√3/2.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà với biên độ $A$ và tốc độ cực đại $v_{max}$. Khi tốc độ của vật bằng một nửa tốc độ cực đại thì li độ $x$ của vật thoả mãn",
+   "options": [
+    "$\\left|x\\right|=A/4$",
+    "$\\left|x\\right|=A/2$",
+    "$\\left|x\\right|=A\\sqrt3/2$",
+    "$\\left|x\\right|=A/\\sqrt2$"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1542663,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B8",
+   "B9"
+  ],
+  "ly_do": "Ý c (\"a theo x là elip\") và ý d (\"a theo x là đoạn thẳng\") cùng một khái niệm, ý d lộ đáp án ý c; trùng ý 1550845. Giữ 1550845."
+ },
+ {
+  "id": 1542665,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Câu dẫn kết thúc bằng dấu hai chấm; lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn B.\".",
+  "moi": {
+   "question": "Hệ thức giữa gia tốc $a$ và li độ $x$ của vật dao động điều hoà là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc luôn hướng về vị trí cân bằng và có độ lớn tỉ lệ với li độ, nên gia tốc ngược pha với li độ: $a=-\\omega^2x$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A thiếu dấu trừ (gia tốc cùng chiều li độ); C thiếu bình phương của $\\omega$; D đặt $\\omega^2$ ở mẫu, sai đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1542667,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Câu dẫn kết thúc bằng dấu hai chấm; lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn D.\".",
+  "moi": {
+   "question": "Từ hệ thức $A^{2}=x^{2}+\\dfrac{v^{2}}{\\omega^{2}}$, tần số góc được tính bằng",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển vế: $\\dfrac{v^2}{\\omega^2}=A^2-x^2$, suy ra $\\omega=\\dfrac{|v|}{\\sqrt{A^2-x^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A đổi dấu thành $A^2+x^2$; B nhân thay vì chia; C đảo tử và mẫu, đó là $\\dfrac{1}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1542668,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý và gần trùng phương án với 3651 (hệ thức A² = v²/ω² + a²/ω⁴). Giữ 3651."
+ },
+ {
+  "id": 1542669,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B8",
+   "B9"
+  ],
+  "ly_do": "Không có bối cảnh, 3 ý đúng 1 ý sai; ý c và d cùng một hệ thức nên ý c lộ đáp án ý d; trùng ý 1550838. Giữ 1550838."
+ },
+ {
+  "id": 1542672,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10",
+   "B12"
+  ],
+  "ly_do": "Đề thiếu chủ ngữ (\"Chu kì dao động là…\"), đơn vị đặt trong ngoặc \"(s)\"; lời giải dẫn \"bảng quy đổi\" không nêu lí do. Đáp số 3 s giữ nguyên.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với chu kì $T=24$ s. Thời gian ngắn nhất để vật đi từ vị trí cân bằng đến vị trí có li độ $x=\\dfrac{A\\sqrt{2}}{2}$ là bao nhiêu giây?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng mối liên hệ giữa dao động điều hoà và chuyển động tròn đều: đi từ $x=0$ đến $x=\\dfrac{A\\sqrt{2}}{2}$ ứng với góc quay $\\Delta\\varphi=\\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{\\Delta\\varphi}{2\\pi}T=\\dfrac{1}{8}\\cdot 24=3$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3 s.</p>"
+  }
+ },
+ {
+  "id": 1550838,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn, thiếu \"Sai vì\" và \"Chọn C.\"; phương án và ghi chú nhiễu đã tốt. Câu giữ lại cho nhóm trùng 3688, 1239243, 1540355, 1542669.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ và vận tốc vuông pha, biên độ lần lượt là $A$ và $\\omega A$, nên $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{\\omega A}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A nhân thay vì chia cho $\\omega^2$; B thiếu bình phương của $\\omega$; D cộng thẳng không bình phương, sai với hai đại lượng vuông pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1550839,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý và trùng 4 phương án (đảo thứ tự) với 3651. Giữ 3651."
+ },
+ {
+  "id": 1550845,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một đoạn chữ trơn, chưa tách từng ý a)–d) \"Đúng./Sai.\" và chưa nêu giá trị đúng thay thế cho ý sai. Câu giữ lại cho nhóm trùng 1542663, 1552469.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $x$ và $v$ vuông pha nên $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{\\omega A}\\right)^2=1$, đồ thị $v$ theo $x$ là elip.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $a=-\\omega^2x$ nên đồ thị là đoạn thẳng qua gốc toạ độ có hệ số góc $-\\omega^2$ âm, chứ không phải dương.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v$ và $a$ vuông pha nên $\\left(\\dfrac{v}{\\omega A}\\right)^2+\\left(\\dfrac{a}{\\omega^2A}\\right)^2=1$, đồ thị $a$ theo $v$ là elip.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $x=\\dfrac{A}{2}$: $|v|=\\omega\\sqrt{A^2-x^2}=\\dfrac{\\sqrt{3}}{2}A\\omega$, chứ không phải $\\dfrac{A\\omega}{2}$.</p>"
+  }
+ },
+ {
+  "id": 1552469,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn bối cảnh và 4 ý với 1550845, chỉ đảo thứ tự ý. Giữ 1550845."
+ }
+]

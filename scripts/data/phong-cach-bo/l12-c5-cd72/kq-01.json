@@ -1,0 +1,479 @@
+[
+ {
+  "id": 458517,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa chu kì bán rã, nhiễu \"hằng số phóng xạ giảm một nửa\" và \"khối lượng giảm một phần tư\" là nhầm lẫn thật; bốn phương án cùng cấu trúc."
+ },
+ {
+  "id": 458576,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 1; 2; 2,5 giờ rải đều không ứng lỗi nào; thay bằng 0,75 giờ (coi 25% là 4 chu kì), 6 giờ (nhân thay vì chia), 1 giờ (đếm 75% là 3 chu kì), giữ đáp án 1,5 giờ ở D.",
+  "moi": {
+   "options": [
+    "1 giờ.",
+    "6 giờ.",
+    "0,75 giờ.",
+    "1,5 giờ."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $N = N_0\\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Còn $25\\%$ nên $\\dfrac{N}{N_0} = 0{,}25 = 2^{-2}$, tức $\\dfrac{t}{T} = 2$.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{t}{2} = \\dfrac{3}{2} = 1{,}5$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($1$ giờ): coi phần đã phân rã $75\\%$ là $3$ chu kì; thực tế sau $3$ chu kì chỉ còn $2^{-3} = 12{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B ($6$ giờ): từ $\\dfrac{t}{T} = 2$ lại lấy $T = 2t$; khi đó còn $2^{-0{,}5} \\approx 70{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C ($0{,}75$ giờ): coi $25\\% = \\dfrac{1}{4}$ ứng với $4$ chu kì; thực tế $2^{-4} = 6{,}25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Coi phân rã 75% là 3 chu kì; 3 chu kì chỉ còn 12,5%.",
+    "B": "Từ t/T = 2 lại lấy T = 2t; nhầm chiều phép chia.",
+    "C": "Coi còn 1/4 là 4 chu kì; thực tế 1/4 = 2^{-2} ứng với 2 chu kì."
+   }
+  }
+ },
+ {
+  "id": 523817,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải tính sai λ = 1.10⁻⁷ và m = 1,132 μg (đúng: λ ≈ 1,0.10⁻⁶ s⁻¹, m ≈ 0,11 μg với M = 127 g/mol đề cho); bốn đáp án Đ/S vẫn đúng. Lưu ý: đề cho M = 127 g/mol cho I-131 là số lạ, thầy cân nhắc.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phóng xạ $\\beta^-$: ${}_{53}^{131}I \\rightarrow {}_{-1}^{0}e + {}_{54}^{131}Xe$, hạt nhân phát ra electron và biến thành ${}_{54}^{131}Xe$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda = \\dfrac{\\ln 2}{T} = \\dfrac{\\ln 2}{8{,}04\\cdot 86400} \\approx 1{,}0\\cdot 10^{-6}\\ \\text{s}^{-1}$ chứ không phải $0{,}086\\ \\text{s}^{-1}$ (số $0{,}086$ là $\\lambda$ tính theo đơn vị ngày$^{-1}$).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $N_0 = \\dfrac{H_0}{\\lambda} = \\dfrac{5{,}20\\cdot 10^8}{1{,}0\\cdot 10^{-6}} \\approx 5{,}2\\cdot 10^{14}$ hạt; $m_0 = \\dfrac{N_0}{N_A}M = \\dfrac{5{,}2\\cdot 10^{14}}{6{,}02\\cdot 10^{23}}\\cdot 127 \\approx 1{,}1\\cdot 10^{-7}$ g $= 0{,}11\\ \\mu$g chứ không phải $0{,}032\\ \\mu$g.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $H = H_0\\cdot 2^{-t/T} = 5{,}20\\cdot 10^8\\cdot 2^{-48/(8{,}04\\cdot 24)} \\approx 4{,}38\\cdot 10^8$ Bq; phần ở tuyến giáp $H' = 0{,}85H \\approx 3{,}72\\cdot 10^8$ Bq chứ không phải $3{,}97\\cdot 10^8$ Bq.</p>"
+  }
+ },
+ {
+  "id": 568886,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề bắt tính số hạt từ khối lượng nhưng không cho giá trị amu (hằng số phải được cho); lời giải chữ trơn ký tự Unicode, ⇒ cùng dòng kết luận Đ/S.",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045243681-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tHình bên mô tả sơ đồ hoạt động đơn giản hóa của cảm biến báo khói ion hóa. Nguồn phóng xạ  $\\alpha$  americium  ${}_{95}^{241}Am$  có hằng số phóng xạ  $5,081\\cdot 10^{−11} s^{−1}$  được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hóa không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ ổn định chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong này sẽ kết hợp với những phân tử khói làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo cháy. Lấy khối lượng nguyên tử ${}_{95}^{241}Am$ bằng $241$ amu, với $1$ amu $= 1{,}66\\cdot 10^{-27}$ kg.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hạt $\\alpha$ mang điện dương nên bị đẩy khỏi bản dương, lệch về phía bản nhiễm điện âm chứ không phải bản dương.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T = \\dfrac{\\ln 2}{\\lambda} = \\dfrac{\\ln 2}{5{,}081\\cdot 10^{-11}} \\approx 1{,}364\\cdot 10^{10}$ s $\\approx 1{,}58\\cdot 10^5$ ngày.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $N = \\dfrac{m}{m_{Am}} = \\dfrac{1{,}25\\cdot 10^{-10}}{241\\cdot 1{,}66\\cdot 10^{-27}} \\approx 3{,}12\\cdot 10^{14}$ hạt; $H = \\lambda N \\approx 5{,}081\\cdot 10^{-11}\\cdot 3{,}12\\cdot 10^{14} \\approx 1{,}59\\cdot 10^4$ Bq $= 15{,}9$ kBq chứ không phải $25{,}7$ kBq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t = 15\\cdot 365\\cdot 86400 \\approx 4{,}73\\cdot 10^8$ s; $\\dfrac{H}{H_0} = e^{-\\lambda t} = e^{-0{,}024} \\approx 0{,}976$, tức độ phóng xạ còn khoảng $97{,}6\\%$ chứ không phải $3{,}47\\%$.</p>"
+  }
+ },
+ {
+  "id": 570388,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Ảnh đồ thị mất đường cong (chỉ còn lưới), đề lẫn chữ \"bao 500 nhiêu\"; trùng ý câu 1480777 (giữ lại 1480777, hình đủ)."
+ },
+ {
+  "id": 571259,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gọi phóng xạ β⁻ là \"phản ứng phân hạch\", kết luận a) sai/b) đúng tách dòng riêng không lý do; viết lại theo mục 7, đáp án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phóng xạ $\\beta^-$ giữ nguyên số khối: ${}_{27}^{60}Co \\rightarrow {}_{-1}^{0}e + {}_{28}^{60}Ni$, sản phẩm là ${}_{28}^{60}Ni$ chứ không phải ${}_{28}^{61}Ni$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\lambda = \\dfrac{\\ln 2}{T} = \\dfrac{\\ln 2}{5{,}27\\cdot 365\\cdot 86400} \\approx 4{,}17\\cdot 10^{-9}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Độ phóng xạ còn một nửa sau $t = T = 5{,}27$ năm, nên nguồn được thay sau mỗi $5{,}27$ năm chứ không phải mỗi năm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $H = \\lambda N$ nên $\\dfrac{H}{H_0} = \\dfrac{N}{N_0}$; khi độ phóng xạ còn $50\\%$ thì số hạt nhân cũng còn $50\\%$.</p>"
+  }
+ },
+ {
+  "id": 573608,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý c (\"phân rã β⁺ có sự biến đổi một proton thành neutron\") thực ra ĐÚNG (p → n + e⁺ + ν) nhưng ngân hàng ghi Sai; lời giải chỉ nói F biến thành O, không bác được. Các ý a (Sai), b (Đúng), d (2^(−150/110) ≈ 38,9% ≠ 35% → Sai) khớp. Ý c, d còn chữ thô \"(_9^18)F\"."
+ },
+ {
+  "id": 578130,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải ý d viết nhầm 2^(−45/43,2) (đúng 432,2), Đ/S tách dòng riêng; viết lại theo mục 7, bốn đáp án giữ nguyên (λ ≈ 5,09.10⁻¹¹ s⁻¹; H ≈ 63,55 kBq; 93,04%).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\lambda = \\dfrac{\\ln 2}{T} = \\dfrac{\\ln 2}{432{,}2\\cdot 365\\cdot 86400} \\approx 5{,}09\\cdot 10^{-11}\\ \\text{s}^{-1}$ chứ không phải $1{,}604\\cdot 10^{-3}\\ \\text{s}^{-1}$ (số này là $\\lambda$ tính theo năm$^{-1}$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $H = \\lambda N = \\lambda\\dfrac{m}{M}N_A = 5{,}09\\cdot 10^{-11}\\cdot\\dfrac{0{,}5\\cdot 10^{-6}}{241}\\cdot 6{,}023\\cdot 10^{23} \\approx 6{,}355\\cdot 10^4$ Bq $= 63{,}55$ kBq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hạt $\\alpha$ mang điện dương nên bị hút lệch về phía bản kim loại nhiễm điện âm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{H}{H_0} = 2^{-t/T} = 2^{-45/432{,}2} \\approx 0{,}9304 = 93{,}04\\%$.</p>"
+  }
+ },
+ {
+  "id": 589484,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Trùng ý câu 594370 (cùng định nghĩa phóng xạ, cùng nhiễu \"bị bắn phá\", \"phát ra bức xạ điện từ\"), lại lỗi \"ra ra\" và D ngắn lệch; giữ lại 594370."
+ },
+ {
+  "id": 589494,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B1",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề bắt nhớ chu kì bán rã C-14 (5730 năm) và ghi đơn vị lỗi \"p.s1\"; cho T trong đề, ghi rõ dạng x.10⁻¹² s⁻¹; đáp số 3,84 không đổi.",
+  "moi": {
+   "question": "Chu kì bán rã của ${}_6^{14}C$ là $5730$ năm (lấy $1$ năm $= 365$ ngày). Hằng số phóng xạ của ${}_6^{14}C$ là $x\\cdot 10^{-12}\\ \\text{s}^{-1}$. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần trăm).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ liên hệ với chu kì bán rã: $\\lambda = \\dfrac{\\ln 2}{T}$, với $T$ đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">$T = 5730\\cdot 365\\cdot 86400 \\approx 1{,}807\\cdot 10^{11}$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{\\ln 2}{1{,}807\\cdot 10^{11}} \\approx 3{,}84\\cdot 10^{-12}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,84.</p>"
+  }
+ },
+ {
+  "id": 590981,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B5",
+   "B2"
+  ],
+  "ly_do": "Phương án đúng \"không thể làm thay đổi…\" không khớp câu dẫn \"người ta sẽ tiến hành\", thực chất là \"không phương án nào\"; trùng ý câu 1550751 (nhiệt độ không ảnh hưởng phân rã) — giữ lại 1550751."
+ },
+ {
+  "id": 594370,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa phóng xạ, nhiễu đánh vào hiểu lầm \"cần bắn phá\", \"phụ thuộc nhiệt độ, áp suất\"; lời giải xét đủ từng phương án."
+ },
+ {
+  "id": 598410,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý c: tính lại m = HTA/(N_A ln2) ≈ 1,03.10⁻² g = 10,3 mg (lời giải ghi 0,84 mg là sai số học), Sai vẫn đúng nhưng lời giải sai; ý d (Đúng) dựa giả thiết P = e²/R với điện trở ngoài không đổi mà đề không nêu → mơ hồ; \"khối lượng mol A = 3 g\" sai đơn vị. Thầy quyết sửa hay ẩn."
+ },
+ {
+  "id": 601541,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Trùng gần nguyên văn câu 673199 (λ của F-18, T = 110 phút) nhưng lỗi chữ \"189 F\", \"s–1\"; giữ lại 673199."
+ },
+ {
+  "id": 614464,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Trùng câu 1480986 (cùng bốn phương án, chỉ đổi thứ tự), lời giải còn dòng \"Xem thêm tại loigiaihay\"; giữ lại 1480986."
+ },
+ {
+  "id": 620095,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu hỏi phủ định chưa in đậm \"sai\"; phương án A ghi nhầm \"sóng điện tử\", C dính dấu nặng thừa \"xạ̣\".",
+  "moi": {
+   "question": "Khi nói về hiện tượng phóng xạ, phát biểu nào dưới đây là <b>sai</b>?",
+   "options": [
+    "Tia gamma có bản chất là sóng điện từ, có tần số lớn hơn tần số của tia X-quang.",
+    "Tia beta trừ  $\\left(\\beta^−\\right)$ bị lệch khỏi phương truyền thẳng khi bay vuông góc với các đường sức của một từ trường đều.",
+    "Độ phóng xạ của một khối chất phóng xạ phụ thuộc vào khối lượng của chất đó.",
+    "Phóng xạ là phản ứng hạt nhân xảy ra tự phát và thu năng lượng."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 622979,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ghi sai số hiệu I-131 là Z = 51 (đúng 53) nên ý a \"Xe có 52 proton\" sai vật lí; sửa Z = 53 và ý a thành 54 proton (vẫn Đúng); lời giải còn \\begin{aligned} rỗng.",
+  "moi": {
+   "question": "Trong Y học hạt nhân, đồng vị phóng xạ  ${}_{53}^{131}I$  (Iodine - 131 ) được sử dụng để điều trị các bệnh về tuyến giáp như cường giáp, ung thư tuyến giáp. Sau khi uống vào cơ thể, tuyến giáp của người bệnh hấp thụ mạnh  ${}_{53}^{131}I$ , đồng vị này phân rã với chu kì bán rã 8 ngày đêm phát ra tia phóng xạ  $\\beta^−$ và biến thành hạt nhân  $Xenon(Xe)$ . Tia  $\\beta^−$ có tác dụng tiêu diệt các tế bào bệnh. Một bệnh nhân được bác sĩ chỉ định uống một liều phóng xạ  ${}_{53}^{131}I$  có độ phóng xạ ban đầu  $36,0mCi$ . Bệnh nhân có thể xuất viện khi độ phóng xạ giảm xuống còn  $30,0mCi$ . Bỏ qua sự bài tiết hay hấp thụ thêm  ${}_{53}^{131}I$  trong khoảng thời gian này.",
+   "statements": [
+    {
+     "text": "Hạt nhân Xenon (Xe) tạo thành có 54 proton.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$  là  $10^{−5} s^{−1}$ .",
+     "answer": false
+    },
+    {
+     "text": "Sau khi uống 24 h , bệnh nhân có thể được xuất viện.",
+     "answer": false
+    },
+    {
+     "text": "Kể từ lúc uống đến khi bệnh nhân có thể xuất viện, số hạt nhân  ${}_{53}^{131}I$  đã phân rã chiếm  $16,7\\%$  liều lượng phóng xạ ban đầu.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. ${}_{53}^{131}I \\rightarrow {}_{-1}^{0}e + {}_{54}^{131}Xe$, hạt nhân Xe có $Z = 54$ proton.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda = \\dfrac{\\ln 2}{T} = \\dfrac{\\ln 2}{8\\cdot 86400} \\approx 1{,}0\\cdot 10^{-6}\\ \\text{s}^{-1}$ chứ không phải $10^{-5}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H = H_0\\cdot 2^{-t/T}$ nên $30 = 36\\cdot 2^{-t/8}$, suy ra $t = 8\\log_2 1{,}2 \\approx 2{,}1$ ngày; sau $24$ h bệnh nhân chưa thể xuất viện.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{\\Delta N}{N_0} = 1 - \\dfrac{N}{N_0} = 1 - \\dfrac{H}{H_0} = 1 - \\dfrac{30}{36} \\approx 0{,}167 = 16{,}7\\%$.</p>",
+   "distractorNotes": {
+    "1": "Tính λ = ln2/T với T = 8 ngày = 691200 s được khoảng 1,0.10⁻⁶ s⁻¹.",
+    "2": "Giảm từ 36 mCi xuống 30 mCi cần khoảng 2,1 ngày, lâu hơn 24 h."
+   }
+  }
+ },
+ {
+  "id": 623867,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý tính toán (220 phút còn 25%) đứng đầu trước ý nhận biết → chuyển xuống cuối; kí hiệu positron ghi \"${}_1^\\circ e$\" (dấu độ) sửa thành ${}_{+1}^{0}e$; lời giải \"Phóng xạ thì tỏa năng lượng\" quá cụt.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Mỗi hạt nhân đồng vị  ${}_9^{18}{}F$  có 9 nucleon.",
+     "answer": false
+    },
+    {
+     "text": "Tia phóng xạ  $\\beta^+$ có bản chất là hạt positron  $\\left({}_{+1}^{0}e\\right)$ .",
+     "answer": true
+    },
+    {
+     "text": "Phản ứng phân rã của đồng vị  ${}_9^{18}{}F$  là phản ứng hạt nhân tỏa năng lượng.",
+     "answer": true
+    },
+    {
+     "text": "Giả sử bệnh nhân được tiêm một liều lượng  ${}_9^{18}{}F$  xác định. Sau 220 phút kể từ thời điểm tiêm thì liều lượng  ${}_9^{18}{}F$  giảm còn  $25\\%$  so với lúc đầu.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hạt nhân ${}_9^{18}F$ có số khối $A = 18$ nên có $18$ nucleon chứ không phải $9$ ($9$ là số proton).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tia $\\beta^+$ là dòng hạt positron ${}_{+1}^{0}e$, cùng khối lượng với electron nhưng mang điện tích dương.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Phóng xạ là phản ứng hạt nhân tự phát, luôn tỏa năng lượng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{N}{N_0} = 2^{-t/T} = 2^{-220/110} = 2^{-2} = 0{,}25 = 25\\%$.</p>"
+  }
+ },
+ {
+  "id": 624654,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý a thiếu chữ \"là\" (\"Hạt β⁺ hạt electron\"), đề sai chính tả \"theo dỗi\", \"chuẩn đoán\"; lời giải ý b bị tách đôi phương trình qua hai đoạn.",
+  "moi": {
+   "question": "Để tạo ra hình ảnh các bộ phận bên trong cơ thể người, kỹ thuật chụp ảnh cắt lớp PET (Positron Emission Tomography) được sử dụng để theo dõi vết tia phóng xạ, cho các hình ảnh chi tiết các bộ phận của cơ thể giúp cho việc chẩn đoán bệnh được chính xác hơn. Một dược chất phóng xạ Flortaucipir chứa đồng vị phóng xạ  ${}_9^{18}{}F$  là đồng vị phóng xạ  $\\beta^+$ . Dược chất này được tiêm vào cơ thể bệnh nhân để chụp ảnh bằng phương pháp PET. Biết  ${}_9^{18}{}F$  có chu kì bán rã khoảng 110 phút. Mỗi mL dược chất phóng xạ Flortaucipir có độ phóng xạ ban đầu là  $10^9 Bq$ .",
+   "statements": [
+    {
+     "text": "Hạt  $\\beta^+$ là hạt electron.",
+     "answer": false
+    },
+    {
+     "text": "Sản phẩm của đồng vị  ${}_9^{18}{}F$  sau phóng xạ  $\\beta^+$ là  ${}_8^{18}O$ .",
+     "answer": true
+    },
+    {
+     "text": "Sau khi tiêm 300 phút thì lượng  ${}_9^{18}{}F$  giảm còn  $12,5\\%$  so với lúc đầu.",
+     "answer": false
+    },
+    {
+     "text": "Số hạt đồng vị  ${}_9^{18}{}F$  có trong mỗi mL dược chất tại thời điểm sau đó 2 ngày là  $1,25.10^9$  hạt.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hạt $\\beta^+$ là positron (cùng khối lượng với electron nhưng mang điện tích dương) chứ không phải electron.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_9^{18}F \\rightarrow {}_{+1}^{0}e + {}_8^{18}O$, sản phẩm là ${}_8^{18}O$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\dfrac{N}{N_0} = 2^{-t/T} = 2^{-300/110} \\approx 0{,}151 = 15{,}1\\%$ chứ không phải $12{,}5\\%$ ($12{,}5\\%$ ứng với đúng $3$ chu kì, tức $330$ phút).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N_0 = \\dfrac{H_0}{\\lambda} = \\dfrac{10^9}{\\ln 2/6600} \\approx 9{,}52\\cdot 10^{12}$ hạt; sau $2$ ngày $= 2880$ phút: $N = N_0\\cdot 2^{-2880/110} \\approx 1{,}25\\cdot 10^5$ hạt chứ không phải $1{,}25\\cdot 10^9$ hạt.</p>"
+  }
+ },
+ {
+  "id": 632632,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề mâu thuẫn: nguồn suy giảm → ít tia β tới đầu dò → hệ thống phải báo giấy quá DÀY, nhưng đề ghi \"quá mỏng\"; đổi thành \"quá dày\" để đáp án A đúng, rút gọn đề (bỏ chu kì bán rã thừa).",
+  "moi": {
+   "question": "Trong dây chuyền sản xuất giấy, một nguồn phóng xạ $\\beta$ đặt ở một bên tấm giấy, đầu dò ở phía đối diện đếm số hạt $\\beta$ xuyên qua; giấy càng dày thì số đếm càng nhỏ và hệ thống tự điều chỉnh độ dày về mức chuẩn (hình bên). Sau nhiều năm sử dụng, hệ thống liên tục báo giấy quá dày dù độ dày thực tế không đổi. Nguyên nhân nào sau đây là hợp lí nhất?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046145749-hinh-15.jpg\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt $\\beta$ tới đầu dò tỉ lệ với độ phóng xạ của nguồn; độ phóng xạ giảm dần theo thời gian $H = H_0\\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Sau nhiều năm, nguồn phát ít hạt $\\beta$ hơn nên số đếm giảm, hệ thống hiểu nhầm là giấy dày lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: máy đo bị nhiễm từ không làm số hạt $\\beta$ tới đầu dò giảm dần đều qua nhiều năm. Sai vì C: tốc độ chạy giấy không làm đổi số hạt $\\beta$ xuyên qua giấy. Sai vì D: giấy ẩm là thay đổi của giấy, trong khi nguyên nhân kéo dài nhiều năm nằm ở nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Máy đếm hạt β không bị sai lệch kéo dài do \"nhiễm từ\".",
+    "C": "Tốc độ chạy giấy không làm thay đổi số hạt β xuyên qua giấy.",
+    "D": "Giấy không thay đổi; nguyên nhân kéo dài nhiều năm là nguồn suy giảm."
+   }
+  }
+ },
+ {
+  "id": 633171,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh pin hạt nhân có ghi nguồn; nhiễu ý b 0,03 μA là lỗi đảo công thức E/P; 2^(−27/100) ≈ 0,829 khớp ý d; lời giải đủ từng ý."
+ },
+ {
+  "id": 636390,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải ý a tách phương trình Co → Ni qua hai đoạn <p>; gộp lại, các số khác đã kiểm (λ ≈ 4,15.10⁻⁹ s⁻¹; 8·2^(1/5,3) ≈ 9,1 phút).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phóng xạ $\\beta^-$ giữ nguyên số khối: ${}_{27}^{60}Co \\rightarrow {}_{-1}^{0}e+{}_{28}^{60}Ni$, hạt nhân con có số khối $A=60$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{5{,}3\\cdot 365\\cdot 24\\cdot 3600}\\approx 4{,}15\\cdot 10^{-9}\\ \\text{s}^{-1}$ chứ không phải $0{,}13\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cần thay nguồn khi $H=0{,}5H_0=H_0\\cdot 2^{-t/T}$, suy ra $t=T=5{,}3$ năm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số phân rã cần thiết không đổi nên $H\\cdot\\Delta t=\\text{const}$, suy ra $\\Delta t=\\Delta t_0\\cdot 2^{t/T}=8\\cdot 2^{1/5{,}3}\\approx 9{,}1$ phút chứ không phải $9{,}7$ phút.</p>"
+  }
+ },
+ {
+  "id": 638927,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý c cần số Avogadro nhưng đề không cho; thêm $N_A = 6,02.10^{23}$ mol⁻¹ (đúng giá trị lời giải dùng), đáp án giữ nguyên.",
+  "moi": {
+   "question": "Đồng vị americium ( ${}_{95}^{241}Am$ ) là chất phóng xạ α có hằng số phóng xạ 5,086.10<sup>−11</sup>s-1. Trong cảm biến báo khói ion hóa, một lượng  ${}_{95}^{241}Am$  được đặt giữa hai bản kim loại được nối với hai cực của pin. Các hạt α phóng ra làm ion hóa không khí giữa hai bản kim loại, tạo ra một dòng điện chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại thì cường độ dòng điện qua cảm biến giảm đi. Cảm biến sẽ phát hiện sự suy giảm dòng điện và kích hoạt chuông báo cháy. Biết khối lượng mol nguyên tử của americium là 241 g/mol, $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$ và một năm có 365 ngày."
+  }
+ },
+ {
+  "id": 648294,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án D sai chính tả \"chuẩn đoán\" → \"chẩn đoán\"; nội dung đạt (nhiễu là ứng dụng ở ngành khác).",
+  "moi": {
+   "options": [
+    "phát hiện các khiếm khuyết trong vật liệu.",
+    "xác định tuổi của các mẫu vật.",
+    "tạo đột biến cải thiện giống cây trồng.",
+    "chẩn đoán hình ảnh và điều trị ung thư."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 658421,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đề ghi đồng vị \"${}_8^{19}F$\" (sai cả Z lẫn A; FDG chứa ${}_9^{18}F$) nên ý b \"hạt nhân con có 10 neutron\" chỉ đúng với F-18; sửa kí hiệu thành ${}_9^{18}F$, đáp án bốn ý giữ nguyên; lời giải d có aligned vỡ qua nhiều <p>.",
+  "moi": {
+   "question": "Để chụp ảnh PET bên trong cơ thể, người ta tiêm dược chất phóng xạ FDG vào người bệnh. FDG chứa đồng vị  ${}_9^{18}F$ phóng xạ β+ có chu kì bán rã là 110 phút.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046508553-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Tia β+ là dòng các hạt proton.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân con tạo thành sau khi  ${}_9^{18}F$ phóng xạ β+ có 10 neutron.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số giữa độ phóng xạ ban đầu và số hạt nhân ban đầu của  ${}_9^{18}F$ là 1,05.10<sup>−4</sup>s−1.",
+     "answer": true
+    },
+    {
+     "text": "Trước khi chụp ảnh PET, bệnh nhân được tiêm liều lượng FDG thích hợp, tùy theo cân nặng của mỗi người. Giả sử có hai bệnh nhân cùng được tiêm một liều lượng FDG giống nhau và tại thời điểm chẩn đoán, một bệnh nhân có liều lượng  ${}_9^{18}F$ giảm còn 42%, còn bệnh nhân kia có liều lượng   ${}_9^{18}F$ giảm còn 18%. Như vậy, hai bệnh nhân được tiêm dược chất FDG cách nhau 143,5 phút.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tia $\\beta^+$ là dòng hạt positron chứ không phải proton.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_9^{18}F \\rightarrow {}_{+1}^{0}e + {}_8^{18}O$; hạt nhân con có $18 - 8 = 10$ neutron.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{H_0}{N_0} = \\lambda = \\dfrac{\\ln 2}{T} = \\dfrac{\\ln 2}{110\\cdot 60} \\approx 1{,}05\\cdot 10^{-4}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{N_1}{N_2} = \\dfrac{0{,}42}{0{,}18} = 2^{(t_2 - t_1)/T}$, suy ra $t_2 - t_1 = 110\\log_2\\dfrac{0{,}42}{0{,}18} \\approx 134{,}5$ phút chứ không phải $143{,}5$ phút.</p>"
+  }
+ },
+ {
+  "id": 665037,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu hỏi phủ định chưa in đậm \"không\"; phương án A thiếu dấu chấm cuối so với ba phương án còn lại.",
+  "moi": {
+   "question": "Kết luận nào dưới đây <b>không</b> đúng khi nói về quá trình phóng xạ?",
+   "options": [
+    "Phóng xạ không điều khiển được.",
+    "Phóng xạ mang tính ngẫu nhiên.",
+    "Phóng xạ là phản ứng hạt nhân tự phát.",
+    "Phóng xạ phụ thuộc vào điều kiện môi trường."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 668229,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải dài dòng kiểu bài đọc (mục \"Ứng dụng\", \"Cấp độ nguyên tử\") không xét phương án sai; chỉ B có dấu chấm cuối → bỏ cho đồng bộ.",
+  "moi": {
+   "options": [
+    "Không thể biết hạt nhân nào sẽ phân rã trước",
+    "Phụ thuộc vào điều kiện nhiệt độ và áp suất của môi trường",
+    "Là quá trình con người có thể điều khiển được",
+    "Có thể dự đoán chính xác thời điểm từng hạt nhân phân rã"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ là quá trình ngẫu nhiên: chỉ biết quy luật thống kê của cả mẫu (sau mỗi chu kì còn một nửa), không biết trước hạt nhân nào phân rã trước.</p><p class=\"text-base leading-relaxed my-2\">B sai: phóng xạ xảy ra trong hạt nhân, không phụ thuộc nhiệt độ, áp suất. C sai: phóng xạ tự phát, con người không điều khiển được. D sai: vì tính ngẫu nhiên nên không dự đoán được thời điểm từng hạt nhân phân rã.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm phóng xạ với phản ứng hoá học; nhiệt độ, áp suất không ảnh hưởng hạt nhân.",
+    "C": "Phóng xạ tự phát, không điều khiển được.",
+    "D": "Chỉ dự đoán được quy luật thống kê, không biết thời điểm từng hạt nhân."
+   }
+  }
+ },
+ {
+  "id": 669942,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý tính thời gian chiếu xạ (vận dụng) đứng thứ hai trước hai ý nhận biết → chuyển xuống cuối; lời giải ý d tách phương trình qua hai đoạn.",
+  "moi": {
+   "statements": [
+    {
+     "text": "β- là hạt positron.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân X có 26 proton.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân X bền vững hơn hạt nhân  ${}_{27}^{60}Co$ .",
+     "answer": true
+    },
+    {
+     "text": "Một bệnh nhân ung thư được xạ trị bằng nguồn phóng xạ ${}_{27}^{60}Co$ . Khi nguồn được sử dụng lần đầu thì thời gian cho một lần chiếu xạ là 10 phút. Sau hai năm, nếu vẫn dùng nguồn phóng xạ trên mà vẫn đảm bảo liều lượng phóng xạ như lần đầu thì thời gian chiếu xạ là 26 phút (kết quả làm tròn đến chữ số hàng đơn vị).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\beta^-$ là hạt electron ${}_{-1}^{0}e$; positron là $\\beta^+$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. ${}_{27}^{60}Co \\rightarrow {}_{-1}^{0}e + {}_{28}^{60}X$ nên X có $28$ proton chứ không phải $26$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Phóng xạ tỏa năng lượng, hạt nhân con ${}_{28}^{60}Ni$ bền vững hơn hạt nhân mẹ ${}_{27}^{60}Co$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Liều chiếu tỉ lệ với độ phóng xạ và thời gian chiếu nên $H\\Delta t = H_0\\Delta t_0$, suy ra $\\Delta t = \\Delta t_0\\cdot 2^{t/T} = 10\\cdot 2^{2/5{,}3} \\approx 13$ phút chứ không phải $26$ phút.</p>"
+  }
+ },
+ {
+  "id": 672737,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải sai số: ý a thay t = 26,6 (đề 24,6), ý c ra 12,26 năm (đúng 16,3 năm theo đề), hệ phương trình aligned vỡ qua nhiều <p>; bốn đáp án vẫn đúng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $m = m_0\\cdot 2^{-t/T} = 2{,}00\\cdot 2^{-24{,}6/12{,}3} = 2{,}00\\cdot 2^{-2} = 0{,}50$ mg.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tia $\\beta$ của tritium tuy không xuyên qua da nhưng nếu uống hoặc hít phải thì chiếu trong, vẫn gây nguy hiểm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{H}{H_0} = 2^{-t/T} = 0{,}4$, suy ra $t = 12{,}3\\log_2 2{,}5 \\approx 16{,}3$ năm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tritium tới M còn $0{,}50$ mg nên thời gian chảy từ A đến M là $t = 24{,}6$ năm (như ý a); tốc độ $v = \\dfrac{s}{t} = \\dfrac{600}{24{,}6} \\approx 24{,}4$ m/năm.</p>"
+  }
+ },
+ {
+  "id": 673199,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,21; 0,42; 0,84 chỉ là ×2, ×4, ×8 đáp án, không ứng lỗi nào; thay bằng 0,15 (quên ln2), 6,30 (để T bằng phút), 0,22 (nhầm λ = 1/(T ln2)); đáp án B giữ nguyên.",
+  "moi": {
+   "options": [
+    "0,15.10<sup>−3</sup> s<sup>−1</sup>.",
+    "0,11.10<sup>−3</sup> s<sup>−1</sup>.",
+    "6,30.10<sup>−3</sup> s<sup>−1</sup>.",
+    "0,22.10<sup>−3</sup> s<sup>−1</sup>."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng ${}_9^{18}F$ giảm một nửa sau 110 phút nên chu kì bán rã $T = 110$ phút $= 6600$ s; hằng số phóng xạ $\\lambda = \\dfrac{\\ln 2}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{\\ln 2}{6600} \\approx 1{,}05\\cdot 10^{-4}\\ \\text{s}^{-1} \\approx 0{,}11\\cdot 10^{-3}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: quên $\\ln 2$, tính $\\lambda = \\dfrac{1}{6600} \\approx 0{,}15\\cdot 10^{-3}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: không đổi phút ra giây, $\\dfrac{\\ln 2}{110} \\approx 6{,}30\\cdot 10^{-3}$ là $\\lambda$ theo phút$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: nhầm công thức thành $\\lambda = \\dfrac{1}{T\\ln 2} = \\dfrac{1}{6600\\cdot 0{,}693} \\approx 0{,}22\\cdot 10^{-3}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên hệ số ln2 trong λ = ln2/T.",
+    "C": "Giữ T = 110 phút, không đổi ra giây.",
+    "D": "Nhầm công thức thành λ = 1/(T·ln2)."
+   }
+  }
+ }
+]

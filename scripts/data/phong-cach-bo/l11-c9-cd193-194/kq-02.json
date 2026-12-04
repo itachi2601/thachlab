@@ -1,0 +1,283 @@
+[
+ {
+  "id": 1543022,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551269 (giữ lại 1551269): cùng hỏi H = R/(R+r); bản này không nói mạch ngoài thuần điện trở và nhiễu (R_N+r)/R_N, R_N/(R_N−r) không gắn lỗi cụ thể."
+ },
+ {
+  "id": 1543023,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu Ut/R², U²R/t là biểu thức bịa; thay bằng nhầm công suất U²/R, nhầm điện lượng Ut/R = It và đảo vị trí R; đáp án đúng chuyển sang B.",
+  "moi": {
+   "options": [
+    "$\\dfrac{U^{2}}{R}$",
+    "$\\dfrac{U^{2}t}{R}$",
+    "$\\dfrac{Ut}{R}$",
+    "$U^{2}Rt$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ toả nhiệt nên điện năng chuyển hết thành nhiệt: $Q = I^{2}Rt$, với $I = \\dfrac{U}{R}$ theo định luật Ohm.</p><p class=\"text-base leading-relaxed my-2\">Thay vào: $Q = \\left(\\dfrac{U}{R}\\right)^{2}Rt = \\dfrac{U^{2}t}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{U^{2}}{R}$ là công suất toả nhiệt, chưa nhân thời gian $t$; $\\dfrac{Ut}{R} = It$ là điện lượng chuyển qua mạch, không phải nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đây là công suất toả nhiệt $P$, chưa nhân với thời gian $t$.",
+    "C": "$\\dfrac{Ut}{R} = It$ là điện lượng chuyển qua mạch, không phải nhiệt lượng.",
+    "D": "Đặt nhầm $R$ lên tử của $P = U^{2}/R$ rồi nhân với $t$."
+   }
+  }
+ },
+ {
+  "id": 1543024,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B2"
+  ],
+  "ly_do": "Đề 'đoạn mạch' chung chung nên ý I²R, U²/R chỉ đúng khi thuần điện trở (đúng/sai không dứt khoát); 3 đúng 1 sai, ý sai I²/R là biểu thức bịa; viết lại bối cảnh điện trở với 2 ý sai là lỗi chia t và đảo tỉ lệ P theo R.",
+  "moi": {
+   "question": "Một đoạn mạch chỉ có điện trở $R$, hiệu điện thế hai đầu đoạn mạch là $U$, cường độ dòng điện qua đoạn mạch là $I$.",
+   "statements": [
+    {
+     "text": "Công suất điện tiêu thụ của đoạn mạch là $P = UI$.",
+     "answer": true
+    },
+    {
+     "text": "Công suất điện tiêu thụ của đoạn mạch có thể tính bằng $P = I^{2}R$.",
+     "answer": true
+    },
+    {
+     "text": "Điện năng đoạn mạch tiêu thụ trong thời gian $t$ là $A = \\dfrac{UI}{t}$.",
+     "answer": false
+    },
+    {
+     "text": "Giữ $U$ không đổi, thay $R$ bằng điện trở $2R$ thì công suất tiêu thụ tăng gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Công suất điện của đoạn mạch là $P = UI$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đoạn mạch chỉ có điện trở nên $U = IR$, thay vào được $P = I^{2}R$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Điện năng tiêu thụ là $A = Pt = UIt$, chứ không phải $\\dfrac{UI}{t}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P = \\dfrac{U^{2}}{R}$, giữ $U$ mà tăng $R$ gấp đôi thì $P$ giảm còn một nửa chứ không tăng gấp đôi.</p>",
+   "distractorNotes": {
+    "2": "Điện năng bằng công suất nhân thời gian, $A = UIt$, không chia cho $t$.",
+    "3": "Với $U$ không đổi, $P = U^{2}/R$ tỉ lệ nghịch với $R$ nên giảm một nửa."
+   }
+  }
+ },
+ {
+  "id": 1543025,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị viết trong công thức ($10\\ V$) thay vì cách số ngoài công thức; lời giải một dòng, thiếu nêu công thức và dòng Đáp số.",
+  "moi": {
+   "question": "Đoạn mạch có hiệu điện thế $U = 10$ V và cường độ dòng điện $I = 2$ A. Công suất điện là bao nhiêu oát?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất điện của đoạn mạch tính theo $P = UI$.</p><p class=\"text-base leading-relaxed my-2\">$P = UI = 10 \\cdot 2 = 20$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 W.</p>"
+  }
+ },
+ {
+  "id": 1543026,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị A, Ω, s nằm trong công thức; lời giải chỉ có phép tính, chưa nêu định luật Joule–Lenz và dòng Đáp số.",
+  "moi": {
+   "question": "Dòng điện $I = 2$ A chạy qua điện trở $R = 10$ Ω trong $t = 5$ s. Nhiệt lượng toả ra là bao nhiêu jun?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở chỉ toả nhiệt nên dùng định luật Joule – Lenz: $Q = I^{2}Rt$.</p><p class=\"text-base leading-relaxed my-2\">$Q = I^{2}Rt = 2^{2} \\cdot 10 \\cdot 5 = 200$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 200 J.</p>"
+  }
+ },
+ {
+  "id": 1543027,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Viết '0,5' trong công thức (KaTeX tách thành '0, 5') và đơn vị trong công thức; lời giải thiếu nêu công thức và Đáp số.",
+  "moi": {
+   "question": "Nguồn điện có suất điện động $E = 12$ V, dòng điện qua nguồn $I = 0{,}5$ A. Công suất của nguồn là bao nhiêu oát?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất của nguồn bằng công của nguồn trong một đơn vị thời gian: $P_{ng} = EI$.</p><p class=\"text-base leading-relaxed my-2\">$P_{ng} = EI = 12 \\cdot 0{,}5 = 6$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 W.</p>"
+  }
+ },
+ {
+  "id": 1543028,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị Ω nằm trong công thức, chưa nói rõ mạch ngoài là điện trở (điều kiện dùng R/(R+r)); lời giải thiếu bước và dòng Đáp số.",
+  "moi": {
+   "question": "Nguồn có điện trở trong $r = 1$ Ω nối với mạch ngoài là điện trở $R_N = 9$ Ω. Hiệu suất của nguồn bằng bao nhiêu (viết dạng số thập phân)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch ngoài thuần điện trở nên $H = \\dfrac{U_N}{E} = \\dfrac{R_N}{R_N + r}$.</p><p class=\"text-base leading-relaxed my-2\">$H = \\dfrac{9}{9 + 1} = 0{,}9$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,9.</p>"
+  }
+ },
+ {
+  "id": 1551268,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và phương án đạt (nhiễu UI, I²r, cộng hao phí hai lần là lỗi thật); lời giải chỉ một câu, thiếu 'Sai vì' và 'Chọn D.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất của nguồn là công của nguồn trong một đơn vị thời gian, với $A_{ng} = \\mathcal{E}It$.</p><p class=\"text-base leading-relaxed my-2\">$P_{ng} = \\dfrac{A_{ng}}{t} = \\mathcal{E}I$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $UI$ chỉ là công suất mạch ngoài nhận được; $\\mathcal{E}I + I^{2}r$ tính phần hao phí hai lần, vì $\\mathcal{E}I = UI + I^{2}r$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551269,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Phương án cân, nhiễu là tỉ lệ hao phí và thiếu r ở mẫu; lời giải dồn một dòng, thiếu 'Sai vì' và 'Chọn C.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất nguồn là tỉ số công suất có ích và công suất của nguồn: $H = \\dfrac{UI}{\\mathcal{E}I} = \\dfrac{U}{\\mathcal{E}}$.</p><p class=\"text-base leading-relaxed my-2\">Mạch ngoài thuần điện trở nên $U = IR$ và $\\mathcal{E} = I(R + r)$, do đó $H = \\dfrac{R}{R + r}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{r}{R + r}$ là tỉ lệ hao phí trong nguồn; $\\dfrac{R}{r}$ có thể lớn hơn 1, vô lí với hiệu suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551270,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu tốt (phân biệt U/E với R/(R+r) khi có động cơ); lời giải nhắc 'pin đang sạc' ngoài đề, thiếu 'Sai vì' cho E/U và 'Chọn A.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất nguồn là $H = \\dfrac{UI}{\\mathcal{E}I} = \\dfrac{U}{\\mathcal{E}}$, đúng với mọi loại mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức $\\dfrac{R}{R + r}$ suy từ $U = IR$, chỉ đúng khi mạch ngoài thuần điện trở nên không dùng được khi có động cơ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\mathcal{E}}{U}$ đảo tử và mẫu nên lớn hơn 1; $\\dfrac{r}{R + r}$ là tỉ lệ hao phí và cũng chỉ đúng với mạch thuần điện trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551271,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Phương án cùng cấu trúc, nhiễu là hiểu lầm thật (r, E tăng, U tăng); lời giải một dòng, thiếu 'Sai vì' và 'Chọn C.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoản mạch là khi hai cực nguồn nối với nhau qua vật dẫn có điện trở rất nhỏ, tức $R \\approx 0$.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Ohm cho toàn mạch: $I = \\dfrac{\\mathcal{E}}{R + r} \\approx \\dfrac{\\mathcal{E}}{r}$, rất lớn vì $r$ của nguồn thường nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: suất điện động và điện trở trong là đặc trưng của nguồn, không đổi khi chập mạch; hiệu điện thế hai cực $U = IR$ giảm về gần 0 chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551272,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và nhiễu đạt (nhỏ hơn, lớn hơn nhiều, bằng dòng đoản mạch); lời giải thiếu 'Sai vì' và dòng 'Chọn D.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cầu chì phải cho dòng làm việc bình thường đi qua mà không đứt, nhưng đứt khi dòng vượt quá mức đó (quá tải, đoản mạch).</p><p class=\"text-base leading-relaxed my-2\">Vì vậy chọn cầu chì có dòng định mức hơi lớn hơn dòng làm việc của mạch.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhỏ hơn dòng làm việc thì cầu chì đứt ngay khi bật thiết bị; lớn hơn rất nhiều hoặc bằng dòng đoản mạch thì dây dẫn đã quá nóng mà cầu chì chưa đứt.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551276,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bối cảnh và 4 ý đạt (2 đúng 2 sai, nhầm U với E); lời giải gộp một dòng, chưa tách từng ý a)–d) Đúng/Sai.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Công của nguồn $A_{ng} = \\mathcal{E}It$ nên công suất của nguồn là $P_{ng} = \\mathcal{E}I$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Mạch ngoài chỉ nhận công suất $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^{2}r$, vì $\\mathcal{E}I = UI + I^{2}r$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I^{2}r$ là công suất toả nhiệt trên điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công của nguồn trong thời gian $t$ là $A_{ng} = \\mathcal{E}It$, chứ không phải $UIt$ (đó là điện năng mạch ngoài nhận).</p>"
+  }
+ },
+ {
+  "id": 1551277,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý d 'H giảm khi R tăng' là phủ định của ý b nên làm đúng b là lộ d; ghi chú dẫn 'bảng đo' không có trong đề; thay ý d bằng hiểu lầm 'R rất nhỏ thì U gần E'.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi $R$ tăng, $I$ giảm còn $U$ tăng dần về phía $\\mathcal{E}$.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu suất nguồn tăng khi $R$ tăng.",
+     "answer": true
+    },
+    {
+     "text": "Khi $R$ đủ lớn, hiệu suất nguồn đạt đúng $100\\ \\%$.",
+     "answer": false
+    },
+    {
+     "text": "Khi $R$ rất nhỏ (gần đoản mạch), số chỉ $U$ gần bằng $\\mathcal{E}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo $I = \\dfrac{\\mathcal{E}}{R + r}$, $R$ tăng thì $I$ giảm; $U = \\mathcal{E} - Ir$ nên $U$ tăng dần về $\\mathcal{E}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Mạch ngoài thuần điện trở nên $H = \\dfrac{U}{\\mathcal{E}} = \\dfrac{R}{R + r}$, tăng khi $R$ tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H$ chỉ tiến sát $100\\ \\%$ chứ không đạt đúng $100\\ \\%$, vì nguồn thật luôn có $r \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $U = IR = \\dfrac{\\mathcal{E}R}{R + r}$, khi $R$ rất nhỏ thì $U$ gần bằng 0 chứ không gần $\\mathcal{E}$.</p>",
+   "distractorNotes": {
+    "0": "Từ $U = \\mathcal{E} - Ir$, khi $I$ giảm thì $U$ tăng dần về $\\mathcal{E}$.",
+    "1": "$H = R/(R+r)$ tăng khi $R$ tăng.",
+    "2": "Muốn $H = 100\\ \\%$ thì phải có $r = 0$, mà nguồn thật luôn có $r \\gt 0$.",
+    "3": "Nhầm với mạch hở; gần đoản mạch thì $U = IR$ gần bằng 0."
+   }
+  }
+ },
+ {
+  "id": 1551279,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "3 đúng 1 sai; ý d về cầu chì không gắn tình huống (chìa khoá chập thẳng hai cực ắc quy, không qua cầu chì) nên dễ tranh cãi; thay bằng ý sai 'suất điện động tăng khi chập mạch'.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Điện trở mạch ngoài gần bằng 0 nên dòng điện xấp xỉ $I = \\mathcal{E}/r$.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện rất lớn vì suất điện động của ắc quy tăng lên khi bị chập mạch.",
+     "answer": false
+    },
+    {
+     "text": "Vì điện trở trong của ắc quy nhỏ nên dòng điện nhỏ, không nguy hiểm.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng toả ra trong ắc quy và trong chìa khoá tăng vọt.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chìa khoá nối thẳng hai cực nên $R \\approx 0$, định luật Ohm cho toàn mạch cho $I = \\dfrac{\\mathcal{E}}{R + r} \\approx \\dfrac{\\mathcal{E}}{r}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Suất điện động là đặc trưng của nguồn, không đổi khi chập mạch; dòng lớn là do $R \\approx 0$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $r$ nằm ở mẫu của $I \\approx \\dfrac{\\mathcal{E}}{r}$ nên $r$ càng nhỏ thì dòng điện càng lớn, rất nguy hiểm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Dòng điện rất lớn làm nhiệt lượng toả ra trong ắc quy ($I^{2}rt$) và trong chìa khoá tăng vọt, có thể gây nóng đỏ.</p>",
+   "distractorNotes": {
+    "0": "Hai cực nối thẳng qua vật dẫn gần như không có điện trở, nên chỉ còn $r$ hạn chế dòng.",
+    "1": "Suất điện động là đặc trưng của nguồn, không tăng khi chập mạch; dòng lớn vì $R \\approx 0$.",
+    "2": "Ngược chiều: $r$ nằm ở mẫu của $I = \\mathcal{E}/r$, nên $r$ càng nhỏ thì dòng càng lớn.",
+    "3": "Dòng rất lớn làm nhiệt toả ra trong ắc quy và trong chìa khoá tăng vọt, gây nóng đỏ."
+   }
+  }
+ },
+ {
+  "id": 1552900,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551276 (giữ lại 1551276): cùng bối cảnh và đúng 4 ý, chỉ đảo thứ tự ý c) và d)."
+ },
+ {
+  "id": 1552901,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551277 (giữ lại 1551277): cùng thí nghiệm hai pin AA và 4 ý, chỉ xếp lại thứ tự."
+ },
+ {
+  "id": 1552903,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 1551279 (giữ lại 1551279): cùng tình huống chìa khoá chập ắc quy và 4 ý, chỉ đảo thứ tự."
+ }
+]

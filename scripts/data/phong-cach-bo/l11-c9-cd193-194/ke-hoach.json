@@ -1,0 +1,958 @@
+{
+ "chac": [
+  {
+   "id": 301530,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Biến t trong đề chưa đặt trong $…$; lời giải có dòng \"Kết luận\" thừa, ⇒ dính công thức, chưa có \"Sai vì\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "$A = EIt$.",
+     "$A = EI/t$.",
+     "$A = Et/I$.",
+     "$A = It/E$."
+    ],
+    "question": "<p>Công của nguồn điện trong thời gian t được tính bằng công thức</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện là công của lực lạ bên trong nguồn làm dịch chuyển các điện tích qua nguồn điện trong thời gian $t$.</p><p class=\"text-base leading-relaxed my-2\">Theo định nghĩa suất điện động: $E = \\dfrac{A}{q}$, với $q$ là điện lượng dịch chuyển qua nguồn.</p><p class=\"text-base leading-relaxed my-2\">Suy ra công của nguồn điện: $A = E\\,q$.</p><p class=\"text-base leading-relaxed my-2\">Điện lượng trong thời gian $t$ với cường độ dòng điện $I$ không đổi: $q = I\\,t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$A = E\\,I\\,t$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Chia cho $t$ thay vì nhân: lẫn công của nguồn với công suất của nguồn.",
+     "C": "Bỏ qua $q=It$, viết sai quan hệ giữa điện lượng, dòng điện và thời gian.",
+     "D": "Chia cho suất điện động thay vì nhân: đảo sai vai trò của $E$ trong $A=qE$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "$A = EIt$.",
+     "$A = EI/t$.",
+     "$A = Et/I$.",
+     "$A = It/E$."
+    ],
+    "question": "<p>Công của nguồn điện trong thời gian $t$ được tính bằng công thức</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện là công của lực lạ làm dịch chuyển điện tích qua nguồn: $A = Eq$.</p><p class=\"text-base leading-relaxed my-2\">Điện lượng chuyển qua nguồn trong thời gian $t$ là $q = It$, nên $A = EIt$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: chia cho $t$ thay vì nhân, lẫn với công suất $P = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: đảo vai trò của $E$, trong khi $A = Eq$ tỉ lệ thuận với $E$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Chia cho $t$ thay vì nhân: lẫn công của nguồn với công suất của nguồn.",
+     "C": "Bỏ qua $q=It$, viết sai quan hệ giữa điện lượng, dòng điện và thời gian.",
+     "D": "Chia cho suất điện động thay vì nhân: đảo sai vai trò của $E$ trong $A=qE$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 302046,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải còn ghi chú nội bộ \"Câu này thiếu lời giải gốc\" và chưa có \"Sai vì\" cho các nhiễu.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "công của dòng điện chạy trong mạch kín sinh ra trong một giây.",
+     "công của dòng điện thực hiện khi dịch chuyển 1 đơn vị điện tích dương chạy trong 1 mạch kín.",
+     "lượng điện tích mà nguồn điện sinh ra trong 1 giây.",
+     "công mà lực lạ thực hiện khi dịch chuyển 1 đơn vị điện tích dương ngược chiều điện trường bên trong nguồn."
+    ],
+    "question": "<p>Công suất của nguồn điện được xác định bằng</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất là công thực hiện trong một đơn vị thời gian, nên công suất của nguồn là công của dòng điện trong mạch kín sinh ra trong 1 giây ($P_{ng}=A_{ng}/t$). <em class=\"italic\">(Câu này thiếu lời giải gốc — dùng định nghĩa chuẩn để xác định đáp án.)</em></p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Nhầm công suất với suất điện động: công trên một đơn vị điện tích, chưa chia cho thời gian.",
+     "C": "Lẫn công suất với cường độ dòng điện: điện lượng chuyển qua trong một giây, không phải công.",
+     "D": "Lẫn công suất nguồn với suất điện động: công của lực lạ trên một đơn vị điện tích."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "công của dòng điện chạy trong mạch kín sinh ra trong một giây.",
+     "công của dòng điện thực hiện khi dịch chuyển 1 đơn vị điện tích dương chạy trong 1 mạch kín.",
+     "lượng điện tích mà nguồn điện sinh ra trong 1 giây.",
+     "công mà lực lạ thực hiện khi dịch chuyển 1 đơn vị điện tích dương ngược chiều điện trường bên trong nguồn."
+    ],
+    "question": "<p>Công suất của nguồn điện được xác định bằng</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất là công thực hiện trong một đơn vị thời gian: $P_{ng} = \\dfrac{A_{ng}}{t}$, tức là công của dòng điện trong mạch kín sinh ra trong một giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và D: công thực hiện khi dịch chuyển một đơn vị điện tích dương là suất điện động, chưa chia cho thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: điện lượng chuyển qua trong một giây là cường độ dòng điện, không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Nhầm công suất với suất điện động: công trên một đơn vị điện tích, chưa chia cho thời gian.",
+     "C": "Lẫn công suất với cường độ dòng điện: điện lượng chuyển qua trong một giây, không phải công.",
+     "D": "Lẫn công suất nguồn với suất điện động: công của lực lạ trên một đơn vị điện tích."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 304798,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Phương án đúng và nhiễu ổn (D là $E^2/R_N$, quên $r$) nhưng lời giải không giải thích D và distractorNotes nói lỗi khác lời giải.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "24 W.",
+     "30 W.",
+     "18 W.",
+     "37,5 W."
+    ],
+    "question": "<p>Mạch điện gồm nguồn $(E,r)$ với $r=1,5\\ \\Omega$ mắc nối tiếp với mạch ngoài gồm hai nhánh song song: nhánh 1 là $R_{1}$ nối tiếp $R_{2}$, nhánh 2 là $R_{3}$; biết $R_{1}=R_{3}=10\\ \\Omega$, $R_{2}=5\\ \\Omega$. Bỏ qua điện trở ampe kế và dây nối. Ampe kế mắc nối tiếp với $R_{3}$ chỉ 1,2 A. Công suất của nguồn điện là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế nối tiếp $R_3$ cho $I_3$; hai nhánh song song cùng hiệu điện thế, từ đó suy ra dòng mạch chính và công suất nguồn $P=\\xi I$.</p><p class=\"text-base leading-relaxed my-2\">$U_{3}=I_3R_3=1,2\\times10=12$ V; $I_{12}=\\dfrac{12}{R_1+R_2}=\\dfrac{12}{15}=0,8$ A; $I=1,2+0,8=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$R_N=\\dfrac{15\\times10}{15+10}=6\\ \\Omega$; $\\xi=I(R_N+r)=2\\times7,5=15$ V; $P=\\xi I=15\\times2=30$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $24$ W $=U_N I=12\\times2$ là công suất mạch ngoài, chưa tính hao phí $I^2r=6$ W trên điện trở trong.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $18$ W $=\\xi I_3=15\\times1,2$ chỉ dùng dòng qua ampe kế thay vì dòng mạch chính; D $37,5$ W không đúng vì $\\xi I=30$ W.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Tính dòng tổng sai, ví dụ cho $I=1,6$ A: bỏ sót dòng qua nhánh $R_1$ nối tiếp $R_2$ hoặc lấy sai hiệu điện thế.",
+     "C": "Dùng $P=EI$ với $I$ thiếu: chỉ lấy dòng $I_3$ và dòng nhánh 12 sai, không cộng đúng hai nhánh.",
+     "D": "Lấy $I=2,5$ A: nhầm dòng nhánh $R_{12}$ hoặc dùng sai điện trở tương đương $R_N$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "24 W.",
+     "30 W.",
+     "18 W.",
+     "37,5 W."
+    ],
+    "question": "<p>Mạch điện gồm nguồn $(E,r)$ với $r=1,5\\ \\Omega$ mắc nối tiếp với mạch ngoài gồm hai nhánh song song: nhánh 1 là $R_{1}$ nối tiếp $R_{2}$, nhánh 2 là $R_{3}$; biết $R_{1}=R_{3}=10\\ \\Omega$, $R_{2}=5\\ \\Omega$. Bỏ qua điện trở ampe kế và dây nối. Ampe kế mắc nối tiếp với $R_{3}$ chỉ 1,2 A. Công suất của nguồn điện là</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế nối tiếp $R_3$ cho $I_3$; hai nhánh song song cùng hiệu điện thế, từ đó suy ra dòng mạch chính và công suất nguồn $P = EI$.</p><p class=\"text-base leading-relaxed my-2\">$U_N = I_3R_3 = 1{,}2 \\cdot 10 = 12$ V; $I_{12} = \\dfrac{12}{10 + 5} = 0{,}8$ A; $I = 1{,}2 + 0{,}8 = 2$ A.</p><p class=\"text-base leading-relaxed my-2\">$R_N = \\dfrac{15 \\cdot 10}{15 + 10} = 6\\ \\Omega$; $E = I(R_N + r) = 2 \\cdot 7{,}5 = 15$ V; $P = EI = 15 \\cdot 2 = 30$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $24$ W $= U_NI = 12 \\cdot 2$ là công suất mạch ngoài, chưa tính hao phí $I^2r = 6$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $18$ W $= EI_3 = 15 \\cdot 1{,}2$, dùng số chỉ ampe kế thay cho dòng mạch chính.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $37{,}5$ W $= \\dfrac{E^2}{R_N} = \\dfrac{15^2}{6}$, bỏ qua điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Tính $U_NI$ của mạch ngoài, quên hao phí $I^2r$ trên điện trở trong.",
+     "C": "Dùng số chỉ ampe kế 1,2 A làm dòng mạch chính.",
+     "D": "Tính $E^2/R_N$, bỏ qua điện trở trong của nguồn."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 304884,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đơn vị V nằm trong $…$; câu trắc nghiệm kết bằng \"Tính…\"; distractorNotes C, D nói lỗi khác với lời giải (gán tổng 8100 J).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "$W_{1}=5400$ J, $W_{2}=2700$ J.",
+     "$W_{1}=2700$ J, $W_{2}=5400$ J.",
+     "$W_{1}=8100$ J, $W_{2}=2700$ J.",
+     "$W_{1}=5400$ J, $W_{2}=8100$ J."
+    ],
+    "question": "<p>Mạch điện có hai nguồn $E_{1}=12\\ V$, $E_{2}=6\\ V$ mắc nối tiếp cùng chiều với hai điện trở $R_{1}=4\\ \\Omega$, $R_{2}=8\\ \\Omega$ mắc nối tiếp (một vòng kín duy nhất), điện trở trong không đáng kể. Tính năng lượng mà mỗi nguồn cung cấp trong 5 phút.</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn nối tiếp cùng chiều trong một vòng kín: $I=\\dfrac{\\xi_1+\\xi_2}{R_1+R_2}$; năng lượng mỗi nguồn $W=\\xi It$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{12+6}{4+8}=1,5$ A; $t=5\\times60=300$ s.</p><p class=\"text-base leading-relaxed my-2\">$W_1=12\\times1,5\\times300=5400$ J; $W_2=6\\times1,5\\times300=2700$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: đảo hai giá trị, nguồn có $\\xi$ lớn hơn (cùng dòng) phải sinh nhiều năng lượng hơn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: $8100$ J $=(12+6)\\times1,5\\times300$ là tổng năng lượng của cả hai nguồn, bị gán cho một nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Đảo năng lượng hai nguồn: $W=EIt$ tỉ lệ với suất điện động, nguồn lớn hơn cung cấp nhiều hơn.",
+     "C": "Dùng sai cường độ dòng điện cho nguồn 1, không tính $W=EIt$ với cùng $I$ chạy trong mạch nối tiếp.",
+     "D": "Tính sai năng lượng nguồn 2: không dùng $E_2It$ với cùng dòng điện của mạch kín nối tiếp."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "$W_{1}=5400$ J, $W_{2}=2700$ J.",
+     "$W_{1}=2700$ J, $W_{2}=5400$ J.",
+     "$W_{1}=8100$ J, $W_{2}=2700$ J.",
+     "$W_{1}=5400$ J, $W_{2}=8100$ J."
+    ],
+    "question": "<p>Mạch điện gồm hai nguồn $E_{1} = 12$ V, $E_{2} = 6$ V mắc nối tiếp cùng chiều với hai điện trở $R_{1} = 4\\ \\Omega$, $R_{2} = 8\\ \\Omega$ mắc nối tiếp (một vòng kín duy nhất); điện trở trong của các nguồn không đáng kể. Năng lượng mà mỗi nguồn cung cấp trong 5 phút là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai nguồn nối tiếp cùng chiều trong một vòng kín: $I=\\dfrac{\\xi_1+\\xi_2}{R_1+R_2}$; năng lượng mỗi nguồn $W=\\xi It$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{12+6}{4+8}=1,5$ A; $t=5\\times60=300$ s.</p><p class=\"text-base leading-relaxed my-2\">$W_1=12\\times1,5\\times300=5400$ J; $W_2=6\\times1,5\\times300=2700$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: đảo hai giá trị, nguồn có $\\xi$ lớn hơn (cùng dòng) phải sinh nhiều năng lượng hơn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: $8100$ J $=(12+6)\\times1,5\\times300$ là tổng năng lượng của cả hai nguồn, bị gán cho một nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Đảo năng lượng hai nguồn: cùng dòng nên nguồn có suất điện động lớn hơn cung cấp nhiều hơn.",
+     "C": "Gán tổng năng lượng hai nguồn $(E_1 + E_2)It = 8100$ J cho nguồn 1.",
+     "D": "Gán tổng năng lượng hai nguồn $(E_1 + E_2)It = 8100$ J cho nguồn 2."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 685088,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu phủ định chưa in đậm chữ \"không\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ thuận với điện trở của vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ thuận với thời gian dòng điện chạy qua vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ với bình phương cường độ dòng điện chạy qua vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ nghịch với hiệu điện thế giữa hai đầu vật dẫn."
+    ],
+    "question": "Phát biểu nào sau đây là không đúng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Jun – Lenxơ: nhiệt lượng toả ra trên vật dẫn khi có dòng điện chạy qua là $Q = I^2Rt$, với $I$ là cường độ dòng điện (A), $R$ là điện trở (Ω), $t$ là thời gian (s).</p><p class=\"text-base leading-relaxed my-2\">Xét từng phát biểu:</p><p class=\"text-base leading-relaxed my-2\">A. Với $I$ và $t$ không đổi, $Q \\propto R$ nên nhiệt lượng tỉ lệ thuận với điện trở. Đúng.</p><p class=\"text-base leading-relaxed my-2\">B. Với $I$ và $R$ không đổi, $Q \\propto t$ nên nhiệt lượng tỉ lệ thuận với thời gian. Đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Với $R$ và $t$ không đổi, $Q \\propto I^2$ nên nhiệt lượng tỉ lệ với bình phương cường độ dòng điện. Đúng.</p><p class=\"text-base leading-relaxed my-2\">D. Có thể viết $Q = \\dfrac{U^2}{R}t$. Khi $R$ và $t$ không đổi thì $Q \\propto U^2$, tức là nhiệt lượng tỉ lệ thuận (không phải nghịch) với bình phương hiệu điện thế. Phát biểu này sai.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu không đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ thuận với điện trở của vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ thuận với thời gian dòng điện chạy qua vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ với bình phương cường độ dòng điện chạy qua vật.",
+     "Nhiệt lượng toả ra trên vật dẫn tỉ lệ nghịch với hiệu điện thế giữa hai đầu vật dẫn."
+    ],
+    "question": "Phát biểu nào sau đây là <strong>không</strong> đúng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Jun – Lenxơ: nhiệt lượng toả ra trên vật dẫn khi có dòng điện chạy qua là $Q = I^2Rt$, với $I$ là cường độ dòng điện (A), $R$ là điện trở (Ω), $t$ là thời gian (s).</p><p class=\"text-base leading-relaxed my-2\">Xét từng phát biểu:</p><p class=\"text-base leading-relaxed my-2\">A. Với $I$ và $t$ không đổi, $Q \\propto R$ nên nhiệt lượng tỉ lệ thuận với điện trở. Đúng.</p><p class=\"text-base leading-relaxed my-2\">B. Với $I$ và $R$ không đổi, $Q \\propto t$ nên nhiệt lượng tỉ lệ thuận với thời gian. Đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Với $R$ và $t$ không đổi, $Q \\propto I^2$ nên nhiệt lượng tỉ lệ với bình phương cường độ dòng điện. Đúng.</p><p class=\"text-base leading-relaxed my-2\">D. Có thể viết $Q = \\dfrac{U^2}{R}t$. Khi $R$ và $t$ không đổi thì $Q \\propto U^2$, tức là nhiệt lượng tỉ lệ thuận (không phải nghịch) với bình phương hiệu điện thế. Phát biểu này sai.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu không đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1195679,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu phủ định \"không thể tính\" chưa in đậm chữ \"không\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "$A_{ng}=EIt$",
+     "$A_{ng}=I^2\\left(R+r\\right)t$",
+     "$A_{ng}=UIt+I^2rt$",
+     "$A_{ng}=EI^2t$"
+    ],
+    "question": "Trong một mạch kín, không thể tính công của nguồn điện bằng công thức",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong mạch kín, công của nguồn điện được tính theo định luật bảo toàn năng lượng: công của nguồn bằng tổng công tiêu thụ trên toàn mạch, gồm điện năng tiêu thụ ở mạch ngoài và công hao phí trên điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: $A_{ng} = E\\cdot I\\cdot t$, trong đó $E$ là suất điện động, $I$ là cường độ dòng điện, $t$ là thời gian.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. $A_{ng}=EIt$ là công thức đúng, có đơn vị $V\\cdot A\\cdot s = J$.</p><p class=\"text-base leading-relaxed my-2\">B. Theo định luật Ohm cho toàn mạch $E = I(R+r)$, suy ra $EIt = I^2(R+r)t$. Công thức đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Hiệu điện thế mạch ngoài $U = IR$ nên $EIt = (U+Ir)It = UIt + I^2rt$. Công thức đúng.</p><p class=\"text-base leading-relaxed my-2\">D. $EI^2t$ có đơn vị $V\\cdot A^2\\cdot s = W\\cdot A$, không phải đơn vị của công (J). Công thức sai về thứ nguyên nên không dùng được.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án cần chọn là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "$A_{ng}=EIt$",
+     "$A_{ng}=I^2\\left(R+r\\right)t$",
+     "$A_{ng}=UIt+I^2rt$",
+     "$A_{ng}=EI^2t$"
+    ],
+    "question": "Trong một mạch kín, <strong>không</strong> thể tính công của nguồn điện bằng công thức",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong mạch kín, công của nguồn điện được tính theo định luật bảo toàn năng lượng: công của nguồn bằng tổng công tiêu thụ trên toàn mạch, gồm điện năng tiêu thụ ở mạch ngoài và công hao phí trên điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: $A_{ng} = E\\cdot I\\cdot t$, trong đó $E$ là suất điện động, $I$ là cường độ dòng điện, $t$ là thời gian.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. $A_{ng}=EIt$ là công thức đúng, có đơn vị $V\\cdot A\\cdot s = J$.</p><p class=\"text-base leading-relaxed my-2\">B. Theo định luật Ohm cho toàn mạch $E = I(R+r)$, suy ra $EIt = I^2(R+r)t$. Công thức đúng.</p><p class=\"text-base leading-relaxed my-2\">C. Hiệu điện thế mạch ngoài $U = IR$ nên $EIt = (U+Ir)It = UIt + I^2rt$. Công thức đúng.</p><p class=\"text-base leading-relaxed my-2\">D. $EI^2t$ có đơn vị $V\\cdot A^2\\cdot s = W\\cdot A$, không phải đơn vị của công (J). Công thức sai về thứ nguyên nên không dùng được.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án cần chọn là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1513110,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề mất kí hiệu suất điện động (còn hai dấu cách) và dùng dấu chấm phẩy giữa câu; lời giải chưa có \"Sai vì\" dù nhiễu ứng với lỗi thật.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "26100 J",
+     "435 J",
+     "300 J",
+     "18000 J"
+    ],
+    "question": "Một ắcquy có suất điện động  = 12 V. Khi mắc ắcquy này với một vật dẫn để tạo thành mạch điện kín thì cường độ dòng điện trong mạch là 1,45 A; Công mà nguồn điện thực hiện trong 25 phút là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện (công của lực lạ) khi dịch chuyển điện tích trong mạch kín: $A = \\xi q = \\xi I t$.</p><p class=\"text-base leading-relaxed my-2\">Đổi thời gian: $t = 25\\ \\text{phút} = 25 \\cdot 60 = 1500\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\xi I t = 12 \\cdot 1{,}45 \\cdot 1500$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = 26100\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Vậy chọn đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 0,
+    "options": [
+     "26100 J",
+     "435 J",
+     "300 J",
+     "18000 J"
+    ],
+    "question": "Một ắcquy có suất điện động 12 V. Khi mắc ắcquy này với một vật dẫn để tạo thành mạch điện kín thì cường độ dòng điện trong mạch là 1,45 A. Công mà nguồn điện thực hiện trong 25 phút là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện (công của lực lạ) trong mạch kín: $A = Eq = EIt$.</p><p class=\"text-base leading-relaxed my-2\">$t = 25$ phút $= 1500$ s; $A = 12 \\cdot 1{,}45 \\cdot 1500 = 26\\,100$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $435$ J $= 12 \\cdot 1{,}45 \\cdot 25$, không đổi phút ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $18\\,000$ J $= 12 \\cdot 1500$, quên nhân với cường độ dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $300$ J $= 12 \\cdot 25$, vừa quên nhân $I$ vừa không đổi phút ra giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543010,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án \"oát kế định mức\" là cụm từ không có nghĩa; lời giải một câu, chưa có \"Sai vì\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "ampe kế",
+     "công tơ điện",
+     "vôn kế",
+     "oát kế định mức"
+    ],
+    "question": "Thiết bị dùng để đo năng lượng điện tiêu thụ là",
+    "difficulty": "de",
+    "explanation": "Bài nêu năng lượng điện tiêu thụ được đo bằng công tơ điện.",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "ampe kế",
+     "công tơ điện",
+     "vôn kế",
+     "oát kế"
+    ],
+    "question": "Thiết bị dùng để đo năng lượng điện tiêu thụ là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng điện tiêu thụ được đo bằng công tơ điện (số chỉ tính bằng kWh).</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, C: ampe kế đo cường độ dòng điện, vôn kế đo hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: oát kế đo công suất điện, không đo năng lượng tiêu thụ theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543014,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp một câu, không tách từng ý Đúng/Sai theo quy tắc lời giải đúng–sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Công và công suất của nguồn điện",
+    "question": "Xét các phát biểu về năng lượng điện và định luật Jun – Len-xơ:",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Năng lượng điện tiêu thụ của đoạn mạch được tính bằng $W = UIt$.",
+      "answer": true
+     },
+     {
+      "text": "Khi đoạn mạch chỉ toả nhiệt, nhiệt lượng toả ra là $Q = I^{2}Rt$.",
+      "answer": true
+     },
+     {
+      "text": "Năng lượng điện tiêu thụ chỉ có thể chuyển hoá thành nhiệt năng.",
+      "answer": false
+     },
+     {
+      "text": "Đơn vị kilôoat giờ (kWh) là đơn vị của công suất.",
+      "answer": false
+     }
+    ],
+    "explanation": "Bài: $W=UIt$, $Q=I^2Rt$ khi chỉ toả nhiệt; năng lượng điện còn chuyển thành cơ, hoá, quang…; kWh là đơn vị năng lượng.",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Công và công suất của nguồn điện",
+    "question": "Xét các phát biểu về năng lượng điện và định luật Jun – Len-xơ:",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Năng lượng điện tiêu thụ của đoạn mạch được tính bằng $W = UIt$.",
+      "answer": true
+     },
+     {
+      "text": "Khi đoạn mạch chỉ toả nhiệt, nhiệt lượng toả ra là $Q = I^{2}Rt$.",
+      "answer": true
+     },
+     {
+      "text": "Năng lượng điện tiêu thụ chỉ có thể chuyển hoá thành nhiệt năng.",
+      "answer": false
+     },
+     {
+      "text": "Đơn vị kilôoat giờ (kWh) là đơn vị của công suất.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Năng lượng điện đoạn mạch tiêu thụ bằng công của lực điện: $W = UIt$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo định luật Jun – Len-xơ, đoạn mạch chỉ toả nhiệt có $Q = I^2Rt$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Năng lượng điện còn chuyển hoá thành cơ năng, hoá năng, quang năng…, chứ không chỉ thành nhiệt năng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. kWh là đơn vị năng lượng ($1$ kWh $= 3{,}6.10^{6}$ J), chứ không phải đơn vị công suất.</p>",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543019,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng, chưa tách bước và chưa có \"Sai vì\" cho các nhiễu.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "$\\dfrac{U}{R}$",
+     "$\\dfrac{U^{2}}{R}$",
+     "$\\dfrac{R}{U^{2}}$",
+     "$U^{2}R$"
+    ],
+    "question": "Công suất điện của đoạn mạch có điện trở $R$ đặt vào hiệu điện thế $U$ được tính bằng",
+    "difficulty": "de",
+    "explanation": "Từ $P=UI$ và $I=U/R$ suy ra $P=U^2/R$.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "$\\dfrac{U}{R}$",
+     "$\\dfrac{U^{2}}{R}$",
+     "$\\dfrac{R}{U^{2}}$",
+     "$U^{2}R$"
+    ],
+    "question": "Công suất điện của đoạn mạch có điện trở $R$ đặt vào hiệu điện thế $U$ được tính bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất điện $P = UI$; đoạn mạch chỉ có điện trở nên $I = \\dfrac{U}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Thay vào: $P = U \\cdot \\dfrac{U}{R} = \\dfrac{U^2}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $\\dfrac{U}{R}$ là cường độ dòng điện, không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C, D: $\\dfrac{R}{U^2}$ là nghịch đảo của công suất, còn $U^2R$ nhân thay vì chia cho $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543020,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải chỉ chép kết quả, không có phép đổi và \"Sai vì\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "$3,6.10^{3}\\ J$",
+     "$3,6.10^{6}\\ J$",
+     "$3,6.10^{9}\\ J$",
+     "$1000\\ J$"
+    ],
+    "question": "Đổi đơn vị: $1\\ kWh$ bằng",
+    "difficulty": "de",
+    "explanation": "Bài nêu $1\\ kWh = 3,6.10^6\\ J$.",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 1,
+    "options": [
+     "$3,6.10^{3}\\ J$",
+     "$3,6.10^{6}\\ J$",
+     "$3,6.10^{9}\\ J$",
+     "$1000\\ J$"
+    ],
+    "question": "Đổi đơn vị: $1\\ kWh$ bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$1$ kWh là năng lượng tiêu thụ với công suất $1$ kW trong $1$ h: $1$ kWh $= 1000\\ \\text{W} \\cdot 3600\\ \\text{s} = 3{,}6.10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $3{,}6.10^{3}$ J là $1$ Wh, quên đổi kilô.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1000$ J chỉ đổi kilô, quên nhân $3600$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $3{,}6.10^{9}$ J là $1$ MWh.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543025,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đơn vị viết trong công thức ($10\\ V$) thay vì cách số ngoài công thức; lời giải một dòng, thiếu nêu công thức và dòng Đáp số.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "20",
+    "question": "Đoạn mạch có hiệu điện thế $U = 10\\ V$ và cường độ dòng điện $I = 2\\ A$. Công suất điện là bao nhiêu oát?",
+    "difficulty": "de",
+    "explanation": "$P=UI=10.2=20$ W.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "20",
+    "question": "Đoạn mạch có hiệu điện thế $U = 10$ V và cường độ dòng điện $I = 2$ A. Công suất điện là bao nhiêu oát?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất điện của đoạn mạch tính theo $P = UI$.</p><p class=\"text-base leading-relaxed my-2\">$P = UI = 10 \\cdot 2 = 20$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 W.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543026,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đơn vị A, Ω, s nằm trong công thức; lời giải chỉ có phép tính, chưa nêu định luật Joule–Lenz và dòng Đáp số.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "200",
+    "question": "Dòng điện $I = 2\\ A$ chạy qua điện trở $R = 10\\ \\Omega$ trong $t = 5\\ s$. Nhiệt lượng toả ra là bao nhiêu jun?",
+    "difficulty": "trung-binh",
+    "explanation": "$Q=I^2Rt=2^2.10.5=200$ J.",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "200",
+    "question": "Dòng điện $I = 2$ A chạy qua điện trở $R = 10$ Ω trong $t = 5$ s. Nhiệt lượng toả ra là bao nhiêu jun?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở chỉ toả nhiệt nên dùng định luật Joule – Lenz: $Q = I^{2}Rt$.</p><p class=\"text-base leading-relaxed my-2\">$Q = I^{2}Rt = 2^{2} \\cdot 10 \\cdot 5 = 200$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 200 J.</p>",
+    "theorySection": 0,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543027,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Viết '0,5' trong công thức (KaTeX tách thành '0, 5') và đơn vị trong công thức; lời giải thiếu nêu công thức và Đáp số.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "6",
+    "question": "Nguồn điện có suất điện động $E = 12\\ V$, dòng điện qua nguồn $I = 0,5\\ A$. Công suất của nguồn là bao nhiêu oát?",
+    "difficulty": "de",
+    "explanation": "$P_{ng}=EI=12.0,5=6$ W.",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": "6",
+    "question": "Nguồn điện có suất điện động $E = 12$ V, dòng điện qua nguồn $I = 0{,}5$ A. Công suất của nguồn là bao nhiêu oát?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất của nguồn bằng công của nguồn trong một đơn vị thời gian: $P_{ng} = EI$.</p><p class=\"text-base leading-relaxed my-2\">$P_{ng} = EI = 12 \\cdot 0{,}5 = 6$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 W.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1543028,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đơn vị Ω nằm trong công thức, chưa nói rõ mạch ngoài là điện trở (điều kiện dùng R/(R+r)); lời giải thiếu bước và dòng Đáp số.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": "0,9",
+    "question": "Nguồn có điện trở trong $r = 1\\ \\Omega$ nối với mạch ngoài $R_N = 9\\ \\Omega$. Hiệu suất của nguồn bằng bao nhiêu (viết dạng số thập phân)?",
+    "difficulty": "trung-binh",
+    "explanation": "$H=R_N/(R_N+r)=9/10=0,9$.",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": "0,9",
+    "question": "Nguồn có điện trở trong $r = 1$ Ω nối với mạch ngoài là điện trở $R_N = 9$ Ω. Hiệu suất của nguồn bằng bao nhiêu (viết dạng số thập phân)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch ngoài thuần điện trở nên $H = \\dfrac{U_N}{E} = \\dfrac{R_N}{R_N + r}$.</p><p class=\"text-base leading-relaxed my-2\">$H = \\dfrac{9}{9 + 1} = 0{,}9$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,9.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551268,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đề và phương án đạt (nhiễu UI, I²r, cộng hao phí hai lần là lỗi thật); lời giải chỉ một câu, thiếu 'Sai vì' và 'Chọn D.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "$P_{ng} = UI$",
+     "$P_{ng} = I^{2}r$",
+     "$P_{ng} = \\mathcal{E}I + I^{2}r$",
+     "$P_{ng} = \\mathcal{E}I$"
+    ],
+    "question": "Nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$, cho dòng điện $I$ chạy trong mạch kín. Công suất của nguồn điện là",
+    "difficulty": "de",
+    "explanation": "Công của nguồn $A_{ng} = \\mathcal{E}It$ nên công suất nguồn $P_{ng} = \\mathcal{E}I$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "$UI$ chỉ là công suất mạch ngoài nhận được, tức phần có ích của nguồn.",
+     "B": "$I^2r$ chỉ là phần hao phí toả nhiệt bên trong nguồn.",
+     "C": "Cộng thêm $I^2r$ là tính hai lần, vì phần hao phí đã nằm sẵn trong $\\mathcal{E}I$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Công và công suất của nguồn điện",
+    "answer": 3,
+    "options": [
+     "$P_{ng} = UI$",
+     "$P_{ng} = I^{2}r$",
+     "$P_{ng} = \\mathcal{E}I + I^{2}r$",
+     "$P_{ng} = \\mathcal{E}I$"
+    ],
+    "question": "Nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$, cho dòng điện $I$ chạy trong mạch kín. Công suất của nguồn điện là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất của nguồn là công của nguồn trong một đơn vị thời gian, với $A_{ng} = \\mathcal{E}It$.</p><p class=\"text-base leading-relaxed my-2\">$P_{ng} = \\dfrac{A_{ng}}{t} = \\mathcal{E}I$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $UI$ chỉ là công suất mạch ngoài nhận được; $\\mathcal{E}I + I^{2}r$ tính phần hao phí hai lần, vì $\\mathcal{E}I = UI + I^{2}r$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "$UI$ chỉ là công suất mạch ngoài nhận được, tức phần có ích của nguồn.",
+     "B": "$I^2r$ chỉ là phần hao phí toả nhiệt bên trong nguồn.",
+     "C": "Cộng thêm $I^2r$ là tính hai lần, vì phần hao phí đã nằm sẵn trong $\\mathcal{E}I$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551269,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Phương án cân, nhiễu là tỉ lệ hao phí và thiếu r ở mẫu; lời giải dồn một dòng, thiếu 'Sai vì' và 'Chọn C.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 2,
+    "options": [
+     "$H = \\dfrac{r}{R + r}$",
+     "$H = \\dfrac{R}{r}$",
+     "$H = \\dfrac{R}{R + r}$",
+     "$H = \\dfrac{r}{R}$"
+    ],
+    "question": "Nguồn điện có điện trở trong $r$ nối với mạch ngoài thuần điện trở có điện trở tương đương $R$. Hiệu suất của nguồn là",
+    "difficulty": "de",
+    "explanation": "$H = \\dfrac{U}{\\mathcal{E}}$, thay $U = IR$ và $\\mathcal{E} = I(R + r)$ được $H = \\dfrac{R}{R + r}$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đặt $r$ lên tử là tính tỉ lệ phần hao phí, không phải phần có ích.",
+     "B": "Thiếu $r$ ở mẫu nên biểu thức có thể lớn hơn 1, vô lí với hiệu suất.",
+     "D": "Biểu thức đảo ngược và thiếu tổng ở mẫu, không suy ra được từ $H = U/\\mathcal{E}$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 2,
+    "options": [
+     "$H = \\dfrac{r}{R + r}$",
+     "$H = \\dfrac{R}{r}$",
+     "$H = \\dfrac{R}{R + r}$",
+     "$H = \\dfrac{r}{R}$"
+    ],
+    "question": "Nguồn điện có điện trở trong $r$ nối với mạch ngoài thuần điện trở có điện trở tương đương $R$. Hiệu suất của nguồn là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất nguồn là tỉ số công suất có ích và công suất của nguồn: $H = \\dfrac{UI}{\\mathcal{E}I} = \\dfrac{U}{\\mathcal{E}}$.</p><p class=\"text-base leading-relaxed my-2\">Mạch ngoài thuần điện trở nên $U = IR$ và $\\mathcal{E} = I(R + r)$, do đó $H = \\dfrac{R}{R + r}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{r}{R + r}$ là tỉ lệ hao phí trong nguồn; $\\dfrac{R}{r}$ có thể lớn hơn 1, vô lí với hiệu suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đặt $r$ lên tử là tính tỉ lệ phần hao phí, không phải phần có ích.",
+     "B": "Thiếu $r$ ở mẫu nên biểu thức có thể lớn hơn 1, vô lí với hiệu suất.",
+     "D": "Biểu thức đảo ngược và thiếu tổng ở mẫu, không suy ra được từ $H = U/\\mathcal{E}$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551270,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Câu tốt (phân biệt U/E với R/(R+r) khi có động cơ); lời giải nhắc 'pin đang sạc' ngoài đề, thiếu 'Sai vì' cho E/U và 'Chọn A.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 0,
+    "options": [
+     "$H = \\dfrac{U}{\\mathcal{E}}$",
+     "$H = \\dfrac{R}{R + r}$",
+     "$H = \\dfrac{\\mathcal{E}}{U}$",
+     "$H = \\dfrac{r}{R + r}$"
+    ],
+    "question": "Mạch ngoài của nguồn điện có một động cơ điện (không chỉ gồm điện trở). Biểu thức dùng được để tính hiệu suất của nguồn là",
+    "difficulty": "trung-binh",
+    "explanation": "$H = R/(R+r)$ chỉ đúng khi mạch ngoài thuần điện trở; khi có động cơ hay pin đang sạc, chỉ dùng $H = U/\\mathcal{E}$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "$R/(R+r)$ suy ra từ $U = IR$, chỉ đúng khi mạch ngoài thuần điện trở, không áp dụng cho động cơ.",
+     "C": "Đảo tử và mẫu, cho giá trị lớn hơn 1, vô lí với hiệu suất.",
+     "D": "Đây là tỉ lệ hao phí, lại còn dùng điều kiện mạch ngoài thuần điện trở."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 0,
+    "options": [
+     "$H = \\dfrac{U}{\\mathcal{E}}$",
+     "$H = \\dfrac{R}{R + r}$",
+     "$H = \\dfrac{\\mathcal{E}}{U}$",
+     "$H = \\dfrac{r}{R + r}$"
+    ],
+    "question": "Mạch ngoài của nguồn điện có một động cơ điện (không chỉ gồm điện trở). Biểu thức dùng được để tính hiệu suất của nguồn là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất nguồn là $H = \\dfrac{UI}{\\mathcal{E}I} = \\dfrac{U}{\\mathcal{E}}$, đúng với mọi loại mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức $\\dfrac{R}{R + r}$ suy từ $U = IR$, chỉ đúng khi mạch ngoài thuần điện trở nên không dùng được khi có động cơ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\mathcal{E}}{U}$ đảo tử và mẫu nên lớn hơn 1; $\\dfrac{r}{R + r}$ là tỉ lệ hao phí và cũng chỉ đúng với mạch thuần điện trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "$R/(R+r)$ suy ra từ $U = IR$, chỉ đúng khi mạch ngoài thuần điện trở, không áp dụng cho động cơ.",
+     "C": "Đảo tử và mẫu, cho giá trị lớn hơn 1, vô lí với hiệu suất.",
+     "D": "Đây là tỉ lệ hao phí, lại còn dùng điều kiện mạch ngoài thuần điện trở."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551271,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Phương án cùng cấu trúc, nhiễu là hiểu lầm thật (r, E tăng, U tăng); lời giải một dòng, thiếu 'Sai vì' và 'Chọn C.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 2,
+    "options": [
+     "điện trở trong của nguồn tăng vọt",
+     "suất điện động của nguồn tăng vọt",
+     "điện trở mạch ngoài gần bằng không",
+     "hiệu điện thế hai cực tăng vọt"
+    ],
+    "question": "Khi xảy ra đoản mạch ở một nguồn điện, cường độ dòng điện trở nên rất lớn vì",
+    "difficulty": "de",
+    "explanation": "Đoản mạch: hai cực nối thẳng, $R \\to 0$, dòng $I = \\mathcal{E}/r$ rất lớn vì $r$ nhỏ.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Điện trở trong lớn thì dòng phải nhỏ; dòng đoản mạch lớn chính vì $r$ nhỏ.",
+     "B": "Suất điện động là đặc trưng của nguồn, không tăng lên khi chập mạch.",
+     "D": "Khi $R \\to 0$ thì hiệu điện thế hai cực giảm về gần 0 chứ không tăng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 2,
+    "options": [
+     "điện trở trong của nguồn tăng vọt",
+     "suất điện động của nguồn tăng vọt",
+     "điện trở mạch ngoài gần bằng không",
+     "hiệu điện thế hai cực tăng vọt"
+    ],
+    "question": "Khi xảy ra đoản mạch ở một nguồn điện, cường độ dòng điện trở nên rất lớn vì",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoản mạch là khi hai cực nguồn nối với nhau qua vật dẫn có điện trở rất nhỏ, tức $R \\approx 0$.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Ohm cho toàn mạch: $I = \\dfrac{\\mathcal{E}}{R + r} \\approx \\dfrac{\\mathcal{E}}{r}$, rất lớn vì $r$ của nguồn thường nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: suất điện động và điện trở trong là đặc trưng của nguồn, không đổi khi chập mạch; hiệu điện thế hai cực $U = IR$ giảm về gần 0 chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Điện trở trong lớn thì dòng phải nhỏ; dòng đoản mạch lớn chính vì $r$ nhỏ.",
+     "B": "Suất điện động là đặc trưng của nguồn, không tăng lên khi chập mạch.",
+     "D": "Khi $R \\to 0$ thì hiệu điện thế hai cực giảm về gần 0 chứ không tăng."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551272,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đề và nhiễu đạt (nhỏ hơn, lớn hơn nhiều, bằng dòng đoản mạch); lời giải thiếu 'Sai vì' và dòng 'Chọn D.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 3,
+    "options": [
+     "nhỏ hơn dòng làm việc của mạch",
+     "lớn hơn rất nhiều dòng làm việc",
+     "bằng dòng đoản mạch của nguồn",
+     "hơi lớn hơn dòng làm việc của mạch"
+    ],
+    "question": "Để bảo vệ một mạch điện, nên chọn cầu chì có dòng định mức",
+    "difficulty": "de",
+    "explanation": "Cầu chì phải chịu được dòng làm việc nhưng đứt trước khi dây kịp nóng, nên chọn dòng định mức hơi lớn hơn dòng làm việc.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cầu chì nhỏ hơn dòng làm việc sẽ đứt ngay khi vừa bật thiết bị.",
+     "B": "Cầu chì quá lớn thì dây đã cháy mà cầu chì vẫn chưa đứt.",
+     "C": "Đợi tới dòng đoản mạch mới đứt thì cầu chì mất tác dụng bảo vệ dây dẫn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Hiệu suất nguồn điện, an toàn điện",
+    "answer": 3,
+    "options": [
+     "nhỏ hơn dòng làm việc của mạch",
+     "lớn hơn rất nhiều dòng làm việc",
+     "bằng dòng đoản mạch của nguồn",
+     "hơi lớn hơn dòng làm việc của mạch"
+    ],
+    "question": "Để bảo vệ một mạch điện, nên chọn cầu chì có dòng định mức",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cầu chì phải cho dòng làm việc bình thường đi qua mà không đứt, nhưng đứt khi dòng vượt quá mức đó (quá tải, đoản mạch).</p><p class=\"text-base leading-relaxed my-2\">Vì vậy chọn cầu chì có dòng định mức hơi lớn hơn dòng làm việc của mạch.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhỏ hơn dòng làm việc thì cầu chì đứt ngay khi bật thiết bị; lớn hơn rất nhiều hoặc bằng dòng đoản mạch thì dây dẫn đã quá nóng mà cầu chì chưa đứt.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cầu chì nhỏ hơn dòng làm việc sẽ đứt ngay khi vừa bật thiết bị.",
+     "B": "Cầu chì quá lớn thì dây đã cháy mà cầu chì vẫn chưa đứt.",
+     "C": "Đợi tới dòng đoản mạch mới đứt thì cầu chì mất tác dụng bảo vệ dây dẫn."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551276,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Bối cảnh và 4 ý đạt (2 đúng 2 sai, nhầm U với E); lời giải gộp một dòng, chưa tách từng ý a)–d) Đúng/Sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Công và công suất của nguồn điện",
+    "question": "Một nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$ nối với mạch ngoài, dòng điện trong mạch là $I$, hiệu điện thế giữa hai cực nguồn là $U$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Công suất của nguồn là $\\mathcal{E}I$.",
+      "answer": true
+     },
+     {
+      "text": "Công suất mạch ngoài nhận được cũng bằng $\\mathcal{E}I$.",
+      "answer": false
+     },
+     {
+      "text": "$I^{2}r$ là công suất hao phí toả nhiệt ngay trong nguồn.",
+      "answer": true
+     },
+     {
+      "text": "Công của nguồn trong thời gian $t$ là $A_{ng} = UIt$.",
+      "answer": false
+     }
+    ],
+    "explanation": "$\\mathcal{E}I = UI + I^2r$: nguồn phát $\\mathcal{E}I$, mạch ngoài nhận $UI$, nguồn tự nóng $I^2r$. Công của nguồn là $\\mathcal{E}It$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Công của nguồn là $\\mathcal{E}It$ nên công suất của nguồn đúng là $\\mathcal{E}I$.",
+     "1": "Mạch ngoài chỉ nhận $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^2r$ hao phí trong nguồn.",
+     "2": "Từ $\\mathcal{E}I = UI + I^2r$, phần $I^2r$ chính là nhiệt toả ra trong nguồn.",
+     "3": "Nhầm $U$ với $\\mathcal{E}$: $UIt$ là năng lượng mạch ngoài nhận, còn công của nguồn là $\\mathcal{E}It$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Công và công suất của nguồn điện",
+    "question": "Một nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$ nối với mạch ngoài, dòng điện trong mạch là $I$, hiệu điện thế giữa hai cực nguồn là $U$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Công suất của nguồn là $\\mathcal{E}I$.",
+      "answer": true
+     },
+     {
+      "text": "Công suất mạch ngoài nhận được cũng bằng $\\mathcal{E}I$.",
+      "answer": false
+     },
+     {
+      "text": "$I^{2}r$ là công suất hao phí toả nhiệt ngay trong nguồn.",
+      "answer": true
+     },
+     {
+      "text": "Công của nguồn trong thời gian $t$ là $A_{ng} = UIt$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Công của nguồn $A_{ng} = \\mathcal{E}It$ nên công suất của nguồn là $P_{ng} = \\mathcal{E}I$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Mạch ngoài chỉ nhận công suất $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^{2}r$, vì $\\mathcal{E}I = UI + I^{2}r$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I^{2}r$ là công suất toả nhiệt trên điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công của nguồn trong thời gian $t$ là $A_{ng} = \\mathcal{E}It$, chứ không phải $UIt$ (đó là điện năng mạch ngoài nhận).</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Công của nguồn là $\\mathcal{E}It$ nên công suất của nguồn đúng là $\\mathcal{E}I$.",
+     "1": "Mạch ngoài chỉ nhận $UI$, nhỏ hơn $\\mathcal{E}I$ đúng phần $I^2r$ hao phí trong nguồn.",
+     "2": "Từ $\\mathcal{E}I = UI + I^2r$, phần $I^2r$ chính là nhiệt toả ra trong nguồn.",
+     "3": "Nhầm $U$ với $\\mathcal{E}$: $UIt$ là năng lượng mạch ngoài nhận, còn công của nguồn là $\\mathcal{E}It$."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

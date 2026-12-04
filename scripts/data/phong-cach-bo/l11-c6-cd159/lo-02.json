@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1255504,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 2,
+   "options": [
+    "$x^2+\\frac{v^2}{\\omega^4}=A^2$",
+    "$\\frac{x^2}{\\omega^2}+x^2=A^2$",
+    "$\\frac{v^2}{\\omega^2}+\\frac{a^2}{\\omega^4}=A^2$",
+    "$\\frac{x^2}{\\omega^2}+a^2=A^2$"
+   ],
+   "question": "Một vật dao động điều hòa có phương trình x = Acos(ωt +  $\\varphi$ ). Gọi v là vận tốc của vật. Hệ thức đúng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động: $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc và gia tốc: $v = x' = -A\\omega\\sin(\\omega t + \\varphi)$, $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi) = -\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Ta có $\\dfrac{v^2}{\\omega^2} = A^2\\sin^2(\\omega t + \\varphi)$ và $\\dfrac{a^2}{\\omega^4} = x^2 = A^2\\cos^2(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{v^2}{\\omega^2} + \\dfrac{a^2}{\\omega^4} = A^2\\left(\\sin^2 + \\cos^2\\right) = A^2$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án còn lại: A sai vì $\\dfrac{v^2}{\\omega^4}$ sai thứ nguyên; B sai vì $\\dfrac{x^2}{\\omega^2}+x^2$ không bằng $A^2$; D sai vì $\\dfrac{x^2}{\\omega^2}+a^2$ không đúng thứ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: hệ thức đúng là phương án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1342895,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": "16",
+   "question": "Một vật dao động điều hòa có vận tốc và li độ tại thời điểm $t_1$ và t2 tương ứng là  $v_1 = 20 cm/s; x_1 = 8\\sqrt3 cm$  và  $v_2 = 20\\sqrt2 cm/s; x_2 = 8\\sqrt2 cm.$  Biên độ dao động của vật bằng bao nhiêu cm?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hai thời điểm, hệ thức độc lập thời gian: $A^2=x_1^2+\\dfrac{v_1^2}{\\omega^2}=x_2^2+\\dfrac{v_2^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 192+\\dfrac{400}{\\omega^2}=128+\\dfrac{800}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{400}{\\omega^2}=64$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega^2=6,25$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A^2=192+64=256$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=16\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540355,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 0,
+   "options": [
+    "$A=\\sqrt{x^2+\\frac{v^2}{\\omega^2}}.$",
+    "$A=\\sqrt{v^2+\\frac{x^2}{\\omega^2}}.$",
+    "$A=\\sqrt{v^2+\\omega^2x^2}.$",
+    "$A=\\sqrt{x^2+\\omega^2v^2}.$"
+   ],
+   "question": "Biểu thức liên hệ giữa biên độ A, ly độ x và vận tốc v của vật dao động điều hòa là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=A\\cos(\\omega t+\\varphi)$ và $v=-\\omega A\\sin(\\omega t+\\varphi)$, dùng $\\cos^2+\\sin^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$x^2+\\dfrac{v^2}{\\omega^2} = A^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = \\sqrt{x^2+\\dfrac{v^2}{\\omega^2}}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, C, D đặt $\\omega$ sai chỗ, sai thứ nguyên: $v$ (m/s) không cộng được với $x^2$ (m²); chỉ $v/\\omega$ mới có đơn vị độ dài.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540597,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 3,
+   "options": [
+    "$\\omega =\\sqrt{\\frac{a{}_1^2−a{}_2^2{}}{v{}_2^2−v{}_1^2{}}}$",
+    "$\\omega =\\sqrt{\\frac{a{}_1^2−a{}_2^2{}}{v{}_1^2−v{}_2^2{}}}$",
+    "$\\omega =\\sqrt{\\frac{v{}_1^2−v{}_2^2{}}{a{}_1^2−a{}_2^2{}}}$",
+    "$\\omega =\\sqrt{\\frac{v{}_1^2−v{}_2^2{}}{a{}_2^2−a{}_1^2{}}}$ ."
+   ],
+   "question": "Một vật dđđh với tần số góc ω và biên độ B. Tại thời điểm t1 thì vật có li độ và tốc độ lần lượt là a1, $v_1$, tại thời điểm t2 thì vật có li độ và tốc độ lần lượt là a2, v2. Tốc độ góc ω được xác định bởi công thức",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dao động điều hòa, li độ và tốc độ liên hệ bằng hệ thức độc lập thời gian $v^2=\\omega^2(B^2-a^2)$ ($B$ là biên độ, $a$ là li độ); viết cho hai thời điểm rồi trừ vế để khử $B$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1$: $v_1^2=\\omega^2(B^2-a_1^2)$; tại $t_2$: $v_2^2=\\omega^2(B^2-a_2^2)$.</p><p class=\"text-base leading-relaxed my-2\">Trừ vế: $v_1^2-v_2^2=\\omega^2(a_2^2-a_1^2)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{a_2^2-a_1^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: cùng tử số nhưng mẫu $a_1^2-a_2^2$ ngược dấu so với kết quả, nên cho $\\omega^2$ âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: biểu thức $\\dfrac{a_1^2-a_2^2}{v_2^2-v_1^2}=\\dfrac{a_2^2-a_1^2}{v_1^2-v_2^2}$ là nghịch đảo của $\\omega^2$, tức tử và mẫu bị đổi chỗ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: là nghịch đảo của kết quả đúng và còn âm: $\\dfrac{a_1^2-a_2^2}{v_1^2-v_2^2}=-\\dfrac{1}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540604,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 2,
+   "options": [
+    "$\\left|x\\right|=A/4.$",
+    "$\\left|x\\right|=A/2$",
+    "$\\left|x\\right|=A\\sqrt3/2$",
+    "$\\left|x\\right|=A/\\sqrt2$"
+   ],
+   "question": "Một chất điểm dao động điều hòa với biên độ A và vận tốc cực đại là vmax. Khi tốc độ của vật bằng nửa tốc độ cực đại thì li độ thỏa mãn",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $v^2=\\omega^2(A^2-x^2)$ và $v_{max}=\\omega A$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{v^2}{v_{max}^2}=1-\\dfrac{x^2}{A^2}$ với $v=\\dfrac{v_{max}}{2}$ cho $\\dfrac{x^2}{A^2}=\\dfrac{3}{4}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |x|=\\dfrac{A\\sqrt3}{2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $A/2$ ứng với $v=\\dfrac{\\sqrt3}{2}v_{max}$, tức nhầm vai trò li độ và vận tốc; $A/\\sqrt2$ ứng với $v=v_{max}/\\sqrt2$; $A/4$ cho $v=\\dfrac{\\sqrt{15}}{4}v_{max}$, đều khác $v_{max}/2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542663,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hệ thức độc lập với thời gian",
+   "question": "Về đồ thị liên hệ giữa các đại lượng $x$, $v$, $a$ của dao động điều hoà, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Đồ thị $v$ theo $x$ là một đường elip.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị $a$ theo $v$ là một đường elip.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị $a$ theo $x$ là một đường elip.",
+     "answer": false
+    },
+    {
+     "text": "Đồ thị $a$ theo $x$ là đoạn thẳng qua gốc toạ độ.",
+     "answer": true
+    }
+   ],
+   "explanation": "$x$–$v$ và $v$–$a$ vuông pha nên đồ thị là elip; $x$–$a$ ngược pha nên là đoạn thẳng qua gốc toạ độ.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542665,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 1,
+   "options": [
+    "$a=\\omega^{2}x$",
+    "$a=-\\omega^{2}x$",
+    "$a=-\\omega x$",
+    "$a=-\\dfrac{x}{\\omega^{2}}$"
+   ],
+   "question": "Hệ thức giữa gia tốc và li độ của dao động điều hoà là:",
+   "difficulty": "de",
+   "explanation": "Hai đại lượng ngược pha nên $a=-\\omega^{2}x$.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542667,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 3,
+   "options": [
+    "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}+x^{2}}}$",
+    "$\\omega=|v|\\sqrt{A^{2}-x^{2}}$",
+    "$\\omega=\\dfrac{\\sqrt{A^{2}-x^{2}}}{|v|}$",
+    "$\\omega=\\dfrac{|v|}{\\sqrt{A^{2}-x^{2}}}$"
+   ],
+   "question": "Từ hệ thức $A^{2}=x^{2}+\\dfrac{v^{2}}{\\omega^{2}}$, tần số góc được tính bằng:",
+   "difficulty": "trung-binh",
+   "explanation": "$\\frac{v^{2}}{\\omega^{2}}=A^{2}-x^{2}$ suy ra $\\omega=\\frac{|v|}{\\sqrt{A^{2}-x^{2}}}$.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542668,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 0,
+   "options": [
+    "$A^{2}=\\dfrac{v^{2}}{\\omega^{2}}+\\dfrac{a^{2}}{\\omega^{4}}$",
+    "$A^{2}=\\dfrac{v^{2}}{\\omega^{2}}+\\dfrac{a^{2}}{\\omega^{2}}$",
+    "$A^{2}=\\dfrac{v^{2}}{\\omega^{4}}+\\dfrac{a^{2}}{\\omega^{2}}$",
+    "$A^{2}=v^{2}\\omega^{2}+a^{2}\\omega^{4}$"
+   ],
+   "question": "Hệ thức độc lập với thời gian giữa vận tốc và gia tốc là:",
+   "difficulty": "trung-binh",
+   "explanation": "$v$ và $a$ vuông pha: $(\\frac{v}{\\omega A})^{2}+(\\frac{a}{\\omega^{2}A})^{2}=1$ suy ra $A^{2}=\\frac{v^{2}}{\\omega^{2}}+\\frac{a^{2}}{\\omega^{4}}$.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542669,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hệ thức độc lập với thời gian",
+   "question": "Về các công thức của dao động điều hoà, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$|v|_{max}=A\\omega$.",
+     "answer": true
+    },
+    {
+     "text": "$|a|_{max}=A\\omega^{2}$.",
+     "answer": true
+    },
+    {
+     "text": "$A^{2}=x^{2}+\\dfrac{v^{2}}{\\omega^{2}}$.",
+     "answer": true
+    },
+    {
+     "text": "$A^{2}=x^{2}+v^{2}\\omega^{2}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Hệ thức đúng là $A^{2}=x^{2}+\\frac{v^{2}}{\\omega^{2}}$ (x và v vuông pha).",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542672,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": "3",
+   "question": "Chu kì dao động là $T=24$ s. Thời gian ngắn nhất (s) để vật đi từ vị trí cân bằng đến vị trí $x=\\frac{A\\sqrt{2}}{2}$ là bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "Theo bảng quy đổi, thời gian từ $x=0$ đến $\\frac{A\\sqrt2}{2}$ là $\\frac{T}{8}=3$ s.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550838,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 2,
+   "options": [
+    "$A^{2}=x^{2}+v^{2}\\omega^{2}$",
+    "$A^{2}=x^{2}+v^{2}/\\omega$",
+    "$A^{2}=x^{2}+v^{2}/\\omega^{2}$",
+    "$A=x+v/\\omega$"
+   ],
+   "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Tại li độ $x$ vật có vận tốc $v$. Hệ thức đúng là",
+   "difficulty": "de",
+   "explanation": "$x$ và $v$ vuông pha nên $(x/A)^{2}+(v/\\omega A)^{2}=1$, tức $A^{2}=x^{2}+v^{2}/\\omega^{2}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đảo phép chia thành phép nhân, khiến số hạng vận tốc không còn đơn vị độ dài bình phương.",
+    "B": "Thiếu bình phương của $\\omega$; phải là $v/\\omega$ bình phương mới có đơn vị độ dài bình phương.",
+    "D": "Cộng trực tiếp hai đại lượng vuông pha; hệ thức vuông pha phải cộng các bình phương."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550839,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 1,
+   "options": [
+    "$A^{2}=v^{2}/\\omega^{2}+a^{2}/\\omega^{2}$",
+    "$A^{2}=v^{2}/\\omega^{2}+a^{2}/\\omega^{4}$",
+    "$A^{2}=v^{2}\\omega^{2}+a^{2}\\omega^{4}$",
+    "$A^{2}=v^{2}/\\omega^{4}+a^{2}/\\omega^{2}$"
+   ],
+   "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Ở một thời điểm, vận tốc là $v$ và gia tốc là $a$. Hệ thức đúng là",
+   "difficulty": "trung-binh",
+   "explanation": "$v$ và $a$ vuông pha với biên độ $\\omega A$ và $\\omega^{2}A$, nên $A^{2}=v^{2}/\\omega^{2}+a^{2}/\\omega^{4}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Quên biên độ gia tốc là $\\omega^{2}A$, nên $a^{2}$ phải chia cho $\\omega^{4}$.",
+    "C": "Đảo phép chia thành phép nhân, các số hạng không còn đơn vị độ dài bình phương.",
+    "D": "Hoán đổi số mũ: vận tốc đi với $\\omega^{2}$, còn gia tốc đi với $\\omega^{4}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550845,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hệ thức độc lập với thời gian",
+   "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Xét các hệ thức không chứa thời gian giữa li độ $x$, vận tốc $v$, gia tốc $a$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đồ thị biểu diễn $v$ theo $x$ là một elip.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị biểu diễn $a$ theo $x$ là đoạn thẳng qua gốc toạ độ có hệ số góc dương.",
+     "answer": false
+    },
+    {
+     "text": "Đồ thị biểu diễn $a$ theo $v$ là một elip.",
+     "answer": true
+    },
+    {
+     "text": "Tại li độ $x=A/2$, tốc độ của vật bằng $A\\omega/2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "$x,v$ và $v,a$ vuông pha nên đồ thị là elip; $a=-\\omega^{2}x$ là đoạn thẳng qua gốc dốc xuống. Thế $x=A/2$ vào $(x/A)^{2}+(v/\\omega A)^{2}=1$ được $|v|=A\\omega\\sqrt{3}/2$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$x$ và $v$ vuông pha nên thoả $(x/A)^{2}+(v/\\omega A)^{2}=1$, đúng phương trình elip.",
+    "1": "Hệ số góc của $a=-\\omega^{2}x$ là $-\\omega^{2}$, âm, nên đoạn thẳng dốc xuống.",
+    "2": "$v$ và $a$ vuông pha nên thoả hệ thức tổng hai bình phương bằng 1, đồ thị là elip.",
+    "3": "Tốc độ không giảm tuyến tính theo li độ; hệ thức vuông pha cho $|v|=A\\omega\\sqrt{3}/2$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552469,
+  "chu_de": "Hệ thức độc lập với thời gian",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Hệ thức độc lập với thời gian",
+   "question": "Một vật dao động điều hoà với biên độ $A$, tần số góc $\\omega$. Xét các hệ thức không chứa thời gian giữa li độ $x$, vận tốc $v$, gia tốc $a$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đồ thị biểu diễn $v$ theo $x$ là một elip.",
+     "answer": true
+    },
+    {
+     "text": "Tại li độ $x=A/2$, tốc độ của vật bằng $A\\omega/2$.",
+     "answer": false
+    },
+    {
+     "text": "Đồ thị biểu diễn $a$ theo $v$ là một elip.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị biểu diễn $a$ theo $x$ là đoạn thẳng qua gốc toạ độ có hệ số góc dương.",
+     "answer": false
+    }
+   ],
+   "explanation": "$x,v$ và $v,a$ vuông pha nên đồ thị là elip; $a=-\\omega^{2}x$ là đoạn thẳng qua gốc dốc xuống. Thế $x=A/2$ vào $(x/A)^{2}+(v/\\omega A)^{2}=1$ được $|v|=A\\omega\\sqrt{3}/2$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$x$ và $v$ vuông pha nên thoả $(x/A)^{2}+(v/\\omega A)^{2}=1$, đúng phương trình elip.",
+    "1": "Tốc độ không giảm tuyến tính theo li độ; hệ thức vuông pha cho $|v|=A\\omega\\sqrt{3}/2$.",
+    "2": "$v$ và $a$ vuông pha nên thoả hệ thức tổng hai bình phương bằng 1, đồ thị là elip.",
+    "3": "Hệ số góc của $a=-\\omega^{2}x$ là $-\\omega^{2}$, âm, nên đoạn thẳng dốc xuống."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
