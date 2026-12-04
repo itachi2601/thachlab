@@ -1,0 +1,208 @@
+[
+ {
+  "id": 672616,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #5322 (giữ #5322: máy biến áp biến đổi điện áp xoay chiều, không đổi tần số, không làm tăng công suất)."
+ },
+ {
+  "id": 672845,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị nằm trong công thức (\"$4,4 kW$\", \"$5\\Omega$\", \"$0,1 W$\"), dấu phẩy thập phân chưa viết {,}; lời giải dùng dấu chấm làm phép nhân và gộp các bước. Đáp số 0,002 W đã kiểm.",
+  "moi": {
+   "question": "Công suất 4,4 kW được truyền đến nơi tiêu thụ bằng đường dây có điện trở 5 Ω. Biết điện áp ở đầu đường dây truyền đi là 220 kV và hệ số công suất bằng 1. Công suất hao phí trên đường dây là",
+   "options": [
+    "0,1 W.",
+    "0,02 W.",
+    "0,002 W.",
+    "0,001 W."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trên dây: $I=\\dfrac{\\mathcal{P}}{U}=\\dfrac{4400}{220\\cdot10^3}=0{,}02$ A.</p><p class=\"text-base leading-relaxed my-2\">Công suất hao phí: $\\mathcal{P}_{hp}=I^2R=0{,}02^2\\cdot5=0{,}002$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,02 W) là con số của cường độ dòng điện, chưa bình phương và chưa nhân với $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 673389,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: máy biến áp không hoạt động với dòng một chiều; nhiễu là áp dụng tỉ số vòng dây cho nguồn một chiều, lời giải có \"Sai vì\"."
+ },
+ {
+  "id": 673410,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án C có hai dấu chấm (\"tăng 6 lần..\"); lời giải câu \"không có phép tính nào cho hệ số 6\" không giải thích được nhiễu.",
+  "moi": {
+   "options": [
+    "tăng 3 lần.",
+    "giảm 6 lần.",
+    "tăng 6 lần.",
+    "giảm 3 lần."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=3$, nên điện áp thứ cấp tăng 3 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (giảm 3 lần) là lật ngược tỉ số, ứng với máy hạ áp; B, C (6 lần) là nhân đôi tỉ số vòng dây.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 673606,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với #2161 (giữ #2161: chọn công thức máy biến áp); bản này lỗi nặng: đáp án B \"$U_2=\\frac{N_2}{N_1}+U_1$\" là phép cộng sai, không phương án nào đúng."
+ },
+ {
+  "id": 673718,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #458276 (giữ #458276: máy biến áp trong củ sạc hạ điện áp xoay chiều trước mạch chỉnh lưu)."
+ },
+ {
+  "id": 673817,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với #458276 (giữ #458276); lời giải có lỗi \"hoảng từ (3V → 6V)\", hình không dùng để trả lời."
+ },
+ {
+  "id": 1475646,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Kết quả 160 V là số nguyên nhưng vẫn bắt làm tròn, câu kết thúc bằng \"?\" hai lần; lời giải một dòng, \"160 V\" nằm trong công thức. Hình chỉ minh hoạ, giữ nguyên.",
+  "moi": {
+   "question": "Một máy tăng áp lí tưởng gồm cuộn sơ cấp có $N_1$ = 200 vòng dây và cuộn thứ cấp có $N_2$ = 800 vòng dây. Nối hai đầu cuộn sơ cấp với điện áp xoay chiều có giá trị hiệu dụng là 40 V. Khi đó điện áp hiệu dụng giữa hai đầu cuộn thứ cấp khi máy biến áp hoạt động không tải là bao nhiêu vôn?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045310946-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, không tải: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{N_2}{N_1}=40\\cdot\\dfrac{800}{200}=160$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 160 V.</p>"
+  }
+ },
+ {
+  "id": 1476257,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Đã tải 4 hình: Hình 1 và Hình 2 giống hệt nhau (cuộn ít vòng bên trái, nhiều vòng bên phải), Hình 3 và Hình 4 giống nhau; không hình nào đánh dấu đầu vào/đầu ra nên Hình 1 cũng đúng như đáp án Hình 2. Nhãn \"Hình 1…4\" tách rời khỏi ảnh. Cần hình gốc có chiều vào/ra."
+ },
+ {
+  "id": 1479691,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B1"
+  ],
+  "ly_do": "Trùng ý với #454940 (giữ #454940: dao động kí hai chùm tia, máy tăng áp); hình bản này là ảnh máy chỉ có một tín hiệu, không khớp lời đề \"hai tín hiệu\"."
+ },
+ {
+  "id": 1480401,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B12"
+  ],
+  "ly_do": "Trùng ý với #444282 (giữ #444282: tăng điện áp trước khi truyền tải); lời giải chép hai lần, công thức chữ trơn."
+ },
+ {
+  "id": 1481098,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý và gần trùng phương án với #5322 (giữ #5322); còn dùng \"hiệu điện thế\"."
+ },
+ {
+  "id": 1482251,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Biểu thức điện áp viết chữ trơn \"u1 = 20cos100πt (V)\"; đáp số 50 Hz đúng, cặp câu dùng chung dữ kiện với #1482252 như Phần III đề Bộ.",
+  "moi": {
+   "question": "Một học sinh tự chế tạo một máy biến áp với dự tính số vòng dây ban đầu của cuộn sơ cấp và cuộn thứ cấp lần lượt là $N_1$ = 100 vòng và $N_2$ = 800 vòng. Nhưng trong quá trình quấn dây, học sinh đã quấn ngược một số vòng dây ở cuộn thứ cấp nên khi đặt vào hai đầu cuộn sơ cấp điện áp $u_1=20\\cos(100\\pi t)$ (V) ($t$ tính bằng s) thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 99 V.<br>Tần số của điện áp xoay chiều ở hai đầu cuộn thứ cấp bằng bao nhiêu Hz?"
+  }
+ },
+ {
+  "id": 1482252,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Biểu thức điện áp viết chữ trơn; kí hiệu $N_2^{hd}$ trong lời giải đổi thành $N_2'$ cho gọn. Đáp số 50 vòng đã kiểm ($99\\cdot5\\sqrt2\\approx700$).",
+  "moi": {
+   "question": "Một học sinh tự chế tạo một máy biến áp với dự tính số vòng dây ban đầu của cuộn sơ cấp và cuộn thứ cấp lần lượt là $N_1$ = 100 vòng và $N_2$ = 800 vòng. Nhưng trong quá trình quấn dây, học sinh đã quấn ngược một số vòng dây ở cuộn thứ cấp nên khi đặt vào hai đầu cuộn sơ cấp điện áp $u_1=20\\cos(100\\pi t)$ (V) ($t$ tính bằng s) thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 99 V.<br>Học sinh này đã quấn ngược bao nhiêu vòng dây? (Kết quả làm tròn đến hàng đơn vị).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quấn ngược $x$ vòng thì $x$ vòng này triệt tiêu $x$ vòng quấn đúng, số vòng có tác dụng của cuộn thứ cấp là $N_2'=800-2x$.</p><p class=\"text-base leading-relaxed my-2\">Điện áp hiệu dụng sơ cấp: $U_1=\\dfrac{20}{\\sqrt2}=10\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_2}{U_1}=\\dfrac{N_2'}{N_1}\\Rightarrow N_2'=100\\cdot\\dfrac{99}{10\\sqrt2}\\approx700$ vòng.</p><p class=\"text-base leading-relaxed my-2\">$800-2x=700\\Rightarrow x=50$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 50 vòng.</p>"
+  }
+ },
+ {
+  "id": 1482309,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên dữ kiện và đáp số với #5354 (giữ #5354: 1000 vòng, 220 V → 484 V, $N_2=2200$ vòng). #1482310 vẫn đủ dữ kiện để đứng riêng."
+ },
+ {
+  "id": 1482310,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dấu cách thừa \"220 V .\"; lời giải viết \"$U\\,\\prime$\" lệch kí hiệu. Đáp số 9,09 kV đã kiểm.",
+  "moi": {
+   "question": "Một máy biến áp có cuộn sơ cấp 1000 vòng dây được mắc vào mạng điện xoay chiều có điện áp hiệu dụng 220 V. Khi đó điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là 484 V. Bỏ qua mọi hao phí của máy biến áp.<br>Khi sử dụng máy biến áp này để hạ áp, một điện áp hiệu dụng 20 kV có thể được hạ xuống còn bao nhiêu kV? (Làm tròn kết quả đến chữ số hàng phần trăm).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số vòng cuộn thứ cấp: $N_2=N_1\\dfrac{U_2}{U_1}=1000\\cdot\\dfrac{484}{220}=2200$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Dùng để hạ áp: đặt điện áp vào cuộn 2200 vòng, lấy ra ở cuộn 1000 vòng: $U'=20\\cdot\\dfrac{1000}{2200}\\approx9{,}09$ kV.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 9,09 kV.</p>"
+  }
+ },
+ {
+  "id": 1494206,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B3"
+  ],
+  "ly_do": "Trùng ý với #2165 (giữ #2165: máy biến áp hoạt động dựa trên cảm ứng điện từ); đề dài 4 dòng mô tả cấu tạo không cần cho câu hỏi."
+ },
+ {
+  "id": 1549215,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với #2161 (giữ #2161: chọn hệ thức máy biến áp); phương án B, D vỡ công thức (\"\\frac{N_1}{+}N_2N_1\")."
+ },
+ {
+  "id": 1549216,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên phương án với #2164 (giữ #2164, đã đưa viết lại vì nhiễu B \"xây nhà máy gần nơi tiêu thụ\" cũng giảm hao phí)."
+ },
+ {
+  "id": 1549217,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên dữ kiện và phương án với #5342 (giữ #5342, đã sửa làm tròn 9,375 V); bản này còn lỗi \"máy biết áp\"."
+ }
+]

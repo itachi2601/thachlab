@@ -1,0 +1,708 @@
+[
+ {
+  "id": 735842,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "question": "Hai bình cùng $N$, cùng $V$, cùng ở $300\\ \\text{K}$: bình 1 là H$_2$, bình 2 là O$_2$. Nhận định nào đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Động năng tịnh tiến trung bình của phân tử hai khí bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Phân tử H$_2$ bay nhanh hơn phân tử O$_2$.",
+     "answer": true
+    },
+    {
+     "text": "Phân tử O$_2$ nặng hơn nên có động năng trung bình lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Áp suất bình O$_2$ lớn hơn vì phân tử O$_2$ nặng hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng nhiệt độ thì động năng tịnh tiến trung bình $\\overline{E_d}=\\dfrac{3}{2}kT$ như nhau với mọi khí.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai khí cùng $T=300\\ \\text{K}$ nên $\\overline{E_d}=\\dfrac{3}{2}kT$ bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\overline{E_d}=\\dfrac{1}{2}m\\overline{v^2}$ bằng nhau mà $m_{H_2}\\lt m_{O_2}$ nên $v_{H_2}\\gt v_{O_2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Động năng trung bình của hai khí bằng nhau, không phụ thuộc khối lượng phân tử; O$_2$ nặng hơn nhưng bay chậm hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $p=\\dfrac{2}{3}\\mu\\overline{E_d}$ với cùng $N$, $V$ (cùng $\\mu$) và cùng $\\overline{E_d}$ nên áp suất hai bình bằng nhau.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735845,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": "4",
+   "question": "Ở cùng nhiệt độ, tốc độ căn quân phương của H$_2$ lớn hơn O$_2$ khoảng mấy lần?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương $v_{rms}=\\sqrt{\\dfrac{3RT}{M}}$; cùng $T$ thì $v_{rms}\\sim\\dfrac{1}{\\sqrt{M}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{v_{H_2}}{v_{O_2}}=\\sqrt{\\dfrac{M_{O_2}}{M_{H_2}}}=\\sqrt{\\dfrac{32}{2}}=4$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4$ lần.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735848,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "$1{,}38\\cdot10^{-23}\\ \\text{J/K}$",
+    "$8{,}31\\ \\text{J/(mol·K)}$",
+    "$6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$",
+    "$1{,}38\\cdot10^{-23}\\ \\text{J}$"
+   ],
+   "question": "Hằng số Boltzmann $k$ có giá trị và đơn vị là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số Boltzmann $k$ liên hệ năng lượng của một phân tử với nhiệt độ nên $k=1{,}38\\cdot10^{-23}\\ \\text{J/K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $8{,}31\\ \\text{J/(mol·K)}$ là hằng số khí $R$ (cho một mol, $R=kN_A$). $6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$ là số Avogadro. D có giá trị đúng nhưng đơn vị J (thiếu chia cho K).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735849,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
+   "options": [
+    "$kT$",
+    "$\\dfrac{3}{2}kt$ với $t$ là nhiệt độ Celsius",
+    "$\\dfrac{3}{2}kT^2$",
+    "$\\dfrac{3}{2}kT$"
+   ],
+   "question": "Động năng tịnh tiến trung bình của phân tử khí ở nhiệt độ tuyệt đối $T$ là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài: $\\overline{E_d}=\\dfrac{3}{2}kT$, tỉ lệ thuận với nhiệt độ tuyệt đối $T$ (Kelvin).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735850,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
+   "options": [
+    "$v_{rms}=\\sqrt{3kTm}$",
+    "$v_{rms}=\\sqrt{\\dfrac{3kT}{m}}$",
+    "$v_{rms}=\\dfrac{3kT}{m}$",
+    "$v_{rms}=\\sqrt{\\dfrac{kT}{3m}}$"
+   ],
+   "question": "Từ $\\overline{E_d}=\\dfrac{m\\overline{v^2}}{2}=\\dfrac{3}{2}kT$, tốc độ căn quân phương của phân tử là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac{m\\overline{v^2}}{2}=\\dfrac{3}{2}kT$ suy ra $\\overline{v^2}=\\dfrac{3kT}{m}$, lấy căn bậc hai để có tốc độ căn quân phương.</p><p class=\"text-base leading-relaxed my-2\">$v_{rms}=\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3kT}{m}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có $m$ nhân vào căn, nên $v$ tăng theo khối lượng, trái với thực tế. C thiếu căn bậc hai nên đơn vị là $\\text{m}^2/\\text{s}^2$. D đặt $3$ ở mẫu, trái với phép biến đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735852,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "question": "Nhận định nào sau đây về $\\overline{E_d}=\\dfrac{3}{2}kT$ là đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Từ $20\\ ^\\circ\\text{C}$ lên $40\\ ^\\circ\\text{C}$, động năng trung bình tăng khoảng $1{,}07$ lần.",
+     "answer": true
+    },
+    {
+     "text": "Từ $20\\ ^\\circ\\text{C}$ lên $40\\ ^\\circ\\text{C}$, động năng trung bình tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Từ $300\\ \\text{K}$ lên $600\\ \\text{K}$, động năng trung bình tăng 2 lần.",
+     "answer": true
+    },
+    {
+     "text": "Động năng trung bình tỉ lệ thuận với $T^2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: $\\overline{E_d}=\\dfrac{3}{2}kT$, nên $\\overline{E_d}\\sim T$ (Kelvin).</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $T_1=293\\ \\text{K}$, $T_2=313\\ \\text{K}$ nên $\\dfrac{\\overline{E_{d2}}}{\\overline{E_{d1}}}=\\dfrac{313}{293}\\approx1{,}07$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Động năng tăng khoảng $1{,}07$ lần chứ không phải gấp đôi, vì $20\\to40\\ ^\\circ\\text{C}$ là $293\\to313\\ \\text{K}$ (đổi sang Kelvin trước khi so tỉ số).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{600}{300}=2$ nên động năng trung bình tăng 2 lần.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\overline{E_d}$ tỉ lệ thuận với $T$ chứ không phải $T^2$.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735853,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": "2",
+   "question": "Nung khí từ $27\\ ^\\circ\\text{C}$ lên $327\\ ^\\circ\\text{C}$. Động năng tịnh tiến trung bình tăng bao nhiêu lần?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình $\\overline{E_d}=\\dfrac{3}{2}kT$ tỉ lệ thuận với $T$ (Kelvin).</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$; $T_2=327+273=600\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\overline{E_{d2}}}{\\overline{E_{d1}}}=\\dfrac{T_2}{T_1}=\\dfrac{600}{300}=2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$ lần.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475486,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
+   "options": [
+    "$W_d=\\frac{2}{3}kT$",
+    "$W_d=\\frac{3}{2}kT$",
+    "$W_d=\\frac{2}{3}kT^2$",
+    "$W_d=\\frac{3}{2}kT^2$"
+   ],
+   "question": "Gọi k là hằng số Boltzmann,  $T$  là nhiệt độ tuyệt đối. Động năng tịnh tiến trung bình của phân tử khí được xác định bởi công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử với khí lí tưởng, động năng tịnh tiến trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{W_d}=\\dfrac32kT$</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac23kT$ đảo ngược hệ số $\\dfrac32$ (ba bậc tự do tịnh tiến, mỗi bậc $\\dfrac12kT$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac32kT^2$ và $\\dfrac23kT^2$ có $T^2$ làm động năng tăng theo bình phương nhiệt độ, trái với tỉ lệ thuận; thứ nguyên cũng không còn là năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475759,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$\\overline{E}_d=\\frac{3}{2}kT^2$ .",
+    "$\\overline{E}_d=\\frac{2}{3}kT$ .",
+    "$\\overline{E}_d=\\frac{3}{2}kT$ .",
+    "$\\overline{E}_d=\\frac{2}{3}kT^2$ ."
+   ],
+   "question": "Với k là hằng số Boltzmann, một lượng khí có nhiệt độ tuyệt đối T (K), động năng tịnh tiến trung bình của phân tử khí là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, mỗi phân tử khí lí tưởng có 3 bậc tự do tịnh tiến, mỗi bậc ứng với năng lượng trung bình $\\frac{1}{2}kT$; vì vậy chỉ cần nhớ hệ thức đã xây dựng từ mô hình này: $\\overline{E}_d=\\frac{3}{2}kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có $T^2$ có thứ nguyên $\\text{J}\\cdot\\text{K}$ chứ không phải J ($k$ tính bằng J/K nhân $T^2$ ra J·K), nên không thể là năng lượng; phương án $\\frac{2}{3}kT$ đảo ngược hệ số $\\frac{3}{2}$ (hệ số $\\frac{2}{3}$ chỉ xuất hiện trong $p=\\frac{2}{3}\\mu\\overline{E}_d$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476068,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
+   "options": [
+    "$\\overline{E}_d=kT$",
+    "$\\overline{E}_d=\\frac{1}{2}RT$",
+    "$\\overline{E}_d=\\frac{1}{2}m\\overline{v^2}$",
+    "$\\overline{E}_d=\\frac{3}{2}kT$"
+   ],
+   "question": "Công thức liên hệ giữa động năng trung bình của các phân tử chất khí vào nhiệt độ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử chất khí, động năng tịnh tiến trung bình của một phân tử tỉ lệ thuận với nhiệt độ tuyệt đối của khí.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $\\overline{E}_d=\\frac{3}{2}kT$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $k=1{,}38\\cdot10^{-23}$ J/K là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối (K).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476117,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$\\overline{E}_d=\\frac{2}{3}kT^2$",
+    "$\\overline{E}_d=\\frac{2}{3}kT$",
+    "$\\overline{E}_d=\\frac{3}{2}kT$",
+    "$\\overline{E}_d=\\frac{3}{2}kT^2$"
+   ],
+   "question": "Gọi k là hằng số Boltzmann, T là nhiệt độ tuyệt đối của một khối khí. Động năng tịnh tiến trung bình của các phân khí xác định bởi công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, mỗi phân tử khí lí tưởng có 3 bậc tự do tịnh tiến, mỗi bậc ứng với năng lượng trung bình $\\frac{1}{2}kT$; vì vậy chỉ cần nhớ hệ thức đã xây dựng từ mô hình này: $\\overline{E}_d=\\frac{3}{2}kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có $T^2$ có thứ nguyên $\\text{J}\\cdot\\text{K}$ chứ không phải J ($k$ tính bằng J/K nhân $T^2$ ra J·K), nên không thể là năng lượng; phương án $\\frac{2}{3}kT$ đảo ngược hệ số $\\frac{3}{2}$ (hệ số $\\frac{2}{3}$ chỉ xuất hiện trong $p=\\frac{2}{3}\\mu\\overline{E}_d$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477608,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$W_d=\\frac{2}{3}kT^2$",
+    "$W_d=\\frac{2}{3}kT$",
+    "$W_d=\\frac{3}{2}kT$",
+    "$W_d=\\frac{3}{2}kT^2$"
+   ],
+   "question": "Gọi k là hằng số Boltzmann, T là nhiệt độ tuyệt đối. Động năng tịnh tiến trung bình của phân tử khí được xác định bởi công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, mỗi phân tử khí lí tưởng có 3 bậc tự do tịnh tiến, mỗi bậc ứng với năng lượng trung bình $\\frac{1}{2}kT$; vì vậy chỉ cần nhớ hệ thức đã xây dựng từ mô hình này: $\\overline{E}_d=\\frac{3}{2}kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có $T^2$ có thứ nguyên $\\text{J}\\cdot\\text{K}$ chứ không phải J ($k$ tính bằng J/K nhân $T^2$ ra J·K), nên không thể là năng lượng; phương án $\\frac{2}{3}kT$ đảo ngược hệ số $\\frac{3}{2}$ (hệ số $\\frac{2}{3}$ chỉ xuất hiện trong $p=\\frac{2}{3}\\mu\\overline{E}_d$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477667,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
+   "options": [
+    "4,28.10<sup>−21</sup> J.",
+    "6,42.10<sup>−21</sup> J.",
+    "7,66.10<sup>−22</sup> J.",
+    "2,07.10<sup>−23</sup> J."
+   ],
+   "question": "Một bình kín chứa khí heli ở nhiệt độ 37 °C. Động năng tịnh tiến trung bình của mỗi phân tử khí xấp xỉ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với khí lí tưởng, động năng tịnh tiến trung bình của phân tử là $\\overline{E}_d=\\frac{3}{2}kT$, trong đó $T$ phải là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Đề hiểu là $37^\\circ\\text{C}$: $T=37+273=310$ K, $\\overline{E}_d=\\frac{3}{2}\\cdot1{,}38\\cdot10^{-23}\\cdot310\\approx6{,}42\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($4{,}28\\cdot10^{-21}$ J) bằng $kT$, thiếu hệ số $\\frac{3}{2}$; C ($7{,}66\\cdot10^{-22}$ J) bằng $\\frac{3}{2}k\\cdot37$, dùng nhiệt độ Celsius thay vì Kelvin; D ($2{,}07\\cdot10^{-23}$ J) bằng $\\frac{3}{2}k$, quên nhân $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478448,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": "422",
+   "question": "Biết khối lượng mol của khí Nitrogen ($N_2$) là 28 g/mol. Coi các phân tử khí N2 là khí lí tưởng. Tính tốc độ căn quân phương của phân tử khí N2 tại 200 K ra đơn vị m/s (làm tròn kết quả đến hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương của khí lí tưởng: $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$.</p><p class=\"text-base leading-relaxed my-2\">$M = 28 \\cdot 10^{-3}\\ \\text{kg/mol}$, $T = 200\\ \\text{K}$, $R = 8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{\\text{rms}} = \\sqrt{\\dfrac{3 \\cdot 8{,}31 \\cdot 200}{28 \\cdot 10^{-3}}} \\approx 421{,}99\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $422\\ \\text{m/s}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478850,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối của chất khí đó.",
+    "tỉ lệ nghịch với bình phương nhiệt độ tuyệt đối của chất khí đó.",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối của chất khí đó.",
+    "tỉ lệ thuận với bình phương nhiệt độ tuyệt đối của chất khí đó."
+   ],
+   "question": "Theo mô hình động học phân tử của chất khí, động năng tịnh tiến trung bình của một phân tử khí lí tưởng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án C</p><p class=\"text-base leading-relaxed my-2\">Công thức tính động năng tịnh tiến trung bình của phân tử khí lí tưởng là:  $W_d=\\frac{3}{2}kT$</p><p class=\"text-base leading-relaxed my-2\">Từ công thức ta thấy, động năng tịnh tiến trung bình tỉ lệ thuận với nhiệt độ tuyệt đối Tcủa chất khí  đó.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478951,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": "2",
+   "question": "Ở nhiệt độ phòng 27°C, các phân tử khí chuyển động hỗn loạn không ngừng. Biết khối lượng mol của Nitrogen ($N_2$) là 28 g/mol. Động lượng trung bình của một phân tử khí Nitrogen là a.$10^{-23}$ kg.m/s. Xác định giá trị a (làm tròn kết quả đến chữ số hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 2</p><p class=\"text-base leading-relaxed my-2\">Tính gần đúng:  $p=mv\\approx \\frac{M}{N_A}\\sqrt{\\frac{3RT}{M}}=\\frac{28.10^{−3}}{6,02.10^{23}}\\sqrt{\\frac{3.8,31.\\left(27+273\\right)}{28.10^{−3}}}\\approx 2.10^{−23}kg.m/s$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479715,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "$\\overline{E}_d=\\frac{3}{2}kT$",
+    "$\\overline{E}_d=\\frac{1}{3}kT$",
+    "$\\overline{E}_d=\\frac{2}{3}.\\frac{k}{T}$",
+    "$\\overline{E}_d=\\frac{2}{3}kT$"
+   ],
+   "question": "Một lượng khí lý tưởng xác định có nhiệt độ tuyệt đối là T. Hằng số Boltzmann là k. Động năng trung bình của phân tử khí là .",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, mỗi phân tử khí lí tưởng có 3 bậc tự do tịnh tiến, mỗi bậc ứng với $\\frac{1}{2}kT$, nên $\\overline{E}_d=\\frac{3}{2}kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\frac{1}{3}kT$ và $\\frac{2}{3}kT$ đều lấy sai hệ số (thiếu $\\frac{3}{2}$ ứng với 3 bậc tự do); $\\frac{2}{3}\\cdot\\frac{k}{T}$ có $T$ ở mẫu nên giảm khi nhiệt độ tăng, trái với thực tế phân tử chuyển động nhanh hơn khi nóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480423,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$\\overline{E_d}=\\frac{3}{2}kT^2$ .",
+    "$\\overline{E_d}=\\frac{2}{3}kT$ .",
+    "$\\overline{E_d}=\\frac{3}{2}kT$ .",
+    "$\\overline{E_d}=\\frac{2}{3}kT^2$ ."
+   ],
+   "question": "Gọi k là hằng số Boltzmann, T là nhiệt độ tuyệt đối. Động năng tịnh tiến trung bình của phân tử khí được xác định bởi công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, mỗi phân tử khí lí tưởng có 3 bậc tự do tịnh tiến, mỗi bậc ứng với năng lượng trung bình $\\frac{1}{2}kT$; vì vậy chỉ cần nhớ hệ thức đã xây dựng từ mô hình này: $\\overline{E}_d=\\frac{3}{2}kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có $T^2$ có thứ nguyên $\\text{J}\\cdot\\text{K}$ chứ không phải J ($k$ tính bằng J/K nhân $T^2$ ra J·K), nên không thể là năng lượng; phương án $\\frac{2}{3}kT$ đảo ngược hệ số $\\frac{3}{2}$ (hệ số $\\frac{2}{3}$ chỉ xuất hiện trong $p=\\frac{2}{3}\\mu\\overline{E}_d$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480897,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "$7,5.{10}^{-21}$  J.",
+    "$3,3.{10}^{-21}$  J.",
+    "$5,0.{10}^{-21}$  J.",
+    "$2,2.{10}^{-21}$  J."
+   ],
+   "question": "Một mol khí lí tưởng đơn nguyên tử thực hiện quá trình biến đổi trạng thái có đồ thị biểu diễn sự phụ thuộc của áp suất p vào thể tích V như hình vẽ bên dưới. Biết  $p=5.{10}^5$  Pa và  $V=4.{10}^{-3} m^3$ . Nội năng của khí lí tưởng đơn nguyên tử được xác định bằng biểu thức  $U=\\frac{3}{2}nRT$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046154138-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Động năng tịnh tiến trung bình của các nguyên tử khí lí tưởng ở trạng thái (1) xấp xỉ bằng",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của một nguyên tử khí lí tưởng là $\\overline{W_đ}=\\dfrac{3}{2}kT$; nhiệt độ ở trạng thái (1) tìm từ phương trình Clapeyron $p_1V_1=nRT_1$, với $k=\\dfrac{R}{N_A}$.</p><p class=\"text-base leading-relaxed my-2\">Từ hình: $p_1=1{,}5p=7{,}5\\cdot 10^5$ Pa, $V_1=V=4\\cdot 10^{-3}\\ m^3$.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{W_đ}=\\dfrac{3}{2}\\cdot\\dfrac{p_1V_1}{nN_A}=\\dfrac{3}{2}\\cdot\\dfrac{7{,}5\\cdot 10^5\\cdot 4\\cdot 10^{-3}}{1\\cdot 6{,}02\\cdot 10^{23}}\\approx 7{,}5\\cdot 10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($5{,}0\\cdot 10^{-21}$ J) ra từ $\\dfrac{3}{2}\\cdot\\dfrac{5\\cdot 10^5\\cdot 4\\cdot 10^{-3}}{6{,}02\\cdot 10^{23}}$, tức dùng $p$ thay vì $p_1=1{,}5p$ của trạng thái (1). B ($3{,}3\\cdot 10^{-21}$ J) và D ($2{,}2\\cdot 10^{-21}$ J) không khớp với giá trị tính từ $p_1V_1$ của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481029,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$\\overline{E}_d=\\frac{2}{3}kT$ với k là hằng số Boltzmann.",
+    "$\\overline{E}_d=\\frac{2}{3}kT$  với k là số nguyên.",
+    "$\\overline{E}_d=\\frac{3}{2}kT$ với k là hằng số Boltzmann.",
+    "$\\overline{E}_d=\\frac{3}{2}kT$  với k là số nguyên."
+   ],
+   "question": "Hệ thức liên hệ giữa động năng tịnh tiến trung bình của phân tử khí và nhiệt độ tuyệt đối T của khí là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng đơn nguyên tử có 3 bậc tự do tịnh tiến, mỗi bậc ứng với năng lượng trung bình $\\dfrac12kT$, nên động năng tịnh tiến trung bình của một phân tử là $\\overline{E}_d=\\dfrac32kT$ với $k=1{,}38\\cdot10^{-23}$ J/K là hằng số Boltzmann.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B dùng hệ số $\\dfrac23$ (nghịch đảo của $\\dfrac32$): theo phép đếm bậc tự do trên thì $3\\cdot\\dfrac12=\\dfrac32$, không phải $\\dfrac23$. B và D coi $k$ là số nguyên, nhưng $k=1{,}38\\cdot10^{-23}$ J/K là hằng số vật lí có đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481276,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "6,21. 10<sup>−21</sup> J.",
+    "2,76. 10<sup>−21</sup> J.",
+    "6,12. 10<sup>−21</sup> J.",
+    "5,59. 10<sup>−22</sup> J."
+   ],
+   "question": "Động năng tịnh tiến trung bình của mỗi phân tử khí là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$W_d=\\frac{3}{2}kT=\\frac{3}{2}.1,38.10^{−23}.\\left(27+273\\right)=6,21.10^{−21}J$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481277,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
+   "options": [
+    "1519,5 J.",
+    "3738,42 J.",
+    "3798,75 J.",
+    "2279,25 J."
+   ],
+   "question": "Tổng động năng tịnh tiến trung bình của các phân tử khí trong bình là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$NW_d=nN_A.\\frac{3}{2}kT=\\frac{3}{2}nRT=\\frac{3}{2}pV=\\frac{3}{2}.3,101,3.10^3.5.10^{−3}=2279,25J$</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481911,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "giảm 2 lần.",
+    "tăng rồi giảm.",
+    "tăng 2 lần.",
+    "giảm rồi tăng."
+   ],
+   "question": "Đối với khối khí lí tưởng xác định, khi tăng nhiệt độ tuyệt đối của khối khí lên 2 lần thì động năng tịnh tiến trung bình của phân tử",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: động năng tịnh tiến trung bình của phân tử khí Wđ=(3/2)kT, tỉ lệ thuận với nhiệt độ tuyệt đối T.</p><p class=\"text-base leading-relaxed my-2\">Khi T tăng gấp 2 lần thì Wđ cũng tăng gấp 2 lần vì Wđ∼T.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482073,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$E_d=\\frac{1}{2}kT$",
+    "$E_d=\\frac{2}{3}kT$",
+    "$E_d=\\frac{3}{2}kT$",
+    "$E_d=\\frac{1}{2}kT$"
+   ],
+   "question": "Theo mô hình động học phân tử chất khí, k là hằng số Boltzmann, T là nhiệt độ tuyệt đối. Động năng tịnh tiến trung bình của phân tử được xác định bằng hệ thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử chất khí, động năng tịnh tiến trung bình của một phân tử tỉ lệ với nhiệt độ tuyệt đối T.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $\\overline{E_d}=\\frac{3}{2}kT$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $k=1{,}38\\cdot10^{-23}\\ \\text{J/K}$ là hằng số Boltzmann và $T$ là nhiệt độ tuyệt đối (K).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là phương án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1493871,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "$\\overline{E}_d=\\frac{3}{2}kT$ .",
+    "$\\overline{E}_d=\\frac{3}{2}kN_AT$ .",
+    "$\\overline{E}_d=\\frac{1}{2}kN_AT$ .",
+    "$\\overline{E}_d=\\frac{3}{2}\\frac{k}{N_A}T$ ."
+   ],
+   "question": "Gọi k là hằng số Boltzmann,  $N_A$  là số Avogadro. Ở nhiệt độ tuyệt đối T , động năng tịnh tiến trung bình của khí lí tưởng được xác định bằng công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, động năng tịnh tiến trung bình của một phân tử khí lí tưởng là $\\overline{E}_d=\\dfrac32kT$ với $k$ là hằng số Boltzmann ($k=\\dfrac R{N_A}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có $kN_A=R$ nên $\\dfrac32kN_AT=\\dfrac32RT$, đó là động năng tịnh tiến của cả một mol phân tử (nhân $N_A$), không phải của một phân tử. C có hệ số $\\dfrac12$ và $kN_AT=RT$, nên cũng là năng lượng của một mol (một bậc tự do). D có $\\dfrac k{N_A}\\approx2\\cdot10^{-47}$ J/K, nhỏ hơn $k$ cỡ $6\\cdot10^{23}$ lần nên cho động năng vô cùng nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1494207,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
+   "options": [
+    "$\\overline{E}_d=\\frac{1}{2}kT$ .",
+    "$\\overline{E}_d=\\frac{3}{2}kT$ .",
+    "$\\overline{E}_d=\\frac{1}{2}kT^2$ .",
+    "$\\overline{E}_d=\\frac{3}{2}kT^2$ ."
+   ],
+   "question": "Gọi k là hằng số Boltzmann; T là nhiệt độ tuyệt đối của một khối khí xác định. Động năng trung bình của mỗi phân tử khí được tính bằng hệ thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng: động năng tịnh tiến trung bình của một phân tử $\\overline{E_d}=\\dfrac32kT$, tỉ lệ bậc nhất với $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac12kT$: chỉ tính một bậc tự do tịnh tiến, thiếu hai bậc còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac12kT^2$ và $\\dfrac32kT^2$: có $T^2$, sai về thứ nguyên ($kT$ có đơn vị J, $kT^2$ thì không).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1494321,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
+   "options": [
+    "giảm 3 lần.",
+    "tăng 3 lần.",
+    "tăng 9 lần.",
+    "giảm 9 lần."
+   ],
+   "question": "Khi trung bình của các bình phương tốc độ của phân tử khí tăng gấp 3 lần thì nhiệt độ tuyệt đối của khối khí sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac32kT=\\dfrac12m_0\\overline{v^2}$ suy ra $T=\\dfrac{m_0}{3k}\\overline{v^2}$: $T$ tỉ lệ thuận với $\\overline{v^2}$ ($m_0$, $k$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">$\\overline{v^2}$ tăng gấp 3 lần</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T$ tăng gấp 3 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"giảm 3 lần\" và \"giảm 9 lần\": đảo ngược chiều biến thiên, vì $T$ tăng cùng chiều với $\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"tăng 9 lần\": bình phương hệ số 3, nhưng $T$ tỉ lệ với $\\overline{v^2}$ (đã là bình phương của tốc độ), không bình phương thêm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1495095,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
+   "options": [
+    "$\\overline{E}_d=\\frac{2}{3}kT$",
+    "$\\overline{E}_d=2kT$",
+    "$\\overline{E}_d=\\frac{3}{2}kT$",
+    "$\\overline{E}_d=\\frac{1}{2}kT$"
+   ],
+   "question": "Động năng trung bình của phân tử được xác định bằng hệ thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, động năng tịnh tiến trung bình của một phân tử khí lí tưởng tỉ lệ với nhiệt độ tuyệt đối: $\\overline{E}_d=\\dfrac{3}{2}kT$ (ứng với ba bậc tự do tịnh tiến, mỗi bậc $\\dfrac{1}{2}kT$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\dfrac{2}{3}kT$) lật ngược hệ số $\\dfrac{3}{2}$. B ($2kT$) không có cơ sở trong lí thuyết; hệ số đúng là $\\dfrac{3}{2}$. D ($\\dfrac{1}{2}kT$) chỉ là năng lượng ứng với một bậc tự do, thiếu hai bậc còn lại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496102,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": "1,3",
+   "question": "Một lượng khí He chứa trong một xilanh đậy kín bởi một pit-tông biến đổi chậm từ trạng thái (1) đến trạng thái (2) theo đồ thị (hình bên). Biết rằng ở trạng thái (1) khí có thể tích 30 lít và áp suất 5 atm, ở trạng thái (2) khí có thể tích là 10 lít và và áp suất 15 atm. Tỉ số giữa động năng trung bình cực đại và cực tiểu của các phân tử khí trong quá trình trên là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224507379-hinh-18.webp\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:208px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046712843-hinh-19.png\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>+ Động năng trung bình của các phân tử khí:  $\\overline{E}_d=\\frac{3}{2}kT$<br>$\\Rightarrow \\frac{\\overline{E}_{d\\left(max\\right)}}{\\overline{E}_{d\\left(min\\right)}}=\\frac{T_{max}}{T_{min}}$  (với k là hằng số Boltzmann)<br>+ Ta thấy đồ thị sự phụ thuộc của p theo V có dạng là đường thẳng  $\\Rightarrow p=a+b.V$  (a, b là hằng số)<br>$\\Rightarrow \\left\\{\\begin{aligned}5=a+30b <br>15=a+10b\\end{aligned}\\right.\\Rightarrow \\left\\{\\begin{aligned}a=20 <br>b=−0,5\\end{aligned}\\right.\\Rightarrow p=20−0,5V$<br>+ Theo phương trình Claperon:  $pv=nRT$<br>$\\Rightarrow T=\\frac{pV}{nR}=C.\\left(20−0,5V\\right).V=C.\\left(20V−0,5V^2\\right)$  (Với  $C=\\frac{1}{nR}$ )<br>+ Để  $T_{max}$  thì  $\\left(20V−0,5V^2\\right)$  đạt cực đại  $\\Rightarrow f_{\\left(V\\right)}^/=20−V=0\\Rightarrow V=20\\left(lit\\right)\\Rightarrow T_{max}=200C$<br>+  $\\left\\{\\begin{aligned}V_1=30\\Rightarrow T_1=150C <br>V_2=10\\Rightarrow T_2=150C\\end{aligned}\\right.\\Rightarrow T_{min}=T_1=T_2=150C$<br>+ Suy ra:  $\\frac{\\overline{E}_{d\\left(max\\right)}}{\\overline{E}_{d\\left(min\\right)}}=\\frac{T_{max}}{T_{min}}=\\frac{200C}{150C}=\\frac{4}{3}=1,3$  <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046713000-hinh-20.png\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496321,
+  "chu_de": "Động năng trung bình phân tử và nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
+   "options": [
+    "tăng 2 lần.",
+    "tăng 4 lần.",
+    "giảm 2 lần.",
+    "giảm 4 lần."
+   ],
+   "question": "Khi trung bình của các bình phương tốc độ của phân tử khí tăng gấp 2 lần thì nhiệt độ tuyệt đối của khối khí sẽ",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac32kT=\\dfrac12m_0\\overline{v^2}$ suy ra $T=\\dfrac{m_0}{3k}\\overline{v^2}$: $T$ tỉ lệ thuận với $\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{v^2}$ tăng gấp 2 lần</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T$ tăng gấp 2 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"tăng 4 lần\": bình phương hệ số 2, nhưng $\\overline{v^2}$ đã là bình phương của tốc độ rồi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"giảm 2 lần\" và \"giảm 4 lần\": đảo ngược chiều biến thiên; $T$ và $\\overline{v^2}$ cùng tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
