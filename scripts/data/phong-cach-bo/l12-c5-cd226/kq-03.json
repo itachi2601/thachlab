@@ -1,0 +1,400 @@
+[
+ {
+  "id": 613747,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "\"Công suất của lò 400 MW\" cùng \"hiệu suất 25%\" mơ hồ: ý c, d chỉ đúng khi 400 MW là công suất có ích, nhưng lời giải ý b lại coi lò toả 400 MJ/s; thiếu N_A.",
+  "moi": {
+   "question": "Tàu ngầm hạt nhân sử dụng năng lượng phân hạch ${}^{235}U$. Biết mỗi phản ứng phân hạch toả ra năng lượng 200 MeV. Hiệu suất của lò phản ứng là $25\\%$. Công suất có ích của lò là 400 MW. Nhiên liệu uranium sử dụng được làm giàu đến $35\\%$ (nghĩa là ${}^{235}U$ chiếm $35\\%$ khối lượng nhiên liệu). Lấy khối lượng mol của ${}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\Delta E=200.1{,}6.10^{-13}=3{,}2.10^{-11}$ J chứ không phải $3{,}2.10^{-17}$ J.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Năng lượng lò toả ra mỗi giây $\\dfrac{P}{H}=\\dfrac{400}{0{,}25}=1600$ MJ chứ không phải 100 MJ (100 MJ là nhân thay vì chia hiệu suất).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $N=\\dfrac{P}{H\\Delta E}=\\dfrac{400.10^{6}}{0{,}25.3{,}2.10^{-11}}=5.10^{19}$ phân hạch mỗi giây, $m_U=\\dfrac{N}{N_A}M\\approx 0{,}0195$ g $=19{,}5$ mg chứ không phải 1,22 mg.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $m_{nl}=\\dfrac{0{,}0195}{0{,}35}.86400\\approx 4{,}82.10^{3}$ g $=4{,}82$ kg.</p>"
+  }
+ },
+ {
+  "id": 614478,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính lại Δm = 0,0026 u → toả 2,4219 MeV; bốn phương án cặp thu/toả cân nhau, nhiễu đảo dấu là lỗi kinh điển (chỉ khoảng trắng số–đơn vị chưa chuẩn, không đáng chạm phương án đúng)."
+ },
+ {
+  "id": 618302,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 4,21.10¹² và 4,24.10¹¹ J không ứng lỗi tính nào; đề thiếu N_A, 1 MeV ra J; thay bằng lỗi chia đôi số phản ứng và quên đổi MeV ra J.",
+  "moi": {
+   "question": "Cho phản ứng tổng hợp hạt nhân ${}_1^2D+{}_1^3T\\rightarrow {}_2^4He+{}_0^1n+17{,}5\\ \\text{MeV}$. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Năng lượng toả ra khi tổng hợp được 1,20 mol khí helium xấp xỉ bằng",
+   "options": [
+    "$1{,}01.10^{12}$ J .",
+    "$2,02.10^{12} J$ .",
+    "$2{,}02.10^{11}$ J .",
+    "$1{,}26.10^{25}$ J ."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng tạo đúng một hạt ${}^4_2He$ và toả 17,5 MeV, nên số phản ứng bằng số hạt He.</p><p class=\"text-base leading-relaxed my-2\">$N=nN_A=1{,}20.6{,}02.10^{23}=7{,}224.10^{23}$</p><p class=\"text-base leading-relaxed my-2\">$Q=N.17{,}5.1{,}6.10^{-13}\\approx 2{,}02.10^{12}$ J</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}01.10^{12}$ J là chia đôi số hạt, nhầm mỗi phản ứng tạo 2 hạt He.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}02.10^{11}$ J là đổi $1$ MeV $=1{,}6.10^{-14}$ J, sai một bậc.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}26.10^{25}$ là $N.17{,}5$ tính bằng MeV, chưa đổi ra J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm mỗi phản ứng tạo 2 hạt He nên chia đôi.",
+    "C": "Đổi MeV ra J sai một bậc lũy thừa.",
+    "D": "Kết quả tính bằng MeV nhưng ghi đơn vị J."
+   }
+  }
+ },
+ {
+  "id": 620112,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý d bị đảo chữ (\"hiệu suất nhà bình quân mỗi phân hạch toả năng lượng máy là 36%\"), lỗi gõ \"phản ưng\", \"xấp xi\", \"toà\"; thiếu N_A cho ý d.",
+  "moi": {
+   "question": "Hạt nhân ${}_{92}^{235}U$ hấp thụ một neutron chậm gây ra phản ứng ${}_0^1n+{}_{92}^{235}U\\rightarrow {}_{54}^{140}Xe+{}_{38}^{94}Sr+x{}_0^1n$. Biết năng lượng liên kết riêng của ${}_{92}^{235}U$ là 7,49 MeV, của ${}_{54}^{140}Xe$ là 8,29 MeV, của ${}_{38}^{94}Sr$ là 8,59 MeV. Cho biết khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J.",
+   "statements": [
+    {
+     "text": "Phản ứng trên là phản ứng nhiệt hạch và toả năng lượng.",
+     "answer": false
+    },
+    {
+     "text": "Phân hạch được ứng dụng để chế tạo bom hạt nhân nguyên tử.",
+     "answer": true
+    },
+    {
+     "text": "Trong phản ứng trên $x=2$.",
+     "answer": true
+    },
+    {
+     "text": "Một nhà máy điện hạt nhân dùng nhiên liệu ${}_{92}^{235}U$, mỗi phân hạch toả năng lượng như phản ứng trên, hiệu suất nhà máy là $36\\%$. Điện năng nhà máy sinh ra khi 10 kg ${}_{92}^{235}U$ phân hạch hết xấp xỉ $3{,}07.10^{21}$ J.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 620117,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số liệu khối lượng viết liền đơn vị \"209,9746amu,4,0015amu\" và \"1amu= 931,5\" tách đôi công thức.",
+  "moi": {
+   "question": "Hạt nhân ${}_{84}^{210}Po$ phát ra hạt alpha ($\\alpha$) và biến đổi thành hạt nhân Pb. Biết khối lượng của các hạt Po, $\\alpha$ và Pb lần lượt là 209,9746 amu; 4,0015 amu và 205,9582 amu; lấy $1$ amu $=931{,}5$ MeV/$c^2$. Tính năng lượng của phản ứng theo đơn vị MeV (làm tròn kết quả đến chữ số hàng phần mười)."
+  }
+ },
+ {
+  "id": 620411,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đủ hằng số, đơn vị kết quả và làm tròn; tính lại Q ≈ 6,307.10¹⁶ J, m = 855/0,8 ≈ 1069 kg → 1,1.10³ kg."
+ },
+ {
+  "id": 621428,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề thiếu năng lượng mỗi phân hạch (lời giải dùng 203 MeV), N_A, khối lượng mol; luỹ thừa hỏng \"x.1026\"; thêm dữ kiện, đáp số 5,2 giữ nguyên.",
+  "moi": {
+   "question": "Mỗi hạt nhân ${}_{92}^{235}U$ phân hạch toả ra năng lượng 203 MeV. Lấy khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$. Năng lượng toả ra khi phân hạch hết 1 kg ${}_{92}^{235}U$ là $x.10^{26}$ MeV. Tìm giá trị của $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng số hạt nhân trong 1 kg nhân năng lượng một phân hạch.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{m}{M}N_A=\\dfrac{1000}{235}.6{,}02.10^{23}\\approx 2{,}562.10^{24}$</p><p class=\"text-base leading-relaxed my-2\">$E=N.203\\approx 5{,}2.10^{26}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,2</p>"
+  }
+ },
+ {
+  "id": 622533,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước đổi 200 MeV ra J = 3,2.10⁻¹¹ J, đề cho đủ dữ kiện và làm tròn; giữ câu này làm bản gốc cho các câu trùng #633540, #669554."
+ },
+ {
+  "id": 625701,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Khối lượng viết liền đơn vị \"2,0141amu;3,0160amu\", \"1amu= 931,5\" tách đôi, câu hỏi đặt trước dữ kiện \"Lấy…\".",
+  "moi": {
+   "question": "Xét phản ứng tổng hợp hạt nhân ${}_1^2D+{}_1^3T\\rightarrow {}_2^4He+{}_0^1n$. Cho biết khối lượng của các nguyên tử ${}_1^2D$, ${}_1^3T$, ${}_2^4He$ và khối lượng hạt neutron lần lượt là 2,0141 amu; 3,0160 amu; 4,0026 amu; 1,0087 amu. Lấy $1$ amu $=931{,}5$ MeV/$c^2$. Năng lượng toả ra của mỗi phản ứng là bao nhiêu MeV (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 626989,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Câu tách khỏi chùm, đề không có phương trình D + T và khối lượng các hạt (chỉ có trong lời giải); trùng ý với #594374 (giữ #594374: 1 kg He từ bom nhiệt hạch D + T)."
+ },
+ {
+  "id": 627234,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Ý c \"toả 5,6 MeV\" cần bảo toàn động lượng tính động năng hạt nhân giật lùi — ngoài yêu cầu cần đạt; thay bằng ý chu kì bán rã (sau 87,7 năm còn 5,5 kg), giữ 2 đúng 2 sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Sản phẩm của sự phóng xạ ${}^{238}\\text{Pu}$ là hạt nhân có số nucleon bằng 236.",
+     "answer": false
+    },
+    {
+     "text": "Độ phóng xạ ban đầu của khối chất ${}^{238}\\text{Pu}$ là 7.10<sup>15</sup> Bq.",
+     "answer": true
+    },
+    {
+     "text": "Sau 87,7 năm, khối lượng ${}^{238}\\text{Pu}$ còn lại trong nguồn là 5,5 kg.",
+     "answer": true
+    },
+    {
+     "text": "Công suất điện phát ra ban đầu là 4,99 kW.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phóng xạ α phát ra hạt ${}_2^4He$ nên số nucleon giảm 4: hạt nhân con có $238-4=234$ nucleon chứ không phải 236.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_0=\\dfrac{11{,}0.10^{3}}{238}.6{,}02.10^{23}\\approx 2{,}78.10^{25}$; $T=87{,}7.365.86400\\approx 2{,}77.10^{9}$ s; $H_0=\\dfrac{\\ln 2}{T}N_0\\approx 6{,}97.10^{15}\\approx 7.10^{15}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. 87,7 năm đúng bằng một chu kì bán rã nên khối lượng còn lại $m=\\dfrac{m_0}{2}=\\dfrac{11{,}0}{2}=5{,}5$ kg.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P_0=H_0.K_{\\alpha}=6{,}97.10^{15}.5{,}49.1{,}6.10^{-13}\\approx 6{,}1.10^{3}$ W $\\approx 6{,}1$ kW chứ không phải 4,99 kW.</p>",
+   "distractorNotes": {
+    "0": "Phóng xạ α làm số nucleon giảm 4, không phải 2.",
+    "3": "Công suất đúng là $H_0K_\\alpha\\approx 6{,}1$ kW."
+   }
+  }
+ },
+ {
+  "id": 627489,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề thiếu N_A dù lời giải dùng; \"khối lượng nguyên liệu\" không rõ là ²³⁵U; lời giải còn \"\\begin{aligned}\\end{aligned}\" rỗng, thiếu dòng chốt.",
+  "moi": {
+   "question": "Một nhà máy điện hạt nhân dùng nguyên liệu ${}_{92}^{235}U$, có công suất phát điện 600 MW. Cho biết mỗi hạt nhân ${}_{92}^{235}U$ bị phân hạch toả ra năng lượng trung bình là 200 MeV. Hiệu suất nhà máy điện hạt nhân này là 36%. Biết khối lượng mol nguyên tử của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ eV $=1{,}6.10^{-19}$ J. Khối lượng ${}_{92}^{235}U$ cần cung cấp cho nhà máy trong 1 năm (365 ngày) là bao nhiêu tấn (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng $A=Pt$; năng lượng phân hạch cần $Q=\\dfrac{A}{H}$; số phân hạch $N=\\dfrac{Q}{\\Delta E}$.</p><p class=\"text-base leading-relaxed my-2\">$A=600.10^{6}.365.86400=1{,}892.10^{16}$ J, $Q=\\dfrac{1{,}892.10^{16}}{0{,}36}=5{,}256.10^{16}$ J</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{5{,}256.10^{16}}{200.1{,}6.10^{-13}}=1{,}6425.10^{27}$, $m=\\dfrac{N}{N_A}M=\\dfrac{1{,}6425.10^{27}}{6{,}02.10^{23}}.235\\approx 6{,}41.10^{5}$ g $\\approx 0{,}64$ tấn</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,64</p>"
+  }
+ },
+ {
+  "id": 633139,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"1u=931,5 MeV/c2\" viết chữ trơn \"c2\", tách công thức làm đôi.",
+  "moi": {
+   "question": "Cho phản ứng hạt nhân ${}_3^6Li+{}_1^2D\\rightarrow {}_2^4He+{}_2^4He$. Khối lượng của các hạt ${}_3^6Li$, ${}_1^2D$ và ${}_2^4He$ lần lượt là 6,0135 amu, 2,0136 amu và 4,0015 amu. Lấy $1$ amu $=931{,}5$ MeV/$c^2$. Phản ứng hạt nhân này"
+  }
+ },
+ {
+  "id": 633144,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý b cần N_A nhưng đề không cho; khối lượng viết liền đơn vị \"3,01605u\", \"1uc^2\" thiếu khoảng cách.",
+  "moi": {
+   "question": "Cho phản ứng hạt nhân ${}_1^3T+{}_1^2D\\rightarrow {}_2^4He+{}_0^1n$. Khối lượng của các hạt nhân ${}_1^3T$, ${}_1^2D$, ${}_2^4He$ và hạt neutron lần lượt là $m_T=3{,}01605$ u; $m_D=2{,}0141104$ u; $m_{He}=4{,}0026$ u và $m_n=1{,}00867$ u. Lấy $1$ u$c^2=931{,}5$ MeV; $1$ eV $=1{,}6.10^{-19}$ J; $N_A=6{,}02.10^{23}$ mol$^{-1}$. Biết năng suất toả nhiệt của than đá là $q=1{,}25.10^{7}$ J/kg."
+  }
+ },
+ {
+  "id": 633150,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Câu dẫn kể ngày kí hợp đồng 2009 và danh sách tàu HQ-183, HQ-184 thừa; thiếu N_A, khối lượng mol chỉ ngầm qua \"khối lượng nguyên tử bằng số khối\".",
+  "moi": {
+   "question": "Tàu ngầm HQ – 182 Hà Nội có công suất của động cơ là 7500 kW chạy bằng diesel – điện. Giả sử động cơ này dùng năng lượng phân hạch của hạt nhân ${}_{92}^{235}U$ với hiệu suất 30% và trung bình mỗi hạt ${}_{92}^{235}U$ phân hạch toả ra năng lượng 200 MeV. Lấy khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ eV $=1{,}6.10^{-19}$ J. Thời gian tiêu thụ hết 1 kg ${}_{92}^{235}U$ nguyên chất là $x$ ngày. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046157285-hinh-21.jpg\" alt=\"Hình 21\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 633540,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Trùng ý với #622533 (giữ #622533: đổi 200 MeV ra 3,2.10⁻¹¹ J); bản này còn không cho giá trị 200 MeV mà lời giải dùng."
+ },
+ {
+  "id": 633932,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #575038 (giữ #575038: cùng tàu Carl Vinson, 550 MW, 25 năm, đáp số 16 tấn); bản này đề dài 9 dòng, giảng lại công thức E = Δm.c²."
+ },
+ {
+  "id": 634981,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình sai số khối \"⁴He + ⁴He → ¹²C\" (phải là 3 hạt ⁴He, lời giải đã chia 3); thiếu N_A, 1 MeV ra J; sửa phương trình, đáp số 5,3 giữ nguyên.",
+  "moi": {
+   "question": "Giả sử ở một ngôi sao, sau khi chuyển hoá toàn bộ hạt nhân hydrogen thành hạt nhân ${}_2^4He$, thì ngôi sao lúc này chỉ còn ${}_2^4He$ với khối lượng $4{,}6.10^{32}$ kg. Tiếp theo đó, ${}_2^4He$ chuyển hoá thành hạt nhân ${}_6^{12}C$ thông qua quá trình tổng hợp $3{}_2^4He\\rightarrow {}_6^{12}C+7{,}27\\ \\text{MeV}$. Coi toàn bộ năng lượng toả ra từ quá trình tổng hợp này đều được phát ra với công suất trung bình là $P=x.10^{30}$ W. Cho: 1 năm = 365,25 ngày; khối lượng mol của nguyên tử helium là 4 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J; thời gian để chuyển hoá hết ${}_2^4He$ ở ngôi sao này thành ${}_6^{12}C$ vào khoảng 160 triệu năm. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng 3 hạt ${}_2^4He$ và toả 7,27 MeV; công suất trung bình $P=\\dfrac{Q}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$N_{He}=\\dfrac{4{,}6.10^{35}}{4}.6{,}02.10^{23}\\approx 6{,}923.10^{58}$, số phản ứng $N=\\dfrac{N_{He}}{3}\\approx 2{,}308.10^{58}$</p><p class=\"text-base leading-relaxed my-2\">$Q=N.7{,}27.1{,}6.10^{-13}\\approx 2{,}684.10^{46}$ J</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{2{,}684.10^{46}}{160.10^{6}.365{,}25.86400}\\approx 5{,}3.10^{30}$ W</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,3</p>"
+  }
+ },
+ {
+  "id": 637337,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề thiếu N_A dù cả 4 phương án đều cần; \"22,4MeV\" viết liền, kí hiệu ${}_3^6Li$ thiếu {} trước chỉ số.",
+  "moi": {
+   "question": "Tổng hợp hạt nhân helium từ phản ứng ${}_1^2D+{}_3^6Li\\rightarrow {}_2^4He+X$. Mỗi phản ứng giải phóng năng lượng 22,4 MeV. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$. Khi tổng hợp được 0,25 mol khí helium ${}_2^4He$ từ phản ứng này thì giải phóng được năng lượng"
+  }
+ },
+ {
+  "id": 642047,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Kí hiệu \"phóng xạ a\", \"hạt a\" thay cho α; khối lượng viết chữ trơn \"mPo = 209,98287amu\", \"c2\"; ý b ghi 5,412015 MeV với 7 chữ số không cần.",
+  "moi": {
+   "question": "Đồng vị ${}_{84}^{210}Po$ là chất phóng xạ $\\alpha$, sản phẩm phân rã là chì (Pb). Một mẫu ${}_{84}^{210}Po$ nguyên chất có khối lượng 100 g. Chu kì bán rã của ${}_{84}^{210}Po$ là 138 ngày. Cho biết khối lượng nguyên tử của các hạt là $m_{Po}=209{,}98287$ amu; $m_{He}=4{,}00260$ amu; $m_{Pb}=205{,}97446$ amu. Biết hạt ${}_{84}^{210}Po$ đứng yên và $1$ amu $=931{,}5$ MeV/$c^2$.",
+   "statements": [
+    {
+     "text": "Phương trình của phản ứng phân rã phóng xạ là  ${}_{84}^{210}Po\\rightarrow {}_{82}^{206}Pb+{}_2^4He$",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng toả ra của phản ứng phân rã phóng xạ trên xấp xỉ 5,41 MeV.",
+     "answer": true
+    },
+    {
+     "text": "Động năng của hạt $\\alpha$ lớn hơn động năng của hạt chì.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng chì được tạo thành sau khoảng thời gian 30,0 ngày là 84,37g .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phóng xạ $\\alpha$ bảo toàn điện tích và số khối: ${}_{84}^{210}Po\\rightarrow {}_{82}^{206}Pb+{}_2^4He$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta E=(m_{Po}-m_{He}-m_{Pb}).931{,}5=0{,}00581.931{,}5\\approx 5{,}41$ MeV.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Po đứng yên nên hai hạt có động lượng bằng nhau về độ lớn; hạt $\\alpha$ nhẹ hơn nhiều nên có động năng lớn hơn ($\\dfrac{K_{\\alpha}}{K_{Pb}}=\\dfrac{m_{Pb}}{m_{\\alpha}}\\approx 51{,}5$).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Sau 30 ngày phần Po đã phân rã là $1-2^{-30/138}\\approx 13{,}99\\%$, nên $m_{Pb}=100.0{,}1399.\\dfrac{206}{210}\\approx 13{,}7$ g chứ không phải 84,37 g (đó là khối lượng Po còn lại nhân $\\dfrac{206}{210}$).</p>"
+  }
+ },
+ {
+  "id": 651013,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình ²H + ²H → ⁴He sai sản phẩm (3,25 MeV là của ²H + ²H → ³He + n); thiếu N_A; sửa phương trình, đáp án B giữ nguyên.",
+  "moi": {
+   "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$ có năng lượng toả ra là 3,25 MeV. Nếu quá trình nhiệt hạch sử dụng hết 150 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$."
+  }
+ },
+ {
+  "id": 661774,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề thiếu N_A và 1 MeV ra J dù lời giải dùng; \"khối lượng nguyên tử U … là x (kg)\" diễn đạt lệch, khoảng trắng kép.",
+  "moi": {
+   "question": "Công suất phát điện của một nhà máy điện hạt nhân là 4696 MW ở hiệu suất 40%. Coi rằng mỗi hạt nhân ${}_{92}^{235}U$ phân hạch toả ra năng lượng là 205 MeV. Khối lượng mol nguyên tử của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Trong 1 giờ, khối lượng ${}_{92}^{235}U$ trong lò phản ứng đã phân hạch là $x$ kg. Tìm giá trị của $x$ (làm tròn kết quả đến chữ số hàng phần mười)."
+  }
+ },
+ {
+  "id": 662646,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Phải dùng bảo toàn động lượng (p_Li = p_α) để tìm động năng Li rồi suy năng lượng phản ứng — ngoài yêu cầu cần đạt Vật lí 12; kí hiệu \"73Li\" hỏng."
+ },
+ {
+  "id": 662657,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số liệu sai vật lí: ²D + ²D → ³He + n chỉ toả ≈ 3,27 MeV (17,6 MeV là của D + T), đề còn thừa \"+ 10n\"; theo đề Q ≈ 2,54.10¹⁰ J → 0,94 tấn, nếu dùng 3,27 MeV thì ≈ 0,17 tấn — cần thầy chọn số liệu."
+ },
+ {
+  "id": 665123,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đáp số tính ra 12,04.10²³ MeV nhưng phương án ghi 12,4.10²³ (\"gần nhất\"); A \"19,3 1010\" hỏng luỹ thừa, B là hằng số N_A; thay nhiễu bằng lỗi quên nhân 200, ghi J thành MeV, quên chia M.",
+  "moi": {
+   "question": "Cho rằng một hạt nhân uranium ${}_{92}^{235}U$ khi phân hạch thì toả ra năng lượng là 200 MeV. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Năng lượng toả ra khi 2,35 g ${}_{92}^{235}U$ phân hạch hết là",
+   "options": [
+    "6,02.10<sup>21</sup> MeV.",
+    "1,93.10<sup>11</sup> MeV.",
+    "12,0.10<sup>23</sup> MeV.",
+    "2,83.10<sup>26</sup> MeV."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng số hạt nhân phân hạch nhân năng lượng mỗi phân hạch: $Q=\\dfrac{m}{M}N_A.\\Delta E$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{2{,}35}{235}.6{,}02.10^{23}=6{,}02.10^{21}$</p><p class=\"text-base leading-relaxed my-2\">$Q=6{,}02.10^{21}.200\\approx 12{,}0.10^{23}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $6{,}02.10^{21}$ là số hạt nhân, quên nhân 200 MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $1{,}93.10^{11}$ là giá trị đã đổi ra jun nhưng ghi đơn vị MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $2{,}83.10^{26}$ MeV là lấy $2{,}35.N_A$, quên chia khối lượng mol 235 g/mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đây là số hạt nhân, chưa nhân năng lượng mỗi phân hạch.",
+    "B": "Đã đổi ra jun nhưng vẫn ghi đơn vị MeV.",
+    "D": "Quên chia khối lượng mol 235 g/mol."
+   }
+  }
+ },
+ {
+  "id": 668681,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ nêu định nghĩa theo độ hụt khối, không giải thích vì sao ba phản ứng còn lại toả năng lượng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ tự phát, phân hạch và nhiệt hạch đều là phản ứng toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: tổng hợp hai hạt nhân nhẹ ${}_1^2D$ là phản ứng nhiệt hạch, toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: ${}_{92}^{235}U$ tự phóng xạ $\\alpha$ là quá trình tự phát, toả năng lượng. Sai vì D: đây là phản ứng phân hạch, toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Phản ứng còn lại ${}_{13}^{27}Al+\\alpha\\rightarrow {}_{15}^{30}P+n$ là phản ứng kích thích có tổng khối lượng sau lớn hơn trước, nên thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 668697,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Kí hiệu \"23592 U\" hỏng, \"chũ\" sai chính tả, thiếu N_A; lời giải lặp hai lần (một bản chữ trơn), dùng $N_A$ hai giá trị khác nhau.",
+  "moi": {
+   "question": "Xét phản ứng tổng hợp hạt nhân ${}_1^2D+X\\rightarrow {}_2^3He+{}_0^1n+3{,}26\\ \\text{MeV}$. Biết rằng mỗi hạt nhân ${}_{92}^{235}U$ phân hạch toả ra trung bình 200,0 MeV; lấy khối lượng các hạt nhân bằng số khối của chúng ở đơn vị amu, $N_A=6{,}02.10^{23}$ mol$^{-1}$. Năng lượng toả ra khi tổng hợp hoàn toàn 1,00 g deuterium theo phản ứng trên tương đương với năng lượng toả ra khi bao nhiêu gam ${}_{92}^{235}U$ phân hạch hoàn toàn (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn số khối và điện tích: $2+A_X=3+1$, $1+Z_X=2$ nên $X$ là ${}_1^2D$; mỗi phản ứng dùng 2 hạt D.</p><p class=\"text-base leading-relaxed my-2\">$N_D=\\dfrac{1}{2}.6{,}02.10^{23}=3{,}01.10^{23}$, số phản ứng $\\dfrac{N_D}{2}=1{,}505.10^{23}$, $Q=1{,}505.10^{23}.3{,}26\\approx 4{,}906.10^{23}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch tương đương $N_U=\\dfrac{4{,}906.10^{23}}{200}\\approx 2{,}453.10^{21}$, $m_U=\\dfrac{N_U}{N_A}.235\\approx 0{,}96$ g</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,96</p>"
+  }
+ },
+ {
+  "id": 669048,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"Làm tròn đến 1 chữ số sau dấu phẩy thập phân\" thay cho \"hàng phần mười\"; thiếu N_A, khối lượng mol, 1 MeV ra J; lời giải lặp hai bản (một bản chữ trơn).",
+  "moi": {
+   "question": "Một nhà máy điện hạt nhân dùng năng lượng phân hạch của hạt nhân ${}_{92}^{235}U$ với hiệu suất 30%. Trung bình mỗi hạt ${}_{92}^{235}U$ phân hạch toả ra năng lượng 200 MeV. Trong một tháng (30 ngày) hoạt động, nhà máy tiêu thụ một khối lượng ${}_{92}^{235}U$ nguyên chất là 213 kg. Lấy khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Công suất phát điện của nhà máy là $x.10^{9}$ W. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng có ích bằng hiệu suất nhân năng lượng phân hạch: $P=\\dfrac{HQ}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{213.10^{3}}{235}.6{,}02.10^{23}\\approx 5{,}456.10^{26}$, $Q=N.200.1{,}6.10^{-13}\\approx 1{,}746.10^{16}$ J</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{0{,}3.1{,}746.10^{16}}{30.86400}\\approx 2{,}02.10^{9}$ W</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,0</p>"
+  }
+ },
+ {
+  "id": 669554,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Trùng ý với #622533 (giữ #622533: đổi 200 MeV ra J); bản này không cho giá trị 200 MeV mà lời giải dùng."
+ },
+ {
+  "id": 669978,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dùng dấu \">\" trong công thức, chuỗi ⇒ dồn một dòng, không nêu vì sao loại dấu bằng ở B, D.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân hạch là phản ứng toả năng lượng: $E=(m_t-m_s)c^2\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Do đó $m_t\\gt m_s$; không thể có dấu bằng (B, D) vì khi đó phản ứng không toả năng lượng, còn $m_t\\lt m_s$ (A) là phản ứng thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ }
+]

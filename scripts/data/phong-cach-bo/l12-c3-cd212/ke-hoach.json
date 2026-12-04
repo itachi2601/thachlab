@@ -56,34 +56,6 @@
    }
   },
   {
-   "id": 8318,
-   "tieu_chi": [
-    "B2",
-    "B12"
-   ],
-   "ly_do": "Dùng \"tốc độ trung bình\" trong khi lập luận theo căn quân phương; lời giải gộp một đoạn, thiếu dòng chốt \"Đáp số\".",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Động năng trung bình phân tử và nhiệt độ",
-    "answer": "3800",
-    "question": "<p class=\"text-base leading-relaxed my-2\">Một chất khí có tốc độ trung bình của các phân tử là $1760$ m/s ở nhiệt độ $0^\\circ C$. Tốc độ trung bình của các phân tử khí này ở nhiệt độ $1000^\\circ C$ là bao nhiêu m/s (làm tròn số nguyên)?</p>",
-    "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $\\left\\langle v \\right\\rangle = \\sqrt{\\dfrac{3RT}{\\mu}}$ nên $\\left\\langle v_1 \\right\\rangle = \\sqrt{\\dfrac{3RT_1}{\\mu}}$ và $\\left\\langle v_2 \\right\\rangle = \\sqrt{\\dfrac{3RT_2}{\\mu}}$, với $T_1 = 273$ K, $T_2 = 1273$ K. Suy ra $\\dfrac{\\left\\langle v_2 \\right\\rangle}{\\left\\langle v_1 \\right\\rangle} = \\sqrt{\\dfrac{T_2}{T_1}} \\Rightarrow \\left\\langle v_2 \\right\\rangle = \\left\\langle v_1 \\right\\rangle \\sqrt{\\dfrac{T_2}{T_1}} = 1760.\\sqrt{\\dfrac{1273}{273}} \\approx 3800$ m/s.</p>",
-    "difficultySource": null
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Động năng trung bình phân tử và nhiệt độ",
-    "answer": "3800",
-    "question": "<p class=\"text-base leading-relaxed my-2\">Một chất khí có tốc độ căn quân phương của các phân tử là $1760$ m/s ở nhiệt độ $0^\\circ\\text{C}$. Tốc độ căn quân phương của các phân tử khí này ở nhiệt độ $1000^\\circ\\text{C}$ là bao nhiêu m/s (làm tròn đến chữ số hàng đơn vị)?</p>",
-    "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương $v=\\sqrt{\\dfrac{3RT}{M}}$ tỉ lệ với $\\sqrt{T}$ khi cùng một chất khí, nên $\\dfrac{v_2}{v_1}=\\sqrt{\\dfrac{T_2}{T_1}}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=0+273=273$ K; $T_2=1000+273=1273$ K.</p><p class=\"text-base leading-relaxed my-2\">$v_2=v_1\\sqrt{\\dfrac{T_2}{T_1}}=1760\\cdot\\sqrt{\\dfrac{1273}{273}}\\approx3800$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3800 m/s.</p>",
-    "difficultySource": null
-   }
-  },
-  {
    "id": 8319,
    "tieu_chi": [
     "B10",
@@ -1941,36 +1913,6 @@
     "question": "Khối lượng mol của khí nitrogen (N$_2$) là $28$ g/mol. Coi khí N$_2$ là khí lí tưởng và lấy $R=8{,}31$ J/(mol·K). Tốc độ căn quân phương của phân tử khí N$_2$ tại $200$ K bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng đơn vị)?",
     "difficulty": "trung-binh",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương của khí lí tưởng: $v_{\\text{rms}} = \\sqrt{\\dfrac{3RT}{M}}$.</p><p class=\"text-base leading-relaxed my-2\">$M = 28 \\cdot 10^{-3}\\ \\text{kg/mol}$, $T = 200\\ \\text{K}$, $R = 8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{\\text{rms}} = \\sqrt{\\dfrac{3 \\cdot 8{,}31 \\cdot 200}{28 \\cdot 10^{-3}}} \\approx 421{,}99\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $422\\ \\text{m/s}$.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 1478951,
-   "tieu_chi": [
-    "B3",
-    "B10",
-    "B11",
-    "B12"
-   ],
-   "ly_do": "\"Động lượng trung bình\" của chuyển động hỗn loạn bằng 0 theo nghĩa vectơ — đề thực chất hỏi m·v_rms, và không cho R, N_A; lời giải chỉ có một dòng. Đáp số 2 giữ nguyên (m = 4,65·10^-26 kg, v ≈ 517 m/s, p ≈ 2,4·10^-23).",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Động năng trung bình phân tử và nhiệt độ",
-    "answer": "2",
-    "question": "Ở nhiệt độ phòng 27°C, các phân tử khí chuyển động hỗn loạn không ngừng. Biết khối lượng mol của Nitrogen ($N_2$) là 28 g/mol. Động lượng trung bình của một phân tử khí Nitrogen là a.$10^{-23}$ kg.m/s. Xác định giá trị a (làm tròn kết quả đến chữ số hàng đơn vị).",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 2</p><p class=\"text-base leading-relaxed my-2\">Tính gần đúng:  $p=mv\\approx \\frac{M}{N_A}\\sqrt{\\frac{3RT}{M}}=\\frac{28.10^{−3}}{6,02.10^{23}}\\sqrt{\\frac{3.8,31.\\left(27+273\\right)}{28.10^{−3}}}\\approx 2.10^{−23}kg.m/s$</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Động năng trung bình phân tử và nhiệt độ",
-    "answer": "2",
-    "question": "Ở nhiệt độ phòng $27\\ ^\\circ\\text{C}$, các phân tử khí chuyển động hỗn loạn không ngừng. Khối lượng mol của nitrogen (N$_2$) là $28$ g/mol. Lấy $R=8{,}31$ J/(mol·K); $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$. Một phân tử N$_2$ chuyển động với tốc độ căn quân phương có độ lớn động lượng là $a\\cdot10^{-23}$ kg·m/s. Giá trị của $a$ là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng một phân tử: $m=\\dfrac{M}{N_A}=\\dfrac{28\\cdot10^{-3}}{6{,}02\\cdot10^{23}}\\approx4{,}65\\cdot10^{-26}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương: $v=\\sqrt{\\dfrac{3RT}{M}}=\\sqrt{\\dfrac{3\\cdot8{,}31\\cdot300}{28\\cdot10^{-3}}}\\approx517\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Độ lớn động lượng: $p=mv\\approx4{,}65\\cdot10^{-26}\\cdot517\\approx2{,}4\\cdot10^{-23}\\ \\text{kg·m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $a=2$.</p>",
     "difficultySource": "ai"
    }
   },
