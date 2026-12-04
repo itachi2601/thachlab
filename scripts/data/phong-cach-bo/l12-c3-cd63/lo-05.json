@@ -1,0 +1,686 @@
+[
+ {
+  "id": 1480215,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "1,061 L.",
+    "1,865 L.",
+    "2,062 L.",
+    "2,561 L."
+   ],
+   "question": "Một vận động viên leo núi cần hít vào 2 g không khí ở điều kiện chuẩn (25 °C, 10<sup>5</sup> Pa) trong mỗi nhịp thở. Ở trên núi cao không khí có áp suất và nhiệt độ tương ứng là 79,8 kPa và 13 °C. Biết khối lượng riêng của không khí ở điều kiện chuẩn là 1,29 kg/m<sup>3</sup> và coi khối lượng không khí hít vào trong mỗi nhịp thở là bằng nhau.<br>Tính thể tích không khí người đó phải hít vào trong mỗi nhịp thở khi ở trên núi cao là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng khí mỗi nhịp thở không đổi nên dùng phương trình trạng thái: $\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$, với $V_1 = \\dfrac{2\\cdot10^{-3}}{1,29}$ m³ $\\approx 1,550$ L.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2 = V_1\\cdot\\dfrac{p_1T_2}{p_2T_1} = 1,550\\cdot\\dfrac{10^{5}\\cdot 286}{79,8\\cdot10^{3}\\cdot 298} \\approx 1,865$ L.</p><p class=\"text-base leading-relaxed my-2\">A (1,061 L) không đúng vì áp suất giảm khoảng 20% còn nhiệt độ chỉ giảm khoảng 4%, nên thể tích phải lớn hơn 1,55 L.</p><p class=\"text-base leading-relaxed my-2\">D (2,561 L) không đúng vì $V_2 = 2,561$ L cần $\\dfrac{p_1T_2}{p_2T_1} \\approx 1,65$, trong khi tỉ số thật chỉ $\\approx 1,20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481733,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Trong hai bình thông nhau có mặt cắt ngang S = 50 cm<sup>2</sup>, chứa nước. Trong một bình, có một piston không trọng lượng, được gắn với một lò xo cố định có độ cứng k = 100 N/m. Không gian dưới piston được chứa đầy không khí (coi là khí lí tưởng). Khi nhiệt độ không khí trong bình là $t_0$ = 27 °C thì khoảng cách giữa piston đến mặt nước là ℓ = 40 cm, lò xo không bị biến dạng và mức nước trong cả hai bình là bằng nhau. Biết áp suất khí quyển là $p_0$ = $10^{5}$ Pa, khối lượng riêng của nước là ρ = 1000 kg/m<sup>3</sup>, gia tốc trọng trường là g = 10 $m/s^2$. Bỏ qua áp suất hơi nước và ma sát khi di chuyển piston. Cho hằng số khí R = 8,31 (J/mol.K)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224541638-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:155.1px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất khí ban đầu trong piston lớn hơn áp suất khí quyển.",
+     "answer": false
+    },
+    {
+     "text": "Trong piston chứa 0,08 mol khí.",
+     "answer": true
+    },
+    {
+     "text": "Khi tăng nhiệt độ của lượng khí trong piston thì mật độ phân tử khí giảm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tăng nhiệt độ của không khí trong bình đến T = 459 K thì mực chất lỏng ở hai bình chênh lệch nhau 20 cm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Ban đầu mực nước hai bình bằng nhau nên áp suất khí dưới piston bằng áp suất ở mặt thoáng bình hở: $p_1=p_0$ (lò xo không biến dạng, piston không trọng lượng cũng cho kết quả này). Áp suất khí bằng, không lớn hơn áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phương trình Clapeyron: $n=\\dfrac{p_1V_1}{RT_1}=\\dfrac{10^{5}\\cdot 50\\cdot 10^{-4}\\cdot 0,40}{8,31\\cdot 300}\\approx 0,080$ mol.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khi nung nóng, khí giãn nở (đẩy piston lên, đẩy mực nước bên dưới xuống) nên thể tích tăng mà số phân tử không đổi; mật độ phân tử $\\dfrac{N}{V}$ giảm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Mực nước dưới piston hạ $x$, mực bên hở dâng $x$ (cùng tiết diện) nên chênh lệch $h=2x$; áp suất khí $p_2=p_0+\\rho gh$.</p><p class=\"text-base leading-relaxed my-2\">Với $h=0,20$ m: $x=0,10$ m và $p_2=10^{5}+1000\\cdot 10\\cdot 0,20=1,02\\cdot 10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Piston cân bằng: $p_2S=p_0S+k\\Delta\\ell$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\ell=\\dfrac{(p_2-p_0)S}{k}=\\dfrac{2000\\cdot 50\\cdot 10^{-4}}{100}=0,10$ m (piston dâng 10 cm).</p><p class=\"text-base leading-relaxed my-2\">Chiều cao cột khí lúc sau: $\\ell_2=\\ell+x+\\Delta\\ell=0,40+0,10+0,10=0,60$ m.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2=T_1\\cdot\\dfrac{p_2\\ell_2}{p_1\\ell}=300\\cdot\\dfrac{1,02\\cdot 10^{5}\\cdot 0,60}{10^{5}\\cdot 0,40}=459$ K, đúng bằng nhiệt độ đề cho.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481973,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "bằng áp suất khí ở bình 2 .",
+    "gấp bốn lần áp suất khí ở bình 2 .",
+    "gấp hai lần áp suất khí ở bình 2 .",
+    "bằng một nửa áp suất khí ở bình 2 ."
+   ],
+   "question": "Hai bình kín có thể tích bằng nhau đều chứa khí lí tưởng ở cùng một nhiệt độ. Khối lượng khí trong hai bình bằng nhau nhưng khối lượng một phân tử khí của bình 2 lớn gấp hai lần khối lượng một phân tử khí ở bình 1 . Áp suất khí ở bình 1",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với khí lí tưởng $p=\\dfrac{N}{V}kT$: áp suất phụ thuộc số phân tử trong một đơn vị thể tích và nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Hai bình cùng khối lượng khí $m$, phân tử bình 2 nặng gấp 2: $N=\\dfrac{m}{m_0}$ nên $N_2=\\dfrac{N_1}2$.</p><p class=\"text-base leading-relaxed my-2\">Cùng $V$ và cùng $T$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$p_2=\\dfrac{p_1}{2}$, tức $p_1=2p_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"bằng nhau\": nhầm rằng $p$ chỉ phụ thuộc $T$; thực ra $p$ còn tỉ lệ với số phân tử mà số này khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"gấp bốn lần\": tính theo tỉ số bình phương của hai lần khối lượng phân tử, trong khi $N$ tỉ lệ nghịch bậc nhất với $m_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì \"bằng một nửa\": đảo ngược tỉ lệ; bình 2 có ít phân tử hơn nên áp suất bình 2 mới là nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496160,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "khối lượng.",
+    "thể tích.",
+    "áp suất.",
+    "nhiệt độ."
+   ],
+   "question": "Đại lượng nào sau đây không phải thông số trạng thái của một lượng khí xác định?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba thông số của trạng thái của một lượng khí xác định: thể tích, áp suất và nhiệt độ</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496790,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "$\\frac{VT}{p}$ .",
+    "$\\frac{p^2 V}{ T}$ .",
+    "$\\frac{pV}{T}$ .",
+    "pVT ."
+   ],
+   "question": "Một khối khí lí tưởng xác định có các thông số trạng thái áp suất p , thể tích V và nhiệt độ T . Khi khối khí thực hiện quá trình biến đổi trạng thái hệ thức nào sau đây không đổi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: phương trình trạng thái khí lí tưởng tổng quát pV/T = hằng số (với khối lượng khí xác định).</p><p class=\"text-base leading-relaxed my-2\">Thay số: đối chiếu 4 biểu thức, chỉ có pV/T là đại lượng không đổi trong mọi quá trình biến đổi trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: hệ thức không đổi là pV/T. Đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550653,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "Áp suất, thể tích và khối lượng khí",
+    "Áp suất, thể tích và nhiệt độ tuyệt đối",
+    "Thể tích, khối lượng và nhiệt độ tuyệt đối",
+    "Áp suất, khối lượng và khối lượng mol"
+   ],
+   "question": "Trạng thái của một lượng khí xác định được mô tả bằng ba thông số trạng thái nào?",
+   "difficulty": "de",
+   "explanation": "Bài nêu: một lượng khí xác định được mô tả bằng ba thông số trạng thái là áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Khối lượng khí chỉ cho biết lượng khí đang xét và giữ nguyên, nên không phải thông số trạng thái.",
+    "C": "Bỏ mất áp suất và đưa khối lượng vào, trong khi khối lượng không đổi với một lượng khí xác định.",
+    "D": "Khối lượng và khối lượng mol dùng để tính số mol, không mô tả trạng thái của khối khí."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550654,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "thể tích của khí được giữ không đổi",
+    "áp suất của khí được giữ không đổi",
+    "nhiệt độ của khí được giữ không đổi",
+    "tích áp suất và thể tích không đổi"
+   ],
+   "question": "Quá trình đẳng tích là quá trình biến đổi trạng thái của một lượng khí trong đó",
+   "difficulty": "de",
+   "explanation": "Theo bài, quá trình đẳng tích là quá trình biến đổi trạng thái khi thể tích không đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Giữ áp suất không đổi là quá trình đẳng áp, nhầm tên quá trình.",
+    "C": "Giữ nhiệt độ không đổi là quá trình đẳng nhiệt, nhầm tên quá trình.",
+    "D": "Tích $pV$ không đổi là đặc điểm của quá trình đẳng nhiệt theo định luật Boyle."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550655,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối",
+    "tỉ lệ thuận với nhiệt độ Celsius",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối",
+    "không phụ thuộc vào nhiệt độ"
+   ],
+   "question": "Trong quá trình đẳng tích của một lượng khí xác định, áp suất của khí",
+   "difficulty": "de",
+   "explanation": "Bài phát biểu: trong quá trình đẳng tích của một lượng khí nhất định, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối, $p/T$ = hằng số.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Đảo quan hệ: bình kín nóng lên thì áp suất tăng, không giảm.",
+    "B": "Thang Celsius có gốc 0 không thật nên áp suất không thể tỉ lệ thuận với $t$.",
+    "D": "Nhầm thể tích không đổi với áp suất không đổi; nhiệt độ tăng thì áp suất tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550656,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "thể tích khí ở hai trạng thái bằng nhau",
+    "nhiệt độ khí ở hai trạng thái bằng nhau",
+    "áp suất khí ở hai trạng thái bằng nhau",
+    "lượng khí ở hai trạng thái không thay đổi"
+   ],
+   "question": "Phương trình $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ chỉ áp dụng được cho hai trạng thái khi",
+   "difficulty": "de",
+   "explanation": "Phương trình trạng thái chỉ dùng cho một lượng khí xác định; bơm thêm hay xì bớt khí thì hằng số $pV/T$ thay đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Thể tích bằng nhau chỉ là trường hợp đẳng tích, còn phương trình dùng được cả khi ba thông số cùng đổi.",
+    "B": "Nhiệt độ bằng nhau chỉ là trường hợp đẳng nhiệt, không phải điều kiện chung của phương trình.",
+    "C": "Áp suất bằng nhau chỉ là trường hợp đẳng áp, không phải điều kiện chung của phương trình."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550657,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "đường thẳng có phần kéo dài qua gốc toạ độ",
+    "đường thẳng song song với trục nhiệt độ T",
+    "đường hypebol nằm ở góc phần tư thứ nhất",
+    "đường thẳng song song với trục áp suất p"
+   ],
+   "question": "Trên đồ thị $p$ – $T$ ($T$ là nhiệt độ tuyệt đối), đường đẳng tích của một lượng khí xác định là",
+   "difficulty": "de",
+   "explanation": "Vì $p$ tỉ lệ thuận với $T$ khi $V$ không đổi, đường đẳng tích là đường thẳng kéo dài qua gốc toạ độ (Hình 3 của bài).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Đường song song trục $T$ nghĩa là áp suất không đổi, trái với $p$ tăng theo $T$.",
+    "C": "Hypebol là dạng đường đẳng nhiệt trên đồ thị $p$ – $V$, không phải đường trên đồ thị $p$ – $T$.",
+    "D": "Đường song song trục $p$ ứng với nhiệt độ không đổi, đó là đẳng nhiệt chứ không phải đẳng tích."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550658,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "thể tích lớn hơn",
+    "thể tích nhỏ hơn",
+    "lượng khí nhiều hơn",
+    "nhiệt độ cao hơn"
+   ],
+   "question": "Trên đồ thị $p$ – $T$ có hai đường đẳng tích của cùng một lượng khí. Đường nằm trên (dốc hơn) ứng với",
+   "difficulty": "trung-binh",
+   "explanation": "Ở cùng một $T$, đường nằm trên cho $p$ lớn hơn; cùng lượng khí mà $p$ lớn hơn thì $V$ phải nhỏ hơn vì $pV/T$ không đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Đoán theo cảm giác \"dốc là to\"; cùng $T$ mà $p$ lớn hơn thì $V$ phải nhỏ hơn.",
+    "C": "Đề đã cho hai đường của cùng một lượng khí nên chúng không thể khác nhau về lượng khí.",
+    "D": "Nhiệt độ là trục hoành, mỗi đường đều đi qua mọi giá trị $T$ nên không gắn với nhiệt độ riêng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550659,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "thể tích bình chứa khí",
+    "cách biến đổi trạng thái",
+    "lượng khí (số mol) đang xét",
+    "nhiệt độ ban đầu của khí"
+   ],
+   "question": "Với một lượng khí lí tưởng xác định, hằng số $\\dfrac{pV}{T}$ phụ thuộc vào",
+   "difficulty": "de",
+   "explanation": "Bài nêu hằng số $pV/T$ chỉ phụ thuộc lượng khí đang xét, bằng $nR$, không phụ thuộc cách biến đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhầm với hằng số $p/T$ của quá trình đẳng tích; $pV/T = nR$ không phụ thuộc thể tích bình.",
+    "B": "Hằng số không phụ thuộc cách biến đổi, nên mọi quá trình của cùng lượng khí cho cùng một giá trị.",
+    "D": "Nhiệt độ là thông số trạng thái thay đổi được, còn hằng số giữ nguyên qua mọi trạng thái."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550660,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "chỉ lượng khí đang xét",
+    "chỉ thể tích bình chứa",
+    "chỉ nhiệt độ ban đầu",
+    "lượng khí và thể tích bình"
+   ],
+   "question": "Trong quá trình đẳng tích, hằng số $\\dfrac{p}{T}$ của khối khí phụ thuộc vào",
+   "difficulty": "trung-binh",
+   "explanation": "Bài nêu hằng số $p/T = nR/V$ phụ thuộc lượng khí và thể tích bình chứa, khác $pV/T$ chỉ phụ thuộc lượng khí.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhầm với hằng số $pV/T$; vì $p/T = nR/V$ nên hằng số này còn phụ thuộc thể tích bình.",
+    "B": "Bỏ sót lượng khí: hai bình cùng thể tích mà bình nạp nhiều khí hơn có $p/T$ lớn hơn.",
+    "C": "Nhiệt độ thay đổi suốt quá trình mà $p/T$ vẫn giữ nguyên, nên hằng số không phụ thuộc nhiệt độ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550661,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$",
+    "$\\dfrac{p_1T_1}{V_1}=\\dfrac{p_2T_2}{V_2}$",
+    "$p_1V_1T_1=p_2V_2T_2$",
+    "$\\dfrac{V_1T_1}{p_1}=\\dfrac{V_2T_2}{p_2}$"
+   ],
+   "question": "Phương trình trạng thái của một lượng khí lí tưởng xác định là",
+   "difficulty": "de",
+   "explanation": "Bài viết phương trình trạng thái: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ = hằng số.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Đảo vị trí $V$ và $T$; thể tích phải ở tử cùng áp suất, nhiệt độ phải ở mẫu.",
+    "C": "Nhân với $T$ thay vì chia; khi nhiệt độ tăng thì tích $pV$ phải tăng theo.",
+    "D": "Đưa áp suất xuống mẫu, trái với việc $p$ và $V$ cùng ở tử số của hằng số $pV/T$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550667,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Thả một quả bóng bàn bị bẹp (nhưng chưa nứt) vào cốc nước nóng khoảng 80 °C, vỏ bóng từ từ phồng trở lại. Xét khối khí bên trong bóng:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nước nóng truyền nhiệt làm nhiệt độ khí trong bóng tăng.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất khí trong bóng tăng, đẩy vỏ bóng về dạng cũ.",
+     "answer": true
+    },
+    {
+     "text": "Bóng phồng lên vì lượng khí bên trong bóng tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Trong quá trình này chỉ nhiệt độ thay đổi, thể tích và áp suất khí giữ nguyên.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bóng chưa nứt nên lượng khí không đổi; nhiệt độ tăng làm áp suất tăng, đẩy vỏ phồng ra: cả ba thông số đều đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Nước nóng truyền nhiệt cho khối khí bên trong bóng, nên không thể cho rằng nhiệt độ khí không tăng.",
+    "1": "Chỉ có áp suất khí tăng mới đẩy được vỏ bóng phồng ra, nên không thể phủ nhận ý này.",
+    "2": "Bóng chưa nứt nên khí không lọt vào được; lượng khí giữ nguyên, chỉ trạng thái của khí thay đổi.",
+    "3": "Vỏ bóng phồng ra tức thể tích tăng, áp suất cũng tăng, nên cả ba thông số đều đổi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550668,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Một bình khí nén có thể tích không đổi. Bạn An xả bớt khí cho vơi bình, đóng van lại rồi đem bình phơi nắng.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Dùng được $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ cho trạng thái trước khi xả khí và trạng thái sau khi phơi nắng.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi xả, hằng số $\\dfrac{pV}{T}$ của khí trong bình nhỏ đi.",
+     "answer": true
+    },
+    {
+     "text": "Trong lúc phơi nắng (không xả thêm), khí trong bình biến đổi đẳng tích.",
+     "answer": true
+    },
+    {
+     "text": "Vì bình vẫn kín nên lượng khí trước và sau khi xả là như nhau.",
+     "answer": false
+    }
+   ],
+   "explanation": "Xả khí làm lượng khí đổi nên hằng số $pV/T = nR$ nhỏ đi, không nối được hai trạng thái trước và sau xả; khi phơi nắng, lượng khí và thể tích không đổi nên là đẳng tích.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Trước và sau khi xả là hai lượng khí khác nhau, hằng số $pV/T$ khác nhau nên không nối được bằng một phương trình.",
+    "1": "Hằng số $pV/T = nR$, số mol giảm khi xả nên hằng số chắc chắn nhỏ đi.",
+    "2": "Sau khi đóng van, lượng khí và thể tích bình đều không đổi, đúng định nghĩa quá trình đẳng tích.",
+    "3": "Bình chỉ kín sau khi đóng van; việc xả trước đó đã làm lượng khí giảm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550669,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Từ phương trình trạng thái $\\dfrac{pV}{T}$ = hằng số của một lượng khí xác định, giữ một thông số không đổi sẽ thu được hệ thức riêng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Giữ $T$ không đổi: $p_1V_1=p_2V_2$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ $p$ không đổi: $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ $V$ không đổi: $p_1T_1=p_2T_2$.",
+     "answer": false
+    },
+    {
+     "text": "Giữ $T$ không đổi: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Thông số được giữ không đổi triệt tiêu ở hai vế: giữ $T$ còn $pV$ = hằng số; giữ $p$ còn $V/T$ = hằng số; giữ $V$ còn $p/T$ = hằng số.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Giữ $T$ không đổi thì $T$ triệt tiêu ở hai vế, còn đúng $p_1V_1 = p_2V_2$ của định luật Boyle.",
+    "1": "Giữ $p$ không đổi thì $p$ triệt tiêu ở hai vế, còn đúng $V_1/T_1 = V_2/T_2$.",
+    "2": "Giữ $V$ không đổi thì còn thương $p/T$ là hằng số, không phải tích $pT$.",
+    "3": "Hệ thức $p/T$ không đổi ứng với trường hợp giữ $V$; giữ $T$ thì còn $pV$ không đổi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552192,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Thả một quả bóng bàn bị bẹp (nhưng chưa nứt) vào cốc nước nóng khoảng 80 °C, vỏ bóng từ từ phồng trở lại. Xét khối khí bên trong bóng:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Áp suất khí trong bóng tăng, đẩy vỏ bóng về dạng cũ.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình này chỉ nhiệt độ thay đổi, thể tích và áp suất khí giữ nguyên.",
+     "answer": false
+    },
+    {
+     "text": "Bóng phồng lên vì lượng khí bên trong bóng tăng lên.",
+     "answer": false
+    },
+    {
+     "text": "Nước nóng truyền nhiệt làm nhiệt độ khí trong bóng tăng.",
+     "answer": true
+    }
+   ],
+   "explanation": "Bóng chưa nứt nên lượng khí không đổi; nhiệt độ tăng làm áp suất tăng, đẩy vỏ phồng ra: cả ba thông số đều đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Chỉ có áp suất khí tăng mới đẩy được vỏ bóng phồng ra, nên không thể phủ nhận ý này.",
+    "1": "Vỏ bóng phồng ra tức thể tích tăng, áp suất cũng tăng, nên cả ba thông số đều đổi.",
+    "2": "Bóng chưa nứt nên khí không lọt vào được; lượng khí giữ nguyên, chỉ trạng thái của khí thay đổi.",
+    "3": "Nước nóng truyền nhiệt cho khối khí bên trong bóng, nên không thể cho rằng nhiệt độ khí không tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552193,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Một bình khí nén có thể tích không đổi. Bạn An xả bớt khí cho vơi bình, đóng van lại rồi đem bình phơi nắng.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vì bình vẫn kín nên lượng khí trước và sau khi xả là như nhau.",
+     "answer": false
+    },
+    {
+     "text": "Trong lúc phơi nắng (không xả thêm), khí trong bình biến đổi đẳng tích.",
+     "answer": true
+    },
+    {
+     "text": "Dùng được $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ cho trạng thái trước khi xả khí và trạng thái sau khi phơi nắng.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi xả, hằng số $\\dfrac{pV}{T}$ của khí trong bình nhỏ đi.",
+     "answer": true
+    }
+   ],
+   "explanation": "Xả khí làm lượng khí đổi nên hằng số $pV/T = nR$ nhỏ đi, không nối được hai trạng thái trước và sau xả; khi phơi nắng, lượng khí và thể tích không đổi nên là đẳng tích.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Bình chỉ kín sau khi đóng van; việc xả trước đó đã làm lượng khí giảm.",
+    "1": "Sau khi đóng van, lượng khí và thể tích bình đều không đổi, đúng định nghĩa quá trình đẳng tích.",
+    "2": "Trước và sau khi xả là hai lượng khí khác nhau, hằng số $pV/T$ khác nhau nên không nối được bằng một phương trình.",
+    "3": "Hằng số $pV/T = nR$, số mol giảm khi xả nên hằng số chắc chắn nhỏ đi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552194,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Từ phương trình trạng thái $\\dfrac{pV}{T}$ = hằng số của một lượng khí xác định, giữ một thông số không đổi sẽ thu được hệ thức riêng.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Giữ $T$ không đổi: $p_1V_1=p_2V_2$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ $p$ không đổi: $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.",
+     "answer": true
+    },
+    {
+     "text": "Giữ $T$ không đổi: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.",
+     "answer": false
+    },
+    {
+     "text": "Giữ $V$ không đổi: $p_1T_1=p_2T_2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Thông số được giữ không đổi triệt tiêu ở hai vế: giữ $T$ còn $pV$ = hằng số; giữ $p$ còn $V/T$ = hằng số; giữ $V$ còn $p/T$ = hằng số.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Giữ $T$ không đổi thì $T$ triệt tiêu ở hai vế, còn đúng $p_1V_1 = p_2V_2$ của định luật Boyle.",
+    "1": "Giữ $p$ không đổi thì $p$ triệt tiêu ở hai vế, còn đúng $V_1/T_1 = V_2/T_2$.",
+    "2": "Hệ thức $p/T$ không đổi ứng với trường hợp giữ $V$; giữ $T$ thì còn $pV$ không đổi.",
+    "3": "Giữ $V$ không đổi thì còn thương $p/T$ là hằng số, không phải tích $pT$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1558426,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "$3,5.10^5$ Pa.",
+    "$2,4.10^5$ Pa.",
+    "$1,7.10^5$ Pa.",
+    "$3,2.10^5$ Pa."
+   ],
+   "question": "Một cái bơm chứa 100  ${cm}^3$ không khí ở nhiệt độ  $27℃$  và áp suất  ${10}^5$ Pa. Tính áp suất của không khí trong bơm khi nó bị nén xuống còn 30  ${cm}^3$  và tăng nhiệt độ lên đến  $40℃$ .",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định thay đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T$ tính bằng Kelvin.</p><p class=\"text-base leading-relaxed my-2\">$T_1=300$ K, $T_2=313$ K.</p><p class=\"text-base leading-relaxed my-2\">$p_2=\\dfrac{p_1V_1T_2}{V_2T_1}=\\dfrac{10^5\\cdot 100\\cdot 313}{30\\cdot 300}\\approx 3{,}5\\cdot 10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,2.$10^5$ Pa là do viết ngược tỉ số nhiệt độ ($T_1/T_2$ thay cho $T_2/T_1$): $10^5\\cdot\\frac{100}{30}\\cdot\\frac{300}{313}\\approx 3{,}2\\cdot10^5$. 2,4.$10^5$ và 1,7.$10^5$ Pa không đúng vì khí bị nén và nóng lên thì áp suất phải lớn hơn $\\frac{p_1V_1}{V_2}=3{,}3\\cdot10^5$ Pa một chút, không thể nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "lint_ignored": true,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1559503,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_don_vi_ket_qua",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "2,65",
+   "question": "Nếu ban đầu cylinder II chứa 1,0 lít khí nitrogen dưới áp suất $p_2$ = 1,0.$10^{5}$ Pa. Sau khi mở van thì áp suất thu được là y.$10^{5}$ Pa. Biết hai khí cùng nhiệt độ và không tác dụng hóa học với nhau. Tìm y (làm tròn kết quả đến chữ số hàng phần trăm).",
+   "difficulty": "trung-binh",
+   "explanation": "$n=n_1+n_2\\Rightarrow \\frac{p\\left(V_1+V_2\\right)}{RT}=\\frac{p_1V_1}{RT}+\\frac{p_2V_2}{RT}$<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045832389-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficultySource": "ai"
+  }
+ }
+]
