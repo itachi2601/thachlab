@@ -1,0 +1,952 @@
+[
+ {
+  "id": 681166,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một đoàn tàu đang chạy với vận tốc 54 km/h thì hãm phanh, chuyển động thẳng biến đổi đều sau 5 s thì dừng hẳn.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đoàn tàu chuyển động thẳng chậm  dần đều.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của đoàn tàu là – 3 $m/s^2$.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường đoàn tàu đi được tính đến thời điểm 3 s là 15 m.",
+     "answer": false
+    },
+    {
+     "text": "Độ dịch chuyển cho tới khi dừng lại của đoàn tàu là 13 m.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $v_0 = 54$ km/h $= \\dfrac{54}{3{,}6} = 15$ m/s. Chọn chiều dương là chiều chuyển động của tàu.</p><p class=\"text-base leading-relaxed my-2\">Tàu hãm phanh và chuyển động thẳng biến đổi đều, vận tốc giảm dần từ $15$ m/s đến $0$ sau $t = 5$ s.</p><p class=\"text-base leading-relaxed my-2\"><strong>a) Đúng.</strong> Vận tốc giảm dần đều nên tàu chuyển động thẳng chậm dần đều (gia tốc ngược chiều vận tốc).</p><p class=\"text-base leading-relaxed my-2\"><strong>b) Đúng.</strong> Công thức: $v = v_0 + at$. Khi dừng: $0 = 15 + a \\cdot 5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = -3$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\"><strong>c) Sai.</strong> Quãng đường đi được đến thời điểm $t = 3$ s:</p><p class=\"text-base leading-relaxed my-2\">$s_1 = v_0 t + \\dfrac{1}{2}at^2 = 15 \\cdot 3 + \\dfrac{1}{2}(-3)(3)^2 = 45 - 13{,}5 = 31{,}5$ m, khác $15$ m.</p><p class=\"text-base leading-relaxed my-2\"><strong>d) Sai.</strong> Độ dịch chuyển từ lúc hãm phanh đến lúc dừng hẳn:</p><p class=\"text-base leading-relaxed my-2\">$v^2 - v_0^2 = 2as$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow s = \\dfrac{0^2 - 15^2}{2(-3)} = 37{,}5$ m, khác $13$ m.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $s = \\dfrac{v_0}{2}t = \\dfrac{15}{2} \\cdot 5 = 37{,}5$ m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681175,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 3,
+   "options": [
+    "20m",
+    "40m.",
+    "30m.",
+    "10m."
+   ],
+   "question": "Một đoàn tàu đang chạy với vận tốc 36 km/h thì hãm phanh xe chuyển động chậm dần đều, sau 2s thì dừng hẳn. Quãng đường mà tàu đi được từ lúc bắt đầu hãm phanh đến lúc dừng lại là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tàu chậm dần đều đến khi dừng, biết $v_0$, $v=0$ và thời gian: $a=\\dfrac{v-v_0}{t}$ rồi $s=v_0t+\\frac12at^2$ (chiều dương là chiều chuyển động nên $a\\lt 0$).</p><p class=\"text-base leading-relaxed my-2\">Đổi $v_0=36$ km/h $=10$ m/s; $a=\\dfrac{0-10}{2}=-5$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">$s=10\\cdot 2+\\dfrac12\\cdot(-5)\\cdot 2^2=10$ m.</p><p class=\"text-base leading-relaxed my-2\"><strong>Sai vì:</strong> 20 m ra từ $v_0t=10\\cdot 2$, tức là bỏ phần giảm tốc; 30 m ra từ $10\\cdot 2+\\frac12\\cdot 5\\cdot 2^2$, tức là cộng thay vì trừ ($a$ lấy dương); 40 m không bằng $10$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681239,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "56,3",
+   "question": "Một ôtô có khối lượng 1,5 tấn đang chuyển động với vận tốc 54 km/h thì hãm phanh, chuyển động chậm dần đều. Biết lực hãm phanh không đổi bằng 3000 N. Bỏ qua ma sát giữa bánh xe với mặt đường. Quãng đường xe đi được cho đến khi dừng lại là bao nhiêu mét?   (Kết quả làm tròn đến 1 chữ số thập phân sau dấu phẩy).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi: $m=1500$ kg; $v_0=54$ km/h $=15$ m/s. Lực hãm là hợp lực: $a=\\dfrac{F}{m}=\\dfrac{3000}{1500}=2$ m/s$^2$ (chậm dần).</p><p class=\"text-base leading-relaxed my-2\">Đến khi dừng, $v^2-v_0^2=-2as$ nên $s=\\dfrac{v_0^2}{2a}=\\dfrac{15^2}{2\\cdot2}=56{,}25$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $56{,}3$ m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681329,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 3,
+   "options": [
+    "486 m.",
+    "100 m.",
+    "25 m",
+    "50 m."
+   ],
+   "question": "Một ôtô có khối lượng 1 tấn đang chuyển động với v = 72km/h thì tắt máy, hãm phanh, chuyển động chậm dần đều. Biết độ lớn lực hãm 4000N. Xác định quãng đường xe đi được cho đến khi dừng lại.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tắt máy, chỉ còn lực hãm nên theo định luật II Newton $a = \\dfrac{F_h}{m} = \\dfrac{4000}{1000} = 4\\ \\text{m/s}^2$ (độ lớn). Đổi $v_0 = 72\\ \\text{km/h} = 20\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Chậm dần đều đến khi dừng: $0 - v_0^2 = -2as$, suy ra $s = \\dfrac{v_0^2}{2a}$.</p><p class=\"text-base leading-relaxed my-2\">$s = \\dfrac{20^2}{2 \\cdot 4} = 50\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (100 m) ứng với $s = \\dfrac{v_0^2}{a} = 100$, quên hệ số 2 ở mẫu. C (25 m) không đúng vì $\\dfrac{20^2}{2 \\cdot 4} = 50$ chứ không phải 25. A (486 m) không đúng vì quá lớn so với $v_0^2/(2a) = 50$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681344,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một tàu hỏa có khối lượng 40 tấn đang chuyển động thẳng với tốc độ 54km/h để vào sân ga, sẽ dừng lại hẳn sau 30 giây kể từ lúc bắt đầu hãm phanh. Trong thời gian đó tàu chạy được 225 m. Chọn chiều dương là chiều chuyển động.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Gia tốc của tàu được xác định theo công thức  $a=\\frac{v−v_o}{t}$ .",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của tàu hỏa có giá trị –0,2$m/s^2$.",
+     "answer": false
+    },
+    {
+     "text": "Chuyển động của tàu hỏa là chuyển động thẳng nhanh dần đều.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi đi được 120m kể từ khi hãm phanh, tàu cần 22 giây nữa để dừng hẳn ở sân ga.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0=54$ km/h $=15$ m/s; tàu dừng hẳn nên $v=0$ sau $t=30$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Gia tốc: $a=\\dfrac{v-v_0}{t}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $a=\\dfrac{0-15}{30}=-0{,}5$ m/s$^2$, chứ không phải $-0{,}2$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $a$ ngược dấu với vận tốc nên tàu chuyển động chậm dần đều, chứ không phải nhanh dần đều.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Sau 120 m: $v_1^2=v_0^2+2as=225-120=105$ nên $v_1\\approx10{,}25$ m/s, thời gian còn lại $\\dfrac{v_1}{|a|}=\\dfrac{10{,}25}{0{,}5}\\approx20{,}5$ s, chứ không phải 22 s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681362,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Tại hiện trường vụ tai nạn trên một con đường, cảnh sát phát hiện vết trượt kéo dài 50 m. Thử nghiệm trên mặt đường này cho thấy loại ô tô người đã sử dụng có độ lớn gia tốc trong khoảng cách dừng là 6,5 m/s² (khoảng cách dừng là khoảng cách từ lúc bánh xe chỉ trượt trên mặt đường đến khi dừng lại).  Biết tốc độ cho phép trên đoạn đường này là 90 km/h. Chọn chiều dương là chiều chuyển động.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vật chuyển động chậm dần nên giá trị vận tốc v < 0.",
+     "answer": false
+    },
+    {
+     "text": "Vecto gia tốc ngược chiều với vecto vận tốc trong quá trình xe đạp thắng.",
+     "answer": true
+    },
+    {
+     "text": "Khi tăng lực cản lên bánh xe, độ lớn gia tốc của xe tăng.",
+     "answer": true
+    },
+    {
+     "text": "Xe này đã chạy quá tốc độ cho phép tại thời điểm đạp thắng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Chọn chiều dương là chiều chuyển động nên vận tốc $v \\gt 0$ khi xe còn chạy tới; xe chậm dần thì gia tốc $a \\lt 0$, chứ không phải $v \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Xe chuyển động chậm dần nên vectơ gia tốc ngược chiều vectơ vận tốc.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Theo định luật II Newton $|a| = \\dfrac{F_c}{m}$, khối lượng không đổi mà lực cản tăng thì độ lớn gia tốc tăng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ $v^2 - v_0^2 = 2as$ với $v = 0$, $a = -6{,}5\\ \\text{m/s}^2$, $s = 50\\ \\text{m}$: $v_0 = \\sqrt{2 \\cdot 6{,}5 \\cdot 50} = \\sqrt{650} \\approx 25{,}5\\ \\text{m/s} \\approx 91{,}8\\ \\text{km/h} \\gt 90\\ \\text{km/h}$ nên xe chạy quá tốc độ cho phép.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681529,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 2,
+   "options": [
+    "– 2 $m/s^2$.",
+    "2 $m/s^2$.",
+    "– 1 $m/s^2$.",
+    "1 $m/s^2$."
+   ],
+   "question": "Một ô tô đang chạy với tốc độ 10 m/s trên đoạn đường thẳng thì người lái xe hãm phanh và ô tô chuyển động chậm dần đều. Cho tới khi dừng hẳn thì ô tô đã chạy thêm được 50 m. Gia tốc a của xe bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chậm dần đều đến khi dừng hẳn, không biết thời gian nên dùng $v^2 - v_0^2 = 2as$ với $v = 0$.</p><p class=\"text-base leading-relaxed my-2\">$a = \\dfrac{0 - 10^2}{2 \\cdot 50} = -1\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($-2\\ \\text{m/s}^2$) ứng với $a = -v_0^2/s = -100/50$, quên hệ số 2. B và D ($+2$, $+1\\ \\text{m/s}^2$) sai dấu: xe hãm nên gia tốc ngược chiều chuyển động, $a \\lt  0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681532,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "9,4",
+   "question": "Một xe đạp đang đi với vận tốc 18 km/h thì hãm phanh đột ngột. Xe chuyển động chậm dần đều, và sau 15 m thì vận tốc là 3 m/s. Tính thời gian đến lúc xe dừng hẳn theo đơn vị giây (Làm tròn kết quả đến một chữ số thập phân).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động chậm dần đều: $v^2 - v_0^2 = 2as$ và $v = v_0 + at$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $v_0 = \\dfrac{18}{3{,}6} = 5\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = \\dfrac{v^2 - v_0^2}{2s} = \\dfrac{3^2 - 5^2}{2 \\cdot 15} \\approx -0{,}533\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Thời gian đến khi dừng ($v = 0$): $t = \\dfrac{0 - v_0}{a} = \\dfrac{-5}{-0{,}533} \\approx 9{,}4\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $9{,}4$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681580,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ôtô có khối lượng m = 2 tấn đang đi với vận tốc v = 36 km/h thì tài xế tắt máy, xe chuyển động chậm dần đều. Cho hệ số ma sát giữa xe và mặt đường là μ = 0,2 và g = 10 $m/s^2$. Bỏ qua sức cản không khí.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vật chịu tác dụng của 4 lực: trọng lực, phản lực của mặt đường, lực kéo động cơ và lực ma sát.",
+     "answer": false
+    },
+    {
+     "text": "Lực ma sát tác dụng lên xe có độ lớn 2000 N.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của xe là a = – 2 $m/s^2$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu ngay lúc tắt máy, tài xế thắng xe bởi lực thắng có độ lớn 6000 N (ngoài lực ma sát nói trên) thì xe đi thêm được 10 m.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m = 2000\\ \\text{kg}$, $v_0 = \\dfrac{36}{3{,}6} = 10\\ \\text{m/s}$; $F_{ms} = \\mu mg = 0{,}2 \\cdot 2000 \\cdot 10 = 4000\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Đã tắt máy nên không còn lực kéo của động cơ; xe chỉ chịu 3 lực: trọng lực, phản lực và lực ma sát.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lực ma sát là $4000\\ \\text{N}$, chứ không phải 2000 N.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $a = -\\dfrac{F_{ms}}{m} = -\\dfrac{4000}{2000} = -2\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Lực thắng tác dụng thêm ngoài ma sát nên lực hãm tổng cộng: $6000 + 4000 = 10000\\ \\text{N}$, gia tốc $|a'| = \\dfrac{10000}{2000} = 5\\ \\text{m/s}^2$; quãng đường $s = \\dfrac{v_0^2}{2|a'|} = \\dfrac{10^2}{2 \\cdot 5} = 10\\ \\text{m}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681606,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "-8",
+   "question": "Một người đi xe máy đang chuyển động với vận tốc 8 m/s thì có con chó trước mặt. Để không va vào con chó, người ấy phanh xe. Biết độ dài vết phanh xe là 4m. Tính gia tốc của xe theo đơn vị $m/s^2$? (kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động chậm dần đều đến khi dừng: $v^2 - v_0^2 = 2as$ với $v = 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động: $a = \\dfrac{0 - v_0^2}{2s} = \\dfrac{-8^2}{2 \\cdot 4} = -8\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-8$ m/s$^2$ (độ lớn $8$ m/s$^2$, ngược chiều chuyển động).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681630,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "-4",
+   "question": "(0,25 điểm) Xe ô tô đang chuyển động thẳng với vận tốc 20 m/s thì bị hãm phanh chuyển động chậm dần đều. Quãng đường xe đi được từ lúc hãm phanh đến khi xe dừng hẳn là 50 m. Chọn chiều chuyển động của ô tô là chiều dương, gốc thời gian là lúc ô tô bắt đầu hãm phanh. Gia tốc của xe là bao nhiêu $m/s^2$?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động thẳng biến đổi đều: $v^2-v_0^2=2as$. Xe dừng hẳn nên $v=0$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{v^2-v_0^2}{2s}=\\dfrac{0-20^2}{2\\cdot 50}=-4\\ \\text{m/s}^2$ (âm vì gia tốc ngược chiều chuyển động, chiều dương là chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-4$ m/s².</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681655,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "12",
+   "question": "Một xe đang chạy thẳng đều thì hãm phanh chuyển động chậm dần đều sau 20 giây dừng hẳn. Trong thời gian đó xe chạy được 120m. Xác định vận tốc lúc xe bắt đầu hãm phanh theo đơn vị m/s?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe chậm dần đều đến khi dừng ($v=0$): vận tốc trung bình bằng $\\dfrac{v_0+v}{2}$, nên $s=\\dfrac{v_0}{2}t$.</p><p class=\"text-base leading-relaxed my-2\">$v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot 120}{20}=12$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 12 m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681685,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "400",
+   "question": "Tàu hỏa đang chuyển động với vận tốc 72 km/h thì bị hãm phanh chuyển động chậm dần đều. Sau khi đi thêm được 300 m thì vận tốc của tàu chỉ còn 36 km/h. Tính quãng đường (theo đơn vị mét) tàu còn đi được từ lúc hãm phanh đến khi dừng hẳn.",
+   "difficulty": "trung-binh",
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681711,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "375",
+   "question": "Một ô tô có khối lượng 20 tấn đang chuyển động với vận tốc 15 m/s thì hãm phanh chuyển động chậm dần đều dưới tác dụng của lực hãm phanh có độ lớn 6000 N. Quãng đường xe đi được kể từ lúc hãm phanh cho đến khi dừng hẳn là bao nhiêu m?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $m=20000$ kg. Định luật II Newton: $|a|=\\dfrac{F_h}{m}=\\dfrac{6000}{20000}=0{,}3\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Xe dừng ($v=0$): $v^2-v_0^2=2as$ với $a=-0{,}3$ m/s².</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{0-15^2}{2\\cdot(-0{,}3)}=375$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 375 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681716,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 1,
+   "options": [
+    "$−5,2m/s^2$ .",
+    "$−2,5m/s^2$ .",
+    "$5,2m/s^2$ .",
+    "$2,5m/s^2$ ."
+   ],
+   "question": "Một xe máy đang chạy với tốc độ 36km/h bỗng người lái xe thấy có một cái hố trước mặt cách xe 20m. Người ấy phanh gấp và xe đến ngay trước miệng hố thì dừng lại. Gia tốc của xe là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết $v_0$, $v$, $s$, không biết $t$ nên dùng $v^2-v_0^2=2as$ với chiều dương là chiều chuyển động.</p><p class=\"text-base leading-relaxed my-2\">$v_0=36\\ \\text{km/h}=10\\ \\text{m/s}$, $v=0$, $s=20\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{v^2-v_0^2}{2s}=\\dfrac{0-10^2}{2\\cdot 20}=-2{,}5\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>D (+2,5 m/s²): sai dấu, xe phanh nên gia tốc ngược chiều chuyển động ($a\\lt 0$).<br>A, C ($\\pm 5{,}2$): với $a=5{,}2$ thì quãng phanh $\\dfrac{10^2}{2\\cdot 5{,}2}\\approx 9{,}6$ m, không phải $20$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681804,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ô tô đang chuyển động với vận tốc 36 km/h thì hãm phanh chuyển động chậm dần đều. Biết rằng sau khi hãm phanh được 2 s thì vận tốc của ô tô còn lại 18 km/h.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Ô tô chuyển động biến đổi.",
+     "answer": true
+    },
+    {
+     "text": "Tích số vận tốc và gia tốc của ô tô có giá trị dương.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian từ lúc hãm phanh đến khi ô tô dừng hẳn là 4 s.",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc trung bình của ô tô trong 2 s đầu tiên kể từ lúc hãm phanh là 7,5 m/s.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0=36$ km/h $=10$ m/s, $v=18$ km/h $=5$ m/s. Chọn chiều dương là chiều chuyển động: $a=\\dfrac{v-v_0}{t}=\\dfrac{5-10}{2}=-2{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Vận tốc thay đổi theo thời gian (giảm đều từ 10 m/s), nên ô tô chuyển động biến đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chuyển động chậm dần nên $v$ và $a$ trái dấu: $v\\cdot a\\lt 0$ (ví dụ lúc $t=2$ s: $5\\cdot(-2{,}5)=-12{,}5$), chứ không dương.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Dừng hẳn khi $v=0$: $t=\\dfrac{0-10}{-2{,}5}=4$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $s=v_0t+\\dfrac{1}{2}at^2=10\\cdot 2-\\dfrac{1}{2}\\cdot 2{,}5\\cdot 2^2=15$ m, nên $\\bar{v}=\\dfrac{15}{2}=7{,}5$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681805,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ô tô đang chuyển động với vận tốc 10 m/s thì hãm phanh chuyển động chậm dần đều. Biết rằng sau khi hãm phanh được 2 s thì vận tốc của ô tô còn lại 18 km/h. Chọn chiều dương là chiều chuyển động, gốc thời gian lúc ô tô bắt đầu hãm phanh.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Gia tốc của ô tô là  $2,5 \\frac{m}{s^2}$ .",
+     "answer": false
+    },
+    {
+     "text": "Tích số vận tốc và gia tốc của ô tô có giá trị âm.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian từ lúc hãm phanh đến khi ô tô dừng hẳn là 3 s.",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường mà ô tô đi được từ lúc bắt đầu hãm phanh đến lúc dừng lại là 20 m.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v=18$ km/h $=5$ m/s. Chiều dương là chiều chuyển động: $a=\\dfrac{5-10}{2}=-2{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Gia tốc là $-2{,}5\\ \\text{m/s}^2$ (âm), chứ không phải $+2{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Chậm dần nên $v\\gt 0$, $a\\lt 0$, tích $v\\cdot a$ âm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thời gian dừng $t=\\dfrac{0-10}{-2{,}5}=4$ s, chứ không phải 3 s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $s=\\dfrac{v^2-v_0^2}{2a}=\\dfrac{0-10^2}{2\\cdot(-2{,}5)}=20$ m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681810,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "20",
+   "question": "Một chiếc xe khối lượng  $120 kg$  đang chạy trên đoạn đường thẳng với vận tốc  $39,6 km/h$  thì hãm phanh. Biết lực hãm là  $360 N$ . Chọn chiều dương là chiều chuyển động. Quãng đường mà xe  đi được từ lúc bắt đầu hãm phanh đến lúc dừng lại là bao nhiêu mét? (Kết quả lấy chữ số phần nguyên).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0=39{,}6$ km/h $=11$ m/s. Độ lớn gia tốc khi hãm: $|a|=\\dfrac{F_h}{m}=\\dfrac{360}{120}=3\\ \\text{m/s}^2$ (ngược chiều dương).</p><p class=\"text-base leading-relaxed my-2\">Xe dừng: $s=\\dfrac{0-v_0^2}{2a}=\\dfrac{-11^2}{2\\cdot(-3)}\\approx 20{,}17$ m, lấy phần nguyên được 20 m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681869,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ôtô đang chạy trên đường thẳng với vận tốc 54 km/h thì người lái xe bắt đầu hãm phanh cho ôtô chạy chậm dần đều. Sau khi chạy được 25 m thì dừng lại. Cho biết các phát biểu sau đúng hay sai.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Thời gian để xe ô tô dừng lại từ khi hãm phanh là 5s",
+     "answer": false
+    },
+    {
+     "text": "Chuyển động chậm dần nên gia tốc luôn mang giá trị âm",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của xe ô tô là -4,5 $m/s^2$",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc ban đầu của ô tô là $v_0$ = 15 m/s",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0=54$ km/h $=15$ m/s. Xe dừng ($v=0$) sau $s=25$ m: $a=\\dfrac{0-15^2}{2\\cdot 25}=-4{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $t=\\dfrac{0-15}{-4{,}5}\\approx 3{,}33$ s, chứ không phải 5 s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dấu của gia tốc phụ thuộc chiều dương đã chọn: chậm dần khi $a$ ngược dấu với $v$, nếu chọn chiều dương ngược chiều chuyển động thì $a\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Với chiều dương là chiều chuyển động, $a=-4{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v_0=54$ km/h $=15$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 681908,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một tàu hỏa dừng lại hẳn sau 30 s kể từ lúc bắt đầu hãm phanh. Trong thời gian đó tàu chạy được 180 m. Chọn chiều dương là chiều chuyển động.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Gia tốc của tàu hỏa có giá trị dương. (NB, nhận thức vật lí)",
+     "answer": false
+    },
+    {
+     "text": "Chuyển động của tàu hỏa là chuyển động nhanh dần đều. (TH, tìm hiểu thế giới tự nhiên dưới góc độ vật lí)",
+     "answer": false
+    },
+    {
+     "text": "Vận tốc lúc bắt đầu hãm phanh là 12m/s. (VD vận dụng kiến thức kĩ năng đã học)",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của tàu hỏa có giá trị -0,4$m/s^2$. (VD vận dụng kiến thức kĩ năng đã học)",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tàu dừng hẳn nên $v=0$; chọn chiều dương là chiều chuyển động. Từ $s=\\dfrac{v_0+v}{2}t$ có $v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot 180}{30}=12\\ \\text{m/s}$, và $a=\\dfrac{v-v_0}{t}=\\dfrac{0-12}{30}=-0{,}4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Gia tốc $a=-0{,}4\\ \\text{m/s}^2 \\lt 0$ (ngược chiều dương), chứ không dương.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $a$ ngược dấu với $v$ nên tàu chuyển động chậm dần đều, chứ không phải nhanh dần đều.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot 180}{30}=12\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $a=\\dfrac{v-v_0}{t}=\\dfrac{0-12}{30}=-0{,}4\\ \\text{m/s}^2$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682036,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 3,
+   "options": [
+    "-2,5$m/s^2$",
+    "4,1$m/s^2$",
+    "5,09$m/s^2$",
+    "-2,0$m/s^2$"
+   ],
+   "question": "Bạn Thư  đang chạy xe máy với tốc độ 72km/h bỗng bạn Thư nhìn thấy có một cái hố trước mặt cách xe 100m. Bạn Thư  phanh gấp và xe đến ngay trước miệng hố thì dừng lại. Gia tốc của xe là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791097810580-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791097811298-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe phanh gấp đến khi dừng, gia tốc không đổi nên dùng công thức độc lập thời gian $v^2-v_0^2=2as$. Đổi $v_0=72\\ \\text{km/h}=20\\ \\text{m/s}$, $v=0$, $s=100\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{v^2-v_0^2}{2s}=\\dfrac{0-20^2}{2\\cdot100}=-2{,}0\\ \\text{m/s}^2$ (âm vì xe chậm dần).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $-2{,}5\\ \\text{m/s}^2$ thì quãng dừng là $\\dfrac{20^2}{2\\cdot2{,}5}=80\\ \\text{m}\\ne100\\ \\text{m}$ (xe dừng trước miệng hố, không phải ngay trước miệng hố); $4{,}1$ và $5{,}09\\ \\text{m/s}^2$ đều dương nên xe tăng tốc, trái với việc phanh.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682097,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "100",
+   "question": "Một xe ô tô đang chuyển động với tốc độ 36 km/h thì hãm phanh chuyển động chậm dần đều với gia tốc bằng -0,5 $m/s^2$. Quãng đường xe đi được từ lúc hãm phanh đến khi dừng lại bằng bao nhiêu m?(kết quả lấy 0 chữ số sau dấu phẩy thập phân)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động chậm dần đều đến khi dừng: $v^2-v_0^2=2as$ với $v=0$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $v_0=36\\ \\text{km/h}=10\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{0-v_0^2}{2a}=\\dfrac{0-10^2}{2\\cdot(-0{,}5)}=100\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 100 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682120,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "83,3",
+   "question": "Một ô tô đang chuyển động với tốc độ 5 m/s thì hãm phanh chuyển động thẳng chậm dần đều. Trong 10s đầu tiên kể tứ lúc hãm phanh, nó đi được đoạn đường dài hơn đoạn đường trong 10s kế tiếp là 15 m. Quãng đường ô tô đi được bằng bao nhiêu mét từ lúc hãm phanh đến lúc dừng lại? ( kết quả lấy gần đúng sau dấu phẩy một chữ số thập phân)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động thẳng chậm dần đều: hiệu quãng đường hai khoảng thời gian liên tiếp bằng nhau là $\\Delta s=|a|T^2$; quãng đường đến khi dừng $s=\\dfrac{v_0^2}{2|a|}$.</p><p class=\"text-base leading-relaxed my-2\">$|a|=\\dfrac{\\Delta s}{T^2}=\\dfrac{15}{10^2}=0{,}15\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Thời gian dừng $\\dfrac{v_0}{|a|}=\\dfrac{5}{0{,}15}\\approx 33{,}3\\ \\text{s}\\gt 20\\ \\text{s}$ nên hai khoảng 10 s đều nằm trước lúc dừng.</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{v_0^2}{2|a|}=\\dfrac{5^2}{2\\cdot 0{,}15}\\approx 83{,}3\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 83,3 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682566,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "1,3",
+   "question": "Hai xe chuyển động ngược chiều nhau trên cùng đoạn đường thẳng AB dài 120 km. Xe (1) xuất phát tại  $A$ với tốc độ không đổi là 48 km/h. Cùng lúc đó, xe (2) xuất tại  $B$  với tốc độ không đổi là 45 km/h. Chọn gốc tọa độ tại A, chiều dương chuyển động là từ A đến B. Tính thời gian hai xe gặp nhau (từ lúc bắt đầu chuyển động) theo đơn vị giờ. Kết quả làm tròn về 2 chữ số có nghĩa.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai xe chuyển động thẳng đều ngược chiều, gốc tại A, chiều dương A → B: $x_1 = 48t$ và $x_2 = 120 - 45t$ (km).</p><p class=\"text-base leading-relaxed my-2\">Hai xe gặp nhau khi $x_1 = x_2$: $48t = 120 - 45t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = \\dfrac{120}{93} \\approx 1{,}29\\ \\text{h}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,3 h (2 chữ số có nghĩa).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682731,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "100",
+   "question": "Một ôtô chạy đều trên một con đường thẳng với tốc độ 90 km/h (vượt quá tốc độ) thì thấy cảnh sát giao thông phía trước nên tài xế giảm tốc độ xuống còn 36 km/h trong 30s. Nếu cứ tiếp tục giảm tốc như vậy thì quãng đường ô tô đi thêm được đến khi dừng lại là bao nhiêu mét ?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0 = 90\\ \\text{km/h} = 25\\ \\text{m/s}$; $v_1 = 36\\ \\text{km/h} = 10\\ \\text{m/s}$. Chọn chiều dương theo chiều chuyển động.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc khi giảm tốc: $a = \\dfrac{v_1 - v_0}{t} = \\dfrac{10 - 25}{30} = -0{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Từ lúc đạt 10 m/s đến khi dừng: $v^2 - v_1^2 = 2as$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow s = \\dfrac{0 - 10^2}{2 \\cdot (-0{,}5)} = 100\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 100 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682907,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ô tô đang chuyển động với tốc độ 20 m/s thì người lái xe hãm phanh cho ô tô chuyển động thẳng chậm dần đều. Sau khi đi thêm được 100 m thì ô tô dừng lại.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quãng đường ô tô đi được trong giây thứ ba kể từ lúc bắt đầu hãm phanh là 10m",
+     "answer": false
+    },
+    {
+     "text": "Thời gian ô tô chuyển động từ lúc bắt đầu hãm phanh đến lúc dừng lại là 9s",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của ô tô trong thời gian hãm phanh là  $−2m/s^2.$",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường ô tô đi được trong giây cuối cùng trước khi dừng lại là 2m",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động, $t=0$ lúc bắt đầu hãm. Từ $v^2-v_0^2=2as$ với $v=0$, $v_0=20$ m/s, $s=100$ m: $a=\\dfrac{-v_0^2}{2s}=\\dfrac{-20^2}{2\\cdot 100}=-2\\ \\text{m/s}^2$; thời gian dừng $t=\\dfrac{v_0}{|a|}=10$ s; quãng đường sau $t$ giây $s(t)=20t-t^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Quãng đường trong giây thứ ba là $s(3)-s(2)=51-36=15$ m chứ không phải 10 m.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Thời gian từ lúc hãm đến lúc dừng là 10 s chứ không phải 9 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $a=-2\\ \\text{m/s}^2$ (ngược chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Quãng đường trong giây cuối là $s(10)-s(9)=100-99=1$ m chứ không phải 2 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682958,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Lúc 7 giờ sáng, một xe ôtô khởi hành từ điểm A, chuyển động đều với vận tốc 30 km/h đi về phía B cách A một đoạn 80 km. Cùng lúc đó, một ôtô thứ hai khởi hành từ B đi về phía A với tốc độ không đổi là 50 km/h.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Ôtô đi từ A chuyển động nhanh hơn ôtô đi từ B.",
+     "answer": false
+    },
+    {
+     "text": "Cứ mỗi giờ, ôtô đi từ A đi được quãng đường 30 km.",
+     "answer": true
+    },
+    {
+     "text": "Hai ôtô gặp nhau lúc 8 giờ.",
+     "answer": true
+    },
+    {
+     "text": "Hai ôtô cách nhau 40 km lần đầu tiên lúc 7 giờ 45 phút sáng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn gốc tọa độ tại A, chiều dương từ A đến B, gốc thời gian lúc 7 giờ sáng.</p><p class=\"text-base leading-relaxed my-2\">Phương trình chuyển động của ôtô 1 (xuất phát từ A): $x_1 = 30t$ (km), với $t$ tính bằng giờ.</p><p class=\"text-base leading-relaxed my-2\">Phương trình chuyển động của ôtô 2 (xuất phát từ B, đi ngược chiều dương): $x_2 = 80 - 50t$ (km).</p><p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> Ôtô đi từ A có $v_1 = 30$ km/h, ôtô đi từ B có $v_2 = 50$ km/h. Vì $30 \\lt 50$ nên ôtô đi từ A chuyển động chậm hơn.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Trong mỗi giờ, ôtô đi từ A đi được quãng đường $s = v_1 \\cdot 1 = 30$ km.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Hai xe gặp nhau khi $x_1 = x_2$:</p><p class=\"text-base leading-relaxed my-2\">$30t = 80 - 50t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 80t = 80$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = 1$ h.</p><p class=\"text-base leading-relaxed my-2\">Vậy hai xe gặp nhau lúc $7 + 1 = 8$ giờ sáng.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Khoảng cách giữa hai xe: $d = |x_2 - x_1| = |80 - 80t|$ (km).</p><p class=\"text-base leading-relaxed my-2\">Đặt $d = 40$ km:</p><p class=\"text-base leading-relaxed my-2\">$|80 - 80t| = 40$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 80 - 80t = 40$ hoặc $80 - 80t = -40$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = 0{,}5$ h hoặc $t = 1{,}5$ h.</p><p class=\"text-base leading-relaxed my-2\">Lần đầu tiên hai xe cách nhau 40 km là lúc $t = 0{,}5$ h, tức lúc 7 giờ 30 phút sáng, không phải 7 giờ 45 phút.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682960,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "20",
+   "question": "Ba người đi xe đạp từ A đến B với tốc độ không đổi. Người thứ nhất và người thứ hai xuất phát cùng một lúc với các tốc độ tương ứng là $v_1$ = 10 km/h và $v_2$ = 12 km/h. Người thứ ba xuất phát sau hai người trên 30 phút. Khoảng thời gian giữa hai lần gặp của người thứ ba với hai người đi trước là 15 phút. Tốc độ của người thứ ba là bao nhiêu km/h?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn gốc tại A, gốc thời gian lúc hai người đầu xuất phát; người thứ ba xuất phát lúc $0{,}5$ h với tốc độ $v_3\\gt 12$ km/h (để đuổi kịp cả hai), nên gặp người thứ nhất trước.</p><p class=\"text-base leading-relaxed my-2\">Gặp người thứ nhất: $v_3(t_1-0{,}5)=10t_1$ nên $t_1=\\dfrac{0{,}5v_3}{v_3-10}$; gặp người thứ hai: $t_2=\\dfrac{0{,}5v_3}{v_3-12}$.</p><p class=\"text-base leading-relaxed my-2\">$t_2-t_1=0{,}25$ nên $\\dfrac{v_3}{(v_3-10)(v_3-12)}=0{,}25$, tức $v_3^2-26v_3+120=0$, được $v_3=20$ hoặc $v_3=6$ km/h.</p><p class=\"text-base leading-relaxed my-2\">Loại $v_3=6$ km/h vì nhỏ hơn 12 km/h. Kiểm tra $v_3=20$: $t_1=1$ h, $t_2=1{,}25$ h, hiệu bằng 15 phút (thỏa).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 km/h.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682961,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "32",
+   "question": "Một ô tô đang chạy với vận tốc v0​ thì tài xế hãm phanh do phía trước có chướng ngại vật. Xe chuyển động chậm dần đều và dừng lại sau khi đi được 40 m tính từ vị trí hãm phanh. Biết quãng đường xe đi được trong giây đầu tiên gấp 4 lần quãng đường xe đi được trong giây cuối cùng. Vận tốc ban đầu v0 của xe có độ lớn bằng bao nhiêu m/s?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động, gia tốc có độ lớn $a$. Từ $v_0^2=2as$ với $s=40$ m: $v_0^2=80a$ (1).</p><p class=\"text-base leading-relaxed my-2\">Giây đầu: $s_1=v_0-\\dfrac{a}{2}$. Giây cuối (coi như nhanh dần đều không vận tốc đầu theo chiều ngược): $s_c=\\dfrac{a}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$s_1=4s_c$ nên $v_0-\\dfrac{a}{2}=2a$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_0=2{,}5a$ (2).</p><p class=\"text-base leading-relaxed my-2\">Thế (2) vào (1): $6{,}25a^2=80a$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=12{,}8\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_0=2{,}5\\cdot 12{,}8=32$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: thời gian dừng $\\dfrac{v_0}{a}=2{,}5$ s $\\gt 1$ s nên giây cuối hợp lệ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 32 m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 682982,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 1,
+   "options": [
+    "3 s",
+    "4 s",
+    "5 s",
+    "6 s"
+   ],
+   "question": "Một ô tô đang chạy với tốc độ 36 km/h thì người lái xe thấy có một cái hố trước mặt cách xe 20m. Người lái xe hãm phanh và xe đến ngay trước miệng hố thì dừng lại. Thời gian hãm phanh là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe chậm dần đều đến khi dừng ($v=0$), quãng đường hãm bằng $s=\\dfrac{v_0+v}{2}t$ (vận tốc trung bình bằng trung bình cộng vận tốc đầu và cuối).</p><p class=\"text-base leading-relaxed my-2\">$v_0=36\\ \\text{km/h}=10\\ \\text{m/s}$, $s=20$ m.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{2s}{v_0}=\\dfrac{2\\cdot20}{10}=4\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: thay vào $s=\\dfrac{v_0}{2}t=5t$ thì $t=3\\ \\text{s}$ cho 15 m, $t=5\\ \\text{s}$ cho 25 m, $t=6\\ \\text{s}$ cho 30 m, đều khác 20 m; nếu lấy $t=\\dfrac{s}{v_0}=2$ s thì coi xe chạy đều, sai vì xe chậm dần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683091,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "9",
+   "question": "Cho hai địa điểm A và B cách nhau 36km. Lúc 7 giờ, người thứ nhất từ A chuyển động thẳng đều với vận tốc 10m/s về phía B, cùng lúc đó, người thứ hai từ B chuyển động thẳng đều với vận tốc 18km/h. Hai người chuyển động cùng chiều. Hỏi hai người gặp nhau lúc mấy giờ ? (Làm tròn đến chữ số hàng đơn vị )",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn gốc tại A, chiều dương từ A đến B, gốc thời gian lúc 7 giờ. Đổi $v_1=10$ m/s $=36$ km/h; $v_2=18$ km/h; hai người cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">$x_1=36t$; $x_2=36+18t$ (km, h). Gặp nhau khi $x_1=x_2$: $36t=36+18t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=2$ h.</p><p class=\"text-base leading-relaxed my-2\">Thời điểm gặp: $7+2=9$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 9 giờ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683176,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "40",
+   "question": "Một ô tô đang chạy với vận tốc 72 km/h thì phát hiện một chướng ngại vật nên ô tô được hãm lại. Biết rằng kể từ lúc hãm, ô tô chuyển động chậm dần đều với độ lớn gia tốc 5 m/s<sup>2</sup>. Để không đụng vào chướng ngại vật thì cần hãm phanh tại chỗ cách nó một khoảng ít nhất là bao nhiêu mét? (Làm tròn kết quả đến chữ số hàng đơn vị).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hãm phanh chậm dần đều tới dừng ($v=0$), không cho thời gian nên dùng $v^2-v_0^2=2as$ với $a=-5$ m/s<sup>2</sup>, $v_0=72$ km/h $=20$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{0-v_0^2}{2a}=\\dfrac{-20^2}{2\\cdot(-5)}=40$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 40 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683217,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 2,
+   "options": [
+    "- 0,75 m/s².",
+    "1,5 m/s².",
+    "- 11,25 m/s².",
+    "- 22,5 m/s²."
+   ],
+   "question": "Một xe máy đang đi với tốc độ 15 m/s bỗng người lái xe thấy có một cái hố trước mặt, cách xe 10 m. Người ấy phanh gấp và xe đến sát miệng hố thì dừng lại. Chọn chiều dương là chiều chuyển động. Tính gia tốc của xe.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe phanh với gia tốc không đổi, biết vận tốc đầu, vận tốc cuối và quãng đường, không biết thời gian nên dùng $v^2-v_0^2=2as$ (chiều dương là chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{0-15^2}{2\\cdot10}=\\dfrac{-225}{20}=-11{,}25\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($-0{,}75$) là $-\\dfrac{15}{20}$, quên bình phương vận tốc. D ($-22{,}5$) là $-\\dfrac{225}{10}$, quên hệ số 2 trong $2as$. B (1,5) là $\\dfrac{15}{10}$ và dương, nhưng xe giảm tốc nên gia tốc phải âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683261,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": "43,2",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791099946941-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một tàu hỏa đang chuyển động thẳng đều thì hãm phanh để dừng lại hẳn sau  $30$  s kể từ lúc bắt đầu hãm phanh. Trong thời gian đó, lực hãm phanh không đổi và tàu chạy được  $180$  m. Tốc độ của tàu hỏa ngay trước khi hãm phanh là bao nhiêu km/h?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tàu chuyển động chậm dần đều từ $v_0$ đến dừng $v=0$ trong $t=30$ s, đi được $s=180$ m.</p><p class=\"text-base leading-relaxed my-2\">Quãng đường của chuyển động biến đổi đều: $s=\\dfrac{v_0+v}{2}t=\\dfrac{v_0}{2}t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot180}{30}=12$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$v_0=12\\cdot3{,}6=43{,}2$ km/h.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 43,2 km/h.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683298,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 2,
+   "options": [
+    "2000N.",
+    "6000N.",
+    "4000N.",
+    "8000N."
+   ],
+   "question": "Xe tải có khối lượng 2000kg đang chuyển động thì hãm phanh và dừng lại sau khi đi thêm được quãng đường 9m trong 3s. Lực hãm có độ lớn là bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe dừng hẳn nên $v=0$ ở cuối; chuyển động chậm dần đều nên dùng công thức quãng đường trung bình $s=\\dfrac{v_0+v}{2}t$ rồi định luật II Newton $F=m|a|$. Chọn chiều dương là chiều chuyển động.</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{v_0}{2}t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot 9}{3}=6\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |a|=\\dfrac{v_0}{t}=\\dfrac{6}{3}=2\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$F=m|a|=2000\\cdot 2=4000\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (2000 N): ứng với $a=1\\ \\text{m/s}^2$, tức là lấy $a=\\dfrac{s}{t^2}$ và bỏ mất hệ số $\\dfrac{1}{2}$ trong $s=\\dfrac{1}{2}at^2$ (đúng là $a=\\dfrac{2s}{t^2}=2$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B (6000 N): ứng với $a=3\\ \\text{m/s}^2=\\dfrac{s}{t}$, tức là lấy vận tốc trung bình làm gia tốc (nhầm đơn vị m/s với m/s$^2$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D (8000 N): ứng với $a=4\\ \\text{m/s}^2$, không khớp với $v_0=6\\ \\text{m/s}$ và $t=3\\ \\text{s}$ (khi đó $a=\\dfrac{6}{3}=2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683491,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "question": "Một ô tô đang chạy với tốc độ 72 km/h trên đoạn đường thẳng thì người lái xe hãm phanh cho ô tô chạy thẳng chậm dần đều. Sau khi chạy thêm 300m thì tốc độ của ô tô chỉ còn 36 km/h<br>a)",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chuyển động của ô tô trong thời gian hãm phanh là chuyển động thẳng không đổi chiều.<br>b)",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của ô tô trong thời gian hãm phanh là a = - 0,4 $m/s^2$.<br>c)",
+     "answer": false
+    },
+    {
+     "text": "Thời gian ô tô chạy thêm được 300 m kể từ khi bắt đầu hãm phanh là 20 s.<br>d)",
+     "answer": true
+    },
+    {
+     "text": "Thời gian từ lúc hãm phanh đến khi dừng hẳn là 40 s.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $v_0=72\\ \\text{km/h}=20\\ \\text{m/s}$, $v=36\\ \\text{km/h}=10\\ \\text{m/s}$, $s=300\\ \\text{m}$. Chọn chiều dương là chiều chuyển động.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Ô tô chậm dần đều và vận tốc vẫn dương cho tới khi dừng nên chuyển động thẳng không đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $a=\\dfrac{v^2-v_0^2}{2s}=\\dfrac{10^2-20^2}{2\\cdot 300}=-0{,}5\\ \\text{m/s}^2$, chứ không phải $-0{,}4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t=\\dfrac{2s}{v_0+v}=\\dfrac{2\\cdot 300}{20+10}=20\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Dừng hẳn khi $v=0$: $t'=\\dfrac{0-v_0}{a}=\\dfrac{-20}{-0{,}5}=40\\ \\text{s}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683900,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 1,
+   "options": [
+    "240N.",
+    "2400N.",
+    "2600N.",
+    "260N."
+   ],
+   "question": "Xe có khối lượng m = 800kg đang chuyển động thẳng đều thì hãm phanh chuyển động chậm dần đều. Biết quãng đường đi được trong giây cuối cùng của chuyển động là 1,5m. Độ lớn lực hãm của xe bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791106442048-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động chậm dần đều đến khi dừng, xét ngược thời gian là nhanh dần đều từ nghỉ nên quãng đường trong giây cuối bằng quãng đường giây đầu: $s=\\dfrac12at^2$ với $t=1\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{2s}{t^2}=\\dfrac{2\\cdot1{,}5}{1^2}=3\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Lực hãm là hợp lực theo định luật II Niu-tơn: $F=ma=800\\cdot3=2400\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $240\\ \\text{N}$ ứng với $a=0{,}3\\ \\text{m/s}^2$, khi đó $s=0{,}15\\ \\text{m}$ trong giây cuối, không bằng $1{,}5\\ \\text{m}$; $2600\\ \\text{N}$ ứng với $a=3{,}25\\ \\text{m/s}^2$ nên $s=1{,}625\\ \\text{m}\\ne1{,}5\\ \\text{m}$; $260\\ \\text{N}$ ứng với $a=0{,}325\\ \\text{m/s}^2$, cũng không khớp.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684192,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 2,
+   "options": [
+    "20 km.",
+    "18 km.",
+    "16 km.",
+    "14 km."
+   ],
+   "question": "Hai xe buýt xuất phát cùng lúc từ hai bến A và B cách nhau 34 km. Xe buýt xuất phát từ A đi đến B với tốc độ 40 km/h và xe buýt xuất phát từ B đi đến A với tốc độ 45 km/h. Giả sử hai xe buýt chuyển động thẳng đều. Hai xe gặp nhau cách bến A một khoảng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai xe chuyển động thẳng đều ngược chiều: lập phương trình toạ độ cùng gốc A, chiều dương từ A đến B.</p><p class=\"text-base leading-relaxed my-2\">$x_1=40t$; $x_2=34-45t$ (km, h).</p><p class=\"text-base leading-relaxed my-2\">Gặp nhau khi $x_1=x_2$: $40t=34-45t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{34}{85}=0{,}4$ h</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x_1=40\\cdot 0{,}4=16$ km.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 18 km là khoảng cách từ chỗ gặp đến bến B ($45\\cdot0{,}4=18$), không phải đến A; 20 km và 14 km không thoả $x_1=40t$ với $t=0{,}4$ h.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684295,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 0,
+   "options": [
+    "20 s",
+    "30 s",
+    "40 s",
+    "10 s"
+   ],
+   "question": "Một đoàn tàu đang chuyển động với vận tốc 72 km/h thì vào ga Huế và hãm phanh, chuyển động chậm dần đều; sau 10 giây vận tốc còn 54 km/h. Kể từ lúc hãm phanh, sau bao lâu thì tàu còn vận tốc 36 km/h?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chậm dần đều nên gia tốc không đổi, dùng $a=\\dfrac{v-v_0}{t}$ rồi $t=\\dfrac{v-v_0}{a}$; đổi sang m/s: 72 km/h $=20$ m/s, 54 km/h $=15$ m/s, 36 km/h $=10$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{15-20}{10}=-0{,}5$ m/s².</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{10-20}{-0{,}5}=20$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 10 s là thời điểm tàu còn 54 km/h (số cho trong đề); 30 s ứng với $v=20-0{,}5\\cdot30=5$ m/s, còn 18 km/h; 40 s là lúc tàu dừng hẳn ($v=0$), chứ chưa phải 36 km/h.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684423,
+  "chu_de": "Bài toán hai xe gặp nhau, phanh gấp",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bài toán hai xe gặp nhau, phanh gấp",
+   "answer": 3,
+   "options": [
+    "15 $m/s^2$.",
+    "20 $m/s^2$.",
+    "5 $m/s^2$.",
+    "10 $m/s^2$."
+   ],
+   "question": "Một ô tô đang chuyển động thẳng với vận tốc 20 m/s thì người lái xe quan sát thấy vật chướng ngại ở phía trước trên đường đi, cách ô tô 20 m. Để ô tô dừng lại ngay trước khi chạm vào vật chướng ngại thì người lái xe phải lập tức hãm phanh để ô tô chuyển động với gia tốc trung bình có độ lớn là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe hãm phanh đều tới khi dừng nên gia tốc không đổi và dùng công thức không chứa thời gian $v^2 - v_0^2 = 2as$.</p><p class=\"text-base leading-relaxed my-2\">$v = 0$, $v_0 = 20\\ \\text{m/s}$, $s = 20\\ \\text{m}$: $0 - 20^2 = 2a\\cdot 20$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = -10\\ \\text{m/s}^2$, độ lớn $10\\ \\text{m/s}^2$ (dấu âm chỉ ngược chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 20 m/s² là $\\dfrac{v_0^2}{s} = \\dfrac{400}{20}$, quên hệ số 2 trong $2as$. Các giá trị 15 và 5 m/s² không đúng vì với chúng quãng đường phanh là $\\dfrac{400}{2\\cdot 15} \\approx 13{,}3$ m và $\\dfrac{400}{2\\cdot 5} = 40$ m, khác 20 m.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
