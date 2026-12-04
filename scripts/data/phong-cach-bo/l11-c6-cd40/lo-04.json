@@ -1,0 +1,713 @@
+[
+ {
+  "id": 1505952,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Ở nơi có gia tốc rơi tự do  $g=10\\left(m/s^2\\right),$  một con lắc đơn có chiều dài dây treo  $ℓ=100\\left(cm\\right)$  đang dao động điều hòa với biên độ góc  $\\alpha_0=9^\\circ.$  Lấy  $\\pi^2=10.$",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Chu kỳ dao động của con lắc là  $2\\left(s\\right).$",
+     "answer": true
+    },
+    {
+     "text": "Con lắc dao động điều hòa với biên độ dài  $0,5\\pi \\left(m\\right).$",
+     "answer": false
+    },
+    {
+     "text": "Khi đi qua vị trí cân bằng, lực căng của dây treo cân bằng với trọng lực tác dụng lên vật nặng.",
+     "answer": false
+    },
+    {
+     "text": "Biết dây treo nhẹ, vật nặng có khối lượng  $m=200\\left(g\\right).$  Cơ năng dao động của con lắc bằng  $25\\left(mJ\\right).$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=2\\pi\\sqrt{\\dfrac{\\ell}{g}}=2\\pi\\sqrt{\\dfrac{1}{10}}=\\dfrac{2\\pi}{\\sqrt{10}}=2$ s (vì $\\pi^2=10$).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biên độ dài $s_0=\\ell\\alpha_0=1\\cdot\\dfrac{9\\pi}{180}=0{,}05\\pi$ m, không phải $0{,}5\\pi$ m.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở vị trí cân bằng $T-mg=\\dfrac{mv^2}{\\ell}\\gt 0$ nên lực căng lớn hơn trọng lực: $T=mg(3-2\\cos\\alpha_0)\\gt mg$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Dao động nhỏ: $W\\approx\\dfrac12mg\\ell\\alpha_0^2=\\dfrac12\\cdot0{,}2\\cdot10\\cdot1\\cdot\\left(\\dfrac{\\pi}{20}\\right)^2=\\dfrac{\\pi^2}{400}=0{,}025$ J $=25$ mJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1507188,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$m\\omega A^2.$",
+    "$m\\omega^2A^2.$",
+    "$\\frac{1}{2}m\\omega A^2.$",
+    "$\\frac{1}{2}m\\omega^2A^2.$"
+   ],
+   "question": "Một vật nhỏ, khối lượng m dao động điều hòa theo phương trình  $x=Acos\\left(\\omega t\\right).$ Mốc thế năng ở vị trí cân bằng. Cơ năng của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc không đổi và bằng thế năng cực đại tại biên (vận tốc bằng $0$), hoặc động năng cực đại tại VTCB.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac12 kA^2$ với $k = m\\omega^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = \\dfrac12 m\\omega^2 A^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C chỉ có $\\omega$ bậc một, trong khi $k = m\\omega^2$ cần $\\omega^2$ (thứ nguyên của năng lượng là kg.m$^2$/s$^2$, mà $m\\omega A^2$ có thứ nguyên kg.m$^2$/s). B có $\\omega^2 A^2$ nhưng thiếu hệ số $\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1513546,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "$\\frac{1}{2}m\\omega^2A$",
+    "$\\frac{1}{2}m\\omega^2A^2$",
+    "$\\frac{1}{2}m\\omega A^2$",
+    "$m\\omega^2A^2$"
+   ],
+   "question": "Một vật khối lượng m, dao động điều hòa với phương trình  $x=Acos\\left(\\omega t\\right).$  Cơ năng của vật được tính bằng biểu thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động điều hoà không ma sát có cơ năng bảo toàn, bằng thế năng cực đại tại biên (vận tốc bằng $0$).</p><p class=\"text-base leading-relaxed my-2\">Tại biên $x = \\pm A$: $W = \\dfrac12 kA^2$, với $k = m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac12 m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\dfrac12 m\\omega^2A$) chỉ có $A$ bậc một nên có thứ nguyên của lực, không phải năng lượng. C ($\\dfrac12 m\\omega A^2$) chỉ có $\\omega$ bậc một nên sai thứ nguyên. D ($m\\omega^2A^2$) thiếu hệ số $\\dfrac12$, gấp đôi cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1513682,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Ở nơi có gia tốc rơi tự do  $g=10\\left(m/s^2\\right),$  một con lắc đơn có chiều dài dây treo  $ℓ=100\\left(cm\\right)$  đang dao động điều hòa với biên độ góc  $\\alpha_0=9^\\circ.$  Lấy  $\\pi^2=10.$",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Biết dây treo nhẹ, vật nặng có khối lượng  $m=200\\left(g\\right).$  Cơ năng dao động của con lắc bằng  $25\\left(mJ\\right).$",
+     "answer": true
+    },
+    {
+     "text": "Khi đi qua vị trí cân bằng, lực căng của dây treo cân bằng với trọng lực tác dụng lên vật nặng.",
+     "answer": false
+    },
+    {
+     "text": "Con lắc dao động điều hòa với biên độ dài  $0,5\\pi \\left(m\\right).$",
+     "answer": false
+    },
+    {
+     "text": "Chu kỳ dao động của con lắc là  $2\\left(s\\right).$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dữ kiện: $\\ell=1$ m, $\\alpha_0=9^\\circ=\\dfrac\\pi{20}$ rad, $m=0{,}2$ kg, $\\pi^2=10$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $W=\\dfrac12mg\\ell\\alpha_0^2=\\dfrac12\\cdot0{,}2\\cdot10\\cdot1\\cdot\\dfrac{\\pi^2}{400}=0{,}025$ J $=25$ mJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại vị trí cân bằng $T-mg=\\dfrac{mv^2}{\\ell}\\gt0$ nên $T\\gt mg$, lực căng lớn hơn trọng lực chứ không cân bằng với nó.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $S_0=\\ell\\alpha_0=1\\cdot\\dfrac\\pi{20}=0{,}05\\pi$ m chứ không phải $0{,}5\\pi$ m.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $T=2\\pi\\sqrt{\\dfrac\\ell g}=2\\pi\\sqrt{\\dfrac1{10}}=\\dfrac{2\\pi}{\\sqrt{\\pi^2}}=2$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1513997,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "đại lượng véc tơ.",
+    "đại lượng vô hướng luôn dương hoặc có thể bằng 0.",
+    "đại lượng vô hướng luôn luôn dương.",
+    "đại lượng vô hướng có giá trị đại số."
+   ],
+   "question": "Cơ năng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W = W_{\\text{đ}} + W_{\\text{t}}$, trong đó động năng $W_{\\text{đ}} = \\dfrac{1}{2}mv^2 \\ge 0$ còn thế năng phụ thuộc cách chọn mốc nên có thể dương, âm hoặc bằng 0.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Cơ năng là đại lượng vô hướng, có thể dương, âm hoặc bằng 0, tức có giá trị đại số.</p><p class=\"text-base leading-relaxed my-2\">A sai vì cơ năng là tổng hai đại lượng vô hướng, không có hướng.</p><p class=\"text-base leading-relaxed my-2\">B và C sai vì khi chọn mốc thế năng phù hợp, cơ năng có thể âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514461,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "18J.",
+    "36J.",
+    "0,036J.",
+    "0,018J."
+   ],
+   "question": "Một vật nhỏ khối lượng 200g dao động điều hòa trên một quỹ đạo thẳng dài 20cm với tần số góc 6rad/s. Cơ năng của vật dao động này là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hòa: $W = \\dfrac{1}{2}m\\omega^2A^2$. Quỹ đạo dài 20 cm nên $A = 10$ cm $= 0{,}1$ m; $m = 0{,}2$ kg.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot 0{,}2\\cdot 6^2\\cdot 0{,}1^2 = 0{,}036\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 18 J và 36 J lớn gấp 500 đến 1000 lần, do không đổi $m$ ra kg và $A$ ra m; 0,018 J không đúng vì thay số đúng cho 0,036 J, không phải 0,018 J.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514469,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": "80",
+   "question": "Một vật dao động điều hòa khi qua vị trí có li độ 1cm thì có động năng gấp ba lần thế năng. Trong thời gian 0,4s vật đi được quãng đường 32 cm. Tốc độ trung bình của vật trong một chu kì dao động là bao nhiêu cm/s?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=W_đ+W_t$ và $W_t=\\dfrac12kx^2$, $W=\\dfrac12kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Tại $x=1$ cm có $W_đ=3W_t$ nên $W=4W_t$: $\\dfrac12kA^2=4\\cdot\\dfrac12kx^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=2|x|=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Mỗi chu kì vật đi được $4A=8$ cm; quãng đường $32$ cm $=4\\cdot8$ cm nên $0{,}4$ s ứng với $4$ chu kì: $T=\\dfrac{0{,}4}{4}=0{,}1$ s.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ trung bình trong một chu kì: $v_{tb}=\\dfrac{4A}{T}=\\dfrac{8}{0{,}1}=80$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $80$ cm/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514730,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218875367-hinh-4.png\" alt=\"Hình 4\" class=\"eq\" style=\"width:12.5px;height:41.1px\" />$m\\omega^2A^2$.",
+    "$m\\omega^2A$.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218875525-hinh-5.png\" alt=\"Hình 5\" class=\"eq\" style=\"width:12.5px;height:41.1px\" />$m\\omega A^2$.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218875678-hinh-6.png\" alt=\"Hình 6\" class=\"eq\" style=\"width:12.5px;height:41.1px\" />$m\\omega^2A$."
+   ],
+   "question": "Một vật nhỏ khối lượng m dao động điều hòa với phương trình li độ $x = A\\cos(\\omega t+\\varphi)$. Cơ năng của vật được xác định bởi biểu thức:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hòa bằng thế năng cực đại (ở biên): $W=\\dfrac12kA^2$, với $k=m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W=\\dfrac12m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p><p class=\"text-base leading-relaxed my-2\">B sai vì $m\\omega^2A$ là độ lớn cực đại của lực kéo về $F_{\\max}=m\\omega^2A$ (đơn vị N), không phải năng lượng.</p><p class=\"text-base leading-relaxed my-2\">C sai vì thiếu một bậc $\\omega$: $\\dfrac12m\\omega A^2$ không có đơn vị J.</p><p class=\"text-base leading-relaxed my-2\">D sai vì quên bình phương biên độ: $\\dfrac12m\\omega^2A$ có đơn vị N, không phải J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540141,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "$坿=\\frac{1}{2}mv2.$",
+    "$坿=\\frac{1}{2}kA2.$",
+    "$坿=\\frac{1}{2}mv.$",
+    "$坿=\\frac{1}{2}kx2.$"
+   ],
+   "question": "Một con lắc lò xo gồm một vật nặng có khối lượng  $m$  gắn vào một lò xo nằm ngang có độ cứng  $k$  dao động điều hòa với biên độ  $A$ . Khi vật ở vị trí có li độ  $x$  thì có vận tốc là  $v$ . Cơ năng của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo gồm động năng và thế năng đàn hồi, bảo toàn khi bỏ qua ma sát: $W=\\dfrac{1}{2}mv^2+\\dfrac{1}{2}kx^2=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B: $W=\\dfrac{1}{2}kA^2$ (ký hiệu W bị lỗi ký tự trong đề). Phương án A, C là dạng động năng, D là thế năng tại li độ $x$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540187,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": "2",
+   "question": "(TH) Cho con lắc lò xo đặt nằm ngang có độ cứng 10 N/m gắn với vật nặng 100 g. Kéo vật ra khỏi VTCB một đoạn  $\\sqrt3$  cm rồi truyền cho nó vận tốc 10 cm/s để hệ dao động điều hòa. Tính cơ năng của con lắc theo đơn vị mJ.<br>ĐS: 2",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}kA^2$, với $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ và $\\omega^2=\\dfrac{k}{m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega^2=\\dfrac{10}{0{,}1}=100\\ \\text{rad}^2/\\text{s}^2$</p><p class=\"text-base leading-relaxed my-2\">$A^2=(\\sqrt3)^2+\\dfrac{10^2}{100}=3+1=4\\ \\text{cm}^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=2\\ \\text{cm}=0{,}02\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}kA^2=\\dfrac{1}{2}\\cdot 10\\cdot 0{,}02^2=2\\cdot 10^{-3}\\ \\text{J}=2\\ \\text{mJ}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$ mJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540284,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Kết luận nào sau đây là đúng, kết luận nào là sai về một vật dao động điều hòa",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi vật qua vị trí biên thì li độ của vật cực đại",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ của vật bằng không khi vật qua vị trí biên",
+     "answer": true
+    },
+    {
+     "text": "Động năng của vật cực đại bằng cơ năng khi vật qua vị trí cân bằng",
+     "answer": true
+    },
+    {
+     "text": "Cơ năng của vật cũng biến thiên điều hòa theo thời gian",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động: $x = A\\cos(\\omega t+\\varphi)$, vận tốc $v = -A\\omega\\sin(\\omega t+\\varphi)$. Khi bỏ qua ma sát, cơ năng bảo toàn: $W = \\frac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Tại vị trí biên, $|x| = A$ là giá trị lớn nhất của li độ.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Hệ thức độc lập: $v^2 = \\omega^2(A^2 - x^2)$. Tại biên $x = \\pm A$ nên $v = 0$.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Tại vị trí cân bằng $x = 0$ nên thế năng $W_t = 0$, do đó $W_{đ,max} = W$. Cụ thể: $W_{đ,max} = \\frac{1}{2}mv_{max}^2 = \\frac{1}{2}m\\omega^2A^2 = W$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Cơ năng $W = \\frac{1}{2}m\\omega^2A^2$ không phụ thuộc thời gian, luôn không đổi. Chỉ động năng và thế năng biến thiên điều hòa (với tần số gấp đôi tần số dao động).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540314,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": "25",
+   "question": "Một con lắc lò xo gồm lò xo nhẹ và vật nhỏ khối lượng  $100g$ đang dao động điều hòa theo phương ngang, mốc tính thế năng tại vị trí cân bằng. Từ thời điểm  $t_1= 0$  đến  $t_2=t_1+\\frac{\\pi }{48}s$ , động năng của con lắc tăng từ  $0,96 J$  đến giá trị cực đại rồi giảm về  $0,64 J$ . Ở thời điểm $t_2$, thế năng của con lắc bằng  $0,64 J$ . Biên độ dao động của con lắc là bao nhiêu cm? (Làm tròn kết quả đến chữ số phần đơn vị)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=W_d+W_t$ bảo toàn. Tại $t_2$: $W_d=W_t=0{,}64\\ \\text{J}$ nên $W=1{,}28\\ \\text{J}$ và $|x_2|=\\dfrac{A}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1$: $W_d=0{,}96\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_t=0{,}32\\ \\text{J}=\\dfrac{W}{4}$ nên $|x_1|=\\dfrac{A}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Động năng đạt cực đại (vật qua VTCB) giữa hai thời điểm: góc quay là $\\dfrac{\\pi}{6}+\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{12}$, tức $\\omega\\cdot\\dfrac{\\pi}{48}=\\dfrac{5\\pi}{12}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega=20\\ \\text{rad/s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k=m\\omega^2=0{,}1\\cdot 400=40\\ \\text{N/m}$</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}kA^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=\\sqrt{\\dfrac{2W}{k}}=\\sqrt{\\dfrac{2\\cdot 1{,}28}{40}}\\approx 0{,}253\\ \\text{m}\\approx 25\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $25$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540345,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": "0,1",
+   "question": "Một con lắc lò xo dao động điều hòa, lò xo có độ cứng k = 100 N/m , con lắc có cơ năng W = 0,5 J. Biên độ dao động của con lắc có giá trị là bao nhiêu mét ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng con lắc lò xo $W=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A=\\sqrt{\\dfrac{2W}{k}}=\\sqrt{\\dfrac{2\\cdot 0{,}5}{100}}=0{,}1\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}1$ m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540631,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$4,5 J$ .",
+    "$5,5 J$ .",
+    "$3,5 J$ .",
+    "$2,5 J$ ."
+   ],
+   "question": "Một con lắc lò xo có độ cứng  $900 N/m$  dao động với biên độ là  $10 cm$ . Cơ năng của con lắc trong quá trình dao động có giá trị là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc lò xo dao động điều hoà không ma sát thì cơ năng bảo toàn và bằng thế năng cực đại ở biên: $W=\\frac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $A=10$ cm $=0{,}1$ m.</p><p class=\"text-base leading-relaxed my-2\">$W=\\frac{1}{2}\\cdot 900\\cdot 0{,}1^2=4{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $5{,}5$ J, $3{,}5$ J, $2{,}5$ J không bằng $\\frac{1}{2}kA^2=4{,}5$ J (kiểm lại: $450\\cdot 0{,}01=4{,}5$), và không có phép tính nào theo dữ kiện đề cho ra các số này.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540820,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "vận tốc không đổi.",
+    "vận tốc giảm dần.",
+    "động năng tăng dần.",
+    "thế năng tăng dần."
+   ],
+   "question": "Một con lắc đơn dao động điều hoà từ vị trí biên độ cực đại đến vị trí cân bằng có:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi con lắc đơn dao động điều hòa, cơ năng được bảo toàn (bỏ qua ma sát, lực cản), nên động năng và thế năng luôn chuyển hóa lẫn nhau: $W_{đ}+W_{t}=W=\\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Từ vị trí biên (vị trí biên độ cực đại) về vị trí cân bằng, vật chuyển động từ độ cao cực đại xuống độ cao thấp nhất, nên độ cao giảm và thế năng $W_{t}=mgh$ giảm dần.</p><p class=\"text-base leading-relaxed my-2\">Vì cơ năng bảo toàn, thế năng giảm thì động năng tăng: $W_{đ}=W-W_{t}$ tăng dần. Vận tốc cũng tăng dần (vì $W_{đ}=\\dfrac{1}{2}mv^{2}$), tới vị trí cân bằng đạt giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: động năng tăng dần, đáp án C đúng; vận tốc không đổi (A) sai, vận tốc giảm dần (B) sai, thế năng tăng dần (D) sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550874,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "$T$",
+    "$2T$",
+    "$T/2$",
+    "$T/4$"
+   ],
+   "question": "Vật dao động điều hoà với chu kì $T$. Động năng của vật biến thiên tuần hoàn với chu kì",
+   "difficulty": "de",
+   "explanation": "$E_d$ chứa góc $2(\\omega t+\\varphi)$ nên tần số góc $2\\omega$, chu kì $T/2$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Quên rằng trong một chu kì vật qua VTCB hai lần nên động năng đạt cực đại hai lần.",
+    "B": "Đi ngược chiều: năng lượng biến thiên nhanh gấp đôi li độ, không chậm hơn.",
+    "D": "Lấy khoảng thời gian giữa hai lần liên tiếp $E_d=E_t$ làm chu kì của động năng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550875,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "$x=\\pm A/2$",
+    "$x=\\pm A$",
+    "$x=\\pm A/\\sqrt{2}$",
+    "$x=\\pm A\\sqrt{3}/2$"
+   ],
+   "question": "Vật dao động điều hoà với biên độ $A$. Động năng bằng thế năng khi li độ của vật là",
+   "difficulty": "de",
+   "explanation": "$E_d=E_t$ nghĩa là $A^2-x^2=x^2$, nên $x^2=A^2/2$, tức $x=\\pm A/\\sqrt{2}$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Chia đôi biên độ thay vì chia căn hai; tại $x=\\pm A/2$ thì $E_d=3E_t$.",
+    "B": "Ở biên $v=0$ nên động năng bằng không, còn thế năng bằng toàn bộ cơ năng.",
+    "D": "Tại $x=\\pm A\\sqrt{3}/2$ thế năng gấp ba động năng, chưa bằng nhau."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550876,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$x=\\pm\\frac{A}{n+1}$",
+    "$x=\\pm A\\sqrt{n+1}$",
+    "$x=\\pm\\frac{A}{\\sqrt{n}}$",
+    "$x=\\pm\\frac{A}{\\sqrt{n+1}}$"
+   ],
+   "question": "Vật dao động điều hoà với biên độ $A$. Khi động năng bằng $n$ lần thế năng ($n\\gt 0$) thì li độ của vật là",
+   "difficulty": "trung-binh",
+   "explanation": "Từ $A^2-x^2=nx^2$ suy ra $x^2=A^2/(n+1)$, tức $x=\\pm A/\\sqrt{n+1}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Giải ra $x^2=A^2/(n+1)$ nhưng quên lấy căn khi tìm $x$.",
+    "B": "Đảo tử và mẫu, cho $|x|>A$ là vô lí vì li độ không vượt biên độ.",
+    "C": "Viết $A^2=nx^2$, quên phần thế năng: cơ năng gồm $(n+1)$ phần thế năng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550877,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$T=2\\pi\\sqrt{\\frac{m}{k}}$",
+    "$T=2\\pi\\sqrt{\\frac{k}{m}}$",
+    "$T=\\frac{1}{2\\pi}\\sqrt{\\frac{m}{k}}$",
+    "$T=2\\pi\\frac{m}{k}$"
+   ],
+   "question": "Chu kì dao động của con lắc lò xo có độ cứng $k$, vật khối lượng $m$ là",
+   "difficulty": "de",
+   "explanation": "Bài cho $\\omega=\\sqrt{k/m}$ nên $T=2\\pi/\\omega=2\\pi\\sqrt{m/k}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Đảo $m$ và $k$, viết thành nghịch đảo của $\\omega$ nhân $2\\pi$; vật nặng hơn phải có chu kì lớn hơn.",
+    "C": "Lẫn với dạng công thức tần số, vốn có $\\frac{1}{2\\pi}$ đứng trước.",
+    "D": "Bỏ mất dấu căn bậc hai, trong khi $T=2\\pi/\\omega$ với $\\omega=\\sqrt{k/m}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550878,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "biên độ và độ cứng",
+    "khối lượng và độ cứng",
+    "cách kích thích và khối lượng",
+    "biên độ và khối lượng"
+   ],
+   "question": "Chu kì dao động của con lắc lò xo nằm ngang, bỏ qua ma sát, phụ thuộc vào",
+   "difficulty": "de",
+   "explanation": "$T=2\\pi\\sqrt{m/k}$ chỉ phụ thuộc $m$ và $k$, không phụ thuộc biên độ hay cách kích thích.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lẫn với cơ năng: biên độ quyết định $W$ chứ không ảnh hưởng chu kì $T=2\\pi\\sqrt{m/k}$.",
+    "C": "Cách kích thích chỉ quyết định biên độ và pha ban đầu, không làm đổi chu kì.",
+    "D": "Tưởng kéo xa thì chu kì đổi, nhưng vật đi nhanh hơn bù quãng dài hơn nên $T$ giữ nguyên."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550880,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$W/4$",
+    "$W/2$",
+    "$3W/4$",
+    "$W/\\sqrt{2}$"
+   ],
+   "question": "Vật dao động điều hoà có cơ năng $W$, biên độ $A$. Khi vật ở li độ $x=A/2$ thì thế năng bằng",
+   "difficulty": "trung-binh",
+   "explanation": "$E_t/W=x^2/A^2=1/4$, nên $E_t=W/4$ và $E_d=3W/4$.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "B": "Coi li độ bằng nửa biên độ thì năng lượng chia đôi, quên $E_t$ tỉ lệ $x^2$.",
+    "C": "Lẫn thế năng với động năng; tại $x=A/2$ động năng mới bằng $3W/4$.",
+    "D": "Lấy căn tỉ số $x/A$ thay vì bình phương tỉ số đó."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550882,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Một vật dao động điều hoà với tần số $f$, bỏ qua ma sát. Xét sự biến thiên theo thời gian của thế năng $E_t$ và động năng $E_d$.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$E_t$ và $E_d$ biến thiên tuần hoàn với tần số $2f$.",
+     "answer": true
+    },
+    {
+     "text": "$E_t$ và $E_d$ biến thiên cùng pha với nhau.",
+     "answer": false
+    },
+    {
+     "text": "Có những khoảng thời gian $E_t$ và $E_d$ cùng tăng.",
+     "answer": false
+    },
+    {
+     "text": "Tổng $E_t+E_d$ không đổi theo thời gian.",
+     "answer": true
+    }
+   ],
+   "explanation": "Năng lượng có tần số góc $2\\omega$, tần số $2f$, và ngược pha nhau nên không bao giờ cùng tăng; tổng là cơ năng không đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Thế năng cực đại ở cả hai biên trong một chu kì nên tần số năng lượng là $2f$, không thể coi là sai.",
+    "1": "Dấu trước $\\cos2\\alpha$ trong hai biểu thức ngược nhau nên chúng ngược pha, không cùng pha.",
+    "2": "Tổng hai đại lượng không đổi nên một cái tăng thì cái kia buộc phải giảm.",
+    "3": "Bỏ qua ma sát thì cơ năng bảo toàn, đồ thị $W(t)$ nằm ngang, không thể coi là sai."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550885,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Một vật dao động điều hoà với biên độ $A$, chu kì $T$, mốc thế năng tại VTCB. Xét các vị trí đặc biệt trong một chu kì.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Trong một chu kì, động năng bằng thế năng 4 lần.",
+     "answer": true
+    },
+    {
+     "text": "Trong một chu kì, động năng đạt cực đại 2 lần.",
+     "answer": true
+    },
+    {
+     "text": "Tại $x=\\pm A/2$, động năng bằng thế năng.",
+     "answer": false
+    },
+    {
+     "text": "Tại $x=\\pm A/2$, động năng bằng ba lần thế năng.",
+     "answer": true
+    }
+   ],
+   "explanation": "$E_d=E_t$ tại $\\pm A/\\sqrt{2}$, mỗi li độ qua 2 lần nên 4 lần; $E_d$ cực đại khi qua VTCB, 2 lần; tại $\\pm A/2$ thì $E_d=3E_t$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Có hai li độ $\\pm A/\\sqrt{2}$, mỗi li độ vật đi qua hai lần nên tổng là 4 lần.",
+    "1": "Mỗi chu kì vật qua VTCB hai lần, mỗi lần động năng cực đại, không thể coi là sai.",
+    "2": "Lẫn $A/2$ với $A/\\sqrt{2}$; tại $x=A/2$ thì $E_t=W/4$, chưa bằng nửa cơ năng.",
+    "3": "$E_t/W=(1/2)^2=1/4$ nên $E_d=3W/4=3E_t$, không thể coi là sai."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552506,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Một vật dao động điều hoà với tần số $f$, bỏ qua ma sát. Xét sự biến thiên theo thời gian của thế năng $E_t$ và động năng $E_d$.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$E_t$ và $E_d$ biến thiên cùng pha với nhau.",
+     "answer": false
+    },
+    {
+     "text": "$E_t$ và $E_d$ biến thiên tuần hoàn với tần số $2f$.",
+     "answer": true
+    },
+    {
+     "text": "Tổng $E_t+E_d$ không đổi theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Có những khoảng thời gian $E_t$ và $E_d$ cùng tăng.",
+     "answer": false
+    }
+   ],
+   "explanation": "Năng lượng có tần số góc $2\\omega$, tần số $2f$, và ngược pha nhau nên không bao giờ cùng tăng; tổng là cơ năng không đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Dấu trước $\\cos2\\alpha$ trong hai biểu thức ngược nhau nên chúng ngược pha, không cùng pha.",
+    "1": "Thế năng cực đại ở cả hai biên trong một chu kì nên tần số năng lượng là $2f$, không thể coi là sai.",
+    "2": "Bỏ qua ma sát thì cơ năng bảo toàn, đồ thị $W(t)$ nằm ngang, không thể coi là sai.",
+    "3": "Tổng hai đại lượng không đổi nên một cái tăng thì cái kia buộc phải giảm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552509,
+  "chu_de": "Năng lượng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng trong dao động điều hoà",
+   "question": "Một vật dao động điều hoà với biên độ $A$, chu kì $T$, mốc thế năng tại VTCB. Xét các vị trí đặc biệt trong một chu kì.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Trong một chu kì, động năng đạt cực đại 2 lần.",
+     "answer": true
+    },
+    {
+     "text": "Tại $x=\\pm A/2$, động năng bằng thế năng.",
+     "answer": false
+    },
+    {
+     "text": "Trong một chu kì, động năng bằng thế năng 4 lần.",
+     "answer": true
+    },
+    {
+     "text": "Tại $x=\\pm A/2$, động năng bằng ba lần thế năng.",
+     "answer": true
+    }
+   ],
+   "explanation": "$E_d=E_t$ tại $\\pm A/\\sqrt{2}$, mỗi li độ qua 2 lần nên 4 lần; $E_d$ cực đại khi qua VTCB, 2 lần; tại $\\pm A/2$ thì $E_d=3E_t$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Mỗi chu kì vật qua VTCB hai lần, mỗi lần động năng cực đại, không thể coi là sai.",
+    "1": "Lẫn $A/2$ với $A/\\sqrt{2}$; tại $x=A/2$ thì $E_t=W/4$, chưa bằng nửa cơ năng.",
+    "2": "Có hai li độ $\\pm A/\\sqrt{2}$, mỗi li độ vật đi qua hai lần nên tổng là 4 lần.",
+    "3": "$E_t/W=(1/2)^2=1/4$ nên $E_d=3W/4=3E_t$, không thể coi là sai."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
