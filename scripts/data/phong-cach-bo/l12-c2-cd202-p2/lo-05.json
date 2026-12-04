@@ -1,0 +1,84 @@
+[
+ {
+  "id": 1552125,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Đun liên tục một khối nước đá ở −10 °C bằng bếp có công suất không đổi cho tới khi nước hoá hơi hết. Đồ thị nhiệt độ $t$ theo thời gian $\\tau$ có hai đoạn nằm ngang.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Đoạn nằm ngang thứ nhất, ở 0 °C, ứng với lúc nước đá đang tan.",
+     "answer": true
+    },
+    {
+     "text": "Trên các đoạn nghiêng, nhiệt nhận vào làm tăng nhiệt độ của chất.",
+     "answer": true
+    },
+    {
+     "text": "Đoạn nằm ngang thứ hai, ở 100 °C, ứng với lúc nước nóng chảy lần thứ hai.",
+     "answer": false
+    },
+    {
+     "text": "Trên hai đoạn nằm ngang, bếp đã ngừng truyền nhiệt cho chất.",
+     "answer": false
+    }
+   ],
+   "explanation": "Đoạn ngang thấp là nóng chảy, đoạn ngang cao là sôi (hoá hơi), đoạn nghiêng là đổi nhiệt độ. Bếp vẫn cấp nhiệt suốt quá trình.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Đá tan ở 0 °C với nhiệt độ không đổi, nên đoạn ngang ở 0 °C đúng là lúc nóng chảy.",
+    "1": "Đoạn nghiêng cho thấy nhiệt độ đang tăng, nên nhiệt nhận vào đúng là dùng để tăng nhiệt độ.",
+    "2": "Một chất chỉ nóng chảy ở một nhiệt độ; đoạn ngang ở 100 °C là lúc nước sôi, tức hoá hơi.",
+    "3": "Nhiệt kế đứng yên vì nhiệt dùng để chuyển thể; nếu bếp ngừng cấp nhiệt thì chất không thể tan hay sôi tiếp."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552136,
+  "chu_de": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Đun khối lượng $m_1$ nước đã sôi ở 100 °C bằng bếp có oát kế chỉ $P$. Sau thời gian $\\tau$, nước còn lại khối lượng $m_2$. Bình hở và không có nước trào ra ngoài.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khối lượng nước đã hoá hơi là $m = m_1 - m_2$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt hoá hơi riêng tính được là $L = \\dfrac{P\\tau}{m_1}$.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt lượng bếp đã truyền là $Q = P\\tau$.",
+     "answer": true
+    },
+    {
+     "text": "Có thể dùng $Q = mc\\Delta t$ để tính nhiệt hoá hơi, vì nước đang ở 100 °C.",
+     "answer": false
+    }
+   ],
+   "explanation": "$L = \\dfrac{Q}{m}$ chỉ tính cho phần đã hoá hơi $m_1 - m_2$. Khi sôi nhiệt độ không đổi nên không dùng $Q = mc\\Delta t$.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Bình hở và không có nước trào ra, nên phần khối lượng hụt đi đúng bằng phần đã hoá hơi.",
+    "1": "Dùng nhầm khối lượng ban đầu $m_1$, trong khi $L$ chỉ tính cho phần đã hoá hơi $m_1 - m_2$.",
+    "2": "Bếp cấp nhiệt với công suất không đổi đọc trên oát kế, nên nhiệt lượng bằng công suất nhân thời gian.",
+    "3": "Khi sôi nhiệt độ đứng ở 100 °C, $\\Delta t = 0$ nên $mc\\Delta t$ bằng 0; phải dùng $Q = Lm$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

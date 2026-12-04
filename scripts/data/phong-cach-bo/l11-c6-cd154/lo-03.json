@@ -1,0 +1,806 @@
+[
+ {
+  "id": 3520,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 1,
+   "options": [
+    "Tần số dao động.",
+    "Chu kì dao động.",
+    "Pha ban đầu.",
+    "Tần số góc."
+   ],
+   "question": "<p>Đối với dao động điều hòa, khoảng thời gian ngắn nhất để trạng thái dao động lặp lại như cũ được gọi là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì $T$ là khoảng thời gian ngắn nhất để vật thực hiện một dao động toàn phần. Tần số $f$ là số dao động trong 1 giây, $\\varphi$ là pha ban đầu (trong khoảng $(-\\pi;\\pi]$), $\\omega$ là tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn tần số với chu kì: tần số là số dao động trong 1 giây, không phải thời gian lặp lại.",
+    "C": "Nhầm pha ban đầu với chu kì: $\\varphi$ cho trạng thái lúc $t=0$, không đo khoảng thời gian.",
+    "D": "Lẫn tần số góc $\\omega$ (rad/s) với chu kì $T$ (s): $\\omega$ không phải khoảng thời gian."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3522,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{\\pi}{3}$ rad.",
+    "$\\dfrac{5\\pi}{6}$ rad.",
+    "$-\\dfrac{\\pi}{3}$ rad.",
+    "$\\dfrac{\\pi}{6}$ rad."
+   ],
+   "question": "<p>Một vật dao động điều hòa theo phương trình $x=4\\cos\\left(5\\pi t+\\dfrac{\\pi}{3}\\right)$ (cm, s). Pha ban đầu của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha ban đầu là giá trị của pha tại $t=0$, tức hằng số cộng trong ngoặc của $x=A\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $x=4\\cos\\left(5\\pi t+\\dfrac{\\pi}{3}\\right)$: $\\varphi=\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $-\\dfrac{\\pi}{3}$ sai dấu. $\\dfrac{5\\pi}{6}$ và $\\dfrac{\\pi}{6}$ không xuất hiện trong phương trình.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đọc nhầm số liệu: lấy hệ số $5\\pi$ trộn với $\\pi/3$ rồi tính ra $5\\pi/6$ không có cơ sở.",
+    "C": "Đổi dấu pha ban đầu: phương trình có dấu cộng nên $\\varphi$ dương, không phải $-\\frac{\\pi}{3}$.",
+    "D": "Tự chia đôi $\\frac{\\pi}{3}$: pha ban đầu đọc trực tiếp từ phương trình, không cần biến đổi."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3523,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "$\\pi$ rad.",
+    "$2\\pi$ rad.",
+    "$1{,}5\\pi$ rad.",
+    "$0{,}5\\pi$ rad."
+   ],
+   "question": "<p>Một vật dao động điều hòa theo phương trình $x=3\\cos\\left(\\pi t+\\dfrac{\\pi}{2}\\right)$ (cm, s). Pha dao động tại thời điểm $t=1$ s là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha dao động tại $t=1$ s là $\\pi\\cdot1+\\dfrac{\\pi}{2}=\\dfrac{3\\pi}{2}=1{,}5\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót pha ban đầu: chỉ tính $\\omega t=\\pi$ mà quên cộng $\\frac{\\pi}{2}$.",
+    "B": "Cộng nhầm: lấy $\\pi+\\pi$ thay vì $\\pi+\\frac{\\pi}{2}$, tức đưa pha ban đầu sai thành $\\pi$.",
+    "D": "Bỏ sót $\\omega t$: chỉ lấy pha ban đầu $\\frac{\\pi}{2}$ mà không cộng $\\pi\\cdot1$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3524,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 3,
+   "options": [
+    "Cùng pha.",
+    "Lệch pha $\\dfrac{\\pi}{3}$.",
+    "Lệch pha $\\dfrac{\\pi}{2}$.",
+    "Ngược pha."
+   ],
+   "question": "<p>Hai dao động điều hòa cùng phương có phương trình $x_1=A\\cos\\left(\\omega t+\\dfrac{\\pi}{3}\\right)$ và $x_2=A\\cos\\left(\\omega t-\\dfrac{2\\pi}{3}\\right)$. Hai dao động này</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch pha $\\Delta\\varphi=\\varphi_1-\\varphi_2=\\dfrac{\\pi}{3}-\\left(-\\dfrac{2\\pi}{3}\\right)=\\pi$ nên hai dao động ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn hiệu pha với trường hợp cùng pha: không tính $\\varphi_1-\\varphi_2$ có cộng thêm $\\dfrac{2\\pi}{3}$.",
+    "B": "Quên đổi dấu khi trừ pha âm: lấy $\\dfrac{\\pi}{3}$ thay vì cộng với $\\dfrac{2\\pi}{3}$.",
+    "C": "Lẫn độ lệch pha $\\dfrac{\\pi}{2}$ (vuông pha) với $\\pi$; cộng sai hai góc pha ban đầu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3525,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 3,
+   "options": [
+    "Li độ.",
+    "Pha.",
+    "Pha ban đầu.",
+    "Độ lệch pha."
+   ],
+   "question": "<p>Đại lượng nào dưới đây đặc trưng cho độ lệch về thời gian giữa hai dao động điều hòa cùng chu kì?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em class=\"italic\">Đề gốc không kèm lời giải, đây là kiến thức chuẩn của bài:</em> độ lệch pha là đại lượng không đổi theo thời gian, đặc trưng cho độ lệch về thời gian giữa hai dao động điều hòa cùng chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn li độ (vị trí tức thời) với đại lượng đặc trưng cho độ lệch thời gian giữa hai dao động.",
+    "B": "Nhầm pha tại thời điểm $t$ (thay đổi theo thời gian) với hiệu pha không đổi giữa hai dao động.",
+    "C": "Lẫn pha ban đầu của một dao động với hiệu số pha giữa hai dao động."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3527,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "Đặc tính của hệ dao động.",
+    "Biên độ của vật dao động.",
+    "Gốc thời gian và chiều dương của hệ toạ độ.",
+    "Vận tốc ban đầu."
+   ],
+   "question": "<p>Pha ban đầu của vật dao động điều hoà phụ thuộc vào</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em class=\"italic\">Đề gốc không kèm lời giải, đây là kiến thức chuẩn của bài:</em> pha ban đầu phụ thuộc vào cách chọn gốc thời gian ($t=0$) và chiều dương của trục toạ độ, không phụ thuộc đặc tính hệ (đó là của $\\omega$) hay biên độ $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn pha ban đầu với tần số góc $\\omega$, vốn do đặc tính hệ quyết định.",
+    "B": "Lẫn pha ban đầu $\\varphi$ với biên độ $A$, hai đại lượng độc lập về nguồn gốc.",
+    "D": "Nhầm vận tốc ban đầu (cách kích thích, quyết định $A$) với yếu tố chọn mốc thời gian."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3528,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "Tần số góc $\\omega$ tuỳ thuộc vào đặc điểm của hệ.",
+    "Biên độ $A$ tuỳ thuộc vào cách kích thích.",
+    "Pha ban đầu $\\varphi$ chỉ tuỳ thuộc vào gốc thời gian.",
+    "Biên độ $A$ không tuỳ thuộc vào gốc thời gian."
+   ],
+   "question": "<p>Phương trình của một vật dao động điều hoà có dạng $x=A\\cos(\\omega t+\\varphi)$. Phát biểu nào sau đây là <strong class=\"font-bold\">sai</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em class=\"italic\">Đề gốc không kèm lời giải, đây là kiến thức chuẩn của bài:</em> pha ban đầu $\\varphi$ không chỉ phụ thuộc gốc thời gian mà còn phụ thuộc cả chiều dương đã chọn của trục toạ độ, nên phát biểu này thiếu và sai.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: $\\omega=\\sqrt{k/m}$ do cấu tạo của hệ quyết định.",
+    "B": "Phát biểu này đúng: biên độ do năng lượng cung cấp lúc kích thích ban đầu quyết định.",
+    "D": "Phát biểu này đúng: đổi gốc thời gian chỉ dời pha, biên độ $A$ vẫn giữ nguyên."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3529,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 1,
+   "options": [
+    "Tần số và biên độ.",
+    "Pha ban đầu và biên độ.",
+    "Biên độ.",
+    "Tần số và pha ban đầu."
+   ],
+   "question": "<p>Khi thay đổi cách kích thích ban đầu để vật dao động thì đại lượng nào sau đây thay đổi?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay đổi cách kích thích ban đầu để vật dao động làm cho biên độ thay đổi, pha ban đầu thay đổi; tần số không đổi vì tần số phụ thuộc vào bản chất, cấu tạo của hệ dao động.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng cách kích thích làm đổi tần số, quên tần số chỉ do đặc tính hệ.",
+    "C": "Bỏ sót pha ban đầu: cách kích thích còn quyết định cả $\\varphi$, không chỉ biên độ.",
+    "D": "Lẫn tần số (do hệ quyết định) với biên độ, bỏ sót biên độ thay đổi theo kích thích."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3533,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 3,
+   "options": [
+    "Cứ sau một khoảng thời gian T thì vật lại trở về trạng thái ban đầu.",
+    "Cứ sau một khoảng thời gian T thì vận tốc của vật lại trở về giá trị ban đầu.",
+    "Cứ sau một khoảng thời gian T thì gia tốc của vật lại trở về giá trị ban đầu.",
+    "Cứ sau một khoảng thời gian T thì biên độ vật lại trở về giá trị ban đầu."
+   ],
+   "question": "<p>Trong dao động điều hoà, phát biểu nào sau đây là <strong class=\"font-bold\">không đúng</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><em class=\"italic\">Đề gốc không kèm lời giải, đây là kiến thức chuẩn của bài:</em> biên độ $A$ là hằng số không đổi theo thời gian (không phải đại lượng biến thiên rồi lặp lại theo chu kì như li độ, vận tốc, gia tốc), nên nói \"sau T biên độ trở về giá trị ban đầu\" là phát biểu không đúng bản chất.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: sau mỗi chu kì T vật lặp lại vị trí và chiều chuyển động như ban đầu.",
+    "B": "Phát biểu này đúng: $v=-\\omega A\\sin(\\omega t+\\varphi)$ là hàm tuần hoàn với chu kì T.",
+    "C": "Phát biểu này đúng: $a=-\\omega^2x$ cũng tuần hoàn theo T nên sau T gia tốc trở về giá trị cũ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3537,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 1,
+   "options": [
+    "4 cm.",
+    "6 cm.",
+    "5 cm.",
+    "6 m."
+   ],
+   "question": "<p>Một vật dao động điều hòa theo phương trình $x=6\\cos(4\\pi t)$ (cm, s). Biên độ dao động của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ là hệ số đứng trước hàm cos của $x=A\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $x=6\\cos(4\\pi t)$ (cm): $A=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4 chính là phần hệ số của $\\pi t$ (liên quan tần số), không phải biên độ. 6 m sai đơn vị: đề cho li độ theo cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đọc nhầm hệ số của $t$ trong pha (liên quan $\\omega=4\\pi$) thành biên độ.",
+    "C": "Lấy con số không có trong phương trình: biên độ là hệ số đứng ngay trước hàm cos.",
+    "D": "Sai đơn vị: phương trình cho li độ theo cm, không phải mét."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3538,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "6 Hz.",
+    "4 Hz.",
+    "2 Hz.",
+    "$4\\pi$ Hz."
+   ],
+   "question": "<p>Một vật dao động điều hòa theo phương trình $x=6\\cos(4\\pi t)$ (cm, s). Tần số dao động của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=A\\cos(\\omega t+\\varphi)$ đọc $\\omega$, rồi dùng $f=\\dfrac{\\omega}{2\\pi}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=4\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow f=\\dfrac{4\\pi}{2\\pi}=2$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4 Hz là $\\dfrac{4\\pi}{\\pi}$, chia cho $\\pi$ thay vì $2\\pi$. $4\\pi$ Hz là $\\omega$ (rad/s), chưa đổi sang tần số. 6 Hz là số lấy từ biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm biên độ với tần số: số đứng trước cos là $A$, không phải $f$.",
+    "B": "Bỏ $\\pi$ trong $\\omega=4\\pi$ rồi coi hệ số còn lại là tần số.",
+    "D": "Nhầm $\\omega$ với $f$: quên chia cho $2\\pi$ khi đổi từ tần số góc sang tần số."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3539,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "1 cm.",
+    "1,5 cm.",
+    "0,5 cm.",
+    "2 cm."
+   ],
+   "question": "<p>Một vật dao động điều hòa có phương trình $x=2\\cos\\left(2\\pi t-\\dfrac{\\pi}{6}\\right)$ (cm, s). Li độ của vật tại thời điểm $t=0{,}25$ s là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ tại thời điểm $t$: tính pha rồi thay vào hàm cos.</p><p class=\"text-base leading-relaxed my-2\">Pha: $2\\pi\\cdot0{,}25-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{6}=\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">$x=2\\cos\\dfrac{\\pi}{3}=2\\cdot\\dfrac{1}{2}=1$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2 cm chỉ đúng khi $\\cos=1$ (vật ở biên), còn pha $\\dfrac{\\pi}{3}$ cho $\\cos=0{,}5$. 1,5 cm và 0,5 cm cần $\\cos=0{,}75$ và $0{,}25$, không phải $0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Tính nhẩm giá trị cos của pha không chính xác, không dùng giá trị góc đặc biệt.",
+    "C": "Quên nhân biên độ: mới tính $\\cos$ của pha mà chưa nhân với $A$.",
+    "D": "Nhầm li độ tại $t$ với li độ cực đại: lấy $x=A$ mà không tính cos của pha."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3540,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "30 cm.",
+    "32 cm.",
+    "-3 cm.",
+    "-40 cm."
+   ],
+   "question": "<p>Chất điểm dao động điều hòa với phương trình $x=6\\cos\\left(10t-\\dfrac{3\\pi}{2}\\right)$ (cm, s). Li độ của chất điểm khi pha dao động bằng $\\dfrac{2\\pi}{3}$ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi đã biết pha thì thay thẳng vào hàm cos; mọi li độ đều có $|x|\\le A=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">$x=6\\cos\\dfrac{2\\pi}{3}=6\\cdot\\left(-\\dfrac{1}{2}\\right)=-3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 30 cm, 32 cm và $-40$ cm đều lớn hơn biên độ 6 cm, không thể là li độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Li độ vượt biên độ: quên $|x|\\le A$, lấy sai giá trị của cos pha.",
+    "B": "Thay pha sai, không tính $\\cos$ của pha rồi nhân $A$, nên được kết quả lớn hơn biên độ.",
+    "D": "Kết quả có độ lớn vượt biên độ: bỏ qua $|\\cos|\\le1$ nên $|x|$ không thể lớn hơn $A$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3541,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 1,
+   "options": [
+    "Biên độ dao động.",
+    "Tần số dao động.",
+    "Pha ban đầu.",
+    "Cơ năng toàn phần."
+   ],
+   "question": "<p>Trong một dao động điều hòa, đại lượng nào sau đây <strong class=\"font-bold\">không phụ thuộc</strong> vào điều kiện ban đầu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số dao động chỉ phụ thuộc bản chất, cấu tạo của hệ dao động, không phụ thuộc vào điều kiện kích thích ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm biên độ với đại lượng riêng của hệ: $A=\\sqrt{x_0^2+v_0^2/\\omega^2}$ phụ thuộc điều kiện ban đầu.",
+    "C": "Quên pha ban đầu $\\varphi$ được xác định từ $x_0$ và $v_0$ lúc $t=0$, nên phụ thuộc kích thích.",
+    "D": "Lẫn cơ năng với tần số: $W=\\frac12 kA^2$ chứa $A$, mà $A$ lại phụ thuộc kích thích ban đầu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3553,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "question": "<p>Cho hai dao động điều hoà có phương trình $x_1=A_1\\cos(\\omega t+\\varphi_1)$ và $x_2=A_2\\cos(\\omega t+\\varphi_2)$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu $\\varphi_1>\\varphi_2$ thì dao động 1 trễ pha hơn dao động 2.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $\\varphi_1<\\varphi_2$ thì dao động 1 sớm pha hơn dao động 2.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $\\varphi_1=\\varphi_2$ thì dao động 1 cùng (đồng) pha với dao động 2.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $\\varphi_1=\\varphi_2\\pm\\pi$ thì dao động 1 ngược pha với dao động 2.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Pha ban đầu lớn hơn thì dao động sớm pha hơn: $\\varphi_1\\gt\\varphi_2$ thì dao động 1 sớm pha hơn dao động 2, chứ không phải trễ pha.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\varphi_1\\lt\\varphi_2$ thì dao động 1 trễ pha hơn dao động 2, chứ không phải sớm pha.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta\\varphi=\\varphi_1-\\varphi_2=0$ thì hai dao động cùng pha.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta\\varphi=\\pm\\pi$ thì hai dao động ngược pha.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3564,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": "1",
+   "question": "<p>Một vật dao động điều hoà với phương trình $x=-2\\sin\\left(\\pi t+\\dfrac{\\pi}{6}\\right)$ (cm, s), li độ của vật ở thời điểm $t=1$ s là bao nhiêu cm? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t=1$ s vào phương trình $x=-2\\sin\\left(\\pi t+\\dfrac{\\pi}{6}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$x=-2\\sin\\left(\\pi+\\dfrac{\\pi}{6}\\right)=-2\\sin\\dfrac{7\\pi}{6}=-2\\cdot\\left(-\\dfrac{1}{2}\\right)=1$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3565,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": "5",
+   "question": "<p>Một vật dao động điều hòa với phương trình $x=10\\cos\\left(2\\pi t+\\dfrac{\\pi}{6}\\right)$ (cm). Li độ của vật khi pha dao động bằng $\\dfrac{\\pi}{3}$ là bao nhiêu cm? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ $x=A\\cos(\\text{pha})$; khi pha bằng $\\dfrac{\\pi}{3}$ thì $x=10\\cos\\dfrac{\\pi}{3}=10\\cdot\\dfrac{1}{2}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3566,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": "300",
+   "question": "<p>Một con ong mật đang bay tại chỗ trong không trung, đập cánh với tần số khoảng 300 Hz. Số dao động mà cánh ong mật thực hiện trong 1 giây là bao nhiêu? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số $f$ là số dao động toàn phần thực hiện trong 1 giây.</p><p class=\"text-base leading-relaxed my-2\">Cánh ong đập với tần số 300 Hz nên mỗi giây thực hiện $f=300$ dao động.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 300</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3628,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 1,
+   "options": [
+    "biên âm.",
+    "biên dương.",
+    "biên.",
+    "cân bằng."
+   ],
+   "question": "<p>Cho vật dao động điều hòa. Li độ đạt giá trị cực đại khi vật qua vị trí</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hòa: $x = A\\cos(\\omega t + \\varphi)$, với $A \\gt  0$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Vì $-1 \\le \\cos(\\omega t + \\varphi) \\le 1$ nên $-A \\le x \\le A$.</p><p class=\"text-base leading-relaxed my-2\">Li độ đạt giá trị cực đại khi $x_{max} = +A$, tức $\\cos(\\omega t + \\varphi) = 1$. Vị trí này là biên dương (vị trí biên ở phía dương của trục tọa độ).</p><p class=\"text-base leading-relaxed my-2\">Ở biên âm, $x = -A$ là giá trị nhỏ nhất của li độ. Ở vị trí cân bằng, $x = 0$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: li độ đạt giá trị cực đại khi vật qua vị trí <b>biên dương</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm giá trị cực đại với cực tiểu: biên âm cho $x=-A$, là giá trị nhỏ nhất.",
+    "C": "Chưa phân biệt dấu của hai biên: biên âm cũng là biên nhưng li độ lại cực tiểu.",
+    "D": "Lẫn li độ cực đại với vận tốc cực đại: tại vị trí cân bằng thì $x=0$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3630,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "biên âm.",
+    "biên dương.",
+    "biên.",
+    "cân bằng."
+   ],
+   "question": "<p>Cho vật dao động điều hòa. Vật cách xa vị trí cân bằng nhất khi vật qua vị trí</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng cách của vật tới vị trí cân bằng bằng độ lớn li độ $|x|$.</p><p class=\"text-base leading-relaxed my-2\">Trong dao động điều hòa, li độ thỏa mãn $-A \\le x \\le A$, với $A$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Do đó $|x|$ đạt giá trị lớn nhất bằng $A$ khi $x = A$ (biên dương) hoặc $x = -A$ (biên âm).</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng, $x = 0$ nên khoảng cách bằng $0$, nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Vậy vật cách xa vị trí cân bằng nhất khi qua vị trí biên. Đáp án C (biên) bao gồm cả biên âm và biên dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ xét một biên: biên dương cũng cách vị trí cân bằng xa như biên âm, $|x|=A$.",
+    "B": "Chỉ xét một biên: biên âm cũng cách vị trí cân bằng xa như biên dương, $|x|=A$.",
+    "D": "Lẫn khoảng cách xa nhất với gần nhất: tại vị trí cân bằng thì $x=0$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3656,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 3,
+   "options": [
+    "$T=\\frac{v_{max}}{A}$.",
+    "$T=\\frac{A}{v_{max}}$.",
+    "$T=\\frac{v_{max}}{2\\pi A}$.",
+    "$T=\\frac{2\\pi A}{v_{max}}$."
+   ],
+   "question": "<p>Một vật dao động điều hòa với biên độ $A$ và tốc độ cực đại $v_{max}$. Chu kỳ dao động của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dao động điều hòa $x=A\\cos(\\omega t+\\varphi)$, tốc độ $v=x'=-A\\omega\\sin(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ cực đại: $v_{max}=A\\omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega=\\dfrac{v_{max}}{A}$.</p><p class=\"text-base leading-relaxed my-2\">Chu kỳ liên hệ với tần số góc: $T=\\dfrac{2\\pi}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\dfrac{2\\pi}{v_{max}/A}=\\dfrac{2\\pi A}{v_{max}}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm $T$ với $\\omega$: lấy $\\frac{v_{max}}{A}$ chính là tần số góc, chưa đổi sang chu kỳ.",
+    "B": "Bỏ sót $2\\pi$ và nhầm công thức: $\\frac{A}{v_{max}}=\\frac{1}{\\omega}$, không phải chu kỳ $T$.",
+    "C": "Nhầm $T$ với $f$: $\\frac{v_{max}}{2\\pi A}$ là tần số, chưa lấy nghịch đảo thành chu kỳ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3696,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "question": "<p>Một chất điểm dao động điều hòa trên trục Ox có phương trình $x=8\\cos\\left(\\pi t+\\dfrac{\\pi}{4}\\right)$ (x tính bằng cm, t tính bằng s). Xét các phát biểu sau:</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Ở thời điểm ban đầu $t=0$ chất điểm chuyển động theo chiều âm của trục Ox.",
+     "answer": true
+    },
+    {
+     "text": "Chất điểm chuyển động trên đoạn thẳng dài 8 cm.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc cực đại của chất điểm có độ lớn xấp xỉ bằng $80\\ \\mathrm{cm/s^2}$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ của chất điểm tại vị trí cân bằng là $8\\ \\mathrm{cm/s}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ phương trình: $A=8$ cm, $\\omega=\\pi$ rad/s, $\\varphi=\\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t=0$: $x=8\\cos\\dfrac{\\pi}{4}\\gt 0$ và $v=-A\\omega\\sin\\dfrac{\\pi}{4}\\lt 0$ nên vật chuyển động theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chiều dài quỹ đạo $L=2A=16$ cm, chứ không phải 8 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $a_{max}=A\\omega^2=8\\pi^2\\approx 78{,}96\\ \\mathrm{cm/s^2}\\approx 80\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại vị trí cân bằng tốc độ cực đại $v_{max}=A\\omega=8\\pi\\approx 25{,}1\\ \\mathrm{cm/s}$, chứ không phải $8\\ \\mathrm{cm/s}$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3699,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "question": "<p>Một chất điểm dao động điều hoà trên đoạn thẳng dài 10 cm và thực hiện được 50 dao động trong thời gian 78,5 s. Xét các phát biểu sau:</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Biên độ dao động của chất điểm là $5\\ \\mathrm{cm}$.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc dao động của chất điểm là $4\\pi\\ \\mathrm{rad/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Vận tốc của chất điểm khi đi qua vị trí có li độ $x=-3\\ \\mathrm{cm}$ theo chiều hướng về vị trí cân bằng là $16\\ \\mathrm{cm/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để chất điểm đi hết chiều dài quỹ đạo là $\\dfrac{\\pi}{2}\\ \\mathrm{s}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì $T=\\dfrac{78{,}5}{50}=1{,}57\\ \\text{s}\\approx\\dfrac{\\pi}{2}$ s nên $\\omega=\\dfrac{2\\pi}{T}=4$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Quỹ đạo dài $10$ cm nên $A=\\dfrac{10}{2}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\omega=4$ rad/s chứ không phải $4\\pi$ rad/s (nhầm khi coi $T=0{,}5$ s).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $|v|=\\omega\\sqrt{A^2-x^2}=4\\sqrt{25-9}=16$ cm/s; tại $x=-3$ cm đi về vị trí cân bằng là đi theo chiều dương nên $v=16$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đi hết chiều dài quỹ đạo (từ biên này sang biên kia) mất $\\dfrac{T}{2}=\\dfrac{\\pi}{4}$ s, không phải $\\dfrac{\\pi}{2}$ s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684035,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "A = 5π m.",
+    "A= 5π cm.",
+    "A = 5 cm.",
+    "A = 5 m."
+   ],
+   "question": "Một vật dao động điều hòa theo phương trình x = 5cos(5πt) cm. Biên độ dao động của vật là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hoà $x=A\\cos(\\omega t+\\varphi)$ có $A$ là hệ số đứng trước hàm cosin.</p><p class=\"text-base leading-relaxed my-2\">So với $x=5\\cos(5\\pi t)$ cm, ta có $A=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $5\\pi$ là tần số góc $\\omega$ (rad/s) nên các phương án $5\\pi$ lấy nhầm $\\omega$ làm biên độ. Phương án D ghi $5$ m, sai đơn vị: đề cho $x$ tính bằng cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684038,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "A, f.",
+    "f, φ.",
+    "A, φ.",
+    "A, f, φ."
+   ],
+   "question": "Vật dao động điều hòa với biên độ, tần số và pha ban đầu lần lượt là A, f, φ. Đại lượng luôn dương trong ba đại lượng trên là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hòa: $x = A\\cos(\\omega t + \\varphi)$, với $A$ là biên độ, $\\omega = 2\\pi f$ là tần số góc, $\\varphi$ là pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $A$ là độ lệch cực đại so với vị trí cân bằng nên $A \\gt 0$ luôn luôn.</p><p class=\"text-base leading-relaxed my-2\">Tần số $f$ là số dao động toàn phần thực hiện trong một giây nên $f \\gt 0$ luôn luôn.</p><p class=\"text-base leading-relaxed my-2\">Pha ban đầu $\\varphi$ phụ thuộc vào cách chọn gốc thời gian và có thể dương, âm hoặc bằng 0 (thường lấy trong khoảng $-\\pi \\lt \\varphi \\leq \\pi$), nên không luôn dương.</p><p class=\"text-base leading-relaxed my-2\">Vậy đại lượng luôn dương trong ba đại lượng là $A$ và $f$. Đáp án: <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684043,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "chỉ phụ thuộc đặc tính của hệ, không phụ thuộc yếu tố bên ngoài.",
+    "chỉ phuộc thuộc gia tốc trọng trường.",
+    "chỉ phụ thuộc khối lượng vật dao động.",
+    "chỉ phụ thuộc yếu tố bên ngoài, không phụ thuộc đặc tính của hệ."
+   ],
+   "question": "Dao động tự do là dao động có chu kì",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Định nghĩa dao động tự do:</strong> Dao động tự do là dao động của hệ xảy ra khi hệ được kích thích ban đầu rồi để tự do, không chịu tác dụng của ngoại lực tuần hoàn.</p><p class=\"text-base leading-relaxed my-2\"><strong>Chu kì dao động tự do:</strong> Chu kì chỉ phụ thuộc vào các đặc tính riêng của hệ (ví dụ với con lắc lò xo $T=2\\pi\\sqrt{\\dfrac{m}{k}}$ chỉ phụ thuộc khối lượng $m$ và độ cứng $k$), không phụ thuộc vào yếu tố bên ngoài như biên độ ban đầu hay ngoại lực.</p><p class=\"text-base leading-relaxed my-2\"><strong>Xét các phương án:</strong></p><p class=\"text-base leading-relaxed my-2\">A. Đúng: chu kì chỉ phụ thuộc đặc tính của hệ.</p><p class=\"text-base leading-relaxed my-2\">B. Sai: chỉ với con lắc đơn mới phụ thuộc gia tốc trọng trường, và đây không phải tính chất chung.</p><p class=\"text-base leading-relaxed my-2\">C. Sai: chu kì không chỉ phụ thuộc khối lượng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai: đây là đặc điểm của dao động cưỡng bức, không phải dao động tự do.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684047,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "phụ thuộc vào cách chọn gốc tọa độ và gốc thời gian.",
+    "phụ thuộc vào cách kích thích vật dao động.",
+    "phụ thuộc vào tần số dao động.",
+    "phụ thuộc vào biên độ dao động."
+   ],
+   "question": "Pha ban đầu của một dao động điều hoà",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha ban đầu $\\varphi_0$ là pha của dao động tại thời điểm $t=0$, xác định từ $x$ và $v$ tại gốc thời gian.</p><p class=\"text-base leading-relaxed my-2\">A đúng: đổi gốc toạ độ hoặc gốc thời gian thì $\\varphi_0$ đổi.</p><p class=\"text-base leading-relaxed my-2\">B sai: cùng một cách kích thích nhưng chọn gốc thời gian khác thì $\\varphi_0$ khác, nên cách kích thích không quyết định $\\varphi_0$.</p><p class=\"text-base leading-relaxed my-2\">C sai: tần số do đặc tính của hệ, không liên quan tới $\\varphi_0$.</p><p class=\"text-base leading-relaxed my-2\">D sai: biên độ và pha ban đầu là hai đại lượng độc lập.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684048,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 0,
+   "options": [
+    "Dao động của vật trong chân không.",
+    "Dao động của vật trong nước.",
+    "Dao động của vật trong dầu.",
+    "Dao động của vật trong không khí."
+   ],
+   "question": "Sau khi được kích thích, một con lắc dao động trong môi trường nào sau đây thì được coi là dao động tự do lí tưởng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động tự do (lí tưởng) là dao động chỉ chịu tác dụng của nội lực của hệ, không có lực cản hay ngoại lực; khi đó tần số chỉ phụ thuộc đặc tính của hệ.</p><p class=\"text-base leading-relaxed my-2\">A đúng: trong chân không không có lực cản của môi trường.</p><p class=\"text-base leading-relaxed my-2\">B, C, D sai: nước, dầu, không khí đều gây lực cản làm dao động tắt dần.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684049,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "= 2πt + π  rad/s.",
+    "= π rad/s.",
+    "= 2π rad/s.",
+    "= 2πt rad/s."
+   ],
+   "question": "Một vật dao động điều hòa theo phương trình x = 10cos(2πt + π) cm. Tần số góc dao động của vật là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hòa có dạng tổng quát $x = A\\cos(\\omega t + \\varphi)$, trong đó $\\omega$ là tần số góc (rad/s), $\\varphi$ là pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">So sánh với phương trình đề bài $x = 10\\cos(2\\pi t + \\pi)$ cm, ta có $\\omega t = 2\\pi t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega = 2\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: tần số góc của vật là $\\omega = 2\\pi$ rad/s, đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684052,
+  "chu_de": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Li độ, biên độ, chu kì, tần số, pha ban đầu",
+   "answer": 2,
+   "options": [
+    "tần số góc.",
+    "biên độ.",
+    "chu kì.",
+    "tần số."
+   ],
+   "question": "Khoảng thời gian để vật thực hiện được một dao động toàn phần gọi là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng thời gian để vật thực hiện được một dao động toàn phần gọi là <b>chu kì</b>, kí hiệu $T$, đơn vị là giây (s).</p><p class=\"text-base leading-relaxed my-2\">Các đại lượng còn lại không đúng: tần số góc $\\omega$ có đơn vị rad/s; biên độ $A$ là độ lệch cực đại so với vị trí cân bằng; tần số $f$ là số dao động toàn phần thực hiện trong một giây, với $f = \\dfrac{1}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

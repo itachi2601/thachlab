@@ -1,0 +1,105 @@
+[
+ {
+  "id": 1551522,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề, đáp án đúng ($v_y=gt$); lời giải một dòng không tách bước, không có dòng chốt 'Chọn A.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo phương thẳng đứng vật rơi tự do không vận tốc đầu nên $v_y=gt$, là hàm bậc nhất của $t$, tức tăng đều theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $v_x=v_0$ không đổi; $v=\\sqrt{v_0^2+(gt)^2}$ và $y=\\dfrac12gt^2$ đều không phải hàm bậc nhất của $t$ nên không tăng đều.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551527,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B6"
+  ],
+  "ly_do": "Đáp án đúng ($\\sqrt{v_0^2+2gh}$) nhưng lời giải thiếu dòng chốt; đáp án đúng đặt ở A giống câu 1551522, rải lại sang C.",
+  "moi": {
+   "options": [
+    "$v_{cd}=v_0+\\sqrt{2gh}$",
+    "$v_{cd}=\\sqrt{v_0^2+gh}$",
+    "$v_{cd}=\\sqrt{v_0^2+2gh}$",
+    "$v_{cd}=\\sqrt{2gh}$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi chạm đất, thành phần thẳng đứng $v_y=\\sqrt{2gh}$ còn thành phần ngang vẫn là $v_x=v_0$.</p><p class=\"text-base leading-relaxed my-2\">Hai thành phần vuông góc nên $v_{cd}=\\sqrt{v_x^2+v_y^2}=\\sqrt{v_0^2+2gh}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A cộng đại số hai thành phần vuông góc; B thiếu hệ số 2 ở $v_y^2=2gh$; D bỏ quên thành phần ngang $v_0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cộng đại số hai vectơ vuông góc; độ lớn phải cộng theo định lí Pitago.",
+    "B": "Thiếu hệ số 2: khi chạm đất $v_y^2=2gh$.",
+    "D": "Chỉ tính thành phần thẳng đứng, bỏ quên thành phần ngang $v_0$ vẫn còn nguyên khi chạm đất."
+   }
+  }
+ },
+ {
+  "id": 1551528,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án D đúng ($y=\\dfrac{g}{2v_0^2}x^2$); lời giải ngắn một câu, thiếu dòng chốt và phân tích nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=v_0t$ suy ra $t=\\dfrac{x}{v_0}$.</p><p class=\"text-base leading-relaxed my-2\">Thế vào $y=\\dfrac12gt^2$: $y=\\dfrac12g\\dfrac{x^2}{v_0^2}=\\dfrac{g}{2v_0^2}x^2$ (quỹ đạo là một nhánh parabol).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên bình phương $v_0$; B đảo tử và mẫu; C quên bình phương $x$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551531,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bốn ý đúng-sai chuẩn (2 đúng, 2 sai); lời giải gộp một đoạn, chưa tách a) b) c) d) theo QUY-TAC-LOI-GIAI mục 7.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phần rơi theo phương đứng của hai viên giống hệt nhau nên tại mỗi thời điểm chúng ở cùng độ cao.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hai viên chạm sàn cùng lúc; thời gian rơi $t=\\sqrt{\\dfrac{2h}{g}}$ chỉ phụ thuộc độ cao, không phụ thuộc quãng đường.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hai viên luôn ngang nhau chứng tỏ chuyển động ngang không ảnh hưởng chuyển động rơi theo phương thẳng đứng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Gạt mạnh hơn chỉ tăng $v_0$, tức tăng tầm xa; thời gian rơi $\\sqrt{\\dfrac{2h}{g}}$ không đổi.</p>"
+  }
+ },
+ {
+  "id": 1551533,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nội dung đúng; lời giải chưa tách từng ý a)–d) có kết luận Đúng/Sai riêng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trọng lực hướng xuống nên chỉ gây gia tốc theo Oy: $a_x=0$, $a_y=g$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo Oy vật rơi tự do không vận tốc đầu nên $v_y=gt$ và $y=\\dfrac12gt^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Theo Ox chuyển động thẳng đều nên $x=v_0t$, không phải $\\dfrac12v_0t^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai thành phần vuông góc nên $v=\\sqrt{v_0^2+(gt)^2}$, không phải $v_0+gt$.</p>"
+  }
+ },
+ {
+  "id": 1551535,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nội dung đúng (3 đúng, 1 sai, ý nhận biết đứng trước); lời giải gộp, chưa tách a)–d).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $v_x=v_0$, $v_y=gt$ nên $\\tan\\alpha=\\dfrac{v_y}{v_x}=\\dfrac{gt}{v_0}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\tan\\alpha=\\dfrac{gt}{v_0}$ tăng theo $t$ nên góc $\\alpha$ càng lớn, vận tốc càng dốc xuống.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $v_0$ nằm ở mẫu của $\\tan\\alpha$ nên cùng thời điểm $t$, $v_0$ lớn hơn thì $\\alpha$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khi chạm đất $v_y=\\sqrt{2gh}$ nên $\\tan\\alpha=\\dfrac{\\sqrt{2gh}}{v_0}$.</p>"
+  }
+ },
+ {
+  "id": 1553155,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 1551531 (cùng bối cảnh, bốn ý giống nhau chỉ đổi thứ tự); giữ câu 1551531."
+ },
+ {
+  "id": 1553157,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 1551533 (cùng bối cảnh, bốn ý giống nhau chỉ đổi thứ tự); giữ câu 1551533."
+ },
+ {
+  "id": 1553159,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý hoàn toàn với câu 1551535 (cùng bối cảnh, bốn ý giống nhau chỉ đổi thứ tự); giữ câu 1551535."
+ }
+]

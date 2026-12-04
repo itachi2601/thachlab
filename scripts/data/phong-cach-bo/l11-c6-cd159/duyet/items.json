@@ -1,0 +1,259 @@
+[
+ {
+  "id": 3688,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với 1550838 (hệ thức A² = x² + v²/ω²); nhiễu A \"A = v + x/ω\" cộng khác thứ nguyên không ứng lỗi thật. Giữ 1550838."
+ },
+ {
+  "id": 3689,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng số liệu và cách giải với 3708 (ω = 10 rad/s, x = 3 cm, v = 40 cm/s, A = 5 cm); nhiễu 10 cm, 50 cm không ứng lỗi tính nào. Giữ 3708."
+ },
+ {
+  "id": 3690,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 5,24 cm và 5√3 cm không ra từ lỗi tính nào; thay bằng 50 cm (quên khai căn) và 5√6 cm (chia v² cho ω thay vì ω²), giữ 10 cm (cộng thẳng).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 1,
+   "options": [
+    "$10$ cm",
+    "$5\\sqrt{2}$ cm",
+    "$50$ cm",
+    "$5\\sqrt{6}$ cm"
+   ],
+   "question": "<p>Một vật dao động điều hòa với tần số góc $5\\ \\text{rad/s}$. Khi vật đi qua li độ $5\\ \\text{cm}$ thì nó có tốc độ là $25\\ \\text{cm/s}$. Biên độ dao động của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết li độ, tốc độ và tần số góc ở cùng một thời điểm nên dùng hệ thức độc lập với thời gian $A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">$A=\\sqrt{5^2+\\left(\\dfrac{25}{5}\\right)^2}=\\sqrt{50}=5\\sqrt{2}$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $10$ cm là cộng thẳng $x+\\dfrac{v}{\\omega}=5+5$, không bình phương; $50$ cm là $A^2$ chưa khai căn; $5\\sqrt{6}$ cm là chia $v^2$ cho $\\omega$ thay vì $\\omega^2$: $\\sqrt{25+\\dfrac{625}{5}}=\\sqrt{150}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cộng thẳng $x+\\dfrac{v}{\\omega}$, quên hai đại lượng vuông pha phải cộng bình phương.",
+    "C": "Tính đúng $A^2=50$ nhưng quên khai căn.",
+    "D": "Chia $v^2$ cho $\\omega$ thay vì $\\omega^2$, ra $A^2=150$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3691,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 4, 8, 10 cm không ra từ lỗi cụ thể (ghi chú mơ hồ); thay bằng 2,5 cm (dùng v tức thời thay v_max), 10√3/3 cm (coi 40√3 là a_max), 5√3/3 cm (đảo tỉ số).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 1,
+   "options": [
+    "$2{,}5$ cm",
+    "$5$ cm",
+    "$\\dfrac{10\\sqrt{3}}{3}$ cm",
+    "$\\dfrac{5\\sqrt{3}}{3}$ cm"
+   ],
+   "question": "<p>Một chất điểm dao động điều hòa trên trục $Ox$. Khi chất điểm đi qua vị trí cân bằng thì tốc độ của nó là $20\\ \\text{cm/s}$. Khi chất điểm có tốc độ là $10\\ \\text{cm/s}$ thì gia tốc của nó có độ lớn là $40\\sqrt{3}\\ \\text{cm/s}^2$. Biên độ dao động của chất điểm là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ qua vị trí cân bằng là $v_{max}=20$ cm/s. Vận tốc và gia tốc vuông pha nên $\\left(\\dfrac{v}{v_{max}}\\right)^2+\\left(\\dfrac{a}{a_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{10}{20}\\right)^2+\\left(\\dfrac{40\\sqrt{3}}{a_{max}}\\right)^2=1$ nên $a_{max}=80$ cm/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{a_{max}}{v_{max}}=\\dfrac{80}{20}=4$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$A=\\dfrac{v_{max}}{\\omega}=\\dfrac{20}{4}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}5$ cm là lấy tốc độ tức thời $10$ cm/s chia cho $\\omega$; $\\dfrac{10\\sqrt{3}}{3}$ cm là coi $40\\sqrt{3}$ cm/s$^2$ là gia tốc cực đại ($\\omega=2\\sqrt{3}$ rad/s); $\\dfrac{5\\sqrt{3}}{3}$ cm là đảo hai tỉ số, lấy $\\dfrac{|a|}{a_{max}}=\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng tốc độ tức thời $10$ cm/s thay cho $v_{max}$ khi tính $A=\\dfrac{v}{\\omega}$.",
+    "C": "Coi $40\\sqrt{3}$ cm/s$^2$ là gia tốc cực đại, ra $\\omega=2\\sqrt{3}$ rad/s.",
+    "D": "Ghép nhầm tỉ số: lấy $\\dfrac{|a|}{a_{max}}=\\dfrac{1}{2}$ thay vì $\\dfrac{\\sqrt{3}}{2}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3693,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu A (1/v₁) và C (1/(2v₁)) bịa, sai thứ nguyên ngay; thay bằng \"quên khai căn\" và \"coi tốc độ tỉ lệ thuận với li độ\".",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 3,
+   "options": [
+    "$|v_2|=v_1\\dfrac{A^2-x_2^2}{A^2-x_1^2}$",
+    "$|v_2|=v_1\\sqrt{\\dfrac{A^2-x_1^2}{A^2-x_2^2}}$",
+    "$|v_2|=v_1\\dfrac{|x_2|}{|x_1|}$",
+    "$|v_2|=v_1\\sqrt{\\dfrac{A^2-x_2^2}{A^2-x_1^2}}$"
+   ],
+   "question": "<p>Một con lắc lò xo thực hiện dao động điều hòa với biên độ $A$ dọc theo trục $Ox$. Tại vị trí có li độ $x_1$ thì độ lớn vận tốc vật là $v_1$, tại vị trí có li độ $x_2$ thì vận tốc vật $v_2$ có độ lớn được tính bởi biểu thức</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian $A^2=x^2+\\dfrac{v^2}{\\omega^2}$ áp dụng cho cả hai vị trí, với cùng $A$ và $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega^2=\\dfrac{v_1^2}{A^2-x_1^2}=\\dfrac{v_2^2}{A^2-x_2^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_2^2=v_1^2\\dfrac{A^2-x_2^2}{A^2-x_1^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow|v_2|=v_1\\sqrt{\\dfrac{A^2-x_2^2}{A^2-x_1^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A quên khai căn tỉ số; B đảo tử và mẫu nên khi $|x_2|\\gt|x_1|$ (gần biên hơn) lại cho $|v_2|\\gt v_1$, vô lí; C coi tốc độ tỉ lệ thuận với li độ như gia tốc, trong khi vật càng gần biên càng chậm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên khai căn tỉ số $\\dfrac{A^2-x_2^2}{A^2-x_1^2}$.",
+    "B": "Đảo tử và mẫu trong căn: nhầm $A^2-x_1^2$ với $A^2-x_2^2$.",
+    "C": "Coi tốc độ tỉ lệ thuận với li độ như gia tốc; thực tế vật càng gần biên càng chậm."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3695,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Có cả \"±4 cm\" và \"4 cm\" (hai phương án gần đúng, bẫy dấu không kiểu đề Bộ), \"2 cm\" bịa; viết lại 4 phương án ± ứng lỗi: ghép nhầm tỉ số, trừ thẳng, quên khai căn.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 2,
+   "options": [
+    "$\\pm 3$ cm",
+    "$\\pm 2$ cm",
+    "$\\pm 4$ cm",
+    "$\\pm 16$ cm"
+   ],
+   "question": "<p>Một vật dao động điều hoà, khi vật có li độ $x_1=3\\ \\text{cm}$ thì vận tốc của nó là $v_1=40\\ \\text{cm/s}$, khi vật qua vị trí cân bằng vật có vận tốc $v_2=50\\ \\text{cm/s}$. Li độ của vật khi có vận tốc $v_3=30\\ \\text{cm/s}$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Qua vị trí cân bằng vật có tốc độ cực đại $v_{max}=50$ cm/s; li độ và vận tốc vuông pha nên $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{v_{max}}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">Với $x_1=3$ cm, $v_1=40$ cm/s: $\\dfrac{9}{A^2}=1-0{,}64=0{,}36$ nên $A=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Với $v_3=30$ cm/s: $\\left(\\dfrac{x_3}{5}\\right)^2=1-0{,}36=0{,}64$ nên $x_3=\\pm 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\pm 3$ cm là lấy $\\dfrac{|x|}{A}=\\dfrac{v}{v_{max}}=0{,}6$; $\\pm 2$ cm là trừ thẳng $A-\\dfrac{v}{\\omega}=5-3$ (với $\\omega=10$ rad/s) không bình phương; $\\pm 16$ cm là $x_3^2$ chưa khai căn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Ghép nhầm tỉ số: lấy $\\dfrac{|x|}{A}=\\dfrac{v}{v_{max}}=0{,}6$.",
+    "B": "Trừ thẳng $A-\\dfrac{v}{\\omega}$, quên hai đại lượng vuông pha phải dùng bình phương.",
+    "D": "Tính đúng $x_3^2=16$ nhưng quên khai căn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1153672,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 4,94 cm và 7,68 cm không ra từ lỗi tính nào; thay bằng 11,31 cm (chia v² cho ω) và 12,00 cm (cộng thẳng rồi nhân 2); đại lượng đưa vào $…$.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 2,
+   "options": [
+    "4,47 cm.",
+    "11,31 cm.",
+    "8,94 cm.",
+    "12,00 cm."
+   ],
+   "question": "Một vật dao động điều hoà với tần số $f=\\dfrac{2}{\\pi}$ Hz. Tại thời điểm vật có li độ $x=4$ cm thì tốc độ là $v=8$ cm/s. Chiều dài quỹ đạo của vật gần nhất với giá trị nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết li độ và tốc độ ở cùng thời điểm nên dùng hệ thức độc lập với thời gian $A^2=x^2+\\dfrac{v^2}{\\omega^2}$; chiều dài quỹ đạo $L=2A$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot\\dfrac{2}{\\pi}=4$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$A=\\sqrt{4^2+\\left(\\dfrac{8}{4}\\right)^2}=\\sqrt{20}\\approx 4{,}47$ cm.</p><p class=\"text-base leading-relaxed my-2\">$L=2A\\approx 8{,}94$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 4,47 cm là biên độ, chưa nhân 2; 11,31 cm là chia $v^2$ cho $\\omega$ thay vì $\\omega^2$: $2\\sqrt{16+16}$; 12,00 cm là cộng thẳng $2\\left(x+\\dfrac{v}{\\omega}\\right)=2(4+2)$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Tính đúng biên độ nhưng quên chiều dài quỹ đạo bằng $2A$.",
+    "B": "Chia $v^2$ cho $\\omega$ thay vì $\\omega^2$, ra $A^2=32$.",
+    "D": "Cộng thẳng $x+\\dfrac{v}{\\omega}$ rồi nhân 2, quên cộng bình phương."
+   }
+  }
+ },
+ {
+  "id": 1155690,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn đề và 4 phương án với 3651 (chỉ khác định dạng, \"Acos\", \"a\" ngoài $…$). Giữ 3651."
+ },
+ {
+  "id": 1164815,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 12 cm/20 rad/s, 6 cm/20 rad/s bịa; phương án viết \"$12 cm;20rad/s$\" sai định dạng. Thay bằng 16 cm (lấy 2A), 64 cm (quên khai căn A²), 225 rad/s (quên khai căn ω²).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 3,
+   "options": [
+    "$16$ cm; $15$ rad/s.",
+    "$64$ cm; $15$ rad/s.",
+    "$8$ cm; $225$ rad/s.",
+    "$8$ cm; $15$ rad/s."
+   ],
+   "question": "Một chất điểm dao động điều hoà. Tại thời điểm $t_1$, li độ và vận tốc của chất điểm lần lượt là $x_1=4$ cm và $v_1=-60\\sqrt{3}$ cm/s; tại thời điểm $t_2$, li độ và vận tốc lần lượt là $x_2=4\\sqrt{3}$ cm và $v_2=60$ cm/s. Biên độ và tần số góc của dao động lần lượt là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ và vận tốc của dao động điều hòa liên hệ qua hệ thức độc lập với thời gian: $A^2 = x^2 + \\dfrac{v^2}{\\omega^2}$. Hệ thức này đúng tại mọi thời điểm với cùng $A$ và $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1$: $A^2 = 4^2 + \\dfrac{(60\\sqrt{3})^2}{\\omega^2} = 16 + \\dfrac{10800}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">Tại $t_2$: $A^2 = (4\\sqrt{3})^2 + \\dfrac{60^2}{\\omega^2} = 48 + \\dfrac{3600}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 16 + \\dfrac{10800}{\\omega^2} = 48 + \\dfrac{3600}{\\omega^2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega^2 = \\dfrac{7200}{32} = 225$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega = 15\\ \\text{rad/s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A^2 = 16 + \\dfrac{10800}{225} = 64$, suy ra $A = 8\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $16$ cm là chiều dài quỹ đạo $2A$; B: $64$ là $A^2$ chưa khai căn; C: $225$ là $\\omega^2$ chưa khai căn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Lẫn biên độ với chiều dài quỹ đạo $2A$.",
+    "B": "Tính đúng $A^2=64$ nhưng quên khai căn.",
+    "C": "Tính đúng $\\omega^2=225$ nhưng quên khai căn."
+   }
+  }
+ },
+ {
+  "id": 1167301,
+  "ghiChu": "SỬA (máy chưa cho qua) · B9, B11, B12 · Ý biên độ (cơ sở) đặt cuối sau các ý dùng A; đổi thứ tự lên trước (mảng đáp án đổi theo); \"20Hz\", \"300 $cm/s^2$\" sửa định dạng; lời giải viết lại theo thứ tự mới. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Hệ thức độc lập với thời gian",
+   "question": "Một vật dao động điều hòa với tần số góc 10 rad/s. Khi vật có li độ 3 cm thì vận tốc của vật có giá trị 40 cm/s.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tần số dao động của vật là 20 Hz.",
+     "answer": false
+    },
+    {
+     "text": "Dao động của vật có biên độ là 5 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ cực đại của vật là 50 cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của vật có giá trị lớn nhất là 300 cm/s$^2$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết li độ, vận tốc và tần số góc ở cùng thời điểm nên dùng hệ thức độc lập với thời gian $A^2=x^2+\\dfrac{v^2}{\\omega^2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $f=\\dfrac{\\omega}{2\\pi}=\\dfrac{10}{2\\pi}\\approx 1{,}59$ Hz, chứ không phải 20 Hz.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $A=\\sqrt{3^2+\\left(\\dfrac{40}{10}\\right)^2}=\\sqrt{25}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v_{max}=\\omega A=10\\cdot 5=50$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $a_{max}=\\omega^2A=10^2\\cdot 5=500$ cm/s$^2$, chứ không phải 300 cm/s$^2$ (giá trị gia tốc tại li độ 3 cm).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1229622,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên số liệu và câu hỏi với 3708 (ω = 10 rad/s, x = 3 cm, v = 40 cm/s, hỏi A). Giữ 3708."
+ },
+ {
+  "id": 1239243,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Đề và phương án D bị mất kí hiệu (\"Acos(t + )\", \"\\frac{{}^2}{v^2}\"), không khôi phục chắc được; trùng ý 1550838 (A² = x² + v²/ω²). Giữ 1550838."
+ },
+ {
+  "id": 1255504,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Đáp án dùng gia tốc a nhưng đề chỉ định nghĩa v; nhiễu B, D (\"x²/ω² + x²\", \"x²/ω² + a²\") vô nghĩa; trùng ý 3651. Giữ 3651."
+ },
+ {
+  "id": 1540355,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với 1550838 (hệ thức giữa A, x, v); chính tả \"ly độ\". Giữ 1550838."
+ },
+ {
+  "id": 1540597,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11, B12 · Đề viết tắt \"dđđh\", gọi biên độ là B và li độ là a₁, a₂ (dễ lẫn với gia tốc), dấu trừ Unicode; đổi kí hiệu về A, x₁, x₂ giữ nguyên cấu trúc 4 phương án; đáp án D không đổi. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Hệ thức độc lập với thời gian",
+   "answer": 3,
+   "options": [
+    "$\\omega=\\sqrt{\\dfrac{x_1^2-x_2^2}{v_2^2-v_1^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{x_1^2-x_2^2}{v_1^2-v_2^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_1^2-x_2^2}}$",
+    "$\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}}$"
+   ],
+   "question": "Một vật dao động điều hoà với tần số góc $\\omega$. Tại thời điểm $t_1$ vật có li độ $x_1$ và tốc độ $v_1$; tại thời điểm $t_2$ vật có li độ $x_2$ và tốc độ $v_2$. Tần số góc $\\omega$ được xác định bởi công thức",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ và vận tốc vuông pha nên ở mọi thời điểm $v^2=\\omega^2\\left(A^2-x^2\\right)$; viết cho hai thời điểm rồi trừ vế để khử $A$.</p><p class=\"text-base leading-relaxed my-2\">$v_1^2-v_2^2=\\omega^2\\left(x_2^2-x_1^2\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega=\\sqrt{\\dfrac{v_1^2-v_2^2}{x_2^2-x_1^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: biểu thức dưới căn bằng $\\dfrac{1}{\\omega^2}$, tử và mẫu bị đổi chỗ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và C: biểu thức dưới căn lần lượt bằng $-\\dfrac{1}{\\omega^2}$ và $-\\omega^2$, luôn âm do sai dấu khi chuyển vế.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542663,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8, B9 · Ý c (\"a theo x là elip\") và ý d (\"a theo x là đoạn thẳng\") cùng một khái niệm, ý d lộ đáp án ý c; trùng ý 1550845. Giữ 1550845."
+ },
+ {
+  "id": 1542668,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý và gần trùng phương án với 3651 (hệ thức A² = v²/ω² + a²/ω⁴). Giữ 3651."
+ },
+ {
+  "id": 1542669,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8, B9 · Không có bối cảnh, 3 ý đúng 1 ý sai; ý c và d cùng một hệ thức nên ý c lộ đáp án ý d; trùng ý 1550838. Giữ 1550838."
+ },
+ {
+  "id": 1550839,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý và trùng 4 phương án (đảo thứ tự) với 3651. Giữ 3651."
+ },
+ {
+  "id": 1552469,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn bối cảnh và 4 ý với 1550845, chỉ đảo thứ tự ý. Giữ 1550845."
+ }
+]

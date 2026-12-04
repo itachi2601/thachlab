@@ -1,0 +1,800 @@
+[
+ {
+  "id": 1531231,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 1,
+   "options": [
+    "$0{,}005\\,\\%$",
+    "$0{,}5\\,\\%$",
+    "$5\\,\\%$",
+    "$200\\,\\%$"
+   ],
+   "question": "Một vật có giá trị trung bình $\\overline{A} = 60\\ \\text{mm}$ và $\\Delta A = 0{,}3\\ \\text{mm}$. Sai số tỉ đối $\\delta A$ là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối là tỉ số giữa sai số tuyệt đối và giá trị trung bình: $\\delta A=\\dfrac{\\Delta A}{\\bar A}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta A=\\dfrac{0{,}3}{60}\\cdot100\\%=0{,}5\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}005\\%$ ứng với $\\dfrac{0{,}3}{60}=0{,}005$ chưa nhân $100$; $5\\%$ ứng với $\\dfrac{0{,}3}{6}$; $200\\%$ ứng với $\\dfrac{60}{0{,}3}$, đảo tử và mẫu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531232,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 2,
+   "options": [
+    "$1{,}6\\,\\%$",
+    "$1{,}2\\,\\%$",
+    "$2{,}2\\,\\%$",
+    "$0{,}4\\,\\%$"
+   ],
+   "question": "Gia tốc đo gián tiếp theo $a = \\dfrac{2s}{t^2}$ với $\\delta s = 1{,}0\\,\\%$ và $\\delta t = 0{,}6\\,\\%$. Sai số tỉ đối $\\delta a$ là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{2s}{t^2}$ là tích thương nên sai số tỉ đối bằng tổng sai số tỉ đối của từng đại lượng nhân với số mũ; $t$ có số mũ $2$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta a=\\delta s+2\\delta t=1{,}0+2\\cdot0{,}6=2{,}2\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}6\\%=1{,}0+0{,}6$ quên số mũ $2$ của $t$; $1{,}2\\%=2\\cdot0{,}6$ bỏ $\\delta s$; $0{,}4\\%=1{,}0-0{,}6$ trừ thay vì cộng (sai số luôn cộng dồn).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531233,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Về các loại sai số, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Thước mòn đầu luôn đo thiếu là sai số hệ thống.",
+     "answer": true
+    },
+    {
+     "text": "Bấm đồng hồ lúc sớm lúc muộn là sai số hệ thống.",
+     "answer": false
+    },
+    {
+     "text": "Đo nhiều lần giúp giảm sai số ngẫu nhiên.",
+     "answer": true
+    },
+    {
+     "text": "Cân điện tử chưa chỉnh số $0$ có thể sửa bằng cách cân nhiều lần rồi lấy trung bình.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thước mòn đầu luôn đo thiếu về một phía, lặp lại theo cùng quy luật nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bấm đồng hồ lúc sớm lúc muộn làm kết quả lệch ngẫu nhiên về hai phía nên là sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đo nhiều lần rồi lấy trung bình giúp các sai lệch ngẫu nhiên bù trừ, giảm sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cân chưa chỉnh số $0$ gây sai số hệ thống nên lấy trung bình nhiều lần không sửa được; phải chỉnh lại dụng cụ.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531235,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Về sai số của phép đo gián tiếp, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu $F = X + Y$ thì $\\Delta F = \\Delta X + \\Delta Y$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $F = X - Y$ thì $\\Delta F = \\Delta X - \\Delta Y$.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $A = \\dfrac{XY}{Z}$ thì $\\delta A = \\delta X + \\delta Y + \\delta Z$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $V = a^3$ thì $\\delta V = \\delta a$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tổng: $\\Delta F=\\Delta X+\\Delta Y$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hiệu cũng cộng sai số tuyệt đối: $\\Delta F=\\Delta X+\\Delta Y$ chứ không phải $\\Delta X-\\Delta Y$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tích, thương cộng sai số tỉ đối: $\\delta A=\\delta X+\\delta Y+\\delta Z$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số mũ nhân vào sai số tỉ đối: $\\delta V=3\\,\\delta a$ chứ không phải $\\delta a$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531236,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Đo thời gian rơi ba lần được $2{,}0$; $2{,}2$; $1{,}8\\ (\\text{s})$ bằng đồng hồ số ĐCNN $0{,}01\\ \\text{s}$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$\\overline{t} = 2{,}0\\ \\text{s}$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tuyệt đối của lần đo thứ hai là $\\Delta t_2 = 0{,}2\\ \\text{s}$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tuyệt đối trung bình $\\overline{\\Delta t} = 0{,}2\\ \\text{s}$.",
+     "answer": false
+    },
+    {
+     "text": "$\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}} \\approx 0{,}14\\ \\text{s}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\overline t=\\dfrac{2{,}0+2{,}2+1{,}8}{3}=2{,}0\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta t_2=|t_2-\\overline t|=|2{,}2-2{,}0|=0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Các $\\Delta t_i$ là $0;\\ 0{,}2;\\ 0{,}2$ nên $\\overline{\\Delta t}=\\dfrac{0+0{,}2+0{,}2}{3}\\approx0{,}13\\ \\text{s}$ chứ không phải $0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta t=\\overline{\\Delta t}+\\Delta t_\\text{dc}\\approx0{,}13+0{,}01\\approx0{,}14\\ \\text{s}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531239,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "1",
+   "question": "Với dụng cụ hiện số như cân điện tử, sai số dụng cụ thường lấy bằng bao nhiêu lần độ chia nhỏ nhất?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dụng cụ có vạch chia lấy sai số dụng cụ bằng nửa độ chia nhỏ nhất (ĐCNN); dụng cụ hiện số như cân điện tử, đồng hồ số lấy bằng một ĐCNN.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ lần.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531240,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "0,6",
+   "question": "Thước vạch ĐCNN $1\\ \\text{mm}$ đo một lần được $80\\ \\text{mm}$, sai số dụng cụ bằng nửa ĐCNN. Sai số tỉ đối là bao nhiêu phần trăm? (làm tròn đến $1$ chữ số thập phân)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số dụng cụ: $\\Delta A=\\dfrac{1}{2}\\cdot1=0{,}5\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta A=\\dfrac{\\Delta A}{A}\\cdot100\\,\\%=\\dfrac{0{,}5}{80}\\cdot100\\,\\%=0{,}625\\,\\%\\approx0{,}6\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6\\,\\%$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531241,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "3",
+   "question": "Cạnh hình vuông có sai số tỉ đối $\\delta a = 1{,}5\\,\\%$. Sai số tỉ đối của diện tích $S = a^2$ là bao nhiêu phần trăm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Luỹ thừa nhân vào sai số tỉ đối: $\\delta S=2\\,\\delta a$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta S=2\\cdot1{,}5\\,\\%=3\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3\\,\\%$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531242,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "1,2",
+   "question": "Đo $g = \\dfrac{4\\pi^2 l}{T^2}$ (bỏ qua sai số của $\\pi$) với $\\delta l = 0{,}2\\,\\%$ và $\\delta T = 0{,}5\\,\\%$. Sai số tỉ đối $\\delta g$ là bao nhiêu phần trăm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\pi^2 l}{T^2}$ là thương nên cộng sai số tỉ đối, $T$ có số mũ $2$: $\\delta g=\\delta l+2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta g=0{,}2\\,\\%+2\\cdot0{,}5\\,\\%=1{,}2\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}2\\,\\%$.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531395,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 3,
+   "options": [
+    "hiệu giữa lần đo lớn nhất và lần đo nhỏ nhất",
+    "chính giá trị trung bình $\\bar t$ của các lần đo",
+    "tỉ số giữa độ lệch và giá trị trung bình, đổi ra phần trăm",
+    "trung bình các độ lệch $|t_i - \\bar t|$ so với giá trị trung bình $\\bar t$"
+   ],
+   "question": "Khi đo thời gian $n$ lần, sai số tuyệt đối $\\Delta t$ trong bài được tính là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta t$ là trung bình các độ lệch tuyệt đối. Hiệu lớn nhất – nhỏ nhất chỉ là độ rộng của dãy số; $\\bar t$ là kết quả đo, không phải sai số; tỉ số độ lệch trên giá trị trung bình là sai số tương đối $\\delta t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531399,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 1,
+   "options": [
+    "sai số luôn lệch về một phía, đo nhiều lần cũng không bù được",
+    "sai số ngẫu nhiên: lệch về hai phía, được bù bớt khi đo nhiều lần rồi lấy trung bình",
+    "nhầm lẫn của người bấm, bỏ lần đo đó đi là hết sai số",
+    "sai số của thước đo, giảm khi đổi sang thước tốt hơn"
+   ],
+   "question": "Độ trễ phản xạ của người bấm đồng hồ lúc sớm lúc muộn, nên có thể coi đây là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ trễ bấm tay lúc nhanh lúc chậm nên các số đo lệch hai phía quanh giá trị trung bình; lấy trung bình nhiều lần bù được phần lớn. Độ lệch luôn một phía mới không bù được (như tấm chắn quá rộng).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531408,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Về sai số trong các phép đo, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đo nhiều lần giúp ước lượng được sai số ngẫu nhiên.",
+     "answer": true
+    },
+    {
+     "text": "Lấy trung bình nhiều lần cũng sửa được độ lệch do tấm chắn quá rộng.",
+     "answer": false
+    },
+    {
+     "text": "Đường chạy dài hơn thì độ trễ bấm giữ nguyên nhưng $\\delta t$ nhỏ đi.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tuyệt đối nhỏ hơn thì phép đo luôn chính xác hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đo nhiều lần cho phép tính trung bình và độ lệch giữa các lần đo, ước lượng được sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tấm chắn quá rộng gây lệch về cùng một phía (sai số hệ thống) nên lấy trung bình không bù được.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đường dài hơn thì $\\bar t$ lớn hơn, $\\Delta t$ giữ nguyên nên $\\delta t=\\dfrac{\\Delta t}{\\bar t}$ nhỏ đi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Độ chính xác so bằng sai số tương đối chứ không phải sai số tuyệt đối: sai $1\\ \\text{cm}$ trên $10\\ \\text{m}$ tốt hơn sai $1\\ \\text{mm}$ trên $2\\ \\text{cm}$.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531410,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "1",
+   "question": "Thước đo $s$ chỉ đo một lần, chia tới $1\\ \\text{mm}$. Theo quy ước lấy sai số bằng một độ chia nhỏ nhất, $\\Delta s$ bằng bao nhiêu mm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đại lượng đo một lần thì lấy sai số bằng sai số dụng cụ; theo quy ước là một độ chia nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Thước chia tới $1\\ \\text{mm}$ nên $\\Delta s=1\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ mm.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531412,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "2",
+   "question": "Kéo dài đường chạy gấp đôi (cùng tốc độ), độ trễ bấm giữ nguyên. Sai số tương đối $\\delta t$ giảm đi bao nhiêu lần?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối của thời gian $\\delta t=\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">Đường dài gấp đôi nên $\\bar t'=2\\bar t$, còn $\\Delta t$ không đổi: $\\delta t'=\\dfrac{\\Delta t}{2\\bar t}=\\dfrac{\\delta t}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: giảm $2$ lần.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531414,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 2,
+   "options": [
+    "$\\delta v = \\delta s - \\delta t$",
+    "$\\delta v = \\delta s \\cdot \\delta t$",
+    "$\\delta v = \\delta s + \\delta t$",
+    "$\\delta v = \\Delta s + \\Delta t$"
+   ],
+   "question": "Tốc độ $v = s/t$ có $\\delta s$ và $\\delta t$ là sai số tương đối của $s$ và $t$. Sai số tương đối của $v$ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy tắc \"chia thì cộng phần trăm\": $\\delta v = \\delta s + \\delta t$. Trừ hay nhân là áp dụng nhầm quy tắc; cộng sai số tuyệt đối $\\Delta s + \\Delta t$ là cộng hai đại lượng khác đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531416,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 3,
+   "options": [
+    "$0{,}05\\ \\%$",
+    "$20\\ \\%$",
+    "$0{,}8\\ \\%$",
+    "$5\\ \\%$"
+   ],
+   "question": "Đo thời gian được $\\bar t = 4{,}00\\ \\text{s}$ với $\\Delta t = 0{,}20\\ \\text{s}$. Sai số tương đối $\\delta t$ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối là tỉ số $\\delta t=\\dfrac{\\Delta t}{\\bar t}$, đổi ra phần trăm.</p><p class=\"text-base leading-relaxed my-2\">$\\delta t=\\dfrac{0{,}20}{4{,}00}=0{,}05=5\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}05\\%$ quên nhân $100$; $20\\%$ ứng với tỉ số ngược $\\dfrac{\\bar t}{\\Delta t}=20$; $0{,}8\\%$ ứng với $0{,}20\\cdot4{,}00=0{,}8$, nhân hai số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531418,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 1,
+   "options": [
+    "$0{,}4\\ \\text{s}$",
+    "$0{,}2\\ \\text{s}$",
+    "$0{,}8\\ \\text{s}$",
+    "$0{,}08\\ \\text{s}$"
+   ],
+   "question": "Bốn lần đo thời gian cho $2{,}6$; $3{,}0$; $3{,}0$; $3{,}4$ (giây). Sai số tuyệt đối $\\Delta t$ bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo nhiều lần là trung bình các độ lệch tuyệt đối so với giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t=\\dfrac{2{,}6+3{,}0+3{,}0+3{,}4}{4}=3{,}0\\ \\text{s}$; độ lệch: $0{,}4;\\ 0;\\ 0;\\ 0{,}4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{0{,}8}{4}=0{,}2\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}4\\ \\text{s}$ là độ lệch lớn nhất; $0{,}8\\ \\text{s}$ là tổng độ lệch, chưa chia $4$; $0{,}08\\ \\text{s}=\\dfrac{0{,}4^2+0{,}4^2}{4}$, trung bình bình phương độ lệch.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531419,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Đo đường ray dài $s = 1{,}50\\ \\text{m}$ ($\\Delta s = 0{,}002\\ \\text{m}$) và thời gian $\\bar t = 3{,}00\\ \\text{s}$ ($\\Delta t = 0{,}12\\ \\text{s}$). Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tốc độ trung bình $\\bar v = 0{,}50\\ \\text{m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của thời gian là $\\delta t = 4{,}0\\ \\%$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của quãng đường là $\\delta s \\approx 0{,}13\\ \\%$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của tốc độ là $\\delta v = \\delta t - \\delta s \\approx 3{,}9\\ \\%$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\bar v=\\dfrac{s}{\\bar t}=\\dfrac{1{,}50}{3{,}00}=0{,}50\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta t=\\dfrac{\\Delta t}{\\bar t}=\\dfrac{0{,}12}{3{,}00}=0{,}04=4{,}0\\ \\%$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta s=\\dfrac{\\Delta s}{s}=\\dfrac{0{,}002}{1{,}50}\\approx0{,}13\\ \\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v=\\dfrac{s}{t}$ là thương nên sai số tương đối cộng lại: $\\delta v=\\delta s+\\delta t\\approx0{,}13+4{,}0\\approx4{,}1\\ \\%$ chứ không phải $3{,}9\\ \\%$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531420,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Cổng quang: tấm chắn rộng $3{,}0\\ \\text{cm}$ ($\\Delta d = 0{,}1\\ \\text{cm}$), đồng hồ hiện $0{,}075\\ \\text{s}$ ($\\Delta t = 0{,}001\\ \\text{s}$). Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tốc độ của xe là $0{,}40\\ \\text{m/s}$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của $d$ là $\\delta d \\approx 3{,}3\\ \\%$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của tốc độ là $\\delta v \\approx 4{,}7\\ \\%$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối của tốc độ là $\\delta d - \\delta t \\approx 2{,}0\\ \\%$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $v=\\dfrac{d}{t}=\\dfrac{0{,}030}{0{,}075}=0{,}40\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta d=\\dfrac{0{,}1}{3{,}0}\\approx3{,}3\\ \\%$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta t=\\dfrac{0{,}001}{0{,}075}\\approx1{,}3\\ \\%$ nên $\\delta v=\\delta d+\\delta t\\approx3{,}3+1{,}3\\approx4{,}7\\ \\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với thương, sai số tương đối cộng chứ không trừ: $\\delta v=\\delta d+\\delta t\\approx4{,}7\\ \\%$ chứ không phải $2{,}0\\ \\%$.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531424,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "4",
+   "question": "Thước đo $s$ có $\\delta s = 1{,}5\\ \\%$, đồng hồ đo $t$ có $\\delta t = 2{,}5\\ \\%$. Sai số tương đối của $v = s/t$ là bao nhiêu phần trăm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{s}{t}$ là thương nên sai số tương đối cộng lại: $\\delta v=\\delta s+\\delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta v=1{,}5\\ \\%+2{,}5\\ \\%=4\\ \\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4\\ \\%$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531426,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "0,03",
+   "question": "Tốc độ đo được $\\bar v = 0{,}50\\ \\text{m/s}$ với sai số tương đối $\\delta v = 6\\ \\%$. Sai số tuyệt đối $\\Delta v$ là bao nhiêu $\\text{m/s}$?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối $\\Delta v=\\delta v\\cdot\\bar v$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta v=0{,}06\\times0{,}50=0{,}03\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}03$ m/s.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531584,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 2,
+   "options": [
+    "Cổng quang làm cho bi rơi nhanh hơn nên thời gian ngắn hơn",
+    "Đồng hồ hiện số hiện nhiều chữ số nên chắc chắn không có sai số",
+    "Tay bấm trễ cỡ $0{,}1\\ \\text{s}$, so với thời gian rơi chỉ cỡ $0{,}3\\ \\text{s}$ thì sai số rất lớn",
+    "Bấm tay luôn cho thời gian nhỏ hơn thời gian thật"
+   ],
+   "question": "Vì sao phòng thí nghiệm dùng cổng quang nối đồng hồ hiện số để đo thời gian rơi của bi, thay vì bấm đồng hồ bằng tay?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ trễ $0{,}1\\ \\text{s}$ chiếm cỡ $30\\ \\%$ của $0{,}32\\ \\text{s}$. Cổng quang chỉ ghi thời điểm, không tác động lên bi; đồng hồ hiện số vẫn còn sai số dụng cụ ($0{,}001\\ \\text{s}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531587,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 1,
+   "options": [
+    "Hai độ chia nhỏ nhất của dụng cụ",
+    "Một độ chia nhỏ nhất của dụng cụ",
+    "Bằng $0$ nếu dụng cụ có màn hình hiện số",
+    "Sai số tuyệt đối trung bình của các lần đo"
+   ],
+   "question": "Trong bài, sai số dụng cụ của một phép đo được lấy bằng:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài lấy sai số dụng cụ bằng một độ chia: thước $1\\ \\text{mm}$ cho $\\Delta s = 0{,}001\\ \\text{m}$; đồng hồ hiện số cho $\\Delta t_{\\text{dc}} = 0{,}001\\ \\text{s}$. Màn hình hiện số vẫn có độ chia nên vẫn có sai số.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531589,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Về sai số ngẫu nhiên và sai số hệ thống trong thí nghiệm này, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Lấy trung bình nhiều lần đo làm giảm sai số ngẫu nhiên.",
+     "answer": true
+    },
+    {
+     "text": "Nam châm còn từ dư làm bi luôn rời muộn ở mọi lần thả là một sai số hệ thống.",
+     "answer": true
+    },
+    {
+     "text": "Sai số hệ thống sẽ tự triệt tiêu nếu đo đủ nhiều lần rồi lấy trung bình.",
+     "answer": false
+    },
+    {
+     "text": "Đo $s$ từ mặt nam châm thay vì từ mép dưới bi làm $s$ lệch cùng một phía ở mọi lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số ngẫu nhiên lệch lúc dương lúc âm nên lấy trung bình nhiều lần đo làm giảm nó.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ dư làm bi luôn rời muộn ở mọi lần thả, lệch cùng một phía nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sai số hệ thống lệch cùng một phía nên đo nhiều lần rồi lấy trung bình không bù được; phải tìm nguyên nhân và hiệu chỉnh.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đo $s$ từ mặt nam châm thay vì mép dưới bi làm $s$ lệch cùng một phía ở mọi lần, đó là sai số hệ thống.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531590,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Khi đánh giá kết quả $g = \\bar g \\pm \\Delta g$ so với giá trị tham khảo $9{,}8\\ \\text{m/s}^2$, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Kết quả phù hợp với $9{,}8$ khi khoảng $\\bar g \\pm \\Delta g$ chứa $9{,}8$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $\\bar g$ khác $9{,}8$ thì chắc chắn thí nghiệm đã hỏng.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng không chứa $9{,}8$ có thể do sai số hệ thống hoặc do ước lượng sai số quá nhỏ.",
+     "answer": true
+    },
+    {
+     "text": "Sai số $\\Delta g$ càng nhỏ thì kết quả càng chắc chắn phù hợp với $9{,}8$, kể cả khi khoảng không chứa $9{,}8$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khoảng $\\bar g\\pm\\Delta g$ chứa $9{,}8$ thì kết quả phù hợp với giá trị tham khảo.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\bar g$ khác $9{,}8$ vẫn có thể phù hợp nếu khoảng sai số chứa $9{,}8$; phải xét cả khoảng chứ không chỉ riêng $\\bar g$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khoảng không chứa $9{,}8$ có thể do sai số hệ thống hoặc do ước lượng $\\Delta g$ quá nhỏ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khoảng không chứa $9{,}8$ thì $\\Delta g$ nhỏ chỉ cho thấy kết quả lệch rõ khỏi $9{,}8$, không làm nó phù hợp hơn.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531593,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 0,
+   "options": [
+    "$\\delta = \\dfrac{\\Delta s}{s} + 2\\dfrac{\\Delta t}{\\bar t}$",
+    "$\\delta = \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta t}{\\bar t}$",
+    "$\\delta = \\dfrac{\\Delta s}{s} - 2\\dfrac{\\Delta t}{\\bar t}$",
+    "$\\delta = \\dfrac{\\Delta s}{s} \\cdot 2\\dfrac{\\Delta t}{\\bar t}$"
+   ],
+   "question": "Sai số tương đối của phép đo $g = \\dfrac{2s}{t^2}$ được tính bằng công thức nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tích, thương thì cộng các sai số tương đối, và $t$ xuất hiện ở bình phương nên có hệ số $2$. Nhiễu là quên hệ số $2$, lấy hiệu (sai số luôn cộng dồn) hoặc nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531594,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 2,
+   "options": [
+    "$0{,}0012\\ \\text{s}$",
+    "$0{,}0060\\ \\text{s}$",
+    "$0{,}0022\\ \\text{s}$",
+    "$0{,}0010\\ \\text{s}$"
+   ],
+   "question": "Năm lần đo thời gian rơi: $0{,}452;\\ 0{,}454;\\ 0{,}453;\\ 0{,}455;\\ 0{,}451\\ \\text{s}$ (đồng hồ chia tới $0{,}001\\ \\text{s}$). Sai số $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$ là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số của phép đo nhiều lần: $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$, trong đó $\\overline{\\Delta t}$ là trung bình các sai số tuyệt đối từng lần.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t = \\dfrac{0{,}452 + 0{,}454 + 0{,}453 + 0{,}455 + 0{,}451}{5} = 0{,}453\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Các $\\Delta t_i = |t_i - \\bar t|$ là $0{,}001;\\ 0{,}001;\\ 0;\\ 0{,}002;\\ 0{,}002$, trung bình $\\overline{\\Delta t} = \\dfrac{0{,}006}{5} = 0{,}0012\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t = 0{,}0012 + 0{,}001 = 0{,}0022\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}0012\\ \\text{s}$ chỉ có sai số ngẫu nhiên, thiếu sai số dụng cụ; $0{,}0060\\ \\text{s}$ là tổng các $\\Delta t_i$ chưa chia cho $5$; $0{,}0010\\ \\text{s}$ chỉ có sai số dụng cụ, bỏ phần sai số các lần đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531596,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": 2,
+   "options": [
+    "Lớn hơn giá trị thật khoảng $5\\ \\%$",
+    "Nhỏ hơn giá trị thật khoảng $2{,}5\\ \\%$",
+    "Lớn hơn giá trị thật khoảng $2{,}5\\ \\%$",
+    "Bằng giá trị thật, vì $g$ chỉ phụ thuộc thời gian"
+   ],
+   "question": "Bi thật sự rơi $0{,}400\\ \\text{m}$ nhưng nhóm đo $s$ từ mặt nam châm nên ghi $0{,}410\\ \\text{m}$ (thời gian $t$ đo đúng). Gia tốc nhóm tính ra:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$g = 2s/t^2$ tỉ lệ thuận với $s$, nên $s$ lớn hơn $0{,}010/0{,}400 = 2{,}5\\ \\%$ thì $g$ lớn hơn $2{,}5\\ \\%$. Ra $5\\ \\%$ là nhân thêm hệ số $2$ (hệ số $2$ chỉ nằm ở phần của $t$); ra nhỏ hơn là cho rằng $s$ dài thì bi rơi chậm; ra bằng là quên $s$ ở tử số.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531597,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "question": "Một nhóm có $s = 0{,}500\\ \\text{m}$, $\\Delta s = 0{,}001\\ \\text{m}$, $\\bar t = 0{,}320\\ \\text{s}$, $\\Delta t = 0{,}002\\ \\text{s}$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$\\bar g \\approx 9{,}77\\ \\text{m/s}^2$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tương đối $\\delta \\approx 0{,}0145$.",
+     "answer": true
+    },
+    {
+     "text": "Sai số tuyệt đối $\\Delta g \\approx 0{,}14\\ \\text{m/s}^2$.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng $9{,}77 \\pm 0{,}14$ không chứa $9{,}8$, nên kết quả không phù hợp với $9{,}8$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $s=\\tfrac12gt^2$ thì $g=\\dfrac{2s}{t^2}$ và $\\delta=\\dfrac{\\Delta s}{s}+2\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\bar g=\\dfrac{2\\cdot0{,}500}{0{,}320^2}=\\dfrac{1{,}000}{0{,}1024}\\approx9{,}77\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta=\\dfrac{0{,}001}{0{,}500}+2\\cdot\\dfrac{0{,}002}{0{,}320}=0{,}002+0{,}0125\\approx0{,}0145$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta g=\\delta\\cdot\\bar g=0{,}0145\\cdot9{,}77\\approx0{,}14\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khoảng $9{,}77\\pm0{,}14$ là từ $9{,}63$ đến $9{,}91$, chứa $9{,}8$ nên kết quả phù hợp với $9{,}8$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1531600,
+  "chu_de": "Sai số tuyệt đối, sai số tỉ đối",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Sai số tuyệt đối, sai số tỉ đối",
+   "answer": "1,7",
+   "question": "Một phép đo có $\\dfrac{\\Delta s}{s} = 0{,}5\\ \\%$ và $\\dfrac{\\Delta t}{\\bar t} = 0{,}6\\ \\%$. Sai số tương đối $\\delta$ của $g$ là bao nhiêu phần trăm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $s=\\tfrac12gt^2$ suy ra $g=\\dfrac{2s}{t^2}$, nên $\\delta_g=\\delta_s+2\\delta_t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta_g=0{,}5\\%+2\\cdot0{,}6\\%=1{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}7\\%$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ }
+]

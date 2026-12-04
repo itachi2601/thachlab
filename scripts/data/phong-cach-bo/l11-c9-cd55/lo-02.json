@@ -1,0 +1,733 @@
+[
+ {
+  "id": 299961,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "6 V; 1,5 Ω.",
+    "6 V; 3 Ω.",
+    "12 V; 3 Ω.",
+    "12 V; 6 Ω."
+   ],
+   "question": "<p>Một nguồn điện gồm 6 ắc quy giống nhau, ghép thành 3 nhóm nối tiếp nhau, mỗi nhóm gồm 2 ắc quy mắc song song. Mỗi ắc quy có suất điện động $\\xi=2$ V, $r=1$ Ω. Suất điện động và điện trở trong của bộ nguồn này là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ nguồn gồm 3 nhóm nối tiếp, mỗi nhóm 2 ắc quy song song: nguồn song song giữ nguyên $\\xi$ và chia đôi $r$, nguồn nối tiếp thì cộng cả hai.</p><p class=\"text-base leading-relaxed my-2\">Mỗi nhóm: $\\xi_2=2$ V; $r_2=\\dfrac{1}{2}=0{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\xi_b=3\\cdot2=6$ V; $r_b=3\\cdot0{,}5=1{,}5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12 V (và 12 V; 6 $\\Omega$) là cộng cả 6 suất điện động $6\\cdot2$, coi như 6 nguồn nối tiếp; $3\\ \\Omega$ là $3\\cdot1$, quên chia đôi điện trở trong ở mỗi nhóm song song.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Không chia điện trở trong cho 2 ở nhóm song song, lấy nhóm có $r$ nguyên.",
+    "C": "Cộng suất điện động của cả 6 ắc quy, và quên điện trở nhóm song song giảm một nửa.",
+    "D": "Coi cả 6 ắc quy nối tiếp: cộng hết cả suất điện động lẫn điện trở trong."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300097,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 2,
+   "options": [
+    "phải ghép 2 pin song song và nối tiếp với pin còn lại.",
+    "ghép 3 pin song song.",
+    "ghép 3 pin nối tiếp.",
+    "không ghép được."
+   ],
+   "question": "<p>Muốn ghép 3 pin giống nhau, mỗi pin có suất điện động 3 V, thành bộ nguồn 9 V thì</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ghép nối tiếp $n$ nguồn giống nhau: suất điện động bộ $\\xi_b = n\\xi$. Ghép song song $n$ nguồn giống nhau: $\\xi_b = \\xi$.</p><p class=\"text-base leading-relaxed my-2\">Cần $\\xi_b = 9\\ \\text{V}$ từ các pin $\\xi = 3\\ \\text{V}$:</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n = \\dfrac{\\xi_b}{\\xi} = \\dfrac{9}{3} = 3$ pin ghép nối tiếp.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án khác: ghép song song cả 3 pin cho 3 V; ghép 2 pin song song (3 V) rồi nối tiếp với pin còn lại cho $3+3=6$ V. Cả hai đều không đạt 9 V.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: chọn <b>C</b>.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng ghép song song vẫn cộng được suất điện động; nhánh song song chỉ giữ nguyên $\\xi$.",
+    "B": "Nhầm ghép song song với nối tiếp: song song không làm tăng suất điện động.",
+    "D": "Bỏ sót cách nối tiếp: các pin nối tiếp thì cộng được suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300165,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 1,
+   "options": [
+    "75 J.",
+    "3 J.",
+    "15 J.",
+    "5 J."
+   ],
+   "question": "<p>Suất điện động của một ắc quy là 15 V. Công của nguồn điện khi dịch chuyển lượng điện tích 0,2 C từ cực âm tới cực dương của nó là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện khi dịch chuyển điện tích: $A=\\xi q$.</p><p class=\"text-base leading-relaxed my-2\">$A=15\\cdot0{,}2=3$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 75 J là $\\dfrac{\\xi}{q}=\\dfrac{15}{0{,}2}$ (chia thay vì nhân); 15 J chỉ là $\\xi$, quên nhân với $q$; 5 J không bằng $\\xi q$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm công thức, lấy $\\xi/q$ thay vì $\\xi\\times q$.",
+    "C": "Bỏ sót bước nhân với điện tích $q$, lấy luôn giá trị suất điện động.",
+    "D": "Nhầm công thức, lấy nghịch đảo của $q$ mà bỏ suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300233,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 3,
+   "options": [
+    "$\\xi_b=n\\xi_0$; $r_b=r_0/n$.",
+    "$\\xi_b=\\xi_0$; $r_b=n r_0$.",
+    "$\\xi_b=n\\xi_0$; $r_b=n r_0$.",
+    "$\\xi_b=\\xi_0$; $r_b=r_0/n$."
+   ],
+   "question": "<p>Có $n$ nguồn điện giống nhau ($\\xi_0$; $r_0$) mắc song song. Suất điện động và điện trở trong bộ nguồn tính theo công thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mắc song song $n$ nguồn giống nhau: suất điện động không đổi, điện trở trong giảm $n$ lần.</p><p class=\"text-base leading-relaxed my-2\">$\\xi_b=\\xi_0$; $\\dfrac{1}{r_b}=\\dfrac{n}{r_0}$ nên $r_b=\\dfrac{r_0}{n}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C có $\\xi_b=n\\xi_0$ là công thức nối tiếp; B có $r_b=nr_0$ cũng là của nối tiếp, mắc song song thì điện trở trong giảm chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn công thức nối tiếp và song song: suất điện động nhân $n$ là của ghép nối tiếp.",
+    "B": "Lẫn điện trở trong: ghép song song thì $r_b$ giảm $n$ lần, không tăng $n$ lần.",
+    "C": "Dùng nguyên công thức của bộ nguồn nối tiếp cho bộ nguồn song song."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300369,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "$\\xi=6,25$ V, $r=5/12$ Ω.",
+    "$\\xi=6,25$ V, $r=1,2$ Ω.",
+    "$\\xi=12,5$ V, $r=5/12$ Ω.",
+    "$\\xi=12,5$ V, $r=1,2$ Ω."
+   ],
+   "question": "<p>Có một số nguồn giống nhau mắc nối tiếp vào mạch ngoài có điện trở $R=10$ Ω. Nếu dùng 6 nguồn thì cường độ dòng điện trong mạch là 3 A. Nếu dùng 12 nguồn thì cường độ dòng điện trong mạch là 5 A. Suất điện động và điện trở trong của mỗi nguồn là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mắc $k$ nguồn nối tiếp: $\\xi_b=k\\xi$, $r_b=kr$. Lập hệ hai phương trình từ định luật Ôm toàn mạch với $R=10\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">6 nguồn: $\\dfrac{6\\xi}{10+6r}=3$ nên $6\\xi=30+18r$, tức $\\xi=5+3r$.</p><p class=\"text-base leading-relaxed my-2\">12 nguồn: $\\dfrac{12\\xi}{10+12r}=5$ nên $12\\xi=50+60r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 12(5+3r)=50+60r$ nên $r=\\dfrac{10}{24}=\\dfrac{5}{12}\\ \\Omega$ và $\\xi=5+3\\cdot\\dfrac{5}{12}=6{,}25$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nếu $\\xi=12{,}5$ V, $r=1{,}2\\ \\Omega$ thì 6 nguồn cho $I=\\dfrac{75}{17{,}2}\\approx4{,}36$ A, khác 3 A; nếu $\\xi=6{,}25$ V, $r=1{,}2\\ \\Omega$ thì $I=\\dfrac{37{,}5}{17{,}2}\\approx2{,}18$ A, khác 3 A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Tìm đúng suất điện động nhưng sai đại số khi khử ẩn để suy ra điện trở trong.",
+    "C": "Nhầm suất điện động của bộ 12 nguồn với suất điện động một nguồn: quên chia cho số nguồn.",
+    "D": "Sai cả hai ẩn: quên rằng suất điện động và điện trở trong của bộ đều tỉ lệ với số nguồn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300437,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 1,
+   "options": [
+    "18216 V.",
+    "9 V.",
+    "2024 V.",
+    "18 V."
+   ],
+   "question": "<p>Ghép song song một bộ 2024 pin giống nhau loại ($\\xi=9$ V; $r=1$ Ω) thì thu được một bộ nguồn có suất điện động là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Các nguồn giống nhau ghép song song thì suất điện động của bộ bằng suất điện động của một nguồn (điện trở trong mới giảm đi), không cộng dồn: $\\xi_b=\\xi=9$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $2024\\times 9=18216$ V là suất điện động khi ghép nối tiếp 2024 pin, không phải ghép song song.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: 2024 V chỉ là số pin, còn 18 V là suất điện động của 2 pin ghép nối tiếp; ghép song song không làm $\\xi$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân số pin với suất điện động, áp dụng quy tắc ghép nối tiếp cho ghép song song.",
+    "C": "Lẫn số pin với suất điện động của bộ: lấy luôn số lượng nguồn làm kết quả.",
+    "D": "Chỉ cộng suất điện động của hai pin, dùng quy tắc nối tiếp cho ghép song song."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300573,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "<p>Một ắc quy dùng trong xe đạp điện có thông số ghi trên vỏ: 12 V – 20 Ah.</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Ắc quy giúp tạo ra và duy trì sự chênh lệch điện thế nhằm duy trì dòng điện.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động của ắc quy là 20 V.",
+     "answer": false
+    },
+    {
+     "text": "Ắc quy có dung lượng là 20 Ah.",
+     "answer": true
+    },
+    {
+     "text": "Để có thể duy trì trong vòng 20 h thì ắc quy cần cung cấp dòng điện có cường độ là 0,5 A.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nguồn điện (ắc quy) tạo và duy trì hiệu điện thế giữa hai cực để duy trì dòng điện.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Suất điện động của ắc quy là $12\\ V$; $20\\ Ah$ là dung lượng, không phải suất điện động.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thông số ghi trên vỏ cho dung lượng ắc quy là $20\\ Ah$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I=\\dfrac q{\\Delta t}=\\dfrac{20}{20}=1\\ A$ chứ không phải $0{,}5\\ A$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300641,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "<p>Người ta mắc một bộ 5 pin giống nhau song song thì thu được một bộ nguồn có suất điện động 12 V và điện trở trong 0,4 Ω. Mạch ngoài gồm một bóng đèn có điện trở $R=2$ Ω.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Mỗi pin có suất điện động là 12 V.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở trong của mỗi pin là 0,4 Ω.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu điện thế đặt vào hai đầu bóng đèn là 10 V.",
+     "answer": true
+    },
+    {
+     "text": "Nếu ta mắc 5 pin nối tiếp nhau, cường độ dòng điện trong mạch khi này là 5 A.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Các pin giống nhau ghép song song thì suất điện động của bộ bằng suất điện động của mỗi pin: $\\xi=\\xi_b=12$ V.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Ghép song song 5 pin giống nhau: $r_b=\\dfrac{r}{5}$ nên $r=5r_b=5\\cdot0{,}4=2$ Ω, chứ không phải 0,4 Ω (0,4 Ω là điện trở trong của cả bộ).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $I=\\dfrac{\\xi_b}{R+r_b}=\\dfrac{12}{2+0{,}4}=5$ A; hiệu điện thế hai đầu đèn $U=IR=5\\cdot2=10$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ghép 5 pin nối tiếp: $\\xi'=5\\cdot12=60$ V, $r'=5\\cdot2=10$ Ω nên $I'=\\dfrac{\\xi'}{R+r'}=\\dfrac{60}{2+10}=5$ A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300845,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": "80",
+   "question": "<p>Qua một nguồn điện có suất điện động không đổi, để chuyển một điện lượng 5 C thì lực lạ phải sinh một công là 20 mJ. Để chuyển một điện lượng 20 C qua nguồn thì lực lạ phải sinh một công bằng bao nhiêu mJ?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực lạ: $A=\\xi q$; nguồn có $\\xi$ không đổi nên $A$ tỉ lệ thuận với $q$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi=\\dfrac{A_1}{q_1}=\\dfrac{20}{5}=4$ mV/C (tức 4 V).</p><p class=\"text-base leading-relaxed my-2\">$A_2=\\xi q_2=\\dfrac{A_1}{q_1}q_2=\\dfrac{20}{5}\\cdot20=80$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 80 mJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300913,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": "5",
+   "question": "<p>Suất điện động của một pin là 1,5 V. Để dịch chuyển một điện tích $q$ từ cực âm tới cực dương bên trong nguồn điện cần tốn một công 7,5 J. Tính giá trị điện tích $q$ (C).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động của nguồn: $\\xi=\\dfrac{A}{q}$ (công của lực lạ trên một đơn vị điện tích dương dịch chuyển từ cực âm sang cực dương trong nguồn).</p><p class=\"text-base leading-relaxed my-2\">$q=\\dfrac{A}{\\xi}=\\dfrac{7{,}5}{1{,}5}=5$ C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5 C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 301185,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": "1",
+   "question": "<p>Bốn pin giống nhau mắc nối tiếp thành một bộ nguồn, hai đầu bộ nguồn nối với một biến trở tạo mạch kín. Đồ thị $U-I$ đi qua hai điểm $(0\\,\\text{A}; 10\\,\\text{V})$ và $(2,5\\,\\text{A}; 0\\,\\text{V})$. Tìm điện trở trong của mỗi pin (Ω).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $U=\\xi_b-Ir_b$: giao với trục $U$ (khi $I=0$) cho $\\xi_b$, giao với trục $I$ (khi $U=0$) cho dòng ngắn mạch $\\dfrac{\\xi_b}{r_b}$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi_b=10$ V; $r_b=\\dfrac{\\xi_b}{I_{max}}=\\dfrac{10}{2{,}5}=4$ Ω.</p><p class=\"text-base leading-relaxed my-2\">4 pin giống nhau nối tiếp: $r_b=4r$ nên $r=\\dfrac{4}{4}=1$ Ω.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1 Ω.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 302132,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 2,
+   "options": [
+    "Hai nguồn này luôn tạo ra một hiệu điện thế 20 V và 40 V cho mạch ngoài.",
+    "Khả năng sinh công của hai nguồn là 20 J và 40 J.",
+    "Khả năng sinh công của nguồn thứ nhất bằng một nửa nguồn thứ hai.",
+    "Nguồn thứ nhất luôn sinh công bằng một nửa nguồn thứ hai."
+   ],
+   "question": "<p>Hai nguồn điện có ghi 20 V và 40 V, nhận xét nào sau đây là <strong class=\"font-bold\">đúng</strong>?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{E_{1}}{E_{2}}=\\frac{A_{1}}{A_{2}} \\Leftrightarrow \\frac{20}{40}=\\frac{A_{1}}{A_{2}} \\Rightarrow A_{1}=\\frac{A_{2}}{2}$ — với cùng một điện tích dịch chuyển; đây là so sánh khả năng sinh công trên một đơn vị điện tích, không phải hiệu điện thế mạch ngoài cố định.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đồng nhất suất điện động với hiệu điện thế mạch ngoài, quên rằng có sụt thế trên điện trở trong.",
+    "B": "Bỏ sót điện lượng: suất điện động là công trên một coulomb, không phải công tổng cộng bằng 20 J, 40 J.",
+    "D": "Quên điều kiện cùng điện lượng dịch chuyển, nên khẳng định tỉ lệ công luôn đúng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 304110,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "$E=12\\ V,\\ r=0,9\\ \\Omega$.",
+    "$E=10\\ V,\\ r=1,1\\ \\Omega$.",
+    "$E=12\\ V,\\ r=1,1\\ \\Omega$.",
+    "$E=10\\ V,\\ r=0,9\\ \\Omega$."
+   ],
+   "question": "<p>Một ắc quy nếu phát dòng điện có cường độ $I_{1}=15\\ A$ thì công suất điện ở mạch ngoài $P_{1}=136\\ W$, còn nếu phát $I_{2}=6\\ A$ thì $P_{2}=64,8\\ W$. Suất điện động và điện trở trong của ắc quy là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$P_N=(E-Ir)I$. Từ hệ $\\begin{cases}136=(E-15r).15\\\\ 64,8=(E-6r).6\\end{cases} \\Rightarrow E\\approx 12\\ V,\\ r\\approx 0,9\\ \\Omega$. <em class=\"italic\">(Đề gốc lặp nhãn A, B hai lần — đã sắp lại thành A–D.)</em></p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Giải hệ phương trình sai, kết quả cả $E$ lẫn $r$ đều lệch khỏi nghiệm.",
+    "C": "Tìm $E$ đúng nhưng $r$ sai: thế ngược vào $P=(E-Ir)I$ chưa kiểm tra lại.",
+    "D": "Tìm $r$ đúng nhưng $E$ sai, thế lại vào hai phương trình thì không khớp."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196111,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 2,
+   "options": [
+    "điện trở trong của nguồn điện.",
+    "cường độ dòng điện chạy trong nguồn.",
+    "suất điện động của nguồn điện.",
+    "công của lực lạ thực hiện bên trong nguồn."
+   ],
+   "question": "Đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động $\\xi$ của nguồn điện là đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện. Định nghĩa: $\\xi = \\dfrac{A}{q}$, trong đó $A$ là công của lực lạ thực hiện khi dịch chuyển điện tích dương $q$ từ cực âm sang cực dương bên trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Phân tích các phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Điện trở trong $r$ đặc trưng cho sự tiêu hao năng lượng bên trong nguồn, không đặc trưng cho khả năng thực hiện công.</p><p class=\"text-base leading-relaxed my-2\">B. Cường độ dòng điện $I$ chỉ cho biết mức độ mạnh yếu của dòng điện, không phải đại lượng đặc trưng cho nguồn.</p><p class=\"text-base leading-relaxed my-2\">C. Suất điện động $\\xi$ đặc trưng cho khả năng thực hiện công của nguồn điện. Đúng.</p><p class=\"text-base leading-relaxed my-2\">D. Công của lực lạ là đại lượng phụ thuộc vào điện lượng dịch chuyển, không đặc trưng cho nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196639,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 1,
+   "options": [
+    "khả năng dự trữ điện tích của nguồn điện.",
+    "khả năng thực hiện công của nguồn điện.",
+    "khả năng tác dụng lực của nguồn điện.",
+    "khả năng tích điện cho hai cực của nó."
+   ],
+   "question": "Suất điện động của nguồn điện là đại lượng đặc trưng cho",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động của nguồn điện là đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">Định nghĩa: $\\xi = \\dfrac{A}{q}$, trong đó $A$ là công của lực lạ làm dịch chuyển điện tích $q$ dương từ cực âm đến cực dương bên trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">Suất điện động $\\xi$ có đơn vị vôn (V), cho biết mỗi đơn vị điện tích được dịch chuyển thì nguồn thực hiện được bao nhiêu công.</p><p class=\"text-base leading-relaxed my-2\">Do đó chọn đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196642,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "suất điện động của pin.",
+    "dòng điện mà pin có thể tạo ra.",
+    "điện trở trong của pin.",
+    "hiệu điện thế giữa hai cực của pin."
+   ],
+   "question": "Trên một cục Pin có ghi các thông số: PIN R20C – D SIZE – UM1 – 1,5V như hình vẽ bên. Thông số 1,5(V) cho ta biết thông tin về<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217123417-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số ghi 1,5 V trên pin là suất điện động của pin, đặc trưng cho khả năng thực hiện công của nguồn khi dịch chuyển điện tích: $\\mathcal{E}=\\dfrac{A}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. Dòng điện tạo ra phụ thuộc mạch ngoài (B sai); điện trở trong ghi bằng đơn vị $\\Omega$ (C sai); hiệu điện thế hai cực chỉ bằng $\\mathcal{E}$ khi hở mạch (D sai).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551242,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 1,
+   "options": [
+    "tích sẵn điện tích rồi phóng ra mạch ngoài đến khi hết",
+    "tạo ra và duy trì hiệu điện thế giữa hai cực của nó",
+    "tạo ra điện tích mới rồi đưa chúng vào mạch ngoài",
+    "biến điện năng thành nhiệt năng ở dụng cụ mạch ngoài"
+   ],
+   "question": "Nguồn điện là thiết bị",
+   "difficulty": "de",
+   "explanation": "Theo bài, nguồn điện là thiết bị tạo ra và duy trì hiệu điện thế giữa hai cực (+) và (−). Nhờ đó dòng điện được duy trì trong mạch kín.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Tích sẵn điện tích rồi xả dần đến hết là cách tụ điện hoạt động; nó không duy trì được hiệu điện thế.",
+    "C": "Nguồn không sinh ra điện tích mới, chỉ làm các điện tích có sẵn dịch chuyển thành dòng.",
+    "D": "Biến điện năng thành nhiệt là việc của dụng cụ tiêu thụ ở mạch ngoài, không phải chức năng của nguồn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551243,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 3,
+   "options": [
+    "dây dẫn có điện trở nên chặn dần dòng điện",
+    "electron trong dây bị tiêu hao hết sau một lát",
+    "lực điện đổi chiều, đẩy electron ngược về quả cầu B",
+    "hai quả cầu trung hoà, hiệu điện thế giữa chúng bằng 0"
+   ],
+   "question": "Quả cầu A tích điện $+q$, quả cầu B tích điện $-q$ được nối với nhau bằng dây kim loại. Dòng điện chỉ chạy trong một lát rồi tắt vì",
+   "difficulty": "de",
+   "explanation": "Electron chạy từ B sang A cho đến khi hai quả cầu trung hoà, lúc đó $V_A = V_B$ nên dòng ngừng. Muốn dòng chạy mãi phải duy trì $U_{AB} \\ne 0$, đó là việc của nguồn điện.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Điện trở dây chỉ làm dòng nhỏ đi; dòng tắt hẳn là vì hiệu điện thế giữa hai quả cầu đã mất.",
+    "B": "Electron không bị tiêu hao; chúng chuyển từ B sang A đến khi hai quả cầu trung hoà.",
+    "C": "Lực điện không đổi chiều; khi hai quả cầu trung hoà thì lực điện mất đi và dòng ngừng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551244,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "lực lạ có bản chất hoá học, khác lực điện",
+    "lực điện do điện trường giữa hai cực gây ra",
+    "lực từ do dòng điện chạy trong pin gây ra",
+    "lực đẩy của các electron ở cực âm của pin"
+   ],
+   "question": "Bên trong pin, lực đưa điện tích dương từ cực âm sang cực dương là",
+   "difficulty": "de",
+   "explanation": "Trong nguồn, điện tích dương phải đi ngược chiều điện trường nên lực điện không làm được. Việc này do lực lạ đảm nhận, trong pin đó là lực hoá học.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Lực điện trong nguồn hướng từ (+) sang (−), không thể đẩy điện tích dương đi ngược chiều điện trường.",
+    "C": "Lực lạ dạng điện từ có trong máy phát điện; trong pin lực lạ có bản chất hoá học.",
+    "D": "Lực giữa các điện tích vẫn là lực điện, mà lực điện không đưa được điện tích dương ngược điện trường."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551245,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "Một nguồn điện được nối với một bóng đèn thành mạch kín, đèn sáng. Xét các phát biểu sau về dòng điện và các lực tác dụng lên điện tích trong mạch.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Ở mạch ngoài, dòng điện đi từ cực (+) qua đèn về cực (−).",
+     "answer": true
+    },
+    {
+     "text": "Bên trong nguồn, dòng điện cũng đi từ cực (+) sang cực (−).",
+     "answer": false
+    },
+    {
+     "text": "Bên trong nguồn, lực lạ đưa điện tích dương đi ngược chiều điện trường.",
+     "answer": true
+    },
+    {
+     "text": "Bên trong nguồn, công của lực lạ nhỏ hơn độ lớn công cản của lực điện.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dòng điện chạy thành vòng: ở mạch ngoài từ (+) về (−), trong nguồn từ (−) lên (+) nhờ lực lạ đi ngược điện trường. Theo bài, trong nguồn $A_{\\text{l}} \\gt A_{\\text{đ}}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Ở mạch ngoài, lực điện đưa điện tích dương xuôi điện trường từ cực (+) qua đèn về cực (−).",
+    "1": "Nếu trong nguồn dòng cũng đi từ (+) sang (−) thì dòng không khép thành vòng và hai cực sẽ trung hoà.",
+    "2": "Lực điện trong nguồn cản điện tích dương, nên phải có lực lạ đẩy chúng ngược chiều điện trường.",
+    "3": "Nếu công lực lạ nhỏ hơn công cản của lực điện thì điện tích dương không lên được cực (+)."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551250,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "Một siêu tụ điện được nạp tới $2{,}7$ V rồi cho xả qua điện trở $100\\ \\Omega$. Bên cạnh, hai pin tiểu nối tiếp ($3{,}0$ V) nuôi một điện trở $100\\ \\Omega$ giống hệt. Vôn kế đo hiệu điện thế hai đầu mỗi điện trở trong vài phút.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Số chỉ vôn kế bên tụ điện giảm dần theo thời gian rồi gần về 0.",
+     "answer": true
+    },
+    {
+     "text": "Tụ điện trong thí nghiệm là một nguồn điện vì nó tạo được dòng điện qua điện trở.",
+     "answer": false
+    },
+    {
+     "text": "Số chỉ vôn kế bên pin gần như không đổi, chứng tỏ pin duy trì được hiệu điện thế.",
+     "answer": true
+    },
+    {
+     "text": "Vôn kế bên pin chỉ hơi nhỏ hơn $3{,}0$ V hoàn toàn do sai số dụng cụ, không liên quan đến pin.",
+     "answer": false
+    }
+   ],
+   "explanation": "Tụ chỉ chứa sẵn điện tích nên xả dần là hết; pin duy trì được hiệu điện thế nên mới là nguồn. Số chỉ hụt chút ít so với $3{,}0$ V là do điện trở trong của pin ($U = \\mathcal{E} - Ir$).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Tụ chỉ có lượng điện tích nạp sẵn, xả qua điện trở thì hiệu điện thế phải giảm dần về 0.",
+    "1": "Có dòng trong chốc lát chưa đủ; nguồn phải duy trì hiệu điện thế, còn tụ xả là hết.",
+    "2": "Pin có lực lạ liên tục đưa điện tích về cực (+) nên giữ được hiệu điện thế gần như không đổi.",
+    "3": "Khi có dòng, pin mất phần $Ir$ trên điện trở trong nên hiệu điện thế hai cực nhỏ hơn suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551252,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 2,
+   "options": [
+    "$\\mathcal{E} = Aq$",
+    "$\\mathcal{E} = \\dfrac{q}{A}$",
+    "$\\mathcal{E} = \\dfrac{A}{q}$",
+    "$\\mathcal{E} = \\dfrac{A}{t}$"
+   ],
+   "question": "Gọi $A$ là công của lực lạ khi dịch chuyển điện tích dương $q$ từ cực âm sang cực dương bên trong nguồn trong thời gian $t$. Suất điện động của nguồn là",
+   "difficulty": "de",
+   "explanation": "Suất điện động bằng công của lực lạ trên mỗi đơn vị điện tích dương dịch chuyển trong nguồn: $\\mathcal{E} = A/q$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhân $A$ với $q$ cho đơn vị J·C, không phải vôn; suất điện động là công trên mỗi coulomb.",
+    "B": "Đảo tử và mẫu; suất điện động là công chia cho điện tích, không phải điện tích chia công.",
+    "D": "Công chia thời gian là công suất (W), không phải suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551253,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguồn điện. Suất điện động",
+   "answer": 0,
+   "options": [
+    "vôn (V), bằng jun trên coulomb",
+    "ampe (A), bằng coulomb trên giây",
+    "oát (W), bằng jun trên giây",
+    "ôm ($\\Omega$), bằng vôn trên ampe"
+   ],
+   "question": "Trong hệ SI, đơn vị của suất điện động là",
+   "difficulty": "de",
+   "explanation": "Từ $\\mathcal{E} = A/q$ với $A$ đo bằng J, $q$ đo bằng C nên $\\mathcal{E}$ đo bằng J/C = V.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Coulomb trên giây là đơn vị cường độ dòng điện, nhầm suất điện động với dòng điện.",
+    "C": "Jun trên giây là đơn vị công suất; suất điện động là công chia điện tích, không chia thời gian.",
+    "D": "Vôn trên ampe là đơn vị điện trở như $r$, không phải đơn vị suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552869,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "Một nguồn điện được nối với một bóng đèn thành mạch kín, đèn sáng. Xét các phát biểu sau về dòng điện và các lực tác dụng lên điện tích trong mạch.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Bên trong nguồn, dòng điện cũng đi từ cực (+) sang cực (−).",
+     "answer": false
+    },
+    {
+     "text": "Bên trong nguồn, lực lạ đưa điện tích dương đi ngược chiều điện trường.",
+     "answer": true
+    },
+    {
+     "text": "Ở mạch ngoài, dòng điện đi từ cực (+) qua đèn về cực (−).",
+     "answer": true
+    },
+    {
+     "text": "Bên trong nguồn, công của lực lạ nhỏ hơn độ lớn công cản của lực điện.",
+     "answer": false
+    }
+   ],
+   "explanation": "Dòng điện chạy thành vòng: ở mạch ngoài từ (+) về (−), trong nguồn từ (−) lên (+) nhờ lực lạ đi ngược điện trường. Theo bài, trong nguồn $A_{\\text{l}} \\gt A_{\\text{đ}}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Nếu trong nguồn dòng cũng đi từ (+) sang (−) thì dòng không khép thành vòng và hai cực sẽ trung hoà.",
+    "1": "Lực điện trong nguồn cản điện tích dương, nên phải có lực lạ đẩy chúng ngược chiều điện trường.",
+    "2": "Ở mạch ngoài, lực điện đưa điện tích dương xuôi điện trường từ cực (+) qua đèn về cực (−).",
+    "3": "Nếu công lực lạ nhỏ hơn công cản của lực điện thì điện tích dương không lên được cực (+)."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552874,
+  "chu_de": "Nguồn điện. Suất điện động",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguồn điện. Suất điện động",
+   "question": "Một siêu tụ điện được nạp tới $2{,}7$ V rồi cho xả qua điện trở $100\\ \\Omega$. Bên cạnh, hai pin tiểu nối tiếp ($3{,}0$ V) nuôi một điện trở $100\\ \\Omega$ giống hệt. Vôn kế đo hiệu điện thế hai đầu mỗi điện trở trong vài phút.",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Vôn kế bên pin chỉ hơi nhỏ hơn $3{,}0$ V hoàn toàn do sai số dụng cụ, không liên quan đến pin.",
+     "answer": false
+    },
+    {
+     "text": "Số chỉ vôn kế bên tụ điện giảm dần theo thời gian rồi gần về 0.",
+     "answer": true
+    },
+    {
+     "text": "Tụ điện trong thí nghiệm là một nguồn điện vì nó tạo được dòng điện qua điện trở.",
+     "answer": false
+    },
+    {
+     "text": "Số chỉ vôn kế bên pin gần như không đổi, chứng tỏ pin duy trì được hiệu điện thế.",
+     "answer": true
+    }
+   ],
+   "explanation": "Tụ chỉ chứa sẵn điện tích nên xả dần là hết; pin duy trì được hiệu điện thế nên mới là nguồn. Số chỉ hụt chút ít so với $3{,}0$ V là do điện trở trong của pin ($U = \\mathcal{E} - Ir$).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khi có dòng, pin mất phần $Ir$ trên điện trở trong nên hiệu điện thế hai cực nhỏ hơn suất điện động.",
+    "1": "Tụ chỉ có lượng điện tích nạp sẵn, xả qua điện trở thì hiệu điện thế phải giảm dần về 0.",
+    "2": "Có dòng trong chốc lát chưa đủ; nguồn phải duy trì hiệu điện thế, còn tụ xả là hết.",
+    "3": "Pin có lực lạ liên tục đưa điện tích về cực (+) nên giữ được hiệu điện thế gần như không đổi."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
