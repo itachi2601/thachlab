@@ -1,0 +1,1209 @@
+[
+ {
+  "id": 523814,
+  "ghiChu": "HỎI THẦY · B8 · Ý b) và c) dùng số liệu ở \"bảng bên\" (p = 10^5 Pa, V = 3 mL) nhưng ảnh chỉ có ảnh dụng cụ, không có bảng; số liệu chỉ nằm trong lời giải. Cần thầy bổ sung bảng hoặc đưa số vào đề."
+ },
+ {
+  "id": 568872,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 160 lần không ứng với lỗi nào, lời giải \"kiểm bằng n·V0\" gượng; tự giải n = 4·6,28/2,513 ≈ 10. Thay bằng lỗi thật: quên π (126), nhầm bán kính/đường kính (40), dùng p−p0 (7,5 ≈ 8).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 0,
+   "options": [
+    "10 lần.",
+    "126 lần.",
+    "8 lần.",
+    "40 lần."
+   ],
+   "question": "Người ta dùng một bơm tay có ống bơm dạng hình trụ dài 50 cm và bán kính trong 4 cm để bơm không khí vào một túi cao su sao cho túi phồng lên, có thể tích là 6,28 lít và áp suất không khí trong túi là 4 atm. Biết áp suất khí quyển là 1 atm và coi nhiệt độ của không khí được bơm vào túi không đổi. Số lần đẩy bơm xấp xỉ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên áp dụng định luật Boyle cho toàn bộ không khí bơm vào túi (túi ban đầu coi như chưa có khí): $n\\,p_0V_0=pV$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích một lần bơm: $V_0=\\pi r^2h=\\pi\\cdot4^2\\cdot50\\approx2513\\ \\text{cm}^3=2{,}513$ lít.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{pV}{p_0V_0}=\\dfrac{4\\cdot6{,}28}{1\\cdot2{,}513}\\approx10$ lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Quên hệ số $\\pi$ khi tính thể tích ống bơm ($V_0=4\\cdot50=200\\ \\text{cm}^3$) nên ra 126 lần.",
+    "C": "Dùng áp suất chênh $p-p_0=3$ atm thay vì $p=4$ atm: $n\\approx7{,}5$, làm tròn thành 8.",
+    "D": "Lấy 4 cm là đường kính (r = 2 cm), $V_0=628\\ \\text{cm}^3$ nên ra 40 lần."
+   }
+  }
+ },
+ {
+  "id": 570412,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Bối cảnh trích sách Vật lí vui, nêu tên nhà khoa học và năm 1685 (ngoài yêu cầu cần đạt); ý a), b) dựa vào đoạn đọc, \"chủ yếu\" mơ hồ, ba ý đúng một ý sai."
+ },
+ {
+  "id": 571977,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng gần y hệt 574046 (cùng hỏi hệ thức Boyle, cùng phương án p1V2 = p2V1 và p1V1 = p2V2); giữ 574046."
+ },
+ {
+  "id": 576134,
+  "ghiChu": "VIẾT LẠI · B8, B7 · Ý b) sai chỉ do đảo chữ số (5265 thay 5625), không kiểm khái niệm; thay bằng ý về áp suất sau nén. Ý a, c, d giữ nguyên.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một quả bóng có dung tích 2,5 lít. Người ta bơm 45 lần không khí ở áp suất  $10^5 Pa$  vào bóng. Mỗi lần bơm được  $125 cm^3$  không khí. Coi quả bóng trước khi bơm không có không khí và trong khi bơm nhiệt độ của không khí không thay đổi.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Sau mỗi lần bơm, thể tích không khí được đưa vào quả bóng là 0,125 lít.",
+     "answer": true
+    },
+    {
+     "text": "Sau 45 lần bơm, thể tích không khí đưa vào quả bóng (đo ở áp suất $10^5$ Pa) lớn hơn dung tích quả bóng nên áp suất khí trong bóng nhỏ hơn $10^5$ Pa.",
+     "answer": false
+    },
+    {
+     "text": "Định luật Boyle áp dụng được cho quá trình biến đổi trạng thái của lượng khí được bơm vào bóng.",
+     "answer": true
+    },
+    {
+     "text": "Sau 45 lần bơm áp suất cuối cùng của khối khí là $2{,}0\\cdot10^5$ Pa.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi lần bơm $125\\ \\text{cm}^3=0{,}125$ lít.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tổng thể tích khí bơm vào là $45\\cdot125=5625\\ \\text{cm}^3$, lớn hơn dung tích bóng $2500\\ \\text{cm}^3$ nên khí bị nén, áp suất trong bóng lớn hơn $10^5$ Pa chứ không nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ không đổi nên khí bơm vào biến đổi đẳng nhiệt, áp dụng được định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $p_2=\\dfrac{p_1V_1}{V_2}=\\dfrac{10^{5}\\cdot5625}{2500}=2{,}25\\cdot10^{5}$ Pa chứ không phải $2{,}0\\cdot10^{5}$ Pa.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Khí bơm vào bị nén đến thể tích bóng nên áp suất tăng, không giảm.",
+    "3": "Đúng là 2,25·10^5 Pa, không phải 2,0·10^5 Pa."
+   }
+  }
+ },
+ {
+  "id": 592533,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Phương án B có \"\\sqrtT\" lỗi KaTeX và là biểu thức bịa; D (T1V1 = T2V2) cũng bịa. Thay bằng ba hệ thức của đẳng quá trình khác; sửa \"khí lý tưởng\".",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{p_1}{V_1}=\\dfrac{p_2}{V_2}$",
+    "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
+    "$p_1V_1=p_2V_2$",
+    "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$"
+   ],
+   "question": "Gọi $p$, $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Biểu thức nào sau đây đúng với định luật Boyle?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle áp dụng cho khối khí xác định ở nhiệt độ không đổi: $pV=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo thành $p\\sim V$; B là định luật Charles (đẳng áp); D là hệ thức đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ lệ nghịch thành tỉ lệ thuận giữa $p$ và $V$.",
+    "B": "Là hệ thức của quá trình đẳng áp, không phải đẳng nhiệt.",
+    "D": "Là hệ thức của quá trình đẳng tích, không phải đẳng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 595379,
+  "ghiChu": "VIẾT LẠI · B8 · Cả 4 ý đều Đúng; đổi b) và d) thành ý sai có hiểu lầm cụ thể (quên nén khí; dùng nhiệt độ Celsius). Đã kiểm a) 0,04 mol, c) 140 phút.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Hình bên là ngôi nhà giả chiến do Quân đội nhân dân Việt Nam sản xuất. Các cột trụ và thanh đỡ của ngôi nhà được làm bằng các ống cao su rỗng nối thông với nhau tạo thành. Để dựng nhà thì ta cần bơm khí vào để làm căng cứng các ống cao su. Tổng thể tích của các ống cao su là 1,4 m<sup>3</sup>. Người ta dùng máy bơm có công suất bơm là 1 lít/s để bơm không khí vào. Xem nhiệt độ của khối khí bơm vào thay đổi không đáng kể; nhiệt độ khối khí trong các ống luôn bằng nhiệt độ ngoài trời và bỏ qua sự dãn nở vì nhiệt của các ống cao su. Biết không khí được bơm vào có áp suất 10<sup>5</sup> Pa ở nhiệt độ 27 °C và ban đầu trong các ống chưa có khí. Để ngôi nhà được vững chắc thì áp suất khối khí trong các ống cao su phải là 6.10<sup>5</sup> Pa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045616194-hinh-13.webp\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Lượng khí được bơm vào trong mỗi giây có số mol xấp xỉ bằng 0,04 mol.",
+     "answer": true
+    },
+    {
+     "text": "Lượng khí đã bơm vào cho đến khi áp suất khối khí đạt 6.10<sup>5</sup> Pa chỉ bằng tổng thể tích các ống, tức 1,4 m<sup>3</sup>.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian bơm khí kể từ thời điểm bắt đầu bơm đến khi áp suất khối khí đạt 6.10<sup>5</sup> Pa là 140 phút.",
+     "answer": true
+    },
+    {
+     "text": "Khi nhiệt độ ngoài trời tăng đến 37 °C thì áp suất khối khí trong các ống cao su là 8,2.10<sup>5</sup> Pa.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi giây bơm 1 lít khí ở $10^{5}$ Pa, 300 K: $n=\\dfrac{pV}{RT}=\\dfrac{10^{5}\\cdot10^{-3}}{8{,}31\\cdot300}\\approx0{,}04$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khí bơm vào (đo ở $10^{5}$ Pa) bị nén đến $6\\cdot10^{5}$ Pa trong ống: $V_1=\\dfrac{p_2V_2}{p_1}=\\dfrac{6\\cdot10^{5}\\cdot1{,}4}{10^{5}}=8{,}4$ m³ chứ không phải 1,4 m³.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t=\\dfrac{8{,}4\\cdot10^{3}\\ \\text{lít}}{1\\ \\text{lít/s}}=8400\\ \\text{s}=140$ phút.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thể tích ống không đổi nên $p_3=p_2\\dfrac{T_3}{T_2}=6\\cdot10^{5}\\cdot\\dfrac{310}{300}=6{,}2\\cdot10^{5}$ Pa (nhiệt độ phải đổi sang kelvin), chứ không phải $8{,}2\\cdot10^{5}$ Pa.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Quên khí bị nén: lượng khí cần bơm đo ở $10^5$ Pa là 8,4 m³.",
+    "3": "8,2·10^5 Pa ra từ $6\\cdot\\dfrac{37}{27}$, dùng nhiệt độ Celsius thay vì kelvin."
+   }
+  }
+ },
+ {
+  "id": 596127,
+  "ghiChu": "VIẾT LẠI · B8, B1 · Ý b) và d) bị cắt cụt giữa câu (kết thúc \"áp\", \"nhiệt độ khí\") nên không đánh giá được; viết lại 4 ý đủ câu, mỗi ý một khái niệm, 2 đúng 2 sai.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Bong bóng cá là một phần nội quan của con cá, giống như túi chứa khí giúp cá điều chỉnh tỉ trọng và giữ thăng bằng khi bơi. Nhóm học sinh quan sát thấy, các ngư dân thường kéo lưới cá lên khỏi mặt nước một cách từ từ mà không phải là đột ngột.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi cá được kéo lên gần mặt nước, áp suất của nước tác dụng lên cá giảm.",
+     "answer": true
+    },
+    {
+     "text": "Khi cá được kéo lên, số phân tử khí trong bong bóng tăng nên bong bóng phồng lên.",
+     "answer": false
+    },
+    {
+     "text": "Coi nhiệt độ khí không đổi, khi áp suất giảm thì thể tích khí trong bong bóng cá tăng theo định luật Boyle; kéo lưới lên quá nhanh khiến bong bóng giãn nhanh và dễ vỡ.",
+     "answer": true
+    },
+    {
+     "text": "Nguyên nhân chính làm bong bóng cá phồng lên khi kéo lên là nhiệt độ nước giảm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Càng lên gần mặt nước, cột nước phía trên càng thấp nên áp suất nước giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bong bóng là túi kín nên số phân tử khí không đổi; bong bóng phồng do áp suất giảm, không phải do thêm phân tử khí.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$: $p$ giảm thì $V$ tăng. Kéo đột ngột thì $V$ tăng đột ngột, bong bóng dễ vỡ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt độ khí trong bong bóng gần như không đổi vì nằm trong cơ thể cá; nguyên nhân chính là áp suất nước giảm.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Túi kín nên số phân tử khí không đổi.",
+    "3": "Thể tích tăng do áp suất giảm (Boyle), không phải do nhiệt độ nước."
+   }
+  }
+ },
+ {
+  "id": 600956,
+  "ghiChu": "VIẾT LẠI · B8, B7 · Ý a) diễn đạt tối nghĩa (\"thể tích giảm tỉ lệ thuận với áp suất\"), ý c) sai chỉ do đảo chữ số 2,54 thành 2,45; thay bằng ý khái niệm và lỗi quên khí có sẵn (1,54·10^5). Ý b, d giữ nguyên, đã kiểm 462 cm³ và 26 lần.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một học sinh dùng bơm tay để bơm không khí vào một quả bóng cao su có dung tích là 3 lít, với áp suất không khí ban đầu trong bóng bằng áp suất khí quyển là 10<sup>5</sup> N/m². Mỗi lần bơm, độ dịch chuyển của piston là 42 cm, tiết diện piston là 11cm². Biết trong quá trình bơm nhiệt độ không thay đổi.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Thể tích khí đưa vào bóng sau mỗi lần bơm (đo ở áp suất khí quyển) giảm dần vì áp suất trong bóng tăng dần.",
+     "answer": false
+    },
+    {
+     "text": "Thể tích khí được đưa vào bóng sau mỗi lần bơm là $462\\ \\text{cm}^3$.",
+     "answer": true
+    },
+    {
+     "text": "Sau 10 lần bơm, áp suất khí trong quả bóng là $1{,}54\\cdot10^{5}$ Pa.",
+     "answer": false
+    },
+    {
+     "text": "Để áp suất khí trong quả bóng là $5\\cdot10^{5}\\ \\text{N/m}^2$ thì số lần bơm xấp xỉ 26 lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Mỗi lần bơm đưa vào bóng một thể tích khí (đo ở áp suất khí quyển) bằng thể tích pit-tông quét được; thể tích này như nhau mọi lần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $V_0=S\\cdot h=11\\cdot42=462\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt độ không đổi nên $p_0(V+10V_0)=p_1V$ với $V=3000\\ \\text{cm}^3$: $p_1=\\dfrac{10^{5}\\cdot(3000+10\\cdot462)}{3000}=2{,}54\\cdot10^{5}$ Pa chứ không phải $1{,}54\\cdot10^{5}$ Pa (số này bỏ sót khí có sẵn trong bóng).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p_0(V+nV_0)=p_2V\\Rightarrow n=\\dfrac{(p_2-p_0)V}{p_0V_0}=\\dfrac{4\\cdot10^{5}\\cdot3000}{10^{5}\\cdot462}\\approx25{,}97$, tức khoảng 26 lần.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "0": "Thể tích mỗi lần bơm (ở áp suất khí quyển) không đổi.",
+    "2": "1,54·10^5 Pa quên khí có sẵn trong bóng; đúng là 2,54·10^5 Pa."
+   }
+  }
+ },
+ {
+  "id": 601550,
+  "ghiChu": "HỎI THẦY · B8 · Đề nói số liệu \"ở bảng sau đây\" và \"đồ thị như hình vẽ\" nhưng ảnh chỉ có dụng cụ, không có bảng p–T; ý b) và d) chỉ giải được nhờ số trong lời giải (1090 kPa, 310 K). Cần bổ sung bảng."
+ },
+ {
+  "id": 604410,
+  "ghiChu": "VIẾT LẠI · B1, B8 · Ý d) khẳng định tác dụng y học (lưu thông khí huyết, kích thích miễn dịch) ngoài chương trình và không dứt khoát về vật lí; thay bằng ý về áp suất khí quyển ép lọ vào da. Ý a, b, c đã kiểm (4,8·10^4 Pa; 145,8 N; 4,7·10^4 Pa).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một lọ giác hơi (được cơ sở điều trị bằng phương pháp cổ truyền sử dụng) do chênh lệch áp suất trong và ngoài lọ nên dính vào bề mặt da lưng của người bệnh, điều này được tạo ra bằng cách ban đầu lọ được hơ nóng bên trong và nhanh chóng úp miệng hở của lọ vào vùng da cần tác động. Tại thời điểm áp vào da, không khí trong lọ được làm nóng đến nhiệt độ t = 353 °C và nhiệt độ của không khí môi trường xung quanh là $t_0$ = 27,0°C, Áp suất khí quyển $p_0$ = 1,0.10<sup>5</sup> Pa. Diện tích phần miệng hở của lọ là S = 28,0 cm². Bỏ qua sự thay đổi thể tích không khí trong bình (do sự phồng của bề mặt phần da bên trong miệng hở của lọ).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045734761-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất khí trong lọ khi nguội về nhiệt độ môi trường gần bằng $4{,}8\\cdot10^{4}$ Pa.",
+     "answer": true
+    },
+    {
+     "text": "Lực hút tối đa lên mặt da là 156 N.",
+     "answer": false
+    },
+    {
+     "text": "Thực tế, do da phồng lên trong miệng lọ nên thể tích khí trong lọ giảm 10%. Chênh lệch áp suất giữa ngoài và trong lọ khi đó là $5{,}3\\cdot10^{4}$ Pa.",
+     "answer": false
+    },
+    {
+     "text": "Khi khí trong lọ nguội dần, áp suất khí trong lọ giảm xuống thấp hơn áp suất khí quyển nên áp suất khí quyển bên ngoài ép lọ dính vào da.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khi áp vào da, khí trong lọ ở $p_0=10^{5}$ Pa, $T=353+273=626$ K; thể tích không đổi nên $p=p_0\\dfrac{T_0}{T}=10^{5}\\cdot\\dfrac{300}{626}\\approx4{,}8\\cdot10^{4}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lực hút lớn nhất khi khí nguội về nhiệt độ môi trường: $F=(p_0-p)S=(10^{5}-4{,}8\\cdot10^{4})\\cdot28\\cdot10^{-4}\\approx145{,}8$ N chứ không phải 156 N.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\dfrac{p\\cdot0{,}9V}{300}=\\dfrac{10^{5}V}{626}\\Rightarrow p\\approx5{,}3\\cdot10^{4}$ Pa; chênh lệch áp suất là $\\Delta p=p_0-p\\approx4{,}7\\cdot10^{4}$ Pa chứ không phải $5{,}3\\cdot10^{4}$ Pa (đó là áp suất khí trong lọ).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Áp suất trong lọ thấp hơn áp suất khí quyển nên chênh lệch áp suất tạo lực ép lọ vào da.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Lực hút tối đa tính được khoảng 145,8 N.",
+    "2": "5,3·10^4 Pa là áp suất khí trong lọ, chênh lệch áp suất là 4,7·10^4 Pa."
+   }
+  }
+ },
+ {
+  "id": 606777,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 1,5·10^5 và 7,5·10^4 là số bịa; thay bằng lỗi thật: dùng cả thể tích lọ 0,9 mL (1,13·10^5) và chỉ tính khí ống tiêm (3,0·10^4). Đáp số 1,3·10^5 Pa đã tự kiểm; chuẩn hoá ký hiệu trong đề.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 3,
+   "options": [
+    "$7{,}7\\cdot10^{4}\\ \\text{Pa}$",
+    "$1{,}13\\cdot10^{5}\\ \\text{Pa}$",
+    "$3{,}0\\cdot10^{4}\\ \\text{Pa}$",
+    "$1{,}3\\cdot10^{5}\\ \\text{Pa}$"
+   ],
+   "question": "Để thuận tiện rút thuốc từ lọ thuốc kín, y tá thường dùng ống tiêm bơm một lượng nhỏ khí vào lọ. Như hình vẽ, một lọ thuốc có thể tích $0{,}9\\ \\text{mL}$ và chứa $0{,}5\\ \\text{mL}$ thuốc; áp suất khí trong lọ là $10^{5}\\ \\text{Pa}$. Khí trong ống tiêm có tiết diện $0{,}3\\ \\text{cm}^2$, dài $0{,}4\\ \\text{cm}$, áp suất $10^{5}\\ \\text{Pa}$ được bơm hết vào lọ. Biết nhiệt độ trong và ngoài lọ bằng nhau và không đổi. Áp suất của khí trong lọ sau khi bơm là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045751453-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi và khí sau bơm gồm khí sẵn có trong lọ cộng khí trong ống tiêm, nên áp dụng định luật Boyle cho toàn bộ lượng khí: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích khí trong lọ ban đầu: $V_0=0{,}9-0{,}5=0{,}4\\ \\text{cm}^3$ ở $10^{5}$ Pa. Thể tích khí trong ống: $V=Sl=0{,}3\\cdot0{,}4=0{,}12\\ \\text{cm}^3$ ở $10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Tổng khí quy về $10^{5}$ Pa: $V_1=0{,}4+0{,}12=0{,}52\\ \\text{cm}^3$, sau bơm chiếm $V_2=0{,}4\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=\\dfrac{10^{5}\\cdot0{,}52}{0{,}4}=1{,}3\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo tỉ số thể tích ($10^{5}\\cdot\\dfrac{0{,}4}{0{,}52}$); B lấy $V_2=0{,}9$ mL, quên thuốc chiếm chỗ; C chỉ tính khí trong ống ($10^{5}\\cdot\\dfrac{0{,}12}{0{,}4}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ số thể tích: áp suất lại giảm dù khí bị nén.",
+    "B": "Lấy thể tích khí sau bơm là 0,9 mL, quên thuốc chiếm 0,5 mL.",
+    "C": "Chỉ tính khí trong ống tiêm, quên khí sẵn có trong lọ."
+   }
+  }
+ },
+ {
+  "id": 606781,
+  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý a) kể cơ chế y học (tắc mạch, chèn ép thần kinh, liệt) ngoài yêu cầu cần đạt; thay bằng ý về áp suất giảm làm bọt khí nở. Ý b–d đã kiểm (395,3 kPa; 3,9 lần), viết lại lời giải theo mục 7.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một trong những bệnh nghề nghiệp của thợ lặn có tỉ lệ gây tử vong và mất sức lao động cao là bệnh giảm áp. Nếu một thợ lặn từ độ sâu 30 m nổi lên mặt nước quá nhanh, nitrogen không vận chuyển kịp đến phổi giải phóng ra ngoài sẽ tích lại trong cơ thể hình thành các bọt khí gây nguy hiểm. Giả sử sự chênh lệch nhiệt độ là không đáng kể. Cho biết khối lượng riêng của nước là  $1000 kg/m^3$ , áp suất khí quyển là  $1,013\\cdot 10^5 Pa$ . Lấy  $g=9,8 m/s^2$<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045752008-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi thợ lặn nổi lên mặt nước quá nhanh, áp suất tác dụng lên bọt khí nitrogen giảm đột ngột nên bọt khí nở ra nhanh, gây nguy hiểm.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất người thợ lặn phải chịu khi ở độ sâu 30 m là 294 kPa.",
+     "answer": false
+    },
+    {
+     "text": "Khi nổi lên mặt nước, áp suất tại mặt nước bằng áp suất khí quyển $1{,}013\\cdot10^{5}$ Pa.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích của bọt khí nitrogen (coi là lí tưởng) khi lên đến mặt nước lớn gấp 2,9 lần thể tích bọt khí này ở độ sâu 30 m.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$: áp suất giảm đột ngột thì thể tích bọt khí tăng nhanh.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p=p_0+\\rho gh=1{,}013\\cdot10^{5}+1000\\cdot9{,}8\\cdot30\\approx3{,}953\\cdot10^{5}$ Pa $=395{,}3$ kPa; 294 kPa chỉ là phần do nước, chưa cộng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tại mặt nước, áp suất khí tác dụng lên bọt khí bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $p_0V_0=pV\\Rightarrow\\dfrac{V_0}{V}=\\dfrac{p}{p_0}=\\dfrac{395{,}3}{101{,}3}\\approx3{,}9$ chứ không phải 2,9 (số này ra khi bỏ qua áp suất khí quyển).</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "294 kPa chỉ là phần áp suất do nước; áp suất toàn phần là 395,3 kPa.",
+    "3": "Tỉ số thể tích là 3,9, không phải 2,9 (2,9 ra khi bỏ áp suất khí quyển)."
+   }
+  }
+ },
+ {
+  "id": 612000,
+  "ghiChu": "VIẾT LẠI · B5, B7 · Phương án D là \"Cả ba quá trình trên đều không phải...\" (B5); thay bằng một quá trình thật không đẳng: nén nhanh khí trong xilanh cách nhiệt. Đáp án đúng là bình đậy kín (đẳng tích).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "Không khí trong quả bóng bay bị phơi nắng, nóng lên, nở ra làm căng bóng.",
+    "Đun nóng khí trong một xilanh, khí nở ra đẩy pit-tông chuyển động.",
+    "Đun nóng khí trong một bình đậy kín.",
+    "Nén nhanh khí trong một xilanh cách nhiệt làm khí nóng lên."
+   ],
+   "question": "Quá trình nào sau đây là đẳng quá trình?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng quá trình là quá trình trong đó một trong ba thông số $p$, $V$, $T$ của lượng khí xác định được giữ không đổi.</p><p class=\"text-base leading-relaxed my-2\">C: bình đậy kín có thể tích không đổi nên là quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">A không đúng vì khí nóng lên, nở ra làm căng bóng: nhiệt độ, thể tích và áp suất đều đổi.</p><p class=\"text-base leading-relaxed my-2\">B không đúng vì nhiệt độ, thể tích và áp suất của khí đều tăng.</p><p class=\"text-base leading-relaxed my-2\">D không đúng vì nén nhanh trong xilanh cách nhiệt làm cả ba thông số đều đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Cả nhiệt độ, thể tích và áp suất đều thay đổi.",
+    "B": "Cả nhiệt độ, thể tích và áp suất đều tăng.",
+    "D": "Nén nhanh, cách nhiệt nên cả ba thông số đều đổi."
+   }
+  }
+ },
+ {
+  "id": 612015,
+  "ghiChu": "VIẾT LẠI · B8, B7 · Ba ý đầu đều Đúng và ý d) sai chỉ do đảo chữ số (148,7 thay 147,8); thay bằng ý nhanh/chậm giữ nhiệt độ và ý V giảm p giảm. Đã kiểm pV trung bình 147,8 bar·ml từ bảng.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một nhóm học sinh tiến hành thí nghiệm kiểm chứng định luật Bôi-lơ đã bố trí thí nghiệm như hình vẽ:<br>Mỗi nhận định dưới đây đúng hay sai.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045804364-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045804597-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "(1) là áp kế; (2) là xi lanh; (3) là pit-tông; (4) là tay quay.",
+     "answer": true
+    },
+    {
+     "text": "Khi tiến hành cần xoay tay quay (4) thật nhanh để nhiệt độ khối khí không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Tích $pV$ của các lần đo xấp xỉ bằng nhau, giá trị trung bình khoảng $147{,}8$ bar·ml.",
+     "answer": true
+    },
+    {
+     "text": "Kết quả thí nghiệm cho thấy khi thể tích khí giảm thì áp suất khí giảm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình: (1) áp kế, (2) xi lanh, (3) pit-tông, (4) tay quay.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Phải xoay tay quay chậm để khí kịp trao đổi nhiệt với môi trường, giữ nhiệt độ không đổi; xoay nhanh khí nóng lên, không còn đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $pV$ các lần đo: 148,2; 147,5; 147,6; 147,2; 148,5 (bar·ml), trung bình $\\dfrac{148{,}2+147{,}5+147{,}6+147{,}2+148{,}5}{5}\\approx147{,}8$; tích gần như không đổi, phù hợp định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi $V$ giảm từ 130 ml xuống 110 ml thì $p$ tăng từ 1,14 bar lên 1,35 bar.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Xoay nhanh làm khí nóng lên, không giữ được nhiệt độ không đổi.",
+    "3": "Thể tích giảm thì áp suất tăng."
+   }
+  }
+ },
+ {
+  "id": 615834,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Dùng đơn vị \"mét nước biển\" ngoài chương trình, ý d) phải suy tốc độ tiêu thụ khí theo mức giảm áp lẫn độ sâu, cách hiểu mơ hồ; lời giải rối, chữ không dấu, LaTeX hỏng."
+ },
+ {
+  "id": 619509,
+  "ghiChu": "HỎI THẦY · B8 · Ý a) dùng số liệu \"bảng dưới\" (1,3·15; 1·20; 0,8·25; 0,6·30; 0,5·35) nhưng ảnh chỉ có dụng cụ (1) áp kế, (2) pit-tông, (3) tay cầm, không có bảng. Cần bổ sung bảng vào đề."
+ },
+ {
+  "id": 625694,
+  "ghiChu": "VIẾT LẠI · B1, B3, B8 · Đề có chi tiết trường và năm học thừa; ý b) về khí trơ \"rất an toàn\" là kiến thức hoá, không dứt khoát. Thay bằng ý về áp suất khí còn lại trong bình. Ý c, d đã kiểm (n = 9 quả/bình, 21 bình).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Ở một số sự kiện ngoài trời, người ta dùng khí Helium (He) để bơm vào các quả bóng bay làm cho chúng bay lên không trung. Một buổi lễ cần 187 quả bóng, coi các quả bóng được bơm với cùng thể tích $2{,}0$ lít và áp suất $1{,}25\\cdot10^{5}\\ \\text{Pa}$. Nhà cung cấp mang đến một số bình khí Helium dung tích 6 lít và áp suất $5{,}00\\cdot10^{5}\\ \\text{Pa}$. Coi nhiệt độ khí không đổi trong quá trình bơm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046025139-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Các quả bóng bay lên được do khối lượng riêng của khí Helium nhỏ hơn khối lượng riêng của không khí.",
+     "answer": true
+    },
+    {
+     "text": "Khi bơm cho đến lúc không bơm thêm được nữa, khí còn lại trong bình có áp suất bằng áp suất khí trong quả bóng, tức $1{,}25\\cdot10^{5}$ Pa.",
+     "answer": true
+    },
+    {
+     "text": "Mỗi bình khí Helium nói trên có thể bơm được tối đa 24 quả bóng.",
+     "answer": false
+    },
+    {
+     "text": "Để bơm đủ 187 quả bóng thì cần tối thiểu 8 bình Helium nói trên.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khối lượng riêng của Helium nhỏ hơn của không khí nên lực đẩy Archimedes lớn hơn trọng lượng quả bóng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khí chỉ chuyển từ bình sang bóng khi áp suất trong bình còn lớn hơn áp suất trong bóng; đến khi hai áp suất bằng nhau thì dừng, khí còn lại trong bình có $p=1{,}25\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt độ không đổi: $5\\cdot10^{5}\\cdot6=1{,}25\\cdot10^{5}\\cdot(6+2n)\\Rightarrow n=9$ quả, không phải 24 quả (24 là tổng thể tích khí quy về $1{,}25\\cdot10^{5}$ Pa, chưa trừ khí còn lại trong bình).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{187}{9}\\approx20{,}8$ nên cần tối thiểu 21 bình, không phải 8 bình.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "2": "Quên khí còn lại trong bình (6 lít, 1,25·10^5 Pa): mỗi bình chỉ bơm được 9 quả.",
+    "3": "Cần 187/9 ≈ 20,8 nên tối thiểu 21 bình."
+   }
+  }
+ },
+ {
+  "id": 626476,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 40,5 và 42,5 cm là số bịa, 17 cm không ứng với lỗi nào; thay bằng lỗi thật: bỏ áp suất cột Hg lúc đầu (28,8), đổi dấu p2 (40), nhầm nghiệm loại (120). Đã tự giải h = 20 cm.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
+   "options": [
+    "28,8 cm.",
+    "20 cm.",
+    "40 cm.",
+    "120 cm."
+   ],
+   "question": "Một ống thủy tinh tiết diện đều một đầu kín, một đầu hở đặt thẳng đứng miệng ống ở trên, ống có chiều dài 60 cm trong ống có cột không khí ngăn cách với bên ngoài bằng cột thủy ngân dài 40 cm , cột thủy ngân bằng với miệng ống. Khi ống thẳng đứng đầu hở ở dưới thì một phần thủy ngân chảy ra ngoài. Biết áp suất khí quyển là 80 cmHg , coi nhiệt độ không đổi. Cột thủy ngân còn lại trong ống bằng",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, lượng khí bị nhốt không đổi nên áp dụng định luật Boyle $p_1V_1=p_2V_2$; áp suất khí bị nhốt bằng áp suất khí quyển cộng (hoặc trừ) áp suất cột thuỷ ngân (tính theo cmHg).</p><p class=\"text-base leading-relaxed my-2\">Lúc đầu miệng ống ở trên: cột khí dài $60-40=20$ cm, $p_1=80+40=120$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Lật ống miệng xuống, cột thuỷ ngân còn lại dài $h$: cột khí dài $60-h$, $p_2=80-h$.</p><p class=\"text-base leading-relaxed my-2\">$120\\cdot20=(80-h)(60-h)\\Rightarrow h^2-140h+2400=0\\Rightarrow h=20$ cm hoặc $h=120$ cm; nghiệm 120 cm lớn hơn chiều dài ống nên loại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua áp suất cột thuỷ ngân lúc đầu ($p_1=80$ cmHg); C đổi dấu áp suất cột thuỷ ngân khi lật ($p_2=80+h$) ra $h=40$ cm, tức không có thuỷ ngân chảy ra; D là nghiệm thứ hai của phương trình, lớn hơn chiều dài ống.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Lấy $p_1=80$ cmHg, bỏ qua áp suất cột thuỷ ngân lúc đầu: $h\\approx28{,}8$ cm.",
+    "C": "Đổi dấu áp suất cột thuỷ ngân khi lật ($p_2=80+h$) cho $h=40$ cm, trái với việc thuỷ ngân chảy ra.",
+    "D": "Nghiệm thứ hai $h=120$ cm của phương trình bậc hai, lớn hơn chiều dài ống nên loại."
+   }
+  }
+ },
+ {
+  "id": 633129,
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 50 và 16 lần là số bịa; thay bằng lỗi thật: bỏ qua yêu cầu 1,3 atm (11), dùng p−p0 = 0,3 atm (3), nhầm chia 1,3 (8). Đã tự giải N = 1,3·4,85/0,45 ≈ 14.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "8 lần.",
+    "11 lần.",
+    "14 lần.",
+    "3 lần."
+   ],
+   "question": "Một quả bóng chuyền tiêu chuẩn khi thi đấu có thể tích khoảng 4,85 lít và yêu cầu đạt áp suất khoảng 1,3 atm. Sử dụng một cái bơm tay để bơm không khí vào bóng (xem là khí lí tưởng), mỗi lần bơm đưa vào khoảng 0,45 lít không khí ở áp suất 1 atm. Giả sử bơm chậm để nhiệt độ không khí không đổi và ban đầu trong bóng không có không khí. Hỏi cần bơm khoảng bao nhiêu lần để bóng đạt yêu cầu?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ban đầu bóng không có khí nên tổng $pV$ của khí bơm vào bằng $pV$ của khí trong bóng: $N\\,p_0V_0=pV$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{pV}{p_0V_0}=\\dfrac{1{,}3\\cdot4{,}85}{1\\cdot0{,}45}\\approx14$ lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B bỏ qua yêu cầu áp suất ($\\dfrac{4{,}85}{0{,}45}\\approx10{,}8$); D dùng áp suất chênh $0{,}3$ atm ($\\dfrac{0{,}3\\cdot4{,}85}{0{,}45}\\approx3{,}2$); A chia thêm cho 1,3 ($\\dfrac{4{,}85}{1{,}3\\cdot0{,}45}\\approx8{,}3$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Chia cho 1,3 thay vì nhân: $\\dfrac{4{,}85}{1{,}3\\cdot0{,}45}\\approx8$.",
+    "B": "Bỏ qua yêu cầu 1,3 atm, coi bóng chỉ cần 1 atm: $\\dfrac{4{,}85}{0{,}45}\\approx11$.",
+    "D": "Dùng áp suất chênh 0,3 atm thay vì 1,3 atm: $\\dfrac{0{,}3\\cdot4{,}85}{0{,}45}\\approx3$."
+   }
+  }
+ },
+ {
+  "id": 633655,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý gần y hệt 632622 (cùng hỏi định luật Boyle áp dụng khi nhiệt độ không đổi); giữ 632622."
+ },
+ {
+  "id": 636387,
+  "ghiChu": "VIẾT LẠI · B7, B8 · Ý c) sai chỉ do đảo chữ số (0,42 thay 0,24) và ý d) lệch nghĩa \"chứng minh/kiểm chứng\"; thay bằng ý n ≈ 0,24 mol (đúng) và ý p tỉ lệ với t Celsius (sai). Đã kiểm p/T ≈ 402 Pa/K ở cả 5 lần đo.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một nhóm học sinh sử dụng các dụng cụ gồm: bình chứa khí lí tưởng có thể tích 5 lít được gắn với áp kế; nhiệt kế; bình nước để đặt bình chứa khí chìm hoàn toàn trong nước và bếp nhiệt để làm nóng nước. Tiến hành thí nghiệm để tìm hiểu về mối liên hệ giữa áp suất và nhiệt độ của một lượng khí lí tưởng xác định trong bình theo trình tự các bước như sau: (1) Kiểm tra, lắp đặt các dụng cụ theo sơ đồ hình vẽ; (2) Bật bếp nhiệt và làm tăng nhiệt thật chậm để nước truyền nhiệt đồng đều cho khí trong bình; (3) Ghi giá trị nhiệt độ của nhiệt kế và giá trị áp suất của áp kế từ lúc mới truyền nhiệt cho khí và ở các thời điểm sau đó vào bảng số liệu; (4) Tắt bếp, để nguội dụng cụ, vệ sinh và cất dụng cụ thực hành.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046222310-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp kế được gắn với ống dẫn nhỏ tới bình khí trong bước (1) để đo áp suất của khí trong bình.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ của khí trong bình luôn bằng với số chỉ của nhiệt kế, không phụ thuộc vào trạng thái phần bình khí chìm trong nước và cách cấp nhiệt trong bước (2).",
+     "answer": false
+    },
+    {
+     "text": "Bỏ qua phần thể tích khí của ống dẫn và sự giãn nở của bình chứa khí thì lượng khí đã dùng trong thí nghiệm khoảng 0,24 mol.",
+     "answer": true
+    },
+    {
+     "text": "Từ bảng số liệu, áp suất của khí tỉ lệ thuận với nhiệt độ Celsius $t$ của nó.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Áp kế nối bằng ống dẫn nhỏ với bình khí để đo áp suất khí trong bình.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt kế đo nhiệt độ của nước; nếu cấp nhiệt không đồng đều hoặc bình không chìm hoàn toàn thì nhiệt độ khí có thể khác số chỉ nhiệt kế.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $n=\\dfrac{pV}{RT}=\\dfrac{1{,}18\\cdot10^{5}\\cdot5\\cdot10^{-3}}{8{,}31\\cdot293}\\approx0{,}24$ mol.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{p}{T}$ (với $T$ theo kelvin) gần như không đổi, bằng khoảng 402 Pa/K ở cả 5 lần đo; còn $t$ từ 20 °C lên 60 °C gấp 3 lần mà $p$ chỉ tăng khoảng 1,14 lần nên $p$ không tỉ lệ thuận với $t$.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Nhiệt kế đo nhiệt độ nước, nhiệt độ khí có thể khác nếu cấp nhiệt không đều.",
+    "3": "Áp suất tỉ lệ thuận với nhiệt độ tuyệt đối $T$, không phải nhiệt độ Celsius $t$."
+   }
+  }
+ },
+ {
+  "id": 637531,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Đáp số 117 °C đúng, nhưng nhiễu 360, 100, 63 °C không ứng với lỗi tính nào; thay bằng quên đổi K→°C, dùng °C thay K, đảo tỉ số áp suất.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
+   "options": [
+    "390 °C",
+    "117 °C",
+    "35 °C",
+    "−42 °C"
+   ],
+   "question": "Một người dùng cách hơ nóng khí trong một cái chai để mở nút chai bị kẹt. Biết rằng khí trong chai lúc chưa hơ nóng có áp suất bằng áp suất khí quyển 10<sup>5</sup> Pa và nhiệt độ 27 °C. Để làm nút bật ra cần có sự chênh lệch áp suất giữa khí trong chai và bên ngoài là 0,3.10<sup>5</sup> Pa. Người này cần làm khí trong chai nóng đến nhiệt độ nhỏ nhất bằng bao nhiêu để nút chai bật ra?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trước khi nút bật, thể tích khí không đổi nên dùng định luật đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$. Nút bật khi $p_2=p_1+0{,}3\\cdot10^{5}=1{,}3\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\dfrac{p_2}{p_1}=(27+273)\\cdot\\dfrac{1{,}3\\cdot10^{5}}{10^{5}}=390$ K</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_2=390-273=117\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 390 °C là quên đổi $T_2=390$ K về độ C; 35 °C là lấy $27\\cdot1{,}3\\approx35$, tức dùng °C thay cho kelvin; −42 °C ứng với $T_2=300\\cdot\\dfrac{1}{1{,}3}\\approx231$ K do đảo tỉ số áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Quên đổi 390 K về °C.",
+    "C": "Nhân 27 °C với 1,3: dùng °C thay cho kelvin.",
+    "D": "Đảo tỉ số áp suất, lấy $T_2=T_1\\dfrac{p_1}{p_2}$."
+   }
+  }
+ },
+ {
+  "id": 646580,
+  "ghiChu": "VIẾT LẠI · B2, B6, B7 · Đề hỏi hai ý (áp suất và lưu ý khi di chuyển); đáp án đúng A dài gấp đôi các phương án còn lại; viết lại một ý, bốn phương án cùng cỡ.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "Giảm, vì cao su nóng lên nên mềm và dãn ra.",
+    "Không đổi, vì khối lượng khí trong lốp không đổi.",
+    "Tăng, vì khí nóng lên trong khi thể tích không đổi.",
+    "Giảm, vì khí nóng lên nên thoát ra ngoài qua van."
+   ],
+   "question": "Khi lái xe dưới trời nắng nóng, nhiệt độ ngoài trời và mặt đường tăng cao làm nhiệt độ khối khí bên trong lốp xe cũng tăng theo. Coi thể tích lốp không đổi. Áp suất khí trong lốp xe thay đổi như thế nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lốp xe coi như bình kín, thể tích và lượng khí không đổi nên áp dụng quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=p_1\\dfrac{T_2}{T_1}\\gt p_1$ khi $T_2\\gt T_1$: áp suất trong lốp tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A cho rằng lốp dãn làm áp suất giảm, nhưng đề đã coi thể tích không đổi; B nhầm khối lượng khí không đổi thì áp suất không đổi; D giả định khí thoát ra ngoài, trái với lốp kín.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đề coi thể tích lốp không đổi; lốp dãn không làm áp suất giảm.",
+    "B": "Khối lượng khí không đổi nhưng nhiệt độ tăng nên áp suất vẫn tăng.",
+    "D": "Lốp kín, khí không thoát ra ngoài."
+   }
+  }
+ },
+ {
+  "id": 648280,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng tình huống, cùng kết luận (bóng bàn móp phồng lại khi gặp nước nóng: nhiệt độ tăng, áp suất tăng) với câu 673225; giữ câu 673225 (có hình, phương án cùng cặp đại lượng)."
+ },
+ {
+  "id": 648302,
+  "ghiChu": "HỎI THẦY · B8, B12 · Đề nói \"kết quả ở bảng bên dưới\" nhưng ảnh chỉ có bộ dụng cụ (áp kế, xilanh, cảm biến), không có bảng số liệu; ý b (65,3→27,3 °C giảm 0,13 bar) không kiểm được; lời giải cụt ở \"Xử lý số liệu:\". Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 650351,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Các phương án mix chữ thường và công thức; đưa ký hiệu vào $…$ như đề Bộ. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{p}{T}$ = hằng số.",
+    "$V$ = hằng số.",
+    "$pV$ = hằng số.",
+    "$VT$ = hằng số."
+   ],
+   "question": "Một khối khí lí tưởng xác định có áp suất p, thể tích V, nhiệt độ tuyệt đối T. Công thức nào dưới đây mô tả đúng định luật Boyle?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle: quá trình đẳng nhiệt của khối khí xác định có $pV = \\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">A là định luật Charles (đẳng tích, $p/T$ không đổi). B, D sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 651018,
+  "ghiChu": "HỎI THẦY · B10, B12 · Ảnh chỉ có bộ thí nghiệm (áp kế, cảm biến 23,5 °C, xilanh), không có bảng kết quả 5 lần đo mà đáp số 7,3 dựa vào (pV trung bình 22,948 bar·cm³); không kiểm lại được. Cần thầy bổ sung bảng số liệu."
+ },
+ {
+  "id": 652247,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B12 · Cụm \"áp suất khí quyển giảm nhanh\" sai chuẩn (chỉ cần giảm), phương án D dài hơn hẳn; lời giải nói \"giảm càng nhanh dần\". Sửa chữ cho bốn phương án cùng cấu trúc \"… vì …\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
+   "options": [
+    "Thể tích bóng giảm dần vì áp suất khí quyển giảm.",
+    "Thể tích bóng tăng dần vì áp suất khí quyển giảm.",
+    "Khối lượng khí trong bóng tăng dần vì bóng hút thêm khí quyển.",
+    "Khối lượng riêng của khí trong bóng tăng dần vì áp suất khí quyển giảm."
+   ],
+   "question": "Bóng thám không là một thiết bị chuyên dụng để đo nhiệt độ, áp suất, độ ẩm,... ở tầng khí quyển cao. Bóng chứa khí nhẹ như Helium hoặc Hydrogen, được bơm ở áp suất nhất định rồi thả lên không trung. Trong quá trình bóng thám không bay lên cao trong khí quyển, nhận định nào sau đây là đúng? Xem như nhiệt độ thay đổi không đáng kể.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ coi như không đổi và lượng khí trong bóng không đổi nên dùng định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Bóng bay lên cao thì áp suất khí quyển giảm, áp suất khí trong bóng giảm theo.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=\\dfrac{p_1V_1}{p_2}\\gt V_1$: thể tích bóng tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ngược chiều định luật Boyle; C sai vì bóng kín nên khối lượng khí không đổi; D sai vì khối lượng không đổi mà thể tích tăng nên khối lượng riêng giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Áp suất giảm thì thể tích phải tăng (p và V tỉ lệ nghịch).",
+    "C": "Bóng kín nên khối lượng khí không đổi.",
+    "D": "Khối lượng không đổi, thể tích tăng nên khối lượng riêng giảm."
+   }
+  }
+ },
+ {
+  "id": 652266,
+  "ghiChu": "HỎI THẦY · B2 · Đề hỏi trình tự các bước (a)–(e) nhưng danh sách bước không có trong đề (không có hình hay đoạn nào); phương án không kiểm được. Cần thầy bổ sung các bước."
+ },
+ {
+  "id": 658085,
+  "ghiChu": "HỎI THẦY · B12 · Tính lại: p_Ar=3p/5, p_H2=2p/5 nên n_Ar:n_H2=3:2; m_H2/m_Ar=(2·2)/(3·40)=1/30≈0,03. Đáp án lưu 0,33 (cả lời giải ghi \"1/30 = 0,33\") sai; nếu đề gốc là helium M=4 g/mol thì tỉ số 1/3=0,33. Thầy xác nhận đề gốc."
+ },
+ {
+  "id": 659141,
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề có lỗi gõ (\"m chiều dài\"), đơn vị dính số; nhiễu 25,73 và 22,12 là số bịa, 50,00 là chiều dài cả ống. Thay bằng đảo tỉ số (15,00), dùng áp suất miệng trên (16,00), lấy 50−19 (31,00); đáp số 26,67 cm giữ nguyên.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
+   "options": [
+    "15,00 cm",
+    "26,67 cm",
+    "16,00 cm",
+    "31,00 cm"
+   ],
+   "question": "Một ống thủy tinh tiết diện đều, một đầu kín, một đầu hở, dài $L=50$ cm, chứa cột thủy ngân dài $H=19$ cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống nằm ngang thì cột không khí dài 20 cm; khi đặt ống thẳng đứng, đầu hở ở trên thì cột không khí dài 16 cm. Nếu đặt ống thẳng đứng với đầu hở ở dưới thì chiều dài cột không khí trong ống là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ống tiết diện đều nên dùng định luật Boyle $p_1l_1=p_2l_2$; áp suất tính theo cmHg: thủy ngân nằm trên khí thì cộng $H$, nằm dưới khí thì trừ $H$.</p><p class=\"text-base leading-relaxed my-2\">Nằm ngang: $p_1=p_0$, $l_1=20$ cm. Miệng trên: $p_2=p_0+19$, $l_2=16$ cm, nên $20p_0=16(p_0+19)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_0=76$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Miệng dưới: $p_3=p_0-19=57$ cmHg, nên $l_3=\\dfrac{p_0l_1}{p_3}=\\dfrac{76\\cdot20}{57}\\approx26{,}67$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: 26,67 + 19 = 45,67 cm nhỏ hơn 50 cm nên thủy ngân không tràn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 15,00 cm là đảo tỉ số áp suất ($l_3=20\\cdot\\dfrac{57}{76}$); 16,00 cm ứng với $p_3=p_0+19=95$ cmHg, là trường hợp miệng ống ở trên; 31,00 cm là $50-19$, không dùng định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ số áp suất: $l_3=20\\cdot\\dfrac{57}{76}$.",
+    "C": "Dùng $p_3=p_0+19$, ứng với miệng ống ở trên.",
+    "D": "Lấy $50-19$, bỏ qua định luật Boyle."
+   }
+  }
+ },
+ {
+  "id": 663490,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Hỏi hiệu ứng phun khí tạo vùng áp suất thấp hút không khí (kiểu Bernoulli/Venturi) — ngoài yêu cầu cần đạt Vật lí 12; \"lưu lượng lớn hơn\" không nói so với gì nên mơ hồ."
+ },
+ {
+  "id": 665119,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án V, p, p/V, pV chưa trong $…$; đưa ký hiệu vào công thức. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 3,
+   "options": [
+    "$V$",
+    "$p$",
+    "$\\dfrac{p}{V}$",
+    "$pV$"
+   ],
+   "question": "Với p là áp suất và V là thể tích của một lượng khí lí tưởng xác định. Với định luật Boyle, đại lượng nào sau đây không đổi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: định luật Boyle cho một lượng khí lí tưởng xác định ở nhiệt độ không đổi: p·V = hằng số.</p><p class=\"text-base leading-relaxed my-2\">Xét các đại lượng đề cho: V, p, p/V, p·V — chỉ có tích p·V giữ nguyên giá trị theo định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: chọn D.</p><p class=\"text-base leading-relaxed my-2\">Boyle  $\\Rightarrow pV=const$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 666571,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Ý c và d gần như cùng một ý (hơ nóng đẩy trứng ra); ý a lập luận sai (\"sốc nhiệt vỡ chai\", không phải vật lí chất khí); lời giải ý b lủng củng. Viết lại 4 ý: nguyên tắc, hơ nóng, làm nguội, lấy trứng ra.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "\"Quả trứng tự chui vào chai cổ hẹp\" Làm thế nào để cho quả trứng luộc đã bóc vỏ vào trong chai (cổ chai nhỏ hơn quả trứng) và lấy quả trứng ra khỏi chai mà trứng không bị vỡ?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046593109-hinh-17.jpg\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quả trứng chui vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.",
+     "answer": true
+    },
+    {
+     "text": "Đặt quả trứng lên miệng chai rồi hơ nóng chai thì áp suất khí trong chai giảm, quả trứng bị đẩy vào trong chai.",
+     "answer": false
+    },
+    {
+     "text": "Hơ nóng chai rồi đặt quả trứng lên miệng chai, để khí trong chai nguội dần thì quả trứng bị đẩy vào trong chai.",
+     "answer": true
+    },
+    {
+     "text": "Để lấy trứng ra, dốc ngược chai cho trứng nằm sát miệng chai rồi làm lạnh chai, áp suất khí trong chai tăng lên đẩy trứng ra ngoài.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trứng bị đẩy vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hơ nóng chai làm nhiệt độ khí tăng, thể tích khí gần như không đổi nên áp suất khí trong chai tăng (không giảm); trứng bị đẩy ra chứ không vào.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí trong chai nguội dần, áp suất giảm xuống nhỏ hơn áp suất khí quyển nên khí quyển đẩy trứng vào chai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Làm lạnh chai làm áp suất khí trong chai giảm, không tăng. Muốn lấy trứng ra phải hơ nóng chai để áp suất khí trong chai tăng lớn hơn áp suất khí quyển.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Hơ nóng làm áp suất khí trong chai tăng, không giảm.",
+    "3": "Làm lạnh làm áp suất khí trong chai giảm; muốn đẩy trứng ra phải hơ nóng."
+   }
+  }
+ },
+ {
+  "id": 669092,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Ý a (\"khí nóng bay cao hơn khí lạnh\") mơ hồ và ý b (bay ra khỏi khí quyển) ngoài nội dung; thay bằng ý về khối lượng riêng và áp suất khí trong túi có lỗ thoát. Ý c, d (180 kg; 87 °C) tính lại đúng, giữ.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một khinh khí cầu có tổng khối lượng (gồm vỏ khí cầu và khoang hành khách) là 430 kg, phần khí cầu (túi khí) chứa 2000 m<sup>3</sup> không khí. Biết khí quyển bên ngoài luôn có nhiệt độ là 27 °C và áp suất không đổi. Khi không khí trong túi khí bị đốt nóng bị giãn nở và một phần bị đẩy ra ngoài thông qua lỗ thoát khí phía trên khí cầu. Biết ở nhiệt độ 27 °C khối lượng riêng của không khí là 1,29 kg/m<sup>3</sup>, vỏ khí cầu làm bằng vật liệu nhẹ, không giãn nở.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046632323-hinh-10.jpg\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khối lượng riêng của không khí nóng trong túi nhỏ hơn khối lượng riêng của không khí lạnh bên ngoài.",
+     "answer": true
+    },
+    {
+     "text": "Khi đốt nóng khí trong túi, áp suất khí trong túi lớn hơn áp suất khí quyển bên ngoài vì thể tích túi không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Khi đốt nóng khí bên trong túi khí đến 49,5 °C thì khối lượng khí trong túi thoát ra ngoài một lượng 2400 kg (so với khi ở nhiệt độ 27 °C).",
+     "answer": false
+    },
+    {
+     "text": "Để khí cầu có thể bay lên được, cần đốt nóng khí bên trong túi đến nhiệt độ không nhỏ hơn 87 °C.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Túi có lỗ thoát nên khí trong túi cùng áp suất với khí quyển; nhiệt độ trong túi cao hơn nên $\\dfrac{p}{DT}=$ hằng số cho khối lượng riêng $D$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Túi có lỗ thoát khí thông với khí quyển nên khi nóng lên khí giãn nở và thoát ra; áp suất khí trong túi vẫn bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $D_1=D_0\\dfrac{T_0}{T_1}=1{,}29\\cdot\\dfrac{300}{322{,}5}=1{,}2$ kg/m<sup>3</sup>; khối lượng khí thoát ra $\\Delta m=(1{,}29-1{,}2)\\cdot2000=180$ kg, không phải 2400 kg.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi $D_0Vg=m_vg+D_2Vg$ nên $D_2=1{,}29-\\dfrac{430}{2000}=1{,}075$ kg/m<sup>3</sup>; $T_2=300\\cdot\\dfrac{1{,}29}{1{,}075}=360$ K, tức 87 °C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Túi thông với khí quyển qua lỗ thoát nên áp suất trong túi bằng áp suất ngoài.",
+    "2": "Khối lượng khí thoát ra là 180 kg, không phải 2400 kg."
+   }
+  }
+ },
+ {
+  "id": 669941,
+  "ghiChu": "HỎI THẦY · B8, B12 · Ảnh chỉ có bộ thí nghiệm (bình, nhiệt kế, áp kế), không có bảng số liệu p–T mà ý b (330 Pa/K), c (0,04 mol) và d (lần đo 2/lần đo 1) dựa vào; không kiểm được. Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 670749,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Bốn ý đều đúng (B8 cấm); đổi ý b thành \"mật độ phân tử giảm\" (sai) và ý d thành \"25%\" (đúng là 20%), giữ a (625 kPa) và c (tỏa nhiệt).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một bình tích áp được sử dụng trong máy lọc nước có hai phần: bóng chứa nước và bóng chứa khí coi là khí lý tưởng như hình bên. Khi chưa chứa nước, bóng chứa khí chiếm toàn bộ thể tích trong bình là 10 lít, áp suất 125 kPa. Đường ống dẫn nước vào, ra bóng chưa nước có gắn rơ le áp suất điều khiển đóng mở mạch điện. Khi lượng nước trong bóng chứa nước tăng đến 8 lít thì áp suất nước đạt cực đại, rơ le ngắt mạch, máy ngừng cung cấp nước vào bình. Khi lượng nước trong bình giảm đến 5 lít, rơ le tự động đóng mạch để máy cung cấp nước trở lại. Coi nhiệt độ trong bóng chứa khí không đổi, các bóng mềm, tổng thể tích nước và khí bằng thể tích bình, bỏ qua áp suất do trọng lượng của nước gây ra.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046697481-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi nước trong bình là 8 lít, áp suất trong túi khí là 625 kPa.",
+     "answer": true
+    },
+    {
+     "text": "Khi nước trong bình tăng, mật độ phân tử khí trong bóng khí giảm.",
+     "answer": false
+    },
+    {
+     "text": "Khi nước được bơm vào bình, khí trong bóng khí tỏa nhiệt.",
+     "answer": true
+    },
+    {
+     "text": "Một người thợ đã giảm bớt khí trong bóng chứa khí nên khi nước trong bình giảm đến 6 lít rơ le đã đóng mạch để máy hoạt động trở lại. Lượng khí thoát ra chiếm 25% lượng khí ban đầu.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nước 8 lít nên $V_{\\text{khí}}=10-8=2$ lít; đẳng nhiệt: $125\\cdot10=p\\cdot2$, suy ra $p=625$ kPa.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nước vào làm thể tích khí giảm, số phân tử $N$ không đổi nên mật độ phân tử $\\dfrac{N}{V}$ tăng, không giảm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí bị nén nên nhận công $A\\gt0$; đẳng nhiệt nên $\\Delta U=0$, suy ra $Q=-A\\lt0$: khí tỏa nhiệt ra môi trường.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Rơ le đóng mạch khi $p=\\dfrac{125\\cdot10}{5}=250$ kPa. Khi nước 6 lít, khí chiếm 4 lít ở 250 kPa nên lượng khí còn lại là $\\dfrac{250\\cdot4}{125\\cdot10}=0{,}8$ lượng ban đầu, tức thoát ra 20%, không phải 25%.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Thể tích khí giảm, số phân tử không đổi nên mật độ tăng.",
+    "3": "Lượng khí thoát ra chiếm 20%, không phải 25%."
+   }
+  }
+ },
+ {
+  "id": 672512,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Phương án A \"p1V2 = p2V2\" chỉ là lỗi đánh máy, không phải hiểu lầm thật; thay bằng p1V2 = p2V1 (đảo chỉ số). Ký hiệu đưa vào $…$.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 3,
+   "options": [
+    "$p_1V_2=p_2V_1$",
+    "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$",
+    "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
+    "$p_1V_1=p_2V_2$"
+   ],
+   "question": "Gọi $p_1$, $V_1$, $T_1$ và $p_2$, $V_2$, $T_2$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một lượng khí nhất định ở hai trạng thái (1) và (2). Công thức nào sau đây phù hợp với định luật Boyle?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle áp dụng cho một lượng khí xác định khi nhiệt độ không đổi ($T_1=T_2$): áp suất tỉ lệ nghịch với thể tích, tức $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A suy ra $\\dfrac{p_1}{V_1}=\\dfrac{p_2}{V_2}$, tức áp suất tỉ lệ thuận với thể tích; B là quá trình đẳng tích; C là quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo chỉ số cho $p$ tỉ lệ thuận với $V$.",
+    "B": "Đây là hệ thức của quá trình đẳng tích.",
+    "C": "Đây là hệ thức của quá trình đẳng áp."
+   }
+  }
+ },
+ {
+  "id": 672656,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Ý b \"áp suất ở mặt nước là 10^5 Pa\" sai chỉ vì không khớp 101 325 Pa (mẹo làm tròn, không dứt khoát) và chỉ có 1 ý đúng; đổi thành ý đúng \"bằng áp suất khí quyển\". Ý a (451 kPa), c (4,5 lần), d (24 phút) tính lại đúng, giữ.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Bệnh giảm áp là một trong những bệnh nghề nghiệp của thợ lặn, có tỉ lệ gây tử vong và mất sức lao động cao.<br>Trong quá trình giảm áp, sự hòa tan của khí xảy ra theo quá trình ngược lại. Độ hòa tan giảm, các khí thải bớt ra ngoài cơ thể qua đường phổi. Nếu áp suất giảm chậm thì khí nitrogen từ các mô hòa tan vào máu, được vận chuyển tới phổi rồi thải ra ngoài. Khi giảm áp nhanh, khí nitrogen không vận chuyển kịp tới phổi giải phóng ra ngoài sẽ tích lại trong cơ thể. Khi quá bão hòa tới mức nhất định sẽ hình thành các bọt khí, các bọt khí hình thành to dần gây tắc mạch máu, chèn ép các tế bào (đặc biệt là các tế bào thần kinh), dẫn đến liệt, rối loạn hoạt động cơ vòng, … Đó là nguyên nhân của bệnh giảm áp.<br>Nguồn: https://s.net.vn/iRxj<br>Một thợ lặn từ độ sâu 35 m nổi lên mặt nước quá nhanh làm cho khí nitrogen (coi là khí lí tưởng) trong cơ thể hình thành các bọt khí. Giả sử sự chênh lệch nhiệt độ là không đáng kể. Áp suất khí nitrogen trong phổi và cơ thể bằng áp suất môi trường tác dụng lên người thợ lặn. Cho biết khối lượng riêng của nước là 10<sup>3</sup> kg/m<sup>3</sup>, áp suất khí quyển là 101 325 Pa. Lấy g = 10 $m/s^2$.<br>Người thợ lặn sử dụng bình nén khí (bình A) có các thông số 12 lít – 2.10<sup>7</sup> Pa chứa không khí (xem là khí lí tưởng). Người ta sử dụng máy nén khí để bơm khí ở áp suất 10<sup>5</sup> Pa vào bình A với lưu lượng khí là 100 lít/phút và nhiệt độ khối khí không đổi trong suốt quá trình bơm. Ban đầu trong bình A chưa có khí và bỏ qua lượng khí thoát ra ngoài.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046884533-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046884794-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất môi trường tác dụng lên người thợ lặn khi ở độ sâu 35 m là 350 kPa.",
+     "answer": false
+    },
+    {
+     "text": "Khi nổi lên mặt nước, áp suất môi trường tác dụng lên người thợ lặn bằng áp suất khí quyển.",
+     "answer": true
+    },
+    {
+     "text": "Nếu bọt khí nitrogen được hình thành ở độ sâu 35 m thì khi người thợ lặn lên đến mặt nước, thể tích bọt khí nitrogen tăng 3,5 lần.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian bơm khí vào bình A để đạt các thông số 12 lít – 2.10<sup>7</sup> Pa là 24 phút.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Ở độ sâu 35 m: $p_1=p_0+\\rho gh=101\\,325+10^{3}\\cdot10\\cdot35=451\\,325$ Pa $\\approx451$ kPa; 350 kPa chỉ là áp suất cột nước, quên cộng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ở mặt nước, áp suất môi trường chính là áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt độ không đổi: $\\dfrac{V_2}{V_1}=\\dfrac{p_1}{p_2}=\\dfrac{451\\,325}{101\\,325}\\approx4{,}5$ lần, không phải 3,5 lần.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí bơm vào bình đẳng nhiệt: $V=\\dfrac{p'V'}{p}=\\dfrac{2\\cdot10^{7}\\cdot12}{10^{5}}=2400$ lít ở $10^{5}$ Pa, nên $t=\\dfrac{2400}{100}=24$ phút.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "0": "Áp suất ở độ sâu 35 m là 451 kPa, đã gồm áp suất khí quyển.",
+    "2": "Thể tích bọt khí tăng khoảng 4,5 lần, không phải 3,5 lần."
+   }
+  }
+ },
+ {
+  "id": 672773,
+  "ghiChu": "VIẾT LẠI · B10, B2 · Đáp số 103 lần cần logarit (ln 152/ln 1,05) và kết quả quá lớn — không phải tính 1–2 bước như Phần III đề Bộ. Đổi thành hỏi áp suất sau 2 lần hút: 760·(20/21)^2≈689 mmHg.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": "689",
+   "question": "Một bình thép kín có thể tích $V$ được nối với một bơm hút không khí. Áp suất ban đầu của khí trong bình là 760 mmHg. Mỗi lần bơm hút, khí trong bình giãn ra chiếm thêm thể tích $\\dfrac{V}{20}$ của bơm rồi được đẩy ra ngoài. Coi nhiệt độ không đổi trong quá trình bơm hút. Sau 2 lần bơm hút, áp suất khí trong bình là bao nhiêu mmHg (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi lần hút, khí giãn đẳng nhiệt từ thể tích $V$ sang $V+\\dfrac{V}{20}$ (định luật Boyle): $pV=p'\\cdot\\dfrac{21V}{20}$, nên áp suất nhân với $\\dfrac{20}{21}$ sau mỗi lần.</p><p class=\"text-base leading-relaxed my-2\">Sau 2 lần: $p_2=760\\cdot\\left(\\dfrac{20}{21}\\right)^{2}\\approx689{,}3$ mmHg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 689 mmHg.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672940,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 672698 (định luật Boyle: p tỉ lệ nghịch V); phương án đúng viết \"tỉ lệ thuận với nghịch đảo của thể tích\" lủng củng; giữ câu 672698."
+ },
+ {
+  "id": 673069,
+  "ghiChu": "VIẾT LẠI · B8, B2 · Ý d cần giải phương trình bậc hai (l″≈66,3 mm) mới kết luận, quá nặng cho một ý Đ–S; thay bằng ý khái niệm \"áp suất khí bị nhốt tăng\" (sai). Ý a, b, c (101 490 Pa) tính lại đúng, giữ.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một thí nghiệm được thực hiện để khảo sát một việc làm quen thuộc của nhiều người khi uống nước bằng ống hút. Mô tả thí nghiệm như hình bên dưới. Một ống thủy tinh tiết diện đều, hở hai đầu, được nhúng vào trong một cốc nước, nước dâng lên trong ống. Sau đó bịt kín miệng trên của ống và nhấc ống ra khỏi cốc nước. Trong suốt quá trình thao tác, ống luôn được giữ thẳng đứng. Quan sát thấy lượng nước trong ống khi nhấc lên không nhiều bằng lượng nước trong ống khi còn nhúng trong cốc, nhưng nước không chảy hết ra khỏi ống, mà bị giữ lại. Cho biết ống có chiều cao  $L=25 cm,$  trọng lượng riêng của nước là  $d=10^4 N/m^3.$<br>Khi nhúng ống vào trong cốc nước, mực nước trong ống dâng lên đến cách miệng trên  $l=5 cm.$  Khi rút ống ra, mực nước trong ống hạ xuống 1 mm. Áp suất khí quyển là  $p_0$  không đổi. Xem nhiệt độ là không đổi. Bỏ qua hiệu ứng căng mặt ngoài ở đáy ống.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047022431-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vì có áp suất khí quyển mà nước không chảy ra hết.",
+     "answer": true
+    },
+    {
+     "text": "Nếu không bịt miệng trên của ống, nước sẽ chảy ra hết.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất khí quyển suy ra từ những số liệu trên là 101490 Pa.",
+     "answer": true
+    },
+    {
+     "text": "Khi rút ống ra khỏi cốc, áp suất khí bị nhốt phía trên cột nước tăng lên so với trước khi rút.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sau khi rút ống, khí bị nhốt phía trên giãn ra nên áp suất nhỏ hơn $p_0$; áp suất khí quyển ở đáy ống lớn hơn và đỡ cột nước nên nước không chảy hết.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Không bịt miệng trên thì hai đầu cột nước cùng chịu $p_0$, hai áp lực cân bằng nhau, trọng lực làm nước chảy hết.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí phía trên đẳng nhiệt: $p_0l=p'l'$ với $l=5$ cm, $l'=5{,}1$ cm. Cân bằng cột nước: $p_0=p'+d(L-l')$, nên $p_0=\\dfrac{d(L-l')}{1-\\frac{l}{l'}}=\\dfrac{10^{4}\\cdot0{,}199}{1-\\frac{5}{5{,}1}}=101\\,490$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mực nước hạ xuống làm thể tích khí bị nhốt tăng (5 cm lên 5,1 cm), nhiệt độ không đổi nên áp suất giảm, không tăng.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "3": "Khí giãn ra ở nhiệt độ không đổi nên áp suất giảm."
+   }
+  }
+ },
+ {
+  "id": 673083,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Tính lại m=0,304 kg đúng, nhưng đề không cho 1 atm bằng bao nhiêu Pa và nhiễu 1,26 / 0,54 là số bịa. Đổi nhiễu thành lỗi thật (quên trừ p0; dùng °C; quên chia g), đưa số vào $…$.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "$1{,}82$ kg",
+    "$3{,}38$ kg",
+    "$0{,}304$ kg",
+    "$3{,}04$ kg"
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047028587-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột bình thuỷ tinh chứa không khí được đậy kín bằng một nút có khối lượng m . Tiết diện của miệng bình là  $S=1,5 cm^2$ . Khi ở nhiệt độ phòng  $\\left(27^{^{\\circ}}C\\right)$  người ta xác định được áp suất của khối khí trong bình bằng với áp suất khí quyển và bằng 1 atm . Đun nóng bình tới nhiệt độ  $87^{^{\\circ}}C$  thì người ta thấy nút bị đẩy lên. Tính khối lượng $m$ của nút, cho $g=10$ m/s$^2$ và $1$ atm $=1{,}013\\cdot10^{5}$ Pa.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nút bắt đầu bị đẩy khi $p_2S=p_0S+mg$; thể tích khí không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T_1=300$ K, $T_2=360$ K, $p_1=p_0=1{,}013\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\dfrac{T_2}{T_1}=1{,}013\\cdot10^{5}\\cdot\\dfrac{360}{300}\\approx1{,}216\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{(p_2-p_0)S}{g}=\\dfrac{0{,}2\\cdot1{,}013\\cdot10^{5}\\cdot1{,}5\\cdot10^{-4}}{10}\\approx0{,}304$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,82 kg là quên trừ áp suất khí quyển ($p_2S/g$); 3,38 kg là dùng nhiệt độ theo °C ($p_2=p_1\\dfrac{87}{27}$); 3,04 kg là quên chia cho $g$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Quên trừ áp suất khí quyển bên ngoài đẩy xuống nút.",
+    "B": "Dùng nhiệt độ theo °C thay cho kelvin.",
+    "D": "Quên chia cho $g$ khi đổi lực ra khối lượng."
+   }
+  }
+ },
+ {
+  "id": 673132,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng số liệu và kết quả (27 °C → 177 °C, p tăng 1,5 lần, đẳng tích) với câu 673227; nhiễu 155 K lẫn đơn vị; giữ câu 673227."
+ },
+ {
+  "id": 673137,
+  "ghiChu": "HỎI THẦY · B1, B2 · Đáp án phụ thuộc thứ tự thao tác trong một quy trình cụ thể của SGK (\"đầu tiên … bôi dầu cho pit-tông\"), không suy được bằng kiến thức; phương án C \"đổ nước đá, nước ấm, nước nóng vào nhau\" vô nghĩa. Cần thầy quyết giữ hay bỏ."
+ },
+ {
+  "id": 673148,
+  "ghiChu": "VIẾT LẠI · B8, B11, B12 · Ý b sai chỉ vì thiếu ×10^5 trong đơn vị (mẹo đơn vị); bảng tính lại pV: 3,0; 3,0; 3,0; 2,85 (×10^5 Pa·cm³), TB 2,96·10^5. Đổi ý b thành \"3,00·10^5\" (sai dứt khoát), lời giải viết lại từng ý.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một nhóm học sinh tiến hành thí nghiệm khảo sát mối liên hệ giữa thể tích và áp suất của một lượng khí xác định khi nhiệt độ giữ không đổi với bộ dụng cụ thí nghiệm gồm:<br>- Xi lanh trong suốt có độ chia nhỏ nhất  $0,5 cm^3(1)$ .<br>- Pit-tông có ống nối khí trong xi lanh với áp kế (2).<br>- Áp kế có độ chia nhỏ nhất  $0,05\\cdot 10^5 Pa$  (3).<br>- Giá đỡ thí nghiệm (4).<br>- Thước đo (5).<br>Kết quả thu được ở bảng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047050095-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\t<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/ve-1791047050520-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Để thay đổi thể tích của khối khí mà giữ nguyên nhiệt độ, nhóm học sinh cần di chuyển pittông chậm rồi ghi lại giá trị áp suất ở mỗi thể tích tương ứng.",
+     "answer": true
+    },
+    {
+     "text": "Từ kết quả thí nghiệm tính được giá trị trung bình của tích $pV$ bằng $3{,}00\\cdot10^{5}$ Pa·cm<sup>3</sup> (làm tròn kết quả đến hai chữ số thập phân).",
+     "answer": false
+    },
+    {
+     "text": "Tử kết quả thí nghiệm nhóm học sinh có nhận xét: Trong quá trình đẳng nhiệt của một lượng khí, áp suất tỉ lệ nghịch với thể tích.",
+     "answer": true
+    },
+    {
+     "text": "Từ kết quả thí nghiệm nhóm học sinh vẽ được đồ thị của áp suất theo thể tích trong hệ tọa độ  $p−V$  là một đường thẳng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Để giữ nhiệt độ không đổi, di chuyển pit-tông chậm rồi ghi áp suất ở mỗi thể tích tương ứng, tránh làm khí nóng lên hoặc lạnh đi.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Các tích $pV$ (đơn vị $10^{5}$ Pa·cm<sup>3</sup>): $3{,}0$; $3{,}0$; $3{,}0$; $2{,}85$, trung bình $\\approx2{,}96\\cdot10^{5}$ Pa·cm<sup>3</sup>, không phải $3{,}00\\cdot10^{5}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tích $pV$ gần như không đổi: trong quá trình đẳng nhiệt của một lượng khí, áp suất tỉ lệ nghịch với thể tích.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $pV=$ hằng số, đồ thị $p$–$V$ là đường hypebol, không phải đường thẳng.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "Giá trị trung bình là 2,96·10^5 Pa·cm³, không phải 3,00·10^5.",
+    "3": "Đồ thị p–V đẳng nhiệt là đường hypebol."
+   }
+  }
+ },
+ {
+  "id": 673163,
+  "ghiChu": "VIẾT LẠI · B6, B7 · Đáp án 1,27 lần đúng (473/373) nhưng là phương án chi tiết nhất; nhiễu \"gấp bốn lần\" không ứng với lỗi nào. Thay bằng \"giảm đi 1,27 lần\" (đảo tỉ số) và \"tăng lên 2 lần\" (dùng °C), cùng cấu trúc.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "không đổi.",
+    "tăng lên 2 lần.",
+    "tăng lên 1,27 lần.",
+    "giảm đi 1,27 lần."
+   ],
+   "question": "Một bình kín chứa khí lí tưởng ở nhiệt độ  $100^{^{\\circ}}C$ . Nếu nhiệt độ tăng lên đến  $200^{^{\\circ}}C$  thì áp suất khí trong bình sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bình kín nên thể tích không đổi: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T$ tính bằng kelvin.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{200+273}{100+273}=\\dfrac{473}{373}\\approx1{,}27$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tăng lên 2 lần là lấy tỉ số nhiệt độ theo °C ($200/100$); giảm đi 1,27 lần là đảo tỉ số; không đổi ngược với $p\\sim T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Nhiệt độ tăng nên áp suất phải tăng.",
+    "B": "Lấy tỉ số nhiệt độ theo °C, không đổi sang kelvin.",
+    "D": "Đảo tỉ số $T_1/T_2$."
+   }
+  }
+ },
+ {
+  "id": 673303,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Gần như y hệt 650351 (chọn công thức định luật Boyle, cùng loại nhiễu p/V, V/p); giữ câu 650351."
+ },
+ {
+  "id": 673604,
+  "ghiChu": "VIẾT LẠI · B3, B7 · Đề thừa dữ kiện (độ tinh khiết 100%), nhiễu 571, 412, 352 là số bịa; tính lại N=426 đúng. Đổi nhiễu thành lỗi thật: quên trừ 1 bar (453), nhầm đường kính với bán kính (1705), quên chia thể tích mỗi quả (639).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "1705",
+    "453",
+    "426",
+    "639"
+   ],
+   "question": "Một bình khí helium hình trụ cao $108$ cm, đường kính $21{,}7$ cm, áp suất khí nạp $17$ bar. Dùng khí trong bình để bơm các quả bóng bay, mỗi quả có thể tích $1{,}5$ dm<sup>3</sup> và áp suất khí trong bóng là $1$ bar. Coi helium là khí lí tưởng và nhiệt độ không đổi; khi áp suất trong bình giảm đến $1$ bar thì không bơm được nữa. Số quả bóng bay tối đa bơm được từ bình là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên dùng định luật Boyle cho toàn bộ khí helium: $p_1V_b=p_2(V_b+NV_{\\text{bóng}})$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích bình: $V_b=\\pi\\dfrac{d^{2}}{4}h=\\pi\\cdot\\dfrac{2{,}17^{2}}{4}\\cdot10{,}8\\approx39{,}94$ dm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{(p_1-p_2)V_b}{p_2V_{\\text{bóng}}}=\\dfrac{(17-1)\\cdot39{,}94}{1\\cdot1{,}5}\\approx426$ quả.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 453 là quên trừ áp suất còn lại trong bình ($17\\cdot39{,}94/1{,}5$); 1705 là lấy $d$ làm bán kính nên thể tích bình lớn gấp 4; 639 là quên chia cho thể tích mỗi quả bóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Dùng đường kính 21,7 cm làm bán kính, thể tích bình gấp 4 lần.",
+    "B": "Quên trừ áp suất 1 bar còn lại trong bình.",
+    "D": "Chưa chia cho thể tích mỗi quả bóng."
+   }
+  }
+ },
+ {
+  "id": 674022,
+  "ghiChu": "HỎI THẦY · B8 · Ý d nói \"giá trị trung bình của tích pV là 148,7\" nhưng đề không có bảng số liệu (130/1,14; 125/1,18…) nên không thể kiểm; hình chỉ là bộ dụng cụ. Cần thầy bổ sung bảng vào đề hoặc đổi ý d (tính được: 147,8)."
+ },
+ {
+  "id": 1478239,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Đáp số 157 đúng nhưng nhiễu 54 không ứng lỗi tính nào; phương án thiếu đơn vị. Thay bằng 49 °C (coi đẳng tích), giữ 128 (bỏ qua đổi áp suất) và 430 (quên trừ 273), xếp tăng dần.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
+   "options": [
+    "49 °C",
+    "128 °C",
+    "157 °C",
+    "430 °C"
+   ],
+   "question": "Một ống thủy tinh có một đầu kín, khi ấn miệng ống thẳng đứng vào chậu thủy ngân, chiều cao ống còn lại là 20 cm và một lượng khí bị nhốt ở trong ống. Ở 28°C mực thủy ngân trong ống cao hơn trong chậu 5 cm. Khi nhiệt độ khí trong ống bằng t (°C) thì mực Hg trong ống bằng trong chậu. Biết áp suất khí quyển bằng 760 mmHg, mực thủy ngân trong chậu dâng lên không đáng kể. Nhiệt độ t gần nhất với giá trị nào sau đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046645526-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí nhốt trong ống biến đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ (khối lượng khí không đổi).</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1: Hg trong ống cao hơn chậu $5$ cm nên $p_1=760-50=710$ mmHg, cột khí dài $20-5=15$ cm, $T_1=28+273=301$ K.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2: mực Hg trong và ngoài ống bằng nhau nên $p_2=760$ mmHg, cột khí dài $20$ cm.</p><p class=\"text-base leading-relaxed my-2\">$T_2=\\dfrac{p_2\\ell_2T_1}{p_1\\ell_1}=\\dfrac{760\\cdot20\\cdot301}{710\\cdot15}\\approx429{,}6$ K, suy ra $t=429{,}6-273\\approx156{,}6\\ ^\\circ\\text{C}$, gần nhất với $157\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $430$ là $T_2$ tính bằng kenvin, chưa trừ $273$. $128$ ra khi quên đổi áp suất ($p_1=p_2$): $T_2=\\dfrac{301\\cdot20}{15}\\approx401$ K. $49$ ra khi quên đổi thể tích (coi đẳng tích): $T_2=\\dfrac{301\\cdot760}{710}\\approx322$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Coi quá trình đẳng tích, bỏ qua thay đổi chiều dài cột khí: 301·760/710 ≈ 322 K ≈ 49 °C.",
+    "B": "Bỏ qua thay đổi áp suất: 301·20/15 ≈ 401 K ≈ 128 °C.",
+    "D": "Quên trừ 273: 429,6 K bị đọc thành 430 °C."
+   }
+  }
+ },
+ {
+  "id": 1480060,
+  "ghiChu": "HỎI THẦY · B1, B3 · Đáp số 250 kPa đúng (10×0,5=5 lít ở 100 kPa nén vào 2 lít), nhưng đề mở bằng đoạn địa lí núi Thần Đinh và hình là ảnh phong cảnh không liên quan; cần thầy quyết bỏ ảnh + đoạn địa lí (không đổi đáp số)."
+ },
+ {
+  "id": 1480451,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle (đồng thời phương án \"p/v\" gõ sai chữ). Giữ câu 1493740."
+ },
+ {
+  "id": 1481959,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493355,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1493941,
+  "ghiChu": "VIẾT LẠI · B1, B8 · Ý a nêu chi tiết y sinh (tắc mạch, liệt thần kinh) ngoài yêu cầu cần đạt; thay bằng ý Boyle cho bọt khí. Ý b (294 kPa quên p0) và d (2,9 thay 3,9) tự tính đúng là sai.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một trong những bệnh nghề nghiệp của thợ lặn có tỉ lệ gây tử vong và mất sức lao động cao là bệnh giảm áp. Nếu một thợ lặn từ độ sâu 30 m nổi lên mặt nước quá nhanh, nitrogen không vận chuyển kịp đến phổi giải phóng ra ngoài sẽ tích lại trong cơ thể hình thành các bọt khí gây nguy hiểm. Giả sử sự chênh lệch nhiệt độ là không đáng kể. Cho biết khối lượng riêng của nước là  $1000 kg/m^3$ , áp suất khí quyển là  $1,013\\cdot 10^5 Pa$ . Lấy  $g=9,8 m/s^2$ .",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi thợ lặn nổi lên mặt nước, áp suất xung quanh bọt khí nitrogen giảm nên thể tích bọt khí tăng (coi nhiệt độ không đổi).",
+     "answer": true
+    },
+    {
+     "text": "Áp suất người thợ lặn phải chịu khi ở độ sâu 30 m là 294 kPa.",
+     "answer": false
+    },
+    {
+     "text": "Khi nổi lên mặt nước, áp suất tại mặt nước bằng áp suất khí quyển $1{,}013\\cdot10^5$ Pa.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích của bọt khí nitrogen (coi là khí lí tưởng) khi lên đến mặt nước lớn gấp 2,9 lần thể tích của bọt khí này ở độ sâu 30 m.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$; áp suất giảm thì thể tích bọt khí tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p=p_0+\\rho gh=1{,}013\\cdot10^5+1000\\cdot9{,}8\\cdot30\\approx3{,}95\\cdot10^5$ Pa $\\approx395$ kPa, chứ không phải $294$ kPa (số này chưa cộng $p_0$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở mặt nước, áp suất khí bằng áp suất khí quyển $1{,}013\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{V_0}{V}=\\dfrac{p}{p_0}=\\dfrac{3{,}953\\cdot10^5}{1{,}013\\cdot10^5}\\approx3{,}9$ lần, chứ không phải $2{,}9$ lần.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "1": "294 kPa chỉ là áp suất cột nước, chưa cộng áp suất khí quyển.",
+    "3": "Tỉ số 2,9 ra khi quên cộng $p_0$ vào áp suất ở độ sâu 30 m."
+   }
+  }
+ },
+ {
+  "id": 1493973,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B12 · Đề chưa nói rõ ℓ đo từ đâu (hình cho thấy từ mặt thoáng chậu); lời giải thiếu dòng đáp số. Đáp số 764 mm tự giải lại đúng. · MÁY BÁO: KaTeX: {p^'}_0=740mmHg — KaTeX parse error: Expected group after '^' at position 3: {p^̲'}_0=740mmHg",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": "764",
+   "question": "Một phong vũ biểu chỉ sai vì có một ít không khí lọt vào ống. Ở áp suất khí quyển  $p_0=755mmHg$  phong vũ biểu này chỉ  $p_1=748mmHg$ . Khi áp suất khí quyển là  ${p^'}_0=740mmHg$ , phong vũ biểu chỉ  $p_2=736mmHg$ . Coi diện tích mặt thủy ngân trong chậu là lớn, tiết diện ống nhỏ, nhiệt độ không đổi. Chiều dài $\\ell$ của ống phong vũ biểu (tính từ mặt thoáng thủy ngân trong chậu đến đầu kín) bằng bao nhiêu mm?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224428021-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.9px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $p_a$ là áp suất không khí lọt vào ống; số chỉ $h$ là chiều cao cột thủy ngân trong ống so với mặt thoáng chậu nên cột khí dài $\\ell-h$. Nhiệt độ không đổi nên áp dụng định luật Boyle cho khí lọt vào.</p><p class=\"text-base leading-relaxed my-2\">Lần 1: $p_a=755-748=7$ mmHg, cột khí dài $\\ell-748$. Lần 2: $p_a'=740-736=4$ mmHg, cột khí dài $\\ell-736$.</p><p class=\"text-base leading-relaxed my-2\">Boyle: $7(\\ell-748)=4(\\ell-736)$ nên $3\\ell=7\\cdot748-4\\cdot736=2292$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $\\ell=764$ mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1495547,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1496135,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1498007,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi y hệt công thức định luật Boyle. Giữ câu 1493740."
+ },
+ {
+  "id": 1552175,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Cùng bối cảnh bơm xe đạp, cùng bốn ý, chỉ đổi thứ tự. Giữ câu 1550650."
+ },
+ {
+  "id": 1556278,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn đề ống thủy tinh – thủy ngân, câu này lại mất hình (chỉ còn chữ \"[có hình]\"). Giữ câu 1478239."
+ },
+ {
+  "id": 1558418,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Đáp số 26,67 cm đúng (p0=76 cmHg); nhiễu 22,12 và 25,73 không ứng lỗi nào, lời giải còn bịa áp suất 68,7/59,1. Thay bằng 15,00 (đảo tỉ số), 31,00 (50−19), 33,33 (dùng p=95).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
+   "options": [
+    "15,00 cm",
+    "26,67 cm",
+    "31,00 cm",
+    "33,33 cm"
+   ],
+   "question": "Một ống thủy tinh tiết diện đều một đầu kín, một đầu hở có chiều dài L = 50 cm, có một cột thủy ngân dài H = 19 cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống thủy tinh nằm ngang thì chiều dài cột không khí là 20 cm. Khi đặt ống thủy tinh thẳng đứng với đầu hở ở trên thì chiều dài cột không khí là 16 cm. Nếu ống thủy tinh được đặt thẳng đứng với đầu hở ở dưới thì chiều dài của cột không khí bên trong ống là?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ống tiết diện đều nên dùng định luật Boyle $p_1\\ell_1=p_2\\ell_2$; áp suất tính theo cmHg: thủy ngân nằm trên cột khí thì cộng $H$, nằm dưới thì trừ $H$.</p><p class=\"text-base leading-relaxed my-2\">Nằm ngang: $p_1=p_0$, $\\ell_1=20$ cm. Thẳng đứng, miệng trên: $p_2=p_0+19$, $\\ell_2=16$ cm.</p><p class=\"text-base leading-relaxed my-2\">$20p_0=16(p_0+19)$ nên $p_0=76$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Miệng dưới: $p_3=p_0-19=57$ cmHg; $\\ell_3=\\dfrac{p_0\\ell_1}{p_3}=\\dfrac{76\\cdot20}{57}\\approx26{,}67$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $26{,}67+19=45{,}67$ cm nhỏ hơn $50$ cm nên thủy ngân không bị tràn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $15{,}00$ cm ra khi đảo tỉ số áp suất ($20\\cdot57/76$). $31{,}00$ cm là $50-19$, không tính theo Boyle. $33{,}33$ cm ra khi lấy áp suất lúc nằm ngang là $p_0+19=95$ cmHg ($95\\cdot20/57$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Đảo tỉ số áp suất: 20·57/76 = 15,00 cm.",
+    "C": "Lấy chiều dài ống trừ cột thủy ngân (50 − 19), không áp dụng Boyle.",
+    "D": "Dùng áp suất lúc nằm ngang là 95 cmHg thay vì $p_0$: 95·20/57 ≈ 33,33 cm."
+   }
+  }
+ },
+ {
+  "id": 1559663,
+  "ghiChu": "VIẾT LẠI · B3, B8, B12 · Ý b (\"áp suất tối ưu mà lốp chịu được\") lẫn hai khái niệm, ý d \"dễ gặp nguy hiểm\" mơ hồ; viết lại thành mệnh đề đo được (303,9 kPa vượt 300). Ý c tự tính 103,25 lít nên 10,325 sai; đoạn dẫn dài nhưng cần cho ý a, b.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "PSI là chỉ số áp suất của không khí bị nén trong lốp xe, được đo bằng đơn vị psi (pound trên inch vuông; 1 psi ≈ 6,89 kPa).<br>+ Con số PSI ghi ở thành cửa xe là chỉ số TỐI ƯU (optimum): nghĩa là nếu lốp xe được bơm tới con số đó thì xe chạy tốt nhất, có hiệu quả nhất. Cũng có thể hiểu đó là con số tối thiểu, và áp suất hơi trong lốp xe không nên thấp hơn số đó.<br>+ Con số PSI ghi trên lốp xe là chỉ số TỐI ĐA (maximum): nghĩa là không bao giờ bơm xe lên quá con số này. Lốp xe, theo ước tính của nhà sản xuất, chỉ chịu đựng tới mức này là cùng, bơm căng quá, vượt con số này là không an toàn, có thể dẫn tới nổ lốp.<br>Trên một bánh xe có ghi 300 kPa (44 PSI). Người ta bơm đẳng nhiệt khí ở nhiệt độ 27°C áp suất 1 atm vào lốp xe đến thể tích V = 35 dm$^3$ và áp suất 295 kPa. Biết trước khi bơm lốp xe chưa có khí. Coi 1 atm = 10$^5$ Pa.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chỉ số PSI ghi trên lốp xe cho biết áp suất tối đa của không khí bị nén trong lốp xe.",
+     "answer": true
+    },
+    {
+     "text": "Con số 300 kPa ghi trên lốp xe là áp suất tối ưu khi bơm lốp.",
+     "answer": false
+    },
+    {
+     "text": "Thể tích khí được bơm vào lốp, quy về áp suất 1 atm, là 10,325 lít.",
+     "answer": false
+    },
+    {
+     "text": "Nếu thể tích lốp không đổi, khi nhiệt độ khí trong lốp tăng từ 27°C lên 36°C thì áp suất khí vượt quá 300 kPa.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo đoạn mô tả, số PSI ghi trên lốp là chỉ số tối đa, không được bơm vượt quá.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. 300 kPa (44 PSI) ghi trên lốp là áp suất tối đa; chỉ số tối ưu là số ghi ở thành cửa xe.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Bơm đẳng nhiệt: $p_0V_0=pV$ $\\Rightarrow V_0=\\dfrac{295\\cdot10^{3}\\cdot35}{10^{5}}=103{,}25$ lít, chứ không phải $10{,}325$ lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thể tích không đổi nên $\\dfrac{p}{T}$ không đổi: $p'=295\\cdot\\dfrac{309}{300}\\approx303{,}9$ kPa, lớn hơn $300$ kPa.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
