@@ -27,7 +27,7 @@ def _kiem_so():
     for r in ROWS + [ROW3]:
         assert r in hang, r
         assert abs(r[1] * 1000 / (r[0] / 100) - r[2]) < 1e-6         # E = U/d
-    assert "nhanh hơn" in k["so_lieu_mau"]["ghi_chu"] and "1 500 000 V/m" in k["so_lieu_mau"]["ghi_chu"]
+    assert "nhanh hơn" in k["so_lieu_mau"]["ghi_chu"] and "500 000 V/m" in k["so_lieu_mau"]["ghi_chu"]   # ghi_chu doi 28/11: chot d = 3 cm
     assert abs(CHOT[1] * 1000 / (CHOT[0] / 100) - CHOT[2]) < 1e-6
 _kiem_so()
 
