@@ -1,0 +1,781 @@
+[
+ {
+  "id": 670003,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "7,1",
+   "question": "Một khung dây dẫn phẳng hình chữ nhật có kích thước 20 cm × 30 cm gồm 200 vòng dây được quấn từ một sợi dây đồng có tiết diện $S_0$ = 1 mm<sup>2</sup> và có điện trở suất ρ =1,7.10<sup>−8</sup> Ωm. Cho khung quay đều với tốc độ 200 vòng/phút quanh một trục vuông góc với các đường sức từ của một từ trường đều có cảm ứng từ B = 0,4 T. Nối hai đầu khung dây với điện trở R = 6,6 Ω thành mạch kín thì dòng điện chạy qua điện trở có giá trị hiệu dụng là bao nhiêu Ampe (kết quả làm tròn đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046661627-hinh-20.png\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều sinh suất điện động xoay chiều cực đại $E_0=NBS\\omega$; dòng hiệu dụng tính theo định luật Ôm cho toàn mạch, có cả điện trở $r$ của dây quấn khung.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot\\dfrac{200}{60}=\\dfrac{20\\pi}{3}$ rad/s; $S=0{,}2\\cdot0{,}3=0{,}06$ m<sup>2</sup>: $E_0=200\\cdot0{,}4\\cdot0{,}06\\cdot\\dfrac{20\\pi}{3}=32\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">Chiều dài dây $\\ell=200\\cdot2\\cdot(0{,}2+0{,}3)=200$ m: $r=\\rho\\dfrac{\\ell}{S_0}=1{,}7\\cdot10^{-8}\\cdot\\dfrac{200}{10^{-6}}=3{,}4\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{E_0}{\\sqrt2(R+r)}=\\dfrac{32\\pi}{\\sqrt2\\cdot(6{,}6+3{,}4)}\\approx7{,}1$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,1 A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 670465,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "$E_2=2E_1$ .",
+    "$E_1=4E_2$ .",
+    "$E_2=4E_1$ .",
+    "$E_1=2E_2$ ."
+   ],
+   "question": "Hai khung dây dẫn hình tròn, có cùng số vòng dây. Đường kính khung dây 1 gấp đôi đường kính khung dây 2. Khi hai khung dây quay trong một từ trường đều với cùng tốc độ quay, trong mỗi khung dây xuất hiện suất điện động cảm ứng có giá trị hiệu dụng lần lượt là  $E_1$  và  $E_2$ . Nhận định nào sau đây là đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cực đại của khung quay $E_0=NBS\\omega$, giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt2}$, nên với cùng $N,B,\\omega$ thì $E\\sim S$.</p><p class=\"text-base leading-relaxed my-2\">Khung tròn $S=\\dfrac{\\pi d^2}{4}$; $d_1=2d_2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{S_1}{S_2}=\\left(\\dfrac{d_1}{d_2}\\right)^2=4$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $E_1=4E_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($E_1=2E_2$) coi $E$ tỉ lệ với đường kính thay vì diện tích ($\\sim d^2$). A và C có $E_2$ lớn hơn $E_1$, ngược với việc khung 1 to hơn khung 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 670723,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Mô hình nguyên lý cấu tạo của máy phát điện xoay chiều gồm khung dây hình chữ nhật  $ABCD$  có thể quay trong từ trường đều có phương ngang và đi ra từ giữa hai diện điện xoay chiều do máy tạo ra như hình vẽ. Khung dây quay đều theo chiều mũi tên quanh trục đối xứng nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046692156-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong thời gian điểm  $B$  quay từ vị trí số  $(2)$  đến vị trí số  $(3)$ , dòng điện qua cạnh  $AB$  có chiều từ  $A$  đến  $B$ .",
+     "answer": true
+    },
+    {
+     "text": "Tần số của suất điện động xoay chiều bằng  $50Hz$ .",
+     "answer": false
+    },
+    {
+     "text": "Rotor là phần cảm, stato là phần ứng.",
+     "answer": false
+    },
+    {
+     "text": "Chọn pháp tuyến của khung như trên hình vẽ, mốc thời gian  $t=0$  được chọn vào thời điểm  $B$  của khung dây ở vị trí số 4.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị, suất điện động xoay chiều có chu kì:  $T=20ms=0,02s$</p><p class=\"text-base leading-relaxed my-2\">Suy ra tần số:  $f=\\frac{1}{T}=\\frac{1}{0,02}=50Hz$</p><p class=\"text-base leading-relaxed my-2\">a) Đúng</p><p class=\"text-base leading-relaxed my-2\">Theo chiều quay của khung dây và quy tắc bàn tay phải, trong khoảng thời gian điểm  $B$  quay từ vị trí  $(2)$  đến vị trí  $(3)$ , dòng điện qua cạnh  $AB$  có chiều từ  $A$  đến  $B$ .</p><p class=\"text-base leading-relaxed my-2\">b) Đúng</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị:  $T=20ms=0,02s$</p><p class=\"text-base leading-relaxed my-2\">$f=\\frac{1}{0,02}=50Hz$</p><p class=\"text-base leading-relaxed my-2\">c) Sai</p><p class=\"text-base leading-relaxed my-2\">Trong mô hình này, khung dây quay là rotor. Khung dây là phần ứng. Hai nam châm đứng yên là stato, đóng vai trò phần cảm.</p><p class=\"text-base leading-relaxed my-2\">Vì vậy phát biểu “Rotor là phần cảm, stato là phần ứng” là sai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai</p><p class=\"text-base leading-relaxed my-2\">Dựa vào đồ thị, tại  $t=0$ , suất điện động bằng  $0$  và sau đó tăng theo chiều dương. Đối chiếu với chiều quay và chiều pháp tuyến đã chọn trên hình, mốc  $t=0$  không tương ứng với thời điểm điểm  $B$  ở vị trí số 4 như phát biểu.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672700,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "tạo ra từ trường quay.",
+    "đứng yên và chứa các cuộn dây để tạo suất điện động cảm ứng.",
+    "làm quay cuộn dây trong từ trường.",
+    "tạo dòng điện một chiều."
+   ],
+   "question": "Trong máy phát điện xoay chiều một pha, vai trò của stato là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Stato là phần cố định, chứa các cuộn dây. Khi từ trường rôto biến thiên qua cuộn dây của stato, suất điện động cảm ứng sẽ xuất hiện trong các cuộn dây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672744,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "7",
+   "question": "Một khung dây hình chữ nhật có N = 400 vòng với chiều dài các cạnh lần lượt là ab = 20 cm và bc = 10 cm quay đều với tốc độ  $\\frac{3000}{\\pi }$  vòng/phút trong từ trường đều B = 0,25 T. Biết dây dẫn của khung được làm bằng vật liệu có điện trở suất 1,5.10<sup>−8</sup> Ωm, và có tiết diện là 0,4 mm<sup>2</sup>. Cuộn dây được kết nối với hệ thống bộ góp với chổi quét để tiếp xúc và nối với điện trở R = 11 Ω như hình vẽ. Bỏ qua điện trở của dây nối, cường độ dòng điện hiệu dụng trong mạch bằng bao nhiêu A? (Kết quả làm tròn đến chữ số hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046921132-hinh-20.png\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng hiệu dụng $I=\\dfrac{E}{R+r}$, với $E=\\dfrac{NBS\\omega}{\\sqrt 2}$ và r là điện trở dây của khung, $r=\\rho\\dfrac{L}{S_d}$.</p><p class=\"text-base leading-relaxed my-2\">Chiều dài dây: $L=N\\cdot 2(ab+bc)=400\\cdot 0{,}6=240\\,\\text{m}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r=1{,}5\\cdot 10^{-8}\\cdot\\dfrac{240}{0{,}4\\cdot 10^{-6}}=9\\,\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{3000}{\\pi}\\cdot\\dfrac{2\\pi}{60}=100\\,\\text{rad/s}$; $S=0{,}2\\cdot 0{,}1=0{,}02\\,\\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=\\dfrac{400\\cdot 0{,}25\\cdot 0{,}02\\cdot 100}{\\sqrt 2}=100\\sqrt 2\\approx 141{,}4\\,\\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{141{,}4}{11+9}\\approx 7{,}07\\,\\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7 A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672894,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "cảm ứng điện từ.",
+    "tự cảm.",
+    "siêu dẫn.",
+    "nhiệt điện trở."
+   ],
+   "question": "Nối hai đầu khung dây với điện trở  $R$  thành một mạch kín, trong mạch sẽ xuất hiện dòng điện xoay chiều. Dòng điện xuất hiện trong mạch dựa trên hiện tượng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: dòng điện xoay chiều trong khung dây quay đều trong từ trường sinh ra do từ thông qua khung biến thiên theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Thay số: đây chính là hiện tượng cảm ứng điện từ (định luật Faraday).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: dòng điện xuất hiện dựa trên hiện tượng cảm ứng điện từ. Đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672988,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Hình a là sơ đồ cấu tạo của máy phát điện xoay chiều một pha đơn giản. Máy gồm một khung dây dẫn phẳng quay đều trong từ trường đều quanh trục đối xứng nằm trong mặt phẳng của khung (trục quay vuông góc với các đường sức từ). Hình b là đồ thị biểu diễn sự phụ thuộc của suất điện động cảm ứng ec xuất hiện trong khung dây vào thời gian t .<br>Hình a<br>Hình b<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046997023-hinh-14.jpg\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046997195-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Suất điện động cảm ứng xuất hiện trong khung dây có giá trị hiệu dụng bằng 160 $\\sqrt2$ V.",
+     "answer": false
+    },
+    {
+     "text": "Máy phát điện hoạt động dựa trên hiện tượng cảm ứng điện từ.",
+     "answer": true
+    },
+    {
+     "text": "Từ thông cực đại qua khung dây là  $\\frac{8}{5\\pi }$ (Wb).",
+     "answer": true
+    },
+    {
+     "text": "Khi chưa nối máy với mạch ngoài thì trong khung dây có dòng điện xoay chiều.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">$\\frac{E_0}{\\sqrt2}=\\frac{160}{\\sqrt2}=80\\sqrt2V$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Máy phát điện hoạt động dựa trên hiện tượng cảm ứng điện từ.</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">$T=20ms\\Rightarrow \\omega =\\frac{2\\pi }{T}=\\frac{2\\pi }{20.10^{−3}}=100\\pi \\left(rad/s\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\varphi_e=\\varphi_\\Phi−\\frac{\\pi }{2}=−\\frac{\\pi }{2}\\Rightarrow \\varphi_\\Phi=0;\\Phi_0=\\frac{E_0}{\\omega }=\\frac{160}{100\\pi }=\\frac{8}{5\\pi }\\left(Wb\\right)$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Khi chưa nối máy với mạch ngoài, mạch hở nên trong khung dây không dòng điện xoay chiều.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673394,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Cấu tạo một đi-na-mô xe đạp được mô tả như hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047111811-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Dòng điện được dẫn ra mạch ngoài là dòng điện một chiều.",
+     "answer": false
+    },
+    {
+     "text": "Đi-na-mô là máy phát điện hoạt động theo cách thứ hai, stato là cuộn dây đứng yên.",
+     "answer": true
+    },
+    {
+     "text": "Chiều quay của rôto như trên hình chứng tỏ vành xe đạp đang quay ngược chiều kim đồng hồ.",
+     "answer": false
+    },
+    {
+     "text": "Do nam châm đặt song song với trục cuộn dây nên từ thông qua các vòng dây không biến thiên.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đi-na-mô xe đạp là một thiết bị giúp chúng ta trong khi đạp xe thì vẫn tạo ra một cái bóng đèn, tạo ra ánh sáng chiếu đằng trước, không cần những cục pin hay acquy gì cả. Đơn giản là chuyển từ chuyển động quay của bánh xe biến thành dòng điện và dòng điện làm cho đèn sáng lên</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Dòng điện được dẫn ra mạch ngoài là dòng điện xoay chiều (do cấu tạo đi-na-mô → khi bánh xe quay → làm phần tiếp xúc bánh xe sẽ quay theo → dẫn tới nam châm quay → sinh ra từ thông biến thiên qua cuộn dây → sinh ra dòng điện xoay chiều)</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Loại 1: Nam châm đứng yên cuộn dây quay</p><p class=\"text-base leading-relaxed my-2\">Loại 2: Nam châm quay còn cuộn dây đứng yên</p><p class=\"text-base leading-relaxed my-2\">Bộ phận đứng yên là stato, bộ phận quay là roto</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Bộ phận roto tiếp xúc với bánh xe đang quay, còn bánh xe quay tiến về phía trước → quay cùng chiều kim đồng hồ</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Từ thông qua các vòng dây vẫn biến thiên, vì biến thiên mới sinh ra dòng điện xoay chiều</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673594,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "$E=\\frac{\\omega B}{S}$",
+    "$E=\\frac{\\omega BS}{\\sqrt2}$",
+    "$E=\\frac{\\omega B}{\\sqrt2S}$",
+    "$E=\\omega BS$"
+   ],
+   "question": "Một vòng dây có diện tích S, quay đều với tốc độ góc ω quanh một trục vuông góc với các đường sức từ của một từ trường đều có cảm ứng từ B . Suất điện động hiệu dụng xuất hiện trong vòng dây là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động hiệu dụng xuất hiện trong vòng dây là:  $E=\\frac{E_0}{\\sqrt2}=\\frac{BS\\omega }{\\sqrt2}$</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673816,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "quay đều quanh một trục và song song với đường sức từ trong một từ trường đều.",
+    "quay đều quanh một trục vuông góc với đường sức từ trong một từ trường đều.",
+    "chuyển động tịnh tiến trong một từ trường đều.",
+    "chuyển động thẳng nhanh dần đều trong một từ trường đủ rộng."
+   ],
+   "question": "Có thể tạo ra dòng điện xoay chiều biến thiên điều hòa theo thời gian trong một khung dây dẫn bằng cách cho khung dây",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Có thể tạo ra dòng điện xoay chiều biến thiên điều hòa theo thời gian trong một khung dây dẫn bằng cách cho khung dây quay đều quanh một trục vuông góc với đường sức từ trong một từ trường đều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 677873,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một máy phát điện đơn giản có cấu tạo như hình vẽ. Nó gồm khung dây dẫn hình chữ nhật có 50 vòng, diện tích mỗi vòng là  $200 cm^2$ , được đặt trong từ trường đều có độ lớn cảm ứng từ  $B=0,2 T$ . Tại thời điểm ban đầu  $(t=0)$ , mặt phẳng khung dây được đặt vuông góc với véc tơ cảm ứng từ  $\\vec{B}$ . Cho khung dây quay đều với tốc độ 600 vòng/phút quanh một trục nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Nối hai đầu khung dây nối với một mạch ngoài có điện trở  $R=8\\Omega$  thì xuất hiện dòng điện qua R . Coi điện trở của khung dây không đáng kể.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045983896-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tại một thời điểm xác định, suất điện động cảm ứng xuất hiện trong khung dây sớm pha  $\\frac{\\pi }{2}$  (rad) so với từ thông qua khung dây.",
+     "answer": false
+    },
+    {
+     "text": "Từ thông ban đầu (tại  $t=0$  ) qua khung dây có độ lớn bằng  $0,2 Wb$ .",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện chạy qua mạch ngoài là dòng điện xoay chiều có giá trị hiệu dụng là  $0,5\\pi ( A)$ .",
+     "answer": false
+    },
+    {
+     "text": "Nguyên tắc hoạt động của máy phát điện xoay chiều dựa vào hiện tượng cảm ứng điện từ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">e trễ pha  $\\pi /2$  so với từ thông</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">$\\phi_0=NBS=50.0,2.200\\cdot 10^{−4}=0,2 Wb$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">$\\omega =2\\pi f=2\\pi \\cdot \\frac{600}{60}=20\\pi (rad/s)$</p><p class=\"text-base leading-relaxed my-2\">$E_0=\\omega \\phi_0=20\\pi \\cdot 0,2=4\\pi (V)$</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}I_0=\\frac{E_0}{R}=\\frac{4\\pi }{8}=0,5\\pi (A)\\Rightarrow I=\\frac{I_0}{\\sqrt2}=\\frac{0,5\\pi }{\\sqrt2}A$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Nguyên tắc hoạt động của máy phát điện xoay chiều dựa vào hiện tượng cảm ứng điện từ</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 679302,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một khung dây dẫn hình chữ nhật gồm 50 vòng, mỗi vòng có kích thước 10 cm  20 cm, được đặt trong từ trường đều có độ lớn cảm ứng từ B = 0,2 T. Tại thời điểm ban đầu (t = 0), khung dây được đặt <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046884984-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />vuông góc với vector cảm ứng từ  $\\vec{B}$ . Bắt đầu cho khung dây quay đều với tốc độ 300 vòng/phút quanh một trục nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ (như hình vẽ). Khung dây nối với một mạch ngoài có điện trở R = 5 , điện trở của khung dây không đáng kể.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046884984-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm t bất kì, từ thông qua khung dây là  $\\left(t\\right)=0,2.\\cos\\left(10\\pi t\\right) \\left(Wb\\right)$ .",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động cảm ứng cực đại trong khung dây là 2 (V).",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện chạy qua mạch ngoài là dòng điện xoay chiều.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện chạy qua mạch ngoài có cường độ cực đại bằng 0,4 (mA).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $f=300\\frac{vòng}{phút}=5 vòng/s$    $\\omega =2\\pi .f=2\\pi .5=10\\pi rad/s$ .</p><p class=\"text-base leading-relaxed my-2\">Diện tích mỗi vòng dây là  $S=10.20=200 {cm}^2=0,02 m^2$ .</p><p class=\"text-base leading-relaxed my-2\">Tại thời điểm t bất kì, từ thông qua khung dây là</p><p class=\"text-base leading-relaxed my-2\">$\\left(t\\right)=NBS.\\cos\\left(\\omega t\\right)=50.0,2.0,02.\\cos\\left(10\\pi t\\right) \\left(Wb\\right)$ .</p><p class=\"text-base leading-relaxed my-2\">$\\left(t\\right)=0,2.\\cos\\left(10\\pi t\\right) \\left(Wb\\right)$ .</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng trong khung dây là</p><p class=\"text-base leading-relaxed my-2\">$e_c\\left(t\\right)=-\\frac{d}{dt}=NBS\\omega .\\sin\\left(\\omega t\\right)=0,2.10\\pi .\\sin\\left(10\\pi t\\right)=2\\pi .\\sin\\left(10\\pi t\\right) \\left(V\\right)$ .</p><p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng cực đại trong khung dây là  $E_0=2\\pi \\left(V\\right)$ .</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Dòng điện trong khung dây là dòng điện xoay chiều vì khung dây quay đều trong từ trường, làm từ thông qua khung dây biến thiên điều hòa theo thời gian, dẫn đến suất điện động cảm ứng và cường độ dòng điện cũng biến thiên điều hòa theo thời gian. Chiều dòng điện luân phiên đổi chiều và tuân theo định luật Lenz.</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Dòng điện chạy qua mạch ngoài có cường độ cực đại bằng  $I_0=\\frac{E_0}{R}=\\frac{2\\pi }{5}=0,4\\pi \\left(A\\right)$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1334652,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "π/2",
+    "π",
+    "π/2",
+    "0"
+   ],
+   "question": "Cho một nam châm có thể quay đều với tốc độ góc ω quanh trục thẳng đứng như hình bên, đặt một vòng dây kín cố định gần nam châm, chọn gốc thời gian là lúc giá của véc tơ pháp tuyến  $\\vec{n}$  của mặt phẳng vòng dây trùng với trục Bắc nam của nam châm và có chiều như hình vẽ. Pha ban đầu của suất điện động cảm ứng xuất hiện trong khung dây là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224497212-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:216.5px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo quy tắc vào nam ra bắc (vào S ra N) thì ban đầu B hướng từ phải sang trái ⇒  $\\vec{B}↑↓\\vec{n}$</p><p class=\"text-base leading-relaxed my-2\">⇒ ban đầu pha của từ thông là π ⇒ pha của suất điện động cảm ứng là  $\\frac{\\pi }{2}$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475702,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "Khi cho dòng điện không đổi vào hai điểm nối tín hiệu thì loa chỉ phát ra âm với một tần số không đổi.",
+    "Loa điện động hoạt động dựa trên hiện tượng cảm ứng điện từ.",
+    "Khi có dòng điện chạy qua cuộn dây thì nam châm vĩnh cửu sẽ dao động làm cho màng loa dao động với tần số âm.",
+    "Nếu nối hai điểm nối tín hiệu điện vào loa với điện áp có đồ thị như hình trên thì tần số âm do loa phát ra xấp xỉ bằng 13 333 Hz."
+   ],
+   "question": "Hình bên mô tả cấu tạo của loa điện động và đồ thị điện áp – thời gian của một nguồn.<br>Phát biểu nào sau đây đúng khi nói về nguyên lí hoạt động của loa điện động?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045413355-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045413567-hinh-3.webp\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị điện áp – thời gian, ta xác định được chu kì, tần số của điện áp:</p><p class=\"text-base leading-relaxed my-2\">$T=\\frac{30.{10}^{-5}}{4}=7,5.{10}^{-5} s$    $f=\\frac{1}{T}=\\frac{1}{7,5.{10}^{-5}}\\approx 13 333 Hz$ .</p><p class=\"text-base leading-relaxed my-2\">Vậy tần số âm do loa phát ra cũng là tần số của điện áp  $f\\approx 13 333 Hz$ .</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476085,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "250",
+   "question": "Một máy phát điện xoay chiều một pha tạo ra dòng điện xoay chiều có cường độ biến thiên theo thời gian như hình vẽ. Dòng điện này có tần số.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045570101-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị $i(t)$: dòng điện đi qua giá trị $0$ tại $2$; $4$; $6$; $8$ ($\\times10^{-3}$ s), tức hai lần đi qua $0$ liên tiếp cách nhau nửa chu kì.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\dfrac T2=2.10^{-3}$ s nên $T=4.10^{-3}$ s (đồ thị đi qua $0$ tại gốc, đến $4$ ms là hoàn thành một chu kì).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$f=\\dfrac1T=\\dfrac{1}{4.10^{-3}}=250$ Hz.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476160,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một khung dây dẫn kín phẳng có N vòng, diện tích mỗi vòng là S ($m_2$), có thể quay đều với tần số góc  (rad/s) quanh trục  như hình bên.Biết tại thời điểm t = 0 thì góc hợp bởi vector cảm ứng từ và vector pháp tuyến của khung dây dẫn là  $\\varphi_0$  (rad); điện trở của khung dây dẫn là r ().<br>Chọn chiều dương là chiều quay của khung dây.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045605354-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Từ thông xuyên qua diện tích S của mỗi vòng dây dẫn tại thời điểm t (s) có dạng là  $(t)=BS\\cos\\left(\\left(\\omega t+\\varphi_0\\right)\\right)$  (Wb).",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động cảm ứng xuất hiện trong khung dây dẫn kín tại thời điểm t (s) có dạng là  $e_c=NBS\\cos\\left(\\left(\\omega t+\\varphi_0-\\frac{\\pi }{2}\\right)\\right)$  (V).",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện cảm ứng xuất hiện trong khung dây dẫn kín là dòng điện xoay chiều có cường độ dòng điện biến thiên điều hòa theo thời gian với chu kì  $T=\\frac{2\\pi }{\\omega }$  (s).",
+     "answer": true
+    },
+    {
+     "text": "Nếu nối hai đầu của khung dây dẫn vào điện trở R () thì cường độ dòng điện chạy trong mạch tại thời điểm t (s) có dạng là  $i=\\frac{NBS\\omega }{R}\\cos\\left(\\left(\\omega t+\\varphi_0-\\frac{\\pi }{2}\\right)\\right)$  (A).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Tại thời điểm ban đầu t = 0, ta có:  $\\left(\\vec{n};\\vec{B}\\right)=\\varphi_0$  (rad).</p><p class=\"text-base leading-relaxed my-2\">Tại thời điểm t (s), ta có:  $\\left(\\vec{n};\\vec{B}\\right)=\\omega t+\\varphi_0$  (rad).</p><p class=\"text-base leading-relaxed my-2\">Từ thông xuyên qua diện tích S của mỗi vòng dây dẫn tại thời điểm t (s) có dạng là:</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">$\\left(t\\right)=BS\\cos\\left(\\left(\\vec{n};\\vec{B}\\right)\\right)=BS\\cos\\left(\\left(\\omega t+\\varphi_0\\right)\\right)$  (Wb).</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday, suất điện động cảm ứng xuất hiện trong khung dây dẫn kín tại thời điểm t (s) có dạng là:  $e_c=-N\\frac{d\\left(t\\right)}{dt}=NBS\\omega \\sin\\left(\\left(\\omega t+\\varphi_0\\right)\\right)=NBS\\omega \\cos\\left(\\left(\\omega t+\\varphi_0-\\frac{\\pi }{2}\\right)\\right)$  (V).</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Do khung dây dẫn kín quay đều với tần số góc  nên từ thông xuyên qua diện tích S của khung dây dẫn biến thiên điều hòa với tần số góc . Khi đó, dòng điện cảm ứng xuất hiện trong khung dây dẫn kín là dòng điện xoay chiều có cường độ dòng điện biến thiên điều hòa theo thời gian với tần số góc , chu kì  $T=\\frac{2\\pi }{\\omega }$  (s).</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Khi nối hai đầu của khung dây dẫn vào điện trở R () thì cường độ dòng điện chạy trong mạch tại thời điểm t (s) có dạng là:  $i=\\frac{e_c}{R+r}=\\frac{NBS\\omega }{R+r}\\cos\\left(\\left(\\omega t+\\varphi_0-\\frac{\\pi }{2}\\right)\\right)$  (A).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477624,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "Một máy phát điện xoay chiều một pha có cấu tạo gồm: Phần cảm là nam châm điện có 2 cặp cực (2 cực bắc và 2 cực nam). Phần ứng có 4 cuộn dây giống hệt nhau mắc nối tiếp, mỗi cuộn có 100 vòng quấn chung trên lõi thép (làm từ những lá thép kĩ thuật ghép cách điện). Gọi p là số cặp cực, tốc độ quay của roto n = 1800 vòng/phút, từ thông cực đại qua mỗi vòng dây là $\\Phi_0$ = 5.10π−3/(π) Wb. Tần số dòng điện do máy phát ra được tính theo công thức  $f=p.\\frac{n}{60}$  . Bỏ qua điện trở của máy và dây nối.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046632105-hinh-9.jpg\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Máy hoạt động dựa trên hiện tượng cảm ứng điện từ.",
+     "answer": true
+    },
+    {
+     "text": "Lõi thép có tác dụng tăng cường từ trường, lõi này được làm từ những lá thép silicon ghép cách điện với nhau để làm tăng tác dụng của dòng điện xoáy khi máy hoạt động.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động xuất hiện ở mỗi cuộn dây có giá trị cực đại là 240 V và tần số 60 Hz.",
+     "answer": false
+    },
+    {
+     "text": "Khi hoạt động, điện năng được lấy ra ngoài để cung cấp điện cho một quạt điện, trên quạt có ghi  $120\\sqrt2−$ 45 W. Quạt hoạt động bình thường với hiệu suất của quạt là 80%. Công cơ học mà quạt sinh ra khi hoạt động liên tục trong 4 giờ là 518,4 kJ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Máy hoạt động dựa trên hiện tượng cảm ứng điện từ.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Giảm tác dụng của dòng điện xoay</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">$f=p.\\frac{n}{60}=2.\\frac{1800}{60}=60Hz$</p><p class=\"text-base leading-relaxed my-2\">$\\omega =2\\pi f=2\\pi .60=120\\pi \\left(rad/s\\right)$</p><p class=\"text-base leading-relaxed my-2\">Suất điện động xuất hiện ở mỗi cuộn dây:  $E_0=N\\Phi_0\\omega =100.\\frac{5.10^{−3}}{\\pi }.120\\pi =60V$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Có 4 cuộn dây  $\\Rightarrow E_b=\\frac{4E_0}{\\sqrt2}=\\frac{240}{\\sqrt2}=120\\sqrt2V=U_q$  nên quạt hoạt động bình thường</p><p class=\"text-base leading-relaxed my-2\">$P_c=HP=0,8.45=36W$</p><p class=\"text-base leading-relaxed my-2\">$A_C=P_c.t=36.4.60.60=518400J=518,4\\left(kJ\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480020,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "Bóng đèn sáng liên tục với tốc độ không đổi.",
+    "Bóng đèn không sáng.",
+    "Bóng đèn sẽ sáng và nhấp nháy theo chu kì.",
+    "Bóng đèn sẽ sáng và độ sáng tăng dần."
+   ],
+   "question": "Một khung dây dẫn phẳng có diện tích S, gồm N vòng dây quay đều với tốc độ góc 2 quanh trục cố định vuông góc với cảm ứng từ B của từ trường đều (hình bên).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045575432-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nối hai đầu khung dây với bóng đèn dây tóc có điện trở  $R$  thành một mạch kín, điều gì sẽ xảy ra với bóng đèn khi khung dây quay đều?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Lý thuyết về dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Khi khung dây quay đều trong từ trường, từ thông qua khung dây sẽ thay đổi tuần hoàn theo thời gian, dẫn đến việc tạo ra suất điện động cảm ứng xoay chiều trong khung dây. Suất điện động này có dạng hình sin, khiến cường độ dòng điện trong mạch xoay chiều theo thời gian. Do đó, bóng đèn sẽ sáng và nhấp nháy theo chu kì của dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480270,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "phần ứng là nơi sinh ra từ trường và là rôto.",
+    "phần ứng là nơi sinh ra suất điện động cảm ứng và là stato.",
+    "phần cảm là nơi sinh ra suất điện động cảm ứng và là rôto.",
+    "phần cảm là nơi sinh ra từ trường và là stato."
+   ],
+   "question": "Hình bên là sơ đồ một máy phát điện gồm khung dây dẫn phẳng có diện tích S gồm N vòng dây quay đều với tốc độ góc ω quanh trục cố định vuông góc với cảm ứng từ  $\\vec{B}$  của từ trường đều.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045705749-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Trong máy phát điện này",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều: phần cảm tạo ra từ trường (nam châm), phần ứng là cuộn dây trong đó xuất hiện suất điện động cảm ứng; phần quay là rôto, phần đứng yên là stato.</p><p class=\"text-base leading-relaxed my-2\">Ở hình, khung dây quay trong từ trường của hai cực nam châm đặt cố định, nghĩa là khung dây (phần ứng) là rôto, nam châm (phần cảm) là stato.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Phần cảm là nơi sinh ra từ trường và là stato, chọn D.</p><p class=\"text-base leading-relaxed my-2\">A, B sai vì phần ứng là khung dây quay, không sinh từ trường và là rôto. C sai vì phần cảm không sinh suất điện động cảm ứng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480500,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "784",
+   "question": "Đàn ghita điện có cấu tạo như đàn ghita thông thường nhưng có thêm bộ phận quan trọng là pickup. Pickup là một thiết bị điện tử có tác dụng chuyển đổi các rung động của dây đàn thành các tín hiệu điện. Phía dưới mỗi dây đàn có một nam châm được đặt bên trong cuộn dây dẫn (pickup). Đoạn dây đàn bên trên nam châm bị từ hóa. Khi gảy đàn thì trong cuộn dây có dòng điện cảm ứng. Dòng điện này được biến đổi qua máy tăng âm và loa làm ta nghe được âm thanh do dây đàn phát ra.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045832698-hinh-16.jpg\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Dây đàn rung tạo ra dòng điện cảm ứng đổi chiều liên tục. Khi chơi nốt Sol có tần số 392 Hz thì mỗi giây dòng điện cảm ứng đổi chiều bao nhiêu lần (làm tròn đến hàng đơn vị)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi chu kì dòng điện xoay chiều đổi chiều $2$ lần, nên số lần đổi chiều trong $1$ s là $2f$.</p><p class=\"text-base leading-relaxed my-2\">Dòng cảm ứng có cùng tần số với dao động của dây đàn: $f=392$ Hz.</p><p class=\"text-base leading-relaxed my-2\">$2f=2\\cdot 392=784$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Mỗi giây dòng điện cảm ứng đổi chiều $784$ lần.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480761,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "hiện tượng nhiễm điện do cọ xát.",
+    "hiện tượng cảm ứng điện từ",
+    "hiện tượng ma sát.",
+    "hiện tượng tích điện."
+   ],
+   "question": "Hình vẽ mô tả một dynamo gắn trên xe đạp và sơ đồ cấu tạo của nó. Khi xe đạp chạy, bánh xe làm cho núm dẫn động quay, kéo theo nam châm quay. Khi đó trong cuộn dây xuất hiện dòng điện, làm cho bóng đèn mắc nối tiếp với cuộn dây sáng lên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046044824-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nguyên tắc hoạt động của dynamo gắn trên xe đạp dựa trên",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên tắc hoạt động của dynamo gắn trên xe đạp dựa trên hiện tượng cảm ứng điện từ</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480795,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "48 .",
+    "12 .",
+    "24 .",
+    "50 ."
+   ],
+   "question": "Thủy điện Hòa Bình là công trình thủy điện lớn trên sông Đà thuộc tỉnh Hòa Bình, với 8 tổ máy đang hoạt động cho sản lượng điện khoảng 8 tỉ kWh / năm. Thủy điện Hòa Bình là nơi khởi đầu của đường dây truyền tải 500 kV Bắc − Nam, mang năng lượng truyền dọc đất nướC. Tại nhà máy, cán bộ vận hành điều chỉnh lưu lượng nước đi vào tuabin cho rôto quay với tốc độ ổn định để tạo ra dòng điện xoay chiều có tần số 50 Hz . Biết tần số dòng điện xoay chiều do máy phát điện xoay chiều tạo ra là  $f=\\frac{np}{60}\\left(HZ\\right)$ ( Hz) , với n (vòng/phút) là tốc độ quay của rôto, p là số cặp cực từ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046052447-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Biết tốc độ quay của rôto là 125 vòng/phút. Số cặp cực từ của rôto là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát có tần số $f=\\dfrac{np}{60}$ (Hz), suy ra số cặp cực $p=\\dfrac{60f}{n}$.</p><p class=\"text-base leading-relaxed my-2\">Với $f=50$ Hz, $n=125$ vòng/phút: $p=\\dfrac{60\\cdot50}{125}=24$ cặp cực.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $p=12$ cho $f=\\dfrac{125\\cdot12}{60}=25$ Hz; $p=48$ cho $f=\\dfrac{125\\cdot48}{60}=100$ Hz; $p=50$ cho $f\\approx104{,}2$ Hz (50 là tần số, không phải số cặp cực); không có giá trị nào bằng $50$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480796,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "Tăng số cặp cực của roto.",
+    "Giảm lưu lượng nước đi vào tuabin.",
+    "Giảm số cặp cực của rôto.",
+    "Tăng lưu lượng nước đi vào tuabin."
+   ],
+   "question": "Thủy điện Hòa Bình là công trình thủy điện lớn trên sông Đà thuộc tỉnh Hòa Bình, với 8 tổ máy đang hoạt động cho sản lượng điện khoảng 8 tỉ kWh / năm. Thủy điện Hòa Bình là nơi khởi đầu của đường dây truyền tải 500 kV Bắc − Nam, mang năng lượng truyền dọc đất nướC. Tại nhà máy, cán bộ vận hành điều chỉnh lưu lượng nước đi vào tuabin cho rôto quay với tốc độ ổn định để tạo ra dòng điện xoay chiều có tần số 50 Hz . Biết tần số dòng điện xoay chiều do máy phát điện xoay chiều tạo ra là  $f=\\frac{np}{60}\\left(HZ\\right)$ ( Hz) , với n (vòng/phút) là tốc độ quay của rôto, p là số cặp cực từ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046052447-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Tại một thời điểm vận hành, tần số dòng điện hiển thị là 52 Hz . Cán bộ vận hành cần thực hiện thao tác nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số cặp cực của máy phát là cố định, không thể dễ dàng thay đổi được.</p><p class=\"text-base leading-relaxed my-2\">Giảm lưu lượng nước đi vào tuabin sẽ giảm tốc độ quay n → giảm tần số f</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480831,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "40",
+   "question": "Một khung dây dẫn hình vuông với cạnh là 25,0 cm, gồm 500 vòng, quay đều với tốc độ 40,0 vòng/giây quanh một trục ∆ nằm trong mặt phẳng khung dây và vuông góc với vectơ cảm ứng từ của một từ trường đều. Suất điện động máy phát ra có giá trị cực đại bằng 40 V .<br>Tần số của dòng điện do máy phát ra là bao nhiêu Hz ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều thì suất điện động biến thiên với tần số bằng số vòng quay trong mỗi giây: $f=n$.</p><p class=\"text-base leading-relaxed my-2\">$f=40{,}0\\ Hz$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $40$ Hz.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480998,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": "25,3",
+   "question": "Mô hình máy phát điện xoay chiều đơn giản được mô tả như hình vẽ. Phần ứng của máy là khung dây dẫn hình chữ nhật có 100 vòng, diện tích mỗi vòng 400 cm<sup>2</sup>, quay đều quanh trục đối xứng của khung trong một từ trường đều có cảm ứng từ bằng 0,4 T. Biết suất điện động xoay chiều do máy tạo ra có giá trị hiệu dụng bằng 180 V.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046216019-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Tính tốc độ quay của khung theo đơn vị vòng/giây (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều có suất điện động cực đại $E_0=NBS\\omega$, mà $E_0=E\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{E\\sqrt2}{NBS}=\\dfrac{180\\sqrt2}{100\\cdot 0,4\\cdot 400\\cdot 10^{-4}}\\approx 159,1$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n=\\dfrac{\\omega}{2\\pi}=\\dfrac{159,1}{2\\pi}\\approx 25,3$ vòng/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25,3 vòng/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481072,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "126,5V .",
+    "125,6V .",
+    "15,7V .",
+    "62,8V ."
+   ],
+   "question": "Rotor của một máy phát điện xoay chiều gồm 8 vòng dây, mỗi vòng có diện tích S = 0,1 m<sup>2</sup>, điện trở của rotor là 4,5Ω. Rotor quay trong từ trường của stator có độ lớn cảm ứng từ là 0,5T với tần số không đổi 50Hz .<br>Suất điện động cực đại do máy phát ra là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Rotor quay đều trong từ trường đều nên suất điện động cực đại $E_0=NBS\\omega$, với $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot 50=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=NBS\\omega=8\\cdot 0,5\\cdot 0,1\\cdot 100\\pi=40\\pi\\approx 125,66$ V, khớp phương án B.</p><p class=\"text-base leading-relaxed my-2\">C sai vì: $15,7\\ \\text{V}=5\\pi$ là kết quả khi quên nhân số vòng $N=8$.</p><p class=\"text-base leading-relaxed my-2\">D sai vì: $62,8\\ \\text{V}=20\\pi$ là kết quả khi dùng nhầm $\\omega=\\pi f$ thay cho $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">A không đúng vì 126,5 V lệch khỏi $40\\pi\\approx 125,66$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481582,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "cộng hưởng điện.",
+    "giao thoa sóng điện.",
+    "cảm ứng điện từ.",
+    "tự cảm."
+   ],
+   "question": "Nguyên tắc hoạt động của máy phát điện xoay chiều dựa trên hiện tượng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ. Khi cuộn dây quay trong từ trường (hoặc nam châm quay trước cuộn dây), từ thông qua cuộn dây biến thiên theo thời gian, làm xuất hiện suất điện động cảm ứng và dòng điện xoay chiều trong mạch.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật cảm ứng điện từ của Michael Faraday, khi từ thông qua một mạch kín biến thiên thì trong mạch xuất hiện suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481672,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "Dòng điện xoay chiều; độ sáng tăng.",
+    "Dòng điện một chiều, độ sáng tăng.",
+    "Dòng điện xoay chiều; độ sáng giảm.",
+    "Dòng điện xoay chiều, độ sáng giảm."
+   ],
+   "question": "Hình bên mô tả sơ đồ cấu tạo của một máy phát điện (dynamo) được gắn trên xe đạp. Khi xe đạp chạy, bánh xe làm cho núm dẫn động quay, kéo theo nam châm quay. Khi đó trong cuộn dây xuất hiện dòng điện, làm cho bóng đèn dây tóc mắc nối tiếp với cuộn dây sáng lên.<br>Dòng điện chạy qua bóng đèn là dòng điện gì và độ sáng của bóng đèn thay đổi như thế nào khi xe đạp tăng tốc?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện chạy qua bóng đèn là dòng điện xoay chiều. Chiều dòng điện đổi mỗi khi các đường sức song song với trục ống dây. Khi xe tăng tốc, tốc độ quay của nam châm tăng, làm từ thông biến thiên nhanh hơn, làm suất điện động cảm ứng có giá trị hiệu dụng lớn hơn, làm dòng điện mạnh hơn và đèn sáng hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481858,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "xuất hiện dòng điện không đổi",
+    "không xuất hiện dòng điện",
+    "xuất hiện dòng điện xoay chiều",
+    "xuất hiện dòng điện có cường độ lớn dần"
+   ],
+   "question": "Một dây dẫn dài 10 m bọc sơn cách điện, quấn thành khung dây hình chữ nhật phẳng (bỏ qua tiết diện của dây) có chiều dài 20 cm , chiều rộng 5 cm . Cho khung quay đều với tốc độ 10 vòng <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224560477-hinh-8.png\" alt=\"Hình 8\" class=\"eq\" style=\"width:17.7px;height:18.3px\" /> quanh một trục đối xứng trong một từ trường đều có vectơ cảm ứng từ vuông góc với trục quay, có độ lớn  $B=0,5 T$ .<br>Nối hai đầu khung dây với điện trở  $R$  thành một mạch kín, trong mạch sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: khung dây kín quay đều quanh trục trong từ trường đều sinh ra suất điện động biến thiên điều hoà theo thời gian, tạo ra dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng cho khung dây đang xét (quay đều 10 vòng/s trong từ trường đều).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481969,
+  "chu_de": "Nguyên tắc tạo ra dòng điện xoay chiều",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "Dòng điện xoay chiều, độ sáng giảm.",
+    "Dòng điện một chiều, độ sáng giảm.",
+    "Dòng điện xoay chiều, độ sáng tăng.",
+    "Dòng điện một chiều, độ sáng tăng."
+   ],
+   "question": "Hình bên mô tả một dynamo gắn trên xe đạp và sơ đồ cấu tạo của nó. Khi xe đạp chạy, bánh xe làm cho núm dẫn động quay, kéo theo nam châm quay. Khi đó trong cuộn dây xuất hiện dòng điện, làm cho bóng đèn mắc nối tiếp với cuộn dây sáng lên.<br>Dòng điện chạy qua bóng đèn là dòng điện gì, độ sáng của bóng đèn thay đổi như thế nào khi xe đạp tăng tốc độ?",
+   "difficulty": "de",
+   "explanation": "Nguyên lí: nam châm trong dynamo quay đều làm từ thông qua cuộn dây biến thiên tuần hoàn (đổi chiều theo chu kì), nên dòng điện cảm ứng sinh ra là dòng điện xoay chiều, không phải dòng một chiều.<br>Khi xe đạp tăng tốc độ, nam châm quay nhanh hơn, tốc độ biến thiên từ thông tăng làm suất điện động cảm ứng (và dòng điện) tăng, đèn sáng hơn.<br>Kết quả: dòng điện xoay chiều, độ sáng bóng đèn tăng khi xe đạp tăng tốc độ. Chọn đáp án C.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047078667-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Sử dụng các thông tin sau cho Câu 13 và Câu 14: Một khung dây dẫn phẳng có diện tích S , gồm N vòng dây quay đều với tốc độ góc  $\\omega$  quanh trục cố định vuông góc với cảm ứng từ B của từ trường đều (hình bên).",
+   "difficultySource": "ai"
+  }
+ }
+]

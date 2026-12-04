@@ -1,0 +1,706 @@
+{
+ "chac": [
+  {
+   "id": 344834,
+   "tieu_chi": [
+    "B11",
+    "B10"
+   ],
+   "ly_do": "Đơn vị trong $…$ để nghiêng (\"5 gam\", \"0,8 m\"), dấu phẩy thập phân sai, thiếu \"Lấy g\" và điều kiện bỏ qua trọng lực; đáp số 4 N giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "4",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một quả bóng khối lượng $m = 5 gam$ rơi xuống mặt sàn từ độ cao $h = 0,8 m,$ sau đó nảy lên. Thời gian va chạm là $0,01 s.$ Biết va chạm nói trên là va chạm đàn hồi. Độ lớn trung bình của lực tác dụng của sàn lên quả bóng là bao nhiêu Newton?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: lực trung bình sàn tác dụng lên bóng tính từ độ biến thiên động lượng, $\\vec F\\,\\Delta t = \\Delta\\vec p$ (trong thời gian va chạm rất ngắn, trọng lực $mg = 0{,}05\\,\\text{N}$ rất nhỏ so với lực sàn nên bỏ qua).</p><p class=\"text-base leading-relaxed my-2\">Tốc độ bóng ngay trước khi chạm sàn (rơi tự do, lấy $g = 10\\,\\text{m/s}^2$): $v = \\sqrt{2gh} = \\sqrt{2\\cdot 10\\cdot 0{,}8} = 4\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Va chạm đàn hồi: bóng nảy lên với cùng tốc độ $4\\,\\text{m/s}$ nhưng ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Trước va chạm $v = -4\\,\\text{m/s}$, sau va chạm $v' = +4\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p = m\\,(v' - v) = 0{,}005\\cdot\\big(4 - (-4)\\big) = 0{,}04\\,\\text{kg·m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{0{,}04}{0{,}01} = 4\\,\\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $F = 4\\,\\text{N}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "4",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một quả bóng khối lượng $m = 5\\ \\text{g}$ rơi xuống mặt sàn từ độ cao $h = 0{,}8\\ \\text{m}$, sau đó nảy lên. Thời gian va chạm là $0{,}01\\ \\text{s}$. Biết va chạm là va chạm đàn hồi; bỏ qua trọng lực của bóng trong thời gian va chạm. Lấy $g = 10\\ \\text{m/s}^2$. Độ lớn trung bình của lực do sàn tác dụng lên quả bóng là bao nhiêu newton?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: lực trung bình sàn tác dụng lên bóng tính từ độ biến thiên động lượng, $\\vec F\\,\\Delta t = \\Delta\\vec p$ (trong thời gian va chạm rất ngắn, trọng lực $mg = 0{,}05\\,\\text{N}$ rất nhỏ so với lực sàn nên bỏ qua).</p><p class=\"text-base leading-relaxed my-2\">Tốc độ bóng ngay trước khi chạm sàn (rơi tự do, lấy $g = 10\\,\\text{m/s}^2$): $v = \\sqrt{2gh} = \\sqrt{2\\cdot 10\\cdot 0{,}8} = 4\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Va chạm đàn hồi: bóng nảy lên với cùng tốc độ $4\\,\\text{m/s}$ nhưng ngược chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng lên. Trước va chạm $v = -4\\,\\text{m/s}$, sau va chạm $v' = +4\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p = m\\,(v' - v) = 0{,}005\\cdot\\big(4 - (-4)\\big) = 0{,}04\\,\\text{kg·m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{0{,}04}{0{,}01} = 4\\,\\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $F = 4\\,\\text{N}$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 348225,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Lỗi chính tả \"ốc độ\" (thiếu chữ T); đơn vị trong $…$ nghiêng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "2",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng m chuyển động với vận tốc $3 m/s$ đến va chạm với một vật có khối lượng $0,5 m$ đang đứng yên. Sau va chạm, hai vật dính vào nhau và chuyển động với cùng vận tốc. ốc độ của hai vật ngay sau va chạm là bao nhiêu m/s?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: hai vật dính vào nhau sau va chạm là va chạm mềm. Hệ hai vật coi là kín trong lúc va chạm nên động lượng bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động của vật $m$; vật $0{,}5m$ đứng yên.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn động lượng: $m v_1 = (m + 0{,}5m)\\,v \\Rightarrow v = \\dfrac{m v_1}{1{,}5m} = \\dfrac{v_1}{1{,}5}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $v = \\dfrac{3}{1{,}5} = 2\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2\\,\\text{m/s}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "2",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $m$ chuyển động với vận tốc $3\\ \\text{m/s}$ đến va chạm với một vật có khối lượng $0{,}5m$ đang đứng yên. Sau va chạm, hai vật dính vào nhau và chuyển động với cùng vận tốc. Tốc độ của hai vật ngay sau va chạm là bao nhiêu m/s?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: hai vật dính vào nhau sau va chạm là va chạm mềm. Hệ hai vật coi là kín trong lúc va chạm nên động lượng bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động của vật $m$; vật $0{,}5m$ đứng yên.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn động lượng: $m v_1 = (m + 0{,}5m)\\,v \\Rightarrow v = \\dfrac{m v_1}{1{,}5m} = \\dfrac{v_1}{1{,}5}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $v = \\dfrac{3}{1{,}5} = 2\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2\\,\\text{m/s}$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 348399,
+   "tieu_chi": [
+    "B11",
+    "B10"
+   ],
+   "ly_do": "Đơn vị và số thập phân trong $…$ sai dạng (\"10 g\", \"0,8 m\", \"9,8 m/s^{2}\"); đáp số 400 thực ra là 399,9 nên thêm yêu cầu làm tròn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "400",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một viên đạn khối lượng $m = 10 g$ bắn đi theo phương ngang với tốc độ $v_{0}$ va chạm mềm với khối gỗ khối lượng $M = 1 kg$ treo đầu sợi dây nhẹ cân bằng thẳng đứng. Sau va chạm khối gỗ chứa đạn nâng lên độ cao cực đại $h = 0,8 m$ so với vị trí cân bằng ban đầu, lấy $g = 9,8 m/s^{2}.$ Tốc độ $v_{0}$ bằng bao nhiêu $m/s?$</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài toán gồm hai giai đoạn, mỗi giai đoạn dùng một định luật khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 1 — va chạm mềm (đạn cắm vào gỗ): thời gian va chạm rất ngắn, theo phương ngang không có ngoại lực đáng kể nên động lượng hệ đạn + gỗ bảo toàn. Cơ năng KHÔNG bảo toàn ở giai đoạn này (một phần động năng thành nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 2 — khối gỗ chứa đạn đi lên: chỉ có trọng lực sinh công (lực căng dây vuông góc với vận tốc), nên cơ năng bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 2: $\\tfrac12 (m + M)\\,V^2 = (m + M)\\,g h \\Rightarrow V = \\sqrt{2gh} = \\sqrt{2\\cdot 9{,}8\\cdot 0{,}8} \\approx 3{,}96\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 1: chọn chiều dương là chiều bay của đạn, $m v_0 = (m + M)\\,V \\Rightarrow v_0 = \\dfrac{(m + M)\\,V}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số ($m = 0{,}01\\,\\text{kg}$): $v_0 = \\dfrac{(0{,}01 + 1)\\cdot 3{,}96}{0{,}01} \\approx 400\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $v_0 \\approx 400\\,\\text{m/s}$. Lỗi hay gặp: dùng bảo toàn cơ năng cho cả quá trình, $\\tfrac12 m v_0^2 = (m+M)gh$, sẽ ra kết quả sai vì bỏ qua nhiệt toả ra khi va chạm mềm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "400",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một viên đạn khối lượng $m = 10\\ \\text{g}$ bắn theo phương ngang với tốc độ $v_0$ đến va chạm mềm với khối gỗ khối lượng $M = 1\\ \\text{kg}$ treo ở đầu sợi dây nhẹ, đang cân bằng thẳng đứng. Sau va chạm, khối gỗ chứa đạn nâng lên độ cao cực đại $h = 0{,}8\\ \\text{m}$ so với vị trí cân bằng ban đầu. Lấy $g = 9{,}8\\ \\text{m/s}^2$. Tốc độ $v_0$ bằng bao nhiêu m/s? (làm tròn kết quả đến hàng đơn vị)</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài toán gồm hai giai đoạn, mỗi giai đoạn dùng một định luật khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 1 — va chạm mềm (đạn cắm vào gỗ): thời gian va chạm rất ngắn, theo phương ngang không có ngoại lực đáng kể nên động lượng hệ đạn + gỗ bảo toàn. Cơ năng KHÔNG bảo toàn ở giai đoạn này (một phần động năng thành nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 2 — khối gỗ chứa đạn đi lên: chỉ có trọng lực sinh công (lực căng dây vuông góc với vận tốc), nên cơ năng bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 2: $\\tfrac12 (m + M)\\,V^2 = (m + M)\\,g h \\Rightarrow V = \\sqrt{2gh} = \\sqrt{2\\cdot 9{,}8\\cdot 0{,}8} \\approx 3{,}96\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 1: chọn chiều dương là chiều bay của đạn, $m v_0 = (m + M)\\,V \\Rightarrow v_0 = \\dfrac{(m + M)\\,V}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số ($m = 0{,}01\\,\\text{kg}$): $v_0 = \\dfrac{(0{,}01 + 1)\\cdot 3{,}96}{0{,}01} \\approx 400\\,\\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $v_0 \\approx 400\\,\\text{m/s}$. Lỗi hay gặp: dùng bảo toàn cơ năng cho cả quá trình, $\\tfrac12 m v_0^2 = (m+M)gh$, sẽ ra kết quả sai vì bỏ qua nhiệt toả ra khi va chạm mềm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 349632,
+   "tieu_chi": [
+    "B10",
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Bảng LaTeX thô và ô \"Đáp án: 0,11\" lộ đáp số ngay trong đề; bỏ ô đó, chuyển bảng sang HTML, ghi kg·m/s.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,11",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, học sinh thu được bảng số liệu của hệ trước va chạm như bên dưới.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s = 0,1 m & <strong>Trước va chạm</strong> & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>t</strong>$_{1}$ \\newline \\textit{s} & <strong>p</strong> \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,25 & 0,30 & 0,22 & ? \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">Biết trước va chạm, xe 2 đứng yên. Động lượng của hệ trước va chạm có độ lớn bao nhiêu kg.m/s? Làm tròn đến chữ số thập phân thứ hai.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|} \\hline <strong>Đáp án:</strong> & <strong>0</strong> & , & <strong>1</strong> & <strong>1</strong> \\\\ \\hline \\end{tabular}</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe 2 đứng yên nên $p=p_1+p_2=m_1v_1$ với $v_1=\\dfrac{s}{t_1}$.</p><p class=\"text-base leading-relaxed my-2\">$v_1=\\dfrac{0{,}1}{0{,}22}\\approx0{,}4545\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$p=0{,}25\\cdot0{,}4545\\approx0{,}11\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 kg.m/s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,11",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, học sinh thu được bảng số liệu của hệ trước va chạm như bên dưới.</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s = 0,1 m</td><td colspan=\"4\" class=\"border border-current px-2 py-1 text-center\"><strong>Trước va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong> <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,25</td><td class=\"border border-current px-2 py-1 text-center\">0,30</td><td class=\"border border-current px-2 py-1 text-center\">0,22</td><td class=\"border border-current px-2 py-1 text-center\">?</td></tr></table></div><p class=\"text-base leading-relaxed my-2\">Biết trước va chạm, xe 2 đứng yên. Động lượng của hệ trước va chạm có độ lớn bao nhiêu kg·m/s? Làm tròn đến chữ số thập phân thứ hai.</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe 2 đứng yên nên $p=p_1+p_2=m_1v_1$ với $v_1=\\dfrac{s}{t_1}$.</p><p class=\"text-base leading-relaxed my-2\">$v_1=\\dfrac{0{,}1}{0{,}22}\\approx0{,}4545\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$p=0{,}25\\cdot0{,}4545\\approx0{,}11\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 kg.m/s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 349668,
+   "tieu_chi": [
+    "B10",
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Bảng LaTeX thô và ô \"Đáp án: 0,20\" lộ đáp số ngay trong đề; bỏ ô đó, chuyển bảng sang HTML.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,20",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, học sinh thu được bảng số liệu của hệ trước va chạm như bên dưới.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s =? m & <strong>Sau va chạm</strong> & & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>t'</strong>$_{1}$ \\newline \\textit{s} & <strong>v'</strong>$_{1}$ \\newline \\textit{m/s} & <strong>p'</strong> \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,35 & 0,45 & 0,327 & ? & 0,488 \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">Độ dài của tấm cản quang bằng bao nhiêu mét? Làm tròn đến chữ số thập phân thứ hai.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|} \\hline <strong>Đáp án:</strong> & <strong>0</strong> & , & <strong>2</strong> & <strong>0</strong> \\\\ \\hline \\end{tabular}</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau va chạm mềm hai xe cùng vận tốc: $p'=(m_1+m_2)v_1'$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_1'=\\dfrac{p'}{m_1+m_2}$, và $s=v_1't_1'$.</p><p class=\"text-base leading-relaxed my-2\">$v_1'=\\dfrac{0{,}488}{0{,}35+0{,}45}=0{,}61\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$s=0{,}61\\cdot0{,}327\\approx0{,}20\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,20 m.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,20",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, học sinh thu được bảng số liệu của hệ sau va chạm như bên dưới.</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s =? m</td><td colspan=\"5\" class=\"border border-current px-2 py-1 text-center\"><strong>Sau va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t'</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{1}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong> <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,35</td><td class=\"border border-current px-2 py-1 text-center\">0,45</td><td class=\"border border-current px-2 py-1 text-center\">0,327</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">0,488</td></tr></table></div><p class=\"text-base leading-relaxed my-2\">Độ dài của tấm cản quang bằng bao nhiêu mét? Làm tròn đến chữ số thập phân thứ hai.</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau va chạm mềm hai xe cùng vận tốc: $p'=(m_1+m_2)v_1'$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_1'=\\dfrac{p'}{m_1+m_2}$, và $s=v_1't_1'$.</p><p class=\"text-base leading-relaxed my-2\">$v_1'=\\dfrac{0{,}488}{0{,}35+0{,}45}=0{,}61\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$s=0{,}61\\cdot0{,}327\\approx0{,}20\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,20 m.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 349704,
+   "tieu_chi": [
+    "B10",
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Bảng LaTeX thô và ô \"Đáp án\" ghi 0,20 mâu thuẫn đáp số 0,11 của câu; bỏ ô đó, chuyển bảng sang HTML.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,11",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, học sinh thu được bảng số liệu của hệ sau va chạm như bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s = 0,1 m & <strong>Trước va chạm</strong> & <strong>Sau va chạm</strong> & & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>p</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>t'</strong>$_{1}$ \\newline \\textit{s} & <strong>v'</strong>$_{1}$ \\newline \\textit{m/s} & <strong>p'</strong>$_{1}$ \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,30 & 0,50 & 0 & 0,280 & 0,357 & ? \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">Xem hệ vật là một hệ kín. Độ biến thiên động lượng của xe 1 trước và sau va chạm là bao nhiêu kg.m/s? Làm tròn đến chữ số thập phân thứ hai.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|} \\hline <strong>Đáp án:</strong> & <strong>0</strong> & , & <strong>2</strong> & <strong>0</strong> \\\\ \\hline \\end{tabular}</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ biến thiên động lượng của xe 1: $\\Delta p_1=p_1'-p_1=m_1v_1'-0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p_1=0{,}30\\cdot0{,}357=0{,}1071\\approx0{,}11\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 kg.m/s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,11",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, học sinh thu được bảng số liệu của hệ sau va chạm như bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1.</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s = 0,1 m</td><td class=\"border border-current px-2 py-1 text-center\"><strong>Trước va chạm</strong></td><td colspan=\"5\" class=\"border border-current px-2 py-1 text-center\"><strong>Sau va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t'</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{1}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong>$_{1}$ <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,30</td><td class=\"border border-current px-2 py-1 text-center\">0,50</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">0,280</td><td class=\"border border-current px-2 py-1 text-center\">0,357</td><td class=\"border border-current px-2 py-1 text-center\">?</td></tr></table></div><p class=\"text-base leading-relaxed my-2\">Xem hệ vật là một hệ kín. Độ biến thiên động lượng của xe 1 trước và sau va chạm là bao nhiêu kg·m/s? Làm tròn đến chữ số thập phân thứ hai.</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ biến thiên động lượng của xe 1: $\\Delta p_1=p_1'-p_1=m_1v_1'-0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p_1=0{,}30\\cdot0{,}357=0{,}1071\\approx0{,}11\\ \\text{kg.m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,11 kg.m/s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 349740,
+   "tieu_chi": [
+    "B10",
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Bảng LaTeX thô và ô \"Đáp án: 0,56\" lộ đáp số ngay trong đề; bỏ ô đó, chuyển bảng sang HTML.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,56",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, học sinh thu được bảng số liệu của hệ sau va chạm như bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s = 0,1 m & <strong>Trước va chạm</strong> & <strong>Sau va chạm</strong> & & & & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>p</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>p</strong>$_{2}$ \\newline \\textit{kg.m/s} & <strong>v'</strong>$_{1}$ \\newline \\textit{m/s} & <strong>v'</strong>$_{2}$ \\newline \\textit{m/s} & <strong>p'</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>p'</strong>$_{2}$ \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,30 & 0,50 & 0 & 0 & ? & ? & 0,107 & -0,101 \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">Vận tốc của xe 1 sau va chạm trong hệ quy chiếu gắn với xe hai là bao nhiêu m/s? Làm tròn đến số thập phân thứ hai.</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|} \\hline <strong>Đáp án:</strong> & <strong>0</strong> & , & <strong>5</strong> & <strong>6</strong> \\\\ \\hline \\end{tabular}</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc sau va chạm của từng xe: $v'=\\dfrac{p'}{m}$. Vận tốc của xe 1 trong hệ quy chiếu gắn với xe 2: $v_{1/2}=v_1'-v_2'$.</p><p class=\"text-base leading-relaxed my-2\">$v_1'=\\dfrac{0{,}107}{0{,}30}\\approx0{,}357\\ \\text{m/s}$; $v_2'=\\dfrac{-0{,}101}{0{,}50}=-0{,}202\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{1/2}=0{,}357-(-0{,}202)\\approx0{,}56\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,56 m/s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": "0,56",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, học sinh thu được bảng số liệu của hệ sau va chạm như bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1.</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s = 0,1 m</td><td class=\"border border-current px-2 py-1 text-center\"><strong>Trước va chạm</strong></td><td colspan=\"7\" class=\"border border-current px-2 py-1 text-center\"><strong>Sau va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{2}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{1}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{2}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong>$_{2}$ <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,30</td><td class=\"border border-current px-2 py-1 text-center\">0,50</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">0,107</td><td class=\"border border-current px-2 py-1 text-center\">-0,101</td></tr></table></div><p class=\"text-base leading-relaxed my-2\">Vận tốc của xe 1 sau va chạm trong hệ quy chiếu gắn với xe hai là bao nhiêu m/s? Làm tròn đến số thập phân thứ hai.</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc sau va chạm của từng xe: $v'=\\dfrac{p'}{m}$. Vận tốc của xe 1 trong hệ quy chiếu gắn với xe 2: $v_{1/2}=v_1'-v_2'$.</p><p class=\"text-base leading-relaxed my-2\">$v_1'=\\dfrac{0{,}107}{0{,}30}\\approx0{,}357\\ \\text{m/s}$; $v_2'=\\dfrac{-0{,}101}{0{,}50}=-0{,}202\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$v_{1/2}=0{,}357-(-0{,}202)\\approx0{,}56\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,56 m/s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 457882,
+   "tieu_chi": [
+    "B11",
+    "B3"
+   ],
+   "ly_do": "Ký hiệu thời gian lẫn lộn (\"$t_{1}$, t'$_{1}$\") trong bước (II); các bước dài là nội dung thí nghiệm nên giữ, nội dung đúng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 1,
+    "options": [
+     "(III) - (II) - (IV) - (I).",
+     "(III) - (IV) - (I) - (II).",
+     "(I) - (II) - (III) - (IV).",
+     "(IV) - (III) - (I) - (II)."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hãy sắp xếp các bước thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm với dụng cụ được bố trí như hình.</p><p class=\"text-base leading-relaxed my-2\">(I). Đặt xe 2 lên băng đệm khí giữa hai cổng quang điện, đặt xe 1 ở khoảng bên ngoài hai cổng quang điện.</p><p class=\"text-base leading-relaxed my-2\">(II). Đẩy xe 1 va chạm vào xe 2. Lần lượt đọc trên đồng hồ các khoảng thời gian $t_{1}$, t'$_{1}$ và ghi vào bảng số liệu.</p><p class=\"text-base leading-relaxed my-2\">(III). Lắp tấm cản quang vào xe và các chốt cắm thích hợp lên xe, sau đó cân khối lượng xe và ghi vào bảng số liệu. Tấm cản quang phải song song với băng đệm khí.</p><p class=\"text-base leading-relaxed my-2\">(IV). Cấp điện cho bơm nén khí và đồng hồ đo thời gian, điều chỉnh tốc độ của bơm nén khí thích hợp, chọn đồng hồ đo thời gian hoạt động ở chế độ đo thời gian vật chắn cổng quang điện. Ấn nút Reset trên mặt đồng hồ để đưa số chỉ của đồng hồ về 0.000.</p> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223463905-fig02.png\" alt=\"Bố trí thí nghiệm va chạm mềm: băng đệm khí, hai cổng quang điện, hai xe, đồng hồ đo thời gian hiện số\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trình tự hợp lí: chuẩn bị xe trước (III: lắp tấm cản quang, cân xe), rồi bật thiết bị và đưa đồng hồ về 0 (IV), sau đó bố trí hai xe trên băng đệm khí (I), cuối cùng mới đẩy xe 1 va chạm và đọc thời gian (II).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Thứ tự: (III) - (IV) - (I) - (II).</p><p class=\"text-base leading-relaxed my-2\">Chọn B. Các phương án khác đặt thao tác đọc số hoặc đẩy xe trước khi lắp, cân hoặc bật thiết bị.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 1,
+    "options": [
+     "(III) - (II) - (IV) - (I).",
+     "(III) - (IV) - (I) - (II).",
+     "(I) - (II) - (III) - (IV).",
+     "(IV) - (III) - (I) - (II)."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hãy sắp xếp các bước thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm với dụng cụ được bố trí như hình.</p><p class=\"text-base leading-relaxed my-2\">(I). Đặt xe 2 lên băng đệm khí giữa hai cổng quang điện, đặt xe 1 ở khoảng bên ngoài hai cổng quang điện.</p><p class=\"text-base leading-relaxed my-2\">(II). Đẩy xe 1 va chạm vào xe 2. Lần lượt đọc trên đồng hồ các khoảng thời gian $t_1$, $t'_1$ và ghi vào bảng số liệu.</p><p class=\"text-base leading-relaxed my-2\">(III). Lắp tấm cản quang vào xe và các chốt cắm thích hợp lên xe, sau đó cân khối lượng xe và ghi vào bảng số liệu. Tấm cản quang phải song song với băng đệm khí.</p><p class=\"text-base leading-relaxed my-2\">(IV). Cấp điện cho bơm nén khí và đồng hồ đo thời gian, điều chỉnh tốc độ của bơm nén khí thích hợp, chọn đồng hồ đo thời gian hoạt động ở chế độ đo thời gian vật chắn cổng quang điện. Ấn nút Reset trên mặt đồng hồ để đưa số chỉ của đồng hồ về 0.000.</p> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223463905-fig02.png\" alt=\"Bố trí thí nghiệm va chạm mềm: băng đệm khí, hai cổng quang điện, hai xe, đồng hồ đo thời gian hiện số\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trình tự hợp lí: chuẩn bị xe trước (III: lắp tấm cản quang, cân xe), rồi bật thiết bị và đưa đồng hồ về 0 (IV), sau đó bố trí hai xe trên băng đệm khí (I), cuối cùng mới đẩy xe 1 va chạm và đọc thời gian (II).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Thứ tự: (III) - (IV) - (I) - (II).</p><p class=\"text-base leading-relaxed my-2\">Chọn B. Các phương án khác đặt thao tác đọc số hoặc đẩy xe trước khi lắp, cân hoặc bật thiết bị.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 457891,
+   "tieu_chi": [
+    "B11",
+    "B12",
+    "B3"
+   ],
+   "ly_do": "Ý a ghi tốc độ bằng \"0,315 s\" (sai đơn vị); đề lặp bốn ý a)–d); bảng LaTeX thô; lời giải ghi tắt \"a.\" không có \"Đúng/Sai\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, dụng cụ thí nghiệm được bố trí như hình và thu được bảng số liệu bên dưới. Xác định nhận định sau đây đúng hay sai?</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s = 0,1 m & <strong>Trước va chạm</strong> & <strong>Sau va chạm</strong> & & & & & & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>t</strong>$_{1}$ \\newline \\textit{s} & <strong>v</strong>$_{1}$ \\newline \\textit{m/s} & <strong>p</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>p</strong>$_{2}$ \\newline \\textit{kg.m/s} & <strong>p</strong> \\newline \\textit{kg.m/s} & <strong>t'</strong>$_{1}$ \\newline \\textit{s} & <strong>v'</strong>$_{1}$<strong>= v'</strong>$_{2}$ \\newline \\textit{m/s} & <strong>p'</strong> \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,20 & 0,25 & 0,317 & ? & ? & 0 & ? & ? & 0,145 & ? \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">a) Tốc độ của xe trước va chạm là 0,315 s.</p><p class=\"text-base leading-relaxed my-2\">b) Động lượng của hệ trước va chạm có giá trị bằng 0.</p><p class=\"text-base leading-relaxed my-2\">c) Thời gian mà tấm chắn quang của xe lướt qua cổng quang điện sau va chạm là 0,317 s.</p><p class=\"text-base leading-relaxed my-2\">d) Động lượng của hệ lúc sau có độ lớn là 0,065 kg.m/s.</p> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223463905-fig02.png\" alt=\"Bố trí thí nghiệm va chạm mềm: băng đệm khí, hai cổng quang điện, hai xe, đồng hồ đo thời gian hiện số\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Tốc độ của xe trước va chạm là 0,315 s.",
+      "answer": true
+     },
+     {
+      "text": "Động lượng của hệ trước va chạm có giá trị bằng 0.",
+      "answer": false
+     },
+     {
+      "text": "Thời gian mà tấm chắn quang của xe lướt qua cổng quang điện sau va chạm là 0,317 s.",
+      "answer": false
+     },
+     {
+      "text": "Động lượng của hệ lúc sau có độ lớn là 0,065 kg.m/s.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a. $v_{1}=\\frac{s}{t_{1}}=\\frac{0,1}{0,317}=0,315 m/s.$</p><p class=\"text-base leading-relaxed my-2\">b. $p=p_{1}+p_{2}=m_{1}.v_{1}+0=0,2\\times 0,315=0,063 kg.m/s.$</p><p class=\"text-base leading-relaxed my-2\">c. $t_{1}^{'}=\\frac{s}{v_{1}^{'}}=\\frac{0,1}{0,145}=0,690 s.$</p><p class=\"text-base leading-relaxed my-2\">d. $p'=p_{1}'+p_{2}'=\\left( m_{1}+m_{2} \\right).v_{1}^{'}=\\left( 0,20+0,25 \\right)\\times 0,145=0,065 kg.m/s.$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm mềm, dụng cụ thí nghiệm được bố trí như hình và thu được bảng số liệu bên dưới. Xác định nhận định sau đây đúng hay sai?</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s = 0,1 m</td><td class=\"border border-current px-2 py-1 text-center\"><strong>Trước va chạm</strong></td><td colspan=\"9\" class=\"border border-current px-2 py-1 text-center\"><strong>Sau va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v</strong>$_{1}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{2}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong> <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t'</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{1}$<strong>= v'</strong>$_{2}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong> <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,20</td><td class=\"border border-current px-2 py-1 text-center\">0,25</td><td class=\"border border-current px-2 py-1 text-center\">0,317</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">0,145</td><td class=\"border border-current px-2 py-1 text-center\">?</td></tr></table></div><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223463905-fig02.png\" alt=\"Bố trí thí nghiệm va chạm mềm: băng đệm khí, hai cổng quang điện, hai xe, đồng hồ đo thời gian hiện số\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Tốc độ của xe 1 trước va chạm là $0{,}315\\ \\text{m/s}$.",
+      "answer": true
+     },
+     {
+      "text": "Động lượng của hệ trước va chạm bằng 0.",
+      "answer": false
+     },
+     {
+      "text": "Thời gian tấm chắn quang của xe lướt qua cổng quang điện sau va chạm là $0{,}317\\ \\text{s}$.",
+      "answer": false
+     },
+     {
+      "text": "Động lượng của hệ sau va chạm có độ lớn là $0{,}065\\ \\text{kg·m/s}$.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ $v_1 = \\dfrac{s}{t_1} = \\dfrac{0{,}1}{0{,}317} \\approx 0{,}315\\ \\text{m/s}$; xe 2 đứng yên nên $p_2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $v_1 \\approx 0{,}315\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p = m_1v_1 + 0 = 0{,}20\\cdot 0{,}315 \\approx 0{,}063\\ \\text{kg·m/s}$, khác 0.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $t'_1 = \\dfrac{s}{v'_1} = \\dfrac{0{,}1}{0{,}145} \\approx 0{,}690\\ \\text{s}$; $0{,}317\\ \\text{s}$ là thời gian của xe 1 trước va chạm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p' = (m_1 + m_2)v'_1 = 0{,}45\\cdot 0{,}145 \\approx 0{,}065\\ \\text{kg·m/s}$.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "1": "$p = 0{,}20\\cdot 0{,}315 \\approx 0{,}063\\ \\text{kg·m/s}$.",
+     "2": "$0{,}317\\ \\text{s}$ là thời gian trước va chạm; sau va chạm là $0{,}690\\ \\text{s}$."
+    }
+   }
+  },
+  {
+   "id": 457894,
+   "tieu_chi": [
+    "B8",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề lặp a)–d) và dòng \"e)\" rác; bảng LaTeX thô; lời giải ghi tắt và dính \"\\section{Phần III…\" cuối; ý d chỉ sai vì dấu nên lời giải nói rõ chiều dương.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, dụng cụ thí nghiệm được bố trí như hình và thu được bảng số liệu bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1 sau va chạm. Biết ban đầu hệ 2 vật đứng yên. Xác định nhận định sau đây đúng hay sai?</p><p class=\"text-base leading-relaxed my-2\">\\begin{tabular}{|l|l|l|l|l|l|l|l|l|l|l|} \\hline <strong>Độ dài tấm cản quang</strong> s = 0,15 m & <strong>Trước va chạm</strong> & <strong>Sau va chạm</strong> & & & & & & & & \\\\ \\hline <strong>Lần</strong> & <strong>m</strong>$_{1}$ \\newline \\textit{kg} & <strong>m</strong>$_{2}$ \\newline \\textit{kg} & <strong>p</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>p</strong>$_{2}$ \\newline \\textit{kg.m/s} & <strong>t'</strong>$_{1}$ \\newline \\textit{s} & <strong>t'</strong>$_{2}$ \\newline \\textit{s} & <strong>v'</strong>$_{1}$ \\newline \\textit{m/s} & <strong>v'</strong>$_{2}$ \\newline \\textit{m/s} & <strong>p'</strong>$_{1}$ \\newline \\textit{kg.m/s} & <strong>p'</strong>$_{2}$ \\newline \\textit{kg.m/s} \\\\ \\hline 1 & 0,40 & 0,50 & 0 & 0 & 0,296 & ? & ? & 0,402 & ? & ? \\\\ \\hline \\end{tabular}</p><p class=\"text-base leading-relaxed my-2\">a) Tốc độ của xe 1 sau va chạm là 0,507 m/s.</p><p class=\"text-base leading-relaxed my-2\">b) Thời gian để tấm chắn quang trên xe 2 đi qua cổng quang điện sau va chạm là 0,060 s.</p><p class=\"text-base leading-relaxed my-2\">c) Động lượng của hệ sau va chạm là 0,002 kg.m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Nếu xem hệ là hệ kín, độ biến thiên động lượng của xe 2 trước và sau va chạm là 0,201 kg.m/s.</p><p class=\"text-base leading-relaxed my-2\">e)</p> <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223467095-fig03.png\" alt=\"Bố trí thí nghiệm va chạm đàn hồi: hai xe đặt sát nhau giữa hai cổng quang điện trên băng đệm khí\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Tốc độ của xe 1 sau va chạm là 0,507 m/s.",
+      "answer": true
+     },
+     {
+      "text": "Thời gian để tấm chắn quang trên xe 2 đi qua cổng quang điện sau va chạm là 0,060 s.",
+      "answer": false
+     },
+     {
+      "text": "Động lượng của hệ sau va chạm là 0,002 kg.m/s.",
+      "answer": true
+     },
+     {
+      "text": "Nếu xem hệ là hệ kín, độ biến thiên động lượng của xe 2 trước và sau va chạm là 0,201 kg.m/s.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a. $v_{1}^{'}=\\frac{s}{t_{1}^{'}}=\\frac{0,15}{0,296}=0,507 m/s.$</p><p class=\"text-base leading-relaxed my-2\">b. $t_{2}^{'}=\\frac{s}{v_{2}^{'}}=\\frac{0,15}{0,402}=0,373 s.$</p><p class=\"text-base leading-relaxed my-2\">c. $p^{'}=p_{1}^{'}+p_{2}^{'}=m_{1}.v_{1}^{'}+m_{2}.v_{2}^{'}=0,40\\times 0,507+0,50\\times \\left( -0,402 \\right)=0,002 kg.m/s.$</p><p class=\"text-base leading-relaxed my-2\">d. $\\Delta p_{2}=p_{2}^{'}-p_{2}=0,50\\times \\left( -0,402 \\right)-0=-0,201 kg.m/s.$</p><p class=\"text-base leading-relaxed my-2\">\\section{Phần III. Câu trắc nghiệm</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm xác định động lượng của vật trước và sau va chạm đàn hồi, dụng cụ thí nghiệm được bố trí như hình và thu được bảng số liệu bên dưới. Chọn chiều dương theo chiều chuyển động của xe 1 sau va chạm. Biết ban đầu hệ 2 vật đứng yên. Xác định nhận định sau đây đúng hay sai?</p><div class=\"overflow-x-auto\"><table class=\"border-collapse text-sm my-2 mx-auto\"><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Độ dài tấm cản quang</strong> s = 0,15 m</td><td class=\"border border-current px-2 py-1 text-center\"><strong>Trước va chạm</strong></td><td colspan=\"9\" class=\"border border-current px-2 py-1 text-center\"><strong>Sau va chạm</strong></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\"><strong>Lần</strong></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{1}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>m</strong>$_{2}$ <br><i>kg</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p</strong>$_{2}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t'</strong>$_{1}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>t'</strong>$_{2}$ <br><i>s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{1}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>v'</strong>$_{2}$ <br><i>m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong>$_{1}$ <br><i>kg·m/s</i></td><td class=\"border border-current px-2 py-1 text-center\"><strong>p'</strong>$_{2}$ <br><i>kg·m/s</i></td></tr><tr><td class=\"border border-current px-2 py-1 text-center\">1</td><td class=\"border border-current px-2 py-1 text-center\">0,40</td><td class=\"border border-current px-2 py-1 text-center\">0,50</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">0</td><td class=\"border border-current px-2 py-1 text-center\">0,296</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">0,402</td><td class=\"border border-current px-2 py-1 text-center\">?</td><td class=\"border border-current px-2 py-1 text-center\">?</td></tr></table></div><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/75/1790223467095-fig03.png\" alt=\"Bố trí thí nghiệm va chạm đàn hồi: hai xe đặt sát nhau giữa hai cổng quang điện trên băng đệm khí\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Tốc độ của xe 1 sau va chạm là $0{,}507\\ \\text{m/s}$.",
+      "answer": true
+     },
+     {
+      "text": "Thời gian tấm chắn quang trên xe 2 đi qua cổng quang điện sau va chạm là $0{,}060\\ \\text{s}$.",
+      "answer": false
+     },
+     {
+      "text": "Động lượng của hệ sau va chạm xấp xỉ $0{,}002\\ \\text{kg·m/s}$.",
+      "answer": true
+     },
+     {
+      "text": "Độ biến thiên động lượng của xe 2 trước và sau va chạm là $+0{,}201\\ \\text{kg·m/s}$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương theo xe 1 sau va chạm; $p_1 = p_2 = 0$ (hệ ban đầu đứng yên); $p'_2 = m_2\\cdot(-v'_2) = 0{,}50\\cdot(-0{,}402) = -0{,}201\\ \\text{kg·m/s}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $v'_1 = \\dfrac{s}{t'_1} = \\dfrac{0{,}15}{0{,}296} \\approx 0{,}507\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $t'_2 = \\dfrac{s}{v'_2} = \\dfrac{0{,}15}{0{,}402} \\approx 0{,}373\\ \\text{s}$, không phải $0{,}060\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $p' = 0{,}40\\cdot 0{,}507 - 0{,}201 \\approx 0{,}002\\ \\text{kg·m/s}$ (gần bằng 0 do sai số đo).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Delta p_2 = p'_2 - p_2 = -0{,}201 - 0 = -0{,}201\\ \\text{kg·m/s}$ (âm theo chiều dương đã chọn), không phải $+0{,}201\\ \\text{kg·m/s}$.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "1": "$t'_2 = 0{,}15/0{,}402 \\approx 0{,}373\\ \\text{s}$.",
+     "3": "Xe 2 chuyển động ngược chiều dương nên $\\Delta p_2 = -0{,}201\\ \\text{kg·m/s}$."
+    }
+   }
+  },
+  {
+   "id": 683952,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị dính liền số (\"500g\", \"1kg\") trong đề; tách đơn vị, giữ nguyên đáp án.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 3,
+    "options": [
+     "2 m/s",
+     "1,5 m/s",
+     "3 m/s",
+     "1 m/s"
+    ],
+    "question": "Một vật có khối lượng 500g chuyển động với vận tốc 3 m/s đến va chạm với một vật có khối lượng 1kg đang đứng yên. Sau va chạm, 2 vật dính vào nhau và cùng chuyển động với vận tốc bao nhiêu?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Va chạm mềm: hệ kín theo phương chuyển động nên động lượng bảo toàn, sau va chạm hai vật cùng vận tốc: $m_1v_1=(m_1+m_2)v$.</p><p class=\"text-base leading-relaxed my-2\">$m_1=0{,}5$ kg; $m_2=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{m_1v_1}{m_1+m_2}=\\dfrac{0{,}5\\cdot3}{1{,}5}=1$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2 m/s là $3\\cdot\\dfrac{m_2}{m_1+m_2}$, nhầm khối lượng vật đứng yên vào tử số. 1,5 m/s là $m_1v_1=1{,}5$ kg.m/s mà chưa chia cho tổng khối lượng. 3 m/s là giữ nguyên vận tốc ban đầu, trong khi khối lượng tăng nên vận tốc phải giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 3,
+    "options": [
+     "2 m/s",
+     "1,5 m/s",
+     "3 m/s",
+     "1 m/s"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $500\\ \\text{g}$ chuyển động với vận tốc $3\\ \\text{m/s}$ đến va chạm với một vật có khối lượng $1\\ \\text{kg}$ đang đứng yên. Sau va chạm, hai vật dính vào nhau và cùng chuyển động với vận tốc bao nhiêu?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Va chạm mềm: hệ kín theo phương chuyển động nên động lượng bảo toàn, sau va chạm hai vật cùng vận tốc: $m_1v_1=(m_1+m_2)v$.</p><p class=\"text-base leading-relaxed my-2\">$m_1=0{,}5$ kg; $m_2=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{m_1v_1}{m_1+m_2}=\\dfrac{0{,}5\\cdot3}{1{,}5}=1$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2 m/s là $3\\cdot\\dfrac{m_2}{m_1+m_2}$, nhầm khối lượng vật đứng yên vào tử số. 1,5 m/s là $m_1v_1=1{,}5$ kg.m/s mà chưa chia cho tổng khối lượng. 3 m/s là giữ nguyên vận tốc ban đầu, trong khi khối lượng tăng nên vận tốc phải giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1532323,
+   "tieu_chi": [
+    "B6",
+    "B12"
+   ],
+   "ly_do": "Phương án A, B kèm mệnh đề \"vì…\" còn C, D không (cấu trúc lệch); gọn bốn phương án cùng dạng; thêm \"Sai vì\" vào lời giải.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 3,
+    "options": [
+     "chỉ khối lượng xe 1, vì xe 1 là xe chạy ban đầu",
+     "chỉ khối lượng xe 2, vì xe 2 nhận va chạm",
+     "hiệu hai khối lượng của xe",
+     "tổng khối lượng của hai xe"
+    ],
+    "question": "Sau va chạm mềm hai xe dính nhau và chạy qua cổng quang. Khi tính động lượng $p'$ sau va chạm, khối lượng cần dùng là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai xe dính nhau cùng chuyển động với vận tốc $v'$ nên $p'=(m_1+m_2)v'$. Chỉ lấy một xe là lỗi hay gặp.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 3,
+    "options": [
+     "chỉ khối lượng xe 1",
+     "chỉ khối lượng xe 2",
+     "hiệu hai khối lượng của hai xe",
+     "tổng khối lượng của hai xe"
+    ],
+    "question": "Sau va chạm mềm hai xe dính nhau và chạy qua cổng quang. Khi tính động lượng $p'$ sau va chạm, khối lượng cần dùng là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai xe dính nhau cùng chuyển động với vận tốc $v'$ nên khối lượng chuyển động là $m_1 + m_2$ và $p' = (m_1 + m_2)v'$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì chỉ tính xe 1, bỏ quên xe 2 cũng chuyển động.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì chỉ tính xe 2, bỏ quên xe 1.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì động lượng cùng chiều thì khối lượng cộng chứ không trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "A": "Bỏ quên khối lượng xe 2.",
+     "B": "Bỏ quên khối lượng xe 1.",
+     "C": "Khối lượng cộng, không trừ."
+    }
+   }
+  },
+  {
+   "id": 1540058,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu phủ định \"không được bảo toàn\" chưa in đậm chữ không.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 0,
+    "options": [
+     "Vận tốc mỗi vật.",
+     "Động lượng của hệ.",
+     "Cơ năng của hệ.",
+     "Động năng của hệ."
+    ],
+    "question": "Trong va chạm đàn hồi của hệ gồm hai vật, đại lượng nào sau đây không được bảo toàn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Va chạm đàn hồi là va chạm trong đó tổng động năng của hệ được bảo toàn, và hệ kín nên động lượng của hệ cũng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Với hệ kín, định luật bảo toàn động lượng: $\\vec{p}_1 + \\vec{p}_2 = \\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Với va chạm đàn hồi, định luật bảo toàn động năng: $W_{d1} + W_{d2} = \\text{const}$. Vì không có ma sát hay mất mát năng lượng khác nên cơ năng của hệ cũng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc của từng vật thay đổi sau va chạm (chẳng hạn một vật có thể đứng yên, vật kia bật ngược lại), nên vận tốc mỗi vật không được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đại lượng không được bảo toàn là <b>vận tốc mỗi vật</b>, đáp án <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 0,
+    "options": [
+     "Vận tốc mỗi vật.",
+     "Động lượng của hệ.",
+     "Cơ năng của hệ.",
+     "Động năng của hệ."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Trong va chạm đàn hồi của hệ gồm hai vật, đại lượng nào sau đây <strong>không</strong> được bảo toàn?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Va chạm đàn hồi là va chạm trong đó tổng động năng của hệ được bảo toàn, và hệ kín nên động lượng của hệ cũng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Với hệ kín, định luật bảo toàn động lượng: $\\vec{p}_1 + \\vec{p}_2 = \\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Với va chạm đàn hồi, định luật bảo toàn động năng: $W_{d1} + W_{d2} = \\text{const}$. Vì không có ma sát hay mất mát năng lượng khác nên cơ năng của hệ cũng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc của từng vật thay đổi sau va chạm (chẳng hạn một vật có thể đứng yên, vật kia bật ngược lại), nên vận tốc mỗi vật không được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đại lượng không được bảo toàn là <b>vận tốc mỗi vật</b>, đáp án <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551854,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Nội dung và 2 Đ – 2 S ổn; lời giải một đoạn chung chưa nêu Đúng/Sai từng ý a)–d) theo quy tắc lời giải.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "Trên ray đệm khí, hai xe cùng khối lượng, đầu xe gắn vòng lò xo lá. Xe 2 đứng yên, đẩy xe 1 tới va vào: xe 1 gần như dừng hẳn, xe 2 lao đi với tốc độ gần bằng tốc độ xe 1 lúc đầu.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Va chạm này gần với va chạm đàn hồi.",
+      "answer": true
+     },
+     {
+      "text": "Trong va chạm đàn hồi, tổng động năng của hệ được giữ nguyên.",
+      "answer": true
+     },
+     {
+      "text": "Vì hai xe rời nhau sau va chạm nên động lượng của hệ không còn được bảo toàn.",
+      "answer": false
+     },
+     {
+      "text": "Nếu thay lò xo bằng sáp để hai xe dính nhau thì động năng của hệ vẫn giữ nguyên.",
+      "answer": false
+     }
+    ],
+    "explanation": "Hai xe rời nhau, hình dạng phục hồi, giữ động năng: va chạm đàn hồi. Cả va chạm mềm lẫn đàn hồi đều bảo toàn động lượng; va chạm mềm (dính nhau) làm động năng giảm.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Hai xe rời nhau, lò xo phục hồi và động năng chuyển gần trọn sang xe 2, đúng dấu hiệu va chạm đàn hồi.",
+     "1": "Tổng động năng giữ nguyên chính là định nghĩa của va chạm đàn hồi trong bài.",
+     "2": "Hai vật rời nhau hay dính nhau không ảnh hưởng; hệ kín thì động lượng bảo toàn trong mọi loại va chạm.",
+     "3": "Dính nhau là va chạm mềm, một phần động năng biến thành nhiệt và biến dạng nên động năng giảm."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "Trên ray đệm khí, hai xe cùng khối lượng, đầu xe gắn vòng lò xo lá. Xe 2 đứng yên, đẩy xe 1 tới va vào: xe 1 gần như dừng hẳn, xe 2 lao đi với tốc độ gần bằng tốc độ xe 1 lúc đầu.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Va chạm này gần với va chạm đàn hồi.",
+      "answer": true
+     },
+     {
+      "text": "Trong va chạm đàn hồi, tổng động năng của hệ được giữ nguyên.",
+      "answer": true
+     },
+     {
+      "text": "Vì hai xe rời nhau sau va chạm nên động lượng của hệ không còn được bảo toàn.",
+      "answer": false
+     },
+     {
+      "text": "Nếu thay lò xo bằng sáp để hai xe dính nhau thì động năng của hệ vẫn giữ nguyên.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai xe cùng khối lượng, xe 1 gần như dừng, xe 2 lao đi với tốc độ gần bằng tốc độ ban đầu của xe 1: hai xe rời nhau và gần như bảo toàn động năng.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai xe rời nhau, động năng gần như giữ nguyên nên va chạm gần với va chạm đàn hồi.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Va chạm đàn hồi bảo toàn tổng động năng của hệ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hệ kín thì động lượng bảo toàn trong mọi loại va chạm, kể cả khi hai xe rời nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai xe dính nhau là va chạm mềm: một phần động năng biến thành nhiệt và biến dạng nên động năng giảm.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Hai xe rời nhau, lò xo phục hồi và động năng chuyển gần trọn sang xe 2, đúng dấu hiệu va chạm đàn hồi.",
+     "1": "Tổng động năng giữ nguyên chính là định nghĩa của va chạm đàn hồi trong bài.",
+     "2": "Hai vật rời nhau hay dính nhau không ảnh hưởng; hệ kín thì động lượng bảo toàn trong mọi loại va chạm.",
+     "3": "Dính nhau là va chạm mềm, một phần động năng biến thành nhiệt và biến dạng nên động năng giảm."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551863,
+   "tieu_chi": [
+    "B6",
+    "B12"
+   ],
+   "ly_do": "Phương án D kèm mệnh đề \"vì…\" còn A–C không (lệch cấu trúc); lời giải dẫn \"khớp thí nghiệm ray đệm khí lần đo 1\" (không có trong đề) và thiếu \"Sai vì…\", dòng chốt.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 1,
+    "options": [
+     "bằng vận tốc ban đầu của vật 1",
+     "bằng một nửa vận tốc ban đầu của vật 1",
+     "bằng hai lần vận tốc ban đầu của vật 1",
+     "bằng không vì hai vật dính vào nhau"
+    ],
+    "question": "Vật 1 va chạm mềm với vật 2 cùng khối lượng đang đứng yên. Vận tốc chung ngay sau va chạm",
+    "difficulty": "de",
+    "explanation": "Với $m_2 = m_1$: $v = \\dfrac{m_1v_1}{2m_1} = \\dfrac{v_1}{2}$, khớp thí nghiệm ray đệm khí lần đo 1.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Khối lượng chuyển động gấp đôi mà giữ nguyên vận tốc thì động lượng tự nhân đôi, vô lí.",
+     "C": "Vận tốc tăng khi khối lượng tăng sẽ làm động lượng sau gấp bốn lần trước, vi phạm bảo toàn.",
+     "D": "Dính nhau không làm mất động lượng; hệ vẫn mang động lượng của vật 1 nên phải chuyển động."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "answer": 1,
+    "options": [
+     "bằng vận tốc ban đầu của vật 1",
+     "bằng một nửa vận tốc ban đầu của vật 1",
+     "bằng hai lần vận tốc ban đầu của vật 1",
+     "bằng không"
+    ],
+    "question": "Vật 1 va chạm mềm với vật 2 cùng khối lượng đang đứng yên. Vận tốc chung ngay sau va chạm",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Va chạm mềm: $m_1v_1 = (m_1 + m_2)v$ với $m_2 = m_1$ nên $v = \\dfrac{m_1v_1}{2m_1} = \\dfrac{v_1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì khối lượng chuyển động gấp đôi mà vận tốc giữ nguyên thì động lượng tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì vận tốc gấp đôi, khối lượng gấp đôi cho động lượng gấp bốn lần ban đầu.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì hệ vẫn mang động lượng của vật 1 nên sau va chạm phải chuyển động.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Khối lượng chuyển động gấp đôi mà giữ nguyên vận tốc thì động lượng tự nhân đôi, vô lí.",
+     "C": "Vận tốc tăng khi khối lượng tăng sẽ làm động lượng sau gấp bốn lần trước, vi phạm bảo toàn.",
+     "D": "Dính nhau không làm mất động lượng; hệ vẫn mang động lượng của vật 1 nên phải chuyển động."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551867,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Nội dung và 2 Đ – 2 S ổn; lời giải một đoạn chung chưa nêu Đúng/Sai từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "Hai vật $m_1$, $m_2$ chuyển động trên cùng một đường thẳng với vận tốc $v_1$, $v_2$ rồi va chạm mềm. Vận tốc chung sau va chạm: $v = \\dfrac{m_1v_1 + m_2v_2}{m_1 + m_2}$.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Công thức được suy ra từ $m_1v_1 + m_2v_2 = (m_1 + m_2)v$.",
+      "answer": true
+     },
+     {
+      "text": "$v_1$, $v_2$, $v$ là giá trị đại số, mang dấu theo chiều dương đã chọn.",
+      "answer": true
+     },
+     {
+      "text": "Khi hai vật chạy ngược chiều nhau, luôn thế cả $v_1$ và $v_2$ là số dương.",
+      "answer": false
+     },
+     {
+      "text": "Nếu tính ra $v \\lt 0$ thì sau va chạm hai vật chuyển động theo chiều dương đã chọn.",
+      "answer": false
+     }
+    ],
+    "explanation": "Công thức suy từ bảo toàn động lượng với hai vật dính nhau; các vận tốc là đại số. Vật ngược chiều dương mang dấu âm, và $v \\lt 0$ nghĩa là đi ngược chiều dương.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Sau va chạm mềm hai vật chung vận tốc $v$ nên tổng động lượng sau đúng là $(m_1 + m_2)v$.",
+     "1": "Bài ghi rõ cả ba vận tốc là giá trị đại số: cùng chiều dương thì dương, ngược chiều thì âm.",
+     "2": "Khi chạy ngược chiều, một vật đi ngược chiều dương nên vận tốc của nó phải mang dấu âm.",
+     "3": "Dấu âm của kết quả cho biết hai vật chuyển động ngược với chiều dương đã chọn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Va chạm mềm, va chạm đàn hồi",
+    "question": "Hai vật $m_1$, $m_2$ chuyển động trên cùng một đường thẳng với vận tốc $v_1$, $v_2$ rồi va chạm mềm. Vận tốc chung sau va chạm: $v = \\dfrac{m_1v_1 + m_2v_2}{m_1 + m_2}$.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Công thức được suy ra từ $m_1v_1 + m_2v_2 = (m_1 + m_2)v$.",
+      "answer": true
+     },
+     {
+      "text": "$v_1$, $v_2$, $v$ là giá trị đại số, mang dấu theo chiều dương đã chọn.",
+      "answer": true
+     },
+     {
+      "text": "Khi hai vật chạy ngược chiều nhau, luôn thế cả $v_1$ và $v_2$ là số dương.",
+      "answer": false
+     },
+     {
+      "text": "Nếu tính ra $v \\lt 0$ thì sau va chạm hai vật chuyển động theo chiều dương đã chọn.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vật dính nhau sau va chạm nên bảo toàn động lượng: $m_1v_1 + m_2v_2 = (m_1 + m_2)v$; các vận tốc là giá trị đại số theo chiều dương đã chọn.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Công thức suy trực tiếp từ bảo toàn động lượng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Vật cùng chiều dương mang dấu dương, ngược chiều dương mang dấu âm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khi hai vật chạy ngược chiều, vật đi ngược chiều dương phải mang dấu âm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v \\lt 0$ nghĩa là hai vật chuyển động ngược chiều dương đã chọn.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Sau va chạm mềm hai vật chung vận tốc $v$ nên tổng động lượng sau đúng là $(m_1 + m_2)v$.",
+     "1": "Bài ghi rõ cả ba vận tốc là giá trị đại số: cùng chiều dương thì dương, ngược chiều thì âm.",
+     "2": "Khi chạy ngược chiều, một vật đi ngược chiều dương nên vận tốc của nó phải mang dấu âm.",
+     "3": "Dấu âm của kết quả cho biết hai vật chuyển động ngược với chiều dương đã chọn."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

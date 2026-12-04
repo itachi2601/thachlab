@@ -1,0 +1,596 @@
+[
+ {
+  "id": 585127,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Câu \"Biết có chu kì bán rã\" thiếu chủ ngữ; hằng số viết \"N=6,022.10^{23}\" trong $…$ không {,}; \"làm tròn đến phần nguyên\" chưa theo cách ghi đề Bộ.",
+  "moi": {
+   "question": "Một bệnh nhân ung thư tuyến giáp được tiêm một liều thuốc chứa 20 mg đồng vị phóng xạ ${}_{53}^{131}I$ có chu kì bán rã 8 ngày. Cho $N_A = 6{,}022\\cdot 10^{23}$ mol$^{-1}$; $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq. Độ phóng xạ của liều thuốc trên là bao nhiêu Ci (làm tròn kết quả đến chữ số hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 590958,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Số \"5,081.{10}^{-11}\", \"1,58.{10}^5\" không {,}; lời giải chữ thường \"a) đúng\" tách dòng, có ô công thức rỗng \"$$\", thiếu \"chứ không phải\".",
+  "moi": {
+   "question": "Hình sau mô tả sơ đồ hoạt động đơn giản hóa của cảm biến khói ion hóa. Nguồn phóng xạ  $\\alpha$  từ chất phóng xạ Americium  ${}_{95}^{241}{Am}$  có hằng số phóng xạ  $\\lambda = 5{,}081\\cdot 10^{-11}$ s$^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hóa không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu.<br>Nếu có khói bay vào giữa hai bản kim loại, các ion trong này sẽ kết hợp với những phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo cháy. Lấy 1 năm có 365 ngày; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045547338-hinh-12.webp\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Tia  $\\alpha$  phát ra từ nguồn phóng xạ bị lệch về phía bản kim loại nhiễm điện âm.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì bán rã của Americium ${}_{95}^{241}Am$ là $1{,}58\\cdot 10^{5}$ ngày.",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của nguồn Americium ${}_{95}^{241}Am$ có khối lượng 0,125 µg là 11,3 kBq.",
+     "answer": false
+    },
+    {
+     "text": "Sau khi sử dụng 15 năm, độ phóng xạ của nguồn Americium ${}_{95}^{241}Am$ trong cảm biến giảm còn $3{,}47\\%$ so với độ phóng xạ ban đầu lúc mới mua.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hạt $\\alpha$ mang điện dương nên trong điện trường giữa hai bản bị lệch về phía bản nhiễm điện âm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac{\\ln 2}{\\lambda}=\\dfrac{\\ln 2}{5{,}081\\cdot 10^{-11}}\\approx 1{,}364\\cdot 10^{10}$ s $\\approx 1{,}58\\cdot 10^{5}$ ngày.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $N=\\dfrac{m}{M}N_A=\\dfrac{0{,}125\\cdot 10^{-6}}{241}\\cdot 6{,}02\\cdot 10^{23}\\approx 3{,}12\\cdot 10^{14}$ hạt; $H=\\lambda N=5{,}081\\cdot 10^{-11}\\cdot 3{,}12\\cdot 10^{14}\\approx 15{,}9$ kBq chứ không phải 11,3 kBq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{H}{H_0}=2^{-t/T}=2^{-15\\cdot 365/(1{,}58\\cdot 10^{5})}\\approx 0{,}976=97{,}6\\%$: độ phóng xạ còn 97,6% chứ không phải 3,47%.</p>"
+  }
+ },
+ {
+  "id": 594375,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề dài kể lịch sử máy gia tốc; dùng Ci nhưng không cho 1 Ci = 3,7.10^10 Bq. Nhiễu đã kiểm đúng 3 lỗi đổi đơn vị. Cùng dữ kiện #651023 (trả lời ngắn).",
+  "moi": {
+   "question": "Trước khi có máy gia tốc, các bệnh viện dùng nguồn phát tia gamma ${}_{27}^{60}Co$ (chu kì bán rã 5,27 năm, mỗi năm xem như có 365 ngày) để tiêu diệt tế bào ung thư. Biết $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq. Số hạt nhân ${}_{27}^{60}Co$ trong một nguồn có độ phóng xạ 5 800 Ci xấp xỉ bằng"
+  }
+ },
+ {
+  "id": 594379,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý a) chép nguyên đoạn mô tả nguyên lí dài 5 câu, lẫn \"con lăn\"/\"con quay\"; lời giải chép lại ý a), chữ thường, có dòng rỗng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi lá vật liệu dày hơn độ dày tiêu chuẩn, độ phóng xạ tới đầu thu giảm nên tín hiệu đầu thu thay đổi; hệ thống điều khiển điều chỉnh vị trí con quay cán để đưa độ dày về giá trị $d_0$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu người ta cài đặt máy để cán được lá thép có độ dày 8 mm thì độ phóng xạ khi qua lá thép sẽ giảm 10 lần.",
+     "answer": false
+    },
+    {
+     "text": "Khi độ dày lá thép thay đổi từ 6 mm sang 8 mm thì độ phóng xạ tới đầu thu sẽ giảm 2 lần.",
+     "answer": true
+    },
+    {
+     "text": "Nếu thay nguồn phóng xạ mới bằng một nguồn cùng loại đã sử dụng một khoảng thời gian bằng chu kì bán rã của nguồn phóng xạ và giữ nguyên tín hiệu ở đầu thu đã cài đặt để sản xuất lá thép có độ dày tiêu chuẩn  $d_0$  thì độ dày  $d_3$  của lá vật liệu được sản xuất ra sẽ bằng 4 mm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Lá dày hơn hấp thụ nhiều tia hơn nên độ phóng xạ tới đầu thu giảm; tín hiệu lệch khỏi mức đặt, máy tính điều chỉnh con quay cán cho tới khi độ dày trở về $d_0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n_1=n_0^{d_1/d_0}=8^{8/6}=16$ lần chứ không phải 10 lần.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Độ phóng xạ tới đầu thu: $H_1=\\dfrac{H_0}{8}$ (6 mm) và $H_2=\\dfrac{H_0}{16}$ (8 mm) nên $\\dfrac{H_1}{H_2}=2$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nguồn đã dùng một chu kì bán rã còn $\\dfrac{H_0}{2}$. Giữ tín hiệu đầu thu bằng $\\dfrac{H_0}{8}$: $\\dfrac{H_0}{2\\cdot 8^{d_3/6}}=\\dfrac{H_0}{8}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 8^{d_3/6}=4=8^{2/3}$ nên $d_3=4$ mm.</p>"
+  }
+ },
+ {
+  "id": 596126,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #602337 (cùng pin Pu-238 2,5 Ci 1974, cùng ý khối lượng 0,15 g); ý c \"giảm đi 0,71 lần\" mơ hồ, lời giải d sai (87,7 năm). Giữ #602337."
+ },
+ {
+  "id": 598416,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Sai chính tả tên nguyên tố \"Technitium/technitium\" (đúng technetium); số liệu và đáp số 2,05 ng đã kiểm.",
+  "moi": {
+   "question": "Technetium  ${}_{43}^{99}Tc$ là đồng vị phóng xạ đánh dấu được sử dụng trong chẩn đoán và điều trị các bệnh liên quan đến tuyến giáp, cơ tim, phổi, gan... Một bệnh nhân được tiêm liều dược chất chứa technetium  ${}_{43}^{99}Tc$ với độ phóng xạ 400 MBq. Cho chu kì bán rã của technetium  ${}_{43}^{99}Tc$ là 6,01 giờ. Khối lượng chất technetium  ${}_{43}^{99}Tc$ có trong liều dược chất phóng xạ đó là bao nhiêu nanogram (kết quả làm tròn đến hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 601176,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B1",
+   "B11"
+  ],
+  "ly_do": "Câu mở \"Năm 1910 … được đưa ra\" hỏi kèm năm lịch sử, câu sai ngữ pháp \"đơn vị đo phóng xạ được là\"; nhiễu đã ứng lỗi thật.",
+  "moi": {
+   "question": "Đơn vị curie (Ci) được định nghĩa là độ phóng xạ của 1,00 g radium ${}_{88}^{226}Ra$ (chu kì bán rã 1580 năm), $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq. Số phân rã của một mẫu radium ${}_{88}^{226}Ra$ có độ phóng xạ 2 mCi trong 2 giây xấp xỉ bằng"
+  }
+ },
+ {
+  "id": 601187,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề kể chuyện chuối, tennis không cần; ý c) ghi hỏng \"4019K … s-1\", ý d) lẫn \"potassium µ\" và hằng số nằm trong ý.",
+  "moi": {
+   "question": "Potassium trong chuối tồn tại ở ba đồng vị ${}_{19}^{39}K$, ${}_{19}^{40}K$, ${}_{19}^{41}K$; trong đó ${}_{19}^{39}K$ và ${}_{19}^{41}K$ là đồng vị bền, ${}_{19}^{40}K$ là đồng vị phóng xạ với chu kì bán rã $1{,}28\\cdot 10^{9}$ năm. Lấy 1 năm có 365 ngày, $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$, khối lượng mol của ${}_{19}^{40}K$ là 40 g/mol.",
+   "statements": [
+    {
+     "text": "Các đồng vị của potassium đều có 19 proton.",
+     "answer": true
+    },
+    {
+     "text": "Các đồng vị của potassium đều có 21 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Hằng số phóng xạ của ${}_{19}^{40}K$ là $1{,}48\\cdot 10^{-12}$ s$^{-1}$.",
+     "answer": false
+    },
+    {
+     "text": "Độ phóng xạ của 59 µg ${}_{19}^{40}K$ xấp xỉ 15 Bq.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 601547,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý c) dùng Ci nhưng đề không cho quy đổi; ý b) ghi \"s–1\"; lời giải lặp nhãn \"a) sai\" rồi \"a) Sai.\", dòng rỗng, thiếu \"chứ không phải\".",
+  "moi": {
+   "question": "Iodine  ${}_{53}^{131}I$ là chất phóng xạ beta có chu kì bán rã 8,0 ngày, được sử dụng để điều trị các bệnh lý tuyến giáp vì các tế bào tuyến giáp có xu hướng hấp thụ iodine. Sau khi vào cơ thể,  ${}_{53}^{131}I$ chủ yếu đi đến tuyến giáp mà không đến các cơ quan khác của cơ thể và phát ra bức xạ beta tiêu diệt các tế bào tuyến giáp (trong đó có tế bào bất thường) nhưng không ảnh hưởng nhiều đến các mô của cơ quan khác trong cơ thể. Một bệnh nhân ung thư tuyến giáp có liều dùng cho một lần xạ trị là 9,2 µg ${}_{53}^{131}I$. Biết $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$.",
+   "statements": [
+    {
+     "text": "Sau khi uống  ${}_{53}^{131}I$ bệnh nhân có thể tiếp xúc gần với mọi người không cần cách li.",
+     "answer": false
+    },
+    {
+     "text": "Hằng số phóng xạ của ${}_{53}^{131}I$ là $1{,}0\\cdot 10^{-6}$ s$^{-1}$ (lấy 2 chữ số có nghĩa).",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ ban đầu của  ${}_{53}^{131}I$ trong cơ thể người bệnh là 1,1 Ci (lấy 2 chữ số có nghĩa).",
+     "answer": true
+    },
+    {
+     "text": "Sau 5 ngày lượng  ${}_{53}^{131}I$ còn lại trong cơ thể người bệnh là 6,3 µg (lấy 2 chữ số có nghĩa).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Sau khi uống ${}_{53}^{131}I$, cơ thể bệnh nhân phát ra bức xạ nên cần cách li, hạn chế tiếp xúc gần với người khác.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{8\\cdot 86400}\\approx 1{,}0\\cdot 10^{-6}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H_0=\\lambda\\dfrac{m}{M}N_A=1{,}0\\cdot 10^{-6}\\cdot\\dfrac{9{,}2\\cdot 10^{-6}}{131}\\cdot 6{,}02\\cdot 10^{23}\\approx 4{,}24\\cdot 10^{10}$ Bq $\\approx 1{,}1$ Ci.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $m=m_0\\cdot 2^{-t/T}=9{,}2\\cdot 2^{-5/8}\\approx 6{,}0$ µg chứ không phải 6,3 µg.</p>"
+  }
+ },
+ {
+  "id": 602337,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Ý c) chứa cả bối cảnh + hằng số và đáp 43,3 năm chỉ đúng khi làm tròn √0,5 ≈ 0,71 (đúng 43,85); ý b) chỉ đọc chữ trên hình; N_A ghi sai 6,2. Đưa dữ kiện lên đề, viết lại b, d.",
+  "moi": {
+   "question": "Pin nguyên tử dùng năng lượng phân rã phóng xạ, hoạt động được lâu dài khi nguồn phóng xạ có chu kì bán rã lớn. Hình bên là một pin nguyên tử dùng cho thiết bị điều hoà nhịp tim, trên vỏ ghi PU-238 2,5 Ci 1974. Suất điện động của pin tỉ lệ thuận với độ phóng xạ, công suất của pin tỉ lệ với bình phương suất điện động; người ta thay pin khi công suất giảm còn 50% giá trị ban đầu. Biết chu kì bán rã của $^{238}Pu$ là 87,7 năm; 1 năm có 365 ngày; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$; $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045712016-hinh-17.jpg\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Thông số 2,5 Ci cho biết độ phóng xạ của nguồn $^{238}Pu$ tại thời điểm đưa vào pin (năm 1974).",
+     "answer": true
+    },
+    {
+     "text": "Khi công suất pin giảm còn 50% thì suất điện động của pin cũng giảm còn 50% giá trị ban đầu.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng $^{238}Pu$ đưa vào pin xấp xỉ 0,15 g.",
+     "answer": true
+    },
+    {
+     "text": "Người bệnh cần mổ thay pin sau khoảng 87,7 năm kể từ khi lắp pin.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ci là đơn vị độ phóng xạ; 2,5 Ci là độ phóng xạ của nguồn lúc chế tạo pin năm 1974.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $P\\sim E^2$ nên $P=0{,}5P_0$ thì $E=\\sqrt{0{,}5}E_0\\approx 0{,}71E_0$, suất điện động còn khoảng 71% chứ không phải 50%.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N=\\dfrac{H}{\\lambda}=\\dfrac{2{,}5\\cdot 3{,}7\\cdot 10^{10}\\cdot 87{,}7\\cdot 365\\cdot 86400}{\\ln 2}\\approx 3{,}69\\cdot 10^{20}$ hạt; $m=\\dfrac{N}{N_A}\\cdot 238\\approx 0{,}15$ g.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E\\sim H$ nên cần $H=\\dfrac{H_0}{\\sqrt 2}=H_0\\cdot 2^{-1/2}$, tức $t=\\dfrac{T}{2}\\approx 43{,}9$ năm chứ không phải 87,7 năm (87,7 năm ứng với độ phóng xạ còn một nửa).</p>",
+   "distractorNotes": {
+    "1": "Quên công suất tỉ lệ bình phương suất điện động; suất điện động còn √0,5 ≈ 71%.",
+    "3": "Coi công suất giảm một nửa khi độ phóng xạ giảm một nửa; đúng là t = T/2 ≈ 43,9 năm."
+   }
+  }
+ },
+ {
+  "id": 606021,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B1",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Năm phóng 1989 và chặng bay không cần; \"$11,0 kg^{238}Pu$\" ghi hỏng thành lũy thừa của kg; lời giải dùng 365,25 ngày trong khi đề không nêu.",
+  "moi": {
+   "question": "Tàu thăm dò không gian Galileo dùng nguồn năng lượng là 11,0 kg $^{238}Pu$. Năng lượng điện trên tàu được tạo ra theo phương pháp nhiệt điện: mỗi hạt nhân $^{238}Pu$ phân rã phóng ra hạt $\\alpha$ có động năng 5,59 MeV, toàn bộ động năng này chuyển hoá thành nhiệt khi hạt $\\alpha$ dừng lại trong khối plutonium và lớp vỏ bảo vệ. Biết $^{238}Pu$ có khối lượng mol 238 g/mol, chu kì bán rã 87,7 năm; 1 năm có 365 ngày; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$; $1$ MeV $= 1{,}6\\cdot 10^{-13}$ J. Bỏ qua năng lượng từ hạt nhân con.",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của $^{238}Pu$ là $2{,}5\\cdot 10^{-10}$ s$^{-1}$.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm ban đầu, nguồn năng lượng của tàu có công suất phát nhiệt là 6,2 kW.",
+     "answer": true
+    },
+    {
+     "text": "Sau 12 năm hoạt động, nguồn năng lượng của tàu có công suất phát nhiệt là 5,7 kW.",
+     "answer": true
+    },
+    {
+     "text": "Vì cùng phát ra tia phóng xạ  $\\alpha$  nên có thể thay thế nguồn phóng xạ  ${}^{238}Pu$  trên bằng nguồn phóng xạ  ${}^{232}Th$  có chu kì bán rã 14,05 tỷ năm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{\\ln2}{T}=\\dfrac{\\ln2}{87{,}7\\cdot365\\cdot86400}\\approx2{,}5\\cdot10^{-10}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_0=\\dfrac{11000}{238}\\cdot 6{,}02\\cdot 10^{23}\\approx2{,}78\\cdot10^{25}$ hạt, $H_0=\\lambda N_0\\approx6{,}97\\cdot10^{15}$ Bq; $P_0=H_0\\cdot5{,}59\\cdot1{,}6\\cdot10^{-13}\\approx6{,}2\\cdot10^3$ W $=6{,}2$ kW.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Công suất tỉ lệ với độ phóng xạ: $P=P_0\\cdot2^{-t/T}=6{,}23\\cdot2^{-12/87{,}7}\\approx5{,}7$ kW.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cùng phát $\\alpha$ chưa đủ; công suất tỉ lệ với $\\lambda=\\dfrac{\\ln2}{T}$. $^{232}Th$ có $T$ lớn gấp khoảng $1{,}6\\cdot10^8$ lần nên cùng khối lượng chỉ cho công suất cỡ $4\\cdot10^{-5}$ W, không thể thay nguồn 6,2 kW.</p>"
+  }
+ },
+ {
+  "id": 608069,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đơn vị dính trong công thức \"$2,00 g/l$\", \"$2,50kBq/l$\", lỗi \"hàng phần phần mười\", ngắt <br> giữa câu; lời giải có \"10^{°}\" hỏng, thiếu dòng Đáp số.",
+  "moi": {
+   "question": "Sữa bò chứa potassium với nồng độ 2,00 g/l, trong đó đồng vị phóng xạ ${}_{19}^{40}K$ chiếm $0{,}0117\\%$ khối lượng potassium, chu kì bán rã $1{,}25\\cdot 10^{9}$ năm. Sau tai nạn nhà máy điện hạt nhân Chernobyl, đồng vị phóng xạ ${}_{53}^{131}I$ (chu kì bán rã 8,02 ngày) phát tán vào khí quyển, theo mưa nhiễm vào cỏ và xuất hiện trong sữa bò. Độ phóng xạ của ${}_{53}^{131}I$ trong sữa bò đo được lúc đó là 2,50 kBq/l. Lấy khối lượng mol (g/mol) bằng số khối; 1 năm có 365 ngày; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$. Sau bao nhiêu ngày thì độ phóng xạ trong sữa bò do ${}_{53}^{131}I$ giảm xuống bằng độ phóng xạ do ${}_{19}^{40}K$ (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045767632-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét 1 lít sữa. Độ phóng xạ của K-40 coi như không đổi (chu kì bán rã rất lớn), còn của I-131 giảm theo $H=H_0\\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$m_K=0{,}0117\\%\\cdot 2{,}00=2{,}34\\cdot 10^{-4}$ g nên $N_K=\\dfrac{2{,}34\\cdot 10^{-4}}{40}\\cdot 6{,}02\\cdot 10^{23}\\approx 3{,}52\\cdot 10^{18}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$H_K=\\dfrac{\\ln 2}{1{,}25\\cdot 10^{9}\\cdot 365\\cdot 86400}\\cdot 3{,}52\\cdot 10^{18}\\approx 61{,}9$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$61{,}9=2{,}50\\cdot 10^{3}\\cdot 2^{-t/8{,}02}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=8{,}02\\cdot\\log_2\\dfrac{2500}{61{,}9}\\approx 42{,}8$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 42,8 ngày.</p>"
+  }
+ },
+ {
+  "id": 609383,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B3"
+  ],
+  "ly_do": "Nhiễu 6679 và 5100 không ứng với lỗi nào (4940 là lỗi dùng ln, giữ); thay 2145 (dùng lg) và 6621 (coi giảm đều); rút gọn đoạn dẫn.",
+  "moi": {
+   "question": "Khi cây còn sống, tỉ số giữa số nguyên tử ${}^{14}C$ và ${}^{12}C$ trong cây không đổi; khi cây chết, ${}^{14}C$ phân rã với chu kì bán rã 5730 năm nên tỉ số này giảm. Một mảnh gỗ cổ có 421 phân rã ${}^{14}C$ trong 1 giờ, còn mảnh gỗ cùng loại, cùng khối lượng mới chặt có 997 phân rã trong 1 giờ. Tuổi của mảnh gỗ cổ là",
+   "options": [
+    "7127 năm.",
+    "4940 năm.",
+    "2145 năm.",
+    "6621 năm."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số phân rã trong 1 giờ tỉ lệ với độ phóng xạ, giảm theo $H=H_0\\cdot 2^{-t/T}$ với $H_0=997$, $H=421$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H_0}{H}=2^{t/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=T\\log_2\\dfrac{997}{421}=5730\\cdot 1{,}2437\\approx 7127$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 4940 năm $=T\\ln\\dfrac{997}{421}$, dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: 2145 năm $=T\\lg\\dfrac{997}{421}$, dùng $\\lg$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: 6621 năm $=2T\\left(1-\\dfrac{421}{997}\\right)$ là kết quả khi coi độ phóng xạ giảm đều theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Tính t = T·ln(997/421), dùng ln thay cho log2.",
+    "C": "Tính t = T·lg(997/421), dùng lg thay cho log2.",
+    "D": "Coi độ phóng xạ giảm đều theo thời gian thay vì giảm theo hàm mũ."
+   }
+  }
+ },
+ {
+  "id": 609387,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có số liệu thống kê Hoa Kỳ và khối lượng mol Ra-226 thừa, thiếu quy đổi Ci; đơn vị dính trong công thức \"$4,00pCi$\"; lời giải chép lại ý a), chữ thường.",
+  "moi": {
+   "question": "Radon ${}_{86}^{222}Rn$ là khí phóng xạ sinh ra từ sự phân rã của uranium, thorium, radium trong đất đá; khí này có thể thấm vào và tích tụ trong nhà theo các con đường như hình bên, làm tăng nguy cơ ung thư phổi. Mức radon được xem là cao khi độ phóng xạ đạt 4,00 pCi trong mỗi lít không khí. Biết chu kì bán rã của radon là 3,82 ngày; khối lượng mol của ${}_{86}^{222}Rn$ là 222 g/mol; $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045777276-hinh-10.jpg\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Để giảm lượng radon tích tụ trong nhà, có thể mở cửa sổ và cửa chính cho không khí lưu thông, pha loãng khí phóng xạ.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số phóng xạ của radon là $2{,}10\\cdot 10^{-6}$ s$^{-1}$.",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của 1 g radon là $5{,}69\\cdot 10^{15}$ Ci.",
+     "answer": false
+    },
+    {
+     "text": "Có xấp xỉ $9{,}52\\cdot 10^{10}$ nguyên tử radon trong 50 m<sup>3</sup> không khí nếu độ phóng xạ của radon đạt mức 4,00 pCi trong mỗi lít.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thông gió làm loãng khí radon trong nhà nên giảm nồng độ, giảm liều chiếu.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{3{,}82\\cdot 86400}\\approx 2{,}10\\cdot 10^{-6}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H=\\lambda\\dfrac{m}{M}N_A=2{,}10\\cdot 10^{-6}\\cdot\\dfrac{1}{222}\\cdot 6{,}02\\cdot 10^{23}\\approx 5{,}69\\cdot 10^{15}$ Bq $\\approx 1{,}54\\cdot 10^{5}$ Ci; $5{,}69\\cdot 10^{15}$ là số Bq chứ không phải Ci.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mỗi lít: $N=\\dfrac{H}{\\lambda}=\\dfrac{4\\cdot 10^{-12}\\cdot 3{,}7\\cdot 10^{10}}{2{,}10\\cdot 10^{-6}}\\approx 7{,}05\\cdot 10^{4}$ nguyên tử; 50 m$^3$ $=5\\cdot 10^{4}$ lít nên có khoảng $3{,}5\\cdot 10^{9}$ nguyên tử chứ không phải $9{,}52\\cdot 10^{10}$.</p>"
+  }
+ },
+ {
+  "id": 613753,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị dính trong công thức \"$0,15 Bq$\" (KaTeX hiện \"0, 15Bq\"), viết thường \"Ai cập\".",
+  "moi": {
+   "question": "Bằng phương pháp cacbon 14 (chu kỳ bán rã của  ${}^{14}C$  là 5600 năm) người ta đo được độ phóng xạ của một đĩa gỗ của người Ai Cập cổ là  0,15 Bq , độ phóng xạ của một khúc gỗ vừa mới chặt có cùng khối lượng là  0,25 Bq . Tuổi của đĩa cổ là bao nhiêu năm (làm tròn kết quả đến chữ số hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 614461,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số \"$T=4,6\\cdot 10^9$\" trong công thức dùng dấu phẩy trần (KaTeX chèn khoảng trắng); đáp số X = 2 đã kiểm.",
+  "moi": {
+   "question": "Urani  ${}_{92}^{238}U$  sau nhiều lần phóng xạ  $\\alpha$  và  $\\beta^−$ biến thành  ${}_{82}^{206}{}Pb$ . Biết chu kì bán rã của sự biến đổi tổng hợp này là  $T=4{,}6\\cdot 10^{9}$  năm. Giả sử ban đầu một loại đá chỉ chứa urani, không chứa chì. Nếu hiện nay tỉ lệ của các khối lượng của urani và chì là  $m(U)/m(Pb)=37$ , thì tuổi của loại đá ấy là  $X\\cdot 10^8$  năm. Giá trị của X bằng bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?"
+  }
+ },
+ {
+  "id": 618308,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý a) \"$0,024 s^{−1}$\", ý b) \"$0,0145\\mu g$\" đơn vị dính trong công thức không {,}; lỗi chính tả \"Strontum\"; các ý đã kiểm (d: tỉ số 1,64).",
+  "moi": {
+   "question": "Một trong số các bụi phóng xạ nguy hiểm từ các vụ nổ hạt nhân là strontium  ${}_{38}^{90}Sr$  với chu kì bán rã là 28,79 năm. Strontium khi bị bò ăn phải sẽ tập trung trong sữa của chúng và sẽ được lưu lại trong xương của những người uống thứ sữa đó. Strontium  ${}_{38}^{90}Sr$  khi nằm trong xương sẽ phát ra các tia  $\\beta^−$ có năng lượng lớn phá hủy tủy xương và do đó làm suy yếu sự sản xuất tế bào hồng cầu.",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của ${}_{38}^{90}Sr$ là $0{,}024$ s$^{-1}$.",
+     "answer": false
+    },
+    {
+     "text": "Độ phóng xạ của lượng ${}_{38}^{90}Sr$ có khối lượng 0,0145 µg là 74 kBq.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng  ${}_{38}^{90}Sr$  tích tụ trong xương sẽ giảm  $20\\%$  sau thời gian 15 năm.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân Strontium  ${}_{38}^{90}Sr$  phóng xạ phân rã tạo thành hạt nhân X bền. Ban đầu  $(t=0)$ , trong xương có chứa cả hạt nhân  ${}_{38}^{90}Sr$  và hạt nhân X . Biết hạt nhân X sinh ra được giữ lại hoàn toàn trong xương. Tại thời điểm  $t_1$ , tỉ số giữa số hạt nhân X trong xương và số hạt nhân  ${}_{38}^{90}Sr$  còn lại là 1 . Tại thời điểm  $t_2=4{,}2t_1$ , tỉ số giữa số hạt nhân X trong xương và số hạt nhân  ${}_{38}^{90}Sr$  còn lại là 3. Tỉ số giữa số hạt nhân Strontium  ${}_{38}^{90}Sr$  và số hạt nhân X ban đầu là 0,16.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 618312,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Đoạn dẫn dài lặp kiến thức nền; \"làm tròn đến hai con số sau dấu phẩy\" thiếu dấu hỏi, chưa theo cách ghi đề Bộ. Cùng số liệu ý c #627488.",
+  "moi": {
+   "question": "Khi cây còn sống, tỉ số giữa số nguyên tử ${}_6^{14}C$ và ${}_6^{12}C$ trong cây không đổi; khi cây chết, ${}_6^{14}C$ (phóng xạ $\\beta^-$, chu kì bán rã 5730 năm) phân rã nên tỉ số này giảm. Một mảnh gỗ cổ có 547 phân rã ${}_6^{14}C$ trong 1 giờ, còn mảnh gỗ cùng loại, cùng khối lượng mới chặt có 855 phân rã trong 1 giờ. Tuổi của mảnh gỗ cổ là $x\\cdot 10^{3}$ năm. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 620114,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lỗi chính tả \"nguyên từ\", \"phối\", ký hiệu \"$m_{xe}=A_{xe}=133amu$\" lạ; lời giải ghi N ≈ 6,44.10^16 (đúng 6,44.10^15) dù m đúng.",
+  "moi": {
+   "question": "Đồng vị phóng xạ $\\beta^-$ xenon ${}_{54}^{133}Xe$ được dùng trong phương pháp nguyên tử đánh dấu để chẩn đoán các bệnh về phổi. Chu kì bán rã của ${}_{54}^{133}Xe$ là 5,24 ngày; khối lượng mol của ${}_{54}^{133}Xe$ là 133 g/mol; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$. Một mẫu chất chứa ${}_{54}^{133}Xe$ có độ phóng xạ ban đầu $H_0=3{,}7\\cdot 10^{10}$ Bq. Sau 10 ngày, trong mẫu còn $1{,}422\\cdot 10^{x}$ g ${}_{54}^{133}Xe$. Giá trị của $x$ là bao nhiêu?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N$ và giảm theo $H=H_0\\cdot2^{-t/T}$, với $T=5{,}24\\cdot86400$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{\\ln 2}{5{,}24\\cdot 86400}\\approx 1{,}531\\cdot 10^{-6}$ s$^{-1}$; $H=3{,}7\\cdot10^{10}\\cdot2^{-10/5{,}24}\\approx 9{,}86\\cdot 10^{9}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{H}{\\lambda}\\approx 6{,}44\\cdot10^{15}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{N}{N_A}\\cdot133=\\dfrac{6{,}44\\cdot10^{15}}{6{,}02\\cdot10^{23}}\\cdot133\\approx1{,}422\\cdot10^{-6}$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: −6.</p>"
+  }
+ },
+ {
+  "id": 621170,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ghi \"$50mg{}_{53}^{131}I$\" dính đơn vị vào kí hiệu; lỗi chính tả \"chũ số hàng phần muời\". Giữ câu này, ẩn bản trùng #382452.",
+  "moi": {
+   "question": "Trong y học, đồng vị phóng xạ  ${}_{53}^{131}I$  dùng trong điều trị ung thư tuyến giáp có chu kì bán rã 8 ngày. Theo liệu trình điều trị của mình, một bệnh nhân nhận một liều thuốc chứa  50 mg ${}_{53}^{131}I$ . Độ phóng xạ trong liều thuốc trên khi vừa mới nhận là  $x\\cdot 10^{14} Bq$ . Tìm giá trị của x (làm tròn kết quả đến chữ số hàng phần mười)."
+  }
+ },
+ {
+  "id": 624576,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "A (tháng 6/2025) ứng lỗi dùng ln, giữ; B (4/2024) và D (6/2027) không ứng lỗi nào → thay tháng 10/2026 (coi giảm đều) và tháng 10/2032 (lấy 0,3 làm phần còn lại).",
+  "moi": {
+   "question": "Một mẫu chất chứa  ${}_{27}^{60}Co$  là chất phóng xạ với chu kì bán rã 5,27 năm, được sử dụng trong điều trị ung thư. Gọi  $\\Delta N_0$  là số hạt nhân  ${}_{27}^{60}Co$  của mẫu phân rã trong 1 phút khi nó mới được sản xuất. Mẫu được coi là hết \"hạn sử dụng\" khi số hạt nhân  ${}_{27}^{60}Co$  của mẫu phân rã trong 1 phút nhỏ hơn  $0{,}7\\Delta N_0$ . Nếu mẫu được sản xuất vào tuần đầu tiên của tháng 8 năm 2023 thì \"hạn sử dụng\" của nó đến",
+   "options": [
+    "tháng 6 năm 2025.",
+    "tháng 10 năm 2026.",
+    "tháng 4 năm 2026.",
+    "tháng 10 năm 2032."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt phân rã trong 1 phút tỉ lệ với độ phóng xạ $H=\\lambda N$, nên điều kiện hết hạn là $2^{-t/T}\\lt 0{,}7$.</p><p class=\"text-base leading-relaxed my-2\">$t\\gt T\\log_2\\dfrac{1}{0{,}7}=5{,}27\\cdot 0{,}515\\approx 2{,}71$ năm, tức khoảng 2 năm 8,5 tháng.</p><p class=\"text-base leading-relaxed my-2\">Từ tuần đầu tháng 8/2023 cộng thêm khoảng 2 năm 8,5 tháng được khoảng tháng 4/2026.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $t=T\\ln\\dfrac{1}{0{,}7}\\approx 1{,}88$ năm (tháng 6/2025), dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $t=0{,}6T\\approx 3{,}16$ năm (tháng 10/2026) là kết quả khi coi độ phóng xạ giảm đều (giảm 50% sau T thì giảm 30% sau 0,6T).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $t=T\\log_2\\dfrac{1}{0{,}3}\\approx 9{,}15$ năm (tháng 10/2032), lấy 30% phần đã giảm làm phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tính t = T·ln(1/0,7), dùng ln thay cho log2.",
+    "B": "Coi độ phóng xạ giảm đều theo thời gian, ra t = 0,6T.",
+    "D": "Lấy 0,3 (phần đã giảm) làm phần còn lại."
+   }
+  }
+ },
+ {
+  "id": 625702,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đơn vị dính kí hiệu \"$6 g{}_{84}^{210}Po$\", \"$1 g{}_{82}^{206}{}Pb$\" trong công thức; đáp số 3,90 đã kiểm.",
+  "moi": {
+   "question": "Hạt nhân  ${}_{84}^{210}Po$  phân rã thành hạt nhân  ${}_{82}^{206}{}Pb$  bền với chu kì bán rã là 138 ngày. Một mẫu  ${}_{84}^{210}Po$  không nguyên chất khi nhập về phòng thí nghiệm thì đã lẫn chì  ${}_{82}^{206}{}Pb$  với tỉ lệ cứ  6 g ${}_{84}^{210}Po$  thì có  1 g ${}_{82}^{206}Pb$ . Tỉ lệ khối lượng của  ${}_{84}^{210}Po$  và  ${}_{82}^{206}{}Pb$  có trong mẫu sau đó 15,0 ngày là bao nhiêu? (làm tròn kết quả đến chữ số hàng phần trăm)."
+  }
+ },
+ {
+  "id": 627231,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu A (1,61.10^19) và C (3,87.10^19) không ứng lỗi nào → thay 1,39.10^17 (để T theo giờ) và 3,87.10^16 (không đổi ml sang lít); lời giải thiếu \"Sai vì\", có \\begin{aligned} rỗng.",
+  "moi": {
+   "question": "Đồng vị ${}_{11}^{24}Na$ được dùng làm chất đánh dấu điện giải, có chu kì bán rã 15,00 giờ. Một bệnh nhân được tiêm 5,00 ml dược chất chứa ${}_{11}^{24}Na$ với nồng độ $1{,}002\\cdot 10^{-3}$ mol/l. Cho $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$. Độ phóng xạ của liều dược chất tại thời điểm tiêm là",
+   "options": [
+    "1,39.10<sup>17</sup> Bq",
+    "3,87.10<sup>13</sup> Bq",
+    "3,87.10<sup>16</sup> Bq",
+    "1,61.10<sup>12</sup> Bq"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N=\\dfrac{\\ln 2}{T}N$ với $T$ đổi ra giây, $N=CVN_A$ với $V$ đổi ra lít.</p><p class=\"text-base leading-relaxed my-2\">$N=1{,}002\\cdot 10^{-3}\\cdot 5{,}00\\cdot 10^{-3}\\cdot 6{,}02\\cdot 10^{23}\\approx 3{,}016\\cdot 10^{18}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{\\ln 2}{15\\cdot 3600}\\cdot 3{,}016\\cdot 10^{18}\\approx 3{,}87\\cdot 10^{13}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}39\\cdot 10^{17}$ là kết quả khi để $T=15$ giờ không đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $3{,}87\\cdot 10^{16}$ là kết quả khi để $V=5{,}00$ ml mà không đổi ra lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}61\\cdot 10^{12}$ là kết quả khi đổi $T$ ra giây mà nhân thừa 24 (coi 15 ngày).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Để T = 15 giờ, không đổi ra giây.",
+    "C": "Để thể tích 5,00 ml, không đổi ra lít.",
+    "D": "Nhân thừa 24 khi đổi giờ ra giây (coi T là 15 ngày)."
+   }
+  }
+ },
+ {
+  "id": 627488,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý a) ghi \"1,21.10<sup>−4</sup> s-1\" chưa chuẩn; lỗi \"ti số\", \"β−\" ngoài công thức; ý d) thiếu dấu chấm.",
+  "moi": {
+   "question": "Các nhà khoa học sử dụng phương pháp xác định tuổi bằng đồng vị  ${}_6^{14}C$ để xác định niên đại của một cổ vật làm bằng gỗ. Khi cây còn sống, nhờ sự trao đổi chất với môi trường nên tỉ số giữa số nguyên tử  ${}_6^{14}C$ và số nguyên tử  ${}_6^{12}C$ có trong cây luôn không đổi. Khi cây chết, sự trao đổi chất không còn nữa, tỉ số giữa số nguyên tử  ${}_6^{14}C$ và số nguyên tử  ${}_6^{12}C$ có trong gỗ giảm đi do  ${}_6^{14}C$ là chất phóng xạ $\\beta^-$ với chu kì bán rã 5730 năm. Một mảnh gỗ của cổ vật có số phân rã của  ${}_6^{14}C$  trong 1 giờ là 547 . Biết rằng, mảnh gỗ cùng khối lượng của cây cùng loại khi mới chặt có số phân rã của  ${}_6^{14}C$  trong 1 giờ là 855 .",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của ${}_6^{14}C$ là $1{,}21\\cdot 10^{-4}$ s$^{-1}$.",
+     "answer": false
+    },
+    {
+     "text": "Phương pháp xác định tuổi bằng đồng vị  ${}_6^{14}C$ cũng có thể dùng để xác định tuổi của các mẫu xương từ thời cổ đại.",
+     "answer": true
+    },
+    {
+     "text": "Tuổi của cổ vật là 3692 năm (làm tròn kết quả đến chữ số hàng đơn vị).",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân ${}_6^{14}C$ phóng ra hạt electron để biến đổi thành hạt nhân ${}_7^{14}N$.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 630584,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề ghi \"112µCi\", \"3,70. 10<sup>10</sup>\" chưa chuẩn, thiếu N_A; lời giải ghi nhầm 112.10^6 (đúng 112.10^-6) và có \\begin{aligned} rỗng, thiếu Đáp số.",
+  "moi": {
+   "question": "Một mẫu đá được các nhà du hành mang về từ Mặt Trăng chứa đồng vị phóng xạ ${}_{19}^{40}K$ (chu kì bán rã $1{,}25\\cdot 10^{9}$ năm) có độ phóng xạ 112 µCi. Lấy 1 năm có 365 ngày; $1$ Ci $= 3{,}70\\cdot 10^{10}$ Bq; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$. Khối lượng ${}_{19}^{40}K$ có trong mẫu đá là bao nhiêu gam (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N=\\dfrac{\\ln 2}{T}N$, suy ra $N=\\dfrac{HT}{\\ln 2}$ với $T$ đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">$H=112\\cdot 10^{-6}\\cdot 3{,}70\\cdot 10^{10}=4{,}144\\cdot 10^{6}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{4{,}144\\cdot 10^{6}\\cdot 1{,}25\\cdot 10^{9}\\cdot 365\\cdot 86400}{\\ln 2}\\approx 2{,}357\\cdot 10^{23}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{N}{N_A}M=\\dfrac{2{,}357\\cdot 10^{23}}{6{,}02\\cdot 10^{23}}\\cdot 40\\approx 15{,}7$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 15,7 g.</p>"
+  }
+ },
+ {
+  "id": 631743,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đoạn dẫn dài, câu nối \"Và vì…\"; \"CO2\" chưa viết chỉ số dưới, \"cacbon\" lẫn \"carbon\".",
+  "moi": {
+   "question": "Thực vật sống hấp thụ CO<sub>2</sub> trong không khí, trong đó có carbon phóng xạ ${}_6^{14}C$ và carbon thường ${}_6^{12}C$, nên tỉ lệ giữa ${}_6^{14}C$ và ${}_6^{12}C$ trong thực vật sống không đổi và bằng $10^{-6}\\%$. Khi thực vật chết, ${}_6^{14}C$ phân rã còn ${}_6^{12}C$ giữ nguyên. Mẫu ván quan tài trong một ngôi mộ cổ có tỉ lệ giữa ${}_6^{14}C$ và ${}_6^{12}C$ là $0{,}125\\cdot 10^{-6}\\%$. Biết chu kì bán rã của ${}_6^{14}C$ là 5730 năm. Tuổi của ngôi mộ cổ là $x\\cdot 10^{3}$ năm. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 647480,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước định luật phóng xạ với 130/245 phân rã mỗi giây, có yêu cầu làm tròn, lời giải đủ bước."
+ },
+ {
+  "id": 648298,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý d) 3,46 lít sát đáp số đúng 3,45 lít (chênh do làm tròn) nên không sai dứt khoát → đổi 4,06 lít (bỏ qua phân rã 3,5 giờ); lời giải hỏng aligned, 9,87825 kBq sai.",
+  "moi": {
+   "question": "Một bình kín cổ chứa chất lỏng được cho là nước. Để xác định thể tích chất lỏng mà không mở bình, nhà khoa học dùng đồng vị ${}_{11}^{24}Na$ phóng xạ $\\beta^-$ với chu kì bán rã 14,8 giờ. Đầu tiên, trộn một hợp chất chứa $3{,}0\\cdot 10^{-10}$ g ${}_{11}^{24}Na$ với 1500 cm<sup>3</sup> nước, rồi bơm 15 cm<sup>3</sup> dung dịch này vào bình qua lớp niêm phong và lắc nhẹ bình. Lấy $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$.",
+   "statements": [
+    {
+     "text": "Nhà khoa học lắc nhẹ bình để chất phóng xạ ${}_{11}^{24}Na$ lắng xuống đáy bình.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân con tạo thành khi ${}_{11}^{24}Na$ phân rã là ${}_{12}^{24}Mg$.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số phóng xạ của ${}_{11}^{24}Na$ là $1{,}3\\cdot 10^{-5}$ s$^{-1}$.",
+     "answer": true
+    },
+    {
+     "text": "Sau khi bơm dung dịch vào bình 3,5 giờ, nhà khoa học rút 15 cm<sup>3</sup> chất lỏng ra khỏi bình và đo được độ phóng xạ 3600 Bq. Thể tích chất lỏng có trong bình ban đầu xấp xỉ 4,06 lít.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Lắc nhẹ bình để chất phóng xạ phân bố đều trong toàn bộ chất lỏng, chứ không phải để lắng xuống đáy.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_{11}^{24}Na\\rightarrow {}_{-1}^0e+{}_Z^AX$: bảo toàn số khối $A=24$, bảo toàn điện tích $Z=12$ nên $X$ là ${}_{12}^{24}Mg$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{14{,}8\\cdot 3600}\\approx 1{,}3\\cdot 10^{-5}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N=\\dfrac{3{,}0\\cdot 10^{-10}}{24}\\cdot 6{,}02\\cdot 10^{23}\\approx 7{,}53\\cdot 10^{12}$ hạt, $H=\\lambda N\\approx 9{,}79\\cdot 10^{7}$ Bq; 15 cm$^3$ bơm vào có $H_0=\\dfrac{15}{1500}\\cdot 9{,}79\\cdot 10^{7}=9{,}79\\cdot 10^{5}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sau 3,5 giờ cả bình có $H=9{,}79\\cdot 10^{5}\\cdot 2^{-3{,}5/14{,}8}\\approx 8{,}31\\cdot 10^{5}$ Bq; tổng thể tích $\\dfrac{8{,}31\\cdot 10^{5}}{3600}\\cdot 15\\approx 3462$ cm$^3$ nên $V\\approx 3462-15\\approx 3{,}45$ lít chứ không phải 4,06 lít (4,06 lít là kết quả khi bỏ qua phân rã trong 3,5 giờ).</p>",
+   "distractorNotes": {
+    "0": "Lắc để chất phóng xạ phân bố đều, không phải để lắng.",
+    "3": "Bỏ qua phân rã trong 3,5 giờ; đúng là khoảng 3,45 lít."
+   }
+  }
+ },
+ {
+  "id": 651023,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đoạn dẫn kể lịch sử máy gia tốc dài; \"x.10<sup>22</sup>\" chưa viết thành công thức. Cùng dữ kiện #594375 (dạng 4 phương án).",
+  "moi": {
+   "question": "Trước khi có máy gia tốc, các bệnh viện dùng nguồn phát tia gamma ${}_{27}^{60}Co$ (chu kì bán rã 5,27 năm, mỗi năm xem như có 365 ngày) để tiêu diệt tế bào ung thư. Biết $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq. Số hạt nhân ${}_{27}^{60}Co$ trong một nguồn có độ phóng xạ 5800 Ci là $x\\cdot 10^{22}$ hạt. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 652261,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu A (2,4.10^13) và D (2,8.10^18) không ứng lỗi nào → thay 2,8.10^16 (không đổi mg sang g) và 1,0.10^17 (để T theo giờ); C giữ (T theo ngày).",
+  "moi": {
+   "options": [
+    "2,8.10<sup>16</sup> Bq.",
+    "2,8.10<sup>13</sup> Bq.",
+    "2,4.10<sup>18</sup> Bq.",
+    "1,0.10<sup>17</sup> Bq."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ ban đầu $H_0=\\lambda N_0$ với $\\lambda=\\dfrac{\\ln2}{T}$ ($T$ đổi ra giây để $H$ tính bằng Bq) và $N_0=\\dfrac{m_0}{A}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{0{,}168}{210}\\cdot6{,}02\\cdot10^{23}\\approx4{,}82\\cdot10^{20}$ hạt; $\\lambda=\\dfrac{\\ln2}{138\\cdot86400}\\approx5{,}81\\cdot10^{-8}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$H_0=\\lambda N_0\\approx2{,}8\\cdot10^{13}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $2{,}8\\cdot10^{16}$ là kết quả khi để $m_0=168$ g, quên đổi mg sang g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}4\\cdot10^{18}$ là kết quả khi để $T=138$ ngày, không đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}0\\cdot10^{17}$ là kết quả khi đổi $T$ ra giờ mà không đổi tiếp ra giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 168 mg sang gam.",
+    "C": "Để T theo ngày, không đổi ra giây.",
+    "D": "Để T theo giờ, không đổi ra giây."
+   }
+  }
+ }
+]
