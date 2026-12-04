@@ -1353,68 +1353,6 @@
    }
   },
   {
-   "id": 1475693,
-   "tieu_chi": [
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đồ thị: i = 0 và đang tăng tại t = 0, đỉnh 4 A, T = 0,02 s — đáp án khớp; lời giải ý a lập luận ngược (\"Vì… đang giảm\"), ý d viết sai biểu thức thiếu t; ý b, d dính đơn vị trong công thức.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-    "question": "Đồ thị hình bên biểu diễn sự biến thiên của cường độ dòng điện theo thời gian. Dựa vào đồ thị cho thấy<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045403773-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Tại thời điểm t = 0 dòng điện có giá trị bằng 0 và đang giảm.",
-      "answer": false
-     },
-     {
-      "text": "Cường độ dòng điện hiệu dụng  $I=2\\sqrt2 A$ .",
-      "answer": true
-     },
-     {
-      "text": "Tần số góc của dòng điện là 50 $\\pi$  rad/s.",
-      "answer": false
-     },
-     {
-      "text": "Tại thời điểm t = 1,25 s dòng điện tức thời có giá trị bằng i = 0  $A.$",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Vì tại thời điểm t = 0 dòng điện có giá trị bằng 0 và đang giảm.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị ta thấy  $I_0=4 A\\rightarrow I=\\frac{I_0}{\\sqrt2}=2\\sqrt2A$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị nhận thấy  $T=0,02 s\\rightarrow \\omega =100\\pi rad/s$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Lúc t = 0, i = 0 và đang tăng nên  $\\varphi_i=-\\frac{\\pi }{2}\\rightarrow i=4\\cos\\left(\\left(100\\pi -\\frac{\\pi }{2}\\right)\\right)A$</p><p class=\"text-base leading-relaxed my-2\">Thay t = 1,25 s vào ta được i = 0</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-    "question": "Đồ thị hình bên biểu diễn sự biến thiên của cường độ dòng điện theo thời gian.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045403773-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Tại thời điểm $t = 0$ dòng điện có giá trị bằng 0 và đang giảm.",
-      "answer": false
-     },
-     {
-      "text": "Cường độ dòng điện hiệu dụng $I=2\\sqrt{2}$ A.",
-      "answer": true
-     },
-     {
-      "text": "Tần số góc của dòng điện là $50\\pi$ rad/s.",
-      "answer": false
-     },
-     {
-      "text": "Tại thời điểm $t = 1{,}25$ s, cường độ dòng điện tức thời bằng 0.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tại $t = 0$, $i = 0$ nhưng ngay sau đó $i$ tăng lên đỉnh 4 A, tức dòng điện đang tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đồ thị cho $I_0 = 4$ A nên $I = \\dfrac{I_0}{\\sqrt2} = 2\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đồ thị cho $T = 0{,}02$ s nên $\\omega = \\dfrac{2\\pi}{T} = 100\\pi$ rad/s, chứ không phải $50\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $t = 1{,}25$ s $= 62{,}5T$; sau 62 chu kì và thêm nửa chu kì, dòng điện có giá trị như tại $t = 0{,}01$ s, tức $i = 0$.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 1480747,
    "tieu_chi": [
     "B11"
