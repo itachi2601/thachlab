@@ -610,67 +610,6 @@
    }
   },
   {
-   "id": 457232,
-   "tieu_chi": [
-    "B10"
-   ],
-   "ly_do": "Các ý đúng sai đã kiểm lại (11,964 kg/6,312 kg bị đảo, t nước ≈ 48 °C, t thùng ≈ 54,8 °C); ý b), d) thiếu yêu cầu làm tròn.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "question": "Quá trình nấu rượu gạo (dung dịch ethanol) thủ công được thực hiện như sau: Gạo được nấu chín, để nguội, rắc men, ủ kín từ 3 đến 5 ngày thu được hỗn hợp chủ yếu gồm nước, ethanol và bã rượu. Đun nóng hỗn hợp trên (trong nồi chưng cất) đến nhiệt độ sôi để ethanol và nước hóa hơi và đi vào đường ống dẫn. Hỗn hợp hơi (ethanol và nước) trong đường ống được làm lạnh khi đi qua thùng nước lạnh sẽ hóa lỏng và chảy vào bình hứng. Ta có bảng giá trị của ethanol và nước như sau: Chất\tNhiệt độ sôi (°C)\tKhối lượng riêng (kg/m<sup>3</sup>)\tNhiệt dung riêng (J/(kg.K))\tNhiệt hóa hơi riêng (J/kg) Ethanol\t78\t789\t2 440\t0,9.10<sup>6</sup> Nước\t100\t997\t4 200\t2,3.10<sup>6</sup> Giả thuyết trong quá trình nấu rượu, hỗn hợp được cung cấp nhiệt một cách đều đặn. Ethanol sôi và hóa hơi trước ở 78 °C. Sau đó đến 100 °C thì nước bắt đầu sôi và hóa hơi. Bỏ qua lượng hơi nước ban đầu trong ống dẫn. Bỏ qua sự truyền nhiệt với môi trường, ống dẫn và bình hứng. Thùng nước lạnh chứa lượng nước có thể tích 250 lít ở nhiệt độ 20 °C. Khi thu được 20 lít rượu gạo 40 (thể tích ethanol chiếm 40%), người ta đo nhiệt độ của rượu khi có cân bằng nhiệt là 45 °C. Biết nhiệt độ của ethanol khi ra khỏi thùng nước lạnh là 35 °C. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259965670-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Khối lượng ethanol và nước có trong 20 lít rượu gạo 40 lần lượt là 11,964 kg và 6,312 kg.",
-      "answer": false
-     },
-     {
-      "text": "Nhiệt độ của nước khi ra khỏi thùng nước lạnh là 48 °C.",
-      "answer": true
-     },
-     {
-      "text": "Khi hơi nước và hơi ethanol đi qua thùng nước lạnh, chúng tỏa nhiệt và ngưng tụ.",
-      "answer": true
-     },
-     {
-      "text": "Nếu trong quá trình nấu rượu không thay nước mới trong thùng nước lạnh thì nhiệt độ nước trong thùng sau khi thu được 20 lít rượu gạo 40 là 55 °C.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $m=DV$ để tìm khối lượng từng chất và phương trình cân bằng nhiệt $Q_{\\text{tỏa}}=Q_{thu}$ (bỏ qua trao đổi nhiệt với môi trường).</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Rượu 40 độ có $40\\%$ thể tích là ethanol: $m_e=D_eV_e=789\\cdot0{,}4\\cdot20\\cdot10^{-3}\\approx6{,}312$ kg; nước $m_n=D_nV_n=997\\cdot0{,}6\\cdot20\\cdot10^{-3}\\approx11{,}964$ kg. Ý a) đảo ngược hai giá trị.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong bình hứng, nước (ra ở $t_n$) tỏa nhiệt, ethanol (ra ở $35$ °C) thu nhiệt, cân bằng ở $45$ °C: $m_nc_n(t_n-45)=m_ec_e(45-35)$, tức $11{,}964\\cdot4200\\cdot(t_n-45)=6{,}312\\cdot2440\\cdot10$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_n\\approx48$ °C.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hơi gặp nước lạnh có nhiệt độ thấp hơn nên truyền nhiệt cho nước lạnh, nguội đi và ngưng tụ thành chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nước trong thùng $m=D_nV=997\\cdot0{,}25=249{,}25$ kg. Nhiệt nước thùng thu bằng nhiệt hơi nước tỏa (ngưng tụ ở $100$ °C rồi nguội tới $48$ °C) cộng nhiệt hơi ethanol tỏa (ngưng tụ ở $78$ °C rồi nguội tới $35$ °C): $L_nm_n+m_nc_n(100-48)+L_em_e+m_ec_e(78-35)=mc_n(t-20)$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $2{,}3\\cdot10^6\\cdot11{,}964+11{,}964\\cdot4200\\cdot52+0{,}9\\cdot10^6\\cdot6{,}312+6{,}312\\cdot2440\\cdot43=249{,}25\\cdot4200\\cdot(t-20)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t\\approx54{,}8$ °C $\\approx55$ °C.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "question": "Quá trình nấu rượu gạo (dung dịch ethanol) thủ công được thực hiện như sau: Gạo được nấu chín, để nguội, rắc men, ủ kín từ 3 đến 5 ngày thu được hỗn hợp chủ yếu gồm nước, ethanol và bã rượu. Đun nóng hỗn hợp trên (trong nồi chưng cất) đến nhiệt độ sôi để ethanol và nước hóa hơi và đi vào đường ống dẫn. Hỗn hợp hơi (ethanol và nước) trong đường ống được làm lạnh khi đi qua thùng nước lạnh sẽ hóa lỏng và chảy vào bình hứng. Ta có bảng giá trị của ethanol và nước như sau: Chất\tNhiệt độ sôi (°C)\tKhối lượng riêng (kg/m<sup>3</sup>)\tNhiệt dung riêng (J/(kg.K))\tNhiệt hóa hơi riêng (J/kg) Ethanol\t78\t789\t2 440\t0,9.10<sup>6</sup> Nước\t100\t997\t4 200\t2,3.10<sup>6</sup> Giả thuyết trong quá trình nấu rượu, hỗn hợp được cung cấp nhiệt một cách đều đặn. Ethanol sôi và hóa hơi trước ở 78 °C. Sau đó đến 100 °C thì nước bắt đầu sôi và hóa hơi. Bỏ qua lượng hơi nước ban đầu trong ống dẫn. Bỏ qua sự truyền nhiệt với môi trường, ống dẫn và bình hứng. Thùng nước lạnh chứa lượng nước có thể tích 250 lít ở nhiệt độ 20 °C. Khi thu được 20 lít rượu gạo 40 (thể tích ethanol chiếm 40%), người ta đo nhiệt độ của rượu khi có cân bằng nhiệt là 45 °C. Biết nhiệt độ của ethanol khi ra khỏi thùng nước lạnh là 35 °C. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259965670-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Khối lượng ethanol và nước có trong 20 lít rượu gạo 40 lần lượt là 11,964 kg và 6,312 kg.",
-      "answer": false
-     },
-     {
-      "text": "Nhiệt độ của nước khi ra khỏi thùng nước lạnh là 48 °C (làm tròn kết quả đến hàng đơn vị).",
-      "answer": true
-     },
-     {
-      "text": "Khi hơi nước và hơi ethanol đi qua thùng nước lạnh, chúng tỏa nhiệt và ngưng tụ.",
-      "answer": true
-     },
-     {
-      "text": "Nếu trong quá trình nấu rượu không thay nước mới trong thùng nước lạnh thì nhiệt độ nước trong thùng sau khi thu được 20 lít rượu gạo 40 là 55 °C (làm tròn kết quả đến hàng đơn vị).",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $m=DV$ để tìm khối lượng từng chất và phương trình cân bằng nhiệt $Q_{\\text{tỏa}}=Q_{thu}$ (bỏ qua trao đổi nhiệt với môi trường).</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Rượu 40 độ có $40\\%$ thể tích là ethanol: $m_e=D_eV_e=789\\cdot0{,}4\\cdot20\\cdot10^{-3}\\approx6{,}312$ kg; nước $m_n=D_nV_n=997\\cdot0{,}6\\cdot20\\cdot10^{-3}\\approx11{,}964$ kg. Ý a) đảo ngược hai giá trị.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trong bình hứng, nước (ra ở $t_n$) tỏa nhiệt, ethanol (ra ở $35$ °C) thu nhiệt, cân bằng ở $45$ °C: $m_nc_n(t_n-45)=m_ec_e(45-35)$, tức $11{,}964\\cdot4200\\cdot(t_n-45)=6{,}312\\cdot2440\\cdot10$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_n\\approx48$ °C.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Hơi gặp nước lạnh có nhiệt độ thấp hơn nên truyền nhiệt cho nước lạnh, nguội đi và ngưng tụ thành chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nước trong thùng $m=D_nV=997\\cdot0{,}25=249{,}25$ kg. Nhiệt nước thùng thu bằng nhiệt hơi nước tỏa (ngưng tụ ở $100$ °C rồi nguội tới $48$ °C) cộng nhiệt hơi ethanol tỏa (ngưng tụ ở $78$ °C rồi nguội tới $35$ °C): $L_nm_n+m_nc_n(100-48)+L_em_e+m_ec_e(78-35)=mc_n(t-20)$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $2{,}3\\cdot10^6\\cdot11{,}964+11{,}964\\cdot4200\\cdot52+0{,}9\\cdot10^6\\cdot6{,}312+6{,}312\\cdot2440\\cdot43=249{,}25\\cdot4200\\cdot(t-20)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t\\approx54{,}8$ °C $\\approx55$ °C.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 457319,
    "tieu_chi": [
     "B8",
@@ -841,33 +780,6 @@
      "B": "Chiều truyền nhiệt do nhiệt độ quyết định, không do nhiệt dung riêng.",
      "C": "Nếu M nóng hơn N, nhiệt đã truyền từ M sang N."
     }
-   }
-  },
-  {
-   "id": 592118,
-   "tieu_chi": [
-    "B10"
-   ],
-   "ly_do": "Đáp số 0,5 đúng (25/50); đề chưa ghi yêu cầu làm tròn; gọi thống nhất 'nước lạnh'.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "0,5",
-    "question": "Để pha sữa bột cho con, một người mẹ đã dùng nước lạnh ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ấm ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4200 J/kg.K. Tỉ số giữa lượng nước nóng và nước nguội bằng bao nhiêu?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với bên ngoài, nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước nguội thu vào: $m_{\\text{nóng}}c(100-50)=m_{\\text{nguội}}c(50-25)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{m_{\\text{nóng}}}{m_{\\text{nguội}}}=\\dfrac{50-25}{100-50}=\\dfrac{25}{50}=0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng riêng và thể tích 180 mℓ không cần cho tỉ số (chỉ dùng nếu tính riêng từng khối lượng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "0,5",
-    "question": "Để pha sữa bột cho con, một người mẹ đã dùng nước lạnh ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ấm ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4200 J/kg.K. Tỉ số giữa lượng nước nóng và nước lạnh bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với bên ngoài, nhiệt lượng nước nóng toả ra bằng nhiệt lượng nước nguội thu vào: $m_{\\text{nóng}}c(100-50)=m_{\\text{nguội}}c(50-25)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{m_{\\text{nóng}}}{m_{\\text{nguội}}}=\\dfrac{50-25}{100-50}=\\dfrac{25}{50}=0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng riêng và thể tích 180 mℓ không cần cho tỉ số (chỉ dùng nếu tính riêng từng khối lượng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5.</p>",
-    "difficultySource": "ai"
    }
   },
   {
@@ -1280,33 +1192,6 @@
    }
   },
   {
-   "id": 672661,
-   "tieu_chi": [
-    "B10"
-   ],
-   "ly_do": "Tỉ số = 25/50 = 0,5 là kết quả chẵn nhưng đề không có yêu cầu làm tròn; thêm yêu cầu, đáp số giữ 0,5.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "0,5",
-    "question": "Để pha sữa bột cho con, một người mẹ dùng nước nguội ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4 200 J/(kg.K). Tỉ số giữa lượng nước nóng và nước nguội đã dùng bằng bao nhiêu?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với bên ngoài nên nhiệt lượng nước nóng tỏa ra bằng nhiệt lượng nước nguội thu vào: $Q_{\\text{tỏa}}=Q_{\\text{thu}}$.</p><p class=\"text-base leading-relaxed my-2\">$m_{\\text{nóng}}c(100-50)=m_{\\text{nguội}}c(50-25)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{m_{\\text{nóng}}}{m_{\\text{nguội}}}=\\dfrac{25}{50}=0{,}5$ (khối lượng riêng và 180 ml chỉ cần khi tính từng khối lượng, không ảnh hưởng tỉ số).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "0,5",
-    "question": "Để pha sữa bột cho con, một người mẹ dùng nước nguội ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4 200 J/(kg.K). Tỉ số giữa lượng nước nóng và nước nguội đã dùng bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với bên ngoài nên nhiệt lượng nước nóng tỏa ra bằng nhiệt lượng nước nguội thu vào: $Q_{\\text{tỏa}}=Q_{\\text{thu}}$.</p><p class=\"text-base leading-relaxed my-2\">$m_{\\text{nóng}}c(100-50)=m_{\\text{nguội}}c(50-25)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{m_{\\text{nóng}}}{m_{\\text{nguội}}}=\\dfrac{25}{50}=0{,}5$ (khối lượng riêng và 180 ml chỉ cần khi tính từng khối lượng, không ảnh hưởng tỉ số).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 672824,
    "tieu_chi": [
     "B11"
@@ -1712,34 +1597,6 @@
    }
   },
   {
-   "id": 1479732,
-   "tieu_chi": [
-    "B3",
-    "B11"
-   ],
-   "ly_do": "Đề kèm dữ kiện thừa (nhiệt dung riêng 4200 J/(kg.K) triệt tiêu), đơn vị viết '$1\\frac{kg}{ℓ}$' và 'ml' ngoài $…$; gọn lại, đáp số 925 và lời giải giữ nguyên.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "925",
-    "question": "Một học sinh sử dụng bình giữ nhiệt có chức năng hiển thị nhiệt độ, dung tích 1,0 lít. Vào một buổi sáng, học sinh rót nước nóng đầy bình, khi đó bình hiển thị 95°C, để mang đi học. Sau khi học hết tiết hai, học sinh này thấy bình hiển thị nhiệt độ là 83 °C. Biết nước có khối lượng riêng là $1\\frac{kg}{ℓ}$ , nhiệt dung riêng là  $4200\\frac{J}{kg.K}$<br>Khi hết tiết hai, học sinh này lấy nước trong bình pha với nước nguội 23 °C để được 300 ml nước ở 38 °C. Coi rằng chỉ có sự trao đổi nhiệt giữa nước nóng và nước nguội. Sau đó trong bình còn bao nhiêu ml nước?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt: $m_1c(83-38)=m_2c(38-23)$ và $m_1+m_2=0{,}3$ kg.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $45m_1=15m_2$ hay $m_2=3m_1$.</p><p class=\"text-base leading-relaxed my-2\">$4m_1=0{,}3$ nên $m_1=0{,}075$ kg, tức $V_1=75$ ml nước nóng lấy từ bình.</p><p class=\"text-base leading-relaxed my-2\">Nước còn lại trong bình (ban đầu đầy 1000 ml): $1000-75=925$ ml.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 925 ml.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "answer": "925",
-    "question": "Một học sinh dùng bình giữ nhiệt có chức năng hiển thị nhiệt độ, dung tích $1{,}0$ lít. Buổi sáng, học sinh rót nước nóng đầy bình, khi đó bình hiển thị $95\\ ^\\circ\\text{C}$, để mang đi học. Sau khi học hết tiết hai, bình hiển thị $83\\ ^\\circ\\text{C}$. Lúc này, học sinh lấy một phần nước trong bình pha với nước nguội $23\\ ^\\circ\\text{C}$ để được $300\\ \\text{ml}$ nước ở $38\\ ^\\circ\\text{C}$. Coi rằng chỉ có sự trao đổi nhiệt giữa nước nóng và nước nguội; khối lượng riêng của nước là $1\\ \\text{kg/lít}$. Sau đó trong bình còn bao nhiêu ml nước?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt: $m_1c(83-38)=m_2c(38-23)$ và $m_1+m_2=0{,}3$ kg.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $45m_1=15m_2$ hay $m_2=3m_1$.</p><p class=\"text-base leading-relaxed my-2\">$4m_1=0{,}3$ nên $m_1=0{,}075$ kg, tức $V_1=75$ ml nước nóng lấy từ bình.</p><p class=\"text-base leading-relaxed my-2\">Nước còn lại trong bình (ban đầu đầy 1000 ml): $1000-75=925$ ml.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 925 ml.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 1548913,
    "tieu_chi": [
     "B6",
@@ -2118,69 +1975,6 @@
      }
     ],
     "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt kế điện trở dựa vào sự phụ thuộc của điện trở theo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ giá trị điện trở đo được suy ra nhiệt độ cần đo.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sự phụ thuộc của hiệu điện thế cặp nhiệt điện theo nhiệt độ là nguyên lí của nhiệt kế cặp nhiệt điện, không phải nhiệt kế điện trở.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt kế điện trở dùng giá trị điện trở chứ không dùng hiệu điện thế của cặp nhiệt điện.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 1549950,
-   "tieu_chi": [
-    "B10",
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đề ghi sai đơn vị \"J/kg. K\" cho nhiệt hoá hơi riêng, \"c_đồng\", \"887, 5$^{0}$C\" lỗi; lời giải trống. Tính lại: Q nước 73920 J, Q bát 4560 J, Q hoá hơi 11300 J, t miếng đồng 887,5 °C khớp bốn ý.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "question": "<p class=\"text-base leading-relaxed my-2\">Một bát bằng đồng nặng 150 g đựng 220 g nước đều ở nhiệt độ 20$^{0}$C. Một miếng đồng hình trụ khối lượng 300 g ở nhiệt độ cao rơi vào bát nước làm nước sôi và chuyển 5,00 g nước thành hơi. Nhiệt độ cuối của hệ là 100$^{0}$C. Biết nhiệt dung riêng của đồng là cđồng = 380J/kg. K; nhiệt dung riêng của nước $c_{H}$2O = 4200J/kg. K và nhiệt hoá hơi riêng của nước L = 2,26.10$^{6}$J/kg. K. Trong các câu sau đây, câu nào đúng, sai?</p>",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Bát đồng và nước nhận nhiệt lượng từ miếng đồng.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt lượng mà nước nhận được để tăng nhiệt độ từ 20$^{0}$C đến 100$^{0}$C là 124320J",
-      "answer": false
-     },
-     {
-      "text": "Nhiệt lượng bát đồng nhận được để tăng nhiệt độ từ 20$^{0}$C đến 100$^{0}$C là 4560J",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt độ ban đầu của miếng đồng là 887, 5$^{0}$C",
-      "answer": true
-     }
-    ],
-    "explanation": "",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Nhiệt độ và cân bằng nhiệt",
-    "question": "<p class=\"text-base leading-relaxed my-2\">Một bát đồng khối lượng 150 g đựng 220 g nước, cả hai ở $20\\ ^\\circ\\text{C}$. Thả vào bát một miếng đồng hình trụ khối lượng 300 g đang ở nhiệt độ cao; nước trong bát nóng lên đến $100\\ ^\\circ\\text{C}$ và có 5,00 g nước hoá hơi. Nhiệt độ cuối cùng của hệ là $100\\ ^\\circ\\text{C}$. Cho nhiệt dung riêng của đồng là $c_{đ} = 380\\ \\text{J/(kg.K)}$, của nước là $c_{n} = 4200\\ \\text{J/(kg.K)}$; nhiệt hoá hơi riêng của nước là $L = 2{,}26\\cdot10^{6}\\ \\text{J/kg}$. Bỏ qua trao đổi nhiệt với môi trường. Xét các phát biểu sau:</p>",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Bát đồng và nước nhận nhiệt lượng từ miếng đồng.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt lượng mà nước nhận được để tăng nhiệt độ từ $20\\ ^\\circ\\text{C}$ đến $100\\ ^\\circ\\text{C}$ là 124320 J.",
-      "answer": false
-     },
-     {
-      "text": "Nhiệt lượng bát đồng nhận được để tăng nhiệt độ từ $20\\ ^\\circ\\text{C}$ đến $100\\ ^\\circ\\text{C}$ là 4560 J.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt độ ban đầu của miếng đồng là $887{,}5\\ ^\\circ\\text{C}$.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Miếng đồng ở nhiệt độ cao hơn $100\\ ^\\circ\\text{C}$ nên toả nhiệt; bát đồng và nước thu nhiệt.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q_{n} = m_{n} c_{n} \\Delta t = 0{,}22\\cdot4200\\cdot80 = 73920\\ \\text{J}$ chứ không phải 124320 J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q_{b} = m_{b} c_{đ} \\Delta t = 0{,}15\\cdot380\\cdot80 = 4560\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nhiệt lượng hoá hơi $Q_{h} = 0{,}005\\cdot2{,}26\\cdot10^{6} = 11300\\ \\text{J}$. Phương trình cân bằng nhiệt: $0{,}3\\cdot380\\cdot(t-100) = 73920 + 4560 + 11300 = 89780$ $\\Rightarrow$ $t = 887{,}5\\ ^\\circ\\text{C}$.</p>",
     "difficultySource": "ai"
    }
   },
