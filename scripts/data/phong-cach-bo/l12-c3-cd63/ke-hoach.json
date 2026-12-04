@@ -307,7 +307,7 @@
      "$\\frac{pV}{T}=nR.$",
      "$pV=\\frac{m}{M}RT.$"
     ],
-    "question": "Với các thông số của một lượng khí xác định gồm áp suất $p$, thể tích $V$, nhiệt độ $T$, số mol $n$, khối lượng mol $M$ và khối lượng $m$, hệ thức nào sau đây **sai**?",
+    "question": "Với các thông số của một lượng khí xác định gồm áp suất $p$, thể tích $V$, nhiệt độ $T$, số mol $n$, khối lượng mol $M$ và khối lượng $m$, hệ thức nào sau đây <b>sai</b>?",
     "difficulty": "de",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lí tưởng (Clapeyron–Mendeleev) cho một lượng khí xác định:</p><p class=\"text-base leading-relaxed my-2\">$pV = nRT$</p><p class=\"text-base leading-relaxed my-2\">trong đó $n = \\dfrac{m}{M}$ là số mol khí, $R$ là hằng số khí lí tưởng.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">- B: $pV = nRT$ đúng.</p><p class=\"text-base leading-relaxed my-2\">- C: chia hai vế cho $T$ được $\\dfrac{pV}{T} = nR$, đúng.</p><p class=\"text-base leading-relaxed my-2\">- D: thay $n = \\dfrac{m}{M}$ vào phương trình được $pV = \\dfrac{m}{M}RT$, đúng.</p><p class=\"text-base leading-relaxed my-2\">- A: $pVT = nR$ không đúng về mặt thứ nguyên và không suy ra được từ phương trình trạng thái (đáng lẽ $\\dfrac{pV}{T} = nR$ hoặc $pV = nRT$). Vậy đây là hệ thức sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
     "difficultySource": "ai"
@@ -525,7 +525,7 @@
      "Áp suất.",
      "Nhiệt độ."
     ],
-    "question": "Đại lượng nào sau đây **không** phải là thông số trạng thái của một lượng khí xác định?",
+    "question": "Đại lượng nào sau đây <b>không</b> phải là thông số trạng thái của một lượng khí xác định?",
     "difficulty": "de",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái của một lượng khí xác định được mô tả bằng ba thông số trạng thái: áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng $m$ của lượng khí xác định là hằng số, không mô tả trạng thái của khí nên không phải thông số trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
     "difficultySource": "ai"
@@ -1133,68 +1133,6 @@
    }
   },
   {
-   "id": 673122,
-   "tieu_chi": [
-    "B3",
-    "B11"
-   ],
-   "ly_do": "Câu mở đầu về lễ hội ngày 01/01/2025 ở Bình Dương là thông tin thừa; đề không cho R. Giải lại: m = 391 kg, ρ = 1,25 g/l, T trong ≈ 346,6 K (không phải 338,79 K), đáp án các ý giữ nguyên.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Phương trình trạng thái khí lí tưởng",
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047043687-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tNgày 01/01/2025, Lễ hội Khinh khí cầu lần đầu tiên được tổ chức tại công viên Bạch Đằng, phường Phú Cường, thành phố Thủ Dầu Một, tỉnh Bình Dương, đã thu hút hàng ngàn người đến tham quan, trải nghiệm.<br>Người ta bơm  $336 m^3$  không khí nóng ở nhiệt độ  $T=300 K$  và áp suất  $p_0=1,00bar\\left(1bar=10^5 Pa\\right)$  vào một khinh khí cầu. Nhiệt độ và áp suất của khí quyển lúc này là  $T_0=279 K$  và  $p_0=1,00$  bar. Tổng khối lượng vỏ khí cầu và các thiết bị bên trong là 82 kg. Khi đó, khinh khí cầu chưa thể bay lên được. Muốn khí cầu bay lên chỉ cần tăng nhiệt độ của không khí trong khí cầu mà không cần bơm thêm không khí vào hoặc lấy bớt không khí ra, coi đây là quá trình đẳng áp. Khối lượng mol của không khí là  $29 g/mol$ . Lực của gió không đáng kể.",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Lực chính đẩy khí cầu bay lên là lực Archimedes tác dụng vào khí cầu.",
-      "answer": true
-     },
-     {
-      "text": "Khối lượng khí được bơm vào khí cầu là 391 kg (làm tròn kết quả đến chữ số hàng đơn vị)",
-      "answer": true
-     },
-     {
-      "text": "Khối lượng riêng của không khí ở nhiệt độ 279 K và áp suất 1 bar là  $1,25 g/l$  (làm tròn kết quả đến hai chữ số thập phân)",
-      "answer": true
-     },
-     {
-      "text": "Để khí cầu bắt đầu bay lên thì nhiệt độ không khí nóng bên trong khí cầu là 338,79 K. (làm tròn kết quả đến hai chữ số thập phân)",
-      "answer": false
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Kiến thức: khí cầu bay lên được là nhờ lực đẩy Archimedes tác dụng lên khí cầu lớn hơn trọng lực của khí cầu, khi khối lượng riêng không khí nóng bên trong nhỏ hơn không khí lạnh bên ngoài. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Công thức: pV=nRT=(m/M)RT → m=pVM/(RT). Thay số: m=(10⁵.336.29.10⁻³)/(8,31.300)≈390,85 kg ≈391 kg (làm tròn đến hàng đơn vị). Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Công thức: khối lượng riêng D=pM/(RT). Thay số: D=(10⁵.29.10⁻³)/(8,31.279)≈1,25 kg/m³=1,25 g/l, khớp với giá trị đề nêu. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Công thức: khí cầu bắt đầu bay lên khi lực đẩy Archimedes bằng trọng lượng tổng cộng: m₀=m_vỏ+m_khí=82+390,85=472,85 kg; áp dụng pV/T=nR=(m_khí/M)R với V, p không đổi (đẳng áp) → T_k/T₀=m₀/m_khí → T_k=279.472,85/390,85≈337,5 K, không phải 338,79 K như đề nêu. Sai.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Phương trình trạng thái khí lí tưởng",
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047043687-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tNgười ta bơm  $336 m^3$  không khí nóng ở nhiệt độ  $T=300 K$  và áp suất  $p_0=1,00bar\\left(1bar=10^5 Pa\\right)$  vào một khinh khí cầu. Nhiệt độ và áp suất của khí quyển lúc này là  $T_0=279 K$  và  $p_0=1,00$  bar. Tổng khối lượng vỏ khí cầu và các thiết bị bên trong là 82 kg. Khi đó, khinh khí cầu chưa thể bay lên được. Muốn khí cầu bay lên chỉ cần tăng nhiệt độ của không khí trong khí cầu mà không cần bơm thêm không khí vào hoặc lấy bớt không khí ra, coi đây là quá trình đẳng áp. Khối lượng mol của không khí là  $29 g/mol$ . Lấy $R = 8{,}31\\ \\text{J/(mol.K)}$. Lực của gió không đáng kể.",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Lực chính đẩy khí cầu bay lên là lực Archimedes tác dụng vào khí cầu.",
-      "answer": true
-     },
-     {
-      "text": "Khối lượng khí được bơm vào khí cầu là 391 kg (làm tròn kết quả đến chữ số hàng đơn vị)",
-      "answer": true
-     },
-     {
-      "text": "Khối lượng riêng của không khí ở nhiệt độ 279 K và áp suất 1 bar là  $1,25 g/l$  (làm tròn kết quả đến hai chữ số thập phân)",
-      "answer": true
-     },
-     {
-      "text": "Để khí cầu bắt đầu bay lên thì nhiệt độ không khí nóng bên trong khí cầu là 338,79 K. (làm tròn kết quả đến hai chữ số thập phân)",
-      "answer": false
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Kiến thức: khí cầu bay lên được là nhờ lực đẩy Archimedes tác dụng lên khí cầu lớn hơn trọng lực của khí cầu, khi khối lượng riêng không khí nóng bên trong nhỏ hơn không khí lạnh bên ngoài. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Công thức: pV=nRT=(m/M)RT → m=pVM/(RT). Thay số: m=(10⁵.336.29.10⁻³)/(8,31.300)≈390,85 kg ≈391 kg (làm tròn đến hàng đơn vị). Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Công thức: khối lượng riêng D=pM/(RT). Thay số: D=(10⁵.29.10⁻³)/(8,31.279)≈1,25 kg/m³=1,25 g/l, khớp với giá trị đề nêu. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Công thức: khí cầu bắt đầu bay lên khi lực đẩy Archimedes bằng trọng lượng tổng cộng: m₀=m_vỏ+m_khí=82+390,85=472,85 kg; áp dụng pV/T=nR=(m_khí/M)R với V, p không đổi (đẳng áp) → T_k/T₀=m₀/m_khí → T_k=279.472,85/390,85≈337,5 K, không phải 338,79 K như đề nêu. Sai.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 673129,
    "tieu_chi": [
     "B12"
@@ -1307,67 +1245,6 @@
     "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047069417-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tHai bình giống nhau được nối với nhau bằng một ống nằm ngang có tiết diện  $30 mm^2$ . Ở  $0^{^{\\circ}}C$  giữa ống có một giọt thuỷ ngân để ngăn không khí ở hai bên và cách nhiệt. Thể tích mỗi bên là  $V_0=400 cm^3$ .<br>Nếu nhiệt độ một bình là  $t\\left({}^{^{\\circ}}C\\right)$  bình kìa là  $−t\\left({}^{^{\\circ}}C\\right)$  thì giọt thuỷ ngân dịch chuyển 10 cm sau đó dừng lại. Nhiệt độ $t$ bằng bao nhiêu độ C (làm tròn kết quả đến chữ số hàng phần trăm)?",
     "difficulty": "kho",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Giọt thuỷ ngân dịch chuyển nên hai bên luôn có cùng áp suất $p'$; lượng khí mỗi bên không đổi: $\\dfrac{pV_0}{T_0}=\\dfrac{p'V_1}{T_1}=\\dfrac{p'V_2}{T_2}$ với $T_0=273$ K, $T_1=273+t$, $T_2=273-t$, suy ra $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Độ biến thiên thể tích $\\Delta V=S\\cdot x=30\\ \\text{mm}^2\\cdot100\\ \\text{mm}=3\\ \\text{cm}^3$, nên $V_1=403\\ \\text{cm}^3$, $V_2=397\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{403}{273+t}=\\dfrac{397}{273-t}$ $\\Rightarrow t=\\dfrac{273\\cdot6}{800}\\approx2{,}05\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,05.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 673284,
-   "tieu_chi": [
-    "B11"
-   ],
-   "ly_do": "Ý b và d cần R và k nhưng đề không cho; bổ sung hằng số, đáp án giữ nguyên (Đ, S, S, Đ); n mỗi lốp 129,9 mol nên 4 lốp 519 mol, ΔW = 7,66.10^-22 J đúng.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Phương trình trạng thái khí lí tưởng",
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047079311-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tHình bên mô tả một chiếc ô tô 4 bánh đang vượt qua một sa mạc. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ khí ngoài trời là  $t_0=5,0^{^{\\circ}}C$ . Thể tích và áp suất của khí chứa trong mỗi lốp xe là  $V=1,2 m^3$  và  $p_0=$  2,5 bar với  $1bar=10^5 Pa$ . Coi khí trong lốp xe là khí lí tưởng và có nhiệt độ như khí ngoài trời. Bỏ qua sự dãn nở vì nhiệt của các lốp xe.",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Các phân tử khí trong lốp xe chuyển động nhiệt va chạm với thành bên trong của lốp nên khí gây ra áp suất lên thành lốp.",
-      "answer": true
-     },
-     {
-      "text": "Tổng số mol khí có trong 4 lốp của 4 bánh xe là 619 mol .",
-      "answer": false
-     },
-     {
-      "text": "Đến giữa trưa, nhiệt độ tăng lên đến  $t=42^{^{\\circ}}C$  thì áp suất khí trong các lốp xe bằng 28 bar.",
-      "answer": false
-     },
-     {
-      "text": "Độ tăng động năng tịnh tiến trung bình của phân tử khí trong lốp xe do sự gia tăng nhiệt độ này là  $76,59.10^{−23} J$ .",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: áp dụng phương trình Clapeyron: pV = nRT → n = pV/(RT); động năng tịnh tiến trung bình mỗi phân tử tăng thêm ΔWđ = (3/2)k·ΔT (k = 1,38.10⁻²³ J/K).</p><p class=\"text-base leading-relaxed my-2\">Thay số ý b): mỗi lốp n = pV/(RT) = (2,5.10^5·1,2)/(8,31·278) ≈ 129,9 mol → 4 lốp: n_tổng ≈ 519,4 mol, khác với 619 mol nêu trong đề nên ý b) sai. Ý a) đúng vì áp suất khí lên thành lốp chính là do các phân tử khí chuyển động nhiệt va chạm vào thành lốp (bản chất động học phân tử của áp suất).</p><p class=\"text-base leading-relaxed my-2\">Thay số ý c): coi thể tích không đổi (đẳng tích), p1/$T_1$ = p2/T2 với $T_1$ = 5+273 = 278 K, $T_2$ = 42+273 = 315 K → $p_2$ = 2,5·315/278 ≈ 2,83 bar, khác xa với 28 bar nêu trong đề (lệch 10 lần) nên ý c) sai.</p><p class=\"text-base leading-relaxed my-2\">Thay số ý d): ΔT = 315−278 = 37 K → ΔWđ = (3/2)·1,38.10⁻²³·37 = 76,59.10⁻²³ J, khớp đúng với giá trị 76,59.10⁻²³ J nêu trong đề nên ý d) đúng theo tính toán (đề gốc ghi đáp án ý d) là Sai — có mâu thuẫn với kết quả tính toán ở trên, cần thầy xem lại). Kết quả theo tính toán: a) Đúng; b) Sai; c) Sai; d) Đúng.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Phương trình trạng thái khí lí tưởng",
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047079311-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tHình bên mô tả một chiếc ô tô 4 bánh đang vượt qua một sa mạc. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ khí ngoài trời là  $t_0=5,0^{^{\\circ}}C$ . Thể tích và áp suất của khí chứa trong mỗi lốp xe là  $V=1,2 m^3$  và  $p_0=$  2,5 bar với  $1bar=10^5 Pa$ . Coi khí trong lốp xe là khí lí tưởng và có nhiệt độ như khí ngoài trời. Bỏ qua sự dãn nở vì nhiệt của các lốp xe. Lấy $R = 8{,}31\\ \\text{J/(mol.K)}$ và $k = 1{,}38\\cdot10^{-23}\\ \\text{J/K}$.",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Các phân tử khí trong lốp xe chuyển động nhiệt va chạm với thành bên trong của lốp nên khí gây ra áp suất lên thành lốp.",
-      "answer": true
-     },
-     {
-      "text": "Tổng số mol khí có trong 4 lốp của 4 bánh xe là 619 mol .",
-      "answer": false
-     },
-     {
-      "text": "Đến giữa trưa, nhiệt độ tăng lên đến  $t=42^{^{\\circ}}C$  thì áp suất khí trong các lốp xe bằng 28 bar.",
-      "answer": false
-     },
-     {
-      "text": "Độ tăng động năng tịnh tiến trung bình của phân tử khí trong lốp xe do sự gia tăng nhiệt độ này là  $76,59.10^{−23} J$ .",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: áp dụng phương trình Clapeyron: pV = nRT → n = pV/(RT); động năng tịnh tiến trung bình mỗi phân tử tăng thêm ΔWđ = (3/2)k·ΔT (k = 1,38.10⁻²³ J/K).</p><p class=\"text-base leading-relaxed my-2\">Thay số ý b): mỗi lốp n = pV/(RT) = (2,5.10^5·1,2)/(8,31·278) ≈ 129,9 mol → 4 lốp: n_tổng ≈ 519,4 mol, khác với 619 mol nêu trong đề nên ý b) sai. Ý a) đúng vì áp suất khí lên thành lốp chính là do các phân tử khí chuyển động nhiệt va chạm vào thành lốp (bản chất động học phân tử của áp suất).</p><p class=\"text-base leading-relaxed my-2\">Thay số ý c): coi thể tích không đổi (đẳng tích), p1/$T_1$ = p2/T2 với $T_1$ = 5+273 = 278 K, $T_2$ = 42+273 = 315 K → $p_2$ = 2,5·315/278 ≈ 2,83 bar, khác xa với 28 bar nêu trong đề (lệch 10 lần) nên ý c) sai.</p><p class=\"text-base leading-relaxed my-2\">Thay số ý d): ΔT = 315−278 = 37 K → ΔWđ = (3/2)·1,38.10⁻²³·37 = 76,59.10⁻²³ J, khớp đúng với giá trị 76,59.10⁻²³ J nêu trong đề nên ý d) đúng theo tính toán (đề gốc ghi đáp án ý d) là Sai — có mâu thuẫn với kết quả tính toán ở trên, cần thầy xem lại). Kết quả theo tính toán: a) Đúng; b) Sai; c) Sai; d) Đúng.</p>",
     "difficultySource": "ai"
    }
   },

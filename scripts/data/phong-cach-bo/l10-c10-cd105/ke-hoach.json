@@ -1,0 +1,2594 @@
+{
+ "chac": [
+  {
+   "id": 2593,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án C dùng dấu chấm làm phép nhân; lời giải một dòng, không nêu vì sao các công thức nhiễu sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "$\\Delta A=\\Delta X+\\Delta Y$",
+     "$\\Delta A=\\Delta X-\\Delta Y$",
+     "$\\Delta A=\\Delta X.\\Delta Y$",
+     "$\\Delta A=\\dfrac{\\Delta X}{\\Delta Y}$"
+    ],
+    "question": "<p>Nếu đại lượng đo gián tiếp $A$ là tổng của hai đại lượng đo trực tiếp $X$, $Y$ (có sai số tuyệt đối lần lượt là $\\Delta X$, $\\Delta Y$), thì sai số tuyệt đối của $A$ được tính theo quy tắc nào?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của một tổng (hay hiệu) bằng tổng các sai số tuyệt đối của các số hạng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "$\\Delta A=\\Delta X+\\Delta Y$",
+     "$\\Delta A=\\Delta X-\\Delta Y$",
+     "$\\Delta A=\\Delta X\\cdot\\Delta Y$",
+     "$\\Delta A=\\dfrac{\\Delta X}{\\Delta Y}$"
+    ],
+    "question": "<p>Nếu đại lượng đo gián tiếp $A$ là tổng của hai đại lượng đo trực tiếp $X$, $Y$ (có sai số tuyệt đối lần lượt là $\\Delta X$, $\\Delta Y$), thì sai số tuyệt đối của $A$ được tính theo quy tắc nào?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đại lượng đo gián tiếp là tổng (hoặc hiệu), sai số tuyệt đối của kết quả bằng tổng các sai số tuyệt đối của các số hạng: $\\Delta A=\\Delta X+\\Delta Y$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B trừ hai sai số, như thể sai số bù trừ nhau, trong khi sai số luôn cộng dồn. C và D nhân, chia các sai số tuyệt đối, kết quả không còn cùng đơn vị với $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null,
+    "distractorNotes": {
+     "B": "Sai số không bù trừ nhau, luôn cộng dồn.",
+     "C": "Tích hai sai số có đơn vị khác đơn vị của A.",
+     "D": "Thương hai sai số không có đơn vị của A."
+    }
+   }
+  },
+  {
+   "id": 2597,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Câu hỏi kết thúc bằng ghi chú '(ghi số, đơn vị kg)' thay vì nêu đơn vị và yêu cầu làm tròn như đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "<p>Một túi gạo được cân 4 lần bằng cân đồng hồ, thu được các giá trị: 2,0 kg; 2,2 kg; 2,0 kg; 2,2 kg. Biết sai số dụng cụ của cân là 0,1 kg. Tính sai số tuyệt đối của phép đo. (ghi số, đơn vị kg)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta m = \\overline{\\Delta m} + \\Delta m_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{m} = \\dfrac{2{,}0 + 2{,}2 + 2{,}0 + 2{,}2}{4} = 2{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai số mỗi lần đo: $|2{,}0 - 2{,}1| = |2{,}2 - 2{,}1| = 0{,}1$ kg nên $\\overline{\\Delta m} = 0{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 0{,}1 + 0{,}1 = 0{,}2$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,2 kg</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "<p>Một túi gạo được cân 4 lần bằng cân đồng hồ, thu được các giá trị: 2,0 kg; 2,2 kg; 2,0 kg; 2,2 kg. Biết sai số dụng cụ của cân là 0,1 kg. Sai số tuyệt đối của phép đo bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta m = \\overline{\\Delta m} + \\Delta m_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{m} = \\dfrac{2{,}0 + 2{,}2 + 2{,}0 + 2{,}2}{4} = 2{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai số mỗi lần đo: $|2{,}0 - 2{,}1| = |2{,}2 - 2{,}1| = 0{,}1$ kg nên $\\overline{\\Delta m} = 0{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 0{,}1 + 0{,}1 = 0{,}2$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,2 kg</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 2598,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Ghi chú '(ghi số, đơn vị s)' thay cho câu hỏi rõ đơn vị và mức làm tròn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,03",
+    "question": "<p>Đo chu kì dao động của một con lắc đơn 4 lần bằng đồng hồ bấm giây (sai số dụng cụ 0,01 s), thu được: 3,02 s; 2,98 s; 3,02 s; 2,98 s. Tính sai số tuyệt đối của phép đo. (ghi số, đơn vị s)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta T = \\overline{\\Delta T} + \\Delta T_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{T} = \\dfrac{3{,}02 + 2{,}98 + 3{,}02 + 2{,}98}{4} = 3{,}00$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai số mỗi lần đo đều bằng $0{,}02$ s nên $\\overline{\\Delta T} = 0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T = 0{,}02 + 0{,}01 = 0{,}03$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,03 s</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,03",
+    "question": "<p>Đo chu kì dao động của một con lắc đơn 4 lần bằng đồng hồ bấm giây (sai số dụng cụ 0,01 s), thu được: 3,02 s; 2,98 s; 3,02 s; 2,98 s. Sai số tuyệt đối của phép đo bằng bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta T = \\overline{\\Delta T} + \\Delta T_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{T} = \\dfrac{3{,}02 + 2{,}98 + 3{,}02 + 2{,}98}{4} = 3{,}00$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai số mỗi lần đo đều bằng $0{,}02$ s nên $\\overline{\\Delta T} = 0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T = 0{,}02 + 0{,}01 = 0{,}03$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,03 s</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 2599,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu làm tròn ghi dạng ghi chú '(ghi số, đơn vị %, 1 chữ số thập phân)'; đơn vị cm đặt trong \\mathrm sát số.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,0",
+    "question": "<p>Một học sinh đo chiều dài bàn học được kết quả $d=200\\pm2\\,\\mathrm{cm}$. Tính sai số tỉ đối của phép đo này. (ghi số, đơn vị %, 1 chữ số thập phân)</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta d}{\\overline{d}} \\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = \\dfrac{2}{200} \\cdot 100\\% = 1{,}0\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,0 %</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,0",
+    "question": "<p>Một học sinh đo chiều dài bàn học được kết quả $d=(200\\pm2)$ cm. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta d}{\\overline{d}} \\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = \\dfrac{2}{200} \\cdot 100\\% = 1{,}0\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,0 %</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 674290,
+   "tieu_chi": [
+    "B9",
+    "B11",
+    "B3"
+   ],
+   "ly_do": "Đề bỏ lửng 'Phép đo T = a + b là' không khớp các ý; ý nhận biết c) đặt sau ý tính b); số đo không đặt trong công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Giả sử chiều dài của hai đoạn thẳng có giá trị đo được lần lượt là a = 40,2 ± 0,5 cm và b = 35,6 ± 0,2 cm. Phép đo T = a + b là",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Phép đo gián tiếp.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối trung bình của phép đo T là 0,35 cm",
+      "answer": false
+     },
+     {
+      "text": "Sai số tương đối của đoạn thẳng a là 0,5 cm.",
+      "answer": false
+     },
+     {
+      "text": "Kết quả phép đo là: T = 75,8 ± 0,7 cm",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=a+b$ được tính từ hai phép đo trực tiếp nên là phép đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sai số tuyệt đối của tổng bằng tổng các sai số tuyệt đối: $\\Delta T=0{,}5+0{,}2=0{,}7\\ \\text{cm}$ chứ không phải 0,35 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sai số tương đối là tỉ số không có đơn vị: $\\delta_a=\\dfrac{0{,}5}{40{,}2}\\approx1{,}2\\%$; 0,5 cm là sai số tuyệt đối của $a$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $T=40{,}2+35{,}6=75{,}8\\ \\text{cm}$, $\\Delta T=0{,}7\\ \\text{cm}$ nên $T=75{,}8\\pm0{,}7\\ \\text{cm}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Chiều dài của hai đoạn thẳng đo được lần lượt là $a = (40{,}2 \\pm 0{,}5)$ cm và $b = (35{,}6 \\pm 0{,}2)$ cm. Xét đại lượng $T = a + b$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Phép đo $T$ là phép đo gián tiếp.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối của phép đo $a$ là 0,5 cm.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của $T$ là 0,35 cm.",
+      "answer": false
+     },
+     {
+      "text": "Kết quả phép đo là $T = (75{,}8 \\pm 0{,}7)$ cm.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=a+b$ được tính từ hai phép đo trực tiếp nên là phép đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sai số tỉ đối không có đơn vị: $\\delta a=\\dfrac{0{,}5}{40{,}2}\\cdot100\\%\\approx1{,}2\\%$; 0,5 cm là sai số tuyệt đối của $a$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sai số tuyệt đối của tổng bằng tổng các sai số tuyệt đối: $\\Delta T=0{,}5+0{,}2=0{,}7$ cm chứ không phải trung bình 0,35 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\overline{T}=40{,}2+35{,}6=75{,}8$ cm, $\\Delta T=0{,}7$ cm nên $T=(75{,}8\\pm0{,}7)$ cm.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "1": "Nhầm sai số tuyệt đối 0,5 cm với sai số tỉ đối.",
+     "2": "Lấy trung bình hai sai số thay vì cộng."
+    }
+   }
+  },
+  {
+   "id": 674293,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Viết 'tỷ đối', '20cm' sát số, 'chữ số thập phân thứ hai' thay cho cách nói 'hàng phần trăm' của đề Bộ; thiếu quy ước sai số dụng cụ dùng trong lời giải.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,67",
+    "question": "Dùng thước thẳng có giới hạn đo là 20cm và độ chia nhỏ nhất là 0,5cm để đo chiều dài chiếc bút máy. Nếu chiếc bút có độ dài cỡ 15cm thì phép đo này sai số tỷ đối là bao nhiêu %? (kết quả làm tròn đến chữ số thập phân thứ hai).",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số dụng cụ lấy bằng nửa độ chia nhỏ nhất: $\\Delta l = \\dfrac{0{,}5}{2} = 0{,}25$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta l}{l} \\cdot 100\\% = \\dfrac{0{,}25}{15} \\cdot 100\\% \\approx 1{,}67\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,67 %.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,67",
+    "question": "Dùng thước thẳng có giới hạn đo 20 cm và độ chia nhỏ nhất 0,5 cm để đo chiều dài một chiếc bút dài khoảng 15 cm. Lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số dụng cụ lấy bằng nửa độ chia nhỏ nhất: $\\Delta l = \\dfrac{0{,}5}{2} = 0{,}25$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta l}{l} \\cdot 100\\% = \\dfrac{0{,}25}{15} \\cdot 100\\% \\approx 1{,}67\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,67 %.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 674831,
+   "tieu_chi": [
+    "B3",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "'Con số 1,55 là kết quả của phép tính' diễn đạt lủng củng; lời giải có dòng gạch đầu dòng và 'Đáp án đúng là A' thừa, không có 'Sai vì'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "sai số tuyệt đối.",
+     "sai số ngẫu nhiên.",
+     "sai số tỉ đối.",
+     "quãng đường trung bình."
+    ],
+    "question": "Khi đo quãng đường di chuyển của vật, kết quả thu được là  $s=(125,86\\pm 1,55)$ cm. Con số 1,55 là kết quả của phép tính",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo được viết dưới dạng $\\bar{A} \\pm \\Delta A$, trong đó $\\bar{A}$ là giá trị trung bình và $\\Delta A$ là sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Với $s=(125,86\\pm 1,55)$ cm:</p><p class=\"text-base leading-relaxed my-2\">- Giá trị trung bình: $\\bar{s}=125,86$ cm.</p><p class=\"text-base leading-relaxed my-2\">- Sai số tuyệt đối: $\\Delta s=1,55$ cm.</p><p class=\"text-base leading-relaxed my-2\">Vậy số $1,55$ là sai số tuyệt đối của phép đo. Đáp án đúng là <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "sai số tuyệt đối.",
+     "sai số ngẫu nhiên.",
+     "sai số tỉ đối.",
+     "quãng đường trung bình."
+    ],
+    "question": "Khi đo quãng đường di chuyển của một vật, kết quả thu được là $s=(125{,}86\\pm 1{,}55)$ cm. Số 1,55 cm là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo được viết dưới dạng $s=\\bar s\\pm\\Delta s$, trong đó $\\bar s=125{,}86$ cm là giá trị trung bình, $\\Delta s=1{,}55$ cm là sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là một loại sai số theo nguyên nhân, không phải đại lượng ghi sau dấu ±. C sai vì sai số tỉ đối không có đơn vị, tính bằng %. D là số 125,86 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "B": "Sai số ngẫu nhiên là loại sai số, không phải số sau dấu ±.",
+     "C": "Sai số tỉ đối không có đơn vị, tính bằng %.",
+     "D": "Quãng đường trung bình là 125,86 cm."
+    }
+   }
+  },
+  {
+   "id": 680069,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề kết thúc 'là?' kèm ghi chú '3 chữ số có nghĩa'; viết lại theo cách đề Bộ nêu mức làm tròn (đáp số 1,19 không đổi).",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,19",
+    "question": "Khi đo quãng đường di chuyển của một xe ô tô đồ chơi một học sinh đã thu được kết quả là  $s=125,9\\pm 1,5 cm.$ Sai số tương đối của phép đo này là? (kết quả lấy theo % và lấy 3 chữ số có nghĩa)",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối: $\\delta = \\dfrac{\\Delta s}{s}\\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">Từ $s = 125{,}9 \\pm 1{,}5\\ \\text{cm}$: $\\delta = \\dfrac{1{,}5}{125{,}9}\\cdot 100\\% \\approx 1{,}191\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}19\\%$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,19",
+    "question": "Khi đo quãng đường di chuyển của một xe ô tô đồ chơi, một học sinh thu được kết quả $s=(125{,}9\\pm 1{,}5)$ cm. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối: $\\delta = \\dfrac{\\Delta s}{s}\\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">Từ $s = 125{,}9 \\pm 1{,}5\\ \\text{cm}$: $\\delta = \\dfrac{1{,}5}{125{,}9}\\cdot 100\\% \\approx 1{,}191\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}19\\%$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680096,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu '(lấy đến hai chữ số có nghĩa)' viết thành ghi chú; đơn vị đặt trong công thức sát số.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3,0",
+    "question": "Kết quả thực hành đo quãng đường và thời gian chuyển động của một viên bi lần lượt là  $s=\\left(50,0\\pm 0,5\\right) cm$ và  $t=\\left(7,10\\pm 0,14\\right) s$ . Sai số tỉ đối của tốc độ bằng bao nhiêu phần trăm? (lấy đến hai chữ số có nghĩa)",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{s}{t}$ là thương của hai đại lượng đo nên sai số tỉ đối cộng lại: $\\dfrac{\\Delta v}{v} = \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta t}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta s}{s} = \\dfrac{0{,}5}{50{,}0} = 0{,}01$; $\\dfrac{\\Delta t}{t} = \\dfrac{0{,}14}{7{,}10} \\approx 0{,}0197$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta v}{v} = 0{,}01 + 0{,}0197 = 0{,}0297 \\approx 3{,}0\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}0\\%$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3,0",
+    "question": "Kết quả thực hành đo quãng đường và thời gian chuyển động của một viên bi lần lượt là $s=(50{,}0\\pm 0{,}5)$ cm và $t=(7{,}10\\pm 0{,}14)$ s. Sai số tỉ đối của phép đo tốc độ bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{s}{t}$ là thương của hai đại lượng đo nên sai số tỉ đối cộng lại: $\\dfrac{\\Delta v}{v} = \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta t}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta s}{s} = \\dfrac{0{,}5}{50{,}0} = 0{,}01$; $\\dfrac{\\Delta t}{t} = \\dfrac{0{,}14}{7{,}10} \\approx 0{,}0197$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta v}{v} = 0{,}01 + 0{,}0197 = 0{,}0297 \\approx 3{,}0\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}0\\%$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680097,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đáp số 5,25 có hai chữ số thập phân nhưng đề không nêu mức làm tròn; đơn vị '(cm)' đặt trong công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "5,25",
+    "question": "Một khối hộp hình chữ nhật có đáy là hình vuông cạnh a, chiều cao b. Người ta đo được các thông số sau:  $a=50\\pm 1 (cm)$  và  $b=80\\pm 1 (cm)$ . Biết thể tích của khối hộp được xác định bằng công thức  $V=a^2\\cdot b.$  Sai số tương đối của V là bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$V = a^2 b$ nên sai số tỉ đối: $\\dfrac{\\Delta V}{V} = 2\\dfrac{\\Delta a}{a} + \\dfrac{\\Delta b}{b}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta V}{V} = 2\\cdot\\dfrac{1}{50} + \\dfrac{1}{80} = 0{,}04 + 0{,}0125 = 0{,}0525$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5{,}25\\%$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "5,25",
+    "question": "Một khối hộp chữ nhật có đáy là hình vuông cạnh $a$, chiều cao $b$, thể tích $V=a^2b$. Đo được $a=(50\\pm 1)$ cm và $b=(80\\pm 1)$ cm. Sai số tỉ đối của $V$ bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$V = a^2 b$ nên sai số tỉ đối: $\\dfrac{\\Delta V}{V} = 2\\dfrac{\\Delta a}{a} + \\dfrac{\\Delta b}{b}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta V}{V} = 2\\cdot\\dfrac{1}{50} + \\dfrac{1}{80} = 0{,}04 + 0{,}0125 = 0{,}0525$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5{,}25\\%$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680121,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề dài, bảng số liệu dán bằng tab vỡ dòng; thiếu yêu cầu làm tròn; '0,02s' sát đơn vị.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,04",
+    "question": "Một học sinh thực hiện thí nghiệm đo thời gian rơi của một chiếc bút bằng cách thả chiếc bút từ độ cao ngang với đỉnh đầu rồi dùng chương trình bấm giờ trên điện thoại để đo thời gian từ lúc thả đến lúc bút chạm đất. Số liệu đo được ghi ở bảng bên dưới. Lấy sai số dụng cụ là 0,02s. Sai số tuyệt đối của phép đo này là bao nhiêu s (giây)?<br>Lần đo\t1\t2\t3<br>Thời gian rơi (s)\t0,50\t0,54\t0,55",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta t = \\overline{\\Delta t} + \\Delta t_{dc}$ (sai số ngẫu nhiên trung bình cộng sai số dụng cụ).</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar{t} = \\dfrac{0{,}50 + 0{,}54 + 0{,}55}{3} = 0{,}53\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số từng lần: $0{,}03$; $0{,}01$; $0{,}02\\ \\text{s}$, trung bình $\\overline{\\Delta t} = \\dfrac{0{,}03 + 0{,}01 + 0{,}02}{3} = 0{,}02\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t = 0{,}02 + 0{,}02 = 0{,}04\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}04$ s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,04",
+    "question": "Một học sinh đo thời gian rơi của một chiếc bút từ độ cao ngang đỉnh đầu xuống đất bằng chương trình bấm giờ trên điện thoại. Ba lần đo được: 0,50 s; 0,54 s; 0,55 s. Lấy sai số dụng cụ là 0,02 s. Sai số tuyệt đối của phép đo bằng bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta t = \\overline{\\Delta t} + \\Delta t_{dc}$ (sai số ngẫu nhiên trung bình cộng sai số dụng cụ).</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar{t} = \\dfrac{0{,}50 + 0{,}54 + 0{,}55}{3} = 0{,}53\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số từng lần: $0{,}03$; $0{,}01$; $0{,}02\\ \\text{s}$, trung bình $\\overline{\\Delta t} = \\dfrac{0{,}03 + 0{,}01 + 0{,}02}{3} = 0{,}02\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t = 0{,}02 + 0{,}02 = 0{,}04\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}04$ s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680180,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Bảng số liệu dán bằng tab vỡ dòng, có '4, 2' sai định dạng; yêu cầu làm tròn viết '1 chữ số sau dấu phẩy' thay cho 'hàng phần mười'.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Bảng thể hiện kết quả đo khối lượng của một túi trái cây bằng cân đồng hồ. Biết sai số dụng cụ là 0,1 kg.<br>Lần đo\tm (kg)<br>1\t4,3<br>2\t4,4<br>3\t4,5<br>4\t4, 2<br>Sai số tuyệt đối của phép đo là bao nhiêu kg ?( Kết quả lấy đến 1 chữ số sau dấu phẩy thập phân).",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta m = \\overline{\\Delta m} + \\Delta m_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar{m} = \\dfrac{4{,}3 + 4{,}4 + 4{,}5 + 4{,}2}{4} = 4{,}35\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số từng lần: $0{,}05$; $0{,}05$; $0{,}15$; $0{,}15\\ \\text{kg}$, trung bình $\\overline{\\Delta m} = \\dfrac{0{,}05 + 0{,}05 + 0{,}15 + 0{,}15}{4} = 0{,}1\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 0{,}1 + 0{,}1 = 0{,}2\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2$ kg.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Cân một túi trái cây 4 lần bằng cân đồng hồ, thu được: 4,3 kg; 4,4 kg; 4,5 kg; 4,2 kg. Biết sai số dụng cụ là 0,1 kg. Sai số tuyệt đối của phép đo bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta m = \\overline{\\Delta m} + \\Delta m_{dc}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar{m} = \\dfrac{4{,}3 + 4{,}4 + 4{,}5 + 4{,}2}{4} = 4{,}35\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số từng lần: $0{,}05$; $0{,}05$; $0{,}15$; $0{,}15\\ \\text{kg}$, trung bình $\\overline{\\Delta m} = \\dfrac{0{,}05 + 0{,}05 + 0{,}15 + 0{,}15}{4} = 0{,}1\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 0{,}1 + 0{,}1 = 0{,}2\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2$ kg.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680186,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề viết m, V, ρ ngoài công thức và câu rườm ('Một vật có… có khối lượng riêng ρ được xác định…'); nhiễu đã là lỗi tính thật nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "2,4%.",
+     "60%.",
+     "17%.",
+     "7%."
+    ],
+    "question": "Một vật có khối lượng m và thể tích V, có khối lượng riêng ρ được xác định bằng công thức   $\\rho =\\frac{m}{V}$ . Biết sai số tương đối của m và V lần lượt là 12% và 5%. Sai số tương đối của ρ là:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đại lượng gián tiếp $\\rho=\\dfrac mV$ là thương của hai đại lượng đo; với phép nhân hoặc chia, sai số tương đối của kết quả bằng tổng các sai số tương đối: $\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac{\\Delta m}{m}+\\dfrac{\\Delta V}{V}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta\\rho}{\\rho}=12\\%+5\\%=17\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 2,4% $=12\\%:5$ và 60% $=12\\%\\cdot5$ là lấy thương hoặc tích của hai sai số tương đối; 7% $=12\\%-5\\%$ là lấy hiệu, trong khi sai số luôn cộng lại chứ không bù trừ nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "2,4%.",
+     "60%.",
+     "17%.",
+     "7%."
+    ],
+    "question": "Khối lượng riêng của một vật được xác định bằng công thức $\\rho =\\dfrac{m}{V}$. Sai số tỉ đối của phép đo $m$ và $V$ lần lượt là 12% và 5%. Sai số tỉ đối của $\\rho$ là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đại lượng gián tiếp $\\rho=\\dfrac mV$ là thương của hai đại lượng đo; với phép nhân hoặc chia, sai số tương đối của kết quả bằng tổng các sai số tương đối: $\\dfrac{\\Delta\\rho}{\\rho}=\\dfrac{\\Delta m}{m}+\\dfrac{\\Delta V}{V}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta\\rho}{\\rho}=12\\%+5\\%=17\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 2,4% $=12\\%:5$ và 60% $=12\\%\\cdot5$ là lấy thương hoặc tích của hai sai số tương đối; 7% $=12\\%-5\\%$ là lấy hiệu, trong khi sai số luôn cộng lại chứ không bù trừ nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680216,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Số thập phân trong công thức không có {,} và đơn vị '(cm)', '(s)' đặt trong ngoặc sát công thức; đáp số và mức làm tròn giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "2,7",
+    "question": "Một học sinh thực hiện hai phép đo để xác định tốc độ trung bình của viên bi chuyển động trên máng nghiêng có kết quả như sau:<br>- Quãng đường bi đi được trên máng nghiêng:  $s=150,0\\pm 1,5 (cm)$ .<br>- Thời gian bi đi trên máng nghiêng:  $t=1,20\\pm 0,02 (s)$ .<br>Sai số tương đối (tỉ đối) của phép đo tốc độ của viên bi là bao nhiêu %? (làm tròn kết quả đến chữ số hàng phần mười).",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{s}{t}$ nên sai số tỉ đối: $\\dfrac{\\Delta v}{v} = \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta t}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta s}{s} = \\dfrac{1{,}5}{150{,}0} = 0{,}01$; $\\dfrac{\\Delta t}{t} = \\dfrac{0{,}02}{1{,}20} \\approx 0{,}0167$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta v}{v} = 0{,}0267 \\approx 2{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}7\\%$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "2,7",
+    "question": "Một học sinh xác định tốc độ trung bình của viên bi chuyển động trên máng nghiêng bằng hai phép đo:<br>- Quãng đường bi đi được: $s=(150{,}0\\pm 1{,}5)$ cm.<br>- Thời gian bi đi trên máng: $t=(1{,}20\\pm 0{,}02)$ s.<br>Sai số tỉ đối của phép đo tốc độ bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{s}{t}$ nên sai số tỉ đối: $\\dfrac{\\Delta v}{v} = \\dfrac{\\Delta s}{s} + \\dfrac{\\Delta t}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\dfrac{\\Delta s}{s} = \\dfrac{1{,}5}{150{,}0} = 0{,}01$; $\\dfrac{\\Delta t}{t} = \\dfrac{0{,}02}{1{,}20} \\approx 0{,}0167$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta v}{v} = 0{,}0267 \\approx 2{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}7\\%$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680335,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án C dùng 'tương đối' lệch thuật ngữ ba phương án kia; lời giải dẫn 'vi phân logarit' ngoài chương trình lớp 10 và có dòng 'Đáp án đúng là A' thừa.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "tổng các sai số tỉ đối của các thừa số.",
+     "hiệu các sai số tỉ đối của các thừa số.",
+     "tích các sai số tương đối của các thừa số.",
+     "thương các sai số tỉ đối của các thừa số."
+    ],
+    "question": "Sai số tỉ đối của một tích bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét tích $N = A \\cdot B$ với $A$ và $B$ là các đại lượng đo trực tiếp, có sai số tuyệt đối lần lượt là $\\Delta A$, $\\Delta B$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối của tích được tính theo công thức lấy vi phân logarit (áp dụng khi sai số nhỏ):</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta N}{N} \\approx \\dfrac{\\Delta A}{A} + \\dfrac{\\Delta B}{B}$</p><p class=\"text-base leading-relaxed my-2\">Tổng quát với tích nhiều thừa số: $\\dfrac{\\Delta N}{N} = \\dfrac{\\Delta A_1}{A_1} + \\dfrac{\\Delta A_2}{A_2} + \\cdots + \\dfrac{\\Delta A_n}{A_n}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy sai số tỉ đối của một tích bằng <b>tổng các sai số tỉ đối của các thừa số</b>. Đáp án đúng là <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "tổng các sai số tỉ đối của các thừa số.",
+     "hiệu các sai số tỉ đối của các thừa số.",
+     "tích các sai số tỉ đối của các thừa số.",
+     "thương các sai số tỉ đối của các thừa số."
+    ],
+    "question": "Sai số tỉ đối của một tích bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đại lượng đo gián tiếp là tích $N=A\\cdot B$, sai số tỉ đối của kết quả bằng tổng các sai số tỉ đối của các thừa số: $\\dfrac{\\Delta N}{N}=\\dfrac{\\Delta A}{A}+\\dfrac{\\Delta B}{B}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B lấy hiệu, như thể sai số bù trừ nhau, trong khi sai số luôn cộng dồn. C và D nhân, chia các sai số tỉ đối theo dạng của phép tính đại lượng, nhầm quy tắc tính đại lượng với quy tắc tính sai số.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "B": "Sai số không bù trừ, luôn cộng dồn.",
+     "C": "Chép phép nhân của đại lượng sang sai số.",
+     "D": "Chia các sai số tỉ đối, không có cơ sở."
+    }
+   }
+  },
+  {
+   "id": 680565,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu '2 chữ số có nghĩa' và 'bao nhiêu %?' ghi dạng ghi chú; kết quả đo viết ngoài ngoặc, 'l =' ngoài công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,33",
+    "question": "Khi đo chiều dài của chiếc bàn học, một học sinh viết được kết quả là l =  $152,0\\pm 0,5\\left(cm\\right).$  Sai số tỉ đối của phép đo này là bao nhiêu %? (kết quả làm tròn đến 2 chữ số có nghĩa).",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta l}{l}\\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = \\dfrac{0{,}5}{152{,}0}\\cdot 100\\% \\approx 0{,}3289\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}33\\%$ (2 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,33",
+    "question": "Khi đo chiều dài của chiếc bàn học, một học sinh viết được kết quả $l=(152{,}0\\pm 0{,}5)$ cm. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta l}{l}\\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = \\dfrac{0{,}5}{152{,}0}\\cdot 100\\% \\approx 0{,}3289\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}33\\%$ (2 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680620,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Thẻ <br> cắt giữa chữ 'tuyệt đối'; kết quả đo viết ngoài công thức, không có ngoặc.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1",
+    "question": "Một học sinh đo chiều dài của bàn học, kết quả thu được như sau d = 120 ± 1 cm. Sai số tuyệt<br>đối của phép đo trên là bao nhiêu cm?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo viết dưới dạng $d=\\bar d\\pm\\Delta d$ với $\\Delta d$ là sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Từ $d=120\\pm 1\\ \\text{cm}$ suy ra $\\Delta d=1\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1 cm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1",
+    "question": "Một học sinh đo chiều dài của bàn học được kết quả $d=(120\\pm 1)$ cm. Sai số tuyệt đối của phép đo bằng bao nhiêu cm?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo viết dưới dạng $d=\\bar d\\pm\\Delta d$ với $\\Delta d$ là sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Từ $d=120\\pm 1\\ \\text{cm}$ suy ra $\\Delta d=1\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1 cm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680754,
+   "tieu_chi": [
+    "B3",
+    "B10"
+   ],
+   "ly_do": "Đề dài, yêu cầu 'các phép tính lấy 2 chữ số sau dấu phẩy' gây hiểu là làm tròn từng bước (ra 0,40 thay vì 0,48); chỉ cần làm tròn kết quả cuối.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,48",
+    "question": "Để tính gia tốc rơi tự do g, người ta có thể dùng công thức tính chu kì của một con lắc đơn gồm một vật nặng có kích thước nhỏ treo vào một dây nhẹ, không co giãn:<br>$T=2\\pi \\sqrt{\\frac{l}{g}}$ , trong đó, T là thời gian để vật nặng thực hiện một dao động và l là chiều dài sợi dây. Trong thí nghiệm với con lắc đơn, người ta đo được:  $l=(0,350\\pm 0,005)$  m và  $T=(1,18\\pm 0,02)$  s. Sai số tuyệt đối của phép đo này là bao nhiêu $m/s^2$? (kết quả các phép tính lấy 2 chữ số sau dấu phẩy thập phân)",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $T=2\\pi\\sqrt{\\dfrac{l}{g}}$ suy ra $g=\\dfrac{4\\pi^2 l}{T^2}$, nên sai số tương đối $\\dfrac{\\Delta g}{g}=\\dfrac{\\Delta l}{l}+2\\dfrac{\\Delta T}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\pi^2\\cdot 0{,}350}{1{,}18^2}\\approx 9{,}92\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta g}{g}=\\dfrac{0{,}005}{0{,}350}+2\\cdot\\dfrac{0{,}02}{1{,}18}\\approx 0{,}0482$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta g\\approx 0{,}0482\\cdot 9{,}92\\approx 0{,}48\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,48 m/s².</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,48",
+    "question": "Đo gia tốc rơi tự do $g$ bằng con lắc đơn, dùng công thức chu kì $T=2\\pi \\sqrt{\\dfrac{l}{g}}$ với $l$ là chiều dài dây. Đo được $l=(0{,}350\\pm 0{,}005)$ m và $T=(1{,}18\\pm 0{,}02)$ s. Sai số tuyệt đối của phép đo $g$ bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $T=2\\pi\\sqrt{\\dfrac{l}{g}}$ suy ra $g=\\dfrac{4\\pi^2 l}{T^2}$, nên sai số tương đối $\\dfrac{\\Delta g}{g}=\\dfrac{\\Delta l}{l}+2\\dfrac{\\Delta T}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\pi^2\\cdot 0{,}350}{1{,}18^2}\\approx 9{,}92\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta g}{g}=\\dfrac{0{,}005}{0{,}350}+2\\cdot\\dfrac{0{,}02}{1{,}18}\\approx 0{,}0482$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta g\\approx 0{,}0482\\cdot 9{,}92\\approx 0{,}48\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,48 m/s².</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 680974,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Đề 3 dòng kể 'nhóm học sinh tiến hành đo đạc…' thừa; lời giải có lỗi chữ 'trung bình cộng cộng/trừ'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$v=\\overline{v}\\pm \\frac{\\Delta v}{2}.$",
+     "$v=\\overline{v}\\pm \\Delta v.$",
+     "$v=\\Delta v\\pm \\frac{\\overline{v}}{2}.$",
+     "$v=\\Delta v\\pm \\overline{v}.$"
+    ],
+    "question": "Một nhóm học sinh tiến hành đo đạc tốc độ trung bình v của một chiếc xe. Qua các lần đo, nhóm học sinh xác định được giá trị trung bình của tốc độ trung bình là  $\\overline{v}$  và sai số tuyệt đối của tốc độ trong phép đo trên là $\\Delta v$ . Cách biểu diễn đúng kết quả của v là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong phép đo trực tiếp nhiều lần, kết quả được biểu diễn dưới dạng giá trị trung bình cộng cộng/trừ sai số tuyệt đối: $\\bar{x} \\pm \\Delta x$.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng cho tốc độ trung bình: giá trị trung bình là $\\bar{v}$, sai số tuyệt đối là $\\Delta v$, nên</p><p class=\"text-base leading-relaxed my-2\">$v = \\bar{v} \\pm \\Delta v$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B đúng. Các phương án còn lại sai vì chia đôi sai số hoặc đổi vai trò giữa $\\bar{v}$ và $\\Delta v$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$v=\\overline{v}\\pm \\frac{\\Delta v}{2}.$",
+     "$v=\\overline{v}\\pm \\Delta v.$",
+     "$v=\\Delta v\\pm \\frac{\\overline{v}}{2}.$",
+     "$v=\\Delta v\\pm \\overline{v}.$"
+    ],
+    "question": "Đo tốc độ trung bình $v$ của một chiếc xe nhiều lần, xác định được giá trị trung bình $\\overline{v}$ và sai số tuyệt đối $\\Delta v$. Cách viết đúng kết quả đo $v$ là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo được viết dưới dạng giá trị trung bình cộng, trừ sai số tuyệt đối: $v=\\overline{v}\\pm\\Delta v$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C chia đôi một đại lượng, không có quy tắc nào như vậy. C và D đổi vai trò giữa $\\overline{v}$ và $\\Delta v$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "A": "Không chia đôi sai số tuyệt đối.",
+     "C": "Đổi vai trò giá trị trung bình và sai số.",
+     "D": "Đổi vai trò giá trị trung bình và sai số."
+    }
+   }
+  },
+  {
+   "id": 680993,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đơn vị '(m/s^2)' đặt trong công thức, số thập phân không có {,}; yêu cầu làm tròn ghi dạng ghi chú.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "4,5",
+    "question": "Kết quả của một phép đo gia tốc rơi tự do được viết dưới dạng như sau:  $g=9,78\\pm 0,44 (m/s^2)$ . Sai số tỉ đối của phép đo này là bao nhiêu phần trăm? (kết quả lấy đến hàng phần mười)",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối $\\delta=\\dfrac{\\Delta g}{g}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{0{,}44}{9{,}78}\\cdot100\\%\\approx4{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4{,}5$ %.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "4,5",
+    "question": "Kết quả của một phép đo gia tốc rơi tự do là $g=(9{,}78\\pm 0{,}44)$ m/s². Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối $\\delta=\\dfrac{\\Delta g}{g}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{0{,}44}{9{,}78}\\cdot100\\%\\approx4{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4{,}5$ %.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 681064,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề gõ thiếu 'mà bi được đoạn d', lặp lại định nghĩa δd, δt dài; câu hỏi 'là bao nhiêu %?' chưa theo cách hỏi đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "8",
+    "question": "Một học sinh thực hiện thí nghiệm đo gia tốc rơi tự do g của một viên bi bằng cách đo độ dịch chuyển d của bi kể từ lúc thả và đo khoảng thời gian t tương ứng mà bi được đoạn d. Biết  $d=\\frac{1}{2}gt^2$ . Sai số tỉ đối của d và của t lần lượt là  $\\delta d=\\frac{\\Delta d}{d}=2\\%$ ,  $\\delta t=\\frac{\\Delta t}{t}=3\\%$ . Sai số tỉ đối  $\\delta g$  của phép đo g là bao nhiêu %?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $g=\\dfrac{2d}{t^2}$, sai số tỉ đối của tích thương cộng các sai số tỉ đối với số mũ: $\\delta g=\\delta d+2\\delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta g=2\\%+2\\cdot3\\%=8\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $8$ %.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "8",
+    "question": "Đo gia tốc rơi tự do $g$ của một viên bi bằng cách đo quãng đường $d$ bi rơi được kể từ lúc thả và khoảng thời gian $t$ tương ứng, với $d=\\dfrac{1}{2}gt^2$. Sai số tỉ đối của $d$ và $t$ lần lượt là 2% và 3%. Sai số tỉ đối của phép đo $g$ bằng bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $g=\\dfrac{2d}{t^2}$, sai số tỉ đối của tích thương cộng các sai số tỉ đối với số mũ: $\\delta g=\\delta d+2\\delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta g=2\\%+2\\cdot3\\%=8\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $8$ %.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 681577,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Gõ sai 'đi dược'; kết quả đo viết ngoài công thức, không có ngoặc. Bốn ý đã xếp nhận biết → vận dụng, 2 đúng 2 sai nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Để đo tốc độ trung bình của một vật chuyển động thẳng, người ta đo quãng đường s vật đi dược trong thời gian t. Kết quả phép đo s và t lần lượt là s = 10,00 ± 0,02 m và t = 5,0 ± 0,1 s.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Giá trị 0,1 s trong phép đo thời gian t gọi là sai số tương đối.",
+      "answer": false
+     },
+     {
+      "text": "Giá trị 10,00 m trong phép đo quãng đường s gọi là giá trị trung bình của phép đo.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối của phép đo quãng đường s là 2%.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tương đối khi tính tốc độ trung bình của vật là 2,2%.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ký hiệu: $\\Delta s = 0{,}02\\ \\text{m}$, $\\Delta t = 0{,}1\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. 0,1 s là sai số tuyệt đối của phép đo thời gian, chứ không phải sai số tương đối (sai số tương đối là $\\dfrac{0{,}1}{5{,}0} = 2\\%$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. 10,00 m là giá trị trung bình của phép đo $s$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\delta_s = \\dfrac{0{,}02}{10{,}00} = 0{,}2\\%$, chứ không phải 2%.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v = \\dfrac{s}{t}$ nên $\\delta_v = \\delta_s + \\delta_t = 0{,}2\\% + 2\\% = 2{,}2\\%$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Để đo tốc độ trung bình của một vật chuyển động thẳng, người ta đo quãng đường $s$ vật đi được trong thời gian $t$. Kết quả đo là $s=(10{,}00\\pm 0{,}02)$ m và $t=(5{,}0\\pm 0{,}1)$ s.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Giá trị 0,1 s trong phép đo thời gian t gọi là sai số tương đối.",
+      "answer": false
+     },
+     {
+      "text": "Giá trị 10,00 m trong phép đo quãng đường s gọi là giá trị trung bình của phép đo.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối của phép đo quãng đường s là 2%.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tương đối khi tính tốc độ trung bình của vật là 2,2%.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ký hiệu: $\\Delta s = 0{,}02\\ \\text{m}$, $\\Delta t = 0{,}1\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. 0,1 s là sai số tuyệt đối của phép đo thời gian, chứ không phải sai số tương đối (sai số tương đối là $\\dfrac{0{,}1}{5{,}0} = 2\\%$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. 10,00 m là giá trị trung bình của phép đo $s$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\delta_s = \\dfrac{0{,}02}{10{,}00} = 0{,}2\\%$, chứ không phải 2%.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v = \\dfrac{s}{t}$ nên $\\delta_v = \\delta_s + \\delta_t = 0{,}2\\% + 2\\% = 2{,}2\\%$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682564,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu 'làm tròn về 2 chữ số có nghĩa' và đơn vị '(m)', '(s)' đặt trong công thức; câu 'Biết tốc độ… v = s/t' thừa.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,31",
+    "question": "Một vật chuyển động đều với quãng đường vật đi được:  $s=13,8\\pm 0,2 (m)$  trong khoảng thời gian  $t=4,0\\pm 0,3 (s).$  Biết tốc độ của vật được xác định theo biểu thức  $v=\\frac{s}{t}.$  Tính sai số tuyệt đối của phép đo tốc độ theo đơn vị m/s. Kết quả làm tròn về 2 chữ số có nghĩa.",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ $v = \\dfrac{s}{t}$ là thương của hai đại lượng đo trực tiếp nên sai số tỉ đối cộng lại: $\\dfrac{\\Delta v}{\\bar v} = \\dfrac{\\Delta s}{\\bar s} + \\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar v = \\dfrac{13{,}8}{4{,}0} = 3{,}45\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\dfrac{\\Delta v}{\\bar v} = \\dfrac{0{,}2}{13{,}8} + \\dfrac{0{,}3}{4{,}0} \\approx 0{,}0145 + 0{,}075 = 0{,}0895$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối: $\\Delta v = 0{,}0895 \\cdot 3{,}45 \\approx 0{,}309\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,31 m/s (2 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,31",
+    "question": "Một vật chuyển động đều đi được quãng đường $s=(13{,}8\\pm 0{,}2)$ m trong khoảng thời gian $t=(4{,}0\\pm 0{,}3)$ s. Sai số tuyệt đối của phép đo tốc độ bằng bao nhiêu m/s (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ $v = \\dfrac{s}{t}$ là thương của hai đại lượng đo trực tiếp nên sai số tỉ đối cộng lại: $\\dfrac{\\Delta v}{\\bar v} = \\dfrac{\\Delta s}{\\bar s} + \\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar v = \\dfrac{13{,}8}{4{,}0} = 3{,}45\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\dfrac{\\Delta v}{\\bar v} = \\dfrac{0{,}2}{13{,}8} + \\dfrac{0{,}3}{4{,}0} \\approx 0{,}0145 + 0{,}075 = 0{,}0895$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối: $\\Delta v = 0{,}0895 \\cdot 3{,}45 \\approx 0{,}309\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,31 m/s (2 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682712,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Kết quả đo viết ngoài công thức, không có ngoặc, thừa khoảng trắng; nhiễu đã là lỗi thật (lấy Δs, quên nhân 100%) nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "0,013 cm.",
+     "1,332 %.",
+     "1,544 cm.",
+     "1,544 %."
+    ],
+    "question": "Khi đo quãng đường di chuyển của  một vật, kết quả thu được là s = 115,888 ± 1,544 cm. Sai số tỉ đối của phép đo này là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối là tỉ số giữa sai số tuyệt đối và giá trị trung bình, thường viết bằng phần trăm: $\\delta=\\dfrac{\\Delta s}{\\bar s}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{1{,}544}{115{,}888}\\cdot100\\%\\approx1{,}332\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,544 cm chính là sai số tuyệt đối, có đơn vị cm. 1,544 % lấy sai số tuyệt đối viết thành phần trăm mà không chia cho giá trị trung bình. 0,013 cm là tỉ số $0{,}01332$ chưa đổi sang phần trăm và gán thêm đơn vị cm, trong khi sai số tỉ đối không có đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "0,013 cm.",
+     "1,332 %.",
+     "1,544 cm.",
+     "1,544 %."
+    ],
+    "question": "Khi đo quãng đường di chuyển của một vật, kết quả thu được là $s=(115{,}888\\pm 1{,}544)$ cm. Sai số tỉ đối của phép đo này là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối là tỉ số giữa sai số tuyệt đối và giá trị trung bình, thường viết bằng phần trăm: $\\delta=\\dfrac{\\Delta s}{\\bar s}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{1{,}544}{115{,}888}\\cdot100\\%\\approx1{,}332\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,544 cm chính là sai số tuyệt đối, có đơn vị cm. 1,544 % lấy sai số tuyệt đối viết thành phần trăm mà không chia cho giá trị trung bình. 0,013 cm là tỉ số $0{,}01332$ chưa đổi sang phần trăm và gán thêm đơn vị cm, trong khi sai số tỉ đối không có đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682748,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý a) dư '$$' và dấu chấm làm phép nhân; lời giải ý c) dẫn công thức thống kê t·s/√n ngoài chương trình lớp 10.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Khi nói về sai số khi đo các đại lượng vật lí, câu nào đúng câu nào sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Công thức tính sai số tỉ đối là:   $\\delta A=\\frac{\\Delta A}{A}.100\\%$  . $$",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối càng lớn phép đo càng chính xác.",
+      "answer": false
+     },
+     {
+      "text": "Sai số ngẫu nhiên thường được lấy bằng  $\\frac{1}{2}$  hoặc 1 độ chia nhỏ nhất trên dụng cụ đo.",
+      "answer": false
+     },
+     {
+      "text": "Lặp lại thí nghiệm nhiều lần sẽ làm giảm sai số ngẫu nhiên.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>a) Đúng.</strong> Sai số tỉ đối của phép đo đại lượng $A$ là tỉ số giữa sai số tuyệt đối và giá trị trung bình, tính theo phần trăm: $\\delta A=\\frac{\\Delta A}{A}\\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\"><strong>b) Sai.</strong> Sai số tỉ đối càng <em>nhỏ</em> thì phép đo càng chính xác, vì sai số tương đối với giá trị đo càng bé.</p><p class=\"text-base leading-relaxed my-2\"><strong>c) Sai.</strong> Việc lấy $\\frac{1}{2}$ hoặc 1 độ chia nhỏ nhất là cách xác định <em>sai số dụng cụ</em>, không phải sai số ngẫu nhiên. Sai số ngẫu nhiên được tính bằng phương pháp thống kê từ các lần đo, ví dụ $\\Delta\\bar{A}_{ngẫu\\,nhiên}=\\frac{t\\,s}{\\sqrt{n}}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>d) Đúng.</strong> Lặp lại phép đo nhiều lần rồi lấy giá trị trung bình làm giảm ảnh hưởng của các yếu tố ngẫu nhiên, do đó làm giảm sai số ngẫu nhiên.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Khi nói về sai số của phép đo các đại lượng vật lí, xét các phát biểu sau.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Công thức tính sai số tỉ đối là $\\delta A=\\dfrac{\\Delta A}{\\overline{A}}\\cdot 100\\%$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối càng lớn thì phép đo càng chính xác.",
+      "answer": false
+     },
+     {
+      "text": "Sai số ngẫu nhiên thường được lấy bằng một nửa hoặc một độ chia nhỏ nhất trên dụng cụ đo.",
+      "answer": false
+     },
+     {
+      "text": "Lặp lại phép đo nhiều lần sẽ làm giảm sai số ngẫu nhiên.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số tỉ đối bằng tỉ số giữa sai số tuyệt đối và giá trị trung bình, tính theo phần trăm: $\\delta A=\\dfrac{\\Delta A}{\\overline{A}}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sai số tỉ đối càng nhỏ thì phép đo càng chính xác, chứ không phải càng lớn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lấy một nửa hoặc một độ chia nhỏ nhất là cách xác định sai số dụng cụ, không phải sai số ngẫu nhiên; sai số ngẫu nhiên tính từ độ lệch giữa các lần đo.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đo nhiều lần rồi lấy giá trị trung bình làm giảm ảnh hưởng của các yếu tố ngẫu nhiên.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "1": "Sai số tỉ đối càng nhỏ thì càng chính xác.",
+     "2": "Đó là cách lấy sai số dụng cụ."
+    }
+   }
+  },
+  {
+   "id": 682774,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị g, cm³ viết trong công thức dính số, số thập phân không có {,}; bốn ý đúng/sai dứt khoát, xếp đúng thứ tự nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Để đo khối lượng riêng của một viên sỏi, học sinh tiến hành đo khối lượng m và thể tích V của viên sỏi bằng cân và bình tràn. Kết quả thu được:  $m=\\left(109,9\\pm 0,3\\right) g$ ;   $V=\\left(24,5\\pm 0,9\\right)cm^3$<br>Biết khối lượng riêng được tính bằng công thức  $\\rho =\\frac{m}{V}$.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Thể tích của viên sỏi có giá trị thực nằm trong khoảng từ 23,6 cm<sup>3</sup> đến 25,4 cm<sup>3</sup>.",
+      "answer": true
+     },
+     {
+      "text": "Phép đo khối lượng có độ chính xác cao hơn phép đo thể tích.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối của phép đo khối lượng riêng là 12%.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo khối lượng riêng là 0,12 g/cm<sup>3</sup>.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo dạng $\\bar{x}\\pm\\Delta x$; sai số tỉ đối $\\delta=\\dfrac{\\Delta x}{\\bar{x}}$, và với $\\rho=\\dfrac{m}{V}$ thì $\\delta_\\rho=\\delta_m+\\delta_V$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Giá trị thực nằm trong $[24{,}5-0{,}9;\\ 24{,}5+0{,}9]=[23{,}6;\\ 25{,}4]$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta_m=\\dfrac{0{,}3}{109{,}9}\\approx0{,}27\\%$ nhỏ hơn nhiều $\\delta_V=\\dfrac{0{,}9}{24{,}5}\\approx3{,}67\\%$, nên phép đo khối lượng chính xác hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\delta_\\rho=\\delta_m+\\delta_V\\approx0{,}27\\%+3{,}67\\%\\approx3{,}9\\%$, không phải 12%.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\bar\\rho=\\dfrac{109{,}9}{24{,}5}\\approx4{,}49$ g/cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\rho=\\bar\\rho\\cdot\\delta_\\rho\\approx4{,}49\\cdot0{,}039\\approx0{,}18$ g/cm<sup>3</sup>, không phải 0,12 g/cm<sup>3</sup>.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Để đo khối lượng riêng của một viên sỏi, học sinh đo khối lượng $m$ bằng cân và thể tích $V$ bằng bình tràn, được $m=(109{,}9\\pm 0{,}3)$ g và $V=(24{,}5\\pm 0{,}9)$ cm³. Khối lượng riêng tính bằng công thức $\\rho =\\dfrac{m}{V}$.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Thể tích của viên sỏi có giá trị thực nằm trong khoảng từ 23,6 cm<sup>3</sup> đến 25,4 cm<sup>3</sup>.",
+      "answer": true
+     },
+     {
+      "text": "Phép đo khối lượng có độ chính xác cao hơn phép đo thể tích.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối của phép đo khối lượng riêng là 12%.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo khối lượng riêng là 0,12 g/cm<sup>3</sup>.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo dạng $\\bar{x}\\pm\\Delta x$; sai số tỉ đối $\\delta=\\dfrac{\\Delta x}{\\bar{x}}$, và với $\\rho=\\dfrac{m}{V}$ thì $\\delta_\\rho=\\delta_m+\\delta_V$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Giá trị thực nằm trong $[24{,}5-0{,}9;\\ 24{,}5+0{,}9]=[23{,}6;\\ 25{,}4]$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta_m=\\dfrac{0{,}3}{109{,}9}\\approx0{,}27\\%$ nhỏ hơn nhiều $\\delta_V=\\dfrac{0{,}9}{24{,}5}\\approx3{,}67\\%$, nên phép đo khối lượng chính xác hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\delta_\\rho=\\delta_m+\\delta_V\\approx0{,}27\\%+3{,}67\\%\\approx3{,}9\\%$, không phải 12%.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\bar\\rho=\\dfrac{109{,}9}{24{,}5}\\approx4{,}49$ g/cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta\\rho=\\bar\\rho\\cdot\\delta_\\rho\\approx4{,}49\\cdot0{,}039\\approx0{,}18$ g/cm<sup>3</sup>, không phải 0,12 g/cm<sup>3</sup>.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682775,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu 'lấy 3 chữ số có nghĩa' viết thành ghi chú; '1mm' sát đơn vị, đơn vị cm trong công thức; đáp số 3,85 giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3,85",
+    "question": "Dùng thước kẹp có độ chia nhỏ nhất là 1mm để đo đường kính của viên bi thu được kết quả là  $d = \\left(5,2 \\pm 0,2\\right) cm.$  Sai số tương đối của phép đo trên là bao nhiêu phần trăm? (Kết quả lấy 3 chữ số có nghĩa).",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta d}{\\bar d} \\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\delta = \\dfrac{0{,}2}{5{,}2} \\cdot 100\\% \\approx 3{,}846\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,85 % (3 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3,85",
+    "question": "Dùng thước kẹp đo đường kính của một viên bi được kết quả $d=(5{,}2\\pm 0{,}2)$ cm. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta = \\dfrac{\\Delta d}{\\bar d} \\cdot 100\\%$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\delta = \\dfrac{0{,}2}{5{,}2} \\cdot 100\\% \\approx 3{,}846\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,85 % (3 chữ số có nghĩa).</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682776,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề xưng 'Một em học sinh', viết 'oC', '5giờ00', nêu tên thành phố thừa; ký hiệu X, Y ngoài công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Một em học sinh đo được nhiệt độ lúc 5giờ00 tại thành phố Hồ Chí Minh là X  $=(26,0\\pm 0,1)$  oC, đến 14giờ00 đo lại thì thấy nhiệt độ là Y  $=(33,4\\pm 0,1)$  oC. Gọi   $Z=\\left(Y-X\\right)$ là độ tăng nhiệt độ ứng với hai thời điểm trên. Phép đo Z có sai số tuyệt đối bằng bao nhiêu oC ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hiệu $Z = Y - X$, sai số tuyệt đối bằng tổng các sai số tuyệt đối: $\\Delta Z = \\Delta X + \\Delta Y$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\Delta Z = 0{,}1 + 0{,}1 = 0{,}2\\ ^\\circ\\text{C}$ (khi đó $Z = 7{,}4 \\pm 0{,}2\\ ^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,2 °C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Nhiệt độ không khí đo lúc 5 h 00 là $X=(26{,}0\\pm 0{,}1)$ °C, lúc 14 h 00 là $Y=(33{,}4\\pm 0{,}1)$ °C. Gọi $Z=Y-X$ là độ tăng nhiệt độ giữa hai thời điểm. Sai số tuyệt đối của $Z$ bằng bao nhiêu °C?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với hiệu $Z = Y - X$, sai số tuyệt đối bằng tổng các sai số tuyệt đối: $\\Delta Z = \\Delta X + \\Delta Y$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\Delta Z = 0{,}1 + 0{,}1 = 0{,}2\\ ^\\circ\\text{C}$ (khi đó $Z = 7{,}4 \\pm 0{,}2\\ ^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,2 °C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682777,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Yêu cầu '(Kết quả lấy 1 chữ số có nghĩa)' viết dạng ghi chú; đổi sang 'làm tròn đến hàng phần mười' cho cùng đáp số 0,4.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,4",
+    "question": "Một học sinh tiến hành thí nghiệm đo thể tích của một viên sỏi bằng bình tràn có độ chia nhỏ nhất là 0,2 cm<sup>3</sup>. Kết quả thu được thể tích của viên sỏi ở 3 lần đo lần lượt là: 25,6 cm<sup>3</sup>, 25,2 cm<sup>3</sup>, 26,0 cm<sup>3</sup>. Sai số dụng cụ lấy bằng nửa độ chia nhỏ nhất. Sai số tuyệt đối của phép đo bằng bao nhiêu cm<sup>3</sup>? (Kết quả lấy 1 chữ số có nghĩa).",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo bằng sai số ngẫu nhiên (trung bình các $|\\bar V-V_i|$) cộng sai số dụng cụ (nửa độ chia nhỏ nhất).</p><p class=\"text-base leading-relaxed my-2\">$\\bar V=\\dfrac{25{,}6+25{,}2+26{,}0}{3}=25{,}6$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta V}=\\dfrac{0+0{,}4+0{,}4}{3}\\approx0{,}27$ cm<sup>3</sup>; $\\Delta V_{dc}=\\dfrac{0{,}2}{2}=0{,}1$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta V=0{,}27+0{,}1\\approx0{,}37\\approx0{,}4$ cm<sup>3</sup> (một chữ số có nghĩa).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,4 cm<sup>3</sup>.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,4",
+    "question": "Đo thể tích của một viên sỏi bằng bình tràn có độ chia nhỏ nhất 0,2 cm<sup>3</sup>, ba lần đo được: 25,6 cm<sup>3</sup>; 25,2 cm<sup>3</sup>; 26,0 cm<sup>3</sup>. Lấy sai số dụng cụ bằng nửa độ chia nhỏ nhất. Sai số tuyệt đối của phép đo bằng bao nhiêu cm<sup>3</sup> (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo bằng sai số ngẫu nhiên (trung bình các $|\\bar V-V_i|$) cộng sai số dụng cụ (nửa độ chia nhỏ nhất).</p><p class=\"text-base leading-relaxed my-2\">$\\bar V=\\dfrac{25{,}6+25{,}2+26{,}0}{3}=25{,}6$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta V}=\\dfrac{0+0{,}4+0{,}4}{3}\\approx0{,}27$ cm<sup>3</sup>; $\\Delta V_{dc}=\\dfrac{0{,}2}{2}=0{,}1$ cm<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta V=0{,}27+0{,}1\\approx0{,}37\\approx0{,}4$ cm<sup>3</sup> (một chữ số có nghĩa).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,4 cm<sup>3</sup>.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 682894,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Kí hiệu ∆A đặt ngoài công thức, phương án dùng dấu trừ Unicode '−'; lời giải có dòng 'Vậy đáp án đúng là B' thừa, không nêu vì sao nhiễu sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$\\Delta A=\\Delta A_{NN}−\\Delta A_{DC}$",
+     "$\\Delta A=\\Delta A_{NN}+\\Delta A_{DC}$",
+     "$\\Delta A=\\frac{\\Delta A_{NN}+\\Delta A_{DC}}{2}$",
+     "$\\Delta A=\\Delta A_{DC}−\\Delta A_{NN}$"
+    ],
+    "question": "Gọi ∆A,  $\\Delta A_{NN}$ ,  $\\Delta A_{DC}$  lần lượt là sai số tuyệt đối, sai số ngẫu nhiên và sai số dụng cụ của một phép đo. Biểu thức nào dưới đây là đúng ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của một phép đo gồm hai thành phần: sai số ngẫu nhiên $\\Delta A_{NN}$ (do các yếu tố ngẫu nhiên trong quá trình đo) và sai số dụng cụ $\\Delta A_{DC}$ (do dụng cụ đo gây ra).</p><p class=\"text-base leading-relaxed my-2\">Theo cách tính sai số tuyệt đối của phép đo trực tiếp, ta cộng hai thành phần:</p><p class=\"text-base leading-relaxed my-2\">$\\Delta A = \\Delta A_{NN} + \\Delta A_{DC}$</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$\\Delta A=\\Delta A_{NN}-\\Delta A_{DC}$",
+     "$\\Delta A=\\Delta A_{NN}+\\Delta A_{DC}$",
+     "$\\Delta A=\\dfrac{\\Delta A_{NN}+\\Delta A_{DC}}{2}$",
+     "$\\Delta A=\\Delta A_{DC}-\\Delta A_{NN}$"
+    ],
+    "question": "Gọi $\\Delta A$, $\\Delta A_{NN}$, $\\Delta A_{DC}$ lần lượt là sai số tuyệt đối, sai số ngẫu nhiên và sai số dụng cụ của một phép đo. Biểu thức nào sau đây đúng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo gồm sai số ngẫu nhiên và sai số dụng cụ, hai thành phần cộng dồn: $\\Delta A=\\Delta A_{NN}+\\Delta A_{DC}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D lấy hiệu, như thể hai loại sai số bù trừ nhau, có thể ra số âm. C lấy trung bình cộng, làm sai số nhỏ hơn thực tế.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "A": "Sai số không bù trừ, luôn cộng dồn.",
+     "C": "Không lấy trung bình hai loại sai số.",
+     "D": "Sai số không bù trừ, có thể ra số âm."
+    }
+   }
+  },
+  {
+   "id": 684156,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Kết quả đo 'R = 10,0 ± 0,25 cm' viết ngoài công thức, không có ngoặc; nhiễu đã ứng lỗi thật (quên ×100, lấy ΔR, nhân 2) nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 3,
+    "options": [
+     "0,025%.",
+     "5%.",
+     "0,25%.",
+     "2,5%."
+    ],
+    "question": "Một bánh xe có bán kính là R = 10,0 ± 0,25 cm. Sai số tương đối của chu vi bánh xe là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu vi $C=2\\pi R$ là tích của hằng số và $R$ nên sai số tương đối của $C$ bằng sai số tương đối của $R$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta C}{C}=\\dfrac{\\Delta R}{R}=\\dfrac{0{,}25}{10{,}0}=0{,}025=2{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,025% là quên nhân 100 (dừng ở 0,025); 0,25% là lấy sai số tuyệt đối 0,25 cm đổi thành %; 5% gấp đôi 2,5%, như thể cộng thêm sai số của hệ số 2 trong $2\\pi$ (hằng số, không có sai số).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 3,
+    "options": [
+     "0,025%.",
+     "5%.",
+     "0,25%.",
+     "2,5%."
+    ],
+    "question": "Bán kính của một bánh xe đo được là $R=(10{,}0\\pm 0{,}25)$ cm. Sai số tỉ đối của phép đo chu vi bánh xe là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu vi $C=2\\pi R$ là tích của hằng số và $R$ nên sai số tương đối của $C$ bằng sai số tương đối của $R$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\Delta C}{C}=\\dfrac{\\Delta R}{R}=\\dfrac{0{,}25}{10{,}0}=0{,}025=2{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,025% là quên nhân 100 (dừng ở 0,025); 0,25% là lấy sai số tuyệt đối 0,25 cm đổi thành %; 5% gấp đôi 2,5%, như thể cộng thêm sai số của hệ số 2 trong $2\\pi$ (hằng số, không có sai số).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 685296,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải kí hiệu sai số tuyệt đối là ΔĀ (kí hiệu của sai số ngẫu nhiên trung bình) và không nêu vì sao các phương án khác sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "dụng cụ và giá trị của mỗi lần đo.",
+     "tuyệt đối và giá trị trung bình của đại lượng cần đo.",
+     "dụng cụ và giá trị trung bình của đại lượng cần đo.",
+     "tuyệt đối và sai số dụng cụ."
+    ],
+    "question": "Sai số tỉ đối là tỉ lệ phần trăm giữa sai số",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối của phép đo được định nghĩa là tỉ lệ phần trăm giữa sai số tuyệt đối và giá trị trung bình của đại lượng cần đo.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $\\delta = \\dfrac{\\Delta \\bar{A}}{\\bar{A}} \\cdot 100\\%$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $\\Delta \\bar{A}$ là sai số tuyệt đối và $\\bar{A}$ là giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là <b>B</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "dụng cụ và giá trị của mỗi lần đo.",
+     "tuyệt đối và giá trị trung bình của đại lượng cần đo.",
+     "dụng cụ và giá trị trung bình của đại lượng cần đo.",
+     "tuyệt đối và sai số dụng cụ."
+    ],
+    "question": "Sai số tỉ đối là tỉ lệ phần trăm giữa sai số",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối cho biết mức độ chính xác của phép đo, tính bằng phần trăm của giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">$\\delta A=\\dfrac{\\Delta A}{\\overline{A}}\\cdot 100\\%$, với $\\Delta A$ là sai số tuyệt đối, $\\overline{A}$ là giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C dùng sai số dụng cụ thay cho sai số tuyệt đối, A còn chia cho giá trị một lần đo; D chia cho sai số dụng cụ chứ không chia cho giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1498097,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề không nói lấy sai số dụng cụ bằng nửa hay một độ chia (ý c chỉ đúng với nửa độ chia 0,01 cm); bảng số liệu vỡ thành từng dòng <br>, lời giải số thập phân không có {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Dùng thước có độ chia nhỏ nhất 0,02 cm để đo 4 lần chiều dài của một vật hình trụ. Kết quả đo được cho ở bảng sau<br>Lần đo<br>1<br>2<br>3<br>4<br>Chiều dài <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218535373-hinh-14.png\" alt=\"Hình 14\" class=\"eq\" style=\"width:51.1px;height:17.2px\" /><br>3,29<br>3,36<br>3,32<br>3,27",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Chiều dài trung bình của vật là 3,31 cm.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo là 0,02 cm.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tương đối của phép đo là 1,21%.",
+      "answer": true
+     },
+     {
+      "text": "Biểu diễn kết quả đo: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218535550-hinh-15.png\" alt=\"Hình 15\" class=\"eq\" style=\"width:195.8px;height:18.2px\" />",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lấy trung bình: $\\bar\\ell = \\dfrac{3,29 + 3,36 + 3,32 + 3,27}{4} = 3,31\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng.</p><p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của từng lần đo: $0,02;\\ 0,05;\\ 0,01;\\ 0,04$ nên sai số ngẫu nhiên trung bình $\\Delta\\bar\\ell = 0,03\\ cm$. Sai số dụng cụ bằng nửa độ chia nhỏ nhất: $0,01\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai: sai số tuyệt đối $\\Delta\\ell = 0,03 + 0,01 = 0,04\\ cm$, không phải $0,02\\ cm$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng: $\\delta = \\dfrac{0,04}{3,31}\\cdot 100\\% \\approx 1,21\\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai: kết quả phải là $\\ell = 3,31 \\pm 0,04\\ cm$, không phải $\\pm 0,02$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Dùng thước có độ chia nhỏ nhất 0,02 cm đo 4 lần chiều dài của một vật hình trụ. Lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất. Kết quả đo chiều dài <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218535373-hinh-14.png\" alt=\"Hình 14\" class=\"eq\" style=\"width:51.1px;height:17.2px\" /> lần lượt là: 3,29; 3,36; 3,32; 3,27.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Chiều dài trung bình của vật là 3,31 cm.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo là 0,02 cm.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tương đối của phép đo là 1,21%.",
+      "answer": true
+     },
+     {
+      "text": "Biểu diễn kết quả đo: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218535550-hinh-15.png\" alt=\"Hình 15\" class=\"eq\" style=\"width:195.8px;height:18.2px\" />",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{l}=\\dfrac{3{,}29+3{,}36+3{,}32+3{,}27}{4}=3{,}31$ cm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Chiều dài trung bình là 3,31 cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ lệch từng lần: $0{,}02;\\ 0{,}05;\\ 0{,}01;\\ 0{,}04$ cm nên $\\overline{\\Delta l}=0{,}03$ cm; sai số dụng cụ $0{,}01$ cm; $\\Delta l=0{,}03+0{,}01=0{,}04$ cm chứ không phải $0{,}02$ cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta l=\\dfrac{0{,}04}{3{,}31}\\cdot 100\\%\\approx 1{,}21\\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Kết quả phải viết là $l=(3{,}31\\pm 0{,}04)$ cm, chứ không phải $\\pm 0{,}02$ cm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1512264,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề lủng củng ('xác định thời gian bạn A sử dụng…'), lỗi gõ 'đông hồ', đơn vị dính số, ý d) viết ${}_-^+$ thay ±; bốn ý 2 đúng 2 sai, xếp nhận biết → vận dụng nên giữ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Để xác định thời gian bạn A sử dụng đồng hồ bấm giây, kết quả lần lượt sau 3 lần đo là 300,25s; 300,31s; 300,23s. Sai số dụng cụ của đông hồ là 0,01s.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Đo thời gian là phép đo gián tiếp",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo trên là 0,04s",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối của phép đo trên là 0,01%",
+      "answer": true
+     },
+     {
+      "text": "Kết quả đo là t = 300,27 ${}_-^+{0,03}$",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar t=\\dfrac{300{,}25+300{,}31+300{,}23}{3}\\approx 300{,}26\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối từng lần: $0{,}013;\\ 0{,}047;\\ 0{,}033$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\overline{\\Delta t}\\approx 0{,}031\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo: $\\Delta t=\\overline{\\Delta t}+\\Delta t_{dc}=0{,}031+0{,}01\\approx 0{,}04\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta=\\dfrac{0{,}04}{300{,}26}\\approx 0{,}01\\%$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Thời gian đọc trực tiếp từ đồng hồ nên là phép đo trực tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta t\\approx 0{,}04\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta\\approx 0{,}01\\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Kết quả đúng là $t=300{,}26\\pm 0{,}04\\ \\text{s}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Dùng đồng hồ bấm giây có sai số dụng cụ 0,01 s đo một khoảng thời gian 3 lần, được kết quả lần lượt là 300,25 s; 300,31 s; 300,23 s.",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Đo thời gian bằng đồng hồ bấm giây là phép đo gián tiếp.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo là 0,04 s.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối của phép đo xấp xỉ $0{,}01\\%$.",
+      "answer": true
+     },
+     {
+      "text": "Kết quả đo được viết là $t=(300{,}27\\pm 0{,}03)$ s.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\overline{t}=\\dfrac{300{,}25+300{,}31+300{,}23}{3}\\approx 300{,}26$ s.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch từng lần: $0{,}013;\\ 0{,}047;\\ 0{,}033$ s nên $\\overline{\\Delta t}\\approx 0{,}031$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Thời gian đọc trực tiếp trên đồng hồ nên đây là phép đo trực tiếp, chứ không phải gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta t=\\overline{\\Delta t}+\\Delta t_{dc}=0{,}031+0{,}01\\approx 0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta t=\\dfrac{0{,}04}{300{,}26}\\cdot 100\\%\\approx 0{,}01\\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Kết quả phải là $t=(300{,}26\\pm 0{,}04)$ s, chứ không phải $(300{,}27\\pm 0{,}03)$ s.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "0": "Đọc trực tiếp trên đồng hồ là phép đo trực tiếp.",
+     "3": "Quên cộng sai số dụng cụ và làm tròn sai giá trị trung bình."
+    }
+   }
+  },
+  {
+   "id": 1531230,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Viết tắt 'ĐCNN' trong đề và trong công thức lời giải, đơn vị gom trong ngoặc sau dãy số; nhiễu đã là lỗi thật (quên sai số dụng cụ, lấy cả độ chia, quên chia 5).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$0{,}12\\ \\text{cm}$",
+     "$0{,}22\\ \\text{cm}$",
+     "$0{,}17\\ \\text{cm}$",
+     "$0{,}65\\ \\text{cm}$"
+    ],
+    "question": "Đo chiều dài $l$ năm lần bằng thước vạch có ĐCNN $0{,}1\\ \\text{cm}$: $10{,}2$; $10{,}5$; $10{,}3$; $10{,}4$; $10{,}1\\ (\\text{cm})$. Lấy sai số dụng cụ bằng nửa ĐCNN. Sai số tuyệt đối $\\Delta l$ của phép đo là:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo là sai số ngẫu nhiên (trung bình các độ lệch) cộng sai số dụng cụ $=\\dfrac{ĐCNN}{2}=0{,}05\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar l=10{,}3\\ \\text{cm}$; độ lệch: $0{,}1;\\ 0{,}2;\\ 0;\\ 0{,}1;\\ 0{,}2$ nên $\\overline{\\Delta l}=\\dfrac{0{,}6}{5}=0{,}12\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta l=0{,}12+0{,}05=0{,}17\\ \\text{cm}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}12\\ \\text{cm}$ quên cộng sai số dụng cụ; $0{,}22=0{,}12+0{,}1$, lấy cả ĐCNN thay vì nửa ĐCNN; $0{,}65=0{,}6+0{,}05$, quên chia tổng độ lệch cho $5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$0{,}12\\ \\text{cm}$",
+     "$0{,}22\\ \\text{cm}$",
+     "$0{,}17\\ \\text{cm}$",
+     "$0{,}65\\ \\text{cm}$"
+    ],
+    "question": "Đo chiều dài $l$ của một vật 5 lần bằng thước có độ chia nhỏ nhất 0,1 cm, được: 10,2 cm; 10,5 cm; 10,3 cm; 10,4 cm; 10,1 cm. Lấy sai số dụng cụ bằng một nửa độ chia nhỏ nhất. Sai số tuyệt đối $\\Delta l$ của phép đo là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo bằng sai số ngẫu nhiên (trung bình các độ lệch) cộng sai số dụng cụ, ở đây sai số dụng cụ bằng một nửa độ chia nhỏ nhất: $\\Delta l_{dc}=0{,}05$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{l}=10{,}3$ cm; độ lệch từng lần: $0{,}1;\\ 0{,}2;\\ 0;\\ 0{,}1;\\ 0{,}2$ cm nên $\\overline{\\Delta l}=\\dfrac{0{,}6}{5}=0{,}12$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta l=0{,}12+0{,}05=0{,}17$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}12$ cm quên cộng sai số dụng cụ; $0{,}22$ cm lấy cả độ chia nhỏ nhất $0{,}1$ cm thay vì một nửa; $0{,}65$ cm quên chia tổng độ lệch cho 5.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531231,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề viết 'Một vật có giá trị trung bình' (vật không có giá trị trung bình) và kết thúc bằng dấu hai chấm; nhiễu đã ứng với lỗi thật nên giữ.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$0{,}005\\,\\%$",
+     "$0{,}5\\,\\%$",
+     "$5\\,\\%$",
+     "$200\\,\\%$"
+    ],
+    "question": "Một vật có giá trị trung bình $\\overline{A} = 60\\ \\text{mm}$ và $\\Delta A = 0{,}3\\ \\text{mm}$. Sai số tỉ đối $\\delta A$ là:",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối là tỉ số giữa sai số tuyệt đối và giá trị trung bình: $\\delta A=\\dfrac{\\Delta A}{\\bar A}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta A=\\dfrac{0{,}3}{60}\\cdot100\\%=0{,}5\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}005\\%$ ứng với $\\dfrac{0{,}3}{60}=0{,}005$ chưa nhân $100$; $5\\%$ ứng với $\\dfrac{0{,}3}{6}$; $200\\%$ ứng với $\\dfrac{60}{0{,}3}$, đảo tử và mẫu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$0{,}005\\,\\%$",
+     "$0{,}5\\,\\%$",
+     "$5\\,\\%$",
+     "$200\\,\\%$"
+    ],
+    "question": "Đo đại lượng $A$ được giá trị trung bình $\\overline{A} = 60$ mm và sai số tuyệt đối $\\Delta A = 0{,}3$ mm. Sai số tỉ đối $\\delta A$ của phép đo là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối là tỉ số giữa sai số tuyệt đối và giá trị trung bình: $\\delta A=\\dfrac{\\Delta A}{\\bar A}\\cdot100\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta A=\\dfrac{0{,}3}{60}\\cdot100\\%=0{,}5\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}005\\%$ ứng với $\\dfrac{0{,}3}{60}=0{,}005$ chưa nhân $100$; $5\\%$ ứng với $\\dfrac{0{,}3}{6}$; $200\\%$ ứng với $\\dfrac{60}{0{,}3}$, đảo tử và mẫu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531232,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề cụt 'Gia tốc đo gián tiếp theo… với δs, δt' chưa nói δs, δt là sai số tỉ đối của phép đo nào, kết thúc bằng dấu hai chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$1{,}6\\,\\%$",
+     "$1{,}2\\,\\%$",
+     "$2{,}2\\,\\%$",
+     "$0{,}4\\,\\%$"
+    ],
+    "question": "Gia tốc đo gián tiếp theo $a = \\dfrac{2s}{t^2}$ với $\\delta s = 1{,}0\\,\\%$ và $\\delta t = 0{,}6\\,\\%$. Sai số tỉ đối $\\delta a$ là:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{2s}{t^2}$ là tích thương nên sai số tỉ đối bằng tổng sai số tỉ đối của từng đại lượng nhân với số mũ; $t$ có số mũ $2$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta a=\\delta s+2\\delta t=1{,}0+2\\cdot0{,}6=2{,}2\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}6\\%=1{,}0+0{,}6$ quên số mũ $2$ của $t$; $1{,}2\\%=2\\cdot0{,}6$ bỏ $\\delta s$; $0{,}4\\%=1{,}0-0{,}6$ trừ thay vì cộng (sai số luôn cộng dồn).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$1{,}6\\,\\%$",
+     "$1{,}2\\,\\%$",
+     "$2{,}2\\,\\%$",
+     "$0{,}4\\,\\%$"
+    ],
+    "question": "Gia tốc $a$ được xác định gián tiếp theo công thức $a = \\dfrac{2s}{t^2}$. Sai số tỉ đối của phép đo $s$ và $t$ lần lượt là $\\delta s = 1{,}0\\,\\%$ và $\\delta t = 0{,}6\\,\\%$. Sai số tỉ đối $\\delta a$ là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{2s}{t^2}$ là tích thương nên sai số tỉ đối bằng tổng sai số tỉ đối của từng đại lượng nhân với số mũ; $t$ có số mũ $2$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta a=\\delta s+2\\delta t=1{,}0+2\\cdot0{,}6=2{,}2\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}6\\%=1{,}0+0{,}6$ quên số mũ $2$ của $t$; $1{,}2\\%=2\\cdot0{,}6$ bỏ $\\delta s$; $0{,}4\\%=1{,}0-0{,}6$ trừ thay vì cộng (sai số luôn cộng dồn).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531233,
+   "tieu_chi": [
+    "B8"
+   ],
+   "ly_do": "Ý a) 'thước mòn đầu luôn đo thiếu' sai chiều (mòn đầu làm số đọc lớn hơn) dù kết luận hệ thống vẫn đúng → sửa thành 'lệch về cùng một phía'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Về các loại sai số, các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Thước mòn đầu luôn đo thiếu là sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Bấm đồng hồ lúc sớm lúc muộn là sai số hệ thống.",
+      "answer": false
+     },
+     {
+      "text": "Đo nhiều lần giúp giảm sai số ngẫu nhiên.",
+      "answer": true
+     },
+     {
+      "text": "Cân điện tử chưa chỉnh số $0$ có thể sửa bằng cách cân nhiều lần rồi lấy trung bình.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thước mòn đầu luôn đo thiếu về một phía, lặp lại theo cùng quy luật nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bấm đồng hồ lúc sớm lúc muộn làm kết quả lệch ngẫu nhiên về hai phía nên là sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đo nhiều lần rồi lấy trung bình giúp các sai lệch ngẫu nhiên bù trừ, giảm sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cân chưa chỉnh số $0$ gây sai số hệ thống nên lấy trung bình nhiều lần không sửa được; phải chỉnh lại dụng cụ.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Về các loại sai số, các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Thước bị mòn đầu làm mọi lần đo lệch về cùng một phía là sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Bấm đồng hồ lúc sớm lúc muộn là sai số hệ thống.",
+      "answer": false
+     },
+     {
+      "text": "Đo nhiều lần giúp giảm sai số ngẫu nhiên.",
+      "answer": true
+     },
+     {
+      "text": "Cân điện tử chưa chỉnh số $0$ có thể sửa bằng cách cân nhiều lần rồi lấy trung bình.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thước mòn đầu làm mọi lần đo lệch về cùng một phía theo cùng quy luật nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bấm đồng hồ lúc sớm lúc muộn làm kết quả lệch ngẫu nhiên về hai phía nên là sai số ngẫu nhiên, chứ không phải sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đo nhiều lần rồi lấy trung bình giúp các sai lệch ngẫu nhiên bù trừ, giảm sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cân chưa chỉnh số $0$ gây sai số hệ thống nên lấy trung bình nhiều lần không sửa được; phải chỉnh lại dụng cụ.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531236,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề viết tắt 'ĐCNN', đơn vị đặt trong ngoặc sau dãy số; số liệu và đáp án các ý giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo thời gian rơi ba lần được $2{,}0$; $2{,}2$; $1{,}8\\ (\\text{s})$ bằng đồng hồ số ĐCNN $0{,}01\\ \\text{s}$. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$\\overline{t} = 2{,}0\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của lần đo thứ hai là $\\Delta t_2 = 0{,}2\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối trung bình $\\overline{\\Delta t} = 0{,}2\\ \\text{s}$.",
+      "answer": false
+     },
+     {
+      "text": "$\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}} \\approx 0{,}14\\ \\text{s}$.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\overline t=\\dfrac{2{,}0+2{,}2+1{,}8}{3}=2{,}0\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta t_2=|t_2-\\overline t|=|2{,}2-2{,}0|=0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Các $\\Delta t_i$ là $0;\\ 0{,}2;\\ 0{,}2$ nên $\\overline{\\Delta t}=\\dfrac{0+0{,}2+0{,}2}{3}\\approx0{,}13\\ \\text{s}$ chứ không phải $0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta t=\\overline{\\Delta t}+\\Delta t_\\text{dc}\\approx0{,}13+0{,}01\\approx0{,}14\\ \\text{s}$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo thời gian rơi của một vật ba lần bằng đồng hồ hiện số có độ chia nhỏ nhất $0{,}01$ s, được $2{,}0$ s; $2{,}2$ s; $1{,}8$ s. Lấy sai số dụng cụ bằng một độ chia nhỏ nhất. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$\\overline{t} = 2{,}0\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của lần đo thứ hai là $\\Delta t_2 = 0{,}2\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối trung bình $\\overline{\\Delta t} = 0{,}2\\ \\text{s}$.",
+      "answer": false
+     },
+     {
+      "text": "$\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}} \\approx 0{,}14\\ \\text{s}$.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\overline t=\\dfrac{2{,}0+2{,}2+1{,}8}{3}=2{,}0\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta t_2=|t_2-\\overline t|=|2{,}2-2{,}0|=0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Các $\\Delta t_i$ là $0;\\ 0{,}2;\\ 0{,}2$ nên $\\overline{\\Delta t}=\\dfrac{0+0{,}2+0{,}2}{3}\\approx0{,}13\\ \\text{s}$ chứ không phải $0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta t=\\overline{\\Delta t}+\\Delta t_\\text{dc}\\approx0{,}13+0{,}01\\approx0{,}14\\ \\text{s}$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531240,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề viết tắt 'ĐCNN', thiếu đối tượng đo, yêu cầu làm tròn để trong ngoặc sau dấu hỏi kiểu '1 chữ số thập phân'; đáp số 0,6 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,6",
+    "question": "Thước vạch ĐCNN $1\\ \\text{mm}$ đo một lần được $80\\ \\text{mm}$, sai số dụng cụ bằng nửa ĐCNN. Sai số tỉ đối là bao nhiêu phần trăm? (làm tròn đến $1$ chữ số thập phân)",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số dụng cụ: $\\Delta A=\\dfrac{1}{2}\\cdot1=0{,}5\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta A=\\dfrac{\\Delta A}{A}\\cdot100\\,\\%=\\dfrac{0{,}5}{80}\\cdot100\\,\\%=0{,}625\\,\\%\\approx0{,}6\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6\\,\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,6",
+    "question": "Dùng thước có độ chia nhỏ nhất $1$ mm đo chiều dài một vật một lần, được $80$ mm. Lấy sai số dụng cụ bằng nửa độ chia nhỏ nhất. Sai số tỉ đối của phép đo bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số dụng cụ: $\\Delta A=\\dfrac{1}{2}\\cdot1=0{,}5\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai số tỉ đối: $\\delta A=\\dfrac{\\Delta A}{A}\\cdot100\\,\\%=\\dfrac{0{,}5}{80}\\cdot100\\,\\%=0{,}625\\,\\%\\approx0{,}6\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6\\,\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531242,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề mở bằng 'Đo g = …' chưa nói g là gì và δl, δT là sai số tỉ đối của phép đo nào; đáp số 1,2 chính xác, không cần làm tròn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,2",
+    "question": "Đo $g = \\dfrac{4\\pi^2 l}{T^2}$ (bỏ qua sai số của $\\pi$) với $\\delta l = 0{,}2\\,\\%$ và $\\delta T = 0{,}5\\,\\%$. Sai số tỉ đối $\\delta g$ là bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\pi^2 l}{T^2}$ là thương nên cộng sai số tỉ đối, $T$ có số mũ $2$: $\\delta g=\\delta l+2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta g=0{,}2\\,\\%+2\\cdot0{,}5\\,\\%=1{,}2\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}2\\,\\%$.</p>",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,2",
+    "question": "Gia tốc rơi tự do được xác định theo công thức $g = \\dfrac{4\\pi^2 l}{T^2}$ (bỏ qua sai số của $\\pi$). Sai số tỉ đối của phép đo $l$ và $T$ lần lượt là $\\delta l = 0{,}2\\,\\%$ và $\\delta T = 0{,}5\\,\\%$. Sai số tỉ đối $\\delta g$ bằng bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\pi^2 l}{T^2}$ là thương nên cộng sai số tỉ đối, $T$ có số mũ $2$: $\\delta g=\\delta l+2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta g=0{,}2\\,\\%+2\\cdot0{,}5\\,\\%=1{,}2\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}2\\,\\%$.</p>",
+    "theorySection": 4,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531412,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề cụt 'Kéo dài đường chạy gấp đôi…, độ trễ bấm giữ nguyên' thiếu bối cảnh đo thời gian bằng đồng hồ bấm tay; đáp số 2 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "2",
+    "question": "Kéo dài đường chạy gấp đôi (cùng tốc độ), độ trễ bấm giữ nguyên. Sai số tương đối $\\delta t$ giảm đi bao nhiêu lần?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối của thời gian $\\delta t=\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">Đường dài gấp đôi nên $\\bar t'=2\\bar t$, còn $\\Delta t$ không đổi: $\\delta t'=\\dfrac{\\Delta t}{2\\bar t}=\\dfrac{\\delta t}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: giảm $2$ lần.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "2",
+    "question": "Đo thời gian vật chuyển động đều hết một quãng đường bằng đồng hồ bấm tay, sai số tuyệt đối $\\Delta t$ chủ yếu do độ trễ khi bấm. Nếu tăng quãng đường lên gấp đôi (tốc độ không đổi) và $\\Delta t$ giữ nguyên thì sai số tỉ đối $\\delta t$ giảm đi bao nhiêu lần?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tương đối của thời gian $\\delta t=\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">Đường dài gấp đôi nên $\\bar t'=2\\bar t$, còn $\\Delta t$ không đổi: $\\delta t'=\\dfrac{\\Delta t}{2\\bar t}=\\dfrac{\\delta t}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: giảm $2$ lần.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531418,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Gọi 'sai số tuyệt đối Δt' nhưng đáp án chỉ là trung bình độ lệch, đề không nói bỏ qua sai số dụng cụ; thêm câu này, đáp án 0,2 s giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$0{,}4\\ \\text{s}$",
+     "$0{,}2\\ \\text{s}$",
+     "$0{,}8\\ \\text{s}$",
+     "$0{,}08\\ \\text{s}$"
+    ],
+    "question": "Bốn lần đo thời gian cho $2{,}6$; $3{,}0$; $3{,}0$; $3{,}4$ (giây). Sai số tuyệt đối $\\Delta t$ bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo nhiều lần là trung bình các độ lệch tuyệt đối so với giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t=\\dfrac{2{,}6+3{,}0+3{,}0+3{,}4}{4}=3{,}0\\ \\text{s}$; độ lệch: $0{,}4;\\ 0;\\ 0;\\ 0{,}4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{0{,}8}{4}=0{,}2\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}4\\ \\text{s}$ là độ lệch lớn nhất; $0{,}8\\ \\text{s}$ là tổng độ lệch, chưa chia $4$; $0{,}08\\ \\text{s}=\\dfrac{0{,}4^2+0{,}4^2}{4}$, trung bình bình phương độ lệch.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$0{,}4\\ \\text{s}$",
+     "$0{,}2\\ \\text{s}$",
+     "$0{,}8\\ \\text{s}$",
+     "$0{,}08\\ \\text{s}$"
+    ],
+    "question": "Bốn lần đo thời gian được $2{,}6$ s; $3{,}0$ s; $3{,}0$ s; $3{,}4$ s. Bỏ qua sai số dụng cụ. Sai số tuyệt đối $\\Delta t$ của phép đo bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối của phép đo nhiều lần là trung bình các độ lệch tuyệt đối so với giá trị trung bình.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t=\\dfrac{2{,}6+3{,}0+3{,}0+3{,}4}{4}=3{,}0\\ \\text{s}$; độ lệch: $0{,}4;\\ 0;\\ 0;\\ 0{,}4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t=\\dfrac{0{,}8}{4}=0{,}2\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}4\\ \\text{s}$ là độ lệch lớn nhất; $0{,}8\\ \\text{s}$ là tổng độ lệch, chưa chia $4$; $0{,}08\\ \\text{s}=\\dfrac{0{,}4^2+0{,}4^2}{4}$, trung bình bình phương độ lệch.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531589,
+   "tieu_chi": [
+    "B8"
+   ],
+   "ly_do": "Đề nói 'trong thí nghiệm này' nhưng không mô tả thí nghiệm (nam châm, quãng đường s) → thêm bối cảnh; 4 ý và đáp án giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Về sai số ngẫu nhiên và sai số hệ thống trong thí nghiệm này, các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Lấy trung bình nhiều lần đo làm giảm sai số ngẫu nhiên.",
+      "answer": true
+     },
+     {
+      "text": "Nam châm còn từ dư làm bi luôn rời muộn ở mọi lần thả là một sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Sai số hệ thống sẽ tự triệt tiêu nếu đo đủ nhiều lần rồi lấy trung bình.",
+      "answer": false
+     },
+     {
+      "text": "Đo $s$ từ mặt nam châm thay vì từ mép dưới bi làm $s$ lệch cùng một phía ở mọi lần.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số ngẫu nhiên lệch lúc dương lúc âm nên lấy trung bình nhiều lần đo làm giảm nó.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ dư làm bi luôn rời muộn ở mọi lần thả, lệch cùng một phía nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sai số hệ thống lệch cùng một phía nên đo nhiều lần rồi lấy trung bình không bù được; phải tìm nguyên nhân và hiệu chỉnh.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đo $s$ từ mặt nam châm thay vì mép dưới bi làm $s$ lệch cùng một phía ở mọi lần, đó là sai số hệ thống.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Trong thí nghiệm đo gia tốc rơi tự do, viên bi thép được giữ bởi nam châm điện; ngắt điện thì bi rơi, đo quãng đường rơi $s$ và thời gian rơi $t$. Xét các phát biểu sau về sai số ngẫu nhiên và sai số hệ thống trong thí nghiệm này.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Lấy trung bình nhiều lần đo làm giảm sai số ngẫu nhiên.",
+      "answer": true
+     },
+     {
+      "text": "Nam châm còn từ dư làm bi luôn rời muộn ở mọi lần thả là một sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Sai số hệ thống sẽ tự triệt tiêu nếu đo đủ nhiều lần rồi lấy trung bình.",
+      "answer": false
+     },
+     {
+      "text": "Đo $s$ từ mặt nam châm thay vì từ mép dưới bi làm $s$ lệch cùng một phía ở mọi lần.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số ngẫu nhiên lệch lúc dương lúc âm nên lấy trung bình nhiều lần đo làm giảm nó.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ dư làm bi luôn rời muộn ở mọi lần thả, lệch cùng một phía nên là sai số hệ thống.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sai số hệ thống lệch cùng một phía nên đo nhiều lần rồi lấy trung bình không bù được; phải tìm nguyên nhân và hiệu chỉnh.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đo $s$ từ mặt nam châm thay vì mép dưới bi làm $s$ lệch cùng một phía ở mọi lần, đó là sai số hệ thống.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531594,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề không nói lấy sai số dụng cụ bằng một hay nửa độ chia (nửa độ chia cho 0,0017 s, không có trong phương án); thêm quy ước, bỏ dấu hai chấm cuối đề.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$0{,}0012\\ \\text{s}$",
+     "$0{,}0060\\ \\text{s}$",
+     "$0{,}0022\\ \\text{s}$",
+     "$0{,}0010\\ \\text{s}$"
+    ],
+    "question": "Năm lần đo thời gian rơi: $0{,}452;\\ 0{,}454;\\ 0{,}453;\\ 0{,}455;\\ 0{,}451\\ \\text{s}$ (đồng hồ chia tới $0{,}001\\ \\text{s}$). Sai số $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$ là:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số của phép đo nhiều lần: $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$, trong đó $\\overline{\\Delta t}$ là trung bình các sai số tuyệt đối từng lần.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t = \\dfrac{0{,}452 + 0{,}454 + 0{,}453 + 0{,}455 + 0{,}451}{5} = 0{,}453\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Các $\\Delta t_i = |t_i - \\bar t|$ là $0{,}001;\\ 0{,}001;\\ 0;\\ 0{,}002;\\ 0{,}002$, trung bình $\\overline{\\Delta t} = \\dfrac{0{,}006}{5} = 0{,}0012\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t = 0{,}0012 + 0{,}001 = 0{,}0022\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}0012\\ \\text{s}$ chỉ có sai số ngẫu nhiên, thiếu sai số dụng cụ; $0{,}0060\\ \\text{s}$ là tổng các $\\Delta t_i$ chưa chia cho $5$; $0{,}0010\\ \\text{s}$ chỉ có sai số dụng cụ, bỏ phần sai số các lần đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "$0{,}0012\\ \\text{s}$",
+     "$0{,}0060\\ \\text{s}$",
+     "$0{,}0022\\ \\text{s}$",
+     "$0{,}0010\\ \\text{s}$"
+    ],
+    "question": "Năm lần đo thời gian rơi được $0{,}452$ s; $0{,}454$ s; $0{,}453$ s; $0{,}455$ s; $0{,}451$ s bằng đồng hồ hiện số có độ chia nhỏ nhất $0{,}001$ s. Lấy sai số dụng cụ bằng một độ chia nhỏ nhất. Sai số tuyệt đối $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$ của phép đo là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số của phép đo nhiều lần: $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$, trong đó $\\overline{\\Delta t}$ là trung bình các sai số tuyệt đối từng lần.</p><p class=\"text-base leading-relaxed my-2\">$\\bar t = \\dfrac{0{,}452 + 0{,}454 + 0{,}453 + 0{,}455 + 0{,}451}{5} = 0{,}453\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Các $\\Delta t_i = |t_i - \\bar t|$ là $0{,}001;\\ 0{,}001;\\ 0;\\ 0{,}002;\\ 0{,}002$, trung bình $\\overline{\\Delta t} = \\dfrac{0{,}006}{5} = 0{,}0012\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t = 0{,}0012 + 0{,}001 = 0{,}0022\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}0012\\ \\text{s}$ chỉ có sai số ngẫu nhiên, thiếu sai số dụng cụ; $0{,}0060\\ \\text{s}$ là tổng các $\\Delta t_i$ chưa chia cho $5$; $0{,}0010\\ \\text{s}$ chỉ có sai số dụng cụ, bỏ phần sai số các lần đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531596,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề không cho công thức g = 2s/t² mà lời giải và nhiễu D dựa vào nó; câu 'Bi thật sự rơi…' văn nói → thêm công thức, gọn đề, đáp án C giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "Lớn hơn giá trị thật khoảng $5\\ \\%$",
+     "Nhỏ hơn giá trị thật khoảng $2{,}5\\ \\%$",
+     "Lớn hơn giá trị thật khoảng $2{,}5\\ \\%$",
+     "Bằng giá trị thật, vì $g$ chỉ phụ thuộc thời gian"
+    ],
+    "question": "Bi thật sự rơi $0{,}400\\ \\text{m}$ nhưng nhóm đo $s$ từ mặt nam châm nên ghi $0{,}410\\ \\text{m}$ (thời gian $t$ đo đúng). Gia tốc nhóm tính ra:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$g = 2s/t^2$ tỉ lệ thuận với $s$, nên $s$ lớn hơn $0{,}010/0{,}400 = 2{,}5\\ \\%$ thì $g$ lớn hơn $2{,}5\\ \\%$. Ra $5\\ \\%$ là nhân thêm hệ số $2$ (hệ số $2$ chỉ nằm ở phần của $t$); ra nhỏ hơn là cho rằng $s$ dài thì bi rơi chậm; ra bằng là quên $s$ ở tử số.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "Lớn hơn giá trị thật khoảng $5\\ \\%$",
+     "Nhỏ hơn giá trị thật khoảng $2{,}5\\ \\%$",
+     "Lớn hơn giá trị thật khoảng $2{,}5\\ \\%$",
+     "Bằng giá trị thật, vì $g$ chỉ phụ thuộc thời gian"
+    ],
+    "question": "Đo gia tốc rơi tự do theo công thức $g = \\dfrac{2s}{t^2}$. Quãng đường bi thực tế rơi là $0{,}400$ m nhưng một nhóm đo $s$ từ mặt nam châm nên ghi $0{,}410$ m; thời gian $t$ đo đúng. Gia tốc nhóm tính được",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$g = 2s/t^2$ tỉ lệ thuận với $s$, nên $s$ lớn hơn $0{,}010/0{,}400 = 2{,}5\\ \\%$ thì $g$ lớn hơn $2{,}5\\ \\%$. Ra $5\\ \\%$ là nhân thêm hệ số $2$ (hệ số $2$ chỉ nằm ở phần của $t$); ra nhỏ hơn là cho rằng $s$ dài thì bi rơi chậm; ra bằng là quên $s$ ở tử số.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531597,
+   "tieu_chi": [
+    "B8"
+   ],
+   "ly_do": "Bối cảnh 'Một nhóm có s, Δs, t̄, Δt' không nói đang đo gì và theo công thức nào; thêm 'đo gia tốc rơi tự do theo g = 2s/t²', các ý giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Một nhóm có $s = 0{,}500\\ \\text{m}$, $\\Delta s = 0{,}001\\ \\text{m}$, $\\bar t = 0{,}320\\ \\text{s}$, $\\Delta t = 0{,}002\\ \\text{s}$. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$\\bar g \\approx 9{,}77\\ \\text{m/s}^2$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối $\\delta \\approx 0{,}0145$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối $\\Delta g \\approx 0{,}14\\ \\text{m/s}^2$.",
+      "answer": true
+     },
+     {
+      "text": "Khoảng $9{,}77 \\pm 0{,}14$ không chứa $9{,}8$, nên kết quả không phù hợp với $9{,}8$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $s=\\tfrac12gt^2$ thì $g=\\dfrac{2s}{t^2}$ và $\\delta=\\dfrac{\\Delta s}{s}+2\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\bar g=\\dfrac{2\\cdot0{,}500}{0{,}320^2}=\\dfrac{1{,}000}{0{,}1024}\\approx9{,}77\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta=\\dfrac{0{,}001}{0{,}500}+2\\cdot\\dfrac{0{,}002}{0{,}320}=0{,}002+0{,}0125\\approx0{,}0145$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta g=\\delta\\cdot\\bar g=0{,}0145\\cdot9{,}77\\approx0{,}14\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khoảng $9{,}77\\pm0{,}14$ là từ $9{,}63$ đến $9{,}91$, chứa $9{,}8$ nên kết quả phù hợp với $9{,}8$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Một nhóm đo gia tốc rơi tự do theo công thức $g = \\dfrac{2s}{t^2}$, được $s = 0{,}500$ m, $\\Delta s = 0{,}001$ m, $\\bar t = 0{,}320$ s, $\\Delta t = 0{,}002$ s. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$\\bar g \\approx 9{,}77\\ \\text{m/s}^2$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tương đối $\\delta \\approx 0{,}0145$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối $\\Delta g \\approx 0{,}14\\ \\text{m/s}^2$.",
+      "answer": true
+     },
+     {
+      "text": "Khoảng $9{,}77 \\pm 0{,}14$ không chứa $9{,}8$, nên kết quả không phù hợp với $9{,}8$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $s=\\tfrac12gt^2$ thì $g=\\dfrac{2s}{t^2}$ và $\\delta=\\dfrac{\\Delta s}{s}+2\\dfrac{\\Delta t}{\\bar t}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\bar g=\\dfrac{2\\cdot0{,}500}{0{,}320^2}=\\dfrac{1{,}000}{0{,}1024}\\approx9{,}77\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\delta=\\dfrac{0{,}001}{0{,}500}+2\\cdot\\dfrac{0{,}002}{0{,}320}=0{,}002+0{,}0125\\approx0{,}0145$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta g=\\delta\\cdot\\bar g=0{,}0145\\cdot9{,}77\\approx0{,}14\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khoảng $9{,}77\\pm0{,}14$ là từ $9{,}63$ đến $9{,}91$, chứa $9{,}8$ nên kết quả phù hợp với $9{,}8$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531600,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề hỏi sai số của g nhưng không cho công thức g = 2s/t²; đáp số 1,7 chính xác nên không cần câu làm tròn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,7",
+    "question": "Một phép đo có $\\dfrac{\\Delta s}{s} = 0{,}5\\ \\%$ và $\\dfrac{\\Delta t}{\\bar t} = 0{,}6\\ \\%$. Sai số tương đối $\\delta$ của $g$ là bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $s=\\tfrac12gt^2$ suy ra $g=\\dfrac{2s}{t^2}$, nên $\\delta_g=\\delta_s+2\\delta_t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta_g=0{,}5\\%+2\\cdot0{,}6\\%=1{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}7\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "1,7",
+    "question": "Gia tốc rơi tự do được xác định theo công thức $g = \\dfrac{2s}{t^2}$. Một phép đo có $\\dfrac{\\Delta s}{s} = 0{,}5\\ \\%$ và $\\dfrac{\\Delta t}{\\bar t} = 0{,}6\\ \\%$. Sai số tỉ đối $\\delta$ của $g$ bằng bao nhiêu phần trăm?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $s=\\tfrac12gt^2$ suy ra $g=\\dfrac{2s}{t^2}$, nên $\\delta_g=\\delta_s+2\\delta_t$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta_g=0{,}5\\%+2\\cdot0{,}6\\%=1{,}7\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}7\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531601,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu làm tròn viết '2 chữ số thập phân' trong ngoặc, đề không nói đang đo gì và δ là sai số tỉ đối; đáp số 0,19 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,19",
+    "question": "Một phép đo có $\\bar g = 9{,}70\\ \\text{m/s}^2$ và sai số tương đối $\\delta = 0{,}02$. Sai số tuyệt đối $\\Delta g$ là bao nhiêu $\\text{m/s}^2$ (làm tròn 2 chữ số thập phân)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối: $\\Delta g=\\delta\\cdot\\bar g$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta g=0{,}02\\cdot9{,}70=0{,}194\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}19\\ \\text{m/s}^2$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,19",
+    "question": "Đo gia tốc rơi tự do được giá trị trung bình $\\bar g = 9{,}70\\ \\text{m/s}^2$ với sai số tỉ đối $\\delta = 0{,}02$. Sai số tuyệt đối $\\Delta g$ bằng bao nhiêu $\\text{m/s}^2$ (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối: $\\Delta g=\\delta\\cdot\\bar g$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta g=0{,}02\\cdot9{,}70=0{,}194\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}19\\ \\text{m/s}^2$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1531993,
+   "tieu_chi": [
+    "B8"
+   ],
+   "ly_do": "Bối cảnh chỉ có 'Mỗi lực kế có sai số…' nên δ, Δ trong các ý không được định nghĩa → thêm bối cảnh thí nghiệm, các ý giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Mỗi lực kế có sai số $\\Delta F = 0{,}1$ N. Về xử lí số liệu, các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Sai số gộp $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3 = 0{,}3$ N.",
+      "answer": true
+     },
+     {
+      "text": "Nếu $\\delta \\le \\Delta$ thì hợp quy tắc hình bình hành trong sai số.",
+      "answer": true
+     },
+     {
+      "text": "Chỉ cần một lần đo có $\\delta \\gt \\Delta$ là đủ kết luận quy tắc hình bình hành sai.",
+      "answer": false
+     },
+     {
+      "text": "Số $0$ lệch của lực kế là sai số hệ thống: đo nhiều lần cũng không làm nó biến mất.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số gộp $\\Delta = 0{,}1 + 0{,}1 + 0{,}1 = 0{,}3\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Độ lệch $\\delta \\le \\Delta$ nghĩa là hai lực cân bằng nhau trong phạm vi sai số, nên kết quả phù hợp quy tắc hình bình hành.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Một lần đo có $\\delta \\gt \\Delta$ chưa đủ kết luận quy tắc sai; cần kiểm lại số $0$ của lực kế, góc, phương dây và thao tác đo trước, chứ không vội bác bỏ quy tắc.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Số $0$ lệch làm mọi lần đo lệch cùng một phía nên là sai số hệ thống, đo nhiều lần không triệt tiêu được.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Trong thí nghiệm tổng hợp hai lực đồng quy bằng ba lực kế, mỗi lực kế có sai số $\\Delta F = 0{,}1$ N; gọi $\\delta$ là độ lệch giữa lực tổng hợp vẽ được và số chỉ lực kế thứ ba. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Sai số gộp $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3 = 0{,}3$ N.",
+      "answer": true
+     },
+     {
+      "text": "Nếu $\\delta \\le \\Delta$ thì hợp quy tắc hình bình hành trong sai số.",
+      "answer": true
+     },
+     {
+      "text": "Chỉ cần một lần đo có $\\delta \\gt \\Delta$ là đủ kết luận quy tắc hình bình hành sai.",
+      "answer": false
+     },
+     {
+      "text": "Số $0$ lệch của lực kế là sai số hệ thống: đo nhiều lần cũng không làm nó biến mất.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số gộp $\\Delta = 0{,}1 + 0{,}1 + 0{,}1 = 0{,}3\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Độ lệch $\\delta \\le \\Delta$ nghĩa là hai lực cân bằng nhau trong phạm vi sai số, nên kết quả phù hợp quy tắc hình bình hành.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Một lần đo có $\\delta \\gt \\Delta$ chưa đủ kết luận quy tắc sai; cần kiểm lại số $0$ của lực kế, góc, phương dây và thao tác đo trước, chứ không vội bác bỏ quy tắc.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Số $0$ lệch làm mọi lần đo lệch cùng một phía nên là sai số hệ thống, đo nhiều lần không triệt tiêu được.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1532003,
+   "tieu_chi": [
+    "B3",
+    "B10"
+   ],
+   "ly_do": "Ghi chú '(viết dạng số thập phân)' không theo cách ghi của đề Bộ, đề thiếu bối cảnh ba lực kế; đáp số 0,15 chính xác, giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,15",
+    "question": "Mỗi lực kế có sai số $0{,}05$ N. Sai số gộp $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$ bằng bao nhiêu niutơn? (viết dạng số thập phân)",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số gộp bằng tổng sai số của ba lực kế: $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta = 3\\cdot 0{,}05 = 0{,}15\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}15\\ \\text{N}$.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,15",
+    "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, dùng ba lực kế, mỗi lực kế có sai số $0{,}05$ N. Sai số gộp $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$ bằng bao nhiêu niutơn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số gộp bằng tổng sai số của ba lực kế: $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta = 3\\cdot 0{,}05 = 0{,}15\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}15\\ \\text{N}$.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1532004,
+   "tieu_chi": [
+    "B3",
+    "B10"
+   ],
+   "ly_do": "Không định nghĩa độ lệch δ (tuyệt đối hay tương đối) và có ghi chú '(viết dạng số thập phân)' → thêm công thức δ, đáp số 0,2 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Lực tổng hợp vẽ được $F_{\\text{vẽ}} = 2{,}8$ N, lực kế thứ ba chỉ $F_3 = 3{,}0$ N. Độ lệch $\\delta$ bằng bao nhiêu niutơn? (viết dạng số thập phân)",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch giữa lực tổng hợp vẽ được và lực kế thứ ba (cân bằng với hợp lực): $\\delta = |F_3 - F_{\\text{vẽ}}|$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = |3{,}0 - 2{,}8| = 0{,}2\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2\\ \\text{N}$.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "0,2",
+    "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, lực tổng hợp dựng theo quy tắc hình bình hành có độ lớn $F_{\\text{vẽ}} = 2{,}8$ N, lực kế thứ ba giữ cân bằng chỉ $F_3 = 3{,}0$ N. Độ lệch $\\delta = |F_3 - F_{\\text{vẽ}}|$ bằng bao nhiêu niutơn?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch giữa lực tổng hợp vẽ được và lực kế thứ ba (cân bằng với hợp lực): $\\delta = |F_3 - F_{\\text{vẽ}}|$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta = |3{,}0 - 2{,}8| = 0{,}2\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2\\ \\text{N}$.</p>",
+    "theorySection": 3,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1532332,
+   "tieu_chi": [
+    "B8"
+   ],
+   "ly_do": "Đề 'Về sai số khi so p′ với p' không có bối cảnh, ε trong ý c) chưa được định nghĩa → thêm bối cảnh thí nghiệm va chạm, các ý giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Về sai số khi so $p'$ với $p$, các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Các lần đo đều lệch cùng một phía gợi ý sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Làm nhiều lần rồi lấy trung bình loại bỏ được sai số hệ thống.",
+      "answer": false
+     },
+     {
+      "text": "Nếu $\\delta\\le\\varepsilon$ thì chưa phân biệt được $p'$ với $p$.",
+      "answer": true
+     },
+     {
+      "text": "Chỉ cần $\\delta\\neq0$ là kết luận định luật bảo toàn động lượng sai.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số hệ thống làm các lần đo lệch cùng một phía; sai số ngẫu nhiên thì lệch cả hai phía.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lấy trung bình chỉ làm giảm sai số ngẫu nhiên; sai số hệ thống vẫn còn nguyên sau khi lấy trung bình.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nếu độ lệch $\\delta\\le\\varepsilon$ (sai số của phép đo) thì độ lệch nằm trong sai số, chưa đủ cơ sở phân biệt $p'$ với $p$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mọi phép đo đều có sai số nên $\\delta\\neq0$ là bình thường; chỉ khi $\\delta\\gt\\varepsilon$ mới nghi ngờ, và vẫn chưa thể kết luận định luật sai.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Trong thí nghiệm kiểm chứng định luật bảo toàn động lượng, tổng động lượng trước va chạm $p$ và sau va chạm $p'$ được so sánh qua độ lệch tương đối $\\delta$ và sai số tỉ đối $\\varepsilon$ của phép đo. Các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Các lần đo đều lệch cùng một phía gợi ý sai số hệ thống.",
+      "answer": true
+     },
+     {
+      "text": "Làm nhiều lần rồi lấy trung bình loại bỏ được sai số hệ thống.",
+      "answer": false
+     },
+     {
+      "text": "Nếu $\\delta\\le\\varepsilon$ thì chưa phân biệt được $p'$ với $p$.",
+      "answer": true
+     },
+     {
+      "text": "Chỉ cần $\\delta\\neq0$ là kết luận định luật bảo toàn động lượng sai.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sai số hệ thống làm các lần đo lệch cùng một phía; sai số ngẫu nhiên thì lệch cả hai phía.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lấy trung bình chỉ làm giảm sai số ngẫu nhiên; sai số hệ thống vẫn còn nguyên sau khi lấy trung bình.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nếu độ lệch $\\delta\\le\\varepsilon$ (sai số của phép đo) thì độ lệch nằm trong sai số, chưa đủ cơ sở phân biệt $p'$ với $p$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mọi phép đo đều có sai số nên $\\delta\\neq0$ là bình thường; chỉ khi $\\delta\\gt\\varepsilon$ mới nghi ngờ, và vẫn chưa thể kết luận định luật sai.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1532339,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Không nói độ lệch tương đối so với p hay p′ và p, p′ là gì → thêm bối cảnh và 'so với p'; đáp số 3 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3",
+    "question": "Một lần đo có $p=0{,}200\\ \\text{kg}\\cdot\\text{m/s}$ và $p'=0{,}194\\ \\text{kg}\\cdot\\text{m/s}$. Độ lệch tương đối $\\delta$ bằng bao nhiêu phần trăm?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch tương đối: $\\delta=\\dfrac{|p-p'|}{p}\\cdot100\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{|0{,}200-0{,}194|}{0{,}200}\\cdot100\\,\\%=\\dfrac{0{,}006}{0{,}200}\\cdot100\\,\\%=3\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3\\,\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": "3",
+    "question": "Trong thí nghiệm kiểm chứng định luật bảo toàn động lượng, một lần đo có tổng động lượng trước va chạm $p=0{,}200\\ \\text{kg}\\cdot\\text{m/s}$ và sau va chạm $p'=0{,}194\\ \\text{kg}\\cdot\\text{m/s}$. Độ lệch tương đối của $p'$ so với $p$ bằng bao nhiêu phần trăm?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch tương đối: $\\delta=\\dfrac{|p-p'|}{p}\\cdot100\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta=\\dfrac{|0{,}200-0{,}194|}{0{,}200}\\cdot100\\,\\%=\\dfrac{0{,}006}{0{,}200}\\cdot100\\,\\%=3\\,\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3\\,\\%$.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551351,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, không có <p>, không 'Sai vì…' và dòng 'Chọn D.'; đề và phương án đạt (nhiễu 'hiệu thì trừ sai số' là hiểu lầm thật).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 3,
+    "options": [
+     "$\\Delta F = \\Delta X - \\Delta Y$",
+     "$\\Delta F = \\delta X + \\delta Y$",
+     "$\\Delta F = |\\Delta X - \\Delta Y|$",
+     "$\\Delta F = \\Delta X + \\Delta Y$"
+    ],
+    "question": "Đại lượng $F = X - Y$ được đo gián tiếp từ $X$ và $Y$. Sai số tuyệt đối của $F$ là",
+    "difficulty": "trung-binh",
+    "explanation": "Với tổng hoặc hiệu, sai số tuyệt đối luôn cộng: $\\Delta F = \\Delta X + \\Delta Y$, kể cả khi là phép trừ.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Thấy phép trừ nên trừ luôn sai số, trong khi với hiệu thì sai số tuyệt đối vẫn phải cộng.",
+     "B": "Áp quy tắc của tích, thương (cộng sai số tỉ đối) cho phép hiệu.",
+     "C": "Lấy hiệu hai sai số làm sai số nhỏ đi, trái với việc sai số luôn cộng dồn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 3,
+    "options": [
+     "$\\Delta F = \\Delta X - \\Delta Y$",
+     "$\\Delta F = \\delta X + \\delta Y$",
+     "$\\Delta F = |\\Delta X - \\Delta Y|$",
+     "$\\Delta F = \\Delta X + \\Delta Y$"
+    ],
+    "question": "Đại lượng $F = X - Y$ được đo gián tiếp từ $X$ và $Y$. Sai số tuyệt đối của $F$ là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với tổng hoặc hiệu, sai số tuyệt đối của đại lượng đo gián tiếp bằng tổng các sai số tuyệt đối: $\\Delta F = \\Delta X + \\Delta Y$, kể cả với phép trừ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\Delta X - \\Delta Y$ hay $|\\Delta X - \\Delta Y|$ làm sai số nhỏ đi, trái với việc sai số luôn cộng dồn; $\\delta X + \\delta Y$ là quy tắc của tích, thương.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Thấy phép trừ nên trừ luôn sai số, trong khi với hiệu thì sai số tuyệt đối vẫn phải cộng.",
+     "B": "Áp quy tắc của tích, thương (cộng sai số tỉ đối) cho phép hiệu.",
+     "C": "Lấy hiệu hai sai số làm sai số nhỏ đi, trái với việc sai số luôn cộng dồn."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551352,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Viết $X\\dfrac{Y}{Z}$ dễ đọc nhầm; lời giải chữ trơn thiếu 'Sai vì…' và 'Chọn B.'; phương án và đáp án giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$\\delta A = \\delta X + \\delta Y - \\delta Z$",
+     "$\\delta A = \\delta X + \\delta Y + \\delta Z$",
+     "$\\Delta A = \\Delta X + \\Delta Y + \\Delta Z$",
+     "$\\delta A = \\dfrac{\\delta X \\cdot \\delta Y}{\\delta Z}$"
+    ],
+    "question": "Đại lượng $A = X\\dfrac{Y}{Z}$ được đo gián tiếp. Biểu thức sai số nào sau đây đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "Với tích và thương, sai số tỉ đối cộng lại: $\\delta A = \\delta X + \\delta Y + \\delta Z$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Thấy $Z$ ở mẫu nên trừ $\\delta Z$, trong khi đại lượng ở mẫu vẫn góp thêm sai số tỉ đối.",
+     "C": "Áp quy tắc cộng sai số tuyệt đối của tổng, hiệu cho biểu thức dạng tích, thương.",
+     "D": "Bắt chước dạng công thức để nhân chia sai số, trong khi các sai số tỉ đối phải cộng lại."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 1,
+    "options": [
+     "$\\delta A = \\delta X + \\delta Y - \\delta Z$",
+     "$\\delta A = \\delta X + \\delta Y + \\delta Z$",
+     "$\\Delta A = \\Delta X + \\Delta Y + \\Delta Z$",
+     "$\\delta A = \\dfrac{\\delta X \\cdot \\delta Y}{\\delta Z}$"
+    ],
+    "question": "Đại lượng $A = \\dfrac{XY}{Z}$ được đo gián tiếp từ $X$, $Y$, $Z$. Biểu thức sai số nào sau đây đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với tích và thương, sai số tỉ đối của đại lượng đo gián tiếp bằng tổng các sai số tỉ đối: $\\delta A = \\delta X + \\delta Y + \\delta Z$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đại lượng ở mẫu vẫn góp thêm sai số nên không trừ $\\delta Z$; cộng sai số tuyệt đối là quy tắc của tổng, hiệu; nhân chia các sai số không có cơ sở.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Thấy $Z$ ở mẫu nên trừ $\\delta Z$, trong khi đại lượng ở mẫu vẫn góp thêm sai số tỉ đối.",
+     "C": "Áp quy tắc cộng sai số tuyệt đối của tổng, hiệu cho biểu thức dạng tích, thương.",
+     "D": "Bắt chước dạng công thức để nhân chia sai số, trong khi các sai số tỉ đối phải cộng lại."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551353,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn thiếu 'Sai vì…' và 'Chọn C.'; phương án cân, nhiễu là lỗi thật (quên số mũ, nhầm với diện tích, chia cho số mũ).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "1 lần, vì chỉ đo một đại lượng $a$",
+     "2 lần, vì $a$ có mặt với số mũ 2",
+     "3 lần, vì số mũ của $a$ bằng 3",
+     "$\\tfrac{1}{3}$ lần, vì lấy căn bậc ba của $V$"
+    ],
+    "question": "Thể tích hình lập phương $V = a^3$. Sai số tỉ đối của $V$ gấp bao nhiêu lần sai số tỉ đối của cạnh $a$?",
+    "difficulty": "trung-binh",
+    "explanation": "Với luỹ thừa, số mũ nhân với sai số tỉ đối của chính nó: $\\delta V = 3\\,\\delta a$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Quên nhân với số mũ; $a$ xuất hiện ba lần trong tích $a \\cdot a \\cdot a$.",
+     "B": "Nhầm thể tích lập phương với diện tích hình vuông, nơi số mũ là 2.",
+     "D": "Chia cho số mũ thay vì nhân, đảo ngược quy tắc tính sai số của luỹ thừa."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 2,
+    "options": [
+     "1 lần, vì chỉ đo một đại lượng $a$",
+     "2 lần, vì $a$ có mặt với số mũ 2",
+     "3 lần, vì số mũ của $a$ bằng 3",
+     "$\\tfrac{1}{3}$ lần, vì lấy căn bậc ba của $V$"
+    ],
+    "question": "Thể tích hình lập phương $V = a^3$. Sai số tỉ đối của $V$ gấp bao nhiêu lần sai số tỉ đối của cạnh $a$?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với luỹ thừa, sai số tỉ đối nhân với số mũ: $V = a \\cdot a \\cdot a$ nên $\\delta V = \\delta a + \\delta a + \\delta a = 3\\,\\delta a$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1 lần là quên số mũ; 2 lần là nhầm với diện tích hình vuông $S = a^2$; $\\tfrac{1}{3}$ lần là chia cho số mũ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Quên nhân với số mũ; $a$ xuất hiện ba lần trong tích $a \\cdot a \\cdot a$.",
+     "B": "Nhầm thể tích lập phương với diện tích hình vuông, nơi số mũ là 2.",
+     "D": "Chia cho số mũ thay vì nhân, đảo ngược quy tắc tính sai số của luỹ thừa."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551354,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải chữ trơn không có <p>, thiếu 'Sai vì…' và 'Chọn A.'; đề và bốn phương án (hoán đổi đơn vị) đạt.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "$\\Delta A$ cùng đơn vị với $A$, còn $\\delta A$ tính bằng phần trăm",
+     "$\\Delta A$ tính bằng phần trăm, còn $\\delta A$ cùng đơn vị với $A$",
+     "Cả $\\Delta A$ và $\\delta A$ đều cùng đơn vị với đại lượng $A$",
+     "Cả $\\Delta A$ và $\\delta A$ đều tính bằng phần trăm, không đơn vị"
+    ],
+    "question": "Nhận xét nào đúng về đơn vị của sai số tuyệt đối $\\Delta A$ và sai số tỉ đối $\\delta A$?",
+    "difficulty": "de",
+    "explanation": "$\\Delta A$ là độ lệch của $A$ nên cùng đơn vị với $A$ (ví dụ $0{,}15\\ \\text{s}$); $\\delta A = \\Delta A/\\overline{A}$ là tỉ số nên tính bằng %.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Đảo vai hai đại lượng: độ lệch mang đơn vị của $A$, còn tỉ số thì tính bằng phần trăm.",
+     "C": "Quên rằng $\\delta A$ là tỉ số hai đại lượng cùng đơn vị nên đơn vị bị triệt tiêu.",
+     "D": "Quên rằng $\\Delta A$ là độ lệch của chính $A$ nên phải mang đơn vị của $A$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "answer": 0,
+    "options": [
+     "$\\Delta A$ cùng đơn vị với $A$, còn $\\delta A$ tính bằng phần trăm",
+     "$\\Delta A$ tính bằng phần trăm, còn $\\delta A$ cùng đơn vị với $A$",
+     "Cả $\\Delta A$ và $\\delta A$ đều cùng đơn vị với đại lượng $A$",
+     "Cả $\\Delta A$ và $\\delta A$ đều tính bằng phần trăm, không đơn vị"
+    ],
+    "question": "Nhận xét nào đúng về đơn vị của sai số tuyệt đối $\\Delta A$ và sai số tỉ đối $\\delta A$?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta A$ là độ lệch của chính đại lượng $A$ nên cùng đơn vị với $A$ (ví dụ $0{,}15$ s); $\\delta A = \\dfrac{\\Delta A}{\\overline{A}}$ là tỉ số hai đại lượng cùng đơn vị nên không có đơn vị, thường ghi bằng phần trăm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B đảo vai hai đại lượng; C quên $\\delta A$ là tỉ số nên đơn vị triệt tiêu; D quên $\\Delta A$ mang đơn vị của $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Đảo vai hai đại lượng: độ lệch mang đơn vị của $A$, còn tỉ số thì tính bằng phần trăm.",
+     "C": "Quên rằng $\\delta A$ là tỉ số hai đại lượng cùng đơn vị nên đơn vị bị triệt tiêu.",
+     "D": "Quên rằng $\\Delta A$ là độ lệch của chính $A$ nên phải mang đơn vị của $A$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551358,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết tắt 'ĐCNN', thiếu câu hỏi 'đúng hay sai'; lời giải gộp một dòng, không tách a)–d) theo quy tắc lời giải Đ–S.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo thời gian $t$ của 10 dao động con lắc đơn 5 lần bằng đồng hồ số có ĐCNN $0{,}01\\ \\text{s}$; năm giá trị đo không trùng nhau.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Giá trị trung bình là $\\overline{t} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo là độ lệch $|\\overline{t} - t_i|$ lớn nhất trong 5 lần.",
+      "answer": false
+     },
+     {
+      "text": "Sai số dụng cụ của đồng hồ số này là $\\Delta t_{\\text{dc}} = 0{,}01\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Nếu $\\Delta t$ giữ nguyên mà $\\overline{t}$ lớn gấp đôi thì sai số tỉ đối $\\delta t$ cũng tăng gấp đôi.",
+      "answer": false
+     }
+    ],
+    "explanation": "$\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$ dùng trung bình các độ lệch, không lấy độ lệch lớn nhất; $\\delta t = \\Delta t/\\overline{t}$ nên $\\overline{t}$ gấp đôi thì $\\delta t$ giảm một nửa.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Giá trị trung bình đúng là tổng các lần đo chia cho số lần đo, như công thức đã nêu.",
+     "1": "Sai số của phép đo lấy trung bình các độ lệch cộng sai số dụng cụ, không lấy độ lệch lớn nhất.",
+     "2": "Đồng hồ hiện số lấy sai số dụng cụ bằng một ĐCNN, tức đúng $0{,}01\\ \\text{s}$.",
+     "3": "Đảo tỉ lệ: $\\overline{t}$ nằm ở mẫu của $\\delta t$, nên tăng gấp đôi thì $\\delta t$ giảm một nửa."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo thời gian $t$ của 10 dao động của một con lắc đơn 5 lần bằng đồng hồ hiện số có độ chia nhỏ nhất $0{,}01$ s; năm giá trị đo không trùng nhau. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Giá trị trung bình là $\\overline{t} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tuyệt đối của phép đo là độ lệch $|\\overline{t} - t_i|$ lớn nhất trong 5 lần.",
+      "answer": false
+     },
+     {
+      "text": "Sai số dụng cụ của đồng hồ số này là $\\Delta t_{\\text{dc}} = 0{,}01\\ \\text{s}$.",
+      "answer": true
+     },
+     {
+      "text": "Nếu $\\Delta t$ giữ nguyên mà $\\overline{t}$ lớn gấp đôi thì sai số tỉ đối $\\delta t$ cũng tăng gấp đôi.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Giá trị trung bình bằng tổng các lần đo chia cho số lần đo: $\\overline{t} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sai số tuyệt đối của phép đo là $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$, dùng trung bình các độ lệch chứ không phải độ lệch lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đồng hồ hiện số lấy sai số dụng cụ bằng một độ chia nhỏ nhất: $\\Delta t_{\\text{dc}} = 0{,}01$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\delta t = \\dfrac{\\Delta t}{\\overline{t}}$ nên $\\overline{t}$ gấp đôi thì $\\delta t$ giảm một nửa chứ không tăng gấp đôi.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Giá trị trung bình đúng là tổng các lần đo chia cho số lần đo, như công thức đã nêu.",
+     "1": "Sai số của phép đo lấy trung bình các độ lệch cộng sai số dụng cụ, không lấy độ lệch lớn nhất.",
+     "2": "Đồng hồ hiện số lấy sai số dụng cụ bằng một ĐCNN, tức đúng $0{,}01\\ \\text{s}$.",
+     "3": "Đảo tỉ lệ: $\\overline{t}$ nằm ở mẫu của $\\delta t$, nên tăng gấp đôi thì $\\delta t$ giảm một nửa."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551359,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp một dòng chữ trơn, không tách a)–d) và không nêu vì sao ý c), d) sai; đề và các ý đạt.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo gia tốc trọng trường bằng con lắc đơn theo công thức $g = \\dfrac{4\\pi^2 l}{T^2}$, bỏ qua sai số của $\\pi$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$g$ là đại lượng đo gián tiếp.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối của $g$ là $\\delta g = \\delta l + 2\\,\\delta T$.",
+      "answer": true
+     },
+     {
+      "text": "Vì $T$ nằm ở mẫu nên $\\delta g = \\delta l - 2\\,\\delta T$.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của $g$ tính trực tiếp bằng $\\Delta g = \\Delta l + 2\\,\\Delta T$.",
+      "answer": false
+     }
+    ],
+    "explanation": "$g$ tính qua công thức từ $l$, $T$ nên là đo gián tiếp; với tích, thương, luỹ thừa thì cộng sai số tỉ đối, số mũ 2 nhân với $\\delta T$: $\\delta g = \\delta l + 2\\,\\delta T$.",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "$g$ không đọc được trực tiếp trên dụng cụ mà phải tính qua công thức từ $l$ và $T$.",
+     "1": "Với tích, thương thì cộng sai số tỉ đối, và số mũ 2 của $T$ nhân với $\\delta T$.",
+     "2": "Đại lượng nằm ở mẫu vẫn góp thêm sai số tỉ đối, không được trừ đi.",
+     "3": "Cộng sai số tuyệt đối chỉ dùng cho tổng, hiệu; công thức của $g$ là dạng tích, thương, luỹ thừa."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Đo gia tốc trọng trường bằng con lắc đơn theo công thức $g = \\dfrac{4\\pi^2 l}{T^2}$, bỏ qua sai số của $\\pi$. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "$g$ là đại lượng đo gián tiếp.",
+      "answer": true
+     },
+     {
+      "text": "Sai số tỉ đối của $g$ là $\\delta g = \\delta l + 2\\,\\delta T$.",
+      "answer": true
+     },
+     {
+      "text": "Vì $T$ nằm ở mẫu nên $\\delta g = \\delta l - 2\\,\\delta T$.",
+      "answer": false
+     },
+     {
+      "text": "Sai số tuyệt đối của $g$ tính trực tiếp bằng $\\Delta g = \\Delta l + 2\\,\\Delta T$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $g$ không đọc trực tiếp trên dụng cụ mà tính qua công thức từ $l$ và $T$ nên là đại lượng đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với tích, thương, luỹ thừa thì cộng sai số tỉ đối, số mũ $2$ của $T$ nhân vào $\\delta T$: $\\delta g = \\delta l + 2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đại lượng ở mẫu vẫn góp thêm sai số tỉ đối: $\\delta g = \\delta l + 2\\,\\delta T$ chứ không phải $\\delta l - 2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cộng sai số tuyệt đối chỉ dùng cho tổng, hiệu; với $g$ phải tính $\\delta g$ trước rồi $\\Delta g = \\delta g \\cdot \\overline{g}$.</p>",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "$g$ không đọc được trực tiếp trên dụng cụ mà phải tính qua công thức từ $l$ và $T$.",
+     "1": "Với tích, thương thì cộng sai số tỉ đối, và số mũ 2 của $T$ nhân với $\\delta T$.",
+     "2": "Đại lượng nằm ở mẫu vẫn góp thêm sai số tỉ đối, không được trừ đi.",
+     "3": "Cộng sai số tuyệt đối chỉ dùng cho tổng, hiệu; công thức của $g$ là dạng tích, thương, luỹ thừa."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551360,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết 'thước vạch 1 mm', thiếu câu hỏi 'đúng hay sai'; lời giải gộp một dòng, không tách a)–d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Dùng cùng một thước vạch $1\\ \\text{mm}$ đo một lần, được kết quả tấm bìa $(250{,}0 \\pm 0{,}5)\\ \\text{mm}$ và cục tẩy $(12{,}0 \\pm 0{,}5)\\ \\text{mm}$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Hai phép đo có cùng sai số tuyệt đối.",
+      "answer": true
+     },
+     {
+      "text": "Hai phép đo chính xác như nhau vì có cùng $\\Delta A$.",
+      "answer": false
+     },
+     {
+      "text": "Phép đo tấm bìa có sai số tỉ đối nhỏ hơn nên chính xác hơn.",
+      "answer": true
+     },
+     {
+      "text": "Với cùng $\\Delta A$, giá trị đo càng nhỏ thì sai số tỉ đối càng nhỏ.",
+      "answer": false
+     }
+    ],
+    "explanation": "Độ chính xác so bằng $\\delta A = \\Delta A/\\overline{A}$: cùng $\\Delta A$ thì vật lớn (tấm bìa) có $\\delta$ nhỏ hơn, vật nhỏ có $\\delta$ lớn hơn.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Cả hai kết quả đều ghi $\\pm 0{,}5\\ \\text{mm}$ nên chắc chắn có cùng sai số tuyệt đối.",
+     "1": "Độ chính xác so bằng sai số tỉ đối, nên phải chia $\\Delta A$ cho giá trị đo chứ không so $\\Delta A$.",
+     "2": "Cùng $\\Delta A$ nhưng giá trị đo của tấm bìa lớn hơn nhiều nên $\\delta$ nhỏ hơn hẳn.",
+     "3": "Đảo tỉ lệ: giá trị đo nằm ở mẫu của $\\delta A$, nhỏ đi thì $\\delta A$ lớn lên."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sai số tuyệt đối, sai số tỉ đối",
+    "question": "Dùng cùng một thước có độ chia nhỏ nhất $1$ mm đo một lần, được chiều dài tấm bìa $(250{,}0 \\pm 0{,}5)$ mm và chiều dài cục tẩy $(12{,}0 \\pm 0{,}5)$ mm. Các phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Hai phép đo có cùng sai số tuyệt đối.",
+      "answer": true
+     },
+     {
+      "text": "Hai phép đo chính xác như nhau vì có cùng $\\Delta A$.",
+      "answer": false
+     },
+     {
+      "text": "Phép đo tấm bìa có sai số tỉ đối nhỏ hơn nên chính xác hơn.",
+      "answer": true
+     },
+     {
+      "text": "Với cùng $\\Delta A$, giá trị đo càng nhỏ thì sai số tỉ đối càng nhỏ.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Cả hai kết quả đều ghi $\\pm 0{,}5$ mm nên có cùng sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ chính xác so bằng sai số tỉ đối $\\delta A = \\dfrac{\\Delta A}{\\overline{A}}$, chứ không so bằng $\\Delta A$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta_{\\text{bìa}} = \\dfrac{0{,}5}{250{,}0} = 0{,}2\\,\\%$, $\\delta_{\\text{tẩy}} = \\dfrac{0{,}5}{12{,}0} \\approx 4{,}2\\,\\%$ nên phép đo tấm bìa chính xác hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giá trị đo nằm ở mẫu của $\\delta A$ nên cùng $\\Delta A$, giá trị đo càng nhỏ thì sai số tỉ đối càng lớn.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Cả hai kết quả đều ghi $\\pm 0{,}5\\ \\text{mm}$ nên chắc chắn có cùng sai số tuyệt đối.",
+     "1": "Độ chính xác so bằng sai số tỉ đối, nên phải chia $\\Delta A$ cho giá trị đo chứ không so $\\Delta A$.",
+     "2": "Cùng $\\Delta A$ nhưng giá trị đo của tấm bìa lớn hơn nhiều nên $\\delta$ nhỏ hơn hẳn.",
+     "3": "Đảo tỉ lệ: giá trị đo nằm ở mẫu của $\\delta A$, nhỏ đi thì $\\delta A$ lớn lên."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}
