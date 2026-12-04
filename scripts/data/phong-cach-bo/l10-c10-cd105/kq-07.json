@@ -1,0 +1,335 @@
+[
+ {
+  "id": 1531601,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết '2 chữ số thập phân' trong ngoặc, đề không nói đang đo gì và δ là sai số tỉ đối; đáp số 0,19 giữ nguyên.",
+  "moi": {
+   "question": "Đo gia tốc rơi tự do được giá trị trung bình $\\bar g = 9{,}70\\ \\text{m/s}^2$ với sai số tỉ đối $\\delta = 0{,}02$. Sai số tuyệt đối $\\Delta g$ bằng bao nhiêu $\\text{m/s}^2$ (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1531988,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B6"
+  ],
+  "ly_do": "Đề 'Trong bài, độ lệch δ…' phụ thuộc bài đọc, không nói lực vẽ/lực đo là gì; đáp án A dài nhất vì thêm 'tính bằng niutơn' → thêm bối cảnh, bỏ đuôi đó.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, lực tổng hợp $F_{\\text{vẽ}}$ dựng theo quy tắc hình bình hành từ $F_1$, $F_2$ được so với số chỉ $F_3$ của lực kế thứ ba giữ cân bằng. Độ lệch $\\delta$ giữa hai giá trị này là",
+   "options": [
+    "$\\delta = |F_{\\text{vẽ}} - F_3|$",
+    "$\\delta = F_{\\text{vẽ}} + F_3$",
+    "$\\delta = F_1 + F_2 - F_3$",
+    "$\\delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch là hiệu (lấy trị tuyệt đối) giữa lực tổng hợp vẽ được và số chỉ lực kế thứ ba: $\\delta = |F_{\\text{vẽ}} - F_3|$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $F_1 + F_2$ là cộng độ lớn, bỏ qua hướng hai lực; $\\Delta F_1 + \\Delta F_2 + \\Delta F_3$ là sai số gộp $\\Delta$ dùng để so với $\\delta$, không phải độ lệch.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1531989,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đề 'Theo bài, kết luận…' phụ thuộc bài đọc; phương án D 'hai lực vuông góc' khác cấu trúc ba phương án còn lại → thêm định nghĩa δ, Δ và đổi D thành lỗi 'chỉ so với sai số một lực kế'.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, gọi $\\delta$ là độ lệch giữa lực tổng hợp vẽ được và số chỉ lực kế thứ ba, $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$ là sai số gộp của ba lực kế. Kết quả được coi là phù hợp với quy tắc hình bình hành khi",
+   "options": [
+    "$\\delta = 0$",
+    "$\\delta \\gt \\Delta$",
+    "$\\delta \\le \\Delta$",
+    "$\\delta \\le \\Delta F_3$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mọi phép đo đều có sai số nên chỉ cần độ lệch nằm trong phạm vi sai số gộp: $\\delta \\le \\Delta$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đòi $\\delta = 0$ là bỏ qua sai số của phép đo; $\\delta \\gt \\Delta$ là điều kiện ngược; so với $\\Delta F_3$ là quên sai số của $F_1$, $F_2$ cũng góp vào.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Mọi phép đo đều có sai số nên không đòi độ lệch bằng 0.",
+    "B": "Đảo điều kiện: độ lệch vượt sai số mới là không phù hợp.",
+    "D": "Quên sai số của hai lực kế đo F₁, F₂ cũng góp vào sai số gộp."
+   }
+  }
+ },
+ {
+  "id": 1531990,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B3"
+  ],
+  "ly_do": "Đáp án D và nhiễu A dài, kèm giải thích; B, C ngắn → cân bốn phương án cùng cấu trúc 'loại sai số + hệ quả'; đề thêm bối cảnh thí nghiệm, nội dung đáp án giữ.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, hai lực kế đều chỉ $0{,}1$ N khi chưa móc vào dây nhưng không được chỉnh lại số $0$. Nhận định đúng về độ lệch này là",
+   "options": [
+    "sai số ngẫu nhiên, đo nhiều lần rồi lấy trung bình sẽ triệt tiêu",
+    "sai số không đáng kể, vì chỉ bằng $0{,}1$ N nên bỏ qua được",
+    "hai số lệch của hai lực kế bù trừ nhau nên không ảnh hưởng",
+    "sai số hệ thống, đo nhiều lần cũng không làm nó mất đi"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số $0$ lệch làm mọi số đọc lệch cùng một phía nên là sai số hệ thống; phải trừ số lệch (hoặc chỉnh lại số $0$) trước khi vẽ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lấy trung bình chỉ giảm sai số ngẫu nhiên; hai lệch cùng dấu thì cộng dồn chứ không bù trừ; $0{,}1$ N đáng kể so với sai số gộp cỡ vài phần mười niutơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1531993,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Bối cảnh chỉ có 'Mỗi lực kế có sai số…' nên δ, Δ trong các ý không được định nghĩa → thêm bối cảnh thí nghiệm, các ý giữ nguyên.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy bằng ba lực kế, mỗi lực kế có sai số $\\Delta F = 0{,}1$ N; gọi $\\delta$ là độ lệch giữa lực tổng hợp vẽ được và số chỉ lực kế thứ ba. Các phát biểu sau đúng hay sai?"
+  }
+ },
+ {
+  "id": 1532003,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Ghi chú '(viết dạng số thập phân)' không theo cách ghi của đề Bộ, đề thiếu bối cảnh ba lực kế; đáp số 0,15 chính xác, giữ nguyên.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, dùng ba lực kế, mỗi lực kế có sai số $0{,}05$ N. Sai số gộp $\\Delta = \\Delta F_1 + \\Delta F_2 + \\Delta F_3$ bằng bao nhiêu niutơn?"
+  }
+ },
+ {
+  "id": 1532004,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Không định nghĩa độ lệch δ (tuyệt đối hay tương đối) và có ghi chú '(viết dạng số thập phân)' → thêm công thức δ, đáp số 0,2 giữ nguyên.",
+  "moi": {
+   "question": "Trong thí nghiệm tổng hợp hai lực đồng quy, lực tổng hợp dựng theo quy tắc hình bình hành có độ lớn $F_{\\text{vẽ}} = 2{,}8$ N, lực kế thứ ba giữ cân bằng chỉ $F_3 = 3{,}0$ N. Độ lệch $\\delta = |F_3 - F_{\\text{vẽ}}|$ bằng bao nhiêu niutơn?"
+  }
+ },
+ {
+  "id": 1532005,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính một bước δF = ΔF/F̄ = 4 %, đáp số gọn, đề rõ đơn vị phần trăm; lời giải đủ công thức chữ và thay số."
+ },
+ {
+  "id": 1532327,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7"
+  ],
+  "ly_do": "Đề thiếu bối cảnh thí nghiệm va chạm; nhiễu D (p′+p)/(2p) không ứng với lỗi nào → thay bằng tỉ số đảo p/|p′−p|.",
+  "moi": {
+   "question": "Trong thí nghiệm kiểm chứng định luật bảo toàn động lượng, độ lệch tương đối giữa tổng động lượng sau va chạm $p'$ và trước va chạm $p$ được tính bằng",
+   "options": [
+    "$\\delta=\\dfrac{p'}{p}$",
+    "$\\delta=|p'-p|$",
+    "$\\delta=\\dfrac{|p'-p|}{p}$",
+    "$\\delta=\\dfrac{p}{|p'-p|}$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch tương đối là hiệu (lấy trị tuyệt đối) chia cho giá trị trước va chạm: $\\delta=\\dfrac{|p'-p|}{p}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{p'}{p}$ gần $1$ khi động lượng bảo toàn, không phải độ lệch; $|p'-p|$ là độ lệch tuyệt đối, mang đơn vị; $\\dfrac{p}{|p'-p|}$ đảo tử và mẫu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tỉ số p′/p gần 1 khi bảo toàn, không phải độ lệch.",
+    "B": "Đó là độ lệch tuyệt đối, chưa chia cho p.",
+    "D": "Đảo tử và mẫu của độ lệch tương đối."
+   }
+  }
+ },
+ {
+  "id": 1532332,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đề 'Về sai số khi so p′ với p' không có bối cảnh, ε trong ý c) chưa được định nghĩa → thêm bối cảnh thí nghiệm va chạm, các ý giữ nguyên.",
+  "moi": {
+   "question": "Trong thí nghiệm kiểm chứng định luật bảo toàn động lượng, tổng động lượng trước va chạm $p$ và sau va chạm $p'$ được so sánh qua độ lệch tương đối $\\delta$ và sai số tỉ đối $\\varepsilon$ của phép đo. Các phát biểu sau đúng hay sai?"
+  }
+ },
+ {
+  "id": 1532339,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Không nói độ lệch tương đối so với p hay p′ và p, p′ là gì → thêm bối cảnh và 'so với p'; đáp số 3 giữ nguyên.",
+  "moi": {
+   "question": "Trong thí nghiệm kiểm chứng định luật bảo toàn động lượng, một lần đo có tổng động lượng trước va chạm $p=0{,}200\\ \\text{kg}\\cdot\\text{m/s}$ và sau va chạm $p'=0{,}194\\ \\text{kg}\\cdot\\text{m/s}$. Độ lệch tương đối của $p'$ so với $p$ bằng bao nhiêu phần trăm?"
+  }
+ },
+ {
+  "id": 1539047,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B4"
+  ],
+  "ly_do": "Kí hiệu Δx dùng cho cả sai số dụng cụ lẫn sai số tuyệt đối, phương án B và D trùng nhau (hai đáp án đúng), lời giải trống; trùng ý câu #681055 đã giữ."
+ },
+ {
+  "id": 1539674,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu D 'từ Ā − 2A đến Ā' không ứng với hiểu lầm nào, phương án có dấu chấm cuối và dấu trừ Unicode; lời giải lặp 'đáp án đúng là phương án C' → thay D bằng lỗi lấy một phía.",
+  "moi": {
+   "question": "Kết quả đo đại lượng $A$ được viết dưới dạng $A = \\overline{A} \\pm \\Delta A$. Giá trị thực của đại lượng $A$ nằm trong khoảng",
+   "options": [
+    "từ $\\overline{A}-2\\Delta A$ đến $\\overline{A}+2\\Delta A$",
+    "từ $-\\Delta A$ đến $+\\Delta A$",
+    "từ $\\overline{A}-\\Delta A$ đến $\\overline{A}+\\Delta A$",
+    "từ $\\overline{A}$ đến $\\overline{A}+\\Delta A$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong cách viết $A = \\overline{A} \\pm \\Delta A$, $\\overline{A}$ là giá trị trung bình, $\\Delta A$ là sai số tuyệt đối; giá trị thực nằm quanh $\\overline{A}$, lệch về mỗi phía không quá $\\Delta A$: $\\overline{A}-\\Delta A \\le A \\le \\overline{A}+\\Delta A$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: khoảng $\\pm 2\\Delta A$ rộng gấp đôi sai số đã ghi; $\\pm\\Delta A$ là khoảng của sai số chứ không phải của giá trị đo; chỉ lấy từ $\\overline{A}$ đến $\\overline{A}+\\Delta A$ là bỏ quên phía dưới.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhân đôi sai số, khoảng rộng gấp đôi sai số đã ghi.",
+    "B": "Đó là khoảng của sai số, thiếu giá trị trung bình.",
+    "D": "Bỏ phía dưới: giá trị thực có thể nhỏ hơn giá trị trung bình."
+   }
+  }
+ },
+ {
+  "id": 1539824,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #2209 (kết quả đo lực kéo F = F̄ ± ΔF, chọn 'sai số tuyệt đối là …', cùng bốn nhiễu) đã giữ; câu này còn lỗi chính tả 'tương tối'."
+ },
+ {
+  "id": 1551345,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #2592 (sai số tỉ đối cho biết mức độ chính xác của phép đo) đã giữ."
+ },
+ {
+  "id": 1551348,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #680082 (công thức ΔAᵢ = |Ā − Aᵢ|) đã giữ."
+ },
+ {
+  "id": 1551349,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #682894 (sai số tuyệt đối = sai số ngẫu nhiên + sai số dụng cụ) đã giữ."
+ },
+ {
+  "id": 1551350,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #680077 (công thức δA = ΔA/Ā·100 %) đã giữ."
+ },
+ {
+  "id": 1551351,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn, không có <p>, không 'Sai vì…' và dòng 'Chọn D.'; đề và phương án đạt (nhiễu 'hiệu thì trừ sai số' là hiểu lầm thật).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với tổng hoặc hiệu, sai số tuyệt đối của đại lượng đo gián tiếp bằng tổng các sai số tuyệt đối: $\\Delta F = \\Delta X + \\Delta Y$, kể cả với phép trừ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\Delta X - \\Delta Y$ hay $|\\Delta X - \\Delta Y|$ làm sai số nhỏ đi, trái với việc sai số luôn cộng dồn; $\\delta X + \\delta Y$ là quy tắc của tích, thương.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1551352,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Viết $X\\dfrac{Y}{Z}$ dễ đọc nhầm; lời giải chữ trơn thiếu 'Sai vì…' và 'Chọn B.'; phương án và đáp án giữ nguyên.",
+  "moi": {
+   "question": "Đại lượng $A = \\dfrac{XY}{Z}$ được đo gián tiếp từ $X$, $Y$, $Z$. Biểu thức sai số nào sau đây đúng?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với tích và thương, sai số tỉ đối của đại lượng đo gián tiếp bằng tổng các sai số tỉ đối: $\\delta A = \\delta X + \\delta Y + \\delta Z$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đại lượng ở mẫu vẫn góp thêm sai số nên không trừ $\\delta Z$; cộng sai số tuyệt đối là quy tắc của tổng, hiệu; nhân chia các sai số không có cơ sở.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1551353,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn thiếu 'Sai vì…' và 'Chọn C.'; phương án cân, nhiễu là lỗi thật (quên số mũ, nhầm với diện tích, chia cho số mũ).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với luỹ thừa, sai số tỉ đối nhân với số mũ: $V = a \\cdot a \\cdot a$ nên $\\delta V = \\delta a + \\delta a + \\delta a = 3\\,\\delta a$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1 lần là quên số mũ; 2 lần là nhầm với diện tích hình vuông $S = a^2$; $\\tfrac{1}{3}$ lần là chia cho số mũ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551354,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chữ trơn không có <p>, thiếu 'Sai vì…' và 'Chọn A.'; đề và bốn phương án (hoán đổi đơn vị) đạt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta A$ là độ lệch của chính đại lượng $A$ nên cùng đơn vị với $A$ (ví dụ $0{,}15$ s); $\\delta A = \\dfrac{\\Delta A}{\\overline{A}}$ là tỉ số hai đại lượng cùng đơn vị nên không có đơn vị, thường ghi bằng phần trăm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B đảo vai hai đại lượng; C quên $\\delta A$ là tỉ số nên đơn vị triệt tiêu; D quên $\\Delta A$ mang đơn vị của $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551358,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết tắt 'ĐCNN', thiếu câu hỏi 'đúng hay sai'; lời giải gộp một dòng, không tách a)–d) theo quy tắc lời giải Đ–S.",
+  "moi": {
+   "question": "Đo thời gian $t$ của 10 dao động của một con lắc đơn 5 lần bằng đồng hồ hiện số có độ chia nhỏ nhất $0{,}01$ s; năm giá trị đo không trùng nhau. Các phát biểu sau đúng hay sai?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Giá trị trung bình bằng tổng các lần đo chia cho số lần đo: $\\overline{t} = \\dfrac{t_1 + t_2 + t_3 + t_4 + t_5}{5}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Sai số tuyệt đối của phép đo là $\\Delta t = \\overline{\\Delta t} + \\Delta t_{\\text{dc}}$, dùng trung bình các độ lệch chứ không phải độ lệch lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đồng hồ hiện số lấy sai số dụng cụ bằng một độ chia nhỏ nhất: $\\Delta t_{\\text{dc}} = 0{,}01$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\delta t = \\dfrac{\\Delta t}{\\overline{t}}$ nên $\\overline{t}$ gấp đôi thì $\\delta t$ giảm một nửa chứ không tăng gấp đôi.</p>"
+  }
+ },
+ {
+  "id": 1551359,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một dòng chữ trơn, không tách a)–d) và không nêu vì sao ý c), d) sai; đề và các ý đạt.",
+  "moi": {
+   "question": "Đo gia tốc trọng trường bằng con lắc đơn theo công thức $g = \\dfrac{4\\pi^2 l}{T^2}$, bỏ qua sai số của $\\pi$. Các phát biểu sau đúng hay sai?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $g$ không đọc trực tiếp trên dụng cụ mà tính qua công thức từ $l$ và $T$ nên là đại lượng đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với tích, thương, luỹ thừa thì cộng sai số tỉ đối, số mũ $2$ của $T$ nhân vào $\\delta T$: $\\delta g = \\delta l + 2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đại lượng ở mẫu vẫn góp thêm sai số tỉ đối: $\\delta g = \\delta l + 2\\,\\delta T$ chứ không phải $\\delta l - 2\\,\\delta T$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cộng sai số tuyệt đối chỉ dùng cho tổng, hiệu; với $g$ phải tính $\\delta g$ trước rồi $\\Delta g = \\delta g \\cdot \\overline{g}$.</p>"
+  }
+ },
+ {
+  "id": 1551360,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết 'thước vạch 1 mm', thiếu câu hỏi 'đúng hay sai'; lời giải gộp một dòng, không tách a)–d).",
+  "moi": {
+   "question": "Dùng cùng một thước có độ chia nhỏ nhất $1$ mm đo một lần, được chiều dài tấm bìa $(250{,}0 \\pm 0{,}5)$ mm và chiều dài cục tẩy $(12{,}0 \\pm 0{,}5)$ mm. Các phát biểu sau đúng hay sai?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Cả hai kết quả đều ghi $\\pm 0{,}5$ mm nên có cùng sai số tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ chính xác so bằng sai số tỉ đối $\\delta A = \\dfrac{\\Delta A}{\\overline{A}}$, chứ không so bằng $\\Delta A$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\delta_{\\text{bìa}} = \\dfrac{0{,}5}{250{,}0} = 0{,}2\\,\\%$, $\\delta_{\\text{tẩy}} = \\dfrac{0{,}5}{12{,}0} \\approx 4{,}2\\,\\%$ nên phép đo tấm bìa chính xác hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giá trị đo nằm ở mẫu của $\\delta A$ nên cùng $\\Delta A$, giá trị đo càng nhỏ thì sai số tỉ đối càng lớn.</p>"
+  }
+ },
+ {
+  "id": 1552982,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #1551358 (cùng đề, cùng bốn ý, chỉ đổi thứ tự), giữ #1551358 vì ý xếp từ nhận biết đến vận dụng."
+ }
+]

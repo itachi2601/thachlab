@@ -99,7 +99,8 @@ export default function LoginPage() {
     const { error } = await getSupabase().auth.signInWithOAuth({
       provider: "google",
       options: {
-        redirectTo: `${window.location.origin}/auth/callback?type=${userType}`,
+        // Giữ ?next= qua Google (12/2026): thiếu nó, học sinh quét QR đề → đăng nhập Google → bị thả về /tai-khoan.
+        redirectTo: `${window.location.origin}/auth/callback?type=${userType}${nextPath ? `&next=${encodeURIComponent(nextPath)}` : ""}`,
       },
     });
 
