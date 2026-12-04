@@ -1,56 +1,6 @@
 {
  "chac": [
   {
-   "id": 13798,
-   "tieu_chi": [
-    "B3",
-    "B12"
-   ],
-   "ly_do": "Phương án dùng ký hiệu $E$ nhưng đề chưa đặt tên; ghi chú nhiễu A chép lập luận đúng thay vì nêu lỗi.",
-   "old": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Năng lượng của tụ điện",
-    "answer": 2,
-    "options": [
-     "$W$ tăng, $E$ tăng.",
-     "$W$ tăng, $E$ giảm.",
-     "$W$ giảm, $E$ giảm.",
-     "$W$ giảm, $E$ tăng."
-    ],
-    "question": "<p>Nối hai bản của một tụ điện phẳng với hai cực một nguồn điện sau đó ngắt tụ điện ra khỏi nguồn rồi đưa vào giữa hai bản một chất điện môi có hằng số điện môi $\\varepsilon$. Năng lượng $W$ của tụ điện và cường độ điện trường giữa hai bản tụ điện thay đổi ra sao?</p>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngắt khỏi nguồn nên $Q$ không đổi. Nhúng điện môi làm $C_1=\\varepsilon C_0>C_0$. $W=\\dfrac{Q^{2}}{2C}\\Rightarrow W_1=\\dfrac{W_0}{\\varepsilon}<W_0.$ $E=\\dfrac{U}{d}=\\dfrac{Q/C}{d}\\Rightarrow E_1=\\dfrac{E_0}{\\varepsilon}<E_0$: cả W và E đều giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-    "distractorNotes": {
-     "A": "Quên $Q$ cố định: $C$ tăng làm $W=\\dfrac{Q^2}{2C}$ giảm, và $E$ cũng giảm theo $U$.",
-     "B": "Đảo chiều của $W$: dùng $W=\\dfrac{1}{2}CU^2$ với $C$ tăng, quên $U$ giảm khi $Q$ không đổi.",
-     "D": "Lẫn chiều của $E$: $U$ giảm ở $d$ không đổi thì $E=U/d$ phải giảm."
-    },
-    "difficultySource": null
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Năng lượng của tụ điện",
-    "answer": 2,
-    "options": [
-     "$W$ tăng, $E$ tăng.",
-     "$W$ tăng, $E$ giảm.",
-     "$W$ giảm, $E$ giảm.",
-     "$W$ giảm, $E$ tăng."
-    ],
-    "question": "<p>Nối hai bản của một tụ điện phẳng với hai cực của một nguồn điện, sau đó ngắt tụ điện ra khỏi nguồn rồi đưa vào lấp đầy khoảng giữa hai bản một chất điện môi có hằng số điện môi $\\varepsilon$. Năng lượng $W$ của tụ điện và cường độ điện trường $E$ giữa hai bản tụ điện thay đổi ra sao?</p>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngắt khỏi nguồn nên $Q$ không đổi. Nhúng điện môi làm $C_1=\\varepsilon C_0>C_0$. $W=\\dfrac{Q^{2}}{2C}\\Rightarrow W_1=\\dfrac{W_0}{\\varepsilon}<W_0.$ $E=\\dfrac{U}{d}=\\dfrac{Q/C}{d}\\Rightarrow E_1=\\dfrac{E_0}{\\varepsilon}<E_0$: cả W và E đều giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-    "distractorNotes": {
-     "A": "Nghĩ điện môi làm cả $W$ và $E$ tăng, quên $Q$ không đổi sau khi ngắt nguồn.",
-     "B": "Dùng $W=\\dfrac{1}{2}CU^2$ với $C$ tăng, quên $U$ giảm khi $Q$ không đổi.",
-     "D": "Lẫn chiều của $E$: $U$ giảm, $d$ không đổi thì $E=\\dfrac{U}{d}$ giảm."
-    },
-    "difficultySource": null
-   }
-  },
-  {
    "id": 13800,
    "tieu_chi": [
     "B12"
@@ -1050,7 +1000,7 @@
     "type": "short_answer",
     "topic": "Năng lượng của tụ điện",
     "answer": "4,67",
-    "question": "Tụ điện của một máy khử rung tim có điện dung $1{,}10.10^{-4}$ F. Hiệu điện thế giữa hai bản tụ cần thiết để tụ lưu trữ năng lượng $1{,}20$ kJ bằng bao nhiêu kV (làm tròn kết quả đến chữ số hàng phần trăm)?",
+    "question": "Tụ điện của một máy kích thích tim có điện dung $1{,}10.10^{-4}$ F. Hiệu điện thế giữa hai bản tụ cần thiết để tụ lưu trữ năng lượng $1{,}20$ kJ bằng bao nhiêu kV (làm tròn kết quả đến chữ số hàng phần trăm)?",
     "difficulty": "trung-binh",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng tụ điện: $W=\\dfrac12CU^2$ nên $U=\\sqrt{\\dfrac{2W}{C}}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $W=1{,}20$ kJ $=1200$ J: $U=\\sqrt{\\dfrac{2\\cdot1200}{1{,}10.10^{-4}}}\\approx4671$ V $\\approx4{,}67$ kV.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4{,}67$ kV.</p>",
     "difficultySource": "ai"
