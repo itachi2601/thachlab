@@ -1,0 +1,565 @@
+[
+ {
+  "id": 2229,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số 96 đúng (t1=4 h, t2=2,5 h); chỉ thiếu khoảng cách giữa số và đơn vị ở \"240km\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô chạy trên một con đường thẳng với tốc độ không đổi là 60 km/h. Sau 1,5 giờ, một ô tô khác đuổi theo với tốc độ $v_2$ không đổi từ cùng điểm xuất phát và đuổi kịp ô tô thứ nhất sau quãng đường 240 km. Giá trị $v_2$ tính theo đơn vị km/h là</p>"
+  }
+ },
+ {
+  "id": 2230,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: gia tốc từ v0 đổi km/h, đáp số -1 m/s² đúng, lời giải có chốt và giải thích dấu."
+ },
+ {
+  "id": 2880,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: x1=10t-0,1t², x2=560-0,2t² khớp A; nhiễu B quên hệ số 1/2, C-D sai dấu gia tốc đều là lỗi thật."
+ },
+ {
+  "id": 2881,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11"
+  ],
+  "ly_do": "Đáp số 150 m đúng (x1=75, x2=225); phương án D \"400 m\" thiếu dấu chấm so với ba phương án còn lại.",
+  "moi": {
+   "options": [
+    "100 m.",
+    "150 m.",
+    "200 m.",
+    "400 m."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 2882,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11"
+  ],
+  "ly_do": "t=10 s đúng (30t=300, xe 2 vừa dừng đúng lúc gặp); phương án D \"40 s\" thiếu dấu chấm.",
+  "moi": {
+   "options": [
+    "10 s.",
+    "20 s.",
+    "30 s.",
+    "40 s."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 2884,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "AB=260 m đúng; \"Lúc 1h\" là dữ kiện thừa, không dùng trong lời giải.",
+  "moi": {
+   "question": "Một xe qua A với tốc độ 10 m/s, chuyển động nhanh dần đều với gia tốc 1 m/s², đuổi theo một xe đạp đang chuyển động nhanh dần đều qua B với tốc độ đầu là 2 m/s và với gia tốc là 0,5 m/s². Sau 20 s thì xe đuổi kịp xe đạp. Tính khoảng cách AB."
+  }
+ },
+ {
+  "id": 2885,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải ra 3t²-4t-260=0, t=10 s, x1=70 m khớp C; nhiễu t=5 s kiểm được là không gặp nhau."
+ },
+ {
+  "id": 2886,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai nghiệm 8 s (trước gặp) và 11,6 s (sau gặp) tính lại đều khớp D; nhiễu 15 s, 16 s cho khoảng cách 177,5 m và 222 m."
+ },
+ {
+  "id": 2887,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp số t=20 s, cách A 60 m đúng; nhiễu \"t=17,5 s\" bịa và \"cách B 60 km\" vô lý về đơn vị, đổi thành nhiễu theo lỗi nhầm gốc/bỏ gia tốc.",
+  "moi": {
+   "options": [
+    "t = 20 s; cách B 60 m.",
+    "t = 20 s; cách A 70 m.",
+    "t = 20 s; cách A 100 m.",
+    "t = 20 s; cách A 60 m."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai người đi ngược chiều: chọn gốc ở A, chiều dương là chiều chuyển động của người 1; dùng $x=x_0+v_0t+\\dfrac12at^2$. Đổi đơn vị: $18\\ \\text{km/h}=5\\ \\text{m/s}$; $5{,}4\\ \\text{km/h}=1{,}5\\ \\text{m/s}$; $20\\ \\text{cm/s}^2=0{,}2\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Người 1 chậm dần: $x_1=5t-0{,}1t^2$.</p><p class=\"text-base leading-relaxed my-2\">Người 2 xuất phát từ $x_{02}=130$ m, đi về A nên $v_{02}=-1{,}5$ m/s, nhanh dần nên $a_2=-0{,}2$ m/s²: $x_2=130-1{,}5t-0{,}1t^2$.</p><p class=\"text-base leading-relaxed my-2\">Gặp nhau: $x_1=x_2$ nên $5t=130-1{,}5t$ (hai số hạng $0{,}1t^2$ triệt tiêu) $\\Rightarrow t=\\dfrac{130}{6{,}5}=20$ s.</p><p class=\"text-base leading-relaxed my-2\">$x_1=5\\cdot20-0{,}1\\cdot20^2=60$ m, tức cách A 60 m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: \"cách B 60 m\" nhầm gốc, vị trí gặp cách A 60 m nên cách B là $130-60=70$ m; \"cách A 70 m\" lấy khoảng cách tới B làm khoảng cách tới A; \"cách A 100 m\" là $5\\cdot20$, bỏ qua số hạng $-0{,}1t^2$ do gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm gốc: 60 m tính từ A nên cách B là 70 m.",
+    "B": "Lấy khoảng cách tới B (70 m) làm khoảng cách tới A.",
+    "C": "Bỏ số hạng gia tốc: $5\\cdot20=100$ m."
+   }
+  }
+ },
+ {
+  "id": 2888,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp số 7,5 s và 131,25 m đúng; nhiễu \"10 s và 131 m\" và \"15 s và 150 m\" là số bịa, thay bằng lỗi trừ tốc độ ban đầu, nhầm gốc tính từ B, bỏ gia tốc.",
+  "moi": {
+   "options": [
+    "15 s và 375 m.",
+    "7,5 s và 168,75 m.",
+    "7,5 s và 131,25 m.",
+    "7,5 s và 225 m."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn gốc ở A, chiều dương từ A đến B. Xe 1: $x_1=10t+t^2$. Xe 2 từ B (300 m) đi ngược chiều dương, chậm dần nên $a_2=+2\\ \\text{m/s}^2$ (ngược dấu $v_{02}=-30\\ \\text{m/s}$): $x_2=300-30t+t^2$.</p><p class=\"text-base leading-relaxed my-2\">Gặp nhau: $x_1=x_2$ nên $40t=300$ (hai số hạng $t^2$ triệt tiêu), $t=7{,}5$ s.</p><p class=\"text-base leading-relaxed my-2\">$x_1=10\\cdot7{,}5+7{,}5^2=131{,}25$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 15 s và 375 m ứng với $t=\\dfrac{300}{30-10}$, trừ hai tốc độ như thể hai xe chạy cùng chiều; 168,75 m là khoảng cách từ chỗ gặp đến B ($300-131{,}25$), không phải đến A; 225 m là $30\\cdot7{,}5$, quãng xe 2 đi được nếu bỏ qua gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Trừ hai tốc độ ban đầu như hai xe cùng chiều: $t=300/20=15$ s.",
+    "B": "Đây là khoảng cách từ chỗ gặp đến B, không phải đến A.",
+    "D": "$225=30\\cdot7{,}5$: bỏ qua gia tốc của xe 2."
+   }
+  }
+ },
+ {
+  "id": 2889,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp số 10 s, 300 m đúng (nghiệm kép t=10); nhiễu \"15 s, 260 m\", \"20 s, 300 m\" bịa, thay bằng lỗi lấy khoảng cách tới B, đảo dấu gia tốc, bỏ gia tốc.",
+  "moi": {
+   "options": [
+    "10 s, 200 m.",
+    "3,3 s, 77,8 m.",
+    "5 s, 100 m.",
+    "10 s, 300 m."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai ô tô cùng chiều dương (A đến B), gốc ở A: $x=x_0+v_0t+\\dfrac12at^2$. Xe 1: $x_1=20t+t^2$. Xe 2 từ B (100 m), không vận tốc đầu: $x_2=100+2t^2$.</p><p class=\"text-base leading-relaxed my-2\">Gặp nhau: $20t+t^2=100+2t^2$ nên $t^2-20t+100=0$, tức $(t-10)^2=0$, $t=10$ s.</p><p class=\"text-base leading-relaxed my-2\">$x_1=20\\cdot10+10^2=300$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: \"10 s, 200 m\" lấy khoảng cách từ chỗ gặp đến B ($300-100$) thay cho vị trí so với A; \"3,3 s, 77,8 m\" do coi gia tốc xe 2 ngược dấu ($x_2=100-2t^2$); \"5 s, 100 m\" do bỏ qua gia tốc ($20t=100$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "200 m là khoảng cách tới B, đề hỏi vị trí cách A.",
+    "B": "Coi gia tốc xe 2 ngược dấu: $x_2=100-2t^2$.",
+    "C": "Bỏ qua gia tốc hai xe: $20t=100$."
+   }
+  }
+ },
+ {
+  "id": 2890,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: t=400 s, vA=10 m/s, vB=8 m/s khớp B; nhiễu đảo thứ tự là lỗi kinh điển, cặp 6-4 kiểm được ứng hai thời gian khác nhau."
+ },
+ {
+  "id": 2891,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải 3τ²-25τ-50=0, τ=10 s, 300 m khớp B; nhiễu C là lỗi tính thời gian từ lúc ôtô qua, A-D loại bằng kiểm tra số."
+ },
+ {
+  "id": 674822,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số -1,5 đúng nhưng đề bỏ lửng \"Gia tốc trung bình của của ô tô khi hãm phanh\", thiếu đơn vị cần tính, lỗi \"hậm dần\", số và đơn vị bọc trong $…$ không chuẩn.",
+  "moi": {
+   "question": "Một ô tô đang chuyển động trên đoạn đường thẳng với vận tốc 54 km/h thì hãm phanh, chuyển động chậm dần và dừng lại sau 10 s. Chọn chiều dương là chiều chuyển động của ô tô. Gia tốc trung bình của ô tô khi hãm phanh bằng bao nhiêu $\\text{m/s}^2$?"
+  }
+ },
+ {
+  "id": 674827,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10",
+   "B12"
+  ],
+  "ly_do": "Đáp số 200 m đúng (a=1 m/s², v0=20 m/s); đề lẫn \"ô tô\"/\"chất điểm\", thiếu đơn vị yêu cầu, lời giải có câu vòng \"vì s1+s2=v0\" và dòng \"Theo đề: …= 20 m/s\" khó hiểu.",
+  "moi": {
+   "question": "Một ô tô chuyển động thẳng chậm dần đều. Xác định quãng đường ô tô đi được cho đến khi dừng lại (tính theo đơn vị mét). Biết quãng đường ô tô đi được trong giây đầu tiên gấp 39 lần quãng đường ô tô đi được trong giây cuối cùng và tổng quãng đường đi được trong hai khoảng thời gian đó là 20 m.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giây cuối coi như chuyển động nhanh dần đều từ nghỉ: $s_2=\\dfrac{1}{2}a\\cdot1^2=\\dfrac{a}{2}$; giây đầu: $s_1=v_0\\cdot1-\\dfrac{1}{2}a\\cdot1^2=v_0-\\dfrac{a}{2}$ ($a$ là độ lớn gia tốc).</p><p class=\"text-base leading-relaxed my-2\">Cộng hai quãng đường: $s_1+s_2=v_0$ (mỗi khoảng thời gian dài 1 s). Vì $s_1+s_2=20$ m nên $v_0=20$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Từ $s_1=39s_2$ có $v_0-\\dfrac{a}{2}=39\\cdot\\dfrac{a}{2}$ nên $v_0=20a$, suy ra $a=1\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Thời gian dừng $\\dfrac{v_0}{a}=20\\ \\text{s}\\gt2\\ \\text{s}$ nên hai khoảng thời gian không chồng nhau.</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{v_0^2}{2a}=\\dfrac{20^2}{2\\cdot1}=200$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 200 m.</p>"
+  }
+ },
+ {
+  "id": 674877,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước: s=(v0/2)t=360 m, có đổi km/h, hỏi rõ \"bao nhiêu mét\", lời giải có kiểm tra bằng gia tốc."
+ },
+ {
+  "id": 680042,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 400 m đúng (a=-0,5); đề mở đầu thừa dấu \". \", có tên riêng \"ga Huế\", câu hỏi \"…dừng lại bao nhiêu mét?\" sai ngữ pháp; lời giải có thêm ghi chú sau dòng chốt.",
+  "moi": {
+   "question": "Một đoàn tàu đang chuyển động với vận tốc 72 km/h thì hãm phanh, chuyển động thẳng chậm dần đều, sau 10 s vận tốc còn lại 54 km/h. Tính quãng đường đoàn tàu đi được từ lúc hãm phanh cho đến lúc dừng lại, theo đơn vị mét.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển động thẳng chậm dần đều: $v = v_0 + at$ và $v^2 - v_0^2 = 2as$. Chọn chiều dương là chiều chuyển động.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $v_0 = 72\\ \\text{km/h} = 20\\ \\text{m/s}$; $v_1 = 54\\ \\text{km/h} = 15\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = \\dfrac{v_1 - v_0}{t} = \\dfrac{15 - 20}{10} = -0{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Quãng đường đến khi dừng ($v = 0$): $s = \\dfrac{0 - v_0^2}{2a} = \\dfrac{-20^2}{2\\cdot(-0{,}5)} = 400\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 400 m.</p>"
+  }
+ },
+ {
+  "id": 680044,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Tự giải t=2v/a=48/2,1=22,857 s, làm tròn 1 chữ số thập phân là 22,9; đáp án lưu \"22,8\" (cắt cụt) lệch với yêu cầu làm tròn, lời giải đã ghi 22,9."
+ },
+ {
+  "id": 680064,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Cả 4 ý đúng (a=-0,4; t=37,5 s; giây cuối 0,2 m); chỉ ý a dùng dấu trừ Unicode và dấu phẩy thập phân trong $…$ nên hiển thị \"−0, 4\".",
+  "moi": {
+   "statements": [
+    {
+     "text": "Gia tốc của xe có giá trị là $-0{,}4\\ \\text{m/s}^2$.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để xe dừng lại tính từ lúc hãm phanh là 20 s.",
+     "answer": false
+    },
+    {
+     "text": "Khi xe tắt máy, hãm phanh gia tốc của xe cùng hướng với vận tốc.",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường xe đi được trong giây cuối cùng là 6 m.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 680217,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước: AB=36·2=72 km, v2=72/1=72 km/h khớp; đề rõ, lời giải gọn."
+ },
+ {
+  "id": 680247,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "t=2s/v0=4 s khớp C; nhiễu 5, 10, 20 s kiểm được cho quãng 25, 50, 100 m."
+ },
+ {
+  "id": 680468,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B2"
+  ],
+  "ly_do": "Đề hỏi \"độ lớn\" gia tốc nhưng hai phương án là số âm (-1,25; -2,5) không thể là độ lớn; thay bằng nhiễu theo lỗi bỏ hệ số 1/2, chia thêm 2, nhân thêm 2. Đáp số 2,5 m/s² đúng.",
+  "moi": {
+   "question": "Một xe đang chuyển động với tốc độ $v_0$ thì hãm phanh, chuyển động thẳng chậm dần đều. Quãng đường đi được trong giây cuối cùng trước khi dừng lại là 1,25 m. Độ lớn gia tốc của xe bằng",
+   "options": [
+    "0,625 $m/s^2$.",
+    "1,25 $m/s^2$.",
+    "2,5 $m/s^2$.",
+    "5 $m/s^2$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe chậm dần đều đến khi dừng. Đảo chiều thời gian: giây cuối coi là chuyển động nhanh dần đều từ nghỉ với độ lớn gia tốc $|a|$ và $t=1$ s.</p><p class=\"text-base leading-relaxed my-2\">Quãng đường giây cuối: $s=\\dfrac{1}{2}|a|t^2$ nên $|a|=\\dfrac{2s}{t^2}$.</p><p class=\"text-base leading-relaxed my-2\">$|a|=\\dfrac{2\\cdot1{,}25}{1^2}=2{,}5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,25 m/s² là $\\dfrac{s}{t^2}$, bỏ mất hệ số $\\dfrac12$; 0,625 m/s² là $\\dfrac{s}{2t^2}$, chia thêm 2; 5 m/s² là $\\dfrac{4s}{t^2}$, nhân hệ số 2 hai lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chia thêm 2: $a=s/(2t^2)$.",
+    "B": "Bỏ hệ số $\\frac12$ của $s=\\frac12at^2$: $a=s/t^2$.",
+    "D": "Nhân hệ số 2 hai lần: $a=4s/t^2$."
+   }
+  }
+ },
+ {
+  "id": 680476,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đúng-Sai đều khớp (a=2, v0=10 m/s, t=5 s, s3s=21 m); chỉ ý d viết \"3s\" thiếu khoảng cách giữa số và đơn vị.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Độ lớn gia tốc của xe bằng 2 $m/s^2$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ ban đầu của xe là 10 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng thời gian từ lúc hãm tới khi xe dừng lại là 12,5 s.",
+     "answer": false
+    },
+    {
+     "text": "Trong 3 s đầu kể từ lúc hãm xe đi được quãng đường bằng 18 m.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 680481,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với 680682 và 681119 (cùng tình huống xe máy gặp chó, phanh theo vết phanh, chỉ đổi số); giữ 680682 và 681119."
+ },
+ {
+  "id": 680585,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đồ thị đọc đúng (v=20 m/s đến 0,5 s rồi giảm về 0 tại 4 s): a=-5,71, s=45 m, các ý khớp; ý c viết số và đơn vị trong $…$ với dấu trừ Unicode, và câu \"làm tròn đến số phần trăm\" nói chưa chuẩn.",
+  "moi": {
+   "question": "Một người lái xe ô tô đang đi trên đường thẳng nằm ngang thì nhìn thấy phía trước có chướng ngại vật và hãm phanh cho đến khi ô tô dừng lại. Vận tốc ban đầu của ô tô là 20 m/s. Thời gian phản ứng của người lái xe là 0,50 s. Hình vẽ dưới biểu diễn đồ thị vận tốc của ô tô theo thời gian. (Các kết quả được làm tròn đến hàng phần trăm)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791095797973-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Trong thời gian phản ứng (từ 0 đến 0,50 s), xe ô tô chuyển động thẳng đều.",
+     "answer": true
+    },
+    {
+     "text": "Sau 0,50 s, xe chuyển động theo chiều âm.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của ô tô trong thời gian hãm phanh là $-5{,}0\\ \\text{m/s}^2$.",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường ô tô đi được từ lúc người lái xe nhìn thấy chướng ngại vật đến khi xe dừng lại là 45 m.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 680606,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "a=-v0²/(2s)=-0,5 m/s² khớp B; nhiễu sai dấu và -0,2 đều kiểm được."
+ },
+ {
+  "id": 680614,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bối cảnh, 4 ý khớp: v1=60 m/s, a=3 m/s², vtb=1500/50=30 m/s (ý d sai vì 40)."
+ },
+ {
+  "id": 680673,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp số -2 m/s² đúng; nhiễu \"1\" và \"5\" không ứng với lỗi tính nào, thay bằng sai dấu (2), quên hệ số 2 (-4), chia thêm 2 (-1).",
+  "moi": {
+   "options": [
+    "2 $m/s^2$.",
+    "-1 $m/s^2$.",
+    "-2 $m/s^2$.",
+    "-4 $m/s^2$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết vận tốc đầu, vận tốc cuối và quãng đường, không biết thời gian nên dùng $v^2-v_0^2=2as$. Chọn chiều dương là chiều chuyển động; xe dừng nên $v=0$.</p><p class=\"text-base leading-relaxed my-2\">$0-20^2=2\\cdot a\\cdot100$ nên $a=-\\dfrac{400}{200}=-2\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\ \\text{m/s}^2$ sai dấu, xe chậm dần theo chiều dương thì $a\\lt0$; $-4\\ \\text{m/s}^2$ là $-\\dfrac{v_0^2}{s}$, quên hệ số 2 ở mẫu; $-1\\ \\text{m/s}^2$ là $-\\dfrac{v_0^2}{4s}$, chia thêm 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Sai dấu: chậm dần theo chiều dương thì $a\\lt0$.",
+    "B": "Chia thêm 2: $-v_0^2/(4s)$.",
+    "D": "Quên hệ số 2: $-v_0^2/s$."
+   }
+  }
+ },
+ {
+  "id": 680682,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B2",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số -4 m/s² đúng nhưng \"để không va vào con chó\" mơ hồ (mọi |a|≥4 đều được), thiếu chốt \"dừng đúng tại chó\"; lời giải dùng \"12,5\" trong $…$ và có dòng \"Kết luận\" lặp.",
+  "moi": {
+   "question": "Một người đi xe máy đang chuyển động với vận tốc 10 m/s thì thấy một con chó ở phía trước. Để không va vào con chó, người ấy phanh xe và dừng lại đúng tại vị trí con chó. Biết khoảng cách từ người đó lúc bắt đầu phanh đến con chó là 12,5 m. Giá trị của gia tốc của xe bằng bao nhiêu $m/s^2$?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương là chiều chuyển động của xe. Xe chuyển động thẳng biến đổi đều với gia tốc $a$ (âm vì xe phanh).</p><p class=\"text-base leading-relaxed my-2\">Công thức liên hệ vận tốc, gia tốc và quãng đường: $v^2-v_0^2=2as$.</p><p class=\"text-base leading-relaxed my-2\">Xe dừng đúng tại vị trí con chó nên $v=0$, với $v_0=10\\ \\text{m/s}$ và $s=12{,}5\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$0-10^2=2a\\cdot12{,}5$ nên $a=-\\dfrac{100}{25}=-4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-4\\ \\text{m/s}^2$.</p>"
+  }
+ },
+ {
+  "id": 680702,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Tự giải khớp (a=-2, s=25 m, s4=24 m); chỉ thiếu khoảng cách giữa số và đơn vị ở \"5s\", \"25m\".",
+  "moi": {
+   "question": "Một ô tô đang chạy với vận tốc 10 m/s thì tài xế phát hiện phía trước có chướng ngại vật. Tài xế hãm phanh, xe chuyển động thẳng chậm dần đều rồi dừng lại sau 5 s. Chọn chiều dương cùng với chiều chuyển động của ô tô.",
+   "statements": [
+    {
+     "text": "Quãng đường xe chạy đến lúc dừng hẳn là 25 m.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của ô tô là - 2 $m/s^2$.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của ô tô cùng chiều với chuyển động của ô tô.",
+     "answer": false
+    },
+    {
+     "text": "Quãng đường xe chạy trong 4 giây đầu tính từ lúc hãm phanh là 24 m.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 680707,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước: t=100/(20+30)=2 h, đề ghi rõ đơn vị giờ."
+ },
+ {
+  "id": 680753,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Hình ghi AB = 150 km (kèm 3 watermark trang web khác) trong khi đề viết hai địa điểm cách nhau 60 km; đáp số 70 km/h khớp 60 km, hình lệch số liệu và có thể vướng bản quyền."
+ },
+ {
+  "id": 680894,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số khớp (a=2, s=56,25 m, t=7,5 s); đề thiếu khoảng cách số-đơn vị (\"54km/h\", \"3000N\") và ý c, d viết \"5,625m\", \"7,5s\".",
+  "moi": {
+   "question": "Một ôtô có khối lượng 1,5 tấn đang chuyển động với v = 54 km/h thì hãm phanh, chuyển động chậm dần đều. Biết lực hãm có độ lớn 3000 N",
+   "statements": [
+    {
+     "text": "Theo định luật II Newton $\\vec{F}_{h}=m\\vec{a}$.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của ô tô có độ lớn là 2 $m/s^2$.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường xe đi được cho đến khi dừng lại là 5,625 m.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian xe đi được cho đến khi dừng lại là 7,5 s.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 680919,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B8"
+  ],
+  "ly_do": "Trùng ý với 680894 (cùng ôtô 1,5 tấn, 54 km/h, lực hãm 3000 N, cùng hỏi gia tốc/quãng đường/F=ma); ý c \"gia tốc có giá trị 2 m/s²\" sai chỉ vì hiểu giá trị đại số hay độ lớn. Giữ 680894."
+ },
+ {
+  "id": 680988,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: v0=9 m/s, a=3 m/s², F=3000 N khớp C; nhiễu ứng a=1, 2, 4 m/s² và kiểm được quãng đường khác 13,5 m."
+ },
+ {
+  "id": 681018,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Bốn ý đều khớp (v0=12 m/s, a=-0,4 m/s²); ý a dùng dấu trừ Unicode, ý c thiếu khoảng cách và dấu phẩy trong $…$; lời giải dồn nhiều ý vào một đoạn, ý c tách ba đoạn.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Gia tốc của tàu được xác định theo công thức $a=\\dfrac{v-v_0}{t}$.",
+     "answer": true
+    },
+    {
+     "text": "Chuyển động của tàu hỏa là chuyển động thẳng nhanh dần đều.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của tàu hỏa có giá trị $-0{,}4\\ \\text{m/s}^2$.",
+     "answer": true
+    },
+    {
+     "text": "Có thể áp dụng biểu thức  $F=ma$  để tính hợp lực tác dụng lên tàu hoả.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $m=40$ tấn $=4\\cdot10^4$ kg. Tàu dừng hẳn nên $v=0$; chọn chiều dương là chiều chuyển động. Từ $s=\\dfrac{v_0+v}{2}t$ có $v_0=\\dfrac{2s}{t}=\\dfrac{2\\cdot180}{30}=12\\ \\text{m/s}$ và $a=\\dfrac{v-v_0}{t}=\\dfrac{0-12}{30}=-0{,}4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Gia tốc của chuyển động thẳng biến đổi đều xác định bởi $a=\\dfrac{v-v_0}{t}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Vận tốc giảm từ $12$ m/s về $0$, $a$ ngược dấu với $v$ nên tàu chuyển động thẳng chậm dần đều, không phải nhanh dần đều.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $a=-0{,}4\\ \\text{m/s}^2$ như tính ở trên.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Định luật II Newton $F=ma$ áp dụng được cho tàu trong hệ quy chiếu gắn với đất; hợp lực có độ lớn $F=4\\cdot10^4\\cdot0{,}4=1{,}6\\cdot10^4$ N, ngược chiều chuyển động.</p>"
+  }
+ },
+ {
+  "id": 681046,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với 2881 (cùng hai xe A-B cách 300 m, 10 m/s và 20 m/s, gia tốc 2 m/s², khoảng cách sau 5 s = 150 m); giữ 2881."
+ },
+ {
+  "id": 681062,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "|a|=2s/t²=0,5 m/s², F=100·0,5=50 N khớp; lời giải có kiểm tra dữ kiện nhất quán."
+ },
+ {
+  "id": 681117,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Bốn ý khớp (a=2 m/s², s=100 m, t=10 s); đề viết \"$1,5$ tấn\" trong $…$ nên dấu phẩy hiển thị lệch, thiếu khoảng cách \"3000N\", \"100m\".",
+  "moi": {
+   "question": "Một ôtô có khối lượng  1,5  tấn đang chuyển động thẳng đều trên đường nằm ngang với vận tốc 72 km/h thì hãm phanh, biết lực hãm phanh có độ lớn là 3000 N.",
+   "statements": [
+    {
+     "text": "Chuyển động của xe sau đó là chuyển động chậm dần đều.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của xe có độ lớn  $2 m/s^2$ .",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường xe đi được cho đến khi dừng lại là 100 m.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian kể từ lúc hãm phanh đến lúc dừng lại là 20 s.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 681119,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "a=-v0²/(2s)=-100/12,5=-8 m/s² đúng, đề có yêu cầu làm tròn và đơn vị; giữ lại cùng 680682."
+ }
+]
