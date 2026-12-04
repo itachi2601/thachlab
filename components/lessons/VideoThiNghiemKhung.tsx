@@ -322,10 +322,25 @@ export default function VideoThiNghiemKhung({
   const gon = chieu && !!asking; // lúc dừng hỏi ở chế độ chiếu: chỉ còn video + câu hỏi (ẩn tiêu đề, danh sách bước)
   const [nhapDD, setNhapDD] = useState<number | null>(null); // chế độ chiếu: lớp chọn nháp, chốt khi bấm Xem tiếp
   const [nhapCC, setNhapCC] = useState<number | null>(null);
+  const rongTruoc = useRef(0); // bề rộng video (px) ngay trước khi đổi dừng ↔ phát, để chuyển cỡ mượt (lỗi 7)
   const setAsking = useCallback((b: Hoi) => {
+    rongTruoc.current = wrapRef.current?.getBoundingClientRect().width ?? 0;
     askingRef.current = b;
     setAskingState(b);
   }, []);
+  // Chế độ chiếu, bản ngang: đổi giữa đang phát (video rộng) và dừng hỏi (video thu về cột trái) — bề rộng đích phụ thuộc
+  // cột lưới nên transition CSS không nội suy được (nhảy 1136 → 1790 px, đo 4/12/2026). Chạy 200 ms từ bề rộng cũ sang mới
+  // bằng Web Animations (px → px); prefers-reduced-motion thì đổi ngay (M-quy tắc chuyển động, QUY-TAC-THIET-KE).
+  useLayoutEffect(() => {
+    const w = wrapRef.current;
+    const tu = rongTruoc.current;
+    rongTruoc.current = 0;
+    if (!chieu || !ngang || !w || !tu || typeof w.animate !== "function") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const toi = w.getBoundingClientRect().width;
+    if (Math.abs(toi - tu) < 4) return;
+    w.animate([{ width: `${tu}px` }, { width: `${toi}px` }], { duration: 200, easing: "ease" });
+  }, [dangPhat, chieu, ngang]);
   const [chose, setChose] = useState<number | null>(saved?.chose ?? null);
   const [boQua, setBoQua] = useState(saved?.boQua ?? false);
   const [chotChose, setChotChose] = useState<number | null>(saved?.chotChose ?? null);
@@ -438,7 +453,12 @@ export default function VideoThiNghiemKhung({
       return;
     }
     setAsking(null);
-    if (chieu) sectionRef.current?.scrollIntoView({ block: "start", behavior: "instant" }); // video dùng trọn vùng nhìn
+    // Video dùng trọn vùng nhìn. Cuộn lại sau khi React dựng xong: lúc phát lần đầu dòng chỉ dẫn biến mất và
+    // scroll anchoring kéo trang lùi ~55 px (đo 4/12/2026) — chặn thêm bằng overflowAnchor: none ở <section>.
+    if (chieu) {
+      sectionRef.current?.scrollIntoView({ block: "start", behavior: "instant" });
+      requestAnimationFrame(() => sectionRef.current?.scrollIntoView({ block: "start", behavior: "instant" }));
+    }
     moLuot();
     document.querySelectorAll("video").forEach((o) => o !== videoRef.current && o.pause()); // một video phát một lúc
     cancelAnimationFrame(raf.current);
@@ -697,7 +717,12 @@ export default function VideoThiNghiemKhung({
       ref={sectionRef}
       aria-label={`Video thí nghiệm: ${data.ten}`}
       className={chieu ? "rounded-[.6em] border border-line bg-panel p-[.5em]" : "rounded-2xl border border-line bg-panel p-4 sm:p-5"}
-      style={chieu ? ({ "--kd-vh": CAO_CHIEU, minHeight: "100svh" } as CSSProperties) : undefined}
+      style={
+        chieu
+          ? // overflowAnchor: không để trình duyệt neo cuộn vào phần tử trong khung (dòng chỉ dẫn biến mất lúc phát kéo trang lệch)
+            ({ "--kd-vh": CAO_CHIEU, minHeight: "100svh", overflowAnchor: "none" } as CSSProperties)
+          : undefined
+      }
     >
       {!chieu && (
         <h3 className="font-display font-bold leading-snug text-ink" style={{ margin: "0 0 16px", fontSize: 18 }}>
@@ -908,6 +933,9 @@ export default function VideoThiNghiemKhung({
                       ? "min(100%, calc(var(--kd-vh) * 16 / 9))"
                       : "calc(var(--kd-vh) * 9 / 16)",
                   margin: dangPhat ? "0 auto" : undefined,
+                  // sticky trong .presenter-stage tính từ mép trong phần đệm trên (clamp(64px, 9vh, 108px), globals.css):
+                  // top 0 đẩy video xuống ~97 px và cắt đáy → bù phần đệm để video dính đúng mép trên màn.
+                  top: "calc(-1 * clamp(64px, 9vh, 108px))",
                 }
               : undefined
           }

@@ -3322,8 +3322,6 @@ html:not([data-theme="light"]) .lesson-shell::before { display: none; }
 .presenter-prose .katex-display { margin: .85em 0; border: 0; border-radius: 0; background: none; padding: 0; text-align: center; }
 .presenter-prose .katex { display: inline; max-width: none; overflow: visible; vertical-align: baseline; } /* inline-block + overflow≠visible (luật chung .exam-content .katex) đặt đường cơ sở ở MÉP DƯỚI khối → công thức nội dòng nhô cao hơn chữ */
 .presenter-prose .exam-content-raw-tex { background: rgba(148,163,184,.18); color: inherit; }
-.lesson-presenter .kd-chieu-wrap { transition: width .2s ease; }
-@media (prefers-reduced-motion: reduce) { .lesson-presenter .kd-chieu-wrap { transition: none; } }
 /* Hình/bảng to theo chữ: ảnh và SVG nội tuyến co về bề ngang cột, bảng cuộn ngang thay vì tràn. */
 .presenter-prose :is(img, svg) { height: auto; }
 .presenter-prose table { max-width: 100%; }
