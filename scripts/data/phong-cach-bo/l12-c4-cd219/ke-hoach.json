@@ -1,0 +1,2050 @@
+{
+ "chac": [
+  {
+   "id": 2083,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp các phương án sai bằng <br> trong một đoạn và có hai ⇒ rời rạc; tách mỗi bước một đoạn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "14,1 A",
+     "2,00 A",
+     "2,82 A",
+     "1,41 A"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">(Sở Hưng Yên) Giữa hai đầu một điện trở $R = 1{,}00.10^{2}\\,\\Omega$ có một điện áp xoay chiều $u = (2{,}00.10^{2}\\text{V})\\cos2\\pi f t$. Giá trị hiệu dụng của cường độ dòng điện xoay chiều chạy qua điện trở là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở thuần: $I=\\dfrac{U}{R}$ với $U=\\dfrac{U_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$U_0=2{,}00.10^2$ V; $R=1{,}00.10^2\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{200}{\\sqrt{2}}\\approx141$ V</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{141}{100}\\approx1{,}41$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A. $14{,}1$ A ứng với $U=1410$ V, lệch bậc 10 so với $141$ V.<br>B. $2{,}00$ A là $\\dfrac{U_0}{R}=\\dfrac{200}{100}$, cường độ cực đại.<br>C. $2{,}82$ A là $\\dfrac{U_0\\sqrt{2}}{R}$, nhân thêm $\\sqrt{2}$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm số mũ: lấy $U$ chia $R$ rồi sai một bậc 10, còn quên chia $\\sqrt{2}$.",
+     "B": "Dùng $U_0$ thay cho $U$: quên chia $\\sqrt{2}$ khi tính điện áp hiệu dụng.",
+     "C": "Nhân $U_0$ với $\\sqrt{2}$ thay vì chia, rồi mới chia cho $R$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "14,1 A",
+     "2,00 A",
+     "2,82 A",
+     "1,41 A"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">(Sở Hưng Yên) Giữa hai đầu một điện trở $R = 1{,}00.10^{2}\\,\\Omega$ có một điện áp xoay chiều $u = (2{,}00.10^{2}\\text{V})\\cos2\\pi f t$. Giá trị hiệu dụng của cường độ dòng điện xoay chiều chạy qua điện trở là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ có điện trở thuần: $I=\\dfrac{U}{R}$ với $U=\\dfrac{U_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{2{,}00.10^2}{\\sqrt{2}}\\approx141$ V; $I=\\dfrac{141}{1{,}00.10^2}\\approx1{,}41$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($2{,}00$ A) là $\\dfrac{U_0}{R}$, tức cường độ cực đại; C ($2{,}82$ A) là $\\dfrac{U_0\\sqrt{2}}{R}$, nhân $\\sqrt{2}$ thay vì chia; A ($14{,}1$ A) lệch kết quả đúng đúng 10 lần, sai bậc khi chia cho $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm số mũ: lấy $U$ chia $R$ rồi sai một bậc 10, còn quên chia $\\sqrt{2}$.",
+     "B": "Dùng $U_0$ thay cho $U$: quên chia $\\sqrt{2}$ khi tính điện áp hiệu dụng.",
+     "C": "Nhân $U_0$ với $\\sqrt{2}$ thay vì chia, rồi mới chia cho $R$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5143,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề lặp chữ \"tần số\" hai lần; lời giải viết $T = 0,02$ (dấu phẩy KaTeX tách số).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "50 Hz.",
+     "$100\\pi$ Hz.",
+     "100 Hz.",
+     "$50\\pi$ Hz."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Tần số dòng điện dân dụng của Việt Nam có tần số là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạng điện dân dụng ở Việt Nam là dòng xoay chiều có tần số $f = 50\\ \\text{Hz}$ (điện áp 220 V, chu kì $T = 0,02$ s).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($100\\pi$ Hz) là tần số góc $\\omega = 2\\pi f = 100\\pi$ rad/s, đơn vị rad/s chứ không phải Hz; C (100 Hz) là số lần dòng đổi chiều trong mỗi giây, không phải tần số; D ($50\\pi$ Hz) không có ý nghĩa vật lí ở đây.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Nhầm tần số góc $\\omega=100\\pi$ rad/s với tần số $f$: quên chia cho $2\\pi$.",
+     "C": "Lẫn $f$ với $2f$, tức số lần dòng đổi chiều trong 1 giây, rồi coi đó là tần số.",
+     "D": "Tự thêm thừa số $\\pi$ vào tần số, lẫn $f$ với $\\omega/2$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "50 Hz.",
+     "$100\\pi$ Hz.",
+     "100 Hz.",
+     "$50\\pi$ Hz."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều trong mạng điện dân dụng ở Việt Nam có tần số là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạng điện dân dụng ở Việt Nam là dòng xoay chiều có tần số $f = 50\\ \\text{Hz}$ (điện áp hiệu dụng 220 V, chu kì $T = 0{,}02$ s).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($100\\pi$ Hz) là tần số góc $\\omega = 2\\pi f = 100\\pi$ rad/s, đơn vị rad/s chứ không phải Hz; C (100 Hz) là số lần dòng điện đổi chiều trong mỗi giây, không phải tần số; D ($50\\pi$ Hz) gắn thêm $\\pi$ vào tần số, không có ý nghĩa vật lí.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Nhầm tần số góc $\\omega=100\\pi$ rad/s với tần số $f$: quên chia cho $2\\pi$.",
+     "C": "Lẫn $f$ với $2f$, tức số lần dòng đổi chiều trong 1 giây, rồi coi đó là tần số.",
+     "D": "Tự thêm thừa số $\\pi$ vào tần số, lẫn $f$ với $\\omega/2$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5151,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đại lượng i, I, R, t trong đề chưa đặt trong $…$ (chỉ I0 được đặt).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "$Q=Ri^{2}t.$",
+     "$Q=R\\dfrac{I_0^{2}}{4}t.$",
+     "$Q=R\\dfrac{I^{2}}{2}t.$",
+     "$Q=R\\dfrac{I_0^{2}}{2}t.$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Biết i, I, $I_0$ lần lượt là giá trị tức thời, giá trị hiệu dụng, giá trị cực đại của cường độ dòng điện xoay chiều đi qua một điện trở thuần R trong thời gian t ($t \\gg T$). Nhiệt lượng tỏa ra trên điện trở được xác định theo công thức</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $t \\gg T$, nhiệt lượng toả ra trên điện trở thuần tính theo giá trị hiệu dụng: $Q = I^2Rt$, trong đó $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I^2 = \\dfrac{I_0^2}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q = R\\dfrac{I_0^2}{2}t$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($Q = Ri^2t$) dùng giá trị tức thời $i$ biến thiên theo thời gian nên không dùng được cho khoảng thời gian dài; B ($R\\dfrac{I_0^2}{4}t$) chia $I_0^2$ cho $4$, tức coi $I = I_0/2$; C ($R\\dfrac{I^2}{2}t$) chia $2$ thêm lần nữa dù $I$ đã là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Dùng giá trị tức thời $i$ cho cả khoảng thời gian dài, trong khi $i$ biến đổi liên tục.",
+     "B": "Đổi $I$ thành $I_0$ sai: $I^2=\\dfrac{I_0^2}{2}$ chứ không phải $\\dfrac{I_0^2}{4}$.",
+     "C": "Đã dùng $I$ nhưng còn chia thêm 2, trong khi $Q=RI^2t$ đã là hiệu dụng."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "$Q=Ri^{2}t.$",
+     "$Q=R\\dfrac{I_0^{2}}{4}t.$",
+     "$Q=R\\dfrac{I^{2}}{2}t.$",
+     "$Q=R\\dfrac{I_0^{2}}{2}t.$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Biết $i$, $I$, $I_0$ lần lượt là giá trị tức thời, giá trị hiệu dụng, giá trị cực đại của cường độ dòng điện xoay chiều đi qua một điện trở thuần $R$ trong thời gian $t$ ($t \\gg T$). Nhiệt lượng toả ra trên điện trở được xác định theo công thức</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $t \\gg T$, nhiệt lượng toả ra trên điện trở thuần tính theo giá trị hiệu dụng: $Q = I^2Rt$, trong đó $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I^2 = \\dfrac{I_0^2}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q = R\\dfrac{I_0^2}{2}t$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($Q = Ri^2t$) dùng giá trị tức thời $i$ biến thiên theo thời gian nên không dùng được cho khoảng thời gian dài; B ($R\\dfrac{I_0^2}{4}t$) chia $I_0^2$ cho $4$, tức coi $I = I_0/2$; C ($R\\dfrac{I^2}{2}t$) chia $2$ thêm lần nữa dù $I$ đã là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Dùng giá trị tức thời $i$ cho cả khoảng thời gian dài, trong khi $i$ biến đổi liên tục.",
+     "B": "Đổi $I$ thành $I_0$ sai: $I^2=\\dfrac{I_0^2}{2}$ chứ không phải $\\dfrac{I_0^2}{4}$.",
+     "C": "Đã dùng $I$ nhưng còn chia thêm 2, trong khi $Q=RI^2t$ đã là hiệu dụng."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5159,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Phương án C viết $0,02$ s (dấu phẩy trong KaTeX tách số), cần $0{,}02$.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "tần số là $50$ Hz.",
+     "số lần đổi chiều trung bình trong 1 s là 100 lần.",
+     "chu kỳ dòng điện là $0,02$ s.",
+     "cường độ hiệu dụng của dòng điện là $2\\sqrt{2}$ A."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ $i=4\\cos\\left(50\\pi t+\\dfrac{\\pi}{6}\\right)\\ (\\mathrm{A})$. Dòng điện này có</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=I_0\\cos(\\omega t+\\varphi)$ đọc $I_0=4$ A và $\\omega=50\\pi$ rad/s, rồi tính $f$, $T$ và $I$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac\\omega{2\\pi}=25$ Hz; $T=\\dfrac1f=0{,}04$ s; $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac4{\\sqrt2}=2\\sqrt2$ A. Dòng điện đổi chiều $2f=50$ lần trong 1 s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nêu $f=50$ Hz, đã lấy hệ số $50$ của $\\pi t$ làm tần số, thực tế $f=25$ Hz. B nêu 100 lần đổi chiều, tính theo $f=50$ Hz, thực tế $2\\cdot25=50$ lần. C nêu $T=0{,}02$ s, cũng suy từ $f=50$ Hz, thực tế $T=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm hệ số của $t$ là $50\\pi$ với tần số $f$: quên chia cho $2\\pi$.",
+     "B": "Số lần đổi chiều mỗi giây là $2f$; tính từ $f=50$ Hz sai nên ra 100 lần.",
+     "C": "Tính $T$ từ $f=50$ Hz sai; thực tế $T=\\dfrac{2\\pi}{\\omega}$ với $\\omega=50\\pi$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "tần số là $50$ Hz.",
+     "số lần đổi chiều trung bình trong 1 s là 100 lần.",
+     "chu kỳ dòng điện là $0{,}02$ s.",
+     "cường độ hiệu dụng của dòng điện là $2\\sqrt{2}$ A."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ $i=4\\cos\\left(50\\pi t+\\dfrac{\\pi}{6}\\right)\\ (\\mathrm{A})$. Dòng điện này có</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=I_0\\cos(\\omega t+\\varphi)$ đọc $I_0=4$ A và $\\omega=50\\pi$ rad/s, rồi tính $f$, $T$ và $I$.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac\\omega{2\\pi}=25$ Hz; $T=\\dfrac1f=0{,}04$ s; $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac4{\\sqrt2}=2\\sqrt2$ A. Dòng điện đổi chiều $2f=50$ lần trong 1 s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nêu $f=50$ Hz, đã lấy hệ số $50$ của $\\pi t$ làm tần số, thực tế $f=25$ Hz. B nêu 100 lần đổi chiều, tính theo $f=50$ Hz, thực tế $2\\cdot25=50$ lần. C nêu $T=0{,}02$ s, cũng suy từ $f=50$ Hz, thực tế $T=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm hệ số của $t$ là $50\\pi$ với tần số $f$: quên chia cho $2\\pi$.",
+     "B": "Số lần đổi chiều mỗi giây là $2f$; tính từ $f=50$ Hz sai nên ra 100 lần.",
+     "C": "Tính $T$ từ $f=50$ Hz sai; thực tế $T=\\dfrac{2\\pi}{\\omega}$ với $\\omega=50\\pi$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5165,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề \"Chọn phát biểu sai? … thì có\" ghép hai câu lủng củng; phương án B viết $0,02$ không dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "cường độ cực đại là $2$ A.",
+     "chu kì là $0,02$ s.",
+     "tần số $50$ Hz.",
+     "cường độ hiệu dụng là $2\\sqrt{2}$ A."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Chọn phát biểu <strong class=\"font-bold\">sai</strong>? Dòng điện xoay chiều có biểu thức $i=2\\cos(100\\pi t)\\ (\\mathrm{A})$ thì có</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc các đại lượng từ $i=I_0\\cos(\\omega t)$: $I_0=2\\ \\mathrm{A}$, $\\omega=100\\pi\\ \\mathrm{rad/s}$; đề hỏi phát biểu sai.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{\\omega}=0{,}02\\ \\mathrm{s}$ và $f=\\dfrac1T=50\\ \\mathrm{Hz}$ nên B và C đúng; $I_0=2\\ \\mathrm{A}$ nên A đúng.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt{2}}=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}\\ \\mathrm{A}$.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu D ($2\\sqrt{2}$ A) sai vì đã nhân $\\sqrt{2}$ thay vì chia $\\sqrt{2}$ khi đổi từ cực đại sang hiệu dụng; $2\\sqrt2\\neq\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Phát biểu này đúng: $I_0$ là hệ số đứng trước cosin, bằng 2 A.",
+     "B": "Phát biểu này đúng: $T=\\dfrac{2\\pi}{100\\pi}=0,02$ s.",
+     "C": "Phát biểu này đúng: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "cường độ cực đại là $2$ A.",
+     "chu kì là $0{,}02$ s.",
+     "tần số $50$ Hz.",
+     "cường độ hiệu dụng là $2\\sqrt{2}$ A."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ $i=2\\cos(100\\pi t)\\ (\\mathrm{A})$. Dòng điện này <strong class=\"font-bold\">không</strong> có</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc các đại lượng từ $i=I_0\\cos(\\omega t)$: $I_0=2\\ \\mathrm{A}$, $\\omega=100\\pi\\ \\mathrm{rad/s}$; cần tìm đặc điểm dòng điện này không có.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{\\omega}=0{,}02\\ \\mathrm{s}$ và $f=\\dfrac1T=50\\ \\mathrm{Hz}$ nên B và C đúng; $I_0=2\\ \\mathrm{A}$ nên A đúng.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt{2}}=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}\\ \\mathrm{A}$, không phải $2\\sqrt{2}$ A (giá trị này có được khi nhân $\\sqrt{2}$ thay vì chia).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Dòng điện có đặc điểm này: $I_0$ là hệ số đứng trước cosin, bằng 2 A.",
+     "B": "Dòng điện có đặc điểm này: $T=\\dfrac{2\\pi}{100\\pi}=0{,}02$ s.",
+     "C": "Dòng điện có đặc điểm này: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5184,
+   "tieu_chi": [
+    "B8",
+    "B11"
+   ],
+   "ly_do": "Đề chỉ là biểu thức, chưa thành câu dẫn cho bốn ý; ý b viết $t=0,02$ không dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều qua mạch $i=6\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)\\ (\\mathrm{A})$</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "đổi chiều $100$ lần trong $1$ giây.",
+      "answer": true
+     },
+     {
+      "text": "tại $t=0,02$ s thì $i=0$ và đang tăng.",
+      "answer": true
+     },
+     {
+      "text": "được tạo ra từ điện áp có tần số $50$ Hz.",
+      "answer": true
+     },
+     {
+      "text": "có giá trị trung bình trong một chu kì bằng $\\dfrac{I_0}{\\sqrt{2}}=3\\sqrt{2}$ A.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=6\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)=6\\sin(100\\pi t)$: $\\omega=100\\pi$ rad/s, $f=50$ Hz, $T=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi chu kì đổi chiều 2 lần nên đổi chiều $2f=100$ lần trong 1 giây.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $t=0{,}02\\ \\text{s}=T$ nên trạng thái lặp lại như $t=0$: $i=0$ và $i=6\\sin(100\\pi t)$ đang tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Dòng điện có cùng tần số $50$ Hz với điện áp tạo ra nó.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giá trị trung bình của $i$ trong một chu kì bằng $0$, còn $\\dfrac{I_0}{\\sqrt2}=3\\sqrt2$ A là giá trị hiệu dụng.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều chạy qua một đoạn mạch có cường độ $i=6\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)\\ (\\mathrm{A})$. Dòng điện này</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "đổi chiều $100$ lần trong $1$ giây.",
+      "answer": true
+     },
+     {
+      "text": "tại $t=0{,}02$ s thì $i=0$ và đang tăng.",
+      "answer": true
+     },
+     {
+      "text": "được tạo ra từ điện áp có tần số $50$ Hz.",
+      "answer": true
+     },
+     {
+      "text": "có giá trị trung bình trong một chu kì bằng $\\dfrac{I_0}{\\sqrt{2}}=3\\sqrt{2}$ A.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=6\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)=6\\sin(100\\pi t)$: $\\omega=100\\pi$ rad/s, $f=50$ Hz, $T=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi chu kì đổi chiều 2 lần nên đổi chiều $2f=100$ lần trong 1 giây.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $t=0{,}02\\ \\text{s}=T$ nên trạng thái lặp lại như $t=0$: $i=0$ và $i=6\\sin(100\\pi t)$ đang tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Dòng điện có cùng tần số $50$ Hz với điện áp tạo ra nó.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giá trị trung bình của $i$ trong một chu kì bằng $0$, còn $\\dfrac{I_0}{\\sqrt2}=3\\sqrt2$ A là giá trị hiệu dụng.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5189,
+   "tieu_chi": [
+    "B3",
+    "B10"
+   ],
+   "ly_do": "Đề viết \"ấm\" rồi \"bếp\", \"được hoạt động\" thừa chữ; chưa ghi yêu cầu làm tròn cho đáp số 1,21 kW.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "1,21",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một ấm đun nước điện được hoạt động từ nguồn điện xoay chiều có giá trị điện áp hiệu dụng $220$ V, cường độ dòng điện hiệu dụng là $5,5$ A. Coi ấm đun nước chỉ có điện trở thuần, công suất tỏa nhiệt của bếp là bao nhiêu kW?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấm chỉ có điện trở thuần nên $\\cos\\varphi=1$ và $P=UI$ với $U$, $I$ là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $P=220\\cdot5{,}5=1210\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $1210\\ \\text{W}=1{,}21\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}21$ kW.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "1,21",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một ấm đun nước điện hoạt động với điện áp xoay chiều có giá trị hiệu dụng $220$ V, cường độ dòng điện hiệu dụng qua ấm là $5{,}5$ A. Coi ấm chỉ có điện trở thuần. Công suất toả nhiệt của ấm là bao nhiêu kW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấm chỉ có điện trở thuần nên $\\cos\\varphi=1$ và $P=UI$ với $U$, $I$ là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $P=220\\cdot5{,}5=1210\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $1210\\ \\text{W}=1{,}21\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}21$ kW.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5191,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết $t=0,5$ phút không dùng {,}; lời giải thiếu câu mở nêu vì sao dùng giá trị hiệu dụng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "600",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng $Q$ do dòng điện có biểu thức $i=2\\cos(120\\pi t)\\ (\\mathrm{A})$ tỏa ra khi đi qua điện trở $R=10\\ \\Omega$ trong thời gian $t=0,5$ phút là bao nhiêu J?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{2}{\\sqrt2}=\\sqrt2\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Thời gian $t=0{,}5\\ \\text{phút}=30\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng: $Q=I^2Rt=2\\cdot10\\cdot30=600\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $600$ J.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "600",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng $Q$ do dòng điện có biểu thức $i=2\\cos(120\\pi t)\\ (\\mathrm{A})$ toả ra khi đi qua điện trở $R=10\\ \\Omega$ trong thời gian $t=0{,}5$ phút là bao nhiêu J?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở thuần trong thời gian dài so với chu kì tính theo cường độ hiệu dụng: $Q=I^2Rt$.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{2}{\\sqrt2}=\\sqrt2\\ \\text{A}$; thời gian $t=0{,}5\\ \\text{phút}=30\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng: $Q=I^2Rt=2\\cdot10\\cdot30=600\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $600$ J.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5192,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Yêu cầu làm tròn viết \"hai chữ số thập phân sau dấu phẩy\" và đặt sau dấu hỏi, chưa theo mẫu đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "1,41",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều đi qua điện trở $R=25\\ \\Omega$ trong thời gian 2 phút thì nhiệt lượng tỏa ra là $Q=6000$ J. Cường độ hiệu dụng của dòng điện xoay chiều là bao nhiêu A? (kết quả làm tròn đến hai chữ số thập phân sau dấu phẩy).</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng $Q=I^2Rt$ với $I$ là cường độ hiệu dụng, $t=2\\ \\text{phút}=120\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $I=\\sqrt{\\dfrac{Q}{Rt}}=\\sqrt{\\dfrac{6000}{25\\cdot120}}=\\sqrt2\\approx1{,}41\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}41$ A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "1,41",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều đi qua điện trở $R=25\\ \\Omega$ trong thời gian 2 phút thì nhiệt lượng toả ra là $Q=6000$ J. Cường độ hiệu dụng của dòng điện là bao nhiêu A (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng $Q=I^2Rt$ với $I$ là cường độ hiệu dụng, $t=2\\ \\text{phút}=120\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $I=\\sqrt{\\dfrac{Q}{Rt}}=\\sqrt{\\dfrac{6000}{25\\cdot120}}=\\sqrt2\\approx1{,}41\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}41$ A.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 325495,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề có thẻ <p> trần, \"cos\" không viết \\cos, đuôi \"(ghi số)\" thừa.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "<p>Một dòng điện xoay chiều có biểu thức $i=2\\sqrt{2}cos(100\\pi t)$ (A). Cường độ hiệu dụng của dòng điện là bao nhiêu A? (ghi số)</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện hiệu dụng liên hệ với giá trị cực đại: $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $i=2\\sqrt{2}\\cos(100\\pi t)$ có $I_0=2\\sqrt{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{2\\sqrt{2}}{\\sqrt{2}}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có biểu thức $i=2\\sqrt{2}\\cos(100\\pi t)$ (A). Cường độ hiệu dụng của dòng điện là bao nhiêu A?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện hiệu dụng liên hệ với giá trị cực đại: $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $i=2\\sqrt{2}\\cos(100\\pi t)$ có $I_0=2\\sqrt{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{2\\sqrt{2}}{\\sqrt{2}}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 403493,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Đề \"ta sử dụng vôn kế để ở chế độ ACV\" sai ngữ pháp; lời giải mở bằng \"Chọn đáp án D\" và viết \"220V\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "điện áp trung bình.",
+     "điện áp tức thời.",
+     "điện áp cực đại.",
+     "điện áp hiệu dụng."
+    ],
+    "question": "Khi đo điện áp xoay chiều, ta sử dụng vôn kế để ở chế độ ACV. Giá trị đo được trên vôn kế là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án D</p><p class=\"text-base leading-relaxed my-2\">Khi đo điện áp xoay chiều (AC) bằng vôn kế ở chế độ ACV, giá trị hiển thị không phải là điện áp tức thời hay cực đại, mà là giá trị hiệu dụng</p><p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng là giá trị tương đương với điện áp một chiều có cùng tác dụng nhiệt (cùng công suất tỏa nhiệt trên điện trở). Vì vậy nó được dùng phổ biến trong thực tế (ví dụ điện lưới 220V chính là giá trị hiệu dụng).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm giá trị hiệu dụng với giá trị trung bình; trung bình của điện áp xoay chiều trong một chu kì bằng không.",
+     "B": "Lẫn số chỉ ổn định của vôn kế với điện áp tức thời, vốn biến thiên liên tục theo thời gian.",
+     "C": "Nhầm giá trị hiệu dụng với cực đại $U_0=U\\sqrt2$; chế độ ACV hiển thị giá trị hiệu dụng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "điện áp trung bình.",
+     "điện áp tức thời.",
+     "điện áp cực đại.",
+     "điện áp hiệu dụng."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Khi đo điện áp xoay chiều bằng đồng hồ đa năng đặt ở chế độ ACV, giá trị hiển thị trên đồng hồ là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng hồ đo xoay chiều được chia độ theo giá trị hiệu dụng, tức giá trị điện áp một chiều có cùng tác dụng nhiệt trên điện trở.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: giá trị trung bình của điện áp xoay chiều trong một chu kì bằng 0; giá trị tức thời biến đổi liên tục nên không cho số chỉ ổn định; giá trị cực đại lớn hơn số chỉ $\\sqrt2$ lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Nhầm giá trị hiệu dụng với giá trị trung bình; trung bình của điện áp xoay chiều trong một chu kì bằng không.",
+     "B": "Lẫn số chỉ ổn định của vôn kế với điện áp tức thời, vốn biến thiên liên tục theo thời gian.",
+     "C": "Nhầm giá trị hiệu dụng với cực đại $U_0=U\\sqrt2$; chế độ ACV hiển thị giá trị hiệu dụng."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 419099,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Lời giải xen bước tính giữa các nhãn in đậm, chưa mỗi ý một đoạn mở bằng \"a) Đúng.\"; đề viết \"cos\" trơn, \"200 Ω\" dính khoảng trắng lạ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Một đoạn mạch điện xoay chiều chỉ có điện trở thuần với giá trị  $200 \\Omega$ . Đặt điện áp  $u=100\\sqrt2cos(100\\pi t) V$  vào hai đầu đoạn mạch trên.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điện áp đặt vào hai đầu đoạn mạch có giá trị hiệu dụng bằng 100 V.",
+      "answer": true
+     },
+     {
+      "text": "Dòng điện trong mạch có tần số 50 Hz.",
+      "answer": true
+     },
+     {
+      "text": "Công suất tỏa nhiệt trên điện trở bằng 100 W.",
+      "answer": false
+     },
+     {
+      "text": "Dòng điện chạy trong mạch có giá trị hiệu dụng bằng 2 A.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đoạn mạch chỉ có điện trở thuần, điện áp và dòng điện cùng pha. Định luật Ohm cho đoạn mạch: $I = \\dfrac{U}{R}$, với $U$ và $I$ là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Từ biểu thức $u=100\\sqrt{2}\\cos(100\\pi t)$ V, suy ra điện áp hiệu dụng: $U = \\dfrac{U_0}{\\sqrt{2}} = \\dfrac{100\\sqrt{2}}{\\sqrt{2}} = 100$ V.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Điện áp hiệu dụng là 100 V.</p><p class=\"text-base leading-relaxed my-2\">Tần số góc $\\omega = 100\\pi$ rad/s, nên tần số: $f = \\dfrac{\\omega}{2\\pi} = \\dfrac{100\\pi}{2\\pi} = 50$ Hz. Dòng điện biến thiên với cùng tần số của điện áp.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Tần số dòng điện là 50 Hz.</p><p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện hiệu dụng: $I = \\dfrac{U}{R} = \\dfrac{100}{200} = 0,5$ A.</p><p class=\"text-base leading-relaxed my-2\">Công suất tỏa nhiệt trên điện trở: $P = I^2R = (0,5)^2 \\cdot 200 = 50$ W.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Công suất tỏa nhiệt là 50 W, không phải 100 W.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Dòng điện hiệu dụng là 0,5 A, không phải 2 A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn mạch điện xoay chiều chỉ có điện trở thuần $R = 200\\ \\Omega$. Đặt điện áp $u=100\\sqrt{2}\\cos(100\\pi t)$ (V) vào hai đầu đoạn mạch.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điện áp đặt vào hai đầu đoạn mạch có giá trị hiệu dụng bằng 100 V.",
+      "answer": true
+     },
+     {
+      "text": "Dòng điện trong mạch có tần số 50 Hz.",
+      "answer": true
+     },
+     {
+      "text": "Công suất tỏa nhiệt trên điện trở bằng 100 W.",
+      "answer": false
+     },
+     {
+      "text": "Dòng điện chạy trong mạch có giá trị hiệu dụng bằng 2 A.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ có điện trở thuần tuân theo định luật Ôm với giá trị hiệu dụng: $I = \\dfrac{U}{R}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $U = \\dfrac{U_0}{\\sqrt{2}} = \\dfrac{100\\sqrt{2}}{\\sqrt{2}} = 100$ V.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $f = \\dfrac{\\omega}{2\\pi} = \\dfrac{100\\pi}{2\\pi} = 50$ Hz; dòng điện biến thiên cùng tần số với điện áp.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $P = I^2R = 0{,}5^2\\cdot200 = 50$ W, chứ không phải 100 W.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I = \\dfrac{U}{R} = \\dfrac{100}{200} = 0{,}5$ A, chứ không phải 2 A (giá trị 2 A có được khi lấy $R/U$).</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 421627,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết \"220V\" dính đơn vị; lời giải mở bằng \"Chọn đáp án A\" rồi lặp lại \"Chọn A\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "Giá trị hiệu dụng của điện áp.",
+     "Giá trị trung bình của điện áp.",
+     "Giá trị cực đại của điện áp.",
+     "Giá trị tức thời của điện áp."
+    ],
+    "question": "Tại các hộ gia đình Việt Nam, các thiết bị điện thường ghi “220V”. Con số này là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án A</p><p class=\"text-base leading-relaxed my-2\">Điện áp ghi trên thiết bị điện gia dụng như 220 V là giá trị hiệu dụng của điện áp xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Lẫn giá trị hiệu dụng với giá trị trung bình; trung bình của điện áp xoay chiều trong một chu kì bằng 0.",
+     "C": "Lẫn giá trị hiệu dụng với giá trị cực đại $U_0=U\\sqrt{2}$ của điện áp.",
+     "D": "Lẫn giá trị hiệu dụng với giá trị tức thời; giá trị tức thời thay đổi liên tục theo thời gian."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "Giá trị hiệu dụng của điện áp.",
+     "Giá trị trung bình của điện áp.",
+     "Giá trị cực đại của điện áp.",
+     "Giá trị tức thời của điện áp."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Tại các hộ gia đình ở Việt Nam, các thiết bị điện thường ghi \"220 V\". Con số này là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số vôn ghi trên thiết bị điện gia dụng là giá trị hiệu dụng của điện áp xoay chiều, ứng với giá trị cực đại $U_0 = 220\\sqrt2 \\approx 311$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: giá trị trung bình trong một chu kì bằng 0; giá trị tức thời biến đổi liên tục; giá trị cực đại là 311 V chứ không phải 220 V.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Lẫn giá trị hiệu dụng với giá trị trung bình; trung bình của điện áp xoay chiều trong một chu kì bằng 0.",
+     "C": "Lẫn giá trị hiệu dụng với giá trị cực đại $U_0=U\\sqrt{2}$ của điện áp.",
+     "D": "Lẫn giá trị hiệu dụng với giá trị tức thời; giá trị tức thời thay đổi liên tục theo thời gian."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 440089,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Dữ kiện chung \"cho Câu 3 và Câu 4\" đặt sau câu hỏi, câu đứng riêng trong ngân hàng nên phải đưa dữ kiện lên trước; lời giải kiểu \"Phương pháp/Cách giải\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "150",
+    "question": "Cường độ dòng điện cực đại trong dây dẫn trên là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng đơn vị)?<br>Sử dụng các thông tin sau cho Câu 3 và Câu 4: Một dây dẫn thẳng nằm ngang, được dùng để truyền tải dòng điện xoay chiều đi xa. Cường độ dòng điện hiệu dụng trong dây dẫn này là 106 A.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 150</p><p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Vận dụng lí thuyết:  $I=\\frac{I_0}{\\sqrt2}$</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $I=\\frac{I_0}{\\sqrt2}\\Rightarrow I_0=I\\sqrt2=106\\sqrt2=150\\left(A\\right)$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "150",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dây dẫn thẳng nằm ngang được dùng để truyền tải dòng điện xoay chiều đi xa. Cường độ dòng điện hiệu dụng trong dây dẫn này là 106 A. Cường độ dòng điện cực đại trong dây dẫn là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng đơn vị)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dòng điện xoay chiều hình sin, cường độ cực đại bằng cường độ hiệu dụng nhân $\\sqrt2$: $I_0=I\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$I_0=106\\sqrt2\\approx149{,}9$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 150 A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 454747,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đồ thị có đỉnh 220 V, đáp án đúng; ghi chú nhiễu C nói \"đọc nhầm U0 thành 110 rồi quên chia\" lệch với lời giải (chia 2 thay vì √2).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "220 V.",
+     "$110\\sqrt{2}$ V.",
+     "110 V.",
+     "$220\\sqrt{2}$ V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hình bên là đồ thị biểu diễn sự phụ thuộc của điện áp xoay chiều u ở hai đầu một đoạn mạch theo thời gian t.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1790138315702-do-thi-u-t-cau22.jpg\" alt=\"Đồ thị u theo t, đỉnh 220V\" class=\"my-2 mx-auto\" /><br>Điện áp hiệu dụng ở hai đầu đoạn mạch này bằng</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với điện áp xoay chiều hình sin, giá trị hiệu dụng bằng giá trị cực đại chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, đỉnh của đường hình sin ở 220 V nên $U_0=220$ V.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{U_0}{\\sqrt2}=\\dfrac{220}{\\sqrt2}=110\\sqrt2\\ V\\approx155{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 220 V là lấy luôn giá trị cực đại làm giá trị hiệu dụng, quên chia $\\sqrt2$. 110 V là $220/2$, chia 2 thay vì chia $\\sqrt2$ ($110\\ne155{,}6$). $220\\sqrt2$ V là nhân $\\sqrt2$ thay vì chia, ra $311$ V lớn hơn cả giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Lẫn điện áp cực đại đọc từ đồ thị với điện áp hiệu dụng: quên chia $U_0$ cho $\\sqrt{2}$.",
+     "C": "Đọc nhầm $U_0$ thành $110$ V rồi quên chia cho $\\sqrt{2}$, bỏ sót một bước.",
+     "D": "Nhân $U_0$ với $\\sqrt{2}$ thay vì chia: đảo quan hệ giữa $U$ và $U_0$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "220 V.",
+     "$110\\sqrt{2}$ V.",
+     "110 V.",
+     "$220\\sqrt{2}$ V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hình bên là đồ thị biểu diễn sự phụ thuộc của điện áp xoay chiều u ở hai đầu một đoạn mạch theo thời gian t.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1790138315702-do-thi-u-t-cau22.jpg\" alt=\"Đồ thị u theo t, đỉnh 220V\" class=\"my-2 mx-auto\" /><br>Điện áp hiệu dụng ở hai đầu đoạn mạch này bằng</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với điện áp xoay chiều hình sin, giá trị hiệu dụng bằng giá trị cực đại chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, đỉnh của đường hình sin ở 220 V nên $U_0=220$ V.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{U_0}{\\sqrt2}=\\dfrac{220}{\\sqrt2}=110\\sqrt2\\ V\\approx155{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 220 V là lấy luôn giá trị cực đại làm giá trị hiệu dụng, quên chia $\\sqrt2$. 110 V là $220/2$, chia 2 thay vì chia $\\sqrt2$ ($110\\ne155{,}6$). $220\\sqrt2$ V là nhân $\\sqrt2$ thay vì chia, ra $311$ V lớn hơn cả giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Lẫn điện áp cực đại đọc từ đồ thị với điện áp hiệu dụng: quên chia $U_0$ cho $\\sqrt{2}$.",
+     "C": "Chia $U_0$ cho 2 thay vì cho $\\sqrt{2}$, nhầm hệ số liên hệ hiệu dụng – cực đại.",
+     "D": "Nhân $U_0$ với $\\sqrt{2}$ thay vì chia: đảo quan hệ giữa $U$ và $U_0$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 464051,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải đặt lí do trước nhãn \"a) Đúng.\" in đậm, dùng tích phân; chưa mỗi ý một đoạn mở bằng nhãn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Về giá trị hiệu dụng của dòng điện xoay chiều, xét các phát biểu:",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Giá trị trung bình của dòng điện xoay chiều trong một chu kì bằng 0.",
+      "answer": true
+     },
+     {
+      "text": "Giá trị hiệu dụng được định nghĩa dựa trên tác dụng toả nhiệt.",
+      "answer": true
+     },
+     {
+      "text": "Ampe kế xoay chiều đo trực tiếp giá trị cực đại $I_0$.",
+      "answer": false
+     },
+     {
+      "text": "Giá trị cực đại $I_0$ của dòng điện luôn dương.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều hình sin có dạng $i = I_0\\cos(\\omega t + \\varphi)$. Giá trị trung bình trong một chu kì là $\\bar{I} = \\frac{1}{T}\\int_0^T i\\,dt$. Do hàm cosin lấy trung bình bằng 0 trong một chu kì nên $\\bar{I} = 0$.</p><p class=\"text-base leading-relaxed my-2\"><strong>a) Đúng.</strong></p><p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng được định nghĩa sao cho dòng điện không đổi có cường độ $I$ tỏa cùng một nhiệt lượng trên cùng một điện trở trong cùng thời gian như dòng điện xoay chiều. Đây là định nghĩa dựa trên tác dụng nhiệt (tác dụng Jun–Lenz), với $I = \\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>b) Đúng.</strong></p><p class=\"text-base leading-relaxed my-2\">Ampe kế xoay chiều được chế tạo để đo trực tiếp giá trị hiệu dụng $I$ của dòng điện, không đo giá trị cực đại $I_0$. Nếu muốn có $I_0$ thì phải tính $I_0 = I\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>c) Sai.</strong></p><p class=\"text-base leading-relaxed my-2\">Giá trị cực đại $I_0$ là biên độ của dòng điện, tức là độ lớn cực đại của $i$. Vì là một độ lớn nên $I_0 \\gt  0$ luôn luôn, dù dòng điện đang có chiều dương hay âm.</p><p class=\"text-base leading-relaxed my-2\"><strong>d) Đúng.</strong></p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Về giá trị hiệu dụng của dòng điện xoay chiều, xét các phát biểu:",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Giá trị trung bình của dòng điện xoay chiều trong một chu kì bằng 0.",
+      "answer": true
+     },
+     {
+      "text": "Giá trị hiệu dụng được định nghĩa dựa trên tác dụng toả nhiệt.",
+      "answer": true
+     },
+     {
+      "text": "Ampe kế xoay chiều đo trực tiếp giá trị cực đại $I_0$.",
+      "answer": false
+     },
+     {
+      "text": "Giá trị cực đại $I_0$ của dòng điện luôn dương.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Dòng điện hình sin $i = I_0\\cos(\\omega t + \\varphi)$ có nửa chu kì dương và nửa chu kì âm đối xứng nên giá trị trung bình trong một chu kì bằng 0.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Giá trị hiệu dụng là cường độ dòng điện không đổi toả cùng nhiệt lượng trên cùng điện trở trong cùng thời gian; $I = \\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ampe kế xoay chiều chỉ giá trị hiệu dụng $I$, chứ không phải $I_0$; muốn có $I_0$ phải tính $I_0 = I\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $I_0$ là biên độ của dòng điện nên luôn dương, dù $i$ đang có giá trị dương hay âm.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 464058,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Dòng chốt \"Đáp số: $2$\" thiếu đơn vị A; lời giải thiếu câu nêu điều kiện dòng hình sin.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "Dòng điện xoay chiều có cường độ cực đại $I_0=2\\sqrt{2}$ A. Cường độ hiệu dụng bằng bao nhiêu A?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I = \\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{2\\sqrt{2}}{\\sqrt{2}} = 2\\ \\text{A}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "Dòng điện xoay chiều có cường độ cực đại $I_0=2\\sqrt{2}$ A. Cường độ hiệu dụng bằng bao nhiêu A?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dòng điện xoay chiều hình sin, cường độ hiệu dụng bằng cường độ cực đại chia $\\sqrt{2}$: $I = \\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{2\\sqrt{2}}{\\sqrt{2}} = 2$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 A.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 465906,
+   "tieu_chi": [
+    "B3",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề gọi 1500 vòng/phút là \"tần số f\", số viết $0,005$, $0,5 T$; lời giải dính đoạn dữ kiện \"quả chuối… Câu 5 và Câu 6\" của câu khác.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "578",
+    "question": "Một khung dây dẫn phẳng có diện tích  $S=0,005 m^2,$  gồm  $N=250$  vòng dây, đang quay đều với tần số $f=1500$ vòng/phút quanh một trục đối xứng nằm trong mặt phẳng khung dây, trong một từ trường đều với độ lớn cảm ứng từ  $B=0,5 T.$  Biết trục quay vuông góc với các đường sức từ. Hai đầu khung dây quay được nối vào hai vành khuyên, sau đó được dẫn ra ngoài qua hai chổi than (1) và (2) như mô tả trên hình vẽ. Nối hai đầu khung dây với điện trở  $R=15 \\Omega$  tạo thành một mạch kín. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260235679-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt lượng tỏa ra trên điện trở trong thời gian 30 phút là bao nhiêu kJ? Làm tròn kết quả đến chữ số hàng đơn vị.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 578</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng tỏa ra trên điện trở được tính bằng giá trị hiệu dụng của dòng điện</p><p class=\"text-base leading-relaxed my-2\">$Q=Pt=RI^2t=R{\\left(\\frac{e_0}{\\sqrt2R}\\right)}^2t=\\frac{e_0^2}{2R}t=\\frac{{\\left(\\omega NBS\\right)}^2}{2R}t$</p><p class=\"text-base leading-relaxed my-2\">$=\\frac{{\\left(\\left(1500\\times 2\\times 3,14\\div 60\\right)\\times 250\\times 0,5\\times 0,005\\right)}^2}{2\\times 15}\\times 30\\times 60\\approx 578\\times 10^3 J=578 kJ$</p><p class=\"text-base leading-relaxed my-2\">Sử dụng thông tin sau cho Câu 5 và Câu 6: Một quả chuối chứa khoảng 420 mg Potassium (K), trong đó có một phần nhỏ là đồng vị phóng xạ  ${}_{19}^{40}K$  với chu kì bán rã là 1,265 tỉ năm. Biết rằng Potassium trong tự nhiên có tỉ lệ số nguyên tử của đồng vị này là 0,0117%. Cho khối lượng mol của Potassium trong tự nhiên là 39,0983 g/mol. Cho mỗi năm có trung bình 365,25 ngày.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "578",
+    "question": "Một khung dây dẫn phẳng có diện tích $S=0{,}005$ m², gồm $N=250$ vòng dây, quay đều với tốc độ 1500 vòng/phút quanh một trục đối xứng nằm trong mặt phẳng khung dây, trong một từ trường đều có cảm ứng từ $B=0{,}5$ T. Trục quay vuông góc với các đường sức từ. Hai đầu khung dây được nối vào hai vành khuyên, dẫn ra ngoài qua hai chổi than (1) và (2) như mô tả trên hình vẽ. Nối hai đầu khung dây với điện trở $R=15\\ \\Omega$ tạo thành một mạch kín, bỏ qua điện trở của khung dây. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260235679-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt lượng toả ra trên điện trở trong thời gian 30 phút là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng đơn vị)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở tính theo giá trị hiệu dụng: $Q = \\dfrac{E^2}{R}t$ với $E = \\dfrac{E_0}{\\sqrt2}$, $E_0 = \\omega NBS$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = 2\\pi\\cdot\\dfrac{1500}{60} = 50\\pi$ rad/s; $E_0 = 50\\pi\\cdot250\\cdot0{,}5\\cdot0{,}005 \\approx 98{,}2$ V.</p><p class=\"text-base leading-relaxed my-2\">$Q = \\dfrac{E_0^2}{2R}t = \\dfrac{98{,}2^2}{2\\cdot15}\\cdot1800 \\approx 5{,}78.10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 578 kJ.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 465920,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Hình máy phát khớp đề; lời giải mở bằng \"Chọn đáp án C\", kí hiệu e thường cho giá trị hiệu dụng, thiếu \"Sai vì\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "$\\omega BS.$",
+     "$\\frac{BS}{\\sqrt2}.$",
+     "$\\frac{\\omega BS}{\\sqrt2}.$",
+     "$BS.$"
+    ],
+    "question": "Cho sơ đồ của một máy phát điện đơn giản để thắp sáng một bóng đèn như hình vẽ. Vòng dây có diện tích  $S$  được quay bằng tay quay với tốc độ góc  $\\omega$ , xem cảm ứng từ trong vùng không gian chứa vòng dây là đều với độ lớn  $B.$ <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259705281-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Suất điện động cảm ứng hiệu dụng xuất hiện trong khung dây là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn đáp án C</p><p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng hiệu dụng là  $e=\\frac{\\omega \\Phi_0}{\\sqrt2}=\\frac{\\omega BS}{\\sqrt2}.$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "distractorNotes": {
+     "A": "Đây là suất điện động cực đại $E_0=\\omega BS$; quên chia cho $\\sqrt2$ để đổi sang giá trị hiệu dụng.",
+     "B": "Thiếu tốc độ góc: $E_0=\\omega\\Phi_0$ chứ không phải $\\Phi_0$, nên suất điện động hiệu dụng phải chứa $\\omega$.",
+     "D": "Lẫn từ thông cực đại $\\Phi_0=BS$ với suất điện động hiệu dụng, thiếu cả $\\omega$ lẫn $\\sqrt2$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "$\\omega BS.$",
+     "$\\frac{BS}{\\sqrt2}.$",
+     "$\\frac{\\omega BS}{\\sqrt2}.$",
+     "$BS.$"
+    ],
+    "question": "Cho sơ đồ của một máy phát điện đơn giản để thắp sáng một bóng đèn như hình vẽ. Vòng dây có diện tích  $S$  được quay bằng tay quay với tốc độ góc  $\\omega$ , xem cảm ứng từ trong vùng không gian chứa vòng dây là đều với độ lớn  $B.$ <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259705281-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Suất điện động cảm ứng hiệu dụng xuất hiện trong khung dây là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vòng dây quay đều trong từ trường đều nên từ thông biến thiên điều hoà với biên độ $\\Phi_0 = BS$, suất điện động cảm ứng cực đại $E_0 = \\omega BS$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng: $E = \\dfrac{E_0}{\\sqrt2} = \\dfrac{\\omega BS}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\omega BS$) là giá trị cực đại, chưa chia $\\sqrt2$; B và D thiếu $\\omega$, lẫn từ thông với suất điện động.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "distractorNotes": {
+     "A": "Đây là suất điện động cực đại $E_0=\\omega BS$; quên chia cho $\\sqrt2$ để đổi sang giá trị hiệu dụng.",
+     "B": "Thiếu tốc độ góc: $E_0=\\omega\\Phi_0$ chứ không phải $\\Phi_0$, nên suất điện động hiệu dụng phải chứa $\\omega$.",
+     "D": "Lẫn từ thông cực đại $\\Phi_0=BS$ với suất điện động hiệu dụng, thiếu cả $\\omega$ lẫn $\\sqrt2$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 523774,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đề ghi \"điện trở R ()\" mất đơn vị Ω trong ngoặc; \"cos\" chưa viết \\cos.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$Q=\\frac{{I_0}^2}{2}Rt\\left(J\\right).$",
+     "$Q=\\frac{{I_0}^2}{2}Rt\\left(\\mu J\\right).$",
+     "$Q={I_0}^2Rt\\left(\\mu J\\right).$",
+     "$Q={I_0}^2Rt\\left(J\\right).$"
+    ],
+    "question": "Cường độ dòng điện chạy qua một điện trở R () có biểu thức là  $i=I_0cos\\left(\\omega t+\\varphi_i\\right)\\left(mA\\right).$  Nhiệt lượng tỏa ra trên điện trở đó trong khoảng thời gian t (s) là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở khi có dòng xoay chiều tính theo giá trị hiệu dụng: $Q=I^2Rt$ với $I=\\dfrac{I_0}{\\sqrt2}$, nên $Q=\\dfrac{I_0^2}{2}Rt$.</p><p class=\"text-base leading-relaxed my-2\">$I_0$ cho bằng mA: $I_0^2$ đổi sang A² là nhân $10^{-6}$, nên kết quả ở đơn vị $10^{-6}$ J tức $\\mu$J.</p><p class=\"text-base leading-relaxed my-2\">Kiểm: $I_0=2$ mA, $R=1000\\ \\Omega$, $t=1$ s: $Q=\\dfrac{(2.10^{-3})^2}{2}\\cdot1000=2.10^{-3}$ J $=2000\\ \\mu$J; B cho $\\dfrac{2^2}{2}\\cdot1000=2000\\ \\mu$J, khớp.</p><p class=\"text-base leading-relaxed my-2\">A sai vì để đơn vị J trong khi $I_0$ đang tính bằng mA, sai $10^6$ lần.</p><p class=\"text-base leading-relaxed my-2\">C và D sai vì thiếu hệ số $\\tfrac12$ (dùng $I_0$ thay cho $I=I_0/\\sqrt2$); với số liệu trên cho $4000$ (gấp đôi).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$Q=\\frac{{I_0}^2}{2}Rt\\left(J\\right).$",
+     "$Q=\\frac{{I_0}^2}{2}Rt\\left(\\mu J\\right).$",
+     "$Q={I_0}^2Rt\\left(\\mu J\\right).$",
+     "$Q={I_0}^2Rt\\left(J\\right).$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện chạy qua một điện trở $R$ (Ω) có biểu thức $i=I_0\\cos(\\omega t+\\varphi_i)$ (mA). Nhiệt lượng toả ra trên điện trở đó trong khoảng thời gian $t$ (s) là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở khi có dòng xoay chiều tính theo giá trị hiệu dụng: $Q=I^2Rt$ với $I=\\dfrac{I_0}{\\sqrt2}$, nên $Q=\\dfrac{I_0^2}{2}Rt$.</p><p class=\"text-base leading-relaxed my-2\">$I_0$ cho bằng mA: $I_0^2$ đổi sang A² là nhân $10^{-6}$, nên kết quả ở đơn vị $10^{-6}$ J tức $\\mu$J.</p><p class=\"text-base leading-relaxed my-2\">Kiểm: $I_0=2$ mA, $R=1000\\ \\Omega$, $t=1$ s: $Q=\\dfrac{(2.10^{-3})^2}{2}\\cdot1000=2.10^{-3}$ J $=2000\\ \\mu$J; B cho $\\dfrac{2^2}{2}\\cdot1000=2000\\ \\mu$J, khớp.</p><p class=\"text-base leading-relaxed my-2\">A sai vì để đơn vị J trong khi $I_0$ đang tính bằng mA, sai $10^6$ lần.</p><p class=\"text-base leading-relaxed my-2\">C và D sai vì thiếu hệ số $\\tfrac12$ (dùng $I_0$ thay cho $I=I_0/\\sqrt2$); với số liệu trên cho $4000$ (gấp đôi).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 601183,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Biểu thức i viết \"4cos(…)A\" trong công thức, \"R = 100 Ω\" chữ trơn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "4,8 MJ.",
+     "2,4 MJ.",
+     "800 J.",
+     "40 kJ."
+    ],
+    "question": "Cường độ dòng điện  $i=4cos\\left(100\\pi t−\\frac{\\pi }{6}\\right)A$ chạy qua điện trở R = 100 Ω. Nhiệt lượng tỏa ra ở điện trở R trong thời gian 50 phút là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở do dòng xoay chiều tính theo giá trị hiệu dụng: $Q=I^2Rt$ với $I=\\dfrac{I_0}{\\sqrt2}$ (pha ban đầu không ảnh hưởng).</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4}{\\sqrt2}$ A, $t=50\\ \\text{phút}=3000$ s.</p><p class=\"text-base leading-relaxed my-2\">$Q=\\dfrac{I_0^2}{2}Rt=\\dfrac{4^2}{2}\\cdot100\\cdot3000=2{,}4\\cdot10^{6}\\ \\text{J}=2{,}4$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $4{,}8$ MJ gấp $2$ lần, do dùng $I_0$ thay vì $I_0/\\sqrt2$, tức $Q=I_0^2Rt=16\\cdot100\\cdot3000=4{,}8\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $800$ J $=\\dfrac{4^2}{2}\\cdot100$ J, đây là công suất $P=800$ W (tính cho 1 s), chưa nhân với thời gian $3000$ s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D: $40$ kJ $=800\\cdot50$ J, tức nhân công suất $800$ W với $50$ (số phút) thay vì $3000$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "4,8 MJ.",
+     "2,4 MJ.",
+     "800 J.",
+     "40 kJ."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{6}\\right)$ (A) chạy qua điện trở $R = 100\\ \\Omega$. Nhiệt lượng toả ra ở điện trở $R$ trong thời gian 50 phút là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở do dòng xoay chiều tính theo giá trị hiệu dụng: $Q=I^2Rt$ với $I=\\dfrac{I_0}{\\sqrt2}$ (pha ban đầu không ảnh hưởng).</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4}{\\sqrt2}$ A, $t=50\\ \\text{phút}=3000$ s.</p><p class=\"text-base leading-relaxed my-2\">$Q=\\dfrac{I_0^2}{2}Rt=\\dfrac{4^2}{2}\\cdot100\\cdot3000=2{,}4\\cdot10^{6}\\ \\text{J}=2{,}4$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $4{,}8$ MJ gấp $2$ lần, do dùng $I_0$ thay vì $I_0/\\sqrt2$, tức $Q=I_0^2Rt=16\\cdot100\\cdot3000=4{,}8\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $800$ J $=\\dfrac{4^2}{2}\\cdot100$ J, đây là công suất $P=800$ W (tính cho 1 s), chưa nhân với thời gian $3000$ s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D: $40$ kJ $=800\\cdot50$ J, tức nhân công suất $800$ W với $50$ (số phút) thay vì $3000$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 606043,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Viết \"$4,5cos$\" (dấu phẩy KaTeX tách số, cos trơn) và ngoặc \"( t tính bằng giây…)\" lệch khoảng trắng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "3,2",
+    "question": "Dòng điện xoay chiều chạy trong một đoạn mạch có biểu thức  $i=4,5cos\\left(314t+\\frac{\\pi }{2}\\right)$  ( t tính bằng giây; i tính bằng ampe). Cường độ dòng điện hiệu dụng trong mạch điện đó là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos(\\omega t+\\varphi)$ thì $I=\\dfrac{I_0}{\\sqrt2}$, ở đây $I_0=4{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4{,}5}{\\sqrt2}\\approx3{,}18$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,2 A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "3,2",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều chạy trong một đoạn mạch có biểu thức $i=4{,}5\\cos\\left(314t+\\dfrac{\\pi}{2}\\right)$ ($t$ tính bằng s, $i$ tính bằng A). Cường độ dòng điện hiệu dụng trong mạch là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos(\\omega t+\\varphi)$ thì $I=\\dfrac{I_0}{\\sqrt2}$, ở đây $I_0=4{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4{,}5}{\\sqrt2}\\approx3{,}18$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3,2 A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 608064,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"cos\" trơn, đơn vị \"(A)\" nằm trong công thức, \"Ampere (A)\" lẫn cách viết.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "4",
+    "question": "Cường độ dòng điện trong một đoạn mạch không phân nhánh có biểu thức  $i=4\\sqrt2cos\\left(100\\pi t+\\frac{\\pi }{4}\\right)(A)$ . Cường độ dòng điện hiệu dụng trong mạch là bao nhiêu Ampere (A)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=I_0\\cos(\\omega t+\\varphi)$ có $I_0=4\\sqrt2$ A, và $I=\\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4\\sqrt2}{\\sqrt2}=4$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "4",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trong một đoạn mạch không phân nhánh có biểu thức $i=4\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (A). Cường độ dòng điện hiệu dụng trong mạch là bao nhiêu ampe?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=I_0\\cos(\\omega t+\\varphi)$ có $I_0=4\\sqrt2$ A, và $I=\\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4\\sqrt2}{\\sqrt2}=4$ A.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 633155,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Kí hiệu S, N, ω, B trong đề chưa đặt trong $…$, \"S ,\" có khoảng trắng trước dấu phẩy.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "$E=\\frac{\\omega NBS}{\\sqrt2}$",
+     "$E=\\frac{NBS}{\\omega }$",
+     "$E=\\frac{NBS}{\\omega \\sqrt2}$",
+     "$E=\\omega NBS$"
+    ],
+    "question": "Một khung dây dẫn phẳng có diện tích S , gồm N vòng dây quay đều với tốc độ góc ω quanh trục cố định vuông góc với cảm ứng từ B của từ trường đều. Suất điện động hiệu dụng xuất hiện trong khung dây nói trên là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cực đại trong khung dây quay đều trong từ trường đều: $E_0 = N B S \\omega$.</p><p class=\"text-base leading-relaxed my-2\">Suất điện động hiệu dụng liên hệ với giá trị cực đại theo công thức: $E = \\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E = \\dfrac{\\omega N B S}{\\sqrt{2}}$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "$E=\\frac{\\omega NBS}{\\sqrt2}$",
+     "$E=\\frac{NBS}{\\omega }$",
+     "$E=\\frac{NBS}{\\omega \\sqrt2}$",
+     "$E=\\omega NBS$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng có diện tích $S$, gồm $N$ vòng dây quay đều với tốc độ góc $\\omega$ quanh trục cố định vuông góc với cảm ứng từ $\\vec{B}$ của từ trường đều. Suất điện động hiệu dụng xuất hiện trong khung dây là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cực đại trong khung dây quay đều trong từ trường đều: $E_0 = N B S \\omega$.</p><p class=\"text-base leading-relaxed my-2\">Suất điện động hiệu dụng liên hệ với giá trị cực đại theo công thức: $E = \\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E = \\dfrac{\\omega N B S}{\\sqrt{2}}$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 648274,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Biểu thức \"i = 4,2cos(100πt + π)(A))\" chữ trơn, thừa ngoặc đóng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "4,2 A",
+     "3,0 A",
+     "6,0 A",
+     "2,1 A"
+    ],
+    "question": "Dòng điện xoay chiều có cường độ i = 4,2cos(100πt + π)(A)) chạy qua một nồi cơm điện. Giá trị hiệu dụng của dòng điện này xấp xỉ là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng của dòng điện hình sin là $I=\\dfrac{I_0}{\\sqrt2}$ (pha ban đầu không ảnh hưởng).</p><p class=\"text-base leading-relaxed my-2\">$I_0=4{,}2$ A nên $I=\\dfrac{4{,}2}{\\sqrt2}\\approx2{,}97\\approx3{,}0\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,2 A là biên độ $I_0$, không phải hiệu dụng. 2,1 A là $\\dfrac{I_0}{2}$ (chia 2 thay vì chia $\\sqrt2$). 6,0 A không bằng $\\dfrac{4{,}2}{\\sqrt2}$ (là $I_0\\sqrt2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "4,2 A",
+     "3,0 A",
+     "6,0 A",
+     "2,1 A"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ $i = 4{,}2\\cos(100\\pi t + \\pi)$ (A) chạy qua một nồi cơm điện. Giá trị hiệu dụng của dòng điện này xấp xỉ là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng của dòng điện hình sin là $I=\\dfrac{I_0}{\\sqrt2}$ (pha ban đầu không ảnh hưởng).</p><p class=\"text-base leading-relaxed my-2\">$I_0=4{,}2$ A nên $I=\\dfrac{4{,}2}{\\sqrt2}\\approx2{,}97\\approx3{,}0\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,2 A là biên độ $I_0$, không phải hiệu dụng. 2,1 A là $\\dfrac{I_0}{2}$ (chia 2 thay vì chia $\\sqrt2$). 6,0 A không bằng $\\dfrac{4{,}2}{\\sqrt2}$ (là $I_0\\sqrt2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 658419,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"cos\" trơn, đơn vị dính trong công thức ở đề và phương án (\"$200\\sqrt2V$\").",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "100 V.",
+     "$200\\sqrt2V$ .",
+     "200 V.",
+     "$100\\sqrt2V$  ."
+    ],
+    "question": "Điện áp giữa hai cực một vôn kế xoay chiều là  $u=200\\sqrt2cos100\\pi t\\left(V\\right)$ . Số chỉ của vôn kế này là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u = U_0\\cos(\\omega t)$ có giá trị hiệu dụng $U = \\dfrac{U_0}{\\sqrt2}$; vôn kế xoay chiều chỉ giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Từ $u = 200\\sqrt2\\cos 100\\pi t$ (V) có $U_0 = 200\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">$U = \\dfrac{200\\sqrt2}{\\sqrt2} = 200\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $200\\sqrt2$ V là điện áp cực đại, không phải số chỉ của vôn kế. 100 V và $100\\sqrt2$ V ra từ việc chia cho 2 (thay vì chia cho $\\sqrt2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "100 V.",
+     "$200\\sqrt{2}$ V.",
+     "200 V.",
+     "$100\\sqrt{2}$ V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp giữa hai cực của một vôn kế xoay chiều là $u=200\\sqrt{2}\\cos100\\pi t$ (V). Số chỉ của vôn kế này là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u = U_0\\cos(\\omega t)$ có giá trị hiệu dụng $U = \\dfrac{U_0}{\\sqrt2}$; vôn kế xoay chiều chỉ giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Từ $u = 200\\sqrt2\\cos 100\\pi t$ (V) có $U_0 = 200\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">$U = \\dfrac{200\\sqrt2}{\\sqrt2} = 200\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $200\\sqrt2$ V là điện áp cực đại, không phải số chỉ của vôn kế. 100 V và $100\\sqrt2$ V ra từ việc chia cho 2 (thay vì chia cho $\\sqrt2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 665120,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"cos\" trơn, phương án D \"$141\\sqrt2V$\" dính đơn vị, thiếu dấu chấm.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "100 V.",
+     "282 V.",
+     "141 V.",
+     "$141\\sqrt2V$"
+    ],
+    "question": "Điện áp xoay chiều  $u=141\\sqrt2cos100\\pi t(V)$ có giá trị hiệu dụng bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u=U_0\\cos(\\omega t)$ có giá trị hiệu dụng $U=\\dfrac{U_0}{\\sqrt2}$, với $U_0$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Từ $u=141\\sqrt2\\cos100\\pi t$ có $U_0=141\\sqrt2\\ \\text{V}$ nên $U=\\dfrac{141\\sqrt2}{\\sqrt2}=141\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($141\\sqrt2$ V) là biên độ $U_0$, không phải giá trị hiệu dụng; B (282 V) là $141\\sqrt2\\cdot\\sqrt2$, nhân thay vì chia cho $\\sqrt2$; A (100 V) là $\\dfrac{141}{\\sqrt2}\\approx99,7$, coi 141 V là biên độ rồi chia thêm một lần $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "100 V.",
+     "282 V.",
+     "141 V.",
+     "$141\\sqrt{2}$ V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u=141\\sqrt{2}\\cos100\\pi t$ (V) có giá trị hiệu dụng bằng</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u=U_0\\cos(\\omega t)$ có giá trị hiệu dụng $U=\\dfrac{U_0}{\\sqrt2}$, với $U_0$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Từ $u=141\\sqrt2\\cos100\\pi t$ có $U_0=141\\sqrt2\\ \\text{V}$ nên $U=\\dfrac{141\\sqrt2}{\\sqrt2}=141\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($141\\sqrt2$ V) là biên độ $U_0$, không phải giá trị hiệu dụng; B (282 V) là $141\\sqrt2\\cdot\\sqrt2$, nhân thay vì chia cho $\\sqrt2$; A (100 V) là $\\dfrac{141}{\\sqrt2}\\approx99,7$, coi 141 V là biên độ rồi chia thêm một lần $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 669932,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "\"cos\" trơn, \"I > 0; ω > 0\" chữ trơn; lời giải chỉ một dòng suy ra, không nêu vì sao và không có \"Sai vì\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "pha của dòng điện.",
+     "cường độ dòng điện hiệu dụng.",
+     "tần số góc của dòng điện.",
+     "cường độ dòng điện cực đại."
+    ],
+    "question": "Dòng điện xoay chiều trong một đoạn mạch có cường độ biến thiên theo biểu thức  $i=I\\sqrt2cos\\left(\\omega t+\\varphi \\right)$ trong đó I > 0; ω > 0. Đại lượng I được gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có:  $i=I\\sqrt2cos\\left(\\omega t+\\varphi \\right)$   $\\Rightarrow$  I được gọi là cường độ dòng điện hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "pha của dòng điện.",
+     "cường độ dòng điện hiệu dụng.",
+     "tần số góc của dòng điện.",
+     "cường độ dòng điện cực đại."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều trong một đoạn mạch có cường độ biến thiên theo biểu thức $i=I\\sqrt{2}\\cos(\\omega t+\\varphi)$, trong đó $I \\gt 0$, $\\omega \\gt 0$. Đại lượng $I$ được gọi là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">So với dạng $i = I_0\\cos(\\omega t + \\varphi)$ thì cường độ cực đại là $I_0 = I\\sqrt2$, nên $I = \\dfrac{I_0}{\\sqrt2}$ chính là cường độ hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: cường độ cực đại là $I\\sqrt2$ chứ không phải $I$; $\\omega$ là tần số góc; $\\omega t + \\varphi$ là pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 670435,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"R = 10Ω\" chữ trơn không cách; đáp số 10 A và nhiễu 5√2 A, 50 A, 5 A đều ứng một lỗi tính.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$5\\sqrt2$ A",
+     "10 A",
+     "50 A",
+     "5 A"
+    ],
+    "question": "Một dòng điện xoay chiều chạy qua một điện trở R = 10Ω, nhiệt lượng tỏa ra trong 30 phút là 900 kJ. Cường độ dòng điện cực đại trong mạch là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng tỏa ra trên điện trở: $Q=I^2Rt$ với $I$ là cường độ hiệu dụng; cường độ cực đại $I_0=I\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$I^2=\\dfrac{Q}{Rt}=\\dfrac{900\\cdot10^3}{10\\cdot1800}=50$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=5\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">$I_0=I\\sqrt2=5\\sqrt2\\cdot\\sqrt2=10$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($5\\sqrt2$ A) mới là giá trị hiệu dụng, chưa nhân $\\sqrt2$. C (50 A) lấy $I^2=50$ làm cường độ, quên lấy căn. D (5 A) không đúng: $5^2\\cdot10\\cdot1800=450$ kJ khác 900 kJ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$5\\sqrt2$ A",
+     "10 A",
+     "50 A",
+     "5 A"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều chạy qua điện trở $R = 10\\ \\Omega$, nhiệt lượng toả ra trong 30 phút là 900 kJ. Cường độ dòng điện cực đại trong mạch là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng tỏa ra trên điện trở: $Q=I^2Rt$ với $I$ là cường độ hiệu dụng; cường độ cực đại $I_0=I\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$I^2=\\dfrac{Q}{Rt}=\\dfrac{900\\cdot10^3}{10\\cdot1800}=50$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=5\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">$I_0=I\\sqrt2=5\\sqrt2\\cdot\\sqrt2=10$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($5\\sqrt2$ A) mới là giá trị hiệu dụng, chưa nhân $\\sqrt2$. C (50 A) lấy $I^2=50$ làm cường độ, quên lấy căn. D (5 A) không đúng: $5^2\\cdot10\\cdot1800=450$ kJ khác 900 kJ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 670745,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "\"50Ω\" viết dính, không đặt trong công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "5,6 A",
+     "2,0 A",
+     "4,0 A",
+     "2,8 A"
+    ],
+    "question": "Đặt một điện áp xoay chiều có giá trị cực đại là 200 V vào hai đầu một điện trở 50Ω. Cường độ dòng điện hiệu dụng qua điện trở là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với điện trở thuần, $I=\\dfrac{U}{R}$ trong đó $U$ là điện áp hiệu dụng, $U=\\dfrac{U_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{200}{\\sqrt2}=100\\sqrt2\\approx141{,}4$ V.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{U}{R}=\\dfrac{100\\sqrt2}{50}=2\\sqrt2\\approx2{,}8$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (4,0 A) $=\\dfrac{U_0}{R}$ là cường độ cực đại. A (5,6 A) $=\\dfrac{200\\sqrt2}{50}$ là nhân $\\sqrt2$ thay vì chia. B (2,0 A) $=\\dfrac{100}{50}$ là lấy $U=100$ V, không bằng $\\dfrac{200}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "5,6 A",
+     "2,0 A",
+     "4,0 A",
+     "2,8 A"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt một điện áp xoay chiều có giá trị cực đại là 200 V vào hai đầu một điện trở $50\\ \\Omega$. Cường độ dòng điện hiệu dụng qua điện trở là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với điện trở thuần, $I=\\dfrac{U}{R}$ trong đó $U$ là điện áp hiệu dụng, $U=\\dfrac{U_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{200}{\\sqrt2}=100\\sqrt2\\approx141{,}4$ V.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{U}{R}=\\dfrac{100\\sqrt2}{50}=2\\sqrt2\\approx2{,}8$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (4,0 A) $=\\dfrac{U_0}{R}$ là cường độ cực đại. A (5,6 A) $=\\dfrac{200\\sqrt2}{50}$ là nhân $\\sqrt2$ thay vì chia. B (2,0 A) $=\\dfrac{100}{50}$ là lấy $U=100$ V, không bằng $\\dfrac{200}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673424,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Biểu thức \"i = 4cosωt(A)\" chữ trơn ngoài công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "25",
+    "question": "Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức i = 4cosωt(A). Biết rằng trong thời gian 0,01 s, dòng điện giảm giá trị từ 0 A đến −4 A. Tần số của dòng điện xoay chiều là bao nhiêu Hz?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos\\omega t$, dòng điện đi từ 0 đến $-I_0$ mất đúng một phần tư chu kì: $\\Delta t=\\frac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\frac{T}{4}=0{,}01$ s nên $T=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">Tần số $f=\\frac{1}{T}=\\frac{1}{0{,}04}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25 Hz.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "25",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện xoay chiều qua một đoạn mạch có biểu thức $i = 4\\cos\\omega t$ (A). Biết rằng trong thời gian 0,01 s, cường độ dòng điện giảm từ 0 A đến $-4$ A. Tần số của dòng điện là bao nhiêu Hz?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos\\omega t$, dòng điện đi từ 0 đến $-I_0$ mất đúng một phần tư chu kì: $\\Delta t=\\frac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\frac{T}{4}=0{,}01$ s nên $T=0{,}04$ s.</p><p class=\"text-base leading-relaxed my-2\">Tần số $f=\\frac{1}{T}=\\frac{1}{0{,}04}=25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25 Hz.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673942,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "\"cos\" trơn, \"(A)\" trong công thức; yêu cầu làm tròn viết \"đến phần nguyên\" thay cho \"chữ số hàng đơn vị\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "Cho dòng điện xoay chiều có biểu thức  $i=2\\sqrt2cos\\left(100\\pi t+\\frac{\\pi }{3}\\right)(A)$ chạy qua đoạn mạch AB. Nếu mắc nối tiếp ampe kế xoay chiều có giới hạn đo thích hợp vào đoạn mạch AB nói trên thì số chỉ ampe kế vào thời điểm t = 2 s bằng bao nhiêu Ampe? (Kết quả được làm tròn đến phần nguyên).",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế xoay chiều chỉ giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt2}$, không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Từ biểu thức, $I_0=2\\sqrt2$ A nên $I=\\dfrac{2\\sqrt2}{\\sqrt2}=2$ A tại mọi thời điểm, kể cả $t=2$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "2",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cho dòng điện xoay chiều có biểu thức $i=2\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (A) chạy qua đoạn mạch AB. Mắc nối tiếp một ampe kế xoay chiều có giới hạn đo thích hợp vào đoạn mạch AB. Số chỉ của ampe kế tại thời điểm $t = 2$ s là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng đơn vị)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế xoay chiều chỉ giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt2}$, không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Từ biểu thức, $I_0=2\\sqrt2$ A nên $I=\\dfrac{2\\sqrt2}{\\sqrt2}=2$ A tại mọi thời điểm, kể cả $t=2$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1475639,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đồ thị: đỉnh 5 A, cắt trục tại 2; 4; 6; 8 (10⁻³ s) nên T = 4 ms, các đáp án khớp; ý b, c, d viết \"5\\frac{\\sqrt2}{4}A\", <sup>, ngoặc kép thừa; lời giải chữ thường \"a) đúng\", thiếu lí do ý d.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Một máy phát điện xoay chiều một pha tạo ra dòng điện có cường độ biến theo thời gian được cho trong hình vẽ sau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045309736-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Dòng điện được tạo ra là dòng điện xoay chiều.",
+      "answer": true
+     },
+     {
+      "text": "Cường độ dòng điện hiệu dụng có giá trị  $5\\frac{\\sqrt2}{4}A$ .",
+      "answer": false
+     },
+     {
+      "text": "Chu kì của dòng điện là 4.10<sup>−3</sup> s $.$",
+      "answer": true
+     },
+     {
+      "text": "Phương trình của dòng điện là  $i=5\\cos\\left(\\left(200\\pi t-\\frac{\\pi }{6}\\right)\\right)A.$",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Vì đồ thị là đường hình sin</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị ta thấy  $I_0=5 A\\rightarrow I=\\frac{I_0}{\\sqrt2}=5\\frac{\\sqrt2}{2}A$</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị nhận thấy T = 4.10<sup>−3</sup> s</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Lúc t = 0, i = 0 và đang tăng nên  $\\varphi_i=-\\frac{\\pi }{2}$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Một máy phát điện xoay chiều một pha tạo ra dòng điện có cường độ biến theo thời gian được cho trong hình vẽ sau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045309736-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Dòng điện được tạo ra là dòng điện xoay chiều.",
+      "answer": true
+     },
+     {
+      "text": "Cường độ dòng điện hiệu dụng có giá trị $\\dfrac{5\\sqrt{2}}{4}$ A.",
+      "answer": false
+     },
+     {
+      "text": "Chu kì của dòng điện là $4.10^{-3}$ s.",
+      "answer": true
+     },
+     {
+      "text": "Phương trình của dòng điện là $i=5\\cos\\left(200\\pi t-\\dfrac{\\pi}{6}\\right)$ (A).",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồ thị là đường hình sin, cường độ đổi chiều tuần hoàn nên đây là dòng điện xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Đồ thị cho $I_0 = 5$ A nên $I = \\dfrac{I_0}{\\sqrt2} = \\dfrac{5\\sqrt2}{2}$ A, chứ không phải $\\dfrac{5\\sqrt2}{4}$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Dòng điện cắt trục tại $t = 2.10^{-3}$ s và $t = 4.10^{-3}$ s, lặp lại trạng thái đầu sau $T = 4.10^{-3}$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\omega = \\dfrac{2\\pi}{T} = 500\\pi$ rad/s; tại $t = 0$, $i = 0$ và đang tăng nên $\\varphi = -\\dfrac{\\pi}{2}$, tức $i = 5\\cos\\left(500\\pi t - \\dfrac{\\pi}{2}\\right)$ (A), chứ không phải biểu thức đã cho.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1475693,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đồ thị: i = 0 và đang tăng tại t = 0, đỉnh 4 A, T = 0,02 s — đáp án khớp; lời giải ý a lập luận ngược (\"Vì… đang giảm\"), ý d viết sai biểu thức thiếu t; ý b, d dính đơn vị trong công thức.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Đồ thị hình bên biểu diễn sự biến thiên của cường độ dòng điện theo thời gian. Dựa vào đồ thị cho thấy<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045403773-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Tại thời điểm t = 0 dòng điện có giá trị bằng 0 và đang giảm.",
+      "answer": false
+     },
+     {
+      "text": "Cường độ dòng điện hiệu dụng  $I=2\\sqrt2 A$ .",
+      "answer": true
+     },
+     {
+      "text": "Tần số góc của dòng điện là 50 $\\pi$  rad/s.",
+      "answer": false
+     },
+     {
+      "text": "Tại thời điểm t = 1,25 s dòng điện tức thời có giá trị bằng i = 0  $A.$",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Vì tại thời điểm t = 0 dòng điện có giá trị bằng 0 và đang giảm.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị ta thấy  $I_0=4 A\\rightarrow I=\\frac{I_0}{\\sqrt2}=2\\sqrt2A$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị nhận thấy  $T=0,02 s\\rightarrow \\omega =100\\pi rad/s$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Lúc t = 0, i = 0 và đang tăng nên  $\\varphi_i=-\\frac{\\pi }{2}\\rightarrow i=4\\cos\\left(\\left(100\\pi -\\frac{\\pi }{2}\\right)\\right)A$</p><p class=\"text-base leading-relaxed my-2\">Thay t = 1,25 s vào ta được i = 0</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Đồ thị hình bên biểu diễn sự biến thiên của cường độ dòng điện theo thời gian.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045403773-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Tại thời điểm $t = 0$ dòng điện có giá trị bằng 0 và đang giảm.",
+      "answer": false
+     },
+     {
+      "text": "Cường độ dòng điện hiệu dụng $I=2\\sqrt{2}$ A.",
+      "answer": true
+     },
+     {
+      "text": "Tần số góc của dòng điện là $50\\pi$ rad/s.",
+      "answer": false
+     },
+     {
+      "text": "Tại thời điểm $t = 1{,}25$ s, cường độ dòng điện tức thời bằng 0.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tại $t = 0$, $i = 0$ nhưng ngay sau đó $i$ tăng lên đỉnh 4 A, tức dòng điện đang tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đồ thị cho $I_0 = 4$ A nên $I = \\dfrac{I_0}{\\sqrt2} = 2\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đồ thị cho $T = 0{,}02$ s nên $\\omega = \\dfrac{2\\pi}{T} = 100\\pi$ rad/s, chứ không phải $50\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $t = 1{,}25$ s $= 62{,}5T$; sau 62 chu kì và thêm nửa chu kì, dòng điện có giá trị như tại $t = 0{,}01$ s, tức $i = 0$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1480747,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Câu dữ kiện \"… là 100 A\" thiếu dấu chấm trước <br>, câu hỏi dính liền.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "70,7",
+    "question": "Người ta dùng một dây dẫn thẳng dài để truyền tải dòng điện xoay chiều từ huyện về xã. Cường độ dòng điện cực đại trong dây dẫn là 100 A<br>Cường độ dòng điện hiệu dụng trong dây dẫn là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều hình sin: $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{100}{\\sqrt{2}}\\approx 70{,}7\\ A$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $70{,}7$ A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "70,7",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Người ta dùng một dây dẫn thẳng dài để truyền tải dòng điện xoay chiều từ huyện về xã. Cường độ dòng điện cực đại trong dây dẫn là 100 A. Cường độ dòng điện hiệu dụng trong dây dẫn là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều hình sin: $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{100}{\\sqrt{2}}\\approx 70{,}7\\ A$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $70{,}7$ A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1480997,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Lời giải viết 254,6 không dùng {,}; dữ kiện N, S, B thừa là của câu cặp nhưng không gây sai.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "255",
+    "question": "Mô hình máy phát điện xoay chiều đơn giản được mô tả như hình vẽ. Phần ứng của máy là khung dây dẫn hình chữ nhật có 100 vòng, diện tích mỗi vòng 400 cm<sup>2</sup>, quay đều quanh trục đối xứng của khung trong một từ trường đều có cảm ứng từ bằng 0,4 T. Biết suất điện động xoay chiều do máy tạo ra có giá trị hiệu dụng bằng 180 V.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046216019-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Suất điện động xoay chiều do máy tạo ra có giá trị cực đại là bao nhiêu V (làm tròn kết quả đến chữ số hàng đơn vị)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều biến thiên điều hoà nên giá trị cực đại gấp $\\sqrt2$ lần giá trị hiệu dụng: $E_0=E\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$E_0=180\\sqrt2\\approx 254,6$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 255 V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": "255",
+    "question": "Mô hình máy phát điện xoay chiều đơn giản được mô tả như hình vẽ. Phần ứng của máy là khung dây dẫn hình chữ nhật có 100 vòng, diện tích mỗi vòng 400 cm<sup>2</sup>, quay đều quanh trục đối xứng của khung trong một từ trường đều có cảm ứng từ bằng 0,4 T. Biết suất điện động xoay chiều do máy tạo ra có giá trị hiệu dụng bằng 180 V.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046216019-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Suất điện động xoay chiều do máy tạo ra có giá trị cực đại là bao nhiêu V (làm tròn kết quả đến chữ số hàng đơn vị)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều biến thiên điều hoà nên giá trị cực đại gấp $\\sqrt2$ lần giá trị hiệu dụng: $E_0=E\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$E_0=180\\sqrt2\\approx 254{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 255 V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544914,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn \"Mục II.3\" của bài, không có \"Sai vì…\" và dòng chốt \"Chọn C.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "có cường độ bằng giá trị cực đại của dòng xoay chiều",
+     "có cường độ bằng giá trị trung bình của dòng xoay chiều",
+     "toả nhiệt lượng bằng nhiệt lượng dòng xoay chiều toả ra",
+     "có điện lượng chuyển qua bằng của dòng xoay chiều"
+    ],
+    "question": "Cường độ hiệu dụng của dòng điện xoay chiều là cường độ của một dòng điện không đổi mà khi đi qua cùng một điện trở trong cùng thời gian thì dòng không đổi đó",
+    "difficulty": "de",
+    "explanation": "Mục II.3 định nghĩa cường độ hiệu dụng theo tác dụng toả nhiệt: dòng không đổi toả nhiệt bằng dòng xoay chiều khi qua cùng điện trở trong cùng thời gian.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Lấy đỉnh sóng làm chuẩn, nhưng dòng xoay chiều chỉ đạt cực đại trong chốc lát nên toả nhiệt ít hơn dòng không đổi bằng đỉnh.",
+     "B": "Trung bình của dòng xoay chiều trong một chu kì bằng 0, nên không thể dùng để so tác dụng nhiệt.",
+     "D": "Điện lượng thuần qua mạch xoay chiều trong một chu kì bằng 0; định nghĩa hiệu dụng so theo nhiệt chứ không theo điện lượng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 2,
+    "options": [
+     "có cường độ bằng giá trị cực đại của dòng xoay chiều",
+     "có cường độ bằng giá trị trung bình của dòng xoay chiều",
+     "toả nhiệt lượng bằng nhiệt lượng dòng xoay chiều toả ra",
+     "có điện lượng chuyển qua bằng của dòng xoay chiều"
+    ],
+    "question": "Cường độ hiệu dụng của dòng điện xoay chiều là cường độ của một dòng điện không đổi mà khi đi qua cùng một điện trở trong cùng thời gian thì dòng không đổi đó",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng được định nghĩa dựa trên tác dụng nhiệt: dòng không đổi toả nhiệt lượng bằng dòng xoay chiều khi qua cùng điện trở trong cùng thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dòng xoay chiều chỉ đạt cực đại trong chốc lát nên toả nhiệt ít hơn dòng không đổi bằng giá trị cực đại; giá trị trung bình và điện lượng chuyển qua trong một chu kì đều bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Lấy đỉnh sóng làm chuẩn, nhưng dòng xoay chiều chỉ đạt cực đại trong chốc lát nên toả nhiệt ít hơn dòng không đổi bằng đỉnh.",
+     "B": "Trung bình của dòng xoay chiều trong một chu kì bằng 0, nên không thể dùng để so tác dụng nhiệt.",
+     "D": "Điện lượng thuần qua mạch xoay chiều trong một chu kì bằng 0; định nghĩa hiệu dụng so theo nhiệt chứ không theo điện lượng."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544915,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn \"Theo mục II.3\" của bài, không có dòng chốt \"Chọn D.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "Giá trị tức thời",
+     "Giá trị cực đại",
+     "Giá trị trung bình",
+     "Giá trị hiệu dụng"
+    ],
+    "question": "Số chỉ của ampe kế xoay chiều mắc trong mạch điện xoay chiều cho biết giá trị nào của cường độ dòng điện?",
+    "difficulty": "de",
+    "explanation": "Theo mục II.3, ampe kế, vôn kế xoay chiều và số ghi trên thiết bị đều là giá trị hiệu dụng.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Giá trị tức thời đổi liên tục, đảo dấu $2f$ lần mỗi giây, nên kim ampe kế không thể chỉ giá trị này.",
+     "B": "Nhầm số chỉ với đỉnh sóng, trong khi đỉnh lớn hơn số chỉ của đồng hồ $\\sqrt{2}$ lần.",
+     "C": "Trung bình trong một chu kì bằng 0; nếu ampe kế chỉ giá trị này thì nó luôn chỉ số 0."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 3,
+    "options": [
+     "Giá trị tức thời",
+     "Giá trị cực đại",
+     "Giá trị trung bình",
+     "Giá trị hiệu dụng"
+    ],
+    "question": "Số chỉ của ampe kế xoay chiều mắc trong mạch điện xoay chiều cho biết giá trị nào của cường độ dòng điện?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế, vôn kế xoay chiều được chia độ theo giá trị hiệu dụng; số ghi trên thiết bị điện cũng là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: giá trị tức thời đổi liên tục nên không cho số chỉ ổn định; giá trị cực đại lớn hơn số chỉ $\\sqrt2$ lần; giá trị trung bình trong một chu kì bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Giá trị tức thời đổi liên tục, đảo dấu $2f$ lần mỗi giây, nên kim ampe kế không thể chỉ giá trị này.",
+     "B": "Nhầm số chỉ với đỉnh sóng, trong khi đỉnh lớn hơn số chỉ của đồng hồ $\\sqrt{2}$ lần.",
+     "C": "Trung bình trong một chu kì bằng 0; nếu ampe kế chỉ giá trị này thì nó luôn chỉ số 0."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544920,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn \"Mục II.3\" của bài, không có dòng chốt \"Chọn A.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "nhiệt lượng toả ra tỉ lệ với $i^2$",
+     "nhiệt lượng tỉ lệ với giá trị trung bình của $i$",
+     "dòng điện chỉ chạy theo một chiều qua điện trở",
+     "nhiệt lượng chỉ phụ thuộc giá trị tức thời đầu tiên"
+    ],
+    "question": "Giá trị trung bình của cường độ dòng điện xoay chiều trong một chu kì bằng 0, nhưng điện trở có dòng này chạy qua vẫn nóng lên. Lí do là",
+    "difficulty": "de",
+    "explanation": "Mục II.3 nêu rõ: nhiệt tỉ lệ với $i^2$ chứ không tỉ lệ với $i$. Vì $i^2$ luôn không âm nên nhiệt lượng toả ra khác 0 dù trung bình của $i$ bằng 0.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Nếu nhiệt tỉ lệ với trung bình của $i$ thì nhiệt bằng 0, mâu thuẫn với việc điện trở vẫn nóng lên.",
+     "C": "Dòng xoay chiều đổi chiều 2 lần mỗi chu kì, không hề chạy một chiều qua điện trở.",
+     "D": "Nhiệt tích luỹ theo $i^2$ trong suốt thời gian dòng chạy, không chỉ phụ thuộc một giá trị tức thời."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "nhiệt lượng toả ra tỉ lệ với $i^2$",
+     "nhiệt lượng tỉ lệ với giá trị trung bình của $i$",
+     "dòng điện chỉ chạy theo một chiều qua điện trở",
+     "nhiệt lượng chỉ phụ thuộc giá trị tức thời đầu tiên"
+    ],
+    "question": "Giá trị trung bình của cường độ dòng điện xoay chiều trong một chu kì bằng 0, nhưng điện trở có dòng này chạy qua vẫn nóng lên. Lí do là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở tỉ lệ với $i^2$ chứ không tỉ lệ với $i$; vì $i^2$ luôn không âm nên nhiệt lượng khác 0 dù trung bình của $i$ bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nếu nhiệt tỉ lệ với trung bình của $i$ thì nhiệt bằng 0; dòng xoay chiều đổi chiều 2 lần mỗi chu kì; nhiệt tích luỹ trong suốt thời gian dòng chạy chứ không theo một giá trị tức thời.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Nếu nhiệt tỉ lệ với trung bình của $i$ thì nhiệt bằng 0, mâu thuẫn với việc điện trở vẫn nóng lên.",
+     "C": "Dòng xoay chiều đổi chiều 2 lần mỗi chu kì, không hề chạy một chiều qua điện trở.",
+     "D": "Nhiệt tích luỹ theo $i^2$ trong suốt thời gian dòng chạy, không chỉ phụ thuộc một giá trị tức thời."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544922,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp bốn ý trong một đoạn, không có nhãn \"a) Đúng.\"…\"d) Sai.\" cho từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Lần lượt nối cùng một bóng đèn sợi đốt 12 V vào nguồn một chiều 12 V, rồi vào nguồn xoay chiều 12 V. Quan sát thấy độ sáng của đèn hai lần như nhau.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Con số 12 V của nguồn xoay chiều là giá trị hiệu dụng.",
+      "answer": true
+     },
+     {
+      "text": "Đèn sáng như nhau vì hai nguồn toả nhiệt lượng bằng nhau trên đèn trong cùng thời gian.",
+      "answer": true
+     },
+     {
+      "text": "Điện áp cực đại của nguồn xoay chiều cũng bằng 12 V.",
+      "answer": false
+     },
+     {
+      "text": "Điện áp tức thời của nguồn xoay chiều luôn bằng 12 V.",
+      "answer": false
+     }
+    ],
+    "explanation": "12 V xoay chiều là giá trị hiệu dụng, toả nhiệt bằng 12 V một chiều. Đỉnh của nó là $12\\sqrt{2}$ V, còn điện áp tức thời thì biến thiên liên tục và đảo dấu.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Số ghi trên nguồn xoay chiều là giá trị hiệu dụng, nên đèn mới toả nhiệt bằng khi dùng 12 V một chiều.",
+     "1": "Độ sáng đèn sợi đốt phản ánh nhiệt toả ra; sáng như nhau chính là nội dung định nghĩa giá trị hiệu dụng.",
+     "2": "Đỉnh bằng giá trị hiệu dụng nhân $\\sqrt{2}$, tức khoảng 17 V, nên không thể bằng 12 V.",
+     "3": "Điện áp tức thời biến thiên theo hàm cos, có lúc bằng 0 và đảo dấu, không giữ cố định ở 12 V."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Lần lượt nối cùng một bóng đèn sợi đốt 12 V vào nguồn một chiều 12 V, rồi vào nguồn xoay chiều 12 V. Quan sát thấy độ sáng của đèn hai lần như nhau.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Con số 12 V của nguồn xoay chiều là giá trị hiệu dụng.",
+      "answer": true
+     },
+     {
+      "text": "Đèn sáng như nhau vì hai nguồn toả nhiệt lượng bằng nhau trên đèn trong cùng thời gian.",
+      "answer": true
+     },
+     {
+      "text": "Điện áp cực đại của nguồn xoay chiều cũng bằng 12 V.",
+      "answer": false
+     },
+     {
+      "text": "Điện áp tức thời của nguồn xoay chiều luôn bằng 12 V.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Số ghi trên nguồn xoay chiều là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Độ sáng của đèn sợi đốt phản ánh nhiệt lượng toả ra; hai nguồn toả nhiệt như nhau trên đèn trong cùng thời gian, đúng với định nghĩa giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Điện áp cực đại $U_0 = 12\\sqrt2 \\approx 17$ V, chứ không phải 12 V.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Điện áp tức thời biến thiên điều hoà, có lúc bằng 0 và đổi dấu, chứ không giữ cố định 12 V.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Số ghi trên nguồn xoay chiều là giá trị hiệu dụng, nên đèn mới toả nhiệt bằng khi dùng 12 V một chiều.",
+     "1": "Độ sáng đèn sợi đốt phản ánh nhiệt toả ra; sáng như nhau chính là nội dung định nghĩa giá trị hiệu dụng.",
+     "2": "Đỉnh bằng giá trị hiệu dụng nhân $\\sqrt{2}$, tức khoảng 17 V, nên không thể bằng 12 V.",
+     "3": "Điện áp tức thời biến thiên theo hàm cos, có lúc bằng 0 và đảo dấu, không giữ cố định ở 12 V."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544931,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn \"Theo bẫy 1\" của bài, chỉ giải thích hai ý sai, không có nhãn cho từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Dòng điện $i=I_0\\cos(\\omega t+\\varphi)$ chạy qua một điện trở $R$. Một học sinh phân loại các giá trị của dòng điện này như sau.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Cường độ hiệu dụng là $I=\\dfrac{I_0}{\\sqrt{2}}$.",
+      "answer": true
+     },
+     {
+      "text": "Giá trị trung bình của $i$ trong một chu kì bằng 0.",
+      "answer": true
+     },
+     {
+      "text": "Công suất toả nhiệt trên $R$ tính bằng $P=I_0^2R$.",
+      "answer": false
+     },
+     {
+      "text": "Số chỉ của ampe kế xoay chiều là giá trị cực đại $I_0$ của dòng điện.",
+      "answer": false
+     }
+    ],
+    "explanation": "Theo bẫy 1, công suất và nhiệt tính theo giá trị hiệu dụng: $P=I^2R=\\dfrac{I_0^2R}{2}$. Ampe kế xoay chiều chỉ giá trị hiệu dụng, không phải giá trị cực đại.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Định nghĩa theo nhiệt, kết hợp trung bình của $\\cos^2$ bằng $\\dfrac{1}{2}$, cho đúng $I=\\dfrac{I_0}{\\sqrt{2}}$.",
+     "1": "Phần dương và phần âm của hàm cos đối xứng trong một chu kì nên trung bình của $i$ triệt tiêu.",
+     "2": "Dùng nhầm $I_0$ thay cho $I$; công suất trung bình là $I^2R=\\dfrac{I_0^2R}{2}$, chỉ bằng một nửa.",
+     "3": "Ampe kế xoay chiều chỉ giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt{2}}$, nhỏ hơn đỉnh sóng, nên coi số chỉ là $I_0$ là sai."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Dòng điện $i=I_0\\cos(\\omega t+\\varphi)$ chạy qua một điện trở $R$. Một học sinh phân loại các giá trị của dòng điện này như sau.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Cường độ hiệu dụng là $I=\\dfrac{I_0}{\\sqrt{2}}$.",
+      "answer": true
+     },
+     {
+      "text": "Giá trị trung bình của $i$ trong một chu kì bằng 0.",
+      "answer": true
+     },
+     {
+      "text": "Công suất toả nhiệt trên $R$ tính bằng $P=I_0^2R$.",
+      "answer": false
+     },
+     {
+      "text": "Số chỉ của ampe kế xoay chiều là giá trị cực đại $I_0$ của dòng điện.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo định nghĩa dựa trên tác dụng nhiệt, với dòng hình sin $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nửa chu kì dương và nửa chu kì âm đối xứng nên trung bình của $i$ trong một chu kì bằng 0.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công suất toả nhiệt tính theo giá trị hiệu dụng: $P = I^2R = \\dfrac{I_0^2R}{2}$, chứ không phải $I_0^2R$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ampe kế xoay chiều chỉ giá trị hiệu dụng $I = \\dfrac{I_0}{\\sqrt2}$, chứ không phải $I_0$.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Định nghĩa theo nhiệt, kết hợp trung bình của $\\cos^2$ bằng $\\dfrac{1}{2}$, cho đúng $I=\\dfrac{I_0}{\\sqrt{2}}$.",
+     "1": "Phần dương và phần âm của hàm cos đối xứng trong một chu kì nên trung bình của $i$ triệt tiêu.",
+     "2": "Dùng nhầm $I_0$ thay cho $I$; công suất trung bình là $I^2R=\\dfrac{I_0^2R}{2}$, chỉ bằng một nửa.",
+     "3": "Ampe kế xoay chiều chỉ giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt{2}}$, nhỏ hơn đỉnh sóng, nên coi số chỉ là $I_0$ là sai."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1544932,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp bốn ý trong một đoạn, không có nhãn \"a) Đúng.\"…\"d) Sai.\" cho từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Ổ điện trong một gia đình ghi 220 V – 50 Hz.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "220 V là giá trị hiệu dụng của điện áp.",
+      "answer": true
+     },
+     {
+      "text": "Điện áp cực đại giữa hai lỗ ổ cắm là $U_0=220\\sqrt{2}$ V.",
+      "answer": true
+     },
+     {
+      "text": "Tần số góc của điện áp được tính bằng $\\omega=\\dfrac{2\\pi}{f}$.",
+      "answer": false
+     },
+     {
+      "text": "Dòng điện do ổ cắm cung cấp đổi chiều $f$ lần mỗi giây.",
+      "answer": false
+     }
+    ],
+    "explanation": "Số ghi trên ổ điện là giá trị hiệu dụng, đỉnh bằng $U\\sqrt{2}$. Tần số góc là $\\omega=2\\pi f$, và dòng điện đổi chiều $2f$ lần mỗi giây.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Số ghi trên ổ điện và trên thiết bị luôn là giá trị hiệu dụng.",
+     "1": "Đỉnh bằng giá trị hiệu dụng nhân $\\sqrt{2}$, khoảng 311 V, nên khẳng định này không thể sai.",
+     "2": "Đảo phép tính: tần số góc là $\\omega=2\\pi f$, với 50 Hz cho $100\\pi$ rad/s.",
+     "3": "Mỗi chu kì dòng đổi chiều 2 lần nên mỗi giây đổi chiều $2f=100$ lần, không phải $f$ lần."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "question": "Ổ điện trong một gia đình ghi 220 V – 50 Hz.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "220 V là giá trị hiệu dụng của điện áp.",
+      "answer": true
+     },
+     {
+      "text": "Điện áp cực đại giữa hai lỗ ổ cắm là $U_0=220\\sqrt{2}$ V.",
+      "answer": true
+     },
+     {
+      "text": "Tần số góc của điện áp được tính bằng $\\omega=\\dfrac{2\\pi}{f}$.",
+      "answer": false
+     },
+     {
+      "text": "Dòng điện do ổ cắm cung cấp đổi chiều $f$ lần mỗi giây.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Số ghi trên ổ điện là giá trị hiệu dụng của điện áp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U_0 = U\\sqrt2 = 220\\sqrt2 \\approx 311$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tần số góc $\\omega = 2\\pi f = 100\\pi$ rad/s, chứ không phải $\\dfrac{2\\pi}{f}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mỗi chu kì dòng điện đổi chiều 2 lần nên mỗi giây đổi chiều $2f = 100$ lần, chứ không phải $f$ lần.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Số ghi trên ổ điện và trên thiết bị luôn là giá trị hiệu dụng.",
+     "1": "Đỉnh bằng giá trị hiệu dụng nhân $\\sqrt{2}$, khoảng 311 V, nên khẳng định này không thể sai.",
+     "2": "Đảo phép tính: tần số góc là $\\omega=2\\pi f$, với 50 Hz cho $100\\pi$ rad/s.",
+     "3": "Mỗi chu kì dòng đổi chiều 2 lần nên mỗi giây đổi chiều $2f=100$ lần, không phải $f$ lần."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1548994,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng, chốt \"Chọn <b>B</b>\" lẫn trong đoạn, không có \"Sai vì\" cho nhiễu 311 V, 156 V, 440 V; đề viết \"cos\" trơn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "311 V.",
+     "220 V.",
+     "156 V.",
+     "440 V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp tức thời giữa hai đầu đoạn mạch điện xoay chiều là $u=311\\cos100\\pi t \\left( V \\right)$. Giá trị hiệu dụng của điện áp đó là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{U_0}{\\sqrt2}=\\dfrac{311}{\\sqrt2}\\approx220$ V. Chọn <b>B</b>.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "311 V.",
+     "220 V.",
+     "156 V.",
+     "440 V."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp tức thời giữa hai đầu đoạn mạch điện xoay chiều là $u=311\\cos100\\pi t$ (V). Giá trị hiệu dụng của điện áp đó là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều hình sin có giá trị hiệu dụng $U=\\dfrac{U_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$U_0 = 311$ V nên $U=\\dfrac{311}{\\sqrt2}\\approx220$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (311 V) là $U_0$, chưa chia $\\sqrt2$; C (156 V) là $\\dfrac{U_0}{2}$, chia 2 thay vì $\\sqrt2$; D (440 V) là $U_0\\sqrt2$, nhân thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549011,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề có thẻ <strong>.</strong> thừa, \"cos\" trơn, \"(A)\" trong công thức; lời giải một câu, không nêu vì sao loại i/√2 và i√2.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$I=\\frac{i}{\\sqrt{2}}$.",
+     "$I=\\frac{I_{0}}{\\sqrt{2}}$.",
+     "$I=I_{0}\\sqrt{2}$.",
+     "$I=i\\sqrt{2}$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cho dòng điện xoay chiều có biểu thức: $i=I_{0}cos(\\omega t+\\varphi_{i})(A)$<strong>.</strong> Giá trị hiệu dụng của dòng điện xoay chiều được xác định bởi biểu thức nào?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng của dòng điện xoay chiều hình sin: $I=\\dfrac{I_0}{\\sqrt2}$. Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "$I=\\frac{i}{\\sqrt{2}}$.",
+     "$I=\\frac{I_{0}}{\\sqrt{2}}$.",
+     "$I=I_{0}\\sqrt{2}$.",
+     "$I=i\\sqrt{2}$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Cho dòng điện xoay chiều có biểu thức $i=I_0\\cos(\\omega t+\\varphi_i)$ (A). Giá trị hiệu dụng của dòng điện được xác định bởi biểu thức nào?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng của dòng điện xoay chiều hình sin là hằng số, bằng cường độ cực đại chia $\\sqrt2$: $I=\\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D dùng giá trị tức thời $i$ biến đổi theo thời gian, trong khi giá trị hiệu dụng không đổi; C nhân $\\sqrt2$ thay vì chia, cho $I \\gt I_0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549193,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "u và i cùng pha nên đáp án 440 W đúng; lời giải dùng cosφ, không có \"Sai vì\" và dòng \"Chọn B.\"; đề viết \"\\cdot cos\", phương án thiếu dấu chấm.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "110 W",
+     "440 W",
+     "880 W",
+     "220 W"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt điện áp $u=220\\sqrt{2}\\cdot cos\\left( 100\\pi t \\right)\\left( V \\right)$ vào hai đầu của đoạn mạch thì cường độ dòng điện trong đoạn mạch là $ i=2\\sqrt{2}\\cdot cos\\left( 100\\pi t \\right)\\left( A \\right)$. Công suất tiêu thụ của đoạn mạch là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$u$ và $i$ cùng pha nên $\\cos\\varphi=1$; $U=220$ V, $I=2$ A.</p><p class=\"text-base leading-relaxed my-2\">$P=UI\\cos\\varphi=220\\cdot2\\cdot1=440$ W.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 1,
+    "options": [
+     "110 W",
+     "440 W",
+     "880 W",
+     "220 W"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt điện áp $u=220\\sqrt{2}\\cos(100\\pi t)$ (V) vào hai đầu một đoạn mạch thì cường độ dòng điện trong đoạn mạch là $i=2\\sqrt{2}\\cos(100\\pi t)$ (A). Công suất tiêu thụ của đoạn mạch là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp và dòng điện cùng pha nên đoạn mạch tiêu thụ điện như một điện trở: $P = UI$ với $U$, $I$ là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">$U = \\dfrac{220\\sqrt2}{\\sqrt2} = 220$ V; $I = \\dfrac{2\\sqrt2}{\\sqrt2} = 2$ A; $P = 220\\cdot2 = 440$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (880 W) là $U_0I_0$, dùng giá trị cực đại; D (220 W) là $\\dfrac{U_0I_0}{4}$, chia 2 cho mỗi đại lượng thay vì chia $\\sqrt2$; A (110 W) không đúng vì chỉ bằng $\\dfrac{1}{4}$ của $UI = 440$ W.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549195,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng, không có \"Sai vì\" cho nhiễu 4500 kWh, 16,2 kWh, 16200 kWh và dòng \"Chọn A.\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "4,5 kWh",
+     "4500 kWh",
+     "16,2 kWh",
+     "16200 kWh"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt điện áp xoay chiều vào hai đầu một đoạn mạch thì công suất tiêu thụ của đoạn mạch là 750 W. Trong khoảng thời gian 6 giờ, điện năng mà đoạn mạch tiêu thụ là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng $A=Pt=0{,}75\\ \\text{kW}\\cdot6\\ \\text{h}=4{,}5$ kWh.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "4,5 kWh",
+     "4500 kWh",
+     "16,2 kWh",
+     "16200 kWh"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt điện áp xoay chiều vào hai đầu một đoạn mạch thì công suất tiêu thụ của đoạn mạch là 750 W. Trong khoảng thời gian 6 giờ, điện năng mà đoạn mạch tiêu thụ là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ bằng công suất nhân thời gian: $A = Pt$; đổi $P$ ra kW và $t$ ra giờ để có kWh.</p><p class=\"text-base leading-relaxed my-2\">$A = 0{,}75\\ \\text{kW}\\cdot6\\ \\text{h} = 4{,}5$ kWh.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (4500 kWh) giữ $P = 750$ W mà ghi kWh, quên đổi W ra kW; C (16,2 kWh) lấy $750\\cdot6\\cdot3600 = 16{,}2.10^6$ J rồi nhầm MJ thành kWh; D (16200 kWh) mắc cả hai lỗi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549197,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề có thẻ <strong> </strong> rỗng, \"100Ω\" dính, \"cos\" trơn; lời giải không có \"Sai vì\" và \"Chọn A.\".",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "200 W.",
+     "100 W.",
+     "400 W.",
+     "50 W."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\"><strong> </strong>Một dòng điện có cường độ $i=2cos\\left( 100\\pi t \\right)\\left( A \\right)$ chạy qua đoạn mạch chỉ có điện trở 100Ω. Công suất tiêu thụ của đoạn mạch là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$I_0=2$ A</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\sqrt{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">$P=I^2R=2\\cdot100=200$ W.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
+    "answer": 0,
+    "options": [
+     "200 W.",
+     "100 W.",
+     "400 W.",
+     "50 W."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện có cường độ $i=2\\cos(100\\pi t)$ (A) chạy qua đoạn mạch chỉ có điện trở $100\\ \\Omega$. Công suất tiêu thụ của đoạn mạch là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất toả nhiệt trên điện trở tính theo cường độ hiệu dụng: $P = I^2R$ với $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0 = 2$ A nên $I = \\sqrt2$ A; $P = 2\\cdot100 = 200$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (400 W) dùng $I_0$ thay cho $I$; B (100 W) lấy $I = \\dfrac{I_0}{2} = 1$ A; D (50 W) không đúng vì chỉ bằng $\\dfrac{1}{4}$ giá trị đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}
