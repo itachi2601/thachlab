@@ -73,6 +73,8 @@ function GuestExam() {
 
   const [info, setInfo] = useState<Info | null>(null);
   const [infoError, setInfoError] = useState("");
+  const [infoNetError, setInfoNetError] = useState(false);
+  const [infoAttempt, setInfoAttempt] = useState(0);
   const [form, setForm] = useState({ name: "", mssv: "", lop: "" });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -87,17 +89,31 @@ function GuestExam() {
     void Promise.resolve().then(() => {
       if (alive) setRun(readStore(ma));
     });
-    void getSupabase()
-      .rpc("guest_exam_info", { p_code: ma })
-      .then(({ data, error: e }) => {
+    // Lỗi mạng/5xx ≠ mã sai (12/2026): trước đây gộp chung thành "Mã đề không đúng". Thử lại 2 lần
+    // (0,5 s · 1,5 s) rồi mới báo; lỗi mạng có nút Thử lại.
+    void (async () => {
+      const waits = [0, 500, 1500];
+      for (let i = 0; i < waits.length; i++) {
+        if (waits[i]) await new Promise((r) => setTimeout(r, waits[i]));
         if (!alive) return;
-        if (e || !data) setInfoError("Mã đề không đúng hoặc đã đóng. Vui lòng kiểm tra lại mã hoặc quét lại QR.");
-        else setInfo(data as Info);
-      });
+        const { data, error: e } = await getSupabase().rpc("guest_exam_info", { p_code: ma });
+        if (!alive) return;
+        if (!e) {
+          if (data) {
+            setInfoError("");
+            setInfoNetError(false);
+            setInfo(data as Info);
+          } else setInfoError("Mã đề không đúng hoặc đã đóng. Vui lòng kiểm tra lại mã hoặc quét lại QR.");
+          return;
+        }
+      }
+      setInfoNetError(true);
+      setInfoError("Không kết nối được máy chủ. Kiểm tra mạng rồi bấm Thử lại.");
+    })();
     return () => {
       alive = false;
     };
-  }, [ma]);
+  }, [ma, infoAttempt]);
 
   async function start() {
     setError("");
@@ -244,7 +260,22 @@ function GuestExam() {
   return (
     <main className="mx-auto max-w-md px-4 py-10">
       {infoError ? (
-        <p role="alert" className="text-danger">{infoError}</p>
+        <div role="alert">
+          <p className="text-danger">{infoError}</p>
+          {infoNetError ? (
+            <button
+              type="button"
+              onClick={() => {
+                setInfoError("");
+                setInfoNetError(false);
+                setInfoAttempt((n) => n + 1);
+              }}
+              className="mt-4 min-h-11 rounded-xl bg-primary px-5 text-sm font-semibold text-white"
+            >
+              Thử lại
+            </button>
+          ) : null}
+        </div>
       ) : !info ? (
         <p className="text-muted">Đang mở đề…</p>
       ) : (
