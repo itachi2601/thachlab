@@ -3,6 +3,9 @@
 Lịch sử các đợt migration đã chạy xong trên production, chuyển sang đây để STATE.md chỉ còn việc
 đang chờ/đang treo. Log chạy thực tế ở `scripts/logs/`, rollback ở `perf/rollback/`.
 
+## Migration — 04/12/2026 06:51 (đã chạy, log `scripts/logs/20261204-065148-20261204150000_nhom_thuyet_trinh.log`)
+- `20261204150000_nhom_thuyet_trinh` — nhóm thuyết trình theo lớp học phần: 4 bảng `course_group_*` + 18 hàm `nhom_tt_*` (15 RPC + 3 hàm phụ). Kiểm lại 4/12: 4/4 bảng bật RLS, 0 quyền bảng cho anon/authenticated, 0 hàm cấp cho anon. Giao diện deploy 06:53 cùng ngày; đã sinh lại DATABASE.md + DATABASE-RPC.md. Rollback: khối ghi chú cuối file migration.
+
 ## Migration — 03/12/2026 13:51 (đã chạy, log `scripts/logs/20261203-135138-20261203100000_cau_chum_dan_nhom.log`)
 - `20261203100000_cau_chum_dan_nhom` — câu chùm kiểu đề Bộ: exam_q_public/mistake_q_public giữ `dan` (+`nhom`, `noiCauTruoc`), question_content_hash bỏ nhom/noiCauTruoc (hash câu cũ không đổi), guest_exam_start xáo theo khối chùm. Thử trong giao dịch rollback trước; kiểm sau chạy 5/5 đạt. Giao diện deploy cùng ngày. Rollback: chạy lại định nghĩa cũ ghi cuối file migration.
 
