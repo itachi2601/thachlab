@@ -49,3 +49,26 @@ Phải sửa trước khi đưa lên (đợt sửa 2, giao phiên giao diện):
 - Chưa thử trên tivi thật; khoảng cách 4 m/7 m trong học thử chỉ mô phỏng bằng thu nhỏ ảnh.
 - Chưa mở bài thật trong trình chiếu (mới trang thử); tiêu đề trang thật có thể chiếm chỗ khác trang thử.
 - Dạy thử dựa trên đọc mã, chưa bấm thật: hành vi phím cách khi video đang giữ tiêu điểm cần thử.
+
+## Bàn giao 4/12/2026 — phiên sau làm tiếp từ đây
+
+**Hiện trạng**
+- `claude/trinh-chieu-chu-video-2a3ae9`, đầu nhánh `5e8ad6f695`: đợt sửa 2 (7 lỗi trong bảng trên) **đã code, CHƯA kiểm bằng bấm thật** (phiên hết hạn mức); chỉ `tsc` + ESLint sạch. Ảnh trong `docs/anh-trinh-chieu-2026-12/thu/` là ảnh TRƯỚC đợt sửa 2. Worktree của nhánh: `.claude/worktrees/ai-teaching-management-plan-06583c`.
+- `claude/clip-ban-ngang-16-9-03a8c6`, đầu nhánh `fe468f3828`: xong phần thử (cờ `--ngang`, 3 clip trên Storage, sổ clip).
+- Cả hai nhánh chưa vào `main`, chưa deploy, chưa ghi DB. Thầy chưa xem 3 clip ngang, chưa thử tivi thật, chưa quyết dựng cả kho.
+
+**Việc tiếp theo, đúng thứ tự**
+1. Trong worktree nhánh giao diện: `npm run dev`, mở `/dev/trinh-chieu-thu` ở 1920×1080 và 1366×768, bấm thật kiểm 7 lỗi:
+   lúc dừng thấy đủ A–D + nút Xem tiếp trong 100svh · video không bị cắt đáy (ngang và dọc) · phím cách = phát/dừng khi tiêu điểm trong khung, ←/→ không lật trang; ngoài khung vẫn lật trang ·
+   toàn màn hình (F) không bị thoát khi clip tự dừng · chọn rồi đổi đáp án được, chỉ hiện "Lớp chọn X" tới sau đoạn kết quả · nút "xem luôn" to, cạnh Xem tiếp · video không giật cỡ.
+   Chụp lại `sau-d`, `sau-e`, `sau-f`, `sau-h` + lúc dừng ở 1366×768, cập nhật `so-do.md`. So lại trang học sinh 375/1280 px (phải không đổi, hành vi chọn đáp án như cũ).
+2. Mở một bài thật có khung (ví dụ bài 7 hoặc 8 L12) trong trình chiếu bằng tài khoản giáo viên: tiêu đề trang thật có đẩy khung như trang thử không.
+3. Báo thầy lô duyệt kèm link: 3 mp4 ngang + ảnh sau sửa; thầy thử tivi thật và quyết (a) dựng cả kho, (b) clip dày chữ/`bay-*` để nguyên hay vẽ lại.
+4. Thầy đồng ý → gộp hai nhánh vào `main` (mỗi nhánh: `git merge origin/main` rồi `git push origin HEAD:main`), deploy code.
+5. Làm tiếp bước 4–8 của "Các bước triển khai" ở trên (dựng kho chạy đêm; ghi DB sau 22h).
+
+**Bẫy đã gặp**
+- `tai-clip-len-storage.mts … --ban ngang --apply` ghi đè khối `video` của JSON kho → `git checkout -- content/thi-nghiem/<id>.json` ngay sau khi tải.
+- Dữ liệu khung của bài thật nằm trong `data-khung` của HTML lưu DB, không đọc từ repo lúc chạy.
+- Số "% màn hình" phải đo sau khi trừ tiêu đề trang và thanh điều khiển; ước lượng ban đầu (41%) cao hơn thực tế.
+- Phiên nhánh dài dễ chạm hạn mức 5 giờ: yêu cầu commit sau mỗi lỗi sửa xong.
