@@ -1,0 +1,191 @@
+[
+ {
+  "id": 1544050,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Cả 4 ý đều Sai (a=0,1 m/s², v≈6,7 m/s, t≈17,1 s); ý c \"vận tốc khi lên dốc là 2,17\" không rõ thời điểm. Đổi b, c thành ý Đúng theo kết quả đúng, d Sai với 20 s (bỏ qua gia tốc, t = s/v₀).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chiếc xe khối lượng $1$ tấn bắt đầu lên một con dốc dài $100$ m, cao $25$ m với tốc độ ban đầu $5$ m/s. Lực phát động là $3250$ N, hệ số ma sát giữa bánh xe và mặt dốc là $\\dfrac{13}{50\\sqrt{15}}$. Lấy $g = 10$ m/s².</p>",
+   "statements": [
+    {
+     "text": "Phản lực của mặt dốc tác dụng lên xe có độ lớn $2500$ N.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của xe khi lên dốc là $0{,}1$ m/s².",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ của xe khi lên tới đỉnh dốc xấp xỉ $6{,}7$ m/s.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để xe lên hết dốc là $20$ s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dốc dài $100$ m, cao $25$ m nên $\\sin\\alpha = 0{,}25$, $\\cos\\alpha = \\dfrac{\\sqrt{15}}{4}$. Chọn chiều dương dọc dốc hướng lên, áp dụng định luật II Newton.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $N = mg\\cos\\alpha = 2500\\sqrt{15}\\approx 9682$ N chứ không phải $2500$ N ($2500$ N là $mg\\sin\\alpha$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $F_{ms} = \\mu N = \\dfrac{13}{50\\sqrt{15}}\\cdot 2500\\sqrt{15} = 650$ N; $a = \\dfrac{F - F_{ms} - mg\\sin\\alpha}{m} = \\dfrac{3250 - 650 - 2500}{1000} = 0{,}1$ m/s².</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v^2 = v_0^2 + 2as = 25 + 2\\cdot 0{,}1\\cdot 100 = 45$, $v\\approx 6{,}7$ m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t = \\dfrac{v - v_0}{a} = \\dfrac{6{,}71 - 5}{0{,}1}\\approx 17{,}1$ s chứ không phải $20$ s ($20$ s là $\\dfrac{s}{v_0}$, bỏ qua gia tốc).</p>",
+   "distractorNotes": {
+    "0": "2500 N là mg·sinα, nhầm thành phần dọc dốc với phản lực.",
+    "3": "20 s là s/v₀, coi xe chuyển động đều."
+   }
+  }
+ },
+ {
+  "id": 1544061,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Thiếu yêu cầu làm tròn, đơn vị viết trong $…$ (\"$1,5 m,$\", \"$0,5 m/s.$\"); μ = tanα = 0,75 đúng; lời giải thiếu dòng Đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật trượt đều từ đỉnh xuống chân một mặt phẳng nghiêng cao $1{,}5$ m với tốc độ $0{,}5$ m/s. Sau $5$ s thì vật đến chân mặt phẳng nghiêng. Hệ số ma sát giữa vật và mặt phẳng nghiêng bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?</p> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" role=\"img\" font-family=\"system-ui,sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><defs><marker id=\"a1544061\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"currentColor\" stroke=\"none\"/></marker><marker id=\"a1544061b\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#2563eb\" stroke=\"none\"/></marker><marker id=\"a1544061r\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,1 L10,5 L0,9 z\" fill=\"#dc2626\" stroke=\"none\"/></marker></defs><polygon points=\"40,205 247.6,205 247.6,48.5\" fill=\"currentColor\" fill-opacity=\".06\"/><line x1=\"52\" y1=\"205\" x2=\"42\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"64\" y1=\"205\" x2=\"54\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"76\" y1=\"205\" x2=\"66\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"88\" y1=\"205\" x2=\"78\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"100\" y1=\"205\" x2=\"90\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"112\" y1=\"205\" x2=\"102\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"124\" y1=\"205\" x2=\"114\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"136\" y1=\"205\" x2=\"126\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"148\" y1=\"205\" x2=\"138\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"160\" y1=\"205\" x2=\"150\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"172\" y1=\"205\" x2=\"162\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"184\" y1=\"205\" x2=\"174\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"196\" y1=\"205\" x2=\"186\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"208\" y1=\"205\" x2=\"198\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"220\" y1=\"205\" x2=\"210\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"232\" y1=\"205\" x2=\"222\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><line x1=\"244\" y1=\"205\" x2=\"234\" y2=\"215\" stroke-width=\"1\" opacity=\".5\"/><g transform=\"translate(206.1,79.8) rotate(-37)\"><rect x=\"-28.0\" y=\"-34\" width=\"56\" height=\"34\" rx=\"3\" fill=\"#f59e0b\" fill-opacity=\".25\"/></g><line x1=\"176.0\" y1=\"39.9\" x2=\"128.1\" y2=\"76.0\" stroke=\"#2563eb\" stroke-width=\"2.5\" marker-end=\"url(#a1544061b)\"/><text x=\"124.1\" y=\"68.0\" text-anchor=\"start\" fill=\"#2563eb\" stroke=\"none\">x</text><path d=\"M92,205 A52 52 0 0 0 81.5 173.7\" stroke-width=\"1.5\"/><text x=\"102.0\" y=\"197.0\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\"> </text><line x1=\"263.6\" y1=\"48.5\" x2=\"263.6\" y2=\"205.0\" stroke=\"currentColor\" stroke-width=\"1.5\" marker-start=\"url(#a1544061)\" marker-end=\"url(#a1544061)\"/><text x=\"271.6\" y=\"131.8\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">h = 1,5 m</text></svg>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quãng đường vật đi trên mặt phẳng nghiêng (chiều dài dốc) là: $L = v\\cdot t = 0{,}5 \\cdot 5 = 2{,}5\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Góc nghiêng $\\alpha$ thỏa mãn: $\\sin\\alpha = \\dfrac{h}{L} = \\dfrac{1{,}5}{2{,}5} = 0{,}6$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\cos\\alpha = \\sqrt{1-\\sin^2\\alpha} = \\sqrt{1-0{,}36} = 0{,}8$.</p><p class=\"text-base leading-relaxed my-2\">Vật trượt đều nên gia tốc bằng 0. Chọn trục Ox dọc theo mặt phẳng nghiêng, chiều dương hướng xuống, trục Oy vuông góc với mặt phẳng nghiêng. Áp dụng định luật II Newton: $\\vec{P} + \\vec{N} + \\vec{F}_{ms} = m\\vec{a} = \\vec{0}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên Oy: $N = P\\cos\\alpha = mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên Ox: $P\\sin\\alpha - F_{ms} = 0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow mg\\sin\\alpha = \\mu N = \\mu mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mu = \\dfrac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha = \\dfrac{0{,}6}{0{,}8} = 0{,}75$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,75.</p>"
+  }
+ },
+ {
+  "id": 1544062,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"khối lượng m\" chưa trong $…$, \"μ.\" dư dấu, yêu cầu làm tròn viết không chuẩn; μ = tan30° ≈ 0,58 đúng; lời giải kết bằng \"Kết luận\" thay vì Đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trên mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang, một viên gạch khối lượng $m$ trượt xuống. Để viên gạch trượt xuống đều thì hệ số ma sát trượt $\\mu$ giữa viên gạch và mặt phẳng nghiêng bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn trục Ox song song mặt phẳng nghiêng, hướng xuống dốc; trục Oy vuông góc mặt phẳng nghiêng, hướng lên. Các lực tác dụng lên viên gạch: trọng lực $\\vec{P}$, phản lực $\\vec{N}$ và lực ma sát trượt $\\vec{F_{ms}}$ (ngược chiều chuyển động).</p>\n<p class=\"text-base leading-relaxed my-2\">Viên gạch trượt đều nên gia tốc bằng 0. Theo định luật II Newton: $\\vec{P}+\\vec{N}+\\vec{F_{ms}}=\\vec{0}$.</p>\n<p class=\"text-base leading-relaxed my-2\">Chiếu lên Oy: $N-mg\\cos\\alpha=0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N=mg\\cos\\alpha$.</p>\n<p class=\"text-base leading-relaxed my-2\">Chiếu lên Ox: $mg\\sin\\alpha-F_{ms}=0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_{ms}=mg\\sin\\alpha$.</p>\n<p class=\"text-base leading-relaxed my-2\">Với ma sát trượt: $F_{ms}=\\mu N=\\mu mg\\cos\\alpha$.</p>\n<p class=\"text-base leading-relaxed my-2\">Suy ra: $\\mu mg\\cos\\alpha=mg\\sin\\alpha$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mu=\\tan\\alpha$.</p>\n<p class=\"text-base leading-relaxed my-2\">Thay số: $\\mu=\\tan 30^\\circ =\\dfrac{\\sqrt{3}}{3}\\approx 0,58$.</p>\n<p class=\"text-base leading-relaxed my-2\">Đáp số: 0,58.</p>"
+  }
+ },
+ {
+  "id": 1544063,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"g = 10 m/s$^{2}$\", \"$\\mu=0,3.$\" và yêu cầu làm tròn viết chưa chuẩn, mở đầu \"Hãy xác định\"; a ≈ 2,4 m/s² đúng; lời giải kết bằng \"Kết luận\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật trượt xuống trên mặt phẳng nghiêng góc $\\alpha = 30^\\circ$ so với phương ngang, hệ số ma sát giữa vật và mặt phẳng nghiêng là $\\mu = 0{,}3$. Lấy $g = 10$ m/s². Gia tốc của vật bằng bao nhiêu m/s² (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn trục Ox song song mặt phẳng nghiêng, hướng xuống dốc; trục Oy vuông góc mặt phẳng nghiêng. Vật chịu trọng lực $\\vec{P}$, phản lực $\\vec{N}$ và lực ma sát trượt $\\vec{F_{ms}}$ (ngược chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $\\vec{P}+\\vec{N}+\\vec{F_{ms}}=m\\vec{a}$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên Oy: $N-P\\cos\\alpha=0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N=mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Lực ma sát trượt: $F_{ms}=\\mu N=\\mu mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên Ox: $mg\\sin\\alpha-\\mu mg\\cos\\alpha=ma$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=g(\\sin\\alpha-\\mu\\cos\\alpha)$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $g=10$ m/s$^2$, $\\alpha=30^\\circ$, $\\mu=0,3$:</p><p class=\"text-base leading-relaxed my-2\">$a=10(\\sin 30^\\circ -0,3\\cos 30^\\circ)=10(0,5-0,3\\cdot 0,866)\\approx 10\\cdot 0,2402\\approx 2,4$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,4 m/s².</p>"
+  }
+ },
+ {
+  "id": 1544064,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề không nêu đơn vị kết quả, dữ kiện viết lộn xộn (\"$ v_{o} = 0, \\mu = 0,1?$\", \"$m = 0,4 kg$\"); v ≈ 2,88 m/s đúng; lời giải kết bằng \"Kết luận\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật khối lượng $m = 0{,}4$ kg trượt không vận tốc đầu từ đỉnh một mặt phẳng nghiêng dài $1$ m, cao $50$ cm. Hệ số ma sát giữa vật và mặt phẳng nghiêng là $\\mu = 0{,}1$. Lấy $g = 10$ m/s². Tốc độ của vật tại chân mặt phẳng nghiêng là bao nhiêu m/s (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn hệ quy chiếu gắn với mặt đất, gốc thế năng tại chân dốc. Vật trượt không vận tốc đầu ($v_0 = 0$) nên áp dụng định lí động năng: độ biến thiên động năng bằng tổng công của trọng lực và lực ma sát.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta W_d = A_P + A_{ms}$</p><p class=\"text-base leading-relaxed my-2\">Góc nghiêng: $\\sin\\alpha = \\dfrac{h}{\\ell} = \\dfrac{0,5}{1} = 0,5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\alpha = 30^\\circ$, do đó $\\cos\\alpha = \\dfrac{\\sqrt{3}}{2} \\approx 0,866$.</p><p class=\"text-base leading-relaxed my-2\">Công của trọng lực: $A_P = mgh = 0,4 \\cdot 10 \\cdot 0,5 = 2\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Công của lực ma sát (ngược chiều chuyển động): $A_{ms} = -\\mu mg\\cos\\alpha \\cdot \\ell = -0,1 \\cdot 0,4 \\cdot 10 \\cdot 0,866 \\cdot 1 \\approx -0,346\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Định lí động năng: $\\dfrac{1}{2}mv^2 - 0 = mgh - \\mu mg\\cos\\alpha\\cdot\\ell$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{1}{2}mv^2 = 2 - 0,346 = 1,654\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v^2 = \\dfrac{2 \\cdot 1,654}{0,4} \\approx 8,268\\ \\text{(m/s)}^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\sqrt{8,268} \\approx 2,8754\\ \\text{m/s} \\approx 2,88\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,88 m/s.</p>"
+  }
+ },
+ {
+  "id": 1551538,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý định nghĩa phép phân tích lực với #685310 (lô 01, giữ #685310); ngân hàng đã có 6 câu cùng ý."
+ },
+ {
+  "id": 1551545,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và nhiễu đạt (F sin, F/cos, F tan là nhầm lượng giác thật); lời giải chữ trơn một dòng, không bọc <p>, không có \"Sai vì\", không dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tích $\\vec F$ theo hai trục vuông góc: $\\vec F$ là cạnh huyền, thành phần theo $Ox$ là cạnh kề góc $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$F_x = F\\cos\\alpha$, còn $F_y = F\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $F\\sin\\alpha$ là thành phần theo $Oy$; $\\dfrac{F}{\\cos\\alpha}$ và $F\\tan\\alpha$ có thể lớn hơn $F$, trong khi cạnh góc vuông luôn nhỏ hơn cạnh huyền.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1551546,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề, hình và nhiễu đạt; lời giải chữ trơn không bọc <p>, thiếu \"Sai vì\" và dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tích trọng lực theo phương song song và vuông góc mặt dốc; góc giữa $\\vec P$ và phương vuông góc mặt dốc bằng góc nghiêng $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Thành phần dọc dốc đối diện góc $\\alpha$: $P_x = P\\sin\\alpha$ (dốc thoải $\\alpha\\to 0$ thì $P_x\\to 0$, hợp lí).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $P\\cos\\alpha$ là thành phần ép vuông góc vào dốc; $P\\tan\\alpha$ và $\\dfrac{P}{\\sin\\alpha}$ có thể lớn hơn $P$, không thể là thành phần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551554,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bối cảnh thí nghiệm lực kế trên ván, 2 đúng + 2 sai, đạt B8; lời giải gộp một dòng chữ trơn, không tách từng ý a)–d).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trọng lực phân tích thành $P_x = P\\sin\\alpha$ dọc ván (lực kế giữ cân bằng) và $P_y = P\\cos\\alpha$ ép vào ván.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Lực kế chỉ $P\\sin\\alpha$, mà $\\sin\\alpha\\lt 1$ khi $\\alpha\\lt 90^\\circ$ nên số chỉ nhỏ hơn $P$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Vật đứng yên nên lực kế cân bằng thành phần dọc ván $P\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thành phần ép vuông góc vào ván là $P\\cos\\alpha$ chứ không phải $P\\sin\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Góc tăng thì $\\sin\\alpha$ tăng nên số chỉ lực kế tăng chứ không giảm.</p>"
+  }
+ },
+ {
+  "id": 1551642,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và nhiễu đạt; lời giải một dòng chữ trơn, không bọc <p>, thiếu \"Sai vì\" và \"Chọn C.\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật nằm trên mặt nghiêng, theo phương vuông góc mặt nghiêng không có gia tốc nên áp lực bằng thành phần trọng lực vuông góc mặt nghiêng.</p><p class=\"text-base leading-relaxed my-2\">$N = P_y = mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $mg\\sin\\alpha$ là thành phần dọc dốc; $N = mg$ chỉ đúng trên mặt ngang; $mg\\tan\\alpha$ không phải thành phần nào của trọng lực.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1551645,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý biểu thức gia tốc trên dốc có ma sát với #1531863 (lô 02, giữ #1531863); câu này cho sẵn phương trình nên chỉ còn phép chia cho m."
+ },
+ {
+  "id": 1551646,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đề và nhiễu đạt; lời giải một dòng chữ trơn, không bọc <p>, thiếu \"Sai vì\" và dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hộp bắt đầu trượt khi thành phần dọc ván của trọng lực bằng lực ma sát nghỉ cực đại: $mg\\sin\\alpha = \\mu_n mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chia hai vế cho $mg\\cos\\alpha$: $\\mu_n = \\dfrac{\\sin\\alpha}{\\cos\\alpha} = \\tan\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\sin\\alpha$ là bỏ quên $\\cos\\alpha$ ở vế ma sát; $\\dfrac{1}{\\tan\\alpha}$ là đảo tử và mẫu khi chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1551651,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Bối cảnh, 4 ý (2 đúng + 2 sai) đạt; lời giải gộp một dòng chữ trơn, không tách từng ý.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tích trọng lực: $P_x = mg\\sin\\alpha$ dọc dốc hướng xuống, $P_y = mg\\cos\\alpha$ ép vào dốc.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $P_x = mg\\sin\\alpha$ kéo vật xuống dốc.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo phương vuông góc dốc không có gia tốc nên $N = P_y = mg\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Vật trượt xuống nên ma sát trượt ngược chiều chuyển động, hướng lên dốc chứ không hướng xuống.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $F_{ms} = \\mu mg\\cos\\alpha$; góc tăng thì $\\cos\\alpha$ giảm nên ma sát giảm chứ không tăng.</p>"
+  }
+ },
+ {
+  "id": 1553178,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng hoàn toàn #1551554 (cùng bối cảnh, cùng 4 ý, chỉ đổi thứ tự); giữ #1551554."
+ },
+ {
+  "id": 1553275,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng hoàn toàn #1551651 (cùng bối cảnh, cùng 4 ý, chỉ đổi thứ tự); giữ #1551651."
+ }
+]

@@ -1,0 +1,649 @@
+[
+ {
+  "id": 673668,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Nguyên lý hoạt động của máy cyclotron dùng để tăng tốc hạt mang điện như hình bên. Hai hộp rỗng I, II hình chữ D làm bằng đồng lá, hở ở phía cạnh thẳng, rất gần nhau, gọi là hai cực D. Giữa hai cạnh thẳng của hai cực có một điện trường, có thể đảo chiều nhờ dòng điện xoay chiều. Hai cực D đặt trong một từ trường độ lớn cảm ứng từ B (vách bằng đồng sẽ ngăn không cho điện trường xuyên vào hộp), có hướng vuông góc với mặt phẳng hình vẽ. Giả sử lúc đầu có một proton xuất phát từ một điểm rất gần với tâm S của máy cyclotron và đi vào hộp I đang mang điện âm. Lúc này, lực từ xuất hiện và làm cho proton chuyển động theo quỹ đạo nửa đường tròn trong hộp I. Sau đó, khi proton quay lại cạnh thẳng của hộp I thì nguồn điện đổi chiều, điện trường sẽ tăng tốc cho proton, proton đi vào hộp II<br>và lực từ lại làm nhiệm vụ như trên, nhưng do vận tốc của proton đã tăng nên bán kính của nửa đường tròn quỹ đạo lúc này lớn hơn trước. Người ta đã chứng minh được rằng, thời gian chuyển động của proton bên trong các hộp luôn không đổi, vì vậy chỉ cần đặt nguồn điện xoay chiều có chu kỳ bằng hai lần thời gian chuyển động của proton trong các hộp D thì proton sẽ được tăng tốc nhiều lần và thu được vận tốc lớn. Đến mép ngoài hộp D, proton được phóng ra ra ngoài như hình vẽ. Theo tính toán, bán kính quỹ đạo R của proton và tần số dao động fdd của dòng điện xoay chiều thỏa mãn các công thức:  $R=\\frac{mv}{Bq}$ và qB = 2πmfdd trong đó m, q, v lần lượt là khối lượng, điện tích, tốc độ của proton. Cho biết m = 1,67.$10^{-27}$ kg; q = 1,6.$10^{-19}$ C. Một máy cyclotron hoạt động với fdd = 12 MHz và bán kính quỹ đạo của proton lúc vừa ra khỏi hộp D là 53 cm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047213669-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Động năng của proton thu được khi ra khỏi máy là 8,3 MeV.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn của cảm ứng từ B trong máy cyclotron này là 0,5 T.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính chuyển động của proton là không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Lực làm tăng tốc cho proton khi đi qua khe giữa hai cực là lực từ.",
+     "answer": false
+    }
+   ],
+   "explanation": "a) đúng<br>Từ hai công thức đề bài cho: $v=\\frac{RqB}{m}$  và  $B=\\frac{2\\pi mf_{dd}}{q}$ , ta thay thế B vào công thức tính v để tìm biểu thức tính vận tốc của proton khi ra khỏi mép ngoài máy (đạt bán kính cực đại Rmax):<br>$v_{max}=\\frac{R_{max}.q}{m}.\\frac{2\\pi mf_{dd}}{q}=2\\pi R_{max}f_{dd}$<br>Thay số vào ta được:  $v_{max}=2\\pi .0,53.12.10^6\\approx 39,96.10^6m/s$<br>Động năng cực đại của proton khi ra khỏi máy là:<br>$W_d=\\frac{1}{2}mv_{max}^2=\\frac{1}{2}.1,67.10^{−27}.{\\left(39,96.10^6\\right)}^2\\approx 1,333.10^{−12}J$<br>Đổi sang đơn vị MeV:  $W_d\\approx \\frac{1,333.10^{−12}}{1,6.10^{−13}}\\approx 8,3MeV$<br>b) sai<br>Từ công thức $qB=2\\pi mf_{dd}$  , ta tính được độ lớn cảm ứng từ B cần thiết:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047213835-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>c) sai<br>thông tin từ đề bài: \"...do vận tốc của proton đã tăng nên bán kính của nửa đường tròn quỹ đạo lúc này lớn hơn trước\". Hơn nữa, dựa vào hệ thức  $R=\\frac{mv}{Bq}$  , vì tốc độ v tăng liên tục sau mỗi lần đi qua khe hở nên bán kính R cũng tăng theo tỉ lệ thuận. Quỹ đạo của hạt là một đường xoắn ốc mở rộng dần chứ không phải một đường tròn cố định.<br>d) sai<br>Tiếp tục khai thác thông tin đề bài: \"...điện trường sẽ tăng tốc cho proton...\". Trong máy cyclotron, lực từ đóng vai trò làm lực hướng tâm bẻ cong quỹ đạo của hạt (vì lực từ luôn vuông góc với vận tốc nên không sinh công, không làm thay đổi tốc độ). Lực điện trường xuất hiện tại khe hở giữa hai hộp D mới là lực sinh công dương để đẩy và làm tăng tốc độ của proton.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673913,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Sơ đồ đơn giản của một phổ kế khối lượng dùng để nghiên cứu các vi hạt mang điện được mô tả trên hình vẽ. Các vi hạt có khối lượng là m, độ lớn điện tích là q, có tốc độ ban đầu bằng không và được gia tốc qua một hiệu điện thế  $U=50$ kV, bay qua khe D vào trong một vùng từ trường đều có độ lớn cảm ứng từ  $B=1 T.$  Lực từ tác dụng lên các hạt này có độ lớn  $F=qvB$  và đóng vai trò lực hướng tâm làm cho hạt chuyển động tròn đều trong từ trường. Biết rằng trong suốt quá trình, hạt chỉ chuyển động trong một mặt phẳng. Sau khi chuyển động một nửa đường tròn, vi hạt sẽ va vào điểm H cách khe D một khoảng d.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047288424-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Lực từ trong phổ kế khối lượng làm thay đổi động năng của hạt.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính quỹ đạo của vi hạt phụ thuộc vào thương số  $\\frac{q}{m}$  của vi hạt đó.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian vi hạt chuyển động cho đến khi đến H phụ thuộc vào hiệu điện thế gia tốc U.",
+     "answer": false
+    },
+    {
+     "text": "Một proton có khối lượng  $1,67\\times 10^{−27}$ kg và điện tích  $1,6\\times 10^{−19}$  C  sẽ đến điểm H cách D một đoạn khoảng 64,6 mm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Vì hạt chuyển động tròn đều nên động năng không thay đổi.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Vì vi hạt được gia tốc bởi hiệu điện thế U nên động năng khi nó vào trong vùng có từ trường đều là</p><p class=\"text-base leading-relaxed my-2\">$W_d=\\frac{1}{2}mv^2=qU\\Rightarrow v=\\sqrt{\\frac{2qU}{m}}.$</p><p class=\"text-base leading-relaxed my-2\">Bán kính quỹ đạo của vi hạt có phụ thuộc thương số  $\\frac{q}{m}$ :</p><p class=\"text-base leading-relaxed my-2\">$F=qvB=m\\frac{v^2}{R}\\Rightarrow R=\\frac{mv}{qB}=\\frac{m\\sqrt{\\frac{2qU}{m}}}{qB}=\\sqrt{\\frac{2mU}{qB^2}}.$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Thời gian vi hạt chuyển động:  $t=\\frac{\\pi R}{v}=\\pi \\frac{\\sqrt{\\frac{2mU}{qB^2}}}{\\sqrt{\\frac{2qU}{m}}}=\\frac{\\pi m}{qB}\\notin U.$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Với một proton:</p><p class=\"text-base leading-relaxed my-2\">$d=2R=2\\sqrt{\\frac{2mU}{qB^2}}=2\\times \\sqrt{\\frac{2\\times 1,67\\times 10^{−27}\\times 50\\times 10^3}{1,6\\times 10^{−19}\\times 1^2}}\\approx 64,6 mm.$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673993,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Một bạn học sinh sử dụng bộ thí nghiệm như hình bên dưới để xác định độ lớn cảm ứng từ giữa hai nhánh của nam châm điện hình chữ U. Khung dây dẫn ABCD có đoạn AB = 4 cm được đặt nằm ngang trong vùng từ trường đều của nam châm điện hình chữ U và vuông góc với các đường sức từ (nằm ngang). Ban đầu, bạn điều chỉnh gia trọng để khi đòn cân cân bằng thì lực kế có giá trị bằng 0,01 N. Sau đó, thay đổi cường độ dòng điện chạy qua khung dây dẫn ABCD và theo dõi sự thay đổi giá trị của lực kế, thu được bảng số liệu sau:<br>Bỏ qua sự ảnh hưởng của từ trường Trái Đất tác dụng lên khung dây dẫn. Bỏ qua sự ảnh hưởng của từ trường của nam châm điện lên các cạnh BC, CD, DA của khung dây dẫn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047309991-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047310152-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi dòng điện chạy trong khung dây dẫn ABCD có chiều như hình vẽ, lực từ tác dụng lên đoạn AB có phương thẳng đứng, chiều từ trên xuống dưới.",
+     "answer": true
+    },
+    {
+     "text": "Khi cường độ dòng điện chạy trong khung dây dẫn ABCD bằng 1,3.10<sup>2</sup> A, lực từ tác dụng lên đoạn AB có độ lớn là 0,17 N.",
+     "answer": false
+    },
+    {
+     "text": "Từ số liệu thí nghiệm, ta xác định được độ lớn cảm ứng từ trung bình của từ trường đều giữa hai nhánh của nam châm điện xấp xỉ bằng 0,03 T.",
+     "answer": true
+    },
+    {
+     "text": "Khi cho khung dây dẫn ABCD kín chuyển động theo phương thẳng đứng ra khỏi vùng từ trường đều của nam châm điện thì trong khung dây xuất hiện dòng điện cảm ứng có chiều đi từ A đến B.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình, dòng điện trong đoạn AB chạy từ B đến A, cảm ứng từ nằm ngang hướng từ cực N sang cực S; quy tắc bàn tay trái cho lực từ thẳng đứng hướng xuống (số chỉ lực kế tăng khi $I$ tăng cũng phù hợp).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi chưa có dòng điện lực kế chỉ $F_0=0{,}01$ N; với $I=1{,}3\\cdot10^{2}$ A lực kế chỉ 0,17 N nên lực từ $F_t=0{,}17-0{,}01=0{,}16$ N, không phải 0,17 N.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. AB vuông góc với đường sức nên $B=\\dfrac{F-F_0}{Il}$ với $l=0{,}04$ m; bốn lần đo cho $B\\approx0{,}0292$; $0{,}0308$; $0{,}0319$; $0{,}0326$ T.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow B_{\\text{tb}}\\approx0{,}031$ T $\\approx0{,}03$ T.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi khung đi lên ra khỏi vùng từ trường, từ thông qua khung giảm; theo định luật Lenz, lực từ tác dụng lên dòng cảm ứng trong AB cản chuyển động, tức hướng xuống. Theo ý a, lực từ hướng xuống ứng với dòng điện chạy từ B đến A, nên dòng cảm ứng chạy từ B đến A, không phải từ A đến B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 677622,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Trong y học, để chẩn đoán các bệnh lý về mạch máu như: phát hiện tắc nghẽn hoặc hẹp động mạch, người ta sử dụng máy đo lưu lượng máu điện từ (Electromagnetic Blood Flowmeter). Cấu tạo của máy gồm hai thành phần chính: cuộn dây tạo ra từ trường đều vuông góc với dòng chảy của mạch máu; hai điện cực được gắn ở hai vị trí tiếp xúc với mô xung quanh<br>mạch máu để đo hiệu điện thế cảm ứng. Trong máu chứa nhiều ion và các hạt tích điện, nên khi máu chảy, các ion này di chuyển trong từ trường đều chịu tác dụng của lực từ có độ lớn  $F=|q|\\cdot v\\cdot B$  , có phương vuông góc với cảm ứng từ  $\\vec{B}$  và với vận tốc  $v$  của các hạt. Lực này làm cho các hạt điện tích dương và âm bị lệch về hai phía đối diện của mạch máu. Điều này tạo ra một hiệu điện thế cảm ứng giữa hai điện cực đặt tại thành mạch<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045752217-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Ưu điểm của máy đo lưu lượng máu điện từ là không xâm lấn, không can thiệp trực tiếp vào mạch máu",
+     "answer": true
+    },
+    {
+     "text": "Dưới tác dụng của từ trường, các hạt điện tích trong mạch máu được tăng tốc độ",
+     "answer": false
+    },
+    {
+     "text": "Nếu mạch máu ở động mạch chủ của một bệnh nhân có đường kính  $d=22 mm$  được đặt vào một từ trường có cảm ứng từ  $B=0,05 T$  khi đó hiệu điện thế giữa hai điện cực đo được là  $0,22mV$ . Tốc độ của dòng máu khi đó là  $0,2 m/s$",
+     "answer": true
+    },
+    {
+     "text": "Lưu lượng máu qua động mạch này của bênh nhân gần đúng bằng  $76 mℓ/s$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Ưu điểm của máy đo lưu lượng máu điện từ là không xâm lấn, không can thiệp trực tiếp vào mạch máu</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Bị đổi hướng và tốc độ không đổi</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">$U=Bvd\\Rightarrow 0,22\\cdot 10^{−3}=0,05\\cdot v\\cdot 22\\cdot 10^{−3}\\Rightarrow v=0,2 m/s$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}S=\\pi r^2=\\pi \\cdot {\\left(\\frac{d}{2}\\right)}^2=\\pi \\cdot {\\left(\\frac{22}{2}\\right)}^2=121\\pi \\left( mm^2\\right)$</p><p class=\"text-base leading-relaxed my-2\">$V=Sl=Svt\\Rightarrow \\frac{V}{t}=Sv=121\\pi \\cdot 10^{−6}\\cdot 0,2\\approx 76\\cdot 10^{−6} m^3/s=76ml/s$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475800,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Bạn Trang đã tiến hành thí nghiệm như hình để xác định cảm ứng từ  $B$  trong lòng của nam châm. Nam châm được đặt trên cân điện tử. PQ là một thanh cứng thẳng dẫn điện, đặt cố định nằm ngang, vuông góc với từ trường giữa các cực của nam châm và được nối với nguồn điện. Chiều dài của nam châm  $l=15 cm$ , coi từ trường trong lòng nam châm là đều, lực từ tác dụng lên phần thanh PQ ở bên ngoài nam châm là không đáng kể, tăng dần cường độ dòng điện I chạy trong dây PQ và ghi lại số chỉ m của cân, bạn Trang vẽ được đồ thị m theo I như hình vẽ. Dùng thước đo góc, bạn xác định được  $\\alpha =28^∘$ ; lấy  $g=9,8 m/s^2$<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045446593-hinh-3.webp\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Dòng điện có chiều từ Q đến P.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng của thanh cứng dẫn điện  $PQ$  là 80 g.",
+     "answer": false
+    },
+    {
+     "text": "Số chỉ của cân thay đổi là do lực từ tác dụng lên dây dẫn PQ mang dòng điện có cường độ dòng điện I thay đổi.",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn cảm ứng từ đo được trong lòng của nam châm là  $34,7mT$ . (kết quả được làm tròn đến chữ số hàng phần mười).",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">− Lý thuyết về lực từ tác dụng lên dây dẫn.</p><p class=\"text-base leading-relaxed my-2\">− Bài toán cân dòng điện.</p><p class=\"text-base leading-relaxed my-2\">− Phương trình của đồ thị:  $m=m_0+kI$</p><p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị ta thấy, khi dòng điện tăng lên thì số chỉ trên cân tăng lên do đó lực từ tác dụng lên dây dẫn có chiều hướng lên, áp dụng quy tắc bàn tay trái xác định được dòng điện có chiều từ P đến Q.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Không đủ dữ kiện để tính, 80g là khối lượng của nam châm.</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Số chỉ của cân thay đổi là do lực từ tác dụng lên nam châm.</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Độ lớn của lực từ bằng trọng lượng của phần khối lượng tăng thêm:</p><p class=\"text-base leading-relaxed my-2\">$\\left(m−m_0\\right)g=F\\Rightarrow m=m_0+\\frac{F}{g}=m_0+\\frac{Bℓ}{g}I$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Mà phương trình của đồ thị có dạng:  $m=m_0+kI$  với hệ số k = tanα.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow tan\\alpha =\\frac{Bℓ}{g}\\Rightarrow tan28^\\circ =\\frac{B.0,15}{9,8}\\Rightarrow B\\approx 34,74$</p><p class=\"text-base leading-relaxed my-2\">Vì khối lượng được tính theo đơn vị gam  $\\Rightarrow B\\approx 34,74\\left(mT\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475802,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B8_bon_y_cung_dap_an"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Mặt phẳng (P) phân chia không gian thành hai miền như hình vẽ. Miền (1) có từ trường đều  $\\vec{B_1}$  với các đường sức từ nằm ngang, vuông góc với mặt phẳng hình vẽ,độ lớn cảm ứng từ  $B_1=0,2T$ . Miền (2) có từ trường đều  $\\vec{B_2}$  cùng hướng với  $\\vec{B_1}$  có độ lớn  $B_2=0,5B_1$ . Một điện tích  $q=10^{−4}C$ , khối lượng  $10^{−5} g$  ban đầu ở điểm M trên mặt phẳng  $\\left(P\\right)$ . Tại thời điểm  $t=0$ , điện tích được truyền một vận tốc ban đầu  $v_0$  vuông góc với mặt phẳng  $\\left(P\\right)$  và hướng vào miền (1) với<br>tốc độ là  $4.10^4 m/s$ . Lực từ tác dụng lên điện tích có độ lớn  $F=Bv\\left|q\\right|$ , có phương vuông góc với cảm ứng từ  $B$  và vận tốc  $v$ . Đến thời điểm  $t_1$  điện tích quay trở lại mặt phẳng  $\\left(P\\right)$  lần thứ nhất tại điểm N. Bỏ qua tác dụng của trọng lực.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045447152-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Đến thời điểm  $t_2=2\\pi .10^{−3}s$  thì điện tích quay trở lại mặt phẳng  $\\left(P\\right)$  tại điểm M.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách  $MN=40 m$ .",
+     "answer": true
+    },
+    {
+     "text": "Động năng của điện tích trên là không đổi khi đi trong miền (1) và miền (2).",
+     "answer": true
+    },
+    {
+     "text": "Lực từ tác dụng lên điện tích khi nó chuyển động trong miền (1) có độ lớn 8 N.",
+     "answer": true
+    }
+   ],
+   "explanation": "Phương pháp:<br>− Điện tích chịu tác dụng của lực từ có tác dụng làm cho điện tích chuyển động theo quỹ đạo là đường tròn,<br>lực từ đóng vai trò là lực hướng tâm:  $F_{ht}=m\\frac{v^2}{R}$<br>− Chu kì quay của điện tích:  $T=\\frac{2\\pi R}{v}$<br>b) đúng<br>Điện tích chịu tác dụng của lực  $\\vec{F}$  có phương nằm ngang hướng sang phải làm điện tích này chuyển động theo quỹ đạo tròn.<br>Lực từ đóng vai trò là lực hướng tâm:<br>$F=F_{ht}\\Rightarrow Bv\\left|q\\right|=m\\frac{v^2}{R}\\Rightarrow R=\\frac{mv}{B\\left|q\\right|}\\left(1\\right)$<br>Khi điện tích quay trở lại mặt phẳng (P) có nghĩa :<br>$\\begin{aligned}\\end{aligned}MN=2R=2.\\frac{mv}{B\\left|q\\right|}=2.\\frac{10^{−5}.10^{−3}.4.10^4}{0,2.10^{−4}}=40\\left(m\\right)$<br>⟶ b đúng.<br>a) đúng<br>Chu kì của điện tích trong vùng từ trường B1:  $T_1=\\frac{2\\pi R_1}{v}$  T<br>Chu kì của điện tích trong vùng từ trường B2  $T_2=\\frac{2\\pi R_2}{v}$<br>Ở thời điểm t1 điện tích quay về mặt phẳng (P) tại N và đi vào vùng từ trường B2 có B2 = 0,5B1(2)<br>Từ (1) và (2)  $\\Rightarrow$  R2 tăng gấp hai lần khi chuyển động ở vùng B1.<br>Xét quá trình chuyển động của điện tích từ t = 0 đến khi quay trở lại M:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045447423-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>+ Từ t = 0 đến $t_1$: điện tích đi trong vùng B1 từ M đến N với bán kính $R_1$ = 20(m)<br>+ Từ t1 → t/: điện tích đi trong vùng B2 từ N đến P với bán kính $R_2$ = 40(m)<br>+ Từ t/ → $t_2$ : điện tích đi trong vùng B1 từ P đến M với bán kính $R_1$ = 20(m)<br>Vậy thời gian điện tích quay trở lại mặt phẳng (P) tại điểm M là:<br>$\\begin{aligned}\\end{aligned}t=\\frac{T_1}{2}+\\frac{T_2}{2}+\\frac{T_1}{2}=T_1+\\frac{T_2}{2}=\\frac{2\\pi R_1}{v}+\\frac{1}{2}\\frac{2\\pi R_2}{v}$<br>Thay số vào ta được:  $t=\\frac{2\\pi .20}{4.10^4}+\\frac{1}{2}.\\frac{2\\pi .40}{4.10^4}=2\\pi .10^{−3}\\left(s\\right)$<br>c) đúng<br>Điện tích chuyển động với tốc độ không đổi trong hai miền B1 và B2 nên động năng của nó không thay đổi.<br>d) đúng<br>Lực từ tác dụng lên điện tích khi nó chuyển động trong miền (1) có độ lớn:<br>$F=Bv\\left|q\\right|=0,2.4.10^4.10^{−4}=0,8\\left(N\\right)$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476131,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Một đoạn dây dẫn AB được treo trên những sợi dây đồng mảnh, nhẹ, không dãn, và được kết nối với nguồn điện một chiều như hình vẽ bên. Ngay sát bên phải của đoạn dây dẫn là cực bắc của nam châm vĩnh cửu. Ở vị trí của đoạn dây, các đường sức từ do nam châm gây ra có phương nằm ngang. Thanh trượt biến trở được di chuyển nhẹ nhàng sang bên trái.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045592128-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Điện trở của biến trở tăng dần.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ dòng điện chạy qua đoạn dây dẫn AB giảm dần.",
+     "answer": false
+    },
+    {
+     "text": "Lực từ tác dụng vào dây dẫn AB có độ lớn giảm dần.",
+     "answer": false
+    },
+    {
+     "text": "Lực căng của các sợi dây treo dây dẫn AB giảm dần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045592330-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Điều chỉnh biến trở sang bên trái làm cho R giảm.<br>Dòng điện có chiều đi từ A đến B<br>a) sai<br>Thanh trượt biến trở được di chuyển nhẹ nhàng sang bên trái → Điện trở của biến trở giảm dần (kiến thức lớp 11)<br>b) sai<br>Điện trở của biến trở giảm  $\\Rightarrow$  Cường độ dòng điện chạy qua đoạn dây dẫn AB tăng.<br>c) sai<br>$F=B.I.ℓ$<br>$R↓\\Rightarrow I↑\\Rightarrow F↑$<br>d) đúng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045592578-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Xác định lực từ: Lực từ hướng lên ngược hướng với trọng lực (trọng lực hướng xuống làm dây căng)<br>$T+T_{tu}=P$<br>$T↓\\Rightarrow F_t↑$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479091,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Để nghiên cứu và ứng dụng các hạt vật chất nhỏ hơn nguyên tử,người ta thường sử dụng máy cyclotron (hình vẽ). Máy này hoạt động dựa trên nguyên tắc kết hợp điện trường và từ trường để làm tăng tốc các hạt điện tích chuyển động.Máy cyclotron có hai hộp rỗng hình chữ D (hai cực D1 và D2) làm bằng đồng ghép với nhau thành một hình tròn được đặt trong chân không từ trường đều có cảm ứng từ B vuông góc với mặt hộp. Hai cạnh thẳng đứng của các hộp D không đặt sát nhau mà cách nhau một khoảng hẹp,ở giữa khoảng<br>hẹp có một điện trường E. Điện tích phóng ra ở gần tâm máy được tăng tốc trực tiếp bởi lực điện khi đi qua điện trường giữa hai hộp D và được lực từ làm cho chuyển động tròn trong hộp. Vì điện tích được tăng tốc dần nên bán kính quỹ đạo cũng tăng theo. Xét chuyển động của hạt đơ-tơ-rôn trong một máy cyclotron. Biết đơ-tơ-rôn có khối lượng nghỉ là 3,31.10<sup>−27</sup> kg và điện tích +1,6.10<sup>−19</sup>, bay theo phương vuông góc với các đường sức từ với tốc độ 3,2.10<sup>6</sup>m/s (ở cực D1). Hiệu điện thế giữa hai cực D là 100kV và độ lớn cảm ứng từ B là 1,6T. Biết đơ-tơ-rôn bay ra khỏi các cực theo phương song song với các đường sức điện của điện trường giữa hai cực.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/mang-1791224383818-hinh-10.webp\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:191px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Bán kính quỹ đạo chuyển động của deuteron trong từ trường ở cực D1 = 4,175cm.",
+     "answer": true
+    },
+    {
+     "text": "Chu kì chuyển động của deuteron trong từ trường ở cực D1 =  0,063µs.",
+     "answer": false
+    },
+    {
+     "text": "Bán kính của quỹ đạo của deuteron trong từ trưởng ở cực D2 bằng 5,8/2cm.",
+     "answer": false
+    },
+    {
+     "text": "Nếu bán kính của cyclotron là 50cm thì hạt deuteron được tăng tốc bởi điện trường 189 lần.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">F = q.B.v và lực lo-ren-xơ đóng vai trò lực hướng tâm làm vật chuyển động tròn đều nên: m.v</p><p class=\"text-base leading-relaxed my-2\">Bán kính của vật là:  $R_0=\\frac{m.v}{q.B}=4,175\\left(cm\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Do chuyển động tròn đều nên chu kì  $T=\\frac{2\\pi .m}{qB}$</p><p class=\"text-base leading-relaxed my-2\">Thay số vào tính được:  $T=0,082\\left(\\mu s\\right)$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Gọi V0 là vận tốc ban đầu của vật m (khi xuất phát ở D1)</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Sau khi chuyển động tròn nó đi vào vùng từ trường và được tăng tốc bởi hiệu điện thế U nên có vận tốc $v_1$</p><p class=\"text-base leading-relaxed my-2\">Và vào vùng từ trường D2 sẽ tiếp tục chuyển động tròn đều với vận tốc v1 dưới tác dụng lực lorenxo.</p><p class=\"text-base leading-relaxed my-2\">Ta có A = Wđ1 – Wđ2</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}\\Leftrightarrow \\frac{2qU}{m}=v_1^2−v_0^2\\Rightarrow v_1=4,452.10^6\\left(m/s\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Bán kính quỹ đạo lúc này là  $R_1=\\frac{mv_1}{qB}\\Rightarrow$  $R_1$ = 5,8 (cm)</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Ta chứng minh một các tuần tự để quy nạp :</p><p class=\"text-base leading-relaxed my-2\">Sau khi qui nạp ra ta có:  $v_n^2=v_0^2+\\frac{2qU}{m}.n\\left(*\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Khi Rn = 50cm</p><p class=\"text-base leading-relaxed my-2\">Ta có tỉ lệ thuận R và v nên khi đó  $v_n=\\frac{2000}{167}v_0$</p><p class=\"text-base leading-relaxed my-2\">Thay số vào (*) ta tính ngay được n = 150</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480165,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Trong một ống tia điện tử, người ta tạo ra một chùm tia electron nhờ điện áp tăng tốc bằng  $U=2,70kV$ . Sau đó chùm tia electron đi qua vùng có tác dụng của từ trường hoặc vùng có tác dụng của điện trường.<br>- Thí nghiệm 1: cho chùm electron đi qua vùng điện trường đều  $E$  nằm trong mặt phẳng hình vẽ, hướng lên trên hoặc xuống dưới. Đồ thị mô tả đường đi của electron (từ bên trái) bị lệch về phía dưới (Hình a)<br>- Thí nghiệm 2: cho chùm electron đi qua vùng từ trường đều  $B$  có phương vuông góc với mặt phẳng hình vẽ, electron có đường đi như hình  $b$ . Biết lực từ tác dụng lên electron có phương vuông góc với vectơ cảm ứng từ  $B$  và với vận tốc  $v$  của hạt, chiều xác định theo quy tắc bàn tay trái, có độ lớn  $f=Bv\\left|q\\right|$ . Bỏ qua tác dụng của trọng trường, tốc độ của electron trước khi tăng tốc.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224387323-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:430.9px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tốc độ của electron trước khi đi vào vùng điện trường hoặc từ trường bằng  $3,08.10^7 m/s$",
+     "answer": true
+    },
+    {
+     "text": "Cường độ điện trường  $E$  ngược hướng với  $\\vec{Oy}$ . Quỹ đạo của electron mô tả ở hình a là một cung parabol.",
+     "answer": false
+    },
+    {
+     "text": "Cảm ứng từ  $B$  đi ra khỏi mặt phẳng hình vẽ. Quỹ đạo của electron mô tả ở hình b là một cung parabol.",
+     "answer": false
+    },
+    {
+     "text": "Để chùm electron không bị lệch khỏi phương ban đầu khi đặt đồng thời điện trường và từ trường trên thì điện áp U phải có giá trị bằng 539 V.",
+     "answer": false
+    }
+   ],
+   "explanation": "Phương pháp:<br>− Định lý biến thiên động năng:  $\\Delta W_d=A\\Rightarrow \\frac{1}{2}m\\left(v^2−v_0^2\\right)=qU$<br>− Áp dụng định luật II Newton:  $\\vec{F}=m\\vec{a}$<br>− Công thức của chuyển động thẳng biến đổi đều:  $y=v_0t+\\frac{1}{2}at^2$<br>− Lực điện tác dụng lên điện tích:  $\\vec{F}=q\\vec{E}$<br>− Để chùm e không bị lệch khỏi phương ban đầu thì lực điện phải cân bằng với lực từ:  $\\left|q\\right|E=\\left|q\\right|vB$<br>− Hạt điện tích chuyển động theo quỹ đạo là đường tròn, lực từ đóng vai trò là lực hướng tâm.<br>a) đúng<br>Áp dụng định lý biến thiên động năng:  $\\frac{1}{2}mv^2=eU$<br>$\\Rightarrow v=\\sqrt{\\frac{2eU}{m}}=\\sqrt{\\frac{2.1,6.10^{−19}.2,7.10^3}{9,11.10^{−31}}}\\approx 3,08.10^7\\left(m/s\\right)$<br>b) sai<br>Electron lệch xuống dưới nên lực điện ngược hướng Oy mà  $\\left\\{\\begin{aligned}\\vec{F}=q\\vec{E} <br>q<0\\end{aligned}\\right.\\Rightarrow \\vec{F}$  ngược hướng với  $\\vec{F}\\Rightarrow \\vec{E}↑↑\\vec{Oy}$<br>c) sai<br>Từ hình a ta có:<br>$y=\\frac{1}{2}at^2=\\frac{1}{2}\\frac{qE}{m}{\\left(\\frac{x}{v}\\right)}^2\\Rightarrow E=\\frac{2mv^2\\left|y\\right|}{\\left|q\\right|x^2}$  và quỹ đạo là một cung parabol.<br>Quỹ đạo của e được mô tả ở hình b là một cung tròn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224387477-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:235.5px;height:auto\" /><br>⟶ c sai.<br>d) sai<br>Ta có:  $R−30=\\sqrt{R^2−45^2}\\Rightarrow R=48,75\\left(mm\\right)$<br>Định luật II Newton:  $f=ma\\Rightarrow \\left|q\\right|vB=\\frac{mv^2}{R}\\Rightarrow B=\\frac{mv}{\\left|q\\right|R}$<br>Để chùm e không bị lệch khỏi phương ban đầu thì lực điện phải cân bằng với lực từ:<br>$\\begin{aligned}\\end{aligned}\\left|q\\right|v_dB=\\left|q\\right|E\\Rightarrow v_d\\frac{mv}{R}=\\frac{2mv^2\\left|y\\right|}{x^2}\\Rightarrow \\frac{v_d}{v}=\\frac{2R\\left|y\\right|}{x^2}$<br>Độ biến thiên động năng bằng công của lực điện:  $\\left\\{\\begin{aligned}\\frac{1}{2}mv{}_d^2=eU_d <br>\\frac{1}{2}mv^2=eU\\end{aligned}\\right.$<br>$\\Rightarrow \\frac{U_d}{U}={\\left(\\frac{v_d}{v}\\right)}^2={\\left(\\frac{2R\\left|y\\right|}{x^2}\\right)}^2$<br>$\\Rightarrow \\frac{U_d}{2,7}={\\left(\\frac{2.48,75.30}{81^2}\\right)}^2$<br>$\\begin{aligned}\\end{aligned}\\Rightarrow U_d\\approx 0,5366\\left(kV\\right)=536,6\\left(V\\right)$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480597,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 0,
+   "options": [
+    "hai điện tích đứng yên.",
+    "một nam châm và một dòng điện.",
+    "hai nam châm.",
+    "hai dòng điện."
+   ],
+   "question": "Lực từ không phải là lực tương tác giữa",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ là lực tương tác giữa các nam châm, giữa nam châm với dòng điện, giữa các dòng điện với nhau, và giữa điện tích chuyển động với từ trường.</p><p class=\"text-base leading-relaxed my-2\">Hai điện tích đứng yên không tạo ra từ trường và không chịu tác dụng của lực từ. Tương tác giữa chúng là lực điện (định luật Coulomb): $F = k\\dfrac{|q_1 q_2|}{r^2}$.</p><p class=\"text-base leading-relaxed my-2\">Các phương án B, C, D đều là tương tác từ: nam châm – dòng điện, nam châm – nam châm, dòng điện – dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: lực từ không phải là lực tương tác giữa hai điện tích đứng yên. Chọn <b>A</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480636,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": "4",
+   "question": "Trong máy quang phổ khối (Mass Spectrometry), một ion mang điện tích  $q=+1,6\\cdot 10^{−19}C$ , có khối lượng  $m=3,2\\cdot 10^{−26} kg$ , được tăng tốc đến tốc độ v nhờ hiệu điện thế  $U=1000 V$ , sau đó ion sẽ chuyển động vào vùng từ trường đều theo phương vuông góc với cảm ứng từ  $B$  có độ lớn  $0,5 T$ . Lực từ tác dụng lên ion có độ lớn  $F=Bv|q|$ , có phương vuông góc với cảm ứng từ  $B$  và với vận tốc  $v$  của ion. Trong vùng từ trường, ion chuyển động theo quy đạo tròn. Bỏ qua tác dụng của trọng lực và lực cản.<br>Bán kính quỹ đạo của ion trong từ trường này là bao nhiêu centimet (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong từ trường đều, lực từ đóng vai trò lực hướng tâm: $qvB=\\dfrac{mv^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$r=\\dfrac{mv}{qB}=\\dfrac{3{,}2\\cdot 10^{-26}\\cdot 10^5}{1{,}6\\cdot 10^{-19}\\cdot 0{,}5}=0{,}04\\ m$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480692,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": "0,4",
+   "question": "Cho một hệ thống thí nghiệm, khung dây dẫn phẳng hình vuông gồm 100 vòng, cạnh  $a=5 cm$ . Khung được treo thẳng đứng dưới một đĩa cân bằng dây cách điện. Cạnh dưới của khung nằm ngang trong từ trường đều của nam châm và vuông góc với đường sức từ. Dòng điện có cường độ  $I=0,5 A$  chạy qua mỗi vòng dây của khung và có chiều như hình vẽ. Khoảng cách từ điểm treo hai đĩa cân đến trục quay là bằng nhau. Cân thăng bằng khi đĩa còn lại đặt các quả cân. Sau đó cực từ của nam châm được quay  $180^{^{\\circ}}$  để làm đổi chiều đường sức từ. Khi đó phải thêm vào đĩa cân còn lại một quả.<br>cân có khối lượng 200 g thì cân mới thăng bằng. Lấy  $g=10 m/s^2$ . Cảm ứng từ trong lòng của nam châm có độ lớn bằng bao nhiêu Tesla (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224445920-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:298px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}2F=P\\Rightarrow 2NILB=mg\\Rightarrow 2\\cdot 100\\cdot 0,5\\cdot 0,05\\cdot B=0,2\\cdot 10\\Rightarrow B=0,4T$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480743,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Để xác định các chất trong một mẫu, người ta dùng một máy được gọi là máy quang phổ khối (khối phổ kế, hình bên). Khi cho mẫu vào máy này, hạt có khối lượng m bị ion hóa sẽ mang điện tích q . Sau đó, hạt được tăng tốc đến tốc độ v nhờ hiệu điện thế U. Tiếp theo, hạt sẽ chuyển động vào vùng từ trường theo phương vuông góc với cảm ứng từ  $B$ . Lực từ tác dụng lên hạt có độ lớn  $F=Bv|q|$  có phương vuông góc với cảm ứng từ  $B$  và với vận tốc  $v$  của hạt. Bán kính quỹ đạo tròn của hạt trong vùng có từ trường là r . Dựa trên tỉ số  $\\frac{|q|}{m}$ , có thể xác định được các chất trong mẫu.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224451306-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:202.9px;height:auto\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tốc độ của hạt bị thay đổi do tác dụng của từ trường trong máy.",
+     "answer": false
+    },
+    {
+     "text": "Bỏ qua tốc độ ban đầu của hạt. Sau khi được tăng tốc bởi hiệu điện thế U , tốc độ của hạt là  $v=\\sqrt{\\frac{2|q|U}{m}}$ .",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số giữa độ lớn điện tích và khối lượng của hạt là  $\\frac{|q|}{m}=\\frac{2U}{B^2\\cdot r^2}$ .",
+     "answer": true
+    },
+    {
+     "text": "Biết  $U=5kV;B=30,0mT;1amu=1,66\\cdot 10^{−27} kg;|e|=1,60\\cdot 10^{−19}C$ . Bán kính quỹ đạo của ion âm  ${}^{35}Cl^−$ trong vùng có trường là  $r\\approx 2 m$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">$F\\perp v$  nên lực từ không sinh công  $\\Rightarrow$  động năng không đổi  $\\Rightarrow$  tốc độ không đổi</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Định lý động năng có  $\\frac{1}{2}mv^2=|q|U\\Rightarrow v=\\sqrt{\\frac{2|q|U}{m}}(1)$</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Lực từ đóng vai trò là lực hướng tâm  $\\Rightarrow F=ma_{ht}\\Rightarrow |q|vB=m\\cdot \\frac{v^2}{r}\\Rightarrow v=\\frac{|q|Br}{m}$  (2)</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2)  $\\Rightarrow \\frac{|q|Br}{m}=\\sqrt{\\frac{2|q|U}{m}}\\Rightarrow \\frac{|q|}{m}=\\frac{2U}{B^2r^2}$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Thay số  $\\frac{1,6\\cdot 10^{−19}}{35\\cdot 1,66\\cdot 10^{−27}}=\\frac{2\\cdot 5\\cdot 10^3}{{\\left(30.10^{−3}\\right)}^2r^2}\\Rightarrow r\\approx 2m$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481231,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 3,
+   "options": [
+    "8,01 mN.",
+    "22,25 N.",
+    "22,25 mN.",
+    "8,01 N."
+   ],
+   "question": "Một đoạn dây dẫn tải điện dài 36,0 m, nằm ngang có dòng điện 22,0 A chạy qua theo chiều từ Tây sang Đông. Giả sử tại vị trí này, từ trường Trái Đất nằm ngang và chiều từ Nam lên Bắc với độ lớn $0,5.10^{-4}$ T.\n [có hình] \nBiết đoạn dây dẫn tải điện đó được làm bằng đồng và có tiết diện là $2,5.10^{-6}$ m², khối lượng riêng của đồng là $8,9.10^{3}$ kg/m³, lấy g = 10 m/s². Lực hấp dẫn của Trái Đất tác dụng lên đoạn dây dẫn tải điện đó có độ lớn bằng",
+   "difficulty": "trung-binh",
+   "explanation": "Lực hấp dẫn của Trái Đất tác dụng lên đoạn dây dẫn tải điện đó là:<br>$F_{hd}=P=m.g=D.V.g=D.S.l.g=8,9.{10}^3.2,5.{10}^{-6}.36.10=8,01$  N.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481821,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": "5,6",
+   "question": "Z là vùng không gian tồn tại một điện trường đều và một từ trường đều vuông góc với nhau ( $\\vec{E}\\perp \\vec{B}$ , hình vẽ). Độ lớn của cường độ điện trường là E = 2,80k V/m và độ lớn của cảm ứng từ là B = 0,500 T . Một ion dương có khối lượng m = 1,66.10<sup>−26</sup> kg, điện tích q = 1,60.10<sup>−19</sup>C chuyển động với vận tốc  $\\vec{v}$  vào vùng Z theo phương vuông góc với cảm ứng từ  $\\vec{B}$ . Lực từ tác dụng lên ion có độ lớn  $F=Bv\\left|q\\right|;$  có phương vuông góc với cảm ứng từ  $\\vec{B}$  và vận tốc  $\\vec{v}$ . Bỏ qua tác dụng của trọng lực.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046989158-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Vận tốc v phải bằng bao nhiêu km/s để khi chuyển động qua vùng Z , ion không bị lệch so với phương ban đầu?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ hình vẽ, bản tụ phía dưới tích điện dương (+), bản phía trên tích điện âm (-). Do đó, vectơ cường độ điện trường  $\\vec{E}$  có hướng từ dưới lên trên. Lực điện tác dụng lên ion dương  $\\vec{F}_d=q\\vec{E}$  cùng chiều với  $\\vec{E}$  nên hướng thẳng đứng lên trên.</p><p class=\"text-base leading-relaxed my-2\">Từ trường  $\\vec{B}$  có hướng từ trong ra ngoài mặt phẳng hình vẽ. Vận tốc  $\\vec{v}$ hướng từ trái sang phải. Áp dụng quy tắc bàn tay trái, lực từ (lực Lorentz)  $\\vec{F}_t$  hướng thẳng đứng xuống dưới.</p><p class=\"text-base leading-relaxed my-2\">Để ion không bị lệch, độ lớn lực điện và lực từ phải bằng nhau:</p><p class=\"text-base leading-relaxed my-2\">$F_d=F_t\\Leftrightarrow \\left|q\\right|E=\\left|q\\right|vB\\Rightarrow v=\\frac{E}{B}$</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\Rightarrow v=\\frac{2800}{0,500}=5600\\left(m/s\\right)=5,6 km/h</p><p class=\"text-base leading-relaxed my-2\">\\end{aligned}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481822,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": "1,16",
+   "question": "Z là vùng không gian tồn tại một điện trường đều và một từ trường đều vuông góc với nhau ( $\\vec{E}\\perp \\vec{B}$ , hình vẽ). Độ lớn của cường độ điện trường là E = 2,80k V/m và độ lớn của cảm ứng từ là B = 0,500 T . Một ion dương có khối lượng m = 1,66.10<sup>−26</sup> kg, điện tích q = 1,60.10<sup>−19</sup>C chuyển động với vận tốc  $\\vec{v}$  vào vùng Z theo phương vuông góc với cảm ứng từ  $\\vec{B}$ . Lực từ tác dụng lên ion có độ lớn  $F=Bv\\left|q\\right|;$  có phương vuông góc với cảm ứng từ  $\\vec{B}$  và vận tốc  $\\vec{v}$ . Bỏ qua tác dụng của trọng lực.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046989158-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nếu vùng Z chỉ có từ trường, lực từ làm ion chuyển động trên một quỹ đạo tròn có bán kính là bao nhiêu mm (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ (lực Lorentz) tác dụng lên ion là:  $F_t=\\left|q\\right|vB$</p><p class=\"text-base leading-relaxed my-2\">Lực hướng tâm là:  $F_{ht}=m\\frac{v^2}{R}$</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $\\left|q\\right|vB=m\\frac{v^2}{R}\\Rightarrow T=\\frac{mv}{\\left|qB\\right|}$</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\Rightarrow T=\\frac{1,66.10^{−26}.5600}{1,60.10^{−19}.0,5}=1,162.10^{−3}m\\approx 1,16mm</p><p class=\"text-base leading-relaxed my-2\">\\end{aligned}$</p><p class=\"text-base leading-relaxed my-2\"></p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482333,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": "4,8",
+   "question": "Một electron chuyển động trong từ trường đều có độ lớn cảm ứng từ B = 3.10<sup>−5</sup> T. Electron chỉ chịu tác dụng của lực từ và chuyển động đều theo quỹ đạo tròn có bán kính r = 0,91 m. Biết độ lớn lực từ tác dụng lên electron được xác định bởi biểu thức F = e.v.B (N). Trong đó, e = 1,6.10<sup>−19</sup> (C) là độ lớn điện tích của electron và v (m/s) là tốc độ chuyển động của electron. Biết khối lượng của electron là 9,1.10<sup>−31</sup> kg.<br>Tốc độ chuyển động của electron khi đó bằng x.10<sup>6</sup> m/s. Giá trị của x bằng bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần chục)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Electron chỉ chịu lực từ và chuyển động tròn đều nên lực từ đóng vai trò lực hướng tâm: $evB=\\dfrac{mv^2}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\dfrac{eBr}{m}=\\dfrac{1,6\\cdot 10^{-19}\\cdot 3\\cdot 10^{-5}\\cdot 0,91}{9,1\\cdot 10^{-31}}=4,8\\cdot 10^{6}$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: x = 4,8.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1493943,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Quan sát mô hình loa điện động được mô tả như hình.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045804763-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224422095-hinh-12.webp\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:209px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi cho dòng điện không đổi vào hai điểm nối tín hiệu thì loa chỉ phát ra âm với tần số không đổi",
+     "answer": false
+    },
+    {
+     "text": "Loa hoạt động dựa trên hiện tượng cảm ứng điện từ.",
+     "answer": false
+    },
+    {
+     "text": "Khi có dòng điện chạy qua cuộn dây thì nam châm vĩnh cửu sẽ dao động làm cho màng loa dao động với tần số âm.",
+     "answer": false
+    },
+    {
+     "text": "Nếu nối hai điểm nối tín hiệu vào loa với điện áp biểu diễn như Hình thì tần số âm loa phát ra là 13333 Hz",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Khi cho dòng điện không đổi vào hai điểm nối tín hiệu thì loa không kêu, do lực tác dụng lên cuộn dây là lực không đổi nên không làm cho màng loa rung được.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Loa điện hoạt động dựa trên tác dụng từ của nam châm lên ống dây có dòng điện chạy qua.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Khi có dòng điện âm chạy qua cuộn dây, cuộn dây sẽ dao động. Do cuộn dây được nối với màng loa nên các dao động này được truyền ra không khí, tác động vào người nghe.</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}2 T=15\\cdot 10^{−5}\\Rightarrow T=7,5\\cdot 10^{−5}( s)\\Rightarrow f=\\frac{1}{ T}\\approx 13333( Hz)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496195,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 2,
+   "options": [
+    "$F_1$ = F2.",
+    "$F_1$ = 2F2.",
+    "$F_2$ = 2F1.",
+    "$F_2$ = 0,5F1"
+   ],
+   "question": "Cho dòng điện có cường độ I di chuyển từ trái qua phải trong một vùng không gian có từ trường đều thay đổi. Gọi F1 là độ lớn lực tác dụng lên dòng điện khi dòng điện vừa đi vào trong vùng từ trường và F2 là độ lớn lực từ tác dụng lên dòng điện khi chuẩn bị ra khỏi vùng có từ trường như hình vẽ. Nhận xét nào về độ lớn hai lực $F_1$ và lực F2 là đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224514563-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:230.1px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ lên đoạn dây thẳng có dòng $I$: $F=BIl\\sin\\alpha$. Với dòng điện và góc không đổi, lực tỉ lệ thuận với cảm ứng từ $B$; mật độ đường sức tỉ lệ với $B$.</p><p class=\"text-base leading-relaxed my-2\">Trên hình, vùng khi dòng chuẩn bị ra có số đường sức trên cùng đoạn gấp đôi vùng lúc mới vào, nên $B_2=2B_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{F_2}{F_1}=\\dfrac{B_2}{B_1}=2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_2=2F_1$</p><p class=\"text-base leading-relaxed my-2\">A sai vì $F_1=F_2$ chỉ đúng với từ trường đều; ở đây mật độ đường sức khác nhau.</p><p class=\"text-base leading-relaxed my-2\">B và D sai vì đảo tỉ số: vùng đường sức thưa là lúc mới vào ($B_1$ nhỏ), nên $F_1$ nhỏ hơn chứ không lớn hơn $F_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544855,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 1,
+   "options": [
+    "đầu đoạn dây nơi dòng điện đi vào",
+    "trung điểm của đoạn dây dẫn đó",
+    "đầu đoạn dây nơi dòng điện đi ra",
+    "điểm trên dây gần cực Bắc nhất"
+   ],
+   "question": "Lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện, đặt trong từ trường đều, có điểm đặt tại",
+   "difficulty": "de",
+   "explanation": "Theo bài, lực từ tác dụng lên đoạn dây mang dòng điện có điểm đặt tại trung điểm của đoạn dây.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhầm điểm đặt với nơi dòng điện đi vào; lực từ phân bố đều dọc dây nên điểm đặt ở trung điểm.",
+    "C": "Tưởng lực đặt ở đầu dòng điện đi ra; điểm đặt lực từ là trung điểm, không phụ thuộc chiều dòng.",
+    "D": "Gắn điểm đặt với vị trí cực nam châm, trong khi từ trường đều nên lực đặt tại trung điểm dây."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1567523,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 0,
+   "options": [
+    "Độ lớn lực từ tương tác giữa hai nam châm là 30,38 mN.",
+    "Cực từ A của nam châm 2 là cực nam.",
+    "Khối lượng của nam châm 2 là 3,1 g.",
+    "Lực từ tương tác giữa hai nam châm là lực hút."
+   ],
+   "question": "Một học sinh thực hiện thí nghiệm để xác định độ lớn lực từ giữa hai nam châm như hình vẽ:<img src=\"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnXngCKZvoQ70q-NEIjnu3UfMG1AUo0RJbGY8mfmMM6w&s\"> đặt nam châm 1 trên cân thì số chỉ của cân là 80,0 g; sau đó đặt nam châm 2 phía trên nam châm 1 thì số chỉ của cân là 83,1 g. Gia tốc trọng trường nơi làm thí nghiệm là 9,8 $m/s^2$. Thí nghiệm này cho biết",
+   "difficulty": "trung-binh",
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045700262-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>$\\Delta mg=3,1.10^{−3}.9,8=0,03038=30,38\\left(mN\\right)$<br>B. sai. Cực từ A của nam châm 2 là cực Bắc<br>C. sai. Nam châm chưa tiếp xúc với cân .<br>D. sai. Lực từ tương tác giữa hai nam châm là lực đẩy.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1567531,
+  "chu_de": "Lực từ. Cảm ứng từ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Lực từ. Cảm ứng từ",
+   "answer": 3,
+   "options": [
+    "8,01 mN.",
+    "22,25 N.",
+    "22,25 mN.",
+    "8,01 N."
+   ],
+   "question": "Một đoạn dây dẫn tải điện dài 36,0 m, nằm ngang có dòng điện 22,0 A chạy qua theo chiều từ Tây sang Đông. Giả sử tại vị trí này, từ trường Trái Đất nằm ngang và chiều từ Nam lên Bắc với độ lớn $0,5.10^{-4}$ T.<br>Biết đoạn dây dẫn tải điện đó được làm bằng đồng và có tiết diện là $2,5.10^{-6}$ m², khối lượng riêng của đồng là $8,9.10^{3}$ kg/m³, lấy g = 10 m/s². Lực hấp dẫn của Trái Đất tác dụng lên đoạn dây dẫn tải điện đó có độ lớn bằng",
+   "difficulty": "trung-binh",
+   "explanation": "Lực hấp dẫn của Trái Đất tác dụng lên đoạn dây dẫn tải điện đó là:<br>$F_{hd}=P=m.g=D.V.g=D.S.l.g=8,9.{10}^3.2,5.{10}^{-6}.36.10=8,01$  N.",
+   "difficultySource": "ai"
+  }
+ }
+]

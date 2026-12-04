@@ -1,0 +1,721 @@
+[
+ {
+  "id": 13441,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Công của lực điện và thế năng điện",
+   "question": "<p>Quả cầu kim loại $A$ mang điện tích $q_A=3\\,\\mu C$ cố định trên giá đỡ cách điện. Vật nhỏ $B$ khối lượng $m=0,5\\,g$, điện tích $q_B=8\\,\\mu C$, bay từ rất xa tiến lại gần $A$. Khi tâm hai quả cầu cách nhau $d=0,5\\,m$ thì tốc độ của $B$ là $v=20\\,m/s$. Bỏ qua hấp dẫn và trọng lực, xem hai quả cầu là điện tích điểm, thế năng điện của $B$ là $W_t=k\\dfrac{q_Aq_B}{r}$.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khoảng cách ngắn nhất giữa hai quả cầu là $0,41\\,m.$",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ của quả cầu $B$ khi khoảng cách giữa hai quả cầu là $0,8\\,m$ là $40\\,m/s.$",
+     "answer": false
+    },
+    {
+     "text": "Khi quả cầu $B$ tiến ra vô cùng thì thế năng điện đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ của quả cầu $B$ khi hai quả cầu ở rất xa nhau là $46,13\\,m/s.$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điện tích cùng dấu nên đẩy nhau. Bảo toàn cơ năng: $\\dfrac{1}{2}mv^{2}+\\dfrac{kq_Aq_B}{r}=const$ với $kq_Aq_B=9.10^{9}.3.10^{-6}.8.10^{-6}=0{,}216\\,J.m$.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng tại $d=0{,}5\\,m$: $\\dfrac{1}{2}.5.10^{-4}.20^{2}+\\dfrac{0{,}216}{0{,}5}=0{,}1+0{,}432=0{,}532\\,J$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại khoảng cách ngắn nhất $v=0$: $r_{min}=\\dfrac{0{,}216}{0{,}532}\\approx 0{,}41\\,m$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại $r=0{,}8\\,m$: $\\dfrac{1}{2}mv^{2}=0{,}532-\\dfrac{0{,}216}{0{,}8}=0{,}262\\,J$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\sqrt{\\dfrac{2.0{,}262}{5.10^{-4}}}\\approx 32{,}37\\,m/s$ chứ không phải $40\\,m/s$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thế năng $W_t=\\dfrac{kq_Aq_B}{r}\\gt 0$ và giảm khi $r$ tăng, nên khi ra vô cùng thế năng đạt giá trị nhỏ nhất ($=0$) chứ không phải cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ở rất xa thế năng bằng $0$: $v_\\infty=\\sqrt{\\dfrac{2.0{,}532}{5.10^{-4}}}\\approx 46{,}13\\,m/s$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13443,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "0,25",
+   "question": "<p>Một điện trường đều có cường độ $2500\\,V/m$. Hai điểm $A,B$ cách nhau $10\\,cm$ tính dọc theo đường sức. Tính công của lực điện trường khi điện tích $q=-10^{-6}\\,C$ di chuyển từ $A$ đến $B$ ngược chiều đường sức. Công của lực điện có giá trị bao nhiêu mJ? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trong điện trường đều: $A_{AB}=qEd$ với $d$ là độ dời tính theo chiều đường sức (âm nếu đi ngược chiều đường sức).</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $d=10\\,cm=0{,}1\\,m$. Điện tích đi ngược chiều đường sức nên $d=-0{,}1\\,m$.</p><p class=\"text-base leading-relaxed my-2\">$A_{AB}=qEd=(-10^{-6}).2500.(-0{,}1)=2{,}5.10^{-4}\\,J$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A_{AB}=0{,}25\\,mJ$ (công dương vì lực điện lên điện tích âm cùng chiều chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}25$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13444,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "0,03",
+   "question": "<p>Một tụ điện phẳng có hai bản cách nhau $2\\,cm$. Cường độ điện trường giữa hai bản là $E=10^{5}\\,V/m$. Một điện tích $q=2.10^{-5}\\,C$ đặt tại điểm $M$, nằm giữa hai bản và cách bản âm $1,5\\,cm$. Chọn bản âm làm mốc thế năng điện. Thế năng của điện tích $q$ tại $M$ là bao nhiêu Joule? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng ở bản âm: thế năng của $q$ tại $M$ là $W_M=qV_M=qEd_M$ với $d_M$ là khoảng cách từ $M$ đến bản âm.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $d_M=1{,}5\\,cm=0{,}015\\,m$.</p><p class=\"text-base leading-relaxed my-2\">$V_M=Ed_M=10^{5}.0{,}015=1500\\,V$</p><p class=\"text-base leading-relaxed my-2\">$W_M=qV_M=2.10^{-5}.1500=0{,}03\\,J$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}03$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13445,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "25",
+   "question": "<p>Một hạt bụi mang điện tích $q=10^{-3}\\,C$ đặt tại điểm $N$, nằm giữa hai bản kim loại song song tích điện trái dấu, cách bản âm $2,0\\,cm$. Chọn mốc điện thế tại bản âm, đo được thế năng điện tại $N$ là $W_N=0,5\\,J$. Cường độ điện trường giữa hai bản kim loại là bao nhiêu kV/m? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng ở bản âm: $W_N=qEd$ với $d$ là khoảng cách từ $N$ đến bản âm.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $d=2{,}0\\,cm=0{,}02\\,m$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{W_N}{qd}=\\dfrac{0{,}5}{10^{-3}.0{,}02}=25000\\,V/m=25\\,kV/m$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $25$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13446,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "40",
+   "question": "<p>Một hạt bụi mang điện tích $q$ đặt tại điểm $O$, nằm giữa hai bản kim loại song song tích điện trái dấu, cách bản âm $1,2\\,cm$. Chọn mốc điện thế tại bản âm, đo được thế năng điện tại $O$ là $W_O=0,024\\,J$. Biết cường độ điện trường giữa hai bản là $5.10^{4}\\,V/m$. Giá trị điện tích $q$ là bao nhiêu $\\mu C$? (ghi số)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng ở bản âm: $W_O=qEd$ với $d$ là khoảng cách từ $O$ đến bản âm.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $d=1{,}2\\,cm=0{,}012\\,m$.</p><p class=\"text-base leading-relaxed my-2\">$q=\\dfrac{W_O}{Ed}=\\dfrac{0{,}024}{5.10^{4}.0{,}012}=4.10^{-5}\\,C=40\\,\\mu C$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $40$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13575,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 0,
+   "options": [
+    "$\\mathrm{200V.}$",
+    "$-40V.$",
+    "$-20V.$",
+    "$\\mathrm{400V.}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện tích $\\mathrm{q = 1}0^{-6}C$ di chuyển từ điểm $A$ đến điểm $B$ trong một điện trường, thì thực hiện một công là $2.10^{-4}\\mathrm{J.}$ Hiệu điện thế giữa hai điểm $A$ và $B$ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện khi điện tích $q$ di chuyển từ $A$ đến $B$ được tính theo công thức: $A_{AB} = q\\cdot U_{AB}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra hiệu điện thế giữa hai điểm: $U_{AB} = \\dfrac{A_{AB}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $q = 10^{-6}\\,\\mathrm{C}$ và $A_{AB} = 2\\cdot 10^{-4}\\,\\mathrm{J}$:</p><p class=\"text-base leading-relaxed my-2\">$U_{AB} = \\dfrac{2\\cdot 10^{-4}}{10^{-6}} = 200\\,\\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy hiệu điện thế giữa $A$ và $B$ là $200\\,\\mathrm{V}$, đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Dùng sai công thức, lấy tỉ số không đúng thay vì $U=\\frac{A}{q}$, nên ra giá trị âm sai.",
+    "C": "Tự thêm dấu âm và sai độ lớn: $A$ và $q$ cùng dấu dương nên $U$ dương, lại còn nhầm lũy thừa.",
+    "D": "Nhân thêm hệ số 2 vào công, sai bước tính $U=\\frac{A}{q}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13576,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "$2\\mathrm{V.}$",
+    "$\\mathrm{2000V.}$",
+    "$-8V.$",
+    "$-2000V.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trường dịch chuyển một điện tích $-2\\mu \\mathrm{C}$ từ A đến B là $4\\mathrm{mJ.}$ Khi đó $U_{\\mathrm{AB}}$ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện khi điện tích dịch chuyển từ $A$ đến $B$: $A_{AB}=qU_{AB}$, trong đó $q$ mang dấu của nó.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $A_{AB}=4\\,\\text{mJ}=4.10^{-3}\\,\\text{J}$, $q=-2\\,\\mu\\text{C}=-2.10^{-6}\\,\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{AB}=\\dfrac{A_{AB}}{q}=\\dfrac{4.10^{-3}}{-2.10^{-6}}=-2000\\,\\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B ($+2000$) bỏ qua dấu âm của $q$. A ($2$) ra khi chia $4$ cho $2$ mà quên chênh lệch $10^{-3}$ và $10^{-6}$. C ($-8$) không bằng $\\dfrac{A}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi đơn vị mJ và $\\mu$C sang J và C, lại bỏ dấu của điện tích âm.",
+    "B": "Bỏ dấu của điện tích: $q=-2\\mu C$ âm nên $U_{AB}$ phải ngược dấu với công $A$.",
+    "C": "Nhân thêm hệ số 2 thay vì chia: dùng nhầm $U=\\frac{A}{q}$ với các số liệu sai."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13579,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "$-\\mathrm{2,5 J.}$",
+    "$-5 J.$",
+    "$5\\mathrm{J.}$",
+    "$0\\mathrm{J.}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi một điện tích q di chuyển trong một điện trường từ một điểm $M$ có thế năng tĩnh điện $2,5J$ đến một điểm $N$ thì lực điện sinh công $\\mathrm{2,5J.}$ Thế năng tĩnh điện của q tại $N$ sẽ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện bằng độ giảm thế năng tĩnh điện: $A_{MN}=W_M-W_N$.</p><p class=\"text-base leading-relaxed my-2\">$W_N=W_M-A_{MN}=2,5-2,5=0\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: C ($5$) ra khi viết ngược $A=W_N-W_M$ (công bằng độ tăng thế năng). A ($-2,5$) và B ($-5$) không thoả $W_M-W_N=2,5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm dấu: tính $W_N=A_{MN}-W_M$ thay vì $W_M-A_{MN}$.",
+    "B": "Dùng $W_N=-W_M-A_{MN}$, đổi dấu thế năng ban đầu rồi trừ công.",
+    "C": "Cộng công vào thế năng ban đầu: lực điện sinh công thì thế năng phải giảm, không tăng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13580,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "$\\mathrm{0 J.}$",
+    "$-\\mathrm{5 J}.$",
+    "$\\mathrm{10 J.}$",
+    "$-\\mathrm{10 J}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi một điện tích q di chuyển trong một điện trường từ một điểm $A$ có thế năng tĩnh điện $-5J$ đến một điểm $B$ thì lực điện sinh công $5\\mathrm{J.}$ Thế năng tĩnh điện của q tại $B$ sẽ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện bằng độ giảm thế năng tĩnh điện: $A_{AB}=W_A-W_B$.</p><p class=\"text-base leading-relaxed my-2\">$W_B=W_A-A_{AB}=-5-5=-10\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A ($0$) ra khi viết ngược dấu $W_B=W_A+A$ ($-5+5$). C ($10$) cũng không thoả $W_A-W_B=5$: $-5-10=-15$. B ($-5$) nghĩa là $A=0$, mâu thuẫn với đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Cộng công của lực điện vào thế năng thay vì trừ: nhầm $W_{tB}=W_{tA}+A$.",
+    "B": "Bỏ qua công của lực điện, giữ nguyên thế năng ban đầu: quên bước $W_{tA}-W_{tB}=A$.",
+    "C": "Đảo vế khi trừ: lấy $A-W_{tA}$ thay vì $W_{tA}-A$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13588,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 2,
+   "options": [
+    "$\\mathrm{2000J.}$",
+    "$-2000J.$",
+    "$2\\mathrm{mJ.}$",
+    "$-\\mathrm{2 mJ}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trường dịch chuyển một điện tích $-2\\mu \\mathrm{C}$ ngược chiều một đường sức trong một điện trường đều $\\mathrm{1000V/m}$ trên quãng đường dài $1m$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện: $A=F.s$ với $s$ dọc theo độ dời; điện tích âm chịu lực ngược chiều điện trường.</p><p class=\"text-base leading-relaxed my-2\">Điện tích $q=-2\\,\\mu\\text{C}$ chịu lực ngược chiều đường sức, và nó cũng dịch chuyển ngược chiều đường sức, nên lực cùng chiều độ dời và công dương.</p><p class=\"text-base leading-relaxed my-2\">$A=qEd=(-2.10^{-6}).1000.(-1)=2.10^{-3}\\,\\text{J}=2\\,\\text{mJ}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: D ($-2\\,\\text{mJ}$) quên rằng cả $q$ và $d$ đều âm nên tích dương. A ($2000\\,\\text{J}$) bỏ qua hệ số $10^{-6}$ của $\\mu\\text{C}$ ($2.1000=2000$). B ($-2000$) vừa sai đơn vị vừa sai dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót đổi $\\mu C$ sang C và đơn vị mJ: lấy $q=2$ nên ra kết quả cỡ nghìn J.",
+    "B": "Bỏ sót đổi $\\mu C$ sang C, và cho quãng đường $d=+1$ m dù dịch chuyển ngược chiều đường sức.",
+    "D": "Chỉ tính một dấu âm: dùng $q\\lt 0$ mà quên $d=-1$ m do dịch chuyển ngược chiều đường sức."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13589,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 1,
+   "options": [
+    "$-6,4.10^{-18} J.$",
+    "$+6,4.10^{-18} J.$",
+    "$-1,6.10^{-18} J.$",
+    "$+1,6.10^{-18} J.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một electron di chuyển trong điện trường đều $E$ một đoạn $0,6 cm,$ từ điểm $M$ đến điểm $N$ dọc theo một đường sức điện thì lực điện sinh công $9,6.10^{-18} J.$ Công mà lực điện sinh ra khi electron di chuyển tiếp $0,4 cm$ từ điểm $N$ đến điểm $P$ theo phương và chiều nói trên là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dọc đường sức trong điện trường đều thì $A=qEd$, nên công tỉ lệ thuận với quãng đường; cùng phương, cùng chiều thì cùng dấu.</p><p class=\"text-base leading-relaxed my-2\">$A_2=A_1.\\dfrac{d_2}{d_1}=9,6.10^{-18}.\\dfrac{0,4}{0,6}=6,4.10^{-18}\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Vì $N\\to P$ cùng chiều với $M\\to N$ nên công vẫn dương.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A và C mang dấu âm trong khi lực điện vẫn cùng chiều độ dời nên công dương. D ($1,6.10^{-18}$) không bằng $9,6.10^{-18}.\\dfrac{0,4}{0,6}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đổi dấu công vì electron mang điện âm, trong khi chiều dịch chuyển vẫn như cũ nên công cùng dấu.",
+    "C": "Vừa đổi dấu công, vừa lấy hiệu hai đoạn đường $0,6-0,4$ thay vì tỉ lệ thuận $d_2/d_1$.",
+    "D": "Lấy hiệu $0,6-0,4$ để tính công thay vì dùng tỉ lệ $d_2/d_1$ với công ban đầu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13590,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 0,
+   "options": [
+    "$-10^{-18} J.$",
+    "$+10^{-18} J.$",
+    "$-1,6.10^{-18} J.$",
+    "$+1,6.10^{-18} J.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện tích điểm $q$ di chuyển trong điện trường đều $E$ một đoạn $0,6 cm,$ từ điểm $M$ đến điểm $N$ dọc theo một đường sức điện thì lực điện sinh công $1,5.10^{-18} J.$ Công mà lực điện sinh ra khi $q$ di chuyển tiếp $0,4 cm$ từ điểm $N$ đến điểm $P$ theo phương nói trên nhưng chiều ngược lại là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dọc đường sức trong điện trường đều, $A=qEd$ với $d$ có dấu: tiếp tục ngược chiều so với đoạn đầu thì công đổi dấu.</p><p class=\"text-base leading-relaxed my-2\">$A_2=-A_1.\\dfrac{d_2}{d_1}=-1,5.10^{-18}.\\dfrac{0,4}{0,6}=-10^{-18}\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B ($+10^{-18}$) bỏ qua việc đổi chiều. C và D ($\\pm1,6.10^{-18}$) không bằng tích $1,5.10^{-18}.\\dfrac{0,4}{0,6}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ sót dấu: chiều dịch chuyển ngược chiều trước đó nên công phải đổi dấu so với $A_1$.",
+    "C": "Nhầm với công $A_1$ rồi cộng thêm số liệu khác, và quên đổi dấu cho chiều ngược lại.",
+    "D": "Không dùng tỉ lệ $d_2/d_1$ và quên đổi dấu công khi đổi chiều dịch chuyển."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13591,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 0,
+   "options": [
+    "$5J.$",
+    "$\\frac{5\\sqrt{3}}{2} J.$",
+    "$5\\sqrt{2} J.$",
+    "$7,5 J.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi điện tích dịch chuyển trong điện trường đều theo chiều đường sức thì nó nhận được một công $10J.$ Khi dịch chuyển tạo với chiều đường sức $60°$ trên cùng độ dài quãng đường thì nó nhận được một công là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trong điện trường đều: $A=qEs\\cos\\theta$, $\\theta$ là góc giữa độ dời và đường sức.</p><p class=\"text-base leading-relaxed my-2\">Lần đầu $\\theta=0$: $A=qEs=10\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Lần sau $\\theta=60^{\\circ}$, cùng $s$: $A'=qEs\\cos60^{\\circ}=10.0,5=5\\,\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: C ($5\\sqrt{2}\\approx7,07$) ứng với $\\cos45^{\\circ}$. B ($\\dfrac{5\\sqrt3}{2}\\approx4,33$) và D ($7,5$) không bằng $10\\cos60^{\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm $\\cos 60°$ với $\\sin 60°=\\frac{\\sqrt{3}}{2}$ khi tính hệ số của công.",
+    "C": "Nhầm $\\cos 60°$ với $\\cos 45°=\\frac{\\sqrt{2}}{2}$, lẫn giá trị lượng giác của hai góc.",
+    "D": "Lấy hệ số $0,75$ không có căn cứ; $\\cos 60°$ phải bằng $\\frac{1}{2}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13594,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "$A_{\\mathrm{AB}}= 0,4 \\mu \\mathrm{J.}$",
+    "$A_{BC}=- 0,4 \\mu J.$",
+    "$A_{\\mathrm{AC}}= 0,2 \\mu \\mathrm{J.}$",
+    "$A_{BC}- A_{AB}=0,8\\,\\mu\\mathrm{J.}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ba điểm A, B, C tạo thành tam giác vuông tại A đặt trong điện trường đều có vectơ cường độ điện trường song song với AB như hình vẽ:</p><figure class='fig'><svg viewBox='0 0 340 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrE1b' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6 Z' fill='#F59E0B'/></marker></defs><line x1='20' y1='25' x2='320' y2='25' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><line x1='20' y1='60' x2='320' y2='60' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><line x1='20' y1='95' x2='320' y2='95' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><line x1='20' y1='130' x2='320' y2='130' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><line x1='20' y1='165' x2='320' y2='165' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><line x1='20' y1='200' x2='320' y2='200' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1b)'/><text x='296' y='90' fill='currentColor' font-size='13'>E</text><path d='M40 190 L260 190 L260 50 Z' fill='none' stroke='currentColor' stroke-width='2'/><path d='M246 190 L246 176 L260 176' fill='none' stroke='currentColor' stroke-width='1.5'/><path d='M66 190 A26 26 0 0 0 60 177' fill='none' stroke='#F43F5E' stroke-width='1.5'/><text x='52' y='175' fill='#F43F5E' font-size='13'>α</text><circle cx='40' cy='190' r='2.5' fill='currentColor'/><circle cx='260' cy='190' r='2.5' fill='currentColor'/><circle cx='260' cy='50' r='2.5' fill='currentColor'/><text x='26' y='208' fill='currentColor' font-size='14' font-weight='bold'>B</text><text x='256' y='208' fill='currentColor' font-size='14' font-weight='bold'>A</text><text x='256' y='42' fill='currentColor' font-size='14' font-weight='bold'>C</text></svg><figcaption>Tam giác ABC vuông tại A, E // AB, góc α tại B</figcaption></figure><p class=\"text-base leading-relaxed my-2\">Cho góc $\\alpha = 60^\\circ \\mathrm{, BC = 10 cm,}\\mathrm{U}_{\\mathrm{BC}}\\mathrm{= 400 V.}$ Công thực hiện để dịch chuyển điện tích $10^{-9}\\,\\mathrm{C}$ từ A đến B và từ B đến C và từ A đến C lần lượt là $A_{\\mathrm{AB}}, A_{\\mathrm{BC}} và A_{\\mathrm{AC}}.$ Kết luận <strong class=\"font-bold\">đúng</strong> là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trong điện trường đều: $A_{MN}=qE\\,d$, với $d$ là hình chiếu độ dời lên phương đường sức (cùng chiều $\\vec E$ thì $d\\gt0$); và $A=qU$. Theo hình, $\\vec E$ hướng từ B sang A, $AC\\perp\\vec E$.</p><p class=\"text-base leading-relaxed my-2\">Hình chiếu của BC lên phương $\\vec E$: $d_{BC}=BC\\cos60^\\circ=5$ cm, nên $E=\\dfrac{U_{BC}}{d_{BC}}=\\dfrac{400}{0{,}05}=8000$ V/m.</p><p class=\"text-base leading-relaxed my-2\">$A_{AB}=qE\\cdot d_{AB}=10^{-9}\\cdot8000\\cdot(-0{,}05)=-4\\cdot10^{-7}$ J $=-0{,}4\\ \\mu$J (đi từ A đến B là ngược chiều $\\vec E$).</p><p class=\"text-base leading-relaxed my-2\">$A_{BC}=qU_{BC}=10^{-9}\\cdot400=4\\cdot10^{-7}$ J $=0{,}4\\ \\mu$J.</p><p class=\"text-base leading-relaxed my-2\">$A_{AC}=0$ vì $AC\\perp\\vec E$.</p><p class=\"text-base leading-relaxed my-2\">$A_{BC}-A_{AB}=0{,}4-(-0{,}4)=0{,}8\\ \\mu$J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đúng độ lớn 0,4 µJ nhưng sai dấu, điện tích dương đi ngược chiều điện trường thì lực điện sinh công âm. B sai dấu theo kiểu ngược lại: $A_{BC}=qU_{BC}=+0{,}4\\ \\mu$J vì $U_{BC}=400$ V dương. C không đúng vì AC vuông góc đường sức, điểm A và C cùng điện thế nên $A_{AC}=0$, không phải 0,2 µJ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Sai dấu: $A\\to B$ ngược chiều $\\vec{E}$ nên công âm, và giá trị tính cũng chưa đúng.",
+    "B": "Sai dấu: $B\\to C$ hợp với $\\vec{E}$ góc nhọn nên công dương, không âm.",
+    "C": "Quên $AC\\perp\\vec{E}$: hình chiếu lên đường sức bằng 0 nên $A_{AC}=0$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13596,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 0,
+   "options": [
+    "$-3,6.10^{-7} J,3,6.10^{-7} J, 0.$",
+    "$-3,6.10^{-6} J,-3,6.10^{-6} J, 0.$",
+    "$3,6.10^{-6} J,3,6.10^{-6} J,7,2.10^{-6}\\,\\mathrm{J.}$",
+    "$-3,6.10^{-6} J,-3,6.10^{-6} J,-7,2.10^{-6} J.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện tích $q=9.10^{-10}C$ chuyển động theo đoạn gấp khúc BCA trong điện trường đều có cường độ điện trường là $E.$ Biết tam giác $ABC$ vuông tại $A$ và $U_{\\mathrm{BC}}\\mathrm{= 400 V,}\\mathrm{BC = 10 cm,}\\alpha =60°.$ Công của lực điện dịch chuyển q trên các đoạn AB, BC, CA lần lượt là</p><figure class='fig'><svg viewBox='0 0 340 220' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arrE1d' markerWidth='8' markerHeight='8' refX='6' refY='3' orient='auto'><path d='M0,0 L6,3 L0,6 Z' fill='#F59E0B'/></marker></defs><line x1='20' y1='25' x2='320' y2='25' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><line x1='20' y1='60' x2='320' y2='60' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><line x1='20' y1='95' x2='320' y2='95' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><line x1='20' y1='130' x2='320' y2='130' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><line x1='20' y1='165' x2='320' y2='165' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><line x1='20' y1='200' x2='320' y2='200' stroke='#F59E0B' stroke-width='1.5' stroke-dasharray='4 3' marker-end='url(#arrE1d)'/><text x='296' y='90' fill='currentColor' font-size='13'>E</text><path d='M40 190 L260 190 L260 50 Z' fill='none' stroke='currentColor' stroke-width='2'/><path d='M246 190 L246 176 L260 176' fill='none' stroke='currentColor' stroke-width='1.5'/><path d='M66 190 A26 26 0 0 0 60 177' fill='none' stroke='#F43F5E' stroke-width='1.5'/><text x='52' y='175' fill='#F43F5E' font-size='13'>α</text><circle cx='40' cy='190' r='2.5' fill='currentColor'/><circle cx='260' cy='190' r='2.5' fill='currentColor'/><circle cx='260' cy='50' r='2.5' fill='currentColor'/><text x='26' y='208' fill='currentColor' font-size='14' font-weight='bold'>B</text><text x='256' y='208' fill='currentColor' font-size='14' font-weight='bold'>A</text><text x='256' y='42' fill='currentColor' font-size='14' font-weight='bold'>C</text></svg><figcaption>Tam giác ABC vuông tại A, đoạn gấp khúc BCA</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện không phụ thuộc đường đi: $A=q\\,U$ (hoặc $qE\\,d$ với $d$ là hình chiếu độ dời lên phương đường sức). Từ hình, $\\vec E\\parallel AB$ hướng từ B sang A, $AC\\perp\\vec E$.</p><p class=\"text-base leading-relaxed my-2\">Từ câu trước: $U_{BA}=U_{BC}=400$ V và $U_{CA}=0$.</p><p class=\"text-base leading-relaxed my-2\">$A_{AB}=qU_{AB}=q(-U_{BA})=9\\cdot10^{-10}\\cdot(-400)=-3{,}6\\cdot10^{-7}$ J.</p><p class=\"text-base leading-relaxed my-2\">$A_{BC}=qU_{BC}=9\\cdot10^{-10}\\cdot400=3{,}6\\cdot10^{-7}$ J.</p><p class=\"text-base leading-relaxed my-2\">$A_{CA}=qU_{CA}=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, C, D có bậc $10^{-6}$ J, sai một bậc: $9\\cdot10^{-10}\\cdot400=3{,}6\\cdot10^{-7}$ chứ không phải $3{,}6\\cdot10^{-6}$. Ngoài ra B có $A_{BC}$ âm trong khi $U_{BC}=+400$ V; C và D cho $A_{CA}\\neq0$ trong khi C và A cùng điện thế (CA vuông góc đường sức).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm lũy thừa khi tính $q.U$: $9.10^{-10}.400$ ra $10^{-7}$ chứ không phải $10^{-6}$; còn sai dấu $A_{BC}$ và bỏ qua $U_{CA}$.",
+    "C": "Nhầm lũy thừa $10^{-6}$ và đổi dấu công $A_{AB}$; $U_{CA}$ cũng bị tính sai, không bằng 0.",
+    "D": "Sai bậc lũy thừa và đổi dấu $A_{BC}$; cộng $U_{CB}$ với $U_{BA}$ sai nên $A_{CA}$ khác 0."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13603,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Công của lực điện và thế năng điện",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện tích $q=2\\ \\mu\\text{C}$ dịch chuyển giữa hai điểm M, N trong điện trường đều giữa hai bản kim loại tích điện trái dấu. Thế năng của q tại M và N lần lượt là $W_M=0,3\\text{ J}$, $W_N=0,5\\text{ J}.$</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Điện thế tại M là $V_M=25\\cdot10^{4}\\text{ V}.$",
+     "answer": false
+    },
+    {
+     "text": "Điện thế tại N là $V_N=25\\cdot10^{4}\\text{ V}.$",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế $U_{MN}=-10\\cdot10^{4}\\text{ V}.$",
+     "answer": true
+    },
+    {
+     "text": "Công lực điện thực hiện khi q dịch chuyển từ M đến N là $A_{MN}=0,2\\text{ J}.$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $V_M=\\dfrac{W_M}{q}=\\dfrac{0,3}{2\\cdot10^{-6}}=15\\cdot10^{4}\\text{ V}$ (không phải $25\\cdot10^4$ V).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $V_N=\\dfrac{W_N}{q}=\\dfrac{0,5}{2\\cdot10^{-6}}=25\\cdot10^{4}\\text{ V}.$</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $U_{MN}=V_M-V_N=15\\cdot10^{4}-25\\cdot10^{4}=-10\\cdot10^{4}\\text{ V}.$</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $A_{MN}=q\\cdot U_{MN}=2\\cdot10^{-6}\\cdot(-10\\cdot10^{4})=-0,2\\text{ J}$ — công này âm (lực điện cản trở chuyển động), không phải $+0,2$ J như phát biểu.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13608,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Công của lực điện và thế năng điện",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đám mây dông bị phân thành hai tầng: tầng trên mang điện dương, tầng dưới mang điện âm. Điện trường giữa hai tầng gần đều, hướng từ trên xuống dưới với $E=830\\text{ V/m}$, khoảng cách giữa hai tầng là $0,7\\text{ km}$, điện tích của tầng trên ước tính $Q_1=1,24\\text{ C}.$ Coi điện thế của tầng mây phía dưới là $V_1.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện thế của tầng mây phía trên là $16\\cdot10^{6}\\text{ V}.$",
+     "answer": true
+    },
+    {
+     "text": "Thế năng điện của tầng mây phía trên là $720440\\text{ J}.$",
+     "answer": true
+    },
+    {
+     "text": "Đo tiếp tầng mây phía dưới cách mặt đất $6450\\text{ m}$; điện trường giữa mặt đất và tầng dưới đám mây hướng thẳng đứng từ dưới lên với $E=250\\text{ V/m}$, điện tích tầng dưới ước tính $Q_2=-2,03\\text{ C}.$ Chọn mốc điện thế là mặt đất, điện thế của tầng dưới đám mây là $V'=2,8\\cdot10^{6}\\text{ V}.$",
+     "answer": false
+    },
+    {
+     "text": "Thế năng điện của tầng dưới đám mây có giá trị $-3273375\\text{ J}.$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chọn mốc thế năng tại tầng phía dưới: điện thế tầng trên $V=k\\dfrac{Q_1}{r}=9\\cdot10^{9}\\cdot\\dfrac{1,24}{700}\\approx16\\cdot10^{6}\\text{ V}.$</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $W=qU=qEd=1,24\\cdot830\\cdot700=720440\\text{ J}.$</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $V'=k\\dfrac{Q_2}{r'}=9\\cdot10^{9}\\cdot\\dfrac{-2,03}{6450}\\approx-2,8\\cdot10^{6}\\text{ V}$ — điện thế này âm (do $Q_2<0$), không phải $+2,8\\cdot10^{6}$ V như phát biểu.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $W'=Q_2E'd'=-2,03\\cdot250\\cdot6450=-3\\,273\\,375\\text{ J}.$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13613,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "-3,2",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại điểm M trong điện trường là $20\\,V$. Một electron có điện tích $e=-1,6\\cdot10^{-19}\\,C$ đặt tại M có thế năng là $X\\cdot10^{-18}\\,J$. Giá trị của X là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q$ tại điểm có điện thế $V$: $W=qV$.</p><p class=\"text-base leading-relaxed my-2\">$W=(-1{,}6.10^{-19}).20=-3{,}2.10^{-18}\\,J$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-3{,}2$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13614,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "200",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một điện tích $q=1\\,\\mu C$ di chuyển từ điểm A đến điểm B trong điện trường, lực điện thực hiện công $W=0,2\\,mJ$. Hiệu điện thế giữa hai điểm A, B là bao nhiêu Volt?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện: $A=qU$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U=\\dfrac{A}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $A=0{,}2\\,mJ=2.10^{-4}\\,J$, $q=10^{-6}\\,C$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{2.10^{-4}}{10^{-6}}=200\\,V$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $200$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13616,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "2",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thế năng của một electron tại điểm M trong điện trường của một điện tích điểm là $-3,2\\cdot10^{-19}\\,J$. Điện thế tại điểm M là bao nhiêu Volt?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q$ tại $M$: $W_M=qV_M$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_M=\\dfrac{W_M}{q}$, với electron $q=-1{,}6.10^{-19}\\,C$.</p><p class=\"text-base leading-relaxed my-2\">$V_M=\\dfrac{-3{,}2.10^{-19}}{-1{,}6.10^{-19}}=2\\,V$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13617,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "3",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi một điện tích $q=-2\\,C$ di chuyển từ điểm M đến N trong điện trường thì công của lực điện là $-6\\,J$. Hiệu điện thế $U_{MN}$ có giá trị bao nhiêu Volt?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện: $A_{MN}=qU_{MN}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_{MN}=\\dfrac{A_{MN}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{MN}=\\dfrac{-6}{-2}=3\\,V$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13620,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "57,6",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện tích $Q=8\\cdot10^{-10}\\,C$ cố định tạo ra điện trường. Điểm M cách Q một khoảng $1\\,m$, điểm N cách Q một khoảng $2\\,m$. Công cần thực hiện để dịch chuyển một electron từ M đến N có độ lớn là $X\\cdot10^{-20}\\,J$. Giá trị của X là bao nhiêu (làm tròn một chữ số thập phân)?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế do điện tích điểm: $V=\\dfrac{kQ}{r}$; công của lực điện (độ lớn) $A=\\left|e\\right|\\left|V_M-V_N\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$V_M=\\dfrac{9.10^{9}.8.10^{-10}}{1}=7{,}2\\,V$ và $V_N=\\dfrac{9.10^{9}.8.10^{-10}}{2}=3{,}6\\,V$</p><p class=\"text-base leading-relaxed my-2\">$A=1{,}6.10^{-19}.(7{,}2-3{,}6)=5{,}76.10^{-19}\\,J=57{,}6.10^{-20}\\,J$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $57{,}6$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13621,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "16,7",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm A, B nằm trên một đường sức của điện trường đều; M là điểm nằm giữa A và B. Một điện tích $q$ chuyển động từ A đến M thì công của lực điện là $2\\,J$; điện tích $6q$ chuyển động từ M đến B thì công của lực điện là $8\\,J$. Hiệu điện thế giữa hai điểm A, B là $200\\,V$. Giá trị của điện tích $q$ là bao nhiêu mili-Coulomb?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện: $A=qU$. Trên cùng đường sức, $U_{AB}=U_{AM}+U_{MB}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{AM}=\\dfrac{2}{q}$ và $U_{MB}=\\dfrac{8}{6q}=\\dfrac{4}{3q}$</p><p class=\"text-base leading-relaxed my-2\">$U_{AB}=\\dfrac{2}{q}+\\dfrac{4}{3q}=\\dfrac{10}{3q}=200\\,V$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow q=\\dfrac{10}{3.200}\\approx 0{,}0167\\,C=16{,}7\\,mC$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16{,}7$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13625,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "1522",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong một tia sét có điện tích $q = 25$ C phóng từ đám mây xuống mặt đất với hiệu điện thế $U = 1{,}4\\cdot10^{8}$ V. Nhiệt hóa hơi của nước ở $100°C$ là $L = 2{,}3\\cdot10^{6}$ J/kg. Năng lượng của tia sét làm bốc hơi được bao nhiêu kg nước ở $100°C$? (ghi số nguyên, làm tròn)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng của tia sét: $A=qU$; năng lượng này làm hoá hơi nước: $A=Lm$.</p><p class=\"text-base leading-relaxed my-2\">$A=25.1{,}4.10^{8}=3{,}5.10^{9}\\,J$</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{A}{L}=\\dfrac{3{,}5.10^{9}}{2{,}3.10^{6}}\\approx 1522\\,kg$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1522$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13632,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "-0,9",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nguyên tử helium gồm hạt nhân mang điện tích $+2e$ và hai electron chuyển động trên cùng một quỹ đạo tròn bán kính $r_0=0{,}53\\cdot10^{-10}$ m. Cho $e=1{,}6\\cdot10^{-19}$ C, $k=9\\cdot10^{9}\\,\\text{N.m}^2\\text{/C}^2$. Thế năng điện trường tương tác giữa hạt nhân và một electron là $X\\cdot10^{-17}$ J. Giá trị của X là bao nhiêu? (1 chữ số thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng tương tác giữa hai điện tích điểm: $W=\\dfrac{kq_1q_2}{r}$, với hạt nhân $q_1=+2e$ và một electron $q_2=-e$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{9.10^{9}.(2.1{,}6.10^{-19}).(-1{,}6.10^{-19})}{0{,}53.10^{-10}}\\approx -8{,}69.10^{-18}\\,J=-0{,}869.10^{-17}\\,J$</p><p class=\"text-base leading-relaxed my-2\">Làm tròn một chữ số thập phân: $X\\approx -0{,}9$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-0{,}9$</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13633,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "26,4",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Tại 3 đỉnh $A,B,C$ của tam giác vuông cân tại $A$ lần lượt đặt 3 điện tích điểm $q_1=2\\cdot10^{-8}$ C (tại A), $q_2=10^{-8}$ C (tại B), $q_3=-2\\cdot10^{-8}$ C (tại C), với $k=9\\cdot10^{9}\\,\text{N.m}^2\text{/C}^2$ và $AB=AC=2$ cm như hình vẽ. Thế năng điện trường của $q_2$ là bao nhiêu $\\mu$J? (1 chữ số thập phân)</p><figure class=\"fig\"><svg viewBox=\"0 0 300 260\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"40\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"60\" y1=\"220\" x2=\"260\" y2=\"220\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"60\" y1=\"40\" x2=\"260\" y2=\"220\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<circle cx=\"60\" cy=\"220\" r=\"7\" fill=\"#F59E0B\"/>\n<circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#F59E0B\"/>\n<circle cx=\"260\" cy=\"220\" r=\"7\" fill=\"#F59E0B\"/>\n<text x=\"25\" y=\"240\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">A</text>\n<text x=\"25\" y=\"256\" fill=\"currentColor\" font-size=\"13\">q₁</text>\n<text x=\"20\" y=\"35\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">B</text>\n<text x=\"20\" y=\"18\" fill=\"currentColor\" font-size=\"13\">q₂</text>\n<text x=\"267\" y=\"215\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">C</text>\n<text x=\"267\" y=\"231\" fill=\"currentColor\" font-size=\"13\">q₃</text>\n</svg><figcaption>Tam giác vuông cân tại A, ba điện tích tại A, B, C</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tam giác vuông cân tại A: $r_{12}=AB=0{,}02$ m, $r_{32}=BC=AB\\sqrt2\u0007pprox0{,}0283$ m.</p><p class=\"text-base leading-relaxed my-2\">Thế năng điện trường của $q_2$: $W_{t2}=q_2.k\\left(\\dfrac{q_1}{r_{12}}+\\dfrac{q_3}{r_{32}}\right)=10^{-8}\\cdot9\\cdot10^{9}\\left(\\dfrac{2\\cdot10^{-8}}{0{,}02}+\\dfrac{-2\\cdot10^{-8}}{0{,}0283}\right)\u0007pprox2{,}64\\cdot10^{-5}$ J $\u0007pprox26{,}4\\ \\mu$J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13634,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": "-5,1",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Tại 4 đỉnh $A,B,C,D$ của hình vuông $ABCD$ cạnh $5$ cm lần lượt đặt các điện tích điểm $q_1=2\\cdot10^{-8}$ C, $q_2=10^{-8}$ C, $q_3=-2\\cdot10^{-8}$ C, $q_4=-10^{-8}$ C như hình vẽ. Biết $k=9\\cdot10^{9}\\,\text{N.m}^2\text{/C}^2$, thế năng điện trường của $q_3$ là $X\\cdot10^{-5}$ J. Giá trị của X là bao nhiêu? (1 chữ số thập phân)</p><figure class=\"fig\"><svg viewBox=\"0 0 300 260\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"60\" y1=\"220\" x2=\"240\" y2=\"220\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"240\" y1=\"220\" x2=\"240\" y2=\"40\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"240\" y1=\"40\" x2=\"60\" y2=\"40\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"220\" stroke=\"#34D399\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<circle cx=\"60\" cy=\"220\" r=\"7\" fill=\"#F59E0B\"/>\n<circle cx=\"240\" cy=\"220\" r=\"7\" fill=\"#F59E0B\"/>\n<circle cx=\"240\" cy=\"40\" r=\"7\" fill=\"#F59E0B\"/>\n<circle cx=\"60\" cy=\"40\" r=\"7\" fill=\"#F59E0B\"/>\n<text x=\"25\" y=\"240\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">A</text>\n<text x=\"25\" y=\"256\" fill=\"currentColor\" font-size=\"13\">q₁</text>\n<text x=\"247\" y=\"240\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">B</text>\n<text x=\"247\" y=\"256\" fill=\"currentColor\" font-size=\"13\">q₂</text>\n<text x=\"247\" y=\"35\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">C</text>\n<text x=\"247\" y=\"18\" fill=\"currentColor\" font-size=\"13\">q₃</text>\n<text x=\"25\" y=\"35\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">D</text>\n<text x=\"25\" y=\"18\" fill=\"currentColor\" font-size=\"13\">q₄</text>\n</svg><figcaption>Bốn điện tích tại bốn đỉnh hình vuông ABCD</figcaption></figure>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với cạnh $a=0{,}05$ m, đường chéo $AC=a\\sqrt2\u0007pprox0{,}0707$ m; $BC=DC=a=0{,}05$ m.</p><p class=\"text-base leading-relaxed my-2\">$W_{t3}=kq_3\\left(\\dfrac{q_1}{AC}+\\dfrac{q_2}{BC}+\\dfrac{q_4}{DC}\right)=9\\cdot10^{9}(-2\\cdot10^{-8})\\left(\\dfrac{2\\cdot10^{-8}}{0{,}0707}+\\dfrac{10^{-8}}{0{,}05}+\\dfrac{-10^{-8}}{0{,}05}\right)\u0007pprox-5{,}1\\cdot10^{-5}$ J.</p><p class=\"text-base leading-relaxed my-2\">Giá trị của X là $-5{,}1$.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 683625,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 1,
+   "options": [
+    "chiều dài MN.",
+    "hình chiếu của đường đi lên phương chiều của một đường sức.",
+    "chiều dài đường đi của điện tích.",
+    "đường kính của quả cầu tích điện."
+   ],
+   "question": "Công của lực điện trường khi một điện tích di chuyển từ điểm M đến điểm N trong điện trường đều là A = qEd. Trong đó d là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, công của lực điện không phụ thuộc vào hình dạng đường đi, chỉ phụ thuộc vị trí điểm đầu và điểm cuối.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $A = qEd$, trong đó $q$ là điện tích, $E$ là cường độ điện trường.</p><p class=\"text-base leading-relaxed my-2\">Đại lượng $d$ là hình chiếu của đường đi (vectơ dịch chuyển $\\overrightarrow{MN}$) lên phương của một đường sức điện, tức là khoảng cách theo phương đường sức giữa hai điểm M và N.</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683626,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "A > 0 nếu q > 0.",
+    "A > 0 nếu q < 0.",
+    "A > 0 nếu q < 0",
+    "A = 0"
+   ],
+   "question": "Một điện tích chuyển động trong điện trường theo một đường cong kín. Gọi công của lực điện trong chuyến động đó là A thì",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực điện là lực thế (lực bảo toàn), nên công của lực điện không phụ thuộc hình dạng đường đi mà chỉ phụ thuộc vị trí đầu và vị trí cuối.</p><p class=\"text-base leading-relaxed my-2\">Với đường cong kín, điểm đầu trùng điểm cuối nên hiệu thế năng bằng không: $\\Delta W_t = W_{t,M} - W_{t,M} = 0$.</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện bằng độ giảm thế năng: $A = W_{t,M} - W_{t,N} = -\\Delta W_t$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $A = 0$ với mọi giá trị của $q$ (dương hoặc âm).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683658,
+  "chu_de": "Công của lực điện và thế năng điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công của lực điện và thế năng điện",
+   "answer": 3,
+   "options": [
+    "$A=qeB$ .",
+    "A=qFcosα.",
+    "$A=\\frac{E}{d}$ .",
+    "$A=qEd$ ."
+   ],
+   "question": "Trong một điện trường đều có cường độ E, khi một điện tích dương q di chuyển cùng chiều đường sức điện một đoạn d thì công của lực điện là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực điện trong điện trường đều không phụ thuộc hình dạng đường đi, chỉ phụ thuộc vị trí đầu và cuối: $A = qEd\\cos\\alpha$, trong đó $\\alpha$ là góc giữa lực điện $\\vec{F}$ và độ dời $\\vec{d}$.</p><p class=\"text-base leading-relaxed my-2\">Điện tích $q$ dương di chuyển cùng chiều đường sức điện nên $\\vec{F}$ cùng chiều $\\vec{d}$, suy ra $\\alpha = 0^\\circ$, $\\cos\\alpha = 1$.</p><p class=\"text-base leading-relaxed my-2\">Do đó $A = qEd$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

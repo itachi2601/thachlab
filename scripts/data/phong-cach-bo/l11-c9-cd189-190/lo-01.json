@@ -1,0 +1,821 @@
+[
+ {
+  "id": 291659,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "dương khi nhiệt độ tăng thì điện trở tăng.",
+    "dương khi nhiệt độ tăng thì điện trở giảm.",
+    "âm khi nhiệt độ tăng thì điện trở tăng.",
+    "âm khi nhiệt độ tăng thì điện trở giảm về bằng 0."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đặc điểm của điện trở nhiệt có hệ số nhiệt điện trở</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ số nhiệt điện trở dương (PTC): khi nhiệt độ tăng, điện trở suất tăng theo công thức $R=R_0[1+\\alpha(t-t_0)]$, do đó điện trở tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đảo quan hệ: hệ số nhiệt điện trở dương thì điện trở tăng theo nhiệt độ, không giảm.",
+    "C": "Lẫn dấu hệ số $\\alpha$ âm với xu hướng tăng: $\\alpha$ âm thì điện trở giảm khi nhiệt tăng.",
+    "D": "Thêm ý điện trở giảm về bằng 0, trong khi điện trở nhiệt chỉ giảm dần, không triệt tiêu."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292170,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 0,
+   "options": [
+    "thẳng đi qua gốc toạ độ.",
+    "cong đi qua gốc toạ độ.",
+    "thẳng không đi qua gốc toạ độ.",
+    "cong không đi qua gốc toạ độ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện vào hiệu điện thế giữa hai đầu dây dẫn có dạng là một đường</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một điện trở, $I=\\dfrac{1}{R}U$ là hàm bậc nhất qua gốc toạ độ nên đồ thị là đường thẳng đi qua gốc toạ độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm quan hệ tỉ lệ thuận với quan hệ bậc cao nên cho đồ thị là đường cong.",
+    "C": "Quên khi $U=0$ thì $I=0$, nên đồ thị phải đi qua gốc toạ độ.",
+    "D": "Lẫn hai lỗi: cho đồ thị là đường cong và không qua gốc, trái với $I=\\dfrac{U}{R}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292243,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 1,
+   "options": [
+    "cong hình elip.",
+    "thẳng.",
+    "hyperbol.",
+    "parabol."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đường đặc tuyến Vôn - Ampe biểu diễn sự phụ thuộc của cường độ dòng điện qua một điện trở vào hiệu điện thế hai đầu vật dẫn là đường</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Ôm cho đoạn mạch chỉ chứa điện trở: $I = \\dfrac{U}{R}$, với $R$ không đổi ở nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Dạng này có dạng $I = kU$ với $k = \\dfrac{1}{R}$ là hằng số, nên $I$ tỉ lệ bậc nhất với $U$.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị $I$ theo $U$ là đường thẳng đi qua gốc tọa độ, có độ dốc $\\dfrac{1}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đường đặc tuyến Vôn - Ampe của điện trở là đường thẳng (đáp án B).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn đồ thị $I$–$U$ của điện trở với đường elip, vốn không xuất hiện trong định luật Ohm.",
+    "C": "Nhầm tỉ lệ thuận với tỉ lệ nghịch nên chọn hyperbol; $I$ tỉ lệ thuận với $U$.",
+    "D": "Nhầm hàm bậc nhất với hàm bậc hai: $I=\\dfrac{U}{R}$ không có $U^2$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292316,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 1,
+   "options": [
+    "Khoảng cách giữa các ion nút mạng trong kim loại rất lớn.",
+    "Mật độ electron tự do trong kim loại rất lớn.",
+    "Mật độ các ion tự do lớn.",
+    "Giá trị điện tích chứa trong mỗi electron tự do của kim loại lớn hơn ở các chất khác."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Câu nào dưới đây cho biết kim loại dẫn điện tốt?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ hạt tải điện (electron tự do) trong kim loại rất cao nên kim loại dẫn điện rất tốt.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cho khoảng cách ion lớn thì dẫn điện tốt, trong khi dẫn điện do hạt tải tự do quyết định.",
+    "C": "Lẫn ion nút mạng (dao động tại chỗ) với hạt tải điện tự do là electron.",
+    "D": "Cho rằng điện tích mỗi electron ở kim loại lớn hơn; thực ra điện tích electron luôn bằng $e$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292535,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "sự va chạm của các electron tự do với các ion ở nút mạng tinh thể.",
+    "cấu trúc mạng tinh thể của kim loại.",
+    "nhiệt độ của kim loại thay đổi.",
+    "chuyển động nhiệt của các electron tự do trong kim loại."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nguyên nhân cơ bản gây ra điện trở của kim loại là do</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động nhiệt của các ion dương ở nút mạng cản trở electron tự do chuyển động, gây ra va chạm — đó là nguyên nhân cơ bản gây ra điện trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chỉ nêu yếu tố cấu trúc chung, chưa chỉ ra cơ chế va chạm trực tiếp cản trở electron.",
+    "C": "Lẫn yếu tố làm điện trở thay đổi với nguyên nhân gây ra điện trở.",
+    "D": "Lẫn chuyển động nhiệt của electron với sự va chạm của electron vào ion nút mạng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292754,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "thay đổi tùy theo nhiệt độ.",
+    "không phụ thuộc vào nhiệt độ.",
+    "chỉ tăng khi nhiệt độ thay đổi.",
+    "chỉ giảm khi nhiệt độ thay đổi."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt điện trở là loại điện trở có giá trị</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt điện trở là loại điện trở có giá trị thay đổi đáng kể theo nhiệt độ (có thể tăng hoặc giảm tuỳ loại NTC/PTC).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn nhiệt điện trở với điện trở thường, bỏ qua sự phụ thuộc vào nhiệt độ.",
+    "C": "Chỉ nghĩ tới loại PTC nên cho rằng điện trở luôn tăng, quên loại NTC.",
+    "D": "Chỉ nghĩ tới loại NTC nên cho rằng điện trở luôn giảm, quên loại PTC."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 292973,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 1,
+   "options": [
+    "không đổi.",
+    "tăng.",
+    "giảm.",
+    "tăng rồi giảm."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi nhiệt độ của dây dẫn kim loại tăng, điện trở của nó sẽ</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở kim loại phụ thuộc nhiệt độ theo hàm bậc nhất $R=R_0[1+\\alpha(t-t_0)]$, khi nhiệt độ tăng thì điện trở tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ qua sự phụ thuộc nhiệt độ của điện trở kim loại theo $R=R_0[1+\\alpha(t-t_0)]$.",
+    "C": "Nhầm với bán dẫn hay nhiệt điện trở NTC, điện trở giảm khi nhiệt độ tăng.",
+    "D": "Tự thêm giai đoạn đổi chiều biến thiên, trong khi $R$ phụ thuộc bậc nhất vào $t$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293046,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 2,
+   "options": [
+    "Điện trở là đại lượng đặc trưng cho mức độ cản trở dòng điện của vật dẫn.",
+    "Biến trở là điện trở có thể thay đổi giá trị.",
+    "Nhiệt độ của kim loại không ảnh hưởng đến giá trị điện trở của nó.",
+    "Dây dẫn càng dài thì điện trở càng lớn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây là <strong class=\"font-bold\">sai</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở kim loại phụ thuộc nhiệt độ theo hàm bậc nhất $R=R_0[1+\\alpha(t-t_0)]$ nên phát biểu C (nhiệt độ không ảnh hưởng) là sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: điện trở đo mức độ cản trở dòng điện của vật dẫn.",
+    "B": "Phát biểu này đúng: biến trở là linh kiện có giá trị điện trở điều chỉnh được.",
+    "D": "Phát biểu này đúng: $R=\\rho\\dfrac{l}{S}$ nên điện trở tỉ lệ thuận với chiều dài dây."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293192,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 1,
+   "options": [
+    "$R=R_0[1+\\alpha(t+t_0)]$.",
+    "$R=R_0[1+\\alpha(t-t_0)]$.",
+    "$R=R_0[1-\\alpha(t-t_0)]$.",
+    "$R=R_0[1-\\alpha(t+t_0)]$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện trở R của kim loại phụ thuộc nhiệt độ t theo công thức nào dưới đây?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở kim loại tăng gần như tuyến tính theo nhiệt độ: $R=R_0[1+\\alpha(t-t_0)]$, trong đó $R_0$ là điện trở ở nhiệt độ $t_0$ và $\\alpha\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: khi $t=t_0$ thì $R=R_0$; khi $t$ tăng thì $R$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và D: có $(t+t_0)$ nên khi $t=t_0$ cho $R=R_0(1+2\\alpha t_0)\\neq R_0$ (với A) hoặc $R_0(1-2\\alpha t_0)\\neq R_0$ (với D). Sai vì C: có dấu trừ trước $\\alpha$ nên $t$ tăng thì $R$ giảm, trái với kim loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng tổng $t+t_0$ thay vì độ chênh nhiệt độ $t-t_0$ so với mốc ban đầu.",
+    "C": "Đổi dấu trước $\\alpha$: kim loại nóng lên thì điện trở tăng, không giảm.",
+    "D": "Sai cả hai chỗ: dấu trước $\\alpha$ bị đổi và nhiệt độ bị cộng thay vì lấy hiệu."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293265,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 3,
+   "options": [
+    "Nhiệt độ của kim loại.",
+    "Kích thước của vật dẫn kim loại.",
+    "Bản chất của kim loại.",
+    "Nhiệt độ và bản chất của vật dẫn kim loại."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện trở suất của kim loại phụ thuộc vào yếu tố nào?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở suất xác định bằng $\\rho=\\rho_0[1+\\alpha(t-t_0)]$, phụ thuộc cả nhiệt độ lẫn bản chất (qua $\\rho_0$, $\\alpha$) của kim loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chỉ xét nhiệt độ mà bỏ sót bản chất kim loại, thể hiện qua $\\rho_0$ và $\\alpha$.",
+    "B": "Lẫn điện trở suất với điện trở: kích thước dây ảnh hưởng $R$, không ảnh hưởng $\\rho$.",
+    "C": "Chỉ xét bản chất kim loại mà bỏ sót ảnh hưởng của nhiệt độ qua $\\rho_0[1+\\alpha(t-t_0)]$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293338,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 1,
+   "options": [
+    "45 &#937;.",
+    "74,1 &#937;.",
+    "135 &#937;.",
+    "180 &#937;."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sợi dây đồng có điện trở $R_1$ ở 50&#8451;, hệ số nhiệt điện trở $\\alpha=4,3\\cdot10^{-3}K^{-1}$. Điện trở của sợi dây đó ở 100&#8451; là 90 &#937;. Điện trở của sợi dây đồng ở 50&#8451; là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở kim loại phụ thuộc nhiệt độ theo $R=R_1[1+\\alpha(t-t_1)]$ với $R_1$ là điện trở ở $50^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$90=R_1[1+4{,}3\\cdot10^{-3}(100-50)]=1{,}215\\,R_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_1=\\dfrac{90}{1{,}215}\\approx 74{,}1\\,\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $45\\,\\Omega$ nhân với $1{,}215$ chỉ ra $54{,}7\\,\\Omega$; $135\\,\\Omega$ và $180\\,\\Omega$ lớn hơn $90\\,\\Omega$, trong khi nhiệt độ tăng làm điện trở tăng, nên điện trở ở $50^\\circ\\text{C}$ phải nhỏ hơn $90\\,\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia 90 cho tỉ số nhiệt độ 100/50, tưởng điện trở tỉ lệ thuận với $t$ tính theo ℃.",
+    "C": "Ước lượng bằng cách nhân 90 với 1,5, không giải $R_1$ từ $R=R_1[1+\\alpha\\Delta t]$.",
+    "D": "Nhân 90 với tỉ số nhiệt độ, nhầm $R$ tỉ lệ với $t$ và bỏ qua $\\alpha$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293411,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 2,
+   "options": [
+    "25&#8451;.",
+    "75&#8451;.",
+    "90&#8451;.",
+    "100&#8451;."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sợi dây bạc có điện trở ở 50&#8451; là 37 &#937;. Khi nhiệt độ là t&#8451; thì điện trở là 43 &#937;. Biết hệ số nhiệt điện trở $\\alpha=4,3\\cdot10^{-3}K^{-1}$. Nhiệt độ t&#8451; có giá trị</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$R=R_0[1+\\alpha(t-t_0)]\\Leftrightarrow 43=37[1+4,3\\cdot10^{-3}(t-50)]\\Rightarrow t\\approx 90\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đổi chiều chênh lệch nhiệt độ: điện trở tăng thì $t$ phải lớn hơn $t_0$.",
+    "B": "Tính sai tỉ số $R/R_0-1$ nên độ chênh nhiệt độ $t-t_0$ bị lệch.",
+    "D": "Chọn mốc tròn theo cảm tính, chưa giải $t-t_0$ từ $\\alpha$ rồi cộng $t_0$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293484,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 3,
+   "options": [
+    "$48,2\\cdot10^{-8}\\Omega$.m.",
+    "$62,0\\cdot10^{-8}\\Omega$.m.",
+    "$58,5\\cdot10^{-8}\\Omega$.m.",
+    "$51,1\\cdot10^{-8}\\Omega$.m."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở nhiệt độ 20&#8451; điện trở suất của bạch kim là $10,6\\cdot10^{-8}\\Omega$.m. Biết hệ số nhiệt điện trở của bạch kim là $3,9\\cdot10^{-3}K^{-1}$. Ở nhiệt độ 1000&#8451; thì điện trở suất của bạch kim là bao nhiêu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở suất của kim loại phụ thuộc nhiệt độ theo $\\rho=\\rho_0[1+\\alpha(t-t_0)]$.</p><p class=\"text-base leading-relaxed my-2\">$\\rho=10{,}6\\cdot10^{-8}[1+3{,}9\\cdot10^{-3}(1000-20)]=10{,}6\\cdot10^{-8}\\cdot 4{,}822\\approx 51{,}1\\cdot10^{-8}\\,\\Omega.m$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $48{,}2\\cdot10^{-8}$, $58{,}5\\cdot10^{-8}$ và $62{,}0\\cdot10^{-8}\\,\\Omega.m$ chia cho $10{,}6\\cdot10^{-8}$ cho $4{,}55;\\ 5{,}52;\\ 5{,}85$, khác hệ số $4{,}822$ vừa tính (lệch do sai $\\Delta t$ hoặc bấm máy).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Tính sai độ chênh nhiệt độ $t-t_0$ nên thừa số $1+\\alpha\\Delta t$ bị lệch.",
+    "B": "Nhầm cách kết hợp $\\alpha$ với $\\Delta t$ trong $\\rho=\\rho_0[1+\\alpha\\Delta t]$, làm thừa số bị phình ra.",
+    "C": "Tính sai $\\alpha\\Delta t$ ở bước nhân hoặc cộng 1, nên thừa số nhân với $\\rho_0$ bị lệch."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 293922,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "Điện trở của quạt tăng lên.",
+    "Điện trở của quạt giảm xuống.",
+    "Dòng điện qua quạt tăng.",
+    "Hiệu điện thế qua quạt giảm."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một quạt điện có điện trở R, khi hoạt động lâu dài, nhiệt độ của quạt tăng. Điều này sẽ dẫn đến</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi nhiệt độ tăng, điện trở của các dây dẫn kim loại (dây quấn của quạt) cũng tăng theo.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm với chất bán dẫn; dây kim loại nóng lên thì điện trở tăng chứ không giảm.",
+    "C": "Nhầm hệ quả: điện trở tăng thì dòng điện giảm, không tăng.",
+    "D": "Lẫn hiệu điện thế nguồn với điện trở; nguồn cấp $U$ không đổi khi quạt nóng lên."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 685099,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 2,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218744414-hinh-15.png\" alt=\"Hình 15\" class=\"eq\" style=\"width:30.7px;height:16.6px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218744732-hinh-16.png\" alt=\"Hình 16\" class=\"eq\" style=\"width:32.7px;height:13.6px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218744908-hinh-17.png\" alt=\"Hình 17\" class=\"eq\" style=\"width:30.7px;height:16.5px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218745079-hinh-18.png\" alt=\"Hình 18\" class=\"eq\" style=\"width:42.7px;height:15.6px\" />"
+   ],
+   "question": "Hệ số nhiệt điện trở <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218745265-hinh-14.png\" alt=\"Hình 14\" class=\"eq\" style=\"width:15.3px;height:12.6px\" /> có đơn vị là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ số nhiệt điện trở xuất hiện trong công thức $\\rho=\\rho_0[1+\\alpha(t-t_0)]$; tích $\\alpha(t-t_0)$ phải không có thứ nguyên vì cộng với 1.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow[\\alpha]=\\dfrac{1}{[t-t_0]}$, mà độ chênh nhiệt độ đo bằng K (bằng độ chia của $^\\circ$C).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\alpha$ có đơn vị $\\text{K}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\Omega^{-1}$: đây là đơn vị độ dẫn điện (siemens), không có trong công thức của $\\alpha$. Sai vì $\\Omega\\text{m}$: đây là đơn vị điện trở suất $\\rho$, mà $\\alpha$ là hệ số tỉ đối. Sai vì $\\Omega\\text{K}^{-1}$: tích $\\alpha(t-t_0)$ sẽ có đơn vị $\\Omega$, không thể cộng với 1.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191940,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 3,
+   "options": [
+    "Nhiệt độ của kim loại càng cao thì dòng điện qua nó bị cản trở mạnh.",
+    "Khi nhiệt độ tăng thì điện trở suất của kim loại cũng tăng.",
+    "Một trong những tính chất nổi bật của vật liệu siêu dẫn là có thể duy trì dòng điện rất lâu khi đã bỏ nguồn điện.",
+    "Nhiệt độ của kim loại càng cao thì dòng điện qua nó bị cản trở yếu."
+   ],
+   "question": "Chọn phát biểu sai?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với kim loại, điện trở suất tăng khi nhiệt độ tăng theo công thức gần đúng $\\rho = \\rho_0[1+\\alpha(t-t_0)]$ với $\\alpha \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Điện trở của dây dẫn: $R = \\rho \\dfrac{l}{S}$. Khi nhiệt độ tăng, $\\rho$ tăng nên $R$ tăng, tức là dòng điện qua dây bị cản trở mạnh hơn, không phải yếu đi.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Nhiệt độ càng cao, dòng điện bị cản trở càng mạnh: <strong>Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">B. Nhiệt độ tăng thì điện trở suất của kim loại tăng: <strong>Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">C. Vật liệu siêu dẫn có thể duy trì dòng điện rất lâu sau khi đã ngắt nguồn (dòng điện không suy giảm trong vòng kín siêu dẫn): <strong>Đúng</strong>.</p><p class=\"text-base leading-relaxed my-2\">D. Nhiệt độ càng cao thì dòng điện bị cản trở yếu: <strong>Sai</strong>, vì điều này ngược với sự tăng điện trở theo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Phát biểu sai là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192687,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "tăng dần.",
+    "giảm dần.",
+    "tăng dần sau đó giảm dần.",
+    "không đổi."
+   ],
+   "question": "Một đường dây dẫn điện bằng nhôm, khi nhiệt độ môi trường tăng dần thì điện trở đường dây sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở của kim loại phụ thuộc nhiệt độ theo công thức gần đúng: $R = R_0[1 + \\alpha(t - t_0)]$, trong đó $\\alpha$ là hệ số nhiệt điện trở.</p><p class=\"text-base leading-relaxed my-2\">Đối với kim loại như nhôm, hệ số nhiệt điện trở $\\alpha \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Khi nhiệt độ môi trường $t$ tăng thì $(t - t_0) \\gt 0$ tăng, do đó $R$ tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: điện trở đường dây nhôm tăng dần khi nhiệt độ tăng. Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192689,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 2,
+   "options": [
+    "Đường cong đi qua gốc tọa độ",
+    "Đường thẳng không qua gốc tọa độ",
+    "Đường thẳng qua gốc tọa độ",
+    "Một đường cong bất kỳ"
+   ],
+   "question": ". Đường đặc trưng I - U của vật dẫn kim loại ở nhiệt độ không đổi có dạng:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Ôm cho đoạn mạch chỉ chứa điện trở: $I = \\dfrac{U}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Với vật dẫn kim loại ở nhiệt độ không đổi, điện trở $R$ là hằng số, không phụ thuộc vào $U$ và $I$.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $I$ tỉ lệ thuận với $U$ theo hệ số $\\dfrac{1}{R}$, nên đồ thị $I - U$ là một đường thẳng có hệ số góc $\\dfrac{1}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Khi $U = 0$ thì $I = 0$, do đó đường thẳng đi qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đường đặc trưng $I - U$ là đường thẳng qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192695,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "Các thiết bị điện mà chúng ta dùng hằng ngày đều có các điện trở. Hình bên biểu diễn đường đặc trưng vôn – ampe của điện trở $R_1$ và điện trở R2 của 2 thiết bị điện ở một nhiệt độ xác định.<br>III. PHẦN TỰ LUẬN (1,5  điểm) Học sinh giải vào giấy từ bài 1 đến bài 6.<br>Bài 1: Chọ tụ điện như hình bên, hãy cho biết ý nghĩa của cặp giá trị (3300 µF – 35 V) ghi trên tụ?<br>Bài 2: Ghép 2 tụ như hình bên biết: C1= 6. 10<sup>−6</sup>F, C2= 5. 10<sup>−6</sup>F. Tính điện dung tương đương của bộ tụ<br>Bài 3: Một máy hàn bu - lông dùng hiệu điện thế $220\\,\\text{V}$ không đổi có bộ tụ điện với điện dung C=0,09F. Năng lượng mà bộ tụ điện của máy hàn trên có thể tích được (tính theo đơn vị J) là bao nhiêu?<br>Bài 4: Trong thời gian 30 giây có một điện lượng 60 C chuyển qua tiết diện thẳng của dây dẫn. Cường độ dòng điện qua dây dẫn bằng bao nhiêu ampe?<br>Bài 5: Đồng là loại vật liệu dẫn điện phổ biến, mật độ electron tự do trong đồng là 8,5.10<sup>28</sup> m-3. Một dây dẫn bằng đồng có tiết diện 5. 10<sup>−6</sup> m2 mang dòng điện 15 A. Tốc độ trôi của electron trong dây dẫn trên là bao nhiêu? Lấy độ lớn điện tích của mỗi electron là $e = 1{,}6\\times 10^{-19}$C.<br>Bài 6: Một bóng đèn xe máy lúc thắp sáng có điện trở 12 Ω và cường độ dòng điện chạy qua dây tóc bóng đèn là 0,5 A. Hiệu điện thế giữa hai đầu dây tóc bóng đèn khi đó là bao nhiêu V?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217005172-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Từ đồ thị cho thấy  I tỉ lệ nghịch với U.",
+     "answer": false
+    },
+    {
+     "text": "Đường đặc trưng Vôn-Ampe là một đoạn thẳng đi qua gốc toạ độ.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở R1 có giá trị nhỏ hơn R2.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở  R2 có giá trị là 5 Ω.",
+     "answer": true
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192895,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 3,
+   "options": [
+    "$R_1$ = 10 Ω.",
+    "R1 > R2.",
+    "$R_2$ = 1,25 Ω.",
+    "$R_1$ = 0,4R2."
+   ],
+   "question": "Đường đặc trưng vôn – ampe của hai điện trở $R_1$ và R2 được biểu diễn như hình vẽ.<br>Chọn câu đúng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217009213-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường đặc trưng vôn–ampe của điện trở là đường thẳng qua gốc, độ dốc $\\dfrac IU=\\dfrac1R$; đường dốc hơn có điện trở nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Tại $U=10$ V: $R_1$ cho $I_1=1{,}25$ A, $R_2$ cho $I_2=0{,}5$ A (đọc theo lưới).</p><p class=\"text-base leading-relaxed my-2\">$R_1=\\dfrac{10}{1{,}25}=8\\ \\Omega$; $R_2=\\dfrac{10}{0{,}5}=20\\ \\Omega$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{R_1}{R_2}=0{,}4$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $R_1=10\\ \\Omega$ không đúng vì $R_1=8\\ \\Omega$ (ứng với $I=1$ A chứ không phải 1,25 A); $R_1\\gt R_2$ ngược lại, vì đường $R_1$ dốc hơn nên $R_1\\lt R_2$; $R_2=1{,}25\\ \\Omega$ lấy nhầm số 1,25 A trên trục $I$ làm điện trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192896,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 2,
+   "options": [
+    "điện trở giảm khi nhiệt độ tăng.",
+    "điện trở tăng khi nhiệt độ giảm.",
+    "điện trở tăng khi nhiệt độ tăng.",
+    "điện trở không thay đổi theo nhiệt độ."
+   ],
+   "question": "Điện trở nhiệt hệ số dương PTC có đặc điểm là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở nhiệt (thermistor) là linh kiện có điện trở phụ thuộc vào nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Loại có hệ số nhiệt điện trở dương, ký hiệu PTC (Positive Temperature Coefficient), có hệ số nhiệt $\\alpha \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Theo công thức $R = R_0[1 + \\alpha(t - t_0)]$ với $\\alpha \\gt 0$: khi nhiệt độ $t$ tăng thì $R$ tăng; khi nhiệt độ giảm thì $R$ giảm.</p><p class=\"text-base leading-relaxed my-2\">Vậy đặc điểm của PTC là điện trở tăng khi nhiệt độ tăng, đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1193634,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 1,
+   "options": [
+    "Đường đặc trưng vẫn là đường thẳng nhưng độ dốc tăng.",
+    "Đường đặc trưng vẫn là đường thẳng nhưng độ dốc giảm.",
+    "Đường đặc trưng trở thành đường cong.",
+    "Đường đặc trưng không thay đổi."
+   ],
+   "question": "Nếu tăng nhiệt độ của vật dẫn kim loại, đường đặc trưng I−U sẽ thay đổi như thế nào?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Với vật dẫn kim loại ở nhiệt độ không quá cao, định luật Ôm vẫn đúng: $I=\\dfrac{U}{R}$, nên đường đặc trưng $I-U$ là đường thẳng đi qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\"><strong>Độ dốc:</strong> Độ dốc của đường $I-U$ là $\\dfrac{\\Delta I}{\\Delta U}=\\dfrac{1}{R}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>Ảnh hưởng của nhiệt độ:</strong> Điện trở của kim loại tăng theo nhiệt độ theo công thức $R=R_0(1+\\alpha t)$ với $\\alpha\\gt 0$. Khi nhiệt độ tăng thì $R$ tăng, do đó $\\dfrac{1}{R}$ giảm.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Đường đặc trưng vẫn là đường thẳng qua gốc tọa độ nhưng độ dốc giảm. Đáp án <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194576,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 3,
+   "options": [
+    "0,48 Ω.",
+    "2,85 Ω.",
+    "0,30 Ω.",
+    "3,00 Ω."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217057369-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Đường đặc trưng vôn – ampe biểu diễn sự phụ thuộc giữa hiệu điện thế đặt vào và dòng điện chạy qua một điện trở có đồ thị như hình vẽ. Điện trở của linh kiện có giá trị là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $I$ theo $U$ là đường thẳng đi qua gốc nên linh kiện tuân theo định luật Ôm, điện trở không đổi: $R=\\dfrac{U}{I}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $U=0{,}4$ V ứng $I\\approx0{,}13$ A; $U=1{,}2$ V ứng $I=0{,}40$ A; $U=2{,}0$ V ứng $I\\approx0{,}66$ A.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R=\\dfrac{1{,}2}{0{,}40}=3{,}0\\ \\Omega$ (kiểm tra: $\\dfrac{2{,}0}{0{,}66}\\approx3{,}0\\ \\Omega$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $0{,}30\\ \\Omega$ và $0{,}48\\ \\Omega$: với $U=2{,}0$ V, các điện trở này cho $I=\\dfrac{2{,}0}{0{,}30}\\approx6{,}7$ A và $\\dfrac{2{,}0}{0{,}48}\\approx4{,}2$ A, trong khi đồ thị chỉ lên tới $0{,}66$ A. Không đúng vì $2{,}85\\ \\Omega$: cho $I=\\dfrac{2{,}0}{2{,}85}\\approx0{,}70$ A, lệch so với $0{,}66$ A đọc trên đồ thị (và $\\dfrac{1{,}2}{2{,}85}\\approx0{,}42$ A, lệch so với $0{,}40$ A).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194788,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 3,
+   "options": [
+    "không đổi khi nhiệt độ thay đổi.",
+    "chỉ đáng kể ở nhiệt độ âm.",
+    "tăng khi nhiệt độ tăng.",
+    "giảm khi nhiệt độ tăng."
+   ],
+   "question": "Điện trở nhiệt NTC (Negative Temperature Confficent) có giá trị điện trở<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217067232-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở nhiệt NTC (hệ số nhiệt điện trở âm) có điện trở giảm khi nhiệt độ tăng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Chọn D; A, B, C không đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194795,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "Để đo điện trở của một bóng đèn dây tóc, một học sinh đã tiến hành thí nghiệm với mạch điện như sơ đồ bên dưới, trong đó nguồn điện là loại có thể thay đổi hiệu điện thế. Kết quả đo cường độ dòng điện và hiệu điện thế được ghi lại như trên bảng. Từ đó học sinh này vẽ được đồ thị biểu diễn mối quan hệ giữa cường độ dòng điện qua bóng đèn và hiệu điện thế hai đầu đèn như hình vẽ.  <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217067416-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Xác định tính đúng sai của các ý dưới đây.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Chốt a gắn vào đầu dương của ampe kế, chốt b gắn vào đầu âm.",
+     "answer": false
+    },
+    {
+     "text": "Trình tự thí nghiệm là: Đóng khóa điện K; tăng dần Ung để tăng hiệu điện thế U giữa hai đầu bóng đèn; ghi giá trị hiệu điện thế U và cường độ dòng điện I trên vôn kế và ampe kế; vẽ đồ thị và kết luận.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở của bóng đèn là 5  và không đổi trong suốt quá trình thí nghiệm.",
+     "answer": false
+    },
+    {
+     "text": "Từ thí ngiệm ta có thể kết luận khi nhiệt độ tăng lên, điện trở của đèn cũng tăng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Theo sơ đồ, cực (+) của nguồn ở bên trái: dòng điện đi xuống qua đèn rồi đi lên vào ampe kế ở chốt b, ra ở chốt a. Vậy chốt b là đầu dương, chốt a là đầu âm. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">b) Trình tự: đóng K, tăng dần $U_{ng}$ để tăng U giữa hai đầu đèn, ghi số chỉ vôn kế và ampe kế, vẽ đồ thị, kết luận. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">c) Từ bảng: $R = \\dfrac{U}{I}$; với $U = 0{,}6\\ \\text{V}$ thì $R = 5\\ \\Omega$, với $U = 6\\ \\text{V}$ thì $R = \\dfrac{6}{0{,}31} \\approx 19{,}4\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Điện trở thay đổi, không phải 5 Ω không đổi. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">d) U tăng thì dây tóc nóng hơn và R tăng (đồ thị I–U cong xuống). <b>Đúng</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1195266,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 0,
+   "options": [
+    "$R_1$ = 20 Ω; $R_2$ = 5 Ω.",
+    "$R_1$ = 5 Ω; $R_2$ = 20 Ω.",
+    "$R_1$ = 10 Ω; $R_2$ = 5 Ω.",
+    "$R_1$ = 5 Ω; $R_2$ = 10 Ω."
+   ],
+   "question": "Từ đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện vào hiệu điện thế đối với hai điện trở $R_1$, R2 trong Hình vẽ. Điện trở $R_1$, R2 có giá trị là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217075801-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với điện trở thuần, $R=\\dfrac UI$ là hằng số, đọc từ một điểm bất kì trên đường thẳng; đường nằm trên (cùng $U$ có $I$ lớn hơn) có $R$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">Đường $R_2$ nằm trên: tại $U=5$ V có $I=1{,}0$ A</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_2=5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Đường $R_1$ nằm dưới: tại $U=6$ V có $I=0{,}3$ A</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R_1=20\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $R_1=5;R_2=20$ đổi chỗ hai điện trở, đường nằm trên mới có $R$ nhỏ; $R_2=10\\ \\Omega$ sẽ cho $I=0{,}5$ A tại 5 V, khác 1,0 A đọc được; $R_1=10\\ \\Omega$ sẽ cho $I=0{,}6$ A tại 6 V, khác 0,3 A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1195271,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B5_tat_ca_dap_an_khac"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "điện trở loại NTC giảm.",
+    "điện trở của hai loại đều giảm.",
+    "điện trở của cả hai loại đều tăng.",
+    "điện trở loại PTC giảm."
+   ],
+   "question": "Trên hình vẽ là hai loại điện trở nhiệt. Khi nhiệt độ tăng thì<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217076115-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở nhiệt có hai loại: NTC (hệ số nhiệt điện trở âm) có điện trở giảm khi nhiệt độ tăng; PTC (hệ số dương) có điện trở tăng khi nhiệt độ tăng.</p><p class=\"text-base leading-relaxed my-2\">Do đó khi nhiệt độ tăng, điện trở loại NTC giảm, điện trở loại PTC tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. Phương án B, C sai vì hai loại biến thiên ngược chiều nhau; D sai vì PTC tăng chứ không giảm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1195675,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "answer": 1,
+   "options": [
+    "cong hình elip.",
+    "thẳng.",
+    "hyperbol.",
+    "parabol."
+   ],
+   "question": "Đường đặc trưng Vôn - Ampe biểu diễn sự phụ thuộc của cường độ dòng điện qua một điện trở vào hiệu điện thế ở hai đầu điện trở là đường",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đoạn mạch chỉ có điện trở thuần $R$ và tuân theo định luật Ôm, cường độ dòng điện tỉ lệ thuận với hiệu điện thế ở hai đầu điện trở:</p><p class=\"text-base leading-relaxed my-2\">$I = \\dfrac{U}{R}$</p><p class=\"text-base leading-relaxed my-2\">Trong hệ trục tọa độ với trục hoành là $U$ và trục tung là $I$, phương trình trên có dạng $I = kU$ với $k = \\dfrac{1}{R}$ là hằng số (khi $R$ không đổi, tức là nhiệt độ không đổi).</p><p class=\"text-base leading-relaxed my-2\">Đây là phương trình của một đường thẳng đi qua gốc tọa độ, nên đường đặc trưng Vôn - Ampe là đường thẳng.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196112,
+  "chu_de": "Điện trở phụ thuộc nhiệt độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện trở phụ thuộc nhiệt độ",
+   "answer": 0,
+   "options": [
+    "điện trở nhiệt.",
+    "nguồn điện.",
+    "dây dẫn kim loại.",
+    "tụ điện."
+   ],
+   "question": "Linh kiện có điện trở thay đổi một cách rõ rệt theo nhiệt độ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở nhiệt (thermistor) là linh kiện được chế tạo để điện trở thay đổi rõ rệt theo nhiệt độ. Chọn A.</p><p class=\"text-base leading-relaxed my-2\">B sai: nguồn điện dùng để tạo hiệu điện thế, không phải linh kiện có điện trở biến đổi theo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">C sai: điện trở dây kim loại có tăng theo nhiệt độ nhưng thay đổi chậm, không rõ rệt.</p><p class=\"text-base leading-relaxed my-2\">D sai: tụ điện dùng để tích điện, không đặc trưng bởi điện trở thay đổi theo nhiệt độ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196117,
+  "chu_de": "Đường đặc trưng vôn – ampe",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đường đặc trưng vôn – ampe",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217108652-hinh-3.webp\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Hình bên là đường đặc trưng vôn – ampe của điện trở dây tóc bóng đèn sợi đốt.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trở của dây tóc bóng đèn không phụ thuộc vào nhiệt độ.",
+     "answer": false
+    },
+    {
+     "text": "Bóng đèn sợi đốt tuân theo định luật Ohm.",
+     "answer": false
+    },
+    {
+     "text": "Khi hiệu điện thế ở hai đầu bóng đèn là 2 V thì cường độ dòng điện qua dây tóc bóng đèn là 0,2 A.",
+     "answer": true
+    },
+    {
+     "text": "Khi hiệu điện thế ở hai đầu bóng đèn bằng 4 V thì điện trở của bóng đèn là 15,4 Ω.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đường đặc trưng không phải đường thẳng, $\\dfrac{U}{I}$ thay đổi: điện trở dây tóc tăng theo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Không tuân theo định luật Ohm vì $I$ không tỉ lệ thuận với $U$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đọc đồ thị: $U=2$ V thì $I=0{,}2$ A.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại $U=4$ V, $I\\approx 0{,}26$ A nên $R=\\dfrac{4}{0{,}26}\\approx 15{,}4\\ \\Omega$.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

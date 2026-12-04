@@ -1,0 +1,1066 @@
+{
+ "chac": [
+  {
+   "id": 5876,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Đề nói \"cơ năng của hệ lò xo\" dù chỉ cho một vật; ghi chú nhiễu A, C nói \"quên đổi biên độ\" trong khi 1,8 J là gắn nhầm đơn vị (lời giải đã đúng).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "1,8 J.",
+     "1,8 mJ.",
+     "3,6 J.",
+     "3,6 mJ."
+    ],
+    "question": "<p>Một vật khối lượng 100 gam dao động điều hòa theo phương trình $x=3\\cos\\left(2\\pi t-\\frac{\\pi}{3}\\right)$ cm ($t$ tính bằng s). Lấy $\\pi^2=10$. Cơ năng của hệ lò xo là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$, từ phương trình $\\omega=2\\pi$ rad/s, $A=3$ cm $=0{,}03$ m, $m=0{,}1$ kg, $\\omega^2=4\\pi^2=40$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}1\\cdot40\\cdot0{,}03^2=1{,}8\\cdot10^{-3}$ J $=1{,}8$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (1,8 J) lệch $10^3$ lần do không đổi mJ sang J; C và D (3,6) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=3{,}6$ mJ).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Quên đổi biên độ từ cm sang m, nên kết quả sai lớn về độ lớn.",
+     "C": "Thiếu hệ số $\\frac{1}{2}$ và quên đổi biên độ cm sang m.",
+     "D": "Bỏ sót hệ số $\\frac{1}{2}$ trong công thức cơ năng, kết quả gấp đôi."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "1,8 J.",
+     "1,8 mJ.",
+     "3,6 J.",
+     "3,6 mJ."
+    ],
+    "question": "<p>Một vật khối lượng 100 gam dao động điều hòa theo phương trình $x=3\\cos\\left(2\\pi t-\\frac{\\pi}{3}\\right)$ cm ($t$ tính bằng s). Lấy $\\pi^2=10$. Cơ năng của vật là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$, từ phương trình $\\omega=2\\pi$ rad/s, $A=3$ cm $=0{,}03$ m, $m=0{,}1$ kg, $\\omega^2=4\\pi^2=40$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}1\\cdot40\\cdot0{,}03^2=1{,}8\\cdot10^{-3}$ J $=1{,}8$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (1,8 J) lệch $10^3$ lần do không đổi mJ sang J; C và D (3,6) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=3{,}6$ mJ).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Tính đúng $1{,}8\\cdot10^{-3}$ J nhưng gắn nhầm đơn vị J thay cho mJ.",
+     "C": "Quên hệ số $\\frac{1}{2}$ (được 3,6 mJ) rồi lại gắn nhầm đơn vị J.",
+     "D": "Bỏ sót hệ số $\\frac{1}{2}$ trong công thức cơ năng, kết quả gấp đôi."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5877,
+   "tieu_chi": [
+    "B7",
+    "B12"
+   ],
+   "ly_do": "Lời giải gọi B, C là \"không khớp phép tính\" và ghi ≈0,142 J ≈ 144 mJ lẫn lộn; thực ra 1,44 mJ là lỗi đổi 6 cm thành 0,006 m, 2,88 mJ thêm lỗi quên ½.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "288 mJ.",
+     "2,88 mJ.",
+     "1,44 mJ.",
+     "144 mJ."
+    ],
+    "question": "<p>Một vật khối lượng 0,5 kg dao động điều hòa quanh vị trí cân bằng $O$ với biên độ 6 cm. Trong 1 phút vật thực hiện được 120 dao động. Cơ năng của vật gần nhất với giá trị</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$; trước hết tìm $\\omega$ từ số dao động trong 1 phút.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{60}{120}=0{,}5$ s nên $\\omega=\\dfrac{2\\pi}{T}=4\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}5\\cdot(4\\pi)^2\\cdot0{,}06^2\\approx0{,}142$ J $\\approx144$ mJ (với $\\pi^2=10$ thì $0{,}144$ J).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (288 mJ) gấp đôi do quên hệ số $\\dfrac{1}{2}$; B (2,88 mJ) và C (1,44 mJ) nhỏ hơn $0{,}142$ J khoảng 50 và 100 lần, không khớp phép tính.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Thiếu hệ số $\\frac{1}{2}$ trong công thức cơ năng, kết quả gấp đôi.",
+     "B": "Sai bậc 10 khi đổi đơn vị: nhầm cm sang m hoặc J sang mJ.",
+     "C": "Nhầm tần số góc: lấy $\\omega=2\\pi f$ với $f=2$ Hz thành $\\omega$ sai, hoặc nhầm đơn vị cuối."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "288 mJ.",
+     "2,88 mJ.",
+     "1,44 mJ.",
+     "144 mJ."
+    ],
+    "question": "<p>Một vật khối lượng 0,5 kg dao động điều hòa quanh vị trí cân bằng $O$ với biên độ 6 cm. Trong 1 phút vật thực hiện được 120 dao động. Cơ năng của vật gần nhất với giá trị</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hoà $W=\\dfrac{1}{2}m\\omega^2A^2$; trước hết tìm $\\omega$ từ số dao động trong 1 phút.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{60}{120}=0{,}5$ s nên $\\omega=\\dfrac{2\\pi}{T}=4\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}5\\cdot(4\\pi)^2\\cdot0{,}06^2\\approx0{,}142$ J $=142$ mJ, gần nhất với 144 mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (288 mJ) gấp đôi do quên hệ số $\\dfrac{1}{2}$; C (1,44 mJ) do đổi nhầm 6 cm thành 0,006 m nên kết quả nhỏ đi 100 lần; B (2,88 mJ) mắc cả hai lỗi trên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Quên hệ số $\\frac{1}{2}$ trong $W=\\frac{1}{2}m\\omega^2A^2$, kết quả gấp đôi.",
+     "B": "Đổi nhầm 6 cm thành 0,006 m và quên hệ số $\\frac{1}{2}$.",
+     "C": "Đổi nhầm 6 cm thành 0,006 m nên $A^2$ nhỏ đi 100 lần."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5888,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "\"x tính bằng cm, t tính bằng s\" ngoài $…$; lời giải và ghi chú nhiễu B, D không nêu đúng lỗi (16 mJ là nhân ½ hai lần, 128 mJ là lấy A = 16 cm).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "32 mJ.",
+     "16 mJ.",
+     "64 mJ.",
+     "128 mJ."
+    ],
+    "question": "<p>Một vật nhỏ khối lượng 100 gam dao động theo phương trình $x=8\\cos(10t)$ (x tính bằng cm, t tính bằng s). Động năng cực đại của vật là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại bằng cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$ với $m=0{,}1$ kg, $\\omega=10$ rad/s, $A=8$ cm $=0{,}08$ m.</p><p class=\"text-base leading-relaxed my-2\">$W_{d\\,max}=\\dfrac{1}{2}\\cdot0{,}1\\cdot10^2\\cdot0{,}08^2=0{,}032$ J $=32$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (64 mJ) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=0{,}064$ J); D (128 mJ) gấp bốn lần, ứng với việc lấy $A=16$ cm; B (16 mJ) không đúng vì $W=16$ mJ ứng $A\\approx5{,}7$ cm, khác 8 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Thêm hệ số $\\frac12$ lần nữa: áp dụng $\\frac{1}{2}$ hai lần trong $\\frac{m\\omega^2A^2}{2}$.",
+     "C": "Bỏ hệ số $\\frac12$ trong công thức cơ năng $W=\\frac{1}{2}m\\omega^2A^2$.",
+     "D": "Quên đổi đơn vị hoặc sai lũy thừa: lấy $A^2$ thành $A^3$ hay nhân thừa $2$ lần."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "32 mJ.",
+     "16 mJ.",
+     "64 mJ.",
+     "128 mJ."
+    ],
+    "question": "<p>Một vật nhỏ khối lượng 100 gam dao động theo phương trình $x=8\\cos(10t)$ ($x$ tính bằng cm, $t$ tính bằng s). Động năng cực đại của vật là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại bằng cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$ với $m=0{,}1$ kg, $\\omega=10$ rad/s, $A=8$ cm $=0{,}08$ m.</p><p class=\"text-base leading-relaxed my-2\">$W_{d\\,max}=\\dfrac{1}{2}\\cdot0{,}1\\cdot10^2\\cdot0{,}08^2=0{,}032$ J $=32$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (64 mJ) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=0{,}064$ J); D (128 mJ) gấp bốn lần do lấy $A=16$ cm (nhầm biên độ với chiều dài quỹ đạo); B (16 mJ) do nhân hệ số $\\dfrac{1}{2}$ hai lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Nhân hệ số $\\frac12$ hai lần nên kết quả chỉ còn một nửa.",
+     "C": "Bỏ hệ số $\\frac12$ trong công thức cơ năng $W=\\frac{1}{2}m\\omega^2A^2$.",
+     "D": "Lấy $A=16$ cm (nhầm biên độ với chiều dài quỹ đạo) nên kết quả gấp bốn."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5919,
+   "tieu_chi": [
+    "B10"
+   ],
+   "ly_do": "Đáp số 1,41 cm đúng (x² = 2·10⁻⁴ m²); câu làm tròn \"(làm tròn 2 chữ số thập phân)\" chưa theo lối đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "1,41",
+    "question": "<p>Con lắc lò xo nằm ngang có $k=100$ N/m, $m=1$ kg dao động điều hoà. Khi vật có động năng 10 mJ thì cách vị trí cân bằng 1 cm; khi có động năng 5 mJ thì cách vị trí cân bằng một đoạn là bao nhiêu cm? (làm tròn 2 chữ số thập phân)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_d + \\dfrac{1}{2}kx^2$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}01 + \\dfrac{1}{2}\\cdot100\\cdot0{,}01^2 = 0{,}015$ J.</p><p class=\"text-base leading-relaxed my-2\">Khi $W_d = 0{,}005$ J: $\\dfrac{1}{2}\\cdot100\\cdot x_2^2 = 0{,}015 - 0{,}005 = 0{,}01$ nên $x_2^2 = 2.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$x_2 = \\sqrt{2}\\ \\text{cm} \\approx 1{,}41$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}41$ cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "1,41",
+    "question": "<p>Con lắc lò xo nằm ngang có $k=100$ N/m, $m=1$ kg dao động điều hoà. Khi vật có động năng 10 mJ thì cách vị trí cân bằng 1 cm; khi có động năng 5 mJ thì cách vị trí cân bằng một đoạn là bao nhiêu cm (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_d + \\dfrac{1}{2}kx^2$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}01 + \\dfrac{1}{2}\\cdot100\\cdot0{,}01^2 = 0{,}015$ J.</p><p class=\"text-base leading-relaxed my-2\">Khi $W_d = 0{,}005$ J: $\\dfrac{1}{2}\\cdot100\\cdot x_2^2 = 0{,}015 - 0{,}005 = 0{,}01$ nên $x_2^2 = 2.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$x_2 = \\sqrt{2}\\ \\text{cm} \\approx 1{,}41$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}41$ cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5924,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Số \"−6,25√3\" trong $…$ chưa có {,} (KaTeX tách \"6, 25\"); đáp số 2 cm đúng (k = 625 N/m).",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "2",
+    "question": "<p>Con lắc lò xo mà vật dao động có khối lượng 1 kg, dao động điều hòa với cơ năng 125 mJ. Tại thời điểm ban đầu vật có vận tốc 25 cm/s và gia tốc $-6,25\\sqrt3$ m/s$^2$. Biên độ dao động của vật là bao nhiêu cm?</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = \\dfrac{1}{2}kx^2 + \\dfrac{1}{2}mv^2$, với $|a| = \\dfrac{k}{m}|x|$ nên $\\dfrac{1}{2}kx^2 = \\dfrac{(ma)^2}{2k}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv^2 = \\dfrac{1}{2}\\cdot1\\cdot0{,}25^2 = 0{,}03125$ J nên $\\dfrac{(6{,}25\\sqrt{3})^2}{2k} = 0{,}125 - 0{,}03125 = 0{,}09375$.</p><p class=\"text-base leading-relaxed my-2\">$k = \\dfrac{117{,}1875}{2\\cdot0{,}09375} = 625$ N/m.</p><p class=\"text-base leading-relaxed my-2\">$A = \\sqrt{\\dfrac{2W}{k}} = \\sqrt{\\dfrac{0{,}25}{625}} = 0{,}02$ m $= 2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$ cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "2",
+    "question": "<p>Con lắc lò xo mà vật dao động có khối lượng 1 kg, dao động điều hòa với cơ năng 125 mJ. Tại thời điểm ban đầu vật có vận tốc 25 cm/s và gia tốc $-6{,}25\\sqrt3$ m/s$^2$. Biên độ dao động của vật là bao nhiêu cm?</p>",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = \\dfrac{1}{2}kx^2 + \\dfrac{1}{2}mv^2$, với $|a| = \\dfrac{k}{m}|x|$ nên $\\dfrac{1}{2}kx^2 = \\dfrac{(ma)^2}{2k}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv^2 = \\dfrac{1}{2}\\cdot1\\cdot0{,}25^2 = 0{,}03125$ J nên $\\dfrac{(6{,}25\\sqrt{3})^2}{2k} = 0{,}125 - 0{,}03125 = 0{,}09375$.</p><p class=\"text-base leading-relaxed my-2\">$k = \\dfrac{117{,}1875}{2\\cdot0{,}09375} = 625$ N/m.</p><p class=\"text-base leading-relaxed my-2\">$A = \\sqrt{\\dfrac{2W}{k}} = \\sqrt{\\dfrac{0{,}25}{625}} = 0{,}02$ m $= 2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$ cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5927,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đáp số 0,13 J đúng (W = mgℓ(1 − cos30°) ≈ 0,134 J); \"30°\" trong $…$ và câu làm tròn chưa theo lối đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,13",
+    "question": "<p>Một con lắc đơn có chiều dài 1 m, khối lượng quả nặng 100 gam dao động với biên độ góc $30°$ tại nơi có $g=10$ m/s$^2$. Bỏ qua mọi ma sát. Cơ năng của con lắc đơn là bao nhiêu J? (làm tròn 2 chữ số thập phân)</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}1\\cdot10\\cdot1\\cdot(1-\\cos30^\\circ) = 1\\cdot(1-0{,}866) \\approx 0{,}134$ J.</p><p class=\"text-base leading-relaxed my-2\">Làm tròn hai chữ số thập phân.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}13$ J.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,13",
+    "question": "<p>Một con lắc đơn có chiều dài 1 m, khối lượng quả nặng 100 gam dao động với biên độ góc $30^\\circ$ tại nơi có $g=10$ m/s$^2$. Bỏ qua mọi ma sát. Cơ năng của con lắc đơn là bao nhiêu J (làm tròn kết quả đến chữ số hàng phần trăm)?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}1\\cdot10\\cdot1\\cdot(1-\\cos30^\\circ) = 1\\cdot(1-0{,}866) \\approx 0{,}134$ J.</p><p class=\"text-base leading-relaxed my-2\">Làm tròn hai chữ số thập phân.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}13$ J.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5929,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đáp số 1 J đúng (W = mgℓ(1 − cos60°)); \"60°\" viết trong $…$ bằng kí tự ° thay vì ^\\circ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "1",
+    "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=200$ gam, dây treo chiều dài $l=100$ cm. Kéo con lắc ra khỏi vị trí cân bằng một góc $60°$ rồi buông ra không vận tốc đầu. Lấy $g=10$ m/s$^2$. Năng lượng dao động của vật là bao nhiêu J?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 0{,}2$ kg, $l = 1$ m, $\\alpha_0 = 60^\\circ$ nên $\\cos60^\\circ = 0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}2\\cdot10\\cdot1\\cdot(1-0{,}5) = 1$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ J.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "1",
+    "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=200$ gam, dây treo chiều dài $l=100$ cm. Kéo con lắc ra khỏi vị trí cân bằng một góc $60^\\circ$ rồi buông ra không vận tốc đầu. Lấy $g=10$ m/s$^2$. Năng lượng dao động của vật là bao nhiêu J?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 0{,}2$ kg, $l = 1$ m, $\\alpha_0 = 60^\\circ$ nên $\\cos60^\\circ = 0{,}5$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}2\\cdot10\\cdot1\\cdot(1-0{,}5) = 1$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$ J.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 5932,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đáp số 2,5 mJ đúng; \"$m=0,2$\" thiếu {,} và lời giải viết \"2{,}5.10^{-3}\" dùng dấu chấm làm phép nhân.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "2,5",
+    "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=0,2$ kg, dao động nhỏ với biên độ $s_0=5$ cm và chu kì $T=2$ s. Lấy $g=\\pi^2=10$ m/s$^2$. Cơ năng của con lắc là bao nhiêu mJ?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc đơn dao động nhỏ: $W = \\dfrac{1}{2}m\\omega^2s_0^2$ với $\\omega = \\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\dfrac{2\\pi}{2} = \\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot0{,}2\\cdot\\pi^2\\cdot0{,}05^2 = \\dfrac{1}{2}\\cdot0{,}2\\cdot10\\cdot0{,}0025 = 2{,}5.10^{-3}$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}5$ mJ.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "2,5",
+    "question": "<p>Một con lắc đơn có khối lượng vật nặng $m=0{,}2$ kg, dao động nhỏ với biên độ $s_0=5$ cm và chu kì $T=2$ s. Lấy $g=\\pi^2=10$ m/s$^2$. Cơ năng của con lắc là bao nhiêu mJ?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc đơn dao động nhỏ: $W = \\dfrac{1}{2}m\\omega^2s_0^2$ với $\\omega = \\dfrac{2\\pi}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\dfrac{2\\pi}{2} = \\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot0{,}2\\cdot\\pi^2\\cdot0{,}05^2 = \\dfrac{1}{2}\\cdot0{,}2\\cdot10\\cdot0{,}0025 = 2{,}5\\cdot10^{-3}$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}5$ mJ.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1152573,
+   "tieu_chi": [
+    "B8",
+    "B11"
+   ],
+   "ly_do": "Bối cảnh chỉ một câu \"Một con lắc đơn dao động điều hòa.\" thiếu điều kiện bỏ qua lực cản (ý a phụ thuộc điều kiện này) và câu hỏi; ý a lỗi chính tả \"vật năng\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Một con lắc đơn dao động điều hòa.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cơ năng của vật năng luôn bảo toàn trong quá trình vật dao động.",
+      "answer": true
+     },
+     {
+      "text": "Chu kì dao động của vật tỉ lệ thuận với chiều dài dây treo.",
+      "answer": false
+     },
+     {
+      "text": "Khi vật nặng đi từ vị trí thấp nhất lên vị trí cao nhất thì vật nặng sẽ chuyển động nhanh dần.",
+      "answer": false
+     },
+     {
+      "text": "Khi động năng của vật tăng lên thì thế năng của vật sẽ giảm đi.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Khi bỏ qua ma sát và lực cản của môi trường, con lắc đơn chỉ chịu tác dụng của trọng lực (thế) và lực căng dây (không sinh công), nên cơ năng $W = W_d + W_t$ được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Chu kì của con lắc đơn là $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, tức $T$ tỉ lệ với $\\sqrt{l}$ (căn bậc hai của chiều dài), không tỉ lệ thuận với $l$.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi đi từ vị trí thấp nhất (vận tốc cực đại) lên vị trí biên (vận tốc bằng 0), động năng giảm nên vật chuyển động chậm dần, không phải nhanh dần.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Vì cơ năng không đổi: $W_d + W_t = W$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_t = W - W_d$. Khi $W_d$ tăng thì $W_t$ giảm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Một con lắc đơn dao động điều hoà tại một nơi xác định, bỏ qua mọi lực cản. Mỗi phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cơ năng của vật nặng luôn bảo toàn trong quá trình vật dao động.",
+      "answer": true
+     },
+     {
+      "text": "Chu kì dao động của vật tỉ lệ thuận với chiều dài dây treo.",
+      "answer": false
+     },
+     {
+      "text": "Khi vật nặng đi từ vị trí thấp nhất lên vị trí cao nhất thì vật nặng sẽ chuyển động nhanh dần.",
+      "answer": false
+     },
+     {
+      "text": "Khi động năng của vật tăng lên thì thế năng của vật sẽ giảm đi.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Khi bỏ qua ma sát và lực cản của môi trường, con lắc đơn chỉ chịu tác dụng của trọng lực (thế) và lực căng dây (không sinh công), nên cơ năng $W = W_d + W_t$ được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Chu kì của con lắc đơn là $T = 2\\pi\\sqrt{\\dfrac{l}{g}}$, tức $T$ tỉ lệ với $\\sqrt{l}$ (căn bậc hai của chiều dài), không tỉ lệ thuận với $l$.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi đi từ vị trí thấp nhất (vận tốc cực đại) lên vị trí biên (vận tốc bằng 0), động năng giảm nên vật chuyển động chậm dần, không phải nhanh dần.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Vì cơ năng không đổi: $W_d + W_t = W$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_t = W - W_d$. Khi $W_d$ tăng thì $W_t$ giảm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1152855,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề còn nhãn mức độ \"(NB)\" ở đầu câu; nội dung và đáp án C giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 2,
+    "options": [
+     "cực đại.",
+     "cực tiểu.",
+     "bằng động năng.",
+     "bằng thế năng."
+    ],
+    "question": "(NB) Khi vật dao động điều hoà chuyển động qua vị trí cân bằng, cơ năng của vật",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc dao động điều hòa được bảo toàn: $W = W_t + W_d = \\text{const}$, không phụ thuộc vị trí của vật.</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng, li độ $x = 0$ nên thế năng $W_t = \\dfrac{1}{2}kx^2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $W = W_d$, tức cơ năng bằng động năng (đạt giá trị cực đại $W_{d,\\max}$).</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là C. Phương án A sai vì cơ năng luôn không đổi, không phải \"cực đại\" riêng tại vị trí cân bằng. Phương án B sai vì cơ năng không bao giờ bằng cực tiểu (bằng 0) trừ khi biên độ bằng 0. Phương án D sai vì tại vị trí cân bằng thế năng bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 2,
+    "options": [
+     "cực đại.",
+     "cực tiểu.",
+     "bằng động năng.",
+     "bằng thế năng."
+    ],
+    "question": "Khi vật dao động điều hoà chuyển động qua vị trí cân bằng, cơ năng của vật",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc dao động điều hòa được bảo toàn: $W = W_t + W_d = \\text{const}$, không phụ thuộc vị trí của vật.</p><p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng, li độ $x = 0$ nên thế năng $W_t = \\dfrac{1}{2}kx^2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">Khi đó $W = W_d$, tức cơ năng bằng động năng (đạt giá trị cực đại $W_{d,\\max}$).</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là C. Phương án A sai vì cơ năng luôn không đổi, không phải \"cực đại\" riêng tại vị trí cân bằng. Phương án B sai vì cơ năng không bao giờ bằng cực tiểu (bằng 0) trừ khi biên độ bằng 0. Phương án D sai vì tại vị trí cân bằng thế năng bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1228391,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu hỏi phủ định \"sai\" chưa in đậm; nội dung và phương án đạt, giữ làm đại diện nhóm trùng (1155692, 1506991, 1507736).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "Thế năng của vật biến thiên tuần hoàn theo thời gian.",
+     "Động năng của vật biến thiên tuần hoàn theo thời gian.",
+     "Vận tốc của vật biến thiên điều hòa theo thời gian.",
+     "Cơ năng của vật biến thiên tuần hoàn theo thời gian."
+    ],
+    "question": "Khi nói về một vật dao động điều hòa, phát biểu nào sau đây sai?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Với dao động điều hòa, không có ma sát, cơ năng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = W_t + W_d = \\dfrac{1}{2}kA^2 = \\text{const}$</p><p class=\"text-base leading-relaxed my-2\">Thế năng: $W_t = \\dfrac{1}{2}kx^2 = \\dfrac{1}{2}kA^2\\cos^2(\\omega t+\\varphi)$, biến thiên tuần hoàn theo thời gian. Phát biểu A đúng.</p><p class=\"text-base leading-relaxed my-2\">Động năng: $W_d = W - W_t$, cũng biến thiên tuần hoàn với tần số gấp đôi tần số dao động. Phát biểu B đúng.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = -\\omega A\\sin(\\omega t+\\varphi)$, là hàm điều hòa theo thời gian. Phát biểu C đúng.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng không đổi theo thời gian, không biến thiên tuần hoàn. Phát biểu D sai.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đáp án: D</strong></p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "Thế năng của vật biến thiên tuần hoàn theo thời gian.",
+     "Động năng của vật biến thiên tuần hoàn theo thời gian.",
+     "Vận tốc của vật biến thiên điều hòa theo thời gian.",
+     "Cơ năng của vật biến thiên tuần hoàn theo thời gian."
+    ],
+    "question": "Khi nói về một vật dao động điều hoà, phát biểu nào sau đây <strong class=\"font-bold\">sai</strong>?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Với dao động điều hòa, không có ma sát, cơ năng được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = W_t + W_d = \\dfrac{1}{2}kA^2 = \\text{const}$</p><p class=\"text-base leading-relaxed my-2\">Thế năng: $W_t = \\dfrac{1}{2}kx^2 = \\dfrac{1}{2}kA^2\\cos^2(\\omega t+\\varphi)$, biến thiên tuần hoàn theo thời gian. Phát biểu A đúng.</p><p class=\"text-base leading-relaxed my-2\">Động năng: $W_d = W - W_t$, cũng biến thiên tuần hoàn với tần số gấp đôi tần số dao động. Phát biểu B đúng.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = -\\omega A\\sin(\\omega t+\\varphi)$, là hàm điều hòa theo thời gian. Phát biểu C đúng.</p><p class=\"text-base leading-relaxed my-2\">Cơ năng không đổi theo thời gian, không biến thiên tuần hoàn. Phát biểu D sai.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đáp án: D</strong></p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1473178,
+   "tieu_chi": [
+    "B3",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết tắt kiểu ghi chú (\"thả từ góc 45°, g = 10 m/s²\"), viết tắt VTCB; lời giải gọi D = 127 m/s là \"vô lý\" trong khi đó là lỗi dùng v = α₀√(gℓ) với α₀ = 45 (độ).",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "2,16 m/s",
+     "3,36 m/s",
+     "4,69 m/s",
+     "127 m/s"
+    ],
+    "question": "Con lắc đơn dài 0,8 m, thả từ góc 45°, g = 10 m/s². Tốc độ khi qua vị trí cân bằng là:",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn: thế năng ở góc $\\alpha_0$ (mốc tại VTCB) chuyển hết thành động năng ở VTCB.</p><p class=\"text-base leading-relaxed my-2\">$mgl(1 - \\cos\\alpha_0) = \\dfrac12 mv^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\sqrt{2gl(1 - \\cos\\alpha_0)}$.</p><p class=\"text-base leading-relaxed my-2\">$v = \\sqrt{2\\cdot 10\\cdot 0{,}8\\cdot(1 - \\cos 45^\\circ)} = \\sqrt{16\\cdot 0{,}2929} \\approx 2{,}16\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($3{,}36$ m/s) $= \\sqrt{16\\cos 45^\\circ}$, dùng $\\cos\\alpha_0$ thay cho $1 - \\cos\\alpha_0$ (độ cao tính từ điểm treo, không phải từ VTCB). C ($4{,}69$) $= 16\\cdot 0{,}2929$, quên lấy căn. D ($127$ m/s) vô lý: độ cao thả $h = 0{,}8(1 - \\cos 45^\\circ) \\approx 0{,}23$ m chỉ cho $v \\approx 2{,}2$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "2,16 m/s",
+     "3,36 m/s",
+     "4,69 m/s",
+     "127 m/s"
+    ],
+    "question": "Một con lắc đơn dài 0,8 m được thả nhẹ khi dây treo lệch góc $45^\\circ$ so với phương thẳng đứng. Lấy $g=10$ m/s². Bỏ qua mọi ma sát. Tốc độ của vật khi qua vị trí cân bằng là",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn: thế năng ở góc $\\alpha_0$ (mốc tại vị trí cân bằng) chuyển hết thành động năng ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">$mgl(1 - \\cos\\alpha_0) = \\dfrac12 mv^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\sqrt{2gl(1 - \\cos\\alpha_0)}$.</p><p class=\"text-base leading-relaxed my-2\">$v = \\sqrt{2\\cdot 10\\cdot 0{,}8\\cdot(1 - \\cos 45^\\circ)} = \\sqrt{16\\cdot 0{,}2929} \\approx 2{,}16\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($3{,}36$ m/s) $= \\sqrt{16\\cos 45^\\circ}$, dùng $\\cos\\alpha_0$ thay cho $1 - \\cos\\alpha_0$ (độ cao tính từ điểm treo, không phải từ vị trí cân bằng). C ($4{,}69$) $= 16\\cdot 0{,}2929$, quên lấy căn. D ($127$ m/s) $=45\\sqrt{10\\cdot0{,}8}$, dùng công thức gần đúng $v=\\alpha_0\\sqrt{gl}$ mà để $\\alpha_0$ bằng độ thay vì rad.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1473179,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề viết kiểu ghi chú \"Con lắc lò xo m = 100 g, k = 100 N/m…\", đại lượng ngoài $…$, kết thúc dấu hai chấm; đáp án 0,63 m/s đúng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "1,10 m/s",
+     "0,63 m/s",
+     "0,32 m/s",
+     "63 m/s"
+    ],
+    "question": "Con lắc lò xo m = 100 g, k = 100 N/m, biên độ 4 cm (π² = 10). Tại vị trí thế năng bằng 3 lần động năng, tốc độ của vật là:",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_t + W_đ$, và động năng liên hệ tốc độ qua $W_đ = \\dfrac12 mv^2$ với $W = \\dfrac12 m v_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\sqrt{k/m} = \\sqrt{100/0{,}1} = \\sqrt{1000} = 10\\pi\\ \\text{rad/s}$ (do $\\pi^2 = 10$); $v_{max} = \\omega A = 10\\pi\\cdot 0{,}04 \\approx 1{,}26\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = 3W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = 4W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v^2 = \\dfrac{v_{max}^2}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\dfrac{v_{max}}{2} \\approx 0{,}63\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}10$ m/s) $= v_{max}\\dfrac{\\sqrt3}{2}$, ứng với $W_đ = 3W_t$ (đọc ngược đề). C ($0{,}32$ m/s) $= v_{max}/4$, quên lấy căn của tỉ số $\\dfrac14$. D ($63$ m/s) $= 63$ cm/s, sai đơn vị: $\\omega A = 126$ cm/s, một nửa là $63$ cm/s, tức $0{,}63$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "1,10 m/s",
+     "0,63 m/s",
+     "0,32 m/s",
+     "63 m/s"
+    ],
+    "question": "Một con lắc lò xo gồm vật khối lượng $m=100$ g và lò xo độ cứng $k=100$ N/m dao động điều hoà với biên độ 4 cm. Lấy $\\pi^2=10$. Tại vị trí thế năng bằng 3 lần động năng, tốc độ của vật là",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_t + W_đ$, và động năng liên hệ tốc độ qua $W_đ = \\dfrac12 mv^2$ với $W = \\dfrac12 m v_{max}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = \\sqrt{k/m} = \\sqrt{100/0{,}1} = \\sqrt{1000} = 10\\pi\\ \\text{rad/s}$ (do $\\pi^2 = 10$); $v_{max} = \\omega A = 10\\pi\\cdot 0{,}04 \\approx 1{,}26\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$W_t = 3W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W = 4W_đ$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v^2 = \\dfrac{v_{max}^2}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v = \\dfrac{v_{max}}{2} \\approx 0{,}63\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}10$ m/s) $= v_{max}\\dfrac{\\sqrt3}{2}$, ứng với $W_đ = 3W_t$ (đọc ngược đề). C ($0{,}32$ m/s) $= v_{max}/4$, quên lấy căn của tỉ số $\\dfrac14$. D ($63$ m/s) $= 63$ cm/s, sai đơn vị: $\\omega A = 126$ cm/s, một nửa là $63$ cm/s, tức $0{,}63$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1540330,
+   "tieu_chi": [
+    "B7",
+    "B11"
+   ],
+   "ly_do": "Chữ phủ định \"sai\" chưa in đậm; phương án D lỗi chính tả \"thể năng\"; đáp án A (động năng ban đầu) giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "động năng ở thời điểm ban đầu.",
+     "động năng ở vị trí cân bằng.",
+     "tổng động năng và thế năng ở thời điểm bất kì.",
+     "thể năng ở vị trí biên."
+    ],
+    "question": "Khi nói về cơ năng của chất điểm dao động điều hòa, phát biểu nào sau đây là sai? Cơ năng của chất điểm dao động điều hòa luôn bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của chất điểm dao động điều hòa là đại lượng bảo toàn (không đổi) khi bỏ qua ma sát: $W = W_t + W_d = \\text{const}$, với $W = \\frac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">- B đúng: tại vị trí cân bằng, $x = 0$ nên thế năng bằng 0, động năng cực đại và bằng $W$. Do đó $W = W_{d,\\max}$ = động năng ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">- C đúng: theo định luật bảo toàn cơ năng, tại mọi thời điểm $W = W_d + W_t$.</p><p class=\"text-base leading-relaxed my-2\">- D đúng: tại vị trí biên, vận tốc bằng 0 nên động năng bằng 0, thế năng cực đại và bằng $W$.</p><p class=\"text-base leading-relaxed my-2\">- A sai: động năng ở thời điểm ban đầu phụ thuộc vào vận tốc ban đầu $v_0$ (có thể bằng 0, có thể khác $W$), nên nói chung không bằng cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu sai là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "động năng ở thời điểm ban đầu.",
+     "động năng ở vị trí cân bằng.",
+     "tổng động năng và thế năng ở thời điểm bất kì.",
+     "thế năng ở vị trí biên."
+    ],
+    "question": "Khi nói về cơ năng của chất điểm dao động điều hoà, phát biểu nào sau đây <strong class=\"font-bold\">sai</strong>? Cơ năng của chất điểm dao động điều hoà luôn bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của chất điểm dao động điều hòa là đại lượng bảo toàn (không đổi) khi bỏ qua ma sát: $W = W_t + W_d = \\text{const}$, với $W = \\frac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">- B đúng: tại vị trí cân bằng, $x = 0$ nên thế năng bằng 0, động năng cực đại và bằng $W$. Do đó $W = W_{d,\\max}$ = động năng ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">- C đúng: theo định luật bảo toàn cơ năng, tại mọi thời điểm $W = W_d + W_t$.</p><p class=\"text-base leading-relaxed my-2\">- D đúng: tại vị trí biên, vận tốc bằng 0 nên động năng bằng 0, thế năng cực đại và bằng $W$.</p><p class=\"text-base leading-relaxed my-2\">- A sai: động năng ở thời điểm ban đầu phụ thuộc vào vận tốc ban đầu $v_0$ (có thể bằng 0, có thể khác $W$), nên nói chung không bằng cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phát biểu sai là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542677,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn dẫn \"Bài nêu\", không có công thức, \"Sai vì\", dòng Chọn; đề kết thúc dấu hai chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "độ cứng $k$ và biên độ $A$",
+     "khối lượng $m$ và biên độ $A$",
+     "khối lượng $m$ và độ cứng $k$",
+     "chỉ khối lượng $m$"
+    ],
+    "question": "Bỏ qua ma sát, cơ năng của con lắc lò xo phụ thuộc vào:",
+    "difficulty": "de",
+    "explanation": "Bài nêu cơ năng phụ thuộc độ cứng $k$ và biên độ $A$, không phụ thuộc khối lượng vật nặng.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "độ cứng $k$ và biên độ $A$",
+     "khối lượng $m$ và biên độ $A$",
+     "khối lượng $m$ và độ cứng $k$",
+     "chỉ khối lượng $m$"
+    ],
+    "question": "Bỏ qua ma sát, cơ năng của con lắc lò xo dao động điều hoà phụ thuộc vào",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo bằng thế năng đàn hồi cực đại ở biên: $W=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức chỉ chứa độ cứng $k$ và biên độ $A$; khối lượng $m$ ảnh hưởng tới $\\omega$ và $v_{max}$ nhưng không có mặt trong $W$ khi đã biết $k$, $A$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, C, D đều đưa khối lượng $m$ vào, nhầm với công thức $W=\\dfrac{1}{2}mv_{max}^2$ mà quên $v_{max}$ cũng phụ thuộc $m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542681,
+   "tieu_chi": [
+    "B8",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý b \"W phụ thuộc vào khối lượng\" chưa nói giữ nguyên k, A nên dễ cãi; ý d dùng kí hiệu $E_d$, $E_t$ khác phần còn lại; lời giải chữ trơn dẫn \"Bài mục 2\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Xét cơ năng $W$ của con lắc lò xo dao động điều hoà (bỏ qua ma sát). Các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "$W$ tỉ lệ với bình phương biên độ.",
+      "answer": true
+     },
+     {
+      "text": "$W$ phụ thuộc vào khối lượng vật nặng.",
+      "answer": false
+     },
+     {
+      "text": "$W$ là hằng số theo thời gian.",
+      "answer": true
+     },
+     {
+      "text": "$E_d$ và $E_t$ đều không đổi theo thời gian.",
+      "answer": false
+     }
+    ],
+    "explanation": "Bài mục 2: $W$ tỉ lệ $A^2$, không phụ thuộc $m$, không đổi theo thời gian, còn $E_d$, $E_t$ biến thiên tuần hoàn.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Xét cơ năng $W$ của con lắc lò xo dao động điều hoà (bỏ qua ma sát). Các phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "$W$ tỉ lệ với bình phương biên độ.",
+      "answer": true
+     },
+     {
+      "text": "Khi giữ nguyên $k$ và $A$, $W$ phụ thuộc vào khối lượng vật nặng.",
+      "answer": false
+     },
+     {
+      "text": "$W$ là hằng số theo thời gian.",
+      "answer": true
+     },
+     {
+      "text": "Động năng và thế năng của vật đều không đổi theo thời gian.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát, cơ năng con lắc lò xo $W=\\dfrac{1}{2}kA^2$ được bảo toàn.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $W=\\dfrac{1}{2}kA^2$ nên $W$ tỉ lệ với $A^2$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Biểu thức $W=\\dfrac{1}{2}kA^2$ không chứa $m$; giữ nguyên $k$, $A$ thì đổi khối lượng vật nặng không làm $W$ thay đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Bỏ qua ma sát nên cơ năng bảo toàn, không đổi theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Động năng và thế năng biến thiên tuần hoàn với chu kì $\\dfrac{T}{2}$, chuyển hoá qua lại cho nhau; chỉ tổng của chúng không đổi.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542685,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Lời giải chỉ ghi \"Mục 2: W = ½kA²\", không nêu vì sao các nhiễu sai và không có dòng Chọn; đề kết thúc dấu hai chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "$\\dfrac{1}{2}kA^2$",
+     "$\\dfrac{1}{2}kA$",
+     "$kA^2$",
+     "$\\dfrac{1}{2}m\\omega A$"
+    ],
+    "question": "Cơ năng của con lắc lò xo dao động điều hoà với biên độ $A$ là:",
+    "difficulty": "de",
+    "explanation": "Mục 2: $W=\\dfrac{1}{2}kA^2$.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "$\\dfrac{1}{2}kA^2$",
+     "$\\dfrac{1}{2}kA$",
+     "$kA^2$",
+     "$\\dfrac{1}{2}m\\omega A$"
+    ],
+    "question": "Cơ năng của con lắc lò xo có độ cứng $k$ dao động điều hoà với biên độ $A$ là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo bằng thế năng đàn hồi cực đại tại biên ($x=\\pm A$, $v=0$): $W=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên bình phương biên độ; C thiếu hệ số $\\dfrac{1}{2}$ của thế năng đàn hồi; D thiếu bình phương cả $\\omega$ lẫn $A$ (đúng phải là $\\dfrac{1}{2}m\\omega^2A^2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542690,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đáp số 0,5 J đúng; lời giải một dòng không bọc <p>, không có câu nêu định luật và dòng \"Đáp số\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,5",
+    "question": "Con lắc lò xo có $k=100$ N/m dao động với biên độ $A=0{,}1$ m. Cơ năng của con lắc bằng bao nhiêu J?",
+    "difficulty": "de",
+    "explanation": "$W=\\dfrac{1}{2}kA^2=\\dfrac{1}{2}\\cdot100\\cdot0{,}1^2=0{,}5$ J.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,5",
+    "question": "Một con lắc lò xo có độ cứng $k=100$ N/m dao động điều hoà với biên độ $A=0{,}1$ m. Cơ năng của con lắc bằng bao nhiêu J?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo bằng thế năng đàn hồi cực đại tại biên: $W=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot100\\cdot0{,}1^2=0{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5 J.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542692,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Đáp số 0,2 J đúng; đề thiếu chủ ngữ \"Vật dao động…\", lời giải một dòng chữ trơn dùng kí hiệu $E_t$, $E_d$, không có dòng \"Đáp số\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,2",
+    "question": "Vật dao động điều hoà có cơ năng 0,5 J. Tại một vị trí động năng là 0,3 J thì thế năng bằng bao nhiêu J?",
+    "difficulty": "de",
+    "explanation": "$E_t=W-E_d=0{,}5-0{,}3=0{,}2$ J vì $W=E_t+E_d$.",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": "0,2",
+    "question": "Một vật dao động điều hoà có cơ năng 0,5 J. Tại vị trí vật có động năng 0,3 J thì thế năng của vật bằng bao nhiêu J?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát, cơ năng bảo toàn: $W=W_đ+W_t$.</p><p class=\"text-base leading-relaxed my-2\">$W_t=W-W_đ=0{,}5-0{,}3=0{,}2$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,2 J.</p>",
+    "theorySection": 1,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550871,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Nhiễu tốt (chu kì T/2, giảm dần), giữ làm đại diện thay câu 1542678; lời giải một câu chữ trơn, chưa có \"Sai vì\" và dòng Chọn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "biến thiên tuần hoàn với chu kì $T/2$",
+     "không đổi theo thời gian",
+     "biến thiên điều hoà với chu kì $T$",
+     "giảm dần theo thời gian về không"
+    ],
+    "question": "Bỏ qua ma sát, cơ năng của vật dao động điều hoà",
+    "difficulty": "de",
+    "explanation": "Bỏ qua ma sát, $W=E_t+E_d=\\frac{1}{2}kA^2$ là hằng số; đồ thị $W(t)$ nằm ngang.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Gán chu kì $T/2$ của động năng, thế năng cho tổng của chúng; hai phần đổi chỗ nên tổng không đổi.",
+     "C": "Lẫn cơ năng với li độ; đồ thị $W(t)$ là đường nằm ngang, không dao động.",
+     "D": "Cơ năng chỉ giảm dần khi có ma sát, trái với giả thiết đã bỏ qua ma sát."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 1,
+    "options": [
+     "biến thiên tuần hoàn với chu kì $T/2$",
+     "không đổi theo thời gian",
+     "biến thiên điều hoà với chu kì $T$",
+     "giảm dần theo thời gian về không"
+    ],
+    "question": "Bỏ qua ma sát, cơ năng của vật dao động điều hoà",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát, chỉ có lực đàn hồi (lực thế) sinh công nên cơ năng $W=W_đ+W_t=\\dfrac{1}{2}kA^2$ là hằng số.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A gán chu kì $\\dfrac{T}{2}$ của động năng, thế năng cho tổng của chúng; C lẫn cơ năng với li độ; D chỉ xảy ra khi có ma sát, trái giả thiết.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Gán chu kì $T/2$ của động năng, thế năng cho tổng của chúng; hai phần đổi chỗ nên tổng không đổi.",
+     "C": "Lẫn cơ năng với li độ; đồ thị $W(t)$ là đường nằm ngang, không dao động.",
+     "D": "Cơ năng chỉ giảm dần khi có ma sát, trái với giả thiết đã bỏ qua ma sát."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550872,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Câu một ý W ∝ A², nhiễu đúng lỗi bậc nhất/căn bậc hai; lời giải một câu chữ trơn, chưa có phép so tỉ số, \"Sai vì\", dòng Chọn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "tăng lên 4 lần",
+     "tăng lên 2 lần",
+     "không thay đổi",
+     "tăng lên $\\sqrt{2}$ lần"
+    ],
+    "question": "Giữ nguyên độ cứng $k$ của con lắc lò xo, tăng biên độ dao động lên gấp đôi thì cơ năng",
+    "difficulty": "de",
+    "explanation": "$W=\\frac{1}{2}kA^2$ tỉ lệ với $A^2$, nên $A$ gấp đôi thì $W$ gấp 4.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Coi cơ năng tỉ lệ bậc nhất với biên độ, quên $W=\\frac{1}{2}kA^2$ chứa $A^2$.",
+     "C": "Lẫn với chu kì, đại lượng không phụ thuộc biên độ; cơ năng thì phụ thuộc $A^2$.",
+     "D": "Lấy căn bậc hai tỉ số biên độ thay vì bình phương tỉ số đó."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 0,
+    "options": [
+     "tăng lên 4 lần",
+     "tăng lên 2 lần",
+     "không thay đổi",
+     "tăng lên $\\sqrt{2}$ lần"
+    ],
+    "question": "Giữ nguyên độ cứng $k$ của con lắc lò xo, tăng biên độ dao động lên gấp đôi thì cơ năng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng con lắc lò xo $W=\\dfrac{1}{2}kA^2$ tỉ lệ với bình phương biên độ khi $k$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{W'}{W}=\\left(\\dfrac{A'}{A}\\right)^2=2^2=4$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi $W$ tỉ lệ bậc nhất với $A$; C lẫn với chu kì (không phụ thuộc biên độ); D lấy căn bậc hai tỉ số biên độ thay vì bình phương.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Coi cơ năng tỉ lệ bậc nhất với biên độ, quên $W=\\frac{1}{2}kA^2$ chứa $A^2$.",
+     "C": "Lẫn với chu kì, đại lượng không phụ thuộc biên độ; cơ năng thì phụ thuộc $A^2$.",
+     "D": "Lấy căn bậc hai tỉ số biên độ thay vì bình phương tỉ số đó."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550873,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Câu một ý W không phụ thuộc m khi giữ k, A; lời giải một câu chữ trơn, chưa có \"Sai vì\" và dòng Chọn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "tăng lên gấp đôi",
+     "giảm đi một nửa",
+     "tăng lên 4 lần",
+     "không thay đổi"
+    ],
+    "question": "Con lắc lò xo dao động điều hoà, bỏ qua ma sát. Giữ nguyên $k$ và $A$, thay vật nặng bằng vật có khối lượng gấp đôi thì cơ năng",
+    "difficulty": "trung-binh",
+    "explanation": "Vì $\\omega^2=k/m$ nên $W=\\frac{1}{2}m\\omega^2A^2=\\frac{1}{2}kA^2$, không còn $m$; giữ $k$, $A$ thì $W$ không đổi.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "A": "Thấy $m$ trong $\\frac{1}{2}m\\omega^2A^2$ mà quên $\\omega^2=k/m$ giảm khi $m$ tăng.",
+     "B": "Suy từ việc vật nặng dao động chậm hơn, nhưng tích $m\\omega^2=k$ giữ nguyên nên $W$ không giảm.",
+     "C": "Bình phương nhầm khối lượng như với biên độ; cơ năng con lắc lò xo không chứa $m$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "answer": 3,
+    "options": [
+     "tăng lên gấp đôi",
+     "giảm đi một nửa",
+     "tăng lên 4 lần",
+     "không thay đổi"
+    ],
+    "question": "Con lắc lò xo dao động điều hoà, bỏ qua ma sát. Giữ nguyên $k$ và $A$, thay vật nặng bằng vật có khối lượng gấp đôi thì cơ năng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với con lắc lò xo $\\omega^2=\\dfrac{k}{m}$ nên $W=\\dfrac{1}{2}m\\omega^2A^2=\\dfrac{1}{2}kA^2$, không còn chứa $m$.</p><p class=\"text-base leading-relaxed my-2\">Giữ nguyên $k$ và $A$ thì $W$ không đổi dù khối lượng vật gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A thấy $m$ trong $\\dfrac{1}{2}m\\omega^2A^2$ mà quên $\\omega^2$ giảm khi $m$ tăng; B suy từ việc vật nặng dao động chậm hơn; C bình phương nhầm khối lượng như với biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "A": "Thấy $m$ trong $\\frac{1}{2}m\\omega^2A^2$ mà quên $\\omega^2=k/m$ giảm khi $m$ tăng.",
+     "B": "Suy từ việc vật nặng dao động chậm hơn, nhưng tích $m\\omega^2=k$ giữ nguyên nên $W$ không giảm.",
+     "C": "Bình phương nhầm khối lượng như với biên độ; cơ năng con lắc lò xo không chứa $m$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550884,
+   "tieu_chi": [
+    "B8",
+    "B12"
+   ],
+   "ly_do": "Bối cảnh tốt (cùng lò xo, cùng A, khác m) nhưng chưa có câu hỏi; lời giải một dòng chữ trơn, chưa tách từng ý Đúng/Sai. Ý d gần như là phủ định ý a (B9) — chấp nhận vì nhắm đúng hiểu lầm \"W chứa m\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Lần lượt gắn hai vật có khối lượng khác nhau vào cùng một lò xo nằm ngang, kéo cùng biên độ $A$ rồi thả nhẹ, bỏ qua ma sát.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cơ năng của hai con lắc bằng nhau.",
+      "answer": true
+     },
+     {
+      "text": "Con lắc có vật nặng hơn dao động với chu kì lớn hơn.",
+      "answer": true
+     },
+     {
+      "text": "Vật nặng hơn có tốc độ cực đại lớn hơn.",
+      "answer": false
+     },
+     {
+      "text": "Vì $W=\\frac{1}{2}m\\omega^2A^2$ có chứa $m$ nên vật nặng hơn có cơ năng lớn hơn.",
+      "answer": false
+     }
+    ],
+    "explanation": "$W=\\frac{1}{2}kA^2$ không phụ thuộc $m$; $T=2\\pi\\sqrt{m/k}$ tăng theo $m$; $\\omega$ giảm nên $v_{max}=\\omega A$ giảm.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Cùng lò xo và cùng biên độ thì $\\frac{1}{2}kA^2$ như nhau, không thể khác nhau.",
+     "1": "$T=2\\pi\\sqrt{m/k}$ tăng khi $m$ tăng, nên không thể coi vật nặng có chu kì nhỏ hơn hay bằng.",
+     "2": "Vật nặng có $\\omega=\\sqrt{k/m}$ nhỏ hơn nên $v_{max}=\\omega A$ nhỏ hơn, không lớn hơn.",
+     "3": "Quên $\\omega^2=k/m$ nên $m\\omega^2=k$, khối lượng bị triệt khỏi biểu thức cơ năng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Lần lượt gắn hai vật có khối lượng khác nhau vào cùng một lò xo nằm ngang, kéo cùng biên độ $A$ rồi thả nhẹ, bỏ qua ma sát. Mỗi phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cơ năng của hai con lắc bằng nhau.",
+      "answer": true
+     },
+     {
+      "text": "Con lắc có vật nặng hơn dao động với chu kì lớn hơn.",
+      "answer": true
+     },
+     {
+      "text": "Vật nặng hơn có tốc độ cực đại lớn hơn.",
+      "answer": false
+     },
+     {
+      "text": "Vì $W=\\frac{1}{2}m\\omega^2A^2$ có chứa $m$ nên vật nặng hơn có cơ năng lớn hơn.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng lò xo nên cùng $k$; với con lắc lò xo $W=\\dfrac{1}{2}kA^2$, $T=2\\pi\\sqrt{\\dfrac{m}{k}}$, $v_{max}=\\omega A=A\\sqrt{\\dfrac{k}{m}}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Cùng $k$, cùng $A$ nên $W=\\dfrac{1}{2}kA^2$ của hai con lắc bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=2\\pi\\sqrt{\\dfrac{m}{k}}$ tăng khi $m$ tăng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $v_{max}=A\\sqrt{\\dfrac{k}{m}}$ nên vật nặng hơn có tốc độ cực đại nhỏ hơn chứ không lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Trong $W=\\dfrac{1}{2}m\\omega^2A^2$ có $\\omega^2=\\dfrac{k}{m}$ nên $m\\omega^2=k$; cơ năng không phụ thuộc $m$ chứ không phải vật nặng hơn có cơ năng lớn hơn.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "0": "Cùng lò xo và cùng biên độ thì $\\frac{1}{2}kA^2$ như nhau, không thể khác nhau.",
+     "1": "$T=2\\pi\\sqrt{m/k}$ tăng khi $m$ tăng, nên không thể coi vật nặng có chu kì nhỏ hơn hay bằng.",
+     "2": "Vật nặng có $\\omega=\\sqrt{k/m}$ nhỏ hơn nên $v_{max}=\\omega A$ nhỏ hơn, không lớn hơn.",
+     "3": "Quên $\\omega^2=k/m$ nên $m\\omega^2=k$, khối lượng bị triệt khỏi biểu thức cơ năng."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550886,
+   "tieu_chi": [
+    "B8",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Bối cảnh viết tắt \"VTCB\" và chưa có câu hỏi; lời giải một dòng chữ trơn gộp 4 ý, chưa mở đầu \"a) Đúng.\"/\"c) Sai.\" từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Một con lắc lò xo nằm ngang có độ cứng $k$ (N/m). Kéo vật lệch khỏi VTCB một đoạn rồi thả nhẹ, bỏ qua ma sát.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Biên độ dao động bằng đoạn kéo lệch ban đầu.",
+      "answer": true
+     },
+     {
+      "text": "Để $W=\\frac{1}{2}kA^2$ ra đơn vị jun, biên độ phải đổi sang mét.",
+      "answer": true
+     },
+     {
+      "text": "Kéo lệch xa hơn thì chu kì dao động lớn hơn.",
+      "answer": false
+     },
+     {
+      "text": "Tốc độ cực đại của vật tỉ lệ với bình phương biên độ.",
+      "answer": false
+     }
+    ],
+    "explanation": "Thả nhẹ tại li độ kéo nên đó là biên độ; $k$ tính theo N/m thì $A$ phải theo m; chu kì không phụ thuộc $A$; $v_{max}=\\omega A$ tỉ lệ bậc nhất với $A$.",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "Thả nhẹ nghĩa là $v=0$ tại vị trí kéo, nên đó chính là biên, không thể coi là sai.",
+     "1": "$k$ có đơn vị N/m nên phải dùng $A$ theo mét thì $\\frac{1}{2}kA^2$ mới ra jun.",
+     "2": "Chu kì chỉ phụ thuộc $m$ và $k$, không phụ thuộc biên độ hay cách kích thích.",
+     "3": "Lẫn với cơ năng tỉ lệ $A^2$; tốc độ cực đại $\\omega A$ chỉ tỉ lệ bậc nhất với $A$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+    "question": "Một con lắc lò xo nằm ngang có độ cứng $k$ (tính bằng N/m). Kéo vật lệch khỏi vị trí cân bằng một đoạn rồi thả nhẹ, bỏ qua ma sát. Mỗi phát biểu sau đúng hay sai?",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Biên độ dao động bằng đoạn kéo lệch ban đầu.",
+      "answer": true
+     },
+     {
+      "text": "Để $W=\\frac{1}{2}kA^2$ ra đơn vị jun, biên độ phải đổi sang mét.",
+      "answer": true
+     },
+     {
+      "text": "Kéo lệch xa hơn thì chu kì dao động lớn hơn.",
+      "answer": false
+     },
+     {
+      "text": "Tốc độ cực đại của vật tỉ lệ với bình phương biên độ.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thả nhẹ nghĩa là $v=0$ tại vị trí kéo, nên đó là vị trí biên và đoạn kéo lệch bằng biên độ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $k$ tính bằng N/m nên $A$ phải tính bằng m thì $W=\\dfrac{1}{2}kA^2$ mới ra đơn vị J.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chu kì $T=2\\pi\\sqrt{\\dfrac{m}{k}}$ chỉ phụ thuộc $m$, $k$, không phụ thuộc biên độ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $v_{max}=\\omega A$ tỉ lệ bậc nhất với $A$ chứ không tỉ lệ với $A^2$ (cơ năng mới tỉ lệ với $A^2$).</p>",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "Thả nhẹ nghĩa là $v=0$ tại vị trí kéo, nên đó chính là biên, không thể coi là sai.",
+     "1": "$k$ có đơn vị N/m nên phải dùng $A$ theo mét thì $\\frac{1}{2}kA^2$ mới ra jun.",
+     "2": "Chu kì chỉ phụ thuộc $m$ và $k$, không phụ thuộc biên độ hay cách kích thích.",
+     "3": "Lẫn với cơ năng tỉ lệ $A^2$; tốc độ cực đại $\\omega A$ chỉ tỉ lệ bậc nhất với $A$."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

@@ -161,6 +161,7 @@ FILES=(
   "supabase/migrations/20261201120000_giong_van_thong_bao_loi.sql|Giọng văn thông báo lỗi: thay ~56 chuỗi raise exception xưng em/bạn/thầy trong hàm public đang chạy (đọc pg_get_functiondef, replace, create or replace); rollback perf/rollback/20261201120000_giong_van_thong_bao_loi.down.sql|lúc nào cũng được (chỉ thay hàm, không quét bảng)"
   "supabase/migrations/20261202150000_ta_ban_giao_buoi.sql|Bàn giao buổi trợ giảng: RPC ta_handover_feed (GV xem mọi lớp, TA chỉ khối mình) + trigger gửi thông báo cho TA buổi cùng khối diễn ra sau trong tuần khi phiếu lên lớp được nộp; chỉ tạo hàm/trigger mới, rollback cuối file|lúc nào cũng được (không quét bảng)"
   "supabase/migrations/20261203100000_cau_chum_dan_nhom.sql|Câu chùm kiểu đề Bộ: exam_q_public + mistake_q_public giữ dan/nhom, question_content_hash bỏ nhom/noiCauTruoc, guest_exam_start xáo theo khối chùm; chỉ thay 4 hàm, rollback cuối file|lúc nào cũng được (không quét bảng), TRƯỚC deploy giao diện câu chùm"
+  "supabase/migrations/20261204150000_nhom_thuyet_trinh.sql|Nhóm thuyết trình theo lớp học phần (GCPT trước): 4 bảng course_group_* (RLS bật, revoke hết, chỉ qua RPC) + 15 RPC nhom_tt_* (GV can_manage_course; SV ghi danh active chọn/rời nhóm khi mở, chặn đủ người); chỉ tạo mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới), TRƯỚC deploy giao diện"
 )
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
