@@ -778,7 +778,7 @@ Lý do: chiếu bản dọc 1080×1920 lên tivi 50" (màn ngang) thì phần m�
 **Cách dùng** (thêm `--ngang` vào mọi lệnh cũ; bản dọc không đổi — băm 12 khung × 5 clip trùng khớp bản trước khi sửa):
 - `render.py <clip> --ngang` → `ra/<id>-ngang.mp4` 1920×1080, cùng thời lượng, cùng mốc giây, cùng âm thanh.
 - `render.py <clip> --ngang --sheet` → `ra/<id>-ngang-sheet.png`; `--ngang --preview` → `ra/<id>-ngang-preview/`.
-- Tải: `npx tsx scripts/tai-clip-len-storage.mts ra/<id>-ngang.mp4 --tn <id> --toi-da 55 --ban ngang --apply` rồi **`git checkout -- content/thi-nghiem/<id>.json`** ngay (script ghi đè khối `video` của kho bằng bản ngang).
+- Tải: `npx tsx scripts/tai-clip-len-storage.mts ra/<id>-ngang.mp4 --tn <id> --toi-da 55 --ban ngang --apply` (từ 4/12 `--ban ngang` chỉ tải + in URL, KHÔNG ghi khối `video` của kho; không cần `git checkout`).
 
 **Bố cục** (`engine.py`: `frame_ngang`, `chrome_ngang`, hằng `SCALE_N/BXN/BYN/CXN0/CXN1/CAP_N/TITLE_N`):
 - Đi theo thân (thu 0,64, dán ở x 24–715, y 16–970): MỌI thứ cảnh tự vẽ — hình, thẻ Dự đoán, THỬ NGHĨ, `keyword`, `chot_hoi`, thanh đếm, bảng. Vùng 200..1690 của khung dọc nằm trọn trên vạch 972 px (thanh điều khiển trình duyệt che ~10% dưới khi dừng).
@@ -792,7 +792,7 @@ Lý do: chiếu bản dọc 1080×1920 lên tivi 50" (màn ngang) thì phần m�
 
 **Quét 253 kịch bản** (đo biên nội dung 3 khung/cảnh mọi clip, không render):
 - Không clip nào tự ghi đè `frame`/`chrome` hay dùng `SRC0/SRC1/DST0/SCALE/TITLE_Y/CAP_Y1`; `IMG_REF` riêng (camungdt, bay_chung lớp RGBA) vẫn chạy đúng vì thân được vẽ trước khi cắt. → về cấu trúc **251/251 clip import được chạy thẳng**.
-- 2 clip không import được (lỗi có sẵn, KHÔNG do bản ngang): `baotoandl2`, `dientruongdeu1` — `_kiem_so()` assert hỏng vì `so_lieu_mau.ghi_chu` trong kho đã bị ghi đè (sự cố merge 3/12, nhật ký skill mục 1).
+- 2 clip `baotoandl2`, `dientruongdeu1` (đã SỬA 4/12): `_kiem_so()` còn đối chiếu `ghi_chu` cũ; kho đổi hợp lệ 27/11 (chốt xe ngược chiều: v1' = −0,20, v2' = +0,60 m/s) và 28/11 (chốt d = 3 cm → 500 000 V/m), không phải ghi đè 3/12. Đã sửa assert; dựng dọc + ngang đạt, khung hình khớp.
 - 4 clip vẽ ra ngoài vùng 200..1690 (`antoan2`, `bay-ch4-03`, `coulomb2`, `thangnhietdo1`): phần đó bị cắt Y HỆT bản dọc, không phải lỗi mới.
 - Đáy nội dung: trung vị y 1590, 90% ≤ 1650, tối đa 1689 → mọi clip lọt trên vạch 972 ở bản ngang.
 - Thử 5 clip đại diện (`--ngang --sheet`): l9ohm1 (L9), biendang2 (L10, đáy 1689), songngangdoc2 + coulomb2 (L11), bay-ch4-03 (bẫy) — bố cục đúng, không cắt/đè.
