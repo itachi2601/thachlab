@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Award, CalendarCheck, Construction, FileSpreadsheet, GraduationCap, LayoutDashboard, NotebookPen, Users2, X } from "lucide-react";
+import { Award, CalendarCheck, Construction, FileSpreadsheet, GraduationCap, LayoutDashboard, NotebookPen, Presentation, Users2, X } from "lucide-react";
 import { fetchCncLessons, type CncLesson } from "@/services/cnc-lessons";
 import { fetchCncCourses, fetchCourseEnrollments, type CourseOffering, type EnrollmentRow } from "@/services/course-enrollments";
 import { fetchCncLearningRecords, subscribeToCncLearningRecords, unsubscribeFromCncLearningRecords, type CncLearningRecord } from "@/services/cnc-learning-records";
@@ -42,6 +42,7 @@ const HomeroomAttendancePanel = lazyTab(() => import("@/components/dashboard/Hom
 const HomeroomGradebook = lazyTab(() => import("@/components/dashboard/HomeroomGradebook"));
 const HomeroomShcnPanel = lazyTab(() => import("@/components/dashboard/HomeroomShcnPanel"));
 const TeacherAvcnProgress = lazyTab(() => import("@/components/dashboard/TeacherAvcnProgress"));
+const TeacherGroupPanel = lazyTab(() => import("@/components/dashboard/TeacherGroupPanel"));
 const CncMillingLiveMonitor = lazyTab(() => import("@/components/admin/CncMillingLiveMonitor"), false);
 import { SUBJECTS, getSubject, HOMEROOM_SUBJECT_CODE } from "@/services/subjects";
 import { useAuth } from "@/components/auth/AuthProvider";
@@ -84,7 +85,7 @@ export default function TeacherCourseDashboard() {
   // thay vì tab Tổng quan nhiều biểu đồ/chỉ số họ chưa cần đến.
   // Lối vào từ hub CTTC: /dashboard?mon=<mã môn>&tab=<tab> mở sẵn đúng môn + tab.
   const [urlParams]=useState(()=>{try{return new URLSearchParams(window.location.search);}catch{return new URLSearchParams();}});
-  const TABS=["overview","grades","competencies","attendance","shcn","roster"] as const;
+  const TABS=["overview","grades","competencies","attendance","shcn","groups","roster"] as const;
   const urlTab=TABS.find(t=>t===urlParams.get("tab"));
   const [activeTab,setActiveTab]=useState<(typeof TABS)[number]>(urlTab??(isInstructor?"attendance":"overview"));
   // Gộp "Điểm & tiến độ" + "Tổng kết điểm" thành 1 tab Bảng điểm với 2 chế độ xem.
@@ -126,6 +127,8 @@ export default function TeacherCourseDashboard() {
   const courseFiltered = Boolean(courseQuery.trim() || courseYear || courseStatus !== "all");
   const subject = getSubject(subjectCode);
   const isHomeroom = subjectCode === HOMEROOM_SUBJECT_CODE;
+  // Nhóm thuyết trình: môn lý thuyết (GCPT, CNCTM, AVCN…), không áp cho lớp chủ nhiệm / môn thực hành.
+  const hasGroups = !isHomeroom && !subject.isPracticum;
 
   // Lớp chủ nhiệm chỉ dùng 4 tab: Điểm danh · Sinh hoạt lớp · Bảng điểm · Danh sách lớp.
   // Suy ra tab hiển thị ngay lúc render thay vì setState trong effect.
@@ -233,11 +236,12 @@ export default function TeacherCourseDashboard() {
     </section>
 
     {subject.isPracticum&&<Link href="/giang-vien" className="flex min-h-12 items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary-soft px-4 py-3 text-sm font-bold text-primary"><span>Ca thực hành gọn trên điện thoại: điểm danh · máy · cuối ca · chấm rubric</span><span aria-hidden>→</span></Link>}
-    <nav className="sticky top-20 z-40 flex gap-2 overflow-x-auto rounded-2xl border border-line bg-panel-deep/95 p-2 shadow-xl backdrop-blur">{([{id:"overview",label:subject.hasCurriculum?"Buổi học":"Tổng quan",icon:LayoutDashboard},{id:"grades",label:"Bảng điểm",icon:GraduationCap},{id:"competencies",label:"Chấm & cấp quyền",icon:Award},{id:"attendance",label:"Điểm danh",icon:CalendarCheck},{id:"shcn",label:"Sinh hoạt lớp",icon:NotebookPen},{id:"roster",label:"Danh sách lớp",icon:FileSpreadsheet}] as const).filter(item=>isHomeroom?["attendance","shcn","grades","roster"].includes(item.id):item.id!=="shcn").map(item=>{const Icon=item.icon;return <button key={item.id} onClick={()=>setActiveTab(item.id)} className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold ${currentTab===item.id?"bg-blue-600 text-white":"text-muted hover:bg-surface-2 hover:text-primary"}`}><Icon size={17}/>{item.label}</button>})}</nav>
+    <nav className="sticky top-20 z-40 flex gap-2 overflow-x-auto rounded-2xl border border-line bg-panel-deep/95 p-2 shadow-xl backdrop-blur">{([{id:"overview",label:subject.hasCurriculum?"Buổi học":"Tổng quan",icon:LayoutDashboard},{id:"grades",label:"Bảng điểm",icon:GraduationCap},{id:"competencies",label:"Chấm & cấp quyền",icon:Award},{id:"attendance",label:"Điểm danh",icon:CalendarCheck},{id:"shcn",label:"Sinh hoạt lớp",icon:NotebookPen},{id:"groups",label:"Nhóm thuyết trình",icon:Presentation},{id:"roster",label:"Danh sách lớp",icon:FileSpreadsheet}] as const).filter(item=>isHomeroom?["attendance","shcn","grades","roster"].includes(item.id):item.id!=="shcn"&&(item.id!=="groups"||hasGroups)).map(item=>{const Icon=item.icon;return <button key={item.id} onClick={()=>setActiveTab(item.id)} className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold ${currentTab===item.id?"bg-blue-600 text-white":"text-muted hover:bg-surface-2 hover:text-primary"}`}><Icon size={17}/>{item.label}</button>})}</nav>
 
     {currentTab==="attendance"&&selectedCourseId&&(isHomeroom
       ? <HomeroomAttendancePanel courseId={selectedCourseId} students={students.map(item=>({id:item.id,name:item.name,className:item.className}))}/>
       : <TeacherAttendancePanel courseId={selectedCourseId} students={students.map(item=>({id:item.id,name:item.name,className:item.className}))} workshop={subject.workshop}/>)}
+    {currentTab==="groups"&&hasGroups&&selectedCourseId&&selectedCourse&&<TeacherGroupPanel key={selectedCourseId} courseId={selectedCourseId} courseLabel={selectedCourse.class_label||selectedCourse.name}/>}
     {currentTab==="shcn"&&selectedCourseId&&<HomeroomShcnPanel courseId={selectedCourseId} students={students.map(item=>({id:item.id,name:item.name,className:item.className}))}/>}
     {currentTab==="competencies"&&selectedCourseId&&(subject.hasCurriculum?<TeacherCompetencyHub courseId={selectedCourseId} students={students.map(item=>({id:item.id,name:item.name,className:item.className,records:item.records}))}/>:<CurriculumPending subjectLabel={subject.label}/>)}
 

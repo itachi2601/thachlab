@@ -1,0 +1,712 @@
+[
+ {
+  "id": 85,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 1,
+   "options": [
+    "$v_{\\max} = A^2\\omega$",
+    "$v_{\\max} = A\\omega$",
+    "$v_{\\max} = -A\\omega$",
+    "$v_{\\max} = A\\omega^2$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật dao động điều hoà với phương trình $x = A\\cos(\\omega t + \\varphi)$. Tốc độ cực đại của chất điểm trong quá trình dao động bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc $v = -A\\omega\\sin(\\omega t + \\varphi)$ nên $|v|$ lớn nhất khi $|\\sin| = 1$: $v_{\\max} = A\\omega$ (tốc độ luôn dương).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân thêm $A$ vào: $v_{\\max}$ chỉ tỉ lệ bậc nhất với $A$, không phải $A^2$.",
+    "C": "Giữ dấu trừ của $v = -A\\omega\\sin(\\cdot)$; tốc độ là độ lớn nên luôn dương.",
+    "D": "Lẫn $v_{\\max} = A\\omega$ với $a_{\\max} = A\\omega^2$: nhầm vận tốc với gia tốc."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 86,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 3,
+   "options": [
+    "$a = \\omega x$",
+    "$a = -\\omega x$",
+    "$a = \\omega^2 x$",
+    "$a = -\\omega^2 x$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chất điểm dao động điều hoà với tần số góc $\\omega$ thì gia tốc $a$ và li độ $x$ liên hệ với nhau bởi biểu thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đạo hàm hai lần $x = A\\cos(\\omega t+\\varphi)$ được $a = -\\omega^2 A\\cos(\\omega t+\\varphi) = -\\omega^2 x$: gia tốc luôn ngược dấu li độ, hướng về vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Thiếu bình phương $\\omega$ và thiếu dấu trừ; gia tốc là đạo hàm bậc hai nên có $\\omega^2$.",
+    "B": "Có dấu trừ nhưng chỉ lấy $\\omega$ thay vì $\\omega^2$: nhầm với bậc đạo hàm thứ nhất.",
+    "C": "Đúng độ lớn $\\omega^2 x$ nhưng bỏ dấu trừ: gia tốc luôn ngược dấu li độ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 94,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 0,
+   "options": [
+    "$a = -4$ m/s$^2$",
+    "$a = 2$ m/s$^2$",
+    "$a = -8$ m/s$^2$",
+    "$a = 10$ m/s$^2$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm dao động điều hoà với phương trình $x = 20\\cos(2\\pi t)$ (cm). Lấy $\\pi^2 = 10$. Gia tốc của chất điểm tại li độ $x = 10$ cm là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong dao động điều hoà gia tốc liên hệ với li độ qua $a=-\\omega^2x$ (ngược dấu li độ); đổi li độ sang mét.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi$ rad/s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\omega^2=4\\pi^2=40$ (rad/s)$^2$.</p><p class=\"text-base leading-relaxed my-2\">$a=-\\omega^2x=-40\\cdot0{,}1=-4$ m/s$^2$ (với $x=10$ cm $=0{,}1$ m).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-8$ m/s$^2$ ứng với $x=20$ cm (lấy biên độ thay cho li độ): $-40\\cdot0{,}2=-8$. Dấu \"+\" ở các đáp án còn lại sai vì gia tốc luôn ngược dấu với li độ dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Dùng $a=\\omega x$ thay vì $\\omega^2 x$ và bỏ dấu âm, đồng thời lẫn đơn vị cm với m.",
+    "C": "Nhầm $\\omega^2$ với $\\omega^2=80$ hoặc nhân đôi sai: tính sai $\\omega^2$ khi lấy $\\pi^2=10$.",
+    "D": "Bỏ dấu âm của $a=-\\omega^2x$ và dùng $x$ sai: quên rằng gia tốc ngược chiều li độ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3637,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 3,
+   "options": [
+    "biên âm.",
+    "biên dương.",
+    "biên.",
+    "cân bằng."
+   ],
+   "question": "<p>Cho vật dao động điều hòa. Gia tốc có giá trị bằng $0$ khi vật qua vị trí</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $a = -\\omega^2 x$ nên gia tốc của vật dao động điều hòa có giá trị bằng $0$ khi vật qua vị trí cân bằng ($x = 0$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn gia tốc với vận tốc: tại biên $v=0$ nhưng $|a|=\\omega^2 A$ cực đại.",
+    "B": "Lẫn gia tốc với vận tốc: tại biên $v=0$ nhưng $|a|=\\omega^2 A$ cực đại.",
+    "C": "Lẫn gia tốc với vận tốc: tại biên $v=0$ nhưng $|a|=\\omega^2 A$ cực đại."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3650,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 0,
+   "options": [
+    "đoạn thẳng qua gốc tọa độ.",
+    "đường hình sin.",
+    "đường elip.",
+    "đường thẳng qua gốc tọa độ."
+   ],
+   "question": "<p>Đồ thị quan hệ giữa li độ và gia tốc là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $a=-\\omega^2x$ là hệ thức bậc nhất giữa $a$ và $x$, với $x$ luôn bị giới hạn trong đoạn $[-A;A]$, nên đồ thị là đoạn thẳng qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn đồ thị phụ thuộc thời gian với đồ thị giữa $a$ và $x$: hình sin chỉ có khi vẽ theo $t$.",
+    "C": "Lẫn $a,x$ cùng pha (ngược pha) với cặp vuông pha như $x,v$, vốn mới cho elip.",
+    "D": "Bỏ sót giới hạn $x\\in[-A;A]$: đường thẳng kéo dài vô hạn, trong khi li độ chỉ chạy trong một đoạn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3654,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 3,
+   "options": [
+    "độ lớn cực đại ở vị trí biên, chiều luôn hướng ra biên.",
+    "độ lớn cực tiểu khi qua vị trí cân bằng, luôn cùng chiều với vectơ vận tốc.",
+    "độ lớn không đổi, chiều luôn hướng về vị trí cân bằng.",
+    "độ lớn tỉ lệ với độ lớn của li độ, chiều luôn hướng về vị trí cân bằng."
+   ],
+   "question": "<p>Một chất điểm dao động điều hòa trên trục Ox. Vectơ gia tốc của chất điểm có</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $a=-\\omega^2x$ nên vectơ gia tốc luôn hướng về vị trí cân bằng và có độ lớn tỉ lệ với độ lớn li độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đổi chiều gia tốc: $a=-\\omega^2x$ luôn hướng về vị trí cân bằng, không hướng ra biên.",
+    "B": "Lẫn chiều gia tốc với chiều vận tốc; gia tốc hướng về VTC, còn vận tốc đổi chiều khi vật quay đầu.",
+    "C": "Nhầm với chuyển động có gia tốc không đổi; ở đây $|a|=\\omega^2|x|$ thay đổi theo li độ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3683,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 0,
+   "options": [
+    "$\\pm10\\sqrt{3}\\ \\text{cm/s}$",
+    "$\\pm10\\ \\text{cm/s}$",
+    "$10\\ \\text{cm/s}$",
+    "$10\\sqrt{3}\\ \\text{cm/s}$"
+   ],
+   "question": "<p>Cho một chất điểm dao động điều hòa với biên độ $10\\ \\text{cm}$, tốc độ cực đại là $20\\ \\text{cm/s}$. Khi li độ là $5\\ \\text{cm}$ thì vận tốc bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng hệ thức độc lập $v=\\pm\\omega\\sqrt{A^2-x^2}$; chưa biết chiều chuyển động nên $v$ có thể dương hoặc âm.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{v_{max}}{A}=\\dfrac{20}{10}=2\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">$v=\\pm2\\sqrt{10^2-5^2}=\\pm2\\sqrt{75}=\\pm10\\sqrt3\\ \\text{cm/s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($10\\ \\text{cm/s}$) là lập luận tuyến tính $x=\\dfrac{A}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\dfrac{v_{max}}{2}$, nhưng thực tế $\\dfrac{|v|}{v_{max}}=\\sqrt{1-\\left(\\dfrac{x}{A}\\right)^2}=\\dfrac{\\sqrt3}{2}$; D chỉ lấy nghiệm dương, thiếu trường hợp vật đi theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm tỉ số $x/A=1/2$ thành $v/v_{max}=1/2$, không dùng hệ thức vuông pha.",
+    "C": "Cho $v=v_{max}/2$ như khi $x=A/2$ rồi bỏ dấu $\\pm$.",
+    "D": "Tính đúng độ lớn nhưng bỏ sót dấu $\\pm$: vật có thể chuyển động theo hai chiều."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3685,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 1,
+   "options": [
+    "$5\\sqrt{3}\\ \\text{cm}$",
+    "$\\pm5\\sqrt{3}\\ \\text{cm}$",
+    "$-5\\ \\text{cm}$",
+    "$5\\ \\text{cm}$"
+   ],
+   "question": "<p>Cho một chất điểm dao động điều hòa với biên độ $10\\ \\text{cm}$, tốc độ cực đại là $30\\ \\text{cm/s}$. Khi vận tốc là $15\\ \\text{cm/s}$ thì li độ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng hệ thức độc lập $\\left(\\dfrac{x}{A}\\right)^2+\\left(\\dfrac{v}{v_{max}}\\right)^2=1$ ($x$ và $v$ vuông pha).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{v}{v_{max}}=\\dfrac{15}{30}=\\dfrac12$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\left(\\dfrac{x}{A}\\right)^2=1-\\dfrac14=\\dfrac34$.</p><p class=\"text-base leading-relaxed my-2\">$x=\\pm\\dfrac{\\sqrt3}{2}A=\\pm5\\sqrt3\\ \\text{cm}$ (vận tốc $15\\ \\text{cm/s}$ xảy ra ở cả hai phía của VTCB).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $5\\ \\text{cm}$ và $-5\\ \\text{cm}$ là lập luận tuyến tính $v=\\dfrac{v_{max}}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\dfrac{A}{2}$, trong khi $x$ và $v$ vuông pha nên $\\dfrac{x}{A}=\\dfrac{\\sqrt3}{2}$; A chỉ lấy nghiệm dương, thiếu $-5\\sqrt3\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính đúng độ lớn nhưng bỏ sót dấu $\\pm$ của li độ.",
+    "C": "Lấy $x/A=v/v_{max}=1/2$, bỏ qua hệ thức vuông pha và chỉ chọn một dấu.",
+    "D": "Lấy $x/A=v/v_{max}=1/2$, bỏ qua hệ thức vuông pha và bỏ dấu $\\pm$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3686,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 1,
+   "options": [
+    "$-5\\ \\text{cm}$",
+    "$5\\ \\text{cm}$",
+    "$5\\sqrt{3}\\ \\text{cm}$",
+    "$\\pm5\\sqrt{3}\\ \\text{cm}$"
+   ],
+   "question": "<p>Cho một chất điểm dao động điều hòa với biên độ $10\\ \\text{cm}$, gia tốc cực đại là $8\\ \\text{m/s}^2$. Khi gia tốc là $-4\\ \\text{m/s}^2$ thì li độ bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ ngược dấu li độ và tỉ lệ với li độ, nên $\\dfrac{x}{A}=-\\dfrac{a}{a_{max}}$.</p><p class=\"text-base leading-relaxed my-2\">$x=-\\dfrac{-4}{8}\\cdot10=5\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-5\\ \\text{cm}$ là nhầm dấu (gia tốc âm thì li độ dương); $5\\sqrt3\\ \\text{cm}$ và $\\pm5\\sqrt3\\ \\text{cm}$ ứng $10\\sqrt{1-\\left(\\dfrac{a}{a_{max}}\\right)^2}=10\\sqrt{1-\\dfrac14}=5\\sqrt3$, là dùng nhầm công thức của vận tốc (vuông pha) cho gia tốc (cùng pha ngược dấu với $x$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ qua dấu trừ trong $a=-\\omega^2x$: gia tốc âm nên li độ phải dương.",
+    "C": "Dùng hệ thức vuông pha như với $v$, trong khi $a$ và $x$ ngược pha, tỉ lệ trực tiếp.",
+    "D": "Dùng hệ thức vuông pha cho $a$ và $x$, lại thêm dấu $\\pm$, dù $a=-\\omega^2x$ cho một giá trị."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3697,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "question": "<p>Một chất điểm dao động điều hòa với phương trình $x=5\\cos\\left(\\pi t\\right)$ (x tính bằng cm, t tính bằng s). Xét các phát biểu sau:</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tốc độ cực đại của chất điểm là $20\\ \\mathrm{cm/s}$.",
+     "answer": false
+    },
+    {
+     "text": "Gia tốc của chất điểm có độ lớn cực đại là $50\\ \\mathrm{cm/s^2}$.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của chất điểm tại thời điểm $t=0,5\\ \\mathrm{s}$ có giá trị xấp xỉ bằng $25\\ \\mathrm{cm/s^2}$.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ của chất điểm tại vị trí li độ $2,5\\ \\mathrm{cm}$ có giá trị xấp xỉ bằng $13,6\\ \\mathrm{m/s}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ phương trình: $A=5$ cm, $\\omega=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $v_{max}=A\\omega=5\\pi\\approx 15{,}7\\ \\mathrm{cm/s}$, chứ không phải $20\\ \\mathrm{cm/s}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $a_{max}=A\\omega^2=5\\pi^2\\approx 49{,}3\\ \\mathrm{cm/s^2}\\approx 50\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tại $t=0{,}5$ s: $x=5\\cos\\dfrac{\\pi}{2}=0$ nên $a=-\\omega^2x=0$, chứ không phải $25\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $|v|=\\omega\\sqrt{A^2-x^2}=\\pi\\sqrt{25-6{,}25}\\approx 13{,}6\\ \\mathrm{cm/s}$; phát biểu ghi $13{,}6\\ \\mathrm{m/s}$ là sai đơn vị.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3710,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "25,1",
+   "question": "<p>Một vật dao động điều hoà có phương trình dao động là $x = 5\\cos\\left(2\\pi t + \\dfrac{\\pi}{3}\\right)$ cm. Tốc độ của vật khi có li độ $x = 3$ cm bằng bao nhiêu cm/s? (kết quả làm tròn đến một chữ số thập phân).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ theo li độ: $|v|=\\omega\\sqrt{A^2-x^2}$, với $\\omega=2\\pi$ rad/s, $A=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">$|v|=2\\pi\\sqrt{5^2-3^2}=2\\pi\\cdot 4=8\\pi\\approx 25{,}13$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 25,1 cm/s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3713,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "0,48",
+   "question": "<p>Một vật dao động điều hoà trên một đoạn thẳng dài 10 cm và thực hiện được 50 dao động trong thời gian 78,5 s. Gia tốc của vật khi qua vị trí có li độ $x = -3$ cm theo chiều hướng về vị trí cân bằng là bao nhiêu m/s²?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì $T=\\dfrac{78{,}5}{50}=1{,}57$ s nên $\\omega=\\dfrac{2\\pi}{T}\\approx 4$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x=-4^2\\cdot(-3)=48\\ \\mathrm{cm/s^2}=0{,}48\\ \\mathrm{m/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">Dấu dương cho biết gia tốc hướng về vị trí cân bằng, phù hợp với đề.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,48 m/s².</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3714,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "27,2",
+   "question": "<p>Một vật dao động điều hòa có chu kì 2 s, biên độ 10 cm. Khi vật cách vị trí cân bằng 5 cm, tốc độ của nó bằng bao nhiêu cm/s? (kết quả làm tròn đến một chữ số thập phân).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ theo li độ: $|v|=\\omega\\sqrt{A^2-x^2}$ với $\\omega=\\dfrac{2\\pi}{T}=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$|v|=\\pi\\sqrt{10^2-5^2}=\\pi\\sqrt{75}\\approx 27{,}21$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 27,2 cm/s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3715,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "62,8",
+   "question": "<p>Một quả cầu dao động điều hoà với biên độ 5 cm, chu kỳ 0,4 s. Vận tốc của quả cầu tại thời điểm vật có li độ 3 cm và đang chuyển động theo chiều dương là bao nhiêu cm/s? (kết quả làm tròn đến một chữ số thập phân).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật chuyển động theo chiều dương nên $v\\gt 0$: $v=\\omega\\sqrt{A^2-x^2}$, với $\\omega=\\dfrac{2\\pi}{0{,}4}=5\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$v=5\\pi\\sqrt{5^2-3^2}=5\\pi\\cdot 4=20\\pi\\approx 62{,}83$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 62,8 cm/s.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3716,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "120",
+   "question": "<p>Một vật dao động điều hoà có phương trình dao động là $x = 5\\cos\\left(2\\pi t + \\dfrac{\\pi}{3}\\right)$ cm. Lấy $\\pi^{2} = 10$. Gia tốc của vật khi có li độ $x = 3$ cm có độ lớn là bao nhiêu cm/s²?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$, với $\\omega=2\\pi$ rad/s và $\\pi^2=10$.</p><p class=\"text-base leading-relaxed my-2\">$|a|=\\omega^2|x|=4\\pi^2\\cdot 3=4\\cdot 10\\cdot 3=120\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 120 cm/s².</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3724,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "2",
+   "question": "<p>Hai chất điểm (1) và (2) cùng xuất phát từ gốc tọa độ và bắt đầu dao động điều hòa cùng chiều dọc theo trục Ox với cùng biên độ nhưng với chu kì lần lượt là 3 s và 6 s. Khi chúng gặp nhau thì tỉ số tốc độ của vật một so với vật hai là bao nhiêu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai chất điểm gặp nhau thì cùng li độ $x$; tốc độ $|v|=\\omega\\sqrt{A^2-x^2}$ với cùng $A$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{|v_1|}{|v_2|}=\\dfrac{\\omega_1}{\\omega_2}=\\dfrac{T_2}{T_1}=\\dfrac{6}{3}=2$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 684046,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "amax = ωA.",
+    "amax = - ωA.",
+    "amax = ω2<br>A.",
+    "a max = - ω2<br>A."
+   ],
+   "question": "Trong dao động điều hòa, giá trị cực đại của gia tốc là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình li độ của dao động điều hòa: $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm bậc hai của li độ theo thời gian: $a = x'' = -\\omega^2 A\\cos(\\omega t + \\varphi) = -\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Vì $|\\cos(\\omega t + \\varphi)| \\le 1$ nên độ lớn gia tốc đạt cực đại khi $|\\cos(\\omega t + \\varphi)| = 1$, tức là khi vật ở biên.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Giá trị cực đại của gia tốc: $a_{max} = \\omega^2 A$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là C, $a_{max} = \\omega^2 A$ (gia tốc có độ lớn cực đại bằng $\\omega^2 A$, đạt được tại vị trí biên).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684059,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 1,
+   "options": [
+    "a = 2x",
+    "a = – 2x",
+    "a = $x_2$",
+    "a = – $x_2$"
+   ],
+   "question": "Biểu thức nào sau đây là biểu thức tính gia tốc của một vật dao động điều hòa?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với vật dao động điều hòa, phương trình li độ là $x = A\\cos(\\omega t + \\varphi)$. Gia tốc là đạo hàm bậc hai của li độ theo thời gian, nên gia tốc luôn tỉ lệ với li độ và ngược dấu với li độ.</p><p class=\"text-base leading-relaxed my-2\">Công thức gia tốc: $a = -\\omega^2 x$, trong đó $\\omega$ là tần số góc (rad/s) và $x$ là li độ (m).</p><p class=\"text-base leading-relaxed my-2\">Trong các phương án, chỉ phương án B có dạng $a = -\\omega^2 x$ (với $\\omega^2$ được ghi thành “2”).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684909,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 3,
+   "options": [
+    "$\\omega x^2$",
+    "$-\\omega x^2$",
+    "$-\\omega^2x^2$",
+    "$-\\omega^2x$"
+   ],
+   "question": "Một vật dao động điều hòa với tần số góc  $\\omega$ . Khi vật ở vị trí có li độ  $x$  thì gia tốc của vật là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=A\\cos(\\omega t+\\varphi)$, đạo hàm hai lần theo $t$ được $a=-\\omega^2x$.</p><p class=\"text-base leading-relaxed my-2\">$v=x^{\\prime}=-A\\omega\\sin(\\omega t+\\varphi)$, $a=v^{\\prime}=-A\\omega^2\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=-\\omega^2x$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có $x^2$ cho gia tốc không đổi dấu khi $x$ đổi dấu. Thứ nguyên cũng không khớp: $\\omega x^2$ có đơn vị m$^2$/s, còn gia tốc phải là m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684937,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "$60 m/s$",
+    "$9 cm/s$",
+    "$60 cm/s$",
+    "$9 m/s$"
+   ],
+   "question": "Một chất điểm dao động điều hòa với phương trình  $x=4cos(15t+0,5\\pi )(x$  tính bằng  $cm,t$  tính bằng  $s$  ). Tốc độ chất điểm khi qua vị trí cân bằng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng $x=0$, tốc độ cực đại: $v_{max}=\\omega A$ (từ $v^2=\\omega^2(A^2-x^2)$).</p><p class=\"text-base leading-relaxed my-2\">$A=4$ cm, $\\omega=15$ rad/s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v_{max}=15\\cdot4=60$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hai phương án $60$ m/s và $9$ m/s sai đơn vị vì đề cho $x$ tính bằng cm, nên $60$ cm/s $=0{,}6$ m/s. Phương án $9$ cm/s không bằng $\\omega A=60$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152553,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 0,
+   "options": [
+    "20,0 rad/s.",
+    "50,0 rad/s.",
+    "0,2 rad/s.",
+    "0,5 rad/s."
+   ],
+   "question": "Một vật dao động điều hòa có vận tốc khi qua vị trí cân bằng là 20,0 cm/s và gia tốc cực đại của vật là 4,0 $m/s^2$. Tần số góc của dao động là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Qua vị trí cân bằng tốc độ cực đại $v_{max}=\\omega A$, còn gia tốc cực đại $a_{max}=\\omega^2A$. Chia hai vế để khử $A$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{a_{max}}{v_{max}}$ với $v_{max}=0{,}2$ m/s, $a_{max}=4{,}0$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{4{,}0}{0{,}20}=20{,}0$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}2$ rad/s ứng với phép tính $\\dfrac{4{,}0}{20{,}0}$ chia gia tốc (m/s$^2$) cho vận tốc (cm/s) mà không đổi cùng hệ đơn vị. Với $\\omega=50$ rad/s thì $a_{max}=\\omega v_{max}=50\\cdot0{,}2=10$ m/s$^2$; với $\\omega=0{,}5$ rad/s thì $a_{max}=0{,}1$ m/s$^2$; cả hai đều khác $4{,}0$ m/s$^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152561,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 0,
+   "options": [
+    "$24\\pi cm/s$ .",
+    "$3\\pi cm/s$ .",
+    "$12\\pi cm/s$ .",
+    "$6\\pi cm/s$ ."
+   ],
+   "question": "Một vật dao động điều hòa với biên độ  $6 cm$  và chu kì  $0,5 s$ . Tốc độ cực đại của vật là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ cực đại của dao động điều hòa là $v_{max}=\\omega A$ (vật qua vị trí cân bằng), nên cần tìm $\\omega$ từ chu kì.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{0{,}5}=4\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$v_{max}=\\omega A=4\\pi\\cdot 6=24\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $12\\pi$ cm/s ứng với $\\omega=2\\pi$ rad/s, tức là bỏ qua việc chia cho $T=0{,}5$ s ($2\\pi\\cdot 6=12\\pi$). $3\\pi$ và $6\\pi$ cm/s không đúng vì $\\omega A=24\\pi$ cm/s, không bằng các giá trị này.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1152578,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "7,07",
+   "question": "Pit-tông của một động cơ đốt trong dao động trên một đoạn thẳng dài 15 cm và làm cho trục khuỷu của động cơ quay đều với tần số 15 Hz. Vận tốc cực đại của pit-tông bằng bao nhiêu m/s (kết quả lấy đến phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông dao động điều hòa với biên độ bằng nửa đoạn thẳng nó chạy, tần số dao động bằng tần số quay của trục khuỷu: $A=\\dfrac{L}{2}$, $\\omega=2\\pi f$, $v_{max}=\\omega A$.</p><p class=\"text-base leading-relaxed my-2\">Biên độ: $A=\\dfrac{15}{2}=7{,}5\\ \\text{cm}=0{,}075\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Tần số góc: $\\omega=2\\pi\\cdot 15=30\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc cực đại: $v_{max}=\\omega A=30\\pi\\cdot 0{,}075\\approx 7{,}07\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $7{,}07$ m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153499,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "a = 4x.",
+    "a = - 4x2.",
+    "a = - 4x.",
+    "a = 4x2."
+   ],
+   "question": "Biểu thức nào sau đây là biểu thức tính gia tốc của một vật dao động điều hòa?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với vật dao động điều hòa, phương trình li độ có dạng $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm bậc hai của li độ theo thời gian: $a = x'' = -\\omega^2 A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Vì $x = A\\cos(\\omega t + \\varphi)$ nên $a = -\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc tỉ lệ thuận với li độ và luôn hướng về vị trí cân bằng (ngược dấu với li độ), nên biểu thức đúng có dạng $a = -\\omega^2 x$ với $\\omega^2$ là hằng số dương.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu các phương án: $\\omega^2 = 4$ thì $a = -4x$, đúng với phương án C. Các phương án A và D thiếu dấu âm, còn phương án B có $x^2$ thay vì $x$ nên sai.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>C</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1153524,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "3",
+   "question": "Một vật nhỏ dao động điều hòa trên một quỹ đạo dài 10 cm với tần số góc 5 rad/s. Khi vật nhỏ có vận tốc 20 (cm/s) thì nó cách vị trí cân bằng một đoạn bao nhiêu cm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $x^2+\\dfrac{v^2}{\\omega^2}=A^2$.</p><p class=\"text-base leading-relaxed my-2\">Quỹ đạo dài $10$ cm nên $A=\\dfrac{10}{2}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $x^2=A^2-\\dfrac{v^2}{\\omega^2}=5^2-\\dfrac{20^2}{5^2}=25-16=9\\ \\text{cm}^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$|x|=3$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3$ cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1154320,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "64π cm/s.",
+    "8π2 cm/s.",
+    "8π cm/s.",
+    "4π cm/s."
+   ],
+   "question": "Một vật dao động điều hòa có chu kì 2 s, biên độ 10 cm. Khi vật cách vị trí cân bằng 6 cm, tốc độ của nó có giá trị",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ theo li độ: $v=\\omega\\sqrt{A^2-x^2}$ (hệ thức độc lập thời gian).</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{T}=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$v=\\pi\\sqrt{10^2-6^2}=8\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $64\\pi$ cm/s là khi quên lấy căn ($\\pi(10^2-6^2)=64\\pi$). $4\\pi$ cm/s là khi dùng $A-x=4$ thay cho $\\sqrt{A^2-x^2}$. $8\\pi^2$ cm/s không đúng vì $\\omega=\\pi$, $v$ chỉ chứa một thừa số $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1155431,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "a = ωx.",
+    "a = – ωx.",
+    "a = – ω2x.",
+    "a = ω2x."
+   ],
+   "question": "Chất điểm dao động điều hòa với tần số góc ω thì gia tốc a và li độ x liên hệ với nhau bởi biểu thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình dao động điều hòa: $x = A\\cos(\\omega t + \\varphi)$ với $\\omega$ là tần số góc, $A$ là biên độ.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc là đạo hàm bậc nhất của li độ theo thời gian: $v = x' = -A\\omega\\sin(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm bậc nhất của vận tốc theo thời gian: $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Vì $x = A\\cos(\\omega t + \\varphi)$ nên $a = -\\omega^2 x$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: gia tốc và li độ ngược pha, liên hệ bởi $a = -\\omega^2 x$. Đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1157382,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": "49,2",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215938561-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Gia tốc của vật tại khi vật có li độ x = 5 cm là bao nhiêu? (Làm tròn đến chữ số thập phân thứ nhất).",
+   "difficulty": "trung-binh",
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1162732,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 3,
+   "options": [
+    "$4\\frac{cm}{s}$ .",
+    "$5\\frac{cm}{s}$ .",
+    "$10\\frac{cm}{s}$ .",
+    "$8\\frac{cm}{s}$ ."
+   ],
+   "question": "Hình vẽ bên dưới là đồ thị biểu diễn gia tốc  $a$  theo li độ  $x$  của một vật dao động điều hòa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216076508-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Tốc độ cực đại dao động của vật bằng",
+   "difficulty": "trung-binh",
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1162736,
+  "chu_de": "Công thức vận tốc, gia tốc theo li độ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công thức vận tốc, gia tốc theo li độ",
+   "answer": 2,
+   "options": [
+    "$4\\pi \\frac{cm}{s}$ .",
+    "$4\\sqrt2\\pi \\frac{cm}{s}$ .",
+    "$4\\sqrt3\\pi \\frac{cm}{s}$ .",
+    "$8\\pi \\frac{cm}{s}$ ."
+   ],
+   "question": "Một chất điểm dao động điều hòa quanh vị trí cân bằng  $O$  dọc theo trục  $Ox$  với phương trình li độ:  $x=4cos(2\\pi t−\\frac{\\pi }{2})$ cm ( $t$  được tính bằng s). Tại thời điểm vật đi qua vị trí có li độ 2 cm theo chiều dương thì vận tốc của chất điểm bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ thức độc lập thời gian: $v^2=\\omega^2(A^2-x^2)$, với $A=4$ cm, $\\omega=2\\pi$ rad/s, $x=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">$|v|=2\\pi\\sqrt{4^2-2^2}=2\\pi\\sqrt{12}=4\\sqrt3\\pi$ cm/s</p><p class=\"text-base leading-relaxed my-2\">Vật đi theo chiều dương nên $v\\gt0$, vậy $v=4\\sqrt3\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $8\\pi$ cm/s là $\\omega A$, tốc độ cực đại khi qua vị trí cân bằng, không phải tại $x=2$ cm; $4\\pi$ cm/s là $\\omega x=2\\pi\\cdot2$ (dùng li độ thay cho $\\sqrt{A^2-x^2}$); $4\\sqrt2\\pi$ cm/s ứng với $x=2\\sqrt2$ cm, không phải 2 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

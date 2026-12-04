@@ -1,0 +1,700 @@
+[
+ {
+  "id": 6856,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$N = N_{0}e^{-\\lambda t}.$",
+    "$N = N_{0}e^{\\lambda t}.$",
+    "$N = N_{0}2^{-\\lambda t}.$",
+    "$N = N_{0}2^{\\lambda t}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $N_{0}$, N lần lượt là số hạt nhân ban đầu và số hạt nhân ở thời điểm t, $\\lambda$ là hằng số rã (hay hằng số phóng xạ) thì biểu thức của định luật phóng xạ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ theo hằng số phóng xạ $\\lambda$: số hạt nhân giảm theo hàm mũ với số mũ âm.</p><p class=\"text-base leading-relaxed my-2\">$N=N_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $N=N_0e^{\\lambda t}$ và D $N=N_02^{\\lambda t}$: số mũ dương làm $N$ tăng theo $t$, trái với phân rã ($N\\lt N_0$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $N=N_02^{-\\lambda t}$: tại $t=T$, $\\lambda T=\\ln2$ nên $N=N_0\\cdot2^{-0{,}693}\\approx0{,}62N_0\\neq\\dfrac{N_0}{2}$; cơ số $2$ chỉ đi với $\\dfrac tT$, không đi với $\\lambda t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6857,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$m = m_{0}e^{-\\lambda t}.$",
+    "$m = m_{0}e^{\\lambda t}.$",
+    "$m = m_{0}2^{\\lambda t}.$",
+    "$m = m_{0}2^{-\\lambda t}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $m_{0}$, m lần lượt là khối lượng ban đầu và khối lượng ở thời điểm t, $\\lambda$ là hằng số rã (hay hằng số phóng xạ) thì biểu thức của định luật phóng xạ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: số hạt nhân (hoặc khối lượng) chất phóng xạ còn lại giảm theo quy luật hàm mũ theo thời gian, với hằng số phóng xạ $\\lambda$ (đơn vị s$^{-1}$).</p><p class=\"text-base leading-relaxed my-2\">Công thức: $m = m_{0}e^{-\\lambda t}$, trong đó $m_0$ là khối lượng ban đầu, $m$ là khối lượng tại thời điểm $t$.</p><p class=\"text-base leading-relaxed my-2\">Lưu ý: nếu dùng chu kì bán rã $T$ thì $\\lambda = \\dfrac{\\ln 2}{T}$ và $m = m_0 2^{-t/T}$; các phương án C, D sai vì dùng cơ số 2 với $\\lambda t$ thay cho $t/T$, còn B sai dấu mũ.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6858,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$N = N_{0}e^{\\frac{t}{T}}.$",
+    "$N = N_{0}e^{\\frac{-t}{T}}.$",
+    "$N = N_{0}2^{\\frac{t}{T}}.$",
+    "$N = N_{0}2^{\\frac{-t}{T}}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $N_{0}$, N lần lượt là số hạt nhân ban đầu và số hạt nhân ở thời điểm t, T là chu kỳ bán rã thì biểu thức của định luật phóng xạ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ theo chu kì bán rã $T$: sau mỗi chu kì số hạt nhân còn lại một nửa nên có dạng cơ số $2$ với số mũ $-\\dfrac tT$.</p><p class=\"text-base leading-relaxed my-2\">$N=N_0\\cdot2^{-\\frac tT}$ (kiểm tra: $t=T$ cho $N=\\dfrac{N_0}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $N_0e^{\\frac tT}$ và C $N_02^{\\frac tT}$: số mũ dương làm $N$ tăng, trái với phân rã.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $N_0e^{-\\frac tT}$: tại $t=T$ cho $N=N_0e^{-1}\\approx0{,}37N_0\\neq\\dfrac{N_0}{2}$; cơ số $e$ đi với $\\lambda t$, không đi với $\\dfrac tT$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6859,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$m = m_{0}e^{\\frac{t}{T}}.$",
+    "$m = m_{0}e^{-\\frac{t}{T}}.$",
+    "$m = m_{0}2^{\\frac{t}{T}}.$",
+    "$m = m_{0}2^{\\frac{-t}{T}}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $m_{0}$, m lần lượt là khối lượng ban đầu và khối lượng ở thời điểm t, T là chu kỳ bán rã thì biểu thức của định luật phóng xạ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ giảm theo cùng quy luật với số hạt nhân: sau mỗi chu kì $T$ còn lại một nửa.</p><p class=\"text-base leading-relaxed my-2\">$m=m_0\\cdot2^{-\\frac tT}$ (kiểm tra: $t=T$ cho $m=\\dfrac{m_0}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $m_0e^{\\frac tT}$ và C $m_02^{\\frac tT}$: số mũ dương làm $m$ tăng, trái với phân rã.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $m_0e^{-\\frac tT}$: tại $t=T$ cho $m=m_0e^{-1}\\approx0{,}37m_0\\neq\\dfrac{m_0}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6860,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$\\Delta N = N_{0}(1- e^{-\\frac{t}{T}}).$",
+    "$\\Delta N = N_{0}(1 - 2^{-\\frac{t}{T}}).$",
+    "$\\Delta N = N_{0}(1 - 2^{\\frac{t}{T}}).$",
+    "$\\Delta N = N_{0}(1 - e^{\\frac{t}{T}}).$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $N_{0}$, N lần lượt là số hạt nhân ban đầu và số hạt nhân bị phân rã ở thời điểm t, T là chu kỳ bán rã. Hệ thức <strong>đúng</strong> là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân đã phân rã bằng số hạt ban đầu trừ số hạt còn lại, và số hạt còn lại theo chu kì bán rã là $N=N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=N_0-N=N_0-N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta N=N_0\\left(1-2^{-\\frac tT}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $N_0(1-2^{\\frac tT})$ và D $N_0(1-e^{\\frac tT})$: với $t\\gt0$ thì $2^{\\frac tT}\\gt1$ và $e^{\\frac tT}\\gt1$ nên $\\Delta N\\lt0$, vô lí.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $N_0(1-e^{-\\frac tT})$: tại $t=T$ cho $\\Delta N=N_0(1-0{,}368)=0{,}632N_0\\neq0{,}5N_0$ (sau một chu kì phải phân rã đúng một nửa).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6861,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$\\frac{\\Delta N}{N} = 1 - 2^{-\\frac{t}{T}}.$",
+    "$\\frac{\\Delta N}{N} = 2^{\\frac{t}{T}}- 1.$",
+    "$\\frac{\\Delta N}{N} = 2^{-\\frac{t}{T}}- 1.$",
+    "$\\frac{\\Delta N}{N} = 1 - 2^{\\frac{t}{T}}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi N là số hạt nhân còn lại và $\\Delta N$ là số hạt bị phân rã ở thời điểm t, T là chu kỳ bán rã. Hệ thức <strong>đúng</strong> là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $N = N_0 2^{-t/T}$, số hạt đã phân rã $\\Delta N = N_0 - N = N_0\\left(1 - 2^{-t/T}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{\\Delta N}{N} = \\dfrac{N_0\\left(1 - 2^{-t/T}\\right)}{N_0 2^{-t/T}} = 2^{t/T} - 1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A là $\\dfrac{\\Delta N}{N_0}$ (so với số hạt ban đầu), không phải so với $N$; thử $t = T$: $\\dfrac{\\Delta N}{N} = 1$ nhưng A cho $0{,}5$. Phương án C, D cho giá trị âm khi $t \\gt 0$ (C: $2^{-t/T} - 1 \\lt 0$; D: $1 - 2^{t/T} \\lt 0$), trong khi tỉ số $\\dfrac{\\Delta N}{N}$ luôn dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6862,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "$T = \\frac{\\Delta t}{ln2}.$",
+    "$T = \\frac{ln2}{\\Delta t}.$",
+    "$T = ln2\\cdot\\Delta t.$",
+    "$T = \\sqrt{2}\\frac{ln2}{\\Delta t}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $\\Delta t$ là khoảng thời gian để số hạt nhân của một lượng chất phóng xạ giảm đi $e$ lần (với $ln e=1$), T là chu kì bán rã của chất phóng xạ đó. Hệ thức <strong>đúng</strong> là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân giảm theo $N=N_0e^{-\\lambda t}$ và hằng số phóng xạ liên hệ chu kì bán rã bằng $\\lambda=\\dfrac{\\ln2}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Giảm $e$ lần: $\\dfrac{N_0}{N}=e^{\\lambda\\Delta t}=e$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda\\Delta t=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{\\ln2}{T}\\Delta t=1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\Delta t\\cdot\\ln2$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $T=\\dfrac{\\Delta t}{\\ln2}$: suy ra $\\lambda=\\dfrac{\\ln2}{T}=\\dfrac{(\\ln2)^2}{\\Delta t}$, nên $\\lambda\\Delta t=(\\ln2)^2\\approx0{,}48\\neq1$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $T=\\dfrac{\\ln2}{\\Delta t}$ và D $T=\\sqrt2\\dfrac{\\ln2}{\\Delta t}$: vế phải có đơn vị $1/\\text{thời gian}$, còn $T$ có đơn vị thời gian, nên sai về thứ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6863,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$\\lambda T=ln2.$",
+    "$\\lambda =T\\cdot ln2.$",
+    "$\\lambda =\\frac{T}{0,693}.$",
+    "$\\lambda =-\\frac{0,693}{T}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ $\\lambda$ và chu kì bán rã T liên hệ với nhau bởi hệ thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì bán rã là thời gian để số hạt nhân giảm còn một nửa; từ định luật $N=N_0e^{-\\lambda t}$ suy ra hệ thức giữa $\\lambda$ và $T$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=T$: $N_0e^{-\\lambda T}=\\dfrac{N_0}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow e^{-\\lambda T}=\\dfrac12$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda T=\\ln2$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $\\lambda=T\\ln2$ và C $\\lambda=\\dfrac{T}{0{,}693}$: $\\lambda$ có đơn vị $1/\\text{thời gian}$, còn vế phải tỉ lệ thuận với $T$ nên có đơn vị thời gian (sai thứ nguyên); $T$ càng lớn thì chất càng ít phân rã, $\\lambda$ phải nhỏ đi.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D $\\lambda=-\\dfrac{0{,}693}{T}$: cho $\\lambda\\lt0$, trong khi hằng số phóng xạ luôn dương.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6864,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "tỉ lệ thuận khối lượng của chất phóng xạ.",
+    "tỉ lệ nghịch với chu kì bán rã của chất phóng xạ.",
+    "tỉ lệ nghịch với độ phóng xạ của chất phóng xạ.",
+    "tỉ lệ nghịch với thể tích chất phóng xạ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ của một chất</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi chất phóng xạ có một chu kì bán rã đặc trưng — khoảng thời gian sau đó lượng chất phóng xạ giảm đi một nửa. Ta có $\\lambda.T=ln2$, tức hằng số phóng xạ λ tỉ lệ nghịch với chu kì bán rã T.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6865,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "Sau một chu kì bán rã, khối lượng của chất phóng xạ giảm đi $50\\%.$",
+    "Sau hai chu kì bán rã, khối lượng của chất phóng xạ giảm đi $75\\%.$",
+    "Sau một nửa chu kì bán rã, khối lượng của chất phóng xạ giảm đi $25\\%.$",
+    "Sau ba chu kì bán rã, khối lượng của chất phóng xạ còn lại bằng $12,5\\%$ khối lượng ban đầu."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây là <strong>sai</strong> khi nói về định luật phóng xạ?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau một nửa chu kì: $m=m_0.2^{-0,5}\\approx 0,707m_0$, tức giảm khoảng $29,3\\%$ chứ không phải $25\\%$, nên phát biểu C sai. Các phát biểu A ($2^{-1}=50\\%$), B ($1-2^{-2}=75\\%$), D ($2^{-3}=12,5\\%$) đều đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6867,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "thời gian ngắn nhất mà trạng thái phóng xạ lặp lại như ban đầu.",
+    "thời gian sau đó số hạt nhân phóng xạ còn lại bằng một nửa hạt nhân đã phóng xạ.",
+    "thời gian sau đó số hạt nhân phóng xạ còn lại bằng số hạt nhân bị phân rã.",
+    "thời gian ngắn nhất độ phóng xạ có giá trị như ban đầu."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chu kỳ bán rã của một chất phóng xạ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kỳ bán rã là khoảng thời gian để một nửa số hạt nhân hiện có bị phân rã, tức số hạt nhân còn lại bằng số hạt nhân đã bị phân rã (cùng bằng $N_0/2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6868,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$\\frac{N_{0}}{3}.$",
+    "$\\frac{N_{0}}{8}.$",
+    "$\\frac{N_{0}}{6}.$",
+    "$\\frac{N_{0}}{9}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ban đầu có $N_{0}$ hạt nhân của một mẫu chất phóng xạ nguyên chất có chu kì bán rã T. Sau khoảng thời gian t = 3T, kể từ thời điểm ban đầu, số hạt nhân chưa bị phân rã của mẫu chất phóng xạ này là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân chưa phân rã sau thời gian $t$: $N=N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=3T$: $N=N_0\\cdot2^{-3}=\\dfrac{N_0}{8}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $\\dfrac{N_0}{3}$: chia $N_0$ cho số chu kì ($3$) thay vì cho $2^3$; chỉ sau $1$ chu kì đã còn $\\dfrac{N_0}{2}$, sau $2$ chu kì còn $\\dfrac{N_0}{4}\\lt\\dfrac{N_0}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $\\dfrac{N_0}{6}$ và D $\\dfrac{N_0}{9}$: tương ứng với $2\\cdot3$ và $3^2$; mỗi chu kì số hạt giảm một nửa nên mẫu số là $2^3=8$, không phải $6$ hay $9$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6869,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$\\frac{N_{o}}{32}.$",
+    "$\\frac{31N_{o}}{32}.$",
+    "$\\frac{N_{0}}{25}.$",
+    "$\\frac{N_{o}}{5}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng chất phóng xạ có số lượng hạt nhân ban đầu là $N_{o}$ sau 5 chu kì bán rã, số lượng hạt nhân đã bị phân rã là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân còn lại sau $t$: $N=N_0\\cdot2^{-\\frac tT}$; số hạt đã phân rã bằng $N_0-N$.</p><p class=\"text-base leading-relaxed my-2\">Sau $5$ chu kì: $N=N_0\\cdot2^{-5}=\\dfrac{N_0}{32}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=N_0-\\dfrac{N_0}{32}=\\dfrac{31N_0}{32}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $\\dfrac{N_0}{32}$: đây là số hạt nhân CÒN LẠI, trong khi đề hỏi số hạt đã bị phân rã.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $\\dfrac{N_0}{25}$ và D $\\dfrac{N_0}{5}$: kiểm số, sau $5$ chu kì phần còn lại là $\\dfrac1{32}\\approx3{,}1\\%$ nên phần đã phân rã là $96{,}9\\%$, còn $\\dfrac1{25}=4\\%$ và $\\dfrac15=20\\%$ đều khác.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6870,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "4 giờ.",
+    "3 giờ.",
+    "2 giờ.",
+    "8 giờ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử sau 4 giờ (kể từ thời điểm ban đầu) số hạt nhân của mẫu chất đồng vị phóng xạ bị phân rã bằng $75\\%$ số hạt nhân ban đầu. Chu kỳ bán rã của chất phóng xạ đó bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân rã $75\\%$ nghĩa là còn lại $25\\%=\\dfrac14=2^{-2}$ số hạt ban đầu; dùng $N=N_0\\cdot2^{-\\frac tT}$ để tìm số chu kì.</p><p class=\"text-base leading-relaxed my-2\">$2^{-\\frac4T}=0{,}25=2^{-2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac4T=2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=2$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $4$ giờ: với $T=4$ giờ thì sau $4$ giờ chỉ phân rã $1-2^{-1}=50\\%\\neq75\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $3$ giờ: phân rã $1-2^{-4/3}\\approx60\\%\\neq75\\%$; D $8$ giờ: phân rã $1-2^{-0{,}5}\\approx29\\%\\neq75\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6871,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "T.",
+    "2T.",
+    "3T.",
+    "4T."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất phóng xạ có chu kì bán rã T, sau bao lâu thì tỉ số giữa số hạt nhân bị phân rã và số hạt còn lại của chất đó bằng 15?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{\\Delta N}{N}=2^{\\frac{t}{T}}-1=15\\Rightarrow 2^{\\frac{t}{T}}=16=2^{4}\\Rightarrow t = 4T.$</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6872,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "$25,25\\%.$",
+    "$93,75\\%.$",
+    "$6,25\\%.$",
+    "$13,5\\%.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $\\tau$ là khoảng thời gian để số hạt nhân của một đồng vị phóng xạ giảm đi bốn lần. Sau thời gian $2\\tau$ số hạt nhân còn lại của đồng vị đó bằng bao nhiêu phần trăm số hạt nhân ban đầu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi khoảng $\\tau$ số hạt nhân giảm $4$ lần, tức số hạt còn lại nhân $\\dfrac14$ sau mỗi $\\tau$; áp dụng liên tiếp hai lần cho $2\\tau$.</p><p class=\"text-base leading-relaxed my-2\">Sau $\\tau$: $N_1=\\dfrac{N_0}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sau $2\\tau$: $N_2=\\dfrac{N_1}{4}=\\dfrac{N_0}{16}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{N_2}{N_0}=\\dfrac1{16}=6{,}25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $93{,}75\\%$: bằng $100\\%-6{,}25\\%$, là phần đã phân rã; đề hỏi phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $25{,}25\\%$: gần với $25\\%$ là phần còn lại sau MỘT khoảng $\\tau$, không phải $2\\tau$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D $13{,}5\\%$: trùng $e^{-2}\\approx13{,}53\\%$, chỉ đúng nếu $\\tau$ là thời gian giảm $e$ lần; ở đây giảm $4$ lần nên là $4^{-2}=6{,}25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6873,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "$0,5T.$",
+    "$3T.$",
+    "$2T.$",
+    "$T.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đồng vị phóng xạ có chu kì bán rã T. Cứ sau một khoảng thời gian bằng bao nhiêu thì số hạt nhân bị phân rã trong khoảng thời gian đó bằng ba lần số hạt nhân còn lại của đồng vị ấy?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta N=3N\\Leftrightarrow N_{0}\\left( 1-2^{-\\frac{t}{T}} \\right)=3N_{0}2^{-\\frac{t}{T}}\\Rightarrow 2^{-\\frac{t}{T}}=\\frac{1}{4}=2^{-2}\\Rightarrow t=2T.$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6874,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$\\frac{N_{0}}{2}.$",
+    "$\\frac{N_{0}}{3}.$",
+    "$\\frac{N_{0}}{4}.$",
+    "$\\frac{N_{0}}{8}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất phóng xạ X nguyên chất có chu kì bán rã $T$. Ở thời điểm $t=0$, có $N_{0}$ hạt nhân $X$. Tại thời điểm $t=T$, số hạt nhân $X$ còn lại chưa bị phân rã là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì bán rã là thời gian để một nửa số hạt nhân phân rã; dùng $N=N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=T$: $N=N_0\\cdot2^{-1}=\\dfrac{N_0}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $\\dfrac{N_0}{3}$: không phải luỹ thừa của $2$; sau mỗi chu kì số hạt luôn nhân $\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $\\dfrac{N_0}{4}$ và D $\\dfrac{N_0}{8}$: ứng với $t=2T$ và $t=3T$ ($2^{-2}$ và $2^{-3}$), không phải $t=T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6875,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$\\frac{N_{0}}{32}.$",
+    "$\\frac{31N_{0}}{32}.$",
+    "$\\frac{N_{0}}{5}.$",
+    "$\\frac{N_{0}}{10}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ban đầu một mẫu chất phóng xạ nguyên chất có $N_{0}$ hạt nhân. Biết chu kì bán rã của chất phóng xạ này là T. Sau thời gian 5T, kể từ thời điểm ban đầu số hạt nhân chưa phân rã của mẫu chất phóng xạ này là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân chưa phân rã: $N=N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=5T$: $N=N_0\\cdot2^{-5}=\\dfrac{N_0}{32}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $\\dfrac{31N_0}{32}$: đây là số hạt đã phân rã ($N_0-\\dfrac{N_0}{32}$), đề hỏi số chưa phân rã.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $\\dfrac{N_0}{5}$ và D $\\dfrac{N_0}{10}$: ứng với chia cho $5$ và $2\\cdot5$ thay vì $2^5=32$; kiểm số, mỗi chu kì giảm một nửa nên sau $5$ chu kì còn $\\dfrac1{32}\\approx3{,}1\\%$, khác $20\\%$ và $10\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6876,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$k+8.$",
+    "$8k.$",
+    "$\\frac{8k}{3}.$",
+    "$8k+7.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử ban đầu có một mẫu phóng xạ X nguyên chất, có chu kỳ bán rã T và biến thành hạt nhân bền Y. Tại thời điểm $t_{1}$ tỉ lệ giữa hạt nhân Y và hạt nhân X là $k$. Tại thời điểm $t_{2}=t_{1}+3T$ thì tỉ lệ đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân X phân rã thành Y bền nên $N_Y=N_0-N_X$; tỉ số $\\dfrac{N_Y}{N_X}=\\dfrac{N_0-N_X}{N_X}=\\dfrac{N_0}{N_X}-1=2^{\\frac tT}-1$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1$: $2^{\\frac{t_1}T}-1=k$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow2^{\\frac{t_1}T}=k+1$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_2=t_1+3T$: $\\dfrac{N_Y}{N_X}=2^{\\frac{t_1}T}\\cdot2^3-1=8(k+1)-1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{N_Y}{N_X}=8k+7$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm bằng ví dụ $t_1=T$ ($k=1$): tại $t_2=4T$ tỉ lệ là $2^4-1=15$. Khi đó $k+8=9$ (A), $8k=8$ (B), $\\dfrac{8k}3\\approx2{,}67$ (C) đều khác $15$, chỉ $8k+7=15$ (D) đúng.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $8k$: bỏ sót phép trừ $1$ (coi tỉ lệ $\\dfrac{N_Y}{N_X}\\sim2^{\\frac tT}$ thay vì $2^{\\frac tT}-1$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6878,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$2 gam.$",
+    "$7 gam.$",
+    "$\\frac{420}{206} gam.$",
+    "$\\frac{206}{420} gam.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $_{84}^{210}Po$ phóng xạ $\\alpha$ với chu kỳ bán rã T, ban đầu tinh khiết. Ở thời điểm $t = 3T$ kể từ thời điểm ban đầu, khối lượng hạt nhân $_{84}^{210}Po$ bị phân rã là $14 gam.$ Khối lượng $_{84}^{210}Po$ còn lại chưa bị phân rã là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng Po còn lại và đã phân rã liên hệ với $m_0$ qua $m=m_0\\cdot2^{-\\frac tT}$ và $\\Delta m=m_0(1-2^{-\\frac tT})$; đề cho trực tiếp khối lượng Po đã phân rã nên không cần dùng khối lượng Pb.</p><p class=\"text-base leading-relaxed my-2\">Với $t=3T$: $\\Delta m=m_0\\left(1-\\dfrac18\\right)=\\dfrac78m_0=14\\text{ g}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_0=16\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">$m=m_0\\cdot2^{-3}=\\dfrac{16}8=2\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $7\\text{ g}$: nếu còn $7\\text{ g}$ thì $m_0=14+7=21\\text{ g}$ và phần phân rã là $\\dfrac{14}{21}\\approx67\\%\\neq\\dfrac78=87{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $\\dfrac{420}{206}\\approx2{,}04\\text{ g}$ và D $\\dfrac{206}{420}\\approx0{,}49\\text{ g}$: C đưa khối lượng mol Pb ($206$) vào phép tính không cần thiết và lệch $2{,}04\\neq2$; D nhỏ hơn $2$ nhiều lần, $0{,}49\\neq2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6879,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "5,60 gam.",
+    "35,84 gam.",
+    "17,92 gam.",
+    "8,96 gam."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ban đầu một mẫu chất phóng xạ nguyên chất có khối lượng $m_{0}$, chu kì bán rã của chất này là 3,8 ngày. Sau 15,2 ngày khối lượng của chất phóng xạ đó còn lại là 2,24 gam. Khối lượng $m_{0}$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại: $m=m_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac tT=\\dfrac{15{,}2}{3{,}8}=4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=m_0\\cdot2^{-4}=\\dfrac{m_0}{16}$.</p><p class=\"text-base leading-relaxed my-2\">$m_0=16m=16\\cdot2{,}24=35{,}84\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì D $8{,}96\\text{ g}$: bằng $4\\cdot2{,}24$, tức nhân với số chu kì ($4$) thay vì nhân với $2^4=16$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $5{,}60\\text{ g}$ và C $17{,}92\\text{ g}$: kiểm số, $5{,}60\\cdot2^{-4}=0{,}35\\text{ g}$ và $17{,}92\\cdot2^{-4}=1{,}12\\text{ g}$, đều khác $2{,}24\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6880,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "2 giờ.",
+    "1,5 giờ.",
+    "0,5 giờ.",
+    "1 giờ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử sau 3 giờ phóng xạ (kể từ thời điểm ban đầu) số hạt nhân của một đồng vị phóng xạ còn lại bằng $25\\%$ số hạt nhân ban đầu. Chu kì bán rã của đồng vị phóng xạ đó bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Còn lại $25\\%=\\dfrac14=2^{-2}$ số hạt ban đầu, dùng $\\dfrac N{N_0}=2^{-\\frac tT}$ để tìm số chu kì trong $3$ giờ.</p><p class=\"text-base leading-relaxed my-2\">$2^{-\\frac3T}=2^{-2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac3T=2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=1{,}5$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $2$ giờ: $2^{-3/2}\\approx35\\%\\neq25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $0{,}5$ giờ: $2^{-6}\\approx1{,}6\\%\\neq25\\%$; D $1$ giờ: $2^{-3}=12{,}5\\%\\neq25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6881,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "20 s.",
+    "12 s.",
+    "15 s.",
+    "30 s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một mẫu chất phóng xạ, sau thời gian $t_{1}$ còn $80\\%$ hạt nhân chưa bị phân rã. Đến thời điểm $t_{2}=t_{1}+60 \\left( s \\right)$ số hạt nhân chưa bị phân rã chỉ còn $2,5\\%.$ Chu kỳ bán rã của đồng vị phóng xạ đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tỉ số hai thời điểm khử được $t_1$ chưa biết: $\\dfrac{N_2}{N_1}=2^{-\\frac{t_2-t_1}T}$ với $t_2-t_1=60\\text{ s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N_2}{N_1}=\\dfrac{2{,}5\\%}{80\\%}=\\dfrac1{32}=2^{-5}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{60}T=5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=12\\text{ s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $20$, $15$, $30\\text{ s}$ (A, C, D): kiểm số, tỉ lệ $\\dfrac{N_2}{N_1}=2^{-60/T}$ lần lượt bằng $2^{-3}=\\dfrac18$, $2^{-4}=\\dfrac1{16}$, $2^{-2}=\\dfrac14$, đều khác $\\dfrac1{32}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6882,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$5.10^{8} s.$",
+    "$5.10^{7} s.$",
+    "$2.10^{8} s.$",
+    "$2.10^{7} s.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả thiết một chất phóng xạ có hằng số phóng xạ là $\\lambda = 5.10^{-8} s^{-1}.$ Thời gian để số hạt nhân chất phóng xạ đó giảm đi $e$ lần (với $ln\\left( e \\right)=1)$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân giảm theo $N=N_0e^{-\\lambda t}$; giảm $e$ lần nghĩa là $\\dfrac{N_0}N=e$.</p><p class=\"text-base leading-relaxed my-2\">$e^{\\lambda\\Delta t}=e$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\lambda\\Delta t=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac1\\lambda=\\dfrac1{5\\cdot10^{-8}}=2\\cdot10^{7}\\text{ s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $5\\cdot10^8\\text{ s}$, B $5\\cdot10^7\\text{ s}$, C $2\\cdot10^8\\text{ s}$: kiểm số, $\\lambda\\Delta t=5\\cdot10^{-8}\\cdot5\\cdot10^{8}=25$, $5\\cdot10^{-8}\\cdot5\\cdot10^7=2{,}5$ và $5\\cdot10^{-8}\\cdot2\\cdot10^8=10$, đều khác $1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6885,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$3,2$ gam.",
+    "$2,5$ gam.",
+    "$4,5$ gam.",
+    "$1,5$ gam."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">(CĐ 2008) Ban đầu có $20$ gam chất phóng xạ X có chu kì bán rã $T.$ Khối lượng của chất X còn lại sau khoảng thời gian $3T,$ kể từ thời điểm ban đầu bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại: $m=m_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">Với $m_0=20\\text{ g}$ và $t=3T$: $m=20\\cdot2^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{20}8=2{,}5\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $3{,}2$, $4{,}5$ và $1{,}5\\text{ g}$ (A, C, D): kiểm số, tỉ lệ $\\dfrac m{m_0}=0{,}16;\\ 0{,}225;\\ 0{,}075$, đều khác $\\dfrac18=0{,}125$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6888,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$50 s.$",
+    "$25 s.$",
+    "$400 s.$",
+    "$200 s.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">(ĐH CĐ 2010) Ban đầu có một mẫu chất phóng xạ X nguyên chất. Ở thời điểm $t_{1}$ mẫu chất phóng xạ X còn lại $20\\%$ hạt nhân chưa bị phân rã. Đến thời điểm $t_{2}= t_{1}+ 100 s$ số hạt nhân X chưa bị phân rã chỉ còn $5\\%$ so với số hạt nhân ban đầu. Chu kì bán rã của chất phóng xạ đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thời điểm cách nhau $100\\text{ s}$; chia hai tỉ lệ chưa phân rã để khử $t_1$ chưa biết.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N_1}{N_2}=\\dfrac{0{,}2}{0{,}05}=4=2^{\\frac{100}T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{100}T=2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=50\\text{ s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $25\\text{ s}$: bằng $\\dfrac{100}4$, tức coi \"giảm $4$ lần\" là $4$ chu kì; thực tế giảm $4$ lần là $2$ chu kì ($2^2=4$). Kiểm: $T=25\\text{ s}$ cho $2^{100/25}=16\\neq4$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C $400\\text{ s}$ và D $200\\text{ s}$: kiểm số, $2^{100/400}\\approx1{,}19$ và $2^{100/200}\\approx1{,}41$, đều khác $4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6889,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$5,6.10^{22}$",
+    "$5,6.10^{21}$",
+    "$3,7.10^{21}$",
+    "$3,7.10^{22}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nguồn phóng xạ $_{88}^{224}Ra$ (chu kỳ bán rã $3,7$ ngày) ban đầu có khối lượng $22,4 gam.$ Biết số Avogađro $6,6023.10^{23}$. Cứ mỗi hạt $_{88}^{224}Ra$ khi phân rã tạo thành 1 hạt anpha. Sau $14,8$ ngày số hạt anpha tạo thành là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$N_{\\alpha }=\\frac{m_{0}}{A}N_{A}\\left( 1-2^{-\\frac{t}{T}} \\right)=\\frac{22,4}{224}.6,02.10^{23}\\left( 1-2^{-\\frac{14,8}{3,7}} \\right)\\approx 5,6.10^{22}.$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6890,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "58",
+    "15",
+    "40",
+    "156"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng phóng xạ $_{11}^{22}Na$ có $10^{7}$ nguyên tử đặt cách màn huỳnh quang một khoảng 1 cm, màn có diện tích $10 cm^{2}.$ Biết chu kì bán rã của $_{11}^{22}Na$ là $2,6$ năm, coi một năm có $365$ ngày. Cứ một nguyên tử phân rã tạo ra một hạt phóng xạ $\\beta ^{-}$ và mỗi hạt phóng xạ đập vào màn huỳnh quang phát ra một chấm sáng. Số chấm sáng trên màn sau $10$ phút là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử Na đã phân rã trong $10$ phút phát ra hạt $\\beta^-$ đều mọi hướng; phần đập vào màn bằng tỉ số diện tích màn trên diện tích mặt cầu bán kính $R$.</p><p class=\"text-base leading-relaxed my-2\">$t=10\\text{ phút}$, $T=2{,}6\\cdot365\\cdot24\\cdot60\\text{ phút}=1\\,366\\,560\\text{ phút}$, nên $\\Delta N=N_0\\left(1-2^{-\\frac tT}\\right)=10^7\\left(1-2^{-7{,}32\\cdot10^{-6}}\\right)\\approx50{,}7$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Số chấm sáng: $n=\\Delta N\\cdot\\dfrac S{4\\pi R^2}=50{,}7\\cdot\\dfrac{10}{4\\pi\\cdot1^2}\\approx40$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A $58$: ra từ $\\Delta N\\approx N_0\\dfrac tT=73{,}2$ hạt (quên hệ số $\\ln2$), $73{,}2\\cdot\\dfrac{10}{4\\pi}\\approx58$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B $15$ và D $156$: kiểm số, với $\\Delta N=50{,}7$ hạt thì $n\\approx40$; $15$ và $156$ lệch quá xa ($0{,}37$ và $3{,}9$ lần).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6891,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "16/2/2024.",
+    "14/2/2024.",
+    "28/4/2024.",
+    "20/12/2024."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Poloni $_{84}^{210}Po$ là chất phóng xạ α có chu kì bán rã 138 ngày và biến đổi thành hạt nhân chì. Vào lúc $0 h$ ngày $25/1/2024,$ một mẫu phóng xạ có khối lượng $100 g$ được phát hiện, trong đó $80\\%$ khối lượng của mẫu là chất phóng xạ pôlôni $_{84}^{210}Po,$ phần còn lại không có tính phóng xạ. Giả sử toàn bộ các hạt $\\alpha$ sinh ra trong quá trình phóng xạ đều thoát ra khỏi mẫu. Lấy khối lượng của các hạt nhân bằng số khối của chúng tính theo đơn vị $u.$ Vào ngày nào sau đây khối lượng của mẫu có giá trị là $99,852 gam?$</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Po phóng xạ $\\alpha$; hạt $\\alpha$ thoát khỏi mẫu nên khối lượng mẫu giảm đúng bằng khối lượng các hạt $\\alpha$ đã bay ra, $m_\\alpha=4\\text{ u}\\cdot N_\\alpha$ (mỗi hạt Po phân rã cho một hạt $\\alpha$).</p><p class=\"text-base leading-relaxed my-2\">$m_\\alpha=100-99{,}852=0{,}148\\text{ g}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n_\\alpha=\\dfrac{0{,}148}4=0{,}037\\text{ mol}$.</p><p class=\"text-base leading-relaxed my-2\">Lượng Po ban đầu: $n_0=\\dfrac{100\\cdot0{,}8}{210}\\approx0{,}381\\text{ mol}$, nên $n_\\alpha=n_0\\left(1-2^{-\\frac t{138}}\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow1-2^{-\\frac t{138}}=\\dfrac{0{,}037}{0{,}381}\\approx0{,}0971$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow2^{-\\frac t{138}}\\approx0{,}9029$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t\\approx20\\text{ ngày}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $25/1/2024$ cộng $20$ ngày (tháng $1$ có $31$ ngày) là $14/2/2024$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A, C, D: kiểm số khối lượng mẫu, ngày $16/2$ ($t=22$ ngày) cho $m\\approx99{,}841\\text{ g}$, ngày $28/4$ ($t=94$ ngày) cho $m\\approx99{,}427\\text{ g}$, ngày $20/12$ ($t=330$ ngày) cho $m\\approx98{,}77\\text{ g}$, đều khác $99{,}852\\text{ g}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ }
+]

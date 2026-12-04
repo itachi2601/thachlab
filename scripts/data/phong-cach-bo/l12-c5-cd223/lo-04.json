@@ -1,0 +1,778 @@
+[
+ {
+  "id": 735960,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Xét các phát biểu về độ hụt khối và năng lượng liên kết:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Năng lượng liên kết là năng lượng tối thiểu để tách hạt nhân thành các nuclôn rời.",
+     "answer": true
+    },
+    {
+     "text": "Khi các nuclôn rời kết hợp thành hạt nhân thì toả năng lượng.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng hạt nhân luôn lớn hơn tổng khối lượng các nuclôn rời.",
+     "answer": false
+    },
+    {
+     "text": "Phần khối lượng hụt đi đã mất hẳn, không còn tồn tại dưới dạng nào.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Năng lượng liên kết là năng lượng tối thiểu cần cung cấp để tách hạt nhân thành các nuclôn riêng rẽ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Quá trình ngược lại (các nuclôn kết hợp thành hạt nhân) toả ra đúng bằng năng lượng liên kết.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khối lượng hạt nhân luôn nhỏ hơn tổng khối lượng các nuclôn rời, độ chênh lệch là độ hụt khối $\\Delta m\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Phần khối lượng hụt không mất đi mà tương ứng với năng lượng liên kết theo $E=\\Delta m\\,c^2$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735963,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": "-15",
+   "question": "Lực hạt nhân tác dụng trong phạm vi cỡ $10^{n}$ m. Tìm $n$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hạt nhân là lực tương tác mạnh giữa các nuclôn, chỉ tác dụng trong phạm vi cỡ kích thước hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Kích thước hạt nhân cỡ $10^{-15}\\ \\text{m}$ nên phạm vi tác dụng cỡ $10^{-15}\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n=-15$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-15$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735964,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": "6",
+   "question": "Năng lượng liên kết hạt nhân lớn hơn năng lượng hoá học cỡ $10^{n}$ lần (\"cả triệu lần\"). Tìm $n$.",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">So sánh năng lượng liên kết hạt nhân (cỡ $\\text{MeV}$ trên mỗi nuclôn) với năng lượng liên kết hoá học (cỡ $\\text{eV}$ trên mỗi liên kết).</p><p class=\"text-base leading-relaxed my-2\">Tỉ số $\\dfrac{E_{hn}}{E_{hh}}\\approx\\dfrac{10^{6}\\ \\text{eV}}{1\\ \\text{eV}}=10^{6}$ (cỡ một triệu lần).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n=6$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $6$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735965,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
+   "options": [
+    "$\\Delta m = Z m_p + (A - Z) m_n - m_X$",
+    "$\\Delta m = m_X - Z m_p - (A - Z) m_n$",
+    "$\\Delta m = Z m_p + (A - Z) m_n + m_X$",
+    "$\\Delta m = A \\, m_p - m_X$"
+   ],
+   "question": "Công thức độ hụt khối của hạt nhân $^A_Z X$ (khối lượng hạt nhân $m_X$) là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối của hạt nhân $^A_Z X$ là hiệu giữa tổng khối lượng các nucleon riêng lẻ (tạo thành hạt nhân) và khối lượng hạt nhân:</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = Z m_p + (A - Z) m_n - m_X$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $Z$ là số proton, $A - Z$ là số notron, $m_p$ và $m_n$ là khối lượng proton và notron, $m_X$ là khối lượng hạt nhân X.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735966,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 2,
+   "options": [
+    "$\\Delta m = Z m_p + (A - Z) m_n - Z m_e - m_{\\text{nt}}$",
+    "$\\Delta m = Z m_p + (A - Z) m_n - m_{\\text{nt}}$",
+    "$\\Delta m = Z m_p + (A - Z) m_n + Z m_e - m_{\\text{nt}}$",
+    "$\\Delta m = m_{\\text{nt}} - Z m_p - (A - Z) m_n$"
+   ],
+   "question": "Nếu bảng cho khối lượng nguyên tử $m_{\\text{nt}}$ thì độ hụt khối tính bằng:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng nguyên tử đã gồm $Z$ êlectron nên phải cộng $Z m_e$ vào tổng các hạt rời.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735967,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 3,
+   "options": [
+    "$0{,}02 / 931{,}5 \\approx 2 \\cdot 10^{-5}$ MeV",
+    "$0{,}02 \\times 931{,}5^2 \\approx 1{,}7 \\cdot 10^{4}$ MeV",
+    "$0{,}02$ MeV",
+    "$0{,}02 \\times 931{,}5 = 18{,}6$ MeV"
+   ],
+   "question": "Một hạt nhân có độ hụt khối $0{,}02$ u. Năng lượng liên kết của nó là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết bằng năng lượng tương đương với độ hụt khối theo hệ thức Einstein: $W_{lk} = \\Delta m\\,c^2$. Với $\\Delta m$ tính bằng $\\text{u}$ thì dùng $c^2 = 931{,}5\\ \\text{MeV/u}$.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk} = 0{,}02\\cdot931{,}5 = 18{,}63\\ \\text{MeV} \\approx 18{,}6\\ \\text{MeV}$</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A lấy $\\dfrac{0{,}02}{931{,}5} \\approx 2\\cdot10^{-5}$, chia cho $931{,}5$ thay vì nhân; năng lượng phải tăng khi đổi từ $\\text{u}$ sang $\\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B nhân thêm một lần nữa $931{,}5$ ($931{,}5^2 \\approx 8{,}68\\cdot10^5$, nhân $0{,}02$ ra $1{,}7\\cdot10^4$); hệ số $931{,}5$ đã chứa $c^2$ rồi nên chỉ nhân một lần.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: C giữ nguyên $0{,}02$ khi đổi đơn vị; $0{,}02$ là khối lượng tính bằng $\\text{u}$, chưa nhân hệ số đổi sang $\\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735969,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
+   "options": [
+    "Vì $931{,}5$ MeV/u đã chứa sẵn $c^2$ ($1\\ \\text{u}\\,c^2 = 931{,}5$ MeV)",
+    "Vì phải nhân $c^2$ sau khi đổi ra MeV",
+    "Vì $c^2$ bằng 1 khi dùng đơn vị u",
+    "Vì năng lượng liên kết không phụ thuộc $c$"
+   ],
+   "question": "Vì sao tính $E_{lk}$ bằng $931{,}5$ MeV/u mà không nhân thêm $c^2$?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $E = \\Delta m\\,c^2$ với $\\Delta m$ theo u, hệ số $c^2$ đã gộp vào con số $931{,}5$ MeV/u.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735970,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Bài mẫu heli-4: $m_{\\text{He}} = 4{,}002603$ u, tổng hạt rời (kể cả 2 êlectron) $= 4{,}032980$ u. Xét:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Độ hụt khối $\\Delta m = 0{,}030377$ u.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng liên kết $E_{lk} \\approx 28{,}30$ MeV.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng liên kết riêng $E_{lkr} \\approx 7{,}07$ MeV/nuclôn.",
+     "answer": true
+    },
+    {
+     "text": "Tách hạt nhân thành các nuclôn rời thì toả ra $28{,}30$ MeV.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta m=4{,}032980-4{,}002603=0{,}030377\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E_{lk}=\\Delta m\\cdot931{,}5=0{,}030377\\cdot931{,}5\\approx28{,}30\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $E_{lkr}=\\dfrac{E_{lk}}{A}=\\dfrac{28{,}30}{4}\\approx7{,}07\\ \\text{MeV/nuclôn}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tách hạt nhân thành các nuclôn rời phải cung cấp tối thiểu $28{,}30\\ \\text{MeV}$ chứ không toả ra; năng lượng này được toả ra khi các nuclôn kết hợp thành hạt nhân.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735971,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B8_thieu_boi_canh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Xét hệ thức Einstein và các đơn vị:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$E = mc^2$, và từ đó $m = E/c^2$.",
+     "answer": true
+    },
+    {
+     "text": "$1\\ \\text{u} \\approx 931{,}5\\ \\text{MeV}/c^2$.",
+     "answer": true
+    },
+    {
+     "text": "Vì $c$ rất lớn nên khối lượng nhỏ ứng với năng lượng khổng lồ.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng liên kết $E_{lk}$ có đơn vị là u.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hệ thức Einstein $E=mc^2$, suy ra $m=\\dfrac{E}{c^2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $1\\ \\text{u}\\cdot c^2\\approx931{,}5\\ \\text{MeV}$, tức $1\\ \\text{u}\\approx931{,}5\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $c^2\\approx9\\cdot10^{16}\\ \\text{m}^2/\\text{s}^2$ rất lớn nên khối lượng nhỏ ứng với năng lượng khổng lồ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E_{lk}$ là năng lượng nên có đơn vị $\\text{MeV}$ hoặc $\\text{J}$ chứ không phải u; u là đơn vị khối lượng (của độ hụt khối $\\Delta m$).</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735973,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": "2,22",
+   "question": "Đơteri có $\\Delta m = 0{,}002388$ u. Năng lượng liên kết bằng bao nhiêu MeV (hai chữ số thập phân)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $W_{lk}=\\Delta m\\,c^2$ với $1\\ \\text{u}\\cdot c^2=931{,}5\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk}=0{,}002388\\cdot931{,}5\\approx2{,}2244\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}22\\ \\text{MeV}$.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735974,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B10_thieu_don_vi_ket_qua",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": "1,5",
+   "question": "1 gam heli-4 chứa $x \\cdot 10^{23}$ nguyên tử (lấy $N_A = 6{,}02 \\cdot 10^{23}$). Tìm $x$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử $N=n\\,N_A$ với số mol $n=\\dfrac{m}{M}$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{1}{4}=0{,}25\\ \\text{mol}$.</p><p class=\"text-base leading-relaxed my-2\">$N=0{,}25\\cdot6{,}02\\cdot10^{23}=1{,}505\\cdot10^{23}$ nguyên tử.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x\\approx1{,}5$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478719,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 1,
+   "options": [
+    "đặc trưng cho mức độ bền vững của hạt nhân.",
+    "được xác định bởi biểu thức:  $\\Delta m=Zm_p+\\left(A−Z\\right)m_n−m_X.$",
+    "tăng theo số lượng hạt nhân trong mẫu chất.",
+    "đặc trưng cho mức độ phổ biến của hạt nhân trong tự nhiên."
+   ],
+   "question": "Độ hụt khối của một hạt nhân  ${}_Z^AX$  là đại lượng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phát biểu A sai. Vì đại lượng đặc trưng cho mức độ bền vững của hạt nhân là năng lượng liên kết riêng.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu C sai. Vì độ hụt khối là đại lượng đặc trưng cho từng hạt nhân, không phụ thuộc vào số lượng hạt nhân trong mẫu.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu D sai. Vì độ hụt khối không liên quan đến mức độ phổ biến của hạt nhân trong tự nhiên.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu B đúng. Độ hụt khối của một hạt nhân  ${}_Z^AX$  được xác định bởi biểu thức:  $\\Delta m=Zm_p+\\left(A-Z\\right)m_n-m_X$ .</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549269,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 2,
+   "options": [
+    "tổng khối lượng các nuclôn có trong hạt nhân và khối lượng hạt nhân.",
+    "khối lượng hạt nhân trừ tổng khối lượng các nuclôn cấu tạo nên hạt nhân đó.",
+    "tổng khối lượng các nuclôn có trong hạt nhân trừ khối lượng hạt nhân.",
+    "tổng khối lượng các nuclôn có trong hạt nhân trừ khối lượng nguyên tử."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối của một hạt nhân bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối là hiệu giữa tổng khối lượng các nuclôn riêng rẽ và khối lượng hạt nhân: $\\Delta m = Zm_p + (A-Z)m_n - m_X$.</p><p class=\"text-base leading-relaxed my-2\">Vậy chọn C. Phương án B có dấu ngược; D dùng khối lượng nguyên tử nên sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549270,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 1,
+   "options": [
+    "Năng lượng liên kết là toàn bộ năng lượng của nguyên tử gồm động năng và năng lượng nghỉ.",
+    "Năng lượng liên kết của một hạt nhân là năng lượng tối thiểu cần thiết phải cung cấp để tách các nuclôn.",
+    "Năng lượng liên kết là năng lượng toàn phần của nguyên tử tính trung bình trên số nuclôn.",
+    "Năng lượng liên kết là năng lượng liên kết các êlectron và hạt nhân nguyên tử."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây là đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết của hạt nhân là năng lượng tối thiểu cần cung cấp để tách hạt nhân thành các nuclôn riêng rẽ (bằng năng lượng toả ra khi các nuclôn liên kết thành hạt nhân).</p><p class=\"text-base leading-relaxed my-2\">Phương án A, C, D nói đến năng lượng toàn phần của nguyên tử hoặc liên kết với êlectron nên sai. Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549271,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 1,
+   "options": [
+    "Năng lượng liên kết gồm động năng và năng lượng nghỉ.",
+    "Năng lượng liên kết là năng lượng tỏa ra khi các nuclon liên kết với nhau tạo thành hạt nhân.",
+    "Năng lượng liên kết là năng lượng toàn phần của nguyên tử tính trung bình trên số nuclon.",
+    "Năng lượng liên kết là năng lượng liên kết các electron và hạt nhân nguyên tử."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây là đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết là năng lượng toả ra khi các nuclôn riêng rẽ liên kết thành hạt nhân, có độ lớn bằng năng lượng tối thiểu cần cung cấp để phá hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Các phương án A, C, D nhầm với năng lượng toàn phần của nguyên tử hoặc liên kết êlectron nên sai. Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549272,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 3,
+   "options": [
+    "m = $m_{0}$.",
+    "ΔE = $\\frac{1}{2}$($m_{0}$ - m).c$^{2}$",
+    "m $\\gt$ $m_{0}$.",
+    "m $\\lt$ $m_{0}$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử ban đầu có Z prôtôn và N nơtron đứng yên, chưa liên kết với nhau, khối lượng tổng cộng là m0, khi chúng kết hợp lại với nhau để tạo thành một hạt nhân thì có khối lượng m. Gọi ΔE là năng lượng liên kết và c là vận tốc ánh sáng trong chân không. Biểu thức nào sau đây luôn đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi các nuclôn liên kết thành hạt nhân thì khối lượng hạt nhân nhỏ hơn tổng khối lượng các nuclôn: $m \\lt m_0$ (có độ hụt khối).</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $\\Delta E = (m_0 - m)c^2$, không có hệ số $\\frac{1}{2}$, nên B sai. Vậy chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549273,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
+   "options": [
+    "ΔE = ($m_{0}$ - m).c$^{2}$",
+    "ΔE = $m_{0}$.c$^{2}$",
+    "ΔE = m.c$^{2}$",
+    "ΔE = ($m_{0}$ - m).c"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả sử ban đầu có Z prôtôn và N nơtron đứng yên, chưa liên kết với nhau, có khối lượng tổng cộng là m0, khi chúng kết hợp lại với nhau thì tạo thành một hạt nhân có khối lượng m. Gọi c là vận tốc ánh sáng trong chân không. Năng lượng liên kết của hạt nhân này được xác định bởi biểu thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết bằng năng lượng tương ứng với độ hụt khối: $\\Delta E = \\Delta m\\,c^2$ với $\\Delta m = m_0 - m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta E = (m_0 - m)c^2$. Chọn A. D sai thứ nguyên vì chỉ có $c$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549373,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
+   "options": [
+    "9.10$^{16}$ J",
+    "9.10$^{6}$ J",
+    "9.10$^{10}$ J",
+    "9.10$^{11}$ J"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toàn phần của một vật đứng yên có khối lượng 1 kg bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toàn phần của vật đứng yên: $E=mc^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$E=1\\cdot(3\\cdot10^8)^2=9\\cdot10^{16}$ J. Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549374,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 2,
+   "options": [
+    "8,2.10$^{−14}$ J",
+    "8,7.10$^{−14}$ J",
+    "4,1.10$^{−15}$ J",
+    "8,7.10$^{−16}$ J"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biết khối lượng của electron 9,1.10$^{−31}$ kg và tốc độ ánh sáng trong chân không 3.10$^{8}$ m/s. Có thể gia tốc cho electron đến động năng bằng bao nhiêu nếu độ tăng tương đối của khối lượng bằng 5%</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng $W_đ=(m-m_0)c^2=0{,}05\\,m_0c^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$W_đ=0{,}05\\cdot9{,}1\\cdot10^{-31}\\cdot(3\\cdot10^8)^2\\approx4{,}1\\cdot10^{-15}$ J. Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549379,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
+   "options": [
+    "1,917u.",
+    "1,942u.",
+    "1,754u.",
+    "0,751u"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân urani235U là $_{92}^{235}U$ có năng lượng liên kết riêng là 7,6MeV/ nuclôn. Độ hụt khối của hạt nhân $_{92}^{235}U$ là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $W_{lk}=\\varepsilon\\cdot A=7{,}6\\cdot235=1786$ MeV.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta m=\\dfrac{W_{lk}}{c^2}=\\dfrac{1786}{931{,}5}\\approx1{,}917$ u. Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549441,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 3,
+   "options": [
+    "năng lượng liên kết riêng của hạt nhân.",
+    "khối lượng nghỉ của hạt nhân.",
+    "độ hụt khối của hạt nhân.",
+    "năng lượng liên kết của hạt nhân."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $m_{p}$ là khối lượng của proton, $m_{n}$ là khối lượng của notron, $m_{X}$ là khối lượng hạt nhân $_{Z}^{A}X$ và c là tốc độ của ánh sáng trong chân không. Đại lượng $ W_{lk} = \\left\\lbrack {Zm}_{p} + (A - Z)m_{n} - m_{x} \\right\\rbrack c^{2}$được gọi là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biểu thức $\\left[Zm_p + (A-Z)m_n - m_X\\right]c^2 = \\Delta m\\,c^2$ chính là năng lượng liên kết của hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng còn phải chia cho A; độ hụt khối không có thừa số $c^2$. Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550718,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 3,
+   "options": [
+    "$\\Delta m = Zm_p + Am_n - m_X$",
+    "$\\Delta m = m_X - [Zm_p + (A-Z)m_n]$",
+    "$\\Delta m = (A-Z)m_p + Zm_n - m_X$",
+    "$\\Delta m = Zm_p + (A-Z)m_n - m_X$"
+   ],
+   "question": "Hạt nhân $^{A}_{Z}X$ có khối lượng $m_X$. Độ hụt khối của hạt nhân là",
+   "difficulty": "de",
+   "explanation": "Độ hụt khối bằng tổng khối lượng Z prôtôn và (A − Z) nơtron trừ khối lượng hạt nhân.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Số nơtron là $A-Z$, không phải $A$, vì $A$ là tổng số nuclôn.",
+    "B": "Đảo thứ tự phép trừ cho độ hụt khối âm, trái với việc hạt nhân nhẹ hơn tổng nuclôn rời.",
+    "C": "Tráo vai trò: $Z$ prôtôn phải nhân $m_p$, còn $A-Z$ nơtron phải nhân $m_n$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550720,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 1,
+   "options": [
+    "$1\\ \\text{u} \\approx 931{,}5\\ \\text{MeV}/c$",
+    "$1\\ \\text{u} \\approx 931{,}5\\ \\text{MeV}/c^2$",
+    "$1\\ \\text{u} \\approx 931{,}5\\ \\text{keV}/c^2$",
+    "$1\\ \\text{u} \\approx 931{,}5\\ \\text{MeV} \\cdot c^2$"
+   ],
+   "question": "Đơn vị khối lượng nguyên tử u có giá trị xấp xỉ",
+   "difficulty": "de",
+   "explanation": "Bài cho $1\\ \\text{u} \\approx 931{,}5\\ \\text{MeV}/c^2$, nghĩa là $1\\ \\text{u} \\cdot c^2 = 931{,}5\\ \\text{MeV}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Thiếu bình phương: từ $E = mc^2$ thì khối lượng bằng năng lượng chia $c^2$.",
+    "C": "Nhầm bội số đơn vị: giá trị 931,5 tính theo MeV, lớn hơn keV một nghìn lần.",
+    "D": "Khối lượng bằng năng lượng chia $c^2$, viết nhân $c^2$ là đảo ngược hệ thức."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550724,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 1,
+   "options": [
+    "trừ bớt $Zm_e$ khỏi tổng khối lượng các hạt rời",
+    "cộng thêm $Zm_e$ vào tổng khối lượng các hạt rời",
+    "cộng thêm $Am_e$ vào tổng khối lượng các hạt rời",
+    "giữ nguyên công thức, bỏ qua khối lượng êlectron"
+   ],
+   "question": "Khi tính độ hụt khối của hạt nhân $^{A}_{Z}X$ mà đề cho khối lượng nguyên tử (đã gồm Z êlectron) thay cho khối lượng hạt nhân, ta cần",
+   "difficulty": "trung-binh",
+   "explanation": "Khối lượng nguyên tử đã gồm Z êlectron, nên phải cộng $Zm_e$ vào tổng các hạt rời để hai vế cùng tính êlectron.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Êlectron đã nằm trong khối lượng nguyên tử nên phía hạt rời phải cộng thêm, trừ đi là ngược chiều.",
+    "C": "Nguyên tử trung hoà có số êlectron bằng số prôtôn $Z$, không bằng số khối $A$.",
+    "D": "Độ hụt khối rất nhỏ, bỏ qua khối lượng êlectron làm sai lệch kết quả đáng kể."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550726,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Dùng phổ kế khối lượng đo khối lượng nguyên tử heli-4 rồi so với tổng khối lượng 2 prôtôn, 2 nơtron và 2 êlectron rời. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khối lượng nguyên tử heli-4 đo được nhỏ hơn tổng khối lượng các hạt rời đó.",
+     "answer": true
+    },
+    {
+     "text": "Vì đo khối lượng nguyên tử nên tổng hạt rời phải cộng thêm $2m_e$.",
+     "answer": true
+    },
+    {
+     "text": "Phần chênh lệch khối lượng là khối lượng của các êlectron bị mất đi.",
+     "answer": false
+    },
+    {
+     "text": "Làm tròn các khối lượng về 4,00 u và 1,01 u vẫn tính đúng độ hụt khối.",
+     "answer": false
+    }
+   ],
+   "explanation": "Độ hụt khối là hiệu của hai số lớn gần bằng nhau, chỉ cỡ phần nghìn khối lượng, nên phải giữ số liệu tới phần triệu. Khối lượng nguyên tử đã gồm êlectron nên phần chênh lệch là độ hụt khối.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khối lượng hạt nhân đo được nhỏ hơn tổng khối lượng các nuclôn riêng lẻ; chênh lệch này chính là độ hụt khối.",
+    "1": "Khối lượng nguyên tử đã gồm 2 êlectron, không cộng $2m_e$ thì hai vế không cùng tính êlectron.",
+    "2": "Khối lượng nguyên tử đã tính cả êlectron, nên chênh lệch không thể do êlectron bị mất.",
+    "3": "Độ hụt khối chỉ cỡ phần nghìn, làm tròn như vậy xoá mất toàn bộ phần chênh lệch cần tìm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550728,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Năng lượng liên kết của hạt nhân được tính theo hệ thức $E_{lk} = \\Delta m\\,c^2$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân có độ hụt khối gấp đôi thì năng lượng liên kết cũng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $\\Delta m$ tính theo u thì nhân với 931,5 ra MeV, không nhân thêm $c^2$.",
+     "answer": true
+    },
+    {
+     "text": "Nếu đổi $\\Delta m$ ra kg rồi nhân $c^2$ thì được năng lượng tính bằng MeV.",
+     "answer": false
+    },
+    {
+     "text": "Năng lượng liên kết tỉ lệ với bình phương độ hụt khối.",
+     "answer": false
+    }
+   ],
+   "explanation": "$E_{lk}$ tỉ lệ bậc nhất với $\\Delta m$. Hệ số 931,5 MeV/u đã chứa sẵn $c^2$; còn khi dùng kg và m/s thì năng lượng ra đơn vị J.",
+   "theorySection": 3,
+   "distractorNotes": {
+    "0": "$E_{lk}$ tỉ lệ bậc nhất với $\\Delta m$, nên $\\Delta m$ gấp đôi thì $E_{lk}$ gấp đôi.",
+    "1": "$1\\ \\text{u} \\cdot c^2 = 931{,}5\\ \\text{MeV}$ đã gộp sẵn $c^2$; nhân thêm $c^2$ là tính hai lần.",
+    "2": "Dùng kg và $c$ theo m/s thì tích $\\Delta m c^2$ ra đơn vị jun, không phải MeV.",
+    "3": "Bình phương nằm ở tốc độ ánh sáng $c$, còn $E_{lk}$ chỉ tỉ lệ bậc nhất với $\\Delta m$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552350,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Dùng phổ kế khối lượng đo khối lượng nguyên tử heli-4 rồi so với tổng khối lượng 2 prôtôn, 2 nơtron và 2 êlectron rời. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phần chênh lệch khối lượng là khối lượng của các êlectron bị mất đi.",
+     "answer": false
+    },
+    {
+     "text": "Làm tròn các khối lượng về 4,00 u và 1,01 u vẫn tính đúng độ hụt khối.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng nguyên tử heli-4 đo được nhỏ hơn tổng khối lượng các hạt rời đó.",
+     "answer": true
+    },
+    {
+     "text": "Vì đo khối lượng nguyên tử nên tổng hạt rời phải cộng thêm $2m_e$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Độ hụt khối là hiệu của hai số lớn gần bằng nhau, chỉ cỡ phần nghìn khối lượng, nên phải giữ số liệu tới phần triệu. Khối lượng nguyên tử đã gồm êlectron nên phần chênh lệch là độ hụt khối.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Khối lượng nguyên tử đã tính cả êlectron, nên chênh lệch không thể do êlectron bị mất.",
+    "1": "Độ hụt khối chỉ cỡ phần nghìn, làm tròn như vậy xoá mất toàn bộ phần chênh lệch cần tìm.",
+    "2": "Khối lượng hạt nhân đo được nhỏ hơn tổng khối lượng các nuclôn riêng lẻ; chênh lệch này chính là độ hụt khối.",
+    "3": "Khối lượng nguyên tử đã gồm 2 êlectron, không cộng $2m_e$ thì hai vế không cùng tính êlectron."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552352,
+  "chu_de": "Tính độ hụt khối và năng lượng liên kết",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Năng lượng liên kết của hạt nhân được tính theo hệ thức $E_{lk} = \\Delta m\\,c^2$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Năng lượng liên kết tỉ lệ với bình phương độ hụt khối.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân có độ hụt khối gấp đôi thì năng lượng liên kết cũng gấp đôi.",
+     "answer": true
+    },
+    {
+     "text": "Nếu đổi $\\Delta m$ ra kg rồi nhân $c^2$ thì được năng lượng tính bằng MeV.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $\\Delta m$ tính theo u thì nhân với 931,5 ra MeV, không nhân thêm $c^2$.",
+     "answer": true
+    }
+   ],
+   "explanation": "$E_{lk}$ tỉ lệ bậc nhất với $\\Delta m$. Hệ số 931,5 MeV/u đã chứa sẵn $c^2$; còn khi dùng kg và m/s thì năng lượng ra đơn vị J.",
+   "theorySection": 3,
+   "distractorNotes": {
+    "0": "Bình phương nằm ở tốc độ ánh sáng $c$, còn $E_{lk}$ chỉ tỉ lệ bậc nhất với $\\Delta m$.",
+    "1": "$E_{lk}$ tỉ lệ bậc nhất với $\\Delta m$, nên $\\Delta m$ gấp đôi thì $E_{lk}$ gấp đôi.",
+    "2": "Dùng kg và $c$ theo m/s thì tích $\\Delta m c^2$ ra đơn vị jun, không phải MeV.",
+    "3": "$1\\ \\text{u} \\cdot c^2 = 931{,}5\\ \\text{MeV}$ đã gộp sẵn $c^2$; nhân thêm $c^2$ là tính hai lần."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]
