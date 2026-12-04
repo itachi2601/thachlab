@@ -1,0 +1,524 @@
+{
+ "chac": [
+  {
+   "id": 3675,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Ghi chú nhiễu A, B nói \"nhân với ω²\" nhưng tính thử ra 16π³ ≈ 496 chứ không phải 160; sửa lại cho khớp phép kiểm số.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 2,
+    "options": [
+     "$a=160\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)\\ \\text{cm/s}^2$",
+     "$a=160\\cos(2\\pi t+\\pi)\\ \\text{cm/s}^2$",
+     "$a=80\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)\\ \\text{cm/s}^2$",
+     "$a=80\\cos(2\\pi t+\\pi)\\ \\text{cm/s}^2$"
+    ],
+    "question": "<p>Một chất điểm dao động điều hòa có phương trình vận tốc là $v=4\\pi\\cos(2\\pi t)$ (cm/s). Gốc tọa độ ở vị trí cân bằng. Lấy $\\pi^2=10$. Phương trình gia tốc của vật là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm của vận tốc: $a=v'$. Từ $v=4\\pi\\cos(2\\pi t)$ suy ra $a=-4\\pi\\cdot2\\pi\\sin(2\\pi t)=-8\\pi^2\\sin(2\\pi t)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang cos: $-\\sin\\alpha=\\cos\\left(\\alpha+\\dfrac\\pi2\\right)$ nên $a=8\\pi^2\\cos\\left(2\\pi t+\\dfrac\\pi2\\right)$; với $\\pi^2=10$ thì $a=80\\cos\\left(2\\pi t+\\dfrac\\pi2\\right)$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A và B có biên độ 160, trong khi $a_{\\max}=\\omega v_{\\max}=2\\pi\\cdot4\\pi=8\\pi^2=80$ cm/s². B và D có pha $\\pi$, nghĩa là $a$ ngược pha với $v$; thực ra $a$ sớm pha $\\dfrac\\pi2$ so với $v$ (tại $t=0$, $v$ cực đại nên $a=0$, còn $80\\cos\\pi=-80\\neq0$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "distractorNotes": {
+     "A": "Nhân $v_{max}$ với $\\omega^2$ thay vì $\\omega$ nên biên độ gia tốc gấp đôi; lệch cả pha.",
+     "B": "Dùng $a_{max}=\\omega^2 v_{max}$ sai công thức, rồi lại cộng $\\pi$ vào pha thay vì $\\dfrac{\\pi}{2}$.",
+     "D": "Biên độ đúng nhưng pha lấy $+\\pi$ như với li độ; gia tốc chỉ sớm pha $\\dfrac{\\pi}{2}$ so với vận tốc."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 2,
+    "options": [
+     "$a=160\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)\\ \\text{cm/s}^2$",
+     "$a=160\\cos(2\\pi t+\\pi)\\ \\text{cm/s}^2$",
+     "$a=80\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)\\ \\text{cm/s}^2$",
+     "$a=80\\cos(2\\pi t+\\pi)\\ \\text{cm/s}^2$"
+    ],
+    "question": "<p>Một chất điểm dao động điều hòa có phương trình vận tốc là $v=4\\pi\\cos(2\\pi t)$ (cm/s). Gốc tọa độ ở vị trí cân bằng. Lấy $\\pi^2=10$. Phương trình gia tốc của vật là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm của vận tốc: $a=v'$. Từ $v=4\\pi\\cos(2\\pi t)$ suy ra $a=-4\\pi\\cdot2\\pi\\sin(2\\pi t)=-8\\pi^2\\sin(2\\pi t)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang cos: $-\\sin\\alpha=\\cos\\left(\\alpha+\\dfrac\\pi2\\right)$ nên $a=8\\pi^2\\cos\\left(2\\pi t+\\dfrac\\pi2\\right)$; với $\\pi^2=10$ thì $a=80\\cos\\left(2\\pi t+\\dfrac\\pi2\\right)$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A và B có biên độ 160, trong khi $a_{\\max}=\\omega v_{\\max}=2\\pi\\cdot4\\pi=8\\pi^2=80$ cm/s². B và D có pha $\\pi$, nghĩa là $a$ ngược pha với $v$; thực ra $a$ sớm pha $\\dfrac\\pi2$ so với $v$ (tại $t=0$, $v$ cực đại nên $a=0$, còn $80\\cos\\pi=-80\\neq0$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "distractorNotes": {
+     "A": "Biên độ 160 sai: $a_{max}=\\omega v_{max}=2\\pi\\cdot4\\pi=80$ cm/s²; pha $\\dfrac{\\pi}{2}$ đúng.",
+     "B": "Biên độ 160 sai ($a_{max}=80$ cm/s²) và pha $\\pi$ là ngược pha với $v$, trong khi $a$ sớm pha $\\dfrac{\\pi}{2}$.",
+     "D": "Biên độ đúng nhưng pha lấy $+\\pi$ như với li độ; gia tốc chỉ sớm pha $\\dfrac{\\pi}{2}$ so với vận tốc."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 3682,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Ghi chú nhiễu C nói T/6 ứng vị trí A/2 góc π/6, mâu thuẫn lời giải (T/6 ứng góc π/3, vị trí A√3/2); sửa ghi chú.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "$\\dfrac{T}{2}$",
+     "$\\dfrac{T}{8}$",
+     "$\\dfrac{T}{6}$",
+     "$\\dfrac{T}{4}$"
+    ],
+    "question": "<p>Một vật dao động điều hòa với chu kì $T$. Chọn gốc thời gian là lúc vật qua vị trí cân bằng, vận tốc của vật bằng $0$ lần đầu tiên ở thời điểm</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc bằng $0$ khi vật ở biên. Xuất phát từ VTCB ($x=0$), ứng góc quét $\\dfrac{\\pi}{2}$ để tới biên lần đầu.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{\\pi/2}{2\\pi/T}=\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{T}{2}$ là lúc vật quay lại VTCB, khi đó tốc độ cực đại chứ không bằng $0$; $\\dfrac{T}{8}$ và $\\dfrac{T}{6}$ ứng góc $\\dfrac{\\pi}{4}$ và $\\dfrac{\\pi}{3}$, tại đó $v=v_{max}\\cos\\varphi\\ne0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Lấy thời gian đi nửa chu kì, lúc này vật quay lại vị trí cân bằng, vận tốc cực đại.",
+     "B": "Lẫn vị trí biên với vị trí $x=\\dfrac{A\\sqrt2}{2}$, ứng với góc quét $\\pi/4$.",
+     "C": "Lẫn vị trí biên với vị trí $x=\\dfrac{A}{2}$, ứng với góc quét $\\pi/6$ từ vị trí cân bằng."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "$\\dfrac{T}{2}$",
+     "$\\dfrac{T}{8}$",
+     "$\\dfrac{T}{6}$",
+     "$\\dfrac{T}{4}$"
+    ],
+    "question": "<p>Một vật dao động điều hòa với chu kì $T$. Chọn gốc thời gian là lúc vật qua vị trí cân bằng, vận tốc của vật bằng $0$ lần đầu tiên ở thời điểm</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vận tốc bằng $0$ khi vật ở biên. Xuất phát từ VTCB ($x=0$), ứng góc quét $\\dfrac{\\pi}{2}$ để tới biên lần đầu.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{\\pi/2}{2\\pi/T}=\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{T}{2}$ là lúc vật quay lại VTCB, khi đó tốc độ cực đại chứ không bằng $0$; $\\dfrac{T}{8}$ và $\\dfrac{T}{6}$ ứng góc $\\dfrac{\\pi}{4}$ và $\\dfrac{\\pi}{3}$, tại đó $v=v_{max}\\cos\\varphi\\ne0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "distractorNotes": {
+     "A": "Lấy thời gian đi nửa chu kì, lúc này vật quay lại vị trí cân bằng, vận tốc cực đại.",
+     "B": "Lẫn vị trí biên với vị trí $x=\\dfrac{A\\sqrt2}{2}$, ứng với góc quét $\\dfrac{\\pi}{4}$.",
+     "C": "Lẫn vị trí biên với vị trí $x=\\dfrac{A\\sqrt3}{2}$, ứng với góc quét $\\dfrac{\\pi}{3}$ từ vị trí cân bằng."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 3718,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề viết \"Một dao động điều hòa … của viên bi … của vật\" lẫn chủ thể, \"t\" ngoài công thức; đáp số 4 cm giữ nguyên.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "4",
+    "question": "<p>Một dao động điều hòa với tần số góc $\\omega = 10$ rad/s. Tại thời điểm t, vận tốc và gia tốc của viên bi lần lượt là 20 cm/s và $2\\sqrt{3}$ m/s². Biên độ dao động của vật là bao nhiêu cm?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $a=2\\sqrt{3}\\ \\mathrm{m/s^2}=200\\sqrt{3}\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc và gia tốc vuông pha nên $A^2=\\left(\\dfrac{a}{\\omega^2}\\right)^2+\\left(\\dfrac{v}{\\omega}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">$A^2=\\left(\\dfrac{200\\sqrt{3}}{100}\\right)^2+\\left(\\dfrac{20}{10}\\right)^2=12+4=16$ nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 cm.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "4",
+    "question": "<p>Một viên bi dao động điều hoà với tần số góc $\\omega = 10$ rad/s. Tại thời điểm $t$, vận tốc và gia tốc của viên bi lần lượt là 20 cm/s và $2\\sqrt{3}$ m/s². Biên độ dao động của viên bi là bao nhiêu cm?</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $a=2\\sqrt{3}\\ \\mathrm{m/s^2}=200\\sqrt{3}\\ \\mathrm{cm/s^2}$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc và gia tốc vuông pha nên $A^2=\\left(\\dfrac{a}{\\omega^2}\\right)^2+\\left(\\dfrac{v}{\\omega}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">$A^2=\\left(\\dfrac{200\\sqrt{3}}{100}\\right)^2+\\left(\\dfrac{20}{10}\\right)^2=12+4=16$ nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 cm.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 1155697,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề bỏ lửng lại kết thúc dấu hai chấm; phương án A để \"rad\" trong $…$ và khoảng trắng thừa.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Lệch pha một góc  $\\frac{\\pi }{4} rad$ .",
+     "Vuông pha với nhau.",
+     "Cùng pha với nhau.",
+     "Ngược pha với nhau."
+    ],
+    "question": "Trong dao động điều hòa của một vật thì gia tốc và vận tốc tức thời biến thiên theo thời gian:",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét dao động điều hòa $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = x' = -A\\omega\\sin(\\omega t + \\varphi) = A\\omega\\cos\\left(\\omega t + \\varphi + \\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi) = A\\omega^2\\cos(\\omega t + \\varphi + \\pi)$.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa gia tốc và vận tốc: $\\Delta\\varphi = (\\omega t + \\varphi + \\pi) - (\\omega t + \\varphi + \\dfrac{\\pi}{2}) = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy gia tốc và vận tốc biến thiên vuông pha với nhau.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Lệch pha nhau một góc $\\dfrac{\\pi}{4}$ rad.",
+     "Vuông pha với nhau.",
+     "Cùng pha với nhau.",
+     "Ngược pha với nhau."
+    ],
+    "question": "Trong dao động điều hoà của một vật, gia tốc và vận tốc tức thời biến thiên theo thời gian",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét dao động điều hòa $x = A\\cos(\\omega t + \\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = x' = -A\\omega\\sin(\\omega t + \\varphi) = A\\omega\\cos\\left(\\omega t + \\varphi + \\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi) = A\\omega^2\\cos(\\omega t + \\varphi + \\pi)$.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa gia tốc và vận tốc: $\\Delta\\varphi = (\\omega t + \\varphi + \\pi) - (\\omega t + \\varphi + \\dfrac{\\pi}{2}) = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy gia tốc và vận tốc biến thiên vuông pha với nhau.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1161902,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đã xem hình: hai đồ thị cùng qua O ngược chiều, ngược pha đúng; chỉ sửa \"x1\", \"x2\" ngoài $…$ và khoảng trắng thừa trong phương án.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Dao động x1 chậm pha  $\\frac{\\pi }{2}$  so với dao động x2.",
+     "Hai dao động ngược pha nhau.",
+     "Dao động x1 nhanh pha  $\\frac{\\pi }{2}$  so với dao động x2.",
+     "Hai dao động cùng pha nhau."
+    ],
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216055790-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Hình vẽ bên mô tả dao động điều hòa của hai vật có cùng tần số. Nhận xét nào sau đây là đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đồ thị có cùng chu kì (cùng tần số), cùng đi qua gốc thời gian tại $x=0$ và cắt trục hoành tại cùng các thời điểm $t=0;2;4$ s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $x_1$ đi lên (về phía dương), $x_2$ đi xuống (về phía âm). Hai dao động luôn trái dấu nhau, nên lệch pha $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B: hai dao động ngược pha.</p><p class=\"text-base leading-relaxed my-2\">A và C sai vì lệch pha $\\frac{\\pi}{2}$ thì khi một vật ở VTCB, vật kia phải ở biên. D sai vì hai vật chuyển động ngược chiều tại cùng một thời điểm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Dao động $x_1$ chậm pha $\\dfrac{\\pi}{2}$ so với dao động $x_2$.",
+     "Hai dao động ngược pha nhau.",
+     "Dao động $x_1$ nhanh pha $\\dfrac{\\pi}{2}$ so với dao động $x_2$.",
+     "Hai dao động cùng pha nhau."
+    ],
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216055790-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Hình vẽ bên là đồ thị li độ – thời gian của hai vật dao động điều hoà cùng tần số. Nhận xét nào sau đây là đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai đồ thị có cùng chu kì (cùng tần số), cùng đi qua gốc thời gian tại $x=0$ và cắt trục hoành tại cùng các thời điểm $t=0;2;4$ s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $x_1$ đi lên (về phía dương), $x_2$ đi xuống (về phía âm). Hai dao động luôn trái dấu nhau, nên lệch pha $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B: hai dao động ngược pha.</p><p class=\"text-base leading-relaxed my-2\">A và C sai vì lệch pha $\\frac{\\pi}{2}$ thì khi một vật ở VTCB, vật kia phải ở biên. D sai vì hai vật chuyển động ngược chiều tại cùng một thời điểm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1164925,
+   "tieu_chi": [
+    "B10",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đã đọc hình: x₂ đạt cực tiểu sớm hơn x₁ T/3, 2,09 rad đúng; sửa \"x2\", \"t\" ngoài $…$, câu làm tròn kiểu đề Bộ, thêm dòng Đáp số.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "2,09",
+    "question": "Hình sau là đồ thị biểu diễn sự phụ thuộc của hai dao động điều hòa $x_1$ và x2 theo thời gian t. Dao động x2 sớm pha hơn dao động x1 một góc bằng bao nhiêu rad? (Kết quả được làm tròn đến chữ số thứ hai sau dấu phẩy thập phân)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216139059-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị (mỗi ô ngang bằng $\\frac{T}{12}$; $T=12$ ô): $x_1$ biên độ 8 cm, cực tiểu ở ô thứ 5; $x_2$ biên độ 4 cm, cực tiểu ở ô thứ 1 và cực đại ở ô thứ 7.</p><p class=\"text-base leading-relaxed my-2\">$x_2$ đạt cùng trạng thái (cực tiểu) sớm hơn $x_1$ là $5-1=4$ ô $=\\frac{4}{12}T=\\frac T3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Độ lệch pha $\\Delta\\varphi=\\frac{2\\pi}{T}\\cdot\\frac T3=\\frac{2\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $x_1=8\\cos\\left(\\omega t+\\frac{\\pi}{6}\\right)$ cho $x_1(0)=6{,}93$ cm, $x_2=4\\cos\\left(\\omega t+\\frac{5\\pi}{6}\\right)$ cho $x_2(0)=-3{,}46$ cm, khớp hình.</p><p class=\"text-base leading-relaxed my-2\">Vậy $x_2$ sớm pha hơn $x_1$ góc $\\frac{2\\pi}{3}\\approx2{,}09$ rad.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "2,09",
+    "question": "Hình bên là đồ thị li độ – thời gian của hai dao động điều hoà $x_1$ và $x_2$. Dao động $x_2$ sớm pha hơn dao động $x_1$ một góc bằng bao nhiêu rad (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216139059-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị (mỗi ô ngang bằng $\\frac{T}{12}$; $T=12$ ô): $x_1$ biên độ 8 cm, cực tiểu ở ô thứ 5; $x_2$ biên độ 4 cm, cực tiểu ở ô thứ 1 và cực đại ở ô thứ 7.</p><p class=\"text-base leading-relaxed my-2\">$x_2$ đạt cùng trạng thái (cực tiểu) sớm hơn $x_1$ là $5-1=4$ ô $=\\frac{4}{12}T=\\frac T3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Độ lệch pha $\\Delta\\varphi=\\frac{2\\pi}{T}\\cdot\\frac T3=\\frac{2\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $x_1=8\\cos\\left(\\omega t+\\frac{\\pi}{6}\\right)$ cho $x_1(0)=6{,}93$ cm, $x_2=4\\cos\\left(\\omega t+\\frac{5\\pi}{6}\\right)$ cho $x_2(0)=-3{,}46$ cm, khớp hình.</p><p class=\"text-base leading-relaxed my-2\">Vậy $x_2$ sớm pha hơn $x_1$ góc $\\frac{2\\pi}{3}\\approx2{,}09$ rad.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,09 rad.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1166617,
+   "tieu_chi": [
+    "B3",
+    "B6",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề và lời giải viết tắt \"VTCB\", phương án A, C thiếu dấu chấm; lời giải không có dòng \"Chọn D.\"",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "vận tốc và gia tốc cùng có giá trị âm",
+     "độ lớn vận tốc và gia tốc cùng tăng.",
+     "độ lớn vận tốc và gia tốc cùng giảm",
+     "vectơ vận tốc ngược chiều với vectơ gia tốc."
+    ],
+    "question": "Một vật dao động điều hòa đang chuyển động từ VTCB đến vị trí biên âm thì",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng từ VTCB ra biên dương. Vật chuyển động từ VTCB ($x=0$) về biên âm ($x=-A$) nên vận tốc hướng theo chiều âm: $v\\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc của dao động điều hòa: $a=-\\omega^2 x$. Vì $x\\lt 0$ nên $a=-\\omega^2 x\\gt 0$, tức gia tốc hướng về VTCB (chiều dương).</p><p class=\"text-base leading-relaxed my-2\">Độ lớn vận tốc giảm từ $v_{max}$ về $0$ khi vật tiến ra biên; độ lớn gia tốc tăng từ $0$ đến $a_{max}$ khi $|x|$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai, vì $a\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai, vì độ lớn vận tốc giảm.</p><p class=\"text-base leading-relaxed my-2\">C. Sai, vì độ lớn gia tốc tăng.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng, vì $v\\lt 0$ còn $a\\gt 0$ nên hai vectơ ngược chiều nhau (vận tốc hướng ra biên, gia tốc hướng về VTCB).</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "vận tốc và gia tốc cùng có giá trị âm.",
+     "độ lớn vận tốc và gia tốc cùng tăng.",
+     "độ lớn vận tốc và gia tốc cùng giảm.",
+     "vectơ vận tốc ngược chiều với vectơ gia tốc."
+    ],
+    "question": "Một vật dao động điều hoà đang chuyển động từ vị trí cân bằng đến vị trí biên âm thì",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật chuyển động từ vị trí cân bằng ($x=0$) về biên âm ($x=-A$) nên vận tốc hướng theo chiều âm: $v\\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc của dao động điều hòa: $a=-\\omega^2 x$. Vì $x\\lt 0$ nên $a=-\\omega^2 x\\gt 0$, tức gia tốc hướng về vị trí cân bằng (chiều dương).</p><p class=\"text-base leading-relaxed my-2\">Độ lớn vận tốc giảm từ $v_{max}$ về $0$ khi vật tiến ra biên; độ lớn gia tốc tăng từ $0$ đến $a_{max}$ khi $|x|$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Xét từng phương án:</p><p class=\"text-base leading-relaxed my-2\">A. Sai, vì $a\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai, vì độ lớn vận tốc giảm.</p><p class=\"text-base leading-relaxed my-2\">C. Sai, vì độ lớn gia tốc tăng.</p><p class=\"text-base leading-relaxed my-2\">D. Đúng, vì $v\\lt 0$ còn $a\\gt 0$ nên hai vectơ ngược chiều nhau (vận tốc hướng ra biên, gia tốc hướng về vị trí cân bằng).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1173791,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đã đọc hình (lưới 1 ô = 1 đơn vị, giao điểm t = 2 và 6), 2,21 rad đúng; sửa \"ly độ\", \"t\" ngoài $…$, câu làm tròn kiểu đề Bộ.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "2,21",
+    "question": "Hai vật A và B dao động điều hoà cùng tần số. Hình bên là đồ thị biểu diễn sự phụ thuộc ly độ  $x_1$  của A và ly độ  $x_2$  của B theo thời gian t. Hai dao động của A và B lệch pha nhau bao nhiêu rad?<br>(Kết quả lấy đến 2 chữ số sau dấu phẩy thập phân).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216411517-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị, 1 ô ngang là 1 đơn vị thời gian, 1 ô dọc là 1 đơn vị li độ. $x_1$: biên độ 5 ô, $x_1$ qua $x=2$ (đang giảm) tại $t=2$ và qua $x=-2$ (đang tăng) tại $t=6$. $x_2$: biên độ 4 ô, qua $x=2$ (đang tăng) tại $t=2$ và qua $x=-2$ (đang giảm) tại $t=6$.</p><p class=\"text-base leading-relaxed my-2\">Với $x_1=5\\cos\\theta_1$: tại $t=2$, $\\cos\\theta_1=0{,}4$ và giảm nên $\\theta_1=\\arccos 0{,}4\\approx 1{,}159$ rad.</p><p class=\"text-base leading-relaxed my-2\">Với $x_2=4\\cos\\theta_2$: tại $t=2$, $\\cos\\theta_2=0{,}5$ và tăng nên $\\theta_2=-\\dfrac{\\pi}{3}\\approx-1{,}047$ rad (cùng tần số, nên độ lệch pha không đổi theo thời gian).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta\\varphi=\\theta_1-\\theta_2=1{,}159+1{,}047\\approx 2{,}21$ rad.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: hai giao điểm cách nhau 4 ô ứng với nửa chu kì, $\\omega=\\dfrac{\\pi}{4}$ rad/ô nên $\\theta_1(6)=\\theta_1(2)+\\pi$: $\\cos=-0{,}4$ (tăng), khớp đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,21 rad.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "2,21",
+    "question": "Hai vật A và B dao động điều hoà cùng tần số. Hình bên là đồ thị li độ $x_1$ của A và li độ $x_2$ của B theo thời gian $t$. Hai dao động của A và B lệch pha nhau bao nhiêu rad (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216411517-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị, 1 ô ngang là 1 đơn vị thời gian, 1 ô dọc là 1 đơn vị li độ. $x_1$: biên độ 5 ô, $x_1$ qua $x=2$ (đang giảm) tại $t=2$ và qua $x=-2$ (đang tăng) tại $t=6$. $x_2$: biên độ 4 ô, qua $x=2$ (đang tăng) tại $t=2$ và qua $x=-2$ (đang giảm) tại $t=6$.</p><p class=\"text-base leading-relaxed my-2\">Với $x_1=5\\cos\\theta_1$: tại $t=2$, $\\cos\\theta_1=0{,}4$ và giảm nên $\\theta_1=\\arccos 0{,}4\\approx 1{,}159$ rad.</p><p class=\"text-base leading-relaxed my-2\">Với $x_2=4\\cos\\theta_2$: tại $t=2$, $\\cos\\theta_2=0{,}5$ và tăng nên $\\theta_2=-\\dfrac{\\pi}{3}\\approx-1{,}047$ rad (cùng tần số, nên độ lệch pha không đổi theo thời gian).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta\\varphi=\\theta_1-\\theta_2=1{,}159+1{,}047\\approx 2{,}21$ rad.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: hai giao điểm cách nhau 4 ô ứng với nửa chu kì, $\\omega=\\dfrac{\\pi}{4}$ rad/ô nên $\\theta_1(6)=\\theta_1(2)+\\pi$: $\\cos=-0{,}4$ (tăng), khớp đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,21 rad.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1248392,
+   "tieu_chi": [
+    "B7",
+    "B11"
+   ],
+   "ly_do": "Câu hỏi phủ định \"sai\" chưa in đậm; phương án A, C khoảng trắng thừa, D để \"π\" ngoài $…$ và thiếu \"luôn\" như ba phương án kia.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Vận tốc luôn trễ pha  $\\frac{\\pi }{2}$  rad so với gia tốc.",
+     "Vận tốc và gia tốc luôn ngược pha nhau.",
+     "Vận tốc luôn sớm pha  $\\frac{\\pi }{2}$  rad so với li độ.",
+     "Gia tốc sớm pha π rad so với li độ."
+    ],
+    "question": "Phát biểu nào sau đây là sai khi nói về dao động điều hoà?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét dao động điều hoà $x = A\\cos(\\omega t + \\varphi)$ với $A \\gt  0$, $\\omega \\gt  0$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = x' = -A\\omega\\sin(\\omega t + \\varphi) = A\\omega\\cos\\left(\\omega t + \\varphi + \\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi) = A\\omega^2\\cos(\\omega t + \\varphi + \\pi)$.</p><p class=\"text-base leading-relaxed my-2\">Từ đó suy ra độ lệch pha:</p><p class=\"text-base leading-relaxed my-2\">$v$ sớm pha $\\dfrac{\\pi}{2}$ so với $x$, nên phương án C đúng.</p><p class=\"text-base leading-relaxed my-2\">$a$ sớm pha $\\pi$ so với $x$, nên phương án D đúng.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa $a$ và $v$ là $\\pi - \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$, nên $v$ trễ pha $\\dfrac{\\pi}{2}$ so với $a$ (phương án A đúng).</p><p class=\"text-base leading-relaxed my-2\">Vì $v$ và $a$ lệch pha nhau $\\dfrac{\\pi}{2}$ (vuông pha), chúng không ngược pha. Phương án B sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 1,
+    "options": [
+     "Vận tốc luôn trễ pha $\\dfrac{\\pi}{2}$ rad so với gia tốc.",
+     "Vận tốc và gia tốc luôn ngược pha nhau.",
+     "Vận tốc luôn sớm pha $\\dfrac{\\pi}{2}$ rad so với li độ.",
+     "Gia tốc luôn sớm pha $\\pi$ rad so với li độ."
+    ],
+    "question": "Phát biểu nào sau đây là <strong class=\"font-bold\">sai</strong> khi nói về dao động điều hoà?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét dao động điều hoà $x = A\\cos(\\omega t + \\varphi)$ với $A \\gt  0$, $\\omega \\gt  0$.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc: $v = x' = -A\\omega\\sin(\\omega t + \\varphi) = A\\omega\\cos\\left(\\omega t + \\varphi + \\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc: $a = v' = -A\\omega^2\\cos(\\omega t + \\varphi) = A\\omega^2\\cos(\\omega t + \\varphi + \\pi)$.</p><p class=\"text-base leading-relaxed my-2\">Từ đó suy ra độ lệch pha:</p><p class=\"text-base leading-relaxed my-2\">$v$ sớm pha $\\dfrac{\\pi}{2}$ so với $x$, nên phương án C đúng.</p><p class=\"text-base leading-relaxed my-2\">$a$ sớm pha $\\pi$ so với $x$, nên phương án D đúng.</p><p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa $a$ và $v$ là $\\pi - \\dfrac{\\pi}{2} = \\dfrac{\\pi}{2}$, nên $v$ trễ pha $\\dfrac{\\pi}{2}$ so với $a$ (phương án A đúng).</p><p class=\"text-base leading-relaxed my-2\">Vì $v$ và $a$ lệch pha nhau $\\dfrac{\\pi}{2}$ (vuông pha), chúng không ngược pha. Phương án B sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1514492,
+   "tieu_chi": [
+    "B3",
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Đề dài, \"Ox\", \"véc tơ\", \"chu kỳ\" chưa chuẩn và chưa nêu yêu cầu làm tròn; đáp số 3,2 s giữ nguyên (T/4 = 0,8 s).",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "3,2",
+    "question": "Một con lắc lò xo dao động điều hòa theo phương ngang, dọc theo trục Ox. Gốc tọa độ O trùng vị trí cân bằng của vật, ở vị trí cân bằng lò xo không biến dạng. Biết trong mỗi chu kỳ dao động, khoảng thời gian mà lò xo bị giãn đồng thời véc tơ vận tốc và véc tơ gia tốc ngược chiều là 0,8 s. Chu kỳ dao động điều hòa của con lắc bằng bao nhiêu giây?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gốc O là vị trí cân bằng, lò xo không biến dạng; chọn chiều dương là chiều giãn nên lò xo giãn khi $x\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ luôn hướng về O. Với $x\\gt0$ thì $a\\lt0$, nên $\\vec v$ ngược chiều $\\vec a$ khi $v\\gt0$, tức vật đi từ O ra biên dương (chuyển động chậm dần).</p><p class=\"text-base leading-relaxed my-2\">Mỗi chu kì, đoạn đi từ $x=0$ đến $x=A$ mất $\\dfrac T4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac T4=0{,}8$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=3{,}2$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}2$ s.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "3,2",
+    "question": "Một con lắc lò xo dao động điều hoà theo phương ngang dọc theo trục $Ox$, gốc toạ độ $O$ ở vị trí cân bằng (tại đó lò xo không biến dạng). Trong mỗi chu kì, khoảng thời gian lò xo bị giãn đồng thời vectơ vận tốc và vectơ gia tốc ngược chiều nhau là 0,8 s. Chu kì dao động của con lắc là bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "kho",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gốc O là vị trí cân bằng, lò xo không biến dạng; chọn chiều dương là chiều giãn nên lò xo giãn khi $x\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ luôn hướng về O. Với $x\\gt0$ thì $a\\lt0$, nên $\\vec v$ ngược chiều $\\vec a$ khi $v\\gt0$, tức vật đi từ O ra biên dương (chuyển động chậm dần).</p><p class=\"text-base leading-relaxed my-2\">Mỗi chu kì, đoạn đi từ $x=0$ đến $x=A$ mất $\\dfrac T4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac T4=0{,}8$ s</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=3{,}2$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}2$ s.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1540322,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề \"độ lệch thời gian của hai dao động\" chưa nói cùng chu kì $T$, khoảng trắng thừa, kết thúc dấu hai chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "$\\Delta \\varphi =\\frac{\\Delta t}{2\\pi T}$",
+     "$\\Delta \\varphi =\\frac{T}{2\\pi \\Delta t}$",
+     "$\\Delta \\varphi =2\\pi \\frac{T}{\\Delta t}$",
+     "$\\Delta \\varphi =2\\pi \\frac{\\Delta t}{T}$"
+    ],
+    "question": "Cho  $\\Delta t$  là độ lệch thời gian của hai dao động ở cùng một trạng thái. Độ lệch pha  $\\Delta \\varphi$  giữa hai dao động được xác định bởi công thức:",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng tần số, cùng trạng thái cách nhau $\\Delta t$ thì pha lệch $\\Delta\\varphi = \\omega\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\omega = \\dfrac{2\\pi}{T}$: $\\Delta\\varphi = 2\\pi\\dfrac{\\Delta t}{T}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B có $2\\pi$ nằm ở mẫu hoặc $T$ ở tử, nên khi $\\Delta t = T$ độ lệch pha không bằng $2\\pi$; C là $2\\pi T/\\Delta t$ đảo ngược, $\\Delta t$ lớn lại cho pha nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": 3,
+    "options": [
+     "$\\Delta \\varphi =\\frac{\\Delta t}{2\\pi T}$",
+     "$\\Delta \\varphi =\\frac{T}{2\\pi \\Delta t}$",
+     "$\\Delta \\varphi =2\\pi \\frac{T}{\\Delta t}$",
+     "$\\Delta \\varphi =2\\pi \\frac{\\Delta t}{T}$"
+    ],
+    "question": "Hai dao động điều hoà cùng chu kì $T$ đạt cùng một trạng thái tại hai thời điểm cách nhau $\\Delta t$. Độ lệch pha $\\Delta\\varphi$ giữa hai dao động được xác định bởi công thức",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng tần số, cùng trạng thái cách nhau $\\Delta t$ thì pha lệch $\\Delta\\varphi = \\omega\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\omega = \\dfrac{2\\pi}{T}$: $\\Delta\\varphi = 2\\pi\\dfrac{\\Delta t}{T}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B có $2\\pi$ nằm ở mẫu hoặc $T$ ở tử, nên khi $\\Delta t = T$ độ lệch pha không bằng $2\\pi$; C là $2\\pi T/\\Delta t$ đảo ngược, $\\Delta t$ lớn lại cho pha nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1542661,
+   "tieu_chi": [
+    "B10",
+    "B12"
+   ],
+   "ly_do": "Đáp số 0,5 đúng (v, a cùng dấu khi vật về vị trí cân bằng, 2·T/4); lời giải chữ trơn dẫn \"Bài nêu\", đề \"(nhập số thập phân)\" chưa theo lối đề Bộ.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "0,5",
+    "question": "Trong một chu kì, khoảng thời gian mà $v$ và $a$ cùng dấu bằng bao nhiêu lần chu kì $T$? (nhập số thập phân)",
+    "difficulty": "trung-binh",
+    "explanation": "Bài nêu trong một chu kì $v$ và $a$ cùng dấu trong khoảng $\\Delta t=\\frac{T}{2}$, tức $0,5T$.",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "answer": "0,5",
+    "question": "Trong một chu kì dao động điều hoà, tổng khoảng thời gian vận tốc $v$ và gia tốc $a$ cùng dấu bằng bao nhiêu lần chu kì $T$ (viết kết quả dưới dạng số thập phân)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ luôn hướng về vị trí cân bằng, nên $v$ và $a$ cùng dấu khi vật chuyển động về vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Mỗi chu kì vật đi từ biên về vị trí cân bằng hai lần, mỗi lần mất $\\dfrac{T}{4}$: $\\Delta t=2\\cdot\\dfrac{T}{4}=\\dfrac{T}{2}=0{,}5T$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,5.</p>",
+    "theorySection": 2,
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550843,
+   "tieu_chi": [
+    "B8",
+    "B12"
+   ],
+   "ly_do": "Bối cảnh \"Vẽ đồ thị…\" là câu mệnh lệnh không có câu hỏi; lời giải một dòng chữ trơn, chưa tách từng ý Đúng/Sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "question": "Một vật dao động điều hoà theo phương trình $x=A\\cos(\\omega t)$, chu kì $T$. Vẽ đồ thị li độ, vận tốc, gia tốc theo thời gian trên cùng trục thời gian.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Vận tốc và li độ dao động vuông pha.",
+      "answer": true
+     },
+     {
+      "text": "Gia tốc sớm pha $\\pi/2$ so với vận tốc.",
+      "answer": true
+     },
+     {
+      "text": "Gia tốc và li độ dao động cùng pha.",
+      "answer": false
+     },
+     {
+      "text": "Tại $t=T/4$, vật qua vị trí cân bằng với vận tốc $v=+A\\omega$.",
+      "answer": false
+     }
+    ],
+    "explanation": "$v$ sớm $x$ góc $\\pi/2$, $a$ sớm $v$ góc $\\pi/2$, $a$ ngược pha $x$. Tại $t=T/4$, $v=-A\\omega\\sin(\\pi/2)=-A\\omega$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Vận tốc sớm pha $\\pi/2$ so với li độ, đúng nghĩa vuông pha.",
+     "1": "Gia tốc là đạo hàm của vận tốc nên sớm thêm $\\pi/2$, phát biểu này đúng.",
+     "2": "Dấu trừ trong $a=-\\omega^{2}x$ cho thấy gia tốc ngược pha, không cùng pha với li độ.",
+     "3": "Thế $t=T/4$ vào $v=-A\\omega\\sin(\\omega t)$ được $-A\\omega$; vật qua O theo chiều âm."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Quan hệ pha giữa x, v, a",
+    "question": "Một vật dao động điều hoà theo phương trình $x=A\\cos(\\omega t)$ với chu kì $T$. Xét đồ thị li độ, vận tốc và gia tốc của vật theo thời gian. Mỗi phát biểu sau đúng hay sai?",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Vận tốc và li độ dao động vuông pha.",
+      "answer": true
+     },
+     {
+      "text": "Gia tốc sớm pha $\\pi/2$ so với vận tốc.",
+      "answer": true
+     },
+     {
+      "text": "Gia tốc và li độ dao động cùng pha.",
+      "answer": false
+     },
+     {
+      "text": "Tại $t=T/4$, vật qua vị trí cân bằng với vận tốc $v=+A\\omega$.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $x=A\\cos(\\omega t)$: $v=-A\\omega\\sin(\\omega t)=A\\omega\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ và $a=-\\omega^2x=A\\omega^2\\cos(\\omega t+\\pi)$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Vận tốc sớm pha $\\dfrac{\\pi}{2}$ so với li độ nên hai dao động vuông pha.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Pha của $a$ hơn pha của $v$ là $\\pi-\\dfrac{\\pi}{2}=\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Vì $a=-\\omega^2x$ nên gia tốc ngược pha với li độ chứ không cùng pha.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $t=\\dfrac{T}{4}$: $v=-A\\omega\\sin\\dfrac{\\pi}{2}=-A\\omega$, vật qua vị trí cân bằng theo chiều âm chứ không phải $v=+A\\omega$.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Vận tốc sớm pha $\\pi/2$ so với li độ, đúng nghĩa vuông pha.",
+     "1": "Gia tốc là đạo hàm của vận tốc nên sớm thêm $\\pi/2$, phát biểu này đúng.",
+     "2": "Dấu trừ trong $a=-\\omega^{2}x$ cho thấy gia tốc ngược pha, không cùng pha với li độ.",
+     "3": "Thế $t=T/4$ vào $v=-A\\omega\\sin(\\omega t)$ được $-A\\omega$; vật qua O theo chiều âm."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

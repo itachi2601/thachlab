@@ -1,0 +1,734 @@
+[
+ {
+  "id": 674223,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "$\\frac{c_1T_1+c_2T_2+c_3T_3}{m_1c_1+m_2c_2+m_3c_3}$",
+    "$\\frac{m_1c_1T_1+m_2c_2T_2+m_3c_3T_3}{m_1c_1+m_2c_2+m_3c_3}$",
+    "$\\frac{m_1c_1T_1+m_2c_2T_2+m_3c_3T_3}{m_1T_1+m_2T_2+m_3T_3}$",
+    "$\\frac{m_1T_1+m_2T_2+m_3T_3}{m_1c_1+m_2c_2+m_3c_3}$"
+   ],
+   "question": "Trộn ba chất lỏng có các thông số khối lượng, nhiệt dung riêng và nhiệt độ ban đầu như bảng sau (lần lượt của chất lỏng 1, 2, 3).<br>Khối lượng: $m_1$; $m_2$; $m_3$.<br>Nhiệt dung riêng: $c_1$; $c_2$; $c_3$.<br>Nhiệt độ ban đầu: $T_1$; $T_2$; $T_3$.<br>Nhiệt độ của khối chất sau khi đạt cân bằng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ cô lập: tổng nhiệt lượng các chất trao đổi bằng 0 (vật nóng toả bao nhiêu, vật lạnh thu bấy nhiêu); gọi $T$ là nhiệt độ cân bằng.</p><p class=\"text-base leading-relaxed my-2\">$m_1c_1(T-T_1)+m_2c_2(T-T_2)+m_3c_3(T-T_3)=0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T(m_1c_1+m_2c_2+m_3c_3)=m_1c_1T_1+m_2c_2T_2+m_3c_3T_3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\dfrac{m_1c_1T_1+m_2c_2T_2+m_3c_3T_3}{m_1c_1+m_2c_2+m_3c_3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A thiếu khối lượng ở tử, D thiếu nhiệt dung riêng ở tử: mỗi số hạng nhiệt lượng phải chứa đủ tích $mc$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C đặt $m_1T_1+m_2T_2+m_3T_3$ ở mẫu, biểu thức này có đơn vị J/(kg·K), không phải đơn vị nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 674236,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "question": "Một nhóm học sinh tìm hiểu về sự truyền nhiệt. Họ có các dụng cụ và cách tiến hành như sau:<br>Chuẩn bị<br>+ Cốc nhôm đựng khoảng 200 mL nước ở nhiệt độ khoảng 30 °C (1).<br>+ Bình cách nhiệt đựng khoảng 500 mL nước ở nhiệt độ khoảng 60 °C (2).<br>+ Hai nhiệt kế (3).<br>1. Đặt cốc nhôm vào trong lòng bình cách nhiệt sao cho nước trong bình cách nhiệt ngập một phần cốc nhôm.<br>2. Quan sát sự thay đổi nhiệt độ của nước trong bình và trong cốc từ khi bắt đầu thí nghiệm tới khi hai nhiệt độ này bằng nhau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047391240-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nhiệt độ nước ở bình (2) giảm dần chứng tỏ nó thực hiện truyền nhiệt lượng.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ nước trong cốc nhôm (1) tăng dần chứng tỏ nước trong cốc (1) được nhận nhiệt lượng.",
+     "answer": true
+    },
+    {
+     "text": "Sau một thời gian cả hai nhiệt kế chỉ giá trị không đổi và bằng nhau chứng tỏ sự truyền nhiệt năng đã dừng lại khi nước trong hai bình tràn vào nhau có thể tích bằng nhau.",
+     "answer": false
+    },
+    {
+     "text": "Thí nghiệm này có thể kiểm chứng cho kết luận: nhiệt năng truyền từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ nước ở bình (2) giảm dần chứng tỏ nó thực hiện truyền nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ nước trong cốc nhôm (1) tăng dần chứng tỏ nước trong cốc (1) được nhận nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Sau một thời gian cả hai nhiệt kế chỉ giá trị không đổi và bằng nhau chứng tỏ sự truyền nhiệt năng đã dừng lại khi nước trong hai bình có nhiệt độ bằng nhau</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Nhiệt năng truyền từ vật có nhiệt độ lớn hơn sang vật có nhiệt độ nhỏ hơn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 674269,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": "0,77",
+   "question": "Cho 200 g nước đá ở −10 °C vào một cốc cách nhiệt đựng nước ở 30 °C. Sự thay đổi nhiệt độ của nước đá và nước trong cốc theo thời gian được biểu diễn theo đồ thị hình bên. Biết nhiệt dung riêng của nước đá là 2100 J/(kg. K), nhiệt nóng chảy riêng của nước đá là 3, 4.10<sup>5</sup> J/kg, nhiệt dung riêng của nước là 4200 J/(kg. K), bỏ qua nhiệt dung của cốc. Khối lượng nước trong cốc bằng bao nhiêu kilogam (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047399893-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị: nhiệt độ cân bằng cuối cùng là $6\\ ^\\circ\\text{C}$, nước đá đã tan hết. Nước trong cốc toả nhiệt hạ từ $30\\ ^\\circ\\text{C}$ xuống $6\\ ^\\circ\\text{C}$; đá thu nhiệt để nóng lên đến $0\\ ^\\circ\\text{C}$, nóng chảy, rồi nóng lên đến $6\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt thu vào của đá: $Q_{thu} = 0,2 \\times 2100 \\times 10 + 0,2 \\times 3,4 \\times 10^5 + 0,2 \\times 4200 \\times 6 = 4200 + 68000 + 5040 = 77240\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Phương trình cân bằng nhiệt: $m \\times 4200 \\times (30 - 6) = 77240$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m = \\dfrac{77240}{4200 \\times 24} \\approx 0,766\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Làm tròn đến hàng phần trăm: $m \\approx 0,77\\ \\text{kg}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735717,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "Từ vật có khối lượng lớn hơn sang vật nhỏ hơn",
+    "Từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn",
+    "Từ vật chứa nhiều nhiệt lượng hơn sang vật chứa ít hơn",
+    "Theo chiều bất kì, không có quy luật"
+   ],
+   "question": "Hai vật có nhiệt độ khác nhau tiếp xúc nhau thì nhiệt năng truyền:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên lí truyền nhiệt: nhiệt năng (nhiệt lượng) chỉ truyền tự nhiên từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.</p><p class=\"text-base leading-relaxed my-2\">Khi hai vật đạt cân bằng nhiệt thì nhiệt độ hai vật bằng nhau và quá trình truyền nhiệt dừng lại.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng vật không quyết định chiều truyền nhiệt; nhiệt lượng chứa trong vật không phải đại lượng dùng để xác định chiều truyền nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735718,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 2,
+   "options": [
+    "Khối lượng của chúng bằng nhau",
+    "Chúng làm bằng cùng một chất",
+    "Nhiệt độ của chúng bằng nhau và không còn truyền nhiệt năng cho nhau",
+    "Nhiệt năng của chúng bằng không"
+   ],
+   "question": "Hai vật ở trạng thái cân bằng nhiệt khi:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vật ở trạng thái cân bằng nhiệt khi nhiệt độ của chúng bằng nhau. Khi đó không còn sự truyền nhiệt năng giữa hai vật.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng, chất cấu tạo hay nhiệt năng không phải điều kiện để hai vật cân bằng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735724,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "question": "Về nhiệt độ và nhiệt lượng, các nhận định sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Chiều truyền nhiệt năng do nhiệt độ quyết định.",
+     "answer": true
+    },
+    {
+     "text": "Giọt nước 100 °C rơi vào chậu nước 40 °C thì nhiệt năng truyền từ chậu sang giọt.",
+     "answer": false
+    },
+    {
+     "text": "Nói \"20 °C gấp đôi 10 °C\" là vô nghĩa vì thang Celsius không có gốc 0 thật.",
+     "answer": true
+    },
+    {
+     "text": "Thang Celsius không có giá trị âm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Nhiệt truyền tự phát từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Chiều truyền nhiệt do chênh lệch nhiệt độ quyết định.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Giọt nước ở $100\\ ^\\circ\\text{C}$ có nhiệt độ cao hơn chậu nước $40\\ ^\\circ\\text{C}$. Nhiệt lượng truyền từ giọt sang chậu, không phải từ chậu sang giọt.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Điểm $0\\ ^\\circ\\text{C}$ của thang Celsius được quy ước (nước đóng băng), không phải là nhiệt độ “không” thật sự. Vì vậy tỉ số giữa hai giá trị nhiệt độ Celsius không có ý nghĩa vật lí: $20\\ ^\\circ\\text{C}$ không “gấp đôi” $10\\ ^\\circ\\text{C}$ về mức độ nhiệt.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Thang Celsius có giá trị âm, ví dụ nhiệt độ $-5\\ ^\\circ\\text{C}$ dưới điểm đóng băng của nước.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476025,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "question": "Một học sinh pha một cốc trà nóng. Sau một lúc, học sinh này thêm một số viên đá vào trà. Học sinh sử dụng cảm biến nhiệt độ để đo nhiệt độ của nước trà. Hình dưới đây cho thấy biểu đồ nhiệt độ - thời gian thu được.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045547601-hinh-13.webp\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Trong quá trình diễn ra thí nghiệm, học sinh cần khuấy trà liên tục là để nhiệt độ của nước trà trong cốc gần như đồng đều nhau ở các vị trí khác nhau",
+     "answer": true
+    },
+    {
+     "text": "Thời điểm thả các viên đá vào ứng với điểm P trên đồ thị.",
+     "answer": false
+    },
+    {
+     "text": "Thời điểm đá tan hết ứng với điểm R trên đồ thị.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ môi trường xung quanh khoảng  $34℃$ .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Trong quá trình diễn ra thí nghiệm học sinh phải khuấy trà liên tục để đảm bảo nhiệt độ nước trong cốc trà đồng đều nhau.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Thời điểm thả các viên đá vào ứng với điểm nhiệt độ giảm đột ngột, ứng với điểm Q trên đồ thị.</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Thời điểm đá tan hết ứng với lúc nước trà bắt đầu tăng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ khi nước trà cân bằng với môi trường nhỏ hơn 30 °C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476732,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": "273",
+   "question": "Hai vật (1) và (2) có cùng khối lượng cho tiếp xúc và trao đổi nhiệt với nhau. Hình vẽ bên dưới là đồ thị biểu diễn sự thay đổi nhiệt độ của từng vật theo nhiệt lượng mà hai vật trao đổi cho nhau. Biết nhiệt độ tại giao điểm của hai đồ thị là 100℃. Nhiệt độ ban đầu của vật (1) bằng bao nhiêu 0C? (Kết quả làm tròn đến chữ số hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224542065-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:182.6px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046920637-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>$Q=mc\\Delta t\\Rightarrow \\Delta ty=\\frac{1}{m}c.Qx\\Rightarrow \\frac{1}{mc}=k=tan\\alpha$<br>$\\left\\{\\begin{aligned}\\Delta t_1=Q.tan60^0 <br>\\Delta t_2=Q.tan45^0\\end{aligned}\\right.\\Rightarrow \\frac{\\Delta t_1}{\\Delta t_2}=\\frac{tan60^0}{tan45^0}=\\sqrt3$<br>$\\Rightarrow \\Delta t_1=100\\sqrt3=100\\sqrt3$<br>$t_1=100+100.\\sqrt3\\approx 273,21^0C$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477222,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 3,
+   "options": [
+    "Nhiệt có thể tự truyền từ vật nóng hơn sang vật lạnh hơn.",
+    "Nhiệt có thể truyền từ vật lạnh hơn sang vật nóng hơn.",
+    "Nhiệt không thể tự truyền từ vật lạnh hơn sang vật nóng hơn.",
+    "Nhiệt có thể tự truyền giữa hai vật có cùng nhiệt độ."
+   ],
+   "question": "Câu nào sau đây nói về sự truyền nhiệt là không đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên lí truyền nhiệt (định luật II NĐLH): nhiệt tự truyền từ vật nóng hơn sang vật lạnh hơn, không thể tự truyền theo chiều ngược lại, và không tự truyền giữa hai vật cùng nhiệt độ (không có chênh lệch nhiệt độ để truyền).</p><p class=\"text-base leading-relaxed my-2\">Phát biểu D ('nhiệt có thể tự truyền giữa hai vật có cùng nhiệt độ') là sai vì không có sự chênh lệch nhiệt độ nên không có sự truyền nhiệt tự phát.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477557,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "không trao đổi nhiệt với nhau nếu nhiệt độ của chúng bằng nhau.",
+    "luôn tự truyền nội năng từ vật này sang vật khác",
+    "luôn tự truyền nhiệt lượng từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn.",
+    "không trao đổi nhiệt với nhau nếu khối lượng của chúng bằng nhau."
+   ],
+   "question": "Khi hai vật tiếp xúc với nhau thì hai vật",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi hai vật tiếp xúc với nhau thì hai vật không trao đổi nhiệt với nhau nếu nhiệt độ của chúng bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478250,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "question": "Một nhóm học sinh tìm hiểu về sự truyền nhiệt. Họ có các dụng cụ và cách tiến hành như sau:<br>Chuẩn bị<br>+ Cốc nhôm đựng khoảng 200 mL nước ở nhiệt độ khoảng 30°C (1).<br>+ Bình cách nhiệt đựng khoảng 500 mL nước ở nhiệt độ khoảng 60°C (2).<br>+ Hai nhiệt kế (3).<br>1. Đặt cốc nhôm vào trong lòng bình cách nhiệt sao cho nước trong bình cách nhiệt ngập một phần cốc nhôm.<br>2. Quan sát sự thay đổi nhiệt độ của nước trong bình và trong cốc từ khi bắt đầu thí nghiệm tới khi hai nhiệt độ này bằng nhau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047391240-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nhiệt độ nước ở bình (2) giảm dần chứng tỏ nó thực hiện truyền nhiệt lượng.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ nước trong cốc nhôm (1) tăng dần chứng tỏ nước trong cốc (1) được nhận nhiệt lượng.",
+     "answer": true
+    },
+    {
+     "text": "Sau một thời gian cả hai nhiệt kế chỉ giá trị không đổi và bằng nhau chứng tỏ sự truyền nhiệt năng đã dừng lại khi nước trong hai bình tràn vào nhau có thể tích bằng nhau.",
+     "answer": false
+    },
+    {
+     "text": "Thí nghiệm này có thể kiểm chứng cho kết luận: nhiệt năng truyền từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ nước ở bình (2) giảm dần chứng tỏ nó thực hiện truyền nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ nước trong cốc nhôm (1) tăng dần chứng tỏ nước trong cốc (1) được nhận nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Sau một thời gian cả hai nhiệt kế chỉ giá trị không đổi và bằng nhau chứng tỏ sự truyền nhiệt năng đã dừng lại khi nước trong hai bình có nhiệt độ bằng nhau</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Nhiệt năng truyền từ vật có nhiệt độ lớn hơn sang vật có nhiệt độ nhỏ hơn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479732,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": "925",
+   "question": "Một học sinh sử dụng bình giữ nhiệt có chức năng hiển thị nhiệt độ, dung tích 1,0 lít. Vào một buổi sáng, học sinh rót nước nóng đầy bình, khi đó bình hiển thị 95°C, để mang đi học. Sau khi học hết tiết hai, học sinh này thấy bình hiển thị nhiệt độ là 83 °C. Biết nước có khối lượng riêng là $1\\frac{kg}{ℓ}$ , nhiệt dung riêng là  $4200\\frac{J}{kg.K}$<br>Khi hết tiết hai, học sinh này lấy nước trong bình pha với nước nguội 23 °C để được 300 ml nước ở 38 °C. Coi rằng chỉ có sự trao đổi nhiệt giữa nước nóng và nước nguội. Sau đó trong bình còn bao nhiêu ml nước?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt: $m_1c(83-38)=m_2c(38-23)$ và $m_1+m_2=0{,}3$ kg.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $45m_1=15m_2$ hay $m_2=3m_1$.</p><p class=\"text-base leading-relaxed my-2\">$4m_1=0{,}3$ nên $m_1=0{,}075$ kg, tức $V_1=75$ ml nước nóng lấy từ bình.</p><p class=\"text-base leading-relaxed my-2\">Nước còn lại trong bình (ban đầu đầy 1000 ml): $1000-75=925$ ml.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 925 ml.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479942,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "$60,8^∘C$",
+    "$66,8^∘C$",
+    "$56,4^∘C$",
+    "$65,2^∘C$"
+   ],
+   "question": "Hạt thóc giống muốn nảy mầm thuận lợi cần hút nước để đạt độ ẩm cần thiết (thóc no nước) và nhiệt độ ấm áp  $\\left(30^∘C−35^∘C\\right)$ . Muốn vậy, nông dân cần phải ngậm thóc bằng nước nóng  $54^∘C$  (3 sôi 2 lạnh). Đi vào thực tế. Để xử lý thóc giống bằng phương pháp (3 sôi 2 lạnh), người ta ngâm thóc vào vại (chum) chứa 3 phần nước sôi hòa với 2 phần nước lạnh. Biết nhiệt độ ban đầu của nước sôi là  $100^∘C$  và nước lạnh là  $17^∘C$ . Bỏ qua sự trao đổi nhiệt với vại (chum) và môi trường xung quanh.<br>Nhiệt độ của hỗn hợp nước (3 sôi 2 lạnh) sau khi có sự cân bằng nhiệt bằng bao nhiêu độ Cenxiut?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ trộn nước nóng và nước lạnh cô lập, cùng chất (cùng $c$) nên theo phương trình cân bằng nhiệt $Q_{tỏa}=Q_{thu}$ khối lượng nước tỉ lệ 3 : 2.</p><p class=\"text-base leading-relaxed my-2\">Gọi $t$ là nhiệt độ cân bằng: $3m\\,c\\,(100-t)=2m\\,c\\,(t-17)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$300-3t=2t-34$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$5t=334$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t=66{,}8^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: thay ngược $t=60{,}8^\\circ\\text{C}$ thì $3(100-60{,}8)=117{,}6$ khác $2(60{,}8-17)=87{,}6$; $t=56{,}4^\\circ\\text{C}$ cho $130{,}8\\neq78{,}8$; $t=65{,}2^\\circ\\text{C}$ cho $104{,}4\\neq96{,}4$, vế tỏa nhiệt và vế thu nhiệt không bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480204,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "khối lượng khác nhau.",
+    "nhiệt độ khác nhau.",
+    "thế năng khác nhau.",
+    "thể tích khác nhau."
+   ],
+   "question": "Khi hai vật được đặt tiếp xúc với nhau, năng lượng nhiệt chỉ truyền từ vật này sang vật kia nếu chúng có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên lí truyền nhiệt: nhiệt năng chỉ tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Quá trình dừng khi hai vật đạt cân bằng nhiệt, tức nhiệt độ bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Vậy điều kiện để có sự truyền năng lượng nhiệt giữa hai vật tiếp xúc là chúng phải có nhiệt độ khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Các đáp án A, C, D (khối lượng, thế năng, thể tích) không quyết định chiều truyền nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481654,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": "2,5",
+   "question": "Người ta nhỏ đều đặn các giọt nước nóng có nhiệt độ t từ một bình có nhiệt độ không đổi t0 vào bình nhiệt lượng kế có chứa m0 g nước, với tốc độ 60 giọt/phút. Khối lượng mỗi giọt như nhau và bằng 1g. Đồ thị hình vẽ biểu diễn sự phụ thuộc của nhiệt độ nước trong bình nhiệt lượng kế vào số giọt nước lỏng N nhỏ vào bình. Khi nhỏ các giọt nước nóng vào luôn khuấy đều để sự cân bằng nhiệt được thiết lập ngay sau khi giọt nước nhỏ xuống. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh và với nhiệt lượng kế.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224528526-hinh-9.webp\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:208.7px;height:auto\" /><br>Kể từ lúc bắt đầu nhỏ nước nóng thì sau bao nhiêu phút nhiệt độ nước trong nhiệt lượng kế đạt 60 °C ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi nhỏ được 150 giọt thì nhiệt độ của nhiệt lượng kế là 60oC</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Thời gian là 150/60 = 2,5 phút</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482208,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "nhiệt độ lớn hơn vật B.",
+    "thế năng lớn hơn vật B.",
+    "khối lượng lớn hơn vật B.",
+    "thể tích lớn hơn vật B."
+   ],
+   "question": "Khi cho vật A tiếp xúc với vật B thì năng lượng nhiệt chỉ truyền từ vật A sang vật B nếu vật A có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi hai vật tiếp xúc nhau, năng lượng nhiệt sẽ truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1492291,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 3,
+   "options": [
+    "Nhiệt năng của giọt nước tăng, của nước trong cốc giảm.",
+    "Nhiệt năng của giọt nước và nước trong cốc đều giảm.",
+    "Nhiệt năng của giọt nước và nước trong cốc đều tăng.",
+    "Nhiệt năng của giọt nước giảm, của nước trong cốc tăng."
+   ],
+   "question": "Nhỏ một giọt nước đang sôi vào một cốc nước lạnh thì nhiệt năng của giọt nước và nước trong cốc thay đổi như thế nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: Nhiệt luôn tự truyền từ vật nóng hơn (giọt nước sôi) sang vật lạnh hơn (nước trong cốc) cho tới khi cân bằng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Do đó giọt nước tỏa nhiệt nên nhiệt năng giảm, còn nước trong cốc nhận nhiệt nên nhiệt năng tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1492476,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "thế năng khác nhau.",
+    "nhiệt độ khác nhau.",
+    "khối lượng khác nhau.",
+    "thể tích khác nhau."
+   ],
+   "question": "Khi hai vật được đặt tiếp xúc với nhau, năng lượng nhiệt chỉ truyền từ vật này sang vật kia nếu chúng có",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt chỉ tự truyền từ vật này sang vật kia khi giữa hai vật có sự chênh lệch nhiệt độ. Nhiệt truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1494861,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": "2",
+   "question": "Một quả cầu bằng sắt có khối lượng m được nung nóng đến nhiệt độ t (°C). Nếu thả quả cầu đó vào một bình cách nhiệt thứ nhất chứa 5 kg nước ở nhiệt độ 0 °C thì nhiệt độ cân bằng của hệ là 4,2 °C. Nếu thả quả cầu đó vào bình cách nhiệt thứ hai chứa 4kg nước ở nhiệt độ 25 °C thì nhiệt độ cân bằng của hệ là 28,9 °C. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh. Biết nhiệt dung riêng của sắt và nước lần lượt là 460 J/kg.K và 4200 J/kg.K. Khối lượng m của quả cầu là bao nhiêu kilogam? Kết quả lấy đến chữ số có nghĩa thứ ba.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224469107-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:117.8px;height:auto\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">+ Bình 1:  $m_s.460.\\left(t−4,2\\right)=5.4200.\\left(4,2−0\\right)\\left(1\\right)$</p><p class=\"text-base leading-relaxed my-2\">+ Bình 2:  $m_{s.}460.\\left(t−28,9\\right)=4.4200.\\left(28,9−25\\right)\\left(2\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}\\frac{\\left(1\\right)}{\\left(2\\right)}=\\frac{t−4,2}{t−28,9}=\\frac{5.4,2}{4\\left(28,9−25\\right)}\\Rightarrow t=100,256^\\circ\\text{C}$</p><p class=\"text-base leading-relaxed my-2\">Thay  $t=100,256^\\circ\\text{C}$ vào (1)  $\\Rightarrow m=1,996\\left(kg\\right)\\approx 2,00\\left(kg\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1496304,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 3,
+   "options": [
+    "$t_1$ = 2t2.",
+    "$t_1$ = t2.",
+    "t1 > 2t2.",
+    "t1 < t2."
+   ],
+   "question": "Thả một đồng xu có nhiệt độ $t_1$, vào chậu nước có nhiệt độ t2. Năng lượng nhiệt được truyền từ chậu nước sang đồng xu khi<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224523914-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:154.7px;height:auto\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí truyền nhiệt: nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn, cho tới khi hai vật có cùng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt truyền từ chậu nước (nhiệt độ $t_2$) sang đồng xu (nhiệt độ $t_1$) thì nước phải nóng hơn đồng xu: $t_2\\gt t_1$, tức $t_1\\lt t_2$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì $t_1=t_2$ là đã cân bằng nhiệt, không còn nhiệt truyền.</p><p class=\"text-base leading-relaxed my-2\">A và C sai vì (với nước lỏng có $t_2\\gt 0$) $t_1=2t_2$ và $t_1\\gt 2t_2$ đều cho $t_1\\gt t_2$: đồng xu nóng hơn nên nhiệt truyền từ đồng xu sang nước.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497112,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 2,
+   "options": [
+    "khối lượng khác nhau.",
+    "thế năng khác nhau.",
+    "nhiệt độ khác nhau.",
+    "thể tích khác nhau."
+   ],
+   "question": "Khi hai vật được đặt tiếp xúc với nhau, năng lượng nhiệt chỉ truyền từ vật này sang vật kia nếu chúng có:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi hai vật được đặt tiếp xúc với nhau, năng lượng nhiệt chỉ truyền từ vật này sang vật kia nếu chúng có nhiệt độ khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548884,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "Từ vật có khối lượng lớn hơn sang vật có khối lượng nhỏ hơn.",
+    "Từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn.",
+    "Từ vật có nhiệt năng lớn hơn sang vật có nhiệt năng nhỏ hơn.",
+    "Từ vật ở trên cao sang vật ở dưới thấp"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho hai vật có nhiệt độ khác nhau tiếp xúc với nhau. Nhiệt được truyền từ vật nào sang vật nào? Chọn câu trả lời đúng nhất.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí truyền nhiệt: nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn cho đến khi hai vật cân bằng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng, nhiệt năng hay độ cao không quyết định chiều truyền nhiệt nên A, C, D sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548885,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 3,
+   "options": [
+    "Nhiệt không thể truyền từ vật có nhiệt năng nhỏ sang vật có nhiệt năng lớn hơn.",
+    "Nhiệt không thể truyền giữa hai vật có nhiệt năng bằng nhau.",
+    "Nhiệt chỉ có thể truyền từ vật có nhiệt năng lớn hơn sang vật có nhiệt năng nhỏ hơn.",
+    "Nhiệt không thể tự truyền được từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Câu nào sau đây nói về điều kiện truyền nhiệt giữa hai vật là đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt không thể tự truyền từ vật có nhiệt độ thấp sang vật có nhiệt độ cao hơn; chiều truyền nhiệt phụ thuộc nhiệt độ, không phụ thuộc nhiệt năng.</p><p class=\"text-base leading-relaxed my-2\">Một vật nhiệt năng nhỏ nhưng nhiệt độ cao vẫn truyền nhiệt cho vật nhiệt năng lớn nhưng nhiệt độ thấp, nên A và C sai. Hai vật nhiệt năng bằng nhau mà nhiệt độ khác nhau vẫn truyền nhiệt, nên B sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548886,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "cùng nhiệt độ",
+    "cùng nội năng",
+    "cùng năng lượng",
+    "cùng nhiệt lượng"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Người ta cho hai vật dẫn nhiệt 𝐴 và 𝐵 tiếp xúc với nhau, sau một thời gian khi có trạng thái cân bằng nhiệt thì hai vật này có</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vật tiếp xúc nhiệt đạt trạng thái cân bằng nhiệt khi có cùng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Nội năng hay năng lượng của hai vật không nhất thiết bằng nhau (phụ thuộc khối lượng, chất), nhiệt lượng là số đo năng lượng truyền đi chứ không phải đại lượng của vật.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548887,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "nhiệt độ nước lạnh \\< nhiệt độ nước nguội \\< nhiệt độ nước nóng.",
+    "nhiệt độ nước nguội \\< nhiệt độ nước lạnh \\< nhiệt độ nước nóng.",
+    "nhiệt độ nước lạnh \\< nhiệt độ nước nóng \\< nhiệt độ nước nguội.",
+    "nhiệt độ nước nóng \\< nhiệt độ nước nguội \\< nhiệt độ nước lạnh."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thứ tự sắp xếp nhiệt độ của nước nóng, nước nguội, nước lạnh theo thứ tự tăng dần là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước lạnh có nhiệt độ thấp nhất, nước nguội ở giữa, nước nóng cao nhất.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t_{lạnh} \\lt t_{nguội} \\lt t_{nóng}$ (tăng dần).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548888,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "(1) chuyển động nhiệt của các phân tử; (2) càng nhanh.",
+    "(1) chuyển động có hướng của các phân tử; (2) càng nhanh.",
+    "(1) chuyển động nhiệt của các phân tử; (2) càng chậm.",
+    "(1) chuyển động có hướng của các phân tử; (2) càng chậm."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ của một vật là đại lượng vật lý đặc trưng cho mức độ…(1)… cấu tạo nên vật. Khi các phân tử chuyển động nhiệt…(2)... thì nhiệt độ của vật càng cao và ngược lại. Điền vào chỗ trống các cụm từ thích hợp.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ đặc trưng cho mức độ chuyển động nhiệt (chuyển động hỗn loạn) của các phân tử cấu tạo nên vật.</p><p class=\"text-base leading-relaxed my-2\">Phân tử chuyển động nhiệt càng nhanh thì nhiệt độ càng cao. Chuyển động có hướng không phải chuyển động nhiệt nên B, D sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548891,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "nhiệt độ.",
+    "nhiệt năng.",
+    "nhiệt giai.",
+    "nhiệt dung."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đại lượng vật lý nào cho biết xu hướng truyền năng lượng nhiệt giữa các vật?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ cho biết chiều truyền nhiệt: nhiệt truyền từ nơi nhiệt độ cao sang nơi nhiệt độ thấp.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt năng là tổng năng lượng, nhiệt dung là đại lượng đặc trưng khả năng tích nhiệt, nhiệt giai là thang đo, đều không quyết định chiều truyền.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548892,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
+   "options": [
+    "Mặt bàn gồ ghề và có ma sát giữa mặt bàn và mặt băng.",
+    "Khối băng lạnh hơn cái bàn.",
+    "Khối băng đang chuyển pha.",
+    "Khối băng đang ở nhiệt độ điểm ba."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nếu nhiệt truyền từ một cái bàn sang một khối băng chuyển động ngang trượt trên mặt bàn thì điều nào sau đây phải đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt chỉ tự truyền từ vật nóng hơn sang vật lạnh hơn.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt truyền từ bàn sang khối băng nên khối băng phải lạnh hơn bàn. Ma sát, chuyển pha hay điểm ba không phải điều kiện bắt buộc.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548911,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 2,
+   "options": [
+    "Chiều dài",
+    "Thể tích vật rắn",
+    "Nhiệt độ",
+    "Diện tích"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế là thiết bị dùng để đo?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế là dụng cụ dùng để đo nhiệt độ; chiều dài, thể tích, diện tích dùng các dụng cụ đo khác. Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548912,
+  "chu_de": "Nhiệt độ và cân bằng nhiệt",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 0,
+   "options": [
+    "Sự nở vì nhiệt của chất lỏng",
+    "Sự nở ra của chất lỏng khi nhiệt độ giảm",
+    "Sự co lại của chất lỏng khi nhiệt độ tăng",
+    "Sự nở của chất lỏng không phụ thuộc vào nhiệt độ"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế chất lỏng được chế tạo dựa trên nguyên tắc nào?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế chất lỏng dựa trên sự dãn nở vì nhiệt của chất lỏng: nhiệt độ tăng thì chất lỏng nở ra, cột chất lỏng dâng lên.</p><p class=\"text-base leading-relaxed my-2\">Các phương án B, C, D trái với quy luật này. Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

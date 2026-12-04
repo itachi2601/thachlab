@@ -1,0 +1,777 @@
+[
+ {
+  "id": 6902,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ban đầu có 15 gam Cobalt $_{27}^{60}Co$ là chất phóng xạ với chu kì bán rã T = 5,27 năm. Sản phẩm phân rã là hạt nhân bền $_{28}^{60}Ni.$</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tia phóng xạ phát ra là tia $\\beta ^{-}.$",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của mẫu tại thời điểm ban đầu là 6,28.$10^{14}$ Bq.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng $_{28}^{60}Ni$ được tạo thành sau 7,25 năm từ thời điểm ban đầu là 5,78 gam.",
+     "answer": false
+    },
+    {
+     "text": "Kể từ thời điểm ban đầu, tỉ số giữa khối lượng $_{27}^{60}Co$ và khối lượng $_{28}^{60}Ni$ có trong mẫu tại thời điểm 2,56 năm là 0,4.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $_{27}^{60}Co\\to {}_{28}^{60}Ni$: số khối không đổi, số proton tăng 1 nên là phóng xạ $\\beta^-$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_0=\\dfrac{15}{60}\\cdot 6{,}02\\cdot10^{23}=1{,}505\\cdot 10^{23}$ hạt; $\\lambda=\\dfrac{\\ln 2}{5{,}27\\cdot 365\\cdot 86400}\\approx 1{,}52\\cdot10^{-9}\\ s^{-1}$; $H_0=\\lambda N_0\\approx 6{,}28\\cdot 10^{14}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $m_{Ni}=15\\left(1-2^{-7{,}25/5{,}27}\\right)\\approx 9{,}22$ g chứ không phải 5,78 g.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{m_{Co}}{m_{Ni}}=\\dfrac{2^{-2{,}56/5{,}27}}{1-2^{-2{,}56/5{,}27}}\\approx 2{,}50$ chứ không phải 0,4.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6908,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "16,7",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chu kì bán rã của $_{6}^{14}C$ là 5570 năm. Khi phân tích một mẫu gỗ, người ta thấy $87,5\\%$ số nguyên tử đồng vị phóng xạ $_{6}^{14}C$ đã bị phân rã thành các nguyên tử $_{7}^{14}N.$ Tuổi của mẫu gỗ này là bao nhiêu (đơn vị nghìn năm, làm tròn 1 chữ số thập phân)?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phần bị phân rã $87{,}5\\%$ nên phần còn lại $\\dfrac{N}{N_0}=12{,}5\\%=\\dfrac{1}{8}=2^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">$2^{-t/T}=2^{-3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=3T=3\\cdot 5570=16710$ năm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 16,7 nghìn năm.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6911,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "138",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất phóng xạ $\\alpha$ có chu kì bán rã $T.$ Khảo sát một mẫu chất phóng xạ này ta thấy ở lần đo thứ nhất, trong $1$ phút mẫu chất phóng xạ này phát ra $8n$ hạt $\\alpha.$ Sau $414$ ngày kể từ lần đo thứ nhất, trong $1$ phút mẫu chất phóng xạ chỉ phát ra $n$ hạt $\\alpha.$ Giá trị của $T$ là bao nhiêu ngày?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt phát ra trong 1 phút tỉ lệ với độ phóng xạ $H=H_0\\,2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{8n}{n}=2^{414/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2^{414/T}=2^3$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{414}{T}=3$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{414}{3}=138$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 138 ngày.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 6913,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "68,7",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân urani $_{92}^{235}U$ sau một chuỗi phân rã, biến đổi thành hạt nhân chì $_{82}^{206}Pb$ với chu kì bán rã $0,713.10^{9}$ năm. Giả sử Trái Đất có tuổi $4,5$ tỷ năm và một khối $_{92}^{235}U$ tinh khiết được hình thành lúc Trái Đất mới sinh. Tỷ lệ khối lượng giữa $_{82}^{206}Pb$ và khối lượng $_{92}^{235}U$ hiện nay xấp xỉ bằng bao nhiêu (làm tròn 1 chữ số thập phân)?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt Pb tạo ra bằng số hạt U đã phân rã: $\\dfrac{m_{Pb}}{m_U}=\\dfrac{A_{Pb}}{A_U}\\left(2^{t/T}-1\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{4{,}5}{0{,}713}\\approx 6{,}311$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_{Pb}}{m_U}=\\dfrac{206}{235}\\left(2^{6{,}311}-1\\right)\\approx 68{,}7$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 68,7.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 382452,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "2,3",
+   "question": "Trong y học, đồng vị phóng xạ  ${}_{53}^{131}I$ dùng trong điều trị ung thư tuyến giáp có chu kì bán rã 8 ngày. Theo liệu trình điều trị của mình, một bệnh nhân nhận một liều thuốc chứa 50 mg  ${}_{53}^{131}I$ . Độ phóng xạ trong liều thuốc trên khi vừa mới nhận là x.1014 Bq. Tìm x (làm tròn kết quả đến chữ số hàng phần mười).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 2,3</p><p class=\"text-base leading-relaxed my-2\">$n=\\frac{m}{M}=\\frac{50.10^{−3}}{131}=\\frac{1}{2620}mol$</p><p class=\"text-base leading-relaxed my-2\">$H=\\lambda N=\\frac{ln2}{T}.nN_A=\\frac{ln2}{8.24.60.60}.\\frac{1}{2620}.6,02.10^{23}\\approx 2,3.10^{14}Bq$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 384659,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Trong thăm dò địa chất, người ta tìm thấy một mẫu đá chứa  ${}_{84}^{210}{Po}$ và  ${}_{82}^{206}{Pb}$ có khối lượng tương ứng là 1,72 mg và 0,26 mg. Biết một hạt nhân ${}_{84}^{210}{Po}$ phân rã thành  ${}_{86}^{206}{Pb}$ là một đồng vị bền với chu kì bán rã 138 ngày. Giả sử ban đầu, trong mẫu đá chỉ chứa  ${}_{84}^{210}{Po.}$  Lấy khối lượng mol của các đồng vị tính theo g/mol bằng số khối của chúng.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Phóng xạ biến đổi  ${}_{84}^{210}{Po}$ thành  ${}_{86}^{206}{Pb}$  là phóng xạ  $\\alpha .$",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng  ${}_{84}^{210}{Po}$  trong mẫu đá giảm dần theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Tuổi của mẫu đá khi dược tìm thấy là khoảng 25,5 ngày.",
+     "answer": false
+    },
+    {
+     "text": "Khi khối lượng  ${}_{82}^{206}{Pb}$  trong mẫu đá đạt 0,27 mg, tuổi của mẫu đá là 31,0 ngày.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) <b>Đúng.</b> Phương trình phân rã: ${}_{84}^{210}Po \\to {}_{82}^{206}Pb + {}_{2}^{4}He$. Hạt được phóng ra là hạt $\\alpha$ (${}_{2}^{4}He$), nên đây là phóng xạ $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">b) <b>Đúng.</b> Theo định luật phóng xạ, số hạt nhân (và khối lượng) ${}_{84}^{210}Po$ còn lại giảm dần theo thời gian: $N = N_0 \\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">c) <b>Sai.</b> Ban đầu mẫu chỉ chứa Po, nên số mol Po ban đầu bằng tổng số mol Po còn lại và số mol Pb đã tạo thành (mỗi hạt Pb sinh ra từ một hạt Po phân rã):</p><p class=\"text-base leading-relaxed my-2\">$n_{Po,\\text{còn}} = \\dfrac{1,72}{210} = 8,1905.10^{-3}\\ \\text{mmol}$</p><p class=\"text-base leading-relaxed my-2\">$n_{Pb} = \\dfrac{0,26}{206} = 1,2621.10^{-3}\\ \\text{mmol}$</p><p class=\"text-base leading-relaxed my-2\">$n_0 = n_{Po,\\text{còn}} + n_{Pb} = 9,4526.10^{-3}\\ \\text{mmol}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\ \\dfrac{N_0}{N} = \\dfrac{9,4526}{8,1905}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\ t = T\\log_2\\dfrac{N_0}{N} = 138\\cdot\\log_2\\dfrac{9,4526}{8,1905} \\approx 28,5\\ \\text{ngày}$</p><p class=\"text-base leading-relaxed my-2\">Tuổi mẫu đá khoảng 28,5 ngày, không phải 25,5 ngày.</p><p class=\"text-base leading-relaxed my-2\">d) <b>Sai.</b> Khi khối lượng Pb là 0,27 mg:</p><p class=\"text-base leading-relaxed my-2\">$n_{Pb} = \\dfrac{0,27}{206} = 1,3107.10^{-3}\\ \\text{mmol}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\ n_{Po,\\text{còn}} = 9,4526.10^{-3} - 1,3107.10^{-3} = 8,1419.10^{-3}\\ \\text{mmol}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\ t = 138\\cdot\\log_2\\dfrac{9,4526}{8,1419} \\approx 29,7\\ \\text{ngày}$</p><p class=\"text-base leading-relaxed my-2\">Tuổi mẫu đá khoảng 29,7 ngày, không phải 31,0 ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 396335,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Đồng vị  ${}_6^{14}C$ là một đồng vị phóng xạ  $\\beta^−$  với chu kì bán rã 5730 năm (cho một năm có 365 ngày) theo phương trình ${}_6^{14}C\\rightarrow X+\\beta^−.$ Trong các thực vật sống, khi trao đổi chất liên tục và hấp thụ carbon từ môi trường,  ${}_6^{14}C$ chiếm tỉ lệ là không đổi trong tổng số nguyên tử carbon. Khi thực vật chết đi, các hạt nhân đồng vị  ${}_6^{14}C$ phân rã và giảm dần về số hạt trong xác của thực vật (xem là cổ vật gỗ nếu thực vật là cây thân gỗ).",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong phương trình phóng xạ của  ${}_6^{14}C,$   $X$ là  ${}_7^{14}{N.}$",
+     "answer": true
+    },
+    {
+     "text": "Từ khi thực vật chết đi, hoạt độ phóng xạ của nó giảm đều theo thời gian.",
+     "answer": false
+    },
+    {
+     "text": "Hằng số phóng xạ của  ${}_6^{14}C$ xấp xỉ bằng  $3,8.10^{−12} s^{−1}.$",
+     "answer": true
+    },
+    {
+     "text": "Biết rằng một mẫu gỗ mới chặt có hoạt độ phóng xạ trung bình trong một giờ là 921 phân rã/giờ, một mẫu gỗ tương tự có hoạt độ phóng xạ trung bình trong một giờ là 497 phân rã/giờ. Tuổi của mẫu gỗ này là khoảng 5900 năm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bảo toàn số khối và điện tích: ${}_6^{14}C$</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow {}_{Z}^{A}X+{}_{-1}^{0}\\beta$ có $A=14$, $Z=6+1=7$, nên $X$ là ${}_7^{14}N$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hoạt độ phóng xạ giảm theo hàm mũ $H=H_0\\cdot 2^{-t/T}$ (mỗi chu kì giảm một nửa), chứ không giảm đều theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{5730\\cdot 365\\cdot 24\\cdot 3600}\\approx 3{,}8\\cdot 10^{-12}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{H}{H_0}=2^{-t/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=T\\log_2\\dfrac{H_0}{H}=5730\\cdot\\log_2\\dfrac{921}{497}\\approx 5100$ năm (chênh lệch 1 giờ không đáng kể), chứ không phải 5900 năm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 411338,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 3,
+   "options": [
+    "Độ phóng xạ là đại lượng đặc trưng cho tính phóng xạ mạnh hay yếu của một lượng chất phóng xạ.",
+    "Đơn vị đo độ phóng xạ là becquerel (Bq).",
+    "Với một lượng chất phóng xạ xác định, độ phóng xạ tỉ lệ với số hạt nhân phóng xạ chưa bị phân rã.",
+    "Độ phóng xạ của một lượng chất phóng xạ phụ thuộc vào nhiệt độ của lượng chất đó."
+   ],
+   "question": "Phát biểu nào sau đây là sai khi nói về độ phóng xạ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ chỉ phụ thuộc vào bản chất hạt nhân và số hạt nhân chưa phân rã, không phụ thuộc vào các điều kiện bên ngoài như nhiệt độ, áp suất,…</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 422294,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B1_nam_lich_su",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "6067",
+   "question": "Các nhà khoa học đã xác định được độ phóng xạ của 1g mẫu carbon trong cơ thể sinh vật sống là 0,25 Bq. Biết rằng, trong số các đồng vị của carbon có trong mẫu, chỉ có  ${}_6^{14}C$  là đồng vị phóng xạ với chu kì bán rã là 5730 năm. Vào ngày 19/9/1991, trong khi đang tìm đường vượt qua dãy Otztal Alps, hai nhà leo núi người Đức đã phát hiện thấy xác ướp người cổ được bảo quản hầu như nguyên vẹn trong băng tuyết tại Hauslabjoch, khu vực giữa biên giới Áo và Italia. Xác ướp đó được đặt tên là người băng Otzi. Tại thời điểm này, các nhà khoa học đã đo được độ phóng xạ của 1g mẫu carbon trong cơ thể người băng Otzi là 0,12 Bq. Xác định niên đại của người băng đó ở thời điểm được phát hiện (Kết quả làm tròn đến hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 6067</p><p class=\"text-base leading-relaxed my-2\">$H=H_0.2^{−\\frac{t}{T}}\\Rightarrow 0,12=0,25.2^{\\frac{−t}{5730}}\\Rightarrow t\\approx 6067$  năm</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 427498,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Trong y học, đồng vị phóng xạ  ${}_{53}^{131}I$  (phóng xạ β- và γ) có chu kì bán rã 8,02 ngày được sử dụng rộng rãi trong điều trị ung thư tuyến giáp. Giả sử trong liệu trình điều trị của mình, một bệnh nhân được chỉ định dùng  ${}_{53}^{131}I$  với độ phóng xạ (hoạt độ phóng xạ) là 50 mCi. Xét tính đúng/sai trong các nhận định sau:",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Phóng xạ β- phát ra có tác dụng tiêu diệt tế bào ung thư tuyến giáp.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân con của  ${}_{53}^{131}I$  trong quá trình phóng xạ có số khối là 131.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng  ${}_{53}^{131}I$  trong liều thuốc trên tại thời điểm ngay khi bệnh nhân nhận và uống liều thuốc là 1,09.10‒17 gam.",
+     "answer": false
+    },
+    {
+     "text": "Độ phóng xạ sau 7 ngày kể từ khi bệnh nhân nhận liều thuốc trên là 27,3 mCi.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bức xạ $\\beta^-$ làm tổn thương và tiêu diệt tế bào tuyến giáp (quãng đường trong mô chỉ vài mm nên tác dụng tại chỗ), nên dùng điều trị ung thư tuyến giáp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hạt $\\beta^-$ là electron ${}_{-1}^{0}e$ có số khối 0, theo bảo toàn số khối thì hạt nhân con vẫn có số khối 131.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H_0=50\\cdot 3{,}7\\cdot 10^{7}=1{,}85\\cdot 10^{9}$ Bq; $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{8{,}02\\cdot 86400}\\approx 1{,}0\\cdot 10^{-6}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{H_0}{\\lambda}\\approx 1{,}85\\cdot 10^{15}$ hạt, $m_0=\\dfrac{N_0A}{N_A}=\\dfrac{1{,}85\\cdot 10^{15}\\cdot 131}{6{,}02\\cdot 10^{23}}\\approx 4{,}0\\cdot 10^{-7}$ g chứ không phải $1{,}09\\cdot 10^{-17}$ g.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $H=H_0\\cdot 2^{-t/T}=50\\cdot 2^{-7/8{,}02}\\approx 27{,}3$ mCi.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 438474,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B8_bon_y_cung_dap_an"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $^{238}_{92}U$ sau một chuỗi các quá trình phóng xạ α và β⁻ liên tiếp biến đổi thành hạt nhân $^{206}_{82}Pb$ bền theo phương trình chuỗi phản ứng: $^{238}_{92}U \\to {}^{206}_{82}Pb + x\\,^4_2He + y\\,^0_{-1}e$. Trong đó, x và y lần lượt là số lần phóng xạ α và β⁻ trong chuỗi phóng xạ. Trong một mẫu quặng uranium, người ta thấy có lẫn chì $^{206}_{82}Pb$ cùng với $^{238}_{92}U$. Biết lúc đầu mẫu quặng chứa Uranium nguyên chất, toàn bộ chì được tạo ra có nguồn gốc từ Uranium và không hề bị thất thoát vào môi trường. Cho chu kì bán rã của $^{238}_{92}U$ là 4,47 tỉ năm.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "x = 8.",
+     "answer": true
+    },
+    {
+     "text": "y = 6.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tỉ lệ nguyên tử tìm thấy là cứ 1 nguyên tử $^{206}_{82}Pb$ có 5 nguyên tử $^{238}_{92}U$ thì tuổi mẫu quặng khoảng 1,18 tỉ năm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tỉ lệ khối lượng tìm thấy là cứ 1g $^{206}_{82}Pb$ có 5g $^{238}_{92}U$ thì tuổi mẫu quặng khoảng 1,34 tỉ năm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bảo toàn số khối: $238=206+4x$ nên $x=8$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bảo toàn điện tích: $92=82+2x-y=82+16-y$ nên $y=6$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ban đầu chỉ có U: $\\dfrac{N_{Pb}}{N_U}=2^{t/T}-1=\\dfrac15$ nên $t=T\\log_2 1{,}2=4{,}47\\cdot 0{,}263\\approx 1{,}18$ tỉ năm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{N_{Pb}}{N_U}=\\dfrac{m_{Pb}/206}{m_U/238}=\\dfrac{238}{206\\cdot 5}\\approx 0{,}231$ nên $2^{t/T}=1{,}231$ nên $t=4{,}47\\cdot\\log_2 1{,}231\\approx 1{,}34$ tỉ năm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 443657,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
+   "options": [
+    "11140 năm.",
+    "13925 năm.",
+    "16710 năm.",
+    "12885 năm"
+   ],
+   "question": "Chu kì bán rã của 146 C là 5570 năm. Khi phân tích một mẫu gỗ, người ta thấy 87,5% số nguyên tử đồng vị phóng xạ  ${}_6^{14}C$ đã bị phân rã thành các nguyên tử ${}_7^{14}N$ . Tuổi của mẫu gỗ này là bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ tuân theo định luật phân rã mũ: phần đã phân rã là $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$, tuổi mẫu gỗ chính là thời gian phân rã $t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=0{,}875N_0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 1-2^{-t/T}=0{,}875$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2^{-t/T}=0{,}125=2^{-3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=3T=3\\cdot 5570=16710$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 11140 năm $=2T$, ứng với còn lại $2^{-2}=25\\%$, tức đã phân rã $75\\%$ chứ không phải $87{,}5\\%$. 13925 năm $=2{,}5T$ cho $\\Delta N/N_0=1-2^{-2,5}\\approx 82{,}3\\%$, không bằng $87{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 453387,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Tuổi của một chiếc thuyền cổ có thể được xác định bằng cách so sánh sự phân rã phóng xạ của  ${}_6^{14}C$  từ gỗ sống với gỗ lấy từ chiếc thuyền cổ. Một mẫu gỗ tươi gồm 3.10<sup>23</sup> nguyên tử carbon được lấy ra từ một khối gỗ sống để nghiên cứu. Trong gỗ, có một trong mỗi 10<sup>12</sup> nguyên tử carbon là đồng vị phóng xạ  ${}_6^{14}C$  có hằng số phóng xạ là 3,84.10<sup>−12</sup> s<sup>−1</sup>. Lấy 1 năm có 365 ngày. Người ta lấy từ chiếc thuyền cổ này một mẫu gỗ cổ (bằng khối lượng của mẫu gỗ tươi) và xác định được độ phóng xạ của các đồng vị phóng xạ  ${}_6^{14}C$  trong mẫu này là 0,65 Bq. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259698513-hinh-10.jpg\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Chu kì bán rã của  ${}_6^{14}C$  xấp xỉ bằng 5 724 năm.",
+     "answer": true
+    },
+    {
+     "text": "Số nguyên tử  ${}_6^{14}C$  có trong mẫu gỗ tươi trên là 3.10<sup>11</sup>.",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của  ${}_6^{14}C$  có trong mẫu gỗ tươi trên xấp xỉ bằng 2 Bq.",
+     "answer": false
+    },
+    {
+     "text": "Tuổi của chiếc thuyền này xấp xỉ bằng 2 700 năm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi 1 năm: $365\\cdot86\\,400=3{,}1536\\cdot10^7$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=\\dfrac{\\ln2}{\\lambda}=\\dfrac{0{,}693}{3{,}84\\cdot10^{-12}}\\approx1{,}805\\cdot10^{11}$ s ≈ 5 724 năm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cứ $10^{12}$ nguyên tử carbon có 1 nguyên tử ${}_6^{14}C$: $N_0=\\dfrac{3\\cdot10^{23}}{10^{12}}=3\\cdot10^{11}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $H_0=\\lambda N_0=3{,}84\\cdot10^{-12}\\cdot3\\cdot10^{11}\\approx1{,}15$ Bq, không phải 2 Bq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $H=H_0\\cdot2^{-t/T}$ nên $t=T\\log_2\\dfrac{H_0}{H}=5724\\cdot\\log_2\\dfrac{1{,}152}{0{,}65}\\approx4\\,726$ năm, không phải 2 700 năm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457433,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "19",
+   "question": "Dự kiến vào đầu tháng 9 năm 2030 tàu Voyager 1 sẽ hoàn thành sứ mệnh của mình. Vào thời điểm trước khi hoàn thành sứ mệnh, năng lượng điện mà bộ pin cung cấp trong mỗi phút là bao nhiêu kilôJun (kJ) (làm tròn kết quả đến chữ số hàng đơn vị)? Sử dụng các thông tin sau cho Câu 3 và Câu 4: Mô hình cấu tạo của loa điện động được mô tả như hình a dưới đây, gồm một cuộn dây gắn với màng loa, đặt giữa hai cực từ hình trụ. Khi có tín hiệu điện vào cuộn dây thay đổi, lực từ tác dụng lên nó sẽ làm màng loa dao động và phát ra âm thanh. Biết cảm ứng từ do nam châm vĩnh cửu tạo ra ở các điểm nằm trên mặt trụ ống dây có cùng độ lớn là B = 8,00.10 T và có hướng vuông góc với trục của ống dây tại mọi điểm. Cuộn dây có đường kính d = 7,20 cm, gồm N = 45 vòng quấn cùng một chiều. Hình b là đồ thị một tín hiệu điện chạy vào cuộn dây. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260064739-hinh-17.jpg\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\t<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260065444-hinh-18.png\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "Đến tháng 9 năm 2030: 53 năm<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260065907-hinh-19.png\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" />(hạt)<br>$N=N_0.2^{−\\frac{53}{88}}$  (hạt)  $\\Rightarrow H=\\lambda N\\approx 5,318.10^{15}$  (phân rã/s)<br>Trong 1 phút, số phản ứng xảy ra:  $60.5,618.10^{15}=3,3708.10^{17}$  (phản ứng)<br>$W_{pin}=3,3708.10^{17}.5,6.1,6.10^{−13}.6,4\\%\\approx 19kJ$<br>Sử dụng các thông tin sau cho Câu 3 và Câu 4: Mô hình cấu tạo của loa điện động được mô tả như hình a dưới đây, gồm một cuộn dây gắn với màng loa, đặt giữa hai cực từ hình trụ. Khi có tín hiệu điện vào cuộn dây thay đổi, lực từ tác dụng lên nó sẽ làm màng loa dao động và phát ra âm thanh. Biết cảm ứng từ do nam châm vĩnh cửu tạo ra ở các điểm nằm trên mặt trụ ống dây có cùng độ lớn là B = 8,00.10 T và có hướng vuông góc với trục của ống dây tại mọi điểm. Cuộn dây có đường kính d = 7,20 cm, gồm N = 45 vòng quấn cùng một chiều. Hình b là đồ thị một tín hiệu điện chạy vào cuộn dây.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 457801,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Một nhóm khảo cổ học tiến hành khai quật tại khu di tích bãi cọc Bạch Đằng và tìm thấy một phần lõi của một cọc gỗ lim. Lịch sử ghi nhận trận thủy chiến Bạch Đằng do Hưng Đạo Vương chỉ huy diễn ra vào năm 1288. Để xác minh xem cọc gỗ này có thực sự thuộc về thời kì đó hay không, các nhà khoa học sử dụng phương pháp định tuổi bằng đồng vị phóng xạ  ${}_6^{14}C$ . Biết chu kì bán rã của  ${}_6^{14}C$  là T = 5730 năm. Khi một cái cây còn sống, tỉ lệ  ${}_6^{14}C$  trong thân cây luôn được duy trì mức ổn định nhờ quá trình trao đổi chất. Khi cây bị chết đi, sự trao đổi chất ngừng lại và lượng  ${}_6^{14}C$  bắt đầu giảm dần do phân rã phóng xạ. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259988840-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Đồng vị Carbon  ${}_6^{14}C$  và đồng bị Carbon bền  ${}_6^{12}C$  là hai hạt nhân có cùng số proton nhưng khác nhau về số neutron.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ phân rã phóng xạ của  ${}_6^{14}C$  trong cọc gỗ diễn ra nhanh hay chậm phụ thuộc vào nhiệt độ và độ ẩm của lớp bùn đất nơi cọc bị chôn vùi.",
+     "answer": false
+    },
+    {
+     "text": "Kết quả đo đạc tiến hành vào năm 2026 cho thấy lượng hạt nhân  ${}_6^{14}C$  còn lại trong cọc chiếm khoảng 91,46% lượng ban đầu lúc mới đốn hạ. Điều này đã xác nhận rằng cọc gỗ được đốn hạ vào đúng thời điểm diễn ra trận thủy chiến Bạch Đằng.",
+     "answer": true
+    },
+    {
+     "text": "Tại cùng một vị trí khai quật, người ta tìm thấy thêm một mảnh gỗ khác. Kết quả đo đạc cho thấy độ phóng xạ của  ${}_6^{14}C$  phát ra từ mảnh gỗ này bằng đúng một nửa độ phóng xạ của cọc gỗ Bạch Đằng khi xét cùng một khối lượng mẫu. Điều này chứng tỏ cây của mảnh gỗ được đốn hạ muộn hơn cọc gỗ Bạch Đằng khoảng 5730 năm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai đồng vị của cùng một nguyên tố có cùng số proton ($Z=6$) và khác số neutron ($8$ và $6$).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tốc độ phân rã phóng xạ chỉ phụ thuộc bản chất hạt nhân, không phụ thuộc nhiệt độ, độ ẩm hay các điều kiện bên ngoài.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{N}{N_0}=2^{-t/T}=0{,}9146$ nên $t=T\\log_2\\dfrac{1}{0{,}9146}\\approx5730\\cdot0{,}1288\\approx738$ năm. Năm đốn hạ $=2026-738=1288$, trùng thời điểm trận Bạch Đằng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mảnh gỗ có độ phóng xạ chỉ bằng một nửa cọc gỗ thì đã phân rã thêm một chu kỳ, tức đã chết trước cọc khoảng $5730$ năm, nghĩa là cây được đốn hạ sớm hơn, không phải muộn hơn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458526,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "7,73",
+   "question": "Để xác định lượng máu trong bệnh nhân, người ta tiêm vào máu một người một lượng nhỏ dung dịch chứa đồng vị phóng xạ  ${}_{11}^{24}Na$  (chu kỳ bán rã 15 giờ) có độ phóng xạ 2,5 µCi. Sau 7,5 giờ người ta lấy ra 1 cm<sup>3</sup> máu người đó thì thấy nó có độ phóng xạ 508 phân rã/phút. Thể tích máu của người đó bằng bao nhiêu lít (Kết quả làm tròn đến 2 chữ số sau dấu phẩy thập phân)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng vị phân bố đều trong máu nên độ phóng xạ của cả lượng máu sau thời gian $t$ là $H=H_0\\cdot2^{-t/T}$, và độ phóng xạ tỉ lệ với thể tích máu.</p><p class=\"text-base leading-relaxed my-2\">$H_0=2{,}5\\cdot10^{-6}\\cdot3{,}7\\cdot10^{10}=9{,}25\\cdot10^4$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow H=H_0\\cdot2^{-t/T}=9{,}25\\cdot10^4\\cdot2^{-7{,}5/15}\\approx6{,}541\\cdot10^4$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Mẫu $1$ cm$^3$ có $H_1=\\dfrac{508}{60}\\approx8{,}467$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V=\\dfrac{H}{H_1}\\cdot1$ cm$^3=\\dfrac{6{,}541\\cdot10^4}{8{,}467}\\approx7725$ cm$^3\\approx7{,}73$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $7{,}73$ lít.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458529,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "69,4",
+   "question": "Thảm họa nguyên tử Chernobyl xảy ra vào ngày 26/4/1986 khi nhà máy điện nguyên tử Chernobyl ở Pripyat, Ukraine (Thời điểm đó còn là một phần của Liên Xô) bị nổ. Đây được coi là vụ tai nạn trầm trọng nhất trong lịch sử năng lượng hạt nhân. Hơn 100 người đã tử vong ngay sau khi xảy ra sự cố tan chảy, và sẽ có hàng nghìn người tử vong vì ung thư do bức xạ gây ra trong tương lai. Mặc dù tai nạn xảy ra do một loạt các sai lầm của con người, nhưng những nỗ lực dọn dẹp đã rất anh hùng. Phần lớn những người tử vong ngay lập tức là các lính cứu hỏa và nhân viên lò phản ứng. (Nguồn: Elena Filatova). Uớc tính rằng thảm họa Chernobyl đã phát tán 6,0 MCi của  ${}_{55}^{137}Cs$ vào môi trường. Khối lượng của  ${}_{55}^{137}Cs$ đã phát tán bằng bao nhiêu kilogam. Biết chu kì bán rã của Cs là 30,2 năm ( một năm 365 ngày). (Kết quả làm tròn đến 1 chữ số sau dấu phẩy thập phân).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N$ với $\\lambda=\\dfrac{\\ln 2}{T}$, $N=\\dfrac{m}{A}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$H=6{,}0\\ \\text{MCi}=6\\cdot 10^6\\cdot 3{,}7\\cdot 10^{10}=2{,}22\\cdot 10^{17}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{\\ln 2}{30{,}2\\cdot 365\\cdot 86400}\\approx 7{,}28\\cdot 10^{-10}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt: $N=\\dfrac{H}{\\lambda}\\approx 3{,}05\\cdot 10^{26}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m=\\dfrac{N\\cdot A}{N_A}=\\dfrac{3{,}05\\cdot 10^{26}\\cdot 137}{6{,}02\\cdot 10^{23}}\\approx 6{,}94\\cdot 10^{4}$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 69,4 kg.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458577,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
+   "options": [
+    "220 ngày.",
+    "418 ngày.",
+    "440 ngày.",
+    "1 760 ngày."
+   ],
+   "question": "Hiện nay, đồng vị phóng xạ  ${}_9^{18}F$  được sử dụng rộng rãi trong việc chẩn đoán các bệnh ung thư nhờ vào công nghệ chụp cắt lớp bằng phát xạ positron (Positron Emission Tomography - PET). Hình bên là máy PET. Giả sử rằng một bệnh nhân được tiêm một lượng chất phóng xạ  ${}_9^{18}F$  với độ phóng xạ là 320 Bq trước khi quá trình chụp ảnh diễn ra. Hỏi sau bao lâu kể từ thời điểm tiêm thì độ phóng xạ trong cơ thể bệnh nhân giảm còn 20 Bq? Biết rằng chu kì bán rã của  ${}_9^{18}F$  là 110 ngày.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790617073336-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo quy luật $H=H_0\\cdot2^{-t/T}$, tức mỗi chu kì bán rã độ phóng xạ giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H_0}{H}=\\dfrac{320}{20}=16=2^4$, nên $\\dfrac tT=4$.</p><p class=\"text-base leading-relaxed my-2\">$t=4T=4\\cdot110=440$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 220 ngày là $2T$ ($H$ chỉ giảm $2^2=4$ lần, còn 80 Bq). 1 760 ngày là $16T$, tức lấy số lần giảm (16) nhân với chu kì thay vì lấy số chu kì ($\\log_2 16=4$). 418 ngày không đúng vì $2^{418/110}\\approx13{,}9$, không bằng 16.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 458586,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "186",
+   "question": "Tính độ phóng xạ của đồng vị phóng xạ  ${}_{19}^{40}K$  có trong 3 lít sữa bò theo đơn vị Bq (làm tròn kết quả đến hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng của đồng vị phóng xạ  ${}_{19}^{40}K$  có trong 3 lít sữa bò là:</p><p class=\"text-base leading-relaxed my-2\">$m=3.2.0,0117\\%=0,000702 g$</p><p class=\"text-base leading-relaxed my-2\">Độ phóng xạ của đồng vị phóng xạ  ${}_{19}^{40}K$  có trong sữa bò khi đó là:</p><p class=\"text-base leading-relaxed my-2\">$H_K=.N=\\frac{\\ln\\left(2\\right)}{T}.\\frac{m}{M}.N_A=\\frac{\\ln\\left(2\\right)}{1,25.{10}^9.365.24.3600}.\\frac{0,000702}{40}.6,02.{10}^{23}\\approx 186 Bq$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464133,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 1,
+   "options": [
+    "Curi (Ci)",
+    "becơren (Bq)",
+    "jun (J)",
+    "héc (Hz)"
+   ],
+   "question": "Đơn vị đo độ phóng xạ trong hệ SI là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ là số phân rã trong một giây, đơn vị đo trong hệ SI là becơren, ký hiệu Bq.</p><p class=\"text-base leading-relaxed my-2\">$1\\,\\text{Bq} = 1$ phân rã/giây.</p><p class=\"text-base leading-relaxed my-2\">Curi (Ci) là đơn vị ngoài hệ SI; jun (J) là đơn vị năng lượng; héc (Hz) là đơn vị tần số.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là B. becơren (Bq).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464134,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 1,
+   "options": [
+    "$H_0 = \\dfrac{N_0}{\\lambda}$",
+    "$H_0 = \\lambda N_0$",
+    "$H_0 = \\lambda^2 N_0$",
+    "$H_0 = N_0 e^{-\\lambda}$"
+   ],
+   "question": "Độ phóng xạ ban đầu của mẫu có $N_0$ hạt nhân và hằng số phóng xạ $\\lambda$ là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ là số phân rã trong một giây: $H=\\left|\\dfrac{dN}{dt}\\right|=\\lambda N$; tại $t=0$ thì $N=N_0$.</p><p class=\"text-base leading-relaxed my-2\">$H_0=\\lambda N_0$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A chia cho $\\lambda$ nên đơn vị là hạt nhân·giây, không phải phân rã/giây. C có $\\lambda^2$ làm đơn vị sai ($\\mathrm{s^{-2}}\\cdot$ hạt). D có $e^{-\\lambda}$ là hàm mũ của đại lượng có thứ nguyên $\\mathrm{s^{-1}}$, vô nghĩa (đúng phải là $e^{-\\lambda t}$ và mô tả $H$ theo thời gian).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464137,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "10",
+   "question": "Biết $1\\,Ci = 3{,}7.10^{x}\\,Bq$. Tìm $x$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Curie là đơn vị độ phóng xạ ngoài hệ SI, quy đổi chuẩn: $1\\,Ci = 3{,}7\\cdot 10^{10}\\,Bq$.</p><p class=\"text-base leading-relaxed my-2\">So với $3{,}7\\cdot 10^{x}\\,Bq$ ta được $x = 10$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $10$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 523789,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Đồ thị trong hình vẽ biểu diễn sự thay đổi độ phóng xạ của một mẫu chất phóng xạ theo thời gian. Tại thời điểm ban đầu (t = 0 s), mẫu chất phóng xạ này là nguyên chất.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044604042-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tại thời điểm ban đầu, mẫu chất phóng xạ có độ phóng xạ là 80 Bq.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì bán rã của chất phóng xạ này là 1,8 giờ.",
+     "answer": true
+    },
+    {
+     "text": "Số hạt nhân ban đầu của mẫu chất phóng xạ này xấp xỉ bằng 0,75.10<sup>9</sup> hạt.",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của mẫu chất phóng xạ này tại thời điểm 7,2 giờ (kể từ thời điểm ban đầu) là 5 kBq.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đọc đồ thị tại $t=0$: độ phóng xạ ban đầu $H_0=80$ kBq, không phải 80 Bq (nhầm tiền tố k).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Chu kì bán rã là thời gian để độ phóng xạ còn một nửa; trên đồ thị $H$ giảm từ 80 kBq xuống 40 kBq sau 1,8 giờ nên $T=1{,}8$ giờ.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Độ phóng xạ liên hệ với số hạt nhân qua $H_0=\\lambda N_0=\\dfrac{\\ln2}{T}N_0$, với $T$ đổi ra giây vì 1 Bq = 1 phân rã/giây.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_0=\\dfrac{H_0T}{\\ln2}=\\dfrac{80\\cdot10^{3}\\cdot1{,}8\\cdot3600}{\\ln2}\\approx7{,}48\\cdot10^{8}\\approx0{,}75\\cdot10^{9}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $H=H_0\\cdot2^{-\\frac{t}{T}}=80\\cdot2^{-\\frac{7{,}2}{1{,}8}}=80\\cdot2^{-4}=5$ kBq.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 570380,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 3,
+   "options": [
+    "3550 năm.",
+    "1378 năm.",
+    "1315 năm.",
+    "2378 năm."
+   ],
+   "question": "Phân tích một tượng gỗ cổ người ta thấy rằng độ phóng xạ β- của nó bằng 0,75 lần độ phóng xạ của một khúc gỗ mới chặt cùng loại và cùng khối lượng với tượng gỗ đó. Đồng vị 14C có chu kì bán rã là 5730 năm. Tuổi của tượng gỗ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo quy luật $H=H_0\\,2^{-t/T}$; khúc gỗ mới chặt cùng khối lượng có độ phóng xạ $H_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{H}{H_0}=0{,}75=2^{-t/T}$ nên $t=T\\cdot\\frac{\\ln(1/0{,}75)}{\\ln 2}$.</p><p class=\"text-base leading-relaxed my-2\">$t=5730\\cdot\\frac{0{,}2877}{0{,}6931}\\approx 2378$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (3550 năm), B (1378 năm) và C (1315 năm) không đúng vì không bằng $T\\log_2\\frac{4}{3}\\approx 2378$ năm; kiểm lại với C: $t=1315$ năm cho $2^{-1315/5730}\\approx 0{,}853$, không bằng 0,75.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 574058,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Một tượng cổ bằng gỗ có độ phóng xạ là 8 Bq. Một mảnh gỗ của cây vừa mới chặt, nếu có khối lượng tương đương sẽ có độ phóng xạ là 720 phân tử/phút. Biết chu kỳ bán rã của  ${}^{14}C$  là 5600 năm.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Độ phóng xạ của tượng cổ là 8 Bq, có nghĩa là trong 1 giây có 8 hạt nhân  ${}^{14}C$  bị phân rã.",
+     "answer": true
+    },
+    {
+     "text": "Hoạt độ phóng xạ của mảnh gỗ vừa mới chặt là 6 Bq.",
+     "answer": false
+    },
+    {
+     "text": "Tuổi của tượng cổ bằng gỗ cỡ 3276 năm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu mảnh gỗ vừa mới chặt có khối lượng gấp đôi khối lượng tượng cổ thì có hoạt độ 1440 phân rã/phút.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Độ phóng xạ $H=8$ Bq nghĩa là mỗi giây có 8 hạt nhân phân rã.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $H_0=\\dfrac{720}{60}=12$ Bq, chứ không phải 6 Bq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H=H_0 2^{-t/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 8=12\\cdot 2^{-t/5600}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=5600\\log_2 1{,}5\\approx 3276$ năm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $H=\\lambda N$ tỉ lệ với khối lượng mẫu, nên khối lượng gấp đôi thì độ phóng xạ gấp đôi: $2\\cdot 720=1440$ phân rã/phút.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 575035,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Phosphorus  ${}_{15}^{32}P$  là đồng vị phóng xạ  $\\beta^-$ với chu kì bán rã 14,26 ngày. Trong phương pháp nguyên tử đánh dấu, các nhà khoa học sử dụng  ${}_{15}^{32}P$  để nghiên cứu sự hấp thụ và vận chuyển phosphorus trong cây trồng. Trong một thí nghiệm, người ta tưới dung dịch nước chứa  $215mg{}_{15}^{32}P$  cho cây khoai tây. Sau đó, ngắt một chiếc lá cây và đo độ phóng xạ của nó thì thu được kết quả  $3,41.{10}^{12} Bq$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045344147-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Sản phẩm phân rã của  ${}_{15}^{32}P$  là  ${}_{16}^{32}S$ .",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm đo, lượng  ${}_{15}^{32}P$  trong lá cây bằng  $0,15\\%$  lượng  ${}_{15}^{32}P$  ban đầu tưới cho cây.",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của chiếc lá vào thời điểm 1,50 ngày sau khi ngắt là  $2,17.{10}^{10} Bq$ .",
+     "answer": false
+    },
+    {
+     "text": "Số hạt electron chiếc lá đã phóng ra trong 1,50 ngày sau khi ngắt là  $3,{17.10}^{12}$  hạt.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">${}_{15}^{32}P\\rightarrow {}_{16}^{32}S+{}_{−1}^0e$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">$H_0=\\lambda N_0=\\frac{ln2}{T}.N_0\\Rightarrow 3,41.10^{12}=\\frac{ln2}{14,26.24.60.60}.N_0\\Rightarrow N_0\\approx 6,06.10^{18}$</p><p class=\"text-base leading-relaxed my-2\">$n_0=\\frac{N_0}{N_A}=\\frac{6,06.10^{18}}{6,02.10^{23}}\\approx 10^{−5}mol$</p><p class=\"text-base leading-relaxed my-2\">$m_0=n_0M=10^{−5}.32=32.10^{−5}g=0,32mg\\Rightarrow \\frac{0,32}{215}\\approx 0,15\\%$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">$H=H_0.2^{\\frac{−t}{T}}=3,41.10^{12}.2^{\\frac{−1,5}{14,26}}\\approx 3,17.10^{12}Bq$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=N_0\\left(1−2^{\\frac{−t}{T}}\\right)=6,06.10^{18}.\\left(1−2^{\\frac{−1,5}{14,26}}\\right)\\approx 4,26.10^{17}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 575955,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "4,3",
+   "question": "Để xác định thể tích máu trong cơ thể, người ta tiêm vào trong máu một người 10 ml một dung dịch chứa chất phóng xạ  ${}^{24}Na$  với nồng độ  $10^{−3}$  mol/l. Cho biết chu kì bán rã của  ${}^{24}Na$  là 15 h. Sau 6 h kể từ thời điểm tiêm vào cơ thể người ta lấy ra 10 ml máu và tìm thấy có  $1,78.10^{−8} mol$  chất phóng xạ  ${}^{24}Na$ . Giả thiết với thời gian trên thì chất phóng xạ phân bố đều trong cơ thể. Tính thể tích máu của người đó theo đơn vị lít? (Làm tròn kết quả đến chữ số hàng phần mười).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol còn lại sau thời gian $t$: $n=n_0 2^{-t/T}$; chất phóng xạ phân bố đều nên nồng độ như nhau trong toàn bộ máu.</p><p class=\"text-base leading-relaxed my-2\">$n_0=10^{-3}\\cdot 10\\cdot 10^{-3}=10^{-5}$ mol; sau 6 h: $n=10^{-5}\\cdot 2^{-6/15}\\approx 7{,}58\\cdot 10^{-6}$ mol.</p><p class=\"text-base leading-relaxed my-2\">Nồng độ trong mẫu lấy ra bằng nồng độ chung: $\\dfrac{1{,}78\\cdot 10^{-8}}{10^{-2}}=\\dfrac{n}{V}$ (mol/lít).</p><p class=\"text-base leading-relaxed my-2\">$V=\\dfrac{7{,}58\\cdot 10^{-6}\\cdot 10^{-2}}{1{,}78\\cdot 10^{-8}}\\approx 4{,}26$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $4{,}3$ lít.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 579736,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "Hình bên biểu diễn sơ đồ hoạt động của cảm biến báo khói ion hóa. Nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  được đặt giữa hai bản kim loại nối với một pin. Các hạt α được phóng ra làm ion hóa không khí giữa hai bản kim loại đặt song song và nối vào hai cực của nguồn điện, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong này sẽ kết hợp với các phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt đến chuông báo cháy.<br>Nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  chứa trong cảm biến báo khói ion hóa có khối lượng ban đầu là 0,2025 g. Biết hằng số phóng xạ của  ${}_{95}^{241}{Am}$  bằng  $5,086.{10}^{-11} s^{-1}$ . Lấy khối lượng nguyên tử xấp xỉ bằng số khối của nguyên tử tính theo đơn vị amu và 1 năm = 365 ngày.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045417145-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Chu kì bán rã của Americium  ${}_{95}^{241}{Am}$  xấp xỉ bằng 432,2 năm.",
+     "answer": true
+    },
+    {
+     "text": "Số lượng hạt nhân Americium  ${}_{95}^{241}{Am}$  ban đầu xấp xỉ bằng  $5,06.{10}^{17}$  hạt.",
+     "answer": false
+    },
+    {
+     "text": "Độ phóng xạ của nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  ở thời điểm ban đầu xấp xỉ bằng  $25,7.{10}^3 Bq$ .",
+     "answer": true
+    },
+    {
+     "text": "Sau khi sử dụng 15 năm, độ phóng xạ của nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  trong cảm biến báo khói đã giảm xấp xỉ 0,0238 % so với độ phóng xạ của nguồn ở thời điểm ban đầu.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Chu kì bán rã của Americium  ${}_{95}^{241}{Am}$  là:  $T=\\frac{\\ln\\left(2\\right)}{5,086.{10}^{-11}} s\\approx 432,2$  năm.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Số lượng hạt nhân Americium  ${}_{95}^{241}{Am}$  ban đầu là:</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\frac{m_0}{M}.N_A=\\frac{0,2025.{10}^{-6}}{241}.6,02.{10}^{23}\\approx 5,06.{10}^{14}$  hạt.</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Độ phóng xạ của nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  ở thời điểm ban đầu là:</p><p class=\"text-base leading-relaxed my-2\">$H_0=.N_0=5,086.{10}^{-11}.5,06.{10}^{14}\\approx 25,7.{10}^3 Bq$ .</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Tỉ lệ phần trăm giữa độ phóng xạ của nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  đã giảm so với độ phóng xạ ban đầu là:  </p><p class=\"text-base leading-relaxed my-2\">$\\frac{\\Delta H}{H_0}.100\\%=\\frac{H_0-H_t}{H_0}.100\\%=\\left(1-e^{-.t}\\right).100\\%=\\left(1-e^{-5,086.{10}^{-11}.15.365.24.3600}\\right).100\\%\\approx 2,38 \\%$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 580334,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "9082",
+   "question": "Năm 1947, Willand Frank Libby đã tìm ra phương pháp xác định niên đại của các cổ vật gốc hữu cơ dựa vào các đặc tính của đồng vị phóng xạ  ${}_6^{14}C$ . Sau khi kiểm tra một mẫu xương cổ chứa  ${}_6^{14}C$ với hoạt độ ban đầu là 1500 Bq, người ta biết được hoạt độ  ${}_6^{14}C$  còn lại trong mẫu xương cổ là 500 Bq. Biết đồng vị  ${}_6^{14}C$  có chu kỳ bán rã là 5730 năm. Tuổi thọ của mẫu xương cổ trên là bao nhiêu năm? (kết quả làm tròn đến chữ số hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045425235-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có:  $H=H_0∙2^{-\\frac{t}{T}}$ , với  $H_0=1500 Bq$ ,  $H=500 Bq$ ,  $T=5730 năm$ .</p><p class=\"text-base leading-relaxed my-2\">Ta tính được tuổi thọ của mẫu xương cổ trên là:  $t=9082 năm$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 583771,
+  "chu_de": "Độ phóng xạ và bài toán xác định tuổi",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "0,70",
+   "question": "Đồng vị phóng xạ chromium  ${}_{24}^{51}{Cr}$  được sử dụng trong phương pháp nguyên tử đánh dấu của y học hạt nhân khi chẩn đoán các bệnh về thận và huyết học. Chu kì bán rã và khối lượng nguyên tử chromium  ${}_{24}^{51}{Cr}$  lần lượt là 27,7 ngày và 51 amu. Mẫu chromium  ${}_{24}^{51}{Cr}$  nguyên chất với độ phóng xạ 23,9.10<sup>11</sup> Bq có khối lượng bao nhiêu mg (làm tròn kết quả đến hàng phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: độ phóng xạ H=λN=(ln2/T).(m/M).N_A ⟹ m=H.T.M/(N_A.ln2).</p><p class=\"text-base leading-relaxed my-2\">Thay số: H=23,9.10¹¹ Bq, T=27,7 ngày=27,7.24.3600 s, M=51 g/mol, N_A=6,02.10²³ → m=23,9.10¹¹.27,7.24.3600.51/(6,02.10²³.ln2).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: m ≈ 0,70 mg. Đáp số: 0,70.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng của mẫu chromium  ${}_{24}^{51}{Cr}$  nguyên chất có độ phóng xạ 23,9.10<sup>11</sup> Bq là:</p><p class=\"text-base leading-relaxed my-2\">$H=.N=\\frac{\\ln\\left(2\\right)}{T}.\\frac{m}{M}.N_A$    $m=\\frac{H.T.M}{N_A.\\ln\\left(2\\right)}=\\frac{23,9.{10}^{11}.27,7.24.3600.51}{6,02.{10}^{23}.\\ln\\left(2\\right)}\\approx 0,70$  mg.</p><p class=\"text-base leading-relaxed my-2\"></p>",
+   "difficultySource": "ai"
+  }
+ }
+]

@@ -1,0 +1,397 @@
+[
+ {
+  "id": 1542681,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Xét cơ năng $W$ của con lắc lò xo dao động điều hoà (bỏ qua ma sát). Các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$W$ tỉ lệ với bình phương biên độ.",
+     "answer": true
+    },
+    {
+     "text": "$W$ phụ thuộc vào khối lượng vật nặng.",
+     "answer": false
+    },
+    {
+     "text": "$W$ là hằng số theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "$E_d$ và $E_t$ đều không đổi theo thời gian.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài mục 2: $W$ tỉ lệ $A^2$, không phụ thuộc $m$, không đổi theo thời gian, còn $E_d$, $E_t$ biến thiên tuần hoàn.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542685,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{1}{2}kA^2$",
+    "$\\dfrac{1}{2}kA$",
+    "$kA^2$",
+    "$\\dfrac{1}{2}m\\omega A$"
+   ],
+   "question": "Cơ năng của con lắc lò xo dao động điều hoà với biên độ $A$ là:",
+   "difficulty": "de",
+   "explanation": "Mục 2: $W=\\dfrac{1}{2}kA^2$.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542690,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,5",
+   "question": "Con lắc lò xo có $k=100$ N/m dao động với biên độ $A=0{,}1$ m. Cơ năng của con lắc bằng bao nhiêu J?",
+   "difficulty": "de",
+   "explanation": "$W=\\dfrac{1}{2}kA^2=\\dfrac{1}{2}\\cdot100\\cdot0{,}1^2=0{,}5$ J.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542692,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,2",
+   "question": "Vật dao động điều hoà có cơ năng 0,5 J. Tại một vị trí động năng là 0,3 J thì thế năng bằng bao nhiêu J?",
+   "difficulty": "de",
+   "explanation": "$E_t=W-E_d=0{,}5-0{,}3=0{,}2$ J vì $W=E_t+E_d$.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550870,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$W=\\frac{1}{2}kA$",
+    "$W=\\frac{1}{2}m\\omega A^2$",
+    "$W=\\frac{1}{2}m\\omega^2A$",
+    "$W=\\frac{1}{2}m\\omega^2A^2$"
+   ],
+   "question": "Vật khối lượng $m$ dao động điều hoà với tần số góc $\\omega$, biên độ $A$. Cơ năng của vật là",
+   "difficulty": "de",
+   "explanation": "Bài cho $W=\\frac{1}{2}kA^2=\\frac{1}{2}m\\omega^2A^2=E_{t\\,max}=E_{d\\,max}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Quên bình phương biên độ; cơ năng $\\frac{1}{2}kA^2$ tỉ lệ với $A^2$.",
+    "B": "Quên bình phương tần số góc; $E_{d\\,max}=\\frac{1}{2}mv_{max}^2$ với $v_{max}=\\omega A$ phải bình phương cả $\\omega$.",
+    "C": "Chỉ bình phương $\\omega$ mà quên bình phương $A$; cơ năng không tỉ lệ bậc nhất với biên độ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550871,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "biến thiên tuần hoàn với chu kì $T/2$",
+    "không đổi theo thời gian",
+    "biến thiên điều hoà với chu kì $T$",
+    "giảm dần theo thời gian về không"
+   ],
+   "question": "Bỏ qua ma sát, cơ năng của vật dao động điều hoà",
+   "difficulty": "de",
+   "explanation": "Bỏ qua ma sát, $W=E_t+E_d=\\frac{1}{2}kA^2$ là hằng số; đồ thị $W(t)$ nằm ngang.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Gán chu kì $T/2$ của động năng, thế năng cho tổng của chúng; hai phần đổi chỗ nên tổng không đổi.",
+    "C": "Lẫn cơ năng với li độ; đồ thị $W(t)$ là đường nằm ngang, không dao động.",
+    "D": "Cơ năng chỉ giảm dần khi có ma sát, trái với giả thiết đã bỏ qua ma sát."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550872,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "tăng lên 4 lần",
+    "tăng lên 2 lần",
+    "không thay đổi",
+    "tăng lên $\\sqrt{2}$ lần"
+   ],
+   "question": "Giữ nguyên độ cứng $k$ của con lắc lò xo, tăng biên độ dao động lên gấp đôi thì cơ năng",
+   "difficulty": "de",
+   "explanation": "$W=\\frac{1}{2}kA^2$ tỉ lệ với $A^2$, nên $A$ gấp đôi thì $W$ gấp 4.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Coi cơ năng tỉ lệ bậc nhất với biên độ, quên $W=\\frac{1}{2}kA^2$ chứa $A^2$.",
+    "C": "Lẫn với chu kì, đại lượng không phụ thuộc biên độ; cơ năng thì phụ thuộc $A^2$.",
+    "D": "Lấy căn bậc hai tỉ số biên độ thay vì bình phương tỉ số đó."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550873,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "tăng lên gấp đôi",
+    "giảm đi một nửa",
+    "tăng lên 4 lần",
+    "không thay đổi"
+   ],
+   "question": "Con lắc lò xo dao động điều hoà, bỏ qua ma sát. Giữ nguyên $k$ và $A$, thay vật nặng bằng vật có khối lượng gấp đôi thì cơ năng",
+   "difficulty": "trung-binh",
+   "explanation": "Vì $\\omega^2=k/m$ nên $W=\\frac{1}{2}m\\omega^2A^2=\\frac{1}{2}kA^2$, không còn $m$; giữ $k$, $A$ thì $W$ không đổi.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Thấy $m$ trong $\\frac{1}{2}m\\omega^2A^2$ mà quên $\\omega^2=k/m$ giảm khi $m$ tăng.",
+    "B": "Suy từ việc vật nặng dao động chậm hơn, nhưng tích $m\\omega^2=k$ giữ nguyên nên $W$ không giảm.",
+    "C": "Bình phương nhầm khối lượng như với biên độ; cơ năng con lắc lò xo không chứa $m$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550884,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Lần lượt gắn hai vật có khối lượng khác nhau vào cùng một lò xo nằm ngang, kéo cùng biên độ $A$ rồi thả nhẹ, bỏ qua ma sát.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cơ năng của hai con lắc bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Con lắc có vật nặng hơn dao động với chu kì lớn hơn.",
+     "answer": true
+    },
+    {
+     "text": "Vật nặng hơn có tốc độ cực đại lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Vì $W=\\frac{1}{2}m\\omega^2A^2$ có chứa $m$ nên vật nặng hơn có cơ năng lớn hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "$W=\\frac{1}{2}kA^2$ không phụ thuộc $m$; $T=2\\pi\\sqrt{m/k}$ tăng theo $m$; $\\omega$ giảm nên $v_{max}=\\omega A$ giảm.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Cùng lò xo và cùng biên độ thì $\\frac{1}{2}kA^2$ như nhau, không thể khác nhau.",
+    "1": "$T=2\\pi\\sqrt{m/k}$ tăng khi $m$ tăng, nên không thể coi vật nặng có chu kì nhỏ hơn hay bằng.",
+    "2": "Vật nặng có $\\omega=\\sqrt{k/m}$ nhỏ hơn nên $v_{max}=\\omega A$ nhỏ hơn, không lớn hơn.",
+    "3": "Quên $\\omega^2=k/m$ nên $m\\omega^2=k$, khối lượng bị triệt khỏi biểu thức cơ năng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550886,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Một con lắc lò xo nằm ngang có độ cứng $k$ (N/m). Kéo vật lệch khỏi VTCB một đoạn rồi thả nhẹ, bỏ qua ma sát.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Biên độ dao động bằng đoạn kéo lệch ban đầu.",
+     "answer": true
+    },
+    {
+     "text": "Để $W=\\frac{1}{2}kA^2$ ra đơn vị jun, biên độ phải đổi sang mét.",
+     "answer": true
+    },
+    {
+     "text": "Kéo lệch xa hơn thì chu kì dao động lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ cực đại của vật tỉ lệ với bình phương biên độ.",
+     "answer": false
+    }
+   ],
+   "explanation": "Thả nhẹ tại li độ kéo nên đó là biên độ; $k$ tính theo N/m thì $A$ phải theo m; chu kì không phụ thuộc $A$; $v_{max}=\\omega A$ tỉ lệ bậc nhất với $A$.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Thả nhẹ nghĩa là $v=0$ tại vị trí kéo, nên đó chính là biên, không thể coi là sai.",
+    "1": "$k$ có đơn vị N/m nên phải dùng $A$ theo mét thì $\\frac{1}{2}kA^2$ mới ra jun.",
+    "2": "Chu kì chỉ phụ thuộc $m$ và $k$, không phụ thuộc biên độ hay cách kích thích.",
+    "3": "Lẫn với cơ năng tỉ lệ $A^2$; tốc độ cực đại $\\omega A$ chỉ tỉ lệ bậc nhất với $A$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552508,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Lần lượt gắn hai vật có khối lượng khác nhau vào cùng một lò xo nằm ngang, kéo cùng biên độ $A$ rồi thả nhẹ, bỏ qua ma sát.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Con lắc có vật nặng hơn dao động với chu kì lớn hơn.",
+     "answer": true
+    },
+    {
+     "text": "Vật nặng hơn có tốc độ cực đại lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Cơ năng của hai con lắc bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Vì $W=\\frac{1}{2}m\\omega^2A^2$ có chứa $m$ nên vật nặng hơn có cơ năng lớn hơn.",
+     "answer": false
+    }
+   ],
+   "explanation": "$W=\\frac{1}{2}kA^2$ không phụ thuộc $m$; $T=2\\pi\\sqrt{m/k}$ tăng theo $m$; $\\omega$ giảm nên $v_{max}=\\omega A$ giảm.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "$T=2\\pi\\sqrt{m/k}$ tăng khi $m$ tăng, nên không thể coi vật nặng có chu kì nhỏ hơn hay bằng.",
+    "1": "Vật nặng có $\\omega=\\sqrt{k/m}$ nhỏ hơn nên $v_{max}=\\omega A$ nhỏ hơn, không lớn hơn.",
+    "2": "Cùng lò xo và cùng biên độ thì $\\frac{1}{2}kA^2$ như nhau, không thể khác nhau.",
+    "3": "Quên $\\omega^2=k/m$ nên $m\\omega^2=k$, khối lượng bị triệt khỏi biểu thức cơ năng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552510,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "Một con lắc lò xo nằm ngang có độ cứng $k$ (N/m). Kéo vật lệch khỏi VTCB một đoạn rồi thả nhẹ, bỏ qua ma sát.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Kéo lệch xa hơn thì chu kì dao động lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ cực đại của vật tỉ lệ với bình phương biên độ.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động bằng đoạn kéo lệch ban đầu.",
+     "answer": true
+    },
+    {
+     "text": "Để $W=\\frac{1}{2}kA^2$ ra đơn vị jun, biên độ phải đổi sang mét.",
+     "answer": true
+    }
+   ],
+   "explanation": "Thả nhẹ tại li độ kéo nên đó là biên độ; $k$ tính theo N/m thì $A$ phải theo m; chu kì không phụ thuộc $A$; $v_{max}=\\omega A$ tỉ lệ bậc nhất với $A$.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "0": "Chu kì chỉ phụ thuộc $m$ và $k$, không phụ thuộc biên độ hay cách kích thích.",
+    "1": "Lẫn với cơ năng tỉ lệ $A^2$; tốc độ cực đại $\\omega A$ chỉ tỉ lệ bậc nhất với $A$.",
+    "2": "Thả nhẹ nghĩa là $v=0$ tại vị trí kéo, nên đó chính là biên, không thể coi là sai.",
+    "3": "$k$ có đơn vị N/m nên phải dùng $A$ theo mét thì $\\frac{1}{2}kA^2$ mới ra jun."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

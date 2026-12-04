@@ -1,0 +1,687 @@
+[
+ {
+  "id": 1532084,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Về xe chạy lên dốc, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất tối đa của động cơ gần như cố định.",
+     "answer": true
+    },
+    {
+     "text": "Lên dốc cần lực kéo lớn hơn vì phải thắng thêm thành phần trọng lực dọc mặt dốc.",
+     "answer": true
+    },
+    {
+     "text": "Giảm số làm công suất tối đa của động cơ tăng thêm.",
+     "answer": false
+    },
+    {
+     "text": "Giảm số đổi vận tốc lấy lực kéo.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Công suất tối đa của động cơ gần như cố định.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lên dốc phải thắng thêm thành phần trọng lực dọc mặt dốc nên cần lực kéo lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hộp số không tạo thêm công suất; giảm số chỉ đổi giữa lực kéo và vận tốc theo $P = Fv$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công suất không đổi nên giảm số làm vận tốc giảm, đổi lấy lực kéo lớn hơn.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532085,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "10",
+   "question": "Một bóng đèn ghi $10\\ \\text{W}$ tiêu thụ bao nhiêu jun điện năng mỗi giây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$1\\ \\text{W} = 1\\ \\text{J/s}$ nên công suất $10\\ \\text{W}$ nghĩa là mỗi giây tiêu thụ $10\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$A = P t = 10\\cdot 1 = 10\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $10\\ \\text{J}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532086,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "736",
+   "question": "Theo bài, $1$ mã lực Pháp (CV) bằng bao nhiêu oát?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bài nêu $1\\ \\text{CV} = 736\\ \\text{W}$ (mã lực Anh $1\\ \\text{HP} = 746\\ \\text{W}$).</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532087,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 1,
+   "options": [
+    "$P = A\\,t$",
+    "$P = \\dfrac{A}{t}$",
+    "$P = \\dfrac{t}{A}$",
+    "$P = \\dfrac{A}{t^{2}}$"
+   ],
+   "question": "Công thức tính công suất trung bình là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất bằng công chia thời gian. Nhân $A$ với $t$ ra đại lượng khác (không còn là công trong một giây).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532088,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 3,
+   "options": [
+    "$P = \\dfrac{F}{v}$",
+    "$P = \\dfrac{v}{F}$",
+    "$P = F v^{2}$",
+    "$P = F v$"
+   ],
+   "question": "Công suất tức thời của lực không đổi cùng hướng chuyển động với vận tốc $v$ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$P = A/t = F d/t = F v$. Đảo thành $F/v$ hay $v/F$ là lỗi hay gặp khi nhớ nhầm công thức.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532089,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 2,
+   "options": [
+    "$12\\,000\\ \\text{W}$",
+    "$150\\ \\text{W}$",
+    "$1\\,500\\ \\text{W}$",
+    "$96\\,000\\ \\text{W}$"
+   ],
+   "question": "Nâng đều vật $100$ kg lên cao $12$ m trong $8$ s ($g = 10\\ \\text{m/s}^2$). Công suất trung bình của lực nâng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nâng đều nên lực nâng bằng trọng lượng; công suất trung bình $\\mathcal{P} = A/t$.</p><p class=\"text-base leading-relaxed my-2\">$F = mg = 100\\cdot 10 = 1000$ N; $A = Fh = 1000\\cdot 12 = 12\\,000$ J</p><p class=\"text-base leading-relaxed my-2\">$\\mathcal{P} = \\dfrac{A}{t} = \\dfrac{12\\,000}{8} = 1\\,500\\ \\text{W}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $12\\,000\\ \\text{W}$ là công $A$ (đơn vị J) chưa chia cho $t$; $150\\ \\text{W}$ $= 100\\cdot 12/8$ là quên nhân $g$ khi tính lực nâng; $96\\,000\\ \\text{W}$ $= 12\\,000\\cdot 8$ là nhân với $t$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532090,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 1,
+   "options": [
+    "$108\\ \\text{kW}$",
+    "$30\\ \\text{kW}$",
+    "$133\\ \\text{W}$",
+    "$30\\ \\text{W}$"
+   ],
+   "question": "Ô tô chạy đều $54\\ \\text{km/h}$, lực kéo của động cơ $2\\,000\\ \\text{N}$. Công suất tức thời của động cơ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ô tô chạy đều nên công suất tức thời $\\mathcal{P} = Fv$ với $v$ tính bằng m/s.</p><p class=\"text-base leading-relaxed my-2\">$v = 54\\ \\text{km/h} = 15\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">$\\mathcal{P} = Fv = 2000\\cdot 15 = 30\\,000\\ \\text{W} = 30\\ \\text{kW}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $108\\ \\text{kW}$ $= 2000\\cdot 54$ là dùng $v$ theo km/h chưa đổi sang m/s; $133\\ \\text{W}$ $\\approx 2000/15$ là chia thay vì nhân; $30\\ \\text{W}$ đúng chữ số nhưng sai bậc đơn vị ($30\\,000\\ \\text{W} = 30\\ \\text{kW}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532091,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "Về các đơn vị công suất và công, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$1\\ \\text{kW} = 10^{3}\\ \\text{W}$.",
+     "answer": true
+    },
+    {
+     "text": "$1\\ \\text{MW} = 10^{6}\\ \\text{W}$.",
+     "answer": true
+    },
+    {
+     "text": "$1\\ \\text{kWh} = 3{,}6\\cdot 10^{6}\\ \\text{J}$.",
+     "answer": true
+    },
+    {
+     "text": "$1\\ \\text{kWh} = 1000\\ \\text{W}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $1\\ \\text{kW} = 10^3\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $1\\ \\text{MW} = 10^6\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $1\\ \\text{kWh} = 1000\\ \\text{W}\\cdot 3600\\ \\text{s} = 3{,}6\\cdot 10^6\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. kWh là đơn vị của công, $1\\ \\text{kWh} = 3{,}6\\cdot 10^6\\ \\text{J}$; còn $1000\\ \\text{W} = 1\\ \\text{kW}$ là đơn vị công suất.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532092,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Công suất của động cơ, máy kéo",
+   "question": "Xét $P = F v$ với công suất cố định, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tăng gấp đôi vận tốc thì lực kéo giảm còn một nửa.",
+     "answer": true
+    },
+    {
+     "text": "Lực hợp với vận tốc góc $\\alpha$ thì $P = F v\\cos\\alpha$.",
+     "answer": true
+    },
+    {
+     "text": "Lực vuông góc với vận tốc thì $P = 0$.",
+     "answer": true
+    },
+    {
+     "text": "Công thức $P = F v$ dùng được mà không cần điều kiện gì về hướng của lực.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $P = Fv$ không đổi nên $v$ gấp đôi thì $F$ giảm còn một nửa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lực hợp với vận tốc góc $\\alpha$ thì $P = Fv\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\alpha = 90^\\circ$ thì $\\cos\\alpha = 0$ nên $P = 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P = Fv$ chỉ đúng khi lực cùng hướng vận tốc; khác hướng phải nhân thêm $\\cos\\alpha$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532093,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "3000",
+   "question": "Máy bơm nâng đều $600$ kg nước lên cao $10$ m trong $20$ s ($g = 10\\ \\text{m/s}^2$). Công suất trung bình của máy bơm bằng bao nhiêu oát?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy bơm nâng đều nên công bằng độ tăng thế năng: $A = mgh$; công suất trung bình $P = A/t$.</p><p class=\"text-base leading-relaxed my-2\">$A = 600\\cdot 10\\cdot 10 = 60\\,000\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$P = \\dfrac{60\\,000}{20} = 3000\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3000\\ \\text{W}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532094,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "2208",
+   "question": "Động cơ ghi $3$ mã lực Pháp ($1\\ \\text{CV} = 736\\ \\text{W}$). Công suất của nó bằng bao nhiêu oát?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi theo $1\\ \\text{CV} = 736\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">$P = 3\\cdot 736 = 2208\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2208\\ \\text{W}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532095,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "0,2",
+   "question": "Bóng đèn $40\\ \\text{W}$ bật liên tục $5$ giờ. Điện năng tiêu thụ bằng bao nhiêu kWh?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ $A = P t$; dùng kWh thì đổi $P = 40\\ \\text{W} = 0{,}04\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">$A = 0{,}04\\cdot 5 = 0{,}2\\ \\text{kWh}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}2\\ \\text{kWh}$.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1532096,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": "3",
+   "question": "Động cơ có công suất $6\\ \\text{kW}$ kéo vật đều với lực $2\\,000\\ \\text{N}$ cùng hướng chuyển động. Vận tốc của vật bằng bao nhiêu m/s?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực kéo cùng hướng chuyển động nên $P = Fv$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $P = 6\\ \\text{kW} = 6000\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">$v = \\dfrac{P}{F} = \\dfrac{6000}{2000} = 3\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3\\ \\text{m/s}$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538930,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "3,75",
+   "question": "Một vật chịu tác dụng của lực  $\\vec{F}$ không đổi có độ lớn 5 N theo hướng hợp với hướng chuyển động một góc 600. Biết rằng trong thời gian 4 giây vật đi được quãng đường là 6 m. Công suất trung bình của lực  $\\vec{F}$ trong thời gian trên bằng bao nhiêu oát?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực không đổi $A=Fs\\cos\\alpha$; công suất trung bình $\\mathcal{P}=\\dfrac{A}{t}$. Góc $\\alpha=60^\\circ$ (đề ghi 600 do mất ký hiệu độ).</p><p class=\"text-base leading-relaxed my-2\">$A=5\\cdot 6\\cdot\\cos 60^\\circ=15\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">$\\mathcal{P}=\\dfrac{A}{t}=\\dfrac{15}{4}=3{,}75\\ \\text{W}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3{,}75$ W.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538957,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 0,
+   "options": [
+    "270000 J.",
+    "125 J.",
+    "4500 J.",
+    "7500 J."
+   ],
+   "question": "Một con ngựa thực hiện công để kéo xe với công suất trung bình bằng 750 W. Công mà con ngựa thực hiện được trong 6 phút kéo xe là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất trung bình $P=\\dfrac At$ nên $A=Pt$, với $t$ tính bằng giây.</p><p class=\"text-base leading-relaxed my-2\">$t=6\\ \\text{phút}=360\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">$A=750\\cdot360=270\\,000\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $4500\\ \\text{J}=750\\cdot6$ là lấy $t=6$ chưa đổi phút ra giây; $125\\ \\text{J}=\\dfrac{750}{6}$ là chia thay vì nhân; $7500\\ \\text{J}$ ứng $t=10\\ \\text{s}$, không phải $360\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539290,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 1,
+   "options": [
+    "50 W.",
+    "25 W.",
+    "75 W.",
+    "100 W."
+   ],
+   "question": "#3 Một dây cáp sử dụng động cơ điện tạo ra một lực không đổi 50 N tác dụng lên vật và kéo vật đi đoạn đường dài 30 m trong thời gian 1 phút. Công suất của động cơ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực không đổi, cùng phương chuyển động nên công $A=Fs$; công suất trung bình là $P=\\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $A=50\\cdot 30=1500\\ \\text{J}$, $t=1\\ \\text{phút}=60\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P=\\dfrac{1500}{60}=25\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 50 W ứng với $\\dfrac{1500}{30}$, tức lấy nhầm 30 (là quãng đường tính bằng m) làm thời gian; 75 W và 100 W không bằng $\\dfrac{A}{t}=25\\ \\text{W}$ và còn lớn hơn cả $F\\cdot s/t$ dù đổi thời gian thế nào trong khoảng 1 phút.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539297,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": "5,0",
+   "question": "Một máy bay đang bay với tốc độ 250 m/s và động cơ sinh ra lực kéo 2.10<sup>6</sup> N để duy trì tốc độ này của máy bay. Công suất của động cơ máy bay là x.10<sup>8</sup> W. Giá trị x là bao nhiêu? (Kết quả làm tròn đến phần mười).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy bay bay đều nên công suất của động cơ tính theo lực kéo và tốc độ: $P = Fv$.</p><p class=\"text-base leading-relaxed my-2\">$P = Fv = 2\\cdot 10^{6}\\cdot 250 = 5\\cdot 10^{8}$ W.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x = 5{,}0$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1539904,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 1,
+   "options": [
+    "1800 W.",
+    "1000 W.",
+    "500 W.",
+    "3600 W."
+   ],
+   "question": "Con ngựa kéo xe chuyển động đều với vận tốc 18 km/h. Lực kéo là 200 N. Công suất của ngựa có thể nhận giá trị nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe chuyển động đều, lực kéo cùng phương với vận tốc nên công suất $P=Fv$ (đơn vị chuẩn: $v$ tính bằng m/s).</p><p class=\"text-base leading-relaxed my-2\">Đổi $v=18\\ km/h=\\dfrac{18}{3{,}6}=5$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$P=200\\cdot5=1000$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (3600 W) là $200\\cdot18$, quên đổi km/h sang m/s. C (500 W) và A (1800 W) không bằng $200\\cdot5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540070,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 0,
+   "options": [
+    "12000J.",
+    "200J.",
+    "260J.",
+    "0,3J."
+   ],
+   "question": "Một động cơ điện cung cấp công suất 200W cho một chi tiết máy. Trong 1 phút, công mà động cơ cung cấp cho chi tiết máy này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất $P=\\dfrac{A}{t}$ nên công $A=Pt$, với $t$ tính bằng giây.</p><p class=\"text-base leading-relaxed my-2\">Đổi $t=1$ phút $=60$ s, rồi $A=200\\cdot60=12000$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (200 J) là công trong 1 s, quên đổi phút sang giây. C (260 J) là $200+60$, cộng thay vì nhân. D (0,3 J) là $60/200$, chia ngược.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544667,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": 0,
+   "options": [
+    "$P=\\frac{A}{t}.$",
+    "$P=\\frac{t}{A}.$",
+    "$P=\\frac{A}{s}.$",
+    "$P=\\frac{s}{A}.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $A$ là công mà một lực đã sinh ra trong thời gian $ t$ để vật đi được quãng đường $ s.$ Công suất là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất là đại lượng đo bằng tỉ số giữa công thực hiện và thời gian thực hiện công đó.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $P=\\dfrac{A}{t}$, trong đó $A$ là công (J), $t$ là thời gian (s), $P$ là công suất (W).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544671,
+  "chu_de": "Công suất của động cơ, máy kéo",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Công suất của động cơ, máy kéo",
+   "answer": 1,
+   "options": [
+    "$36,8 kW.$",
+    "$37,3 kW.$",
+    "$50 kW.$",
+    "$50 W.$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị đo công suất ở nước Anh được kí hiệu là $.$ Nếu một chiếc máy có ghi $50 HP$ thì công suất của máy là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đơn vị mã lực (horsepower, kí hiệu HP) là đơn vị đo công suất dùng ở nước Anh. Quy đổi: $1\\,HP \\approx 745{,}7\\,W = 0{,}7457\\,kW$.</p><p class=\"text-base leading-relaxed my-2\">Công suất của máy: $P = 50\\,HP$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P = 50 \\cdot 0{,}7457\\,kW \\approx 37{,}3\\,kW$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: công suất của máy là $37{,}3\\,kW$, chọn đáp án B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544674,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ô tô, khối lượng là 4 tấn đang chuyển động đều trên con đường thẳng nằm ngang với vận tốc 10 m/s, với công suất của động cơ ô tô là 20 kW. Sau đó ô tộ tăng tốc, chuyển động nhanh dần đều và sau khi đi thêm được quãng đường 250 m vận tốc ô tô tăng lên đến 54 km/h. Lấy g = 10 m/s$^{2}$.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Gia tốc chuyển động của ô tô là $0,25 m/s^{2}.$",
+     "answer": true
+    },
+    {
+     "text": "Công suất tức thời của động cơ ở cuối quãng đường là 4500 W.",
+     "answer": false
+    },
+    {
+     "text": "Vận tốc trung bình của ô tô trên quãng đường là 12,5 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Công suất trung bình của động cơ ô tô trên quãng đường là 357000 W.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>Bước 1: Lực cản.</b> Khi ô tô chuyển động đều, lực kéo cân bằng lực cản: $F_{k0}=f$. Công suất $P=F_{k0}v_0$ nên $f=\\dfrac{P}{v_0}=\\dfrac{20000}{10}=2000\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\"><b>Bước 2: Gia tốc (ý a).</b> Đổi $v=54\\ \\text{km/h}=15\\ \\text{m/s}$. Áp dụng công thức độc lập thời gian cho chuyển động nhanh dần đều:</p><p class=\"text-base leading-relaxed my-2\">$v^2-v_0^2=2as$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=\\dfrac{v^2-v_0^2}{2s}=\\dfrac{15^2-10^2}{2\\cdot 250}=0{,}25\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Ý a) <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>Bước 3: Lực kéo khi tăng tốc.</b> Định luật II Newton theo chiều chuyển động: $F_k-f=ma$.</p><p class=\"text-base leading-relaxed my-2\">$F_k=f+ma=2000+4000\\cdot 0{,}25=3000\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\"><b>Bước 4: Công suất tức thời cuối quãng đường (ý b).</b></p><p class=\"text-base leading-relaxed my-2\">$P=F_k v=3000\\cdot 15=45000\\ \\text{W}$</p><p class=\"text-base leading-relaxed my-2\">Ý b) nêu $4500$ W nên <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>Bước 5: Vận tốc trung bình (ý c).</b> Với chuyển động nhanh dần đều:</p><p class=\"text-base leading-relaxed my-2\">$\\bar{v}=\\dfrac{v_0+v}{2}=\\dfrac{10+15}{2}=12{,}5\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Ý c) <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>Bước 6: Công suất trung bình (ý d).</b> Thời gian chuyển động: $t=\\dfrac{v-v_0}{a}=\\dfrac{15-10}{0{,}25}=20\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Công của lực kéo: $A=F_k s=3000\\cdot 250=750000\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình: $\\bar{P}=\\dfrac{A}{t}=\\dfrac{750000}{20}=37500\\ \\text{W}$</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $\\bar{P}=F_k\\bar{v}=3000\\cdot 12{,}5=37500\\ \\text{W}$. Ý d) nêu $357000$ W nên <b>Sai</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544678,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một người kéo đều thùng nước hết 16 s có khối lượng 12 kg từ giếng sâu 8 m. Lấy g = 10 m/s$^{2}$:</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công của người khi kéo đều thùng nước là 960 J.",
+     "answer": true
+    },
+    {
+     "text": "Công suất của người kéo là 90 W.",
+     "answer": false
+    },
+    {
+     "text": "Nếu dung mày để kéo thùng nước nói trên đi lên nhanh dần đều và thời gian kéo mất 2 s thì công suất là 627 W.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu suất của máy là 71,4%.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trọng lượng của thùng nước: $P = mg = 12 \\cdot 10 = 120\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\"><b>a)</b> Thùng được kéo đều nên lực kéo cân bằng với trọng lượng: $F = P = 120\\ \\text{N}$. Công của người: $A = F \\cdot h = 120 \\cdot 8 = 960\\ \\text{J}$. Khẳng định <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>b)</b> Công suất: $\\mathcal{P} = \\dfrac{A}{t} = \\dfrac{960}{16} = 60\\ \\text{W}$, không phải $90\\ \\text{W}$. Khẳng định <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>c)</b> Thùng đi lên nhanh dần đều từ trạng thái đứng yên, quãng đường $h = 8\\ \\text{m}$ trong $t = 2\\ \\text{s}$:</p><p class=\"text-base leading-relaxed my-2\">$h = \\dfrac{1}{2}at^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 8 = \\dfrac{1}{2}a \\cdot 2^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a = 4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Định luật II Newton (chiều dương hướng lên): $F' - P = ma$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F' = m(g + a) = 12 \\cdot 14 = 168\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Công: $A' = F' \\cdot h = 168 \\cdot 8 = 1344\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình: $\\mathcal{P}' = \\dfrac{A'}{t} = \\dfrac{1344}{2} = 672\\ \\text{W}$, không phải $627\\ \\text{W}$. Khẳng định <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\"><b>d)</b> Lấy công có ích là công nâng thùng lên độ cao $h$ (960 J) và công toàn phần là công cần thiết trong trường hợp nhanh dần đều (1344 J):</p><p class=\"text-base leading-relaxed my-2\">$H = \\dfrac{A_{\\text{ích}}}{A_{\\text{tp}}} = \\dfrac{960}{1344} \\approx 0{,}714 = 71{,}4\\%$. Khẳng định <b>Đúng</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544681,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "100",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một động cơ thực hiện 1000 J trong thời gian 10 giây. Công suất của động cơ là bao nhiêu W?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất được xác định bằng công thực hiện trong một đơn vị thời gian:</p><p class=\"text-base leading-relaxed my-2\">$P = \\dfrac{A}{t}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P = \\dfrac{1000}{10} = 100\\ \\text{W}$</p><p class=\"text-base leading-relaxed my-2\">Vậy công suất của động cơ là $100\\ \\text{W}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544682,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "8,66",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật khối lượng là 10 kg được kéo đều trên sàn bằng một lực F = 20 N hợp với phương ngang góc $.$ Nếu vật di chuyển 2 m trên sàn trong thời gian 4 s thì công suất của lực là bao nhiêu W? (kết quả làm tròn đến hai chữ số thập phân sau dấu phầy).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất của lực được tính theo công thức $P = \\dfrac{A}{t}$, trong đó công của lực không đổi là $A = F\\,s\\cos\\alpha$, với $\\alpha$ là góc giữa lực kéo và phương chuyển động (phương ngang).</p><p class=\"text-base leading-relaxed my-2\">Vì lực kéo không đổi và vật chuyển động thẳng đều trên sàn nên công suất là $P = \\dfrac{F\\,s\\cos\\alpha}{t} = F\\,v\\cos\\alpha$, với $v = \\dfrac{s}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ chuyển động: $v = \\dfrac{s}{t} = \\dfrac{2}{4} = 0{,}5\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đề bài bị mất giá trị góc $\\alpha$. Giả sử $\\alpha = 30^\\circ$ (giá trị thường gặp của dạng bài này): $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2} \\approx 0{,}866$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $P = 20 \\cdot 0{,}5 \\cdot 0{,}866 \\approx 8{,}66\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: công suất của lực xấp xỉ $8{,}66\\ \\text{W}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544683,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "5",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một gàu nước khối lượng 10 kg kéo cho chuyển động đều lên độ cao 5 m trong thời gian 1 phút 40 giây. Lấy $g = 10\\ \\text{m/s}^{2}$. Công suất của lực kéo là bao nhiêu W?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gàu nước chuyển động đều nên lực kéo cân bằng với trọng lực: $F = P = mg$. Lấy $g = 10\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Công của lực kéo khi nâng gàu lên độ cao $h$: $A = F \\cdot h = mgh$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $A = 10 \\cdot 10 \\cdot 5 = 500\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi thời gian: $t = 1\\ \\text{phút}\\ 40\\ \\text{s} = 100\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất của lực kéo: $\\mathcal{P} = \\dfrac{A}{t} = \\dfrac{500}{100} = 5\\ \\text{W}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544684,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_dap_an_qua_4_ky_tu"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "0.64",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một người nặng 60 kg leo lên 1 cầu thang. Trong 10 s người đó leo được 8 m tính theo phương thẳng đứng. Cho g = 10 m/s$^{2}$. Công suất người đó thực hiện được tính theo đơn vị HP (l HP = 746 W) là bao nhiêu? (kết quả làm tròn đến hai chữ số thập phân sau dấu phẩy).</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi người leo cầu thang đều, lực do người tác dụng có độ lớn bằng trọng lượng $P = mg$ và sinh công chống lại trọng lực. Công này bằng công suất nhân thời gian, nên ta tính công rồi suy ra công suất.</p><p class=\"text-base leading-relaxed my-2\">Công thực hiện để nâng người lên độ cao $h$: $A = mgh$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $A = 60 \\cdot 10 \\cdot 8 = 4800$ J.</p><p class=\"text-base leading-relaxed my-2\">Công suất: $P = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P = \\dfrac{4800}{10} = 480$ W.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang HP: $1$ HP $= 746$ W, nên $P = \\dfrac{480}{746} \\approx 0{,}6434$ HP.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P \\approx 0{,}64$ HP (làm tròn đến hai chữ số thập phân).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544685,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "600",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một học sinh của trung tâm thể dục thể thao thành phố Cần Thơ nâng tạ có khối lượng 80 kg lên cao 60 cm trong thời gian 0,8 s. Lấy g = 10m/s$^{2}$. Trong trường hợp này, học sinh đã hoạt động với công suất là bao nhiêu W? Lấy g = 10 m/s$^{2}$</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực nâng (thắng trọng lực) để đưa tạ lên đều độ cao $h$ là: $A = P\\cdot h = m g h$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $h = 60\\ \\text{cm} = 0{,}6\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $A = 80 \\cdot 10 \\cdot 0{,}6 = 480\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình của học sinh là: $P = \\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow P = \\dfrac{480}{0{,}8} = 600\\ \\text{W}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: học sinh đã hoạt động với công suất $600\\ \\text{W}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544686,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "400",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng m = 2 kg rơi tự do không vận tốc đầu từ độ cao h, lấy $g = 10\\ \\text{m/s}^{2}$. Công suất tức thời của trọng lực tại thời điểm 2 giây kể từ lúc bắt đầu chuyển động là bao nhiêu W?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương hướng xuống, vật rơi tự do không vận tốc đầu nên chỉ chịu tác dụng của trọng lực.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc của vật sau thời gian $t$: $v = gt$.</p><p class=\"text-base leading-relaxed my-2\">Công suất tức thời của trọng lực: $P = \\vec{F}\\cdot\\vec{v} = mg\\cdot v = mg\\cdot gt = mg^2t$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m = 2$ kg, $g = 10$ m/s², $t = 2$ s:</p><p class=\"text-base leading-relaxed my-2\">$P = 2\\cdot 10^2\\cdot 2 = 400$ W.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: công suất tức thời của trọng lực tại thời điểm $t = 2$ s là $400$ W.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1544687,
+  "chu_de": "Tính công suất trung bình và công suất tức thời",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính công suất trung bình và công suất tức thời",
+   "answer": "36",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Động cơ của một thang máy tác dụng lực kéo 20000 N để thang máy chuyển động thẳng lên trên trong 10 s và quãng đường đi được tương ứng là 18 m. Công suất trung bình của động cơ là bao nhiêu kW?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang máy chuyển động thẳng đều lên trên nên lực kéo của động cơ có phương trùng với phương chuyển động và cùng chiều với độ dịch chuyển. Công do lực kéo thực hiện là:</p><p class=\"text-base leading-relaxed my-2\">$A = F \\cdot s$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = 20000 \\cdot 18 = 360000\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình của động cơ là công thực hiện trong một đơn vị thời gian:</p><p class=\"text-base leading-relaxed my-2\">$\\mathscr{P} = \\dfrac{A}{t}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\mathscr{P} = \\dfrac{360000}{10} = 36000\\ \\text{W} = 36\\ \\text{kW}$</p><p class=\"text-base leading-relaxed my-2\">Vậy công suất trung bình của động cơ là $36$ kW.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

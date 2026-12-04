@@ -1,0 +1,456 @@
+[
+ {
+  "id": 1163465,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Công thức hỏng \"\\left((\\right)\"; nhiễu 2,5 cm không ứng lỗi nào; lời giải thiếu \"Sai vì\" và dòng chốt riêng. Thay 2,5 cm bằng 10 cm (lỗi coi cos π = 1).",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà có phương trình li độ $x=10\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)$ ($x$ tính bằng cm, $t$ tính bằng s). Li độ của chất điểm tại thời điểm $t = 0{,}25$ s là",
+   "options": [
+    "0.",
+    "10 cm.",
+    "5 cm.",
+    "-10 cm."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t$ vào phương trình $x = A\\cos(\\omega t + \\varphi)$ với $A = 10$ cm, $\\omega = 2\\pi$ rad/s, $\\varphi = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Pha tại $t = 0{,}25$ s: $2\\pi \\cdot 0{,}25 + \\dfrac{\\pi}{2} = \\pi$ rad, nên $x = 10\\cos\\pi = -10$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0 là khi bỏ $\\omega t$ hoặc bỏ pha ban đầu ($10\\cos\\dfrac{\\pi}{2} = 0$); 10 cm là khi coi $\\cos\\pi = 1$; 5 cm không ứng với pha $\\pi$ ($10\\cos\\pi = -10$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Bỏ quên $\\omega t$ hoặc pha ban đầu, còn $10\\cos\\dfrac{\\pi}{2}=0$.",
+    "B": "Nhầm dấu: $\\cos\\pi=-1$ chứ không phải $+1$.",
+    "C": "Không ứng với pha $\\pi$; $10\\cos\\pi=-10$ cm."
+   }
+  }
+ },
+ {
+  "id": 1163472,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Viết \"2s\", \"10s\" dính đơn vị và dấu cách trước \"?\".",
+  "moi": {
+   "question": "Một vật dao động điều hoà với biên độ 4 cm, chu kì 2 s. Quãng đường vật đi được trong 10 s đầu tiên bằng bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1163477,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số liệu và đơn vị gói trong một khối LaTeX (\"1,75 s\", \"16 cm/s\", \"$cm ?$\") làm dính chữ, dấu phẩy thập phân sai kiểu.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà dọc theo trục Ox có vận tốc bằng không tại hai thời điểm liên tiếp gần nhau nhất là $t_1 = 1{,}75$ s và $t_2 = 2{,}5$ s. Tốc độ trung bình trong khoảng thời gian đó là 16 cm/s. Ở thời điểm ban đầu $t = 0$, chất điểm cách gốc toạ độ một khoảng bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1163725,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình viết \"Acos\", đơn vị s nằm trong công thức.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x=A\\cos(\\omega t+\\varphi)$. Biết thời gian ngắn nhất vật đi từ vị trí $x=0$ đến li độ $x=\\dfrac{A\\sqrt2}{2}$ theo chiều âm là $\\dfrac{3}{4}$ s. Thời gian vật đi từ vị trí biên âm đến vị trí biên dương là bao nhiêu giây?"
+  }
+ },
+ {
+  "id": 1164814,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu C, D dùng li độ 6 cm không ứng lỗi nào. Thay bằng hai lỗi thật: quên đổi chiều vận tốc (−8 cm về VTCB) và quên nửa chu kì dư (8 cm ra biên).",
+  "moi": {
+   "options": [
+    "8 cm đang hướng về vị trí cân bằng.",
+    "- 8 cm đang hướng về vị trí biên.",
+    "- 8 cm đang hướng về vị trí cân bằng.",
+    "8 cm đang hướng về vị trí biên."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động tuần hoàn theo $T$, nên chỉ cần xét phần dư của $\\Delta t$; sau nửa chu kì vật ở vị trí đối xứng qua O và vận tốc đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">$T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{4\\pi} = 0{,}5$ s; $\\Delta t = 2{,}75$ s $= 5T + \\dfrac{T}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sau $5T$ vật trở lại $x = 8$ cm, $v \\gt 0$. Sau thêm $\\dfrac{T}{2}$: $x = -8$ cm, $v \\lt 0$, tức vật đang đi về biên âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 8 cm (A, D) bỏ qua nửa chu kì dư nên không đổi dấu li độ; $-8$ cm hướng về vị trí cân bằng (C) đổi dấu li độ nhưng quên vận tốc cũng đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi 2,75 s là số nguyên chu kì và lại đổi chiều chuyển động.",
+    "C": "Đổi dấu li độ sau nửa chu kì nhưng quên vận tốc cũng đổi chiều.",
+    "D": "Coi 2,75 s là số nguyên chu kì nên giữ nguyên trạng thái ban đầu."
+   }
+  }
+ },
+ {
+  "id": 1164823,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề lộ đáp số (\"<br>1,02m\" cuối đề); yêu cầu làm tròn \"lấy đến 2 chữ số thập phân\" chưa theo cách nói đề Bộ.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x=12\\cos\\left(50t-\\dfrac{\\pi}{2}\\right)$ (cm), $t$ tính bằng s. Quãng đường vật đi được trong khoảng thời gian $\\dfrac{\\pi}{12}$ s kể từ lúc $t=0$ là bao nhiêu mét (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1164929,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Dữ kiện thừa \"khối lượng m\" và \"Lấy π²=10\" không dùng tới; dấu trừ Unicode trong công thức.",
+  "moi": {
+   "question": "Một vật nhỏ dao động điều hoà theo phương ngang với tần số góc $\\omega$. Tại thời điểm $t = 0$, vật qua vị trí cân bằng theo chiều dương. Tại thời điểm $t = 0{,}95$ s, vận tốc $v$ và li độ $x$ của vật thoả mãn $v = -\\omega x$ lần thứ 5. Trong 10 s vật thực hiện được bao nhiêu dao động toàn phần?"
+  }
+ },
+ {
+  "id": 1166999,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Nhiễu 4,998 cm là lỗi để máy tính ở chế độ độ, ±2,5√2 là li độ ở t=0 và t=0,5 s — lỗi thật."
+ },
+ {
+  "id": 1167004,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt \"Chọn D.\" giữa đoạn, sau đó mới nêu nhiễu; dòng chốt phải ở cuối riêng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: biên độ $A=2$ cm; li độ cực đại tại $t=0{,}5$ s, cực tiểu tại $t=1{,}5$ s, hai thời điểm cách nhau nửa chu kì.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{T}{2}=1{,}5-0{,}5=1$ s nên $T=2$ s và $\\omega=\\dfrac{2\\pi}{T}=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0{,}5$ s vật ở biên dương nên pha bằng 0: $\\pi\\cdot 0{,}5+\\varphi=0$, suy ra $\\varphi=-\\dfrac{\\pi}{2}$ rad. Kiểm tra: $x(0)=0$ và $x$ đang tăng, khớp đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và C có $\\omega=2\\pi$ rad/s ứng với $T=1$ s, khác $T=2$ s; A có $\\varphi=+\\dfrac{\\pi}{2}$ nên lúc $t=0$ vật đi theo chiều âm, trái đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1167201,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý a, b gói \"6 cm\", \"12 cm\" trong LaTeX làm dính số với đơn vị; phương trình viết \"Acos\".",
+  "moi": {
+   "question": "Điểm M chuyển động tròn đều với tốc độ góc  $\\omega$  thì hình chiếu P của M trên trục Ox sẽ dao động điều hòa với phương trình có dạng:  $x=A\\cos(\\omega t+\\varphi)$ (cm).<br>Biết điểm M quay được 120 vòng trong 1 phút.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216202533-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Biên độ A của dao động điều hoà là 6 cm.",
+     "answer": true
+    },
+    {
+     "text": "Khi điểm M quay được một vòng thì quãng đường điểm P đi được là 12 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm ban đầu  $t_0=0$ , điểm M có hình chiếu P như hình vẽ. Pha dao động ban đầu của điểm P là  $\\varphi =\\frac{\\pi }{3}$  rad.",
+     "answer": true
+    },
+    {
+     "text": "Phương trình dao động điều hòa của điểm P trên Ox là  $x=6cos\\left(4\\pi t+\\frac{\\pi }{3}\\right)$  cm.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1167202,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Nội dung và đáp án đúng (A=12,5 cm, S_max trong T/6 bằng 12,5 cm) nhưng ảnh piston mang watermark trang khác — cần thầy quyết giữ ảnh (bản quyền) hay thay hình."
+ },
+ {
+  "id": 1170288,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý trạng thái ban đầu, bốn phương án cùng cấu trúc, nhiễu đổi dấu li độ và chiều."
+ },
+ {
+  "id": 1172882,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Thay t tính li độ, đáp án −6 cm khớp; nhiễu 3 cm là bỏ pha ban đầu, 6 cm là sai dấu cos π."
+ },
+ {
+  "id": 1172896,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Dữ kiện thừa (khối lượng 50 g, π²=10) không dùng; đơn vị gói trong LaTeX (\"8 cm\", \"5 Hz.\"), cuối câu \"?.\".",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà trên đoạn thẳng MN dài 8 cm với tần số 5 Hz. Khi $t=0$, chất điểm qua vị trí cân bằng theo chiều dương. Tại thời điểm $t=\\dfrac{1}{12}$ s, li độ của chất điểm có độ lớn bằng bao nhiêu cm?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ $A=\\dfrac{MN}{2}=4$ cm; $\\omega=2\\pi f=10\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Lúc $t=0$ qua VTCB theo chiều dương nên $x=4\\cos\\left(10\\pi t-\\dfrac{\\pi}{2}\\right)=4\\sin(10\\pi t)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=\\dfrac{1}{12}$ s: $x=4\\sin\\dfrac{5\\pi}{6}=4\\cdot 0{,}5=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 cm.</p>"
+  }
+ },
+ {
+  "id": 1224771,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lỗi chính tả \"Hình bền\", câu dẫn kết thúc bằng \"là.\" — đáp án A tự đọc hình khớp (mỗi ô π/3, φ=π/6).",
+  "moi": {
+   "question": "Một chất điểm dao động điều hòa quanh vị trí cân bằng O với chiều dài quỹ đạo L = 8 cm. Hình bên là đồ thị biểu diễn pha dao động của chất điểm theo thời gian t. Phương trình dao động của chất điểm là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218025330-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 1224778,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án trộn chữ trơn \"cos (πt +\" với LaTeX, \"biết\" viết thường đầu câu; đáp án A kiểm bằng t1+t3=1 s chỉ A thoả.",
+  "moi": {
+   "question": "Hình bên là đồ thị li độ $x$ theo thời gian $t$ của một vật dao động điều hoà. Biết $t_2=\\dfrac{t_1+t_3}{2}=\\dfrac{1}{2}$ s. Phương trình dao động của vật là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218026888-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "$x=5\\sqrt2\\cos\\left(\\pi t+\\dfrac{3\\pi}{4}\\right)$ cm.",
+    "$x=10\\cos\\left(2\\pi t+\\dfrac{3\\pi}{4}\\right)$ cm.",
+    "$x=5\\sqrt2\\cos\\left(\\pi t+\\dfrac{5\\pi}{6}\\right)$ cm.",
+    "$x=10\\cos\\left(2\\pi t-\\dfrac{5\\pi}{6}\\right)$ cm."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1227133,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý biên độ con lắc treo, nhiễu 3/2/1 cm là các lỗi cộng trừ độ biến dạng thật."
+ },
+ {
+  "id": 1228073,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu nhận biết pha ban đầu, nhiễu là các pha đặc biệt khác (0, π, π/2)."
+ },
+ {
+  "id": 1228169,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Khối lượng 2 kg thừa; ý c gọi \"con lắc\" trong khi bối cảnh là chất điểm; phương trình viết chữ trơn.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà có phương trình li độ $x = 20\\cos\\left(\\dfrac{\\pi}{3}t - \\dfrac{\\pi}{2}\\right)$ (cm), $t$ tính bằng giây.",
+   "statements": [
+    {
+     "text": "Biên độ dao động của chất điểm là 20 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ cực đại của chất điểm có giá trị là  $\\frac{20\\pi }{3}$  m/s.",
+     "answer": false
+    },
+    {
+     "text": "Vận tốc của chất điểm tại li độ x = 5 cm xấp xỉ là ±20,3 cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm t = 3,5 s, chất điểm có li độ x = -10 cm và đang chuyển động theo chiều dương.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 1228173,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình viết chữ trơn \"5cos ( 2πt +π)\"; đáp số 0,6 m đúng.",
+  "moi": {
+   "question": "Một vật dao động điều hoà theo phương trình $x = 5\\cos(2\\pi t + \\pi)$ (cm). Quãng đường vật đi được trong 3 dao động toàn phần là bao nhiêu mét (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 1228174,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình thừa ngoặc \"\\left(\\left(2\\pi t\\right)\\right)\".",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà theo phương trình $x=2\\cos(2\\pi t)$ ($x$ tính bằng cm, $t$ tính bằng s). Tại thời điểm $t=\\dfrac{1}{3}$ s, chất điểm có li độ bằng bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1228663,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý câu 3350 (biểu thức li độ); phương án C $x=A\\sin(\\omega t+\\varphi)$ cũng là dao động điều hoà nên đề có thể hai đáp án. Giữ 3350."
+ },
+ {
+  "id": 1228677,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng câu 1159379 (cùng phương trình 2cos(2πt+π/2), cùng t=0,25 s, đáp số −2 cm); giữ 1159379."
+ },
+ {
+  "id": 1231038,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Viết \"4cos\", \"2s\", \"theo đơn vị (cm)\" thừa.",
+  "moi": {
+   "question": "Một vật dao động điều hoà có phương trình $x=4\\cos\\left(5\\pi t-\\dfrac{\\pi}{3}\\right)$ (cm), $t$ tính bằng s. Li độ của vật tại thời điểm $t = 2$ s là bao nhiêu cm?"
+  }
+ },
+ {
+  "id": 1231349,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"lấy π2 = 10\" thừa và sai kí hiệu; ý a–c gói đơn vị trong LaTeX (\"10cm.\", \"10πHz.\"); lời giải ý d tách nhiều đoạn.",
+  "moi": {
+   "question": "Một vật dao động điều hoà theo phương trình $x=10\\cos\\left(10\\pi t-\\dfrac{\\pi}{3}\\right)$ ($x$ tính bằng cm, $t$ tính bằng s).",
+   "statements": [
+    {
+     "text": "Biên độ dao động của vật bằng 10 cm.",
+     "answer": true
+    },
+    {
+     "text": "Tần số dao động của vật bằng $10\\pi$ Hz.",
+     "answer": false
+    },
+    {
+     "text": "Tốc độ cực đại của vật là $100\\pi$ cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường vật đi được từ thời điểm $t_1$ = 0 đến $t_2$ = 1,2 s là 240 cm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">So với $x=A\\cos(\\omega t+\\varphi)$: $A=10$ cm, $\\omega=10\\pi$ rad/s, $T=\\dfrac{2\\pi}{\\omega}=0{,}2$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Biên độ $A=10$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $f=\\dfrac{\\omega}{2\\pi}=5$ Hz; $10\\pi$ là tần số góc (rad/s), không phải tần số.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v_{\\max}=A\\omega=10\\cdot 10\\pi=100\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta t=1{,}2$ s $=6T$, mỗi chu kì vật đi $4A$ nên $s=6\\cdot 4A=240$ cm.</p>"
+  }
+ },
+ {
+  "id": 1232563,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình vận tốc viết \"2πcosπt (cm/s)\" dính chữ; ý a, d thiếu dấu chấm và đơn vị trong LaTeX.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà có phương trình vận tốc $v=2\\pi\\cos(\\pi t)$ (cm/s). Gốc toạ độ ở vị trí cân bằng.",
+   "statements": [
+    {
+     "text": "Khi vật ở vị trí cân bằng, vận tốc của vật bằng 0.",
+     "answer": false
+    },
+    {
+     "text": "Pha ban đầu của dao động là  $\\varphi =0$ .",
+     "answer": false
+    },
+    {
+     "text": "Mốc thời gian được chọn vào lúc chất điểm ở vị trí biên dương.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm $t=\\dfrac{1}{2}$ s, li độ của vật là 2 cm.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1232829,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Hai nhiễu A, C (8cos(2,5πt ∓ π)) là cùng một hàm, nhiễu 8 cm không ứng lỗi đọc đồ thị; phương án viết \"8,0.cos\". Thay bằng lỗi đổi đơn vị và lỗi lấy 0,5 s làm chu kì.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hòa theo phương nằm ngang quanh vị trí cân bằng O, với biên độ A. Hình bên là đồ thị biểu diễn sự phụ thuộc của gia tốc a của chất điểm theo thời gian t. Lấy $\\pi^2 = 10$. Phương trình li độ dao động của chất điểm theo thời gian t (t tính bằng giây) là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218295714-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "$x=1{,}25\\cos(2\\pi t)$ (cm).",
+    "$x=12{,}5\\cos(2\\pi t+\\pi)$ (cm).",
+    "$x=3{,}125\\cos(4\\pi t)$ (cm).",
+    "$x=12{,}5\\cos(2\\pi t)$ (cm)."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$: đồ thị $a$–$t$ cùng chu kì với li độ, ngược pha với $x$; $a_{\\max}=\\omega^2A$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị: $a_{\\max}=5$ m/s²; $a=-5$ m/s² tại $t=0$, cực đại tại $t=0{,}5$ s nên $\\dfrac{T}{2}=0{,}5$ s, $T=1$ s, $\\omega=2\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$A=\\dfrac{a_{\\max}}{\\omega^2}=\\dfrac{5}{4\\pi^2}=\\dfrac{5}{40}=0{,}125$ m $=12{,}5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$, $a=-a_{\\max}$ nên $x=+A$, $\\varphi=0$: $x=12{,}5\\cos(2\\pi t)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}25$ cm là đổi sai $0{,}125$ m sang cm; $\\varphi=\\pi$ cho $a(0)=+5$ m/s², trái đồ thị; $3{,}125\\cos(4\\pi t)$ là lấy $0{,}5$ s làm cả chu kì ($\\omega=4\\pi$, $A=\\dfrac{5}{160}$ m).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đổi 0,125 m sang cm sai một bậc (1,25 cm thay vì 12,5 cm).",
+    "B": "Coi gia tốc cùng pha với li độ nên lấy φ = π.",
+    "C": "Lấy khoảng 0,5 s (nửa chu kì) làm cả chu kì nên ω = 4π, A = 3,125 cm."
+   }
+  }
+ },
+ {
+  "id": 1236306,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 0,5 cm và 1,5 cm không ứng lỗi nào; phương án ghi \"(cm)\". Thay bằng √3 cm (quên ωt) và 0 (bỏ pha ban đầu).",
+  "moi": {
+   "question": "Một vật dao động điều hòa có phương trình <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218425733-hinh-5.png\" alt=\"Hình 5\" class=\"eq\" style=\"width:170.8px;height:40px\" />. Li độ của vật tại thời điểm $t = 0{,}25$ s là",
+   "options": [
+    "$-1$ cm.",
+    "$\\sqrt{3}$ cm.",
+    "1 cm.",
+    "0."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t$ vào phương trình $x=2\\cos\\left(2\\pi t+\\dfrac{\\pi}{6}\\right)$ cm.</p><p class=\"text-base leading-relaxed my-2\">Pha tại $t=0{,}25$ s: $2\\pi\\cdot0{,}25+\\dfrac{\\pi}{6}=\\dfrac{2\\pi}{3}$ rad, nên $x=2\\cos\\dfrac{2\\pi}{3}=-1$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\sqrt3$ cm $=2\\cos\\dfrac{\\pi}{6}$ là li độ lúc $t=0$ (quên $\\omega t$); 1 cm $=2\\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{6}\\right)$ là nhầm dấu pha ban đầu; 0 $=2\\cos\\dfrac{\\pi}{2}$ là bỏ pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên $\\omega t$, tính li độ lúc $t=0$: $2\\cos\\dfrac{\\pi}{6}=\\sqrt3$ cm.",
+    "C": "Nhầm dấu pha ban đầu: $2\\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{6}\\right)=1$ cm.",
+    "D": "Bỏ pha ban đầu: $2\\cos\\dfrac{\\pi}{2}=0$."
+   }
+  }
+ },
+ {
+  "id": 1236317,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý b mất kí hiệu π (\"/6 rad\") nên không đọc được.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Biên độ dao động của vật là 4 cm.",
+     "answer": true
+    },
+    {
+     "text": "Pha ban đầu của dao động là $\\dfrac{\\pi}{6}$ rad.",
+     "answer": false
+    },
+    {
+     "text": "Chiều dài quỹ đạo chuyển động của vật là 4 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tại thời điểm t = 1 s, vật cách vị trí cân bằng một đoạn <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218427894-hinh-16.png\" alt=\"Hình 16\" class=\"eq\" style=\"width:60px;height:19.6px\" />",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1238750,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Đề lẫn hình đồ thị sóng (hinh-31) và đoạn \"Câu 2: Một sóng cơ truyền trên sợi dây…\" của câu khác; cần gỡ ảnh — ngoài phạm vi sửa chữ. Bốn ý tự giải khớp đáp án (d sai vì pha đúng là +π/2)."
+ }
+]

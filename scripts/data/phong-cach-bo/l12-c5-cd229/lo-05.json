@@ -1,0 +1,716 @@
+[
+ {
+  "id": 465936,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "4,6",
+   "question": "Để đo thể tích máu của bệnh nhân, người ta tiêm vào máu của bệnh nhân một lượng dung dịch chứa đồng vị phóng xạ  ${}_{24}^{51}{Cr}$  có chu kì bán rã 27,7 ngày. Thể tích của dung dịch là không đáng kể so với thể tích máu của người. Độ phóng xạ của dung dịch tiêm vào bằng 5 mCi  $(1Ci=3,7\\times 10^{10} Bq).$  Sau khi tiêm 72 giờ, lấy ra 10 ml máu của người bệnh và đo độ phóng xạ thì thu được kết quả là 0,01 mCi. Thể tích máu của người bệnh đo được từ phương pháp này là bao nhiêu lít? (Làm tròn kết quả đến chữ số hàng phần chục)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ của lượng Cr trong cơ thể sau 72 giờ: $H' = H_0\\cdot 2^{-t/T}$, rồi chia cho độ phóng xạ trên mỗi ml máu để được thể tích máu.</p><p class=\"text-base leading-relaxed my-2\">$H' = 5\\cdot 2^{-\\frac{72}{27{,}7\\cdot 24}} \\approx 4{,}638$ mCi.</p><p class=\"text-base leading-relaxed my-2\">Độ phóng xạ trong $1$ ml máu: $h = \\dfrac{0{,}01}{10} = 10^{-3}$ mCi/ml.</p><p class=\"text-base leading-relaxed my-2\">$V = \\dfrac{H'}{h} = \\dfrac{4{,}638}{10^{-3}} \\approx 4638$ ml $\\approx 4{,}6$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4,6 lít</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 523836,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$N=N_0\\left(1−2^{−\\frac{t}{T}}\\right)$",
+    "$N=N_02^{\\frac{t}{T}}$",
+    "$N=N_0\\left(1−2^{\\frac{t}{T}}\\right)$",
+    "$N=N_02^{−\\frac{t}{T}}$"
+   ],
+   "question": "Một chất phóng xạ có chu kì bán rã T, ban đầu có N0 hạt nhân. Sau khoảng thời gian t, số hạt nhân của chất đó chưa bị phân rã là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân chưa phân rã là số hạt nhân còn lại; mỗi chu kì $T$ giảm một nửa nên $\\dfrac{t}{T}$ chu kì giảm $2^{t/T}$ lần.</p><p class=\"text-base leading-relaxed my-2\">$N=N_0\\cdot2^{-t/T}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $N_0-N$, số hạt đã phân rã. B có mũ dương nên $N\\gt N_0$, vô lí vì hạt nhân chỉ giảm. C $=N_0(1-2^{t/T})\\lt0$ (vì $2^{t/T}\\gt1$), cho số hạt âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 523844,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Trong lĩnh vực y học, đồng vị phóng xạ  ${}_{53}^{131}I$ , với chu kỳ bán rã 8 ngày, được sử dụng rộng rãi trong điều trị các bệnh liên quan đến ung thư tuyến giáp. Giả sử một bệnh nhân trong liệu trình điều trị nhận được liều thuốc chứa  ${}_{53}^{131}I$ với độ phóng xạ H0 = 5.10<sup>15</sup> Bq tại thời điểm mẫu thuốc vừa được sản xuất.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044616682-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$ là $10^{-6}$ s‒1.",
+     "answer": true
+    },
+    {
+     "text": "Số hạt nhân của chất phóng xạ tại thời điểm ban đầu là 5.10<sup>21</sup> hạt.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số giữa số hạt nhân  ${}_{53}^{131}I$ còn lại và số hạt nhân  ${}_{53}^{131}I$ đã phân rã sau 24 ngày kể từ khi bệnh nhân nhận liều thuốc trên là 7.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng chất phóng xạ còn lại trong cơ thể bệnh nhân bị giảm đi e lần (với e là cơ số tự nhiên) sau 11,75 ngày.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">$\\lambda =\\frac{ln2}{T}=\\frac{ln2}{8.24.60.60}\\approx 10^{−6}s^{−1}$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\frac{H_0}{\\lambda }=\\frac{5.10^{15}}{10^{−6}}\\approx 5.10^{21}$  hạt</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">$\\frac{N}{\\Delta N}=\\frac{N_0.2^{−\\frac{t}{T}}}{N_0\\left(1−2^{−\\frac{t}{T}}\\right)}=\\frac{2^{−\\frac{t}{T}}}{1−2^{−\\frac{t}{T}}}=\\frac{2^{−\\frac{24}{8}}}{1−2^{−\\frac{24}{8}}}=\\frac{1}{7}$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">$\\frac{m}{m_0}=2^{−\\frac{t}{T}}\\Rightarrow e^{−1}=2^{\\frac{−t}{8}}\\Rightarrow t\\approx 11,54$  ngày</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 571237,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "0,4",
+   "question": "Đồng vị phóng xạ  ${}_{84}^{210}{Po}$  phân rã α, biến đổi thành hạt nhân X bền với chu kì bán rã là T. Ban đầu (t = 0), một mẫu có chứa cả hạt nhân  ${}_{84}^{210}{Po}$  và hạt nhân X. Biết hạt nhân X sinh ra được giữ lại hoàn toàn trong mẫu. Tại thời điểm $t_1$, tỉ số giữa số hạt nhân X trong mẫu và số hạt nhân  ${}_{84}^{210}{Po}$  còn lại là 3. Tại thời điểm $t_2$ = 4t1, tỉ số giữa số hạt nhân X trong mẫu và số hạt nhân  ${}_{84}^{210}{Po}$ còn lại là 5. Tỉ số giữa số hạt nhân  ${}_{84}^{210}{Po}$  và số hạt nhân X ban đầu là bao nhiêu? (làm tròn kết quả đến chữ số hàng phần mười).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau thời gian $t$: $N_{Po}=N_0\\,a$ với $a=2^{-t/T}$; hạt X trong mẫu $=N_{X0}+N_0(1-a)$ (X sinh ra được giữ lại hoàn toàn).</p><p class=\"text-base leading-relaxed my-2\">Đặt $x=\\dfrac{N_{X0}}{N_0}$. Tại $t_1$: $\\dfrac{x+1-a}{a}=3$, tức $x=4a-1$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_2=4t_1$ (khi đó $a\\to a^4$): $\\dfrac{x+1-a^4}{a^4}=5$, tức $x=6a^4-1$.</p><p class=\"text-base leading-relaxed my-2\">Cân bằng hai biểu thức của $x$: $4a-1=6a^4-1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a^3=\\dfrac{2}{3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a\\approx 0{,}8736$.</p><p class=\"text-base leading-relaxed my-2\">$x=4a-1\\approx 2{,}494$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{N_{0}}{N_{X0}}=\\dfrac{1}{x}\\approx 0{,}401$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}4$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 573612,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "1,56",
+   "question": "Trong một phòng thí nghiệm hạt nhân, các nhà khoa học sử dụng đồng vị bền  ${}_{25}^{55}{Mn}$  để nghiên cứu sự phân rã hạt nhân. Họ tiến hành chiếu một chùm nơtron vào một mẫu mangan  ${}_{25}^{55}{Mn}$  để tạo ra đồng vị phóng xạ  ${}_{25}^{56}{Mn}$ . Sau khi quá trình bắn phá hoàn tất, tỉ lệ giữa số nguyên tử  ${}_{25}^{56}{Mn}$  so với  ${}_{25}^{55}{Mn}$  là 10-8. Đồng vị  ${}_{25}^{56}{Mn}$  có chu kỳ bán rã là 2,5 giờ và phát ra tia β- được ứng dụng trong y học để đo lường liều phóng xạ. Sau 15 giờ kể từ khi quá trình bắn phá kết thúc, tỉ số giữa nguyên tử của hai loại hạt trên là x.10-10. Giá trị của x là bao nhiêu? (làm tròn kết quả đến chữ số phần trăm).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau khi ngừng bắn phá, ${}_{25}^{55}Mn$ bền nên số hạt không đổi; ${}_{25}^{56}Mn$ phân rã: $N=N_0\\,2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{15}{2{,}5}=6$ nên số hạt ${}_{25}^{56}Mn$ giảm $2^{6}=64$ lần.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số mới $=10^{-8}\\cdot 2^{-6}=1{,}5625\\cdot 10^{-10}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x=1{,}56$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 574044,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$N=N_0e^{-\\lambda t}$ .",
+    "$N=N_0\\lambda^{-et}$ .",
+    "$N=N_0e^{\\lambda t}$ .",
+    "$N=N0\\lambda^{et}$ ."
+   ],
+   "question": "Chất phóng xạ  $X$  có hằng số phóng xạ  $\\lambda$ . Ban đầu  $(t=0)$ , một mẫu có  $N_0$  hạt nhân  $X$ . Tại thời điểm  $t$ , số hạt nhân  $X$  còn lại trong mẫu là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: số hạt nhân chưa phân rã giảm theo hàm mũ với thời gian, $N = N_0 e^{-\\lambda t}$ ($\\lambda \\gt 0$).</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 0$ phải có $N = N_0$, và khi $t$ tăng $N$ phải giảm nên số mũ phải âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($N_0 e^{\\lambda t}$) có số mũ dương, khi đó $N$ tăng theo $t$, trái bản chất phân rã. B và D viết $\\lambda^{-et}$, $\\lambda^{et}$ (cơ số là $\\lambda$, số mũ chứa $e$) là sai hàm: cơ số mũ phải là $e$, còn $\\lambda$ nằm ở số mũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 575018,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 3,
+   "options": [
+    "$\\frac{m_0}{32}$ .",
+    "$\\frac{m_0}{4}$ .",
+    "$\\frac{m_0}{16}$ .",
+    "$\\frac{m_0}{8}$ ."
+   ],
+   "question": "Một lượng chất phóng xạ nguyên chất ban đầu có khối lượng  $m_0$ . Sau 3 chu kì bán rã khối lượng chất phóng xạ còn lại là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau mỗi chu kì bán rã, khối lượng chất phóng xạ còn lại giảm một nửa: $m = m_0 \\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t = 3T$: $m = m_0 \\cdot 2^{-3} = \\dfrac{m_0}{8}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($m_0/4$) là khối lượng còn lại sau 2 chu kì, đếm thiếu 1 chu kì. C ($m_0/16$) là sau 4 chu kì, đếm thừa 1. A ($m_0/32$) là sau 5 chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 575950,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Cảm biến báo khói ion hoá (Hình vẽ) sử dụng đồng vị phóng xạ  $\\alpha$  Americium  ${}_{95}^{241}Am$  với chu kì bán rã 432,6 năm, lấy một năm bằng 365,25 ngày. Một lượng nhỏ  ${}_{95}^{241}Am$  được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hoá không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion ở đó sẽ kết hợp với những phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện có cường độ giảm đến một mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo kêu lên. Để đảm bảo an toàn cho người sử dụng, độ phóng xạ tối đa của<br>lượng  ${}_{95}^{241}Am$  đặt trong cảm biến là  $29,6kBq$ . Cảm biến sẽ ngừng hoạt động ngay sau khi độ phóng xạ của lượng  ${}_{95}^{241}Am$  còn lại chỉ bằng 68 Bq .<br>Hình vẽ - Cảm biến báo khói<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045367423-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Thời gian hoạt động tối đa của cảm biến khói này là 4200 năm.",
+     "answer": false
+    },
+    {
+     "text": "Phương trình phóng xạ tương ứng là  ${}_{95}^{241}Am\\rightarrow {}_{93}^{237}Np+{}_2^4\\alpha$ .",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng tối đa của  ${}_{95}^{241}Am$  đặt trong cảm biến là  $0,013.10^{−3} g$ .",
+     "answer": false
+    },
+    {
+     "text": "Hằng số phóng xạ của  ${}_{95}^{241}Am$  là  $5,08.10^{−11}s^{−1}$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Áp dụng công thức  $H=H_0.2^{−\\frac{t}{T}}\\Rightarrow \\frac{68}{29,6.10^3}=2^{−\\frac{t}{432,6}}$ .</p><p class=\"text-base leading-relaxed my-2\">Từ đó suy ra  $t=−432,6.log_2\\left(\\frac{68}{29600}\\right)\\approx 3792$  (năm).</p><p class=\"text-base leading-relaxed my-2\">Thời gian hoạt động tối đa khoảng 3792 năm, không phải 4200 năm</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Theo định luật bảo toàn số khối và điện tích cho phản ứng phân rã  $\\alpha$   $\\left({}_2^4He\\right)$ :</p><p class=\"text-base leading-relaxed my-2\">Số khối hạt nhân con:  $A=241−4=237$ . Điện tích hạt nhân con:  $Z=95−2=93$  (Nguyên tố Neptunium-Np).</p><p class=\"text-base leading-relaxed my-2\">Phương trình là:  ${}_{95}^{241}Am\\rightarrow {}_{93}^{237}Np+{}_2^4\\alpha .\\Rightarrow$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Đổi chu kì bán rã ra đơn vị giây:</p><p class=\"text-base leading-relaxed my-2\">$T=432,6.365,25.24.3600\\approx 1,365.10^{10}s$ .</p><p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ:  $\\lambda =\\frac{ln2}{T}=\\frac{ln2}{1,365.10^{10}}\\approx 5,08.10^{−11}s^{−1}$ .</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Khối lượng tối đa tương ứng với độ phóng xạ ban đầu  $H_0=29,6kBq=29600Bq$ .</p><p class=\"text-base leading-relaxed my-2\">Từ  $H_0=\\lambda \\frac{m_0}{A}N_A\\Rightarrow m_0=\\frac{H_0.A}{\\lambda .N_A}=\\frac{29600.241}{5,077.10^{−11}.6,022.10^{23}}\\approx 2,33.10^{−7} g.$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 575958,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "41,4",
+   "question": "Dược chất phóng xạ FDG có thành phần là đồng vị  ${}_9^{18}F$  với chu kì bán rã là 110 phút, được sử dụng trong chụp ảnh cắt lớp PET. Dược chất này được sản xuất bằng cách bắn phá vào các hạt đồng vị  ${}_8^{18}O$  nhờ một loại hạt được tăng tốc bằng máy gia tốc. Trước khi chụp ảnh cắt lớp PET, bệnh nhân sẽ được tiêm liều lượng dược chất FDG để đảm bảo độ phóng xạ trên mỗi kg cân nặng là  $0,1mCi$  không đổi. Hai bệnh nhân cùng cân nặng, cùng sử dụng FDG trong cùng một đợt sản xuất, nhưng được tiêm ở 2 thời điểm cách nhau 55 phút. Bệnh nhân hai phải tiêm lượng FDG nhiều hơn bệnh nhân một bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng phần mười)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bệnh nhân cần cùng số hạt nhân phóng xạ khi tiêm, mà nồng độ hạt nhân trong dược chất giảm theo $C=C_0 2^{-t/T}$, nên lượng dược chất cần tiêm tỉ lệ nghịch với $C$.</p><p class=\"text-base leading-relaxed my-2\">Sau $\\Delta t=55$ phút: $\\dfrac{C_2}{C_1}=2^{-55/110}=2^{-0{,}5}=\\dfrac{1}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{V_2}{V_1}=\\dfrac{C_1}{C_2}=\\sqrt2$, nên bệnh nhân hai tiêm nhiều hơn $(\\sqrt2-1)\\cdot 100\\%\\approx 41{,}42\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $41{,}4\\%$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 578824,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "7,58",
+   "question": "Đồng vị phóng xạ  ${}_{84}^{210}Po$  phân rã , biến thành đồng vị bền  ${}_{82}^{206}Pb$  với chu kỳ bán rã 138 ngày. Ban đầu có môt mẫu ${}_{84}^{210}Po$ tinh khiết. Tại thời điểm khảo sát $t_1$, tỉ số hạt  được tạo ra gấp 3 lần số hạt nhân  ${}_{84}^{210}Po$  còn lại. Sau thời gian $t_2$ = t1 + 152 ngày, tỉ số của hạt  được tạo ra gấp bao nhiêu lần số hạt nhân  ${}_{84}^{210}Po$  còn lại? làm tròn kết quả đến chữ số phần trăm).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045404474-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra khi sinh ra 1 hạt  $\\alpha$  là   $\\frac{N_\\alpha}{N_{Po}}=2^{t/T}-1$</p><p class=\"text-base leading-relaxed my-2\">Lúc đầu:  $\\frac{N_\\alpha}{N_{Po}}=2^{t_1/T}-1=3\\rightarrow 2^{\\frac{t_1}{T}}=4$</p><p class=\"text-base leading-relaxed my-2\">Lúc sau:  $\\frac{N_\\alpha}{N_{Po}}=2^{t_2/T}-1=2^{\\frac{t_1}{T}}.2^{\\frac{152}{138}}-1=7,58$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 579731,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "415,2 ngày.",
+    "276,8 ngày.",
+    "321,4 ngày.",
+    "219,4 ngày."
+   ],
+   "question": "Đồng vị phóng xạ  ${}_{84}^{210}{Po}$  có chu kì bán rã là 138,4 ngày. Xét một mẫu chất đang chứa $N_0$  hạt nhân  ${}_{84}^{210}{Po}$  (tại thời điểm ban đầu). Sau bao lâu kể từ thời điểm ban đầu thì tỉ số giữa số hạt nhân  ${}_{84}^{210}{Po}$  đã phân rã thành hạt nhân khác và số hạt nhân  ${}_{84}^{210}{Po}$  còn lại bằng 3?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng định luật phóng xạ vì số hạt nhân Po giảm theo quy luật mũ với chu kì bán rã $T$: $N=N_0\\cdot 2^{-t/T}$, nên số hạt đã phân rã là $N_0-N$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số phân rã/còn lại: $\\dfrac{N_0-N}{N}=\\dfrac{N_0}{N}-1=3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{N_0}{N}=2^{t/T}=4$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{t}{T}=2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=2T=2\\cdot 138{,}4=276{,}8$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 415,2 ngày là $3T$; khi $t=3T$ còn $\\frac18$ số hạt, đã phân rã $\\frac78$, tỉ số là 7 chứ không phải 3. 219,4 và 321,4 ngày không đúng vì $2^{t/T}$ tương ứng là 3 và 5, không bằng 4.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 580326,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Trong y học, người ta có thể điều trị bệnh ung thư tuyến giáp bằng iodine phóng xạ. Iodine phóng xạ có thể tiêu diệt các tế bào tạo nên tuyến giáp và ung thư tuyến giáp. Một bệnh nhân đang được điều trị bằng  ${}_{53}^{131}I$  - một chất phóng xạ có chu kỳ bán rã là T  $=$ 8 ngày. Khi  ${}_{53}^{131}I$ phân rã, nó phát ra bức xạ beta và chuyển thành khí xenon (Xe). Biết khối lượng mol của  ${}_{53}^{131}I$  là M $=$  131 g/mol.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$  là  $\\lambda$   $=$  1. ${10}^{-6}s^{-1}$ .",
+     "answer": true
+    },
+    {
+     "text": "Khi một hạt nhân  ${}_{53}^{131}I$  phóng xạ  $\\beta^-$ ,  sản phẩm phân rã là một hạt nhân có 54 proton và 54 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Một bệnh nhân được điều trị bằng  ${}_{53}^{131}I$  với liều 7,4. ${10}^9$  Bq. Sau 12 ngày, lượng  ${}_{53}^{131}I$  còn lại trong cơ thể bệnh nhân là 2,62. ${10}^9$  Bq",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng  ${}_{53}^{131}I$  với liều 7,4. ${10}^9$  Bq là 2,52. ${10}^{-6}$  gam.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{8\\cdot 86400}\\approx 1{,}0\\cdot 10^{-6}\\ s^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. ${}_{53}^{131}I\\to {}_{54}^{131}Xe+\\beta^-$: sản phẩm có $54$ proton và $131-54=77$ neutron, chứ không phải 54 neutron.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H=H_0 2^{-t/T}=7{,}4\\cdot 10^{9}\\cdot 2^{-12/8}\\approx 2{,}62\\cdot 10^{9}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N=\\dfrac{H_0}{\\lambda}\\approx 7{,}38\\cdot 10^{15}$ hạt, nên $m=\\dfrac{N}{N_A}M\\approx \\dfrac{7{,}38\\cdot 10^{15}}{6{,}022\\cdot 10^{23}}\\cdot 131\\approx 1{,}6\\cdot 10^{-6}$ g, chứ không phải $2{,}52\\cdot 10^{-6}$ g.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 581830,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Sau một vụ thử hạt nhân, người ta phát hiện đồng vị phóng xạ  ${}_{53}^{131}I$  phát tán vào khí quyển. Chất này có thể lắng đọng xuống đất, nhiễm vào cỏ và nguồn nước. Một nông trại nuôi bò có những con bò không may ăn phải cỏ bị nhiễm đồng vị phóng xạ này và rồi sữa bò bị nhiễm phóng xạ. Giả sử, sau một vụ thử hạt nhân, người ta đo được độ phóng xạ của  ${}_{53}^{131}I$  trong sữa bò tại trang trại là 2850 Bq/lít. Biết rằng chu kỳ bán rã của  ${}_{53}^{131}I$ là 8,02 ngày và giới hạn an toàn cho mức phóng xạ trong sữa là 185 Bq/lít.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$ là  $\\lambda =1.{10}^{-6} s^{-1}$ .",
+     "answer": true
+    },
+    {
+     "text": "Số proton của đồng vị phóng xạ  ${}_{53}^{131}I$  là 53.",
+     "answer": true
+    },
+    {
+     "text": "Nếu một người uống sữa chứa  ${}_{53}^{131}I$ có mức phóng xạ vượt ngưỡng an toàn, đồng vị này có thể tích tụ trong tuyến giáp và gây nguy cơ ung thư.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để sữa bò tại trang trại đạt mức an toàn cho phép là 20 ngày đêm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$T=8{,}02$ ngày; $H_0=2850$ Bq/lít; ngưỡng an toàn $185$ Bq/lít.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\frac{\\ln 2}{T}=\\frac{0{,}693}{8{,}02\\cdot24\\cdot3600}\\approx 1\\cdot10^{-6}\\ s^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Kí hiệu ${}_{53}^{131}I$ cho biết số hiệu nguyên tử $Z=53$, tức hạt nhân có 53 proton.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. I-131 phóng xạ $\\beta^-$ và $\\gamma$, iodine tích tụ ở tuyến giáp nên bức xạ có thể gây đột biến DNA và tăng nguy cơ ung thư tuyến giáp.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ $H=H_0\\,2^{-t/T}$: $185=2850\\cdot2^{-t/8{,}02}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=8{,}02\\log_2\\frac{2850}{185}\\approx 31{,}6$ ngày, tức cần khoảng 32 ngày chứ không phải 20 ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 581836,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "62",
+   "question": "Ban đầu ( $t=0$ ), mẫu polonium  ${}_{84}^{210}{Po}$  nguyên chất có số hạt là  $N_0$ . Tỉ số khối lượng của  ${}_{82}^{206}{Pb}$  và  ${}_{84}^{210}{Po}$  trong mẫu chất tại t = 828 ngày là bao nhiêu (làm tròn đến hàng đơn vị)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: số hạt nhân Po còn lại sau thời gian t là N_Po = N₀·2^(−t/T); số hạt nhân Pb tạo thành N_Pb = N₀ − N_Po; tỉ số khối lượng xấp xỉ bằng tỉ số (số hạt × số khối): m_Pb/m_Po = (N_Pb·A_Pb)/(N_Po·A_Po).</p><p class=\"text-base leading-relaxed my-2\">Thay số: t/T = 828/138 = 6 → N_Po = N₀/2⁶ = N₀/64; N_Pb = N₀·63/64; A_Pb = 206, A_Po = 210 → m_Pb/m_Po = (63/64·206)/(1/64·210) = (63·206)/210.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: m_Pb/m_Po ≈ 61,83 ≈ 62 (làm tròn đến hàng đơn vị). Đáp số: 62.</p><p class=\"text-base leading-relaxed my-2\">Số hạt  ${}_{84}^{210}{Po}$  còn lại là  $N_1=N_02^{-\\frac{t}{T}}=N_0.2^{-\\frac{828}{138}}=\\frac{N_0}{64}$</p><p class=\"text-base leading-relaxed my-2\">Số hạt  ${}_{82}^{206}{Pb}$  tạo thành là  $N_2=N_0\\left(1-2^{-\\frac{t}{T}}\\right)=N_0\\left(1-2^{-\\frac{828}{138}}\\right)=\\frac{63}{64}N_0$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Ta có:  $N=\\frac{m}{M}N_A\\rightarrow m=\\frac{N.M}{N_A}$</p><p class=\"text-base leading-relaxed my-2\">Tỉ số khối lượng của  ${}_{82}^{206}{Pb}$  và  ${}_{84}^{210}{Po}$  trong mẫu chất tại t = 828 ngày là</p><p class=\"text-base leading-relaxed my-2\">$\\frac{m_2}{m_1}=\\frac{N_2M_{Pb}}{N_1M_{Po}}=\\frac{\\frac{63}{64}N_0.206}{\\frac{1}{64}N_0.210}=61,8\\approx 62$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 584227,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 2,
+   "options": [
+    "2000.",
+    "2024.",
+    "2144.",
+    "2500."
+   ],
+   "question": "Caesium 137 là chất phóng xạ được thoát ra khỏi nhà máy điện nguyên tử Chernobyl do sự cố phóng xạ xảy ra vào năm 1986. Chu kì bán rã của Caesium 137 là  $28 năm$ . Ngay sau vụ nổ, người ta đo được độ phóng xạ cách nhà máy  $30 km$  là  $50 kBq$  trên mỗi mét vuông. Hỏi vào năm nào thì độ phóng xạ này giảm còn  $1 kBq$  trên mỗi mét vuông?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo quy luật mũ $H=H_0\\cdot2^{-t/T}$, nên $t=T\\log_2\\dfrac{H_0}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$t=28\\cdot\\log_2 50\\approx28\\cdot5{,}64\\approx158$ năm.</p><p class=\"text-base leading-relaxed my-2\">Năm cần tìm: $1986+158=2144$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2000 ứng với $t=14$ năm, khi đó $H=50\\cdot2^{-0{,}5}\\approx35$ kBq. 2024 ứng với $t=38$ năm, $H\\approx19{,}5$ kBq. 2500 ứng với $t=514$ năm, $H$ gần bằng 0. Cả ba đều không bằng 1 kBq.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 585118,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$78,0 g$ .",
+    "$29,3 g$ .",
+    "205 g.",
+    "$9,75 g$ ."
+   ],
+   "question": "Ban đầu có  $234g {}_{53}^{131}I$  nguyên chất với chu kì bán rã là 8 ngày. Sau 24 ngày thì khối lượng  ${}_{53}^{131}I$  còn lại trong mẫu là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất phóng xạ giảm theo quy luật hàm mũ nên khối lượng còn lại sau thời gian $t$ là $m=m_0\\,2^{-t/T}$, với $T$ là chu kì bán rã.</p><p class=\"text-base leading-relaxed my-2\">Số chu kì đã trôi qua: $\\dfrac{t}{T}=\\dfrac{24}{8}=3$.</p><p class=\"text-base leading-relaxed my-2\">$m=234\\cdot 2^{-3}=\\dfrac{234}{8}=29{,}25\\ \\text{g}\\approx 29{,}3\\ \\text{g}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (78,0 g) là $234/3$, tức chia cho số chu kì thay vì chia cho $2^3$; C (205 g) gần bằng $234-29{,}25=204{,}75\\ \\text{g}$ là khối lượng đã phân rã chứ không phải khối lượng còn lại; D (9,75 g) là $234/24$, chia cho số ngày thay vì cho $2^{t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 587106,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "27,3%.",
+    "18,75%.",
+    "21%.",
+    "15,6%."
+   ],
+   "question": "Một loại thực phẩm đóng gói được xử lý bằng đồng vị phóng xạ  ${}_{27}^{60}{Co}$  để tiêu diệt vi khuẩn và kéo dài thời gian bảo quản. Ban đầu, lượng  ${}_{27}^{60}{Co}$  trong gói thực phẩm chiếm 75% tổng số nguyên tử coban, còn lại 25% là đồng vị bền  ${}_{27}^{59}{Co}$ . Biết chu kỳ bán rã của  ${}_{27}^{60}{Co}$  là 5,3 năm. Sau 15,9 năm, so với tổng lượng coban còn lại, phần trăm lượng  ${}_{27}^{60}{Co}$  phóng xạ chiếm<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045510172-hinh-14.jpg\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có:  $\\frac{N_{01}}{N_{02}}=\\frac{75}{25}=3$</p><p class=\"text-base leading-relaxed my-2\">Chỉ có  ${}_{27}^{60}{Co}$  phóng xạ thành hạt khác, số hạt  ${}_{27}^{60}{Co}$  còn lại sau 15,9 năm là:  $N_1=N_{01}.2^{-t♀}=0,125.N_{01}$</p><p class=\"text-base leading-relaxed my-2\">$\\frac{N_1}{{N_1+N}_{02}}=\\frac{0,125}{0,125+\\frac{1}{3}}=27,3\\%$</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 589485,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "0,154.",
+    "0,503.",
+    "0,143.",
+    "0,284."
+   ],
+   "question": "Hạt nhân  ${}_{84}^{210}{Po}$  phóng xạ  $\\alpha$  tạo thành hạt nhân  ${}_{82}^{206}{Pb}$  bền. Ban đầu có một mẫu chất trong đó chứa cả hạt nhân  ${}_{84}^{210}{Po}$  và hạt nhân  ${}_{82}^{206}{Pb}$ . Biết hạt nhân  ${}_{82}^{206}{Pb}$  sinh ra được giữ lại hoàn toàn trong mẫu. Tại thời điểm $t_1$, tỉ số giữa số hạt nhân  ${}_{82}^{206}{Pb}$  và số hạt nhân  ${}_{84}^{210}{Po}$  còn lại trong mẫu là 1. Tại thời điểm $t_2$ = 3,52t1, tỉ số giữa số hạt nhân  ${}_{82}^{206}{Pb}$  và số hạt nhân  ${}_{84}^{210}{Po}$  còn lại trong mẫu là 7. Tỉ số giữa số hạt nhân  ${}_{82}^{206}{Pb}$  và số hạt nhân  ${}_{84}^{210}{Po}$  có trong mẫu chất ban đầu xấp xỉ bằng",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $x=N_{0,\\text{Pb}}/N_{0,\\text{Po}}$ là tỉ số ban đầu cần tìm. Sau thời gian $t$, số hạt Po còn lại là $N_0 2^{-t/T}$; số hạt Pb mới sinh ra bằng số hạt Po đã phân rã nên Pb tổng cộng là $N_{0,\\text{Pb}}+N_{0,\\text{Po}}(1-2^{-t/T})$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số Pb/Po tại thời điểm $t$ bằng $r$ thì $x+1-2^{-t/T}=r\\,2^{-t/T}$, tức $(x+1)\\,2^{t/T}=r+1$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1$ ($r=1$): $(x+1)\\,2^{t_1/T}=2$ (1).</p><p class=\"text-base leading-relaxed my-2\">Tại $t_2=3{,}52t_1$ ($r=7$): $(x+1)\\,2^{t_2/T}=8$ (2).</p><p class=\"text-base leading-relaxed my-2\">Chia (2) cho (1): $2^{(t_2-t_1)/T}=4$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{2{,}52\\,t_1}{T}=2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{t_1}{T}=\\dfrac{50}{63}$.</p><p class=\"text-base leading-relaxed my-2\">Thay vào (1): $x+1=\\dfrac{2}{2^{50/63}}\\approx 1{,}154$, vậy $x\\approx 0{,}154$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm lại: $(1{,}154)\\cdot 2^{3{,}52\\cdot 50/63}=1{,}154\\cdot 6{,}93\\approx 8$, khớp (2).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,503), C (0,143), D (0,284) không đúng vì với $x=0{,}154$ cả hai điều kiện tỉ số bằng 1 và bằng 7 đều thoả, còn các giá trị này không thoả (1) và (2) cùng lúc với $t_2=3{,}52t_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 590942,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "1,25 g.",
+    "2,5 g.",
+    "5 g.",
+    "0,625 g."
+   ],
+   "question": "Một mẫu phóng xạ  ${}_{88}^{226}{Ra}$  có chu kì bán rã là 1600 năm. Ban đầu  $(t=0)$ , mẫu  ${}_{88}^{226}{Ra}$  tinh khiết có khối lượng 10 g. Sau 4800 năm, khối lượng chất phóng xạ  ${}_{88}^{226}{Ra}$  còn lại trong mẫu này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại là $m=m_0\\,2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Số chu kì: $\\dfrac{t}{T}=\\dfrac{4800}{1600}=3$.</p><p class=\"text-base leading-relaxed my-2\">$m=10\\cdot 2^{-3}=\\dfrac{10}{8}=1{,}25\\ \\text{g}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (2,5 g) là $10/4$, ứng với 2 chu kì; C (5 g) là $10/2$, ứng với 1 chu kì; D (0,625 g) là $10/16$, ứng với 4 chu kì. Đề cho 4800 năm đúng 3 chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 592546,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Để xác định máu trong cơ thể một bệnh nhân, bác sĩ tiêm vào máu người đó  $10 cm^3$  một dung dịch chứa  ${}_{11}^{24}Na$  có chu kì bán rã 15 giờ với nồng độ  $10^{−3}$  mol/lít.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Số mol  ${}_{11}^{24}Na$  đã đưa vào trong máu bệnh nhân là  $n=10^{−5}$  mol",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng  ${}_{11}^{24}Na$  đã đưa vào trong máu bệnh nhân là  $m_0=2,4.10^{−4}\\left(g\\right)$ .",
+     "answer": true
+    },
+    {
+     "text": "Sau 6 giờ lượng chất phóng xạ  ${}_{11}^{24}Na$  còn lại trong máu bệnh nhân là  $m=1,8.10^{−4}\\left(g\\right)$",
+     "answer": false
+    },
+    {
+     "text": "Sau 6 giờ người ta lấy ra  $10 cm^3$  máu bệnh nhân và đã tìm thấy  $1,5.10^{−8}$  mol của chất  ${}_{11}^{24}Na$ . Giả thiết rằng chất phóng xạ được phân bố trong toàn bộ thể tích máu bệnh nhân. Thể tích máu trong cơ thể bệnh nhân là  $V=5$  lít.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">− Áp dụng công thức tính số mol là khối lượng của lượng chất: $n=\\frac{m}{M}$</p><p class=\"text-base leading-relaxed my-2\">−  Khối lượng chất phóng xạ còn lại sau thời gian t:  $m=m_0.2^{−\\frac{t}{T}}$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Số mol đã đưa vào máu bệnh nhân:</p><p class=\"text-base leading-relaxed my-2\">$n=10.10^{−3}.10^{−3}=10^{−5}\\left(mol\\right)$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Khối lượng Na đã đưa vào máu bệnh nhân:</p><p class=\"text-base leading-relaxed my-2\">$m=nM=10^{−5}.24=2,4.10^{−4}\\left(g\\right)$</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Sau 6 giờ lượng chất phóng xạ  ${}_{11}^{24}Na$  còn lại trong máu bệnh nhân là:</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}m=m_0.2^{−\\frac{t}{T}}=2,4.10^{−4}.2^{−\\frac{6}{15}}\\approx 1,82.10^{−4}\\left(g\\right)$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Số mol Na còn lại sau 6h là:  $n^/=\\frac{m}{M}=\\frac{2,4.10^{−4}.2^{−\\frac{6}{15}}}{24}\\left(mol\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Vậy thể tích máu của bênh nhân là:</p><p class=\"text-base leading-relaxed my-2\">$V^/=\\frac{n^/.V_0}{n_0}=\\frac{\\frac{2,4.10^{−4}.2^{−\\frac{6}{15}}}{24}}{1,5.10^{−8}}\\approx 5,05.10^3\\left(cm^3\\right)=5,05\\left(ℓit\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 594385,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "12",
+   "question": "Tại một thời điểm, mẫu chất phóng xạ A có chu kì bán rã là 2 ngày và có 6,4.10<sup>11</sup> hạt nhân nguyên tử trong mẫu. Mẫu chất phóng xạ B có chu kì bán rã là 3 ngày và có 16.10<sup>10</sup> hạt nhân nguyên tử trong mẫu. Sau bao nhiêu ngày nữa thì số hạt nhân nguyên tử chưa phóng xạ của hai mẫu đó bằng nhau?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt chưa phân rã của mỗi mẫu giảm theo định luật phóng xạ $N=N_0\\cdot2^{-\\frac{t}{T}}$; đặt hai số hạt bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">$6{,}4\\cdot10^{11}\\cdot2^{-\\frac t2}=1{,}6\\cdot10^{11}\\cdot2^{-\\frac t3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2^{\\frac t2-\\frac t3}=\\dfrac{6{,}4\\cdot10^{11}}{1{,}6\\cdot10^{11}}=4=2^{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac t6=2$, tức $t=12$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 12 ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 595377,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "0,081  $s^{-1}$ .",
+    "0,173  $s^{-1}$ .",
+    "0,231  $s^{-1}$ .",
+    "0,058  $s^{-1}$ ."
+   ],
+   "question": "Hình bên là một kỹ sư đang dùng máy thu (ống Geiger - Muller) để xác định số lượng hạt α được phát ra từ một nguồn phóng xạ X. Biết trong 2 giây đầu, máy đếm được có 3 hạt α được phát ra; trong 15 giây tiếp theo, máy đếm được có thêm 12 hạt α nữa được phát ra. Hằng số phóng xạ của chất phóng xạ X xấp xỉ bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045616029-hinh-12.webp\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt $\\alpha$ đếm được bằng số hạt nhân đã phân rã: $\\Delta N=N_0\\left(1-e^{-\\lambda t}\\right)$. Máy đếm mọi hạt phát ra trong khoảng đo nên dùng tỉ số giữa hai lần đếm để khử $N_0$.</p><p class=\"text-base leading-relaxed my-2\">Trong 2 s đầu: $N_0\\left(1-e^{-2\\lambda}\\right)=3$. Trong $2+15=17$ s đầu: $N_0\\left(1-e^{-17\\lambda}\\right)=3+12=15$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac{1-e^{-2\\lambda}}{1-e^{-17\\lambda}}=\\frac{3}{15}=\\frac15$</p><p class=\"text-base leading-relaxed my-2\">Giải số (phương trình siêu việt): $\\lambda\\approx0{,}081\\ \\text{s}^{-1}$; kiểm lại: $\\frac{1-e^{-0{,}162}}{1-e^{-1{,}377}}\\approx\\frac{0{,}1496}{0{,}7479}\\approx0{,}200$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: thay $\\lambda=0{,}173$ thì tỉ số $\\approx0{,}309$; thay $\\lambda=0{,}231$ thì $\\approx0{,}377$; thay $\\lambda=0{,}058$ thì $\\approx0{,}175$; đều khác $0{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 595387,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "138",
+   "question": "Một phòng thí nghiệm, ban đầu mua về một mẫu polonium có chứa 2,1 g  ${}_{84}^{210}{Po}$ . Các hạt nhân  ${}_{84}^{210}{Po}$  phóng xạ  $\\alpha$  và biến thành hạt nhân X. Biết rằng trong 1 năm sau đó nó tạo ra 0,0084 mol khí He. Lấy 1 năm = 365 ngày. Chu kì bán rã của  ${}_{84}^{210}{Po}$  là bao nhiêu ngày (làm tròn kết quả đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045617128-hinh-18.png\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử  ${}_{84}^{210}{Po}$  tại thời điểm ban đầu:</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\frac{m_0}{A}.N_A=\\frac{2,1}{210}.6,02.{10}^{23}=6,02.{10}^{21}$  nguyên tử.</p><p class=\"text-base leading-relaxed my-2\">Số nguyên tử  ${}_2^4{He}$  được tạo thành trong 1 năm:</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=n.N_A=0,0084.6,02.{10}^{23}=5,0568.{10}^{21}$  nguyên tử.</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Số nguyên tử  ${}_2^4{He}$  được tạo thành bằng số nguyên tử  ${}_{84}^{210}{Po}$  đã phân rã:</p><p class=\"text-base leading-relaxed my-2\">$\\Delta N=N_0-N=N_0\\left(1-2^{-\\frac{t}{T}}\\right)$    $T=\\frac{-t}{{log}_2\\left(\\left(1-\\frac{\\Delta N}{N_0}\\right)\\right)}=\\frac{-365}{{log}_2\\left(\\left(1-\\frac{5,0568.{10}^{21}}{6,02.{10}^{21}}\\right)\\right)}\\approx 138$  ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 598415,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "20",
+   "question": "Lúc ban đầu  $(t=0)$ , một mẫu phóng xạ nguyên chất có khối lượng 40 mg. Chu kì bán rã của chất phóng xạ trong mẫu là 10 giờ. Sau thời gian mấy giờ thì khối lượng chất phóng xạ còn lại chưa phân rã trong mẫu là 10 mg?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $m=m_0\\,2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$10=40\\cdot2^{-t/10}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow2^{-t/10}=\\dfrac14=2^{-2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{t}{10}=2$.</p><p class=\"text-base leading-relaxed my-2\">$t=2T=20\\ \\text{giờ}$ (khối lượng giảm còn $\\dfrac14$ sau hai chu kì).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $20$ giờ</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 601192,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "6,25",
+   "question": "Để điều trị ung thư tuyến giáp, bác sĩ đã đưa một liều dược chất phóng xạ chứa 25 mg iodine  ${}_{53}^{131}I$  vào cơ thể một bệnh nhân. Biết rằng iodine  ${}_{53}^{131}I$  là chất phóng xạ β- có chu kỳ bán rã là 8 ngày. Khối lượng iotdine<br>${}_{53}^{131}I$ còn lại trong cơ thể bệnh nhân này sau 16 ngày kể từ khi được điều trị là bao nhiêu mg?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $m=m_0\\,2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac tT=\\dfrac{16}{8}=2$ nên $m=25\\cdot2^{-2}=6{,}25\\ \\text{mg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $6{,}25$ mg</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 605169,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "question": "Các tính chất bán rã của phóng xạ được ứng dụng để chế tạo Pin hạt nhân. Gần đây các nhà khoa học Trung Quốc phát triển pin hạt nhân đầu tiên trên thế giới dựa trên đồng vị carbon  ${}_6^{14}C$ , pin có thể hoạt động hàng thế kỷ mà không cần sạc. Pin thường được sử dụng cho các nhiệm vụ đòi hỏi yêu cầu cao như thiết bị y tế đặc biệt như máy tạo nhịp tim, tàu vũ trụ, các thiết bị hoạt động trong môi trường khắc nghiệt như biển sâu hay vùng cực. Biết  ${}_6^{14}C$  có chu kì bán rã là 5730 năm, 1 năm  $=365$  ngày và giả sử lượng  ${}_6^{14}C$  ban đầu đưa vào pin có độ phóng xạ là 10 mCi .",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân  ${}_6^{14}C$  phóng xạ ra hạt  $\\beta^−$ và biến đổi thành hạt nhân  ${}_7^{14}{}N$ .",
+     "answer": true
+    },
+    {
+     "text": "Hằng số phóng xạ của  ${}_6^{14}C$  là  $1,2\\cdot 10^{−4} s^{−1}$ .",
+     "answer": false
+    },
+    {
+     "text": "Lấy khối lượng hạt nhân  ${}_6^{14}C$  bằng số khối, khối lượng ban đầu của  ${}_6^{14}C$  được cho vào pin hạt nhân là  $2,24mg$ .",
+     "answer": true
+    },
+    {
+     "text": "Độ phóng xạ của  ${}_6^{14}C$  trong pin giảm đi  $2,5\\%$  sau thời gian 120 năm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\beta^-$ làm Z tăng 1, A giữ nguyên: ${}_6^{14}C$</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow{}_{-1}^{0}e+{}_7^{14}N$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\lambda=\\dfrac{\\ln2}{T}=\\dfrac{\\ln2}{5730\\cdot365\\cdot24\\cdot3600}\\approx3{,}84\\cdot10^{-12}\\ s^{-1}$, chứ không phải $1{,}2\\cdot10^{-4}\\ s^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H_0=10\\cdot10^{-3}\\cdot3{,}7\\cdot10^{10}=3{,}7\\cdot10^8$ Bq, $N_0=\\dfrac{H_0}{\\lambda}\\approx9{,}646\\cdot10^{19}$ hạt, $m_0=\\dfrac{N_0}{N_A}\\cdot14\\approx2{,}24\\cdot10^{-3}$ g $=2{,}24$ mg.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Sau 120 năm: $\\dfrac{H}{H_0}=2^{-120/5730}\\approx0{,}9856$ nên độ phóng xạ chỉ giảm khoảng $1{,}44\\%$. Muốn giảm $2{,}5\\%$ cần $t=5730\\log_2\\dfrac{1}{0{,}975}\\approx209$ năm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 605996,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 1,
+   "options": [
+    "$4,48 g$ .",
+    "$17,92 g$ .",
+    "$8,96 g$ .",
+    "$35,84 g$ ."
+   ],
+   "question": "Ban đầu một mẫu chất phóng xạ nguyên chất có khối lượng  $m_0$ , chu kì bán rã của chất này là 3,8 ngày. Sau 11,4 ngày khối lượng của chất phóng xạ còn lại là  $2,24 g$ . Giá trị của  $m_0$  là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại sau thời gian $t$: $m=m_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac tT=\\dfrac{11{,}4}{3{,}8}=3$ chu kì.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{m_0}{2^3}=\\dfrac{m_0}{8}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_0=8m=8\\cdot2{,}24=17{,}92$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $4{,}48=2\\cdot2{,}24$ ứng với $1$ chu kì. Sai vì C: $8{,}96=4\\cdot2{,}24$ ứng với $2$ chu kì.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $35{,}84=16\\cdot2{,}24$ ứng với $4$ chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 606041,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "1,9",
+   "question": "Hình bên mô tả sơ đồ hoạt động đơn giản hóa của cảm biến báo khói ion hóa. Nguồn phóng xạ  $\\alpha$  americium  ${}_{95}^{241}Am$  có hằng số phóng xạ  $5,081.10^{−11} s^{−1}$  được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hóa không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong nà y sẽ kết hợp với những phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo cháy. Sau khi sử dụng 12 năm, độ phóng xạ của nguồn americium  ${}_{95}^{241}Am$  trong cảm biến giảm đi bao nhiêu phần trăm so với độ phóng xạ ban đầu lúc mới mua (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045747008-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{H}{H_0}=e^{−\\lambda t}=e^{−5.081\\cdot 10^{−11}\\cdot 12.265,25.24.60.60}\\approx 0,981=98,1\\%=100\\%−1,9\\%$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 608049,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "$8,8\\cdot 10^{−10} s^{−1}$ .",
+    "$0,028 s^{−1}$ .",
+    "25 năm.",
+    "50 năm."
+   ],
+   "question": "Đồ thị hình bên biểu diễn khối lượng của mẫu chất phóng xạ X thay đổi theo thời gian. Cho biết 1 năm  $=365$  ngày. Hằng số phóng xạ của chất X là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045764633-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ $\\lambda=\\frac{\\ln2}{T}$, với $T$ là thời gian để khối lượng chất phóng xạ giảm một nửa; đọc $T$ trên đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng giảm từ $100$ g còn $50$ g tại $t=25$ năm, nên $T=25$ năm $=25\\cdot365\\cdot24\\cdot3600\\approx7{,}88\\cdot10^{8}$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\frac{\\ln2}{7{,}88\\cdot10^{8}}\\approx8{,}8\\cdot10^{-10}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}028\\ \\text{s}^{-1}\\approx\\frac{\\ln2}{25}$ là chưa đổi năm ra giây; 25 năm và 50 năm có đơn vị thời gian, không phải đơn vị của hằng số phóng xạ ($\\text{s}^{-1}$): 25 năm là chu kì bán rã, còn 50 năm là $2T$ (thời gian để còn $\\frac14$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 612022,
+  "chu_de": "Định luật phóng xạ và chu kì bán rã",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": "45,5",
+   "question": "Với xạ hình tuyến giáp, người ta dùng đồng vi  ${}_{58}^{131}I$ , là chất phóng xạ beta và có chu kì bán rã là 8 ngày. Bệnh nhân dùng biện pháp xạ hình cần cách li 7 ngày và người chăm bệnh nhân nên đứng xa 2 m khi không cần thiết. Sau 7 ngày thì số phân rã trong mỗi giây của hạt nhân  ${}_{58}^{131}I$  đã giảm bao nhiêu phần trăm so với lúc đầu? (Kết quả được làm tròn đến một chữ số thập phân).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo quy luật: $H=H_0\\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=7$ ngày, $T=8$ ngày: $\\dfrac{H}{H_0}=2^{-7/8}\\approx 0{,}545$.</p><p class=\"text-base leading-relaxed my-2\">Phần trăm giảm: $\\dfrac{H_0-H}{H_0}=1-0{,}545=0{,}455=45{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $45{,}5$ (%).</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

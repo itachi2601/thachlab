@@ -1,0 +1,731 @@
+[
+ {
+  "id": 600510,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "0,62",
+   "question": "Một xilanh kín hình trụ chiều cao h, tiết diện S đặt thẳng đứng. Xilanh được chia thành hai phần nhờ một pit-tông cách nhiệt khối lượng m. Khí trong hai phần là cùng loại ở cùng nhiệt độ 27 °C và có khối lượng là $m_1$, m2 với $m_2$ = 2m1. Pittông cân bằng khi ở cách đáy dưới đọan $h_2$ = 3h/5 . Để pit-tông cách đều hai đáy xilanh thì người ta phải rút bớt Δm khí  ở phần hai đồng thời nung nóng phần này lên đến 35 °C (phần một giữ ở nhiệt độ không đổi). Tỉ số Δm/m1 bằng bao nhiêu (làm tròn kết quả đến chữ  số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045690355-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí hai phần cùng loại, cùng nhiệt độ: $p = \\dfrac{mRT}{\\mu V}$. Gọi $S$ là tiết diện, $V = Sh_i$, chiều cao toàn bộ là $h$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái đầu ($T = 27 + 273 = 300$ K): phần dưới cao $\\dfrac{3h}{5}$, phần trên cao $\\dfrac{2h}{5}$. Đặt $k = \\dfrac{RT_0}{\\mu S h}$ với $T_0 = 300$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1 = \\dfrac{m_1}{2/5}k = 2{,}5\\,m_1k$, $p_2 = \\dfrac{2m_1}{3/5}k = \\dfrac{10}{3}m_1k$</p><p class=\"text-base leading-relaxed my-2\">Pit-tông cân bằng: $p_2 - p_1 = \\dfrac{mg}{S}$ nên $\\dfrac{mg}{S} = \\dfrac{5}{6}m_1k$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái sau: pit-tông ở giữa, phần trên (300 K) có $p_1' = \\dfrac{m_1}{1/2}k = 2m_1k$; phần dưới còn khối lượng $2m_1 - \\Delta m$, nhiệt độ $T = 35 + 273 = 308$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2' = p_1' + \\dfrac{mg}{S} = \\dfrac{17}{6}m_1k$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow (2m_1 - \\Delta m)\\cdot\\dfrac{308}{300}\\cdot 2k = \\dfrac{17}{6}m_1k$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{\\Delta m}{m_1} = 2 - \\dfrac{17}{6}\\cdot\\dfrac{300}{616} \\approx 0{,}62$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}62$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 603574,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "3,51",
+   "question": "Bơm tay xe đạp bao gồm một ống chứa, pitton, tay cầm để kéo, đẩy pitton và các van một chiều. Các van một chiều chỉ cho phép không khí di chuyển theo một hướng nhất định. Ống bơm có dạng hình trụ tròn, thành mỏng cách nhiệt, bán kính đáy 2 cm. Chiều cao từ mặt dưới của pitton khi pitton ở vị trí cao nhất đến đáy ống bơm là 50 cm. Khi tay bơm lên cao nhất, van đầu vào mở không khí vào bên trong ống có áp suất bằng $10^{5}$ Pa, nhiệt độ 35 °C. Từ vị trí cao nhất, khi tay bơm bắt đầu đi xuống thì van đầu vào đóng và khi pitton đi được một đoạn 35 cm thì van đầu ra bắt đầu mở, lúc này nhiệt độ của khí trong xilanh là 51 °C. Giả sử khí không bị rò rỉ ở các van. Van đầu ra bắt đầu mở khi áp suất khí tác dụng lên nó bằng X.105 Pa.<br>Giá trị của X bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045728398-hinh-19.jpg\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì nhiệt độ độ của khí trong ống thay đổi, áp dụng phương trình trạng thái:</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}\\frac{pV}{T}=\\frac{p^/V^/}{T^/}\\Leftrightarrow \\frac{10^5.S.50}{35+273}=\\frac{p^/.S.15}{51+273}\\Rightarrow p^/\\approx 3,51.10^5\\left(Pa\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 606045,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "1,8",
+   "question": "Một bình chứa khí nén ở áp suất  $15,0MPa$ . Sau một thời gian sử dụng, khối lượng của bình giảm đi  $1,2 kg$  và áp suất của khí trong bình khi đó là  $5,0MPa$ . Coi khí trong bình là khí lí tưởng và nhiệt độ là không đổi. Khối lượng khí trong bình ban đầu bằng bao nhiêu kg (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ và thể tích bình không đổi nên $p\\sim m$: $\\dfrac{p_2}{p_1}=\\dfrac{m_2}{m_1}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{5{,}0}{15{,}0}=\\dfrac{m_1-1{,}2}{m_1}$ nên $m_1=1{,}8$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,8 kg.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 606773,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "$15dm^3$ .",
+    "$24dm^3$ .",
+    "$67dm^3$ .",
+    "$85dm^3$ ."
+   ],
+   "question": "Tại một bệnh viện, khí oxygen được đựng trong các bình chứa có áp suất 65 atm và nhiệt độ  $15^{^{\\circ}}C.1dm^3$  khí oxygen trong bình sẽ chiếm thể tích bao nhiêu nếu được đưa ra ngoài môi trường phòng có nhiệt độ  $24^{^{\\circ}}C$  và áp suất 1 atm ?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí oxygen không đổi, chỉ thay đổi $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T$ tính bằng kelvin: $T_1=15+273=288$ K, $T_2=24+273=297$ K.</p><p class=\"text-base leading-relaxed my-2\">$V_2=\\dfrac{p_1V_1T_2}{p_2T_1}=\\dfrac{65\\cdot 1\\cdot 297}{1\\cdot 288}\\approx 67\\ dm^3$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: kết quả tính ra $67\\ dm^3$ nên $15$, $24$ và $85\\ dm^3$ đều không khớp; $15$ và $24$ chỉ là các nhiệt độ trong đề, còn $85$ không ra từ phép tính nào ở đây. Nếu quên đổi sang kelvin (dùng $15$ và $24$ trực tiếp) sẽ được $\\dfrac{65\\cdot 24}{15}=104\\ dm^3$, cũng sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 606785,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "2,7",
+   "question": "Một vận động viên leo núi trong mỗi nhịp thở luôn luôn hít vào  $2,5 g$  không khí. Biết khối lượng riêng của không khí ở điều kiện tiêu chuẩn (áp suất  $101,3kPa$ , nhiệt độ  $0^{^{\\circ}}C$  ) là  $1,29 kg/m^3$ . Khi vận động viên leo đến nơi tại đó không khí có áp suất  $69,8kPa$ , nhiệt độ  $−10^{^{\\circ}}C$  thì thể tích không khí mà người ấy hít vào trong mỗi nhịp thở là bao nhiêu lít? (làm tròn kết quả đến chữ số hàng phần chục)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích khí ở điều kiện tiêu chuẩn: $V_0=\\dfrac{m}{D}=\\dfrac{2{,}5}{1{,}29}\\approx1{,}938$ lít.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng $\\dfrac{p_0V_0}{T_0}=\\dfrac{pV}{T}$ với $T_0=273$ K, $T=263$ K.</p><p class=\"text-base leading-relaxed my-2\">$V=\\dfrac{p_0V_0T}{T_0\\,p}=\\dfrac{101{,}3\\cdot1{,}938\\cdot263}{273\\cdot69{,}8}\\approx2{,}71$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,7 lít.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 607405,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "2,037 m.",
+    "2,123 m.",
+    "1,235 m.",
+    "1,064 m."
+   ],
+   "question": "Trong một lần lặn thử nghiệm năm 1939, tàu ngầm Squalus bị chìm tại điểm có độ sâu 73 m so với mặt nước biển. Tại địa điểm đó, nhiệt độ của nước biển ở bề mặt là 27°C và ở vị trí tàu bị chìm là 7°C. Khối lượng riêng của nước biển là 1030 kg/m<sup>3</sup>. Áp suất khí quyển 10<sup>5</sup> Pa. Lấy g = 9,8 $m/s^2$. Một chiếc chuông lặn đã được sử dụng để giải cứu 33 thủy thủ đoàn khỏi tàu Squalus. Chuông lặn có dạng hình trụ tròn cao 2,3 m, mở ở đáy và đóng ở đỉnh được thả chìm theo phương thẳng đứng từ không khí xuống đáy biển. Khi chạm đáy biển, chiều cao của nước biển đi vào chuông là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045758073-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong chuông là lượng khí xác định, cả p, V, T đều thay đổi nên dùng phương trình trạng thái $\\dfrac{pV}{T}$ = hằng số; chuông hình trụ nên thể tích khí tỉ lệ với chiều cao cột khí.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái đầu (ở mặt nước): $p_0 = 10^{5}$ Pa, cột khí cao $l = 2{,}3$ m, $T_0 = 27 + 273 = 300$ K.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái sau (ở đáy): nước dâng vào cao h, mặt nước trong chuông ở độ sâu $73 - h$ nên $p = p_0 + Dg(73 - h)$; cột khí cao $l - h$; $T = 7 + 273 = 280$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_0l}{T_0} = \\dfrac{[p_0 + Dg(73 - h)](l - h)}{T}$ hay $\\dfrac{10^{5}\\cdot 2{,}3}{300} = \\dfrac{[10^{5} + 1030\\cdot 9{,}8\\cdot (73 - h)](2{,}3 - h)}{280}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow h \\approx 2{,}037$ m (giải bằng máy tính, lấy nghiệm $h \\lt 2{,}3$ m).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: với h = 2,123 m, cột khí chỉ còn 0,177 m, áp suất khí theo phương trình trạng thái là $\\dfrac{p_0lT}{T_0(l - h)} \\approx 12{,}1\\cdot 10^{5}$ Pa, lớn hơn áp suất nước tại đó ($\\approx 8{,}2\\cdot 10^{5}$ Pa).</p><p class=\"text-base leading-relaxed my-2\">Với h = 1,235 m hay 1,064 m, áp suất khí chỉ khoảng $2{,}0\\cdot 10^{5}$ Pa và $1{,}7\\cdot 10^{5}$ Pa, nhỏ hơn nhiều áp suất nước $\\approx 8{,}2\\cdot 10^{5}$ Pa nên nước còn dâng tiếp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 612019,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "207",
+   "question": "Trong xilanh của một động cơ đốt trong có  $2dm^3$  hỗn hợp khí đốt dưới áp suất 1 atm và nhiệt độ  $27^{^{\\circ}}C$ . Píttông nén xuống làm cho thể tích của hỗn hợp khí chỉ còn  $0,2dm^3$  và áp suất tăng thêm 15 atm . Nhiệt độ hỗn hợp khí khi đó là (theo đơn vị độ Celsius)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045805292-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{pV}{T}= const \\Rightarrow \\frac{1.2}{27+273}=\\frac{(1+15)\\cdot 0,2}{T}\\Rightarrow T=480 K=207^{^{\\circ}}C$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 613744,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Quả bóng thời tiết, hay còn gọi là bóng thám không, là một công cụ quan trọng trong việc thu thập dữ liệu khí tượng phục vụ dự báo thời tiết. Nó hoạt động như sau:<br>1. Thả bóng: Quả bóng được thả từ các địa điểm quan sát trên khắp thế giới, thường là hai lần mỗi ngày vào 0 giờ và 12 giờ quốc tế.<br>2. Thu thập dữ liệu: Khi được thả, bóng thám không bắt đầu đo các thông số như nhiệt độ, độ ẩm tương đối, áp suất, tốc độ gió và hướng gió.<br>3. Truyền dữ liệu: Các thông tin thu thập được sẽ được truyền về đài quan sát thông qua các thiết bị đo lường và truyền tin gắn trên bóng.<br>4. Định vị gió Bóng thám không có thể đo tốc độ gió bằng radar, sóng vô tuyến, hoặc hệ thống định vị toàn cầu (GPS).<br>5. Đạt độ cao lớn: Bóng có thể đạt đến độ cao 40 km hoặc hơn, trước khi áp suất giảm làm quả bóng giãn nở đến giới hạn và vỡ.<br>Sử dụng các dữ liệu về bóng thám không để cho biết các nhận định sau đây là đúng hay sai.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Bóng thường được thả vào thời điểm bất kỳ tùy vào kỹ thuật viên ở mỗi địa điểm quan sát.",
+     "answer": false
+    },
+    {
+     "text": "Để bóng bay lên được, người ta cần bơm vào bóng loại khí có khối lượng riêng nhỏ hơn không khí.",
+     "answer": true
+    },
+    {
+     "text": "Quả bóng có thể lên đến độ cao khoảng 40 km rồi vỡ do áp suất không khí giảm khiến vỏ bóng không chịu nổi và vỡ.",
+     "answer": true
+    },
+    {
+     "text": "Quả bóng thời tiết sẽ bị nổ ở áp suất 27640 Pa và thể tích tăng tới  $39,5 m^3$ . Một quả bóng thời tiết được thả vào không gian có thể tích khí ban đầu  $15,8 m^3$  và áp suất ban đầu là 105000 Pa ở nhiệt độ  $27^{^{\\circ}}C$ . Khi quả bóng đó bị nổ, nhiệt độ của khí là  $−86^{^{\\circ}}C$ .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Theo bài đọc, bóng thường được thả hai lần mỗi ngày vào 0 giờ và 12 giờ quốc tế, chứ không phải thời điểm bất kỳ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bóng chỉ bay lên khi lực đẩy Archimedes lớn hơn trọng lượng, tức khí bơm vào phải có khối lượng riêng nhỏ hơn không khí.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Bóng lên cao tới khoảng 40 km, áp suất bên ngoài giảm làm bóng giãn nở đến giới hạn của vỏ rồi vỡ, đúng như bài đọc.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ $\\dfrac{pV}{T}=\\text{const}$: $T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=300\\cdot\\dfrac{27640\\cdot 39{,}5}{105000\\cdot 15{,}8}\\approx 197\\ \\text{K}\\approx -76^\\circ\\text{C}$, chứ không phải $-86^\\circ\\text{C}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 614441,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "áp suất, thể tích, trọng lượng.",
+    "áp suất, nhiệt độ, khối lượng.",
+    "thể tích, khối lượng, nhiệt độ.",
+    "áp suất, nhiệt độ, thể tích."
+   ],
+   "question": "Một lượng khí xác định: Các thông số trạng thái của nó là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái của một lượng khí xác định được mô tả bằng ba thông số: áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng (hoặc số mol) của lượng khí đã xác định nên không phải thông số trạng thái; trọng lượng cũng không phải thông số trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Do đó bộ thông số đúng là: áp suất, nhiệt độ, thể tích. Đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 622963,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "$7,93\\%$ .",
+    "$14,9\\%$ .",
+    "$2,33\\%$ .",
+    "$2,39\\%$ ."
+   ],
+   "question": "Nhiệt độ trong một căn phòng buổi sáng là  $20,0^{^{\\circ}}C$  và buổi trưa tăng đến  $27,0^{^{\\circ}}C$ . Đến buổi trưa tỉ lệ khối lượng không khí đã thoát ra khỏi phòng so với buổi sáng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phòng thông với bên ngoài nên áp suất và thể tích không đổi, từ $pV=\\dfrac mMRT$ suy ra $mT$ không đổi, tức $\\dfrac{m_2}{m_1}=\\dfrac{T_1}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=293\\ K,\\ T_2=300\\ K$: $\\dfrac{m_2}{m_1}=\\dfrac{293}{300}\\approx 0,9767$</p><p class=\"text-base leading-relaxed my-2\">Tỉ lệ khối lượng khí thoát ra: $\\dfrac{m_1-m_2}{m_1}=1-0,9767=0,0233=2,33\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($2,39\\%$) bằng $\\dfrac{7}{293}$, chia độ chênh nhiệt độ cho $T_1$ thay vì $T_2$ (tức là độ tăng tương đối của nhiệt độ). A ($7,93\\%$) và B ($14,9\\%$) không đúng vì không khớp $1-\\dfrac{293}{300}=2,33\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 622986,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "0,83",
+   "question": "Khi chuẩn bị cho giải chạy \"Về vùng sơn cước\", một vận động viên đã luyện tập trong điều kiện nhiệt độ  $25,0^{^{\\circ}}C$ ; áp suất khí quyển  $1,00 atm$ ; khối lượng riêng của không khí là  $1,29 kg/m^3$ . Vận động viên tập hít thở với nhịp đều đặn, lượng không khí hít vào trong mỗi nhịp thở là  $1,00 g$ . Điều kiện nơi diễn ra giải chạy có nhiệt độ  $18,0^{^{\\circ}}C$ ; áp suất khí quyển  $0,96 atm$ . Trong một giai đoạn thi đấu, vận động viên này duy trì nhịp thở giống như khi luyện tập, nhưng nhu cầu oxygen của cơ thể tăng  $5,0\\%$ . Trong giai đoạn thi đấu đó, thể tích không khí người đó hít vào trong mỗi nhịp thở là bao nhiêu lít (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng nhịp thở nên khối lượng khí hít vào trong mỗi nhịp như nhau, $m = 1{,}00\\ g$; nhu cầu oxygen tăng $5\\%$ nên khối lượng (số mol) khí cần hít tăng $1{,}05$ lần: $n_2 = 1{,}05n_1$.</p><p class=\"text-base leading-relaxed my-2\">Lúc luyện tập: $V_1 = \\frac{m}{D_1} = \\frac{10^{-3}}{1{,}29} \\approx 7{,}75\\cdot 10^{-4}\\ m^3 = 0{,}775\\ lít$.</p><p class=\"text-base leading-relaxed my-2\">Từ $pV = nRT$: $\\frac{p_2V_2}{p_1V_1} = \\frac{n_2T_2}{n_1T_1}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2 = V_1\\cdot\\frac{p_1}{p_2}\\cdot\\frac{n_2}{n_1}\\cdot\\frac{T_2}{T_1}$.</p><p class=\"text-base leading-relaxed my-2\">$V_2 = 0{,}775\\cdot\\frac{1}{0{,}96}\\cdot 1{,}05\\cdot\\frac{18 + 273}{25 + 273} \\approx 0{,}83\\ lít$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}83$ lít</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 623857,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "2,0 atm.",
+    "$0,5 atm$ .",
+    "$1,0 atm$ .",
+    "$4,0 atm$ ."
+   ],
+   "question": "Một lượng khí  $H_2$  đựng trong một bình ở áp suất 3 atm và nhiệt độ  $t_1=27^{^{\\circ}}C$ . Đun nóng khí đến nhiệt độ  $t_2=127^{^{\\circ}}C$ , do bình hở nên một nửa lượng khí thoát ra ngoài, áp suất trong bình lúc này bằng bao nhiêu atm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích bình không đổi, khí giảm một nửa số mol, dùng $pV=nRT$: $\\dfrac{p_2}{p_1}=\\dfrac{n_2}{n_1}\\cdot\\dfrac{T_2}{T_1}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=300\\ K,\\ T_2=400\\ K,\\ \\dfrac{n_2}{n_1}=\\dfrac12$: $\\dfrac{p_2}{3}=\\dfrac12\\cdot\\dfrac{400}{300}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=2\\ atm$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ($4\\ atm$) bằng $3\\cdot\\dfrac{400}{300}$, bỏ qua việc một nửa lượng khí đã thoát ra. B ($0,5$) và C ($1,0$) không đúng vì không khớp $3\\cdot\\dfrac12\\cdot\\dfrac43=2\\ atm$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 624668,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "7,6",
+   "question": "Một bình chứa một chất khí lí tưởng được nén ở nhiệt độ  $27^{^{\\circ}}C$  và áp suất 16 atm. Nếu nhiệt độ của khí giảm xuống còn  $12^{^{\\circ}}C$  và một nửa lượng khí thoát ra khỏi bình thì áp suất khí còn lại trong bình bằng bao nhiêu atm (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí thay đổi nên dùng $pV = nRT$ với $V$ không đổi: $\\frac{p_2}{p_1} = \\frac{n_2}{n_1}\\cdot\\frac{T_2}{T_1}$.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_2}{16} = \\frac{1}{2}\\cdot\\frac{12 + 273}{27 + 273}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2 = 16\\cdot 0{,}5\\cdot 0{,}95 = 7{,}6\\ atm$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $7{,}6$ atm</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 626721,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "a",
+    "d",
+    "b",
+    "c"
+   ],
+   "question": "Một khối lượng khí lí tưởng xác định được biến đồi trạng thái có thể tích V và áp suất p ứng với các điểm a,b,c,d như hình vẽ. Khối khí có nhiệt độ nhỏ nhất ứng với trạng thái của điểm<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046044445-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với lượng khí xác định: $\\dfrac{pV}{T}=\\text{hằng số}$ nên $T$ tỉ lệ với tích $pV$; nhiệt độ nhỏ nhất ứng với $pV$ nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Đọc theo ô lưới (đơn vị ô): $a(V=1;\\,p=1{,}5)$, $b(2;\\,4)$, $c(5;\\,1{,}5)$, $d(3;\\,0{,}75)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow (pV)_a=1{,}5$; $(pV)_d=2{,}25$; $(pV)_c=7{,}5$; $(pV)_b=8$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Tích $pV$ nhỏ nhất tại a nên nhiệt độ thấp nhất ở trạng thái a.</p><p class=\"text-base leading-relaxed my-2\">Chọn A. Các trạng thái b, c, d đều có $pV$ lớn hơn nên nhiệt độ cao hơn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 626731,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Túi khí xe ô tô là một phần của hệ thống an toàn được thiết kế để bảo vệ người lái và hành khách trong trường hợp va chạm vượt ngưỡng nguy hiểm. Cấu tạo túi khí ô tô được xây dựng từ ba thành phần chính: Hệ thống cảm biến, bộ phận kích nổ và túi khí (được làm từ sợi tổng hợp, co dãn tốt, chịu lực cao, chống nhiệt và chống cháy tốt). Khi có sự va chạm xảy ra, những tín hiệu từ hệ thống cảm biến được truyền tới bộ điều khiển túi khí. Bộ phận kích nổ sẽ tạo ra một lượng lớn khí N2 để làm phồng túi khí nhanh chóng, bảo vệ an toàn cho người ngồi trên xe, đồng thời khí bên trong<br>túi cũng xì hơi nhanh qua các lỗ thoát khí để tránh gây áp lực lên cơ thể. Một túi khí tiêu chuẩn có thể tích xấp xỉ 60 lít khi được bơm căng ở 25 °C và chịu được áp suất tối đa lên đến 5psi(1psi  $\\approx$  6,895kPa).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046045211-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Áp suất tối đa mà túi khí tiêu chuẩn chịu được có giá trị xấp xỉ 34,475kPa.",
+     "answer": true
+    },
+    {
+     "text": "Khi xảy ra va chạm, hệ thống túi khí sẽ phồng lên rất nhanh để tạo thành đệm hơi giúp làm giảm chấn thương cho người ngồi trong xe.",
+     "answer": true
+    },
+    {
+     "text": "Cần sản sinh0,4 mol khí N2 để bơm căng túi khí này đến áp suất 3 psi ở nhiệt độ 25 °C.",
+     "answer": false
+    },
+    {
+     "text": "Lực bung mạnh của túi khí vẫn có khả năng gây thương tích cho người ngồi trong xe, đặc biệt là trẻ em. Túi khí hoạt động hiệu quả nhất khi kết hợp với dây an toàn và không nên để trẻ nhỏ ngồi ở ghế trước.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">$p=5.6,895=34,475kPa$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Khi xảy ra va chạm, hệ thống túi khí sẽ phồng lên rất nhanh để tạo thành đệm hơi giúp làm giảm chấn thương cho người ngồi trong xe.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">$\\frac{pV}{T}=nR\\Rightarrow \\frac{3.6895.60.10^{−3}}{25+273}=n.8,31\\Rightarrow n\\approx 0,5\\left(mol\\right)$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Lực bung mạnh của túi khí vẫn có khả năng gây thương tích cho người ngồi trong xe, đặc biệt là trẻ em. Túi khí hoạt động hiệu quả nhất khi kết hợp với dây an toàn và không nên để trẻ nhỏ ngồi ở ghế trước.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 627226,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "671°C",
+    "86°C",
+    "857°C",
+    "398°C"
+   ],
+   "question": "Trong cylinder của một động cơ đốt trong, hỗn hợp khí ở áp suất 1,00 atm, nhiệt độ 40,0°C và thể tích 2,8 dm<sup>3</sup>. Nén hỗn hợp khí đến thể tích 0,300 dm<sup>3</sup> và áp suất 20,0 atm. Nhiệt độ của khí sau khi nén là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, cả p, V, T cùng đổi nên dùng phương trình trạng thái (nhiệt độ theo K): $\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$, với $T_1 = 40 + 273 = 313$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2 = \\dfrac{p_2V_2T_1}{p_1V_1} = \\dfrac{20{,}0\\cdot 0{,}300\\cdot 313}{1{,}00\\cdot 2{,}8} \\approx 670{,}7$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_2 = 670{,}7 - 273 \\approx 398\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 671 °C là lấy kết quả theo kelvin mà quên trừ 273.</p><p class=\"text-base leading-relaxed my-2\">86 °C là thay nhiệt độ Celsius 40 °C vào công thức: $\\dfrac{20\\cdot 0{,}3\\cdot 40}{2{,}8} \\approx 85{,}7$.</p><p class=\"text-base leading-relaxed my-2\">857 °C không đúng vì vượt xa 670,7 K ≈ 398 °C tính được.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 629009,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "2,78",
+   "question": "Nén 10 lít khí ở nhiệt độ 27 °C để thể tích của nó giảm chỉ còn 4 lít, quá trình nén nhanh nên nhiệt độ tăng đến 60 °C. Áp suất khí đã tăng bao nhiêu lần? (Viết kết quả đến hai chữ số sau dấu phẩy thập phân).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lí tưởng: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{V_1T_2}{V_2T_1}=\\dfrac{10\\cdot(60+273)}{4\\cdot(27+273)}=2{,}775\\approx 2{,}78$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}78$ lần.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 631740,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": "1,87",
+   "question": "Biết khối lượng riêng của không khí ở 0 °C và áp suất 1,01.10<sup>5</sup> Pa là 1,29 kg/m<sup>3</sup>. Coi không khí là khí lí tưởng. Khối lượng riêng của không khí ở 100 °C và áp suất 2.10<sup>5</sup> Pa là bao nhiêu kg/m<sup>3</sup> (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xét cùng một khối lượng khí $m$: $V=\\dfrac{m}{\\rho}$; thay vào phương trình trạng thái $\\dfrac{p_0V_0}{T_0}=\\dfrac{pV}{T}$ được $\\dfrac{p_0}{\\rho_0T_0}=\\dfrac{p}{\\rho T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\rho=\\rho_0\\cdot\\dfrac{p}{p_0}\\cdot\\dfrac{T_0}{T}=1{,}29\\cdot\\dfrac{2\\cdot10^{5}}{1{,}01\\cdot10^{5}}\\cdot\\dfrac{273}{373}\\approx1{,}87\\ \\text{kg/m}^3$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,87 kg/m<sup>3</sup>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 632636,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Một học sinh sử dụng mô hình như hình vẽ để nghiên cứu mối liên hệ giữa các thông số trạng thái của khí lý tưởng. Mô hình gồm một bình kín hình hộp chữ nhật có thể tích không đổi, được gắn cảm biến nhiệt độ, áp kế đo áp suất, thước đo kích thước hình hộp và ống bơm khí. Trong quá trình thí nghiệm, học sinh bơm khí vào bình và ghi nhận các đại lượng. Biết khối lượng mol trung bình của không khí là 29 g/mol.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046146630-hinh-19.png\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt độ hiển thị trên cảm biến là nhiệt độ tuyệt đối của khí bên trong bình.",
+     "answer": false
+    },
+    {
+     "text": "Có thể sử dụng các số đo từ thí nghiệm để tính khối lượng khí có trong bình.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tiếp tục bơm khí vào bình, áp suất trong bình sẽ tăng.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình thực hiện thí nghiệm, nếu có ánh nắng chiếu trực tiếp thì kết quả vẫn không bị ảnh hưởng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ hiển thị trên cảm biến theo thang đo Celsius. Để thu được nhiệt độ tuyệt đối ta cần đổi ra thang đo Kelvin.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình trạng thái khí lí tưởng: pV=m/M RT. Ta có thể tính được khối lượng khí có trong bình.</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Khi bơm thêm khí vào, mật độ phân tử trong bình tăng  $⟹$  Áp suất của khối khí tăng.</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Nếu ánh nắng chiếu trực tiếp vào bình và bình không cách nhiệt đủ tốt, nhiệt độ của khối khí bên</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 633128,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
+   "options": [
+    "Áp suất, nhiệt độ tuyệt đối và thể tích.",
+    "Áp suất, nhiệt độ tuyệt đối và khối lượng.",
+    "Khối lượng, nhiệt độ tuyệt đối và thể tích.",
+    "Khối lượng, áp suất và thể tích."
+   ],
+   "question": "Đâu là nhóm các thông số trạng thái đặc trưng cho một lượng khí lí tưởng xác định?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái của một khối khí lí tưởng được đặc trưng bởi các thông số như áp suất, nhiệt độ tuyệt đối và thể tích. Chúng liên hệ với nhau bởi phương trình Clapeyron pV=nRT.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 633151,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "$\\frac{V.T}{p}$  hằng số.",
+    "$\\frac{p.T}{V}$  hằng số.",
+    "$\\frac{p.V}{T^2}$  hằng số.",
+    "$\\frac{p.V}{T}=$  hằng số."
+   ],
+   "question": "Gọi p, V và T lần lượt là áp suất, thể tích và nhiệt độ của một khối khí lí tưởng xác định. Phương trình trạng thái của khối khí này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật (phương trình trạng thái) khí lí tưởng: với một khối khí xác định, tỉ số giữa tích áp suất và thể tích với nhiệt độ tuyệt đối là không đổi.</p><p class=\"text-base leading-relaxed my-2\">Biểu thức: $\\frac{p_1V_1}{T_1}=\\frac{p_2V_2}{T_2}=\\text{hằng số}$, tức $\\frac{pV}{T}=\\text{hằng số}$, với $T$ là nhiệt độ tuyệt đối (K).</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án: A và B sai vì $V.T/p$ và $p.T/V$ không phải tổ hợp đúng; C sai vì mũ 2 của $T$ không xuất hiện trong phương trình trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: phương trình trạng thái là $\\frac{p.V}{T}=\\text{hằng số}$, chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 633662,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
+   "options": [
+    "3,65 m.",
+    "6,53 m.",
+    "5,36 m.",
+    "3,56 m."
+   ],
+   "question": "Để dự báo thời tiết, người ta sử dụng các bóng thám không, đó là một loại bóng bay mang theo các dụng cụ đo thời tiết như đo áp suất khí quyển, nhiệt độ, độ ẩm và tốc độ gió. Quả bóng thám không có dạng hình cầu có bán kính 10 m khi bay ở tầng khí quyển có áp suất 0,03 atm và nhiệt độ 200 K. Bỏ qua độ dày của vỏ bóng. Khi được bơm khí ở áp suất 1 atm và nhiệt độ 300 K thì bán kính của bóng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong bóng không đổi nên dùng phương trình trạng thái $\\dfrac{pV}{T} = \\text{hằng số}$; thể tích hình cầu $V = \\dfrac{4}{3}\\pi R^3$, nên $\\dfrac{pR^3}{T}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{0{,}03 \\cdot 10^3}{200} = \\dfrac{1 \\cdot R^3}{300}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R^3 = \\dfrac{0{,}03 \\cdot 1000 \\cdot 300}{200} = 45$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow R = \\sqrt[3]{45} \\approx 3{,}56$ m.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $3{,}65^3 \\approx 48{,}6$ khác $45$ (gần nhưng đảo hai chữ số). $6{,}53^3 \\approx 278$ và $5{,}36^3 \\approx 154$ lệch rất xa $45$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 633908,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "nhiệt độ.",
+    "áp suất.",
+    "khối lượng.",
+    "thể tích."
+   ],
+   "question": "Đại lượng nào sau đây không phải là thông số trạng thái của lượng khí?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trạng thái của một lượng khí xác định được bằng ba thông số: áp suất $p$, thể tích $V$ và nhiệt độ tuyệt đối $T$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng khí $m$ không mô tả trạng thái của khí mà chỉ cho biết lượng khí nhiều hay ít. Vì vậy khối lượng không phải là thông số trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <strong>C. khối lượng.</strong></p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 633926,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Ngày 26 tháng 10 năm 2024 đã diễn ra lễ hội khinh khí cầu Tràng An – Cúc Phương tại Ninh Bình. Một khinh khí cầu có thể tích V = 350 m<sup>3</sup> và khối lượng vỏ m = 80 kg được bơm không khí nóng tới áp suất bằng áp suất không khí bên ngoài. Biết không khí bên ngoài có nhiệt độ 25°C, áp suất 1 atm, ở điều kiện tiêu chuẩn (0°C,áp suất 1 atm) một mol không khí có thể tích 22,4 lít và khối lượng mol của không khí là 29 g / mol. Coi không khí gần đúng là khí lí tưởng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046184057-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Cho rằng lực của gió không đáng kể, lực chính đẩy khí cầu bay lên là lực Archimedes (ác- simét) và trọng lực tác dụng vào khí cầu.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ của không khí bên ngoài khí cầu trong thang nhiệt Fahrenhait là 77 °F.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng riêng của không khí ở nhiệt độ 25 °C và áp suất 1 atm xấp xỉ là 1,19 g/lit.",
+     "answer": true
+    },
+    {
+     "text": "Cho rằng lực của gió không đáng kể. Khi không khí trong khí cầu được đốt nóng nó sẽ giãn nở và một phần bị đẩy ra ngoài qua lỗ thông hơi ở phía trên khí cầu. Để khí cầu bắt đầu bay lên thì nhiệt độ tối thiểu của không khí nóng bên trong khí cầu xấp xỉ là 369K.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Lực đẩy Archimedes hướng lên, còn trọng lực hướng xuống nên không thể là lực đẩy khí cầu bay lên.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $t_F=32+1{,}8\\,t_C=32+1{,}8\\cdot25=77\\ ^\\circ\\text{F}$</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở điều kiện tiêu chuẩn $\\rho_0=\\dfrac{29}{22{,}4}\\approx1{,}295$ g/lít; cùng áp suất, khối lượng riêng tỉ lệ nghịch với nhiệt độ tuyệt đối ($\\rho T=$ const).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\rho_1=\\rho_0\\cdot\\dfrac{273}{298}\\approx1{,}19$ g/lít</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi lực Archimedes bằng tổng trọng lượng vỏ và khí nóng: $\\rho_1Vg=mg+\\rho_2Vg$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\rho_2=\\rho_1-\\dfrac{m}{V}=1{,}186-\\dfrac{80}{350}\\approx0{,}957$ kg/m<sup>3</sup></p><p class=\"text-base leading-relaxed my-2\">Khí bên trong cùng áp suất với bên ngoài nên $\\rho_1T_1=\\rho_2T_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2=T_1\\dfrac{\\rho_1}{\\rho_2}=298\\cdot\\dfrac{1{,}186}{0{,}957}\\approx369$ K</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 642743,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "tỉ lệ nghịch với nhiệt độ tuyệt đối.",
+    "tỉ lệ thuận với nhiệt độ tuyệt đối.",
+    "tỉ lệ thuận với nhiệt độ Celsius.",
+    "không phụ thuộc vào nhiệt độ."
+   ],
+   "question": "Theo phương trình trạng thái của khí lí tưởng, tích của áp suất và thể tích của một khối lượng khí lí tưởng xác định",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$p.V=n.R.T\\Rightarrow pV$  tỉ lệ với nhiệt độ tuyệt đối T</p><p class=\"text-base leading-relaxed my-2\">Chú ý: Tích pV tỉ lệ với nhiệt độ là sai</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 647460,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "1000 K.",
+    "230 K.",
+    "675 K.",
+    "570 K."
+   ],
+   "question": "Trong xi lanh động cơ có 2 lít hỗn hợp khí áp suất 1 atm và nhiệt độ 27 °C. Pittông nén xuống làm thể tích hỗn hợp giảm bớt 1,5 lít và áp suất tăng lên thêm 8 atm. Nhiệt độ hỗn hợp khí nén bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{pV}{T}=const\\Rightarrow \\frac{1.2}{27+273}=\\frac{\\left(1+8\\right).\\left(2−1,5\\right)}{T}\\Rightarrow T=675k$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 651011,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "150 Κ.",
+    "350 Κ.",
+    "400 K.",
+    "420 K."
+   ],
+   "question": "Một lượng khí (coi là khí lý tưởng) đựng trong một xi lanh có pit-tông chuyển động được. Các thông số trạng thái của lượng khí này là: 2 at, 15 lít, 300 K. Khi pit-tông nén khí, áp suất của khí tăng lên tới 3,5 at, thể tích giảm còn 10 lít. Nhiệt độ của khí sau khi nén bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí không đổi, cả $p$, $V$, $T$ đều thay đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1} = \\dfrac{p_2V_2}{T_2}$ ($T$ tính bằng K; $p$, $V$ cùng đơn vị ở hai vế nên không cần đổi).</p><p class=\"text-base leading-relaxed my-2\">$T_2 = T_1\\dfrac{p_2V_2}{p_1V_1} = 300\\cdot\\dfrac{3{,}5\\cdot 10}{2\\cdot 15} = 350\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: nếu chỉ xét áp suất tăng ($V$ không đổi) thì $T_2 = 300\\cdot\\dfrac{3{,}5}{2} = 525$ K; nếu chỉ xét thể tích giảm thì $T_2 = 300\\cdot\\dfrac{10}{15} = 200$ K. Hai kết quả này chưa nhân đủ cả hai tỉ số, còn 150 K, 400 K, 420 K cũng không khớp phép tính $\\dfrac{3{,}5\\cdot 10}{2\\cdot 15} = \\dfrac{7}{6}$ lần $300$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 652277,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Vào thời kháng chiến chống Mỹ, địa đạo Củ Chi là nơi đóng quân chiến lược, trong đó có các bệnh viện dã chiến nằm sâu dưới lòng đất. Địa đạo được thiết kế hẹp và kín, nhằm tránh sự phát hiện từ phía trên, nên không khí lưu thông rất hạn chế. Để đảm bảo sự sống cho thương binh và y bác sĩ, lực lượng du kích phải dùng ống thông khí dẫn từ mặt đất xuống. Một bệnh viện dã chiến có một căn hầm nhỏ kín có thể tích khoảng 15 m<sup>3</sup>, bên trong chứa khí Oxygen tinh khiết ở nhiệt độ 30°C, áp suất 1 atm. Do bị bom đánh phá, đường ống thông khí bị sập, không thể dẫn thêm khí vào trong. Nhiệt độ trong hầm do hơi người và thiết bị tăng dần đến 42°C sau 6 giờ. Xem khí Oxygen là khí lý tưởng và thể tích của ống dẫn rất nhỏ so với thể tích của căn hầm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046388568-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất của khí Oxygen trong hầm sau 6 giờ xấp xỉ bằng 1,04 atm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu cửa thông khí sau 6 giờ bất ngờ được khai thông trở lại, khí Oxygen trong hầm sẽ có xu hướng thoát nhanh ra ngoài theo đường thông khí.",
+     "answer": true
+    },
+    {
+     "text": "Tổng số phân tử Oxygen trong căn hầm xấp xỉ 3,63.10<sup>26</sup> phân tử.",
+     "answer": true
+    },
+    {
+     "text": "Nếu một chiến sĩ cần 6,0.10<sup>22</sup> phân tử oxygen/phút để duy trì sự sống cơ bản thì căn hầm có thể cung cấp đủ oxygen cho 20 người trong 6 giờ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hầm kín: thể tích và lượng khí không đổi.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=p_1\\dfrac{T_2}{T_1}=1\\cdot\\dfrac{315}{303}\\approx1{,}04$ atm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Áp suất trong hầm (khoảng 1,04 atm) lớn hơn áp suất khí quyển bên ngoài (khoảng 1 atm) nên khi khai thông, khí trong hầm bị đẩy ra ngoài theo đường thông khí.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N=\\dfrac{p_1V}{RT_1}N_A=\\dfrac{1{,}013\\cdot10^5\\cdot15}{8{,}31\\cdot303}\\cdot6{,}02\\cdot10^{23}\\approx3{,}63\\cdot10^{26}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. 20 người trong 6 giờ (360 phút) cần $20\\cdot6{,}0\\cdot10^{22}\\cdot360\\approx4{,}32\\cdot10^{26}$ phân tử $\\gt3{,}63\\cdot10^{26}$; lượng oxygen chỉ đủ cho khoảng 16 người.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 653831,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
+   "options": [
+    "76,9 g.",
+    "13,6 g.",
+    "21,1 g.",
+    "129 g."
+   ],
+   "question": "Đèn trời hay thiên đăng là loại đèn làm bằng giấy, dùng để thả cho bay lên trời sau khi đốt đèn như hình bên. Xét một đèn trời có dạng hình trụ thẳng đứng, có mặt trên và mặt xung quanh làm bằng giấy mỏng và kín, mặt dưới hở và có gắn một ngọn đèn nhỏ. Thể tích của đèn trời (thể tích của hình trụ) là  $V=0,10 m^3$ . Cho biết khi đèn trời bắt đầu bay lên thì không khí trong đèn trời có nhiệt độ  $t_1={67}^oC$ , áp suất của không khí ở bên trong và bên ngoài đèn trời là như nhau và bằng  $p={10}^5 Pa$ . Nhiệt độ của không khí bên ngoài đèn trời là  $t_2={27}^oC$ . Ở điều kiện tiêu chuẩn (nhiệt độ  ${t_0=0}^oC$  và áp suất  $p_0=1,013.{10}^5 Pa$ ),<br>không khí có khối lượng riêng  $\\rho_0=1,29 kg/m^3$ . Coi không khí là khí lí tưởng. Khối lượng tổng cộng của giấy làm đèn trời và ngọn đèn nhỏ ở đáy có giá trị không quá bao nhiêu để đèn trời có thể bay lên?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046409888-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn bay lên được khi lực đẩy Archimedes của không khí ngoài đèn không nhỏ hơn tổng trọng lượng của vỏ cùng ngọn đèn và không khí nóng bên trong; áp suất trong và ngoài như nhau nên dùng $\\rho\\propto\\frac{p}{T}$ với cùng một khí: $\\rho=\\rho_0\\frac{p}{p_0}\\frac{T_0}{T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\rho_2=1{,}29\\cdot\\frac{10^5}{1{,}013\\cdot10^5}\\cdot\\frac{273}{300}\\approx 1{,}159\\ \\text{kg/m}^3$ (ngoài đèn, $T_2=300$ K); $\\rho_1=1{,}29\\cdot\\frac{10^5}{1{,}013\\cdot10^5}\\cdot\\frac{273}{340}\\approx 1{,}022\\ \\text{kg/m}^3$ (trong đèn, $T_1=340$ K).</p><p class=\"text-base leading-relaxed my-2\">Điều kiện bay: $\\rho_2 gV\\ge mg+\\rho_1 gV$ nên $m\\le(\\rho_2-\\rho_1)V=(1{,}159-1{,}022)\\cdot0{,}10\\approx 0{,}0136$ kg $=13{,}6$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 129 g là $\\rho_0V=1{,}29\\cdot0{,}10$, tức khối lượng của lượng không khí ở điều kiện tiêu chuẩn chiếm thể tích $V$; nó chưa quy về nhiệt độ, áp suất đã cho và chưa trừ trọng lượng không khí nóng trong đèn. 76,9 g và 21,1 g không đúng vì không bằng $(\\rho_2-\\rho_1)V\\approx 13{,}6$ g (hiệu khối lượng riêng chỉ khoảng 0,136 kg/m³).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 656413,
+  "chu_de": "Phương trình trạng thái khí lí tưởng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
+   "options": [
+    "$\\frac{VT}{p}$",
+    "$\\frac{p^2V}{T}$",
+    "$\\frac{pV}{T}$",
+    "$pVT$"
+   ],
+   "question": "Một khối khí lí tưởng xác định có các thông số trạng thái áp suất p, thể tích V và nhiệt độ T. Khi khối khí thực hiện quá trình biến đổi trạng thái hệ thức nào sau đây không đổi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$PV=nRT\\Rightarrow \\frac{PV}{T}=nR$</p><p class=\"text-base leading-relaxed my-2\">Một lượng khí lý tưởng xác định  $\\Rightarrow nR$  không đổi  $\\Rightarrow \\frac{PV}{T}=nR=const$</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

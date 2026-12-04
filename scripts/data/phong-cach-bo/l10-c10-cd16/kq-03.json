@@ -1,0 +1,354 @@
+[
+ {
+  "id": 684628,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn câu #684143 (thể tích hộp chữ nhật là phép đo gián tiếp), chỉ thêm \"Em hãy chọn đáp án đúng\"."
+ },
+ {
+  "id": 684685,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý câu #684075 (tính trung bình các lần đo g); số liệu 5 chữ số thập phân không thực tế, nhiễu 9,7840/9,7802/9,7860 không ứng với lỗi nào."
+ },
+ {
+  "id": 684707,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Hai phương án 0,28 không ứng với lỗi tính nào; thay bằng lỗi thật (quên hệ số 2 trong a, quên bình phương t); đơn vị nằm trong ngoặc dính số.",
+  "moi": {
+   "question": "Để xác định gia tốc của một chuyển động thẳng nhanh dần đều không vận tốc đầu, một học sinh dùng đồng hồ bấm giây đo thời gian $t$ và thước mét đo quãng đường $L$, rồi tính $a$ theo công thức $L=\\dfrac{at^2}{2}$. Kết quả đo được $L = (2 \\pm 0{,}005)$ m và $t = (4{,}2 \\pm 0{,}2)$ s. Kết quả đo gia tốc $a$ là",
+   "options": [
+    "$a = (0{,}23 \\pm 0{,}01)\\ \\text{m/s}^2$.",
+    "$a = (0{,}11 \\pm 0{,}01)\\ \\text{m/s}^2$.",
+    "$a = (0{,}95 \\pm 0{,}05)\\ \\text{m/s}^2$.",
+    "$a = (0{,}23 \\pm 0{,}02)\\ \\text{m/s}^2$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $L=\\dfrac{at^2}{2}$ suy ra $a=\\dfrac{2L}{t^2}$; $a$ tính qua tích, thương nên sai số tỉ đối cộng lại, riêng $t^2$ nhân 2.</p><p class=\"text-base leading-relaxed my-2\">$\\bar a=\\dfrac{2\\cdot 2}{4{,}2^2}\\approx 0{,}227\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta a=\\dfrac{\\Delta L}{L}+2\\dfrac{\\Delta t}{t}=\\dfrac{0{,}005}{2}+2\\cdot\\dfrac{0{,}2}{4{,}2}\\approx 0{,}098$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta a=\\delta a\\cdot\\bar a\\approx 0{,}098\\cdot 0{,}227\\approx 0{,}02\\ \\text{m/s}^2$, nên $a=(0{,}23\\pm 0{,}02)\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\pm 0{,}01$ có được khi quên nhân 2 cho $\\dfrac{\\Delta t}{t}$ ($\\Delta a\\approx 0{,}011$); $0{,}11$ là khi quên hệ số 2 trong $a=\\dfrac{2L}{t^2}$; $0{,}95\\pm 0{,}05$ là khi quên bình phương $t$ ($a=\\dfrac{2L}{t}\\approx 0{,}95$, $\\delta a\\approx 0{,}050$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên nhân 2 cho sai số tỉ đối của t khi t có mũ 2.",
+    "B": "Quên hệ số 2 trong a = 2L/t².",
+    "C": "Quên bình phương t khi tính a và sai số."
+   }
+  }
+ },
+ {
+  "id": 684741,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "(3) bấm giờ chạy 100 m là đo trực tiếp (chính lời giải đã nêu) nên đáp án đúng phải là (2), (3), (5); đáp án cũ (2) – (5) thiếu (3). Sửa phương án D, cần thầy xem.",
+  "moi": {
+   "question": "Trong các phép đo dưới đây, đâu là phép đo trực tiếp?<br>(1) Dùng thước đo chiều dài để đo thể tích và diện tích bề mặt của một hình lập phương.<br>(2) Dùng cân đo khối lượng của một người.<br>(3) Dùng đồng hồ bấm giây để xác định thành tích của vận động viên chạy 100 m.<br>(4) Dùng đồng hồ và thước dây đo tốc độ của xe điều khiển đồ chơi.<br>(5) Dùng nhiệt kế y tế để đo nhiệt độ cơ thể người.",
+   "options": [
+    "(1), (2), (3).",
+    "(1), (2), (5).",
+    "(2), (3), (4).",
+    "(2), (3), (5)."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phép đo trực tiếp đọc giá trị ngay trên dụng cụ đo; phép đo gián tiếp tính đại lượng qua công thức từ các số liệu đo trực tiếp.</p><p class=\"text-base leading-relaxed my-2\">(1) Thể tích $V=a^3$ và diện tích $S=6a^2$ tính từ cạnh đo bằng thước nên là phép đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">(2) Khối lượng đọc trên cân, (3) thời gian chạy đọc trên đồng hồ bấm giây, (5) nhiệt độ đọc trên nhiệt kế: đều là phép đo trực tiếp.</p><p class=\"text-base leading-relaxed my-2\">(4) Tốc độ tính theo $v=\\dfrac{s}{t}$ nên là phép đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B chứa (1), C chứa (4), đều là phép đo gián tiếp.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "(1) tính thể tích, diện tích qua công thức nên là gián tiếp.",
+    "B": "(1) là phép đo gián tiếp.",
+    "C": "(4) tính tốc độ qua v = s/t nên là gián tiếp."
+   }
+  }
+ },
+ {
+  "id": 684781,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Chữ \"sai\" chưa in đậm, dấu cách trước \"?\"; C, D thừa \"là sai số\" nên dài và lệch cấu trúc với A, B.",
+  "moi": {
+   "question": "Chọn phát biểu <b>sai</b>. Sai số ngẫu nhiên",
+   "options": [
+    "có nguyên nhân không rõ ràng.",
+    "xuất phát từ dụng cụ đo.",
+    "xuất phát từ sai sót, phản xạ của người làm thí nghiệm.",
+    "xuất phát từ những yếu tố ngẫu nhiên bên ngoài."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 684996,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề \"do chính đặc điểm và dụng cụ gây ra gọi là:\" thiếu chữ, khó hiểu, có dấu hai chấm thừa.",
+  "moi": {
+   "question": "Sai số do đặc điểm cấu tạo của dụng cụ đo hoặc do phương pháp đo gây ra được gọi là"
+  }
+ },
+ {
+  "id": 685182,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B3"
+  ],
+  "ly_do": "Trùng ý câu #1538800 (cùng bộ 4 nguyên nhân); đề hỏi nguyên nhân \"sai số dụng cụ\" nên chữ \"dụng cụ\" lộ đáp án."
+ },
+ {
+  "id": 685409,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Danh sách (1)–(4) dính ký tự tab, xếp xen kẽ hai cột (1)(3)/(2)(4) khó đọc.",
+  "moi": {
+   "question": "Trong các phép đo dưới đây, đâu là phép đo trực tiếp?<br>(1) Đo chiều cao.<br>(2) Đo thời gian.<br>(3) Đo gia tốc rơi tự do.<br>(4) Đo khối lượng của vật."
+  }
+ },
+ {
+  "id": 685845,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 3,0 N lớn hơn mọi lần đo, không ứng với lỗi nào; thay bằng 2,6 N (trung bình giá trị lớn nhất và nhỏ nhất). Dấu phân cách \"2,4 N, 2,7 N\" lẫn.",
+  "moi": {
+   "question": "Trong thí nghiệm xác định độ lớn của hợp lực, một học sinh đo 5 lần, được các kết quả sau: 2,5 N; 2,6 N; 2,4 N; 2,4 N; 2,7 N. Độ lớn của hợp lực gần nhất với giá trị nào sau đây?",
+   "options": [
+    "2,7 N.",
+    "2,4 N.",
+    "2,5 N.",
+    "2,6 N."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả tốt nhất của nhiều lần đo là giá trị trung bình: $\\bar F=\\dfrac{2{,}5+2{,}6+2{,}4+2{,}4+2{,}7}{5}=\\dfrac{12{,}6}{5}=2{,}52$ N, gần nhất với 2,5 N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2,7 N là giá trị lớn nhất; 2,4 N là giá trị xuất hiện nhiều nhất, không phải trung bình; 2,6 N là trung bình của giá trị lớn nhất và nhỏ nhất $\\dfrac{2{,}4+2{,}7}{2}\\approx 2{,}6$ N.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy giá trị lớn nhất thay cho trung bình.",
+    "B": "Lấy giá trị xuất hiện nhiều nhất.",
+    "D": "Chỉ lấy trung bình giá trị lớn nhất và nhỏ nhất."
+   }
+  }
+ },
+ {
+  "id": 1240197,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề \"Phép đo đại lượng Vật lý A với đại lượng B và C…\" lủng củng; lời giải dùng logarit, vi phân ngoài chương trình lớp 10.",
+  "moi": {
+   "question": "Đại lượng $A$ được đo gián tiếp qua hai đại lượng $B$ và $C$ theo công thức <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218556429-hinh-9.png\" alt=\"Hình 9\" class=\"eq\" style=\"width:57px;height:36.7px\" /> Sai số tỉ đối của phép đo $A$ được tính theo công thức",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đại lượng đo gián tiếp tính bằng tích, thương thì sai số tỉ đối bằng tổng sai số tỉ đối của các thừa số; thừa số có số mũ thì nhân sai số tỉ đối với số mũ đó.</p><p class=\"text-base leading-relaxed my-2\">Với $A=\\dfrac{B}{C^2}$: $\\delta A=\\delta B+2\\delta C$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hai công thức có dấu trừ coi sai số của phép chia bị trừ đi, trong khi sai số tỉ đối luôn cộng lại; công thức $\\delta A=\\delta B+\\delta C$ quên nhân 2 cho $C^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1248053,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (đọc giá trị trung bình trong cách ghi kết quả đo), nhiễu là hai giá trị biên và sai số tuyệt đối — đúng hiểu lầm thật."
+ },
+ {
+  "id": 1472970,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý d) nói \"khắc phục sai số\" là sai về bản chất (sai số ngẫu nhiên chỉ hạn chế được, không khử hết) trong khi đáp án là Đúng.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Giá trị trung bình của đại lượng cần đo khi tiến hành phép đo nhiều lần được xác định bằng công thức <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/113/1791218510291-hinh-23.png\" alt=\"Hình 23\" class=\"eq\" style=\"width:144px;height:34.7px\" />.",
+     "answer": true
+    },
+    {
+     "text": "Sai số dụng cụ thường được lấy bằng hai lần độ chia nhỏ nhất trên dụng cụ.",
+     "answer": false
+    },
+    {
+     "text": "Sai số của phép đo càng lớn thì phép đo càng chính xác.",
+     "answer": false
+    },
+    {
+     "text": "Để hạn chế sai số của phép đo cần dùng dụng cụ đo có độ chính xác cao, có giới hạn đo phù hợp, hiệu chỉnh dụng cụ trước khi đo và thực hiện phép đo nhiều lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: giá trị trung bình của nhiều lần đo là $\\bar{A}=\\dfrac{A_1+A_2+\\dots+A_n}{n}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai: sai số dụng cụ thường lấy bằng một nửa độ chia nhỏ nhất, không phải hai lần.</p><p class=\"text-base leading-relaxed my-2\">c) Sai: sai số càng lớn thì phép đo càng kém chính xác.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: dụng cụ chính xác, giới hạn đo phù hợp và hiệu chỉnh trước khi đo giúp hạn chế sai số hệ thống; đo nhiều lần giúp hạn chế sai số ngẫu nhiên.</p>"
+  }
+ },
+ {
+  "id": 1498157,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #682970 (chọn công thức tính giá trị trung bình); phương án dùng \"....\" và có khoảng trắng thừa."
+ },
+ {
+  "id": 1498333,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #684781 (phát biểu sai về sai số ngẫu nhiên); đáp án \"là những sai sót mắc phải khi đo\" mâu thuẫn với SGK KNTT (sai số ngẫu nhiên xuất phát từ sai sót, phản xạ của người làm thí nghiệm)."
+ },
+ {
+  "id": 1498728,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Danh sách 4 phép đo rõ, đúng một tổ hợp toàn phép đo trực tiếp; nhiễu chứa phép đo gián tiếp (khối lượng riêng, tốc độ)."
+ },
+ {
+  "id": 1499439,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #684781 và gần nguyên văn #1498333 (chỉ đổi thứ tự); đáp án \"sai sót mắc phải khi đo\" mâu thuẫn SGK KNTT."
+ },
+ {
+  "id": 1500130,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #682970 (chọn công thức tính giá trị trung bình); phương án viết thiếu dấu \"+\" trước $A_n$."
+ },
+ {
+  "id": 1500734,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #684781 (sai số ngẫu nhiên không xuất phát từ dụng cụ); phương án B ghép \"sai sót\" với \"do dụng cụ\" lủng củng."
+ },
+ {
+  "id": 1501063,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #683347 (sai số dụng cụ của thước có độ chia nhỏ nhất 1 mm thường lấy 0,5 mm)."
+ },
+ {
+  "id": 1502540,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #682741 (cách hạn chế sai số hệ thống), cùng câu dẫn \"bằng cách thường xuyên\"."
+ },
+ {
+  "id": 1502699,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Chữ \"sai\" chưa in đậm; phương án C lặp chữ \"các các\".",
+  "moi": {
+   "question": "Phát biểu nào sau đây là <b>sai</b>?",
+   "options": [
+    "Khi sử dụng dụng cụ đo để đo các đại lượng vật lí luôn có sự sai lệch do đặc điểm và cấu tạo của dụng cụ gây ra gọi là sai số dụng cụ.",
+    "Đo trực tiếp một đại lượng bằng dụng cụ đo, kết quả được đọc trực tiếp trên dụng cụ đo được gọi là phép đo gián tiếp.",
+    "Khi lặp lại các phép đo, ta nhận được các giá trị khác nhau, sự sai lệch này không có nguyên nhân rõ ràng gọi là sai số ngẫu nhiên.",
+    "Đo một đại lượng không trực tiếp mà thông qua công thức liên hệ với các đại lượng có thể đo trực tiếp gọi là phép đo gián tiếp."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 1502979,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý câu #682970; phương án lỗi (lặp $A_2$, ký tự \"$$\" thừa, đáp án dùng $m$ thay $n$)."
+ },
+ {
+  "id": 1503046,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Trùng ý câu #682760 (hai loại sai số theo nguyên nhân); nhiễu \"sai số đơn vị\" bịa, có lỗi chính tả \"sa số\"."
+ },
+ {
+  "id": 1503557,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #683028 (cùng bốn phát biểu về phép đo trực tiếp/gián tiếp, chỉ đảo thứ tự)."
+ },
+ {
+  "id": 1503584,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #684070 (đọc kết quả trên dụng cụ là phép đo trực tiếp)."
+ },
+ {
+  "id": 1503854,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn câu #684143 (thể tích hộp chữ nhật là phép đo gián tiếp)."
+ },
+ {
+  "id": 1512996,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #683347 (sai số dụng cụ thước 1 mm); nhiễu \"không xác định\", \"30 cm\" yếu, phương án thiếu dấu chấm."
+ },
+ {
+  "id": 1538401,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu #1538678 (sai số không có nguyên nhân rõ ràng là sai số ngẫu nhiên); câu dẫn dài, liệt kê nguyên nhân thừa."
+ },
+ {
+  "id": 1538678,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải nói sai số theo nguyên nhân gồm ba loại (hệ thống, dụng cụ, ngẫu nhiên), lệch SGK chỉ có hai loại; lặp \"Kết luận\" trước \"Chọn B.\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên nhân, sai số của phép đo gồm sai số hệ thống và sai số ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">Sai số ngẫu nhiên do nhiều yếu tố ngẫu nhiên không kiểm soát được (thao tác, giác quan, điều kiện bên ngoài) gây ra, nên không có nguyên nhân rõ ràng và thay đổi thất thường giữa các lần đo.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: sai số dụng cụ và sai số hệ thống có nguyên nhân xác định (cấu tạo, việc hiệu chỉnh dụng cụ đo); sai số tuyệt đối là cách biểu diễn độ lớn sai số, không phải một loại sai số theo nguyên nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1538800,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B7"
+  ],
+  "ly_do": "Câu dẫn \"Nguyên nhân do sai số ngẫu nhiên…, phát biểu nào sau đây không đúng?\" sai ngữ pháp; chữ \"không\" chưa in đậm.",
+  "moi": {
+   "question": "Nguyên nhân nào sau đây <b>không</b> gây ra sai số ngẫu nhiên trong quá trình đo một đại lượng vật lí?"
+  }
+ }
+]

@@ -1,0 +1,930 @@
+[
+ {
+  "id": 1237225,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218458911-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:195.3px;height:39.3px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218459095-hinh-3.png\" alt=\"Hình 3\" class=\"eq\" style=\"width:215.5px;height:39.2px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218459254-hinh-4.png\" alt=\"Hình 4\" class=\"eq\" style=\"width:217.7px;height:39px\" />.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218459422-hinh-5.png\" alt=\"Hình 5\" class=\"eq\" style=\"width:171.9px;height:37.3px\" />."
+   ],
+   "question": "Khoảng cách x tính từ vân sáng trung tâm đến vân tối thứ $k$ trong hệ vân giao thoa của thí nghiệm Young về giao thoa ánh sáng là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vân tối nằm giữa hai vân sáng nên cách vân sáng trung tâm một số nửa nguyên lần khoảng vân.</p><p class=\"text-base leading-relaxed my-2\">Với $i=\\dfrac{\\lambda D}{a}$, vân tối thứ $k$ có $x=\\left(k-\\dfrac12\\right)\\dfrac{\\lambda D}{a}$, $k=1;2;3;\\dots$</p><p class=\"text-base leading-relaxed my-2\">Chọn A. B có hệ số $\\frac14$ và C có $\\left(k+\\frac12\\right)$ với $k$ nhận cả giá trị âm hoặc 0 (cách viết khác, không đúng cho thứ tự vân), D là công thức của vân sáng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237242,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "5,21",
+   "question": "Thực hiện thí nghiệm giao thoa Young với ánh sáng đơn sắc có bước sóng 0,6 μm. Khoảng cách giữa hai khe là 0,5 mm. Khoảng cách từ mặt phẳng chứa hai khe đến màn ảnh là 1,25 m. Gọi M  và N là hai điểm trên màn ảnh giao thoa, cách vân sáng trung tâm lần lượt là 82,5 mm  và 38,5 mm. Tại thời điểm t = 0,  bắt đầu cho màn chuyển động thẳng đều theo phương vuông góc với mặt phẳng chứa hai khe và ra xa hai khe với tốc độ 20 cm/s. Thời điểm mà M, N cùng lúc là vân sáng lần thứ 2 có giá trị là bao nhiêu giây? (Kết quả làm tròn đến 2 chữ số thập phân)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vân sáng tại $x=ki$ với $i=\\dfrac{\\lambda D}{a}$; màn ra xa đều nên $D=1{,}25+0{,}2t$ (m).</p><p class=\"text-base leading-relaxed my-2\">Khoảng vân ban đầu $i_0=\\dfrac{0{,}6\\cdot10^{-6}\\cdot1{,}25}{0{,}5\\cdot10^{-3}}=1{,}5\\cdot10^{-3}$ m $=1{,}5$ mm.</p><p class=\"text-base leading-relaxed my-2\">Đặt $u=\\dfrac{D}{1{,}25}=1+0{,}16t$ thì $i=1{,}5u$ (mm).</p><p class=\"text-base leading-relaxed my-2\">$M$ sáng khi $k_M=\\dfrac{82{,}5}{1{,}5u}=\\dfrac{55}{u}$ nguyên; $N$ sáng khi $k_N=\\dfrac{38{,}5}{1{,}5u}=\\dfrac{77}{3u}$ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số $\\dfrac{k_M}{k_N}=\\dfrac{15}{7}$ nên $k_M=15n$, $k_N=7n$ ($n$ nguyên dương), suy ra $u=\\dfrac{11}{3n}$.</p><p class=\"text-base leading-relaxed my-2\">Vì $u\\ge1$ nên $n\\le3$; $t$ tăng khi $n$ giảm: $n=3$ là lần 1, $n=2$ là lần 2.</p><p class=\"text-base leading-relaxed my-2\">Với $n=2$: $u=\\dfrac{11}{6}$ nên $t=\\dfrac{11/6-1}{0{,}16}\\approx5{,}21$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5{,}21$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237605,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "Bộ nguồn, đèn laze, hai khe Young, màn quan sát.",
+    "Bộ nguồn, đèn laze, màn quan sát, hai khe Young.",
+    "Đèn laze, hai khe Young, màn quan sát, bộ nguồn.",
+    "Bộ nguồn, hai khe Young, đèn laze, màn quan sát."
+   ],
+   "question": "Hình bên là sơ đồ bố trí thí nghiệm giao thoa ánh sáng – đo bước sóng ánh sáng. Thứ tự sắp xếp đúng vị trí các dụng cụ thí nghiệm là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218471091-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:405.8px;height:auto\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bố trí thí nghiệm theo hình: nguồn điện cấp cho đèn laze; chùm laze đi qua hai khe Young rồi tới màn quan sát đặt xa.</p><p class=\"text-base leading-relaxed my-2\">Thứ tự đúng: bộ nguồn, đèn laze, hai khe Young, màn quan sát. Chọn A.</p><p class=\"text-base leading-relaxed my-2\">B, C, D đặt hai khe sau màn hoặc nguồn ở cuối nên không phù hợp với sơ đồ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237606,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "$i=\\frac{\\lambda D}{a}$ .",
+    "$i=\\frac{aD}{\\lambda }$ .",
+    "$i=\\frac{\\lambda }{aD}$ .",
+    "$i=\\frac{\\lambda a}{D}$ ."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là a, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là D. Khi nguồn sáng phát bức xạ đơn sắc có bước sóng λ thì khoảng vân giao thoa trên màn i là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong thí nghiệm Young, khoảng vân là khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp trên màn.</p><p class=\"text-base leading-relaxed my-2\">Công thức tính khoảng vân: $i=\\frac{\\lambda D}{a}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó: $\\lambda$ là bước sóng ánh sáng, $D$ là khoảng cách từ hai khe đến màn, $a$ là khoảng cách giữa hai khe.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237611,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, hai khe Young S1, S2 được chiếu bằng ánh sáng đơn sắc từ đèn Đ. Khoảng cách giữa hai khe S1, S2 là 1 mm, khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát E là 1,5 m. Kết quả, trên màn hứng thu được 9 vân sáng, đo khoảng cách giữa hai vân sáng ngoài cùng là 7,5 mm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218472113-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:393.7px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hệ vân giao thoa trên màn hứng, ngay chính giữa miền giao thoa là vân sáng.",
+     "answer": true
+    },
+    {
+     "text": "Vân sáng là kết quả của hai sóng ánh sáng gặp nhau triệt tiêu lẫn nhau. Vân tối là kết quả hai sóng ánh sáng ngược pha tăng cường lẫn nhau.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng vân là 1,2 mm.",
+     "answer": false
+    },
+    {
+     "text": "Ánh sáng đơn sắc dùng trong thí nghiệm có bước sóng  625 nm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên màn có 9 vân sáng liên tiếp nên có 8 khoảng vân: $8i=7{,}5$ mm, suy ra $i=0{,}9375$ mm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng: chính giữa miền giao thoa là vân sáng trung tâm (hai sóng cùng pha).</p><p class=\"text-base leading-relaxed my-2\">b) Sai: vân sáng là hai sóng cùng pha tăng cường nhau, vân tối là hai sóng ngược pha triệt tiêu nhau; đề phát biểu ngược lại.</p><p class=\"text-base leading-relaxed my-2\">c) Sai: khoảng vân là 0,9375 mm, không phải 1,2 mm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: $\\lambda=\\dfrac{ai}{D}=\\dfrac{10^{-3}\\cdot0{,}9375\\cdot10^{-3}}{1{,}5}=6{,}25\\cdot10^{-7}$ m $=625$ nm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237766,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "Bước sóng của ánh sáng đơn sắc.",
+    "Tần số của sóng âm.",
+    "Chiết suất của môi trường.",
+    "Bước sóng của sóng cơ."
+   ],
+   "question": "Thí nghiệm Young về giao thoa ánh sáng được dùng để đo:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thí nghiệm Young về giao thoa ánh sáng dùng hai khe hẹp song song được chiếu bởi nguồn sáng đơn sắc, tạo ra hệ vân giao thoa trên màn quan sát.</p><p class=\"text-base leading-relaxed my-2\">Khoảng vân được xác định bởi công thức $i = \\dfrac{\\lambda D}{a}$, trong đó $\\lambda$ là bước sóng ánh sáng, $D$ là khoảng cách từ hai khe đến màn, $a$ là khoảng cách giữa hai khe.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $\\lambda = \\dfrac{i\\,a}{D}$: khi đo được $i$, $a$, $D$ thì xác định được bước sóng $\\lambda$ của ánh sáng đơn sắc.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại không đúng: tần số sóng âm, chiết suất môi trường và bước sóng sóng cơ không được đo trực tiếp bằng thí nghiệm Young.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: thí nghiệm Young dùng để đo bước sóng của ánh sáng đơn sắc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1237778,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    " = 0,64m, màu vàng.",
+    " = 0,58m, màu lục.",
+    " = 0,75m, màu đỏ.",
+    " = 0,4m, màu tím."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng (hai khe được chiếu sáng bởi ánh sáng đơn sắc), khoảng cách giữa hai khe a = 1,5mm, khoảng cách từ hai khe đến màn D = 2m, khoảng cách giữa hai vân sáng liên tiếp là 1mm. Bước sóng và màu của ánh sáng đó là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân giao thoa là khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp: $i=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Từ đó suy ra bước sóng: $\\lambda=\\dfrac{i\\,a}{D}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số, đổi $D=2\\text{ m}=2000\\text{ mm}$: $\\lambda=\\dfrac{1\\cdot 1{,}5}{2000}\\text{ mm}=7{,}5\\cdot 10^{-4}\\text{ mm}=0{,}75\\ \\mu\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Bước sóng $0{,}75\\ \\mu\\text{m}=750\\text{ nm}$ nằm ở vùng đầu bước sóng của ánh sáng đỏ, nên ánh sáng này có màu đỏ.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238754,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "0,6",
+   "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, khoảng cách giữa hai khe là 1 mm, khoảng cách từ hai khe đến màn là 1 m, ánh sáng đơn sắc dùng trong thí nghiệm có bước sóng $\\lambda\\,(0{,}46\\,\\mu\\text{m} \\le \\lambda \\le 0{,}76\\,\\mu\\text{m})$. Tại vị trí cách vân sáng trung tâm 1,8 mm là một vân sáng. Bước sóng của ánh sáng dùng trong thí nghiệm là bao nhiêu μm?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vân sáng: $x = k\\dfrac{\\lambda D}{a}$, suy ra $\\lambda = \\dfrac{x a}{k D}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\lambda = \\dfrac{1{,}8 \\cdot 10^{-3} \\cdot 10^{-3}}{k \\cdot 1} = \\dfrac{1{,}8}{k}\\ \\mu\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện $0{,}46 \\le \\dfrac{1{,}8}{k} \\le 0{,}76$ cho $2{,}37 \\le k \\le 3{,}91$, chỉ có $k = 3$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda = \\dfrac{1{,}8}{3} = 0{,}6\\ \\mu\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6$ μm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238957,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "1,5λ.",
+    "2,5λ.",
+    "2λ.",
+    "3λ."
+   ],
+   "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đơn sắc có bước sóng λ. Nếu tại điểm M trên màn quan sát có vân tối thứ hai (tính từ vân sáng trung tâm) thì hiệu đường đi của ánh sáng từ hai khe S1, S2 đến M có độ lớn bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vân tối tại M khi $d_2-d_1=(k-0{,}5)\\lambda$ với $k=1,2,\\dots$ là thứ tự vân tối tính từ vân trung tâm.</p><p class=\"text-base leading-relaxed my-2\">Vân tối thứ hai: $k=2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow |d_2-d_1|=(2-0{,}5)\\lambda=1{,}5\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2{,}5\\lambda$ ứng với vân tối thứ ba; $2\\lambda$ và $3\\lambda$ là hiệu đường đi nguyên lần $\\lambda$, ứng với vân sáng bậc 2 và bậc 3.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238958,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "1,5 mm.",
+    "0,75 mm.",
+    "0,60 mm.",
+    "1,2 mm."
+   ],
+   "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng đơn sắc, khoảng cách giữa 5 vân sáng liên tiếp trên màn quan sát là 3,0 mm. Khoảng vân trên màn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">5 vân sáng liên tiếp có $5-1=4$ khoảng vân.</p><p class=\"text-base leading-relaxed my-2\">$4i=3{,}0$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow i=\\dfrac{3{,}0}{4}=0{,}75$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,60 mm là chia cho 5 (đếm số vân thay vì số khoảng); 1,5 mm là chia cho 2; 1,2 mm không bằng $3{,}0/4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1238966,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "0,6",
+   "question": "Thực hiện thí nghiệm Y-âng về giao thoa với ánh sáng có bước sóng 𝜆. Khoảng cách giữa hai khe hẹp là 1 mm. Trên màn quan sát, tại điểm M cách vân trung tâm 4,2 mm có vân sáng bậc 5. Giữ cố định các điều kiện khác, di chuyển dần màn quan sát dọc theo đường thẳng vuông góc với mặt phẳng chứa hai khe ra xa cho đến khi tại M là vân tối lần thứ hai thì khoảng dịch màn là 0,6 m. Bước sóng 𝜆 bằng bao nhiêu  $\\mu m$ ?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Màn ra xa thì khoảng vân $i=\\dfrac{\\lambda D}{a}$ tăng nên $\\dfrac{x_M}{i}$ giảm dần từ 5: tại $M$ lần lượt là vân tối ($4{,}5i$), vân sáng ($4i$), rồi vân tối lần thứ hai ($3{,}5i$).</p><p class=\"text-base leading-relaxed my-2\">Ban đầu $x_M=5\\dfrac{\\lambda D}{a}$; lúc sau $x_M=3{,}5\\dfrac{\\lambda(D+0{,}6)}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 5D=3{,}5(D+0{,}6)$ nên $D=1{,}4$ m.</p><p class=\"text-base leading-relaxed my-2\">Bước sóng $\\lambda=\\dfrac{x_Ma}{5D}=\\dfrac{4{,}2\\cdot10^{-3}\\cdot10^{-3}}{5\\cdot1{,}4}=0{,}6\\cdot10^{-6}$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}6$ μm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1241997,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "0,6",
+   "question": "Trong thí nghiệm giao thoa ánh sáng bởi khe Young, khoảng cách giữa hai khe là a = 1 mm, khoảng cách từ hai khe đến màn quan sát là D = 2 m. Ánh sáng dùng trong thí nghiệm có bước sóng <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218596713-hinh-61.png\" alt=\"Hình 61\" class=\"eq\" style=\"width:14.6px;height:18.3px\" />. Người ta đo được khoảng cách giữa 3 vân sáng liên tiếp trên màn quan sát là 2,4mm. Giá trị của <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218596713-hinh-61.png\" alt=\"Hình 61\" class=\"eq\" style=\"width:14.6px;height:18.3px\" /> tính theo đơn vị <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218596890-hinh-62.png\" alt=\"Hình 62\" class=\"eq\" style=\"width:26.7px;height:13.9px\" /> bằng bao nhiêu? (Kết quả làm tròn đến chữ số thứ nhất sau dấu phẩy)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba vân sáng liên tiếp cách nhau 2 khoảng vân: $2i = 2{,}4$ mm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$i = 1{,}2$ mm.</p><p class=\"text-base leading-relaxed my-2\">Khoảng vân: $i = \\dfrac{\\lambda D}{a}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\lambda = \\dfrac{ia}{D}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\lambda = \\dfrac{1{,}2\\cdot 10^{-3}\\cdot 1\\cdot 10^{-3}}{2} = 0{,}6\\cdot 10^{-6}$ m $= 0{,}6\\ \\mu$m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,6 µm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245657,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "3,6 mm.",
+    "4,0 mm.",
+    "4,6 mm.",
+    "4,5 mm."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là 1,5 mm, khoảng cách từ hai khe đến màn là 2 m. Chiếu ánh sáng đơn sắc có bước sóng 0,6 µm vào hai khe. Khoảng cách từ vân sáng trung tâm đến vân tối thứ 5 bằng:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i=\\dfrac{\\lambda D}{a}$; vân tối thứ $n$ cách vân trung tâm $(n-0{,}5)i$.</p><p class=\"text-base leading-relaxed my-2\">$i=\\dfrac{0{,}6\\cdot10^{-6}\\cdot2}{1{,}5\\cdot10^{-3}}=0{,}8$ mm.</p><p class=\"text-base leading-relaxed my-2\">$x=4{,}5\\cdot0{,}8=3{,}6$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,0 mm là $5i$, vị trí vân sáng bậc 5; 4,5 mm chỉ lấy hệ số 4,5 mà không nhân $i=0{,}8$ mm; 4,6 mm không khớp $4{,}5i$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245660,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "tăng a 1,5 lần, giữ D không đổi.",
+    "giảm a 1,5 lần, giữ D không đổi.",
+    "tăng D 1,5 lần, giữ a không đổi.",
+    "giữ D và a không đổi."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, ban đầu hai khe được chiếu bằng nguồn phát ánh sáng đơn sắc có bước sóng λ. Khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là D và hai khe cách nhau một khoảng a. Khi thay nguồn bằng ánh sáng đơn sắc có bước sóng 1,5λ, để khoảng vân có độ lớn không đổi, ta có thể",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân trong thí nghiệm Young: $i=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $i=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Sau khi đổi bước sóng thành $\\lambda'=1,5\\lambda$, khoảng vân mới là $i'=\\dfrac{1,5\\lambda D'}{a'}$.</p><p class=\"text-base leading-relaxed my-2\">Yêu cầu khoảng vân không đổi: $i'=i$, tức $\\dfrac{1,5\\lambda D'}{a'}=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{D'}{a'}=\\dfrac{D}{1,5a}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra từng phương án:</p><p class=\"text-base leading-relaxed my-2\">- A: $a'=1,5a$, $D'=D$ thì $\\dfrac{D'}{a'}=\\dfrac{D}{1,5a}$. Thỏa mãn.</p><p class=\"text-base leading-relaxed my-2\">- B: $a'=a/1,5$, $D'=D$ thì $\\dfrac{D'}{a'}=\\dfrac{1,5D}{a}$. Không thỏa mãn.</p><p class=\"text-base leading-relaxed my-2\">- C: $D'=1,5D$, $a'=a$ thì $\\dfrac{D'}{a'}=\\dfrac{1,5D}{a}$. Không thỏa mãn.</p><p class=\"text-base leading-relaxed my-2\">- D: $D'=D$, $a'=a$ thì $i'=1,5i$. Không thỏa mãn.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>A</b>, tăng $a$ lên 1,5 lần và giữ $D$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245672,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "question": "Trong một thí nghiệm Young về giao thoa ánh sáng đơn sắc, biết a = 0,2 mm, D = 1,2 m và khoảng cách giữa 4 vân sáng liên tiếp là 9 mm. Trong các phát biểu sau, phát biểu nào là đúng, phát biểu nào là sai?",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Sóng ánh sáng là sóng điện từ nên truyền được trong môi trường rắn, lỏng, khí và không truyền được trong chân không.",
+     "answer": false
+    },
+    {
+     "text": "Ứng dụng của hiện tượng giao thoa ánh sáng để đo bước sóng của ánh sáng.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng của ánh sáng trong thí nghiệm trên là 0,5 mm.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách từ vân sáng bậc 2 đến vân tối thứ 7 khác bên so với vân sáng trung tâm là 27 mm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Tóm tắt:</strong> $a = 0{,}2$ mm $= 2\\cdot10^{-4}$ m; $D = 1{,}2$ m. Khoảng cách 4 vân sáng liên tiếp là $3i = 9$ mm.</p><p class=\"text-base leading-relaxed my-2\"><strong>Khoảng vân:</strong> $i = \\dfrac{9}{3} = 3$ mm $= 3\\cdot10^{-3}$ m.</p><p class=\"text-base leading-relaxed my-2\"><strong>Bước sóng:</strong> $i = \\dfrac{\\lambda D}{a}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\lambda = \\dfrac{i\\,a}{D} = \\dfrac{3\\cdot10^{-3}\\cdot 2\\cdot10^{-4}}{1{,}2} = 5\\cdot10^{-7}$ m $= 0{,}5$$\\mu$m.</p><p class=\"text-base leading-relaxed my-2\"><strong>a) Sai.</strong> Ánh sáng là sóng điện từ nên truyền được cả trong chân không (với vận tốc $c = 3\\cdot10^8$ m/s), không phải chỉ trong môi trường vật chất.</p><p class=\"text-base leading-relaxed my-2\"><strong>b) Đúng.</strong> Giao thoa ánh sáng được dùng để đo bước sóng ánh sáng, chẳng hạn trong thí nghiệm Young như đề bài đã thực hiện.</p><p class=\"text-base leading-relaxed my-2\"><strong>c) Sai.</strong> Bước sóng tính được là $\\lambda = 0{,}5$ $\\mu$m, không phải $0{,}5$ mm.</p><p class=\"text-base leading-relaxed my-2\"><strong>d) Sai.</strong> Vân sáng bậc 2 cách vân trung tâm: $x_1 = 2i = 6$ mm (một bên). Vân tối thứ 7 cách vân trung tâm: $x_2 = (7-0{,}5)i = 6{,}5i = 19{,}5$ mm (bên kia). Khoảng cách giữa chúng: $d = 6 + 19{,}5 = 25{,}5$ mm $\\neq 27$ mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1245675,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "5000",
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc, khoảng cách hai khe không đổi. Khi khoảng cách từ mặt phẳng chứa hai khe tới màn quan sát là D thì khoảng vân trên màn  là 1mm. Khi khoảng cách từ mặt phẳng chứa hai khe tới màn quan sát là (D +  $\\Delta$ D) thì khoảng vân trên màn tương ứng là 3mm. Khi khoảng cách từ mặt phẳng chứa hai khe tới màn quan sát là (D + 2 $\\Delta$ D) thì khoảng vân trên màn là bao nhiêu μm?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i = \\dfrac{\\lambda D}{a}$, nên khi $D$ tăng thêm $\\Delta D$ thì $i$ tăng thêm $\\dfrac{\\lambda \\Delta D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $i_1 = 1$ mm đến $i_2 = 3$ mm: $\\dfrac{\\lambda \\Delta D}{a} = 3 - 1 = 2$ mm.</p><p class=\"text-base leading-relaxed my-2\">Khi $D + 2\\Delta D$: $i_3 = i_1 + 2 \\cdot \\dfrac{\\lambda \\Delta D}{a} = 1 + 2 \\cdot 2 = 5$ mm.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $5\\ \\text{mm} = 5000\\ \\mu\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5000$ μm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1246831,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 3,
+   "options": [
+    "khoảng cách từ hai khe đến màn quan sát.",
+    "khoảng cách giữa hai khe hẹp.",
+    "khoảng cách giữa một vân sáng và một vân tối liền kề.",
+    "khoảng cách giữa hai vân sáng liền kề."
+   ],
+   "question": "Trong thí nghiệm giao thoa sóng ánh sáng, khoảng vân chính là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i$ là khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp trên màn quan sát trong thí nghiệm Y-âng.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $i=\\dfrac{\\lambda D}{a}$, với $\\lambda$ là bước sóng, $D$ là khoảng cách từ hai khe đến màn, $a$ là khoảng cách giữa hai khe.</p><p class=\"text-base leading-relaxed my-2\">Xét các phương án:</p><p class=\"text-base leading-relaxed my-2\">A sai: $D$ là khoảng cách từ hai khe đến màn, không phải khoảng vân.</p><p class=\"text-base leading-relaxed my-2\">B sai: $a$ là khoảng cách giữa hai khe hẹp.</p><p class=\"text-base leading-relaxed my-2\">C sai: khoảng cách giữa vân sáng và vân tối liền kề bằng $\\dfrac{i}{2}$, không phải $i$.</p><p class=\"text-base leading-relaxed my-2\">D đúng: khoảng cách giữa hai vân sáng liền kề bằng đúng một khoảng vân.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1247591,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "0,75",
+   "question": "Để xác định bước sóng ánh sáng đỏ, một nhóm học sinh bố trí thí nghiệm Young về giao thoa ánh sáng như sau: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218724663-hinh-17.png\" alt=\"Hình 17\" class=\"eq\" style=\"width:81px;height:35.4px\" />màn quan sát cách mặt phẳng chứa hai khe một khoảng không đổi D = 1 m và khoảng cách giữa hai khe S1S2 = a = 1 mm. Nhóm học sinh quan sát thấy trong bề rộng vùng giao thoa có 5 vân sáng và dùng thước đo được khoảng cách giữa 2 vân sáng ngoài cùng là 0,3 cm. Hãy xác định bước sóng dùng trong thí nghiệm theo đơn vị micromet (m). Làm tròn kết quả đến chữ số hàng phần trăm.",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giữa 5 vân sáng liên tiếp có 4 khoảng vân: $4i=0,3$ cm $=3$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow i=0,75$ mm.</p><p class=\"text-base leading-relaxed my-2\">Bước sóng: $\\lambda=\\dfrac{ai}{D}=\\dfrac{1\\cdot 10^{-3}\\cdot 0,75\\cdot 10^{-3}}{1}=0,75\\cdot 10^{-6}$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $\\lambda=0,75\\ \\mu m$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1346887,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "question": "Một học sinh thực hiện thí nghiệm giao thoa ánh sáng đơn sắc với hai khe Young thì đo được khoảng cách giữa 9 vân sáng liên tiếp rộng 4 mm ở trên màn.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khoảng cách giữa hai vân sáng liên tiếp nhau là một khoảng vân i.",
+     "answer": true
+    },
+    {
+     "text": "Trên màn quan sát, vị trí vân tối ứng với hai sóng ánh sáng tăng cường lẫn nhau.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng vân đo được trong thí nghiệm là 0,5 mm.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tăng khoảng cách D giữa hai khe đến màn lên 2 lần thì khoảng vân i giảm 2 lần.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng cách giữa 9 vân sáng liên tiếp gồm 8 khoảng vân, nên:</p><p class=\"text-base leading-relaxed my-2\">$8i = 4\\,\\text{mm}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow i = \\dfrac{4}{8} = 0{,}5\\,\\text{mm}$</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Khoảng cách giữa hai vân sáng liên tiếp (hoặc hai vân tối liên tiếp) được định nghĩa là khoảng vân $i$.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Sai.</b> Vị trí vân tối là nơi hai sóng ánh sáng từ hai khe gặp nhau và triệt tiêu lẫn nhau (hiệu đường đi bằng số lẻ lần nửa bước sóng). Tăng cường lẫn nhau là vị trí vân sáng.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Khoảng vân $i = 0{,}5\\,\\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Khoảng vân được tính theo công thức $i = \\dfrac{\\lambda D}{a}$, tỉ lệ thuận với khoảng cách $D$ từ hai khe đến màn. Nếu $D$ tăng 2 lần thì $i$ tăng 2 lần, không giảm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1346889,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "2",
+   "question": "Trong thí nghiệm Young, người ta dùng ánh sáng đơn sắc có bước sóng λ = 0,5 μm. Khoảng cách giữa hai khe sáng là 1,5 mm, khoảng cách giữa hai khe đến màn hứng vân là 3m. Xác định khoảng cách giữa ba vân sáng liên tiếp (theo mm).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân: $i=\\dfrac{\\lambda D}{a}=\\dfrac{0{,}5\\cdot10^{-6}\\cdot3}{1{,}5\\cdot10^{-3}}=10^{-3}\\ \\text{m}=1\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Ba vân sáng liên tiếp có hai khoảng vân giữa vân đầu và vân cuối: $d=2i=2\\cdot1=2\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2\\ \\text{mm}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1473193,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "0,25 mm.",
+    "1,00 mm.",
+    "0,75 mm.",
+    "0,50 mm."
+   ],
+   "question": "Trong thí nghiệm giao thoa ánh sáng Young, khoảng cách hai khe S1S2 là 2mm, khoảng cách từ S1S2 đến màn là 3m, bước sóng ánh sáng bằng 0,5μm. Khoảng vân đo được có giá trị",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân trong thí nghiệm Y-âng: $i = \\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$i = \\dfrac{0{,}5\\cdot 10^{-6}\\cdot 3}{2\\cdot 10^{-3}} = 0{,}75\\cdot 10^{-3}\\ \\text{m} = 0{,}75\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($0{,}25$ mm) $= \\dfrac{\\lambda}{a}$, quên nhân với $D$. B ($1{,}00$ mm) và D ($0{,}50$ mm) không đúng vì $\\dfrac{\\lambda D}{a} = 0{,}75\\ \\text{mm}$ với đúng $\\lambda$, $D$, $a$ của đề (không có phép tính nào từ dữ kiện đề ra các giá trị này).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475009,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "là sóng điện từ.",
+    "có tính chất sóng.",
+    "là sóng ngang.",
+    "có tính chất hạt."
+   ],
+   "question": "Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm chứng tỏ ánh sáng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giao thoa là hiện tượng đặc trưng của sóng: hai sóng kết hợp gặp nhau tạo ra các vùng cực đại và cực tiểu xen kẽ.</p><p class=\"text-base leading-relaxed my-2\">Hiện tượng giao thoa ánh sáng (ví dụ thí nghiệm Y-âng) quan sát được các vân sáng, vân tối xen kẽ, chứng tỏ ánh sáng có tính chất sóng.</p><p class=\"text-base leading-relaxed my-2\">Tính chất hạt của ánh sáng được chứng tỏ bởi hiện tượng quang điện và hiệu ứng Compton, không phải giao thoa. Các đáp án A và C không đúng vì giao thoa không chứng minh ánh sáng là sóng điện từ hay sóng ngang.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477020,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "6",
+   "question": "Khi thực hiện giao thoa ánh sáng, nếu dùng bước sóng $\\lambda_1 = 0{,}6$ μm thì người ta đo được 13 vân sáng trên đoạn MN (với M là vân sáng trung tâm, N là một vân sáng). Thay bước sóng dùng trong thí nghiệm thành $\\lambda_2 = 0{,}4$ μm và giữ nguyên các điều kiện khác thì số vân sáng trên đoạn MN thay đổi bao nhiêu vân?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân tỉ lệ với bước sóng: $i = \\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">M là vân trung tâm, N là vân sáng, 13 vân sáng nên $MN = 12 i_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{i_2}{i_1} = \\dfrac{\\lambda_2}{\\lambda_1} = \\dfrac{0{,}4}{0{,}6} = \\dfrac{2}{3}$ nên $MN = 12 i_1 = 18 i_2$.</p><p class=\"text-base leading-relaxed my-2\">N là vân sáng bậc 18 của $\\lambda_2$, nên có $18 + 1 = 19$ vân sáng trên MN.</p><p class=\"text-base leading-relaxed my-2\">Số vân sáng tăng thêm: $19 - 13 = 6$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $6$ vân.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478008,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "9.",
+    "12.",
+    "10.",
+    "11."
+   ],
+   "question": "Trong thí nghiệm giao thoa ánh sáng của Y-âng, khoảng cách hai khe là a = 1,5 mm; khoảng cách từ màn quan sát đến màn chứa hai khe là D = 1,2 m. Chiếu đồng thời hai bức xạ có bước sóng $\\lambda_1$ = 0,45 μm và $\\lambda_2$ = 0,63 μm. Trên màn quan sát, trong khoảng giữa hai vân sáng liên tiếp cùng màu với vân trung tâm ta quan sát được bao nhiêu vân sáng đơn sắc?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bức xạ cho hệ vân sáng chồng nhau; vân cùng màu vân trung tâm là vị trí hai vân sáng trùng nhau: $k_1 i_1 = k_2 i_2$.</p><p class=\"text-base leading-relaxed my-2\">$i_1 = \\dfrac{0{,}45\\cdot 10^{-6}\\cdot 1{,}2}{1{,}5\\cdot 10^{-3}} = 0{,}36\\ \\text{mm}$; $i_2 = \\dfrac{0{,}63\\cdot 10^{-6}\\cdot 1{,}2}{1{,}5\\cdot 10^{-3}} = 0{,}504\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{k_1}{k_2} = \\dfrac{\\lambda_2}{\\lambda_1} = \\dfrac{63}{45} = \\dfrac{7}{5}$, nên hai vân trùng liên tiếp ứng $k_1 = 7$, $k_2 = 5$ (khoảng vân trùng $= 7i_1 = 2{,}52$ mm).</p><p class=\"text-base leading-relaxed my-2\">Trong khoảng giữa hai vân trùng liên tiếp có $7 - 1 = 6$ vân sáng của $\\lambda_1$ và $5 - 1 = 4$ vân sáng của $\\lambda_2$; các vân này không trùng nhau, nên số vân đơn sắc là $6 + 4 = 10$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($9$) tính $7 + 5 - 3$, không có cơ sở. B ($12$) $= 7 + 5$, đếm cả hai vân ở đầu mút (hai vân trùng không nằm trong khoảng). D ($11$) không đúng vì $6 + 4 = 10 \\neq 11$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478118,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "6",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791224893925-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:248.5px;height:auto\" />Khi thực hiện giao thoa ánh sáng, nếu dùng bước sóng $\\lambda_1$ = 0,6 μm thì người ta đo được 13 vân sáng trên đoạn MN (với M,N là hai vân sáng). Thay bước sóng dùng trong thí nghiệm thành $\\lambda_1$ = 0,4 μm và giữ nguyên các điều kiện khác thì số vân sáng trên đoạn MN thay đổi bao nhiêu vân?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">M, N là vân sáng, trên MN có 13 vân sáng</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$MN = 12i_1$.</p><p class=\"text-base leading-relaxed my-2\">Khoảng vân $i = \\dfrac{\\lambda D}{a}$, các điều kiện khác giữ nguyên nên $\\dfrac{i_2}{i_1} = \\dfrac{\\lambda_2}{\\lambda_1} = \\dfrac{0{,}4}{0{,}6} = \\dfrac23$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow MN = 12i_1 = 18i_2$, M và N vẫn là vân sáng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Số vân sáng mới là $18+1 = 19$.</p><p class=\"text-base leading-relaxed my-2\">Số vân sáng tăng $19-13 = 6$ vân.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1506969,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218927964-hinh-1.png\" alt=\"Hình 1\" class=\"eq\" style=\"width:51px;height:37.9px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218928124-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:47px;height:37.9px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218928339-hinh-3.png\" alt=\"Hình 3\" class=\"eq\" style=\"width:51px;height:37.9px\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218928511-hinh-4.png\" alt=\"Hình 4\" class=\"eq\" style=\"width:49px;height:36.4px\" />"
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc có bước sóng λ, khoảng cách giữa hai khe hẹp là a và khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là D. Khoảng vân đo được trên màn là i được tính bằng công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong thí nghiệm Young, khoảng vân là khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp: $i=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Các công thức còn lại sai: $\\dfrac{\\lambda D}{2a}$ thừa hệ số 2, $\\dfrac{\\lambda a}{D}$ đảo vai trò $a$, $D$, $\\dfrac{aD}{\\lambda}$ sai quan hệ với bước sóng ($i$ tỉ lệ thuận với $\\lambda$).</p><p class=\"text-base leading-relaxed my-2\">Chọn <b>C</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1507112,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B10_thieu_don_vi_ket_qua"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "7,35",
+   "question": "Trong thí nghiệm về giao thoa ánh sáng, nguồn sáng S phát đồng thời 2 bức xạ có bước sóng là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218934779-hinh-13.png\" alt=\"Hình 13\" class=\"eq\" style=\"width:18.9px;height:22.7px\" />= 0,42<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218934949-hinh-14.png\" alt=\"Hình 14\" class=\"eq\" style=\"width:12.7px;height:17.1px\" />m và <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218935216-hinh-15.png\" alt=\"Hình 15\" class=\"eq\" style=\"width:19.9px;height:21.6px\" /> = 0,7<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218936091-hinh-16.png\" alt=\"Hình 16\" class=\"eq\" style=\"width:12.7px;height:17.1px\" />m. Khoảng cách hai khe $S_1$ và S2 là a = 0,8mm, màn ảnh cách 2 khe là D = 2,4m. Xét cùng 1 phía của vân sáng trung tâm, tính khoảng cách từ vân tối thứ 3 của bức xạ <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218936266-hinh-17.png\" alt=\"Hình 17\" class=\"eq\" style=\"width:18.9px;height:22.7px\" /> và vân sáng thứ 5 của bức xạ <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218936436-hinh-18.png\" alt=\"Hình 18\" class=\"eq\" style=\"width:19.9px;height:21.6px\" />. (Kết quả được làm tròn đến chữ số hàng phần trăm)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i = \\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$i_1 = \\dfrac{0{,}42\\cdot10^{-6}\\cdot 2{,}4}{0{,}8\\cdot10^{-3}} = 1{,}26\\cdot10^{-3}$ m $= 1{,}26$ mm.</p><p class=\"text-base leading-relaxed my-2\">$i_2 = \\dfrac{0{,}7\\cdot10^{-6}\\cdot 2{,}4}{0{,}8\\cdot10^{-3}} = 2{,}1$ mm.</p><p class=\"text-base leading-relaxed my-2\">Vân tối thứ 3 của $\\lambda_1$: $x_{t3} = (3 - 0{,}5)i_1 = 2{,}5\\cdot1{,}26 = 3{,}15$ mm.</p><p class=\"text-base leading-relaxed my-2\">Vân sáng thứ 5 của $\\lambda_2$: $x_{s5} = 5i_2 = 5\\cdot2{,}1 = 10{,}5$ mm.</p><p class=\"text-base leading-relaxed my-2\">Hai vân cùng phía vân trung tâm nên khoảng cách $\\Delta x = x_{s5} - x_{t3} = 10{,}5 - 3{,}15 = 7{,}35$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đáp số: 7,35 mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1509425,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "là sóng siêu âm.",
+    "có tính chất sóng.",
+    "là sóng dọc.",
+    "có tính chất hạt."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm chứng tỏ ánh sáng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiện tượng giao thoa chỉ xảy ra với sóng, nên việc quan sát được giao thoa ánh sáng chứng tỏ ánh sáng có bản chất sóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1514243,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "0,93",
+   "question": "Trong thí nghiệm Young về giao thoa với ánh sáng đơn sắc xác định. Ban đầu khoảng cách giữa hai khe là  $a$  thì tại điểm M trên màn quan sát có vân sáng bậc 7. Sau đó, người ta giảm khoảng cách giữa hai khe đi một đoạn bằng 0,2 mm thì tại M trở thành vân tối thứ 6. Khoảng cách ban đầu giữa hai khe là bao nhiêu milimet?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vị trí M không đổi. Ban đầu vân sáng bậc 7: $x_M=7\\dfrac{\\lambda D}a$. Sau khi giảm khe 0,2 mm, M là vân tối thứ 6 nên $x_M=5{,}5\\dfrac{\\lambda D}{a-0{,}2}$.</p><p class=\"text-base leading-relaxed my-2\">Cho hai biểu thức bằng nhau: $\\dfrac7a=\\dfrac{5{,}5}{a-0{,}2}$ nên $7(a-0{,}2)=5{,}5a$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=\\dfrac{1{,}4}{1{,}5}\\approx0{,}93$ mm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,93 mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514347,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": "18",
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là a = 0,3 mm; khoảng cách từ mặt phẳng chứa hai khe đến màn là D = 1,5 m. Hai khe được chiếu bởi ánh sáng đơn sắc có bước sóng λ = 0,6 µm. Khoảng cách giữa 7 vân sáng liên tiếp là bao nhiêu mm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân $i=\\dfrac{\\lambda D}a=\\dfrac{0{,}6\\cdot10^{-6}\\cdot1{,}5}{0{,}3\\cdot10^{-3}}=3\\cdot10^{-3}$ m $=3$ mm.</p><p class=\"text-base leading-relaxed my-2\">7 vân sáng liên tiếp có 6 khoảng vân: $d=6i=6\\cdot3=18$ mm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 18 mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1514503,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 3,
+   "options": [
+    "$i=\\frac{\\lambda a}{D}$ .",
+    "$i=\\lambda Da$ .",
+    "$i=\\frac{Da}{\\lambda }$ .",
+    "$i=\\frac{\\lambda D}{a}$ ."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng vân trên màn được tính theo biểu thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong thí nghiệm Young, hai khe cách nhau $a$, màn cách mặt phẳng hai khe một khoảng $D$ (với $D \\gg a$), ánh sáng đơn sắc có bước sóng $\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu đường đi từ hai khe đến điểm M trên màn cách vân trung tâm một đoạn $x$: $d_2-d_1=\\frac{ax}{D}$.</p><p class=\"text-base leading-relaxed my-2\">Vân sáng khi $d_2-d_1=k\\lambda$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$x_k=\\frac{k\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Khoảng vân: $i=x_{k+1}-x_k=\\frac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540663,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "tăng.",
+    "giảm.",
+    "không đổi.",
+    "tăng rồi giảm."
+   ],
+   "question": "Trong thí nghiệm giao thoa ánh sáng, nếu dịch chuyển màn quan sát lại gần hai khe sáng một đoạn ΔD thì khoảng vân sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức khoảng vân trong giao thoa ánh sáng với hai khe Y-âng:</p><p class=\"text-base leading-relaxed my-2\">$i = \\dfrac{\\lambda D}{a}$</p><p class=\"text-base leading-relaxed my-2\">trong đó $\\lambda$ là bước sóng ánh sáng, $a$ là khoảng cách giữa hai khe, $D$ là khoảng cách từ hai khe đến màn quan sát.</p><p class=\"text-base leading-relaxed my-2\">Khi dịch chuyển màn lại gần hai khe một đoạn $\\Delta D$ thì $D$ giảm (còn $\\lambda$ và $a$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Vì $i$ tỉ lệ thuận với $D$ nên khoảng vân giảm.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: khoảng vân giảm, chọn đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540686,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "question": "Trong một thí nghiệm Young về giao thoa ánh sáng, hai khe được chiếu bằng ánh sáng đơn sắc. Khoảng cách giữa hai khe là 0,6 mm. Khoảng vân trên màn quan sát đo được là 1 mm. Khoảng cách từ 2 khe đến màn là D = 1,25 m.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Bước sóng ánh sáng dùng trong thí nghiệm là 0,48 µm.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách từ vân sáng bậc 2 đến vân sáng bậc 5 cùng bên là 3 mm.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách ban đầu từ 2 khe đến màn là D = 1,25 m.",
+     "answer": true
+    },
+    {
+     "text": "Dịch chuyển màn ra xa thêm 25 cm thì khoảng vân đo được 0,8 mm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng vân: $i=\\dfrac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{ia}{D}=\\dfrac{10^{-3}\\cdot0{,}6\\cdot10^{-3}}{1{,}25}=0{,}48\\cdot10^{-6}\\ \\text{m}=0{,}48\\ \\mu\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hai vân sáng cùng bên: $\\Delta x=(5-2)i=3\\cdot1=3\\ \\text{mm}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Theo đề, $D=1{,}25\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $D'=1{,}25+0{,}25=1{,}5\\ \\text{m}$, $i'=\\dfrac{iD'}{D}=\\dfrac{1\\cdot1{,}5}{1{,}25}=1{,}2\\ \\text{mm}$ chứ không phải 0,8 mm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540696,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 0,
+   "options": [
+    "Vân sáng bậc 5.",
+    "Vân sáng bậc 6.",
+    "Vân tối thứ 5.",
+    "Vân sáng bậc 4."
+   ],
+   "question": "Hai khe Young cách nhau 3mm được chiếu sáng bởi ánh sáng đơn sắc có λ= 0,5μm. Khoảng cách từ hai khe đến màn là D = 1,5 m. Điểm M trên màn cách vân trung tâm 1,25 mm có vân sáng hay vân tối thứ mấy kể từ vân sáng trung tâm?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điểm M là vân sáng khi $x_M=ki$ ($k$ nguyên), là vân tối khi $x_M=(k+\\frac{1}{2})i$; vì vậy phải tính khoảng vân $i$ rồi xét tỉ số $\\frac{x_M}{i}$.</p><p class=\"text-base leading-relaxed my-2\">$i=\\frac{\\lambda D}{a}=\\frac{0{,}5\\cdot 10^{-6}\\cdot 1{,}5}{3\\cdot 10^{-3}}=2{,}5\\cdot 10^{-4}$ m $=0{,}25$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{x_M}{i}=\\frac{1{,}25}{0{,}25}=5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ tỉ số nguyên, M là vân sáng bậc 5.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: vân sáng bậc 6 cách vân trung tâm $6\\cdot 0{,}25=1{,}5$ mm; vân sáng bậc 4 cách $4\\cdot 0{,}25=1$ mm; vân tối thứ 5 cách $4{,}5\\cdot 0{,}25=1{,}125$ mm; không cái nào bằng $1{,}25$ mm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540702,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "$1,6 mm$ .",
+    "$0,8 mm$ .",
+    "$0,45 mm$ .",
+    "$0,4 mm$ ."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng, khoảng cách giữa hai khe là  $1,5mm$ , khoảng cách từ hai khe đến màn là  $2 m$ . Chiếu ánh sáng đơn sắc có bước sóng  $0,6\\mu m$  vào hai khe. Khoảng cách giữa hai vân sáng liền kề bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vân sáng liền kề cách nhau đúng một khoảng vân $i=\\frac{\\lambda D}{a}$ (điều kiện: đơn sắc, hai khe hẹp, $D\\gg a$).</p><p class=\"text-base leading-relaxed my-2\">$i=\\frac{0{,}6\\cdot 10^{-6}\\cdot 2}{1{,}5\\cdot 10^{-3}}=0{,}8\\cdot 10^{-3}$ m $=0{,}8$ mm.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $1{,}6$ mm $=2i$, là khoảng cách giữa hai vân sáng cách nhau một vân. $0{,}4$ mm $=\\frac{i}{2}$, là khoảng cách giữa một vân sáng và vân tối liền kề. $0{,}45$ mm ra khi đảo $D$ với $a$: $\\frac{\\lambda a}{D}=\\frac{0{,}6\\cdot 1{,}5}{2}=0{,}45$ mm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540752,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "$\\lambda =\\frac{D}{a.i}$ .",
+    "$\\lambda =\\frac{aD}{i}$ .",
+    "$\\lambda =\\frac{a.i}{D}$ .",
+    "$\\lambda =\\frac{D.i}{a}$ ."
+   ],
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng đơn sắc có bước sóng  $\\lambda$ , khoảng cách giữa hai khe là  $a$ , khoảng cách từ mặt phẳng chứa hai khe đến màn quan sát là  $D$ , khoảng vân là  $i$ . Bước sóng ánh sáng đơn sắc chiếu vào hai khe được tính bởi công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức khoảng vân trong thí nghiệm Young: $i=\\frac{\\lambda D}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Biến đổi để tính bước sóng: $\\lambda=\\frac{i\\,a}{D}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540778,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "x = k $\\frac{\\lambda a}{D}$  với kϵZ.",
+    "x = (k+0,5)  $\\frac{\\lambda a}{D}$  với kϵZ.",
+    "x = k  $\\frac{\\lambda D}{a}$  với kϵZ.",
+    "x = (k+0,5)  $\\frac{\\lambda D}{a}$  với kϵZ."
+   ],
+   "question": "Trong thí nghiệm Y-âng về giao thoa ánh sáng, bước sóng ánh sáng đơn sắc dùng trong thí nghiệm là λ, khoảng cách giữa hai khe là a, khoảng cách từ mặt phẳng chứa hai khe đến màn là D. Trên màn quan sát vị trí của vân sáng N cách vân sáng trung tâm một đoạn",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Công thức khoảng vân:</strong> $i = \\frac{\\lambda D}{a}$, trong đó $\\lambda$ là bước sóng, $D$ là khoảng cách từ hai khe đến màn, $a$ là khoảng cách giữa hai khe.</p><p class=\"text-base leading-relaxed my-2\"><strong>Vị trí vân sáng:</strong> Vị trí vân sáng bậc $k$ so với vân trung tâm là $x_s = k\\,i$. Thay công thức khoảng vân vào ta được $x_s = k\\frac{\\lambda D}{a}$ với $k \\in \\mathbb{Z}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>Đối chiếu:</strong> Phương án A sai vì đảo $D$ và $a$. Phương án B và D là vị trí vân tối (có thêm 0,5), không phải vân sáng.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540816,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 2,
+   "options": [
+    "tổng hợp ánh sáng trắng.",
+    "về ánh sáng đơn sắc.",
+    "giao thoa với khe Young.",
+    "tán sắc của Niutơn."
+   ],
+   "question": "Để đo bước sóng của ánh sáng người ta dùng thí nghiệm",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thí nghiệm giao thoa ánh sáng với khe Young cho phép đo bước sóng: $\\lambda=\\dfrac{ia}{D}$ khi đo được khoảng vân $i$, khoảng cách hai khe $a$ và khoảng cách từ hai khe đến màn $D$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C. Các thí nghiệm ở A, B, D dùng để nghiên cứu tính chất của ánh sáng (tổng hợp ánh sáng trắng, ánh sáng đơn sắc, tán sắc) chứ không dùng để đo bước sóng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540857,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "answer": 1,
+   "options": [
+    "Tối thứ 4.",
+    "Tối thứ 3.",
+    "Sáng bậc 4.",
+    "Sáng bậc 3."
+   ],
+   "question": "Trong một thí nghiệm giao thoa ánh sáng với khe Young, người ta đo được khoảng cách từ vân trung tâm đến vân sáng thứ mười là 4,0 mm. Ở vị trí cách vân trung tâm 1,0 mm sẽ là vân sáng hay tối?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng cách từ vân trung tâm đến vân sáng thứ mười là $10i$ (vân sáng bậc $k$ cách vân trung tâm $ki$), từ đó suy ra khoảng vân; vị trí $x$ là vân sáng nếu $x/i$ nguyên, là vân tối nếu $x/i$ bán nguyên.</p><p class=\"text-base leading-relaxed my-2\">$10i=4{,}0$ mm</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow i=0{,}4$ mm.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số $\\dfrac{x}{i}=\\dfrac{1{,}0}{0{,}4}=2{,}5=2+0{,}5$ là số bán nguyên nên tại đó là vân tối, ứng với $x=(k+0{,}5)i$ với $k=2$.</p><p class=\"text-base leading-relaxed my-2\">Vân tối thứ nhất ứng với $k=0$ (cách vân trung tâm $0{,}5i$) nên $k=2$ là vân tối thứ 3.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: vân tối thứ 4 ứng với $k=3$, khi đó $x=3{,}5\\cdot0{,}4=1{,}4$ mm, không bằng 1,0 mm (nhầm do đánh số vân tối từ $k$ thay vì $k+1$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C và D: vân sáng đòi hỏi $x=ki$, mà $x/i=2{,}5$ không nguyên (sáng bậc 3 cách $1{,}2$ mm, bậc 4 cách $1{,}6$ mm).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540893,
+  "chu_de": "Giao thoa ánh sáng qua khe Young",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Giao thoa ánh sáng qua khe Young",
+   "question": "Trong thí nghiệm Young về giao thoa ánh sáng có khoảng vân i:",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khoảng vân i bằng hai lần khoảng cách giữa vân sáng và vân tối liền kề.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tăng khoảng cách giữa hai khe lên gấp đôi và giữ nguyên các điều kiện khác thì khoảng vân cũng tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Hiệu đường đi của ánh sáng từ 2 khe đến vân cực đại bậc 4 trên màn là 4i.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng cách từ vân sáng bậc 3 đến vân tối thứ 5 ở hai bên so với vân sáng trung tâm là 7,5i.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Khoảng vân $i=\\dfrac{\\lambda D}{a}$. Vân sáng bậc $k$ cách vân trung tâm $x_k=ki$. Vân tối thứ $n$ (tính từ vân trung tâm về một phía) cách vân trung tâm $x=\\left(n-\\dfrac{1}{2}\\right)i$. Khoảng cách giữa vân sáng và vân tối liền kề là $\\dfrac{i}{2}$.</p>\n<p class=\"text-base leading-relaxed my-2\"><strong>a) Đúng.</strong> Khoảng cách giữa vân sáng và vân tối liền kề là $\\dfrac{i}{2}$, suy ra $i = 2\\cdot\\dfrac{i}{2}$.</p>\n<p class=\"text-base leading-relaxed my-2\"><strong>b) Sai.</strong> $i=\\dfrac{\\lambda D}{a}$ tỉ lệ nghịch với $a$. Khi $a' = 2a$ thì $i' = \\dfrac{\\lambda D}{2a}=\\dfrac{i}{2}$, khoảng vân giảm đi một nửa chứ không tăng gấp đôi.</p>\n<p class=\"text-base leading-relaxed my-2\"><strong>c) Sai.</strong> Hiệu đường đi tại vân sáng bậc $k$ là $\\delta = k\\lambda$. Với vân sáng bậc 4: $\\delta = 4\\lambda$, không phải $4i$.</p>\n<p class=\"text-base leading-relaxed my-2\"><strong>d) Đúng.</strong> Vân sáng bậc 3 cách vân trung tâm $3i$. Vân tối thứ 5 ở phía bên kia cách vân trung tâm $\\left(5-\\dfrac{1}{2}\\right)i = 4{,}5i$. Khoảng cách giữa hai vân ở hai bên vân trung tâm là $3i + 4{,}5i = 7{,}5i$.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
