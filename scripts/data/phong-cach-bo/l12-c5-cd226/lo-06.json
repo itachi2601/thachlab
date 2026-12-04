@@ -1,0 +1,333 @@
+[
+ {
+  "id": 1549433,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 0,
+   "options": [
+    "65K .",
+    "125K .",
+    "45K .",
+    "162K ."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Có 1 mg chất phóng xạ Pôloni $_{84}^{210}{Po}$ đặt trong một bình nhiệt lượng kế có nhiệt dung là 8J / K. Do phóng xạ <strong>α</strong> mà $_{84}^{210}{Po}$ chuyển thành $_{82}^{206}{Pb}$. Biết chu kì bán rã của Pôloni là 138 ngày đêm, khối lượng các hạt $_{84}^{210}{Po}$, $_{82}^{206}{Pb}$, <strong>α</strong> lần lượt là 209, 9828u; 205, 9744u; 4, 0026u. Cho N = 6,02.10$^{23}$ hạt/mol và 1u = 931, 5Mev/c$^{2}$ . Độ tăng nhiệt độ trong nhiệt lượng kế sau 1 giờ kể từ khi đặt Pôloni vào gần giá trị nào nhất sau đây?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt Po ban đầu: $N_0=\\frac{10^{-3}}{210}\\cdot6{,}02\\cdot10^{23}\\approx2{,}867\\cdot10^{18}$.</p><p class=\"text-base leading-relaxed my-2\">Sau $1$ giờ ($\\ll T=138$ ngày $=3312$ giờ), số hạt phân rã $\\Delta N=N_0\\left(1-2^{-1/3312}\\right)\\approx2{,}867\\cdot10^{18}\\cdot2{,}09\\cdot10^{-4}\\approx6{,}0\\cdot10^{14}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng mỗi phân rã: $Q=(209{,}9828-205{,}9744-4{,}0026)\\cdot931{,}5=0{,}0058\\cdot931{,}5\\approx5{,}40$ MeV.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Nhiệt toả ra $=6{,}0\\cdot10^{14}\\cdot5{,}40\\cdot1{,}6\\cdot10^{-13}\\approx518$ J (quy đổi $1$ MeV $=1{,}6\\cdot10^{-13}$ J).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta T=\\frac{518}{8}\\approx65$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550737,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 3,
+   "options": [
+    "$W = (m_C + m_D - m_A - m_B)c^2$",
+    "$W = (m_A + m_B - m_C - m_D)c$",
+    "$W = (m_A + m_B + m_C + m_D)c^2$",
+    "$W = (m_A + m_B - m_C - m_D)c^2$"
+   ],
+   "question": "Xét phản ứng $A + B \\to C + D$. Hệ thức xác định năng lượng $W$ của phản ứng (với $W \\gt 0$ thì phản ứng toả năng lượng) là",
+   "difficulty": "de",
+   "explanation": "Bài cho $W = (m_A + m_B - m_C - m_D)c^2$: khối lượng trước trừ khối lượng sau, nhân $c^2$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lấy khối lượng sau trừ trước làm đảo dấu, khi đó phản ứng toả lại cho $W \\lt 0$.",
+    "B": "Thiếu bình phương: năng lượng liên hệ với khối lượng qua $c^2$, không phải qua $c$.",
+    "C": "Năng lượng ứng với phần chênh khối lượng giữa hai vế, không phải tổng khối lượng mọi hạt."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550739,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 2,
+   "options": [
+    "$931{,}5\\ \\text{MeV}$",
+    "$931{,}5\\ \\text{J}/c^2$",
+    "$931{,}5\\ \\text{MeV}/c^2$",
+    "$931{,}5\\ \\text{eV}/c^2$"
+   ],
+   "question": "Trong tính năng lượng phản ứng hạt nhân, $1\\ \\text{u}$ bằng",
+   "difficulty": "de",
+   "explanation": "Bài cho $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$; u là đơn vị khối lượng nên phải có $/c^2$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "u là đơn vị khối lượng, MeV là đơn vị năng lượng; thiếu $/c^2$ thì sai thứ nguyên.",
+    "B": "Nhầm MeV với jun: hệ số 931,5 đi kèm MeV, đổi ra jun sẽ là một số rất nhỏ.",
+    "D": "Nhầm tiền tố: 931,5 đi với MeV, còn eV nhỏ hơn MeV một triệu lần."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550740,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 1,
+   "options": [
+    "$1\\ \\text{MeV} = 1{,}6\\cdot10^{-19}\\ \\text{J}$",
+    "$1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$",
+    "$1\\ \\text{MeV} = 1{,}6\\cdot10^{-16}\\ \\text{J}$",
+    "$1\\ \\text{MeV} = 1{,}6\\cdot10^{13}\\ \\text{J}$"
+   ],
+   "question": "Hệ thức đổi đơn vị năng lượng nào sau đây đúng?",
+   "difficulty": "de",
+   "explanation": "Bài cho $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}\\ \\text{J}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "$1{,}6\\cdot10^{-19}$ J là giá trị của 1 eV; quên nhân thêm $10^6$ của tiền tố mega.",
+    "C": "$1{,}6\\cdot10^{-16}$ J là giá trị của 1 keV; nhầm tiền tố kilô với mega.",
+    "D": "Sai dấu số mũ: năng lượng cỡ MeV của một hạt nhân rất nhỏ khi đổi ra jun."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550742,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 0,
+   "options": [
+    "lớn gấp hai lần",
+    "lớn gấp bốn lần",
+    "nhỏ bằng một nửa",
+    "bằng nhau"
+   ],
+   "question": "Hai phản ứng hạt nhân toả năng lượng, độ hụt khối của phản ứng thứ hai gấp đôi phản ứng thứ nhất. So với phản ứng thứ nhất, năng lượng toả ra của phản ứng thứ hai",
+   "difficulty": "trung-binh",
+   "explanation": "$W = \\Delta m\\,c^2$ tỉ lệ thuận với $\\Delta m$, nên $\\Delta m$ gấp đôi thì $W$ gấp đôi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Bình phương nằm ở $c$ chứ không ở $\\Delta m$, nên $W$ chỉ tỉ lệ bậc nhất với độ hụt khối.",
+    "C": "Đảo quan hệ: $W = \\Delta m\\,c^2$ tỉ lệ thuận chứ không tỉ lệ nghịch với độ hụt khối.",
+    "D": "$c^2$ là hằng số nhưng $W$ vẫn thay đổi theo $\\Delta m$, nên độ hụt khối gấp đôi thì $W$ đổi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550747,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Năng lượng của phản ứng $A + B \\to C + D$ được tính bằng $W = (m_A + m_B - m_C - m_D)c^2$. Mỗi phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Nếu $W \\gt 0$ thì phản ứng toả năng lượng.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tổng khối lượng nghỉ các hạt sau lớn hơn các hạt trước thì phản ứng toả năng lượng.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $W \\lt 0$ thì phản ứng thu năng lượng, phải cấp thêm năng lượng cho phản ứng.",
+     "answer": true
+    },
+    {
+     "text": "Phân hạch U-235 có $W \\lt 0$ vì hạt nhân nặng bị vỡ ra.",
+     "answer": false
+    }
+   ],
+   "explanation": "Trước nặng hơn thì toả ($W \\gt 0$); sau nặng hơn thì thu ($W \\lt 0$). Phân hạch U-235 làm tổng khối lượng nghỉ giảm nên toả năng lượng.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$W \\gt 0$ nghĩa là khối lượng nghỉ giảm, phần hụt biến thành năng lượng toả ra, nên không thể coi là sai.",
+    "1": "Khối lượng sau lớn hơn thì $W \\lt 0$, phản ứng thu năng lượng; cho là toả là đọc ngược dấu.",
+    "2": "Khối lượng nghỉ tăng phải lấy từ năng lượng cấp vào, đúng nghĩa phản ứng thu, nên không thể coi là sai.",
+    "3": "Hai mảnh vỡ bền hơn nên tổng khối lượng nghỉ giảm; phân hạch U-235 có $W \\gt 0$ và toả năng lượng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550749,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Để tính năng lượng toả ra của phản ứng ${}^{235}_{92}\\text{U} + {}^{1}_{0}\\text{n} \\to {}^{144}_{56}\\text{Ba} + {}^{89}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}$, một học sinh dùng khối lượng các hạt đo bằng u. Mỗi phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tổng khối lượng các hạt sau phản ứng là $m_{\\text{Ba}} + m_{\\text{Kr}} + 3m_{\\text{n}}$.",
+     "answer": true
+    },
+    {
+     "text": "Độ hụt khối của phản ứng chính là độ hụt khối của hạt nhân U-235.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $\\Delta m$ tính bằng u thì $W$ tính bằng MeV bằng $\\Delta m \\times 931{,}5$.",
+     "answer": true
+    },
+    {
+     "text": "Muốn đổi $W$ từ MeV sang jun thì chia cho $1{,}6\\cdot10^{-13}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "$\\Delta m = \\sum m_{\\text{trước}} - \\sum m_{\\text{sau}}$, cộng đủ cả nơtron, khác độ hụt khối một hạt nhân. Dùng $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ và nhân $1{,}6\\cdot10^{-13}$ để đổi MeV ra J.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Vế sau có nhiều hạt thì phải cộng đủ, kể cả ba nơtron sinh ra, nên không thể coi là sai.",
+    "1": "Độ hụt khối của phản ứng là chênh khối lượng giữa hai vế, khác độ hụt khối của riêng một hạt nhân.",
+    "2": "Thay $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ vào $W = \\Delta m\\,c^2$ thì $c^2$ triệt tiêu, nên không thể coi là sai.",
+    "3": "Vì $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}$ J, đổi MeV ra jun phải nhân với hệ số này, không phải chia."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552371,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Năng lượng của phản ứng $A + B \\to C + D$ được tính bằng $W = (m_A + m_B - m_C - m_D)c^2$. Mỗi phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Phân hạch U-235 có $W \\lt 0$ vì hạt nhân nặng bị vỡ ra.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $W \\gt 0$ thì phản ứng toả năng lượng.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $W \\lt 0$ thì phản ứng thu năng lượng, phải cấp thêm năng lượng cho phản ứng.",
+     "answer": true
+    },
+    {
+     "text": "Nếu tổng khối lượng nghỉ các hạt sau lớn hơn các hạt trước thì phản ứng toả năng lượng.",
+     "answer": false
+    }
+   ],
+   "explanation": "Trước nặng hơn thì toả ($W \\gt 0$); sau nặng hơn thì thu ($W \\lt 0$). Phân hạch U-235 làm tổng khối lượng nghỉ giảm nên toả năng lượng.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Hai mảnh vỡ bền hơn nên tổng khối lượng nghỉ giảm; phân hạch U-235 có $W \\gt 0$ và toả năng lượng.",
+    "1": "$W \\gt 0$ nghĩa là khối lượng nghỉ giảm, phần hụt biến thành năng lượng toả ra, nên không thể coi là sai.",
+    "2": "Khối lượng nghỉ tăng phải lấy từ năng lượng cấp vào, đúng nghĩa phản ứng thu, nên không thể coi là sai.",
+    "3": "Khối lượng sau lớn hơn thì $W \\lt 0$, phản ứng thu năng lượng; cho là toả là đọc ngược dấu."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552373,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Để tính năng lượng toả ra của phản ứng ${}^{235}_{92}\\text{U} + {}^{1}_{0}\\text{n} \\to {}^{144}_{56}\\text{Ba} + {}^{89}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}$, một học sinh dùng khối lượng các hạt đo bằng u. Mỗi phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Muốn đổi $W$ từ MeV sang jun thì chia cho $1{,}6\\cdot10^{-13}$.",
+     "answer": false
+    },
+    {
+     "text": "Độ hụt khối của phản ứng chính là độ hụt khối của hạt nhân U-235.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $\\Delta m$ tính bằng u thì $W$ tính bằng MeV bằng $\\Delta m \\times 931{,}5$.",
+     "answer": true
+    },
+    {
+     "text": "Tổng khối lượng các hạt sau phản ứng là $m_{\\text{Ba}} + m_{\\text{Kr}} + 3m_{\\text{n}}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "$\\Delta m = \\sum m_{\\text{trước}} - \\sum m_{\\text{sau}}$, cộng đủ cả nơtron, khác độ hụt khối một hạt nhân. Dùng $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ và nhân $1{,}6\\cdot10^{-13}$ để đổi MeV ra J.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Vì $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}$ J, đổi MeV ra jun phải nhân với hệ số này, không phải chia.",
+    "1": "Độ hụt khối của phản ứng là chênh khối lượng giữa hai vế, khác độ hụt khối của riêng một hạt nhân.",
+    "2": "Thay $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ vào $W = \\Delta m\\,c^2$ thì $c^2$ triệt tiêu, nên không thể coi là sai.",
+    "3": "Vế sau có nhiều hạt thì phải cộng đủ, kể cả ba nơtron sinh ra, nên không thể coi là sai."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1568613,
+  "chu_de": "Năng lượng toả ra của phản ứng hạt nhân",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": "5,7",
+   "question": "Giả sử quả bom nguyên tử thả xuống Hiroshima có chứa 100 kg quặng uranium trong đó  ${}_{92}^{235}U$  chiếm  $25\\%$ . Biết trung bình mỗi phân hạch của  ${}_{92}^{235}U$  giải phóng 200 MeV . Năng lượng giải phóng của vụ nổ tương đương  $x.10^8 kW$ .h? Tìm x (làm tròn đến hàng phần mười).",
+   "difficulty": "trung-binh",
+   "explanation": "$n=\\frac{m}{M}=\\frac{0,25\\cdot 100\\cdot 10^3}{235}=\\frac{5000}{47} mol$<br>$\\begin{aligned}\\end{aligned}N=nN_A=\\frac{5000}{47}\\cdot 6,02\\cdot 10^{23}\\approx 6,4\\cdot 10^{25}$<br>$Q=N\\Delta E=6,4\\cdot 10^{25}\\cdot 200\\cdot 1,6\\cdot 10^{−13}\\approx 2,05\\cdot 10^{15} J=5,7kWh$",
+   "difficultySource": "ai"
+  }
+ }
+]

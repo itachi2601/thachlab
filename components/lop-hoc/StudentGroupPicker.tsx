@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { CalendarDays, Crown } from "lucide-react";
 import { fetchMyGroup, formatScore, joinGroup, leaveGroup, type MyGroupView } from "@/services/nhom-thuyet-trinh";
+import { MIN_REQUIREMENTS, RUBRIC_DESCRIPTORS, RUBRIC_LEVELS, levelOf, levelRange } from "@/services/nhom-thuyet-trinh-rubric";
 
 const btn = "inline-flex min-h-11 w-full items-center justify-center rounded-xl px-4 text-[15px] font-bold disabled:opacity-50 sm:w-auto";
 
@@ -83,6 +84,8 @@ export default function StudentGroupPicker({ subjectCode, preview }: { subjectCo
         <p className="rounded-xl bg-amber-50 px-3 py-2 text-[15px] text-amber-900">Tài khoản chưa có nhóm. Vui lòng liên hệ giảng viên để được xếp nhóm.</p>
       ) : null}
 
+      <RubricGuide rubric={view.rubric} />
+
       <h2 className="pt-2 text-base font-bold text-ink">{mine ? "Các nhóm khác" : "Danh sách nhóm"}</h2>
       <ul className="space-y-3">
         {others.map((g) => {
@@ -135,7 +138,10 @@ function PresentationList({ items, rubric }: { items: MyGroupView["groups"][numb
             <div className="mt-2 border-t border-line pt-2">
               <p className="font-bold">Điểm nhóm: {formatScore(p.total)}/10</p>
               <ul className="mt-1 text-muted">
-                {rubric.map((c) => <li key={c.key}>{c.label} ({c.weight}%): {formatScore(p.scores?.[c.key])}</li>)}
+                {rubric.map((c) => {
+                  const lv = levelOf(p.scores?.[c.key]);
+                  return <li key={c.key}>{c.label} ({c.weight}%): {formatScore(p.scores?.[c.key])}{lv ? ` · ${lv.label}` : ""}</li>;
+                })}
               </ul>
               {p.comment && <p className="mt-1">Nhận xét: {p.comment}</p>}
             </div>
@@ -143,5 +149,38 @@ function PresentationList({ items, rubric }: { items: MyGroupView["groups"][numb
         </li>
       ))}
     </ul>
+  );
+}
+
+/** Rubric chấm cho nhóm chuẩn bị: mỗi tiêu chí một khối, 4 mức xếp dọc (đọc được ở 375px, không bảng ngang). */
+function RubricGuide({ rubric }: { rubric: MyGroupView["rubric"] }) {
+  return (
+    <details className="rounded-2xl border border-line bg-panel">
+      <summary className="flex min-h-11 cursor-pointer items-center px-4 text-[15px] font-bold text-primary">Rubric chấm thuyết trình</summary>
+      <div className="space-y-4 px-4 pb-4">
+        <div>
+          <p className="text-[15px] font-semibold text-ink">Yêu cầu tối thiểu mỗi nhóm</p>
+          <ul className="mt-1 list-disc pl-5 text-[15px] text-ink">{MIN_REQUIREMENTS.map((r) => <li key={r}>{r}</li>)}</ul>
+        </div>
+        {rubric.map((c) => {
+          const desc = RUBRIC_DESCRIPTORS[c.key];
+          return (
+            <section key={c.key}>
+              <h3 className="text-[15px] font-bold text-ink">{c.label} · {c.weight}%</h3>
+              {desc ? (
+                <ul className="mt-1 space-y-1">
+                  {RUBRIC_LEVELS.map((l) => (
+                    <li key={l.id} className="rounded-lg bg-surface-2 px-3 py-2 text-[15px] text-ink">
+                      <b>{l.label} ({levelRange(l)}):</b> {desc[l.id]}
+                    </li>
+                  ))}
+                </ul>
+              ) : <p className="text-[15px] text-muted">Chấm 0–10.</p>}
+            </section>
+          );
+        })}
+        <p className="text-[15px] text-muted">Điểm nhóm (thang 10) = tổng điểm từng tiêu chí × tỉ lệ.</p>
+      </div>
+    </details>
   );
 }

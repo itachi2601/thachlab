@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Crown, Download, Plus, Shuffle, Trash2, Users2 } from "lucide-react";
+import { Crown, Download, Plus, Printer, Shuffle, Trash2, Users2 } from "lucide-react";
+import { RUBRIC_DESCRIPTORS, RUBRIC_LEVELS, levelOf, levelRange } from "@/services/nhom-thuyet-trinh-rubric";
+import { buildScoreSheetsHtml } from "@/components/dashboard/group-score-sheet";
 import {
   boardToCsv, createGroups, deleteGroup, deletePresentation, fetchGroupBoard, formatScore, gradePresentation, groupAverage,
   memberScore, placeRemaining, placeStudent, renameGroup, rubricTotal, saveGroupSettings, savePresentation, setIndividualScore,
@@ -54,6 +56,14 @@ export default function TeacherGroupPanel({ courseId, courseLabel, preview }: { 
   const ungrouped = board.roster.filter((s) => !grouped.has(s.id));
   const groupOptions = board.groups.map((g) => ({ id: g.id, label: `${g.name} (${g.members.length})` }));
 
+  // Phiếu chấm A4 ngang, mỗi buổi trình bày của mỗi nhóm một trang (đã chấm thì in kèm điểm).
+  const printSheets = () => {
+    const w = window.open("", "_blank");
+    if (!w) { setError("Trình duyệt chặn cửa sổ in. Vui lòng cho phép cửa sổ bật lên rồi thử lại."); return; }
+    w.document.write(buildScoreSheetsHtml(board, courseLabel));
+    w.document.close();
+  };
+
   const downloadCsv = () => {
     const blob = new Blob([boardToCsv(board)], { type: "text/csv;charset=utf-8" });
     const a = document.createElement("a");
@@ -82,6 +92,9 @@ export default function TeacherGroupPanel({ courseId, courseLabel, preview }: { 
         </button>
         <button type="button" className={btnGhost} disabled={!board.roster.length} onClick={downloadCsv}>
           <Download size={16} aria-hidden /> Tải bảng điểm (CSV)
+        </button>
+        <button type="button" className={btnGhost} disabled={!board.groups.length} onClick={printSheets}>
+          <Printer size={16} aria-hidden /> In phiếu chấm từng nhóm
         </button>
       </section>
 
@@ -164,6 +177,7 @@ function SettingsCard({ settings, busy, onSave }: { settings: GroupSettings; bus
       <p className="mt-3 text-[15px] text-muted">
         Thang điểm (mỗi tiêu chí 0–10): {settings.rubric.map((c) => `${c.label} ${c.weight}%`).join(" · ")}
       </p>
+      <RubricTable rubric={settings.rubric} />
       <div className="mt-3 flex items-center gap-3">
         <button type="button" className={btnPrimary} disabled={busy || !changed} onClick={() => onSave(draft)}>Lưu cài đặt</button>
         {settings.selectionOpen
@@ -268,6 +282,7 @@ function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade
     if ((scores[c.key] ?? "").trim() !== "" && !Number.isNaN(v)) parsed[c.key] = v;
   }
   const invalid = Object.values(parsed).some((v) => v < 0 || v > 10);
+  for (const k of Object.keys(parsed)) if (parsed[k] < 0 || parsed[k] > 10) delete parsed[k]; // levelOf chỉ nhận điểm hợp lệ
   const live = rubricTotal(rubric, parsed);
   const infoChanged = lessonId !== p.lessonId || topic !== p.topic || date !== (p.presentsOn ?? "");
   const lessonTitle = board.lessons.find((l) => l.id === lessonId)?.title;
@@ -287,14 +302,28 @@ function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade
         <button type="button" className={`${btnGhost} mt-2`} disabled={busy}
           onClick={() => onSave({ id: p.id, groupId, lessonId, topic, presentsOn: date || null })}>Lưu đề tài và ngày</button>
       )}
-      <div className="mt-3 grid grid-cols-2 items-end gap-2 sm:grid-cols-4">
-        {rubric.map((c) => (
-          <label key={c.key} className="block">
-            <span className="block text-[15px] font-semibold leading-tight text-muted">{c.label} · {c.weight}%</span>
-            <input inputMode="decimal" aria-label={`${c.label} (0–10)`} className={`${input} mt-1 w-full text-center`} placeholder="0–10"
-              value={scores[c.key] ?? ""} onChange={(e) => setScores({ ...scores, [c.key]: e.target.value })} />
-          </label>
-        ))}
+      <div className="mt-3 space-y-3">
+        {rubric.map((c) => {
+          const desc = RUBRIC_DESCRIPTORS[c.key];
+          const lv = levelOf(parsed[c.key]);
+          return (
+            <fieldset key={c.key} className="rounded-xl border border-line bg-panel p-3">
+              <legend className="px-1 text-[15px] font-bold text-ink">{c.label} · {c.weight}%</legend>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {desc && RUBRIC_LEVELS.map((l) => (
+                  <button key={l.id} type="button" aria-pressed={lv?.id === l.id} title={`${levelRange(l)}: ${desc[l.id]}`}
+                    onClick={() => setScores({ ...scores, [c.key]: String(l.pick) })}
+                    className={`min-h-11 rounded-lg border px-3 text-[15px] font-semibold ${lv?.id === l.id ? "border-primary bg-primary text-white" : "border-line-strong text-ink hover:bg-surface-2"}`}>
+                    {l.label}
+                  </button>
+                ))}
+                <input inputMode="decimal" aria-label={`${c.label} (0–10)`} className={`${input} w-20 text-center`} placeholder="0–10"
+                  value={scores[c.key] ?? ""} onChange={(e) => setScores({ ...scores, [c.key]: e.target.value })} />
+              </div>
+              {desc && lv && <p className="mt-2 text-[15px] text-muted"><b className="text-ink">{lv.label}:</b> {desc[lv.id]}</p>}
+            </fieldset>
+          );
+        })}
       </div>
       <textarea aria-label="Nhận xét" placeholder="Nhận xét cho nhóm" rows={2} maxLength={2000} className={`${input} mt-2 w-full py-2`}
         value={comment} onChange={(e) => setComment(e.target.value)} />
@@ -307,5 +336,33 @@ function PresentationEditor({ p, groupId, board, busy, onSave, onDelete, onGrade
         </button>
       </div>
     </div>
+  );
+}
+
+/** Bảng rubric đủ 4 mức — dùng chung cho tab giảng viên (trang SV có bản riêng gọn hơn). */
+function RubricTable({ rubric }: { rubric: RubricCriterion[] }) {
+  if (!rubric.some((c) => RUBRIC_DESCRIPTORS[c.key])) return null;
+  return (
+    <details className="mt-3 rounded-xl border border-line">
+      <summary className="flex min-h-11 cursor-pointer items-center px-3 text-[15px] font-bold text-primary">Xem rubric chi tiết (mô tả 4 mức)</summary>
+      <div className="overflow-x-auto px-3 pb-3">
+        <table className="w-full min-w-[48rem] border-collapse text-[15px]">
+          <thead>
+            <tr>
+              <th className="border border-line bg-surface-2 p-2 text-left">Tiêu chí</th>
+              {RUBRIC_LEVELS.map((l) => <th key={l.id} className="border border-line bg-surface-2 p-2 text-left">{l.label} ({levelRange(l)})</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {rubric.map((c) => (
+              <tr key={c.key}>
+                <th className="border border-line p-2 text-left align-top">{c.label}<span className="block font-normal text-muted">{c.weight}%</span></th>
+                {RUBRIC_LEVELS.map((l) => <td key={l.id} className="border border-line p-2 align-top text-ink">{RUBRIC_DESCRIPTORS[c.key]?.[l.id] ?? "—"}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
   );
 }
