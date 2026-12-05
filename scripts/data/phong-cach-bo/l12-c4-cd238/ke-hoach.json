@@ -1650,67 +1650,6 @@
    }
   },
   {
-   "id": 642045,
-   "tieu_chi": [
-    "B11"
-   ],
-   "ly_do": "Số và đơn vị dính nhau (\"100g\", \"12V\"), \"hiệu điện thế\", \"điện trở của mối hàn\" (phải là mỏ hàn), dấu cách trước dấu chấm.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Máy biến áp",
-    "question": "Để hàn các linh kiện trong mạch điện tử, người thợ sửa chữa thường sử dụng máy hàn điện có mỏ hàn để làm nóng chảy dây thiếc hàn như hình vẽ. Biết rằng loại thiếc hàn sử dụng là hỗn hợp của thiếc và chì với tỉ lệ khối lượng là 63 : 37 , khối lượng một cuộn dây thiếc hàn là 100g . Biết thiếc và chì có nhiệt nóng chảy riêng lần lượt là 0,61.10<sup>5</sup> J/kg và 0,25.10<sup>5</sup> J/kg . Mỏ hàn làm việc ở hiệu điện thế 12V , điện trở của mối hàn là 2,4Ω.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046279663-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Khi hàn, mỏ hàn sẽ phóng ra tia lửa để làm nóng chảy thiếc hàn.",
-      "answer": false
-     },
-     {
-      "text": "Trong máy hàn điện, có sử dụng một máy biến áp là máy hạ áp.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt lượng mỏ hàn cần cung cấp để làm nóng chảy hết một cuộn dây thiếc hàn ở nhiệt độ nóng chảy là 4768J .",
-      "answer": true
-     },
-     {
-      "text": "Cho rằng hiệu suất của mỏ hàn là 80%. Ở nhiệt độ nóng chảy, để hàn hết 100g thiếc hàn thì cần thời gian là 1192s .",
-      "answer": false
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Mỏ hàn thiếc nóng lên do dòng điện chạy qua điện trở (tác dụng nhiệt) và truyền nhiệt khi tiếp xúc, không phóng tia lửa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Mỏ hàn làm việc ở 12 V trong khi điện lưới 220 V, nên máy dùng máy biến áp hạ áp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thiếc và chì đều ở nhiệt độ nóng chảy: $Q=\\lambda_1m_1+\\lambda_2m_2$, với $m_1=63$ g, $m_2=37$ g.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}61\\cdot10^{5}\\cdot0{,}063+0{,}25\\cdot10^{5}\\cdot0{,}037=4768$ J</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công suất mỏ hàn: $\\mathcal{P}=\\dfrac{U^2}{R}=\\dfrac{12^2}{2{,}4}=60$ W; nhiệt có ích $Q=H\\mathcal{P}t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{Q}{H\\mathcal{P}}=\\dfrac{4768}{0{,}8\\cdot60}\\approx99{,}3$ s, không phải 1192 s.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Máy biến áp",
-    "question": "Để hàn các linh kiện trong mạch điện tử, người thợ sửa chữa thường sử dụng máy hàn điện có mỏ hàn để làm nóng chảy dây thiếc hàn như hình vẽ. Biết rằng loại thiếc hàn sử dụng là hỗn hợp của thiếc và chì với tỉ lệ khối lượng là 63 : 37, khối lượng một cuộn dây thiếc hàn là 100 g. Biết thiếc và chì có nhiệt nóng chảy riêng lần lượt là 0,61.10<sup>5</sup> J/kg và 0,25.10<sup>5</sup> J/kg. Mỏ hàn làm việc ở điện áp 12 V, điện trở của mỏ hàn là 2,4 Ω.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046279663-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Khi hàn, mỏ hàn sẽ phóng ra tia lửa để làm nóng chảy thiếc hàn.",
-      "answer": false
-     },
-     {
-      "text": "Trong máy hàn điện, có sử dụng một máy biến áp là máy hạ áp.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt lượng mỏ hàn cần cung cấp để làm nóng chảy hết một cuộn dây thiếc hàn ở nhiệt độ nóng chảy là 4768J .",
-      "answer": true
-     },
-     {
-      "text": "Cho rằng hiệu suất của mỏ hàn là 80%. Ở nhiệt độ nóng chảy, để hàn hết 100g thiếc hàn thì cần thời gian là 1192s .",
-      "answer": false
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Mỏ hàn thiếc nóng lên do dòng điện chạy qua điện trở (tác dụng nhiệt) và truyền nhiệt khi tiếp xúc, không phóng tia lửa.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Mỏ hàn làm việc ở 12 V trong khi điện lưới 220 V, nên máy dùng máy biến áp hạ áp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thiếc và chì đều ở nhiệt độ nóng chảy: $Q=\\lambda_1m_1+\\lambda_2m_2$, với $m_1=63$ g, $m_2=37$ g.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}61\\cdot10^{5}\\cdot0{,}063+0{,}25\\cdot10^{5}\\cdot0{,}037=4768$ J</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công suất mỏ hàn: $\\mathcal{P}=\\dfrac{U^2}{R}=\\dfrac{12^2}{2{,}4}=60$ W; nhiệt có ích $Q=H\\mathcal{P}t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{Q}{H\\mathcal{P}}=\\dfrac{4768}{0{,}8\\cdot60}\\approx99{,}3$ s, không phải 1192 s.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 659172,
    "tieu_chi": [
     "B3",
