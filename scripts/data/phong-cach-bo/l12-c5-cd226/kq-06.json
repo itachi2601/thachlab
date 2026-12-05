@@ -1,0 +1,118 @@
+[
+ {
+  "id": 1549433,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 125, 45, 162 K không ứng lỗi nào; đề viết '209, 9828u', 'Mev', 'N = …' và không nói nhiệt toả ra làm nóng bình. Gọn đề, thay nhiễu bằng lỗi bỏ ln2, quên chia nhiệt dung, nhầm giờ thành ngày.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một bình nhiệt lượng kế có nhiệt dung 8 J/K chứa 1 mg chất phóng xạ ${}_{84}^{210}Po$. Hạt nhân ${}_{84}^{210}Po$ phóng xạ $\\alpha$ và biến đổi thành ${}_{82}^{206}Pb$ với chu kì bán rã 138 ngày. Khối lượng các hạt nhân ${}_{84}^{210}Po$, ${}_{82}^{206}Pb$ và $\\alpha$ lần lượt là 209,9828 u; 205,9744 u; 4,0026 u. Lấy $N_A = 6{,}02.10^{23}$ mol$^{-1}$; 1 u = 931,5 MeV/$c^2$. Coi toàn bộ năng lượng toả ra làm nóng nhiệt lượng kế. Độ tăng nhiệt độ của nhiệt lượng kế sau 1 giờ gần nhất với giá trị nào sau đây?</p>",
+   "options": [
+    "65 K.",
+    "94 K.",
+    "519 K.",
+    "1552 K."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt Po phân rã sau thời gian $t$: $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$; mỗi phân rã toả $Q=(m_{Po}-m_{Pb}-m_\\alpha)c^2$; nhiệt lượng toả ra làm nóng bình: $\\Delta N\\cdot Q=C\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{m}{M}N_A=\\dfrac{10^{-3}}{210}\\cdot 6{,}02.10^{23}\\approx 2{,}867.10^{18}$.</p><p class=\"text-base leading-relaxed my-2\">$T=138\\cdot 24=3312$ h nên $\\Delta N=2{,}867.10^{18}\\left(1-2^{-1/3312}\\right)\\approx 6{,}00.10^{14}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=(209{,}9828-205{,}9744-4{,}0026)\\cdot 931{,}5\\approx 5{,}40$ MeV $\\approx 8{,}64.10^{-13}$ J.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra: $\\Delta N\\cdot Q\\approx 6{,}00.10^{14}\\cdot 8{,}64.10^{-13}\\approx 519$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\dfrac{519}{8}\\approx 65$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 94 K là dùng $\\Delta N\\approx N_0\\dfrac{t}{T}$, bỏ mất hệ số ln 2. 519 K là lấy nhiệt lượng (J) làm độ tăng nhiệt độ, quên chia nhiệt dung. 1552 K là lấy $t/T = 1/138$, tức nhầm 1 giờ thành 1 ngày.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Dùng $\\Delta N\\approx N_0 t/T$, bỏ mất hệ số ln 2.",
+    "C": "Lấy nhiệt lượng 519 J làm độ tăng nhiệt độ, quên chia nhiệt dung 8 J/K.",
+    "D": "Nhầm 1 giờ thành 1 ngày khi tính $t/T$."
+   }
+  }
+ },
+ {
+  "id": 1550737,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn dẫn 'Bài cho', không thẻ <p>, thiếu 'Chọn D.'; viết lại lời giải, phương án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phản ứng bằng tổng khối lượng các hạt trước trừ tổng khối lượng các hạt sau, nhân $c^2$: $W=(m_A+m_B-m_C-m_D)c^2$; $W \\gt 0$ thì phản ứng toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1550739,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn 'Bài cho', không thẻ <p>, thiếu 'Chọn C.'; viết lại lời giải, phương án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">u là đơn vị khối lượng; từ $E=mc^2$, năng lượng nghỉ ứng với 1 u là 931,5 MeV nên $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1550740,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ chép 'Bài cho' kết quả, không giải thích tiền tố mega, thiếu 'Chọn B.'; viết lại lời giải.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$1\\ \\text{eV}=1{,}6\\cdot10^{-19}$ J; tiền tố mega bằng $10^6$ nên $1\\ \\text{MeV}=10^6\\cdot 1{,}6\\cdot10^{-19}=1{,}6\\cdot10^{-13}$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550742,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải không thẻ <p>, thiếu dòng 'Chọn A.'; viết lại theo quy tắc, phương án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra $W=\\Delta m\\,c^2$ tỉ lệ thuận với độ hụt khối $\\Delta m$ ($c^2$ là hằng số).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m$ gấp đôi nên $W$ gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1550747,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một đoạn chữ trơn, không tách từng ý 'a) Đúng./Sai.'; viết lại từng ý, các ý giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $W \\gt 0$ nghĩa là tổng khối lượng nghỉ giảm, phần chênh lệch được toả ra dưới dạng năng lượng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng các hạt sau lớn hơn các hạt trước thì $W \\lt 0$, phản ứng thu năng lượng chứ không toả.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $W \\lt 0$ thì tổng khối lượng nghỉ tăng, phải cấp năng lượng từ bên ngoài cho phản ứng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Các mảnh phân hạch bền hơn nên tổng khối lượng nghỉ giảm; phân hạch U-235 có $W \\gt 0$ và toả năng lượng.</p>"
+  }
+ },
+ {
+  "id": 1550749,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một đoạn, không tách từng ý, dùng 'nơtron'; viết lại từng ý 'a) Đúng./Sai.', các ý giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Vế sau gồm Ba, Kr và ba neutron nên tổng khối lượng sau là $m_{\\text{Ba}} + m_{\\text{Kr}} + 3m_{\\text{n}}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ hụt khối của phản ứng là $\\Delta m = \\sum m_{\\text{trước}} - \\sum m_{\\text{sau}}$, khác độ hụt khối của riêng hạt nhân U-235.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thay $1\\ \\text{u} = 931{,}5\\ \\text{MeV}/c^2$ vào $W=\\Delta m\\,c^2$ được $W = \\Delta m \\times 931{,}5$ (MeV).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $1\\ \\text{MeV} = 1{,}6\\cdot10^{-13}$ J nên đổi MeV ra jun phải nhân với $1{,}6\\cdot10^{-13}$ chứ không chia.</p>"
+  }
+ },
+ {
+  "id": 1552371,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng bối cảnh và bốn ý với #1550747, chỉ đảo thứ tự — trùng ý, giữ #1550747."
+ },
+ {
+  "id": 1552373,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng bối cảnh phân hạch Ba–Kr và bốn ý với #1550749, chỉ đảo thứ tự — trùng ý, giữ #1550749."
+ },
+ {
+  "id": 1568613,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B12"
+  ],
+  "ly_do": "Trùng dữ kiện với #1479652 (bom Hiroshima 100 kg, 25%, 200 MeV) chỉ khác làm tròn; lời giải còn ghi sai '5,7kWh' — giữ #1479652."
+ }
+]
