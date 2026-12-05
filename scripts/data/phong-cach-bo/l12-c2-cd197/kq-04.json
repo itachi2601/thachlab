@@ -1,0 +1,499 @@
+[
+ {
+  "id": 455377,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 22,5 °C là số bịa; thay bằng −7,8 °C (trừ 32 cho hiệu hai nhiệt độ); phương án đang viết $^{\\circ}C$ lỏng lẻo, đổi về '°C'. Đã xem bản đồ: Cairo 63 °F, Tokyo 45 °F, đáp số 10 °C đúng.",
+  "moi": {
+   "options": [
+    "18 °C.",
+    "32,4 °C.",
+    "−7,8 °C.",
+    "10 °C."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Một độ chia Celsius bằng $1{,}8$ độ chia Fahrenheit nên $\\Delta t_C=\\dfrac{\\Delta t_F}{1{,}8}$ (hiệu hai nhiệt độ thì không cần trừ 32).</p><p class=\"text-base leading-relaxed my-2\">Từ bản đồ: Cairo $63\\ ^\\circ\\text{F}$, Tokyo $45\\ ^\\circ\\text{F}$, chênh $63-45=18\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t_C=\\dfrac{18}{1{,}8}=10\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì 18 là độ chênh theo °F, chưa đổi sang °C.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $32{,}4=18\\cdot1{,}8$: nhân thay vì chia cho 1,8.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $\\dfrac{18-32}{1{,}8}\\approx-7{,}8$: trừ 32 cho độ chênh, trong khi 32 chỉ là độ lệch gốc của hai thang.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy độ chênh °F làm °C, chưa đổi.",
+    "B": "Nhân với 1,8 thay vì chia.",
+    "C": "Trừ 32 cho hiệu nhiệt độ."
+   }
+  }
+ },
+ {
+  "id": 455460,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 456542 (bản tin thời tiết đổi khoảng °C sang K, cùng kiểu nhiễu); ảnh chỉ là hình trang trí. Giữ 456542."
+ },
+ {
+  "id": 455543,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (273 K↔32 °F, 373 K↔212 °F, N ở 300 K) đáp số 80,6 °F đúng; nhiễu 45, 176,8, 173,5 là số bịa, phương án D gõ '80, 6'; thay bằng 48,6 / 59 / 572 ứng ba lỗi tính cụ thể.",
+  "moi": {
+   "options": [
+    "48,6 °F.",
+    "80,6 °F.",
+    "59 °F.",
+    "572 °F."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang liên hệ bậc nhất; từ hình, $273\\ \\text{K}$ ứng $32\\ ^\\circ\\text{F}$ và $373\\ \\text{K}$ ứng $212\\ ^\\circ\\text{F}$ nên $100\\ \\text{K}$ ứng $180\\ ^\\circ\\text{F}$, tức $1{,}8\\ ^\\circ\\text{F}$ cho mỗi kelvin.</p><p class=\"text-base leading-relaxed my-2\">Điểm N ứng $300\\ \\text{K}$: $t_F=32+1{,}8\\,(300-273)=32+48{,}6=80{,}6\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $48{,}6=1{,}8\\cdot27$: quên cộng 32.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $59=32+27$: cộng 27 độ mà không nhân 1,8.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $572=1{,}8\\cdot300+32$: coi 300 là số đo Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên cộng 32.",
+    "C": "Không nhân 1,8 cho độ chênh.",
+    "D": "Coi 300 là nhiệt độ Celsius."
+   }
+  }
+ },
+ {
+  "id": 455556,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (32 ↔ 0, 212 ↔ 100, M ở 50 °Y); các ý đúng–sai đều chính xác nhưng chữ mất ký hiệu độ ('320Y', '1000X') và lỗi 'tương úng'; sửa chữ, lời giải viết từng ý.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Nhiệt độ $32\\ ^\\circ Y$ tương ứng với nhiệt độ $0\\ ^\\circ X$.",
+     "answer": true
+    },
+    {
+     "text": "Độ biến thiên nhiệt độ $100\\ ^\\circ X$ trên thang X tương ứng với độ biến thiên $212\\ ^\\circ Y$ trên thang Y.",
+     "answer": false
+    },
+    {
+     "text": "Điểm M có nhiệt độ là $10\\ ^\\circ X$.",
+     "answer": true
+    },
+    {
+     "text": "Tại nhiệt độ $40\\ ^\\circ X$ thì giá trị trên hai thang đo bằng nhau.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đồ thị đi qua điểm $(0\\ ^\\circ X;\\ 32\\ ^\\circ Y)$ và $(100\\ ^\\circ X;\\ 212\\ ^\\circ Y)$ nên $t_Y=a\\,t_X+b$ với $b=32$, $a=\\dfrac{212-32}{100}=1{,}8$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ biến thiên là hiệu hai giá trị: $212-32=180\\ ^\\circ Y$, chứ không phải $212\\ ^\\circ Y$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. M có $t_Y=50$: $1{,}8\\,t_X+32=50$ nên $t_X=10\\ ^\\circ X$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $1{,}8\\,t+32=t$ cho $t=-40$: hai thang bằng nhau tại $-40$, chứ không phải $40$.</p>",
+   "distractorNotes": {
+    "1": "100 °X ứng độ biến thiên 180 °Y (212−32), không phải 212 °Y.",
+    "3": "Hai thang bằng nhau tại −40, không phải 40."
+   }
+  }
+ },
+ {
+  "id": 456238,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình: mốc đóng băng ở vạch 1 cm, mốc sôi ở vạch 12 cm, thuỷ ngân ở 6,8 cm → 52,7 °C, gần nhất 54 °C đúng; lời giải cũ ghi nhầm mốc 2 và 11 cm, đề lỗi chính tả; viết lại lời giải.",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790515083601-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột thước cm được đặt dọc theo một nhiệt kế thủy ngân chưa được chia vạch như hình bên. Trên nhiệt kế chỉ đánh dấu điểm đóng băng và điểm sôi của nước tinh khiết ở áp suất tiêu chuẩn. Giá trị nhiệt độ đang hiển thị trên nhiệt kế gần nhất với giá trị nào?",
+   "options": [
+    "58 °C",
+    "68 °C",
+    "54 °C",
+    "43 °C"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cột thuỷ ngân chia đều nên nhiệt độ tỉ lệ bậc nhất với chiều dài tính từ điểm đóng băng; hai mốc cho tỉ lệ này.</p><p class=\"text-base leading-relaxed my-2\">Theo hình, điểm đóng băng ($0\\ ^\\circ\\text{C}$) ở vạch $1$ cm, điểm sôi ($100\\ ^\\circ\\text{C}$) ở vạch $12$ cm, mực thuỷ ngân ở vạch $6{,}8$ cm.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{6{,}8-1}{12-1}\\cdot100\\approx52{,}7\\ ^\\circ\\text{C}$, gần nhất với $54\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $58=5{,}8\\cdot10$: coi $10$ cm ứng với $100\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $68=6{,}8\\cdot10$: đọc thẳng số trên thước, quên điểm đóng băng ở vạch 1.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $\\dfrac{12-6{,}8}{12}\\cdot100\\approx43$: lấy khoảng từ mực thuỷ ngân tới mốc sôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi 10 cm ứng với 100 °C.",
+    "B": "Đọc thẳng 6,8 cm × 10.",
+    "D": "Lấy phần còn thiếu tới mốc sôi."
+   }
+  }
+ },
+ {
+  "id": 456542,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 283–302 K và 273–301 K là số bịa (ảnh chỉ trang trí, đề tự đủ dữ kiện); thay bằng −244 K…−235 K (t−273) và 235 K…244 K (273−t).",
+  "moi": {
+   "options": [
+    "từ 29 K đến 38 K.",
+    "từ −244 K đến −235 K.",
+    "từ 302 K đến 311 K.",
+    "từ 235 K đến 244 K."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T_{\\min}=29+273=302\\ \\text{K}$ và $T_{\\max}=38+273=311\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì giữ nguyên số đo Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $29-273=-244$ và $38-273=-235$: trừ 273 thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $273-38=235$ và $273-29=244$: lấy 273 trừ nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Giữ nguyên số Celsius.",
+    "B": "Trừ 273 thay vì cộng.",
+    "D": "Lấy 273 trừ nhiệt độ Celsius."
+   }
+  }
+ },
+ {
+  "id": 456879,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đã xem bảng (281 K, 282 K, 10 °C, 24 °C), đáp án New York đúng; lời giải chưa nêu vì sao các thành phố còn lại sai (bẫy so sánh 10 với 281 khi chưa đổi cùng thang).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phải đưa về cùng một thang mới so sánh được: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">Paris: $10+273=283\\ \\text{K}$; Hà Nội: $24+273=297\\ \\text{K}$; New York: $281\\ \\text{K}$; London: $282\\ \\text{K}$. Thấp nhất là New York.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì London ($282\\ \\text{K}$) cao hơn New York $1\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì Hà Nội ($297\\ \\text{K}$) là thành phố nóng nhất.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì so sánh $10$ với $281$ khi chưa đổi cùng thang; thực tế Paris là $283\\ \\text{K}$, cao hơn New York.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 457304,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem hình (mốc 1 cm và 11 cm, mực 6,6 cm → 56 °C); nhiễu 66, 44, 60 ứng lỗi đọc thước cụ thể, lời giải kiểm từng nhiễu."
+ },
+ {
+  "id": 457316,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý d) 'nhà khoa học hạ thấp nhiệt độ đến −250 °C' là tin thực tế ngoài chương trình (lời giải cũ còn ghi 'gây tranh cãi'); thay bằng ý một độ chia Kelvin = một độ chia Celsius, viết lại lời giải. Hình giản đồ đã xem, các ý a, b, c giữ.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Thang nhiệt độ Celsius có nhiệt độ dùng làm mốc là nhiệt độ a và nhiệt độ c ở áp suất tiêu chuẩn.",
+     "answer": true
+    },
+    {
+     "text": "Thang nhiệt độ Kelvin có nhiệt độ dùng làm mốc là nhiệt độ không tuyệt đối và nhiệt độ b ở áp suất tiêu chuẩn.",
+     "answer": false
+    },
+    {
+     "text": "Ở nhiệt độ $0\\ ^\\circ\\text{C}$, tất cả các chất đều có động năng chuyển động nhiệt của các phân tử bằng không và thế năng của chúng là tối thiểu.",
+     "answer": false
+    },
+    {
+     "text": "Một độ chia trên thang Kelvin bằng một độ chia trên thang Celsius.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thang Celsius lấy hai mốc là nước đá tan (điểm a, $0\\ ^\\circ\\text{C}$) và nước sôi (điểm c, $100\\ ^\\circ\\text{C}$), cùng ở áp suất tiêu chuẩn $1$ atm trên giản đồ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Điểm b là điểm ba của nước (rắn – lỏng – hơi) ứng với áp suất khoảng $0{,}006$ atm, không phải áp suất tiêu chuẩn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở $0\\ ^\\circ\\text{C}$ các phân tử vẫn chuyển động nhiệt; động năng chuyển động nhiệt chỉ bằng không ở $0\\ \\text{K}$, chứ không phải ở $0\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Hai thang chỉ lệch gốc ($T=t+273$) nên một độ chia Kelvin bằng một độ chia Celsius.</p>",
+   "distractorNotes": {
+    "1": "Điểm b ứng áp suất 0,006 atm, không phải áp suất tiêu chuẩn.",
+    "2": "Động năng bằng không ở 0 K, không phải 0 °C."
+   }
+  }
+ },
+ {
+  "id": 457417,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B7"
+  ],
+  "ly_do": "Đã xem bảng (22, 25, 28 °C). Phương án 'Rankine' ngoài chương trình, câu chỉ hỏi nhận ra ký hiệu °C; đổi thành đọc bảng và đổi nhiệt độ lúc 12:00 sang K.",
+  "moi": {
+   "question": "Hình bên là một bảng thông tin dự báo thời tiết. Nhiệt độ trong bảng được ghi theo thang Celsius. Theo thang Kelvin, nhiệt độ lúc 12:00 là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260061509-hinh-10.jpg\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "301 K.",
+    "28 K.",
+    "245 K.",
+    "−245 K."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ bảng, lúc 12:00 nhiệt độ là $28\\ ^\\circ\\text{C}$; đổi sang Kelvin bằng $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T=28+273=301\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì giữ nguyên số đo Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $245=273-28$: trừ thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $-245=28-273$: lấy $t-273$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Giữ nguyên số Celsius.",
+    "C": "Lấy 273 trừ 28.",
+    "D": "Trừ 273 thay vì cộng."
+   }
+  }
+ },
+ {
+  "id": 457764,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem hình (trục đứng °C, trục ngang °F, B(212; 100)); hệ số góc 5/9 đúng, lời giải kiểm hai điểm và giải thích 9/5."
+ },
+ {
+  "id": 457798,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (lò nướng chỉ minh hoạ); nội dung 4 ý đúng, nhưng đề dùng 'bạn Duy', ký tự ℉ ℃ trong $…$ (KaTeX có thể không hiện), ký hiệu τ; chỉnh lại chữ và lời giải.",
+  "moi": {
+   "question": "Một gia đình vừa mua một chiếc lò nướng điện nhập khẩu từ Mỹ. Nhiệt độ trên bảng điều khiển của lò chỉ hiển thị theo thang Fahrenheit, gây bất tiện trong sinh hoạt. Biết ở điều kiện áp suất tiêu chuẩn, nước tinh khiết bắt đầu đông đặc và bắt đầu sôi lần lượt ở $32\\ ^\\circ\\text{F}$ và $212\\ ^\\circ\\text{F}$. Sự phụ thuộc của nhiệt độ Fahrenheit vào nhiệt độ Celsius là một hàm bậc nhất $y=ax+b$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259987047-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Mối liên hệ giữa thang Fahrenheit và thang Celsius là $t_F=1{,}8\\,t_C+32$.",
+     "answer": true
+    },
+    {
+     "text": "Để nướng một ổ bánh mì ở $200\\ ^\\circ\\text{C}$, người dùng cần điều chỉnh bảng điều khiển của lò đến $360\\ ^\\circ\\text{F}$.",
+     "answer": false
+    },
+    {
+     "text": "Lò nướng hoạt động với nhiệt độ tối đa là $500\\ ^\\circ\\text{F}$. Mức giới hạn này tương đương $260\\ ^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Khi nhiệt độ bên trong lò tăng thêm $50\\ ^\\circ\\text{C}$ thì số chỉ trên bảng điều khiển của lò tăng thêm $50\\ ^\\circ\\text{F}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Gọi $y$ là nhiệt độ Fahrenheit, $x$ là nhiệt độ Celsius, $y=ax+b$: với $x=0$ thì $y=32$ nên $b=32$; với $x=100$ thì $y=212$ nên $a=\\dfrac{212-32}{100}=1{,}8$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $t_C=200\\ ^\\circ\\text{C}$ thì $t_F=1{,}8\\cdot200+32=392\\ ^\\circ\\text{F}$, không phải $360\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $500\\ ^\\circ\\text{F}$ ứng với $t_C=\\dfrac{500-32}{1{,}8}=260\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tăng $50\\ ^\\circ\\text{C}$ thì $t_F$ tăng $1{,}8\\cdot50=90\\ ^\\circ\\text{F}$, không phải $50\\ ^\\circ\\text{F}$.</p>",
+   "distractorNotes": {
+    "1": "200 °C ứng 392 °F, không phải 360 °F.",
+    "3": "Tăng 50 °C ứng tăng 90 °F (nhân 1,8)."
+   }
+  }
+ },
+ {
+  "id": 457914,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3",
+   "B2"
+  ],
+  "ly_do": "Đáp số 1,95 K đúng (−271,2+273,15), nhưng đề dính nguyên đoạn dữ kiện + 2 hình (bộ đun 24 W, đồ thị thời gian) của câu 17–18 về nhiệt dung riêng, không liên quan; giữ nguyên hai ảnh sẽ sai nên cần thầy quyết gỡ đoạn thừa cùng hai ảnh (và bỏ chi tiết '9600 nam châm')."
+ },
+ {
+  "id": 458490,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 463857 (công thức T = t + 273, cùng bộ nhiễu); giữ 463857."
+ },
+ {
+  "id": 459946,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề dùng T cho nhiệt độ Fahrenheit (dễ nhầm với Kelvin) và lời giải gộp các ý; đổi sang $t_C$, $t_F$, tách mỗi ý một đoạn.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $t_C$ là nhiệt độ của vật trong thang Celsius và $t_F$ là nhiệt độ trong thang Fahrenheit, với $t_F=1{,}8\\,t_C+32$. Xét tính đúng sai các ý sau:</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta t_F=1{,}8\\,\\Delta t_C$ nên độ biến thiên theo hai thang khác nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $t_F=1{,}8\\cdot37{,}5+32=99{,}5\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t_F=1{,}8\\cdot160+32=320\\ ^\\circ\\text{F}=2\\cdot160$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với nhiệt độ nhỏ hơn $-40\\ ^\\circ\\text{C}$ thì số đo Fahrenheit nhỏ hơn số đo Celsius (tại $-40$ hai thang bằng nhau).</p>"
+  }
+ },
+ {
+  "id": 460004,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề mở đầu 'Một bạn học sinh' (đề thi không nói vậy); lời giải thiếu câu nêu cơ sở tỉ lệ và đơn vị đáp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một học sinh tạo ra nhiệt kế dùng thang nhiệt độ mới, đơn vị $^\\circ$Z. Nhiệt độ nước đá đang tan ở 1 atm là $10\\,^\\circ$Z, nhiệt độ nước đang sôi ở 1 atm là $150\\,^\\circ$Z. Dùng nhiệt kế này đo một vật thì được $80\\,^\\circ$Z; nhiệt độ của vật trong thang Celsius là $a\\,^\\circ$C. Tìm $a$.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang liên hệ bậc nhất nên khoảng cách tới mốc nước đá tan tỉ lệ với nhau: $\\dfrac{a-0}{100-0}=\\dfrac{80-10}{150-10}$.</p><p class=\"text-base leading-relaxed my-2\">$a=100\\cdot\\dfrac{70}{140}=50$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 50 °C.</p>"
+  }
+ },
+ {
+  "id": 460091,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đổi 263 K sang Celsius một bước, đáp số −10 gọn, đề ghi rõ đơn vị và làm tròn (cờ B12 của máy sai: lời giải đủ công thức, phép tính, đáp số)."
+ },
+ {
+  "id": 463849,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đúng phong cách (nhiễu là nhầm mốc kinh điển) nhưng đáp án dồn ở A cả lô; xáo lại vị trí, viết lại chữ cái trong lời giải.",
+  "moi": {
+   "options": [
+    "Độ không tuyệt đối (0 $^\\circ$C) và nước sôi (100 $^\\circ$C)",
+    "Điểm ba của nước (0 $^\\circ$C) và nước sôi (100 $^\\circ$C)",
+    "Nước đá tinh khiết đang tan (0 $^\\circ$C) và nước tinh khiết đang sôi (100 $^\\circ$C)",
+    "Nước đá tan (32 $^\\circ$C) và nước sôi (212 $^\\circ$C)"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius lấy hai mốc: nhiệt độ nước đá tinh khiết đang tan là $0\\,^\\circ C$ và nước tinh khiết đang sôi (áp suất khí quyển chuẩn) là $100\\,^\\circ C$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì độ không tuyệt đối ứng với khoảng $-273\\,^\\circ C$ (0 K), không phải $0\\,^\\circ C$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì điểm ba của nước ứng với khoảng $0{,}01\\,^\\circ C$, không phải $0\\,^\\circ C$.</p><p class=\"text-base leading-relaxed my-2\">D sai vì $32$ và $212$ là hai mốc tương ứng của thang Fahrenheit.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 463850,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu B ghi 'điểm ba = 273,15 K' là phát biểu sai về chi tiết ngoài chương trình; thay bằng '273 K, nước đá đang tan'; xáo vị trí đáp án.",
+  "moi": {
+   "options": [
+    "273 K, nhiệt độ nước đá đang tan",
+    "0 K, nhiệt độ thấp nhất mà các vật có thể có",
+    "373 K, nhiệt độ sôi của nước",
+    "0 K, nhiệt độ nước đá đang tan"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ không tuyệt đối là điểm gốc $0$ K của thang Kelvin, nhiệt độ thấp nhất có thể; ứng với khoảng $-273\\,^\\circ C$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì $273$ K ứng với $0\\,^\\circ C$ (nước đá tan), không phải độ không tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">C sai vì $373$ K là nhiệt độ sôi của nước ($100\\,^\\circ C$).</p><p class=\"text-base leading-relaxed my-2\">D sai vì nước đá tan ở khoảng $273$ K, không phải $0$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "273 K ứng 0 °C, không phải độ không tuyệt đối.",
+    "C": "373 K là nhiệt độ sôi của nước.",
+    "D": "Nước đá tan ở 273 K, không phải 0 K."
+   }
+  }
+ },
+ {
+  "id": 463852,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý b) sai về vật lí ('điểm ba = 273,15 K = 0,01 °C', lời giải còn viện 'theo cách nói SGK') và là chi tiết ngoài chương trình; đề không có bối cảnh; thay b) bằng ý 1 độ chia Fahrenheit ≠ 1 độ chia Celsius.",
+  "moi": {
+   "question": "Xét tính đúng sai của các nhận định sau về các thang nhiệt độ Celsius, Kelvin và Fahrenheit.",
+   "statements": [
+    {
+     "text": "Thang Celsius chia khoảng giữa hai mốc thành 100 khoảng bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Một độ chia trên thang Fahrenheit bằng một độ chia trên thang Celsius.",
+     "answer": false
+    },
+    {
+     "text": "Thang Kelvin có mốc 0 K trùng với nhiệt độ nước đá đang tan.",
+     "answer": false
+    },
+    {
+     "text": "Thang Fahrenheit chọn nước đá đang tan là $32\\ ^\\circ\\text{F}$ và nước sôi là $212\\ ^\\circ\\text{F}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thang Celsius lấy hai mốc là nước đá đang tan ($0\\ ^\\circ\\text{C}$) và nước đang sôi ($100\\ ^\\circ\\text{C}$) ở áp suất khí quyển chuẩn; khoảng giữa chia thành 100 phần bằng nhau, mỗi phần là $1\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $100\\ ^\\circ\\text{C}$ ứng với $212-32=180$ độ chia Fahrenheit nên $1\\ ^\\circ\\text{C}$ ứng với $1{,}8\\ ^\\circ\\text{F}$, chứ không bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $0\\ \\text{K}$ là độ không tuyệt đối, ứng với khoảng $-273\\ ^\\circ\\text{C}$; nước đá đang tan ứng với khoảng $273\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thang Fahrenheit chọn nước đá đang tan là $32\\ ^\\circ\\text{F}$ và nước sôi là $212\\ ^\\circ\\text{F}$, khoảng giữa chia thành 180 phần.</p>",
+   "distractorNotes": {
+    "1": "1 °C ứng 1,8 °F nên hai độ chia không bằng nhau.",
+    "2": "0 K ứng −273 °C; nước đá tan ứng 273 K."
+   }
+  }
+ },
+ {
+  "id": 463854,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (khoảng chia của thang Fahrenheit = 212 − 32), đáp số 180 gọn, lời giải đủ."
+ },
+ {
+  "id": 463855,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (số khoảng chia thang Celsius), đáp số 100 gọn, lời giải đủ."
+ },
+ {
+  "id": 463856,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dòng chốt 'Đáp số: 32' thiếu đơn vị °F.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $t_F=1{,}8\\,t_C+32$; nước đá đang tan ở 1 atm có $t_C=0\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$t_F=1{,}8\\cdot0+32=32\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 32 °F.</p>"
+  }
+ },
+ {
+  "id": 463857,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: chọn T = t + 273; nhiễu trừ/đảo/nhân là hiểu lầm kinh điển, lời giải kiểm từng nhiễu bằng t = 0 °C."
+ },
+ {
+  "id": 463858,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu tốt (nhiễu bỏ dấu/đảo thứ tự phép tính) nhưng đáp án A dồn cả lô; xáo vị trí, viết lại chữ cái trong lời giải.",
+  "moi": {
+   "options": [
+    "$T(^\\circ F) = 1{,}8\\,t(^\\circ C) - 32$",
+    "$T(^\\circ F) = \\dfrac{t(^\\circ C) + 32}{1{,}8}$",
+    "$T(^\\circ F) = 1{,}8\\,(t(^\\circ C) + 32)$",
+    "$T(^\\circ F) = 1{,}8\\,t(^\\circ C) + 32$"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang liên hệ tuyến tính $T=at+b$, xác định qua hai mốc: $0\\,^\\circ C\\leftrightarrow32\\,^\\circ F$ và $100\\,^\\circ C\\leftrightarrow212\\,^\\circ F$.</p><p class=\"text-base leading-relaxed my-2\">$b=32$ và $100a+32=212$ nên $a=\\dfrac{180}{100}=1{,}8$, suy ra $T(^\\circ F)=1{,}8\\,t+32$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì cho $T=-32\\,^\\circ F$ khi $t=0$, trong khi mốc phải là $32\\,^\\circ F$.</p><p class=\"text-base leading-relaxed my-2\">B sai vì cho $T=\\dfrac{32}{1{,}8}\\approx17{,}8\\,^\\circ F$ khi $t=0$.</p><p class=\"text-base leading-relaxed my-2\">C sai vì cho $T=1{,}8\\cdot32=57{,}6\\,^\\circ F$ khi $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 463859,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu tốt nhưng đáp án A dồn cả lô; xáo vị trí, viết lại chữ cái trong lời giải.",
+  "moi": {
+   "options": [
+    "$t(^\\circ C) = 273 - T(K)$",
+    "$t(^\\circ C) = \\dfrac{T(K)}{273}$",
+    "$t(^\\circ C) = T(K) - 273$",
+    "$t(^\\circ C) = T(K) + 273$"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quan hệ $T=t+273$ là phương trình bậc nhất nên chỉ cần chuyển vế để tách $t$.</p><p class=\"text-base leading-relaxed my-2\">$T=t+273$ nên $t=T-273$.</p><p class=\"text-base leading-relaxed my-2\">A sai dấu: với $T=300$ K cho $-27\\,^\\circ$C, trong khi $T=300$ K ứng $27\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">B là phép chia, không phải phép trừ: với $T=300$ K cho $\\approx1{,}1$.</p><p class=\"text-base leading-relaxed my-2\">D làm ngược chiều chuyển vế: với $T=300$ K cho $573\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 463860,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu nhớ kí hiệu đúng kiểu đề Bộ nhưng đáp án A dồn cả lô và lời giải không nói vì sao các phương án khác sai; xáo vị trí, bổ sung 'Sai vì'.",
+  "moi": {
+   "options": [
+    "$^\\circ$K",
+    "K",
+    "$^\\circ$C",
+    "$^\\circ$F"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đơn vị của nhiệt độ trong thang Kelvin là kelvin, kí hiệu K (không kèm dấu độ), như $0$ K, $273$ K.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì kí hiệu kelvin không viết dấu độ.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $^\\circ$C là đơn vị thang Celsius.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $^\\circ$F là đơn vị thang Fahrenheit.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 463861,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu tốt (nhiễu trừ/giữ số/chỉ lấy 273) nhưng đáp án A dồn cả lô; xáo vị trí, viết lại chữ cái trong lời giải.",
+  "moi": {
+   "options": [
+    "248 K",
+    "25 K",
+    "273 K",
+    "298 K"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển Celsius sang Kelvin bằng $T=t+273$ (hai thang cùng độ chia).</p><p class=\"text-base leading-relaxed my-2\">$T=25+273=298\\ K$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì $248=273-25$: trừ thay cho cộng.</p><p class=\"text-base leading-relaxed my-2\">B sai vì $25\\ K$ giữ nguyên số đo độ C.</p><p class=\"text-base leading-relaxed my-2\">C sai vì $273\\ K$ bỏ qua $t$, chỉ lấy hằng số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 463862,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phần II một chủ đề, mỗi ý một công thức/giá trị dứt khoát (2 đúng, 2 sai); lời giải theo từng ý 'a) Đúng/Sai'."
+ },
+ {
+  "id": 463863,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phần II kiểm công thức đổi °C–°F qua 4 giá trị cụ thể, ý c) bẫy 180 °F; lời giải theo từng ý đủ."
+ }
+]
