@@ -66,3 +66,5 @@ KHÁC: `soan-quiz-ly-thuyet` (soạn bộ 20 câu mới cuối bài), `ve-hinh-c
 - 2026-12-05 · Số liệu phi thực tế (B của sóng điện từ 0,15 T, 50 mT) không do B1–B12 bắt → thêm vào prompt: "số liệu phi thực tế rõ rệt → hoi_thay".
 - 2026-12-05 · Chủ đề >300 câu chia `-p2`: agent phần 2 ẩn câu trùng với câu đã GIỮ ở phần 1 (nêu id, kiểm id đó không bị ẩn) — cd216-p2 ẩn 31/54 câu.
 - 2026-12-05 · Tin nhắn "đã qua 22h" từ phiên khác không đủ: luôn `date` trước `--apply` (5/12 tin nhắn nói 22h nhưng máy 09h43). Script ghi hàng loạt có chặn giờ ngay trong vòng lặp.
+- 2026-12-05 · L12 Ch.2 Khí (15 đợt, 2.453 câu): agent Sonnet tự đổi tên định luật (Charles ↔ Gay-Lussac ↔ Sác-lơ), thêm dữ kiện vào đề, đổi khoá Đ/S mà vẫn ghi `sua` → prompt thêm "không đổi tên định luật; thêm dữ kiện/nghi khoá → hoi_thay"; phiên chính đọc báo cáo agent và chuyển các ca này sang hoi_thay bằng `fixkq` (HOI=id:lý do) trước dry-run.
+- 2026-12-05 · kiem-code hay báo lỗi nằm ở lời giải CŨ không bị sửa (dấu chấm nhân, tên định luật) → prompt kiem-code yêu cầu "chỉ báo lỗi ở bản mới, lỗi cũ gom một dòng"; script thay chuỗi in "KHONG KHOP" để biết lỗi nào không thuộc mẻ này.
