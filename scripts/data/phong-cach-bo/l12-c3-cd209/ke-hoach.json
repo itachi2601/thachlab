@@ -1721,67 +1721,6 @@
    }
   },
   {
-   "id": 451341,
-   "tieu_chi": [
-    "B11"
-   ],
-   "ly_do": "Tự giải: p = 2,5·340/300 ≈ 2,83 atm (≠ 2,89), T₂ = 300·3,0·1,01/2,5 ≈ 363,6 K = 90,6 °C khớp khoá; đề chưa cho hằng số 273 (nếu dùng 273,15 ý d lệch), lỗi chính tả \"lổp\", \"Thực thế\", ký hiệu số lẫn đơn vị trong $…$.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Vận dụng phương trình trạng thái",
-    "question": "Một lốp xe ô tô chứa không khí ở nhiệt độ  $27^{^{\\circ}}C$  và áp suất là  $2,50 atm$ . Sau đó, người lái xe đậu xe trong một garage nóng, khiến nhiệt độ bên trong lốp tăng lên đến  $67^{^{\\circ}}C$ . Coi lổp xe chứa khí lý tưởng và có thể tích cố định. Theo nhà sản xuất, phạm vi áp suất lốp an toàn là từ  $2,4 atm$  đến 3,0 atm.",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Để áp suất trong lốp không thay đổi khi nhiệt độ tăng, người lái xe cần xả bớt một lượng khí khỏi lốp xe",
-      "answer": true
-     },
-     {
-      "text": "Có thể áp dụng định luật Charles cho quá trình biến đổi trạng thái của khí trong lốp xe.",
-      "answer": false
-     },
-     {
-      "text": "Khi người lái xe đậu xe trong garage, áp suất không khí bên trong lốp là  $2,89 atm$ .",
-      "answer": false
-     },
-     {
-      "text": "Thực thế khi nhiệt độ tăng thì thể tích lốp xe tăng tối đa  $1\\%$ . Nhiệt độ tối đa lốp xe có thể chịu được là  $90,6^{^{\\circ}}C$  để áp suất trong phạm vi an toàn.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Để giữ áp suất không đổi trong khi nhiệt độ tăng (thể tích lốp không đổi), theo pV=nRT cần giảm số mol khí n, tức phải xả bớt khí khỏi lốp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Quá trình trong lốp xe (thể tích không đổi) là đẳng tích, tuân theo định luật Gay-Lussac (p/T=const), không phải định luật Charles (định luật Charles áp dụng cho quá trình đẳng áp V/T=const).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công thức: đẳng tích $p_1$/$T_1$=$p_2$/$T_2$. Thay số: $T_1$=27+273=300K, $T_2$=67+273=340K → $p_2$ = $p_1$×$T_2$/$T_1$ = 2,50×340/300 ≈ 2,83 atm, không phải 2,89 atm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công thức: phương trình trạng thái tổng quát $p_1V_1$/$T_1$ = $p_2V_2$/$T_2$, với $V_2$=1,01$V_1$ và $p_2$=3,0atm (giới hạn an toàn tối đa). Thay số: $T_2$ = $T_1$×($p_2V_2$)/($p_1V_1$) = 300×(3,0×1,01)/(2,5×1) ≈ 363,6K ≈ 90,6°C.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Vận dụng phương trình trạng thái",
-    "question": "Một lốp xe ô tô chứa không khí ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $2{,}50$ atm. Sau đó, người lái xe đậu xe trong một garage nóng, khiến nhiệt độ bên trong lốp tăng lên đến $67\\ ^\\circ\\text{C}$. Coi không khí trong lốp là khí lí tưởng và có thể tích cố định. Theo nhà sản xuất, phạm vi áp suất lốp an toàn là từ $2{,}4$ atm đến $3{,}0$ atm. Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$.",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Để áp suất trong lốp không thay đổi khi nhiệt độ tăng, người lái xe cần xả bớt một lượng khí khỏi lốp xe.",
-      "answer": true
-     },
-     {
-      "text": "Có thể áp dụng định luật Charles cho quá trình biến đổi trạng thái của khí trong lốp xe.",
-      "answer": false
-     },
-     {
-      "text": "Khi người lái xe đậu xe trong garage, áp suất không khí bên trong lốp là $2{,}89$ atm.",
-      "answer": false
-     },
-     {
-      "text": "Thực tế khi nhiệt độ tăng thì thể tích lốp xe tăng tối đa $1\\%$. Nhiệt độ tối đa lốp xe có thể chịu được là $90{,}6\\ ^\\circ\\text{C}$ để áp suất trong phạm vi an toàn.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Để giữ áp suất không đổi trong khi nhiệt độ tăng (thể tích lốp không đổi), theo pV=nRT cần giảm số mol khí n, tức phải xả bớt khí khỏi lốp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Quá trình trong lốp xe (thể tích không đổi) là đẳng tích, tuân theo định luật Gay-Lussac (p/T=const), không phải định luật Charles (định luật Charles áp dụng cho quá trình đẳng áp V/T=const).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công thức: đẳng tích $p_1$/$T_1$=$p_2$/$T_2$. Thay số: $T_1$=27+273=300K, $T_2$=67+273=340K → $p_2$ = $p_1$×$T_2$/$T_1$ = 2,50×340/300 ≈ 2,83 atm, không phải 2,89 atm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công thức: phương trình trạng thái tổng quát $p_1V_1$/$T_1$ = $p_2V_2$/$T_2$, với $V_2$=1,01$V_1$ và $p_2$=3,0atm (giới hạn an toàn tối đa). Thay số: $T_2$ = $T_1$×($p_2V_2$)/($p_1V_1$) = 300×(3,0×1,01)/(2,5×1) ≈ 363,6K ≈ 90,6°C.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 452561,
    "tieu_chi": [
     "B11",
@@ -2611,33 +2550,6 @@
      }
     ],
     "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Pit-tông A cân bằng dưới tác dụng của áp lực khí (hướng lên), lực căng dây $m_Cg$ (hướng lên) và áp lực khí quyển (hướng xuống): $p_AS + m_Cg = p_0S$. Trọng lượng quả cân không đổi nên áp suất khí không đổi khi đun nóng (quá trình đẳng áp).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p_A = p_0 - \\dfrac{m_Cg}{S}$, chứ không phải $p_0 + \\dfrac{m_Cg}{S}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Áp suất chất khí tác dụng lên thành bình và pit-tông theo mọi hướng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p_A = p_0 - \\dfrac{m_Cg}{S} \\lt p_B = p_0 - \\dfrac{m_Dg}{S}$ vì $m_C \\gt m_D$. Hai xilanh cùng lượng khí, cùng nhiệt độ nên $V_A = \\dfrac{nRT}{p_A} \\gt V_B$. Đun nóng đẳng áp: $\\Delta V = \\dfrac{nR\\Delta T}{p}$ nên $\\Delta V_A \\gt \\Delta V_B$, pit-tông A dâng cao hơn pit-tông B. Ban đầu C, D cùng độ cao nên vật C hạ xuống nhiều hơn, tức ở vị trí thấp hơn vật D.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 457297,
-   "tieu_chi": [
-    "B11"
-   ],
-   "ly_do": "Tự giải: V_A = 403, V_B = 203 cm³; giải hệ hai bình có cùng áp suất cho Δx ≈ 1,976 cm ≈ 1,98 khớp khoá; hình hai bình A, B nối ống khớp đề; đề chưa cho hằng số 273, ký hiệu đơn vị thiếu khoảng cách.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Vận dụng phương trình trạng thái",
-    "answer": "1,98",
-    "question": "Hai bình cầu A, B chứa khí lý tưởng có thể tích là 400cm<sup>3</sup> và 200cm<sup>3</sup> được nối với nhau bằng ống dài ℓ = 6cm nằm ngang, tiết diện S = 1cm<sup>2</sup>. Ở 0°C piston mỏng, cách nhiệt nằm chính giữa ống. Nếu tăng nhiệt độ bình A đến $t_1$ = 1°C và giảm nhiệt độ bình B đến $t_2$ = -3°C thì piston dịch chuyển đi bao nhiêu cm (kết quả làm tròn đến chữ số hàng phần trăm)? Thể tích bình và ống coi như không thay đổi theo nhiệt độ, bỏ qua ma sát và bề dày của piston. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259869335-hinh-26.png\" alt=\"Hình 26\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhận xét: tăng nhiệt độ khí trong bình A và giảm nhiệt độ khí trong bình B, piston dịch chuyển sang phải</p><p class=\"text-base leading-relaxed my-2\">Xét khối khí ở bình A:</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1:  $\\left\\{\\begin{aligned}p_{A1}=p_1</p><p class=\"text-base leading-relaxed my-2\">V_{A1}=V_A+S.\\frac{ℓ}{2}=400+1.\\frac{6}{2}=403\\left(cm^3\\right)</p><p class=\"text-base leading-relaxed my-2\">T_{A1}=273K\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2:  $\\left\\{\\begin{aligned}p_{A2}=p_2</p><p class=\"text-base leading-relaxed my-2\">V_{A2}=V_{A1}+S.s=403+x\\left(cm^3\\right)</p><p class=\"text-base leading-relaxed my-2\">T_{A2}=1+273=274K\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">Ta có phương trình trạng thái:</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_{A1}V_{A1}}{T_{A1}}=\\frac{p_{A2}V_{A2}}{T_{A2}}\\Rightarrow \\frac{p_1.403}{273}=\\frac{p_2.\\left(403+x\\right)}{273}\\left(1\\right)$</p><p class=\"text-base leading-relaxed my-2\">Tương tự với bình B, ta có:</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_{B1}V_{B1}}{T_{B1}}=\\frac{p_{B2}V_{B2}}{T_{B2}}\\Rightarrow \\frac{p_1.203}{273}=\\frac{p_2\\left(203−x\\right)}{270}\\left(2\\right)$</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2) ta có:  $\\frac{403}{273}.\\frac{273}{203}=\\frac{403+x}{274}.\\frac{270}{203−x}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac{403}{203}=\\frac{135.\\left(403+x\\right)}{137.\\left(203−x\\right)}\\Rightarrow x\\approx 1,98\\left(cm\\right)$</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Vận dụng phương trình trạng thái",
-    "answer": "1,98",
-    "question": "Hai bình cầu A, B chứa khí lí tưởng có thể tích lần lượt là $400\\ \\text{cm}^3$ và $200\\ \\text{cm}^3$, được nối với nhau bằng ống nằm ngang dài $\\ell = 6\\ \\text{cm}$, tiết diện $S = 1\\ \\text{cm}^2$. Ở $0\\ ^\\circ\\text{C}$, pit-tông mỏng, cách nhiệt nằm chính giữa ống. Nếu tăng nhiệt độ bình A đến $t_1 = 1\\ ^\\circ\\text{C}$ và giảm nhiệt độ bình B đến $t_2 = -3\\ ^\\circ\\text{C}$ thì pit-tông dịch chuyển đi bao nhiêu cm (kết quả làm tròn đến chữ số hàng phần trăm)? Thể tích bình và ống coi như không thay đổi theo nhiệt độ, bỏ qua ma sát và bề dày của pit-tông. Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259869335-hinh-26.png\" alt=\"Hình 26\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhận xét: tăng nhiệt độ khí trong bình A và giảm nhiệt độ khí trong bình B, piston dịch chuyển sang phải</p><p class=\"text-base leading-relaxed my-2\">Xét khối khí ở bình A:</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1:  $\\left\\{\\begin{aligned}p_{A1}=p_1</p><p class=\"text-base leading-relaxed my-2\">V_{A1}=V_A+S.\\frac{ℓ}{2}=400+1.\\frac{6}{2}=403\\left(cm^3\\right)</p><p class=\"text-base leading-relaxed my-2\">T_{A1}=273K\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2:  $\\left\\{\\begin{aligned}p_{A2}=p_2</p><p class=\"text-base leading-relaxed my-2\">V_{A2}=V_{A1}+S.s=403+x\\left(cm^3\\right)</p><p class=\"text-base leading-relaxed my-2\">T_{A2}=1+273=274K\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">Ta có phương trình trạng thái:</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_{A1}V_{A1}}{T_{A1}}=\\frac{p_{A2}V_{A2}}{T_{A2}}\\Rightarrow \\frac{p_1.403}{273}=\\frac{p_2.\\left(403+x\\right)}{273}\\left(1\\right)$</p><p class=\"text-base leading-relaxed my-2\">Tương tự với bình B, ta có:</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_{B1}V_{B1}}{T_{B1}}=\\frac{p_{B2}V_{B2}}{T_{B2}}\\Rightarrow \\frac{p_1.203}{273}=\\frac{p_2\\left(203−x\\right)}{270}\\left(2\\right)$</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2) ta có:  $\\frac{403}{273}.\\frac{273}{203}=\\frac{403+x}{274}.\\frac{270}{203−x}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac{403}{203}=\\frac{135.\\left(403+x\\right)}{137.\\left(203−x\\right)}\\Rightarrow x\\approx 1,98\\left(cm\\right)$</p>",
     "difficultySource": "ai"
    }
   },
@@ -5171,33 +5083,6 @@
     "question": "Một khối khí lí tưởng gồm 6,0 mol khí chứa trong một xilanh đậy kín bởi một pit-tông, biến đổi chậm từ trạng thái (1) đến trạng thái (2). Hình bên là đường biểu diễn sự phụ thuộc của áp suất theo thể tích của khối khí. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259803263-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Lấy $R = 8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$. Nhiệt độ của khối khí ở trạng thái (2) bằng bao nhiêu kelvin (làm tròn kết quả đến chữ số hàng đơn vị)?",
     "difficulty": "de",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: trạng thái (2) có $p_2=15\\cdot10^5\\ \\text{Pa}$, $V_2=10\\ \\text{lít}=10\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lí tưởng: $p_2V_2=nRT_2\\Rightarrow T_2=\\dfrac{p_2V_2}{nR}=\\dfrac{15\\cdot10^5\\cdot10\\cdot10^{-3}}{6\\cdot8{,}31}\\approx300{,}8\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 301 K.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 1478645,
-   "tieu_chi": [
-    "B12"
-   ],
-   "ly_do": "Tính lại T_d′ = 300·105961·25,5/(104000·25) ≈ 312 K khớp khoá; lời giải mở đầu bằng \"(câu trước)\", ghi chú nội bộ cần bỏ.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Vận dụng phương trình trạng thái",
-    "answer": "312",
-    "question": "Một cylinder hình trụ có chiều dài 51 cm, tiết diện trong 25 cm<sup>2</sup>, đặt thẳng đứng. Trong cylinder có một piston cách nhiệt mỏng có khối lượng 1 kg. Piston chia cylinder thành hai phần như hình, mỗi phần chứa lượng khí giống nhau. Khi nhiệt độ của khí trong hai phần cylinder cùng bằng 27 °C thì đáy piston cách đáy cylinder 25 cm. Lấy g = 10 $m/s^2$. Xem ma sát giữa piston và thành cylinder không đáng kể, nhiệt độ khí phần trên trong cylinder không đổi và giả định các khối khí đang xét là khí lí tưởng. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259844421-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Để piston dịch chuyển đến vị trí chính giữa của cylinder thì cần nung nóng khí ở phần dưới cylinder đến nhiệt độ là bao nhiêu Kelvin? (Làm tròn kết quả đến chữ số hàng đơn vị)",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu (câu trước): $p_t = 100\\ \\text{kPa}$ (cột 26 cm), $p_d = 104\\ \\text{kPa}$ (cột 25 cm), $T = 300\\ \\text{K}$. Piston ở chính giữa thì mỗi cột dài $25{,}5\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Khí phía trên đẳng nhiệt: $p_t' = \\dfrac{p_t\\cdot 26}{25{,}5} = \\dfrac{100000\\cdot 26}{25{,}5} \\approx 101961\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Piston cân bằng: $p_d' = p_t' + 4000 \\approx 105961\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Khí phía dưới, phương trình trạng thái: $T_d' = T\\dfrac{p_d' \\cdot 25{,}5}{p_d\\cdot 25} = 300\\cdot\\dfrac{105961\\cdot 25{,}5}{104000\\cdot 25}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_d' \\approx 312\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 312 K.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Vận dụng phương trình trạng thái",
-    "answer": "312",
-    "question": "Một cylinder hình trụ có chiều dài 51 cm, tiết diện trong 25 cm<sup>2</sup>, đặt thẳng đứng. Trong cylinder có một piston cách nhiệt mỏng có khối lượng 1 kg. Piston chia cylinder thành hai phần như hình, mỗi phần chứa lượng khí giống nhau. Khi nhiệt độ của khí trong hai phần cylinder cùng bằng 27 °C thì đáy piston cách đáy cylinder 25 cm. Lấy g = 10 $m/s^2$. Xem ma sát giữa piston và thành cylinder không đáng kể, nhiệt độ khí phần trên trong cylinder không đổi và giả định các khối khí đang xét là khí lí tưởng. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259844421-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Để piston dịch chuyển đến vị trí chính giữa của cylinder thì cần nung nóng khí ở phần dưới cylinder đến nhiệt độ là bao nhiêu Kelvin? (Làm tròn kết quả đến chữ số hàng đơn vị)",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $p_t = 100\\ \\text{kPa}$ (cột 26 cm), $p_d = 104\\ \\text{kPa}$ (cột 25 cm), $T = 300\\ \\text{K}$. Piston ở chính giữa thì mỗi cột dài $25{,}5\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">Khí phía trên đẳng nhiệt: $p_t' = \\dfrac{p_t\\cdot 26}{25{,}5} = \\dfrac{100000\\cdot 26}{25{,}5} \\approx 101961\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Piston cân bằng: $p_d' = p_t' + 4000 \\approx 105961\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Khí phía dưới, phương trình trạng thái: $T_d' = T\\dfrac{p_d' \\cdot 25{,}5}{p_d\\cdot 25} = 300\\cdot\\dfrac{105961\\cdot 25{,}5}{104000\\cdot 25}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_d' \\approx 312\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 312 K.</p>",
     "difficultySource": "ai"
    }
   },
