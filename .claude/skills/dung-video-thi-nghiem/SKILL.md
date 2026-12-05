@@ -72,6 +72,7 @@ Báo cáo lô chờ thầy duyệt: mỗi clip một dòng `tn · link mp4 Stora
 mp4 chưa chèn vào bài: chỗ đặt (YouTube không công khai + `scripts/chen-video-thi-nghiem.mts` hay file tĩnh trong web) thầy chưa chốt. Không tự đăng. Lô: 1 = L12 còn lại (~40), 2 = L12 + L11 điện (~60), 3 = L11 dao động + L9 (~45), 4 = L10 (~112).
 
 ## Nhật ký rút kinh nghiệm
+- 2026-12-04 · Bản ngang 16:9 cho tivi: `render.py <clip> --ngang` (thân thu 0,64 bên trái, tiêu đề + phụ đề vẽ lại chữ to ở cột phải; bản dọc không đổi — kiểm bằng băm khung với engine cũ). Chữ thân ra = cỡ vẽ × 0,64 → clip mới vẽ chữ thân ≥ 55 px và mọi thứ trong y 200..1690; clip bẫy chữ 38–40 px chỉ còn ~24 px. Tải bản ngang `--ban ngang` rồi `git checkout` kho ngay. Đo biên cả kho bằng script đa tiến trình (6 s/clip × 8 lõi), đừng chạy tuần tự (25 s/clip). Chi tiết: sổ `so-clip-anh-dong.md` mục "Bản ngang 16:9".
 - 2026-12-03 · Nhóm C vi_du (7 clip, 8 bài), chạy song song với phiên "gọn lý thuyết" trên cùng các bài:
   - (1) Merge của phiên khác hai lần ghi đè 6 kho `content/thi-nghiem/*.json` về bản cũ, làm mất khối `video` và ca chốt. Dấu hiệu: `render.py --do-chu` báo AssertionError. → Sau mỗi `git merge origin/main`, grep `"video"` trong kho của lô, và chạy `--kich-ban` cho từng clip trước khi đẩy.
   - (2) Bên gọn bài bỏ hộp exp chứa `data-exp` (vì nó lộ ⭐⭐⭐) đúng lúc clip đã chèn sau hộp đó. → Giữ bản của main, chỉ giữ lại khối clip; trước đó kiểm clip không nói đáp án ⭐⭐⭐.
