@@ -1,0 +1,460 @@
+[
+ {
+  "id": 642739,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đề bị cắt cụt (kết thúc bằng chữ \"n\") và trùng ý với #669950 (chọn pV = nRT); giữ #669950, ẩn câu này."
+ },
+ {
+  "id": 642757,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý c, d sai chỉ vì lệch hàng thập phân (139,2 so với 139,1; 0,4 so với 0,45) nên không dứt khoát; thay bằng ý khái niệm (lượng khí giảm khi nhiệt độ tăng) và ý sai do bỏ qua áp suất tăng 3% (4,5 kg so với 0,45 kg). Ý a, b giữ nguyên.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khối lượng không khí ban đầu trong phòng là $m\\approx139{,}6$ kg.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng riêng của không khí ban đầu trong phòng là $\\rho\\approx1{,}163\\ \\text{kg/m}^3$.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng không khí trong phòng lúc sau lớn hơn lúc đầu vì áp suất không khí trong phòng tăng.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng không khí thoát ra khỏi phòng $\\Delta m\\approx4{,}5$ kg.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng, dùng $pV=\\dfrac{m}{M}RT$ cho lượng khí trong phòng ở từng thời điểm.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $m=\\dfrac{pVM}{RT}=\\dfrac{10^{5}\\cdot120\\cdot0{,}029}{8{,}31\\cdot300}\\approx139{,}6$ kg.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\rho=\\dfrac{m}{V}=\\dfrac{139{,}6}{120}\\approx1{,}163\\ \\text{kg/m}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lúc sau $p'=1{,}03\\cdot10^{5}$ Pa, $T'=310$ K nên $m'=\\dfrac{p'VM}{RT'}=\\dfrac{1{,}03\\cdot10^{5}\\cdot120\\cdot0{,}029}{8{,}31\\cdot310}\\approx139{,}1$ kg, nhỏ hơn $139{,}6$ kg: nhiệt độ tăng làm một phần khí thoát ra, áp suất tăng chưa đủ bù lại.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Delta m=m-m'\\approx139{,}6-139{,}1\\approx0{,}45$ kg, không phải $4{,}5$ kg. Giá trị $4{,}5$ kg chỉ có khi bỏ qua việc áp suất tăng $3\\%$ (khi đó $m'=\\dfrac{10^{5}\\cdot120\\cdot0{,}029}{8{,}31\\cdot310}\\approx135{,}1$ kg).</p>",
+   "distractorNotes": {
+    "2": "Nhiệt độ tăng làm lượng khí trong phòng giảm đi.",
+    "3": "Giá trị 4,5 kg có khi bỏ qua áp suất tăng 3%."
+   }
+  }
+ },
+ {
+  "id": 653830,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,37 và 0,85 mol là số bịa; thay bằng lỗi thật: lấy đường kính thay bán kính, dùng 25 thay T, quên đổi Psi sang Pa. Bảng thông số bị xếp rời rạc bởi thẻ br (khối lượng 425 g là dữ kiện thừa) — gộp thành câu, bỏ khối lượng; sửa lỗi chính tả \"Claperon\".",
+  "moi": {
+   "question": "Một quả bóng đá có đường kính $22$ cm, áp suất khí trong bóng là $12$ Psi. Coi không khí trong quả bóng là khí lí tưởng ở nhiệt độ $25\\ ^\\circ\\text{C}$ và bỏ qua độ dày của vỏ quả bóng. Lấy $1\\ \\text{Psi}=6895$ Pa, $R=8{,}31$ J/(mol·K). Số mol không khí trong quả bóng là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046409571-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "$1{,}5$ mol",
+    "$0{,}19$ mol",
+    "$2{,}2$ mol",
+    "$2{,}7\\cdot10^{-5}$ mol"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng phương trình Clapeyron $pV=nRT$ nên $n=\\dfrac{pV}{RT}$ với thể tích hình cầu $V=\\dfrac{4}{3}\\pi\\left(\\dfrac{d}{2}\\right)^3=\\dfrac{\\pi d^3}{6}=\\dfrac{\\pi\\cdot0{,}22^3}{6}\\approx5{,}57\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$p=12\\cdot6895=82\\,740$ Pa, $T=25+273=298$ K.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{82\\,740\\cdot5{,}57\\cdot10^{-3}}{8{,}31\\cdot298}\\approx0{,}19$ mol.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}5$ mol gấp $8$ lần đáp án đúng, do dùng $d=22$ cm thay cho bán kính trong $V=\\dfrac{4}{3}\\pi r^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}2$ mol là kết quả khi thay $T=25$ thay cho $298$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $2{,}7\\cdot10^{-5}$ mol là kết quả khi dùng $p=12$ thay cho $12\\cdot6895$ Pa, quên đổi Psi sang Pa.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy đường kính thay bán kính trong thể tích hình cầu.",
+    "C": "Dùng 25 thay cho 298 K.",
+    "D": "Quên đổi Psi sang Pa."
+   }
+  }
+ },
+ {
+  "id": 653843,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phần II một bối cảnh (bong bóng ở độ sâu 2,5 m), bốn ý khái niệm/số liệu dứt khoát (Boyle, áp suất thuỷ tĩnh, khối lượng khí, thể tích khi nổi), 2 đúng 2 sai; ý sai là lỗi thật (tỉ lệ thuận, trừ ρgh thay vì cộng)."
+ },
+ {
+  "id": 658060,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 1,187 chỉ lệch 0,8% so với đáp án (khác do dùng 298 K thay 300 K) nên dễ gây tranh cãi, 1,920 là số bịa; thay bằng lỗi thật: dùng 273 K, dùng 27 thay T, quên đổi atm sang Pa. Đề thiếu R.",
+  "moi": {
+   "question": "Không khí bên ngoài có nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $1$ atm. Khối lượng mol của không khí là $29\\cdot10^{-3}$ kg/mol (xem không đổi khi nhiệt độ thay đổi). Lấy $1\\ \\text{atm}=1{,}013\\cdot10^{5}$ Pa, $R=8{,}31$ J/(mol·K). Khối lượng riêng của không khí ở $27\\ ^\\circ\\text{C}$ bằng",
+   "options": [
+    "$1{,}295\\ \\text{kg/m}^3$",
+    "$13{,}09\\ \\text{kg/m}^3$",
+    "$1{,}16\\cdot10^{-5}\\ \\text{kg/m}^3$",
+    "$1{,}178\\ \\text{kg/m}^3$"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng: từ $pV=\\dfrac{m}{M}RT$ suy ra $\\rho=\\dfrac{m}{V}=\\dfrac{pM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\rho=\\dfrac{1{,}013\\cdot10^{5}\\cdot29\\cdot10^{-3}}{8{,}31\\cdot300}\\approx1{,}178\\ \\text{kg/m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}295\\ \\text{kg/m}^3$ ứng với $T=273$ K, tức khối lượng riêng ở $0\\ ^\\circ\\text{C}$, quên đổi $27\\ ^\\circ\\text{C}$ thành $300$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $13{,}09\\ \\text{kg/m}^3$ là kết quả khi thay $T=27$ thay cho $300$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $1{,}16\\cdot10^{-5}\\ \\text{kg/m}^3$ là kết quả khi dùng $p=1$ thay cho $1{,}013\\cdot10^{5}$ Pa, quên đổi atm sang Pa.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng T = 273 K.",
+    "B": "Dùng 27 thay cho 300 K.",
+    "C": "Quên đổi atm sang Pa."
+   }
+  }
+ },
+ {
+  "id": 658066,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 0,91·10², 2,90·10² là số bịa và 1,91·10³ chỉ là đáp án nhân 10; đáp án 191,7 kg phải ghi 1,92·10² (làm tròn đúng). Thay bằng lỗi thật: bỏ chiều cao 3 m, cộng ba cạnh thay vì nhân, quên đổi g sang kg.",
+  "moi": {
+   "options": [
+    "$6{,}39\\cdot10$ kg",
+    "$1{,}92\\cdot10^{2}$ kg",
+    "$2{,}30\\cdot10$ kg",
+    "$1{,}92\\cdot10^{5}$ kg"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích phòng $V=5\\cdot10\\cdot3=150\\ \\text{m}^3$; từ $pV=\\dfrac{m}{M}RT$ suy ra $m=\\dfrac{pVM}{RT}$ với $T=0+273=273$ K.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{10^{5}\\cdot150\\cdot0{,}029}{8{,}31\\cdot273}\\approx191{,}7$ kg $\\approx1{,}92\\cdot10^{2}$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $6{,}39\\cdot10$ kg ứng với $V=5\\cdot10=50\\ \\text{m}^3$, quên nhân với chiều cao $3$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}30\\cdot10$ kg ứng với $V=5+10+3=18\\ \\text{m}^3$, cộng ba kích thước thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}92\\cdot10^{5}$ kg là kết quả khi dùng $M=29$ thay cho $29\\cdot10^{-3}$ kg/mol, quên đổi g sang kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ chiều cao, V = 5·10 = 50 m³.",
+    "C": "Cộng ba cạnh thay vì nhân.",
+    "D": "Quên đổi g/mol sang kg/mol."
+   }
+  }
+ },
+ {
+  "id": 659132,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề ghi nhiệt độ \"270\" (mất ký hiệu, lời giải dùng 27 °C), thiếu khối lượng mol O2; nhiễu 64 g và 32 g là số bịa. Thay bằng lỗi thật: tính khối lượng ban đầu (51 g), khối lượng còn lại (6,4 g), dùng 27 thay T (499 g).",
+  "moi": {
+   "question": "Một bình trụ có thể tích $5\\cdot10^{3}\\ \\text{cm}^3$ chứa khí $\\text{O}_2$ ở áp suất $8\\cdot10^{5}$ Pa. Bình có lỗ rò rỉ nên khí trong bình dần thoát ra ngoài cho đến khi áp suất khí trong bình bằng áp suất khí quyển $1{,}0\\cdot10^{5}$ Pa. Giả sử nhiệt độ khí được giữ không đổi ở $27\\ ^\\circ\\text{C}$. Lấy $R=8{,}31$ J/(mol·K), khối lượng mol của $\\text{O}_2$ là $32$ g/mol. Khối lượng khí đã thoát ra gần với giá trị nào nhất?",
+   "options": [
+    "$51$ g",
+    "$6{,}4$ g",
+    "$499$ g",
+    "$45$ g"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ, thể tích không đổi, từ $pV=\\dfrac{m}{M}RT$ có khối lượng khí tỉ lệ với áp suất: $\\Delta m=\\dfrac{\\Delta p\\,VM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p=(8-1)\\cdot10^{5}$ Pa, $V=5\\cdot10^{3}\\ \\text{cm}^3=5\\cdot10^{-3}\\ \\text{m}^3$, $T=300$ K, $M=32$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=\\dfrac{7\\cdot10^{5}\\cdot5\\cdot10^{-3}\\cdot32}{8{,}31\\cdot300}\\approx44{,}9\\ \\text{g}\\approx45$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $51$ g là khối lượng khí ban đầu $\\dfrac{8\\cdot10^{5}\\cdot5\\cdot10^{-3}\\cdot32}{8{,}31\\cdot300}$, chưa trừ phần khí còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $6{,}4$ g là khối lượng khí còn lại ở áp suất $10^{5}$ Pa, không phải phần đã thoát ra.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $499$ g là kết quả khi thay $T=27$ thay cho $300$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Tính khối lượng khí ban đầu.",
+    "B": "Tính khối lượng khí còn lại.",
+    "C": "Dùng 27 thay cho 300 K."
+   }
+  }
+ },
+ {
+  "id": 661761,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 0,5/0,6/0,7 mol là số bịa (lời giải phải gán nhiệt độ 241/200/172 K cho chúng); thay bằng lỗi thật: dùng 273 K, dùng 25 thay T, quên đổi lít sang m³. Đáp án 0,40 mol giữ nguyên.",
+  "moi": {
+   "question": "Một khối khí lí tưởng có áp suất $2\\cdot10^{5}$ Pa, thể tích $5$ lít và nhiệt độ $25\\ ^\\circ\\text{C}$. Lấy $R=8{,}31$ J/(mol·K). Số mol của khối khí là",
+   "options": [
+    "$0{,}44$ mol",
+    "$0{,}40$ mol",
+    "$4{,}8$ mol",
+    "$4{,}0\\cdot10^{2}$ mol"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $pV=nRT$ nên $n=\\dfrac{pV}{RT}$ với đơn vị SI: $V=5\\cdot10^{-3}\\ \\text{m}^3$, $T=25+273=298$ K.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{2\\cdot10^{5}\\cdot5\\cdot10^{-3}}{8{,}31\\cdot298}\\approx0{,}40$ mol.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $0{,}44$ mol ứng với $T=273$ K, quên đổi $25\\ ^\\circ\\text{C}$ thành $298$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $4{,}8$ mol là kết quả khi thay $T=25$ thay cho $298$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $4{,}0\\cdot10^{2}$ mol là kết quả khi dùng $V=5$ thay cho $5\\cdot10^{-3}\\ \\text{m}^3$, quên đổi lít sang mét khối.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng T = 273 K, quên cộng 25.",
+    "C": "Dùng 25 thay cho 298 K.",
+    "D": "Quên đổi lít sang m³."
+   }
+  }
+ },
+ {
+  "id": 661771,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (khối lượng khí từ p, V, T), có yêu cầu làm tròn đến hàng đơn vị, đáp số 345 g khớp."
+ },
+ {
+  "id": 666569,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 0,4 g (M = 4) và 0,3 g là số bịa; thay bằng lỗi thật: dùng M = 1 g/mol, dùng 27 thay T, dùng R = 8,31 với đơn vị atm·lít. Đề thiếu R = 0,082 mà lời giải dùng.",
+  "moi": {
+   "question": "Khí hydrogen ở nhiệt độ $27\\ ^\\circ\\text{C}$, áp suất $2{,}46$ atm chứa trong bình kín có dung tích $1$ lít. Khối lượng mol của khí hydrogen là $2$ g/mol, lấy $R=0{,}082$ atm·L/(mol·K). Khối lượng của khí hydrogen trong bình là",
+   "options": [
+    "$2{,}2$ g",
+    "$0{,}1$ g",
+    "$2{,}0\\cdot10^{-3}$ g",
+    "$0{,}2$ g"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng $pV=nRT=\\dfrac{m}{M}RT$; vì $p$ theo atm, $V$ theo lít nên dùng $R=0{,}082$ atm·L/(mol·K), $T=27+273=300$ K.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{pV}{RT}=\\dfrac{2{,}46\\cdot1}{0{,}082\\cdot300}=0{,}1$ mol.</p><p class=\"text-base leading-relaxed my-2\">$m=nM=0{,}1\\cdot2=0{,}2$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $2{,}2$ g là kết quả khi thay $T=27$ thay cho $300$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $0{,}1$ g ứng với $M=1$ g/mol, nhầm phân tử $\\text{H}_2$ với nguyên tử $\\text{H}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}0\\cdot10^{-3}$ g là kết quả khi dùng $R=8{,}31$ (đơn vị J/(mol·K)) cùng $p$ theo atm và $V$ theo lít, đơn vị không tương thích.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng 27 thay cho 300 K.",
+    "B": "Dùng M = 1 g/mol.",
+    "C": "Dùng R = 8,31 với atm và lít."
+   }
+  }
+ },
+ {
+  "id": 668250,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 6,7 g đúng; lời giải gốc lặp hai lần, có biểu thức hỏng (\"1,01010^5\") và dùng $\\begin{aligned}\\end{aligned}$ rỗng; viết lại gọn đúng trình tự.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng nên dùng phương trình Clapeyron – Mendeleev $pV=\\dfrac{m}{M}RT$, suy ra $m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $V=5{,}9\\ \\text{lít}=5{,}9\\cdot10^{-3}\\ \\text{m}^3$, $T=37+273=310$ K, $M=29$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{1{,}01\\cdot10^{5}\\cdot5{,}9\\cdot10^{-3}\\cdot29}{8{,}31\\cdot310}\\approx6{,}7$ g.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $6{,}7$ g.</p>"
+  }
+ },
+ {
+  "id": 669544,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #621416 (hằng số Boltzmann k = R/N_A, chọn biểu thức); giữ #621416, ẩn câu này."
+ },
+ {
+  "id": 669948,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B2"
+  ],
+  "ly_do": "Phần lớn công sức dồn vào tính thể tích nửa hình xuyến (định lí Pappus, hình học không gian) — ngoài yêu cầu cần đạt của Vật lí 12, không phải kiểm tra khí lí tưởng; đề Bộ luôn cho sẵn thể tích."
+ },
+ {
+  "id": 669950,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (chọn công thức pV = nRT), nhiễu đảo vị trí đại lượng, đáp án A; giữ làm đại diện (câu #642739 trùng)."
+ },
+ {
+  "id": 670436,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đề dài (cắt được câu mở đầu), nhiễu 0,068/0,095/0,056 g là số bịa gần đáp án; thay bằng lỗi thật: quên nhân 21%, dùng toàn bộ thể tích phổi lúc hít vào, dùng 37 thay T. Đáp án 0,079 g giữ nguyên.",
+  "moi": {
+   "question": "Một người bệnh được cung cấp khí $\\text{O}_2$ từ bình chứa. Thể tích phổi lúc bình thường là $5{,}7$ lít, lúc hít vào là $6{,}0$ lít; không khí trong phổi có áp suất $1$ atm, nhiệt độ $37\\ ^\\circ\\text{C}$ và coi là khí lí tưởng. Số phân tử $\\text{O}_2$ luôn chiếm $21\\%$ số phân tử không khí trong phổi. Lấy $R=0{,}082$ atm·L/(mol·K), khối lượng mol của $\\text{O}_2$ là $32$ g/mol. Mỗi lần hít vào, khối lượng khí $\\text{O}_2$ mà bình cung cấp xấp xỉ bằng",
+   "options": [
+    "$0{,}079$ g",
+    "$0{,}38$ g",
+    "$1{,}59$ g",
+    "$0{,}66$ g"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất và nhiệt độ không đổi nên lượng khí tăng thêm khi hít vào chỉ do thể tích tăng $\\Delta V=6{,}0-5{,}7=0{,}3$ lít: $p\\Delta V=\\Delta n\\,RT$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta n=\\dfrac{p\\Delta V}{RT}=\\dfrac{1\\cdot0{,}3}{0{,}082\\cdot310}\\approx0{,}0118$ mol (với $T=37+273=310$ K).</p><p class=\"text-base leading-relaxed my-2\">$n_{\\text{O}_2}=0{,}21\\cdot0{,}0118\\approx2{,}48\\cdot10^{-3}$ mol $\\Rightarrow m=n_{\\text{O}_2}M=2{,}48\\cdot10^{-3}\\cdot32\\approx0{,}079$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $0{,}38$ g là khối lượng toàn bộ khí tăng thêm khi hít vào ($\\Delta n\\cdot32$), chưa nhân với $21\\%$ phần $\\text{O}_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $1{,}59$ g là kết quả khi dùng toàn bộ thể tích $6{,}0$ lít thay cho phần tăng thêm $\\Delta V=0{,}3$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $0{,}66$ g là kết quả khi thay $T=37$ thay cho $310$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên nhân tỉ lệ 21%.",
+    "C": "Dùng toàn bộ thể tích 6,0 lít.",
+    "D": "Dùng 37 thay cho 310 K."
+   }
+  }
+ },
+ {
+  "id": 671619,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (áp suất của 1 mol khí ở điều kiện chuẩn), nêu rõ làm tròn 2 chữ số thập phân, đáp số 1,01 khớp."
+ },
+ {
+  "id": 671633,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 10,7/7,1/8,1·10^-6 kg là số bịa gần đáp án; thay bằng lỗi thật: dùng M = 1 g/mol, dùng °C thay K, tính khối lượng khí còn lại. Đề viết \"hiđrô\", thiếu R.",
+  "moi": {
+   "question": "Một bình chứa $4{,}5$ lít khí hydrogen ở nhiệt độ $24\\ ^\\circ\\text{C}$ và áp suất $2\\cdot10^{5}$ Pa. Người ta tăng nhiệt độ của khí lên $28\\ ^\\circ\\text{C}$. Vì bình không kín nên một phần khí hydrogen thoát ra ngoài, coi áp suất khí trong bình không đổi. Biết khối lượng mol của hydrogen là $M=2\\cdot10^{-3}$ kg/mol, $R=8{,}31$ J/(mol·K). Khối lượng khí hydrogen thoát ra ngoài xấp xỉ",
+   "options": [
+    "$4{,}8\\cdot10^{-6}$ kg",
+    "$9{,}7\\cdot10^{-6}$ kg",
+    "$1{,}3\\cdot10^{-3}$ kg",
+    "$7{,}2\\cdot10^{-4}$ kg"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí thoát ra nên lượng khí trong bình thay đổi; áp suất và thể tích không đổi nên dùng $m=\\dfrac{pVM}{RT}$ ở hai nhiệt độ $T_1=24+273=297$ K, $T_2=28+273=301$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=\\dfrac{pVM}{R}\\left(\\dfrac{1}{T_1}-\\dfrac{1}{T_2}\\right)=\\dfrac{2\\cdot10^{5}\\cdot4{,}5\\cdot10^{-3}\\cdot2\\cdot10^{-3}}{8{,}31}\\left(\\dfrac{1}{297}-\\dfrac{1}{301}\\right)\\approx9{,}7\\cdot10^{-6}$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $4{,}8\\cdot10^{-6}$ kg ứng với $M=1$ g/mol, nhầm phân tử $\\text{H}_2$ với nguyên tử $\\text{H}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $1{,}3\\cdot10^{-3}$ kg là kết quả khi dùng $24$ và $28$ thay cho $297$ K và $301$ K, quên đổi sang nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $7{,}2\\cdot10^{-4}$ kg là khối lượng khí còn lại trong bình ở $301$ K, không phải lượng thoát ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Dùng M = 1 g/mol.",
+    "C": "Dùng nhiệt độ °C thay K.",
+    "D": "Tính khối lượng khí còn lại."
+   }
+  }
+ },
+ {
+  "id": 671644,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (khối lượng khí từ p, V, T), có hằng số và làm tròn rõ, đáp số 40 kg khớp (39,98)."
+ },
+ {
+  "id": 672167,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 1,08/0,93/0,66 atm là số bịa (đáp án 1,03 chỉ khác 0,05); thay bằng lỗi thật: coi hai bình cùng thể tích (0,97), hoán đổi nhiệt độ hai bình (0,92), lấy nhiệt độ trung bình 300 K (1,00). Đề viết \"$V_2$ = 2V1\" lẫn $…$ và \"oxy\".",
+  "moi": {
+   "question": "Hai bình có thể tích $V_1$ và $V_2=2V_1$ được nối thông với nhau bằng một ống nhỏ cách nhiệt. Ban đầu hai bình chứa khí oxygen ở áp suất $1{,}00$ atm, nhiệt độ $27\\ ^\\circ\\text{C}$. Sau đó duy trì nhiệt độ bình $V_1$ là $-23\\ ^\\circ\\text{C}$ và bình $V_2$ là $77\\ ^\\circ\\text{C}$. Áp suất khí trong các bình khi đó là",
+   "options": [
+    "$0{,}97$ atm",
+    "$0{,}92$ atm",
+    "$1{,}00$ atm",
+    "$1{,}03$ atm"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ kín nên tổng số mol không đổi: $n_{\\text{đầu}}=\\dfrac{p_0\\cdot3V_1}{RT_0}=\\dfrac{p(V_1)}{RT_1'}+\\dfrac{p(2V_1)}{RT_2'}$ với $T_0=300$ K, $T_1'=250$ K, $T_2'=350$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{3V_1}{300}=p\\left(\\dfrac{V_1}{250}+\\dfrac{2V_1}{350}\\right)\\Rightarrow p=\\dfrac{0{,}01}{0{,}004+0{,}00571}\\approx1{,}03$ atm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $0{,}97$ atm ứng với $V_2=V_1$ ($\\dfrac{2}{300}=p\\left(\\dfrac{1}{250}+\\dfrac{1}{350}\\right)$), bỏ qua điều kiện $V_2=2V_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $0{,}92$ atm là kết quả khi gán $350$ K cho bình $V_1$ và $250$ K cho bình $V_2$, đảo nhiệt độ hai bình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $1{,}00$ atm ứng với coi cả hệ ở nhiệt độ trung bình $\\dfrac{250+350}{2}=300$ K, bỏ qua việc hai bình có thể tích khác nhau nên khối lượng khí ở mỗi bình khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Coi hai bình cùng thể tích.",
+    "B": "Hoán đổi nhiệt độ hai bình.",
+    "C": "Lấy nhiệt độ trung bình 300 K."
+   }
+  }
+ },
+ {
+  "id": 672175,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đáp số 24,7 lít đúng; chỉ bỏ thẻ br chen giữa câu (\"Pa và<br>24 °C\").",
+  "moi": {
+   "question": "Một bình kín chứa 2,0 mol khí lý tưởng. Áp suất, nhiệt độ của khí trong bình lần lượt là 2.10<sup>5</sup> Pa và 24 °C. Thể tích của bình bằng bao nhiêu lít? (làm tròn kết quả đến chữ số hàng phần mười)"
+  }
+ },
+ {
+  "id": 672396,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (p = RT/V cho 1 mol khí), nhiễu đảo vị trí đại lượng; giữ làm đại diện nhóm (câu #622441 trùng)."
+ },
+ {
+  "id": 672417,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Đáp số 27,7 atm đúng; sửa cách yêu cầu làm tròn (\"lấy đến 1 con số sau dấu phẩy\") thành \"làm tròn đến chữ số hàng phần mười\".",
+  "moi": {
+   "question": "Thuốc súng có khối lượng riêng D = 1 g/cm<sup>3</sup>. Khi cháy thì biến thành khí chiếm thể tích gấp 100 lần thể tích thuốc và có khối lượng mol là 30 g/mol, có nhiệt độ 1000 K (xét lúc đạn sắp ra khỏi nòng). Biết hằng số khí R = 8,31 J/mol.K, 1 atm = 10<sup>5</sup> Pa. Áp suất của thuốc súng khi đó bằng bao nhiêu atm? (làm tròn kết quả đến chữ số hàng phần mười)"
+  }
+ },
+ {
+  "id": 672526,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (số mol từ p, V, T), có hằng số và làm tròn đến hàng phần trăm; đáp số 0,24 mol khớp (0,243)."
+ },
+ {
+  "id": 672641,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (so sánh số nguyên tử hai bình bằng N = pV/kT), nhiễu là hiểu lầm có thật (nhầm áp suất lớn thì nhiều nguyên tử hơn, nhầm mật độ); đáp án C."
+ },
+ {
+  "id": 672678,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp án đúng ($pV/RT$) giữ nguyên; chỉ viết phương án B \"pV\" thành $pV$ như ba phương án còn lại.",
+  "moi": {
+   "options": [
+    "$\\frac{pV}{kT}$",
+    "$pV$",
+    "$\\frac{pV}{RT}$",
+    "$\\frac{pR}{VT}$"
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 672691,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số 3,1 đúng; sửa yêu cầu làm tròn, \"hêli\" thành \"helium\", và thêm khối lượng mol He cùng R vào đề (lời giải dùng nhưng đề không cho).",
+  "moi": {
+   "question": "Một bình đựng $2{,}5$ g khí helium có thể tích $5$ lít và nhiệt độ $27\\ ^\\circ\\text{C}$. Khối lượng mol của helium là $4$ g/mol, $R=8{,}31$ J/(mol·K). Áp suất khí trong bình là $x\\cdot10^{5}\\ \\text{N/m}^2$. Giá trị của $x$ bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 672801,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12",
+   "B11"
+  ],
+  "ly_do": "Đáp số 123 atm đúng nhưng lời giải có ghi chú nội bộ (\"đề gốc ghi nhầm đáp số là 12…\") và không dùng dữ kiện V0 = 22,4 lít của đề; viết lại lời giải theo V0, sửa đề viết gọn đơn vị.",
+  "moi": {
+   "question": "Trong một bình kín dung tích $20$ lít có chứa $4{,}4$ kg khí carbon dioxide ở nhiệt độ $27\\ ^\\circ\\text{C}$. Biết thể tích của một mol khí ở điều kiện chuẩn ($1$ atm, $0\\ ^\\circ\\text{C}$) là $V_0=22{,}4$ lít, khối lượng mol của $\\text{CO}_2$ là $M=44$ g/mol. Áp suất của khí trong bình bằng bao nhiêu atm (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol khí: $n=\\dfrac{m}{M}=\\dfrac{4{,}4\\cdot10^{3}}{44}=100$ mol.</p><p class=\"text-base leading-relaxed my-2\">Ở điều kiện chuẩn ($p_0=1$ atm, $T_0=273$ K) $1$ mol khí có $V_0=22{,}4$ lít nên $R=\\dfrac{p_0V_0}{T_0}=\\dfrac{1\\cdot22{,}4}{273}\\approx0{,}082$ atm·lít/(mol·K).</p><p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron: $p=\\dfrac{nRT}{V}=\\dfrac{100\\cdot\\dfrac{22{,}4}{273}\\cdot300}{20}\\approx123$ atm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $123$ atm.</p>"
+  }
+ },
+ {
+  "id": 672812,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B5",
+   "B7"
+  ],
+  "ly_do": "Đề thiếu vế cuối (\"Phương trình Clapeyron\" rồi dừng); phương án A \"pVT = m/m·R\" vô nghĩa, D bịa; thay bằng lỗi thật: đảo m/M, nhân T thay vì chia, nhầm m·M. Đáp án giữ nguyên.",
+  "moi": {
+   "question": "Gọi $p$, $V$, $T$ là các thông số trạng thái, $m$ là khối lượng khí, $M$ là khối lượng mol của khí và $R$ là hằng số khí lí tưởng. Phương trình Clapeyron của khối khí này viết dưới dạng",
+   "options": [
+    "$\\dfrac{pV}{T}=\\dfrac{m}{M}R$",
+    "$\\dfrac{pV}{T}=\\dfrac{M}{m}R$",
+    "$pVT=\\dfrac{m}{M}R$",
+    "$\\dfrac{pV}{T}=mMR$"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron cho khối khí có khối lượng $m$, khối lượng mol $M$: $pV=nRT=\\dfrac{m}{M}RT$.</p><p class=\"text-base leading-relaxed my-2\">Chia hai vế cho $T$ ta được $\\dfrac{pV}{T}=\\dfrac{m}{M}R$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $\\dfrac{pV}{T}=\\dfrac{M}{m}R$ đảo tỉ số; số mol là $n=\\dfrac{m}{M}$ chứ không phải $\\dfrac{M}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $pVT=\\dfrac{m}{M}R$ nhân với $T$; từ $pV=\\dfrac{m}{M}RT$ phải chia hai vế cho $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $\\dfrac{pV}{T}=mMR$ nhầm số mol $n=\\dfrac{m}{M}$ thành tích $m\\cdot M$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đảo tỉ số m/M.",
+    "C": "Nhân T thay vì chia T.",
+    "D": "Nhầm tỉ số m/M thành tích m·M."
+   }
+  }
+ },
+ {
+  "id": 672815,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Mơ hồ: phương án A \"thể tích bình, khối lượng khí, nhiệt độ\" cũng đúng với một chất khí xác định (p = mRT/(MV)), nên có hai phương án chấp nhận được; câu hỏi lại kiểu SGK cũ, không giống đề Bộ."
+ },
+ {
+  "id": 672828,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B10"
+  ],
+  "ly_do": "Đáp số 22 đúng (tỉ số thuần, không cần đơn vị hay làm tròn); sửa lỗi chính tả (\"đăt\", \"hyđro\", \"cacbonic\"), bỏ ký tự tab thừa, gọn câu hỏi.",
+  "moi": {
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046938440-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Trong xi-lanh kín, ở giữa đặt một pit-tông có thể chuyển động không ma sát. Bên trái xi-lanh chứa $1$ kg khí carbon dioxide, bên phải chứa $1$ kg khí hydrogen. Khi cân bằng (cân bằng nhiệt và cân bằng cơ học), tỉ số thể tích của khí hydrogen và khí carbon dioxide bằng bao nhiêu?"
+  }
+ }
+]
