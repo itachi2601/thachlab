@@ -1,0 +1,328 @@
+[
+ {
+  "id": 424,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 1,8·10² / 2,2·10² / 3,0·10² J không ứng với lỗi tính nào (lời giải thừa nhận \"lệch 70, 30, thừa 50 J\"); thay bằng ba lỗi thật: trừ thay vì cộng công, bỏ công, lấy cả thể tích bóng.",
+  "moi": {
+   "options": [
+    "$Q \\approx 0{,}5\\cdot10^{2}\\ \\mathrm{J}$.",
+    "$Q \\approx 1{,}5\\cdot10^{2}\\ \\mathrm{J}$.",
+    "$Q \\approx 3{,}5\\cdot10^{3}\\ \\mathrm{J}$.",
+    "$Q \\approx 2{,}5\\cdot10^{2}\\ \\mathrm{J}$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp: khí giãn nở sinh công $A' = p_0\\Delta V$; nguyên lí I: $\\Delta U = Q - A'$, nên $Q = \\Delta U + A'$. Bán kính tăng rất ít nên $\\Delta V \\approx 4\\pi r_0^2\\Delta r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta V \\approx 4\\pi\\cdot0{,}2^2\\cdot0{,}002 \\approx 1{,}005\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$A' = 10^5\\cdot1{,}005\\cdot10^{-3} \\approx 100{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q = 150 + 100{,}5 \\approx 250{,}5\\ \\text{J} \\approx 2{,}5\\cdot10^2$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}5\\cdot10^2$ J là $\\Delta U - A' \\approx 49{,}5$ J (trừ thay vì cộng công sinh ra); $1{,}5\\cdot10^2$ J là $\\Delta U$, bỏ qua công; $3{,}5\\cdot10^3$ J là $\\Delta U + p_0V_0$ với $V_0 = \\frac{4}{3}\\pi r_0^3$ (lấy cả thể tích bóng thay cho phần tăng thêm).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Trừ thay vì cộng công khí sinh ra: $Q = \\Delta U - A'$.",
+    "B": "Bỏ qua công khí sinh ra, coi $Q = \\Delta U$.",
+    "C": "Lấy công bằng $p_0V_0$ với cả thể tích bóng thay vì phần tăng thêm $\\Delta V$."
+   }
+  }
+ },
+ {
+  "id": 434,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bài tính hai bước đọc hình p–V, tỉ số triệt tiêu ΔV, đáp số 17 làm tròn rõ; lời giải đủ bước."
+ },
+ {
+  "id": 5745,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 2,56 kJ và 1,25 kJ là số bịa, lời giải thừa nhận phải \"kiểm số\"; thay bằng lỗi thật: cộng thay vì trừ (2,47), lấy ΔU (0,72), lấy toàn bộ Q (1,75).",
+  "moi": {
+   "options": [
+    "2,47 kJ.",
+    "0,72 kJ.",
+    "1,03 kJ.",
+    "1,75 kJ."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U = Q + A$, với $A$ là công khí nhận; khí giãn nở sinh công nên $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\Delta U - Q = 720 - 1750 = -1030\\ \\text{J}$, độ lớn công khí sinh ra là $1030\\ \\text{J} = 1{,}03\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}47$ kJ $= 1{,}75 + 0{,}72$ cộng thay vì trừ; $0{,}72$ kJ là độ tăng nội năng; $1{,}75$ kJ là toàn bộ nhiệt nhận vào, bỏ qua phần làm tăng nội năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cộng $Q$ với $\\Delta U$ thay vì lấy hiệu.",
+    "B": "Nhầm công khí sinh ra với độ tăng nội năng 720 J.",
+    "D": "Coi toàn bộ nhiệt nhận vào biến thành công, bỏ qua phần tăng nội năng."
+   }
+  }
+ },
+ {
+  "id": 5756,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước ΔU = Q + A, đổi dấu công đúng, đáp số 60 J gọn; lời giải đủ."
+ },
+ {
+  "id": 313298,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Khí nhận cả nhiệt và công, ΔU = 750 kJ gọn, 3 ký tự; lời giải đủ."
+ },
+ {
+  "id": 313376,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B3"
+  ],
+  "ly_do": "Nhiễu 4,0 J và 2,0 J là số bịa (lời giải phải giả sử A = +0,5 J cho 2,0 J); đề dạng lệnh \"Tính…\". Thay bằng ba lỗi thật: bỏ Q, bỏ công, cộng thay vì trừ.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Người ta cung cấp nhiệt lượng 1,5 J cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông đi một đoạn 5 cm. Biết lực ma sát giữa pit-tông và xilanh có độ lớn là 20 N. Độ biến thiên nội năng của chất khí là</p>",
+   "options": [
+    "−1,0 J",
+    "0,5 J",
+    "1,5 J",
+    "2,5 J"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U = A + Q$. Khí nhận nhiệt $Q = +1{,}5$ J; khí nở ra đẩy pit-tông thắng lực ma sát nên sinh công, $|A| = Fs = 20\\cdot0{,}05 = 1$ J và $A = -1$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = Q + A = 1{,}5 - 1 = 0{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}5$ J cộng công thay vì trừ; $1{,}5$ J bỏ qua công; $-1{,}0$ J bỏ qua nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính công sinh ra ($\\Delta U = A$), bỏ qua nhiệt lượng nhận vào.",
+    "C": "Bỏ qua công khí sinh ra, coi $\\Delta U = Q$.",
+    "D": "Lấy công khí sinh ra mang dấu dương: $1{,}5 + 1$."
+   }
+  }
+ },
+ {
+  "id": 313610,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết \"\\%\" ngoài công thức (hiện nguyên dấu gạch chéo); đổi thành \"phần trăm\", đáp số 94 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi một lượng nước nhất định chuyển từ trạng thái lỏng sang trạng thái hơi, công do các phân tử thực hiện chống lại áp suất bên ngoài là 450 J. Trong quá trình này, nhiệt lượng cung cấp cho hệ thống là 7100 J. Bao nhiêu phần trăm tổng nhiệt lượng làm tăng nội năng của các phân tử (làm tròn đến phần nguyên)?</p>"
+  }
+ },
+ {
+  "id": 313649,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B3"
+  ],
+  "ly_do": "Đề tách \"9500\" và \"J.\" thành hai đoạn; viết \"\\%\" ngoài công thức (hiện nguyên dấu gạch chéo) và thiếu dấu chấm cuối; đáp số 5 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một người thực hiện công 500 J và trong quá trình đó nhiệt lượng truyền ra môi trường là 9500 J. Hiệu suất chuyển hóa năng lượng của người này bằng bao nhiêu phần trăm? Coi trong khi người đó thực hiện quá trình trên không có sự trao đổi năng lượng nào khác.</p>"
+  }
+ },
+ {
+  "id": 313688,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nguyên lí I với năng lượng thức ăn, số gọn, đáp số 320 kJ; lời giải đủ bước."
+ },
+ {
+  "id": 380643,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: ΔU = −15 J, Q = +35 J suy ra sinh công 50 J; nhiễu đủ 4 tổ hợp nhận/sinh × 20/50, lời giải có \"Sai vì\"."
+ },
+ {
+  "id": 380993,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết \"5.10<sup>5</sup> Pa\" và \"Q\" không đặt trong $…$; đáp số 1,5 đúng, không cần thêm làm tròn (cờ máy B10 bắt nhầm).",
+  "moi": {
+   "question": "Khi truyền nhiệt lượng $Q$ cho khối khí trong một xilanh hình trụ thì khí dãn nở đẩy pit-tông làm thể tích khí tăng thêm 5 lít. Biết áp suất của khối khí là $5\\cdot10^{5}\\ \\mathrm{Pa}$ và không đổi trong quá trình khí dãn nở. Nếu trong quá trình này nội năng của khối khí giảm đi 1 kJ thì $Q$ có giá trị bằng bao nhiêu kJ?"
+  }
+ },
+ {
+  "id": 383962,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số thập phân viết dấu phẩy trong $…$ (\"3,50\", \"1,18\", \"32,0\") sẽ bị KaTeX dán cách; đổi sang {,}; đáp số 4,65 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy điều hòa Panasonic CU/CS-U12XKH-8 có các thông số kĩ thuật điển hình:</p><p class=\"text-base leading-relaxed my-2\">Công suất làm lạnh (nhiệt lượng lấy ra khỏi phòng trong mỗi giây): $P_{\\text{lạnh}} = 3{,}50$ kW.</p><p class=\"text-base leading-relaxed my-2\">Công suất điện tiêu thụ của cả máy: $P = 1{,}18$ kW.</p><p class=\"text-base leading-relaxed my-2\">Công suất quạt dàn lạnh: $P_3 = 32{,}0$ W.</p><p class=\"text-base leading-relaxed my-2\">Coi phần điện năng không dùng cho quạt dàn lạnh được máy nén chuyển hết thành công nén môi chất lạnh. Khi hoạt động, công suất nhiệt tỏa ra ở dàn nóng bằng bao nhiêu kW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 385531,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết \"$3.10^5Pa$\" dính liền đơn vị; lời giải mở đầu bằng \"Đáp số 400\" (lộ đáp án trước các bước) và dùng dấu − unicode trong KaTeX.",
+  "moi": {
+   "question": "Khi truyền nhiệt lượng 2500 J cho khối khí trong một xilanh hình trụ, khối khí dãn nở đẩy pit-tông làm thể tích khối khí tăng thêm 7 lít. Biết áp suất của khối khí là  $3\\cdot10^{5}\\ \\mathrm{Pa}$  và không đổi trong quá trình dãn nở. Nội năng của khối khí này tăng thêm bao nhiêu J?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $Q = \\Delta U + A'$, với $A'$ là công khí sinh ra khi dãn nở đẳng áp: $A' = p\\Delta V$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta V = 7\\ \\text{lít} = 7\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$A' = 3\\cdot10^{5}\\cdot7\\cdot10^{-3} = 2100\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = Q - A' = 2500 - 2100 = 400\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 400 J.</p>"
+  }
+ },
+ {
+  "id": 386461,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý về quy ước dấu Q, A; 4 phương án là 4 tổ hợp dấu; giữ làm câu gốc của nhóm trùng 399338."
+ },
+ {
+  "id": 387215,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: bình kín bị nung thì A = 0, ΔU = Q > 0; nhiễu là các hệ thức sai dấu/điều kiện, lời giải có \"Không đúng vì\"."
+ },
+ {
+  "id": 388058,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải lỗi gõ (\"$\\Delta U=A+QQ=0$\"), lặp \"Chọn đáp án C\" hai lần và không nêu vì sao A, B, D sai; viết lại lời giải, đáp án C giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Không trao đổi nhiệt với môi trường nên $Q = 0$; khối khí dãn nở thì sinh công nên $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = A + Q = A \\lt 0$, nên nội năng của khối khí giảm đi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $\\Delta U \\lt 0$ nên nội năng không thể tăng; D: nội năng giảm thì nhiệt độ khí giảm; A: khí dãn nở thì áp suất không còn giữ nguyên (khí lạnh đi và thể tích tăng).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 390178,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý: cùng dạng \"nhận nhiệt Q, sinh công A, tính ΔU = Q − A\" với câu 5756 (và 398411); giữ câu 5756."
+ },
+ {
+  "id": 392154,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: Q = 0, nhận công thì nội năng tăng; nhiễu là các kết luận sai dấu ΔU."
+ },
+ {
+  "id": 396277,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý a) cần tính căn bậc hai tốc độ trung bình bình phương nhưng đề không cho hằng số R; thêm \"Lấy R = 8,31 J/(mol·K)\" vào cuối đề, mọi ý giữ nguyên đáp án.",
+  "moi": {
+   "question": "Một khối khí Helium xem là lý tưởng đựng trong bình kín có thể tích 2 lít ở nhiệt độ  $27 ^{\\circ}C.$ Áp suất trong bình là  $10^5 Pa.$  Sau đó người ta tăng nhiệt độ khối khí lên  $127 ^{\\circ}C.$ Cho biết khối lượng mol của Helium là 4 g/mol. Cho biết công thức tính nội năng của khối khí lý tưởng trong trường hợp này là $U=\\frac{3}{2}nRT.$ Trong đó  $n, T$  lần lượt là số mol và nhiệt độ tuyệt đối của khối khí. Lấy $R = 8{,}31\\ \\mathrm{J/(mol\\cdot K)}$."
+  }
+ },
+ {
+  "id": 398411,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nguyên lí I với dãn nở đẳng áp; đáp số 150 J, yêu cầu làm tròn và đơn vị rõ."
+ },
+ {
+  "id": 398641,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: nhận nhiệt và nhận công thì Q > 0, A > 0; nhiễu là các tổ hợp dấu và ΔU = Q, lời giải có \"Không đúng vì\"."
+ },
+ {
+  "id": 399338,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý: cùng đề \"khối khí nhận nhiệt và sinh công → dấu của Q, A\" với câu 386461, lại gõ sai \"AU\"; giữ câu 386461."
+ },
+ {
+  "id": 400499,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gõ lỗi (\"$QThực hiện công\") và viết $(−Q)+(−A)$ gây hiểu nhầm; viết lại lời giải, đáp án C giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật truyền nhiệt lượng nên $Q \\lt 0$; vật thực hiện công nên $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = A + Q$ là tổng của hai số âm nên $\\Delta U \\lt 0$, nội năng giảm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, D: dấu của $A$ và $Q$ đã đủ để kết luận; B: nội năng chỉ tăng khi $A + Q \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 401109,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: kí hiệu Q trong ΔU = A + Q là nhiệt lượng; nhiễu là các đại lượng nhiệt khác."
+ },
+ {
+  "id": 401689,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước đẳng áp A = pΔV rồi Q = ΔU − A; đáp số 5268 J (4 ký tự), yêu cầu làm tròn rõ."
+ },
+ {
+  "id": 402278,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý: cùng dạng \"nhận nhiệt Q, sinh công A, tính ΔU\" với câu 5756; giữ câu 5756."
+ },
+ {
+  "id": 402680,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: nhận công và tỏa nhiệt thì A > 0, Q < 0; nhiễu là các tổ hợp dấu còn lại, lời giải có \"Sai vì\"."
+ },
+ {
+  "id": 405179,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B6"
+  ],
+  "ly_do": "Phương án A \"thể tích thay đổi\" không chắc sai (khí lí tưởng giãn đẳng nhiệt nội năng không đổi), C \"truyền nhiệt cho vật khác\" có thể bù bằng nhận công, nên không dứt khoát; viết lại bốn trường hợp theo dấu A, Q của ΔU = A + Q.",
+  "moi": {
+   "options": [
+    "vật nhận nhiệt lượng nhưng không thực hiện và không nhận công.",
+    "vật có nhiệt độ và thể tích đều không thay đổi.",
+    "vật tỏa nhiệt ra môi trường và không nhận công.",
+    "vật bị nén nhanh trong xilanh cách nhiệt."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nội năng là tổng động năng và thế năng tương tác của các phân tử, phụ thuộc nhiệt độ và thể tích. Nhiệt độ và thể tích đều không đổi thì nội năng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $A = 0$, $Q \\gt 0$ nên $\\Delta U \\gt 0$; C: $A = 0$, $Q \\lt 0$ nên $\\Delta U \\lt 0$; D: $Q = 0$, $A \\gt 0$ nên $\\Delta U \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhận nhiệt mà không có công thì $\\Delta U = Q \\gt 0$, nội năng tăng.",
+    "C": "Tỏa nhiệt mà không nhận công thì $\\Delta U = Q \\lt 0$, nội năng giảm.",
+    "D": "Nén trong xilanh cách nhiệt thì $Q = 0$, $\\Delta U = A \\gt 0$, nội năng tăng."
+   }
+  }
+ },
+ {
+  "id": 405615,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng từ tiếng Anh \"cylinder\" trong đề thay cho \"xilanh\"; đáp án C giữ nguyên.",
+  "moi": {
+   "question": "Một khối khí trong xilanh bị nén và nhận một công là 500 J. Trong quá trình này, khối khí tỏa ra môi trường một nhiệt lượng là 200 J. Nội năng của khối khí thay đổi như thế nào?"
+  }
+ },
+ {
+  "id": 406573,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Phương án D \"nội năng của hệ giảm dần\" khác cấu trúc ba phương án còn lại và không liên quan dấu của A, Q; lời giải có chỗ gõ mất chữ (\"hệ nhận công A\"); thay D bằng \"không trao đổi nhiệt\" và viết lại lời giải.",
+  "moi": {
+   "options": [
+    "hệ tỏa nhiệt và sinh công.",
+    "hệ nhận nhiệt và nhận công.",
+    "hệ nhận nhiệt và sinh công.",
+    "hệ không trao đổi nhiệt với môi trường."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $\\Delta U = A + Q$, $A$ và $Q$ là công và nhiệt lượng hệ nhận được: nhận thì dương, mất đi thì âm. Hệ nhận nhiệt ($Q \\gt 0$) và sinh công ($A \\lt 0$) thì $A$ và $Q$ trái dấu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: tỏa nhiệt và sinh công cho $Q \\lt 0$, $A \\lt 0$ (cùng dấu); B: nhận nhiệt và nhận công cho $Q \\gt 0$, $A \\gt 0$ (cùng dấu); D: không trao đổi nhiệt thì $Q = 0$, không có dấu để so sánh.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tỏa nhiệt ($Q \\lt 0$) và sinh công ($A \\lt 0$) cùng dấu âm.",
+    "B": "Nhận nhiệt ($Q \\gt 0$) và nhận công ($A \\gt 0$) cùng dấu dương.",
+    "D": "Không trao đổi nhiệt thì $Q = 0$, không thể nói $A$ và $Q$ trái dấu."
+   }
+  }
+ }
+]
