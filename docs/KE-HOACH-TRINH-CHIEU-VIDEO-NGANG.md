@@ -53,16 +53,16 @@ Phải sửa trước khi đưa lên (đợt sửa 2, giao phiên giao diện):
 ## Bàn giao 4/12/2026 — phiên sau làm tiếp từ đây
 
 **Hiện trạng**
-- `claude/trinh-chieu-chu-video-2a3ae9`, đầu nhánh `5e8ad6f695`: đợt sửa 2 (7 lỗi trong bảng trên) **đã code, CHƯA kiểm bằng bấm thật** (phiên hết hạn mức); chỉ `tsc` + ESLint sạch. Ảnh trong `docs/anh-trinh-chieu-2026-12/thu/` là ảnh TRƯỚC đợt sửa 2. Worktree của nhánh: `.claude/worktrees/ai-teaching-management-plan-06583c`.
+- `claude/trinh-chieu-chu-video-2a3ae9`: đợt sửa 2 (lỗi 1–7) **đã code và đã kiểm bằng bấm thật 4/12/2026** (bảng "Kết quả kiểm đợt 2" dưới); sửa thêm 3 chỗ hỏng lộ ra khi bấm (commit `b74134705a`); ảnh + số đo sau sửa ở `docs/anh-trinh-chieu-2026-12/thu/` (`so-do.md`, mục "Sau đợt sửa 2").
 - `claude/clip-ban-ngang-16-9-03a8c6`, đầu nhánh `fe468f3828`: xong phần thử (cờ `--ngang`, 3 clip trên Storage, sổ clip).
 - Cả hai nhánh chưa vào `main`, chưa deploy, chưa ghi DB. Thầy chưa xem 3 clip ngang, chưa thử tivi thật, chưa quyết dựng cả kho.
 
 **Việc tiếp theo, đúng thứ tự**
-1. Trong worktree nhánh giao diện: `npm run dev`, mở `/dev/trinh-chieu-thu` ở 1920×1080 và 1366×768, bấm thật kiểm 7 lỗi:
+1. ✅ **Xong 4/12/2026** (xem bảng dưới). Trong worktree nhánh giao diện: `npm run dev`, mở `/dev/trinh-chieu-thu` ở 1920×1080 và 1366×768, bấm thật kiểm 7 lỗi:
    lúc dừng thấy đủ A–D + nút Xem tiếp trong 100svh · video không bị cắt đáy (ngang và dọc) · phím cách = phát/dừng khi tiêu điểm trong khung, ←/→ không lật trang; ngoài khung vẫn lật trang ·
    toàn màn hình (F) không bị thoát khi clip tự dừng · chọn rồi đổi đáp án được, chỉ hiện "Lớp chọn X" tới sau đoạn kết quả · nút "xem luôn" to, cạnh Xem tiếp · video không giật cỡ.
    Chụp lại `sau-d`, `sau-e`, `sau-f`, `sau-h` + lúc dừng ở 1366×768, cập nhật `so-do.md`. So lại trang học sinh 375/1280 px (phải không đổi, hành vi chọn đáp án như cũ).
-2. Mở một bài thật có khung (ví dụ bài 7 hoặc 8 L12) trong trình chiếu bằng tài khoản giáo viên: tiêu đề trang thật có đẩy khung như trang thử không.
+2. ⏳ **Chưa làm được**: trình duyệt trong app chưa đăng nhập ở `localhost:3000` (bài 7 L12 `?id=8` báo "Bài này dành cho thành viên"). Thầy đăng nhập tài khoản giáo viên trong ô trình duyệt rồi phiên sau mở bài 7/8 L12 ở chế độ trình chiếu: tiêu đề trang thật có đẩy khung như trang thử không. (Trang thử đã có tiêu đề + đoạn dẫn phía trên khung; khung tự cuộn lên đầu màn khi phát/dừng hỏi nên tiêu đề không chiếm chỗ — vẫn cần xác nhận trên bài thật, nhất là bản dọc vì bài thật chưa có `video_ngang`.)
 3. Báo thầy lô duyệt kèm link: 3 mp4 ngang + ảnh sau sửa; thầy thử tivi thật và quyết (a) dựng cả kho, (b) clip dày chữ/`bay-*` để nguyên hay vẽ lại.
 4. Thầy đồng ý → gộp hai nhánh vào `main` (mỗi nhánh: `git merge origin/main` rồi `git push origin HEAD:main`), deploy code.
 5. Làm tiếp bước 4–8 của "Các bước triển khai" ở trên (dựng kho chạy đêm; ghi DB sau 22h).
@@ -72,3 +72,18 @@ Phải sửa trước khi đưa lên (đợt sửa 2, giao phiên giao diện):
 - Dữ liệu khung của bài thật nằm trong `data-khung` của HTML lưu DB, không đọc từ repo lúc chạy.
 - Số "% màn hình" phải đo sau khi trừ tiêu đề trang và thanh điều khiển; ước lượng ban đầu (41%) cao hơn thực tế.
 - Phiên nhánh dài dễ chạm hạn mức 5 giờ: yêu cầu commit sau mỗi lỗi sửa xong.
+
+### Kết quả kiểm đợt 2 (bấm thật 4/12/2026 — Chrome headless qua CDP + ô trình duyệt của app; 1920×1080 và 1366×768)
+
+| # | Lỗi | Kết quả | Ghi chú |
+|---|---|---|---|
+| 1 | Lúc dừng thiếu D / nút Xem tiếp | **Đạt** | Đáy nút cuối 799/1080 (Dự đoán), 857/1080 (câu chốt); 571/768 và 613/768 ở 1366; dọc 1366: 426/768 |
+| 2 | Video cắt đáy | **Đạt sau sửa** | Bấm thật thấy video ngang lọt đáy 5 px (sticky `top:0` trong `.presenter-stage` tính từ mép trong phần đệm 97 px + scroll anchoring kéo trang lùi 55 px khi phát lần đầu) → bù đệm + `overflow-anchor: none` + cuộn lại sau khi dựng. Nay: ngang 17→1005 (1920), 13→716 (1366); dọc 17→1058, 13→753 |
+| 3 | Phím trong khung | **Đạt sau sửa** | ←/→ và phím cách trong khung không lật trang (cách = phát/dừng); ngoài khung lật trang. Bản cũ chặn cả PageUp/PageDown trong khung → bút trình chiếu "kẹt" sau khi bấm vào video; nay PageUp/PageDown luôn lật trang |
+| 4 | Thoát toàn màn hình khi clip dừng | **Đạt (giả lập)** | Ô trình duyệt của app không vào được toàn màn hình thật; giả lập `document.fullscreenElement` = khung trình chiếu → clip dừng ở Dự đoán không gọi `exitFullscreen`. Cần thầy thử F trên Chrome thật/tivi |
+| 5 | Chọn là khoá, lộ đúng/sai | **Đạt** | Chọn B rồi đổi C được, hiện "Lớp chọn: C"; "Lớp chọn C — chưa khớp" chỉ hiện từ giây 30,7 (đoạn Rút ra), clip dừng hỏi ở giây 8,8 |
+| 6 | Nút "xem luôn" nhỏ | **Đạt** | Cỡ chữ bằng đáp án (32,8 px ở 1920), cao 72 px; ngang: nằm ngay dưới Xem tiếp (cột không đủ rộng cho một hàng), dọc: cùng hàng |
+| 7 | Video nhảy cỡ | **Đạt sau sửa** | Transition CSS không nội suy được (bề rộng đích theo cột lưới) → nhảy 1136→1790 px; đổi sang Web Animations px→px 200 ms, tắt khi `prefers-reduced-motion` |
+
+Trang học sinh `/dev/video-tuong-tac` 375 và 1280 px: bố cục như trước, chọn đáp án vẫn khoá + hiện giải thích ngay. Chưa thử: bài thật (bước 2), toàn màn hình thật, tivi thật.
+Ghi nhận thêm (không thuộc 7 lỗi): trong ô trình duyệt của app, bấm chuột vào video không tự phát (cả với thẻ `<video>` thử độc lập) — phát bằng phím cách hoặc nút ▶ của thanh video.
