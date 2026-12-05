@@ -54,14 +54,14 @@
  },
  {
   "id": 458256,
-  "ket_luan": "sua",
+  "ket_luan": "hoi_thay",
   "tieu_chi": [
    "B3",
    "B10",
    "B11",
    "B12"
   ],
-  "ly_do": "Đáp số 20 đúng (n ≈ 19,9) nhưng đề thiếu yêu cầu làm tròn, gọi \"Bạn An\", chưa rõ 58,6 kPa là áp suất dư so với khí quyển; lời giải bỏ trống hai trạng thái.",
+  "ly_do": "thêm dữ kiện \"áp suất dư 58,6 kPa\" vào đề (kiem-code) · Đáp số 20 đúng (n ≈ 19,9) nhưng đề thiếu yêu cầu làm tròn, gọi \"Bạn An\", chưa rõ 58,6 kPa là áp suất dư so với khí quyển; lời giải bỏ trống hai trạng thái.",
   "moi": {
    "question": "Một quả bóng rổ tiêu chuẩn có áp suất khí bên trong lớn hơn áp suất khí quyển $58{,}6$ kPa. Dùng bơm tay có chiều dài $L = 30$ cm, đường kính $d = 2{,}5$ cm để bơm khí vào quả bóng xẹp có thể tích $V_{\\text{bóng}} = 5$ lít, ban đầu chứa khí ở áp suất khí quyển. Biết áp suất khí quyển là $10^5$ Pa, nhiệt độ không đổi. Số lần bơm cần thực hiện để đạt áp suất tiêu chuẩn là bao nhiêu? (Làm tròn kết quả đến hàng đơn vị) <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259876053-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên áp dụng định luật Boyle cho toàn bộ lượng khí (khí trong bóng ban đầu và khí bơm vào): $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích khí mỗi lần bơm: $V_0 = \\pi\\left(\\dfrac{d}{2}\\right)^2 L = \\pi\\cdot 1{,}25^2\\cdot 30 \\approx 147{,}3\\ \\text{cm}^3 = 0{,}1473$ lít.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1 (trước khi bơm, $n$ là số lần bơm): $p_1 = 10^5$ Pa, $V_1 = 5 + 0{,}1473n$ (lít).</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2 (đạt áp suất tiêu chuẩn): $p_2 = 10^5 + 58{,}6\\cdot 10^3 = 1{,}586\\cdot 10^5$ Pa, $V_2 = 5$ lít.</p><p class=\"text-base leading-relaxed my-2\">$10^5\\,(5 + 0{,}1473n) = 1{,}586\\cdot 10^5\\cdot 5 \\Rightarrow n = \\dfrac{7{,}93 - 5}{0{,}1473} \\approx 19{,}9$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 lần.</p>"
