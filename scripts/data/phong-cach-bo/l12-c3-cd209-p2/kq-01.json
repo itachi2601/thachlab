@@ -1,0 +1,329 @@
+[
+ {
+  "id": 1493697,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Hình có watermark \"thuhocdaihoc.vn\"; đáp án 1,2 kJ dùng V₁ = V₀ trong khi ở (1) p = 2p₀, T = T₀ nên V₁ = V₀/2; tính lại A = nR(T₂ − T₁) = 0,25·8,31·300 ≈ 623 J ≈ 0,6 kJ, lệch khoá; đề còn lỗi chữ \"giai đoạn 2, 1 đến 2\" và thiếu R."
+ },
+ {
+  "id": 1494099,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B5",
+   "B11"
+  ],
+  "ly_do": "Tính lại p = 1,005·10⁵ Pa, T = 300·1,005·1,5 ≈ 452 K khớp khoá; nhiễu 596 K và 525 K không ứng với lỗi nào (chỉ 603 K là gấp 2h), phương án ghi \"K .\" thừa dấu chấm, ký hiệu đơn vị trong $…$ chưa dùng \\text; thay bằng 302 K (lúc pit-tông bắt đầu đi lên) và 754 K (V = 2,5h).",
+  "moi": {
+   "question": "Một pit-tông có khối lượng  $m=50\\ \\text{g}$ , diện tích mặt  $10\\ \\text{cm}^2$ , giam một lượng khí lí tưởng trong xilanh đủ dài như hình vẽ. Pit-tông được treo cố định bằng sợi dây không dãn, mảnh, nhẹ. Ban đầu khoảng cách từ pit-tông đến đáy xilanh là  $h$ . Biết khí ban đầu trong xilanh có áp suất bằng áp suất khí quyển  $p_0=10^5\\ \\text{Pa}$ , nhiệt độ  $t_0$   $=27^{^{\\circ}}C$ . Nung nóng khí trong xilanh đến một lúc nào đó thấy pit-tông đi lên với tốc độ nhỏ, coi không đổi. Bỏ qua ma sát giữa pit-tông và xilanh, lấy  $g=10\\ \\text{m/s}^2$ . Khi pit-tông cách đáy một đoạn  $1{,}5h$  thì nhiệt độ của lượng khí gần giá trị nào sau đây:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224438175-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:123.7px;height:auto\" />",
+   "options": [
+    "302 K",
+    "603 K",
+    "452 K",
+    "754 K"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi nung, pit-tông còn được dây giữ nên khí biến đổi đẳng tích cho tới khi $pS=p_0S+mg$; sau đó pit-tông đi lên chậm, áp suất khí không đổi: $p=p_0+\\dfrac{mg}{S}=10^5+\\dfrac{0{,}05\\cdot10}{10\\cdot10^{-4}}=1{,}005\\cdot10^5\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Từ trạng thái đầu đến lúc pit-tông cách đáy $1{,}5h$: $\\dfrac{p_0\\cdot Sh}{T_0}=\\dfrac{p\\cdot S\\cdot1{,}5h}{T}$, nên $T=300\\cdot\\dfrac{1{,}005\\cdot10^5}{10^5}\\cdot1{,}5\\approx452\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 302 K: đó chỉ là nhiệt độ lúc pit-tông bắt đầu đi lên ($300\\cdot1{,}005$), chưa tính giãn nở. Sai vì 603 K: lấy thể tích $2h$ thay vì $1{,}5h$. Sai vì 754 K: lấy thể tích $(1+1{,}5)h$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhiệt độ lúc pit-tông bắt đầu đi lên, $300\\cdot1{,}005\\approx302\\ \\text{K}$.",
+    "B": "Lấy thể tích $2h$: $300\\cdot1{,}005\\cdot2\\approx603\\ \\text{K}$.",
+    "D": "Lấy thể tích $(1+1{,}5)h$: $300\\cdot1{,}005\\cdot2{,}5\\approx754\\ \\text{K}$."
+   }
+  }
+ },
+ {
+  "id": 1494107,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tính lại V₃ = 3 lít, V₁ = 1 lít, p₃ = p₁ (a sai), p₂ = 450R lớn nhất (b đúng), Tmax = 600 K (c đúng), A = 300R ≈ 2493 J nên d) 112,2 J sai, khớp khoá; đề thiếu R, lời giải viết nhãn thường và mã LaTeX rời rạc, đoạn d) nhảy bước.",
+  "moi": {
+   "question": "Cho 1 mol khí lí tưởng biến đổi trạng thái được biểu diễn như hình vẽ. Các quá trình  $1\\rightarrow 2$  và  $3\\rightarrow 1$  biểu thị bằng các đoạn thẳng. Quá trình  $2\\rightarrow 3$  biểu thị bằng công thức  $T=450kV-150V^2$ , k là hằng số, V tính theo lít. Lấy $R = 8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224439560-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:185.5px;height:auto\" />",
+   "statements": [
+    {
+     "text": "Áp suất khí ở trạng thái 3 gấp 3 lần áp suất khí ở trạng thái 1.",
+     "answer": false
+    },
+    {
+     "text": "Áp suất lớn nhất trong cả chu trình bằng áp suất ở trạng thái 2.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ lớn nhất của chu trình bằng 600 K.",
+     "answer": true
+    },
+    {
+     "text": "Công khí thực hiện trong cả quá trình $1\\to2$, $2\\to3$ và $3\\to1$ bằng $112{,}2\\ \\text{J}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đoạn $3\\to1$ là đoạn thẳng đi qua gốc toạ độ trên đồ thị $V$–$T$ nên $\\dfrac{V}{T}$ không đổi, tức đẳng áp và $p_3=p_1$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $pV=nRT\\Rightarrow V=\\dfrac{nR}{p}T$, hệ số góc $\\dfrac{nR}{p}$ càng nhỏ thì $p$ càng lớn; trạng thái 2 có hệ số góc nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đạo hàm $T'=450k-300V=0$ tại $V=2$ lít (theo hình) nên $k=\\dfrac{4}{3}$, $T=600V-150V^2$ và $T_{max}=600\\ \\text{K}$.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224439749-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:193.4px;height:auto\" /><p class=\"text-base leading-relaxed my-2\">d) Sai. $T_2=T_3$ nên $V_2=V_1$ và $V_3$ là hai nghiệm của $150V^2-600V+T=0$; theo định lí Viète $V_1+V_3=4$. Đẳng áp $3\\to1$: $\\dfrac{V_1}{150}=\\dfrac{V_3}{600V_3-150V_3^2}\\Rightarrow V_3=3$ lít, $V_1=1$ lít.</p><p class=\"text-base leading-relaxed my-2\">Trên đoạn $2\\to3$: $p=\\dfrac{nRT}{V}=(600-150V)R$ là hàm bậc nhất của $V$ nên $p_2=450R$, $p_3=150R$. Công của chu trình bằng diện tích tam giác: $A=\\dfrac{1}{2}(p_2-p_3)(V_3-V_1)=\\dfrac{1}{2}\\cdot300R\\cdot2=300R\\approx2{,}49\\cdot10^3\\ \\text{J}$, không phải $112{,}2\\ \\text{J}$.</p>"
+  }
+ },
+ {
+  "id": 1495417,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tính lại p₁ = 248325 Pa, b = 248325·295/(101325·280) ≈ 2,58 mm³ khớp khoá; đề thiếu đổi 1 atm = 101325 Pa và thiếu dấu câu, lời giải dùng chỉ số chữ không dấu, quá ngắn.",
+  "moi": {
+   "question": "Một cái hồ sâu 15 m dưới đáy hồ nhiệt độ của nước là 7 °C còn trên mặt hồ là 22 °C. Áp suất khí quyển là 1 atm ($1\\ \\text{atm}=101325\\ \\text{Pa}$). Một bọt không khí có thể tích 1 mm³ di chuyển từ đáy hồ lên. Ở sát mặt nước, thể tích không khí trong bọt nước gần bằng $b\\ \\text{mm}^3$. Cho biết khối lượng riêng của nước ρ = 1000 kg/m³ gia tốc trọng trường g = 9,8 m/s². Xác định giá trị của b (kết quả làm tròn đến hàng phần trăm).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224485514-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:137.3px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong bọt không đổi: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=7+273=280\\ \\text{K}$ (đáy hồ), $T_2=22+273=295\\ \\text{K}$ (mặt hồ).</p><p class=\"text-base leading-relaxed my-2\">Áp suất ở đáy hồ: $p_1=p_0+\\rho gh=101325+1000\\cdot9{,}8\\cdot15=248325\\ \\text{Pa}$; sát mặt nước $p_2=p_0=101325\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">$b=V_2=\\dfrac{p_1V_1T_2}{p_2T_1}=\\dfrac{248325\\cdot1\\cdot295}{101325\\cdot280}\\approx2{,}58\\ \\text{mm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,58.</p>"
+  }
+ },
+ {
+  "id": 1496101,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Tính lại n_He = m/4, n_H₂ = m/2, n₁T₁ = n₂T₂ nên T_He = 600 K = 327 °C khớp khoá và hình khớp; lời giải dùng mũi tên ↑↓ và hệ nhiều dòng thiếu tách bước, viết nhãn T₂ lẫn.",
+  "moi": {
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046712487-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">Ban đầu hai khí có cùng $p$, $T$ nhưng cùng khối lượng $m$ nên số mol khác nhau: $n_{He}=\\dfrac{m}{4}$, $n_{H_2}=\\dfrac{m}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Khi pit-tông ở chính giữa, hai khí có cùng thể tích và cùng áp suất nên từ $pV=nRT$ suy ra $n_{He}T_{He}=n_{H_2}T_{H_2}$, với $T_{H_2}=300\\ \\text{K}$ (nhiệt độ H₂ không đổi).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m}{4}T_{He}=\\dfrac{m}{2}\\cdot300\\Rightarrow T_{He}=600\\ \\text{K}=327\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 327 °C.</p>"
+  }
+ },
+ {
+  "id": 1504851,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (dạng của phương trình trạng thái), ba nhiễu đặt T hoặc V sai vị trí; đáp án D đúng."
+ },
+ {
+  "id": 1549062,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (định nghĩa đẳng tích), nhiễu là hai đẳng quá trình còn lại và \"thể tích thay đổi\"; cân độ dài."
+ },
+ {
+  "id": 1549063,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Chữ phủ định \"sai\" chưa in đậm; tính lại: p·V = hằng số là đẳng nhiệt nên A sai, khớp khoá.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Chọn phát biểu <b>sai</b> khi nói về quá trình đẳng tích của một lượng khí nhất định?</p>"
+  }
+ },
+ {
+  "id": 1549064,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (V không đổi nên n = N/V không đổi), nhiễu về áp suất và mật độ phân tử; khớp khoá."
+ },
+ {
+  "id": 1549065,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B7"
+  ],
+  "ly_do": "Đẳng tích nên p tăng 1,5 lần, khớp khoá; nhiễu \"tăng 3 lần\" và \"giảm đi 3 lần\" không ứng với lỗi nào; thay bằng 2,25 lần (bình phương tỉ số) và \"không thay đổi\" (nhầm thể tích không đổi với áp suất không đổi).",
+  "moi": {
+   "options": [
+    "tăng lên 2,25 lần.",
+    "giảm đi 1,5 lần.",
+    "tăng lên 1,5 lần.",
+    "không thay đổi."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bình kín gần như không nở nên thể tích không đổi: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=1{,}5$ nên áp suất tăng lên 1,5 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì tăng 2,25 lần: lấy bình phương tỉ số nhiệt độ. Sai vì giảm 1,5 lần: đảo quan hệ tỉ lệ thuận thành tỉ lệ nghịch. Sai vì không thay đổi: nhầm thể tích không đổi với áp suất không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy bình phương tỉ số nhiệt độ, trong khi p tỉ lệ bậc nhất với T.",
+    "B": "Đảo tỉ lệ thuận thành tỉ lệ nghịch.",
+    "D": "Nhầm thể tích không đổi với áp suất không đổi, trong khi nhiệt độ tăng thì áp suất phải tăng."
+   }
+  }
+ },
+ {
+  "id": 1549066,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (phương trình trạng thái liên hệ ba thông số), nhiễu là các cặp hai thông số; khớp khoá."
+ },
+ {
+  "id": 1549071,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai phòng thông nhau cùng áp suất nên N ∝ 1/T, phòng lạnh nhiều phân tử hơn, khớp khoá; nhiễu A, B, D là hiểu lầm quen thuộc."
+ },
+ {
+  "id": 1549084,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đẳng tích nên A = 0, ΔU = Q, khớp khoá; ba nhiễu là hiểu lầm về công và nội năng."
+ },
+ {
+  "id": 1549085,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B11"
+  ],
+  "ly_do": "Phương án D \"Cả ba quá trình trên\" là dạng tất cả đáp án; đề viết \"ΔU = Q\" ngoài $…$ và viết tắt \"NĐLH\"; thay D bằng quá trình đoạn nhiệt (ΔU = A) và viết đầy đủ.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hệ thức $\\Delta U = Q$ là hệ thức của nguyên lí I nhiệt động lực học áp dụng cho quá trình nào sau đây của khí lí tưởng?</p>",
+   "options": [
+    "Quá trình đẳng nhiệt.",
+    "Quá trình đẳng áp.",
+    "Quá trình đẳng tích.",
+    "Quá trình đoạn nhiệt."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U=Q+A$. Hệ thức $\\Delta U=Q$ ứng với $A=0$, tức thể tích không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đẳng nhiệt có $\\Delta U=0$ nên $Q=-A$. Sai vì B: đẳng áp khí thực hiện hoặc nhận công nên $A\\neq0$. Sai vì D: đoạn nhiệt có $Q=0$ nên $\\Delta U=A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đẳng nhiệt có $\\Delta U=0$, nên $Q=-A$.",
+    "B": "Đẳng áp có thay đổi thể tích nên $A\\neq0$.",
+    "D": "Đoạn nhiệt có $Q=0$, nên $\\Delta U=A$."
+   }
+  }
+ },
+ {
+  "id": 1549086,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đẳng tích nên A = 0, nhiệt độ tăng nên ΔU > 0, Q > 0, đáp án A đúng; phương án viết ký hiệu ngoài $…$ kèm ký tự thoát \"\\>\", lời giải thiếu \"Sai vì\".",
+  "moi": {
+   "options": [
+    "$\\Delta U = Q$ với $Q \\gt 0$",
+    "$\\Delta U = Q + A$ với $A \\gt 0$",
+    "$\\Delta U = Q + A$ với $A \\lt 0$",
+    "$\\Delta U = Q$ với $Q \\lt 0$"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng tích: $V$ không đổi nên $A=0$ và $\\Delta U=Q$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ tăng nên $\\Delta U\\gt0$, suy ra $Q\\gt0$ (khí nhận nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B, C: đẳng tích thì $A=0$ nên không có hệ thức nào chứa $A\\neq0$. Sai vì D: $Q\\lt0$ ứng với khí toả nhiệt, nhiệt độ giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1549087,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Làm lạnh đẳng tích: A = 0, ΔU = Q < 0, đáp án D đúng; phương án viết ký hiệu ngoài $…$ kèm ký tự thoát, lời giải thiếu \"Sai vì\".",
+  "moi": {
+   "options": [
+    "$\\Delta U = Q$ với $Q \\gt 0$",
+    "$\\Delta U = A$ với $A \\gt 0$",
+    "$\\Delta U = A$ với $A \\lt 0$",
+    "$\\Delta U = Q$ với $Q \\lt 0$"
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng tích: $A=0$ nên $\\Delta U=Q$.</p><p class=\"text-base leading-relaxed my-2\">Làm lạnh nên $\\Delta U\\lt0$, suy ra $Q\\lt0$ (khí toả nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $Q\\gt0$ ứng với khí nhận nhiệt, nhiệt độ tăng. Sai vì B, C: $\\Delta U=A$ chỉ đúng khi $Q=0$, còn đẳng tích khí không thực hiện công.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1549962,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tính lại p₂ = 1 atm (a sai), V₂ = 8 lít (b đúng), p₃ = 4 atm (c đúng), đẳng áp là đoạn nằm ngang không qua gốc (d sai), khớp khoá; đề dùng ký tự \"𝑙\" thay \"lít\", lời giải để trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí lí tưởng ở trạng thái (1) được xác định bởi các thông số $p_1=1\\ \\text{atm}$; $V_1=4\\ \\text{lít}$; $T_1=300\\ \\text{K}$. Người ta cho khối khí biến đổi đẳng áp tới trạng thái (2) có $T_{2}$ = 600 K và $V_{2}$. Sau đó biến đổi đẳng nhiệt tới trạng thái (3) có $V_{3}$ = 2 lít thì ngừng.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đẳng áp $(1)\\to(2)$ nên $p_2=p_1=1\\ \\text{atm}$, không phải 2 atm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}\\Rightarrow V_2=4\\cdot\\dfrac{600}{300}=8\\ \\text{lít}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đẳng nhiệt $(2)\\to(3)$: $p_3=p_2\\cdot\\dfrac{V_2}{V_3}=1\\cdot\\dfrac{8}{2}=4\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Trên đồ thị $p$–$V$, quá trình đẳng áp là đoạn thẳng nằm ngang (song song trục $V$), không đi qua gốc toạ độ; quá trình đẳng nhiệt là cung hypebol.</p>"
+  }
+ },
+ {
+  "id": 1549967,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Tính lại V₂ = 2 m³, p₂ = 2,4 atm (a, c đúng), V₃ = V₂ = 2 m³ (b sai), p₃ = 4,8 atm (d sai), khớp khoá; đề viết đơn vị m$^{3}$ chưa chuẩn, lời giải để trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một bình khí nitơ đang ở trạng thái (1) có thể tích $4\\ \\text{m}^3$, áp suất là 2 atm và nhiệt độ là 500 K. Làm lạnh khí này đạt đến trạng thái (2) có nhiệt độ 300 K, đồng thời nén khí xuống còn một nửa thể tích. Rồi sau đó, đưa khí đến trạng thái (3) bằng cách nâng nhiệt độ lên 600 K mà không thay đổi thể tích.</p>",
+   "statements": [
+    {
+     "text": "Thể tích ở trạng thái (2) là $2\\ \\text{m}^3$.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích cuối cùng là $4\\ \\text{m}^3$.",
+     "answer": false
+    },
+    {
+     "text": "Áp suất ở trạng thái (2) là 2,4 atm.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất cuối cùng là 4 atm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nén xuống còn một nửa thể tích nên $V_2=\\dfrac{4}{2}=2\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ (2) sang (3) thể tích không đổi nên $V_3=V_2=2\\ \\text{m}^3$, không phải 4 $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\Rightarrow p_2=2\\cdot\\dfrac{4}{2}\\cdot\\dfrac{300}{500}=2{,}4\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đẳng tích $(2)\\to(3)$: $p_3=p_2\\cdot\\dfrac{T_3}{T_2}=2{,}4\\cdot\\dfrac{600}{300}=4{,}8\\ \\text{atm}$, không phải 4 atm.</p>"
+  }
+ },
+ {
+  "id": 1549968,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Trùng ý với câu 672822 (cùng lốp ôtô, 27 °C, giảm 80% thể tích, 40 °C, bốn ý 0,2 / 2,11·10³ Pa / 1000 N / 5,76·10⁵ Pa); giữ 672822 (đã chỉnh), ẩn câu này."
+ },
+ {
+  "id": 1550664,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (đẳng tích p ∝ T), nhiễu là nhầm với đẳng nhiệt, đẳng áp và thêm bình phương; có distractorNotes."
+ },
+ {
+  "id": 1550665,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án A đúng (p₂ = p₁·V₁/V₂·T₂/T₁); lời giải ghi \"đúng như lời giải bài toán mẫu\", tham chiếu nội bộ, viết lại có \"Sai vì\" cho từng phương án.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ suy ra $p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: lật ngược tỉ số thể tích. Sai vì C: lật ngược tỉ số nhiệt độ. Sai vì D: lật ngược cả hai tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1550666,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đổi 0 °C sang kelvin là 273 K; nhiễu là ba nhầm lẫn quen thuộc về thang nhiệt độ, có distractorNotes."
+ },
+ {
+  "id": 1550670,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đẳng tích, p tăng theo 320/300, hai ý đúng, hai ý sai (dùng độ C, bỏ qua nhiệt độ); có distractorNotes."
+ },
+ {
+  "id": 1550672,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai ý đúng (nén nhanh và nén chậm), hai ý sai (đổi đơn vị, so sánh áp suất); có distractorNotes."
+ },
+ {
+  "id": 1552195,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Trùng nguyên văn câu 1550670 (cùng đề, cùng bốn ý, chỉ đổi thứ tự); giữ 1550670, ẩn câu này."
+ },
+ {
+  "id": 1552197,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Trùng nguyên văn câu 1550672 (cùng đề, cùng bốn ý, chỉ đổi thứ tự); giữ 1550672, ẩn câu này."
+ }
+]
