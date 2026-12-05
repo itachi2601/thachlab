@@ -120,3 +120,4 @@
 - [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
 - [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
 - [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật
+- [Ngân hàng tự soạn theo dạng web](project_thachlab_ngan_hang_tu_soan_web.md) — VL12 Ch.4 35 câu đang Hiện
