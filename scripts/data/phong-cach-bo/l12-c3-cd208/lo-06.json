@@ -1,0 +1,876 @@
+[
+ {
+  "id": 660465,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Cho 1 mol khí lí tưởng trong một xi lanh lớn. Lượng khí này trải qua các quá trình biến đổi trạng thái như hình vẽ bên. Hãy xác định các phát biểu sau là đúng hay sai:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046535805-hinh-18.png\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Các quá trình biến đổi trạng thái (1) → (2) là quá trình đẳng áp;  (2) → (3) là quá trình đẳng nhiệt và (3) → (1) là quá trình đẳng tích.",
+     "answer": true
+    },
+    {
+     "text": "Các thông số trạng thái ($p_2$, $V_2$, $T_2$) của các trạng thái (2) là: $p_2$ = 20,5 atm,  $V_2$ = 4 dm<sup>3</sup>; $T_2$ = 1000 K.",
+     "answer": true
+    },
+    {
+     "text": "Các thông số trạng thái (p3, V3, T3) của các trạng thái (3) là: p3 = 61,5 atm,  V3 = 1,2 dm<sup>3</sup>; T3 = 1000 K.",
+     "answer": false
+    },
+    {
+     "text": "Biết khối lượng riêng của khí đó ở điều kiện chuẩn là 1,25 g/dm<sup>3</sup>. Khối lượng riêng của lượng khí trên ở trạng thái (1) là 29 g/dm<sup>3</sup>.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đọc đồ thị: (1)→(2) áp suất không đổi; (2)→(3) nhiệt độ không đổi; (3)→(1) thể tích không đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trạng thái (1) trên đồ thị có $V_1=1{,}2\\ \\text{dm}^3$, $T_1=300$ K: $p_1=\\dfrac{nRT_1}{V_1}=\\dfrac{1\\cdot0{,}082\\cdot300}{1{,}2}=20{,}5$ atm, và $p_2=p_1$ vì (1)→(2) đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Với $V_2=4\\ \\text{dm}^3$: $T_2=T_1\\dfrac{V_2}{V_1}=300\\cdot\\dfrac{4}{1{,}2}=1000$ K.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. (3)→(1) đẳng tích nên $V_3=V_1=1{,}2\\ \\text{dm}^3$; (2)→(3) đẳng nhiệt nên $T_3=1000$ K và $p_3=p_2\\dfrac{V_2}{V_3}=20{,}5\\cdot\\dfrac{4}{1{,}2}\\approx68{,}3$ atm, không phải 61,5 atm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\rho=\\dfrac{pM}{RT}$ nên $\\dfrac{\\rho_1}{\\rho_0}=\\dfrac{p_1}{p_0}\\cdot\\dfrac{T_0}{T_1}$ (điều kiện chuẩn: 1 atm, 273 K).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\rho_1=1{,}25\\cdot\\dfrac{20{,}5}{1}\\cdot\\dfrac{273}{300}\\approx23{,}3\\ \\text{g/dm}^3$, không phải 29 g/dm<sup>3</sup>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 665124,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 3,
+   "options": [
+    "V không đổi, p tăng và T tăng.",
+    "p tăng, V tăng và T giảm.",
+    "T không đổi, V tăng, p tăng.",
+    "p tăng, V tăng và T tăng."
+   ],
+   "question": "Quá trình biến đổi trạng thái của một lượng khí lí tưởng xác định được biểu diễn như hình vẽ. Các thông số trạng thái áp suất p, thể tích V và nhiệt độ tuyệt đối T thay đổi như thế nào khi khí chuyển từ trạng thái (1) sang trạng thái (2)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046573015-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: phương trình trạng thái khí lí tưởng pV/T = hằng số.</p><p class=\"text-base leading-relaxed my-2\">Nhận xét đồ thị: đoạn (1)→(2) là một đoạn thẳng đi qua gốc tọa độ O nếu kéo dài, nằm dốc lên, cho thấy cả áp suất p và thể tích V đều tăng khi đi từ (1) đến (2).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: vì tích pV tăng nên T = pV/hằng số cũng tăng theo ⇒ p tăng, V tăng và T tăng. Chọn D.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{pV}{T}=const\\overset{pV↑}\\rightarrowT↑$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 667749,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 3,
+   "options": [
+    "300 K.",
+    "100 K.",
+    "200 K.",
+    "900 K."
+   ],
+   "question": "Một lượng khí xác định thực hiện quá trình biến đổi từ trạng thái (1) sang trạng thái (3) qua trạng thái trung gian (2) có nhiệt độ T = 300 K. Các quá trình biến đổi này được biểu diễn bằng đồ thị như hình vẽ. Nhiệt độ của chất khí ở trạng thái (3) bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046600265-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ (1) sang (2) là đường đẳng nhiệt nên $T_2=300$ K; từ (2) sang (3) là đoạn thẳng đứng, thể tích không đổi, tức quá trình đẳng tích, nên dùng $\\frac{p}{T}=\\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc lưới trục áp suất: $p_2=1$ ô, $p_3=3$ ô.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p_2}{T_2}=\\frac{p_3}{T_3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_3=\\frac{p_3}{p_2}T_2=3\\cdot300=900$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 300 K coi cả quá trình là đẳng nhiệt, bỏ qua đoạn đẳng tích làm áp suất tăng 3 lần. 100 K là $\\frac{300}{3}$, nhầm áp suất tăng thì nhiệt độ giảm trong khi $p\\sim T$ khi $V$ không đổi. 200 K không đúng vì không bằng $3\\cdot300=900$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 668237,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
+   "options": [
+    "Hình 2.",
+    "Hình 3.",
+    "Hình 4.",
+    "Hình 1."
+   ],
+   "question": "Gọi p,V và T lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của khối khí lí tưởng xác định. Hình bên biểu diễn quá trình biến đổi trạng thái của khối khí trong hệ tọa độ (V - T). Đồ thị ở hình nào dưới đây biểu diễn đúng quá trình biến đổi trên trong hệ tọa độ (p - T)?<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046605889-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046606101-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046606266-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046606435-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046606602-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $V$–$T$ là đường thẳng kéo dài qua gốc toạ độ nên $V\\sim T$: quá trình đẳng áp, $T$ tăng từ $T_1$ đến $T_2$ ($T_2\\gt T_1$).</p><p class=\"text-base leading-relaxed my-2\">Trong hệ $(p,T)$ quá trình đẳng áp là đoạn thẳng nằm ngang, song song trục $T$, với trạng thái (2) nằm bên phải (1).</p><p class=\"text-base leading-relaxed my-2\">Hình 3: đoạn nằm ngang, từ (1) bên trái sang (2) bên phải: đúng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình 1 và Hình 2 là đoạn thẳng kéo dài qua gốc O, tức $p\\sim T$, quá trình đẳng tích; Hình 4 nằm ngang nhưng (2) ở bên trái (1), nghĩa là $T$ giảm, ngược với đề ($T_2\\gt T_1$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B (Hình 3).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 669043,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Một xi lanh đặt nằm ngang có pit-tông chuyển động được. Xi lanh chứa 2 g khí Helium (He), khối khí thực hiện chu trình biến đổi trạng thái từ (1) → (2) → (3) → (4) → (1) được biểu diễn trên đồ thị p − T như hình vẽ. Cho $p_0$ = 1, 5.10<sup>5</sup> Pa, $T_0$ = 300 K. Biết khối lượng mol của Helium là 4 g/mol; R = 8,31 J/(mol.K). Bỏ qua ma sát giữa xi lanh và pit-tông.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046625299-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quá trình biến đổi trạng thái của khối khí từ (1) → (2) là quá trình đẳng áp",
+     "answer": true
+    },
+    {
+     "text": "Lượng khí Helium chứa trong bình là 0,25 mol.",
+     "answer": false
+    },
+    {
+     "text": "Thể tích của khối khí khi ở trạng thái (4) là V4 = 2,77 lít.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình biến đổi từ trạng thái (1) sang trạng thái (2) thì công khối khí đã thực hiện là 831 J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Quá trình biến đổi trạng thái của khối khí từ (1) → (2) là quá trình đẳng áp</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">$n=\\frac{m}{M}=\\frac{2}{4}=0,5 mol$</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}\\frac{3p_0V_1}{T_0}=nR\\Rightarrow \\frac{3.1,5.10^5.V_1}{300}=0,5.8,31\\Rightarrow V_1=2,77.10^{−3}m^3=2,71ℓ=V_4$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">$A^/=p_{12}\\left(V_2−V_1\\right)=nR\\left(3T_0−T_0\\right)=2nRT_0=2.0,5.8,31.300=2493J$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 669074,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 3,
+   "options": [
+    "S1 > S2.",
+    "S1 < S2.",
+    "3S1 = 2S2.",
+    "$S_1$ = S2."
+   ],
+   "question": "Hình bên là đồ thị biểu diễn sự phụ thuộc của áp suất p theo thể tích V của một lượng khí lí tưởng xác định khi nhiệt độ không đổi. Gọi $S_1$ và S2 lần lượt là diện tích của các hình chữ nhật ABCD và DEFG. So sánh nào dưới đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046630876-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng nhiệt của khí lí tưởng nên $pV=\\text{const}$. Từ hình: $S_1=S_{ABCD}=p_C(V_B-V_A)$ và $S_2=S_{DEFG}=V_A(p_G-p_C)$.</p><p class=\"text-base leading-relaxed my-2\">Đẳng nhiệt: $p_GV_A=p_CV_B$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow S_2=p_CV_B-p_CV_A=S_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $S_1\\gt S_2$ hoặc $S_1\\lt S_2$ không đúng vì $S_1-S_2=0$; hình chữ nhật nào trông dài hơn hay cao hơn chưa quyết định diện tích. $3S_1=2S_2$ không đúng vì mâu thuẫn với $S_1=S_2\\neq0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 669935,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
+   "options": [
+    "1.",
+    "2.",
+    "4.",
+    "3."
+   ],
+   "question": "Xét quá trình biến đổi trạng thái của một khối khí lí tưởng. Áp suất và thể tích của khối khí ở các trạng thái (1), (2), (3), và (4) được biểu diễn trong hình bên. Trong số các trạng thái đã cho, trạng thái mà khối khí có nhiệt độ lớn nhất là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046646458-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với khối khí nhất định, $\\frac{pV}{T}=\\text{const}$ nên $T\\sim pV$: trạng thái có tích $pV$ lớn nhất có nhiệt độ cao nhất.</p><p class=\"text-base leading-relaxed my-2\">Đọc lưới: (1) $p=7$, $V=1$, $pV=7$; (2) $p=5$, $V=3$, $pV=15$; (3) $p=1$, $V=4$, $pV=4$; (4) $p=3$, $V=8$, $pV=24$ (đơn vị ô). Tích lớn nhất ở trạng thái (4).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: trạng thái 1 có áp suất lớn nhất nhưng $V$ chỉ 1 ô nên $pV=7$, chỉ nhìn $p$ mà bỏ qua $V$. Trạng thái 2 có $pV=15$, nhỏ hơn 24. Trạng thái 3 có $pV=4$, nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 669994,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
+   "options": [
+    "Hình 1",
+    "Hình 2",
+    "Hình 3",
+    "Hình 4"
+   ],
+   "question": "Với V và t là thể tích và nhiệt độ của một lượng khí lí tưởng. Đồ thị nào sau đây mô tả đúng định luật Charles?<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046658510-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046658662-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046659211-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046659366-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (đẳng áp): $\\frac{V}{T}=\\text{const}$ với $T=t+273$ nên $V=\\text{const}\\cdot(t+273)$. Trong hệ $V$–$t$ (°C) đồ thị là đường thẳng đi lên, kéo dài cắt trục $t$ tại $-273$ °C, không qua gốc O.</p><p class=\"text-base leading-relaxed my-2\">Hình 3 là đường thẳng đi lên có đoạn kéo dài cắt trục hoành tại $-273$ nên khớp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình 2 là đường thẳng qua gốc O, đúng với $V\\sim T$ (kelvin) nhưng nhầm sang trục $t$ (°C). Hình 1 và Hình 4 có $V$ giảm khi $t$ tăng, trái với định luật (đẳng áp: $V$ tăng khi nhiệt độ tăng).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 670445,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Có 20 g khí He chứa trong xi lanh đậy kín có pit tông biến đổi chậm theo chu trình kín như hình vẽ bên.  Biết $V_1$ = 30 lít, $V_2$ = 10 lít, P1 = 5atm, P2 = 15atm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046679674-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là quá trình đẳng nhiệt.",
+     "answer": false
+    },
+    {
+     "text": "Quá trình biến đổi từ trạng thái (3) sang trạng thái (1) là quá trình đẳng áp.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình biến đổi từ trạng thái (2) sang trạng thái (3) khối khí sinh công.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ cao nhất trong quá trình biến đổi từ trạng thái (1) sang trạng thái (2) là 487,8 K. (Kết quả làm tròn đến 1 chữ số thập phân). Cho R = 0,082 $\\frac{atm.lit}{mol.K}$",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">(1) sang (2) không có dạng hypebol</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">(3) sang (1) có áp suất không đổi</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">(2) sang (3) là đẳng tích nên  $A=0$</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">$p_1V_1=p_2V_2\\Rightarrow T_1=T_2\\Rightarrow T_{max}$  tại trung điểm  $\\Rightarrow \\left\\{\\begin{aligned}p=\\frac{p_1+p_2}{2}=\\frac{5+15}{2}=10atm</p><p class=\"text-base leading-relaxed my-2\">V=\\frac{V_1+V_2}{2}=\\frac{30+10}{2}=20ℓ\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">$n=\\frac{m}{M}=\\frac{20}{4}=5\\left(mol\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\frac{pV}{T_{max}}=nR\\Rightarrow \\frac{10.20}{T}=5.0,082\\Rightarrow T\\approx 487,8K$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 670470,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Một xi lanh đặt nằm ngang có pít-tông chuyển động được (ma sát giữa xi lanh và pít-tông không đáng kể), chứa 2 g khí Helium (He), khối khí 3P thực hiện chu trình biến đổi trạng thái từ  $(1)\\rightarrow (2)\\rightarrow (3)\\rightarrow (4)\\rightarrow (1)$  được biểu diễn trên giản đồ P - T như hình vẽ. Cho  $p_0=1,5.10^5$ ,  $T_0=300$  K. Biết khối lượng mol của Helium là 4 g/mol;  $R=8,31$  J/(mol.K).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046684956-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Thể tích của khối khí khi ở trạng thái (4) là  $V_4=2,77$  lít.",
+     "answer": true
+    },
+    {
+     "text": "Số mol của lượng khí Helium chứa trong bình là 0,5 mol.",
+     "answer": true
+    },
+    {
+     "text": "Chu trình biến đổi trạng thái khối khí gồm các quá:  $(1)\\rightarrow (2)$  là nung nóng đẳng áp;  $(2)\\rightarrow (3)$  là nén đẳng nhiệt;  $(3)\\rightarrow (4)$  là làm lạnh đẳng áp;  $(4)\\rightarrow (1)$  là nung nóng đẳng tích.",
+     "answer": false
+    },
+    {
+     "text": "Trong giai đoạn biến đổi từ trạng thái (1) sang trạng thái (2) công mà khối khí đã thực hiện là 2493 J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol khí helium là  $n=\\frac{m}{M}=\\frac{2}{4}=0,5mol$ .</p><p class=\"text-base leading-relaxed my-2\">Trên đồ thị  $p−T$ , trạng thái  $(4)$  nằm trên đường thẳng qua gốc với trạng thái  $(1)$  nên quá trình  $(4)\\rightarrow (1)$  là đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Vì  $(1)$  có  $T_1=T_0,p_1=3p_0$ , còn  $(4)$  có  $p_4=p_0$ , nên  $T_4=\\frac{T_0}{3}=100K$ .</p><p class=\"text-base leading-relaxed my-2\">a) Đúng.  $V_4=\\frac{nRT_4}{p_4}=\\frac{0,5.8,31.100}{1,5.10^5}=2,77.10^{−3}m^3=2,77$  lít.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Như trên,  $n=0,5mol$ .</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Giai đoạn  $(2)\\rightarrow (3)$  có  $T$  không đổi,  $p$  giảm nên  $V$  tăng, đó là giãn nở đẳng nhiệt, không phải nén đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Giai đoạn  $(1)\\rightarrow (2)$  là đẳng áp, công khí thực hiện là  $A=p\\Delta V=nR\\Delta T=0,5.8,31.(900−300)=2493J$ .</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672165,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
+   "options": [
+    "$V_4$.",
+    "$V_3$.",
+    "$V_1$.",
+    "$V_2$."
+   ],
+   "question": "Trên đồ thị áp suất phụ thuộc vào nhiệt độ tuyệt đối p – T ở hình bên là bốn đường đẳng tích của cùng một lượng khí lí tưởng. Đường nào ứng với thể tích lớn nhất?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224517960-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:178.6px;height:auto\" /> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><line x1=\"44\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"408,220.0 399,216.0 399,224.0\" fill=\"currentColor\"/><line x1=\"52.0\" y1=\"228\" x2=\"52.0\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"52.0,14 48.0,23 56.0,23\" fill=\"currentColor\"/><text x=\"410.0\" y=\"213.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">T</text><text x=\"60.0\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >p</text><text x=\"40.0\" y=\"234.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><polyline points=\"52.0,220.0 154.6,45.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 223.0,45.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 311.9,45.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 359.8,123.0\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160.6\" y=\"49.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#2563eb\">V₁</text><text x=\"229.0\" y=\"63.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#dc2626\">V₂</text><text x=\"317.9\" y=\"77.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#16a34a\">V₃</text><text x=\"365.8\" y=\"127.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#9333ea\">V₄</text></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với lượng khí nhất định, $p=\\frac{nR}{V}T$ nên đường đẳng tích trên đồ thị $p$–$T$ có hệ số góc $\\frac{nR}{V}$ tỉ lệ nghịch với $V$: thể tích càng lớn thì đường càng thoải.</p><p class=\"text-base leading-relaxed my-2\">Từ hình, $V_4$ là đường thoải nhất (cùng một nhiệt độ có áp suất nhỏ nhất) nên $V_4$ ứng với thể tích lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $V_1$ là đường dốc nhất nên có thể tích nhỏ nhất, chọn $V_1$ là nhầm \"dốc hơn thì thể tích lớn hơn\". $V_2$ và $V_3$ dốc hơn $V_4$ nên có thể tích nhỏ hơn $V_4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672400,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
+   "options": [
+    "đẳng nhiệt.",
+    "đẳng áp.",
+    "áp suất tỷ lệ thuận với thể tích.",
+    "đẳng tích."
+   ],
+   "question": "Một lượng khí lí tưởng thực hiện một quá trình biến đổi trạng thái theo đồ thị như hình vẽ bên. Quá trình biến đổi trạng thái này là quá trình nào sau đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046809111-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị trong hệ $V$–$T$ là đường thẳng kéo dài qua gốc toạ độ, nghĩa là $V=kT$ hay $\\dfrac{V}{T}$ không đổi, do đó $p$ không đổi (định luật Charles): quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đẳng nhiệt phải là đoạn thẳng đứng ($T$ không đổi) trong hệ này; đẳng tích phải là đoạn nằm ngang ($V$ không đổi); phương án C sai vì ở đây $p$ không đổi, không tỉ lệ thuận với $V$ (chỉ $V$ tỉ lệ thuận với $T$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672579,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Một lượng khí lí tưởng có quá trình biến đổi trạng thái được mô tả trên hệ tọa độ (p, V) như hình a (H<sub>a</sub>). Biết ở trạng thái (1) khối khí có nhiệt độ 27 °C.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046850541-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Thể tích khí ở trạng thái (2) là 4 m<sup>3</sup>.",
+     "answer": false
+    },
+    {
+     "text": "Quá trình biến đổi trạng thái khí được biểu diễn sang hệ tọa độ (V, T) như hình b (H<sub>b</sub>).",
+     "answer": true
+    },
+    {
+     "text": "Quá trình biến đổi trạng thái từ (1) sang (2) là quá trình dãn đẳng nhiệt.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ khí ở trạng thái (3) là 927 K.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc hình a: (1) có $p_1=2$ atm, $V_1=1\\,\\ell$, $T_1=300$ K; (1)→(2) là đường hypebol (đẳng nhiệt) tới $p_2=0{,}5$ atm; (2)→(3) đẳng tích; (3)→(1) đẳng áp ở 2 atm.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Đẳng nhiệt: $p_1V_1=p_2V_2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=\\dfrac{2\\cdot 1}{0{,}5}=4\\,\\ell$, đơn vị trên trục là lít chứ không phải m<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trên hình b: (1)→(2) là đoạn thẳng đứng (T không đổi, V tăng); (2)→(3) nằm ngang (V không đổi, T tăng); (3)→(1) nằm trên đường thẳng kéo dài qua gốc O (đẳng áp) — khớp ba quá trình ở hình a.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. (1)→(2) nhiệt độ không đổi, thể tích tăng từ 1 ℓ lên 4 ℓ nên là quá trình dãn đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. (3)→(1) đẳng áp: $\\dfrac{V_3}{T_3}=\\dfrac{V_1}{T_1}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_3=T_1\\cdot\\dfrac{V_3}{V_1}=300\\cdot 4=1200\\,\\text{K}$, tức 927 °C chứ không phải 927 K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672620,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 3,
+   "options": [
+    "17,0.",
+    "32,2.",
+    "20,0.",
+    "12,0."
+   ],
+   "question": "Đồ thị hình bên dưới biểu diễn sự thay đổi thể tích theo nhiệt độ của một lượng khí lí tưởng xác định trong điều kiện áp suất không đổi. Giá trị của x là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046873783-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường đẳng áp có $V\\sim T$ nên $\\frac{V}{t+273}=\\text{const}$; đường thẳng $V$–$t$ cắt trục $t$ tại $-273$ °C (phần đứt nét ở hình), không qua gốc O.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{10}{27+273}=\\frac{x}{87+273}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=10\\cdot\\frac{360}{300}=12$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 32,2 là $10\\cdot\\frac{87}{27}$, coi $V$ tỉ lệ với $t$ (°C) mà quên cộng 273. 17,0 và 20,0 không đúng vì không bằng $10\\cdot\\frac{360}{300}=12$ (không ứng với tỉ số nhiệt độ nào trên hình).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672629,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Xét một khối khí lý tưởng thực hiện một chu trình biến đổi như hình vẽ. Biết quá trình biến đổi trạng thái từ trạng thái (2) đến trạng thái (3) và từ trạng thái (4) đến trạng thái (1) là các quá trình đẳng nhiệt. Cho biết  $1,5V_2=4,8V_1.$<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046874742-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong chu trình trên, chỉ có một quá trình đẳng tích.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình (4) – (1) là quá trình dãn nở.",
+     "answer": false
+    },
+    {
+     "text": "Trạng thái mà khí có khối lượng riêng lớn nhất là trạng thái (4).",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ tuyệt đối tại trạng thái (2) gấp 3 lần nhiệt độ tuyệt đối tại trạng thái (1).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Trong chu trình trên, chỉ có quá trình (3)-(4) là quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">b) sai</p><p class=\"text-base leading-relaxed my-2\">Vì thể tích giảm trong quá trình (1) – (4) nên đây là quá trình nén (đẳng nhiệt).</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Trạng thái có khối lượng riêng lớn nhất là trạng thái có thể tích nhỏ nhất, tương ứng với trạng thái (1).</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Tỉ số nhiệt độ tuyệt đối ở trạng (2) và nhiệt độ tuyệt đối ở trạng thái (1) là</p><p class=\"text-base leading-relaxed my-2\">$\\frac{T_2}{T_1}=\\frac{p_2}{p_1}\\times \\frac{V_2}{V_1}=1\\times \\frac{4,8}{1,5}=3,2.$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672670,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
+   "options": [
+    "$p_3$.",
+    "$p_4$.",
+    "$p_1$.",
+    "$p_2$."
+   ],
+   "question": "Trên đồ thị (V,T) (xem hình vẽ bên) vẽ bốn đường đẳng áp của cùng một lượng khí. Đường ứng với áp suất thấp nhất là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224535067-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:180.4px;height:auto\" /> <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><line x1=\"44\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"408,220.0 399,216.0 399,224.0\" fill=\"currentColor\"/><line x1=\"52.0\" y1=\"228\" x2=\"52.0\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"52.0,14 48.0,23 56.0,23\" fill=\"currentColor\"/><text x=\"410.0\" y=\"213.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">T</text><text x=\"60.0\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >V</text><text x=\"40.0\" y=\"234.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><polyline points=\"52.0,220.0 154.6,45.4\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 223.0,45.4\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 311.9,45.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"52.0,220.0 359.8,123.0\" fill=\"none\" stroke=\"#9333ea\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"160.6\" y=\"49.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#2563eb\">p₁</text><text x=\"229.0\" y=\"63.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#dc2626\">p₂</text><text x=\"317.9\" y=\"77.4\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#16a34a\">p₃</text><text x=\"365.8\" y=\"127.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"#9333ea\">p₄</text></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "Trục đồ thị VOT → và các đường $p_1$, $p_2$, $p_3$, $p_4$ đi qua gốc toạ độ O<br>→ Chứng tỏ quá trình đẳng áp Charles.<br>Xét với cùng 1 thể tích → đường nào cho áp suất nhỏ hơn thì nhiệt độ thấp hơn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224535229-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:180.4px;height:auto\" /><br>$\\frac{pV}{T}=const$<br>Xét cùngV:  $p\\sim T$  (nhiệt độ càng lớn → áp suất càng lớn)<br>$T_1$ → áp suất lớn nhất<br>$T_4$ → áp suất nhỏ nhất",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672784,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
+   "options": [
+    "$(T,p)$ .",
+    "$(p,T)$  hoặc  $(p,V)$ .",
+    "$(V,p)$ .",
+    "$(V,T)$ ."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046930553-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tĐồ thị hình vẽ biểu diễn quá trình đẳng áp của một lượng khí thì hệ tọa độ  $(y,x)$  là hệ tọa độ <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"100%\" style=\"max-width:440px;height:auto;display:block;margin:8px auto\"><line x1=\"44\" y1=\"220.0\" x2=\"408\" y2=\"220.0\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"408,220.0 399,216.0 399,224.0\" fill=\"currentColor\"/><line x1=\"52.0\" y1=\"228\" x2=\"52.0\" y2=\"14\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polygon points=\"52.0,14 48.0,23 56.0,23\" fill=\"currentColor\"/><text x=\"410.0\" y=\"213.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" text-anchor=\"end\">x</text><text x=\"60.0\" y=\"22.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >y</text><text x=\"40.0\" y=\"234.0\" font-size=\"12\" font-family=\"sans-serif\" fill=\"currentColor\" >O</text><polyline points=\"94.8,90.7 351.3,90.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: quá trình đẳng áp có áp suất p không đổi, đồ thị là đường thẳng song song trục hoành khi trục tung biểu diễn p.</p><p class=\"text-base leading-relaxed my-2\">Thay số: đồ thị đã cho có một trục là đường thẳng song song trục còn lại (đại lượng không đổi) ứng với p.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: hệ tọa độ (y,x) là (p,T) hoặc (p,V). Đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672793,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046930960-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột mol khí lí tưởng biến đổi trạng thái như đồ thị hình bên. Gọi  $(1\\rightarrow 2)$  là quá trình biến đổi từ  $(1)$  sang  $(2),(2\\rightarrow 3)$  là quá trình biến đổi từ  $(2)$  sang  $(3),(3\\rightarrow 1)$  là quá trình biến đổi từ (3) sang (1). Biết hằng số khí lí tưởng có giá trị  $R=8,31 J/mol.K$ , đường biểu diễn (3) sang (1) là một phần của đường hypebol.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "$(3\\rightarrow 1)$  là quá trình dãn đẳng nhiệt.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ của khí ở trạng thái (1) là  $60^{^{\\circ}}C$ .",
+     "answer": false
+    },
+    {
+     "text": "$(1\\rightarrow 2)$  là quá trình đẳng áp.",
+     "answer": true
+    },
+    {
+     "text": "Thể tích khí ở trạng thái (3) là 6 lít.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đoạn (3→1) trên đồ thị là một phần đường hypebol (pV=const, đẳng nhiệt) nhưng thể tích giảm từ V3 về V1 ⇒ đây là quá trình NÉN đẳng nhiệt, không phải dãn → a) Sai.</p><p class=\"text-base leading-relaxed my-2\">b) Công thức p1V1=nRT1 → thay số $T_1$ = (3×10⁵×3×10⁻³)/(1×8,31) ≈ 108 K ≈ -165°C, không phải 60°C → b) Sai.</p><p class=\"text-base leading-relaxed my-2\">c) Đoạn (1→2) là đường nằm ngang tại p=3×10⁵ Pa không đổi ⇒ đúng là quá trình đẳng áp → c) Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) (1) và (3) cùng nằm trên đường đẳng nhiệt nên p1V1=p3V3 → thay số 3×10⁵×3=1×10⁵×V3 ⇒ V3=9 lít, không phải 6 lít → d) Sai.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672813,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
+   "options": [
+    "Hình 1",
+    "Hình 4",
+    "Hình 3",
+    "Hình 2"
+   ],
+   "question": "Một khối khí ban đầu có các thông số trạng thái  $p_0, V_0, T_0$ . Biến đổi đẳng áp đến  $2 V_0$  sau đó nén đẳng nhiệt về thể tích ban đầu. Đồ thị nào sau đây diễn tả đúng quá trình biến đổi trên?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046937113-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng áp: p không đổi; đẳng nhiệt: tích pV không đổi (đường hypebol trên hệ p–V). Quá trình gồm hai giai đoạn theo thứ tự nên phải xét cả mũi tên.</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 1: đẳng áp giãn từ $V_0$ đến $2V_0$ nên $T$ tăng từ $T_0$ lên $2T_0$ ($T\\sim V$ khi p không đổi).</p><p class=\"text-base leading-relaxed my-2\">Giai đoạn 2: nén đẳng nhiệt ở $2T_0$ từ $2V_0$ về $V_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p\\cdot V_0=p_0\\cdot 2V_0$ nên $p=2p_0$.</p><p class=\"text-base leading-relaxed my-2\">Trên hệ V–T: đoạn 1 là đường thẳng đi qua gốc từ $(T_0;V_0)$ đến $(2T_0;2V_0)$, đoạn 2 là đoạn thẳng đứng ở $T=2T_0$ đi xuống từ $2V_0$ về $V_0$. Chỉ Hình 3 vẽ đúng như vậy.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình 1 vẽ đoạn nén là đường thẳng; với đường thẳng đó tại $V=1{,}5V_0$ có $p=1{,}5p_0$, tích $pV=2{,}25p_0V_0$, khác $2p_0V_0$ nên không phải đẳng nhiệt; Hình 4 có mũi tên ngược, nén đẳng áp từ $2V_0$ về $V_0$ trước rồi mới giãn đẳng nhiệt, ngược thứ tự đề; Hình 2 trên hệ p–T vẽ đoạn xiên đi qua gốc, đó là đẳng tích chứ không phải đẳng áp (đẳng áp trên p–T là đoạn nằm ngang).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672953,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
+   "options": [
+    "$S_1$ = S2.",
+    "S1 < S2 .",
+    "$S_1$ = 2S2.",
+    "S1 > S2."
+   ],
+   "question": "Đường đẳng nhiệt của một lượng khí lí tưởng xác định được biểu diễn như hình vẽ. Gọi S1 là số đo diện tích của hình chữ nhật OABC và S2 là số đo diện tích của hình chữ nhật ODEF , ta có<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046987905-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Diện tích hình chữ nhật có hai cạnh là tọa độ của một điểm trên đồ thị p–V bằng tích $p\\cdot V$ của điểm đó. Hai điểm cùng nằm trên một đường đẳng nhiệt thì theo định luật Boyle tích $pV$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$S_1=OA\\cdot OC=p_1V_1$ (điểm B) và $S_2=OD\\cdot OF=p_2V_2$ (điểm E).</p><p class=\"text-base leading-relaxed my-2\">$p_1V_1=p_2V_2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow S_1=S_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $S_1\\lt S_2$ hay $S_1\\gt S_2$ là do chỉ nhìn một cạnh (hình E rộng hơn nhưng thấp hơn, hình B hẹp hơn nhưng cao hơn); V tăng bao nhiêu lần thì p giảm bấy nhiêu lần nên diện tích không đổi. $S_1=2S_2$ cũng không đúng vì cần $p_1V_1=2p_2V_2$, trái với Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672961,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "Một khối khí lí tưởng xác định biến đổi trạng thái theo trình tự 1 → 2 → 3 →1 được mô tả như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046988629-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khối khí toả nhiệt khi chuyển trạng thái từ 3 → 1.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình chuyển trạng thái từ 1 → 2 tuân theo định luật Charles.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình chuyển trạng thái từ 2 → 3, áp suất của khối khí tăng.",
+     "answer": false
+    },
+    {
+     "text": "Khi trở lại trạng thái ban đầu, nội năng của khối khí tăng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">- Quá trình 3 → 1: Nhiệt độ T không đổi ⇒ Đây là quá trình đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, ta thấy: thể tích giảm từ V3 xuống V1.</p><p class=\"text-base leading-relaxed my-2\">+ Do T không đổi nên biến thiên nội năng ΔU = 0.</p><p class=\"text-base leading-relaxed my-2\">+ Thể tích giảm ( $V_1$ < V3 ) nên khí nhận công ( A > 0 ).</p><p class=\"text-base leading-relaxed my-2\">+ Theo nguyên lí I nhiệt động lực học: ΔU =  A + Q</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=\\Delta U−A=0−A=−A$</p><p class=\"text-base leading-relaxed my-2\">Vì A > 0 nên Q < 0, nghĩa là khối khí tỏa nhiệt.</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">- Quá trình 1 → 2: Đường biểu diễn là đường thẳng đi qua gốc tọa độ trong hệ (V,T)</p><p class=\"text-base leading-relaxed my-2\">⇒ Đây là quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">- Quá trình 2 → 3 : Đường biểu diễn là đường nằm ngang, tức là thể tích V không</p><p class=\"text-base leading-relaxed my-2\">⇒ Đây là quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, ta thấy nhiệt độ giảm từ T2 sang T3.</p><p class=\"text-base leading-relaxed my-2\">Ta có biểu thức quá trình đẳng tích:  $\\frac{p}{T}$ = const T</p><p class=\"text-base leading-relaxed my-2\">⇒ Khi T giảm thì p cũng giảm.</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Khi khối khí trở lại trạng thái ban đầu (trạng thái 1), nhiệt độ của nó quay về giá trị T1 ban đầu. Vì nội năng của khí lí tưởng chỉ phụ thuộc vào nhiệt độ nên nội năng không thay đổi (ΔU =  0).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673042,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047015520-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột khối khí lí tưởng ở trạng thái (1) có  $V_1=3$  lít,  $p_1=10^5 N/m^2, T_1=300 K$  biến đổi đẳng tích đến trạng thái (2) có  $T_2=450 K$ . Sau đó biến đổi đẳng áp đến trạng thái (3) có  $T_3=750 K$  và cuối cùng giãn đẳng nhiệt đến trạng thái (4) có  $V_4=7,5$  lít.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất của khối khí ở trạng thái (2) bằng  $1,5.10^5 N/m^2$",
+     "answer": true
+    },
+    {
+     "text": "Thể tích của khối khí ở trạng thái (3) bằng 4 (1)",
+     "answer": false
+    },
+    {
+     "text": "Áp suất của khối khí ở trạng thái (4) bằng  $2.10^5 N/m^2$",
+     "answer": false
+    },
+    {
+     "text": "Đồ thị biểu diễn các đẳng quá trình trên trong hệ tọa độ  $(p,V)$  như hình.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Giai đoạn (1)→(2) là đẳng tích (V=3 lít không đổi): p/T=const ⇒ $p_2$=p1×T2/$T_1$=10⁵×450/300=1,5×10⁵ N/m², khớp phát biểu → a) Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Giai đoạn (2)→(3) là đẳng áp (p=p2 không đổi): V/T=const ⇒ V3=V2×T3/$T_2$=3×750/450=5 lít, không phải 4 lít như phát biểu → b) Sai.</p><p class=\"text-base leading-relaxed my-2\">c) Giai đoạn (3)→(4) là đẳng nhiệt (T=750K không đổi): p3V3=p4V4 ⇒ p4=1,5×10⁵×5/7,5=10⁵ N/m², không phải 2×10⁵ N/m² như phát biểu → c) Sai.</p><p class=\"text-base leading-relaxed my-2\">d) Đối chiếu 4 điểm trạng thái (1),(2),(3),(4) với các giá trị p,V vừa tính, đồ thị hình vẽ trong đề mô tả đúng trình tự đẳng tích - đẳng áp - đẳng nhiệt như hình → d) Đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673081,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
+   "options": [
+    "một thông số không đổi, hai thông số thay đổi",
+    "hai thông số không đổi, một thông số thay đổi",
+    "ba thông số thay đổi",
+    "khối lượng không đổi"
+   ],
+   "question": "Đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: đẳng quá trình là quá trình biến đổi trạng thái của một khối khí xác định trong đó một thông số trạng thái (p, V hoặc T) được giữ không đổi, hai thông số còn lại thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu định nghĩa với 4 phương án đã cho.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673130,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
+   "options": [
+    "Hình 2 và Hình 3.",
+    "Hình 3 và Hình 4.",
+    "Hình 1 và Hình 2.",
+    "Hình 4 và Hình 1."
+   ],
+   "question": "Đồ thị nào sau đây biểu diễn đúng quá trình đẳng áp?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047049442-hinh-1.webp\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng áp: p không đổi nên trên hệ p–T là đoạn nằm ngang; $V\\sim T$ nên trên hệ V–T là đường thẳng kéo dài qua gốc.</p><p class=\"text-base leading-relaxed my-2\">Hình 1 (V–T): đoạn thẳng đứng, T không đổi, đó là đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Hình 2 (p–T): đoạn nằm ngang, p không đổi, đúng đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Hình 3 (V–T): đoạn xiên kéo dài qua gốc, $V\\sim T$, đúng đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Hình 4 (p–T): đoạn xiên kéo dài qua gốc, $p\\sim T$ nên V không đổi, đó là đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án B, C, D đều có chứa Hình 1 (đẳng nhiệt) hoặc Hình 4 (đẳng tích) nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673156,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": "220",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047051695-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột lượng khí biến đổi theo chu trình biểu diễn bởi đồ thị. Cho biết  $p_1=p_3, V_1=1 m^3;V_2=4 m^3;T_1=100 K;T_4=300 K$ . Tính  $T_3$  theo đơn vị K (kết quả làm tròn đến phần nguyên).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: xác định phương trình đường thẳng V=aT+b đi qua hai điểm (2) và (4) trên đồ thị (V₂=4,T₂=100 và V₄=1,T₄=300), sau đó dùng tính chất đẳng áp giữa hai trạng thái (1) và (3): V₁/T₁=V₃/T₃.</p><p class=\"text-base leading-relaxed my-2\">Thay số: 4=a.100+b và 1=a.300+b → a=−0,015, b=5,5 → V₃=−0,015T₃+5,5; với V₁=1, T₁=100: 1/100=(−0,015T₃+5,5)/T₃ → T₃=220 K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673177,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047056232-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tCho đồ thị biến đổi của thể tích  $V$  theo nhiệt độ t khi áp suất không đổi của một khối khí xác định ở 2 trường hợp áp suất của khối khí là  $\\left(p_1\\right)$  và  $\\left(p_2\\right)$  như hình vẽ.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Hai đường biểu diễn đều cắt trục Ot tại điểm  $−273,15^{^{\\circ}}C$ .",
+     "answer": true
+    },
+    {
+     "text": "Ở  $t=0^{^{\\circ}}C$ , khối khí ở áp suất  $p_1$  có thể tích  $V_{01}$  và khối khí ở áp suất  $p_2$  có thể tích  $V_{02}$ . Ta luôn có  $p_1V_{01}>p_2V_{02}$ .",
+     "answer": false
+    },
+    {
+     "text": "$p_1>p_2$ .",
+     "answer": false
+    },
+    {
+     "text": "Với cùng khoảng biến thiên nhiệt độ, khối khí ở áp suất  $p_1$  có thể tích tăng lên hai lần thì khối khí ở áp suất  $p_2$  cũng có thể tích tăng lên 2 lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Kiến thức: cả hai đường đẳng áp trên đồ thị V-t khi kéo dài đều cắt trục hoành (V=0) tại nhiệt độ −273,15°C — đó chính là độ không tuyệt đối, hệ quả của định luật Gay-Lussac. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Kiến thức: ở cùng nhiệt độ t=0°C, hai khối khí có cùng khối lượng (chỉ khác áp suất) nên theo định luật Boyle (đẳng nhiệt) phải có p₁V₀₁=p₂V₀₂ (tích số bằng nhau), không phải p₁V₀₁>p₂V₀₂ như đề nêu. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) Kiến thức: tại cùng một nhiệt độ t, theo đồ thị đường (p₁) có thể tích V lớn hơn đường (p₂); theo định luật Boyle ở cùng nhiệt độ p₁V₁=p₂V₂, nếu V₁>V₂ thì p₁<p₂, tức áp suất p₁ nhỏ hơn p₂, không phải lớn hơn như đề nêu. Sai.</p><p class=\"text-base leading-relaxed my-2\">d) Công thức: quá trình đẳng áp có V/T=hằng số, tức V tỉ lệ thuận với T. Với cùng một khoảng biến thiên (tỉ lệ tăng của T như nhau), thể tích của cả hai khối khí ở hai áp suất khác nhau đều tăng theo đúng tỉ lệ đó. Đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673231,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047068988-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột khối khí lí tưởng thực hiện quá trình biến đổi từ trạng thái (1) sang trạng thái (2) theo một trong hai quá trình  $A(1\\rightarrow 2)$  hoặc  $B(1\\rightarrow 3\\rightarrow 2)$ , được mô tả như trên đồ thị  $p−V$  (hình vẽ). Trong các phát biểu sau, phát biểu nào đúng? Phát biểu nào sai?",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Quá trình A là quá trình đẳng áp.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình B là quá trình đẳng nhiệt.",
+     "answer": false
+    },
+    {
+     "text": "Sự biến thiên nội năng của hệ trong quá trình B lớn hơn trong quá trình A .",
+     "answer": false
+    },
+    {
+     "text": "Công của khối khí thực hiện khi biến đổi theo quá trình A có độ lớn là 2400 J .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Kiến thức: quá trình A (1→2) trên đồ thị p-V là đoạn nằm ngang (áp suất p không đổi), đây chính là quá trình đẳng áp. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Kiến thức: quá trình B gồm hai giai đoạn: 1→3 là đường cong hypebol (đẳng nhiệt, pV=hằng số), rồi 3→2 là đoạn thẳng đứng (thể tích V không đổi, đẳng tích); vì vậy quá trình B không phải là một quá trình đẳng nhiệt hoàn toàn như đề nêu. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) Kiến thức: nội năng là hàm trạng thái nên độ biến thiên nội năng ΔU chỉ phụ thuộc trạng thái đầu và trạng thái cuối, không phụ thuộc vào quá trình biến đổi; vì cả quá trình A và quá trình B đều đi từ trạng thái (1) đến trạng thái (2) nên ΔU của hai quá trình bằng nhau (đều bằng U2−$U_1$), không phải quá trình B lớn hơn quá trình A. Sai.</p><p class=\"text-base leading-relaxed my-2\">d) Công thức: công khí thực hiện trong quá trình đẳng áp A'=p.(V2−$V_1$). Thay số: A'=400.10³.(8−2).10⁻³=2400 J. Đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673238,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
+   "options": [
+    "$p_0;2 V_0;T_0$ .",
+    "$p_0;2 V_0;2 T_0$ .",
+    "$p_0;V_0;2 T_0$ .",
+    "$2p_0;2 V_0;2 T_0$ ."
+   ],
+   "question": "Một khối khí thay đổi trạng thái như đồ thị biểu diễn ở hình vẽ bên.<br>Trạng thái cuối cùng của khí (3) có các thông số trạng thái là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047073103-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc từng đoạn trên đồ thị p–T: đoạn xiên kéo dài qua gốc là đẳng tích, đoạn thẳng đứng là đẳng nhiệt. Dùng $\\dfrac{pV}{T}=$ hằng số hoặc định luật Boyle cho từng đoạn.</p><p class=\"text-base leading-relaxed my-2\">(1)$\\to$(2): đường qua gốc nên V không đổi $=V_0$, p tăng từ $p_0$ lên $2p_0$ nên T tăng gấp đôi: $T_2=2T_0$.</p><p class=\"text-base leading-relaxed my-2\">(2)$\\to$(3): đoạn thẳng đứng, T không đổi nên $T_3=2T_0$, p giảm về $p_0$.</p><p class=\"text-base leading-relaxed my-2\">Đẳng nhiệt, Boyle: $2p_0V_0=p_0V_3$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_3=2V_0$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái (3): $p_0;\\,2V_0;\\,2T_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có $T=T_0$, nhưng theo phương trình trạng thái $\\dfrac{p_0\\cdot 2V_0}{T_0}$ gấp đôi $\\dfrac{p_0V_0}{T_0}$, không thể có; C giữ $V=V_0$ trong khi p giảm một nửa ở nhiệt độ không đổi thì V phải tăng gấp đôi; D có $p=2p_0$, trong khi điểm (3) nằm ngang mức $p_0$ trên đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673476,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047153223-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột khối khí thực hiện 1 chu trình như hình vẽ. Cho  $T_1=T_2=100 K$ .",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Áp suất chất khí ở trạng thái 2 là  $p_2=2.10^5 Pa$",
+     "answer": true
+    },
+    {
+     "text": "Thể tích chất khí ở trạng thái 2 là  $V_2=4$  lít",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ chất khí ở trạng thái 3 là  $T_3=30,3 K$",
+     "answer": false
+    },
+    {
+     "text": "Thể tích của chất khí ở trạng thái 3 là  $V_3=2$  lít",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình trạng thái pV/T = hằng số cho ba trạng thái 1, 2, 3 của chu trình ($T_1$ = $T_2$ = 100 K); từ đồ thị: $p_1$ = 6.10⁵ Pa, $V_1$ = 2 lít, $p_2$ = 2.10⁵ Pa (đọc từ đồ thị), p3 = 2.10⁵ Pa.</p><p class=\"text-base leading-relaxed my-2\">Từ (1)→(2): p1V1/$T_1$ = p2V2/T2 ⇒ 6.10⁵.2/100 = 2.10⁵.V2/100 ⇒ $V_2$ = 6 lít (không phải 4 lít). Từ (2)→(3) (V3 = $V_1$ = 2 lít theo đồ thị, đẳng tích ở nhánh 3→1): p2V2/$T_2$ = p3V3/T3 ⇒ 2.10⁵.6/100 = 2.10⁵.2/T3 ⇒ T3 ≈ 33,3 K (không phải 30,3 K).</p><p class=\"text-base leading-relaxed my-2\">a) $p_2$ = 2.10⁵ Pa (đọc đúng từ đồ thị) → đúng. b) $V_2$ = 4 lít → sai (đúng là 6 lít). c) T3 = 30,3 K → sai (đúng là 33,3 K). d) V3 = 2 lít (đọc đúng từ đồ thị, trùng $V_1$) → đúng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673487,
+  "chu_de": "Đọc đồ thị các đẳng quá trình",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
+   "options": [
+    "hình c .",
+    "hình b.",
+    "hình d .",
+    "hình a."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047157789-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tĐồ thị nào sau đây không phù hợp với quá trình đẳng áp?<br>a)\t\tb)\t\tc)\t\td)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp có V tỉ lệ thuận với T (đường thẳng qua gốc khi biểu diễn theo T(K), hoặc qua điểm -273°C khi biểu diễn theo t(°C)) và p không đổi khi biểu diễn theo V.</p><p class=\"text-base leading-relaxed my-2\">Hình c) biểu diễn p không đổi theo V với V không đổi (đường thẳng đứng), đó là đặc trưng của quá trình đẳng tích, không phải đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A (hình c không phù hợp với đẳng áp).</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

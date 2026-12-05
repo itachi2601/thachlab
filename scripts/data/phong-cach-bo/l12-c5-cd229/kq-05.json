@@ -1,0 +1,384 @@
+[
+ {
+  "id": 465936,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Cặp với #465935: tính lại V ≈ 4638 mL ≈ 4,6 L khớp đáp số, đề ghi đơn vị lít và yêu cầu làm tròn."
+ },
+ {
+  "id": 523836,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý công thức số hạt còn lại $N_0 2^{-t/T}$ với #464131 (giữ #464131), cùng bộ nhiễu."
+ },
+ {
+  "id": 523844,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"H0\", \"s‒1\" viết trơn; lời giải ghi \"a) đúng\" chữ thường, công thức tách riêng, ý c không nêu vì sao 7 là sai.",
+  "moi": {
+   "question": "Trong lĩnh vực y học, đồng vị phóng xạ  ${}_{53}^{131}I$ , với chu kỳ bán rã 8 ngày, được sử dụng rộng rãi trong điều trị các bệnh liên quan đến ung thư tuyến giáp. Giả sử một bệnh nhân trong liệu trình điều trị nhận được liều thuốc chứa  ${}_{53}^{131}I$ với độ phóng xạ $H_0=5.10^{15}$ Bq tại thời điểm mẫu thuốc vừa được sản xuất.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044616682-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$ là $10^{-6}$ s<sup>−1</sup>.",
+     "answer": true
+    },
+    {
+     "text": "Số hạt nhân của chất phóng xạ tại thời điểm ban đầu là 5.10<sup>21</sup> hạt.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số giữa số hạt nhân  ${}_{53}^{131}I$ còn lại và số hạt nhân  ${}_{53}^{131}I$ đã phân rã sau 24 ngày kể từ khi bệnh nhân nhận liều thuốc trên là 7.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng chất phóng xạ còn lại trong cơ thể bệnh nhân bị giảm đi e lần (với e là cơ số tự nhiên) sau 11,75 ngày.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{8\\cdot 86400}\\approx 1{,}0\\cdot 10^{-6}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_0=\\dfrac{H_0}{\\lambda}=\\dfrac{5\\cdot 10^{15}}{1{,}0\\cdot 10^{-6}}\\approx 5\\cdot 10^{21}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sau $t=24$ ngày $=3T$: còn $N=\\dfrac{N_0}{8}$, đã phân rã $\\Delta N=\\dfrac{7N_0}{8}$ nên $\\dfrac{N}{\\Delta N}=\\dfrac{1}{7}$, chứ không phải 7 (7 là tỉ số đã phân rã trên còn lại).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{m}{m_0}=2^{-t/T}=e^{-1}$ khi $t=\\dfrac{T}{\\ln 2}=\\dfrac{8}{0{,}693}\\approx 11{,}54$ ngày, chứ không phải 11,75 ngày.</p>"
+  }
+ },
+ {
+  "id": 571237,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết \"$t_2$ = 4t1\" lẫn chữ trơn và công thức; tính lại a³ = 2/3, tỉ số ≈ 0,401 khớp 0,4.",
+  "moi": {
+   "question": "Đồng vị phóng xạ  ${}_{84}^{210}{Po}$  phân rã α, biến đổi thành hạt nhân X bền với chu kì bán rã là T. Ban đầu (t = 0), một mẫu có chứa cả hạt nhân  ${}_{84}^{210}{Po}$  và hạt nhân X. Biết hạt nhân X sinh ra được giữ lại hoàn toàn trong mẫu. Tại thời điểm $t_1$, tỉ số giữa số hạt nhân X trong mẫu và số hạt nhân  ${}_{84}^{210}{Po}$  còn lại là 3. Tại thời điểm $t_2=4t_1$, tỉ số giữa số hạt nhân X trong mẫu và số hạt nhân  ${}_{84}^{210}{Po}$ còn lại là 5. Tỉ số giữa số hạt nhân  ${}_{84}^{210}{Po}$  và số hạt nhân X ban đầu là bao nhiêu? (làm tròn kết quả đến chữ số hàng phần mười)."
+  }
+ },
+ {
+  "id": 573612,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Lũy thừa viết trơn \"10-8\", \"x.10-10\" (đọc thành phép trừ), \"β-\"; \"chữ số phần trăm\" thiếu chữ \"hàng\".",
+  "moi": {
+   "question": "Trong một phòng thí nghiệm hạt nhân, các nhà khoa học sử dụng đồng vị bền  ${}_{25}^{55}{Mn}$  để nghiên cứu sự phân rã hạt nhân. Họ tiến hành chiếu một chùm nơtron vào một mẫu mangan  ${}_{25}^{55}{Mn}$  để tạo ra đồng vị phóng xạ  ${}_{25}^{56}{Mn}$ . Sau khi quá trình bắn phá hoàn tất, tỉ lệ giữa số nguyên tử  ${}_{25}^{56}{Mn}$  so với  ${}_{25}^{55}{Mn}$  là $10^{-8}$. Đồng vị  ${}_{25}^{56}{Mn}$  có chu kỳ bán rã là 2,5 giờ và phát ra tia $\\beta^-$ được ứng dụng trong y học để đo lường liều phóng xạ. Sau 15 giờ kể từ khi quá trình bắn phá kết thúc, tỉ số giữa nguyên tử của hai loại hạt trên là $x\\cdot 10^{-10}$. Giá trị của x là bao nhiêu? (làm tròn kết quả đến chữ số hàng phần trăm)."
+  }
+ },
+ {
+  "id": 574044,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu B, D \"λ^{-et}\", \"λ^{et}\" là hàm bịa không ai nhầm, D còn lỗi \"N0\"; thay bằng số đã phân rã và nhầm λ với chu kì.",
+  "moi": {
+   "options": [
+    "$N=N_0e^{\\lambda t}$.",
+    "$N=N_0\\left(1-e^{-\\lambda t}\\right)$.",
+    "$N=N_0e^{-\\lambda t}$.",
+    "$N=N_0e^{-t/\\lambda}$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: số hạt nhân còn lại giảm theo hàm mũ $N=N_0e^{-\\lambda t}$; tại $t=0$ có $N=N_0$ và $N$ giảm dần khi $t$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($N_0e^{\\lambda t}$) có số mũ dương nên $N$ tăng theo thời gian, trái với bản chất phân rã. B ($N_0(1-e^{-\\lambda t})$) là số hạt nhân đã phân rã, không phải số còn lại. D ($N_0e^{-t/\\lambda}$) nhầm $\\lambda$ với chu kì, đặt $\\lambda$ ở mẫu của số mũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Số mũ dương làm số hạt tăng theo thời gian, trái với phân rã.",
+    "B": "Đây là số hạt nhân đã phân rã, không phải số còn lại.",
+    "D": "Nhầm λ với thời gian, đặt λ ở mẫu của số mũ."
+   }
+  }
+ },
+ {
+  "id": 575018,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước m0/2³; nhiễu là đếm sai số chu kì (2, 4, 5 chu kì), bốn phương án cùng dạng phân số."
+ },
+ {
+  "id": 575950,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải gán nhãn sai (\"d) sai\" rồi tính λ khớp ý d Đúng, \"c) đúng\" cho ý c Sai) và đảo thứ tự c–d; \"29,6kBq\" dính số.",
+  "moi": {
+   "question": "Cảm biến báo khói ion hoá (Hình vẽ) sử dụng đồng vị phóng xạ  $\\alpha$  Americium  ${}_{95}^{241}Am$  với chu kì bán rã 432,6 năm, lấy một năm bằng 365,25 ngày. Một lượng nhỏ  ${}_{95}^{241}Am$  được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hoá không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion ở đó sẽ kết hợp với những phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện có cường độ giảm đến một mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo kêu lên. Để đảm bảo an toàn cho người sử dụng, độ phóng xạ tối đa của<br>lượng  ${}_{95}^{241}Am$  đặt trong cảm biến là  29,6 kBq . Cảm biến sẽ ngừng hoạt động ngay sau khi độ phóng xạ của lượng  ${}_{95}^{241}Am$  còn lại chỉ bằng 68 Bq .<br>Hình vẽ - Cảm biến báo khói<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045367423-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ $H=H_0\\cdot 2^{-t/T}$, $\\lambda=\\dfrac{\\ln 2}{T}$ với $T=432{,}6\\cdot 365{,}25\\cdot 86400\\approx 1{,}365\\cdot 10^{10}$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $\\dfrac{68}{29600}=2^{-t/432{,}6}$ nên $t=432{,}6\\log_2\\dfrac{29600}{68}\\approx 3792$ năm, chứ không phải 4200 năm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phân rã $\\alpha$ làm $A$ giảm 4 và $Z$ giảm 2: ${}_{95}^{241}Am\\rightarrow{}_{93}^{237}Np+{}_2^4\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $m_0=\\dfrac{H_0 A}{\\lambda N_A}=\\dfrac{29600\\cdot 241}{5{,}08\\cdot 10^{-11}\\cdot 6{,}02\\cdot 10^{23}}\\approx 2{,}33\\cdot 10^{-7}$ g, chứ không phải $0{,}013\\cdot 10^{-3}$ g.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\lambda=\\dfrac{\\ln 2}{1{,}365\\cdot 10^{10}}\\approx 5{,}08\\cdot 10^{-11}\\ \\text{s}^{-1}$.</p>"
+  }
+ },
+ {
+  "id": 575958,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh FDG trong chụp PET, tính lại √2 − 1 ≈ 41,4% khớp, đề ghi yêu cầu làm tròn."
+ },
+ {
+  "id": 578824,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Hình kèm là ảnh phòng ngủ không liên quan; đề mất kí hiệu α (\"phân rã ,\", \"hạt  được\"). Đáp số 7,58 tính lại đúng."
+ },
+ {
+  "id": 579731,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tỉ số đã phân rã/còn lại bằng 3 → t = 2T; nhiễu 3T và T·log₂3 (nhầm N0/N = 3) là lỗi thật."
+ },
+ {
+  "id": 580326,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý a, c, d viết số kiểu \"1. ${10}^{-6}$\", \"7,4. ${10}^9$\" tách rời, ý c thiếu dấu chấm và nói \"lượng … là … Bq\".",
+  "moi": {
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của ${}_{53}^{131}I$ là $\\lambda=1{,}0\\cdot 10^{-6}\\ \\text{s}^{-1}$.",
+     "answer": true
+    },
+    {
+     "text": "Khi một hạt nhân  ${}_{53}^{131}I$  phóng xạ  $\\beta^-$ ,  sản phẩm phân rã là một hạt nhân có 54 proton và 54 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Một bệnh nhân được điều trị bằng liều ${}_{53}^{131}I$ có độ phóng xạ $7{,}4\\cdot 10^9$ Bq. Sau 12 ngày, độ phóng xạ của lượng ${}_{53}^{131}I$ còn lại trong cơ thể bệnh nhân là $2{,}62\\cdot 10^9$ Bq.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng ${}_{53}^{131}I$ trong liều có độ phóng xạ $7{,}4\\cdot 10^9$ Bq là $2{,}52\\cdot 10^{-6}$ g.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 581830,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Ý c (I-131 tích tụ tuyến giáp gây ung thư) là kiến thức sinh học, ngoài Vật lí 12; thay bằng ý tính độ phóng xạ sau 2T để có 2 đúng 2 sai.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Hằng số phóng xạ của  ${}_{53}^{131}I$ là  $\\lambda =1.{10}^{-6} s^{-1}$ .",
+     "answer": true
+    },
+    {
+     "text": "Số proton của đồng vị phóng xạ  ${}_{53}^{131}I$  là 53.",
+     "answer": true
+    },
+    {
+     "text": "Sau 16,04 ngày, độ phóng xạ của ${}_{53}^{131}I$ trong sữa bò tại trang trại giảm còn 1425 Bq/lít.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian để sữa bò tại trang trại đạt mức an toàn cho phép là 20 ngày đêm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$T=8{,}02$ ngày; $H_0=2850$ Bq/lít; ngưỡng an toàn 185 Bq/lít. Định luật phóng xạ: $H=H_0\\cdot 2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{0{,}693}{8{,}02\\cdot 86400}\\approx 1\\cdot 10^{-6}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Kí hiệu ${}_{53}^{131}I$ có số hiệu nguyên tử $Z=53$ nên hạt nhân có 53 proton.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $16{,}04$ ngày $=2T$ nên $H=\\dfrac{2850}{2^2}=712{,}5$ Bq/lít, chứ không phải 1425 Bq/lít (đó là giá trị sau một chu kì).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $185=2850\\cdot 2^{-t/8{,}02}$ nên $t=8{,}02\\log_2\\dfrac{2850}{185}\\approx 31{,}6$ ngày, chứ không phải 20 ngày.</p>",
+   "distractorNotes": {
+    "2": "16,04 ngày là 2 chu kì nên độ phóng xạ còn 1/4, không phải 1/2.",
+    "3": "Giải phương trình mũ được khoảng 31,6 ngày, không phải 20 ngày."
+   }
+  }
+ },
+ {
+  "id": 581836,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Đề không cho chu kì bán rã Po-210 (lời giải dùng 138 ngày) nên học sinh không tính được 828/T; cần thầy quyết thêm dữ kiện."
+ },
+ {
+  "id": 584227,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 2000, 2024, 2500 là năm bịa; \"$28 năm$\", \"$50 kBq$\" để chữ Việt trong công thức; thay nhiễu bằng lỗi dùng lg, ln, giảm tuyến tính.",
+  "moi": {
+   "question": "Đồng vị phóng xạ ${}^{137}\\text{Cs}$ thoát ra từ sự cố nhà máy điện hạt nhân Chernobyl năm 1986 có chu kì bán rã 28 năm. Ngay sau sự cố, độ phóng xạ do ${}^{137}\\text{Cs}$ tại một vùng cách nhà máy 30 km đo được là 50 kBq trên mỗi mét vuông. Độ phóng xạ này giảm còn 1 kBq trên mỗi mét vuông vào năm",
+   "options": [
+    "2034.",
+    "2041.",
+    "2096.",
+    "2144."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo định luật phóng xạ $H=H_0\\cdot 2^{-t/T}$ nên $t=T\\log_2\\dfrac{H_0}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$t=28\\log_2 50\\approx 28\\cdot 5{,}64\\approx 158$ năm; năm cần tìm là $1986+158=2144$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (2034) dùng $\\lg 50$ thay cho $\\log_2 50$: $t=28\\lg 50\\approx 48$ năm. B (2041) coi độ phóng xạ giảm đều 25 kBq mỗi chu kì: $t=28\\cdot\\dfrac{49}{25}\\approx 55$ năm. C (2096) dùng $\\ln 50$ thay cho $\\log_2 50$: $t=28\\ln 50\\approx 110$ năm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng lg 50 thay cho log₂ 50 khi giải phương trình mũ.",
+    "B": "Coi độ phóng xạ giảm tuyến tính, mỗi chu kì mất 25 kBq.",
+    "C": "Dùng ln 50 thay cho log₂ 50 khi giải phương trình mũ."
+   }
+  }
+ },
+ {
+  "id": 585118,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết \"$234g {}_{53}^{131}I$\" dính số với đơn vị và kí hiệu trong cùng công thức; phương án giữ nguyên.",
+  "moi": {
+   "question": "Ban đầu có 234 g ${}_{53}^{131}I$ nguyên chất với chu kì bán rã là 8 ngày. Sau 24 ngày thì khối lượng  ${}_{53}^{131}I$  còn lại trong mẫu là"
+  }
+ },
+ {
+  "id": 587106,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 18,75%, 21%, 15,6% không ứng lỗi tính nào; lời giải hỏng (\"2^{-t♀}\"). Thay nhiễu bằng chia tổng ban đầu, tỉ số Co60/Co59, đếm 2 chu kì.",
+  "moi": {
+   "options": [
+    "9,4%.",
+    "37,5%.",
+    "42,9%.",
+    "27,3%."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ ${}^{60}$Co phân rã, ${}^{59}$Co bền nên số hạt ${}^{59}$Co không đổi. Gọi tổng số nguyên tử coban ban đầu là $N$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{15{,}9}{5{,}3}=3$ nên ${}^{60}$Co còn $0{,}75N\\cdot 2^{-3}\\approx 0{,}0938N$; ${}^{59}$Co vẫn là $0{,}25N$.</p><p class=\"text-base leading-relaxed my-2\">Phần trăm ${}^{60}$Co trong coban còn lại: $\\dfrac{0{,}0938N}{0{,}0938N+0{,}25N}\\approx 0{,}273=27{,}3\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (9,4%) chia cho tổng số nguyên tử coban ban đầu thay vì tổng còn lại. B (37,5%) là tỉ số ${}^{60}$Co trên ${}^{59}$Co, không phải trên tổng. C (42,9%) đếm 2 chu kì thay vì 3: $\\dfrac{0{,}1875}{0{,}1875+0{,}25}\\approx 42{,}9\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chia cho tổng số nguyên tử coban ban đầu, quên rằng Co-60 đã phân rã bớt.",
+    "B": "Lấy tỉ số Co-60 trên Co-59 thay vì trên tổng coban còn lại.",
+    "C": "Đếm 2 chu kì bán rã thay vì 3 chu kì."
+   }
+  }
+ },
+ {
+  "id": 589485,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu vận dụng cao Po–Pb có Pb ban đầu, tính lại x ≈ 0,154 khớp A; đề dài nhưng mọi dữ kiện đều dùng."
+ },
+ {
+  "id": 590942,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ra-226 sau 3 chu kì còn 1,25 g; nhiễu ứng với 1, 2, 4 chu kì, cờ năm lịch sử là bắt nhầm số 4800 năm."
+ },
+ {
+  "id": 592546,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý c (1,8.10⁻⁴ g) và d (V = 5 lít) bị chấm Sai trong khi tính được 1,82.10⁻⁴ g và 5,05 lít — sai do làm tròn, không dứt khoát."
+ },
+ {
+  "id": 594385,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đặt hai số hạt bằng nhau, 2^{t/6} = 4 → 12 ngày; đề ghi đơn vị ngày, đáp số nguyên."
+ },
+ {
+  "id": 595377,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Giải lại tỉ số (1−e^{−2λ})/(1−e^{−17λ}) = 0,2 được λ ≈ 0,081 s⁻¹ khớp A; lời giải có phép kiểm số cho từng nhiễu."
+ },
+ {
+  "id": 595387,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải mất dấu suy ra giữa hai biểu thức, dòng log₂ lồng ngoặc kép, thiếu dòng \"Đáp số\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân Po phân rã $\\alpha$ tạo một hạt nhân He, nên số hạt He tạo thành bằng số hạt Po đã phân rã: $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{m_0}{A}N_A=\\dfrac{2{,}1}{210}\\cdot 6{,}02\\cdot 10^{23}=6{,}02\\cdot 10^{21}$ hạt; $\\Delta N=0{,}0084\\cdot 6{,}02\\cdot 10^{23}\\approx 5{,}06\\cdot 10^{21}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$1-2^{-t/T}=\\dfrac{\\Delta N}{N_0}=0{,}84$ nên $2^{-365/T}=0{,}16$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{365}{\\log_2(1/0{,}16)}\\approx\\dfrac{365}{2{,}644}\\approx 138$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 138 ngày.</p>"
+  }
+ },
+ {
+  "id": 598415,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "40 mg còn 10 mg sau 2T = 20 giờ; đề hỏi \"mấy giờ\" đã nêu đơn vị, cờ thiếu đơn vị bắt nhầm."
+ },
+ {
+  "id": 601192,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Chính tả \"iotdine\", ngắt dòng giữa câu, \"β-\" viết trơn; đáp số 6,25 chính xác nên không cần câu làm tròn.",
+  "moi": {
+   "question": "Để điều trị ung thư tuyến giáp, bác sĩ đã đưa một liều dược chất phóng xạ chứa 25 mg iodine  ${}_{53}^{131}I$  vào cơ thể một bệnh nhân. Biết rằng iodine  ${}_{53}^{131}I$  là chất phóng xạ $\\beta^-$ có chu kỳ bán rã là 8 ngày. Khối lượng iodine ${}_{53}^{131}I$ còn lại trong cơ thể bệnh nhân này sau 16 ngày kể từ khi được điều trị là bao nhiêu mg?"
+  }
+ },
+ {
+  "id": 605169,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Pin C-14: 4 ý phân rã β⁻, λ (nhiễu 1,2·10⁻⁴ là λ theo năm⁻¹), khối lượng 2,24 mg, giảm 1,44% — tính lại khớp, 2 đúng 2 sai."
+ },
+ {
+  "id": 605996,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "m0 = 8·2,24 = 17,92 g; nhiễu ứng với 1, 2, 4 chu kì, bốn phương án cùng dạng."
+ },
+ {
+  "id": 606041,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có lỗi gõ \"trong nà y\"; lời giải một dòng với \"12.265,25\" sai số và dấu nhân kiểu dấu chấm, thiếu dòng \"Đáp số\".",
+  "moi": {
+   "question": "Hình bên mô tả sơ đồ hoạt động đơn giản hóa của cảm biến báo khói ion hóa. Nguồn phóng xạ  $\\alpha$  americium  ${}_{95}^{241}Am$  có hằng số phóng xạ  $5,081.10^{−11} s^{−1}$  được đặt giữa hai bản kim loại kết nối với một pin. Các hạt  $\\alpha$  phóng ra làm ion hóa không khí giữa hai bản kim loại, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong đó sẽ kết hợp với những phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện chạy giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt chuông báo cháy. Sau khi sử dụng 12 năm, độ phóng xạ của nguồn americium  ${}_{95}^{241}Am$  trong cảm biến giảm đi bao nhiêu phần trăm so với độ phóng xạ ban đầu lúc mới mua (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045747008-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo định luật phóng xạ $H=H_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">$t=12\\cdot 365{,}25\\cdot 86400\\approx 3{,}787\\cdot 10^{8}$ s nên $\\lambda t=5{,}081\\cdot 10^{-11}\\cdot 3{,}787\\cdot 10^{8}\\approx 0{,}0192$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H}{H_0}=e^{-0{,}0192}\\approx 0{,}981$ nên độ phóng xạ giảm $1-0{,}981=0{,}019=1{,}9\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,9 (%).</p>"
+  }
+ },
+ {
+  "id": 608049,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Phương án C, D là \"25 năm\", \"50 năm\" (đơn vị thời gian) lạc cấu trúc với A, B; thay bằng lỗi bỏ ln2 và đọc nhầm T = 50 năm.",
+  "moi": {
+   "options": [
+    "$8{,}8\\cdot 10^{-10}\\ \\text{s}^{-1}$.",
+    "$0{,}028\\ \\text{s}^{-1}$.",
+    "$1{,}3\\cdot 10^{-9}\\ \\text{s}^{-1}$.",
+    "$4{,}4\\cdot 10^{-10}\\ \\text{s}^{-1}$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ $\\lambda=\\dfrac{\\ln 2}{T}$; đọc $T$ trên đồ thị là thời gian khối lượng giảm còn một nửa.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng giảm từ 100 g còn 50 g tại $t=25$ năm nên $T=25\\cdot 365\\cdot 86400\\approx 7{,}88\\cdot 10^{8}$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{\\ln 2}{7{,}88\\cdot 10^{8}}\\approx 8{,}8\\cdot 10^{-10}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($0{,}028$) là $\\dfrac{\\ln 2}{25}$, chưa đổi năm ra giây. C ($1{,}3\\cdot 10^{-9}\\ \\text{s}^{-1}$) bỏ $\\ln 2$, lấy $\\lambda=\\dfrac{1}{T}$. D ($4{,}4\\cdot 10^{-10}\\ \\text{s}^{-1}$) đọc nhầm $T=50$ năm (lúc khối lượng còn 25 g).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy ln2/25 nhưng chưa đổi 25 năm ra giây.",
+    "C": "Bỏ ln 2, lấy hằng số phóng xạ bằng 1/T.",
+    "D": "Đọc nhầm chu kì bán rã 50 năm (lúc còn 25 g)."
+   }
+  }
+ },
+ {
+  "id": 612022,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B10"
+  ],
+  "ly_do": "Kí hiệu ghi sai số hiệu ${}_{58}^{131}I$ (iod có Z = 53), \"đồng vi\"; câu làm tròn \"một chữ số thập phân\" chưa theo mẫu đề Bộ.",
+  "moi": {
+   "question": "Với xạ hình tuyến giáp, người ta dùng đồng vị ${}_{53}^{131}I$ , là chất phóng xạ beta và có chu kì bán rã là 8 ngày. Bệnh nhân dùng biện pháp xạ hình cần cách li 7 ngày và người chăm bệnh nhân nên đứng xa 2 m khi không cần thiết. Sau 7 ngày thì số phân rã trong mỗi giây của hạt nhân ${}_{53}^{131}I$  đã giảm bao nhiêu phần trăm so với lúc đầu? (làm tròn kết quả đến chữ số hàng phần mười)"
+  }
+ }
+]
