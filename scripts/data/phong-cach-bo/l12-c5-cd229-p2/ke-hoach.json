@@ -1,0 +1,155 @@
+{
+ "chac": [
+  {
+   "id": 1550766,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đ–S 2Đ+2S, nội dung đúng; lời giải gộp một câu không chia theo từng ý a)–d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Định luật phóng xạ và chu kì bán rã",
+    "question": "Một mẫu chất phóng xạ có chu kì bán rã $T$, hằng số phóng xạ $\\lambda$; ban đầu có $N_0$ hạt nhân, khối lượng $m_0$, độ phóng xạ $H_0$.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Khối lượng chất phóng xạ còn lại sau thời gian $t$ là $m_t = m_0\\,2^{-t/T}$.",
+      "answer": true
+     },
+     {
+      "text": "Số hạt nhân đã phân rã sau thời gian $t$ là $\\Delta N = N_0\\,2^{-t/T}$.",
+      "answer": false
+     },
+     {
+      "text": "Độ phóng xạ sau thời gian $t$ là $H_t = H_0\\,e^{-\\lambda t}$.",
+      "answer": true
+     },
+     {
+      "text": "Sau thời gian $2T$, số hạt nhân đã phân rã bằng $25\\%$ số hạt ban đầu.",
+      "answer": false
+     }
+    ],
+    "explanation": "$N$, $m$, $H$ cùng giảm theo $2^{-t/T} = e^{-\\lambda t}$; phần đã phân rã là $N_0(1-2^{-t/T})$, sau $2T$ đã phân rã $75\\%$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Không thể coi là sai vì khối lượng chất mẹ tỉ lệ với số hạt nhân nên giảm cùng quy luật $2^{-t/T}$.",
+     "1": "Không thể coi là đúng vì $N_0\\,2^{-t/T}$ là số hạt còn lại; số đã phân rã là $N_0(1-2^{-t/T})$.",
+     "2": "Không thể coi là sai vì $2^{-t/T}$ và $e^{-\\lambda t}$ là một khi $\\lambda = \\ln 2/T$.",
+     "3": "Không thể coi là đúng vì $25\\%$ là phần còn lại sau $2T$; phần đã phân rã là $75\\%$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Định luật phóng xạ và chu kì bán rã",
+    "question": "Một mẫu chất phóng xạ có chu kì bán rã $T$, hằng số phóng xạ $\\lambda$; ban đầu có $N_0$ hạt nhân, khối lượng $m_0$, độ phóng xạ $H_0$.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Khối lượng chất phóng xạ còn lại sau thời gian $t$ là $m_t = m_0\\,2^{-t/T}$.",
+      "answer": true
+     },
+     {
+      "text": "Số hạt nhân đã phân rã sau thời gian $t$ là $\\Delta N = N_0\\,2^{-t/T}$.",
+      "answer": false
+     },
+     {
+      "text": "Độ phóng xạ sau thời gian $t$ là $H_t = H_0\\,e^{-\\lambda t}$.",
+      "answer": true
+     },
+     {
+      "text": "Sau thời gian $2T$, số hạt nhân đã phân rã bằng $25\\%$ số hạt ban đầu.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khối lượng chất phóng xạ tỉ lệ với số hạt nhân nên cũng giảm theo $2^{-t/T}$: $m_t=m_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $N_0\\cdot2^{-t/T}$ là số hạt nhân còn lại; số đã phân rã là $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Vì $\\lambda=\\dfrac{\\ln2}{T}$ nên $2^{-t/T}=e^{-\\lambda t}$, do đó $H_t=H_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Sau $2T$ còn lại $\\dfrac{1}{4}=25\\%$, đã phân rã $75\\%$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: a) Đ, b) S, c) Đ, d) S.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Không thể coi là sai vì khối lượng chất mẹ tỉ lệ với số hạt nhân nên giảm cùng quy luật $2^{-t/T}$.",
+     "1": "Không thể coi là đúng vì $N_0\\,2^{-t/T}$ là số hạt còn lại; số đã phân rã là $N_0(1-2^{-t/T})$.",
+     "2": "Không thể coi là sai vì $2^{-t/T}$ và $e^{-\\lambda t}$ là một khi $\\lambda = \\ln 2/T$.",
+     "3": "Không thể coi là đúng vì $25\\%$ là phần còn lại sau $2T$; phần đã phân rã là $75\\%$."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550769,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đ–S 2Đ+2S, nội dung đúng; lời giải gộp một câu không chia theo từng ý a)–d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Định luật phóng xạ và chu kì bán rã",
+    "question": "Trong y học dùng mẫu $^{24}_{11}\\text{Na}$ phóng xạ $\\beta^-$ với chu kì bán rã $T = 15$ giờ; ban đầu mẫu có $N_0$ hạt nhân và độ phóng xạ $H_0$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Hạt nhân con tạo thành là $^{24}_{12}\\text{Mg}$.",
+      "answer": true
+     },
+     {
+      "text": "Sau 45 giờ, số hạt nhân Na còn lại bằng $N_0/8$.",
+      "answer": true
+     },
+     {
+      "text": "Sau 45 giờ, độ phóng xạ của mẫu còn bằng $H_0/3$.",
+      "answer": false
+     },
+     {
+      "text": "Hằng số phóng xạ của Na-24 có đơn vị là giây (s).",
+      "answer": false
+     }
+    ],
+    "explanation": "Phân rã $\\beta^-$ giữ $A$, tăng $Z$ thành Mg-24; 45 giờ $= 3T$ nên $N$ và $H$ đều chia cho $2^3 = 8$; $\\lambda = \\ln 2/T$ có đơn vị $1/\\text{s}$.",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "Không thể coi là sai vì phân rã $\\beta^-$ giữ $A = 24$ và tăng $Z$ từ 11 lên 12, tức là magie.",
+     "1": "Không thể coi là sai vì $45/15 = 3$ chu kì, nên số hạt còn lại là $N_0/2^3$.",
+     "2": "Không thể coi là đúng vì $H$ giảm theo $2^{-t/T}$, sau 3 chu kì còn $H_0/8$, không giảm tuyến tính.",
+     "3": "Không thể coi là đúng vì $\\lambda = \\ln 2/T$ là nghịch đảo thời gian, đơn vị $1/\\text{s}$."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Định luật phóng xạ và chu kì bán rã",
+    "question": "Trong y học dùng mẫu $^{24}_{11}\\text{Na}$ phóng xạ $\\beta^-$ với chu kì bán rã $T = 15$ giờ; ban đầu mẫu có $N_0$ hạt nhân và độ phóng xạ $H_0$.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Hạt nhân con tạo thành là $^{24}_{12}\\text{Mg}$.",
+      "answer": true
+     },
+     {
+      "text": "Sau 45 giờ, số hạt nhân Na còn lại bằng $N_0/8$.",
+      "answer": true
+     },
+     {
+      "text": "Sau 45 giờ, độ phóng xạ của mẫu còn bằng $H_0/3$.",
+      "answer": false
+     },
+     {
+      "text": "Hằng số phóng xạ của Na-24 có đơn vị là giây (s).",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phân rã $\\beta^-$ giữ số khối $A=24$, tăng $Z$ từ 11 lên 12: hạt nhân con là $^{24}_{12}\\text{Mg}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $45$ giờ $=3T$ nên số hạt còn lại $\\dfrac{N_0}{2^3}=\\dfrac{N_0}{8}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Độ phóng xạ giảm cùng quy luật với số hạt: sau $3T$ còn $\\dfrac{H_0}{8}$, không phải $\\dfrac{H_0}{3}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\lambda=\\dfrac{\\ln2}{T}$ có đơn vị $\\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: a) Đ, b) Đ, c) S, d) S.</p>",
+    "theorySection": 4,
+    "distractorNotes": {
+     "0": "Không thể coi là sai vì phân rã $\\beta^-$ giữ $A = 24$ và tăng $Z$ từ 11 lên 12, tức là magie.",
+     "1": "Không thể coi là sai vì $45/15 = 3$ chu kì, nên số hạt còn lại là $N_0/2^3$.",
+     "2": "Không thể coi là đúng vì $H$ giảm theo $2^{-t/T}$, sau 3 chu kì còn $H_0/8$, không giảm tuyến tính.",
+     "3": "Không thể coi là đúng vì $\\lambda = \\ln 2/T$ là nghịch đảo thời gian, đơn vị $1/\\text{s}$."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}
