@@ -30,6 +30,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - **Ôn 5 phút (25/11)**: cả 2 migration đã chạy; 81 bài có thẻ + dòng ở /lop-hoc đã vào main, CHƯA deploy (chi tiết `docs/memory/project_thachlab_on_5_phut.md`).
 - Gọi tên ngẫu nhiên (26/11): 2 migration đã chạy bằng `db query -f` (chưa log, chưa gen-database-doc), đã deploy; chưa thử bằng GV với lớp thật.
 - **Giọng văn thông báo lỗi (1/12)**: `20261201120000_giong_van_thong_bao_loi` CHƯA CHẠY — đổi chuỗi raise exception sang ngôi thứ ba (không đổi logic); rollback `perf/rollback/20261201120000_*.down.sql`.
+- **Lời giải ngân hàng không bị đề chép đè (5/12)**: `20261205090000_bank_apply_explanation_fix` CHƯA CHẠY — RPC ghi lời giải/ghi chú nhiễu vào ngân hàng + bản sao đề; rollback `perf/rollback/20261205090000_*.down.sql`.
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
