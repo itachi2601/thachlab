@@ -35,8 +35,8 @@ Phải sửa trước khi đưa lên (đợt sửa 2, giao phiên giao diện):
 1. **Đợt sửa 2** (phiên giao diện, nhánh `claude/trinh-chieu-chu-video-2a3ae9`): sửa mục 1–7, chụp lại `sau-e`, `sau-f`, `sau-d`, kiểm phím trên trang thử.
 2. **Thầy xem 3 clip ngang** (link trong sổ clip) và mở `/dev/trinh-chieu-thu` trên tivi thật: đứng cuối lớp đọc số trên áp kế, phụ đề, 4 lựa chọn; thử bút trình chiếu (PageUp/PageDown), mạng trường (`preload="none"`). Chốt: có dựng cả kho không; clip dày chữ + `bay-*` (chữ 21–28 px) để nguyên hay vẽ lại thân.
 3. **Gộp hai nhánh vào `main`** (phiên Mac: `git merge origin/main` vào nhánh rồi `git push origin HEAD:main`), deploy code. Sau bước này chữ trình chiếu to và khung clip dọc to hơn có hiệu lực cho mọi bài; bản ngang chỉ có ở trang thử.
-4. **Sửa 2 clip hỏng sẵn** `baotoandl2`, `dientruongdeu1` (`_kiem_so()` hỏng do `so_lieu_mau.ghi_chu` trong kho bị ghi đè 3/12).
-5. **Dựng bản ngang cả kho** (251 clip): chạy đêm trong tab terminal, 3–6 tiến trình, ước 3–5 giờ, ~430 MB. Tải bằng `tai-clip-len-storage.mts … --ban ngang --apply`; script ghi đè khối `video` của kho → phải `git checkout -- content/thi-nghiem/<id>.json` ngay sau mỗi lần tải (nên sửa script để `--ban ngang` không đụng kho trước khi chạy hàng loạt). Kiểm HEAD 200 toàn bộ.
+4. ~~Sửa 2 clip hỏng sẵn~~ **XONG 4/12**: `baotoandl2`, `dientruongdeu1` hỏng vì `_kiem_so()` còn đối chiếu chữ `ghi_chu` cũ (kho đổi hợp lệ 27/11 và 28/11 theo cổng mới; KHÔNG phải ghi đè 3/12) → đã sửa assert trong hai file clip, dựng thử dọc + ngang đạt.
+5. **Dựng bản ngang cả kho** (251 clip; lệnh viết sẵn `/usr/bin/python3 scripts/video-thi-nghiem/dung-ngang-ca-kho.py -j 4`, `--dry` xem trước, bỏ qua clip đã có `.ok`, log ở `scripts/logs/`; CHƯA chạy): chạy đêm trong tab terminal, 3–6 tiến trình, ước 3–5 giờ, ~430 MB. Tải bằng `tai-clip-len-storage.mts … --ban ngang --apply`; script ghi đè khối `video` của kho → phải `git checkout -- content/thi-nghiem/<id>.json` ngay sau mỗi lần tải (nên sửa script để `--ban ngang` không đụng kho trước khi chạy hàng loạt). Kiểm HEAD 200 toàn bộ.
 6. **Gắn `video_ngang` vào bài thật**: dữ liệu khung nằm trong HTML bài đã lưu DB (thuộc tính `data-khung`), không đọc từ repo lúc chạy. Mỗi clip: thêm `video_ngang` vào `content/thi-nghiem/video-khung/<tn>.json` → `gan-khung-video.mts --bai <bài> --apply` → `cap-nhat-ly-thuyet.sh <bundle.json> <lesson_id> --chi-video` **sau 22h**, làm theo lô chương, dry-run trước, đọc lại DB. Thử trước một chương (L12 Ch.2 khí lí tưởng) rồi mới làm hết. Hộp video tĩnh không có khung (`tl-video--doc`) không dùng được bản ngang — cần quyết: gắn khung hay thêm thuộc tính riêng.
 7. **Bản chiếu tivi `tren-lop.html`** (skill `ban-chieu-tren-lop`): màn `.vg` đổi sang dùng mp4 ngang khi có; cập nhật skill.
 8. **Quy ước clip soạn mới** (đã ghi vào skill `dung-video-thi-nghiem`): mọi thứ cần thấy vẽ trong y 200..1690, chữ thân ≥ 55 px; dựng luôn cả hai bản.
@@ -68,7 +68,8 @@ Phải sửa trước khi đưa lên (đợt sửa 2, giao phiên giao diện):
 5. Làm tiếp bước 4–8 của "Các bước triển khai" ở trên (dựng kho chạy đêm; ghi DB sau 22h).
 
 **Bẫy đã gặp**
-- `tai-clip-len-storage.mts … --ban ngang --apply` ghi đè khối `video` của JSON kho → `git checkout -- content/thi-nghiem/<id>.json` ngay sau khi tải.
+- `tai-clip-len-storage.mts … --ban ngang --apply` (đã sửa 4/12) CHỈ tải lên `clip/<tn>-<ngày>-ngang.mp4` + bìa và in URL; KHÔNG ghi khối `video` của kho (khối đó là bản dọc đang chạy trong bài). Chưa có trường kho cho bản ngang; chọn khi thầy duyệt dựng cả kho. Không cần `git checkout` nữa.
+- Dựng bằng `/usr/bin/python3` (python Homebrew thiếu numpy).
 - Dữ liệu khung của bài thật nằm trong `data-khung` của HTML lưu DB, không đọc từ repo lúc chạy.
 - Số "% màn hình" phải đo sau khi trừ tiêu đề trang và thanh điều khiển; ước lượng ban đầu (41%) cao hơn thực tế.
 - Phiên nhánh dài dễ chạm hạn mức 5 giờ: yêu cầu commit sau mỗi lỗi sửa xong.

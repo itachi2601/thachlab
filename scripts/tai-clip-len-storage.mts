@@ -98,11 +98,14 @@ console.log(`ảnh bìa: ${bia} · ${Math.round(fs.statSync(bia).size / 1024)} K
 
 const ngay = new Date().toISOString().slice(0, 10).replace(/-/g, "");
 const ban = opt("--ban"); // dựng lại trong cùng ngày: --ban 2 → <tn>-<ngày>-2 (bucket không ghi đè)
+// --ban ngang: bản 16:9 (render.py --ngang) → <tn>-<ngày>-ngang; CHỈ tải lên và in URL, KHÔNG ghi khối `video` của kho
+// (khối đó là bản dọc 9:16 đang chạy trong bài; ghi đè sẽ làm mọi bài đổi sang clip ngang). Chưa có trường kho riêng cho bản ngang.
+const BAN_NGANG = ban === "ngang";
 const ten = `${tn}-${ngay}${ban ? `-${ban}` : ""}`;
 const dich = { mp4: `clip/${ten}.mp4`, bia: `clip/${ten}.webp` };
 console.log(`đích: ${BUCKET}/${dich.mp4} + ${dich.bia}`);
 if (!APPLY) {
-  console.log("(xem thử — thêm --apply để tải lên và ghi kho)");
+  console.log(BAN_NGANG ? "(xem thử — thêm --apply để tải lên; --ban ngang không ghi kho)" : "(xem thử — thêm --apply để tải lên và ghi kho)");
   process.exit(0);
 }
 
@@ -126,6 +129,11 @@ const mp4Url = await tai(file, dich.mp4, "video/mp4");
 const biaUrl = await tai(bia, dich.bia, "image/webp");
 const kt = await fetch(mp4Url, { method: "HEAD" });
 console.log(`✓ đã tải: ${mp4Url} (HEAD ${kt.status})`);
+if (BAN_NGANG) {
+  console.log(`bìa: ${biaUrl}`);
+  console.log("(--ban ngang: không ghi kho — khối `video` của", path.relative(root, khoFile), "giữ nguyên bản dọc)");
+  process.exit(0);
+}
 
 // ---- ghi kho, giữ kiểu thụt lề của file ----
 const raw = fs.readFileSync(khoFile, "utf8");
