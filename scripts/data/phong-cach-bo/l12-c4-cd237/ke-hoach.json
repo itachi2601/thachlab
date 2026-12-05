@@ -732,33 +732,6 @@
    }
   },
   {
-   "id": 382365,
-   "tieu_chi": [
-    "B12"
-   ],
-   "ly_do": "Lời giải mở bằng 'Đáp số 0,06', không có thẻ đoạn chuẩn, số thập phân trong công thức dùng dấu phẩy trần.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": "0,06",
-    "question": "Một sóng điện từ đang truyền tín hiệu từ đài phát đến máy thu. Biết thành phần điện trường và từ trường có cường độ điện trường cực đại là 20 V/m và cảm ứng từ cực đại là 0,15 T. Tại một điểm có sóng điện từ truyền qua, vào thời điểm t thành phần điện trường có độ lớn là 8 V/m thì cảm ứng từ B tại đó có độ lớn là bao nhiêu tesla?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đáp số 0,06</p><p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ pha đồng bộ:</p><p class=\"text-base leading-relaxed my-2\">$\\frac{B}{B_0}=\\frac{E}{E_0}\\Rightarrow \\frac{B}{0,15}=\\frac{8}{20}\\Rightarrow B=0,06T$</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": "0,06",
-    "question": "Một sóng điện từ đang truyền tín hiệu từ đài phát đến máy thu. Biết thành phần điện trường và từ trường có cường độ điện trường cực đại là 20 V/m và cảm ứng từ cực đại là 0,15 T. Tại một điểm có sóng điện từ truyền qua, vào thời điểm t thành phần điện trường có độ lớn là 8 V/m thì cảm ứng từ B tại đó có độ lớn là bao nhiêu tesla?",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ, tại mỗi điểm $\\vec{E}$ và $\\vec{B}$ dao động cùng pha nên $\\dfrac{B}{B_0}=\\dfrac{E}{E_0}$.</p><p class=\"text-base leading-relaxed my-2\">$B=B_0\\cdot\\dfrac{E}{E_0}=0{,}15\\cdot\\dfrac{8}{20}=0{,}06$ T.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,06 T.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 383556,
    "tieu_chi": [
     "B12"
@@ -1182,56 +1155,6 @@
    }
   },
   {
-   "id": 453743,
-   "tieu_chi": [
-    "B3",
-    "B12"
-   ],
-   "ly_do": "Đề dài, xưng 'Em', 'bạn học sinh', nhắc 'v' không có trên hình; lời giải chỉ nói chung chung 'cách bố trí hai mặt sóng' (đã xem hình: X là mặt dao động đứng, Y mặt nằm ngang, khớp đáp án D).",
-   "old": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 3,
-    "options": [
-     "X là cường độ dòng điện $i$, Y là điện tích trên tụ $q$.",
-     "X là cường độ điện trường $\\vec{E}$, Y là cảm ứng từ $\\vec{B}$.",
-     "X là điện tích trên tụ $q$, Y là cường độ dòng điện $i$.",
-     "X là cảm ứng từ $\\vec{B}$, Y là cường độ điện trường $\\vec{E}$."
-    ],
-    "question": "Hình vẽ bên mô tả sự lan truyền của sóng điện từ trong môi trường điện môi mà một học sinh đã vẽ được vào giấy. Trong đó, $v$ là kí hiệu mà học sinh biểu diễn vận tốc truyền sóng và cũng là chỉ chiều truyền của sóng điện từ. Do sơ ý nên học sinh quên kí hiệu các thành phần X và Y. Em hãy chọn đúng tên gọi của các thành phần X và Y mà bạn học sinh còn chưa biểu diễn?<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1789823514677-song-dien-tu-xy.jpg\" alt=\"Sơ đồ sóng điện từ với hai thành phần X, Y chưa ghi nhãn\" class=\"w-full h-auto rounded\" /></div><figcaption>Sóng điện từ lan truyền — hai thành phần X, Y vuông góc nhau</figcaption></figure>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng quy tắc tam diện thuận (quy tắc bàn tay phải mở rộng cho 3 vectơ vuông góc): với chiều truyền sóng và cách bố trí hai mặt sóng trong hình, thành phần X ứng với $\\vec{B}$ và Y ứng với $\\vec{E}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-    "distractorNotes": {
-     "A": "Lẫn đại lượng của mạch dao động ($i$, $q$) với hai thành phần của sóng điện từ.",
-     "B": "Đảo vị trí $\\vec{E}$ và $\\vec{B}$: chưa áp dụng đúng tam diện thuận với chiều $v$.",
-     "C": "Đưa $q$, $i$ của mạch LC vào sóng điện từ thay vì $\\vec{E}$, $\\vec{B}$."
-    },
-    "difficultySource": null
-   },
-   "new": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 3,
-    "options": [
-     "X là cường độ dòng điện $i$, Y là điện tích trên tụ $q$.",
-     "X là cường độ điện trường $\\vec{E}$, Y là cảm ứng từ $\\vec{B}$.",
-     "X là điện tích trên tụ $q$, Y là cường độ dòng điện $i$.",
-     "X là cảm ứng từ $\\vec{B}$, Y là cường độ điện trường $\\vec{E}$."
-    ],
-    "question": "Hình bên mô tả sự lan truyền của một sóng điện từ theo phương truyền sóng đã ghi; hai thành phần X và Y chưa được ghi tên. Tên gọi đúng của X và Y là<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1789823514677-song-dien-tu-xy.jpg\" alt=\"Sơ đồ sóng điện từ với hai thành phần X, Y chưa ghi nhãn\" class=\"w-full h-auto rounded\" /></div><figcaption>Sóng điện từ lan truyền — hai thành phần X, Y vuông góc nhau</figcaption></figure>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ, $\\vec{E}$, $\\vec{B}$ và vận tốc $\\vec{v}$ vuông góc đôi một và theo thứ tự tạo thành tam diện thuận: $\\vec{E}\\times\\vec{B}$ cùng hướng $\\vec{v}$.</p><p class=\"text-base leading-relaxed my-2\">Ở vị trí đầu tiên bên trái hình, mũi tên của X hướng xuống, mũi tên của Y hướng chếch xuống bên trái (ra phía người xem), phương truyền sóng hướng xuống bên phải (ra phía người xem).</p><p class=\"text-base leading-relaxed my-2\">Lấy $\\vec{E}$ theo Y và $\\vec{B}$ theo X thì $\\vec{E}\\times\\vec{B}$ cùng hướng truyền sóng; đổi ngược vai trò thì ra hướng ngược lại. Vậy X là $\\vec{B}$, Y là $\\vec{E}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-    "distractorNotes": {
-     "A": "Lẫn đại lượng của mạch dao động ($i$, $q$) với hai thành phần của sóng điện từ.",
-     "B": "Đảo vị trí $\\vec{E}$ và $\\vec{B}$: chưa áp dụng đúng tam diện thuận với chiều $v$.",
-     "C": "Đưa $q$, $i$ của mạch LC vào sóng điện từ thay vì $\\vec{E}$, $\\vec{B}$."
-    },
-    "difficultySource": null
-   }
-  },
-  {
    "id": 453744,
    "tieu_chi": [
     "B12"
@@ -1275,7 +1198,6 @@
     "distractorNotes": {
      "A": "Không đúng: $f=42$ MHz ứng với $\\lambda\\approx7{,}1$ m, không khớp $\\lambda=5$ m trên hình.",
      "C": "Không đúng: $f=17$ MHz ứng với $\\lambda\\approx17{,}6$ m, không khớp hình.",
-     "D": "Đáp án đúng: đọc $\\lambda=5$ m trên hình nên $f=\\dfrac{c}{\\lambda}=60$ MHz.",
      "B": "Không đúng: $f=50$ MHz ứng với $\\lambda=6$ m, không phải $5$ m."
     },
     "difficultySource": null
@@ -1392,56 +1314,6 @@
    }
   },
   {
-   "id": 457904,
-   "tieu_chi": [
-    "B3",
-    "B11"
-   ],
-   "ly_do": "Đã xem 4 hình: chỉ hình 1 có E×B cùng chiều v; nhưng nhãn 'Hình 1…4' dồn một chỗ, không gắn với từng hình; phương án xếp (4) trước (3).",
-   "old": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 0,
-    "options": [
-     "Hình (1).",
-     "Hình (2).",
-     "Hình (4).",
-     "Hình (3)"
-    ],
-    "question": "Trong các hình sau, hình nào diễn tả đúng phương và chiều của cường độ điện trường $\\vec E$ , cảm ứng từ  $\\vec B$ và tốc độ truyền sóng  $\\vec v$ của một sóng điện từ<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401108618-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401109031-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401109731-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401110673-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ là sóng ngang: $\\vec E$, $\\vec B$, $\\vec v$ đôi một vuông góc và $\\vec v$ cùng chiều $\\vec E\\times\\vec B$. Hình vẽ phối cảnh: trục xiên (nét đứt, đi lên bên phải) biểu diễn hướng đi vào xa người xem.</p><p class=\"text-base leading-relaxed my-2\">Hình 1: $\\vec E$ lên, $\\vec B$ sang phải thì $\\vec E\\times\\vec B$ hướng vào xa người xem, trùng $\\vec v$ (trục xiên hướng xa) nên đúng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì Hình 2: $\\vec E$ lên, $\\vec B$ hướng vào thì $\\vec E\\times\\vec B$ sang trái, nhưng $\\vec v$ sang phải. Sai vì Hình 3: $\\vec E$ hướng vào, $\\vec B$ sang phải thì $\\vec E\\times\\vec B$ hướng xuống, nhưng $\\vec v$ hướng lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì Hình 4: $\\vec E\\times\\vec B$ hướng vào xa, nhưng $\\vec v$ vẽ hướng về phía người xem.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "distractorNotes": {
-     "B": "Đặt sai chiều một trong ba vectơ, không tạo thành tam diện thuận $\\vec E,\\vec B,\\vec v$ theo quy tắc bàn tay.",
-     "C": "Bỏ qua điều kiện $\\vec E,\\vec B,\\vec v$ đôi một vuông góc và đúng thứ tự chiều của tam diện thuận.",
-     "D": "Chỉ để ý phương vuông góc mà quên kiểm tra chiều của $\\vec v$ theo tam diện thuận."
-    },
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 0,
-    "options": [
-     "Hình (1).",
-     "Hình (2).",
-     "Hình (3).",
-     "Hình (4)."
-    ],
-    "question": "Trong các hình sau, hình nào diễn tả đúng phương và chiều của cường độ điện trường $\\vec E$ , cảm ứng từ  $\\vec B$ và tốc độ truyền sóng  $\\vec v$ của một sóng điện từ?<br>Hình 1<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401108618-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình 2<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401109031-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình 3<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401109731-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401110673-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ là sóng ngang: $\\vec E$, $\\vec B$, $\\vec v$ đôi một vuông góc và $\\vec v$ cùng chiều $\\vec E\\times\\vec B$. Hình vẽ phối cảnh: trục xiên (nét đứt, đi lên bên phải) biểu diễn hướng đi vào xa người xem.</p><p class=\"text-base leading-relaxed my-2\">Hình 1: $\\vec E$ lên, $\\vec B$ sang phải thì $\\vec E\\times\\vec B$ hướng vào xa người xem, trùng $\\vec v$ (trục xiên hướng xa) nên đúng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì Hình 2: $\\vec E$ lên, $\\vec B$ hướng vào thì $\\vec E\\times\\vec B$ sang trái, nhưng $\\vec v$ sang phải. Sai vì Hình 3: $\\vec E$ hướng vào, $\\vec B$ sang phải thì $\\vec E\\times\\vec B$ hướng xuống, nhưng $\\vec v$ hướng lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì Hình 4: $\\vec E\\times\\vec B$ hướng vào xa, nhưng $\\vec v$ vẽ hướng về phía người xem.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "distractorNotes": {
-     "B": "Hình 2: $\\vec E\\times\\vec B$ hướng sang trái, ngược chiều $\\vec v$ vẽ sang phải.",
-     "C": "Hình 3: $\\vec E\\times\\vec B$ hướng xuống, ngược chiều $\\vec v$ vẽ hướng lên.",
-     "D": "Hình 4: $\\vec E\\times\\vec B$ hướng vào trong, ngược chiều $\\vec v$ vẽ ra phía người xem."
-    },
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 464203,
    "tieu_chi": [
     "B12"
@@ -1481,7 +1353,7 @@
     ],
     "question": "Khi có sét đánh gần nhà thì tivi trong nhà bị chập chờn. Hiện tượng này cho thấy",
     "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tia sét là dòng điện rất lớn biến thiên nhanh, sinh ra điện từ trường biến thiên lan truyền thành sóng điện từ; sóng này tới ăng-ten tivi gây nhiễu hình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: tivi là máy thu; nhiễu do sóng từ sét truyền tới chứ không do tivi phát ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tia sét là dòng điện rất lớn biến thiên nhanh, sinh ra điện từ trường biến thiên lan truyền thành sóng điện từ; sóng này tới ăng-ten tivi gây nhiễu hình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: sóng điện từ truyền được qua không khí. Sai vì C: sóng điện từ là sóng ngang. Sai vì D: tivi là máy thu; nhiễu do sóng từ sét truyền tới chứ không do tivi phát ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
     "distractorNotes": {
      "B": "Phủ nhận sự truyền sóng điện từ trong không khí, trong khi tivi nhận được nhiễu từ sét.",
      "C": "Nhầm loại sóng: sóng điện từ là sóng ngang, và hiện tượng này không nói về điều đó.",
@@ -1548,34 +1420,6 @@
      }
     ],
     "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Vectơ $\\vec{E}$ và $\\vec{B}$ vuông góc với phương truyền sóng nên sóng điện từ là sóng ngang.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tại mỗi điểm, $E$ và $B$ biến thiên điều hòa cùng tần số và luôn cùng pha với nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sóng điện từ truyền được trong chân không (với tốc độ $c$), chứ không phải không truyền được; đây là điểm khác sóng cơ.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Sóng điện từ truyền năng lượng đi xa, ví dụ ánh sáng Mặt Trời làm nóng mặt đất.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 570419,
-   "tieu_chi": [
-    "B10",
-    "B11"
-   ],
-   "ly_do": "Đề có lỗi 'dấu phấy', hai dấu hỏi, 'B0' ngoài công thức; đáp số 0,6 giữ nguyên.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": "0,6",
-    "question": "Một sóng điện từ truyền qua điểm M trong không gian. Cường độ điện trường và cảm ứng từ tại M biến thiên điều hòa với giá trị cực đại lần lượt là 18 V/m và B0 (T). Khi cường độ điện trường có giá trị bằng 6 V/m thì giá trị của cảm ứng từ bằng 0,2 T. Giá trị B0 bằng bao nhiêu (T)? (viết kết quả làm tròn đến một chữ số sau dấu phấy thập phân)?",
-    "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ, $E$ và $B$ dao động cùng pha nên tại mọi thời điểm $\\frac{E}{E_0} = \\frac{B}{B_0}$.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{6}{18} = \\frac{0{,}2}{B_0}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow B_0 = 0{,}2\\cdot 3 = 0{,}6$ T.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,6 T.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": "0,6",
-    "question": "Một sóng điện từ truyền qua điểm M trong không gian. Cường độ điện trường và cảm ứng từ tại M biến thiên điều hòa với giá trị cực đại lần lượt là 18 V/m và $B_0$. Khi cường độ điện trường có giá trị bằng 6 V/m thì giá trị của cảm ứng từ bằng 0,2 T. Giá trị $B_0$ bằng bao nhiêu tesla (làm tròn kết quả đến chữ số hàng phần mười)?",
-    "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ, $E$ và $B$ dao động cùng pha nên tại mọi thời điểm $\\frac{E}{E_0} = \\frac{B}{B_0}$.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{6}{18} = \\frac{0{,}2}{B_0}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow B_0 = 0{,}2\\cdot 3 = 0{,}6$ T.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,6 T.</p>",
     "difficultySource": "ai"
    }
   },
@@ -1656,46 +1500,6 @@
     "question": "Một máy phát sóng điện từ đang phát sóng theo phương thẳng đứng hướng lên. Biết tại điểm M trên phương truyền vào thời điểm t, vectơ cảm ứng từ B đang có độ lớn cực đại và hướng về hướng Tây. Vào thời điểm đó, vectơ cường độ điện trường E đang có",
     "difficulty": "trung-binh",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Sử dụng quy tắc vặn đinh ốc (hoặc vặn nắp chai). Sóng truyền theo phương thẳng đứng hướng lên cùng chiều tiến của đinh ốc. Khi đó, chiều vặn của đinh ốc là chiều từ hướng Bắc sang hướng Tây cùng chiều quay từ vector cường độ điện trường  $\\vec{E}$  đến vector cảm ứng từ  $\\vec{B}$ .</p><p class=\"text-base leading-relaxed my-2\">Mà vector cảm ứng từ hướng về hướng Tây nên vector cường độ điện trường hướng về hướng Bắc.</p><p class=\"text-base leading-relaxed my-2\">Do cả vector cường độ điện trường  $\\vec{E}$  và vector cảm ứng từ  $\\vec{B}$  đều biến thiên điều hòa theo không gian và thời gian và luôn đồng pha nên khi  $\\vec{B}$  đang có độ lớn cực đại thì  $\\vec{E}$  cũng đang có độ lớn cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 575948,
-   "tieu_chi": [
-    "B3",
-    "B12"
-   ],
-   "ly_do": "Đã xem 4 hình (chỉ hình c có E×B cùng chiều v); nhãn 'Hình a…d' dồn một chỗ không gắn với hình; lời giải nói hình d sai vì 'không vuông góc' — thực ra sai chiều.",
-   "old": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 0,
-    "options": [
-     "Hình c.",
-     "Hình b.",
-     "Hình d.",
-     "Hình a."
-    ],
-    "question": "Trong các hình sau, hình nào diễn tả đúng phương và chiều của cường độ điện trường  $E$ , cảm ứng từ  $B$  và tốc độ truyền sóng  $v$  của một sóng điện từ?<br>Hình a<br>Hình b<br>Hình c<br>Hình d<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366357-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366519-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366686-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366880-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hình a và Hình b sai vì các vectơ không vuông góc với nhau từng đôi một (hình a có  $E$  và  $B$  ngược chiều, hình b có  $E$  và  $B$  cùng chiều).</p><p class=\"text-base leading-relaxed my-2\">Hình d sai về góc độ biểu diễn không gian 3 chiều của các vectơ, vận tốc  $v$  nằm trên cùng một mặt phẳng với</p><p class=\"text-base leading-relaxed my-2\">E và B nhưng góc không đảm bảo tính vuông góc 3 trục.</p><p class=\"text-base leading-relaxed my-2\">Hình c biểu diễn đúng một hệ trục tọa độ 3 chiều vuông góc (tam diện thuận). Xoay đinh ốc (hoặc dùng quy tắc bàn tay phải) từ vectơ  $E$  sang vectơ  $B$  thì chiều tiến của đinh ốc chỉ đúng chiều của vectơ vận tốc truyền sóng  $v$ .</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "ly_thuyet",
-    "type": "multiple_choice",
-    "topic": "Điện từ trường và sóng điện từ",
-    "answer": 0,
-    "options": [
-     "Hình c.",
-     "Hình b.",
-     "Hình d.",
-     "Hình a."
-    ],
-    "question": "Trong các hình sau, hình nào diễn tả đúng phương và chiều của cường độ điện trường  $E$ , cảm ứng từ  $B$  và tốc độ truyền sóng  $v$  của một sóng điện từ?<br>Hình a<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366357-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình b<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366519-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình c<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366686-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Hình d<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045366880-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong sóng điện từ, $\\vec E$, $\\vec B$, $\\vec v$ vuông góc đôi một và $\\vec E\\times\\vec B$ cùng chiều $\\vec v$ (tam diện thuận). Trên hình phối cảnh, mũi tên xiên xuống bên trái hướng ra phía người xem, mũi tên xiên lên bên phải hướng vào trong.</p><p class=\"text-base leading-relaxed my-2\">Hình c: $\\vec E$ hướng lên, $\\vec B$ hướng ra phía người xem thì $\\vec E\\times\\vec B$ hướng sang phải, trùng $\\vec v$ nên đúng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì hình a: $\\vec E$ và $\\vec B$ cùng phương, ngược chiều; hình b: $\\vec E$ và $\\vec B$ cùng phương, cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">Sai vì hình d: $\\vec B$ hướng vào trong nên $\\vec E\\times\\vec B$ hướng sang trái, ngược chiều $\\vec v$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
     "difficultySource": "ai"
    }
   },
