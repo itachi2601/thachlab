@@ -335,7 +335,7 @@
     ],
     "question": "<p class=\"text-base leading-relaxed my-2\">Khi từ thông qua khung dây dẫn có biểu thức $\\Phi=\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ thì trong khung dây xuất hiện một suất điện động cảm ứng có biểu thức $e=E_0\\cos(\\omega t+\\varphi)$. Biết $\\Phi_0,E_0$ và $\\omega$ là các hằng số dương. Giá trị của $\\varphi$ là</p>",
     "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$; đạo hàm của $\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ là $-\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)=E_0\\cos(\\omega t)$, nên $\\varphi=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D cho $e$ cùng pha với $\\Phi$, bỏ qua $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$; A coi $e$ ngược pha $\\Phi$ chỉ vì dấu trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$; đạo hàm của $\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ là $-\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)=E_0\\cos(\\omega t)$, nên $\\varphi=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D cho $e$ cùng pha với $\\Phi$, bỏ qua $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$; A cộng $\\pi$ cho dấu trừ nhưng quên đạo hàm làm lệch thêm $\\dfrac{\\pi}{2}$ (e chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
     "distractorNotes": {
      "A": "Cộng thêm $\\pi$ cho dấu trừ nhưng quên rằng đạo hàm của cos làm pha lệch thêm $\\frac{\\pi}{2}$.",
      "B": "Chỉ đổi $-\\sin$ thành sin bằng cách trừ $\\pi$, quên đổi sin sang cos nên pha còn lệch $\\frac{\\pi}{2}$.",
@@ -438,7 +438,7 @@
     "distractorNotes": {
      "A": "Chỉ đổi dấu pha ban đầu của từ thông, không tính độ lệch pha $\\dfrac{\\pi}{2}$ giữa $e$ và $\\Phi$.",
      "B": "Giữ nguyên pha của từ thông, coi $e$ cùng pha với $\\Phi$ mà quên lấy đạo hàm.",
-     "D": "Coi $e$ sớm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$ nên cộng thay vì trừ."
+     "D": "Đúng độ lớn $\\dfrac{\\pi}{3}$ nhưng sai dấu: coi $e$ sớm pha thay vì trễ pha so với $\\Phi$."
     },
     "difficultySource": null
    }
@@ -770,7 +770,7 @@
     "answer": "8,9",
     "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây kim loại phẳng có diện tích 40 cm² gồm 1000 vòng dây, quay đều với tốc độ 3000 vòng/phút quanh trục vuông góc với đường sức của một từ trường đều có cảm ứng từ 0,01 T. Lấy $\\pi = 3{,}14$. Suất điện động hiệu dụng xuất hiện trong khung dây bằng bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
     "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc đường sức nên $E_0=NBS\\omega$ và $E=\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$S=40$ cm² $=4.10^{-3}$ m²; $\\omega=2\\pi\\cdot\\dfrac{3000}{60}=2\\cdot3{,}14\\cdot50=314$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=1000\\cdot0{,}01\\cdot4.10^{-3}\\cdot314=12{,}56$ V.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{12{,}56}{\\sqrt2}\\approx8{,}9$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8,9 V.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc đường sức nên $E_0=NBS\\omega$ và $E=\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$S=40$ cm² $=4\\cdot10^{-3}$ m²; $\\omega=2\\pi\\cdot\\dfrac{3000}{60}=2\\cdot3{,}14\\cdot50=314$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=1000\\cdot0{,}01\\cdot4\\cdot10^{-3}\\cdot314=12{,}56$ V.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{12{,}56}{\\sqrt2}\\approx8{,}9$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8,9 V.</p>",
     "difficultySource": "ai"
    }
   },
@@ -1073,7 +1073,7 @@
       "answer": true
      }
     ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tần số của suất điện động bằng tần số quay của khung: $f=20$ Hz.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_0=NBS\\omega=200\\cdot0{,}02\\cdot100.10^{-4}\\cdot2\\pi\\cdot20=1{,}6\\pi$ V, chứ không phải $0{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lúc $t=0$ pháp tuyến cùng hướng $\\vec B$ nên từ thông qua một vòng là $\\phi=BS\\cos(40\\pi t)=2.10^{-4}\\cos(40\\pi t)$ Wb, chứ không phải biên độ 2 Wb.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ thông qua cả khung $\\Phi=NBS\\cos(40\\pi t)=0{,}04\\cos(40\\pi t)$ Wb nên $e=-\\Phi'=1{,}6\\pi\\sin(40\\pi t)$ V.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tần số của suất điện động bằng tần số quay của khung: $f=20$ Hz.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_0=NBS\\omega=200\\cdot0{,}02\\cdot100\\cdot10^{-4}\\cdot2\\pi\\cdot20=1{,}6\\pi$ V, chứ không phải $0{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lúc $t=0$ pháp tuyến cùng hướng $\\vec B$ nên từ thông qua một vòng là $\\phi=BS\\cos(40\\pi t)=2\\cdot10^{-4}\\cos(40\\pi t)$ Wb, chứ không phải biên độ 2 Wb.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ thông qua cả khung $\\Phi=NBS\\cos(40\\pi t)=0{,}04\\cos(40\\pi t)$ Wb nên $e=-\\Phi'=1{,}6\\pi\\sin(40\\pi t)$ V.</p>",
     "difficultySource": null
    }
   },
@@ -1100,7 +1100,7 @@
     "answer": "4",
     "question": "<p class=\"text-base leading-relaxed my-2\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/125/1790138767429-mpd-fig39.png\" alt=\"Hình 12.7: a) Dynamo trên xe đạp; b) Cấu tạo của dynamo trên xe đạp\"></p><p class=\"text-base leading-relaxed my-2\">Hình 12.7a mô tả một chiếc dynamo trên xe đạp có đường kính lốp xe là 650 mm đang chuyển động thẳng đều với tốc độ không đổi v so với mặt đường nhựa. Khi bánh xe quay đều, núm dẫn động và nam châm cũng quay theo (Hình 12.7b). Giả thiết tốc độ tương đối của điểm trên núm dẫn động và điểm tiếp xúc với núm trên bánh xe bằng không (không có sự trượt). Cuộn dây dẫn có số vòng dây là $N=1250$ vòng, mỗi vòng có tiết diện $S=2\\,cm^{2}$ và từ trường xuất hiện trong lõi sắt non khi nam châm quay có giá trị trung bình là $B=1,0\\cdot10^{-2}\\,T$. Từ thông qua cuộn dây biến thiên sinh ra dòng điện cảm ứng và thắp sáng bóng đèn với suất điện động cảm ứng trung bình giữa hai đầu cuộn dây dẫn là $1,0\\,V.$ Cho biết đường kính núm dẫn động là 20 mm. Tốc độ chuyển động v của xe đạp bằng bao nhiêu m/s?</p>",
     "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Không trượt nên tốc độ dài của điểm trên núm bằng tốc độ xe: $v=\\omega r$, với $r=10$ mm $=0{,}01$ m là bán kính núm.</p><p class=\"text-base leading-relaxed my-2\">Theo dữ kiện đề, suất điện động giữa hai đầu cuộn dây $|e|=NBS\\omega=NBS\\dfrac{v}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{|e|\\,r}{NBS}=\\dfrac{1{,}0\\cdot0{,}01}{1250\\cdot1{,}0.10^{-2}\\cdot2.10^{-4}}=4$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 m/s.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Không trượt nên tốc độ dài của điểm trên núm bằng tốc độ xe: $v=\\omega r$, với $r=10$ mm $=0{,}01$ m là bán kính núm.</p><p class=\"text-base leading-relaxed my-2\">Theo dữ kiện đề, suất điện động giữa hai đầu cuộn dây $|e|=NBS\\omega=NBS\\dfrac{v}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$v=\\dfrac{|e|\\,r}{NBS}=\\dfrac{1{,}0\\cdot0{,}01}{1250\\cdot1{,}0\\cdot10^{-2}\\cdot2\\cdot10^{-4}}=4$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 m/s.</p>",
     "difficultySource": null
    }
   },
@@ -1641,34 +1641,6 @@
    }
   },
   {
-   "id": 574612,
-   "tieu_chi": [
-    "B10",
-    "B11"
-   ],
-   "ly_do": "Đơn vị kết quả viết 'Vôn', yêu cầu làm tròn 'đến phần nguyên' chưa theo cách ghi của đề Bộ; tự tính 117,8 → 118 khớp.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-    "answer": "118",
-    "question": "Mô hình máy phát điện từ năng lượng sóng biển được cho như hình 6.a. Trong đó máy phát điện được chú thích như hình 6.b. Giả sử stato gồm 500 vòng dây giống nhau, mỗi vòng có diện tích 0,125 m<sup>2</sup>, nam châm điện tạo ra từ trường có cảm ứng từ 0,015 T, hộp tăng tốc đang ở chế độ tăng 40 lần. Người ta quan sát thấy phao nhấp nhô được 11 lần trong 20 s. Suất điện động cực đại của máy phát khi đó là bao nhiêu Vôn (kết quả làm tròn đến phần nguyên)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045332996-hinh-25.jpg\" alt=\"Hình 25\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cực đại của máy phát: $E_0=NBS\\omega$, với $\\omega$ là tốc độ góc của rôto; hộp tăng tốc làm rôto quay nhanh gấp 40 lần nhịp nhấp nhô của phao.</p><p class=\"text-base leading-relaxed my-2\">Phao nhấp nhô 11 lần trong 20 s, giữa 11 lần có 10 khoảng nên đó là 10 chu kì: $T=\\dfrac{20}{10}=2$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega_{phao}=\\dfrac{2\\pi}{T}=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega=40\\omega_{phao}=40\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E_0=500\\cdot0{,}015\\cdot0{,}125\\cdot40\\pi\\approx117{,}8$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 118 V.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-    "answer": "118",
-    "question": "Mô hình máy phát điện từ năng lượng sóng biển được cho như hình 6.a. Trong đó máy phát điện được chú thích như hình 6.b. Giả sử stato gồm 500 vòng dây giống nhau, mỗi vòng có diện tích 0,125 m<sup>2</sup>, nam châm điện tạo ra từ trường có cảm ứng từ 0,015 T, hộp tăng tốc đang ở chế độ tăng 40 lần. Người ta quan sát thấy phao nhấp nhô được 11 lần trong 20 s. Suất điện động cực đại của máy phát khi đó là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045332996-hinh-25.jpg\" alt=\"Hình 25\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cực đại của máy phát: $E_0=NBS\\omega$, với $\\omega$ là tốc độ góc của rôto; hộp tăng tốc làm rôto quay nhanh gấp 40 lần nhịp nhấp nhô của phao.</p><p class=\"text-base leading-relaxed my-2\">Phao nhấp nhô 11 lần trong 20 s, giữa 11 lần có 10 khoảng nên đó là 10 chu kì: $T=\\dfrac{20}{10}=2$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega_{phao}=\\dfrac{2\\pi}{T}=\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\omega=40\\omega_{phao}=40\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E_0=500\\cdot0{,}015\\cdot0{,}125\\cdot40\\pi\\approx117{,}8$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 118 V.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 580783,
    "tieu_chi": [
     "B3",
@@ -1726,7 +1698,7 @@
       "answer": false
      }
     ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Dynamo biến đổi cơ năng thành điện năng, chứ không phải quang năng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nam châm quay làm từ thông qua cuộn dây biến thiên, xuất hiện dòng điện cảm ứng xoay chiều làm đèn sáng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E_0=NBS\\omega\\Rightarrow\\omega=\\dfrac{2{,}0}{2500\\cdot0{,}01\\cdot2.10^{-4}}=400$ rad/s; $v=\\omega r=400\\cdot0{,}01=4$ m/s, chứ không phải 8 m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tốc độ xe đổi thì $\\omega$ đổi, suất điện động và cường độ dòng điện đổi, nên độ sáng của đèn thay đổi.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Dynamo biến đổi cơ năng thành điện năng, chứ không phải quang năng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nam châm quay làm từ thông qua cuộn dây biến thiên, xuất hiện dòng điện cảm ứng xoay chiều làm đèn sáng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E_0=NBS\\omega\\Rightarrow\\omega=\\dfrac{2{,}0}{2500\\cdot0{,}01\\cdot2\\cdot10^{-4}}=400$ rad/s; $v=\\omega r=400\\cdot0{,}01=4$ m/s, chứ không phải 8 m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tốc độ xe đổi thì $\\omega$ đổi, suất điện động và cường độ dòng điện đổi, nên độ sáng của đèn thay đổi.</p>",
     "difficultySource": "ai"
    }
   },
@@ -1973,7 +1945,7 @@
     ],
     "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng quay đều với tốc độ góc $\\omega$ quanh một trục nằm trong mặt phẳng khung và vuông góc với các đường sức của một từ trường đều. Nối hai đầu khung dây với điện trở $R$ tạo thành mạch kín thì dòng điện xoay chiều trong mạch biến thiên theo thời gian với tần số góc</p>",
     "difficulty": "de",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ nên suất điện động $e=-\\Phi'$ biến thiên điều hoà với cùng tần số góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Mạch ngoài chỉ có điện trở: $i=\\dfrac{e}{R+r}$ nên dòng điện cũng biến thiên với tần số góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: mỗi vòng quay của khung ứng với đúng một chu kì của $e$ và $i$, nên không thể là $2\\omega$ hay $3\\omega$; tần số góc hoàn toàn xác định bởi tốc độ quay.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ nên suất điện động $e=-\\Phi'$ biến thiên điều hoà với cùng tần số góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Mạch ngoài chỉ có điện trở: $i=\\dfrac{e}{R}$ nên dòng điện cũng biến thiên với tần số góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: mỗi vòng quay của khung ứng với đúng một chu kì của $e$ và $i$, nên không thể là $2\\omega$ hay $3\\omega$; tần số góc hoàn toàn xác định bởi tốc độ quay.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
     "difficultySource": "ai"
    }
   },
