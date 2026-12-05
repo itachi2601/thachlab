@@ -1,35 +1,6 @@
 {
  "chac": [
   {
-   "id": 673370,
-   "tieu_chi": [
-    "B10",
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đáp số 0,15 Ω đúng (đã xem đồ thị: B giảm 9 mT → 0 từ 0,4 s đến 1 s) nhưng đề không nói làm tròn; số thập phân và phép nhân trong lời giải dùng dấu chấm.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": "0,15",
-    "question": "Một khung dây dẫn kín, phẳng có diện tích  $20 cm^2$ , được đặt trong từ trường có vectơ cảm ứng từ vuông góc với mặt phẳng khung dây. Biết độ lớn cảm ứng từ biến đổi theo thời gian như đồ thị hình bên. Biết cường độ dòng điện cảm ứng trong khung dây trong khoảng thời gian từ  $0,4 s$  đến 1 s đo được là  $0,2 mA.$  Điện trở của khung dây bằng bao nhiêu  $\\Omega$ ?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047100656-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng xuất hiện trong khoảng thời gian từ  $0,4 s$  đến 1 s là:</p><p class=\"text-base leading-relaxed my-2\">$e_c=\\left|\\frac{\\Delta B.S}{\\Delta t}\\right|=\\left|\\frac{\\left(0−9.10^{−3}\\right).20.10^{−4}}{1−0,4}\\right|=3.10^{−5}\\left(V\\right)$</p><p class=\"text-base leading-relaxed my-2\">Điện trở của khung dây:</p><p class=\"text-base leading-relaxed my-2\">$R=\\frac{e_c}{I}=\\frac{3.10^{−5}}{0,2.10^{−3}}=0,15\\left(\\Omega \\right)$</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": "0,15",
-    "question": "Một khung dây dẫn kín, phẳng có diện tích $20\\ \\text{cm}^2$ được đặt trong từ trường có vectơ cảm ứng từ vuông góc với mặt phẳng khung dây. Độ lớn cảm ứng từ biến đổi theo thời gian như đồ thị hình bên. Cường độ dòng điện cảm ứng trong khung dây trong khoảng thời gian từ $0{,}4$ s đến $1$ s đo được là $0{,}2$ mA. Điện trở của khung dây bằng bao nhiêu $\\Omega$ (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047100656-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung vuông góc với $\\vec B$ nên $\\Phi = BS$; theo định luật Faraday $|e_c| = \\dfrac{|\\Delta B|\\,S}{\\Delta t}$, rồi $R = \\dfrac{|e_c|}{I}$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị: từ $0{,}4$ s đến $1$ s, $B$ giảm đều từ $9$ mT về $0$.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = \\dfrac{9\\cdot10^{-3}\\cdot20\\cdot10^{-4}}{1 - 0{,}4} = 3\\cdot10^{-5}\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">$R = \\dfrac{|e_c|}{I} = \\dfrac{3\\cdot10^{-5}}{0{,}2\\cdot10^{-3}} = 0{,}15\\ \\Omega$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,15 Ω.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 673642,
    "tieu_chi": [
     "B3",
@@ -99,46 +70,6 @@
    }
   },
   {
-   "id": 676520,
-   "tieu_chi": [
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đáp án C đúng (đã xem đồ thị: AB nằm ngang nên e_a = 0, BC tăng 3 ô, CD giảm 2 ô trong cùng 1 ô thời gian); đề có dấu chấm lạc; lời giải nói 'AB gần như nằm ngang' sai hình, chưa nêu vì sao A, B, D sai.",
-   "old": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 2,
-    "options": [
-     "$e_a,e_b,e_c$ .",
-     "$e_b,e_c,e_a$ .",
-     "$e_a,e_c,e_b$ .",
-     "$e_c,e_b,e_a$ ."
-    ],
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045242766-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tĐồ thị biểu diễn sự biến thiên của cảm ứng từ  $B$  theo thời gian của một từ trường như hình vẽ. Một khung dây dẫn đặt trong từ trường này sao cho mặt phẳng khung dây vuông góc với  $\\vec{B}$ . Gọi  $e_a,e_b,e_c$ . là độ lớn của các suất điện động cảm ứng xuất hiện trong khung ứng với các đoạn  $AB,BC$  và CD. Xếp theo thứ tự tăng dần của các suất điện động này là",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng tỉ lệ với độ dốc (trị tuyệt đối hệ số góc) của đồ thị B(t): e=S·|ΔB/Δt|.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị: đoạn AB gần như nằm ngang (độ dốc rất nhỏ) ⇒ e_a nhỏ nhất; đoạn CD có độ dốc trung bình ⇒ e_c ở giữa; đoạn BC dốc đứng nhất (ΔB lớn trong Δt ngắn) ⇒ e_b lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Thứ tự tăng dần: e_a, e_c, e_b. Đáp số: chọn C.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 2,
-    "options": [
-     "$e_a,e_b,e_c$ .",
-     "$e_b,e_c,e_a$ .",
-     "$e_a,e_c,e_b$ .",
-     "$e_c,e_b,e_a$ ."
-    ],
-    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045242766-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tĐồ thị biểu diễn sự biến thiên của cảm ứng từ $B$ theo thời gian của một từ trường như hình vẽ. Một khung dây dẫn đặt trong từ trường này sao cho mặt phẳng khung dây vuông góc với $\\vec{B}$. Gọi $e_a$, $e_b$, $e_c$ lần lượt là độ lớn suất điện động cảm ứng xuất hiện trong khung ứng với các đoạn AB, BC và CD. Thứ tự tăng dần của các suất điện động này là",
-    "difficulty": "kho",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung vuông góc với $\\vec B$ nên $|e| = S\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$: suất điện động tỉ lệ với độ dốc của đồ thị $B(t)$.</p><p class=\"text-base leading-relaxed my-2\">Đoạn AB nằm ngang, $B$ không đổi nên $e_a = 0$.</p><p class=\"text-base leading-relaxed my-2\">Đoạn BC và CD cùng kéo dài một ô thời gian; trên BC $B$ tăng 3 ô, trên CD $B$ giảm 2 ô nên $e_b \\gt e_c \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Thứ tự tăng dần: $e_a$, $e_c$, $e_b$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A xếp theo thứ tự các đoạn trên đồ thị chứ không theo độ dốc; B là thứ tự giảm dần; D đặt $e_a = 0$ ở vị trí lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 1475647,
    "tieu_chi": [
     "B11",
@@ -191,35 +122,6 @@
     "question": "Một khung dây phẳng kín gồm 100 vòng dây có diện tích giới hạn $20\\ \\text{cm}^2$. Khung dây đặt trong từ trường đều có độ lớn cảm ứng từ $B = 2{,}4\\cdot10^{-4}$ T. Vectơ cảm ứng từ $\\vec{B}$ hợp với mặt phẳng khung dây một góc $30^\\circ$. Cho từ trường giảm đều đến 0 trong khoảng thời gian $0{,}025$ s. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây trong khoảng thời gian đó là $x\\cdot10^{-4}$ V. Giá trị của $x$ là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045404854-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
     "difficulty": "trung-binh",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $N$ vòng: $\\Phi = NBS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến; $\\vec B$ hợp với mặt phẳng khung $30°$ nên $\\alpha = 60°$. Định luật Faraday: $|e| = \\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = \\dfrac{NS|\\Delta B|\\cos 60°}{\\Delta t} = \\dfrac{100\\cdot 20\\cdot 10^{-4}\\cdot 2{,}4\\cdot 10^{-4}\\cdot 0{,}5}{0{,}025} = 9{,}6\\cdot 10^{-4}$ V (đổi $S = 20\\ \\text{cm}^2 = 2\\cdot 10^{-3}$ m$^2$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x = 9{,}6$.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 1475975,
-   "tieu_chi": [
-    "B10",
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đáp số 8,75 V đúng (đã xem đồ thị: Φ 0,5 → −0,2 Wb trong 0,08 s, rồi −0,2 → 0 trong 0,04 s); đề thiếu đơn vị kết quả và yêu cầu làm tròn; lời giải một dòng không so đoạn thứ hai.",
-   "old": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": "8,75",
-    "question": "Từ thông gửi qua mặt giới hạn của một khung dây dẫn đặt trong từ trường có giá trị biến thiên theo thời gian được mô tả trong đồ thị ở hình bên dưới. Độ lớn cực đại suất điện động cảm ứng xuất hiện trong khung dây là bao nhiêu?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045512481-hinh-20.webp\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị ta thấy, độ dốc càng lớn thì suất điện động càng lớn nên trong khoảng thời gian từ 0 đến 0,08 s suất điện động lớn nhất $e_c={\\left|\\frac{\\Delta \\phi }{\\Delta t}\\right|}_{}=\\left|\\frac{-0,2-0,5}{0,08}\\right|=8,75 V.$</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "short_answer",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": "8,75",
-    "question": "Từ thông qua mặt giới hạn bởi một khung dây dẫn đặt trong từ trường biến thiên theo thời gian như đồ thị ở hình bên. Độ lớn cực đại của suất điện động cảm ứng xuất hiện trong khung dây là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần trăm)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045512481-hinh-20.webp\" alt=\"Hình 20\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e_c| = \\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$: trên mỗi đoạn thẳng của đồ thị $\\Phi(t)$, $|e_c|$ bằng độ dốc của đoạn đó.</p><p class=\"text-base leading-relaxed my-2\">Đoạn $0 \\to 0{,}08$ s: $|e_1| = \\left|\\dfrac{-0{,}2 - 0{,}5}{0{,}08}\\right| = 8{,}75\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đoạn $0{,}08 \\to 0{,}12$ s: $|e_2| = \\left|\\dfrac{0 - (-0{,}2)}{0{,}04}\\right| = 5\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Độ lớn cực đại của suất điện động là $8{,}75$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8,75 V.</p>",
     "difficultySource": "ai"
    }
   },
@@ -749,55 +651,6 @@
    }
   },
   {
-   "id": 1508914,
-   "tieu_chi": [
-    "B12"
-   ],
-   "ly_do": "Đã xem hình (cực S ở dưới, rơi xuống vòng): lúc đầu cùng chiều kim đồng hồ, sau ngược chiều khi nhìn từ trên, đáp án A đúng; lời giải cũ không nêu chiều B tại vòng, không có \"Sai vì\".",
-   "old": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 0,
-    "options": [
-     "Lúc đầu dòng điện cùng kim đồng hồ, khi nam châm xuyên qua đổi chiều ngược kim đồng hồ.",
-     "Lúc đầu dòng điện ngược kim đồng hồ, khi nam châm xuyên qua đổi chiều cùng kim đồng hồ.",
-     "Không có dòng điện cảm ứng trong vòng dây.",
-     "Dòng điện cảm ứng cùng kim đồng hồ."
-    ],
-    "question": "<p>Xác định chiều dòng điện cảm ứng trong vòng dây khi nhìn vào mặt trên trong trường hợp cho nam châm rơi thẳng đứng xuyên qua tâm vòng dây giữ cố định như hình vẽ.\n\n<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/13/1790138216504-bai12-cam-ung-dien-tu-fig31.png\" alt=\"\"></p>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lúc đầu từ thông tăng nên $B'\\uparrow \\downarrow B$ áp dụng quy tắc bàn tay phải ta có chiều dòng điện như hình vẽ\n\n<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/13/1790138214873-bai12-cam-ung-dien-tu-fig26.png\" alt=\"\">\n\nKhi nam châm xuyên qua vòng dây thì $B'\\uparrow \\uparrow B$ nên dòng điện sẽ đổi chiều ngược kim đồng hồ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "distractorNotes": {
-     "B": "Đảo ngược chiều ở cả hai giai đoạn: lẫn từ thông tăng với giảm khi dùng định luật Len-xơ.",
-     "C": "Nhầm rằng nam châm đi xuyên qua thì từ thông không đổi, bỏ sót sự biến thiên từ thông.",
-     "D": "Bỏ sót giai đoạn sau: nam châm đã qua vòng dây thì từ thông giảm, dòng điện đổi chiều."
-    },
-    "difficultySource": null
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 0,
-    "options": [
-     "Lúc đầu dòng điện cùng kim đồng hồ, khi nam châm xuyên qua đổi chiều ngược kim đồng hồ.",
-     "Lúc đầu dòng điện ngược kim đồng hồ, khi nam châm xuyên qua đổi chiều cùng kim đồng hồ.",
-     "Không có dòng điện cảm ứng trong vòng dây.",
-     "Dòng điện cảm ứng cùng kim đồng hồ."
-    ],
-    "question": "<p>Xác định chiều dòng điện cảm ứng trong vòng dây khi nhìn vào mặt trên trong trường hợp cho nam châm rơi thẳng đứng xuyên qua tâm vòng dây giữ cố định như hình vẽ.\n\n<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/13/1790138216504-bai12-cam-ung-dien-tu-fig31.png\" alt=\"\"></p>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nam châm rơi với cực S ở dưới. Đường sức đi vào cực S nên tại vòng dây (phía dưới nam châm) từ trường $\\vec B$ của nam châm hướng lên.</p><p class=\"text-base leading-relaxed my-2\">Lúc nam châm lại gần: từ thông hướng lên qua vòng tăng, $\\vec B'$ ngược chiều $\\vec B$ (hướng xuống); quy tắc nắm tay phải cho dòng điện cùng chiều kim đồng hồ khi nhìn từ trên.</p><p class=\"text-base leading-relaxed my-2\">Khi nam châm đã xuyên qua và đi ra xa phía dưới: cực N ở gần vòng, từ trường tại vòng vẫn hướng lên nhưng giảm, $\\vec B'$ cùng chiều $\\vec B$ (hướng lên), dòng điện đổi sang ngược chiều kim đồng hồ.</p><p class=\"text-base leading-relaxed my-2\">Hình minh hoạ quy tắc ($\\vec B'$ ngược chiều $\\vec B$ khi từ thông tăng): <img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/13/1790138214873-bai12-cam-ung-dien-tu-fig26.png\" alt=\"\"></p><p class=\"text-base leading-relaxed my-2\">Sai vì B: đảo chiều ở cả hai giai đoạn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: từ thông qua vòng biến thiên trong suốt quá trình nam châm rơi nên có dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: bỏ qua giai đoạn nam châm ra xa, khi đó từ thông giảm và dòng điện đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "distractorNotes": {
-     "B": "Đảo ngược chiều ở cả hai giai đoạn: lẫn từ thông tăng với giảm khi dùng định luật Len-xơ.",
-     "C": "Nhầm rằng nam châm đi xuyên qua thì từ thông không đổi, bỏ sót sự biến thiên từ thông.",
-     "D": "Bỏ sót giai đoạn sau: nam châm đã qua vòng dây thì từ thông giảm, dòng điện đổi chiều."
-    },
-    "difficultySource": null
-   }
-  },
-  {
    "id": 1508918,
    "tieu_chi": [
     "B12"
@@ -892,67 +745,6 @@
      "C": "Quy hiện tượng cho tia lửa điện, bỏ qua dòng điện cảm ứng do từ trường biến thiên nhanh.",
      "D": "Lẫn từ trường biến thiên rất nhanh với rất chậm; từ trường biến thiên chậm không gây dòng cảm ứng mạnh."
     },
-    "difficultySource": null
-   }
-  },
-  {
-   "id": 1508948,
-   "tieu_chi": [
-    "B8"
-   ],
-   "ly_do": "Câu dẫn cụt \"Trong hiện tượng cảm ứng điện từ.\"; ý b \"khung quay trong từ trường đều\" không sai dứt khoát (thường là có suất điện động) nên nêu rõ trục quay song song đường sức, giữ khoá Sai.",
-   "old": {
-    "form": "ly_thuyet",
-    "type": "true_false",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "question": "<p>Trong hiện tượng cảm ứng điện từ.</p>",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Khi có từ thông qua mạch kín thì trong mạch xuất hiện suất điện động cảm ứng.",
-      "answer": false
-     },
-     {
-      "text": "Suất điện động cảm ứng xuất hiện trong khung dây dẫn khi cho khung này quay trong từ trường đều.",
-      "answer": false
-     },
-     {
-      "text": "Khi từ thông xuyên qua mạch đang giảm thì từ trường do dòng điện cảm ứng sinh ra sẽ cùng chiều với từ trường đã sinh ra nó.",
-      "answer": true
-     },
-     {
-      "text": "Dòng điện cảm ứng có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại nguyên nhân đã sinh ra nó.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Suất điện động cảm ứng chỉ xuất hiện khi từ thông qua mạch biến thiên, chứ không phải chỉ cần có từ thông.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khung quay trong từ trường đều chỉ có suất điện động cảm ứng khi từ thông biến thiên; nếu mặt phẳng khung luôn song song với đường sức thì từ thông luôn bằng 0, không có suất điện động.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông giảm thì theo định luật Lenz từ trường cảm ứng cùng chiều với từ trường ban đầu để chống lại sự giảm đó.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đó là nội dung định luật Lenz: từ trường của dòng điện cảm ứng chống lại nguyên nhân sinh ra nó.</p>",
-    "difficultySource": null
-   },
-   "new": {
-    "form": "ly_thuyet",
-    "type": "true_false",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "question": "<p>Xét hiện tượng cảm ứng điện từ trong một mạch kín. Mỗi phát biểu sau đây đúng hay sai?</p>",
-    "difficulty": "trung-binh",
-    "statements": [
-     {
-      "text": "Khi có từ thông qua mạch kín thì trong mạch xuất hiện suất điện động cảm ứng.",
-      "answer": false
-     },
-     {
-      "text": "Khung dây dẫn kín quay đều trong từ trường đều quanh một trục song song với đường sức từ thì trong khung xuất hiện suất điện động cảm ứng.",
-      "answer": false
-     },
-     {
-      "text": "Khi từ thông xuyên qua mạch đang giảm thì từ trường do dòng điện cảm ứng sinh ra sẽ cùng chiều với từ trường đã sinh ra nó.",
-      "answer": true
-     },
-     {
-      "text": "Dòng điện cảm ứng có chiều sao cho từ trường do nó sinh ra có tác dụng chống lại nguyên nhân đã sinh ra nó.",
-      "answer": true
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Suất điện động cảm ứng chỉ xuất hiện khi từ thông qua mạch biến thiên, có từ thông mà không đổi thì không có.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Trục quay song song với đường sức thì góc giữa pháp tuyến của khung và $\\vec B$ không đổi, từ thông $\\Phi = BS\\cos\\alpha$ không đổi nên không có suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông giảm thì theo định luật Lenz từ trường cảm ứng cùng chiều với từ trường ban đầu để chống lại sự giảm đó.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đó là nội dung định luật Lenz: từ trường của dòng điện cảm ứng chống lại nguyên nhân sinh ra nó.</p>",
     "difficultySource": null
    }
   },
@@ -1415,46 +1207,6 @@
     "question": "<p class=\"text-base leading-relaxed my-2\">Một thanh nam châm được thả rơi vào một ống dây thẳng đứng. Giả sử cực bắc của nam châm hướng xuống dưới. Nếu nhìn từ trên xuống ống dây, tại thời điểm nam châm đang rơi đến sát đầu trên của ống dây, phát biểu nào sau đây là đúng?</p>",
     "difficulty": "trung-binh",
     "explanation": "<p class=\"text-base leading-relaxed my-2\">Cực Bắc hướng xuống, nam châm tiến lại gần nên từ thông qua ống dây (hướng xuống) tăng.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Lenz, từ trường cảm ứng hướng lên để chống lại sự tăng; quy tắc nắm tay phải cho dòng điện ngược chiều kim đồng hồ khi nhìn từ trên xuống.</p><p class=\"text-base leading-relaxed my-2\">Đầu trên của ống dây trở thành cực Bắc, đẩy cực Bắc của nam châm nên lực từ tác dụng lên nam châm hướng lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: dòng cùng chiều kim đồng hồ (nhìn từ trên) tạo từ trường hướng xuống, làm từ thông tăng thêm, trái định luật Lenz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: lực từ hướng xuống sẽ kéo nam châm vào nhanh hơn, trái định luật Lenz (dòng cảm ứng phải cản chuyển động).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: sai cả chiều dòng điện lẫn chiều lực.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
-   "id": 1548997,
-   "tieu_chi": [
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Đáp án 0,2 A đúng, nhiễu kiểm ngược được (20 mA: quên chia Δt; 2 mA: nhân Δt; 2 A: tính S = 2a); đề viết \"các cạnh vuông góc với đường sức\" thay cho mặt khung, lời giải thiếu \"Sai vì\".",
-   "old": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 0,
-    "options": [
-     "0,2 (A).",
-     "2 (A).",
-     "2 (mA).",
-     "20 (mA)."
-    ],
-    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn điện trở 2 Ω hình vuông cạnh 20 cm nằm trong từ trường đều các cạnh vuông góc với đường sức. Khi cảm ứng từ giảm đều từ 1 T về 0T trong thời gian 0,1 s thì cường độ dòng điện trong dây dẫn là</p>",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Diện tích $S=0{,}2^2=0{,}04$ m$^2$. $|e_c|=\\dfrac{\\Delta B\\cdot S}{\\Delta t}=\\dfrac{1\\cdot0{,}04}{0{,}1}=0{,}4$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{e_c}{R}=\\dfrac{0{,}4}{2}=0{,}2$ A. Chọn <b>A</b>.</p>",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "multiple_choice",
-    "topic": "Định luật Faraday và định luật Lenz",
-    "answer": 0,
-    "options": [
-     "0,2 (A).",
-     "2 (A).",
-     "2 (mA).",
-     "20 (mA)."
-    ],
-    "question": "Một khung dây dẫn hình vuông cạnh $20$ cm, điện trở $2\\ \\Omega$, đặt trong từ trường đều sao cho mặt phẳng khung vuông góc với đường sức từ. Khi cảm ứng từ giảm đều từ $1$ T về 0 trong thời gian $0{,}1$ s thì cường độ dòng điện trong khung dây là",
-    "difficulty": "trung-binh",
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mặt khung vuông góc với đường sức nên $\\Phi = BS$, với $S = a^2 = 0{,}2^2 = 0{,}04\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = \\dfrac{|\\Delta B|\\,S}{\\Delta t} = \\dfrac{1\\cdot 0{,}04}{0{,}1} = 0{,}4\\ \\text{V}$ $\\Rightarrow I = \\dfrac{|e_c|}{R} = \\dfrac{0{,}4}{2} = 0{,}2\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $2$ A là kết quả khi tính nhầm diện tích $S = 2a = 0{,}4\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2$ mA là kết quả khi nhân với $\\Delta t$ thay vì chia ($e = 1\\cdot 0{,}04\\cdot 0{,}1 = 4\\cdot 10^{-3}$ V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $20$ mA là kết quả khi quên chia cho $\\Delta t$ ($e = 0{,}04$ V).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
     "difficultySource": "ai"
    }
   },
