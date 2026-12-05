@@ -1,0 +1,347 @@
+[
+ {
+  "id": 1481684,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước 2^(−t/T) = 0,4 → 6,97 năm; đề nêu đơn vị năm và làm tròn hàng phần trăm, lời giải đủ."
+ },
+ {
+  "id": 1481685,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu thứ hai của chuỗi: 800 Ci → 500 Ci, Δt = T·log2 1,6 ≈ 3,57 năm; đơn vị và làm tròn rõ."
+ },
+ {
+  "id": 1481849,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp số 317 đúng (140·2^1,180); lời giải đưa thẳng hệ số nhân mà không giải thích vì sao tỉ số tăng theo 2^((1/T235 − 1/T238)Δt).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi đồng vị phân rã theo định luật phóng xạ $N=N_0\\cdot2^{-t/T}$, nên tỉ số $\\dfrac{N_{238}}{N_{235}}$ sau thêm thời gian $\\Delta t$ được nhân với $\\dfrac{2^{-\\Delta t/T_{238}}}{2^{-\\Delta t/T_{235}}}=2^{\\Delta t\\left(\\frac{1}{T_{235}}-\\frac{1}{T_{238}}\\right)}$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\Delta t=10^{9}$ năm: số mũ $\\dfrac{10^9}{7{,}13\\cdot10^{8}}-\\dfrac{10^9}{4{,}5\\cdot10^{9}}\\approx1{,}403-0{,}222=1{,}180$.</p><p class=\"text-base leading-relaxed my-2\">$x=140\\cdot2^{1{,}180}\\approx140\\cdot2{,}266\\approx317$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 317.</p>"
+  }
+ },
+ {
+  "id": 1482254,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp số 6,7 giờ đúng (log2 12,6 · 110 ≈ 402 phút); câu dữ kiện \"hấp thụ 90% liều lượng đưa vào?\" kết thúc sai bằng dấu hỏi.",
+  "moi": {
+   "question": "Hiện nay đồng vị phóng xạ  ${}_9^{18}F$  được sử dụng rộng rãi trong việc chẩn đoán các bệnh ung thư nhờ vào công nghệ chụp cắt lớp bằng phát xạ positron (Positron Emission Tomography – PET). Giả sử một bệnh nhân được tiêm một lượng chất phóng xạ  ${}_9^{18}F$ với độ phóng xạ 350 Bq trước khi quá trình chụp ảnh diễn ra. Biết chu kì bán rã của  ${}_9^{18}F$  là 110 phút và cơ thể bệnh nhân chỉ hấp thụ 90% liều lượng đưa vào.<br>Sau bao nhiêu giờ (kết quả làm tròn đến hàng phần mười) thì độ phóng xạ trong cơ thể bệnh nhân giảm còn 25 Bq?"
+  }
+ },
+ {
+  "id": 1494104,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ảnh đồ thị hỏng: chỉ còn trục m (25–100 g) và t, không có đường cong nên không đọc được T = 25 năm; thêm nữa C, D là \"25 năm\", \"50 năm\" — đơn vị thời gian, không phải λ. Đáp án B (ln2/(25 năm) ≈ 8,8·10^−10 s^−1) chỉ đúng nếu T = 25 năm."
+ },
+ {
+  "id": 1494325,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Câu chọn công thức đúng kiểu đề Bộ 2025 (nhiễu λ^(et)); phương án A gõ thừa chỉ số \"t_t\", đề viết \"thời điểm t ,\".",
+  "moi": {
+   "question": "Chất phóng xạ  $X$  có hằng số phóng xạ  $\\lambda$ . Ban đầu  $(t=0)$ , một mẫu có  $N_0$  hạt nhân  $X$ . Tại thời điểm $t$, số hạt nhân $X$ còn lại trong mẫu là",
+   "options": [
+    "$N=N_0e^{\\lambda t}$ .",
+    "$N=N_0\\lambda^{et}$ .",
+    "$N=N_0e^{−\\lambda t}$ .",
+    "$N=N_0\\lambda^{−et}$ ."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1496426,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ảnh đồ thị hỏng: chỉ có hai trục (N_α và t), không có đường cong, không có số liệu 3 hạt tại 2 s, 15 hạt tại 17 s mà lời giải dùng — học sinh không có dữ kiện để ra 0,08 s^−1."
+ },
+ {
+  "id": 1497072,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp án 6,25% đúng (τ = 2T, 2τ = 4T) nhưng 25,25% và 13,5% là số bịa → thay bằng 25% (giá trị sau τ) và 12,5% (giảm 8 lần thay cho 16 lần).",
+  "moi": {
+   "options": [
+    "$25\\%$ .",
+    "$93{,}75\\%$ .",
+    "$6{,}25\\%$ .",
+    "$12{,}5\\%$ ."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân còn lại $N=N_0\\cdot2^{-t/T}$; trước hết tìm $\\tau$ theo chu kì bán rã $T$.</p><p class=\"text-base leading-relaxed my-2\">Giảm 4 lần: $2^{-\\tau/T}=\\dfrac14=2^{-2}$ nên $\\tau=2T$ và $2\\tau=4T$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N}{N_0}=2^{-4}=\\dfrac{1}{16}=6{,}25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $25\\%$ là phần còn lại sau thời gian $\\tau$, không phải $2\\tau$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $12{,}5\\%$ là coi sau $2\\tau$ số hạt giảm $4\\cdot2=8$ lần, trong khi phải giảm $4^2=16$ lần; $93{,}75\\%$ là phần đã phân rã.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "25% là phần còn lại sau τ, chưa phải 2τ.",
+    "B": "93,75% là phần đã phân rã, không phải còn lại.",
+    "D": "Nhân 4·2 = 8 thay cho bình phương 4² = 16."
+   }
+  }
+ },
+ {
+  "id": 1510371,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Bốn ý đều Đúng (vi phạm B8) → đổi a) thành 52 proton (nhầm β− làm giảm Z) và d) thành \"thu năng lượng\" để có 2 đúng 2 sai; đề viết \"200MBq .\", \"β-\".",
+  "moi": {
+   "question": "Trong y học hạt nhân, chất phóng xạ  ${}_{53}^{131}I$   được sử dụng phổ biến để chẩn đoán và điều trị ung thư tuyến giáp do nó có khả năng tập trung tại tuyến này. Một bệnh nhân được chỉ định uống một liều dung dịch chứa  ${}_{53}^{131}I$  với độ phóng xạ ban đầu là 200 MBq. Chu kì bán rã của  ${}_{53}^{131}I$ là 8 ngày.",
+   "statements": [
+    {
+     "text": "Biết ${}_{53}^{131}I$ phóng xạ $\\beta^-$, hạt nhân con sinh ra có 52 proton.",
+     "answer": false
+    },
+    {
+     "text": "Sau 24 ngày kể từ khi uống thuốc, nếu không tính đến sự bài tiết sinh học, độ phóng xạ của lượng ${}_{53}^{131}I$ còn lại trong cơ thể bệnh nhân là 25 MBq.",
+     "answer": true
+    },
+    {
+     "text": "Sau khi điều trị, bệnh nhân cần được cách ly một thời gian vì bức xạ phát ra từ cơ thể họ có thể gây ảnh hưởng đến sức khỏe của những người xung quanh, đặc biệt là trẻ nhỏ.",
+     "answer": true
+    },
+    {
+     "text": "Quá trình phóng xạ $\\beta^-$ của ${}_{53}^{131}I$ là phản ứng hạt nhân thu năng lượng.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phóng xạ $\\beta^-$ bảo toàn điện tích và số khối: ${}_{53}^{131}I\\rightarrow{}_{-1}^{0}e+{}_{54}^{131}Xe$, hạt nhân con có 54 proton, chứ không phải 52.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $H=H_0\\cdot2^{-t/T}=200\\cdot2^{-24/8}=200\\cdot2^{-3}=25$ MBq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cơ thể bệnh nhân chứa chất phóng xạ, phát ra tia $\\beta^-$ và $\\gamma$ có thể gây hại cho người xung quanh, nhất là trẻ nhỏ, nên cần cách li một thời gian.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Phóng xạ là quá trình tự phát, biến hạt nhân kém bền thành hạt nhân bền hơn nên luôn toả năng lượng, chứ không thu năng lượng.</p>",
+   "distractorNotes": {
+    "0": "Nhầm β− làm giảm điện tích: Z phải tăng 1 thành 54.",
+    "3": "Phóng xạ tự phát luôn toả năng lượng, không thu."
+   }
+  }
+ },
+ {
+  "id": 1549308,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa phóng xạ, bốn phương án ghép bền/không bền × tự phát/bị tác động — nhiễu đúng hiểu lầm kinh điển."
+ },
+ {
+  "id": 1549309,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp án nhiệt độ cao làm phóng xạ mạnh đúng là đặc tính sai; câu phủ định chưa in đậm chữ \"không\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Quá trình phóng xạ <b>không</b> có đặc tính nào sau đây?</p>"
+  }
+ },
+ {
+  "id": 1549310,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp án D (biết trước hạt nhân nào phóng xạ) đúng là phát biểu sai; đề \"Tìm phát biểu sai…?\" chưa in đậm, lời giải thiếu dòng chốt \"Chọn D.\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây về phóng xạ là <b>sai</b>?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ có bản chất là quá trình biến đổi hạt nhân, không phụ thuộc điều kiện ngoại cảnh và mang tính ngẫu nhiên.</p><p class=\"text-base leading-relaxed my-2\">Vì ngẫu nhiên nên không thể xác định một hạt nhân cụ thể khi nào sẽ phóng xạ; phát biểu D sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1549311,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý khái niệm: phóng xạ luôn toả năng lượng; bốn phương án cùng dạng, lời giải nêu lí do."
+ },
+ {
+  "id": 1549332,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án B đúng, nhiễu kinh điển (lặp lại, hết khả năng phóng xạ); lời giải một câu, không nói vì sao nhiễu sai, thiếu \"Chọn B.\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì bán rã $T$ là thời gian để một nửa số hạt nhân của chất phóng xạ bị phân rã, biến đổi thành hạt nhân khác: $N=N_0\\cdot2^{-t/T}$, tại $t=T$ còn $\\dfrac{N_0}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì phóng xạ không lặp lại: sau mỗi chu kì số hạt còn lại giảm một nửa so với trước.</p><p class=\"text-base leading-relaxed my-2\">Sai vì sau mỗi chu kì khối lượng chất phóng xạ luôn giảm đúng một nửa, không phải một phần tùy cấu tạo; hạt nhân con có thể vẫn phóng xạ nên không nói \"hết khả năng phóng xạ\".</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1549333,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp án A (lặp lại như cũ) đúng là phát biểu sai; đề kết thúc bằng dấu chấm và chưa in đậm \"sai\", lời giải thiếu \"Chọn A.\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây về chu kì bán rã là <b>sai</b>?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau mỗi chu kì $T$, số hạt nhân còn lại giảm một nửa nên số phân rã trong chu kì kế tiếp cũng giảm một nửa, không lặp lại như cũ.</p><p class=\"text-base leading-relaxed my-2\">B, C, D là các tính chất đúng của chu kì bán rã.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1549334,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp án C (T giảm theo hàm mũ) đúng là kết luận sai; đề thiếu dấu hỏi và chưa in đậm \"không\", lời giải thiếu \"Chọn C.\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Kết luận nào dưới đây <b>không</b> đúng?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì bán rã $T$ là hằng số đặc trưng của mỗi chất phóng xạ, không đổi theo thời gian, nên C không đúng.</p><p class=\"text-base leading-relaxed my-2\">Số hạt nhân và khối lượng chất phóng xạ còn lại giảm theo hàm mũ; khối lượng đã phân rã tăng dần theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1549335,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án A đúng, nhiễu sai dấu mũ và nhầm số hạt đã phân rã; lời giải chỉ nói về C, không nêu B, D, thiếu \"Chọn A.\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: số hạt nhân chưa phân rã $N=N_0\\cdot2^{-t/T}$, giảm một nửa sau mỗi chu kì.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $N_0\\left(1-2^{-t/T}\\right)$ là số hạt nhân đã phân rã, không phải chưa phân rã.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $N_0\\cdot2^{t/T}$ tăng theo thời gian, còn $N_0\\left(1-2^{t/T}\\right)$ âm khi $t\\gt0$, trái với sự phân rã.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1549336,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Trùng ý với #1494325 (cùng câu đề Bộ: N = N0e^(−λt), nhiễu λ^(et)); bản này λ, N0, e nằm ngoài $…$ — giữ #1494325."
+ },
+ {
+  "id": 1549337,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án N0(1 − e^(−λt)) đúng, nhiễu N0(1 − λt) là lỗi tuyến tính hoá kinh điển; lời giải không nêu vì sao nhiễu sai, thiếu \"Chọn C.\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân còn lại theo định luật phóng xạ $N=N_0e^{-\\lambda t}$, nên số hạt nhân đã phân rã $\\Delta N=N_0-N=N_0\\left(1-e^{-\\lambda t}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $N_0e^{-\\lambda t}$ là số hạt nhân còn lại, không phải số đã phân rã.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $N_0\\left(1-e^{\\lambda t}\\right)$ âm khi $t\\gt0$; $N_0(1-\\lambda t)$ coi số hạt giảm đều theo thời gian, trái quy luật hàm mũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1549338,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp án m = m0e^(−λt) đúng; đề và phương án A còn dấu \"**\" thừa (chữ Markdown); lời giải thiếu lí do nhiễu và \"Chọn A.\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong các công thức sau đây, công thức nào đúng với nội dung của định luật phóng xạ? (Với $m_{0}$ là khối lượng chất phóng xạ ban đầu, m là khối lượng chất phóng xạ còn lại tại thời điểm t, λ là hằng số phân rã phóng xạ).</p>",
+   "options": [
+    "${m = m}_{0}e^{- \\lambda t}$",
+    "$m_{0} = {me}^{- \\lambda t}$",
+    "$m = {m_{0}}^{- \\lambda t}$",
+    "${m = \\frac{1}{2}m_{0}}^{- \\lambda t}$"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại giảm theo hàm mũ: $m=m_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m_0=me^{-\\lambda t}$ đảo vai trò $m$ và $m_0$, cho $m\\gt m_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m=m_0^{-\\lambda t}$ và $m=\\left(\\dfrac12m_0\\right)^{-\\lambda t}$ đặt số mũ lên $m_0$, sai dạng hàm mũ và sai đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1549339,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B4"
+  ],
+  "ly_do": "Trùng ý với #736005 (chọn λ = ln2/T, cùng nhiễu T/ln2, T·ln2); bản này còn dấu \"**\" trong phương án A, B — giữ #736005."
+ },
+ {
+  "id": 1549340,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý về đơn vị λ (s^−1), nhiễu là đơn vị của đại lượng khác, lời giải nêu thứ nguyên."
+ },
+ {
+  "id": 1549341,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Ý khái niệm λ đặc trưng cho từng chất, nhiễu kinh điển nhầm với độ phóng xạ của mẫu."
+ },
+ {
+  "id": 1549342,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "λ lớn thì phân rã nhanh; nhiễu nhiệt độ, áp suất và đảo chiều T lớn — đúng hiểu lầm kinh điển."
+ },
+ {
+  "id": 1549390,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án 4,38·10^−7 s^−1 đúng; ba nhiễu là lỗi tính thật (0,038: quên đổi ngày; 26,4: đảo tỉ số; 0,0016: đổi ra giờ) nhưng lời giải không nêu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ $\\lambda=\\dfrac{\\ln2}{T}$, với $T$ đổi ra giây: $T=18{,}3\\cdot86400\\approx1{,}581\\cdot10^{6}$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{0{,}693}{1{,}581\\cdot10^{6}}\\approx4{,}38\\cdot10^{-7}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}038=\\dfrac{0{,}693}{18{,}3}$ giữ $T$ theo ngày (đơn vị là ngày$^{-1}$), còn $0{,}0016=\\dfrac{0{,}693}{18{,}3\\cdot24}$ mới đổi ra giờ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $26{,}4=\\dfrac{18{,}3}{0{,}693}$ là đảo ngược tỉ số $\\dfrac{T}{\\ln2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1549391,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án N0/(2√2) đúng; lời giải không nêu nhiễu N0/3 (nhân 2·1,5 thay cho 2^1,5), thiếu phép kiểm cho N0/2,5 và N0/1,5.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân chưa phân rã theo định luật phóng xạ $N=N_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=1{,}5T$: $N=N_0\\cdot2^{-1{,}5}=\\dfrac{N_0}{2\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{N_0}{3}$ lấy $2\\cdot1{,}5$ thay cho $2^{1{,}5}$; $\\dfrac{N_0}{1{,}5}$ chia cho số chu kì.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $\\dfrac{N_0}{2{,}5}$: $2^{1{,}5}\\approx2{,}83\\neq2{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1549392,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp án 2·10^7 s đúng (t = 1/λ); đề vỡ LaTeX (mất ký hiệu λ, \"5.10$$^{{-8}$s$}${-1}$\"), \"lne\" chưa vào $…$.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Giả thiết một chất phóng xạ có hằng số phóng xạ $\\lambda=5\\cdot10^{-8}\\ \\text{s}^{-1}$. Thời gian để số hạt nhân của chất phóng xạ đó giảm đi $e$ lần (với $\\ln e=1$) là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật phóng xạ $N=N_0e^{-\\lambda t}$; giảm $e$ lần nên $e^{-\\lambda t}=e^{-1}$, tức $\\lambda t=1$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{1}{\\lambda}=\\dfrac{1}{5\\cdot10^{-8}}=2\\cdot10^{7}$ s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $5\\cdot10^{8}$ s, $5\\cdot10^{7}$ s và $2\\cdot10^{8}$ s cho $\\lambda t$ lần lượt bằng 25; 2,5 và 10, khác 1.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1549393,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đáp án N0/9 đúng (mỗi năm nhân 1/3); đề có dấu \":\" thừa, lời giải không nêu vì sao N0/6, N0/4, N0/16 sai.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất phóng xạ ban đầu có $N_{0}$ hạt nhân. Sau 1 năm còn lại một phần ba số hạt nhân ban đầu chưa phân rã. Sau 1 năm nữa, số hạt nhân còn lại chưa phân rã của chất phóng xạ đó là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật phóng xạ $N=N_0\\cdot2^{-t/T}$, sau những khoảng thời gian bằng nhau số hạt còn lại bị nhân với cùng một hệ số; ở đây hệ số của 1 năm là $\\dfrac13$.</p><p class=\"text-base leading-relaxed my-2\">Sau 2 năm: $N=N_0\\cdot\\dfrac13\\cdot\\dfrac13=\\dfrac{N_0}{9}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{N_0}{6}$ coi năm thứ hai số hạt chỉ giảm một nửa, như thể 1 năm là một chu kì bán rã.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $\\dfrac{N_0}{4}$ và $\\dfrac{N_0}{16}$ ứng với hệ số $\\dfrac12$, $\\dfrac14$ mỗi năm, khác $\\dfrac13$ của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1549394,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với #673990 (20% → 5% sau 100 s, T = 50 s, cùng bốn phương án) — giữ #673990."
+ },
+ {
+  "id": 1549397,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án 8 giờ đúng (còn 12,5% = 2^−3 sau 24 h); lời giải không nêu phép kiểm cho 12 giờ, 6 giờ, 4 giờ.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật phóng xạ, khối lượng còn lại $m=m_0\\cdot2^{-t/T}$; đã phân rã $87{,}5\\%$ nên còn lại $12{,}5\\%=\\dfrac18=2^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{24}{T}=3$ nên $T=8$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $12$ giờ cho 2 chu kì trong 24 giờ, còn lại $25\\%$ (đã rã $75\\%$), nhầm phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $6$ giờ và $4$ giờ cho 4 và 6 chu kì, phần còn lại $6{,}25\\%$ và $1{,}6\\%$, khác $12{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ }
+]
