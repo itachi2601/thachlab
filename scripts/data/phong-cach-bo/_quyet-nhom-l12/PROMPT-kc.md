@@ -14,5 +14,7 @@ Với mỗi câu, tự giải lại BẢN MỚI rồi chấm "dat" hoặc "che".
 7. KaTeX hỏng ($ lẻ, lệnh sai), phương án mang nhãn "A."/ý mang nhãn "a)" ở đầu, lời giải "Chọn X" lệch khoá.
 Chỉ báo lỗi ở BẢN MỚI; lỗi đã có từ bản cũ mà bản mới không làm tệ hơn thì không chê. Lỗi trình bày nhỏ không đổi nghĩa → dat.
 
-Ghi kết quả dần (sau mỗi mẻ 10 câu) vào `scripts/data/phong-cach-bo/_quyet-nhom-l12/kc-NN.kq.json` — mảng JSON `[{"id":165,"ket_qua":"dat"},{"id":…,"ket_qua":"che","ly_do":"cụ thể, ≤200 ký tự"}]`, ghi bằng node (đọc mảng cũ nếu có, bỏ id trùng, nối thêm, ghi lại). Nếu file kq đã có sẵn một phần (lượt trước bị ngắt), làm tiếp từ câu chưa có. Không sửa file nào khác, không ghi DB, không commit.
+Ghi kết quả dần (sau mỗi mẻ 10 câu) vào `scripts/data/phong-cach-bo/_quyet-nhom-l12/kc-NN.kq.json` — mảng JSON `[{"id":165,"ket_qua":"dat"},{"id":…,"ket_qua":"che","ly_do":"cụ thể, ≤200 ký tự"}]`, ghi bằng node (đọc mảng cũ nếu có, bỏ id trùng, nối thêm, ghi lại). Nếu file kq đã có sẵn một phần (lượt trước bị ngắt), làm tiếp từ câu chưa có. 
+**Script ghi phải riêng cho lô**: đặt tên `/private/tmp/claude-501/s/241000738761/scratchpad/ghi-<lô>.js` (vd `ghi-kc-07.js`), KHÔNG dùng tên chung như `ghi.js` — nhiều agent chạy song song đã ghi đè script của nhau (6/12). Trước khi ghi, kiểm mọi id thuộc đúng file lô của mình.
+Không sửa file nào khác, không ghi DB, không commit.
 Trả về: số dat/che và danh sách id che kèm lý do một dòng.

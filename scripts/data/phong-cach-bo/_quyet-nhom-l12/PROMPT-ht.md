@@ -10,5 +10,7 @@ Tự giải câu hai lần độc lập, rồi kết luận một trong ba:
 - "hoi_thay": còn ngờ thật (hình mờ/thiếu nhãn khiến không xác định được đáp án, đề thiếu dữ kiện, hai lần giải ra khác nhau, câu nên ẩn vì sai không cứu được hoặc ngoài chương trình) → nêu rõ điều thầy cần quyết và đề nghị (ẩn / sửa thế nào).
 Không bịa mô tả hình; không đổi nghĩa câu; không thêm dữ kiện (cần thêm dữ kiện → hoi_thay).
 
-Ghi kết quả dần (sau mỗi mẻ 10 câu) vào `scripts/data/phong-cach-bo/_quyet-nhom-l12/ht-NN.kq.json` — mảng `[{"id":…,"ket_luan":"giu"|"sua"|"hoi_thay","ly_do":"≤250 ký tự, có phép tính nếu đổi khoá","moi":{…chỉ khi sua}}]`, ghi bằng node (đọc mảng cũ nếu có, bỏ id trùng, nối thêm). File kq đã có một phần → làm tiếp câu chưa có. Không sửa file nào khác, không ghi DB, không commit.
+Ghi kết quả dần (sau mỗi mẻ 10 câu) vào `scripts/data/phong-cach-bo/_quyet-nhom-l12/ht-NN.kq.json` — mảng `[{"id":…,"ket_luan":"giu"|"sua"|"hoi_thay","ly_do":"≤250 ký tự, có phép tính nếu đổi khoá","moi":{…chỉ khi sua}}]`, ghi bằng node (đọc mảng cũ nếu có, bỏ id trùng, nối thêm). File kq đã có một phần → làm tiếp câu chưa có. 
+**Script ghi phải riêng cho lô**: đặt tên `/private/tmp/claude-501/s/241000738761/scratchpad/ghi-<lô>.js` (vd `ghi-kc-07.js`), KHÔNG dùng tên chung như `ghi.js` — nhiều agent chạy song song đã ghi đè script của nhau (6/12). Trước khi ghi, kiểm mọi id thuộc đúng file lô của mình.
+Không sửa file nào khác, không ghi DB, không commit.
 Trả về: số giu/sua/hoi_thay và danh sách id sua (một dòng: đổi gì) + id hoi_thay.
