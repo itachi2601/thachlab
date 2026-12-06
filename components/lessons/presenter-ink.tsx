@@ -266,10 +266,13 @@ export function PresenterDrawHint({ ink }: { ink: PresenterInk }) {
 
 // ---------- Cỡ chữ (trình chiếu lý thuyết; BtmPresenter giữ bộ zoom riêng, khoá lưu khác) ----------
 
-export const ZOOM_MIN = 0.7;
-export const ZOOM_MAX = 2.2;
+/** Thang mới (4/12/2026): 1,0 = cỡ gốc theo màn hình `clamp(1.3rem, min(3.4vh, 1.9vw), 3rem)` (≈36,5 px ở 1920×1080,
+ *  ≈3,4vh); 1,6 ≈ 5,4vh (chuẩn bản chiếu tivi của thầy); 0,6 ≈ cỡ 1,3rem cũ trên tivi 1080p. Thang cũ (nhân 1,3rem)
+ *  lưu ở khoá `thachlab-presenter-zoom` bị bỏ qua — khoá mới `-v2` để giá trị cũ không làm chữ vọt quá to. */
+export const ZOOM_MIN = 0.6;
+export const ZOOM_MAX = 1.6;
 export const ZOOM_STEP = 0.1;
-const ZOOM_STORE = "thachlab-presenter-zoom";
+const ZOOM_STORE = "thachlab-presenter-zoom-v2";
 
 /** Cỡ chữ đã lưu của lần dạy trước (phòng/tivi khác nhau cần cỡ chữ khác nhau). */
 function readStoredZoom(): number {

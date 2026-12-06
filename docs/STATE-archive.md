@@ -3,6 +3,9 @@
 Lịch sử các đợt migration đã chạy xong trên production, chuyển sang đây để STATE.md chỉ còn việc
 đang chờ/đang treo. Log chạy thực tế ở `scripts/logs/`, rollback ở `perf/rollback/`.
 
+## Migration — 05/12/2026 22:16 (đã chạy, log `scripts/logs/20261205-*-20261205090000_bank_apply_explanation_fix.log`)
+- `20261205090000_bank_apply_explanation_fix` — RPC `bank_apply_explanation_fix(p_bank_id, p_new)` ghi lời giải/ghi chú nhiễu vào ngân hàng + mọi bản sao cùng hash trong `exams.questions`; `trg_exams_sync_bank` bỏ qua khi `app.skip_bank_sync = '1'` (chỉ hàm này bật, trong giao dịch). Thử trong giao dịch trước khi chạy: chặn người không có quyền, sửa đúng 1 bản sao, 0 dòng mới. Sau khi chạy: anon không gọi được; đợt `l12-c5-cd73` đồng bộ 6 bản sao đề + ghi lại 2 câu, dry-run 0 câu. Đã sinh lại DATABASE-RPC.md. Rollback: `perf/rollback/20261205090000_bank_apply_explanation_fix.down.sql`.
+
 ## Migration — 04/12/2026 06:51 (đã chạy, log `scripts/logs/20261204-065148-20261204150000_nhom_thuyet_trinh.log`)
 - `20261204150000_nhom_thuyet_trinh` — nhóm thuyết trình theo lớp học phần: 4 bảng `course_group_*` + 18 hàm `nhom_tt_*` (15 RPC + 3 hàm phụ). Kiểm lại 4/12: 4/4 bảng bật RLS, 0 quyền bảng cho anon/authenticated, 0 hàm cấp cho anon. Giao diện deploy 06:53 cùng ngày; đã sinh lại DATABASE.md + DATABASE-RPC.md. Rollback: khối ghi chú cuối file migration.
 

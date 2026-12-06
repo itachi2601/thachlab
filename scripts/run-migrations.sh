@@ -162,6 +162,7 @@ FILES=(
   "supabase/migrations/20261202150000_ta_ban_giao_buoi.sql|Bàn giao buổi trợ giảng: RPC ta_handover_feed (GV xem mọi lớp, TA chỉ khối mình) + trigger gửi thông báo cho TA buổi cùng khối diễn ra sau trong tuần khi phiếu lên lớp được nộp; chỉ tạo hàm/trigger mới, rollback cuối file|lúc nào cũng được (không quét bảng)"
   "supabase/migrations/20261203100000_cau_chum_dan_nhom.sql|Câu chùm kiểu đề Bộ: exam_q_public + mistake_q_public giữ dan/nhom, question_content_hash bỏ nhom/noiCauTruoc, guest_exam_start xáo theo khối chùm; chỉ thay 4 hàm, rollback cuối file|lúc nào cũng được (không quét bảng), TRƯỚC deploy giao diện câu chùm"
   "supabase/migrations/20261204150000_nhom_thuyet_trinh.sql|Nhóm thuyết trình theo lớp học phần (GCPT trước): 4 bảng course_group_* (RLS bật, revoke hết, chỉ qua RPC) + 15 RPC nhom_tt_* (GV can_manage_course; SV ghi danh active chọn/rời nhóm khi mở, chặn đủ người); chỉ tạo mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới), TRƯỚC deploy giao diện"
+  "supabase/migrations/20261205090000_bank_apply_explanation_fix.sql|Lời giải ngân hàng không bị đề chép đè: RPC bank_apply_explanation_fix ghi explanation/distractorNotes vào ngân hàng + mọi bản sao cùng hash trong đề; trg_exams_sync_bank bỏ qua khi app.skip_bank_sync=1|lúc nào cũng được (chỉ thay 1 hàm trigger + thêm 1 hàm, không quét bảng)"
 )
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai

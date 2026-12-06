@@ -29,6 +29,14 @@ Cổng B: giao **một** agent `kiem-code` đọc ảnh ghép (phiên chính kh�
 ## Bước 3 — Render (tab terminal, ~2 phút)
 `$P scripts/video-shcn/dung.py $K` → `ra/<id>.mp4` (~2 MB) + `ra/<id>.meta.json` (mốc giây từng cảnh, câu hỏi có đáp án). `ra/` gitignore.
 
+## Bước 3b — Lồng tiếng (thầy yêu cầu 30/11/2026, từ tuần 15)
+Mỗi cảnh thêm `loi_doc` (1–2 câu nói, chép đúng thẻ/nguồn, đọc ngày kiểu "ngày 2 tháng 12"; cảnh 12 s ≈ 35 tiếng). Chạy **trong tab terminal** (Bash sandbox chặn websocket edge-tts):
+```bash
+$P scripts/video-shcn/long-tieng.py $K --kiem   # sinh giọng + so với khung cảnh; > 1,15× là LỖI → rút lời
+$P scripts/video-shcn/long-tieng.py $K          # ghép vào ra/<id>.mp4 (bản không giọng: ra/<id>-khong-giong.mp4)
+```
+Giọng mặc định `vi-VN-HoaiMyNeural` (NamMinh bị dịch vụ từ chối 30/11), tiếng báo gốc hạ 0,35, mp3 cache theo nội dung trong `ra/<id>-giong/` — dịch vụ hay ngắt, script tự thử lại 3 lần, cả lượt ~10 phút. Phụ đề/thẻ giữ nguyên để SV xem không tiếng vẫn đủ.
+
 ## Bước 4 — Đăng (Mac, tab terminal; sandbox chặn supabase.co)
 ```bash
 npx tsx scripts/video-shcn/dang-video-shcn.mts content/shcn-video/<lop>-tuan-NN.json
@@ -48,3 +56,4 @@ Báo thầy: link mp4 Storage (đã HEAD 200) · tuần · 3 câu + đáp án ·
 - 2026-11-30 · Tuần 15 chưa có tuan-15.json; ảnh mới trong ND-SHCN hoá ra là biên bản kỷ luật, không phải thông báo → chạy bien-ban-shcn trước, lấy nguồn từ link Drive tuần ở trang CTCT (`javascript_tool` đọc `document.body.innerText` của trình xem PDF, `get_page_text` trả rỗng).
 - 2026-11-30 · kiem-code bắt nhãn thẻ thiếu chủ ngữ ("Ai: SV khoá 2024, 2025" làm SV khoá 2026 hiểu sai; "Học ghép: chỉ đợt 1 và 3" thiếu "SV khoá trước") → nhãn nói rõ đối tượng ("Áp dụng cho", "SV khoá trước"); câu hỏi chỉ hỏi đúng chữ có trên thẻ; chữ lẻ rơi dòng ("bí / thư", "lầu / 5") thì nối bằng khoảng trắng không ngắt U+00A0.
 - 2026-11-30 · `import-shcn-tuan.mjs --lop` không nhận chữ "CD" thay "CĐ" (lệnh terminal chỉ ASCII) → dùng `--course-id 3`; JSON có đường dẫn tiếng Việt thì chép sang scratchpad trước khi chạy trong tab terminal.
+- 2026-11-30 · Lồng tiếng tuần 15: edge-tts NamMinh treo/từ chối, HoaiMy được; Bash sandbox chặn websocket → chạy tab terminal, cache mp3 theo hash lời đọc để sửa một cảnh không phải sinh lại cả 7 (mỗi cảnh ~1–2 phút vì dịch vụ ngắt).

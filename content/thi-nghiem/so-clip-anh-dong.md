@@ -771,3 +771,37 @@ Mỗi clip qua cổng A + A2 (0 LỖI) + B (kiem-code 2–3 vòng). Đã tải `
 | trondeu4 | tn-l10-trondeu-04 | 47,3 | 2211 | [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l10-trondeu-04-20261203.mp4) | bài 76 · giọt nước văng tiếp tuyến; Quan sát/Rút ra gập 'Xem sau video'; crf 27 |
 
 Đăng DB sau 22h: `bash scripts/cap-nhat-ly-thuyet.sh content/lesson-samples/<slug>/bundle.json <id> --chi-video --cho-phep-khac` cho 21 bài 9, 125, 127, 31, 35, 36, 44, 45, 88, 91, 49, 50, 52, 58, 61, 66, 67, 73, 74, 76, 78 (dry-run trước; main có bản gọn chưa đăng thì khác biệt rộng hơn).
+
+## Bản ngang 16:9 cho tivi (4/12/2026) — cờ `--ngang`, 3 clip thử. Chưa sửa JSON khung, chưa sửa bài.
+Lý do: chiếu bản dọc 1080×1920 lên tivi 50" (màn ngang) thì phần mô phỏng chỉ chiếm 10–30% màn, chữ không đọc được cuối lớp. Bản ngang sinh TỰ ĐỘNG từ cùng kịch bản; điện thoại HS vẫn dùng bản dọc.
+
+**Cách dùng** (thêm `--ngang` vào mọi lệnh cũ; bản dọc không đổi — băm 12 khung × 5 clip trùng khớp bản trước khi sửa):
+- `render.py <clip> --ngang` → `ra/<id>-ngang.mp4` 1920×1080, cùng thời lượng, cùng mốc giây, cùng âm thanh.
+- `render.py <clip> --ngang --sheet` → `ra/<id>-ngang-sheet.png`; `--ngang --preview` → `ra/<id>-ngang-preview/`.
+- Tải: `npx tsx scripts/tai-clip-len-storage.mts ra/<id>-ngang.mp4 --tn <id> --toi-da 55 --ban ngang --apply` (từ 4/12 `--ban ngang` chỉ tải + in URL, KHÔNG ghi khối `video` của kho; không cần `git checkout`).
+
+**Bố cục** (`engine.py`: `frame_ngang`, `chrome_ngang`, hằng `SCALE_N/BXN/BYN/CXN0/CXN1/CAP_N/TITLE_N`):
+- Đi theo thân (thu 0,64, dán ở x 24–715, y 16–970): MỌI thứ cảnh tự vẽ — hình, thẻ Dự đoán, THỬ NGHĨ, `keyword`, `chot_hoi`, thanh đếm, bảng. Vùng 200..1690 của khung dọc nằm trọn trên vạch 972 px (thanh điều khiển trình duyệt che ~10% dưới khi dừng).
+- Vẽ lại ở cột phải x 765–1880: thanh tiến trình (cả bề ngang, trên cùng), nhãn đầu + "thachlab", tiêu đề cảnh 58 px (≤ 2 dòng), phụ đề 74 px trong thẻ xanh đậm quanh y 590, xuống dòng đều (không mồ côi chữ cuối); chân trang 30 px ở y 1030 (vùng bị che, không quan trọng).
+- Không phóng ảnh chữ của bản dọc; chữ cột phải vẽ lại bằng cùng font.
+
+**3 mp4 thử** (bucket `lesson-clips`, HEAD 200; ngày trong tên là ngày UTC; boyle 48,7 s 2,05 MB · chuyenthe 49,8 s 1,53 MB · camungdt 49,5 s 1,48 MB):
+- boyle · tn-l12-boylecharles-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-boylecharles-01-20261203-ngang.mp4)
+- chuyenthe · tn-l12-chuyenthe-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-chuyenthe-01-20261203-ngang.mp4)
+- camungdt · tn-l12-camungdt-01 · [mp4](https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-clips/clip/tn-l12-camungdt-01-20261203-ngang.mp4)
+
+**Quét 253 kịch bản** (đo biên nội dung 3 khung/cảnh mọi clip, không render):
+- Không clip nào tự ghi đè `frame`/`chrome` hay dùng `SRC0/SRC1/DST0/SCALE/TITLE_Y/CAP_Y1`; `IMG_REF` riêng (camungdt, bay_chung lớp RGBA) vẫn chạy đúng vì thân được vẽ trước khi cắt. → về cấu trúc **251/251 clip import được chạy thẳng**.
+- 2 clip `baotoandl2`, `dientruongdeu1` (đã SỬA 4/12): `_kiem_so()` còn đối chiếu `ghi_chu` cũ; kho đổi hợp lệ 27/11 (chốt xe ngược chiều: v1' = −0,20, v2' = +0,60 m/s) và 28/11 (chốt d = 3 cm → 500 000 V/m), không phải ghi đè 3/12. Đã sửa assert; dựng dọc + ngang đạt, khung hình khớp.
+- 4 clip vẽ ra ngoài vùng 200..1690 (`antoan2`, `bay-ch4-03`, `coulomb2`, `thangnhietdo1`): phần đó bị cắt Y HỆT bản dọc, không phải lỗi mới.
+- Đáy nội dung: trung vị y 1590, 90% ≤ 1650, tối đa 1689 → mọi clip lọt trên vạch 972 ở bản ngang.
+- Thử 5 clip đại diện (`--ngang --sheet`): l9ohm1 (L9), biendang2 (L10, đáy 1689), songngangdoc2 + coulomb2 (L11), bay-ch4-03 (bẫy) — bố cục đúng, không cắt/đè.
+
+**Cần xử lý tay / giới hạn** (kiem-code soát 15 khung full-res + 5 sheet):
+- Chữ trong thân = cỡ vẽ × 0,64: chữ 55–60 px → 35–38 px (đọc được trên 50" cách 4–6 m); chữ 34–44 px của clip dày chữ (L9 ohm, L10 biendang, L11 coulomb/songngangdoc) → 21–28 px, **clip bẫy `bay-*` (chữ 38–40 px) → ~24 px, khó đọc cuối lớp**. Muốn to hơn phải vẽ lại thân (không thể tăng tỉ lệ: thân 1490 px phải vừa 954 px chiều cao).
+- Các khe hẹp thẻ–hình (Dự đoán sát điện kế camungdt, "600 vòng" đè đường sức) có sẵn ở bản dọc, bản ngang chỉ giữ nguyên.
+- Nửa dưới thân trống ở cảnh có hình thấp (bản dọc cũng vậy).
+
+**Ước lượng cả kho** (251 clip): 3 clip song song trên máy rảnh ≈ 200 s cho cả 3 (≈ 67 s/clip, ~0,13 s/khung mỗi tiến trình) → cả kho ≈ 4,5–5 giờ với 3 tiến trình, ~3 giờ với 6 (chạy đêm; máy đang bận việc khác thì gấp đôi); dung lượng 1,5–2,1 MB/clip (≈ cùng mức bản dọc 1,1–1,4 MB) → ≈ 430 MB, dưới trần 3 MB/clip của `tai-clip-len-storage`.
+
+**Quy ước clip soạn mới**: mọi thứ cần thấy (hình, thẻ, câu hỏi) vẽ trong y 200..1690; không vẽ chữ phụ thuộc vị trí phụ đề/tiêu đề; chữ thân ≥ 55 px để bản ngang còn ≥ 35 px.

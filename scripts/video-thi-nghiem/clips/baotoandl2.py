@@ -10,8 +10,8 @@
 # Bay = hien_tuong_hay_sai[0] (nham voi va cham mem) o LAN 2 (cap so khac Du doan): dinh (sap) 0,25 m/s (ghi_chu kho)
 #   canh lo xo la: xe 1 dung, xe 2 0,50 m/s. Chua noi duoc: hai xe khac khoi luong.
 # Khong viet cong thuc v1', v2' (hop "Mo rong" ngay sau hop trong bai).
-# Cau chot (ca tu suy, ghi trong ghi_chu kho): xe 2 dang chay 0,20 m/s cung chieu, xe 1 toi 0,60 m/s
-#   -> v1' = 0,20 m/s ; v2' = 0,60 m/s (cong thuc mo_hinh kho, m1 = m2). Can buoc tong quat "doi van toc" clip chua chieu.
+# Cau chot (ca tu suy, ghi trong ghi_chu kho tu 27/11): hai xe chay NGUOC chieu, xe 1 toi +0,60 m/s, xe 2 -0,20 m/s
+#   -> v1' = -0,20 m/s ; v2' = +0,60 m/s (moi xe bat nguoc) (cong thuc mo_hinh kho, m1 = m2). Can buoc tong quat "doi van toc" clip chua chieu.
 from engine import *
 
 ROWS = [(0.3, 0.0, 0.3), (0.5, 0.0, 0.5), (0.8, 0.0, 0.8)]   # v1, v1', v2'
@@ -27,10 +27,10 @@ def _kiem_so():
     import json
     k = json.load(open(os.path.join(HERE, "..", "..", "content", "thi-nghiem", "tn-l10-baotoandl-02.json")))
     assert [tuple(r) for r in k["so_lieu_mau"]["hang"]] == ROWS and {p["ky_hieu"]: p for p in k["tham_so"]}["m"]["gia_tri"] == MX
-    gc = k["so_lieu_mau"]["ghi_chu"]; assert "0,25 m/s" in gc and "v1' = 0,20 m/s, v2' = 0,60 m/s" in gc
+    gc = k["so_lieu_mau"]["ghi_chu"]; assert "0,25 m/s" in gc and "v1' = −0,20 m/s, v2' = +0,60 m/s" in gc   # ghi_chu doi 27/11 (cong moi): ngược chiều
     def el(m1, m2, v1, v2): return ((m1 - m2) * v1 + 2 * m2 * v2) / (m1 + m2), ((m2 - m1) * v2 + 2 * m1 * v1) / (m1 + m2)
     for v1, a, b in ROWS: assert all(abs(x - y) < 1e-9 for x, y in zip(el(MX, MX, v1, 0.0), (a, b)))
-    assert [round(x, 2) for x in el(MX, MX, 0.60, 0.20)] == [0.20, 0.60] and round(MX * 0.50 / (2 * MX), 2) == 0.25
+    assert [round(x, 2) for x in el(MX, MX, 0.60, -0.20)] == [-0.20, 0.60] and round(MX * 0.50 / (2 * MX), 2) == 0.25
 _kiem_so()
 
 def pill(d, cx, cy, s, fill, alpha=1.0, size=58):

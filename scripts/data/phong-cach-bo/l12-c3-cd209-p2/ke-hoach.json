@@ -1,68 +1,6 @@
 {
  "chac": [
   {
-   "id": 1494107,
-   "tieu_chi": [
-    "B11",
-    "B12"
-   ],
-   "ly_do": "Tính lại V₃ = 3 lít, V₁ = 1 lít, p₃ = p₁ (a sai), p₂ = 450R lớn nhất (b đúng), Tmax = 600 K (c đúng), A = 300R ≈ 2493 J nên d) 112,2 J sai, khớp khoá; đề thiếu R, lời giải viết nhãn thường và mã LaTeX rời rạc, đoạn d) nhảy bước.",
-   "old": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Vận dụng phương trình trạng thái",
-    "question": "Cho 1 mol khí lí tưởng biến đổi trạng thái được biểu diễn như hình vẽ. Các quá trình  $1\\rightarrow 2$  và  $3\\rightarrow 1$  biểu thị bằng các đoạn thẳng. Quá trình  $2\\rightarrow 3$  biểu thị bằng công thức  $T=450kV−150 V^2$ , k là hằng số, V tính theo lít.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224439560-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:185.5px;height:auto\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Áp suất khí ở trạng thái 3 gấp 3 lần áp suất khí ở trạng thái 1 .",
-      "answer": false
-     },
-     {
-      "text": "Áp suất lớn nhất trong cả chu trình bằng áp suất ở trạng thái 2.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt độ lớn nhất của chu trình bằng 600 K .",
-      "answer": true
-     },
-     {
-      "text": "Công khí thực hiện trong cả quá trình  $1\\rightarrow 2,2\\rightarrow 3$  và  $3\\rightarrow 1$  bằng  $112,2 J$ .",
-      "answer": false
-     }
-    ],
-    "explanation": "a) sai<br>Áp suất khí ở trạng thái 3 bằng áp suất khí ở trạng thái  $1$<br>b) đúng<br>$\\frac{pV}{T}=nR\\Rightarrow V=\\frac{nR}{p}\\cdot T\\Rightarrow$  hệ số góc  $\\frac{nR}{p}$  nhỏ nhất thì  $p$  lớn nhất<br>c) đúng<br>$T^'=450k−300 V=0\\overset{V=2}\\rightarrowk=\\frac{4}{3}\\rightarrow T=600 V−150 V^2\\overset{V=2}\\rightarrowT_{max}=600 K$<br>d) sai<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224439749-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:193.4px;height:auto\" /><br>Theo Viet có  $V_1+V_3=−\\frac{b}{a}=−\\frac{600}{(−150)}=4\\Rightarrow V_1=4−V_3$<br>(3) sang (1) là đẳng áp  $\\Rightarrow \\frac{V_1}{T_1}=\\frac{V_3}{T_3}$<br>$\\Rightarrow \\frac{V_1}{150}=\\frac{V_3}{600V_3−150V_3^2}\\Rightarrow \\frac{4−V_3}{150}=\\frac{1}{600−150V_3}\\Rightarrow V_3=3l\\Rightarrow V_1=1l$<br>Quá trình  $2\\rightarrow 3$  có  $p=\\frac{nRT}{V}=\\frac{R.\\left(600 V−150 V^2\\right)}{V}=(600−150 V)R$  là hàm bậc nhất  $\\Rightarrow p_2=(600−150.1)R=450R$  và  $p_3=(600−150.3)R=150R$<br>$A^'=\\frac{1}{2}\\left(p_2−p_3\\right)\\left(V_3−V_1\\right)=\\frac{1}{2}\\cdot (450−150)\\cdot R\\cdot (3−1)=300R\\approx 2,49\\cdot 10^3J$",
-    "difficultySource": "ai"
-   },
-   "new": {
-    "form": "bai_tap",
-    "type": "true_false",
-    "topic": "Vận dụng phương trình trạng thái",
-    "question": "Cho 1 mol khí lí tưởng biến đổi trạng thái được biểu diễn như hình vẽ. Các quá trình  $1\\rightarrow 2$  và  $3\\rightarrow 1$  biểu thị bằng các đoạn thẳng. Quá trình  $2\\rightarrow 3$  biểu thị bằng công thức  $T=450kV-150V^2$ , k là hằng số, V tính theo lít. Lấy $R = 8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224439560-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:185.5px;height:auto\" />",
-    "difficulty": "kho",
-    "statements": [
-     {
-      "text": "Áp suất khí ở trạng thái 3 gấp 3 lần áp suất khí ở trạng thái 1.",
-      "answer": false
-     },
-     {
-      "text": "Áp suất lớn nhất trong cả chu trình bằng áp suất ở trạng thái 2.",
-      "answer": true
-     },
-     {
-      "text": "Nhiệt độ lớn nhất của chu trình bằng 600 K.",
-      "answer": true
-     },
-     {
-      "text": "Công khí thực hiện trong cả quá trình $1\\to2$, $2\\to3$ và $3\\to1$ bằng $112{,}2\\ \\text{J}$.",
-      "answer": false
-     }
-    ],
-    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đoạn $3\\to1$ là đoạn thẳng đi qua gốc toạ độ trên đồ thị $V$–$T$ nên $\\dfrac{V}{T}$ không đổi, tức đẳng áp và $p_3=p_1$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $pV=nRT\\Rightarrow V=\\dfrac{nR}{p}T$, hệ số góc $\\dfrac{nR}{p}$ càng nhỏ thì $p$ càng lớn; trạng thái 2 có hệ số góc nhỏ nhất.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đạo hàm $T'=450k-300V=0$ tại $V=2$ lít (theo hình) nên $k=\\dfrac{4}{3}$, $T=600V-150V^2$ và $T_{max}=600\\ \\text{K}$.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224439749-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:193.4px;height:auto\" /><p class=\"text-base leading-relaxed my-2\">d) Sai. $T_2=T_3$ nên $V_2=V_1$ và $V_3$ là hai nghiệm của $150V^2-600V+T=0$; theo định lí Viète $V_1+V_3=4$. Đẳng áp $3\\to1$: $\\dfrac{V_1}{150}=\\dfrac{V_3}{600V_3-150V_3^2}\\Rightarrow V_3=3$ lít, $V_1=1$ lít.</p><p class=\"text-base leading-relaxed my-2\">Trên đoạn $2\\to3$: $p=\\dfrac{nRT}{V}=(600-150V)R$ là hàm bậc nhất của $V$ nên $p_2=450R$, $p_3=150R$. Công của chu trình bằng diện tích tam giác: $A=\\dfrac{1}{2}(p_2-p_3)(V_3-V_1)=\\dfrac{1}{2}\\cdot300R\\cdot2=300R\\approx2{,}49\\cdot10^3\\ \\text{J}$, không phải $112{,}2\\ \\text{J}$.</p>",
-    "difficultySource": "ai"
-   }
-  },
-  {
    "id": 1495417,
    "tieu_chi": [
     "B10",
