@@ -3,3 +3,5 @@
 - ht-03 hình lạc đề cần gỡ thẻ img: 673525, 457789
 - Ảnh watermark/logo nguồn khác (bản quyền): 456281, 456702 (thukhoadaihoc.vn), 457786 (EDISON+/vatlythaytuc), 663910 (QPVN)
 - kc-12 ghi chú đạt: 650351 lời giải còn "định luật Charles (đẳng tích)" → sửa khi dò tên định luật; 625694 lẫn đơn vị lít/quả bóng
+- kc-14 chê 457863: bản mới đổi làm tròn → khoá 2,3→2,25 (thầy quyết giữ đề gốc?)
+- kc-18 đạt nhưng đổi khoá Đ/S do viết lại phát biểu: 584232, 1549981, 5694, 735951, 5601, 454241, 464097, 456674
