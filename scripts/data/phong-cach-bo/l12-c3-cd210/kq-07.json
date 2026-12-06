@@ -23,9 +23,6 @@
   ],
   "ly_do": "Nhiễu 51,8 g, 5,17 g là gấp 100 và 10 lần, 0,41 g không ứng với lỗi nào; đề viết lỗi (molM=2) và thiếu R; thay nhiễu bằng kết quả lỗi thật (dùng 27 thay 300 K, quên lấy hiệu).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình Clapeyron – Mendeleev",
    "answer": 2,
    "options": [
     "5,94 g",
@@ -34,9 +31,7 @@
     "15,53 g"
    ],
    "question": "Một bình cầu chứa khí hydrogen ($\\text{H}_2$) có thể tích 200 lít ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $10^5$ Pa. Khi nung nóng khí, vì bình hở nên một phần khí thoát ra ngoài, phần còn lại có nhiệt độ $37\\ ^\\circ\\text{C}$, áp suất vẫn như cũ. Coi thể tích bình không đổi, khí hydrogen là khí lí tưởng có khối lượng mol $M=2$ g/mol. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Khối lượng khí hydrogen đã thoát ra ngoài gần giá trị nào sau đây nhất?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng: $pV=\\dfrac{m}{M}RT$. Bình có $V$ và $p$ không đổi nên $m=\\dfrac{pVM}{RT}$; khối lượng thoát ra bằng hiệu khối lượng khí trước và sau khi nung.</p><p class=\"text-base leading-relaxed my-2\">$m_1=\\dfrac{10^{5}\\cdot0{,}2\\cdot2}{8{,}31\\cdot300}\\approx16{,}04$ g (với $T_1=300$ K, $V=0{,}2\\ \\text{m}^3$).</p><p class=\"text-base leading-relaxed my-2\">$m_2=\\dfrac{10^{5}\\cdot0{,}2\\cdot2}{8{,}31\\cdot310}\\approx15{,}53$ g (với $T_2=310$ K).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=m_1-m_2\\approx0{,}518$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 5,94 g ra từ $16{,}04\\cdot\\dfrac{10}{27}$, tức dùng nhiệt độ °C thay cho kelvin; 16,04 g là khối lượng khí ban đầu; 15,53 g là khối lượng khí còn lại, chưa lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy ΔT/T với T = 27 (°C) thay cho 300 K: 16,04·10/27 ≈ 5,94 g.",
     "B": "Khối lượng khí ban đầu, chưa trừ phần còn lại.",
@@ -52,20 +47,13 @@
   ],
   "ly_do": "Phương án và đề viết \"$28 g/mol$\" (đơn vị chạy chữ nghiêng), thiếu R; chỉ chỉnh hình thức, đáp án 32 g/mol (31,9) giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình Clapeyron – Mendeleev",
-   "answer": 3,
    "options": [
     "28 g/mol",
     "44 g/mol",
     "2 g/mol",
     "32 g/mol"
    ],
-   "question": "Một bình có dung tích 5 lít chứa $12{,}8$ g một chất khí lí tưởng; khi nhiệt độ khí trong bình là $27\\ ^\\circ\\text{C}$ thì áp suất là 200 kPa. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Khối lượng mol của khí này gần giá trị nào sau đây nhất?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình Clapeyron–Mendeleev $pV=\\dfrac{m}{M}RT$ (nhiệt độ tính theo Kelvin) để suy ra khối lượng mol $M=\\dfrac{mRT}{pV}$.</p><p class=\"text-base leading-relaxed my-2\">$M=\\dfrac{12{,}8\\cdot 8{,}31\\cdot 300}{200\\cdot 10^3\\cdot 5\\cdot 10^{-3}}\\approx 31{,}9\\ \\text{g/mol}\\approx 32\\ \\text{g/mol}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A (28 g/mol): với 12,8 g khí này thì $p=\\dfrac{mRT}{MV}\\approx 228$ kPa, không bằng 200 kPa.<br>B (44 g/mol): khi đó $p\\approx 145$ kPa, không bằng 200 kPa.<br>C (2 g/mol): khi đó $p\\approx 3190$ kPa, quá lớn so với 200 kPa.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Một bình có dung tích 5 lít chứa $12{,}8$ g một chất khí lí tưởng; khi nhiệt độ khí trong bình là $27\\ ^\\circ\\text{C}$ thì áp suất là 200 kPa. Lấy $R=8{,}31\\ \\text{J/(mol·K)}$. Khối lượng mol của khí này gần giá trị nào sau đây nhất?"
   }
  },
  {
@@ -189,10 +177,6 @@
   ],
   "ly_do": "Câu rời khỏi đề chung nên thiếu đơn vị của p, V (lời giải ngầm V lít, p Pa); bổ sung đơn vị vào đề, viết lại lời giải; đáp án C giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình Clapeyron – Mendeleev",
-   "answer": 2,
    "options": [
     "$n=\\dfrac{pV}{RT}\\ (\\text{mol})$",
     "$n=\\dfrac{10^{3}pV}{RT}\\ (\\text{mol})$",
@@ -200,9 +184,7 @@
     "$n=\\dfrac{pV}{RT}\\ (\\text{kmol})$"
    ],
    "question": "Một lượng khí lí tưởng chứa trong bình có áp suất $p$ (Pa), thể tích $V$ (lít) và nhiệt độ tuyệt đối $T$ (K). Số mol $n$ của lượng khí đó được xác định bằng biểu thức nào sau đây?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $R=8{,}31\\ \\text{J/(mol·K)}$, $p$ tính bằng Pa thì $V$ phải tính bằng $\\text{m}^3$; $1$ lít $=10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$pV\\cdot10^{-3}=nRT\\Rightarrow n=\\dfrac{pV}{10^{3}RT}\\ (\\text{mol})$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên đổi lít sang $\\text{m}^3$; B nhân $10^{3}$ thay vì chia; D ghi đơn vị kmol cho kết quả tính theo mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi lít sang m³, thiếu hệ số 10⁻³.",
     "B": "Nhân 10³ thay vì chia khi đổi lít sang m³.",
@@ -225,9 +207,6 @@
   ],
   "ly_do": "Đề bỏ lửng \"luôn có áp suất, nhiệt độ, thể tích bằng\" và nhiễu 11,4 lít, 270 K bịa; viết lại thành phát biểu đúng về điều kiện tiêu chuẩn, nhiễu là nhầm °C/K, lít/m³, thể tích mol phụ thuộc loại khí.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Phương trình Clapeyron – Mendeleev",
    "answer": 1,
    "options": [
     "Nhiệt độ là $273\\ ^\\circ\\text{C}$.",
@@ -236,9 +215,7 @@
     "Thể tích của một mol khí phụ thuộc vào loại khí."
    ],
    "question": "Ở điều kiện tiêu chuẩn, phát biểu nào sau đây đúng?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điều kiện tiêu chuẩn: $p=1$ atm $=1{,}013\\cdot10^{5}$ Pa, $T=273$ K ($0\\ ^\\circ\\text{C}$); khi đó 1 mol khí lí tưởng bất kì chiếm $22{,}4$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A nhầm 273 K với $273\\ ^\\circ\\text{C}$; C nhầm đơn vị lít thành $\\text{m}^3$; D sai vì ở cùng điều kiện, 1 mol khí lí tưởng nào cũng có cùng thể tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm 273 K với 273 °C.",
     "C": "22,4 lít, không phải 22,4 m³.",

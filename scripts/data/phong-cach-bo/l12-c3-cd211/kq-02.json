@@ -124,11 +124,7 @@
   ],
   "ly_do": "Ý d) dùng $p_m=\\frac{m}{V}v^2$ chưa được định nghĩa ở đề, 3 ý đầu đều là định nghĩa và đúng; viết lại thành 2 đúng + 2 sai, thêm bối cảnh và ý vận dụng (tốc độ ×2 thì $p$ ×4).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Liên hệ áp suất với động năng phân tử",
    "question": "Một lượng khí lí tưởng gồm $N$ phân tử, mỗi phân tử có khối lượng $m$, chứa trong bình thể tích $V$. Áp suất khí lên thành bình là $p=\\dfrac{1}{3}\\rho\\overline{v^2}$. Các phát biểu sau đúng hay sai?",
-   "difficulty": "de",
    "statements": [
     {
      "text": "$\\rho=\\dfrac{Nm}{V}$ là khối lượng riêng của khí.",
@@ -148,8 +144,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\rho=\\dfrac{Nm}{V}$ là khối lượng khí trong một đơn vị thể tích, tức khối lượng riêng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\overline{v^2}=\\dfrac{v_1^2+v_2^2+\\cdots+v_N^2}{N}$ là trung bình của các bình phương tốc độ, không phải bình phương của tốc độ trung bình $(\\overline{v})^2$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Động năng tịnh tiến trung bình của một phân tử là $\\overline{E}_d=\\dfrac{m\\overline{v^2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Giữ nguyên $\\rho$ thì $p=\\dfrac{1}{3}\\rho\\overline{v^2}$ tỉ lệ với $\\overline{v^2}$; tốc độ tăng 2 lần thì $\\overline{v^2}$ tăng $2^2=4$ lần nên $p$ tăng 4 lần, không phải 2 lần.</p>",
-   "theorySection": 0,
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "v² trung bình là trung bình của bình phương tốc độ, khác bình phương của tốc độ trung bình.",
     "3": "p tỉ lệ với v²: tốc độ ×2 thì áp suất ×4."
@@ -263,10 +257,6 @@
   ],
   "ly_do": "Đề không cho dữ kiện nào (áp suất 107 500 Pa và khối lượng riêng 1,29 kg/m³ chỉ nằm trong lời giải) nên không giải được; bổ sung vào đề ($3p/\\rho=2{,}5\\cdot10^5$ m²/s² kiểm lại đúng), ghi đơn vị trong $…$, viết lại \"Sai vì…\". Cần thầy xác nhận dữ kiện gốc.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
-   "answer": 3,
    "options": [
     "$25\\cdot10^{4}$ m/s.",
     "$500$ m/s.",
@@ -274,9 +264,7 @@
     "$25\\cdot10^{4}$ m²/s²."
    ],
    "question": "Không khí ở áp suất $107\\,500$ Pa có khối lượng riêng $1{,}29$ kg/m³. Giá trị trung bình của bình phương tốc độ của các phân tử không khí là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $p=\\dfrac{1}{3}\\rho\\overline{v^2}$ suy ra $\\overline{v^2}=\\dfrac{3p}{\\rho}$.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{v^2}=\\dfrac{3\\cdot107\\,500}{1{,}29}=2{,}5\\cdot10^{5}\\ \\text{m}^2/\\text{s}^2=25\\cdot10^{4}\\ \\text{m}^2/\\text{s}^2$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì đúng con số nhưng sai đơn vị: $\\overline{v^2}$ đo bằng m²/s², không phải m/s.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $500$ m/s $=\\sqrt{\\overline{v^2}}$ là tốc độ căn quân phương, không phải $\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $125\\cdot10^{3}=\\dfrac{3p}{2\\rho}$: dùng hệ số $\\dfrac{2}{3}$ thay cho $\\dfrac{1}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đúng con số nhưng sai đơn vị: v² đo bằng m²/s².",
     "B": "500 m/s là căn bậc hai của v², không phải v².",

@@ -104,31 +104,7 @@
   ],
   "ly_do": "Ý b), c), d) cần giả thiết toàn bộ điện năng chuyển thành nhiệt cho nước nhưng đề không nêu \"bỏ qua hao phí\" nên đúng/sai không dứt khoát; thêm điều kiện này vào bối cảnh (đáp án các ý giữ nguyên).",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Một ấm điện có công suất 1000 W đun 300 g nước có nhiệt độ ban đầu là  $20^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn. Để nước trong ấm sôi thêm 2 phút thì tắt bếp. Lấy nhiệt dung riêng và nhiệt hoá hơi riêng của nước là  $c=4200 J/kgK$  và  $L=2,26.10^6 J/kg$. Bỏ qua hao phí nhiệt ra môi trường.",
-   "difficulty": "trung-binh",
-   "statements": [
-    {
-     "text": "Nhiệt lượng cần để nước đạt đến nhiệt độ sôi là 10080 J .",
-     "answer": false
-    },
-    {
-     "text": "Thời gian cần để nước đạt đến nhiệt độ sôi là  $100,8 s$ .",
-     "answer": true
-    },
-    {
-     "text": "Nhiệt lượng nước đã nhận được trong thời gian đun thêm 2 phút là  $12.10^4 J$ .",
-     "answer": true
-    },
-    {
-     "text": "Thời gian để hóa hơi hoàn toàn 300 g nước tính từ khi nước sôi là 600 s .",
-     "answer": false
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Nhiệt lượng cần để nước (0,3 kg) tăng từ 20 °C lên 100 °C: Q1 = m·c·ΔT = 0,3×4200×80 = 100 800 J, không phải 10 080 J như đề nêu (lệch đúng 10 lần).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thời gian đun tới khi sôi: $t_1$ = Q1/P = 100800/1000 = 100,8 s, khớp với giá trị Q1 = 100 800 J tính đúng ở trên.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong 2 phút (120 s) đun thêm, nhiệt lượng nước nhận được: Q2 = P·t = 1000×120 = 120 000 J = 12.10⁴ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt lượng cần hóa hơi hoàn toàn 0,3 kg nước: Q3 = m·L = 0,3×2,26.10⁶ = 678 000 J; thời gian cần: t3 = Q3/P = 678000/1000 = 678 s, không phải 600 s.</p>",
-   "difficultySource": "ai"
+   "question": "Một ấm điện có công suất 1000 W đun 300 g nước có nhiệt độ ban đầu là  $20^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn. Để nước trong ấm sôi thêm 2 phút thì tắt bếp. Lấy nhiệt dung riêng và nhiệt hoá hơi riêng của nước là  $c=4200 J/kgK$  và  $L=2,26.10^6 J/kg$. Bỏ qua hao phí nhiệt ra môi trường."
   }
  },
  {
@@ -173,9 +149,6 @@
   ],
   "ly_do": "Nhiễu C (5445 J) và D (9091 J) là số bịa — chính lời giải thừa nhận \"không có dữ kiện nào dẫn tới\"; thay bằng kết quả của lỗi cụ thể (chia thay vì nhân, bỏ khối lượng, nhân khối lượng hai lần).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "2090 J.",
@@ -183,10 +156,7 @@
     "8360 J.",
     "16 720 J."
    ],
-   "question": "Cho nhiệt dung riêng của nước là  $4180 J/kg$ .K. Nhiệt lượng cần cung cấp để 2 kg nước tăng thêm  $1^{^{\\circ}}C$  là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu vào khi không đổi trạng thái: $Q=mc\\Delta t$; độ tăng 1 °C bằng độ tăng 1 K.</p><p class=\"text-base leading-relaxed my-2\">$Q=2\\cdot4180\\cdot1=8360$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2090 J là lấy $c/m$ thay vì $mc$; 4180 J là bỏ qua khối lượng 2 kg; 16 720 J là nhân khối lượng hai lần ($m^2c\\Delta t$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia nhiệt dung riêng cho khối lượng: $4180/2=2090$ thay vì nhân.",
     "B": "Bỏ qua khối lượng 2 kg, chỉ lấy $c\\Delta t$ của 1 kg.",
@@ -232,9 +202,6 @@
   ],
   "ly_do": "Nhiễu 45, 50, 30 °C là số bịa (lời giải phải giải thích bằng cách thử cộng 58) và lời giải còn dòng meta \"90 °C mất định dạng\"; thay bằng lỗi cụ thể (lấy Δt làm nhiệt độ đầu, cộng thay vì trừ, quên đổi kJ).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "58 °C",
@@ -242,10 +209,7 @@
     "148 °C",
     "32 °C"
    ],
-   "question": "Một khối chì có khối lượng 5 kg, nhiệt dung riêng là 130 J/kg.K. Sau khi nhận thêm nhiệt lượng 37,7 kJ thì nhiệt độ của nó là 90 °C. Hỏi nhiệt độ ban đầu của khối chì là bao nhiêu?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu vào để vật nóng lên: $Q=mc(t_2-t_1)$ nên $t_1=t_2-\\dfrac{Q}{mc}$.</p><p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ: $\\Delta t=\\dfrac{Q}{mc}=\\dfrac{37\\,700}{5\\cdot130}=58\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$t_1=90-58=32\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 58 °C là độ tăng nhiệt độ chứ không phải nhiệt độ ban đầu; 148 °C do cộng 58 vào 90 thay vì trừ; 89,9 °C do dùng $Q=37{,}7$ J (chưa đổi kJ ra J).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ $\\Delta t=58\\ ^\\circ\\text{C}$ làm nhiệt độ ban đầu.",
     "B": "Chưa đổi 37,7 kJ ra J: $\\Delta t=0{,}058$ nên $t_1=90-0{,}058\\approx89{,}9$.",
@@ -262,9 +226,6 @@
   ],
   "ly_do": "Nhiễu A và D \"(m ± c)t1t2\" cộng/trừ khối lượng với nhiệt dung riêng là bịa, không phải hiểu lầm kinh điển; công thức lại lẫn t2/$t_1$ chữ thường và LaTeX. Thay bằng lỗi thật (chỉ dùng nhiệt độ cuối, nhân/chia sai, cộng nhiệt độ).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "$Q=mct_2.$",
@@ -273,9 +234,7 @@
     "$Q=mc(t_2+t_1).$"
    ],
    "question": "Một vật có khối lượng $m$, nhiệt dung riêng $c$, tăng nhiệt độ từ $t_1$ lên $t_2$ thì nó thu vào một nhiệt lượng là:",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu vào khi nhiệt độ tăng, vật không đổi trạng thái: $Q=mc\\Delta t$ với $\\Delta t=t_2-t_1$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $Q=mc(t_2-t_1)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $Q=mct_2$ chỉ dùng nhiệt độ cuối, không phụ thuộc $t_1$; $\\dfrac{m(t_2-t_1)}{c}$ đặt $c$ ở mẫu số nên đơn vị không phải J; $mc(t_2+t_1)$ dùng tổng thay cho hiệu, khi $t_2=t_1$ lại cho $Q\\neq0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ dùng nhiệt độ cuối $t_2$ thay cho độ biến thiên nhiệt độ.",
     "B": "Chia cho $c$ thay vì nhân: đơn vị sai, không phải nhiệt lượng.",
@@ -292,9 +251,6 @@
   ],
   "ly_do": "Nhiễu A (226 s) và C (446 s) là số bịa, lời giải chỉ kiểm bằng phép nhân ngược; thay bằng lỗi thật (Δt = 20 K, Δt = t1 + t2). Sửa luôn đơn vị \"J/KgK\" thành J/(kg.K).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "84 s.",
@@ -303,9 +259,7 @@
     "420 s."
    ],
    "question": "Một ấm điện chứa 1 lít nước có nhiệt độ ban đầu 20 °C, cho dòng điện chạy qua đây đun trong ấm điện. Hỏi sau bao lâu nước trong ấm sẽ sôi? Biết công suất tiêu thụ của ấm là 1000 W, bỏ qua nhiệt lượng do ấm thu được và nhiệt lượng tỏa vào môi trường. Nhiệt dung riêng của nước là 4200 J/(kg.K).",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua hao phí nên toàn bộ điện năng của ấm biến thành nhiệt làm nóng nước: $Pt=mc\\Delta t$. Nước sôi ở 100 °C nên $\\Delta t=100-20=80$ K.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng 1 lít nước là $m=1$ kg: $Q=mc\\Delta t=1\\cdot4200\\cdot80=336\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{Q}{P}=\\dfrac{336\\,000}{1000}=336$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 84 s lấy $\\Delta t=20$ K (nhiệt độ đầu); 504 s lấy $\\Delta t=100+20=120$ K (cộng thay vì trừ); 420 s lấy $\\Delta t=100$ K (bỏ qua nhiệt độ đầu 20 °C).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy $\\Delta t=20$ K: $4200\\cdot20/1000=84$ s.",
     "B": "Cộng nhiệt độ: $\\Delta t=100+20=120$ K nên $t=504$ s.",
@@ -322,9 +276,6 @@
   ],
   "ly_do": "Nhiễu 42 000, 2100, 8200 J là số bịa (không ứng với lỗi nào); thay bằng lỗi đổi đơn vị khối lượng/quên Δt. Chuẩn hoá \"4180J/kg.K\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 1,
    "options": [
     "418 J.",
@@ -333,9 +284,7 @@
     "4 180 000 J."
    ],
    "question": "Cho biết nhiệt dung riêng của nước 4180 J/(kg.K). Người ta cần làm 100 g nước tăng lên thêm 10 °C thì cần cung cấp một nhiệt lượng cho lượng nước đó là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để làm nóng một vật: $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m=100\\ \\text{g}=0{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}1\\cdot4180\\cdot10=4180$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 418 J do đổi nhầm 100 g thành 0,01 kg; 41 800 J do coi 100 g là 1 kg; 4 180 000 J do không đổi gam ra kilôgam.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi nhầm 100 g thành 0,01 kg nên kết quả nhỏ hơn 10 lần.",
     "C": "Coi 100 g là 1 kg: $1\\cdot4180\\cdot10=41\\,800$ J.",
@@ -362,9 +311,6 @@
   ],
   "ly_do": "Nhiễu B (112,5) là số bịa; C (380) và D (460) chỉ là nhiệt dung riêng của kim loại khác, không ứng với lỗi tính nào. Thay bằng kết quả các lỗi cụ thể (quên đổi g, quên khối lượng, quên Δt).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "0,88 J/(kg.K).",
@@ -372,10 +318,7 @@
     "880 J/(kg.K).",
     "35 200 J/(kg.K)."
    ],
-   "question": "Nhiệt lượng mà một vật đồng chất thu vào để tăng nhiệt độ thêm  $40^{^{\\circ}}C$  là  $17,6 kJ$ . Bỏ qua sự trao đổi nhiệt với môi trường. Biết khối lượng của vật là 500 g , nhiệt dung riêng của chất làm vật là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu vào khi tăng nhiệt độ, không đổi thể: $Q=mc\\Delta t$, suy ra $c=\\dfrac{Q}{m\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$m=500\\ \\text{g}=0{,}5$ kg, $Q=17\\,600$ J, $\\Delta t=40$ K.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{17\\,600}{0{,}5\\cdot40}=880$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,88 do chưa đổi 500 g ra kg; 440 do quên chia cho khối lượng; 35 200 do quên chia cho $\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chưa đổi 500 g ra kg: $17\\,600/(500\\cdot40)=0{,}88$.",
     "B": "Quên chia cho khối lượng: $17\\,600/40=440$.",
@@ -407,9 +350,6 @@
   ],
   "ly_do": "Nhiễu 1675,5; 1765,5; 1556,7 kJ chỉ là hoán vị chữ số, lời giải thừa nhận phải kiểm ngược bằng Δt; thay bằng lỗi thật (Δt = 25, Δt = 100, Δt = 125).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "2612,5 kJ",
@@ -417,10 +357,7 @@
     "1567,5 kJ",
     "522,5 kJ"
    ],
-   "question": "Cho biết nhiệt dung riêng và khối lượng riêng của nước lần lượt là  $4180 J/kg.K$  và  $1 kg/dm^3.$  Để đun sôi 5 lít nước từ nhiệt độ  $25^{\\circ}C$  đến khi sôi ở  $100^{\\circ}C$  cần cung cấp một nhiệt lượng bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng đun nóng nước không đổi thể: $Q=mc\\Delta t$; cần đổi thể tích sang khối lượng.</p><p class=\"text-base leading-relaxed my-2\">$D=1\\ \\text{kg/dm}^3$ và 1 lít $=1\\ \\text{dm}^3$ nên $m=5$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=5\\cdot4180\\cdot(100-25)=1\\,567\\,500$ J $=1567{,}5$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 522,5 kJ lấy $\\Delta t=25$ °C (nhiệt độ đầu); 2090 kJ lấy $\\Delta t=100$ °C (bỏ nhiệt độ đầu); 2612,5 kJ lấy $\\Delta t=125$ °C (cộng thay vì trừ).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng hai nhiệt độ: $\\Delta t=100+25=125$ K nên $Q=2612{,}5$ kJ.",
     "B": "Bỏ qua nhiệt độ đầu: $\\Delta t=100$ K nên $Q=2090$ kJ.",
@@ -437,9 +374,6 @@
   ],
   "ly_do": "Nhiễu B, C: 8,8 K lệch chỉ ở đơn vị còn 15,2 là số bịa; lời giải dán nguyên văn kí hiệu rối. Thay bằng lỗi thật (bỏ nhiệt dung ấm, lấy ΔT làm nhiệt độ đầu, cộng thay vì trừ); đáp số 8,8 °C đúng (ΔT = 700 000/8624 ≈ 81,2).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "171,2 °C.",
@@ -447,10 +381,7 @@
     "6,3 °C.",
     "8,8 °C."
    ],
-   "question": "Một ấm đun nước bằng nhôm có khối lượng  $m_1=300 g$ , chứa  $m_2=2 kg$  nước được đun trên bếp. Khi nhận được nhiệt lượng 700 kJ thì ấm đạt đến nhiệt độ 90 $℃$ . Bỏ qua sự thất thoát nhiệt độ ra môi trường. Hỏi nhiệt độ ban đầu của ấm là bao nhiêu? Biết nhiệt dung riêng của nhôm và nước lần lượt là  $c_1=880 J∙{kg}^{-1}∙K^{-1}$  và  $c_2=4180 J∙{kg}^{-1}∙K^{-1}$ .",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấm nhôm và nước cùng thu nhiệt: $Q=(m_1c_1+m_2c_2)(t-t_0)$ với $t=90\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$m_1c_1+m_2c_2=0{,}3\\cdot880+2\\cdot4180=8624$ J/K.</p><p class=\"text-base leading-relaxed my-2\">$t-t_0=\\dfrac{700\\,000}{8624}\\approx81{,}2$ nên $t_0=90-81{,}2\\approx8{,}8\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 6,3 °C do bỏ nhiệt dung của ấm ($\\Delta t=700\\,000/8360\\approx83{,}7$); 81,2 °C là độ tăng nhiệt độ chứ không phải nhiệt độ ban đầu; 171,2 °C do cộng thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng thay vì trừ: $90+81{,}2=171{,}2$.",
     "B": "Lấy độ tăng nhiệt độ $\\Delta t\\approx81{,}2$ làm nhiệt độ ban đầu.",
@@ -466,20 +397,13 @@
   ],
   "ly_do": "Nhiễu 1 150; 71,2; 58,8 J/(kg.K) không ứng với lỗi tính nào (lời giải chỉ thử ngược); thay bằng lỗi thật (chưa đổi g, quên khối lượng, quên Δt).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "460 J/(kg.K).",
     "0,46 J/(kg.K).",
     "138 J/(kg.K).",
     "18 400 J/(kg.K)."
    ],
-   "question": "Một vật đồng chất được cung cấp một nhiệt lượng 5 520 J làm nhiệt độ của vật tăng thêm 40 K. Bỏ qua sự trao đổi nhiệt với môi trường. Biết khối lượng của vật là 300 g, nhiệt dung riêng của chất làm vật là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật nhận nhiệt và không trao đổi nhiệt với môi trường nên $Q=mc\\Delta T$, suy ra $c=\\dfrac{Q}{m\\Delta T}$.</p><p class=\"text-base leading-relaxed my-2\">$m=300\\ \\text{g}=0{,}3$ kg: $c=\\dfrac{5520}{0{,}3\\cdot40}=460$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,46 do chưa đổi 300 g ra kg; 138 do quên chia cho khối lượng; 18 400 do quên chia cho $\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Chưa đổi 300 g ra kg: $5520/(300\\cdot40)=0{,}46$.",
     "C": "Quên chia cho khối lượng: $5520/40=138$.",
@@ -509,14 +433,8 @@
   ],
   "ly_do": "Đáp số 1250 s đúng, nhưng đề có \"$$\" thừa, không cho khối lượng riêng để đổi 1 lít ra kg (lời giải tự dùng 1000 kg/m³) và lời giải chép hai lần, lộn xộn; thêm dữ kiện khối lượng riêng vào đề và viết lại lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "short_answer",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": "1250",
    "question": "Một chai chứa 1 lít nước ngọt (coi khối lượng riêng bằng $1000\\ \\text{kg/m}^3$), ban đầu ở $30\\ ^\\circ\\text{C}$, được đặt vào tủ lạnh có nhiệt độ $5\\ ^\\circ\\text{C}$. Biết nhiệt dung riêng của nước ngọt là $4000\\ \\text{J/(kg·K)}$. Tính thời gian (đơn vị giây) cần thiết để làm lạnh chai nước ngọt nếu công suất của tủ lạnh là $100\\ \\text{W}$ và hiệu suất làm lạnh nước ngọt là $80\\ \\%$.",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần lấy đi để chai nước ngọt hạ từ 30 °C xuống 5 °C: $Q=mc\\Delta T$ với $m=1$ lít $\\cdot\\,1000\\ \\text{kg/m}^3=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=1\\cdot4000\\cdot(30-5)=10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng tủ lạnh lấy đi bằng $HPt$ nên $t=\\dfrac{Q}{HP}=\\dfrac{10^5}{0{,}8\\cdot100}=1250$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1250 s.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần lấy đi để chai nước ngọt hạ từ 30 °C xuống 5 °C: $Q=mc\\Delta T$ với $m=1$ lít $\\cdot\\,1000\\ \\text{kg/m}^3=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=1\\cdot4000\\cdot(30-5)=10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng tủ lạnh lấy đi bằng $HPt$ nên $t=\\dfrac{Q}{HP}=\\dfrac{10^5}{0{,}8\\cdot100}=1250$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1250 s.</p>"
   }
  }
 ]

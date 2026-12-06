@@ -218,11 +218,7 @@
   ],
   "ly_do": "Bốn ý đều Đúng (đề Bộ có ý sai đánh vào hiểu lầm), câu dẫn nói \"Hình là một đèn pin\" nhưng không có hình, ý d \"tự làm tại nhà\" lạc chuẩn; viết lại câu dẫn mô tả cấu tạo, giữ a, b Đúng, đổi c, d thành hai ý Sai về tốc độ lắc và nam châm đứng yên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Định luật Faraday và định luật Lenz",
    "question": "Một loại đèn pin có thể sạc lại bằng cách lắc theo trục dọc của nó. Bên trong đèn có một nam châm trượt được qua lại trong lòng một cuộn dây; hai đầu cuộn dây nối với mạch sạc pin. Mỗi phát biểu sau đây đúng hay sai?",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi lắc đèn pin, nam châm sẽ dao động qua lại trong cuộn dây, làm từ trường qua cuộn dây tăng, giảm dẫn đến từ thông qua cuộn dây biến đổi và làm xuất hiện suất điện động cảm ứng trong cuộn dây.",
@@ -241,8 +237,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn pin lắc hoạt động theo hiện tượng cảm ứng điện từ: từ thông qua cuộn dây biến thiên thì xuất hiện suất điện động cảm ứng $|e_c| = N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nam châm chuyển động qua lại trong cuộn dây làm từ thông qua cuộn dây tăng, giảm nên xuất hiện suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Suất điện động cảm ứng tạo ra hiệu điện thế ở hai đầu cuộn dây; cuộn dây nối với mạch sạc kín nên có dòng điện nạp cho pin.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lắc chậm hơn thì từ thông biến thiên chậm hơn, $\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ nhỏ hơn nên suất điện động và dòng điện sạc nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nam châm đứng yên thì từ thông qua cuộn dây không đổi (dù khác 0), không có suất điện động cảm ứng nên không có dòng điện sạc.</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn pin lắc hoạt động theo hiện tượng cảm ứng điện từ: từ thông qua cuộn dây biến thiên thì xuất hiện suất điện động cảm ứng $|e_c| = N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nam châm chuyển động qua lại trong cuộn dây làm từ thông qua cuộn dây tăng, giảm nên xuất hiện suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Suất điện động cảm ứng tạo ra hiệu điện thế ở hai đầu cuộn dây; cuộn dây nối với mạch sạc kín nên có dòng điện nạp cho pin.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lắc chậm hơn thì từ thông biến thiên chậm hơn, $\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ nhỏ hơn nên suất điện động và dòng điện sạc nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nam châm đứng yên thì từ thông qua cuộn dây không đổi (dù khác 0), không có suất điện động cảm ứng nên không có dòng điện sạc.</p>"
   }
  },
  {
@@ -271,12 +266,32 @@
  },
  {
   "id": 1510372,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B9",
    "B11"
   ],
-  "ly_do": "Đã xem hình (cực N trong đầu phải ống dây, M, N trên dây nối ra điện kế): ý d khẳng định dòng trong MN chiều M → N \"theo chiều quấn dây trên hình\" nhưng chiều quấn trên ảnh không đọc chắc (cùng vướng mắc với 453543, 1480383); đề còn viết \"3W\" thay cho 3 Ω, \"9.10−3Wb/s\"."
+  "ly_do": "Đã xem hình (cực N trong đầu phải ống dây, M, N trên dây nối ra điện kế): ý d khẳng định dòng trong MN chiều M → N \"theo chiều quấn dây trên hình\" nhưng chiều quấn trên ảnh không đọc chắc (cùng vướng mắc với 453543, 1480383); đề còn viết \"3W\" thay cho 3 Ω, \"9.10−3Wb/s\". · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Khi nam châm và cuộn dây đứng yên thì dòng điện cảm ứng xuất hiện trong cuộn dây luôn không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Khi di chuyển nam châm ra xa hoặc lại gần cuộn dây thì trong cuộn dây xuất hiện một suất điện động cảm ứng.",
+     "answer": true
+    },
+    {
+     "text": "Nam châm di chuyển với tốc độ càng lớn thì độ lớn dòng điện cảm ứng càng lớn.",
+     "answer": true
+    },
+    {
+     "text": "Biết điện trở tổng cộng của cuộn dây và điện kế G là 3 Ω. Cho nam châm dịch chuyển ra xa cuộn dây sao cho số chỉ của điện kế G không đổi và bằng 3 mA. Khi này, tốc độ biến thiên của từ thông qua cuộn dây là $9.10^{-3}$ Wb/s và dòng điện cảm ứng trong đoạn dây MN có chiều từ M đến N.",
+     "answer": true
+    }
+   ]
+  }
  },
  {
   "id": 1510408,
@@ -296,11 +311,11 @@
  },
  {
   "id": 1516513,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B4",
    "B9"
   ],
-  "ly_do": "Ý c (tốc độ sóng dừng trên dây đàn, v = 2ℓf) thuộc chương Sóng lớp 11, lạc chủ đề cảm ứng điện từ; ý d cho tốc độ biến thiên từ thông 0,01 Wb/s, suất điện động 15 V là phi thực tế với pickup guitar (cỡ mV)."
+  "ly_do": "Ý c (tốc độ sóng dừng trên dây đàn, v = 2ℓf) thuộc chương Sóng lớp 11, lạc chủ đề cảm ứng điện từ; ý d cho tốc độ biến thiên từ thông 0,01 Wb/s, suất điện động 15 V là phi thực tế với pickup guitar (cỡ mV). · 2026-12-06 giải lại: giữ nguyên"
  }
 ]

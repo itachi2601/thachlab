@@ -160,14 +160,8 @@
   ],
   "ly_do": "Đề viết “nhiên liệu U trên” nhưng không cho năng lượng mỗi phân hạch, $N_A$, số ngày; bổ sung 200 MeV (đúng số lời giải dùng), đáp số 962 giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "short_answer",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
-   "answer": "962",
    "question": "Một nhà máy điện nguyên tử dùng nhiên liệu ${}_{92}^{235}U$, có công suất $625$ MW, hiệu suất $25\\%$. Mỗi phân hạch toả ra $200$ MeV; lấy $N_A=6{,}02\\cdot10^{23}$ mol$^{-1}$, $1$ MeV $=1{,}6\\cdot10^{-13}$ J, một năm có 365 ngày. Lượng nhiên liệu ${}_{92}^{235}U$ tiêu thụ hằng năm là bao nhiêu kg (làm tròn kết quả đến chữ số hàng đơn vị)?",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch cần cung cấp $E=\\dfrac{Pt}{H}$; số phân hạch $N=\\dfrac{E}{E_1}$; khối lượng $m=\\dfrac{N}{N_A}M$.</p><p class=\"text-base leading-relaxed my-2\">$Pt=625\\cdot10^{6}\\cdot365\\cdot86400\\approx1{,}971\\cdot10^{16}$ J nên $E=\\dfrac{1{,}971\\cdot10^{16}}{0{,}25}\\approx7{,}884\\cdot10^{16}$ J.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{7{,}884\\cdot10^{16}}{3{,}2\\cdot10^{-11}}\\approx2{,}464\\cdot10^{27}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{2{,}464\\cdot10^{27}}{6{,}02\\cdot10^{23}}\\cdot235\\approx9{,}62\\cdot10^{5}$ g $\\approx962$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $962$ kg.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch cần cung cấp $E=\\dfrac{Pt}{H}$; số phân hạch $N=\\dfrac{E}{E_1}$; khối lượng $m=\\dfrac{N}{N_A}M$.</p><p class=\"text-base leading-relaxed my-2\">$Pt=625\\cdot10^{6}\\cdot365\\cdot86400\\approx1{,}971\\cdot10^{16}$ J nên $E=\\dfrac{1{,}971\\cdot10^{16}}{0{,}25}\\approx7{,}884\\cdot10^{16}$ J.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{7{,}884\\cdot10^{16}}{3{,}2\\cdot10^{-11}}\\approx2{,}464\\cdot10^{27}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{2{,}464\\cdot10^{27}}{6{,}02\\cdot10^{23}}\\cdot235\\approx9{,}62\\cdot10^{5}$ g $\\approx962$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $962$ kg.</p>"
   }
  },
  {
@@ -178,11 +172,6 @@
   ],
   "ly_do": "Ý d “số neutron thu được trong lò” hiểu được hai cách (2,5N hay 1,5N) nên không dứt khoát; đổi thành “được giải phóng” và để Sai với con số 1,5N → 2Đ–2S.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
-   "question": "Một nhà máy điện nguyên tử tiêu thụ trung bình 58,75 g  ${}_{92}^{235}U$ mỗi ngày. Biết hiệu suất của nhà máy là 25%; mỗi hạt nhân nguyên tử phân hạch giải phóng 200 MeV và trung bình có 2,5 neutron được giải phóng.<br>Cho NA = 6,02.10<sup>23</sup> hạt/mol; 1 MeV = 1,6.10<sup>−13</sup>J.",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Mỗi ngày, nhà máy điện nguyên tử đó tiêu thụ trung bình 1,505.10<sup>23</sup> nguyên tử  ${}_{92}^{235}U$",
@@ -202,7 +191,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Số hạt nhân trong 58,75 g: $N=\\dfrac{m}{A}N_A=\\dfrac{58{,}75}{235}\\cdot6{,}02\\cdot10^{23}=1{,}505\\cdot10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Năng lượng toả ra $W=N\\cdot200$ MeV $=3{,}01\\cdot10^{25}$ MeV $\\approx4{,}816\\cdot10^{12}$ J; con số $3{,}01\\cdot10^{25}$ là tính theo MeV, không phải J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Công suất điện bằng hiệu suất nhân công suất toả nhiệt trong một ngày: $P=H\\dfrac{W}{t}=0{,}25\\cdot\\dfrac{4{,}816\\cdot10^{12}}{86\\,400}\\approx13{,}94\\cdot10^{6}$ W $=13{,}94$ MW.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mỗi phân hạch giải phóng trung bình 2,5 neutron nên số neutron giải phóng là $2{,}5N=2{,}5\\cdot1{,}505\\cdot10^{23}\\approx3{,}76\\cdot10^{23}$ hạt; $2{,}2575\\cdot10^{23}=1{,}5N$ là đã trừ neutron bị hấp thụ.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "3,01·10^25 là năng lượng tính theo MeV, chưa đổi sang J.",
     "3": "Đã trừ neutron bị hấp thụ (1,5N); số neutron giải phóng là 2,5N."
@@ -289,11 +277,7 @@
   ],
   "ly_do": "Ý c đưa số 1,93·10^14 MeV không ứng lỗi nào và câu có 3 ý Sai; viết lại c thành ý Đúng 5,12·10^23 MeV (2Đ–2S), bổ sung $N_A$ vào bối cảnh.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
    "question": "Một nhà máy điện hạt nhân dùng nhiên liệu uranium ${}_{92}^{235}U$ . Biết công suất phát điện là 500 MW và hiệu suất chuyển hóa năng lượng hạt nhân thành điện năng là 20%. Cho rằng khi một hạt nhân uranium  ${}_{92}^{235}U$  phân hạch thì tỏa ra năng lượng là 3,20.10<sup>−11</sup>J . Biết khối lượng mol của  ${}_{92}^{235}U$  là 235 g/mol, $N_A=6{,}02\\cdot10^{23}$ mol$^{-1}$.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Phản ứng hạt nhân được khai thác bên trong các nhà máy điện hạt nhân hầu hết là phản ứng phân hạch.",
@@ -313,7 +297,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Các nhà máy điện hạt nhân hiện nay khai thác năng lượng của phản ứng phân hạch (uranium, plutonium); phản ứng nhiệt hạch chưa được dùng để phát điện thương mại.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $A=Pt=500\\cdot10^{6}\\cdot3600=1{,}8\\cdot10^{12}$ J; số $0{,}50\\cdot10^{9}$ J chỉ là điện năng trong 1 s (quên nhân thời gian 3600 s).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N=\\dfrac{m}{M}N_A=\\dfrac{1}{235}\\cdot6{,}02\\cdot10^{23}\\approx2{,}56\\cdot10^{21}$ hạt nên $E=N\\Delta E\\approx8{,}2\\cdot10^{10}$ J $=\\dfrac{8{,}2\\cdot10^{10}}{1{,}6\\cdot10^{-13}}\\approx5{,}12\\cdot10^{23}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Điện năng một năm $A=Pt=500\\cdot10^{6}\\cdot365\\cdot86\\,400\\approx1{,}577\\cdot10^{16}$ J, năng lượng hạt nhân cần $Q=\\dfrac{A}{H}\\approx7{,}88\\cdot10^{16}$ J, khối lượng $m=\\dfrac{7{,}88\\cdot10^{16}}{8{,}2\\cdot10^{10}}$ g $\\approx9{,}62\\cdot10^{5}$ g $\\approx962$ kg, không phải 926 kg.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "0,50·10^9 J là điện năng trong 1 s, quên nhân 3600 s.",
     "3": "Tính đúng ra khoảng 962 kg, không phải 926 kg."

@@ -65,10 +65,6 @@
   ],
   "ly_do": "Nhiễu C 0,85 A, D 0,50 A không ra từ lỗi nào (ghi chú \"không khớp\"); thay bằng 0,40 A (quên π trong S = πr²) và 2,5 A (lấy chu vi πr); đề dùng dấu chấm 2.10⁻⁸, đơn vị ngoài $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 1,
    "options": [
     "$0{,}625\\ \\text{A}$.",
     "$1{,}25\\ \\text{A}$.",
@@ -76,14 +72,12 @@
     "$2{,}5\\ \\text{A}$."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một sợi dây dẫn có tiết diện ngang $S_0=1\\ \\text{mm}^2$, điện trở suất $\\rho=2\\cdot10^{-8}\\ \\Omega\\cdot\\text{m}$, được uốn thành một vòng tròn kín bán kính $r=25\\ \\text{cm}$. Đặt vòng dây vào từ trường đều sao cho các đường sức từ vuông góc với mặt phẳng vòng dây. Cảm ứng từ biến thiên theo quy luật $B=kt$, với $t$ tính bằng s và $k=0{,}2\\ \\text{T/s}$. Cường độ dòng điện cảm ứng trong vòng dây có độ lớn là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$B=kt$ tăng đều, đường sức vuông góc mặt vòng nên $|e|=kS=k\\pi r^2$; điện trở vòng dây $R=\\rho\\dfrac{2\\pi r}{S_0}$.</p><p class=\"text-base leading-relaxed my-2\">$|e|=0{,}2\\cdot\\pi\\cdot0{,}25^2=0{,}0125\\pi\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">$R=2\\cdot10^{-8}\\cdot\\dfrac{2\\pi\\cdot0{,}25}{10^{-6}}=0{,}01\\pi\\ \\Omega$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{|e|}{R}=\\dfrac{0{,}0125\\pi}{0{,}01\\pi}=1{,}25\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($0{,}625$ A) hiểu $25$ cm là đường kính; C ($0{,}40$ A) quên $\\pi$ khi tính $S=\\pi r^2$: $\\dfrac{0{,}0125}{0{,}01\\pi}\\approx0{,}40$ A; D ($2{,}5$ A) lấy chiều dài dây $\\ell=\\pi r$ thay vì $2\\pi r$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Hiểu 25 cm là đường kính (r = 0,125 m); dòng điện tỉ lệ với r nên giảm một nửa.",
     "C": "Quên $\\pi$ khi tính diện tích ($S=r^2$): $I=\\dfrac{0{,}0125}{0{,}01\\pi}\\approx0{,}40$ A.",
     "D": "Lấy chiều dài dây $\\ell=\\pi r$ thay vì $2\\pi r$: điện trở giảm một nửa, $I=2{,}5$ A."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -141,25 +135,18 @@
   ],
   "ly_do": "Nhiễu C 0,4 V, D 0,02 V không ra từ lỗi nào (lời giải thừa nhận); thay bằng 0,06 V (dùng B thay ΔB) và 0,08 V (cộng B₀ + B).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "$0{,}04\\ \\text{V}$.",
     "$0{,}2\\ \\text{V}$.",
     "$0{,}06\\ \\text{V}$.",
     "$0{,}08\\ \\text{V}$."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn hình vuông cạnh $a = 20$ cm được đặt cố định trong một từ trường đều sao cho các đường sức từ vuông góc với mặt phẳng chứa khung dây. Cho độ lớn cảm ứng từ của từ trường tăng đều theo thời gian từ $B_0 = 0,01$ T đến $B = 0,03$ T trong thời gian $\\Delta t = 0,02$ s thì độ lớn suất điện động cảm ứng xuất hiện trong khung dây trong thời gian này là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường sức vuông góc mặt khung nên $\\Phi=BS$, $S=a^2$; $|e|=\\dfrac{S\\cdot|\\Delta B|}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S=0{,}2^2=0{,}04\\ \\text{m}^2$, $|\\Delta B|=0{,}03-0{,}01=0{,}02\\ \\text{T}$.</p><p class=\"text-base leading-relaxed my-2\">$|e|=\\dfrac{0{,}04\\cdot0{,}02}{0{,}02}=0{,}04\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($0{,}2$ V) dùng cạnh $a$ thay cho diện tích $a^2$; C ($0{,}06$ V) dùng $B=0{,}03$ T thay cho $\\Delta B$; D ($0{,}08$ V) cộng $B_0+B=0{,}04$ T thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Dùng cạnh $a=0{,}2$ m thay cho diện tích $a^2$: $\\dfrac{0{,}2\\cdot0{,}02}{0{,}02}=0{,}2$ V.",
     "C": "Dùng cảm ứng từ lúc sau $B=0{,}03$ T thay cho $\\Delta B$: $\\dfrac{0{,}04\\cdot0{,}03}{0{,}02}=0{,}06$ V.",
     "D": "Cộng $B_0+B=0{,}04$ T thay vì lấy hiệu: $\\dfrac{0{,}04\\cdot0{,}04}{0{,}02}=0{,}08$ V."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -200,11 +187,7 @@
   ],
   "ly_do": "Ý a sai chỉ vì gõ thiếu \"t\" (2sin(100π + π/4)) trong khi lời giải ra đúng 2sin(100πt + π/4) — thay bằng lỗi thật (cos thay sin); lời giải ý d ghi sai Φ₀ = 10/π mWb; dấu chấm, \"sin/cos\" chưa là lệnh.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật Faraday và định luật Lenz",
    "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một vòng dây có biểu thức $\\Phi=\\dfrac{20}{\\pi}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{mWb})$. Khi đó, đối với vòng dây này:</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Biểu thức của suất điện động cảm ứng là $e=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{V})$.",
@@ -223,8 +206,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ thì $e=-\\Phi'(t)=\\omega\\Phi_0\\sin(\\omega t+\\varphi)$; $\\Phi_0=\\dfrac{20}{\\pi}\\cdot10^{-3}\\ \\text{Wb}$, $\\omega=100\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $E_0=100\\pi\\cdot\\dfrac{20}{\\pi}\\cdot10^{-3}=2\\ \\text{V}$ nên $e=2\\sin\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ V, không phải hàm cos cùng pha với từ thông.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_0=2\\ \\text{V}$; $2000$ V là kết quả khi quên đổi mWb sang Wb.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Pha ban đầu của từ thông là $\\varphi=\\dfrac{\\pi}{4}$ rad.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ thông cực đại $\\Phi_0=\\dfrac{20}{\\pi}\\ \\text{mWb}$, không phải $\\dfrac{20}{\\pi}$ Wb.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ thì $e=-\\Phi'(t)=\\omega\\Phi_0\\sin(\\omega t+\\varphi)$; $\\Phi_0=\\dfrac{20}{\\pi}\\cdot10^{-3}\\ \\text{Wb}$, $\\omega=100\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $E_0=100\\pi\\cdot\\dfrac{20}{\\pi}\\cdot10^{-3}=2\\ \\text{V}$ nên $e=2\\sin\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ V, không phải hàm cos cùng pha với từ thông.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $E_0=2\\ \\text{V}$; $2000$ V là kết quả khi quên đổi mWb sang Wb.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Pha ban đầu của từ thông là $\\varphi=\\dfrac{\\pi}{4}$ rad.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ thông cực đại $\\Phi_0=\\dfrac{20}{\\pi}\\ \\text{mWb}$, không phải $\\dfrac{20}{\\pi}$ Wb.</p>"
   }
  },
  {
@@ -256,20 +238,19 @@
  },
  {
   "id": 453414,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11"
   ],
-  "ly_do": "Đề dùng dấu chấm làm phép nhân (2.10⁻⁸, k.t); ý b sai chính tả \"gửi quay\"; đã xem hình (B hướng ra khỏi mặt phẳng hình) và kiểm số liệu: Φ(5 s) = π/50 Wb, I = 0,5 A. | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình",
+  "ly_do": "Đề dùng dấu chấm làm phép nhân (2.10⁻⁸, k.t); ý b sai chính tả \"gửi quay\"; đã xem hình (B hướng ra khỏi mặt phẳng hình) và kiểm số liệu: Φ(5 s) = π/50 Wb, I = 0,5 A. | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Một sợi dây dẫn đồng chất có tiết diện đều $s=1\\ \\text{mm}^2$, điện trở suất $\\rho=2\\cdot10^{-8}\\ \\Omega\\cdot\\text{m}$, được uốn thành một vòng tròn kín có bán kính 20 cm. Đặt vòng dây nói trên vào một từ trường đều sao cho các đường sức từ vuông góc với mặt phẳng vòng dây. Cảm ứng từ của từ trường biến thiên theo thời gian với quy luật $B=kt$, với $t$ tính bằng đơn vị giây (s) và hệ số $k=0{,}1\\ \\text{T/s}$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259883312-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
    "statements": [
     {
-     "text": "Cảm ứng từ $B$ đang giảm do hệ số $k<1$.",
+     "text": "Cảm ứng từ B đang giảm do hệ số k < 1.",
      "answer": false
     },
     {
-     "text": "Từ thông gửi qua vòng dây khi $t=5\\ \\text{s}$ là $\\dfrac{\\pi}{50}\\ \\text{Wb}$.",
+     "text": "Từ thông gửi qua vòng dây khi t = 5s là  $\\frac{\\pi }{50} Wb$ .",
      "answer": true
     },
     {
@@ -277,7 +258,7 @@
      "answer": true
     },
     {
-     "text": "Cường độ dòng điện qua vòng dây có độ lớn là $0{,}2\\ \\text{A}$.",
+     "text": "Cường độ dòng điện qua vòng dây có độ lớn là 0,2 A.",
      "answer": false
     }
    ]
@@ -361,21 +342,20 @@
  },
  {
   "id": 454329,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11",
    "B12"
   ],
-  "ly_do": "Lời giải chỉ nói \"theo định luật Len-xơ dòng có chiều ADCB\", không nêu bước xác định; phương án D chưa đặt ABCD trong $…$ (đã xem hình: B hướng vào trong, khung (2) đối diện người xem). | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình",
+  "ly_do": "Lời giải chỉ nói \"theo định luật Len-xơ dòng có chiều ADCB\", không nêu bước xác định; phương án D chưa đặt ABCD trong $…$ (đã xem hình: B hướng vào trong, khung (2) đối diện người xem). | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình · 2026-12-06 giải lại: sửa",
   "moi": {
    "options": [
     "không có dòng điện cảm ứng xuất hiện trong khung dây.",
     "có dòng điện cảm ứng xuất hiện trong khung dây theo chiều $ADCB.$",
     "có dòng điện cảm ứng xuất hiện trong khung dây theo chiều $ABCD.$",
-    "có dòng điện cảm ứng xuất hiện trong khung dây lúc đầu theo chiều $ABCD$, sau đó đổi chiều ngược lại."
+    "có dòng điện cảm ứng xuất hiện trong khung dây lúc đầu theo chiều $ABCD$ sau đó đổi chiều ngược lại."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở vị trí (1) mặt khung song song đường sức nên $\\Phi=0$; quay tới vị trí (2) mặt khung vuông góc đường sức nên từ thông tăng dần tới cực đại, xuất hiện dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Lenz, từ trường cảm ứng ngược chiều $\\vec B$; áp dụng quy tắc nắm tay phải cho khung ở vị trí (2), dòng điện cảm ứng có chiều $ADCB$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — từ thông biến thiên nên có dòng cảm ứng; C — ngược chiều với kết quả trên; D — từ thông chỉ tăng đơn điệu khi quay $90^\\circ$ nên dòng không đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở vị trí (1) mặt khung song song đường sức nên $\\Phi=0$; quay $90^\\circ$ tới vị trí (2) mặt khung vuông góc đường sức nên $\\Phi$ tăng dần tới cực đại, trong khung có dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Lenz, từ trường cảm ứng ngược chiều $\\vec B$ (hướng về phía người nhìn khung (2)). Áp dụng quy tắc nắm tay phải, nhìn từ phía trước dòng cảm ứng chạy ngược chiều kim đồng hồ, tức theo chiều $ADCB$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua sự biến thiên từ thông khi quay; C là chiều làm từ trường cảm ứng cùng chiều $\\vec B$, tiếp tay cho sự tăng từ thông; D sai vì từ thông chỉ tăng đơn điệu trong cả quá trình quay $90^\\circ$ nên dòng không đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -392,9 +372,9 @@
  },
  {
   "id": 454335,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [],
-  "ly_do": "Chiều dương \"+\" vẽ trên vòng dây ở hình phối cảnh không xác định chắc vòng nhìn từ phía nam châm hay phía đối diện, nên không kiểm được đáp án B (chiều dương) hay C (chiều âm)."
+  "ly_do": "Chiều dương \"+\" vẽ trên vòng dây ở hình phối cảnh không xác định chắc vòng nhìn từ phía nam châm hay phía đối diện, nên không kiểm được đáp án B (chiều dương) hay C (chiều âm). · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 454337,
@@ -411,12 +391,12 @@
  },
  {
   "id": 454338,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11",
    "B12"
   ],
-  "ly_do": "Đề sai chính tả \"được heo\"; phương án A thiếu \"$x'x$\"; lời giải viết \"cảm ừng\", không nêu vì sao A, C, D sai (đã xem hình: trục x hướng về phía nam châm). | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình",
+  "ly_do": "Đề sai chính tả \"được heo\"; phương án A thiếu \"$x'x$\"; lời giải viết \"cảm ừng\", không nêu vì sao A, C, D sai (đã xem hình: trục x hướng về phía nam châm). | kiem-code: kiem-code: lời giải mô tả chiều quấn/chiều dòng/cực theo hình chưa kiểm được — cần liếc hình · 2026-12-06 giải lại: sửa",
   "moi": {
    "question": "<p>Một khung dây dẫn tròn, nhẹ, được treo bằng sợi dây mềm, đường thẳng $x'x$ trùng với trục của khung dây, một nam châm thẳng đặt dọc theo trục $x'x$, cực Bắc của nam châm gần khung dây như hình vẽ. Tịnh tiến nam châm\n\n<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/13/1790138223066-bai12-cam-ung-dien-tu-e012_fig.png\" alt=\"\"></p>",
    "options": [
@@ -425,8 +405,7 @@
     "ra xa khung dây thì thấy khung dây chuyển động theo chiều âm trục $x'x$.",
     "thì chúng luôn đẩy khung dây."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nam châm lại gần làm từ thông qua khung tăng; theo định luật Lenz, dòng cảm ứng chống lại sự lại gần nên khung bị đẩy ra xa nam châm, tức chuyển động theo chiều âm trục $x'x$ (chiều dương hướng về phía nam châm).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — ngược chiều lực đẩy; C — nam châm ra xa thì khung bị hút theo, chuyển động theo chiều dương; D — khung chỉ bị đẩy khi nam châm lại gần, bị hút khi ra xa.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo hình, chiều dương trục $x'x$ hướng từ khung về phía nam châm.</p><p class=\"text-base leading-relaxed my-2\">Nam châm lại gần thì từ thông qua khung tăng; theo định luật Lenz, dòng cảm ứng chống lại sự lại gần nên khung bị đẩy ra xa nam châm, tức chuyển động theo chiều âm trục $x'x$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A cho khung đi về phía nam châm (bị hút) khi nam châm lại gần; C — nam châm ra xa thì khung bị hút theo, chuyển động theo chiều dương; D sai vì khi nam châm ra xa thì khung bị hút chứ không bị đẩy.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  }
 ]

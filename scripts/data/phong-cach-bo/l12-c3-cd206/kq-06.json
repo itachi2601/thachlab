@@ -7,20 +7,13 @@
   ],
   "ly_do": "Đáp số b = 0,2 đúng (0,5·0,4 = 1·b); chỉ sửa dấu phẩy thập phân, thêm đơn vị m³ và bỏ dấu chấm cuối phương án số.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "$0{,}05$",
     "$1{,}5$",
     "$0{,}2$",
     "$0{,}1$"
    ],
-   "question": "Một khối khí lí tưởng biến đổi đẳng nhiệt có đồ thị sự phụ thuộc của áp suất theo thể tích như hình vẽ. Biết $a = 0{,}4\\ \\text{m}^3$, giá trị $b$ (tính theo $\\text{m}^3$) là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259873294-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí biến đổi đẳng nhiệt nên $p_1V_1=p_2V_2$. Đọc hình: điểm thứ nhất $p_1=0{,}5$, $V_1=a=0{,}4$; điểm thứ hai $p_2=1$, $V_2=b$ (cùng đơn vị áp suất nên không cần đổi).</p><p class=\"text-base leading-relaxed my-2\">$0{,}5\\cdot0{,}4=1\\cdot b$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow b=0{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,1 ứng với áp suất tăng 4 lần, nhưng hình cho $p$ tăng từ 0,5 lên 1 (gấp 2). 0,05 ứng với áp suất tăng 8 lần, cũng không khớp. 1,5 lớn hơn $a$ nên là thể tích tăng khi áp suất tăng, trái định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một khối khí lí tưởng biến đổi đẳng nhiệt có đồ thị sự phụ thuộc của áp suất theo thể tích như hình vẽ. Biết $a = 0{,}4\\ \\text{m}^3$, giá trị $b$ (tính theo $\\text{m}^3$) là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259873294-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
   }
  },
  {
@@ -32,11 +25,7 @@
   ],
   "ly_do": "Cả 4 ý đều Đúng; đổi ý b và c, ý d thành khẳng định sai/đúng để được 2 đúng + 2 sai, giữ nguyên số liệu đọc từ hình (V 2,4→7,2 lít, p₂ = 3,6 atm, p₁ = 10,8 atm).",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "question": "Một khối khí lí tưởng thực hiện quá trình được biểu diễn trên đồ thị. Biết áp suất của khối khí ở cuối quá trình là $3{,}6$ atm. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259875722-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Trong hệ tọa độ $(p, V)$, đường biểu diễn quá trình đẳng nhiệt là một đường thẳng đi qua gốc tọa độ.",
@@ -56,7 +45,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Với lượng khí xác định, $pV = \\text{hằng số}$ nên đường đẳng nhiệt trong hệ $(p, V)$ là đường hypebol, không phải đường thẳng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hình vẽ cho đường thẳng đứng trong hệ $(V, T)$: $T$ không đổi, $V$ tăng từ $2{,}4$ lít lên $7{,}2$ lít nên đây là quá trình giãn đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đường thẳng đứng cho thấy nhiệt độ $T$ không đổi trong cả quá trình.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Định luật Boyle: $p_1V_1 = p_2V_2$ nên $p_1 = \\dfrac{p_2V_2}{V_1} = \\dfrac{3{,}6\\cdot 7{,}2}{2{,}4} = 10{,}8$ atm.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Hypebol là dạng đường đẳng nhiệt trong hệ (p, V); đường thẳng qua gốc ứng với p tỉ lệ thuận V.",
     "2": "Đoạn thẳng đứng trong hệ (V, T) chứng tỏ T không đổi."
@@ -191,9 +179,6 @@
   ],
   "ly_do": "Phương án B và C đều tương đương p₁/V₁ = p₂/V₂ (trùng nhau), D cộng p + V vô nghĩa; thay bằng hai nhiễu hiểu lầm kinh điển (nhầm với đẳng áp, đẳng tích) và đổi vị trí đáp án sang C.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 2,
    "options": [
     "$\\dfrac{p_1}{V_1} = \\dfrac{p_2}{V_2}$",
@@ -201,11 +186,7 @@
     "$p_1V_1 = p_2V_2$",
     "$\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$"
    ],
-   "question": "Biểu thức của định luật Boyle cho hai trạng thái 1 và 2 của một lượng khí là:",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle áp dụng cho lượng khí xác định ở nhiệt độ không đổi: áp suất tỉ lệ nghịch với thể tích, tức $pV = \\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Với hai trạng thái: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $p$ tỉ lệ thuận với $V$, ngược với định luật. B là hệ thức khi thể tích không đổi (đẳng tích). D là hệ thức khi áp suất không đổi (đẳng áp); cả hai đều không áp dụng khi nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm p tỉ lệ thuận với V; thực tế tỉ lệ nghịch.",
     "B": "Hệ thức của quá trình đẳng tích, không phải đẳng nhiệt.",
@@ -298,9 +279,6 @@
   ],
   "ly_do": "Nhiễu 20, 15, 10 lít không ứng với lỗi tính nào; thay bằng 18 (đảo tỉ số), 12 (cho rằng thể tích không đổi), 4 (độ giảm thể tích); đáp số 8 lít giữ nguyên, đáp án chuyển sang D để rải đều; sửa cách viết số mũ.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 3,
    "options": [
     "4 lít",
@@ -309,9 +287,7 @@
     "8 lít"
    ],
    "question": "Một khối khí lí tưởng xác định có thể tích 12 lít ở áp suất $10^5$ Pa. Biến đổi đẳng nhiệt khối khí này sang trạng thái có áp suất $1{,}5\\cdot 10^5$ Pa. Thể tích khối khí sau khi biến đổi là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình biến đổi đẳng nhiệt của một lượng khí xác định tuân theo định luật Boyle – Mariotte: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$V_2 = \\dfrac{p_1V_1}{p_2} = \\dfrac{10^5\\cdot 12}{1{,}5\\cdot 10^5} = 8$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (4 lít) là độ giảm thể tích $12 - 8$, đề hỏi thể tích sau. B (18 lít) ra khi đảo tỉ số áp suất ($12\\cdot 1{,}5$), trái với việc nén khí làm thể tích giảm. C (12 lít) coi như thể tích không đổi, trong khi áp suất tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Là độ giảm thể tích 12 − 8, không phải thể tích sau.",
     "B": "Nhân thay vì chia cho tỉ số áp suất: 12·1,5 = 18.",
@@ -327,20 +303,13 @@
   ],
   "ly_do": "Phương án B và D tương đương nhau (p₁D₁ = p₂D₂), nhiễu A lẫn D không ứng với lỗi nào; thay D bằng nhiễu khác biệt, giữ đáp án C (p tỉ lệ thuận D) và viết lại lời giải đúng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "$p_1p_2 = D_1D_2$",
     "$p_1D_1 = p_2D_2$",
     "$\\dfrac{p_1}{p_2} = \\dfrac{D_1}{D_2}$",
     "$p_1 - p_2 = D_1 - D_2$"
    ],
-   "question": "Gọi  $p_1$  và  $D_1$  lần lượt là áp suất và khối lượng riêng của một khối khí ở trạng thái ban đầu;  $p_2$  và  $D_2$  lần lượt là áp suất và khối lượng riêng của khối khí đó ở trạng thái sau khí nén đẳng nhiệt. Hệ thức nào sau đây là đúng?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt khối khí có khối lượng $m$ không đổi: $p_1V_1 = p_2V_2$. Khối lượng riêng $D = \\dfrac{m}{V}$ nên $V = \\dfrac{m}{D}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_1 m}{D_1} = \\dfrac{p_2 m}{D_2} \\Rightarrow \\dfrac{p_1}{p_2} = \\dfrac{D_1}{D_2}$, tức $p$ tỉ lệ thuận với $D$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi $p$ tỉ lệ nghịch với $D$, là nhầm $D$ với $V$ ($pV = \\text{hằng số}$). A, D ghép các đại lượng bằng tích, hiệu mà không rút ra từ $p_1V_1 = p_2V_2$ nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Tích p₁p₂ = D₁D₂ không rút ra từ định luật Boyle.",
     "B": "Nhầm D với V: D tỉ lệ nghịch với V nên p tỉ lệ thuận với D.",
@@ -371,9 +340,6 @@
   ],
   "ly_do": "Phương án \"Đồ thị A và B\", \"Đồ thị C và D\" là kiểu ghép đáp án; thay bằng bốn phương án đơn A, B, C, D (hình trục p–1/V: chỉ B là đường thẳng qua gốc), đáp án chuyển sang B.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 1,
    "options": [
     "Đồ thị A.",
@@ -381,10 +347,7 @@
     "Đồ thị C.",
     "Đồ thị D."
    ],
-   "question": "Đồ thị nào sau đây biểu diễn đúng định luật Boyle?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045185721-hinh-1.webp\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle: ở nhiệt độ không đổi, $p$ tỉ lệ nghịch với $V$, tức $p$ tỉ lệ thuận với $\\dfrac{1}{V}$. Vậy đồ thị $p$ theo $\\dfrac{1}{V}$ phải là đường thẳng đi qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">Trong hình, chỉ đồ thị B là đường thẳng đi qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là hypebol, ứng với đồ thị $p$ theo $V$ chứ không phải $p$ theo $\\dfrac{1}{V}$. C (đường thẳng đứng) ứng với $\\dfrac{1}{V}$ không đổi, D (đường nằm ngang) ứng với $p$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Hypebol là dạng đồ thị p theo V, không phải p theo 1/V.",
     "C": "1/V không đổi, tức thể tích không đổi, không phải định luật Boyle.",
@@ -401,20 +364,13 @@
   ],
   "ly_do": "Đáp số 70 m đúng; bỏ yêu cầu \"viết đến phần nguyên\" thừa ở câu trắc nghiệm, đổi 10000 N/m³ thành 10⁴, bỏ dấu chấm và khoảng trắng thừa ở phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 3,
    "options": [
     "60 m",
     "50 m",
     "80 m",
     "70 m"
    ],
-   "question": "Một bong bóng hình cầu khi nổi lên mặt nước có bán kính $1$ mm. Cho biết trọng lượng riêng của nước là $10^4\\ \\text{N/m}^3$, áp suất khí quyển là $p_0 = 10^5\\ \\text{N/m}^2$ và coi nhiệt độ trong nước không thay đổi theo độ sâu. Vị trí mà tại đó bong bóng có bán kính $0{,}5$ mm cách mặt nước một khoảng là",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên áp dụng định luật Boyle cho lượng khí trong bong bóng: $p_1V_1=p_2V_2$, với $V=\\dfrac43\\pi r^3$. Ở độ sâu $h$ áp suất là $p_0+dh$ ($d$ là trọng lượng riêng của nước).</p><p class=\"text-base leading-relaxed my-2\">Ở mặt nước: $p_1=p_0$, $r_1=1$ mm; ở độ sâu $h$: $p_2=p_0+dh$, $r_2=0{,}5$ mm.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{V_1}{V_2}=\\left(\\dfrac{r_1}{r_2}\\right)^3=8$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$p_0+dh=8p_0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$h=\\dfrac{7p_0}{d}=\\dfrac{7\\cdot10^5}{10^4}=70$ m</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (80 m) ra khi quên cộng $p_0$ ở độ sâu ($dh=8p_0$): $\\dfrac{8\\cdot10^5}{10^4}=80$. A (60 m) và B (50 m) ứng với $p_2=7p_0$ và $6p_0$, tức tỉ số thể tích $7$ và $6$, không phải $8$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Một bong bóng hình cầu khi nổi lên mặt nước có bán kính $1$ mm. Cho biết trọng lượng riêng của nước là $10^4\\ \\text{N/m}^3$, áp suất khí quyển là $p_0 = 10^5\\ \\text{N/m}^2$ và coi nhiệt độ trong nước không thay đổi theo độ sâu. Vị trí mà tại đó bong bóng có bán kính $0{,}5$ mm cách mặt nước một khoảng là"
   }
  },
  {
@@ -482,20 +438,13 @@
   ],
   "ly_do": "Đáp số 0,286 m³ đúng; sửa dấu phẩy thập phân và đơn vị m³ trong $…$, bỏ dấu chấm cuối phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "$2{,}86\\ \\text{m}^3$",
     "$2{,}5\\ \\text{m}^3$",
     "$0{,}286\\ \\text{m}^3$",
     "$0{,}35\\ \\text{m}^3$"
    ],
-   "question": "Một lượng khí có thể tích $1\\ \\text{m}^3$ và áp suất 1 atm. Người ta nén đẳng nhiệt khí tới áp suất $3{,}5$ atm. Thể tích của khí nén là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt lượng khí xác định thì áp dụng định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$V_2=\\frac{p_1V_1}{p_2}=\\frac{1\\cdot 1}{3{,}5}\\approx 0{,}286\\ m^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2{,}86\\ m^3$) lớn hơn thể tích ban đầu $1\\ m^3$, vô lý khi khí bị nén (thể tích phải giảm); B ($2{,}5\\ m^3$) cũng lớn hơn $1\\ m^3$; D ($0{,}35\\ m^3$) không đúng vì $p_2V_2=3{,}5\\cdot 0{,}35=1{,}225$ atm.$m^3$, khác $p_1V_1=1$ atm.$m^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một lượng khí có thể tích $1\\ \\text{m}^3$ và áp suất 1 atm. Người ta nén đẳng nhiệt khí tới áp suất $3{,}5$ atm. Thể tích của khí nén là"
   }
  },
  {
@@ -519,20 +468,13 @@
   ],
   "ly_do": "Phương án A (\"song song với trục Op\") và B (\"vuông góc với trục OV\") là cùng một đường; đổi B thành \"song song với trục OV\" để bốn phương án khác nhau, đáp án hypebol giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 3,
    "options": [
     "đường thẳng song song với trục Op.",
     "đường thẳng song song với trục OV.",
     "đường thẳng có phương đi qua O.",
     "đường hypebol."
    ],
-   "question": "Trong hệ tọa độ (pOV), đường đẳng nhiệt là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng nhiệt tuân theo định luật Boyle: $pV = \\text{hằng số}$ nên $p = \\dfrac{\\text{hằng số}}{V}$.</p><p class=\"text-base leading-relaxed my-2\">Trong hệ tọa độ $(p, V)$, đây là hàm nghịch biến dạng $\\dfrac{1}{V}$, đồ thị là đường hypebol.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đường thẳng song song với trục Op ứng với $V$ không đổi; đường thẳng song song với trục OV ứng với $p$ không đổi; đường thẳng qua O ứng với $p$ tỉ lệ thuận với $V$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "V không đổi (đẳng tích), không phải đẳng nhiệt.",
     "B": "p không đổi (đẳng áp), không phải đẳng nhiệt.",

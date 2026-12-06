@@ -67,9 +67,6 @@
   ],
   "ly_do": "Đề sai chính tả ('phạm vị', 'Celcius'), phương án C/D chữ lỗi '12420C' và các số 268, 128–195 không ứng với lỗi nào; thay nhiễu bằng lỗi thật (cộng 273, giữ nguyên số K, t = 273 − T).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Thang Celsius và thang Kelvin",
    "answer": 1,
    "options": [
     "$536\\ ^\\circ\\text{C}$ đến $656\\ ^\\circ\\text{C}$.",
@@ -78,9 +75,7 @@
     "$-110\\ ^\\circ\\text{C}$ đến $10\\ ^\\circ\\text{C}$."
    ],
    "question": "Một nhiệt kế có phạm vi đo từ $263\\ \\text{K}$ đến $383\\ \\text{K}$. Phạm vi đo của nhiệt kế này trong thang nhiệt độ Celsius là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ kelvin sang độ Celsius: $t(^\\circ\\text{C})=T(\\text{K})-273$.</p><p class=\"text-base leading-relaxed my-2\">$t_1=263-273=-10\\ ^\\circ\\text{C}$ và $t_2=383-273=110\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $263+273=536$ và $383+273=656$, cộng thay vì trừ 273. C giữ nguyên số kelvin, quên đổi thang. D là $t=273-T$, lấy hiệu ngược: $273-263=10$ và $273-383=-110$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng 273 thay vì trừ.",
     "C": "Giữ nguyên số kelvin, không đổi thang.",
@@ -98,9 +93,6 @@
   ],
   "ly_do": "Đề kể máy gia tốc CERN, 9600 nam châm là dữ kiện thừa; nhiễu 4,15/2,45/3,05 K là số bịa, lời giải tự nhận không ra từ phép tính nào; thay bằng lỗi thật (dùng 273, cộng hai số, bỏ dấu âm).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Thang Celsius và thang Kelvin",
    "answer": 2,
    "options": [
     "$1{,}80\\ \\text{K}$.",
@@ -109,9 +101,7 @@
     "$271{,}2\\ \\text{K}$."
    ],
    "question": "Các nam châm của máy gia tốc hạt được làm lạnh đến $-271{,}2\\ ^\\circ\\text{C}$. Biết $0\\ \\text{K}$ tương ứng với $-273{,}15\\ ^\\circ\\text{C}$. Nhiệt độ này tương ứng với bao nhiêu kelvin?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo đề, $T(\\text{K})=t(^\\circ\\text{C})+273{,}15$.</p><p class=\"text-base leading-relaxed my-2\">$T=-271{,}2+273{,}15=1{,}95\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A dùng hằng số 273 thay vì $273{,}15$ cho $-271{,}2+273=1{,}8$. B là $271{,}2+273{,}15$, bỏ dấu âm của nhiệt độ Celsius. D giữ nguyên số $271{,}2$, quên đổi thang.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng 273 thay vì 273,15.",
     "B": "Bỏ dấu âm rồi cộng 273,15.",
@@ -279,20 +269,13 @@
   ],
   "ly_do": "Nhiễu giảm/tăng 274 K là số bịa (lỗi thật là cộng 273 vào độ tăng) và lời giải không nêu vì sao nhiễu sai; viết lại nhiễu và lời giải.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Thang Celsius và thang Kelvin",
-   "answer": 3,
    "options": [
     "giảm 1 K.",
     "tăng 273 K.",
     "giảm 273 K.",
     "tăng 1 K."
    ],
-   "question": "Khi nhiệt độ một vật tăng 1 °C trong thang nhiệt độ Celsius thì nhiệt độ của nó trong thang nhiệt độ Kelvin",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chia của thang Celsius và thang Kelvin như nhau, $T=t+273$, nên khi $t$ tăng $1\\ ^\\circ\\text{C}$ thì $T$ cũng tăng $1\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C: nhiệt độ tăng thì không thể giảm. B: tăng $273\\ \\text{K}$ là cộng hằng số 273 vào độ tăng, trong khi hằng số chỉ dùng khi đổi một nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt độ tăng không thể giảm.",
     "B": "Cộng hằng số 273 vào độ tăng.",
@@ -315,9 +298,6 @@
   ],
   "ly_do": "Đã xem hình: cao nhất 38 °C tại 14 giờ. Đề không nói đơn vị Kelvin, phương án A (39 °C) lẫn đơn vị và đáp án dùng 273,15 trong khi cả chương dùng 273; ghi rõ theo thang Kelvin lấy T = t + 273, nhiễu: đọc nhầm vạch 39, giữ nguyên số, trừ thay vì cộng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Thang Celsius và thang Kelvin",
    "answer": 1,
    "options": [
     "312 K.",
@@ -326,9 +306,7 @@
     "235 K."
    ],
    "question": "Nhiệt độ tại một thành phố vào một ngày hè được cho bởi biểu đồ bên dưới. Theo thang Kelvin (lấy $T=t+273$), nhiệt độ cao nhất trong ngày là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ cao nhất là điểm cao nhất của đồ thị: ứng với 14 giờ, $t=38\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang kelvin: $T=t+273=38+273=311\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($312\\ \\text{K}=39+273$) đọc nhầm vạch 39 trên trục, đồ thị chỉ tới $38\\ ^\\circ\\text{C}$. C giữ nguyên số $38$, quên đổi thang. D là $273-38=235$, trừ thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đọc nhầm vạch 39 trên trục.",
     "C": "Giữ nguyên số Celsius, không đổi thang.",

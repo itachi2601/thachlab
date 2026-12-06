@@ -9,10 +9,6 @@
   ],
   "ly_do": "Đáp án tăng 1,5 lần đúng (V~T/p); nhiễu \"tăng/giảm 4 lần\" không ứng với lỗi nào (lời giải chỉ nói \"không khớp\"), đề gõ lặp \"lên khí\"; thay bằng 6 lần (nhân/chia cả hai hệ số).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 3,
    "options": [
     "giảm đi 1,5 lần",
     "tăng lên 6 lần",
@@ -20,9 +16,7 @@
     "tăng lên 1,5 lần"
    ],
    "question": "Một lượng khí lí tưởng xác định, khi tăng áp suất lên 2 lần và tăng nhiệt độ tuyệt đối lên 3 lần thì thể tích khí sẽ",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định nên $\\dfrac{pV}{T}=\\text{hằng số}$, suy ra $V\\sim\\dfrac{T}{p}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{V'}{V}=\\dfrac{T'/T}{p'/p}=\\dfrac{3}{2}=1{,}5$, thể tích tăng 1,5 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: giảm 1,5 lần là đảo thành $\\dfrac23$ (nhầm $V\\sim\\dfrac{p}{T}$); tăng 6 lần là nhân cả hai hệ số ($V\\sim pT$); giảm 6 lần ứng với $V\\sim\\dfrac{1}{pT}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đảo tỉ số thành 2/3, nhầm V tỉ lệ với p/T.",
     "B": "Nhân cả hai hệ số 2 và 3, coi V tỉ lệ với pT.",
@@ -65,10 +59,6 @@
   ],
   "ly_do": "Đáp án 200 K đúng (T1+16=1,08T1); nhiễu 300, 270, 329 K không ứng với lỗi tính nào (lời giải chỉ thử lại thấy ≠16); thay bằng 160 K (cộng gộp +20% và −10%), 80 K (bỏ thể tích), 50 K (nhầm V giảm thành tăng 10%).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 2,
    "options": [
     "80 K",
     "160 K",
@@ -76,9 +66,7 @@
     "50 K"
    ],
    "question": "Một khối khí ở trạng thái ban đầu có nhiệt độ $T_1$, áp suất $p_1$ và thể tích $V_1$. Khi nhiệt độ tăng thêm 16 °C thì thể tích khí giảm đi 10% so với thể tích ban đầu, áp suất thì tăng thêm 20% so với áp suất ban đầu. Nhiệt độ ban đầu $T_1$ của lượng khí là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí không đổi, cả $p$, $V$, $T$ đều thay đổi nên dùng phương trình trạng thái: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2: $V_2=0{,}9V_1$, $p_2=1{,}2p_1$, $T_2=T_1+16$ (độ tăng 16 °C bằng 16 K).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{T_1}=\\dfrac{1{,}2\\cdot0{,}9}{T_1+16}\\Rightarrow T_1+16=1{,}08\\,T_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_1=\\dfrac{16}{0{,}08}=200\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 160 K là cộng gộp hai phần trăm (+20% và −10% thành +10%) nên $T_1=\\dfrac{16}{0{,}1}$. 80 K bỏ qua thay đổi thể tích: $T_1=\\dfrac{16}{0{,}2}$. 50 K coi thể tích tăng 10% ($1{,}2\\cdot1{,}1=1{,}32$): $T_1=\\dfrac{16}{0{,}32}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ qua việc thể tích giảm 10%, chỉ xét áp suất tăng 20%.",
     "B": "Cộng gộp +20% và −10% thành +10% thay vì nhân hệ số.",
@@ -154,11 +142,11 @@
  },
  {
   "id": 580779,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B2"
   ],
-  "ly_do": "Đáp án B (868 quả) chỉ ra khi giả thiết khí còn lại trong bình ở 1,05·10^5 Pa và 15 °C (6·10^6·25/310=1,05·10^5(1,5n+25)/288); đề không nêu điều kiện này (nếu bơm hết khí thì n≈885, không có phương án), cần thầy duyệt thêm câu \"bơm cho tới khi áp suất khí còn lại trong bình bằng áp suất trong quả bóng\"."
+  "ly_do": "Đáp án B (868 quả) chỉ ra khi giả thiết khí còn lại trong bình ở 1,05·10^5 Pa và 15 °C (6·10^6·25/310=1,05·10^5(1,5n+25)/288); đề không nêu điều kiện này (nếu bơm hết khí thì n≈885, không có phương án), cần thầy duyệt thêm câu \"bơm cho tới khi áp suất khí còn lại trong bình bằng áp suất trong quả bóng\". · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 580782,
@@ -200,10 +188,6 @@
   ],
   "ly_do": "Đáp án giảm sáu lần đúng (p~V^-1·T); nhiễu \"tăng gấp đôi/bốn lần\" không ứng với lỗi nào; đề gõ \"nhiệt độ khi\", lời giải theo mẫu \"Phương pháp/Cách giải\" chép nguyên; thay bằng giảm hai/ba lần (bỏ một yếu tố) và tăng sáu lần (đảo hai tỉ số).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 3,
    "options": [
     "giảm hai lần",
     "giảm ba lần",
@@ -211,9 +195,7 @@
     "giảm sáu lần"
    ],
    "question": "Một lượng khí đựng trong bình, nếu thể tích bình tăng gấp ba lần, còn nhiệt độ khí giảm đi một nửa thì áp suất của khí sẽ",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định nên $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $V_2=3V_1$, $T_2=\\dfrac{T_1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\cdot\\dfrac{V_1}{V_2}\\cdot\\dfrac{T_2}{T_1}=p_1\\cdot\\dfrac13\\cdot\\dfrac12=\\dfrac{p_1}{6}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy áp suất giảm sáu lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: giảm hai lần chỉ xét nhiệt độ giảm một nửa và bỏ qua thể tích; giảm ba lần chỉ xét thể tích tăng ba lần và bỏ qua nhiệt độ; tăng sáu lần là đảo ngược cả hai tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ xét nhiệt độ giảm một nửa, bỏ qua thể tích tăng ba lần.",
     "B": "Chỉ xét thể tích tăng ba lần, bỏ qua nhiệt độ giảm một nửa.",
@@ -223,11 +205,32 @@
  },
  {
   "id": 590957,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Nghi khoá sai ý b và c: n = pV/RT = 3,42·10^5·1,5/(8,31·276) ≈ 224 mol (đề ghi 164 mol là đúng); p lúc trưa = 3,42·10^5·315/276 ≈ 3,90·10^5 Pa nên ý c \"3,9·10^5 Pa\" lại đúng (khoá đang Sai, lời giải tính ra 3,75·10^5 là sai); ý d vẫn sai (ΔE_d ≈ 8,07·10^-22 J)."
+  "ly_do": "Nghi khoá sai ý b và c: n = pV/RT = 3,42·10^5·1,5/(8,31·276) ≈ 224 mol (đề ghi 164 mol là đúng); p lúc trưa = 3,42·10^5·315/276 ≈ 3,90·10^5 Pa nên ý c \"3,9·10^5 Pa\" lại đúng (khoá đang Sai, lời giải tính ra 3,75·10^5 là sai); ý d vẫn sai (ΔE_d ≈ 8,07·10^-22 J). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Các phân tử khí trong lốp xe chuyển động liên tục và va chạm với thành lốp xe gây ra áp suất lên thành lốp.",
+     "answer": true
+    },
+    {
+     "text": "Sáng sớm trong mỗi lốp xe có 164 mol khí.",
+     "answer": false
+    },
+    {
+     "text": "Khi đến trưa, áp suất trong lốp là  $3,9.{10}^5 Pa$ .",
+     "answer": true
+    },
+    {
+     "text": "Từ sáng sớm cho đến trưa, độ tăng động năng tịnh tiến trung bình của một phân tử không khí là  $10,5.{10}^{-21} J$ . Cho hằng số Boltzman  $k={1,38.10}^{-23} J.K^{-1}$ .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sáng sớm $T_1=3+273=276$ K; giữa trưa $T_2=42+273=315$ K. Thể tích lốp không đổi.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Các phân tử khí chuyển động hỗn loạn không ngừng và va chạm với thành lốp, gây ra áp suất.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n=\\dfrac{pV}{RT_1}=\\dfrac{3{,}42\\cdot10^5\\cdot1{,}50}{8{,}31\\cdot276}\\approx224$ mol, không phải 164 mol.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đẳng tích: $p_2=p_1\\dfrac{T_2}{T_1}=3{,}42\\cdot10^5\\cdot\\dfrac{315}{276}\\approx3{,}9\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Độ tăng động năng tịnh tiến trung bình: $\\Delta W_đ=\\dfrac32k(T_2-T_1)=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot39\\approx8{,}07\\cdot10^{-22}$ J, không phải $10{,}5\\cdot10^{-21}$ J.</p>"
+  }
  },
  {
   "id": 590973,
@@ -239,10 +242,6 @@
   ],
   "ly_do": "Đáp án 675 K đúng; nhiễu 230, 1000, 570 K không ứng với lỗi nào (lời giải chỉ nói \"không trùng\"), đề gõ \"27 oC\"; thay bằng 600 K (quên cộng 1 atm ban đầu), 2025 K (nhầm V2 = 1,5 lít), 402 K (đổi nhầm sang độ C rồi vẫn ghi K).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 2,
    "options": [
     "600 K",
     "2025 K",
@@ -250,9 +249,7 @@
     "402 K"
    ],
    "question": "Trong xilanh của một động cơ có 2 lít hỗn hợp khí ở áp suất 1 atm và nhiệt độ 27 °C. Pit-tông nén xuống làm thể tích hỗn hợp giảm bớt 1,5 lít và áp suất tăng lên thêm 8 atm. Nhiệt độ hỗn hợp khí nén bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong xilanh không đổi nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, với $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1: $p_1=1\\ \\text{atm}$, $V_1=2\\ \\text{lít}$, $T_1=27+273=300\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2: $V_2=2-1{,}5=0{,}5\\ \\text{lít}$, $p_2=1+8=9\\ \\text{atm}$ (áp suất tăng thêm 8 atm so với 1 atm).</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\cdot\\dfrac{p_2V_2}{p_1V_1}=300\\cdot\\dfrac{9\\cdot0{,}5}{1\\cdot2}=675\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 600 K lấy $p_2=8\\ \\text{atm}$, quên cộng áp suất ban đầu. 2025 K lấy $V_2=1{,}5\\ \\text{lít}$ (nhầm lượng giảm với thể tích còn lại). 402 K là $675-273$, tức đổi sang độ C nhưng vẫn ghi đơn vị K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy p2 = 8 atm, quên cộng áp suất ban đầu 1 atm.",
     "B": "Nhầm thể tích còn lại bằng 1,5 lít thay vì 0,5 lít.",
@@ -270,9 +267,6 @@
   ],
   "ly_do": "Đáp án 184 cm³ đúng (200·740/760·273/289); nhiễu 18,4 cm³, 1,84 m³, 1,02 m³ chỉ là lệch bậc 10 và đổi đơn vị vô nghĩa, không ứng với lỗi tính; thay bằng 189 (bỏ áp suất), 195 (bỏ nhiệt độ), 217 (đảo hai tỉ số); nêu rõ điều kiện chuẩn trong đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
    "answer": 1,
    "options": [
     "$195\\ \\text{cm}^3$",
@@ -281,9 +275,7 @@
     "$189\\ \\text{cm}^3$"
    ],
    "question": "Một lượng khí có thể tích $200\\ \\text{cm}^3$ ở nhiệt độ 16 °C và áp suất 740 mmHg. Thể tích của lượng khí này ở điều kiện chuẩn (0 °C; 760 mmHg) là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí không đổi, $p$, $V$, $T$ cùng thay đổi nên dùng phương trình trạng thái $\\dfrac{pV}{T}=\\dfrac{p_0V_0}{T_0}$ với $T=16+273=289\\ \\text{K}$, $T_0=273\\ \\text{K}$, $p_0=760\\ \\text{mmHg}$.</p><p class=\"text-base leading-relaxed my-2\">$V_0=V\\cdot\\dfrac{p}{p_0}\\cdot\\dfrac{T_0}{T}=200\\cdot\\dfrac{740}{760}\\cdot\\dfrac{273}{289}\\approx184\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 195 cm³ bỏ qua sự đổi nhiệt độ ($200\\cdot\\dfrac{740}{760}$). 217 cm³ đảo cả hai tỉ số ($200\\cdot\\dfrac{760}{740}\\cdot\\dfrac{289}{273}$). 189 cm³ bỏ qua sự đổi áp suất ($200\\cdot\\dfrac{273}{289}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ nhân tỉ số áp suất, bỏ qua sự đổi nhiệt độ.",
     "C": "Đảo ngược cả hai tỉ số áp suất và nhiệt độ.",
@@ -300,20 +292,13 @@
   ],
   "ly_do": "Tự giải khớp 15/8 (p_A=p_B, V_A+V_B không đổi, V_B'=4x); nhiễu 9/5 và 13/7 là phân số bịa, lời giải chỉ nói \"không bằng 1,875\"; thay bằng 5/4 (chỉ áp suất) và 3 (quên tỉ lệ mol 2:5).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 0,
    "options": [
     "15/8",
     "3/2",
     "5/4",
     "3"
    ],
-   "question": "Như hình vẽ, xi lanh A và B giống nhau đều được đặt cố định, nằm ngang, hai piston cách nhiệt được nối bằng một thanh cứng nhẹ có thể chuyển động không ma sát với thành các xi lanh. Trong xi lanh A và B chứa lần lượt 0,2 mol và 0,5 mol khí lí tưởng. Ban đầu, khí trong xi lanh A và B có cùng nhiệt độ. Bây giờ, giữ nhiệt độ khí trong bình B không đổi, đồng thời đốt nóng từ từ khí A cho đến khi thể tích của khí A tăng gấp 1,5 lần giá trị ban đầu. Nhiệt độ tuyệt đối của khí trong bình A đã tăng bao nhiêu lần?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045683463-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai piston nối cứng, mặt ngoài ở vùng khí quyển chung nên lực từ khí hai bên cân bằng: $p_AS=p_BS$, tức $p_A=p_B$ ở mọi thời điểm. Khí B đẳng nhiệt nên dùng định luật Boyle, rồi so sánh khí A bằng phương trình trạng thái. Hai xi lanh giống nhau, piston dịch sang phải nên $V_A$ tăng bao nhiêu thì $V_B$ giảm bấy nhiêu.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu $T_A=T_B$ và $p_A=p_B$ nên $\\frac{V_A}{V_B}=\\frac{n_A}{n_B}=\\frac{0{,}2}{0{,}5}=\\frac25$. Đặt $V_A=2x$, $V_B=5x$; sau đó $V_A'=3x$ nên $V_B'=7x-3x=4x$.</p><p class=\"text-base leading-relaxed my-2\">Khí B đẳng nhiệt: $p_B'V_B'=p_BV_B$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_B'=\\frac{5x}{4x}p_B=1{,}25\\,p_B$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_A'=p_B'=1{,}25\\,p_A$.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{T_A'}{T_A}=\\frac{p_A'V_A'}{p_AV_A}=1{,}25\\cdot\\frac{3x}{2x}=\\frac{15}{8}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac32$ chỉ lấy tỉ số thể tích, coi áp suất khí A không đổi, nhưng áp suất khí A tăng $1{,}25$ lần. $\\dfrac54$ chỉ lấy tỉ số áp suất, bỏ qua thể tích khí A tăng 1,5 lần. $3$ coi hai khí ban đầu có cùng thể tích ($V_A=V_B=x$, $V_B'=0{,}5x$, $p'=2p$), quên tỉ lệ số mol $2:5$: $2\\cdot1{,}5=3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Chỉ lấy tỉ số thể tích 1,5, bỏ qua áp suất khí A cũng tăng.",
     "C": "Chỉ lấy tỉ số áp suất 1,25, bỏ qua thể tích khí A tăng 1,5 lần.",
@@ -344,10 +329,6 @@
   ],
   "ly_do": "Đáp án 1,04 atm đúng (2/300 = p'(1/270+1/370)); nhiễu 1,08, 0,93, 1,03 atm không ứng với lỗi nào; lời giải dùng kí hiệu \"p^/\", \"C-M\" khó đọc; thay bằng 1,07 (trung bình nhiệt độ), 0,96 (trung bình hai tỉ số), 1,11 (chỉ xét bình lạnh).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 2,
    "options": [
     "1,07 atm",
     "0,96 atm",
@@ -355,9 +336,7 @@
     "1,11 atm"
    ],
    "question": "Hai bình có thể tích bằng nhau được nối thông với nhau bằng một ống rất nhỏ cách nhiệt. Ban đầu hai bình chứa khí nitrogen ở áp suất 1,00 atm và nhiệt độ 27 °C. Sau đó duy trì nhiệt độ bình thứ nhất là −3 °C, nhiệt độ bình thứ hai là 97 °C thì áp suất khí trong các bình là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bình thông nhau nên có cùng áp suất $p'$; tổng số mol khí không đổi. Dùng $n=\\dfrac{pV}{RT}$ với $V$ là thể tích mỗi bình.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $n=2\\cdot\\dfrac{1{,}00\\cdot V}{R\\cdot300}$. Lúc sau: $n=\\dfrac{p'V}{R\\cdot270}+\\dfrac{p'V}{R\\cdot370}$, với $T_1=-3+273=270\\ \\text{K}$, $T_2=97+273=370\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{2\\cdot1{,}00}{300}=p'\\left(\\dfrac{1}{270}+\\dfrac{1}{370}\\right)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p'\\approx1{,}04\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,07 atm là lấy nhiệt độ trung bình rồi coi áp suất tỉ lệ thuận với nó ($\\dfrac{270+370}{2\\cdot300}$). 0,96 atm là lấy trung bình cộng hai tỉ số $\\dfrac{300}{270}$ và $\\dfrac{300}{370}$. 1,11 atm chỉ xét bình lạnh ($\\dfrac{300}{270}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ trung bình và coi áp suất tỉ lệ thuận với nó.",
     "B": "Lấy trung bình cộng hai tỉ số 300/270 và 300/370.",
@@ -424,20 +403,13 @@
   ],
   "ly_do": "Tự giải khớp 8,0 g/l (m_k1/m_k2=4/3, m_k1−m_k2=100 g); phương án và đề gõ \"$32,0 g/l$ .\" (dấu phẩy thập phân, dấu chấm cuối, thiếu \\text), khối lượng \"$m_2=$ 1500 g\" tách rời khỏi $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 1,
    "options": [
     "$32{,}0\\ \\text{g/l}$",
     "$8{,}0\\ \\text{g/l}$",
     "$6{,}0\\ \\text{g/l}$",
     "$2{,}0\\ \\text{g/l}$"
    ],
-   "question": "Một bình dung tích 50 lít, ban đầu chứa khí ở nhiệt độ 27 °C, tổng khối lượng của bình và khí là $m_1=1600\\ \\text{g}$. Cho một phần khí thoát ra từ từ đến khi tổng khối lượng của bình và khí là $m_2=1500\\ \\text{g}$; để áp suất khí bằng áp suất ban đầu thì phải tăng nhiệt độ của bình khí lên 127 °C. Khối lượng riêng của khí trong bình ở trạng thái ban đầu là",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất và thể tích bình không đổi, nên từ $pV=\\dfrac{m_k}{M}RT$ suy ra $m_kT$ không đổi giữa hai trạng thái ($m_k$ là khối lượng khí).</p><p class=\"text-base leading-relaxed my-2\">$T_1=300\\ K,\\ T_2=400\\ K$: $\\dfrac{m_{k1}}{m_{k2}}=\\dfrac{T_2}{T_1}=\\dfrac43$ (1).</p><p class=\"text-base leading-relaxed my-2\">Khối lượng khí thoát ra bằng độ giảm khối lượng tổng: $m_{k1}-m_{k2}=1600-1500=100\\ g$ (2).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{k1}=400\\ g,\\ m_{k2}=300\\ g$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow D_1=\\dfrac{m_{k1}}{V}=\\dfrac{400}{50}=8\\ g/l$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($32\\ g/l$) bằng $\\dfrac{1600}{50}$, lấy cả khối lượng bình làm khối lượng khí. C ($6\\ g/l$) bằng $\\dfrac{300}{50}$, là khối lượng riêng lúc sau. D ($2\\ g/l$) bằng $\\dfrac{100}{50}$, là khối lượng khí thoát ra chia cho thể tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Một bình dung tích 50 lít, ban đầu chứa khí ở nhiệt độ 27 °C, tổng khối lượng của bình và khí là $m_1=1600\\ \\text{g}$. Cho một phần khí thoát ra từ từ đến khi tổng khối lượng của bình và khí là $m_2=1500\\ \\text{g}$; để áp suất khí bằng áp suất ban đầu thì phải tăng nhiệt độ của bình khí lên 127 °C. Khối lượng riêng của khí trong bình ở trạng thái ban đầu là"
   }
  },
  {

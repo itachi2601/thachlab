@@ -63,10 +63,6 @@
   ],
   "ly_do": "Nhiễu 16 m, 9 m, 6 m là số bịa (ghi chú gán lỗi không ra đúng số); đề không nói truyền trong chân không; đơn vị nằm trong $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Điện từ trường và sóng điện từ",
-   "answer": 2,
    "options": [
     "10 km.",
     "100 m.",
@@ -74,14 +70,12 @@
     "0,01 m."
    ],
    "question": "<p>Một sóng điện từ có tần số $30$ MHz truyền trong chân không thì có bước sóng là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chân không sóng điện từ truyền với tốc độ $c=3\\cdot10^{8}$ m/s nên $\\lambda=\\dfrac{c}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{3\\cdot10^{8}}{30\\cdot10^{6}}=10$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: coi $1$ MHz $=10^{3}$ Hz thì $\\lambda=\\dfrac{3\\cdot10^{8}}{3\\cdot10^{4}}=10^{4}$ m $=10$ km.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: viết thiếu một chữ số 0, $f=3\\cdot10^{6}$ Hz, thì $\\lambda=100$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: lấy $c=3\\cdot10^{5}$ km/s mà không đổi đơn vị thì được $0{,}01$ (km), rồi ghi nhầm là mét.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Coi MHz là kHz: $\\lambda=\\dfrac{3\\cdot10^{8}}{3\\cdot10^{4}}=10^{4}$ m $=10$ km.",
     "B": "Viết thiếu một chữ số 0, lấy $f=3\\cdot10^{6}$ Hz nên $\\lambda=100$ m.",
     "D": "Dùng $c=3\\cdot10^{5}$ km/s mà không đổi đơn vị, được $0{,}01$ rồi ghi là mét."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -110,10 +104,6 @@
   ],
   "ly_do": "Phương án viết '$4.10^{-2} s.$' (dấu chấm nhân, đơn vị trong công thức); ghi chú A, B gán sai bậc tần số so với số của phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Điện từ trường và sóng điện từ",
-   "answer": 3,
    "options": [
     "$4\\cdot10^{-2}$ s.",
     "$4\\cdot10^{-11}$ s.",
@@ -121,14 +111,11 @@
     "$4\\cdot10^{-8}$ s."
    ],
    "question": "<p>Một sóng điện từ có tần số $25$ MHz thì có chu kì là</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì và tần số nghịch đảo nhau: $T=\\dfrac{1}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$f=25\\ \\text{MHz}=25\\cdot10^{6}\\ \\text{Hz}$ nên $T=\\dfrac{1}{25\\cdot10^{6}}=4\\cdot10^{-8}\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A: $T=4\\cdot10^{-2}\\ \\text{s}$ ứng $f=\\dfrac{1}{4\\cdot10^{-2}}=25\\ \\text{Hz}$ (bỏ qua tiền tố M), không phải $25\\ \\text{MHz}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B: $T=4\\cdot10^{-11}\\ \\text{s}$ ứng $f=25\\cdot10^{9}\\ \\text{Hz}=25\\ \\text{GHz}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C: $T=4\\cdot10^{-5}\\ \\text{s}$ ứng $f=25\\cdot10^{3}\\ \\text{Hz}=25\\ \\text{kHz}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Bỏ qua tiền tố M, lấy $f=25$ Hz nên $T=4\\cdot10^{-2}$ s.",
     "B": "Nhầm MHz với GHz, lấy $f=25\\cdot10^{9}$ Hz nên $T=4\\cdot10^{-11}$ s.",
     "C": "Nhầm MHz với kHz, lấy $f=25\\cdot10^{3}$ Hz nên $T=4\\cdot10^{-5}$ s."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -140,10 +127,6 @@
   ],
   "ly_do": "Đề và phương án viết '$3.10^{8} m/s$', '$0,3 m.$' (dấu chấm nhân, đơn vị trong công thức); ghi chú dùng '1.10^{6}'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Điện từ trường và sóng điện từ",
-   "answer": 3,
    "options": [
     "300 m.",
     "0,3 m.",
@@ -151,14 +134,11 @@
     "3 m."
    ],
    "question": "<p>Một sóng điện từ có tần số $100$ MHz truyền với tốc độ $3\\cdot10^{8}$ m/s có bước sóng là</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bước sóng $\\lambda=\\dfrac{v}{f}$ với $v=3\\cdot10^{8}\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$f=100\\ \\text{MHz}=10^{8}\\ \\text{Hz}$ nên $\\lambda=\\dfrac{3\\cdot10^{8}}{10^{8}}=3\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A: $\\lambda f=300\\cdot10^{8}=3\\cdot10^{10}\\ \\text{m/s}\\neq3\\cdot10^{8}\\ \\text{m/s}$ ($300\\ \\text{m}$ ứng $f=1\\ \\text{MHz}$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì B: $\\lambda f=0{,}3\\cdot10^{8}=3\\cdot10^{7}\\ \\text{m/s}\\neq3\\cdot10^{8}\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C: $\\lambda f=30\\cdot10^{8}=3\\cdot10^{9}\\ \\text{m/s}$, gấp 10 lần $3\\cdot10^{8}\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Nhầm tiền tố, lấy $f=1$ MHz $=10^{6}$ Hz nên $\\lambda=300$ m.",
     "B": "Coi MHz là GHz, $f=10^{9}$ Hz nên $\\lambda=0{,}3$ m.",
     "C": "Nhầm $100$ MHz thành $10$ MHz $=10^{7}$ Hz nên $\\lambda=30$ m."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -170,10 +150,6 @@
   ],
   "ly_do": "Nhiễu 6 m, 60 m là số bịa (ghi chú 'dùng c = 6.10^8' không phải lỗi thật); đơn vị nằm trong $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Điện từ trường và sóng điện từ",
-   "answer": 3,
    "options": [
     "3 m.",
     "30 km.",
@@ -181,14 +157,12 @@
     "30 m."
    ],
    "question": "<p>Sóng điện từ có tần số $10$ MHz truyền trong chân không với bước sóng là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chân không $c=3\\cdot10^{8}$ m/s và $\\lambda=\\dfrac{c}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{3\\cdot10^{8}}{10\\cdot10^{6}}=30$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đổi nhầm $10$ MHz $=10^{8}$ Hz thì $\\lambda=3$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: coi $1$ MHz $=10^{3}$ Hz thì $\\lambda=\\dfrac{3\\cdot10^{8}}{10^{4}}=3\\cdot10^{4}$ m $=30$ km.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: coi MHz là GHz, $f=10^{10}$ Hz thì $\\lambda=0{,}03$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Đổi nhầm $10$ MHz $=10^{8}$ Hz nên $\\lambda=3$ m.",
     "B": "Coi MHz là kHz: $\\lambda=\\dfrac{3\\cdot10^{8}}{10^{4}}=3\\cdot10^{4}$ m $=30$ km.",
     "C": "Coi MHz là GHz, $f=10^{10}$ Hz nên $\\lambda=0{,}03$ m."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -250,11 +224,7 @@
   ],
   "ly_do": "Ý d 'năng lượng của sóng khi truyền qua 1 km với công suất 10 W' mơ hồ, không thuộc YCCĐ; thay bằng ý bước sóng có nhiễu dùng nhầm c; sửa dấu chấm nhân.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Điện từ trường và sóng điện từ",
    "question": "<p>Một sóng điện từ có tần số $5\\cdot10^{15}$ Hz lan truyền trong một môi trường với tốc độ $2{,}5\\cdot10^{8}$ m/s.</p>",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Môi trường được nói đến ở đây là chân không.",
@@ -273,8 +243,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì $T=\\dfrac{1}{f}$; bước sóng trong môi trường $\\lambda=\\dfrac{v}{f}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Tốc độ $2{,}5\\cdot10^{8}$ m/s nhỏ hơn $c=3\\cdot10^{8}$ m/s nên môi trường không phải chân không.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac{1}{f}=\\dfrac{1}{5\\cdot10^{15}}=2\\cdot10^{-16}$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Sóng điện từ truyền được trong chân không và trong các môi trường rắn, lỏng, khí, nên truyền được qua nước.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\lambda=\\dfrac{v}{f}=\\dfrac{2{,}5\\cdot10^{8}}{5\\cdot10^{15}}=5\\cdot10^{-8}$ m, chứ không phải $6\\cdot10^{-8}$ m (giá trị có được khi dùng nhầm $c$ thay cho $v$).</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì $T=\\dfrac{1}{f}$; bước sóng trong môi trường $\\lambda=\\dfrac{v}{f}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Tốc độ $2{,}5\\cdot10^{8}$ m/s nhỏ hơn $c=3\\cdot10^{8}$ m/s nên môi trường không phải chân không.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac{1}{f}=\\dfrac{1}{5\\cdot10^{15}}=2\\cdot10^{-16}$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Sóng điện từ truyền được trong chân không và trong các môi trường rắn, lỏng, khí, nên truyền được qua nước.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\lambda=\\dfrac{v}{f}=\\dfrac{2{,}5\\cdot10^{8}}{5\\cdot10^{15}}=5\\cdot10^{-8}$ m, chứ không phải $6\\cdot10^{-8}$ m (giá trị có được khi dùng nhầm $c$ thay cho $v$).</p>"
   }
  },
  {

@@ -74,20 +74,13 @@
   ],
   "ly_do": "Phương án và đề viết \"p2\", \"µ1\" ngoài $…$ lẫn lộn kiểu chữ; đáp án D (p1 = p2) đúng, chỉ chuẩn hoá ký hiệu.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
-   "answer": 3,
    "options": [
     "$p_1=4p_2$.",
     "$p_1=2p_2$.",
     "$p_1=0{,}5p_2$.",
     "$p_1=p_2$."
    ],
-   "question": "Hai bình kín A và B chứa cùng một loại khí có mật độ phân tử khí tương ứng là $\\mu_1$, $\\mu_2$ sao cho $\\mu_1=2\\mu_2$. Nếu nhiệt độ tuyệt đối của bình B gấp 2 lần bình A thì áp suất của bình A và B lúc đó lần lượt là $p_1$ và $p_2$. Kết luận nào sau đây đúng?",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất khí lí tưởng $p=\\frac{2}{3}\\mu\\overline{E}_d$ với $\\overline{E}_d=\\frac{3}{2}kT$, suy ra $p=\\mu kT$, nên so sánh hai bình dựa vào mật độ phân tử và nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\mu_1=2\\mu_2$ và $T_2=2T_1$ nên $\\frac{p_1}{p_2}=\\frac{\\mu_1}{\\mu_2}\\cdot\\frac{T_1}{T_2}=2\\cdot\\frac{1}{2}=1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1=p_2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $p_1=2p_2$ là do chỉ xét mật độ, bỏ qua nhiệt độ bình B gấp đôi. $p_1=0{,}5p_2$ là chỉ xét nhiệt độ $\\left(\\frac{T_1}{T_2}=\\frac{1}{2}\\right)$, bỏ mật độ. $p_1=4p_2$ là do đảo tỉ số nhiệt độ ($2\\cdot2=4$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Hai bình kín A và B chứa cùng một loại khí có mật độ phân tử khí tương ứng là $\\mu_1$, $\\mu_2$ sao cho $\\mu_1=2\\mu_2$. Nếu nhiệt độ tuyệt đối của bình B gấp 2 lần bình A thì áp suất của bình A và B lúc đó lần lượt là $p_1$ và $p_2$. Kết luận nào sau đây đúng?"
   }
  },
  {
@@ -106,9 +99,6 @@
   ],
   "ly_do": "Ba phương án nhiễu 632800, 65200, 967300 là số bịa không ứng với lỗi nào; ký hiệu căn quân phương trong đề hỏng; lời giải lộn xộn lặp ký hiệu. Thay bằng kết quả các lỗi hệ số 1, 2/3, 1/2.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
    "answer": 2,
    "options": [
     "141750 Pa",
@@ -117,9 +107,7 @@
     "189000 Pa"
    ],
    "question": "Một bình chứa khí lí tưởng neon (Ne) có khối lượng riêng là $1{,}4$ kg/m³. Biết căn bậc hai của giá trị trung bình của bình phương tốc độ phân tử khí ($\\sqrt{\\overline{v^2}}$) là 450 m/s. Áp suất khí trong bình là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $p=\\dfrac13\\mu m\\overline{v^2}$ và $\\mu m=\\rho$ (khối lượng riêng) ta có $p=\\dfrac13\\rho\\overline{v^2}$, với $\\overline{v^2}=\\left(\\sqrt{\\overline{v^2}}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">$p=\\dfrac13\\cdot1{,}4\\cdot450^2=94500$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 283500 Pa là quên hệ số $\\dfrac13$; 189000 Pa là dùng nhầm hệ số $\\dfrac23$ của công thức theo động năng; 141750 Pa là dùng hệ số $\\dfrac12$ của $\\overline{E_d}=\\dfrac12m\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng hệ số 1/2 của động năng thay cho 1/3: 0,5·1,4·450².",
     "B": "Quên hệ số 1/3: p = ρ·v² = 1,4·450².",
@@ -237,9 +225,6 @@
   ],
   "ly_do": "Đáp án đúng là phương án dài nhất (cờ B6 đúng); các nhiễu ngắn, lời giải mở đầu \"Bài:\" chữ trơn không có \"Sai vì\". Cân độ dài, đưa đáp án về D.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
    "answer": 3,
    "options": [
     "Phân tử đứng yên ở đáy bình, chỉ đè lên thành bình bằng trọng lượng",
@@ -247,11 +232,7 @@
     "Phân tử hút nhau rất mạnh, nên dính vào thành khi va chạm với thành",
     "Phân tử rất nhỏ, chuyển động hỗn loạn, va chạm với thành là đàn hồi"
    ],
-   "question": "Điều nào mô tả đúng mô hình khí lí tưởng?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mô hình khí lí tưởng bỏ qua kích thước phân tử và lực tương tác khi chưa va chạm; phân tử chuyển động hỗn loạn, giữa hai va chạm bay thẳng đều, va chạm với thành là hoàn toàn đàn hồi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phân tử luôn chuyển động nhiệt chứ không đứng yên; kích thước phân tử rất nhỏ so với khoảng cách giữa chúng; lực hút giữa các phân tử khi chưa va chạm được bỏ qua, không làm phân tử dính vào thành.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Phân tử khí luôn chuyển động nhiệt hỗn loạn, không đứng yên.",
     "B": "Mô hình bỏ qua kích thước: phân tử rất nhỏ so với khoảng cách giữa chúng.",
@@ -268,21 +249,13 @@
   ],
   "ly_do": "Phương án B (đúng) dài hẳn các nhiễu; đề kết thúc bằng dấu hai chấm. Rút gọn B và kéo dài C, D cho cân, nội dung và đáp án B giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
-   "answer": 1,
    "options": [
     "Phân tử khí đứng yên rồi đè lên thành như một vật nặng",
     "Các phân tử va chạm liên tục vào thành, truyền động lượng cho thành",
     "Lực hút giữa các phân tử khí kéo thành bình ra phía ngoài bình",
     "Trọng lượng của toàn bộ khối khí đè xuống đáy của bình chứa"
    ],
-   "question": "Áp suất khí tác dụng lên thành bình là do",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, các phân tử khí chuyển động hỗn loạn không ngừng và va chạm vào thành bình.</p><p class=\"text-base leading-relaxed my-2\">Mỗi lần va chạm, phân tử truyền một xung lượng (động lượng) cho thành bình. Vô số va chạm liên tục như vậy tạo thành lực trung bình tác dụng lên một đơn vị diện tích thành, tức là áp suất khí.</p><p class=\"text-base leading-relaxed my-2\">Vậy phương án đúng là B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai"
+   "question": "Áp suất khí tác dụng lên thành bình là do"
   }
  },
  {
@@ -293,21 +266,12 @@
   ],
   "ly_do": "Đáp án C dài gấp đôi các nhiễu; rút gọn C và kéo dài A, D, nội dung giữ nguyên, đáp án vẫn C.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Liên hệ áp suất với động năng phân tử",
-   "answer": 2,
    "options": [
     "Phân tử khí nặng lên vì bị đốt nóng trong nước nóng",
     "Hơi nước nóng thấm qua vỏ bóng làm tăng số phân tử",
     "Phân tử bay nhanh hơn, va chạm mạnh hơn và dày hơn",
     "Vỏ bóng mềm ra nên bóng tự phồng lại như ban đầu"
-   ],
-   "question": "Vì sao áp suất khí trong quả bóng bàn tăng khi gặp nước nóng?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tử bay nhanh hơn: động lượng truyền mỗi va chạm lớn hơn và va chạm dày hơn nên $p$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "theorySection": 0,
-   "difficultySource": "ai"
+   ]
   }
  },
  {

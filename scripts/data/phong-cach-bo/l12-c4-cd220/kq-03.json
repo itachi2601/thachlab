@@ -210,20 +210,12 @@
   ],
   "ly_do": "Phương án có ngoặc kép '\\left(\\left(' thừa, '38,4' thiếu {,}; đã tự giải E0 = NBSω = 384π V, φ = −π/2.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Viết biểu thức u, i theo thời gian",
-   "answer": 3,
    "options": [
     "$e=38{,}4\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
     "$e=384\\pi\\cos(40\\pi t)$ (V).",
     "$e=38{,}4\\pi\\sin\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
     "$e=384\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)."
-   ],
-   "question": "Một khung dây dẫn hình chữ nhật gồm 200 vòng, có kích thước 40 cm × 60 cm, được đặt trong từ trường đều có độ lớn cảm ứng từ bằng 0,2 T. Trục quay của khung dây nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Khung dây quay đều với tốc độ 1200 vòng/phút. Chọn  $t_0=0$  là thời điểm mặt phẳng khung dây vuông góc với vector cảm ứng từ. Biểu thức suất điện động cảm ứng  $e\\left(t\\right)$  xuất hiện trong khung dây dẫn đó là",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\dfrac{d\\Phi}{dt}$ với từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi_0)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot\\dfrac{1200}{60}=40\\pi$ rad/s; $S=0{,}4\\cdot0{,}6=0{,}24\\ m^2$.</p><p class=\"text-base leading-relaxed my-2\">Lúc $t=0$ khung vuông góc $\\vec B$ nên $\\varphi_0=0$: $\\Phi=200\\cdot0{,}2\\cdot0{,}24\\cos(40\\pi t)=9{,}6\\cos(40\\pi t)$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$e=-\\Phi'=9{,}6\\cdot40\\pi\\sin(40\\pi t)=384\\pi\\sin(40\\pi t)=384\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C có biên độ $38{,}4\\pi$ V, không bằng $NBS\\omega=384\\pi$ V (nhỏ hơn 10 lần). C còn dùng $\\sin\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)=-\\cos(40\\pi t)$ nên pha không khớp. B có pha 0: $e=384\\pi$ V tại $t=0$, nhưng khung vuông góc $\\vec B$ thì $e=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {
@@ -259,20 +251,13 @@
   ],
   "ly_do": "Đã đọc hình (I0 = √2 A, cực đại tại t = 0, T = 0,02 s), đáp án đúng; 'sin', 'cos' thiếu dấu \\, đề nói 'i ở hai đầu đoạn mạch'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Viết biểu thức u, i theo thời gian",
-   "answer": 0,
    "options": [
     "$i=\\sqrt{2}\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
     "$i=2\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
     "$i=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
     "$i=\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A)."
    ],
-   "question": "Hình bên là đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện xoay chiều $i$ qua một đoạn mạch vào thời gian $t$. Biểu thức cường độ dòng điện là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046679146-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc biên độ, chu kì và pha ban đầu từ đồ thị: $I_0=\\sqrt2$ A; $i$ cực đại ở $t=0$ và cực đại tiếp ở $t=0{,}02$ s nên $T=0{,}02$ s, $\\omega=\\frac{2\\pi}{T}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$i=\\sqrt2\\cos(100\\pi t)$ và $\\cos x=\\sin\\left(x+\\frac\\pi2\\right)$ nên $i=\\sqrt2\\sin\\left(100\\pi t+\\frac\\pi2\\right)$ (A).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hai phương án có biên độ 2 A sai vì đồ thị chỉ lên tới $\\sqrt2\\approx1{,}41$ A. Các phương án $\\cos\\left(100\\pi t+\\frac\\pi2\\right)$ bằng $-\\sin(100\\pi t)$, tại $t=0$ bằng 0, trong khi đồ thị đạt cực đại tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Hình bên là đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện xoay chiều $i$ qua một đoạn mạch vào thời gian $t$. Biểu thức cường độ dòng điện là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046679146-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
   }
  },
  {
@@ -325,20 +310,13 @@
   ],
   "ly_do": "'cos' thiếu \\cos trong đề và cả 4 phương án (KaTeX hiển thị c·o·s nghiêng).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Viết biểu thức u, i theo thời gian",
-   "answer": 1,
    "options": [
     "$i=\\dfrac{U_0}{R}\\cos(\\omega t+\\pi)$.",
     "$i=\\dfrac{U_0}{R}\\cos(\\omega t)$.",
     "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.",
     "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t-\\dfrac{\\pi}{2}\\right)$."
    ],
-   "question": "Điện áp giữa hai đầu một điện trở $R$ là $u=U_0\\cos\\omega t$. Cường độ dòng điện chạy qua điện trở là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch chỉ có điện trở thuần: $i=\\dfrac{u}{R}=\\dfrac{U_0}{R}\\cos\\omega t$, nên $i$ cùng pha với $u$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (pha $\\pi$) là ngược pha, không đúng với điện trở. C (cos$(\\omega t+\\dfrac{\\pi}{2})$) là $i$ sớm pha $\\dfrac{\\pi}{2}$ so với $u$, đó là mạch chỉ có tụ điện. D ($\\omega t-\\dfrac{\\pi}{2}$) là $i$ trễ pha $\\dfrac{\\pi}{2}$ so với $u$, đó là mạch chỉ có cuộn cảm thuần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Điện áp giữa hai đầu một điện trở $R$ là $u=U_0\\cos\\omega t$. Cường độ dòng điện chạy qua điện trở là"
   }
  },
  {
@@ -363,20 +341,13 @@
   ],
   "ly_do": "'cos' thiếu \\cos, phương án B thiếu dấu chấm và có khoảng trắng '3 T/8', dấu chấm cách xa.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Viết biểu thức u, i theo thời gian",
-   "answer": 1,
    "options": [
     "$t=\\dfrac{T}{8}$.",
     "$t=\\dfrac{3T}{8}$.",
     "$t=\\dfrac{T}{4}$.",
     "$t=\\dfrac{T}{2}$."
    ],
-   "question": "Biểu thức cường độ dòng điện trong mạch là $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)$ (A). Dòng điện đổi chiều lần đầu tiên tại thời điểm",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện đổi chiều khi $i$ đi qua giá trị $0$, tức $\\cos\\varphi = 0$ với pha $\\varphi = 100\\pi t - \\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 0$: $\\varphi = -\\dfrac{\\pi}{4}$, $i = 4\\cos\\left(-\\dfrac{\\pi}{4}\\right) \\gt 0$ và pha tăng dần theo $t$. Lần đầu $i = 0$ khi $\\varphi = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$100\\pi t - \\dfrac{\\pi}{4} = \\dfrac{\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t = \\dfrac{3\\pi/4}{100\\pi} = 0{,}0075\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Chu kì $T = \\dfrac{2\\pi}{100\\pi} = 0{,}02\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t = \\dfrac{0{,}0075}{0{,}02}T = \\dfrac{3T}{8}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $t = \\dfrac{T}{8}$: lúc đó $\\varphi = 0$, $i = 4\\ \\text{A}$ cực đại chứ không đổi chiều. Sai vì $t = \\dfrac{T}{4}$ và $t = \\dfrac{T}{2}$: lúc đó $\\varphi = \\dfrac{\\pi}{4}$ và $\\dfrac{3\\pi}{4}$, $i = \\pm 2\\sqrt{2}\\ \\text{A} \\neq 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Biểu thức cường độ dòng điện trong mạch là $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)$ (A). Dòng điện đổi chiều lần đầu tiên tại thời điểm"
   }
  },
  {
@@ -395,20 +366,12 @@
   ],
   "ly_do": "Phương án dùng dấu chấm nhân '0,5.\\sin', '50\\pi .', '0,5' thiếu {,}; đã tự giải e = 50πcos(100πt − π/3) V.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Viết biểu thức u, i theo thời gian",
-   "answer": 3,
    "options": [
     "$e=0{,}5\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
     "$e=-0{,}5\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
     "$e=-50\\pi\\sin(100\\pi t)$ (V).",
     "$e=50\\pi\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (V)."
-   ],
-   "question": "Khung dây kim loại phẳng gồm 500 vòng, diện tích mỗi vòng là 100 cm<sup>2</sup>, khung dây quay đều với tốc độ 3 000 vòng/phút quanh trục nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ của một từ trường đều có độ lớn cảm ứng từ bằng 0,1 T. Chọn gốc thời gian (t = 0) là thời điểm vector pháp tuyến  $\\vec{n}$  của mặt phẳng khung dây hợp với vector cảm ứng từ  $\\vec{B}$  một góc 30°. Biểu thức biểu diễn sự biến thiên của suất điện động cảm ứng xuất hiện trong khung dây theo thời gian là",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều: từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi_0)$ với $\\varphi_0$ là góc giữa $\\vec{n}$ và $\\vec{B}$ lúc $t=0$; suất điện động $e=-\\Phi'(t)$ (định luật Faraday).</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi n=2\\pi\\cdot\\dfrac{3000}{60}=100\\pi$ rad/s và $\\varphi_0=30^\\circ=\\dfrac{\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">$NBS=500\\cdot 0{,}1\\cdot 100\\cdot 10^{-4}=0{,}5$ Wb nên $\\Phi=0{,}5\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow e=-\\Phi'(t)=0{,}5\\cdot 100\\pi\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)=50\\pi\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy biên độ từ thông $0{,}5$ Wb làm biên độ suất điện động, quên nhân với $\\omega=100\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B viết $e=-\\Phi$ (không lấy đạo hàm), còn C bỏ mất pha ban đầu $\\dfrac{\\pi}{6}$ và sai dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {

@@ -21,11 +21,7 @@
   ],
   "ly_do": "Thiếu bối cảnh sạc cụ thể; ý d) về suất điện động tự cảm $L\\Delta i/\\Delta t$ ngoài yêu cầu bài máy biến áp và không thuộc nguyên tắc sạc; ba ý Đúng một ý Sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Máy biến áp",
    "question": "<p class=\"text-base leading-relaxed my-2\">Sạc điện thoại không dây gồm một cuộn dây trong đế sạc nối với nguồn điện xoay chiều và một cuộn dây phía sau điện thoại nối với pin. Khi đặt điện thoại sát đế sạc, hai cuộn dây hoạt động tương tự một máy biến áp lí tưởng.</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Sạc điện không dây có thể truyền năng lượng qua khoảng cách lớn mà không làm giảm hiệu suất.",
@@ -44,8 +40,7 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Sạc không dây hoạt động nhờ cảm ứng điện từ giữa hai cuộn dây; khi khoảng cách tăng, từ thông qua cuộn trong điện thoại giảm nên hiệu suất giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$; $N_2\\gt N_1$ thì $U_2\\gt U_1$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Dòng điện không đổi tạo từ thông không đổi, không gây ra suất điện động cảm ứng ở cuộn trong điện thoại, nên điện thoại không được sạc.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $U_2=U_1\\dfrac{N_2}{N_1}=120\\cdot\\dfrac{100}{200}=60$ V.</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Sạc không dây hoạt động nhờ cảm ứng điện từ giữa hai cuộn dây; khi khoảng cách tăng, từ thông qua cuộn trong điện thoại giảm nên hiệu suất giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$; $N_2\\gt N_1$ thì $U_2\\gt U_1$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Dòng điện không đổi tạo từ thông không đổi, không gây ra suất điện động cảm ứng ở cuộn trong điện thoại, nên điện thoại không được sạc.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $U_2=U_1\\dfrac{N_2}{N_1}=120\\cdot\\dfrac{100}{200}=60$ V.</p>"
   }
  },
  {
@@ -106,25 +101,13 @@
   ],
   "ly_do": "Kí hiệu \"N2\" chưa đặt trong công thức; dấu < > trần trong phương án; \"$N_1.N_2$\" dùng dấu chấm.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 0,
    "options": [
     "$\\dfrac{N_1}{N_2}\\lt 1$",
     "$\\dfrac{N_1}{N_2}\\gt 1$",
     "$N_1N_2=1$",
     "$\\dfrac{N_1}{N_2}=1$"
    ],
-   "question": "Một máy tăng áp lí tưởng có số vòng dây của cuộn sơ cấp và thứ cấp lần lượt là $N_1$ và $N_2$. Quan hệ giữa $N_1$ và $N_2$ là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với máy biến áp lí tưởng, $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">Máy tăng áp có $U_2 \\gt U_1$ nên $\\dfrac{U_1}{U_2} \\lt 1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{N_1}{N_2} \\lt 1$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $\\dfrac{N_1}{N_2} \\gt 1$ ứng với $U_1 \\gt U_2$, đó là máy hạ áp.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì $N_1N_2=1$ không là hệ thức liên hệ số vòng với điện áp.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $\\dfrac{N_1}{N_2}=1$ cho $U_1=U_2$, không tăng áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "distractorNotes": {
-    "B": "Đảo tỉ số: máy tăng áp có $N_2\\gt N_1$ nên $\\frac{N_1}{N_2}\\lt 1$.",
-    "C": "Nhầm tỉ số với tích: hệ thức máy biến áp là $\\frac{N_1}{N_2}=\\frac{U_1}{U_2}$.",
-    "D": "Lẫn máy tăng áp với trường hợp $N_1=N_2$, khi đó điện áp không đổi."
-   },
-   "difficultySource": "ai"
+   "question": "Một máy tăng áp lí tưởng có số vòng dây của cuộn sơ cấp và thứ cấp lần lượt là $N_1$ và $N_2$. Quan hệ giữa $N_1$ và $N_2$ là"
   }
  },
  {
@@ -161,25 +144,13 @@
   ],
   "ly_do": "Lỗi \"có có\", \"hiệu điện thế\", số và đơn vị dính nhau \"100V\", phương án thiếu dấu chấm.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 2,
    "options": [
     "200 V.",
     "50 V.",
     "0 V.",
     "100 V."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp có tỉ số giữa số vòng dây cuộn sơ cấp và cuộn thứ cấp là 2. Đặt vào hai đầu cuộn sơ cấp một điện áp không đổi 100 V thì điện áp ở hai đầu cuộn thứ cấp là</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp hoạt động nhờ từ thông qua lõi biến thiên, khi đó mới có suất điện động cảm ứng ở cuộn thứ cấp; hệ thức $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$ chỉ dùng cho điện áp xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Điện áp sơ cấp không đổi nên dòng điện sơ cấp không đổi, từ thông qua lõi không đổi, $\\dfrac{\\Delta\\Phi}{\\Delta t}=0$ và suất điện động cảm ứng ở cuộn thứ cấp bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Vậy $U_2=0\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">A không đúng vì 200 V chỉ có khi đảo tỉ số vòng dây ($U_2=2U_1$) và dùng cho dòng xoay chiều; với điện áp không đổi thì $\\Delta\\Phi=0$.</p><p class=\"text-base leading-relaxed my-2\">B không đúng vì 50 V là giá trị của điện áp xoay chiều $U_2=U_1\\cdot\\dfrac12$; đề cho điện áp không đổi nên không có từ thông biến thiên.</p><p class=\"text-base leading-relaxed my-2\">D không đúng vì 100 V ứng với $U_2=U_1$ (coi như không có biến đổi), trái với việc $U_2=0$ khi $\\Delta\\Phi=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "distractorNotes": {
-    "A": "Áp dụng $\\frac{U_2}{U_1}=\\frac{N_2}{N_1}$ cho điện áp không đổi và còn lấy ngược tỉ số vòng dây.",
-    "B": "Áp dụng công thức máy biến áp cho điện không đổi, vốn không làm từ thông biến thiên.",
-    "D": "Cho rằng điện áp truyền nguyên vẹn sang thứ cấp; điện áp không đổi không gây cảm ứng điện từ."
-   },
-   "difficultySource": "ai"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp có tỉ số giữa số vòng dây cuộn sơ cấp và cuộn thứ cấp là 2. Đặt vào hai đầu cuộn sơ cấp một điện áp không đổi 100 V thì điện áp ở hai đầu cuộn thứ cấp là</p>"
   }
  },
  {
@@ -199,10 +170,6 @@
   ],
   "ly_do": "Nhiễu 220 V, 456,8 V, 140 V không ứng với lỗi nào (lời giải tự thừa nhận); \"lõi biến thế\" lỗi thời.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 2,
    "options": [
     "603,2 V.",
     "67,9 V.",
@@ -210,14 +177,12 @@
     "0,53 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Cuộn thứ cấp của một máy biến áp có 800 vòng dây. Từ thông trong lõi thép biến thiên điều hoà với tần số 50 Hz và từ thông cực đại qua một vòng dây bằng 2,4 mWb. Suất điện động hiệu dụng của cuộn thứ cấp xấp xỉ bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng trong cuộn $N$ vòng có giá trị cực đại $E_0=N\\omega\\Phi_0$, với $\\Phi_0$ là từ thông cực đại qua một vòng; giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{N\\omega\\Phi_0}{\\sqrt2}=\\dfrac{800\\cdot100\\pi\\cdot2{,}4\\cdot10^{-3}}{\\sqrt2}\\approx426{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (603,2 V) là giá trị cực đại $E_0$, quên chia $\\sqrt2$. B (67,9 V) dùng $f=50$ thay cho $\\omega=2\\pi f$. D (0,53 V) quên nhân số vòng $N=800$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Quên chia $\\sqrt{2}$: 603,2 V là suất điện động cực đại, không phải hiệu dụng.",
     "B": "Dùng tần số $f=50$ Hz thay cho tần số góc $\\omega=2\\pi f$.",
     "D": "Quên nhân số vòng $N$: chỉ tính suất điện động hiệu dụng của một vòng dây."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -258,10 +223,6 @@
   ],
   "ly_do": "\"cos\" thiếu dấu \\, đơn vị V viết trong công thức ở đề và cả bốn phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 3,
    "options": [
     "300 V.",
     "$200\\sqrt{2}$ V.",
@@ -269,14 +230,7 @@
     "$150\\sqrt{2}$ V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Đặt một điện áp xoay chiều $u = 200\\cos(\\omega t)$ (V) vào hai đầu cuộn dây sơ cấp của một máy biến áp lí tưởng thì điện áp hiệu dụng đo được ở hai đầu cuộn thứ cấp là $10\\sqrt{2}$ V. Nếu điện áp xoay chiều $u = 30\\cos(\\omega t)$ (V) đặt vào hai đầu cuộn dây thứ cấp thì điện áp đo được ở hai đầu cuộn dây sơ cấp bằng</p>",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng có $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ với $U$ hiệu dụng; tỉ số này chỉ phụ thuộc số vòng, đúng cả khi đổi chiều đặt điện áp.</p><p class=\"text-base leading-relaxed my-2\">Lần 1: $U_1=\\dfrac{200}{\\sqrt2}=100\\sqrt2$ V, $U_2=10\\sqrt2$ V nên $\\dfrac{N_1}{N_2}=10$.</p><p class=\"text-base leading-relaxed my-2\">Lần 2: đặt $u=30\\cos\\omega t$ vào cuộn thứ cấp, hiệu dụng $\\dfrac{30}{\\sqrt2}=15\\sqrt2$ V; cuộn sơ cấp để hở nên $U_1^{\\prime}=\\dfrac{N_1}{N_2}\\cdot15\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_1^{\\prime}=10\\cdot15\\sqrt2=150\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A ($300$ V) là $30\\cdot10$, dùng biên độ $30$ V mà chưa đổi sang hiệu dụng.<br>C ($300\\sqrt2$ V) là $30\\sqrt2\\cdot10$, đổi biên độ sang hiệu dụng bằng cách NHÂN $\\sqrt2$ thay vì chia.<br>B ($200\\sqrt2$ V) không đúng vì $\\dfrac{200\\sqrt2}{15\\sqrt2}\\approx13{,}3\\ne10$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "distractorNotes": {
-    "A": "Dùng 30 V là giá trị cực đại như hiệu dụng: quên chia $\\sqrt{2}$ trước khi nhân tỉ số vòng.",
-    "B": "Lẫn giá trị cực đại với hiệu dụng khi tính tỉ số $\\frac{N_1}{N_2}$ rồi nhân với điện áp mới.",
-    "C": "Lấy $U_0$ sơ cấp chia $U$ hiệu dụng thứ cấp làm tỉ số vòng, lại dùng 30 V cực đại."
-   },
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng có $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ với $U$ hiệu dụng; tỉ số này chỉ phụ thuộc số vòng, đúng cả khi đổi chiều đặt điện áp.</p><p class=\"text-base leading-relaxed my-2\">Lần 1: $U_1=\\dfrac{200}{\\sqrt2}=100\\sqrt2$ V, $U_2=10\\sqrt2$ V nên $\\dfrac{N_1}{N_2}=10$.</p><p class=\"text-base leading-relaxed my-2\">Lần 2: đặt $u=30\\cos\\omega t$ vào cuộn thứ cấp, hiệu dụng $\\dfrac{30}{\\sqrt2}=15\\sqrt2$ V; cuộn sơ cấp để hở nên $U_1^{\\prime}=\\dfrac{N_1}{N_2}\\cdot15\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_1^{\\prime}=10\\cdot15\\sqrt2=150\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A ($300$ V) là $30\\cdot10$, dùng biên độ $30$ V mà chưa đổi sang hiệu dụng.<br>C ($300\\sqrt2$ V) là $30\\sqrt2\\cdot10$, đổi biên độ sang hiệu dụng bằng cách NHÂN $\\sqrt2$ thay vì chia.<br>B ($200\\sqrt2$ V) không đúng vì $\\dfrac{200\\sqrt2}{15\\sqrt2}\\approx13{,}3\\ne10$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
   }
  },
  {
@@ -352,10 +306,6 @@
   ],
   "ly_do": "Đề dài 5 dòng, lỗi \"điệp áp\"; nhiễu 4 V, 9 V, 5 V không ứng với lỗi tính nào (lời giải tự thừa nhận).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 2,
    "options": [
     "4400 V.",
     "$11\\sqrt{2}$ V.",
@@ -363,14 +313,12 @@
     "$5{,}5\\sqrt{2}$ V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Sạc điện thoại không dây hoạt động như một máy biến áp lí tưởng: cuộn dây trong đế sạc là cuộn sơ cấp, cuộn dây phía sau điện thoại là cuộn thứ cấp. Cuộn sơ cấp có 100 vòng dây, được nối với điện áp xoay chiều có giá trị hiệu dụng 220 V; cuộn thứ cấp có 5 vòng dây. Điện áp hiệu dụng ở hai đầu cuộn thứ cấp để hở là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: điện áp hiệu dụng tỉ lệ thuận với số vòng dây, $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{N_2}{N_1}=220\\cdot\\dfrac{5}{100}=11$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (4400 V) $=220\\cdot\\dfrac{100}{5}$, tức đảo tỉ số vòng dây. B ($11\\sqrt{2}$ V) nhân thêm $\\sqrt{2}$ như đổi sang giá trị cực đại. D ($5{,}5\\sqrt{2}$ V, tức $\\dfrac{11}{\\sqrt{2}}$ V) chia thêm cho $\\sqrt{2}$ như thể 220 V là giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Đảo tỉ số vòng dây: nhân $U_1$ với $N_1/N_2=20$ thay vì $N_2/N_1$.",
     "B": "Nhân thêm $\\sqrt{2}$ như đổi sang giá trị cực đại; đề hỏi điện áp hiệu dụng.",
     "D": "Chia thêm cho $\\sqrt{2}$ như thể 220 V là giá trị cực đại."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {

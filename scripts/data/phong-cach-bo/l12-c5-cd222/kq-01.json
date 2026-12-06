@@ -43,10 +43,6 @@
   ],
   "ly_do": "Nhiễu \"hơn 2,5 lần\", \"1,5 lần\" là số bịa và \"hơn 2 lần\"/\"gần 2 lần\" dễ tranh cãi; đổi sang tỉ số số, mỗi nhiễu là một lỗi tính (quên căn bậc ba, căn bậc hai, dùng Z).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
-   "answer": 2,
    "options": [
     "7,67.",
     "2,77.",
@@ -54,9 +50,7 @@
     "1,85."
    ],
    "question": "<p>Bán kính hạt nhân có số khối $A$ được tính theo công thức $R=1{,}2.10^{-15}A^{\\frac{1}{3}}$ (m). Tỉ số giữa bán kính hạt nhân $_{82}^{207}Pb$ và bán kính hạt nhân $_{13}^{27}Al$ xấp xỉ bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bán kính hạt nhân tỉ lệ với căn bậc ba của số khối nên $\\dfrac{R_{Pb}}{R_{Al}}=\\left(\\dfrac{A_{Pb}}{A_{Al}}\\right)^{1/3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{R_{Pb}}{R_{Al}}=\\left(\\dfrac{207}{27}\\right)^{1/3}\\approx1{,}97$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($7{,}67$) là tỉ số số khối $\\dfrac{207}{27}$, quên lấy căn bậc ba.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B ($2{,}77$) là $\\sqrt{\\dfrac{207}{27}}$, lấy căn bậc hai thay cho căn bậc ba; D ($1{,}85$) là $\\left(\\dfrac{82}{13}\\right)^{1/3}$, dùng số proton $Z$ thay cho số khối $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên lấy căn bậc ba, chỉ chia hai số khối.",
     "B": "Lấy căn bậc hai thay cho căn bậc ba.",
@@ -73,9 +67,6 @@
   ],
   "ly_do": "Ba nhiễu 8,2; 6,7; 5,9 là số bịa không ứng với lỗi nào; thay bằng kết quả quên hệ số 1,2, dùng Z, dùng N.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "answer": 1,
    "options": [
     "6,2.",
@@ -84,9 +75,7 @@
     "6,3."
    ],
    "question": "<p>Bán kính hạt nhân có số khối $A$ được tính theo công thức $R=1{,}2.10^{-15}A^{\\frac{1}{3}}$ (m). Bán kính của hạt nhân $_{95}^{243}Am$ là $x.10^{-15}$ m. Giá trị của $x$ gần nhất với giá trị nào sau đây?</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bán kính hạt nhân tính theo số khối: $R=1{,}2.10^{-15}A^{1/3}$ m, với $A=243$.</p><p class=\"text-base leading-relaxed my-2\">$R=1{,}2.10^{-15}\\cdot243^{1/3}\\approx1{,}2.10^{-15}\\cdot6{,}24\\approx7{,}5.10^{-15}$ m nên $x\\approx7{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($6{,}2$) chỉ là $243^{1/3}\\approx6{,}24$, quên nhân hệ số $1{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C ($5{,}5$) dùng số proton: $1{,}2\\cdot95^{1/3}\\approx5{,}5$; D ($6{,}3$) dùng số neutron $N=148$: $1{,}2\\cdot148^{1/3}\\approx6{,}3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên nhân hệ số 1,2.",
     "C": "Dùng số proton Z = 95 thay cho số khối.",
@@ -103,9 +92,6 @@
   ],
   "ly_do": "Nhiễu 1,75.10^-44, 1,15.10^-47, 1,65.10^-34 là số bịa; thay bằng lỗi quên 4π/3, quên chia 3, dùng Z.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "answer": 2,
    "options": [
     "$2,75.10^{-43} (m^{3})$.",
@@ -114,9 +100,7 @@
     "$4,70.10^{-43} (m^{3})$."
    ],
    "question": "<p>Bán kính hạt nhân có số khối $A$ được tính theo công thức $R=1{,}2.10^{-15}A^{\\frac{1}{3}}$ (m). Coi hạt nhân là hình cầu. Thể tích của hạt nhân $_{65}^{159}Tb$ là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân coi là hình cầu nên $V=\\dfrac{4}{3}\\pi R^{3}=\\dfrac{4}{3}\\pi\\left(1{,}2.10^{-15}\\right)^{3}A$, với $A=159$.</p><p class=\"text-base leading-relaxed my-2\">$V=\\dfrac{4}{3}\\pi\\cdot1{,}728.10^{-45}\\cdot159\\approx1{,}15.10^{-42}\\ \\text{m}^{3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($2{,}75.10^{-43}\\ \\text{m}^{3}$) chỉ là $R^{3}$, quên nhân $\\dfrac{4}{3}\\pi$; B ($3{,}45.10^{-42}\\ \\text{m}^{3}$) dùng $V=4\\pi R^{3}$, quên chia 3.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D ($4{,}70.10^{-43}\\ \\text{m}^{3}$) dùng số proton $Z=65$ thay cho số khối $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Tính R³ mà quên nhân 4π/3.",
     "B": "Dùng V = 4πR³, quên chia 3.",
@@ -133,20 +117,13 @@
   ],
   "ly_do": "Nhiễu 15,6668; 16,0001; 16,0056 là số bịa; thay bằng trung bình cộng không trọng số, dùng số khối, gán nhầm phần trăm; đơn vị phương án thống nhất u như đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
-   "answer": 1,
    "options": [
     "16,9977 u.",
     "15,9993 u.",
     "16,0044 u.",
     "15,9977 u."
    ],
-   "question": "<p>Oxygen có 3 đồng vị là $_{8}^{16}O$ (chiếm 99,76%), $_{8}^{17}O$ (chiếm 0,04%) và $_{8}^{18}O$ (chiếm 0,2%). Khối lượng của nguyên tử $_{8}^{16}O,_{8}^{17}O$ và $_{8}^{18}O$ lần lượt là 15,99491 u, 16,9991 u và 17,9992 u. Nguyên tử khối trung bình của oxygen là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên tử khối trung bình là trung bình có trọng số theo tỉ lệ phần trăm các đồng vị: $\\bar{m}=\\dfrac{m_1x_1+m_2x_2+m_3x_3}{100}$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar{m}=\\dfrac{15{,}99491\\cdot99{,}76+16{,}9991\\cdot0{,}04+17{,}9992\\cdot0{,}2}{100}\\approx15{,}9993$ u.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($16{,}9977$ u) là trung bình cộng ba khối lượng, bỏ qua tỉ lệ phần trăm; C ($16{,}0044$ u) dùng số khối 16, 17, 18 thay cho khối lượng nguyên tử.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D ($15{,}9977$ u) gán nhầm $0{,}2\\%$ cho $^{17}O$ và $0{,}04\\%$ cho $^{18}O$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Lấy trung bình cộng, bỏ qua tỉ lệ phần trăm.",
     "C": "Dùng số khối thay cho khối lượng nguyên tử.",
@@ -163,9 +140,6 @@
   ],
   "ly_do": "Nhiễu 3.10^22 và 5.10^23 là số bịa; ký hiệu m_e sai (phải m_He); thay nhiễu bằng lỗi đổi mg sai và đếm proton.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "answer": 2,
    "options": [
     "$1,5⋅10^{20}.$",
@@ -174,9 +148,7 @@
     "$3⋅10^{20}.$"
    ],
    "question": "<p>Biết $1\\ u=1{,}66055.10^{-27}$ kg, khối lượng của hạt nhân helium $\\left( _{2}^{4}He \\right)$ là $m_{He}=4{,}0015$ u. Tổng số nucleon có trong $1$ mg helium là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân $N=\\dfrac{m}{m_{He}}$; mỗi hạt nhân $^{4}_{2}He$ có $4$ nucleon.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{10^{-6}}{4{,}0015\\cdot1{,}66055.10^{-27}}\\approx1{,}5.10^{20}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$N_{nucleon}=4N\\approx6.10^{20}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($1{,}5.10^{20}$) là số hạt nhân, chưa nhân 4 nucleon; B ($6.10^{23}$) đổi nhầm $1$ mg $=10^{-3}$ kg; D ($3.10^{20}$) chỉ nhân 2, tức đếm số proton.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Mới tính số hạt nhân, chưa nhân 4 nucleon.",
     "B": "Đổi nhầm 1 mg = 10⁻³ kg.",
@@ -260,11 +232,7 @@
   ],
   "ly_do": "Ý c), d) chỉ sai vì lệch dấu số mũ (10^8 thay 10^-8), lời giải còn ghi \"đề gốc lệch\"; thay bằng hai ý sai do lỗi thật (quên căn trong γ, dùng ½m₀v²), đáp án Đ-Đ-S-S giữ nguyên; thêm c vào đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "question": "<p class=\"text-base leading-relaxed my-2\">Biết $1\\ u=1{,}66055.10^{-27}$ kg; tốc độ ánh sáng trong chân không $c=3.10^{8}$ m/s. Khối lượng nghỉ của hạt nhân uranium là $m_{U}=235{,}0439$ u. Hệ thức liên hệ giữa khối lượng và năng lượng của Einstein là $E=mc^{2}$.</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Khối lượng của hạt nhân Uranium theo đơn vị kg là $3,9.10^{-25}.$",
@@ -284,7 +252,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $m_U=235{,}0439\\cdot1{,}66055.10^{-27}\\approx3{,}9.10^{-25}$ kg.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E_0=m_Uc^{2}=3{,}903.10^{-25}\\cdot(3.10^{8})^{2}\\approx3{,}51.10^{-8}$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E=\\dfrac{E_0}{\\sqrt{1-v^{2}/c^{2}}}=\\dfrac{3{,}51.10^{-8}}{0{,}8}\\approx4{,}39.10^{-8}$ J, chứ không phải $5{,}49.10^{-8}$ J (chia cho $0{,}64$ là quên lấy căn).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W_đ=E-E_0\\approx4{,}39.10^{-8}-3{,}51.10^{-8}\\approx8{,}8.10^{-9}$ J, chứ không phải $6{,}32.10^{-9}$ J (giá trị tính theo $\\dfrac12m_0v^{2}$ của cơ học cổ điển).</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "2": "Quên lấy căn: chia E₀ cho 0,64 thay cho 0,8.",
     "3": "Dùng động năng cổ điển ½m₀v² thay cho E − E₀."
@@ -308,11 +275,7 @@
   ],
   "ly_do": "Cả 4 ý đều Sai, hai ý chỉ sai vì lệch bậc số mũ/đơn vị J thay kg, lời giải ghi \"cần thầy đối chiếu\"; viết lại 2 Đúng + 2 Sai, ý sai do chia c thay c² và nhầm giây với năm.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "question": "<p class=\"text-base leading-relaxed my-2\">Hiện nay, công suất phát xạ năng lượng của Mặt Trời khoảng $3{,}9.10^{26}$ W. Giả sử Mặt Trời duy trì công suất phát xạ này trong suốt thời gian từ khi hình thành (4,50 tỉ năm trước) đến nay. Biết khối lượng Mặt Trời hiện nay là $1{,}99.10^{30}$ kg; lấy $c=3.10^{8}$ m/s và 1 năm có 365 ngày.</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Năng lượng mà Mặt Trời phát xạ trong 7 ngày đêm khoảng $2{,}36.10^{32}$ J.",
@@ -332,7 +295,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta E=Pt=3{,}9.10^{26}\\cdot7\\cdot24\\cdot3600\\approx2{,}36.10^{32}$ J.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\Delta m=\\dfrac{\\Delta E}{c^{2}}=\\dfrac{2{,}36.10^{32}}{(3.10^{8})^{2}}\\approx2{,}62.10^{15}$ kg, chứ không phải $7{,}86.10^{23}$ kg (chia cho $c$ thay cho $c^{2}$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t=4{,}5.10^{9}\\cdot365\\cdot24\\cdot3600\\approx1{,}42.10^{17}$ s nên $\\Delta m=\\dfrac{Pt}{c^{2}}=\\dfrac{3{,}9.10^{26}\\cdot1{,}42.10^{17}}{9.10^{16}}\\approx6{,}15.10^{26}$ kg.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t=\\dfrac{Mc^{2}}{P}=\\dfrac{1{,}99.10^{30}\\cdot9.10^{16}}{3{,}9.10^{26}}\\approx4{,}59.10^{20}$ s $\\approx1{,}46.10^{13}$ năm, chứ không phải $1{,}46.10^{13}$ s.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "1": "Chia năng lượng cho c thay cho c².",
     "3": "Nhầm đơn vị: 1,46.10¹³ là số năm, không phải số giây."
@@ -426,9 +388,6 @@
   ],
   "ly_do": "Đề không cho công thức bán kính (bắt nhớ R₀), nhiễu 1,72.10^-30, 1,23.10^-30 là số bịa, m3 không mũ; thay nhiễu bằng lỗi quên 4π/3, quên chia 3, quên lập phương 10^-15.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "answer": 1,
    "options": [
     "$1,73.10^{-45}$ m³.",
@@ -437,9 +396,7 @@
     "$7,24.10^{-15}$ m³."
    ],
    "question": "Bán kính hạt nhân có số khối $A$ được tính theo công thức $R=1{,}2.10^{-15}A^{\\frac{1}{3}}$ (m). Coi hạt nhân là hình cầu. Thể tích nhỏ nhất có thể có của một hạt nhân là",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích hạt nhân $V=\\dfrac43\\pi R^3=\\dfrac43\\pi\\left(1{,}2.10^{-15}\\right)^3A$ tỉ lệ với $A$, nhỏ nhất khi $A=1$ (hạt nhân $^1_1H$).</p><p class=\"text-base leading-relaxed my-2\">$V_{\\min}=\\dfrac43\\pi\\cdot1{,}728.10^{-45}\\approx7{,}24.10^{-45}$ m³.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($1{,}73.10^{-45}$ m³) chỉ là $R^3$, quên nhân $\\dfrac43\\pi$; C ($2{,}17.10^{-44}$ m³) dùng $V=4\\pi R^3$, quên chia 3.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D ($7{,}24.10^{-15}$ m³) chỉ lập phương $1{,}2$ mà quên lập phương $10^{-15}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Tính R³, quên nhân 4π/3.",
     "C": "Dùng V = 4πR³, quên chia 3.",

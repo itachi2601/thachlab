@@ -185,11 +185,7 @@
   ],
   "ly_do": "Ý c) chứa cả bối cảnh + hằng số và đáp 43,3 năm chỉ đúng khi làm tròn √0,5 ≈ 0,71 (đúng 43,85); ý b) chỉ đọc chữ trên hình; N_A ghi sai 6,2. Đưa dữ kiện lên đề, viết lại b, d.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "question": "Pin nguyên tử dùng năng lượng phân rã phóng xạ, hoạt động được lâu dài khi nguồn phóng xạ có chu kì bán rã lớn. Hình bên là một pin nguyên tử dùng cho thiết bị điều hoà nhịp tim, trên vỏ ghi PU-238 2,5 Ci 1974. Suất điện động của pin tỉ lệ thuận với độ phóng xạ, công suất của pin tỉ lệ với bình phương suất điện động; người ta thay pin khi công suất giảm còn 50% giá trị ban đầu. Biết chu kì bán rã của $^{238}Pu$ là 87,7 năm; 1 năm có 365 ngày; $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$; $1$ Ci $= 3{,}7\\cdot 10^{10}$ Bq.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045712016-hinh-17.jpg\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Thông số 2,5 Ci cho biết độ phóng xạ của nguồn $^{238}Pu$ tại thời điểm đưa vào pin (năm 1974).",
@@ -209,7 +205,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ci là đơn vị độ phóng xạ; 2,5 Ci là độ phóng xạ của nguồn lúc chế tạo pin năm 1974.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $P\\sim E^2$ nên $P=0{,}5P_0$ thì $E=\\sqrt{0{,}5}E_0\\approx 0{,}71E_0$, suất điện động còn khoảng 71% chứ không phải 50%.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N=\\dfrac{H}{\\lambda}=\\dfrac{2{,}5\\cdot 3{,}7\\cdot 10^{10}\\cdot 87{,}7\\cdot 365\\cdot 86400}{\\ln 2}\\approx 3{,}69\\cdot 10^{20}$ hạt; $m=\\dfrac{N}{N_A}\\cdot 238\\approx 0{,}15$ g.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E\\sim H$ nên cần $H=\\dfrac{H_0}{\\sqrt 2}=H_0\\cdot 2^{-1/2}$, tức $t=\\dfrac{T}{2}\\approx 43{,}9$ năm chứ không phải 87,7 năm (87,7 năm ứng với độ phóng xạ còn một nửa).</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Quên công suất tỉ lệ bình phương suất điện động; suất điện động còn √0,5 ≈ 71%.",
     "3": "Coi công suất giảm một nửa khi độ phóng xạ giảm một nửa; đúng là t = T/2 ≈ 43,9 năm."
@@ -271,10 +266,6 @@
   ],
   "ly_do": "Nhiễu 6679 và 5100 không ứng với lỗi nào (4940 là lỗi dùng ln, giữ); thay 2145 (dùng lg) và 6621 (coi giảm đều); rút gọn đoạn dẫn.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
-   "answer": 0,
    "options": [
     "7127 năm.",
     "4940 năm.",
@@ -282,9 +273,7 @@
     "6621 năm."
    ],
    "question": "Khi cây còn sống, tỉ số giữa số nguyên tử ${}^{14}C$ và ${}^{12}C$ trong cây không đổi; khi cây chết, ${}^{14}C$ phân rã với chu kì bán rã 5730 năm nên tỉ số này giảm. Một mảnh gỗ cổ có 421 phân rã ${}^{14}C$ trong 1 giờ, còn mảnh gỗ cùng loại, cùng khối lượng mới chặt có 997 phân rã trong 1 giờ. Tuổi của mảnh gỗ cổ là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số phân rã trong 1 giờ tỉ lệ với độ phóng xạ, giảm theo $H=H_0\\cdot 2^{-t/T}$ với $H_0=997$, $H=421$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H_0}{H}=2^{t/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=T\\log_2\\dfrac{997}{421}=5730\\cdot 1{,}2437\\approx 7127$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 4940 năm $=T\\ln\\dfrac{997}{421}$, dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: 2145 năm $=T\\lg\\dfrac{997}{421}$, dùng $\\lg$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: 6621 năm $=2T\\left(1-\\dfrac{421}{997}\\right)$ là kết quả khi coi độ phóng xạ giảm đều theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Tính t = T·ln(997/421), dùng ln thay cho log2.",
     "C": "Tính t = T·lg(997/421), dùng lg thay cho log2.",
@@ -419,10 +408,6 @@
   ],
   "ly_do": "A (tháng 6/2025) ứng lỗi dùng ln, giữ; B (4/2024) và D (6/2027) không ứng lỗi nào → thay tháng 10/2026 (coi giảm đều) và tháng 10/2032 (lấy 0,3 làm phần còn lại).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
-   "answer": 2,
    "options": [
     "tháng 6 năm 2025.",
     "tháng 10 năm 2026.",
@@ -430,9 +415,7 @@
     "tháng 10 năm 2032."
    ],
    "question": "Một mẫu chất chứa  ${}_{27}^{60}Co$  là chất phóng xạ với chu kì bán rã 5,27 năm, được sử dụng trong điều trị ung thư. Gọi  $\\Delta N_0$  là số hạt nhân  ${}_{27}^{60}Co$  của mẫu phân rã trong 1 phút khi nó mới được sản xuất. Mẫu được coi là hết \"hạn sử dụng\" khi số hạt nhân  ${}_{27}^{60}Co$  của mẫu phân rã trong 1 phút nhỏ hơn  $0{,}7\\Delta N_0$ . Nếu mẫu được sản xuất vào tuần đầu tiên của tháng 8 năm 2023 thì \"hạn sử dụng\" của nó đến",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt phân rã trong 1 phút tỉ lệ với độ phóng xạ $H=\\lambda N$, nên điều kiện hết hạn là $2^{-t/T}\\lt 0{,}7$.</p><p class=\"text-base leading-relaxed my-2\">$t\\gt T\\log_2\\dfrac{1}{0{,}7}=5{,}27\\cdot 0{,}515\\approx 2{,}71$ năm, tức khoảng 2 năm 8,5 tháng.</p><p class=\"text-base leading-relaxed my-2\">Từ tuần đầu tháng 8/2023 cộng thêm khoảng 2 năm 8,5 tháng được khoảng tháng 4/2026.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $t=T\\ln\\dfrac{1}{0{,}7}\\approx 1{,}88$ năm (tháng 6/2025), dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $t=0{,}6T\\approx 3{,}16$ năm (tháng 10/2026) là kết quả khi coi độ phóng xạ giảm đều (giảm 50% sau T thì giảm 30% sau 0,6T).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $t=T\\log_2\\dfrac{1}{0{,}3}\\approx 9{,}15$ năm (tháng 10/2032), lấy 30% phần đã giảm làm phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Tính t = T·ln(1/0,7), dùng ln thay cho log2.",
     "B": "Coi độ phóng xạ giảm đều theo thời gian, ra t = 0,6T.",
@@ -461,10 +444,6 @@
   ],
   "ly_do": "Nhiễu A (1,61.10^19) và C (3,87.10^19) không ứng lỗi nào → thay 1,39.10^17 (để T theo giờ) và 3,87.10^16 (không đổi ml sang lít); lời giải thiếu \"Sai vì\", có \\begin{aligned} rỗng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
-   "answer": 1,
    "options": [
     "1,39.10<sup>17</sup> Bq",
     "3,87.10<sup>13</sup> Bq",
@@ -472,9 +451,7 @@
     "1,61.10<sup>12</sup> Bq"
    ],
    "question": "Đồng vị ${}_{11}^{24}Na$ được dùng làm chất đánh dấu điện giải, có chu kì bán rã 15,00 giờ. Một bệnh nhân được tiêm 5,00 ml dược chất chứa ${}_{11}^{24}Na$ với nồng độ $1{,}002\\cdot 10^{-3}$ mol/l. Cho $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$. Độ phóng xạ của liều dược chất tại thời điểm tiêm là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N=\\dfrac{\\ln 2}{T}N$ với $T$ đổi ra giây, $N=CVN_A$ với $V$ đổi ra lít.</p><p class=\"text-base leading-relaxed my-2\">$N=1{,}002\\cdot 10^{-3}\\cdot 5{,}00\\cdot 10^{-3}\\cdot 6{,}02\\cdot 10^{23}\\approx 3{,}016\\cdot 10^{18}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{\\ln 2}{15\\cdot 3600}\\cdot 3{,}016\\cdot 10^{18}\\approx 3{,}87\\cdot 10^{13}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}39\\cdot 10^{17}$ là kết quả khi để $T=15$ giờ không đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $3{,}87\\cdot 10^{16}$ là kết quả khi để $V=5{,}00$ ml mà không đổi ra lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}61\\cdot 10^{12}$ là kết quả khi đổi $T$ ra giây mà nhân thừa 24 (coi 15 ngày).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Để T = 15 giờ, không đổi ra giây.",
     "C": "Để thể tích 5,00 ml, không đổi ra lít.",
@@ -552,11 +529,7 @@
   ],
   "ly_do": "Ý d) 3,46 lít sát đáp số đúng 3,45 lít (chênh do làm tròn) nên không sai dứt khoát → đổi 4,06 lít (bỏ qua phân rã 3,5 giờ); lời giải hỏng aligned, 9,87825 kBq sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "question": "Một bình kín cổ chứa chất lỏng được cho là nước. Để xác định thể tích chất lỏng mà không mở bình, nhà khoa học dùng đồng vị ${}_{11}^{24}Na$ phóng xạ $\\beta^-$ với chu kì bán rã 14,8 giờ. Đầu tiên, trộn một hợp chất chứa $3{,}0\\cdot 10^{-10}$ g ${}_{11}^{24}Na$ với 1500 cm<sup>3</sup> nước, rồi bơm 15 cm<sup>3</sup> dung dịch này vào bình qua lớp niêm phong và lắc nhẹ bình. Lấy $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhà khoa học lắc nhẹ bình để chất phóng xạ ${}_{11}^{24}Na$ lắng xuống đáy bình.",
@@ -576,7 +549,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Lắc nhẹ bình để chất phóng xạ phân bố đều trong toàn bộ chất lỏng, chứ không phải để lắng xuống đáy.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_{11}^{24}Na\\rightarrow {}_{-1}^0e+{}_Z^AX$: bảo toàn số khối $A=24$, bảo toàn điện tích $Z=12$ nên $X$ là ${}_{12}^{24}Mg$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{14{,}8\\cdot 3600}\\approx 1{,}3\\cdot 10^{-5}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N=\\dfrac{3{,}0\\cdot 10^{-10}}{24}\\cdot 6{,}02\\cdot 10^{23}\\approx 7{,}53\\cdot 10^{12}$ hạt, $H=\\lambda N\\approx 9{,}79\\cdot 10^{7}$ Bq; 15 cm$^3$ bơm vào có $H_0=\\dfrac{15}{1500}\\cdot 9{,}79\\cdot 10^{7}=9{,}79\\cdot 10^{5}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sau 3,5 giờ cả bình có $H=9{,}79\\cdot 10^{5}\\cdot 2^{-3{,}5/14{,}8}\\approx 8{,}31\\cdot 10^{5}$ Bq; tổng thể tích $\\dfrac{8{,}31\\cdot 10^{5}}{3600}\\cdot 15\\approx 3462$ cm$^3$ nên $V\\approx 3462-15\\approx 3{,}45$ lít chứ không phải 4,06 lít (4,06 lít là kết quả khi bỏ qua phân rã trong 3,5 giờ).</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Lắc để chất phóng xạ phân bố đều, không phải để lắng.",
     "3": "Bỏ qua phân rã trong 3,5 giờ; đúng là khoảng 3,45 lít."
@@ -603,20 +575,13 @@
   ],
   "ly_do": "Nhiễu A (2,4.10^13) và D (2,8.10^18) không ứng lỗi nào → thay 2,8.10^16 (không đổi mg sang g) và 1,0.10^17 (để T theo giờ); C giữ (T theo ngày).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
-   "answer": 1,
    "options": [
     "2,8.10<sup>16</sup> Bq.",
     "2,8.10<sup>13</sup> Bq.",
     "2,4.10<sup>18</sup> Bq.",
     "1,0.10<sup>17</sup> Bq."
    ],
-   "question": "Chất phóng xạ   ${}_{84}^{210}{Po}$  phóng xạ tia  $\\alpha$  và biến thành hạt nhân chì Pb. Biết chu kì bán rã của chất phóng xạ là 138 ngày và ban đầu có 168 mg  ${}_{84}^{210}{Po}$ . Độ phóng xạ ban đầu của  ${}_{84}^{210}{Po}$  bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ ban đầu $H_0=\\lambda N_0$ với $\\lambda=\\dfrac{\\ln2}{T}$ ($T$ đổi ra giây để $H$ tính bằng Bq) và $N_0=\\dfrac{m_0}{A}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{0{,}168}{210}\\cdot6{,}02\\cdot10^{23}\\approx4{,}82\\cdot10^{20}$ hạt; $\\lambda=\\dfrac{\\ln2}{138\\cdot86400}\\approx5{,}81\\cdot10^{-8}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$H_0=\\lambda N_0\\approx2{,}8\\cdot10^{13}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $2{,}8\\cdot10^{16}$ là kết quả khi để $m_0=168$ g, quên đổi mg sang g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}4\\cdot10^{18}$ là kết quả khi để $T=138$ ngày, không đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}0\\cdot10^{17}$ là kết quả khi đổi $T$ ra giờ mà không đổi tiếp ra giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi 168 mg sang gam.",
     "C": "Để T theo ngày, không đổi ra giây.",

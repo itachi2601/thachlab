@@ -28,11 +28,6 @@
   ],
   "ly_do": "Tự giải t_cb = 21,8 ≈ 22 °C, m = 9/(80 − 21,8) ≈ 155 g nên cả 4 ý đều Đúng (vi phạm B8); đổi ý a và b thành Sai (nhầm chiều truyền nhiệt, nhầm dấu 9c + 3mc), viết lại lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Có hai bình cách nhiệt, bình thứ nhất chứa 3 kg nước ở nhiệt độ 80 °C, bình thứ hai chứa 5 kg ở nhiệt độ 20 °C. Người ta rót một lượng nước có khối lượng m từ bình thứ nhất vào bình thứ hai. Khi nước trong bình thứ hai đã cân bằng nhiệt và có nhiệt độ là  $t_{cb}$ , người ta lại rót một lượng nước có khối lượng đúng bằng m từ bình thứ hai sang bình thứ nhất, nhiệt độ của nước ở bình thứ nhất khi cân bằng nhiệt là 77 °C. Bỏ qua sự truyền nhiệt ra môi trường. Gọi c (J/(kg.K)) là nhiệt dung riêng của nước. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259740928-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Khi rót lượng nước khối lượng $m$ từ bình thứ nhất sang bình thứ hai thì lượng nước này nhận nhiệt từ lượng nước có sẵn trong bình thứ hai.",
@@ -52,7 +47,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên nhiệt toả ra bằng nhiệt thu vào, $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Nước ở bình thứ nhất ($80\\,^\\circ$C) nóng hơn nước ở bình thứ hai ($20\\,^\\circ$C) nên lượng nước $m$ rót sang toả nhiệt cho nước trong bình thứ hai, chứ không nhận nhiệt.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lần rót thứ hai, nước còn lại ở bình thứ nhất là $(3-m)$ kg, hạ từ $80\\,^\\circ$C xuống $77\\,^\\circ$C nên toả $(3-m)c(80-77)=9c-3mc$ (J) và lượng nước $m$ thu đúng nhiệt lượng này; kết quả là $9c-3mc$, không phải $9c+3mc$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Lần rót thứ nhất: $mc(80-t_{cb})=5c(t_{cb}-20)$ nên $m=\\dfrac{5(t_{cb}-20)}{80-t_{cb}}$.</p><p class=\"text-base leading-relaxed my-2\">Lần rót thứ hai: $(3-m)c(80-77)=mc(77-t_{cb})$ nên $m=\\dfrac{9}{80-t_{cb}}$.</p><p class=\"text-base leading-relaxed my-2\">Cho hai biểu thức của $m$ bằng nhau: $5(t_{cb}-20)=9$ $\\Rightarrow t_{cb}=21{,}8\\approx22\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $m=\\dfrac{9}{80-21{,}8}\\approx0{,}155$ kg $=155$ g.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Nước ở bình thứ nhất nóng hơn nên lượng nước rót sang toả nhiệt, không nhận nhiệt.",
     "1": "Nhiệt lượng nhận được là (3 − m)·c·3 = 9c − 3mc; dấu trước 3mc là trừ."
@@ -107,11 +101,6 @@
   ],
   "ly_do": "Ý a ghép hai ý (điểm sôi cao và phụ gia chống ăn mòn kim loại — ngoài yêu cầu cần đạt); ý d 'vỏ két có nhiệt dung riêng lớn' không dứt khoát (nhôm có c lớn) và lời giải sai vật lí; thay bằng ý về chênh lệch nhiệt độ; sửa lỗi 'Dung dung dịch'.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Hệ thống làm mát đóng vai trò quan trọng trong việc duy trì nhiệt độ lí tưởng cho động cơ khi xe ô tô vận hành. Chức năng chính của hệ thống làm mát là dẫn nhiệt ra ngoài bằng cách sử dụng dung dịch làm mát để hấp thụ nhiệt từ các bộ phận sinh nhiệt trong động cơ (như xi-lanh, piston…) và sau đó giải phóng nhiệt lượng ra môi trường qua két tản nhiệt. Để đảm bảo hiệu quả và an toàn khi hoạt động trong điều kiện khắc nghiệt, hệ thống làm mát cần có những tiêu chí theo quy định. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259784181-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Dung dịch làm mát cần có điểm sôi cao để không bị sôi trào khi động cơ hoạt động liên tục hoặc tải nặng.",
@@ -131,7 +120,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dung dịch làm mát hấp thụ nhiệt của động cơ rồi toả ra môi trường qua két nước.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điểm sôi cao giúp dung dịch không sôi trào, vẫn tuần hoàn được khi động cơ chạy liên tục hoặc tải nặng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi xe đỗ lâu trong mùa đông, động cơ không toả nhiệt; dung dịch có điểm đóng băng cao sẽ đóng băng và có thể làm hỏng động cơ, nên điểm đóng băng phải thấp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta t=\\dfrac{Q}{mc}$: cùng nhiệt lượng hấp thụ, $c$ càng lớn thì $\\Delta t$ càng nhỏ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Chênh lệch nhiệt độ giữa két nước và môi trường càng lớn thì nhiệt truyền ra càng nhanh, chứ không chậm đi.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Động cơ ngừng hoạt động khi đỗ xe mùa đông nên dung dịch có thể đóng băng; điểm đóng băng phải thấp.",
     "3": "Chênh lệch nhiệt độ càng lớn thì truyền nhiệt càng nhanh, không phải càng chậm."
@@ -312,11 +300,6 @@
   ],
   "ly_do": "Tự giải m_n c_n = 3,75 m_c c_c, t2 ≈ 75,7 ≈ 76 °C, m_c/m_n ≈ 2,4; ý d 'bằng hai lần' lệch 2,4 không dứt khoát (dễ coi là xấp xỉ đúng) nên đổi thành 'ba lần'; sửa 'cần bằng', viết lại lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Trong một bình nhiệt lượng kế chứa nước, thả một quả cầu kim loại có nhiệt độ 210 °C vào bình và chìm hoàn toàn trong nước, làm cho nhiệt độ của nước tăng từ 20 °C đến 60 °C thì hệ đạt cân bằng nhiệt. Tiếp tục thả thêm một quả cầu kim loại giống như trên nhưng có nhiệt độ 150 °C vào bình và chìm hoàn toàn trong nước. Sau đó hệ đạt trạng thái cân bằng nhiệt và trong suốt quá trình truyền nhiệt không có sự chuyển thể. Bỏ qua sự trao đổi nhiệt với môi trường và bình nhiệt lượng kế. Bỏ qua sự hóa hơi của nước. Biết nhiệt dung riêng của kim loại làm quả cầu là 460 J/(kg.K) và nhiệt dung riêng của nước là 4200 J/(kg.K). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259795874-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Khi thả quả cầu kim loại thứ nhất vào bình nhiệt lượng kế, nhiệt độ cân bằng của hệ là 60 °C.",
@@ -336,7 +319,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên $Q_{toả}=Q_{thu}$; gọi $m_c,c_c$ là khối lượng, nhiệt dung riêng quả cầu và $m_n,c_n$ của nước.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo đề, nước tăng từ $20\\,^\\circ$C đến $60\\,^\\circ$C thì hệ cân bằng nhiệt, nên nhiệt độ cân bằng là $60\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Ở lần thả thứ hai, quả cầu thứ hai toả nhiệt cho cả nước và quả cầu thứ nhất (đang ở $60\\,^\\circ$C), không chỉ cho nước.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Lần thứ nhất: $m_cc_c(210-60)=m_nc_n(60-20)$ nên $m_nc_n=3{,}75\\,m_cc_c$.</p><p class=\"text-base leading-relaxed my-2\">Lần thứ hai: $m_cc_c(150-t)=(m_nc_n+m_cc_c)(t-60)$ $\\Rightarrow150-t=4{,}75(t-60)$ $\\Rightarrow t\\approx76\\,^\\circ\\text{C}$, không phải $80\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{m_c}{m_n}=\\dfrac{c_n}{3{,}75\\,c_c}=\\dfrac{4200}{3{,}75\\cdot460}\\approx2{,}4$, không phải $3$.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Quả cầu thứ hai toả nhiệt cho cả nước và quả cầu thứ nhất.",
     "2": "Nhiệt độ cân bằng sau lần thứ hai ≈ 76 °C, không phải 80 °C.",
@@ -399,20 +381,13 @@
   ],
   "ly_do": "Tự giải Q = 2,3·10^6·0,1 = 2,3·10^5 J khớp A; chỉ chuẩn hoá cách viết: dấu nhân '.' trong luỹ thừa, đơn vị trong phương án thiếu khoảng trắng, thiếu chữ 'ở' trước 100 °C.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "$2{,}3\\cdot10^{5}\\ \\text{J}$",
     "$2{,}3\\cdot10^{6}\\ \\text{J}$",
     "$0{,}23\\cdot10^{4}\\ \\text{J}$",
     "$23\\cdot10^{6}\\ \\text{J}$"
    ],
-   "question": "Biết nhiệt hoá hơi riêng của nước là $L=2{,}3\\cdot10^{6}\\ \\text{J/kg}$. Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn $100$ g nước ở $100\\,^\\circ\\text{C}$ là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm bay hơi hoàn toàn một khối lượng chất lỏng đã ở sẵn nhiệt độ sôi chỉ cần dùng nhiệt hóa hơi riêng: $Q = Lm$ (không có giai đoạn đun nóng).</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 100\\ g = 0,1\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">$Q = Lm = 2,3.10^6 \\cdot 0,1 = 2,3.10^5\\ J$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B ($2,3.10^6\\ J$) chính là $L$ nhân với $m = 1\\ kg$, tức chưa đổi khối lượng 100 g. C ($0,23.10^4 = 2300\\ J$) ứng với $m = 10^{-3}\\ kg$, tức đổi 100 g sang kg sai một bậc. D ($23.10^6\\ J$) ứng với $m = 10\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Biết nhiệt hoá hơi riêng của nước là $L=2{,}3\\cdot10^{6}\\ \\text{J/kg}$. Nhiệt lượng cần cung cấp để làm bay hơi hoàn toàn $100$ g nước ở $100\\,^\\circ\\text{C}$ là"
   }
  },
  {

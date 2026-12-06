@@ -19,20 +19,13 @@
   ],
   "ly_do": "Nhiễu 2/3 N0 không ứng lỗi nào; thay bằng 7/8 N0 (đếm thừa một chu kì), giữ hai nhiễu nhầm còn lại và một chu kì.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 3,
    "options": [
     "$\\frac{1}{4} N_0$ .",
     "$\\frac{7}{8} N_0$ .",
     "$\\frac{1}{2} N_0$ .",
     "$\\frac{3}{4} N_0$ ."
    ],
-   "question": "Một chất phóng xạ có số hạt nhân ban đầu là  $N_0$ . Sau khoảng thời gian bằng 2 chu kì bán rã, số hạt nhân của chất phóng xạ này đã bị phân rã là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau thời gian $t$, số hạt nhân đã phân rã $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$t=2T$: $\\Delta N=N_0\\left(1-2^{-2}\\right)=\\dfrac34N_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\dfrac14N_0$) là số hạt còn lại, không phải số đã phân rã. B ($\\dfrac78N_0$) là số đã phân rã sau 3 chu kì, đếm thừa một chu kì. C ($\\dfrac12N_0$) là số đã phân rã sau 1 chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đây là số hạt còn lại sau 2 chu kì, không phải số đã phân rã.",
     "B": "Số đã phân rã sau 3 chu kì, đếm thừa một chu kì.",
@@ -60,11 +53,7 @@
   ],
   "ly_do": "Ý a (sữa nhiễm I-131 gây ung thư) là kiến thức sinh học ngoài Vật lí 12; kí hiệu \"${}_{53}^{131}{}$  I\", \"$2850 Bq/$  lít\" viết hỏng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
    "question": "Sau một vụ thử hạt nhân, người ta phát hiện đồng vị phóng xạ  ${}_{53}^{131}I$  phát tán vào khí quyển. Chất này có thể lắng đọng xuống đất, nhiễm vào cỏ và nguồn nước. Khi một hạt nhân  ${}_{53}^{131}I$  phân rã, nó phát ra bức xạ  $\\beta^−$ và biến đổi thành hạt nhân xenon  $(Xe)$ . Một nông trại nuôi bò có những con bò không may ăn phải cỏ bị nhiễm đồng vị phóng xạ này và rồi sữa bò bị nhiễm phóng xạ. Sau một vụ thử hạt nhân, người ta đo được độ phóng xạ của  ${}_{53}^{131}I$ trong sữa bò tại trang trại là  2850 Bq/lít. Biết rằng chu kỳ bán rã của  ${}_{53}^{131}I$  là 8,02 ngày và giới hạn an toàn cho mức phóng xạ trong sữa là  100 Bq/lít.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Sau 8,02 ngày kể từ thời điểm đo, độ phóng xạ của ${}_{53}^{131}I$ trong sữa bò tại trang trại còn 1425 Bq/lít.",
@@ -84,7 +73,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Sau $t=T=8{,}02$ ngày độ phóng xạ giảm một nửa: $H=\\dfrac{2850}{2}=1425$ Bq/lít.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. ${}_{53}^{131}I\\rightarrow{}_{-1}^{0}e+{}_{54}^{131}Xe$: Xe có 54 proton và $131-54=77$ neutron, chứ không phải 54 neutron.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\dfrac{\\ln 2}{T}=\\dfrac{\\ln 2}{8{,}02\\cdot 86400}\\approx 1{,}00\\cdot 10^{-6}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $100=2850\\cdot 2^{-t/8{,}02}$ nên $t=8{,}02\\log_2 28{,}5\\approx 38{,}8$ ngày, chứ không phải 30 ngày.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Hạt nhân Xe có 131 − 54 = 77 neutron, không phải 54.",
     "3": "Giải phương trình mũ được khoảng 38,8 ngày, không phải 30 ngày."
@@ -127,20 +115,13 @@
   ],
   "ly_do": "Nhiễu 15, 17, 14 kg là số kề 16 không ứng lỗi nào; thay bằng nhân số chu kì (6 kg), đếm 2 chu kì (8 kg), 4 chu kì (32 kg).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 1,
    "options": [
     "6 kg.",
     "16 kg.",
     "8 kg.",
     "32 kg."
    ],
-   "question": "Lúc ban đầu  $(t=0)$ , một mẫu phóng xạ nguyên chất có khối lượng  $m_0$ . Chu kì bán rã của chất phóng xạ trong mẫu là 3 ngày. Sau 9 ngày, khối lượng của lượng chất phóng xạ còn lại chưa phân rã của mẫu này là 2 kg. Giá trị của  $m_0$  là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $m=m_0\\cdot 2^{-t/T}$, nên khối lượng ban đầu $m_0=m\\cdot 2^{t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{9}{3}=3$ chu kì, nên $m_0=2\\cdot 2^3=16$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (6 kg) nhân 2 kg với số chu kì 3 thay vì với $2^3$. C (8 kg) chỉ tính 2 chu kì: $2\\cdot 2^2$. D (32 kg) tính 4 chu kì: $2\\cdot 2^4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhân với số chu kì 3 thay vì với 2³.",
     "C": "Chỉ tính 2 chu kì, đếm thiếu một chu kì.",
@@ -226,20 +207,13 @@
   ],
   "ly_do": "Nhiễu 10% không ứng lỗi nào; thay bằng 12,5% (đếm thừa một chu kì).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 1,
    "options": [
     "12,5%.",
     "25%.",
     "50%.",
     "75%."
    ],
-   "question": "Đồng vị phóng xạ polonium ( ${}_{84}^{210}Po$ )là chất phóng xạ có chu kì bán rã là 140 ngày. Một trung tâm nghiên cứu hạt nhân nhận được mẫu thí nghiệm có chứa  ${}_{84}^{210}Po$ . Sau 280 ngày thì khối lượng  ${}_{84}^{210}Po$ còn lại trong mẫu thí nghiệm bằng bao nhiêu % so với khối lượng  ${}_{84}^{210}Po$  lúc trung tâm mới nhận?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $m=m_0\\cdot2^{-t/T}$ nên tỉ lệ còn lại là $2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{280}{140}=2$, $\\dfrac{m}{m_0}=2^{-2}=0{,}25=25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (12,5%) là phần còn lại sau 3 chu kì, đếm thừa một chu kì. C (50%) là phần còn lại sau một chu kì. D (75%) là phần đã phân rã sau hai chu kì chứ không phải phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Phần còn lại sau 3 chu kì, đếm thừa một chu kì.",
     "C": "Phần còn lại sau một chu kì, đếm thiếu một chu kì.",

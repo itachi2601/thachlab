@@ -1,11 +1,20 @@
 [
  {
   "id": 623,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Theo e = −NΔΦ/Δt, suất điện động phụ thuộc số vòng (II) và tốc độ biến thiên từ thông (III) → phương án C; đáp án ghi A (I và II) dù lời giải nêu đúng công thức."
+  "ly_do": "Theo e = −NΔΦ/Δt, suất điện động phụ thuộc số vòng (II) và tốc độ biến thiên từ thông (III) → phương án C; đáp án ghi A (I và II) dù lời giải nêu đúng công thức. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday cho ống dây $N$ vòng: $e_C=-N\\dfrac{\\Delta\\Phi}{\\Delta t}$, với $\\dfrac{\\Delta\\Phi}{\\Delta t}$ là tốc độ biến thiên từ thông qua mỗi vòng. Vậy $e_C$ phụ thuộc số vòng (II) và tốc độ biến thiên từ thông (III).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B đưa chiều dài ống dây (I) vào, nhưng chiều dài không có mặt trong công thức $e_C$; D bỏ sót tốc độ biến thiên từ thông (III) — từ thông không đổi thì dù nhiều vòng cũng không có $e_C$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nghĩ ống dài hơn thì suất điện động lớn hơn, thay tốc độ biến thiên từ thông bằng chiều dài ống.",
+    "B": "Đưa chiều dài ống dây vào nhưng bỏ sót số vòng $N$ trong $e_C=-N\\frac{\\Delta\\Phi}{\\Delta t}$.",
+    "D": "Chỉ giữ số vòng $N$, quên rằng không có biến thiên từ thông thì không có suất điện động cảm ứng."
+   }
+  }
  },
  {
   "id": 624,
@@ -69,10 +78,6 @@
   ],
   "ly_do": "Ba nhiễu 1; 1,2; 1,3·10⁻⁴ V là số lân cận bịa (lời giải phải kiểm ngược bằng B₀ khác); thay bằng lỗi quên N, quên chia Δt, quên đổi cm²; đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 3,
    "options": [
     "$1{,}5\\cdot10^{-5}$ V.",
     "$6\\cdot10^{-5}$ V.",
@@ -80,14 +85,12 @@
     "$1{,}5\\cdot10^{-4}$ V."
    ],
    "question": "Một khung dây cứng phẳng diện tích 25 cm$^{2}$ gồm 10 vòng dây, đặt trong từ trường đều, mặt phẳng khung vuông góc với các đường cảm ứng từ. Cảm ứng từ biến thiên như hình vẽ. <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig68.png\" alt=\"Hình minh họa\"> Suất điện động cảm ứng xuất hiện trong khung kể từ $t = 0$ đến $t = 0{,}4$ s là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung vuông góc với đường sức nên theo định luật Faraday $|e_c| = NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: $B$ giảm đều từ $2{,}4\\cdot10^{-3}$ T về 0 trong 0,4 s nên $\\left|\\dfrac{\\Delta B}{\\Delta t}\\right| = \\dfrac{2{,}4\\cdot10^{-3}}{0{,}4} = 6\\cdot10^{-3}$ T/s.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = 10\\cdot25\\cdot10^{-4}\\cdot6\\cdot10^{-3} = 1{,}5\\cdot10^{-4}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}5\\cdot10^{-5}$ V) quên nhân số vòng $N = 10$; B ($6\\cdot10^{-5}$ V) lấy $NS|\\Delta B|$, quên chia cho $\\Delta t = 0{,}4$ s; C ($1{,}5\\cdot10^{-2}$ V) đổi nhầm $25\\ \\text{cm}^2 = 0{,}25\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Quên nhân số vòng N = 10.",
     "B": "Tính $NS|\\Delta B|$ nhưng quên chia cho $\\Delta t = 0{,}4$ s.",
     "C": "Đổi nhầm $25\\ \\text{cm}^2 = 0{,}25\\ \\text{m}^2$, kết quả lớn 100 lần."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -200,10 +203,6 @@
   ],
   "ly_do": "Ba nhiễu −20, −15, −30·10⁻⁶ Wb là số bịa không ứng lỗi nào; thay bằng lỗi đổi dấu, lỗi đổi 5 cm = 0,5 m, lấy chu vi làm diện tích; đề sai chính tả \"đừng sức từ\", đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "$2{,}5\\cdot10^{-5}$ Wb.",
     "$-2{,}5\\cdot10^{-3}$ Wb.",
@@ -211,14 +210,12 @@
     "$-2\\cdot10^{-5}$ Wb."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông cạnh 5 cm được đặt trong từ trường đều có $B = 0{,}01$ T, đường sức từ vuông góc với mặt khung. Quay khung cho mặt phẳng khung song song với các đường sức từ. Độ biến thiên từ thông qua khung bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi = BS\\cos\\alpha$, với $\\alpha$ là góc giữa $\\vec{B}$ và pháp tuyến $\\vec{n}$ của khung; $S = a^2 = 25\\ \\text{cm}^2 = 2{,}5\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu $\\alpha_1 = 0^\\circ$: $\\Phi_1 = BS = 0{,}01\\cdot2{,}5\\cdot10^{-3} = 2{,}5\\cdot10^{-5}$ Wb. Lúc sau mặt khung song song đường sức, $\\alpha_2 = 90^\\circ$: $\\Phi_2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi = \\Phi_2 - \\Phi_1 = -2{,}5\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $\\Phi_1 - \\Phi_2$ nên sai dấu; B đổi nhầm $5\\ \\text{cm} = 0{,}5\\ \\text{m}$; D lấy chu vi $4a = 20\\ \\text{cm}$ làm diện tích $20\\ \\text{cm}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy $\\Phi_{đầu} - \\Phi_{sau}$ nên mất dấu âm của độ biến thiên.",
     "B": "Đổi nhầm 5 cm = 0,5 m nên diện tích lớn 100 lần.",
     "D": "Lấy chu vi $4a = 20$ cm làm diện tích $20\\ \\text{cm}^2$."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -231,10 +228,6 @@
   ],
   "ly_do": "Nhiễu 2,5·10⁻³ V không ứng với góc nào (lời giải tự thừa nhận), D là \"nhân thêm 0,5\" vô cớ; thay bằng lỗi dùng cos30° và quên chia Δt; đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "$10^{-3}$ V.",
     "$2\\cdot10^{-3}$ V.",
@@ -242,14 +235,12 @@
     "$10^{-5}$ V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng diện tích 20 cm$^{2}$ gồm 50 vòng đặt trong từ trường đều. Vectơ cảm ứng từ hợp với mặt phẳng khung dây một góc $\\dfrac{\\pi}{6}$ rad và có độ lớn $2\\cdot10^{-4}$ T. Người ta làm cho từ trường giảm đều đến 0 trong khoảng thời gian 0,01 s. Suất điện động cảm ứng xuất hiện trong khung dây trong thời gian từ trường biến đổi là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ với $\\Phi = BS\\cos\\alpha$; $\\vec{B}$ hợp với mặt phẳng khung $30^\\circ$ nên góc với pháp tuyến là $\\alpha = 60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = \\dfrac{NS\\cos60^\\circ\\,|\\Delta B|}{\\Delta t} = \\dfrac{50\\cdot20\\cdot10^{-4}\\cdot0{,}5\\cdot2\\cdot10^{-4}}{0{,}01} = 10^{-3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($2\\cdot10^{-3}$ V) bỏ hệ số $\\cos\\alpha$; C ($1{,}73\\cdot10^{-3}$ V) dùng $\\cos30^\\circ$, lấy góc với mặt phẳng làm góc với pháp tuyến; D ($10^{-5}$ V) quên chia cho $\\Delta t = 0{,}01$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Bỏ hệ số $\\cos\\alpha$, coi $\\vec{B}$ vuông góc mặt khung.",
     "C": "Dùng $\\cos30^\\circ$: lấy góc giữa $\\vec{B}$ và mặt phẳng khung làm góc với pháp tuyến.",
     "D": "Tính được $N|\\Delta\\Phi|$ nhưng quên chia cho $\\Delta t = 0{,}01$ s."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -262,10 +253,6 @@
   ],
   "ly_do": "Nhiễu 0,53 V bịa, C và D (3,55 và 3,5 V) cùng một lỗi; thay bằng lỗi bỏ cos45° và quên N; đề sai chính tả \"ví trí\", đơn vị trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 1,
    "options": [
     "0,5 V.",
     "0,35 V.",
@@ -273,14 +260,12 @@
     "0,035 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn tròn có 10 vòng dây, diện tích mỗi vòng bằng 50 cm$^{2}$, đặt trong một từ trường đều $B = 0{,}2$ T. Mặt phẳng khung hợp với đường sức của từ trường một góc $45^\\circ$. Từ vị trí nói trên, người ta quay cho mặt phẳng khung song song với đường sức trong thời gian 0,02 s. Suất điện động cảm ứng trong khung có độ lớn</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ với $\\Delta\\Phi = BS(\\cos\\alpha_2 - \\cos\\alpha_1)$, $\\alpha$ là góc giữa $\\vec{B}$ và pháp tuyến.</p><p class=\"text-base leading-relaxed my-2\">Mặt phẳng khung hợp đường sức $45^\\circ$ nên $\\alpha_1 = 45^\\circ$; khi song song đường sức thì $\\alpha_2 = 90^\\circ$. $S = 50\\ \\text{cm}^2 = 5\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = \\dfrac{10\\cdot0{,}2\\cdot5\\cdot10^{-3}\\cdot\\cos45^\\circ}{0{,}02} \\approx 0{,}35$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,5 V) bỏ hệ số $\\cos45^\\circ$; C (3,5 V) đổi nhầm $50\\ \\text{cm}^2 = 5\\cdot10^{-2}\\ \\text{m}^2$; D (0,035 V) quên nhân số vòng $N = 10$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Bỏ hệ số $\\cos45^\\circ$, coi từ thông ban đầu bằng $BS$.",
     "C": "Đổi nhầm $50\\ \\text{cm}^2 = 5\\cdot10^{-2}\\ \\text{m}^2$, kết quả lớn 10 lần.",
     "D": "Quên nhân số vòng N = 10."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -293,10 +278,6 @@
   ],
   "ly_do": "Ba nhiễu 0,5; 2; 4 T/s là bội số bịa (lời giải chỉ kiểm ngược); thay bằng lỗi dùng i làm e, quên đổi cm², quên chia N; đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 1,
    "options": [
     "0,25 T/s.",
     "1 T/s.",
@@ -304,14 +285,12 @@
     "400 T/s."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có 400 vòng, điện trở 4 Ω, diện tích mỗi vòng là 30 cm$^{2}$, đặt cố định trong từ trường đều, vectơ cảm ứng từ vuông góc với mặt phẳng tiết diện cuộn dây. Để cường độ dòng điện trong mạch là 0,3 A thì tốc độ biến thiên cảm ứng từ qua mạch là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$ và định luật Ohm $i = \\dfrac{|e|}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = iR = 0{,}3\\cdot4 = 1{,}2$ V; $S = 30\\ \\text{cm}^2 = 3\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\left|\\dfrac{\\Delta B}{\\Delta t}\\right| = \\dfrac{|e|}{NS} = \\dfrac{1{,}2}{400\\cdot3\\cdot10^{-3}} = 1$ T/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,25 T/s) lấy $i = 0{,}3$ A làm suất điện động, quên nhân $R$; C (0,1 T/s) đổi nhầm $30\\ \\text{cm}^2 = 3\\cdot10^{-2}\\ \\text{m}^2$; D (400 T/s) chia $|e|$ cho $S$ mà quên chia cho $N$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Lấy cường độ 0,3 A làm suất điện động, quên nhân điện trở $R = 4\\ \\Omega$.",
     "C": "Đổi nhầm $30\\ \\text{cm}^2 = 3\\cdot10^{-2}\\ \\text{m}^2$, kết quả nhỏ 10 lần.",
     "D": "Chỉ chia suất điện động cho diện tích, quên chia cho số vòng N = 400."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -324,10 +303,6 @@
   ],
   "ly_do": "Ba nhiễu 2,45·10⁻⁷, 3,18·10⁻⁸, 1,6·10⁻⁸ C không ứng với lỗi nào (lời giải tự thừa nhận); thay bằng lỗi dùng đường kính làm bán kính, quên N, đổi μF sai; đề sai \"vòng/dây\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "$1{,}96\\cdot10^{-7}$ C.",
     "$7{,}85\\cdot10^{-7}$ C.",
@@ -335,23 +310,30 @@
     "$1{,}96\\cdot10^{-8}$ C."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một xôlênôit đường kính 5 cm gồm 1000 vòng dây bằng đồng, đặt trong từ trường đều có vectơ cảm ứng từ $\\vec{B}$ nằm dọc theo trục của xôlênôit; cảm ứng từ biến thiên đều với tốc độ $\\dfrac{\\Delta B}{\\Delta t} = 10^{-2}$ T/s. Nếu mắc vào hai đầu xôlênôit một tụ điện có điện dung $10\\ \\mu\\text{F}$ thì điện tích trên tụ bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$; tụ mắc vào hai đầu xôlênôit nên $q = C|e|$.</p><p class=\"text-base leading-relaxed my-2\">$r = 2{,}5$ cm; $S = \\pi r^2 = \\pi\\cdot0{,}025^2 \\approx 1{,}96\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = 1000\\cdot1{,}96\\cdot10^{-3}\\cdot10^{-2} = 1{,}96\\cdot10^{-2}$ V; $q = 10\\cdot10^{-6}\\cdot1{,}96\\cdot10^{-2} = 1{,}96\\cdot10^{-7}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($7{,}85\\cdot10^{-7}$ C) lấy đường kính 5 cm làm bán kính; C ($1{,}96\\cdot10^{-10}$ C) quên nhân số vòng $N = 1000$; D ($1{,}96\\cdot10^{-8}$ C) đổi nhầm $10\\ \\mu\\text{F} = 10^{-6}$ F.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy đường kính 5 cm làm bán kính nên diện tích lớn 4 lần.",
     "C": "Quên nhân số vòng N = 1000.",
     "D": "Đổi nhầm $10\\ \\mu\\text{F} = 10^{-6}$ F, kết quả nhỏ 10 lần."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
   "id": 4688,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Nhiệt lượng Q = e²Δt/R = S²(ΔB)²/(RΔt); phương án A viết (S²/R)(|ΔB|/Δt)² (thiếu nhân Δt, lại đặt mũ 2 mơ hồ) nên không phương án nào đúng; lời giải tự ra đúng biểu thức A. Cần thầy sửa phương án A."
+  "ly_do": "Nhiệt lượng Q = e²Δt/R = S²(ΔB)²/(RΔt); phương án A viết (S²/R)(|ΔB|/Δt)² (thiếu nhân Δt, lại đặt mũ 2 mơ hồ) nên không phương án nào đúng; lời giải tự ra đúng biểu thức A. Cần thầy sửa phương án A. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "options": [
+    "$\\dfrac{S^{2}(\\Delta B)^{2}}{R\\,\\Delta t}.$",
+    "$RS^{2}\\frac{\\left( \\Delta B \\right)^{2}}{\\Delta t}.$",
+    "$RS\\frac{\\Delta B}{\\Delta t}.$",
+    "$S^{2}\\left( \\frac{\\Delta B}{\\Delta t} \\right)^{2}.$"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng: $|e_c|=\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|=\\dfrac{|\\Delta B|\\,S\\cos0^\\circ}{\\Delta t}=\\dfrac{S|\\Delta B|}{\\Delta t}$ (không đổi vì $B$ biến đổi đều).</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra: $Q=\\dfrac{e_c^2}{R}\\Delta t=\\dfrac{S^2(\\Delta B)^2}{R(\\Delta t)^2}\\cdot\\Delta t=\\dfrac{S^2(\\Delta B)^2}{R\\,\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B nhân với $R$ thay vì chia; C bỏ bình phương của $e_c$ và nhân $R$; D là $e_c^2$, thiếu chia $R$ và nhân $\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
  },
  {
   "id": 4689,
@@ -363,10 +345,6 @@
   ],
   "ly_do": "Nhiễu 0,5; 2; 4 T/s là bội số bịa; thay bằng lỗi dùng i làm e, quên đổi cm², quên chia N; đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "1 T/s.",
     "0,33 T/s.",
@@ -374,14 +352,12 @@
     "200 T/s."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có 200 vòng, điện trở 3 Ω, diện tích mỗi vòng là 30 cm$^{2}$, đặt cố định trong từ trường đều, vectơ cảm ứng từ vuông góc với mặt phẳng tiết diện cuộn dây. Để cường độ dòng điện trong mạch là 0,2 A thì tốc độ biến thiên cảm ứng từ qua mạch là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$ và định luật Ohm $i = \\dfrac{|e|}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = iR = 0{,}2\\cdot3 = 0{,}6$ V; $S = 3\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\left|\\dfrac{\\Delta B}{\\Delta t}\\right| = \\dfrac{0{,}6}{200\\cdot3\\cdot10^{-3}} = 1$ T/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,33 T/s) lấy $i = 0{,}2$ A làm suất điện động, quên nhân $R$; C (0,1 T/s) đổi nhầm $30\\ \\text{cm}^2 = 3\\cdot10^{-2}\\ \\text{m}^2$; D (200 T/s) quên chia cho số vòng $N = 200$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy cường độ 0,2 A làm suất điện động, quên nhân điện trở $R = 3\\ \\Omega$.",
     "C": "Đổi nhầm $30\\ \\text{cm}^2 = 3\\cdot10^{-2}\\ \\text{m}^2$, kết quả nhỏ 10 lần.",
     "D": "Chỉ chia suất điện động cho diện tích, quên chia cho số vòng N = 200."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -394,10 +370,6 @@
   ],
   "ly_do": "Ba nhiễu −45, 54, −56·10⁻⁶ Wb là số bịa (lời giải tự thừa nhận); thay bằng lỗi sai dấu, coi từ thông cuối bằng 0, quên N; đơn vị nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "$-6\\cdot10^{-5}$ Wb.",
     "$6\\cdot10^{-5}$ Wb.",
@@ -405,14 +377,12 @@
     "$-3\\cdot10^{-6}$ Wb."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình chữ nhật $ABCD$ gồm 20 vòng, các cạnh 5 cm và 4 cm, đặt trong từ trường đều $B = 3\\cdot10^{-3}$ T, đường sức vuông góc với mặt phẳng khung. Quay khung $60^\\circ$ quanh cạnh $AB$, độ biến thiên từ thông qua khung bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung $N$ vòng quay quanh cạnh $AB$ làm góc $\\alpha$ giữa $\\vec{B}$ và pháp tuyến thay đổi: $\\Delta\\Phi = NBS(\\cos\\alpha_2 - \\cos\\alpha_1)$.</p><p class=\"text-base leading-relaxed my-2\">$S = 5\\cdot4 = 20\\ \\text{cm}^2 = 2\\cdot10^{-3}\\ \\text{m}^2$; $\\alpha_1 = 0^\\circ$, $\\alpha_2 = 60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi = 20\\cdot3\\cdot10^{-3}\\cdot2\\cdot10^{-3}\\cdot(\\cos60^\\circ - 1) = -6\\cdot10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B lấy $\\Phi_1 - \\Phi_2$ nên sai dấu; C coi quay $60^\\circ$ làm từ thông về 0 ($\\cos\\alpha_2 = 0$); D quên nhân số vòng $N = 20$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy $\\Phi_{đầu} - \\Phi_{sau}$ nên mất dấu âm.",
     "C": "Coi quay $60^\\circ$ thì từ thông về 0, lấy $\\cos\\alpha_2 = 0$.",
     "D": "Quên nhân số vòng N = 20."
-   },
-   "difficultySource": null
+   }
   }
  },
  {

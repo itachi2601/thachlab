@@ -36,10 +36,6 @@
   ],
   "ly_do": "Nhiễu 1,015 Wb và 97743,423 Wb là số bịa (lời giải không chỉ ra được lỗi sinh ra 1,015); đơn vị V, Wb nằm trong công thức. Thay nhiễu bằng lỗi thật: dùng 220 thay 220√2, chia 100 thay 100π, quên chia ω. Đáp án 0,99 Wb giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Từ thông qua khung dây",
-   "answer": 1,
    "options": [
     "0,70 Wb.",
     "0,99 Wb.",
@@ -47,9 +43,7 @@
     "$220\\sqrt2$ Wb."
    ],
    "question": "Suất điện động cảm ứng do máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (V). Từ thông cực đại qua khung dây có độ lớn bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$ nên biên độ $E_0=\\omega\\Phi_0$, suy ra $\\Phi_0=\\dfrac{E_0}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">Từ biểu thức: $E_0=220\\sqrt2$ V, $\\omega=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=\\dfrac{220\\sqrt2}{100\\pi}\\approx0{,}99$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,70 Wb là lấy $E_0=220$ V (giá trị hiệu dụng) thay cho $220\\sqrt2$ V; 3,11 Wb là chia cho 100 thay cho $\\omega=100\\pi$; $220\\sqrt2$ Wb là quên chia cho $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng giá trị hiệu dụng 220 V thay cho biên độ $E_0=220\\sqrt2$ V.",
     "C": "Chia cho 100 (lấy nhầm hệ số của $t$ bỏ $\\pi$) thay cho $\\omega=100\\pi$ rad/s.",

@@ -166,10 +166,6 @@
   ],
   "ly_do": "Thiếu ghi chú nhiễu; nhiễu A 1 mV, B 1,73 mV không ra từ lỗi nào; thay bằng 2·10⁻⁴ V (bỏ cos α) và 1 mV (dùng cạnh a thay diện tích); đề thiếu \"°\" ở góc 60, dùng dấu chấm 2.10⁻⁴.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "$2\\cdot10^{-4}\\ \\text{V}$.",
     "$1\\ \\text{mV}$.",
@@ -177,9 +173,7 @@
     "$1{,}73\\cdot10^{-4}\\ \\text{V}$."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn kín hình vuông cạnh $10\\ \\text{cm}$ đặt trong từ trường đều có cảm ứng từ $2\\cdot10^{-4}\\ \\text{T}$. Vectơ pháp tuyến của mặt phẳng khung dây hợp với vectơ cảm ứng từ một góc $60^\\circ$. Cho độ lớn cảm ứng từ giảm đều về $0$ trong khoảng thời gian $0{,}01\\ \\text{s}$. Độ lớn suất điện động cảm ứng sinh ra trong khung dây bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$|e|=\\dfrac{|\\Delta B|\\cdot S\\cos\\alpha}{\\Delta t}$ với $\\alpha=60^\\circ$ là góc giữa pháp tuyến và $\\vec B$.</p><p class=\"text-base leading-relaxed my-2\">$S=0{,}1^2=0{,}01\\ \\text{m}^2$; $|e|=\\dfrac{2\\cdot10^{-4}\\cdot0{,}01\\cdot0{,}5}{0{,}01}=10^{-4}\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2\\cdot10^{-4}$ V) bỏ thừa số $\\cos\\alpha$; B ($1$ mV) dùng cạnh $a=0{,}1$ m thay cho diện tích $a^2$; D ($1{,}73\\cdot10^{-4}$ V) dùng $\\sin60^\\circ$ thay cho $\\cos60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ thừa số $\\cos\\alpha$, coi như $\\vec B$ vuông góc mặt khung: $2\\cdot10^{-4}$ V.",
     "B": "Dùng cạnh $a=0{,}1$ m thay cho diện tích $a^2$: $|e|=10^{-3}$ V $=1$ mV.",
@@ -267,15 +261,8 @@
   ],
   "ly_do": "Đơn vị trong $…$ chưa dùng \\text (m^2, T); câu hỏi đã nêu đơn vị Wb nên cờ B10 không còn đúng.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "short_answer",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": "1",
    "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây $1$ vòng, diện tích $S=0{,}5\\ \\text{m}^2$, đặt trong từ trường đều $B=2\\ \\text{T}$, vectơ $\\vec{B}$ song song với pháp tuyến ($\\alpha=0^\\circ$). Tính từ thông qua khung dây (đơn vị Wb).</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Phi=BS\\cos\\alpha=2\\cdot0{,}5\\cdot\\cos0^\\circ=1\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1 Wb.</p>",
-   "theorySection": 0,
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Phi=BS\\cos\\alpha=2\\cdot0{,}5\\cdot\\cos0^\\circ=1\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1 Wb.</p>"
   }
  }
 ]

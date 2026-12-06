@@ -39,10 +39,6 @@
   ],
   "ly_do": "Nhiễu m0/6 không ứng với lỗi nào (6 không phải lũy thừa của 2) → thay bằng 3m0/4 (nhầm khối lượng đã phân rã); m0, t = 2T chưa vào $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 2,
    "options": [
     "$\\frac{m_0}{8}$",
     "$\\frac{3m_0}{4}$",
@@ -50,9 +46,7 @@
     "$\\frac{m_0}{2}$"
    ],
    "question": "Một chất phóng xạ có chu kì bán rã là $T$, tại thời điểm ban đầu khối lượng chất phóng xạ là $m_0$. Tại thời điểm $t=2T$, khối lượng chất phóng xạ còn lại bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau mỗi chu kì bán rã $T$, khối lượng chất phóng xạ còn lại giảm một nửa: $m=m_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=2T$: $m=m_0\\cdot2^{-2}=\\dfrac{m_0}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{3m_0}{4}=m_0-\\dfrac{m_0}{4}$ là khối lượng đã phân rã, không phải khối lượng còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{m_0}{2}$ ứng với $t=T$ (một chu kì), còn $\\dfrac{m_0}{8}$ ứng với $t=3T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "m0/8 ứng với t = 3T, đếm thừa một chu kì.",
     "B": "3m0/4 là khối lượng đã phân rã, không phải còn lại.",
@@ -103,20 +97,13 @@
   ],
   "ly_do": "Ba nhiễu 85%, 80%, 82,5% là số bịa → thay bằng 12,5% (phần còn lại), 95% (dùng e^(−t/T)), 75% (sai số chu kì).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 2,
    "options": [
     "12,5%.",
     "95%.",
     "87,5%.",
     "75%."
    ],
-   "question": "Một đồng vị phóng xạ có chu kì bán rã là 12,7 giờ. Sau 38,1 giờ, độ phóng xạ của đồng vị này giảm bao nhiêu phần trăm so với lúc ban đầu?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo định luật phóng xạ: $H=H_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{38{,}1}{12{,}7}=3$ nên $\\dfrac{H}{H_0}=2^{-3}=12{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Phần độ phóng xạ đã giảm: $100\\%-12{,}5\\%=87{,}5\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $12{,}5\\%$ là phần độ phóng xạ còn lại, đề hỏi phần đã giảm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $95\\%$ là kết quả của $1-e^{-3}\\approx0{,}95$, nhầm cơ số $e$ với cơ số 2 khi dùng $\\dfrac{t}{T}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $75\\%=1-2^{-2}$ ứng với 2 chu kì bán rã, trong khi $38{,}1$ giờ là 3 chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "12,5% là phần còn lại, không phải phần đã giảm.",
     "B": "Tính 1 − e^(−3): nhầm cơ số e với cơ số 2.",
@@ -154,20 +141,13 @@
   ],
   "ly_do": "Nhiễu m0/50 không ứng với lỗi nào → thay bằng m0/10 (nhân 2 × 5 thay cho lấy 2^5).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 2,
    "options": [
     "$\\frac{m_0}{5}$ .",
     "$\\frac{m_0}{25}$ .",
     "$\\frac{m_0}{32}$ .",
     "$\\frac{m_0}{10}$ ."
    ],
-   "question": "Một lượng chất phóng xạ ban đầu có khối lượng  $m_0$ . Sau 5 chu kỳ bán rã liên tiếp, khối lượng chất phóng xạ còn lại là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sau mỗi chu kì bán rã khối lượng còn lại giảm một nửa: $m=m_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Sau 5 chu kì: $m=m_0\\cdot2^{-5}=\\dfrac{m_0}{32}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{m_0}{5}$ chia cho số chu kì, $\\dfrac{m_0}{10}$ lấy $2\\cdot5$ thay cho $2^5$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{m_0}{25}$ lấy $5^2$ thay cho $2^5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia m0 cho số chu kì 5 thay cho 2^5.",
     "B": "Lấy 5² thay cho 2^5.",
@@ -267,20 +247,13 @@
   ],
   "ly_do": "Đáp án 3,88 năm đúng nhưng 2,71 và 9,15 năm ứng với tỉ lệ 0,7 và 0,3 bịa → thay bằng 2,69 (dùng e^(−t/T)) và 4,22 (coi giảm tuyến tính).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 1,
    "options": [
     "2,69 năm.",
     "3,88 năm.",
     "4,22 năm.",
     "6,97 năm."
    ],
-   "question": "Một mẫu chất chứa đồng vị phóng xạ  ${}_{27}^{60}{Co}$  có chu kì bán rã 5,27 năm, được sử dụng trong điều trị ung thư. Gọi  $\\Delta N_0$  là số hạt nhân  ${}_{27}^{60}{Co}$  phân rã trong 1 phút của mẫu ngay khi mới được sản xuất. Mẫu chất cần được thay mới khi số hạt nhân  ${}_{27}^{60}{Co}$  phân rã trong 1 phút của mẫu giảm xuống nhỏ hơn  $0,6\\Delta N_0$ . Sau bao nhiêu năm, kể từ thời điểm sản xuất, thì mẫu chất này cần được thay mới (Kết quả được làm tròn đến chữ số hàng phần trăm)?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân phân rã trong 1 phút tỉ lệ với độ phóng xạ (1 phút rất nhỏ so với $T$), mà độ phóng xạ giảm theo $H=H_0\\cdot2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">Mẫu cần thay khi $\\dfrac{\\Delta N}{\\Delta N_0}=2^{-t/T}=0{,}6$.</p><p class=\"text-base leading-relaxed my-2\">$t=T\\log_2\\dfrac{1}{0{,}6}=5{,}27\\cdot0{,}737\\approx3{,}88$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}69$ năm là kết quả của $e^{-t/T}=0{,}6$ ($t=T\\ln\\dfrac{1}{0{,}6}$), nhầm cơ số $e$ với cơ số 2.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $4{,}22$ năm là coi độ phóng xạ giảm đều $50\\%$ mỗi chu kì: giảm $40\\%$ mất $0{,}8T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $6{,}97$ năm ứng với $2^{-t/T}=0{,}4$, nhầm “giảm xuống $0{,}6$” thành “giảm đi $0{,}6$”.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng e^(−t/T) = 0,6 thay cho 2^(−t/T).",
     "C": "Coi độ phóng xạ giảm tuyến tính 50% mỗi chu kì.",

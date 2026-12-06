@@ -411,11 +411,7 @@
   ],
   "ly_do": "Ý d dùng cân bằng phóng xạ thế kỉ (ngoài chương trình GDPT 2018) và dữ kiện Th-234 chỉ phục vụ ý đó; đề dồn dữ kiện bằng dấu '+', tên mỏ thừa.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
    "question": "<p>Một mẫu quặng có khối lượng 1,00 tấn, trong đó uranium chiếm 0,200% theo khối lượng; trong uranium tự nhiên, đồng vị $^{238}U$ chiếm 99,3%. Biết $^{238}U$ phóng xạ $\\alpha$ với chu kì bán rã $T = 4{,}47.10^{9}$ năm; lấy 1 năm = 365 ngày, $N_A = 6{,}022.10^{23}$ mol$^{-1}$, khối lượng mol của $^{238}U$ là 238 g/mol. Xét các phát biểu sau:</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Khối lượng $^{238}U$ có trong mẫu quặng là 1,99 kg.",
@@ -435,7 +431,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng uranium: $m_U = 1000.0{,}200\\% = 2{,}00$ kg; số hạt nhân $N = \\dfrac{m}{M}N_A$; độ phóng xạ $H = \\lambda N = \\dfrac{\\ln 2}{T}N$; khối lượng còn lại $m = m_0.2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $m_{238} = 2{,}00.99{,}3\\% = 1{,}986$ kg $\\approx 1{,}99$ kg.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N = \\dfrac{1986}{238}.6{,}022.10^{23} \\approx 5{,}03.10^{24}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $T = 4{,}47.10^{9}.365.86400 \\approx 1{,}41.10^{17}$ s, $H = \\dfrac{\\ln 2}{T}N \\approx 4{,}92.10^{-18}.5{,}03.10^{24} \\approx 2{,}47.10^{7}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t = 8{,}94.10^{9}$ năm $= 2T$ nên $m = 1{,}986.2^{-2} \\approx 0{,}497$ kg, chứ không phải 0,993 kg (đó là khối lượng còn lại sau một chu kì $T$).</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "3": "Sau 2T chỉ còn 1/4, tức khoảng 0,497 kg; 0,993 kg là sau một chu kì."
    }

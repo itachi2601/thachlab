@@ -19,20 +19,13 @@
   ],
   "ly_do": "Đáp án A đúng; đơn vị viết 'J/kg.K' dễ hiểu nhầm phép chia và lời giải để đơn vị ngoài \\text, thiếu lý do loại.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "J/(kg.K).",
     "J/K.",
     "J/kg.",
     "J/(mol.kg)."
    ],
-   "question": "Trong hệ SI, đơn vị của nhiệt dung riêng là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng $c = \\dfrac{Q}{m\\Delta T}$, trong đó $Q$ đo bằng jun (J), $m$ bằng kilôgam (kg), $\\Delta T$ bằng kelvin (K). Vậy đơn vị của $c$ là $\\text{J/(kg.K)}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: J/K là đơn vị của nhiệt dung cả vật; J/kg thiếu độ tăng nhiệt độ; J/(mol.kg) không phải đơn vị của đại lượng nào đã học.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng $c = \\dfrac{Q}{m\\Delta T}$, trong đó $Q$ đo bằng jun (J), $m$ bằng kilôgam (kg), $\\Delta T$ bằng kelvin (K). Vậy đơn vị của $c$ là $\\text{J/(kg.K)}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: J/K là đơn vị của nhiệt dung cả vật; J/kg thiếu độ tăng nhiệt độ; J/(mol.kg) không phải đơn vị của đại lượng nào đã học.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
   }
  },
  {
@@ -44,9 +37,6 @@
   ],
   "ly_do": "Các phương án lẫn đơn vị J/(kg.K) với J/(g.K) và chỉ lệch 1–2 đơn vị làm tròn (732, 734, 0,735) nên đúng/sai không dứt khoát; tự tính c = 15390/21 ≈ 733 J/(kg.K).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "$0{,}733\\ \\text{J/(kg.K)}$",
@@ -55,9 +45,7 @@
     "$733\\ \\text{J/(kg.K)}$"
    ],
    "question": "Một nhiệt lượng kế bằng đồng có khối lượng $100\\ \\text{g}$ chứa $400\\ \\text{g}$ nước ở $27\\ ^\\circ\\text{C}$. Thả vào nhiệt lượng kế một miếng kim loại khối lượng $250\\ \\text{g}$ ở nhiệt độ $120\\ ^\\circ\\text{C}$. Nhiệt độ khi cân bằng đo được là $36\\ ^\\circ\\text{C}$. Biết nhiệt dung riêng của nước và của đồng lần lượt là $4180\\ \\text{J/(kg.K)}$ và $380\\ \\text{J/(kg.K)}$. Nhiệt dung riêng của miếng kim loại (làm tròn kết quả đến hàng đơn vị) là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên $Q_{\\text{toả}} = Q_{\\text{thu}}$: miếng kim loại toả nhiệt, nhiệt lượng kế đồng và nước thu nhiệt.</p><p class=\"text-base leading-relaxed my-2\">$Q_{\\text{thu}} = (0{,}1\\cdot380 + 0{,}4\\cdot4180)(36-27) = 1710\\cdot9 = 15390\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{\\text{toả}} = 0{,}25\\,c_x(120-36) = 21\\,c_x$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow c_x = \\dfrac{15390}{21} \\approx 733\\ \\text{J/(kg.K)}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $662$ ra khi lấy độ giảm nhiệt độ của kim loại là $120-27 = 93\\ ^\\circ\\text{C}$; $717$ ra khi bỏ qua nhiệt lượng kế đồng; $0{,}733$ ra khi để khối lượng $250$ (gam) mà không đổi sang kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Để khối lượng 250 g, không đổi sang kg.",
     "B": "Lấy độ giảm nhiệt độ kim loại là 120 − 27 = 93 °C thay vì 120 − 36 = 84 °C.",
@@ -93,9 +81,6 @@
   ],
   "ly_do": "Nhiễu 12,3 và 8,74 lít là số bịa (chỉ 15,3 là lỗi thật: thể tích nước lạnh); tự tính V1 = 180/38 ≈ 4,74 lít khớp.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "15,3 lít.",
@@ -104,9 +89,7 @@
     "4,74 lít."
    ],
    "question": "Để chuẩn bị nước ấm tắm cho trẻ, một người mẹ cần pha $20{,}0$ lít nước ở nhiệt độ $36{,}0\\ ^\\circ\\text{C}$. Trong bình giữ nhiệt có nước nóng ở nhiệt độ $65{,}0\\ ^\\circ\\text{C}$, còn nước lạnh ở nhiệt độ phòng là $27{,}0\\ ^\\circ\\text{C}$. Bỏ qua sự trao đổi nhiệt với môi trường và với chậu đựng nước tắm; xem nhiệt dung riêng và khối lượng riêng của nước không đổi trong khoảng nhiệt độ đang xét. Thể tích nước nóng cần lấy là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với môi trường nên $Q_{\\text{toả}} = Q_{\\text{thu}}$. Cùng khối lượng riêng và nhiệt dung riêng nên khối lượng tỉ lệ với thể tích.</p><p class=\"text-base leading-relaxed my-2\">Gọi $V_1$ là thể tích nước nóng, $V_2 = 20 - V_1$ là thể tích nước lạnh (lít): $V_1(65-36) = V_2(36-27)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 29V_1 = 9(20 - V_1) \\Rightarrow 38V_1 = 180$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_1 \\approx 4{,}74$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $15{,}3$ lít là thể tích nước lạnh $20 - 4{,}74$; $10{,}0$ lít là lấy mỗi loại một nửa, bỏ qua chênh lệch nhiệt độ; $6{,}21$ lít ra khi lấy thể tích nước lạnh là $20$ lít thay vì $20 - V_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đây là thể tích nước lạnh, không phải nước nóng.",
     "B": "Lấy mỗi loại một nửa, bỏ qua chênh lệch nhiệt độ.",
@@ -140,10 +123,6 @@
   ],
   "ly_do": "Nhiễu 53 và 64 °C là số bịa; ký hiệu ℃ trong $…$; tự tính t = 68 °C khớp.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 3,
    "options": [
     "$48\\ ^\\circ\\text{C}$",
     "$52\\ ^\\circ\\text{C}$",
@@ -151,9 +130,7 @@
     "$68\\ ^\\circ\\text{C}$"
    ],
    "question": "Một người mẹ pha sữa cho con bằng cách trộn $3$ phần nước sôi ($100\\ ^\\circ\\text{C}$) với $2$ phần nước lạnh ($20\\ ^\\circ\\text{C}$). Xem như nhiệt lượng toả ra môi trường và sự hấp thụ nhiệt của bình là không đáng kể, nhiệt độ của nước sau khi pha xong bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt nên $Q_{\\text{toả}} = Q_{\\text{thu}}$; cùng chất nên cùng nhiệt dung riêng $c$, khối lượng tỉ lệ với số phần.</p><p class=\"text-base leading-relaxed my-2\">$3c(100-t) = 2c(t-20) \\Rightarrow 300 - 3t = 2t - 40$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = 68\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $48\\ ^\\circ\\text{C}$ là độ tăng $t - 20 = \\dfrac{3}{5}\\cdot80$, quên cộng $20\\ ^\\circ\\text{C}$. $52\\ ^\\circ\\text{C}$ ra khi đảo tỉ lệ ($2$ phần nước sôi, $3$ phần nước lạnh). $60\\ ^\\circ\\text{C}$ là trung bình cộng $\\dfrac{100+20}{2}$, chỉ đúng khi hai phần bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính độ tăng nhiệt độ t − 20, quên cộng 20 °C.",
     "B": "Đảo tỉ lệ nước sôi và nước lạnh (2 phần : 3 phần).",
@@ -287,9 +264,6 @@
   ],
   "ly_do": "Nhiễu 2,1 và 3,3 lít là số bịa; tự tính m = 661680/63000 ≈ 10,5 lít khớp.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "3,9 lít.",
@@ -297,10 +271,7 @@
     "10,5 lít.",
     "13,1 lít."
    ],
-   "question": "Một chậu bằng nhôm có khối lượng 600 g đựng 2,5 lít nước sôi ở 100°C. Biết nhiệt dung riêng của nhôm và của nước lần lượt là 880 J/(kg.K) và 4200 J/(kg.K); khối lượng riêng của nước là 1,0 kg/lít. Để có nước ở 40°C cần phải đổ thêm vào chậu một lượng nước ở 25°C là",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ chậu, nước sôi và nước thêm vào cô lập về nhiệt nên $Q_{\\text{toả}} = Q_{\\text{thu}}$: chậu và nước sôi hạ từ $100\\ ^\\circ\\text{C}$ xuống $40\\ ^\\circ\\text{C}$, nước thêm vào nóng lên từ $25\\ ^\\circ\\text{C}$ lên $40\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{\\text{toả}} = (0{,}6\\cdot880 + 2{,}5\\cdot4200)(100-40) = 661680\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{\\text{thu}} = m_x\\cdot4200\\cdot(40-25) = 63000\\,m_x$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_x = \\dfrac{661680}{63000} \\approx 10{,}5\\ \\text{kg} = 10{,}5$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $13{,}1$ lít ra khi lấy độ giảm nhiệt độ của chậu và nước sôi là $100-25 = 75\\ ^\\circ\\text{C}$; $3{,}9$ lít ra khi lấy độ tăng nhiệt độ của nước thêm vào là $40\\ ^\\circ\\text{C}$; $6{,}3$ lít ra khi lấy độ tăng nhiệt độ là $25\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ của nước thêm vào là 40 °C.",
     "B": "Lấy độ tăng nhiệt độ của nước thêm vào là 25 °C.",
@@ -326,10 +297,6 @@
   ],
   "ly_do": "Hai phương án B, C (gió Bắc–Nam) vô nghĩa, lộ đáp án; lời giải lộn xộn ('không khí đặc → loãng'); nội dung gió biển/gió đất nằm ở rìa chương trình nên giữ mức hỏi định tính theo nhiệt dung riêng.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "Ban ngày gió thổi từ biển vào đất liền, còn ban đêm gió thổi từ đất liền ra biển.",
     "Cả ban ngày lẫn ban đêm gió đều thổi từ biển vào đất liền.",
@@ -337,9 +304,7 @@
     "Ban ngày gió thổi từ đất liền ra biển, còn ban đêm gió thổi từ biển vào đất liền."
    ],
    "question": "Ở vùng ven biển, vào ban ngày và ban đêm hướng gió thổi thay đổi như thế nào?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước có nhiệt dung riêng lớn hơn đất liền nên khi cùng nhận hoặc toả một nhiệt lượng, nhiệt độ của biển thay đổi chậm hơn đất liền.</p><p class=\"text-base leading-relaxed my-2\">Ban ngày: đất liền nóng lên nhanh hơn biển, không khí trên đất liền nóng và nhẹ hơn nên không khí mát từ biển tràn vào, gió thổi từ biển vào đất liền.</p><p class=\"text-base leading-relaxed my-2\">Ban đêm: đất liền nguội nhanh hơn biển, không khí trên biển ấm và nhẹ hơn nên gió thổi từ đất liền ra biển.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D ngược chiều với cả hai thời điểm; B và C cho rằng gió không đổi chiều theo thời điểm trong ngày, trái với sự chênh lệch nhiệt độ đất liền–biển đổi dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Cho rằng gió không đổi chiều, bỏ qua việc đất liền nguội nhanh hơn biển về đêm.",
     "C": "Cho rằng gió không đổi chiều, bỏ qua việc đất liền nóng nhanh hơn biển ban ngày.",
@@ -356,11 +321,6 @@
   ],
   "ly_do": "Ý a) '60 J' và ý d) '39 °C' (đúng 40,3 °C) là số bịa/lệch quá nhỏ; thay bằng lỗi thật (quên nhân thời gian: F·v = 20; quên khối lượng: 34 °C); tự tính A = 2400 J, t ≈ 40,3 °C.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Một người thợ máy đánh bóng một phụ kiện bằng đồng nặng 0,50 kg bằng một miếng vải nhám trong 2,0 phút. Anh ta di chuyển miếng vải qua lại trên phụ kiện với tốc độ không đổi 1,0 m/s bằng cách tác dụng một lực 20 N theo phương tiếp tuyến với bề mặt của phụ kiện. Giả sử rằng sự thay đổi nội năng của miếng vải nhám là không đáng kể và không có sự trao đổi nhiệt giữa phụ kiện và môi trường của nó. Biết nhiệt dung riêng của đồng là 3,9.10<sup>2</sup> J/(kg.K) và nhiệt độ ban đầu của phụ kiện là 28°C.",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Công mà người thợ thực hiện lên phụ kiện là $20\\ \\text{J}$.",
@@ -380,7 +340,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Trong $2{,}0$ phút miếng vải đi được quãng đường $s = vt = 1{,}0\\cdot120 = 120\\ \\text{m}$, nên công $A = Fs = 20\\cdot120 = 2400\\ \\text{J}$. Giá trị $20$ chỉ là tích $Fv$ (công suất, đơn vị W), chưa nhân với thời gian.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T = t + 273 = 28 + 273 = 301\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nội năng miếng vải không đổi và không có trao đổi nhiệt với môi trường nên toàn bộ công làm tăng nội năng của phụ kiện: $\\Delta U = A = 2400\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Delta t = \\dfrac{\\Delta U}{mc} = \\dfrac{2400}{0{,}50\\cdot390} \\approx 12{,}3\\ ^\\circ\\text{C}$, nên $t \\approx 28 + 12{,}3 = 40{,}3\\ ^\\circ\\text{C}$, chứ không phải $34\\ ^\\circ\\text{C}$ (kết quả khi quên khối lượng $0{,}50\\ \\text{kg}$).</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "20 là Fv (W), chưa nhân với thời gian; công là 2400 J.",
     "3": "Nhiệt độ sau là 40,3 °C; 34 °C ra khi quên khối lượng 0,50 kg."
@@ -432,20 +391,13 @@
   ],
   "ly_do": "Đáp án A đúng; các phương án lúc viết chữ thường, lúc LaTeX (Q = mcΔT. với ΔT2 viết liền) nên không đồng dạng.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "$Q = mc\\Delta T$",
     "$Q = \\dfrac{mc\\Delta T}{2}$",
     "$Q = mc^2\\Delta T$",
     "$Q = mc\\Delta T^2$"
    ],
-   "question": "Một vật có khối lượng $m$ làm bằng chất có nhiệt dung riêng $c$. Muốn nhiệt độ của vật tăng $\\Delta T$ thì nhiệt lượng cần thiết phải cung cấp là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để làm vật có khối lượng m tăng nhiệt độ ∆T là: Q = mc∆T.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Một vật có khối lượng $m$ làm bằng chất có nhiệt dung riêng $c$. Muốn nhiệt độ của vật tăng $\\Delta T$ thì nhiệt lượng cần thiết phải cung cấp là"
   }
  },
  {

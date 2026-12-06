@@ -105,9 +105,6 @@
   ],
   "ly_do": "Đáp số 157 đúng nhưng nhiễu 54 không ứng lỗi tính nào; phương án thiếu đơn vị. Thay bằng 49 °C (coi đẳng tích), giữ 128 (bỏ qua đổi áp suất) và 430 (quên trừ 273), xếp tăng dần.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Boyle. Định luật Charles",
    "answer": 2,
    "options": [
     "49 °C",
@@ -115,10 +112,7 @@
     "157 °C",
     "430 °C"
    ],
-   "question": "Một ống thủy tinh có một đầu kín, khi ấn miệng ống thẳng đứng vào chậu thủy ngân, chiều cao ống còn lại là 20 cm và một lượng khí bị nhốt ở trong ống. Ở 28°C mực thủy ngân trong ống cao hơn trong chậu 5 cm. Khi nhiệt độ khí trong ống bằng t (°C) thì mực Hg trong ống bằng trong chậu. Biết áp suất khí quyển bằng 760 mmHg, mực thủy ngân trong chậu dâng lên không đáng kể. Nhiệt độ t gần nhất với giá trị nào sau đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046645526-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí nhốt trong ống biến đổi cả $p$, $V$, $T$ nên dùng phương trình trạng thái $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ (khối lượng khí không đổi).</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 1: Hg trong ống cao hơn chậu $5$ cm nên $p_1=760-50=710$ mmHg, cột khí dài $20-5=15$ cm, $T_1=28+273=301$ K.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2: mực Hg trong và ngoài ống bằng nhau nên $p_2=760$ mmHg, cột khí dài $20$ cm.</p><p class=\"text-base leading-relaxed my-2\">$T_2=\\dfrac{p_2\\ell_2T_1}{p_1\\ell_1}=\\dfrac{760\\cdot20\\cdot301}{710\\cdot15}\\approx429{,}6$ K, suy ra $t=429{,}6-273\\approx156{,}6\\ ^\\circ\\text{C}$, gần nhất với $157\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $430$ là $T_2$ tính bằng kenvin, chưa trừ $273$. $128$ ra khi quên đổi áp suất ($p_1=p_2$): $T_2=\\dfrac{301\\cdot20}{15}\\approx401$ K. $49$ ra khi quên đổi thể tích (coi đẳng tích): $T_2=\\dfrac{301\\cdot760}{710}\\approx322$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi quá trình đẳng tích, bỏ qua thay đổi chiều dài cột khí: 301·760/710 ≈ 322 K ≈ 49 °C.",
     "B": "Bỏ qua thay đổi áp suất: 301·20/15 ≈ 401 K ≈ 128 °C.",
@@ -228,11 +222,6 @@
   ],
   "ly_do": "Ý a nêu chi tiết y sinh (tắc mạch, liệt thần kinh) ngoài yêu cầu cần đạt; thay bằng ý Boyle cho bọt khí. Ý b (294 kPa quên p0) và d (2,9 thay 3,9) tự tính đúng là sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật Boyle. Định luật Charles",
-   "question": "Một trong những bệnh nghề nghiệp của thợ lặn có tỉ lệ gây tử vong và mất sức lao động cao là bệnh giảm áp. Nếu một thợ lặn từ độ sâu 30 m nổi lên mặt nước quá nhanh, nitrogen không vận chuyển kịp đến phổi giải phóng ra ngoài sẽ tích lại trong cơ thể hình thành các bọt khí gây nguy hiểm. Giả sử sự chênh lệch nhiệt độ là không đáng kể. Cho biết khối lượng riêng của nước là  $1000 kg/m^3$ , áp suất khí quyển là  $1,013\\cdot 10^5 Pa$ . Lấy  $g=9,8 m/s^2$ .",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi thợ lặn nổi lên mặt nước, áp suất xung quanh bọt khí nitrogen giảm nên thể tích bọt khí tăng (coi nhiệt độ không đổi).",
@@ -252,7 +241,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$; áp suất giảm thì thể tích bọt khí tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $p=p_0+\\rho gh=1{,}013\\cdot10^5+1000\\cdot9{,}8\\cdot30\\approx3{,}95\\cdot10^5$ Pa $\\approx395$ kPa, chứ không phải $294$ kPa (số này chưa cộng $p_0$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở mặt nước, áp suất khí bằng áp suất khí quyển $1{,}013\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{V_0}{V}=\\dfrac{p}{p_0}=\\dfrac{3{,}953\\cdot10^5}{1{,}013\\cdot10^5}\\approx3{,}9$ lần, chứ không phải $2{,}9$ lần.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "294 kPa chỉ là áp suất cột nước, chưa cộng áp suất khí quyển.",
     "3": "Tỉ số 2,9 ra khi quên cộng $p_0$ vào áp suất ở độ sâu 30 m."

@@ -76,9 +76,6 @@
   ],
   "ly_do": "Nhiễu B, D \"λ^{-et}\", \"λ^{et}\" là hàm bịa không ai nhầm, D còn lỗi \"N0\"; thay bằng số đã phân rã và nhầm λ với chu kì.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
    "answer": 2,
    "options": [
     "$N=N_0e^{\\lambda t}$.",
@@ -86,10 +83,7 @@
     "$N=N_0e^{-\\lambda t}$.",
     "$N=N_0e^{-t/\\lambda}$."
    ],
-   "question": "Chất phóng xạ  $X$  có hằng số phóng xạ  $\\lambda$ . Ban đầu  $(t=0)$ , một mẫu có  $N_0$  hạt nhân  $X$ . Tại thời điểm  $t$ , số hạt nhân  $X$  còn lại trong mẫu là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: số hạt nhân còn lại giảm theo hàm mũ $N=N_0e^{-\\lambda t}$; tại $t=0$ có $N=N_0$ và $N$ giảm dần khi $t$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($N_0e^{\\lambda t}$) có số mũ dương nên $N$ tăng theo thời gian, trái với bản chất phân rã. B ($N_0(1-e^{-\\lambda t})$) là số hạt nhân đã phân rã, không phải số còn lại. D ($N_0e^{-t/\\lambda}$) nhầm $\\lambda$ với chu kì, đặt $\\lambda$ ở mẫu của số mũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Số mũ dương làm số hạt tăng theo thời gian, trái với phân rã.",
     "B": "Đây là số hạt nhân đã phân rã, không phải số còn lại.",
@@ -215,9 +209,6 @@
   ],
   "ly_do": "Nhiễu 2000, 2024, 2500 là năm bịa; \"$28 năm$\", \"$50 kBq$\" để chữ Việt trong công thức; thay nhiễu bằng lỗi dùng lg, ln, giảm tuyến tính.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
    "answer": 3,
    "options": [
     "2034.",
@@ -226,9 +217,7 @@
     "2144."
    ],
    "question": "Đồng vị phóng xạ ${}^{137}\\text{Cs}$ thoát ra từ sự cố nhà máy điện hạt nhân Chernobyl năm 1986 có chu kì bán rã 28 năm. Ngay sau sự cố, độ phóng xạ do ${}^{137}\\text{Cs}$ tại một vùng cách nhà máy 30 km đo được là 50 kBq trên mỗi mét vuông. Độ phóng xạ này giảm còn 1 kBq trên mỗi mét vuông vào năm",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo định luật phóng xạ $H=H_0\\cdot 2^{-t/T}$ nên $t=T\\log_2\\dfrac{H_0}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$t=28\\log_2 50\\approx 28\\cdot 5{,}64\\approx 158$ năm; năm cần tìm là $1986+158=2144$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (2034) dùng $\\lg 50$ thay cho $\\log_2 50$: $t=28\\lg 50\\approx 48$ năm. B (2041) coi độ phóng xạ giảm đều 25 kBq mỗi chu kì: $t=28\\cdot\\dfrac{49}{25}\\approx 55$ năm. C (2096) dùng $\\ln 50$ thay cho $\\log_2 50$: $t=28\\ln 50\\approx 110$ năm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng lg 50 thay cho log₂ 50 khi giải phương trình mũ.",
     "B": "Coi độ phóng xạ giảm tuyến tính, mỗi chu kì mất 25 kBq.",
@@ -256,9 +245,6 @@
   ],
   "ly_do": "Nhiễu 18,75%, 21%, 15,6% không ứng lỗi tính nào; lời giải hỏng (\"2^{-t♀}\"). Thay nhiễu bằng chia tổng ban đầu, tỉ số Co60/Co59, đếm 2 chu kì.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
    "answer": 3,
    "options": [
     "9,4%.",
@@ -266,10 +252,7 @@
     "42,9%.",
     "27,3%."
    ],
-   "question": "Một loại thực phẩm đóng gói được xử lý bằng đồng vị phóng xạ  ${}_{27}^{60}{Co}$  để tiêu diệt vi khuẩn và kéo dài thời gian bảo quản. Ban đầu, lượng  ${}_{27}^{60}{Co}$  trong gói thực phẩm chiếm 75% tổng số nguyên tử coban, còn lại 25% là đồng vị bền  ${}_{27}^{59}{Co}$ . Biết chu kỳ bán rã của  ${}_{27}^{60}{Co}$  là 5,3 năm. Sau 15,9 năm, so với tổng lượng coban còn lại, phần trăm lượng  ${}_{27}^{60}{Co}$  phóng xạ chiếm<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045510172-hinh-14.jpg\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ ${}^{60}$Co phân rã, ${}^{59}$Co bền nên số hạt ${}^{59}$Co không đổi. Gọi tổng số nguyên tử coban ban đầu là $N$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{15{,}9}{5{,}3}=3$ nên ${}^{60}$Co còn $0{,}75N\\cdot 2^{-3}\\approx 0{,}0938N$; ${}^{59}$Co vẫn là $0{,}25N$.</p><p class=\"text-base leading-relaxed my-2\">Phần trăm ${}^{60}$Co trong coban còn lại: $\\dfrac{0{,}0938N}{0{,}0938N+0{,}25N}\\approx 0{,}273=27{,}3\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (9,4%) chia cho tổng số nguyên tử coban ban đầu thay vì tổng còn lại. B (37,5%) là tỉ số ${}^{60}$Co trên ${}^{59}$Co, không phải trên tổng. C (42,9%) đếm 2 chu kì thay vì 3: $\\dfrac{0{,}1875}{0{,}1875+0{,}25}\\approx 42{,}9\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia cho tổng số nguyên tử coban ban đầu, quên rằng Co-60 đã phân rã bớt.",
     "B": "Lấy tỉ số Co-60 trên Co-59 thay vì trên tổng coban còn lại.",
@@ -371,20 +354,13 @@
   ],
   "ly_do": "Phương án C, D là \"25 năm\", \"50 năm\" (đơn vị thời gian) lạc cấu trúc với A, B; thay bằng lỗi bỏ ln2 và đọc nhầm T = 50 năm.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 0,
    "options": [
     "$8{,}8\\cdot 10^{-10}\\ \\text{s}^{-1}$.",
     "$0{,}028\\ \\text{s}^{-1}$.",
     "$1{,}3\\cdot 10^{-9}\\ \\text{s}^{-1}$.",
     "$4{,}4\\cdot 10^{-10}\\ \\text{s}^{-1}$."
    ],
-   "question": "Đồ thị hình bên biểu diễn khối lượng của mẫu chất phóng xạ X thay đổi theo thời gian. Cho biết 1 năm  $=365$  ngày. Hằng số phóng xạ của chất X là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045764633-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hằng số phóng xạ $\\lambda=\\dfrac{\\ln 2}{T}$; đọc $T$ trên đồ thị là thời gian khối lượng giảm còn một nửa.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng giảm từ 100 g còn 50 g tại $t=25$ năm nên $T=25\\cdot 365\\cdot 86400\\approx 7{,}88\\cdot 10^{8}$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{\\ln 2}{7{,}88\\cdot 10^{8}}\\approx 8{,}8\\cdot 10^{-10}\\ \\text{s}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($0{,}028$) là $\\dfrac{\\ln 2}{25}$, chưa đổi năm ra giây. C ($1{,}3\\cdot 10^{-9}\\ \\text{s}^{-1}$) bỏ $\\ln 2$, lấy $\\lambda=\\dfrac{1}{T}$. D ($4{,}4\\cdot 10^{-10}\\ \\text{s}^{-1}$) đọc nhầm $T=50$ năm (lúc khối lượng còn 25 g).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Lấy ln2/25 nhưng chưa đổi 25 năm ra giây.",
     "C": "Bỏ ln 2, lấy hằng số phóng xạ bằng 1/T.",

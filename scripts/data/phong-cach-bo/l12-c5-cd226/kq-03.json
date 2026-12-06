@@ -27,10 +27,6 @@
   ],
   "ly_do": "Nhiễu 4,21.10¹² và 4,24.10¹¹ J không ứng lỗi tính nào; đề thiếu N_A, 1 MeV ra J; thay bằng lỗi chia đôi số phản ứng và quên đổi MeV ra J.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "$1{,}01.10^{12}$ J .",
     "$2,02.10^{12} J$ .",
@@ -38,9 +34,7 @@
     "$1{,}26.10^{25}$ J ."
    ],
    "question": "Cho phản ứng tổng hợp hạt nhân ${}_1^2D+{}_1^3T\\rightarrow {}_2^4He+{}_0^1n+17{,}5\\ \\text{MeV}$. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Năng lượng toả ra khi tổng hợp được 1,20 mol khí helium xấp xỉ bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng tạo đúng một hạt ${}^4_2He$ và toả 17,5 MeV, nên số phản ứng bằng số hạt He.</p><p class=\"text-base leading-relaxed my-2\">$N=nN_A=1{,}20.6{,}02.10^{23}=7{,}224.10^{23}$</p><p class=\"text-base leading-relaxed my-2\">$Q=N.17{,}5.1{,}6.10^{-13}\\approx 2{,}02.10^{12}$ J</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $1{,}01.10^{12}$ J là chia đôi số hạt, nhầm mỗi phản ứng tạo 2 hạt He.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}02.10^{11}$ J là đổi $1$ MeV $=1{,}6.10^{-14}$ J, sai một bậc.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}26.10^{25}$ là $N.17{,}5$ tính bằng MeV, chưa đổi ra J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm mỗi phản ứng tạo 2 hạt He nên chia đôi.",
     "C": "Đổi MeV ra J sai một bậc lũy thừa.",
@@ -103,14 +97,8 @@
   ],
   "ly_do": "Đề thiếu năng lượng mỗi phân hạch (lời giải dùng 203 MeV), N_A, khối lượng mol; luỹ thừa hỏng \"x.1026\"; thêm dữ kiện, đáp số 5,2 giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "short_answer",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": "5,2",
    "question": "Mỗi hạt nhân ${}_{92}^{235}U$ phân hạch toả ra năng lượng 203 MeV. Lấy khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$. Năng lượng toả ra khi phân hạch hết 1 kg ${}_{92}^{235}U$ là $x.10^{26}$ MeV. Tìm giá trị của $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng số hạt nhân trong 1 kg nhân năng lượng một phân hạch.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{m}{M}N_A=\\dfrac{1000}{235}.6{,}02.10^{23}\\approx 2{,}562.10^{24}$</p><p class=\"text-base leading-relaxed my-2\">$E=N.203\\approx 5{,}2.10^{26}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,2</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng số hạt nhân trong 1 kg nhân năng lượng một phân hạch.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{m}{M}N_A=\\dfrac{1000}{235}.6{,}02.10^{23}\\approx 2{,}562.10^{24}$</p><p class=\"text-base leading-relaxed my-2\">$E=N.203\\approx 5{,}2.10^{26}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,2</p>"
   }
  },
  {
@@ -147,11 +135,6 @@
   ],
   "ly_do": "Ý c \"toả 5,6 MeV\" cần bảo toàn động lượng tính động năng hạt nhân giật lùi — ngoài yêu cầu cần đạt; thay bằng ý chu kì bán rã (sau 87,7 năm còn 5,5 kg), giữ 2 đúng 2 sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "question": "Tàu thăm dò không gian Galileo được phóng vào năm 1989 trên hành trình dài qua nhiều hành tinh, với mục tiêu cuối cùng là sao Mộc. Nguồn năng lượng của nó là 11,0 kg ${}^{238}\\text{Pu}$, là chất có tính phóng xạ α, có chu kì bán rã là 87,7 năm. Năng lượng điện được tạo ra thông qua hiệu ứng nhiệt điện, từ nhiệt sinh ra khi hạt α với năng lượng 5,49MeV phát ra trong mỗi phân rã. Coi như toàn bộ năng lượng của các hạt α chuyển hóa thành điện năng. Lấy khối lượng hạt nhân bằng số khối của nó tính theo đơn vị amu.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Sản phẩm của sự phóng xạ ${}^{238}\\text{Pu}$ là hạt nhân có số nucleon bằng 236.",
@@ -171,7 +154,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phóng xạ α phát ra hạt ${}_2^4He$ nên số nucleon giảm 4: hạt nhân con có $238-4=234$ nucleon chứ không phải 236.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $N_0=\\dfrac{11{,}0.10^{3}}{238}.6{,}02.10^{23}\\approx 2{,}78.10^{25}$; $T=87{,}7.365.86400\\approx 2{,}77.10^{9}$ s; $H_0=\\dfrac{\\ln 2}{T}N_0\\approx 6{,}97.10^{15}\\approx 7.10^{15}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. 87,7 năm đúng bằng một chu kì bán rã nên khối lượng còn lại $m=\\dfrac{m_0}{2}=\\dfrac{11{,}0}{2}=5{,}5$ kg.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P_0=H_0.K_{\\alpha}=6{,}97.10^{15}.5{,}49.1{,}6.10^{-13}\\approx 6{,}1.10^{3}$ W $\\approx 6{,}1$ kW chứ không phải 4,99 kW.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Phóng xạ α làm số nucleon giảm 4, không phải 2.",
     "3": "Công suất đúng là $H_0K_\\alpha\\approx 6{,}1$ kW."
@@ -249,14 +231,8 @@
   ],
   "ly_do": "Phương trình sai số khối \"⁴He + ⁴He → ¹²C\" (phải là 3 hạt ⁴He, lời giải đã chia 3); thiếu N_A, 1 MeV ra J; sửa phương trình, đáp số 5,3 giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "short_answer",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": "5,3",
    "question": "Giả sử ở một ngôi sao, sau khi chuyển hoá toàn bộ hạt nhân hydrogen thành hạt nhân ${}_2^4He$, thì ngôi sao lúc này chỉ còn ${}_2^4He$ với khối lượng $4{,}6.10^{32}$ kg. Tiếp theo đó, ${}_2^4He$ chuyển hoá thành hạt nhân ${}_6^{12}C$ thông qua quá trình tổng hợp $3{}_2^4He\\rightarrow {}_6^{12}C+7{,}27\\ \\text{MeV}$. Coi toàn bộ năng lượng toả ra từ quá trình tổng hợp này đều được phát ra với công suất trung bình là $P=x.10^{30}$ W. Cho: 1 năm = 365,25 ngày; khối lượng mol của nguyên tử helium là 4 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J; thời gian để chuyển hoá hết ${}_2^4He$ ở ngôi sao này thành ${}_6^{12}C$ vào khoảng 160 triệu năm. Tìm $x$ (làm tròn kết quả đến chữ số hàng phần mười).",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng 3 hạt ${}_2^4He$ và toả 7,27 MeV; công suất trung bình $P=\\dfrac{Q}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$N_{He}=\\dfrac{4{,}6.10^{35}}{4}.6{,}02.10^{23}\\approx 6{,}923.10^{58}$, số phản ứng $N=\\dfrac{N_{He}}{3}\\approx 2{,}308.10^{58}$</p><p class=\"text-base leading-relaxed my-2\">$Q=N.7{,}27.1{,}6.10^{-13}\\approx 2{,}684.10^{46}$ J</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{2{,}684.10^{46}}{160.10^{6}.365{,}25.86400}\\approx 5{,}3.10^{30}$ W</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,3</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng 3 hạt ${}_2^4He$ và toả 7,27 MeV; công suất trung bình $P=\\dfrac{Q}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$N_{He}=\\dfrac{4{,}6.10^{35}}{4}.6{,}02.10^{23}\\approx 6{,}923.10^{58}$, số phản ứng $N=\\dfrac{N_{He}}{3}\\approx 2{,}308.10^{58}$</p><p class=\"text-base leading-relaxed my-2\">$Q=N.7{,}27.1{,}6.10^{-13}\\approx 2{,}684.10^{46}$ J</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{2{,}684.10^{46}}{160.10^{6}.365{,}25.86400}\\approx 5{,}3.10^{30}$ W</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,3</p>"
   }
  },
  {
@@ -308,20 +284,7 @@
   ],
   "ly_do": "Phương trình ²H + ²H → ⁴He sai sản phẩm (3,25 MeV là của ²H + ²H → ³He + n); thiếu N_A; sửa phương trình, đáp án B giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 1,
-   "options": [
-    "7,34.10<sup>25</sup> J.",
-    "7,34.10<sup>25</sup> MeV.",
-    "4,52.10<sup>25</sup> MeV.",
-    "4,52.10<sup>25</sup> J."
-   ],
-   "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$ có năng lượng toả ra là 3,25 MeV. Nếu quá trình nhiệt hạch sử dụng hết 150 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$.",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân $^2_1H$ trong $150\\ \\text{g}$: $N = \\dfrac{m}{M}N_A = \\dfrac{150}{2}\\cdot 6{,}02\\cdot 10^{23} \\approx 4{,}515\\cdot 10^{25}$.</p><p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng $2$ hạt nhân $^2_1H$ và toả $3{,}25\\ \\text{MeV}$, nên số phản ứng là $\\dfrac{N}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{N}{2}\\cdot 3{,}25 \\approx 7{,}34\\cdot 10^{25}\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A cho đúng số $7{,}34\\cdot 10^{25}$ nhưng đơn vị J, trong khi số này tính bằng MeV ($1\\ \\text{MeV}=1{,}6\\cdot 10^{-13}\\ \\text{J}$ nên bằng khoảng $1{,}2\\cdot 10^{13}\\ \\text{J}$). Các phương án có $4{,}52\\cdot 10^{25}$ chính là số hạt nhân $N$, chưa chia $2$ để ra số phản ứng và chưa nhân với $3{,}25\\ \\text{MeV}$ nên không phải năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$ có năng lượng toả ra là 3,25 MeV. Nếu quá trình nhiệt hạch sử dụng hết 150 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$."
   }
  },
  {
@@ -360,10 +323,6 @@
   ],
   "ly_do": "Đáp số tính ra 12,04.10²³ MeV nhưng phương án ghi 12,4.10²³ (\"gần nhất\"); A \"19,3 1010\" hỏng luỹ thừa, B là hằng số N_A; thay nhiễu bằng lỗi quên nhân 200, ghi J thành MeV, quên chia M.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 2,
    "options": [
     "6,02.10<sup>21</sup> MeV.",
     "1,93.10<sup>11</sup> MeV.",
@@ -371,9 +330,7 @@
     "2,83.10<sup>26</sup> MeV."
    ],
    "question": "Cho rằng một hạt nhân uranium ${}_{92}^{235}U$ khi phân hạch thì toả ra năng lượng là 200 MeV. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$; $1$ MeV $=1{,}6.10^{-13}$ J. Năng lượng toả ra khi 2,35 g ${}_{92}^{235}U$ phân hạch hết là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng số hạt nhân phân hạch nhân năng lượng mỗi phân hạch: $Q=\\dfrac{m}{M}N_A.\\Delta E$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{2{,}35}{235}.6{,}02.10^{23}=6{,}02.10^{21}$</p><p class=\"text-base leading-relaxed my-2\">$Q=6{,}02.10^{21}.200\\approx 12{,}0.10^{23}$ MeV</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $6{,}02.10^{21}$ là số hạt nhân, quên nhân 200 MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $1{,}93.10^{11}$ là giá trị đã đổi ra jun nhưng ghi đơn vị MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $2{,}83.10^{26}$ MeV là lấy $2{,}35.N_A$, quên chia khối lượng mol 235 g/mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đây là số hạt nhân, chưa nhân năng lượng mỗi phân hạch.",
     "B": "Đã đổi ra jun nhưng vẫn ghi đơn vị MeV.",

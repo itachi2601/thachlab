@@ -66,10 +66,6 @@
   ],
   "ly_do": "Nhiễu A (12.10⁻⁵) và B (12√3.10⁻⁵) không ứng với lỗi nào; phương án viết đơn vị trong $…$. Thay bằng lỗi coi từ thông lúc sau bằng 0 và lỗi dùng góc 30°.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 2,
    "options": [
     "$48.10^{-5}$ Wb.",
     "$24\\sqrt{3}.10^{-5}$ Wb.",
@@ -77,14 +73,12 @@
     "$6{,}4.10^{-5}$ Wb."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn hình chữ nhật ABCD gồm 100 vòng với AB = 6 cm, AD = 4 cm. Khung dây được đặt trong từ trường đều có độ lớn cảm ứng từ $B = 2.10^{-3}$ T. Ban đầu, các đường sức từ vuông góc với mặt phẳng khung dây. Quay khung dây quanh cạnh AB một góc $60^\\circ$. Độ biến thiên từ thông qua khung dây có độ lớn bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $N$ vòng: $\\Phi=NBS\\cos\\alpha$, $\\alpha$ là góc giữa pháp tuyến và $\\vec B$. Ban đầu $\\alpha_1=0^\\circ$; quay khung $60^\\circ$ thì $\\alpha_2=60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S=6\\cdot4=24$ cm² $=24.10^{-4}$ m², nên $NBS=100\\cdot2.10^{-3}\\cdot24.10^{-4}=48.10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$|\\Delta\\Phi|=NBS\\,|\\cos60^\\circ-\\cos0^\\circ|=48.10^{-5}\\cdot0{,}5=24.10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A coi từ thông lúc sau bằng 0 nên lấy cả $NBS$; B dùng góc $30^\\circ$ để tính từ thông lúc sau rồi quên trừ từ thông ban đầu: $NBS\\cos30^\\circ=24\\sqrt3.10^{-5}$ Wb; D dùng góc $30^\\circ$ thay cho $60^\\circ$: $NBS(1-\\cos30^\\circ)\\approx6{,}4.10^{-5}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Coi từ thông lúc sau bằng 0, lấy cả từ thông ban đầu $NBS$.",
     "B": "Tính từ thông lúc sau với góc $30^\\circ$ rồi quên trừ từ thông ban đầu.",
     "D": "Lấy góc quay $30^\\circ$ thay cho góc $60^\\circ$ giữa pháp tuyến và $\\vec B$."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -109,25 +103,18 @@
   ],
   "ly_do": "Nhiễu 12,95 V và 18,96 V không ứng với lỗi nào; thay bằng lỗi quên 2π và lỗi lấy ω = πn.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 1,
    "options": [
     "12,00 V.",
     "16,96 V.",
     "2,70 V.",
     "8,48 V."
    ],
-   "question": "Một khung dây dẫn phẳng gồm 200 vòng, mỗi vòng có diện tích 60 cm<sup>2</sup>. Khung dây quay đều với tốc độ 50 vòng/giây quanh một trục nằm trong mặt phẳng khung dây. Khung dây đặt trong một từ trường đều có các đường sức từ vuông góc với trục quay và độ lớn cảm ứng từ là 4,5.10<sup>−2</sup> T. Suất điện động cực đại xuất hiện trong khung dây có giá trị xấp xỉ bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc với đường sức nên $E_0=NBS\\omega$, với $\\omega=2\\pi n$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot50=100\\pi$ rad/s; $S=60$ cm² $=6.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=200\\cdot4{,}5.10^{-2}\\cdot6.10^{-3}\\cdot100\\pi\\approx16{,}96$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là giá trị hiệu dụng $\\dfrac{16{,}96}{\\sqrt2}\\approx12{,}00$ V; C lấy $\\omega=50$ rad/s (quên $2\\pi$) nên $E_0\\approx2{,}70$ V; D lấy $\\omega=\\pi n=50\\pi$ rad/s nên $E_0\\approx8{,}48$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Tính giá trị hiệu dụng $E_0/\\sqrt2\\approx12{,}0$ V thay cho giá trị cực đại.",
     "C": "Lấy tốc độ quay 50 vòng/s làm $\\omega$, quên nhân $2\\pi$.",
     "D": "Lấy $\\omega=\\pi n$ thay vì $2\\pi n$ nên kết quả chỉ bằng một nửa."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -204,25 +191,13 @@
   ],
   "ly_do": "Chữ phủ định 'không đúng' chưa in đậm; phương án viết 'Stato', 'roto' sai chính tả.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 0,
    "options": [
     "Phần cảm gọi là stato; phần ứng gọi là rôto.",
     "Phần đứng yên gọi là stato, phần chuyển động gọi là rôto.",
     "Cấu tạo bởi hai bộ phận chính: phần cảm và phần ứng.",
     "Phần cảm tạo ra từ trường, phần ứng tạo ra suất điện động cảm ứng."
    ],
-   "question": "Khi nói về máy phát điện xoay chiều, điều nào sau đây là <b>không</b> đúng?<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1789823513112-may-phat-dien.jpg\" alt=\"Sơ đồ cấu tạo máy phát điện xoay chiều\" class=\"w-full h-auto rounded\" /></div><figcaption>Cấu tạo máy phát điện xoay chiều đơn giản</figcaption></figure>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát điện có hai cách cấu tạo: phần cảm có thể là rôto (phần quay) hoặc là stato (phần đứng yên), tuỳ thiết kế — không phải lúc nào phần cảm cũng là stato. Do đó khẳng định \"phần cảm gọi là Stato; phần ứng gọi là roto\" là không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "distractorNotes": {
-    "B": "Phát biểu này đúng: stato là phần đứng yên, roto là phần chuyển động.",
-    "C": "Phát biểu này đúng: máy phát gồm hai bộ phận chính là phần cảm và phần ứng.",
-    "D": "Phát biểu này đúng: phần cảm tạo từ trường, phần ứng xuất hiện suất điện động cảm ứng."
-   },
-   "difficultySource": null
+   "question": "Khi nói về máy phát điện xoay chiều, điều nào sau đây là <b>không</b> đúng?<figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1789823513112-may-phat-dien.jpg\" alt=\"Sơ đồ cấu tạo máy phát điện xoay chiều\" class=\"w-full h-auto rounded\" /></div><figcaption>Cấu tạo máy phát điện xoay chiều đơn giản</figcaption></figure>"
   }
  },
  {
@@ -263,11 +238,6 @@
   ],
   "ly_do": "Ý c 'bóng đèn khi sáng sẽ nhấp nháy' không dứt khoát (tần số cao thì mắt không thấy); ý a và b cùng một khái niệm (b là phủ định của a). Thay b, c và xếp lại 2 đúng 2 sai.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "question": "<p class=\"text-base leading-relaxed my-2\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/125/1790138764278-mpd-fig36.png\" alt=\"Dynamo xe đạp: ảnh thật và cấu tạo cắt lớp với 6 bộ phận đánh số\"></p><p class=\"text-base leading-relaxed my-2\">Hình bên là một chiếc Dynamo thường được trang bị trên xe đạp để làm máy phát điện cung cấp cho đèn xe hoạt động. Cấu tạo Dynamo gồm 6 bộ phận chính:</p><p class=\"text-base leading-relaxed my-2\">(1) Núm xoay. (2) Vỏ nhựa. (3) Nam châm. (4) Cuộn dây. (5) Đầu dây dẫn ra. (6) Đầu dây nối khung xe.</p><p class=\"text-base leading-relaxed my-2\">Các phát biểu sau là <strong class=\"font-bold\">đúng</strong> hay là <strong class=\"font-bold\">sai</strong>?</p>",
-   "difficulty": "de",
    "statements": [
     {
      "text": "Rôto là phần cảm, stato là phần ứng.",
@@ -287,7 +257,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nam châm (3) quay theo núm xoay nên là rôto và là phần cảm; cuộn dây (4) đứng yên nên là stato và là phần ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cơ năng quay của bánh xe được biến đổi thành điện năng cung cấp cho đèn.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Từ thông qua cuộn dây đổi chiều tuần hoàn nên dòng điện qua đèn là dòng điện xoay chiều, chứ không phải một chiều.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Suất điện động cực đại $E_0=NBS\\omega$ tỉ lệ với tốc độ quay, nên núm quay nhanh hơn thì $E_0$ tăng chứ không giảm.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "2": "Lẫn dynamo (dòng xoay chiều) với pin hay ắc quy (dòng một chiều).",
     "3": "Đảo chiều tỉ lệ: $E_0=NBS\\omega$ tăng khi tốc độ quay tăng."

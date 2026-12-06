@@ -1,0 +1,601 @@
+[
+ {
+  "id": 672798,
+  "ket_luan": "giu",
+  "ly_do": "Lò xo tuyến tính nên Δ(pS)=k(H−h) dù lò xo ban đầu nén hay dãn (mối ngờ 348 K sai). p1S=nRT1/h=4986 N; p2S=5152 N; T2=5152·1,2/16,62=372 K. R=8,31 là hằng số chuẩn."
+ },
+ {
+  "id": 673583,
+  "ket_luan": "sua",
+  "ly_do": "Giải 2 lần: ban đầu p1=1,1e5 (d đúng); chạm M ở 330 K=57°C (c sai); lực căng 20→10 N nên piston đẩy M 10 N: p2=1e5+20/1e-3... =1,2e5 Pa, T2=300·1,2·11/(1,1·10)=360 K=87°C. Vậy a sai, b đúng (khoá ngược).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Áp suất khí trong xi lanh khi còi bắt đầu phát ra âm thanh báo động là 1,3.10<sup>5</sup> Pa.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ trong xi lanh khi còi bắt đầu phát ra âm thanh báo động là 87 °C.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ trong xi lanh khi piston vừa tiếp xúc với vật nặng M là 47 °C.",
+     "answer": false
+    },
+    {
+     "text": "Ban đầu áp suất khí trong xi lanh là 1,1.10<sup>5</sup> Pa.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu piston cân bằng: $p_1S=p_0S+mg$, với $S=10\\ \\text{cm}^2=10^{-3}\\ \\text{m}^2$ nên $p_1=10^5+\\dfrac{1\\cdot10}{10^{-3}}=1{,}1\\cdot10^5\\ \\text{Pa}$. Ý d) đúng.</p><p class=\"text-base leading-relaxed my-2\">Từ lúc nung đến khi piston chạm vật M, khí biến đổi đẳng áp: $\\dfrac{10}{300}=\\dfrac{11}{T}\\Rightarrow T=330\\ \\text{K}=57\\ ^\\circ\\text{C}$. Ý c) sai vì 47 °C ứng với $T=320\\ \\text{K}$, không khớp tỉ lệ thể tích $11/10$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu lực căng dây bằng trọng lượng vật: $Mg=20\\ \\text{N}$. Khi lực căng giảm một nửa còn $10\\ \\text{N}$, piston đẩy vật M lên với lực $N=20-10=10\\ \\text{N}$ (dây không dãn nên vật M không dịch chuyển, thể tích khí ứng với $11\\ \\text{cm}$).</p><p class=\"text-base leading-relaxed my-2\">Cân bằng piston: $p_2S=p_0S+mg+N\\Rightarrow p_2=10^5+\\dfrac{10+10}{10^{-3}}=1{,}2\\cdot10^5\\ \\text{Pa}$. Ý a) sai vì $1{,}3\\cdot10^5\\ \\text{Pa}$ chỉ đạt khi lực căng giảm về $0$.</p><p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\Rightarrow T_2=300\\cdot\\dfrac{1{,}2\\cdot11}{1{,}1\\cdot10}=360\\ \\text{K}=87\\ ^\\circ\\text{C}$. Ý b) đúng.</p>"
+  }
+ },
+ {
+  "id": 673889,
+  "ket_luan": "sua",
+  "ly_do": "Hình vẽ BC là đoạn thẳng (không phải đường đẳng nhiệt): C(3V0;3p0), B(V0;9p0), BC: p=12p0−3p0V/V0, pV max=12p0V0 tại V=2V0 nên Tmax=12·250=3000 K (không phải T_B=2250 K).",
+  "moi": {
+   "answer": "3000",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường thẳng AC đi qua gốc O nên $p\\sim V$: A$(V_0;p_0)$, C có $V=3V_0$ nên $p_C=3p_0$. Hai điểm B, C cùng nhiệt độ nên $p_BV_0=3p_0\\cdot3V_0\\Rightarrow p_B=9p_0$, $T_B=T_C=9T_0=2250\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Trên hình, B và C được nối bằng đoạn thẳng chứ không phải đường đẳng nhiệt: $p=12p_0-\\dfrac{3p_0}{V_0}V$. Một mol khí: $T=\\dfrac{pV}{R}=\\dfrac{1}{R}\\left(12p_0V-\\dfrac{3p_0}{V_0}V^2\\right)$, đạt cực đại tại $V=2V_0$ (nằm trong đoạn BC).</p><p class=\"text-base leading-relaxed my-2\">$T_{max}=\\dfrac{12p_0V_0}{R}=12T_0=12\\cdot250=3000\\ \\text{K}$, lớn hơn nhiệt độ tại A, B, C. Đáp số: 3000 K.</p>"
+  }
+ },
+ {
+  "id": 1475803,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ý a) và c) mất giá trị nhiệt độ trong chữ; ảnh ghi ℓ=100 cm trái đề l=10 cm. Giá trị trong c) (ý sai) không suy ra được: tìm được 27 °C cho a) và Tmax=312,5 K nhưng không biết c) nêu số nào."
+ },
+ {
+  "id": 1478393,
+  "ket_luan": "giu",
+  "ly_do": "p=p0+F/S với F là lực lò xo lúc M bắt đầu trượt =μMg=10 N, không phụ thuộc trạng thái ban đầu của lò xo: p=1e5+10/25e-4=1,04e5 Pa=104 kPa. Hình đủ (xi lanh nằm ngang, M ngoài, khí bên phải)."
+ },
+ {
+  "id": 1478394,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đáp 390 K cần p1=p0 và Δl=10 cm, tức lò xo ban đầu không biến dạng; đề và hình không nêu. Đề nghị thêm \"ban đầu lò xo không biến dạng\" (khi đó T2=300·104·50/(100·40)=390 K đúng) hoặc ẩn."
+ },
+ {
+  "id": 1478645,
+  "ket_luan": "sua",
+  "ly_do": "Khoá 312 đúng (T=300·105961·25,5/(104000·25)=311,8). Chỉ sửa lời giải: bỏ \"(câu trước)\", thêm bước p_t=100 kPa từ p_t·26=p_d·25 và p_d−p_t=mg/S=4000 Pa.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai phần khí có cùng số mol và cùng nhiệt độ $300\\ \\text{K}$ nên $p_tV_t=p_dV_d$, tức $p_t\\cdot26=p_d\\cdot25$ (cột khí trên dài $51-25=26\\ \\text{cm}$, piston mỏng).</p><p class=\"text-base leading-relaxed my-2\">Piston cân bằng: $p_d-p_t=\\dfrac{mg}{S}=\\dfrac{10}{25\\cdot10^{-4}}=4000\\ \\text{Pa}$. Giải hệ ra $p_t=100\\ \\text{kPa}$, $p_d=104\\ \\text{kPa}$.</p><p class=\"text-base leading-relaxed my-2\">Piston ở chính giữa thì mỗi cột dài $25{,}5\\ \\text{cm}$. Khí phía trên đẳng nhiệt: $p_t'=\\dfrac{100000\\cdot26}{25{,}5}\\approx101961\\ \\text{Pa}$; piston cân bằng: $p_d'=p_t'+4000\\approx105961\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Khí phía dưới: $T_d'=300\\cdot\\dfrac{105961\\cdot25{,}5}{104000\\cdot25}\\approx312\\ \\text{K}$. Đáp số: 312 K.</p>"
+  }
+ },
+ {
+  "id": 1478787,
+  "ket_luan": "sua",
+  "ly_do": "Hai lần giải đều ra N=450: pV=nRT ⇒ 12·50/360=(50+N)/300 ⇒ 50+N=500 ⇒ N=450 (khoá 405 sai). Bỏ ảnh công thức có watermark trong lời giải.",
+  "moi": {
+   "answer": "450",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ khí quyển và khí bơm vào: $T_0=300\\ \\text{K}$. Khi van bắt đầu mở: $p=12\\ \\text{atm}$, $V_b=50\\ \\text{lít}$, $T=87+273=360\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Số mol khí có sẵn trong bình: $n_0=\\dfrac{p_0V_b}{RT_0}=\\dfrac{1\\cdot50}{300R}$. Sau $N$ chu trình bơm thêm $\\Delta n=N\\dfrac{p_0v_0}{RT_0}=\\dfrac{N\\cdot1}{300R}$, nên $n=\\dfrac{50+N}{300R}$.</p><p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khi van mở: $pV_b=nRT\\Rightarrow\\dfrac{12\\cdot50}{360}=\\dfrac{50+N}{300}\\Rightarrow50+N=500$.</p><p class=\"text-base leading-relaxed my-2\">$N=450$ chu trình. Đáp số: 450.</p>"
+  }
+ },
+ {
+  "id": 1479146,
+  "ket_luan": "sua",
+  "ly_do": "Khoá 5,9 đúng: n=1,4e23/6,022e23=0,2325 mol; V=nRT/p=0,2325·8,314·310/101000=5,9e-3 m³=5,9 lít. Chỉ xoá đoạn thừa của câu khác (\"Một dây dẫn thẳng… 106 A\").",
+  "moi": {
+   "question": "Thông thường, phổi của một người trưởng thành có thể tích khoảng 5,7 lít. Biết không khí trong phổi có áp suất bằng áp suất khí quyển (101 kPa) và nhiệt độ là 37 °C. Giả sử số phân tử khí oxygen chiếm 21% số phân tử không khí có trong phổi.<br>Khi người đó hít sâu, giả sử không khí trong phổi có 1,4.10<sup>23</sup> phân tử. Dung tích phổi khi đó là bao nhiêu lít (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 1493697,
+  "ket_luan": "sua",
+  "ly_do": "Hình: (4)→(1) thẳng qua O nên V1=V4; 1→2 đẳng áp 2p0, T0→2T0: A=nR(T2−T1)=0,25·8,31·300=623 J≈0,6 kJ (khoá 1,2 coi V1=V0, sai). Sửa chữ \"giai đoạn 2, 1 đến 2\".",
+  "moi": {
+   "question": "Có 1 g khí Heli thực hiện một chu trình 1-2-3-4-1 được biểu diễn trên giản đồ P - T. Cho $p_0$ = 1,38.10<sup>5</sup> Pa, $T_0$ = 300 K. Công mà khí thực hiện trong giai đoạn từ 1 đến 2 là bao nhiêu kJ (làm tròn kết quả đến chữ số phần mười)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224407931-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:200.9px;height:auto\" />",
+   "answer": "0,6",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình $1\\to2$ nằm ngang trên giản đồ $p-T$ nên là đẳng áp với $p_1=p_2=2p_0$ và $T_1=T_0$, $T_2=2T_0$.</p><p class=\"text-base leading-relaxed my-2\">Số mol khí heli: $n=\\dfrac{m}{\\mu}=\\dfrac{1}{4}=0{,}25\\ \\text{mol}$.</p><p class=\"text-base leading-relaxed my-2\">Công khí thực hiện: $A_{12}=p_1(V_2-V_1)=nR(T_2-T_1)=0{,}25\\cdot8{,}31\\cdot300\\approx623\\ \\text{J}\\approx0{,}6\\ \\text{kJ}$. Đáp số: 0,6 kJ.</p>"
+  }
+ },
+ {
+  "id": 1494107,
+  "ket_luan": "giu",
+  "ly_do": "Giải lại trên hình V–T: V1+V3=4, V3=3 l, V1=1 l; p3=p1 (a sai); p2=450R lớn nhất (b đúng); Tmax=600 K (c đúng); A=300R≈2493 J ≠112,2 J (d sai). Khoá đúng; lời giải có ảnh watermark nhưng không sai."
+ },
+ {
+  "id": 8138,
+  "ket_luan": "giu",
+  "ly_do": "Hiểu \"pittông cách nhiệt\", khí bên phải không được nung nên giữ 27 °C: p đều, T=300·53/47=338,3 K=65,3 °C. Chỉ cách hiểu này giải được và khớp đúng một phương án A."
+ },
+ {
+  "id": 8139,
+  "ket_luan": "giu",
+  "ly_do": "p1=8,31·400/0,04=0,83e5 Pa, p3=8,31·200/0,01=1,66e5 Pa đúng khoá A. Hình sơ đồ minh hoạ có ghi rõ số liệu từng điểm nên lệch hoành độ điểm 2/4 không ảnh hưởng đáp án."
+ },
+ {
+  "id": 8183,
+  "ket_luan": "hoi_thay",
+  "ly_do": "μX=28·(4/7)(326/300)(5,11/4,4)≈20,2 g/mol (neon), không phải H2 và không có trong phương án; đề còn cụm \"theo đề gốc\" lộ đáp án. Không sửa được bằng chữ; đề nghị ẩn."
+ },
+ {
+  "id": 8185,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề không cho áp suất hơi bão hoà/dữ kiện sau nung; 305 g/m³ chỉ ra khi tra bảng khối lượng riêng hơi nước bão hoà ở 82 °C. Không suy ra được từ đề; đề nghị ẩn hoặc thêm bảng."
+ },
+ {
+  "id": 8203,
+  "ket_luan": "hoi_thay",
+  "ly_do": "0,5 g cho T≈3,5e5 K (vô lý); 79 °C chỉ khi m=0,5 kg và R=0,084 at·l/(mol·K) (R=0,082 ra 87 °C, SI ra 76 °C). Cần quyết: sửa 0,5 kg + cho R=0,084, hay ẩn."
+ },
+ {
+  "id": 8204,
+  "ket_luan": "hoi_thay",
+  "ly_do": "μX=2·(8/4)(44,4/5)(300/326)≈32,7 g/mol: làm tròn là 33, khoá 32 (oxygen) chỉ đúng khi \"xấp xỉ\". Đề nghị thêm yêu cầu làm tròn + đổi số liệu cho ra đúng 32, hoặc ẩn."
+ },
+ {
+  "id": 457603,
+  "ket_luan": "giu",
+  "ly_do": "a) Đ (2NaN3→3N2); b) S (100/65=1,54 mol<2,7); c) Đ (1,5·1,538·28=64,6 g); d) p=2,308·8,314·303/0,048=1,21e5 Pa≠2,1e5 nên S. Khoá khớp; bối cảnh hoá-lí là kiểu đề thật, giữ."
+ },
+ {
+  "id": 579734,
+  "ket_luan": "giu",
+  "ly_do": "a) 760/920 mmHg Đ; b) 760(120+30t)=920·380 ⇒ t=11,3 s≠9 S; c) Δn=101325·340e-6/(8,31·300)=0,0138 mol Đ; d) 3kT/2=6,21e-21 J Đ. Khoá đúng; huyết áp 118/78 chỉ là dữ kiện nhiễu hợp lý."
+ },
+ {
+  "id": 619493,
+  "ket_luan": "sua",
+  "ly_do": "Với V=40 l: p1 tính ra 1,36e7≠1,2e7 và T2 ra −27 °C: dữ kiện mâu thuẫn. Bỏ \"40 lít\" (thừa): p2/p1=(m2/m1)(T2/T1) ⇒ 0,4=(3/7)(T2/300) ⇒ T2=280 K=7 °C, giữ khoá D.",
+  "moi": {
+   "question": "Một bình oxygen y tế chứa 7 kg khí oxygen. Trước khi sử dụng, khí trong bình có áp suất  $1,2.10^7 Pa$  và nhiệt độ  $27^{^{\\circ}}C$ . Sau khi bệnh nhân tiêu thụ 4 kg khí oxygen trong bình thì áp suất khí trở thành  $4,8\\cdot 10^6 Pa$ . Khi đó, nhiệt độ của khí trong bình là"
+  }
+ },
+ {
+  "id": 1476130,
+  "ket_luan": "giu",
+  "ly_do": "Giải lại: a) ô rộng 20 K, nửa ô ΔT=±10 K Đ; b) Δp cỡ 1e4–2e4 Pa nên ±4e4 Pa S; c) p=nRT/V S; d) n=2e5·7e-3/(8,31·300)=0,56 mol≠0,32 S. Khoá đúng; chi tiết 7,26 L trên hình minh hoạ và Δp trong lời giải chỉ là nhỏ."
+ },
+ {
+  "id": 438609,
+  "ket_luan": "sua",
+  "ly_do": "μ=2,4e7 cm⁻³=2,4e13 m⁻³; p=μkT=2,4e13·1,38e-23·302≈1,0e-7 Pa; p/p0=1e-12 ⇒ x=−12 (khoá −24 sai do tính nhầm số mũ).",
+  "moi": {
+   "answer": "-12",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi mật độ phân tử: $\\mu=2{,}4\\cdot10^{7}\\ \\text{cm}^{-3}=2{,}4\\cdot10^{7}\\cdot10^{6}=2{,}4\\cdot10^{13}\\ \\text{m}^{-3}$; nhiệt độ $T=29+273=302\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Áp suất khí: $p=\\mu kT=2{,}4\\cdot10^{13}\\cdot1{,}38\\cdot10^{-23}\\cdot302\\approx1{,}0\\cdot10^{-7}\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số $\\dfrac{p}{p_0}=\\dfrac{1{,}0\\cdot10^{-7}}{10^{5}}=10^{-12}$ nên $x=-12$. Đáp số: -12.</p>"
+  }
+ },
+ {
+  "id": 8318,
+  "ket_luan": "hoi_thay",
+  "ly_do": "v∝√T: 1760·√(1273/273)=3800,5 (≈3801 với T=t+273) còn 3799,7≈3800 với 273,15; \"làm tròn số nguyên\" cho hai đáp số khác nhau. Đề nghị thêm \"lấy T=t+273\" và đổi khoá 3801, hoặc yêu cầu làm tròn hàng chục."
+ },
+ {
+  "id": 425173,
+  "ket_luan": "giu",
+  "ly_do": "a) 400 K Đ; b) 1,5·1,38e-23·400=8,3e-21 J Đ; c) sai đơn vị K/J S; d) m2/m1=0,5·400/300=2/3, thoát 1 kg ⇒ m1=3 kg, vỏ 2 kg, Q=2·850·100=1,7e5 J Đ theo giả thiết đề (vỏ cùng nhiệt độ khí). Giữ."
+ },
+ {
+  "id": 431384,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề cụt, không có p, V, T. Từ lời giải: p=3 atm, V=5 lít, T=300 K, Ed=1,5pV=1,5·3·101,3e3·5e-3=2279,25 J khớp D. Cần thầy xác nhận và cho thêm dữ kiện này vào đề (hoặc ẩn)."
+ },
+ {
+  "id": 457125,
+  "ket_luan": "sua",
+  "ly_do": "Khoá 2 đúng: v=√(3·8,31·300/0,028)=517 m/s; p=m·v=(0,028/6,02e23)·517=2,4e-23 kg·m/s. Gỡ đoạn thừa của câu khác (bánh xe quay + ảnh hình 6, không liên quan).",
+  "moi": {
+   "question": "Ở nhiệt độ phòng 27°C, các phân tử khí chuyển động hỗn loạn không ngừng. Biết khối lượng mol của Nitrogen ($N_2$) là 28 g/mol. Động lượng trung bình của một phân tử khí Nitrogen là a.10<sup>−23</sup> kg.m/s. Xác định giá trị a (làm tròn kết quả đến chữ số hàng đơn vị)."
+  }
+ },
+ {
+  "id": 458072,
+  "ket_luan": "sua",
+  "ly_do": "Khoá C đúng (Wđ=3kT/2 tỉ lệ thuận T). Gỡ đoạn thừa \"Dùng thông tin… câu 8 và câu 9\" kèm ảnh bếp hâm cà phê không liên quan.",
+  "moi": {
+   "question": "Theo mô hình động học phân tử của chất khí, động năng tịnh tiến trung bình của một phân tử khí lí tưởng"
+  }
+ },
+ {
+  "id": 600500,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình ghi p=6 và 3 (không đơn vị), V=8 m³; V1=V3=4 m³. Khoá C (2,99e-18 J) chỉ đúng khi p tính bằng 10^5 Pa, đơn vị p thiếu trên hình. Đề nghị bổ sung \"(10^5 Pa)\" vào trục p."
+ },
+ {
+  "id": 614500,
+  "ket_luan": "sua",
+  "ly_do": "v_cqp ∝ √T: √(1200/300)=2 ⇒ tăng gấp đôi (B); khoá D \"giảm 2 lần\" sai. Sửa khoá sang B, lời giải sửa công thức gõ sai.",
+  "moi": {
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương: $\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3RT}{M}}$, tỉ lệ với $\\sqrt{T}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$, $T_2=927+273=1200\\ \\text{K}$ nên $\\dfrac{\\sqrt{\\overline{v_2^2}}}{\\sqrt{\\overline{v_1^2}}}=\\sqrt{\\dfrac{1200}{300}}=2$: tốc độ căn quân phương tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — tăng bốn lần ứng với $T$ tăng 16 lần; C, D — nhiệt độ tăng nên tốc độ không thể giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 666580,
+  "ket_luan": "sua",
+  "ly_do": "T=1,6e-19/(1,5·1,38e-23)=1,6e-19/2,07e-23=7729,5≈7729 K; khoá 77,2 lệch 100 lần (và trái yêu cầu làm tròn hàng đơn vị).",
+  "moi": {
+   "answer": "7729",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của phân tử khí lí tưởng: $\\overline{W_d}=\\dfrac32kT$, với $\\overline{W_d}=1{,}0\\ \\text{eV}=1{,}6\\cdot10^{-19}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\overline{W_d}}{3k}=\\dfrac{1{,}6\\cdot10^{-19}}{1{,}5\\cdot1{,}38\\cdot10^{-23}}=\\dfrac{1{,}6\\cdot10^{-19}}{2{,}07\\cdot10^{-23}}\\approx7729\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7729 K.</p>"
+  }
+ },
+ {
+  "id": 673504,
+  "ket_luan": "sua",
+  "ly_do": "Hình: cùng V, T=30 °C, p=160123 Pa nên nA=nB. Khí oxygen là phân tử O2 (M=32 g/mol) lớn hơn Ne (20 g/mol): mB/mA=20/32<1 nên ý d) Sai (khoá Đ dùng nhầm M=16). Bỏ ghi chú nội bộ.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Các phân tử khí ở hai bình chuyển động hỗn loạn, không ngừng.",
+     "answer": true
+    },
+    {
+     "text": "Số phân tử trong bình B nhỏ hơn số phân tử trong bình A",
+     "answer": false
+    },
+    {
+     "text": "Động năng tịnh tiến trung bình của các phân tử ở hai bình có giá trị bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng khí ở bình B lớn hơn ở bình A",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bình cùng thể tích, cùng nhiệt độ $30\\ ^\\circ\\text{C}$ và cùng áp suất $160123\\ \\text{Pa}$, theo $pV=nRT$ thì số mol khí hai bình bằng nhau: $n_A=n_B$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Các phân tử khí ở cả hai bình đều chuyển động hỗn loạn, không ngừng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n_A=n_B$ nên số phân tử $N=nN_A$ ở hai bình bằng nhau, không phải bình B nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Động năng tịnh tiến trung bình $\\overline{W_d}=\\dfrac32kT$ chỉ phụ thuộc nhiệt độ, hai bình cùng nhiệt độ nên bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khí oxygen gồm phân tử $O_2$ nên $M_{O_2}=2\\cdot16=32\\ \\text{g/mol}$, còn neon là khí đơn nguyên tử $M_{Ne}=20\\ \\text{g/mol}$. Với $m=nM$ và $n_A=n_B$: $\\dfrac{m_B}{m_A}=\\dfrac{20}{32}<1$, khối lượng khí ở bình B nhỏ hơn ở bình A.</p>"
+  }
+ },
+ {
+  "id": 1478951,
+  "ket_luan": "giu",
+  "ly_do": "Hiểu là độ lớn động lượng p=m·v: m=0,028/6,02e23=4,65e-26 kg; v_cqp=√(3·8,31·300/0,028)=517 m/s ⇒ p=2,4e-23 (v̄=476 m/s cho 2,2e-23): cả hai đều a=2. Khoá đúng."
+ },
+ {
+  "id": 1481277,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Câu con mất đề chung (không có p, V). Lời giải gợi p=3 atm, V=5 lít: Ed=1,5pV=1,5·3·101,3e3·5e-3=2279,25 J khớp D. Cần thầy quyết gắn lại dữ kiện \"bình 5 lít, 3 atm\" vào đề hay ẩn (trùng 431384)."
+ },
+ {
+  "id": 571975,
+  "ket_luan": "sua",
+  "ly_do": "Khí lí tưởng: chất điểm, chuyển động không ngừng, không tương tác trừ lúc va chạm ⇒ đáp án A (khoá C sai, lời giải tự mâu thuẫn). Câu trùng 575025 (đáp án D), có thể ẩn riêng.",
+  "moi": {
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo mô hình khí lí tưởng, các phân tử được xem như chất điểm, chuyển động hỗn loạn không ngừng và không có lực tương tác với nhau (trừ khi va chạm).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, D — phân tử khí lí tưởng không tương tác hút hay đẩy; C — thiếu tính chất chất điểm và vẫn nêu tương tác hút hoặc đẩy.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 672125,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề chỉ nói nhận nhiệt Q và khí thực hiện công A: Q=ΔU+A không buộc ΔU>0; nếu đẳng nhiệt thì C đúng, D chỉ đúng khi Q>A. Hai đáp án có thể đúng. Đề nghị thêm \"Q lớn hơn công A\" (giữ D) hoặc ẩn; cũng sửa \"khối khi\", \"khí tăng\"."
+ },
+ {
+  "id": 523814,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có dụng cụ, không có bảng số liệu; ý b), c) dùng p=1e5 Pa, V=3 mL chỉ có trong lời giải (c: T=pV/nR=240,7 K, nhưng đề ghi \"khoảng 301 K\" nên số liệu có thể sai). Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 601550,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có dụng cụ, không có bảng p–T; ý b), d) chỉ giải được nhờ số trong lời giải (1060 kPa/300 K, 1090 kPa/310 K, hệ số 3 kPa/K mâu thuẫn p/T=3,5). Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 619509,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có dụng cụ, không có bảng (p·V: 1,3·15; 1·20; 0,8·25; 0,6·30; 0,5·35 trong lời giải cho TB 19 bar.ml). Đề nghị dựng bảng từ số này vào đề hoặc chép bảng gốc."
+ },
+ {
+  "id": 648302,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có dụng cụ, không có bảng số liệu; ý b) (65,3→27,3 °C giảm 0,13 bar) không kiểm được, lời giải cụt ở \"Xử lý số liệu:\". Cần thầy bổ sung bảng."
+ },
+ {
+  "id": 651018,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có dụng cụ, không có bảng 5 lần đo; nếu pV TB=22,948 bar·cm³ thì pV/T=2,2948/296,5=7,7e-3 (x=7,7) chứ không phải 7,3. Cần bảng gốc để chốt."
+ },
+ {
+  "id": 652266,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề hỏi trình tự các bước (a)–(e) nhưng danh sách bước không có trong đề hay hình; không kiểm được phương án. Cần thầy bổ sung danh sách bước (hoặc ẩn)."
+ },
+ {
+  "id": 658085,
+  "ket_luan": "sua",
+  "ly_do": "pAr=3p/5, pH2=2p/5 ⇒ nAr:nH2=3:2 ⇒ mH2/mAr=(2·2)/(3·40)=1/30≈0,03; khoá 0,33 sai (lời giải ghi nhầm 1/30=0,33). Sửa khoá và thêm bước cuối.",
+  "moi": {
+   "answer": "0,03",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $p=p_{Ar}+p_{H_2}$ (1). Sau khi $H_2$ khuếch tán sang phần chân không có thể tích bằng phần bên trái, nhiệt độ không đổi nên thể tích $H_2$ tăng 2 lần và $p_{H_2}'=\\dfrac{p_{H_2}}{2}$; argon không qua được vách nên $p_{Ar}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$p'=p_{Ar}+\\dfrac{p_{H_2}}{2}=\\dfrac45p$ (2). Lấy (1) trừ (2): $\\dfrac{p_{H_2}}{2}=\\dfrac p5\\Rightarrow p_{H_2}=\\dfrac25p$, $p_{Ar}=\\dfrac35p$.</p><p class=\"text-base leading-relaxed my-2\">Cùng thể tích, cùng nhiệt độ nên $\\dfrac{n_{Ar}}{n_{H_2}}=\\dfrac{p_{Ar}}{p_{H_2}}=\\dfrac32$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số khối lượng: $\\dfrac{m_{H_2}}{m_{Ar}}=\\dfrac{n_{H_2}M_{H_2}}{n_{Ar}M_{Ar}}=\\dfrac{2\\cdot2}{3\\cdot40}=\\dfrac1{30}\\approx0{,}03$. Đáp số: 0,03.</p>"
+  }
+ },
+ {
+  "id": 669941,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh chỉ có sơ đồ dụng cụ, không có bảng p–T mà b), c), d) dựa vào (từ lời giải: p/T≈330 Pa/K, n≈0,08 mol, T2/T1=318/303). Cần thầy bổ sung bảng gốc."
+ },
+ {
+  "id": 673137,
+  "ket_luan": "giu",
+  "ly_do": "Bước đầu của quy trình chuẩn bị là bôi trơn pit-tông để di chuyển tự do; B, D (nhúng, đo nhiệt) là bước sau, C vô nghĩa. Một đáp án hợp lý, giữ."
+ },
+ {
+  "id": 674022,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ý d) nói TB pV=148,7 nhưng đề/hình không có bảng số liệu (lời giải: 130·1,14…110·1,35 ⇒ 147,8, nên d sai). Cần thầy bổ sung bảng vào đề."
+ },
+ {
+  "id": 1480060,
+  "ket_luan": "giu",
+  "ly_do": "Boyle: 10·0,5=5 lít ở 100 kPa nén vào 2 lít ⇒ p=100·5/2=250 kPa. Đoạn núi Thần Đinh và ảnh là bối cảnh thực, không sai."
+ },
+ {
+  "id": 568456,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Khoá 204 °C (T=3250/6,8092=477,3 K) cần giả thiết bình cách nhiệt, đề không nêu; còn ghi \"chia đôi\" trái V1=1 m³, V2=3 m³. Đề nghị thêm \"bình cách nhiệt\" và đổi \"chia thành hai ngăn\", hoặc ẩn."
+ },
+ {
+  "id": 571989,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề nhắc \"bảng dưới đây\" nhưng ảnh chỉ có sơ đồ dụng cụ. Từ lời giải: t=28;42;58;75;85 °C, p=1,00–1,20·10^5 Pa, p/T≈333 Pa/K, n≈0,08 mol. Cần thầy bổ sung bảng gốc."
+ },
+ {
+  "id": 600499,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Câu dẫn thiếu hẳn dữ kiện (người đó, 25 °C/10^5 Pa mặt đất, 79,8 kPa/13 °C trên núi, 200/129 L); phương án D thiếu đơn vị. Có vẻ tách khỏi câu chùm; cần đề gốc hoặc ẩn."
+ },
+ {
+  "id": 673122,
+  "ket_luan": "sua",
+  "ly_do": "Ý d) vẫn Sai nhưng lời giải sai kiểu tính. Khối lượng khí cố định, đẳng áp nên V∝T; bay lên khi ρ0·V′=82+390,85=472,85 kg ⇒ V′=378 m³ ⇒ T=300·378/336≈337,5 K ≠ 338,79 K. Viết lại lời giải ý d).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khí cầu bay lên nhờ lực đẩy Archimedes của khí quyển tác dụng lên khí cầu lớn hơn trọng lực của khí cầu.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $pV=\\dfrac mMRT\\Rightarrow m=\\dfrac{pVM}{RT}=\\dfrac{10^5\\cdot336\\cdot29\\cdot10^{-3}}{8{,}31\\cdot300}\\approx390{,}85\\ \\text{kg}\\approx391\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\rho_0=\\dfrac{pM}{RT_0}=\\dfrac{10^5\\cdot29\\cdot10^{-3}}{8{,}31\\cdot279}\\approx1{,}25\\ \\text{kg/m}^3=1{,}25\\ \\text{g/lít}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khối lượng khí trong khí cầu không đổi và quá trình đẳng áp nên $V\\sim T$. Khí cầu bắt đầu bay lên khi lực đẩy bằng trọng lượng: $\\rho_0V'=82+390{,}85=472{,}85\\ \\text{kg}\\Rightarrow V'\\approx378\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$T'=T\\cdot\\dfrac{V'}{V}=300\\cdot\\dfrac{378}{336}\\approx337{,}5\\ \\text{K}$, khác $338{,}79\\ \\text{K}$ nên ý d) sai.</p>"
+  }
+ },
+ {
+  "id": 673284,
+  "ket_luan": "sua",
+  "ly_do": "Khoá Đ S S Đ đúng: n=2,5e5·1,2/(8,31·278)=129,9 mol/lốp ⇒ 519 mol≠619; p2=2,5·315/278=2,83 bar≠28; ΔWđ=1,5·1,38e-23·37=7,66e-22 J=76,59e-23 J. Chỉ sửa lời giải: bỏ ghi chú nội bộ \"đề gốc… cần thầy xem lại\".",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Áp suất khí lên thành lốp do các phân tử khí chuyển động nhiệt va chạm vào thành lốp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Mỗi lốp: $n=\\dfrac{pV}{RT}=\\dfrac{2{,}5\\cdot10^5\\cdot1{,}2}{8{,}31\\cdot278}\\approx129{,}9\\ \\text{mol}$, bốn lốp có $n\\approx519\\ \\text{mol}$, không phải 619 mol.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thể tích không đổi: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}\\Rightarrow p_2=2{,}5\\cdot\\dfrac{315}{278}\\approx2{,}83\\ \\text{bar}$, không phải 28 bar.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Delta T=315-278=37\\ \\text{K}$ nên $\\Delta\\overline{W_d}=\\dfrac32k\\Delta T=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot37\\approx76{,}59\\cdot10^{-23}\\ \\text{J}$.</p>"
+  }
+ },
+ {
+  "id": 673891,
+  "ket_luan": "giu",
+  "ly_do": "Giải lại: pA'=1,2e5·50/60=1,0e5, pB'=1,2e5·30/20=1,8e5; (pB'−pA')S+2kx=800+2=802 N=mω²r, r=0,2 m ⇒ ω²=10025 ⇒ ω≈100 rad/s. Khoá đúng (bài khó, giữ)."
+ },
+ {
+  "id": 673906,
+  "ket_luan": "sua",
+  "ly_do": "pV/T không đổi: B (p giảm, V giảm, T tăng) cũng không thể xảy ra như C ⇒ hai đáp án \"không thể\". Sửa B thành \"p thấp hơn, V nhỏ hơn, T thấp hơn\" (có thể xảy ra), giữ khoá C.",
+  "moi": {
+   "options": [
+    "áp suất cao hơn, thể tích lớn hơn, nhiệt độ cao hơn.",
+    "áp suất thấp hơn, thể tích nhỏ hơn, nhiệt độ thấp hơn.",
+    "áp suất cao hơn, thể tích lớn hơn, nhiệt độ thấp hơn.",
+    "áp suất không đổi, thể tích lớn hơn, nhiệt độ cao hơn."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một lượng khí xác định, $\\dfrac{pV}{T}$ không đổi giữa hai trạng thái.</p><p class=\"text-base leading-relaxed my-2\">Trường hợp C: $p$ tăng, $V$ tăng thì $pV$ tăng, nhưng $T$ lại giảm nên $\\dfrac{pV}{T}$ tăng, trái với phương trình trạng thái; do đó C không thể xảy ra.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — $p$, $V$, $T$ cùng tăng vẫn có thể giữ $\\dfrac{pV}{T}$ không đổi; B — $p$, $V$, $T$ cùng giảm cũng có thể; D — $p$ không đổi, $V$ tăng thì $T$ tăng theo (quá trình đẳng áp).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1559503,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề mất phần đầu: không nêu cylinder I chứa khí gì, V1, p1 nên không giải được 2,65e5 Pa; ảnh trong lời giải chỉ là công thức chép từ web. Cần thầy bổ sung dữ kiện cylinder I hoặc ẩn."
+ },
+ {
+  "id": 714,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình ống dây (+ bên phải, − bên trái) không đọc rõ chiều quấn nên không suy ra chiều B bằng quy tắc nắm tay phải; đáp án A \"trái qua phải\" chưa kiểm được. Cần thầy xác nhận chiều quấn hoặc vẽ lại hình."
+ },
+ {
+  "id": 580303,
+  "ket_luan": "sua",
+  "ly_do": "A, B, D đúng chắc chắn nên C (\"chỉ là đường cong khép kín\") là phát biểu sai theo khoá; lời giải đang trích phương án khác (\"đường hở… cực Nam\") không có trong câu. Chỉ viết lại lời giải.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phát biểu sai là C.</p><p class=\"text-base leading-relaxed my-2\">A đúng: qua mỗi điểm trong không gian chỉ vẽ được một đường sức từ, các đường sức không cắt nhau.</p><p class=\"text-base leading-relaxed my-2\">B đúng: cảm ứng từ đặc trưng cho từ trường về phương diện tác dụng lực.</p><p class=\"text-base leading-relaxed my-2\">D đúng: cảm ứng từ $\\vec B$ là đại lượng vectơ, có hướng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C — đường sức từ khép kín khi xét toàn bộ từ trường (ngoài nam châm đi từ cực Bắc sang cực Nam, trong nam châm đi từ cực Nam sang cực Bắc) nhưng từ \"chỉ là\" khẳng định tuyệt đối, không đúng với các đường sức vẽ trong vùng từ trường đều (đường thẳng song song) hay các đường sức vô hạn hai đầu, nên phát biểu này sai. Chọn C.</p>"
+  }
+ },
+ {
+  "id": 673575,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình từ phổ cho thấy mạt sắt cả ngoài ống dây nên D \"mọi điểm xung quanh ống dây\" cũng đúng vật lí; lời giải nói \"mạnh nhất\". Đề nghị đổi câu hỏi thành \"từ trường mạnh nhất ở\" (giữ C) hoặc ẩn."
+ },
+ {
+  "id": 653,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh bt-c08 có 4 cặp kim không ghi nhãn \"Hình 1–4\"; chỉ cặp hàng trên bên trái có hai N cùng chỉ Bắc (đúng nếu đánh số theo thứ tự đọc). Cần thầy thêm nhãn vào ảnh hoặc ẩn."
+ },
+ {
+  "id": 396509,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề mất bối cảnh: không cho góc lệch ban đầu 51° (chỉ trong lời giải); đáp số 68° là góc lệch mới so với Bắc–Nam, còn \"quay một góc\" thì là 17°. Cần câu dẫn gốc hoặc ẩn."
+ },
+ {
+  "id": 457991,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề dính dữ kiện câu khác (dây MNO, Biết α=40) và hình thừa; lời giải của câu nam châm điện khác; hình mạch trùng câu 457482, chiều quấn không đọc rõ để kiểm khoá C. Đề nghị ẩn vì trùng 457482."
+ },
+ {
+  "id": 459740,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình không ghi nhãn A, B nên A, B không xác định được; chỉ D (ngắt dòng điện sắt non mất từ tính) chắc chắn sai. Cần thầy thêm nhãn A, B vào hình (đầu kẹp ghim là A?) hoặc ẩn."
+ },
+ {
+  "id": 602336,
+  "ket_luan": "sua",
+  "ly_do": "Hình a: (4),(5) cùng chiều (trái→phải) nên hút; từ trường của (4) tại A (dưới (4)) hướng vào trong (b Đ); hình b ngược chiều nên đẩy (c S). Ý d) chỉ rõ \"Ở Hình a\" (khoá S giữ), sửa chính tả \"Lục từ\" và lời giải.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tương tác giữa hai dòng điện (4), (5) là tương tác từ.",
+     "answer": true
+    },
+    {
+     "text": "Từ trường do dòng điện (4) gây ra tại A có phương vuông góc mặt phẳng chứa các dây dẫn, chiều hướng vào trong mặt phẳng hình vẽ.",
+     "answer": true
+    },
+    {
+     "text": "Bố trí thí nghiệm như Hình b. Lực từ tác dụng làm cho hai dòng điện (4) và (5) bị hút vào.",
+     "answer": false
+    },
+    {
+     "text": "Ở Hình a, lực từ do dòng điện (4) tác dụng lên dòng điện (5) làm cho dòng điện (5) bị đẩy ra.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tương tác giữa hai dòng điện (4), (5) là tương tác từ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ở Hình a, dòng điện chạy qua dây (4) theo chiều từ trái sang phải. Áp dụng quy tắc bàn tay phải, từ trường do dòng điện (4) gây ra tại A (phía dưới dây (4)) có phương vuông góc với mặt phẳng hình vẽ và hướng vào trong.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở Hình b, dòng điện chạy qua các dây (4) và (5) ngược chiều nhau nên lực từ giữa chúng là lực đẩy, không phải lực hút.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ở Hình a, dòng điện chạy qua các dây (4) và (5) cùng chiều nhau nên lực từ giữa chúng là lực hút, dây (5) không bị đẩy ra.</p>"
+  }
+ },
+ {
+  "id": 627470,
+  "ket_luan": "giu",
+  "ly_do": "Hình: cực + ở bên trái, dây dẫn trái vào ống tại mép dưới và ra ở mép trên bên phải ⇒ dòng ở mặt trước đi lên, B trong ống hướng sang trái, đầu phải là cực Nam, hút cực N của kim: khoá C đúng."
+ },
+ {
+  "id": 669990,
+  "ket_luan": "sua",
+  "ly_do": "B của dây thẳng dài phụ thuộc I, r và môi trường (μ), không phụ thuộc bản chất dây dẫn ⇒ đáp án C (khoá B sai, lời giải tự nói \"không phụ thuộc bản chất dây\").",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cảm ứng từ của dòng điện thẳng dài: $B=2\\cdot10^{-7}\\dfrac{I}{r}$ (trong chân không/không khí); trong môi trường có độ từ thẩm $\\mu$ thì $B$ nhân thêm hệ số $\\mu$.</p><p class=\"text-base leading-relaxed my-2\">Như vậy $B$ phụ thuộc cường độ dòng điện $I$, khoảng cách $r$ và môi trường xung quanh; điện trở và vật liệu làm dây chỉ ảnh hưởng đến $I$ chứ không trực tiếp quyết định $B$ khi đã biết $I$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — $B$ tỉ lệ thuận với $I$; B — $B$ phụ thuộc môi trường (độ từ thẩm); D — hình dạng dây dẫn quyết định công thức tính $B$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C: không phụ thuộc bản chất dây dẫn.</p>"
+  }
+ },
+ {
+  "id": 1475683,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình bị cắt hỏng: chỉ còn một mũi tên và hình chữ nhật đỏ, không có nam châm thẳng hay các điểm A, B, C, D nên không giải được; đề còn lỗi \"D. của Hướng\". Cần ảnh gốc hoặc ẩn."
+ },
+ {
+  "id": 1479841,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề mất biểu thức dòng pha (chỉ còn khung rỗng) và \"(ith = 0)\" lỗi. Lời giải gợi i1=8cos(100πt), i2=8cos(100πt+2π/3), i3=8cos(100πt−2π/3) cho x=0,36, nhưng không tự dựng lại; cần thầy xác nhận số liệu."
+ },
+ {
+  "id": 1549127,
+  "ket_luan": "giu",
+  "ly_do": "B∼1/r: B2=1,2·20/60=0,4 (cùng đơn vị) nên khoá A đúng về tỉ lệ; số 1,2 T phi thực tế (cần I=1,2e6 A) nhưng không sai đáp án. Có thể đổi thành μT sau."
+ },
+ {
+  "id": 394332,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình vòng dây là ảnh WMF chưa hiển thị (⟦ảnh WMF⟧), chiều dòng điện chỉ có trên hình nên không kiểm được \"chụm lại\". Cần ảnh gốc hoặc ẩn."
+ },
+ {
+  "id": 424012,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Hình MNO là ảnh WMF chưa hiển thị (⟦ảnh WMF⟧); chiều lực ở A, B chỉ kiểm được trên hình (D sai vì hai lực không cùng giá). Cần ảnh gốc hoặc ẩn."
+ },
+ {
+  "id": 456411,
+  "ket_luan": "sua",
+  "ly_do": "Hình: (2) dọc ngón giữa (dòng điện), (3) mũi tên thẳng xuống xuyên qua lòng bàn tay (cảm ứng từ), (1) dọc ngón cái (lực từ, vuông góc mặt phẳng). Kiểm: I×B hướng vào trong khớp. Đáp án D, không phải A.",
+  "moi": {
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy tắc bàn tay trái: đặt bàn tay trái sao cho các đường sức từ xuyên vào lòng bàn tay, chiều từ cổ tay đến ngón tay giữa chỉ chiều dòng điện, ngón cái choãi ra $90^\\circ$ chỉ chiều lực từ.</p><p class=\"text-base leading-relaxed my-2\">Trên hình: mũi tên (3) hướng thẳng xuống xuyên qua lòng bàn tay là chiều cảm ứng từ $\\vec B$; mũi tên (2) dọc theo ngón tay giữa là chiều dòng điện $I$; mũi tên (1) dọc theo ngón cái là chiều lực từ $\\vec F$.</p><p class=\"text-base leading-relaxed my-2\">Vậy (1), (2), (3) lần lượt là lực từ, dòng điện, cảm ứng từ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, B, C — gán sai ngón cái hoặc đường sức xuyên lòng bàn tay (ngón cái luôn chỉ lực từ, đường sức vào lòng bàn tay là cảm ứng từ). Chọn D.</p>"
+  }
+ },
+ {
+  "id": 642028,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đáp án phụ thuộc cực nam châm điện chữ U nhưng chiều quấn dây và cực nguồn trong hình không đọc rõ; lời giải tự ghi cực N ở A nhưng suy ra chiều lực không nhất quán (có thể là D). Cần thầy xác nhận chiều quấn/hình gốc."
+ },
+ {
+  "id": 1475576,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh đề chỉ là khối chữ nhật đỏ, không có dây dẫn, cực nam châm hay các điểm M, N, P, Q nên không kiểm được đáp án N. Cần ảnh gốc hoặc ẩn."
+ },
+ {
+  "id": 1479080,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ảnh đề chỉ là khối chữ nhật vàng (thiếu nam châm, dòng điện); hình trong lời giải (S trái, N phải, I vào trang) cho lực hướng lên khớp A. Đề nghị thay ảnh đề bằng hình trong lời giải."
+ },
+ {
+  "id": 1494000,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ý d) bị cắt cụt sau \"B2=40mT thì\"; từ hình a) Đ (F hướng sang phải), b) F=5·0,2·0,02=0,02 N nên khoá S, c) S đúng. Lời giải gợi d) lực tổng hợp 0,02 N; cần thầy hoàn chỉnh d) hoặc ẩn."
+ },
+ {
+  "id": 404889,
+  "ket_luan": "giu",
+  "ly_do": "Hai dòng điện cùng chiều: tương tác từ, hút nhau ⇒ C đúng; các phương án khác sai rõ (không có tương tác điện). Kiến thức tương tác hai dòng điện song song vẫn xuất hiện trong bài SGK dùng ở câu khác nên giữ."
+ },
+ {
+  "id": 453647,
+  "ket_luan": "sua",
+  "ly_do": "Hình: MN=10 cm ⟂ B, NP=8 cm hợp B 30°. a) F=1,2·10·0,1=1,2 N nên S; b) lực lên MQ hướng vào trong nên S; c) Đ; d) 1,2·10·0,08·sin30°=0,48 N Đ. Khoá giữ nguyên; viết lại lời giải đủ 4 ý.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cạnh $MN=10\\ \\text{cm}$ vuông góc với $\\vec B$; cạnh $NP=8\\ \\text{cm}$ hợp với $\\vec B$ góc $30^\\circ$ (cạnh $MQ$ song song $NP$).</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $F_{MN}=BIl\\sin90^\\circ=1{,}2\\cdot10\\cdot0{,}1\\cdot1=1{,}2\\ \\text{N}$, không phải $0{,}6\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng điện trên $MQ$ chạy từ Q về M (xuống dưới, chéo trái), $\\vec B$ hướng lên; theo quy tắc bàn tay trái lực từ hướng từ ngoài vào trong mặt phẳng trang giấy, không phải từ trong ra ngoài.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cạnh $MN$ và $PQ$ cùng dài $10\\ \\text{cm}$, đều vuông góc $\\vec B$ nên lực có cùng độ lớn $1{,}2\\ \\text{N}$; dòng điện hai cạnh ngược chiều nên hai lực ngược chiều nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $F_{NP}=BIl\\sin30^\\circ=1{,}2\\cdot10\\cdot0{,}08\\cdot0{,}5=0{,}48\\ \\text{N}$.</p>"
+  }
+ },
+ {
+  "id": 453666,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề cho BIℓ=3mg ⇒ tanα=3, α≈72°; khoá 63 và lời giải dùng tanα=2 (BIℓ=2mg). Không biết bản gốc là 2mg hay 3mg: nếu đề đúng thì khoá đổi 72, nếu 2mg thì sửa đề."
+ },
+ {
+  "id": 455422,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề cụt: không có B, I, l trong chữ, lẫn đoạn dẫn chung câu 5–6 về lò phản ứng; \"1,6.10^19 J\" mất dấu trừ. Lời giải gợi B=0,2 T, I=2,56 A, l=0,3 m nhưng không tự dựng lại; cần đề gốc hoặc ẩn."
+ },
+ {
+  "id": 455950,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Ý b) khoá Sai nhưng lời giải ghi \"b đúng\" (lực lên nam châm hướng lên); chiều lực phụ thuộc cực nguồn/nam châm mà hình không đọc rõ. a) S, c) S (I=1,5 A), d) S (B≈0,107 T) chắc chắn. Cần thầy chốt chiều ở ý b)."
+ },
+ {
+  "id": 456316,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề không cho chiều dài dây treo; lời giải lấy ℓ=0,1 m (chiều dài đoạn dây dẫn) làm chiều dài con lắc ⇒ 0,77 m/s không có cơ sở. Cần bổ sung chiều dài dây treo hoặc ẩn."
+ },
+ {
+  "id": 456756,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề cho thanh AB \"có chiều dài l lớn hơn vùng từ trường\" nhưng ý d) dùng l làm chiều dài trong từ trường nên d) không dứt khoát. Cần sửa đề (l là phần nằm trong từ trường) hoặc đổi d); a), b), c) đúng như khoá."
+ },
+ {
+  "id": 456818,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề không độc lập: dùng \"cảm ứng từ trung bình đã xác định ở Câu 3\", lẫn đoạn câu 5–6 về tàu sân bay hạt nhân, mất kí hiệu góc; lời giải là của câu tính B trung bình, không ra 0,55 A. Cần đề gốc hoặc ẩn."
+ },
+ {
+  "id": 456902,
+  "ket_luan": "sua",
+  "ly_do": "Khôi phục số mũ bị mất theo đúng lời giải: m/l=46,6e-3 kg/m, B=46,6e-3·10/0,7=0,6657 T=66,6e-2 T nên đơn vị 10^-2 T; khoá 66,6 đúng. Sửa \"phần phần mười\".",
+  "moi": {
+   "question": "Một đoạn dây dẫn thẳng bằng đồng được đặt trong một từ trường đều sao cho đoạn dây vuông góc với các đường sức từ. Trong đoạn dây có dòng điện khổng đổi với cường độ 0,7 A và có phương và chiều như hình vẽ. Bỏ qua ảnh hưởng của từ trường Trái Đất lên đoạn dây dẫn. Biết khối lượng của một đơn vị chiều dài của đoạn dây đồng là 46,6.10<sup>-3</sup> kg/m; lấy g = 10 $m/s^2$. Để lực từ do từ trường đều tác dụng lên đoạn dây dẫn cân bằng với trọng lực tác dụng lên đoạn dây, thì độ lớn cảm ứng từ của từ trường đều bằng bao nhiêu (đơn vị 10<sup>-2</sup> T)? (Làm tròn kết quả đến chữ số hàng phần mười). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259910480-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ },
+ {
+  "id": 457080,
+  "ket_luan": "giu",
+  "ly_do": "Hai dòng điện ngược chiều thì hai dây đẩy nhau ⇒ C đúng; A, B, D sai rõ. Nội dung tương tác hai dòng điện thẳng song song nằm trong bài SGK dùng ở câu khác nên giữ."
+ },
+ {
+  "id": 457219,
+  "ket_luan": "sua",
+  "ly_do": "Hình: a, b, c, d lần lượt mang I1, I2, I3, I4, B hướng lên, cả bốn dây nằm ngang vuông góc B nên F=BIl∼I; I3 lớn nhất ⇒ đoạn c, khoá C đúng. Chỉ sửa lời giải bị vỡ ký tự ($I_1Suy ra).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ tác dụng lên đoạn dây: $F=BIl\\sin\\alpha$. Cả bốn đoạn dây nằm vuông góc với $\\vec B$ nên $\\sin\\alpha=1$; $B$ và $l$ như nhau nên $F$ tỉ lệ thuận với $I$.</p><p class=\"text-base leading-relaxed my-2\">Vì $I_1<I_2<I_4<I_3$ nên lực từ lớn nhất tác dụng lên đoạn dây mang dòng $I_3$, tức đoạn c.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, B, D — các đoạn a, b, d mang dòng $I_1$, $I_2$, $I_4$ đều nhỏ hơn $I_3$ nên lực từ nhỏ hơn. Chọn C.</p>"
+  }
+ },
+ {
+  "id": 457292,
+  "ket_luan": "giu",
+  "ly_do": "Cân bằng momen: F·2R sinα=P·R sinα ⇒ F=P/2 ⇒ N·B·I·L=mg/2 ⇒ I=0,25·10/(2·10·0,5·0,1)=2,5 A. Khoá đúng; dạng bài khó nhưng hợp lệ."
+ },
+ {
+  "id": 457365,
+  "ket_luan": "giu",
+  "ly_do": "Hình: đường sức nằm ngang, đoạn a thẳng đứng (vuông góc, sinα=1), b, c xiên (0<sinα<1), d song song đường sức (F=0), cùng I và l ⇒ lực lớn nhất ở a. Khoá A đúng."
+ },
+ {
+  "id": 457570,
+  "ket_luan": "sua",
+  "ly_do": "Hình a: I⟂B; hình b: I cùng chiều B (F=0); hình c, d: I vuông góc trang (⟂B). Khoá D đúng; chỉ sửa lời giải mất kí hiệu độ (\"00\", \"1800\") và bổ sung lí do loại các hình khác.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn dây không chịu lực từ khi $F=BIl\\sin\\alpha=0$, tức $\\alpha=0^\\circ$ hoặc $\\alpha=180^\\circ$: đoạn dây song song với đường sức từ.</p><p class=\"text-base leading-relaxed my-2\">Hình b: dòng điện $I$ cùng phương, cùng chiều với $\\vec B$ nên $F=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hình a — dòng điện vuông góc với đường sức nên $F=BIl$; hình c và d — dòng điện vuông góc mặt phẳng hình vẽ (hướng ra hoặc vào), cũng vuông góc với $\\vec B$ nên lực từ cực đại. Chọn D.</p>"
+  }
+ },
+ {
+  "id": 457744,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Đề nói \"số liệu ở bảng sau\" nhưng ảnh chỉ là bộ thí nghiệm, lời giải dùng F0=5 mN và các lần đo từ bảng; ý d) bị cắt cụt (\"lực kế và khung dây thẳng\"). Cần thầy bổ sung bảng và d)."
+ },
+ {
+  "id": 465964,
+  "ket_luan": "hoi_thay",
+  "ly_do": "Lời giải dùng \"ANS\" thay cho B của câu trước (ngược lại B=1,27e-3·10/(2·0,02)≈0,32 T) nhưng đề không cho B hay phép đo gốc nên không tự giải được. Cần đề gốc kèm giá trị B hoặc ẩn."
+ }
+]

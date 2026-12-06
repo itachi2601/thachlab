@@ -25,10 +25,6 @@
   ],
   "ly_do": "Nhiễu thật (nhân sin, dùng cos). 'Fsin\\alpha' thiếu dấu \\sin; lời giải 1 câu, mở đầu 'trong bố trí thí nghiệm ở đề bài' không khớp đề, chưa có Sai vì.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Tính lực từ F = BIl·sinθ",
-   "answer": 1,
    "options": [
     "$B=\\dfrac{F\\sin\\alpha}{IL}$.",
     "$B=\\dfrac{F}{IL\\sin\\alpha}$.",
@@ -36,9 +32,7 @@
     "$B=\\dfrac{F}{IL\\cos\\alpha}$."
    ],
    "question": "Đặt một đoạn dây dẫn thẳng có chiều dài $L$ mang dòng điện có cường độ $I$ vào trong một vùng có từ trường đều. Đoạn dây hợp với phương của các đường sức từ một góc $\\alpha$. Đoạn dây chịu tác dụng của lực từ có độ lớn $F$. Cảm ứng từ có độ lớn là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $F = BIL\\sin\\alpha$ suy ra $B = \\dfrac{F}{IL\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là nhân $\\sin\\alpha$ lên tử thay vì chia; C và D dùng $\\cos\\alpha$, nhầm góc giữa dây và đường sức với góc giữa dây và pháp tuyến.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $F = BIL\\sin\\alpha$ suy ra $B = \\dfrac{F}{IL\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là nhân $\\sin\\alpha$ lên tử thay vì chia; C và D dùng $\\cos\\alpha$, nhầm góc giữa dây và đường sức với góc giữa dây và pháp tuyến.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -107,20 +101,13 @@
   ],
   "ly_do": "Đã xem hình (B sang phải, M trên, N dưới; dòng M→N cho lực ra ngoài — đúng). Nhiễu thật. Đơn vị trong $, ký tự tab trước đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính lực từ F = BIl·sinθ",
-   "answer": 0,
    "options": [
     "chiều từ M đến N và cường độ 7,5 A.",
     "chiều từ N đến M và cường độ 7,5 A.",
     "chiều từ M đến N và cường độ 0,3 A.",
     "chiều từ N đến M và cường độ 0,3 A."
    ],
-   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047029214-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Như hình bên, trong một từ trường đều có $B = 0{,}04$ T, một đoạn dây thẳng MN dài 20 cm mang dòng điện được đặt vuông góc với đường sức từ. Lực từ tác dụng lên đoạn dây dẫn hướng ra ngoài trang giấy và có độ lớn 0,06 N. Dòng điện trong dây dẫn có",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây vuông góc với đường sức nên $F=BIl$; chiều dòng điện xác định theo quy tắc bàn tay trái (đường sức đâm vào lòng bàn tay, ngón cái chỉ chiều lực, bốn ngón chỉ chiều dòng điện).</p><p class=\"text-base leading-relaxed my-2\">$F=BIl$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{F}{Bl}=\\dfrac{0{,}06}{0{,}04\\cdot 0{,}2}=7{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">Hình vẽ: $\\vec B$ hướng sang phải, M ở trên, N ở dưới, lực hướng ra ngoài trang. Với $\\vec B$ sang phải và F ra ngoài, bốn ngón tay phải chỉ chiều từ M xuống N, tức dòng điện chạy từ M đến N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án có chiều N đến M (B, D) cho lực hướng vào trong trang, ngược đề; phương án 0,3 A (C, D) là do chia $0{,}06/0{,}2$ mà quên chia cho $B=0{,}04$ T.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047029214-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Như hình bên, trong một từ trường đều có $B = 0{,}04$ T, một đoạn dây thẳng MN dài 20 cm mang dòng điện được đặt vuông góc với đường sức từ. Lực từ tác dụng lên đoạn dây dẫn hướng ra ngoài trang giấy và có độ lớn 0,06 N. Dòng điện trong dây dẫn có"
   }
  },
  {
@@ -140,20 +127,13 @@
   ],
   "ly_do": "Đã xem hình (B hướng ra, dòng N→M sang trái → lực từ hướng lên). Nhiễu thật. Đơn vị trong $, tab trước đề, '$M,I=3A$'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính lực từ F = BIl·sinθ",
-   "answer": 0,
    "options": [
     "0,012 N.",
     "0,024 N.",
     "0,096 N.",
     "0,048 N."
    ],
-   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047084111-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một dây dẫn thẳng MN có chiều dài $L = 30$ cm, khối lượng của một đơn vị dài của dây là $D = 0{,}02$ kg/m. Dây được treo bằng hai dây dẫn thẳng nhẹ trong từ trường đều.  $\\vec B$  có phương vuông góc với mặt phẳng chứa MN và dây treo, chiều như hình vẽ, $B = 0{,}04$ T. Cho dòng điện I chạy qua dây dẫn theo chiều từ N đến M, $I = 3$ A. Lấy $g = 10$ m/s<sup>2</sup>. Lực căng của mỗi sợi dây treo là",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dây MN cân bằng dưới tác dụng của trọng lực $P$, lực từ $F$ và lực căng của hai dây treo: $2T+F=P$ khi lực từ hướng lên (xác định theo quy tắc bàn tay trái).</p><p class=\"text-base leading-relaxed my-2\">Chiều lực từ: $\\vec B$ hướng ra ngoài trang, dòng điện chạy từ N sang M (từ phải sang trái); bàn tay trái cho lực từ hướng lên, ngược chiều trọng lực.</p><p class=\"text-base leading-relaxed my-2\">$m=D\\cdot L=0{,}02\\cdot 0{,}3=0{,}006$ kg nên $P=mg=0{,}06$ N.</p><p class=\"text-base leading-relaxed my-2\">$F=BIL=0{,}04\\cdot 3\\cdot 0{,}3=0{,}036$ N.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\dfrac{P-F}{2}=\\dfrac{0{,}06-0{,}036}{2}=0{,}012$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,024 N là $P-F$, mới là tổng lực căng của hai dây, quên chia đôi; 0,096 N là $P+F$, do coi lực từ hướng xuống; 0,048 N là $(P+F)/2$, cũng do coi lực từ hướng xuống.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047084111-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một dây dẫn thẳng MN có chiều dài $L = 30$ cm, khối lượng của một đơn vị dài của dây là $D = 0{,}02$ kg/m. Dây được treo bằng hai dây dẫn thẳng nhẹ trong từ trường đều.  $\\vec B$  có phương vuông góc với mặt phẳng chứa MN và dây treo, chiều như hình vẽ, $B = 0{,}04$ T. Cho dòng điện I chạy qua dây dẫn theo chiều từ N đến M, $I = 3$ A. Lấy $g = 10$ m/s<sup>2</sup>. Lực căng của mỗi sợi dây treo là"
   }
  },
  {

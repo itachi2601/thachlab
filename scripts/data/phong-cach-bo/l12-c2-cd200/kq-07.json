@@ -76,9 +76,6 @@
   ],
   "ly_do": "Nhiễu 1000, 300, 600 J không ứng với lỗi nào (lời giải tự thừa nhận); thay bằng 2000 J (quên dấu nhiệt toả), −400 J (đảo dấu), 800 J (chỉ lấy nhiệt), và sửa \"1200J\" thiếu cách.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 3,
    "options": [
     "2000 J.",
@@ -87,9 +84,7 @@
     "400 J."
    ],
    "question": "Người ta thực hiện công 1200 J để nén khí trong xilanh. Khí truyền ra bên ngoài nhiệt lượng 800 J. Độ biến thiên nội năng của khí là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng nguyên lí I nhiệt động lực học $\\Delta U=A+Q$ với quy ước: khí nhận công thì $A\\gt0$; khí toả nhiệt thì $Q\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Nén khí nên $A=+1200$ J; khí truyền nhiệt ra ngoài nên $Q=-800$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=1200+(-800)=400$ J, nội năng tăng 400 J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2000 J là $1200+800$, quên rằng nhiệt toả ra thì $Q$ âm. −400 J là đảo dấu kết quả. 800 J chỉ xét nhiệt lượng toả ra, bỏ qua công nhận vào.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng 1200 + 800: coi nhiệt toả ra như nhiệt nhận vào.",
     "B": "Đảo dấu của ΔU: khí nhận công lớn hơn nhiệt toả nên nội năng tăng.",
@@ -137,9 +132,6 @@
   ],
   "ly_do": "Nhiễu 0,48 g và 0,55 g chỉ là số chọn cho công 2,14 J và 2,45 J, không ứng với lỗi tính nào, đề không cho R; thay bằng 2,02 g (lấy công = 9 J), 2,70 g (lấy công = 12 J), 0,34 g (M = 14 g/mol), xếp tăng dần.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 1,
    "options": [
     "0,34 g.",
@@ -148,9 +140,7 @@
     "2,70 g."
    ],
    "question": "Một lượng khí lí tưởng có khối lượng mol phân tử $M = 28$ g/mol chứa trong xilanh và được giữ bằng pit-tông nhẹ. Để làm nóng đẳng áp cần truyền cho khối khí một nhiệt lượng 12 J, lúc này nhiệt độ khối khí tăng thêm $15\\ ^\\circ\\text{C}$ và nội năng của khí tăng thêm 9,0 J. Lấy $R = 8{,}31$ J/(mol.K). Khối lượng khí trong xilanh này gần nhất với giá trị nào dưới đây?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U=A+Q$ với $A$ là công khí nhận. Đẳng áp nên công khí sinh ra $|A|=p\\Delta V=nR\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">$9=A+12\\Rightarrow A=-3$ J, tức $nR\\Delta T=3$ J.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{3}{8{,}31\\cdot15}\\approx0{,}0241$ mol, $m=nM=0{,}0241\\cdot28\\approx0{,}67$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2,02 g ứng với coi công sinh ra bằng 9 J (lấy $\\Delta U$ làm công); 2,70 g ứng với coi công bằng 12 J (lấy $Q$ làm công); 0,34 g ứng với $M=14$ g/mol, lấy khối lượng mol nguyên tử N thay vì phân tử $N_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy M = 14 g/mol (nguyên tử N) thay vì phân tử N₂ = 28 g/mol.",
     "C": "Coi công sinh ra bằng ΔU = 9 J thay vì 3 J.",
@@ -302,10 +292,6 @@
   ],
   "ly_do": "Công thức chưa để trong $…$, dấu chấm cuối phương án không đồng đều; lời giải kết bằng \"Đáp số: A.\" và lặp ý; sửa chữ, đáp án A giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
-   "answer": 0,
    "options": [
     "$\\Delta U = A + Q$.",
     "$\\Delta U = A - Q$.",
@@ -313,9 +299,7 @@
     "$\\Delta U = -A - Q$."
    ],
    "question": "Gọi $A$ và $Q$ lần lượt là công và nhiệt lượng mà hệ nhận được. Độ biến thiên nội năng của hệ được tính bằng công thức nào sau đây?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng hệ nhận được, $\\Delta U=A+Q$ (quy ước $A$, $Q$ dương khi hệ nhận vào).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các biểu thức có dấu trừ trái quy ước này, vì $A$ và $Q$ cùng là phần năng lượng hệ nhận vào nên phải cộng với nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng hệ nhận được, $\\Delta U=A+Q$ (quy ước $A$, $Q$ dương khi hệ nhận vào).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các biểu thức có dấu trừ trái quy ước này, vì $A$ và $Q$ cùng là phần năng lượng hệ nhận vào nên phải cộng với nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
   }
  },
  {

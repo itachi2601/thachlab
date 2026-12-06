@@ -8,9 +8,6 @@
   ],
   "ly_do": "Ba nhiễu là hoán vị chữ số của 1,024 (1,204; 1,240; 1,402), không ứng lỗi nào; đề có ký tự lạ quanh Au, '5, 55', '198gam / mol', thiếu N_A. Nhiễu mới: không chia 60, quên ln2, lệch đơn vị phút–giây.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "answer": 2,
    "options": [
     "61,4 mg.",
@@ -19,9 +16,7 @@
     "0,0171 mg."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Vàng phóng xạ $^{198}$Au có chu kì bán rã là 2,7 ngày, được sử dụng trong điều trị bệnh ung thư. Để tạo ra một liều phóng xạ, người ta cần sử dụng một khối lượng thích hợp $^{198}$Au sao cho trong mỗi phút số tia phóng xạ mà $^{198}$Au phát ra là 5,55.10$^{14}$ tia. Lấy khối lượng mol của $^{198}$Au là 198 g/mol; $N_A=6{,}02.10^{23}$ mol$^{-1}$. Khối lượng của đồng vị $^{198}$Au thích hợp để tạo ra liều phóng xạ trên là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số tia phóng xạ phát ra mỗi giây là độ phóng xạ $H=\\lambda N$, với $\\lambda=\\dfrac{\\ln2}{T}$; đổi số tia mỗi phút ra mỗi giây và chu kì ra giây.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{5{,}55.10^{14}}{60}=9{,}25.10^{12}$ Bq; $\\lambda=\\dfrac{\\ln2}{2{,}7.86400}\\approx2{,}97.10^{-6}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{H}{\\lambda}\\approx3{,}11.10^{18}$ hạt nên $m=\\dfrac{N}{N_A}M=\\dfrac{3{,}11.10^{18}}{6{,}02.10^{23}}.198\\approx1{,}024.10^{-3}$ g $=1{,}024$ mg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $5{,}55.10^{14}$ tia/phút làm số Bq, không chia 60; B quên $\\ln2$, lấy $\\lambda=\\dfrac{1}{T}$; D đổi chu kì ra phút nhưng giữ $H$ theo giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Không đổi số tia mỗi phút ra mỗi giây (thiếu chia 60).",
     "B": "Quên $\\ln2$, lấy $\\lambda=1/T$.",
@@ -38,9 +33,6 @@
   ],
   "ly_do": "Đề ghi sai 'chứa 200g ¹⁴C' (đúng là 200 g cacbon); nhiễu 27190, 1190, 17450 năm bịa. Nhiễu mới: coi 8 lần là 8 chu kì, chia T cho 3, dùng ln8.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "answer": 0,
    "options": [
     "17190 năm.",
@@ -49,9 +41,7 @@
     "11920 năm."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khúc xương chứa 200 g cacbon có độ phóng xạ của $^{14}$C là 375 phân rã/phút. Biết độ phóng xạ của cơ thể sống bằng 15 phân rã/phút tính trên 1 g cacbon và chu kì bán rã của $^{14}$C là 5730 năm. Tuổi của khúc xương là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ của ${}^{14}C$ giảm theo $H=H_0.2^{-t/T}$; khi còn sống, 200 g cacbon có $H_0=15.200=3000$ phân rã/phút.</p><p class=\"text-base leading-relaxed my-2\">$2^{t/T}=\\dfrac{H_0}{H}=\\dfrac{3000}{375}=8=2^3$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=3T=3.5730=17190$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi giảm 8 lần là trải qua 8 chu kì; C chia $T$ cho 3 thay vì nhân; D dùng $\\ln8$ thay cho $\\log_28$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Coi giảm 8 lần là trải qua 8 chu kì bán rã.",
     "C": "Chia chu kì cho 3 thay vì nhân.",
@@ -69,9 +59,6 @@
   ],
   "ly_do": "Câu hỏi bị đảo chữ không đọc được ('diện tích có tốc độ phân rã giá trị nào sau đây? Sr bằng với ngưỡng…'), đề dài, thiếu N_A; nhiễu 645, 870, 955 bịa. Rút gọn đề, nhiễu theo lỗi quên ln2, dùng Z = 38, đổi km² sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "answer": 3,
    "options": [
     "506 cm$^{2}$.",
@@ -80,9 +67,7 @@
     "730 cm$^{2}$."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một vụ nổ bom hạt nhân tạo ra 400 g $_{38}^{90}{Sr}$, lượng này trải đều trên diện tích 2000 km$^{2}$. Biết $_{38}^{90}{Sr}$ có chu kì bán rã 29 năm; nếu độ phóng xạ của $_{38}^{90}{Sr}$ tích tụ trong xương vượt ngưỡng 7,4.10$^{4}$ Bq thì tuỷ xương bị phá huỷ. Lấy 1 năm = 365 ngày, $N_A=6{,}02.10^{23}$ mol$^{-1}$. Ngay sau vụ nổ, diện tích mặt đất chứa lượng $_{38}^{90}{Sr}$ có độ phóng xạ bằng ngưỡng trên xấp xỉ là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N$ với $\\lambda=\\dfrac{\\ln2}{T}$, $N=\\dfrac{m}{M}N_A$; Sr trải đều nên độ phóng xạ tỉ lệ với diện tích.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{400}{90}.6{,}02.10^{23}\\approx2{,}68.10^{24}$; $\\lambda=\\dfrac{\\ln2}{29.365.86400}\\approx7{,}58.10^{-10}$ s$^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$H=\\lambda N\\approx2{,}03.10^{15}$ Bq trên $2000$ km$^2=2.10^{13}$ cm$^2$, tức khoảng 101 Bq trên mỗi cm$^2$.</p><p class=\"text-base leading-relaxed my-2\">$S=\\dfrac{7{,}4.10^{4}}{101}\\approx730$ cm$^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên $\\ln2$, lấy $\\lambda=\\dfrac{1}{T}$; B dùng số hiệu 38 làm khối lượng mol; C đổi $1$ km$^2=10^{9}$ cm$^2$ (đúng là $10^{10}$ cm$^2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên $\\ln2$, lấy $\\lambda=1/T$.",
     "B": "Dùng số hiệu nguyên tử 38 thay cho khối lượng mol 90 g/mol.",
@@ -99,10 +84,6 @@
   ],
   "ly_do": "Nhiễu 2,74; 2,22; 3,15 tỉ năm bịa (2,74 = đáp án + 1); 'tỷ lệ', thiếu dấu hỏi. Nhiễu mới: dùng ln (1,21), bỏ phân rã U-238 (1,47), cộng 1/T (1,27).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
-   "answer": 2,
    "options": [
     "1,21 tỉ năm.",
     "1,47 tỉ năm.",
@@ -110,9 +91,7 @@
     "1,27 tỉ năm."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Hiện nay urani tự nhiên chứa hai đồng vị phóng xạ $^{235}$U và $^{238}$U, với tỉ lệ số hạt $^{235}$U và số hạt $^{238}$U là $\\frac{7}{1000}$. Biết chu kì bán rã của $^{235}$U và $^{238}$U lần lượt là 7,00.10$^{8}$ năm và 4,50.10$^{9}$ năm. Cách đây bao nhiêu năm, urani tự nhiên có tỉ lệ số hạt $^{235}$U và số hạt $^{238}$U là $\\frac{3}{100}$?</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi đồng vị phân rã theo $N=N_0\\,2^{-t/T}$ nên tỉ số hai đồng vị đổi theo thời gian: $\\frac{N_{235}}{N_{238}}=\\left(\\frac{N_{235}}{N_{238}}\\right)_0 2^{-t\\left(\\frac1{T_5}-\\frac1{T_8}\\right)}$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $\\frac{7/1000}{3/100}=\\frac{7}{30}=2^{-x}$ với $x=t\\left(\\frac1{T_5}-\\frac1{T_8}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\log_2\\frac{30}{7}\\approx 2{,}10$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac1{T_5}-\\frac1{T_8}=\\frac{1}{7\\cdot10^{8}}-\\frac{1}{4{,}5\\cdot10^{9}}\\approx1{,}206\\cdot10^{-9}$ (năm$^{-1}$).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\frac{2{,}10}{1{,}206\\cdot10^{-9}}\\approx1{,}74\\cdot10^{9}$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A dùng $\\ln$ thay cho $\\log_2$; B bỏ qua sự phân rã của $^{238}$U, lấy $t=T_5\\log_2\\frac{30}{7}$; D cộng $\\frac1{T_5}+\\frac1{T_8}$ thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng $\\ln$ thay cho $\\log_2$.",
     "B": "Bỏ qua sự phân rã của $^{238}$U.",
@@ -129,9 +108,6 @@
   ],
   "ly_do": "Nhiễu 20%, 3,6%, 7,4% không ứng lỗi nào; số viết '197, 6 (g)', '2, 24 (l)'. Nhiễu mới: bỏ tạp chất (6,4%), quên chì (24,7%), lấy 1/16 (6,25%).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "answer": 0,
    "options": [
     "5,3%.",
@@ -140,9 +116,7 @@
     "6,25%."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Chất phóng xạ polonium $_{84}^{210}{Po}$ phát ra tia α và biến đổi thành hạt nhân chì $_{82}^{206}{Pb}$ với chu kì bán rã T. Ban đầu ($t=0$) có một mẩu quặng phóng xạ $_{84}^{210}{Po}$ có lẫn tạp chất của đồng vị bền. Tại thời điểm t$_{1}$ = 2T , khối lượng mẫu quặng là 197,6 g. Trong khoảng thời gian từ t$_{1}$ = 2T đến t$_{2}$ = 3T , có 2,24 lít khí heli bay ra từ mẫu quặng, coi toàn bộ hạt α sinh ra đều thoát ra khỏi mẫu quặng. Lấy khối lượng nguyên tử tính theo đơn vị u bằng số khối của hạt nhân nguyên tử đó, thể tích khí đo ở điều kiện tiêu chuẩn. Tại thời điểm t$_{3}$ = 4T, khối lượng $_{84}^{210}{Po}$ còn lại chiếm bao nhiêu % khối lượng của mẩu quặng?</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $2T$ đến $3T$, số hạt Po phân rã là $N_0\\left(\\frac14-\\frac18\\right)=\\frac{N_0}{8}$, bằng số hạt He $=\\frac{2{,}24}{22{,}4}=0{,}1$ mol</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_0=0{,}8$ mol.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_1=2T$: Po còn $0{,}2$ mol $=42$ g; Pb tạo ra $0{,}6$ mol $=123{,}6$ g; mẫu $197{,}6$ g</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ tạp chất $=197{,}6-42-123{,}6=32$ g.</p><p class=\"text-base leading-relaxed my-2\">Tại $t_3=4T$: Po còn $\\frac{0{,}8}{16}=0{,}05$ mol $=10{,}5$ g; Pb $=0{,}75\\cdot206=154{,}5$ g; mẫu $=10{,}5+154{,}5+32=197$ g.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Tỉ lệ Po $=\\frac{10{,}5}{197}\\approx5{,}3\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B bỏ qua khối lượng tạp chất ($\\frac{10{,}5}{165}$); C quên khối lượng chì tạo thành trong mẫu ($\\frac{10{,}5}{42{,}5}$); D lấy tỉ lệ số hạt Po còn lại so với ban đầu $\\frac{1}{16}$ thay vì tỉ lệ khối lượng trong mẫu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Bỏ qua khối lượng tạp chất bền trong mẫu.",
     "C": "Quên khối lượng chì tạo thành vẫn nằm trong mẫu.",

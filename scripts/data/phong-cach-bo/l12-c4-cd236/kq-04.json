@@ -22,11 +22,6 @@
   ],
   "ly_do": "Ý d ghép bài toán hiệu suất động cơ quạt (công suất cơ, điện trở dây cuốn) không liên quan máy phát; ý nhận biết (nguyên tắc) đứng thứ ba. Thay d, xếp lại từ nhận biết đến vận dụng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "question": "Một máy phát điện xoay chiều đơn giản như hình vẽ. Khung dây dẫn có 2500 vòng, tiết diện mỗi vòng dây là 180 cm<sup>2</sup>. Khung dây nằm trong từ trường đều của nam châm có độ lớn cảm ứng từ là B . Khi khung dây quay đều với tốc độ 2400 vòng/phút quanh trục của nó thì trong khung xuất hiện suất điện động xoay chiều có giá trị hiệu dụng là 220 V. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260045464-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Nguyên tắc hoạt động của máy phát điện xoay chiều dựa vào hiện tượng cảm ứng điện từ.",
@@ -46,7 +41,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều: $E_0=NBS\\omega$, $E=\\dfrac{E_0}{\\sqrt2}$; $S=180$ cm² $=0{,}018$ m², $\\omega=2\\pi\\cdot\\dfrac{2400}{60}=80\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung quay làm từ thông qua khung biến thiên, sinh suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E_0=E\\sqrt2=220\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $B=\\dfrac{E_0}{NS\\omega}=\\dfrac{220\\sqrt2}{2500\\cdot0{,}018\\cdot80\\pi}\\approx0{,}0275$ T, chứ không phải $0{,}019$ T (số này có được khi lấy 220 V làm $E_0$).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E$ tỉ lệ với tốc độ quay; giảm từ 2400 còn 1200 vòng/phút thì $E=\\dfrac{220}{2}=110$ V, chứ không phải 440 V.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Lấy giá trị hiệu dụng 220 V thay cho $E_0$ khi tính $B$.",
     "3": "Đảo chiều tỉ lệ: $E$ tỉ lệ thuận với tốc độ quay nên giảm một nửa."
@@ -115,21 +109,13 @@
   ],
   "ly_do": "Câu dẫn kết thúc bằng dấu hai chấm, phương án viết hoa đầu, không theo kiểu câu bỏ lửng của đề Bộ.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 0,
    "options": [
     "chậm pha hơn $\\frac{\\pi}{2}$.",
     "nhanh pha hơn $\\frac{\\pi}{2}$.",
     "cùng pha.",
     "ngược pha."
    ],
-   "question": "So với từ thông qua khung dây, suất điện động cảm ứng trong khung",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $e=-\\Phi'$ suy ra suất điện động chậm pha hơn từ thông một góc $\\frac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "theorySection": 0,
-   "difficultySource": "ai"
+   "question": "So với từ thông qua khung dây, suất điện động cảm ứng trong khung"
   }
  },
  {
@@ -192,11 +178,6 @@
   ],
   "ly_do": "Ý d (truyền tải xa nhờ máy biến áp) không thuộc bối cảnh 'sử dụng an toàn'; 3 đúng 1 sai. Thay d bằng hiểu lầm an toàn điện để thành 2 đúng 2 sai.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "question": "Nhận định nào sau đây về sử dụng an toàn dòng điện xoay chiều là đúng hay sai?",
-   "difficulty": "de",
    "statements": [
     {
      "text": "Ổ cắm điện, cầu dao nên lắp ở nơi khô ráo, xa tầm tay trẻ em.",
@@ -216,8 +197,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nơi khô ráo tránh nước làm giảm cách điện; đặt xa tầm tay trẻ em để tránh bị điện giật.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khi chập điện hoặc quá tải, thiết bị tự động ngắt (aptomat, cầu chì tự động) cắt mạch kịp thời, hạn chế cháy nổ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Biển báo nhắc nguy hiểm tiềm ẩn; dù đã quen vẫn phải tuân thủ để phòng tai nạn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Dòng điện xoay chiều 220 V vẫn gây điện giật nguy hiểm; tay ướt làm điện trở cơ thể giảm nên càng nguy hiểm.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Chủ quan khi quen dùng điện, bỏ qua cảnh báo an toàn.",
     "3": "Tưởng dòng xoay chiều đổi chiều thì không gây giật."
@@ -273,10 +252,6 @@
   ],
   "ly_do": "Nhiễu 10,28 và 25,68 (.10⁻³ V) không ứng với lỗi nào, phương án dùng <sup> ngoài $…$; đáp số dùng π = 3,14 mà đề không cho. Thay nhiễu bằng lỗi quên 2π, ω = πn, lấy hiệu dụng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 3,
    "options": [
     "$6{,}00.10^{-3}$ V.",
     "$18{,}84.10^{-3}$ V.",
@@ -284,9 +259,7 @@
     "$37{,}68.10^{-3}$ V."
    ],
    "question": "Một máy phát điện xoay chiều (như hình vẽ) có khung dây phẳng gồm 50 vòng dây, mỗi vòng dây có diện tích 2,0 cm<sup>2</sup>. Khung dây quay trong một từ trường đều có độ lớn cảm ứng từ là 0,02 T và hướng vuông góc với trục quay, tốc độ quay ổn định là 30 vòng/giây. Lấy $\\pi = 3{,}14$. Suất điện động cảm ứng cực đại qua khung dây có giá trị là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045268004-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều: $E_0=NBS\\omega$, với $\\omega=2\\pi n$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\cdot3{,}14\\cdot30=188{,}4$ rad/s; $S=2{,}0$ cm² $=2{,}0.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=50\\cdot0{,}02\\cdot2{,}0.10^{-4}\\cdot188{,}4\\approx37{,}68.10^{-3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $\\omega=30$ rad/s (quên $2\\pi$); B lấy $\\omega=\\pi n=94{,}2$ rad/s; C là giá trị hiệu dụng $\\dfrac{37{,}68.10^{-3}}{\\sqrt2}\\approx26{,}64.10^{-3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy 30 vòng/giây làm $\\omega$, quên nhân $2\\pi$.",
     "B": "Lấy $\\omega=\\pi n$ thay vì $2\\pi n$ nên kết quả bằng một nửa.",
@@ -335,20 +308,13 @@
   ],
   "ly_do": "Biểu thức có ngoặc kép thừa '\\left(\\left(', phương án đặt đơn vị V trong $…$ và khoảng trắng lạc.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
-   "answer": 1,
    "options": [
     "$110\\sqrt2$ V.",
     "$220\\sqrt2$ V.",
     "110 V.",
     "220 V."
    ],
-   "question": "Suất điện động cảm ứng do máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (V). Giá trị cực đại của suất điện động này là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều có dạng $e=E_0\\cos(\\omega t+\\varphi)$, trong đó $E_0$ là biên độ, cũng là giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu: $E_0=220\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 220 V là giá trị hiệu dụng $E=\\frac{E_0}{\\sqrt2}$. 110 V và $110\\sqrt2$ V không đúng vì không bằng hệ số trước hàm cos.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Suất điện động cảm ứng do máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (V). Giá trị cực đại của suất điện động này là"
   }
  },
  {

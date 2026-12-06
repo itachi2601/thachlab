@@ -119,20 +119,13 @@
   ],
   "ly_do": "Tự giải 986 + 23 = 1009 °C khớp D; chỉ chỉnh định dạng: LaTeX hỏng ở '$460 J/(kg$ . K)' và phương án lẫn dấu chấm cuối, khoảng trắng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 3,
    "options": [
     "$986\\,^\\circ\\text{C}$",
     "$1009\\,\\text{K}$",
     "$986\\,\\text{K}$",
     "$1009\\,^\\circ\\text{C}$"
    ],
-   "question": "Để xác định nhiệt độ của một lò nung, người ta đưa vào trong lò một miếng sắt có khối lượng 50 g. Khi miếng sắt có nhiệt độ bằng nhiệt độ của lò, người ta lấy ra và thả nó vào một nhiệt lượng kế chứa 900 g nước ở nhiệt độ $17\\,^\\circ\\text{C}$. Khi đó nhiệt độ của nước tăng lên đến $23\\,^\\circ\\text{C}$, biết nhiệt dung riêng của sắt là $460\\ \\text{J/(kg.K)}$, của nước là $4200\\ \\text{J/(kg.K)}$. Nhiệt độ của lò xấp xỉ bằng bao nhiêu (không xét đến hiện tượng hoá hơi)?",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua hao phí và hoá hơi: nhiệt toả ra của sắt bằng nhiệt thu vào của nước, $m_sc_s(t_s-t)=m_nc_n(t-t_n)$ với $t$ là nhiệt độ cân bằng.</p><p class=\"text-base leading-relaxed my-2\">$0,05\\cdot 460\\cdot (t_s-23)=0,9\\cdot 4200\\cdot (23-17)=22\\,680$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_s-23=\\dfrac{22\\,680}{23}\\approx 986$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_s\\approx 1009^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $986^\\circ\\text{C}$ (và 986 K) là độ giảm nhiệt $t_s-23$, chưa cộng lại $23^\\circ\\text{C}$. 1009 K nhầm đơn vị: 1009 là số theo $^\\circ\\text{C}$ ($\\approx 1282$ K), không phải K.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Để xác định nhiệt độ của một lò nung, người ta đưa vào trong lò một miếng sắt có khối lượng 50 g. Khi miếng sắt có nhiệt độ bằng nhiệt độ của lò, người ta lấy ra và thả nó vào một nhiệt lượng kế chứa 900 g nước ở nhiệt độ $17\\,^\\circ\\text{C}$. Khi đó nhiệt độ của nước tăng lên đến $23\\,^\\circ\\text{C}$, biết nhiệt dung riêng của sắt là $460\\ \\text{J/(kg.K)}$, của nước là $4200\\ \\text{J/(kg.K)}$. Nhiệt độ của lò xấp xỉ bằng bao nhiêu (không xét đến hiện tượng hoá hơi)?"
   }
  },
  {
@@ -144,11 +137,6 @@
   ],
   "ly_do": "Tự giải a, b, d khớp (21 phút 39 giây, 625 s = 10 phút 25 s); ý c 'nên tắt cầu dao' là lời khuyên an toàn, không phải khái niệm đúng/sai dứt khoát, và để 3 ý cùng Đúng; thay bằng ý về hiệu suất (Sai).",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "question": "Hệ thống tắm nóng lạnh gián tiếp của nhà Phương Anh có một bình chứa nước với thể tích 15 lít và công suất điện ổn định là  $2,5 kW$ . Bình chứa nước được cách nhiệt hoàn toàn và hiệu suất chuyển hóa điện năng thành nhiệt cung cấp cho bình nước nóng đạt  $97\\%$ . Khối lượng riêng của nước là  $1000 kg/m^3$  và nhiệt dung riêng là  $4200\\frac{ J}{ kg.K}$ . Ban đầu bình chứa đầy nước ở nhiệt độ  $20^{^{\\circ}}C$ .",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khối lượng nước ban đầu trong bình ban đầu là 15 kg .",
@@ -168,7 +156,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $m=\\rho V=1000\\cdot15\\cdot10^{-3}=15\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thời gian $t=21\\cdot60+39=1299\\ s$. Nhiệt nước nhận $Q=HPt=0{,}97\\cdot2500\\cdot1299\\approx3{,}15\\cdot10^6\\ J$. Từ $Q=mc(t_b-20)$: $t_b-20=\\frac{3{,}15\\cdot10^6}{15\\cdot4200}=50$, nên $t_b=70\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hiệu suất chỉ $97\\%$ nên điện năng tiêu thụ $A=\\dfrac{Q}{H}=\\dfrac{3{,}15\\cdot10^6}{0{,}97}\\approx3{,}25\\cdot10^6$ J, lớn hơn nhiệt lượng nước thu vào $Q=3{,}15\\cdot10^6$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cân bằng nhiệt khi trộn: $m_{nong}(70-30)=m_{lanh}(30-20)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{lanh}=4\\cdot15=60\\ kg$. Tổng nước chảy ra $75\\ kg$, thể tích $0{,}075\\ m^3$, chiều dài cột nước $l=\\frac{V}{S}=\\frac{0{,}075}{30\\cdot10^{-6}}=2500\\ m$, thời gian $t=\\frac lv=\\frac{2500}{4}=625\\ s=10$ phút $25$ giây chứ không phải 9 phút 25 giây.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Điện năng tiêu thụ lớn hơn nhiệt lượng nước thu vì hiệu suất chỉ 97%.",
     "3": "Thời gian chảy hết là 625 s = 10 phút 25 giây, không phải 9 phút 25 giây."
@@ -212,9 +199,6 @@
   ],
   "ly_do": "Tự giải 94 500 J khớp; nhiễu 22 000, 14 000, 54 000 J là số bịa, lời giải thừa nhận 'ứng Δt khoảng 17,5 K'; thay bằng Δt = 95, Δt = 20, quên khối lượng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 2,
    "options": [
     "119 700 J",
@@ -222,10 +206,7 @@
     "94 500 J",
     "315 000 J"
    ],
-   "question": "Một học sinh, sau khi biết đến thí nghiệm nổi tiếng của Joule, đã phát triển một thiết bị đạp xe cố định (tập gym), có thể chuyển đổi toàn bộ năng lượng tiêu hao thành nhiệt để làm ấm nước, cần bao nhiêu cơ năng để tăng nhiệt độ của 300 g nước  $20^∘C$  đến  $95^∘C$  ? Biết nhiệt dung riêng của nước là  $4200 J/(kg.K$  ).",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Toàn bộ cơ năng chuyển hoá thành nhiệt nên $W=Q=mc\\Delta t$; đổi $300\\ \\text{g}=0{,}3\\ \\text{kg}$ và $\\Delta t=95-20=75\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$W=0{,}3\\cdot4200\\cdot75=94\\,500$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $119\\,700$ J ứng với $\\Delta t=95$ (lấy nhiệt độ cuối thay cho độ tăng). $25\\,200$ J ứng với $\\Delta t=20$ (lấy nhiệt độ đầu). $315\\,000$ J là $4200\\cdot75$, quên nhân khối lượng $0{,}3$ kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng Δt = 95 (nhiệt độ cuối) thay cho độ tăng nhiệt độ: 0,3·4200·95 = 119 700 J.",
     "B": "Dùng Δt = 20 (nhiệt độ đầu): 0,3·4200·20 = 25 200 J.",
@@ -288,11 +269,7 @@
   ],
   "ly_do": "Đề cho nhiệt nóng chảy riêng của sắt 1811 J/kg (1811 là nhiệt độ nóng chảy tính bằng K, sai hằng số); đổi thành 2,7·10^5 J/kg (hằng số SGK), sửa ý b theo; tự giải Q = 1725 J, A = 2875 J khớp ý d Sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "question": "Một người cọ xát một miếng sắt dẹp có khối lượng 250 g trên một tấm đá mài. Sau một khoảng thời gian, miếng sắt nóng thêm $15\\,^\\circ\\text{C}$. Biết nhiệt dung riêng của sắt là $460\\ \\text{J/(kg.K)}$, nhiệt nóng chảy riêng của sắt là $2{,}7\\cdot10^5\\ \\text{J/kg}$. Giả sử $60\\%$ công đó được dùng để làm nóng miếng sắt.",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Nhiệt lượng cần cung cấp để làm miếng sắt nóng thêm 1 K là 460 J.",
@@ -312,7 +289,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $460\\ \\text{J/(kg.K)}$ là nhiệt dung riêng (cho 1 kg); miếng sắt nặng $0{,}25$ kg nên $Q=mc\\Delta T=0{,}25\\cdot460\\cdot1=115$ J, không phải $460$ J.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo định nghĩa nhiệt nóng chảy riêng, để 1 kg sắt nóng chảy hoàn toàn ở nhiệt độ nóng chảy cần $\\lambda=2{,}7\\cdot10^5$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cọ xát là quá trình thực hiện công: lực ma sát sinh công làm tăng nội năng (nhiệt độ) của miếng sắt.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt lượng sắt nhận: $Q=mc\\Delta t=0{,}25\\cdot460\\cdot15=1725$ J, chỉ bằng $60\\%$ công. Công thực hiện: $A=\\dfrac{Q}{0{,}6}=\\dfrac{1725}{0{,}6}=2875$ J chứ không phải $1725$ J.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "460 J/(kg.K) là nhiệt cho 1 kg; miếng sắt 0,25 kg cần 115 J.",
     "3": "1725 J là nhiệt sắt nhận (60% công); công thực hiện là 1725/0,6 = 2875 J."

@@ -63,9 +63,6 @@
   ],
   "ly_do": "Đọc hình p₂ = 3p₁/2, V₂ = 2V₁ nên T₂/T₁ = 3; nhiễu 2,5 không ứng với lỗi nào, 0,5 và 0,75 giữ nhưng lệch vị trí; thay bằng 1,5 (chỉ xét áp suất) và 2 (chỉ xét thể tích).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
    "answer": 2,
    "options": [
     "0,75",
@@ -73,10 +70,7 @@
     "3",
     "2"
    ],
-   "question": "Cho đồ thị biến đổi trạng thái của một lượng khí lí tưởng từ 1 đến 2. Hỏi nhiệt độ T2 bằng bao nhiêu lần nhiệt độ T1?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045568168-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định chuyển từ (1) sang (2) nên $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $p_2=\\dfrac{3p_1}{2}$ và $V_2=2V_1$ nên $\\dfrac{T_2}{T_1}=\\dfrac{p_2V_2}{p_1V_1}=\\dfrac{3}{2}\\cdot2=3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,75: lấy $\\dfrac{p_2}{p_1}\\cdot\\dfrac{V_1}{V_2}$, nghịch đảo tỉ số thể tích. Sai vì 1,5: chỉ xét tỉ số áp suất. Sai vì 2: chỉ xét tỉ số thể tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy $\\dfrac{p_2}{p_1}\\cdot\\dfrac{V_1}{V_2}=1{,}5\\cdot0{,}5$, đảo tỉ số thể tích.",
     "B": "Chỉ xét tỉ số áp suất $\\dfrac{p_2}{p_1}=1{,}5$, bỏ qua thể tích.",
@@ -141,9 +135,6 @@
   ],
   "ly_do": "Tính lại m₁ ≈ 1880 kg, m₂ ≈ 1624 kg nên Δm ≈ 256 kg khớp khoá; nhiễu 156 kg không ứng với lỗi nào, đề không cho R; thay bằng 1880 kg và 1624 kg (nhầm lượng khí còn lại), giữ 256·10³ kg (nhầm đơn vị M).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
    "answer": 3,
    "options": [
     "1880 kg",
@@ -152,9 +143,7 @@
     "256 kg"
    ],
    "question": "Một chiếc khinh khí cầu có thể tích là 2,00.10<sup>3</sup> m<sup>3</sup>, không khí ở trong khí cầu được làm nóng bằng một ngọn lửa (hình vẽ). Ở mặt đất, áp suất khí quyển là 1,010.10<sup>5</sup> Pa, không khí trong khinh khí cầu được làm nóng đến nhiệt độ 102°C. Khinh khí cầu bay lên đến độ cao mà áp suất khí quyển giảm xuống còn 0,912.10<sup>5</sup> Pa. Để duy trì độ cao ổn định, nhiệt độ không khí bên trong khinh khí cầu phải được điều chỉnh lên đến 119°C và một lượng khí trong khinh khí cầu bị thoát ra ngoài trong quá trình di chuyển. Biết khối lượng mol của không khí là 29,0 g/mol. Lấy $R = 8{,}31\\ \\text{J/(mol}\\cdot\\text{K)}$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259819128-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Lượng không khí thoát ra ngoài trong quá trình di chuyển của khinh khí cầu như trên có khối lượng bằng",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí cầu hở nên áp suất khí bên trong bằng áp suất khí quyển, thể tích không đổi; khối lượng khí trong khí cầu $m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">Ở mặt đất, $T_1=102+273=375\\ \\text{K}$: $m_1=\\dfrac{1{,}010\\cdot10^5\\cdot2{,}00\\cdot10^3\\cdot0{,}029}{8{,}31\\cdot375}\\approx1880\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Trên cao, $T_2=119+273=392\\ \\text{K}$: $m_2=\\dfrac{0{,}912\\cdot10^5\\cdot2{,}00\\cdot10^3\\cdot0{,}029}{8{,}31\\cdot392}\\approx1624\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng khí thoát ra: $\\Delta m=m_1-m_2\\approx256\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 1880 kg là khối lượng khí ban đầu; 1624 kg là khối lượng khí còn lại; $256\\cdot10^3$ kg do nhầm $M=29{,}0\\ \\text{g/mol}$ thành $29{,}0\\ \\text{kg/mol}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Khối lượng khí trong khí cầu ở mặt đất, không phải lượng thoát ra.",
     "B": "Khối lượng khí còn lại trong khí cầu ở độ cao, không phải lượng thoát ra.",

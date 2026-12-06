@@ -80,25 +80,18 @@
   ],
   "ly_do": "Nhiễu −45, 54, −56 µWb là số bịa; lời giải là mảng hai trường hợp dấu, hỏng định dạng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 0,
    "options": [
     "$-60.10^{-6}$ Wb.",
     "$-3.10^{-6}$ Wb.",
     "$-16.10^{-6}$ Wb.",
     "$-120.10^{-6}$ Wb."
    ],
-   "question": "Một khung dây hình chữ nhật <em>ABCD</em> gồm 20 vòng cạnh 5 cm và 4 cm. Khung đặt trong từ trường đều, cảm ứng từ có độ lớn $3.10^{-3} T,$ đường sức vuông góc với mặt phẳng khung. Quay khung 60$^\\circ$ quanh cạnh <em>AB,</em> độ biến thiên từ thông qua khung bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung $N$ vòng: $\\Phi=NBS\\cos\\alpha$, $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến. Ban đầu đường sức vuông góc mặt khung nên $\\alpha_1=0^\\circ$; quay khung $60^\\circ$ quanh cạnh $AB$ thì $\\alpha_2=60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S=0{,}05.0{,}04=2.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi=NBS(\\cos60^\\circ-\\cos0^\\circ)=20.3.10^{-3}.2.10^{-3}.(0{,}5-1)=-60.10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-3.10^{-6}$ Wb là kết quả khi quên nhân số vòng $N=20$; $-16.10^{-6}$ Wb là khi dùng $\\cos30^\\circ$ (góc giữa $\\vec B$ và mặt khung) thay cho $\\cos60^\\circ$; $-120.10^{-6}$ Wb là khi coi từ thông sau khi quay bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Quên nhân số vòng $N=20$ khi tính từ thông.",
     "C": "Dùng góc giữa $\\vec B$ và mặt khung ($30^\\circ$) thay cho góc với pháp tuyến.",
     "D": "Coi từ thông sau khi quay $60^\\circ$ bằng 0 như khi mặt khung song song đường sức."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -111,10 +104,6 @@
   ],
   "ly_do": "Nhiễu −20, −15, −30 µWb là số bịa; lỗi \"đừng sức\"; lời giải mảng hai trường hợp hỏng định dạng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "$-50.10^{-6}$ Wb.",
     "$-2,5.10^{-6}$ Wb.",
@@ -122,14 +111,12 @@
     "$-500.10^{-6}$ Wb."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông cạnh 5 cm được đặt trong từ trường đều, cảm ứng từ có độ lớn $0,01 T.$ Đường sức từ vuông góc với mặt khung. Quay khung cho mặt phẳng khung song song với các đường sức từ. Độ biến thiên từ thông bằng</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=BS\\cos\\alpha$; ban đầu $\\vec B$ vuông góc mặt khung nên $\\alpha_1=0^\\circ$, sau khi quay mặt khung song song với đường sức nên $\\alpha_2=90^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S=a^2=0{,}05^2=2{,}5.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi=BS(\\cos90^\\circ-\\cos0^\\circ)=-0{,}01.2{,}5.10^{-3}=-25.10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-50.10^{-6}$ Wb ứng với quay khung $180^\\circ$ (từ thông đổi dấu) chứ không phải đến vị trí song song; $-2{,}5.10^{-6}$ Wb là đổi sai $25$ cm² thành $2{,}5.10^{-4}$ m²; $-500.10^{-6}$ Wb là dùng cạnh $a$ thay cho diện tích $a^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Nhầm quay đến vị trí song song với quay $180^\\circ$, lấy $\\Delta\\Phi=-2BS$.",
     "B": "Đổi sai đơn vị: $25$ cm² thành $2{,}5.10^{-4}$ m².",
     "D": "Dùng cạnh $a=0{,}05$ m thay cho diện tích $S=a^2$."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -142,11 +129,7 @@
   ],
   "ly_do": "Ý d mơ hồ (\"từ trường thay đổi thì dòng điện thay đổi\") và lời giải sai (\"thay đổi cả chiều\") — chiều dòng không đổi; ý c chưa rõ; đề thiếu dấu câu.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
    "question": "Đặt khung dây dẫn <em>ABCD</em> cạnh một dây dẫn thẳng có dòng điện chạy qua như hình vẽ. Thanh <em>AB</em> có thể trượt trên hai thanh <em>DE</em> và <em>CF</em>. Điện trở <em>R</em> không đổi và bỏ qua điện trở của các thanh. Thanh <em>AB</em> song song với dòng điện thẳng và chuyển động thẳng đều với vận tốc vuông góc với <em>AB.</em> <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig58.png\" alt=\"Hình minh họa\">",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Tại vùng khung dây, vectơ cảm ứng từ do dòng <em>I</em> sinh ra hướng từ trong ra ngoài mặt phẳng hình vẽ.",
@@ -165,8 +148,7 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo quy tắc nắm tay phải, dòng $I$ hướng xuống thì ở bên phải dây dẫn $\\vec B$ hướng từ trong ra ngoài mặt phẳng hình vẽ.</p><img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig59.png\" alt=\"Hình minh họa\"><p class=\"text-base leading-relaxed my-2\">b) Sai. Theo quy tắc bàn tay phải với $\\vec v$ hướng sang trái và $\\vec B$ hướng ra ngoài, dòng điện cảm ứng trong thanh chạy từ $B$ đến $A$ chứ không phải từ $A$ đến $B$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Cảm ứng từ của dòng điện thẳng $B=2.10^{-7}\\dfrac{I}{r}$ giảm khi ra xa dây, nên tại các điểm khác nhau trong khung có độ lớn khác nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Cường độ dòng cảm ứng $i=\\dfrac{Bvl}{R}$; thanh lại gần dây thì $r$ giảm, $B$ tại thanh tăng nên $i$ tăng (chiều không đổi).</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo quy tắc nắm tay phải, dòng $I$ hướng xuống thì ở bên phải dây dẫn $\\vec B$ hướng từ trong ra ngoài mặt phẳng hình vẽ.</p><img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig59.png\" alt=\"Hình minh họa\"><p class=\"text-base leading-relaxed my-2\">b) Sai. Theo quy tắc bàn tay phải với $\\vec v$ hướng sang trái và $\\vec B$ hướng ra ngoài, dòng điện cảm ứng trong thanh chạy từ $B$ đến $A$ chứ không phải từ $A$ đến $B$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Cảm ứng từ của dòng điện thẳng $B=2.10^{-7}\\dfrac{I}{r}$ giảm khi ra xa dây, nên tại các điểm khác nhau trong khung có độ lớn khác nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Cường độ dòng cảm ứng $i=\\dfrac{Bvl}{R}$; thanh lại gần dây thì $r$ giảm, $B$ tại thanh tăng nên $i$ tăng (chiều không đổi).</p>"
   }
  },
  {
@@ -208,11 +190,7 @@
   ],
   "ly_do": "Mỗi ý ghép 3 khẳng định (chiều dòng, cực, hút/đẩy) như phương án Phần I, chỉ 1 ý đúng; lời giải c sai (\"hút cực nam\").",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
    "question": "Hình dưới đây mô tả thanh nam châm dịch chuyển lại gần đầu 1 của ống dây, trong ống dây xuất hiện dòng điện cảm ứng. <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig85.png\" alt=\"Hình minh họa\">",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Trong khi nam châm lại gần, từ thông qua ống dây tăng.",
@@ -231,8 +209,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Cực Bắc của nam châm lại gần đầu 1 nên số đường sức qua ống dây tăng, từ thông tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo định luật Lenz, từ trường cảm ứng chống lại sự tăng từ thông nên đầu 1 là cực Bắc để đẩy cực Bắc của nam châm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đầu 1 là cực Bắc nên nhìn vào đầu 1 thấy dòng điện chạy ngược chiều kim đồng hồ, chứ không phải theo chiều kim đồng hồ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai cực Bắc đối diện nhau nên ống dây đẩy nam châm, chống lại chuyển động lại gần.</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Cực Bắc của nam châm lại gần đầu 1 nên số đường sức qua ống dây tăng, từ thông tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Theo định luật Lenz, từ trường cảm ứng chống lại sự tăng từ thông nên đầu 1 là cực Bắc để đẩy cực Bắc của nam châm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đầu 1 là cực Bắc nên nhìn vào đầu 1 thấy dòng điện chạy ngược chiều kim đồng hồ, chứ không phải theo chiều kim đồng hồ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai cực Bắc đối diện nhau nên ống dây đẩy nam châm, chống lại chuyển động lại gần.</p>"
   }
  },
  {
@@ -257,25 +234,18 @@
   ],
   "ly_do": "Nhiễu 12, 14, 18.10⁻⁵ C là số bịa (lời giải tự nhận \"không khớp\"); thay bằng kết quả của lỗi dùng S₁, S₂ hoặc không giữ chu vi.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "$72.10^{-5}$ C.",
     "$128.10^{-5}$ C.",
     "$16.10^{-5}$ C.",
     "$144.10^{-5}$ C."
    ],
-   "question": "<p>Một khung dây dẫn hình vuông cạnh $a=6 cm,$ đặt trong từ trường đều $B=4.10^{-3} T,$ đường sức từ trường vuông góc với mặt phẳng khung dây. Cầm hai cạnh đối diện hình vuông kéo về hai phía để được hình chữ nhật có cạnh này dài gấp đôi cạnh kia. Biết khung có điện trở $0,01 \\Omega,$ điện lượng di chuyển trong khung là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện lượng qua khung: $q=\\dfrac{|\\Delta\\Phi|}{R}=\\dfrac{B|\\Delta S|}{R}$ (đường sức vuông góc mặt khung).</p><p class=\"text-base leading-relaxed my-2\">Chu vi dây không đổi bằng $24$ cm nên $2(2c+c)=24$, suy ra $c=4$ cm, cạnh dài $8$ cm.</p><p class=\"text-base leading-relaxed my-2\">$S_1=36$ cm², $S_2=32$ cm², $|\\Delta S|=4$ cm² $=4.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$q=\\dfrac{4.10^{-3}.4.10^{-4}}{0{,}01}=16.10^{-5}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $128.10^{-5}$ C và $144.10^{-5}$ C là dùng diện tích lúc sau hoặc lúc đầu thay cho độ biến thiên diện tích; $72.10^{-5}$ C là coi hình chữ nhật có cạnh $6$ cm và $3$ cm (không giữ chu vi).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Coi hình chữ nhật cạnh 6 cm và 3 cm, quên rằng chu vi dây không đổi.",
     "B": "Dùng diện tích lúc sau $S_2$ thay cho độ biến thiên $\\Delta S$.",
     "D": "Dùng diện tích ban đầu $S_1$ thay cho độ biến thiên $\\Delta S$."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -288,10 +258,6 @@
   ],
   "ly_do": "Nhiễu 5,2 và 4,8.10⁻⁶ V là số bịa; đề \"trong 0,5 s\" chưa rõ là thời gian kéo, chưa nói suất điện động trung bình.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "$3,6.10^{-6}$ V.",
     "$21,6.10^{-6}$ V.",
@@ -299,14 +265,12 @@
     "$28,8.10^{-6}$ V."
    ],
    "question": "<p>Một khung dây dẫn hình vuông cạnh $6 cm,$ đặt trong từ trường đều $B=4.10^{-3} T,$ đường sức từ trường vuông góc với mặt phẳng khung dây. Cầm hai cạnh đối diện hình vuông kéo về hai phía để được hình chữ nhật có cạnh này dài gấp $3$ lần cạnh kia. Thời gian kéo là $0,5$ s. Độ lớn suất điện động cảm ứng trung bình xuất hiện trong khung là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động trung bình $|e|=\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{B|\\Delta S|}{\\Delta t}$ (đường sức vuông góc mặt khung).</p><p class=\"text-base leading-relaxed my-2\">Chu vi dây không đổi bằng $24$ cm nên $2(3c+c)=24$, suy ra $c=3$ cm, cạnh dài $9$ cm.</p><p class=\"text-base leading-relaxed my-2\">$S_1=36$ cm², $S_2=27$ cm², $|\\Delta S|=9$ cm² $=9.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$|e|=\\dfrac{4.10^{-3}.9.10^{-4}}{0{,}5}=7{,}2.10^{-6}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}6.10^{-6}$ V là $|\\Delta\\Phi|$, chưa chia cho $\\Delta t$; $21{,}6.10^{-6}$ V và $28{,}8.10^{-6}$ V là dùng diện tích lúc sau hoặc lúc đầu thay cho độ biến thiên diện tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Tính được $|\\Delta\\Phi|$ nhưng quên chia cho $\\Delta t=0{,}5$ s.",
     "B": "Dùng diện tích lúc sau $S_2$ thay cho độ biến thiên $\\Delta S$.",
     "D": "Dùng diện tích ban đầu $S_1$ thay cho độ biến thiên $\\Delta S$."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -326,11 +290,7 @@
   ],
   "ly_do": "Ý d tính quãng đường hãm cần tích phân (m dv = −B²l²/R dx), vượt chương trình; thay bằng ý nhiệt lượng toả ra, bỏ dữ kiện khối lượng không còn dùng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
    "question": "Một dây dẫn cứng có điện trở không đáng kể được uốn thành khung ABCD nằm trong mặt phẳng nằm ngang, đoạn BA và CD song song với nhau và cách nhau 50 cm, được đặt trong một từ trường đều có cảm ứng từ B = 0,3 T hướng vuông góc với mặt phẳng của khung. Một thanh dẫn MN dài 50 cm, điện trở R = 0,2 Ω được kéo với tốc độ không đổi v = 2 m/s không ma sát dọc theo hai cạnh BA và CD (M trên BA, N trên CD), ra xa cạnh BC. Giả sử thanh MN luôn song song với cạnh BC và điện trở của khung ABCD không đáng kể.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Khi thanh MN trượt ra xa cạnh BC, dòng điện cảm ứng trong mạch MNCB có chiều sao cho từ trường do nó sinh ra bên trong khung ngược chiều với cảm ứng từ $\\vec B$.",
@@ -349,8 +309,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thanh dài $l=0{,}5$ m chuyển động đều $v=2$ m/s, $B=0{,}3$ T, $R=0{,}2\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Thanh ra xa BC làm diện tích mạch và từ thông tăng; theo định luật Lenz, dòng cảm ứng sinh từ trường ngược chiều $\\vec B$ để chống lại sự tăng đó.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $e=Blv=0{,}3.0{,}5.2=0{,}3$ V nên $I=\\dfrac{e}{R}=\\dfrac{0{,}3}{0{,}2}=1{,}5$ A chứ không phải 1,2 A.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thanh chuyển động đều nên lực kéo cân bằng lực từ: $F=BIl=0{,}3.1{,}5.0{,}5=0{,}225$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công suất toả nhiệt $P=I^2R=1{,}5^2.0{,}2=0{,}45$ W nên trong 2 s nhiệt lượng $Q=Pt=0{,}45.2=0{,}9$ J, chứ không phải 0,45 J.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thanh dài $l=0{,}5$ m chuyển động đều $v=2$ m/s, $B=0{,}3$ T, $R=0{,}2\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Thanh ra xa BC làm diện tích mạch và từ thông tăng; theo định luật Lenz, dòng cảm ứng sinh từ trường ngược chiều $\\vec B$ để chống lại sự tăng đó.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $e=Blv=0{,}3.0{,}5.2=0{,}3$ V nên $I=\\dfrac{e}{R}=\\dfrac{0{,}3}{0{,}2}=1{,}5$ A chứ không phải 1,2 A.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thanh chuyển động đều nên lực kéo cân bằng lực từ: $F=BIl=0{,}3.1{,}5.0{,}5=0{,}225$ N.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Công suất toả nhiệt $P=I^2R=1{,}5^2.0{,}2=0{,}45$ W nên trong 2 s nhiệt lượng $Q=Pt=0{,}45.2=0{,}9$ J, chứ không phải 0,45 J.</p>"
   }
  },
  {

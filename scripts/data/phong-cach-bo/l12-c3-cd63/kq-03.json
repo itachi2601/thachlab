@@ -20,9 +20,6 @@
   ],
   "ly_do": "Phương án A (30 g), B (20 g) lệch bậc độ lớn và khác đơn vị so với C, D; C 25 kg không ứng với lỗi tính nào. Thay bằng ba kết quả của lỗi thật: chỉ xét nhiệt độ (13 kg), chỉ xét áp suất (19 kg), lấy khối lượng khí còn lại (161 kg).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình trạng thái khí lí tưởng",
    "answer": 0,
    "options": [
     "31 kg.",
@@ -30,10 +27,7 @@
     "19 kg.",
     "161 kg."
    ],
-   "question": "Một phòng có kích thước 5 m × 10 m × 3 m, ban đầu không khí trong phòng ở nhiệt độ 0 °C và áp suất 10<sup>5</sup> Pa. Coi không khí là khí lí tưởng có khối lượng mol 29 g/mol, lấy R = 8,31 J/(mol.K). Khi mở cửa phòng thì nhiệt độ phòng tăng lên 20 °C và áp suất khí trong phòng bằng áp suất bên ngoài phòng là 0,9.10<sup>5</sup> Pa. Khối lượng không khí trong phòng đã thoát ra ngoài gần nhất với giá trị nào dưới đây?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích phòng không đổi $V=5\\cdot10\\cdot3=150\\ \\text{m}^3$; từ $pV=\\dfrac{m}{M}RT$ suy ra khối lượng khí trong phòng ở mỗi trạng thái $m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu: $m_0=\\dfrac{10^5\\cdot150\\cdot0{,}029}{8{,}31\\cdot273}\\approx191{,}7$ kg.</p><p class=\"text-base leading-relaxed my-2\">Lúc sau: $m=\\dfrac{0{,}9\\cdot10^5\\cdot150\\cdot0{,}029}{8{,}31\\cdot293}\\approx160{,}8$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta m=m_0-m\\approx31$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (13 kg) chỉ tính ảnh hưởng của nhiệt độ tăng, giữ áp suất $10^5$ Pa: $m_0\\left(1-\\dfrac{273}{293}\\right)\\approx13{,}1$ kg. C (19 kg) chỉ tính ảnh hưởng của áp suất giảm, giữ nhiệt độ 0 °C: $0{,}1\\cdot m_0\\approx19{,}2$ kg. D (161 kg) là khối lượng khí còn lại trong phòng, không phải lượng đã thoát ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Chỉ xét nhiệt độ tăng, bỏ qua áp suất giảm từ 10^5 Pa xuống 0,9.10^5 Pa.",
     "C": "Chỉ xét áp suất giảm, bỏ qua nhiệt độ tăng từ 0 °C lên 20 °C.",
@@ -70,20 +64,13 @@
   ],
   "ly_do": "Đọc lưới hình: A (V=1, p=2), B (V=4, p=3) nên T_B = 6T_A, đáp án đúng; chỉ sửa lỗi lặp \"Nhiệt độ nhiệt độ\" và đưa $T_A$, $T_B$ vào công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình trạng thái khí lí tưởng",
-   "answer": 2,
    "options": [
     "$T_B = 2T_A$",
     "$T_B = 4T_A$",
     "$T_B = 6T_A$",
     "$T_B = 8T_A$"
    ],
-   "question": "Như đồ thị hình bên, điểm A và B biểu diễn hai trạng thái khác nhau của một khối khí lí tưởng nhất định. Nhiệt độ của khí ở trạng thái A là $T_A$ và ở trạng thái B là $T_B$. Liên hệ đúng là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046557444-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối khí lí tưởng có khối lượng nhất định nên dùng phương trình trạng thái $\\frac{pV}{T}=\\text{const}$ (hai trạng thái A, B không nằm trên một đẳng quá trình).</p><p class=\"text-base leading-relaxed my-2\">Đọc lưới: A có $p_A=2$ ô, $V_A=1$ ô; B có $p_B=3$ ô, $V_B=4$ ô.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{T_B}{T_A}=\\frac{p_BV_B}{p_AV_A}=\\frac{3\\cdot4}{2\\cdot1}=6$, tức $T_B=6T_A$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_B=4T_A$ chỉ là tỉ số thể tích $\\frac{V_B}{V_A}=4$, bỏ qua áp suất tăng từ 2 lên 3. $T_B=8T_A$ ứng với việc đọc nhầm $p_B=4$ ô, khi đó $\\frac{4\\cdot4}{2\\cdot1}=8$. $T_B=2T_A$ không đúng vì không ứng với tỉ số nào ($\\frac{p_B}{p_A}=1{,}5$, $\\frac{V_B}{V_A}=4$, tích bằng 6).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Như đồ thị hình bên, điểm A và B biểu diễn hai trạng thái khác nhau của một khối khí lí tưởng nhất định. Nhiệt độ của khí ở trạng thái A là $T_A$ và ở trạng thái B là $T_B$. Liên hệ đúng là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046557444-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
   }
  },
  {
@@ -95,9 +82,6 @@
   ],
   "ly_do": "Câu bỏ lửng thiếu \"là\"; nhiễu 1,65% và 98,35% không ứng với lỗi tính nào. Thay bằng 5,12% (lấy mẫu số là lượng khí lúc sau), 42,9% (dùng độ Celsius thay vì kelvin), 95,13% (lấy phần còn lại).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình trạng thái khí lí tưởng",
    "answer": 3,
    "options": [
     "5,12%.",
@@ -106,9 +90,7 @@
     "4,87%."
    ],
    "question": "Một căn phòng mở cửa, không khí trong phòng vào sáng sớm có nhiệt độ $t_1 = 20\\ ^\\circ\\text{C}$. Đến giữa trưa, không khí trong phòng có nhiệt độ $t_2 = 35\\ ^\\circ\\text{C}$. Coi không khí trong phòng là khí lí tưởng, áp suất khí quyển thay đổi không đáng kể, trời gần như lặng gió. So với khối lượng không khí trong phòng vào sáng sớm, tính đến giữa trưa, phần trăm khối lượng không khí đã thoát ra ngoài phòng là (làm tròn đến chữ số hàng phần trăm)",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phòng mở cửa nên áp suất trong phòng luôn bằng áp suất khí quyển (không đổi), thể tích phòng không đổi; từ $pV=nRT$ suy ra $nT=\\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=20+273=293$ K, $T_2=35+273=308$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{n_2}{n_1}=\\dfrac{T_1}{T_2}=\\dfrac{293}{308}\\approx0{,}9513$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng khí tỉ lệ với số mol nên phần trăm khí thoát ra là $1-0{,}9513=0{,}0487=4{,}87\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (5,12%) lấy $\\dfrac{15}{293}$, tức so với lượng khí lúc sau thay vì lúc đầu. B (42,9%) lấy $\\dfrac{35-20}{35}$, dùng độ Celsius thay vì kelvin. C (95,13%) là phần khí còn lại trong phòng, không phải phần đã thoát ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ chênh nhiệt độ chia cho nhiệt độ lúc sau (293 K) thay vì lúc đầu.",
     "B": "Dùng nhiệt độ Celsius thay cho nhiệt độ tuyệt đối.",
@@ -139,20 +121,13 @@
   ],
   "ly_do": "Đáp số 35,9 cm³ đúng; nhiễu A 27,3 cm³ là số bịa (lời giải chỉ loại bằng ước lượng). Thay bằng 36,4 cm³ (chỉ đổi theo nhiệt độ, bỏ qua áp suất 750 → 760 mmHg), giữ B, D.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Phương trình trạng thái khí lí tưởng",
-   "answer": 2,
    "options": [
     "36,4 cm<sup>3</sup>.",
     "44,5 cm<sup>3</sup>.",
     "35,9 cm<sup>3</sup>.",
     "43,4 cm<sup>3</sup>."
    ],
-   "question": "Trong phòng thí nghiệm, người ta điều chế được 40 cm<sup>3</sup> khí hiđro ở áp suất 750 mmHg và nhiệt độ 27 °C. Thể tích của lượng khí trên ở điều kiện áp suất 760 mmHg và nhiệt độ 0 °C bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định thay đổi cả $p$, $V$, $T$ nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=300$ K, $T_2=273$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=V_1\\dfrac{p_1T_2}{p_2T_1}=40\\cdot\\dfrac{750\\cdot273}{760\\cdot300}\\approx35{,}9\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (36,4 cm³) chỉ đổi theo nhiệt độ, bỏ qua áp suất thay đổi từ 750 mmHg lên 760 mmHg: $40\\cdot\\dfrac{273}{300}=36{,}4\\ \\text{cm}^3$. B (44,5 cm³) đảo cả tỉ số áp suất lẫn nhiệt độ: $40\\cdot\\dfrac{760\\cdot300}{750\\cdot273}\\approx44{,}5\\ \\text{cm}^3$. D (43,4 cm³) đảo tỉ số nhiệt độ: $40\\cdot\\dfrac{750\\cdot300}{760\\cdot273}\\approx43{,}4\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ đổi theo nhiệt độ, bỏ qua áp suất đổi từ 750 mmHg lên 760 mmHg.",
     "B": "Đảo cả tỉ số áp suất lẫn tỉ số nhiệt độ.",
@@ -256,11 +231,7 @@
   ],
   "ly_do": "Câu mở đầu về lễ hội ngày 26/10/2024 là thông tin thừa; đề không cho R; ý d (tính khối lượng riêng) dễ hơn ý c nhưng đứng sau, lại là bước để tính ý c. Đưa lên trước c, ghi lại lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Phương trình trạng thái khí lí tưởng",
    "question": "Một khí cầu có thể tích V = 336 m<sup>3</sup> và khối lượng vỏ m = 82 kg được bơm không khí nóng tới áp suất bằng áp suất không khí bên ngoài. Biết không khí bên ngoài có nhiệt độ 30 °C và áp suất 1 atm (1 atm = 101325 Pa) ; khối lượng mol của không khí là 29.10<sup>−3</sup> kg/mol. Lấy $R = 8{,}31\\ \\text{J/(mol.K)}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046900694-hinh-13.png\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt độ của không khí bên ngoài khí cầu là 303 K.",
@@ -279,8 +250,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=t+273=30+273=303\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bỏ qua gió, lực đẩy khí cầu lên là lực đẩy Archimedes của không khí lạnh bên ngoài, $F_A=\\rho_{\\text{ngoài}}Vg$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ $pV=\\dfrac{m}{M}RT$: $\\rho_{\\text{ngoài}}=\\dfrac{pM}{RT}=\\dfrac{101\\,325\\cdot 29\\cdot 10^{-3}}{8{,}31\\cdot 303}\\approx 1{,}167\\ \\text{kg/m}^3\\approx 1{,}17\\ \\text{g/l}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Để bắt đầu bay: $\\rho_{\\text{ngoài}}Vg=mg+\\rho_{\\text{trong}}Vg$ $\\Rightarrow \\rho_{\\text{trong}}=1{,}167-\\dfrac{82}{336}\\approx 0{,}923\\ \\text{kg/m}^3$. Cùng áp suất nên $\\rho T$ không đổi: $T_{\\text{trong}}=303\\cdot\\dfrac{1{,}167}{0{,}923}\\approx 383\\ \\text{K}$, không phải 368 K.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=t+273=30+273=303\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bỏ qua gió, lực đẩy khí cầu lên là lực đẩy Archimedes của không khí lạnh bên ngoài, $F_A=\\rho_{\\text{ngoài}}Vg$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ $pV=\\dfrac{m}{M}RT$: $\\rho_{\\text{ngoài}}=\\dfrac{pM}{RT}=\\dfrac{101\\,325\\cdot 29\\cdot 10^{-3}}{8{,}31\\cdot 303}\\approx 1{,}167\\ \\text{kg/m}^3\\approx 1{,}17\\ \\text{g/l}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Để bắt đầu bay: $\\rho_{\\text{ngoài}}Vg=mg+\\rho_{\\text{trong}}Vg$ $\\Rightarrow \\rho_{\\text{trong}}=1{,}167-\\dfrac{82}{336}\\approx 0{,}923\\ \\text{kg/m}^3$. Cùng áp suất nên $\\rho T$ không đổi: $T_{\\text{trong}}=303\\cdot\\dfrac{1{,}167}{0{,}923}\\approx 383\\ \\text{K}$, không phải 368 K.</p>"
   }
  },
  {
@@ -347,11 +317,7 @@
   ],
   "ly_do": "Ý b ghi 2,45.10^5 Pa nhưng tính ra 2,544.10^5 Pa (lời giải gọi là \"xấp xỉ\", hoán đổi chữ số); ý a ghi 12 mol trong khi 11,55 mol; đề không cho R và k; nhắc lại điều kiện giả định ở hai ý. Sửa số, bổ sung hằng số, gọn đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Phương trình trạng thái khí lí tưởng",
    "question": "Một xe bán tải xuất phát vào sáng sớm khi nhiệt độ ngoài trời là $27\\ ^\\circ\\text{C}$. Thể tích khí chứa trong mỗi lốp xe là 120 lít và áp suất trong các lốp xe là 240 kPa. Coi gần đúng nhiệt độ của không khí trong lốp xe bằng nhiệt độ ngoài trời. Đến giữa trưa, nhiệt độ mặt đường đo được khoảng $45\\ ^\\circ\\text{C}$. Coi khí trong lốp không thoát ra ngoài và thể tích lốp không thay đổi. Lấy $R = 8{,}31\\ \\text{J/(mol.K)}$ và $k = 1{,}38\\cdot10^{-23}\\ \\text{J/K}$.",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Số mol khí trong mỗi lốp xe xấp xỉ 11,6 mol.",
@@ -370,8 +336,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $pV=nRT$: $n=\\dfrac{pV}{RT}=\\dfrac{240\\cdot10^{3}\\cdot0{,}120}{8{,}31\\cdot300}\\approx11{,}6$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thể tích lốp không đổi (đẳng tích): $p_2=p_1\\dfrac{T_2}{T_1}=240\\cdot\\dfrac{318}{300}\\approx254$ kPa $=2{,}54\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta \\overline{W_{đ}}=\\dfrac{3}{2}k\\Delta T=\\dfrac{3}{2}\\cdot1{,}38\\cdot10^{-23}\\cdot18\\approx3{,}73\\cdot10^{-22}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đẳng tích: $T=T_1\\dfrac{p}{p_1}=300\\cdot\\dfrac{2{,}7\\cdot10^5}{2{,}4\\cdot10^5}=337{,}5$ K $=64{,}5\\ ^\\circ\\text{C}$, không phải $54{,}6\\ ^\\circ\\text{C}$.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $pV=nRT$: $n=\\dfrac{pV}{RT}=\\dfrac{240\\cdot10^{3}\\cdot0{,}120}{8{,}31\\cdot300}\\approx11{,}6$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thể tích lốp không đổi (đẳng tích): $p_2=p_1\\dfrac{T_2}{T_1}=240\\cdot\\dfrac{318}{300}\\approx254$ kPa $=2{,}54\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta \\overline{W_{đ}}=\\dfrac{3}{2}k\\Delta T=\\dfrac{3}{2}\\cdot1{,}38\\cdot10^{-23}\\cdot18\\approx3{,}73\\cdot10^{-22}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đẳng tích: $T=T_1\\dfrac{p}{p_1}=300\\cdot\\dfrac{2{,}7\\cdot10^5}{2{,}4\\cdot10^5}=337{,}5$ K $=64{,}5\\ ^\\circ\\text{C}$, không phải $54{,}6\\ ^\\circ\\text{C}$.</p>"
   }
  },
  {

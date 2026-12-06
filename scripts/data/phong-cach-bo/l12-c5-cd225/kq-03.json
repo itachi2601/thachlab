@@ -41,10 +41,6 @@
   ],
   "ly_do": "Nhiễu 4,63 MeV không ứng với lỗi tính nào (lời giải tự nhận 'không khớp đại lượng nào') → thay bằng 5,16 MeV = K_X + K_H; đề viết '147N', '230 và 670' thay cho ¹⁴N, 23°, 67°.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "1,27 MeV.",
     "3,89 MeV.",
@@ -52,9 +48,7 @@
     "5,16 MeV."
    ],
    "question": "Dùng hạt ${}_2^4\\text{He}$ có động năng $K$ bắn vào hạt nhân ${}_7^{14}\\text{N}$ đứng yên gây ra phản ứng ${}_2^4\\text{He}+{}_7^{14}\\text{N}\\rightarrow\\text{X}+{}_1^1\\text{H}$. Phản ứng này thu năng lượng 1,21 MeV và không kèm theo bức xạ gamma. Lấy khối lượng các hạt nhân tính theo đơn vị u bằng số khối của chúng. Hạt nhân X và hạt nhân ${}_1^1\\text{H}$ bay ra theo các hướng hợp với hướng chuyển động của hạt He các góc lần lượt là $23^\\circ$ và $67^\\circ$. Động năng của hạt nhân ${}_1^1\\text{H}$ là",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong phản ứng hạt nhân có hai định luật dùng được: bảo toàn động lượng và năng lượng ($K_X + K_H - K_\\alpha = \\Delta E$; phản ứng thu năng lượng nên $\\Delta E = -1{,}21$ MeV). Với khối lượng lấy bằng số khối thì $m_\\alpha = 4$, $m_H = 1$, $m_X = 17$ (X là ${}_8^{17}O$).</p><p class=\"text-base leading-relaxed my-2\">Hạt X và H hợp với phương He các góc $23^\\circ$ và $67^\\circ$ (tổng $90^\\circ$), nên tam giác động lượng vuông; theo định lí hàm sin: $\\dfrac{p_X}{\\sin 67^\\circ} = \\dfrac{p_H}{\\sin 23^\\circ} = \\dfrac{p_\\alpha}{\\sin 90^\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">Dùng $p^2 = 2mK$ để chuyển sang động năng: $\\dfrac{17K_X}{\\sin^2 67^\\circ} = \\dfrac{K_H}{\\sin^2 23^\\circ} = 4K_\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_X = \\dfrac{K_H\\sin^2 67^\\circ}{17\\sin^2 23^\\circ}$ và $K_\\alpha = \\dfrac{K_H}{4\\sin^2 23^\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_X + K_H - K_\\alpha = -1{,}21$, tức là $K_H\\left(\\dfrac{\\sin^2 67^\\circ}{17\\sin^2 23^\\circ} + 1 - \\dfrac{1}{4\\sin^2 23^\\circ}\\right) = -1{,}21$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_H \\approx 3{,}89\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: lúc này $K_X \\approx 1{,}27$ MeV và $K_\\alpha \\approx 6{,}37$ MeV, và $1{,}27 + 3{,}89 - 6{,}37 \\approx -1{,}21$ MeV, đúng với phản ứng thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,27 MeV là động năng của hạt X chứ không phải của hạt ${}_1^1\\text{H}$; 6,37 MeV là động năng $K$ của hạt He tới; 5,16 MeV là tổng $K_X+K_H=1{,}27+3{,}89$, chưa tách riêng cho hạt H.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "1,27 MeV là động năng của hạt X, không phải của hạt ${}_1^1\\text{H}$.",
     "C": "6,37 MeV là động năng của hạt He tới, không phải của hạt sinh ra.",
@@ -70,20 +64,13 @@
   ],
   "ly_do": "Kí hiệu '${}_{}^{37}{17Cl}$', '^{37}18Ar', '${}_{}^1{1H}$' đặt số hiệu sai chỗ (hiện thành ³⁷17Cl); viết lại ký hiệu đề và 4 phương án, nội dung giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 2,
    "options": [
     "${}_1^2\\text{D}$.",
     "${}_2^4\\text{He}$.",
     "${}_1^1\\text{H}$.",
     "${}_1^3\\text{T}$."
    ],
-   "question": "Cho phản ứng hạt nhân ${}_{17}^{37}\\text{Cl}+\\text{X}\\rightarrow{}_{18}^{37}\\text{Ar}+{}_0^1\\text{n}$. X là hạt nào sau đây?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân bảo toàn số khối và điện tích. Nơtron là ${}_0^1n$.</p><p class=\"text-base leading-relaxed my-2\">Số khối: $37+A_X=37+1$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A_X=1$.</p><p class=\"text-base leading-relaxed my-2\">Điện tích: $17+Z_X=18+0$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Z_X=1$. Vậy X là ${}_1^1H$ (proton).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (${}_1^2D$) có $A=2$, số khối vế trái thành 39, không bằng 38. D (${}_1^3T$) có $A=3$ cho 40. B (${}_2^4He$) có $Z=2$ và $A=4$, cho 19 ở điện tích và 41 ở số khối.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Cho phản ứng hạt nhân ${}_{17}^{37}\\text{Cl}+\\text{X}\\rightarrow{}_{18}^{37}\\text{Ar}+{}_0^1\\text{n}$. X là hạt nào sau đây?"
   }
  },
  {
@@ -227,11 +214,7 @@
   ],
   "ly_do": "Không có bối cảnh, ý d) chỉ lặp lại ý a) và ý c) là phủ định của d) (3 đúng 1 sai, hai cặp cùng một ý) → viết lại 4 ý: dấu W, điều kiện thu năng lượng, bảo toàn số nuclôn, tính W.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
    "question": "Xét phản ứng hạt nhân $A+B\\to C+D$. Gọi $W=(m_A+m_B-m_C-m_D)c^2$, trong đó $m$ là khối lượng nghỉ của các hạt. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$.",
-   "difficulty": "de",
    "statements": [
     {
      "text": "$W\\gt 0$ thì phản ứng toả năng lượng.",
@@ -251,8 +234,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $W\\gt 0$ nghĩa là khối lượng nghỉ giảm, phần hụt chuyển thành năng lượng toả ra.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng nghỉ trước lớn hơn sau thì $W\\gt 0$, phản ứng toả năng lượng; phản ứng thu năng lượng khi khối lượng nghỉ trước nhỏ hơn sau.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Phản ứng hạt nhân bảo toàn số nuclôn: $A_A+A_B=A_C+A_D$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W=0{,}02\\cdot931{,}5=18{,}63$ MeV chứ không phải 1,86 MeV.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Khối lượng nghỉ trước lớn hơn sau thì $W\\gt 0$, phản ứng toả chứ không thu năng lượng.",
     "3": "Lùi sai dấu phẩy: $0{,}02\\cdot931{,}5=18{,}63$ MeV, không phải 1,86 MeV."
@@ -338,20 +319,13 @@
   ],
   "ly_do": "Cụm 'Phản ứng hạt nhân là' lặp ở cả 4 phương án và phương án đúng có lỗi 'biến đổi của chúng' → đưa cụm lên đề, sửa câu chữ; nội dung đáp án C giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 2,
    "options": [
     "sự va chạm giữa các hạt nhân.",
     "sự tác động từ bên ngoài vào hạt nhân làm hạt nhân vỡ ra.",
     "mọi quá trình dẫn đến sự biến đổi hạt nhân này thành hạt nhân khác.",
     "quá trình hạt nhân tự vỡ ra."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân là</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân là mọi quá trình dẫn tới sự biến đổi hạt nhân này thành hạt nhân khác (gồm phóng xạ tự phát và phản ứng kích thích).</p><p class=\"text-base leading-relaxed my-2\">A, B, D chỉ nêu một phần (va chạm, tác động bên ngoài, tự vỡ) nên không đầy đủ. Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân là</p>"
   }
  },
  {

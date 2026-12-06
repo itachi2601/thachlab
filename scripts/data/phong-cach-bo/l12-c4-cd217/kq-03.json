@@ -253,25 +253,12 @@
   ],
   "ly_do": "Phương án viết ngoài $…$, A và B thiếu dấu chấm; kí hiệu N, r, B trong đề chưa đặt trong $…$.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Từ thông qua khung dây",
-   "answer": 0,
    "options": [
     "$\\pi r^2NB$.",
     "$2\\pi rNB$.",
     "$r\\pi^2NB$.",
     "$2\\pi r^2NB$."
-   ],
-   "question": "Một khung dây dẫn phẳng gồm N vòng dây, tiết diện hình tròn có bán kính r. Khung dây đặt trong một từ trường đều có vectơ cảm ứng từ B vuông góc với mặt phẳng khung dây. Độ lớn từ thông qua khung dây được xác định theo biểu thức nào sau đây?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một vòng dây phẳng: $\\Phi = B.S.\\cos\\alpha$, với $\\alpha$ là góc giữa vectơ cảm ứng từ $\\vec{B}$ và vectơ pháp tuyến $\\vec{n}$ của mặt phẳng khung.</p><p class=\"text-base leading-relaxed my-2\">Theo đề, $\\vec{B}$ vuông góc với mặt phẳng khung dây nên $\\alpha = 0$, $\\cos\\alpha = 1$. Khi đó từ thông qua một vòng: $\\Phi_1 = B.S$.</p><p class=\"text-base leading-relaxed my-2\">Tiết diện hình tròn bán kính $r$ có diện tích $S = \\pi r^2$.</p><p class=\"text-base leading-relaxed my-2\">Khung có $N$ vòng dây mắc nối tiếp, cùng diện tích và cùng hướng với từ trường, nên từ thông tổng cộng: $\\Phi = N.B.S = N.B.\\pi r^2$.</p><p class=\"text-base leading-relaxed my-2\">Vậy độ lớn từ thông là $\\Phi = \\pi r^2 NB$, đáp án <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "distractorNotes": {
-    "B": "Lấy chu vi $2\\pi r$ thay cho diện tích hình tròn $\\pi r^2$ khi tính từ thông.",
-    "C": "Viết sai diện tích hình tròn: bình phương $\\pi$ thay vì bình phương bán kính $r$.",
-    "D": "Nhầm diện tích hình tròn $\\pi r^2$ với $2\\pi r^2$, thừa hệ số 2."
-   },
-   "difficultySource": "ai"
+   ]
   }
  },
  {
@@ -291,25 +278,13 @@
   ],
   "ly_do": "Phương án viết \"BStan\", \"BScos\" ngoài $…$, C thiếu dấu chấm, D thừa dấu chấm; lời giải dùng \"cos\", \"sin\" chữ trơn.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Từ thông qua khung dây",
-   "answer": 1,
    "options": [
     "$\\Phi = BS\\tan\\theta$.",
     "$\\Phi = BS\\sin\\theta$.",
     "$\\Phi = BS\\cot\\theta$.",
     "$\\Phi = BS\\cos\\theta$."
    ],
-   "question": "Một vòng dây dẫn có diện tích S , đặt trong từ trường đều có cảm ứng từ  $\\vec B$ . Góc hợp bởi vectơ cảm ứng từ  $\\vec B$  và mặt phẳng vòng dây là $\\theta$ . Từ thông Φ qua vòng dây được xác định bởi biểu thức",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\theta$ là góc giữa $\\vec B$ và mặt phẳng vòng dây nên góc giữa $\\vec B$ và pháp tuyến là $\\alpha = 90^\\circ - \\theta$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = BS\\cos(90^\\circ - \\theta) = BS\\sin\\theta$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $BS\\cos\\theta$ là nhầm $\\theta$ với góc giữa $\\vec B$ và pháp tuyến; hàm tan, cot không xuất hiện trong định nghĩa từ thông.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "distractorNotes": {
-    "A": "Dùng hàm tan không có cơ sở: từ thông tỉ lệ với thành phần $B$ vuông góc với mặt phẳng vòng dây.",
-    "C": "Dùng hàm cot không có cơ sở: từ thông chỉ phụ thuộc thành phần vuông góc của $B$, là hàm sin hoặc cos.",
-    "D": "Dùng nhầm góc: $\\cos$ ứng với góc giữa $\\vec{B}$ và pháp tuyến, không phải góc với mặt phẳng vòng dây."
-   },
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\theta$ là góc giữa $\\vec B$ và mặt phẳng vòng dây nên góc giữa $\\vec B$ và pháp tuyến là $\\alpha = 90^\\circ - \\theta$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = BS\\cos(90^\\circ - \\theta) = BS\\sin\\theta$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $BS\\cos\\theta$ là nhầm $\\theta$ với góc giữa $\\vec B$ và pháp tuyến; hàm tan, cot không xuất hiện trong định nghĩa từ thông.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {

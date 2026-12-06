@@ -76,20 +76,13 @@
   ],
   "ly_do": "Biểu thức i có ngoặc kép thừa \"((…))\", phương án viết \"1s\", \"0,01s\" dính đơn vị.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 3,
    "options": [
     "tần số là 100 Hz.",
     "số lần đổi chiều trung bình trong 1 s là 50 lần.",
     "chu kì dòng điện là 0,01 s.",
     "cường độ hiệu dụng là $2\\sqrt{2}$ A."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ tức thời $i=4\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (A). Dòng điện này có</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $i=I_0\\cos(\\omega t+\\varphi)$ đọc trực tiếp $I_0=4\\ \\text{A}$ và $\\omega=100\\pi\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{4}{\\sqrt2}=2\\sqrt2\\ \\text{A}$</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A: $f=\\dfrac{\\omega}{2\\pi}=50\\ \\text{Hz}$, còn 100 là số lần đổi chiều trong 1 s ($2f$) chứ không phải tần số. B: số lần đổi chiều trong 1 s là $2f=100$ lần, không phải 50. C: $T=\\dfrac{2\\pi}{\\omega}=0{,}02\\ \\text{s}$; 0,01 s là $T/2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ tức thời $i=4\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (A). Dòng điện này có</p>"
   }
  },
  {
@@ -111,20 +104,13 @@
   ],
   "ly_do": "Phương án viết \"1/120s.\" phân số gạch chéo dính đơn vị; đề có \"110 $\\sqrt6$ V .\" khoảng trắng lệch.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 1,
    "options": [
     "$\\dfrac{1}{120}$ s.",
     "$\\dfrac{1}{150}$ s.",
     "$\\dfrac{1}{60}$ s.",
     "$\\dfrac{1}{75}$ s."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một linh kiện được đặt dưới một điện áp xoay chiều có giá trị hiệu dụng 220 V và tần số 50 Hz. Linh kiện chỉ hoạt động khi điện áp tức thời có độ lớn không nhỏ hơn $110\\sqrt{6}$ V. Thời gian linh kiện hoạt động trong mỗi chu kì bằng</p>",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u=U_0\\cos\\varphi$ với $U_0=U\\sqrt2$, nên điều kiện $|u|\\ge110\\sqrt6$ V đổi được thành điều kiện về góc pha rồi quy ra thời gian trong một chu kì.</p><p class=\"text-base leading-relaxed my-2\">$U_0=220\\sqrt2$ V, $T=\\dfrac1{50}$ s, $\\dfrac{|u|}{U_0}\\ge\\dfrac{110\\sqrt6}{220\\sqrt2}=\\dfrac{\\sqrt3}2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$|\\cos\\varphi|\\ge\\dfrac{\\sqrt3}2$, tức pha nằm trong $\\pm30^\\circ$ quanh $0^\\circ$ và quanh $180^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Tổng góc quét trong một chu kì là $4\\cdot30^\\circ=120^\\circ$, ứng với $\\dfrac T3=\\dfrac1{150}$ s.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $\\dfrac1{75}$ s ứng với $\\dfrac23T=240^\\circ$, đó là thời gian linh kiện không hoạt động; $\\dfrac1{60}$ s ứng với $\\dfrac56T=300^\\circ$ và $\\dfrac1{120}$ s ứng với $150^\\circ$, đều khác $120^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một linh kiện được đặt dưới một điện áp xoay chiều có giá trị hiệu dụng 220 V và tần số 50 Hz. Linh kiện chỉ hoạt động khi điện áp tức thời có độ lớn không nhỏ hơn $110\\sqrt{6}$ V. Thời gian linh kiện hoạt động trong mỗi chu kì bằng</p>"
   }
  },
  {
@@ -171,33 +157,14 @@
  },
  {
   "id": 1475693,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11",
    "B12"
   ],
-  "ly_do": "Đồ thị: i = 0 và đang tăng tại t = 0, đỉnh 4 A, T = 0,02 s — đáp án khớp; lời giải ý a lập luận ngược (\"Vì… đang giảm\"), ý d viết sai biểu thức thiếu t; ý b, d dính đơn vị trong công thức. | kiem-code: đề bỏ câu dẫn 'Dựa vào đồ thị' nên 4 ý đứng trơ.",
+  "ly_do": "Đồ thị: i = 0 và đang tăng tại t = 0, đỉnh 4 A, T = 0,02 s — đáp án khớp; lời giải ý a lập luận ngược (\"Vì… đang giảm\"), ý d viết sai biểu thức thiếu t; ý b, d dính đơn vị trong công thức. | kiem-code: đề bỏ câu dẫn 'Dựa vào đồ thị' nên 4 ý đứng trơ. · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Đồ thị hình bên biểu diễn sự biến thiên của cường độ dòng điện theo thời gian.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045403773-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "statements": [
-    {
-     "text": "Tại thời điểm $t = 0$ dòng điện có giá trị bằng 0 và đang giảm.",
-     "answer": false
-    },
-    {
-     "text": "Cường độ dòng điện hiệu dụng $I=2\\sqrt{2}$ A.",
-     "answer": true
-    },
-    {
-     "text": "Tần số góc của dòng điện là $50\\pi$ rad/s.",
-     "answer": false
-    },
-    {
-     "text": "Tại thời điểm $t = 1{,}25$ s, cường độ dòng điện tức thời bằng 0.",
-     "answer": true
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tại $t = 0$, $i = 0$ nhưng ngay sau đó $i$ tăng lên đỉnh 4 A, tức dòng điện đang tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đồ thị cho $I_0 = 4$ A nên $I = \\dfrac{I_0}{\\sqrt2} = 2\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đồ thị cho $T = 0{,}02$ s nên $\\omega = \\dfrac{2\\pi}{T} = 100\\pi$ rad/s, chứ không phải $50\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $t = 1{,}25$ s $= 62{,}5T$; sau 62 chu kì và thêm nửa chu kì, dòng điện có giá trị như tại $t = 0{,}01$ s, tức $i = 0$.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đồ thị cho $i=0$ tại $t=0$ nhưng ngay sau đó $i$ tăng lên dương, nên dòng điện đang tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $I_0=4$ A nên $I=\\dfrac{I_0}{\\sqrt2}=2\\sqrt2$ A.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chu kì $T=0,02$ s nên $\\omega=\\dfrac{2\\pi}{T}=100\\pi$ rad/s, không phải $50\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại $t=0$, $i=0$ và đang tăng nên $\\varphi_i=-\\dfrac{\\pi}{2}$, $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ A. Với $t=1,25$ s: $i=4\\cos\\left(125\\pi-\\dfrac{\\pi}{2}\\right)=0$.</p>"
   }
  },
  {
@@ -210,11 +177,15 @@
  },
  {
   "id": 1479597,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải I = 50/√2 ≈ 35,36 → 35,4 A (lời giải cũng ra 35,4) nhưng đáp án lưu \"35,6\" — lệch đáp số."
+  "ly_do": "Tự giải I = 50/√2 ≈ 35,36 → 35,4 A (lời giải cũng ra 35,4) nhưng đáp án lưu \"35,6\" — lệch đáp số. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "35,4",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{50}{\\sqrt2}\\approx 35,355$ A, làm tròn đến hàng phần mười được $35,4$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lấy $I=\\dfrac{I_0}{2}=25$ A là nhầm công thức giá trị hiệu dụng.</p>"
+  }
  },
  {
   "id": 1480096,
@@ -225,20 +196,13 @@
   ],
   "ly_do": "Nhiễu C \"4 mA\" không ứng lỗi tính nào; lời giải viết $0,2$, $4,8\\pi$ không dùng {,}. Tự giải E0 = 4,8π V, I0 = 4π A, I = 2√2π A — đáp án D đúng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 3,
    "options": [
     "$2\\sqrt{2}$ A.",
     "$4\\pi$ A.",
     "$\\sqrt{2}$ A.",
     "$2\\sqrt{2}\\pi$ A."
    ],
-   "question": "Một khung dây dẫn kín có diện tích 24 cm<sup>2</sup> gồm 100 vòng dây và quay đều với tốc độ 50 vòng/giây quanh trục Δ nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ của từ trường đều có độ lớn cảm ứng từ bằng 0,2 T. Điện trở của khung dây dẫn là 1,2 Ω.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045614125-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Cường độ dòng điện hiệu dụng chạy trong khung dây dẫn kín là",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều sinh suất điện động cực đại $E_0 = NBS\\omega$; khung kín có điện trở $R$ nên $I_0 = \\dfrac{E_0}{R}$ và $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = 2\\pi\\cdot50 = 100\\pi$ rad/s; $E_0 = 100\\cdot0{,}2\\cdot24.10^{-4}\\cdot100\\pi = 4{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">$I_0 = \\dfrac{4{,}8\\pi}{1{,}2} = 4\\pi$ A; $I = \\dfrac{4\\pi}{\\sqrt2} = 2\\sqrt2\\pi$ A $\\approx 8{,}9$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($4\\pi$ A) là cường độ cực đại, chưa chia $\\sqrt2$; A ($2\\sqrt2$ A) lấy $\\omega = 100$ rad/s, quên $\\pi$; C ($\\sqrt2$ A) lấy $\\omega = 50$ rad/s, nhầm tốc độ quay 50 vòng/s với tốc độ góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều sinh suất điện động cực đại $E_0 = NBS\\omega$; khung kín có điện trở $R$ nên $I_0 = \\dfrac{E_0}{R}$ và $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega = 2\\pi\\cdot50 = 100\\pi$ rad/s; $E_0 = 100\\cdot0{,}2\\cdot24.10^{-4}\\cdot100\\pi = 4{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">$I_0 = \\dfrac{4{,}8\\pi}{1{,}2} = 4\\pi$ A; $I = \\dfrac{4\\pi}{\\sqrt2} = 2\\sqrt2\\pi$ A $\\approx 8{,}9$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($4\\pi$ A) là cường độ cực đại, chưa chia $\\sqrt2$; A ($2\\sqrt2$ A) lấy $\\omega = 100$ rad/s, quên $\\pi$; C ($\\sqrt2$ A) lấy $\\omega = 50$ rad/s, nhầm tốc độ quay 50 vòng/s với tốc độ góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
   }
  },
  {
@@ -288,20 +252,12 @@
   ],
   "ly_do": "Đồ thị đỉnh ±200 V khớp đáp án 100√2 V; phương án viết \"100  $\\sqrt2$ V.\", \"100V.\" cách lệch, dính đơn vị.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 0,
    "options": [
     "$100\\sqrt{2}$ V.",
     "$200\\sqrt{2}$ V.",
     "100 V.",
     "200 V."
-   ],
-   "question": "Hình vẽ bên là đồ thị biểu diễn điện áp xoay chiều theo thời gian giữa hai đầu của một đoạn mạch điện xoay chiều.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046258586-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Điện áp hiệu dụng giữa hai đầu đoạn mạch là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều hình sin có giá trị hiệu dụng bằng giá trị cực đại chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, điện áp cực đại $U_0=200$ V.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{U_0}{\\sqrt2}=\\dfrac{200}{\\sqrt2}=100\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (200 V) lấy giá trị cực đại làm giá trị hiệu dụng. C (100 V) ra từ $\\dfrac{200}{2}$, tức chia 2 thay vì chia $\\sqrt2$. B ($200\\sqrt2$ V) là nhân $\\sqrt2$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {
@@ -321,20 +277,13 @@
   ],
   "ly_do": "Đồ thị đỉnh 3,0 V khớp đáp án 1,5√2 V; đề nêu tên trường thừa, \"R = 12 Ω\" chữ trơn; phương án \"1.5 V.\" dấu chấm thập phân, \"$1,5\\sqrt2V$\" dính đơn vị.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 0,
    "options": [
     "$1{,}5\\sqrt{2}$ V.",
     "1,5 V.",
     "$3\\sqrt{2}$ V.",
     "3 V."
    ],
-   "question": "Một nhóm học sinh dùng cảm biến điện thế đo điện áp xoay chiều đặt vào hai đầu điện trở $R = 12\\ \\Omega$ và vẽ được đồ thị điện áp như hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046809658-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Điện áp hiệu dụng giữa hai đầu $R$ có giá trị là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp hình sin có $U=\\dfrac{U_0}{\\sqrt2}$, với $U_0$ là biên độ đọc từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị, đỉnh sóng ở $3{,}0$ V nên $U_0=3$ V.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{3}{\\sqrt2}=1{,}5\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (3 V) lấy biên độ làm giá trị hiệu dụng. C ($3\\sqrt2$ V) là nhân $\\sqrt2$ thay vì chia. B (1,5 V) ra từ $\\dfrac{3}{2}$, tức chia 2 thay vì chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Một nhóm học sinh dùng cảm biến điện thế đo điện áp xoay chiều đặt vào hai đầu điện trở $R = 12\\ \\Omega$ và vẽ được đồ thị điện áp như hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046809658-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Điện áp hiệu dụng giữa hai đầu $R$ có giá trị là"
   }
  },
  {
@@ -346,10 +295,6 @@
   ],
   "ly_do": "Biểu thức cường độ dòng điện ghi đơn vị (V); phương án dính đơn vị; lời giải gạt D \"không phù hợp\" mà không nêu lỗi (6 A = I0√2).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Giá trị hiệu dụng của dòng điện xoay chiều",
-   "answer": 2,
    "options": [
     "$120\\pi$ A.",
     "$3\\sqrt{2}$ A.",
@@ -357,9 +302,7 @@
     "6 A."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ tức thời $i=3\\sqrt{2}\\cos(120\\pi t)$ (A). Giá trị hiệu dụng của dòng điện là</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i = I_0\\cos(\\omega t + \\varphi)$, giá trị hiệu dụng $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0 = 3\\sqrt2$ A nên $I = \\dfrac{3\\sqrt2}{\\sqrt2} = 3$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($120\\pi$) là tần số góc, không phải cường độ; B ($3\\sqrt2$ A) là cường độ cực đại; D (6 A) là $I_0\\sqrt2$, nhân $\\sqrt2$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i = I_0\\cos(\\omega t + \\varphi)$, giá trị hiệu dụng $I = \\dfrac{I_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0 = 3\\sqrt2$ A nên $I = \\dfrac{3\\sqrt2}{\\sqrt2} = 3$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($120\\pi$) là tần số góc, không phải cường độ; B ($3\\sqrt2$ A) là cường độ cực đại; D (6 A) là $I_0\\sqrt2$, nhân $\\sqrt2$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
   }
  },
  {

@@ -46,10 +46,6 @@
   ],
   "ly_do": "Câu dẫn cụt (\"…thì độ lớn suất điện động cảm ứng … trong thời gian từ trường biến đổi.\" thiếu \"là\"); nhiễu 180, 160, 80 μV bịa (lời giải gán cho nhầm cos/sin nhưng cos 30° cho 346 μV). Thay nhiễu bằng lỗi thật. Giữ nguyên phương án đúng A.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Từ thông qua khung dây",
-   "answer": 0,
    "options": [
     "$200 \\left( \\mu V \\right).$",
     "$346 \\left( \\mu V \\right).$",
@@ -57,9 +53,7 @@
     "$400 \\left( \\mu V \\right).$"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng diện tích $20\\ \\text{cm}^{2}$, gồm 10 vòng được đặt trong từ trường đều. Vectơ cảm ứng từ hợp với mặt phẳng khung dây góc $30^\\circ$ và có độ lớn bằng $2.10^{-4}$ T. Người ta làm cho từ trường giảm đều đến 0 trong thời gian 0,01 s. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây trong thời gian từ trường biến đổi là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Góc giữa $\\vec B$ và mặt phẳng khung là $30^\\circ$ nên góc giữa $\\vec B$ và pháp tuyến là $\\alpha=60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Từ thông qua mỗi vòng lúc đầu: $\\Phi_1=BS\\cos60^\\circ=2.10^{-4}\\cdot20.10^{-4}\\cdot0{,}5=2.10^{-7}$ Wb; lúc sau $\\Phi_2=0$.</p><p class=\"text-base leading-relaxed my-2\">$|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}=10\\cdot\\dfrac{2.10^{-7}}{0{,}01}=2.10^{-4}$ V $=200\\ \\mu$V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 346 μV là dùng $\\cos30^\\circ$ (lẫn góc với mặt phẳng); 20 μV là quên nhân số vòng $N=10$; 400 μV là quên nhân $\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng $\\cos30^\\circ$: lẫn góc giữa $\\vec B$ với mặt phẳng và góc với pháp tuyến.",
     "C": "Quên nhân số vòng $N=10$.",

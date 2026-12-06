@@ -171,11 +171,6 @@
   ],
   "ly_do": "Ý b) sai chỉ do đảo chữ số (5265 thay 5625), không kiểm khái niệm; thay bằng ý về áp suất sau nén. Ý a, c, d giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật Boyle. Định luật Charles",
-   "question": "Một quả bóng có dung tích 2,5 lít. Người ta bơm 45 lần không khí ở áp suất  $10^5 Pa$  vào bóng. Mỗi lần bơm được  $125 cm^3$  không khí. Coi quả bóng trước khi bơm không có không khí và trong khi bơm nhiệt độ của không khí không thay đổi.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Sau mỗi lần bơm, thể tích không khí được đưa vào quả bóng là 0,125 lít.",
@@ -195,7 +190,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi lần bơm $125\\ \\text{cm}^3=0{,}125$ lít.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tổng thể tích khí bơm vào là $45\\cdot125=5625\\ \\text{cm}^3$, lớn hơn dung tích bóng $2500\\ \\text{cm}^3$ nên khí bị nén, áp suất trong bóng lớn hơn $10^5$ Pa chứ không nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ không đổi nên khí bơm vào biến đổi đẳng nhiệt, áp dụng được định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $p_2=\\dfrac{p_1V_1}{V_2}=\\dfrac{10^{5}\\cdot5625}{2500}=2{,}25\\cdot10^{5}$ Pa chứ không phải $2{,}0\\cdot10^{5}$ Pa.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Khí bơm vào bị nén đến thể tích bóng nên áp suất tăng, không giảm.",
     "3": "Đúng là 2,25·10^5 Pa, không phải 2,0·10^5 Pa."
@@ -292,11 +286,6 @@
   ],
   "ly_do": "Cả 4 ý đều Đúng; đổi b) và d) thành ý sai có hiểu lầm cụ thể (quên nén khí; dùng nhiệt độ Celsius). Đã kiểm a) 0,04 mol, c) 140 phút.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật Boyle. Định luật Charles",
-   "question": "Hình bên là ngôi nhà giả chiến do Quân đội nhân dân Việt Nam sản xuất. Các cột trụ và thanh đỡ của ngôi nhà được làm bằng các ống cao su rỗng nối thông với nhau tạo thành. Để dựng nhà thì ta cần bơm khí vào để làm căng cứng các ống cao su. Tổng thể tích của các ống cao su là 1,4 m<sup>3</sup>. Người ta dùng máy bơm có công suất bơm là 1 lít/s để bơm không khí vào. Xem nhiệt độ của khối khí bơm vào thay đổi không đáng kể; nhiệt độ khối khí trong các ống luôn bằng nhiệt độ ngoài trời và bỏ qua sự dãn nở vì nhiệt của các ống cao su. Biết không khí được bơm vào có áp suất 10<sup>5</sup> Pa ở nhiệt độ 27 °C và ban đầu trong các ống chưa có khí. Để ngôi nhà được vững chắc thì áp suất khối khí trong các ống cao su phải là 6.10<sup>5</sup> Pa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045616194-hinh-13.webp\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Lượng khí được bơm vào trong mỗi giây có số mol xấp xỉ bằng 0,04 mol.",
@@ -316,7 +305,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Mỗi giây bơm 1 lít khí ở $10^{5}$ Pa, 300 K: $n=\\dfrac{pV}{RT}=\\dfrac{10^{5}\\cdot10^{-3}}{8{,}31\\cdot300}\\approx0{,}04$ mol.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khí bơm vào (đo ở $10^{5}$ Pa) bị nén đến $6\\cdot10^{5}$ Pa trong ống: $V_1=\\dfrac{p_2V_2}{p_1}=\\dfrac{6\\cdot10^{5}\\cdot1{,}4}{10^{5}}=8{,}4$ m³ chứ không phải 1,4 m³.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $t=\\dfrac{8{,}4\\cdot10^{3}\\ \\text{lít}}{1\\ \\text{lít/s}}=8400\\ \\text{s}=140$ phút.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thể tích ống không đổi nên $p_3=p_2\\dfrac{T_3}{T_2}=6\\cdot10^{5}\\cdot\\dfrac{310}{300}=6{,}2\\cdot10^{5}$ Pa (nhiệt độ phải đổi sang kelvin), chứ không phải $8{,}2\\cdot10^{5}$ Pa.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Quên khí bị nén: lượng khí cần bơm đo ở $10^5$ Pa là 8,4 m³.",
     "3": "8,2·10^5 Pa ra từ $6\\cdot\\dfrac{37}{27}$, dùng nhiệt độ Celsius thay vì kelvin."
@@ -332,11 +320,6 @@
   ],
   "ly_do": "Ý b) và d) bị cắt cụt giữa câu (kết thúc \"áp\", \"nhiệt độ khí\") nên không đánh giá được; viết lại 4 ý đủ câu, mỗi ý một khái niệm, 2 đúng 2 sai.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Định luật Boyle. Định luật Charles",
-   "question": "Bong bóng cá là một phần nội quan của con cá, giống như túi chứa khí giúp cá điều chỉnh tỉ trọng và giữ thăng bằng khi bơi. Nhóm học sinh quan sát thấy, các ngư dân thường kéo lưới cá lên khỏi mặt nước một cách từ từ mà không phải là đột ngột.",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi cá được kéo lên gần mặt nước, áp suất của nước tác dụng lên cá giảm.",
@@ -356,7 +339,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Càng lên gần mặt nước, cột nước phía trên càng thấp nên áp suất nước giảm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bong bóng là túi kín nên số phân tử khí không đổi; bong bóng phồng do áp suất giảm, không phải do thêm phân tử khí.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ không đổi nên $pV=\\text{hằng số}$: $p$ giảm thì $V$ tăng. Kéo đột ngột thì $V$ tăng đột ngột, bong bóng dễ vỡ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt độ khí trong bong bóng gần như không đổi vì nằm trong cơ thể cá; nguyên nhân chính là áp suất nước giảm.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Túi kín nên số phân tử khí không đổi.",
     "3": "Thể tích tăng do áp suất giảm (Boyle), không phải do nhiệt độ nước."

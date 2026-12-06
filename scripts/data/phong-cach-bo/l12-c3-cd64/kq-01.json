@@ -31,20 +31,13 @@
   ],
   "ly_do": "Đáp án C đúng ($p_1/p_2=\\mu_1T_1/\\mu_2T_2=0{,}5$); phương án ghi \"0,5\" bằng dấu chấm và có dấu cách thừa; lời giải gán sai nguồn gốc nhiễu A (đảo tỉ lệ nhiệt độ chỉ ra 8, không phải 4).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 2,
    "options": [
     "$p_1=4p_2$.",
     "$p_1=2p_2$.",
     "$p_1=0{,}5p_2$.",
     "$p_1=p_2$."
    ],
-   "question": "Hai bình kín A và B chứa cùng một loại khí có mật độ phân tử khí tương ứng là  $\\mu_1,\\mu_2$  sao cho  $\\mu_1=2\\mu_2$ . Nếu nhiệt độ tuyệt đối của bình B gấp 4 lần nhiệt độ tuyệt đối của bình A thì áp suất của bình A và B lúc đó lần lượt là  $p_1$  và  $p_2$ . Kết luận nào sau đây đúng?",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất khí theo mật độ phân tử và nhiệt độ: $p = \\mu kT$ (cùng loại khí, cùng hằng số $k$).</p><p class=\"text-base leading-relaxed my-2\">Đề cho $\\mu_1 = 2\\mu_2$ và $T_2 = 4T_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_1}{p_2} = \\dfrac{\\mu_1 T_1}{\\mu_2 T_2} = \\dfrac{2\\mu_2 \\cdot T_1}{\\mu_2 \\cdot 4T_1} = \\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1 = 0{,}5\\,p_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p_1=4p_2$) ra khi bỏ qua mật độ và đảo tỉ số nhiệt độ thành $T_2/T_1$. B ($p_1=2p_2$) chỉ xét tỉ số mật độ, bỏ qua việc nhiệt độ bình B cao gấp 4 lần. D ($p_1 = p_2$) chỉ đúng nếu $\\mu_1T_1 = \\mu_2T_2$, ở đây $2\\mu_2T_1 \\ne 4\\mu_2T_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất khí theo mật độ phân tử và nhiệt độ: $p = \\mu kT$ (cùng loại khí, cùng hằng số $k$).</p><p class=\"text-base leading-relaxed my-2\">Đề cho $\\mu_1 = 2\\mu_2$ và $T_2 = 4T_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_1}{p_2} = \\dfrac{\\mu_1 T_1}{\\mu_2 T_2} = \\dfrac{2\\mu_2 \\cdot T_1}{\\mu_2 \\cdot 4T_1} = \\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1 = 0{,}5\\,p_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p_1=4p_2$) ra khi bỏ qua mật độ và đảo tỉ số nhiệt độ thành $T_2/T_1$. B ($p_1=2p_2$) chỉ xét tỉ số mật độ, bỏ qua việc nhiệt độ bình B cao gấp 4 lần. D ($p_1 = p_2$) chỉ đúng nếu $\\mu_1T_1 = \\mu_2T_2$, ở đây $2\\mu_2T_1 \\ne 4\\mu_2T_1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
   }
  },
  {
@@ -103,10 +96,6 @@
   ],
   "ly_do": "Nhiễu D \"$p=u^2kT$\" là ký hiệu bịa (u không có trong đề); đề sai chính tả \"Bolzmann\" và μ không trong $…$; đáp án C đúng giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 2,
    "options": [
     "$p=\\dfrac{3}{2}\\mu kT$.",
     "$p=\\dfrac{2}{3}\\mu kT$.",
@@ -114,9 +103,7 @@
     "$p=\\dfrac{1}{3}\\mu kT$."
    ],
    "question": "Gọi $k$ là hằng số Boltzmann. Một khối khí lí tưởng có mật độ phân tử là $\\mu$ ở nhiệt độ tuyệt đối $T$ thì áp suất $p$ của chất khí được tính bằng công thức",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ mô hình động học phân tử, phương trình trạng thái khí lí tưởng dạng phân tử là $p=\\mu kT$ ($\\mu$ là số phân tử trong một đơn vị thể tích).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có hệ số $\\dfrac32$ của động năng trung bình $\\overline{W_d}=\\dfrac32kT$, không phải của áp suất. B lấy $p=\\dfrac23\\mu\\overline{W_d}$ rồi thay $\\overline{W_d}=kT$. D lấy hệ số $\\dfrac13$ của công thức $p=\\dfrac13\\mu m\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm hệ số $\\dfrac32$ của động năng tịnh tiến trung bình với công thức áp suất.",
     "B": "Dùng $p=\\dfrac23\\mu\\overline{W_d}$ nhưng thay $\\overline{W_d}=kT$ (thiếu hệ số $\\dfrac32$).",
@@ -134,9 +121,6 @@
   ],
   "ly_do": "Đề dài kể chuyện làm giàu uranium, ký hiệu UF6/đồng vị lộn xộn; nhiễu C (3,026), D (3,012) là số bịa, không ứng với lỗi nào. Đáp số 1,004 đúng ($\\sqrt{352/349}$).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
    "answer": 3,
    "options": [
     "$1{,}009$.",
@@ -145,9 +129,7 @@
     "$1{,}004$."
    ],
    "question": "Để làm giàu đồng vị ${}^{235}\\text{U}$, uranium được chuyển thành khí uranium hexafluoride ($\\text{UF}_6$) rồi cho khuếch tán nhiều lần qua các vách ngăn xốp; phân tử nhẹ hơn khuếch tán nhanh hơn. Hiệu suất của vách ngăn được xác định bởi hệ số tách $\\alpha=\\sqrt{\\dfrac{\\overline{v_{235}^2}}{\\overline{v_{238}^2}}}$, với $\\overline{v_{235}^2}$ và $\\overline{v_{238}^2}$ lần lượt là trung bình của bình phương tốc độ của phân tử ${}^{235}\\text{UF}_6$ và ${}^{238}\\text{UF}_6$ ở cùng nhiệt độ. Biết khối lượng mol của ${}^{235}\\text{UF}_6$ là $349$ g/mol và của ${}^{238}\\text{UF}_6$ là $352$ g/mol. Coi $\\text{UF}_6$ là khí lí tưởng. Hệ số tách $\\alpha$ bằng (làm tròn đến chữ số hàng phần nghìn)",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với khí lí tưởng ở cùng nhiệt độ: $\\overline{v^2}=\\dfrac{3RT}{M}$, tức $\\overline{v^2}$ tỉ lệ nghịch với khối lượng mol.</p><p class=\"text-base leading-relaxed my-2\">$\\alpha=\\sqrt{\\dfrac{\\overline{v_{235}^2}}{\\overline{v_{238}^2}}}=\\sqrt{\\dfrac{M_{238}}{M_{235}}}=\\sqrt{\\dfrac{352}{349}}\\approx1{,}004$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}009$) là $\\dfrac{352}{349}\\approx1{,}0086$, quên lấy căn bậc hai. B ($0{,}996$) là $\\sqrt{\\dfrac{349}{352}}$, đảo tỉ số khối lượng mol. C ($0{,}991$) là $\\dfrac{349}{352}$, vừa đảo tỉ số vừa quên căn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên lấy căn bậc hai: $352/349\\approx1{,}009$.",
     "B": "Đảo tỉ số: dùng $\\sqrt{349/352}$.",
@@ -176,10 +158,6 @@
   ],
   "ly_do": "Đề \"khối khí có khối lượng m\" gây hiểu nhầm m là khối lượng cả khối (lời giải dùng m là khối lượng một phân tử); $v^2$ thiếu gạch ngang trung bình trong khi đề nói \"trung bình\".",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 1,
    "options": [
     "$p=m\\mu\\overline{v^2}$.",
     "$p=\\dfrac{1}{3}m\\mu\\overline{v^2}$.",
@@ -187,9 +165,7 @@
     "$p=\\dfrac{2}{3}m\\mu\\overline{v^2}$."
    ],
    "question": "Một khối khí gồm các phân tử có khối lượng mỗi phân tử là $m$, mật độ phân tử là $\\mu$, trung bình của các bình phương tốc độ phân tử là $\\overline{v^2}$. Áp suất chất khí theo mô hình động học phân tử là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo mô hình động học phân tử, $p=\\dfrac13\\mu m\\overline{v^2}$ với $\\mu$ là mật độ phân tử, $m$ là khối lượng một phân tử, $\\overline{v^2}$ là trung bình của bình phương tốc độ.</p><p class=\"text-base leading-relaxed my-2\">Vậy $p=\\dfrac13 m\\mu\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($m\\mu\\overline{v^2}$) gấp 3 lần, bỏ hệ số $\\dfrac13$. C ($\\dfrac32$) gấp 4,5 lần đáp án đúng. D ($\\dfrac23$) là hệ số của công thức $p=\\dfrac23\\mu\\overline{W_d}$ nhưng thay $\\overline{W_d}=m\\overline{v^2}$ (thiếu $\\dfrac12$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo mô hình động học phân tử, $p=\\dfrac13\\mu m\\overline{v^2}$ với $\\mu$ là mật độ phân tử, $m$ là khối lượng một phân tử, $\\overline{v^2}$ là trung bình của bình phương tốc độ.</p><p class=\"text-base leading-relaxed my-2\">Vậy $p=\\dfrac13 m\\mu\\overline{v^2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($m\\mu\\overline{v^2}$) gấp 3 lần, bỏ hệ số $\\dfrac13$. C ($\\dfrac32$) gấp 4,5 lần đáp án đúng. D ($\\dfrac23$) là hệ số của công thức $p=\\dfrac23\\mu\\overline{W_d}$ nhưng thay $\\overline{W_d}=m\\overline{v^2}$ (thiếu $\\dfrac12$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -202,11 +178,7 @@
   ],
   "ly_do": "Ý \"mật độ phân tử\" là ý nhận biết nằm sau ý tính toán (B9); đề không cho hằng số k dù ý d cần; \"299,44 K\" quá chi tiết; số mũ viết bằng <sup>. Nội dung 4 ý đúng/sai đều khớp tính toán.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Áp suất và động năng phân tử khí",
    "question": "Áp suất của một khối khí lí tưởng là $2$ MPa, số phân tử khí trong $1\\ \\text{cm}^3$ là $4{,}84\\cdot10^{20}$. Lấy $k=1{,}38\\cdot10^{-23}$ J/K.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Mật độ phân tử của khối khí là $4{,}84\\cdot10^{26}$ phân tử/m<sup>3</sup>.",
@@ -226,7 +198,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ phân tử $\\mu=\\dfrac{N}{V}=\\dfrac{4{,}84\\cdot10^{20}}{10^{-6}}=4{,}84\\cdot10^{26}\\ \\text{m}^{-3}$; áp suất khí lí tưởng $p=\\dfrac23\\mu\\overline{W_d}=\\mu kT$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Đổi $1\\ \\text{cm}^3=10^{-6}\\ \\text{m}^3$ nên $\\mu=4{,}84\\cdot10^{26}$ phân tử/m<sup>3</sup>.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\dfrac12m\\overline{v^2}=\\dfrac32kT$ nên $v_{\\text{rms}}\\sim\\sqrt{T}$: nhiệt độ tăng gấp đôi thì tốc độ chỉ tăng $\\sqrt2$ lần, chứ không phải 2 lần.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\overline{W_d}=\\dfrac{3p}{2\\mu}=\\dfrac{3\\cdot2\\cdot10^{6}}{2\\cdot4{,}84\\cdot10^{26}}\\approx6{,}2\\cdot10^{-21}\\ \\text{J}$, chứ không phải $8{,}26\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $T=\\dfrac{p}{\\mu k}=\\dfrac{2\\cdot10^{6}}{4{,}84\\cdot10^{26}\\cdot1{,}38\\cdot10^{-23}}\\approx299$ K.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Tốc độ căn quân phương tỉ lệ $\\sqrt T$, nhiệt độ gấp đôi thì tốc độ tăng $\\sqrt2$ lần.",
     "2": "Tính đúng được $\\overline{W_d}\\approx6{,}2\\cdot10^{-21}$ J, không phải $8{,}26\\cdot10^{-21}$ J."
@@ -266,20 +237,13 @@
   ],
   "ly_do": "Đáp án 3,3.10^3 Pa đúng (thành phần pháp tuyến 500 m/s); số thập phân dùng dấu chấm, đơn vị lẫn trong $…$. Trùng ý với 1481913, giữ câu này.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 0,
    "options": [
     "$3{,}3\\cdot10^{3}$ Pa.",
     "$3{,}3\\cdot10^{5}$ Pa.",
     "$33$ kPa.",
     "$3{,}3$ Pa."
    ],
-   "question": "Khối lượng của một phân tử khí hydrogen là $3{,}3\\cdot10^{-24}$ g. Biết rằng trong 1 s có $10^{23}$ phân tử khí hydrogen chuyển động với tốc độ $1000$ m/s đập vào diện tích $1\\ \\text{cm}^2$ của thành bình theo phương nghiêng $30^{\\circ}$ so với mặt thành. Áp suất khí lên thành bình là bao nhiêu?",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất do các phân tử va chạm thành bình bằng lực trung bình trên một đơn vị diện tích; lực bằng độ biến thiên động lượng theo phương PHÁP TUYẾN mỗi giây.</p><p class=\"text-base leading-relaxed my-2\">Phương chuyển động nghiêng $30^\\circ$ với thành bình nên hợp với pháp tuyến góc $60^\\circ$; mỗi phân tử đổi thành phần pháp tuyến từ $+mv\\cos60^\\circ$ sang $-mv\\cos60^\\circ$, độ biến thiên $2mv\\cos60^\\circ=mv$.</p><p class=\"text-base leading-relaxed my-2\">$m=3{,}3\\cdot10^{-24}\\ \\text{g}=3{,}3\\cdot10^{-27}\\ \\text{kg}$; $S=1\\ \\text{cm}^2=10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$p=\\dfrac{F}{S}=\\dfrac{N\\cdot2mv\\cos60^\\circ}{S\\,\\Delta t}=\\dfrac{10^{23}\\cdot3{,}3\\cdot10^{-27}\\cdot1000}{10^{-4}\\cdot1}=3{,}3\\cdot10^3\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: nếu lấy $30^\\circ$ làm góc với pháp tuyến thì $p\\approx5{,}7\\cdot10^3\\ \\text{Pa}$, cũng không phải đáp án; $3{,}3\\cdot10^5\\ \\text{Pa}$, $33\\ \\text{kPa}$ và $3{,}3\\ \\text{Pa}$ đều lệch bậc lũy thừa $10$ so với $3{,}3\\cdot10^3\\ \\text{Pa}$, không khớp phép tính khi đổi đúng $\\text{g}\\to\\text{kg}$ và $\\text{cm}^2\\to\\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Khối lượng của một phân tử khí hydrogen là $3{,}3\\cdot10^{-24}$ g. Biết rằng trong 1 s có $10^{23}$ phân tử khí hydrogen chuyển động với tốc độ $1000$ m/s đập vào diện tích $1\\ \\text{cm}^2$ của thành bình theo phương nghiêng $30^{\\circ}$ so với mặt thành. Áp suất khí lên thành bình là bao nhiêu?"
   }
  },
  {
@@ -292,9 +256,6 @@
   ],
   "ly_do": "Nhiễu 5,0e10 / 7,2e5 / 4,5e11 là số bịa, không ứng với lỗi nào; lời giải ngắn dùng ký hiệu Unicode, thiếu \"Sai vì\". Lưu ý số liệu p=3.10^9 Pa phi thực tế nhưng đáp số 7,2.10^23 nhất quán.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
    "answer": 1,
    "options": [
     "$7{,}2\\cdot10^{29}$.",
@@ -303,9 +264,7 @@
     "$7{,}2\\cdot10^{17}$."
    ],
    "question": "Một khối khí ở nhiệt độ $27\\,^{\\circ}\\text{C}$ có áp suất $p=3\\cdot10^{9}$ Pa. Hằng số Boltzmann $k=1{,}38\\cdot10^{-23}$ J/K. Số phân tử trong mỗi $\\text{cm}^3$ của khối khí bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất khí lí tưởng $p=\\mu kT$ với $\\mu$ là số phân tử trong $1\\ \\text{m}^3$, $T=27+273=300$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\mu=\\dfrac{p}{kT}=\\dfrac{3\\cdot10^{9}}{1{,}38\\cdot10^{-23}\\cdot300}\\approx7{,}2\\cdot10^{29}\\ \\text{phân tử/m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $1\\ \\text{cm}^3=10^{-6}\\ \\text{m}^3$: số phân tử trong $1\\ \\text{cm}^3$ là $7{,}2\\cdot10^{29}\\cdot10^{-6}\\approx7{,}2\\cdot10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($7{,}2\\cdot10^{29}$) là số phân tử trong $1\\ \\text{m}^3$, chưa đổi sang $\\text{cm}^3$. C ($8{,}1\\cdot10^{24}$) ra khi thay $T=27$ thay vì $300$ K. D ($7{,}2\\cdot10^{17}$) ra khi đổi nhầm $1\\ \\text{cm}^3=10^{-12}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chưa đổi từ $\\text{m}^3$ sang $\\text{cm}^3$.",
     "C": "Dùng nhiệt độ $27$ (độ C) thay vì $300$ K.",
@@ -321,20 +280,13 @@
   ],
   "ly_do": "Phương án dùng $v^2$ thay vì $\\overline{v^2}$ trong khi đề hỏi \"trung bình của bình phương tốc độ\"; đáp án A đúng, nhiễu B/C/D là lỗi kinh điển.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 0,
    "options": [
     "$\\overline{v^2}=\\dfrac{v_1^2+v_2^2+\\dots+v_N^2}{N}$.",
     "$\\overline{v^2}=\\dfrac{(v_1+v_2+\\dots+v_N)^2}{N}$.",
     "$\\overline{v^2}=v_1^2+v_2^2+\\dots+v_N^2$.",
     "$\\overline{v^2}=\\sqrt{\\dfrac{v_1^2+v_2^2+\\dots+v_N^2}{N}}$."
    ],
-   "question": "Xét khối khí chứa trong một bình kín, gồm $N$ phân tử chuyển động hỗn loạn với các tốc độ $v_1,v_2,\\dots,v_N$. Trung bình của các bình phương tốc độ phân tử, kí hiệu $\\overline{v^2}$, được xác định theo công thức",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trung bình của bình phương tốc độ là trung bình cộng của các $v_i^2$, tức tổng các $v_i^2$ chia cho số phân tử.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{v^2}=\\dfrac{v_1^2+v_2^2+\\dots+v_N^2}{N}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B bình phương tổng rồi mới chia $N$; kiểm với $N=2$, $v_1=v_2=1$: B cho $\\dfrac{(1+1)^2}{2}=2$ còn trung bình bình phương đúng là $\\dfrac{1+1}{2}=1$. C thiếu phép chia cho $N$ (là tổng chứ không phải trung bình). D là căn bậc hai của trung bình bình phương (tốc độ căn quân phương), không phải bản thân trung bình bình phương.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "question": "Xét khối khí chứa trong một bình kín, gồm $N$ phân tử chuyển động hỗn loạn với các tốc độ $v_1,v_2,\\dots,v_N$. Trung bình của các bình phương tốc độ phân tử, kí hiệu $\\overline{v^2}$, được xác định theo công thức"
   }
  },
  {
@@ -366,11 +318,6 @@
   ],
   "ly_do": "Ý d bị cụt (\"áp suất khí bằng\" không có công thức) nên không đánh giá được; ý c ghép hai vế (xung lượng $Nmv/6$ sai + áp suất đúng) nên không dứt khoát; lời giải sai chính tả và biểu thức ΔS bị ghi sai. Hình 16, 17 đã xem: khớp mô tả hộp H và tấm A.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Áp suất và động năng phân tử khí",
-   "question": "Để khảo sát mối liên hệ giữa chuyển động phân tử và áp suất khí lý tưởng, người ta xét một mô hình đơn giản trong đó các phân tử khí chuyển động không bị giới hạn bởi thành bình (hình a). Giả sử tất cả phân tử đều có cùng tốc độ v và chuyển động chỉ theo các phương của hệ trục tọa độ vuông góc OXYZ (hình b). Trong không gian khí, đặt tấm chắn A có khối lượng lớn, mặt tấm vuông góc với trục OX. Xét hình hộp chữ nhật H có đáy thuộc mặt tấm A, diện tích đáy ΔS, chiều dài theo trục OX là v.Δt. Trong hình hộp có N phân tử, khối lượng mỗi phân tử là m, mật độ phân tử là n.<br>Hình a<br>Hình b<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046607819-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046607988-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Trong thời gian $\\Delta t$ chỉ những phân tử có vận tốc $\\vec{v}$ cùng hướng với trục OX và nằm trong hình hộp H mới đập vào diện tích $\\Delta S$.",
@@ -390,7 +337,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trong mô hình này, chỉ phân tử có vận tốc hướng theo $+\\text{OX}$ và nằm trong hộp H (chiều dài $v\\Delta t$) mới đến được $\\Delta S$ trong thời gian $\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Mật độ phân tử không đổi nên số phân tử đi vào hộp H bằng số phân tử đi ra khỏi nó.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Chỉ $\\dfrac N6$ phân tử có vận tốc hướng về tấm A, mỗi phân tử đổi động lượng $2mv$ nên xung lượng là $F\\Delta t=\\dfrac N6\\cdot2mv=\\dfrac{Nmv}{3}$, chứ không phải $\\dfrac{Nmv}{6}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $n=\\dfrac{N}{\\Delta S\\,v\\Delta t}$, áp suất $p=\\dfrac{F}{\\Delta S}=\\dfrac13nmv^2$; khi tốc độ khác nhau phải thay $v^2$ bằng trung bình của bình phương tốc độ: $p=\\dfrac13nm\\overline{v^2}$, không phải bình phương của tốc độ trung bình.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Xung lượng đúng là $\\dfrac{Nmv}{3}$ vì $\\dfrac N6$ phân tử, mỗi phân tử đổi động lượng $2mv$.",
     "3": "Phải dùng trung bình của bình phương tốc độ $\\overline{v^2}$, không phải $\\overline{v}^{\\,2}$."
@@ -405,20 +351,13 @@
   ],
   "ly_do": "Đáp án C (1,14.10^25) đúng; nhiễu A, B, D là số bịa (4,01 và 4,11 gần như trùng nhau), lời giải chỉ \"không đúng vì\" lệch số mà không nêu lỗi tính. Giữ câu này, ẩn 647461 và 578808 là bản trùng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 2,
    "options": [
     "$3{,}81\\cdot10^{24}$.",
     "$5{,}72\\cdot10^{24}$.",
     "$1{,}14\\cdot10^{25}$.",
     "$1{,}14\\cdot10^{22}$."
    ],
-   "question": "Một bình kín chứa khí hydrogen với thể tích $0{,}5\\ \\text{m}^3$ và áp suất $1{,}013\\cdot10^{5}\\ \\text{Pa}$. Cho biết khối lượng mol của khí hydrogen là 2 g/mol, giá trị trung bình của các bình phương tốc độ các phân tử khí là $4\\cdot10^{6}\\ \\text{m}^2/\\text{s}^2$. Số phân tử khí chứa trong bình là",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo thuyết động học phân tử, áp suất chất khí là $p=\\dfrac13\\dfrac NV m_0\\overline{v^2}$, trong đó $m_0=\\dfrac{M}{N_A}$ là khối lượng một phân tử.</p><p class=\"text-base leading-relaxed my-2\">$m_0=\\dfrac{2\\cdot10^{-3}}{6{,}022\\cdot10^{23}}\\approx3{,}32\\cdot10^{-27}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N=\\dfrac{3pV}{m_0\\overline{v^2}}=\\dfrac{3\\cdot1{,}013\\cdot10^{5}\\cdot0{,}5}{3{,}32\\cdot10^{-27}\\cdot4\\cdot10^{6}}\\approx1{,}14\\cdot10^{25}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($3{,}81\\cdot10^{24}$) ra khi quên hệ số $3$ trong $p=\\dfrac13\\dfrac NV m_0\\overline{v^2}$. B ($5{,}72\\cdot10^{24}$) ra khi dùng hệ số $\\dfrac23$ thay cho $\\dfrac13$. D ($1{,}14\\cdot10^{22}$) ra khi đổi $2$ g/mol thành $2$ kg/mol (quên đổi g sang kg).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên hệ số $3$ trong công thức áp suất theo $\\overline{v^2}$.",
     "B": "Dùng hệ số $\\dfrac23$ thay cho $\\dfrac13$.",
@@ -434,20 +373,13 @@
   ],
   "ly_do": "Phương án và đề ghi lẫn \"$p_1$ = 4p2\" (nửa trong $…$, nửa ngoài) và ký hiệu \"p2\" thiếu chỉ số dưới; đáp án D đúng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 3,
    "options": [
     "$p_1=4p_2$.",
     "$p_1=0{,}5p_2$.",
     "$p_1=2p_2$.",
     "$p_1=p_2$."
    ],
-   "question": "Hai bình kín (1) và (2) chứa cùng một loại khí có mật độ phân tử khí tương ứng là $\\mu_1$ và $\\mu_2=0{,}5\\mu_1$. Nếu nhiệt độ tuyệt đối của bình (2) gấp 2 lần bình (1) thì áp suất của bình (1) và bình (2) lúc đó lần lượt là $p_1$ và $p_2$. Kết luận nào sau đây là đúng?",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ mô hình động học phân tử, áp suất khí $p=\\mu kT$ ($\\mu$ là mật độ phân tử, $k$ là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối), áp dụng cho từng bình.</p><p class=\"text-base leading-relaxed my-2\">$p_1=\\mu_1kT_1$ và $p_2=\\mu_2kT_2=(0{,}5\\mu_1)\\,k\\,(2T_1)=\\mu_1kT_1=p_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($p_1=2p_2$) ứng với $p_2=0{,}5p_1$, tức là chỉ nhân $\\mu_2=0{,}5\\mu_1$ mà quên nhân 2 của nhiệt độ; B ($p_1=0{,}5p_2$) ứng với $p_2=2p_1$, tức chỉ nhân 2 của nhiệt độ mà quên $\\mu_2=0{,}5\\mu_1$; A ($p_1=4p_2$) không thể có vì tích $0{,}5\\cdot2=1$, không phải $\\frac{1}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Hai bình kín (1) và (2) chứa cùng một loại khí có mật độ phân tử khí tương ứng là $\\mu_1$ và $\\mu_2=0{,}5\\mu_1$. Nếu nhiệt độ tuyệt đối của bình (2) gấp 2 lần bình (1) thì áp suất của bình (1) và bình (2) lúc đó lần lượt là $p_1$ và $p_2$. Kết luận nào sau đây là đúng?"
   }
  },
  {
@@ -474,9 +406,6 @@
   ],
   "ly_do": "Lời giải sai hoàn toàn: tính N = n·NA ≈ 1,5.10^25 (của một ý khác trong cùng bài) rồi kết luận A, không tính $\\sqrt{\\overline{v^2}}$; đề thiếu khối lượng mol và R; nhiễu B, D \"3,8.10^6\" lệch ($\\overline{v^2}\\approx3{,}7\\cdot10^6$). Đáp án A (≈1,93.10^3 m/s) đúng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
    "answer": 1,
    "options": [
     "$3{,}7\\cdot10^{6}$ m/s.",
@@ -485,9 +414,7 @@
     "$3{,}7\\cdot10^{6}\\ \\text{m}^2/\\text{s}^2$."
    ],
    "question": "Một bình có thể tích $0{,}10\\ \\text{m}^3$ chứa khí hydrogen ($\\text{H}_2$) ở nhiệt độ $25\\,^{\\circ}\\text{C}$ và áp suất $6{,}0\\cdot10^{5}$ Pa. Biết khối lượng mol của hydrogen là $2$ g/mol, $R=8{,}31$ J/(mol·K). Giá trị điển hình cho tốc độ của các phân tử khí hydrogen trong bình, được lấy bằng $\\sqrt{\\overline{v^2}}$, là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với khí lí tưởng: $\\overline{v^2}=\\dfrac{3RT}{M}$, nên $\\sqrt{\\overline{v^2}}=\\sqrt{\\dfrac{3RT}{M}}$ (không phụ thuộc áp suất hay thể tích bình).</p><p class=\"text-base leading-relaxed my-2\">$T=25+273=298$ K; $M=2\\cdot10^{-3}$ kg/mol.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{v^2}=\\dfrac{3\\cdot8{,}31\\cdot298}{2\\cdot10^{-3}}\\approx3{,}7\\cdot10^{6}\\ \\text{m}^2/\\text{s}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\sqrt{\\overline{v^2}}\\approx1{,}9\\cdot10^{3}$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($3{,}7\\cdot10^{6}$ m/s) là giá trị của $\\overline{v^2}$ nhưng ghi đơn vị của tốc độ. C ($1{,}9\\cdot10^{3}\\ \\text{m}^2/\\text{s}^2$) là giá trị của $\\sqrt{\\overline{v^2}}$ nhưng ghi đơn vị của $\\overline{v^2}$. D ($3{,}7\\cdot10^{6}\\ \\text{m}^2/\\text{s}^2$) là $\\overline{v^2}$, chưa lấy căn bậc hai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy giá trị $\\overline{v^2}$ nhưng gắn đơn vị tốc độ m/s.",
     "C": "Đúng giá trị $\\sqrt{\\overline{v^2}}$ nhưng sai đơn vị ($\\text{m}^2/\\text{s}^2$).",
@@ -523,26 +450,13 @@
   ],
   "ly_do": "Đáp án A là phương án dài nhất (59 ký tự, các phương án còn lại 50–56); lời giải chưa tách thẻ <p>, thiếu \"Chọn A.\".",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Áp suất và động năng phân tử khí",
-   "answer": 0,
    "options": [
     "các va chạm liên tiếp của phân tử khí vào thành bình.",
     "trọng lượng của các phân tử khí đè lên đáy và thành bình.",
     "lực hút giữa các phân tử khí và các phân tử của thành.",
     "các phân tử khí đứng yên, dính chặt và ép lên thành bình."
    ],
-   "question": "Áp suất của chất khí lên thành bình là do",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi lần chạm thành, phân tử truyền động lượng cho thành rồi bật ngược.</p><p class=\"text-base leading-relaxed my-2\">Vô số va chạm mỗi giây cộng lại thành lực đẩy đều lên thành, tức là áp suất khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "theorySection": 1,
-   "distractorNotes": {
-    "B": "Hình dung áp suất như vật nặng đè lên thành, trong khi áp suất khí sinh ra từ va chạm liên tục.",
-    "C": "Áp suất không đến từ lực hút; mô hình bỏ qua tương tác, chỉ có động lượng truyền qua va chạm.",
-    "D": "Coi phân tử đứng yên dính thành, trái với giả thiết phân tử chuyển động hỗn loạn không ngừng."
-   },
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi lần chạm thành, phân tử truyền động lượng cho thành rồi bật ngược.</p><p class=\"text-base leading-relaxed my-2\">Vô số va chạm mỗi giây cộng lại thành lực đẩy đều lên thành, tức là áp suất khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
   }
  },
  {

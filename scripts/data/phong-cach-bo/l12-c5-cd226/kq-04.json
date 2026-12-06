@@ -77,10 +77,6 @@
   ],
   "ly_do": "Phương trình ghi D + D → ${}_2^4He$ mà toả 3,25 MeV là sai vật lí (3,25 MeV ứng với D + D → ${}_2^3He$ + n); nhiễu B 7,83.10^9 MeV là số bịa. Sửa phương trình, thay B bằng lỗi quên chia 2.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 0,
    "options": [
     "7,83.10<sup>12</sup> J.",
     "1,57.10<sup>13</sup> J.",
@@ -88,9 +84,7 @@
     "7,83.10<sup>12</sup> MeV."
    ],
    "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$, mỗi phản ứng toả năng lượng 3,25 MeV. Nếu dùng hết 100 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol và $N_A = 6{,}02.10^{23}$ mol$^{-1}$.",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng 2 hạt nhân ${}_1^2H$ nên số phản ứng bằng một nửa số hạt nhân; tổng năng lượng bằng số phản ứng nhân 3,25 MeV.</p><p class=\"text-base leading-relaxed my-2\">$N=\\frac{m}{M}N_A=\\frac{100}{2}\\cdot 6{,}02.10^{23}=3{,}01.10^{25}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Số phản ứng: $\\frac{N}{2}=1{,}505.10^{25}$; năng lượng: $E=1{,}505.10^{25}\\cdot 3{,}25\\approx 4{,}89.10^{25}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $E=4{,}89.10^{25}\\cdot 1{,}6.10^{-13}\\approx 7{,}83.10^{12}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($1{,}57.10^{13}$ J) quên chia 2, coi mỗi hạt nhân là một phản ứng. C ($7{,}83.10^{9}$ J) đổi 100 g thành 0,1 rồi chia cho 2 g/mol nên nhỏ hơn 1000 lần. D giữ con số tính bằng J nhưng ghi đơn vị MeV.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Quên chia 2: mỗi phản ứng dùng hai hạt nhân ${}_1^2H$.",
     "C": "Đổi 100 g thành 0,1 rồi chia cho 2 g/mol, kết quả nhỏ đi 1000 lần.",
@@ -179,13 +173,17 @@
  },
  {
   "id": 673857,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B1",
    "B8",
    "B12"
   ],
-  "ly_do": "Ý d dùng bảo toàn động lượng tìm góc bay (nghi ngoài CT 2018, có hình giản đồ trong lời giải); lời giải ý c tính sai (đúng là ≈2,28.10^11 J, lời giải ghi 4,55.10^11), lời giải dạng <br>, đề xếp phương trình sau dữ kiện; 1 đúng 3 sai."
+  "ly_do": "Ý d dùng bảo toàn động lượng tìm góc bay (nghi ngoài CT 2018, có hình giản đồ trong lời giải); lời giải ý c tính sai (đúng là ≈2,28.10^11 J, lời giải ghi 4,55.10^11), lời giải dạng <br>, đề xếp phương trình sau dữ kiện; 1 đúng 3 sai. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Một trong những phản ứng nhiệt hạch tổng hợp Helium xảy ra trong lòng các ngôi sao là ${}_1^1p+{}_3^7{Li}\\rightarrow {}_2^4{He}+X$.<br>Xét một proton có động năng 1,8 MeV bay vào một hạt nhân  ${}_3^7{Li}$  đứng yên và tạo ra phản ứng trên. Cho khối lượng nghỉ của các hạt nhân  ${}_1^1{p,}{}_3^7{Li,}{}_2^4{He}$ lần lượt là 1,0073 amu, 7,0160 amu, 4,0015 amu. Cho biết độ lớn động lượng p và động năng K của một hạt nhân có khối lượng m liên hệ qua biểu thức  $p=\\sqrt{2mK}.$  Cho  $1$  amu  $=931,5 MeV/c^2.$  Lấy khối lượng mol của các nguyên tố tính theo g/mol bằng số khối của chúng.",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Bảo toàn số khối: $A_X = 1 + 7 - 4 = 4$; bảo toàn điện tích: $Z_X = 1 + 3 - 2 = 2$. Vậy X là ${}_2^4He$, không phải ${}_1^2H$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q = (m_p + m_{Li} - 2m_{He})c^2 = (1,0073 + 7,0160 - 2\\cdot 4,0015)\\cdot 931,5 = 0,0203\\cdot 931,5 \\approx 18,9\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. 1 g He có $\\dfrac{1}{4}\\cdot 6,02\\cdot 10^{23} = 1,505\\cdot 10^{23}$ hạt; mỗi phản ứng tạo 2 hạt He nên có $7,525\\cdot 10^{22}$ phản ứng. $E = 7,525\\cdot 10^{22}\\cdot 18,9\\cdot 1,6\\cdot 10^{-13} \\approx 2,28\\cdot 10^{11}\\ \\text{J}$, không phải $55,4\\cdot 10^{11}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bảo toàn năng lượng: $2K_{He} = K_p + Q \\Rightarrow K_{He} = \\dfrac{1,8 + 18,9}{2} \\approx 10,35\\ \\text{MeV}$. Hai hạt He cùng tốc độ nên động lượng cùng độ lớn; từ giản đồ bảo toàn động lượng:</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047278455-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">$2p_{He}\\cos\\dfrac{\\theta}{2} = p_p \\Rightarrow \\cos\\dfrac{\\theta}{2} = \\dfrac{1}{2}\\sqrt{\\dfrac{m_pK_p}{m_{He}K_{He}}} = \\dfrac{1}{2}\\sqrt{\\dfrac{1,0073\\cdot 1,8}{4,0015\\cdot 10,35}} \\approx 0,105 \\Rightarrow \\theta \\approx 168^{\\circ}$, không phải $160^{\\circ}$.</p>"
+  }
  },
  {
   "id": 673939,
@@ -196,11 +194,6 @@
   ],
   "ly_do": "Ý d '1250 kg vào khoảng' không dứt khoát (tính ra 1282 kg, lệch 2,5%); đổi thành '1,28 tấn' (đúng) cho 2 đúng 2 sai, sửa ký hiệu '${}_{}^{235}U$'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "question": "Hạt nhân  ${}_{92}^{235}U$  hấp thụ một neutron nhiệt rồi vỡ ra thành hai hạt nhân  ${}_{56}^{141}{Ba}$ và  ${}_{36}^{93}{Kr}$  kèm theo giải phóng một số hạt neutron mới. Biết rằng tổng khối lượng các hạt trước phản ứng lớn hơn tổng khối lượng các hạt sau phản ứng là 0,2147 amu. Biết 1 amu = 931,5 MeV/c<sup>2</sup>.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Quá trình này giải phóng kèm theo 3 hạt neutron mới.",
@@ -220,7 +213,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Bảo toàn số khối: $235+1=141+93+k$, nên $k=2$: phản ứng giải phóng 2 neutron chứ không phải 3.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Năng lượng của các ngôi sao do phản ứng nhiệt hạch (tổng hợp hạt nhân nhẹ) chứ không phải phân hạch.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta E=\\Delta m\\,c^2=0{,}2147\\cdot 931{,}5\\approx 199{,}99$ MeV $\\approx 200$ MeV.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Năng lượng hạt nhân cần trong một năm: $W=\\dfrac{\\mathcal{P}t}{H}=\\dfrac{10^{9}\\cdot 365\\cdot 86400}{0{,}3}\\approx 1{,}051.10^{17}$ J.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch: $N=\\dfrac{W}{\\Delta E}=\\dfrac{1{,}051.10^{17}}{200\\cdot 1{,}6.10^{-13}}\\approx 3{,}285.10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m=\\dfrac{N}{N_A}M=\\dfrac{3{,}285.10^{27}}{6{,}02.10^{23}}\\cdot 235\\approx 1{,}28.10^{6}$ g $\\approx 1{,}28$ tấn.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Bảo toàn số khối cho 2 neutron, không phải 3.",
     "1": "Năng lượng các ngôi sao do nhiệt hạch, không phải phân hạch."
@@ -255,20 +247,13 @@
   ],
   "ly_do": "Nhiễu 19,03.10^10 và 16,04.10^23 MeV không ứng với lỗi nào; phương án viết kiểu '12,04.10^23'. Thay bằng các lỗi thật: ghi J thành MeV, quên nhân 200, nhầm g thành kg.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 2,
    "options": [
     "1,93.10<sup>11</sup> MeV.",
     "6,02.10<sup>21</sup> MeV.",
     "1,20.10<sup>24</sup> MeV.",
     "1,20.10<sup>27</sup> MeV."
    ],
-   "question": "Giả sử mỗi hạt nhân Uranium  ${}_{92}^{235}U$  khi phân hạch tỏa ra năng lượng 200 MeV. Nếu 2,35 g  ${}_{92}^{235}U$  bị phân hạch hoàn toàn thì tổng năng lượng tỏa ra xấp xỉ bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân phân hạch toả 200 MeV nên $E=N\\cdot 200$ MeV, với $N=\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{2{,}35}{235}\\cdot 6{,}02.10^{23}=6{,}02.10^{21}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$E=6{,}02.10^{21}\\cdot 200\\approx 1{,}20.10^{24}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}93.10^{11}$) là năng lượng đã đổi ra J nhưng ghi MeV. B là số hạt nhân $N$, quên nhân 200 MeV. D lấy 2,35 kg thay cho 2,35 g nên lớn gấp 1000 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi ra J được $1{,}93.10^{11}$ nhưng lại ghi đơn vị MeV.",
     "B": "Đây là số hạt nhân $N$, quên nhân 200 MeV mỗi phân hạch.",
@@ -284,19 +269,27 @@
  },
  {
   "id": 1478618,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Hình 14 trong đề là cung tròn trong từ trường (không liên quan); lời giải dở, câu cuối chỉ là ảnh chụp công thức có chữ web ngoài. Đáp số 7,88 đúng; cần gỡ hình đề và thay ảnh lời giải — ngoài phạm vi 'sua'."
+  "ly_do": "Hình 14 trong đề là cung tròn trong từ trường (không liên quan); lời giải dở, câu cuối chỉ là ảnh chụp công thức có chữ web ngoài. Đáp số 7,88 đúng; cần gỡ hình đề và thay ảnh lời giải — ngoài phạm vi 'sua'. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Trong phản ứng phân hạch hạt nhân urani năng lượng trung bình tỏa ra khi phân hạch một hạt nhân  ${}_{92}^{235}U$ là 200 MeV. Một nhà máy điện nguyên tử dùng nguyên liệu urani, có công suất 500 MW, hiệu suất là 20%.<br>Năng lượng phản ứng hạt nhân trong lò phản ứng hạt nhân của nhà máy tạo ra trong 1 năm (365 ngày) là x.10<sup>16</sup>J. Tính giá trị x (kết quả làm tròn đến chữ số hàng phần trăm).",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thời gian một năm: $t = 365\\cdot 24\\cdot 3600 = 31\\,536\\,000\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Điện năng có ích trong một năm: $A = Pt = 500\\cdot 10^6\\cdot 31\\,536\\,000 = 1,5768\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu suất 20% nên năng lượng phân hạch trong lò: $E = \\dfrac{A}{H} = \\dfrac{1,5768\\cdot 10^{16}}{0,2} \\approx 7,88\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,88.</p>"
+  }
  },
  {
   "id": 1478674,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Hình 6 ở đề và toàn bộ lời giải (kèm hình 7) thuộc câu đoạn dây trên mặt phẳng nghiêng; đáp số 701 kg đúng (tính lại 701,3 kg). Cần gỡ hình đề, thay lời giải — ngoài phạm vi 'sua'."
+  "ly_do": "Hình 6 ở đề và toàn bộ lời giải (kèm hình 7) thuộc câu đoạn dây trên mặt phẳng nghiêng; đáp số 701 kg đúng (tính lại 701,3 kg). Cần gỡ hình đề, thay lời giải — ngoài phạm vi 'sua'. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Tàu sân bay thế hệ mới sử dụng động cơ đẩy bằng năng lượng hạt nhân. Con tàu được trang bị hai lò phản ứng hạt nhân với tổng công suất hữu ích đầu ra là P = 280 MW. Tàu hoạt động liên tục trong một chiến dịch kéo dài 4 tháng (mỗi tháng 30 ngày). Lò phản ứng sử dụng sự phân hạch của hạt nhân  ${}_{92}^{235}U$ , mỗi phân hạch tỏa ra năng lượng trung bình 202 MeV. Hiệu suất của hệ thống lò phản ứng là 25%. Nhiên liệu Uranium được làm giàu chứa 20% khối lượng là  ${}_{92}^{235}U$ . Cho biết: 1 MeV = 1,6.10<sup>−13</sup>J; khối lượng mol của  ${}_{92}^{235}U$  là 235 g/mol.<br>Để tàu hoạt động liên tục đúng công suất trong thời gian trên, khối lượng nhiên liệu Uranium làm giàu tối thiểu cần dùng là bao nhiêu kg? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thời gian hoạt động: $t = 4\\cdot 30\\cdot 86400 = 1,0368\\cdot 10^{7}\\ \\text{s}$. Năng lượng hữu ích: $A = Pt = 280\\cdot 10^6\\cdot 1,0368\\cdot 10^7 \\approx 2,903\\cdot 10^{15}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch cần: $E = \\dfrac{A}{H} = \\dfrac{2,903\\cdot 10^{15}}{0,25} \\approx 1,161\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch: $N = \\dfrac{E}{202\\cdot 1,6\\cdot 10^{-13}} \\approx 3,593\\cdot 10^{26}$; khối lượng ${}^{235}U$: $m = \\dfrac{N}{N_A}\\cdot 235 = \\dfrac{3,593\\cdot 10^{26}}{6,02\\cdot 10^{23}}\\cdot 235 \\approx 1,403\\cdot 10^{5}\\ \\text{g} \\approx 140,3\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Nhiên liệu chứa 20% ${}^{235}U$: $m_{nl} = \\dfrac{140,3}{0,2} \\approx 701\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 701.</p>"
+  }
  },
  {
   "id": 1478675,

@@ -7,20 +7,13 @@
   ],
   "ly_do": "Giải lại h = 0,6·101 325/10⁴ ≈ 6,08 m khớp; chỉ sửa cách viết p₀, g, khối lượng riêng nước trong $…$ và bỏ dấu chấm cuối phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "16,21 m",
     "6,12 m",
     "6,08 m",
     "12,16 m"
    ],
-   "question": "Một bọt nước từ đáy hồ nổi lên mặt nước thì thể tích của nó tăng lên 1,6 lần. Tính độ sâu của hồ. Biết nhiệt độ của đáy hồ và mặt hồ là như nhau, áp suất khí quyển là $p_0 = 760\\ \\text{mmHg} = 101\\,325\\ \\text{Pa}$, khối lượng riêng của nước là $10^3\\ \\text{kg/m}^3$. Lấy $g = 10\\ \\text{m/s}^2$.",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên dùng định luật Boyle $p_1V_1=p_2V_2$; ở đáy $p_1=p_0+\\rho gh$, ở mặt hồ $p_2=p_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1=1{,}6p_0$ (vì $V_2=1{,}6V_1$), tức $\\rho gh=0{,}6p_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow h=\\dfrac{0{,}6p_0}{\\rho g}=\\dfrac{0{,}6\\cdot101\\,325}{10^{3}\\cdot10}\\approx6{,}08$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (16,21 m): lấy $\\rho gh=1{,}6p_0$, quên rằng áp suất ở đáy đã gồm cả $p_0$, $\\dfrac{1{,}6\\cdot101\\,325}{10^{4}}\\approx16{,}21$ m.</p><p class=\"text-base leading-relaxed my-2\">D (12,16 m) không đúng vì khi đó $p_1=p_0+10^{4}\\cdot12{,}16\\approx2{,}2p_0$, bọt nở 2,2 lần chứ không phải 1,6 lần.</p><p class=\"text-base leading-relaxed my-2\">B (6,12 m) không đúng vì $\\dfrac{0{,}6\\cdot101\\,325}{10^{4}}=6{,}08$ m, không ra 6,12 m.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một bọt nước từ đáy hồ nổi lên mặt nước thì thể tích của nó tăng lên 1,6 lần. Tính độ sâu của hồ. Biết nhiệt độ của đáy hồ và mặt hồ là như nhau, áp suất khí quyển là $p_0 = 760\\ \\text{mmHg} = 101\\,325\\ \\text{Pa}$, khối lượng riêng của nước là $10^3\\ \\text{kg/m}^3$. Lấy $g = 10\\ \\text{m/s}^2$."
   }
  },
  {
@@ -32,9 +25,6 @@
   ],
   "ly_do": "Phương án A ($pVT$ = hằng số) và B ($pT/V$ = hằng số) là công thức bịa, lời giải gọi nhầm là \"phương trình trạng thái\"; thay bằng hệ thức đẳng áp, đẳng tích và p/V = hằng số (nhầm tỉ số với tích), đáp án pV = hằng số chuyển lên A.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 0,
    "options": [
     "$pV = \\text{hằng số}$",
@@ -43,9 +33,7 @@
     "$\\dfrac{p}{V} = \\text{hằng số}$"
    ],
    "question": "Với các thông số của một lượng khí xác định gồm áp suất $p$, thể tích $V$ và nhiệt độ $T$. Hệ thức nào sau đây phù hợp với quá trình đẳng nhiệt?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng nhiệt là quá trình biến đổi trạng thái của một lượng khí xác định khi nhiệt độ $T$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Định luật Boyle – Mariotte: với một lượng khí xác định ở nhiệt độ không đổi, $p_1V_1 = p_2V_2$, tức $pV = \\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là hệ thức của quá trình đẳng áp ($p$ không đổi). C là hệ thức của quá trình đẳng tích ($V$ không đổi). D coi tỉ số $\\dfrac{p}{V}$ không đổi, tức $p$ tỉ lệ thuận với $V$, ngược với định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Hệ thức khi p không đổi (đẳng áp), không phải đẳng nhiệt.",
     "C": "Hệ thức khi V không đổi (đẳng tích), không phải đẳng nhiệt.",
@@ -63,9 +51,6 @@
   ],
   "ly_do": "Đề kể sẵn \"áp suất bên trong giảm đi\" làm lộ đáp án; phương án C (\"Tăng nhẹ nhưng không tỉ lệ thuận\") dài, mơ hồ và không ứng với lỗi nào. Gọn đề, thay nhiễu bằng \"Tăng gấp đôi\", \"Không thay đổi\", \"Giảm bốn lần\" (p tỉ lệ 1/V²), đáp án giảm một nửa chuyển lên A.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 0,
    "options": [
     "Giảm một nửa.",
@@ -74,9 +59,7 @@
     "Giảm bốn lần."
    ],
    "question": "Một bác sĩ dùng ống tiêm không có kim, kéo pit-tông ra ngoài để lấy mẫu chất lỏng. Giả sử nhiệt độ không đổi và không có sự thất thoát khí. Khi thể tích khí bên trong ống tiêm tăng lên gấp đôi, áp suất khí bên trong ống tiêm sẽ thay đổi như thế nào?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, lượng khí không đổi nên áp dụng định luật Boyle: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích tăng gấp đôi: $V_2 = 2V_1$.</p><p class=\"text-base leading-relaxed my-2\">$p_2 = \\dfrac{p_1V_1}{V_2} = \\dfrac{p_1V_1}{2V_1} = \\dfrac{p_1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ngược chiều, thể tích tăng thì áp suất phải giảm. C coi $p$ không phụ thuộc $V$. D coi $p$ tỉ lệ nghịch với $V^2$, trong khi $pV = \\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Ngược chiều: V tăng thì p giảm.",
     "C": "Bỏ qua định luật Boyle, coi p không đổi khi V đổi.",
@@ -92,20 +75,13 @@
   ],
   "ly_do": "Đáp án giảm 6,4·10⁵ Pa đúng; sửa cách viết số mũ và dấu thập phân trong $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 1,
    "options": [
     "Tăng thêm $6{,}4\\cdot 10^5$ Pa.",
     "Giảm đi $6{,}4\\cdot 10^5$ Pa.",
     "Giảm đi $1{,}6\\cdot 10^5$ Pa.",
     "Tăng thêm $1{,}6\\cdot 10^6$ Pa."
    ],
-   "question": "Một lượng khí lí tưởng giãn nở đẳng nhiệt từ trạng thái có thể tích $V_1 = 1$ lít sang trạng thái có thể tích $V_2 = 5$ lít. Cho biết áp suất ban đầu của lượng khí là $p_1 = 8\\cdot 10^5$ Pa. Sau khi biến đổi, áp suất $p_2$ của lượng khí thay đổi như thế nào so với lúc đầu?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giãn đẳng nhiệt một lượng khí xác định tuân theo định luật Boyle: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$p_2 = \\dfrac{p_1V_1}{V_2} = \\dfrac{8 \\cdot 10^5 \\cdot 1}{5} = 1{,}6 \\cdot 10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta p = p_2 - p_1 = 1{,}6 \\cdot 10^5 - 8 \\cdot 10^5 = -6{,}4 \\cdot 10^5$ Pa, tức giảm đi $6{,}4 \\cdot 10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (tăng $6{,}4 \\cdot 10^5$ Pa) sai chiều: thể tích tăng thì áp suất phải giảm. C (giảm đi $1{,}6 \\cdot 10^5$ Pa) nhầm $p_2$ (áp suất còn lại) với độ giảm. D (tăng thêm $1{,}6 \\cdot 10^6$ Pa) sai chiều và không khớp phép tính nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Một lượng khí lí tưởng giãn nở đẳng nhiệt từ trạng thái có thể tích $V_1 = 1$ lít sang trạng thái có thể tích $V_2 = 5$ lít. Cho biết áp suất ban đầu của lượng khí là $p_1 = 8\\cdot 10^5$ Pa. Sau khi biến đổi, áp suất $p_2$ của lượng khí thay đổi như thế nào so với lúc đầu?"
   }
  },
  {
@@ -143,10 +119,6 @@
   ],
   "ly_do": "Câu hỏi phủ định cần in đậm chữ \"sai\"; phương án có dấu chấm và khoảng trắng thừa; lời giải chỉ nêu \"B sai\" mà không giải thích từng phương án.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 1,
    "options": [
     "$\\dfrac{p_1}{V_2} = \\dfrac{p_2}{V_1}$",
     "$\\dfrac{p_1}{V_1} = \\dfrac{p_2}{V_2}$",
@@ -154,9 +126,7 @@
     "$p_1V_1 = p_2V_2$"
    ],
    "question": "Cho ba thông số trạng thái của khối khí lí tưởng xác định: thể tích $V$, áp suất $p$ và nhiệt độ tuyệt đối $T$. Hệ thức nào sau đây diễn tả <b>sai</b> định luật Boyle?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle: ở nhiệt độ không đổi, tích $pV$ của một lượng khí xác định là hằng số, tức $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">A: từ $p_1V_1 = p_2V_2$ chia hai vế cho $V_1V_2$ được $\\dfrac{p_1}{V_2} = \\dfrac{p_2}{V_1}$, đúng. C và D chính là nội dung định luật, đúng.</p><p class=\"text-base leading-relaxed my-2\">B: $\\dfrac{p_1}{V_1} = \\dfrac{p_2}{V_2}$ cho $p$ tỉ lệ thuận với $V$, trái với định luật, nên B diễn tả sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle: ở nhiệt độ không đổi, tích $pV$ của một lượng khí xác định là hằng số, tức $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">A: từ $p_1V_1 = p_2V_2$ chia hai vế cho $V_1V_2$ được $\\dfrac{p_1}{V_2} = \\dfrac{p_2}{V_1}$, đúng. C và D chính là nội dung định luật, đúng.</p><p class=\"text-base leading-relaxed my-2\">B: $\\dfrac{p_1}{V_1} = \\dfrac{p_2}{V_2}$ cho $p$ tỉ lệ thuận với $V$, trái với định luật, nên B diễn tả sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -167,20 +137,13 @@
   ],
   "ly_do": "Giải lại V₂ = 0,471 lít, ΔV = 0,314 lít khớp; sửa cách viết số mũ, đổi ℓ thành lít trong đề và phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "0,471 lít",
     "0,523 lít",
     "0,314 lít",
     "0,262 lít"
    ],
-   "question": "Một xi lanh có pit-tông di chuyển được và chứa một lượng khí lí tưởng ở nhiệt độ $30\\ ^\\circ\\text{C}$, thể tích $0{,}785$ lít và áp suất $1{,}2\\cdot 10^5$ Pa. Thực hiện nén khí đẳng nhiệt đến áp suất $2\\cdot 10^5$ Pa thì thể tích của lượng khí giảm đi",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt lượng khí xác định nên $p_1V_1=p_2V_2$ (định luật Boyle).</p><p class=\"text-base leading-relaxed my-2\">$V_2=\\dfrac{p_1V_1}{p_2}=\\dfrac{1{,}2\\cdot10^5\\cdot0{,}785}{2\\cdot10^5}=0{,}471$ ℓ.</p><p class=\"text-base leading-relaxed my-2\">Thể tích giảm $\\Delta V=V_1-V_2=0{,}785-0{,}471=0{,}314$ ℓ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,471 ℓ là thể tích sau khi nén ($V_2$), không phải lượng giảm. 0,523 ℓ và 0,262 ℓ không đúng vì nếu thể tích giảm 0,523 ℓ thì $V_2=0{,}262$ ℓ và $p_2=\\frac{1{,}2\\cdot10^5\\cdot0{,}785}{0{,}262}\\approx3{,}6\\cdot10^5$ Pa, không bằng $2\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một xi lanh có pit-tông di chuyển được và chứa một lượng khí lí tưởng ở nhiệt độ $30\\ ^\\circ\\text{C}$, thể tích $0{,}785$ lít và áp suất $1{,}2\\cdot 10^5$ Pa. Thực hiện nén khí đẳng nhiệt đến áp suất $2\\cdot 10^5$ Pa thì thể tích của lượng khí giảm đi"
   }
  },
  {
@@ -191,20 +154,13 @@
   ],
   "ly_do": "Đáp án giảm 6·10⁵ Pa đúng; sửa lỗi chính tả (\"lý\", \"dãn\", \"thế tích\") và cách viết đại lượng, đơn vị trong $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "tăng $6\\cdot 10^5$ Pa.",
     "tăng $10^6$ Pa.",
     "giảm $6\\cdot 10^5$ Pa.",
     "giảm $10^5$ Pa."
    ],
-   "question": "Một lượng khí lí tưởng dãn nở đẳng nhiệt từ thể tích 2 lít đến thể tích 8 lít. Nếu ban đầu áp suất khí là $8\\cdot 10^5$ Pa thì áp suất của khí sau khi dãn nở",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dãn nở đẳng nhiệt nên $p_1V_1=p_2V_2$; thể tích tăng thì áp suất giảm.</p><p class=\"text-base leading-relaxed my-2\">$p_2=\\dfrac{p_1V_1}{V_2}=\\dfrac{8\\cdot10^5\\cdot2}{8}=2\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Độ giảm áp suất: $\\Delta p=8\\cdot10^5-2\\cdot10^5=6\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B nói áp suất tăng, trái định luật Boyle (thể tích gấp 4 thì áp suất chỉ còn $\\frac14$). D giảm $10^5$ Pa không đúng vì khi đó $p_2=7\\cdot10^5$ Pa, tức giảm không đủ 4 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một lượng khí lí tưởng dãn nở đẳng nhiệt từ thể tích 2 lít đến thể tích 8 lít. Nếu ban đầu áp suất khí là $8\\cdot 10^5$ Pa thì áp suất của khí sau khi dãn nở"
   }
  },
  {
@@ -216,9 +172,6 @@
   ],
   "ly_do": "Đáp số 0,92 atm đúng; nhiễu 0,58 và 2,03 không ứng với phép tính nào, 1,07 lệch so với 6500/6000 ≈ 1,08. Thay bằng 1,08 (đảo tỉ số), 0,08 (nhầm với độ giảm áp suất), 1,00 (coi áp suất không đổi); đáp án chuyển xuống D.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 3,
    "options": [
     "0,08 atm",
@@ -227,9 +180,7 @@
     "0,92 atm"
    ],
    "question": "Phổi của một người chứa $6000\\ \\text{ml}$ không khí ở áp suất $1{,}00$ atm. Xem không khí trong phổi là khí lí tưởng và có nhiệt độ không đổi. Nếu người đó mở rộng khoang ngực thêm $500\\ \\text{ml}$ bằng cách giữ mũi và miệng đóng lại để không hít không khí vào phổi thì áp suất của lượng không khí trong phổi là bao nhiêu?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi và không có không khí vào thêm nên áp dụng định luật Boyle: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích sau khi mở rộng: $V_2 = 6000 + 500 = 6500\\ \\text{ml}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2 = \\dfrac{p_1V_1}{V_2} = \\dfrac{1{,}00\\cdot 6000}{6500} \\approx 0{,}92$ atm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (1,08 atm) ra khi đảo tỉ số $\\dfrac{6500}{6000}$, trái với việc thể tích tăng thì áp suất phải giảm. A (0,08 atm) là độ giảm áp suất $1{,}00 - 0{,}92$, đề hỏi áp suất sau. B (1,00 atm) coi áp suất không đổi dù thể tích tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Là độ giảm áp suất, không phải áp suất sau khi giãn.",
     "B": "Coi áp suất không đổi dù thể tích tăng.",
@@ -263,10 +214,6 @@
   ],
   "ly_do": "Giải lại V₂ = 2 lít khớp; lời giải thô (không có $…$ đúng, thiếu \"Sai vì\") nên viết lại, kiểm A, C, D bằng tỉ số p₂/p₁ = 1,2; sửa số thập phân trong đề.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 1,
    "options": [
     "2,4 lít",
     "2 lít",
@@ -274,9 +221,7 @@
     "1,6 lít"
    ],
    "question": "Trong quá trình biến đổi đẳng nhiệt của một khối khí lí tưởng, khi thể tích của khối khí thay đổi một lượng $0{,}4$ lít thì áp suất của nó tăng lên $1{,}2$ lần. Thể tích của khối khí ở cuối quá trình biến đổi trạng thái là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình đẳng nhiệt, áp suất và thể tích của khối khí tỉ lệ nghịch với nhau (định luật Boyle). Áp suất tăng thì thể tích giảm: $V_1 = V_2 + 0{,}4$ (lít).</p><p class=\"text-base leading-relaxed my-2\">$p_1V_1 = p_2V_2 \\Rightarrow p_1(V_2 + 0{,}4) = 1{,}2p_1V_2$.</p><p class=\"text-base leading-relaxed my-2\">$V_2 + 0{,}4 = 1{,}2V_2 \\Rightarrow V_2 = 2$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (2,4 lít) là thể tích đầu $V_1 = 2 + 0{,}4$. C (0,88 lít) cho $V_1 = 1{,}28$ lít, tỉ số $\\dfrac{V_1}{V_2} \\approx 1{,}45$ chứ không phải $1{,}2$. D (1,6 lít) cho $V_1 = 2$ lít, tỉ số $1{,}25$ chứ không phải $1{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình đẳng nhiệt, áp suất và thể tích của khối khí tỉ lệ nghịch với nhau (định luật Boyle). Áp suất tăng thì thể tích giảm: $V_1 = V_2 + 0{,}4$ (lít).</p><p class=\"text-base leading-relaxed my-2\">$p_1V_1 = p_2V_2 \\Rightarrow p_1(V_2 + 0{,}4) = 1{,}2p_1V_2$.</p><p class=\"text-base leading-relaxed my-2\">$V_2 + 0{,}4 = 1{,}2V_2 \\Rightarrow V_2 = 2$ lít.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (2,4 lít) là thể tích đầu $V_1 = 2 + 0{,}4$. C (0,88 lít) cho $V_1 = 1{,}28$ lít, tỉ số $\\dfrac{V_1}{V_2} \\approx 1{,}45$ chứ không phải $1{,}2$. D (1,6 lít) cho $V_1 = 2$ lít, tỉ số $1{,}25$ chứ không phải $1{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -334,20 +279,13 @@
   ],
   "ly_do": "Đáp số tăng 1,8 atm đúng; \"biến đổi một lượng\" mơ hồ chiều, ghi rõ \"tăng thêm\"; bỏ dấu chấm cuối phương án số.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 3,
    "options": [
     "0,6 atm",
     "7,2 atm",
     "9,6 atm",
     "1,8 atm"
    ],
-   "question": "Nén đẳng nhiệt một lượng khí lí tưởng xác định từ thể tích 20 ml đến thể tích 5 ml thì áp suất của khí sau khi nén là $2{,}4$ atm. Áp suất khí tăng thêm một lượng là",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt một lượng khí xác định tuân theo định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$p_1=\\dfrac{p_2V_2}{V_1}=\\dfrac{2{,}4\\cdot5}{20}=0{,}6\\ \\text{atm}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta p=p_2-p_1=2{,}4-0{,}6=1{,}8\\ \\text{atm}$</p><p class=\"text-base leading-relaxed my-2\">Phương án A ($0{,}6$ atm) không đúng vì là áp suất ban đầu, chưa là lượng biến đổi. Phương án C ($9{,}6$ atm) không đúng vì $4\\cdot2{,}4$: nhân hệ số 4 vào áp suất sau thay vì áp suất đầu. Phương án B ($7{,}2$ atm) không đúng vì $3\\cdot2{,}4$ không khớp với tỉ lệ thể tích giảm 4 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Nén đẳng nhiệt một lượng khí lí tưởng xác định từ thể tích 20 ml đến thể tích 5 ml thì áp suất của khí sau khi nén là $2{,}4$ atm. Áp suất khí tăng thêm một lượng là"
   }
  },
  {
@@ -358,20 +296,13 @@
   ],
   "ly_do": "Nhiễu \"ngưng tụ\", \"nóng chảy\", \"hóa hơi\" thuộc chương chuyển thể, quá lộ; thay bằng đẳng áp, đẳng tích, đoạn nhiệt; đáp án đẳng nhiệt giữ vị trí C.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 2,
    "options": [
     "đẳng áp.",
     "đẳng tích.",
     "đẳng nhiệt.",
     "đoạn nhiệt."
    ],
-   "question": "Quá trình biến đổi trạng thái của một lượng khí xác định trong đó nhiệt độ được giữ không đổi gọi là quá trình",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình biến đổi trạng thái của một lượng khí xác định trong đó nhiệt độ được giữ không đổi gọi là quá trình đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đẳng áp là quá trình có áp suất không đổi, đẳng tích là quá trình có thể tích không đổi; đoạn nhiệt là quá trình không trao đổi nhiệt với bên ngoài, nhiệt độ vẫn có thể thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đẳng áp: áp suất không đổi.",
     "B": "Đẳng tích: thể tích không đổi.",
@@ -394,9 +325,6 @@
   ],
   "ly_do": "Giữ nguyên nội dung; thống nhất cách viết \"tăng/giảm … lần\" và chuyển đáp án đúng từ A sang B để rải đều trong lô; sửa chữ cái trong lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
    "answer": 1,
    "options": [
     "giảm 2,5 lần.",
@@ -404,10 +332,7 @@
     "giảm 2 lần.",
     "tăng 4 lần."
    ],
-   "question": "Nén đẳng nhiệt một lượng khí lí tưởng từ thể tích 10 lít xuống thể tích 4 lít thì áp suất của khí",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt một lượng khí xác định tuân theo định luật Boyle: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1} = \\dfrac{V_1}{V_2} = \\dfrac{10}{4} = 2{,}5$, nghĩa là áp suất tăng $2{,}5$ lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C cho áp suất giảm, trái với việc nén thì $p$ tăng ($p$ tỉ lệ nghịch với $V$). D (tăng $4$ lần) lấy số $4$ (chính là $V_2$) làm tỉ số; tỉ số đúng phải là $\\dfrac{V_1}{V_2} = \\dfrac{10}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng nhiệt một lượng khí xác định tuân theo định luật Boyle: $p_1V_1 = p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1} = \\dfrac{V_1}{V_2} = \\dfrac{10}{4} = 2{,}5$, nghĩa là áp suất tăng $2{,}5$ lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C cho áp suất giảm, trái với việc nén thì $p$ tăng ($p$ tỉ lệ nghịch với $V$). D (tăng $4$ lần) lấy số $4$ (chính là $V_2$) làm tỉ số; tỉ số đúng phải là $\\dfrac{V_1}{V_2} = \\dfrac{10}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -434,20 +359,13 @@
   ],
   "ly_do": "Giải lại n ≈ 48,2 nên 48 quả khớp; chỉ sửa cách viết số mũ và đơn vị trong $…$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 1,
    "options": [
     "50 quả bóng",
     "48 quả bóng",
     "52 quả bóng",
     "49 quả bóng"
    ],
-   "question": "Một bình đựng khí có dung tích $6\\cdot 10^{-3}\\ \\text{m}^3$ đựng khí ở áp suất $2{,}75\\cdot 10^6$ Pa. Người ta xả van khí trong bình để bơm các quả bóng bay sao cho mỗi bóng có thể tích $3{,}3\\cdot 10^{-3}\\ \\text{m}^3$ và khí trong bóng có áp suất $10^5$ Pa. Nếu coi nhiệt độ của khí không đổi thì số lượng bóng bơm được là",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ khí không đổi nên tích $pV$ được bảo toàn (định luật Boyle); chú ý khi ngừng xả, trong bình vẫn còn khí ở áp suất $10^5$ Pa bằng áp suất của bóng.</p><p class=\"text-base leading-relaxed my-2\">Trước khi xả: $p_1V_1=2{,}75\\cdot 10^6\\cdot 6\\cdot 10^{-3}=16500$ J.</p><p class=\"text-base leading-relaxed my-2\">Sau khi xả: khí chiếm bình và $n$ bóng ở $p=10^5$ Pa: $10^5\\cdot(6\\cdot 10^{-3}+n\\cdot 3{,}3\\cdot 10^{-3})$.</p><p class=\"text-base leading-relaxed my-2\">$16500=600+330n$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$n=\\dfrac{16500-600}{330}\\approx 48{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Chỉ bơm được trọn $48$ quả (quả thứ $49$ không đủ khí).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($50$) là $\\dfrac{16500}{330}$, quên rằng trong bình còn khí ở $10^5$ Pa; D ($49$) là làm tròn lên $48{,}2$, trong khi quả thứ $49$ chưa bơm đủ; C ($52$) không bằng $48{,}2$ khi tính đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "question": "Một bình đựng khí có dung tích $6\\cdot 10^{-3}\\ \\text{m}^3$ đựng khí ở áp suất $2{,}75\\cdot 10^6$ Pa. Người ta xả van khí trong bình để bơm các quả bóng bay sao cho mỗi bóng có thể tích $3{,}3\\cdot 10^{-3}\\ \\text{m}^3$ và khí trong bóng có áp suất $10^5$ Pa. Nếu coi nhiệt độ của khí không đổi thì số lượng bóng bơm được là"
   }
  },
  {
@@ -498,20 +416,13 @@
   ],
   "ly_do": "Nhiễu 20, 10, 40 N không ứng với lỗi nào; thay bằng 48 N (Δp = p₀·ΔV/V₀), 240 N (chỉ tính áp lực khí quyển p₀S), 300 N (quên trừ áp lực khí quyển, F = pS); đáp số 60 N giữ nguyên, đặt ở D.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Quá trình đẳng nhiệt và định luật Boyle",
-   "answer": 3,
    "options": [
     "48 N",
     "300 N",
     "240 N",
     "60 N"
    ],
-   "question": "Một lượng khí lí tưởng được chứa trong một xilanh hình trụ có pít-tông đóng kín như hình bên. Biết diện tích đáy của pít-tông là 24 cm<sup>2</sup>, áp suất khí trong xilanh bằng áp suất bên ngoài 10<sup>5</sup> Pa, thể tích khí trong xilanh là 240 cm<sup>3</sup>. Cần một lực bằng bao nhiêu niutơn để dịch chuyển chậm pít-tông sang trái 2 cm, rồi giữ píttông cố định ở vị trí đó? Bỏ qua mọi ma sát, coi quá trình trên đẳng nhiệt.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045888154-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông dịch chậm, nhiệt độ không đổi nên áp dụng định luật Boyle; khi giữ pit-tông đứng yên, lực $F$ cùng áp lực khí quyển cân bằng áp lực khí trong xilanh: $pS = p_0S + F$.</p><p class=\"text-base leading-relaxed my-2\">Thể tích khí sau khi nén: $V = V_0 - Sx = 240 - 24\\cdot 2 = 192\\ \\text{cm}^3$. Định luật Boyle: $p_0V_0 = pV$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p = \\dfrac{p_0V_0}{V} = \\dfrac{10^5\\cdot 240}{192} = 1{,}25\\cdot 10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F = (p - p_0)S = (1{,}25 - 1)\\cdot 10^5\\cdot 24\\cdot 10^{-4} = 60$ N.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (48 N) ra khi lấy $\\Delta p = p_0\\dfrac{\\Delta V}{V_0}$ thay vì dùng thể tích sau nén. B (300 N) là $pS$, quên trừ áp lực khí quyển. C (240 N) chỉ là áp lực khí quyển $p_0S$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng Δp = p₀·ΔV/V₀ (mẫu số là thể tích đầu) thay vì thể tích sau nén.",
     "B": "Là pS = 300 N, quên trừ áp lực khí quyển.",

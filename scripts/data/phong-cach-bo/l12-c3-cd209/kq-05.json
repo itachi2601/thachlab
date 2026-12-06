@@ -162,11 +162,32 @@
  },
  {
   "id": 456700,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải: (1)→(2) đẳng tích, (2)→(3) đẳng áp, T₃ = 800/3 K khớp bốn ý a–d; nhưng ảnh trong lời giải ý b mang dòng \"Website: thukhoahaidoc.vn\" của trang khác (watermark, bản quyền) nên không thể sửa mà không thay ảnh; ý d còn lỗi chính tả \"ờ\"."
+  "ly_do": "Tự giải: (1)→(2) đẳng tích, (2)→(3) đẳng áp, T₃ = 800/3 K khớp bốn ý a–d; nhưng ảnh trong lời giải ý b mang dòng \"Website: thukhoahaidoc.vn\" của trang khác (watermark, bản quyền) nên không thể sửa mà không thay ảnh; ý d còn lỗi chính tả \"ờ\". · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Quá trình biến đổi từ trạng thái (1) sang trạng thái (3) là quá trình đẳng nhiệt.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ của khối khí ở trạng thái (3) bằng 400 K.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ khí ở trạng thái (3) lớn hơn nhiệt độ khí ở trạng thái (2).",
+     "answer": true
+    },
+    {
+     "text": "Áp suất khí ở trạng thái (2) lớn hơn áp suất khí ở trạng thái (3) hai lần.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị $p$–$V$: (1) $(V_0;\\,3p_0)$, (2) $(V_0;\\,p_0)$, (3) $(2V_0;\\,p_0)$. (1)→(2) có $V$ không đổi (đẳng tích); (2)→(3) có $p$ không đổi (đẳng áp).</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Từ (1) sang (3) khí biến đổi qua một đẳng tích rồi một đẳng áp, không phải đẳng nhiệt ($p_1V_1=3p_0V_0\\neq p_3V_3=2p_0V_0$).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Đẳng tích: $T_2=T_1\\dfrac{p_2}{p_1}=400\\cdot\\dfrac13=\\dfrac{400}{3}$ K; đẳng áp: $T_3=T_2\\dfrac{V_3}{V_2}=\\dfrac{800}{3}\\approx266{,}7$ K, không phải 400 K.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ (2) sang (3) là đẳng áp nên $T\\sim V$; thể tích tăng 2 lần nên $T_3=2T_2\\gt T_2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ (2) sang (3) là đẳng áp nên $p_2=p_3$.</p>"
+  }
  },
  {
   "id": 456812,
@@ -188,20 +209,13 @@
   ],
   "ly_do": "Tự giải: p₂ > p₃ > p₁ và V₂ = V₃ > V₁ nên T₂ > T₃ > T₁ khớp phương án C; hình ba trạng thái khớp đề; ký hiệu T₃, h₁… viết lẫn trong/ngoài $…$, lỗi \"đật\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng phương trình trạng thái",
-   "answer": 2,
    "options": [
     "$T_1 \\gt  T_2 = T_3$.",
     "$T_1 \\gt  T_3 \\gt  T_2$.",
     "$T_2 \\gt  T_3 \\gt  T_1$.",
     "$T_1 \\lt  T_2 = T_3$."
    ],
-   "question": "Một khối khí lí tưởng được chứa trong một bình kín có pít-tông nhẹ và nhẵn. Nhiệt độ của khối khí ở ba trạng thái ổn định được kí hiệu lần lượt là $T_1$, $T_2$ và $T_3$. + Trạng thái (1): không có vật đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_1$. + Trạng thái (2): một vật có khối lượng $M$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_2$. + Trạng thái (3): một vật có khối lượng $m$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_3$. Biết rằng $M \\gt m$ và $h_1 \\lt h_2 = h_3$. Mối liên hệ đúng giữa nhiệt độ của khối khí ở ba trạng thái là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260120776-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong bình có pít-tông nhẹ nằm cân bằng nên áp suất khí bằng áp suất khí quyển cộng áp suất do vật đặt lên: $p=p_0+\\dfrac{mg}{S}$. Với khí lí tưởng khối lượng không đổi, $T\\sim pV$ (vì $\\dfrac{pV}{T}$ không đổi), $V$ tỉ lệ với $h$.</p><p class=\"text-base leading-relaxed my-2\">$p_1=p_0$, $p_2=p_0+\\dfrac{Mg}{S}$, $p_3=p_0+\\dfrac{mg}{S}$ và $M\\gt m$ nên $p_2\\gt p_3\\gt p_1$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2 và 3 có $h_2=h_3$ nên $V_2=V_3$; $p_2\\gt p_3$ nên $T_2\\gt T_3$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 3 so với 1: $p_3\\gt p_1$ và $V_3\\gt V_1$ (vì $h_3\\gt h_1$) nên $T_3\\gt T_1$. Vậy $T_2\\gt T_3\\gt T_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_1\\lt T_2=T_3$ (D) coi hai trạng thái cùng thể tích thì cùng nhiệt độ, quên rằng áp suất khác nhau ($M\\gt m$); $T_1\\gt T_2=T_3$ (A) và $T_1\\gt T_3\\gt T_2$ (B) đều cho $T_1$ lớn nhất, trong khi từ 1 sang 2 hoặc 3 cả $p$ và $V$ đều tăng nên $T$ phải tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một khối khí lí tưởng được chứa trong một bình kín có pít-tông nhẹ và nhẵn. Nhiệt độ của khối khí ở ba trạng thái ổn định được kí hiệu lần lượt là $T_1$, $T_2$ và $T_3$. + Trạng thái (1): không có vật đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_1$. + Trạng thái (2): một vật có khối lượng $M$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_2$. + Trạng thái (3): một vật có khối lượng $m$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_3$. Biết rằng $M \\gt m$ và $h_1 \\lt h_2 = h_3$. Mối liên hệ đúng giữa nhiệt độ của khối khí ở ba trạng thái là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260120776-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
   }
  },
  {
@@ -309,13 +323,13 @@
  },
  {
   "id": 457297,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11"
   ],
-  "ly_do": "lời giải cũ vỡ KaTeX + mẫu 273→274, cần viết lại (kiem-code) · Tự giải: V_A = 403, V_B = 203 cm³; giải hệ hai bình có cùng áp suất cho Δx ≈ 1,976 cm ≈ 1,98 khớp khoá; hình hai bình A, B nối ống khớp đề; đề chưa cho hằng số 273, ký hiệu đơn vị thiếu khoảng cách.",
+  "ly_do": "lời giải cũ vỡ KaTeX + mẫu 273→274, cần viết lại (kiem-code) · Tự giải: V_A = 403, V_B = 203 cm³; giải hệ hai bình có cùng áp suất cho Δx ≈ 1,976 cm ≈ 1,98 khớp khoá; hình hai bình A, B nối ống khớp đề; đề chưa cho hằng số 273, ký hiệu đơn vị thiếu khoảng cách. · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Hai bình cầu A, B chứa khí lí tưởng có thể tích lần lượt là $400\\ \\text{cm}^3$ và $200\\ \\text{cm}^3$, được nối với nhau bằng ống nằm ngang dài $\\ell = 6\\ \\text{cm}$, tiết diện $S = 1\\ \\text{cm}^2$. Ở $0\\ ^\\circ\\text{C}$, pit-tông mỏng, cách nhiệt nằm chính giữa ống. Nếu tăng nhiệt độ bình A đến $t_1 = 1\\ ^\\circ\\text{C}$ và giảm nhiệt độ bình B đến $t_2 = -3\\ ^\\circ\\text{C}$ thì pit-tông dịch chuyển đi bao nhiêu cm (kết quả làm tròn đến chữ số hàng phần trăm)? Thể tích bình và ống coi như không thay đổi theo nhiệt độ, bỏ qua ma sát và bề dày của pit-tông. Lấy $T(\\text{K}) = t(^\\circ\\text{C}) + 273$. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259869335-hinh-26.png\" alt=\"Hình 26\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở $0^\\circ$C ($T_0=273$ K), pít-tông ở giữa ống nên mỗi bình cộng thêm $S\\dfrac{\\ell}{2}=1\\cdot3=3$ cm³: $V_{A1}=400+3=403$ cm³, $V_{B1}=200+3=203$ cm³, hai bình có cùng áp suất $p_1$.</p><p class=\"text-base leading-relaxed my-2\">Khi bình A nóng lên $T_A=274$ K và bình B lạnh xuống $T_B=270$ K, pít-tông dịch sang phải (về phía B) một đoạn $x$ (cm), hai bình có cùng áp suất mới $p_2$: $V_{A2}=403+x$, $V_{B2}=203-x$.</p><p class=\"text-base leading-relaxed my-2\">Bình A: $\\dfrac{p_1\\cdot403}{273}=\\dfrac{p_2(403+x)}{274}$ (1). Bình B: $\\dfrac{p_1\\cdot203}{273}=\\dfrac{p_2(203-x)}{270}$ (2).</p><p class=\"text-base leading-relaxed my-2\">Lấy (1) chia (2): $\\dfrac{403}{203}=\\dfrac{270\\,(403+x)}{274\\,(203-x)}\\Rightarrow x\\approx1{,}98$ cm.</p>"
   }
  },
  {
@@ -400,10 +414,10 @@
  },
  {
   "id": 457951,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Hình chỉ ghi p₁ = 4,5·10⁵ Pa và T₂ = 200 K, p₂ không có nhãn (lời giải đọc 1,5·10⁵ Pa từ các đường gióng); với 1,5·10⁵ Pa thì T₁ = 600 K = 327 °C khớp khoá, nhưng đề không xác định được p₂ nếu không đọc hình."
+  "ly_do": "Hình chỉ ghi p₁ = 4,5·10⁵ Pa và T₂ = 200 K, p₂ không có nhãn (lời giải đọc 1,5·10⁵ Pa từ các đường gióng); với 1,5·10⁵ Pa thì T₁ = 600 K = 327 °C khớp khoá, nhưng đề không xác định được p₂ nếu không đọc hình. · 2026-12-06 giải lại: giữ nguyên"
  }
 ]

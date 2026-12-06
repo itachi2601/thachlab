@@ -9,10 +9,6 @@
   ],
   "ly_do": "Nhiễu 8 V, 0,5 mV, 0,04 V không ứng với lỗi tính nào (lời giải tự thừa nhận); thay bằng kết quả của lỗi quên đổi cm², quên chia Δt, bỏ diện tích; \"0,08 T\" viết trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "1 mV.",
     "10 V.",
@@ -20,14 +16,12 @@
     "0,4 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông mỗi cạnh 5 cm được đặt vuông góc với từ trường có cảm ứng từ 0,08 T. Nếu từ trường giảm đều đến 0 trong thời gian 0,2 s thì suất điện động cảm ứng xuất hiện trong khung trong thời gian trên bằng</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ trường vuông góc mặt khung nên $\\Phi = BS$; $B$ giảm đều về 0 nên theo định luật Faraday $|e_c| = \\dfrac{S\\,|\\Delta B|}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S = a^2 = 0{,}05^2 = 2{,}5\\cdot10^{-3}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = \\dfrac{2{,}5\\cdot10^{-3}\\cdot0{,}08}{0{,}2} = 10^{-3}\\ \\text{V} = 1\\ \\text{mV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (10 V) giữ $S = 25$ (cm²) mà không đổi sang m²; C (0,2 mV) quên chia cho $\\Delta t = 0{,}2$ s; D (0,4 V) chỉ tính $\\dfrac{|\\Delta B|}{\\Delta t}$, bỏ quên diện tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Dùng S = 25 theo cm², quên đổi sang m².",
     "C": "Tính được $S|\\Delta B| = 2\\cdot10^{-4}$ Wb nhưng quên chia cho $\\Delta t$.",
     "D": "Chỉ tính tốc độ biến thiên $\\frac{|\\Delta B|}{\\Delta t} = 0{,}4$, quên nhân diện tích."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -51,10 +45,6 @@
   ],
   "ly_do": "Nhiễu 0,1; 0,24; 0,56 V là số bịa (lời giải chỉ nói \"gấp 3, gấp 7 lần\"); thay bằng hiểu lầm |Φ| bằng nhau nên e = 0, quên hệ số 2, lấy Φ lúc t = 0; \"Wb\" nằm trong công thức.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "0,04 V.",
     "0 V.",
@@ -62,14 +52,12 @@
     "0,12 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua mạch kín biến thiên theo thời gian theo phương trình $\\Phi = 0{,}04(3 - 2t)$ (Φ tính bằng Wb, t tính bằng s). Trong khoảng thời gian từ 1 s đến 2 s, suất điện động cảm ứng trong mạch có độ lớn là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday, $|e_c| = \\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi(1) = 0{,}04(3 - 2) = 0{,}04$ Wb; $\\Phi(2) = 0{,}04(3 - 4) = -0{,}04$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = \\left|\\dfrac{-0{,}04 - 0{,}04}{2 - 1}\\right| = 0{,}08$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,04 V) chỉ lấy hệ số 0,04 hoặc lấy $\\Phi(1)$ chia 1 s, quên hệ số 2 của $t$; B (0 V) thấy $|\\Phi(1)| = |\\Phi(2)|$ nên cho rằng từ thông không biến thiên, bỏ qua đổi dấu; D (0,12 V) lấy giá trị từ thông lúc $t = 0$ làm suất điện động.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy $\\Phi(1) = 0{,}04$ Wb chia 1 s, quên rằng từ thông giảm $0{,}08$ Wb mỗi giây.",
     "B": "Thấy $|\\Phi|$ ở hai thời điểm bằng nhau nên cho $\\Delta\\Phi = 0$, bỏ qua từ thông đổi dấu.",
     "D": "Lấy giá trị từ thông lúc $t = 0$ ($0{,}12$ Wb) làm suất điện động."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -82,10 +70,6 @@
   ],
   "ly_do": "Nhiễu 12 V không ứng với lỗi nào; distractorNotes A/B gán ngược lỗi đổi đơn vị; đơn vị nằm trong công thức \"$0,5 T$\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "0,6 V.",
     "6 V.",
@@ -93,14 +77,12 @@
     "100 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn có 1000 vòng được đặt trong từ trường đều sao cho các đường cảm ứng từ vuông góc với mặt phẳng khung. Diện tích mỗi vòng dây là 2 dm$^{2}$. Cảm ứng từ được làm giảm đều đặn từ 0,5 T đến 0,2 T trong thời gian 0,1 s. Độ lớn suất điện động cảm ứng trong toàn khung dây là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường cảm ứng từ vuông góc mặt khung nên $\\Phi = NBS$; theo định luật Faraday $|e| = NS\\dfrac{|\\Delta B|}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S = 2\\ \\text{dm}^2 = 2\\cdot10^{-2}\\ \\text{m}^2$; $|\\Delta B| = 0{,}5 - 0{,}2 = 0{,}3$ T.</p><p class=\"text-base leading-relaxed my-2\">$|e| = 1000\\cdot2\\cdot10^{-2}\\cdot\\dfrac{0{,}3}{0{,}1} = 60\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,6 V) đổi nhầm $2\\ \\text{dm}^2 = 2\\cdot10^{-4}\\ \\text{m}^2$ (như cm²); B (6 V) đổi nhầm $2\\ \\text{dm}^2 = 2\\cdot10^{-3}\\ \\text{m}^2$; D (100 V) lấy cảm ứng từ ban đầu 0,5 T thay cho độ biến thiên 0,3 T.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Đổi 2 dm² như 2 cm², được $2\\cdot10^{-4}\\ \\text{m}^2$, kết quả nhỏ 100 lần.",
     "B": "Đổi nhầm $2\\ \\text{dm}^2 = 2\\cdot10^{-3}\\ \\text{m}^2$, kết quả nhỏ 10 lần.",
     "D": "Lấy $B$ ban đầu 0,5 T thay cho độ biến thiên $|\\Delta B| = 0{,}3$ T."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -113,10 +95,6 @@
   ],
   "ly_do": "Nhiễu 1,256 V và 0,314 V không ứng với lỗi nào (lời giải chỉ nói \"nhỏ hơn 5 lần, 20 lần\"); thay bằng lỗi quên N, lấy ΔB = 0,4 T, coi 0,1 m là đường kính.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 1,
    "options": [
     "0,0628 V.",
     "6,28 V.",
@@ -124,14 +102,12 @@
     "1,57 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây phẳng có 100 vòng, bán kính 0,1 m, đặt trong từ trường đều và vuông góc với các đường cảm ứng từ. Cho cảm ứng từ tăng đều đặn từ 0,2 T lên gấp đôi trong thời gian 0,1 s. Suất điện động cảm ứng trong cuộn dây có độ lớn</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cuộn dây vuông góc với đường sức nên $\\Phi = NBS$; theo định luật Faraday $|e_c| = NS\\dfrac{|\\Delta B|}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S = \\pi R^2 = \\pi\\cdot0{,}1^2 \\approx 3{,}14\\cdot10^{-2}\\ \\text{m}^2$; $B$ tăng từ 0,2 T lên 0,4 T nên $|\\Delta B| = 0{,}2$ T.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = 100\\cdot3{,}14\\cdot10^{-2}\\cdot\\dfrac{0{,}2}{0{,}1} = 6{,}28\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,0628 V) quên nhân số vòng $N = 100$; C (12,56 V) lấy giá trị cuối 0,4 T làm $|\\Delta B|$; D (1,57 V) coi 0,1 m là đường kính, $S = \\dfrac{\\pi\\cdot0{,}1^2}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Quên nhân số vòng N = 100.",
     "C": "Lấy cảm ứng từ lúc sau 0,4 T làm độ biến thiên $|\\Delta B|$.",
     "D": "Coi 0,1 m là đường kính nên diện tích nhỏ 4 lần."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -158,25 +134,12 @@
   ],
   "ly_do": "Phương án viết số và đơn vị trong cùng công thức \"$0,0025 V.$\" (dấu phẩy hiển thị lệch, V nghiêng); nội dung và nhiễu đã đúng lỗi cos30°, thiếu cos.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "0 V.",
     "$0{,}0025\\sqrt{3}$ V.",
     "0,0025 V.",
     "0,005 V."
-   ],
-   "question": "Vòng dây kim loại diện tích 50 cm$^{2}$ hợp với véc tơ cảm ứng từ một góc 30$^\\circ$, cho biết cường độ của cảm ứng từ biến thiên theo thời gian như đồ thị, suất điện động cảm ứng trung bình sinh ra có giá trị <img class=\"figure\" src=\"https://thachlab.id.vn/lessons/12-tu-thong-cam-ung-dien-tu/hinh/fig49.png\" alt=\"Hình minh họa\">",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng trung bình $e=\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ với $\\Phi=BS\\cos\\alpha$, trong đó $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến $\\vec n$ của vòng dây.</p><p class=\"text-base leading-relaxed my-2\">Đề cho $\\vec B$ hợp với mặt phẳng vòng dây $30^\\circ$ nên hợp với pháp tuyến $\\alpha=60^\\circ$ (hình vẽ: $\\vec n$ vuông góc mặt phẳng).</p><p class=\"text-base leading-relaxed my-2\">Đồ thị $B(t)$ là đường thẳng qua gốc: $B=0{,}1$ T lúc $0{,}1$ s, $0{,}3$ T lúc $0{,}3$ s nên $\\dfrac{\\Delta B}{\\Delta t}=1$ T/s.</p><p class=\"text-base leading-relaxed my-2\">$e=S\\cos60^\\circ\\dfrac{\\Delta B}{\\Delta t}=50\\cdot10^{-4}\\cdot0{,}5\\cdot1=2{,}5\\cdot10^{-3}$ V $=0{,}0025$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B — $0{,}0025\\sqrt3$ V ứng với dùng $\\cos30^\\circ$ (lấy góc giữa $\\vec B$ và mặt phẳng làm góc với pháp tuyến). D — $0{,}005$ V bằng đúng $S\\cdot\\dfrac{\\Delta B}{\\Delta t}$, thiếu hệ số $\\cos60^\\circ=0{,}5$. A — $0$ V sai vì $B$ tăng đều nên từ thông biến thiên, $e\\ne0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "distractorNotes": {
-    "A": "Cho rằng từ thông không đổi: quên rằng $B$ biến thiên nên từ thông vẫn thay đổi.",
-    "B": "Nhầm góc: dùng $\\cos30^\\circ=\\frac{\\sqrt3}{2}$ thay vì góc giữa pháp tuyến và $\\vec B$ là $60^\\circ$.",
-    "D": "Bỏ qua hệ số $\\cos$ của góc: lấy $\\Delta B\\cdot S$ nên kết quả gấp đôi."
-   },
-   "difficultySource": null
+   ]
   }
  },
  {
@@ -198,10 +161,6 @@
   ],
   "ly_do": "Nhiễu 0,0628 V không ứng với lỗi nào (lời giải tự thừa nhận); thay bằng 0,126 V (lấy đường kính làm bán kính); dùng dấu chấm làm phép nhân \"3{,}14.10\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "0,0314 V.",
     "0,126 V.",
@@ -209,14 +168,12 @@
     "0,314 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây tròn bán kính 10 cm đặt trong một từ trường đều có độ lớn cảm ứng từ $10^{-2}$ T. Mặt phẳng vòng dây vuông góc với các đường cảm ứng từ. Sau thời gian 0,01 s, từ thông giảm đều đến 0. Suất điện động cảm ứng xuất hiện trong vòng dây là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng phụ thuộc tốc độ biến thiên từ thông: $|e| = \\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ (định luật Faraday), không phụ thuộc giá trị từ thông lúc cuối.</p><p class=\"text-base leading-relaxed my-2\">$S = \\pi r^2 = \\pi\\cdot0{,}1^2 \\approx 0{,}0314\\ \\text{m}^2$; $\\Phi_1 = BS = 10^{-2}\\cdot0{,}0314 = 3{,}14\\cdot10^{-4}\\ \\text{Wb}$, $\\Phi_2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = \\dfrac{3{,}14\\cdot10^{-4}}{0{,}01} = 0{,}0314\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,126 V) lấy đường kính 20 cm làm bán kính; C (0 V) lẫn từ thông lúc cuối bằng 0 với suất điện động bằng 0; D (0,314 V) dùng $S = \\pi r$, quên bình phương bán kính.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy đường kính 20 cm làm bán kính nên diện tích lớn gấp 4 lần.",
     "C": "Lẫn $\\Phi$ lúc cuối bằng 0 với $\\Delta\\Phi$: suất điện động phụ thuộc độ biến thiên.",
     "D": "Tính diện tích bằng $\\pi r$, quên bình phương bán kính."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -229,10 +186,6 @@
   ],
   "ly_do": "Đề vừa cho khung \"quay quanh trục\" vừa cho B giảm về 0 (dữ kiện thừa, gây nhầm); nhiễu 7,26 V và 9,16 V không ứng với lỗi nào; distractorNotes có khoá C của đáp án đúng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 2,
    "options": [
     "3,14 V.",
     "0,13 V.",
@@ -240,14 +193,12 @@
     "50,24 V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây tròn, phẳng gồm 100 vòng, đường kính mỗi vòng là 20 cm, đặt trong từ trường đều có cảm ứng từ 0,2 T sao cho mặt phẳng khung dây vuông góc với đường sức từ. Trong thời gian 0,05 s, cảm ứng từ giảm đều đến 0. Suất điện động cảm ứng trong khung dây là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung vuông góc với đường sức nên $\\Phi = NBS$; $B$ giảm về 0 nên theo định luật Faraday $|e| = \\dfrac{NBS}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S = \\dfrac{\\pi d^2}{4} = \\dfrac{\\pi\\cdot0{,}2^2}{4} \\approx 0{,}0314\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = \\dfrac{100\\cdot0{,}2\\cdot0{,}0314}{0{,}05} \\approx 12{,}56\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (3,14 V) lấy bán kính 10 cm thay vào công thức $\\dfrac{\\pi d^2}{4}$; B (0,13 V) quên nhân số vòng $N = 100$; D (50,24 V) dùng $S = \\pi d^2$, coi đường kính là bán kính.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Thay bán kính 10 cm vào $\\frac{\\pi d^2}{4}$ nên diện tích nhỏ 4 lần.",
     "B": "Quên nhân số vòng N = 100.",
     "D": "Dùng $S = \\pi d^2$, coi đường kính là bán kính nên diện tích lớn 4 lần."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -276,10 +227,6 @@
   ],
   "ly_do": "Ba nhiễu 0,38; 0,53; 0,43 V là số lân cận bịa (lời giải tự thừa nhận); đề sai chính tả \"suất hiện\"; dấu chấm làm phép nhân trong lời giải.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật Faraday và định luật Lenz",
-   "answer": 0,
    "options": [
     "0,47 V.",
     "1,88 V.",
@@ -287,14 +234,12 @@
     "$3{,}9\\cdot10^{-4}$ V."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây tròn, phẳng gồm 1200 vòng, đường kính mỗi vòng là 10 cm, quay trong từ trường đều quanh trục đi qua tâm và nằm trong mặt phẳng khung dây. Ở vị trí ban đầu, mặt phẳng khung dây vuông góc với đường sức từ; ở vị trí cuối, mặt phẳng khung dây song song với đường sức từ. Biết thời gian quay là 0,1 s và cảm ứng từ có độ lớn 0,005 T. Suất điện động cảm ứng trung bình xuất hiện trong khung dây là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $|e| = N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$. Ban đầu mặt phẳng khung vuông góc đường sức nên $\\Phi_1 = BS$; lúc cuối song song đường sức nên $\\Phi_2 = 0$.</p><p class=\"text-base leading-relaxed my-2\">$S = \\dfrac{\\pi d^2}{4} = \\dfrac{\\pi\\cdot0{,}1^2}{4} \\approx 7{,}85\\cdot10^{-3}\\ \\text{m}^2$; $\\Phi_1 = 0{,}005\\cdot7{,}85\\cdot10^{-3} \\approx 3{,}93\\cdot10^{-5}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">$|e| = 1200\\cdot\\dfrac{3{,}93\\cdot10^{-5}}{0{,}1} \\approx 0{,}47\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (1,88 V) dùng $S = \\pi d^2$, coi đường kính là bán kính; C (0,047 V) quên chia cho $\\Delta t = 0{,}1$ s; D ($3{,}9\\cdot10^{-4}$ V) quên nhân số vòng $N = 1200$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Dùng $S = \\pi d^2$, coi đường kính là bán kính nên kết quả gấp 4 lần.",
     "C": "Tính được $N|\\Delta\\Phi|$ nhưng quên chia cho $\\Delta t = 0{,}1$ s.",
     "D": "Quên nhân số vòng N = 1200."
-   },
-   "difficultySource": null
+   }
   }
  },
  {
@@ -477,11 +422,16 @@
  },
  {
   "id": 609,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Tự giải: Δt = NBS/e = 200·0,09·6·10⁻³/15 = 7,2·10⁻³ s = 7,2 ms, lệch đáp số 1,92 ms (1,92 chỉ ra khi S = 1,6·10⁻³ m²); đề còn sai chính tả \"từ tường\"."
+  "ly_do": "Tự giải: Δt = NBS/e = 200·0,09·6·10⁻³/15 = 7,2·10⁻³ s = 7,2 ms, lệch đáp số 1,92 ms (1,92 chỉ ra khi S = 1,6·10⁻³ m²); đề còn sai chính tả \"từ tường\". · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "7,2",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có 200 vòng dây và diện tích mặt cắt ngang $6.10^{-3}\\,\\mathrm{m}^2$ được đặt trong một từ trường đều có mật độ từ thông 0,09 T. Khi kéo cuộn dây ra khỏi từ trường, suất điện động cảm ứng trung bình trong cuộn dây là 15 V. Thời gian để kéo cuộn dây ra khỏi từ trường là bao nhiêu ms?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ từ thông 0,09 T chính là cảm ứng từ $B=0{,}09$ T; coi $\\vec B$ vuông góc mặt cắt cuộn dây nên lúc đầu từ thông qua mỗi vòng $\\Phi_1=BS$, kéo ra khỏi từ trường thì $\\Phi_2=0$.</p><p class=\"text-base leading-relaxed my-2\">$|e_c|=N\\dfrac{|\\Phi_2-\\Phi_1|}{\\Delta t}=\\dfrac{NBS}{\\Delta t}\\Rightarrow\\Delta t=\\dfrac{NBS}{|e_c|}=\\dfrac{200\\cdot0{,}09\\cdot6\\cdot10^{-3}}{15}=7{,}2\\cdot10^{-3}$ s $=7{,}2$ ms.</p>"
+  }
  },
  {
   "id": 610,
@@ -526,11 +476,15 @@
  },
  {
   "id": 616,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Tự giải q = |ΔΦ|/R = 2,5·10⁻⁴/0,01 = 0,025 C = 25 mC (= 25 000 μC); đề hỏi đơn vị μC với đáp số 25 là sai đơn vị (lời giải viết \"25·10⁻³ C = 25 μC\"). Cùng dữ kiện với câu 560."
+  "ly_do": "Tự giải q = |ΔΦ|/R = 2,5·10⁻⁴/0,01 = 0,025 C = 25 mC (= 25 000 μC); đề hỏi đơn vị μC với đáp số 25 là sai đơn vị (lời giải viết \"25·10⁻³ C = 25 μC\"). Cùng dữ kiện với câu 560. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Vòng dây dẫn diện tích 100 cm$^{2}$, điện trở 0,01 Ω quay đều trong từ trường đều có độ lớn cảm ứng từ $0,05\\,\\mathrm{T}$ và trục quay là đường kính của vòng dây và vuông góc với $\\vec{B}.$ Tìm điện lượng theo đơn vị mC qua tiết diện sợi dây nếu trong thời gian 0,5 s, góc $\\alpha = (\\vec{n},\\vec{B})$ thay đổi từ 60$^\\circ$ đến 90$^\\circ$.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$S=100\\ \\text{cm}^2=10^{-2}$ m$^2$; $\\Delta\\Phi=BS(\\cos90^\\circ-\\cos60^\\circ)=0{,}05\\cdot10^{-2}\\cdot(0-0{,}5)=-2{,}5\\cdot10^{-4}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Suất điện động trung bình $|e_c|=\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{2{,}5\\cdot10^{-4}}{0{,}5}=5\\cdot10^{-4}$ V; dòng trung bình $I=\\dfrac{|e_c|}{R}=\\dfrac{5\\cdot10^{-4}}{0{,}01}=5\\cdot10^{-2}$ A.</p><p class=\"text-base leading-relaxed my-2\">Điện lượng $\\Delta q=I\\Delta t=5\\cdot10^{-2}\\cdot0{,}5=2{,}5\\cdot10^{-2}$ C $=25$ mC.</p>"
+  }
  },
  {
   "id": 617,

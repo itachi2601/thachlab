@@ -96,11 +96,16 @@
  },
  {
   "id": 1480583,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Tính lại: $m_U\\approx 854{,}9$ kg, chia 0,8 được 1068,6 kg = $1{,}07.10^3$ kg nên làm tròn hàng phần mười là 1,1, nhưng đáp án lưu '1'; đề còn ghi 'phân rã' thay 'phân hạch', 'Giải sử'."
+  "ly_do": "Tính lại: $m_U\\approx 854{,}9$ kg, chia 0,8 được 1068,6 kg = $1{,}07.10^3$ kg nên làm tròn hàng phần mười là 1,1, nhưng đáp án lưu '1'; đề còn ghi 'phân rã' thay 'phân hạch', 'Giải sử'. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Một lò phản ứng hạt nhân sử dụng  ${}_{92}^{235}U$  làm nhiên liệu để cấp điện cho một tàu ngầm hoạt động. Hiệu suất của lò phản ứng là  $30\\%$ . Tàu ngầm hoạt động với công suất ổn định 200 MW. Biết rằng mỗi phân hạch của hạt nhân  ${}_{92}^{235}U$  giải phóng năng lượng 180 MeV. Khối lượng mol của  ${}_{92}^{235}U$  là  $235 g/mol$ . Cho biết  $1 eV=1,6\\cdot 10^{−19} J$ , số Avogadro  $N_A=6,02\\cdot 10^{23}$  hạt  $/mol$<br>Biết chỉ có  $80\\%$  số nguyên tử  ${}_{92}^{235}U$  phân hạch. Giả sử lò phản ứng hoạt động liên tục trong 3 năm (một năm có 365 ngày). Tổng khối lượng nhiên liệu  ${}_{92}^{235}U$  (ban đầu) đã sử dụng trong lò phản ứng là  $x\\cdot 10^3$  kilôgam. Tìm giá trị x (làm tròn đến chữ số hàng phần mười)",
+   "answer": "1,1",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch cần trong 3 năm: $Q = \\dfrac{P}{H}t = \\dfrac{200\\cdot 10^6}{0,3}\\cdot 3\\cdot 365\\cdot 86400 \\approx 6,3072\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt nhân phân hạch: $N = \\dfrac{Q}{180\\cdot 1,6\\cdot 10^{-13}} \\approx 2,19\\cdot 10^{27}$, tức $n = \\dfrac{N}{N_A} \\approx 3637,9\\ \\text{mol}$, $m_U = 3637,9\\cdot 235 \\approx 854,9\\cdot 10^3\\ \\text{g} = 854,9\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Chỉ 80% số hạt nhân phân hạch: $m_{bd} = \\dfrac{854,9}{0,8} \\approx 1068,6\\ \\text{kg} \\approx 1,1\\cdot 10^{3}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x = 1,1$.</p>"
+  }
  },
  {
   "id": 1480637,
@@ -218,14 +223,7 @@
   ],
   "ly_do": "'0,015% nguyên tử đồng vị D' không rõ là tính theo số nguyên tử hiđrô hay mọi nguyên tử (theo mọi nguyên tử ra ≈ 946 tấn), và đề không nói coi nước biển là nước như lời giải; nêu rõ hai giả thiết, đáp số 631 giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "short_answer",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": "631",
-   "question": "Xét phản ứng nhiệt hạch D – T:  ${}_1^2D+{}_1^3T\\rightarrow {}_2^4{He}+{}_0^1n$ . Cho khối lượng của các hạt nhân: mD = 2,0136u; mT = 3,0160u; mHe = 4,0015u; mn = 1,0087u. Biết 1u = 931,5 MeV/c<sup>2</sup>.<br>Trong nước biển, đồng vị ${}_1^2D$ chiếm khoảng 0,015% số nguyên tử hiđrô; coi 1 tấn nước biển như 1 tấn nước (khối lượng mol 18 g/mol). Nếu tách toàn bộ  ${}_1^2D$  có trong 1 tấn nước biển để dùng làm nhiên liệu cho phản ứng trên (với hiệu suất là 100%), cần phải đốt cháy hoàn toàn bao nhiêu tấn xăng để thu được một nhiệt lượng bằng tổng năng lượng hạt nhân tỏa ra từ lượng nhiên liệu đó? Biết năng suất tỏa nhiệt của xăng là 46.10<sup>6</sup> J/kg. (Làm tròn kết quả đến chữ số hàng đơn vị)",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng một hạt D và toả $\\Delta E=(m_D+m_T-m_{He}-m_n)c^2$; tổng năng lượng $E=N_D\\Delta E$; khối lượng xăng toả cùng nhiệt lượng $m=\\dfrac{E}{q}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E=(2,0136+3,0160-4,0015-1,0087)\\cdot 931,5\\approx 18,07$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Coi 1 tấn nước biển là nước ($M=18$ g/mol), mỗi phân tử có 2 nguyên tử H: $N_H=2\\cdot\\dfrac{10^{6}}{18}\\cdot 6,02\\cdot 10^{23}\\approx 6,689\\cdot 10^{28}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N_D=0,015\\%\\cdot N_H\\approx 1,003\\cdot 10^{25}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow E=N_D\\Delta E=1,003\\cdot 10^{25}\\cdot 18,07\\cdot 1,6\\cdot 10^{-13}\\approx 2,90\\cdot 10^{13}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=\\dfrac{E}{q}=\\dfrac{2,90\\cdot 10^{13}}{46\\cdot 10^{6}}\\approx 6,31\\cdot 10^{5}\\ \\text{kg}=631$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 631 tấn.</p>",
-   "difficultySource": "ai"
+   "question": "Xét phản ứng nhiệt hạch D – T:  ${}_1^2D+{}_1^3T\\rightarrow {}_2^4{He}+{}_0^1n$ . Cho khối lượng của các hạt nhân: mD = 2,0136u; mT = 3,0160u; mHe = 4,0015u; mn = 1,0087u. Biết 1u = 931,5 MeV/c<sup>2</sup>.<br>Trong nước biển, đồng vị ${}_1^2D$ chiếm khoảng 0,015% số nguyên tử hiđrô; coi 1 tấn nước biển như 1 tấn nước (khối lượng mol 18 g/mol). Nếu tách toàn bộ  ${}_1^2D$  có trong 1 tấn nước biển để dùng làm nhiên liệu cho phản ứng trên (với hiệu suất là 100%), cần phải đốt cháy hoàn toàn bao nhiêu tấn xăng để thu được một nhiệt lượng bằng tổng năng lượng hạt nhân tỏa ra từ lượng nhiên liệu đó? Biết năng suất tỏa nhiệt của xăng là 46.10<sup>6</sup> J/kg. (Làm tròn kết quả đến chữ số hàng đơn vị)"
   }
  },
  {
@@ -248,10 +246,6 @@
   ],
   "ly_do": "Nhiễu 22,37; 28,37; 31,37 MeV không ứng lỗi nào (lời giải chỉ ghi 'không khớp'); đề thừa câu định nghĩa W, lỗi 'các tương tác'. Gọn đề, thay nhiễu bằng lỗi thật.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "12,21 MeV.",
     "24,42 MeV.",
@@ -259,9 +253,7 @@
     "3,75.10<sup>3</sup> MeV."
    ],
    "question": "Cho phản ứng tổng hợp hạt nhân ${}_3^6Li+{}_1^2D\\rightarrow {}_2^4He+{}_Z^AX$. Biết khối lượng các hạt nhân $m_D = 2{,}01410$ amu; $m_{Li} = 6{,}01512$ amu; $m_{He} = 4{,}00150$ amu; lấy 1 amu = 931,5 MeV/$c^2$. Năng lượng toả ra của phản ứng xấp xỉ bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn số khối và điện tích: $A=6+2-4=4$, $Z=3+1-2=2$ nên X là ${}_2^4He$; sau phản ứng có hai hạt ${}_2^4He$.</p><p class=\"text-base leading-relaxed my-2\">$W=(m_{Li}+m_D-2m_{He})c^2=(6{,}01512+2{,}01410-2\\cdot 4{,}00150)\\cdot 931{,}5\\approx 24{,}42$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 12,21 MeV là chia đôi kết quả như thể chỉ tính cho một hạt ${}_2^4He$. 0,026 MeV quên nhân 931,5, giữ nguyên số đo bằng amu. $3{,}75.10^3$ MeV bỏ sót X, chỉ trừ khối lượng một hạt ${}_2^4He$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia đôi năng lượng như thể chỉ tính cho một hạt ${}_2^4He$.",
     "C": "Quên nhân 931,5 MeV/amu, giữ nguyên độ chênh khối lượng 0,026 amu.",
@@ -304,10 +296,6 @@
   ],
   "ly_do": "Nhiễu 15,017; 21,076; 200,025 MeV không ứng lỗi nào, phương trình LaTeX gộp 'He + X' trong một khối; thay nhiễu bằng lỗi quên trừ D, quên trừ T, cộng cả ba độ hụt khối.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "19,819 MeV.",
     "17,498 MeV.",
@@ -315,9 +303,7 @@
     "39,103 MeV."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Cho phản ứng hạt nhân ${}_1^2D+{}_1^3T\\rightarrow {}_2^4He+X$. Biết độ hụt khối của các hạt nhân T, D và He lần lượt là 0,009106 u; 0,002491 u; 0,030382 u; lấy 1 u = 931,5 MeV/$c^2$. Năng lượng toả ra của phản ứng xấp xỉ bằng</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng tổng độ hụt khối các hạt sau trừ tổng độ hụt khối các hạt trước, nhân $c^2$; X là neutron, độ hụt khối bằng 0.</p><p class=\"text-base leading-relaxed my-2\">$W=(\\Delta m_{He}-\\Delta m_T-\\Delta m_D)c^2=(0{,}030382-0{,}009106-0{,}002491)\\cdot 931{,}5\\approx 17{,}498$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 19,819 MeV quên trừ độ hụt khối của D; 25,980 MeV quên trừ độ hụt khối của T; 39,103 MeV cộng cả ba độ hụt khối thay vì lấy sau trừ trước.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên trừ độ hụt khối của hạt nhân D.",
     "C": "Quên trừ độ hụt khối của hạt nhân T.",
@@ -327,20 +313,20 @@
  },
  {
   "id": 1549431,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B1",
    "B7"
   ],
-  "ly_do": "Tính động năng hạt X cần bảo toàn động lượng (nghi ngoài YCCĐ CT 2018); bốn phương án 1,94–1,97.10^-14 J sát nhau, chỉ khác làm tròn. Đáp án C khớp (K_X ≈ 0,1224 MeV); thầy quyết giữ/ẩn."
+  "ly_do": "Tính động năng hạt X cần bảo toàn động lượng (nghi ngoài YCCĐ CT 2018); bốn phương án 1,94–1,97.10^-14 J sát nhau, chỉ khác làm tròn. Đáp án C khớp (K_X ≈ 0,1224 MeV); thầy quyết giữ/ẩn. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 1549432,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B1",
    "B7"
   ],
-  "ly_do": "Cần bảo toàn động lượng để ra Q = 4,8(1 + 4/222) ≈ 4,89 MeV (nghi ngoài YCCĐ CT 2018); nhiễu 269, 271 MeV là số bịa. Đáp án D khớp; thầy quyết giữ/ẩn."
+  "ly_do": "Cần bảo toàn động lượng để ra Q = 4,8(1 + 4/222) ≈ 4,89 MeV (nghi ngoài YCCĐ CT 2018); nhiễu 269, 271 MeV là số bịa. Đáp án D khớp; thầy quyết giữ/ẩn. · 2026-12-06 giải lại: giữ nguyên"
  }
 ]

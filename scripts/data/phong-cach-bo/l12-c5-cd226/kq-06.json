@@ -8,10 +8,6 @@
   ],
   "ly_do": "Nhiễu 125, 45, 162 K không ứng lỗi nào; đề viết '209, 9828u', 'Mev', 'N = …' và không nói nhiệt toả ra làm nóng bình. Gọn đề, thay nhiễu bằng lỗi bỏ ln2, quên chia nhiệt dung, nhầm giờ thành ngày.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
-   "answer": 0,
    "options": [
     "65 K.",
     "94 K.",
@@ -19,9 +15,7 @@
     "1552 K."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Một bình nhiệt lượng kế có nhiệt dung 8 J/K chứa 1 mg chất phóng xạ ${}_{84}^{210}Po$. Hạt nhân ${}_{84}^{210}Po$ phóng xạ $\\alpha$ và biến đổi thành ${}_{82}^{206}Pb$ với chu kì bán rã 138 ngày. Khối lượng các hạt nhân ${}_{84}^{210}Po$, ${}_{82}^{206}Pb$ và $\\alpha$ lần lượt là 209,9828 u; 205,9744 u; 4,0026 u. Lấy $N_A = 6{,}02.10^{23}$ mol$^{-1}$; 1 u = 931,5 MeV/$c^2$. Coi toàn bộ năng lượng toả ra làm nóng nhiệt lượng kế. Độ tăng nhiệt độ của nhiệt lượng kế sau 1 giờ gần nhất với giá trị nào sau đây?</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt Po phân rã sau thời gian $t$: $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$; mỗi phân rã toả $Q=(m_{Po}-m_{Pb}-m_\\alpha)c^2$; nhiệt lượng toả ra làm nóng bình: $\\Delta N\\cdot Q=C\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">$N_0=\\dfrac{m}{M}N_A=\\dfrac{10^{-3}}{210}\\cdot 6{,}02.10^{23}\\approx 2{,}867.10^{18}$.</p><p class=\"text-base leading-relaxed my-2\">$T=138\\cdot 24=3312$ h nên $\\Delta N=2{,}867.10^{18}\\left(1-2^{-1/3312}\\right)\\approx 6{,}00.10^{14}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=(209{,}9828-205{,}9744-4{,}0026)\\cdot 931{,}5\\approx 5{,}40$ MeV $\\approx 8{,}64.10^{-13}$ J.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra: $\\Delta N\\cdot Q\\approx 6{,}00.10^{14}\\cdot 8{,}64.10^{-13}\\approx 519$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\dfrac{519}{8}\\approx 65$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 94 K là dùng $\\Delta N\\approx N_0\\dfrac{t}{T}$, bỏ mất hệ số ln 2. 519 K là lấy nhiệt lượng (J) làm độ tăng nhiệt độ, quên chia nhiệt dung. 1552 K là lấy $t/T = 1/138$, tức nhầm 1 giờ thành 1 ngày.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng $\\Delta N\\approx N_0 t/T$, bỏ mất hệ số ln 2.",
     "C": "Lấy nhiệt lượng 519 J làm độ tăng nhiệt độ, quên chia nhiệt dung 8 J/K.",

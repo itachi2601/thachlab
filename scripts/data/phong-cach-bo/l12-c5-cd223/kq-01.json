@@ -32,10 +32,6 @@
   ],
   "ly_do": "Nhiễu 0,6986/0,6868/0,9886 u là hoán vị chữ số, không ứng với lỗi tính nào; thay bằng kết quả đảo số proton–neutron và coi mọi nucleon cùng loại.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "answer": 0,
    "options": [
     "$0,9868 u.$",
     "$0,9686 u.$",
@@ -43,9 +39,7 @@
     "$1,0526 u.$"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Cho khối lượng của hạt nhân $_{47}^{107}\\mathrm{Ag}$ là $106{,}8783$ u, của neutron là $1{,}0087$ u, của proton là $1{,}0073$ u. Độ hụt khối của hạt nhân $_{47}^{107}\\mathrm{Ag}$ là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối là hiệu giữa tổng khối lượng các nucleon riêng lẻ và khối lượng hạt nhân: $\\Delta m=Zm_p+(A-Z)m_n-m$.</p><p class=\"text-base leading-relaxed my-2\">Hạt nhân có $Z=47$ proton và $A-Z=107-47=60$ neutron: $\\Delta m=47\\cdot1{,}0073+60\\cdot1{,}0087-106{,}8783=0{,}9868\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B đảo số hạt, $60m_p+47m_n-m=0{,}9686\\ \\text{u}$; C coi cả 107 nucleon là proton, $107m_p-m=0{,}9028\\ \\text{u}$; D coi cả 107 nucleon là neutron, $107m_n-m=1{,}0526\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "B": "Đảo số hạt: 60 proton và 47 neutron.",
     "C": "Coi cả 107 nucleon đều là proton.",
@@ -62,10 +56,6 @@
   ],
   "ly_do": "Nhiễu 14,25/18,76/190,81 MeV là số bịa; đề không cho $1 \text{u}=931{,}5$ MeV/$c^2$.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "answer": 2,
    "options": [
     "$8,01 MeV.$",
     "$0,14 MeV.$",
@@ -73,9 +63,7 @@
     "$117,74 MeV.$"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Biết khối lượng của proton, neutron, hạt nhân $_{8}^{16}\\mathrm{O}$ lần lượt là $m_p=1{,}0073$ u, $m_n=1{,}0087$ u, $m=15{,}9904$ u. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết của hạt nhân $_{8}^{16}\\mathrm{O}$ xấp xỉ bằng</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $E_{lk}=\\Delta m\\,c^2$ với $\\Delta m=Zm_p+(A-Z)m_n-m$; dùng $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=8\\cdot1{,}0073+8\\cdot1{,}0087-15{,}9904=0{,}1376\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{lk}=0{,}1376\\cdot931{,}5\\approx128{,}17\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là năng lượng liên kết riêng $\\dfrac{128{,}17}{16}\\approx8{,}01\\ \\text{MeV}$; B lấy luôn $\\Delta m\\approx0{,}14$ u mà quên nhân $931{,}5$; D coi cả 16 nucleon là proton, $(16m_p-m)\\cdot931{,}5\\approx117{,}74\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Đã chia cho $A=16$: đây là năng lượng liên kết riêng.",
     "B": "Quên nhân $931{,}5$ MeV/u khi đổi độ hụt khối ra năng lượng.",
@@ -141,20 +129,13 @@
   ],
   "ly_do": "Nhiễu 81,11 và 18,66 MeV không ứng với lỗi nào (18,66 là chia 10 tuỳ ý); thay bằng lỗi quên nhân 931,5 và đảo số proton–neutron, giữ 8,11 (liên kết riêng).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "answer": 2,
    "options": [
     "$8,11 MeV.$",
     "$0,20 MeV.$",
     "$186,55 MeV.$",
     "$185,27 MeV.$"
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Biết khối lượng của proton là $m_{p}=1,00728 u,$ của neutron là $m_{n}=1,00866 u,$ của hạt nhân $_{11}^{23}Na$ là $22,98373 u$ và $1u = 931,5 MeV/c^{2}.$ Năng lượng liên kết của $_{11}^{23}Na$ bằng</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $E_{lk}=\\Delta m\\,c^2$, $\\Delta m=Zm_p+(A-Z)m_n-m$, $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">$_{11}^{23}\\mathrm{Na}$ có $Z=11$, $A-Z=12$: $\\Delta m=11\\cdot1{,}00728+12\\cdot1{,}00866-22{,}98373=0{,}20027\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{lk}=0{,}20027\\cdot931{,}5\\approx186{,}55\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là năng lượng liên kết riêng $\\dfrac{186{,}55}{23}\\approx8{,}11\\ \\text{MeV}$; B lấy luôn $\\Delta m\\approx0{,}20$ u mà quên nhân $931{,}5$; D đảo số hạt, $(12m_p+11m_n-m)\\cdot931{,}5\\approx185{,}27\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Đã chia cho $A=23$: đây là năng lượng liên kết riêng.",
     "B": "Quên nhân $931{,}5$ MeV/u khi đổi độ hụt khối ra năng lượng.",
@@ -171,10 +152,6 @@
   ],
   "ly_do": "Nhiễu 46,11 và 94,87 MeV là số bịa, 7,68 lệch giá trị liên kết riêng thật (7,71); đề không cho 931,5 MeV/$c^2$ và không nêu tên hạt nhân ở chỗ cho khối lượng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "answer": 2,
    "options": [
     "$7,71 MeV.$",
     "$0,10 MeV.$",
@@ -182,9 +159,7 @@
     "$100,32 MeV.$"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Biết khối lượng của proton, neutron và hạt nhân $_{6}^{12}\\mathrm{C}$ lần lượt là $m_p=1{,}0073$ u, $m_n=1{,}0087$ u, $m=11{,}9967$ u. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết của hạt nhân $_{6}^{12}\\mathrm{C}$ là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết bằng năng lượng ứng với độ hụt khối: $W_{lk}=\\Delta m\\,c^2$, với $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">$_6^{12}\\mathrm{C}$ có 6 proton và 6 neutron: $\\Delta m=6\\cdot1{,}0073+6\\cdot1{,}0087-11{,}9967=0{,}0993\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk}=0{,}0993\\cdot931{,}5\\approx92{,}50\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là năng lượng liên kết riêng $\\dfrac{92{,}50}{12}\\approx7{,}71\\ \\text{MeV}$; B lấy luôn $\\Delta m\\approx0{,}10$ u mà quên nhân $931{,}5$; D coi cả 12 nucleon là neutron, $(12m_n-m)\\cdot931{,}5\\approx100{,}32\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Đã chia cho $A=12$: đây là năng lượng liên kết riêng.",
     "B": "Quên nhân $931{,}5$ MeV/u khi đổi độ hụt khối ra năng lượng.",
@@ -216,11 +191,7 @@
   ],
   "ly_do": "Đề xưng \"em\"; ý c \"độ hụt khối càng lớn thì số khối càng lớn\" không dứt khoát, ý d \"mức độ phổ biến\" là nhiễu vô nghĩa, 1 đúng 3 sai.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
    "question": "<p class=\"text-base leading-relaxed my-2\">Xét hạt nhân $_{Z}^{A}X$ có khối lượng $m_X$; khối lượng của proton và neutron lần lượt là $m_p$ và $m_n$. Độ hụt khối của hạt nhân $_{Z}^{A}X$</p>",
-   "difficulty": "de",
    "statements": [
     {
      "text": "được xác định bằng biểu thức $\\Delta m=\\left[ Zm_{p}+\\left( A-Z \\right)m_{n} \\right]-m_{X}.$",
@@ -240,7 +211,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Hạt nhân có $Z$ proton và $A-Z$ neutron nên $\\Delta m=\\left[Zm_p+(A-Z)m_n\\right]-m_X$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng hạt nhân luôn nhỏ hơn tổng khối lượng các nucleon riêng lẻ nên $\\Delta m\\gt0$, chứ không bằng 0.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Theo hệ thức Einstein, năng lượng liên kết $E_{lk}=\\Delta m\\,c^2$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mức độ bền vững được đặc trưng bởi năng lượng liên kết riêng $\\dfrac{E_{lk}}{A}$, chứ không phải độ hụt khối.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "1": "Khối lượng hạt nhân nhỏ hơn tổng khối lượng các nucleon nên độ hụt khối dương.",
     "3": "Độ bền vững đặc trưng bởi năng lượng liên kết riêng, không phải độ hụt khối."
@@ -314,11 +284,7 @@
   ],
   "ly_do": "Khối lượng 55,84522 amu là khối lượng nguyên tử trung bình của Fe, cho liên kết riêng 10,045 MeV/nucleon phi thực tế; ý c cần hằng số đổi amu→kg mà đề không cho. Thay bằng khối lượng hạt nhân $^{56}$Fe thật (55,9207 amu).",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
    "question": "<p class=\"text-base leading-relaxed my-2\">Cho hạt nhân ${}_{26}^{56}\\mathrm{Fe}$. Biết khối lượng của hạt nhân ${}_{26}^{56}\\mathrm{Fe}$, proton và neutron lần lượt là $m_{Fe}=55{,}9207$ amu; $m_p=1{,}00728$ amu; $m_n=1{,}00866$ amu. Lấy $1\\ \\text{amu}=931{,}5\\ \\text{MeV}/c^2$.</p>",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Hạt nhân có 26 proton và 56 neutron.",
@@ -338,7 +304,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_{26}^{56}\\mathrm{Fe}$: $Z=26$, $A=56$, $N=A-Z=30$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Hạt nhân có 26 proton và $56-26=30$ neutron, chứ không phải 56 neutron (56 là số khối).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Các hạt nhân ${}_{26}^{54}\\mathrm{Fe}$, ${}_{26}^{57}\\mathrm{Fe}$, ${}_{26}^{58}\\mathrm{Fe}$ có cùng $Z=26$ nhưng khác số khối nên là đồng vị của ${}_{26}^{56}\\mathrm{Fe}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta m=Zm_p+Nm_n-m_{Fe}=26\\cdot1{,}00728+30\\cdot1{,}00866-55{,}9207\\approx0{,}5284\\ \\text{amu}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W_{lk}=0{,}52838\\cdot931{,}5\\approx492{,}2\\ \\text{MeV}$ là năng lượng liên kết; năng lượng liên kết riêng $\\varepsilon=\\dfrac{W_{lk}}{A}=\\dfrac{492{,}2}{56}\\approx8{,}79\\ \\text{MeV/nucleon}$, chứ không phải $492{,}2$ MeV/nucleon.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "56 là số khối; số neutron là $56-26=30$.",
     "3": "492,2 MeV là năng lượng liên kết; phải chia cho $A=56$ được khoảng 8,79 MeV/nucleon."
@@ -378,20 +343,13 @@
   ],
   "ly_do": "Ba nhiễu 83,999/84,004/84,002 amu là số bịa sát nhau; thay bằng ba lỗi thật: dùng liên kết riêng thay liên kết, cộng thay vì trừ $Delta m$, đảo số proton–neutron.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính độ hụt khối và năng lượng liên kết",
-   "answer": 3,
    "options": [
     "$84,671amu$ .",
     "$85,469amu$ .",
     "$83,875amu$ .",
     "$83,891amu$ ."
    ],
-   "question": "Hạt nhân Krypton  ${}_{36}^{84}{Kr}$  có năng lượng liên kết riêng là  $8,75MeV/nucleon$ . Cho khối lượng của proton, neutron lần lượt là  $m_p=1,0073amu$ ;  $m_n=1,0087amu$  và  $1amu=931,5MeV/c^2$ . Khối lượng của hạt nhân Krypton bằng",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $E_{lk}=\\varepsilon A$, độ hụt khối $\\Delta m=\\dfrac{E_{lk}}{c^2}$, khối lượng hạt nhân $m=Zm_p+Nm_n-\\Delta m$.</p><p class=\"text-base leading-relaxed my-2\">$Z=36$, $N=84-36=48$; $E_{lk}=8{,}75\\cdot84=735\\ \\text{MeV}$ nên $\\Delta m=\\dfrac{735}{931{,}5}\\approx0{,}789\\ \\text{amu}$.</p><p class=\"text-base leading-relaxed my-2\">$m=36\\cdot1{,}0073+48\\cdot1{,}0087-0{,}789=84{,}6804-0{,}789\\approx83{,}891\\ \\text{amu}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $\\dfrac{8{,}75}{931{,}5}\\approx0{,}0094$ amu làm độ hụt khối (quên nhân $A$), được $84{,}671$ amu; B cộng $\\Delta m$ thay vì trừ, được $85{,}469$ amu; C đảo số hạt, $48m_p+36m_n-\\Delta m\\approx83{,}875$ amu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng năng lượng liên kết riêng thay cho năng lượng liên kết (quên nhân $A=84$).",
     "B": "Cộng độ hụt khối thay vì trừ: hạt nhân nhẹ hơn tổng nucleon.",

@@ -120,9 +120,6 @@
   ],
   "ly_do": "Nhiễu 512 s, 900 s là số bịa và '8 phút' lệch đơn vị; viết lại thành nhiễu do lỗi đổi khối lượng/quên nhân m; sửa '20oC' và 'nhiệt nóng chảy' thành 'riêng'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
    "answer": 2,
    "options": [
     "6007 giây.",
@@ -131,9 +128,7 @@
     "12014 giây."
    ],
    "question": "Một viên nước đá khối lượng 50 gam rơi ra khỏi li nước (đang ở 0 °C) và nằm trên mặt bàn trong không khí ở nhiệt độ 20 °C. Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot10^5$ J/kg. Biết công suất hấp thụ nhiệt từ môi trường (mặt bàn và không khí) của nước đá ở điều kiện bài toán là 28,3 J/s. Thời gian để viên đá tan hoàn toàn xấp xỉ là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Viên đá đã ở 0 °C nên nhiệt hấp thụ chỉ dùng để nóng chảy: $Q=m\\lambda$; công suất không đổi nên $t=\\dfrac{Q}{\\mathcal{P}}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}05\\cdot3{,}4\\cdot10^5=17000$ J; $t=\\dfrac{17000}{28{,}3}\\approx601$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 6007 s ứng với $m=0{,}5$ kg (đổi nhầm 50 g); 60,1 s ứng với $m=0{,}005$ kg; 12014 s là $\\dfrac{3{,}4\\cdot10^5}{28{,}3}$, quên nhân khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi nhầm 50 g thành 0,5 kg.",
     "B": "Đổi nhầm 50 g thành 0,005 kg.",
@@ -206,9 +201,6 @@
   ],
   "ly_do": "Nhiễu 3,45 và 4,52 ứng khối lượng lẻ, không do lỗi nào; đề thừa tên 'Bạn A'; hai kiểu ghi lũy thừa lẫn nhau. Viết lại nhiễu: dùng cả 1,5 lít, lấy 0,5 lít còn lại, nhầm lít–m³.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
    "answer": 3,
    "options": [
     "$3{,}39\\cdot10^6$ J.",
@@ -217,9 +209,7 @@
     "$2{,}26\\cdot10^6$ J."
    ],
    "question": "Một người đun sôi 1,5 lít nước bằng bếp gas nhưng quên tắt bếp khi nước sôi. Biết nhiệt hóa hơi riêng của nước là $2{,}26\\cdot10^6$ J/kg và khối lượng riêng của nước là $10^3$ kg/m³. Nhiệt lượng đã làm hóa hơi 1 lít nước trong ấm ở nhiệt độ sôi do sơ suất đó bằng",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đang ở nhiệt độ sôi nên nhiệt lượng chỉ dùng để hóa hơi: $Q=Lm$. Với $D=10^3$ kg/m³, 1 lít $=10^{-3}$ m³ ứng với $m=1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=2{,}26\\cdot10^6\\cdot1=2{,}26\\cdot10^6$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}39\\cdot10^6$ J ứng với cả 1,5 kg nước; $1{,}13\\cdot10^6$ J ứng với 0,5 kg nước còn lại; $2{,}26\\cdot10^9$ J ứng với 1000 kg, do coi 1 lít $=1$ m³.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng cả 1,5 lít thay vì 1 lít đã hóa hơi.",
     "B": "Lấy 0,5 lít nước còn lại.",
@@ -236,20 +226,12 @@
   ],
   "ly_do": "Chỉ phương án đúng C viết '3,34.10^4' còn ba phương án kia viết '\\cdot', lộ đáp án; thống nhất cách viết.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
-   "answer": 2,
    "options": [
     "$3{,}34\\cdot10^3$ J.",
     "$3{,}34\\cdot10^2$ J.",
     "$3{,}34\\cdot10^4$ J.",
     "$3{,}34\\cdot10^7$ J."
-   ],
-   "question": "Cho nhiệt nóng chảy riêng của nước đá là  $3,34\\cdot 10^5 J/kg$ . Nhiệt lượng cần cung cấp cho 100 g nước đá nóng chảy hoàn toàn ở nhiệt độ nóng chảy là",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá đã ở nhiệt độ nóng chảy nên $Q=m\\lambda$; đổi $100$ g $=0,1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=0,1.3,34.10^5=3,34.10^4$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($3,34.10^3$ J) ứng với 10 g, B ($3,34.10^2$ J) ứng với 1 g, D ($3,34.10^7$ J) ứng với 100 kg; đều không phải 100 g.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {
@@ -272,9 +254,6 @@
   ],
   "ly_do": "Phương án đúng viết thường, phương án 1,6 kg bọc $…$ và có khoảng trắng thừa trước dấu chấm; thống nhất, xếp lại theo thứ tự giảm dần.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
    "answer": 1,
    "options": [
     "160 kg.",
@@ -282,10 +261,7 @@
     "1,6 kg.",
     "1 kg."
    ],
-   "question": "Biết nhiệt nóng chảy riêng của nhôm là  $4,00.10^5 J/kg$ , của chì là  $0,25\\cdot 10^5 J/kg$ . Nhiệt lượng cần thiết để làm nóng chảy hoàn toàn 1 kg nhôm ở nhiệt độ nóng chảy có thể làm nóng chảy được bao nhiêu kilôgam chì?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm nóng chảy hoàn toàn khối lượng $m$ ở nhiệt độ nóng chảy là $Q=m\\lambda$; nhiệt lượng làm chảy 1 kg nhôm bằng nhiệt lượng làm chảy $m_c$ kg chì: $m_{Al}\\lambda_{Al}=m_c\\lambda_{Pb}$.</p><p class=\"text-base leading-relaxed my-2\">$m_c=\\dfrac{m_{Al}\\lambda_{Al}}{\\lambda_{Pb}}=\\dfrac{1\\cdot4{,}00\\cdot10^5}{0{,}25\\cdot10^5}=16$ kg.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 1 kg là khi coi hai nhiệt nóng chảy riêng bằng nhau; 1,6 kg và 160 kg lệch 10 lần so với $4{,}00/0{,}25=16$, thường do sai lũy thừa của 10 khi chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm nóng chảy hoàn toàn khối lượng $m$ ở nhiệt độ nóng chảy là $Q=m\\lambda$; nhiệt lượng làm chảy 1 kg nhôm bằng nhiệt lượng làm chảy $m_c$ kg chì: $m_{Al}\\lambda_{Al}=m_c\\lambda_{Pb}$.</p><p class=\"text-base leading-relaxed my-2\">$m_c=\\dfrac{m_{Al}\\lambda_{Al}}{\\lambda_{Pb}}=\\dfrac{1\\cdot4{,}00\\cdot10^5}{0{,}25\\cdot10^5}=16$ kg.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: 1 kg là khi coi hai nhiệt nóng chảy riêng bằng nhau; 1,6 kg và 160 kg lệch 10 lần so với $4{,}00/0{,}25=16$, thường do sai lũy thừa của 10 khi chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -370,20 +346,13 @@
   ],
   "ly_do": "Nhiễu 19,1 và 1,91 kJ chỉ là 'một nửa' và '1/20', không ứng với lỗi nào; viết lại thành quên nóng chảy, quên làm nóng đá, đổi nhầm khối lượng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
-   "answer": 0,
    "options": [
     "38,2 kJ.",
     "34,0 kJ.",
     "4,2 kJ.",
     "3,82 kJ."
    ],
-   "question": "Cho biết nước đá có nhiệt nóng chảy riêng là  $3,4\\cdot 10^5 J/kg$ , nhiệt dung riêng là  $2,1.10^3 J/kg.K$ . Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 100 g nước đá ở nhiệt độ  $−20^{^{\\circ}}C$  là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá ở $-20\\,^\\circ$C phải được làm nóng đến $0\\,^\\circ$C rồi mới nóng chảy: $Q=mc\\Delta t+m\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$m=100$ g $=0{,}1$ kg; $Q_1=mc\\Delta t=0{,}1\\cdot2{,}1\\cdot10^3\\cdot20=4200$ J; $Q_2=m\\lambda=0{,}1\\cdot3{,}4\\cdot10^5=34000$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=38200$ J $=38{,}2$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 34,0 kJ chỉ tính nhiệt nóng chảy, quên phần làm nóng đá; 4,2 kJ chỉ tính phần làm nóng, quên nóng chảy; 3,82 kJ do đổi nhầm 100 g thành 0,01 kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Quên nhiệt lượng làm nóng đá từ −20 °C đến 0 °C.",
     "C": "Quên nhiệt lượng làm nóng chảy.",

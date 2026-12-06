@@ -8,9 +8,6 @@
   ],
   "ly_do": "Nhiễu 1,8·10² / 2,2·10² / 3,0·10² J không ứng với lỗi tính nào (lời giải thừa nhận \"lệch 70, 30, thừa 50 J\"); thay bằng ba lỗi thật: trừ thay vì cộng công, bỏ công, lấy cả thể tích bóng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 3,
    "options": [
     "$Q \\approx 0{,}5\\cdot10^{2}\\ \\mathrm{J}$.",
@@ -18,10 +15,7 @@
     "$Q \\approx 3{,}5\\cdot10^{3}\\ \\mathrm{J}$.",
     "$Q \\approx 2{,}5\\cdot10^{2}\\ \\mathrm{J}$."
    ],
-   "question": "<p>Một quả bóng hình cầu có bán kính ban đầu $r_0 = 20\\ \\mathrm{cm}$. Khi nhiệt độ ngoài trời tăng vào buổi trưa, khí trong bóng giãn nở làm bán kính tăng thêm $\\Delta r = 2\\ \\mathrm{mm}$ và nội năng của khí tăng $\\Delta U = 150\\ \\mathrm{J}$. Xem quá trình xảy ra ở áp suất khí trong bóng không đổi và bằng áp suất khí quyển $p_0 = 10^{5}\\ \\mathrm{N/m^2}$. Nhiệt lượng $Q$ mà khí trong bóng đã nhận gần giá trị nào nhất?</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp: khí giãn nở sinh công $A' = p_0\\Delta V$; nguyên lí I: $\\Delta U = Q - A'$, nên $Q = \\Delta U + A'$. Bán kính tăng rất ít nên $\\Delta V \\approx 4\\pi r_0^2\\Delta r$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta V \\approx 4\\pi\\cdot0{,}2^2\\cdot0{,}002 \\approx 1{,}005\\cdot10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$A' = 10^5\\cdot1{,}005\\cdot10^{-3} \\approx 100{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q = 150 + 100{,}5 \\approx 250{,}5\\ \\text{J} \\approx 2{,}5\\cdot10^2$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}5\\cdot10^2$ J là $\\Delta U - A' \\approx 49{,}5$ J (trừ thay vì cộng công sinh ra); $1{,}5\\cdot10^2$ J là $\\Delta U$, bỏ qua công; $3{,}5\\cdot10^3$ J là $\\Delta U + p_0V_0$ với $V_0 = \\frac{4}{3}\\pi r_0^3$ (lấy cả thể tích bóng thay cho phần tăng thêm).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Trừ thay vì cộng công khí sinh ra: $Q = \\Delta U - A'$.",
     "B": "Bỏ qua công khí sinh ra, coi $Q = \\Delta U$.",
@@ -44,9 +38,6 @@
   ],
   "ly_do": "Nhiễu 2,56 kJ và 1,25 kJ là số bịa, lời giải thừa nhận phải \"kiểm số\"; thay bằng lỗi thật: cộng thay vì trừ (2,47), lấy ΔU (0,72), lấy toàn bộ Q (1,75).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 2,
    "options": [
     "2,47 kJ.",
@@ -54,10 +45,7 @@
     "1,03 kJ.",
     "1,75 kJ."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Khi nung nóng một lượng không khí chứa trong một xilanh, khối khí nhận một nhiệt lượng 1,75 kJ làm nội năng của khí tăng thêm 720 J. Khí giãn nở và sinh công làm pít-tông dịch chuyển. Khối khí đã thực hiện một công có độ lớn là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U = Q + A$, với $A$ là công khí nhận; khí giãn nở sinh công nên $A \\lt 0$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\Delta U - Q = 720 - 1750 = -1030\\ \\text{J}$, độ lớn công khí sinh ra là $1030\\ \\text{J} = 1{,}03\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}47$ kJ $= 1{,}75 + 0{,}72$ cộng thay vì trừ; $0{,}72$ kJ là độ tăng nội năng; $1{,}75$ kJ là toàn bộ nhiệt nhận vào, bỏ qua phần làm tăng nội năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Cộng $Q$ với $\\Delta U$ thay vì lấy hiệu.",
     "B": "Nhầm công khí sinh ra với độ tăng nội năng 720 J.",
@@ -86,9 +74,6 @@
   ],
   "ly_do": "Nhiễu 4,0 J và 2,0 J là số bịa (lời giải phải giả sử A = +0,5 J cho 2,0 J); đề dạng lệnh \"Tính…\". Thay bằng ba lỗi thật: bỏ Q, bỏ công, cộng thay vì trừ.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 1,
    "options": [
     "−1,0 J",
@@ -97,9 +82,7 @@
     "2,5 J"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Người ta cung cấp nhiệt lượng 1,5 J cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông đi một đoạn 5 cm. Biết lực ma sát giữa pit-tông và xilanh có độ lớn là 20 N. Độ biến thiên nội năng của chất khí là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U = A + Q$. Khí nhận nhiệt $Q = +1{,}5$ J; khí nở ra đẩy pit-tông thắng lực ma sát nên sinh công, $|A| = Fs = 20\\cdot0{,}05 = 1$ J và $A = -1$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U = Q + A = 1{,}5 - 1 = 0{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2{,}5$ J cộng công thay vì trừ; $1{,}5$ J bỏ qua công; $-1{,}0$ J bỏ qua nhiệt lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính công sinh ra ($\\Delta U = A$), bỏ qua nhiệt lượng nhận vào.",
     "C": "Bỏ qua công khí sinh ra, coi $\\Delta U = Q$.",
@@ -291,9 +274,6 @@
   ],
   "ly_do": "Phương án A \"thể tích thay đổi\" không chắc sai (khí lí tưởng giãn đẳng nhiệt nội năng không đổi), C \"truyền nhiệt cho vật khác\" có thể bù bằng nhận công, nên không dứt khoát; viết lại bốn trường hợp theo dấu A, Q của ΔU = A + Q.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
    "answer": 1,
    "options": [
     "vật nhận nhiệt lượng nhưng không thực hiện và không nhận công.",
@@ -301,10 +281,7 @@
     "vật tỏa nhiệt ra môi trường và không nhận công.",
     "vật bị nén nhanh trong xilanh cách nhiệt."
    ],
-   "question": "Nội năng của một vật không đổi khi",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nội năng là tổng động năng và thế năng tương tác của các phân tử, phụ thuộc nhiệt độ và thể tích. Nhiệt độ và thể tích đều không đổi thì nội năng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $A = 0$, $Q \\gt 0$ nên $\\Delta U \\gt 0$; C: $A = 0$, $Q \\lt 0$ nên $\\Delta U \\lt 0$; D: $Q = 0$, $A \\gt 0$ nên $\\Delta U \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhận nhiệt mà không có công thì $\\Delta U = Q \\gt 0$, nội năng tăng.",
     "C": "Tỏa nhiệt mà không nhận công thì $\\Delta U = Q \\lt 0$, nội năng giảm.",
@@ -333,20 +310,13 @@
   ],
   "ly_do": "Phương án D \"nội năng của hệ giảm dần\" khác cấu trúc ba phương án còn lại và không liên quan dấu của A, Q; lời giải có chỗ gõ mất chữ (\"hệ nhận công A\"); thay D bằng \"không trao đổi nhiệt\" và viết lại lời giải.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Vận dụng ΔU = A + Q",
-   "answer": 2,
    "options": [
     "hệ tỏa nhiệt và sinh công.",
     "hệ nhận nhiệt và nhận công.",
     "hệ nhận nhiệt và sinh công.",
     "hệ không trao đổi nhiệt với môi trường."
    ],
-   "question": "Trong định luật I nhiệt động lực học, công A và nhiệt lượng Q trái dấu khi",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $\\Delta U = A + Q$, $A$ và $Q$ là công và nhiệt lượng hệ nhận được: nhận thì dương, mất đi thì âm. Hệ nhận nhiệt ($Q \\gt 0$) và sinh công ($A \\lt 0$) thì $A$ và $Q$ trái dấu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: tỏa nhiệt và sinh công cho $Q \\lt 0$, $A \\lt 0$ (cùng dấu); B: nhận nhiệt và nhận công cho $Q \\gt 0$, $A \\gt 0$ (cùng dấu); D: không trao đổi nhiệt thì $Q = 0$, không có dấu để so sánh.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Tỏa nhiệt ($Q \\lt 0$) và sinh công ($A \\lt 0$) cùng dấu âm.",
     "B": "Nhận nhiệt ($Q \\gt 0$) và nhận công ($A \\gt 0$) cùng dấu dương.",

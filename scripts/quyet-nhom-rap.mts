@@ -20,6 +20,7 @@ if (!sub) { console.error("Cần <thư mục _quyet-nhom-…>"); process.exit(1)
 const qd = path.join(root, sub);
 const NGAY = new Date().toISOString().slice(0, 10);
 type Q = Record<string, any>;
+const CHO_PHEP = ["question", "options", "answer", "statements", "explanation", "distractorNotes"];
 const rd = (f: string) => JSON.parse(fs.readFileSync(f, "utf8"));
 
 const CTRL: Record<string, string> = { "\r": "\\r", "\t": "\\t", "\f": "\\f", "\b": "\\b", "\v": "\\v" };
@@ -90,7 +91,10 @@ for (const f of fs.readdirSync(qd).filter((x) => /^(kc|ht)-\d+\.kq\.json$/.test(
 const ok: Viec[] = [];
 for (const v of viec) {
   if (!v.moi) { ok.push(v); continue; }
-  v.moi = khoaNhieu(sach(v.moi), lo.get(v.id)!.cu);
+  // kc-NN.json giữ "moi" là cả câu đề xuất → chỉ lấy các khoá ap-dung cho phép, bỏ khoá không đổi.
+  const cu = lo.get(v.id)!.cu;
+  v.moi = Object.fromEntries(Object.entries(v.moi).filter(([k, x]) => CHO_PHEP.includes(k) && JSON.stringify(x) !== JSON.stringify(cu[k])));
+  v.moi = khoaNhieu(sach(v.moi), cu);
   const c = chan(v.moi);
   if (c.length) thay.push({ id: v.id, dot: v.dot, nguon: v.loai === "kc_dat" ? "kiem-code đạt nhưng máy chặn" : "giải lại sua nhưng máy chặn", ly_do: c.join("; ") });
   else ok.push(v);

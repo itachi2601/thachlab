@@ -134,20 +134,13 @@
   ],
   "ly_do": "Nhiễu 1,5; 3,6; 1,2 MeV không ứng với lỗi tính nào; thay bằng kết quả của các lỗi thật (quên trừ Kp, bỏ tỉ số tốc độ, quên bình phương).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 3,
    "options": [
     "7,2 MeV.",
     "6,4 MeV.",
     "14,4 MeV.",
     "2,4 MeV."
    ],
-   "question": "<p>Một proton có động năng là 4,8 MeV bắn vào hạt nhân $_{11}^{23}Na$ đứng yên tạo ra hạt $\\alpha$ và hạt $X.$ Biết động năng của hạt $\\alpha$ là 3,2 MeV và tốc độ hạt $\\alpha$ bằng 2 lần tốc độ hạt X. Năng lượng tỏa ra của phản ứng là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình $^{1}_{1}p+{}^{23}_{11}Na\\to{}^{4}_{2}\\alpha+{}^{20}_{10}Ne$. Hạt nhân Na đứng yên, dùng bảo toàn năng lượng: $W=K_\\alpha+K_X-K_p$.</p><p class=\"text-base leading-relaxed my-2\">Vì $K=\\dfrac{1}{2}mv^{2}$: $\\dfrac{K_X}{K_\\alpha}=\\dfrac{m_X}{m_\\alpha}\\cdot\\left(\\dfrac{v_X}{v_\\alpha}\\right)^{2}=\\dfrac{20}{4}\\cdot\\dfrac{1}{4}=\\dfrac{5}{4}$, nên $K_X=\\dfrac{5}{4}\\cdot3{,}2=4$ MeV.</p><p class=\"text-base leading-relaxed my-2\">$W=3{,}2+4-4{,}8=2{,}4$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $7{,}2$ MeV là $K_\\alpha+K_X$, quên trừ động năng $K_p$ của proton tới.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $6{,}4$ MeV là khi quên bình phương tỉ số tốc độ: $K_X=5\\cdot\\dfrac{1}{2}\\cdot3{,}2=8$ MeV, $W=3{,}2+8-4{,}8$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $14{,}4$ MeV là khi bỏ qua tỉ số tốc độ: $K_X=5\\cdot3{,}2=16$ MeV, $W=3{,}2+16-4{,}8$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên trừ động năng của proton tới: lấy Kα + KX.",
     "B": "Quên bình phương tỉ số tốc độ khi tính KX, được KX = 8 MeV.",
@@ -165,10 +158,6 @@
   ],
   "ly_do": "Đề ghi \"l,0073\" (chữ l), lời giải có dòng \"Đề hiểu là\"; nhiễu 44° và 74° không ứng với lỗi nào — thay bằng 113° (sai dấu định lí cos), 169° (bỏ năng lượng phản ứng), 25° (dùng K thay p²).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "113$^\\circ$.",
     "67$^\\circ$.",
@@ -176,9 +165,7 @@
     "25$^\\circ$."
    ],
    "question": "<p>Dùng một hạt $\\alpha$ có động năng 5 MeV bắn vào hạt nhân $_{7}^{14}N$ đang đứng yên sinh ra hạt p với động năng 2,79 MeV và hạt X. Cho khối lượng các hạt nhân $m_{\\alpha}=4{,}0015$ u, $m_{p}=1{,}0073$ u, $m_{N}=13{,}9992$ u, $m_{X}=16{,}9947$ u; $1\\ \\text{u}c^{2}=931{,}5$ MeV. Góc giữa vận tốc hạt $\\alpha$ và vận tốc hạt p là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng $\\alpha+{}^{14}_7\\mathrm{N}\\to p+X$ có $X={}^{17}_8\\mathrm{O}$. Năng lượng phản ứng: $\\Delta E=(m_\\alpha+m_N-m_p-m_X)c^2=(4{,}0015+13{,}9992-1{,}0073-16{,}9947)\\cdot931{,}5\\approx-1{,}21$ MeV (thu năng lượng).</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn năng lượng: $K_X=K_\\alpha+\\Delta E-K_p=5-1{,}21-2{,}79=1{,}00$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn động lượng $\\vec p_\\alpha=\\vec p_p+\\vec p_X$ (hạt N đứng yên), với $p^2=2mK$: $p_X^2=p_\\alpha^2+p_p^2-2p_\\alpha p_p\\cos\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\varphi=\\dfrac{m_\\alpha K_\\alpha+m_pK_p-m_XK_X}{2\\sqrt{m_\\alpha K_\\alpha m_pK_p}}=\\dfrac{20{,}008+2{,}810-16{,}995}{2\\sqrt{20{,}008\\cdot2{,}810}}\\approx0{,}389$, nên $\\varphi\\approx67^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $113^\\circ$ ứng với $\\cos\\varphi\\approx-0{,}389$, do viết sai dấu số hạng $2p_\\alpha p_p\\cos\\varphi$ trong định lí cos.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $169^\\circ$ là khi bỏ qua năng lượng phản ứng ($K_X=5-2{,}79=2{,}21$ MeV), được $\\cos\\varphi\\approx-0{,}983$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $25^\\circ$ là khi dùng động năng thay cho $p^2=2mK$: $\\cos\\varphi=\\dfrac{5+2{,}79-1{,}00}{2\\sqrt{5\\cdot2{,}79}}\\approx0{,}909$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Viết sai dấu số hạng chứa cos φ trong định lí cos, được góc bù 113°.",
     "C": "Bỏ qua năng lượng thu vào của phản ứng khi tính động năng hạt X.",
@@ -195,20 +182,13 @@
   ],
   "ly_do": "Nhiễu 27,64° và 127,64° không ứng với lỗi tính nào; thay bằng 37,64° (sai dấu cos, lấy góc bù) và 64,30° (dùng K thay p² = 2mK), giữ 90° (đoán vuông góc).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 0,
    "options": [
     "142,36$^\\circ$.",
     "37,64$^\\circ$.",
     "64,30$^\\circ$.",
     "90$^\\circ$."
    ],
-   "question": "<p>Bắn hạt $\\alpha$ có động năng 4 MeV vào hạt nitrogen đứng yên để có phản ứng hạt nhân $_{7}^{14}N+_{2}^{4}He\\to X+_{8}^{17}O,$ phản ứng thu 1,21 MeV. Các hạt sinh ra sau phản ứng có động năng bằng nhau. Cho khối lượng các hạt nhân tính theo đơn vị u bằng khối số của nó. Các hạt sinh ra sau phản ứng theo hai hướng tạo với nhau một góc bằng</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình: $^{14}_{7}N+{}^{4}_{2}He\\to X+{}^{17}_{8}O$ nên $X$ là $^{1}_{1}p$. Bảo toàn năng lượng (phản ứng thu $1{,}21$ MeV): $K_O+K_X=K_\\alpha-1{,}21=2{,}79$ MeV, hai hạt cùng động năng nên $K_O=K_X=1{,}395$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Với $p^{2}=2mK$ và $m$ theo số khối: $p_\\alpha^{2}=2\\cdot4\\cdot4=32$, $p_O^{2}=2\\cdot17\\cdot1{,}395=47{,}43$, $p_X^{2}=2\\cdot1\\cdot1{,}395=2{,}79$.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn động lượng $\\vec p_\\alpha=\\vec p_O+\\vec p_X$ cho $p_\\alpha^{2}=p_O^{2}+p_X^{2}+2p_Op_X\\cos\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\varphi=\\dfrac{32-47{,}43-2{,}79}{2\\sqrt{47{,}43\\cdot2{,}79}}\\approx-0{,}7919$, nên $\\varphi\\approx142{,}36^{\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $37{,}64^{\\circ}$ ứng với $\\cos\\varphi\\approx+0{,}7919$, do viết sai dấu số hạng $2p_Op_X\\cos\\varphi$ (lấy góc bù).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $64{,}30^{\\circ}$ là khi dùng động năng thay cho $p^{2}=2mK$: $\\cos\\varphi=\\dfrac{4-1{,}395-1{,}395}{2\\cdot1{,}395}\\approx0{,}434$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $90^{\\circ}$ chỉ đúng khi $p_\\alpha^{2}=p_O^{2}+p_X^{2}$, ở đây $32\\ne50{,}22$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "B": "Viết sai dấu số hạng chứa cos φ, được góc bù của đáp án.",
     "C": "Dùng động năng thay động lượng bình phương, quên p² = 2mK.",
@@ -226,10 +206,6 @@
   ],
   "ly_do": "Nhiễu 14,6; 10,2; 20,4 MeV là số bịa; đề viết \"= 2α\", \"prôtôn\", in đậm nhầm chữ \"đúng\". Thay nhiễu bằng 11,4 (dừng ở Kα), 22,8 (quên trừ Kp), 28,3 (cộng Kp).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 2,
    "options": [
     "22,8 MeV.",
     "28,3 MeV.",
@@ -237,9 +213,7 @@
     "11,4 MeV."
    ],
    "question": "<p>Bắn hạt proton có động năng 5,5 MeV vào hạt nhân $_{3}^{7}Li$ đang đứng yên, gây ra phản ứng hạt nhân $_{1}^{1}p+{}_{3}^{7}Li\\to2\\alpha$. Hai hạt $\\alpha$ có cùng động năng và bay theo hai hướng tạo với nhau góc $160^\\circ$. Coi khối lượng của mỗi hạt tính theo đơn vị u gần đúng bằng số khối của nó. Năng lượng mà phản ứng tỏa ra là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai hạt $\\alpha$ cùng động năng nên cùng độ lớn động lượng, bay đối xứng quanh phương của proton, mỗi hạt lệch $80^{\\circ}$. Bảo toàn động lượng: $p_p=2p_\\alpha\\cos80^{\\circ}$.</p><p class=\"text-base leading-relaxed my-2\">Với $p^{2}=2mK$: $m_pK_p=4m_\\alpha K_\\alpha\\cos^{2}80^{\\circ}$, nên $K_\\alpha=\\dfrac{1\\cdot5{,}5}{4\\cdot4\\cdot\\cos^{2}80^{\\circ}}\\approx11{,}4$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn năng lượng: $W=2K_\\alpha-K_p=2\\cdot11{,}4-5{,}5=17{,}3$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $11{,}4$ MeV mới là động năng của mỗi hạt $\\alpha$, chưa phải năng lượng phản ứng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $22{,}8$ MeV là $2K_\\alpha$, quên trừ động năng $K_p$ của proton tới.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $28{,}3$ MeV là $2K_\\alpha+K_p$, cộng nhầm động năng proton thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên trừ động năng của proton tới: lấy 2Kα.",
     "B": "Cộng động năng proton thay vì trừ: 2Kα + Kp.",
@@ -400,20 +374,12 @@
   ],
   "ly_do": "Cả bốn kí hiệu hạt nhân viết sai LaTeX (${}_{}^{57}{27}Co$ hiện thành \"57 27Co\"); phải chạm cả phương án đúng để sửa kí hiệu Pu, nội dung giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
-   "answer": 1,
    "options": [
     "${}_{27}^{57}Co$.",
     "${}_{94}^{239}Pu$.",
     "${}_{2}^{4}He$.",
     "${}_{6}^{12}C$."
-   ],
-   "question": "Hạt nhân nào sau đây có thể phân hạch khi hấp thụ neutron?",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân hạch xảy ra với hạt nhân rất nặng khi hấp thụ neutron (như $^{235}\\text{U}$, $^{239}\\text{Pu}$), vì hạt nhân nặng vỡ thành hai mảnh trung bình thì toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">${}_{94}^{239}\\text{Pu}$ có số khối 239, là hạt nhân rất nặng, dùng làm nhiên liệu hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">A. Không đúng vì ${}_{27}^{57}\\text{Co}$ (A = 57) là hạt nhân trung bình, không phân hạch khi hấp thụ neutron.</p><p class=\"text-base leading-relaxed my-2\">C. Không đúng vì ${}_{2}^{4}\\text{He}$ (A = 4) là hạt nhân rất nhẹ, hấp thụ neutron không vỡ thành hai mảnh.</p><p class=\"text-base leading-relaxed my-2\">D. Không đúng vì ${}_{6}^{12}\\text{C}$ (A = 12) cũng là hạt nhân nhẹ, không phân hạch.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {

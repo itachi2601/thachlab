@@ -194,10 +194,6 @@
   ],
   "ly_do": "Nhiễu D 20 m là số bịa ('lệch một bậc' không ra 20); lời giải ý C viết hỏng '$c\\cdot$ hay $f$ nhân với 3'.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Điện từ trường và sóng điện từ",
-   "answer": 1,
    "options": [
     "0,5 m",
     "2 m",
@@ -205,14 +201,12 @@
     "$4{,}5\\cdot10^{16}$ m"
    ],
    "question": "Sóng điện từ có tần số $f = 1{,}5\\cdot10^{8}$ Hz truyền trong chân không ($c = 3\\cdot10^{8}$ m/s) có bước sóng bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chân không $\\lambda=\\dfrac{c}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{3\\cdot10^{8}}{1{,}5\\cdot10^{8}}=2$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: lật ngược tỉ số, $\\dfrac{f}{c}=\\dfrac{1{,}5\\cdot10^{8}}{3\\cdot10^{8}}=0{,}5$ rồi ghi đơn vị mét.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: nhân hệ số $3\\cdot1{,}5=4{,}5$ thay vì chia và bỏ qua lũy thừa của 10.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: nhân thay vì chia, $c\\cdot f=3\\cdot10^{8}\\cdot1{,}5\\cdot10^{8}=4{,}5\\cdot10^{16}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Lật ngược tỉ số: tính $\\dfrac{f}{c}=0{,}5$ thay vì $\\dfrac{c}{f}$.",
     "C": "Nhân hệ số $3\\cdot1{,}5=4{,}5$ thay vì chia, bỏ qua lũy thừa của 10.",
     "D": "Nhân thay vì chia: $c\\cdot f=4{,}5\\cdot10^{16}$."
-   },
-   "difficultySource": "ai"
+   }
   }
  },
  {
@@ -247,11 +241,6 @@
   ],
   "ly_do": "Ý c 'bước sóng là 30 m' chỉ là phủ định của ý a (a lộ đáp án c); thay bằng hiểu lầm 'tần số giảm khi vào nước'.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Điện từ trường và sóng điện từ",
-   "question": "Sóng điện từ trong chân không có tần số $f = 100$ MHz $= 10^8$ Hz ($c = 3\\times10^8$ m/s). Các phát biểu sau đúng hay sai?",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Bước sóng là 3 m.",
@@ -270,8 +259,7 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ truyền trong chân không với tốc độ $c = 3\\times10^8$ m/s. Bước sóng và chu kì được tính theo công thức $\\lambda = \\dfrac{c}{f}$ và $T = \\dfrac{1}{f}$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Bước sóng: $\\lambda = \\dfrac{c}{f} = \\dfrac{3\\times10^8}{10^8} = 3$ m.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Chu kì: $T = \\dfrac{1}{f} = \\dfrac{1}{10^8} = 10^{-8}$ s.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi truyền sang môi trường khác, tần số do nguồn quyết định nên không đổi; chỉ tốc độ và bước sóng giảm.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Trong chân không, $c$ không đổi nên $\\lambda = \\dfrac{c}{f}$ tỉ lệ nghịch với $f$. Khi $f' = 2f$ thì $\\lambda' = \\dfrac{c}{2f} = \\dfrac{\\lambda}{2}$, tức bước sóng giảm một nửa.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ truyền trong chân không với tốc độ $c = 3\\times10^8$ m/s. Bước sóng và chu kì được tính theo công thức $\\lambda = \\dfrac{c}{f}$ và $T = \\dfrac{1}{f}$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Bước sóng: $\\lambda = \\dfrac{c}{f} = \\dfrac{3\\times10^8}{10^8} = 3$ m.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Chu kì: $T = \\dfrac{1}{f} = \\dfrac{1}{10^8} = 10^{-8}$ s.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi truyền sang môi trường khác, tần số do nguồn quyết định nên không đổi; chỉ tốc độ và bước sóng giảm.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Trong chân không, $c$ không đổi nên $\\lambda = \\dfrac{c}{f}$ tỉ lệ nghịch với $f$. Khi $f' = 2f$ thì $\\lambda' = \\dfrac{c}{2f} = \\dfrac{\\lambda}{2}$, tức bước sóng giảm một nửa.</p>"
   }
  },
  {

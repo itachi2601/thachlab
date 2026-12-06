@@ -1,7 +1,7 @@
 [
  {
   "id": 5748,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đáp số 39,5 đúng; ký hiệu ⁰C và số thập phân trong phương án chưa đặt trong công thức, đổi sang $39{,}5\\ ^\\circ\\mathrm{C}$. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đáp số 39,5 đúng; ký hiệu ⁰C và số thập phân trong phương án chưa đặt trong công thức, đổi sang $39{,}5\\ ^\\circ\\mathrm{C}$. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -22,7 +22,7 @@
  },
  {
   "id": 7920,
-  "ghiChu": "SỬA (máy chưa cho qua) · B6, B7 · Phương án B (đáp án sai cần chọn) dài nhất và chi tiết nhất, lộ đáp án; cân độ dài bốn phương án và in đậm chữ \"sai\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B7 · Phương án B (đáp án sai cần chọn) dài nhất và chi tiết nhất, lộ đáp án; cân độ dài bốn phương án và in đậm chữ \"sai\". · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -43,15 +43,39 @@
  },
  {
   "id": 310764,
-  "ghiChu": "HỎI THẦY · B8, B11 · Bảng còn chữ \"\\newline\" thô trong ô, thiếu câu dẫn bối cảnh, ý b) thiếu \"là\"; đáp án các ý giữ nguyên. [Dò lần 2: thêm điều kiện ở áp suất tiêu chuẩn]"
- },
- {
-  "id": 311465,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 383701 (27 °C → 300 K, cùng nhiễu 246/273/327), giữ 383701; đề còn nhầm \"nhiệt độ trung bình của nước\"."
+  "ghiChu": "VIẾT LẠI · B8, B11 · Bảng còn chữ \"\\newline\" thô trong ô, thiếu câu dẫn bối cảnh, ý b) thiếu \"là\"; đáp án các ý giữ nguyên. [Dò lần 2: thêm điều kiện ở áp suất tiêu chuẩn] · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "Cho bảng nhiệt độ nóng chảy của một số chất ở áp suất tiêu chuẩn:<table class=\"mx-auto my-2 border-collapse text-sm\"><thead><tr><th class=\"border border-gray-400 px-2 py-1\">Chất</th><th class=\"border border-gray-400 px-2 py-1\">Nhiệt độ nóng chảy ($^\\circ\\text{C}$)</th></tr></thead><tbody><tr><td class=\"border border-gray-400 px-2 py-1\">Nhôm</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$660$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Nước đá</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$0$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Rượu</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$-117$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Sắt</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$1535$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Đồng</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$1083$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Thủy ngân</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$-39$</td></tr><tr><td class=\"border border-gray-400 px-2 py-1\">Muối ăn</td><td class=\"border border-gray-400 px-2 py-1 text-center\">$801$</td></tr></tbody></table>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Chất có nhiệt độ nóng chảy cao nhất là rượu.",
+     "answer": false
+    },
+    {
+     "text": "Chất có nhiệt độ nóng chảy thấp nhất là thủy ngân.",
+     "answer": false
+    },
+    {
+     "text": "Có thể dùng nhiệt kế rượu để đo những nhiệt độ thấp tới $-50\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Có thể dùng nhiệt kế thuỷ ngân để đo những nhiệt độ thấp tới $-50\\,^\\circ\\text{C}$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Chất có nhiệt độ nóng chảy cao nhất trong bảng là sắt (1535 °C), chứ không phải rượu.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chất có nhiệt độ nóng chảy thấp nhất là rượu (-117 °C), chứ không phải thủy ngân (-39 °C).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Rượu nóng chảy ở -117 °C, thấp hơn -50 °C, nên ở -50 °C rượu vẫn ở thể lỏng và dùng đo được.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thủy ngân nóng chảy (đông đặc) ở -39 °C, cao hơn -50 °C, nên ở -50 °C thủy ngân đã đông đặc, không dùng đo được.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 311752,
-  "ghiChu": "VIẾT LẠI · B7, B3 · Thân đề chép lại cả bốn phương án; nhiễu bịa (295–399 K, 302–306 K, 290–294 K) không ứng lỗi nào. Thay bằng lỗi: quên đổi thang, T = 273 − t, hoán vị 273→237.",
+  "ghiChu": "VIẾT LẠI · B7, B3 · Thân đề chép lại cả bốn phương án; nhiễu bịa (295–399 K, 302–306 K, 290–294 K) không ứng lỗi nào. Thay bằng lỗi: quên đổi thang, T = 273 − t, hoán vị 273→237. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -77,7 +101,7 @@
  },
  {
   "id": 311793,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11, B3 · Đề chép dở \"-195, $81^∘$C\" và dán lại một phương án sai (-320,46 °F và 67,3 K) vào thân đề; thiếu hằng số 273,15 (dùng 273 sẽ ra 77,2 K). Giữ nguyên nội dung phương án. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B3 · Đề chép dở \"-195, $81^∘$C\" và dán lại một phương án sai (-320,46 °F và 67,3 K) vào thân đề; thiếu hằng số 273,15 (dùng 273 sẽ ra 77,2 K). Giữ nguyên nội dung phương án. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -98,7 +122,7 @@
  },
  {
   "id": 312449,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Số thập phân bị tách \"50, $3^∘$C\" (đọc thành 50 và 3 °C); sửa thành $50{,}3\\ ^\\circ\\mathrm{C}$, nội dung giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Số thập phân bị tách \"50, $3^∘$C\" (đọc thành 50 và 3 °C); sửa thành $50{,}3\\ ^\\circ\\mathrm{C}$, nội dung giữ nguyên. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -135,7 +159,7 @@
  },
  {
   "id": 312942,
-  "ghiChu": "VIẾT LẠI · B8 · Bốn ý cùng Đúng, không ý nào dứt khoát sai; viết lại thành 2 đúng + 2 sai (khối lượng chất lỏng đổi theo nhiệt độ; hiệu điện thế cặp nhiệt điện chỉ phụ thuộc một mối hàn).",
+  "ghiChu": "VIẾT LẠI · B8 · Bốn ý cùng Đúng, không ý nào dứt khoát sai; viết lại thành 2 đúng + 2 sai (khối lượng chất lỏng đổi theo nhiệt độ; hiệu điện thế cặp nhiệt điện chỉ phụ thuộc một mối hàn). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -164,14 +188,14 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thể tích thủy ngân tăng khi nhiệt độ tăng nên cột thủy ngân dâng cao, dùng để đọc nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng của chất lỏng không đổi khi nhiệt độ thay đổi; nhiệt kế chất lỏng dựa vào sự thay đổi thể tích (dãn nở vì nhiệt), chứ không phải khối lượng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Điện trở của dây dẫn kim loại thay đổi theo nhiệt độ nên đo điện trở có thể suy ra nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hiệu điện thế của cặp nhiệt điện phụ thuộc vào hiệu nhiệt độ giữa hai mối hàn, chứ không chỉ một mối hàn.</p>",
    "difficultySource": "ai",
    "distractorNotes": {
-    "B": "Khối lượng chất lỏng không đổi; chỉ thể tích thay đổi theo nhiệt độ.",
-    "D": "Hiệu điện thế cặp nhiệt điện phụ thuộc hiệu nhiệt độ hai mối hàn."
+    "1": "Khối lượng chất lỏng không đổi; chỉ thể tích thay đổi theo nhiệt độ.",
+    "3": "Hiệu điện thế cặp nhiệt điện phụ thuộc hiệu nhiệt độ hai mối hàn."
    }
   }
  },
  {
   "id": 312983,
-  "ghiChu": "VIẾT LẠI · B8 · Đề nói \"bảng dưới đây\" nhưng bảng thang đo không có trong câu; bốn ý cùng Đúng. Thêm bảng và đổi ý c), d) thành sai (rượu đo nước sôi 100 °C > 60 °C; thủy ngân đo −18 °C < −10 °C).",
+  "ghiChu": "VIẾT LẠI · B8 · Đề nói \"bảng dưới đây\" nhưng bảng thang đo không có trong câu; bốn ý cùng Đúng. Thêm bảng và đổi ý c), d) thành sai (rượu đo nước sôi 100 °C > 60 °C; thủy ngân đo −18 °C < −10 °C). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -200,22 +224,46 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ $150\\ ^\\circ\\mathrm{C}$ nằm trong thang $0$ đến $400\\ ^\\circ\\mathrm{C}$ của nhiệt kế kim loại.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thân nhiệt người khoảng $36$ đến $40\\ ^\\circ\\mathrm{C}$, nằm trong thang $35$ đến $42\\ ^\\circ\\mathrm{C}$ của nhiệt kế y tế.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nước sôi ở $100\\ ^\\circ\\mathrm{C}$, vượt quá giới hạn $60\\ ^\\circ\\mathrm{C}$ của nhiệt kế rượu, chứ không nằm trong thang đo.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt độ $-18\\ ^\\circ\\mathrm{C}$ thấp hơn giới hạn $-10\\ ^\\circ\\mathrm{C}$ của nhiệt kế thủy ngân, chứ không nằm trong thang đo.</p>",
    "difficultySource": "ai",
    "distractorNotes": {
-    "C": "100 °C vượt giới hạn 60 °C của nhiệt kế rượu.",
-    "D": "−18 °C thấp hơn giới hạn −10 °C của nhiệt kế thủy ngân."
+    "2": "100 °C vượt giới hạn 60 °C của nhiệt kế rượu.",
+    "3": "−18 °C thấp hơn giới hạn −10 °C của nhiệt kế thủy ngân."
    }
   }
  },
  {
   "id": 313024,
-  "ghiChu": "HỎI THẦY · B8 · Nghi sai đáp án ý c): 1083 °C > 1000 °C (=1273 K) vượt thang đo nên nhiệt kế KHÔNG đo được, ý c) phải Sai nhưng DB đang đánh Đúng (lời giải tự mâu thuẫn); ý d) 14 < 1745 < 1832 °F đúng; ngoài ra lỗi chính tả \"Fehrenheit\", \"nugn\"."
- },
- {
-  "id": 386490,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 388087 (nước đá đang tan ứng 0 °C trên thang Celsius), giữ 388087; phương án lẫn thang °F và dấu chấm không đồng nhất."
+  "ghiChu": "VIẾT LẠI · B8 · Nghi sai đáp án ý c): 1083 °C > 1000 °C (=1273 K) vượt thang đo nên nhiệt kế KHÔNG đo được, ý c) phải Sai nhưng DB đang đánh Đúng (lời giải tự mâu thuẫn); ý d) 14 < 1745 < 1832 °F đúng; ngoài ra lỗi chính tả \"Fehrenheit\", \"nugn\". · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế có phạm vi đo từ 263K đến 1273K dùng để đo nhiệt độ của các lò nung.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phạm vi đo trong thang Celsius là $-10\\,^\\circ\\text{C}$ đến $1000\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Phạm vi đo trong thang Fahrenheit là $14\\,^\\circ\\text{F}$ đến $1832\\,^\\circ\\text{F}$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1083\\,^\\circ\\text{C}$.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1745\\,^\\circ\\text{F}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng vì $t(^\\circ\\text{C}) = T(\\text{K}) - 273$: $263\\ \\text{K} \\to -10\\,^\\circ\\text{C}$ và $1273\\ \\text{K} \\to 1000\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng vì $t(^\\circ\\text{F}) = 32 + 1{,}8\\,t(^\\circ\\text{C})$: $-10\\,^\\circ\\text{C} \\to 14\\,^\\circ\\text{F}$ và $1000\\,^\\circ\\text{C} \\to 1832\\,^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai vì $1083\\,^\\circ\\text{C} \\gt  1000\\,^\\circ\\text{C}$, vượt phạm vi đo của nhiệt kế.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng vì $14 \\lt  1745 \\lt  1832\\ (^\\circ\\text{F})$, nằm trong phạm vi đo.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 386548,
-  "ghiChu": "VIẾT LẠI · B5, B7 · Phương án D \"Cả 3 phương án đều đúng\" (B5) và A–C chỉ đổi chất rắn/khí/lỏng trong cùng một câu; thay D bằng nguyên tắc nhiệt kế điện trở.",
+  "ghiChu": "VIẾT LẠI · B5, B7 · Phương án D \"Cả 3 phương án đều đúng\" (B5) và A–C chỉ đổi chất rắn/khí/lỏng trong cùng một câu; thay D bằng nguyên tắc nhiệt kế điện trở. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -241,7 +289,7 @@
  },
  {
   "id": 388232,
-  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Chữ \"K\" trong phương án A, B là chữ Hy Lạp Κ (U+039A), khác chữ K Latin ở C, D; chuẩn hoá thành K, nội dung giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Chữ \"K\" trong phương án A, B là chữ Hy Lạp Κ (U+039A), khác chữ K Latin ở C, D; chuẩn hoá thành K, nội dung giữ nguyên. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -262,7 +310,7 @@
  },
  {
   "id": 388522,
-  "ghiChu": "SỬA (máy chưa cho qua) · B8, B11, B12 · Đề mất ký hiệu độ (\"(0N)\", \"-500N\" là −50 °N) và lời giải còn chỗ giữ \"⟦ảnh WMF⟧\", dùng <br> thay vì mỗi ý một đoạn; đáp án 4 ý (Đ, S, S, S) đã kiểm đúng. · MÁY BÁO: mất/đổi hình",
+  "ghiChu": "SỬA (máy chưa cho qua) · B8, B11, B12 · Đề mất ký hiệu độ (\"(0N)\", \"-500N\" là −50 °N) và lời giải còn chỗ giữ \"⟦ảnh WMF⟧\", dùng <br> thay vì mỗi ý một đoạn; đáp án 4 ý (Đ, S, S, S) đã kiểm đúng. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; mất/đổi hình",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -291,19 +339,11 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đặt $t_N = a\\,t_C + b$. Từ hai mốc: $100 = 35a + b$ và $-50 = -210a + b$, suy ra $a = \\dfrac{150}{245} = \\dfrac{30}{49}$ và $b = \\dfrac{550}{7}$. Tại $t_C = 0$: $t_N = \\dfrac{550}{7} \\approx 78{,}6\\ ^\\circ\\mathrm{N} \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Công thức đúng là $t_N = \\dfrac{30}{49}\\,t_C + \\dfrac{550}{7}$, số hạng tự do xấp xỉ $78{,}6$ chứ không phải $76$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khoảng $245\\ ^\\circ\\mathrm{C}$ ứng với $150\\ ^\\circ\\mathrm{N}$ nên $1\\ ^\\circ\\mathrm{C}$ ứng với $\\dfrac{30}{49}\\ ^\\circ\\mathrm{N} \\lt 1\\ ^\\circ\\mathrm{N}$: độ chia Celsius nhỏ hơn độ chia N, chứ không lớn hơn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259640285-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai số chỉ bằng nhau khi $m = \\dfrac{30}{49}m + \\dfrac{550}{7}$, suy ra $m = \\dfrac{3850}{19} \\approx 202{,}6$, chứ không phải $-40$.</p>",
    "difficultySource": "ai",
    "distractorNotes": {
-    "B": "Hệ số 30/49 đúng nhưng số hạng tự do là 550/7 ≈ 78,6, không phải 76.",
-    "C": "1 °C ứng 30/49 °N, nhỏ hơn 1 °N.",
-    "D": "Nghiệm của m = 30m/49 + 550/7 là ≈ 202,6, không phải −40."
+    "1": "Hệ số 30/49 đúng nhưng số hạng tự do là 550/7 ≈ 78,6, không phải 76.",
+    "2": "1 °C ứng 30/49 °N, nhỏ hơn 1 °N.",
+    "3": "Nghiệm của m = 30m/49 + 550/7 là ≈ 202,6, không phải −40."
    }
   }
- },
- {
-  "id": 395290,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 383701 (27 °C → 300 K, cùng nhiễu 246/327/27), giữ 383701."
- },
- {
-  "id": 395871,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 5742 (khôi phục vạch 0 °C nhiệt kế bằng nước đá đang tan), giữ 5742."
  },
  {
   "id": 398815,
@@ -311,7 +351,7 @@
  },
  {
   "id": 399396,
-  "ghiChu": "SỬA (máy chưa cho qua) · B3, B4, B12 · Đề dài dòng (\"kỹ thuật viên… phòng xét nghiệm\"), phương án D thiếu dấu chấm, lời giải mở thẻ <p> không đóng; đáp số 277 K giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B4, B12 · Đề dài dòng (\"kỹ thuật viên… phòng xét nghiệm\"), phương án D thiếu dấu chấm, lời giải mở thẻ <p> không đóng; đáp số 277 K giữ nguyên. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -331,12 +371,8 @@
   }
  },
  {
-  "id": 401718,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 404773 (thân nhiệt 37 °C → 310 K), giữ 404773 (nhiễu 250/200/270 của câu này cũng bịa)."
- },
- {
   "id": 403638,
-  "ghiChu": "SỬA (máy chưa cho qua) · B3 · Đáp số \"co bớt 10%\" đúng; đề dài, chép lặp chi tiết đánh dấu vạch, bỏ phần thừa và chuẩn dấu chấm phương án. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B3 · Đáp số \"co bớt 10%\" đúng; đề dài, chép lặp chi tiết đánh dấu vạch, bỏ phần thừa và chuẩn dấu chấm phương án. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -356,12 +392,8 @@
   }
  },
  {
-  "id": 407474,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Quá sơ đẳng, trùng ý với 381547 (nhiệt kế là dụng cụ đo nhiệt độ), giữ 381547; nhiễu cân đồng hồ/vôn kế/tốc kế ngoài chủ đề."
- },
- {
   "id": 407852,
-  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Ý khái niệm tốt (100 phần chia); phương án B, C thiếu dấu chấm và ký hiệu độ chưa nằm trong công thức, nội dung giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Ý khái niệm tốt (100 phần chia); phương án B, C thiếu dấu chấm và ký hiệu độ chưa nằm trong công thức, nội dung giữ nguyên. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -382,7 +414,7 @@
  },
  {
   "id": 412064,
-  "ghiChu": "VIẾT LẠI · B7, B11 · Đề dùng \"độ K\" sai thuật ngữ; nhiễu 673 K bịa. Thay bằng lỗi: 182 = 455 − 273, 1811 = 1538 + 273 (nhiệt độ chứ không phải hiệu), 728 = 455 + 273.",
+  "ghiChu": "VIẾT LẠI · B7, B11 · Đề dùng \"độ K\" sai thuật ngữ; nhiễu 673 K bịa. Thay bằng lỗi: 182 = 455 − 273, 1811 = 1538 + 273 (nhiệt độ chứ không phải hiệu), 728 = 455 + 273. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -408,7 +440,7 @@
  },
  {
   "id": 419622,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 136,5 K và 32 K không ứng với lỗi nào (lời giải thừa nhận \"không có cơ sở\"); thay bằng 323 K (cộng 273 vào hiệu) và 223 K (273 − 50).",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 136,5 K và 32 K không ứng với lỗi nào (lời giải thừa nhận \"không có cơ sở\"); thay bằng 323 K (cộng 273 vào hiệu) và 223 K (273 − 50). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -434,7 +466,7 @@
  },
  {
   "id": 419767,
-  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Đáp số 50 °C đúng; đề dài và lỗi gõ \"số chi đó\", gọn lại và đưa ký hiệu độ vào công thức. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Đáp số 50 °C đúng; đề dài và lỗi gõ \"số chi đó\", gọn lại và đưa ký hiệu độ vào công thức. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -454,12 +486,8 @@
   }
  },
  {
-  "id": 424883,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Hỏi 'độ không tuyệt đối ứng với 0 K' là lặp lại định nghĩa, trùng ý câu 421017 (giữ 421017)."
- },
- {
   "id": 428575,
-  "ghiChu": "SỬA (máy chưa cho qua) · B6 · Bốn phương án lặp nguyên cụm 'Nhiệt độ Xen-xi-út tăng thêm'; dồn cụm chung vào đề, phương án chỉ còn số. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B6 · Bốn phương án lặp nguyên cụm 'Nhiệt độ Xen-xi-út tăng thêm'; dồn cụm chung vào đề, phương án chỉ còn số. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -480,7 +508,7 @@
  },
  {
   "id": 429246,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 313 K và 324 K là số bịa không ứng lỗi nào; thay bằng 312 K (bỏ dấu âm) và −312 K (trừ 273 thay vì cộng).",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 313 K và 324 K là số bịa không ứng lỗi nào; thay bằng 312 K (bỏ dấu âm) và −312 K (trừ 273 thay vì cộng). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -506,7 +534,7 @@
  },
  {
   "id": 429524,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 327 K không ứng lỗi nào (=273+54); thay bằng 27 K (quên đổi) và xáo lại vị trí đáp án.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 327 K không ứng lỗi nào (=273+54); thay bằng 27 K (quên đổi) và xáo lại vị trí đáp án. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -532,7 +560,7 @@
  },
  {
   "id": 432023,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án để dấu phẩy thập phân trong $…$ (KaTeX hiện khoảng trắng) và ^{\\circ}C; đổi về chữ thường 'x °C' cho đúng như đề Bộ. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án để dấu phẩy thập phân trong $…$ (KaTeX hiện khoảng trắng) và ^{\\circ}C; đổi về chữ thường 'x °C' cho đúng như đề Bộ. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -557,7 +585,7 @@
  },
  {
   "id": 438285,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 135–142 K là số bịa (35+100); thay bằng 35–42 K (quên cộng 273), giữ hai nhiễu một đầu mút trừ và xáo vị trí.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 135–142 K là số bịa (35+100); thay bằng 35–42 K (quên cộng 273), giữ hai nhiễu một đầu mút trừ và xáo vị trí. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -583,7 +611,7 @@
  },
  {
   "id": 439479,
-  "ghiChu": "VIẾT LẠI · B3, B7, B12 · Đề đặt câu hỏi trước dữ kiện, còn dòng 'cho Câu 3 và Câu 4' và dữ kiện thừa (575 kg, c); nhiễu 4 K bịa; hình chỉ minh hoạ (đã xem), giữ lại.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B12 · Đề đặt câu hỏi trước dữ kiện, còn dòng 'cho Câu 3 và Câu 4' và dữ kiện thừa (575 kg, c); nhiễu 4 K bịa; hình chỉ minh hoạ (đã xem), giữ lại. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -612,12 +640,8 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 463849 (hai mốc của thang Celsius, cùng bộ nhiễu); giữ 463849 vì phương án có số đo rõ ràng."
  },
  {
-  "id": 444688,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 422469 (nhiệt độ sôi của nước ở thang Celsius); giữ 422469."
- },
- {
   "id": 445385,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273–292 K không ứng lỗi nào; thay bằng 244–253 K (lấy 273 trừ nhiệt độ).",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273–292 K không ứng lỗi nào; thay bằng 244–253 K (lấy 273 trừ nhiệt độ). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -643,7 +667,7 @@
  },
  {
   "id": 445850,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu '73 K và 3 K' là số bịa; thay bằng −273 K và −173 K (trừ 273 thay vì cộng).",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu '73 K và 3 K' là số bịa; thay bằng −273 K và −173 K (trừ 273 thay vì cộng). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -668,12 +692,8 @@
   }
  },
  {
-  "id": 447937,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 430975 (chênh lệch nhiệt độ trong ngày đổi sang K, ΔT=Δt); giữ 430975."
- },
- {
   "id": 449243,
-  "ghiChu": "VIẾT LẠI · B8, B11, B12 · Đề mất ký hiệu độ (oZ, 1050Z) và ý a) mất công thức nên không xét đúng sai được; viết lại đề và 4 ý theo cùng nội dung, lời giải từng ý.",
+  "ghiChu": "VIẾT LẠI · B8, B11, B12 · Đề mất ký hiệu độ (oZ, 1050Z) và ý a) mất công thức nên không xét đúng sai được; viết lại đề và 4 ý theo cùng nội dung, lời giải từng ý. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -712,12 +732,8 @@
   "ghiChu": "HỎI THẦY · B3 · Đề không nêu số đo nhiệt kế nên không giải được; lời giải dùng 101 °F, (101−32)×5/9=38,3 khớp đáp án D, nghi mất dữ kiện/hình. Thầy bổ sung '101 °F' hoặc cho ẩn."
  },
  {
-  "id": 451777,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 443860 (số đọc Fahrenheit gấp đôi Celsius, 160 °C); giữ 443860."
- },
- {
   "id": 452706,
-  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Phương án mất ký hiệu độ ('680F' đọc thành 680) và nhiễu 100 °F là số bịa; thay bằng 36 °F (quên cộng 32).",
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Phương án mất ký hiệu độ ('680F' đọc thành 680) và nhiễu 100 °F là số bịa; thay bằng 36 °F (quên cộng 32). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -743,7 +759,7 @@
  },
  {
   "id": 455377,
-  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 22,5 °C là số bịa; thay bằng −7,8 °C (trừ 32 cho hiệu hai nhiệt độ); phương án đang viết $^{\\circ}C$ lỏng lẻo, đổi về '°C'. Đã xem bản đồ: Cairo 63 °F, Tokyo 45 °F, đáp số 10 °C đúng.",
+  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 22,5 °C là số bịa; thay bằng −7,8 °C (trừ 32 cho hiệu hai nhiệt độ); phương án đang viết $^{\\circ}C$ lỏng lẻo, đổi về '°C'. Đã xem bản đồ: Cairo 63 °F, Tokyo 45 °F, đáp số 10 °C đúng. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -768,12 +784,8 @@
   }
  },
  {
-  "id": 455460,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 456542 (bản tin thời tiết đổi khoảng °C sang K, cùng kiểu nhiễu); ảnh chỉ là hình trang trí. Giữ 456542."
- },
- {
   "id": 455543,
-  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Đã xem hình (273 K↔32 °F, 373 K↔212 °F, N ở 300 K) đáp số 80,6 °F đúng; nhiễu 45, 176,8, 173,5 là số bịa, phương án D gõ '80, 6'; thay bằng 48,6 / 59 / 572 ứng ba lỗi tính cụ thể.",
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Đã xem hình (273 K↔32 °F, 373 K↔212 °F, N ở 300 K) đáp số 80,6 °F đúng; nhiễu 45, 176,8, 173,5 là số bịa, phương án D gõ '80, 6'; thay bằng 48,6 / 59 / 572 ứng ba lỗi tính cụ thể. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -799,7 +811,7 @@
  },
  {
   "id": 455556,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đã xem hình (32 ↔ 0, 212 ↔ 100, M ở 50 °Y); các ý đúng–sai đều chính xác nhưng chữ mất ký hiệu độ ('320Y', '1000X') và lỗi 'tương úng'; sửa chữ, lời giải viết từng ý. · MÁY BÁO: mất/đổi hình",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đã xem hình (32 ↔ 0, 212 ↔ 100, M ở 50 °Y); các ý đúng–sai đều chính xác nhưng chữ mất ký hiệu độ ('320Y', '1000X') và lỗi 'tương úng'; sửa chữ, lời giải viết từng ý. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; mất/đổi hình",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -835,7 +847,7 @@
  },
  {
   "id": 456238,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đã xem hình: mốc đóng băng ở vạch 1 cm, mốc sôi ở vạch 12 cm, thuỷ ngân ở 6,8 cm → 52,7 °C, gần nhất 54 °C đúng; lời giải cũ ghi nhầm mốc 2 và 11 cm, đề lỗi chính tả; viết lại lời giải. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đã xem hình: mốc đóng băng ở vạch 1 cm, mốc sôi ở vạch 12 cm, thuỷ ngân ở 6,8 cm → 52,7 °C, gần nhất 54 °C đúng; lời giải cũ ghi nhầm mốc 2 và 11 cm, đề lỗi chính tả; viết lại lời giải. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -848,7 +860,7 @@
     "54 °C",
     "43 °C"
    ],
-   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790515083601-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tMột thước cm được đặt dọc theo một nhiệt kế thủy ngân chưa được chia vạch như hình bên. Trên nhiệt kế chỉ đánh dấu điểm đóng băng và điểm sôi của nước tinh khiết ở áp suất tiêu chuẩn. Giá trị nhiệt độ đang hiển thị trên nhiệt kế gần nhất với giá trị nào?",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790515083601-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\\tMột thước cm được đặt dọc theo một nhiệt kế thủy ngân chưa được chia vạch như hình bên. Trên nhiệt kế chỉ đánh dấu điểm đóng băng và điểm sôi của nước tinh khiết ở áp suất tiêu chuẩn. Giá trị nhiệt độ đang hiển thị trên nhiệt kế gần nhất với giá trị nào?",
    "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cột thuỷ ngân chia đều nên nhiệt độ tỉ lệ bậc nhất với chiều dài tính từ điểm đóng băng; hai mốc cho tỉ lệ này.</p><p class=\"text-base leading-relaxed my-2\">Theo hình, điểm đóng băng ($0\\ ^\\circ\\text{C}$) ở vạch $1$ cm, điểm sôi ($100\\ ^\\circ\\text{C}$) ở vạch $12$ cm, mực thuỷ ngân ở vạch $6{,}8$ cm.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{6{,}8-1}{12-1}\\cdot100\\approx52{,}7\\ ^\\circ\\text{C}$, gần nhất với $54\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $58=5{,}8\\cdot10$: coi $10$ cm ứng với $100\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $68=6{,}8\\cdot10$: đọc thẳng số trên thước, quên điểm đóng băng ở vạch 1.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $\\dfrac{12-6{,}8}{12}\\cdot100\\approx43$: lấy khoảng từ mực thuỷ ngân tới mốc sôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "difficultySource": "ai",
@@ -861,7 +873,7 @@
  },
  {
   "id": 456542,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 283–302 K và 273–301 K là số bịa (ảnh chỉ trang trí, đề tự đủ dữ kiện); thay bằng −244 K…−235 K (t−273) và 235 K…244 K (273−t).",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu 283–302 K và 273–301 K là số bịa (ảnh chỉ trang trí, đề tự đủ dữ kiện); thay bằng −244 K…−235 K (t−273) và 235 K…244 K (273−t). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -887,7 +899,7 @@
  },
  {
   "id": 457316,
-  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý d) 'nhà khoa học hạ thấp nhiệt độ đến −250 °C' là tin thực tế ngoài chương trình (lời giải cũ còn ghi 'gây tranh cãi'); thay bằng ý một độ chia Kelvin = một độ chia Celsius, viết lại lời giải. Hình giản đồ đã xem, các ý a, b, c giữ. · MÁY BÁO: mất/đổi hình",
+  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý d) 'nhà khoa học hạ thấp nhiệt độ đến −250 °C' là tin thực tế ngoài chương trình (lời giải cũ còn ghi 'gây tranh cãi'); thay bằng ý một độ chia Kelvin = một độ chia Celsius, viết lại lời giải. Hình giản đồ đã xem, các ý a, b, c giữ. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; mất/đổi hình",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -923,7 +935,7 @@
  },
  {
   "id": 457417,
-  "ghiChu": "VIẾT LẠI · B1, B7 · Đã xem bảng (22, 25, 28 °C). Phương án 'Rankine' ngoài chương trình, câu chỉ hỏi nhận ra ký hiệu °C; đổi thành đọc bảng và đổi nhiệt độ lúc 12:00 sang K.",
+  "ghiChu": "VIẾT LẠI · B1, B7 · Đã xem bảng (22, 25, 28 °C). Phương án 'Rankine' ngoài chương trình, câu chỉ hỏi nhận ra ký hiệu °C; đổi thành đọc bảng và đổi nhiệt độ lúc 12:00 sang K. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -949,15 +961,28 @@
  },
  {
   "id": 457914,
-  "ghiChu": "HỎI THẦY · B3, B2 · Đáp số 1,95 K đúng (−271,2+273,15), nhưng đề dính nguyên đoạn dữ kiện + 2 hình (bộ đun 24 W, đồ thị thời gian) của câu 17–18 về nhiệt dung riêng, không liên quan; giữ nguyên hai ảnh sẽ sai nên cần thầy quyết gỡ đoạn thừa cùng hai ảnh (và bỏ chi tiết '9600 nam châm')."
- },
- {
-  "id": 458490,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý câu 463857 (công thức T = t + 273, cùng bộ nhiễu); giữ 463857."
+  "ghiChu": "VIẾT LẠI · B3, B2 · Đáp số 1,95 K đúng (−271,2+273,15), nhưng đề dính nguyên đoạn dữ kiện + 2 hình (bộ đun 24 W, đồ thị thời gian) của câu 17–18 về nhiệt dung riêng, không liên quan; giữ nguyên hai ảnh sẽ sai nên cần thầy quyết gỡ đoạn thừa cùng hai ảnh (và bỏ chi tiết '9600 nam châm'). · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "1,95K.",
+    "4,15K.",
+    "2,45K.",
+    "3,05K."
+   ],
+   "question": "Trung tâm nghiên cứu hạt nhân châu Âu (CERN) vận hành một máy gia tốc hạt lớn (Large Hadron Collider) được sử dụng để tăng tốc các hạt. Trong máy gia tốc này có khoảng 9600 nam châm chuyên dụng dùng để gia tốc proton. Các nam châm này được đặt trong môi trường lạnh đến $-271{,}2\\,^\\circ\\text{C}$. Nhiệt độ này tương ứng với bao nhiêu kelvin (K)? Biết 0 K tương ứng với $-273{,}15\\,^\\circ\\text{C}$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liên hệ giữa hai thang: $T(\\text{K})=t(^\\circ\\text{C})+273{,}15$ (đề cho $0\\ \\text{K}=-273{,}15^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">$T=-271{,}2+273{,}15=1{,}95$ K.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: đổi ngược về Celsius, $4{,}15$ K ứng với $-269{,}0^\\circ\\text{C}$, $2{,}45$ K ứng với $-270{,}7^\\circ\\text{C}$ và $3{,}05$ K ứng với $-270{,}1^\\circ\\text{C}$, đều khác $-271{,}2^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 463850,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu B ghi 'điểm ba = 273,15 K' là phát biểu sai về chi tiết ngoài chương trình; thay bằng '273 K, nước đá đang tan'; xáo vị trí đáp án.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu B ghi 'điểm ba = 273,15 K' là phát biểu sai về chi tiết ngoài chương trình; thay bằng '273 K, nước đá đang tan'; xáo vị trí đáp án. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,theorySection,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -984,7 +1009,7 @@
  },
  {
   "id": 463852,
-  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý b) sai về vật lí ('điểm ba = 273,15 K = 0,01 °C', lời giải còn viện 'theo cách nói SGK') và là chi tiết ngoài chương trình; đề không có bối cảnh; thay b) bằng ý 1 độ chia Fahrenheit ≠ 1 độ chia Celsius.",
+  "ghiChu": "VIẾT LẠI · B1, B8, B12 · Ý b) sai về vật lí ('điểm ba = 273,15 K = 0,01 °C', lời giải còn viện 'theo cách nói SGK') và là chi tiết ngoài chương trình; đề không có bối cảnh; thay b) bằng ý 1 độ chia Fahrenheit ≠ 1 độ chia Celsius. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,theorySection,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1032,20 +1057,8 @@
   "ghiChu": "HỎI THẦY ·  · Đề hỏi độ tăng nhiệt qua 'ống làm mát' nhưng không cho dữ kiện nào; đáp số 8 K khớp lời giải nhưng đề thiếu số liệu/hình, cần thầy quyết."
  },
  {
-  "id": 597199,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý với 633917 (37 °C → 310 K), giữ 633917; phương án 250 K không ứng với lỗi nào, 37 K/273 K/310 K không cùng định dạng chấm câu."
- },
- {
-  "id": 604407,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng 606763 (phạm vi 263–1273 K → −10 đến 1000 °C), giữ 606763; câu này đề viết lủng củng, thiếu dấu, nhiễu 10000 °C vô lý."
- },
- {
-  "id": 620390,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 633917 (37 °C → 310 K, thân nhiệt người), giữ 633917."
- },
- {
   "id": 621151,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu ±137 °C không ứng với lỗi nào (chỉ là số bịa); thay bằng nhiễu lỗi thật: nhầm 0 K với 0 °C, nhầm dấu +273, dùng 373 thay 273.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu ±137 °C không ứng với lỗi nào (chỉ là số bịa); thay bằng nhiễu lỗi thật: nhầm 0 K với 0 °C, nhầm dấu +273, dùng 373 thay 273. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1074,20 +1087,12 @@
   "ghiChu": "HỎI THẦY · B2 · Đề hỏi độ tăng nhiệt 'từ lúc bắt đầu đun đến khi sôi' nhưng không nêu nhiệt độ ban đầu (lời giải dùng 25 °C, chắc từ hình/đề bị mất); cần thầy bổ sung dữ kiện hoặc ẩn."
  },
  {
-  "id": 646573,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với 672970 (tăng 1 °C ↔ tăng 1 K), giữ 672970; nhiễu 272 K, 274 K là số bịa."
- },
- {
   "id": 650358,
   "ghiChu": "HỎI THẦY · B2 · Đề chỉ hỏi 'nhiệt độ ban đầu của bàn là' mà không nêu số liệu nào (lời giải dùng 22 °C và 180 °C, đề gốc bị mất đoạn mô tả); cần thầy bổ sung dữ kiện hoặc ẩn."
  },
  {
-  "id": 653827,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 629475 (nhiệt kế y tế 35–42 °C → 308–315 K, cùng hình), giữ 629475."
- },
- {
   "id": 656411,
-  "ghiChu": "VIẾT LẠI · B3, B7 · Đề sai chính tả ('phạm vị', 'Celcius'), phương án C/D chữ lỗi '12420C' và các số 268, 128–195 không ứng với lỗi nào; thay nhiễu bằng lỗi thật (cộng 273, giữ nguyên số K, t = 273 − T).",
+  "ghiChu": "VIẾT LẠI · B3, B7 · Đề sai chính tả ('phạm vị', 'Celcius'), phương án C/D chữ lỗi '12420C' và các số 268, 128–195 không ứng với lỗi nào; thay nhiễu bằng lỗi thật (cộng 273, giữ nguyên số K, t = 273 − T). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1113,7 +1118,7 @@
  },
  {
   "id": 660448,
-  "ghiChu": "VIẾT LẠI · B1, B3, B7 · Đề kể máy gia tốc CERN, 9600 nam châm là dữ kiện thừa; nhiễu 4,15/2,45/3,05 K là số bịa, lời giải tự nhận không ra từ phép tính nào; thay bằng lỗi thật (dùng 273, cộng hai số, bỏ dấu âm).",
+  "ghiChu": "VIẾT LẠI · B1, B3, B7 · Đề kể máy gia tốc CERN, 9600 nam châm là dữ kiện thừa; nhiễu 4,15/2,45/3,05 K là số bịa, lời giải tự nhận không ra từ phép tính nào; thay bằng lỗi thật (dùng 273, cộng hai số, bỏ dấu âm). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1138,40 +1143,27 @@
   }
  },
  {
-  "id": 661748,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 636372 (nước sôi 100 °C → 373 K), giữ 636372."
- },
- {
   "id": 671441,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2, B8 · Phần II ghép đổi °C sang K với bài cơ học mặt phẳng nghiêng, công ma sát và nhiệt lượng nhiều bước (ý b–d sai đều cần tính 3–4 bước); không phải một bối cảnh nhiệt độ, ngoài mức đề Bộ cho bài này, không cứu được bằng sửa nhỏ."
  },
  {
   "id": 671617,
-  "ghiChu": "HỎI THẦY · B10 · Đáp số −273 nhưng đề không nói làm tròn (giá trị chính xác −273,15); thêm yêu cầu làm tròn, đáp số giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn]"
- },
- {
-  "id": 671618,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với 671648 (chênh lệch nhiệt độ dự báo → kelvin), giữ 671648; đề kể tên thành phố và đài dự báo thừa."
- },
- {
-  "id": 672582,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 671648 (độ chênh nhiệt độ cao nhất–thấp nhất theo K), giữ 671648."
- },
- {
-  "id": 672665,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng 606763 (phạm vi 263–1273 K → −10 đến 1000 °C), giữ 606763; phương án ghi '10000C', '12000C' lỗi chữ, C ('0 °C đến 273 °C') là số bịa."
- },
- {
-  "id": 672759,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với 636372 (nước sôi → 373 K), giữ 636372."
- },
- {
-  "id": 672887,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với 596110 (nhiệt độ giảm 5 °C → giảm 5 K, cùng bộ phương án 5/278/268/4 K); hình sơ đồ điều hòa chỉ trang trí, không cần cho lời giải."
+  "ghiChu": "VIẾT LẠI · B10 · Đáp số −273 nhưng đề không nói làm tròn (giá trị chính xác −273,15); thêm yêu cầu làm tròn, đáp số giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "-273",
+   "question": "Nhiệt độ mà tại đó tất cả các chất có động năng chuyển động nhiệt của các phân tử bằng không và thế năng tương tác của chúng là tối thiểu bằng bao nhiêu độ Celsius ($^\\circ\\text{C}$)? (làm tròn đến hàng đơn vị)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đây là không độ tuyệt đối, $T=0\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$t=T-273=0-273=-273\\ ^\\circ\\text{C}$ (chính xác hơn là $-273{,}15\\ ^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-273\\ ^\\circ\\text{C}$.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 672970,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu giảm/tăng 274 K là số bịa (lỗi thật là cộng 273 vào độ tăng) và lời giải không nêu vì sao nhiễu sai; viết lại nhiễu và lời giải.",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu giảm/tăng 274 K là số bịa (lỗi thật là cộng 273 vào độ tăng) và lời giải không nêu vì sao nhiễu sai; viết lại nhiễu và lời giải. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1197,7 +1189,7 @@
  },
  {
   "id": 673010,
-  "ghiChu": "VIẾT LẠI · B7, B10 · Đã xem hình: cao nhất 38 °C tại 14 giờ. Đề không nói đơn vị Kelvin, phương án A (39 °C) lẫn đơn vị và đáp án dùng 273,15 trong khi cả chương dùng 273; ghi rõ theo thang Kelvin lấy T = t + 273, nhiễu: đọc nhầm vạch 39, giữ nguyên số, trừ thay vì cộng. · MÁY BÁO: mất/đổi hình",
+  "ghiChu": "VIẾT LẠI · B7, B10 · Đã xem hình: cao nhất 38 °C tại 14 giờ. Đề không nói đơn vị Kelvin, phương án A (39 °C) lẫn đơn vị và đáp án dùng 273,15 trong khi cả chương dùng 273; ghi rõ theo thang Kelvin lấy T = t + 273, nhiễu: đọc nhầm vạch 39, giữ nguyên số, trừ thay vì cộng. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; mất/đổi hình",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1223,7 +1215,7 @@
  },
  {
   "id": 673159,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án mang dấu chấm thừa, C viết ΔT ở vế trái khác các ý còn lại, số thập phân 273,15 trong công thức thiếu {,}. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án mang dấu chấm thừa, C viết ΔT ở vế trái khác các ý còn lại, số thập phân 273,15 trong công thức thiếu {,}. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1243,12 +1235,8 @@
   }
  },
  {
-  "id": 673246,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 674041 (đổi 37 °C sang K, cùng đáp án 310 K, nhiễu y hệt); giữ 674041."
- },
- {
   "id": 673332,
-  "ghiChu": "VIẾT LẠI · B11 · Phương án đúng bị hỏng dữ liệu: C ghi 'tăng thêm 1 °C' trong khi đáp đúng là 10 °C (lời giải cũng nêu 10 °C); các phương án thiếu dấu độ.",
+  "ghiChu": "VIẾT LẠI · B11 · Phương án đúng bị hỏng dữ liệu: C ghi 'tăng thêm 1 °C' trong khi đáp đúng là 10 °C (lời giải cũng nêu 10 °C); các phương án thiếu dấu độ. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1269,7 +1257,7 @@
  },
  {
   "id": 673541,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Số thập phân 273,15 / 273,16 trong phân số thiếu {,} nên KaTeX tách rời chữ số. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Số thập phân 273,15 / 273,16 trong phân số thiếu {,} nên KaTeX tách rời chữ số. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1289,20 +1277,8 @@
   }
  },
  {
-  "id": 673711,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Trùng ý với câu 1482156 (đá khô thăng hoa ở −78,5 °C đổi sang K); câu này không nêu nhiệt độ −78,5 °C trong đề nên bắt học sinh nhớ số liệu; giữ 1482156."
- },
- {
-  "id": 674015,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với câu 735727 (công thức đổi °C sang °F); nhiễu B, C là hệ thức bịa (270, 263), D có lỗi chính tả '31='; giữ 735727."
- },
- {
-  "id": 674035,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 735719 (hai mốc của thang Celsius); giữ 735719."
- },
- {
   "id": 735719,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu B 'nước đá đông đặc 100 °C' là bịa; thay bằng hiểu lầm lấy điểm ba của nước làm mốc 0 °C, D đảo hai mốc.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu B 'nước đá đông đặc 100 °C' là bịa; thay bằng hiểu lầm lấy điểm ba của nước làm mốc 0 °C, D đảo hai mốc. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,theorySection,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1329,7 +1305,7 @@
  },
  {
   "id": 735721,
-  "ghiChu": "VIẾT LẠI · B6, B7 · Đáp án đúng dài nhất; nhiễu C 'thời gian để trán nóng lên so với mốc 0 °C' là bịa; lời giải dẫn Stefan–Boltzmann, Wien ngoài chương trình.",
+  "ghiChu": "VIẾT LẠI · B6, B7 · Đáp án đúng dài nhất; nhiễu C 'thời gian để trán nóng lên so với mốc 0 °C' là bịa; lời giải dẫn Stefan–Boltzmann, Wien ngoài chương trình. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,theorySection,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1356,7 +1332,7 @@
  },
  {
   "id": 735722,
-  "ghiChu": "SỬA (máy chưa cho qua) · B6, B12 · Đáp án đúng C dài nhất (kèm ngoặc phụ); lời giải không có 'Sai vì' cho phương án nhiễu. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B12 · Đáp án đúng C dài nhất (kèm ngoặc phụ); lời giải không có 'Sai vì' cho phương án nhiễu. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,theorySection,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1377,16 +1353,8 @@
   }
  },
  {
-  "id": 1477535,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 673159 (độ lớn một độ chia Celsius và Kelvin); giữ 673159."
- },
- {
-  "id": 1477638,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 673107 (điểm đóng băng, sôi của nước theo Kelvin); nhiễu '73 K và 3 K' bịa; giữ 673107."
- },
- {
   "id": 1478851,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Khối lượng, nhiệt dung riêng là dữ kiện thừa; nhiễu '5 K' bịa; ký tự Κ (chữ Hy Lạp) thay K.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Khối lượng, nhiệt dung riêng là dữ kiện thừa; nhiễu '5 K' bịa; ký tự Κ (chữ Hy Lạp) thay K. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1412,7 +1380,7 @@
  },
  {
   "id": 1479166,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Nhiễu 4,15; 2,45; 3,05 là số bịa không ứng lỗi tính nào; đề lặp thông tin, ký hiệu '‒271,2°C' rời.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Nhiễu 4,15; 2,45; 3,05 là số bịa không ứng lỗi tính nào; đề lặp thông tin, ký hiệu '‒271,2°C' rời. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1438,7 +1406,7 @@
  },
  {
   "id": 1479196,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề dài, nhiều chi tiết thừa (độ cao, kỷ niệm, đồng bằng 38–39 °C); nhiễu 18 K, 291 K không ứng lỗi nào.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề dài, nhiều chi tiết thừa (độ cao, kỷ niệm, đồng bằng 38–39 °C); nhiễu 18 K, 291 K không ứng lỗi nào. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1485,7 +1453,7 @@
  },
  {
   "id": 1479796,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Nhiễu 116 K là số bịa; ký hiệu '$17^∘C$', '$460 J/kg.K$', '$6,8 K$ .' sai dạng.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Nhiễu 116 K là số bịa; ký hiệu '$17^∘C$', '$460 J/kg.K$', '$6,8 K$ .' sai dạng. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1510,12 +1478,8 @@
   }
  },
  {
-  "id": 1480013,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 1481964 (máy lạnh, chất lỏng tăng 8 °C đổi sang K); câu này ghi 'sơ đồ nguyên lí' nhưng ảnh là ảnh máy lạnh; giữ 1481964."
- },
- {
   "id": 1480118,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề thừa khối lượng nước, nhiệt dung riêng; nhiễu '4 K' là số bịa; ký hiệu '5,0 °C' dạng chữ.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề thừa khối lượng nước, nhiệt dung riêng; nhiễu '4 K' là số bịa; ký hiệu '5,0 °C' dạng chữ. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1541,15 +1505,37 @@
  },
  {
   "id": 1480169,
-  "ghiChu": "HỎI THẦY · B12 · Đề hỏi độ chênh nhiệt độ 3,0 °C → 42,0 °C: 42,0 − 3,0 = 39,0 K, nhưng đáp án ghi 34,3 và lời giải là bài bức xạ mặt trời (Δt ≈ 34,3 °C) của câu khác — dữ liệu bị ghép nhầm; cần thầy chọn đáp án đúng (39 hoặc 39,0)."
+  "ghiChu": "VIẾT LẠI · B12 · Đề hỏi độ chênh nhiệt độ 3,0 °C → 42,0 °C: 42,0 − 3,0 = 39,0 K, nhưng đáp án ghi 34,3 và lời giải là bài bức xạ mặt trời (Δt ≈ 34,3 °C) của câu khác — dữ liệu bị ghép nhầm; cần thầy chọn đáp án đúng (39 hoặc 39,0). · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "39",
+   "question": "Một chiếc xe tải vượt qua sa mạc Sahara. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ là  $3,0^∘C$ . Thể tích khí chứa trong mỗi lốp xe là  $1,50 m^3$  và áp suất khí trong các lốp xe là  $3,42.10^5 Pa$ . Đến giữa trưa, nhiệt độ tăng lên đến  $42,0^∘C$ , áp suất khí trong lốp bằng  $x.10^5 Pa$ . Coi khí trong lốp xe có nhiệt độ như ngoài trời và khí trong lốp không thoát ra ngoài, thể tích lốp không thay đổi.<br>Độ chênh lệch nhiệt độ lúc sáng sớm và giữa trưa trên sa mạc bằng bao nhiêu Kelvin?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chênh lệch nhiệt độ trong thang Kelvin bằng độ chênh lệch trong thang Celsius: $\\Delta T = \\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T = 42{,}0 - 3{,}0 = 39{,}0\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 39</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 1480225,
-  "ghiChu": "HỎI THẦY · B11, B12 · Đề có lỗi chính tả ('Úng', 'do'); lời giải dẫn 'từ câu trước' nên không tự đứng được. [Dò lần 2: thêm giả thiết T = t + 273]"
+  "ghiChu": "VIẾT LẠI · B11, B12 · Đề có lỗi chính tả ('Úng', 'do'); lời giải dẫn 'từ câu trước' nên không tự đứng được. [Dò lần 2: thêm giả thiết T = t + 273] · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "314",
+   "question": "Chiều cao của cột thủy ngân trong nhiệt kế thủy ngân thay đổi tuyến tính theo nhiệt độ Celsius. Ứng với hai vạch có nhiệt độ là $0\\,^\\circ\\text{C}$ và $100\\,^\\circ\\text{C}$ thì chiều cao của cột thủy ngân trong nhiệt kế là 3 cm và 23 cm.<br>Khi sử dụng nhiệt kế này để đo nhiệt độ của một vật thấy cột thủy ngân cao 11,2 cm. Theo thang nhiệt Kelvin, nhiệt độ của vật là bao nhiêu K (kết quả làm tròn đến chữ số hàng đơn vị)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chiều cao cột thủy ngân thay đổi tuyến tính: $h = 3 + \\dfrac{23-3}{100}\\,t = 3 + 0{,}2\\,t$ (cm), suy ra $t = \\dfrac{h-3}{0{,}2}$.</p><p class=\"text-base leading-relaxed my-2\">$t = \\dfrac{11{,}2-3}{0{,}2} = 41\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$T = t + 273 = 41 + 273 = 314\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 314</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 1480613,
-  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Đề thừa lưu lượng, khối lượng riêng, nhiệt dung riêng, hiệu suất; số thập phân trong phương án thiếu {,} và dấu chấm thừa. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Đề thừa lưu lượng, khối lượng riêng, nhiệt dung riêng, hiệu suất; số thập phân trong phương án thiếu {,} và dấu chấm thừa. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1570,7 +1556,7 @@
  },
  {
   "id": 1481964,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề thừa khối lượng, nhiệt dung riêng; nhiễu '7 K' bịa và '268/280 K' không ứng lỗi cụ thể; phương án có khoảng trắng thừa trước dấu chấm.",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề thừa khối lượng, nhiệt dung riêng; nhiễu '7 K' bịa và '268/280 K' không ứng lỗi cụ thể; phương án có khoảng trắng thừa trước dấu chấm. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1596,7 +1582,7 @@
  },
  {
   "id": 1482156,
-  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề kể dài về ứng dụng đá khô (thừa); nhiễu '0 K' không ứng lỗi tính nào; ký hiệu '$−78,5 K$ .' sai dạng. Giữ làm câu chính (673711 trùng ý).",
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đề kể dài về ứng dụng đá khô (thừa); nhiễu '0 K' không ứng lỗi tính nào; ký hiệu '$−78,5 K$ .' sai dạng. Giữ làm câu chính (673711 trùng ý). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1621,16 +1607,8 @@
   }
  },
  {
-  "id": 1482347,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với câu 1480118 (máy sưởi nước, nhiệt độ giảm 5 °C đổi sang K); giữ 1480118."
- },
- {
-  "id": 1495255,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với câu 1497383 (độ không tuyệt đối ứng với 0 K); phương án dùng chữ Hy Lạp Κ và '0°F' lạ; giữ 1497383."
- },
- {
   "id": 1497383,
-  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án trộn chữ thường và công thức, '273^{^{\\circ}}C' lồng mũ, '273 K .' có khoảng trắng thừa. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án trộn chữ thường và công thức, '273^{^{\\circ}}C' lồng mũ, '273 K .' có khoảng trắng thừa. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource; 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "ly_thuyet",
@@ -1651,7 +1629,7 @@
  },
  {
   "id": 1538206,
-  "ghiChu": "VIẾT LẠI · B5, B7, B11 · Nhiễu '1000.' bịa, '273 °C' không ứng lỗi nào; dấu '‒' rời.",
+  "ghiChu": "VIẾT LẠI · B5, B7, B11 · Nhiễu '1000.' bịa, '273 °C' không ứng lỗi nào; dấu '‒' rời. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1676,16 +1654,12 @@
   }
  },
  {
-  "id": 1548894,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với câu 735719 (hai mốc của thang Celsius); nhiễu '10 °C' bịa; giữ 735719."
- },
- {
   "id": 1548897,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B5 · Hỏi thói quen dùng ở Việt Nam (kiến thức đời sống, không thuộc yêu cầu cần đạt); có phương án 'Cả 3 đáp án trên đều sai'; ý đơn vị Celsius đã có ở 1548893."
  },
  {
   "id": 1548899,
-  "ghiChu": "VIẾT LẠI · B3, B5, B7 · Đề dạng mệnh lệnh \"Nêu khái niệm…?\"; nhiễu C, D \"tất cả các chất khí hóa rắn/lỏng\" là bịa, lời giải không có \"Sai vì\".",
+  "ghiChu": "VIẾT LẠI · B3, B5, B7 · Đề dạng mệnh lệnh \"Nêu khái niệm…?\"; nhiễu C, D \"tất cả các chất khí hóa rắn/lỏng\" là bịa, lời giải không có \"Sai vì\". · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1711,7 +1685,7 @@
  },
  {
   "id": 1548904,
-  "ghiChu": "VIẾT LẠI · B7 · Nhiễu \"nhiệt độ điểm hai của nước\" là khái niệm bịa, không ứng với hiểu lầm nào.",
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu \"nhiệt độ điểm hai của nước\" là khái niệm bịa, không ứng với hiểu lầm nào. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1737,7 +1711,7 @@
  },
  {
   "id": 1548905,
-  "ghiChu": "VIẾT LẠI · B7, B1 · Nhiễu 1/273,15 chỉ khác đáp án đúng 1/273,16 một chữ số (bắt nhớ số lẻ, dễ mơ hồ); 1/10 là số bịa.",
+  "ghiChu": "VIẾT LẠI · B7, B1 · Nhiễu 1/273,15 chỉ khác đáp án đúng 1/273,16 một chữ số (bắt nhớ số lẻ, dễ mơ hồ); 1/10 là số bịa. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1763,7 +1737,7 @@
  },
  {
   "id": 1548906,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273,16 chỉ lệch chữ số cuối, ép nhớ số lẻ; lời giải một dòng, không nói sai vì sao.",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273,16 chỉ lệch chữ số cuối, ép nhớ số lẻ; lời giải một dòng, không nói sai vì sao. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1789,7 +1763,7 @@
  },
  {
   "id": 1548907,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273,16 lệch chữ số cuối; lời giải dùng ⇒ cho hai dòng ngắn, thiếu \"Sai vì\".",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 273,16 lệch chữ số cuối; lời giải dùng ⇒ cho hai dòng ngắn, thiếu \"Sai vì\". · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1815,7 +1789,7 @@
  },
  {
   "id": 1548908,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu \"73 K và 37 K\" là số bịa; lời giải dùng ⇒ cho từng phép tính một dòng.",
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu \"73 K và 37 K\" là số bịa; lời giải dùng ⇒ cho từng phép tính một dòng. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1841,7 +1815,7 @@
  },
  {
   "id": 1548909,
-  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu −273,16 / +273,16 chỉ lệch chữ số cuối; phương án gõ sai khuôn \"+273, 16$^{∘}$C\" (dấu cách, ký tự ∘).",
+  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu −273,16 / +273,16 chỉ lệch chữ số cuối; phương án gõ sai khuôn \"+273, 16$^{∘}$C\" (dấu cách, ký tự ∘). · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1871,7 +1845,7 @@
  },
  {
   "id": 1549925,
-  "ghiChu": "VIẾT LẠI · B8, B12 · Ý b) \"thế năng bằng không\" và c) \"thế năng tối thiểu\" phân biệt bằng câu chữ, không dứt khoát; câu nói \"tất cả các chất\" và đề bỏ lửng, lời giải trống.",
+  "ghiChu": "VIẾT LẠI · B8, B12 · Ý b) \"thế năng bằng không\" và c) \"thế năng tối thiểu\" phân biệt bằng câu chữ, không dứt khoát; câu nói \"tất cả các chất\" và đề bỏ lửng, lời giải trống. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1907,7 +1881,7 @@
  },
  {
   "id": 1549926,
-  "ghiChu": "VIẾT LẠI · B8, B12 · Đề bỏ lửng không có bối cảnh; ý a) và d) là hai dạng phủ định của cùng một ý; 3 ý đúng + 1 sai; lời giải trống.",
+  "ghiChu": "VIẾT LẠI · B8, B12 · Đề bỏ lửng không có bối cảnh; ý a) và d) là hai dạng phủ định của cùng một ý; 3 ý đúng + 1 sai; lời giải trống. · MÁY BÁO: khoá lạ trong \"moi\": form,type,topic,difficulty,difficultySource",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
    "form": "bai_tap",
@@ -1943,14 +1917,34 @@
  },
  {
   "id": 1549943,
-  "ghiChu": "HỎI THẦY · B8 · Ý c) ghi Đúng nhưng 1083 °C vượt quá 1000 °C (1273 K − 273) nên nhiệt kế KHÔNG đo được → đáp án đúng phải là Sai; ý d) 1745 °F ≈ 951,7 °C thì đo được. Ngoài ra cả 4 ý cùng đáp án, có lỗi chính tả \"Fehrenheit\", \"nugn\"."
- },
- {
-  "id": 1552094,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý: cùng đề, cùng 4 ý với câu 1550569, chỉ xáo thứ tự; giữ câu 1550569."
- },
- {
-  "id": 1552098,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý: cùng đề, cùng 4 ý với câu 1550573, chỉ xáo thứ tự; giữ câu 1550573."
+  "ghiChu": "VIẾT LẠI · B8 · Ý c) ghi Đúng nhưng 1083 °C vượt quá 1000 °C (1273 K − 273) nên nhiệt kế KHÔNG đo được → đáp án đúng phải là Sai; ý d) 1745 °F ≈ 951,7 °C thì đo được. Ngoài ra cả 4 ý cùng đáp án, có lỗi chính tả \"Fehrenheit\", \"nugn\". · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế có phạm vi đo từ 263K đến 1273K dùng để đo nhiệt độ của các lò nung.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phạm vi đo trong thang Celsius là $-10\\,^\\circ\\text{C}$ đến $1000\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Phạm vi đo trong thang Fahrenheit là $14\\,^\\circ\\text{F}$ đến $1832\\,^\\circ\\text{F}$.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1083\\,^\\circ\\text{C}$.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt kế có thể đo nhiệt độ của lò nung tại $1745\\,^\\circ\\text{F}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng vì $t(^\\circ\\text{C}) = T(\\text{K}) - 273$: $263\\ \\text{K} \\to -10\\,^\\circ\\text{C}$ và $1273\\ \\text{K} \\to 1000\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng vì $t(^\\circ\\text{F}) = 32 + 1{,}8\\,t(^\\circ\\text{C})$: $-10\\,^\\circ\\text{C} \\to 14\\,^\\circ\\text{F}$ và $1000\\,^\\circ\\text{C} \\to 1832\\,^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai vì $1083\\,^\\circ\\text{C} \\gt  1000\\,^\\circ\\text{C}$, vượt phạm vi đo.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng vì $14 \\lt  1745 \\lt  1832\\ (^\\circ\\text{F})$.</p>",
+   "difficultySource": "ai"
+  }
  }
 ]

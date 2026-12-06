@@ -33,10 +33,6 @@
   ],
   "ly_do": "Đề mở bài dài về pickup; nhiễu D 220,14 V là số bịa (lời giải tự nhận), C lệch giá trị hiệu dụng 195,49.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 0,
    "options": [
     "276,46 V.",
     "138,23 V.",
@@ -44,9 +40,7 @@
     "44,00 V."
    ],
    "question": "Bộ thu (pickup) của đàn ghi-ta điện có một cuộn dây 500 vòng, diện tích mỗi vòng 0,005 m<sup>2</sup>. Khi dây đàn dao động, từ trường qua cuộn dây biến thiên điều hoà với tần số 440 Hz, cảm ứng từ cực đại 0,04 T. Suất điện động cảm ứng cực đại trong cuộn dây có độ lớn bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790616965763-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua cuộn dây biến thiên điều hoà với tần số $f$ nên suất điện động cảm ứng cực đại $E_0=NBS\\omega$, với $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">$E_0=500.0{,}04.0{,}005.2\\pi.440\\approx276{,}46$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 138,23 V là lấy $\\omega=\\pi f$ (quên hệ số 2); 195,49 V là giá trị hiệu dụng $\\dfrac{E_0}{\\sqrt2}$ trong khi đề hỏi giá trị cực đại; 44,00 V là dùng $f$ thay cho $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Lấy $\\omega=\\pi f$, quên hệ số 2.",
     "C": "Tính giá trị hiệu dụng $E_0/\\sqrt2$ thay cho giá trị cực đại.",
@@ -75,20 +69,13 @@
   ],
   "ly_do": "Nhiễu 50, 62, 56 µT là số bịa (chỉ thay ngược kiểm); thay bằng kết quả của lỗi dùng cos30°, quên Δt, bỏ góc.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 0,
    "options": [
     "$B=60\\ \\mu$T.",
     "$B=35\\ \\mu$T.",
     "$B=48\\ \\mu$T.",
     "$B=30\\ \\mu$T."
    ],
-   "question": "Để giám sát quá trình hô hấp của bệnh nhân, các nhân viên y tế sử dụng một đai mỏng gồm 200 vòng dây kim loại quấn liên tiếp nhau được buộc xung quanh ngực của bệnh nhân như hình bên. Khi bệnh nhân hít vào, diện tích của các vòng dây tăng lên một lượng 50 cm<sup>2</sup>. Biết từ trường Trái Đất tại vị trí đang xét được xem gần đúng là đều và có độ lớn cảm ứng từ là B, các đường sức từ hợp với mặt phẳng cuộn dây một góc 30°. Giả sử thời gian để một bệnh nhân hít vào là 1,25 s, khi đó độ lớn suất điện động cảm ứng trung bình sinh ra bởi cuộn dây trong quá trình nói trên là  $2,4.10^{-5}$  V. Giá trị của cảm ứng từ B của Trái Đất là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044610753-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua cuộn $N$ vòng: $\\Phi=NBS\\cos\\alpha$, với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến; đường sức hợp với mặt phẳng vòng dây $30^\\circ$ nên $\\alpha=60^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Chỉ diện tích thay đổi nên $|e_c|=\\dfrac{NB\\,\\Delta S\\cos\\alpha}{\\Delta t}$, suy ra $B=\\dfrac{|e_c|\\Delta t}{N\\Delta S\\cos\\alpha}=\\dfrac{2{,}4.10^{-5}.1{,}25}{200.50.10^{-4}.0{,}5}=6.10^{-5}$ T $=60\\ \\mu$T.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $35\\ \\mu$T là dùng $\\cos30^\\circ$ (góc với mặt phẳng); $48\\ \\mu$T là quên nhân $\\Delta t=1{,}25$ s; $30\\ \\mu$T là bỏ qua $\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng $\\cos30^\\circ$ – góc giữa đường sức và mặt phẳng, không phải pháp tuyến.",
     "C": "Quên nhân thời gian $\\Delta t=1{,}25$ s khi suy ra $B$.",
@@ -137,10 +124,6 @@
   ],
   "ly_do": "Đề mở bài dài về ICD; nhiễu 15 nV không ứng phép tính nào (lời giải tự nhận); thay bằng 40 nV (nhân thay vì chia Δt).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 0,
    "options": [
     "10 nV.",
     "40 nV.",
@@ -148,9 +131,7 @@
     "5 nV."
    ],
    "question": "Một máy khử rung tim cấy dưới da (ICD) có một vòng dây diện tích $S=2$ cm² đặt vuông góc với từ trường đều $B=100\\ \\mu$T của một thiết bị. Khi bệnh nhân rời khỏi vùng từ trường, cảm ứng từ qua vòng dây giảm đều từ $100\\ \\mu$T về 0 trong $2$ s. Suất điện động cảm ứng trong vòng dây có độ lớn là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ trường giảm đều nên suất điện động cảm ứng không đổi: $|e|=\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{|\\Delta B|S}{\\Delta t}$ (vòng dây vuông góc với từ trường).</p><p class=\"text-base leading-relaxed my-2\">$|e|=\\dfrac{100.10^{-6}.2.10^{-4}}{2}=10^{-8}$ V $=10$ nV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 20 nV là $|\\Delta B|S$, quên chia cho $\\Delta t$; 40 nV là nhân với $\\Delta t$ thay vì chia; 5 nV là chia cho $\\Delta t$ hai lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhân với $\\Delta t$ thay vì chia cho $\\Delta t$.",
     "C": "Tính $|\\Delta B|S$ nhưng quên chia cho $\\Delta t=2$ s.",
@@ -175,20 +156,13 @@
   ],
   "ly_do": "Nhiễu 3,4 V và 1,7 V không ứng lỗi nào (lời giải chỉ nói \"không khớp\"); thay bằng giá trị cực đại 3,1 V và lỗi ω = πf.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "3,1 V.",
     "1,1 V.",
     "2,2 V.",
     "1,6 V."
    ],
-   "question": "Một khung dây dẫn kín (C) có dạng hình tròn phẳng, dẹt có 100 vòng, mỗi vòng có diện tích 50 cm<sup>2</sup>. Khung dây quay đều tốc độ 3000 vòng/phút quanh trục nằm trong mặt phẳng khung, trong một từ trường đều có véctơ cảm ứng từ vuông góc với trục quay và có độ lớn 0,02 T. Suất điện động cảm ứng xuất hiện trong khung dây có giá trị hiệu dụng bằng",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều sinh suất điện động xoay chiều hình sin, biên độ $E_0=NBS\\omega$; giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi: $S=50$ cm² $=5.10^{-3}$ m²; $\\omega=2\\pi.\\dfrac{3000}{60}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=NBS\\omega=100.0{,}02.5.10^{-3}.100\\pi=\\pi\\approx3{,}14$ V; $E=\\dfrac{E_0}{\\sqrt2}\\approx2{,}2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,1 V là giá trị cực đại, không phải hiệu dụng; 1,6 V và 1,1 V là giá trị cực đại và hiệu dụng khi lấy nhầm $\\omega=\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy giá trị cực đại $E_0$ thay cho giá trị hiệu dụng.",
     "B": "Lấy nhầm $\\omega=\\pi f$ rồi chia $\\sqrt2$.",
@@ -254,20 +228,13 @@
   ],
   "ly_do": "Nhiễu 24 và 68 cm² là số bịa (lời giải chỉ nói \"không bằng\"); thay bằng lỗi bỏ cos và quên nhân Δt.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 3,
    "options": [
     "$28\\ \\text{cm}^2$",
     "$32\\ \\text{cm}^2$",
     "$34\\ \\text{cm}^2$",
     "$48\\ \\text{cm}^2$"
    ],
-   "question": "Để giám sát quá trình hô hấp của bệnh nhân, các nhân viên y tế sử dụng một đai mỏng gồm 250 vòng dây kim loại quấn liên tiếp nhau lồng quanh ngực bệnh nhân. Trong một lần đo, người ta thu được giá trị trung bình của độ lớn suất điện động cảm ứng sinh ra bởi cuộn dây trong quá trình bệnh nhân hít vào là  $2,2.10^{−5} V$ . Biết thời gian trung bình bệnh nhân này hít vào là  $1,5 s$ ; từ trường của Trái Đất tại vị trí đang xét được xem gần đúng là đều và có độ lớn cảm ứng từ xấp xỉ  $48\\mu T$ , các đường sức hợp với mặt phẳng cuộn dây một góc  $35^∘$ . Độ tăng diện tích giới hạn bởi mỗi vòng dây khi bệnh nhân này hít vào là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045636410-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua cuộn $N$ vòng: $\\Phi=NBS\\cos\\alpha$; đường sức hợp với mặt phẳng cuộn dây $35^\\circ$ nên góc với pháp tuyến $\\alpha=55^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Chỉ diện tích thay đổi nên $|e|=\\dfrac{NB\\Delta S\\cos\\alpha}{\\Delta t}$, suy ra $\\Delta S=\\dfrac{|e|\\Delta t}{NB\\cos55^\\circ}=\\dfrac{2{,}2.10^{-5}.1{,}5}{250.48.10^{-6}.0{,}574}\\approx4{,}8.10^{-3}$ m² $=48$ cm².</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 34 cm² là dùng $\\cos35^\\circ$ (góc với mặt phẳng); 28 cm² là bỏ qua $\\cos\\alpha$; 32 cm² là quên nhân $\\Delta t=1{,}5$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ qua $\\cos\\alpha$, coi đường sức vuông góc mặt phẳng vòng dây.",
     "B": "Quên nhân thời gian $\\Delta t=1{,}5$ s khi suy ra $\\Delta S$.",
@@ -297,11 +264,6 @@
   ],
   "ly_do": "Bốn ý cùng Đúng; đổi ý b (chiều N→M) và ý d (1350 mN – quên nhân l) thành ý sai, lời giải dạng <br> viết lại.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "question": "Hình bên là một khung dây MNPQ hình chữ nhật có điện trở 0,25 Ω được đặt sao cho một phần của khung nằm trong từ trường đều. Biết vectơ cảm ứng từ vuông góc với mặt phẳng khung dây và có độ lớn 0,5 T. Bỏ qua tác dụng của trọng lực. Dưới tác dụng của lực kéo F, khung dây chuyển động thẳng sang bên phải.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045684158-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Từ thông qua khung dây giảm.",
@@ -320,8 +282,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung ra khỏi vùng từ trường, phần diện tích nằm trong từ trường giảm nên từ thông qua khung giảm.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045684343-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ thông hướng vào giảm nên theo định luật Lenz $\\vec B_{cu}$ cùng chiều $\\vec B$ (hướng vào), dòng điện chạy cùng chiều kim đồng hồ, qua ampe kế từ $M$ đến $N$, chứ không phải từ $N$ đến $M$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $e=Blv=0{,}5.0{,}45.3=0{,}675$ V $=675$ mV.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I=\\dfrac{e}{R}=\\dfrac{0{,}675}{0{,}25}=2{,}7$ A; lực kéo cân bằng lực từ $F=BIl=0{,}5.2{,}7.0{,}45=0{,}6075$ N $=607{,}5$ mN, chứ không phải 1350 mN.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung ra khỏi vùng từ trường, phần diện tích nằm trong từ trường giảm nên từ thông qua khung giảm.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045684343-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ thông hướng vào giảm nên theo định luật Lenz $\\vec B_{cu}$ cùng chiều $\\vec B$ (hướng vào), dòng điện chạy cùng chiều kim đồng hồ, qua ampe kế từ $M$ đến $N$, chứ không phải từ $N$ đến $M$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $e=Blv=0{,}5.0{,}45.3=0{,}675$ V $=675$ mV.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $I=\\dfrac{e}{R}=\\dfrac{0{,}675}{0{,}25}=2{,}7$ A; lực kéo cân bằng lực từ $F=BIl=0{,}5.2{,}7.0{,}45=0{,}6075$ N $=607{,}5$ mN, chứ không phải 1350 mN.</p>"
   }
  },
  {
@@ -333,10 +294,6 @@
   ],
   "ly_do": "Đề mở bài dài, câu \"có thể thay đổi được cường độ dòng điện nó đóng vai trò\" lủng củng; nhiễu 0,0002B, 0,007B, 2,4B không ứng lỗi đọc đồ thị nào.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "$E=0{,}011B$",
     "$E=9{,}4B$",
@@ -344,9 +301,7 @@
     "$E=1{,}1B$"
    ],
    "question": "Một máy phát điện xoay chiều mô hình có phần cảm là nam châm điện. Khi rôto quay ổn định, thay đổi cường độ dòng điện qua nam châm điện thì cảm ứng từ $B$ (mT) qua phần ứng và suất điện động $E$ (V) thay đổi theo. Hình bên là đồ thị $E$ theo $B$. Hệ thức đúng là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045711181-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $E$ theo $B$ là đường thẳng qua gốc toạ độ nên $E=kB$ với $k=\\dfrac{E}{B}$; lấy điểm xa gốc để sai số nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Điểm $(6{,}6\\ \\text{mT};\\ 0{,}70\\ \\text{V})$: $k=\\dfrac{0{,}70}{6{,}6}\\approx0{,}11$ V/mT. Kiểm với điểm $(5{,}2;\\ 0{,}57)$: $k\\approx0{,}11$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $9{,}4B$ là lấy ngược tỉ số $\\dfrac{B}{E}$; $0{,}011B$ và $1{,}1B$ là đặt sai dấu phẩy khi chia $0{,}70$ cho $6{,}6$ (tại $B=6{,}6$ mT cho $E\\approx0{,}07$ V và $7{,}3$ V, khác $0{,}70$ V).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đặt sai dấu phẩy khi chia, hệ số nhỏ hơn 10 lần.",
     "B": "Lấy ngược tỉ số $B/E$ thay cho $E/B$.",
@@ -383,10 +338,6 @@
   ],
   "ly_do": "Tên hãng \"Wanyi\" thừa; nhiễu 3,75 V và 4,25 V là số bịa; chưa nói suất điện động trung bình.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "answer": 2,
    "options": [
     "$3{,}00$ V.",
     "$37{,}7$ V.",
@@ -394,9 +345,7 @@
     "$377$ V."
    ],
    "question": "Dynamo xe đạp có một khung dây tròn, phẳng gồm 1200 vòng, bán kính mỗi vòng là $r=5 cm$ , quay trong từ trường đều quanh trục đi qua tâm và nằm trong mặt phẳng khung dây. Thời gian khung dây quay từ vị trí ban đầu có mặt phẳng vuông góc với đường sức từ đến vị trí cuối có mặt phẳng khung song song với đường sức từ là $0,05 s$ . Cảm ứng từ của từ trường là $B=0,05 T$ . Độ lớn suất điện động cảm ứng trung bình xuất hiện trong cuộn dây của dynamo là",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay $90^\\circ$ từ vị trí vuông góc đến vị trí song song với đường sức nên từ thông giảm từ $NBS$ về 0; $|e|=\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{NBS}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$S=\\pi r^2=\\pi.0{,}05^2\\approx7{,}85.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$|e|=\\dfrac{1200.0{,}05.7{,}85.10^{-3}}{0{,}05}\\approx9{,}42$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,00 V là quên $\\pi$ trong $S=\\pi r^2$; 37,7 V là dùng $r=10$ cm (nhầm với đường kính); 377 V là dùng chu vi $2\\pi r$ thay cho diện tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên $\\pi$ khi tính diện tích $S=\\pi r^2$.",
     "B": "Nhầm bán kính với đường kính, lấy $r=10$ cm.",
@@ -449,31 +398,7 @@
   ],
   "ly_do": "Đã kiểm hình (khung vào: dòng ngược chiều kim đồng hồ, A→B; ra: I = 0,64 A); lời giải ý a, b chỉ chép lại ý, chưa dạng \"a) Đúng.\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Suất điện động do thanh dẫn chuyển động",
-   "question": "Một khung dây dẫn kín phẳng hình vuông ABCD cạnh  $a=$  10 cm gồm 200 vòng, có điện trở  $2,5\\Omega$ . Khoảng không gian hình hộp chữ nhật có đáy  $A^'B^'C^'D^'$  là từ trường đều với các đường sức từ nằm ngang, hướng vào, vuông góc với mặt phẳng khung dây và có cảm ứng từ  $0,4 T$  (hình vẽ). Cho khung dây chuyển động tịnh tiến theo phương AB với vận tốc  $v=0,2 m/s$  (vận tốc này luôn không đổi trong suốt quá trình khung chuyển động).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045868075-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
-   "statements": [
-    {
-     "text": "Khi khung dây chưa vào từ trường, trong khung dây chưa có dòng điện cảm ứng.",
-     "answer": true
-    },
-    {
-     "text": "Từ thông qua khung dây có độ lớn cực đại khi toàn bộ khung dây trong từ trường.",
-     "answer": true
-    },
-    {
-     "text": "Trong thời gian từ khi cạnh BC trùng với  $A^'D^'$  đến khi cả khung dây vừa vặn nằm hẳn trong từ trường, dòng điện cảm ứng trong khung có chiều từ  $A\\rightarrow B$",
-     "answer": true
-    },
-    {
-     "text": "Trong thời gian từ khi cạnh BC trùng với  $B^'C^'$  đến khi toàn bộ khung ra khỏi từ trường, trong khung dây xuất hiện dòng điện cảm ứng có cường độ  $0,24 A$",
-     "answer": false
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung chưa vào từ trường thì từ thông qua khung bằng 0 và không đổi nên chưa có dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Phi=NBS$ với $S$ là phần diện tích khung trong từ trường; $S$ lớn nhất khi toàn bộ khung nằm trong từ trường.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khung đi vào, từ thông hướng vào tăng nên từ trường cảm ứng hướng ra; theo quy tắc nắm tay phải dòng điện ngược chiều kim đồng hồ, trên cạnh $AB$ chạy từ $A$ đến $B$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi khung ra khỏi từ trường, chỉ cạnh $AD$ cắt đường sức: $e=NBav=200.0{,}4.0{,}1.0{,}2=1{,}6$ V; $i=\\dfrac{e}{R}=\\dfrac{1{,}6}{2{,}5}=0{,}64$ A, chứ không phải 0,24 A.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khung chưa vào từ trường thì từ thông qua khung bằng 0 và không đổi nên chưa có dòng điện cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Phi=NBS$ với $S$ là phần diện tích khung trong từ trường; $S$ lớn nhất khi toàn bộ khung nằm trong từ trường.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khung đi vào, từ thông hướng vào tăng nên từ trường cảm ứng hướng ra; theo quy tắc nắm tay phải dòng điện ngược chiều kim đồng hồ, trên cạnh $AB$ chạy từ $A$ đến $B$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi khung ra khỏi từ trường, chỉ cạnh $AD$ cắt đường sức: $e=NBav=200.0{,}4.0{,}1.0{,}2=1{,}6$ V; $i=\\dfrac{e}{R}=\\dfrac{1{,}6}{2{,}5}=0{,}64$ A, chứ không phải 0,24 A.</p>"
   }
  },
  {

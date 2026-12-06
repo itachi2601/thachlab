@@ -76,20 +76,13 @@
   ],
   "ly_do": "Đáp án 6,25% đúng (τ = 2T, 2τ = 4T) nhưng 25,25% và 13,5% là số bịa → thay bằng 25% (giá trị sau τ) và 12,5% (giảm 8 lần thay cho 16 lần).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 2,
    "options": [
     "$25\\%$ .",
     "$93{,}75\\%$ .",
     "$6{,}25\\%$ .",
     "$12{,}5\\%$ ."
    ],
-   "question": "Gọi  $\\tau$  là khoảng thời gian để số hạt nhân của một đồng vị phóng xạ giảm đi bốn lần. Sau thời gian  $2\\tau$  số hạt nhân còn lại của đồng vị đó bằng bao nhiêu phần trăm số hạt nhân ban đầu?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân còn lại $N=N_0\\cdot2^{-t/T}$; trước hết tìm $\\tau$ theo chu kì bán rã $T$.</p><p class=\"text-base leading-relaxed my-2\">Giảm 4 lần: $2^{-\\tau/T}=\\dfrac14=2^{-2}$ nên $\\tau=2T$ và $2\\tau=4T$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N}{N_0}=2^{-4}=\\dfrac{1}{16}=6{,}25\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $25\\%$ là phần còn lại sau thời gian $\\tau$, không phải $2\\tau$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $12{,}5\\%$ là coi sau $2\\tau$ số hạt giảm $4\\cdot2=8$ lần, trong khi phải giảm $4^2=16$ lần; $93{,}75\\%$ là phần đã phân rã.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "25% là phần còn lại sau τ, chưa phải 2τ.",
     "B": "93,75% là phần đã phân rã, không phải còn lại.",
@@ -106,11 +99,7 @@
   ],
   "ly_do": "Bốn ý đều Đúng (vi phạm B8) → đổi a) thành 52 proton (nhầm β− làm giảm Z) và d) thành \"thu năng lượng\" để có 2 đúng 2 sai; đề viết \"200MBq .\", \"β-\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
    "question": "Trong y học hạt nhân, chất phóng xạ  ${}_{53}^{131}I$   được sử dụng phổ biến để chẩn đoán và điều trị ung thư tuyến giáp do nó có khả năng tập trung tại tuyến này. Một bệnh nhân được chỉ định uống một liều dung dịch chứa  ${}_{53}^{131}I$  với độ phóng xạ ban đầu là 200 MBq. Chu kì bán rã của  ${}_{53}^{131}I$ là 8 ngày.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Biết ${}_{53}^{131}I$ phóng xạ $\\beta^-$, hạt nhân con sinh ra có 52 proton.",
@@ -130,7 +119,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phóng xạ $\\beta^-$ bảo toàn điện tích và số khối: ${}_{53}^{131}I\\rightarrow{}_{-1}^{0}e+{}_{54}^{131}Xe$, hạt nhân con có 54 proton, chứ không phải 52.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $H=H_0\\cdot2^{-t/T}=200\\cdot2^{-24/8}=200\\cdot2^{-3}=25$ MBq.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Cơ thể bệnh nhân chứa chất phóng xạ, phát ra tia $\\beta^-$ và $\\gamma$ có thể gây hại cho người xung quanh, nhất là trẻ nhỏ, nên cần cách li một thời gian.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Phóng xạ là quá trình tự phát, biến hạt nhân kém bền thành hạt nhân bền hơn nên luôn toả năng lượng, chứ không thu năng lượng.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Nhầm β− làm giảm điện tích: Z phải tăng 1 thành 54.",
     "3": "Phóng xạ tự phát luôn toả năng lượng, không thu."
@@ -251,10 +239,6 @@
   ],
   "ly_do": "Đáp án m = m0e^(−λt) đúng; đề và phương án A còn dấu \"**\" thừa (chữ Markdown); lời giải thiếu lí do nhiễu và \"Chọn A.\".",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Định luật phóng xạ và chu kì bán rã",
-   "answer": 0,
    "options": [
     "${m = m}_{0}e^{- \\lambda t}$",
     "$m_{0} = {me}^{- \\lambda t}$",
@@ -262,9 +246,7 @@
     "${m = \\frac{1}{2}m_{0}}^{- \\lambda t}$"
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Trong các công thức sau đây, công thức nào đúng với nội dung của định luật phóng xạ? (Với $m_{0}$ là khối lượng chất phóng xạ ban đầu, m là khối lượng chất phóng xạ còn lại tại thời điểm t, λ là hằng số phân rã phóng xạ).</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại giảm theo hàm mũ: $m=m_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m_0=me^{-\\lambda t}$ đảo vai trò $m$ và $m_0$, cho $m\\gt m_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m=m_0^{-\\lambda t}$ và $m=\\left(\\dfrac12m_0\\right)^{-\\lambda t}$ đặt số mũ lên $m_0$, sai dạng hàm mũ và sai đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng chất phóng xạ còn lại giảm theo hàm mũ: $m=m_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m_0=me^{-\\lambda t}$ đảo vai trò $m$ và $m_0$, cho $m\\gt m_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $m=m_0^{-\\lambda t}$ và $m=\\left(\\dfrac12m_0\\right)^{-\\lambda t}$ đặt số mũ lên $m_0$, sai dạng hàm mũ và sai đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
   }
  },
  {

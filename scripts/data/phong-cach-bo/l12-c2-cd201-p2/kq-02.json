@@ -8,20 +8,13 @@
   ],
   "ly_do": "Xem hình máy sưởi; 12 MJ đúng (575·4180·5) nhưng nhiễu 2,5 MJ là số bịa; thay bằng 3,3 kJ (chia cho 3600 s, lẫn nhiệt lượng mỗi giờ với mỗi giây).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "12 MJ.",
     "670 MJ.",
     "3,3 kJ.",
     "21 kJ."
    ],
-   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này. Không khí lạnh được hút vào trong máy sưởi bằng quạt và được làm ấm lên nhờ hệ thống tản nhiệt. Mỗi giờ có 575 kg nước nóng được bơm qua máy. Biết nhiệt độ của nước giảm 5,0 °C khi đi qua máy; nhiệt dung riêng của nước là c = 4180 J/(kg.K).<br>Nhiệt lượng tỏa ra từ nước trong mỗi giờ là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790391252285-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước giảm nhiệt độ mà không đổi trạng thái nên nhiệt lượng tỏa ra là $Q=mc\\,|\\Delta t|$.</p><p class=\"text-base leading-relaxed my-2\">$Q=575\\cdot4180\\cdot5=12\\,017\\,500$ J $\\approx12$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $670$ MJ ra khi cộng $273$ vào độ giảm ($575\\cdot4180\\cdot278\\approx668$ MJ), trong khi độ giảm $5{,}0^\\circ$C chính là $5$ K. $21$ kJ là $4180\\cdot5$, quên nhân với $m=575$ kg. $3{,}3$ kJ là $\\dfrac{12\\,017\\,500}{3600}$, nhiệt lượng mỗi giây chứ không phải mỗi giờ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Cộng 273 vào độ giảm nhiệt độ (đổi °C sang K sai chỗ).",
     "C": "Chia kết quả cho 3600 s, ra nhiệt lượng mỗi giây thay vì mỗi giờ.",
@@ -39,9 +32,6 @@
   ],
   "ly_do": "Xem hình hệ thống làm mát; 4389 kJ đúng (50·4180·21) nhưng nhiễu 8778/6270/15048 kJ là số bịa; thay bằng lỗi Δt=56, 35, 91 °C; sửa 'oC' thành '°C'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 1,
    "options": [
     "7315 kJ.",
@@ -50,9 +40,7 @@
     "11704 kJ."
    ],
    "question": "Trong hệ thống làm mát của động cơ nhiệt, động cơ làm mát nhờ dòng chảy tuần hoàn của nước đi vào các chi tiết cần làm mát hấp thu nhiệt và đi ra các ống làm mát để giảm nhiệt độ. Cho rằng nhiệt độ của dòng nước khi đi ra khỏi các chi tiết cần làm mát là 56 °C. Mỗi giờ có 50 kg nước bơm qua, biết nhiệt độ của nước trước khi vào máy là 35 °C; nhiệt dung riêng của nước là 4180 J/kg.K.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791044607535-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt lượng mà nước thu vào trong mỗi giờ là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng nước thu vào khi tăng nhiệt độ: $Q=mc\\Delta t$ với $m=50$ kg, $c=4180$ J/(kg.K), $\\Delta t=56-35=21$ K.</p><p class=\"text-base leading-relaxed my-2\">$Q=50\\cdot4180\\cdot21=4\\,389\\,000$ J $=4389$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $7315$ kJ ứng với $\\Delta t=35$ K (lấy nhiệt độ đầu làm độ tăng). $19019$ kJ ứng với $\\Delta t=91$ K (cộng hai nhiệt độ). $11704$ kJ ứng với $\\Delta t=56$ K (quên trừ nhiệt độ đầu).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ bằng nhiệt độ đầu 35 °C.",
     "C": "Cộng hai nhiệt độ: 35+56=91 °C.",
@@ -75,20 +63,13 @@
   ],
   "ly_do": "Xem hình (minh hoạ cọ xát sắt); 7820 J đúng (Q=3128 J, A=Q/0,4) nhưng nhiễu 1215/3067/5128 là số bịa; thay bằng 1251 J (nhân H), 3128 J (quên H), 5213 J (chia 0,6 thay vì 0,4).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 3,
    "options": [
     "1251 J.",
     "3128 J.",
     "5213 J.",
     "7820 J."
    ],
-   "question": "Một người cọ xát một miếng sắt có khối lượng 400 g trên một sàn nhà. Sau một thời gian miếng sắt nóng thêm  $17^∘C$ . Giả sử rằng  $40\\%$  công đó được dùng làm nóng miếng sắt. Biết nhiệt dung riêng của sắt là  $460 J/kg.K$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045435414-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Công mà người này đã thực hiện là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ $40\\%$ công làm nóng sắt: $H=\\dfrac{Q}{A}$, nên $A=\\dfrac{Q}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=mc\\Delta t=0{,}4\\cdot460\\cdot17=3128$ J.</p><p class=\"text-base leading-relaxed my-2\">$A=\\dfrac{Q}{H}=\\dfrac{3128}{0{,}4}=7820$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1251$ J ra khi nhân $Q\\cdot H$ thay vì chia, nhỏ hơn cả $Q$ nên vô lí. $3128$ J chỉ là nhiệt lượng sắt thu, chưa tính phần công hao phí. $5213$ J ra khi chia cho $0{,}6$ (phần hao phí) thay vì $0{,}4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhân Q với H thay vì chia.",
     "B": "Lấy nhiệt lượng sắt thu làm công, quên hiệu suất 40%.",
@@ -117,10 +98,6 @@
   ],
   "ly_do": "Xem hình (minh hoạ máy lạnh); 11,5 MJ đúng nhưng nhiễu 640 MJ/2,3 MJ/180 kJ là số bịa; thay bằng 28,8 kJ (quên m), 3,2 kJ (chia 3600 s), 405 MJ (cộng 273 vào Δt); sửa 'chuyên' thành 'chuyển'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 0,
    "options": [
     "11,5 MJ.",
     "405 MJ.",
@@ -128,9 +105,7 @@
     "3,2 kJ."
    ],
    "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy lạnh. Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyển vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy. Biết nhiệt dung riêng của chất lỏng là  $c=3600 J/\\left(kgK\\right)$ , và nhiệt độ của chất lỏng tăng thêm  $8^∘C$  khi hấp thụ nhiệt từ không khí trong phòng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045575088-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt lượng hấp thụ vào chất lỏng trong mỗi giờ là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất lỏng hấp thụ nhiệt làm nhiệt độ tăng thêm $8$ K nên $Q=mc\\,\\Delta t$ với $m$ là khối lượng chất lỏng qua máy trong một giờ.</p><p class=\"text-base leading-relaxed my-2\">$Q=400\\cdot3600\\cdot8=11{,}52\\cdot10^6$ J $\\approx11{,}5$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $405$ MJ ra khi lấy $\\Delta t=8+273=281$ K. $28{,}8$ kJ là $3600\\cdot8$, quên nhân khối lượng $400$ kg. $3{,}2$ kJ là $\\dfrac{11{,}52\\cdot10^6}{3600}$, nhiệt lượng mỗi giây chứ không phải mỗi giờ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Cộng 273 vào độ tăng nhiệt độ.",
     "C": "Quên nhân khối lượng chất lỏng 400 kg.",
@@ -186,9 +161,6 @@
   ],
   "ly_do": "Xem đề (không hình): 315 s đúng (Q=535 500 J, H=85%); nhiễu 210 s là số bịa; thay bằng 228 s (nhân H thay vì chia), giữ 420 s (Δt=100 °C) và 268 s (quên H); bỏ xưng 'bạn', bỏ dòng 'Đề hiểu là'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "268 s.",
@@ -197,9 +169,7 @@
     "315 s."
    ],
    "question": "<br>Ấm điện siêu tốc 1,7 lít Model: RD-AST1ST2.E<br>Dung tích\\t1,7 lít<br>Công suất\\t2.000W<br>Điện áp\\t220V – 50 Hz<br>Vật liệu\\tThân i nox 304<br>Một học sinh sử dụng ấm siêu tốc có các thông số kĩ thuật được ghi trên ấm như hình bên để đun nước. Nước được đổ đầy ấm và nhiệt độ của nước là 25 °C. Biết nước có nhiệt dung riêng c = 4200 J/kg.K và khối lượng riêng là ρ = 1kg/lít<br>Giả sử 85% nhiệt lượng của ấm được sử dụng để làm nóng nước. Thời gian cần thiết để đun sôi lượng nước trên là bao nhiêu?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng nước thu vào $Q=mc\\Delta t$; ấm có hiệu suất $H$ nên $Pt=\\dfrac{Q}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$m=1{,}7$ kg; $Q=1{,}7\\cdot4200\\cdot(100-25)=535\\,500$ J.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{Q}{HP}=\\dfrac{535\\,500}{0{,}85\\cdot2000}=315$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $268$ s ra khi quên hiệu suất ($\\dfrac{535\\,500}{2000}$). $228$ s ra khi nhân với $0{,}85$ thay vì chia. $420$ s ra khi lấy $\\Delta t=100^\\circ\\text{C}$, quên trừ nhiệt độ đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên hiệu suất 85%.",
     "B": "Nhân với hiệu suất thay vì chia.",
@@ -225,9 +195,6 @@
   ],
   "ly_do": "Đề mở bằng tiểu sử Nikolaus Otto (tên, năm) và chu trình Otto — ngoài yêu cầu cần đạt; 68 K đúng (Q=A/H) nhưng nhiễu 44 K bịa, 88 K chỉ là 20+68; viết lại gọn, thay bằng 8 K (nhân H) và 88 K (cộng nhiệt độ đầu).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 3,
    "options": [
     "8 K.",
@@ -236,9 +203,7 @@
     "68 K."
    ],
    "question": "Một xe ô tô sử dụng xăng có hiệu suất động cơ là $35\\%$. Trong một giờ, động cơ thực hiện công là $2{,}5\\cdot10^{8}$ J. Biết nhiệt dung riêng của nước là $4200$ J/(kg.K). Nhiệt lượng do nhiên liệu cung cấp cho động cơ trong một giờ làm cho 2,5 tấn nước có nhiệt độ ban đầu $20\\ ^\\circ\\text{C}$ tăng thêm bao nhiêu kelvin?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất $H=\\dfrac{A}{Q}$ nên nhiệt lượng động cơ nhận từ nhiên liệu là $Q=\\dfrac{A}{H}$; nước nhận nhiệt này (không chuyển pha) theo $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$Q=\\dfrac{2{,}5\\cdot10^{8}}{0{,}35}\\approx7{,}14\\cdot10^{8}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{Q}{mc}=\\dfrac{7{,}14\\cdot10^{8}}{2500\\cdot4200}\\approx68$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $24$ K ra khi quên chia cho hiệu suất ($Q=A$). $8$ K ra khi nhân $A$ với $0{,}35$ thay vì chia. $88$ K ra khi cộng nhiệt độ đầu $20$ vào độ tăng $68$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhân công với hiệu suất thay vì chia.",
     "B": "Quên chia cho hiệu suất 35%.",
@@ -255,20 +220,13 @@
   ],
   "ly_do": "Xem hình máy nước nóng mặt trời; 36 °C đúng (0,25·3200·3600/(19·4200)) nhưng nhiễu 39,5 °C bịa (lời giải thừa nhận); thay bằng 11,3 °C (quên diện tích 3,2 m²), giữ 144 và 9.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 3,
    "options": [
     "$11,3^{\\circ}C$",
     "$144^{^{\\circ}}C$",
     "$9^\\circ\\text{C}$",
     "$36^{^{\\circ}}C$"
    ],
-   "question": "Một hệ làm nóng nước bằng năng lượng Mặt Trời có hiệu suất chuyển đổi  $25\\%$ ; cường độ bức xạ Mặt Trời lên bộ thu nhiệt là  $1000 W/m^2$ ; diện tích bộ thu là  $3,2 m^2$ . Cho nhiệt dung riêng của nước là  $4200 J/kgK$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045764272-hinh-2.webp\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nếu hệ thống đó được sử dụng để làm nóng 19 kg nước thì trong khoảng thời gian 1 giờ nhiệt độ của nước tăng thêm",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất bức xạ $1000\\cdot3{,}2=3200$ W, chỉ $H=25\\%$ biến thành nhiệt cho nước: $Q=HPt$, rồi dùng $Q=mc\\Delta t$ để tìm độ tăng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}25\\cdot3200\\cdot3600=2{,}88\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{Q}{mc}=\\dfrac{2{,}88\\cdot10^{6}}{19\\cdot4200}\\approx36^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $144^\\circ\\text{C}$ ra khi quên nhân hiệu suất $25\\%$. $9^\\circ\\text{C}$ ra khi nhân hiệu suất hai lần ($36\\cdot0{,}25$). $11{,}3^\\circ\\text{C}$ ra khi chỉ dùng $1000$ W, quên nhân diện tích $3{,}2\\ m^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên nhân với diện tích bộ thu 3,2 m².",
     "B": "Quên nhân hiệu suất 25%.",
@@ -295,9 +253,6 @@
   ],
   "ly_do": "9450 J đúng (0,25·2100·18) nhưng nhiễu 1503/1350 J là số bịa; thay bằng 18 900 J (dùng c nước 4200) và 83 500 J (chỉ nóng chảy); gọn đề bỏ phần mô tả cơ chế vi sóng.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 0,
    "options": [
     "9450 J",
@@ -306,9 +261,7 @@
     "92950 J"
    ],
    "question": "Chùm vi sóng của một lò vi sóng có công suất 750 W rã đông hoàn toàn $0{,}25$ kg súp đông ở nhiệt độ $-18\\ ^\\circ\\text{C}$. Coi súp làm hoàn toàn bằng nước và toàn bộ năng lượng của chùm vi sóng dùng để rã đông. Nhiệt dung riêng của nước đá là $2100$ J/(kg.K); nhiệt nóng chảy riêng của nước đá là $334$ kJ/kg. Nhiệt lượng để làm nước đá từ $-18\\ ^\\circ\\text{C}$ lên $0\\ ^\\circ\\text{C}$ là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Giai đoạn nước đá nóng lên (chưa tan) dùng $Q=mc\\Delta t$ với nhiệt dung riêng của nước đá.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=0-(-18)=18$ K nên $Q=0{,}25\\cdot2100\\cdot18=9450$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $18\\,900$ J ra khi dùng nhiệt dung riêng của nước ($4200$) thay cho nước đá. $83\\,500$ J là $0{,}25\\cdot334\\,000$, nhiệt để nóng chảy chứ không phải để nóng lên. $92\\,950$ J là tổng hai giai đoạn ($9450+83\\,500$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng nhiệt dung riêng của nước (4200) thay cho nước đá.",
     "C": "Chỉ tính nhiệt nóng chảy $m\\lambda$.",
@@ -336,20 +289,13 @@
   ],
   "ly_do": "Xem hình máy nước nóng; 3680 W đúng (P=mcΔt/(Ht)) nhưng nhiễu 2663/2480 W bịa (lời giải: 'vô lí'); thay bằng 3500 W (quên H, ≈3496 W), 3322 W (nhân H), 7301 W (Δt=36,7).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 2,
    "options": [
     "3322 W.",
     "3500 W.",
     "3680 W.",
     "7301 W."
    ],
-   "question": "Hình vẽ dưới đây là sơ đồ nguyên lí hoạt động của một máy làm nóng nước. Nước lạnh có nhiệt độ  $t_1=18,2^{^{\\circ}}C$  được đưa vào máy từ ống dẫn nước lạnh với lưu lượng  $\\mu =2,70$  lít/phút và được làm nóng đến nhiệt độ  $t_2=36,7^{^{\\circ}}C$ . Cho biết khối lượng riêng, nhiệt dung riêng của nước lần lượt là  $\\rho =1000 kg/m^3,c=4200 J/kg.K$  và hiệu suất làm nóng nước là  $H=95\\%$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045926012-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Công suất tiêu thụ điện của máy làm nóng nước có giá trị gần nhất với giá trị nào sau đây?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phần điện năng biến thành nhiệt cho nước (hiệu suất $H$) bằng nhiệt lượng nước thu: $H\\cdot P\\cdot t=mc\\Delta t$. Lấy $t=60$ s thì $m$ là khối lượng nước chảy qua trong 1 phút.</p><p class=\"text-base leading-relaxed my-2\">$m=\\rho V=1000\\cdot2{,}70\\cdot10^{-3}=2{,}70$ kg trong 60 s; $\\Delta t=36{,}7-18{,}2=18{,}5$ K.</p><p class=\"text-base leading-relaxed my-2\">$P=\\dfrac{mc\\Delta t}{Ht}=\\dfrac{2{,}70\\cdot4200\\cdot18{,}5}{0{,}95\\cdot60}\\approx3680$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3500$ W xấp xỉ $\\dfrac{mc\\Delta t}{t}\\approx3496$ W, công suất có ích, chưa chia cho hiệu suất $0{,}95$. $3322$ W ra khi nhân với $0{,}95$ thay vì chia. $7301$ W ra khi lấy $\\Delta t=36{,}7$ K (nhiệt độ cuối) thay vì $18{,}5$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhân với hiệu suất 95% thay vì chia.",
     "B": "Quên chia cho hiệu suất, chỉ tính công suất có ích.",
@@ -366,9 +312,6 @@
   ],
   "ly_do": "100 W đúng (126 000 J / 1260 s) nhưng nhiễu 60/120/600 W bịa (lời giải chỉ 'nhân ngược'); thay bằng 300 W (Δt=15), 400 W (Δt=20), 6000 W (quên đổi phút ra giây).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 1,
    "options": [
     "300 W.",
@@ -376,10 +319,7 @@
     "6000 W.",
     "400 W."
    ],
-   "question": "Với thực phẩm được bảo quản đông lạnh, trước khi dùng sẽ phải thực hiện công đoạn rã đông để làm tan băng. Một người nội trợ rã đông cho một miếng thực phẩm bằng cách cho miếng thực phẩm này vào chậu chứa nước lạnh, sạch có nhiệt độ ban đầu là  $20^{^{\\circ}}C$ .<br>Coi rằng chỉ có sự trao đổi nhiệt giữa nước và miếng thực phẩm. Biết khối lượng nước trong chậu là 6 kg , nhiệt dung riêng của nước là  $4200\\frac{ J}{ kg.K}$ . Sau 21 phút thì miếng thực phẩm mềm ra (rã đông xong), nhiệt độ của nước trong chậu khi đó là  $15^{^{\\circ}}C$ . Công suất trao đổi nhiệt trung bình của nước và miếng thực phẩm trong quá trình rã đông là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ nước và miếng thực phẩm trao đổi nhiệt, nên nhiệt lượng nước tỏa ra là $Q=mc\\Delta t$ và công suất trao đổi nhiệt là $\\mathcal{P}=\\dfrac{Q}{t}$ với $t$ tính bằng giây.</p><p class=\"text-base leading-relaxed my-2\">$Q=6\\cdot4200\\cdot(20-15)=126\\,000$ J; $t=21\\cdot60=1260$ s.</p><p class=\"text-base leading-relaxed my-2\">$\\mathcal{P}=\\dfrac{126\\,000}{1260}=100$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $300$ W ra khi lấy $\\Delta t=15$ K (nhiệt độ cuối). $400$ W ra khi lấy $\\Delta t=20$ K (nhiệt độ đầu). $6000$ W ra khi chia cho $21$ phút mà không đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ giảm nhiệt độ bằng nhiệt độ cuối 15 °C.",
     "C": "Quên đổi 21 phút ra giây.",
@@ -426,9 +366,6 @@
   ],
   "ly_do": "Xem hình (máy tính tản nhiệt nước, minh hoạ); 93 °C đúng (65·60/(0,01·4200)) nhưng nhiễu 68/12,5 °C bịa; thay bằng 118 °C (cộng nhiệt độ đầu 25), 0,09 °C (không đổi 10 g ra kg), giữ 1,5 °C.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 1,
    "options": [
     "$1,5℃.$",
@@ -436,10 +373,7 @@
     "$118℃.$",
     "$0,09℃.$"
    ],
-   "question": "Ống dẫn nhiệt (heatpipe) là một thiết bị tản nhiệt hiệu quả được sử dụng rộng rãi trong các thiết bị điện tử, bao gồm cả CPU của máy tính. Ống được làm bằng kim loại hàn kín hai đầu trong đó có chứa một lượng môi chất lỏng xác định và ống được chia làm ba phần: phần bay hơi, phần đoạn nhiệt và phần ngưng. Khi nhiệt được truyền vào, chất lỏng ở trong phần bay hơi sẽ nóng lên và chuyển thành hơi, phần hơi này sẽ đi qua phần đoạn nhiệt và đến phần ngưng. Tại phần ngưng, luồng hơi được làm mát và ngưng tụ lại thành chất lỏng và quay trở lại đầu kia thông qua hiện tượng mao dẫn để hoàn thành một chu trình. Giả sử một CPU sử dụng hệ thống heatpipe chứa 10 gam nước ở nhiệt độ  $25℃$  và nhiệt dung riêng của nước là 4200 J/kg.K và khi hoạt động CPU này sinh công suất tỏa nhiệt 65 W.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046143024-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Giả sử trong khoảng thời gian 1 phút, toàn bộ nhiệt lượng CPU sinh ra đều dùng để làm nóng khối nước ban đầu trong ống, chưa xảy ra quá trình bay hơi và tuần hoàn chất lỏng quay về. Bỏ qua sự hấp thụ nhiệt của ống kim loại. Sau 1 phút, nhiệt độ của nước tăng thêm",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nếu toàn bộ nhiệt CPU sinh ra chỉ dùng làm nóng nước thì $P\\cdot t=mc\\Delta t$ (chưa có bay hơi nên chưa có nhiệt hóa hơi).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=\\dfrac{Pt}{mc}=\\dfrac{65\\cdot60}{10\\cdot10^{-3}\\cdot4200}\\approx93$ K, độ chia K và $^\\circ\\text{C}$ bằng nhau nên nước tăng thêm khoảng $93^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}5^\\circ\\text{C}$ ra khi lấy $t=1$ (phút) mà không đổi ra $60$ s. $118^\\circ\\text{C}$ ra khi cộng nhiệt độ đầu $25^\\circ\\text{C}$ vào độ tăng $93^\\circ\\text{C}$. $0{,}09^\\circ\\text{C}$ ra khi để $m=10$ (không đổi gam ra kilôgam).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy t = 1 (phút), không đổi ra giây.",
     "C": "Cộng nhiệt độ đầu 25 °C vào độ tăng nhiệt độ.",
@@ -498,10 +432,6 @@
   ],
   "ly_do": "Xem hình sơ đồ đo; c=876/(0,16·1,3)≈4211,5 đúng nhưng ba phương án 4200/4200,41/4211,54 chỉ lệch 0,3% nên 'gần bằng' mơ hồ, 208,17 là lỗi thật; viết lại yêu cầu làm tròn và nhiễu khác bậc (lỗi nhỏ, phút→giây, gam→kg).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 2,
    "options": [
     "208",
     "4,2",
@@ -509,9 +439,7 @@
     "70"
    ],
    "question": "Để xác định nhiệt dung riêng của nước, người ta dùng bộ thí nghiệm như hình bên. Lúc đầu nước trong bình có khối lượng 0,16 kg và ở nhiệt độ 25 °C. Ở lần đo thứ nhất, sau khi đun 1 phút, nhiệt lượng kế cho biết nhiệt độ của nước trong bình là 26,3 °C, oát kế cho biết công suất của nguồn là 14,6 W.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046567129-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt dung riêng của nước đo được ở lần đo thứ nhất là bao nhiêu J/(kg.K) (làm tròn kết quả đến hàng đơn vị)?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt do nguồn cung cấp trong thời gian đun được nước hấp thụ hết, nên $Pt=mc\\Delta t$, suy ra $c=\\dfrac{Pt}{m\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=26{,}3-25=1{,}3$ K; $Q=Pt=14{,}6\\cdot60=876$ J.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{876}{0{,}16\\cdot1{,}3}\\approx4212$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $208$ ra khi lấy $\\Delta t=26{,}3$ K (nhiệt độ cuối) thay cho độ tăng $1{,}3$ K. $70$ ra khi lấy $t=1$ (phút) không đổi ra giây. $4{,}2$ ra khi để $m=160$ (không đổi gam ra kilôgam).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ bằng nhiệt độ cuối 26,3 °C.",
     "B": "Dùng khối lượng 160 (g) mà không đổi ra kg.",
@@ -529,10 +457,6 @@
   ],
   "ly_do": "Tự giải: Q=2·380·1054+2·1,8·10^5=1 161 040 J khớp; nhiễu 441 040 J bịa (=801 040−360 000); thay bằng 1 183 840 J (quên trừ 30 °C); sửa '10840C' thành '1084 °C'.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
-   "answer": 3,
    "options": [
     "360000 J.",
     "1183840 J.",
@@ -540,9 +464,7 @@
     "1161040 J."
    ],
    "question": "Một lò nung điện có công suất 20000 W làm nóng chảy hoàn toàn 2 kg đồng có nhiệt độ ban đầu 30 °C. Biết chỉ có 50% điện năng tiêu thụ của lò được dùng vào việc làm đồng nóng lên và làm đồng nóng chảy. Cho biết nhiệt dung riêng và nhiệt nóng chảy riêng của đồng có giá trị lần lượt là c = 380 J/(kg.K); λ = 1,80.10<sup>5</sup> J/kg, nhiệt độ nóng chảy của đồng là 1084 °C.<br>Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 2 kg đồng là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng gồm đun đồng từ $30^\\circ\\text{C}$ đến nhiệt độ nóng chảy rồi làm nóng chảy hoàn toàn: $Q=mc(t-t_0)+m\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$Q=2\\cdot380\\cdot(1084-30)+2\\cdot1{,}8\\cdot10^{5}=801\\,040+360\\,000=1\\,161\\,040$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $360\\,000$ J chỉ là nhiệt nóng chảy $m\\lambda$. $801\\,040$ J chỉ là nhiệt đun nóng $mc\\Delta t$. $1\\,183\\,840$ J ra khi lấy $\\Delta t=1084$ K, quên trừ nhiệt độ đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính nhiệt nóng chảy, bỏ giai đoạn đun nóng.",
     "B": "Quên trừ nhiệt độ đầu 30 °C khi tính Δt.",
@@ -581,9 +503,6 @@
   ],
   "ly_do": "Xem hình đồ thị: 35 °C → 100 °C; Q=0,4·4180·65=108,68 kJ khớp; nhiễu 16720 kJ và 10868 kJ bịa (chỉ nhân 100); thay bằng 58,52 kJ (Δt=35 °C) và 108 680 kJ (không đổi 400 g ra kg), giữ 167,2 kJ.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
    "answer": 1,
    "options": [
     "58,52 kJ.",
@@ -591,10 +510,7 @@
     "108680 kJ.",
     "167,2 kJ."
    ],
-   "question": "Hình vẽ bên biểu diễn sự phụ thuộc của nhiệt độ vào thời gian của 400 g nước khi được nung nóng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046810149-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Biết nhiệt dung riêng của nước là 4180 J/kg.K. Trong thời gian từ $t_0$ = 0 đến thời điểm $T_1$, nhiệt lượng cần cung cấp cho nước là",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $t_0=0$ đến $T_1$, nước nóng lên từ nhiệt độ đầu đến $100^\\circ\\text{C}$ (đoạn dốc lên của đồ thị) mà chưa sôi, nên dùng $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị: nhiệt độ đầu $35^\\circ\\text{C}$, nhiệt độ cuối $100^\\circ\\text{C}$, $\\Delta t=65$ K; $m=0{,}4$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}4\\cdot4180\\cdot65=108\\,680$ J $=108{,}68$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $58{,}52$ kJ ra khi lấy $\\Delta t=35$ K (nhiệt độ đầu). $167{,}2$ kJ ra khi lấy $\\Delta t=100$ K (nhiệt độ cuối). $108\\,680$ kJ ra khi để $m=400$ (không đổi gam ra kilôgam).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ bằng nhiệt độ đầu 35 °C.",
     "C": "Không đổi 400 g ra kg.",

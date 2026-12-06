@@ -51,20 +51,8 @@
   ],
   "ly_do": "Lời giải dính phần dẫn \"Câu 6, 7, 8\" và ảnh bếp gas của câu khác (bỏ ảnh lạc này), chưa giải thích; chữ \"không\" chưa in đậm.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
-   "answer": 1,
-   "options": [
-    "Nên ưu tiên sử dụng các phương tiện điều khiển từ xa hoặc cánh tay robot khi thao tác với các nguồn phóng xạ.",
-    "Chỉ cần mặc trang phục bảo hộ là có thể làm việc liên tục trong thời gian dài với các nguồn phóng xạ.",
-    "Các hộp đựng chất phóng xạ cần có lớp lót bằng chì với độ dày phù hợp để tăng cường khả năng ngăn chặn các tia phóng xạ thoát ra",
-    "Sử dụng trang phục bảo hộ phù hợp, tăng khoảng cách đến nguồn phóng xạ và giảm thời gian phơi nhiễm khi làm việc"
-   ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây <strong class=\"font-bold\">không</strong> đúng về quy tắc an toàn khi làm việc với nguồn phóng xạ?</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trang phục bảo hộ chỉ làm giảm một phần bức xạ; liều chiếu vẫn tăng theo thời gian nên dù mặc bảo hộ vẫn phải giảm thời gian làm việc gần nguồn.</p><p class=\"text-base leading-relaxed my-2\">Dùng tay robot, điều khiển từ xa (khoảng cách), hộp lót chì (che chắn), kết hợp bảo hộ – khoảng cách – thời gian đều là quy tắc đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trang phục bảo hộ chỉ làm giảm một phần bức xạ; liều chiếu vẫn tăng theo thời gian nên dù mặc bảo hộ vẫn phải giảm thời gian làm việc gần nguồn.</p><p class=\"text-base leading-relaxed my-2\">Dùng tay robot, điều khiển từ xa (khoảng cách), hộp lót chì (che chắn), kết hợp bảo hộ – khoảng cách – thời gian đều là quy tắc đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -327,9 +315,6 @@
   ],
   "ly_do": "Nhiễu C \"2,0 h\" không ứng với lỗi nào, D \"32 h\" ghi \"lệch một bậc\" là bịa; thay bằng nhân thay vì chia (2000 h) và hiểu kết quả là phút (0,053 h).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
    "answer": 2,
    "options": [
     "$0{,}053$ h.",
@@ -337,10 +322,7 @@
     "$3{,}2$ h.",
     "$2000$ h."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí làm việc gần một nguồn phóng xạ, suất liều là $25$ µSv/h. Để không vượt liều $80$ µSv trong một ngày, thời gian làm việc tối đa tại vị trí đó mỗi ngày là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Liều bằng suất liều nhân thời gian nên thời gian tối đa: $t_{max} = \\dfrac{H}{\\dot H}$.</p><p class=\"text-base leading-relaxed my-2\">$t_{max} = \\dfrac{80}{25} = 3{,}2$ h.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}31$ h là chia ngược $\\dfrac{25}{80}$; $2000$ h là nhân $25 \\cdot 80$ thay vì chia; $0{,}053$ h là coi $3{,}2$ là số phút rồi đổi ra giờ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi 3,2 là phút rồi đổi ra giờ; suất liều theo µSv/h nên kết quả đã là giờ.",
     "B": "Chia ngược 25/80; phải lấy liều chia suất liều.",

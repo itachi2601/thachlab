@@ -32,9 +32,6 @@
   ],
   "ly_do": "Hai nhiễu 7% và 0,07% không ứng với lỗi nào (lời giải tự nhận 'không khớp'); thay bằng lỗi chưa nhân 100, lấy ΔR làm phần trăm, nhân đôi vì hệ số 2.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 2,
    "options": [
     "$0{,}02\\%$.",
@@ -42,10 +39,7 @@
     "$2\\%$.",
     "$4\\%$."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một bánh xe có bán kính $R = 35{,}0 \\pm 0{,}7$ cm. Sai số tương đối của chu vi bánh xe là</p>",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu vi $C=2\\pi R$ với $2\\pi$ là hằng số, nên sai số tương đối của $C$ bằng sai số tương đối của $R$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta C=\\delta R=\\dfrac{\\Delta R}{R}\\cdot100\\%=\\dfrac{0{,}7}{35{,}0}\\cdot100\\%=2\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}02\\%$ là tỉ số $\\dfrac{0{,}7}{35{,}0}=0{,}02$ chưa nhân $100$ để đổi ra phần trăm. $0{,}7\\%$ lấy luôn $\\Delta R=0{,}7$ làm kết quả phần trăm. $4\\%$ nhân đôi sai số vì nhầm hệ số $2$ của $2\\pi R$ làm tăng sai số tương đối; hằng số không làm đổi sai số tương đối.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Chưa nhân 100 để đổi tỉ số ΔR/R ra phần trăm.",
     "B": "Lấy ΔR = 0,7 làm kết quả phần trăm, không chia cho R.",
@@ -62,9 +56,6 @@
   ],
   "ly_do": "Nhiễu 8% không ứng với phép tính nào (lời giải tự nhận); thay bằng 12% = 14% − 2%, lỗi nhầm phép chia thành phép trừ các sai số.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 3,
    "options": [
     "$2\\%$.",
@@ -72,10 +63,7 @@
     "$14\\%$.",
     "$16\\%$."
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $m$ và thể tích $V$, khối lượng riêng $\\rho$ được xác định bằng công thức $\\rho = \\dfrac{m}{V}$. Biết sai số tương đối của $m$ và $V$ lần lượt là $14\\%$ và $2\\%$. Sai số tương đối của $\\rho$ là</p>",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đại lượng gián tiếp là thương $\\rho=\\dfrac mV$, sai số tương đối bằng tổng các sai số tương đối của các đại lượng thành phần (cả phép nhân lẫn phép chia).</p><p class=\"text-base leading-relaxed my-2\">$\\delta\\rho=\\delta m+\\delta V=14\\%+2\\%=16\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $14\\%$ chỉ lấy $\\delta m$, bỏ $\\delta V$. $2\\%$ chỉ lấy $\\delta V$. $12\\%=14\\%-2\\%$ nhầm phép chia thành phép trừ các sai số; sai số tương đối của thương vẫn là tổng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "A": "Chỉ lấy sai số tương đối của V, bỏ của m.",
     "B": "Trừ hai sai số tương đối vì nhầm phép chia.",
@@ -92,9 +80,6 @@
   ],
   "ly_do": "Ba nhiễu 3896,5 / 3919,7 / 4217,6 là số bịa (lời giải tự nhận); thay bằng kết quả của ba lỗi cụ thể: quên hao phí, cộng hao phí, lấy Δτ = 420 s.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 0,
    "options": [
     "$4276{,}8\\ \\mathrm{J\\,kg^{-1}K^{-1}}$.",
@@ -102,10 +87,7 @@
     "$4398{,}3\\ \\mathrm{J\\,kg^{-1}K^{-1}}$.",
     "$4989{,}6\\ \\mathrm{J\\,kg^{-1}K^{-1}}$."
    ],
-   "question": "<p>Trong thí nghiệm đo nhiệt dung riêng của nước, người ta dùng dòng điện để cung cấp nhiệt cho $m = 0{,}15\\ \\mathrm{kg}$ nước đựng trong nhiệt lượng kế. Nhiệt độ của nước, thời gian đun $\\tau$ và công suất điện cấp $P$ được đo như bảng:</p><table class=\"w-full my-3 text-sm border-collapse\"><thead><tr><th class=\"border border-white/20 px-2 py-1\">Nhiệt độ $t\\ (^\\circ\\mathrm{C})$</th><th class=\"border border-white/20 px-2 py-1\">Thời gian $\\tau\\ (\\mathrm{s})$</th><th class=\"border border-white/20 px-2 py-1\">Công suất $P\\ (\\mathrm{W})$</th></tr></thead><tbody><tr><td class=\"border border-white/20 px-2 py-1 text-center\">25,2</td><td class=\"border border-white/20 px-2 py-1 text-center\">60</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,04</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">25,4</td><td class=\"border border-white/20 px-2 py-1 text-center\">120</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,07</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">27,0</td><td class=\"border border-white/20 px-2 py-1 text-center\">180</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,03</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">28,7</td><td class=\"border border-white/20 px-2 py-1 text-center\">240</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,94</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">31,2</td><td class=\"border border-white/20 px-2 py-1 text-center\">300</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,84</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">32,3</td><td class=\"border border-white/20 px-2 py-1 text-center\">360</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,94</td></tr><tr><td class=\"border border-white/20 px-2 py-1 text-center\">33,8</td><td class=\"border border-white/20 px-2 py-1 text-center\">420</td><td class=\"border border-white/20 px-2 py-1 text-center\">15,94</td></tr></tbody></table><p>Biết hao phí nhiệt lượng bằng 1,4%, nhiệt dung riêng của nước gần đúng là</p>",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng cấp (trừ hao phí $1{,}4\\%$) làm nước nóng lên: $(1-0{,}014)\\,\\overline P\\,\\Delta\\tau=mc\\,\\Delta t$; công suất đo dao động nên lấy trung bình.</p><p class=\"text-base leading-relaxed my-2\">$\\overline P=\\dfrac{108{,}80}{7}\\approx15{,}54$ W.</p><p class=\"text-base leading-relaxed my-2\">Từ lần đo đầu đến lần cuối: $\\Delta\\tau=420-60=360$ s, $\\Delta t=33{,}8-25{,}2=8{,}6\\ ^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{0{,}986\\cdot15{,}54\\cdot360}{0{,}15\\cdot8{,}6}\\approx4276{,}8\\ \\text{J/(kg.K)}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $4337{,}5$ nhận được khi quên hao phí (hệ số $1$ thay cho $0{,}986$). $4398{,}3$ nhận được khi cộng hao phí (hệ số $1{,}014$). $4989{,}6$ nhận được khi lấy $\\Delta\\tau=420$ s thay vì hiệu hai mốc $420-60=360$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": null,
    "distractorNotes": {
     "B": "Quên hao phí 1,4%: dùng hệ số 1 thay cho 0,986.",
     "C": "Cộng hao phí: dùng hệ số 1,014 thay cho 0,986.",
@@ -122,11 +104,6 @@
   ],
   "ly_do": "Cả bốn ý đều Đúng; đổi ý a (bật nguồn trước khi nối oát kế) và ý d (khuấy đều không ảnh hưởng) thành Sai, ý b, c giữ nguyên.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
-   "question": "<p>Một nhóm học sinh thực hành đo nhiệt dung riêng của nước.</p><p><strong>Dụng cụ thí nghiệm:</strong> (1) Biến thế nguồn; (2) oát kế kèm đồng hồ bấm giờ; (3) nhiệt kế điện tử; (4) nhiệt lượng kế bằng nhựa có vỏ xốp, dây điện trở gắn ở nắp; (5) cân điện tử; các dây nối.</p><p><strong>Các bước chuẩn bị và tiến hành</strong> (đánh ký hiệu):</p><ul class=\"list-disc pl-6 my-2\"><li>a) Cắm đầu đo nhiệt kế vào nhiệt lượng kế.</li><li>b) Bật nguồn điện.</li><li>c) Nối oát kế với nhiệt lượng kế và nguồn điện.</li><li>d) Đổ nước vào bình nhiệt lượng kế (dây điện trở ngập hết), cân khối lượng nước.</li><li>e) Khuấy đều; mỗi 3 phút ghi công suất $P$ và nhiệt độ $T$.</li><li>f) Tắt nguồn điện.</li></ul><p>Khối lượng nước $m = 0{,}136\\ \\mathrm{kg}$; nhiệt độ ban đầu $27\\ ^\\circ\\mathrm{C}$. Kết quả lần đo 1:</p><table class=\"w-full my-3 text-sm border-collapse\"><thead><tr><th class=\"border border-white/20 px-2 py-1\">Lần đo</th><th class=\"border border-white/20 px-2 py-1\">Thời gian đun $\\Delta t\\ (\\mathrm{s})$</th><th class=\"border border-white/20 px-2 py-1\">Nhiệt độ nước sau đun $(^\\circ\\mathrm{C})$</th><th class=\"border border-white/20 px-2 py-1\">Công suất đun $P\\ (\\mathrm{W})$</th></tr></thead><tbody><tr><td class=\"border border-white/20 px-2 py-1 text-center\">1</td><td class=\"border border-white/20 px-2 py-1 text-center\">180</td><td class=\"border border-white/20 px-2 py-1 text-center\">33</td><td class=\"border border-white/20 px-2 py-1 text-center\">18,2</td></tr></tbody></table>",
-   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Thứ tự đúng các bước tiến hành thí nghiệm có thể là: d, a, b, c, e, f.",
@@ -145,8 +122,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phải nối oát kế với nhiệt lượng kế và nguồn (c) rồi mới bật nguồn (b); thứ tự đúng có thể là d, a, c, b, e, f.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Dây ngập hoàn toàn trong nước và nhiệt lượng kế có vỏ xốp cách nhiệt, nên coi điện năng cấp cho dây chuyển hết thành nhiệt lượng nước thu vào.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q = P\\Delta t = 18{,}2\\cdot180 = 3276\\ \\mathrm{J}$ và $\\Delta T = 33 - 27 = 6\\ ^\\circ\\mathrm{C}$. Từ $Q = mc\\Delta T$ có $c = \\dfrac{Q}{m\\Delta T} = \\dfrac{3276}{0{,}136\\cdot6} \\approx 4014{,}7\\ \\mathrm{J/(kg\\cdot K)}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nếu không khuấy thì nhiệt độ các lớp nước chênh nhau, số chỉ nhiệt kế không phản ánh nhiệt độ trung bình của nước; khuấy đều làm kết quả đo chính xác hơn.</p>",
-   "difficultySource": null
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phải nối oát kế với nhiệt lượng kế và nguồn (c) rồi mới bật nguồn (b); thứ tự đúng có thể là d, a, c, b, e, f.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Dây ngập hoàn toàn trong nước và nhiệt lượng kế có vỏ xốp cách nhiệt, nên coi điện năng cấp cho dây chuyển hết thành nhiệt lượng nước thu vào.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q = P\\Delta t = 18{,}2\\cdot180 = 3276\\ \\mathrm{J}$ và $\\Delta T = 33 - 27 = 6\\ ^\\circ\\mathrm{C}$. Từ $Q = mc\\Delta T$ có $c = \\dfrac{Q}{m\\Delta T} = \\dfrac{3276}{0{,}136\\cdot6} \\approx 4014{,}7\\ \\mathrm{J/(kg\\cdot K)}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nếu không khuấy thì nhiệt độ các lớp nước chênh nhau, số chỉ nhiệt kế không phản ánh nhiệt độ trung bình của nước; khuấy đều làm kết quả đo chính xác hơn.</p>"
   }
  },
  {
@@ -197,9 +173,6 @@
   ],
   "ly_do": "Nhiễu 5,5% không ứng với cách cộng nào (lời giải tự nhận); thay bằng 0,5% = 2 − 1 − 1,5 (nhầm thương thành hiệu); sửa 'xác được', dấu phẩy $1,5$ và ' .' trong phương án.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 3,
    "options": [
     "$0{,}5\\%$.",
@@ -208,9 +181,7 @@
     "$4{,}5\\%$."
    ],
    "question": "Trong một thí nghiệm xác định nhiệt dung riêng của một chất rắn, học sinh sử dụng các dụng cụ đo và xác định được các đại lượng sau: nhiệt lượng $Q$ có sai số tỉ đối $2\\%$; khối lượng $m$ có sai số tỉ đối $1\\%$; độ tăng nhiệt độ $\\Delta t$ có sai số tỉ đối $1{,}5\\%$. Sai số tỉ đối của phép đo nhiệt dung riêng này bằng bao nhiêu?",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng $c=\\dfrac{Q}{m\\Delta t}$ là thương của các đại lượng đo trực tiếp, nên sai số tỉ đối của $c$ bằng tổng các sai số tỉ đối: $\\delta_c=\\delta_Q+\\delta_m+\\delta_{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$\\delta_c=2\\%+1\\%+1{,}5\\%=4{,}5\\%$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}5\\%=2\\%-1\\%-1{,}5\\%$ nhầm phép chia thành phép trừ các sai số. $2{,}5\\%=1\\%+1{,}5\\%$ bỏ sai số của $Q$. $3{,}5\\%=2\\%+1{,}5\\%$ bỏ sai số của $m$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Trừ các sai số tương đối vì nhầm phép chia.",
     "B": "Chỉ cộng δm và δΔt, bỏ δQ.",
@@ -238,11 +209,6 @@
   ],
   "ly_do": "Đáp án đúng (c ≈ 668, t ≈ 33,0 °C); xếp lại ý từ khái niệm (nguyên tắc, thao tác) đến tính toán và chuẩn $…$ cho số liệu, đổi mảng answer và lời giải theo.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
-   "question": "Một nhóm học sinh làm thí nghiệm để đo nhiệt dung riêng của nhôm. Họ đun một quả cân nhôm khối lượng 200 g trong nước đến nhiệt độ 100°C, rồi thả nhanh quả cân vào một nhiệt lượng kế bằng đồng có khối lượng 100 g đang chứa 300 g nước ở nhiệt độ ban đầu là 25,0°C. Khi hệ đạt trạng thái cân bằng nhiệt, nhiệt độ đo được là 32,0°C. Cho biết nhiệt dung riêng của nước là 4200 J/(kg.K) và của đồng là 380 J/(kg.K). Bỏ qua mọi sự trao đổi nhiệt với môi trường bên ngoài.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Nguyên tắc của phép đo này dựa trên phương trình cân bằng nhiệt, theo đó nhiệt lượng do quả cân tỏa ra bằng tổng nhiệt lượng do nước và nhiệt lượng kế thu vào.",
@@ -261,8 +227,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình cân bằng nhiệt: $Q_{tỏa}=Q_{thu}$. Nhiệt lượng kế và nước thu nhiệt: $(m_{Cu}c_{Cu}+m_nc_n)(32-25)=(0{,}1\\cdot380+0{,}3\\cdot4200)\\cdot7=9086$ J.</p><p class=\"text-base leading-relaxed my-2\">Quả cân tỏa nhiệt: $0{,}2\\cdot c_{Al}\\cdot(100-32)=9086$ nên $c_{Al}=\\dfrac{9086}{0{,}2\\cdot68}\\approx668$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Bỏ qua trao đổi nhiệt với môi trường nên nhiệt lượng quả cân tỏa ra bằng tổng nhiệt lượng nước và nhiệt lượng kế thu vào.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thả nhanh để quả cân (đang $100^\\circ\\text{C}$) kịp trao đổi nhiệt với nhiệt lượng kế mà ít mất nhiệt ra không khí, giảm sai số.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt dung riêng của nhôm đo được là $\\approx668$ J/(kg.K), chứ không phải $720$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thêm $5$ g nước sôi ($100^\\circ\\text{C}$) vào nhiệt lượng kế, với $c_{Al}\\approx668$: $(0{,}2\\cdot668+0{,}005\\cdot4200)(100-t)=1298(t-25)$ nên $t\\approx33{,}0^\\circ\\text{C}$, chứ không phải $35{,}5^\\circ\\text{C}$.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình cân bằng nhiệt: $Q_{tỏa}=Q_{thu}$. Nhiệt lượng kế và nước thu nhiệt: $(m_{Cu}c_{Cu}+m_nc_n)(32-25)=(0{,}1\\cdot380+0{,}3\\cdot4200)\\cdot7=9086$ J.</p><p class=\"text-base leading-relaxed my-2\">Quả cân tỏa nhiệt: $0{,}2\\cdot c_{Al}\\cdot(100-32)=9086$ nên $c_{Al}=\\dfrac{9086}{0{,}2\\cdot68}\\approx668$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Bỏ qua trao đổi nhiệt với môi trường nên nhiệt lượng quả cân tỏa ra bằng tổng nhiệt lượng nước và nhiệt lượng kế thu vào.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thả nhanh để quả cân (đang $100^\\circ\\text{C}$) kịp trao đổi nhiệt với nhiệt lượng kế mà ít mất nhiệt ra không khí, giảm sai số.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt dung riêng của nhôm đo được là $\\approx668$ J/(kg.K), chứ không phải $720$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thêm $5$ g nước sôi ($100^\\circ\\text{C}$) vào nhiệt lượng kế, với $c_{Al}\\approx668$: $(0{,}2\\cdot668+0{,}005\\cdot4200)(100-t)=1298(t-25)$ nên $t\\approx33{,}0^\\circ\\text{C}$, chứ không phải $35{,}5^\\circ\\text{C}$.</p>"
   }
  },
  {
@@ -274,9 +239,6 @@
   ],
   "ly_do": "Nhiễu 'có nhiều màu' là phương án đùa, không phải hiểu lầm vật lí; thay bằng 'nhiệt dung riêng rất lớn', 'khối lượng riêng rất lớn'; lời giải bỏ 'Chọn đáp án A' thừa và thêm Sai vì.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 1,
    "options": [
     "dẫn nhiệt tốt.",
@@ -284,10 +246,7 @@
     "có nhiệt dung riêng rất lớn.",
     "có khối lượng riêng rất lớn."
    ],
-   "question": "Trong các thí nghiệm đo nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hóa hơi riêng cần sử dụng bình nhiệt lượng kế có vỏ làm bằng vật liệu",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phép đo cần hạn chế tối đa sự trao đổi nhiệt giữa bình với môi trường bên ngoài, nên vỏ bình nhiệt lượng kế phải làm bằng vật liệu cách nhiệt tốt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: vỏ dẫn nhiệt tốt làm nhiệt lượng thất thoát ra ngoài. Nhiệt dung riêng lớn hay khối lượng riêng lớn không ngăn được sự trao đổi nhiệt với môi trường.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Vỏ dẫn nhiệt tốt làm nhiệt thất thoát ra môi trường.",
     "C": "Nhiệt dung riêng lớn không ngăn được trao đổi nhiệt.",
@@ -315,20 +274,8 @@
   ],
   "ly_do": "Đề hỏi 'thí nghiệm trên' nhưng không nêu thí nghiệm và các ký hiệu ℘, τ, t₀, t; bổ sung bối cảnh khớp lời giải, thêm Sai vì cho ba phương án nhiễu.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
-   "answer": 2,
-   "options": [
-    "$c=\\frac{℘.\\tau }{m.t}.$",
-    "$c=\\frac{℘.\\tau }{m.t_0}.$",
-    "$c=\\frac{℘.\\tau }{m\\left(t−t_0\\right)}.$",
-    "$c=\\frac{m\\left(t−t_0\\right)}{℘.\\tau }.$"
-   ],
    "question": "Trong thí nghiệm đo nhiệt dung riêng của nước bằng nhiệt lượng kế có dây điện trở, nước khối lượng $m$ ở nhiệt độ ban đầu $t_0$ được đun bằng dòng điện có công suất $℘$ trong thời gian $\\tau$ thì nhiệt độ tăng đến $t$. Bỏ qua nhiệt lượng bình thu vào và hao phí. Nhiệt dung riêng $c$ của nước được xác định bằng công thức nào sau đây?",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng cấp cho dây điện trở bằng nhiệt lượng nước thu vào: $℘\\tau=mc(t-t_0)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow c=\\dfrac{℘\\tau}{m(t-t_0)}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B dùng $t$ hoặc $t_0$ thay cho độ tăng nhiệt độ $t-t_0$. D là nghịch đảo của công thức đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ cuối t thay cho độ tăng nhiệt độ t − t₀.",
     "B": "Dùng nhiệt độ đầu t₀ thay cho độ tăng nhiệt độ t − t₀.",
@@ -346,9 +293,6 @@
   ],
   "ly_do": "Đề không nêu số liệu (m, ℘, τ, t₀, t chỉ có trong lời giải); bổ sung dữ kiện đúng như lời giải; nhiễu 4525/4125 là số bịa nên thay bằng kết quả của ba lỗi cụ thể; '4255 J/kg' là đơn vị sai.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 2,
    "options": [
     "$4{,}26\\ \\mathrm{J/(kg\\cdot K)}$.",
@@ -357,9 +301,7 @@
     "$42\\,553\\ \\mathrm{J/(kg\\cdot K)}$."
    ],
    "question": "Trong thí nghiệm đo nhiệt dung riêng của nước, nước có khối lượng $m=0{,}235$ kg được đun bằng dòng điện có công suất $℘=5$ W trong thời gian $\\tau=180$ s, nhiệt độ nước tăng từ $t_0=25{,}6\\ ^\\circ\\mathrm{C}$ đến $t=26{,}5\\ ^\\circ\\mathrm{C}$. Bỏ qua nhiệt lượng bình thu vào và hao phí. Giá trị nhiệt dung riêng của nước xác định được là",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng cấp cho dây điện trở bằng nhiệt lượng nước thu vào: $℘\\tau=mc(t-t_0)$.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{℘\\tau}{m(t-t_0)}=\\dfrac{5\\cdot180}{0{,}235\\cdot(26{,}5-25{,}6)}\\approx4255\\ \\text{J/(kg.K)}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $144{,}5$ nhận được khi lấy $t=26{,}5\\ ^\\circ$C thay cho độ tăng nhiệt độ $t-t_0$. $4{,}26$ nhận được khi dùng $m=235$ g thay vì $0{,}235$ kg. $42\\,553$ nhận được khi tính nhầm $t-t_0=0{,}09\\ ^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng m = 235 thay cho 0,235 kg.",
     "B": "Dùng nhiệt độ cuối thay cho độ tăng nhiệt độ.",
@@ -382,11 +324,6 @@
   ],
   "ly_do": "Cả bốn ý đều Đúng; đổi ý b thành 'tăng đều suốt 60 s' (Sai: 4, 5, 7, 7, 7, 7 °C) và ý d thành 'c thực lớn hơn 4570' (Sai).",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
-   "question": "Để xác định nhanh (gần đúng) nhiệt dung riêng của nước máy tại nhà, một học sinh đã bố trí thí nghiệm như sau: đổ 500 ml nước (tương đương 0,5 kg nước) vào trong một ấm siêu tốc, trên ấm ghi 220V – 1600 W; cắm vào trong ấm một nhiệt kế dài để đo nhiệt độ nước, mở ứng dụng camera điện thoại và chuyển sang chế độ quay video hướng về nhiệt kế. Ngay khi cắm điện cho ấm vào ổ điện gia đình thì học sinh này bắt đầu quay video (ghi hình) nhiệt kế. Sau 1 phút, thì kết thúc quá trình quay và ngắt điện ấm siêu tốc. Sau đó học sinh này ghi lại nhiệt độ trên nhiệt kế từ video sau các khoảng thời gian bằng nhau là 10 giây kể từ thời điểm bắt đầu quay và được các số sau: 20°C; 24°C; 29°C; 36°C; 43°C; 50°C, 57°C. Khi bỏ qua sự truyền nhiệt của ấm ra môi trường, học sinh này đưa ra các nhận xét như sau:",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Trong 20 giây đầu tiên, nhiệt độ của nước tăng 9°C",
@@ -405,8 +342,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t=0$ nhiệt độ là 20°C, tại $t=20$ s là 29°C nên nhiệt độ tăng $29-20=9$°C.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ tăng nhiệt độ sau mỗi 10 s lần lượt là $4;\\ 5;\\ 7;\\ 7;\\ 7;\\ 7$ °C, không đều trong suốt 60 s; chỉ từ giây thứ 20 mới tăng đều 7°C mỗi 10 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong 10 s ấm toả $Q=P\\Delta t=1600\\cdot 10=16000$ J, nước nhận toàn bộ: $Q=mc\\Delta T$. $c=\\dfrac{Q}{m\\Delta T}=\\dfrac{16000}{0{,}5\\cdot 7}\\approx 4571\\ \\text{J/(kg.K)}\\approx 4570$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vỏ ấm cũng nhận một phần nhiệt nên nhiệt lượng nước thực thu $Q'\\lt Q$; với cùng $\\Delta T=7$°C thì $c_{thực}=\\dfrac{Q'}{m\\Delta T}\\lt 4571$ J/(kg.K), nhỏ hơn chứ không phải lớn hơn.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $t=0$ nhiệt độ là 20°C, tại $t=20$ s là 29°C nên nhiệt độ tăng $29-20=9$°C.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ tăng nhiệt độ sau mỗi 10 s lần lượt là $4;\\ 5;\\ 7;\\ 7;\\ 7;\\ 7$ °C, không đều trong suốt 60 s; chỉ từ giây thứ 20 mới tăng đều 7°C mỗi 10 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong 10 s ấm toả $Q=P\\Delta t=1600\\cdot 10=16000$ J, nước nhận toàn bộ: $Q=mc\\Delta T$. $c=\\dfrac{Q}{m\\Delta T}=\\dfrac{16000}{0{,}5\\cdot 7}\\approx 4571\\ \\text{J/(kg.K)}\\approx 4570$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vỏ ấm cũng nhận một phần nhiệt nên nhiệt lượng nước thực thu $Q'\\lt Q$; với cùng $\\Delta T=7$°C thì $c_{thực}=\\dfrac{Q'}{m\\Delta T}\\lt 4571$ J/(kg.K), nhỏ hơn chứ không phải lớn hơn.</p>"
   }
  },
  {
@@ -530,9 +466,6 @@
   ],
   "ly_do": "Đáp số 4038 đúng (2120/(0,15·3,5)) nhưng ba nhiễu 4067/4083/4076 là số bịa sát nhau (lời giải tự kiểm không ra lỗi nào); thay bằng ba lỗi cụ thể, chuẩn $…$ và đơn vị J/(kg.K).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
    "answer": 2,
    "options": [
     "$3695\\ \\mathrm{J/(kg\\cdot K)}$.",
@@ -541,9 +474,7 @@
     "$4711\\ \\mathrm{J/(kg\\cdot K)}$."
    ],
    "question": "Một học sinh thực hiện thí nghiệm đo nhiệt dung riêng của nước với sơ đồ bố trí như hình vẽ. Bình nhiệt lượng kế chứa $150$ g nước ở nhiệt độ ban đầu $62\\ ^\\circ\\mathrm{C}$. Số chỉ vôn kế và ampe kế lần lượt là $1{,}6$ V và $2{,}5$ A. Sau khoảng thời gian $8$ phút $50$ giây thì nhiệt độ của nước tăng lên $65{,}5\\ ^\\circ\\mathrm{C}$. Bỏ qua nhiệt lượng mà bình nhiệt lượng kế và đũa khuấy thu vào. Nhiệt dung riêng của nước trong thí nghiệm này xấp xỉ bằng <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260082908-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua nhiệt hấp thụ của bình và đũa khuấy, nên toàn bộ điện năng của dây đốt biến thành nhiệt nước thu vào: $UI\\tau=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\tau=8\\cdot60+50=530$ s; $Q=UI\\tau=1{,}6\\cdot2{,}5\\cdot530=2120$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=65{,}5-62=3{,}5$ K; $c=\\dfrac{Q}{m\\Delta t}=\\dfrac{2120}{0{,}15\\cdot3{,}5}\\approx4038\\ \\text{J/(kg.K)}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3695$ nhận được khi đổi sai $8$ phút $50$ giây thành $485$ s. $3886$ nhận được khi coi $8$ phút $50$ giây là $8{,}5$ phút $=510$ s. $4711$ nhận được khi làm tròn $\\Delta t$ thành $3$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi sai 8 phút 50 giây thành 485 s.",
     "B": "Coi 8 phút 50 giây là 8,5 phút = 510 s.",
@@ -560,11 +491,6 @@
   ],
   "ly_do": "Ý b ('số chỉ cân là khối lượng nước') phụ thuộc cách hiểu cân đã trừ bì hay chưa (lời giải dài dòng tự thừa nhận), ý c chỉ kiểm 0 K; thay bằng ý đọc số liệu (27 g, không phải 87 g) và ý tính nhiệt lượng 9000 J; viết lại lời giải theo từng ý.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
-   "question": "Một học sinh làm thí nghiệm xác định nhiệt nóng chảy riêng của nước đá với bộ dụng cụ gồm: Biến áp nguồn; nhiệt lượng kế có dây nung công suất P = 10 W, cân điện tử, cốc hứng nước có khối lượng 50 g; giá đỡ. Bố trí thí nghiệm như hình bên, tiến hành và quan sát thí nghiệm qua hai giai đoạn liên tiếp: Giai đoạn 1: Cho khối nước đá đang tan vào nhiệt lượng kế, bật nguồn điện để dây nung nóng lên làm nước đá nóng chảy, cốc hứng nước đặt trên cân điện tử hứng nước chảy ra từ nhiệt lượng kế và quan sát số chỉ của cân. Sau một thời gian kể từ khi cấp điện cho dây nung, tại thời điểm $t_1$, thấy số chỉ của cân là 60 g. Giai đoạn 2: Tiếp tục quan sát thì nhận thấy, sau thời gian 15 phút kế tiếp kể từ thời điểm $t_1$, số chỉ của cân tăng đến 87 g. Cho rằng toàn bộ nhiệt lượng tỏa ra từ dây nung đều truyền cho nước đá trong nhiệt lượng kế và toàn bộ nước đá tan ra đều chảy vào cốc, bỏ qua sự trao đổi nhiệt với môi trường. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260083937-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Quá trình nước đá đang tan là quá trình thu nhiệt.",
@@ -583,8 +509,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giai đoạn 1: cân chỉ $60$ g gồm $50$ g cốc, nên nước tan ra là $10$ g. Giai đoạn 2: số chỉ cân tăng từ $60$ g đến $87$ g, nên khối lượng nước đá tan thêm là $\\Delta m_2=87-60=27$ g.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nước đá tan chảy ở $0^\\circ\\text{C}$ và thu nhiệt lượng từ dây nung.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng nước đá tan trong giai đoạn 2 là $27$ g chứ không phải $87$ g; $87$ g là số chỉ cân, gồm cả cốc $50$ g và $10$ g nước của giai đoạn 1.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q=P\\,t_2=10\\cdot15\\cdot60=9000$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P\\,t_2=\\Delta m_2\\,\\lambda$ nên $\\lambda=\\dfrac{9000}{0{,}027}\\approx3{,}3\\cdot10^{5}$ J/kg, không phải $3{,}3\\cdot10^{4}$ J/kg.<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260084531-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giai đoạn 1: cân chỉ $60$ g gồm $50$ g cốc, nên nước tan ra là $10$ g. Giai đoạn 2: số chỉ cân tăng từ $60$ g đến $87$ g, nên khối lượng nước đá tan thêm là $\\Delta m_2=87-60=27$ g.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nước đá tan chảy ở $0^\\circ\\text{C}$ và thu nhiệt lượng từ dây nung.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng nước đá tan trong giai đoạn 2 là $27$ g chứ không phải $87$ g; $87$ g là số chỉ cân, gồm cả cốc $50$ g và $10$ g nước của giai đoạn 1.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q=P\\,t_2=10\\cdot15\\cdot60=9000$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $P\\,t_2=\\Delta m_2\\,\\lambda$ nên $\\lambda=\\dfrac{9000}{0{,}027}\\approx3{,}3\\cdot10^{5}$ J/kg, không phải $3{,}3\\cdot10^{4}$ J/kg.<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260084531-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p>"
   }
  },
  {

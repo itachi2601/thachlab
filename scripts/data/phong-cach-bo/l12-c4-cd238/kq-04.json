@@ -194,11 +194,7 @@
   ],
   "ly_do": "Hình đã xem (khung dây quay giữa hai cực cố định nên a) đúng); ý d) chuyển sang hiệu suất động cơ quạt, không cùng bối cảnh máy phát; 3 đúng 1 sai; \"200 cm2.Khung\" dính chữ.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Máy biến áp",
    "question": "Một máy phát điện xoay chiều đơn giản như hình bên. Khung dây có 2000 vòng, tiết diện mỗi vòng dây là 200 cm<sup>2</sup>. Khung dây nằm trong từ trường đều của nam châm có cảm ứng từ B. Khi khung dây quay đều với tốc độ 1800 vòng/phút quanh trục của nó thì trong khung dây xuất hiện một suất điện động có giá trị cực đại là $110\\sqrt{2}$ V.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046183897-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Máy phát điện xoay chiều cấu tạo như hình bên có rôto là phần ứng.",
@@ -217,8 +213,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình, khung dây quay trong từ trường của nam châm đứng yên; phần quay (rôto) chứa cuộn dây sinh ra suất điện động nên là phần ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Suất điện động hiệu dụng: $E=\\dfrac{E_0}{\\sqrt2}=\\dfrac{110\\sqrt2}{\\sqrt2}=110$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\omega=2\\pi n=2\\pi\\cdot\\dfrac{1800}{60}=60\\pi$ rad/s; từ $E_0=NBS\\omega$:</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow B=\\dfrac{E_0}{NS\\omega}=\\dfrac{110\\sqrt2}{2000\\cdot200\\cdot10^{-4}\\cdot60\\pi}\\approx0{,}02$ T</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E=\\dfrac{NBS\\omega}{\\sqrt2}$ tỉ lệ với tốc độ góc; tốc độ quay tăng gấp đôi thì suất điện động hiệu dụng tăng lên 220 V, chứ không giữ 110 V.</p>",
-   "difficultySource": "ai"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình, khung dây quay trong từ trường của nam châm đứng yên; phần quay (rôto) chứa cuộn dây sinh ra suất điện động nên là phần ứng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Suất điện động hiệu dụng: $E=\\dfrac{E_0}{\\sqrt2}=\\dfrac{110\\sqrt2}{\\sqrt2}=110$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\omega=2\\pi n=2\\pi\\cdot\\dfrac{1800}{60}=60\\pi$ rad/s; từ $E_0=NBS\\omega$:</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow B=\\dfrac{E_0}{NS\\omega}=\\dfrac{110\\sqrt2}{2000\\cdot200\\cdot10^{-4}\\cdot60\\pi}\\approx0{,}02$ T</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $E=\\dfrac{NBS\\omega}{\\sqrt2}$ tỉ lệ với tốc độ góc; tốc độ quay tăng gấp đôi thì suất điện động hiệu dụng tăng lên 220 V, chứ không giữ 110 V.</p>"
   }
  },
  {
@@ -301,20 +296,13 @@
   ],
   "ly_do": "U2 chưa đặt trong công thức; dấu > < trần trong phương án.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Máy biến áp",
-   "answer": 3,
    "options": [
     "$U_2=\\frac{1}{U_1}$",
     "$\\frac{U_2}{U_1}=1$",
     "$\\frac{U_2}{U_1}\\gt 1$",
     "$\\frac{U_2}{U_1}\\lt 1$"
    ],
-   "question": "Một máy biến áp lí tưởng đang hoạt động. Gọi $U_1$ và $U_2$ lần lượt là điện áp hiệu dụng ở hai đầu cuộn sơ cấp và ở hai đầu cuộn thứ cấp để hở. Nếu máy biến áp này là máy hạ áp thì",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng có $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$. Máy hạ áp cho điện áp thứ cấp nhỏ hơn sơ cấp, tức $N_2\\lt N_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{U_2}{U_1}\\lt1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($\\dfrac{U_2}{U_1}\\gt1$) là máy tăng áp. B ($\\dfrac{U_2}{U_1}=1$) ứng với $N_2=N_1$, điện áp không đổi. A ($U_2=\\dfrac{1}{U_1}$) vô nghĩa vật lí, hai vế khác thứ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai"
+   "question": "Một máy biến áp lí tưởng đang hoạt động. Gọi $U_1$ và $U_2$ lần lượt là điện áp hiệu dụng ở hai đầu cuộn sơ cấp và ở hai đầu cuộn thứ cấp để hở. Nếu máy biến áp này là máy hạ áp thì"
   }
  },
  {

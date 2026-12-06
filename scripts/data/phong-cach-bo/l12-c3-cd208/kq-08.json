@@ -46,20 +46,12 @@
   ],
   "ly_do": "Phương án viết V4, V3… không trong $…$; chuẩn hoá ký hiệu, hình p–T đọc đúng (đường thoải nhất ứng với thể tích lớn nhất) nên đáp án A giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Đọc đồ thị các đẳng quá trình",
-   "answer": 0,
    "options": [
     "$V_4$.",
     "$V_3$.",
     "$V_1$.",
     "$V_2$."
-   ],
-   "question": "Trên đồ thị áp suất phụ thuộc vào nhiệt độ tuyệt đối p – T ở hình bên là bốn đường đẳng tích của cùng một lượng khí lí tưởng. Đường nào ứng với thể tích lớn nhất?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224517960-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:178.6px;height:auto\" />",
-   "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên giản đồ $p$–$T$ của cùng một lượng khí, đường đẳng tích có $\\dfrac pT=\\dfrac{nR}{V}$ là hệ số góc; $V$ càng lớn thì hệ số góc càng nhỏ, đường càng thoải.</p><p class=\"text-base leading-relaxed my-2\">Từ hình: $V_1$ dốc nhất, tiếp theo $V_2$, $V_3$, còn $V_4$ thoải nhất (cùng $T$ thì $p$ nhỏ nhất).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$V_4$ có hệ số góc nhỏ nhất nên thể tích lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $V_1$ là đường dốc nhất nên có $\\dfrac pT$ lớn nhất, tức thể tích nhỏ nhất; chọn $V_1$ là đảo ngược quan hệ ($V$ tỉ lệ nghịch với độ dốc). $V_3$ chỉ thoải hơn $V_2$ và $V_1$ nhưng vẫn dốc hơn $V_4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "difficultySource": "ai"
+   ]
   }
  },
  {
@@ -168,10 +160,6 @@
   ],
   "ly_do": "Nhiễu 936 K và 690 K không ứng với lỗi tính nào (936 chỉ đảo chữ số 963); lời giải thừa nhận \"không bằng 963 K khi thay số\". Thay bằng 722 K (nhiệt độ hai đầu), 1444 K (ghép p = 6·10⁵ với V = 0,02 m³), 2166 K (lấy p lớn nhất nhân V lớn nhất), bổ sung hằng số R.",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Đọc đồ thị các đẳng quá trình",
-   "answer": 2,
    "options": [
     "$722$ K.",
     "$1444$ K.",
@@ -179,9 +167,7 @@
     "$2166$ K."
    ],
    "question": "Một mol khí helium chứa trong một xilanh đậy kín bởi một pit-tông (pit-tông có thể dịch chuyển không ma sát), khối khí thực hiện quá trình biến đổi trạng thái từ trạng thái (1) sang trạng thái (2) theo đồ thị như hình bên. Lấy $R = 8{,}31$ J/(mol·K). Trong quá trình biến đổi đó, nhiệt độ lớn nhất của khối khí xấp xỉ bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/sach-1791224379734-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:195.3px;height:auto\" />",
-   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một mol khí lí tưởng $pV=RT$ nên $T=\\dfrac{pV}{R}$. Trên đồ thị $p$–$V$ là đoạn thẳng $p=aV+b$ nên $T$ là hàm bậc hai của $V$ và có giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Từ hình: $(V_1;p_1)=(10\\cdot10^{-3}\\text{ m}^3;6\\cdot10^5\\text{ Pa})$ và $(V_2;p_2)=(30\\cdot10^{-3}\\text{ m}^3;2\\cdot10^5\\text{ Pa})$ nên $a=\\dfrac{2\\cdot10^5-6\\cdot10^5}{(30-10)\\cdot10^{-3}}=-2\\cdot10^7$ Pa/m³ và $b=8\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{-2\\cdot10^7V^2+8\\cdot10^5V}{R}$ cực đại khi $V=\\dfrac{-b}{2a}=0{,}02$ m³, khi đó $p=4\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$T_{max}=\\dfrac{4\\cdot10^5\\cdot0{,}02}{8{,}31}\\approx963$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 722 K là nhiệt độ ở (1) và (2) ($\\dfrac{6\\cdot10^5\\cdot0{,}01}{8{,}31}\\approx722$ K), không phải cực đại; 1444 K ra khi ghép $p=6\\cdot10^5$ Pa với $V=0{,}02$ m³ (hai trạng thái khác nhau); 2166 K ra khi lấy $p_{max}V_{max}=6\\cdot10^5\\cdot0{,}03$ rồi chia cho $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt độ ở hai trạng thái đầu và cuối, chưa phải cực đại.",
     "B": "Ghép p = 6·10⁵ Pa của (1) với V = 0,02 m³ của điểm giữa.",
@@ -198,9 +184,6 @@
   ],
   "ly_do": "Hai phương án ghép \"Hình 2 và hình 3\", \"Hình 1 và hình 4\" (kiểu \"cả … và …\"), D còn chứa đáp án đúng nên mơ hồ; thay bằng bốn hình riêng, đáp án đúng chuyển sang D (Hình 4).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Đọc đồ thị các đẳng quá trình",
    "answer": 3,
    "options": [
     "Hình 1.",
@@ -208,10 +191,7 @@
     "Hình 3.",
     "Hình 4."
    ],
-   "question": "Hình nào sau đây có đường biểu diễn đúng mối liên hệ giữa thể tích V và áp suất p của một khối khí lí tưởng xác định trong quá trình đẳng nhiệt?<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224400540-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.6px;height:auto\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224402529-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:113.5px;height:auto\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224402693-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.6px;height:auto\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224402848-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:118.6px;height:auto\" />",
-   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng nhiệt của khí lí tưởng theo định luật Boyle: $pV=$ hằng số, nên trên hệ $p$–$V$ là đường hypebol.</p><p class=\"text-base leading-relaxed my-2\">Hình 4 là nhánh hypebol; Hình 1 là đoạn thẳng đi lên (không phải $pV=$ hằng số), Hình 2 là đoạn thẳng nằm ngang ($p$ không đổi), Hình 3 là đoạn thẳng đứng ($V$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình 1 ($p$ tăng đều theo $V$) không thể có tích $pV$ không đổi. Hình 2 là quá trình đẳng áp và Hình 3 là quá trình đẳng tích, không phải đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đoạn thẳng đi lên qua gốc: p tỉ lệ thuận V, không phải pV không đổi.",
     "B": "Đoạn nằm ngang: p không đổi, là đẳng áp.",
@@ -270,10 +250,6 @@
   ],
   "ly_do": "Phương án D \"p₁ − p₂ = 2p₁\" không ứng với lỗi nào (lời giải tự nhận \"vô lí\"); đề cũng chưa nói hai đường của cùng một lượng khí nên độ dốc chưa so sánh được. Thêm \"cùng một lượng khí\", đổi D thành \"p₁ ≥ p₂\", dùng \\gt \\lt. Đáp án C (p₁ < p₂) giữ nguyên.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Đọc đồ thị các đẳng quá trình",
-   "answer": 2,
    "options": [
     "$p_1 \\gt p_2$.",
     "$p_1 = p_2$.",
@@ -281,9 +257,7 @@
     "$p_1 \\ge p_2$."
    ],
    "question": "Hình 2.1 là đồ thị $V$–$T$ của hai đường đẳng áp ứng với áp suất $p_1$ và $p_2$ của cùng một lượng khí lí tưởng. Hệ thức nào sau đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/ve-1791224450849-hinh-2.webp\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:186.6px;height:auto\" />",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với lượng khí xác định, $pV=nRT$ nên $V=\\dfrac{nR}{p}T$: trên đồ thị $V$–$T$ đường đẳng áp là đường thẳng qua gốc O có hệ số góc $\\dfrac{nR}{p}$ tỉ lệ nghịch với $p$.</p><p class=\"text-base leading-relaxed my-2\">Đường $p_1$ dốc hơn đường $p_2$ nên $\\dfrac{nR}{p_1}\\gt\\dfrac{nR}{p_2}$, suy ra $p_1\\lt p_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $p_1\\gt p_2$ là đọc ngược quan hệ (đường dốc hơn ứng với áp suất nhỏ hơn); $p_1=p_2$ chỉ đúng khi hai đường trùng nhau; $p_1\\ge p_2$ gộp hai trường hợp trên, cả hai đều bị loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đọc ngược: đường dốc hơn ứng với áp suất nhỏ hơn.",
     "B": "Hai đường có hệ số góc khác nhau nên áp suất khác nhau.",
@@ -315,20 +289,13 @@
   ],
   "ly_do": "Câu hỏi phủ định \"sai\" chưa in đậm; các phương án B, D thiếu $…$ và dư dấu chấm cách. Đáp án C giữ nguyên (p₁/T₁ = p₂/T₂ chỉ đúng với đẳng tích).",
   "moi": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Đọc đồ thị các đẳng quá trình",
-   "answer": 2,
    "options": [
     "$\\dfrac{p'}{T_1}=\\dfrac{p_2}{T_2}$.",
     "$V_{1'} = V_2$.",
     "$\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.",
     "$T_1 = T_{1'}$."
    ],
-   "question": "Một khối khí xác định biến đổi trạng thái như đồ thị dưới đây. Trong những nhận định sau, nhận định nào <b>sai</b>?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224527826-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:201.3px;height:auto\" />",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình biến đổi từ trạng thái (1) sang trạng thái (1’) là quá trình đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">$T_1=T_1'$  => D đúng</p><p class=\"text-base leading-relaxed my-2\">Quá trình (1’) sang (2) là quá trình đẳng tích V1’ = $V_2$ => B đúng</p><p class=\"text-base leading-relaxed my-2\">Ta có</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p'}{T_{1'}}=\\frac{p_2}{T_2}$</p><p class=\"text-base leading-relaxed my-2\">Mà T1’ = T1 do đó ta suy ra</p><p class=\"text-base leading-relaxed my-2\">$\\frac{p'}{T_1}=\\frac{p_2}{T_2}$  => A đúng</p><p class=\"text-base leading-relaxed my-2\">Do đó từ trạng thái (1) sang trạng thái (2) không phải quá trình đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Vậy  $\\frac{p_1}{T_1}=\\frac{p_2}{T_2}$ là đáp án sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai"
+   "question": "Một khối khí xác định biến đổi trạng thái như đồ thị dưới đây. Trong những nhận định sau, nhận định nào <b>sai</b>?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224527826-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:201.3px;height:auto\" />"
   }
  },
  {

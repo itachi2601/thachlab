@@ -12,11 +12,15 @@
  },
  {
   "id": 672718,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải: A_tp=2,1024·10^17 J ⇒ N=6,57·10^27 hạt ⇒ m=N·M/N_A≈2,56·10^6 g≈2,6 tấn; đáp án 46,4 do lời giải chia cho 235 thay vì nhân (ra 46,44 g, sai cả đơn vị). Cờ B1 là nhầm (chỉ '365 ngày')."
+  "ly_do": "Tự giải: A_tp=2,1024·10^17 J ⇒ N=6,57·10^27 hạt ⇒ m=N·M/N_A≈2,56·10^6 g≈2,6 tấn; đáp án 46,4 do lời giải chia cho 235 thay vì nhân (ra 46,44 g, sai cả đơn vị). Cờ B1 là nhầm (chỉ '365 ngày'). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "2,6",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng có ích trong một năm: $A_i = 2000\\cdot 10^6\\cdot 365\\cdot 86400 = 6,3072\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu suất 30%: $A_{tp} = \\dfrac{A_i}{0,3} = 2,1024\\cdot 10^{17}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt ${}_{92}^{235}U$ phân hạch: $N = \\dfrac{A_{tp}}{200\\cdot 1,6\\cdot 10^{-13}} = 6,57\\cdot 10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m = \\dfrac{N}{N_A}\\cdot 235 = \\dfrac{6,57\\cdot 10^{27}}{6,02\\cdot 10^{23}}\\cdot 235 \\approx 2,565\\cdot 10^{6}\\ \\text{g} \\approx 2,6$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,6.</p>"
+  }
  },
  {
   "id": 672911,
@@ -37,11 +41,7 @@
   ],
   "ly_do": "Cả 4 ý đều Đúng; đề không cho N_A, 1 MeV, khối lượng mol; mở đầu bằng ngày tháng hạ thuỷ thừa. Đổi 2 ý thành Sai bằng lỗi thật (dùng công suất điện, quên chia độ giàu) và xếp ý dễ trước.",
   "moi": {
-   "form": "bai_tap",
-   "type": "true_false",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
    "question": "Nhà máy điện hạt nhân nổi Akademik Lomonosov (Nga) đặt trên một con tàu, khi vận hành bình thường có công suất phát điện 70 MW và công suất nhiệt của lò là 300 MW. Nhiên liệu là urani làm giàu 14,1% ${}_{92}^{235}U$ (theo khối lượng), đủ cho tàu hoạt động 40 năm. Mỗi phân hạch ${}_{92}^{235}U$ toả nhiệt 200 MeV. Lấy 1 MeV = $1{,}6\\cdot10^{-13}$ J; $N_A=6{,}02\\cdot10^{23}$ mol<sup>−1</sup>; khối lượng mol của ${}_{92}^{235}U$ là 235 g/mol; một năm có 365 ngày.",
-   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt năng của nhà máy do phản ứng phân hạch ${}_{92}^{235}U$ cung cấp.",
@@ -61,7 +61,6 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt năng của lò do phản ứng phân hạch ${}_{92}^{235}U$ toả ra.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hiệu suất phát điện: $H=\\dfrac{\\mathcal{P}_{\\text{điện}}}{\\mathcal{P}_{\\text{nhiệt}}}=\\dfrac{70}{300}\\approx0{,}233=23{,}3\\%$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Số phân hạch mỗi ngày phải tính theo công suất nhiệt: $N=\\dfrac{\\mathcal{P}_{\\text{nhiệt}}t}{\\Delta E}=\\dfrac{300\\cdot10^{6}\\cdot86400}{200\\cdot1{,}6\\cdot10^{-13}}=8{,}1\\cdot10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=\\dfrac{N}{N_A}M=\\dfrac{8{,}1\\cdot10^{23}}{6{,}02\\cdot10^{23}}\\cdot235\\approx316{,}2$ g, chứ không phải 73,8 g (giá trị có được khi dùng nhầm công suất điện 70 MW).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khối lượng ${}_{92}^{235}U$ dùng trong 40 năm: $m_U=40\\cdot365\\cdot316{,}2\\approx4{,}62\\cdot10^{6}$ g $\\approx4{,}6$ tấn; nhiên liệu chỉ chứa 14,1% ${}_{92}^{235}U$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{\\text{nl}}=\\dfrac{m_U}{0{,}141}\\approx3{,}27\\cdot10^{4}$ kg $\\approx32{,}7$ tấn, chứ không phải 4,6 tấn.</p>",
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Dùng nhầm công suất điện 70 MW thay cho công suất nhiệt 300 MW khi tính số phân hạch.",
     "3": "4,6 tấn chỉ là khối lượng U-235; quên chia cho độ giàu 14,1% để ra khối lượng nhiên liệu."
@@ -146,32 +145,7 @@
   ],
   "ly_do": "Phần II chỉ có câu dẫn 'nhận định nào đúng hay sai?', thiếu bối cảnh lò phản ứng; thêm đoạn bối cảnh định nghĩa k, giữ nguyên 4 ý và đáp án.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
-   "question": "Trong lò phản ứng hạt nhân, mỗi phân hạch ${}^{235}$U giải phóng 2 hoặc 3 neutron. Hệ số nhân neutron $k$ là số neutron trung bình còn lại sau mỗi phân hạch tiếp tục gây ra phân hạch mới. Mỗi phát biểu sau đúng hay sai?",
-   "difficulty": "trung-binh",
-   "statements": [
-    {
-     "text": "Với $k\\lt 1$ phản ứng dây chuyền tắt dần.",
-     "answer": true
-    },
-    {
-     "text": "Với $k=1$ phản ứng tự duy trì, công suất không đổi.",
-     "answer": true
-    },
-    {
-     "text": "Với $k\\gt 1$ công suất giữ nguyên không đổi.",
-     "answer": false
-    },
-    {
-     "text": "Khối lượng tới hạn là lượng nhiên liệu tối thiểu để giữ $k\\ge 1$.",
-     "answer": true
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Với $k\\lt1$ số neutron giảm dần qua các thế hệ nên phản ứng dây chuyền tắt dần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với $k=1$ số neutron mỗi thế hệ không đổi nên phản ứng tự duy trì, công suất không đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Với $k\\gt1$ số neutron tăng dần qua các thế hệ nên công suất tăng, chứ không giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khối lượng tới hạn là khối lượng nhiên liệu tối thiểu để $k\\ge1$, phản ứng dây chuyền duy trì được.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai"
+   "question": "Trong lò phản ứng hạt nhân, mỗi phân hạch ${}^{235}$U giải phóng 2 hoặc 3 neutron. Hệ số nhân neutron $k$ là số neutron trung bình còn lại sau mỗi phân hạch tiếp tục gây ra phân hạch mới. Mỗi phát biểu sau đúng hay sai?"
   }
  },
  {
@@ -197,21 +171,13 @@
   ],
   "ly_do": "Nhiễu 1,6·10^-11 J và 3,2·10^-9 J là số bịa, lời giải tự thừa nhận 'lệch hai bậc'; thay bằng kết quả của lỗi thật (quên mega, chia thay nhân, quên 10^2).",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
-   "answer": 1,
    "options": [
     "$3{,}2\\cdot10^{-17}\\ \\text{J}$",
     "$3{,}2\\cdot10^{-11}\\ \\text{J}$",
     "$1{,}25\\cdot10^{15}\\ \\text{J}$",
     "$3{,}2\\cdot10^{-13}\\ \\text{J}$"
    ],
-   "question": "Mỗi phân hạch toả $200\\ \\text{MeV}$. Đổi ra jun, năng lượng đó bằng (lấy $1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$):",
-   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị năng lượng: nhân số MeV với $1{,}6\\cdot10^{-13}$ J/MeV.</p><p class=\"text-base leading-relaxed my-2\">$W=200\\cdot1{,}6\\cdot10^{-13}=3{,}2\\cdot10^{-11}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $3{,}2\\cdot10^{-17}$ J là nhân 200 với $1{,}6\\cdot10^{-19}$ J (giá trị của 1 eV), quên 1 MeV $=10^{6}$ eV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}25\\cdot10^{15}$ J là chia 200 cho $1{,}6\\cdot10^{-13}$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $3{,}2\\cdot10^{-13}$ J là viết $200=2\\cdot10^{2}$ rồi bỏ quên thừa số $10^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "theorySection": 4,
-   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng 1 eV $=1{,}6\\cdot10^{-19}$ J nhưng quên 1 MeV $=10^{6}$ eV.",
     "C": "Chia cho hệ số đổi đơn vị thay vì nhân.",
@@ -228,32 +194,8 @@
   ],
   "ly_do": "Ý d (so với tấn than) không giải được vì đề không cho năng suất toả nhiệt của than, cũng thiếu 931,5 MeV/c², N_A; lời giải chỉ một dòng cho ý c. Bổ sung dữ kiện, giữ 4 ý và đáp án, viết lời giải từng ý.",
   "moi": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
    "question": "Cho phản ứng phân hạch $^{235}_{92}U+^{1}_{0}n\\to ^{144}_{56}Ba+^{89}_{36}Kr+x\\,^{1}_{0}n$ với $m_U=235{,}0439$ u; $m_n=1{,}0087$ u; $m_{Ba}=143{,}9230$ u; $m_{Kr}=88{,}9176$ u. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$; $1\\ \\text{MeV}=1{,}6\\cdot10^{-13}$ J; $N_A=6{,}02\\cdot10^{23}$ mol<sup>−1</sup>; năng suất toả nhiệt của than là $2{,}7\\cdot10^{7}$ J/kg. Mỗi phát biểu sau đúng hay sai?",
-   "difficulty": "trung-binh",
-   "statements": [
-    {
-     "text": "$x=3$.",
-     "answer": true
-    },
-    {
-     "text": "Độ hụt khối của một phân hạch xấp xỉ $0{,}186\\ \\text{u}$.",
-     "answer": true
-    },
-    {
-     "text": "Năng lượng toả ra của một phân hạch xấp xỉ $17{,}3\\ \\text{MeV}$.",
-     "answer": false
-    },
-    {
-     "text": "Một gam U-235 phân hạch hoàn toàn toả năng lượng tương đương khoảng 2,6 tấn than.",
-     "answer": true
-    }
-   ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bảo toàn số nucleon: $235+1=144+89+x$, suy ra $x=3$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta m=(m_U+m_n)-(m_{Ba}+m_{Kr}+3m_n)=236{,}0526-235{,}8667=0{,}1859$ u.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $W=\\Delta m\\cdot931{,}5=0{,}1859\\cdot931{,}5\\approx173$ MeV, chứ không phải 17,3 MeV.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Số hạt nhân trong 1 g U-235: $N=\\dfrac{1}{235}\\cdot6{,}02\\cdot10^{23}\\approx2{,}56\\cdot10^{21}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=NW=2{,}56\\cdot10^{21}\\cdot173\\cdot1{,}6\\cdot10^{-13}\\approx7{,}1\\cdot10^{10}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{\\text{than}}=\\dfrac{Q}{q}=\\dfrac{7{,}1\\cdot10^{10}}{2{,}7\\cdot10^{7}}\\approx2{,}6\\cdot10^{3}$ kg $\\approx2{,}6$ tấn.</p>",
-   "theorySection": 4,
-   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Năng lượng toả ra khoảng 173 MeV; 17,3 MeV là đặt sai dấu phẩy khi nhân với 931,5."
    }
