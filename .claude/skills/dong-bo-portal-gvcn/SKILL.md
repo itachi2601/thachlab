@@ -7,7 +7,7 @@ description: Đồng bộ số liệu lớp chủ nhiệm từ portal Cao Thắn
 
 Portal (`portal.caothang.edu.vn/giang_vien/*`, CTTC ERP) **không có API**: trang PHP trả HTML, phiên là cookie
 `PHPSESSID`. Cách kết nối duy nhất không giữ mật khẩu/cookie: đọc trang ngay trong tab thầy đã đăng nhập.
-Chỉ GET các trang tra cứu — **không gửi form, không nộp biên bản** (thầy tự nộp, chốt 27/9/2026).
+Skill này chỉ GET các trang tra cứu, không gửi form. Nộp biên bản SHCN là Bước 3b của skill `bien-ban-shcn` (6/12/2026).
 
 Mã lớp portal (`?lop=`): CĐ CK 26C = `30012613` (khoá thachlab `course_offerings.id = 3`), CĐ CK 23C = `30012313`
 (chưa có khoá trên thachlab).
