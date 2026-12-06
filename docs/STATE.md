@@ -9,24 +9,24 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
-- **Bàn giao buổi trợ giảng (2/12)**: migration `20261202150000` ĐÃ CHẠY 2/12 (RPC `ta_handover_feed`, trigger thông báo `ta_handover`); trang `/quan-tri/tro-giang/ban-giao` + `/tro-giang/ban-giao` ĐÃ DEPLOY 2/12 (200); chưa xem bằng tài khoản đăng nhập, chưa có thông báo thật nào.
+- Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).
 - **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
-- **Trang giảng viên Ca thực hành `/giang-vien` (30/11)**: điểm danh · máy · cuối ca (`attendance_machine_scores.equipment_status`) · chấm rubric dùng chung (`practicum_rubrics/_scores`, migration `20261130170000` ĐÃ CHẠY 30/11 14:27, RLS + chặn anon đã kiểm); cán bộ xem tab "Cuối ca" ở `/quan-tri/tinh-trang-may`. ĐÃ DEPLOY 30/11, admin xem đủ 4 bước trên web thật; chưa thử GV role instructor/SV thật, chưa mở ca/chấm thật.
-- **Video thông báo SHCN + kiểm tra (30/11)**: migration `20261130120000` ĐÃ CHẠY 30/11 09:20, web đã deploy 30/11; chưa có video tuần nào trên DB (tuần 14 chỉ làm mẫu) → tuần 15 chạy `/video-thong-bao-shcn` sau `bien-ban-shcn`; chưa thử bằng tài khoản SV thật.
-- **Đồng bộ portal GVCN Cao Thắng (6/12)**: migration `20261206100000` ĐÃ CHẠY 6/12 (RLS đã kiểm: anon bị chặn, SV 0 dòng); bản chụp #1 CĐ CK 26C (83/85 SV khớp MSSV). Script `scripts/portal-caothang/`, skill `/dong-bo-portal-gvcn`. Giao diện `/dashboard` → Sinh hoạt lớp → "Số liệu portal trường" (6/12, đã xem localhost bằng TK thầy).
+- **Trang giảng viên Ca thực hành `/giang-vien` (30/11)**: điểm danh · máy · cuối ca (`attendance_machine_scores.equipment_status`) · chấm rubric dùng chung (`practicum_rubrics/_sc… (đủ: STATE-archive 7/12)
+- **Video thông báo SHCN + kiểm tra (30/11)**: migration `20261130120000` ĐÃ CHẠY 30/11 09:20, web đã deploy 30/11; (đủ: STATE-archive 7/12)
+- **Đồng bộ portal GVCN Cao Thắng (6/12)**: migration `20261206100000` ĐÃ CHẠY 6/12 (RLS đã kiểm: anon bị chặn, SV 0 dòng); (đủ: STATE-archive 7/12)
 - **Nhóm thuyết trình GCPT (4/12)**: migration `20261204150000` ĐÃ CHẠY 4/12 06:51, giao diện ĐÃ DEPLOY 06:53 (`/lop-hoc/nhom-thuyet-trinh` 200); chưa thử bằng tài khoản GV/SV thật → GV tạo nhóm, mở chọn ở tab "Nhóm thuyết trình".
 - **GCPT (26/11)**: lớp `gcpt` id 24, 12 bài id 216–227 đã đăng và BẬT HIỆN (26/11); còn: thầy đối chiếu số liệu "tham khảo".
 - GCPT lớp học phần 25B (27/11): đã chạy + deploy; chờ thầy mở tab lớp môn GCPT kiểm bảng điểm 10 SV.
 - **CNCTM 2 (27/11)**: đã đăng 6 bài (lesson 229–234, đề 1424–1429); còn thiếu course_offering (chờ thầy báo lớp/năm học).
-- **AI sửa lỗi → sửa luôn câu gốc ngân hàng (16/11)**: `20261116120000_bank_apply_question_fix` ĐÃ CHẠY 16/11 (hàm tồn tại, chặn người không phải giáo viên). Client đã sửa (ExamSection + services/ai-check-exam) nhưng chưa vào main/deploy; chưa thử bấm AI sửa thật.
+- AI sửa lỗi → sửa câu gốc ngân hàng (16/11): migration đã chạy; client chưa vào main/deploy (STATE-archive 7/12).
 - Điểm học phần CNC (14/11): migration đã chạy, `/lop-hoc/cnc/bang-diem/` đã deploy 18/11; điểm Phay chưa nạp (mẫu `scripts/gui-diem-thi-tien-cnc.mts`, module 'phay').
 - Bài tập ngày 28/10 (đề 1289–1293): chưa rõ đã deploy `ClassRoster.tsx`.
 - L11 đề 701 câu 16, 28: có dòng bank 1248678/1248701 (đúng chủ đề) nhưng hash lệch bản trong đề (đề đã sửa định dạng sau) → lưu lại đề 701 một lần ở /quan-tri/sua-de là `sync_exam_to_bank` cập nhật đúng dòng đó.
-- **Vá bảo mật 11/11**: 3 migration ĐÃ CHẠY (bước 2 lúc 12/11 06:40; `20261112070000` kiểm đầu vào điểm CNC lúc 12/11 08:15), client đã deploy; 12/11 đã bấm thử bằng tài khoản admin (sửa đề THPT/CTTC, `/lop-hoc/cnc`, dashboard GV: mọi request 200). Chưa thử bằng tài khoản HS/TA thật; chưa bấm nút nhắc làm bài. Script đăng nhập tài khoản thường mà đọc `exams.questions` phải đổi sang `exams_staff`.
-- **Quiz trắc nghiệm CNC chấm ở server (12/11)**: cả 2 bước ĐÃ CHẠY (bước 2 lúc 08:52), client deploy 12/11 ~08:50 (bản 11/11 19:01 = commit 874bef7f6 + 6 file vá bảo mật). Chưa thử bằng tài khoản SV thật (admin không ghi điểm) → buổi CNC tới xem `cnc_learning_records` có dòng mới của 15 bài có ngân hàng. Đáp án vẫn nằm trong `get_cnc_quiz_banks` (quiz cho xem đáp án và làm lại không giới hạn).
+- Vá bảo mật 11/11: đã chạy + deploy; chưa thử TK HS/TA; script đọc `exams.questions` dùng `exams_staff` (STATE-archive 7/12).
+- Quiz CNC chấm ở server (12/11): đã chạy + deploy; chưa thử TK SV thật; đáp án còn trong `get_cnc_quiz_banks` (STATE-archive 7/12).
 - Vá bảo mật 22/11 bước 2 ĐÃ CHẠY 23/11; chưa thử HS thật (luyện tập, phụ đạo) — rollback `perf/rollback/*buoc_2.down.sql`.
-- Còn lỗ: bài CNC chấm ở máy (dịch lệnh trả lời ngắn, điền khuyết, viết chương trình, checklist — đáp án nằm trong mã client); `diagnostic_submit` vẫn nhận số đúng/sai từ client (chỉ ảnh hưởng mục phụ đạo của chính em); mật khẩu mặc định chỉ chặn ở client (chặn thật cần Auth/import-roster).
-- **Sức khỏe mở cho HS/SV (19/11)**: `student` vào được `/suc-khoe` (THPT + CTTC), chương trình riêng không dụng cụ `PROGRAM_HS` (3 buổi ~30′), không thấy Số đo/ngực–eo; link ở `/tai-khoan/them`; localStorage tách theo tài khoản. Chưa deploy, chưa thử bằng tài khoản HS thật.
+- Còn lỗ: bài CNC chấm ở máy (dịch lệnh trả lời ngắn, điền khuyết, viết chương trình, checklist — đáp án nằm trong mã client); (đủ: STATE-archive 7/12)
+- **Sức khỏe mở cho HS/SV (19/11)**: `student` vào được `/suc-khoe` (THPT + CTTC), chương trình riêng không dụng cụ `PROGRAM_HS` (3 buổi ~30′), không thấy Số đo/ngực–eo; (đủ: STATE-archive 7/12)
 - 19/11 RPC gộp trang bài + buổi ôn: đã chạy + deploy; chưa thử bằng HS thật.
 - **Ôn 5 phút (25/11)**: cả 2 migration đã chạy; 81 bài có thẻ + dòng ở /lop-hoc đã vào main, CHƯA deploy (chi tiết `docs/memory/project_thachlab_on_5_phut.md`).
 - Gọi tên ngẫu nhiên (26/11): 2 migration đã chạy bằng `db query -f` (chưa log, chưa gen-database-doc), đã deploy; chưa thử bằng GV với lớp thật.
@@ -37,7 +37,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Sức khỏe HS + trang chủ (23/11): đã deploy; 3 chỗ Sức khỏe chưa xem bằng tài khoản HS.
 - Dashboard GV CNC tab "Buổi học" (`TeacherFlipBoard`): đã deploy 10/11; chưa thử trong buổi dạy thật.
 - `ExamDoneLocked`: đã deploy 18/11; thử bằng HS thật (đề 1297, lớp 11, 375px).
-- 30/10 · Công TA hằng tháng tự chạy (cron `ta-month-cycle`): báo 19h cuối tháng → mở ngày 1–3 → khoá, báo thầy chốt; khiếu nại ở /tro-giang. T10 đang mở, 1/11 tự kéo hạn tới 23:59 03/11. Chưa thử bằng tài khoản TA thật. Thấy lạ: `.claude/worktrees/deploy-tree` có `app/globals.css` sửa dở chưa commit, HEAD kẹt ở ac5a22baf.
+- 30/10 · Công TA hằng tháng tự chạy (cron `ta-month-cycle`): báo 19h cuối tháng → mở ngày 1–3 → khoá, báo thầy chốt; (đủ: STATE-archive 7/12)
 - Ôn tập theo chặng + Tự học ở nhà + "Việc hôm nay": đã deploy, chưa thử bằng HS thật/tivi; thông báo buổi tạo MỚI chưa thử (memory `project_thachlab_on_tap_theo_chang`).
 - Ngân hàng→Luyện tập chặng 0: đã deploy; còn gắn `lint_flags` cho 127 câu `_can_xac_nhan`, thử ghi `bank_id` bằng HS thật (`docs/BAO-CAO-NGAN-HANG-THEO-BAI-2026-10-24.md`).
 - Quiz lý thuyết: 129–131 chờ đăng lý thuyết tương tác trước; 178 còn 18 câu.
@@ -56,13 +56,14 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Lint 0 lỗi: thầy thử `/lop-hoc` trên điện thoại; bật CI gate eslint/tsc (P0 #4).
 - Sách in Ch.2 L10: bản 7 (134 trang, dựng từ DB 10/11) chờ thầy xem + chỉnh `book/sach/l10-ch2-dong-hoc.json` (Dạng chung, vạch tiết); `public/sach-data` bản 7 CHƯA commit/deploy; chặng C–E theo `docs/THIET-KE-SKILL-SACH-DONG-BO.md` chưa làm.
 - Sách in Ch.3 L10 (Động lực học): bản 1 (144 trang, 10/11) chờ thầy xem; `public/sach-data` ch3 CHƯA commit/deploy (sinh lại bằng `make.py l10-ch3-dong-luc-hoc`).
-- Ruột tập VL10 Ch.4 (bài 23–27): bản 1, 60 trang (`bash scripts/ruot-tap/dung-l10-chuong4.sh`), đã sửa theo HS ảo; Bài tương tự tr.8–9 = bài về nhà giải vào vở (thầy chốt 10/11, giấy chỉ có ô đáp số); **thầy chốt bản 1 ngày 14/11** (VL10 Ch.4 + VL11 Ch.3); PDF in từ `scripts/ruot-tap/out/` (gitignore), chưa ai cầm bản in giấy.
+- Ruột tập VL10 Ch.4 (bài 23–27): bản 1, 60 trang (`bash scripts/ruot-tap/dung-l10-chuong4.sh`), đã sửa theo HS ảo; (đủ: STATE-archive 7/12)
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
-- **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. Còn dở: `wizardly-wilbur` (sách in: giữ số câu đáp án QR, 29 file chưa commit); `classroom-projection-feature` (tách bút vẽ trình chiếu) + `text-positioning-high` (1 dòng KaTeX). File lẻ đã lưu ở `~/Projects/thachlab-luu-worktree-2026-11-28/`.
-- **HS học thử 26/11 (nhánh `claude/thachlab-16-ui-fixes-4f6a2f`)**: nhóm 1 + mục 10–16 đã vào main; đã đăng lý thuyết id 20, 2, 46 lúc 22h35 26/11 (sao lưu `scripts/logs/ly-thuyet-bai{20,2,46}-backup-*.json`); đã deploy 26/11 ~23h; chờ thử máy thật (bàn phím iOS che ô nhập); nhóm 2 (mục 6–9) chờ thầy quyết.
-- Sửa định dạng ngân hàng+đề (11/11 06:44, nhánh `claude/ai-question-review-feature-8b092c`): đã ghi 1.910 câu NH + 666 đề, ẩn 670225; sao lưu `bk_sua_dinh_dang_202611101518_{bank,exams}`. Treo: 29 câu bộ sửa bỏ qua (KaTeX), 74 nghi ngờ trong đề, deploy docx-reader + cảnh báo soạn đề.
+- **Phong cách đề Bộ L12 (7/12)**: đã ghi 2.539 câu (3 lượt 22h20–00h26); 512 câu chờ thầy ở `scripts/data/phong-cach-bo/_quyet-nhom-l12/duyet/duyet.html` (phản hồi có `dot` → tách về từng đợt trước khi áp); 435 đề nghị ẩn không trùng để sau. Memory `project_thachlab_phong_cach_de_bo_gd`.
+- **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. (đủ: STATE-archive 7/12)
+- **HS học thử 26/11 (nhánh `claude/thachlab-16-ui-fixes-4f6a2f`)**: nhóm 1 + mục 10–16 đã vào main; (đủ: STATE-archive 7/12)
+- Sửa định dạng ngân hàng+đề (11/11 06:44, nhánh `claude/ai-question-review-feature-8b092c`): đã ghi 1.910 câu NH + 666 đề, ẩn 670225; (đủ: STATE-archive 7/12)
 - Mẹo từ khoá đợt 2 chờ số liệu Trả bài; 5 bài >2.500 từ để phiên video giảm chữ.
 - Thí nghiệm L12: nhánh `claude/data-tap-lessons-16-19-e5e3b0` KHÔNG đăng từ đó (phải merge main trước); `video-theo-bai.json` còn vị trí cũ video id 12, 126.
 - Motion graphic chặng C, D: đã deploy (1/11, 17/11); chưa xem 375px bằng HS, đo bằng `scripts/sql/do-clip-bay-phu-dao.sql`.
@@ -73,14 +74,14 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Bài 65 L10: 3 góp ý Hình 3/4/5; bài 65/67 chưa xem 375 px.
 - Audit đáp án ngân hàng: 127 câu `_can_xac_nhan`, `scripts/logs/db-sai-can-duyet.csv` (656 câu).
 - Backfill mức độ: ~3.500 câu rỗng — `backfill-question-bank-difficulty.mts 20` (**ghi thật**).
-- Video thí nghiệm: mọi TN đã có clip; lô 20 clip L12 + 3 mẫu đã lên DB (21–22/11). Lỗi 0 lượt ghi (`lesson_clip_views`, `lesson_clip_choices`) do thiếu `data-lesson-id` ở /lop-hoc/bai — sửa + deploy 25/11 (9e50dcab4); kiểm lại có dòng sau buổi học tới. Treo: sinh lại `thu-vien-mo-phong.json`.
+- Video thí nghiệm: mọi TN đã có clip; lô 20 clip L12 + 3 mẫu đã lên DB (21–22/11). (đủ: STATE-archive 7/12)
 - Lô 12/11: clip đề Bộ, 12 clip bẫy, `MoPhongPortals` bài 7, 8, 11 đã lên; bài 7, 8 `theory.src.html` còn trỏ clip cũ (DB/`theory.html` mới hơn).
 - Rank mùa 2 (5/11): 4 mùa theo khối 02/11–17/01 đang chạy (id 26–29); chưa thử bằng HS thật — memory `project_thachlab_rank_system`.
 - Rank: gắn `challenge_exam_id` season 4; spec `docs/BAN-GIAO-RANK-THI-THANG-HANG-2026-10-03.md`.
 - KHTN 9 cơ học 129–131: chờ thầy duyệt (memory `project_thachlab_l9_co_hoc_129_131`).
 - L10 Bài 6 Thực hành đo tốc độ (lesson 51): đã đăng 10/11; còn 4 điểm chờ thầy quyết — `content/lesson-samples/l10-thuc-hanh-do-toc-do/ra-soat.md`; đề quiz cũ 1227 chờ dọn.
-- Cải tiến lý thuyết sau học thử vai HS (26/11, nhánh `claude/theory-improvement-review-5ca7c7`): bài 63 + 35 đã đăng lý thuyết 26/11 22h05 (sao lưu `scripts/logs/ly-thuyet-bai{63,35}-backup-*`); còn 5 quyết định P1–P5 ở `docs/DE-XUAT-CAI-TIEN-LY-THUYET-2026-11-26.md`.
-- Rà quiz + độ dài (26/11, mục 17–20): đã đăng lý thuyết 59, 79, 35, 38, 33, 13, 17, 126 + L12 Ch.3 (10, 11, 12, 125, 127). CHỜ thầy duyệt 8 câu Đ/S + trả lời ngắn mới (đề Luyện tập bài 13, 17, 126); các chương còn lại — memory `project_thachlab_ra_soat_quiz_do_dai`.
+- Cải tiến lý thuyết sau học thử vai HS (26/11, nhánh `claude/theory-improvement-review-5ca7c7`): bài 63 + 35 đã đăng lý thuyết 26/11 22h05 (sao lưu `scripts/logs/ly-thuy… (đủ: STATE-archive 7/12)
+- Rà quiz + độ dài (26/11, mục 17–20): đã đăng lý thuyết 59, 79, 35, 38, 33, 13, 17, 126 + L12 Ch.3 (10, 11, 12, 125, 127). (đủ: STATE-archive 7/12)
 
 
 - Cổng mới L11b: 26 clip (L11 bài 34–45 + tdhphantu-04) ĐÃ GHI DB 30/11 09:33 (13/13 bài, kèm sửa hộp exp). Treo: đề luyện tập bài 42 câu NTC 25→45 °C trùng clip; bản chiếu tren-lop chưa soát.
@@ -97,4 +98,4 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Dụng cụ đo tương tác · thư viện `/mo-phong` công khai · thí nghiệm ảo theo bộ thiết bị SGK (kế hoạch 21/11, chưa bắt đầu, giao phiên khác): `docs/KE-HOACH-MO-PHONG-HOC-TU-EDUTOOLKIT.md`.
   - 26/11: Gói C có 4 bài (56, 75 đã đăng; 51, 67 gắn hộp `thuc-hanh-toc-do`/`thuc-hanh-tong-hop-luc`, đã đăng DB 26/11 23h25 + deploy 23h45; chưa thử bằng tài khoản HS thật). Xem thử `/dev/thuc-hanh`.
 - `/mo-phong` Gói B + 4 dụng cụ đo Gói A: đã lên production 23–25/11. Thêm trang: 1 dòng `lib/mo-phong-trang.ts` + 1 dòng `MoPhongTheoSlug.tsx` → `npx tsx scripts/gen-thu-vien-mo-phong.mts`.
-- Trình chiếu chữ to + clip mô phỏng bản ngang 16:9 (4/12): hai nhánh `claude/trinh-chieu-chu-video-2a3ae9`, `claude/clip-ban-ngang-16-9-03a8c6` chưa vào main; đợt sửa 2 (7 lỗi) đã code `5e8ad6f695` nhưng CHƯA bấm thử; chờ kiểm, rồi thầy xem 3 clip ngang + thử tivi thật — mục Bàn giao → `docs/KE-HOACH-TRINH-CHIEU-VIDEO-NGANG.md`.
+- Trình chiếu chữ to + clip mô phỏng bản ngang 16:9 (4/12): hai nhánh `claude/trinh-chieu-chu-video-2a3ae9`, `claude/clip-ban-ngang-16-9-03a8c6` chưa vào main; (đủ: STATE-archive 7/12)
