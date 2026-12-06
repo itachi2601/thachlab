@@ -46,7 +46,7 @@ chạy, không tự `db push`).
 `~/.config/thachlab/portal-chrome` (ngoài repo); phiên hết → script chờ thầy tự đăng nhập, không bao giờ nhập
 mật khẩu. `--tuan NN --dry-run` điền form + in tóm tắt; chạy thật hỏi y/N (hoặc `--yes`); chặn trùng nếu lớp
 đã có biên bản từ thứ Hai tuần này (mã thoát 2); sau khi lưu kiểm dòng mới + SHA-256 file tải lại. `--xem-ds`
-in danh sách đã nộp. Lý do: trình duyệt trong app không gắn được file vào `<input type=file>`.
+in danh sách đã nộp; `--kiem-file` so file tuần này. PHPSESSID là cookie phiên (Chrome bỏ khi đóng dù hồ sơ bền) → script cất cookie portal ở `phien-portal.json` quyền 600 trong hồ sơ. Thử 6/12: dry-run tuần 15 chặn trùng (mã 2), `--bo-kiem-trung` điền đủ form + gắn PDF, lần chạy 2–3 không phải đăng nhập, SHA-256 file đã nộp khớp. Lý do: trình duyệt trong app không gắn được file vào `<input type=file>`.
 
 ## Nhật ký tuần
 - 2026-10-18 · Tuần 08 (T2 12/10/2026), CĐ CK 26C, sĩ số 82 (đổi từ 85), có mặt 76. GDĐĐ: Chủ đề 2 mục III Quản lý thời gian và tiền bạc (tuần 07 đã dạy mục II). Tuần sau dạy tiếp IV Biết yêu thương / VI Thoát hiểm. File bien-ban/{word,pdf}/BBSHCN_CĐ-CK-26C_2026-10-12. Đã nạp ThachLab bằng import-shcn-tuan.mjs trong tab terminal (bỏ --lop vì JSON có `lop`; lệnh run_in_terminal chỉ nhận ASCII → dùng glob `10*/`). Bảng homeroom_weekly_sessions đã có trên production. Chưa nộp portal.

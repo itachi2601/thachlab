@@ -16,13 +16,14 @@
 // Tham số ghi đè: --lop "CĐ CK 26C" --si-so 82 --co-mat 76 --file <pdf> --de-nghi "<ghi chú>"
 //   --gdnn 0|1 --chu-de "<chủ đề>" --yes (bỏ hỏi) --giu-mo (dry-run: giữ cửa sổ tới khi Enter)
 //   --bo-kiem-trung (chỉ dùng kèm --dry-run, để thử điền form cho tuần đã nộp)
+//   --kiem-file (tuần đã nộp: tải file trên portal về so SHA-256 với file gốc, không điền form)
 // Mã thoát: 0 xong · 1 lỗi · 2 đã có biên bản tuần này (chặn trùng) · 3 giáo viên không đồng ý.
 //
 // Cần: devDependency `playwright-core` (dùng Chrome đã cài trên máy, không tải trình duyệt riêng).
 
 import { chromium } from "playwright-core";
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, statSync } from "node:fs";
+import { chmodSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { basename, join } from "node:path";
 import readline from "node:readline/promises";
@@ -31,6 +32,9 @@ const PORTAL = "https://portal.caothang.edu.vn/giang_vien/";
 const URL_DS = PORTAL + "ds_bb_shcn.php";
 const URL_FORM = PORTAL + "th_bb_shcn.php";
 const HO_SO = join(homedir(), ".config/thachlab/portal-chrome");
+// PHPSESSID là cookie phiên (không có hạn) nên Chrome bỏ đi khi đóng, dù hồ sơ lưu bền → script tự cất
+// cookie của portal vào file riêng trong hồ sơ (quyền 600) và nạp lại lần sau. Không chứa mật khẩu.
+const FILE_PHIEN = join(HO_SO, "phien-portal.json");
 const THU_MUC = join(homedir(), "Documents/CTTC/10-Công tác chủ nhiệm");
 const MA_LOP = { "CĐ CK 26C": "30012613", "CĐ CK 23C": "30012313" };
 
@@ -46,6 +50,7 @@ const xemDs = co("--xem-ds");
 const boHoi = co("--yes");
 const giuMo = co("--giu-mo");
 const boKiemTrung = co("--bo-kiem-trung");
+const kiemFile = co("--kiem-file"); // chỉ so file PDF đã nộp tuần này với file gốc, không điền form
 if (boKiemTrung && !dryRun) thoat(1, "--bo-kiem-trung chỉ dùng kèm --dry-run.");
 
 function thoat(ma, thongBao) {
@@ -113,8 +118,21 @@ try {
 } catch (e) {
   thoat(1, `Không mở được Chrome (${e.message.split("\n")[0]}). Hồ sơ ${HO_SO} có thể đang mở ở cửa sổ khác — đóng rồi chạy lại.`);
 }
+try {
+  if (existsSync(FILE_PHIEN)) await ctx.addCookies(JSON.parse(readFileSync(FILE_PHIEN, "utf8")));
+} catch {}
+const luuPhien = async () => {
+  try {
+    const ck = (await ctx.cookies("https://portal.caothang.edu.vn")).map((c) => ({ ...c, expires: c.expires > 0 ? c.expires : -1 }));
+    if (ck.length) {
+      writeFileSync(FILE_PHIEN, JSON.stringify(ck), { mode: 0o600 });
+      chmodSync(FILE_PHIEN, 0o600);
+    }
+  } catch {}
+};
 const page = ctx.pages()[0] ?? (await ctx.newPage());
 const dong = async (ma, thongBao) => {
+  await luuPhien();
   await ctx.close().catch(() => {});
   thoat(ma, thongBao);
 };
@@ -131,6 +149,7 @@ async function moTrang(url) {
   await page.waitForURL((u) => !/gv-dang-nhap/i.test(u.toString()), { timeout: 10 * 60_000 }).catch(() => {});
   if (laTrangDangNhap()) await dong(1, "Hết thời gian chờ đăng nhập.");
   await page.waitForLoadState("domcontentloaded");
+  await luuPhien();
   console.log("✓ Đã đăng nhập (phiên lưu trong hồ sơ Chrome riêng).");
   await page.goto(url, { waitUntil: "domcontentloaded" });
   if (laTrangDangNhap()) await dong(1, "Vẫn bị chuyển về trang đăng nhập.");
@@ -173,7 +192,7 @@ const dd = (d) => d.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digi
 if (xemDs) {
   const ds = await docDanhSach();
   console.log("Cột:", ds.tieuDe.join(" | "));
-  for (const d of ds.dong) console.log("-", d.o.join(" | "), d.lienKet.length ? `[${d.lienKet.length} link]` : "");
+  for (const d of ds.dong) console.log("-", d.o.join(" | "), d.lienKet.length ? `[${d.lienKet.map((h) => h.replace(PORTAL, "")).join(" ")}]` : "");
   await dong(0, `${ds.dong.length} dòng.`);
 }
 
@@ -183,6 +202,10 @@ const tuNgay = dauTuan();
 const trung = ds.dong.filter((d) => dongCuaLop(d, du.lop) && (ngayCuaDong(d)?.getTime() ?? 0) >= tuNgay.getTime());
 if (trung.length) {
   const moTa = trung.map((d) => "  " + d.o.join(" | ")).join("\n");
+  if (kiemFile) {
+    const ok = await soFileTrenPortal(trung[0]);
+    await dong(ok ? 0 : 1, ok === null ? "Không tải được file từ portal." : ok ? "✓ Biên bản tuần này trên portal khớp file gốc." : "File trên portal khác file gốc.");
+  }
   if (!boKiemTrung) await dong(2, `✗ Lớp ${du.lop} đã có biên bản nộp từ ${dd(tuNgay)} (tuần này):\n${moTa}\nKhông nộp lại.`);
   console.warn(`⚠ Đã có biên bản tuần này (bỏ qua vì --bo-kiem-trung, chỉ dry-run):\n${moTa}`);
 }
@@ -278,26 +301,36 @@ console.log(`✓ Portal báo lưu thành công (${page.url()}).`);
 // ---------- 4) kiểm lại ----------
 const sau = await docDanhSach();
 const moi = sau.dong.filter((d) => dongCuaLop(d, du.lop) && (ngayCuaDong(d)?.getTime() ?? 0) >= tuNgay.getTime());
-const khop = moi.find((d) => d.o.includes(String(du.siSo)) && d.o.includes(String(du.coMat)));
+// Cột "Sĩ Số"/"Có Mặt" theo tiêu đề (portal 6/12/2026: # | Ngày Tạo | Lớp | Sĩ Số | Có Mặt | BB SHCN | Ghi chú).
+const cot = (ten) => sau.tieuDe.findIndex((h) => boDau(h) === boDau(ten));
+const [iSiSo, iCoMat] = [cot("Sĩ Số"), cot("Có Mặt")];
+const khop = moi.find((d) =>
+  iSiSo >= 0 && iCoMat >= 0
+    ? d.o[iSiSo] === String(du.siSo) && d.o[iCoMat] === String(du.coMat)
+    : d.o.includes(String(du.siSo)) && d.o.includes(String(du.coMat)),
+);
 if (!khop) await dong(1, `Đã lưu nhưng chưa thấy dòng khớp sĩ số ${du.siSo}/có mặt ${du.coMat} trong ${URL_DS}. Kiểm tay.`);
 console.log("✓ Dòng mới: " + khop.o.join(" | "));
 
-// Tải lại file đã upload (link PDF trong dòng, hoặc trên trang chi tiết) và so SHA-256.
-let lienKet = khop.lienKet.filter((h) => !/javascript:/i.test(h));
-let soKhop = null;
-for (const h of lienKet) {
-  const r = await ctx.request.get(h).catch(() => null);
-  if (!r?.ok()) continue;
-  const b = await r.body();
-  if (b.subarray(0, 5).toString() === "%PDF-") {
-    soKhop = sha256(b) === du.bam;
-    console.log(`${soKhop ? "✓" : "✗"} File trên portal ${soKhop ? "trùng khớp" : "KHÁC"} file gốc (SHA-256, ${kb(b.length)}): ${h}`);
-    break;
+// Tải lại file đã upload (link PDF trong dòng, hoặc trên trang chi tiết) → true/false khớp SHA-256, null nếu không tải được.
+async function soFileTrenPortal(dongDs) {
+  const lienKet = dongDs.lienKet.filter((h) => !/javascript:/i.test(h));
+  for (const h of lienKet) {
+    const r = await ctx.request.get(h).catch(() => null);
+    if (!r?.ok()) continue;
+    const b = await r.body();
+    if (b.subarray(0, 5).toString() === "%PDF-") {
+      const ok = sha256(b) === du.bam;
+      console.log(`${ok ? "✓" : "✗"} File trên portal ${ok ? "trùng khớp" : "KHÁC"} file gốc (SHA-256, ${kb(b.length)}): ${h}`);
+      return ok;
+    }
+    // Link tới trang chi tiết → tìm link PDF trong đó.
+    const html = b.toString("utf8");
+    const pdf = [...html.matchAll(/href=["']([^"']+\.pdf[^"']*)["']/gi)].map((m) => new URL(m[1], h).href);
+    lienKet.push(...pdf.filter((x) => !lienKet.includes(x)));
   }
-  // Link tới trang chi tiết → tìm link PDF trong đó.
-  const html = b.toString("utf8");
-  const pdf = [...html.matchAll(/href=["']([^"']+\.pdf[^"']*)["']/gi)].map((m) => new URL(m[1], h).href);
-  lienKet.push(...pdf.filter((p) => !lienKet.includes(p)));
+  return null;
 }
+const soKhop = await soFileTrenPortal(khop);
 if (soKhop === null) await dong(1, "Đã nộp nhưng không tải được file từ portal để so SHA-256. Mở link PDF ở danh sách để kiểm tay.");
 await dong(soKhop ? 0 : 1, soKhop ? "✓ Xong: đã nộp và kiểm." : "File trên portal khác file gốc — kiểm tay.");
