@@ -1,33 +1,35 @@
 [
  {
-  "id": 5805,
-  "ghiChu": "VIẾT LẠI · B7, B6, B2 · In đậm nhầm chữ \"chính xác\" thay vì \"không\"; phương án C \"chi phí cao\" là ý kinh tế, không kiểm kiến thức vật lí; A, D dài lệch.",
+  "id": 457123,
+  "ghiChu": "VIẾT LẠI · B11, B3 · Hình đính kèm là van an toàn có lò xo, không liên quan xạ trị proton; số hạt ghi \"1010\" (đúng là $10^{10}$). Tự tính: 230 MeV·1,6·10⁻¹³·10¹⁰ = 0,368 J, D = 73,6 Gy, H = 147,2 Sv nên đáp án a–d khớp; cần thầy thay/bỏ hình. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
   "deXuat": "xem bản viết lại bên dưới",
   "deXuatQ": {
-   "form": "ly_thuyet",
-   "type": "multiple_choice",
+   "form": "bai_tap",
+   "type": "true_false",
    "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "answer": 1,
-   "options": [
-    "Máy xạ trị chiếu tia phóng xạ từ bên ngoài vào khối u để tiêu diệt tế bào ung thư.",
-    "Tia phóng xạ từ máy xạ trị chỉ tác động lên tế bào ung thư và không ảnh hưởng đến các tế bào khoẻ mạnh khác.",
-    "Tia gamma dùng trong xạ trị đâm xuyên mạnh nên tới được khối u nằm sâu trong cơ thể.",
-    "Bệnh nhân cũng có thể được tiêm dược chất chứa đồng vị phóng xạ để tiêu diệt tế bào ung thư."
+   "question": "Trong y học hạt nhân, ngoài đại lượng Liều hấp thụ (D, đơn vị Gray - Gy) dùng để đo năng lượng bức xạ truyền cho 1 kg vật chất (D = E/m), người ta còn dùng đại lượng Liều tương đương (H, đơn vị Sievert Sv) để đánh giá mức độ tổn thương sinh học. Công thức liên hệ là: H = DωR, trong đó ωR là hệ số phẩm chất (hay trọng số bức xạ), phụ thuộc vào loại tia. Với tia X, gamma, beta thì ωR = 1; với proton thì ωR = 2. Xạ trị proton là phương pháp tiên tiến sử dụng chùm hạt proton năng lượng cao thay vì tia X hay gamma. Điểm ưu việt của nó là \"đỉnh Bragg\": proton giải phóng phần lớn năng lượng tại đúng vị trí khối u rồi dừng lại, giảm tối đa tổn thương cho mô lành phía sau. Một máy gia tốc Cyclotron bắn chùm hạt proton có động năng K = 230MeV (1MeV = 1,6.10<sup>−13</sup> J) vào một khối u nặng m = 5 g. Trong một lần điều trị, người ta bắn vào 10<sup>10</sup> hạt và khối u hấp thụ hoàn toàn năng lượng.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt proton được sử dụng trong phương pháp này thực chất là hạt nhân của nguyên tử Hydrogen thường (Hydrogen nhẹ).",
+     "answer": true
+    },
+    {
+     "text": "Khác với tia X hay gamma thường gây tổn thương mô lành trên toàn bộ đường đi, chùm proton có ưu điểm là giải phóng phần lớn năng lượng tại đích đến (khối u) rồi dừng lại, giúp giảm thiểu tác dụng phụ.",
+     "answer": true
+    },
+    {
+     "text": "Tổng năng lượng mà chùm proton truyền cho khối u trong một lần điều trị là 0,368 J.",
+     "answer": true
+    },
+    {
+     "text": "Liều tương đương mà khối u phải chịu trong lần điều trị này là khoảng 147,2mSv (miliSievert).",
+     "answer": false
+    }
    ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Xạ trị là một phương pháp điều trị bệnh ung thư. Khi nói về việc dùng tia phóng xạ để chữa bệnh, phát biểu nào sau đây <strong class=\"font-bold\">không</strong> chính xác?</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tia phóng xạ ion hoá và phá huỷ mọi tế bào nằm trên đường đi của nó, không phân biệt tế bào ung thư hay tế bào lành.</p><p class=\"text-base leading-relaxed my-2\">B không chính xác vì tia từ máy xạ trị còn tác động lên tế bào khoẻ mạnh lân cận; đó là nguyên nhân gây tác dụng phụ.</p><p class=\"text-base leading-relaxed my-2\">A, C, D đúng: máy chiếu tia từ ngoài vào khối u, tia $\\gamma$ đâm xuyên mạnh nên tới được khối u nằm sâu, dược chất phóng xạ đưa vào cơ thể cũng diệt được tế bào ung thư.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": null,
-   "distractorNotes": {
-    "A": "Phát biểu đúng: xạ trị ngoài chiếu chùm tia từ máy vào vùng khối u.",
-    "C": "Phát biểu đúng: tia gamma đâm xuyên mạnh nên dùng được cho khối u sâu.",
-    "D": "Phát biểu đúng: dược chất phóng xạ theo máu tới khối u để chiếu xạ từ bên trong."
-   }
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Proton là hạt nhân của nguyên tử hydrogen thường ($^1_1$H, một proton và không có neutron).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đây chính là ưu điểm \"đỉnh Bragg\" của xạ trị proton: giải phóng phần lớn năng lượng ở khối u rồi dừng lại.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Năng lượng một hạt: $230\\cdot1{,}6\\cdot10^{-13}=3{,}68\\cdot10^{-11}$ J. Tổng năng lượng với $10^{10}$ hạt: $E=10^{10}\\cdot3{,}68\\cdot10^{-11}=0{,}368$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Liều hấp thụ: $D=\\frac{E}{m}=\\frac{0{,}368}{5\\cdot10^{-3}}=73{,}6$ Gy. Liều tương đương: $H=D\\omega_R=73{,}6\\cdot2=147{,}2$ Sv, tức $147200$ mSv, không phải $147{,}2$ mSv.</p>",
+   "difficultySource": "ai"
   }
- },
- {
-  "id": 457123,
-  "ghiChu": "HỎI THẦY · B11, B3 · Hình đính kèm là van an toàn có lò xo, không liên quan xạ trị proton; số hạt ghi \"1010\" (đúng là $10^{10}$). Tự tính: 230 MeV·1,6·10⁻¹³·10¹⁰ = 0,368 J, D = 73,6 Gy, H = 147,2 Sv nên đáp án a–d khớp; cần thầy thay/bỏ hình."
  },
  {
   "id": 464150,
@@ -44,42 +46,6 @@
  {
   "id": 736023,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Hỏi \"bài nêu mấy yếu tố\" và liệt kê sẵn bốn yếu tố trong ngoặc — đếm chữ, không kiểm hiểu biết."
- },
- {
-  "id": 736029,
-  "ghiChu": "VIẾT LẠI · B8, B1 · Phần II không có bối cảnh; ý c cần nhớ $w_R = 20$ của alpha mà đề không cho, ý b chỉ là thuộc số $w_R$ của gamma.",
-  "deXuat": "xem bản viết lại bên dưới",
-  "deXuatQ": {
-   "form": "ly_thuyet",
-   "type": "true_false",
-   "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "question": "Một nguồn phóng xạ điểm phát ra tia alpha và tia gamma chiếu vào mô sống. Biết hệ số chất lượng của tia alpha là $w_R = 20$, của tia gamma là $w_R = 1$. Xét các phát biểu sau về liều hấp thụ và liều tương đương:",
-   "difficulty": "trung-binh",
-   "statements": [
-    {
-     "text": "Liều hấp thụ $D = E/m$, đo bằng gray.",
-     "answer": true
-    },
-    {
-     "text": "Cùng một liều hấp thụ, tia gamma gây hại sinh học ít hơn tia alpha.",
-     "answer": true
-    },
-    {
-     "text": "Mô nhận liều hấp thụ $0{,}05\\ \\text{Gy}$ từ tia alpha có liều tương đương $1\\ \\text{Sv}$.",
-     "answer": true
-    },
-    {
-     "text": "Khoảng cách tới nguồn tăng gấp đôi thì suất liều giảm một nửa.",
-     "answer": false
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Liều hấp thụ $D = \\dfrac{E}{m}$ là năng lượng hấp thụ trên mỗi kilôgam mô, đơn vị gray (Gy).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Liều tương đương $H = w_R D$; cùng $D$ thì tia gamma ($w_R = 1$) có $H$ nhỏ hơn tia alpha ($w_R = 20$) 20 lần.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H = w_R D = 20 \\cdot 0{,}05 = 1$ Sv.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nguồn điểm phát đẳng hướng nên suất liều tỉ lệ nghịch với bình phương khoảng cách; khoảng cách tăng gấp đôi thì suất liều còn $\\dfrac{1}{4}$, chứ không phải một nửa.</p>",
-   "theorySection": 1,
-   "difficultySource": "ai",
-   "distractorNotes": {
-    "3": "Nhầm tỉ lệ nghịch bậc nhất với tỉ lệ nghịch bình phương khoảng cách của nguồn điểm."
-   }
-  }
  },
  {
   "id": 1549350,
@@ -104,58 +70,6 @@
     "A": "Nhầm \"bức xạ\" vi sóng với phóng xạ; lò vi sóng không chứa chất phóng xạ.",
     "B": "Sóng điện thoại là sóng điện từ, không phải tia phóng xạ, không để lại chất phóng xạ.",
     "D": "Tia hồng ngoại chỉ làm nóng, không ion hoá và không phát tán chất phóng xạ."
-   }
-  }
- },
- {
-  "id": 1549351,
-  "ghiChu": "VIẾT LẠI · B7 · Ba nhiễu \"thông minh hơn, mạnh mẽ hơn, hoạt động nhanh hơn\" vô lí, không phải hiểu lầm nào; thay bằng hiểu lầm kinh điển về phóng xạ, giữ nguyên đáp án \"gây chết người\".",
-  "deXuat": "xem bản viết lại bên dưới",
-  "deXuatQ": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "answer": 2,
-   "options": [
-    "biến người bị chiếu tia gamma thành nguồn phóng xạ.",
-    "chỉ làm tổn thương da, không ảnh hưởng nội tạng.",
-    "gây chết người.",
-    "chỉ gây hại khi bị chiếu liên tục nhiều năm."
-   ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Phơi nhiễm phóng xạ liều cao có thể</p>",
-   "difficulty": "de",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liều phóng xạ lớn phá huỷ hàng loạt tế bào, nhất là tế bào tuỷ xương, niêm mạc ruột, có thể gây chết người.</p><p class=\"text-base leading-relaxed my-2\">Sai vì chiếu tia gamma từ ngoài không đưa chất phóng xạ vào cơ thể; tia đâm xuyên vào sâu nên hại cả nội tạng; liều lớn trong thời gian ngắn đã gây hại ngay.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-   "difficultySource": "ai",
-   "distractorNotes": {
-    "A": "Chiếu tia gamma từ ngoài không đưa chất phóng xạ vào người nên người bị chiếu không phát xạ.",
-    "B": "Tia gamma đâm xuyên mạnh, đi qua da tới nội tạng.",
-    "D": "Liều lớn trong thời gian ngắn gây tổn thương cấp tính ngay."
-   }
-  }
- },
- {
-  "id": 1569125,
-  "ghiChu": "VIẾT LẠI · B7, B12 · Phương án D \"0,40 Sv\" không ứng lỗi nào; lỗi chia cho $w_R$ cho 8,0·10⁻³/20 = 4,0·10⁻⁴ Sv = 0,40 mSv nên đổi đơn vị D thành mSv.",
-  "deXuat": "xem bản viết lại bên dưới",
-  "deXuatQ": {
-   "form": "bai_tap",
-   "type": "multiple_choice",
-   "topic": "Liều chiếu xạ và tác hại của phóng xạ",
-   "answer": 1,
-   "options": [
-    "$8{,}0$ mSv.",
-    "$0{,}16$ Sv.",
-    "$1{,}6$ Sv.",
-    "$0{,}40$ mSv."
-   ],
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một mẫu mô $10$ g bị $1{,}0 \\cdot 10^{8}$ hạt alpha bắn vào; mỗi hạt có động năng $5{,}0$ MeV và truyền hết năng lượng cho mô. Lấy $1$ MeV $= 1{,}6 \\cdot 10^{-13}$ J, trọng số bức xạ của alpha $w_R = 20$. Liều tương đương mà mẫu mô nhận được là</p>",
-   "difficulty": "kho",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng hấp thụ bằng số hạt nhân với năng lượng mỗi hạt, rồi dùng $D = \\dfrac{E}{m}$ và $H = w_R \\cdot D$.</p><p class=\"text-base leading-relaxed my-2\">$E = 1{,}0 \\cdot 10^{8} \\cdot 5{,}0 \\cdot 1{,}6 \\cdot 10^{-13} = 8{,}0 \\cdot 10^{-5}$ J.</p><p class=\"text-base leading-relaxed my-2\">$D = \\dfrac{8{,}0 \\cdot 10^{-5}}{0{,}010} = 8{,}0 \\cdot 10^{-3}$ Gy.</p><p class=\"text-base leading-relaxed my-2\">$H = 20 \\cdot 8{,}0 \\cdot 10^{-3} = 0{,}16$ Sv.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì đó là liều hấp thụ $8{,}0$ mGy viết nhầm sang mSv, quên nhân $w_R$. Phương án C sai vì lấy khối lượng mô $1$ g thay cho $10$ g.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì chia cho $w_R$ thay vì nhân: $\\dfrac{8{,}0 \\cdot 10^{-3}}{20} = 4{,}0 \\cdot 10^{-4}$ Sv $= 0{,}40$ mSv.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-   "difficultySource": "ai",
-   "distractorNotes": {
-    "A": "Quên nhân hệ số chất lượng $w_R = 20$, lấy liều hấp thụ làm liều tương đương.",
-    "C": "Đổi 10 g thành 0,001 kg thay vì 0,010 kg nên liều lớn gấp 10 lần.",
-    "D": "Chia liều hấp thụ cho $w_R$ thay vì nhân."
    }
   }
  }
