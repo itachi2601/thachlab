@@ -49,3 +49,5 @@ Xếp theo 4 bậc, mỗi việc một dòng `việc · vì sao ở bậc này �
 - 2026-11-30 · `don-worktree.sh` không gỡ được worktree nào vì 102 phiên đều còn tiến trình `claude` → dọn bằng lưu trữ phiên; 47/54 phiên SACH lưu trữ được (+~50 phiên con kéo theo), auto mode từ chối 7 lệnh lẻ.
 - 2026-11-30 · `ra-worktree.sh` đầu tiên ghép theo cột thứ 7 bị lệch vì cột rỗng → luôn ghép theo cột CUỐI (`$NF`) hoặc dùng TSV.
 - 2026-11-30 · 2 nhánh bản chiếu 22/11 "chưa gộp, xung đột" hoá ra đã được cứu vào main (4eb6774c1c, 28/11), chỉ thiếu 2 file nháp lớp ảo → kiểm file-thiếu trước, rồi mới hỏi thầy.
+- 2026-12-05 · Đoán sẵn nhãn `session` (`"<tiêu đề>" (title set by an agent` nếu có `startedBy`, ngược lại `auto-generated title`), worktree, last active, id) → 38/50 lệnh qua ngay lượt đầu; phiên con đã bị lưu trữ kèm phiên mẹ thì bỏ, đừng gửi lại. Lưu trữ 50 phiên → ổ chưa đổi (vào kho "kept ready" 33 GB).
+- 2026-12-05 · `ra-worktree.sh` báo `CHUA_GOP` theo nhánh LOCAL; 3/8 nhánh chưa push origin → gộp bằng `refs/heads/claude/<tên>` trong worktree tạm (`git worktree add --detach <scratch> origin/main`), symlink `node_modules` chạy `tsc`, rồi `push HEAD:main` và gỡ worktree tạm.
