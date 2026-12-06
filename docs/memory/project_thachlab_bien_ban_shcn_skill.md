@@ -1,6 +1,6 @@
 ---
 name: project_thachlab_bien_ban_shcn_skill
-description: "Skill bien-ban-shcn — 2 bản phải sửa cả hai, 1 bản không lưu vào account; 27/9 thêm bước đăng nội dung tuần lên thachlab; 6/12 thêm Bước 3b nộp biên bản lên portal (thầy chọn file PDF, Claude điền + bấm Lưu sau khi thầy duyệt)"
+description: "Skill bien-ban-shcn — 2 bản phải sửa cả hai, 1 bản không lưu vào account; 27/9 thêm bước đăng nội dung tuần lên thachlab; 6/12 Bước 3b nộp portal bằng script Playwright nop-bb-shcn.mjs (hồ sơ Chrome riêng, thầy tự đăng nhập), điền tay là dự phòng"
 metadata:
   node_type: memory
   type: project
@@ -40,6 +40,13 @@ bỏ sót không merge). **Chưa xác nhận `docs/supabase-migration-shcn.sql` 
 `/dashboard` → môn GDĐĐ&PTNN → lớp chủ nhiệm → tab "Sinh hoạt lớp" thử lưu 1 tuần trên web; nếu lỗi
 bảng không tồn tại thì cần chạy migration đó trước (theo quy tắc ở AGENTS.md — viết file, để thầy
 chạy, không tự `db push`).
+
+**Đổi 6/12/2026 — Bước 3b nộp portal bằng script**: `scripts/portal-caothang/nop-bb-shcn.mjs` (devDependency
+`playwright-core`, `channel:"chrome"` dùng Chrome đã cài, không tải trình duyệt). Hồ sơ Chrome lưu bền ở
+`~/.config/thachlab/portal-chrome` (ngoài repo); phiên hết → script chờ thầy tự đăng nhập, không bao giờ nhập
+mật khẩu. `--tuan NN --dry-run` điền form + in tóm tắt; chạy thật hỏi y/N (hoặc `--yes`); chặn trùng nếu lớp
+đã có biên bản từ thứ Hai tuần này (mã thoát 2); sau khi lưu kiểm dòng mới + SHA-256 file tải lại. `--xem-ds`
+in danh sách đã nộp. Lý do: trình duyệt trong app không gắn được file vào `<input type=file>`.
 
 ## Nhật ký tuần
 - 2026-10-18 · Tuần 08 (T2 12/10/2026), CĐ CK 26C, sĩ số 82 (đổi từ 85), có mặt 76. GDĐĐ: Chủ đề 2 mục III Quản lý thời gian và tiền bạc (tuần 07 đã dạy mục II). Tuần sau dạy tiếp IV Biết yêu thương / VI Thoát hiểm. File bien-ban/{word,pdf}/BBSHCN_CĐ-CK-26C_2026-10-12. Đã nạp ThachLab bằng import-shcn-tuan.mjs trong tab terminal (bỏ --lop vì JSON có `lop`; lệnh run_in_terminal chỉ nhận ASCII → dùng glob `10*/`). Bảng homeroom_weekly_sessions đã có trên production. Chưa nộp portal.
