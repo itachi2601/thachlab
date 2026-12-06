@@ -59,15 +59,20 @@
   ],
   "ly_do": "Nhiễu 1,50 và 1,27 không ứng với lỗi tính nào; thay bằng 1,56 (dùng °C), 0,95 (đảo tỉ số), 1,00 (coi khối lượng riêng không đổi).",
   "moi": {
-   "question": "Khối lượng riêng của không khí trong phòng ở 27 °C lớn hơn khối lượng riêng của không khí ngoài sân nắng ở 42 °C bao nhiêu lần? Biết áp suất không khí trong và ngoài phòng như nhau.",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
    "options": [
     "1,56.",
     "0,95.",
     "1,05.",
     "1,00."
    ],
-   "answer": 2,
+   "question": "Khối lượng riêng của không khí trong phòng ở 27 °C lớn hơn khối lượng riêng của không khí ngoài sân nắng ở 42 °C bao nhiêu lần? Biết áp suất không khí trong và ngoài phòng như nhau.",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng áp suất, từ $pV=\\dfrac mMRT$ suy ra khối lượng riêng $D=\\dfrac mV=\\dfrac{pM}{RT}$ tỉ lệ nghịch với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{D_{27}}{D_{42}}=\\dfrac{T_{42}}{T_{27}}=\\dfrac{42+273}{27+273}=\\dfrac{315}{300}=1{,}05$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (1,56) là $\\dfrac{42}{27}$, dùng nhiệt độ Celsius thay cho kelvin. B (0,95) là $\\dfrac{300}{315}$, đảo tỉ số. D (1,00) coi khối lượng riêng không phụ thuộc nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ Celsius: 42/27 thay cho 315/300.",
     "B": "Đảo tỉ số nhiệt độ: 300/315.",
@@ -84,14 +89,20 @@
   ],
   "ly_do": "Đáp án đúng \"thể tích, nhiệt độ và áp suất\" dài hơn hẳn ba nhiễu; cân lại cấu trúc \"chỉ … / cả …\"; lời giải đổi theo thứ tự mới.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
    "options": [
     "chỉ nhiệt độ và thể tích.",
     "chỉ áp suất và nhiệt độ.",
     "chỉ áp suất và thể tích.",
     "cả áp suất, thể tích và nhiệt độ."
    ],
-   "answer": 3,
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045234894-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\\tMột quả bóng bàn đang bị bẹp (không thủng), thả vào trong nước nóng thì quả bóng lại phồng lên như cũ.<br>Các thông số trạng thái của khối khí bên trong trái bóng bị thay đổi là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong quả bóng nhận nhiệt từ nước nóng nên nhiệt độ $T$ tăng; bóng phồng trở lại nên thể tích $V$ tăng; khí nóng lên và giãn nở đẩy vỏ bóng phồng ra nên áp suất $p$ cũng thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Cả ba thông số $p$, $V$, $T$ đều thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ba phương án còn lại chỉ nêu hai thông số thay đổi, bỏ sót một thông số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ sót áp suất, cũng thay đổi khi khí nóng lên.",
     "B": "Bỏ sót thể tích, tăng khi bóng phồng lại.",
@@ -227,15 +238,20 @@
   ],
   "ly_do": "Đáp án 3,5·10^5 Pa đúng; nhiễu 2,4 và 1,7 không ứng với lỗi nào (và \"2.4\" viết dấu chấm); thay bằng 3,2 (đảo tỉ số T), 4,9 (dùng °C), 3,3 (chỉ Boyle).",
   "moi": {
-   "question": "Một cái bơm chứa 100 cm³ không khí ở nhiệt độ 27 °C và áp suất $10^5$ Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 30 cm³ và nhiệt độ tăng đến 40 °C là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "$3{,}2\\cdot10^{5}$ Pa.",
     "$3{,}5\\cdot10^{5}$ Pa.",
     "$4{,}9\\cdot10^{5}$ Pa.",
     "$3{,}3\\cdot10^{5}$ Pa."
    ],
-   "answer": 1,
+   "question": "Một cái bơm chứa 100 cm³ không khí ở nhiệt độ 27 °C và áp suất $10^5$ Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 30 cm³ và nhiệt độ tăng đến 40 °C là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, $p$, $V$, $T$ cùng thay đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=27+273=300$ K, $T_2=40+273=313$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}=10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{313}{300}\\approx3{,}5\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($3{,}2\\cdot10^5$ Pa) viết ngược tỉ số nhiệt độ. C ($4{,}9\\cdot10^5$ Pa) dùng nhiệt độ Celsius: $10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{40}{27}$. D ($3{,}3\\cdot10^5$ Pa) chỉ dùng định luật Boyle, bỏ qua nhiệt độ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Viết ngược tỉ số nhiệt độ T1/T2.",
     "C": "Dùng nhiệt độ Celsius thay cho kelvin.",
@@ -345,15 +361,20 @@
   ],
   "ly_do": "Đáp án 292 °C đúng; nhiễu \"523 K\" là số bịa và đơn vị lẫn K/°C làm 565 K=292 °C gần như hai đáp án; thay bằng 565 °C (quên đổi), 88 °C (dùng t), 2553 °C (bỏ thể tích), cùng đơn vị °C.",
   "moi": {
-   "question": "Khối khí trong xilanh của một động cơ nhiệt (xem là khí lí tưởng) có áp suất $0{,}8\\cdot10^5$ Pa và nhiệt độ 50 °C. Sau khi bị nén, thể tích của khối khí giảm 5 lần, áp suất tăng lên đến $7\\cdot10^5$ Pa. Nhiệt độ của khối khí ở cuối quá trình nén xấp xỉ bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045604177-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
    "options": [
     "565 °C.",
     "88 °C.",
     "292 °C.",
     "2553 °C."
    ],
-   "answer": 2,
+   "question": "Khối khí trong xilanh của một động cơ nhiệt (xem là khí lí tưởng) có áp suất $0{,}8\\cdot10^5$ Pa và nhiệt độ 50 °C. Sau khi bị nén, thể tích của khối khí giảm 5 lần, áp suất tăng lên đến $7\\cdot10^5$ Pa. Nhiệt độ của khối khí ở cuối quá trình nén xấp xỉ bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045604177-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong xilanh không đổi, $p$, $V$, $T$ đều thay đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ (nhiệt độ theo K) với $T_1=50+273=323$ K và $V_2=\\dfrac{V_1}{5}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2=T_1\\dfrac{p_2V_2}{p_1V_1}=323\\cdot\\dfrac{7\\cdot10^5}{0{,}8\\cdot10^5}\\cdot\\dfrac15\\approx565$ K, tức $t_2=565-273=292$ °C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (565 °C) quên đổi kết quả từ K sang °C. B (88 °C) dùng $t_1=50$ °C thay cho $T_1=323$ K ($50\\cdot1{,}75\\approx88$). D (2553 °C) bỏ qua thể tích giảm 5 lần ($323\\cdot\\dfrac{7}{0{,}8}-273\\approx2553$ °C).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi kết quả từ kelvin sang độ Celsius.",
     "B": "Dùng 50 °C thay cho 323 K khi nhân tỉ số.",
@@ -376,14 +397,20 @@
   ],
   "ly_do": "Phương án C \"bóp bẹp\" không nói nhiệt độ nên có thể hiểu nhiệt độ đổi (hai đáp án đúng); làm rõ \"bóp từ từ, nhiệt độ không đổi\" và nêu \"nước nóng\" ở B; thêm \"Sai vì\" cho lời giải.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "Không khí bị đun nóng trong một bình thép kín.",
     "Không khí bên trong quả bóng bàn bị bẹp được nhúng vào nước nóng phồng lên như cũ.",
     "Không khí trong một quả bóng bay bị bóp bẹp từ từ, nhiệt độ không đổi.",
     "Không khí trong một quả bóng bay được đặt trong một căn phòng có nhiệt độ không đổi."
    ],
-   "answer": 1,
+   "question": "Trong hiện tượng nào sau đây cả ba thông số trạng thái của một lượng khí đều thay đổi?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Không khí trong quả bóng bàn nhúng vào nước nóng: nhiệt độ tăng, thể tích tăng (bóng phồng lại) và áp suất tăng nên cả ba thông số $p$, $V$, $T$ đều thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A thể tích không đổi (bình thép kín). C nhiệt độ không đổi (bóp từ từ), chỉ $p$ và $V$ đổi. D bóng không bị nén hay giãn, nhiệt độ phòng không đổi nên cả ba thông số đều không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bình thép kín nên thể tích không đổi.",
     "C": "Nhiệt độ không đổi, chỉ áp suất và thể tích đổi.",

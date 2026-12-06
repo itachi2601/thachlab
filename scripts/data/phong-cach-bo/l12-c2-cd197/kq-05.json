@@ -173,14 +173,20 @@
   ],
   "ly_do": "Nhiễu ±137 °C không ứng với lỗi nào (chỉ là số bịa); thay bằng nhiễu lỗi thật: nhầm 0 K với 0 °C, nhầm dấu +273, dùng 373 thay 273.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "$0\\,^\\circ\\text{C}$.",
     "$-273\\,^\\circ\\text{C}$.",
     "$273\\,^\\circ\\text{C}$.",
     "$-373\\,^\\circ\\text{C}$."
    ],
-   "answer": 1,
+   "question": "Độ không tuyệt đối bằng bao nhiêu  ${}^{^{\\circ}}C$  ?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ không tuyệt đối ứng với $T=0\\ \\text{K}$, đổi sang thang Celsius bằng $t=T-273$.</p><p class=\"text-base leading-relaxed my-2\">$t=0-273=-273\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($0\\ ^\\circ\\text{C}$) là nhiệt độ nước đá tan, nhầm $0\\ \\text{K}$ với $0\\ ^\\circ\\text{C}$. C ($273\\ ^\\circ\\text{C}$) là nhầm dấu, lấy $t=T+273$. D ($-373\\ ^\\circ\\text{C}$) là dùng nhầm hằng số 373 (nhiệt độ sôi của nước theo K) thay cho 273.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm 0 K với 0 °C (nhiệt độ nước đá tan).",
     "C": "Nhầm dấu: lấy t = T + 273.",

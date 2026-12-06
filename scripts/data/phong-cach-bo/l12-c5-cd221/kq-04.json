@@ -14,15 +14,20 @@
   ],
   "ly_do": "Nhiễu 2,2.10^25 và 1,2.10^25 không ứng lỗi tính nào; 'mol‒1' sai kí hiệu đơn vị.",
   "moi": {
-   "question": "Biết số Avogadro là $6,02.10^{23}$ mol<sup>−1</sup>, khối lượng mol của urani ${}_{92}^{238}U$ là $238$ g/mol. Số neutron có trong $119$ g urani ${}_{92}^{238}U$ gần đúng là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 2,
    "options": [
     "2,8.10<sup>25</sup> hạt.",
     "8,8.10<sup>25</sup> hạt.",
     "4,4.10<sup>25</sup> hạt.",
     "7,2.10<sup>25</sup> hạt."
    ],
-   "answer": 2,
+   "question": "Biết số Avogadro là $6,02.10^{23}$ mol<sup>−1</sup>, khối lượng mol của urani ${}_{92}^{238}U$ là $238$ g/mol. Số neutron có trong $119$ g urani ${}_{92}^{238}U$ gần đúng là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân tính qua số mol: $N_U=\\dfrac{m}{M}N_A$; mỗi hạt nhân ${}_{92}^{238}U$ có $A-Z=238-92=146$ neutron.</p><p class=\"text-base leading-relaxed my-2\">$N_U=\\dfrac{119}{238}\\cdot6,02.10^{23}=3,01.10^{23}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$N_n=146\\cdot3,01.10^{23}\\approx4,4.10^{25}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2,8.10^{25}$) là $92\\cdot3,01.10^{23}$, lấy số proton thay cho số neutron. B ($8,8.10^{25}$) là $146\\cdot6,02.10^{23}$, tính cho một mol ($238$ g) thay vì $119$ g. D ($7,2.10^{25}$) là $238\\cdot3,01.10^{23}$, lấy số nuclôn thay cho số neutron.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy số proton 92 thay cho số neutron 146.",
     "B": "Tính cho 238 g (một mol) thay vì 119 g.",
@@ -136,15 +141,20 @@
   ],
   "ly_do": "Đề dài nhiều câu kể chuyện thừa; nhiễu 55,5 mm và 37,5 mm không ứng lỗi tính nào.",
   "moi": {
-   "question": "Để tách ${}_{92}^{235}U$ khỏi ${}_{92}^{238}U$, các ion chứa hai loại hạt nhân này (cùng điện tích $q=1,6.10^{-19}$ C) được tăng tốc đến cùng tốc độ $v=3.10^{5}$ m/s rồi bay vào từ trường đều $B=125$ mT theo phương vuông góc với đường sức từ. Lực từ $F=Bv|q|$ làm các ion chuyển động theo nửa đường tròn và được thu bởi các đầu dò như hình bên. Khối lượng ion chứa ${}_{92}^{235}U$ và ${}_{92}^{238}U$ lần lượt là $3,9.10^{-25}$ kg và $3,95.10^{-25}$ kg. Bỏ qua trọng lực. Khoảng cách giữa hai đầu dò là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259812813-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 2,
    "options": [
     "0,15 mm.",
     "75 mm.",
     "150 mm.",
     "11,7 m."
    ],
-   "answer": 2,
+   "question": "Để tách ${}_{92}^{235}U$ khỏi ${}_{92}^{238}U$, các ion chứa hai loại hạt nhân này (cùng điện tích $q=1,6.10^{-19}$ C) được tăng tốc đến cùng tốc độ $v=3.10^{5}$ m/s rồi bay vào từ trường đều $B=125$ mT theo phương vuông góc với đường sức từ. Lực từ $F=Bv|q|$ làm các ion chuyển động theo nửa đường tròn và được thu bởi các đầu dò như hình bên. Khối lượng ion chứa ${}_{92}^{235}U$ và ${}_{92}^{238}U$ lần lượt là $3,9.10^{-25}$ kg và $3,95.10^{-25}$ kg. Bỏ qua trọng lực. Khoảng cách giữa hai đầu dò là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259812813-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ vuông góc với vận tốc nên đóng vai trò lực hướng tâm: $|q|vB=m\\dfrac{v^2}{R}$, suy ra $R=\\dfrac{mv}{|q|B}$.</p><p class=\"text-base leading-relaxed my-2\">Mỗi ion đi nửa vòng rồi đập vào đầu dò cách nguồn một đường kính $2R$, nên khoảng cách hai đầu dò là $d=2(R_2-R_1)=\\dfrac{2(m_2-m_1)v}{|q|B}$.</p><p class=\"text-base leading-relaxed my-2\">$d=\\dfrac{2\\cdot0,05.10^{-25}\\cdot3.10^{5}}{1,6.10^{-19}\\cdot0,125}=0,15$ m $=150$ mm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($0,15$ mm) ra khi để $B=125$ T, quên đổi mT sang T. B ($75$ mm) là $R_2-R_1$, quên rằng đầu dò cách nguồn một đường kính. D ($11,7$ m) là $2R_1$, khoảng cách từ nguồn đến đầu dò ${}^{235}U$ chứ không phải giữa hai đầu dò.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi 125 mT sang 0,125 T.",
     "B": "Lấy hiệu bán kính, quên nhân 2 theo đường kính.",
@@ -253,6 +263,11 @@
   ],
   "ly_do": "Ý d 'số neutron là 40' bị ý c (số neutron là 14) lộ đáp án; thay bằng ý điện tích hạt nhân nhầm A với Z.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "Cho hạt nhân nhôm $^{27}_{13}Al$. Xét các phát biểu:",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Số nuclôn là 27.",
@@ -272,6 +287,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}^{27}_{13}Al$ có $A=27$, $Z=13$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Số nuclôn bằng số khối $A=27$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Số proton bằng $Z=13$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N=A-Z=27-13=14$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Chỉ proton mang điện nên điện tích hạt nhân là $+Ze=+13e$, chứ không phải $+27e$.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "3": "Nhầm số khối A với số proton Z khi tính điện tích hạt nhân."
    }
@@ -329,14 +345,20 @@
   ],
   "ly_do": "Nhiễu 7 và 6 không ứng với Z, A hay N của Na-23; thay bằng N = 12 và A + Z = 34.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 3,
    "options": [
     "23.",
     "12.",
     "34.",
     "11."
    ],
-   "answer": 3,
+   "question": "Số proton có trong hạt nhân  ${}_{11}^{23}{Na}$  là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kí hiệu ${}_Z^AX$: chỉ số dưới $Z$ là số proton, chỉ số trên $A$ là số nucleon.</p><p class=\"text-base leading-relaxed my-2\">Với ${}_{11}^{23}Na$: $Z=11$ proton.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($23$) là số nucleon $A$. B ($12$) là số neutron $A-Z$. C ($34$) là $A+Z$, cộng hai chỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm số khối A với số proton.",
     "B": "Nhầm số neutron A − Z với số proton.",

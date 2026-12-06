@@ -19,20 +19,25 @@
   ],
   "ly_do": "Nhiễu 200 m, 600 m, 100 m là số bịa (ghi chú 'λ = 2c/f' không phải lỗi thật); đề viết '$1,00.{10}^6 Hz$'.",
   "moi": {
-   "question": "Một sóng điện từ có tần số  $f=1{,}00\\cdot10^{6}$ Hz . Bước sóng của nó trong chân không là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện từ trường và sóng điện từ",
+   "answer": 0,
    "options": [
     "300 m.",
     "0,3 m.",
     "$3{,}3\\cdot10^{-3}$ m.",
     "$3\\cdot10^{14}$ m."
    ],
-   "answer": 0,
+   "question": "Một sóng điện từ có tần số  $f=1{,}00\\cdot10^{6}$ Hz . Bước sóng của nó trong chân không là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chân không $c=3\\cdot10^{8}$ m/s, bước sóng $\\lambda=\\dfrac{c}{f}$.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{3\\cdot10^{8}}{1{,}00\\cdot10^{6}}=300$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: lấy $c=3\\cdot10^{5}$ km/s mà không đổi đơn vị thì được $0{,}3$ (km), rồi ghi nhầm là mét.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: lật ngược công thức thành $\\lambda=\\dfrac{f}{c}=\\dfrac{10^{6}}{3\\cdot10^{8}}\\approx3{,}3\\cdot10^{-3}$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: nhân thay vì chia, $\\lambda=c\\cdot f=3\\cdot10^{14}$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy $c=3\\cdot10^{5}$ km/s mà không đổi đơn vị, được $0{,}3$ rồi ghi là mét.",
     "C": "Lật ngược công thức: $\\lambda=\\dfrac{f}{c}\\approx3{,}3\\cdot10^{-3}$ m.",
     "D": "Nhân thay vì chia: $\\lambda=c\\cdot f=3\\cdot10^{14}$ m."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -274,20 +279,25 @@
   ],
   "ly_do": "Nhiễu C 'năng lượng tỉ lệ lũy thừa bậc 4 của tần số' ngoài chương trình; thay bằng hiểu lầm tần số đổi khi đổi môi trường; câu hỏi thiếu dấu '?'.",
   "moi": {
-   "question": "Đặc điểm nào sau đây là đặc điểm chung giữa sóng điện từ và sóng cơ?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Điện từ trường và sóng điện từ",
+   "answer": 0,
    "options": [
     "Có tốc độ lan truyền phụ thuộc vào môi trường truyền sóng.",
     "Truyền được trong chân không.",
     "Có tần số thay đổi khi truyền sang môi trường khác.",
     "Đều là sóng dọc."
    ],
-   "answer": 0,
+   "question": "Đặc điểm nào sau đây là đặc điểm chung giữa sóng điện từ và sóng cơ?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ và sóng cơ đều có tốc độ lan truyền phụ thuộc vào môi trường truyền sóng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: sóng cơ không truyền được trong chân không.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: khi truyền sang môi trường khác, tần số của cả hai loại sóng không đổi; chỉ tốc độ và bước sóng thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: sóng điện từ là sóng ngang.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Gán tính chất riêng của sóng điện từ cho cả sóng cơ; sóng cơ cần môi trường để truyền.",
     "C": "Nhầm tần số với tốc độ: khi đổi môi trường, tần số do nguồn quyết định nên giữ nguyên.",
     "D": "Lẫn loại sóng: sóng điện từ là sóng ngang, còn sóng cơ có thể ngang hoặc dọc."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {

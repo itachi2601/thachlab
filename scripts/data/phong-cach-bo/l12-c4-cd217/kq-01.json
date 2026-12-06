@@ -100,19 +100,25 @@
   ],
   "ly_do": "Phương án C (góc 0° với mặt phẳng) trùng nghĩa với B (song song), D góc 40° là số bịa; thay bằng hai góc ứng với lỗi lẫn góc mặt phẳng/pháp tuyến.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 0,
    "options": [
     "vuông góc với mặt phẳng khung dây.",
     "song song với mặt phẳng khung dây.",
     "hợp với mặt phẳng khung dây góc 30$^\\circ$.",
     "hợp với mặt phẳng khung dây góc 60$^\\circ$."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung dây có diện tích S đặt trong từ trường đều đạt giá trị cực đại khi các đường sức từ</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi = BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến của khung; $\\Phi$ cực đại khi $\\cos\\alpha = 1$, tức $\\alpha = 0^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$\\alpha = 0^\\circ$ nghĩa là đường sức từ song song với pháp tuyến, tức vuông góc với mặt phẳng khung: $\\Phi_{max} = BS$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đường sức song song với mặt phẳng khung thì $\\alpha = 90^\\circ$ và $\\Phi = 0$; đường sức hợp với mặt phẳng khung góc $30^\\circ$ thì $\\alpha = 60^\\circ$, $\\Phi = 0{,}5BS$; góc $60^\\circ$ thì $\\alpha = 30^\\circ$, $\\Phi \\approx 0{,}87BS$, đều nhỏ hơn $BS$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lẫn góc với mặt phẳng và góc với pháp tuyến: song song mặt phẳng thì $\\alpha=90^\\circ$, $\\Phi=0$.",
     "C": "Góc $30^\\circ$ với mặt phẳng ứng với $\\alpha=60^\\circ$, chỉ cho $\\Phi=0{,}5BS$.",
     "D": "Góc $60^\\circ$ với mặt phẳng ứng với $\\alpha=30^\\circ$, $\\Phi\\approx0{,}87BS$ vẫn nhỏ hơn $BS$."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -178,20 +184,25 @@
   ],
   "ly_do": "Ba nhiễu −20, −15, −30.10⁻⁶ Wb là số bịa (ghi chú chung chung); đề có lỗi chữ \"đừng sức\" và 0,01 chưa viết {,}.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông cạnh 5 cm được đặt trong từ trường đều $0{,}01\\,\\mathrm{T}.$ Đường sức từ vuông góc với mặt khung. Quay khung cho mặt phẳng khung song song với các đường sức từ. Độ biến thiên từ thông bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
    "options": [
     "$25.10^{-6}\\,\\mathrm{Wb}.$",
     "$-0{,}25\\,\\mathrm{Wb}.$",
     "$-25.10^{-6}\\,\\mathrm{Wb}.$",
     "$-50.10^{-6}\\,\\mathrm{Wb}.$"
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình vuông cạnh 5 cm được đặt trong từ trường đều $0{,}01\\,\\mathrm{T}.$ Đường sức từ vuông góc với mặt khung. Quay khung cho mặt phẳng khung song song với các đường sức từ. Độ biến thiên từ thông bằng</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua khung: $\\Phi = BS\\cos\\alpha$, với $\\alpha$ là góc giữa pháp tuyến và $\\vec B$. Độ biến thiên $\\Delta\\Phi = \\Phi_2 - \\Phi_1$.</p><p class=\"text-base leading-relaxed my-2\">Ban đầu đường sức vuông góc mặt khung nên pháp tuyến song song $\\vec B$: $\\alpha_1 = 0^\\circ$. Sau khi quay mặt khung song song với đường sức: $\\alpha_2 = 90^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">$S = 5^2 = 25\\ \\text{cm}^2 = 25\\cdot10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\Phi = BS(\\cos90^\\circ - \\cos0^\\circ) = 0{,}01\\cdot25\\cdot10^{-4}\\cdot(0 - 1) = -25\\cdot10^{-6}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $25\\cdot10^{-6}$ Wb là lấy $\\Phi_1 - \\Phi_2$ (sai dấu, từ thông giảm nên $\\Delta\\Phi \\lt 0$); $-0{,}25$ Wb là quên đổi 25 cm$^2$ sang m$^2$; $-50\\cdot10^{-6}$ Wb là coi từ thông lúc sau bằng $-BS$ như khi quay $180^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy $\\Phi_1-\\Phi_2$ nên sai dấu; từ thông giảm thì $\\Delta\\Phi\\lt0$.",
     "B": "Quên đổi $25\\ \\text{cm}^2$ sang $25.10^{-4}\\ \\text{m}^2$.",
     "D": "Coi từ thông lúc sau bằng $-BS$ như quay $180^\\circ$, trong khi quay $90^\\circ$ thì $\\Phi_2=0$."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -209,19 +220,25 @@
   ],
   "ly_do": "Nhiễu 1,5√3, 1,5 và 2.10⁻⁷ Wb không ứng lỗi tính nào (ghi chú A sai: dùng cos 30° cho 3√3.10⁻⁷); thay bằng nhiễu từ lỗi sin/cos, quên cos, quên đổi cm².",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 2,
    "options": [
     "$3\\sqrt{3}.10^{-7}\\,\\mathrm{Wb}.$",
     "$6.10^{-7}\\,\\mathrm{Wb}.$",
     "$3.10^{-7}\\,\\mathrm{Wb}.$",
     "$3.10^{-3}\\,\\mathrm{Wb}.$"
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây hình chữ nhật kích thước 3 cm $\\times$ 4 cm đặt trong từ trường đều có cảm ứng từ $5.10^{-4}\\,\\mathrm{T}.$ Vector cảm ứng từ hợp với pháp tuyến của mặt phẳng khung một góc 60$^\\circ$. Từ thông qua khung dây đó là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông: $\\Phi = BS\\cos\\alpha$ với $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến; đề cho đúng góc này là $60^\\circ$ nên dùng cos.</p><p class=\"text-base leading-relaxed my-2\">$S = 3\\cdot4 = 12\\ \\text{cm}^2 = 12\\cdot10^{-4}\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = 5\\cdot10^{-4}\\cdot12\\cdot10^{-4}\\cdot\\cos60^\\circ = 6\\cdot10^{-7}\\cdot0{,}5 = 3\\cdot10^{-7}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3\\sqrt3\\cdot10^{-7}$ Wb là $BS\\sin60^\\circ$ (nhầm sin với cos); $6\\cdot10^{-7}$ Wb là quên nhân $\\cos60^\\circ$; $3\\cdot10^{-3}$ Wb là quên đổi 12 cm$^2$ sang m$^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Dùng $\\sin60^\\circ$ thay cho $\\cos60^\\circ$, ra $BS\\sin60^\\circ$.",
     "B": "Quên nhân $\\cos60^\\circ$, coi $\\Phi=BS$.",
     "D": "Quên đổi $12\\ \\text{cm}^2$ sang $12.10^{-4}\\ \\text{m}^2$."
-   }
+   },
+   "difficultySource": null
   }
  },
  {

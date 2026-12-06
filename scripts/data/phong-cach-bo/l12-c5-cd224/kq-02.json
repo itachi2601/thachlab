@@ -56,15 +56,20 @@
   ],
   "ly_do": "Ba nhiễu 9,39; 8,48; 5,46 không ứng với lỗi tính nào (lời giải chỉ kiểm ngược); thay bằng chia cho Z, chia cho N, lấy nghịch đảo.",
   "moi": {
-   "question": "Hạt nhân $_{92}^{235}\\mathrm{U}$ có năng lượng liên kết $1784$ MeV. Năng lượng liên kết riêng của hạt nhân này là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 3,
    "options": [
     "19,39 MeV/nucleon",
     "12,48 MeV/nucleon",
     "0,13 MeV/nucleon",
     "7,59 MeV/nucleon"
    ],
-   "answer": 3,
+   "question": "Hạt nhân $_{92}^{235}\\mathrm{U}$ có năng lượng liên kết $1784$ MeV. Năng lượng liên kết riêng của hạt nhân này là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng là năng lượng liên kết tính cho một nucleon: $\\varepsilon = \\dfrac{W_{lk}}{A}$ với $A = 235$.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon = \\dfrac{1784}{235} \\approx 7{,}59$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A chia cho số proton $Z = 92$: $\\dfrac{1784}{92} \\approx 19{,}39$. B chia cho số neutron $N = 143$: $\\dfrac{1784}{143} \\approx 12{,}48$. C lấy nghịch đảo $\\dfrac{235}{1784} \\approx 0{,}13$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia năng lượng liên kết cho số proton Z = 92 thay vì số khối.",
     "B": "Chia năng lượng liên kết cho số neutron N = 143 thay vì số khối.",
@@ -74,11 +79,15 @@
  },
  {
   "id": 432226,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B2"
   ],
-  "ly_do": "Đáp án B \"năng lượng liên kết lớn hơn\" sai: từng mảnh phân hạch có W_lk (~800 MeV) nhỏ hơn U-235 (~1786 MeV); đúng phải là C \"năng lượng liên kết riêng lớn hơn\". Câu thuộc chủ đề phân hạch."
+  "ly_do": "Đáp án B \"năng lượng liên kết lớn hơn\" sai: từng mảnh phân hạch có W_lk (~800 MeV) nhỏ hơn U-235 (~1786 MeV); đúng phải là C \"năng lượng liên kết riêng lớn hơn\". Câu thuộc chủ đề phân hạch. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân hạch tách hạt nhân nặng (như ${}^{235}U$, $\\varepsilon \\approx 7,6\\ \\text{MeV/nucleon}$) thành hai hạt nhân trung bình có $\\varepsilon \\approx 8,5\\ \\text{MeV/nucleon}$, bền hơn; phần chênh lệch là năng lượng toả ra.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: mỗi mảnh chỉ có khoảng một nửa số nucleon nên độ hụt khối và năng lượng liên kết của từng mảnh (cỡ 800 MeV) nhỏ hơn của hạt nhân urani (cỡ 1780 MeV).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: phản ứng toả năng lượng nên tổng khối lượng nghỉ các hạt sau phản ứng nhỏ hơn trước.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
  },
  {
   "id": 437988,
@@ -166,11 +175,15 @@
  },
  {
   "id": 458287,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3"
   ],
-  "ly_do": "Đề lẫn đoạn \"Dùng thông tin sau cho câu 5 và câu 6: …máy nén khí…\" và hình máy nén khí (hinh-12) không liên quan; cần bỏ hình nên agent không tự sửa. Đáp số 7,1 đúng (28,41/4); lời giải còn <br> và một bước nằm trong ảnh."
+  "ly_do": "Đề lẫn đoạn \"Dùng thông tin sau cho câu 5 và câu 6: …máy nén khí…\" và hình máy nén khí (hinh-12) không liên quan; cần bỏ hình nên agent không tự sửa. Đáp số 7,1 đúng (28,41/4); lời giải còn <br> và một bước nằm trong ảnh. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Cho hạt nhân Heli ( ${}_2^4{He}$ ) có khối lượng 4,0015 amu. Biết khối lượng của proton là 1,0073 amu và khối lượng của neutron là 1,0087 amu; 1 amu = 931,5 MeV/c2. Năng lượng liên kết riêng của hạt nhân Heli là bao nhiêu MeV/nucleon (làm tròn kết quả đến 1 chữ số sau dấu phẩy thập phân)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_2^4He$ có $Z = 2$ proton, $N = 2$ neutron.</p><p class=\"text-base leading-relaxed my-2\">Độ hụt khối: $\\Delta m = 2m_p + 2m_n - m_{He} = 2\\cdot 1,0073 + 2\\cdot 1,0087 - 4,0015 = 0,0305\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $W_{lk} = \\Delta m c^2 = 0,0305\\cdot 931,5 \\approx 28,41\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng: $\\varepsilon = \\dfrac{W_{lk}}{A} = \\dfrac{28,41}{4} \\approx 7,1\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,1.</p>"
+  }
  },
  {
   "id": 458575,
@@ -285,23 +298,33 @@
   ],
   "ly_do": "Đề gõ nhầm \"và\" thay \"là\"; phương án viết \"$8,032MeV/$  nucleon\" tách đơn vị ra ngoài công thức.",
   "moi": {
-   "question": "Năng lượng liên kết của hạt nhân $_{10}^{20}\\mathrm{Ne}$ là $160{,}64$ MeV. Năng lượng liên kết riêng của hạt nhân $_{10}^{20}\\mathrm{Ne}$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 0,
    "options": [
     "8,032 MeV/nucleon.",
     "16,064 MeV/nucleon.",
     "5,535 MeV/nucleon.",
     "160,61 MeV/nucleon."
    ],
-   "answer": 0
+   "question": "Năng lượng liên kết của hạt nhân $_{10}^{20}\\mathrm{Ne}$ là $160{,}64$ MeV. Năng lượng liên kết riêng của hạt nhân $_{10}^{20}\\mathrm{Ne}$ là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng là năng lượng liên kết tính trên mỗi nucleon: $\\varepsilon = \\dfrac{W_{lk}}{A}$, với $A$ là số khối (tổng số nucleon).</p><p class=\"text-base leading-relaxed my-2\">Hạt nhân $^{20}_{10}\\text{Ne}$ có $A = 20$.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon = \\dfrac{160{,}64}{20} = 8{,}032$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($16{,}064$) là chia cho 10, tức dùng số proton $Z$ thay vì số khối $A$. D ($160{,}61$) gần như là chính năng lượng liên kết, chưa chia cho số nucleon. C ($5{,}535$) không đúng vì $5{,}535 \\cdot 20 = 110{,}7 \\ne 160{,}64$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
   "id": 583770,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B2"
   ],
-  "ly_do": "Đề cho khối lượng NGUYÊN TỬ và khối lượng electron; trừ 6 electron: m_hn = 12109,424 → ε = 96,962/13 ≈ 7,5 MeV/nucleon, đáp án 7,2 là do bỏ qua electron."
+  "ly_do": "Đề cho khối lượng NGUYÊN TỬ và khối lượng electron; trừ 6 electron: m_hn = 12109,424 → ε = 96,962/13 ≈ 7,5 MeV/nucleon, đáp án 7,2 là do bỏ qua electron. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "7,5",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng nguyên tử gồm cả 6 electron nên khối lượng hạt nhân: $m_X = 12112,490 - 6\\cdot 0,511 = 12109,424\\ \\text{MeV}/c^2$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $W_{lk} = [6m_p + 7m_n - m_X]c^2 = 6\\cdot 938,256 + 7\\cdot 939,550 - 12109,424 = 96,962\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng: $\\varepsilon = \\dfrac{96,962}{13} \\approx 7,46 \\approx 7,5\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Nếu quên trừ khối lượng electron sẽ ra $\\approx 7,2$ — sai vì đó là khối lượng nguyên tử, không phải hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 7,5.</p>"
+  }
  },
  {
   "id": 589483,

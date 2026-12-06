@@ -14,15 +14,20 @@
   ],
   "ly_do": "Nhiễu 20 J và 100 J không ứng với lỗi nào (chỉ 250 J ra từ nhầm dấu Q); thay bằng −50 J (nhầm công nén thành công sinh) và 150 J (bỏ qua công), viết lại lời giải; sửa \"xin lanh\".",
   "moi": {
-   "question": "Một lượng khí được nhốt trong một xilanh như hình vẽ. Người ta thực hiện một công A = 200 J để nén lượng khí đó, biết nhiệt lượng lượng khí truyền cho môi trường xung quanh là 150 J. Độ biến thiên nội năng của lượng khí đó là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045306981-hinh-2.webp\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
    "options": [
     "250 J.",
     "$-50$ J.",
     "50 J.",
     "150 J."
    ],
-   "answer": 2,
+   "question": "Một lượng khí được nhốt trong một xilanh như hình vẽ. Người ta thực hiện một công A = 200 J để nén lượng khí đó, biết nhiệt lượng lượng khí truyền cho môi trường xung quanh là 150 J. Độ biến thiên nội năng của lượng khí đó là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045306981-hinh-2.webp\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, quy ước $A\\gt 0$ khi khí nhận công, $Q\\lt 0$ khi khí toả nhiệt ra môi trường.</p><p class=\"text-base leading-relaxed my-2\">Khí bị nén nên nhận công $A=+200$ J; khí truyền nhiệt cho môi trường nên $Q=-150$ J: $\\Delta U=200+(-150)=50$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 250 J ra từ $200+150$, lấy $Q=+150$ J, nhầm dấu khi khí toả nhiệt; $-50$ J ra từ $-200+150$, coi khí sinh công trong khi khí bị nén là nhận công; 150 J chỉ là độ lớn nhiệt lượng toả ra, bỏ qua công nén.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng 200 J với 150 J: nhầm dấu khi khí toả nhiệt.",
     "B": "Lấy −200 + 150: coi khí sinh công, trái với khí bị nén.",
@@ -128,15 +133,20 @@
   ],
   "ly_do": "Tự giải ΔU = 175,3 J (đúng); nhiễu 309,7/230/110 không ứng với lỗi nào và lời giải chỉ nói \"không trùng\"; thay bằng 350,6 (quên ½), 195,3 (chỉ ½mv₀²), 90,3 (bình phương hiệu); đề thiếu \"bỏ qua trao đổi nhiệt\", số liệu chưa trong $…$.",
   "moi": {
-   "question": "Một viên đạn chì có khối lượng $m = 100$ g được bắn ra với tốc độ $v_0 = 225$ km/h. Sau khi xuyên qua một tấm thép, tốc độ giảm còn $v = 72$ km/h. Bỏ qua trao đổi nhiệt với môi trường.<br>Độ biến thiên nội năng của hệ viên đạn và tấm thép là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
    "options": [
     "350,6 J.",
     "175,3 J.",
     "195,3 J.",
     "90,3 J."
    ],
-   "answer": 1,
+   "question": "Một viên đạn chì có khối lượng $m = 100$ g được bắn ra với tốc độ $v_0 = 225$ km/h. Sau khi xuyên qua một tấm thép, tốc độ giảm còn $v = 72$ km/h. Bỏ qua trao đổi nhiệt với môi trường.<br>Độ biến thiên nội năng của hệ viên đạn và tấm thép là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt và công của ngoại lực nên động năng mất đi chuyển thành độ tăng nội năng của hệ: $\\Delta U=\\dfrac12 m(v_0^2-v^2)$.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $v_0=225$ km/h $=62{,}5$ m/s; $v=72$ km/h $=20$ m/s; $m=0{,}1$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=\\dfrac12\\cdot 0{,}1\\cdot(62{,}5^2-20^2)=0{,}05\\cdot 3506{,}25\\approx 175{,}3$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 350,6 J là $m(v_0^2-v^2)$, quên hệ số $\\dfrac12$; 195,3 J là $\\dfrac12 mv_0^2$, chỉ tính động năng ban đầu; 90,3 J là $\\dfrac12 m(v_0-v)^2$, bình phương hiệu thay cho hiệu các bình phương.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên hệ số ½ trong động năng.",
     "C": "Chỉ tính động năng ban đầu, bỏ động năng còn lại.",
@@ -153,15 +163,20 @@
   ],
   "ly_do": "Tự giải A = pΔV = 80 J (đúng); nhiễu 160 J và 160 mJ không ứng với lỗi nào, còn nhiệt lượng 400 J (dữ kiện thừa) chưa dùng làm bẫy; thay bằng 400 J (nhầm công với nhiệt) và 320 J (ΔU), giữ 80 kJ (quên đổi lít); sửa \"pit tông\", $2.{10}^5$.",
   "moi": {
-   "question": "Một khối khí lí tưởng được chứa trong xilanh có pit-tông di chuyển được. Khi truyền cho khối khí một nhiệt lượng 400 J, khối khí dãn nở và đẩy pit-tông di chuyển, làm thể tích của khối khí tăng thêm 0,4 lít. Biết áp suất của khối khí là $2\\cdot 10^{5}$ Pa và không đổi trong quá trình khối khí dãn nở.<br>Công mà khối khí đã thực hiện để đẩy pit-tông di chuyển có độ lớn bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
    "options": [
     "80 kJ.",
     "320 J.",
     "80 J.",
     "400 J."
    ],
-   "answer": 2,
+   "question": "Một khối khí lí tưởng được chứa trong xilanh có pit-tông di chuyển được. Khi truyền cho khối khí một nhiệt lượng 400 J, khối khí dãn nở và đẩy pit-tông di chuyển, làm thể tích của khối khí tăng thêm 0,4 lít. Biết áp suất của khối khí là $2\\cdot 10^{5}$ Pa và không đổi trong quá trình khối khí dãn nở.<br>Công mà khối khí đã thực hiện để đẩy pit-tông di chuyển có độ lớn bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình dãn nở đẳng áp ($p$ không đổi) nên công khí sinh ra là $A=p\\Delta V$, với $\\Delta V$ tính bằng $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta V=0{,}4$ lít $=0{,}4\\cdot 10^{-3}\\ \\text{m}^3$: $A=2\\cdot 10^{5}\\cdot 0{,}4\\cdot 10^{-3}=80$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 80 kJ là $2\\cdot 10^{5}\\cdot 0{,}4$ khi chưa đổi lít sang $\\text{m}^3$, lớn gấp 1000 lần; 320 J là $400-80$, tức độ biến thiên nội năng $\\Delta U$ chứ không phải công; 400 J là nhiệt lượng cung cấp, chỉ bằng công nếu nội năng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chưa đổi lít sang mét khối, lớn gấp 1000 lần.",
     "B": "Là độ biến thiên nội năng ΔU = Q − A, không phải công.",
@@ -171,15 +186,15 @@
  },
  {
   "id": 1480469,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11",
    "B12"
   ],
-  "ly_do": "Tự giải T₁ = 2Q/9R = 120 K → −153 °C khớp; đề cần R nhưng không cho giá trị (B11) — thêm R = 8,31 J/(mol.K); lời giải một dòng lẫn khối aligned rỗng, không có Đáp số; viết lại từng bước. [Dò lần 2: thêm R = 8,31]",
+  "ly_do": "Tự giải T₁ = 2Q/9R = 120 K → −153 °C khớp; đề cần R nhưng không cho giá trị (B11) — thêm R = 8,31 J/(mol.K); lời giải một dòng lẫn khối aligned rỗng, không có Đáp số; viết lại từng bước. [Dò lần 2: thêm R = 8,31] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Chu trình thực hiện biến đổi một mol khí lí tưởng như hình bên. Biết p là áp suất, V là thể tích của khí. Có hai quá trình biến đổi trạng thái khí, trong đó áp suất phụ thuộc tuyến tính vào thể tích. Một quá trình biến đổi trạng thái khí đẳng tích. Trong quá trình đẳng tích  $1−2$  khí nhận nhiệt lượng  $Q=4487,4 J$  và nhiệt độ tuyệt đối của nó tăng lên 4 lần. Nhiệt độ tại các trạng thái 2 và 3 bằng nhau. Cho biết nội năng của n mol khí ở nhiệt độ T (đơn vị K ) là  $U=\\frac{3}{2}nRT$ , với $R = 8{,}31$ J/(mol.K) là hằng số khí lí tưởng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224411441-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:196.9px;height:auto\" /><br>Nhiệt độ của khí ở trạng thái 1 bằng bao nhiêu  ${}^{^{\\circ}}C$  (làm tròn kết quả đến chữ số hàng đơn vị)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình 1–2 đẳng tích nên $A=0$ và $Q=\\Delta U_{12}$; khí đơn nguyên tử có $U=\\dfrac32nRT$.</p><p class=\"text-base leading-relaxed my-2\">$Q=\\dfrac32nR(T_2-T_1)=\\dfrac32\\cdot 1\\cdot R\\cdot(4T_1-T_1)=\\dfrac92RT_1$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=\\dfrac{2Q}{9R}=\\dfrac{2\\cdot 4487{,}4}{9\\cdot 8{,}31}=120$ K.</p><p class=\"text-base leading-relaxed my-2\">$t_1=120-273=-153\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-153\\ ^{\\circ}\\text{C}$.</p>"
+   "question": "Chu trình thực hiện biến đổi một mol khí lí tưởng như hình bên. Biết p là áp suất, V là thể tích của khí. Có hai quá trình biến đổi trạng thái khí, trong đó áp suất phụ thuộc tuyến tính vào thể tích. Một quá trình biến đổi trạng thái khí đẳng tích. Trong quá trình đẳng tích  $1−2$  khí nhận nhiệt lượng  $Q=4487,4 J$  và nhiệt độ tuyệt đối của nó tăng lên 4 lần. Nhiệt độ tại các trạng thái 2 và 3 bằng nhau. Cho biết nội năng của n mol khí ở nhiệt độ T (đơn vị K ) là  $U=\\frac{3}{2}nRT$ , với $R=8{,}31$ J/(mol.K) là hằng số khí lí tưởng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224411441-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:196.9px;height:auto\" /><br>Nhiệt độ của khí ở trạng thái 1 bằng bao nhiêu  ${}^{^{\\circ}}C$  (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình 1-2 đẳng tích nên $A=0$ và $\\Delta U_{12}=Q=4487{,}4$ J.</p><p class=\"text-base leading-relaxed my-2\">Với một mol khí: $\\Delta U_{12}=\\dfrac{3}{2}R(T_2-T_1)=\\dfrac{3}{2}R(4T_1-T_1)=\\dfrac{9}{2}RT_1$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra $T_1=\\dfrac{2Q}{9R}=\\dfrac{2\\cdot4487{,}4}{9\\cdot8{,}31}=120$ K $=120-273\\approx-153\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-153\\,^\\circ$C.</p>"
   }
  },
  {
@@ -190,13 +205,20 @@
   ],
   "ly_do": "Tự giải ΔU = 100 + 10 = 110 kJ đúng, nhiễu 10/100/90 đều là lỗi thật; chỉ bỏ dấu cách thừa trước dấu chấm ở bốn phương án, giữ đáp án.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
    "options": [
     "110 kJ.",
     "10 kJ.",
     "90 kJ.",
     "100 kJ."
    ],
-   "answer": 0
+   "question": "Một lượng khí được truyền nhiệt lượng 10 kJ để nóng lên đồng thời bị nén bởi một công có độ lớn 100 kJ . Độ biến thiên nội năng của lượng khí này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $A\\gt0$ khi khí nhận công và $Q\\gt0$ khi khí nhận nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Khí được truyền nhiệt nên $Q=+10$ kJ; khí bị nén (nhận công) nên $A=+100$ kJ: $\\Delta U=100+10=110$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (10 kJ) bỏ qua công; D (100 kJ) bỏ qua nhiệt; C (90 kJ) là $10-100$, tức coi công là âm, nhưng khí bị nén thì nhận công, $A\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -239,19 +261,27 @@
  },
  {
   "id": 1481225,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải: ΔU = Q − p·ΔV = 400 − 1,04·10⁵·1·10⁻³ = 296 J (khớp lời giải, ứng phương án D) nhưng answer = 2 trỏ tới \"104 J\" — khoá đáp án lệch; thầy xác nhận đổi answer thành 3."
+  "ly_do": "Tự giải: ΔU = Q − p·ΔV = 400 − 1,04·10⁵·1·10⁻³ = 296 J (khớp lời giải, ứng phương án D) nhưng answer = 2 trỏ tới \"104 J\" — khoá đáp án lệch; thầy xác nhận đổi answer thành 3. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo đồ thị, quá trình (1)→(2) là đẳng áp với $p=1{,}04p_0=1{,}04\\cdot10^5$ Pa, thể tích tăng từ 1 lít đến 2 lít nên $\\Delta V=10^{-3}$ m³.</p><p class=\"text-base leading-relaxed my-2\">Khí giãn nở, sinh công: $A=-p\\Delta V=-1{,}04\\cdot10^5\\cdot10^{-3}=-104$ J.</p><p class=\"text-base leading-relaxed my-2\">Độ biến thiên nội năng: $\\Delta U=A+Q=-104+400=296$ J. Chọn D.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (400 J) bỏ qua công khí sinh ra; B (504 J) cộng công thay vì trừ; C (104 J) chỉ là độ lớn công khí sinh ra.</p>"
+  }
  },
  {
   "id": 1481226,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải: F_ms = (1,04 − 1)·p₀·S = 0,04·10⁵·50·10⁻⁴ = 20 N (khớp lời giải, ứng phương án C) nhưng answer = 1 trỏ tới \"5,2 N\" — khoá đáp án lệch; thầy xác nhận đổi answer thành 2."
+  "ly_do": "Tự giải: F_ms = (1,04 − 1)·p₀·S = 0,04·10⁵·50·10⁻⁴ = 20 N (khớp lời giải, ứng phương án C) nhưng answer = 1 trỏ tới \"5,2 N\" — khoá đáp án lệch; thầy xác nhận đổi answer thành 2. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông chuyển động đều nên hợp lực bằng 0. Theo phương chuyển động: $F_{kk}-F_{kq}-F_{ms}=0$.</p><p class=\"text-base leading-relaxed my-2\">$F_{ms}=pS-p_0S=1{,}04p_0S-p_0S=0{,}04\\cdot10^5\\cdot50\\cdot10^{-4}=20$ N. Chọn C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,2 N, 5,2 N và 52 N không khớp phép tính, thường do đổi sai đơn vị diện tích ($50\\ \\text{cm}^2=50\\cdot10^{-4}\\ \\text{m}^2$) hoặc sai áp suất khí.</p>"
+  }
  },
  {
   "id": 1492317,
@@ -261,15 +291,14 @@
  },
  {
   "id": 1494002,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10",
    "B12"
   ],
-  "ly_do": "Tự giải |A| = 20·0,05 = 1 J, Q = 0,5 + 1 = 1,5 J khớp; đề thiếu \"pit-tông chuyển động đều\" (cần để A = F_ms·s) và yêu cầu làm tròn/đơn vị (B10); lời giải chỉ hai dòng công thức, không Đáp số; viết lại. [Dò lần 2: thêm giả thiết pit-tông chuyển động đều + làm tròn]",
+  "ly_do": "Tự giải |A| = 20·0,05 = 1 J, Q = 0,5 + 1 = 1,5 J khớp; đề thiếu \"pit-tông chuyển động đều\" (cần để A = F_ms·s) và yêu cầu làm tròn/đơn vị (B10); lời giải chỉ hai dòng công thức, không Đáp số; viết lại. [Dò lần 2: thêm giả thiết pit-tông chuyển động đều + làm tròn] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Người ta cung cấp nhiệt lượng cho chất khí đựng trong một xilanh đặt nằm ngang. Chất khí nở ra, đẩy pit-tông đi một đoạn 5 cm (coi pit-tông chuyển động đều) và nội năng của chất khí tăng $0{,}5$ J. Biết lực ma sát giữa pit-tông và xilanh là 20 N. Bỏ qua áp suất khí quyển. Nhiệt lượng đã cung cấp cho chất khí là bao nhiêu Jun (J)? (Làm tròn kết quả đến chữ số hàng phần mười)<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791252954246-hinh-9.png\" alt=\"Hình 9\" class=\"eq\" style=\"width:9.2px;height:7.1px\" />",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông chuyển động đều nên lực khí cân bằng lực ma sát; độ lớn công khí sinh ra là $|A|=F_{ms}s=20\\cdot 0{,}05=1$ J, khí sinh công nên $A=-1$ J.</p><p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, suy ra $Q=\\Delta U-A=0{,}5-(-1)=1{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,5 J.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí đẩy pit-tông dịch chuyển, bỏ qua áp suất khí quyển nên công khí sinh ra thắng lực ma sát: $|A|=F_{ms}s=20\\cdot0{,}05=1$ J, suy ra công khí nhận $A=-1$ J.</p><p class=\"text-base leading-relaxed my-2\">Theo nguyên lí I: $\\Delta U=Q+A\\Rightarrow Q=\\Delta U-A=0{,}5+1=1{,}5$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,5 J.</p>"
   }
  },
  {
@@ -282,6 +311,11 @@
   ],
   "ly_do": "Tự giải: h₀ = 10 cm đúng; p₁ = 1,2·10⁵ Pa, V₁ ≈ 416,7 cm³, dịch xuống ≈ 1,67 cm nên ý \"1,5 cm\" sai; |A| ≈ 10 J, ΔU = 140 J đúng; ý b dài 3 câu, nhồi dữ kiện, lộ \"áp suất không đổi\" — rút gọn và xếp ý khó nhất xuống cuối (B9), đổi mảng answer theo; lời giải mỗi ý một đoạn.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Vận dụng ΔU = A + Q",
+   "question": "Một xilanh có pittông rất nhẹ, bên trong chứa một lượng khí có thể tích ban đầu 500 cm<sup>3</sup>. Biết diện tích của pittông là 50 cm<sup>2</sup>. Áp suất khí quyển là $p_0 = 10^{5}$ Pa. Xem nhiệt độ khối khí không đổi, bỏ qua ma sát giữa pittông và thành xilanh. Lấy g = 10 m/s².<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224454585-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:106.6px;height:auto\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Đặt lên pittông một quả cân khối lượng m thì pittông dịch chuyển xuống một đoạn x cm, khi đó áp suất khí giảm.",
@@ -300,7 +334,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> Đặt quả cân lên, khí bị nén, thể tích giảm; nhiệt độ không đổi nên $pV$ không đổi (định luật Boyle), do đó áp suất khí tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Chiều cao cột khí ban đầu: $h_0=\\dfrac{V_0}{S}=\\dfrac{500}{50}=10$ cm.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi có quả cân: $p_1=p_0+\\dfrac{mg}{S}=10^{5}+\\dfrac{10\\cdot 10}{50\\cdot 10^{-4}}=1{,}2\\cdot 10^{5}$ Pa. Nén đẳng nhiệt: $p_0V_0=p_1V_1$ nên $V_1=\\dfrac{500}{1{,}2}\\approx 416{,}7\\ \\text{cm}^3$, $h_1=\\dfrac{416{,}7}{50}\\approx 8{,}33$ cm. Pittông dịch xuống $10-8{,}33\\approx 1{,}67$ cm, không phải 1,5 cm.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Khí giãn đẳng áp ở $p_1=1{,}2\\cdot 10^{5}$ Pa từ $V_1$ về $V_0$: $|A|=p_1(V_0-V_1)=1{,}2\\cdot 10^{5}\\cdot(500-416{,}7)\\cdot 10^{-6}\\approx 10$ J. Khí sinh công nên $A=-10$ J; $\\Delta U=A+Q=-10+150=140$ J.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> Đặt quả cân lên, khí bị nén, thể tích giảm; nhiệt độ không đổi nên $pV$ không đổi (định luật Boyle), do đó áp suất khí tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Chiều cao cột khí ban đầu: $h_0=\\dfrac{V_0}{S}=\\dfrac{500}{50}=10$ cm.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Khi có quả cân: $p_1=p_0+\\dfrac{mg}{S}=10^{5}+\\dfrac{10\\cdot 10}{50\\cdot 10^{-4}}=1{,}2\\cdot 10^{5}$ Pa. Nén đẳng nhiệt: $p_0V_0=p_1V_1$ nên $V_1=\\dfrac{500}{1{,}2}\\approx 416{,}7\\ \\text{cm}^3$, $h_1=\\dfrac{416{,}7}{50}\\approx 8{,}33$ cm. Pittông dịch xuống $10-8{,}33\\approx 1{,}67$ cm, không phải 1,5 cm.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Khí giãn đẳng áp ở $p_1=1{,}2\\cdot 10^{5}$ Pa từ $V_1$ về $V_0$: $|A|=p_1(V_0-V_1)=1{,}2\\cdot 10^{5}\\cdot(500-416{,}7)\\cdot 10^{-6}\\approx 10$ J. Khí sinh công nên $A=-10$ J; $\\Delta U=A+Q=-10+150=140$ J.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -311,14 +346,20 @@
   ],
   "ly_do": "Tự giải A = ΔU − Q = −3 J, độ lớn 3 J (đúng); nhiễu 2,5 J (Q/ΔU) và 10 J (Q·ΔU) là phép chia/nhân vô nghĩa vật lí; thay bằng 5 J (coi mọi nhiệt thành công) và 2 J (nhầm công với ΔU), giữ 7 J (cộng thay vì trừ).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
    "options": [
     "7 J.",
     "5 J.",
     "3 J.",
     "2 J."
    ],
-   "answer": 2,
+   "question": "Người ta cung cấp một nhiệt lượng 5 J cho chất khí đựng trong một xi lanh đặt nằm ngang thì thấy nội năng của khí tăng 2 J. Công khí đã thực hiện có độ lớn bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $Q$ là nhiệt lượng khí nhận, $A$ là công khí nhận (khí sinh công thì $A\\lt 0$).</p><p class=\"text-base leading-relaxed my-2\">Khí nhận $Q=5\\ \\text{J}$, nội năng tăng $\\Delta U=2\\ \\text{J}$, nên $A=\\Delta U-Q=2-5=-3\\ \\text{J}$; $A\\lt 0$ nghĩa là khí sinh công, độ lớn $3\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 7 J là $Q+\\Delta U$, cộng thay vì trừ; 5 J là $Q$, coi toàn bộ nhiệt lượng biến thành công, bỏ qua nội năng tăng; 2 J là $\\Delta U$, nhầm công với độ biến thiên nội năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng Q với ΔU thay vì lấy hiệu.",
     "B": "Coi toàn bộ nhiệt lượng thành công, bỏ qua ΔU.",
@@ -334,6 +375,11 @@
   ],
   "ly_do": "Tự giải: T₂ = 180 K, A = 400 J, ΔU = −690,8 J, |Q| = 909·0,01·120 = 1090,8 J. Ý d đúng về vật lí (khí toả 1090,8 J) nhưng bị đánh \"sai\" chỉ vì dấu \"–\" trong \"truyền ra … –1090,8 J\" — mơ hồ, và cả bốn ý chỉ 1 đúng; đổi d thành \"… 1090,8 J\" (Đúng), viết lại lời giải theo ý.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Vận dụng ΔU = A + Q",
+   "question": "Cho 10 g khí lí tưởng nhận công để biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị hình bên. Biết nhiệt độ trạng thái 1 là 300 K. Biết nhiệt dung riêng đẳng áp của khí là cp = 909 (J/kg.K).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224468920-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:200px;height:auto\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt độ của chất khí tại trạng thái (2) là 180 °C.",
@@ -352,7 +398,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình (1)→(2) đẳng áp với $p=100$ kPa, thể tích khí giảm từ $10\\ \\text{dm}^3$ xuống $6\\ \\text{dm}^3$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ nên $T_2=300\\cdot\\dfrac{6}{10}=180$ K $=-93\\ ^{\\circ}\\text{C}$, không phải $180\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> $A=p\\Delta V=100\\cdot 10^{3}\\cdot(10-6)\\cdot 10^{-3}=400$ J; khí bị nén nên nhận công.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> $Q=mc_p\\Delta T=10\\cdot 10^{-3}\\cdot 909\\cdot(180-300)=-1090{,}8$ J nên $\\Delta U=A+Q=400-1090{,}8=-690{,}8$ J: nội năng giảm 690,8 J, không phải tăng.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Nhiệt độ giảm nên khí toả nhiệt, $Q=-1090{,}8$ J, tức khí truyền ra môi trường 1090,8 J.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình (1)→(2) đẳng áp với $p=100$ kPa, thể tích khí giảm từ $10\\ \\text{dm}^3$ xuống $6\\ \\text{dm}^3$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Sai.</b> $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ nên $T_2=300\\cdot\\dfrac{6}{10}=180$ K $=-93\\ ^{\\circ}\\text{C}$, không phải $180\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> $A=p\\Delta V=100\\cdot 10^{3}\\cdot(10-6)\\cdot 10^{-3}=400$ J; khí bị nén nên nhận công.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> $Q=mc_p\\Delta T=10\\cdot 10^{-3}\\cdot 909\\cdot(180-300)=-1090{,}8$ J nên $\\Delta U=A+Q=400-1090{,}8=-690{,}8$ J: nội năng giảm 690,8 J, không phải tăng.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Nhiệt độ giảm nên khí toả nhiệt, $Q=-1090{,}8$ J, tức khí truyền ra môi trường 1090,8 J.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -372,15 +419,20 @@
   ],
   "ly_do": "Tự giải ΔU = 100 − 70 = 30 J (đúng); nhiễu 20/50/40 J không ứng với lỗi nào (lời giải chỉ nói \"không khớp\"); thay bằng 170 J (coi khí nhận công), 70 J (chỉ công), 100 J (chỉ nhiệt); bỏ dấu cách thừa, \"pittông\" → \"pit-tông\".",
   "moi": {
-   "question": "Người ta truyền cho khí trong xilanh nhiệt lượng 100 J. Khí nở ra thực hiện công 70 J đẩy pit-tông lên. Độ biến thiên nội năng của khí là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
    "options": [
     "170 J.",
     "70 J.",
     "30 J.",
     "100 J."
    ],
-   "answer": 2,
+   "question": "Người ta truyền cho khí trong xilanh nhiệt lượng 100 J. Khí nở ra thực hiện công 70 J đẩy pit-tông lên. Độ biến thiên nội năng của khí là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học $\\Delta U=A+Q$, quy ước $Q\\gt 0$ khi khí nhận nhiệt và $A\\gt 0$ khi khí nhận công.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt nên $Q=+100\\ \\text{J}$; khí nở ra đẩy pit-tông là khí sinh công nên $A=-70\\ \\text{J}$. Do đó $\\Delta U=A+Q=-70+100=30\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 170 J là $100+70$, coi khí nhận công thay vì sinh công; 70 J chỉ là công khí sinh ra, bỏ qua nhiệt lượng; 100 J chỉ là nhiệt lượng nhận, bỏ qua công.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng nhiệt với công: coi khí nhận công.",
     "B": "Chỉ lấy công khí sinh ra, bỏ qua nhiệt lượng.",
@@ -404,15 +456,20 @@
   ],
   "ly_do": "Câu \"chọn đáp án không đúng\": phương án D viết \"U = A + Q\" (thiếu Δ) nên cũng sai về hệ thức, thành hai đáp án không đúng; sửa thành ΔU = A + Q, in đậm \"không\", viết lại lời giải nêu vì sao A sai; đáp án A giữ nguyên.",
   "moi": {
-   "question": "Xét khối khí như trong hình vẽ. Dùng tay ấn mạnh và nhanh pittông, đồng thời nung nóng khí bằng ngọn lửa đèn cồn. Chọn đáp án <b>không</b> đúng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047320616-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
    "options": [
     "Nội năng của khối khí giảm một lượng: ΔU = A + Q",
     "Khối khí tiếp xúc ngọn lửa, nhận nhiệt từ bên ngoài nên Q > 0",
     "Khối khí bị nén, nhận công từ bên ngoài nên A > 0",
     "Nội năng của khối khí tăng một lượng: ΔU = A + Q"
    ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấn mạnh và nhanh pit-tông nên khí nhận công, $A\\gt 0$; nung nóng bằng ngọn lửa nên khí nhận nhiệt, $Q\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Do đó $\\Delta U=A+Q\\gt 0$: nội năng của khối khí tăng. Phương án A nói nội năng giảm nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+   "question": "Xét khối khí như trong hình vẽ. Dùng tay ấn mạnh và nhanh pittông, đồng thời nung nóng khí bằng ngọn lửa đèn cồn. Chọn đáp án <b>không</b> đúng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047320616-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấn mạnh và nhanh pit-tông nên khí nhận công, $A\\gt 0$; nung nóng bằng ngọn lửa nên khí nhận nhiệt, $Q\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">Do đó $\\Delta U=A+Q\\gt 0$: nội năng của khối khí tăng. Phương án A nói nội năng giảm nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {

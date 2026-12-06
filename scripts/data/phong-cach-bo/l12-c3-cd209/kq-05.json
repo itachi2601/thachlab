@@ -188,14 +188,20 @@
   ],
   "ly_do": "Tự giải: p₂ > p₃ > p₁ và V₂ = V₃ > V₁ nên T₂ > T₃ > T₁ khớp phương án C; hình ba trạng thái khớp đề; ký hiệu T₃, h₁… viết lẫn trong/ngoài $…$, lỗi \"đật\".",
   "moi": {
-   "question": "Một khối khí lí tưởng được chứa trong một bình kín có pít-tông nhẹ và nhẵn. Nhiệt độ của khối khí ở ba trạng thái ổn định được kí hiệu lần lượt là $T_1$, $T_2$ và $T_3$. + Trạng thái (1): không có vật đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_1$. + Trạng thái (2): một vật có khối lượng $M$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_2$. + Trạng thái (3): một vật có khối lượng $m$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_3$. Biết rằng $M \\gt m$ và $h_1 \\lt h_2 = h_3$. Mối liên hệ đúng giữa nhiệt độ của khối khí ở ba trạng thái là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260120776-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng phương trình trạng thái",
+   "answer": 2,
    "options": [
-    "$T_1 > T_2 = T_3$.",
-    "$T_1 > T_3 > T_2$.",
-    "$T_2 > T_3 > T_1$.",
-    "$T_1 < T_2 = T_3$."
+    "$T_1 \\gt  T_2 = T_3$.",
+    "$T_1 \\gt  T_3 \\gt  T_2$.",
+    "$T_2 \\gt  T_3 \\gt  T_1$.",
+    "$T_1 \\lt  T_2 = T_3$."
    ],
-   "answer": 2
+   "question": "Một khối khí lí tưởng được chứa trong một bình kín có pít-tông nhẹ và nhẵn. Nhiệt độ của khối khí ở ba trạng thái ổn định được kí hiệu lần lượt là $T_1$, $T_2$ và $T_3$. + Trạng thái (1): không có vật đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_1$. + Trạng thái (2): một vật có khối lượng $M$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_2$. + Trạng thái (3): một vật có khối lượng $m$ được đặt lên pít-tông và khoảng cách từ pít-tông đến đáy bình là $h_3$. Biết rằng $M \\gt m$ và $h_1 \\lt h_2 = h_3$. Mối liên hệ đúng giữa nhiệt độ của khối khí ở ba trạng thái là: <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260120776-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong bình có pít-tông nhẹ nằm cân bằng nên áp suất khí bằng áp suất khí quyển cộng áp suất do vật đặt lên: $p=p_0+\\dfrac{mg}{S}$. Với khí lí tưởng khối lượng không đổi, $T\\sim pV$ (vì $\\dfrac{pV}{T}$ không đổi), $V$ tỉ lệ với $h$.</p><p class=\"text-base leading-relaxed my-2\">$p_1=p_0$, $p_2=p_0+\\dfrac{Mg}{S}$, $p_3=p_0+\\dfrac{mg}{S}$ và $M\\gt m$ nên $p_2\\gt p_3\\gt p_1$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 2 và 3 có $h_2=h_3$ nên $V_2=V_3$; $p_2\\gt p_3$ nên $T_2\\gt T_3$.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái 3 so với 1: $p_3\\gt p_1$ và $V_3\\gt V_1$ (vì $h_3\\gt h_1$) nên $T_3\\gt T_1$. Vậy $T_2\\gt T_3\\gt T_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_1\\lt T_2=T_3$ (D) coi hai trạng thái cùng thể tích thì cùng nhiệt độ, quên rằng áp suất khác nhau ($M\\gt m$); $T_1\\gt T_2=T_3$ (A) và $T_1\\gt T_3\\gt T_2$ (B) đều cho $T_1$ lớn nhất, trong khi từ 1 sang 2 hoặc 3 cả $p$ và $V$ đều tăng nên $T$ phải tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {

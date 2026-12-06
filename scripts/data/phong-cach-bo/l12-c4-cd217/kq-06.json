@@ -36,29 +36,54 @@
   ],
   "ly_do": "Nhiễu 1,015 Wb và 97743,423 Wb là số bịa (lời giải không chỉ ra được lỗi sinh ra 1,015); đơn vị V, Wb nằm trong công thức. Thay nhiễu bằng lỗi thật: dùng 220 thay 220√2, chia 100 thay 100π, quên chia ω. Đáp án 0,99 Wb giữ nguyên.",
   "moi": {
-   "question": "Suất điện động cảm ứng do máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (V). Từ thông cực đại qua khung dây có độ lớn bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông qua khung dây",
+   "answer": 1,
    "options": [
     "0,70 Wb.",
     "0,99 Wb.",
     "3,11 Wb.",
     "$220\\sqrt2$ Wb."
    ],
+   "question": "Suất điện động cảm ứng do máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (V). Từ thông cực đại qua khung dây có độ lớn bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$ nên biên độ $E_0=\\omega\\Phi_0$, suy ra $\\Phi_0=\\dfrac{E_0}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">Từ biểu thức: $E_0=220\\sqrt2$ V, $\\omega=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=\\dfrac{220\\sqrt2}{100\\pi}\\approx0{,}99$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,70 Wb là lấy $E_0=220$ V (giá trị hiệu dụng) thay cho $220\\sqrt2$ V; 3,11 Wb là chia cho 100 thay cho $\\omega=100\\pi$; $220\\sqrt2$ Wb là quên chia cho $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng giá trị hiệu dụng 220 V thay cho biên độ $E_0=220\\sqrt2$ V.",
     "C": "Chia cho 100 (lấy nhầm hệ số của $t$ bỏ $\\pi$) thay cho $\\omega=100\\pi$ rad/s.",
     "D": "Lấy luôn $E_0$ làm từ thông, quên chia cho $\\omega$."
-   },
-   "answer": 1
+   }
   }
  },
  {
   "id": 670472,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B6"
   ],
-  "ly_do": "Đáp án lệch lời giải và lệch vật lí: Φ₀ = NBS = 0,2 Wb, ω = 10π rad/s, t = 0 mặt khung ⊥ B nên Φ = 0,2cos(10πt) → a) Sai; I₀ = 2π/5 = 0,4π A (không phải mA) → b) Sai; hình 5 có vành khuyên nên mạch ngoài có dòng xoay chiều → c) Đúng; E₀ = 2π V → d) Sai. Khoá hiện là Đ, Đ, S, S; lời giải ghi S, S, Đ, S. Thầy xác nhận khoá S, S, Đ, S?"
+  "ly_do": "Đáp án lệch lời giải và lệch vật lí: Φ₀ = NBS = 0,2 Wb, ω = 10π rad/s, t = 0 mặt khung ⊥ B nên Φ = 0,2cos(10πt) → a) Sai; I₀ = 2π/5 = 0,4π A (không phải mA) → b) Sai; hình 5 có vành khuyên nên mạch ngoài có dòng xoay chiều → c) Đúng; E₀ = 2π V → d) Sai. Khoá hiện là Đ, Đ, S, S; lời giải ghi S, S, Đ, S. Thầy xác nhận khoá S, S, Đ, S? · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Tại thời điểm t bất kì, từ thông qua khung dây là  $\\Phi (t)=0,2cos\\left(10\\pi t+\\frac{\\pi }{2}\\right)$  (Wb).",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện chạy qua mạch ngoài có cường độ cực đại bằng  $0,4\\pi$  (mA).",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện chạy qua mạch ngoài là dòng điện xoay chiều.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động cảm ứng cực đại trong khung dây là  $2\\sqrt2$  (V).",
+     "answer": false
+    }
+   ]
+  }
  },
  {
   "id": 672160,

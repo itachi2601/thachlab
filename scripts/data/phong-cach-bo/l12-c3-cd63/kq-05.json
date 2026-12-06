@@ -8,14 +8,20 @@
   ],
   "ly_do": "Đáp số 1,865 L đúng; nhiễu 1,061, 2,062, 2,561 L không ứng với lỗi tính nào (lời giải cũ chỉ loại bằng ước lượng). Thay bằng 1,943 L (chỉ xét áp suất), 1,488 L (chỉ xét nhiệt độ), 2,024 L (đảo tỉ số nhiệt độ); đưa đáp án đúng lên A.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
    "options": [
     "1,865 L.",
     "1,943 L.",
     "1,488 L.",
     "2,024 L."
    ],
-   "answer": 0,
+   "question": "Một vận động viên leo núi cần hít vào 2 g không khí ở điều kiện chuẩn (25 °C, 10<sup>5</sup> Pa) trong mỗi nhịp thở. Ở trên núi cao không khí có áp suất và nhiệt độ tương ứng là 79,8 kPa và 13 °C. Biết khối lượng riêng của không khí ở điều kiện chuẩn là 1,29 kg/m<sup>3</sup> và coi khối lượng không khí hít vào trong mỗi nhịp thở là bằng nhau.<br>Tính thể tích không khí người đó phải hít vào trong mỗi nhịp thở khi ở trên núi cao là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng khí mỗi nhịp thở không đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$, với $V_1=\\dfrac{m}{\\rho}=\\dfrac{2\\cdot10^{-3}}{1{,}29}\\approx1{,}550\\cdot10^{-3}\\ \\text{m}^3=1{,}550$ L, $T_1=25+273=298$ K, $T_2=13+273=286$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=V_1\\dfrac{p_1T_2}{p_2T_1}=1{,}550\\cdot\\dfrac{10^{5}\\cdot286}{79{,}8\\cdot10^{3}\\cdot298}\\approx1{,}865$ L.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (1,943 L) chỉ tính áp suất giảm, bỏ qua nhiệt độ: $1{,}550\\cdot\\dfrac{100}{79{,}8}\\approx1{,}943$. C (1,488 L) chỉ tính nhiệt độ giảm, bỏ qua áp suất: $1{,}550\\cdot\\dfrac{286}{298}\\approx1{,}488$. D (2,024 L) đảo tỉ số nhiệt độ: $1{,}550\\cdot\\dfrac{100}{79{,}8}\\cdot\\dfrac{298}{286}\\approx2{,}024$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Chỉ xét áp suất giảm từ 100 kPa xuống 79,8 kPa, bỏ qua nhiệt độ.",
     "C": "Chỉ xét nhiệt độ giảm từ 298 K xuống 286 K, bỏ qua áp suất.",
@@ -53,15 +59,20 @@
   ],
   "ly_do": "Đáp án pV/T đúng; ký hiệu p, V, T và \"pVT\" chưa đặt trong công thức; lời giải có dòng \"Thay số\" vô nghĩa với câu khái niệm. Đưa đáp án đúng lên B, viết lại lời giải.",
   "moi": {
-   "question": "Một khối khí lí tưởng xác định có các thông số trạng thái áp suất $p$, thể tích $V$ và nhiệt độ $T$. Khi khối khí thực hiện quá trình biến đổi trạng thái, hệ thức nào sau đây không đổi?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "$\\frac{VT}{p}$.",
     "$\\frac{pV}{T}$.",
     "$\\frac{p^2 V}{T}$.",
     "$pVT$."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một lượng khí xác định, phương trình trạng thái cho $\\dfrac{pV}{T}=\\text{hằng số}$ trong mọi quá trình biến đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ba biểu thức còn lại thay đổi khi khí chuyển trạng thái. Khi đun nóng đẳng áp ($V$ và $T$ cùng gấp đôi, $p$ không đổi) thì $pVT$ và $\\dfrac{VT}{p}$ đều tăng gấp bốn lần; khi nén đẳng nhiệt ($p$ gấp đôi, $V$ giảm một nửa) thì $\\dfrac{p^2V}{T}$ tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "Một khối khí lí tưởng xác định có các thông số trạng thái áp suất $p$, thể tích $V$ và nhiệt độ $T$. Khi khối khí thực hiện quá trình biến đổi trạng thái, hệ thức nào sau đây không đổi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với một lượng khí xác định, phương trình trạng thái cho $\\dfrac{pV}{T}=\\text{hằng số}$ trong mọi quá trình biến đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ba biểu thức còn lại thay đổi khi khí chuyển trạng thái. Khi đun nóng đẳng áp ($V$ và $T$ cùng gấp đôi, $p$ không đổi) thì $pVT$ và $\\dfrac{VT}{p}$ đều tăng gấp bốn lần; khi nén đẳng nhiệt ($p$ gấp đôi, $V$ giảm một nửa) thì $\\dfrac{p^2V}{T}$ tăng gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -192,15 +203,21 @@
   ],
   "ly_do": "Đáp số 3,5.10^5 Pa đúng; nhiễu 2,4 và 1,7.10^5 Pa không ứng với lỗi tính nào. Thay bằng 3,3.10^5 (bỏ qua nhiệt độ tăng) và 4,9.10^5 (dùng độ Celsius), giữ 3,2.10^5 (đảo tỉ số nhiệt độ); sửa ký hiệu ℃ và dấu thập phân.",
   "moi": {
-   "question": "Một cái bơm chứa 100 cm<sup>3</sup> không khí ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $10^5$ Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 30 cm<sup>3</sup> và nhiệt độ tăng lên đến $40\\ ^\\circ\\text{C}$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "$4{,}9\\cdot10^5$ Pa.",
     "$3{,}5\\cdot10^5$ Pa.",
     "$3{,}3\\cdot10^5$ Pa.",
     "$3{,}2\\cdot10^5$ Pa."
    ],
-   "answer": 1,
+   "question": "Một cái bơm chứa 100 cm<sup>3</sup> không khí ở nhiệt độ $27\\ ^\\circ\\text{C}$ và áp suất $10^5$ Pa. Áp suất của không khí trong bơm khi nó bị nén xuống còn 30 cm<sup>3</sup> và nhiệt độ tăng lên đến $40\\ ^\\circ\\text{C}$ là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định thay đổi cả $p$, $V$, $T$ nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T$ tính bằng kelvin: $T_1=300$ K, $T_2=313$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=\\dfrac{p_1V_1T_2}{V_2T_1}=\\dfrac{10^5\\cdot100\\cdot313}{30\\cdot300}\\approx3{,}5\\cdot10^5$ Pa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($4{,}9\\cdot10^5$ Pa) dùng nhiệt độ Celsius: $10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{40}{27}$. C ($3{,}3\\cdot10^5$ Pa) bỏ qua nhiệt độ tăng: $10^5\\cdot\\dfrac{100}{30}$. D ($3{,}2\\cdot10^5$ Pa) đảo tỉ số nhiệt độ: $10^5\\cdot\\dfrac{100}{30}\\cdot\\dfrac{300}{313}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "lint_ignored": true,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ Celsius thay cho nhiệt độ tuyệt đối.",
     "C": "Chỉ xét thể tích giảm, bỏ qua nhiệt độ tăng từ 27 °C lên 40 °C.",

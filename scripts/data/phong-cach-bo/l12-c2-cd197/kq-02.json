@@ -16,14 +16,20 @@
   ],
   "ly_do": "Phương án D \"Cả 3 phương án đều đúng\" (B5) và A–C chỉ đổi chất rắn/khí/lỏng trong cùng một câu; thay D bằng nguyên tắc nhiệt kế điện trở.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "Sự dãn nở vì nhiệt của chất rắn.",
     "Sự dãn nở vì nhiệt của chất khí.",
     "Sự dãn nở vì nhiệt của chất lỏng.",
     "Sự thay đổi điện trở của kim loại theo nhiệt độ."
    ],
-   "answer": 2,
+   "question": "Nhiệt kế chất lỏng hoạt động dựa trên nguyên tắc nào?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế chất lỏng (thủy ngân, rượu) dựa trên sự dãn nở vì nhiệt của chất lỏng: nhiệt độ tăng thì thể tích chất lỏng tăng và cột chất lỏng dâng lên trong ống mao quản.</p><p class=\"text-base leading-relaxed my-2\">Chiều cao cột chất lỏng thay đổi theo nhiệt độ nên đọc được nhiệt độ trên thang chia độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là nguyên tắc của nhiệt kế kim loại, B là của nhiệt kế khí, D là của nhiệt kế điện trở; không phải nhiệt kế chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dãn nở của chất rắn là nguyên tắc nhiệt kế kim loại.",
     "B": "Dãn nở của chất khí là nguyên tắc nhiệt kế khí.",
@@ -63,13 +69,20 @@
   ],
   "ly_do": "Chữ \"K\" trong phương án A, B là chữ Hy Lạp Κ (U+039A), khác chữ K Latin ở C, D; chuẩn hoá thành K, nội dung giữ nguyên.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "100 K.",
     "373 K.",
     "273 K.",
     "212 K."
    ],
-   "answer": 1
+   "question": "Nhiệt độ của nước đang sôi ở áp suất chuẩn là 100°C. Trong thang nhiệt độ Kelvin, giá trị này tương ứng với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang có cùng khoảng chia, chỉ lệch gốc: 0 °C ứng với 273 K nên $T = t + 273$.</p><p class=\"text-base leading-relaxed my-2\">$T = 100 + 273 = 373$ K.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì 100 K giữ nguyên số đo theo °C, quên cộng 273.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì 273 K là 0 °C (nước đá tan), không phải nước sôi.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì 212 là nhiệt độ sôi của nước theo thang Fahrenheit (212 °F), không phải thang Kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -82,12 +95,35 @@
   ],
   "ly_do": "Đề mất ký hiệu độ (\"(0N)\", \"-500N\" là −50 °N) và lời giải còn chỗ giữ \"⟦ảnh WMF⟧\", dùng <br> thay vì mỗi ý một đoạn; đáp án 4 ý (Đ, S, S, S) đã kiểm đúng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
    "question": "<p class=\"text-base leading-relaxed my-2\">Thang nhiệt độ N (đơn vị $^\\circ\\mathrm{N}$) sử dụng hai điểm chuẩn là điểm nóng chảy của nitơ lỏng và điểm sôi của ete. Nhiệt độ sôi của ete ($35\\ ^\\circ\\mathrm{C}$) được quy ước là $100\\ ^\\circ\\mathrm{N}$; nhiệt độ nóng chảy của nitơ lỏng ($-210\\ ^\\circ\\mathrm{C}$) được quy ước là $-50\\ ^\\circ\\mathrm{N}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt độ nước đá đang tan (0°C) tương ứng với một giá trị dương trên thang N.",
+     "answer": true
+    },
+    {
+     "text": "Công thức chuyển đổi từ thang Celsius (tC) sang thang N (tN) là  $t_N=\\frac{150}{245}.t_C+76$  .",
+     "answer": false
+    },
+    {
+     "text": "Mỗi độ chia trên thang Celsius (1°C) lớn hơn mỗi độ chia trên thang N (1°N).",
+     "answer": false
+    },
+    {
+     "text": "Có một nhiệt độ duy nhất mà tại đó hai thang đo Celsius và thang N cho cùng một giá trị là -40 độ.",
+     "answer": false
+    }
+   ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đặt $t_N = a\\,t_C + b$. Từ hai mốc: $100 = 35a + b$ và $-50 = -210a + b$, suy ra $a = \\dfrac{150}{245} = \\dfrac{30}{49}$ và $b = \\dfrac{550}{7}$. Tại $t_C = 0$: $t_N = \\dfrac{550}{7} \\approx 78{,}6\\ ^\\circ\\mathrm{N} \\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Công thức đúng là $t_N = \\dfrac{30}{49}\\,t_C + \\dfrac{550}{7}$, số hạng tự do xấp xỉ $78{,}6$ chứ không phải $76$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khoảng $245\\ ^\\circ\\mathrm{C}$ ứng với $150\\ ^\\circ\\mathrm{N}$ nên $1\\ ^\\circ\\mathrm{C}$ ứng với $\\dfrac{30}{49}\\ ^\\circ\\mathrm{N} \\lt 1\\ ^\\circ\\mathrm{N}$: độ chia Celsius nhỏ hơn độ chia N, chứ không lớn hơn.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259640285-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai số chỉ bằng nhau khi $m = \\dfrac{30}{49}m + \\dfrac{550}{7}$, suy ra $m = \\dfrac{3850}{19} \\approx 202{,}6$, chứ không phải $-40$.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "B": "Hệ số 30/49 đúng nhưng số hạng tự do là 550/7 ≈ 78,6, không phải 76.",
-    "C": "1 °C ứng 30/49 °N, nhỏ hơn 1 °N.",
-    "D": "Nghiệm của m = 30m/49 + 550/7 là ≈ 202,6, không phải −40."
+    "1": "Hệ số 30/49 đúng nhưng số hạng tự do là 550/7 ≈ 78,6, không phải 76.",
+    "2": "1 °C ứng 30/49 °N, nhỏ hơn 1 °N.",
+    "3": "Nghiệm của m = 30m/49 + 550/7 là ≈ 202,6, không phải −40."
    }
   }
  },
@@ -161,15 +197,20 @@
   ],
   "ly_do": "Đề dài dòng (\"kỹ thuật viên… phòng xét nghiệm\"), phương án D thiếu dấu chấm, lời giải mở thẻ <p> không đóng; đáp số 277 K giữ nguyên.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Mẫu huyết thanh được bảo quản ở $4\\ ^\\circ\\mathrm{C}$. Nhiệt độ tương ứng của mẫu theo thang Kelvin là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "292 K.",
     "277 K.",
     "301 K.",
     "269 K."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin dùng $T = t + 273$.</p><p class=\"text-base leading-relaxed my-2\">$T = 4 + 273 = 277\\ \\mathrm{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ứng với $292 - 273 = 19\\ ^\\circ\\mathrm{C}$ và C ứng với $301 - 273 = 28\\ ^\\circ\\mathrm{C}$; D là $273 - 4 = 269$, trừ thay vì cộng 273.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Mẫu huyết thanh được bảo quản ở $4\\ ^\\circ\\mathrm{C}$. Nhiệt độ tương ứng của mẫu theo thang Kelvin là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin dùng $T = t + 273$.</p><p class=\"text-base leading-relaxed my-2\">$T = 4 + 273 = 277\\ \\mathrm{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ứng với $292 - 273 = 19\\ ^\\circ\\mathrm{C}$ và C ứng với $301 - 273 = 28\\ ^\\circ\\mathrm{C}$; D là $273 - 4 = 269$, trừ thay vì cộng 273.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -230,14 +271,20 @@
   ],
   "ly_do": "Đáp số \"co bớt 10%\" đúng; đề dài, chép lặp chi tiết đánh dấu vạch, bỏ phần thừa và chuẩn dấu chấm phương án.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế thủy ngân bị mờ vạch chia độ nên một học sinh in 101 vạch cách đều nhau rồi dán lên nhiệt kế (vạch đầu ứng với $0\\ ^\\circ\\mathrm{C}$, vạch cuối ứng với $100\\ ^\\circ\\mathrm{C}$). Nhúng nhiệt kế vào nước đá đang tan và nước đang sôi (ở áp suất 1 atm) thì nhiệt kế chỉ $5\\ ^\\circ\\mathrm{C}$ và $95\\ ^\\circ\\mathrm{C}$. Để nhiệt kế chính xác, khoảng cách giữa các vạch cần dãn ra hay co lại bao nhiêu phần trăm so với thiết kế ban đầu?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "Dãn thêm 10%.",
     "Co bớt 15%.",
     "Co bớt 10%.",
     "Dãn thêm 15%."
    ],
-   "answer": 2
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế thủy ngân bị mờ vạch chia độ nên một học sinh in 101 vạch cách đều nhau rồi dán lên nhiệt kế (vạch đầu ứng với $0\\ ^\\circ\\mathrm{C}$, vạch cuối ứng với $100\\ ^\\circ\\mathrm{C}$). Nhúng nhiệt kế vào nước đá đang tan và nước đang sôi (ở áp suất 1 atm) thì nhiệt kế chỉ $5\\ ^\\circ\\mathrm{C}$ và $95\\ ^\\circ\\mathrm{C}$. Để nhiệt kế chính xác, khoảng cách giữa các vạch cần dãn ra hay co lại bao nhiêu phần trăm so với thiết kế ban đầu?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vạch chia đều nên số chỉ nhiệt kế tỉ lệ bậc nhất với nhiệt độ thực; chỉ cần so số khoảng chia ứng với $100^\\circ\\text{C}$ thực với số khoảng chia thiết kế.</p><p class=\"text-base leading-relaxed my-2\">Nước đá tan chỉ vạch $5$, nước sôi chỉ vạch $95$ nên $100^\\circ\\text{C}$ thực chỉ ứng với $95-5=90$ khoảng chia (thiết kế là $100$ khoảng chia).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Muốn $100$ khoảng chia ứng đúng $100^\\circ\\text{C}$, độ dài $100$ khoảng chia phải bằng độ dài $90$ khoảng chia hiện tại: tỉ lệ $\\dfrac{90}{100}=0{,}9$, tức co bớt 10%.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (dãn thêm 10%) sai chiều, mỗi khoảng chia hiện ứng với $\\dfrac{100}{90}\\approx1{,}11^\\circ\\text{C}$ (lớn hơn $1^\\circ\\text{C}$) nên khoảng chia đang quá lớn, phải co lại chứ không dãn. B và D (15%) không đúng vì dữ kiện cho tỉ lệ $\\dfrac{90}{100}=0{,}9$, không phải $0{,}85$ hay $1{,}15$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -268,13 +315,20 @@
   ],
   "ly_do": "Ý khái niệm tốt (100 phần chia); phương án B, C thiếu dấu chấm và ký hiệu độ chưa nằm trong công thức, nội dung giữ nguyên.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "32 phần bằng nhau, mỗi phần ứng với $1\\ ^\\circ\\mathrm{F}$.",
     "180 phần bằng nhau, mỗi phần ứng với $1\\ ^\\circ\\mathrm{C}$.",
     "100 phần bằng nhau, mỗi phần ứng với $1\\ ^\\circ\\mathrm{C}$.",
     "273,16 phần bằng nhau, mỗi phần ứng với $1\\ \\mathrm{K}$."
    ],
-   "answer": 2
+   "question": "Theo thang nhiệt độ Celsius, khoảng từ nhiệt độ đóng băng đến nhiệt độ sôi của nước (ở áp suất tiêu chuẩn) được chia thành",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius lấy nước đá đang tan là $0^{\\circ}\\mathrm{C}$ và nước đang sôi là $100^{\\circ}\\mathrm{C}$ ở áp suất tiêu chuẩn, rồi chia khoảng đó thành $100$ phần bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Mỗi phần là $1^{\\circ}\\mathrm{C}$, nên khoảng từ $0^{\\circ}\\mathrm{C}$ đến $100^{\\circ}\\mathrm{C}$ gồm $100$ phần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phương án A và B thuộc thang Fahrenheit, với nước đóng băng ở $32^{\\circ}\\mathrm{F}$ và sôi ở $212^{\\circ}\\mathrm{F}$, nên khoảng chia thành $180$ phần (mỗi phần $1^{\\circ}\\mathrm{F}$); $32$ là số đo điểm đóng băng, không phải số phần. Phương án D không đúng vì $273{,}16\\,\\mathrm{K}$ là nhiệt độ điểm ba của nước, không phải số phần chia của khoảng này.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -292,15 +346,20 @@
   ],
   "ly_do": "Đề dùng \"độ K\" sai thuật ngữ; nhiễu 673 K bịa. Thay bằng lỗi: 182 = 455 − 273, 1811 = 1538 + 273 (nhiệt độ chứ không phải hiệu), 728 = 455 + 273.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ nóng chảy của đồng và sắt lần lượt là $1083\\ ^\\circ\\mathrm{C}$ và $1538\\ ^\\circ\\mathrm{C}$. Theo thang Kelvin, nhiệt độ nóng chảy của sắt lớn hơn nhiệt độ nóng chảy của đồng bao nhiêu kelvin?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "182 K.",
     "1811 K.",
     "455 K.",
     "728 K."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ nóng chảy của đồng và sắt lần lượt là $1083\\ ^\\circ\\mathrm{C}$ và $1538\\ ^\\circ\\mathrm{C}$. Theo thang Kelvin, nhiệt độ nóng chảy của sắt lớn hơn nhiệt độ nóng chảy của đồng bao nhiêu kelvin?</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chia hai thang như nhau nên hiệu nhiệt độ theo kelvin bằng hiệu theo Celsius: $\\Delta T = \\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T = 1538 - 1083 = 455\\ \\mathrm{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $455 - 273 = 182$ (trừ 273 khỏi hiệu); B là $1538 + 273 = 1811$, nhiệt độ nóng chảy của sắt theo kelvin chứ không phải hiệu; D là $455 + 273 = 728$ (cộng 273 vào hiệu trong khi 273 đã triệt tiêu).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Trừ 273 khỏi hiệu nhiệt độ.",
     "B": "Đây là nhiệt độ nóng chảy của sắt theo K, không phải hiệu.",
@@ -322,14 +381,20 @@
   ],
   "ly_do": "Nhiễu 136,5 K và 32 K không ứng với lỗi nào (lời giải thừa nhận \"không có cơ sở\"); thay bằng 323 K (cộng 273 vào hiệu) và 223 K (273 − 50).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "273 K.",
     "50 K.",
     "323 K.",
     "223 K."
    ],
-   "answer": 1,
+   "question": "Một vật được làm lạnh từ 50°C xuống 0°C. Theo thang nhiệt độ Kelvin, vật này đã giảm đi bao nhiêu độ?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chia của thang Kelvin và Celsius bằng nhau nên độ biến thiên nhiệt độ như nhau: $\\Delta T = \\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T = 50 - 0 = 50\\ \\mathrm{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $273\\ \\mathrm{K}$, lấy hằng số đổi thang làm độ giảm; C là $50 + 273 = 323$, cộng 273 vào hiệu; D là $273 - 50 = 223$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy hằng số 273 của phép đổi thang làm độ giảm nhiệt độ.",
     "C": "Cộng 273 vào hiệu nhiệt độ.",
@@ -346,14 +411,20 @@
   ],
   "ly_do": "Đáp số 50 °C đúng; đề dài và lỗi gõ \"số chi đó\", gọn lại và đưa ký hiệu độ vào công thức.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế thủy ngân bị mờ vạch chia độ nên một học sinh in 101 vạch đều đặn rồi dán lên nhiệt kế (vạch đầu ứng với $0\\ ^\\circ\\mathrm{C}$, vạch cuối ứng với $100\\ ^\\circ\\mathrm{C}$). Nhúng nhiệt kế vào nước đá đang tan và nước đang sôi (ở áp suất 1 atm) thì nhiệt kế chỉ $5\\ ^\\circ\\mathrm{C}$ và $95\\ ^\\circ\\mathrm{C}$. Có một số chỉ của nhiệt kế trùng với nhiệt độ thực của vật. Số chỉ đó là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
    "options": [
     "$60\\ ^\\circ\\mathrm{C}$.",
     "$90\\ ^\\circ\\mathrm{C}$.",
     "$5\\ ^\\circ\\mathrm{C}$.",
     "$50\\ ^\\circ\\mathrm{C}$."
    ],
-   "answer": 3
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một nhiệt kế thủy ngân bị mờ vạch chia độ nên một học sinh in 101 vạch đều đặn rồi dán lên nhiệt kế (vạch đầu ứng với $0\\ ^\\circ\\mathrm{C}$, vạch cuối ứng với $100\\ ^\\circ\\mathrm{C}$). Nhúng nhiệt kế vào nước đá đang tan và nước đang sôi (ở áp suất 1 atm) thì nhiệt kế chỉ $5\\ ^\\circ\\mathrm{C}$ và $95\\ ^\\circ\\mathrm{C}$. Có một số chỉ của nhiệt kế trùng với nhiệt độ thực của vật. Số chỉ đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế chia đều nên số chỉ $t_{nk}$ và nhiệt độ thực $t$ liên hệ bậc nhất; dùng hai mốc 0 °C chỉ 5 °C và 100 °C chỉ 95 °C để lập hệ thức.</p><p class=\"text-base leading-relaxed my-2\">90 độ trên nhiệt kế ứng với 100 độ thực: $t_{nk}=5+0{,}9t$.</p><p class=\"text-base leading-relaxed my-2\">Số chỉ trùng nhiệt độ thực khi $t_{nk}=t$: $t=5+0{,}9t$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 0{,}1t=5$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=50\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">A. Không đúng vì tại thực 60 °C nhiệt kế chỉ $5+0{,}9\\cdot60=59$ °C, khác 60 °C.</p><p class=\"text-base leading-relaxed my-2\">B. Không đúng vì tại thực 90 °C nhiệt kế chỉ $5+0{,}9\\cdot90=86$ °C, khác 90 °C.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì 5 °C là số chỉ khi nhiệt độ thực là 0 °C; tại thực 5 °C nhiệt kế chỉ $9{,}5$ °C.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {

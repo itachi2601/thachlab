@@ -1,382 +1,435 @@
 [
-  {
-    "id": 2057,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý: E0 tỉ lệ nghịch với chu kì; nhiễu đảo chiều tỉ lệ và sai hệ số, lời giải đủ."
-  },
-  {
-    "id": 2066,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Đọc biên độ từ biểu thức e; nhiễu là nhầm hiệu dụng/cực đại kinh điển."
-  },
-  {
-    "id": 2067,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11"
-    ],
-    "ly_do": "Phương án đúng viết $1,25.10^{-3}$ dấu phẩy không bọc {,}; 'véctơ' viết sai chính tả.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây phẳng có đường kính 10 cm đặt trong từ trường đều có độ lớn cảm ứng từ $B = \\dfrac{1}{\\pi}$ T. Từ thông gửi qua vòng dây khi vectơ cảm ứng từ $\\vec{B}$ hợp với mặt phẳng vòng dây một góc $\\alpha = 30^\\circ$ bằng</p>",
-      "options": [
-        "$1{,}25.10^{-3}$ Wb.",
-        "0,005 Wb.",
-        "12,5 Wb.",
-        "50 Wb."
-      ],
-      "answer": 0
-    }
-  },
-  {
-    "id": 2068,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "E0 = ωΦ0 rồi chia căn 2; ba nhiễu đều là lỗi đổi cực đại–hiệu dụng có thật."
-  },
-  {
-    "id": 2069,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B12"
-    ],
-    "ly_do": "Nhiễu A, D dùng ω = 40π và pha −π/2 không ứng với lỗi nào; thay bằng lỗi bỏ pha ban đầu và lỗi viết e cùng dạng cos với Φ.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây dẫn hình chữ nhật có 100 vòng, diện tích mỗi vòng 600 cm², quay đều quanh trục đối xứng của khung với tốc độ 120 vòng/phút trong một từ trường đều có cảm ứng từ bằng 0,2 T. Trục quay vuông góc với các đường cảm ứng từ. Chọn gốc thời gian lúc vectơ pháp tuyến của mặt phẳng khung dây ngược hướng với vectơ cảm ứng từ. Biểu thức suất điện động cảm ứng là</p>",
-      "options": [
-        "$e = 4{,}8\\pi\\sin(4\\pi t)$ (V).",
-        "$e = 4{,}8\\pi\\sin(4\\pi t + \\pi)$ (V).",
-        "$e = 48\\pi\\sin(4\\pi t + \\pi)$ (V).",
-        "$e = 4{,}8\\pi\\cos(4\\pi t + \\pi)$ (V)."
-      ],
-      "answer": 1,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi)$, với $\\varphi$ là góc giữa pháp tuyến và $\\vec{B}$ lúc $t=0$; suất điện động $e=-\\Phi'=NBS\\omega\\sin(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ góc: $\\omega=2\\pi\\cdot\\dfrac{120}{60}=4\\pi$ rad/s; diện tích $S=600$ cm² $=0{,}06$ m².</p><p class=\"text-base leading-relaxed my-2\">Biên độ: $E_0=NBS\\omega=100\\cdot0{,}2\\cdot0{,}06\\cdot4\\pi=4{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">Pháp tuyến ngược hướng $\\vec{B}$ lúc $t=0$ nên $\\varphi=\\pi$, do đó $e=4{,}8\\pi\\sin(4\\pi t+\\pi)$ (V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ pha ban đầu, coi pháp tuyến cùng hướng $\\vec{B}$ lúc $t=0$; C đổi $600$ cm² thành $0{,}6$ m² nên biên độ gấp 10 lần; D viết $e$ cùng dạng côsin với $\\Phi$, quên $e=-\\Phi'$ làm đổi cos thành sin.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-      "distractorNotes": {
-        "A": "Bỏ pha ban đầu: pháp tuyến ngược hướng $\\vec{B}$ nên $\\varphi=\\pi$, không phải 0.",
-        "C": "Đổi 600 cm² thành 0,6 m² nên biên độ lớn gấp 10 lần.",
-        "D": "Viết $e$ cùng dạng cos với $\\Phi$, quên $e=-\\Phi'$ đổi cos thành sin."
-      }
-    }
-  },
-  {
-    "id": 2082,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B2"
-    ],
-    "ly_do": "Trùng ý với câu 5135 (lô 02): cùng đề e = E0cos(ωt + π/2), hỏi góc giữa pháp tuyến và B lúc t = 0; giữ 5135 (phương án ghi độ, lời giải đủ)."
-  },
-  {
-    "id": 2084,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B6",
-      "B12"
-    ],
-    "ly_do": "Nhiễu 3 V, 2 V, 9 V là số bịa, đáp án 10,47 V dài nhất; thay bằng lỗi đổi sai cm², quên 2π, lấy hiệu dụng (giữ đáp án ở D).",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn có diện tích 50 cm² gồm 500 vòng dây quay đều với tốc độ 2000 vòng/phút trong một từ trường đều $\\vec{B}$ có phương vuông góc với trục quay của khung và có độ lớn cảm ứng từ 0,02 T. Giá trị cực đại của suất điện động cảm ứng trong khung dây là</p>",
-      "options": [
-        "1,047 V.",
-        "1,67 V.",
-        "7,40 V.",
-        "10,47 V."
-      ],
-      "answer": 3,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên $E_0=NBS\\omega$, với $\\omega$ tính bằng rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot\\dfrac{2000}{60}\\approx209{,}4$ rad/s; $S=50$ cm² $=5.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=500\\cdot0{,}02\\cdot5.10^{-3}\\cdot209{,}4\\approx10{,}47$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đổi nhầm $50$ cm² $=5.10^{-4}$ m² nên nhỏ đi 10 lần; B lấy $\\omega=\\dfrac{2000}{60}\\approx33{,}3$ rad/s (quên $2\\pi$) nên $E_0\\approx1{,}67$ V; C là giá trị hiệu dụng $\\dfrac{10{,}47}{\\sqrt2}\\approx7{,}40$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-      "distractorNotes": {
-        "A": "Đổi 50 cm² thành $5.10^{-4}$ m² nên kết quả nhỏ đi 10 lần.",
-        "B": "Quên nhân $2\\pi$ khi đổi vòng/phút sang rad/s.",
-        "C": "Tính ra giá trị hiệu dụng $E_0/\\sqrt2$ trong khi đề hỏi giá trị cực đại."
-      }
-    }
-  },
-  {
-    "id": 2085,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B11",
-      "B12"
-    ],
-    "ly_do": "Nhiễu 3 mV, 2 mV, 9,2 mV là số bịa; thay bằng lỗi quên N, quên 2π, chia 2 thay vì √2 (giữ đáp án ở D).",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều có khung dây phẳng gồm 50 vòng dây, mỗi vòng dây có diện tích 2,0 cm². Khung dây quay trong một từ trường đều có độ lớn cảm ứng từ là 0,01 T và hướng vuông góc với trục quay, tốc độ quay ổn định là 20 vòng/giây. Suất điện động cảm ứng hiệu dụng (làm tròn đến hai chữ số có nghĩa) là</p>",
-      "options": [
-        "0,18 mV.",
-        "1,4 mV.",
-        "6,3 mV.",
-        "8,9 mV."
-      ],
-      "answer": 3,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$: $E_0=NBS\\omega$ và giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot20=40\\pi$ rad/s; $S=2{,}0$ cm² $=2{,}0.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=50\\cdot0{,}01\\cdot2{,}0.10^{-4}\\cdot40\\pi\\approx1{,}26.10^{-2}$ V $=12{,}6$ mV.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{12{,}6}{\\sqrt{2}}\\approx8{,}9$ mV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên nhân số vòng $N=50$ nên nhỏ đi 50 lần; B lấy $\\omega=20$ rad/s (quên $2\\pi$) nên $E=\\dfrac{2.10^{-3}}{\\sqrt2}$ V $\\approx1{,}4$ mV; C chia $E_0$ cho 2 thay vì $\\sqrt2$: $\\dfrac{12{,}6}{2}\\approx6{,}3$ mV.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-      "distractorNotes": {
-        "A": "Quên nhân số vòng dây $N$.",
-        "B": "Lấy 20 vòng/giây làm $\\omega$, quên nhân $2\\pi$.",
-        "C": "Chia $E_0$ cho 2 thay vì $\\sqrt2$ khi tính giá trị hiệu dụng."
-      }
-    }
-  },
-  {
-    "id": 2086,
-    "ket_luan": "hoi_thay",
-    "tieu_chi": [
-      "B11",
-      "B10"
-    ],
-    "ly_do": "Đề hỏi nhiệt lượng nhưng phương án ghi đơn vị W; tự tính Q = E²t/R = 7,405²·600/50 ≈ 658 J, không khớp đáp án 675; lời giải dựa 'câu trên'."
-  },
-  {
-    "id": 2087,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B3",
-      "B12"
-    ],
-    "ly_do": "Nhiễu 3 V, 2 V, 9,2 V là số bịa (lớn hơn cả E0); thay bằng lỗi quên ω, dùng f thay ω, chia 2 thay vì √2 (giữ đáp án ở D).",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông gửi qua một khung dây có biểu thức $\\Phi = 2\\sqrt{2}\\cos(300t)$ (mWb). Suất điện động hiệu dụng xuất hiện trong khung dây là</p>",
-      "options": [
-        "0,002 V.",
-        "0,095 V.",
-        "0,42 V.",
-        "0,6 V."
-      ],
-      "answer": 3,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$ nên biên độ $E_0=\\omega\\Phi_0$; giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=2\\sqrt{2}$ mWb $=2\\sqrt{2}.10^{-3}$ Wb; $\\omega=300$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=300\\cdot2\\sqrt{2}.10^{-3}=0{,}6\\sqrt{2}\\approx0{,}85$ V.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{0{,}6\\sqrt{2}}{\\sqrt{2}}=0{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên nhân $\\omega$: $\\dfrac{\\Phi_0}{\\sqrt2}=2.10^{-3}$ V; B dùng tần số $f=\\dfrac{300}{2\\pi}\\approx47{,}7$ Hz thay cho $\\omega$: $\\dfrac{47{,}7\\cdot2\\sqrt2.10^{-3}}{\\sqrt2}\\approx0{,}095$ V; C chia $E_0$ cho 2 thay vì $\\sqrt2$: $\\dfrac{0{,}85}{2}\\approx0{,}42$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-      "distractorNotes": {
-        "A": "Quên nhân $\\omega$, lấy luôn $\\Phi_0/\\sqrt2$.",
-        "B": "Dùng tần số $f$ thay cho tần số góc $\\omega$.",
-        "C": "Chia $E_0$ cho 2 thay vì $\\sqrt2$ khi tính giá trị hiệu dụng."
-      }
-    }
-  },
-  {
-    "id": 2133,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11",
-      "B12"
-    ],
-    "ly_do": "Phương án A viết nhầm 'trong mạch phẳng' (đúng là 'mặt phẳng'); lời giải một dòng, thiếu 'Sai vì'.",
-    "moi": {
-      "options": [
-        "làm cho khung dây dẫn dao động điều hoà trong mặt phẳng nằm trong từ trường đều",
-        "làm cho từ thông qua một khung dây dẫn biến thiên điều hoà",
-        "cho khung dây dẫn quay đều quanh một trục",
-        "cho khung dây dẫn chuyển động tịnh tiến trong từ trường đều"
-      ],
-      "answer": 1,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật cảm ứng điện từ, suất điện động cảm ứng xuất hiện khi từ thông qua mạch biến thiên; từ thông biến thiên điều hoà thì suất điện động biến thiên điều hoà, tức là suất điện động xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D, khung tịnh tiến trong từ trường đều thì từ thông không đổi nên không có suất điện động; C, khung quay quanh trục song song với đường sức thì từ thông vẫn không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
-    }
-  },
-  {
-    "id": 2134,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B2"
-    ],
-    "ly_do": "Trùng ý với câu 5121 cùng lô (nguyên tắc tạo dòng xoay chiều dựa trên cảm ứng điện từ, cùng bốn phương án); giữ 5121."
-  },
-  {
-    "id": 2135,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B7"
-    ],
-    "ly_do": "Câu phủ định chưa in đậm chữ 'không'.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Cách nào dưới đây <b>không</b> tạo ra dòng điện xoay chiều?</p>"
-    }
-  },
-  {
-    "id": 2136,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B5",
-      "B7",
-      "B3"
-    ],
-    "ly_do": "Phương án D 'tăng số vòng dây và tốc độ quay' là ghép A với C; 'Chọn đáp án sai' chưa đúng giọng đề, chữ phủ định chưa nhấn.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây có diện tích không đổi quay đều trong từ trường đều tạo ra suất điện động xoay chiều. Cách nào sau đây <b>không</b> làm tăng giá trị cực đại của suất điện động này?</p>",
-      "options": [
-        "Tăng số vòng dây của khung dây.",
-        "Tăng pha ban đầu của suất điện động.",
-        "Tăng tốc độ quay của khung dây.",
-        "Tăng độ lớn cảm ứng từ của từ trường."
-      ],
-      "answer": 1,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều có suất điện động cực đại $E_0=NBS\\omega$, chỉ phụ thuộc số vòng $N$, cảm ứng từ $B$, diện tích $S$ và tốc độ góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Pha ban đầu chỉ phụ thuộc vị trí của khung lúc chọn gốc thời gian, không ảnh hưởng $E_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, C, D đều làm tăng $E_0$ vì $N$, $\\omega$, $B$ có mặt trong $E_0=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
-      "distractorNotes": {
-        "A": "Tăng $N$ thì $E_0=NBS\\omega$ tăng, nên cách này có làm tăng.",
-        "C": "Tăng $\\omega$ thì $E_0$ tăng, nên cách này có làm tăng.",
-        "D": "Tăng $B$ thì $E_0$ tăng, nên cách này có làm tăng."
-      }
-    }
-  },
-  {
-    "id": 2137,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B7"
-    ],
-    "ly_do": "Câu hỏi phủ định 'không phụ thuộc' chưa in đậm chữ 'không'.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều trong máy phát xoay chiều một pha có giá trị hiệu dụng <b>không</b> phụ thuộc vào yếu tố nào sau đây?</p>"
-    }
-  },
-  {
-    "id": 2138,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B3"
-    ],
-    "ly_do": "Đề viết lỗi 'đường sức từ của một cảm ứng từ trường đều'.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng quay đều quanh một trục vuông góc với các đường sức từ của một từ trường đều $\\vec{B}$. Suất điện động trong khung dây có tần số phụ thuộc vào</p>"
-    }
-  },
-  {
-    "id": 2139,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Chọn công thức E0 = NBSω; nhiễu là nhầm với từ thông cực đại, có lời giải 'Sai vì'."
-  },
-  {
-    "id": 2140,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B4",
-      "B7",
-      "B12"
-    ],
-    "ly_do": "Phương án A trùng hệt đáp án C (hai đáp án đúng), lời giải còn ghi chú lỗi đề gốc; thay A bằng NBS/√2 (quên ω, lẫn với từ thông).",
-    "moi": {
-      "options": [
-        "$\\dfrac{NBS}{\\sqrt2}$",
-        "$\\dfrac{NBS}{\\omega}$",
-        "$\\dfrac{\\omega NBS}{\\sqrt2}$",
-        "$\\omega NBS$"
-      ],
-      "answer": 2,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc đường sức có suất điện động cực đại $E_0=\\omega NBS$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng: $E=\\dfrac{E_0}{\\sqrt2}=\\dfrac{\\omega NBS}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A thiếu $\\omega$, lẫn suất điện động với từ thông cực đại $NBS$; B chia cho $\\omega$ thay vì nhân; D là giá trị cực đại, chưa chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-      "distractorNotes": {
-        "A": "Thiếu $\\omega$: lẫn suất điện động với từ thông cực đại $NBS$.",
-        "B": "Chia cho $\\omega$ thay vì nhân trong $E_0=\\omega NBS$.",
-        "D": "Dừng ở giá trị cực đại $E_0$, quên chia $\\sqrt2$."
-      }
-    }
-  },
-  {
-    "id": 2141,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B12"
-    ],
-    "ly_do": "Lời giải dồn mọi bước vào một đoạn, không có 'Sai vì' cho phương án bẫy (B chia 60 thay vì 30).",
-    "moi": {
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên biên độ suất điện động $E_0=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Diện tích $S=\\pi R^2$; tốc độ góc $\\omega=\\dfrac{2\\pi n}{60}=\\dfrac{\\pi n}{30}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=NB\\pi R^2\\cdot\\dfrac{\\pi n}{30}=\\dfrac{nNBR^2\\pi^2}{30}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên hệ số 2 khi đổi $n$ vòng/phút sang $\\omega$ (lấy $\\omega=\\dfrac{\\pi n}{60}$); A và C dùng $R$ thay $R^2$ và chưa đổi đúng $n$ sang rad/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
-    }
-  },
-  {
-    "id": 2142,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý: phần ứng hoạt động nhờ cảm ứng điện từ; nhiễu là các hiện tượng điện quen thuộc khác."
-  },
-  {
-    "id": 2144,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý về chuyển động của rôto; bốn phương án cùng cấu trúc, ngắn."
-  },
-  {
-    "id": 2145,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Phân biệt stato/rôto khi cuộn dây quay; bốn phương án cùng mẫu 'stato là …'."
-  },
-  {
-    "id": 2146,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Cặp với 2145 nhưng hỏi trường hợp nam châm quay, đáp án khác; phương án cân."
-  },
-  {
-    "id": 2147,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B6"
-    ],
-    "ly_do": "Đáp án đúng dài và chi tiết hơn hẳn ba nhiễu; viết dài thêm ba nhiễu cho cân, giữ nguyên chữ đáp án.",
-    "moi": {
-      "options": [
-        "Giữ cho khung dây quay ổn định và chắc chắn quanh trục quay.",
-        "Đưa dòng điện ra khỏi phần ứng, tránh cho các dây dẫn của phần ứng bị xoắn.",
-        "Đổi chiều dòng điện đưa ra mạch ngoài sau mỗi nửa vòng quay.",
-        "Làm tăng tốc độ quay của khung dây trong từ trường của nam châm."
-      ],
-      "answer": 1
-    }
-  },
-  {
-    "id": 5121,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý nguyên tắc tạo dòng xoay chiều; nhiễu là các hiện tượng dễ lẫn (từ trường quay, tự cảm)."
-  },
-  {
-    "id": 5122,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Đọc E0 từ biểu thức; nhiễu D là nhầm hiệu dụng kinh điển, lời giải có 'Sai vì'."
-  },
-  {
-    "id": 5123,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý: e chậm pha π/2 so với Φ; nhiễu là đảo dấu và cùng/ngược pha, lời giải đủ cho câu biết."
-  },
-  {
-    "id": 5124,
-    "ket_luan": "hoi_thay",
-    "tieu_chi": [
-      "B3"
-    ],
-    "ly_do": "Đề không nói khung quay; nếu khung quay đều thì dòng cực đại khi mặt phẳng khung SONG SONG đường sức (Φ = 0, |e| max), không phải vuông góc như đáp án và lời giải ('cosα = 1' là từ thông cực đại)."
-  },
-  {
-    "id": 5125,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11"
-    ],
-    "ly_do": "Phương án và lời giải viết số thập phân '1,2.10^{-3}', '0,4.6.10^{-3}' trong $…$ không bọc {,}.",
-    "moi": {
-      "options": [
-        "$1{,}2.10^{-3}$ Wb.",
-        "$4{,}8.10^{-3}$ Wb.",
-        "$2{,}4.10^{-3}$ Wb.",
-        "$0{,}6.10^{-3}$ Wb."
-      ],
-      "answer": 2,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều có $\\vec B$ vuông góc trục quay thì $\\Phi=BS\\cos(\\omega t+\\varphi)$, cực đại $\\Phi_0=BS$ (đề không nêu số vòng nên xét một vòng).</p><p class=\"text-base leading-relaxed my-2\">$S=60$ cm² $=6.10^{-3}$ m²; $\\Phi_0=0{,}4\\cdot6.10^{-3}=2{,}4.10^{-3}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bằng $\\dfrac{BS}{2}$, B bằng $2BS$, D bằng $\\dfrac{BS}{4}$, đều thêm hệ số không có trong $\\Phi_0=BS$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
-    }
-  },
-  {
-    "id": 5126,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B12"
-    ],
-    "ly_do": "Lời giải sai dấu: viết e = −Φ' = −E0 sin(...) rồi biến đổi tiếp; đúng là −Φ' = +ωΦ0 sin(ωt + π/2) = E0 cos ωt.",
-    "moi": {
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$; đạo hàm của $\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ là $-\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)=E_0\\cos(\\omega t)$, nên $\\varphi=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D cho $e$ cùng pha với $\\Phi$, bỏ qua $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$; A cộng $\\pi$ cho dấu trừ nhưng quên đạo hàm làm lệch thêm $\\dfrac{\\pi}{2}$ (e chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
-    }
+ {
+  "id": 2057,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: E0 tỉ lệ nghịch với chu kì; nhiễu đảo chiều tỉ lệ và sai hệ số, lời giải đủ."
+ },
+ {
+  "id": 2066,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đọc biên độ từ biểu thức e; nhiễu là nhầm hiệu dụng/cực đại kinh điển."
+ },
+ {
+  "id": 2067,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án đúng viết $1,25.10^{-3}$ dấu phẩy không bọc {,}; 'véctơ' viết sai chính tả.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "$1{,}25.10^{-3}$ Wb.",
+    "0,005 Wb.",
+    "12,5 Wb.",
+    "50 Wb."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây phẳng có đường kính 10 cm đặt trong từ trường đều có độ lớn cảm ứng từ $B = \\dfrac{1}{\\pi}$ T. Từ thông gửi qua vòng dây khi vectơ cảm ứng từ $\\vec{B}$ hợp với mặt phẳng vòng dây một góc $\\alpha = 30^\\circ$ bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua vòng dây: $\\Phi=BS\\cos\\alpha_n$, với $\\alpha_n$ là góc giữa $\\vec{B}$ và pháp tuyến mặt phẳng, không phải góc với mặt phẳng.</p><p class=\"text-base leading-relaxed my-2\">$\\vec{B}$ hợp mặt phẳng $30^\\circ$ nên hợp pháp tuyến $60^\\circ$; bán kính $r=5$ cm $=0{,}05$ m.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi=\\dfrac{1}{\\pi}\\cdot\\pi\\cdot0{,}05^2\\cdot\\cos60^\\circ=1{,}25.10^{-3}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>B. $0{,}005$ Wb có được khi lấy nhầm đường kính $10$ cm làm bán kính: $\\dfrac{1}{\\pi}\\cdot\\pi\\cdot0{,}1^2\\cdot\\cos60^\\circ=0{,}005$.<br>C. $12{,}5$ Wb có được khi quên đổi $r=5$ cm sang mét: $\\dfrac1\\pi\\cdot\\pi\\cdot5^2\\cdot\\cos60^\\circ=12{,}5$.<br>D. $50$ Wb có được khi lấy $r=10$ cm không đổi mét: $10^2\\cdot\\cos60^\\circ=50$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy đường kính 10 cm làm bán kính, nên diện tích vòng dây bị tính gấp 4 lần.",
+    "C": "Quên đổi bán kính từ cm sang m nên diện tích sai lớn, dù đã dùng đúng góc với pháp tuyến.",
+    "D": "Lấy đường kính làm bán kính và không đổi cm sang m, nên diện tích sai rất lớn."
+   },
+   "difficultySource": null
   }
+ },
+ {
+  "id": 2068,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "E0 = ωΦ0 rồi chia căn 2; ba nhiễu đều là lỗi đổi cực đại–hiệu dụng có thật."
+ },
+ {
+  "id": 2069,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu A, D dùng ω = 40π và pha −π/2 không ứng với lỗi nào; thay bằng lỗi bỏ pha ban đầu và lỗi viết e cùng dạng cos với Φ.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "$e = 4{,}8\\pi\\sin(4\\pi t)$ (V).",
+    "$e = 4{,}8\\pi\\sin(4\\pi t + \\pi)$ (V).",
+    "$e = 48\\pi\\sin(4\\pi t + \\pi)$ (V).",
+    "$e = 4{,}8\\pi\\cos(4\\pi t + \\pi)$ (V)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây dẫn hình chữ nhật có 100 vòng, diện tích mỗi vòng 600 cm², quay đều quanh trục đối xứng của khung với tốc độ 120 vòng/phút trong một từ trường đều có cảm ứng từ bằng 0,2 T. Trục quay vuông góc với các đường cảm ứng từ. Chọn gốc thời gian lúc vectơ pháp tuyến của mặt phẳng khung dây ngược hướng với vectơ cảm ứng từ. Biểu thức suất điện động cảm ứng là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi)$, với $\\varphi$ là góc giữa pháp tuyến và $\\vec{B}$ lúc $t=0$; suất điện động $e=-\\Phi'=NBS\\omega\\sin(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ góc: $\\omega=2\\pi\\cdot\\dfrac{120}{60}=4\\pi$ rad/s; diện tích $S=600$ cm² $=0{,}06$ m².</p><p class=\"text-base leading-relaxed my-2\">Biên độ: $E_0=NBS\\omega=100\\cdot0{,}2\\cdot0{,}06\\cdot4\\pi=4{,}8\\pi$ V.</p><p class=\"text-base leading-relaxed my-2\">Pháp tuyến ngược hướng $\\vec{B}$ lúc $t=0$ nên $\\varphi=\\pi$, do đó $e=4{,}8\\pi\\sin(4\\pi t+\\pi)$ (V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ pha ban đầu, coi pháp tuyến cùng hướng $\\vec{B}$ lúc $t=0$; C đổi $600$ cm² thành $0{,}6$ m² nên biên độ gấp 10 lần; D viết $e$ cùng dạng côsin với $\\Phi$, quên $e=-\\Phi'$ làm đổi cos thành sin.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ pha ban đầu: pháp tuyến ngược hướng $\\vec{B}$ nên $\\varphi=\\pi$, không phải 0.",
+    "C": "Đổi 600 cm² thành 0,6 m² nên biên độ lớn gấp 10 lần.",
+    "D": "Viết $e$ cùng dạng cos với $\\Phi$, quên $e=-\\Phi'$ đổi cos thành sin."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2082,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 5135 (lô 02): cùng đề e = E0cos(ωt + π/2), hỏi góc giữa pháp tuyến và B lúc t = 0; giữ 5135 (phương án ghi độ, lời giải đủ)."
+ },
+ {
+  "id": 2084,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B6",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3 V, 2 V, 9 V là số bịa, đáp án 10,47 V dài nhất; thay bằng lỗi đổi sai cm², quên 2π, lấy hiệu dụng (giữ đáp án ở D).",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "1,047 V.",
+    "1,67 V.",
+    "7,40 V.",
+    "10,47 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn có diện tích 50 cm² gồm 500 vòng dây quay đều với tốc độ 2000 vòng/phút trong một từ trường đều $\\vec{B}$ có phương vuông góc với trục quay của khung và có độ lớn cảm ứng từ 0,02 T. Giá trị cực đại của suất điện động cảm ứng trong khung dây là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên $E_0=NBS\\omega$, với $\\omega$ tính bằng rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot\\dfrac{2000}{60}\\approx209{,}4$ rad/s; $S=50$ cm² $=5.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=500\\cdot0{,}02\\cdot5.10^{-3}\\cdot209{,}4\\approx10{,}47$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đổi nhầm $50$ cm² $=5.10^{-4}$ m² nên nhỏ đi 10 lần; B lấy $\\omega=\\dfrac{2000}{60}\\approx33{,}3$ rad/s (quên $2\\pi$) nên $E_0\\approx1{,}67$ V; C là giá trị hiệu dụng $\\dfrac{10{,}47}{\\sqrt2}\\approx7{,}40$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đổi 50 cm² thành $5.10^{-4}$ m² nên kết quả nhỏ đi 10 lần.",
+    "B": "Quên nhân $2\\pi$ khi đổi vòng/phút sang rad/s.",
+    "C": "Tính ra giá trị hiệu dụng $E_0/\\sqrt2$ trong khi đề hỏi giá trị cực đại."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2085,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3 mV, 2 mV, 9,2 mV là số bịa; thay bằng lỗi quên N, quên 2π, chia 2 thay vì √2 (giữ đáp án ở D).",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "0,18 mV.",
+    "1,4 mV.",
+    "6,3 mV.",
+    "8,9 mV."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều có khung dây phẳng gồm 50 vòng dây, mỗi vòng dây có diện tích 2,0 cm². Khung dây quay trong một từ trường đều có độ lớn cảm ứng từ là 0,01 T và hướng vuông góc với trục quay, tốc độ quay ổn định là 20 vòng/giây. Suất điện động cảm ứng hiệu dụng (làm tròn đến hai chữ số có nghĩa) là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$: $E_0=NBS\\omega$ và giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot20=40\\pi$ rad/s; $S=2{,}0$ cm² $=2{,}0.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$E_0=50\\cdot0{,}01\\cdot2{,}0.10^{-4}\\cdot40\\pi\\approx1{,}26.10^{-2}$ V $=12{,}6$ mV.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{12{,}6}{\\sqrt{2}}\\approx8{,}9$ mV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên nhân số vòng $N=50$ nên nhỏ đi 50 lần; B lấy $\\omega=20$ rad/s (quên $2\\pi$) nên $E=\\dfrac{2.10^{-3}}{\\sqrt2}$ V $\\approx1{,}4$ mV; C chia $E_0$ cho 2 thay vì $\\sqrt2$: $\\dfrac{12{,}6}{2}\\approx6{,}3$ mV.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên nhân số vòng dây $N$.",
+    "B": "Lấy 20 vòng/giây làm $\\omega$, quên nhân $2\\pi$.",
+    "C": "Chia $E_0$ cho 2 thay vì $\\sqrt2$ khi tính giá trị hiệu dụng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2086,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11",
+   "B10"
+  ],
+  "ly_do": "Đề hỏi nhiệt lượng nhưng phương án ghi đơn vị W; tự tính Q = E²t/R = 7,405²·600/50 ≈ 658 J, không khớp đáp án 675; lời giải dựa 'câu trên'."
+ },
+ {
+  "id": 2087,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 3 V, 2 V, 9,2 V là số bịa (lớn hơn cả E0); thay bằng lỗi quên ω, dùng f thay ω, chia 2 thay vì √2 (giữ đáp án ở D).",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "0,002 V.",
+    "0,095 V.",
+    "0,42 V.",
+    "0,6 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông gửi qua một khung dây có biểu thức $\\Phi = 2\\sqrt{2}\\cos(300t)$ (mWb). Suất điện động hiệu dụng xuất hiện trong khung dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$ nên biên độ $E_0=\\omega\\Phi_0$; giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=2\\sqrt{2}$ mWb $=2\\sqrt{2}.10^{-3}$ Wb; $\\omega=300$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=300\\cdot2\\sqrt{2}.10^{-3}=0{,}6\\sqrt{2}\\approx0{,}85$ V.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{0{,}6\\sqrt{2}}{\\sqrt{2}}=0{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên nhân $\\omega$: $\\dfrac{\\Phi_0}{\\sqrt2}=2.10^{-3}$ V; B dùng tần số $f=\\dfrac{300}{2\\pi}\\approx47{,}7$ Hz thay cho $\\omega$: $\\dfrac{47{,}7\\cdot2\\sqrt2.10^{-3}}{\\sqrt2}\\approx0{,}095$ V; C chia $E_0$ cho 2 thay vì $\\sqrt2$: $\\dfrac{0{,}85}{2}\\approx0{,}42$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên nhân $\\omega$, lấy luôn $\\Phi_0/\\sqrt2$.",
+    "B": "Dùng tần số $f$ thay cho tần số góc $\\omega$.",
+    "C": "Chia $E_0$ cho 2 thay vì $\\sqrt2$ khi tính giá trị hiệu dụng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2133,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án A viết nhầm 'trong mạch phẳng' (đúng là 'mặt phẳng'); lời giải một dòng, thiếu 'Sai vì'.",
+  "moi": {
+   "options": [
+    "làm cho khung dây dẫn dao động điều hoà trong mặt phẳng nằm trong từ trường đều",
+    "làm cho từ thông qua một khung dây dẫn biến thiên điều hoà",
+    "cho khung dây dẫn quay đều quanh một trục",
+    "cho khung dây dẫn chuyển động tịnh tiến trong từ trường đều"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật cảm ứng điện từ, suất điện động cảm ứng xuất hiện khi từ thông qua mạch biến thiên; từ thông biến thiên điều hoà thì suất điện động biến thiên điều hoà, tức là suất điện động xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D, khung tịnh tiến trong từ trường đều thì từ thông không đổi nên không có suất điện động; C, khung quay quanh trục song song với đường sức thì từ thông vẫn không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 2134,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 5121 cùng lô (nguyên tắc tạo dòng xoay chiều dựa trên cảm ứng điện từ, cùng bốn phương án); giữ 5121."
+ },
+ {
+  "id": 2135,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm chữ 'không'.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cách nào dưới đây <b>không</b> tạo ra dòng điện xoay chiều?</p>"
+  }
+ },
+ {
+  "id": 2136,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B7",
+   "B3"
+  ],
+  "ly_do": "Phương án D 'tăng số vòng dây và tốc độ quay' là ghép A với C; 'Chọn đáp án sai' chưa đúng giọng đề, chữ phủ định chưa nhấn.",
+  "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 1,
+   "options": [
+    "Tăng số vòng dây của khung dây.",
+    "Tăng pha ban đầu của suất điện động.",
+    "Tăng tốc độ quay của khung dây.",
+    "Tăng độ lớn cảm ứng từ của từ trường."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây có diện tích không đổi quay đều trong từ trường đều tạo ra suất điện động xoay chiều. Cách nào sau đây <b>không</b> làm tăng giá trị cực đại của suất điện động này?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều có suất điện động cực đại $E_0=NBS\\omega$, chỉ phụ thuộc số vòng $N$, cảm ứng từ $B$, diện tích $S$ và tốc độ góc $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Pha ban đầu chỉ phụ thuộc vị trí của khung lúc chọn gốc thời gian, không ảnh hưởng $E_0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, C, D đều làm tăng $E_0$ vì $N$, $\\omega$, $B$ có mặt trong $E_0=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tăng $N$ thì $E_0=NBS\\omega$ tăng, nên cách này có làm tăng.",
+    "C": "Tăng $\\omega$ thì $E_0$ tăng, nên cách này có làm tăng.",
+    "D": "Tăng $B$ thì $E_0$ tăng, nên cách này có làm tăng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2137,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu hỏi phủ định 'không phụ thuộc' chưa in đậm chữ 'không'.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều trong máy phát xoay chiều một pha có giá trị hiệu dụng <b>không</b> phụ thuộc vào yếu tố nào sau đây?</p>"
+  }
+ },
+ {
+  "id": 2138,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề viết lỗi 'đường sức từ của một cảm ứng từ trường đều'.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng quay đều quanh một trục vuông góc với các đường sức từ của một từ trường đều $\\vec{B}$. Suất điện động trong khung dây có tần số phụ thuộc vào</p>"
+  }
+ },
+ {
+  "id": 2139,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức E0 = NBSω; nhiễu là nhầm với từ thông cực đại, có lời giải 'Sai vì'."
+ },
+ {
+  "id": 2140,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B4",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Phương án A trùng hệt đáp án C (hai đáp án đúng), lời giải còn ghi chú lỗi đề gốc; thay A bằng NBS/√2 (quên ω, lẫn với từ thông).",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{NBS}{\\sqrt2}$",
+    "$\\dfrac{NBS}{\\omega}$",
+    "$\\dfrac{\\omega NBS}{\\sqrt2}$",
+    "$\\omega NBS$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng gồm $N$ vòng dây, diện tích khung dây là $S$ trong một từ trường đều cảm ứng từ $B$. Cho khung dây quay đều với tốc độ góc $\\omega$ quanh một trục nằm trong mặt phẳng của khung và vuông góc với các đường sức từ. Suất điện động cảm ứng trên khung dây có giá trị hiệu dụng là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc đường sức có suất điện động cực đại $E_0=\\omega NBS$.</p><p class=\"text-base leading-relaxed my-2\">Giá trị hiệu dụng: $E=\\dfrac{E_0}{\\sqrt2}=\\dfrac{\\omega NBS}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A thiếu $\\omega$, lẫn suất điện động với từ thông cực đại $NBS$; B chia cho $\\omega$ thay vì nhân; D là giá trị cực đại, chưa chia $\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Thiếu $\\omega$: lẫn suất điện động với từ thông cực đại $NBS$.",
+    "B": "Chia cho $\\omega$ thay vì nhân trong $E_0=\\omega NBS$.",
+    "D": "Dừng ở giá trị cực đại $E_0$, quên chia $\\sqrt2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2141,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dồn mọi bước vào một đoạn, không có 'Sai vì' cho phương án bẫy (B chia 60 thay vì 30).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec{B}$ nên biên độ suất điện động $E_0=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Diện tích $S=\\pi R^2$; tốc độ góc $\\omega=\\dfrac{2\\pi n}{60}=\\dfrac{\\pi n}{30}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=NB\\pi R^2\\cdot\\dfrac{\\pi n}{30}=\\dfrac{nNBR^2\\pi^2}{30}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên hệ số 2 khi đổi $n$ vòng/phút sang $\\omega$ (lấy $\\omega=\\dfrac{\\pi n}{60}$); A và C dùng $R$ thay $R^2$ và chưa đổi đúng $n$ sang rad/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 2142,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: phần ứng hoạt động nhờ cảm ứng điện từ; nhiễu là các hiện tượng điện quen thuộc khác."
+ },
+ {
+  "id": 2144,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý về chuyển động của rôto; bốn phương án cùng cấu trúc, ngắn."
+ },
+ {
+  "id": 2145,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phân biệt stato/rôto khi cuộn dây quay; bốn phương án cùng mẫu 'stato là …'."
+ },
+ {
+  "id": 2146,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Cặp với 2145 nhưng hỏi trường hợp nam châm quay, đáp án khác; phương án cân."
+ },
+ {
+  "id": 2147,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Đáp án đúng dài và chi tiết hơn hẳn ba nhiễu; viết dài thêm ba nhiễu cho cân, giữ nguyên chữ đáp án.",
+  "moi": {
+   "options": [
+    "Giữ cho khung dây quay ổn định và chắc chắn quanh trục quay.",
+    "Đưa dòng điện ra khỏi phần ứng, tránh cho các dây dẫn của phần ứng bị xoắn.",
+    "Đổi chiều dòng điện đưa ra mạch ngoài sau mỗi nửa vòng quay.",
+    "Làm tăng tốc độ quay của khung dây trong từ trường của nam châm."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 5121,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nguyên tắc tạo dòng xoay chiều; nhiễu là các hiện tượng dễ lẫn (từ trường quay, tự cảm)."
+ },
+ {
+  "id": 5122,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đọc E0 từ biểu thức; nhiễu D là nhầm hiệu dụng kinh điển, lời giải có 'Sai vì'."
+ },
+ {
+  "id": 5123,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: e chậm pha π/2 so với Φ; nhiễu là đảo dấu và cùng/ngược pha, lời giải đủ cho câu biết."
+ },
+ {
+  "id": 5124,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề không nói khung quay; nếu khung quay đều thì dòng cực đại khi mặt phẳng khung SONG SONG đường sức (Φ = 0, |e| max), không phải vuông góc như đáp án và lời giải ('cosα = 1' là từ thông cực đại)."
+ },
+ {
+  "id": 5125,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án và lời giải viết số thập phân '1,2.10^{-3}', '0,4.6.10^{-3}' trong $…$ không bọc {,}.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "$1{,}2.10^{-3}$ Wb.",
+    "$4{,}8.10^{-3}$ Wb.",
+    "$2{,}4.10^{-3}$ Wb.",
+    "$0{,}6.10^{-3}$ Wb."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng dẹt hình chữ nhật có diện tích 60 cm$^2$, quay đều quanh một trục đối xứng (thuộc mặt phẳng khung) trong từ trường đều có véc tơ cảm ứng từ vuông góc với trục quay và có độ lớn 0,4 T. Từ thông cực đại qua khung dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều có $\\vec B$ vuông góc trục quay thì $\\Phi=BS\\cos(\\omega t+\\varphi)$, cực đại $\\Phi_0=BS$ (đề không nêu số vòng nên xét một vòng).</p><p class=\"text-base leading-relaxed my-2\">$S=60$ cm² $=6.10^{-3}$ m²; $\\Phi_0=0{,}4\\cdot6.10^{-3}=2{,}4.10^{-3}$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bằng $\\dfrac{BS}{2}$, B bằng $2BS$, D bằng $\\dfrac{BS}{4}$, đều thêm hệ số không có trong $\\Phi_0=BS$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Thêm hệ số $\\frac{1}{2}$ vào $\\Phi_0$, trong khi từ thông cực đại chỉ là $BS$ với $\\cos\\alpha=1$.",
+    "B": "Nhân thêm hệ số 2 vào $BS$ do nhầm công thức; khung chỉ có một vòng nên không có hệ số này.",
+    "D": "Chia thêm một hệ số không có trong công thức, hoặc đổi cm$^2$ sang m$^2$ sai; $\\Phi_0=BS$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5126,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải sai dấu: viết e = −Φ' = −E0 sin(...) rồi biến đổi tiếp; đúng là −Φ' = +ωΦ0 sin(ωt + π/2) = E0 cos ωt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\Phi'$; đạo hàm của $\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ là $-\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{2}\\right)=E_0\\cos(\\omega t)$, nên $\\varphi=0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D cho $e$ cùng pha với $\\Phi$, bỏ qua $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$; A cộng $\\pi$ cho dấu trừ nhưng quên đạo hàm làm lệch thêm $\\dfrac{\\pi}{2}$ (e chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ }
 ]

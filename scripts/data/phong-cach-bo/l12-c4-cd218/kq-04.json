@@ -36,20 +36,25 @@
   ],
   "ly_do": "Nhiễu D 150 A không ra từ lỗi nào (ghi chú \"cộng trộn số liệu\" bịa); thay bằng 0,2 A (quên nhân N); đơn vị trong $…$ viết thường.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có $1000$ vòng được đặt trong máy phát điện, tốc độ biến thiên từ thông qua mỗi vòng dây là $0{,}1\\ \\text{Wb/s}$. Cuộn dây có điện trở $0{,}5\\ \\Omega$. Cường độ dòng điện qua cuộn dây có độ lớn bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 1,
    "options": [
     "$50\\ \\text{A}$.",
     "$200\\ \\text{A}$.",
     "$100\\ \\text{A}$.",
     "$0{,}2\\ \\text{A}$."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một cuộn dây có $1000$ vòng được đặt trong máy phát điện, tốc độ biến thiên từ thông qua mỗi vòng dây là $0{,}1\\ \\text{Wb/s}$. Cuộn dây có điện trở $0{,}5\\ \\Omega$. Cường độ dòng điện qua cuộn dây có độ lớn bằng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday, cuộn $N$ vòng có $|e|=N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$; theo định luật Ohm $I=\\dfrac{|e|}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$|e|=1000\\cdot0{,}1=100\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow I=\\dfrac{100}{0{,}5}=200\\ \\text{A}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($50$ A) $=100\\cdot0{,}5$, nhân với $R$ thay vì chia; C ($100$ A) là dừng ở $|e|=100$ V, chưa chia cho $R$; D ($0{,}2$ A) $=\\dfrac{0{,}1}{0{,}5}$, quên nhân số vòng $N$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Nhầm định luật Ohm: nhân suất điện động với $R$ thay vì chia cho $R$.",
     "C": "Bỏ sót bước cuối: dừng ở suất điện động $|e|=100$ V, chưa chia cho điện trở $R$.",
     "D": "Quên nhân số vòng $N$: lấy $\\dfrac{0{,}1}{0{,}5}=0{,}2$ A."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -68,20 +73,25 @@
   ],
   "ly_do": "Câu hỏi lủng củng, số liệu không viết trong $…$, nhiễu C, D là công thức bịa; viết lại 4 phương án đều dạng |e| = … để chỉ A cho 10 V; lời giải có \"Chọn đáp án A\" thừa ở đầu.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một mạch kín giảm đều từ $0{,}20\\ \\text{Wb}$ về $0$ trong $0{,}0200\\ \\text{s}$, suất điện động cảm ứng trong mạch có độ lớn $10\\ \\text{V}$. Kết quả này phù hợp với công thức nào sau đây?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 0,
    "options": [
     "$|e|=\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$.",
     "$|e|=|\\Delta\\Phi|\\cdot\\Delta t$.",
     "$|e|=\\dfrac{\\Delta t}{|\\Delta\\Phi|}$.",
     "$|e|=\\dfrac{|\\Delta\\Phi|}{\\Delta t^2}$."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một mạch kín giảm đều từ $0{,}20\\ \\text{Wb}$ về $0$ trong $0{,}0200\\ \\text{s}$, suất điện động cảm ứng trong mạch có độ lớn $10\\ \\text{V}$. Kết quả này phù hợp với công thức nào sau đây?</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$|\\Delta\\Phi|=0{,}20-0=0{,}20\\ \\text{Wb}$, $\\Delta t=0{,}0200\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|=\\dfrac{0{,}20}{0{,}0200}=10\\ \\text{V}$, khớp số liệu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B cho $0{,}20\\cdot0{,}0200=0{,}004$; C cho $\\dfrac{0{,}0200}{0{,}20}=0{,}1$; D cho $\\dfrac{0{,}20}{0{,}0200^2}=500$ — đều không bằng $10$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Nhân $\\Delta\\Phi$ với $\\Delta t$ thay vì chia: cho $0{,}004$, không phải $10$ V.",
     "C": "Đảo ngược tỉ số: $\\dfrac{\\Delta t}{\\Delta\\Phi}=0{,}1$.",
     "D": "Chia cho $\\Delta t^2$: nhầm với gia tốc, cho $500$."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -119,20 +129,25 @@
   ],
   "ly_do": "Nhiễu 90/30/120 V không ra từ lỗi thật (lời giải phải bịa ΔB = 0,45; 0,15; 0,6 T); thay bằng 100 V (dùng B đầu), 40 V (dùng B cuối), 600 V (đổi 2 dm² = 0,2 m²).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây có $1000$ vòng được đặt trong từ trường đều sao cho các đường sức từ vuông góc với mặt phẳng khung. Diện tích giới hạn bởi mỗi vòng là $2\\ \\text{dm}^2$. Cảm ứng từ giảm đều từ $0{,}5\\ \\text{T}$ đến $0{,}2\\ \\text{T}$ trong thời gian $0{,}1\\ \\text{s}$. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 2,
    "options": [
     "$100\\ \\text{V}$.",
     "$40\\ \\text{V}$.",
     "$60\\ \\text{V}$.",
     "$600\\ \\text{V}$."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây có $1000$ vòng được đặt trong từ trường đều sao cho các đường sức từ vuông góc với mặt phẳng khung. Diện tích giới hạn bởi mỗi vòng là $2\\ \\text{dm}^2$. Cảm ứng từ giảm đều từ $0{,}5\\ \\text{T}$ đến $0{,}2\\ \\text{T}$ trong thời gian $0{,}1\\ \\text{s}$. Độ lớn suất điện động cảm ứng xuất hiện trong khung dây bằng</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đường sức vuông góc mặt khung nên $\\alpha=0^\\circ$; $|e|=NS\\left|\\dfrac{\\Delta B}{\\Delta t}\\right|$.</p><p class=\"text-base leading-relaxed my-2\">$S=2\\ \\text{dm}^2=0{,}02\\ \\text{m}^2$, $|\\Delta B|=0{,}5-0{,}2=0{,}3\\ \\text{T}$.</p><p class=\"text-base leading-relaxed my-2\">$|e|=1000\\cdot0{,}02\\cdot\\dfrac{0{,}3}{0{,}1}=60\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($100$ V) dùng $B=0{,}5$ T thay cho $\\Delta B$; B ($40$ V) dùng $B=0{,}2$ T thay cho $\\Delta B$; D ($600$ V) đổi nhầm $2\\ \\text{dm}^2=0{,}2\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Dùng cảm ứng từ ban đầu $0{,}5$ T thay cho độ biến thiên $\\Delta B$: $1000\\cdot0{,}02\\cdot\\dfrac{0{,}5}{0{,}1}=100$ V.",
     "B": "Dùng cảm ứng từ lúc sau $0{,}2$ T thay cho $\\Delta B$: $1000\\cdot0{,}02\\cdot\\dfrac{0{,}2}{0{,}1}=40$ V.",
     "D": "Đổi nhầm $2\\ \\text{dm}^2=0{,}2\\ \\text{m}^2$: kết quả gấp 10 lần, $600$ V."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -260,20 +275,25 @@
   ],
   "ly_do": "Biểu thức dùng dấu chấm làm phép nhân, \"cos\" chưa là \\cos; nhiễu B 2 V không ra từ lỗi nào, thay bằng 1,27 V (quên π trong ω = 100π).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một vòng dây dẫn có biểu thức $\\Phi=\\dfrac{4\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{Wb})$, với $t$ tính bằng s. Độ lớn suất điện động cực đại xuất hiện trong vòng dây này là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 0,
    "options": [
     "$4\\ \\text{V}$.",
     "$1{,}27\\ \\text{V}$.",
     "$2\\sqrt{2}\\ \\text{V}$.",
     "$4\\sqrt{2}\\ \\text{V}$."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Từ thông qua một vòng dây dẫn có biểu thức $\\Phi=\\dfrac{4\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{Wb})$, với $t$ tính bằng s. Độ lớn suất điện động cực đại xuất hiện trong vòng dây này là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ thì suất điện động cực đại $E_0=\\omega\\Phi_0$.</p><p class=\"text-base leading-relaxed my-2\">$E_0=100\\pi\\cdot\\dfrac{4\\cdot10^{-2}}{\\pi}=4\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($1{,}27$ V) $=\\dfrac{100\\cdot4\\cdot10^{-2}}{\\pi}$, lấy $\\omega=100$ quên $\\pi$; C ($2\\sqrt2$ V) là giá trị hiệu dụng; D ($4\\sqrt2$ V) nhân thêm $\\sqrt2$, nhầm chiều đổi hiệu dụng – cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy $\\omega=100$ rad/s, quên $\\pi$: $E_0=\\dfrac{100\\cdot4\\cdot10^{-2}}{\\pi}\\approx1{,}27$ V.",
     "C": "Chia cho $\\sqrt2$ để đổi sang hiệu dụng, trong khi đề hỏi suất điện động cực đại.",
     "D": "Nhân thừa $\\sqrt2$ vào $\\omega\\Phi_0$, nhầm chiều đổi giữa giá trị hiệu dụng và cực đại."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -373,20 +393,25 @@
   ],
   "ly_do": "Bốn phương án và lời giải dùng dấu chấm làm phép nhân (2.10⁻², 2.cos), \"cos\" chưa là \\cos — sửa hình thức cả phương án đúng C (nội dung không đổi); ghi chú D thống nhất với lời giải (bỏ dấu trừ).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Biểu thức từ thông qua một vòng dây dẫn là $\\Phi=\\dfrac{2\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)\\ (\\text{Wb})$. Biểu thức của suất điện động cảm ứng xuất hiện trong vòng dây dẫn đó là</p>",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 2,
    "options": [
     "$e_c=\\dfrac{2\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{V})$.",
     "$e_c=\\dfrac{2\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t-\\dfrac{3\\pi}{4}\\right)\\ (\\text{V})$.",
     "$e_c=2\\cos\\left(100\\pi t-\\dfrac{3\\pi}{4}\\right)\\ (\\text{V})$.",
     "$e_c=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ (\\text{V})$."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biểu thức từ thông qua một vòng dây dẫn là $\\Phi=\\dfrac{2\\cdot10^{-2}}{\\pi}\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)\\ (\\text{Wb})$. Biểu thức của suất điện động cảm ứng xuất hiện trong vòng dây dẫn đó là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $e_c=-\\Phi'(t)$; với $\\Phi=\\Phi_0\\cos x$, $x=100\\pi t-\\dfrac{\\pi}{4}$, $\\Phi_0=\\dfrac{2\\cdot10^{-2}}{\\pi}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">$e_c=\\Phi_0\\cdot100\\pi\\sin x=2\\sin x$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow e_c=2\\cos\\left(x-\\dfrac{\\pi}{2}\\right)=2\\cos\\left(100\\pi t-\\dfrac{3\\pi}{4}\\right)\\ (\\text{V})$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B giữ biên độ $\\Phi_0$, chưa nhân $\\omega=100\\pi$ (A còn sai pha); D đúng biên độ nhưng lấy $e_c=+\\Phi'(t)=-2\\sin x=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$, bỏ dấu trừ của định luật Faraday.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Quên nhân với $\\omega=100\\pi$ khi đạo hàm, và cộng nhầm pha thành $+\\frac{\\pi}{4}$.",
     "B": "Đúng pha nhưng quên nhân $\\omega=100\\pi$ khi lấy đạo hàm, nên biên độ $E_0$ sai.",
     "D": "Bỏ dấu trừ trong $e_c=-\\Phi'(t)$: được $-2\\sin x=2\\cos\\left(100\\pi t+\\frac{\\pi}{4}\\right)$, đúng biên độ nhưng sai pha."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -427,20 +452,25 @@
   ],
   "ly_do": "Nhiễu A 15 V, B 60 V không ra từ lỗi ghi trong ghi chú; thay bằng 56,25 V (dùng Φ ban đầu) và 67,5 V (cộng hai từ thông); rút gọn đề.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Ở bãi giữ xe thông minh, một cuộn dây $300$ vòng đặt dưới mặt đường để phát hiện xe. Khi không có xe, từ thông qua mỗi vòng dây ổn định ở $0{,}015\\ \\text{Wb}$. Khi ô tô đi qua, khung xe kim loại làm từ thông qua mỗi vòng giảm còn $0{,}003\\ \\text{Wb}$ trong khoảng $0{,}08\\ \\text{s}$. Độ lớn suất điện động cảm ứng trung bình trong cuộn dây là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Faraday và định luật Lenz",
+   "answer": 3,
    "options": [
     "$56{,}25\\ \\text{V}$.",
     "$67{,}5\\ \\text{V}$.",
     "$0{,}15\\ \\text{V}$.",
     "$45\\ \\text{V}$."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở bãi giữ xe thông minh, một cuộn dây $300$ vòng đặt dưới mặt đường để phát hiện xe. Khi không có xe, từ thông qua mỗi vòng dây ổn định ở $0{,}015\\ \\text{Wb}$. Khi ô tô đi qua, khung xe kim loại làm từ thông qua mỗi vòng giảm còn $0{,}003\\ \\text{Wb}$ trong khoảng $0{,}08\\ \\text{s}$. Độ lớn suất điện động cảm ứng trung bình trong cuộn dây là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$|e|=N\\left|\\dfrac{\\Delta\\Phi}{\\Delta t}\\right|$ với $\\Delta\\Phi$ là độ biến thiên từ thông qua mỗi vòng.</p><p class=\"text-base leading-relaxed my-2\">$|\\Delta\\Phi|=0{,}015-0{,}003=0{,}012\\ \\text{Wb}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow|e|=300\\cdot\\dfrac{0{,}012}{0{,}08}=45\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($56{,}25$ V) dùng từ thông ban đầu $0{,}015$ Wb thay cho $\\Delta\\Phi$; B ($67{,}5$ V) cộng hai từ thông $0{,}015+0{,}003$; C ($0{,}15$ V) quên nhân số vòng $N=300$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Dùng từ thông ban đầu thay cho độ biến thiên: $300\\cdot\\dfrac{0{,}015}{0{,}08}=56{,}25$ V.",
     "B": "Cộng hai từ thông thay vì trừ: $300\\cdot\\dfrac{0{,}018}{0{,}08}=67{,}5$ V.",
     "C": "Bỏ bước nhân với số vòng N, chỉ tính suất điện động của một vòng dây."
-   }
+   },
+   "difficultySource": "ai"
   }
  }
 ]

@@ -225,11 +225,32 @@
  },
  {
   "id": 673504,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý d ngân hàng ghi Đúng nhưng O2 có M = 32 g/mol (đề cho nguyên tử 16) > Ne 20 g/mol, cùng số mol thì m_B/m_A = 20/32 < 1 nên ý d Sai; lời giải còn chứa ghi chú nội bộ \"đáp án gốc ... cần thầy xem lại\"."
+  "ly_do": "Ý d ngân hàng ghi Đúng nhưng O2 có M = 32 g/mol (đề cho nguyên tử 16) > Ne 20 g/mol, cùng số mol thì m_B/m_A = 20/32 < 1 nên ý d Sai; lời giải còn chứa ghi chú nội bộ \"đáp án gốc ... cần thầy xem lại\". · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Các phân tử khí ở hai bình chuyển động hỗn loạn, không ngừng.",
+     "answer": true
+    },
+    {
+     "text": "Số phân tử trong bình B nhỏ hơn số phân tử trong bình A",
+     "answer": false
+    },
+    {
+     "text": "Động năng tịnh tiến trung bình của các phân tử ở hai bình có giá trị bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng khí ở bình B lớn hơn ở bình A",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bình cùng thể tích, cùng nhiệt độ $30\\ ^\\circ\\text{C}$ và cùng áp suất $160123\\ \\text{Pa}$, theo $pV=nRT$ thì số mol khí hai bình bằng nhau: $n_A=n_B$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Các phân tử khí ở cả hai bình đều chuyển động hỗn loạn, không ngừng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n_A=n_B$ nên số phân tử $N=nN_A$ ở hai bình bằng nhau, không phải bình B nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Động năng tịnh tiến trung bình $\\overline{W_d}=\\dfrac32kT$ chỉ phụ thuộc nhiệt độ, hai bình cùng nhiệt độ nên bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khí oxygen gồm phân tử $O_2$ nên $M_{O_2}=2\\cdot16=32\\ \\text{g/mol}$, còn neon là khí đơn nguyên tử $M_{Ne}=20\\ \\text{g/mol}$. Với $m=nM$ và $n_A=n_B$: $\\dfrac{m_B}{m_A}=\\dfrac{20}{32}\\lt 1$, khối lượng khí ở bình B nhỏ hơn ở bình A.</p>"
+  }
  },
  {
   "id": 673507,
@@ -261,14 +282,20 @@
   ],
   "ly_do": "Nhiễu 2,24 / 1,21 / 2,68 là số bịa, không ứng với lỗi nào; thay bằng tỉ số Celsius 63/27, nhầm T^2 và đảo tỉ số.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
    "options": [
     "2,33 lần.",
     "1,25 lần.",
     "1,12 lần.",
     "0,89 lần."
    ],
-   "answer": 2,
+   "question": "Khi nhiệt độ của một lượng khí lí tưởng tăng từ 27 °C lên nhiệt độ 63 °C thì động năng tịnh tiến trung bình của khí lí tưởng tăng lên",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình tỉ lệ thuận với nhiệt độ tuyệt đối: $\\overline{W_d}=\\dfrac32kT$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$; $T_2=63+273=336\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{\\overline{W_{d2}}}{\\overline{W_{d1}}}=\\dfrac{T_2}{T_1}=\\dfrac{336}{300}=1{,}12$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là tỉ số nhiệt độ Celsius $\\dfrac{63}{27}\\approx2{,}33$. B nhầm động năng tỉ lệ $T^2$: $1{,}12^2\\approx1{,}25$. D đảo tỉ số: $\\dfrac{300}{336}\\approx0{,}89$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ Celsius thay vì kelvin: 63/27 ≈ 2,33.",
     "B": "Nhầm động năng tỉ lệ với T²: 1,12² ≈ 1,25.",

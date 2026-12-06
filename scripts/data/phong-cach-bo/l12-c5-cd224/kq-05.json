@@ -100,15 +100,20 @@
   ],
   "ly_do": "Nhiễu 11,15 và 4,21 không ứng lỗi tính nào; đề nhiều lỗi chính tả ('liêt', 'lẩn lượt', 'notrôn'), ε ghi đơn vị MeV.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân tritium (T) và deuterium (D) tham gia phản ứng nhiệt hạch sinh ra hạt nhân X và một neutron, đồng thời toả ra năng lượng 18,07 MeV. Biết năng lượng liên kết riêng của T và X lần lượt là 2,7 MeV/nucleon và 7,1 MeV/nucleon. Năng lượng liên kết riêng của hạt nhân D xấp xỉ bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 1,
    "options": [
     "3,82 MeV/nucleon.",
     "1,115 MeV/nucleon.",
     "2,23 MeV/nucleon.",
     "19,19 MeV/nucleon."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân tritium (T) và deuterium (D) tham gia phản ứng nhiệt hạch sinh ra hạt nhân X và một neutron, đồng thời toả ra năng lượng 18,07 MeV. Biết năng lượng liên kết riêng của T và X lần lượt là 2,7 MeV/nucleon và 7,1 MeV/nucleon. Năng lượng liên kết riêng của hạt nhân D xấp xỉ bằng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn số nucleon và điện tích: ${}_1^3T+{}_1^2D\\to{}_2^4X+{}_0^1n$, X là ${}_2^4He$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra bằng độ tăng năng lượng liên kết: $Q=W_{lkX}-W_{lkT}-W_{lkD}=4\\varepsilon_X-3\\varepsilon_T-2\\varepsilon_D$.</p><p class=\"text-base leading-relaxed my-2\">$18{,}07=4\\cdot7{,}1-3\\cdot2{,}7-2\\varepsilon_D=20{,}3-2\\varepsilon_D$ $\\Rightarrow \\varepsilon_D\\approx1{,}115\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $2{,}23$ MeV là năng lượng liên kết của D, chưa chia cho $A=2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: quên nhân $\\varepsilon_T$ với 3 nucleon, $2\\varepsilon_D=28{,}4-2{,}7-18{,}07$ cho $\\varepsilon_D\\approx3{,}82$. D: viết ngược $Q=W_{lkT}+W_{lkD}-W_{lkX}$ cho $\\varepsilon_D\\approx19{,}19$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên nhân năng lượng liên kết riêng của T với số nucleon 3.",
     "C": "Đó là năng lượng liên kết của D, chưa chia cho số nucleon 2.",

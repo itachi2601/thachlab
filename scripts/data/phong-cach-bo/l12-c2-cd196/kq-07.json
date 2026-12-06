@@ -84,6 +84,11 @@
   ],
   "ly_do": "Chỉ 1 ý đúng (c), ý d tính ra 0,44 kg nhưng đề ghi 0,48 kg; sửa d thành đúng để có 2 đúng + 2 sai, xếp ý nhận biết lên trước ý tính.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "question": "Quạt điều hòa hoạt động dựa trên nguyên lý bốc hơi tự nhiên của nước với các bước hoạt động chính như sau: Máy bơm nước dẫn từ khay nước lên tấm làm mát Cooling Pad được thiết kế dạng lưới tổ ong, làm tăng diện tích bề mặt tiếp xúc với không khí, không khí nóng được hút từ bên ngoài vào đi qua tấm làm mát, nước ở bề mặt tấm làm mát sẽ hấp thụ nhiệt của luồng khí nóng để bay hơi tự nhiên, khiến nhiệt độ không khí được giảm xuống và hình thành luồng không khí mát. Xét một quạt điều hòa đang hoạt động ổn định: lưu lượng gió 50 lít/giây, nhiệt độ không khí hút vào là 36 °C, nhiệt độ không khí thổi ra là 31 °C, nhiệt hóa hơi riêng của nước là 2,45.10<sup>6</sup> J/kg; khối lượng riêng của không khí trong phòng là 1,2 kg/m<sup>3</sup> và nhiệt dung riêng của không khí là 1000 J/(kg.K).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046647185-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi quạt hoạt động, nước nhận nhiệt từ động cơ của quạt để bay hơi.",
@@ -103,6 +108,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Nước nhận nhiệt từ luồng không khí nóng đi qua tấm làm mát để hóa hơi, không phải từ động cơ của quạt.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nước trên tấm làm mát hóa hơi (bay hơi) và thu nhiệt của không khí đi qua.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Độ chênh lệch nhiệt độ theo kelvin bằng theo độ C: $\\Delta T=36-31=5$ K, chứ không phải 278 K.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khối lượng không khí qua quạt trong 1 giờ: $m_{\\text{kk}}=DV=1{,}2\\cdot50\\cdot10^{-3}\\cdot3600=216$ kg. Nhiệt không khí tỏa ra bằng nhiệt nước thu để hóa hơi: $m_{\\text{kk}}c\\Delta t=m_{\\text{h}}L$.</p><p class=\"text-base leading-relaxed my-2\">$m_{\\text{h}}=\\dfrac{216\\cdot1000\\cdot5}{2{,}45\\cdot10^{6}}\\approx0{,}44$ kg.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Nước nhận nhiệt từ không khí nóng, không phải từ động cơ.",
     "2": "Độ chênh lệch nhiệt độ 5 K bằng 5 °C; 278 K là nhầm đổi 5 °C sang kelvin."
@@ -240,14 +246,20 @@
   ],
   "ly_do": "Phương án C 'Nung nóng' không phải quá trình chuyển thể nên là nhiễu bịa; lời giải dán 'Đáp số: A' vào câu trắc nghiệm.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 3,
    "options": [
     "Thăng hoa và ngưng kết.",
     "Hóa hơi và ngưng tụ.",
     "Nóng chảy và bay hơi.",
     "Nóng chảy và đông đặc."
    ],
-   "answer": 3,
+   "question": "Khi đúc đồng, gang, thép… người ta đã ứng dụng các hiện tượng vật lí nào?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đúc kim loại gồm hai giai đoạn: nung kim loại đến khi nóng chảy (rắn sang lỏng), rồi rót vào khuôn để đông đặc lại (lỏng sang rắn) theo hình dạng của khuôn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: thăng hoa, ngưng kết, hóa hơi, ngưng tụ, bay hơi đều liên quan đến thể khí, trong khi kim loại chỉ chuyển giữa thể rắn và thể lỏng khi đúc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Thăng hoa và ngưng kết là chuyển giữa rắn và khí, không xảy ra khi đúc.",
     "B": "Hóa hơi và ngưng tụ là chuyển giữa lỏng và khí.",
@@ -326,6 +338,11 @@
   ],
   "ly_do": "Ba ý đúng, một ý sai; ý d chỉ nhắc lại định nghĩa. Đổi d thành ý sai đánh vào hiểu lầm 'đông đặc thu nhiệt'.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "question": "Quá trình nóng chảy và đông đặc có nhiều ứng dụng trong đời sống và kỹ thuật.",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Khi chất rắn kết tinh đang nóng chảy thì nhiệt độ của nó không đổi.",
@@ -345,6 +362,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chất rắn kết tinh giữ nhiệt độ không đổi trong suốt quá trình nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chỉ chất rắn kết tinh có nhiệt độ nóng chảy xác định; chất rắn vô định hình (thủy tinh, nhựa) mềm dần trong một khoảng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nóng chảy là quá trình thu nhiệt từ môi trường.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi đông đặc, chất lỏng kết tinh tỏa nhiệt ra môi trường, chứ không thu nhiệt.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Chất rắn vô định hình không có nhiệt độ nóng chảy xác định.",
     "3": "Đông đặc tỏa nhiệt, ngược với nóng chảy."

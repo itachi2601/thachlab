@@ -64,14 +64,20 @@
   ],
   "ly_do": "Bốn phương án lặp nguyên cụm 'Nhiệt độ Xen-xi-út tăng thêm'; dồn cụm chung vào đề, phương án chỉ còn số.",
   "moi": {
-   "question": "Khi nhiệt độ tuyệt đối tăng thêm 7 K thì nhiệt độ Xen-xi-út tăng thêm",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "280 °C.",
     "266 °C.",
     "7 °C.",
     "hơn 7 °C."
    ],
-   "answer": 2
+   "question": "Khi nhiệt độ tuyệt đối tăng thêm 7 K thì nhiệt độ Xen-xi-út tăng thêm",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Kelvin và thang Celsius có cùng độ chia (1 K ứng với $1^\\circ\\text{C}$), chỉ lệch điểm gốc: $T=t+273$. Do đó độ biến thiên nhiệt độ ở hai thang bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\Delta t$ nên khi $T$ tăng thêm $7$ K thì $t$ tăng thêm $7^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($280^\\circ\\text{C}$) là $7+273$ và B ($266^\\circ\\text{C}$) là $273-7$, đều áp dụng hệ thức $T=t+273$ cho độ tăng thay vì cho nhiệt độ. D (\"hơn $7^\\circ\\text{C}$\") không đúng vì khoảng chia hai thang bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -82,14 +88,20 @@
   ],
   "ly_do": "Nhiễu 313 K và 324 K là số bịa không ứng lỗi nào; thay bằng 312 K (bỏ dấu âm) và −312 K (trừ 273 thay vì cộng).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
    "options": [
     "39 K.",
     "312 K.",
     "−312 K.",
     "234 K."
    ],
-   "answer": 3,
+   "question": "Nhiệt độ nóng chảy của thuỷ ngân là ‒39°C. Nhiệt độ này tương ứng với",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T=-39+273=234\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì 39 K bỏ dấu âm của $-39\\ ^\\circ\\text{C}$ và quên cộng 273.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $312=273+39$: coi $-39\\ ^\\circ\\text{C}$ như $+39\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $-312=-39-273$: trừ 273 thay vì cộng; nhiệt độ tuyệt đối không thể âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ dấu âm và quên cộng 273.",
     "B": "Bỏ dấu âm của −39 °C rồi cộng 273.",
@@ -105,14 +117,20 @@
   ],
   "ly_do": "Nhiễu 327 K không ứng lỗi nào (=273+54); thay bằng 27 K (quên đổi) và xáo lại vị trí đáp án.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
    "options": [
     "300 K.",
     "27 K.",
     "273 K.",
     "246 K."
    ],
-   "answer": 0,
+   "question": "Nhiệt độ 27 °C tương ứng với nhiệt độ trong thang Kelvin là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T=27+273=300\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì 27 K giữ nguyên số của thang Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì 273 K ứng với $0\\ ^\\circ\\text{C}$, tức quên cộng 27.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $246=273-27$: trừ thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Giữ nguyên số Celsius, chưa cộng 273.",
     "C": "Chỉ lấy 273, quên cộng 27.",
@@ -147,13 +165,20 @@
   ],
   "ly_do": "Phương án để dấu phẩy thập phân trong $…$ (KaTeX hiện khoảng trắng) và ^{\\circ}C; đổi về chữ thường 'x °C' cho đúng như đề Bộ.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
    "options": [
     "−268,78 °C.",
     "268,78 °C.",
     "−277,22 °C.",
     "277,22 °C."
    ],
-   "answer": 0
+   "question": "Nhiệt độ sôi của helium tại áp suất khí quyển là 4,22 K. Nhiệt độ này trong thang Celsius có giá trị là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Kelvin sang Celsius: $t=T-273$.</p><p class=\"text-base leading-relaxed my-2\">$t=4{,}22-273=-268{,}78\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">B không đúng vì $268{,}78\\ ^\\circ\\text{C}$ đã bỏ dấu âm; 4,22 K nhỏ hơn 273 K nên nhiệt độ Celsius phải âm.</p><p class=\"text-base leading-relaxed my-2\">C không đúng vì $-277{,}22\\ ^\\circ\\text{C}=-273-4{,}22$, cộng 4,22 thay vì trừ; giá trị này còn thấp hơn độ không tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">D không đúng vì $277{,}22\\ ^\\circ\\text{C}=273+4{,}22$, cộng thay vì trừ và sai dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -185,14 +210,20 @@
   ],
   "ly_do": "Nhiễu 135–142 K là số bịa (35+100); thay bằng 35–42 K (quên cộng 273), giữ hai nhiễu một đầu mút trừ và xáo vị trí.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
    "options": [
     "từ 238 K đến 308 K.",
     "từ 35 K đến 42 K.",
     "từ 231 K đến 315 K.",
     "từ 308 K đến 315 K."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Theo thang nhiệt độ Celsius, nhiệt kế y tế đo được nhiệt độ từ $35^\\circ C$ đến $42^\\circ C$. Nếu tính theo thang nhiệt độ Kelvin thì nhiệt kế này đo được nhiệt độ</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Kelvin: $T=t+273$ (cộng, không trừ).</p><p class=\"text-base leading-relaxed my-2\">$T_1=35+273=308\\ \\text{K}$ và $T_2=42+273=315\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $238=273-35$: trừ thay vì cộng ở đầu mút thấp.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì giữ nguyên số Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $231=273-42$: trừ thay vì cộng ở đầu mút cao.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đầu thấp tính 273−35 thay vì 35+273.",
     "B": "Giữ nguyên số Celsius, chưa cộng 273.",
@@ -210,15 +241,20 @@
   ],
   "ly_do": "Đề đặt câu hỏi trước dữ kiện, còn dòng 'cho Câu 3 và Câu 4' và dữ kiện thừa (575 kg, c); nhiễu 4 K bịa; hình chỉ minh hoạ (đã xem), giữ lại.",
   "moi": {
-   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này; không khí lạnh được quạt hút vào máy và được làm ấm lên nhờ hệ thống tản nhiệt. Biết nhiệt độ của nước giảm 5,0 °C khi đi qua máy. Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/bank/439479/1792403837668-1-1738664324.jpg\" alt=\"Hình\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "278 K.",
     "−5 K.",
     "5 K.",
     "268 K."
    ],
-   "answer": 2,
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này; không khí lạnh được quạt hút vào máy và được làm ấm lên nhờ hệ thống tản nhiệt. Biết nhiệt độ của nước giảm 5,0 °C khi đi qua máy. Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/bank/439479/1792403837668-1-1738664324.jpg\" alt=\"Hình\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ giảm nhiệt độ là hiệu hai nhiệt độ; từ $T=t+273$ suy ra $\\Delta T=\\Delta t$ (hằng số 273 triệt tiêu khi lấy hiệu).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=5{,}0\\ ^\\circ\\text{C}$ nên $\\Delta T=5{,}0\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $278=5+273$: áp dụng $T=t+273$ cho độ giảm nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì \"giảm bao nhiêu\" hỏi độ lớn của độ giảm, là số dương.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $268=273-5$: trừ thay vì lấy trực tiếp độ giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng 273 vào độ giảm nhiệt độ.",
     "B": "Nhầm dấu: độ giảm là số dương.",
@@ -257,14 +293,20 @@
   ],
   "ly_do": "Nhiễu 273–292 K không ứng lỗi nào; thay bằng 244–253 K (lấy 273 trừ nhiệt độ).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "Nhiệt độ từ -253 K đến -244 K .",
     "Nhiệt độ từ 20 K đến 29 K .",
     "Nhiệt độ từ 293 K đến 302 K .",
     "Nhiệt độ từ 244 K đến 253 K ."
    ],
-   "answer": 2,
+   "question": "Bản tin dự báo thời tiết nhiệt độ của thành phố Huế như sau: Nhiệt độ từ  $20^{^{\\circ}}C$  đến  $29^{^{\\circ}}C$ . Nhiệt độ trên tương ứng với nhiệt độ nào trong thang nhiệt Kelvin?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quan hệ giữa hai thang: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=20+273=293\\ \\text{K}$ và $T_2=29+273=302\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $20-273=-253$ và $29-273=-244$: trừ 273 thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì giữ nguyên số Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $273-29=244$ và $273-20=253$: lấy 273 trừ nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Trừ 273 thay vì cộng.",
     "B": "Giữ nguyên số Celsius.",
@@ -281,14 +323,20 @@
   ],
   "ly_do": "Nhiễu '73 K và 3 K' là số bịa; thay bằng −273 K và −173 K (trừ 273 thay vì cộng).",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "0 K và 100 K .",
     "273 K và 373 K .",
     "−273 K và −173 K .",
     "32 K và 212 K ."
    ],
-   "answer": 1,
+   "question": "Điểm đóng băng và sôi của nước ở điều kiện chuẩn theo thang Kelvin là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quan hệ giữa hai thang: $T=t+273$; nước đóng băng ở $0\\ ^\\circ\\text{C}$ và sôi ở $100\\ ^\\circ\\text{C}$ ở điều kiện chuẩn.</p><p class=\"text-base leading-relaxed my-2\">$T_1=0+273=273\\ \\text{K}$ và $T_2=100+273=373\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì giữ nguyên số Celsius, chưa cộng 273.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $0-273=-273$ và $100-273=-173$: trừ 273 thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì 32 và 212 là số theo thang Fahrenheit, không phải Kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Giữ nguyên số Celsius.",
     "C": "Trừ 273 thay vì cộng.",
@@ -314,7 +362,11 @@
   ],
   "ly_do": "Đề mất ký hiệu độ (oZ, 1050Z) và ý a) mất công thức nên không xét đúng sai được; viết lại đề và 4 ý theo cùng nội dung, lời giải từng ý.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
    "question": "Một học sinh tạo ra một thang nhiệt độ riêng, gọi là thang Z, có đơn vị là °Z. Nhiệt độ của nước đá đang tan ở 1 atm là $-5\\ ^\\circ Z$ và nhiệt độ của nước sôi ở 1 atm là $105\\ ^\\circ Z$.",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Biểu thức chuyển đổi nhiệt độ từ thang Celsius sang thang Z là $t_Z=1{,}1\\,t_C+5$.",
@@ -334,6 +386,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Thang Z là hàm bậc nhất của thang Celsius: $t_Z=a\\,t_C+b$. Nước đá tan cho $b=-5$; nước sôi cho $a=\\dfrac{105+5}{100}=1{,}1$. Vậy $t_Z=1{,}1\\,t_C-5$, chứ không phải $+5$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $61=1{,}1\\,t_C-5$ nên $t_C=\\dfrac{66}{1{,}1}=60\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $t_C=\\dfrac{104-32}{1{,}8}=40\\ ^\\circ\\text{C}$ nên $t_Z=1{,}1\\cdot40-5=39\\ ^\\circ Z$, chứ không phải $40\\ ^\\circ Z$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Số chỉ hai thang bằng nhau: $X=1{,}1X-5$ nên $X=50$, tức $50\\ ^\\circ\\text{C}$.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Hệ số tự do là −5 (nước đá tan ứng −5 °Z), không phải +5.",
     "2": "104 °F ứng 40 °C, tức 39 °Z; 40 là số °C."
@@ -386,14 +439,20 @@
   ],
   "ly_do": "Phương án mất ký hiệu độ ('680F' đọc thành 680) và nhiễu 100 °F là số bịa; thay bằng 36 °F (quên cộng 32).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
    "options": [
     "68 °F.",
     "20 °F.",
     "261 °F.",
     "36 °F."
    ],
-   "answer": 0,
+   "question": "Giá trị nhiệt độ đo được theo thang nhiệt độ Kelvin là 293 K. Hỏi theo thang nhiệt độ Fahrenheit, nhiệt độ đó có giá trị là bao nhiêu?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi K sang Celsius: $t_C=T-273$; rồi Celsius sang Fahrenheit: $t_F=1{,}8\\,t_C+32$.</p><p class=\"text-base leading-relaxed my-2\">$t_C=293-273=20\\ ^\\circ\\text{C}$ và $t_F=1{,}8\\cdot20+32=68\\ ^\\circ\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì 20 là số Celsius, chưa đổi sang Fahrenheit.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $261=293-32$: trừ 32 thẳng từ số Kelvin.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $36=1{,}8\\cdot20$: quên cộng 32.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Giữ số Celsius, chưa đổi sang Fahrenheit.",
     "C": "Trừ 32 trực tiếp từ số Kelvin.",

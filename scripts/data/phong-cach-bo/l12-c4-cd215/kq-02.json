@@ -86,8 +86,20 @@
   ],
   "ly_do": "Đề nói \"dòng điện có chiều như hình vẽ… đường sức như hình vẽ\" dù mỗi phương án có I, B riêng; lời giải chỉ xét hình B.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quy tắc bàn tay trái, xác định phương chiều lực từ",
+   "answer": 1,
+   "options": [
+    "<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/11/1790138062613-e024.png\" alt=\"Phuong an minh hoa\" />",
+    "<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/11/1790138062996-e025.png\" alt=\"Phuong an minh hoa\" />",
+    "<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/11/1790138063329-e026.png\" alt=\"Phuong an minh hoa\" />",
+    "<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/11/1790138063675-e027.png\" alt=\"Phuong an minh hoa\" />"
+   ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Hình nào sau đây biểu diễn <strong class=\"font-bold\">đúng</strong> hướng lực từ tác dụng lên một đoạn dây dẫn thẳng mang dòng điện $I$ đặt trong từ trường đều?</p>",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ $\\vec F$ vuông góc với cả dòng điện và $\\vec B$; chiều theo quy tắc bàn tay trái.</p><p class=\"text-base leading-relaxed my-2\">Hình B: $I$ đi vào trang, $\\vec B$ sang phải, lòng bàn tay trái hứng $\\vec B$, chiều cổ tay đến ngón giữa đi vào trang thì ngón cái chỉ xuống: khớp hình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình A có $I$ đi ra khỏi trang nên $\\vec F$ phải hướng lên; Hình C ($I$ vào trang, $\\vec B$ hướng lên) và Hình D ($I$ ra khỏi trang, $\\vec B$ hướng xuống) đều cho $\\vec F$ sang phải, hình lại vẽ sang trái.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ $\\vec F$ vuông góc với cả dòng điện và $\\vec B$; chiều theo quy tắc bàn tay trái.</p><p class=\"text-base leading-relaxed my-2\">Hình B: $I$ đi vào trang, $\\vec B$ sang phải, lòng bàn tay trái hứng $\\vec B$, chiều cổ tay đến ngón giữa đi vào trang thì ngón cái chỉ xuống: khớp hình.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình A có $I$ đi ra khỏi trang nên $\\vec F$ phải hướng lên; Hình C ($I$ vào trang, $\\vec B$ hướng lên) và Hình D ($I$ ra khỏi trang, $\\vec B$ hướng xuống) đều cho $\\vec F$ sang phải, hình lại vẽ sang trái.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
   }
  },
  {
@@ -109,11 +121,15 @@
  },
  {
   "id": 456411,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B7"
   ],
-  "ly_do": "Hình bàn tay mâu thuẫn: ngón cái chỉ lên gần mũi tên (1), còn (3) hướng xuống; nếu (1) là lực từ thì đáp án phải là D, đáp án A cho (3) là lực từ ngược hướng ngón cái."
+  "ly_do": "Hình bàn tay mâu thuẫn: ngón cái chỉ lên gần mũi tên (1), còn (3) hướng xuống; nếu (1) là lực từ thì đáp án phải là D, đáp án A cho (3) là lực từ ngược hướng ngón cái. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy tắc bàn tay trái: đặt bàn tay trái sao cho các đường sức từ xuyên vào lòng bàn tay, chiều từ cổ tay đến ngón tay giữa chỉ chiều dòng điện, ngón cái choãi ra $90^\\circ$ chỉ chiều lực từ.</p><p class=\"text-base leading-relaxed my-2\">Trên hình: mũi tên (3) hướng thẳng xuống xuyên qua lòng bàn tay là chiều cảm ứng từ $\\vec B$; mũi tên (2) dọc theo ngón tay giữa là chiều dòng điện $I$; mũi tên (1) dọc theo ngón cái là chiều lực từ $\\vec F$.</p><p class=\"text-base leading-relaxed my-2\">Vậy (1), (2), (3) lần lượt là lực từ, dòng điện, cảm ứng từ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, B, C — gán sai ngón cái hoặc đường sức xuyên lòng bàn tay (ngón cái luôn chỉ lực từ, đường sức vào lòng bàn tay là cảm ứng từ). Chọn D.</p>"
+  }
  },
  {
   "id": 456685,
@@ -214,18 +230,24 @@
   ],
   "ly_do": "Phương án D \"mọi điểm như nhau, không có điểm đặt\" có phần đúng về vật lí (lực phân bố) nên gây tranh cãi; thay bằng nhiễu cùng cấu trúc.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quy tắc bàn tay trái, xác định phương chiều lực từ",
+   "answer": 1,
    "options": [
     "Đầu đoạn dây gần cực Bắc của nam châm",
     "Trung điểm của đoạn dây",
     "Đầu đoạn dây mà dòng điện đi vào",
     "Đầu đoạn dây mà dòng điện đi ra"
    ],
-   "answer": 1,
+   "question": "Lực từ tác dụng lên đoạn dây dẫn mang dòng điện đặt trong từ trường có điểm đặt tại đâu?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ tác dụng đều lên mọi phần tử của đoạn dây thẳng trong từ trường đều; khi biểu diễn bằng một vectơ lực, điểm đặt được lấy tại trung điểm của đoạn dây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: điểm đặt không phụ thuộc đầu dây gần cực nào của nam châm, cũng không phụ thuộc đầu dòng điện đi vào hay đi ra; đổi chiều dòng điện chỉ đổi chiều lực.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "0": "Nhầm rằng lực từ tập trung ở nơi từ trường \"mạnh hơn\" gần cực Bắc.",
-    "2": "Nhầm lực từ đặt tại chỗ dòng điện đi vào dây.",
-    "3": "Nhầm lực từ đặt tại chỗ dòng điện đi ra khỏi dây."
+    "A": "Nhầm rằng lực từ tập trung ở nơi từ trường \"mạnh hơn\" gần cực Bắc.",
+    "C": "Nhầm lực từ đặt tại chỗ dòng điện đi vào dây.",
+    "D": "Nhầm lực từ đặt tại chỗ dòng điện đi ra khỏi dây."
    }
   }
  },
@@ -238,18 +260,24 @@
   ],
   "ly_do": "Đáp án đúng dài nhất; B \"song song với đoạn dây\" và D \"trùng phương dòng điện\" là cùng một ý, thiếu nhiễu thứ tư.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quy tắc bàn tay trái, xác định phương chiều lực từ",
+   "answer": 2,
    "options": [
     "Song song với đường sức từ.",
     "Song song với đoạn dây dẫn.",
     "Vuông góc với đoạn dây và với đường sức từ.",
     "Vuông góc với đoạn dây, song song với đường sức từ."
    ],
-   "answer": 2,
+   "question": "Lực từ $\\vec{F}$ tác dụng lên đoạn dây mang dòng điện có phương như thế nào?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo quy tắc bàn tay trái, lực từ vuông góc với mặt phẳng chứa đoạn dòng điện và $\\vec B$, nên vuông góc đồng thời với đoạn dây và với đường sức từ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và D cho lực từ song song với đường sức từ; B cho lực từ dọc theo dây; cả ba đều trái với tính chất vuông góc của lực từ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "0": "Nhầm lực từ cùng phương với từ trường như lực điện cùng phương điện trường.",
-    "1": "Nhầm lực từ dọc theo dây theo chiều dòng điện.",
-    "3": "Chỉ nhớ lực vuông góc với dây, quên vuông góc với đường sức."
+    "A": "Nhầm lực từ cùng phương với từ trường như lực điện cùng phương điện trường.",
+    "B": "Nhầm lực từ dọc theo dây theo chiều dòng điện.",
+    "D": "Chỉ nhớ lực vuông góc với dây, quên vuông góc với đường sức."
    }
   }
  },

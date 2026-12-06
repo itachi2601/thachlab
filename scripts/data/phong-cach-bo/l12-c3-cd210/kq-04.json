@@ -8,15 +8,20 @@
   ],
   "ly_do": "Nhiễu 2,04 và 2,56 atm là số bịa, phương án B trình bày khác ($1,12 atm$ ...), đề lỗi \"tiêu chuần\"; thay bằng 4,48 (quên n), 11,2 (quên chia V), 1,12 (nhân n hai lần).",
   "moi": {
-   "question": "Ở điều kiện tiêu chuẩn (0 °C, 1 atm), 1 mol khí có thể tích 22,4 lít. Một bình có dung tích 5 lít chứa 0,5 mol khí ở nhiệt độ 0 °C. Áp suất khí trong bình là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 1,
    "options": [
     "1,12 atm.",
     "2,24 atm.",
     "4,48 atm.",
     "11,2 atm."
    ],
-   "answer": 1,
+   "question": "Ở điều kiện tiêu chuẩn (0 °C, 1 atm), 1 mol khí có thể tích 22,4 lít. Một bình có dung tích 5 lít chứa 0,5 mol khí ở nhiệt độ 0 °C. Áp suất khí trong bình là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng ở cùng nhiệt độ $0\\ ^\\circ\\text{C}$ nên từ $pV=nRT$ suy ra $\\dfrac{pV}{n}$ không đổi: $\\dfrac{p_1V_1}{n_1}=\\dfrac{p_2V_2}{n_2}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=\\dfrac{p_1V_1}{n_1}\\cdot\\dfrac{n_2}{V_2}=\\dfrac{1\\cdot22{,}4}{1}\\cdot\\dfrac{0{,}5}{5}=2{,}24\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,12 atm là nhân thêm một lần hệ số $0{,}5$; 4,48 atm là quên nhân $n=0{,}5$ ($22{,}4/5$); 11,2 atm là quên chia cho $V=5$ lít ($0{,}5\\cdot22{,}4$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhân thêm hệ số $0{,}5$ lần thứ hai: $2{,}24\\cdot0{,}5$.",
     "C": "Quên nhân số mol: $22{,}4/5$.",
@@ -67,6 +72,11 @@
   ],
   "ly_do": "Cả 4 ý đều sai (B8); đổi ý a) thành \"300 K\" và ý b) thành \"24,9 lít\" (đúng), giữ ý c, d sai, viết lại lời giải theo từng ý.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Một bình kín chứa 1 mol nitrogen, áp suất khí là 10<sup>5</sup> Pa, ở nhiệt độ 27 °C. Biết hằng số khí là R = 8,31 (J/mol.K); Hằng số Boltzmann k = 1,38.10<sup>−23</sup> (J/K).",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt độ tuyệt đối của khí trong bình là 300 K.",
@@ -85,7 +95,8 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi nhiệt độ: $T=27+273=300$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ tuyệt đối là 300 K (kelvin viết K, không kèm dấu độ).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $V=\\dfrac{nRT}{p}=\\dfrac{1\\cdot8{,}31\\cdot300}{10^5}=0{,}02493\\ \\text{m}^3\\approx24{,}9$ lít.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\overline{W}=\\dfrac{3}{2}kT=1{,}5\\cdot1{,}38\\cdot10^{-23}\\cdot300=6{,}21\\cdot10^{-21}$ J chứ không phải $2{,}67\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Lượng khí còn lại: $n'=\\dfrac{p'V}{RT'}=\\dfrac{0{,}25\\cdot10^5\\cdot0{,}02493}{8{,}31\\cdot293}\\approx0{,}256$ mol.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta n=1-0{,}256\\approx0{,}74$ mol khí đã thoát ra, không phải 0,2 mol.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi nhiệt độ: $T=27+273=300$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ tuyệt đối là 300 K (kelvin viết K, không kèm dấu độ).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $V=\\dfrac{nRT}{p}=\\dfrac{1\\cdot8{,}31\\cdot300}{10^5}=0{,}02493\\ \\text{m}^3\\approx24{,}9$ lít.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\overline{W}=\\dfrac{3}{2}kT=1{,}5\\cdot1{,}38\\cdot10^{-23}\\cdot300=6{,}21\\cdot10^{-21}$ J chứ không phải $2{,}67\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Lượng khí còn lại: $n'=\\dfrac{p'V}{RT'}=\\dfrac{0{,}25\\cdot10^5\\cdot0{,}02493}{8{,}31\\cdot293}\\approx0{,}256$ mol.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta n=1-0{,}256\\approx0{,}74$ mol khí đã thoát ra, không phải 0,2 mol.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -135,12 +146,12 @@
  },
  {
   "id": 457603,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B1",
    "B2"
   ],
-  "ly_do": "Ba trong bốn ý (tỉ lệ 2NaN₃→3N₂, số mol NaN₃ từ 100 g, 64,6 g N₂) là phản ứng hoá học, chỉ ý d) là khí lí tưởng; thầy quyết giữ (hoá trong bối cảnh) hay ẩn/viết lại ý. Tính lại d): p≈1,21.10⁵ Pa, ý sai đúng."
+  "ly_do": "Ba trong bốn ý (tỉ lệ 2NaN₃→3N₂, số mol NaN₃ từ 100 g, 64,6 g N₂) là phản ứng hoá học, chỉ ý d) là khí lí tưởng; thầy quyết giữ (hoá trong bối cảnh) hay ẩn/viết lại ý. Tính lại d): p≈1,21.10⁵ Pa, ý sai đúng. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 457974,
@@ -261,15 +272,20 @@
   ],
   "ly_do": "Bốn phương án không cùng cấu trúc (B \"chia cho số mol ở 0°C\" vô nghĩa, C dài nhất và là đáp án); viết lại thành hai cặp song song (bỏ chia T / nhầm °C với K).",
   "moi": {
-   "question": "Hằng số khí lí tưởng $R$ có giá trị bằng",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
    "options": [
     "tích $pV$ của một mol khí ở nhiệt độ bất kì.",
     "tích $pV$ của một mol khí ở $0\\ ^\\circ\\text{C}$.",
     "thương số $\\dfrac{pV}{T}$ của một mol khí, với $T$ là nhiệt độ tuyệt đối.",
     "thương số $\\dfrac{pV}{T}$ của một mol khí, với $T$ là nhiệt độ theo thang Celsius."
    ],
-   "answer": 2,
+   "question": "Hằng số khí lí tưởng $R$ có giá trị bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ phương trình Clapeyron $pV=nRT$ với $n=1$ mol suy ra $R=\\dfrac{pV}{T}$, trong đó $T$ là nhiệt độ tuyệt đối (K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B thiếu phép chia cho $T$ ($pV$ của 1 mol khí thay đổi theo nhiệt độ, ở $0\\ ^\\circ\\text{C}$ chỉ khoảng 2270 J chứ không phải 8,31); D dùng nhiệt độ Celsius thay cho nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Thiếu chia cho nhiệt độ tuyệt đối; $pV$ phụ thuộc nhiệt độ.",
     "B": "Chỉ lấy $pV$ ở $0\\ ^\\circ\\text{C}$ (≈2270 J), thiếu chia cho $T=273$ K.",
@@ -308,15 +324,20 @@
   ],
   "ly_do": "Lời giải còn ghi chú nội bộ (\"5 °C mất định dạng\", \"Đề hiểu là…\"), không cho R=0,082 atm.lít/(mol.K) dù lời giải dùng, nhiễu 1,28/3,27/1,10 là số bịa; thay bằng 2,28 (M=14), 31,9 (quên chia M), 116 (dùng R=8,31 với atm–lít).",
   "moi": {
-   "question": "Một bình dung tích 5 lít chứa 7 g khí nitrogen ở 5 °C. Biết khối lượng mol của nitrogen là 28 g/mol; lấy $R = 0{,}082$ atm.lít/(mol.K). Áp suất khí trong bình là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 1,
    "options": [
     "2,28 atm.",
     "1,14 atm.",
     "31,9 atm.",
     "116 atm."
    ],
-   "answer": 1,
+   "question": "Một bình dung tích 5 lít chứa 7 g khí nitrogen ở 5 °C. Biết khối lượng mol của nitrogen là 28 g/mol; lấy $R = 0{,}082$ atm.lít/(mol.K). Áp suất khí trong bình là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi khí là lí tưởng: $pV=\\dfrac{m}{M}RT$, với $p$ theo atm, $V$ theo lít, $R=0{,}082$ atm.lít/(mol.K) và $T=5+273=278$ K.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{7}{28}=0{,}25$ mol; $p=\\dfrac{nRT}{V}=\\dfrac{0{,}25\\cdot0{,}082\\cdot278}{5}\\approx1{,}14$ atm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2,28 atm ứng với $M=14$ g/mol (nhầm khối lượng mol nguyên tử N, ra $n=0{,}5$ mol); 31,9 atm là quên chia cho $M$ (dùng $7$ thay cho $n$); 116 atm là dùng $R=8{,}31$ J/(mol.K) với $p$ theo atm và $V$ theo lít.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng $M=14$ g/mol (nguyên tử N) nên $n=0{,}5$ mol.",
     "C": "Quên chia khối lượng cho khối lượng mol: dùng 7 thay cho $n$.",
@@ -333,14 +354,20 @@
   ],
   "ly_do": "Phương án trình bày lẫn lộn ($p_1$ = $p_2$ trong $…$, p1 > p2 ngoài $…$), đề thiếu chủ ngữ; chỉ chỉnh ký hiệu, đáp án C ($p_1 \\lt p_2$) giữ nguyên.",
   "moi": {
-   "question": "Ở cùng nhiệt độ và cùng thể tích, áp suất $p_1$ do 1 mol khí và áp suất $p_2$ do 2 mol khí cùng loại gây ra lên thành bình. Hệ thức đúng là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
    "options": [
     "$p_1 = p_2$.",
     "$p_1 \\gt p_2$.",
     "$p_1 \\lt p_2$.",
     "$p_1 = 2p_2$."
    ],
-   "answer": 2
+   "question": "Ở cùng nhiệt độ và cùng thể tích, áp suất $p_1$ do 1 mol khí và áp suất $p_2$ do 2 mol khí cùng loại gây ra lên thành bình. Hệ thức đúng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng thoả mãn phương trình Clapeyron – Mendeleev $pV = nRT$, áp dụng được vì hai bình cùng loại khí, cùng $T$ và $V$.</p><p class=\"text-base leading-relaxed my-2\">Giữ nguyên $T$, $V$ thì $p = \\dfrac{nRT}{V}$ tỉ lệ thuận với số mol $n$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{p_1}{p_2} = \\dfrac{n_1}{n_2} = \\dfrac{1}{2}$, tức là $p_2 = 2p_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_1 \\lt p_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p_1 = p_2$) chỉ đúng khi số mol hai khối khí bằng nhau, ở đây $n_2 = 2n_1$. B ($p_1 \\gt p_2$) ngược chiều: nhiều phân tử hơn va chạm thành bình nhiều hơn nên áp suất lớn hơn. D ($p_1 = 2p_2$) là đảo tỉ số, coi khí 1 mới có 2 mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -365,12 +392,12 @@
  },
  {
   "id": 579734,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B1",
    "B3"
   ],
-  "ly_do": "Bối cảnh máy đo huyết áp dài ngoài SGK; huyết áp tâm thu 118, tâm trương 78 mmHg không dùng ở ý nào. Tính lại ý a–d đều khớp (760/920 mmHg; 11,3 s; 0,014 mol; 6,21.10⁻²¹ J); thầy quyết giữ bối cảnh hay gọn lại."
+  "ly_do": "Bối cảnh máy đo huyết áp dài ngoài SGK; huyết áp tâm thu 118, tâm trương 78 mmHg không dùng ở ý nào. Tính lại ý a–d đều khớp (760/920 mmHg; 11,3 s; 0,014 mol; 6,21.10⁻²¹ J); thầy quyết giữ bối cảnh hay gọn lại. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 580336,

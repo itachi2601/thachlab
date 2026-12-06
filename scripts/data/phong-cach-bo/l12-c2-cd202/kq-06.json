@@ -67,14 +67,20 @@
   ],
   "ly_do": "Tự giải: Q_ci = 174,27 MJ, Q_tp = 425 MJ, H = 41% đúng; nhiễu 62 và 72 là số bịa không ứng với lỗi nào → thay bằng 28 (quên nhiệt nóng chảy), 59 (lấy 100% − H).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "28.",
     "13.",
     "41.",
     "59."
    ],
-   "answer": 2,
+   "question": "Người ta cần đúc một chuông đồng có khối lượng 300 kg bằng phương pháp nấu chảy đồng và đổ vào khuôn cho đồng ở thể lỏng bị đông đặc. Cho nhiệt nóng chảy riêng của đồng là 1,8.10<sup>5</sup> J/kg, nhiệt dung riêng của đồng bằng 380 (J/kg.K). Giả sử xưởng đúc đồng sử dụng 85 kg khí đốt để làm tăng nhiệt độ của 300 kg đồng từ 30°C đến khi nóng chảy hoàn toàn ở 1085°C. Biết rằng, khi đốt cháy hoàn toàn 1 kg khí đốt thì nhiệt lượng toả ra là 5.10<sup>6</sup> J. Hiệu suất để đúc chuông đồng của xưởng đúc này bằng bao nhiêu phần trăm (làm tròn kết quả đến chữ số hàng đơn vị)? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260022175-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất $H=\\dfrac{Q_{ci}}{Q_{tp}}$; nhiệt có ích gồm nung đồng từ $30\\,^\\circ$C đến $1085\\,^\\circ$C và làm nóng chảy hoàn toàn: $Q_{ci}=mc\\Delta t+m\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{ci}=300\\cdot380\\cdot(1085-30)+300\\cdot1{,}8\\cdot10^5=120{,}27\\cdot10^6+54\\cdot10^6=174{,}27\\cdot10^6$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q_{tp}=5\\cdot10^6\\cdot85=425\\cdot10^6$ J.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{174{,}27\\cdot10^6}{425\\cdot10^6}\\approx0{,}41=41\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($28\\%$): chỉ tính nung nóng $\\dfrac{120{,}27}{425}\\approx0{,}28$, quên nhiệt nóng chảy. Sai vì B ($13\\%$): chỉ tính $m\\lambda=54\\cdot10^6$ J, quên nung nóng, $\\dfrac{54}{425}\\approx0{,}13$. Sai vì D ($59\\%$): lấy $100\\%-41\\%$, đó là phần hao phí chứ không phải hiệu suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính nhiệt nung nóng đồng, quên nhiệt nóng chảy.",
     "B": "Chỉ tính nhiệt nóng chảy, quên nhiệt nung nóng.",
@@ -91,6 +97,11 @@
   ],
   "ly_do": "Ý b là đoạn văn dài về giải pháp thay than đúc đồng, ngoài yêu cầu cần đạt và không kiểm một ý khái niệm; 3 đúng 1 sai; lời giải d tính 1,61 kg (đúng ≈ 1,62 kg).",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Ở một cơ sở đúc đồng tại phường Đúc, thành phố Huế, người ta tiến hành đúc một quả chuông bằng đồng nguyên chất có khối lượng 50 kg qua 6 bước sau đây: 1. Tạo mẫu. 2. Tạo khuôn. 3. Nấu chảy đồng. 4. Rót khuôn. 5. Làm nguội và tách sản phẩm khỏi khuôn. 6. Hoàn thiện sản phẩm. Biết đồng có nhiệt độ nóng chảy là  $1084^∘C$ , nhiệt nóng chảy riêng là  $\\lambda =180 kJ/kg$ , nhiệt dung riêng là  $c=380 J/kg.K$ , nhiệt độ ban đầu của môi trường và hỗn hợp nguyên liệu là  $27^∘C$ , trong quá trình đúc có  $40\\%$  lượng nhiệt bị hao phí ra môi trường. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259874347-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Khối đồng trên cần nhận được nhiệt lượng xấp xỉ  $29,1MJ$  để nóng chảy hoàn toàn từ nhiệt độ ban đầu.",
@@ -110,6 +121,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q=mc(t_{nc}-t_1)+m\\lambda=50\\cdot380\\cdot(1084-27)+50\\cdot180\\,000=29\\,083\\,000$ J $\\approx29{,}1$ MJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Đồng là chất rắn kết tinh nên khi đang nóng chảy nhiệt độ giữ nguyên $1084\\,^\\circ$C dù vẫn nhận nhiệt.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Bước 3 \"Nấu chảy đồng\" chính là quá trình nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hao phí $40\\%$ nên $H=0{,}6$: $Q_{tp}=\\dfrac{29{,}083}{0{,}6}\\approx48{,}47$ MJ; khối lượng than tối thiểu $m=\\dfrac{48{,}47}{30}\\approx1{,}62$ kg chứ không phải $24{,}25$ kg.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Nóng chảy diễn ra ở nhiệt độ không đổi 1084 °C.",
     "3": "Khối lượng than tối thiểu khoảng 1,62 kg, không phải 24,25 kg."
@@ -174,15 +186,20 @@
   ],
   "ly_do": "Đề không cho nhiệt nóng chảy riêng của bạc nhưng đáp số dùng 1,05·10^5 J/kg (hằng số tra cứu) → thêm dữ kiện; nhiễu 400 g, 25 g, 0,04 kg không ứng với lỗi nào và đơn vị lộn xộn.",
   "moi": {
-   "question": "Một người thợ bạc dùng máy khò nhiệt để cung cấp nhiệt lượng cho một miếng bạc làm tăng nhiệt độ miếng bạc đến nhiệt độ nóng chảy. Khi đến nhiệt độ nóng chảy, tiếp tục cung cấp nhiệt năng thì ta xác định được nhiệt lượng miếng bạc thu vào để hóa lỏng hoàn toàn là 26,25 kJ. Biết nhiệt nóng chảy riêng của bạc là $1{,}05\\cdot10^5$ J/kg. Khối lượng miếng bạc là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "0,025 kg.",
     "0,25 kg.",
     "2,5 kg.",
     "$2{,}5\\cdot10^{-4}$ kg."
    ],
-   "answer": 1,
+   "question": "Một người thợ bạc dùng máy khò nhiệt để cung cấp nhiệt lượng cho một miếng bạc làm tăng nhiệt độ miếng bạc đến nhiệt độ nóng chảy. Khi đến nhiệt độ nóng chảy, tiếp tục cung cấp nhiệt năng thì ta xác định được nhiệt lượng miếng bạc thu vào để hóa lỏng hoàn toàn là 26,25 kJ. Biết nhiệt nóng chảy riêng của bạc là $1{,}05\\cdot10^5$ J/kg. Khối lượng miếng bạc là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm bạc nóng chảy hoàn toàn ở nhiệt độ nóng chảy: $Q=\\lambda m\\Rightarrow m=\\dfrac{Q}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{26{,}25\\cdot10^3}{1{,}05\\cdot10^5}=0{,}25$ kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: lấy nhầm $\\lambda=1{,}05\\cdot10^6$ J/kg nên được $0{,}025$ kg. Sai vì C: lấy nhầm $\\lambda=1{,}05\\cdot10^4$ J/kg nên được $2{,}5$ kg. Sai vì D: dùng $Q=26{,}25$ mà quên đổi kJ ra J nên được $2{,}5\\cdot10^{-4}$ kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm bậc luỹ thừa của λ (10^6 thay vì 10^5).",
     "C": "Nhầm bậc luỹ thừa của λ (10^4 thay vì 10^5).",
@@ -199,14 +216,21 @@
   ],
   "ly_do": "Phương án đúng B dài nhất và có thêm 'mà không làm thay đổi nhiệt độ'; rút gọn để cân với các phương án khác; lời giải chưa có 'Sai vì'.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "1 kg chất đó tăng nhiệt độ thêm 1 K",
     "1 kg chất đó nóng chảy hoàn toàn ở nhiệt độ nóng chảy",
     "1 kg chất lỏng đó hoá hơi hoàn toàn ở nhiệt độ sôi",
     "một vật bất kì nóng chảy hoàn toàn"
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cần để $1$ kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy, $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì tăng $1$ kg thêm $1$ K là nhiệt dung riêng; C sai vì hoá hơi là nhiệt hoá hơi riêng; D sai vì không gắn với $1$ kg nên phụ thuộc khối lượng vật.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "Nhiệt nóng chảy riêng của một chất là nhiệt lượng cần để làm cho",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cần để $1$ kg chất rắn nóng chảy hoàn toàn ở nhiệt độ nóng chảy, $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì tăng $1$ kg thêm $1$ K là nhiệt dung riêng; C sai vì hoá hơi là nhiệt hoá hơi riêng; D sai vì không gắn với $1$ kg nên phụ thuộc khối lượng vật.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 6,
+   "difficultySource": "ai"
   }
  },
  {
@@ -224,14 +248,21 @@
   ],
   "ly_do": "Phương án đúng B dài nhất do kèm 'nhiệt độ không thay đổi'; rút gọn cho cân; lời giải 'Theo bài…' mơ hồ, thiếu 'Sai vì'.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "làm nhiệt độ của vật tăng dần",
     "làm vật chuyển sang thể lỏng",
     "làm vật hoá hơi",
     "làm giảm khối lượng của vật"
    ],
-   "answer": 1,
+   "question": "Trong quá trình vật nóng chảy hoàn toàn ở nhiệt độ nóng chảy, nhiệt lượng truyền cho vật được dùng để",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi vật đang nóng chảy ở nhiệt độ nóng chảy, nhiệt lượng nhận vào chỉ dùng để chuyển vật từ thể rắn sang thể lỏng, nhiệt độ không đổi: $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì nhiệt độ không đổi trong lúc nóng chảy; C sai vì hoá hơi xảy ra ở nhiệt độ sôi; D sai vì khối lượng của vật không đổi khi nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 6,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt độ giữ nguyên trong lúc nóng chảy.",
     "C": "Hoá hơi xảy ra ở nhiệt độ sôi, không phải khi nóng chảy.",
@@ -247,7 +278,11 @@
   ],
   "ly_do": "Bối cảnh 'các công thức trong bài' không phải tình huống SGK; ba ý đúng một ý sai, đều là chép công thức → dựng bối cảnh nhiệt lượng kế, 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
    "question": "Dùng nhiệt lượng kế để xác định nhiệt dung riêng và nhiệt nóng chảy riêng của một chất rắn kết tinh, học sinh sử dụng các công thức tính nhiệt lượng. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi nung nóng vật rắn từ nhiệt độ phòng đến trước nhiệt độ nóng chảy, nhiệt lượng vật nhận vào được tính bằng $Q=mc\\Delta T$.",
@@ -267,6 +302,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khi nhiệt độ thay đổi, nhiệt lượng nhận vào là $Q=mc\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi đang nóng chảy nhiệt độ không đổi nên $\\Delta T=0$; nhiệt lượng nhận vào tính bằng $Q=\\lambda m$ chứ không phải $mc\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt nóng chảy riêng $\\lambda$ là nhiệt lượng cho $1$ kg chất nóng chảy hoàn toàn nên $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Khi chỉ trao đổi nhiệt với nhau, theo bảo toàn năng lượng $Q_{toả}=Q_{thu}$ chứ không phải toả ra lớn hơn.</p>",
+   "theorySection": 18,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Nóng chảy ở nhiệt độ không đổi dùng Q = λm.",
     "3": "Chỉ trao đổi nhiệt với nhau thì Q toả bằng Q thu."
@@ -323,14 +360,20 @@
   ],
   "ly_do": "Tự giải: Q = 3,34·10^5·0,5 = 167 kJ đúng A; hai nhiễu '167·10^3 kJ' và '167 MJ' cùng một giá trị → thay B bằng 1670 kJ (đổi nhầm 500 g thành 5 kg).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "167 kJ.",
     "1670 kJ.",
     "167 MJ.",
     "1,67 kJ."
    ],
-   "answer": 0,
+   "question": "Nhiệt nóng chảy riêng của nước đá bằng 3,34.10<sup>5</sup> J/kg, nhiệt lượng cần thiết để làm nóng chảy hoàn toàn 500 g nước đá ở 0 °C là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá đang ở đúng $0\\,^\\circ$C nên chỉ cần nhiệt nóng chảy: $Q=\\lambda m$ với $m=500$ g $=0{,}5$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=3{,}34\\cdot10^{5}\\cdot0{,}5=1{,}67\\cdot10^{5}$ J $=167$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: đổi nhầm $500$ g thành $5$ kg nên được $1670$ kJ. Sai vì C: thay $m=500$ không đổi ra kg, $3{,}34\\cdot10^{5}\\cdot500=1{,}67\\cdot10^{8}$ J $=167$ MJ. Sai vì D: đọc $1{,}67\\cdot10^{5}$ J thành $1{,}67$ kJ, nhầm $10^5$ J với $10^3$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Đổi nhầm 500 g thành 5 kg.",
     "C": "Dùng m = 500 mà không đổi gam ra kg.",
@@ -370,8 +413,20 @@
   ],
   "ly_do": "Câu 'quan tâm nhất đến đại lượng nào' mang tính ý kiến, nhiệt dung riêng cũng cần cho đúc → đổi câu hỏi thành đại lượng cần để tính nhiệt làm kim loại nóng chảy hoàn toàn (đáp án D giữ nguyên).",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "Nhiệt lượng của vật liệu đúc",
+    "Nhiệt dung riêng của vật liệu đúc",
+    "Nhiệt dung của vật liệu đúc",
+    "Nhiệt nóng chảy riêng của vật liệu đúc"
+   ],
    "question": "Trong công nghệ đúc kim loại, để tính nhiệt lượng cần cung cấp làm kim loại nóng chảy hoàn toàn ở nhiệt độ nóng chảy, cần biết đại lượng nào sau đây của vật liệu đúc?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm khối lượng $m$ kim loại nóng chảy hoàn toàn ở nhiệt độ nóng chảy là $Q=\\lambda m$, nên cần biết nhiệt nóng chảy riêng $\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">A sai vì nhiệt lượng không phải đặc trưng riêng của vật liệu. B và C sai vì nhiệt dung riêng, nhiệt dung chỉ dùng cho giai đoạn nhiệt độ thay đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt lượng không phải đại lượng đặc trưng của vật liệu.",
     "B": "Nhiệt dung riêng chỉ dùng khi nhiệt độ thay đổi.",

@@ -10,14 +10,20 @@
   ],
   "ly_do": "Phương án C 'kelvin và Celsius' là kiểu ghép 'cả A và B' và là phương án dài nhất, còn đáp án đúng ngắn nhất; thay bằng nhiễu nhầm nhiệt độ với nhiệt lượng (jun).",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 2,
    "options": [
     "độ Celsius (kí hiệu °C).",
     "độ Fahrenheit (kí hiệu °F).",
     "kelvin (kí hiệu K).",
     "jun (kí hiệu J)."
    ],
-   "answer": 2,
+   "question": "Đơn vị đo nhiệt độ trong hệ đo lường SI là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ SI có 7 đơn vị cơ bản; đơn vị cơ bản của nhiệt độ (nhiệt độ tuyệt đối) là kelvin, kí hiệu K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì độ Celsius là thang đo thông dụng, không phải đơn vị cơ bản trong SI; độ Fahrenheit không thuộc SI; jun là đơn vị của năng lượng, nhiệt lượng chứ không phải của nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Độ Celsius là thang đo thông dụng, không phải đơn vị cơ bản của SI.",
     "B": "Độ Fahrenheit dùng ở một số nước, không thuộc hệ SI.",
@@ -155,6 +161,11 @@
   ],
   "ly_do": "Ý d) về giấy bạc phát xạ yếu (hệ số phát xạ) vượt yêu cầu cần đạt; thay bằng ý 'cả ba nhiệt kế đều cần tiếp xúc' (sai) để giữ 2 đúng + 2 sai. Trùng bản xáo ý với 1552097.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "question": "Một cốc nước ấm được đo lần lượt bằng nhiệt kế thuỷ ngân, nhiệt kế điện trở và nhiệt kế hồng ngoại. Xét các phát biểu sau:",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Nhiệt kế thuỷ ngân dựa vào sự nở dài của cột chất lỏng trong ống thuỷ tinh.",
@@ -174,12 +185,14 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thuỷ ngân là chất lỏng, nhiệt kế này dựa vào sự nở dài của cột chất lỏng trong ống thuỷ tinh.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nhiệt kế điện trở dựa vào điện trở của vật liệu thay đổi theo nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nhiệt kế hồng ngoại chỉ nhận bức xạ do bề mặt vật phát ra, không đo được nhiệt độ bên trong lòng cốc.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt kế hồng ngoại đo không cần tiếp xúc với vật; chỉ nhiệt kế thuỷ ngân và nhiệt kế điện trở cần tiếp xúc.</p>",
+   "theorySection": 1,
    "distractorNotes": {
     "0": "Thuỷ ngân là chất lỏng, nên nhiệt kế này dựa vào sự nở dài của cột chất lỏng trong ống.",
     "1": "Nhiệt kế điện trở dựa vào điện trở vật liệu thay đổi theo nhiệt độ.",
     "2": "Nhiệt kế hồng ngoại chỉ nhận bức xạ phát ra từ bề mặt, nên không đo được nhiệt độ bên trong.",
     "3": "Nhiệt kế hồng ngoại đo không cần tiếp xúc với vật, nên ý này sai."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {
@@ -230,15 +243,20 @@
   ],
   "ly_do": "Phương án C và D lỗi dữ liệu (chuỗi '80 C.\\t\\tC. 70', phương án rỗng), thiếu kí hiệu °; đáp số 80 °C đúng; nhiễu dựng lại từ lỗi tính cụ thể.",
   "moi": {
-   "question": "Một nhiệt kế thủy ngân có chiều dài cột thủy ngân là 2 cm khi ở 0 °C và 22 cm khi ở 100 °C. Biết rằng nhiệt độ đo được $t$ (°C) là hàm bậc nhất của chiều dài cột thủy ngân $\\ell$ (cm). Khi chiều dài cột thủy ngân là 18 cm thì nhiệt độ tương ứng là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 1,
    "options": [
     "73 °C.",
     "80 °C.",
     "82 °C.",
     "90 °C."
    ],
-   "answer": 1,
+   "question": "Một nhiệt kế thủy ngân có chiều dài cột thủy ngân là 2 cm khi ở 0 °C và 22 cm khi ở 100 °C. Biết rằng nhiệt độ đo được $t$ (°C) là hàm bậc nhất của chiều dài cột thủy ngân $\\ell$ (cm). Khi chiều dài cột thủy ngân là 18 cm thì nhiệt độ tương ứng là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ là hàm bậc nhất của chiều dài: $t = a\\ell + b$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0\\ ^\\circ\\text{C}$, $\\ell=2$ cm: $2a + b = 0$; tại $t=100\\ ^\\circ\\text{C}$, $\\ell=22$ cm: $22a + b = 100$. Giải hệ: $a = 5$, $b = -10$, nên $t = 5\\ell - 10$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\ell = 18$ cm: $t = 5 \\cdot 18 - 10 = 80\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 73 °C là $\\dfrac{18-2}{22}\\cdot 100$ (chia cho 22 cm thay vì khoảng 20 cm); 82 °C là $\\dfrac{18}{22}\\cdot 100$ (bỏ mốc 2 cm của 0 °C); 90 °C là $\\dfrac{18}{20}\\cdot 100$ (quên trừ 2 cm ở mốc 0 °C).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy $(18-2)/22$ nhân 100: chia cho 22 cm thay vì khoảng chia thật 20 cm.",
     "C": "Coi nhiệt độ tỉ lệ thuận với chiều dài, $18/22\\cdot100$, bỏ mốc 2 cm ở 0 °C.",

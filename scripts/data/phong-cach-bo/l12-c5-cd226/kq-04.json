@@ -50,11 +50,16 @@
  },
  {
   "id": 672151,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11"
   ],
-  "ly_do": "Với $N_A=6{,}023.10^{23}$ đề cho: $E=\\frac{1000}{235}\\cdot 6{,}023.10^{23}\\cdot 200\\approx 5{,}126.10^{26}$ MeV, làm tròn ra 5,13 chứ không phải 5,12 (5,12 chỉ đúng khi lấy $N_A=6{,}02.10^{23}$); ký hiệu '29325U' cũng hỏng."
+  "ly_do": "Với $N_A=6{,}023.10^{23}$ đề cho: $E=\\frac{1000}{235}\\cdot 6{,}023.10^{23}\\cdot 200\\approx 5{,}126.10^{26}$ MeV, làm tròn ra 5,13 chứ không phải 5,12 (5,12 chỉ đúng khi lấy $N_A=6{,}02.10^{23}$); ký hiệu '29325U' cũng hỏng. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Cho rằng khi một hạt nhân urani ${}_{92}^{235}U$ phân hạch thì toả ra năng lượng trung bình là 200 MeV, Lấy NA = 6,023.10<sup>23</sup> mol-1, khối lượng mol của urani ${}_{92}^{235}U$ là 235 g/mol. Năng lượng tỏa ra khi phân hạch hết 1 kg urani   ${}_{92}^{235}U$  là bao nhiêu? ($\\times 10^{26}$ MeV, làm tròn đến số thập phân thứ hai)",
+   "answer": "5,13",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân ${}^{235}U$ trong 1 kg: $N = \\dfrac{m}{M}N_A = \\dfrac{1000}{235}\\cdot 6,023\\cdot 10^{23} \\approx 2,563\\cdot 10^{24}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra: $E = 200N \\approx 200\\cdot 2,563\\cdot 10^{24} \\approx 5,126\\cdot 10^{26}\\ \\text{MeV} \\approx 5,13\\cdot 10^{26}\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5,13.</p>"
+  }
  },
  {
   "id": 672658,
@@ -72,15 +77,20 @@
   ],
   "ly_do": "Phương trình ghi D + D → ${}_2^4He$ mà toả 3,25 MeV là sai vật lí (3,25 MeV ứng với D + D → ${}_2^3He$ + n); nhiễu B 7,83.10^9 MeV là số bịa. Sửa phương trình, thay B bằng lỗi quên chia 2.",
   "moi": {
-   "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$, mỗi phản ứng toả năng lượng 3,25 MeV. Nếu dùng hết 100 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol và $N_A = 6{,}02.10^{23}$ mol$^{-1}$.",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 0,
    "options": [
     "7,83.10<sup>12</sup> J.",
     "1,57.10<sup>13</sup> J.",
     "7,83.10<sup>9</sup> J.",
     "7,83.10<sup>12</sup> MeV."
    ],
-   "answer": 0,
+   "question": "Xét phản ứng nhiệt hạch ${}_1^2H+{}_1^2H\\rightarrow {}_2^3He+{}_0^1n$, mỗi phản ứng toả năng lượng 3,25 MeV. Nếu dùng hết 100 g ${}_1^2H$ thì tổng năng lượng toả ra là bao nhiêu? Biết khối lượng mol của ${}_1^2H$ là 2 g/mol và $N_A = 6{,}02.10^{23}$ mol$^{-1}$.",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng dùng 2 hạt nhân ${}_1^2H$ nên số phản ứng bằng một nửa số hạt nhân; tổng năng lượng bằng số phản ứng nhân 3,25 MeV.</p><p class=\"text-base leading-relaxed my-2\">$N=\\frac{m}{M}N_A=\\frac{100}{2}\\cdot 6{,}02.10^{23}=3{,}01.10^{25}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Số phản ứng: $\\frac{N}{2}=1{,}505.10^{25}$; năng lượng: $E=1{,}505.10^{25}\\cdot 3{,}25\\approx 4{,}89.10^{25}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $E=4{,}89.10^{25}\\cdot 1{,}6.10^{-13}\\approx 7{,}83.10^{12}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($1{,}57.10^{13}$ J) quên chia 2, coi mỗi hạt nhân là một phản ứng. C ($7{,}83.10^{9}$ J) đổi 100 g thành 0,1 rồi chia cho 2 g/mol nên nhỏ hơn 1000 lần. D giữ con số tính bằng J nhưng ghi đơn vị MeV.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Quên chia 2: mỗi phản ứng dùng hai hạt nhân ${}_1^2H$.",
     "C": "Đổi 100 g thành 0,1 rồi chia cho 2 g/mol, kết quả nhỏ đi 1000 lần.",
@@ -117,12 +127,15 @@
  },
  {
   "id": 673102,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B1",
    "B11"
   ],
-  "ly_do": "Đáp số 98,3% đúng (115/117) nhưng câu cần bảo toàn động lượng trong phân rã — nghi ngoài YCCĐ CT 2018; đề còn ghi nhầm ${}_{92}^{230}Th$ (phải là Z = 90). Thầy quyết giữ (sửa Z) hay ẩn."
+  "ly_do": "Đáp số 98,3% đúng (115/117) nhưng câu cần bảo toàn động lượng trong phân rã — nghi ngoài YCCĐ CT 2018; đề còn ghi nhầm ${}_{92}^{230}Th$ (phải là Z = 90). Thầy quyết giữ (sửa Z) hay ẩn. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Hạt nhân  ${}_{92}^{234}U$  ban đầu đứng yên, phóng xạ ra hạt  $\\alpha$  và biến đổi thành  ${}_{90}^{230}Th$ . Lấy khối lượng nghỉ của các hạt nhân bằng số khối theo đơn vị u. Năng lượng tỏa ra của phản ứng chuyển thành động năng của hạt  $\\alpha$  chiếm bao nhiêu phần trăm? (Làm tròn đến hàng phần mười)"
+  }
  },
  {
   "id": 673211,
@@ -183,6 +196,11 @@
   ],
   "ly_do": "Ý d '1250 kg vào khoảng' không dứt khoát (tính ra 1282 kg, lệch 2,5%); đổi thành '1,28 tấn' (đúng) cho 2 đúng 2 sai, sửa ký hiệu '${}_{}^{235}U$'.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Hạt nhân  ${}_{92}^{235}U$  hấp thụ một neutron nhiệt rồi vỡ ra thành hai hạt nhân  ${}_{56}^{141}{Ba}$ và  ${}_{36}^{93}{Kr}$  kèm theo giải phóng một số hạt neutron mới. Biết rằng tổng khối lượng các hạt trước phản ứng lớn hơn tổng khối lượng các hạt sau phản ứng là 0,2147 amu. Biết 1 amu = 931,5 MeV/c<sup>2</sup>.",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Quá trình này giải phóng kèm theo 3 hạt neutron mới.",
@@ -202,6 +220,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Bảo toàn số khối: $235+1=141+93+k$, nên $k=2$: phản ứng giải phóng 2 neutron chứ không phải 3.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Năng lượng của các ngôi sao do phản ứng nhiệt hạch (tổng hợp hạt nhân nhẹ) chứ không phải phân hạch.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\Delta E=\\Delta m\\,c^2=0{,}2147\\cdot 931{,}5\\approx 199{,}99$ MeV $\\approx 200$ MeV.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Năng lượng hạt nhân cần trong một năm: $W=\\dfrac{\\mathcal{P}t}{H}=\\dfrac{10^{9}\\cdot 365\\cdot 86400}{0{,}3}\\approx 1{,}051.10^{17}$ J.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch: $N=\\dfrac{W}{\\Delta E}=\\dfrac{1{,}051.10^{17}}{200\\cdot 1{,}6.10^{-13}}\\approx 3{,}285.10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m=\\dfrac{N}{N_A}M=\\dfrac{3{,}285.10^{27}}{6{,}02.10^{23}}\\cdot 235\\approx 1{,}28.10^{6}$ g $\\approx 1{,}28$ tấn.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Bảo toàn số khối cho 2 neutron, không phải 3.",
     "1": "Năng lượng các ngôi sao do nhiệt hạch, không phải phân hạch."
@@ -236,14 +255,20 @@
   ],
   "ly_do": "Nhiễu 19,03.10^10 và 16,04.10^23 MeV không ứng với lỗi nào; phương án viết kiểu '12,04.10^23'. Thay bằng các lỗi thật: ghi J thành MeV, quên nhân 200, nhầm g thành kg.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 2,
    "options": [
     "1,93.10<sup>11</sup> MeV.",
     "6,02.10<sup>21</sup> MeV.",
     "1,20.10<sup>24</sup> MeV.",
     "1,20.10<sup>27</sup> MeV."
    ],
-   "answer": 2,
+   "question": "Giả sử mỗi hạt nhân Uranium  ${}_{92}^{235}U$  khi phân hạch tỏa ra năng lượng 200 MeV. Nếu 2,35 g  ${}_{92}^{235}U$  bị phân hạch hoàn toàn thì tổng năng lượng tỏa ra xấp xỉ bằng",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân phân hạch toả 200 MeV nên $E=N\\cdot 200$ MeV, với $N=\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{2{,}35}{235}\\cdot 6{,}02.10^{23}=6{,}02.10^{21}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$E=6{,}02.10^{21}\\cdot 200\\approx 1{,}20.10^{24}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($1{,}93.10^{11}$) là năng lượng đã đổi ra J nhưng ghi MeV. B là số hạt nhân $N$, quên nhân 200 MeV. D lấy 2,35 kg thay cho 2,35 g nên lớn gấp 1000 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi ra J được $1{,}93.10^{11}$ nhưng lại ghi đơn vị MeV.",
     "B": "Đây là số hạt nhân $N$, quên nhân 200 MeV mỗi phân hạch.",

@@ -34,15 +34,20 @@
   ],
   "ly_do": "Đáp án 67 dm³ đúng; nhiễu 15 và 24 chỉ là số trong đề, 85 là số bịa; thay bằng 65 (bỏ nhiệt độ), 63 (đảo tỉ số T), 104 (dùng °C). Đề viết \"$15^{^{\\circ}}C.1dm^3$\" dính câu nên viết lại gọn.",
   "moi": {
-   "question": "Tại một bệnh viện, khí oxygen được đựng trong các bình chứa có áp suất 65 atm và nhiệt độ 15 °C. Lượng khí oxygen chiếm thể tích 1 dm³ trong bình sẽ chiếm thể tích bao nhiêu nếu được đưa ra ngoài môi trường phòng có nhiệt độ 24 °C và áp suất 1 atm?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 2,
    "options": [
     "65 dm³.",
     "63 dm³.",
     "67 dm³.",
     "104 dm³."
    ],
-   "answer": 2,
+   "question": "Tại một bệnh viện, khí oxygen được đựng trong các bình chứa có áp suất 65 atm và nhiệt độ 15 °C. Lượng khí oxygen chiếm thể tích 1 dm³ trong bình sẽ chiếm thể tích bao nhiêu nếu được đưa ra ngoài môi trường phòng có nhiệt độ 24 °C và áp suất 1 atm?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí oxygen không đổi, $p$, $V$, $T$ cùng thay đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=15+273=288$ K, $T_2=24+273=297$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=\\dfrac{p_1V_1T_2}{p_2T_1}=\\dfrac{65\\cdot1\\cdot297}{1\\cdot288}\\approx67$ dm³.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (65 dm³) bỏ qua sự thay đổi nhiệt độ. B (63 dm³) là $65\\cdot\\dfrac{288}{297}$, viết ngược tỉ số nhiệt độ. D (104 dm³) là $65\\cdot\\dfrac{24}{15}$, dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ dùng p1V1=p2V2, bỏ qua nhiệt độ.",
     "B": "Viết ngược tỉ số nhiệt độ T1/T2.",
@@ -102,15 +107,20 @@
   ],
   "ly_do": "Đáp án 2,33 % đúng; nhiễu 7,93 % và 14,9 % không ứng với lỗi nào; thay bằng 35,0 % và 25,9 % (dùng °C), 2,39 % (chia cho T1) giữ; lời giải theo đó.",
   "moi": {
-   "question": "Nhiệt độ trong một căn phòng buổi sáng là 20,0 °C và buổi trưa tăng đến 27,0 °C. Đến buổi trưa, tỉ lệ khối lượng không khí đã thoát ra khỏi phòng so với buổi sáng là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "35,0 %.",
     "2,33 %.",
     "25,9 %.",
     "2,39 %."
    ],
-   "answer": 1,
+   "question": "Nhiệt độ trong một căn phòng buổi sáng là 20,0 °C và buổi trưa tăng đến 27,0 °C. Đến buổi trưa, tỉ lệ khối lượng không khí đã thoát ra khỏi phòng so với buổi sáng là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phòng thông với bên ngoài nên $p$ và $V$ không đổi; từ $pV=\\dfrac mMRT$ suy ra $mT$ không đổi: $\\dfrac{m_2}{m_1}=\\dfrac{T_1}{T_2}=\\dfrac{293}{300}$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ lệ khối lượng khí thoát ra: $\\dfrac{m_1-m_2}{m_1}=1-\\dfrac{293}{300}=\\dfrac{7}{300}\\approx0{,}0233$, tức 2,33 %.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (2,39 %) là $\\dfrac{7}{293}$, chia độ tăng nhiệt độ cho $T_1$ thay vì $T_2$. A (35,0 %) là $\\dfrac{7}{20}$ và C (25,9 %) là $\\dfrac{7}{27}$, dùng nhiệt độ Celsius thay cho kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ Celsius: 7/20.",
     "C": "Dùng nhiệt độ Celsius: 7/27.",
@@ -134,15 +144,20 @@
   ],
   "ly_do": "Đáp án 2,0 atm đúng; nhiễu 0,5 và 1,0 không ứng với lỗi nào; thay bằng 4,0 (bỏ qua khí thoát), 1,5 (bỏ qua nhiệt độ tăng), 1,1 (đảo tỉ số T). Đề nói \"bình hở\" mâu thuẫn với p=2 atm nên đổi thành \"bình có van\".",
   "moi": {
-   "question": "Một lượng khí $H_2$ đựng trong một bình ở áp suất 3 atm và nhiệt độ 27 °C. Đun nóng khí đến nhiệt độ 127 °C, do bình có van nên một nửa lượng khí thoát ra ngoài. Áp suất trong bình lúc này bằng bao nhiêu atm?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 3,
    "options": [
     "4,0 atm.",
     "1,5 atm.",
     "1,1 atm.",
     "2,0 atm."
    ],
-   "answer": 3,
+   "question": "Một lượng khí $H_2$ đựng trong một bình ở áp suất 3 atm và nhiệt độ 27 °C. Đun nóng khí đến nhiệt độ 127 °C, do bình có van nên một nửa lượng khí thoát ra ngoài. Áp suất trong bình lúc này bằng bao nhiêu atm?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích bình không đổi, số mol giảm một nửa; từ $pV=nRT$: $\\dfrac{p_2}{p_1}=\\dfrac{n_2}{n_1}\\cdot\\dfrac{T_2}{T_1}$ với $T_1=300$ K, $T_2=400$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=3\\cdot\\dfrac12\\cdot\\dfrac{400}{300}=2{,}0$ atm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (4,0 atm) bỏ qua việc một nửa lượng khí đã thoát ra. B (1,5 atm) bỏ qua nhiệt độ tăng. C (1,1 atm) viết ngược tỉ số nhiệt độ: $3\\cdot\\dfrac12\\cdot\\dfrac{300}{400}\\approx1{,}1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ qua việc một nửa lượng khí đã thoát ra.",
     "B": "Bỏ qua nhiệt độ tăng từ 300 K lên 400 K.",
@@ -178,6 +193,11 @@
   ],
   "ly_do": "Ba ý a), b), d) chỉ chép lại bài đọc/lời khuyên an toàn (không kiểm khái niệm vật lí), 3 đúng 1 sai; thay b) và d) bằng ý khái niệm (bơm thêm khí → p tăng; đẳng tích 25→35 °C → p tăng 3,4 %), giữ a) và c) (n≈0,50 mol ≠ 0,4 mol).",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "question": "Túi khí xe ô tô là một phần của hệ thống an toàn được thiết kế để bảo vệ người lái và hành khách trong trường hợp va chạm vượt ngưỡng nguy hiểm. Cấu tạo túi khí ô tô được xây dựng từ ba thành phần chính: Hệ thống cảm biến, bộ phận kích nổ và túi khí (được làm từ sợi tổng hợp, co dãn tốt, chịu lực cao, chống nhiệt và chống cháy tốt). Khi có sự va chạm xảy ra, những tín hiệu từ hệ thống cảm biến được truyền tới bộ điều khiển túi khí. Bộ phận kích nổ sẽ tạo ra một lượng lớn khí N2 để làm phồng túi khí nhanh chóng, bảo vệ an toàn cho người ngồi trên xe, đồng thời khí bên trong<br>túi cũng xì hơi nhanh qua các lỗ thoát khí để tránh gây áp lực lên cơ thể. Một túi khí tiêu chuẩn có thể tích xấp xỉ 60 lít khi được bơm căng ở 25 °C và chịu được áp suất tối đa lên đến 5psi(1psi  $\\approx$  6,895kPa).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046045211-hinh-6.jpg\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Áp suất tối đa mà túi khí tiêu chuẩn chịu được có giá trị xấp xỉ 34,475 kPa.",
@@ -196,7 +216,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $p=5\\cdot6{,}895=34{,}475$ kPa.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bơm thêm khí thì số phân tử trong túi tăng, va chạm vào thành túi nhiều hơn nên áp suất tăng, không giảm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $T=25+273=298$ K, $p=3\\cdot6{,}895=20{,}685$ kPa. $n=\\dfrac{pV}{RT}=\\dfrac{20685\\cdot0{,}06}{8{,}31\\cdot298}\\approx0{,}50$ mol, không phải 0,4 mol.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thể tích không đổi: $\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{308}{298}\\approx1{,}034$, tức áp suất tăng khoảng 3,4 %.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $p=5\\cdot6{,}895=34{,}475$ kPa.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bơm thêm khí thì số phân tử trong túi tăng, va chạm vào thành túi nhiều hơn nên áp suất tăng, không giảm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $T=25+273=298$ K, $p=3\\cdot6{,}895=20{,}685$ kPa. $n=\\dfrac{pV}{RT}=\\dfrac{20685\\cdot0{,}06}{8{,}31\\cdot298}\\approx0{,}50$ mol, không phải 0,4 mol.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thể tích không đổi: $\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{308}{298}\\approx1{,}034$, tức áp suất tăng khoảng 3,4 %.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -254,14 +275,20 @@
   ],
   "ly_do": "Đáp án 3,56 m đúng (R³=45); nhiễu 3,65 / 6,53 / 5,36 là số bịa; thay bằng 0,45 (quên căn bậc ba), 2,12 (căn bậc hai), 2,71 (đảo tỉ số T), có \"Sai vì\".",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "0,45 m.",
     "3,56 m.",
     "2,12 m.",
     "2,71 m."
    ],
-   "answer": 1,
+   "question": "Để dự báo thời tiết, người ta sử dụng các bóng thám không, đó là một loại bóng bay mang theo các dụng cụ đo thời tiết như đo áp suất khí quyển, nhiệt độ, độ ẩm và tốc độ gió. Quả bóng thám không có dạng hình cầu có bán kính 10 m khi bay ở tầng khí quyển có áp suất 0,03 atm và nhiệt độ 200 K. Bỏ qua độ dày của vỏ bóng. Khi được bơm khí ở áp suất 1 atm và nhiệt độ 300 K thì bán kính của bóng là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong bóng không đổi nên dùng $\\dfrac{pV}{T}=$ hằng số; thể tích hình cầu $V=\\dfrac43\\pi R^3$ nên $\\dfrac{pR^3}{T}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{0{,}03\\cdot10^3}{200}=\\dfrac{1\\cdot R^3}{300}\\Rightarrow R^3=45\\Rightarrow R\\approx3{,}56$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,45 m) là $10\\cdot0{,}045$, coi thể tích tỉ lệ với bán kính (quên căn bậc ba). C (2,12 m) là $10\\sqrt{0{,}045}$, lấy căn bậc hai. D (2,71 m) là $10\\sqrt[3]{0{,}03\\cdot\\dfrac{200}{300}}$, viết ngược tỉ số nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi V tỉ lệ với R, quên lấy căn bậc ba.",
     "C": "Lấy căn bậc hai thay vì căn bậc ba.",
@@ -287,7 +314,11 @@
   ],
   "ly_do": "Câu dẫn có ngày lễ hội 26/10/2024 (B1); ý a) \"lực chính đẩy… là Archimedes và trọng lực\" mơ hồ, ý b) đổi °F ngoài yêu cầu cần đạt. Thay a) bằng \"trọng lực hướng lên\" (Sai), b) bằng 248 K (Sai, lỗi 273−25), giữ c), d) (1,19 g/lít; 369 K khớp).",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình trạng thái khí lí tưởng",
    "question": "Một khinh khí cầu có thể tích $V=350$ m$^3$ và khối lượng vỏ $m=80$ kg được bơm không khí nóng tới áp suất bằng áp suất không khí bên ngoài. Biết không khí bên ngoài có nhiệt độ 25 °C, áp suất 1 atm; ở điều kiện tiêu chuẩn (0 °C, 1 atm) một mol không khí có thể tích 22,4 lít và khối lượng mol của không khí là 29 g/mol. Coi không khí gần đúng là khí lí tưởng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046184057-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Trọng lực tác dụng lên khí cầu có chiều hướng lên trên.",
@@ -306,7 +337,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Trọng lực luôn hướng xuống; lực đẩy Archimedes mới hướng lên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $T=t+273=25+273=298$ K; giá trị 248 K là kết quả của phép tính nhầm $273-25$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở điều kiện tiêu chuẩn $\\rho_0=\\dfrac{29}{22{,}4}\\approx1{,}295$ g/lít; cùng áp suất, khối lượng riêng tỉ lệ nghịch với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\rho_1=\\rho_0\\cdot\\dfrac{273}{298}\\approx1{,}19$ g/lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi lực Archimedes bằng tổng trọng lượng vỏ và khí nóng: $\\rho_1Vg=mg+\\rho_2Vg$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\rho_2=\\rho_1-\\dfrac mV=1{,}186-\\dfrac{80}{350}\\approx0{,}957$ kg/m$^3$.</p><p class=\"text-base leading-relaxed my-2\">Khí bên trong cùng áp suất với bên ngoài nên $\\rho_1T_1=\\rho_2T_2$ $\\Rightarrow T_2=298\\cdot\\dfrac{1{,}186}{0{,}957}\\approx369$ K.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Trọng lực luôn hướng xuống; lực đẩy Archimedes mới hướng lên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $T=t+273=25+273=298$ K; giá trị 248 K là kết quả của phép tính nhầm $273-25$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở điều kiện tiêu chuẩn $\\rho_0=\\dfrac{29}{22{,}4}\\approx1{,}295$ g/lít; cùng áp suất, khối lượng riêng tỉ lệ nghịch với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\rho_1=\\rho_0\\cdot\\dfrac{273}{298}\\approx1{,}19$ g/lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi lực Archimedes bằng tổng trọng lượng vỏ và khí nóng: $\\rho_1Vg=mg+\\rho_2Vg$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\rho_2=\\rho_1-\\dfrac mV=1{,}186-\\dfrac{80}{350}\\approx0{,}957$ kg/m$^3$.</p><p class=\"text-base leading-relaxed my-2\">Khí bên trong cùng áp suất với bên ngoài nên $\\rho_1T_1=\\rho_2T_2$ $\\Rightarrow T_2=298\\cdot\\dfrac{1{,}186}{0{,}957}\\approx369$ K.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -334,14 +366,20 @@
   ],
   "ly_do": "Đáp án 675 K đúng; nhiễu 1000, 230, 570 K là số bịa; thay bằng 600 K (p2=8 atm), 1350 K (quên chia V1), 2025 K (V2=1,5 L); viết lại lời giải đủ bước.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 0,
    "options": [
     "675 K.",
     "600 K.",
     "1350 K.",
     "2025 K."
    ],
-   "answer": 0,
+   "question": "Trong xi lanh động cơ có 2 lít hỗn hợp khí áp suất 1 atm và nhiệt độ 27 °C. Pittông nén xuống làm thể tích hỗn hợp giảm bớt 1,5 lít và áp suất tăng lên thêm 8 atm. Nhiệt độ hỗn hợp khí nén bằng",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí xác định, $p$, $V$, $T$ cùng thay đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$. Trạng thái 1: $p_1=1$ atm, $V_1=2$ L, $T_1=300$ K. Trạng thái 2: $p_2=1+8=9$ atm, $V_2=2-1{,}5=0{,}5$ L.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2=T_1\\dfrac{p_2V_2}{p_1V_1}=300\\cdot\\dfrac{9\\cdot0{,}5}{1\\cdot2}=675$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (600 K) lấy $p_2=8$ atm, quên cộng $p_1$. C (1350 K) quên chia cho $V_1$. D (2025 K) lấy $V_2=1{,}5$ L thay vì $2-1{,}5$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Lấy p2=8 atm, quên cộng áp suất ban đầu.",
     "C": "Quên chia cho thể tích ban đầu V1.",
@@ -359,15 +397,20 @@
   ],
   "ly_do": "Đáp án 350 K đúng; nhiễu 150, 420 K là số bịa (và \"Κ\" là chữ Hy Lạp); thay bằng 200 K (chỉ V), 525 K (chỉ p), 788 K (nhân thay vì chia V); đổi \"at\" thành \"atm\" theo chương trình.",
   "moi": {
-   "question": "Một lượng khí (coi là khí lí tưởng) đựng trong một xi lanh có pít-tông chuyển động được. Các thông số trạng thái của lượng khí này là 2 atm, 15 lít, 300 K. Khi pít-tông nén khí, áp suất của khí tăng lên tới 3,5 atm, thể tích giảm còn 10 lít. Nhiệt độ của khí sau khi nén bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình trạng thái khí lí tưởng",
+   "answer": 1,
    "options": [
     "200 K.",
     "350 K.",
     "525 K.",
     "788 K."
    ],
-   "answer": 1,
+   "question": "Một lượng khí (coi là khí lí tưởng) đựng trong một xi lanh có pít-tông chuyển động được. Các thông số trạng thái của lượng khí này là 2 atm, 15 lít, 300 K. Khi pít-tông nén khí, áp suất của khí tăng lên tới 3,5 atm, thể tích giảm còn 10 lít. Nhiệt độ của khí sau khi nén bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí không đổi, $p$, $V$, $T$ đều thay đổi nên dùng $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ ($p$, $V$ cùng đơn vị ở hai vế nên không cần đổi).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2=T_1\\dfrac{p_2V_2}{p_1V_1}=300\\cdot\\dfrac{3{,}5\\cdot10}{2\\cdot15}=350$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (200 K) chỉ tính thể tích giảm: $300\\cdot\\dfrac{10}{15}$. C (525 K) chỉ tính áp suất tăng: $300\\cdot\\dfrac{3{,}5}{2}$. D (788 K) nhân thay vì chia cho tỉ số thể tích: $300\\cdot\\dfrac{3{,}5}{2}\\cdot\\dfrac{15}{10}\\approx788$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính thể tích giảm, bỏ qua áp suất tăng.",
     "C": "Chỉ tính áp suất tăng, bỏ qua thể tích giảm.",

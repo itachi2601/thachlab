@@ -119,14 +119,20 @@
   ],
   "ly_do": "Phương án và đề viết '^{^{\\circ}}F .' thừa khoảng trắng, số thập phân dùng dấu phẩy chưa bọc {,}; đáp án đúng giữ nguyên 80,6 °F.",
   "moi": {
-   "question": "Nhiệt độ của nước trong phòng theo nhiệt giai Celsius là $27^\\circ\\text{C}$. Ứng với nhiệt giai Fahrenheit, nhiệt độ này là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 1,
    "options": [
     "$48{,}6^\\circ\\text{F}$.",
     "$80{,}6^\\circ\\text{F}$.",
     "$15^\\circ\\text{F}$.",
     "$47^\\circ\\text{F}$."
    ],
-   "answer": 1
+   "question": "Nhiệt độ của nước trong phòng theo nhiệt giai Celsius là $27^\\circ\\text{C}$. Ứng với nhiệt giai Fahrenheit, nhiệt độ này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ Celsius sang Fahrenheit: $T_F=\\dfrac95T_C+32$.</p><p class=\"text-base leading-relaxed my-2\">$T_F=\\dfrac95\\cdot27+32=48{,}6+32=80{,}6^\\circ F$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($48{,}6^\\circ F$) quên cộng $32$; C ($15^\\circ F$) là $\\dfrac59\\cdot27$, dùng nhầm hệ số của công thức đổi ngược; D ($47^\\circ F$) là $\\dfrac59\\cdot27+32$, nhầm hệ số $\\dfrac59$ nhưng có cộng $32$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -138,14 +144,20 @@
   ],
   "ly_do": "Phương án D 'Độ Fahrenheit và độ Celsius' chứa luôn đáp án B (có hai đáp án cùng đúng một phần); thay bằng nhiễu 'Kelvin và Fahrenheit'.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 1,
    "options": [
     "Độ Kelvin (kí hiệu K).",
     "Độ Celsius (kí hiệu $^\\circ\\text{C}$).",
     "Độ Fahrenheit (kí hiệu $^\\circ\\text{F}$).",
     "Độ Kelvin và độ Fahrenheit."
    ],
-   "answer": 1,
+   "question": "Đơn vị đo nhiệt độ thường dùng ở Việt Nam là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở Việt Nam, nhiệt độ thường được đo bằng thang Celsius, kí hiệu $^\\circ\\text{C}$, trong nhiệt kế thông dụng, bản tin thời tiết và sách giáo khoa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Kelvin là đơn vị SI, dùng chủ yếu trong khoa học; Fahrenheit chủ yếu dùng ở Hoa Kỳ; phương án ghép hai thang này cũng không phải thang thường dùng ở Việt Nam.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Kelvin là đơn vị SI dùng trong khoa học, không phải thang thường dùng hằng ngày ở Việt Nam.",
     "C": "Fahrenheit chủ yếu dùng ở Hoa Kỳ.",
@@ -176,15 +188,20 @@
   ],
   "ly_do": "Câu bỏ lửng thiếu điều kiện áp suất; ký hiệu '−100^{^{\\circ}}C' dùng dấu trừ Unicode; lời giải kể lể 'B sai vì … không đúng'.",
   "moi": {
-   "question": "Ở áp suất tiêu chuẩn, nhiệt độ đông đặc của nước là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 0,
    "options": [
     "$32^\\circ\\text{F}$.",
     "$100\\ \\text{K}$.",
     "$-100^\\circ\\text{C}$.",
     "$273^\\circ\\text{C}$."
    ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở áp suất tiêu chuẩn, nước đông đặc ở $0^\\circ\\text{C}$; cần đổi sang các thang khác để đối chiếu với phương án.</p><p class=\"text-base leading-relaxed my-2\">$t(^\\circ\\text{F})=\\dfrac95\\cdot0+32=32^\\circ\\text{F}$ và $T=0+273=273\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $100\\ \\text{K}$ ứng với $-173^\\circ\\text{C}$; $-100^\\circ\\text{C}$ thấp hơn nhiều so với $0^\\circ\\text{C}$; $273^\\circ\\text{C}$ là nhầm giá trị $273\\ \\text{K}$ sang thang Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+   "question": "Ở áp suất tiêu chuẩn, nhiệt độ đông đặc của nước là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở áp suất tiêu chuẩn, nước đông đặc ở $0^\\circ\\text{C}$; cần đổi sang các thang khác để đối chiếu với phương án.</p><p class=\"text-base leading-relaxed my-2\">$t(^\\circ\\text{F})=\\dfrac95\\cdot0+32=32^\\circ\\text{F}$ và $T=0+273=273\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $100\\ \\text{K}$ ứng với $-173^\\circ\\text{C}$; $-100^\\circ\\text{C}$ thấp hơn nhiều so với $0^\\circ\\text{C}$; $273^\\circ\\text{C}$ là nhầm giá trị $273\\ \\text{K}$ sang thang Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -196,15 +213,20 @@
   ],
   "ly_do": "Câu bỏ lửng và nhiễu 20, 50, 70 °C là số bịa không ứng với hiểu lầm nào; thay bằng nhiễu 0, 32, 212 (nhầm mốc nước đá/thang Fahrenheit).",
   "moi": {
-   "question": "Ở áp suất tiêu chuẩn, nhiệt độ sôi của nước theo thang Celsius là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 3,
    "options": [
     "$0^\\circ\\text{C}$.",
     "$32^\\circ\\text{C}$.",
     "$212^\\circ\\text{C}$.",
     "$100^\\circ\\text{C}$."
    ],
-   "answer": 3,
+   "question": "Ở áp suất tiêu chuẩn, nhiệt độ sôi của nước theo thang Celsius là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius được xác định bằng hai mốc ở áp suất tiêu chuẩn: nước đá đang tan là $0^\\circ\\text{C}$ và nước đang sôi là $100^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0^\\circ\\text{C}$ là nhiệt độ nước đá đang tan; $32$ và $212$ là hai mốc đó nhưng tính theo thang Fahrenheit ($32^\\circ\\text{F}$, $212^\\circ\\text{F}$), không phải Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm với mốc nước đá đang tan.",
     "B": "Nhầm với mốc đóng băng của thang Fahrenheit.",
@@ -222,15 +244,20 @@
   ],
   "ly_do": "Đề ghi '100X', 'đơn vị 0X' (lỗi, theo lời giải là 10 °X); nhiễu 'TX − 50 = 8t'… là biểu thức bịa; lời giải vỡ định dạng.",
   "moi": {
-   "question": "Người ta thiết kế một nhiệt kế sử dụng một thang nhiệt độ mới, gọi là thang nhiệt độ X, nhiệt độ được kí hiệu là $T_X$, có đơn vị là $^\\circ\\text{X}$. Trong đó $0^\\circ\\text{C}$ tương ứng $10^\\circ\\text{X}$ và khi cùng đo nhiệt độ của một vật thì thấy số chỉ theo thang Celsius và thang X đều là $50$. Biểu thức mối liên hệ giữa thang nhiệt độ Celsius ($t$) và thang nhiệt độ X ($T_X$) là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 2,
    "options": [
     "$T_X-10=1{,}25\\,t$.",
     "$T_X+10=0{,}8\\,t$.",
     "$T_X-10=0{,}8\\,t$.",
     "$T_X-10=0{,}2\\,t$."
    ],
-   "answer": 2,
+   "question": "Người ta thiết kế một nhiệt kế sử dụng một thang nhiệt độ mới, gọi là thang nhiệt độ X, nhiệt độ được kí hiệu là $T_X$, có đơn vị là $^\\circ\\text{X}$. Trong đó $0^\\circ\\text{C}$ tương ứng $10^\\circ\\text{X}$ và khi cùng đo nhiệt độ của một vật thì thấy số chỉ theo thang Celsius và thang X đều là $50$. Biểu thức mối liên hệ giữa thang nhiệt độ Celsius ($t$) và thang nhiệt độ X ($T_X$) là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang liên hệ bậc nhất: $T_X=at+b$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $T_X=10$ nên $b=10$. Tại $t=50$: $T_X=50$ nên $50=50a+10$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{50-10}{50}=0{,}8$ nên $T_X=0{,}8\\,t+10$, tức $T_X-10=0{,}8\\,t$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_X-10=1{,}25\\,t$ lấy nghịch đảo hệ số góc; $T_X+10=0{,}8\\,t$ nhầm dấu của $b$; $T_X-10=0{,}2\\,t$ lấy $a=\\dfrac{10}{50}$ thay vì $\\dfrac{50-10}{50}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy nghịch đảo hệ số góc: 1/0,8 = 1,25.",
     "B": "Nhầm dấu của hệ số b.",
@@ -321,11 +348,22 @@
  },
  {
   "id": 1477391,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B7"
   ],
-  "ly_do": "Đáp án lưu là A (154 °F) nhưng tự tính: a=(212−32)/(99−5)=90/47, b=1054/47; với số chỉ 52 °X thì F=(90·52+1054)/47≈122 °F (phương án B), khớp ảnh lời giải; đề cũng ghi lỗi '50, 990, 520' (thực là 5 °X, 99 °X, 52 °X) và lời giải chỉ là ảnh."
+  "ly_do": "Đáp án lưu là A (154 °F) nhưng tự tính: a=(212−32)/(99−5)=90/47, b=1054/47; với số chỉ 52 °X thì F=(90·52+1054)/47≈122 °F (phương án B), khớp ảnh lời giải; đề cũng ghi lỗi '50, 990, 520' (thực là 5 °X, 99 °X, 52 °X) và lời giải chỉ là ảnh. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Điểm cố định dưới và cố định trên của một nhiệt kế bị hỏng là $5^\\circ$ và $99^\\circ$. Nếu số chỉ của nhiệt kế là $52^\\circ$ thì nhiệt độ tương ứng trên thang đo Fahrenheit là:",
+   "options": [
+    "154 °F.",
+    "122 °F.",
+    "151 °F.",
+    "132 °F."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045830366-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /></p><p class=\"text-base leading-relaxed my-2\">Gọi $X$ là số chỉ nhiệt kế hỏng: điểm dưới ứng với $5^\\circ X$ (đóng băng, $32^\\circ F$), điểm trên ứng với $99^\\circ X$ (sôi, $212^\\circ F$).</p><p class=\"text-base leading-relaxed my-2\">$t_F=32+\\dfrac{212-32}{99-5}(t_X-5)=32+\\dfrac{90}{47}(52-5)=32+90=122^\\circ F$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 154 °F, 151 °F, 132 °F đều không khớp phép tính trên. Chọn B.</p>"
+  }
  },
  {
   "id": 1477854,
@@ -337,15 +375,20 @@
   ],
   "ly_do": "Đáp án đúng là phương án dài nhất; đề ghi '$(0 K)$'; lời giải theo mẫu 'Công thức/Thay số' không có nội dung.",
   "moi": {
-   "question": "Nhiệt độ không tuyệt đối ($0\\ \\text{K}$) là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 1,
    "options": [
     "Nhiệt độ sôi của nước ở áp suất tiêu chuẩn.",
     "Nhiệt độ mà phân tử ngừng chuyển động nhiệt.",
     "Nhiệt độ đóng băng của nước ở áp suất tiêu chuẩn.",
     "Nhiệt độ của nước ở điểm ba."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không tuyệt đối ($0\\ \\text{K}$) là nhiệt độ mà các phân tử ngừng chuyển động nhiệt, tức động năng chuyển động nhiệt bằng không.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt độ sôi ($373\\ \\text{K}$), nhiệt độ đóng băng ($273\\ \\text{K}$) và điểm ba của nước đều là nhiệt độ lớn hơn $0\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "Nhiệt độ không tuyệt đối ($0\\ \\text{K}$) là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không tuyệt đối ($0\\ \\text{K}$) là nhiệt độ mà các phân tử ngừng chuyển động nhiệt, tức động năng chuyển động nhiệt bằng không.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt độ sôi ($373\\ \\text{K}$), nhiệt độ đóng băng ($273\\ \\text{K}$) và điểm ba của nước đều là nhiệt độ lớn hơn $0\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -386,15 +429,20 @@
   ],
   "ly_do": "Đề dài, dữ kiện 50 kg/h và 4180 J/(kg.K) không dùng; nhiễu 25, 45, 95 là số bịa; lời giải có dòng 'Đề hiểu là…'. Câu giữ lại trong cặp trùng với 1479573.",
   "moi": {
-   "question": "Trong hệ thống làm mát của động cơ nhiệt, nước tuần hoàn đi qua các chi tiết cần làm mát. Nhiệt độ của nước trước khi vào máy là $35^\\circ\\text{C}$ và khi đi ra khỏi các chi tiết cần làm mát là $56^\\circ\\text{C}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046322121-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của nước tăng bao nhiêu độ ($^\\circ\\text{C}$) khi qua các chi tiết cần làm mát?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang nhiệt độ. Nhiệt kế",
+   "answer": 2,
    "options": [
     "$35$.",
     "$56$.",
     "$21$.",
     "$91$."
    ],
-   "answer": 2,
+   "question": "Trong hệ thống làm mát của động cơ nhiệt, nước tuần hoàn đi qua các chi tiết cần làm mát. Nhiệt độ của nước trước khi vào máy là $35^\\circ\\text{C}$ và khi đi ra khỏi các chi tiết cần làm mát là $56^\\circ\\text{C}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046322121-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của nước tăng bao nhiêu độ ($^\\circ\\text{C}$) khi qua các chi tiết cần làm mát?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ của nước là hiệu giữa nhiệt độ ra và nhiệt độ vào: $\\Delta t=t_2-t_1=56-35=21^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $35$ và $56$ chỉ là nhiệt độ vào và nhiệt độ ra, không phải độ tăng; $91=56+35$ là cộng thay vì lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy nhiệt độ vào làm độ tăng.",
     "B": "Lấy nhiệt độ ra làm độ tăng.",

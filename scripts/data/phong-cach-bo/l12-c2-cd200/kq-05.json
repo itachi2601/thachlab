@@ -85,14 +85,20 @@
   ],
   "ly_do": "Phương án B 'ΔU = A + Q' cũng đúng (công thức tổng quát, với A = 0 vẫn thoả) nên có hai đáp án đúng; thay bằng bốn tổ hợp ΔU = A/Q kèm dấu, đáp án đúng ΔU = Q, Q > 0.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 2,
    "options": [
     "$\\Delta U=A,\\ A \\gt 0$.",
     "$\\Delta U=A,\\ A \\lt 0$.",
     "$\\Delta U=Q,\\ Q \\gt 0$.",
     "$\\Delta U=Q,\\ Q \\lt 0$."
    ],
-   "answer": 2,
+   "question": "Biểu thức nào sau đây diễn tả quá trình nung nóng khí trong bình kín?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong bình kín, thể tích khí không đổi nên khí không nhận và không sinh công: $A=0$.</p><p class=\"text-base leading-relaxed my-2\">Nung nóng nên khí nhận nhiệt: $Q\\gt0$; từ $\\Delta U=A+Q$ suy ra $\\Delta U=Q$ với $Q\\gt0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: bình kín nên $A=0$, không có công. Sai vì D: nung nóng thì khí nhận nhiệt, $Q\\gt0$ chứ không phải $Q\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bình kín không có công, A = 0.",
     "B": "Bình kín không có công, A = 0.",
@@ -230,6 +236,11 @@
   ],
   "ly_do": "Ý d) mơ hồ: 'di chuyển tiếp đến miệng xilanh, nhiệt độ tăng gấp 2 lần' không nói so với lúc nào (so với ban đầu thì đúng là 2 lần, so với sau khi đi 5 cm thì là 1,5 lần); nêu mốc so sánh. Số liệu đúng: F = 271 N, A = 13,55 J, ΔU = 16,45 J.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Vận dụng ΔU = A + Q",
+   "question": "Một khối khí lí tưởng được chứa trong một xi lanh đặt nằm ngang có pit tông di chuyển được (như hình bên), pit tông có khối lượng 200 g, tiết diện 25 cm<sup>2</sup> và ban đầu pit tông ở giữa xi lanh, cách miệng xi lanh 15 cm. Người ta cung cấp nhiệt lượng một cách đều đặn cho khối khí, khối khí nở ra và đẩy pit tông từ trạng thái nghỉ di chuyển được 5 cm với gia tốc 5 $m/s^2$. Biết lực ma sát giữa pit tông và xi lanh có độ lớn 20 N; áp suất khí quyển là 10<sup>5</sup> Pa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045470217-hinh-18.webp\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Khối khí nở ra và đẩy pit-tông chuyển động thẳng nhanh dần đều.",
@@ -248,7 +259,8 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Pit-tông xuất phát từ trạng thái nghỉ, chuyển động theo một chiều với gia tốc không đổi $5\\ \\text{m/s}^2$ nên chuyển động thẳng nhanh dần đều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Định luật II Newton cho pit-tông (chiều dương theo chiều chuyển động): $F-p_0S-F_{ms}=ma$ nên $F=ma+p_0S+F_{ms}=0{,}2\\cdot5+10^5\\cdot25\\cdot10^{-4}+20=271$ N. Công khí thực hiện $A=Fs=271\\cdot0{,}05=13{,}55$ J, không phải $1{,}05$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí nhận nhiệt và sinh công: $\\Delta U=Q-|A|=30-13{,}55=16{,}45$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Gia tốc không đổi nên lực khí và áp suất khí không đổi (quá trình đẳng áp): $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$. Sau khi đi $5$ cm, cột khí dài $15+5=20$ cm; khi tới miệng xilanh là $30$ cm nên $\\dfrac{T_2}{T_1}=\\dfrac{30}{20}=1{,}5$, không phải $2$.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Pit-tông xuất phát từ trạng thái nghỉ, chuyển động theo một chiều với gia tốc không đổi $5\\ \\text{m/s}^2$ nên chuyển động thẳng nhanh dần đều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Định luật II Newton cho pit-tông (chiều dương theo chiều chuyển động): $F-p_0S-F_{ms}=ma$ nên $F=ma+p_0S+F_{ms}=0{,}2\\cdot5+10^5\\cdot25\\cdot10^{-4}+20=271$ N. Công khí thực hiện $A=Fs=271\\cdot0{,}05=13{,}55$ J, không phải $1{,}05$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí nhận nhiệt và sinh công: $\\Delta U=Q-|A|=30-13{,}55=16{,}45$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Gia tốc không đổi nên lực khí và áp suất khí không đổi (quá trình đẳng áp): $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$. Sau khi đi $5$ cm, cột khí dài $15+5=20$ cm; khi tới miệng xilanh là $30$ cm nên $\\dfrac{T_2}{T_1}=\\dfrac{30}{20}=1{,}5$, không phải $2$.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -277,15 +289,20 @@
   ],
   "ly_do": "Đáp án D đúng nhưng là phương án dài nhất (B6); đề xưng 'Một bạn học sinh'; lời giải có đoạn lập luận lực/trọng lực của pit-tông không cần và không chắc đúng, thiếu 'Sai vì' theo từng phương án.",
   "moi": {
-   "question": "Một học sinh dùng đèn cồn để làm nóng khối khí lí tưởng được chứa trong xilanh có pit-tông đậy kín. Trong quá trình làm nóng khối khí, pit-tông không bị dịch chuyển. Bỏ qua sự toả nhiệt của khối khí ra môi trường. Nhận định nào đúng trong các nhận định dưới đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045529939-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
    "options": [
     "Do nội năng của khối khí không thay đổi nên pit-tông không bị dịch chuyển.",
     "Phần nhiệt năng khối khí nhận vào được gọi là công cơ học.",
     "Nhiệt lượng khối khí nhận vào bằng nhiệt lượng của đèn cồn toả ra.",
     "Độ biến thiên nội năng của khối khí là $\\Delta U=Q$ với $Q\\gt0$."
    ],
-   "answer": 3,
+   "question": "Một học sinh dùng đèn cồn để làm nóng khối khí lí tưởng được chứa trong xilanh có pit-tông đậy kín. Trong quá trình làm nóng khối khí, pit-tông không bị dịch chuyển. Bỏ qua sự toả nhiệt của khối khí ra môi trường. Nhận định nào đúng trong các nhận định dưới đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045529939-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Pit-tông không dịch chuyển nên thể tích khí không đổi, khí không sinh công: $A=0$. Khí nhận nhiệt nên $\\Delta U=A+Q=Q$ với $Q\\gt0$: nội năng của khí tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: khí nhận nhiệt nên nội năng tăng, không phải không đổi. Sai vì B: phần năng lượng khí nhận vào khi truyền nhiệt gọi là nhiệt lượng, không phải công cơ học. Sai vì C: đèn cồn còn toả nhiệt ra môi trường nên nhiệt lượng khí nhận vào nhỏ hơn nhiệt lượng đèn cồn toả ra.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Khí nhận nhiệt thì nội năng tăng, không đổi là sai.",
     "B": "Năng lượng nhận qua truyền nhiệt gọi là nhiệt lượng.",
@@ -336,14 +353,20 @@
   ],
   "ly_do": "Phương án nhiễu A, C, D kể những chuyện bịa ('lượng khí tăng lên', 'thể tích giảm') và dài 125–160 chữ; thay bằng bốn phương án ngắn, cùng cấu trúc, nhiễu là hiểu lầm về công/nhiệt trong xe đóng kín.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
    "options": [
     "Khối khí nhận nhiệt lượng và nhận công do thể tích giảm nên nội năng tăng.",
     "Thể tích khối khí không đổi nên nhiệt lượng khối khí nhận được làm tăng nội năng.",
     "Khối khí nhận nhiệt lượng và thực hiện công nên nội năng tăng.",
     "Khối khí toả nhiệt lượng ra môi trường bên ngoài nên nội năng tăng."
    ],
-   "answer": 1,
+   "question": "Khi ô tô đóng kín cửa và đỗ ngoài trời nắng, nhiệt độ không khí bên trong xe tăng rất cao so với nhiệt độ không khí bên ngoài sẽ làm giảm tuổi thọ các thiết bị trong xe. Nguyên nhân gây ra sự tăng nhiệt độ này là do<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045613616-hinh-1.webp\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe đóng kín cửa và đỗ ngoài trời nắng: khối khí nhận nhiệt lượng từ Mặt Trời ($Q\\gt0$); thể tích khối khí không đổi nên không nhận và không sinh công ($A=0$).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=A+Q=Q\\gt0$ nên nội năng tăng, nhiệt độ khí trong xe tăng cao hơn bên ngoài.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: thể tích không giảm nên khí không nhận công. Sai vì C: thể tích không đổi nên khí không thực hiện công. Sai vì D: khí nhận nhiệt từ nắng chứ không toả nhiệt ra ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Xe đóng kín, thể tích khí không giảm nên không nhận công.",
     "C": "Thể tích không đổi nên khí không sinh công.",
@@ -375,14 +398,20 @@
   ],
   "ly_do": "Đáp án A đúng; phương án và công thức trong đề chưa đặt trong $…$ (E1).",
   "moi": {
-   "question": "Trong quá trình chất khí nhận nhiệt lượng $Q$ và sinh công $A$, nội năng của một lượng khí biến thiên một lượng $\\Delta U=A+Q$. Khi đó, $A$ và $Q$ phải thỏa mãn điều kiện nào dưới đây?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
    "options": [
     "$Q \\gt 0$ và $A \\lt 0$",
     "$Q \\gt 0$ và $A \\gt 0$",
     "$Q \\lt 0$ và $A \\gt 0$",
     "$Q \\lt 0$ và $A \\lt 0$"
    ],
-   "answer": 0
+   "question": "Trong quá trình chất khí nhận nhiệt lượng $Q$ và sinh công $A$, nội năng của một lượng khí biến thiên một lượng $\\Delta U=A+Q$. Khi đó, $A$ và $Q$ phải thỏa mãn điều kiện nào dưới đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, quy ước $A\\gt0$ khi khí nhận công, $A\\lt0$ khi khí sinh công; $Q\\gt0$ khi khí nhận nhiệt, $Q\\lt0$ khi khí tỏa nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt lượng nên $Q\\gt0$; khí sinh công nên $A\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B không đúng vì $A\\gt0$ là khí nhận công, không phải sinh công. Phương án C ($Q\\lt0$, $A\\gt0$) không đúng vì ngược cả hai dấu: khí tỏa nhiệt và nhận công. Phương án D không đúng vì $Q\\lt0$ là khí tỏa nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  }
 ]

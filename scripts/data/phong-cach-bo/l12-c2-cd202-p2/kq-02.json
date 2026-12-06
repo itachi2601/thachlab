@@ -40,14 +40,20 @@
   ],
   "ly_do": "Q=3150+23000=26150 kJ đúng nhưng nhiễu 19865 và 3135 là số bịa không ứng với lỗi nào; thay bằng 27200 (Δt=100) và 3150 (chỉ đun nóng).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
    "options": [
     "3150 kJ.",
     "23000 kJ.",
     "27200 kJ.",
     "26150 kJ."
    ],
-   "answer": 3,
+   "question": "Cho biết nhiệt dung riêng của nước 4200 J/kg.K và nhiệt hóa hơi riêng của nước là 2,3. 10<sup>6</sup> J/kg.<br>Nhiệt lượng cần cung cấp cho 10 kg nước ở 25∘C chuyển thành hơi ở 100∘C là bao nhiêu?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đun từ $25\\,^\\circ$C lên $100\\,^\\circ$C rồi hoá hơi hoàn toàn ở $100\\,^\\circ$C nên $Q=mc\\Delta t+mL$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=10\\cdot4200\\cdot(100-25)=3{,}15\\cdot10^6$ J; $Q_2=10\\cdot2{,}3\\cdot10^6=2{,}3\\cdot10^7$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=3{,}15\\cdot10^6+2{,}3\\cdot10^7=2{,}615\\cdot10^7\\ \\text{J}=26150$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3150 kJ chỉ là phần đun nóng $mc\\Delta t$, thiếu phần hoá hơi. 23000 kJ chỉ là $mL$, thiếu phần đun nóng. 27200 kJ ứng với $\\Delta t=100\\,^\\circ$C, quên rằng nước bắt đầu từ $25\\,^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính nhiệt đun nóng nước từ 25 °C lên 100 °C, bỏ phần hoá hơi.",
     "B": "Chỉ tính nhiệt hoá hơi mL, bỏ phần đun nóng.",
@@ -70,14 +76,20 @@
   ],
   "ly_do": "Đáp án 34.10^3 J đúng nhưng nhiễu 0,34.10^3 và 34.10^7 là số bịa, ghi lệch dạng; thay bằng các số ứng với lỗi chia, quên nhân m, quên đổi g→kg.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "3,4.10<sup>3</sup> J.",
     "3,4.10<sup>4</sup> J.",
     "3,4.10<sup>5</sup> J.",
     "3,4.10<sup>7</sup> J."
    ],
-   "answer": 1,
+   "question": "Biết nhiệt nóng chảy riêng của nước đá là 3,4. 10<sup>5</sup> J/kg. Nhiệt lượng Q cần cung cấp để làm nóng chảy 100 g nước đá ở 0∘C là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá đã ở $0\\,^\\circ$C nên nhiệt lượng cần cung cấp chỉ để nóng chảy: $Q=\\lambda m$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m=100$ g $=0{,}1$ kg; $Q=3{,}4\\cdot10^{5}\\cdot0{,}1=3{,}4\\cdot10^{4}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}4\\cdot10^{7}$ J là kết quả khi giữ $m=100$ mà chưa đổi ra kg. $3{,}4\\cdot10^{5}$ J chính là $\\lambda$, quên nhân khối lượng. $3{,}4\\cdot10^{3}$ J ứng với phép chia $\\lambda/100$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia λ cho 100 thay vì nhân với khối lượng 0,1 kg.",
     "C": "Lấy Q = λ, quên nhân khối lượng.",
@@ -95,8 +107,14 @@
   ],
   "ly_do": "Đáp số 2300 đúng nhưng đề thiếu khối lượng riêng của nước để đổi 1 lít ra 1 kg, có tên riêng 'Bạn A' và dữ kiện thừa 1,5 lít.",
   "moi": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": "2300",
    "question": "Một ấm chứa nước đang sôi ở $100\\,^\\circ$C trên bếp gas. Do quên tắt bếp nên 1 lít nước trong ấm đã hoá hơi. Biết nhiệt hoá hơi riêng của nước là $2{,}3\\cdot10^{6}$ J/kg, khối lượng riêng của nước là 1 kg/lít. Nhiệt lượng làm hoá hơi lượng nước đó là bao nhiêu kJ?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng riêng của nước là 1 kg/lít nên 1 lít nước có khối lượng 1 kg; nhiệt lượng làm hoá hơi: $Q=mL$.</p><p class=\"text-base leading-relaxed my-2\">$Q=1\\cdot2{,}3\\cdot10^{6}=2{,}3\\cdot10^{6}$ J $=2300$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2300 kJ.</p>"
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng riêng của nước là 1 kg/lít nên 1 lít nước có khối lượng 1 kg; nhiệt lượng làm hoá hơi: $Q=mL$.</p><p class=\"text-base leading-relaxed my-2\">$Q=1\\cdot2{,}3\\cdot10^{6}=2{,}3\\cdot10^{6}$ J $=2300$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2300 kJ.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -118,13 +136,20 @@
   ],
   "ly_do": "Đáp án C dài nhất và phương án D viết hoa lệch với ba phương án còn lại; rút gọn C, hạ chữ đầu D.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "xác định khối lượng của chất.",
     "xác định nhiệt độ nóng chảy của vật.",
     "xác định năng lượng cần cung cấp để nung chảy vật.",
     "xác định tính chất của chất làm vật."
    ],
-   "answer": 2
+   "question": "Nhiệt nóng chảy riêng là thông tin cần thiết trong việc",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: biết nhiệt nóng chảy riêng giúp xác định năng lượng cần cung cấp cho lò nung để làm nóng chảy vật liệu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -136,14 +161,20 @@
   ],
   "ly_do": "λ=17.10^4/0,5=3,4.10^5 đúng nhưng nhiễu 4, 3, 1.10^5 là số tròn bịa, đơn vị nằm trong $…$; thay bằng kết quả của lỗi quên chia, nhân thay vì chia, quên đổi g→kg.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "$3{,}4\\cdot10^{5}$ J/kg.",
     "$1{,}7\\cdot10^{5}$ J/kg.",
     "$8{,}5\\cdot10^{4}$ J/kg.",
     "$3{,}4\\cdot10^{2}$ J/kg."
    ],
-   "answer": 0,
+   "question": "Nhiệt lượng cần cung cấp để làm nóng chảy 500 g nước đá ở  $0^{^{\\circ}}C$  là  $17.10^4 J$ . Nhiệt nóng chảy riêng của nước đá là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá ở $0\\,^\\circ$C nóng chảy hoàn toàn: $Q=\\lambda m$ nên $\\lambda=\\dfrac{Q}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m=500$ g $=0{,}5$ kg; $\\lambda=\\dfrac{17\\cdot10^{4}}{0{,}5}=3{,}4\\cdot10^{5}$ J/kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}7\\cdot10^{5}$ J/kg chính là $Q$, chưa chia cho $m$. $8{,}5\\cdot10^{4}$ J/kg là $Q\\cdot m$, nhân thay vì chia. $3{,}4\\cdot10^{2}$ J/kg là $\\dfrac{17\\cdot10^{4}}{500}$, chưa đổi gam ra kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Lấy λ = Q, quên chia cho khối lượng.",
     "C": "Nhân Q với m thay vì chia.",
@@ -240,15 +271,20 @@
   ],
   "ly_do": "Đề bỏ lửng thiếu 'là', phương án trộn dạng kJ/J/$…$ và nhiễu 1,65 kJ là số bịa; thay bằng lỗi quên nhân m (330), chia thay nhân (165), quên đổi J→kJ.",
   "moi": {
-   "question": "Biết nhiệt nóng chảy riêng của nước đá là $3{,}3\\cdot10^{5}$ J/kg. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 2 kg nước đá ở $0\\,^\\circ$C là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "330 kJ.",
     "165 kJ.",
     "660 kJ.",
     "6,6.10<sup>5</sup> kJ."
    ],
-   "answer": 2,
+   "question": "Biết nhiệt nóng chảy riêng của nước đá là $3{,}3\\cdot10^{5}$ J/kg. Nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 2 kg nước đá ở $0\\,^\\circ$C là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nóng chảy hoàn toàn chất rắn đã ở nhiệt độ nóng chảy: $Q=\\lambda m$, không cần tính độ tăng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">$Q=3{,}3\\cdot10^{5}\\cdot2=6{,}6\\cdot10^{5}\\ \\text{J}=660$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 330 kJ ứng với $m=1$ kg, quên nhân khối lượng 2 kg. 165 kJ là $\\dfrac{3{,}3\\cdot10^{5}}{2}$ J, chia thay vì nhân. $6{,}6\\cdot10^{5}$ kJ là số J chưa đổi sang kJ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính cho 1 kg, quên nhân khối lượng 2 kg.",
     "B": "Chia λ cho 2 kg thay vì nhân.",
@@ -265,6 +301,11 @@
   ],
   "ly_do": "Ý a và c cùng hỏi Q đun nóng đá lên 0 °C (8,4 kJ) chỉ khác đúng/sai, trùng một ý; thay bằng ý khái niệm về nhiệt độ không đổi lúc nóng chảy và sắp theo mức tăng dần.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "question": "Người ta cung cấp nhiệt lượng Q để làm nóng chảy 200 g nước đá ở  $−20^{^{\\circ}}C$ . Biết nhiệt nóng chảy riêng của nước đá là  $3,34\\cdot 10^5 J/kg$  và nhiệt dung riêng của nước đá là  $2,1\\cdot 10^3 J/kg$ .độ.",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt lượng cần cung cấp để làm tăng nhiệt độ của 200 g nước đá từ $-20\\,^\\circ$C lên $0\\,^\\circ$C là 8,4 kJ.",
@@ -283,7 +324,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $m=0{,}2$ kg.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q_1=mc\\Delta t=0{,}2\\cdot2100\\cdot20=8400$ J $=8{,}4$ kJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q_2=m\\lambda=0{,}2\\cdot3{,}34\\cdot10^{5}=6{,}68\\cdot10^{4}$ J chứ không phải $6{,}68\\cdot10^{5}$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trong lúc nóng chảy nhiệt độ không đổi nhưng chất vẫn thu nhiệt lượng $Q=m\\lambda$ để phá vỡ cấu trúc tinh thể.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=Q_1+Q_2=8400+66800=75200$ J.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $m=0{,}2$ kg.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q_1=mc\\Delta t=0{,}2\\cdot2100\\cdot20=8400$ J $=8{,}4$ kJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $Q_2=m\\lambda=0{,}2\\cdot3{,}34\\cdot10^{5}=6{,}68\\cdot10^{4}$ J chứ không phải $6{,}68\\cdot10^{5}$ J.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trong lúc nóng chảy nhiệt độ không đổi nhưng chất vẫn thu nhiệt lượng $Q=m\\lambda$ để phá vỡ cấu trúc tinh thể.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=Q_1+Q_2=8400+66800=75200$ J.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -334,14 +376,21 @@
   ],
   "ly_do": "Đáp án D dài và chi tiết nhất, nhiễu 'chỉ một nửa vì đá lạnh hơn nước' là bịa; viết lại bốn phương án cùng cấu trúc, nhiễu là hiểu lầm kinh điển.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "ngừng truyền nhiệt cho cốc vì nhiệt độ không đổi.",
     "vẫn truyền nhiệt, nhiệt lượng này làm nước đá tan.",
     "chỉ truyền nhiệt khi nước đá đã tan hết.",
     "truyền nhiệt nhưng chỉ làm tăng nhiệt độ của nước đá."
    ],
-   "answer": 1,
+   "question": "Đun cốc nước đá đang tan thì nhiệt kế chỉ 0 °C không đổi. Lúc này bếp",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong lúc nước đá đang tan ở $0\\,^\\circ$C, nhiệt độ không đổi nhưng bếp vẫn truyền nhiệt; nhiệt lượng này dùng để phá cấu trúc tinh thể làm đá tan.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt độ không đổi không có nghĩa là ngừng truyền nhiệt; nhiệt lượng không làm tăng nhiệt độ mà làm đá tan; bếp truyền nhiệt liên tục chứ không đợi đá tan hết.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 0,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm nhiệt độ không đổi với ngừng truyền nhiệt.",
     "C": "Cho rằng nhiệt chỉ truyền sau khi đá tan hết.",
@@ -357,13 +406,21 @@
   ],
   "ly_do": "Đáp án C dài nhất, có ngoặc giải thích; rút gọn để bốn phương án cân độ dài.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "chất đang nóng lên đều",
     "bếp đã ngừng truyền nhiệt",
     "chất đang chuyển thể",
     "chất đã nguội đi hoàn toàn"
    ],
-   "answer": 2
+   "question": "Trên đồ thị nhiệt độ theo thời gian khi đun một chất, đoạn nằm ngang ứng với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn nghiêng là đang nóng lên; đoạn nằm ngang là chuyển thể, nhiệt độ không đổi nhưng nhiệt vẫn vào.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
   }
  },
  {
@@ -375,7 +432,11 @@
   ],
   "ly_do": "Câu không có bối cảnh (đồ thị nào, hai đoạn ngang ra sao) và ba ý đúng, một sai; thêm bối cảnh bếp công suất không đổi và đổi ý c thành hiểu lầm thật để được 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
    "question": "Đun một chất rắn bằng bếp có công suất không đổi, đồ thị nhiệt độ $t$ theo thời gian $\\tau$ gồm các đoạn nghiêng và hai đoạn nằm ngang (nóng chảy rồi hoá hơi). Các nhận định sau đúng hay sai?",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Đoạn nghiêng ứng với lúc chất đang nóng lên.",
@@ -394,7 +455,9 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đoạn nghiêng nhiệt độ thay đổi nên chất đang nóng lên.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đoạn nằm ngang nhiệt độ không đổi trong khi vẫn nhận nhiệt, ứng với lúc chất chuyển thể.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở đoạn nằm ngang bếp vẫn truyền nhiệt, nhiệt lượng này làm chất chuyển thể chứ không làm tăng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đoạn ngang thứ nhất (nhiệt độ thấp hơn) ứng với nóng chảy, còn hoá hơi là đoạn ngang thứ hai ở nhiệt độ cao hơn.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đoạn nghiêng nhiệt độ thay đổi nên chất đang nóng lên.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đoạn nằm ngang nhiệt độ không đổi trong khi vẫn nhận nhiệt, ứng với lúc chất chuyển thể.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ở đoạn nằm ngang bếp vẫn truyền nhiệt, nhiệt lượng này làm chất chuyển thể chứ không làm tăng nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đoạn ngang thứ nhất (nhiệt độ thấp hơn) ứng với nóng chảy, còn hoá hơi là đoạn ngang thứ hai ở nhiệt độ cao hơn.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
   }
  },
  {
@@ -406,8 +469,21 @@
   ],
   "ly_do": "Đề dùng P, m, τ1 mà không định nghĩa và lời giải không giải thích nhiễu; thêm bối cảnh bếp công suất P, khối lượng m và viết 'Sai vì' (cờ B12).",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt nóng chảy riêng và nhiệt hoá hơi riêng",
+   "answer": 3,
+   "options": [
+    "$\\lambda = \\dfrac{P\\tau_1}{m\\Delta t}$",
+    "$\\lambda = \\dfrac{P}{m\\tau_1}$",
+    "$\\lambda = Pm\\tau_1$",
+    "$\\lambda = \\dfrac{P\\tau_1}{m}$"
+   ],
    "question": "Đun một khối chất rắn có khối lượng $m$ bằng bếp có công suất $P$ không đổi. Đoạn nằm ngang thứ nhất của đồ thị nhiệt độ theo thời gian kéo dài $\\tau_1$. Nhiệt nóng chảy riêng của chất được tính bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở đoạn nằm ngang nhiệt độ không đổi nên toàn bộ nhiệt dùng để nóng chảy: $P\\tau_1=\\lambda m$, suy ra $\\lambda=\\dfrac{P\\tau_1}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\lambda$ không chứa $\\Delta t$ vì nhiệt độ không đổi; $\\dfrac{P}{m\\tau_1}$ và $Pm\\tau_1$ không có thứ nguyên J/kg (J/kg chỉ khi $P\\tau_1$ chia cho $m$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Thêm Δt, nhưng ở đoạn nằm ngang nhiệt độ không đổi.",
     "B": "Chia công suất cho m·τ1, sai thứ nguyên.",

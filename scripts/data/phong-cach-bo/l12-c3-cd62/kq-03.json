@@ -14,14 +14,20 @@
   ],
   "ly_do": "Đáp số 117 °C đúng, nhưng nhiễu 360, 100, 63 °C không ứng với lỗi tính nào; thay bằng quên đổi K→°C, dùng °C thay K, đảo tỉ số áp suất.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
    "options": [
     "390 °C",
     "117 °C",
     "35 °C",
     "−42 °C"
    ],
-   "answer": 1,
+   "question": "Một người dùng cách hơ nóng khí trong một cái chai để mở nút chai bị kẹt. Biết rằng khí trong chai lúc chưa hơ nóng có áp suất bằng áp suất khí quyển 10<sup>5</sup> Pa và nhiệt độ 27 °C. Để làm nút bật ra cần có sự chênh lệch áp suất giữa khí trong chai và bên ngoài là 0,3.10<sup>5</sup> Pa. Người này cần làm khí trong chai nóng đến nhiệt độ nhỏ nhất bằng bao nhiêu để nút chai bật ra?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trước khi nút bật, thể tích khí không đổi nên dùng định luật đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$. Nút bật khi $p_2=p_1+0{,}3\\cdot10^{5}=1{,}3\\cdot10^{5}$ Pa.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\dfrac{p_2}{p_1}=(27+273)\\cdot\\dfrac{1{,}3\\cdot10^{5}}{10^{5}}=390$ K</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_2=390-273=117\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 390 °C là quên đổi $T_2=390$ K về độ C; 35 °C là lấy $27\\cdot1{,}3\\approx35$, tức dùng °C thay cho kelvin; −42 °C ứng với $T_2=300\\cdot\\dfrac{1}{1{,}3}\\approx231$ K do đảo tỉ số áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi 390 K về °C.",
     "C": "Nhân 27 °C với 1,3: dùng °C thay cho kelvin.",
@@ -94,15 +100,20 @@
   ],
   "ly_do": "Đề hỏi hai ý (áp suất và lưu ý khi di chuyển); đáp án đúng A dài gấp đôi các phương án còn lại; viết lại một ý, bốn phương án cùng cỡ.",
   "moi": {
-   "question": "Khi lái xe dưới trời nắng nóng, nhiệt độ ngoài trời và mặt đường tăng cao làm nhiệt độ khối khí bên trong lốp xe cũng tăng theo. Coi thể tích lốp không đổi. Áp suất khí trong lốp xe thay đổi như thế nào?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 2,
    "options": [
     "Giảm, vì cao su nóng lên nên mềm và dãn ra.",
     "Không đổi, vì khối lượng khí trong lốp không đổi.",
     "Tăng, vì khí nóng lên trong khi thể tích không đổi.",
     "Giảm, vì khí nóng lên nên thoát ra ngoài qua van."
    ],
-   "answer": 2,
+   "question": "Khi lái xe dưới trời nắng nóng, nhiệt độ ngoài trời và mặt đường tăng cao làm nhiệt độ khối khí bên trong lốp xe cũng tăng theo. Coi thể tích lốp không đổi. Áp suất khí trong lốp xe thay đổi như thế nào?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lốp xe coi như bình kín, thể tích và lượng khí không đổi nên áp dụng quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_2=p_1\\dfrac{T_2}{T_1}\\gt p_1$ khi $T_2\\gt T_1$: áp suất trong lốp tăng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A cho rằng lốp dãn làm áp suất giảm, nhưng đề đã coi thể tích không đổi; B nhầm khối lượng khí không đổi thì áp suất không đổi; D giả định khí thoát ra ngoài, trái với lốp kín.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đề coi thể tích lốp không đổi; lốp dãn không làm áp suất giảm.",
     "B": "Khối lượng khí không đổi nhưng nhiệt độ tăng nên áp suất vẫn tăng.",
@@ -190,14 +201,20 @@
   ],
   "ly_do": "Cụm \"áp suất khí quyển giảm nhanh\" sai chuẩn (chỉ cần giảm), phương án D dài hơn hẳn; lời giải nói \"giảm càng nhanh dần\". Sửa chữ cho bốn phương án cùng cấu trúc \"… vì …\".",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
    "options": [
     "Thể tích bóng giảm dần vì áp suất khí quyển giảm.",
     "Thể tích bóng tăng dần vì áp suất khí quyển giảm.",
     "Khối lượng khí trong bóng tăng dần vì bóng hút thêm khí quyển.",
     "Khối lượng riêng của khí trong bóng tăng dần vì áp suất khí quyển giảm."
    ],
-   "answer": 1,
+   "question": "Bóng thám không là một thiết bị chuyên dụng để đo nhiệt độ, áp suất, độ ẩm,... ở tầng khí quyển cao. Bóng chứa khí nhẹ như Helium hoặc Hydrogen, được bơm ở áp suất nhất định rồi thả lên không trung. Trong quá trình bóng thám không bay lên cao trong khí quyển, nhận định nào sau đây là đúng? Xem như nhiệt độ thay đổi không đáng kể.",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ coi như không đổi và lượng khí trong bóng không đổi nên dùng định luật Boyle: $p_1V_1=p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">Bóng bay lên cao thì áp suất khí quyển giảm, áp suất khí trong bóng giảm theo.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=\\dfrac{p_1V_1}{p_2}\\gt V_1$: thể tích bóng tăng dần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ngược chiều định luật Boyle; C sai vì bóng kín nên khối lượng khí không đổi; D sai vì khối lượng không đổi mà thể tích tăng nên khối lượng riêng giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Áp suất giảm thì thể tích phải tăng (p và V tỉ lệ nghịch).",
     "C": "Bóng kín nên khối lượng khí không đổi.",
@@ -215,11 +232,15 @@
  },
  {
   "id": 658085,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tính lại: p_Ar=3p/5, p_H2=2p/5 nên n_Ar:n_H2=3:2; m_H2/m_Ar=(2·2)/(3·40)=1/30≈0,03. Đáp án lưu 0,33 (cả lời giải ghi \"1/30 = 0,33\") sai; nếu đề gốc là helium M=4 g/mol thì tỉ số 1/3=0,33. Thầy xác nhận đề gốc."
+  "ly_do": "Tính lại: p_Ar=3p/5, p_H2=2p/5 nên n_Ar:n_H2=3:2; m_H2/m_Ar=(2·2)/(3·40)=1/30≈0,03. Đáp án lưu 0,33 (cả lời giải ghi \"1/30 = 0,33\") sai; nếu đề gốc là helium M=4 g/mol thì tỉ số 1/3=0,33. Thầy xác nhận đề gốc. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "0,03",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $p=p_{Ar}+p_{H_2}$ (1). Sau khi $H_2$ khuếch tán sang phần chân không có thể tích bằng phần bên trái, nhiệt độ không đổi nên thể tích $H_2$ tăng 2 lần và $p_{H_2}'=\\dfrac{p_{H_2}}{2}$; argon không qua được vách nên $p_{Ar}$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$p'=p_{Ar}+\\dfrac{p_{H_2}}{2}=\\dfrac45p$ (2). Lấy (1) trừ (2): $\\dfrac{p_{H_2}}{2}=\\dfrac p5\\Rightarrow p_{H_2}=\\dfrac25p$, $p_{Ar}=\\dfrac35p$.</p><p class=\"text-base leading-relaxed my-2\">Cùng thể tích, cùng nhiệt độ nên $\\dfrac{n_{Ar}}{n_{H_2}}=\\dfrac{p_{Ar}}{p_{H_2}}=\\dfrac32$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số khối lượng: $\\dfrac{m_{H_2}}{m_{Ar}}=\\dfrac{n_{H_2}M_{H_2}}{n_{Ar}M_{Ar}}=\\dfrac{2\\cdot2}{3\\cdot40}=\\dfrac1{30}\\approx0{,}03$. Đáp số: 0,03.</p>"
+  }
  },
  {
   "id": 659141,
@@ -231,15 +252,20 @@
   ],
   "ly_do": "Đề có lỗi gõ (\"m chiều dài\"), đơn vị dính số; nhiễu 25,73 và 22,12 là số bịa, 50,00 là chiều dài cả ống. Thay bằng đảo tỉ số (15,00), dùng áp suất miệng trên (16,00), lấy 50−19 (31,00); đáp số 26,67 cm giữ nguyên.",
   "moi": {
-   "question": "Một ống thủy tinh tiết diện đều, một đầu kín, một đầu hở, dài $L=50$ cm, chứa cột thủy ngân dài $H=19$ cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống nằm ngang thì cột không khí dài 20 cm; khi đặt ống thẳng đứng, đầu hở ở trên thì cột không khí dài 16 cm. Nếu đặt ống thẳng đứng với đầu hở ở dưới thì chiều dài cột không khí trong ống là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
    "options": [
     "15,00 cm",
     "26,67 cm",
     "16,00 cm",
     "31,00 cm"
    ],
-   "answer": 1,
+   "question": "Một ống thủy tinh tiết diện đều, một đầu kín, một đầu hở, dài $L=50$ cm, chứa cột thủy ngân dài $H=19$ cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống nằm ngang thì cột không khí dài 20 cm; khi đặt ống thẳng đứng, đầu hở ở trên thì cột không khí dài 16 cm. Nếu đặt ống thẳng đứng với đầu hở ở dưới thì chiều dài cột không khí trong ống là",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ống tiết diện đều nên dùng định luật Boyle $p_1l_1=p_2l_2$; áp suất tính theo cmHg: thủy ngân nằm trên khí thì cộng $H$, nằm dưới khí thì trừ $H$.</p><p class=\"text-base leading-relaxed my-2\">Nằm ngang: $p_1=p_0$, $l_1=20$ cm. Miệng trên: $p_2=p_0+19$, $l_2=16$ cm, nên $20p_0=16(p_0+19)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow p_0=76$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Miệng dưới: $p_3=p_0-19=57$ cmHg, nên $l_3=\\dfrac{p_0l_1}{p_3}=\\dfrac{76\\cdot20}{57}\\approx26{,}67$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: 26,67 + 19 = 45,67 cm nhỏ hơn 50 cm nên thủy ngân không tràn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 15,00 cm là đảo tỉ số áp suất ($l_3=20\\cdot\\dfrac{57}{76}$); 16,00 cm ứng với $p_3=p_0+19=95$ cmHg, là trường hợp miệng ống ở trên; 31,00 cm là $50-19$, không dùng định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đảo tỉ số áp suất: $l_3=20\\cdot\\dfrac{57}{76}$.",
     "C": "Dùng $p_3=p_0+19$, ứng với miệng ống ở trên.",
@@ -270,13 +296,20 @@
   ],
   "ly_do": "Phương án V, p, p/V, pV chưa trong $…$; đưa ký hiệu vào công thức.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 3,
    "options": [
     "$V$",
     "$p$",
     "$\\dfrac{p}{V}$",
     "$pV$"
    ],
-   "answer": 3
+   "question": "Với p là áp suất và V là thể tích của một lượng khí lí tưởng xác định. Với định luật Boyle, đại lượng nào sau đây không đổi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: định luật Boyle cho một lượng khí lí tưởng xác định ở nhiệt độ không đổi: p·V = hằng số.</p><p class=\"text-base leading-relaxed my-2\">Xét các đại lượng đề cho: V, p, p/V, p·V — chỉ có tích p·V giữ nguyên giá trị theo định luật Boyle.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: chọn D.</p><p class=\"text-base leading-relaxed my-2\">Boyle  $\\Rightarrow pV=const$</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -306,6 +339,11 @@
   ],
   "ly_do": "Ý c và d gần như cùng một ý (hơ nóng đẩy trứng ra); ý a lập luận sai (\"sốc nhiệt vỡ chai\", không phải vật lí chất khí); lời giải ý b lủng củng. Viết lại 4 ý: nguyên tắc, hơ nóng, làm nguội, lấy trứng ra.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "\"Quả trứng tự chui vào chai cổ hẹp\" Làm thế nào để cho quả trứng luộc đã bóc vỏ vào trong chai (cổ chai nhỏ hơn quả trứng) và lấy quả trứng ra khỏi chai mà trứng không bị vỡ?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046593109-hinh-17.jpg\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Quả trứng chui vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.",
@@ -325,6 +363,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Trứng bị đẩy vào chai khi áp suất khí quyển bên ngoài lớn hơn áp suất khí trong chai.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Hơ nóng chai làm nhiệt độ khí tăng, thể tích khí gần như không đổi nên áp suất khí trong chai tăng (không giảm); trứng bị đẩy ra chứ không vào.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khí trong chai nguội dần, áp suất giảm xuống nhỏ hơn áp suất khí quyển nên khí quyển đẩy trứng vào chai.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Làm lạnh chai làm áp suất khí trong chai giảm, không tăng. Muốn lấy trứng ra phải hơ nóng chai để áp suất khí trong chai tăng lớn hơn áp suất khí quyển.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Hơ nóng làm áp suất khí trong chai tăng, không giảm.",
     "3": "Làm lạnh làm áp suất khí trong chai giảm; muốn đẩy trứng ra phải hơ nóng."
@@ -373,6 +412,11 @@
   ],
   "ly_do": "Ý a (\"khí nóng bay cao hơn khí lạnh\") mơ hồ và ý b (bay ra khỏi khí quyển) ngoài nội dung; thay bằng ý về khối lượng riêng và áp suất khí trong túi có lỗ thoát. Ý c, d (180 kg; 87 °C) tính lại đúng, giữ.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "Một khinh khí cầu có tổng khối lượng (gồm vỏ khí cầu và khoang hành khách) là 430 kg, phần khí cầu (túi khí) chứa 2000 m<sup>3</sup> không khí. Biết khí quyển bên ngoài luôn có nhiệt độ là 27 °C và áp suất không đổi. Khi không khí trong túi khí bị đốt nóng bị giãn nở và một phần bị đẩy ra ngoài thông qua lỗ thoát khí phía trên khí cầu. Biết ở nhiệt độ 27 °C khối lượng riêng của không khí là 1,29 kg/m<sup>3</sup>, vỏ khí cầu làm bằng vật liệu nhẹ, không giãn nở.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046632323-hinh-10.jpg\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Khối lượng riêng của không khí nóng trong túi nhỏ hơn khối lượng riêng của không khí lạnh bên ngoài.",
@@ -392,6 +436,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Túi có lỗ thoát nên khí trong túi cùng áp suất với khí quyển; nhiệt độ trong túi cao hơn nên $\\dfrac{p}{DT}=$ hằng số cho khối lượng riêng $D$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Túi có lỗ thoát khí thông với khí quyển nên khi nóng lên khí giãn nở và thoát ra; áp suất khí trong túi vẫn bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $D_1=D_0\\dfrac{T_0}{T_1}=1{,}29\\cdot\\dfrac{300}{322{,}5}=1{,}2$ kg/m<sup>3</sup>; khối lượng khí thoát ra $\\Delta m=(1{,}29-1{,}2)\\cdot2000=180$ kg, không phải 2400 kg.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khí cầu bắt đầu bay lên khi $D_0Vg=m_vg+D_2Vg$ nên $D_2=1{,}29-\\dfrac{430}{2000}=1{,}075$ kg/m<sup>3</sup>; $T_2=300\\cdot\\dfrac{1{,}29}{1{,}075}=360$ K, tức 87 °C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Túi thông với khí quyển qua lỗ thoát nên áp suất trong túi bằng áp suất ngoài.",
     "2": "Khối lượng khí thoát ra là 180 kg, không phải 2400 kg."

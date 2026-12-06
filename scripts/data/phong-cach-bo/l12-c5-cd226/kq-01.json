@@ -53,12 +53,16 @@
  },
  {
   "id": 4140,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B7",
    "B11"
   ],
-  "ly_do": "Phương trình không cân bằng số khối (1+9=10 ≠ 4+7=11; phải là ⁶Li); tính N = 89,5/22400·6,02.10²³ ≈ 2,405.10²¹ → E ≈ 5,05.10²¹ MeV, lệch đáp án 5,061.10²¹; nhiễu 187,5 và 1,88.10⁵ là số bịa — cần thầy quyết sửa phương trình + số đáp án."
+  "ly_do": "Phương trình không cân bằng số khối (1+9=10 ≠ 4+7=11; phải là ⁶Li); tính N = 89,5/22400·6,02.10²³ ≈ 2,405.10²¹ → E ≈ 5,05.10²¹ MeV, lệch đáp án 5,061.10²¹; nhiễu 187,5 và 1,88.10⁵ là số bịa — cần thầy quyết sửa phương trình + số đáp án. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "<p>Cho phản ứng hạt nhân sau $_{1}^{1}H+_{4}^{9}Be\\to _{2}^{4}He+_{3}^{6}Li+2,1 MeV.$ Năng lượng toả ra từ phản ứng trên khi tổng hợp được $89,5 cm^{3}$ khí helium ở điều kiện tiêu chuẩn là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi phản ứng tạo ra 1 hạt ${}_2^4He$ và toả $2,1\\ \\text{MeV}$; số phản ứng bằng số hạt He tạo thành. Ở điều kiện tiêu chuẩn 1 mol khí chiếm $22,4\\ \\text{L} = 22400\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt He: $N = \\dfrac{89,5}{22400}\\cdot 6,02\\cdot 10^{23} \\approx 2,41\\cdot 10^{21}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra: $E = N\\cdot 2,1 \\approx 2,41\\cdot 10^{21}\\cdot 2,1 \\approx 5,06\\cdot 10^{21}\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $5,061\\cdot 10^{24}\\ \\text{MeV}$ lớn gấp 1000 lần, ứng với việc coi $89,5\\ \\text{cm}^3$ là $89,5\\ \\text{L}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và C: chỉ ứng với vài chục đến vài chục nghìn phản ứng, quá nhỏ so với $2,41\\cdot 10^{21}$ phản ứng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
  },
  {
   "id": 4143,
@@ -70,15 +74,20 @@
   ],
   "ly_do": "Đề ghi \"l gam\"; nhiễu 8,68 và 34,72 (×2/3, ×8/3 đáp số) không ứng lỗi tính nào; lời giải có dòng \"Đề hiểu là…\".",
   "moi": {
-   "question": "<p>Cho phản ứng hạt nhân $_{1}^{1}H+{}_{3}^{7}Li\\to {}_{2}^{4}He+X+17{,}3\\ \\text{MeV}$. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$. Khi tạo thành được 1 gam helium thì năng lượng toả ra từ phản ứng trên bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 1,
    "options": [
     "$52{,}07.10^{23}$ MeV.",
     "$13{,}02.10^{23}$ MeV.",
     "$26{,}04.10^{23}$ MeV.",
     "$14{,}88.10^{23}$ MeV."
    ],
-   "answer": 1,
+   "question": "<p>Cho phản ứng hạt nhân $_{1}^{1}H+{}_{3}^{7}Li\\to {}_{2}^{4}He+X+17{,}3\\ \\text{MeV}$. Lấy $N_A=6{,}02.10^{23}$ mol$^{-1}$. Khi tạo thành được 1 gam helium thì năng lượng toả ra từ phản ứng trên bằng</p>",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bảo toàn số khối và điện tích: $1+7=4+A_X$, $1+3=2+Z_X$ nên $X$ là $_{2}^{4}He$; mỗi phản ứng tạo 2 hạt He và toả $17{,}3$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Số hạt He trong 1 g: $N_{He}=\\dfrac{m}{M}N_A=\\dfrac{1}{4}.6{,}02.10^{23}=1{,}505.10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">Số phản ứng: $N=\\dfrac{N_{He}}{2}=7{,}525.10^{22}$; năng lượng $E=N.17{,}3\\approx 1{,}302.10^{24}\\ \\text{MeV}=13{,}02.10^{23}$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $26{,}04.10^{23}$ MeV là lấy $N_{He}.17{,}3$, quên mỗi phản ứng tạo 2 hạt He.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $52{,}07.10^{23}$ MeV là coi 1 g He chứa $N_A$ hạt (quên chia khối lượng mol 4 g/mol).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $14{,}88.10^{23}$ MeV là lấy $\\dfrac{1}{7}N_A.17{,}3$, nhầm khối lượng mol của Li với của He.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên chia khối lượng mol 4 g/mol: coi 1 g He có $N_A$ hạt.",
     "C": "Quên mỗi phản ứng tạo 2 hạt He nên không chia 2.",
@@ -95,19 +104,24 @@
   ],
   "ly_do": "Nhiễu 3,007; 1,503; 29,069 MeV không ứng lỗi tính nào; đề không cho 1 amu = 931,5 MeV/c².",
   "moi": {
-   "question": "<p>Dùng hạt $\\alpha$ bắn phá hạt nhân nitrogen đang đứng yên thì thu được một hạt proton và hạt nhân oxygen theo phản ứng $_{2}^{4}\\alpha +{}_{7}^{14}N\\to {}_{8}^{17}O+{}_{1}^{1}p$. Biết $m_{\\alpha}=4{,}0015$ amu, $m_{N}=13{,}9992$ amu, $m_{O}=16{,}9947$ amu, $m_{p}=1{,}0073$ amu; lấy $1$ amu $=931{,}5$ MeV/$c^2$. Nếu bỏ qua động năng của các hạt sinh ra thì động năng tối thiểu của hạt $\\alpha$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 0,
    "options": [
     "1,211 MeV.",
     "0,0013 MeV.",
     "937,1 MeV.",
     "$1{,}94.10^{-13}$ MeV."
    ],
-   "answer": 0,
+   "question": "<p>Dùng hạt $\\alpha$ bắn phá hạt nhân nitrogen đang đứng yên thì thu được một hạt proton và hạt nhân oxygen theo phản ứng $_{2}^{4}\\alpha +{}_{7}^{14}N\\to {}_{8}^{17}O+{}_{1}^{1}p$. Biết $m_{\\alpha}=4{,}0015$ amu, $m_{N}=13{,}9992$ amu, $m_{O}=16{,}9947$ amu, $m_{p}=1{,}0073$ amu; lấy $1$ amu $=931{,}5$ MeV/$c^2$. Nếu bỏ qua động năng của các hạt sinh ra thì động năng tối thiểu của hạt $\\alpha$ là</p>",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua động năng hạt sinh ra nên động năng tối thiểu của $\\alpha$ bằng năng lượng phản ứng thu vào: $K_{\\alpha}=(m_O+m_p-m_{\\alpha}-m_N)c^2$.</p><p class=\"text-base leading-relaxed my-2\">$m_O+m_p-m_{\\alpha}-m_N=18{,}0020-18{,}0007=0{,}0013$ amu</p><p class=\"text-base leading-relaxed my-2\">$K_{\\alpha}=0{,}0013.931{,}5\\approx 1{,}211$ MeV</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $0{,}0013$ là độ chênh khối lượng tính theo amu, quên nhân $931{,}5$ MeV/amu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $937{,}1$ MeV ứng với $1{,}006$ amu, là kết quả khi quên khối lượng proton.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $1{,}94.10^{-13}$ là giá trị đã đổi ra jun nhưng ghi nhầm đơn vị MeV.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null,
    "distractorNotes": {
-    "1": "Quên nhân $931{,}5$ MeV/amu, lấy độ chênh khối lượng làm năng lượng.",
-    "2": "Quên khối lượng proton trong vế sau.",
-    "3": "Đổi ra jun nhưng vẫn ghi đơn vị MeV."
+    "B": "Quên nhân $931{,}5$ MeV/amu, lấy độ chênh khối lượng làm năng lượng.",
+    "C": "Quên khối lượng proton trong vế sau.",
+    "D": "Đổi ra jun nhưng vẫn ghi đơn vị MeV."
    }
   }
  },
@@ -166,14 +180,20 @@
   ],
   "ly_do": "Nhiễu 1,6 và 6,4 MeV không ứng lỗi tính nào; thay bằng lỗi cộng năng lượng thu (5,14) và quên năng lượng thu (4,17).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 3,
    "options": [
     "$0,8 MeV.$",
     "$5,14 MeV.$",
     "$4,17 MeV.$",
     "$3,2 MeV.$"
    ],
-   "answer": 3,
+   "question": "<p>Bắn một hạt $\\alpha$ có động năng $5,21 MeV$ vào hạt nhân $_{7}^{14}N$ đang đứng yên gây ra phản ứng $\\alpha +_{7}^{14}N\\to _{8}^{17}O+p.$ Biết phản ứng thu năng lượng là $1,21 MeV$. Động năng của hạt nhân $O$ gấp 4 lần động năng hạt $p.$ Động năng của hạt nhân $O$ bằng</p>",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt $N$ đứng yên, phản ứng thu năng lượng nên bảo toàn năng lượng: $K_{\\alpha}=K_O+K_p+1{,}21$, với $K_O=4K_p$.</p><p class=\"text-base leading-relaxed my-2\">$K_O+K_p=5{,}21-1{,}21=4$ MeV</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_O+\\dfrac{K_O}{4}=4$, nên $K_O=3{,}2$ MeV</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $0{,}8$ MeV là động năng của proton ($K_p=\\dfrac{K_O}{4}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $5{,}14$ MeV là kết quả khi cộng năng lượng thu vào: $K_O+K_p=5{,}21+1{,}21=6{,}42$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $4{,}17$ MeV là kết quả khi quên năng lượng thu: $K_O+K_p=5{,}21$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Đây là động năng của proton, không phải của hạt nhân O.",
     "B": "Cộng năng lượng thu vào thay vì trừ.",
@@ -296,8 +316,20 @@
   ],
   "ly_do": "Đề chỉ còn \"Phản ứng này thu hay toả…\" (tách khỏi chùm, mất phương trình và khối lượng); chép lại dữ kiện α + ¹⁴N trong lời giải vào đề.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 2,
+   "options": [
+    "Tỏa 1,21MeV.",
+    "Tỏa 2,42MeV.",
+    "Thu 1,21MeV.",
+    "Thu 2,42MeV."
+   ],
    "question": "<p>Cho phản ứng hạt nhân $_{2}^{4}\\alpha +{}_{7}^{14}N\\to {}_{8}^{17}O+{}_{1}^{1}p$. Biết $m_{\\alpha}=4{,}0015$ amu, $m_{N}=13{,}9992$ amu, $m_{O}=16{,}9947$ amu, $m_{p}=1{,}0073$ amu; lấy $1$ amu $=931{,}5$ MeV/$c^2$. Phản ứng này thu hay toả bao nhiêu năng lượng?</p>",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phản ứng $\\Delta E=(m_{\\alpha}+m_N-m_O-m_p)c^2$; $\\Delta E\\lt 0$ thì phản ứng thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E=(4{,}0015+13{,}9992-16{,}9947-1{,}0073).931{,}5\\approx -1{,}21$ MeV</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E\\lt 0$ nên phản ứng thu $1{,}21$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đúng độ lớn nhưng sai dấu; tổng khối lượng sau lớn hơn trước nên phải thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng phản ứng $\\Delta E=(m_{\\alpha}+m_N-m_O-m_p)c^2$; $\\Delta E\\lt 0$ thì phản ứng thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E=(4{,}0015+13{,}9992-16{,}9947-1{,}0073).931{,}5\\approx -1{,}21$ MeV</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E\\lt 0$ nên phản ứng thu $1{,}21$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đúng độ lớn nhưng sai dấu; tổng khối lượng sau lớn hơn trước nên phải thu năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -319,6 +351,11 @@
   ],
   "ly_do": "Cả 4 ý đều Sai; đổi ý a (324,8.10⁻¹³ J) và ý c (≈3080 tấn than) thành phát biểu đúng, giữ b (×10) và d (quên làm nóng băng) là ý sai.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "question": "Arktika là tàu phá băng chạy bằng năng lượng hạt nhân của Nga, tàu được trang bị hai lò phản ứng hạt nhân RITM-200, mỗi lò có công suất nhiệt là 175 MW, giúp tàu phá lớp băng dày đến 3 m. Lò phản ứng này sử dụng năng lượng từ sự phân hạch của ${}_{92}^{235}U$, mỗi phân hạch sinh ra năng lượng trung bình 203 MeV. Cho khối lượng mol của nguyên tử ${}_{92}^{235}U$ là 235 g/mol; $N_A=6,02.10^{23}$ mol$^{-1}$; $1$ MeV $=1,6.10^{-13}$ J.",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Năng lượng trung bình tỏa ra từ một phân hạch hạt nhân ${}_{92}^{235}U$ là $324,8.10^{-13}$ J.",
@@ -338,6 +375,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $E_1=203.1{,}6.10^{-13}\\approx 3{,}248.10^{-11}\\ \\text{J}=324{,}8.10^{-13}$ J.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Một lò trong 1 ngày đêm: $E=Pt=175.10^{6}.86400=1{,}512.10^{13}$ J, $N=\\dfrac{E}{E_1}\\approx 4{,}655.10^{23}$ hạt, $m=\\dfrac{N}{N_A}.235\\approx 182$ g $=0{,}182$ kg chứ không phải 1,82 kg.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. 1 kg U có $N=\\dfrac{1000}{235}.6{,}02.10^{23}\\approx 2{,}562.10^{24}$ hạt, toả $E=NE_1\\approx 8{,}32.10^{13}$ J; khối lượng than tương đương $\\dfrac{8{,}32.10^{13}}{27.10^{6}}\\approx 3{,}08.10^{6}$ kg $\\approx 3080$ tấn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt dùng làm tan băng $0{,}25.8{,}32.10^{13}=2{,}08.10^{13}$ J; mỗi kg băng từ $-10$ °C cần $2100.10+334.10^{3}=3{,}55.10^{5}$ J nên $m\\approx 5{,}86.10^{7}$ kg chứ không phải $6{,}2.10^{7}$ kg (giá trị này bỏ qua nhiệt làm nóng băng tới 0 °C).</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Lệch 10 lần: một lò chỉ tiêu thụ khoảng 0,182 kg mỗi ngày đêm.",
     "3": "Bỏ qua nhiệt làm nóng băng từ −10 °C lên 0 °C."
@@ -364,15 +402,20 @@
   ],
   "ly_do": "Nhiễu 18.10⁷, 18.10⁸, 18.10⁹ J không ứng lỗi đổi đơn vị nào; \"Anhxtanh\" phiên âm cũ.",
   "moi": {
-   "question": "Biết tốc độ ánh sáng trong chân không $c=3.10^{8}$ m/s. Theo hệ thức Einstein giữa năng lượng và khối lượng thì vật khối lượng 0,002 gam có năng lượng nghỉ bằng",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng toả ra của phản ứng hạt nhân",
+   "answer": 1,
    "options": [
     "18.10<sup>13</sup> J.",
     "18.10<sup>10</sup> J.",
     "6.10<sup>2</sup> J.",
     "18.10<sup>16</sup> J."
    ],
-   "answer": 1,
+   "question": "Biết tốc độ ánh sáng trong chân không $c=3.10^{8}$ m/s. Theo hệ thức Einstein giữa năng lượng và khối lượng thì vật khối lượng 0,002 gam có năng lượng nghỉ bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo hệ thức Einstein $E_0=mc^2$, khối lượng phải đổi ra kg: $m=0{,}002$ g $=2.10^{-6}$ kg.</p><p class=\"text-base leading-relaxed my-2\">$E_0=2.10^{-6}.(3.10^{8})^{2}=18.10^{10}$ J</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $18.10^{13}$ J là giữ $m=0{,}002$ theo gam, quên đổi ra kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $6.10^{2}$ J là tính $mc$, quên bình phương tốc độ ánh sáng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $18.10^{16}$ J là đổi gam ra kg bằng cách nhân 1000 thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi khối lượng từ gam ra kg.",
     "C": "Quên bình phương $c$, tính $mc$.",

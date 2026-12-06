@@ -7,14 +7,20 @@
   ],
   "ly_do": "Đáp án D đúng; biểu thức viết trơ chữ ($V.T$, \"VT2\"), câu hỏi kết thúc bằng dấu chấm, chưa đặt công thức trong $…$.",
   "moi": {
-   "question": "Biểu thức nào sau đây phù hợp với quá trình đẳng áp của một khối khí xác định?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
     "$V_1T_1=V_2T_2$",
     "$V\\cdot T=\\text{hằng số}$",
     "$V\\cdot T^2=\\text{hằng số}$",
     "$V_1T_2=V_2T_1$"
    ],
-   "answer": 3
+   "question": "Biểu thức nào sau đây phù hợp với quá trình đẳng áp của một khối khí xác định?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Charles cho quá trình đẳng áp, thể tích của một khối khí xác định tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{V_1}{V_2}=\\frac{T_1}{T_2}\\Rightarrow V_1T_2=V_2T_1$</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -36,14 +42,20 @@
   ],
   "ly_do": "Đáp án C đúng; ký hiệu $T_1$, $T_2$ và các hệ thức ở A, B chưa đặt trong $…$.",
   "moi": {
-   "question": "Một khối lượng khí lí tưởng xác định biến đổi trạng thái sao cho áp suất không đổi. Gọi $p_1$, $V_1$, $T_1$ lần lượt là áp suất, thể tích, nhiệt độ ở trạng thái 1; $p_2$, $V_2$, $T_2$ lần lượt là áp suất, thể tích, nhiệt độ ở trạng thái 2. Hệ thức đúng là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "$p_1V_1=p_2V_2$",
     "$p_1V_2=p_2V_1$",
     "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
     "$\\dfrac{T_2}{T_1}=\\dfrac{V_1}{V_2}$"
    ],
-   "answer": 2
+   "question": "Một khối lượng khí lí tưởng xác định biến đổi trạng thái sao cho áp suất không đổi. Gọi $p_1$, $V_1$, $T_1$ lần lượt là áp suất, thể tích, nhiệt độ ở trạng thái 1; $p_2$, $V_2$, $T_2$ lần lượt là áp suất, thể tích, nhiệt độ ở trạng thái 2. Hệ thức đúng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp ($p$ không đổi) của một khối khí xác định tuân theo định luật Charles: thể tích tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\frac{V_1}{T_1}=\\frac{V_2}{T_2}$ (khi $p_1=p_2$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $p_1V_1=p_2V_2$ của quá trình đẳng nhiệt (định luật Boyle). B với $p_1=p_2$ cho $V_1=V_2$, nghĩa là thể tích không đổi, mâu thuẫn với quá trình có $T$ đổi. D viết ngược tỉ số: từ $\\frac{V_1}{T_1}=\\frac{V_2}{T_2}$ suy ra $\\frac{T_2}{T_1}=\\frac{V_2}{V_1}$, không phải $\\frac{V_1}{V_2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -55,15 +67,20 @@
   ],
   "ly_do": "Đáp án D đúng; lời giải gọi đẳng tích là Sác-lơ và đẳng áp là Gay-Lussac, ngược với quy ước của web (Charles = đẳng áp, Gay-Lussac = đẳng tích); câu hỏi cuối bằng dấu chấm.",
   "moi": {
-   "question": "Công thức nào sau đây phù hợp với quá trình đẳng tích của một khối khí xác định?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
     "$p\\cdot T=\\text{hằng số}$",
     "$V\\cdot T=\\text{hằng số}$",
     "$\\dfrac{V}{T}=\\text{hằng số}$",
     "$\\dfrac{p}{T}=\\text{hằng số}$"
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng tích: thể tích không đổi thì áp suất tỉ lệ thuận với nhiệt độ tuyệt đối (định luật Gay-Lussac), $\\dfrac{p}{T}=\\text{hằng số}$ hay $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $p\\cdot T$ và $V\\cdot T$ không là hằng số trong quá trình nào đã học; $\\dfrac{V}{T}=\\text{hằng số}$ là hệ thức của quá trình đẳng áp (định luật Charles).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Công thức nào sau đây phù hợp với quá trình đẳng tích của một khối khí xác định?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng tích: thể tích không đổi thì áp suất tỉ lệ thuận với nhiệt độ tuyệt đối (định luật Gay-Lussac), $\\dfrac{p}{T}=\\text{hằng số}$ hay $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $p\\cdot T$ và $V\\cdot T$ không là hằng số trong quá trình nào đã học; $\\dfrac{V}{T}=\\text{hằng số}$ là hệ thức của quá trình đẳng áp (định luật Charles).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -108,15 +125,20 @@
   ],
   "ly_do": "1723/293 ≈ 5,88 nên đáp án 6 lần đúng; đề lặp ý, ghi nhầm \"14500C\", nhiễu 2,5 / 3 / 4 là số bịa không ứng với lỗi nào.",
   "moi": {
-   "question": "Bóng đèn halogen chứa khí có thể tích không đổi. Ban đầu khí trong bóng ở $20\\ ^\\circ\\text{C}$, áp suất $1\\ \\text{atm}$. Khi đèn hoạt động, nhiệt độ khí tăng lên $1450\\ ^\\circ\\text{C}$ thì áp suất khí tăng lên xấp xỉ<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046907863-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "5 lần.",
     "73 lần.",
     "6 lần.",
     "86 lần."
    ],
-   "answer": 2,
+   "question": "Bóng đèn halogen chứa khí có thể tích không đổi. Ban đầu khí trong bóng ở $20\\ ^\\circ\\text{C}$, áp suất $1\\ \\text{atm}$. Khi đèn hoạt động, nhiệt độ khí tăng lên $1450\\ ^\\circ\\text{C}$ thì áp suất khí tăng lên xấp xỉ<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046907863-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích khí không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">$T_1=20+273=293\\ \\text{K}$; $T_2=1450+273=1723\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{1723}{293}\\approx5{,}88\\approx6$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 5 lần ứng với $\\dfrac{1450}{293}$ (chưa đổi $T_2$ sang K); 73 lần ứng với $\\dfrac{1450}{20}$ (dùng độ Celsius); 86 lần ứng với $\\dfrac{1723}{20}$ (chưa đổi $T_1$ sang K).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chưa đổi $T_2$ sang K: $\\dfrac{1450}{293}\\approx4{,}95$.",
     "B": "Dùng nhiệt độ Celsius: $\\dfrac{1450}{20}\\approx72{,}5$.",
@@ -160,15 +182,20 @@
   ],
   "ly_do": "Đáp án C đúng ($V$ không tỉ lệ thuận với $t$ Celsius); chữ \"không\" chưa in đậm, ký hiệu \"~\" trong $…$ bị KaTeX hiểu là khoảng trắng nên mất nghĩa tỉ lệ.",
   "moi": {
-   "question": "Biểu thức nào sau đây <b>không</b> phù hợp với định luật Charles (với $T$ là nhiệt độ tuyệt đối, $t$ là nhiệt độ Celsius)?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "$V\\propto T$",
     "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
     "$V\\propto t$",
     "$V_1T_2=V_2T_1$"
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (đẳng áp): $\\dfrac{V}{T}=\\text{hằng số}$ với $T$ tính bằng K, tức $V\\propto T$; A, B, D đều là các dạng tương đương của hệ thức này.</p><p class=\"text-base leading-relaxed my-2\">C <b>không</b> phù hợp: $V$ tỉ lệ thuận với $T=t+273$ chứ không tỉ lệ thuận với nhiệt độ Celsius $t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Biểu thức nào sau đây <b>không</b> phù hợp với định luật Charles (với $T$ là nhiệt độ tuyệt đối, $t$ là nhiệt độ Celsius)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (đẳng áp): $\\dfrac{V}{T}=\\text{hằng số}$ với $T$ tính bằng K, tức $V\\propto T$; A, B, D đều là các dạng tương đương của hệ thức này.</p><p class=\"text-base leading-relaxed my-2\">C <b>không</b> phù hợp: $V$ tỉ lệ thuận với $T=t+273$ chứ không tỉ lệ thuận với nhiệt độ Celsius $t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -186,6 +213,11 @@
   ],
   "ly_do": "Ý a) (đồng thay vonfram) và c) (vì sao bơm khí trơ) hỏi kiến thức vật liệu/đời sống ngoài yêu cầu cần đạt; b) và d) tính đúng (298/533 ≈ 0,56 atm nên 0,65 là sai). Giữ b), đổi a), c), d) sang ý về khí; câu 673638 là bản trùng nên đề nghị ẩn.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046980412-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\\tBóng đèn sợi đốt (bóng đèn dây tóc) còn gọi tắt là bóng đèn tròn, là loại bóng đèn trước đây được sử dụng rộng rãi trong cuộc sống. Trong lĩnh vực nông nghiệp, đèn sợi đốt được người dân sử dụng để kích thích cây ra hoa trái vụ, thu hoạch được sản lượng cao hơn. Tuy nhiên, hiệu suất phát sáng của loại đèn này thấp, điện năng tiêu thụ nhiều, gây lãng phí nên ngày nay đèn này đã được thay thế bởi các loại đèn tiết kiệm năng lượng hơn như đèn LED, Compact,. Bộ phận chính của đèn sợi đốt gồm: sợi đốt làm bằng Wolfram, chịu được nhiệt độ cao; bóng thuỷ tinh làm bằng thuỷ tinh chịu nhiệt, bên trong được bơm khí trơ ở áp suất thấp.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi đèn sáng, động năng tịnh tiến trung bình của các phân tử khí trong bóng đèn tăng lên.",
@@ -205,9 +237,10 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ khí tăng nên động năng tịnh tiến trung bình $\\overline{E_d}=\\dfrac{3}{2}kT$ của các phân tử tăng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Thể tích khí không đổi nên $\\dfrac{p}{T}=\\text{hằng số}$: $T$ tăng thì áp suất tăng, không giảm.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thể tích khí không đổi nên quá trình là đẳng tích, không phải đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đẳng tích: $\\dfrac{p_1}{298}=\\dfrac{1}{533}\\Rightarrow p_1=\\dfrac{298}{533}\\approx0{,}56\\ \\text{atm}$.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "B": "Đẳng tích: nhiệt độ tăng thì áp suất khí tăng, không giảm.",
-    "C": "Thể tích khí không đổi nên là quá trình đẳng tích."
+    "1": "Đẳng tích: nhiệt độ tăng thì áp suất khí tăng, không giảm.",
+    "2": "Thể tích khí không đổi nên là quá trình đẳng tích."
    }
   }
  },
@@ -239,14 +272,20 @@
   ],
   "ly_do": "Đáp án B đúng; nhiễu \"định luật Faraday\" là kiến thức điện từ, không phải hiểu lầm về chất khí.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 1,
    "options": [
     "định luật Boyle.",
     "định luật Charles.",
     "định luật Gay-Lussac.",
     "định luật Dalton."
    ],
-   "answer": 1,
+   "question": "Định luật mô tả mối quan hệ giữa thể tích và nhiệt độ tuyệt đối của một khối khí lý tưởng khi áp suất của nó không đổi được gọi là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles: với một khối khí xác định, khi áp suất không đổi thì thể tích tỉ lệ thuận với nhiệt độ tuyệt đối, $\\dfrac{V}{T}=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: định luật Boyle liên hệ $p$ và $V$ khi $T$ không đổi; định luật Gay-Lussac liên hệ $p$ và $T$ khi $V$ không đổi; định luật Dalton nói về áp suất của hỗn hợp khí, không liên hệ $V$ với $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Boyle: $pV$ không đổi khi nhiệt độ không đổi.",
     "C": "Gay-Lussac: $\\dfrac{p}{T}$ không đổi khi thể tích không đổi.",

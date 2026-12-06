@@ -45,14 +45,20 @@
   ],
   "ly_do": "Đơn vị dính số (\"7°C\", \"17,5°C\"); đáp án 5 °C khớp (35 − x = 6x ⇒ x = 5), nhiễu 7 °C ứng với quên khối lượng sẵn có.",
   "moi": {
-   "question": "Một cốc nước nóng và một cốc nước lạnh chứa lượng nước như nhau. Bỏ qua sự trao đổi nhiệt của nước với cốc và môi trường. Rót một nửa lượng nước trong cốc nước nóng vào cốc nước lạnh, khi xảy ra cân bằng nhiệt thì nhiệt độ cốc nước lạnh tăng thêm 17,5 °C. Tiếp tục rót một nửa của lượng nước còn lại trong cốc nước nóng vào cốc nước lạnh, khi xảy ra cân bằng nhiệt thì nhiệt độ của cốc nước lạnh tiếp tục tăng thêm.",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
    "options": [
     "7 °C.",
     "5 °C.",
     "6 °C.",
     "8 °C."
    ],
-   "answer": 1
+   "question": "Một cốc nước nóng và một cốc nước lạnh chứa lượng nước như nhau. Bỏ qua sự trao đổi nhiệt của nước với cốc và môi trường. Rót một nửa lượng nước trong cốc nước nóng vào cốc nước lạnh, khi xảy ra cân bằng nhiệt thì nhiệt độ cốc nước lạnh tăng thêm 17,5 °C. Tiếp tục rót một nửa của lượng nước còn lại trong cốc nước nóng vào cốc nước lạnh, khi xảy ra cân bằng nhiệt thì nhiệt độ của cốc nước lạnh tiếp tục tăng thêm.",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi khối lượng mỗi cốc ban đầu là  $m$ , nhiệt độ ban đầu của nước nóng là  $t_h$ , nước lạnh là  $t_l$ . Lần 1 rót  $\\frac{m}{2}$  nước nóng vào cốc lạnh, nhiệt độ tăng  $17,5^{^{\\circ}}C$ , nên  $t_1=t_l+17,5=\\frac{mt_l+\\frac{m}{2}t_h}{m+\\frac{m}{2}}=\\frac{2t_l+t_h}{3}$ . Suy ra  $t_h−t_l=52,5^{^{\\circ}}C$ . Lần 2 rót tiếp  $\\frac{m}{4}$  nước nóng vào cốc lạnh đang có khối lượng  $\\frac{3m}{2}$ , độ tăng nhiệt là  $\\Delta t=\\frac{t_h−t_1}{7}$ . Mà  $t_h−t_1=\\frac{2}{3}(t_h−t_l)=35^{^{\\circ}}C$ , nên  $\\Delta t=5^{^{\\circ}}C$ .</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -105,14 +111,20 @@
   ],
   "ly_do": "Phương án A (nặng → nhẹ) và D (to → bé) cùng một hiểu lầm về khối lượng; D đổi thành hiểu lầm khác (nội năng); lời giải chỉ một dòng, viết lại có \"Sai vì\".",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
    "options": [
     "nhiệt lượng bao giờ cũng truyền từ vật nặng hơn sang vật nhẹ hơn.",
     "quá trình truyền nhiệt dừng lại khi nhiệt độ hai vật cân bằng.",
     "vật có nhiệt độ cao hơn sẽ thu nhiệt, vật có nhiệt độ thấp hơn sẽ tỏa nhiệt.",
     "nhiệt lượng bao giờ cũng truyền từ vật có nội năng lớn hơn sang vật có nội năng nhỏ hơn."
    ],
-   "answer": 1,
+   "question": "Khi cho hai vật có nhiệt độ khác nhau tiếp xúc với nhau, cho rằng chỉ có sự truyền nhiệt giữa hai vật thì",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai vật khác nhiệt độ tiếp xúc, chỉ trao đổi nhiệt với nhau: nhiệt lượng truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn cho đến khi hai vật có cùng nhiệt độ (cân bằng nhiệt), khi đó quá trình truyền nhiệt dừng lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: chiều truyền nhiệt do nhiệt độ quyết định, không do khối lượng (nặng – nhẹ).</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: ngược lại, vật có nhiệt độ cao hơn toả nhiệt, vật có nhiệt độ thấp hơn thu nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: chiều truyền nhiệt do nhiệt độ quyết định, không do nội năng; vật có nội năng lớn hơn vẫn có thể có nhiệt độ thấp hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chiều truyền nhiệt do nhiệt độ quyết định, không do khối lượng.",
     "C": "Đảo vai trò: vật nóng toả nhiệt, vật lạnh thu nhiệt.",
@@ -130,14 +142,20 @@
   ],
   "ly_do": "Phương án C \"chứa nước ở 20 °C\" khác cấu trúc 3 phương án còn lại và số 20 °C không ứng với lỗi nào; đổi thành \"chứa toàn nước ở 30 °C\" (bỏ qua nhiệt nóng chảy), thêm dấu chấm cuối.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 3,
    "options": [
     "còn 100 g nước đá.",
     "còn 150 g nước đá.",
     "chứa toàn nước ở 30 °C.",
     "còn 50 g nước đá."
    ],
-   "answer": 3,
+   "question": "Để có một cốc nước trà giải khát, người ta bỏ 200 g nước đá ở 0 °C vào một cốc chứa 200 g nước trà ở 60 °C. Cho nhiệt nóng chảy riêng của nước đá bằng 3,36.10<sup>5</sup> J/kg, nhiệt dung riêng của nước trà bằng 4200 J/(kg.K). Coi rằng chỉ có sự trao đổi nhiệt giữa nước trà và nước đá. Khi xảy ra sự cân bằng nhiệt thì trong cốc",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cần so sánh nhiệt lượng trà toả ra khi nguội tới 0 °C với nhiệt lượng làm tan hết đá để biết đá có tan hết không.</p><p class=\"text-base leading-relaxed my-2\">Trà toả tối đa: $Q_{\\text{toả}}=mc\\Delta t=0{,}2\\cdot4200\\cdot60=50\\,400\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Làm tan hết đá cần: $Q_{\\text{tan}}=m\\lambda=0{,}2\\cdot3{,}36\\cdot10^5=67\\,200\\ \\text{J}\\gt50\\,400\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đá không tan hết, cân bằng ở 0 °C; khối lượng đá tan $m'=\\dfrac{50\\,400}{3{,}36\\cdot10^5}=0{,}15\\ \\text{kg}=150\\ \\text{g}$, còn lại $200-150=50\\ \\text{g}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 150 g là khối lượng đá đã tan, không phải còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 100 g ứng với độ giảm nhiệt 40 °C của trà thay vì 60 °C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: 30 °C $=\\dfrac{200\\cdot60}{400}$ chỉ đúng khi bỏ qua nhiệt nóng chảy; thực tế đá chưa tan hết nên hệ ở 0 °C.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ giảm nhiệt của trà là 40 °C thay vì 60 °C.",
     "B": "Nhầm khối lượng đá đã tan với khối lượng đá còn lại.",
@@ -177,21 +195,25 @@
  },
  {
   "id": 672659,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Đề yêu cầu nhiệt độ lò theo kelvin nhưng đáp án ghi 1003, đây là °C: 0,1·460·(t − 35) = 1,06·4200·10 ⇒ t ≈ 1002,8 °C ⇒ T ≈ 1276 K. Đề xuất đổi đáp án thành 1276 (hoặc đổi đề sang °C); lời giải chỉ dừng ở °C."
+  "ly_do": "Đề yêu cầu nhiệt độ lò theo kelvin nhưng đáp án ghi 1003, đây là °C: 0,1·460·(t − 35) = 1,06·4200·10 ⇒ t ≈ 1002,8 °C ⇒ T ≈ 1276 K. Đề xuất đổi đáp án thành 1276 (hoặc đổi đề sang °C); lời giải chỉ dừng ở °C. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "1276",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng sắt tỏa ra bằng nhiệt lượng nước thu vào: $m_s c_s (t - t_{cb}) = m_n c_n (t_{cb} - t_n)$.</p><p class=\"text-base leading-relaxed my-2\">$0{,}1\\cdot 460\\cdot (t - 35) = 1{,}06\\cdot 4200\\cdot (35 - 25) \\Rightarrow t \\approx 1002{,}8\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi sang kelvin: $T = t + 273 \\approx 1276\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1276</p>"
+  }
  },
  {
   "id": 672661,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Tỉ số = 25/50 = 0,5 là kết quả chẵn nhưng đề không có yêu cầu làm tròn; thêm yêu cầu, đáp số giữ 0,5. [Dò lần 2: thêm yêu cầu làm tròn]",
+  "ly_do": "Tỉ số = 25/50 = 0,5 là kết quả chẵn nhưng đề không có yêu cầu làm tròn; thêm yêu cầu, đáp số giữ 0,5. [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Để pha sữa bột cho con, một người mẹ dùng nước nguội ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4 200 J/(kg.K). Tỉ số giữa lượng nước nóng và nước nguội đã dùng bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?"
+   "question": "Để pha sữa bột cho con, một người mẹ dùng nước lạnh ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4 200 J/(kg.K). Tỉ số giữa lượng nước nóng và lượng nước lạnh đã dùng bằng bao nhiêu? (làm tròn đến hàng phần mười)"
   }
  },
  {
@@ -211,15 +233,20 @@
   ],
   "ly_do": "Nhiễu 327 và 307 °C không ứng lỗi tính nào (chỉ 220 gần 214 khi quên nhiệt làm nóng đá); thay bằng 214 °C (quên làm nóng đá), 489 °C (cho 1 kg đá tan) và 703 °C (cho cả 1,5 kg tan); sửa \"t0(C)\", dấu trừ.",
   "moi": {
-   "question": "Một miếng đồng có khối lượng 2 kg ở nhiệt độ $t_0$ (°C) và 1,5 kg nước đá ở −15 °C được đặt vào bình cách nhiệt có khối lượng không đáng kể. Sau khi đạt cân bằng nhiệt, trong bình có 0,5 kg nước. Biết nhiệt dung riêng của nước đá là 2100 J/(kg.K), của đồng là 390 J/(kg.K) và nhiệt nóng chảy riêng của nước đá là 3,34.10<sup>5</sup> J/kg. Nhiệt độ ban đầu của miếng đồng gần nhất với giá trị nào sau đây?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt độ và cân bằng nhiệt",
+   "answer": 1,
    "options": [
     "214 °C.",
     "275 °C.",
     "489 °C.",
     "703 °C."
    ],
-   "answer": 1,
+   "question": "Một miếng đồng có khối lượng 2 kg ở nhiệt độ $t_0$ (°C) và 1,5 kg nước đá ở −15 °C được đặt vào bình cách nhiệt có khối lượng không đáng kể. Sau khi đạt cân bằng nhiệt, trong bình có 0,5 kg nước. Biết nhiệt dung riêng của nước đá là 2100 J/(kg.K), của đồng là 390 J/(kg.K) và nhiệt nóng chảy riêng của nước đá là 3,34.10<sup>5</sup> J/kg. Nhiệt độ ban đầu của miếng đồng gần nhất với giá trị nào sau đây?",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bình cách nhiệt nên nhiệt đồng toả ra bằng nhiệt nước đá thu vào. Cuối cùng có 0,5 kg nước và 1 kg đá cùng ở 0 °C, nên chỉ 0,5 kg đá đã tan và nhiệt độ cân bằng là 0 °C.</p><p class=\"text-base leading-relaxed my-2\">$Q_{thu}=1{,}5\\cdot2100\\cdot15+0{,}5\\cdot3{,}34\\cdot10^5=47250+167000=214250\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$2\\cdot390\\cdot t_0=214250\\Rightarrow t_0\\approx275\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $\\dfrac{167000}{780}\\approx214\\ ^\\circ\\text{C}$ quên nhiệt làm nóng đá từ −15 °C lên 0 °C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $\\dfrac{334000+47250}{780}\\approx489\\ ^\\circ\\text{C}$ cho 1 kg đá tan thay vì 0,5 kg.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $\\dfrac{1{,}5\\cdot334000+47250}{780}\\approx703\\ ^\\circ\\text{C}$ cho cả 1,5 kg đá tan.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên nhiệt làm nóng đá từ −15 °C lên 0 °C.",
     "C": "Cho 1 kg đá tan thay vì 0,5 kg.",
@@ -264,11 +291,33 @@
  },
  {
   "id": 672878,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý b) \"nhiệt độ cân bằng khi trộn cả ba mẫu nhỏ hơn 80 °C\" thực ra ĐÚNG (hỗn hợp luôn thấp hơn nhiệt độ cao nhất 80 °C) nhưng đáp án ghi Sai; đề cũng lỗi \"‒5-C\". Đề xuất đổi ý b thành \"lớn hơn 80 °C\" (giữ đáp án Sai) hoặc đổi đáp án thành Đúng."
+  "ly_do": "Ý b) \"nhiệt độ cân bằng khi trộn cả ba mẫu nhỏ hơn 80 °C\" thực ra ĐÚNG (hỗn hợp luôn thấp hơn nhiệt độ cao nhất 80 °C) nhưng đáp án ghi Sai; đề cũng lỗi \"‒5-C\". Đề xuất đổi ý b thành \"lớn hơn 80 °C\" (giữ đáp án Sai) hoặc đổi đáp án thành Đúng. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Bạn Linh pha chế một mẫu trà sữa bằng cách trộn các mẫu chất với nhau: nước trà đen (mẫu A), nước đá (mẫu B) và sữa tươi (mẫu C). Các mẫu chất này chỉ trao đổi nhiệt lẫn nhau mà không gây ra các phản ứng hóa học. Bỏ qua sự trao đổi nhiệt với môi trường và bình chứa. Nhiệt độ trước khi trộn của mẫu A, mẫu B và mẫu C lần lượt là $80\\,^\\circ\\text{C}$, $-5\\,^\\circ\\text{C}$ và $20\\,^\\circ\\text{C}$.",
+   "statements": [
+    {
+     "text": "Khi để cốc trà sữa ngoài không khí một thời gian bạn Linh thấy xung quanh thành bên ngoài cốc có một lớp nước mỏng chứng tỏ có sự ngưng tụ hơi nước lên trên thành bên ngoài cốc.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ cân bằng của hệ khi trộn cả ba mẫu với nhau nhỏ hơn $80\\,^\\circ\\text{C}$.",
+     "answer": true
+    },
+    {
+     "text": "Ban đầu các mẫu A, B, C đều ở thể lỏng.",
+     "answer": false
+    },
+    {
+     "text": "Khi pha chế bạn Linh trộn 3 mẫu vào nhau mẫu B có sự chuyển thể từ thể lỏng sang thể rắn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: cốc lạnh hơn môi trường nên hơi nước trong không khí tỏa nhiệt cho cốc và ngưng tụ thành lớp nước mỏng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng: nhiệt độ cân bằng luôn nằm giữa nhiệt độ thấp nhất và cao nhất của các mẫu nên nhỏ hơn $80\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai vì mẫu B là nước đá, ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai vì mẫu B nhận nhiệt nên chuyển từ thể rắn sang thể lỏng, không phải từ lỏng sang rắn.</p>"
+  }
  },
  {
   "id": 672906,

@@ -72,20 +72,25 @@
   ],
   "ly_do": "Đã xem đồ thị (B giảm 2,4 mT → 0 trong 0,4 s), đáp số đúng; nhiễu 1,0/1,2/1,3.10⁻⁴ V là số bịa, lời giải không thay số.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng diện tích 25 cm² gồm 10 vòng dây đặt trong từ trường đều, mặt phẳng khung vuông góc với các đường sức từ. Cảm ứng từ biến thiên theo thời gian như hình vẽ. Độ lớn suất điện động cảm ứng trong khung từ $t = 0$ đến $t = 0{,}4$ s là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/bank/443076/1792403401293-images.png\" alt=\"Hình\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Từ thông. Hiện tượng cảm ứng điện từ",
+   "answer": 3,
    "options": [
     "$1{,}5.10^{-5}$ V.",
     "$2{,}4.10^{-5}$ V.",
     "$0{,}15$ V.",
     "$1{,}5.10^{-4}$ V."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây phẳng diện tích 25 cm² gồm 10 vòng dây đặt trong từ trường đều, mặt phẳng khung vuông góc với các đường sức từ. Cảm ứng từ biến thiên theo thời gian như hình vẽ. Độ lớn suất điện động cảm ứng trong khung từ $t = 0$ đến $t = 0{,}4$ s là</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/bank/443076/1792403401293-images.png\" alt=\"Hình\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung vuông góc với đường sức nên $\\alpha = 0$; theo định luật Faraday $|e_c| = NS\\dfrac{|\\Delta B|}{\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: $B$ giảm từ 2,4 mT về 0 trong 0,4 s.</p><p class=\"text-base leading-relaxed my-2\">$|e_c| = 10.25.10^{-4}.\\dfrac{2{,}4.10^{-3}}{0{,}4} = 1{,}5.10^{-4}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}5.10^{-5}$ V là quên nhân số vòng $N = 10$; $2{,}4.10^{-5}$ V là nhân với $\\Delta t$ thay vì chia; 0,15 V là quên đổi mT sang T.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "distractorNotes": {
     "A": "Quên nhân số vòng dây $N = 10$.",
     "B": "Nhân với $\\Delta t$ thay vì chia cho $\\Delta t$.",
     "C": "Quên đổi 2,4 mT sang $2{,}4.10^{-3}$ T."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -97,6 +102,11 @@
   ],
   "ly_do": "Bốn ý đều Đúng, lời giải gộp một đoạn; viết lại hai ý thành Sai đánh vào hiểu lầm nguồn một chiều và khoảng cách.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Từ thông. Hiện tượng cảm ứng điện từ",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sạc không dây hoạt động dựa trên hiện tượng cảm ứng điện từ như máy biến áp. Kết nối được thực hiện giữa hai cuộn cảm: dòng điện xoay chiều qua cuộn sơ cấp biến thiên sẽ sinh ra suất điện động cảm ứng trong cuộn thứ cấp để sạc pin điện thoại.</p><p class=\"text-base leading-relaxed my-2\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/126/1790138781950-cd11-fig03.png\" alt=\"Sơ đồ tách lớp cuộn sơ cấp và cuộn thứ cấp trong sạc không dây\"></p></p>",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Dòng điện xoay chiều chạy trong cuộn sơ cấp tạo ra từ trường biến thiên.",
@@ -115,7 +125,8 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Dòng điện xoay chiều có cường độ biến thiên nên từ trường do cuộn sơ cấp tạo ra cũng biến thiên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng một chiều không đổi tạo từ trường không đổi, từ thông qua cuộn thứ cấp không biến thiên nên không có suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông qua cuộn thứ cấp biến thiên theo nhịp của dòng sơ cấp nên suất điện động cảm ứng có cùng tần số.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Càng xa đế sạc, từ trường tới cuộn thứ cấp càng yếu nên từ thông biến thiên càng ít, sạc kém đi chứ không mạnh hơn.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Dòng điện xoay chiều có cường độ biến thiên nên từ trường do cuộn sơ cấp tạo ra cũng biến thiên.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng một chiều không đổi tạo từ trường không đổi, từ thông qua cuộn thứ cấp không biến thiên nên không có suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông qua cuộn thứ cấp biến thiên theo nhịp của dòng sơ cấp nên suất điện động cảm ứng có cùng tần số.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Càng xa đế sạc, từ trường tới cuộn thứ cấp càng yếu nên từ thông biến thiên càng ít, sạc kém đi chứ không mạnh hơn.</p>",
+   "difficultySource": null
   }
  },
  {
@@ -161,6 +172,11 @@
   ],
   "ly_do": "Ý b và ý c là hai mệnh đề trái ngược nhau về cùng một ý (lộ đáp án nhau); thay ý b bằng hiểu lầm dùng nguồn một chiều.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Từ thông. Hiện tượng cảm ứng điện từ",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình bên dưới mô tả nguyên tắc hoạt động của máy biến áp.</p><p class=\"text-base leading-relaxed my-2\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/126/1790138788733-cd12-fig07.png\" alt=\"Sơ đồ nguyên tắc hoạt động của máy biến áp\"></p></p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Máy biến áp hoạt động dựa vào hiện tượng cảm ứng điện từ.",
@@ -179,7 +195,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Dòng điện xoay chiều trong cuộn sơ cấp tạo từ thông biến thiên qua lõi, gây suất điện động cảm ứng ở cuộn thứ cấp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng một chiều không đổi tạo từ thông không đổi qua lõi nên cuộn thứ cấp không có suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông biến thiên qua lõi thép sinh dòng điện Foucault trong lõi, tác dụng nhiệt của dòng này làm lõi nóng lên.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ghép các lá thép mỏng cách điện làm tăng điện trở đối với dòng Foucault nên dòng này giảm.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Dòng điện xoay chiều trong cuộn sơ cấp tạo từ thông biến thiên qua lõi, gây suất điện động cảm ứng ở cuộn thứ cấp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Dòng một chiều không đổi tạo từ thông không đổi qua lõi nên cuộn thứ cấp không có suất điện động cảm ứng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ thông biến thiên qua lõi thép sinh dòng điện Foucault trong lõi, tác dụng nhiệt của dòng này làm lõi nóng lên.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ghép các lá thép mỏng cách điện làm tăng điện trở đối với dòng Foucault nên dòng này giảm.</p>",
+   "difficultySource": null
   }
  },
  {
@@ -330,6 +347,11 @@
   ],
   "ly_do": "Đã xem hình (nhãn 1–6 khớp ý a); ý c 'dòng điện một chiều' mơ hồ vì dịch con chạy về một phía thì dòng cảm ứng có một chiều, lời giải ý d dùng công thức máy biến áp không đúng chỗ.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Từ thông. Hiện tượng cảm ứng điện từ",
+   "question": "Vào tiết thực hành môn vật lí trong phòng thí nghiệm, một bạn học sinh tiến hành thực hiện thí nghiệm như sau.<br>Chuẩn bị:<br>- Nam châm điện, điện kế, cuộn dây, biến trở, khóa K, các dây dẫn và nguồn điện.<br>Tiến hành:<br>- Lắp mạch điện như hình vẽ và điều chỉnh kim điện kế chỉ đúng vạch số 0.<br>- Quan sát kim điện kế khi đóng hoặc ngắt khóa K.<br>- Đóng khóa K rồi di chuyển con chạy trên biến trở sang phải hoặc sang trái. Quan sát kim điện kế.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045425057-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "(1), (2), (3), (4), (5) và (6) lần lượt là nam châm điện, cuộn dây, điện kế, khóa K, nguồn điện và biến trở.",
@@ -348,7 +370,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình, (1) nam châm điện, (2) cuộn dây, (3) điện kế, (4) khóa K, (5) nguồn điện, (6) biến trở.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đóng, ngắt K hoặc dịch con chạy làm dòng điện qua nam châm điện thay đổi, từ thông qua cuộn dây biến thiên nên có dòng điện cảm ứng làm kim lệch.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Giữ yên con chạy thì dòng qua nam châm điện ổn định, từ thông qua cuộn dây không đổi nên không có dòng cảm ứng, kim ở vạch số 0.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Theo định luật Faraday $|e_c| = N\\dfrac{|\\Delta\\phi|}{\\Delta t}$; tăng số vòng $N$ thì suất điện động và dòng cảm ứng lớn hơn nên kim lệch nhiều hơn.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo hình, (1) nam châm điện, (2) cuộn dây, (3) điện kế, (4) khóa K, (5) nguồn điện, (6) biến trở.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đóng, ngắt K hoặc dịch con chạy làm dòng điện qua nam châm điện thay đổi, từ thông qua cuộn dây biến thiên nên có dòng điện cảm ứng làm kim lệch.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Giữ yên con chạy thì dòng qua nam châm điện ổn định, từ thông qua cuộn dây không đổi nên không có dòng cảm ứng, kim ở vạch số 0.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Theo định luật Faraday $|e_c| = N\\dfrac{|\\Delta\\phi|}{\\Delta t}$; tăng số vòng $N$ thì suất điện động và dòng cảm ứng lớn hơn nên kim lệch nhiều hơn.</p>",
+   "difficultySource": "ai"
   }
  },
  {

@@ -24,15 +24,20 @@
   ],
   "ly_do": "Nhiễu FI/(2L), FI/(2IL) là biến thể chép lỗi, không phải hiểu lầm thật; đề gọi 'lực điện từ'. Thay bằng nhiễu chỉ chia cho I hoặc cho L, và FI/L; đáp án IL/F giữ nguyên.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Xét đoạn dây dẫn có chiều dài $L$, có dòng điện $I$ chạy qua, đặt tại điểm M trong từ trường đều và chịu tác dụng của lực từ $F$. Khi thay đổi $L$ hoặc $I$ (giữ nguyên hướng của đoạn dây) thì $F$ thay đổi, nhưng tỉ số nào sau đây luôn không đổi?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính lực từ F = BIl·sinθ",
+   "answer": 2,
    "options": [
     "$\\dfrac{F}{I}$",
     "$\\dfrac{F}{L}$",
     "$\\dfrac{IL}{F}$",
     "$\\dfrac{FI}{L}$"
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét đoạn dây dẫn có chiều dài $L$, có dòng điện $I$ chạy qua, đặt tại điểm M trong từ trường đều và chịu tác dụng của lực từ $F$. Khi thay đổi $L$ hoặc $I$ (giữ nguyên hướng của đoạn dây) thì $F$ thay đổi, nhưng tỉ số nào sau đây luôn không đổi?</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ $F = BIL\\sin\\alpha$; tại M, $B$ và góc $\\alpha$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{F}{IL} = B\\sin\\alpha$ không đổi nên nghịch đảo $\\dfrac{IL}{F} = \\dfrac{1}{B\\sin\\alpha}$ cũng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A $\\dfrac{F}{I} = BL\\sin\\alpha$ còn thay đổi theo $L$; B $\\dfrac{F}{L} = BI\\sin\\alpha$ còn thay đổi theo $I$; D $\\dfrac{FI}{L} = BI^2\\sin\\alpha$ thay đổi theo $I$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ chia cho $I$: $\\dfrac{F}{I} = BL\\sin\\alpha$ vẫn đổi khi $L$ đổi.",
     "B": "Chỉ chia cho $L$: $\\dfrac{F}{L} = BI\\sin\\alpha$ vẫn đổi khi $I$ đổi.",
@@ -82,15 +87,20 @@
   ],
   "ly_do": "Nhiễu 0,8·10⁻³, 10⁻³, 1,6·10⁻³ T không ứng với lỗi nào; đề và phương án viết '2.10^{- 2}', đơn vị trong $…$. Thay bằng nhiễu quên sin, dùng cos, nhân sin; đáp án 1,4·10⁻³ T giữ nguyên.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn dài $l = 0{,}8$ m đặt trong từ trường đều sao cho dây dẫn hợp với vectơ cảm ứng từ một góc $60^\\circ$. Dòng điện chạy qua dây có cường độ $I = 20$ A và dây chịu lực từ $F = 2\\cdot10^{-2}$ N. Độ lớn cảm ứng từ xấp xỉ bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính lực từ F = BIl·sinθ",
+   "answer": 3,
    "options": [
     "$1{,}3\\cdot10^{-3}$ T.",
     "$2{,}5\\cdot10^{-3}$ T.",
     "$1{,}1\\cdot10^{-3}$ T.",
     "$1{,}4\\cdot10^{-3}$ T."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn dài $l = 0{,}8$ m đặt trong từ trường đều sao cho dây dẫn hợp với vectơ cảm ứng từ một góc $60^\\circ$. Dòng điện chạy qua dây có cường độ $I = 20$ A và dây chịu lực từ $F = 2\\cdot10^{-2}$ N. Độ lớn cảm ứng từ xấp xỉ bằng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ lên đoạn dây thẳng trong từ trường đều: $F = BIl\\sin\\alpha$, suy ra $B = \\dfrac{F}{Il\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">$B = \\dfrac{2\\cdot10^{-2}}{20\\cdot0{,}8\\cdot\\sin60^\\circ} \\approx 1{,}4\\cdot10^{-3}$ T.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên $\\sin\\alpha$: $\\dfrac{2\\cdot10^{-2}}{20\\cdot0{,}8} = 1{,}25\\cdot10^{-3}$ T; B dùng $\\cos60^\\circ$: $2{,}5\\cdot10^{-3}$ T; C nhân $\\sin60^\\circ$ thay vì chia: $\\approx 1{,}1\\cdot10^{-3}$ T.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên thừa số $\\sin60^\\circ$: $\\dfrac{F}{Il} = 1{,}25\\cdot10^{-3}$ T.",
     "B": "Dùng $\\cos60^\\circ = 0{,}5$ thay cho $\\sin60^\\circ$, ra $2{,}5\\cdot10^{-3}$ T.",
@@ -180,15 +190,20 @@
   ],
   "ly_do": "Nhiễu 0,45; 0,25; 0,75 m không ứng với lỗi tính nào; lời giải thiếu 'Sai vì…'. Thay bằng nhiễu quên sin, dùng cos, nhân sin; đáp án 0,65 m giữ nguyên chữ.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn đặt trong từ trường đều có cảm ứng từ 0,35 T. Khi dòng điện cường độ 14,5 A chạy qua thì đoạn dây chịu lực từ 1,65 N. Biết hướng của dòng điện hợp với hướng của từ trường một góc $30^\\circ$. Chiều dài đoạn dây dẫn đặt trong từ trường xấp xỉ bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính lực từ F = BIl·sinθ",
+   "answer": 1,
    "options": [
     "0,33 m.",
     "0,65 m.",
     "0,38 m.",
     "0,16 m."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đoạn dây dẫn đặt trong từ trường đều có cảm ứng từ 0,35 T. Khi dòng điện cường độ 14,5 A chạy qua thì đoạn dây chịu lực từ 1,65 N. Biết hướng của dòng điện hợp với hướng của từ trường một góc $30^\\circ$. Chiều dài đoạn dây dẫn đặt trong từ trường xấp xỉ bằng</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ lên đoạn dây thẳng: $F = BIl\\sin\\alpha$, suy ra $l = \\dfrac{F}{BI\\sin\\alpha}$.</p><p class=\"text-base leading-relaxed my-2\">$l = \\dfrac{1{,}65}{0{,}35\\cdot14{,}5\\cdot\\sin30^\\circ} \\approx 0{,}65$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A quên $\\sin\\alpha$: $\\dfrac{1{,}65}{0{,}35\\cdot14{,}5} \\approx 0{,}33$ m; C dùng $\\cos30^\\circ$: $\\approx 0{,}38$ m; D nhân $\\sin30^\\circ$ thay vì chia: $\\approx 0{,}16$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên thừa số $\\sin30^\\circ$: $\\dfrac{F}{BI} \\approx 0{,}33$ m.",
     "C": "Dùng $\\cos30^\\circ$ thay cho $\\sin30^\\circ$, ra khoảng 0,38 m.",

@@ -56,9 +56,14 @@
   ],
   "ly_do": "Sai vật lí: chuỗi phân rã U-235 kết thúc ở Pb-207, không phải Pb-206; đổi thành Pb-207 thì đáp số 69,1 (thay 68,7).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân urani $_{92}^{235}U$ sau một chuỗi phân rã biến đổi thành hạt nhân chì bền $_{82}^{207}Pb$; chu kì bán rã của $_{92}^{235}U$ là $0{,}713\\cdot 10^{9}$ năm. Giả sử một khối $_{92}^{235}U$ tinh khiết được hình thành cách đây $4{,}5\\cdot 10^{9}$ năm và toàn bộ chì tạo thành vẫn nằm trong khối. Tỉ số giữa khối lượng $_{82}^{207}Pb$ và khối lượng $_{92}^{235}U$ hiện nay là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "answer": "69,1",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt U phân rã tạo một hạt Pb nên $\\dfrac{m_{Pb}}{m_U}=\\dfrac{A_{Pb}}{A_U}\\cdot\\dfrac{N_{Pb}}{N_U}=\\dfrac{A_{Pb}}{A_U}\\left(2^{t/T}-1\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{4{,}5}{0{,}713}\\approx 6{,}311$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_{Pb}}{m_U}=\\dfrac{207}{235}\\left(2^{6{,}311}-1\\right)\\approx 69{,}1$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 69,1.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân urani $_{92}^{235}U$ sau một chuỗi phân rã biến đổi thành hạt nhân chì bền $_{82}^{207}Pb$; chu kì bán rã của $_{92}^{235}U$ là $0{,}713\\cdot 10^{9}$ năm. Giả sử một khối $_{92}^{235}U$ tinh khiết được hình thành cách đây $4{,}5\\cdot 10^{9}$ năm và toàn bộ chì tạo thành vẫn nằm trong khối. Tỉ số giữa khối lượng $_{82}^{207}Pb$ và khối lượng $_{92}^{235}U$ hiện nay là bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt U phân rã tạo một hạt Pb nên $\\dfrac{m_{Pb}}{m_U}=\\dfrac{A_{Pb}}{A_U}\\cdot\\dfrac{N_{Pb}}{N_U}=\\dfrac{A_{Pb}}{A_U}\\left(2^{t/T}-1\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{t}{T}=\\dfrac{4{,}5}{0{,}713}\\approx 6{,}311$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_{Pb}}{m_U}=\\dfrac{207}{235}\\left(2^{6{,}311}-1\\right)\\approx 69{,}1$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 69,1.</p>",
+   "difficultySource": null
   }
  },
  {
@@ -192,6 +197,11 @@
   ],
   "ly_do": "Bốn ý cùng Đúng; đổi b) thành y = 10 (quên điện tích hạt α) và d) thành 1,18 tỉ năm (lấy tỉ lệ khối lượng làm tỉ lệ số hạt) để có 2 Đ + 2 S.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $^{238}_{92}U$ sau một chuỗi các quá trình phóng xạ α và β⁻ liên tiếp biến đổi thành hạt nhân $^{206}_{82}Pb$ bền theo phương trình chuỗi phản ứng: $^{238}_{92}U \\to {}^{206}_{82}Pb + x\\,^4_2He + y\\,^0_{-1}e$. Trong đó, x và y lần lượt là số lần phóng xạ α và β⁻ trong chuỗi phóng xạ. Trong một mẫu quặng uranium, người ta thấy có lẫn chì $^{206}_{82}Pb$ cùng với $^{238}_{92}U$. Biết lúc đầu mẫu quặng chứa Uranium nguyên chất, toàn bộ chì được tạo ra có nguồn gốc từ Uranium và không hề bị thất thoát vào môi trường. Cho chu kì bán rã của $^{238}_{92}U$ là 4,47 tỉ năm.</p>",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "x = 8.",
@@ -211,6 +221,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Bảo toàn số khối: $238=206+4x$ nên $x=8$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Bảo toàn điện tích: $92=82+2x-y=82+16-y$ nên $y=6$ chứ không phải 10 (10 là kết quả khi quên điện tích của 8 hạt $\\alpha$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ban đầu chỉ có U: $\\dfrac{N_{Pb}}{N_U}=2^{t/T}-1=\\dfrac15$ nên $t=T\\log_2 1{,}2=4{,}47\\cdot 0{,}263\\approx 1{,}18$ tỉ năm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Phải đổi tỉ lệ khối lượng ra tỉ lệ số hạt: $\\dfrac{N_{Pb}}{N_U}=\\dfrac{1/206}{5/238}\\approx 0{,}231$ nên $t=4{,}47\\cdot\\log_2 1{,}231\\approx 1{,}34$ tỉ năm chứ không phải 1,18 tỉ năm.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Quên điện tích +2 của mỗi hạt α nên lấy y = 92 − 82 = 10.",
     "3": "Lấy tỉ lệ khối lượng 1 : 5 làm tỉ lệ số hạt; phải chia cho số khối, ra khoảng 1,34 tỉ năm."
@@ -226,15 +237,20 @@
   ],
   "ly_do": "Đề ghi hỏng \"146 C\"; nhiễu 13925 (2,5T) và 12885 không ứng với lỗi nào → thay bằng 1073 năm (nhầm 87,5% là phần còn lại) và 44560 năm (nhân T với số lần giảm 8). Cùng dữ kiện #6908 (dạng trả lời ngắn).",
   "moi": {
-   "question": "Chu kì bán rã của ${}_6^{14}C$ là 5570 năm. Khi phân tích một mẫu gỗ, người ta thấy 87,5% số nguyên tử đồng vị phóng xạ ${}_6^{14}C$ đã bị phân rã thành các nguyên tử ${}_7^{14}N$. Tuổi của mẫu gỗ này là bao nhiêu?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
    "options": [
     "1073 năm.",
     "11140 năm.",
     "16710 năm.",
     "44560 năm."
    ],
-   "answer": 2,
+   "question": "Chu kì bán rã của ${}_6^{14}C$ là 5570 năm. Khi phân tích một mẫu gỗ, người ta thấy 87,5% số nguyên tử đồng vị phóng xạ ${}_6^{14}C$ đã bị phân rã thành các nguyên tử ${}_7^{14}N$. Tuổi của mẫu gỗ này là bao nhiêu?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phần đã phân rã là $\\Delta N=N_0\\left(1-2^{-t/T}\\right)$, tuổi mẫu gỗ là thời gian phân rã $t$.</p><p class=\"text-base leading-relaxed my-2\">$1-2^{-t/T}=0{,}875$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 2^{-t/T}=0{,}125=2^{-3}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=3T=3\\cdot 5570=16710$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 1073 năm $=T\\log_2\\dfrac{1}{0{,}875}$, tức coi 87,5% là phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 11140 năm $=2T$ ứng với còn lại 25%, tức đã phân rã 75%.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: 44560 năm $=8T$, lấy số lần giảm (8) nhân với chu kì thay vì số chu kì $\\log_2 8=3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi 87,5% là phần còn lại thay vì phần đã phân rã.",
     "B": "2T chỉ ứng với 75% đã phân rã.",
@@ -342,15 +358,20 @@
   ],
   "ly_do": "Chu kì bán rã F-18 thực là 110 phút, đề ghi 110 ngày; nhiễu 418 ngày bịa → thay 305 phút (dùng ln thay log2); bỏ câu dẫn dài.",
   "moi": {
-   "question": "Đồng vị phóng xạ ${}_9^{18}F$ được dùng trong chẩn đoán ung thư bằng máy chụp cắt lớp phát xạ positron (PET) như hình bên. Một bệnh nhân được tiêm một lượng ${}_9^{18}F$ có độ phóng xạ 320 Bq. Biết chu kì bán rã của ${}_9^{18}F$ là 110 phút. Sau bao lâu kể từ lúc tiêm thì độ phóng xạ của lượng ${}_9^{18}F$ này giảm còn 20 Bq?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790617073336-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
    "options": [
     "220 phút.",
     "305 phút.",
     "440 phút.",
     "1 760 phút."
    ],
-   "answer": 2,
+   "question": "Đồng vị phóng xạ ${}_9^{18}F$ được dùng trong chẩn đoán ung thư bằng máy chụp cắt lớp phát xạ positron (PET) như hình bên. Một bệnh nhân được tiêm một lượng ${}_9^{18}F$ có độ phóng xạ 320 Bq. Biết chu kì bán rã của ${}_9^{18}F$ là 110 phút. Sau bao lâu kể từ lúc tiêm thì độ phóng xạ của lượng ${}_9^{18}F$ này giảm còn 20 Bq?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790617073336-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo $H=H_0\\cdot2^{-t/T}$: mỗi chu kì bán rã giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H_0}{H}=\\dfrac{320}{20}=16=2^4$ nên $\\dfrac tT=4$.</p><p class=\"text-base leading-relaxed my-2\">$t=4T=4\\cdot110=440$ phút.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 220 phút $=2T$, độ phóng xạ chỉ giảm 4 lần, còn 80 Bq.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 305 phút $=T\\ln 16$, dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: 1 760 phút $=16T$, lấy số lần giảm (16) nhân với chu kì thay vì số chu kì $\\log_2 16=4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "2T chỉ giảm 4 lần, còn 80 Bq.",
     "B": "Tính t = T·ln16, dùng ln thay cho log2.",
@@ -366,8 +387,14 @@
   ],
   "ly_do": "Đề thiếu dữ kiện (nồng độ potassium, tỉ lệ K-40, chu kì bán rã) chỉ có trong lời giải; bổ sung vào đề, đáp số giữ 186.",
   "moi": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": "186",
    "question": "Sữa bò chứa potassium với nồng độ 2,00 g/lít, trong đó đồng vị phóng xạ ${}_{19}^{40}K$ chiếm 0,0117% khối lượng potassium; chu kì bán rã của ${}_{19}^{40}K$ là $1{,}25\\cdot 10^{9}$ năm. Lấy 1 năm có 365 ngày, $N_A = 6{,}02\\cdot 10^{23}$ mol$^{-1}$, khối lượng mol của ${}_{19}^{40}K$ là 40 g/mol. Độ phóng xạ của ${}_{19}^{40}K$ có trong 3 lít sữa bò bằng bao nhiêu Bq (làm tròn kết quả đến chữ số hàng đơn vị)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N=\\dfrac{\\ln 2}{T}\\cdot\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng ${}_{19}^{40}K$ trong 3 lít sữa: $m=3\\cdot 2{,}00\\cdot 0{,}0117\\%=7{,}02\\cdot 10^{-4}$ g.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{\\ln 2}{1{,}25\\cdot 10^{9}\\cdot 365\\cdot 86400}\\cdot\\dfrac{7{,}02\\cdot 10^{-4}}{40}\\cdot 6{,}02\\cdot 10^{23}\\approx 186$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 186 Bq.</p>"
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ $H=\\lambda N=\\dfrac{\\ln 2}{T}\\cdot\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng ${}_{19}^{40}K$ trong 3 lít sữa: $m=3\\cdot 2{,}00\\cdot 0{,}0117\\%=7{,}02\\cdot 10^{-4}$ g.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{\\ln 2}{1{,}25\\cdot 10^{9}\\cdot 365\\cdot 86400}\\cdot\\dfrac{7{,}02\\cdot 10^{-4}}{40}\\cdot 6{,}02\\cdot 10^{23}\\approx 186$ Bq.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 186 Bq.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -403,15 +430,20 @@
   ],
   "ly_do": "Nhiễu 3550, 1378, 1315 không ứng với lỗi nào; thay 11460 (lấy 25% phần đã giảm làm phần còn lại), 1648 (dùng ln), 2865 (giả sử giảm đều); \"14C\", \"β-\" ngoài công thức.",
   "moi": {
-   "question": "Phân tích một tượng gỗ cổ, người ta thấy độ phóng xạ $\\beta^-$ của nó bằng 0,75 lần độ phóng xạ của một khúc gỗ mới chặt cùng loại, cùng khối lượng. Đồng vị ${}_6^{14}C$ có chu kì bán rã 5730 năm. Tuổi của tượng gỗ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 3,
    "options": [
     "11460 năm.",
     "1648 năm.",
     "2865 năm.",
     "2378 năm."
    ],
-   "answer": 3,
+   "question": "Phân tích một tượng gỗ cổ, người ta thấy độ phóng xạ $\\beta^-$ của nó bằng 0,75 lần độ phóng xạ của một khúc gỗ mới chặt cùng loại, cùng khối lượng. Đồng vị ${}_6^{14}C$ có chu kì bán rã 5730 năm. Tuổi của tượng gỗ là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ giảm theo $H=H_0\\cdot 2^{-t/T}$; khúc gỗ mới chặt cùng loại, cùng khối lượng có độ phóng xạ $H_0$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{H}{H_0}=0{,}75=2^{-t/T}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=T\\log_2\\dfrac{4}{3}=5730\\cdot 0{,}415\\approx 2378$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 11460 năm $=2T$ ứng với $\\dfrac{H}{H_0}=0{,}25$, tức lấy phần đã giảm (25%) làm phần còn lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 1648 năm $=T\\ln\\dfrac{4}{3}$, dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: 2865 năm $=\\dfrac{T}{2}$ là kết quả khi coi độ phóng xạ giảm đều theo thời gian (giảm 25% trong nửa chu kì).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy 25% phần đã giảm làm phần còn lại, ra 2T.",
     "B": "Tính t = T·ln(4/3), dùng ln thay cho log2.",
@@ -481,7 +513,11 @@
   ],
   "ly_do": "Đề ghi khối lượng 0,2025 g nhưng ý c) và lời giải dùng 0,2025 µg (với g thì H0 ≈ 2,57.10^10 Bq, ý c thành sai); sửa dữ kiện thành µg, đáp án các ý giữ nguyên.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
    "question": "Hình bên biểu diễn sơ đồ hoạt động của cảm biến báo khói ion hóa. Nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  được đặt giữa hai bản kim loại nối với một pin. Các hạt α được phóng ra làm ion hóa không khí giữa hai bản kim loại đặt song song và nối vào hai cực của nguồn điện, cho phép một dòng điện nhỏ chạy giữa hai bản kim loại đó và chuông báo không kêu. Nếu có khói bay vào giữa hai bản kim loại, các ion trong này sẽ kết hợp với các phân tử khói và dịch chuyển chậm hơn làm cường độ dòng điện giữa hai bản kim loại giảm đi. Khi dòng điện giảm tới mức nhất định thì cảm biến báo khói sẽ gửi tín hiệu kích hoạt đến chuông báo cháy.<br>Nguồn phóng xạ α Americium  ${}_{95}^{241}{Am}$  chứa trong cảm biến báo khói ion hóa có khối lượng ban đầu là 0,2025 µg. Biết hằng số phóng xạ của  ${}_{95}^{241}{Am}$  bằng  $5{,}086\\cdot 10^{-11}$ s$^{-1}$ . Lấy khối lượng nguyên tử xấp xỉ bằng số khối của nguyên tử tính theo đơn vị amu và 1 năm = 365 ngày.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045417145-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Chu kì bán rã của Americium  ${}_{95}^{241}{Am}$  xấp xỉ bằng 432,2 năm.",
@@ -501,6 +537,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $T=\\dfrac{\\ln 2}{\\lambda}=\\dfrac{\\ln 2}{5{,}086\\cdot 10^{-11}}\\approx 1{,}363\\cdot 10^{10}$ s $\\approx 432{,}2$ năm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $N_0=\\dfrac{m_0}{M}N_A=\\dfrac{0{,}2025\\cdot 10^{-6}}{241}\\cdot 6{,}02\\cdot 10^{23}\\approx 5{,}06\\cdot 10^{14}$ hạt chứ không phải $5{,}06\\cdot 10^{17}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H_0=\\lambda N_0=5{,}086\\cdot 10^{-11}\\cdot 5{,}06\\cdot 10^{14}\\approx 25{,}7\\cdot 10^{3}$ Bq.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{H_0-H}{H_0}=1-e^{-\\lambda t}=1-e^{-5{,}086\\cdot 10^{-11}\\cdot 15\\cdot 365\\cdot 86400}\\approx 0{,}0238=2{,}38\\%$ chứ không phải 0,0238%.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Đổi µg sang g sai bậc (nhân 10^-3 thay vì 10^-6); đúng là 5,06.10^14 hạt.",
     "3": "Quên nhân 100% khi đổi tỉ số 0,0238 ra phần trăm; đúng là giảm 2,38%."

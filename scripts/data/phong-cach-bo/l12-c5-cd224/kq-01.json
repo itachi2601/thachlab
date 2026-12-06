@@ -34,14 +34,20 @@
   ],
   "ly_do": "Đáp án đúng dài và chi tiết nhất, ba nhiễu là tên đại lượng ngắn; thay bằng ba tỉ số/đại lượng ứng với lỗi nhầm cụ thể.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 1,
    "options": [
     "năng lượng liên kết của hạt nhân.",
     "tỉ số giữa độ hụt khối và số khối.",
     "tỉ số giữa khối lượng hạt nhân và số khối.",
     "tỉ số giữa độ hụt khối và số proton."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Độ bền vững của hạt nhân phụ thuộc vào</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ bền vững của hạt nhân được đánh giá bằng năng lượng liên kết riêng: $\\varepsilon = \\dfrac{W_{lk}}{A} = \\dfrac{\\Delta m\\,c^2}{A}$.</p><p class=\"text-base leading-relaxed my-2\">Vì $c^2$ là hằng số nên độ bền phụ thuộc vào tỉ số $\\dfrac{\\Delta m}{A}$ giữa độ hụt khối và số khối.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là năng lượng liên kết, chưa chia cho số nucleon nên chưa đặc trưng cho độ bền. C dùng khối lượng hạt nhân thay cho độ hụt khối. D chia cho số proton $Z$ thay vì số khối $A$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Nhầm năng lượng liên kết với năng lượng liên kết riêng, chưa chia cho số nucleon.",
     "C": "Nhầm khối lượng hạt nhân với độ hụt khối.",
@@ -85,15 +91,20 @@
   ],
   "ly_do": "Đề thiếu chữ \"khối lượng\", thiếu hệ số 931,5; nhiễu A dùng đơn vị eV bịa; C, D thực ra là lỗi đảo số proton–neutron nên giữ và ghi rõ.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Cho khối lượng của proton, neutron và hạt nhân $_{1}^{3}\\mathrm{T}$ lần lượt là $m_p = 1{,}0073$ u, $m_n = 1{,}0087$ u, $m_T = 3{,}0161$ u. Lấy $1$ u $= 931{,}5$ MeV/$c^2$. Năng lượng liên kết riêng của hạt nhân $_{1}^{3}\\mathrm{T}$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 1,
    "options": [
     "8,01 MeV/nucleon.",
     "2,67 MeV/nucleon.",
     "2,24 MeV/nucleon.",
     "6,71 MeV/nucleon."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho khối lượng của proton, neutron và hạt nhân $_{1}^{3}\\mathrm{T}$ lần lượt là $m_p = 1{,}0073$ u, $m_n = 1{,}0087$ u, $m_T = 3{,}0161$ u. Lấy $1$ u $= 931{,}5$ MeV/$c^2$. Năng lượng liên kết riêng của hạt nhân $_{1}^{3}\\mathrm{T}$ là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng $\\varepsilon = \\dfrac{\\Delta m\\,c^2}{A}$ với $\\Delta m = Zm_p + (A-Z)m_n - m_T$; hạt nhân $_{1}^{3}\\mathrm{T}$ có $Z = 1$, $A = 3$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 1{,}0073 + 2\\cdot1{,}0087 - 3{,}0161 = 0{,}0086$ u.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk} = 0{,}0086\\cdot931{,}5 \\approx 8{,}01$ MeV.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon = \\dfrac{8{,}01}{3} \\approx 2{,}67$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là năng lượng liên kết $8{,}01$ MeV, quên chia cho $A = 3$. C và D do nhầm triti có 2 proton, 1 neutron: $\\Delta m = 2\\cdot1{,}0073 + 1{,}0087 - 3{,}0161 = 0{,}0072$ u, cho $W_{lk} \\approx 6{,}71$ MeV (D) và $\\dfrac{6{,}71}{3} \\approx 2{,}24$ MeV/nucleon (C).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên chia năng lượng liên kết cho số nucleon A = 3.",
     "C": "Nhầm triti có 2 proton, 1 neutron khi tính độ hụt khối.",
@@ -112,15 +123,20 @@
   ],
   "ly_do": "Đáp án 6,3215 ứng với 1 u = 931 MeV/c² nhưng đề không cho; nhiễu 0,6321 và 632,15 chỉ dời dấu phẩy (bịa); lời giải ra 6,324 lệch đáp án.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">(ĐH-2008) Hạt nhân $_{4}^{10}\\mathrm{Be}$ có khối lượng $10{,}0135$ u. Khối lượng của neutron $m_n = 1{,}0087$ u, của proton $m_p = 1{,}0073$ u. Lấy $1$ u $= 931$ MeV/$c^2$. Năng lượng liên kết riêng của hạt nhân $_{4}^{10}\\mathrm{Be}$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "answer": 2,
    "options": [
     "15,8037 MeV.",
     "63,2149 MeV.",
     "6,3215 MeV.",
     "6,0608 MeV."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">(ĐH-2008) Hạt nhân $_{4}^{10}\\mathrm{Be}$ có khối lượng $10{,}0135$ u. Khối lượng của neutron $m_n = 1{,}0087$ u, của proton $m_p = 1{,}0073$ u. Lấy $1$ u $= 931$ MeV/$c^2$. Năng lượng liên kết riêng của hạt nhân $_{4}^{10}\\mathrm{Be}$ là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng $\\varepsilon = \\dfrac{\\Delta m\\,c^2}{A}$ với $\\Delta m = Zm_p + (A-Z)m_n - m_{Be}$; hạt nhân có $Z = 4$, $A = 10$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m = 4\\cdot1{,}0073 + 6\\cdot1{,}0087 - 10{,}0135 = 0{,}0679$ u.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk} = 0{,}0679\\cdot931 \\approx 63{,}2149$ MeV.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon = \\dfrac{63{,}2149}{10} \\approx 6{,}3215$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là năng lượng liên kết, quên chia cho $A = 10$. A chia cho số proton: $\\dfrac{63{,}2149}{4} \\approx 15{,}8037$. D nhầm 6 proton, 4 neutron: $\\Delta m = 6\\cdot1{,}0073 + 4\\cdot1{,}0087 - 10{,}0135 = 0{,}0651$ u, cho $\\approx 6{,}0608$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Chia năng lượng liên kết cho số proton Z = 4 thay vì số khối A = 10.",
     "B": "Đây là năng lượng liên kết, quên chia cho số nucleon.",
@@ -141,12 +157,16 @@
  },
  {
   "id": 5589,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B2",
    "B12"
   ],
-  "ly_do": "Đề hỏi năng lượng liên kết RIÊNG nhưng đáp án B 63,2488 MeV là năng lượng liên kết; tự tính ε = 0,0679·931,5/10 ≈ 6,32 MeV/nucleon (phương án C 6,3215 gần đúng). Câu còn trùng dữ kiện #5584 → đề nghị ẩn."
+  "ly_do": "Đề hỏi năng lượng liên kết RIÊNG nhưng đáp án B 63,2488 MeV là năng lượng liên kết; tự tính ε = 0,0679·931,5/10 ≈ 6,32 MeV/nucleon (phương án C 6,3215 gần đúng). Câu còn trùng dữ kiện #5584 → đề nghị ẩn. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối: $\\Delta m = 4m_p + 6m_n - m = 4\\cdot 1,0073 + 6\\cdot 1,0087 - 10,0135 = 0,0679\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $W_{lk} = \\Delta m c^2 \\approx 0,0679\\cdot 931,5 \\approx 63,2\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng: $\\varepsilon = \\dfrac{W_{lk}}{A} = \\dfrac{63,2}{10} \\approx 6,32\\ \\text{MeV/nucleon}$, gần nhất phương án C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 63,2488 MeV là năng lượng liên kết, chưa chia cho số nucleon $A = 10$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và D: lệch 10 lần (chia cho 100 hoặc nhân 10 thay vì chia cho 10).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
  },
  {
   "id": 5590,
@@ -229,6 +249,11 @@
   ],
   "ly_do": "Ý c) và d) cùng một khái niệm (U kém bền / U bền hơn), ý b) lộ đáp án c); 3 sai 1 đúng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết của các hạt nhân $_{92}^{234}U$ và $_{82}^{206}Pb$ lần lượt là $1790 MeV$ và $1586 MeV.$</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Năng lượng tối thiểu cần cung cấp để tách hạt nhân $_{92}^{234}\\mathrm{U}$ thành các nucleon riêng lẻ là $1790$ MeV.",
@@ -248,6 +273,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng $\\varepsilon = \\dfrac{W_{lk}}{A}$: $\\varepsilon_U = \\dfrac{1790}{234} \\approx 7{,}65$ MeV/nucleon; $\\varepsilon_{Pb} = \\dfrac{1586}{206} \\approx 7{,}70$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Năng lượng liên kết là năng lượng tối thiểu cần cung cấp để tách hạt nhân thành các nucleon riêng lẻ; với U là $1790$ MeV.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\Delta m = \\dfrac{W_{lk}}{c^2}$ mà $W_{lk}$ của U ($1790$ MeV) lớn hơn của Pb ($1586$ MeV) nên độ hụt khối của U lớn hơn, chứ không nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\varepsilon_{Pb} = \\dfrac{1586}{206} \\approx 7{,}70$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Độ bền do năng lượng liên kết riêng quyết định; $\\varepsilon_U \\approx 7{,}65 \\lt \\varepsilon_{Pb} \\approx 7{,}70$ MeV/nucleon nên U kém bền hơn Pb dù năng lượng liên kết lớn hơn.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "1": "Độ hụt khối tỉ lệ với năng lượng liên kết nên U có độ hụt khối lớn hơn.",
     "3": "Nhầm năng lượng liên kết với năng lượng liên kết riêng khi so độ bền."
@@ -263,6 +289,11 @@
   ],
   "ly_do": "Ý a) và d) là một khái niệm đảo nhau (ε_U > ε_O sai ⇔ O bền hơn đúng); thay d) bằng tính ε của O và xếp lại nhận biết → vận dụng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $_{92}^{235}U$ có năng lượng liên kết $1786 MeV$ và hạt nhân $_{8}^{17}O$ có năng lượng liên kết $132,3 MeV.$</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Điện tích của hạt nhân $_{92}^{235}\\mathrm{U}$ lớn hơn điện tích của hạt nhân $_{8}^{17}\\mathrm{O}$ một lượng $84e$, với $e$ là điện tích nguyên tố.",
@@ -282,6 +313,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết riêng $\\varepsilon = \\dfrac{W_{lk}}{A}$: $\\varepsilon_U = \\dfrac{1786}{235} \\approx 7{,}60$ MeV/nucleon; $\\varepsilon_O = \\dfrac{132{,}3}{17} \\approx 7{,}78$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Điện tích hạt nhân là $Ze$: $92e - 8e = 84e$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\Delta m = \\dfrac{W_{lk}}{c^2}$ mà năng lượng liên kết hai hạt nhân khác nhau ($1786$ MeV và $132{,}3$ MeV) nên độ hụt khối khác nhau; U có độ hụt khối lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\varepsilon_O = \\dfrac{132{,}3}{17} \\approx 7{,}78$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\varepsilon_U \\approx 7{,}60 \\lt \\varepsilon_O \\approx 7{,}78$ MeV/nucleon; U có năng lượng liên kết lớn hơn nhưng năng lượng liên kết riêng nhỏ hơn.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "1": "Độ hụt khối tỉ lệ với năng lượng liên kết; hai giá trị đã cho khác nhau.",
     "3": "Nhầm năng lượng liên kết lớn với năng lượng liên kết riêng lớn."
@@ -290,11 +322,32 @@
  },
  {
   "id": 5606,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý b) \"cần năng lượng tối thiểu 74,8 MeV để tách Be thành nucleon\" thực ra ĐÚNG (chính là năng lượng liên kết, lời giải cũng nói vậy) nhưng đáp án ghi Sai; cả 4 ý đang cùng đáp án Sai."
+  "ly_do": "Ý b) \"cần năng lượng tối thiểu 74,8 MeV để tách Be thành nucleon\" thực ra ĐÚNG (chính là năng lượng liên kết, lời giải cũng nói vậy) nhưng đáp án ghi Sai; cả 4 ý đang cùng đáp án Sai. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Năng lượng liên kết riêng của hạt nhân $_{4}^{10}Be$ bằng $18,7 MeV/nucleon.$",
+     "answer": false
+    },
+    {
+     "text": "Để tách hạt nhân $_{4}^{10}Be$ thành các nucleon riêng lẻ thì cần năng lượng tối thiểu là $74,8 MeV.$",
+     "answer": true
+    },
+    {
+     "text": "Để tách số hạt nhân $_{4}^{10}Be$ có trong $1 gam\\ _{4}^{10}Be$ thì cần năng lượng tối thiểu là $74,8 MeV.$ Lấy khối lượng hạt nhân xấp xỉ bằng số khối theo đơn vị $u.$",
+     "answer": false
+    },
+    {
+     "text": "Nếu dùng năng lượng $120 MeV$ tách hạt nhân $_{4}^{10}Be$ thành các nucleon riêng lẻ thì các nucleon này sẽ có khối lượng tăng lên.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\varepsilon = \\dfrac{W_{lk}}{A} = \\dfrac{74,8}{10} = 7,48\\ \\text{MeV/nucleon}$, không phải 18,7 (là chia cho $Z = 4$).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Năng lượng tối thiểu để tách một hạt nhân thành các nucleon riêng lẻ chính bằng năng lượng liên kết $74,8\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. 1 g ${}_4^{10}Be$ chứa $N = \\dfrac{1}{10}\\cdot 6,02\\cdot 10^{23} = 6,02\\cdot 10^{22}$ hạt nhân, cần $E = 6,02\\cdot 10^{22}\\cdot 74,8 \\approx 4,5\\cdot 10^{24}\\ \\text{MeV}$, không phải 74,8 MeV.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Phần năng lượng dư $120 - 74,8 = 45,2\\ \\text{MeV}$ chuyển thành động năng của các nucleon; khối lượng nghỉ của mỗi nucleon không đổi.</p>"
+  }
  },
  {
   "id": 5607,
@@ -305,6 +358,11 @@
   ],
   "ly_do": "Ý a) \"U bền nhất\" và b) \"Fe bền nhất\" là cùng một khái niệm đảo nhau; chính tả \"Xắp xếp\".",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dưới đây là bảng thông tin của một số hạt nhân: Uranium (U) có 92 hạt mang điện, 143 hạt trung hòa, năng lượng liên kết $1786$ MeV; Calcium (Ca) có 20 hạt mang điện, 20 hạt trung hòa, năng lượng liên kết $234$ MeV; Iron (Fe) có 26 hạt mang điện, 30 hạt trung hòa, năng lượng liên kết $493$ MeV. Dựa vào bảng thông tin, hãy cho các phát biểu sau đúng hay sai?</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Năng lượng liên kết riêng của hạt nhân Ca bằng $5{,}85$ MeV/nucleon.",
@@ -324,6 +382,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số khối $A = Z + N$: $A_U = 235$, $A_{Ca} = 40$, $A_{Fe} = 56$. Năng lượng liên kết riêng: $\\varepsilon_U = \\dfrac{1786}{235} \\approx 7{,}60$; $\\varepsilon_{Ca} = \\dfrac{234}{40} = 5{,}85$; $\\varepsilon_{Fe} = \\dfrac{493}{56} \\approx 8{,}80$ (MeV/nucleon).</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\varepsilon_{Ca} = \\dfrac{234}{40} = 5{,}85$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. U có năng lượng liên kết lớn nhất nhưng $\\varepsilon_U \\approx 7{,}60$ nhỏ hơn $\\varepsilon_{Fe} \\approx 8{,}80$ MeV/nucleon; độ bền do năng lượng liên kết riêng quyết định.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\varepsilon_U \\approx 7{,}60 \\gt \\varepsilon_{Ca} = 5{,}85$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\varepsilon_{Fe} \\gt \\varepsilon_U \\gt \\varepsilon_{Ca}$ nên độ bền giảm dần theo thứ tự Fe, U, Ca.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "1": "Nhầm năng lượng liên kết lớn nhất với bền vững nhất.",
     "2": "So sánh ngược: 7,60 lớn hơn 5,85."
@@ -339,7 +398,11 @@
   ],
   "ly_do": "3 ý đúng 1 sai, ba ý đầu cùng một phép chia; đổi ý c) thành bẫy kinh điển quên chia cho A để có 2 đúng 2 sai.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng liên kết riêng và độ bền hạt nhân",
    "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân đơteri $_{1}^{2}H$, triti $_{1}^{3}H$, heli $_{2}^{4}He$ có năng lượng liên kết lần lượt là $2{,}22$ MeV, $8{,}49$ MeV và $28{,}16$ MeV.</p>",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Năng lượng liên kết riêng của đơteri $_{1}^{2}H$ là 1,11 MeV/nucleon.",
@@ -359,6 +422,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\varepsilon_{D} = \\dfrac{2{,}22}{2} = 1{,}11$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\varepsilon_{T} = \\dfrac{8{,}49}{3} = 2{,}83$ MeV/nucleon, không phải 2,38.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $28{,}16$ MeV là năng lượng liên kết; năng lượng liên kết riêng là $\\varepsilon_{He} = \\dfrac{28{,}16}{4} = 7{,}04$ MeV/nucleon.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\varepsilon_{He} = 7{,}04 \\gt \\varepsilon_{T} = 2{,}83 \\gt \\varepsilon_{D} = 1{,}11$ MeV/nucleon nên độ bền giảm dần theo thứ tự He, T, D.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "1": "Tính đúng phải là 8,49 : 3 = 2,83 MeV/nucleon.",
     "2": "Đây là năng lượng liên kết, chưa chia cho 4 nucleon."
@@ -379,11 +443,15 @@
  },
  {
   "id": 5615,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Đề hỏi Ar \"nhỏ hơn\" bao nhiêu và dặn \"nếu Ar lớn hơn thì ghi số âm\"; tự tính ε_Ar ≈ 8,62 > ε_Li ≈ 5,20 nên theo đề phải ghi −3,42 nhưng đáp án ghi 3,42. Trùng dữ kiện #5585 → đề nghị ẩn."
+  "ly_do": "Đề hỏi Ar \"nhỏ hơn\" bao nhiêu và dặn \"nếu Ar lớn hơn thì ghi số âm\"; tự tính ε_Ar ≈ 8,62 > ε_Li ≈ 5,20 nên theo đề phải ghi −3,42 nhưng đáp án ghi 3,42. Trùng dữ kiện #5585 → đề nghị ẩn. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "-3,42",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân Ar: $\\Delta m_{Ar} = 18\\cdot 1,0073 + 22\\cdot 1,0087 - 39,9525 = 0,3703\\ \\text{u}$, $\\varepsilon_{Ar} = \\dfrac{0,3703\\cdot 931,5}{40} \\approx 8,62\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Hạt nhân Li: $\\Delta m_{Li} = 3\\cdot 1,0073 + 3\\cdot 1,0087 - 6,0145 = 0,0335\\ \\text{u}$, $\\varepsilon_{Li} = \\dfrac{0,0335\\cdot 931,5}{6} \\approx 5,20\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Lượng ε của Ar nhỏ hơn ε của Li: $\\varepsilon_{Li} - \\varepsilon_{Ar} \\approx 5,20 - 8,62 = -3,42\\ \\text{MeV}$. Ar lớn hơn nên theo yêu cầu của đề ghi số âm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: −3,42.</p>"
+  }
  },
  {
   "id": 381198,

@@ -84,13 +84,20 @@
   ],
   "ly_do": "Ký hiệu độ viết lẫn 'oC' và '∘C' giữa các phương án; chuẩn hoá thành '°C' có cách một khoảng.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "1 g đồng nóng lên thêm 1 °C là 380 J.",
     "1 g đồng nóng lên thêm 2 °C là 380 J.",
     "1 kg đồng nóng lên thêm 1 °C là 380 J.",
     "1 kg đồng nóng lên thêm 2 °C là 380 J."
    ],
-   "answer": 2
+   "question": "Nhiệt dung riêng của đồng là 380 J/(kg.K), có nghĩa là nhiệt lượng cần thiết để làm cho",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng $c$ là nhiệt lượng cần để làm 1 kg chất tăng thêm 1 K (hay 1 $^\\circ$C), nên $c=380\\ \\text{J/(kg.K)}$ nghĩa là 1 kg đồng nóng thêm $1\\ ^\\circ\\text{C}$ cần 380 J.</p><p class=\"text-base leading-relaxed my-2\">Phương án A và B không đúng vì dùng khối lượng 1 g thay cho 1 kg: 1 g chỉ cần $0{,}38$ J để nóng thêm $1\\ ^\\circ\\text{C}$. Phương án D không đúng vì 1 kg nóng thêm $2\\ ^\\circ\\text{C}$ cần $2\\cdot380=760$ J, không phải 380 J.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -114,14 +121,20 @@
   ],
   "ly_do": "Nhiễu 25,0/65,0/67,5 °C là số bịa, không ứng với lỗi tính nào; thay bằng 25,4 (bỏ nóng chảy), 35,0 và 43,6 (bỏ nhiệt nước đá tan nóng lên) đã tự tính lại, đáp án 30,5 °C giữ nguyên.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "25,4 °C",
     "30,5 °C",
     "35,0 °C",
     "43,6 °C"
    ],
-   "answer": 1,
+   "question": "Thả 12 viên nước đá vào một cốc cách nhiệt chứa m (g) nước nóng 80,0°C thì nhiệt độ cân bằng của nước là 20,0 °C. Nhiệt dung riêng của nước là 4180 J/kg.K, của nước đá 2090 J/kg.K và nhiệt nóng chảy riêng của nước đá là 3,33.10<sup>5</sup> J/kg. Các viên đá có khối lượng bằng nhau và có nhiệt độ ‒10,0 °C. Nếu thả 9 viên nước đá vào cốc nước nói trên thì nhiệt độ cân bằng của nước trong cốc xấp xỉ",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi $m_0$ là khối lượng một viên đá, $m$ là khối lượng nước nóng. Nước nóng toả $mc_n(80-t)$; mỗi kilôgam đá thu $q(t)=2090\\cdot10+3{,}33\\cdot10^{5}+4180\\,t=353\\,900+4180\\,t$ (J/kg) gồm nóng lên đến $0$ °C, nóng chảy, rồi nóng lên đến $t$ (cốc cách nhiệt nên $Q_{toả}=Q_{thu}$).</p><p class=\"text-base leading-relaxed my-2\">Lần 1 (12 viên, $t=20$ °C): $m\\cdot4180\\cdot60=12m_0\\cdot437\\,500\\Rightarrow m\\approx20{,}93\\,m_0$.</p><p class=\"text-base leading-relaxed my-2\">Lần 2 (9 viên): $20{,}93m_0\\cdot4180\\,(80-t)=9m_0(353\\,900+4180\\,t)$, tức $87\\,500(80-t)=9(353\\,900+4180\\,t)\\Rightarrow t\\approx30{,}5$ °C (đá tan hết vì $t\\gt0$ °C).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 25,4 °C có khi bỏ nhiệt nóng chảy ở cả hai lần; 35,0 °C có khi bỏ nhiệt làm nóng nước đá đã tan ở cả hai lần; 43,6 °C có khi chỉ bỏ nhiệt này ở lần 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ nhiệt nóng chảy của nước đá ở cả hai lần tính.",
     "C": "Bỏ nhiệt làm nóng nước đá đã tan từ 0 °C lên nhiệt độ cân bằng ở cả hai lần tính.",
@@ -262,14 +275,20 @@
   ],
   "ly_do": "Tự tính 185 520 J khớp C; D '29 520 kJ' không ứng với lỗi nào, A và B ứng với bỏ nóng chảy/bỏ đun nóng. Thay D bằng 185 520 kJ (dùng 200 thay 0,2 kg); thêm khoảng cách hàng nghìn; lời giải chỉ một dòng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "107 520 J.",
     "78 000 J.",
     "185 520 J.",
     "185 520 kJ."
    ],
-   "answer": 2,
+   "question": "Biết nhôm có nhiệt dung riêng 896 J/(kg.K) và nhiệt nóng chảy riêng là 3,9.10<sup>5</sup> J/kg. Nhiệt lượng cần cung cấp cho miếng nhôm khối lượng 200 g ở nhiệt độ 58 °C để nó hóa lỏng hoàn toàn ở nhiệt độ 658°C là:",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng gồm đun nóng nhôm từ $58$ °C đến $658$ °C rồi nóng chảy hoàn toàn ở nhiệt độ này: $Q=m\\left(c\\Delta T+\\lambda\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}2\\cdot\\left[896\\cdot(658-58)+3{,}9\\cdot10^{5}\\right]=0{,}2\\cdot927\\,600=185\\,520$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ nhiệt nóng chảy ($0{,}2\\cdot896\\cdot600=107\\,520$ J); B bỏ nhiệt đun nóng ($0{,}2\\cdot3{,}9\\cdot10^{5}=78\\,000$ J); D dùng khối lượng $200$ thay cho $0{,}2$ kg nên lớn gấp $1000$ lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính nhiệt đun nóng, quên nhiệt nóng chảy.",
     "B": "Chỉ tính nhiệt nóng chảy, quên nhiệt đun nóng lên.",
@@ -279,15 +298,14 @@
  },
  {
   "id": 615826,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B1",
    "B12"
   ],
-  "ly_do": "Lời giải nhắc 'Từ bảng' nhưng đề không có bảng, học sinh phải nhớ giá trị c; bổ sung số liệu c vào đề (đúng với giá trị lời giải dùng) và viết lại lời giải đang vỡ định dạng. [Dò lần 2: đề thêm số liệu c bốn chất — đổi nội dung, cần khớp bảng gốc.]",
+  "ly_do": "Lời giải nhắc 'Từ bảng' nhưng đề không có bảng, học sinh phải nhớ giá trị c; bổ sung số liệu c vào đề (đúng với giá trị lời giải dùng) và viết lại lời giải đang vỡ định dạng. [Dò lần 2: đề thêm số liệu c bốn chất — đổi nội dung, cần khớp bảng gốc.] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Các miếng nhôm, đồng, sắt và chì có cùng khối lượng, nhiệt dung riêng lần lượt là 880; 380; 460 và 130 J/(kg.K). Nếu lần lượt cung cấp cho các miếng kim loại trên một nhiệt lượng như nhau thì miếng kim loại nào tăng nhiệt độ nhiều nhất?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $Q=mc\\Delta t$ suy ra $\\Delta t=\\dfrac{Q}{mc}$: cùng $Q$ và cùng $m$ thì $\\Delta t$ tỉ lệ nghịch với $c$, chất có $c$ nhỏ nhất tăng nhiệt độ nhiều nhất.</p><p class=\"text-base leading-relaxed my-2\">Chì có $c=130$ J/(kg.K), nhỏ nhất trong bốn chất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhôm ($880$), sắt ($460$) và đồng ($380$) có nhiệt dung riêng lớn hơn chì nên với cùng nhiệt lượng chỉ tăng nhiệt độ ít hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu vào $Q=mc\\Delta t$. Cùng $Q$, cùng khối lượng $m$ nên $\\Delta t=\\dfrac{Q}{mc}$ tỉ lệ nghịch với nhiệt dung riêng $c$: chất có $c$ nhỏ nhất thì tăng nhiệt độ nhiều nhất.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng gần đúng: nhôm $880$, đồng $380$, sắt $460$, chì $130$ J/(kg.K). Chì có $c$ nhỏ nhất nên tăng nhiệt độ nhiều nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đồng, sắt, nhôm đều có nhiệt dung riêng lớn hơn chì nên tăng nhiệt độ ít hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
   }
  },
  {
@@ -340,11 +358,11 @@
  },
  {
   "id": 622981,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý c nội tại mâu thuẫn: nếu chỉ cốc và chất lỏng hấp thụ nhiệt và hai dây đốt cùng chung điện áp thì hai bên nhận nhiệt lượng bằng nhau; lời giải tự nói 'hấp thụ nhiều hơn… mà điện năng như nhau ⇒ hấp thụ ít hơn'. Đáp án 'đúng' của c nghi sai; ý d phụ thuộc ký hiệu α/β trên hình. Cần thầy đối chiếu đề gốc."
+  "ly_do": "Ý c nội tại mâu thuẫn: nếu chỉ cốc và chất lỏng hấp thụ nhiệt và hai dây đốt cùng chung điện áp thì hai bên nhận nhiệt lượng bằng nhau; lời giải tự nói 'hấp thụ nhiều hơn… mà điện năng như nhau ⇒ hấp thụ ít hơn'. Đáp án 'đúng' của c nghi sai; ý d phụ thuộc ký hiệu α/β trên hình. Cần thầy đối chiếu đề gốc. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 623856,

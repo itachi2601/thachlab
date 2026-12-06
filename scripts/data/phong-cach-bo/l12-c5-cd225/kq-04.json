@@ -19,15 +19,20 @@
   ],
   "ly_do": "Phương án đúng mang dấu đánh dấu '** ' còn sót từ file gốc (lộ đáp án) và đề kết thúc bằng '**'; lời giải thiếu 'Chọn A.'.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_Z^A\\text{X}$ phóng xạ $\\alpha$ tạo ra hạt nhân Y. Phương trình phản ứng có dạng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
+   "answer": 0,
    "options": [
     "$_{Z}^{A}X \\rightarrow \\alpha +_{Z - 2}^{A - 4}Y$",
     "$_{Z}^{A}X \\rightarrow \\alpha +_{Z - 4}^{A - 2}Y$",
     "$_{Z}^{A}X \\rightarrow \\alpha +_{Z - 2}^{A - 2}Y$",
     "$_{Z}^{A}X \\rightarrow \\alpha +_{Z - 4}^{A - 4}Y$"
    ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ $\\alpha$: hạt nhân mẹ phát ra hạt ${}_2^4\\text{He}$; phản ứng bảo toàn số khối và điện tích.</p><p class=\"text-base leading-relaxed my-2\">$A_Y=A-4$; $Z_Y=Z-2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D trừ 4 vào điện tích (nhầm số khối với điện tích của hạt $\\alpha$); C chỉ trừ 2 vào số khối.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_Z^A\\text{X}$ phóng xạ $\\alpha$ tạo ra hạt nhân Y. Phương trình phản ứng có dạng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phóng xạ $\\alpha$: hạt nhân mẹ phát ra hạt ${}_2^4\\text{He}$; phản ứng bảo toàn số khối và điện tích.</p><p class=\"text-base leading-relaxed my-2\">$A_Y=A-4$; $Z_Y=Z-2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D trừ 4 vào điện tích (nhầm số khối với điện tích của hạt $\\alpha$); C chỉ trừ 2 vào số khối.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -83,15 +88,20 @@
   ],
   "ly_do": "Số viết '9, 0169u', '11, 6MeV .' (dấu phẩy tách số, đơn vị dính), dấu * và <strong> rác trong đề; tính lại K_X ≈ 2,74 MeV khớp C, thêm Sai vì cho 3 nhiễu (K_n, Q, K_α).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_{84}^{210}\\text{Po}$ đứng yên phóng xạ $\\alpha$, hạt nhân con sinh ra có động năng 0,103 MeV. Chùm hạt $\\alpha$ này bắn vào hạt nhân bia ${}_4^9\\text{Be}$ đang đứng yên, sinh ra hạt nhân X và hạt neutron. Hạt neutron bay ra theo phương vuông góc với phương bay tới của hạt $\\alpha$. Coi các phản ứng không kèm theo bức xạ gamma. Cho $m_{Be}=9{,}0169$ u; $m_\\alpha=4{,}0015$ u; $m_n=1{,}0087$ u; $m_X=12{,}000$ u; $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Động năng của hạt X xấp xỉ bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
+   "answer": 2,
    "options": [
     "11,6 MeV.",
     "9,04 MeV.",
     "2,74 MeV.",
     "5,30 MeV."
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân rã $^{210}Po\\to\\alpha+{}^{206}Pb$ (đứng yên): $K_\\alpha=K_{Pb}\\cdot\\frac{206}{4}=0{,}103\\cdot51{,}5\\approx5{,}305$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Phản ứng $\\alpha+{}^9_4Be\\to{}^{12}_6X+n$ có $Q=(4{,}0015+9{,}0169-12{,}000-1{,}0087)\\cdot931{,}5=0{,}0097\\cdot931{,}5\\approx9{,}036$ MeV, nên $K_X+K_n=K_\\alpha+Q\\approx14{,}34$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Nơtron bay vuông góc với $\\alpha$: $p_X^2=p_\\alpha^2+p_n^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 12K_X=4{,}0015\\cdot5{,}305+1{,}0087K_n\\approx21{,}23+1{,}0087K_n$.</p><p class=\"text-base leading-relaxed my-2\">Thay $K_n=14{,}34-K_X$: $13{,}0087K_X\\approx35{,}69$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_X\\approx2{,}74$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 11,6 MeV là động năng neutron $K_n=14{,}34-2{,}74$; 9,04 MeV là năng lượng toả ra của phản ứng; 5,30 MeV là động năng hạt $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_{84}^{210}\\text{Po}$ đứng yên phóng xạ $\\alpha$, hạt nhân con sinh ra có động năng 0,103 MeV. Chùm hạt $\\alpha$ này bắn vào hạt nhân bia ${}_4^9\\text{Be}$ đang đứng yên, sinh ra hạt nhân X và hạt neutron. Hạt neutron bay ra theo phương vuông góc với phương bay tới của hạt $\\alpha$. Coi các phản ứng không kèm theo bức xạ gamma. Cho $m_{Be}=9{,}0169$ u; $m_\\alpha=4{,}0015$ u; $m_n=1{,}0087$ u; $m_X=12{,}000$ u; $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Động năng của hạt X xấp xỉ bằng</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân rã $^{210}Po\\to\\alpha+{}^{206}Pb$ (đứng yên): $K_\\alpha=K_{Pb}\\cdot\\frac{206}{4}=0{,}103\\cdot51{,}5\\approx5{,}305$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Phản ứng $\\alpha+{}^9_4Be\\to{}^{12}_6X+n$ có $Q=(4{,}0015+9{,}0169-12{,}000-1{,}0087)\\cdot931{,}5=0{,}0097\\cdot931{,}5\\approx9{,}036$ MeV, nên $K_X+K_n=K_\\alpha+Q\\approx14{,}34$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Nơtron bay vuông góc với $\\alpha$: $p_X^2=p_\\alpha^2+p_n^2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 12K_X=4{,}0015\\cdot5{,}305+1{,}0087K_n\\approx21{,}23+1{,}0087K_n$.</p><p class=\"text-base leading-relaxed my-2\">Thay $K_n=14{,}34-K_X$: $13{,}0087K_X\\approx35{,}69$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow K_X\\approx2{,}74$ MeV.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 11,6 MeV là động năng neutron $K_n=14{,}34-2{,}74$; 9,04 MeV là năng lượng toả ra của phản ứng; 5,30 MeV là động năng hạt $\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {

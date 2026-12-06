@@ -8,14 +8,20 @@
   ],
   "ly_do": "Phương án 'Chì' thiếu dấu chấm so với ba phương án còn lại; đơn vị trong đề viết 'J/kg. K'. Đáp án Chì (c nhỏ nhất) đúng.",
   "moi": {
-   "question": "Bốn quả cầu có cùng khối lượng, được làm bằng các chất nhôm, sắt và đồng, chì. Biết nhiệt dung riêng của nhôm là 880 J/(kg.K), của sắt là 440 J/(kg.K), của đồng là 380 J/(kg.K), của chì là 130 J/(kg.K). Quả cầu nào sẽ tăng nhiệt độ nhiều nhất nếu được cung cấp cùng một nhiệt lượng?<br>(Cho rằng các quả cầu chưa bị nóng chảy khi cung cấp nhiệt lượng)",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "Sắt.",
     "Đồng.",
     "Chì.",
     "Nhôm."
    ],
-   "answer": 2
+   "question": "Bốn quả cầu có cùng khối lượng, được làm bằng các chất nhôm, sắt và đồng, chì. Biết nhiệt dung riêng của nhôm là 880 J/(kg.K), của sắt là 440 J/(kg.K), của đồng là 380 J/(kg.K), của chì là 130 J/(kg.K). Quả cầu nào sẽ tăng nhiệt độ nhiều nhất nếu được cung cấp cùng một nhiệt lượng?<br>(Cho rằng các quả cầu chưa bị nóng chảy khi cung cấp nhiệt lượng)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: với cùng khối lượng m và cùng nhiệt lượng Q cung cấp, độ tăng nhiệt độ Δt = Q/(mc) tỉ lệ nghịch với nhiệt dung riêng c.</p><p class=\"text-base leading-relaxed my-2\">Thay số: c(nhôm)=880, c(sắt)=440, c(đồng)=380, c(chì)=130 J/kg.K — chì có c nhỏ nhất nên Δt lớn nhất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -61,13 +67,20 @@
   ],
   "ly_do": "Phương án viết 'W.s.kg−1', 'kg. J−1' không dùng kí hiệu toán; chỉnh sang $…$ cho hiển thị đúng số mũ. Đáp án A (W.s/kg = J/kg) đúng, nhiễu là các đơn vị nhầm quen thuộc.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "$\\text{W.s.kg}^{-1}$.",
     "$\\text{W/kg}$.",
     "$\\text{kg.J}^{-1}$.",
     "$\\text{J.kg}$."
    ],
-   "answer": 0
+   "question": "Đơn vị của nhiệt hóa hơi riêng trong hệ SI có thể là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt hóa hơi riêng $L$ của một chất là nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn $1\\,\\text{kg}$ chất đó ở nhiệt độ sôi và áp suất không đổi.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $Q = L\\,m$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow L = \\dfrac{Q}{m}$</p><p class=\"text-base leading-relaxed my-2\">Trong hệ SI, $Q$ có đơn vị jun (J) và $m$ có đơn vị kilogram (kg), nên đơn vị của $L$ là $\\text{J/kg}$ (J.kg$^{-1}$).</p><p class=\"text-base leading-relaxed my-2\">Xét các phương án:</p><p class=\"text-base leading-relaxed my-2\">Vì $1\\,\\text{W} = 1\\,\\text{J/s}$ nên $1\\,\\text{W.s} = 1\\,\\text{J}$, do đó $\\text{W.s.kg}^{-1} = \\text{J/kg}$. Phương án A đúng.</p><p class=\"text-base leading-relaxed my-2\">Phương án B, $\\text{W/kg}$, là đơn vị công suất trên khối lượng, không phải của $L$. Phương án C, $\\text{kg.J}^{-1}$, là nghịch đảo của đơn vị cần tìm. Phương án D, $\\text{J.kg}$, là tích chứ không phải thương của J và kg.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của nhiệt hóa hơi riêng trong hệ SI là $\\text{J/kg}$, tương đương $\\text{W.s.kg}^{-1}$. Đáp án đúng là A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -178,14 +191,20 @@
   ],
   "ly_do": "Nhiệt độ ghi '24∘C' (kí tự lạ), '100°C' sát số, đơn vị 'J/(kg. K)'; tự giải c_A = 3512/7,6 ≈ 462 J/(kg.K) đúng đáp án D.",
   "moi": {
-   "question": "Một vật được làm bằng kim loại A có khối lượng 0,1 kg ở nhiệt độ 100 °C được bỏ vào một nhiệt lượng kế làm bằng đồng có khối lượng 0,1 kg chứa 0,2 kg nước có nhiệt độ là 20 °C. Khi cân bằng, nhiệt độ của hệ là 24 °C. Biết nhiệt dung riêng của đồng là 380 J/(kg.K), của nước là 4200 J/(kg.K). Nhiệt dung riêng của kim loại A gần giá trị nào nhất dưới đây?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 3,
    "options": [
     "880 J/(kg.K).",
     "570 J/(kg.K).",
     "2062 J/(kg.K).",
     "462 J/(kg.K)."
    ],
-   "answer": 3
+   "question": "Một vật được làm bằng kim loại A có khối lượng 0,1 kg ở nhiệt độ 100 °C được bỏ vào một nhiệt lượng kế làm bằng đồng có khối lượng 0,1 kg chứa 0,2 kg nước có nhiệt độ là 20 °C. Khi cân bằng, nhiệt độ của hệ là 24 °C. Biết nhiệt dung riêng của đồng là 380 J/(kg.K), của nước là 4200 J/(kg.K). Nhiệt dung riêng của kim loại A gần giá trị nào nhất dưới đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ cô lập: nhiệt lượng vật A tỏa ra bằng nhiệt lượng nhiệt lượng kế và nước thu vào, $Q_{tỏa}=Q_{thu}$; không có chuyển pha nên dùng $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$m_Ac_A(100-24)=(m_dc_d+m_nc_n)(24-20)$.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $0{,}1\\cdot c_A\\cdot76=(0{,}1\\cdot380+0{,}2\\cdot4200)\\cdot4=3512$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$c_A=\\dfrac{3512}{0{,}1\\cdot76}\\approx462$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: kiểm bằng cách thay ngược, với $c_A=880$ thì $Q_{tỏa}=0{,}1\\cdot880\\cdot76=6688$ J, với $c_A=570$ thì $Q_{tỏa}=4332$ J, với $c_A=2062$ thì $Q_{tỏa}\\approx15671$ J, cả ba đều khác $Q_{thu}=3512$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -314,14 +333,20 @@
   ],
   "ly_do": "Nhiễu 320, 786, 2320 là số bịa; lời giải tham chiếu 'câu trước'. Thay bằng ba lỗi: lấy Δt_kl = 50,1 − 30,5, dùng khối lượng kim loại cho nước, quên nhân khối lượng nước. Tự giải c = 3256/(0,21·17,7) ≈ 876.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "876 J/(kg.K).",
     "449 J/(kg.K).",
     "791 J/(kg.K).",
     "2137 J/(kg.K)."
    ],
-   "answer": 0,
+   "question": "Để đo nhiệt dung riêng của một kim loại, người ta lấy một mẫu kim loại đó, nặng 210 g, nhiệt độ 30,5 $^{\\circ}C,$  thả vào trong một bình cách nhiệt đang đựng 410 ml nước ở 50,1  $^{\\circ}C.$  Sau khi cân bằng nhiệt, đo được nhiệt độ của hệ là 48,2 $^{\\circ}C.$  Bỏ qua sự trao đổi nhiệt với thành bình và môi trường bên ngoài. Biết khối lượng riêng và nhiệt dung riêng của nước lần lượt là 1 g/ml và 4180 J/(kg.K).<br>Nhiệt dung riêng của kim loại xấp xỉ bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua trao đổi nhiệt với môi trường: nhiệt nước toả ra bằng nhiệt kim loại thu vào: $m_{kl}c_{kl}(t-t_{kl})=m_nc_n(t_n-t)$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước $m_n=410\\cdot1=410$ g $=0{,}41$ kg; $Q=0{,}41\\cdot4180\\cdot(50{,}1-48{,}2)\\approx3256$ J.</p><p class=\"text-base leading-relaxed my-2\">$c_{kl}=\\dfrac{3256}{0{,}21\\cdot(48{,}2-30{,}5)}\\approx876$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $791$ do lấy $\\Delta t_{kl}=50{,}1-30{,}5$; $449$ do dùng $0{,}21$ kg cho khối lượng nước; $2137$ do quên nhân khối lượng nước.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng khối lượng kim loại 0,21 kg làm khối lượng nước: Q ≈ 1668 J.",
     "C": "Lấy Δt của kim loại là 50,1 − 30,5 = 19,6 K.",

@@ -90,13 +90,20 @@
   ],
   "ly_do": "Đáp số 0,75 V đúng, nhiễu có lí do; phương án viết \"$0,5 V$ .\" (số + đơn vị trong $…$, thừa dấu cách).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động do thanh dẫn chuyển động",
+   "answer": 3,
    "options": [
     "0,5 V.",
     "0,25 V.",
     "1,0 V.",
     "0,75 V."
    ],
-   "answer": 3
+   "question": "Khung dây hình vuông ABCD có diện tích  $S=1 m^2$  được làm từ một sợi dây dẫn đồng chất, tiết diện đều như hình vẽ. Khi khung dây chuyển động thẳng đều sang phải với tốc độ  $v=10m/s$  và đang đi vào từ trường đều có độ lớn cảm ứng từ là  $B=0,1 T$  thì hiệu điện thế giữa hai đầu đoạn dây CB có giá trị là bao nhiêu Vôn (V)? Biết khung dây có điện trở  $R=2\\Omega$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047099628-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ cạnh BC (cạnh đang cắt đường sức khi vào từ trường) là nguồn điện, có suất điện động $e=Bvl$. Khung đồng chất nên điện trở mỗi cạnh bằng $R/4$; ba cạnh còn lại là mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Diện tích $S=1$ m$^2$ nên cạnh $l=1$ m; $e=Bvl=0{,}1\\cdot 10\\cdot 1=1$ V.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{e}{R}=\\dfrac{1}{2}=0{,}5$ A.</p><p class=\"text-base leading-relaxed my-2\">Hiệu điện thế hai đầu BC bằng hiệu điện thế mạch ngoài: $U_{BC}=I\\cdot\\dfrac{3R}{4}=0{,}5\\cdot 1{,}5=0{,}75$ V (hoặc $e-I\\cdot\\dfrac{R}{4}=1-0{,}25=0{,}75$ V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1,0 V là suất điện động e, bỏ qua sụt thế trên điện trở trong của cạnh BC; 0,25 V là $I\\cdot R/4$, tức độ sụt thế trên chính cạnh BC chứ không phải hiệu điện thế hai đầu nó; 0,5 V không đúng vì mạch ngoài gồm ba cạnh ($3R/4=1{,}5\\ \\Omega$) nên $U=0{,}5\\cdot 1{,}5=0{,}75$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -324,14 +331,20 @@
   ],
   "ly_do": "Đáp số 4,8π V đúng; nhiễu 4,8 mV, 48 mV không gắn lỗi (lời giải tự nhận) → lấy ω = πf (2,4π V), giá trị hiệu dụng (2,4√2π V).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động do thanh dẫn chuyển động",
+   "answer": 2,
    "options": [
     "4,8 V.",
     "$2{,}4\\pi$ V.",
     "$4{,}8\\pi$ V.",
     "$2{,}4\\sqrt2\\pi$ V."
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc với $\\vec B$: $E_0=NBS\\omega$, $\\omega=2\\pi f=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=100\\cdot0{,}2\\cdot24\\cdot10^{-4}\\cdot100\\pi=4{,}8\\pi$ V $\\approx15{,}1$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,8 V là lấy $\\omega=100$ rad/s (quên $\\pi$); $2{,}4\\pi$ V là lấy $\\omega=\\pi f$; $2{,}4\\sqrt2\\pi$ V là giá trị hiệu dụng $\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Một khung dây dẫn kín có diện tích 24 cm<sup>2</sup> gồm 100 vòng dây và quay đều với tốc độ 50 vòng/giây quanh trục Δ nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ của từ trường đều có độ lớn cảm ứng từ bằng 0,2 T. Điện trở của khung dây dẫn là 1,2 Ω.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045614125-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Suất điện động cảm ứng xuất hiện trong khung dây dẫn kín có độ lớn cực đại là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc với $\\vec B$: $E_0=NBS\\omega$, $\\omega=2\\pi f=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$E_0=100\\cdot0{,}2\\cdot24\\cdot10^{-4}\\cdot100\\pi=4{,}8\\pi$ V $\\approx15{,}1$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 4,8 V là lấy $\\omega=100$ rad/s (quên $\\pi$); $2{,}4\\pi$ V là lấy $\\omega=\\pi f$; $2{,}4\\sqrt2\\pi$ V là giá trị hiệu dụng $\\dfrac{E_0}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {

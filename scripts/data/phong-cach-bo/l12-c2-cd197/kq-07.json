@@ -13,13 +13,20 @@
   ],
   "ly_do": "Phương án mang dấu chấm thừa, C viết ΔT ở vế trái khác các ý còn lại, số thập phân 273,15 trong công thức thiếu {,}.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
    "options": [
     "$\\Delta t = \\dfrac{1}{273{,}15}\\,\\Delta T$",
     "$\\Delta t = 273{,}15\\,\\Delta T$",
     "$\\Delta T = \\dfrac{1}{100}\\,\\Delta t$",
     "$\\Delta t = \\Delta T$"
    ],
-   "answer": 3
+   "question": "Gọi  $\\Delta t$  và  $\\Delta T$  lần lượt là độ lớn một độ chia trên thang đo nhiệt độ Celsius và thang đo nhiệt độ Kelvin. Hệ thức nào sau đây là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: hai thang nhiệt độ Celsius và Kelvin liên hệ theo T(K)=t(°C)+273,15, chỉ lệch nhau ở điểm gốc chứ không lệch ở độ lớn từng độ chia.</p><p class=\"text-base leading-relaxed my-2\">Do đó một độ chia trên thang Celsius có độ lớn đúng bằng một độ chia trên thang Kelvin.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -38,13 +45,20 @@
   ],
   "ly_do": "Phương án đúng bị hỏng dữ liệu: C ghi 'tăng thêm 1 °C' trong khi đáp đúng là 10 °C (lời giải cũng nêu 10 °C); các phương án thiếu dấu độ.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "giảm đi 10 °C.",
     "tăng thêm 283 °C.",
     "tăng thêm 10 °C.",
     "tăng thêm 273 °C."
    ],
-   "answer": 2
+   "question": "Khi nhiệt độ tuyệt đối tăng thêm 10 K thì nhiệt độ Celsius",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liên hệ $T=t+273$ cho thấy hai thang chia cùng độ chia nên một khoảng $1$ K bằng một khoảng $1\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ: $\\Delta t=\\Delta T=10\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A sai chiều: nhiệt độ tuyệt đối tăng thì nhiệt độ Celsius cũng tăng.<br>B và D cộng nhầm 273 (hoặc 283) vào độ tăng; hằng số 273 chỉ dùng để quy đổi giá trị nhiệt độ, không dùng cho độ biến thiên.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -55,13 +69,20 @@
   ],
   "ly_do": "Số thập phân 273,15 / 273,16 trong phân số thiếu {,} nên KaTeX tách rời chữ số.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
    "options": [
     "$\\dfrac{1}{100}$",
     "$\\dfrac{1}{273{,}15}$",
     "$\\dfrac{1}{10}$",
     "$\\dfrac{1}{273{,}16}$"
    ],
-   "answer": 3
+   "question": "Mỗi độ chia (1 K) trong thang Kelvin bằng … của khoảng cách giữa nhiệt độ không tuyệt đối và nhiệt độ điểm ba của nước. Nội dung ở dấu … là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Kelvin được định nghĩa bằng hai mốc: nhiệt độ không tuyệt đối ($0\\ \\text{K}$) và nhiệt độ điểm ba của nước ($273{,}16\\ \\text{K}$). Một kelvin là phần chia đều của khoảng giữa hai mốc này.</p><p class=\"text-base leading-relaxed my-2\">Khoảng cách giữa hai mốc là $273{,}16\\ \\text{K}$, chia thành $273{,}16$ phần bằng nhau</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ mỗi độ chia bằng $\\dfrac{1}{273{,}16}$ khoảng đó.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{1}{100}$: đây là cách chia của thang Celsius cũ (khoảng giữa nhiệt độ nước đá tan và nước sôi chia 100 phần), không phải mốc của thang Kelvin.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{1}{273{,}15}$: $273{,}15\\ \\text{K}$ là nhiệt độ ứng với $0\\,^\\circ\\text{C}$, còn mốc điểm ba của nước là $273{,}16\\ \\text{K}$ nên mẫu số phải là $273{,}16$. $\\dfrac{1}{10}$ cũng không đúng vì khoảng giữa hai mốc không phải $10$ đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -180,14 +201,21 @@
   ],
   "ly_do": "Nhiễu B 'nước đá đông đặc 100 °C' là bịa; thay bằng hiểu lầm lấy điểm ba của nước làm mốc 0 °C, D đảo hai mốc.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
    "options": [
     "Nước đá đang tan 0 °C và hơi nước đang sôi 100 °C",
     "Điểm ba của nước 0 °C và hơi nước đang sôi 100 °C",
     "Nhiệt độ thấp nhất 0 °C và cao nhất 100 °C",
     "Nước đang sôi 0 °C và nước đá đang tan 100 °C"
    ],
-   "answer": 0,
+   "question": "Hai mốc quy ước của thang nhiệt độ Celsius là:",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius lấy hai mốc quy ước ở áp suất tiêu chuẩn: nước đá đang tan là $0\\,^\\circ\\text{C}$ và hơi nước đang sôi là $100\\,^\\circ\\text{C}$, khoảng giữa chia thành $100$ phần bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B lấy điểm ba của nước ($273{,}16\\ \\text{K}$, khoảng $0{,}01\\,^\\circ\\text{C}$) làm mốc $0\\,^\\circ\\text{C}$; mốc đúng là nước đá đang tan. C cho rằng $0\\,^\\circ\\text{C}$ là nhiệt độ thấp nhất, nhưng nhiệt độ có thể xuống dưới $0\\,^\\circ\\text{C}$. D đảo hai mốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhầm mốc 0 °C với điểm ba của nước.",
     "C": "Hiểu nhầm 0 °C và 100 °C là giới hạn nhiệt độ.",
@@ -210,14 +238,21 @@
   ],
   "ly_do": "Đáp án đúng dài nhất; nhiễu C 'thời gian để trán nóng lên so với mốc 0 °C' là bịa; lời giải dẫn Stefan–Boltzmann, Wien ngoài chương trình.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
    "options": [
     "Nhiệt độ bên trong cơ thể, đo trực tiếp qua lớp da trán",
     "Bức xạ hồng ngoại do da phát ra, từ đó suy ra nhiệt độ bề mặt da",
     "Sự nở vì nhiệt của cột chất lỏng trong ống thuỷ tinh nhỏ",
     "Thể tích của một lượng khí chứa trong nhiệt kế"
    ],
-   "answer": 1,
+   "question": "Nhiệt kế hồng ngoại bắn vào trán đo được gì?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế hồng ngoại thu bức xạ hồng ngoại mà mọi vật đều phát ra; bức xạ càng mạnh thì nhiệt độ bề mặt càng cao, nên máy suy ra nhiệt độ bề mặt da ở trán mà không cần tiếp xúc.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — máy không đo trực tiếp nhiệt độ bên trong cơ thể. C — sự nở của cột chất lỏng là nguyên lí nhiệt kế chất lỏng. D — thể tích khí là nguyên lí nhiệt kế khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt kế đo bề mặt da, không đo bên trong cơ thể.",
     "C": "Nguyên lí của nhiệt kế chất lỏng.",
@@ -234,14 +269,21 @@
   ],
   "ly_do": "Đáp án đúng C dài nhất (kèm ngoặc phụ); lời giải không có 'Sai vì' cho phương án nhiễu.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
    "options": [
     "Sự nở dài của cột chất lỏng trong ống thuỷ tinh",
     "Sự nở thể tích của khí ở áp suất không đổi",
     "Sự nở vì nhiệt của thanh kim loại khi nhiệt độ thay đổi",
     "Bức xạ điện từ do vật phát ra"
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ phận cảm biến của nhiệt kế kim loại là thanh (hoặc lò xo xoắn) kim loại; khi nhiệt độ thay đổi, thanh giãn hoặc co làm kim quay trên mặt chia độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là nguyên lí nhiệt kế chất lỏng; B là nhiệt kế khí; D là nhiệt kế hồng ngoại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Nhiệt kế kim loại hoạt động dựa trên tính chất nào?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ phận cảm biến của nhiệt kế kim loại là thanh (hoặc lò xo xoắn) kim loại; khi nhiệt độ thay đổi, thanh giãn hoặc co làm kim quay trên mặt chia độ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là nguyên lí nhiệt kế chất lỏng; B là nhiệt kế khí; D là nhiệt kế hồng ngoại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
   }
  },
  {

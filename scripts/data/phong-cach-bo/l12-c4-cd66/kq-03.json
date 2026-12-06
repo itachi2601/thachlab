@@ -9,7 +9,11 @@
   ],
   "ly_do": "Hai ý tính toán (động năng, B) đứng trước hai ý khái niệm → xếp lại c, d, b, a; đề viết 'fdd', 'phóng ra ra'; lời giải dùng <br>. Đã tính lại: W ≈ 8,3 MeV, B ≈ 0,79 T.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
    "question": "Nguyên lý hoạt động của máy cyclotron dùng để tăng tốc hạt mang điện như hình bên. Hai hộp rỗng I, II hình chữ D làm bằng đồng lá, hở ở phía cạnh thẳng, rất gần nhau, gọi là hai cực D. Giữa hai cạnh thẳng của hai cực có một điện trường, có thể đảo chiều nhờ dòng điện xoay chiều. Hai cực D đặt trong một từ trường độ lớn cảm ứng từ B (vách bằng đồng sẽ ngăn không cho điện trường xuyên vào hộp), có hướng vuông góc với mặt phẳng hình vẽ. Giả sử lúc đầu có một proton xuất phát từ một điểm rất gần với tâm S của máy cyclotron và đi vào hộp I đang mang điện âm. Lúc này, lực từ xuất hiện và làm cho proton chuyển động theo quỹ đạo nửa đường tròn trong hộp I. Sau đó, khi proton quay lại cạnh thẳng của hộp I thì nguồn điện đổi chiều, điện trường sẽ tăng tốc cho proton, proton đi vào hộp II<br>và lực từ lại làm nhiệm vụ như trên, nhưng do vận tốc của proton đã tăng nên bán kính của nửa đường tròn quỹ đạo lúc này lớn hơn trước. Người ta đã chứng minh được rằng, thời gian chuyển động của proton bên trong các hộp luôn không đổi, vì vậy chỉ cần đặt nguồn điện xoay chiều có chu kỳ bằng hai lần thời gian chuyển động của proton trong các hộp D thì proton sẽ được tăng tốc nhiều lần và thu được vận tốc lớn. Đến mép ngoài hộp D, proton được phóng ra ngoài như hình vẽ. Theo tính toán, bán kính quỹ đạo R của proton và tần số dao động $f_{dd}$ của dòng điện xoay chiều thỏa mãn các công thức:  $R=\\frac{mv}{Bq}$ và qB = 2πm$f_{dd}$ trong đó m, q, v lần lượt là khối lượng, điện tích, tốc độ của proton. Cho biết m = 1,67.$10^{-27}$ kg; q = 1,6.$10^{-19}$ C. Một máy cyclotron hoạt động với $f_{dd}$ = 12 MHz và bán kính quỹ đạo của proton lúc vừa ra khỏi hộp D là 53 cm.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047213669-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Bán kính chuyển động của proton là không đổi.",
@@ -28,7 +32,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Từ $R=\\dfrac{mv}{Bq}$, tốc độ tăng sau mỗi lần qua khe nên bán kính tăng dần, quỹ đạo là đường xoắn mở rộng chứ không phải đường tròn bán kính không đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lực từ luôn vuông góc với vận tốc nên không sinh công; proton được tăng tốc nhờ lực điện của điện trường giữa hai cực D, chứ không phải lực từ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $B=\\dfrac{2\\pi mf_{dd}}{q}=\\dfrac{2\\pi\\cdot1{,}67.10^{-27}\\cdot12.10^6}{1{,}6.10^{-19}}\\approx0{,}79$ T, chứ không phải 0,5 T.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047213835-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v=\\dfrac{RqB}{m}=2\\pi Rf_{dd}=2\\pi\\cdot0{,}53\\cdot12.10^6\\approx4{,}0.10^7$ m/s; $W_{\\text{đ}}=\\dfrac12mv^2=\\dfrac12\\cdot1{,}67.10^{-27}\\cdot(4{,}0.10^7)^2\\approx1{,}33.10^{-12}$ J $\\approx8{,}3$ MeV.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Từ $R=\\dfrac{mv}{Bq}$, tốc độ tăng sau mỗi lần qua khe nên bán kính tăng dần, quỹ đạo là đường xoắn mở rộng chứ không phải đường tròn bán kính không đổi.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lực từ luôn vuông góc với vận tốc nên không sinh công; proton được tăng tốc nhờ lực điện của điện trường giữa hai cực D, chứ không phải lực từ.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $B=\\dfrac{2\\pi mf_{dd}}{q}=\\dfrac{2\\pi\\cdot1{,}67.10^{-27}\\cdot12.10^6}{1{,}6.10^{-19}}\\approx0{,}79$ T, chứ không phải 0,5 T.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047213835-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">d) Đúng. $v=\\dfrac{RqB}{m}=2\\pi Rf_{dd}=2\\pi\\cdot0{,}53\\cdot12.10^6\\approx4{,}0.10^7$ m/s; $W_{\\text{đ}}=\\dfrac12mv^2=\\dfrac12\\cdot1{,}67.10^{-27}\\cdot(4{,}0.10^7)^2\\approx1{,}33.10^{-12}$ J $\\approx8{,}3$ MeV.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -57,6 +62,11 @@
   ],
   "ly_do": "Ý a) hỏi ưu điểm y khoa 'không xâm lấn' — ngoài chương trình Vật lí; thay bằng ý khái niệm lực từ lên ion dương và âm ngược chiều (Đúng); c), d) tính lại đúng (0,2 m/s, 76 mL/s).",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Lực từ. Cảm ứng từ",
+   "question": "Trong y học, để chẩn đoán các bệnh lý về mạch máu như: phát hiện tắc nghẽn hoặc hẹp động mạch, người ta sử dụng máy đo lưu lượng máu điện từ (Electromagnetic Blood Flowmeter). Cấu tạo của máy gồm hai thành phần chính: cuộn dây tạo ra từ trường đều vuông góc với dòng chảy của mạch máu; hai điện cực được gắn ở hai vị trí tiếp xúc với mô xung quanh<br>mạch máu để đo hiệu điện thế cảm ứng. Trong máu chứa nhiều ion và các hạt tích điện, nên khi máu chảy, các ion này di chuyển trong từ trường đều chịu tác dụng của lực từ có độ lớn  $F=|q|\\cdot v\\cdot B$  , có phương vuông góc với cảm ứng từ  $\\vec{B}$  và với vận tốc  $v$  của các hạt. Lực này làm cho các hạt điện tích dương và âm bị lệch về hai phía đối diện của mạch máu. Điều này tạo ra một hiệu điện thế cảm ứng giữa hai điện cực đặt tại thành mạch<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045752217-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Lực từ tác dụng lên các ion dương và các ion âm chuyển động cùng chiều trong mạch máu có chiều ngược nhau.",
@@ -76,6 +86,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Với cùng $\\vec v$ và $\\vec B$, lực từ $F=|q|vB$ có chiều phụ thuộc dấu điện tích nên ion dương và ion âm bị đẩy về hai phía đối diện của thành mạch.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Lực từ vuông góc với vận tốc nên không sinh công, chỉ làm lệch hướng; tốc độ các hạt không đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khi ổn định, lực điện cân bằng lực từ: $|q|\\dfrac{U}{d}=|q|vB$ nên $v=\\dfrac{U}{Bd}=\\dfrac{0{,}22.10^{-3}}{0{,}05\\cdot0{,}022}=0{,}2$ m/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Lưu lượng $Q=Sv=\\pi\\dfrac{d^2}{4}v=\\pi\\cdot\\dfrac{(0{,}022)^2}{4}\\cdot0{,}2\\approx7{,}6.10^{-5}$ m³/s $=76$ mL/s.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Nhầm lực từ làm tăng tốc; lực từ vuông góc vận tốc nên không sinh công."
    }

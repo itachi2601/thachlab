@@ -179,14 +179,20 @@
   ],
   "ly_do": "Nhiễu “$11{,}02$ MeV” (cả toả lẫn thu) không ứng với lỗi tính nào; thay bằng lỗi quên nhân $931$ MeV/u ($0{,}0194$).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 3,
    "options": [
     "Tỏa $0{,}0194$ MeV.",
     "Thu $0{,}0194$ MeV.",
     "Thu $18{,}06$ MeV.",
     "Tỏa $18{,}06$ MeV."
    ],
-   "answer": 3,
+   "question": "<p>Cho phản ứng hạt nhân $T+D\\to \\alpha +n.$ Cho biết $m_{T}=3,016 u,m_{D}=2,0136 u,m_{\\alpha }=4,0015 u,m_{n}=1,0087 u,1 u=931 MeV/c^{2}.$ Phản ứng trên tỏa hay thu bao nhiêu năng lượng?</p>",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng toả năng lượng khi tổng khối lượng trước lớn hơn tổng khối lượng sau: $\\Delta E=(m_T+m_D-m_\\alpha-m_n)c^2$, với $1\\ u=931\\ MeV/c^2$.</p><p class=\"text-base leading-relaxed my-2\">$m_T+m_D-m_\\alpha-m_n=3{,}016+2{,}0136-4{,}0015-1{,}0087=0{,}0194\\ u$</p><p class=\"text-base leading-relaxed my-2\">$\\Delta E=0{,}0194\\cdot931\\approx18{,}06$ MeV $\\gt0$ nên phản ứng toả năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}0194$ là độ hụt khối tính bằng u; quên nhân $931$ MeV/u để đổi ra năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: “Thu” là sai dấu: tổng khối lượng trước ($5{,}0296\\ u$) lớn hơn sau ($5{,}0102\\ u$) nên phản ứng toả chứ không thu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Quên nhân 931 MeV/u: 0,0194 là độ hụt khối (u), chưa phải năng lượng.",
     "B": "Vừa quên đổi u ra MeV vừa sai dấu: khối lượng trước lớn hơn sau nên toả.",
@@ -208,14 +214,20 @@
   ],
   "ly_do": "Nhiễu $31{,}16$, $34{,}14$, $23{,}65$ ngày là số bịa (lời giải phải “kiểm số”); thay bằng kết quả của lỗi bỏ hiệu suất, nhầm phần hao phí, quên đổi giờ ra ngày.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 2,
    "options": [
     "94,88 ngày.",
     "56,93 ngày.",
     "37,96 ngày.",
     "910,8 ngày."
    ],
-   "answer": 2,
+   "question": "<p>Trong phản ứng phân hạch hạt nhân $_{92}^{235}U$, năng lượng trung bình toả ra khi phân hạch một hạt nhân là $200 MeV.$ Một nhà máy điện hạt nhân có công suất $5 MW$ dùng nguyên liệu phân hạch $_{92}^{235}U$ với hiệu suất $40\\%.$ Cho biết Avogadro $N_{A}=6,02.10^{23} mol^{-1}.$ Nếu có $500 gam$ nguyên liệu $_{92}^{235}U$ thì nhà máy sẽ hoạt động được trong</p>",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng có ích bằng hiệu suất nhân năng lượng phân hạch toàn phần; thời gian hoạt động $t=\\dfrac{A_{ci}}{P}$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{500}{235}\\cdot6{,}02\\cdot10^{23}\\approx1{,}281\\cdot10^{24}$ hạt; mỗi phân hạch $200\\ MeV=3{,}2\\cdot10^{-11}\\ J$</p><p class=\"text-base leading-relaxed my-2\">$A_{ci}=0{,}4\\cdot1{,}281\\cdot10^{24}\\cdot3{,}2\\cdot10^{-11}\\approx1{,}64\\cdot10^{13}\\ J$</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{1{,}64\\cdot10^{13}}{5\\cdot10^{6}}=3{,}28\\cdot10^{6}\\ s$, đổi ra ngày: $\\dfrac{3{,}28\\cdot10^{6}}{86400}\\approx37{,}96$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $94{,}88$ ngày là kết quả khi bỏ qua hiệu suất $40\\%$ (coi toàn bộ năng lượng phân hạch thành điện năng).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $56{,}93$ ngày là kết quả khi nhân với $60\\%$, nhầm phần hao phí thành phần có ích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $910{,}8$ là số giờ (chia cho $3600$), chưa đổi ra ngày.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Bỏ qua hiệu suất 40%, coi toàn bộ năng lượng phân hạch thành điện năng.",
     "B": "Nhân với 60%, nhầm phần hao phí thành phần có ích.",

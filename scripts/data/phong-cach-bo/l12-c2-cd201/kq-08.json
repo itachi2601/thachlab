@@ -24,14 +24,20 @@
   ],
   "ly_do": "Nhiễu A, C, D (59 342; 52 493; 54 239 J) là hoán vị chữ số của 53 942, không ứng với lỗi nào; lời giải còn dòng meta \"đề in mất kí hiệu độ\". Thay bằng lỗi thật (thiếu giai đoạn, lấy Δt = 100 K).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "7942 J.",
     "46 000 J.",
     "53 942 J.",
     "54 360 J."
    ],
-   "answer": 2,
+   "question": "Một lượng nước khối lượng 20 g ở nhiệt độ 5 °C. Cho biết nhiệt dung riêng và nhiệt hoá hơi riêng của nước lần lượt là  $4180 J/kg.K$  và  $L=2,3.10^6$  J/kg. Nước hoá hơi ở 100 °C, nhiệt lượng cần thiết cần cung cấp để chuyển lượng nước đó hoá hơi hoàn toàn thành hơi nước ở 100 °C là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước ở 5 °C nên phải qua hai giai đoạn: đun nóng đến điểm sôi (dùng nhiệt dung riêng) rồi hoá hơi hoàn toàn ở nhiệt độ không đổi (dùng nhiệt hoá hơi riêng): $Q=Q_1+Q_2$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m=20\\ \\text{g}=0{,}02\\ \\text{kg}$; $\\Delta t=100-5=95\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=mc\\Delta t=0{,}02\\cdot4180\\cdot95=7942$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q_2=mL=0{,}02\\cdot2{,}3\\cdot10^6=46\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=7942+46\\,000=53\\,942$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 7942 J chỉ là phần đun nóng, thiếu hoá hơi; 46 000 J chỉ là phần hoá hơi, thiếu đun nóng; 54 360 J do lấy $\\Delta t=100$ K, bỏ qua nhiệt độ đầu 5 °C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính giai đoạn đun nóng $mc\\Delta t$, thiếu nhiệt hoá hơi.",
     "B": "Chỉ tính nhiệt hoá hơi $mL$, thiếu giai đoạn đun nóng.",
@@ -47,7 +53,14 @@
   ],
   "ly_do": "Đề chỉ nói \"đun 40 phích nước\" và nước máy 20 °C nhưng không cho nhiệt độ cuối; đáp số 96,7 chỉ đúng khi đun sôi (Δt = 80 K) — thêm \"đun sôi\" vào đề (tính lại: 1866,4 kg; 248,85 và 193,55 kW.h; tiết kiệm ≈ 96,7 nghìn đồng, đáp số giữ nguyên).",
   "moi": {
-   "question": "Giá điện trung bình của trường học là 1 748 đồng/(kW.h) đã tính cả hao phí. Bếp của nhà trường sử dụng là bếp điện với hiệu suất 70% và mỗi ngày cần đun sôi 40 phích nước (bình thuỷ) (mỗi phích có thể tích 1,8 lít) để sử dụng trong trường. Nhà trường dự định mua ấm điện với hiệu suất 90% để đun nước thì mỗi tháng nhà trường sẽ tiết kiệm được bao nhiêu tiền điện (tính theo đơn vị nghìn đồng và làm tròn đến hàng phần chục)? Biết rằng trung bình mỗi tháng nhà trường hoạt động 26 ngày và coi như nhiệt độ nước máy luôn bằng 20 °C. Khối lượng riêng của nước là 997 kg/m<sup>3</sup>; nhiệt dung riêng của nước là 4200 J/(kg.K)."
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "96,7",
+   "question": "Giá điện trung bình của trường học là 1 748 đồng/(kW.h) đã tính cả hao phí. Bếp của nhà trường sử dụng là bếp điện với hiệu suất 70% và mỗi ngày cần đun sôi 40 phích nước (bình thuỷ) (mỗi phích có thể tích 1,8 lít) để sử dụng trong trường. Nhà trường dự định mua ấm điện với hiệu suất 90% để đun nước thì mỗi tháng nhà trường sẽ tiết kiệm được bao nhiêu tiền điện (tính theo đơn vị nghìn đồng và làm tròn đến hàng phần chục)? Biết rằng trung bình mỗi tháng nhà trường hoạt động 26 ngày và coi như nhiệt độ nước máy luôn bằng 20 °C. Khối lượng riêng của nước là 997 kg/m<sup>3</sup>; nhiệt dung riêng của nước là 4200 J/(kg.K).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng có ích để đun sôi nước như nhau với hai thiết bị: $Q=mc\\Delta t$ (nước sôi ở 100 °C); điện năng tiêu thụ $A=\\dfrac{Q}{H}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước một tháng: $m=26\\cdot D\\cdot V=26\\cdot997\\cdot40\\cdot1{,}8\\cdot10^{-3}\\approx1866{,}4$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=mc\\Delta t=1866{,}4\\cdot4200\\cdot(100-20)\\approx6{,}271\\cdot10^{8}$ J.</p><p class=\"text-base leading-relaxed my-2\">Bếp điện: $A_1=\\dfrac{Q}{0{,}7}\\approx8{,}959\\cdot10^{8}$ J $\\approx248{,}85$ kW.h.</p><p class=\"text-base leading-relaxed my-2\">Ấm điện: $A_2=\\dfrac{Q}{0{,}9}\\approx6{,}968\\cdot10^{8}$ J $\\approx193{,}55$ kW.h.</p><p class=\"text-base leading-relaxed my-2\">Tiền tiết kiệm: $1748\\cdot(248{,}85-193{,}55)\\approx96\\,665$ đồng $\\approx96{,}7$ nghìn đồng.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 96,7 nghìn đồng.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -209,14 +222,20 @@
   ],
   "ly_do": "Đáp số 708,8 kJ đúng, nhiễu là lỗi thật (chỉ ấm, chỉ nước, trừ thay cộng); sửa lỗi gõ \"Âm nhôm\" và chuẩn hoá định dạng 4 phương án (thiếu dấu chấm ở D).",
   "moi": {
-   "question": "Ấm nhôm khối lượng 500 g đựng 2 kg nước ở  $20^{^{\\circ}}C$ . Biết nhiệt dung riêng của nước và nhôm lần lượt là  $4200 J/kg$ .K và  $920 J/kg$ .K. Nhiệt lượng cần cung cấp để nước đạt đến nhiệt độ sôi  $100^{^{\\circ}}C$  khi áp suất ở điều kiện tiêu chuẩn là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
    "options": [
     "36,8 kJ.",
     "708,8 kJ.",
     "672 kJ.",
     "635,2 kJ."
    ],
-   "answer": 1
+   "question": "Ấm nhôm khối lượng 500 g đựng 2 kg nước ở  $20^{^{\\circ}}C$ . Biết nhiệt dung riêng của nước và nhôm lần lượt là  $4200 J/kg$ .K và  $920 J/kg$ .K. Nhiệt lượng cần cung cấp để nước đạt đến nhiệt độ sôi  $100^{^{\\circ}}C$  khi áp suất ở điều kiện tiêu chuẩn là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để cả ấm nhôm và nước cùng tăng nhiệt độ từ $20\\,^\\circ\\text{C}$ đến $100\\,^\\circ\\text{C}$ là tổng hai nhiệt lượng thành phần: $Q=(m_{nh}c_{nh}+m_nc_n)\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=100-20=80\\,^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=(0{,}5\\cdot 920+2\\cdot 4200)\\cdot 80=(460+8400)\\cdot 80=708800$ J $=708{,}8$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($36{,}8$ kJ) là $460\\cdot 80$, chỉ tính nhiệt lượng cho ấm nhôm; C ($672$ kJ) là $8400\\cdot 80$, chỉ tính nước; D ($635{,}2$ kJ) là $672-36{,}8$, trừ nhiệt lượng ấm thay vì cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -307,15 +326,20 @@
   ],
   "ly_do": "Đáp số 8,8 kJ đúng nếu nhôm tăng THÊM 5 °C; đề viết \"tăng lên 5 °C\" gây hiểu nhầm thành nhiệt độ cuối và ký hiệu nhiệt dung riêng sai (\"J.Kg−1K−1\") — chuẩn hoá và xoá dòng meta khỏi lời giải.",
   "moi": {
-   "question": "Nhiệt dung riêng của nhôm là $880\\ \\text{J}\\cdot\\text{kg}^{-1}\\cdot\\text{K}^{-1}$. Nhiệt lượng cần cung cấp để 2 kg nhôm tăng thêm 5 °C là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
    "options": [
     "8,8 J.",
     "8,8 kJ.",
     "4,4 J.",
     "4,4 kJ."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để vật tăng nhiệt độ (không đổi trạng thái): $Q=mc\\Delta t$; độ tăng $1\\ ^\\circ\\text{C}$ bằng độ tăng $1\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=2\\cdot 880\\cdot 5=8800\\ \\text{J}=8{,}8\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $8{,}8\\ \\text{J}$ là chưa đổi đơn vị $8800\\ \\text{J}=8{,}8\\ \\text{kJ}$ (nhầm $\\text{kJ}$ thành $\\text{J}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: $4{,}4$ ứng với $880\\cdot 5=4400\\ \\text{J}$, tức quên nhân khối lượng $m=2\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "Nhiệt dung riêng của nhôm là $880\\ \\text{J}\\cdot\\text{kg}^{-1}\\cdot\\text{K}^{-1}$. Nhiệt lượng cần cung cấp để 2 kg nhôm tăng thêm 5 °C là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng cần cung cấp để vật tăng nhiệt độ (không đổi trạng thái): $Q=mc\\Delta t$; độ tăng $1\\ ^\\circ\\text{C}$ bằng độ tăng $1\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=2\\cdot 880\\cdot 5=8800\\ \\text{J}=8{,}8\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $8{,}8\\ \\text{J}$ là chưa đổi đơn vị $8800\\ \\text{J}=8{,}8\\ \\text{kJ}$ (nhầm $\\text{kJ}$ thành $\\text{J}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: $4{,}4$ ứng với $880\\cdot 5=4400\\ \\text{J}$, tức quên nhân khối lượng $m=2\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {

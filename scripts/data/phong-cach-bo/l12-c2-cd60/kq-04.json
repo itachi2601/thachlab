@@ -51,15 +51,20 @@
   ],
   "ly_do": "Nhiễu 712; 414; 1150 là số bịa (không ứng với lỗi tính nào), định dạng đơn vị lộn xộn ('$460 J/kg$ .K.'). Thay bằng ba lỗi điển hình: quên chia m, nhân m thay vì chia, quên chia Δt.",
   "moi": {
-   "question": "Truyền cho một vật đồng chất khối lượng $300$ g nhiệt lượng $6900$ J thì nhiệt độ của vật tăng thêm $50\\ ^\\circ\\text{C}$. Nhiệt dung riêng của chất làm vật là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "138 J/(kg.K).",
     "41,4 J/(kg.K).",
     "460 J/(kg.K).",
     "23 000 J/(kg.K)."
    ],
-   "answer": 2,
+   "question": "Truyền cho một vật đồng chất khối lượng $300$ g nhiệt lượng $6900$ J thì nhiệt độ của vật tăng thêm $50\\ ^\\circ\\text{C}$. Nhiệt dung riêng của chất làm vật là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $Q=mc\\Delta t$ suy ra $c=\\dfrac{Q}{m\\Delta t}$; đổi $300$ g $=0{,}3$ kg.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{6900}{0{,}3\\cdot 50}=460$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $138=\\dfrac{Q}{\\Delta t}$ quên chia cho $m$; $41{,}4=\\dfrac{Qm}{\\Delta t}$ nhân với $m$ thay vì chia; $23\\,000=\\dfrac{Q}{m}$ quên chia cho $\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên chia cho khối lượng: 6900/50 = 138.",
     "B": "Nhân với m thay vì chia: 6900.0,3/50 = 41,4.",
@@ -123,15 +128,20 @@
   ],
   "ly_do": "Đề 4 dòng có chuyện bệnh viện; nhiễu 16,95 và 31,5 là số bịa; lời giải có dòng 'Đề hiểu là'. Rút gọn, đổi nhiễu thành lỗi: chỉ tính hoá hơi, chỉ tính đun nóng, lấy Δt = 100 °C.",
   "moi": {
-   "question": "Một nồi hơi đun $10$ kg nước từ $25\\ ^\\circ\\text{C}$ đến khi hoá hơi hoàn toàn ở $100\\ ^\\circ\\text{C}$. Biết $c=4200$ J/(kg.K) và nhiệt hoá hơi riêng của nước là $L=2{,}26\\cdot10^6$ J/kg. Nhiệt lượng cần thiết cho cả quá trình là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "25,75 MJ.",
     "22,6 MJ.",
     "3,15 MJ.",
     "26,8 MJ."
    ],
-   "answer": 0,
+   "question": "Một nồi hơi đun $10$ kg nước từ $25\\ ^\\circ\\text{C}$ đến khi hoá hơi hoàn toàn ở $100\\ ^\\circ\\text{C}$. Biết $c=4200$ J/(kg.K) và nhiệt hoá hơi riêng của nước là $L=2{,}26\\cdot10^6$ J/kg. Nhiệt lượng cần thiết cho cả quá trình là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Có hai giai đoạn: đun nóng nước từ $25\\ ^\\circ\\text{C}$ lên $100\\ ^\\circ\\text{C}$ ($Q_1=mc\\Delta t$) rồi hoá hơi ở $100\\ ^\\circ\\text{C}$ ($Q_2=mL$).</p><p class=\"text-base leading-relaxed my-2\">$Q_1=10\\cdot4200\\cdot75=3{,}15\\cdot10^6$ J; $Q_2=10\\cdot2{,}26\\cdot10^6=22{,}6\\cdot10^6$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=25{,}75\\cdot10^6$ J $=25{,}75$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $22{,}6$ MJ chỉ có phần hoá hơi; $3{,}15$ MJ chỉ có phần đun nóng; $26{,}8$ MJ do lấy $\\Delta t=100\\ ^\\circ\\text{C}$ thay vì $75\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Quên giai đoạn đun nóng nước.",
     "C": "Quên giai đoạn hoá hơi.",
@@ -149,15 +159,20 @@
   ],
   "ly_do": "Đề ghi nhiệt nóng chảy riêng nước đá '34.10^5 J/kg' (=3,4.10^6), lớn gấp 10 lần giá trị đúng 3,4.10^5 J/kg nên đáp số 14,018 MJ sai vật lí; còn xưng 'Bạn', đề dài. Sửa số liệu, đáp số 1,78 MJ; nhiễu là các lỗi tính cụ thể.",
   "moi": {
-   "question": "Làm tan hoàn toàn $4$ kg nước đá ở $0\\ ^\\circ\\text{C}$ rồi đun nước đó lên $25\\ ^\\circ\\text{C}$. Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot10^5$ J/kg và nhiệt dung riêng của nước là $4180$ J/(kg.K). Nhiệt lượng cần cung cấp là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "1,36 MJ.",
     "1,78 MJ.",
     "0,42 MJ.",
     "14,02 MJ."
    ],
-   "answer": 1,
+   "question": "Làm tan hoàn toàn $4$ kg nước đá ở $0\\ ^\\circ\\text{C}$ rồi đun nước đó lên $25\\ ^\\circ\\text{C}$. Biết nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot10^5$ J/kg và nhiệt dung riêng của nước là $4180$ J/(kg.K). Nhiệt lượng cần cung cấp là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đá ở $0\\ ^\\circ\\text{C}$ phải tan hết rồi nước mới nóng lên: $Q=m\\lambda+mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$Q=4\\cdot3{,}4\\cdot10^5+4\\cdot4180\\cdot25=1{,}36\\cdot10^6+0{,}418\\cdot10^6\\approx1{,}78\\cdot10^6$ J $=1{,}78$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}36$ MJ chỉ có phần làm tan đá; $0{,}42$ MJ chỉ có phần đun nóng; $14{,}02$ MJ do nhầm $\\lambda=3{,}4\\cdot10^6$ J/kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên phần đun nước từ 0 lên 25 °C.",
     "C": "Quên phần làm tan đá.",
@@ -167,12 +182,12 @@
  },
  {
   "id": 672884,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B3",
    "B11"
   ],
-  "ly_do": "Bối cảnh bia (đồ uống có cồn) không phù hợp đề cho học sinh và dài dòng; đổi sang nước trái cây, giữ số liệu nên đáp số 11,5 không đổi (đã tự giải: 934t = 10710,4). [Dò lần 2: đổi bối cảnh bia → nước trái cây; gần trùng 615837 (cùng đáp số 11,5).]",
+  "ly_do": "Bối cảnh bia (đồ uống có cồn) không phù hợp đề cho học sinh và dài dòng; đổi sang nước trái cây, giữ số liệu nên đáp số 11,5 không đổi (đã tự giải: 934t = 10710,4). [Dò lần 2: đổi bối cảnh bia → nước trái cây; gần trùng 615837 (cùng đáp số 11,5).] · 2026-12-06 giải lại: giữ nguyên",
   "moi": {
    "question": "Rót $200$ g nước trái cây ở $32\\ ^\\circ\\text{C}$ vào cốc, rồi thả vào cốc $40$ g nước đá ở $-2{,}8\\ ^\\circ\\text{C}$. Biết nhiệt dung riêng của nước trái cây là $3830$ J/(kg.K), của nước đá là $1800$ J/(kg.K), của nước là $4200$ J/(kg.K); nhiệt nóng chảy riêng của nước đá là $3{,}4\\cdot10^5$ J/kg. Bỏ qua trao đổi nhiệt với môi trường và cốc. Sau khi nước đá tan hết, nhiệt độ của cốc nước trái cây là bao nhiêu độ C (làm tròn đến chữ số hàng phần mười)?",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá thu nhiệt để tăng lên $0^\\circ\\text{C}$, nóng chảy, rồi nước đá tan nóng lên $t$; nước trái cây toả nhiệt: $Q_{thu}=Q_{toả}$.</p><p class=\"text-base leading-relaxed my-2\">$m_dc_d\\cdot 2{,}8+m_d\\lambda+m_dc_n t=m_tc_b(32-t)$ với $m_d=0{,}04\\ kg$, $m_t=0{,}2\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">$0{,}04\\cdot 1800\\cdot 2{,}8+0{,}04\\cdot 3{,}4\\cdot 10^5+0{,}04\\cdot 4200\\,t=0{,}2\\cdot 3830\\,(32-t)$ </p><p class=\"text-base leading-relaxed my-2\">Thay số: $201{,}6+13600+168t=24512-766t$ nên $934t=10710{,}4$ nên $t\\approx 11{,}5^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $11{,}5$.</p>"
@@ -232,15 +247,20 @@
   ],
   "ly_do": "Câu 'phụ thuộc vào nhiệt độ hiện tại' vs 'thể hiện tại' gây tranh cãi, lời giải mâu thuẫn đáp án (nói phụ thuộc nhiệt độ nhưng chọn 'thể'), phương án C diễn đạt gượng. Viết lại thành hiểu lầm kinh điển: c không phụ thuộc m, Q, Δt.",
   "moi": {
-   "question": "Nhiệt dung riêng của một chất (không có chuyển thể) phụ thuộc vào",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "khối lượng của chất đó.",
     "nhiệt lượng cung cấp cho chất đó.",
     "bản chất và thể của chất đó.",
     "độ tăng nhiệt độ của chất đó."
    ],
-   "answer": 2,
+   "question": "Nhiệt dung riêng của một chất (không có chuyển thể) phụ thuộc vào",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{Q}{m\\Delta t}$ là đại lượng đặc trưng cho bản chất của chất và thể (rắn, lỏng, khí) của nó.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $m$, $Q$ và $\\Delta t$ chỉ là các đại lượng trong công thức; nếu tăng $m$ hoặc $Q$ thì $\\Delta t$ thay đổi theo sao cho $c$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Hiểu lầm: c tính cho 1 kg nên không phụ thuộc khối lượng.",
     "B": "Q tăng thì Δt tăng theo, thương số c không đổi.",
@@ -304,15 +324,20 @@
   ],
   "ly_do": "Nhiễu 2500 và 130 là số bịa (130 là chì), 4200 là nước; đơn vị lộn xộn. Thay bằng ba lỗi tính: quên chia m, nhân m thay vì chia, quên chia Δt.",
   "moi": {
-   "question": "Khối đồng có khối lượng $2$ kg nhận nhiệt lượng $7600$ J thì tăng thêm $10\\ ^\\circ\\text{C}$. Nhiệt dung riêng của đồng là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 2,
    "options": [
     "760 J/(kg.K).",
     "1520 J/(kg.K).",
     "380 J/(kg.K).",
     "3800 J/(kg.K)."
    ],
-   "answer": 2,
+   "question": "Khối đồng có khối lượng $2$ kg nhận nhiệt lượng $7600$ J thì tăng thêm $10\\ ^\\circ\\text{C}$. Nhiệt dung riêng của đồng là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $Q=mc\\Delta t$ suy ra $c=\\dfrac{Q}{m\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{7600}{2\\cdot10}=380$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $760=\\dfrac{Q}{\\Delta t}$ quên chia cho $m$; $1520=\\dfrac{Qm}{\\Delta t}$ nhân với $m$; $3800=\\dfrac{Q}{m}$ quên chia cho $\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên chia cho khối lượng: 7600/10 = 760.",
     "B": "Nhân với m thay vì chia: 7600.2/10 = 1520.",
@@ -329,9 +354,14 @@
   ],
   "ly_do": "Số liệu cho c sắt = 4348 J/(kg.K) (gấp ~10 lần giá trị thật 460, lớn hơn cả nước). Giảm công suất xuống 50 W, đáp số 435 (50.240/(1,2.23) = 434,8).",
   "moi": {
-   "question": "Một khay sắt khối lượng $1{,}2$ kg được cách điện và làm nóng bằng máy sưởi $50$ W trong $4$ phút. Nhiệt độ của khay tăng từ $22\\ ^\\circ\\text{C}$ đến $45\\ ^\\circ\\text{C}$. Bỏ qua mất mát nhiệt ra môi trường. Nhiệt dung riêng của sắt bằng bao nhiêu J/(kg.K) (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
    "answer": "435",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt thì toàn bộ điện năng làm nóng khay: $Pt=mc\\Delta t$ nên $c=\\dfrac{Pt}{m\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$Pt=50\\cdot240=12\\,000$ J; $\\Delta t=45-22=23\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{12\\,000}{1{,}2\\cdot23}\\approx434{,}8\\approx435$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $435$ J/(kg.K).</p>"
+   "question": "Một khay sắt khối lượng $1{,}2$ kg được cách điện và làm nóng bằng máy sưởi $50$ W trong $4$ phút. Nhiệt độ của khay tăng từ $22\\ ^\\circ\\text{C}$ đến $45\\ ^\\circ\\text{C}$. Bỏ qua mất mát nhiệt ra môi trường. Nhiệt dung riêng của sắt bằng bao nhiêu J/(kg.K) (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất mát nhiệt thì toàn bộ điện năng làm nóng khay: $Pt=mc\\Delta t$ nên $c=\\dfrac{Pt}{m\\Delta t}$.</p><p class=\"text-base leading-relaxed my-2\">$Pt=50\\cdot240=12\\,000$ J; $\\Delta t=45-22=23\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{12\\,000}{1{,}2\\cdot23}\\approx434{,}8\\approx435$ J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $435$ J/(kg.K).</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -343,14 +373,20 @@
   ],
   "ly_do": "Phương án viết lộn xộn (có $…$, có chữ thường) và lời giải có hai dòng kết luận lặp, không nói vì sao loại J/kg, J/°C, J/K.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 0,
    "options": [
     "J/(kg.K).",
     "J/kg.",
     "J/°C.",
     "J/K."
    ],
-   "answer": 0,
+   "question": "Trong hệ đơn vị SI, đơn vị của nhiệt dung riêng là:",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$c=\\dfrac{Q}{m\\Delta T}$ với $Q$ đo bằng J, $m$ bằng kg, $\\Delta T$ bằng K nên đơn vị của $c$ là J/(kg.K).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: J/kg là đơn vị của nhiệt nóng chảy riêng hay nhiệt hóa hơi riêng; J/°C và J/K là đơn vị nhiệt dung của cả vật, chưa chia cho khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "J/kg là đơn vị của nhiệt nóng chảy riêng, nhiệt hóa hơi riêng.",
     "C": "J/°C là nhiệt dung của cả vật, chưa quy về 1 kg.",
@@ -395,14 +431,20 @@
   ],
   "ly_do": "Đáp án B dài nhất rõ rệt; cân lại độ dài và cấu trúc bốn phương án; lời giải thêm 'Sai vì…' và sửa lỗi 'vị vậy'. Hình xem được, là sơ đồ động cơ, khớp đề.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 1,
    "options": [
     "nước có nhiệt dung riêng nhỏ nên nhiệt truyền từ máy sang nước nhanh hơn.",
     "nước có nhiệt dung riêng lớn nên hấp thụ nhiều nhiệt mà nhiệt độ tăng ít.",
     "nước có khối lượng riêng lớn nhất trong các chất lỏng nên dễ tìm.",
     "nước có nhiệt nóng chảy riêng lớn nên chất làm mát không bị đóng băng."
    ],
-   "answer": 1,
+   "question": "Trong các hệ thống làm mát của động cơ ô tô, người ta thường sử dụng nước để làm mát máy. Nguyên nhân chính là do<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047256316-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước có nhiệt dung riêng lớn (khoảng $4200$ J/(kg.K)) nên với cùng độ tăng nhiệt độ nó hấp thụ được nhiều nhiệt lượng từ động cơ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt dung riêng nhỏ làm nước nóng nhanh chứ không giúp làm mát; khối lượng riêng lớn nhất không phải lý do chọn chất làm mát; nhiệt nóng chảy riêng không liên quan việc hấp thụ nhiệt khi nóng lên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt dung riêng nhỏ thì nóng lên nhanh, hấp thụ ít nhiệt.",
     "C": "Khối lượng riêng không quyết định khả năng tải nhiệt.",
@@ -425,15 +467,20 @@
   ],
   "ly_do": "Phương án đúng ghi '1 C' (thiếu độ), trộn K và C với phương án A; thống nhất dùng K và thêm 'Sai vì' vào lời giải.",
   "moi": {
-   "question": "Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp để $1$ kg chất đó",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hoá hơi riêng",
+   "answer": 3,
    "options": [
     "giảm nhiệt độ đi 1 K.",
     "hóa hơi hoàn toàn ở nhiệt độ sôi.",
     "nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
     "tăng nhiệt độ thêm 1 K."
    ],
-   "answer": 3,
+   "question": "Nhiệt dung riêng của một chất là nhiệt lượng cần cung cấp để $1$ kg chất đó",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng là nhiệt lượng cần cung cấp để $1$ kg chất tăng nhiệt độ thêm $1$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 'hóa hơi' và 'nóng chảy hoàn toàn' là định nghĩa nhiệt hóa hơi riêng và nhiệt nóng chảy riêng; 'giảm nhiệt độ' là quá trình toả nhiệt, không phải nhiệt lượng cần cung cấp.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Giảm nhiệt độ là toả nhiệt, không phải cung cấp nhiệt.",
     "B": "Đó là nhiệt hóa hơi riêng.",

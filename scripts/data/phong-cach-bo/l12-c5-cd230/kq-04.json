@@ -232,15 +232,20 @@
   ],
   "ly_do": "Phương án D (H₀ = He^{λt}) tương đương đáp án A nên câu có hai phương án đúng; B 'e^{λ/t}' bịa; phương án gõ lẫn chữ thường và $…$. Thay bằng sai dấu, nhầm số hạt đã phân rã, sai thứ nguyên.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $H_0$ là độ phóng xạ của một lượng chất ở thời điểm $t=0$ và $\\lambda$ là hằng số phóng xạ của nó. Độ phóng xạ của lượng chất ở thời điểm $t$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 0,
    "options": [
     "$H=H_0e^{-\\lambda t}$.",
     "$H=H_0e^{\\lambda t}$.",
     "$H=H_0\\left(1-e^{-\\lambda t}\\right)$.",
     "$H=H_0e^{-t/\\lambda}$."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $H_0$ là độ phóng xạ của một lượng chất ở thời điểm $t=0$ và $\\lambda$ là hằng số phóng xạ của nó. Độ phóng xạ của lượng chất ở thời điểm $t$ là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ phóng xạ tỉ lệ với số hạt nhân còn lại ($H=\\lambda N$), mà $N=N_0e^{-\\lambda t}$ nên $H=H_0e^{-\\lambda t}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B sai dấu số mũ, cho $H$ tăng theo thời gian; C là dạng của số hạt nhân đã phân rã, không phải độ phóng xạ còn lại; D sai thứ nguyên vì $\\dfrac{t}{\\lambda}$ có đơn vị s<sup>2</sup>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Sai dấu số mũ nên độ phóng xạ tăng theo thời gian.",
     "C": "Nhầm với số hạt nhân đã phân rã $\\Delta N=N_0(1-e^{-\\lambda t})$.",
@@ -286,14 +291,20 @@
   ],
   "ly_do": "Nhiễu 3,8; 12,3; 0,18 ngày không ứng lỗi nào; thay bằng coi giảm 8 lần là 8 chu kì (51,8), dùng ln (199), nhân thay chia (1242).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
    "options": [
     "51,8 ngày.",
     "199 ngày.",
     "138 ngày.",
     "1242 ngày."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất phóng xạ α có chu kì bán rã T. Khảo sát một mẫu chất phóng xạ này ta thấy: ở lần đo thứ nhất, trong 1 phút mẫu chất phóng xạ này phát ra 8n hạt α. Sau 414 ngày kể từ lần đo thứ nhất, trong 1 phút mẫu chất phóng xạ chỉ phát ra n hạt α. Giá trị của T là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt $\\alpha$ phát ra trong 1 phút tỉ lệ với độ phóng xạ, mà $H=H_0.2^{-t/T}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{8n}{n}=2^{\\frac{414}{T}}=8=2^3$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\dfrac{414}{3}=138$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A coi giảm 8 lần là trải qua 8 chu kì ($\\dfrac{414}{8}\\approx51{,}8$ ngày); B dùng $\\ln8$ thay cho $\\log_28$ ($\\dfrac{414}{\\ln8}\\approx199$ ngày); D nhân thay vì chia ($414.3=1242$ ngày).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi giảm 8 lần là trải qua 8 chu kì bán rã.",
     "B": "Dùng $\\ln8$ thay cho $\\log_2 8$.",
@@ -329,14 +340,20 @@
   ],
   "ly_do": "Nhiễu 96, 101, 102 ngày bịa và sát nhau; thay bằng bỏ qua tỉ lệ số khối (253), coi 0,72 g là Po còn lại (65), dùng ln (183).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 2,
    "options": [
     "253 ngày.",
     "65 ngày.",
     "264 ngày.",
     "183 ngày."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ban đầu có một mẫu $^{210}$Po nguyên chất khối lượng 1 g sau một thời gian nó phóng xạ α và chuyển thành hạt nhân $^{206}$Pb với khối lượng là 0,72 g. Biết chu kì bán rã Po là 138 ngày. Tuổi mẫu chất trên là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi hạt nhân Po phân rã tạo một hạt nhân Pb nên số mol Pb tạo thành bằng số mol Po đã phân rã: $n_{Pb}=n_0\\left(1-2^{-t/T}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{0{,}72}{206}=\\dfrac{1}{210}\\left(1-2^{-t/T}\\right)$ nên $2^{-t/T}\\approx0{,}266$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=138.\\log_2\\dfrac{1}{0{,}266}\\approx264$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua khác biệt số khối, coi 0,72 là phần khối lượng Po đã phân rã; B coi 0,72 g là khối lượng Po còn lại; D dùng $\\ln$ thay cho $\\log_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ qua số khối 206 và 210, coi 72% Po đã phân rã.",
     "B": "Coi 0,72 g là khối lượng Po còn lại.",
@@ -354,15 +371,20 @@
   ],
   "ly_do": "Đề dài 6 dòng kể lại nguyên lý C-14 (thừa với Phần I), có ký tự hỏng β^{} và 'cồ vật'; nhiễu 8700 năm bịa. Rút gọn đề; nhiễu thành dùng lg, dùng ln, chia thay nhân.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một mảnh gỗ của cổ vật có số phân rã của $^{14}$C trong 1 giờ là 497. Một mảnh gỗ cùng khối lượng của cây cùng loại vừa mới chặt có số phân rã của $^{14}$C trong 1 giờ là 921. Biết chu kì bán rã của $^{14}$C là 5730 năm. Tuổi của cổ vật là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Độ phóng xạ và bài toán xác định tuổi",
+   "answer": 0,
    "options": [
     "5100 năm.",
     "1540 năm.",
     "3530 năm.",
     "6440 năm."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một mảnh gỗ của cổ vật có số phân rã của $^{14}$C trong 1 giờ là 497. Một mảnh gỗ cùng khối lượng của cây cùng loại vừa mới chặt có số phân rã của $^{14}$C trong 1 giờ là 921. Biết chu kì bán rã của $^{14}$C là 5730 năm. Tuổi của cổ vật là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số phân rã trong 1 giờ tỉ lệ với độ phóng xạ, mà $H=H_0.2^{-t/T}$; mảnh gỗ mới chặt cùng khối lượng cho $H_0$.</p><p class=\"text-base leading-relaxed my-2\">$2^{t/T}=\\dfrac{921}{497}\\approx1{,}853$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=5730.\\log_2 1{,}853\\approx5100$ năm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B dùng $\\lg$ thay cho $\\log_2$; C dùng $\\ln$ thay cho $\\log_2$; D chia $T$ cho $\\log_2 1{,}853$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng $\\lg$ thay cho $\\log_2$.",
     "C": "Dùng $\\ln$ thay cho $\\log_2$.",

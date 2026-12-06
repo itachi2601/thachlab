@@ -48,7 +48,11 @@
   ],
   "ly_do": "Ý d tính ra $B_T\\approx3{,}49.10^{-5}$ T mà đề cho 3,50.10⁻⁵ T để làm ý sai — sai/đúng chỉ do làm tròn, không dứt khoát; \"α = 450\" là lỗi gõ 45°.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Cảm ứng từ và đơn vị tesla",
    "question": "Một nhóm học sinh tiến hành thí nghiệm đo độ lớn thành phần nằm ngang của cảm ứng từ Trái Đất. Họ lựa chọn bộ thí nghiệm gồm khung dây tròn đặt trong mặt phẳng thẳng đứng có N vòng dây, kim nam châm đặt ở tâm của khung dây, nguồn điện một chiều cấp điện cho khung dây, ampe kế. Ban đầu chưa có dòng điện, điều chỉnh khung dây sao cho trục nối hai cực của kim nam châm trùng với đường kính của khung dây. Cho dòng điện chạy vào các vòng dây có chiều như hình. Khi đó kim nam châm lệch so với hướng Đông Tây góc $\\alpha$. Trên hình mô tả hướng Đông, Tây, Nam, Bắc địa lý. Biết rằng độ lớn cảm ứng từ do dòng điện trong khung dây tròn tạo ra ở tâm tính theo công thức: $B=2\\pi.10^{-7}\\dfrac{Ni}{R}$ ($R$ là bán kính khung dây, $i$ là cường độ dòng điện trong mỗi vòng dây).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045716499-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Cực từ nam (S) của từ trường Trái Đất nằm về phía cực Bắc địa lý.",
@@ -68,6 +72,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kim nam châm ở tâm khung chịu đồng thời thành phần nằm ngang $\\vec B_T$ của từ trường Trái Đất (hướng Nam – Bắc) và $\\vec B$ của khung dây (vuông góc mặt khung, hướng Đông – Tây); kim nằm theo hợp của hai vectơ.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Cực từ nam của Trái Đất nằm gần cực Bắc địa lí nên kim la bàn có cực Bắc chỉ về phía Bắc địa lí.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Theo quy tắc nắm tay phải với chiều dòng điện trên hình, đường sức qua tâm khung có chiều từ Đông sang Tây, chứ không phải từ Tây sang Đông.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Kim lệch khỏi hướng Đông – Tây góc $\\alpha$ nên $\\tan\\alpha=\\dfrac{B_T}{B}=\\dfrac{B_T R}{2\\pi.10^{-7}Ni}$; với $B_T$, $R$, $N$ không đổi thì $\\tan\\alpha$ tỉ lệ nghịch với $i$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $R=0{,}09$ m, $B=2\\pi.10^{-7}\\cdot\\dfrac{200\\cdot0{,}025}{0{,}09}\\approx3{,}49.10^{-5}$ T; $B_T=B\\tan45^\\circ\\approx3{,}5.10^{-5}$ T, chứ không phải $1{,}75.10^{-5}$ T (lấy nhầm đường kính làm bán kính).</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Nhầm chiều đường sức qua tâm khung; dùng quy tắc nắm tay phải.",
     "3": "Lấy đường kính 18,0 cm làm bán kính nên kết quả giảm một nửa."
@@ -91,15 +96,20 @@
   ],
   "ly_do": "Chữ phủ định \"không đúng\" chưa in đậm; phương án viết hoa đầu dòng, thiếu dấu chấm dù nối tiếp đề bỏ lửng.",
   "moi": {
-   "question": "Điều nào sau đây là <b>không</b> đúng? Cảm ứng từ tại mỗi điểm trong từ trường",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cảm ứng từ và đơn vị tesla",
+   "answer": 3,
    "options": [
     "tiếp tuyến với đường sức từ tại điểm đó.",
     "cùng hướng với hướng của từ trường tại điểm đó.",
     "đặc trưng cho khả năng tác dụng lực từ mạnh hay yếu tại điểm đó.",
     "có phương vuông góc với trục của kim nam châm thử nằm cân bằng tại điểm đó."
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vectơ cảm ứng từ tại mỗi điểm tiếp tuyến với đường sức từ, cùng hướng với từ trường và đặc trưng cho độ mạnh yếu của tác dụng lực từ tại điểm đó, nên A, B, C đúng.</p><p class=\"text-base leading-relaxed my-2\">D sai vì kim nam châm thử nằm cân bằng có trục nằm dọc theo $\\vec B$, chứ không vuông góc với $\\vec B$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Điều nào sau đây là <b>không</b> đúng? Cảm ứng từ tại mỗi điểm trong từ trường",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vectơ cảm ứng từ tại mỗi điểm tiếp tuyến với đường sức từ, cùng hướng với từ trường và đặc trưng cho độ mạnh yếu của tác dụng lực từ tại điểm đó, nên A, B, C đúng.</p><p class=\"text-base leading-relaxed my-2\">D sai vì kim nam châm thử nằm cân bằng có trục nằm dọc theo $\\vec B$, chứ không vuông góc với $\\vec B$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -110,14 +120,20 @@
   ],
   "ly_do": "Đơn vị viết như biến in nghiêng trong $\\frac{}{}$, thiếu dấu chấm cuối; đề có khoảng trắng trước dấu phẩy và dấu hỏi.",
   "moi": {
-   "question": "Trong hệ SI, đơn vị nào sau đây là đơn vị của cảm ứng từ $B$?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cảm ứng từ và đơn vị tesla",
+   "answer": 3,
    "options": [
     "$\\dfrac{\\text{A}\\cdot\\text{m}}{\\text{N}}$.",
     "$\\dfrac{\\text{V}\\cdot\\text{s}}{\\text{m}}$.",
     "$\\dfrac{\\text{m}}{\\text{A}}$.",
     "$\\dfrac{\\text{Wb}}{\\text{m}^2}$."
    ],
-   "answer": 3
+   "question": "Trong hệ SI, đơn vị nào sau đây là đơn vị của cảm ứng từ $B$?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cảm ứng từ $B$ được xác định qua từ thông $\\Phi$ và diện tích $S$ vuông góc với đường sức: $B=\\dfrac{\\Phi}{S}$.</p><p class=\"text-base leading-relaxed my-2\">Đơn vị của từ thông là weber (Wb), đơn vị diện tích là $m^2$. Suy ra đơn vị của $B$ là:</p><p class=\"text-base leading-relaxed my-2\">$[B]=\\dfrac{\\text{Wb}}{\\text{m}^2}=\\text{T}$ (tesla).</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án khác:</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{A.m}{N}$ không phải tesla. $\\dfrac{V.s}{m}$ có thứ nguyên $\\text{T}\\cdot\\text{m}$, không phải tesla. $\\dfrac{m}{A}$ không phải tesla.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của cảm ứng từ là $\\dfrac{\\text{Wb}}{\\text{m}^2}$, đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -199,15 +215,20 @@
   ],
   "ly_do": "Chữ phủ định \"sai\" chưa in đậm; phương án đúng D dài gấp rưỡi các phương án khác, lộ đáp án — rút gọn D, giữ chỗ sai \"từ Bắc sang Nam\".",
   "moi": {
-   "question": "Khi nói về vectơ cảm ứng từ $\\vec B$, phát biểu nào sau đây <b>sai</b>?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cảm ứng từ và đơn vị tesla",
+   "answer": 3,
    "options": [
     "Vectơ $\\vec B$ tại một điểm có phương trùng với tiếp tuyến của đường sức từ tại điểm đó.",
     "Vectơ $\\vec B$ tại một điểm có chiều cùng chiều với đường sức từ đi qua điểm đó.",
     "Độ lớn của $\\vec B$ tại một điểm đặc trưng cho độ mạnh yếu của từ trường tại điểm đó.",
     "Vectơ $\\vec B$ tại một điểm có chiều từ cực Bắc sang cực Nam của kim nam châm thử đặt tại đó."
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">A, B, C đúng: $\\vec B$ tiếp tuyến với đường sức, cùng chiều đường sức, độ lớn đặc trưng cho độ mạnh yếu của từ trường.</p><p class=\"text-base leading-relaxed my-2\">D sai vì chiều của $\\vec B$ là chiều từ cực Nam sang cực Bắc của kim nam châm thử nằm cân bằng tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Khi nói về vectơ cảm ứng từ $\\vec B$, phát biểu nào sau đây <b>sai</b>?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">A, B, C đúng: $\\vec B$ tiếp tuyến với đường sức, cùng chiều đường sức, độ lớn đặc trưng cho độ mạnh yếu của từ trường.</p><p class=\"text-base leading-relaxed my-2\">D sai vì chiều của $\\vec B$ là chiều từ cực Nam sang cực Bắc của kim nam châm thử nằm cân bằng tại điểm đó.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -231,14 +252,20 @@
   ],
   "ly_do": "Đơn vị viết chữ trơn \"T.m2\", \"s-1\" mất số mũ; chuẩn hoá trong $…$ với số mũ và dấu nhân.",
   "moi": {
-   "question": "Trong hệ SI, đơn vị của lực là niutơn (N). Một đơn vị tương đương với N là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Cảm ứng từ và đơn vị tesla",
+   "answer": 3,
    "options": [
     "$\\text{T}\\cdot\\text{m}^2$.",
     "$\\text{T}\\cdot\\text{m}^2\\cdot\\text{s}^{-1}$.",
     "$\\text{T}\\cdot\\text{A}\\cdot\\text{m}^2$.",
     "$\\text{T}\\cdot\\text{A}\\cdot\\text{m}$."
    ],
-   "answer": 3
+   "question": "Trong hệ SI, đơn vị của lực là niutơn (N). Một đơn vị tương đương với N là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực từ tác dụng lên đoạn dây dẫn mang dòng điện: $F = I\\,l\\,B\\cdot\\sin\\alpha$. Với đoạn dây vuông góc với từ trường ($\\sin\\alpha = 1$), ta có $B = \\dfrac{F}{I\\,l}$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra đơn vị của cảm ứng từ: $1\\,\\text{T} = \\dfrac{1\\,\\text{N}}{1\\,\\text{A}\\cdot 1\\,\\text{m}}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\; 1\\,\\text{N} = 1\\,\\text{T}\\cdot 1\\,\\text{A}\\cdot 1\\,\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy đơn vị tương đương với N là T.A.m, tương ứng phương án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -310,6 +337,11 @@
   ],
   "ly_do": "Ý b mơ hồ (\"cho dòng điện chạy qua nam châm… căn cứ chiều chuyển động của khung\") không đúng/sai dứt khoát; ý d lặp chữ \"qua cuộn qua cuộn\".",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Cảm ứng từ và đơn vị tesla",
+   "question": "Một bộ thí nghiệm dùng trong thực hành đo độ lớn cảm ứng từ bằng cân “dòng điện” như hình vẽ<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045253447-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045253970-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khi có dòng điện chạy qua khung dây thì tương tác giữa khung dây với nam châm là tương tác tĩnh điện.",
@@ -329,6 +361,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cân dòng điện đo lực từ tác dụng lên cạnh nằm ngang của khung dây đặt trong từ trường của nam châm điện.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Khung dây có dòng điện và nam châm tương tác bằng lực từ, chứ không phải tương tác tĩnh điện.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đồ thị $F$ theo $I$ là đoạn thẳng đi qua gốc toạ độ nên $F$ tỉ lệ thuận với $I$, đúng với $F=BIl$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Số chỉ lực kế tăng nghĩa là lực kế phải kéo thêm để cân bằng, tức lực từ lên đoạn dây nằm ngang hướng xuống dưới.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đọc đồ thị: $I=0{,}35$ A thì $F\\approx0{,}08$ N; $B=\\dfrac{F}{Il}=\\dfrac{0{,}08}{0{,}35\\cdot20}\\approx0{,}011$ T, chứ không phải 0,014 T.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Nhầm lực từ với lực điện; khung có dòng điện chịu lực từ.",
     "3": "Đọc sai lực từ trên đồ thị hoặc tính sai B = F/(Il)."

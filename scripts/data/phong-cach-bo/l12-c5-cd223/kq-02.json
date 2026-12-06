@@ -52,15 +52,20 @@
   ],
   "ly_do": "Nhiễu 6,43 và 64,3 MeV là số bịa (đảo chữ số của 65,3); thay bằng lỗi đảo số proton–neutron và quên nhân 931,5, giữ 6,53 (liên kết riêng).",
   "moi": {
-   "question": "Cho khối lượng của hạt nhân ${}_4^{10}\\mathrm{Be}$ là 10,0113 u; khối lượng của proton $m_p=1{,}0073$ u; khối lượng của neutron $m_n=1{,}0087$ u. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết của hạt nhân ${}_4^{10}\\mathrm{Be}$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 2,
    "options": [
     "62,7 MeV.",
     "0,07 MeV.",
     "65,3 MeV.",
     "6,53 MeV."
    ],
-   "answer": 2,
+   "question": "Cho khối lượng của hạt nhân ${}_4^{10}\\mathrm{Be}$ là 10,0113 u; khối lượng của proton $m_p=1{,}0073$ u; khối lượng của neutron $m_n=1{,}0087$ u. Lấy $1\\ \\text{u}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết của hạt nhân ${}_4^{10}\\mathrm{Be}$ là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $W_{lk}=\\Delta m\\,c^2$ với độ hụt khối $\\Delta m=Zm_p+(A-Z)m_n-m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=4\\cdot1{,}0073+6\\cdot1{,}0087-10{,}0113=0{,}0701\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">$W_{lk}=0{,}0701\\cdot931{,}5\\approx65{,}3\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo số hạt, $(6m_p+4m_n-m)\\cdot931{,}5\\approx62{,}7\\ \\text{MeV}$; B lấy luôn $\\Delta m\\approx0{,}07$ u mà quên nhân $931{,}5$; D là năng lượng liên kết riêng $\\dfrac{65{,}3}{10}=6{,}53\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đảo số hạt: 6 proton và 4 neutron.",
     "B": "Quên nhân $931{,}5$ MeV/u khi đổi độ hụt khối ra năng lượng.",
@@ -99,14 +104,20 @@
   ],
   "ly_do": "Phương án đúng dài nhất và lỗi số mũ \"10―15 m\"; cân lại độ dài 4 phương án, không đổi ý; lời giải lặp \"Chọn đáp án C\".",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 2,
    "options": [
     "Có phạm vi tác dụng rất lớn, đến vô hạn.",
     "Luôn là lực đẩy giữa các nucleon.",
     "Chỉ tác dụng trong phạm vi kích thước hạt nhân.",
     "Có bản chất là lực tương tác tĩnh điện."
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hạt nhân chỉ tác dụng khi khoảng cách giữa các nucleon cỡ kích thước hạt nhân ($\\approx10^{-15}$ m).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ngược với đặc điểm tầm tác dụng rất ngắn; B sai vì lực hạt nhân chủ yếu là lực hút giữ các nucleon lại; D sai vì lực hạt nhân là tương tác mạnh, không phải lực tĩnh điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Lực hạt nhân (lực tương tác mạnh) có đặc điểm nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực hạt nhân chỉ tác dụng khi khoảng cách giữa các nucleon cỡ kích thước hạt nhân ($\\approx10^{-15}$ m).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ngược với đặc điểm tầm tác dụng rất ngắn; B sai vì lực hạt nhân chủ yếu là lực hút giữ các nucleon lại; D sai vì lực hạt nhân là tương tác mạnh, không phải lực tĩnh điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -157,15 +168,20 @@
   ],
   "ly_do": "Cặp nhiễu 2021 MeV; 8,6 là số bịa; thay bằng lỗi chia năng lượng liên kết cho số proton $Z=92$ (19,4), giữ cấu trúc cặp đảo thứ tự. Đề viết \"235U\", \"c2\".",
   "moi": {
-   "question": "Biết khối lượng của proton, neutron và hạt nhân $^{235}_{92}\\mathrm{U}$ lần lượt là 1,00728 amu; 1,00867 amu và 234,99342 amu. Cho $1\\ \\text{amu}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết và năng lượng liên kết riêng của hạt nhân $^{235}_{92}\\mathrm{U}$ theo đơn vị MeV lần lượt là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 0,
    "options": [
     "1785; 7,6.",
     "7,6; 1785.",
     "1785; 19,4.",
     "19,4; 1785."
    ],
-   "answer": 0,
+   "question": "Biết khối lượng của proton, neutron và hạt nhân $^{235}_{92}\\mathrm{U}$ lần lượt là 1,00728 amu; 1,00867 amu và 234,99342 amu. Cho $1\\ \\text{amu}=931{,}5\\ \\text{MeV}/c^2$. Năng lượng liên kết và năng lượng liên kết riêng của hạt nhân $^{235}_{92}\\mathrm{U}$ theo đơn vị MeV lần lượt là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết $E_{lk}=\\Delta m\\,c^2$ với $\\Delta m=Zm_p+(A-Z)m_n-m_X$; năng lượng liên kết riêng $E_{lkr}=\\dfrac{E_{lk}}{A}$.</p><p class=\"text-base leading-relaxed my-2\">$^{235}\\mathrm{U}$ có 92 proton và 143 neutron: $\\Delta m=92\\cdot1{,}00728+143\\cdot1{,}00867-234{,}99342=1{,}91615\\ \\text{amu}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{lk}=1{,}91615\\cdot931{,}5\\approx1785\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">$E_{lkr}=\\dfrac{1785}{235}\\approx7{,}6\\ \\text{MeV/nucleon}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D đảo thứ tự, trong khi năng lượng liên kết riêng phải nhỏ hơn năng lượng liên kết; C chia cho số proton $Z=92$ thay vì số nucleon $A=235$: $\\dfrac{1785}{92}\\approx19{,}4$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Đảo thứ tự: năng lượng liên kết riêng nhỏ hơn năng lượng liên kết $A$ lần.",
     "C": "Chia cho số proton $Z=92$ thay vì số nucleon $A=235$.",
@@ -175,12 +191,16 @@
  },
  {
   "id": 457239,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3",
    "B11"
   ],
-  "ly_do": "Đề dính đoạn dẫn \"câu 5 và câu 6\" về chụp PET kèm ảnh máy PET không liên quan, \"x.102 u\" mất dấu mũ (phải là $xcdot10^{-2}$ u); đáp số 84 đúng ($90cdot8{,}70/931{,}5approx0{,}84$ u). Bỏ ảnh là bớt hình nên cần thầy quyết."
+  "ly_do": "Đề dính đoạn dẫn \"câu 5 và câu 6\" về chụp PET kèm ảnh máy PET không liên quan, \"x.102 u\" mất dấu mũ (phải là $xcdot10^{-2}$ u); đáp số 84 đúng ($90cdot8{,}70/931{,}5approx0{,}84$ u). Bỏ ảnh là bớt hình nên cần thầy quyết. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Năng lượng liên kết riêng của hạt nhân zirconium  ${}_{40}^{90}{Zr}$  là 8,70 MeV/nucleon. Lấy 1 u = 931,5 MeV/c2. Độ hụt khối của  ${}_{40}^{90}{Zr}$  bằng $x\\cdot 10^{-2}$ u. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $E_{lk} = A\\cdot E_{lkr} = 90\\cdot 8,70 = 783\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Độ hụt khối: $\\Delta m = \\dfrac{E_{lk}}{c^2} = \\dfrac{783}{931,5}\\ \\text{u} \\approx 0,84\\ \\text{u} = 84\\cdot 10^{-2}\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $x = 84$.</p>"
+  }
  },
  {
   "id": 464083,
@@ -283,6 +303,11 @@
   ],
   "ly_do": "Ý a và b cùng kiểm nhận biết kí hiệu ($A-Z$, $Z$), 3 đúng 1 sai; thay ý b bằng ý sai về ý nghĩa $m_X$.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "question": "Xét công thức $E_{lk}=[Zm_p+(A-Z)m_n-m_X]c^2$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "$A-Z$ là số neutron của hạt nhân.",
@@ -302,6 +327,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng liên kết: $E_{lk}=\\Delta m\\,c^2$ với $\\Delta m=Zm_p+(A-Z)m_n-m_X$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $A$ là số nucleon, $Z$ là số proton nên $A-Z$ là số neutron.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $m_X$ là khối lượng của hạt nhân, nhỏ hơn tổng khối lượng các nucleon $Zm_p+(A-Z)m_n$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $m_X$ tăng thì $\\Delta m$ giảm nên $E_{lk}$ giảm, chứ không tăng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $E_{lk}=\\Delta m\\,c^2$ với $c^2$ không đổi nên $E_{lk}$ tỉ lệ thuận với $\\Delta m$.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "$m_X$ là khối lượng hạt nhân, nhỏ hơn tổng khối lượng các nucleon.",
     "2": "$m_X$ tăng làm $\\Delta m$ giảm nên $E_{lk}$ giảm."
@@ -367,15 +393,20 @@
   ],
   "ly_do": "Nhiễu 0,1529/0,1506/0,1478 u là số bịa; \"199F\" mất định dạng; lời giải có dòng \"Đề hiểu là…\". Thay nhiễu bằng đảo số hạt và coi mọi nucleon cùng loại.",
   "moi": {
-   "question": "Biết khối lượng của proton, neutron và hạt nhân ${}_9^{19}\\mathrm{F}$ lần lượt là 1,0073 u; 1,0087 u; 18,9934 u. Độ hụt khối của hạt nhân ${}_9^{19}\\mathrm{F}$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính độ hụt khối và năng lượng liên kết",
+   "answer": 3,
    "options": [
     "0,1579 u.",
     "0,1453 u.",
     "0,1719 u.",
     "0,1593 u."
    ],
-   "answer": 3,
+   "question": "Biết khối lượng của proton, neutron và hạt nhân ${}_9^{19}\\mathrm{F}$ lần lượt là 1,0073 u; 1,0087 u; 18,9934 u. Độ hụt khối của hạt nhân ${}_9^{19}\\mathrm{F}$ là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ hụt khối $\\Delta m=Zm_p+(A-Z)m_n-m$; hạt nhân ${}_9^{19}\\mathrm{F}$ có $Z=9$ proton và $N=19-9=10$ neutron.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=9\\cdot1{,}0073+10\\cdot1{,}0087-18{,}9934=0{,}1593\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo số hạt, $10m_p+9m_n-m=0{,}1579\\ \\text{u}$; B coi cả 19 nucleon là proton, $19m_p-m=0{,}1453\\ \\text{u}$; C coi cả 19 nucleon là neutron, $19m_n-m=0{,}1719\\ \\text{u}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đảo số hạt: 10 proton và 9 neutron.",
     "B": "Coi cả 19 nucleon đều là proton.",

@@ -15,14 +15,20 @@
   ],
   "ly_do": "Đơn vị μs viết trong $…$ chưa \\text, thừa khoảng trắng trước dấu chấm. Đã tính lại t = 2h/c ≈ 67 μs; nhiễu ứng với lỗi thật (một chiều, nhầm ns).",
   "moi": {
-   "question": "Một tàu vũ trụ chuyển động quanh Mặt Trăng. Tàu đang ở độ cao 10 km so với bề mặt của Mặt Trăng thì phát ra một xung vô tuyến về phía bề mặt của Mặt Trăng. Thời gian từ khi phát ra xung đến khi nhận được xung phản xạ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Điện từ trường và sóng điện từ",
+   "answer": 3,
    "options": [
     "33 ns.",
     "67 ns.",
     "33 μs.",
     "67 μs."
    ],
-   "answer": 3
+   "question": "Một tàu vũ trụ chuyển động quanh Mặt Trăng. Tàu đang ở độ cao 10 km so với bề mặt của Mặt Trăng thì phát ra một xung vô tuyến về phía bề mặt của Mặt Trăng. Thời gian từ khi phát ra xung đến khi nhận được xung phản xạ là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xung vô tuyến là sóng điện từ truyền với tốc độ $c=3\\cdot10^8$ m/s. Xung đi từ tàu xuống bề mặt rồi phản xạ về tàu nên quãng đường là $2h$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{2h}{c}=\\dfrac{2\\cdot10^4}{3\\cdot10^8}\\approx6{,}7\\cdot10^{-5}\\ \\text{s}=67\\ \\mu\\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>C (33 μs) là do chỉ tính một chiều $\\dfrac{h}{c}=3{,}3\\cdot10^{-5}$ s, quên xung đi và về.<br>A và B (ns) nhầm đơn vị: 33 ns và 67 ns bằng $3{,}3\\cdot10^{-8}$ s và $6{,}7\\cdot10^{-8}$ s, nhỏ hơn đáp án đúng 1000 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {

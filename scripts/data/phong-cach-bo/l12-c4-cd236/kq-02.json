@@ -1,374 +1,411 @@
 [
-  {
-    "id": 5127,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B11",
-      "B12"
-    ],
-    "ly_do": "Nhiễu 0,15/1,5/15 Wb là số bịa (lời giải tự nhận không khớp lỗi nào); '0,02 T' trong $…$ chưa bọc {,}.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng dẹt hình chữ nhật có 250 vòng dây, diện tích mỗi vòng 50 cm². Khung dây quay đều quanh một trục đối xứng, trong từ trường đều có vectơ cảm ứng từ vuông góc với trục quay và có độ lớn 0,02 T. Từ thông cực đại qua khung dây là</p>",
-      "options": [
-        "0,025 Wb.",
-        "$1.10^{-4}$ Wb.",
-        "2,5 Wb.",
-        "250 Wb."
-      ],
-      "answer": 0,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung $N$ vòng quay đều trong từ trường đều có từ thông cực đại $\\Phi_0=NBS$ (lúc pháp tuyến song song $\\vec B$).</p><p class=\"text-base leading-relaxed my-2\">$S=50$ cm² $=5.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=250\\cdot0{,}02\\cdot5.10^{-3}=0{,}025$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên số vòng, chỉ tính $BS=1.10^{-4}$ Wb; C đổi $50$ cm² $=0{,}5$ m² (đổi như cm) nên ra $2{,}5$ Wb; D không đổi cm² sang m²: $250\\cdot0{,}02\\cdot50=250$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-      "distractorNotes": {
-        "B": "Quên nhân số vòng $N=250$, chỉ tính từ thông qua một vòng.",
-        "C": "Đổi 50 cm² thành 0,5 m² như đổi cm sang m, quên bình phương.",
-        "D": "Giữ nguyên 50 cm² mà không đổi sang m²."
-      }
-    }
-  },
-  {
-    "id": 5129,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11"
-    ],
-    "ly_do": "Phương án đúng '$1,25.10^{-3}$' chưa bọc {,}; 'véctơ' sai chính tả.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây phẳng có đường kính 10 cm đặt trong từ trường đều có độ lớn cảm ứng từ bằng $\\dfrac{1}{\\pi}$ T. Khi vectơ cảm ứng từ $\\vec{B}$ hợp với vectơ pháp tuyến của mặt phẳng vòng dây một góc $60^\\circ$ thì từ thông gửi qua vòng dây có độ lớn là</p>",
-      "options": [
-        "$1{,}25.10^{-3}$ Wb.",
-        "0,005 Wb.",
-        "12,5 Wb.",
-        "50 Wb."
-      ],
-      "answer": 0
-    }
-  },
-  {
-    "id": 5130,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7",
-      "B12"
-    ],
-    "ly_do": "Nhiễu 0,72 T và 0,51 T không ứng với lỗi nào; lời giải một dòng không 'Sai vì'. Thay bằng lỗi quên √2 và chia 2 thay vì √2.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng, hình chữ nhật, diện tích 100 cm², gồm 500 vòng dây, quay đều với tốc độ 50 vòng/giây quanh một trục cố định $\\Delta$ trong từ trường đều có cảm ứng từ $\\vec{B}$. Biết $\\Delta$ nằm trong mặt phẳng khung dây và vuông góc với $\\vec{B}$. Suất điện động hiệu dụng trong khung là 200 V. Độ lớn của cảm ứng từ gần nhất với giá trị nào sau đây?</p>",
-      "options": [
-        "0,18 T.",
-        "0,13 T.",
-        "0,36 T.",
-        "0,25 T."
-      ],
-      "answer": 0,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec B$: $E=\\dfrac{NBS\\omega}{\\sqrt2}$, suy ra $B=\\dfrac{E\\sqrt2}{NS\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot50=100\\pi$ rad/s; $S=100$ cm² $=10^{-2}$ m².</p><p class=\"text-base leading-relaxed my-2\">$B=\\dfrac{200\\sqrt2}{500\\cdot10^{-2}\\cdot100\\pi}\\approx0{,}18$ T.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi 200 V là giá trị cực đại (quên $\\sqrt2$): $\\dfrac{200}{500\\pi}\\approx0{,}13$ T; C lấy $\\omega=\\pi n=50\\pi$ rad/s nên gấp đôi, $0{,}36$ T; D đổi $E_0=2E$ thay vì $\\sqrt2E$: $\\dfrac{400}{500\\pi}\\approx0{,}25$ T.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-      "distractorNotes": {
-        "B": "Coi 200 V là giá trị cực đại, quên nhân $\\sqrt2$.",
-        "C": "Lấy $\\omega=\\pi n$ thay vì $2\\pi n$ nên $B$ gấp đôi.",
-        "D": "Đổi hiệu dụng sang cực đại bằng nhân 2 thay vì $\\sqrt2$."
-      }
-    }
-  },
-  {
-    "id": 5131,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B2"
-    ],
-    "ly_do": "Trùng nguyên ý và số liệu với câu 2068 (lô 01: 150 vòng/phút, Φ0 = 10/π Wb, đáp án 25√2 V); giữ 2068."
-  },
-  {
-    "id": 5132,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một bước E0 = ωΦ0 rồi chia √2; nhiễu đều là lỗi đổi cực đại–hiệu dụng, lời giải đủ."
-  },
-  {
-    "id": 5133,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B3"
-    ],
-    "ly_do": "Đề viết sai 'quay đều xung quanh một từ trường đều' (đúng là quay trong từ trường).",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn quay đều trong một từ trường đều có cảm ứng từ vuông góc với trục quay của khung. Từ thông qua khung biến đổi theo phương trình $\\Phi=\\Phi_0\\cos(\\omega t)$ (Wb). Suất điện động cực đại trong khung được tính bằng công thức</p>"
-    }
-  },
-  {
-    "id": 5134,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11",
-      "B12"
-    ],
-    "ly_do": "Phương án D viết '2π/6' chưa rút gọn; lời giải gọi D 'đúng độ lớn sai dấu' nhưng D là +π/3.",
-    "moi": {
-      "options": [
-        "$-\\dfrac{\\pi}{6}$ rad.",
-        "$\\dfrac{\\pi}{6}$ rad.",
-        "$-\\dfrac{\\pi}{3}$ rad.",
-        "$\\dfrac{\\pi}{3}$ rad."
-      ],
-      "answer": 2,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $e=-\\Phi'$, nên $e$ trễ pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{6}\\right)=\\omega\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi=\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}=-\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi $e$ cùng pha với $\\Phi$; D đúng độ lớn nhưng sai dấu, tức coi $e$ sớm pha thay vì trễ pha so với $\\Phi$; A chỉ đổi dấu pha của $\\Phi$, không có độ lệch $\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-      "distractorNotes": {
-        "A": "Chỉ đổi dấu pha ban đầu của từ thông, không tính độ lệch pha $\\dfrac{\\pi}{2}$ giữa $e$ và $\\Phi$.",
-        "B": "Giữ nguyên pha của từ thông, coi $e$ cùng pha với $\\Phi$ mà quên lấy đạo hàm.",
-        "D": "Đúng độ lớn $\\dfrac{\\pi}{3}$ nhưng sai dấu: coi $e$ sớm pha thay vì trễ pha so với $\\Phi$."
-      }
-    }
-  },
-  {
-    "id": 5135,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11",
-      "B12"
-    ],
-    "ly_do": "'t = 0' chưa đặt trong $…$; ghi chú nhiễu C viết sai 'e sớm pha π/2 so với Φ' (đúng là trễ pha).",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng quay đều với tốc độ góc $\\omega$ quanh một trục cố định nằm trong mặt phẳng khung dây, trong một từ trường đều có vectơ cảm ứng từ vuông góc với trục quay của khung. Suất điện động cảm ứng trong khung có biểu thức $e=E_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ (V). Tại thời điểm $t = 0$, vectơ pháp tuyến của mặt phẳng khung dây hợp với vectơ cảm ứng từ một góc bằng</p>",
-      "distractorNotes": {
-        "A": "Chọn góc không gắn với pha ban đầu, chưa suy pha của từ thông từ pha của suất điện động.",
-        "C": "Lấy pha của $e$ làm pha của $\\Phi$, quên rằng $e$ trễ pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.",
-        "D": "Đổi pha sang độ sai, không cộng đủ độ lệch pha $\\dfrac{\\pi}{2}$ giữa $\\Phi$ và $e$."
-      }
-    }
-  },
-  {
-    "id": 5136,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B11"
-    ],
-    "ly_do": "Kí hiệu S, N viết chữ trơn ngoài $…$; 'vectơ cảm ứng từ $B$' thiếu mũi tên vectơ.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây kim loại phẳng có diện tích $S$, có $N$ vòng dây, quay đều với tốc độ góc $\\omega$ quanh trục vuông góc với đường sức của một từ trường đều có cảm ứng từ $\\vec{B}$. Chọn gốc thời gian $t=0$ là lúc pháp tuyến của khung dây có chiều trùng với chiều của vectơ cảm ứng từ $\\vec{B}$. Biểu thức xác định từ thông qua khung dây là</p>"
-    }
-  },
-  {
-    "id": 5137,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý: e cực đại khi mặt khung song song B; nhiễu chính là nhầm với lúc từ thông cực đại."
-  },
-  {
-    "id": 5138,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Viết e từ Φ có pha π/6; nhiễu là quên đạo hàm, bỏ pha, chỉ đổi dấu — đều lỗi thật."
-  },
-  {
-    "id": 5139,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Đạo hàm Φ ra e, nhiễu A là quên dấu trừ; lời giải đủ bước và 'Sai vì'."
-  },
-  {
-    "id": 5140,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Đổi sin sang cos đúng; nhiễu là cộng/trừ π/2 sai chiều, lời giải kiểm từng phương án."
-  },
-  {
-    "id": 5141,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B3"
-    ],
-    "ly_do": "Câu đề lặp 'thì … thì' ('Ở một thời điểm nào đó thì từ thông … thì suất điện động').",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn quay đều quanh trục $xx'$ với tốc độ 150 vòng/phút trong một từ trường đều có cảm ứng từ $\\vec{B}$ vuông góc với trục $xx'$. Ở thời điểm từ thông gửi qua khung là 4 Wb thì suất điện động cảm ứng trong khung có độ lớn là $15\\pi$ V. Từ thông cực đại gửi qua khung là</p>"
-    }
-  },
-  {
-    "id": 5142,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Hai bước (Φ01 từ hệ thức vuông pha, rồi E); nhiễu là quên/đảo √2, lời giải đủ."
-  },
-  {
-    "id": 5275,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Một ý nguyên tắc máy phát; nhiễu là các hiện tượng vật lí khác, ngắn và cân."
-  },
-  {
-    "id": 5276,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Phân biệt tên theo chức năng (phần cảm/ứng) và theo vị trí (rôto/stato); phương án cùng mẫu."
-  },
-  {
-    "id": 5277,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B12"
-    ],
-    "ly_do": "Lời giải lặp 'Đáp án: A' và 'Chọn A', có đoạn lan man về rôto công suất lớn.",
-    "moi": {
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều, phần tạo ra từ trường gọi là phần cảm; phần có cuộn dây xuất hiện suất điện động cảm ứng gọi là phần ứng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phần ứng (B) là nơi xuất hiện suất điện động; rôto (C) và stato (D) là tên gọi theo vị trí quay hay đứng yên, mỗi cái có thể là phần cảm hoặc phần ứng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
-    }
-  },
-  {
-    "id": 5278,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B7"
-    ],
-    "ly_do": "Nhiễu D 'không xác định' không phải hiểu lầm vật lí nào; thay bằng bộ góp (vành khuyên – chổi quét), bộ phận dễ lẫn.",
-    "moi": {
-      "options": [
-        "nam châm điện.",
-        "nam châm vĩnh cửu.",
-        "cuộn dây dẫn.",
-        "bộ góp gồm vành khuyên và chổi quét."
-      ],
-      "answer": 2,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều, phần ứng là phần xuất hiện suất điện động cảm ứng, gồm các cuộn dây dẫn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nam châm điện (A) hay nam châm vĩnh cửu (B) tạo ra từ trường, thuộc phần cảm; bộ góp (D) chỉ dẫn dòng điện từ cuộn dây quay ra mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
-      "distractorNotes": {
-        "A": "Lẫn phần ứng với phần cảm: nam châm điện tạo từ trường chứ không phải nơi sinh suất điện động.",
-        "B": "Đảo vai trò hai bộ phận: nam châm vĩnh cửu tạo từ trường, thuộc phần cảm chứ không phải phần ứng.",
-        "D": "Lẫn bộ góp điện (dẫn dòng ra ngoài) với phần ứng sinh suất điện động."
-      }
-    }
-  },
-  {
-    "id": 5279,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B5",
-      "B3"
-    ],
-    "ly_do": "Phương án C 'bộ phận đặt cố định gọi là stato' cũng đúng → hai đáp án đúng; đề lặp 'sau đây'. Thay C bằng 'phần cảm luôn là rôto'.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây về cấu tạo máy phát điện xoay chiều là đúng?</p>",
-      "options": [
-        "Phần cảm là cuộn dây dẫn, phần ứng là nam châm.",
-        "Một trong hai bộ phận chính được đặt cố định, gọi là rôto.",
-        "Phần cảm luôn là bộ phận quay, gọi là rôto.",
-        "Phần cảm là nam châm, phần ứng là cuộn dây dẫn."
-      ],
-      "answer": 3,
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát điện xoay chiều gồm phần cảm (nam châm, tạo từ trường) và phần ứng (cuộn dây, nơi xuất hiện suất điện động); bộ phận đứng yên gọi là stato, bộ phận quay gọi là rôto.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo vai trò phần cảm và phần ứng; B gọi bộ phận cố định là rôto trong khi đó là stato; C sai vì phần cảm có thể đứng yên (stato) khi khung dây quay.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
-      "distractorNotes": {
-        "A": "Đảo vai trò hai bộ phận: nam châm là phần cảm, cuộn dây là phần ứng.",
-        "B": "Lẫn rôto (bộ phận quay) với stato (bộ phận đặt cố định).",
-        "C": "Đồng nhất phần cảm với rôto; ở máy có khung dây quay, phần cảm là stato."
-      }
-    }
-  },
-  {
-    "id": 5280,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Chọn công thức Φ0 = NBS; nhiễu là lẫn với E0 và quên N, lời giải có 'Sai vì'."
-  },
-  {
-    "id": 5281,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B12"
-    ],
-    "ly_do": "Lời giải lặp nhãn 'A. từ trường' rồi 'Chọn A', chưa nêu vì sao các phương án khác sai.",
-    "moi": {
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều một pha, phần cảm (nam châm điện hoặc nam châm vĩnh cửu) tạo ra từ trường.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dòng điện và suất điện động xoay chiều (B, D) xuất hiện ở cuộn dây phần ứng; lực làm quay máy (C) do nguồn cơ năng bên ngoài cung cấp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
-    }
-  },
-  {
-    "id": 5282,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B1"
-    ],
-    "ly_do": "Máy phát điện xoay chiều ba pha và quan hệ e1 + e2 + e3 = 0 không thuộc yêu cầu cần đạt Vật lí 12 GDPT 2018."
-  },
-  {
-    "id": 5283,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B1"
-    ],
-    "ly_do": "Máy phát ba pha, lệch pha 2π/3 giữa các suất điện động — ngoài chương trình Vật lí 12 GDPT 2018."
-  },
-  {
-    "id": 5286,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B1",
-      "B3"
-    ],
-    "ly_do": "Máy phát nhiều cặp cực nối động cơ có hệ số công suất 0,8 — kiến thức mạch xoay chiều chương trình cũ, ngoài GDPT 2018; đề dài nhiều bước."
-  },
-  {
-    "id": 5287,
-    "ket_luan": "viet_lai",
-    "tieu_chi": [
-      "B8"
-    ],
-    "ly_do": "Câu dẫn chỉ 'Máy phát điện xoay chiều', thiếu bối cảnh; 3 ý sai 1 ý đúng. Thêm bối cảnh máy có nam châm quay, chỉnh ý c, d thành 2 đúng 2 sai.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều một pha có nam châm quay bên trong (rôto) và các cuộn dây đặt cố định xung quanh (stato).</p>",
-      "statements": [
-        {
-          "text": "Máy hoạt động dựa trên hiện tượng tự cảm.",
-          "answer": false
-        },
-        {
-          "text": "Nam châm quay là phần cảm, có tác dụng tạo ra từ trường.",
-          "answer": true
-        },
-        {
-          "text": "Suất điện động xoay chiều xuất hiện trong nam châm quay.",
-          "answer": false
-        },
-        {
-          "text": "Các cuộn dây đặt cố định là phần ứng, trong đó xuất hiện suất điện động cảm ứng.",
-          "answer": true
-        }
-      ],
-      "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ, chứ không phải hiện tượng tự cảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nam châm tạo ra từ trường nên là phần cảm; ở máy này nó quay nên là rôto.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Suất điện động xuất hiện trong các cuộn dây có từ thông biến thiên, chứ không phải trong nam châm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ thông qua các cuộn dây cố định biến thiên khi nam châm quay, nên các cuộn dây là phần ứng.</p>",
-      "distractorNotes": {
-        "0": "Lẫn cảm ứng điện từ với tự cảm.",
-        "2": "Lẫn phần cảm với phần ứng: suất điện động xuất hiện ở cuộn dây."
-      }
-    }
-  },
-  {
-    "id": 5289,
-    "ket_luan": "an",
-    "tieu_chi": [
-      "B8"
-    ],
-    "ly_do": "Ý b ('để tránh dòng Foucault') và c ('là phần ứng') không đúng/sai dứt khoát (lõi lá thép mỏng chính là để giảm Foucault; cuộn dây có thể là phần ứng); câu dẫn không thành câu với ý c."
-  },
-  {
-    "id": 5292,
-    "ket_luan": "dat",
-    "tieu_chi": [],
-    "ly_do": "Bối cảnh rôto N vòng trong từ trường stato; 4 ý kiểm tần số, E0, I0 theo thứ tự tăng dần, đúng/sai dứt khoát."
-  },
-  {
-    "id": 5295,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B10",
-      "B11"
-    ],
-    "ly_do": "Đề ghi 'Vôn', 'lấy kết quả sau dấu phẩy một chữ số', đơn vị trong $…$ và '0,015' chưa bọc {,}.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều có khung dây phẳng gồm 500 vòng dây, mỗi vòng dây có diện tích 20 cm². Khung dây quay trong một từ trường đều có độ lớn cảm ứng từ là 0,015 T và hướng vuông góc với trục quay, tốc độ quay ổn định là 20 vòng/giây. Suất điện động cảm ứng cực đại là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?</p>"
-    }
-  },
-  {
-    "id": 5296,
-    "ket_luan": "sua",
-    "tieu_chi": [
-      "B10",
-      "B11"
-    ],
-    "ly_do": "Số liệu '0,09', '5,0', '0,5' trong $…$ chưa bọc {,}, đơn vị viết trong công thức; 'lấy sau dấu phẩy hai chữ số' chưa theo cách ghi làm tròn của đề Bộ.",
-    "moi": {
-      "question": "<p class=\"text-base leading-relaxed my-2\">Rôto của một máy phát điện xoay chiều gồm 8 vòng dây, mỗi vòng có diện tích 0,09 m², điện trở của rôto là 5,0 Ω. Rôto quay trong từ trường của stato có độ lớn cảm ứng từ là 0,5 T với tần số không đổi 50 Hz. Nối đầu ra của máy phát với một điện trở $R = 45$ Ω. Cường độ dòng điện cực đại chạy qua điện trở là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
-    }
+ {
+  "id": 5127,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,15/1,5/15 Wb là số bịa (lời giải tự nhận không khớp lỗi nào); '0,02 T' trong $…$ chưa bọc {,}.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "0,025 Wb.",
+    "$1.10^{-4}$ Wb.",
+    "2,5 Wb.",
+    "250 Wb."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng dẹt hình chữ nhật có 250 vòng dây, diện tích mỗi vòng 50 cm². Khung dây quay đều quanh một trục đối xứng, trong từ trường đều có vectơ cảm ứng từ vuông góc với trục quay và có độ lớn 0,02 T. Từ thông cực đại qua khung dây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung $N$ vòng quay đều trong từ trường đều có từ thông cực đại $\\Phi_0=NBS$ (lúc pháp tuyến song song $\\vec B$).</p><p class=\"text-base leading-relaxed my-2\">$S=50$ cm² $=5.10^{-3}$ m².</p><p class=\"text-base leading-relaxed my-2\">$\\Phi_0=250\\cdot0{,}02\\cdot5.10^{-3}=0{,}025$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên số vòng, chỉ tính $BS=1.10^{-4}$ Wb; C đổi $50$ cm² $=0{,}5$ m² (đổi như cm) nên ra $2{,}5$ Wb; D không đổi cm² sang m²: $250\\cdot0{,}02\\cdot50=250$ Wb.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên nhân số vòng $N=250$, chỉ tính từ thông qua một vòng.",
+    "C": "Đổi 50 cm² thành 0,5 m² như đổi cm sang m, quên bình phương.",
+    "D": "Giữ nguyên 50 cm² mà không đổi sang m²."
+   },
+   "difficultySource": null
   }
+ },
+ {
+  "id": 5129,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án đúng '$1,25.10^{-3}$' chưa bọc {,}; 'véctơ' sai chính tả.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "$1{,}25.10^{-3}$ Wb.",
+    "0,005 Wb.",
+    "12,5 Wb.",
+    "50 Wb."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vòng dây phẳng có đường kính 10 cm đặt trong từ trường đều có độ lớn cảm ứng từ bằng $\\dfrac{1}{\\pi}$ T. Khi vectơ cảm ứng từ $\\vec{B}$ hợp với vectơ pháp tuyến của mặt phẳng vòng dây một góc $60^\\circ$ thì từ thông gửi qua vòng dây có độ lớn là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi = BS\\cos\\alpha$, $\\alpha$ là góc giữa $\\vec B$ và pháp tuyến (đề cho $60^\\circ$).</p><p class=\"text-base leading-relaxed my-2\">Bán kính $r = 5\\ \\text{cm} = 0,05\\ \\text{m}$, $S = \\pi r^2 = 2,5.10^{-3}\\pi\\ \\text{m}^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Phi = \\dfrac{1}{\\pi}.2,5.10^{-3}\\pi.\\cos 60^\\circ = 1,25.10^{-3}\\ \\text{Wb}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,005 Wb) là kết quả khi lấy đường kính $0,1$ m làm bán kính ($S = \\pi.0,1^2$); C (12,5 Wb) là khi lấy $r = 5$ (không đổi cm sang m); D (50 Wb) là khi lấy $r = 10$ (đường kính, không đổi cm sang m); cả ba đều sai bán kính hoặc đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy đường kính 10 cm làm bán kính khi tính $S=\\pi r^2$, diện tích bị gấp 4.",
+    "C": "Quên đổi cm sang m khi tính diện tích, dùng nhầm đường kính làm bán kính.",
+    "D": "Lấy 10 cm làm bán kính và không đổi sang mét, nên diện tích lệch rất lớn."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5130,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 0,72 T và 0,51 T không ứng với lỗi nào; lời giải một dòng không 'Sai vì'. Thay bằng lỗi quên √2 và chia 2 thay vì √2.",
+  "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 0,
+   "options": [
+    "0,18 T.",
+    "0,13 T.",
+    "0,36 T.",
+    "0,25 T."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng, hình chữ nhật, diện tích 100 cm², gồm 500 vòng dây, quay đều với tốc độ 50 vòng/giây quanh một trục cố định $\\Delta$ trong từ trường đều có cảm ứng từ $\\vec{B}$. Biết $\\Delta$ nằm trong mặt phẳng khung dây và vuông góc với $\\vec{B}$. Suất điện động hiệu dụng trong khung là 200 V. Độ lớn của cảm ứng từ gần nhất với giá trị nào sau đây?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều quanh trục vuông góc $\\vec B$: $E=\\dfrac{NBS\\omega}{\\sqrt2}$, suy ra $B=\\dfrac{E\\sqrt2}{NS\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi\\cdot50=100\\pi$ rad/s; $S=100$ cm² $=10^{-2}$ m².</p><p class=\"text-base leading-relaxed my-2\">$B=\\dfrac{200\\sqrt2}{500\\cdot10^{-2}\\cdot100\\pi}\\approx0{,}18$ T.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi 200 V là giá trị cực đại (quên $\\sqrt2$): $\\dfrac{200}{500\\pi}\\approx0{,}13$ T; C lấy $\\omega=\\pi n=50\\pi$ rad/s nên gấp đôi, $0{,}36$ T; D đổi $E_0=2E$ thay vì $\\sqrt2E$: $\\dfrac{400}{500\\pi}\\approx0{,}25$ T.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi 200 V là giá trị cực đại, quên nhân $\\sqrt2$.",
+    "C": "Lấy $\\omega=\\pi n$ thay vì $2\\pi n$ nên $B$ gấp đôi.",
+    "D": "Đổi hiệu dụng sang cực đại bằng nhân 2 thay vì $\\sqrt2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5131,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên ý và số liệu với câu 2068 (lô 01: 150 vòng/phút, Φ0 = 10/π Wb, đáp án 25√2 V); giữ 2068."
+ },
+ {
+  "id": 5132,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước E0 = ωΦ0 rồi chia √2; nhiễu đều là lỗi đổi cực đại–hiệu dụng, lời giải đủ."
+ },
+ {
+  "id": 5133,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đề viết sai 'quay đều xung quanh một từ trường đều' (đúng là quay trong từ trường).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn quay đều trong một từ trường đều có cảm ứng từ vuông góc với trục quay của khung. Từ thông qua khung biến đổi theo phương trình $\\Phi=\\Phi_0\\cos(\\omega t)$ (Wb). Suất điện động cực đại trong khung được tính bằng công thức</p>"
+  }
+ },
+ {
+  "id": 5134,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án D viết '2π/6' chưa rút gọn; lời giải gọi D 'đúng độ lớn sai dấu' nhưng D là +π/3.",
+  "moi": {
+   "options": [
+    "$-\\dfrac{\\pi}{6}$ rad.",
+    "$\\dfrac{\\pi}{6}$ rad.",
+    "$-\\dfrac{\\pi}{3}$ rad.",
+    "$\\dfrac{\\pi}{3}$ rad."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật Faraday $e=-\\Phi'$, nên $e$ trễ pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.</p><p class=\"text-base leading-relaxed my-2\">$e=\\omega\\Phi_0\\sin\\left(\\omega t+\\dfrac{\\pi}{6}\\right)=\\omega\\Phi_0\\cos\\left(\\omega t+\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}\\right)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\varphi=\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}=-\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B coi $e$ cùng pha với $\\Phi$; D đúng độ lớn nhưng sai dấu, tức coi $e$ sớm pha thay vì trễ pha so với $\\Phi$; A chỉ đổi dấu pha của $\\Phi$, không có độ lệch $\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ đổi dấu pha ban đầu của từ thông, không tính độ lệch pha $\\dfrac{\\pi}{2}$ giữa $e$ và $\\Phi$.",
+    "B": "Giữ nguyên pha của từ thông, coi $e$ cùng pha với $\\Phi$ mà quên lấy đạo hàm.",
+    "D": "Đúng độ lớn $\\dfrac{\\pi}{3}$ nhưng sai dấu: coi $e$ sớm pha thay vì trễ pha so với $\\Phi$."
+   }
+  }
+ },
+ {
+  "id": 5135,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "'t = 0' chưa đặt trong $…$; ghi chú nhiễu C viết sai 'e sớm pha π/2 so với Φ' (đúng là trễ pha).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn phẳng quay đều với tốc độ góc $\\omega$ quanh một trục cố định nằm trong mặt phẳng khung dây, trong một từ trường đều có vectơ cảm ứng từ vuông góc với trục quay của khung. Suất điện động cảm ứng trong khung có biểu thức $e=E_0\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$ (V). Tại thời điểm $t = 0$, vectơ pháp tuyến của mặt phẳng khung dây hợp với vectơ cảm ứng từ một góc bằng</p>",
+   "distractorNotes": {
+    "A": "Chọn góc không gắn với pha ban đầu, chưa suy pha của từ thông từ pha của suất điện động.",
+    "C": "Lấy pha của $e$ làm pha của $\\Phi$, quên rằng $e$ trễ pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.",
+    "D": "Đổi pha sang độ sai, không cộng đủ độ lệch pha $\\dfrac{\\pi}{2}$ giữa $\\Phi$ và $e$."
+   }
+  }
+ },
+ {
+  "id": 5136,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Kí hiệu S, N viết chữ trơn ngoài $…$; 'vectơ cảm ứng từ $B$' thiếu mũi tên vectơ.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khung dây kim loại phẳng có diện tích $S$, có $N$ vòng dây, quay đều với tốc độ góc $\\omega$ quanh trục vuông góc với đường sức của một từ trường đều có cảm ứng từ $\\vec{B}$. Chọn gốc thời gian $t=0$ là lúc pháp tuyến của khung dây có chiều trùng với chiều của vectơ cảm ứng từ $\\vec{B}$. Biểu thức xác định từ thông qua khung dây là</p>"
+  }
+ },
+ {
+  "id": 5137,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: e cực đại khi mặt khung song song B; nhiễu chính là nhầm với lúc từ thông cực đại."
+ },
+ {
+  "id": 5138,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Viết e từ Φ có pha π/6; nhiễu là quên đạo hàm, bỏ pha, chỉ đổi dấu — đều lỗi thật."
+ },
+ {
+  "id": 5139,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đạo hàm Φ ra e, nhiễu A là quên dấu trừ; lời giải đủ bước và 'Sai vì'."
+ },
+ {
+  "id": 5140,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đổi sin sang cos đúng; nhiễu là cộng/trừ π/2 sai chiều, lời giải kiểm từng phương án."
+ },
+ {
+  "id": 5141,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Câu đề lặp 'thì … thì' ('Ở một thời điểm nào đó thì từ thông … thì suất điện động').",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây dẫn quay đều quanh trục $xx'$ với tốc độ 150 vòng/phút trong một từ trường đều có cảm ứng từ $\\vec{B}$ vuông góc với trục $xx'$. Ở thời điểm từ thông gửi qua khung là 4 Wb thì suất điện động cảm ứng trong khung có độ lớn là $15\\pi$ V. Từ thông cực đại gửi qua khung là</p>"
+  }
+ },
+ {
+  "id": 5142,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hai bước (Φ01 từ hệ thức vuông pha, rồi E); nhiễu là quên/đảo √2, lời giải đủ."
+ },
+ {
+  "id": 5275,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nguyên tắc máy phát; nhiễu là các hiện tượng vật lí khác, ngắn và cân."
+ },
+ {
+  "id": 5276,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phân biệt tên theo chức năng (phần cảm/ứng) và theo vị trí (rôto/stato); phương án cùng mẫu."
+ },
+ {
+  "id": 5277,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải lặp 'Đáp án: A' và 'Chọn A', có đoạn lan man về rôto công suất lớn.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều, phần tạo ra từ trường gọi là phần cảm; phần có cuộn dây xuất hiện suất điện động cảm ứng gọi là phần ứng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: phần ứng (B) là nơi xuất hiện suất điện động; rôto (C) và stato (D) là tên gọi theo vị trí quay hay đứng yên, mỗi cái có thể là phần cảm hoặc phần ứng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 5278,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu D 'không xác định' không phải hiểu lầm vật lí nào; thay bằng bộ góp (vành khuyên – chổi quét), bộ phận dễ lẫn.",
+  "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 2,
+   "options": [
+    "nam châm điện.",
+    "nam châm vĩnh cửu.",
+    "cuộn dây dẫn.",
+    "bộ góp gồm vành khuyên và chổi quét."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều, phần ứng là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều, phần ứng là phần xuất hiện suất điện động cảm ứng, gồm các cuộn dây dẫn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nam châm điện (A) hay nam châm vĩnh cửu (B) tạo ra từ trường, thuộc phần cảm; bộ góp (D) chỉ dẫn dòng điện từ cuộn dây quay ra mạch ngoài.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn phần ứng với phần cảm: nam châm điện tạo từ trường chứ không phải nơi sinh suất điện động.",
+    "B": "Đảo vai trò hai bộ phận: nam châm vĩnh cửu tạo từ trường, thuộc phần cảm chứ không phải phần ứng.",
+    "D": "Lẫn bộ góp điện (dẫn dòng ra ngoài) với phần ứng sinh suất điện động."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5279,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B3"
+  ],
+  "ly_do": "Phương án C 'bộ phận đặt cố định gọi là stato' cũng đúng → hai đáp án đúng; đề lặp 'sau đây'. Thay C bằng 'phần cảm luôn là rôto'.",
+  "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "answer": 3,
+   "options": [
+    "Phần cảm là cuộn dây dẫn, phần ứng là nam châm.",
+    "Một trong hai bộ phận chính được đặt cố định, gọi là rôto.",
+    "Phần cảm luôn là bộ phận quay, gọi là rôto.",
+    "Phần cảm là nam châm, phần ứng là cuộn dây dẫn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Phát biểu nào sau đây về cấu tạo máy phát điện xoay chiều là đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát điện xoay chiều gồm phần cảm (nam châm, tạo từ trường) và phần ứng (cuộn dây, nơi xuất hiện suất điện động); bộ phận đứng yên gọi là stato, bộ phận quay gọi là rôto.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo vai trò phần cảm và phần ứng; B gọi bộ phận cố định là rôto trong khi đó là stato; C sai vì phần cảm có thể đứng yên (stato) khi khung dây quay.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Đảo vai trò hai bộ phận: nam châm là phần cảm, cuộn dây là phần ứng.",
+    "B": "Lẫn rôto (bộ phận quay) với stato (bộ phận đặt cố định).",
+    "C": "Đồng nhất phần cảm với rôto; ở máy có khung dây quay, phần cảm là stato."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5280,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức Φ0 = NBS; nhiễu là lẫn với E0 và quên N, lời giải có 'Sai vì'."
+ },
+ {
+  "id": 5281,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải lặp nhãn 'A. từ trường' rồi 'Chọn A', chưa nêu vì sao các phương án khác sai.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy phát điện xoay chiều một pha, phần cảm (nam châm điện hoặc nam châm vĩnh cửu) tạo ra từ trường.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dòng điện và suất điện động xoay chiều (B, D) xuất hiện ở cuộn dây phần ứng; lực làm quay máy (C) do nguồn cơ năng bên ngoài cung cấp.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 5282,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Máy phát điện xoay chiều ba pha và quan hệ e1 + e2 + e3 = 0 không thuộc yêu cầu cần đạt Vật lí 12 GDPT 2018."
+ },
+ {
+  "id": 5283,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Máy phát ba pha, lệch pha 2π/3 giữa các suất điện động — ngoài chương trình Vật lí 12 GDPT 2018."
+ },
+ {
+  "id": 5286,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B3"
+  ],
+  "ly_do": "Máy phát nhiều cặp cực nối động cơ có hệ số công suất 0,8 — kiến thức mạch xoay chiều chương trình cũ, ngoài GDPT 2018; đề dài nhiều bước."
+ },
+ {
+  "id": 5287,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Câu dẫn chỉ 'Máy phát điện xoay chiều', thiếu bối cảnh; 3 ý sai 1 ý đúng. Thêm bối cảnh máy có nam châm quay, chỉnh ý c, d thành 2 đúng 2 sai.",
+  "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nguyên tắc tạo ra dòng điện xoay chiều",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều một pha có nam châm quay bên trong (rôto) và các cuộn dây đặt cố định xung quanh (stato).</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Máy hoạt động dựa trên hiện tượng tự cảm.",
+     "answer": false
+    },
+    {
+     "text": "Nam châm quay là phần cảm, có tác dụng tạo ra từ trường.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động xoay chiều xuất hiện trong nam châm quay.",
+     "answer": false
+    },
+    {
+     "text": "Các cuộn dây đặt cố định là phần ứng, trong đó xuất hiện suất điện động cảm ứng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Máy phát điện xoay chiều hoạt động dựa trên hiện tượng cảm ứng điện từ, chứ không phải hiện tượng tự cảm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nam châm tạo ra từ trường nên là phần cảm; ở máy này nó quay nên là rôto.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Suất điện động xuất hiện trong các cuộn dây có từ thông biến thiên, chứ không phải trong nam châm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Từ thông qua các cuộn dây cố định biến thiên khi nam châm quay, nên các cuộn dây là phần ứng.</p>",
+   "difficultySource": null,
+   "distractorNotes": {
+    "0": "Lẫn cảm ứng điện từ với tự cảm.",
+    "2": "Lẫn phần cảm với phần ứng: suất điện động xuất hiện ở cuộn dây."
+   }
+  }
+ },
+ {
+  "id": 5289,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý b ('để tránh dòng Foucault') và c ('là phần ứng') không đúng/sai dứt khoát (lõi lá thép mỏng chính là để giảm Foucault; cuộn dây có thể là phần ứng); câu dẫn không thành câu với ý c."
+ },
+ {
+  "id": 5292,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh rôto N vòng trong từ trường stato; 4 ý kiểm tần số, E0, I0 theo thứ tự tăng dần, đúng/sai dứt khoát."
+ },
+ {
+  "id": 5295,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề ghi 'Vôn', 'lấy kết quả sau dấu phẩy một chữ số', đơn vị trong $…$ và '0,015' chưa bọc {,}.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy phát điện xoay chiều có khung dây phẳng gồm 500 vòng dây, mỗi vòng dây có diện tích 20 cm². Khung dây quay trong một từ trường đều có độ lớn cảm ứng từ là 0,015 T và hướng vuông góc với trục quay, tốc độ quay ổn định là 20 vòng/giây. Suất điện động cảm ứng cực đại là bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?</p>"
+  }
+ },
+ {
+  "id": 5296,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Số liệu '0,09', '5,0', '0,5' trong $…$ chưa bọc {,}, đơn vị viết trong công thức; 'lấy sau dấu phẩy hai chữ số' chưa theo cách ghi làm tròn của đề Bộ.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Rôto của một máy phát điện xoay chiều gồm 8 vòng dây, mỗi vòng có diện tích 0,09 m², điện trở của rôto là 5,0 Ω. Rôto quay trong từ trường của stato có độ lớn cảm ứng từ là 0,5 T với tần số không đổi 50 Hz. Nối đầu ra của máy phát với một điện trở $R = 45$ Ω. Cường độ dòng điện cực đại chạy qua điện trở là bao nhiêu ampe (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ }
 ]

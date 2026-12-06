@@ -57,14 +57,20 @@
   ],
   "ly_do": "Phương án C dùng hạt \"${}_0^1H$\" không tồn tại (nhiễu bịa), B dùng dấu trừ Unicode; thay C bằng phương trình chỉ bảo toàn số khối mà sai điện tích.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
+   "answer": 3,
    "options": [
     "${}_{11}^{23}{Na}+_1^1H\\rightarrow_{11}^{24}Na+_0^1n$",
     "${}_{11}^{23}Na+{}_1^2H\\rightarrow{}_{11}^{24}Na+{}_{-1}^0e$",
     "${}_{11}^{23}Na+{}_1^2H\\rightarrow{}_{11}^{24}Na+{}_0^1n$",
     "${}_{11}^{23}{Na}+_1^2H\\rightarrow_{11}^{24}Na+_1^1H$"
    ],
-   "answer": 3,
+   "question": "Phản ứng hạt nhân nào dưới đây là đúng?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân phải bảo toàn số nucleon $A$ và điện tích $Z$.</p><p class=\"text-base leading-relaxed my-2\">D: số nucleon $23+2=24+1$; điện tích $11+1=11+1$, thoả cả hai.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A có vế trái $A=24$, $Z=12$, vế phải $A=25$, $Z=11$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B có vế trái $A=25$, vế phải $A=24$; điện tích vế trái 12, vế phải 10.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C bảo toàn số nucleon ($25=25$) nhưng điện tích vế trái là 12, vế phải chỉ 11.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Vế phải có số nucleon 25, vế trái 24; điện tích cũng lệch.",
     "B": "Electron không mang nucleon: số nucleon và điện tích đều lệch.",
@@ -150,7 +156,11 @@
   ],
   "ly_do": "Ý a–c chỉ là cụm từ \"Bảo toàn điện tích.\", ý c ghép hai định luật; lời giải ý d viết sai \"tổng số proton được bảo toàn\". Viết lại 4 ý trọn câu, 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định luật bảo toàn trong phản ứng hạt nhân",
    "question": "<p>Xét hệ các hạt trước và sau một phản ứng hạt nhân. Mỗi phát biểu sau đây đúng hay sai?</p>",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Tổng điện tích của các hạt trước và sau phản ứng bằng nhau.",
@@ -170,6 +180,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phản ứng hạt nhân tuân theo định luật bảo toàn điện tích.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phản ứng hạt nhân tuân theo định luật bảo toàn số nucleon (số khối).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khối lượng nghỉ không bảo toàn: phản ứng toả năng lượng thì tổng khối lượng nghỉ giảm, phản ứng thu năng lượng thì tăng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số proton có thể thay đổi, ví dụ phóng xạ $\\beta^-$: $n\\to p+e^-+\\bar{\\nu}$ làm số proton tăng 1; chỉ tổng điện tích là bảo toàn.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Khối lượng nghỉ thay đổi do năng lượng toả ra hoặc thu vào.",
     "3": "Phóng xạ β làm số proton thay đổi; chỉ điện tích bảo toàn."

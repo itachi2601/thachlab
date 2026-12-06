@@ -18,19 +18,25 @@
   ],
   "ly_do": "Phương án lệch cấu trúc (có/không đơn vị rad), nhiễu 'π/6' và '4 rad' không ứng hiểu lầm thật; thay bằng nhầm pha ban đầu với pha tại thời điểm t và đổi dấu pha.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
    "options": [
     "$120\\pi$ rad.",
     "$\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$ rad.",
     "$\\dfrac{\\pi}{3}$ rad.",
     "$-\\dfrac{\\pi}{3}$ rad."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện $i = 4\\cos\\left(120\\pi t + \\dfrac{\\pi}{3}\\right)$ có pha ban đầu là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dạng tổng quát $i=I_0\\cos(\\omega t+\\varphi)$: pha ban đầu là $\\varphi$, tức pha tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $i=4\\cos\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$: $I_0=4$ A, $\\omega=120\\pi$ rad/s, $\\varphi=\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $120\\pi$ là tần số góc $\\omega$ (đơn vị rad/s); $\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$ là pha tại thời điểm $t$, chỉ bằng pha ban đầu khi $t=0$; $-\\dfrac{\\pi}{3}$ đổi sai dấu hằng số cộng trong ngoặc.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lẫn pha ban đầu với tần số góc $\\omega$, là hệ số của $t$.",
     "B": "Lẫn pha ban đầu với pha tại thời điểm $t$; pha ban đầu là giá trị pha lúc $t=0$.",
     "D": "Đổi dấu hằng số cộng trong ngoặc côsin; đề cho $+\\dfrac{\\pi}{3}$."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -63,19 +69,25 @@
   ],
   "ly_do": "Phương án dùng kí hiệu I (hiệu dụng) cho giá trị cực đại, thiếu khoảng cách số–đơn vị; lời giải dùng <br> và nhãn 'A.'.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
    "options": [
     "$4$ A.",
     "$2{,}83$ A.",
     "$2$ A.",
     "$1{,}41$ A."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trong mạch không phân nhánh có dạng $i = 2\\cos100\\pi t$ A. Cường độ dòng điện cực đại trong mạch là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Biểu thức chuẩn $i=I_0\\cos(\\omega t+\\varphi)$: hệ số đứng trước hàm côsin là cường độ cực đại.</p><p class=\"text-base leading-relaxed my-2\">$i=2\\cos100\\pi t$ nên $I_0=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $4$ A là khoảng biến thiên từ $-2$ A đến $2$ A (đỉnh – đỉnh), không phải cực đại; $2{,}83$ A $=2\\sqrt{2}$ A là nhân thêm $\\sqrt{2}$ như thể $2$ A là giá trị hiệu dụng; $1{,}41$ A $=\\dfrac{2}{\\sqrt{2}}$ A là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy khoảng từ $-2$ A đến $2$ A (đỉnh – đỉnh) làm giá trị cực đại.",
     "B": "Coi $2$ A là giá trị hiệu dụng rồi nhân $\\sqrt{2}$; thực ra $2$ A đã là biên độ.",
     "D": "Chia biên độ cho $\\sqrt{2}$ ra giá trị hiệu dụng, trong khi đề hỏi giá trị cực đại."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -95,19 +107,25 @@
   ],
   "ly_do": "B (sin) và D (cos(100πt − π/2)) là cùng một biểu thức, nhiễu trùng nhau; thay D bằng lỗi ω = πf; lời giải bỏ <br>.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
    "options": [
     "$i = \\sqrt{3}\\cos(100\\pi t)$ (A).",
     "$i = \\sqrt{6}\\sin(100\\pi t)$ (A).",
     "$i = \\sqrt{6}\\cos(100\\pi t)$ (A).",
     "$i = \\sqrt{6}\\cos(50\\pi t)$ (A)."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có tần số $f = 50$ Hz có cường độ hiệu dụng $I = \\sqrt{3}$ A. Lúc $t = 0$, cường độ tức thời là $i = 2{,}45$ A. Biểu thức của dòng điện tức thời là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có dạng $i=I_0\\cos(\\omega t+\\varphi)$ với $I_0=I\\sqrt{2}$, $\\omega=2\\pi f$; pha ban đầu tìm từ $i(0)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot50=100\\pi$ rad/s; $I_0=\\sqrt{3}\\cdot\\sqrt{2}=\\sqrt{6}\\approx2{,}45$ A.</p><p class=\"text-base leading-relaxed my-2\">$i(0)=2{,}45$ A $=I_0$ nên $\\cos\\varphi=1$, suy ra $\\varphi=0$: $i=\\sqrt{6}\\cos(100\\pi t)$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy giá trị hiệu dụng $\\sqrt{3}$ A làm biên độ, cho $i(0)\\approx1{,}73$ A; B cho $i(0)=\\sqrt{6}\\sin0=0$; D dùng $\\omega=\\pi f=50\\pi$ rad/s, ứng với tần số $25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy cường độ hiệu dụng làm biên độ: quên nhân $\\sqrt{2}$ để ra $I_0$.",
     "B": "Dùng hàm sin nên $i(0)=0$, bỏ qua dữ kiện $i(0)=2{,}45$ A bằng giá trị cực đại.",
     "D": "Tính $\\omega=\\pi f$ thay vì $2\\pi f$, nên tần số góc chỉ bằng một nửa."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -128,19 +146,25 @@
   ],
   "ly_do": "Nhiễu 100 V, 300 V, 220 V là số bịa; thay bằng U0 (quên chia √2), U0/2 và lỗi không bình phương i/I0 (ra 100√6 V).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
    "options": [
     "$100\\sqrt{2}$ V.",
     "$200$ V.",
     "$200\\sqrt{2}$ V.",
     "$100\\sqrt{6}$ V."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Mạch điện xoay chiều có độ lệch pha giữa điện áp và cường độ dòng điện chạy trong mạch là $\\pi/2$. Tại một thời điểm $t$, cường độ dòng điện trong mạch có giá trị 2 A thì điện áp giữa hai đầu mạch là $100\\sqrt{6}$ V. Biết cường độ dòng điện cực đại là 4 A. Điện áp hiệu dụng giữa hai đầu mạch điện có giá trị</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp và dòng điện vuông pha nên $\\left(\\dfrac{i}{I_0}\\right)^2+\\left(\\dfrac{u}{U_0}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{2}{4}\\right)^2+\\dfrac{(100\\sqrt{6})^2}{U_0^2}=1$, nên $\\dfrac{60000}{U_0^2}=0{,}75$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_0=\\sqrt{80000}=200\\sqrt{2}$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U=\\dfrac{U_0}{\\sqrt{2}}=200$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $200\\sqrt{2}$ V là $U_0$, quên chia $\\sqrt{2}$; $100\\sqrt{2}$ V là lấy $U=\\dfrac{U_0}{2}$; $100\\sqrt{6}$ V ứng với viết $\\dfrac{i}{I_0}$ không bình phương: $0{,}5+\\dfrac{60000}{U_0^2}=1$ cho $U_0=200\\sqrt{3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "distractorNotes": {
     "A": "Tính đúng $U_0=200\\sqrt{2}$ V nhưng lấy $U=U_0/2$ thay vì $U_0/\\sqrt{2}$.",
     "C": "Dừng ở $U_0=200\\sqrt{2}$ V, quên chia $\\sqrt{2}$ để ra giá trị hiệu dụng.",
     "D": "Viết $\\dfrac{i}{I_0}$ không bình phương trong hệ thức vuông pha nên $U_0=200\\sqrt{3}$ V."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -152,14 +176,25 @@
   ],
   "ly_do": "Phương án thiếu khoảng cách số–đơn vị (5A, 50Hz, 0,02s), thiếu dấu chấm; lời giải dùng <br>.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
    "options": [
     "Cường độ dòng điện hiệu dụng bằng 5 A.",
     "Tần số của dòng điện bằng 50 Hz.",
     "Biên độ của dòng điện bằng 5 A.",
     "Chu kì của dòng điện bằng 0,02 s."
    ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos(\\omega t+\\varphi)$: hệ số trước côsin là biên độ, $f=\\dfrac{\\omega}{2\\pi}$, $T=\\dfrac{1}{f}$, giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0=5$ A; $\\omega=100\\pi$ rad/s nên $f=50$ Hz, $T=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{5}{\\sqrt{2}}\\approx3{,}54$ A, không bằng $5$ A: kết luận A sai vì lấy biên độ làm giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">B, C, D đúng: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz; biên độ $I_0=5$ A; $T=\\dfrac{1}{50}=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có cường độ tức thời là $i = 5\\cos(100\\pi t +\\varphi)$, kết luận nào sau đây là <b>sai</b>?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos(\\omega t+\\varphi)$: hệ số trước côsin là biên độ, $f=\\dfrac{\\omega}{2\\pi}$, $T=\\dfrac{1}{f}$, giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0=5$ A; $\\omega=100\\pi$ rad/s nên $f=50$ Hz, $T=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{5}{\\sqrt{2}}\\approx3{,}54$ A, không bằng $5$ A: kết luận A sai vì lấy biên độ làm giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">B, C, D đúng: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz; biên độ $I_0=5$ A; $T=\\dfrac{1}{50}=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: $\\omega = 100\\pi$ nên $f = \\omega/2\\pi = 50$ Hz.",
+    "C": "Phát biểu này đúng: hệ số đứng trước hàm côsin là biên độ $I_0 = 5$ A.",
+    "D": "Phát biểu này đúng: $T = 1/f = 1/50 = 0{,}02$ s."
+   },
+   "difficultySource": null
   }
  },
  {
@@ -217,19 +252,25 @@
   ],
   "ly_do": "Nhiễu D '70πt' không ứng lỗi nào; thay bằng '100π' (nhầm pha với tần số góc). Giữ câu này thay cho #2052.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
    "options": [
     "$50\\pi t$.",
     "$0$.",
     "$100\\pi t$.",
     "$100\\pi$."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có biểu thức cường độ dòng điện $i=4\\cos(100\\pi t)\\ (\\mathrm{A})$. Pha của dòng điện ở thời điểm t là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện $i=I_0\\cos(\\omega t+\\varphi)$ có pha tại thời điểm $t$ là đối số của hàm côsin: $\\omega t+\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">Với $i=4\\cos(100\\pi t)$: $\\omega=100\\pi$ rad/s, $\\varphi=0$, nên pha là $100\\pi t$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0$ là pha ban đầu $\\varphi$; $100\\pi$ là tần số góc $\\omega$, thiếu thừa số $t$; $50\\pi t$ là lấy $\\pi f t$ thay cho $2\\pi f t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "distractorNotes": {
     "A": "Lấy $\\pi f t$ thay cho $\\omega t=2\\pi f t$, nên hệ số chỉ còn một nửa.",
     "B": "Lẫn pha tại thời điểm $t$ với pha ban đầu $\\varphi=0$.",
     "D": "Lẫn pha với tần số góc $\\omega$: pha là $\\omega t+\\varphi$, phụ thuộc thời gian."
-   }
+   },
+   "difficultySource": null
   }
  },
  {
@@ -241,19 +282,25 @@
   ],
   "ly_do": "Nhiễu D '100 Hz' không ứng lỗi nào và ghi chú C/D lệch nhau; thay D bằng 377 Hz (lẫn f với ω = 120π ≈ 377 rad/s).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
    "options": [
     "60 Hz.",
     "50 Hz.",
     "120 Hz.",
     "377 Hz."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều có phương trình $u=220\\sqrt{2}\\cos(120\\pi t)\\ (\\mathrm{V},\\mathrm{s})$. Tần số của điện áp là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp $u=U_0\\cos(\\omega t)$ có tần số $f=\\dfrac{\\omega}{2\\pi}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=120\\pi$ rad/s nên $f=\\dfrac{120\\pi}{2\\pi}=60$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 120 Hz là chia $\\omega$ cho $\\pi$ thay vì $2\\pi$; 50 Hz là tần số lưới điện quen thuộc, không tính từ phương trình; 377 Hz là giá trị $\\omega=120\\pi\\approx377$ rad/s, lẫn tần số với tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "distractorNotes": {
     "B": "Lấy luôn tần số lưới điện quen thuộc 50 Hz, không tính $f=\\dfrac{\\omega}{2\\pi}$ từ phương trình.",
     "C": "Chia $\\omega$ cho $\\pi$ thay vì $2\\pi$, nên tần số bị nhân đôi.",
     "D": "Lẫn tần số với tần số góc: $\\omega=120\\pi\\approx377$ rad/s."
-   }
+   },
+   "difficultySource": null
   }
  },
  {

@@ -75,15 +75,20 @@
   ],
   "ly_do": "Chưa in đậm \"không\"; đáp án D dài nhất (ghép cả ý khoảng cách lẫn khối lượng); lời giải câu khái niệm lại dùng khuôn \"Công thức/Thay số/Kết quả\".",
   "moi": {
-   "question": "Câu nào dưới đây <b>không</b> phải là nội dung mô hình khí lí tưởng?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thuyết động học phân tử chất khí",
+   "answer": 3,
    "options": [
     "Khi chưa va chạm, lực tương tác giữa các phân tử khí rất yếu, có thể bỏ qua.",
     "Giữa hai lần va chạm liên tiếp, phân tử khí chuyển động thẳng đều.",
     "Va chạm giữa các phân tử khí với nhau và với thành bình là va chạm hoàn toàn đàn hồi.",
     "Các phân tử khí được coi là chất điểm nên có thể bỏ qua khối lượng của chúng."
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mô hình khí lí tưởng coi phân tử là chất điểm: bỏ qua kích thước, bỏ qua lực tương tác khi chưa va chạm, giữa hai va chạm chuyển động thẳng đều, va chạm hoàn toàn đàn hồi. Vậy A, B, C đều là nội dung của mô hình.</p><p class=\"text-base leading-relaxed my-2\">D sai vì chất điểm vẫn có khối lượng; chính khối lượng và tốc độ phân tử tạo ra áp suất khi va chạm thành bình. Đại lượng được bỏ qua là kích thước, không phải khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Câu nào dưới đây <b>không</b> phải là nội dung mô hình khí lí tưởng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mô hình khí lí tưởng coi phân tử là chất điểm: bỏ qua kích thước, bỏ qua lực tương tác khi chưa va chạm, giữa hai va chạm chuyển động thẳng đều, va chạm hoàn toàn đàn hồi. Vậy A, B, C đều là nội dung của mô hình.</p><p class=\"text-base leading-relaxed my-2\">D sai vì chất điểm vẫn có khối lượng; chính khối lượng và tốc độ phân tử tạo ra áp suất khi va chạm thành bình. Đại lượng được bỏ qua là kích thước, không phải khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -121,7 +126,11 @@
   ],
   "ly_do": "Ý c \"động năng trung bình\" sai với O2 lưỡng nguyên tử (lời giải tự ghi phải sửa thành \"tịnh tiến\"); đề cho O2 \"khối lượng mol nguyên tử 16 g/mol\" khiến HS tính m_B > m_A và chọn d Đúng; lời giải chép nhận xét đề Sở. Hình chỉ là một bình bị cắt, nền xám, không mang dữ kiện — thầy cân nhắc bỏ hình.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Thuyết động học phân tử chất khí",
    "question": "Hai bình có cùng thể tích chứa khí ở cùng nhiệt độ và cùng áp suất: bình A chứa khí oxygen ($\\text{O}_2$, khối lượng mol 32 g/mol), bình B chứa khí neon (Ne, khối lượng mol 20 g/mol).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224507025-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:259.2px;height:auto\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Các phân tử khí ở hai bình chuyển động hỗn loạn, không ngừng.",
@@ -141,6 +150,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo thuyết động học phân tử, phân tử khí ở mọi bình luôn chuyển động hỗn loạn, không ngừng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ $pV = nRT$, hai bình cùng $p$, $V$, $T$ nên cùng số mol $n$; số phân tử $N = nN_A$ ở hai bình bằng nhau, chứ không phải bình B ít hơn.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Động năng tịnh tiến trung bình $\\overline{E}_d = \\frac{3}{2}kT$ chỉ phụ thuộc nhiệt độ; hai bình cùng $T$ nên bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cùng số mol nên $\\frac{m_B}{m_A} = \\frac{M_B}{M_A} = \\frac{20}{32} \\lt 1$; khối lượng khí bình B nhỏ hơn bình A, chứ không phải lớn hơn.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Cùng p, V, T thì cùng số mol, nên số phân tử hai bình bằng nhau.",
     "3": "Lấy nhầm 16 g/mol cho O2 sẽ ra bình B nặng hơn; đúng là 32 g/mol nên bình A nặng hơn."

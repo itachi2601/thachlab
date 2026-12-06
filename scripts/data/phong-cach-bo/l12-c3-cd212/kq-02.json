@@ -19,15 +19,20 @@
   ],
   "ly_do": "Nhiễu 1380, 1806, 795 không ứng với lỗi tính nào (tỉ số $T_2/T_1$ vô nghĩa); \"Một mol\" thừa; \"0oC\" mất ký hiệu độ. Thay bằng: quên căn, dùng 900 thay 1173 K, đảo tỉ số.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng khí có tốc độ căn quân phương của các phân tử là $460$ m/s ở $0^\\circ\\text{C}$. Tốc độ căn quân phương của các phân tử khí này ở nhiệt độ $900^\\circ\\text{C}$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
    "options": [
     "$1976$ m/s.",
     "$835$ m/s.",
     "$954$ m/s.",
     "$222$ m/s."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng khí có tốc độ căn quân phương của các phân tử là $460$ m/s ở $0^\\circ\\text{C}$. Tốc độ căn quân phương của các phân tử khí này ở nhiệt độ $900^\\circ\\text{C}$ là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương $v=\\sqrt{\\dfrac{3RT}{M}}$ tỉ lệ với $\\sqrt{T}$ (cùng một chất khí, $T$ tuyệt đối) nên $\\dfrac{v_2}{v_1}=\\sqrt{\\dfrac{T_2}{T_1}}$.</p><p class=\"text-base leading-relaxed my-2\">$T_1=0+273=273$ K; $T_2=900+273=1173$ K.</p><p class=\"text-base leading-relaxed my-2\">$v_2=460\\cdot\\sqrt{\\dfrac{1173}{273}}\\approx954$ m/s.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $460\\cdot\\dfrac{1173}{273}\\approx1976$ m/s là kết quả khi quên lấy căn bậc hai.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì $460\\cdot\\sqrt{\\dfrac{900}{273}}\\approx835$ m/s là kết quả khi dùng $900$ thay vì $1173$ K.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $460\\cdot\\sqrt{\\dfrac{273}{1173}}\\approx222$ m/s là kết quả khi đảo tỉ số; nhiệt độ tăng thì tốc độ phải tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên lấy căn bậc hai của tỉ số nhiệt độ.",
     "B": "Dùng nhiệt độ Celsius 900 thay vì 1173 K cho trạng thái sau.",
@@ -140,11 +145,11 @@
  },
  {
   "id": 425173,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý d) khẳng định \"vỏ bình toả ra môi trường 1,7·10⁵ J\" chỉ đúng nếu mọi nhiệt vỏ mất đi đều ra môi trường; thực tế khí còn lại giãn nở, nguội đi cũng nhận nhiệt từ vỏ và khí thoát ra mang theo năng lượng. Phép tính của mình: $m_2/m_1=\\frac12\\cdot\\frac{400}{300}=\\frac23$, khí thoát 1 kg nên $m_1=3$ kg, vỏ 2 kg, $Q=2\\cdot850\\cdot100=1,7\\cdot10^5$ J khớp đáp số nhưng giả thiết ngầm; a), b), c) đúng. Cần thầy quyết giữ hay đổi ý d)."
+  "ly_do": "Ý d) khẳng định \"vỏ bình toả ra môi trường 1,7·10⁵ J\" chỉ đúng nếu mọi nhiệt vỏ mất đi đều ra môi trường; thực tế khí còn lại giãn nở, nguội đi cũng nhận nhiệt từ vỏ và khí thoát ra mang theo năng lượng. Phép tính của mình: $m_2/m_1=\\frac12\\cdot\\frac{400}{300}=\\frac23$, khí thoát 1 kg nên $m_1=3$ kg, vỏ 2 kg, $Q=2\\cdot850\\cdot100=1,7\\cdot10^5$ J khớp đáp số nhưng giả thiết ngầm; a), b), c) đúng. Cần thầy quyết giữ hay đổi ý d). · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 426017,
@@ -194,15 +199,20 @@
   ],
   "ly_do": "Dùng lẫn \"vận tốc/tốc độ\", phương án A thiếu dấu chấm, lời giải một đoạn không nói vì sao A, C, D sai; đáp án B đúng giữ nguyên.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Xét một khối khí lí tưởng đơn nguyên tử. Khi một phân tử có tốc độ bằng căn bậc hai của trung bình bình phương tốc độ (tốc độ căn quân phương) thì</p>",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 1,
    "options": [
     "động lượng của phân tử đó bằng động lượng trung bình của tất cả các phân tử.",
     "động năng của phân tử đó bằng động năng trung bình của tất cả các phân tử.",
     "động năng của phân tử đó bằng giá trị căn quân phương của động năng các phân tử.",
     "phân tử đó có động năng lớn nhất trong tất cả các phân tử."
    ],
-   "answer": 1,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tử có tốc độ $v_{rms}=\\sqrt{\\overline{v^2}}$ có động năng $\\dfrac{1}{2}mv_{rms}^2=\\dfrac{1}{2}m\\overline{v^2}=\\overline{W_d}$, đúng bằng động năng trung bình.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì động lượng là vectơ, trung bình của các phân tử chuyển động hỗn loạn bằng không, còn động lượng của phân tử này có độ lớn $mv_{rms}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì động năng của phân tử đó bằng động năng trung bình, không bằng căn quân phương của động năng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì có những phân tử nhanh hơn tốc độ căn quân phương nên có động năng lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét một khối khí lí tưởng đơn nguyên tử. Khi một phân tử có tốc độ bằng căn bậc hai của trung bình bình phương tốc độ (tốc độ căn quân phương) thì</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân tử có tốc độ $v_{rms}=\\sqrt{\\overline{v^2}}$ có động năng $\\dfrac{1}{2}mv_{rms}^2=\\dfrac{1}{2}m\\overline{v^2}=\\overline{W_d}$, đúng bằng động năng trung bình.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì động lượng là vectơ, trung bình của các phân tử chuyển động hỗn loạn bằng không, còn động lượng của phân tử này có độ lớn $mv_{rms}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì động năng của phân tử đó bằng động năng trung bình, không bằng căn quân phương của động năng.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì có những phân tử nhanh hơn tốc độ căn quân phương nên có động năng lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -225,15 +235,20 @@
   ],
   "ly_do": "Nhiễu A (1578), C (1005) không ứng với lỗi tính nào; đề ghi $R=8,31$ dấu phẩy trong $…$ và kết thúc bằng xuống dòng. Thay bằng quên hệ số 3 (783), dùng 22 thay 295 K (370), giữ 43 (không đổi g sang kg).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí helium (coi là khí lí tưởng) có nhiệt độ $22^\\circ\\text{C}$. Cho biết hằng số khí lí tưởng $R = 8{,}31$ J/(mol·K) và khối lượng mol của helium là $M = 4$ g/mol. Tốc độ căn quân phương của các nguyên tử helium có giá trị vào khoảng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
    "options": [
     "$783$ m/s.",
     "$370$ m/s.",
     "$43$ m/s.",
     "$1356$ m/s."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí helium (coi là khí lí tưởng) có nhiệt độ $22^\\circ\\text{C}$. Cho biết hằng số khí lí tưởng $R = 8{,}31$ J/(mol·K) và khối lượng mol của helium là $M = 4$ g/mol. Tốc độ căn quân phương của các nguyên tử helium có giá trị vào khoảng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí helium coi là khí lí tưởng đơn nguyên tử nên tốc độ căn quân phương $v=\\sqrt{\\dfrac{3RT}{M}}$, trong đó $T$ tính bằng kelvin và $M$ tính bằng kg/mol.</p><p class=\"text-base leading-relaxed my-2\">$T=22+273=295$ K; $M=4\\ \\text{g/mol}=4\\cdot10^{-3}$ kg/mol.</p><p class=\"text-base leading-relaxed my-2\">$v=\\sqrt{\\dfrac{3\\cdot8{,}31\\cdot295}{4\\cdot10^{-3}}}\\approx1356$ m/s.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $\\sqrt{\\dfrac{RT}{M}}\\approx783$ m/s là kết quả khi quên hệ số $3$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì dùng $T=22$ K thay vì $295$ K cho $\\sqrt{\\dfrac{3RT}{M}}\\approx370$ m/s.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $\\sqrt{\\dfrac{3\\cdot8{,}31\\cdot295}{4}}\\approx43$ m/s là kết quả khi để $M=4$ mà không đổi sang kg/mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên hệ số 3 trong công thức căn quân phương.",
     "B": "Dùng nhiệt độ Celsius 22 thay vì 295 K.",

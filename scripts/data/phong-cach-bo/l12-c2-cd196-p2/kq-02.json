@@ -20,6 +20,10 @@
   ],
   "ly_do": "Nhiễu bịa: phương án B '100$^{0}$' thiếu đơn vị, A và D chỉ là trên/dưới 100; đáp án 'nhiệt độ sôi' lặp lại câu hỏi.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 2,
    "options": [
     "nhiệt độ bất kì, miễn là có đun nóng.",
     "$100\\,^{\\circ}\\mathrm{C}$ với mọi chất lỏng.",
@@ -27,8 +31,9 @@
     "nhiệt độ phòng, không cần đun."
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Sự sôi của chất lỏng xảy ra ở</p>",
-   "answer": 2,
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự sôi xảy ra ở nhiệt độ xác định gọi là nhiệt độ sôi; nhiệt độ này phụ thuộc bản chất chất lỏng và áp suất khí trên mặt thoáng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: không phải mọi chất lỏng đều sôi ở $100\\,^{\\circ}\\mathrm{C}$ (chỉ nước ở áp suất chuẩn); sự sôi cũng không xảy ra ở nhiệt độ bất kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Sự sôi chỉ xảy ra ở nhiệt độ sôi xác định.",
     "B": "Chỉ nước ở áp suất chuẩn mới sôi ở $100\\,^{\\circ}\\mathrm{C}$.",
@@ -38,20 +43,21 @@
  },
  {
   "id": 1548870,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B7",
    "B11"
   ],
-  "ly_do": "Câu phủ định chưa in đậm chữ không; phương án A thiếu điều kiện áp suất chuẩn và đơn vị '100$^{o}$C' sai định dạng. [Dò lần 2: thêm áp suất khí quyển chuẩn]",
+  "ly_do": "Câu phủ định chưa in đậm chữ không; phương án A thiếu điều kiện áp suất chuẩn và đơn vị '100$^{o}$C' sai định dạng. [Dò lần 2: thêm áp suất khí quyển chuẩn] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Trong các phát biểu sau, phát biểu nào <b>không</b> đúng khi nói về sự sôi?</p>",
+   "question": "Trong các phát biểu sau, phát biểu nào <b>không</b> đúng khi nói về sự sôi?",
    "options": [
-    "Ở áp suất khí quyển chuẩn, nước sôi ở $100\\,^{\\circ}\\mathrm{C}$; nhiệt độ này gọi là nhiệt độ sôi của nước.",
+    "Ở áp suất khí quyển chuẩn, nước sôi ở nhiệt độ $100\\,^\\circ\\text{C}$. Nhiệt độ này gọi là nhiệt độ sôi của nước.",
     "Trong suốt thời gian sôi, nhiệt độ của nước không thay đổi.",
     "Trong suốt thời gian sôi, nhiệt độ của nước tăng dần.",
-    "Sự sôi là một sự bay hơi đặc biệt: nước vừa bay hơi tạo ra các bọt khí vừa bay hơi trên mặt thoáng."
-   ]
+    "Sự sôi là một sự bay hơi đặc biệt. Trong suốt thời gian sôi, nước vừa bay hơi tạo ra các bọt khí vừa bay hơi trên mặt thoáng."
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong suốt thời gian sôi, nhiệt độ của chất lỏng không đổi vì nhiệt lượng cung cấp dùng để hóa hơi.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu C (nhiệt độ tăng dần) sai nên là đáp án cần chọn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B, D: đều là phát biểu đúng về sự sôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
   }
  },
  {
@@ -74,14 +80,20 @@
   ],
   "ly_do": "Phương án B 'giảm thể tích nước cần bơm' vô nghĩa; D viết '100°C' sai định dạng; đáp án A đầu danh sách.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 2,
    "options": [
     "Có thể, chỉ cần khuấy nước thật mạnh.",
     "Không thể, vì nước muốn sôi phải tăng nhiệt độ đến $100\\,^{\\circ}\\mathrm{C}$.",
     "Có thể, chỉ cần hút khí để giảm áp suất tác dụng lên mặt thoáng của nước.",
     "Có thể, chỉ cần thổi thêm khí để tăng áp suất tác dụng lên mặt thoáng của nước."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Có thể làm cho nước sôi mà không cần đun được không?</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ sôi giảm khi áp suất khí trên mặt thoáng giảm. Hút khí để giảm áp suất thì nước có thể sôi ở nhiệt độ thấp hơn $100\\,^{\\circ}\\mathrm{C}$, kể cả ở nhiệt độ thường mà không cần đun.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: khuấy nước không làm đổi nhiệt độ sôi; tăng áp suất làm nước khó sôi hơn; nhiệt độ sôi không cố định ở $100\\,^{\\circ}\\mathrm{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Khuấy mạnh không làm nhiệt độ sôi hạ xuống.",
     "B": "Nhiệt độ sôi phụ thuộc áp suất nên có thể thấp hơn $100\\,^{\\circ}\\mathrm{C}$.",
@@ -98,12 +110,20 @@
   ],
   "ly_do": "Đơn vị '100$^{∘}$C' sai định dạng, phương án thiếu dấu chấm cuối.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 1,
    "options": [
     "không thể luộc chín trứng trong nước sôi vì áp suất trên đó lớn hơn áp suất chuẩn (1 atm) nên nước sôi ở nhiệt độ thấp hơn $100\\,^{\\circ}\\mathrm{C}$.",
     "không thể luộc chín trứng trong nước sôi vì áp suất trên đó nhỏ hơn áp suất chuẩn (1 atm) nên nước sôi ở nhiệt độ thấp hơn $100\\,^{\\circ}\\mathrm{C}$.",
     "có thể luộc chín trứng trong nước sôi vì áp suất trên đó nhỏ hơn áp suất chuẩn (1 atm) nên nước sôi ở nhiệt độ cao hơn $100\\,^{\\circ}\\mathrm{C}$.",
     "có thể luộc chín trứng trong nước sôi vì áp suất trên đó lớn hơn áp suất chuẩn (1 atm) nên nước sôi ở nhiệt độ cao hơn $100\\,^{\\circ}\\mathrm{C}$."
-   ]
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở trên núi cao người ta</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên núi cao áp suất khí quyển nhỏ hơn áp suất chuẩn (1 atm) nên nước sôi ở nhiệt độ thấp hơn 100°C.</p><p class=\"text-base leading-relaxed my-2\">Ở nhiệt độ này trứng khó chín nên không thể luộc chín trứng trong nước sôi. Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -115,15 +135,20 @@
   ],
   "ly_do": "Đề dài, hai khẳng định (1)(2) đóng vai Phần II nhưng ép thành Phần I với phương án 'chỉ (1)/chỉ (2)/cả hai'; viết lại thành một câu hỏi nguyên nhân.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một bình cầu thuỷ tinh chứa không đầy nước nóng khoảng $80\\,^{\\circ}\\mathrm{C}$ và được nút kín. Dội nước lạnh lên phần trên gần cổ bình thì nước trong bình lại sôi. Nguyên nhân là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 2,
    "options": [
     "nhiệt độ nước trong bình tăng lên đến $100\\,^{\\circ}\\mathrm{C}$.",
     "áp suất hơi trên mặt nước tăng nên nhiệt độ sôi giảm.",
     "áp suất hơi trên mặt nước giảm nên nhiệt độ sôi hạ xuống đến khoảng $80\\,^{\\circ}\\mathrm{C}$.",
     "nước lạnh dội bên ngoài truyền nhiệt làm nước trong bình nóng thêm."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một bình cầu thuỷ tinh chứa không đầy nước nóng khoảng $80\\,^{\\circ}\\mathrm{C}$ và được nút kín. Dội nước lạnh lên phần trên gần cổ bình thì nước trong bình lại sôi. Nguyên nhân là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ sôi của chất lỏng giảm khi áp suất khí trên mặt thoáng giảm.</p><p class=\"text-base leading-relaxed my-2\">Dội nước lạnh làm hơi nước trong bình ngưng tụ bớt, áp suất hơi trên mặt nước giảm, nhiệt độ sôi hạ xuống đến khoảng $80\\,^{\\circ}\\mathrm{C}$ nên nước sôi trở lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt độ nước không tăng lên $100\\,^{\\circ}\\mathrm{C}$; áp suất không tăng; nước lạnh bên ngoài làm hơi nguội đi chứ không làm nóng nước.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nước không được đun thêm; nhiệt độ nước không tăng lên.",
     "B": "Áp suất tăng làm nhiệt độ sôi tăng, và dội nước lạnh làm áp suất giảm.",
@@ -139,15 +164,20 @@
   ],
   "ly_do": "Nhiễu A 'ôxi là chất khí' lặp lại đề, D 'bằng nhiệt độ bay hơi' bịa; thay bằng hiểu lầm 'khí thì không thể hoá lỏng' và nhầm với nhiệt độ nóng chảy.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Ở nhiệt độ trong phòng và áp suất khí quyển, chỉ có thể có khí ôxi, không thể có ôxi lỏng vì</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 1,
    "options": [
     "ôxi là chất khí nên không thể hoá lỏng.",
     "nhiệt độ trong phòng cao hơn nhiệt độ sôi của ôxi.",
     "nhiệt độ trong phòng thấp hơn nhiệt độ sôi của ôxi.",
     "nhiệt độ trong phòng thấp hơn nhiệt độ nóng chảy của ôxi."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở nhiệt độ trong phòng và áp suất khí quyển, chỉ có thể có khí ôxi, không thể có ôxi lỏng vì</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một chất ở thể khí khi nhiệt độ cao hơn nhiệt độ sôi (ở áp suất đang xét). Ôxi có nhiệt độ sôi rất thấp (khoảng $-183\\,^{\\circ}\\mathrm{C}$).</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ trong phòng cao hơn nhiệt độ sôi của ôxi nên chỉ có khí ôxi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: khí ôxi vẫn hoá lỏng được khi đủ lạnh; nhiệt độ phòng không thấp hơn nhiệt độ sôi hay nhiệt độ nóng chảy của ôxi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Mọi chất khí đều hoá lỏng được ở nhiệt độ đủ thấp.",
     "C": "Nhiệt độ phòng cao hơn, không thấp hơn nhiệt độ sôi của ôxi.",
@@ -169,13 +199,20 @@
   ],
   "ly_do": "Phương án 'chuyển thành các ion' là nhiễu bịa; thay bằng hiểu lầm 'dao động quanh vị trí cân bằng'.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 1,
    "options": [
     "(1) va chạm; (2) chuyển động tự do.",
     "(1) phá vỡ liên kết; (2) chuyển động tự do.",
     "(1) phá vỡ liên kết; (2) dao động quanh vị trí cân bằng.",
     "(1) va chạm; (2) dao động quanh vị trí cân bằng."
    ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình sôi của chất lỏng, nhiệt độ không tăng mặc dù các phân tử luôn nhận năng lượng từ bên ngoài. Các phân tử nhận thêm năng lượng dùng để…(1)…với các phân tử xung quanh, khiến phân tử…(2)... Chất lỏng chuyển thành chất khí. Điền vào chỗ trống cụm từ thích hợp.</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi sôi, năng lượng phân tử nhận thêm dùng để phá vỡ liên kết với các phân tử xung quanh, khiến phân tử chuyển động tự do; chất lỏng chuyển thành chất khí.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dao động quanh vị trí cân bằng là đặc trưng của chất rắn; va chạm không làm chất lỏng chuyển thành khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Năng lượng thêm vào dùng để phá vỡ liên kết chứ không chỉ để va chạm.",
     "C": "Dao động quanh vị trí cân bằng là của chất rắn, không phải chất khí.",
@@ -192,14 +229,20 @@
   ],
   "ly_do": "Phương án B ('ngưng tụ luôn xảy ra kèm theo bay hơi') mơ hồ đúng/sai; C có lỗi khoảng trắng trước dấu chấm; câu phủ định chưa in đậm.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Câu nào sau đây <b>không</b> đúng khi nói về sự bay hơi của các chất lỏng?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 2,
    "options": [
     "Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở bề mặt chất lỏng.",
     "Quá trình chuyển ngược lại từ thể khí sang thể lỏng là sự ngưng tụ.",
     "Sự bay hơi là quá trình chuyển từ thể lỏng sang thể khí xảy ra ở cả bên trong và trên bề mặt chất lỏng.",
     "Sự bay hơi của chất lỏng xảy ra ở nhiệt độ bất kì."
    ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Câu nào sau đây <b>không</b> đúng khi nói về sự bay hơi của các chất lỏng?</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự bay hơi chỉ xảy ra ở bề mặt chất lỏng, ở mọi nhiệt độ; sự hoá hơi xảy ra cả trong lòng và trên bề mặt là sự sôi.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu C gán đặc điểm của sự sôi cho sự bay hơi nên không đúng; A, B, D đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đúng: bay hơi xảy ra ở mặt thoáng.",
     "B": "Đúng: ngưng tụ là quá trình ngược của sự hoá hơi.",
@@ -238,13 +281,20 @@
   ],
   "ly_do": "Đề mơ hồ ('bật điều hoà' khi trời lạnh có thể hiểu là làm lạnh); phương án D thiếu dấu chấm.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Khi trời lạnh, ô tô bật điều hoà sưởi ấm và đóng kín cửa. Hành khách ngồi trong xe thấy hiện tượng nào sau đây?</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 1,
    "options": [
     "Nước bốc hơi trên xe.",
     "Hơi nước ngưng tụ tạo thành giọt nước ở phía trong kính xe.",
     "Hơi nước ngưng tụ tạo thành giọt nước ở phía ngoài kính xe.",
     "Không có hiện tượng gì."
-   ]
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi trời lạnh, ô tô bật điều hoà sưởi ấm và đóng kín cửa. Hành khách ngồi trong xe thấy hiện tượng nào sau đây?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi trời lạnh, trong xe bật điều hoà ấm, không khí trong xe có nhiều hơi nước (hơi thở) còn kính xe tiếp xúc không khí lạnh bên ngoài nên lạnh.</p><p class=\"text-base leading-relaxed my-2\">Hơi nước gặp kính lạnh ngưng tụ thành giọt nước ở phía trong kính xe. Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -255,13 +305,20 @@
   ],
   "ly_do": "Phương án D 'hoá hơi thành đá' vô nghĩa (nhiễu bịa); thay bằng 'thăng hoa'.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 1,
    "options": [
     "có nhiều hơi nước, khi ra ngoài không khí lạnh bị bay hơi tạo thành khói.",
     "có chứa nhiều hơi nước, khi ra ngoài không khí lạnh bị ngưng tụ thành các giọt nhỏ li ti tạo thành khói.",
     "có chứa nhiều hơi nước, khi ra ngoài không khí lạnh bị đông đặc thành đá tạo thành khói.",
     "có chứa nhiều hơi nước, khi ra ngoài không khí lạnh bị thăng hoa thành các hạt nhỏ li ti tạo thành khói."
    ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Về mùa đông ở các xứ lạnh ta thấy người đi thường thở ra \"khói\" là do hơi thở của người</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hơi thở chứa nhiều hơi nước. Khi ra ngoài không khí lạnh, hơi nước ngưng tụ thành các giọt nhỏ li ti nên ta thấy như khói.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bay hơi hay thăng hoa không tạo ra hạt nhìn thấy được; hơi nước không đông đặc thành đá ở nhiệt độ này.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bay hơi tạo hơi không nhìn thấy, không tạo khói.",
     "C": "Hơi nước chuyển thành giọt lỏng chứ không đông đặc thành đá.",
@@ -271,12 +328,12 @@
  },
  {
   "id": 1548900,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B1",
    "B3"
   ],
-  "ly_do": "Hỏi 'điểm ba' / giản đồ pha, thêm bối cảnh sinh viên nhiệt động học; nghi ngoài yêu cầu cần đạt Vật lí 12 (chỉ nhắc ở thang Kelvin), cần thầy quyết giữ (rồi viết lại gọn) hay ẩn."
+  "ly_do": "Hỏi 'điểm ba' / giản đồ pha, thêm bối cảnh sinh viên nhiệt động học; nghi ngoài yêu cầu cần đạt Vật lí 12 (chỉ nhắc ở thang Kelvin), cần thầy quyết giữ (rồi viết lại gọn) hay ẩn. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 1548981,
@@ -299,15 +356,20 @@
   ],
   "ly_do": "Phương án D gộp A và dài nhất, chứa luôn đáp án A (hai đáp án đúng); C thiếu dấu chấm; nhiễu không phải hiểu lầm kinh điển.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ nóng chảy của chất rắn kết tinh phụ thuộc vào</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
+   "answer": 2,
    "options": [
     "bản chất của vật rắn và nhiệt độ ban đầu của vật.",
     "khối lượng của vật rắn và áp suất bên ngoài.",
     "bản chất của vật rắn và áp suất bên ngoài.",
     "khối lượng và thể tích của vật rắn."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ nóng chảy của chất rắn kết tinh phụ thuộc vào</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ nóng chảy của chất rắn kết tinh phụ thuộc bản chất chất rắn và áp suất bên ngoài.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nhiệt độ ban đầu của vật không ảnh hưởng đến nhiệt độ nóng chảy; khối lượng, thể tích chỉ quyết định lượng chất nóng chảy chứ không đổi nhiệt độ nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhiệt độ ban đầu không quyết định nhiệt độ nóng chảy.",
     "B": "Khối lượng không ảnh hưởng nhiệt độ nóng chảy.",
@@ -324,7 +386,11 @@
   ],
   "ly_do": "Thiếu bối cảnh; ý c, d dùng 'một số ít/đa số' mơ hồ nên không dứt khoát; viết lại bốn ý rõ đúng/sai và lời giải theo từng ý.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
    "question": "<p class=\"text-base leading-relaxed my-2\">Khi thay đổi nhiệt độ ở áp suất không đổi, một chất có thể chuyển từ thể này sang thể khác.</p>",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Khi nhiệt độ thay đổi, một chất có thể chuyển từ thể này sang thể khác.",
@@ -344,9 +410,10 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Thay đổi nhiệt độ làm thay đổi trạng thái của chất (nóng chảy, đông đặc, hoá hơi, ngưng tụ).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nung nóng thì rắn nóng chảy thành lỏng, tiếp tục nung thì lỏng hoá hơi.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Rắn sang lỏng là sự nóng chảy; sự đông đặc là lỏng sang rắn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thăng hoa là chuyển trực tiếp từ rắn sang hơi, không qua thể lỏng.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "c": "Rắn sang lỏng là nóng chảy, đông đặc là chiều ngược lại.",
-    "d": "Thăng hoa không qua thể lỏng."
+    "2": "Rắn sang lỏng là nóng chảy, đông đặc là chiều ngược lại.",
+    "3": "Thăng hoa không qua thể lỏng."
    }
   }
  },
@@ -360,7 +427,11 @@
   ],
   "ly_do": "Bốn ý trộn nhiều chủ đề không bối cảnh; ý chocolate gây tranh cãi (chất không đơn giản); ý 'nhựa đường kết tinh vì có cấu trúc tinh thể' là lập luận vòng. Viết lại quanh chất rắn kết tinh/vô định hình.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
    "question": "<p class=\"text-base leading-relaxed my-2\">Khi nung nóng các chất rắn:</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Chì nóng chảy ở $327\\,^{\\circ}\\mathrm{C}$ thì cũng đông đặc ở $327\\,^{\\circ}\\mathrm{C}$ (ở cùng áp suất).",
@@ -380,9 +451,10 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chì là chất rắn kết tinh nên nhiệt độ nóng chảy và nhiệt độ đông đặc bằng nhau (ở cùng áp suất), đều là $327\\,^{\\circ}\\mathrm{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nhựa đường là chất rắn vô định hình: nung nóng thì mềm dần, nhiệt độ tăng liên tục, không có giai đoạn nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Hàn điện và luyện kim ứng dụng sự nóng chảy của kim loại, không phải sự bay hơi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Thuỷ tinh là chất rắn vô định hình, không có nhiệt độ nóng chảy xác định.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "c": "Hàn điện, luyện kim dùng sự nóng chảy kim loại.",
-    "d": "Thuỷ tinh là chất rắn vô định hình, không có nhiệt độ nóng chảy xác định."
+    "2": "Hàn điện, luyện kim dùng sự nóng chảy kim loại.",
+    "3": "Thuỷ tinh là chất rắn vô định hình, không có nhiệt độ nóng chảy xác định."
    }
   }
  },
@@ -396,7 +468,11 @@
   ],
   "ly_do": "Thiếu bối cảnh; ý c ghép bốn yếu tố, đúng/sai phụ thuộc cách hiểu; viết lại với bối cảnh cốc nước để hở và mỗi ý một khái niệm.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nóng chảy, đông đặc, hoá hơi, ngưng tụ",
    "question": "<p class=\"text-base leading-relaxed my-2\">Một cốc nước để hở trong phòng thì nước bay hơi dần.</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Nước trong cốc chỉ bay hơi khi đạt một nhiệt độ xác định.",
@@ -416,24 +492,25 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Sự bay hơi xảy ra ở mọi nhiệt độ, chứ không chỉ ở một nhiệt độ xác định.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Sự bay hơi là sự hoá hơi xảy ra ở mặt thoáng của khối chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Mặt thoáng càng rộng thì càng nhiều phân tử thoát ra nên bay hơi nhanh hơn, chứ không chậm hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Phân tử có động năng lớn thoát đi mang theo năng lượng nên động năng trung bình của phần nước còn lại giảm, nhiệt độ giảm.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "a": "Bay hơi xảy ra ở mọi nhiệt độ.",
-    "c": "Mặt thoáng rộng làm bay hơi nhanh hơn."
+    "0": "Bay hơi xảy ra ở mọi nhiệt độ.",
+    "2": "Mặt thoáng rộng làm bay hơi nhanh hơn."
    }
   }
  },
  {
   "id": 1549917,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12",
    "B11"
   ],
-  "ly_do": "Chưa có lời giải; công thức hoá học viết rời ($CH_{2}$$F_{2}$). [Dò lần 2: đổi khí ammônia → chất lỏng như amoniac]",
+  "ly_do": "Chưa có lời giải; công thức hoá học viết rời ($CH_{2}$$F_{2}$). [Dò lần 2: đổi khí ammônia → chất lỏng như amoniac] · 2026-12-06 giải lại: sửa",
   "moi": {
    "statements": [
     {
-     "text": "Nước từ sông, hồ, biển,… liên tục bay hơi tạo thành mây, sương mù, mưa, làm cho khí hậu điều hoà.",
+     "text": "Nước từ sông, hồ, biển,… liên tục bay hơi tạo thành mây, sương mù, mưa, làm cho khí hậu điều hòa.",
      "answer": true
     },
     {
@@ -441,7 +518,7 @@
      "answer": true
     },
     {
-     "text": "Sự bay hơi của các chất lỏng như amoniac ($\\mathrm{NH_3}$), difluoromethane ($\\mathrm{CH_2F_2}$) được ứng dụng trong các thiết bị làm lạnh như tủ lạnh, máy điều hoà.",
+     "text": "Sự bay hơi của amoniac ($\\text{NH}_3$), difluoromethane ($\\text{CH}_2\\text{F}_2$) được ứng dụng trong các thiết bị làm lạnh như tủ lạnh, máy điều hòa.",
      "answer": true
     },
     {
@@ -449,7 +526,7 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nước bay hơi rồi ngưng tụ thành mây, sương mù, mưa, điều hoà khí hậu.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phơi nước biển cho bay hơi thì muối ở lại và kết tinh (ruộng muối).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Chất làm lạnh bay hơi thì thu nhiệt của môi trường nên tủ lạnh, máy điều hoà làm lạnh được.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hàn điện ứng dụng sự nóng chảy của kim loại, không phải sự bay hơi.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: nước bay hơi tạo mây, sương mù, mưa nên điều hòa khí hậu.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng: nước biển bay hơi để lại muối.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng: chất lỏng như amoniac, difluoromethane bay hơi thu nhiệt nên làm lạnh trong tủ lạnh, máy điều hòa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai vì hàn điện dùng kim loại nóng chảy rồi đông đặc, không ứng dụng sự bay hơi của kim loại.</p>"
   }
  },
  {

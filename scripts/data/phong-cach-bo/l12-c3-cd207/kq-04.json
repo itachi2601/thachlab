@@ -42,6 +42,11 @@
   ],
   "ly_do": "Cả bốn ý cùng Đúng; ý b đổi thành sai (áp suất tăng thay vì giảm) và ý d đổi thành sai (40 gam, quên nhân khối lượng riêng); c: V2 = 140·300/420 = 100 cm³ giữ nguyên.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "question": "Một bình có dung tích  $140 cm^3$  chứa không khí ở nhiệt độ  $147^{^{\\circ}}C$  nối với một ống nằm ngang chứa đầy thuỷ ngân, đầu kia thông với khí quyển. Không khí trong bình được làm lạnh đến  $27^{^{\\circ}}C$ , coi dung tích bình không đổi và khối lượng riêng của thuỷ ngân là  $13,6 g/cm^3$ .",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Ban đầu, cột thuỷ ngân trong ống nằm ngang cân bằng. Áp suất trong bình bằng với áp suất khí quyển.",
@@ -61,9 +66,10 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Cột thuỷ ngân nằm ngang đứng cân bằng nên hai đầu cùng áp suất: $p_{\\text{khí}}=p_0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi vừa hạ nhiệt độ, thể tích chưa kịp đổi nên $\\dfrac{p}{T}$ không đổi, áp suất khí giảm xuống nhỏ hơn $p_0$ chứ không tăng; khí quyển đẩy thuỷ ngân vào bình.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Sau đó quá trình là đẳng áp: $V_2=V_1\\dfrac{T_2}{T_1}=140\\cdot\\dfrac{300}{420}=100\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\Delta V=140-100=40\\ \\text{cm}^3$ là thể tích thuỷ ngân; khối lượng $m=\\rho\\,\\Delta V=13{,}6\\cdot40=544$ g chứ không phải 40 g.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "b": "Làm lạnh thì áp suất khí giảm, nhỏ hơn áp suất khí quyển.",
-    "d": "40 cm³ là thể tích; còn phải nhân khối lượng riêng 13,6 g/cm³."
+    "1": "Làm lạnh thì áp suất khí giảm, nhỏ hơn áp suất khí quyển.",
+    "3": "40 cm³ là thể tích; còn phải nhân khối lượng riêng 13,6 g/cm³."
    }
   }
  },
@@ -241,14 +247,20 @@
   ],
   "ly_do": "Đáp án D (2 lần) đúng (600/300); nhiễu 2,5, 3, 4 là số bịa; thay bằng lỗi thật: dùng °C (12), đảo tỉ số (0,5), quên cộng 273 cho T1 (1,1); lời giải một dòng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
     "12 lần.",
     "0,5 lần.",
     "1,1 lần.",
     "2 lần."
    ],
-   "answer": 3,
+   "question": "Nhiệt độ khí trơ trong bóng đèn sợi đốt khi đèn không sáng là 27 °C, khi sáng là 327 °C. Áp suất khí trơ trong bóng đèn này khi đèn sáng so với khi đèn không sáng gấp<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045554410-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích bóng đèn không đổi nên đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300$ K; $T_2=327+273=600$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{600}{300}=2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($12$ lần) là $\\dfrac{327}{27}$, dùng nhiệt độ Celsius; B ($0{,}5$ lần) là tỉ số bị đảo $\\dfrac{p_1}{p_2}$; C ($1{,}1$ lần) là $\\dfrac{327}{300}$, quên cộng 273 cho nhiệt độ đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng nhiệt độ Celsius thay cho nhiệt độ tuyệt đối.",
     "B": "Đảo tỉ số p1/p2.",
@@ -271,15 +283,20 @@
   ],
   "ly_do": "Phương án A và D cùng là \"20 %\" (hai đáp án đúng); C = 90 % bịa; thay D, C bằng lỗi thật (80 % phần còn lại, 25 % dùng °C); đề thiếu \"thể tích không đổi\".",
   "moi": {
-   "question": "Thể tích bóng đèn không đổi. Khi nhiệt độ khí bên trong giảm từ $100\\,^\\circ\\text{C}$ xuống $25\\,^\\circ\\text{C}$ thì áp suất bên trong bóng đèn giảm khoảng bao nhiêu phần trăm?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 0,
    "options": [
     "$20\\%$",
     "$75\\%$",
     "$25\\%$",
     "$80\\%$"
    ],
-   "answer": 0,
+   "question": "Thể tích bóng đèn không đổi. Khi nhiệt độ khí bên trong giảm từ $100\\,^\\circ\\text{C}$ xuống $25\\,^\\circ\\text{C}$ thì áp suất bên trong bóng đèn giảm khoảng bao nhiêu phần trăm?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích không đổi nên đẳng tích: $\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{25+273}{100+273}=\\dfrac{298}{373}\\approx0{,}8$.</p><p class=\"text-base leading-relaxed my-2\">Áp suất còn khoảng 80 % nên giảm khoảng 20 %.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($75\\%$) là $1-\\dfrac{25}{100}$, dùng nhiệt độ Celsius; C ($25\\%$) là $\\dfrac{25}{100}$, cũng dùng Celsius; D ($80\\%$) là phần áp suất còn lại chứ không phải mức giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng nhiệt độ Celsius: 1 − 25/100.",
     "C": "Tỉ số 25/100 theo nhiệt độ Celsius.",

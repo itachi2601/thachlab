@@ -50,14 +50,20 @@
   ],
   "ly_do": "Phương án viết '$5,272\\cdot10^6 J$' lẫn dấu chấm/nhân và dấu phẩy trong math; chuẩn hoá, giá trị và đáp án A không đổi (tự tính 5,272·10⁶ J).",
   "moi": {
-   "question": "Biết nhiệt độ sôi của nước là 100 °C, nhiệt dung riêng của nước là 4200 J/(kg.K) và nhiệt hoá hơi riêng của nước là $2{,}3\\cdot10^{6}$ J/kg. Nhiệt lượng cần cung cấp để làm hoá hơi hoàn toàn 2 kg nước ở 20 °C là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 0,
    "options": [
     "$5{,}272\\cdot10^{6}$ J.",
     "$2{,}636\\cdot10^{6}$ J.",
     "$52{,}72\\cdot10^{6}$ J.",
     "$26{,}36\\cdot10^{6}$ J."
    ],
-   "answer": 0
+   "question": "Biết nhiệt độ sôi của nước là 100 °C, nhiệt dung riêng của nước là 4200 J/(kg.K) và nhiệt hoá hơi riêng của nước là $2{,}3\\cdot10^{6}$ J/kg. Nhiệt lượng cần cung cấp để làm hoá hơi hoàn toàn 2 kg nước ở 20 °C là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước ở $20^\\circ\\text{C}$ phải được đun nóng đến nhiệt độ sôi $100^\\circ\\text{C}$ rồi mới hoá hơi hoàn toàn: $Q=mc\\Delta t+mL$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=2\\cdot4200\\cdot80=672000\\ \\text{J}$; $Q_2=2\\cdot2{,}3\\cdot10^6=4{,}6\\cdot10^6\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$Q=Q_1+Q_2=5{,}272\\cdot10^6\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $2{,}636\\cdot10^6\\ \\text{J}=\\dfrac{5{,}272\\cdot10^6}{2}$ là kết quả cho $1\\ \\text{kg}$ (quên nhân $m=2\\ \\text{kg}$); $52{,}72\\cdot10^6\\ \\text{J}$ và $26{,}36\\cdot10^6\\ \\text{J}$ lớn gấp $10$ lần hai giá trị trên (sai lũy thừa).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -101,15 +107,20 @@
   ],
   "ly_do": "Nhiễu 132,625 kJ/J là số bịa và 2 phương án chỉ khác đơn vị; thay bằng lỗi quên một giai đoạn và quên 5%, thêm yêu cầu làm tròn, viết lại 'Sai vì'.",
   "moi": {
-   "question": "Cần cung cấp nhiệt lượng bao nhiêu để làm cho 500 g nước ở 25 °C hoá hơi 5% khối lượng? Cho biết nhiệt độ sôi của nước là 100 °C, nhiệt dung riêng của nước là 4,190 kJ/(kg.K), nhiệt hoá hơi riêng của nước là $2{,}26\\cdot10^{6}$ J/kg. (làm tròn kết quả đến chữ số hàng phần mười)",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "56,5 kJ.",
     "157,1 kJ.",
     "213,6 kJ.",
     "1287,1 kJ."
    ],
-   "answer": 2,
+   "question": "Cần cung cấp nhiệt lượng bao nhiêu để làm cho 500 g nước ở 25 °C hoá hơi 5% khối lượng? Cho biết nhiệt độ sôi của nước là 100 °C, nhiệt dung riêng của nước là 4,190 kJ/(kg.K), nhiệt hoá hơi riêng của nước là $2{,}26\\cdot10^{6}$ J/kg. (làm tròn kết quả đến chữ số hàng phần mười)",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước phải nóng lên từ 25 °C đến nhiệt độ sôi 100 °C, rồi phần khối lượng hoá hơi thu thêm nhiệt hoá hơi: $Q=mc\\Delta t+m_hL$ với $m_h=5\\%\\cdot m$.</p><p class=\"text-base leading-relaxed my-2\">$Q_1=0{,}5\\cdot4190\\cdot(100-25)=157\\,125$ J; $Q_2=0{,}05\\cdot0{,}5\\cdot2{,}26\\cdot10^{6}=56\\,500$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=213\\,625$ J $\\approx213{,}6$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A chỉ tính nhiệt hoá hơi ($Q_2$), quên giai đoạn nóng lên; B chỉ tính nóng lên ($Q_1$), quên hoá hơi; D cho hoá hơi toàn bộ 500 g ($157{,}1+0{,}5\\cdot2260\\approx1287{,}1$ kJ), quên chỉ 5% hoá hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên giai đoạn nóng lên đến nhiệt độ sôi.",
     "B": "Quên nhiệt hoá hơi.",
@@ -148,14 +159,20 @@
   ],
   "ly_do": "Nhiệt dung riêng viết thiếu đơn vị '2,09.10³ J/kg' (phải J/(kg.K)) và phương án định dạng lẫn lộn; đáp án C (19 kJ) giữ nguyên, tự tính 19,09 kJ.",
   "moi": {
-   "question": "Cho biết nước đá có nhiệt nóng chảy riêng là $L=3{,}4\\cdot10^{5}$ J/kg và nhiệt dung riêng $c=2{,}09\\cdot10^{3}$ J/(kg.K). Nhiệt lượng cần cung cấp để làm nóng chảy cục nước đá khối lượng 50 g đang ở nhiệt độ $-20$ °C có giá trị bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "36 kJ.",
     "190 kJ.",
     "19 kJ.",
     "1,9 kJ."
    ],
-   "answer": 2
+   "question": "Cho biết nước đá có nhiệt nóng chảy riêng là $L=3{,}4\\cdot10^{5}$ J/kg và nhiệt dung riêng $c=2{,}09\\cdot10^{3}$ J/(kg.K). Nhiệt lượng cần cung cấp để làm nóng chảy cục nước đá khối lượng 50 g đang ở nhiệt độ $-20$ °C có giá trị bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá ở $-20\\,^\\circ$C phải nóng lên đến $0\\,^\\circ$C (không đổi pha) rồi mới nóng chảy ở $0\\,^\\circ$C, nên $Q=Q_1+Q_2$ với $Q_1=mc\\Delta t$, $Q_2=mL$.</p><p class=\"text-base leading-relaxed my-2\">$m=50\\ \\text{g}=0{,}05$ kg; $Q_1=0{,}05\\cdot2{,}09\\cdot10^3\\cdot20=2090$ J; $Q_2=0{,}05\\cdot3{,}4\\cdot10^5=17000$ J</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=2090+17000=19090\\ \\text{J}\\approx19$ kJ</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $36$ kJ là kết quả khi dùng $m=0{,}1$ kg ($34+2{,}09\\approx36$ kJ), tức đổi nhầm $50$ g thành $100$ g. $190$ kJ gấp $10$ lần đáp số đúng, ứng với $m=0{,}5$ kg. $1{,}9$ kJ nhỏ hơn đáp số $10$ lần, ứng với $m=5$ g.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -212,15 +229,20 @@
   ],
   "ly_do": "Nhiễu 150 kJ và 150 J là số bịa (lời giải phải thử ngược); thay bằng lỗi chưa chia thời gian, đổi 10 phút thành 60 s, nhầm đơn vị; chuẩn hoá '25 <sup>o</sup>C'.",
   "moi": {
-   "question": "Người ta phơi nắng một chậu chứa 5 lít nước. Sau 10 phút, nhiệt độ của nước tăng từ 25 °C lên 30 °C. Biết nhiệt dung riêng của nước là 4200 J/(kg.K), khối lượng riêng của nước là 1000 kg/m<sup>3</sup>. Nhiệt lượng mà nước thu được từ Mặt Trời trong mỗi giây là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
    "options": [
     "105 kJ.",
     "175 J.",
     "1750 J.",
     "175 kJ."
    ],
-   "answer": 1,
+   "question": "Người ta phơi nắng một chậu chứa 5 lít nước. Sau 10 phút, nhiệt độ của nước tăng từ 25 °C lên 30 °C. Biết nhiệt dung riêng của nước là 4200 J/(kg.K), khối lượng riêng của nước là 1000 kg/m<sup>3</sup>. Nhiệt lượng mà nước thu được từ Mặt Trời trong mỗi giây là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng nước thu trong 10 phút: $Q=mc\\Delta t$ với $m=DV=1000\\cdot5\\cdot10^{-3}=5$ kg.</p><p class=\"text-base leading-relaxed my-2\">$Q=5\\cdot4200\\cdot(30-25)=1{,}05\\cdot10^{5}$ J.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thu trong mỗi giây: $\\dfrac{Q}{t}=\\dfrac{1{,}05\\cdot10^{5}}{600}=175$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (105 kJ) là nhiệt lượng cả 10 phút, chưa chia cho thời gian; C chia cho 60 s thay vì 600 s (đổi nhầm 10 phút); D là 175 kJ, nhầm đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chưa chia cho thời gian 600 s.",
     "C": "Đổi 10 phút thành 60 s.",
@@ -238,7 +260,11 @@
   ],
   "ly_do": "Đề ghi nhiệt dung riêng '4190 kg/(J.K)' (sai đơn vị) và dữ kiện thừa 'cường độ sáng 120000 Lux'; ý d) hỏi hướng đặt dàn ống về phía Nam là ngoài yêu cầu cần đạt/không tính toán, khiến 3/4 ý đúng; thay bằng ý khái niệm về hiệu suất, giữ 2 đúng + 2 sai.",
   "moi": {
-   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047230321-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tHình 2.1 là cấu tạo của một hệ đun nước bằng năng lượng mặt trời: năng lượng mặt trời được thu ở mặt ngoài của phần góp (bộ phận hấp thụ nhiệt), làm nóng nước lưu thông trong các ống, nước nóng được bơm vào bình bảo ôn. Giả thiết hiệu suất của toàn hệ là $15\\%$. Biết khối lượng riêng của nước là $1000$ kg/m<sup>3</sup>, nhiệt dung riêng của nước là $4190$ J/(kg.K). Bình chứa 180 lít nước được tăng nhiệt độ từ $27$ °C lên $65$ °C.",
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047230321-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\\tHình 2.1 là cấu tạo của một hệ đun nước bằng năng lượng mặt trời: năng lượng mặt trời được thu ở mặt ngoài của phần góp (bộ phận hấp thụ nhiệt), làm nóng nước lưu thông trong các ống, nước nóng được bơm vào bình bảo ôn. Giả thiết hiệu suất của toàn hệ là $15\\%$. Biết khối lượng riêng của nước là $1000$ kg/m<sup>3</sup>, nhiệt dung riêng của nước là $4190$ J/(kg.K). Bình chứa 180 lít nước được tăng nhiệt độ từ $27$ °C lên $65$ °C.",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Nhiệt lượng mà mỗi lít nước trong bình hấp thụ để tăng nhiệt độ như trên là $28\\,659{,}6$ kJ.",
@@ -257,7 +283,8 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. 1 lít nước có $m=1$ kg: $Q_1=1\\cdot4190\\cdot(65-27)=159\\,220$ J $\\approx159{,}2$ kJ; giá trị $28\\,659{,}6$ kJ là của cả 180 lít, không phải mỗi lít.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hiệu suất 15% nghĩa là chỉ 15% năng lượng mặt trời chuyển thành nhiệt hữu ích cho nước, $100\\%-15\\%=85\\%$ còn lại bị mất khỏi hệ.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt lượng nước thu vào $Q=mc\\Delta t=180\\cdot4190\\cdot38=28\\,659\\,600$ J; năng lượng mặt trời cần cung cấp $A=\\dfrac{Q}{H}=\\dfrac{28\\,659{,}6}{0{,}15}=191\\,064$ kJ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt lượng nước thu vào $Q=mc\\Delta t$ chỉ phụ thuộc $m$, $c$, $\\Delta t$ nên không đổi khi hiệu suất thay đổi; hiệu suất giảm thì năng lượng mặt trời cần cung cấp $A=Q/H$ mới tăng.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. 1 lít nước có $m=1$ kg: $Q_1=1\\cdot4190\\cdot(65-27)=159\\,220$ J $\\approx159{,}2$ kJ; giá trị $28\\,659{,}6$ kJ là của cả 180 lít, không phải mỗi lít.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hiệu suất 15% nghĩa là chỉ 15% năng lượng mặt trời chuyển thành nhiệt hữu ích cho nước, $100\\%-15\\%=85\\%$ còn lại bị mất khỏi hệ.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt lượng nước thu vào $Q=mc\\Delta t=180\\cdot4190\\cdot38=28\\,659\\,600$ J; năng lượng mặt trời cần cung cấp $A=\\dfrac{Q}{H}=\\dfrac{28\\,659{,}6}{0{,}15}=191\\,064$ kJ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhiệt lượng nước thu vào $Q=mc\\Delta t$ chỉ phụ thuộc $m$, $c$, $\\Delta t$ nên không đổi khi hiệu suất thay đổi; hiệu suất giảm thì năng lượng mặt trời cần cung cấp $A=Q/H$ mới tăng.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -275,14 +302,20 @@
   ],
   "ly_do": "Nhiễu $Q=7\\cdot10^7$ J là số bịa; thay bằng lỗi quên nhân khối lượng và đổi 500 g thành 500 kg, viết lại 'Sai vì'.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 3,
    "options": [
     "$Q=167$ J.",
     "$Q=334$ kJ.",
     "$Q=167\\cdot10^{6}$ J.",
     "$Q=167$ kJ."
    ],
-   "answer": 3,
+   "question": "Biết nhiệt nóng chảy riêng của nước đá bằng  $3,34\\cdot 10^5 J/kg$ . Nhiệt lượng Q cần cung cấp để làm nóng chảy hoàn toàn 500 g nước đá ở  $0^{^{\\circ}}C$  là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm nóng chảy hoàn toàn một vật rắn ở nhiệt độ nóng chảy: $Q=\\lambda m$ (không cần $\\Delta t$ vì nhiệt độ không đổi).</p><p class=\"text-base leading-relaxed my-2\">Đổi $m=500$ g $=0{,}5$ kg: $Q=3{,}34\\cdot10^{5}\\cdot0{,}5=1{,}67\\cdot10^{5}$ J $=167$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đổi nhầm 167 kJ thành 167 J; B quên nhân khối lượng ($3{,}34\\cdot10^{5}$ J $\\approx334$ kJ); C đổi nhầm 500 g thành 500 kg.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm đơn vị kJ thành J.",
     "B": "Quên nhân khối lượng 0,5 kg.",
@@ -332,15 +365,20 @@
   ],
   "ly_do": "Nhiễu 7,04 và 3,52 kJ chỉ là ÷10, ÷100 đáp số (bịa); thay bằng lỗi quên Δt, quên m, cộng hai nhiệt độ; chuẩn hoá '20∘C'.",
   "moi": {
-   "question": "Cho biết nhiệt dung riêng của sắt là 440 J/(kg.K). Nhiệt lượng cần cung cấp cho 2 kg sắt ở 20 °C để nó tăng nhiệt độ lên 60 °C là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "0,88 kJ.",
     "17,6 kJ.",
     "35,2 kJ.",
     "70,4 kJ."
    ],
-   "answer": 2,
+   "question": "Cho biết nhiệt dung riêng của sắt là 440 J/(kg.K). Nhiệt lượng cần cung cấp cho 2 kg sắt ở 20 °C để nó tăng nhiệt độ lên 60 °C là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sắt không đổi trạng thái nên nhiệt lượng thu vào $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=60-20=40$ K; $Q=2\\cdot440\\cdot40=35\\,200$ J $=35{,}2$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $mc=880$ J, quên nhân $\\Delta t$; B quên nhân khối lượng ($440\\cdot40=17{,}6$ kJ); D cộng hai nhiệt độ ($\\Delta t=80$ K) thay vì lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên nhân độ tăng nhiệt độ.",
     "B": "Quên nhân khối lượng 2 kg.",
@@ -350,12 +388,12 @@
  },
  {
   "id": 674048,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B10",
    "B11"
   ],
-  "ly_do": "Thời gian tính theo phút nhưng đề không nêu cách làm tròn (đáp số 5,32); thêm yêu cầu làm tròn hàng phần trăm, đáp số giữ nguyên (tự tính 319,2 s ≈ 5,32 phút). [Dò lần 2: thêm yêu cầu làm tròn]",
+  "ly_do": "Thời gian tính theo phút nhưng đề không nêu cách làm tròn (đáp số 5,32); thêm yêu cầu làm tròn hàng phần trăm, đáp số giữ nguyên (tự tính 319,2 s ≈ 5,32 phút). [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: giữ nguyên",
   "moi": {
    "question": "Một ấm điện có ghi thông số 220 V − 1200 W. Sử dụng ấm điện này ở hiệu điện thế 220 V để đun sôi 1,2 kg nước từ nhiệt độ 24∘C. Tính thời gian đun sôi nước theo đơn vị phút (làm tròn kết quả đến chữ số hàng phần trăm). Coi hiệu suất của ấm là 100%, nhiệt dung riêng của nước là 4200 J/kg.K."
   }

@@ -49,6 +49,11 @@
   ],
   "ly_do": "Ý b gần như phủ định ý a (cùng ví dụ 20 °C lên 40 °C) nên lộ đáp án; thay b bằng nhận định chung về nhiệt độ Celsius.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "question": "Nhận định nào sau đây về $\\overline{E_d}=\\dfrac{3}{2}kT$ là đúng hay sai?",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Từ $20\\ ^\\circ\\text{C}$ lên $40\\ ^\\circ\\text{C}$, động năng trung bình tăng khoảng $1{,}07$ lần.",
@@ -68,6 +73,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: $\\overline{E_d}=\\dfrac32kT$, nên $\\overline{E_d}$ tỉ lệ thuận với $T$ (kelvin).</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $T_1=293\\ \\text{K}$, $T_2=313\\ \\text{K}$ nên $\\dfrac{\\overline{E_{d2}}}{\\overline{E_{d1}}}=\\dfrac{313}{293}\\approx1{,}07$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Động năng tỉ lệ với $T=t+273$ chứ không tỉ lệ với $t$; ví dụ $20\\ ^\\circ\\text{C}$ lên $40\\ ^\\circ\\text{C}$ (Celsius gấp đôi) động năng chỉ tăng khoảng $1{,}07$ lần.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{600}{300}=2$ nên động năng trung bình tăng $2$ lần.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\overline{E_d}$ tỉ lệ thuận với $T$ chứ không phải $T^2$.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Động năng tỉ lệ với T tính bằng kelvin, không tỉ lệ với nhiệt độ Celsius.",
     "3": "Hệ thức là bậc nhất theo T; T² làm sai thứ nguyên năng lượng."
@@ -150,14 +157,14 @@
  },
  {
   "id": 1478951,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B3",
    "B10",
    "B11",
    "B12"
   ],
-  "ly_do": "đổi \"động lượng trung bình\" thành động lượng ở v_rms — đổi nghĩa đề (kiem-code) · \"Động lượng trung bình\" của chuyển động hỗn loạn bằng 0 theo nghĩa vectơ — đề thực chất hỏi m·v_rms, và không cho R, N_A; lời giải chỉ có một dòng. Đáp số 2 giữ nguyên (m = 4,65·10^-26 kg, v ≈ 517 m/s, p ≈ 2,4·10^-23).",
+  "ly_do": "đổi \"động lượng trung bình\" thành động lượng ở v_rms — đổi nghĩa đề (kiem-code) · \"Động lượng trung bình\" của chuyển động hỗn loạn bằng 0 theo nghĩa vectơ — đề thực chất hỏi m·v_rms, và không cho R, N_A; lời giải chỉ có một dòng. Đáp số 2 giữ nguyên (m = 4,65·10^-26 kg, v ≈ 517 m/s, p ≈ 2,4·10^-23). · 2026-12-06 giải lại: giữ nguyên",
   "moi": {
    "question": "Ở nhiệt độ phòng $27\\ ^\\circ\\text{C}$, các phân tử khí chuyển động hỗn loạn không ngừng. Khối lượng mol của nitrogen (N$_2$) là $28$ g/mol. Lấy $R=8{,}31$ J/(mol·K); $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$. Một phân tử N$_2$ chuyển động với tốc độ căn quân phương có độ lớn động lượng là $a\\cdot10^{-23}$ kg·m/s. Giá trị của $a$ là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng một phân tử: $m=\\dfrac{M}{N_A}=\\dfrac{28\\cdot10^{-3}}{6{,}02\\cdot10^{23}}\\approx4{,}65\\cdot10^{-26}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ căn quân phương: $v=\\sqrt{\\dfrac{3RT}{M}}=\\sqrt{\\dfrac{3\\cdot8{,}31\\cdot300}{28\\cdot10^{-3}}}\\approx517\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Độ lớn động lượng: $p=mv\\approx4{,}65\\cdot10^{-26}\\cdot517\\approx2{,}4\\cdot10^{-23}\\ \\text{kg·m/s}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $a=2$.</p>"
@@ -192,15 +199,20 @@
   ],
   "ly_do": "Đã đọc hình: (1) ở p1 = 1,5p, V; đáp số 7,5·10^-21 J đúng. Số mũ trong đáp án viết dạng .{10}^ thô, lời giải dùng W_đ trong công thức; thêm lời giải cho nhiễu 3,3 (hệ số 2/3), 5,0 (thiếu 3/2), 2,2 (2/3 và dùng p).",
   "moi": {
-   "question": "Một mol khí lí tưởng đơn nguyên tử thực hiện quá trình biến đổi trạng thái có đồ thị biểu diễn sự phụ thuộc của áp suất $p$ vào thể tích $V$ như hình vẽ bên dưới. Biết $p=5\\cdot10^{5}$ Pa và $V=4\\cdot10^{-3}\\ \\text{m}^3$. Nội năng của khí lí tưởng đơn nguyên tử được xác định bằng biểu thức $U=\\dfrac32nRT$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046154138-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Động năng tịnh tiến trung bình của các nguyên tử khí lí tưởng ở trạng thái (1) xấp xỉ bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
    "options": [
     "$7{,}5\\cdot10^{-21}$ J.",
     "$3{,}3\\cdot10^{-21}$ J.",
     "$5{,}0\\cdot10^{-21}$ J.",
     "$2{,}2\\cdot10^{-21}$ J."
    ],
-   "answer": 0,
+   "question": "Một mol khí lí tưởng đơn nguyên tử thực hiện quá trình biến đổi trạng thái có đồ thị biểu diễn sự phụ thuộc của áp suất $p$ vào thể tích $V$ như hình vẽ bên dưới. Biết $p=5\\cdot10^{5}$ Pa và $V=4\\cdot10^{-3}\\ \\text{m}^3$. Nội năng của khí lí tưởng đơn nguyên tử được xác định bằng biểu thức $U=\\dfrac32nRT$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046154138-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Động năng tịnh tiến trung bình của các nguyên tử khí lí tưởng ở trạng thái (1) xấp xỉ bằng",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của một nguyên tử khí lí tưởng là $\\overline{E_d}=\\dfrac32kT$, với $k=\\dfrac{R}{N_A}$; nhiệt độ ở trạng thái (1) tìm từ phương trình Clapeyron $p_1V_1=nRT_1$.</p><p class=\"text-base leading-relaxed my-2\">Từ hình: $p_1=1{,}5p=7{,}5\\cdot10^{5}$ Pa, $V_1=V=4\\cdot10^{-3}\\ \\text{m}^3$, nên $p_1V_1=3000$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{E_d}=\\dfrac32\\cdot\\dfrac{p_1V_1}{nN_A}=\\dfrac32\\cdot\\dfrac{3000}{1\\cdot6{,}02\\cdot10^{23}}\\approx7{,}5\\cdot10^{-21}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($3{,}3\\cdot10^{-21}$ J) dùng hệ số $\\dfrac23$ thay cho $\\dfrac32$. C ($5{,}0\\cdot10^{-21}$ J) là $kT$, thiếu hệ số $\\dfrac32$. D ($2{,}2\\cdot10^{-21}$ J) vừa dùng $\\dfrac23$ vừa lấy $p$ thay cho $p_1=1{,}5p$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhầm hệ số 2/3 thay cho 3/2: (2/3)·3000/(6,02·10^23) ≈ 3,3·10^-21 J.",
     "C": "Quên hệ số 3/2: kT = 3000/(6,02·10^23) ≈ 5,0·10^-21 J.",
@@ -227,15 +239,20 @@
   ],
   "ly_do": "Đề mất dữ kiện (câu con của câu chùm: không có nhiệt độ, không có k) — bổ sung 27 °C theo lời giải; nhiễu 6,12 là số bịa, thay bằng kT = 4,14·10^-21 (thiếu 3/2).",
   "moi": {
-   "question": "Một bình kín chứa khí lí tưởng ở $27\\ ^\\circ\\text{C}$. Lấy $k = 1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của mỗi phân tử khí là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 0,
    "options": [
     "$6{,}21\\cdot10^{-21}$ J.",
     "$2{,}76\\cdot10^{-21}$ J.",
     "$4{,}14\\cdot10^{-21}$ J.",
     "$5{,}59\\cdot10^{-22}$ J."
    ],
-   "answer": 0,
+   "question": "Một bình kín chứa khí lí tưởng ở $27\\ ^\\circ\\text{C}$. Lấy $k = 1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của mỗi phân tử khí là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của phân tử khí lí tưởng: $\\overline{W_d}=\\dfrac32kT$, với $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$T=27+273=300\\ \\text{K}$ nên $\\overline{W_d}=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot300=6{,}21\\cdot10^{-21}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($2{,}76\\cdot10^{-21}$ J) lấy hệ số $\\dfrac23$ thay cho $\\dfrac32$. C ($4{,}14\\cdot10^{-21}$ J) là $kT$, thiếu hệ số $\\dfrac32$. D ($5{,}59\\cdot10^{-22}$ J) dùng $t=27\\ ^\\circ\\text{C}$ thay cho $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhầm hệ số 2/3: (2/3)kT ≈ 2,76·10^-21 J.",
     "C": "Quên hệ số 3/2: kT = 4,14·10^-21 J.",

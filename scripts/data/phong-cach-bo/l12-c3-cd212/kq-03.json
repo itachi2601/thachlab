@@ -7,20 +7,26 @@
  },
  {
   "id": 457125,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3",
    "B12"
   ],
-  "ly_do": "Đáp số 2 đúng (p = mv ≈ 2,4·10^-23 kg·m/s) nhưng đề dính đoạn \"Dùng thông tin sau cho câu 3 và câu 4\" cùng hình bánh xe quay trong từ trường không liên quan; phải gỡ đoạn thừa và ảnh, không làm được bằng sửa chữ vì phải bỏ <img>."
+  "ly_do": "Đáp số 2 đúng (p = mv ≈ 2,4·10^-23 kg·m/s) nhưng đề dính đoạn \"Dùng thông tin sau cho câu 3 và câu 4\" cùng hình bánh xe quay trong từ trường không liên quan; phải gỡ đoạn thừa và ảnh, không làm được bằng sửa chữ vì phải bỏ <img>. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Ở nhiệt độ phòng 27°C, các phân tử khí chuyển động hỗn loạn không ngừng. Biết khối lượng mol của Nitrogen ($N_2$) là 28 g/mol. Động lượng trung bình của một phân tử khí Nitrogen là a.10<sup>−23</sup> kg.m/s. Xác định giá trị a (làm tròn kết quả đến chữ số hàng đơn vị)."
+  }
  },
  {
   "id": 458072,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3"
   ],
-  "ly_do": "Đáp án C đúng, nhưng đề dính đoạn \"Dùng thông tin sau cho câu 8 và câu 9\" cùng hình bếp hâm cà phê (Hình 1) không liên quan; cần thầy gỡ đoạn thừa và ảnh."
+  "ly_do": "Đáp án C đúng, nhưng đề dính đoạn \"Dùng thông tin sau cho câu 8 và câu 9\" cùng hình bếp hâm cà phê (Hình 1) không liên quan; cần thầy gỡ đoạn thừa và ảnh. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Theo mô hình động học phân tử của chất khí, động năng tịnh tiến trung bình của một phân tử khí lí tưởng"
+  }
  },
  {
   "id": 458478,
@@ -32,15 +38,20 @@
   ],
   "ly_do": "Ba nhiễu chỉ khác đáp đúng ở số mũ 10^-19/-17/-23, không ứng với lỗi tính nào; thay bằng lỗi quên đổi lít, thiếu hệ số 3/2, nhầm 2/3; sửa định dạng số/đơn vị và thêm hằng số R, k.",
   "moi": {
-   "question": "Một bình dung tích 4,5 lít chứa 16 g khí oxygen ở áp suất $2{,}5\\cdot10^{5}$ N/m². Khối lượng mol của oxygen là 32 g/mol. Lấy $R=8{,}31$ J/(mol·K) và $k=1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của các phân tử khí oxygen bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 2,
    "options": [
     "$2{,}5\\cdot10^{-21}$ J.",
     "$3{,}7\\cdot10^{-21}$ J.",
     "$5{,}6\\cdot10^{-21}$ J.",
     "$5{,}6\\cdot10^{-18}$ J."
    ],
-   "answer": 2,
+   "question": "Một bình dung tích 4,5 lít chứa 16 g khí oxygen ở áp suất $2{,}5\\cdot10^{5}$ N/m². Khối lượng mol của oxygen là 32 g/mol. Lấy $R=8{,}31$ J/(mol·K) và $k=1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của các phân tử khí oxygen bằng",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng phương trình Clapeyron–Mendeleev $pV=nRT$ để tìm $T$, rồi $\\overline{W_d}=\\dfrac32kT$ (khí lí tưởng).</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{16}{32}=0{,}5$ mol; $V=4{,}5\\cdot10^{-3}$ m³; $T=\\dfrac{pV}{nR}=\\dfrac{2{,}5\\cdot10^{5}\\cdot4{,}5\\cdot10^{-3}}{0{,}5\\cdot8{,}31}\\approx270{,}8$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{W_d}=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot270{,}8\\approx5{,}6\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $\\dfrac23kT\\approx2{,}5\\cdot10^{-21}$ J, nhầm hệ số $\\dfrac32$ thành $\\dfrac23$. B là $kT\\approx3{,}7\\cdot10^{-21}$ J, thiếu hệ số $\\dfrac32$. D là kết quả khi để $V=4{,}5$ thay vì $4{,}5\\cdot10^{-3}$ m³ (quên đổi lít sang mét khối), làm $T$ lớn gấp 1000 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm hệ số 3/2 thành 2/3.",
     "B": "Dùng kT, thiếu hệ số 3/2.",
@@ -79,6 +90,11 @@
   ],
   "ly_do": "Ý d chỉ là phát biểu đảo của ý a (tỉ lệ nghịch) nên lộ đáp án ý a; thay bằng ý vận dụng \"tăng 2 lần thì tăng 4 lần\" đánh vào nhầm T với T².",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "question": "Về mối quan hệ giữa động năng phân tử và nhiệt độ, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Động năng trung bình của phân tử tỉ lệ thuận với nhiệt độ tuyệt đối.",
@@ -97,7 +113,9 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của phân tử khí lí tưởng: $\\overline{E}_d=\\dfrac32kT$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\overline{E}_d$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\overline{E}_d$ càng lớn thì $T=\\dfrac{2\\overline{E}_d}{3k}$ càng lớn, tức nhiệt độ càng cao.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\overline{E}_d=\\dfrac32kT$ không phụ thuộc loại khí, nên các khí khác nhau cùng nhiệt độ có cùng động năng trung bình.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\overline{E}_d$ tỉ lệ thuận với $T$ (không phải $T^2$) nên $T$ tăng gấp $2$ lần thì $\\overline{E}_d$ tăng $2$ lần chứ không phải $4$ lần.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của phân tử khí lí tưởng: $\\overline{E}_d=\\dfrac32kT$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\overline{E}_d$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\overline{E}_d$ càng lớn thì $T=\\dfrac{2\\overline{E}_d}{3k}$ càng lớn, tức nhiệt độ càng cao.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\overline{E}_d=\\dfrac32kT$ không phụ thuộc loại khí, nên các khí khác nhau cùng nhiệt độ có cùng động năng trung bình.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\overline{E}_d$ tỉ lệ thuận với $T$ (không phải $T^2$) nên $T$ tăng gấp $2$ lần thì $\\overline{E}_d$ tăng $2$ lần chứ không phải $4$ lần.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
   }
  },
  {
@@ -208,7 +226,11 @@
   ],
   "ly_do": "Ý tính nhiệt độ (d) nằm sau ý động năng (c) vốn cần chính T đó nên lộ số; xếp lại T trước Ed, ý sai cuối; sửa định dạng số/đơn vị đề; đáp án từng ý giữ nguyên.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
    "question": "Một lượng khí lí tưởng xác định có áp suất $4{,}00$ MPa; trong thể tích $2{,}00\\ \\text{cm}^3$ có $9{,}68\\cdot10^{20}$ phân tử khí. Hằng số Boltzmann $k=1{,}38\\cdot10^{-23}$ J/K.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Động năng tịnh tiến trung bình của các phân tử sẽ tăng theo sự tăng nhiệt độ tuyệt đối.",
@@ -227,7 +249,8 @@
      "answer": false
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ phân tử $n=\\dfrac{N}{V}=\\dfrac{9{,}68\\cdot10^{20}}{2\\cdot10^{-6}}=4{,}84\\cdot10^{26}\\ \\text{m}^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Động năng tịnh tiến trung bình $\\overline{W_d}=\\dfrac32kT$ tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ $p=nkT$: $T=\\dfrac{p}{nk}=\\dfrac{4\\cdot10^{6}}{4{,}84\\cdot10^{26}\\cdot1{,}38\\cdot10^{-23}}\\approx599$ K.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\overline{W_d}=\\dfrac32kT=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot598{,}9\\approx12{,}4\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Áp suất $p=\\dfrac13nm_0\\overline{v^2}$ tỉ lệ với bình phương tốc độ; tốc độ tăng gấp đôi (mật độ không đổi) thì áp suất tăng gấp 4 lần chứ không phải gấp 2.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ phân tử $n=\\dfrac{N}{V}=\\dfrac{9{,}68\\cdot10^{20}}{2\\cdot10^{-6}}=4{,}84\\cdot10^{26}\\ \\text{m}^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Động năng tịnh tiến trung bình $\\overline{W_d}=\\dfrac32kT$ tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ $p=nkT$: $T=\\dfrac{p}{nk}=\\dfrac{4\\cdot10^{6}}{4{,}84\\cdot10^{26}\\cdot1{,}38\\cdot10^{-23}}\\approx599$ K.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\overline{W_d}=\\dfrac32kT=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot598{,}9\\approx12{,}4\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Áp suất $p=\\dfrac13nm_0\\overline{v^2}$ tỉ lệ với bình phương tốc độ; tốc độ tăng gấp đôi (mật độ không đổi) thì áp suất tăng gấp 4 lần chứ không phải gấp 2.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -254,15 +277,20 @@
   ],
   "ly_do": "Nhiễu D = 2,7·10^-23 J không ứng với lỗi nào; thay bằng nhầm hệ số 2/3; sửa định dạng luỹ thừa lẫn lộn và thêm hằng số k; sắp theo thứ tự tăng dần.",
   "moi": {
-   "question": "Một bình kín chứa khí helium ở nhiệt độ 37 °C. Lấy $k=1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của mỗi phân tử khí xấp xỉ",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
    "options": [
     "7,66.10<sup>−22</sup> J.",
     "2,85.10<sup>−21</sup> J.",
     "4,28.10<sup>−21</sup> J.",
     "6,42.10<sup>−21</sup> J."
    ],
-   "answer": 3,
+   "question": "Một bình kín chứa khí helium ở nhiệt độ 37 °C. Lấy $k=1{,}38\\cdot10^{-23}$ J/K. Động năng tịnh tiến trung bình của mỗi phân tử khí xấp xỉ",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Helium là khí đơn nguyên tử nên động năng tịnh tiến trung bình của mỗi phân tử là $\\overline{W_d}=\\dfrac32kT$, với $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$T=37+273=310$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{W_d}=\\dfrac32\\cdot1{,}38\\cdot10^{-23}\\cdot310\\approx6{,}42\\cdot10^{-21}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($7{,}66\\cdot10^{-22}$ J) bằng $\\dfrac32k\\cdot37$, tức thay thẳng 37 °C vào công thức mà không đổi sang kelvin. B ($2{,}85\\cdot10^{-21}$ J) bằng $\\dfrac23kT$, nhầm hệ số $\\dfrac32$ thành $\\dfrac23$. C ($4{,}28\\cdot10^{-21}$ J) bằng $kT$, thiếu hệ số $\\dfrac32$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Thay 37 °C trực tiếp, không đổi sang kelvin.",
     "B": "Nhầm hệ số 3/2 thành 2/3.",
@@ -300,14 +328,20 @@
   ],
   "ly_do": "`\\overlineE_d` thiếu ngoặc nên KaTeX báo lỗi, công thức không hiển thị; sửa thành `\\overline{E}_d`, đáp án D giữ nguyên.",
   "moi": {
-   "question": "Quan hệ giữa động năng tịnh tiến trung bình của phân tử $\\overline{E}_d$ và nhiệt độ tuyệt đối $T$ của khí lí tưởng là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Động năng trung bình phân tử và nhiệt độ",
+   "answer": 3,
    "options": [
     "$\\overline{E}_d=\\dfrac{3}{2}RT$",
     "$\\overline{E}_d=\\dfrac{2}{3}RT$",
     "$\\overline{E}_d=\\dfrac{2}{3}kT$",
     "$\\overline{E}_d=\\dfrac{3}{2}kT$"
    ],
-   "answer": 3
+   "question": "Quan hệ giữa động năng tịnh tiến trung bình của phân tử $\\overline{E}_d$ và nhiệt độ tuyệt đối $T$ của khí lí tưởng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng tịnh tiến trung bình của một phân tử khí lí tưởng tỉ lệ với nhiệt độ tuyệt đối theo hằng số Boltzmann $k$: $\\overline{E_d}=\\dfrac32kT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B dùng hằng số khí $R$, mà $R$ gắn với một mol phân tử, không phải một phân tử. C có hệ số $\\frac23$ nhưng hệ số đúng là $\\frac32$ (ứng với 3 bậc tự do tịnh tiến, mỗi bậc $\\frac12kT$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {

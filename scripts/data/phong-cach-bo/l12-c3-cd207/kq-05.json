@@ -136,13 +136,20 @@
   ],
   "ly_do": "Phương án A có khoảng trắng thừa trước dấu chấm, B thiếu dấu chấm cuối: chuẩn hoá cho 4 phương án cùng dạng; đáp án B giữ nguyên.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 1,
    "options": [
     "lớn hơn giá trị ban đầu 273 K.",
     "bằng một nửa giá trị ban đầu.",
     "bằng hai lần giá trị ban đầu.",
     "bằng giá trị ban đầu."
    ],
-   "answer": 1
+   "question": "Một khối khí lí tưởng xác định có áp suất được giữ không đổi và nén để thể tích bằng một nửa thể tích ban đầu thì nhiệt độ tuyệt đối của khối khí",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Định luật Gay-Lussac (quá trình đẳng áp):</strong> với khối khí lí tưởng xác định, khi áp suất không đổi thì thể tích tỉ lệ thuận với nhiệt độ tuyệt đối: $\\dfrac{V}{T} = \\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng cho trạng thái đầu $(V_1, T_1)$ và trạng thái sau $(V_2, T_2)$: $\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Theo đề, $V_2 = \\dfrac{V_1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{V_1}{T_1} = \\dfrac{V_1/2}{T_2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_2 = \\dfrac{T_1}{2}$</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> nhiệt độ tuyệt đối của khối khí bằng một nửa giá trị ban đầu. Đáp án <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -154,6 +161,11 @@
   ],
   "ly_do": "Ý c 'giảm đáng kể' mơ hồ và lẫn $V$/$V_0$; chỉ 1 ý sai (3 đúng – 1 sai). Thay ý c bằng ý sai có số kiểm được (0 °C chỉ còn $273/293\\approx0,93V_0$).",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "question": "Một quả bóng bay được bơm khí helium đến thể tích V0 ở nhiệt độ 20 °C. Khi được mang ra ngoài trời nắng, nhiệt độ của khối khí bên trong quả bóng tăng lên đến 40 °C. Áp suất trong quả bóng được coi như không đổi vì quả bóng có khả năng dãn nở nhưng chỉ dãn nở tối đa 1,101 lần thể tích ban đầu V0. Coi khối khí bên trong quả bóng là khí lí tưởng.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Nếu quả bóng đi qua vùng không khí nóng có nhiệt độ 50 °C thì quả bóng sẽ bị vỡ.",
@@ -173,6 +185,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Áp suất không đổi nên $\\dfrac{V}{T}=\\text{const}$: $\\dfrac{V_1}{V_0}=\\dfrac{50+273}{20+273}\\approx1{,}102\\gt1{,}101$, vượt giới hạn giãn nở nên bóng vỡ.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khi áp suất không đổi, $\\dfrac{V}{T}=\\text{const}$ nên $V$ tỉ lệ thuận với $T$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\dfrac{V}{V_0}=\\dfrac{0+273}{20+273}\\approx0{,}93$, thể tích chỉ giảm khoảng 7%, không giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\dfrac{V_2}{V_0}=\\dfrac{40+273}{20+273}\\approx1{,}068$, thể tích chỉ tăng khoảng 6,8%, không gấp đôi.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "2": "Thể tích tỉ lệ với T (K): ở 0 °C còn khoảng 0,93 V0, không phải một nửa.",
     "3": "Nhiệt độ tuyệt đối chỉ tăng từ 293 K lên 313 K nên thể tích tăng khoảng 6,8%."
@@ -242,13 +255,13 @@
  },
  {
   "id": 629458,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "lời giải dùng n vừa là mật độ phân tử vừa là số mol — có thể thành hai đáp án đúng (kiem-code) · Lời giải lủng củng, lỗi chính tả 'pân tử', ghi sai ý (n thay đổi nhưng nói V/T); đáp án B đúng.",
+  "ly_do": "lời giải dùng n vừa là mật độ phân tử vừa là số mol — có thể thành hai đáp án đúng (kiem-code) · Lời giải lủng củng, lỗi chính tả 'pân tử', ghi sai ý (n thay đổi nhưng nói V/T); đáp án B đúng. · 2026-12-06 giải lại: sửa",
   "moi": {
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối khí xác định, nhiệt độ tăng, áp suất không đổi: $pV=nRT$ với $p$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{V}{T}=\\dfrac{nR}{p}=\\text{const}$ (số mol $n$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $V$ tăng theo $T$ nên mật độ phân tử khí giảm, do đó $\\dfrac{n}{T}$ và $\\dfrac{n}{p}$ không giữ nguyên; $\\dfrac{p}{T}$ giảm vì $p$ không đổi còn $T$ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng áp: $p$ không đổi. Phương trình trạng thái $pV=NkT$ cho $\\dfrac VT=\\dfrac{Nk}{p}$ = hằng số vì số phân tử $N$ và $p$ không đổi. Chọn B.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: mật độ phân tử $n=\\dfrac NV$ và $p=nkT$ nên $n=\\dfrac p{kT}$ giảm khi $T$ tăng, do đó $\\dfrac nT$ không đổi là sai.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $p$ không đổi còn $T$ tăng nên $\\dfrac pT$ giảm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $\\dfrac np=\\dfrac1{kT}$ giảm khi $T$ tăng.</p>"
   }
  },
  {

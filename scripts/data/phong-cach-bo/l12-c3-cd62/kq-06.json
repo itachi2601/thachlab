@@ -46,14 +46,20 @@
   ],
   "ly_do": "Đáp số 26,67 cm đúng (p0=76 cmHg); nhiễu 22,12 và 25,73 không ứng lỗi nào, lời giải còn bịa áp suất 68,7/59,1. Thay bằng 15,00 (đảo tỉ số), 31,00 (50−19), 33,33 (dùng p=95).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "answer": 1,
    "options": [
     "15,00 cm",
     "26,67 cm",
     "31,00 cm",
     "33,33 cm"
    ],
-   "answer": 1,
+   "question": "Một ống thủy tinh tiết diện đều một đầu kín, một đầu hở có chiều dài L = 50 cm, có một cột thủy ngân dài H = 19 cm bịt kín một cột không khí trong ống. Coi nhiệt độ không đổi. Khi đặt ống thủy tinh nằm ngang thì chiều dài cột không khí là 20 cm. Khi đặt ống thủy tinh thẳng đứng với đầu hở ở trên thì chiều dài cột không khí là 16 cm. Nếu ống thủy tinh được đặt thẳng đứng với đầu hở ở dưới thì chiều dài của cột không khí bên trong ống là?",
+   "difficulty": "kho",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi, ống tiết diện đều nên dùng định luật Boyle $p_1\\ell_1=p_2\\ell_2$; áp suất tính theo cmHg: thủy ngân nằm trên cột khí thì cộng $H$, nằm dưới thì trừ $H$.</p><p class=\"text-base leading-relaxed my-2\">Nằm ngang: $p_1=p_0$, $\\ell_1=20$ cm. Thẳng đứng, miệng trên: $p_2=p_0+19$, $\\ell_2=16$ cm.</p><p class=\"text-base leading-relaxed my-2\">$20p_0=16(p_0+19)$ nên $p_0=76$ cmHg.</p><p class=\"text-base leading-relaxed my-2\">Miệng dưới: $p_3=p_0-19=57$ cmHg; $\\ell_3=\\dfrac{p_0\\ell_1}{p_3}=\\dfrac{76\\cdot20}{57}\\approx26{,}67$ cm.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra: $26{,}67+19=45{,}67$ cm nhỏ hơn $50$ cm nên thủy ngân không bị tràn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $15{,}00$ cm ra khi đảo tỉ số áp suất ($20\\cdot57/76$). $31{,}00$ cm là $50-19$, không tính theo Boyle. $33{,}33$ cm ra khi lấy áp suất lúc nằm ngang là $p_0+19=95$ cmHg ($95\\cdot20/57$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đảo tỉ số áp suất: 20·57/76 = 15,00 cm.",
     "C": "Lấy chiều dài ống trừ cột thủy ngân (50 − 19), không áp dụng Boyle.",
@@ -71,6 +77,11 @@
   ],
   "ly_do": "Ý b (\"áp suất tối ưu mà lốp chịu được\") lẫn hai khái niệm, ý d \"dễ gặp nguy hiểm\" mơ hồ; viết lại thành mệnh đề đo được (303,9 kPa vượt 300). Ý c tự tính 103,25 lít nên 10,325 sai; đoạn dẫn dài nhưng cần cho ý a, b.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật Boyle. Định luật Charles",
+   "question": "PSI là chỉ số áp suất của không khí bị nén trong lốp xe, được đo bằng đơn vị psi (pound trên inch vuông; 1 psi ≈ 6,89 kPa).<br>+ Con số PSI ghi ở thành cửa xe là chỉ số TỐI ƯU (optimum): nghĩa là nếu lốp xe được bơm tới con số đó thì xe chạy tốt nhất, có hiệu quả nhất. Cũng có thể hiểu đó là con số tối thiểu, và áp suất hơi trong lốp xe không nên thấp hơn số đó.<br>+ Con số PSI ghi trên lốp xe là chỉ số TỐI ĐA (maximum): nghĩa là không bao giờ bơm xe lên quá con số này. Lốp xe, theo ước tính của nhà sản xuất, chỉ chịu đựng tới mức này là cùng, bơm căng quá, vượt con số này là không an toàn, có thể dẫn tới nổ lốp.<br>Trên một bánh xe có ghi 300 kPa (44 PSI). Người ta bơm đẳng nhiệt khí ở nhiệt độ 27°C áp suất 1 atm vào lốp xe đến thể tích V = 35 dm$^3$ và áp suất 295 kPa. Biết trước khi bơm lốp xe chưa có khí. Coi 1 atm = 10$^5$ Pa.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Chỉ số PSI ghi trên lốp xe cho biết áp suất tối đa của không khí bị nén trong lốp xe.",
@@ -89,7 +100,8 @@
      "answer": true
     }
    ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo đoạn mô tả, số PSI ghi trên lốp là chỉ số tối đa, không được bơm vượt quá.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. 300 kPa (44 PSI) ghi trên lốp là áp suất tối đa; chỉ số tối ưu là số ghi ở thành cửa xe.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Bơm đẳng nhiệt: $p_0V_0=pV$ $\\Rightarrow V_0=\\dfrac{295\\cdot10^{3}\\cdot35}{10^{5}}=103{,}25$ lít, chứ không phải $10{,}325$ lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thể tích không đổi nên $\\dfrac{p}{T}$ không đổi: $p'=295\\cdot\\dfrac{309}{300}\\approx303{,}9$ kPa, lớn hơn $300$ kPa.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Theo đoạn mô tả, số PSI ghi trên lốp là chỉ số tối đa, không được bơm vượt quá.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. 300 kPa (44 PSI) ghi trên lốp là áp suất tối đa; chỉ số tối ưu là số ghi ở thành cửa xe.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Bơm đẳng nhiệt: $p_0V_0=pV$ $\\Rightarrow V_0=\\dfrac{295\\cdot10^{3}\\cdot35}{10^{5}}=103{,}25$ lít, chứ không phải $10{,}325$ lít.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Thể tích không đổi nên $\\dfrac{p}{T}$ không đổi: $p'=295\\cdot\\dfrac{309}{300}\\approx303{,}9$ kPa, lớn hơn $300$ kPa.</p>",
+   "difficultySource": "ai"
   }
  }
 ]

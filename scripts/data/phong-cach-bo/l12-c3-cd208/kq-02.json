@@ -147,11 +147,32 @@
  },
  {
   "id": 456255,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Ý c) nghi sai đáp án: trên hình, điểm $(V_1,p_1)$ nằm trên đường (1) (thấp hơn, nhiệt độ thấp), điểm $(V_2,p_2)$ nằm trên đường (2) (xa gốc hơn, nhiệt độ cao) nên $p_1V_1=nRT_1\\lt nRT_2=p_2V_2$, tức c) ĐÚNG; đáp án gốc ghi Sai và lời giải gán ngược điểm với đường. Các ý a, b, d đúng như đáp án."
+  "ly_do": "Ý c) nghi sai đáp án: trên hình, điểm $(V_1,p_1)$ nằm trên đường (1) (thấp hơn, nhiệt độ thấp), điểm $(V_2,p_2)$ nằm trên đường (2) (xa gốc hơn, nhiệt độ cao) nên $p_1V_1=nRT_1\\lt nRT_2=p_2V_2$, tức c) ĐÚNG; đáp án gốc ghi Sai và lời giải gán ngược điểm với đường. Các ý a, b, d đúng như đáp án. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Đường cong trên có dạng hybebol.",
+     "answer": true
+    },
+    {
+     "text": "Khi nhiệt độ không đổi, liên hệ giữa áp suất và thể tích tuân theo định luật Charles.",
+     "answer": false
+    },
+    {
+     "text": "$p_1 V_1<p_2 V_2$ .",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ của khí được giữ không đổi là  $T_1$ , đang có áp suất  $p_1$ . Ta tăng áp suất thêm một lượng  $0,5p_1$  thì thể tích của khí thay đổi một lượng 2 lít thì  $V_I=6$  lít.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đường đẳng nhiệt trong hệ $(p,V)$ có $pV=\\text{const}$, là đường hypebol.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khi nhiệt độ không đổi, $p$ và $V$ liên hệ theo định luật Boyle ($pV=\\text{const}$); định luật Charles dành cho quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Theo hình, điểm $(V_1,p_1)$ nằm trên đường (1) nên $p_1V_1=nRT_1$; điểm $(V_2,p_2)$ nằm trên đường (2) nên $p_2V_2=nRT_2$. Đường (2) xa gốc hơn nên $T_2\\gt T_1$, suy ra $p_1V_1<p_2V_2$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đẳng nhiệt tại $T_1$: $p_1V_1=1{,}5p_1(V_1-2)$ nên $V_1=1{,}5V_1-3$, suy ra $V_1=6$ lít, khớp phát biểu.</p>"
+  }
  },
  {
   "id": 456256,
@@ -264,15 +285,20 @@
   ],
   "ly_do": "Ký hiệu lẫn lộn ($V_1$ trong $…$ nhưng \"V2\", \"V1 < V2\" ngoài), lời giải chỉ một dòng chưa nêu vì sao loại nhiễu; đáp án B ($V_1\\lt V_2$ vì cùng $p$, $T_1\\lt T_2$) đúng.",
   "moi": {
-   "question": "Trên đồ thị p − T biểu diễn hai trạng thái (1) và (2) của cùng một khối lượng khí xác định. Gọi thể tích của các trạng thái (1), (2) lần lượt là $V_1$, $V_2$ (Hình vẽ bên). Thông tin nào sau đây là đúng? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259938466-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
    "options": [
     "$V_1=V_2$.",
     "$V_1\\lt V_2$.",
     "$V_1\\gt V_2$.",
     "$V_1\\le V_2$."
    ],
-   "answer": 1,
+   "question": "Trên đồ thị p − T biểu diễn hai trạng thái (1) và (2) của cùng một khối lượng khí xác định. Gọi thể tích của các trạng thái (1), (2) lần lượt là $V_1$, $V_2$ (Hình vẽ bên). Thông tin nào sau đây là đúng? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259938466-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai trạng thái cùng nằm trên đường nằm ngang trong hệ $(p,T)$ nên $p_1=p_2$ và $T_1\\lt T_2$.</p><p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $p_1=p_2$: $\\dfrac{V_1}{V_2}=\\dfrac{T_1}{T_2}\\lt1$, suy ra $V_1\\lt V_2$ (đẳng áp: $V$ tỉ lệ thuận với $T$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $V_1=V_2$ chỉ đúng khi $T_1=T_2$. $V_1\\gt V_2$ là đảo quan hệ tỉ lệ thuận giữa $V$ và $T$. $V_1\\le V_2$ gồm cả trường hợp bằng nhau, trái với $T_1\\lt T_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ đúng khi hai trạng thái cùng nhiệt độ.",
     "C": "Đảo quan hệ tỉ lệ thuận giữa $V$ và $T$ ở áp suất không đổi.",
@@ -305,13 +331,20 @@
   ],
   "ly_do": "Phương án trộn $T_1$ trong $…$ với \"T2\", \"T3\" ngoài; đồng bộ ký hiệu trong $…$, đáp án A ($T_1=T_2\\gt T_3$) đúng vì (1),(2) cùng đường đẳng nhiệt ngoài.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
    "options": [
     "$T_1=T_2\\gt T_3$",
     "$T_1\\gt T_2\\gt T_3$",
     "$T_3=T_2\\gt T_1$",
     "$T_1=T_2=T_3$"
    ],
-   "answer": 0
+   "question": "Hình bên biểu diễn hai đường đẳng nhiệt của một lượng khí lí tưởng xác định trong hệ trục pOV. So sánh nhiệt độ ở các trạng thái (1), (2) và (3) <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259977312-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ p–V, mỗi đường đẳng nhiệt là một hypebol; các điểm cùng đường có cùng nhiệt độ, đường nằm xa gốc hơn ứng với nhiệt độ cao hơn.</p><p class=\"text-base leading-relaxed my-2\">Trạng thái (1) và (2) cùng nằm trên đường hypebol ngoài, nên $T_1=T_2$; trạng thái (3) nằm trên đường hypebol trong, gần gốc hơn nên $T_3$ nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_1=T_2\\gt T_3$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_1\\gt T_2\\gt T_3$ cho rằng (2) lạnh hơn (1), nhưng hai điểm cùng đường đẳng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_3=T_2\\gt T_1$ đặt (3) cùng đường với (2), trong khi (3) nằm trên đường khác, gần gốc hơn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T_1=T_2=T_3$ bỏ qua việc có hai đường đẳng nhiệt khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -348,14 +381,20 @@
   ],
   "ly_do": "Phương án D thiếu tên trạng thái (\"từ → B\"), lời giải chỉ liệt kê, chưa nêu vì sao loại; đáp án B (B→C làm lạnh đẳng tích) khớp hình.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
    "options": [
     "Quá trình biến đổi trạng thái từ $D\\to A$ là quá trình nung nóng đẳng áp.",
     "Quá trình biến đổi trạng thái từ $B\\to C$ là quá trình làm lạnh đẳng tích.",
     "Quá trình biến đổi trạng thái từ $C\\to D$ là quá trình giãn đẳng áp.",
     "Quá trình biến đổi trạng thái từ $A\\to B$ là quá trình nén đẳng áp."
    ],
-   "answer": 1,
+   "question": "Một khối khí lí tưởng biến đổi trạng thái được biểu diễn trong đồ thị V-T như hình bên. Phát biểu nào sau đây là đúng? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259853190-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong đồ thị $V$–$T$: đoạn nằm ngang là đẳng tích, đoạn có đường kéo dài qua gốc toạ độ là đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">$B\\to C$: $V$ không đổi, $T$ giảm nên là làm lạnh đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $D\\to A$ nằm ngang nên là nung nóng đẳng tích, không phải đẳng áp. $C\\to D$ có $V$ giảm nên là nén đẳng áp, không phải giãn. $A\\to B$ có $V$ tăng nên là giãn đẳng áp, không phải nén.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đoạn nằm ngang là đẳng tích, không phải đẳng áp.",
     "C": "Từ C đến D thể tích giảm nên là nén, không phải giãn.",

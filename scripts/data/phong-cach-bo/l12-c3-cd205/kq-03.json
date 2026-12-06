@@ -19,15 +19,20 @@
   ],
   "ly_do": "Nhiễu 5,0e10 và 2,7e8 là số bịa (không ứng với lỗi nào); đề không cho k.",
   "moi": {
-   "question": "Một khối khí lí tưởng ở nhiệt độ $27\\ ^\\circ\\text{C}$ có áp suất $p=3\\cdot10^{-9}$ Pa. Lấy $k=1{,}38\\cdot10^{-23}$ J/K. Số phân tử trên mỗi $\\text{cm}^3$ của khối khí bằng",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 1,
    "options": [
     "$2{,}2\\cdot10^{8}$.",
     "$7{,}2\\cdot10^{5}$.",
     "$7{,}2\\cdot10^{17}$.",
     "$7{,}2\\cdot10^{11}$."
    ],
-   "answer": 1,
+   "question": "Một khối khí lí tưởng ở nhiệt độ $27\\ ^\\circ\\text{C}$ có áp suất $p=3\\cdot10^{-9}$ Pa. Lấy $k=1{,}38\\cdot10^{-23}$ J/K. Số phân tử trên mỗi $\\text{cm}^3$ của khối khí bằng",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $p=nkT$ suy ra mật độ phân tử $n=\\dfrac{p}{kT}$ với $T=27+273=300$ K.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{3\\cdot10^{-9}}{1{,}38\\cdot10^{-23}\\cdot300}\\approx7{,}2\\cdot10^{11}\\ \\text{m}^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $1\\ \\text{m}^3=10^6\\ \\text{cm}^3$: $n\\approx7{,}2\\cdot10^{11}\\cdot10^{-6}=7{,}2\\cdot10^{5}\\ \\text{cm}^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($2{,}2\\cdot10^{8}$) là $\\dfrac{p}{k}\\cdot10^{-6}$, quên chia cho $T$; C ($7{,}2\\cdot10^{17}$) nhân với $10^6$ thay vì chia khi đổi m³ sang cm³; D ($7{,}2\\cdot10^{11}$) là mật độ theo m³, chưa đổi sang cm³.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên chia cho $T$: lấy $p/k$ rồi đổi sang cm³.",
     "C": "Đổi m³ sang cm³ sai chiều: nhân $10^6$ thay vì chia.",
@@ -70,14 +75,20 @@
   ],
   "ly_do": "Nhiễu 2,04e23 và 1,02e23 là số bịa, nhỏ hơn N_A nên loại ngay không cần tính.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 3,
    "options": [
     "$3{,}01\\cdot10^{23}$.",
     "$6{,}02\\cdot10^{23}$.",
     "$8{,}02\\cdot10^{23}$.",
     "$12{,}04\\cdot10^{23}$."
    ],
-   "answer": 3,
+   "question": "2 mol không khí thì có bao nhiêu phân tử không khí? Lấy số Avogadro NA = 6,02.10<sup>23</sup> mol−1.",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số phân tử $N=nN_A$ với $n=2$ mol và $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$.</p><p class=\"text-base leading-relaxed my-2\">$N=2\\cdot6{,}02\\cdot10^{23}=12{,}04\\cdot10^{23}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($3{,}01\\cdot10^{23}$) lấy $N_A$ chia cho $n$; B ($6{,}02\\cdot10^{23}$) là số phân tử của 1 mol, bỏ hệ số 2; C ($8{,}02\\cdot10^{23}$) cộng $2+6{,}02$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy $N_A$ chia cho $n$ thay vì nhân.",
     "B": "Chỉ là số phân tử của 1 mol, bỏ hệ số 2.",
@@ -100,15 +111,20 @@
   ],
   "ly_do": "Đề không cho M của C-14 và N_A; nhiễu 1,023e24 chỉ là hoán vị chữ số, 2e24 và 4,03e24 là số bịa.",
   "moi": {
-   "question": "Biết khối lượng mol của $^{14}_{6}\\text{C}$ là 14 g/mol và $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$. Số proton có trong 4 g $^{14}_{6}\\text{C}$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 2,
    "options": [
     "$1{,}20\\cdot10^{24}$.",
     "$1{,}72\\cdot10^{23}$.",
     "$1{,}03\\cdot10^{24}$.",
     "$1{,}38\\cdot10^{24}$."
    ],
-   "answer": 2,
+   "question": "Biết khối lượng mol của $^{14}_{6}\\text{C}$ là 14 g/mol và $N_A=6{,}02\\cdot10^{23}\\ \\text{mol}^{-1}$. Số proton có trong 4 g $^{14}_{6}\\text{C}$ là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số proton bằng số nguyên tử nhân với $Z=6$; số nguyên tử $N=\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{4}{14}\\cdot6{,}02\\cdot10^{23}\\approx1{,}72\\cdot10^{23}$ nguyên tử.</p><p class=\"text-base leading-relaxed my-2\">Số proton: $6N\\approx6\\cdot1{,}72\\cdot10^{23}\\approx1{,}03\\cdot10^{24}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $M=12$ thay vì 14 ($\\dfrac{4}{12}\\cdot6{,}02\\cdot10^{23}\\cdot6\\approx1{,}20\\cdot10^{24}$); B mới là số nguyên tử, chưa nhân với $Z=6$; D nhân với 8 (số neutron $A-Z$) thay vì 6.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy $M=12$ g/mol (carbon thường) thay vì 14.",
     "B": "Mới là số nguyên tử, chưa nhân với $Z=6$.",
@@ -124,16 +140,22 @@
   ],
   "ly_do": "Nhiễu 7,525e23 và 7,525e19 không ứng với lỗi tính cụ thể nào; chỉ 7,525e22 là lỗi quên đổi lít.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 3,
    "options": [
     "$7{,}525\\cdot10^{22}\\ \\text{m}^{-3}$.",
     "$3{,}01\\cdot10^{23}\\ \\text{m}^{-3}$.",
     "$1{,}505\\cdot10^{26}\\ \\text{m}^{-3}$.",
     "$7{,}525\\cdot10^{25}\\ \\text{m}^{-3}$."
    ],
-   "answer": 3,
+   "question": "Trong bình chứa dung tích 4 lít đang có 1 gam khí  $H_2$ . Lấy khối lượng mol của  $H_2$  là 2 g/mol. Mật độ phân tử của chất khí đó là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Mật độ phân tử $\\mu=\\dfrac{N}{V}$ với $N=\\dfrac{m}{M}N_A$ và $V$ đổi sang $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac12\\cdot6{,}02\\cdot10^{23}=3{,}01\\cdot10^{23}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">$V=4\\ \\text{lít}=4\\cdot10^{-3}\\ \\text{m}^3$ nên $\\mu=\\dfrac{3{,}01\\cdot10^{23}}{4\\cdot10^{-3}}=7{,}525\\cdot10^{25}\\ \\text{m}^{-3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $V=4\\ \\text{m}^3$ (quên đổi lít); B mới là số phân tử, chưa chia cho $V$; C coi 1 g là 1 mol, quên chia cho $M=2$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
-    "A": "Quên đổi 4 lít sang $\text{m}^3$, lấy $V=4 \text{m}^3$.",
+    "A": "Quên đổi 4 lít sang $\\text{m}^3$, lấy $V=4 \\text{m}^3$.",
     "B": "Mới là số phân tử, chưa chia cho thể tích.",
     "C": "Coi 1 g khí là 1 mol, quên chia cho $M$."
    }
@@ -230,14 +252,20 @@
   ],
   "ly_do": "Nhiễu 1,2e25 không ứng với lỗi nào; ba phương án còn lại chưa nêu rõ lỗi tính.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 0,
    "options": [
     "$2{,}8\\cdot10^{25}$ hạt.",
     "$5{,}5\\cdot10^{25}$ hạt.",
     "$8{,}8\\cdot10^{25}$ hạt.",
     "$4{,}4\\cdot10^{25}$ hạt."
    ],
-   "answer": 0,
+   "question": "Biết số Avôgađrô là  $6,02\\cdot 10^{23} mol^{−1}$ , khối lượng mol của hạt nhân urani  ${}_{92}^{238}U$  là  $238gam/mol$ . Số proton trong 119 gam urani  ${}_{92}^{238}U$  gần bằng là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số proton bằng số hạt nhân nhân với $Z=92$; số hạt nhân $N=nN_A$ với $n=\\dfrac{m}{M}$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{119}{238}=0{,}5$ mol nên $N=0{,}5\\cdot6{,}02\\cdot10^{23}=3{,}01\\cdot10^{23}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">Số proton: $3{,}01\\cdot10^{23}\\cdot92\\approx2{,}8\\cdot10^{25}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($5{,}5\\cdot10^{25}$) lấy cả 1 mol hạt nhân ($6{,}02\\cdot10^{23}\\cdot92$), quên $\\dfrac{119}{238}=0{,}5$; D ($4{,}4\\cdot10^{25}$) nhân với 146 (số neutron) thay vì 92; C ($8{,}8\\cdot10^{25}$) là số neutron của 1 mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Lấy cả 1 mol hạt nhân, quên số mol chỉ là 0,5.",
     "C": "Số neutron ($146$) của 1 mol, không phải số proton.",
@@ -261,18 +289,24 @@
   ],
   "ly_do": "Nhiễu 5,4e25 và 5,4e22 là số bịa (\"gấp ~5 lần\") không ứng với lỗi tính nào.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 2,
    "options": [
     "$1{,}1\\cdot10^{25}$.",
     "$1{,}1\\cdot10^{19}$.",
     "$1{,}1\\cdot10^{22}$.",
     "$1{,}1\\cdot10^{23}$."
    ],
-   "answer": 2,
+   "question": "Biết không khí có khối lượng mol là M = 29 g/mol và khối lượng riêng D = 1,29 kg/m<sup>3</sup>; N<sub>A</sub> = 6,02.10<sup>23</sup>. Khi một học sinh hít một hơi thật sâu thì hít vào khoảng 400 cm<sup>3</sup> không khí. Một hơi hít sâu như vậy có bao nhiêu phân tử không khí được hít vào?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng khí $m=DV$, số phân tử $N=\\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">$m=1{,}29\\cdot400\\cdot10^{-6}=5{,}16\\cdot10^{-4}$ kg $=0{,}516$ g.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{0{,}516}{29}\\cdot6{,}02\\cdot10^{23}\\approx1{,}1\\cdot10^{22}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A chia $m$ tính bằng gam cho $M$ tính bằng kg/mol; B lấy $m=5{,}16\\cdot10^{-4}$ (kg) chia cho $M=29$ g/mol, quên đổi kg sang g; D đổi $400\\ \\text{cm}^3$ thành $4\\cdot10^{-3}\\ \\text{m}^3$ thay vì $4\\cdot10^{-4}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chia $m$ (g) cho $M$ (kg/mol), lệch đơn vị.",
     "B": "Quên đổi kg sang g khi lấy $m$ chia $M$.",
-    "D": "Đổi sai $400 \text{cm}^3$ ra $\text{m}^3$ (lệch 10 lần)."
+    "D": "Đổi sai $400 \\text{cm}^3$ ra $\\text{m}^3$ (lệch 10 lần)."
    }
   }
  },

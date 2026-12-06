@@ -19,6 +19,11 @@
   ],
   "ly_do": "Ý a và b cùng kiểm một khái niệm (động lượng đổi chiều, $\\Delta p=0$ hay $2mv$), 3 ý đúng + 1 ý sai; lời giải chưa tách theo từng ý.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Áp suất và động năng phân tử khí",
+   "question": "Trong bình lập phương cạnh $l$ (thể tích $V=l^3$), một phân tử khối lượng $m$ bay song song trục $Ox$ với tốc độ $v$, đập vuông góc vào thành rồi bật ngược, va chạm đàn hồi.",
+   "difficulty": "de",
    "statements": [
     {
      "text": "Vì tốc độ không đổi nên độ biến thiên động lượng của phân tử bằng 0.",
@@ -38,10 +43,12 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Tốc độ không đổi nhưng vectơ động lượng đổi từ $+mv$ sang $-mv$, nên $|\\Delta p|=2mv$ chứ không bằng $0$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Phân tử đi sang thành đối diện rồi quay lại, quãng đường $2l$ với tốc độ $v$ nên thời gian là $\\dfrac{2l}{v}$ chứ không phải $\\dfrac{l}{v}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $F=\\dfrac{|\\Delta p|}{\\Delta t}=\\dfrac{2mv}{2l/v}=\\dfrac{mv^2}{l}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $p_m=\\dfrac{F}{S}=\\dfrac{mv^2/l}{l^2}=\\dfrac{mv^2}{l^3}=\\dfrac{m}{V}v^2$.</p>",
+   "theorySection": 1,
    "distractorNotes": {
     "0": "Lẫn tốc độ với động lượng: vectơ động lượng đổi chiều nên biến thiên có độ lớn $2mv$.",
     "1": "Quên rằng phân tử phải đi và về: quãng đường giữa hai lần va chạm là $2l$."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {

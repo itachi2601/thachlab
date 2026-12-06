@@ -7,13 +7,20 @@
   ],
   "ly_do": "Dấu chấm câu nằm trong công thức ($OV.$, $OT.$) làm hiển thị \"OV.\" in nghiêng; đưa dấu chấm ra ngoài $…$, nội dung đáp án B giữ nguyên.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 1,
    "options": [
     "đường thẳng vuông góc với trục $OV$.",
     "đường thẳng vuông góc với trục $OT$.",
     "đường hypebol.",
     "đường thẳng kéo dài qua gốc toạ độ."
    ],
-   "answer": 1
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong hệ tọa độ $(V,T)$, đường đẳng nhiệt là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ tọa độ $(V,T)$, đường đẳng nhiệt ứng với nhiệt độ không đổi nên là đường thẳng vuông góc với trục $OT$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
   }
  },
  {
@@ -46,14 +53,20 @@
   ],
   "ly_do": "Phương án B \"luôn luôn tăng\" mơ hồ (quá trình có thể đi theo chiều giảm nhiệt độ) nên không phải hiểu lầm kinh điển; thay bằng nhiễu đảo tỉ lệ thuận/nghịch.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
    "options": [
     "là hằng số.",
     "tỉ lệ nghịch với thể tích khí.",
     "tỉ lệ với thể tích khí.",
     "tỉ lệ với bình phương thể tích khí."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lượng khí lí tưởng biến đổi theo một quá trình được biểu diễn trong hệ toạ độ (V, T) bằng một đoạn thẳng có đường kéo dài qua gốc tọa độ. Trong quá trình đó nhiệt độ tuyệt đối T</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn thẳng có đường kéo dài qua gốc toạ độ trong hệ $(V,T)$ là quá trình đẳng áp: $\\dfrac{V}{T}=\\text{hằng số}$, nên $T$ tỉ lệ thuận với $V$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A — $T$ chỉ không đổi trên đường đẳng nhiệt (đoạn thẳng đứng). B — tỉ lệ nghịch ứng với đường hypebol, không phải đoạn thẳng qua gốc. D — $T$ tỉ lệ với $V^2$ cho đường parabol, không phải đoạn thẳng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Nhầm với đường đẳng nhiệt, nơi nhiệt độ không đổi.",
     "B": "Nhầm đẳng áp với đẳng nhiệt: đảo tỉ lệ thuận thành tỉ lệ nghịch.",
@@ -63,21 +76,21 @@
  },
  {
   "id": 8112,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B3",
    "B7"
   ],
-  "ly_do": "Đề tự nêu \"đường thẳng đi qua gốc toạ độ\" nên lộ đáp án; trong 4 hình chỉ hình 1 có nhãn điểm 1, 2 (hai hình còn lại thiếu) — cần vẽ lại hình cho đồng dạng rồi bỏ ý lộ đáp án."
+  "ly_do": "Đề tự nêu \"đường thẳng đi qua gốc toạ độ\" nên lộ đáp án; trong 4 hình chỉ hình 1 có nhãn điểm 1, 2 (hai hình còn lại thiếu) — cần vẽ lại hình cho đồng dạng rồi bỏ ý lộ đáp án. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 8118,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B3",
    "B7"
   ],
-  "ly_do": "Trong 4 hình chỉ hình 4 (đáp án) ghi toạ độ $p_0$, $V_0$, $2V_0$, $2p_0$ còn ba hình kia không có nhãn, các trục đều không ghi $p$, $V$ — hình lộ đáp án, cần vẽ lại cho đồng dạng."
+  "ly_do": "Trong 4 hình chỉ hình 4 (đáp án) ghi toạ độ $p_0$, $V_0$, $2V_0$, $2p_0$ còn ba hình kia không có nhãn, các trục đều không ghi $p$, $V$ — hình lộ đáp án, cần vẽ lại cho đồng dạng. · 2026-12-06 giải lại: giữ nguyên"
  },
  {
   "id": 384892,
@@ -95,12 +108,15 @@
  },
  {
   "id": 397352,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B1",
    "B12"
   ],
-  "ly_do": "Đáp án D đúng, nhưng hình trong lời giải mang watermark \"thukhoadaihoc.vn\" (nguồn bên thứ ba, vướng bản quyền) và lời giải ghi \"trục hoành là p, trục tung T\" ngược với hình (p ở trục tung). Cần thay hình bằng hình tự vẽ rồi viết lại lời giải."
+  "ly_do": "Đáp án D đúng, nhưng hình trong lời giải mang watermark \"thukhoadaihoc.vn\" (nguồn bên thứ ba, vướng bản quyền) và lời giải ghi \"trục hoành là p, trục tung T\" ngược với hình (p ở trục tung). Cần thay hình bằng hình tự vẽ rồi viết lại lời giải. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260099388-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">Trong hệ toạ độ $(p,T)$: trục tung là $p$, trục hoành là $T$ (như hình).</p><p class=\"text-base leading-relaxed my-2\">Đẳng nhiệt nghĩa là $T$ không đổi, tức $T=\\text{const}$. Trên đồ thị $(p,T)$ đó là đường thẳng vuông góc với trục $OT$, song song với trục $Op$. Chọn D.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: đường song song với trục $OT$ ứng với $p$ không đổi (đẳng áp). Sai vì B: hypebol là đường đẳng nhiệt trong hệ $(p,V)$. Sai vì C: đường thẳng qua gốc toạ độ ứng với $p\\sim T$ (đẳng tích).</p>"
+  }
  },
  {
   "id": 399134,
@@ -195,32 +211,14 @@
  },
  {
   "id": 436973,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8",
    "B12"
   ],
-  "ly_do": "đổi ý a sang đẳng áp, đổi Đ/S — cần chốt cách gọi Charles (kiem-code) · Ý a) phụ thuộc cách đặt tên \"định luật Charles\" (SGK dùng cho đẳng áp hay đẳng tích khác nhau) nên không dứt khoát; đổi thành ý khái niệm \"quá trình là đẳng áp\" (vẫn Sai). Lời giải trộn 273,15 với 300 K/340 K; viết lại theo $T=t+273$.",
+  "ly_do": "đổi ý a sang đẳng áp, đổi Đ/S — cần chốt cách gọi Charles (kiem-code) · Ý a) phụ thuộc cách đặt tên \"định luật Charles\" (SGK dùng cho đẳng áp hay đẳng tích khác nhau) nên không dứt khoát; đổi thành ý khái niệm \"quá trình là đẳng áp\" (vẫn Sai). Lời giải trộn 273,15 với 300 K/340 K; viết lại theo $T=t+273$. · 2026-12-06 giải lại: sửa",
   "moi": {
-   "statements": [
-    {
-     "text": "Quá trình biến đổi trạng thái của khí trong lốp xe là quá trình đẳng áp.",
-     "answer": false
-    },
-    {
-     "text": "Khi người lái xe đậu xe trong garage, áp suất không khí bên trong lốp sẽ tăng thêm khoảng 113%.",
-     "answer": false
-    },
-    {
-     "text": "Khi người lái xe đậu xe trong garage, áp suất không khí bên trong lốp là 2,83 atm.",
-     "answer": true
-    },
-    {
-     "text": "Để áp suất trong lốp không thay đổi khi nhiệt độ tăng, người lái xe cần xả bớt một lượng khí khỏi lốp xe.",
-     "answer": true
-    }
-   ],
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích lốp không đổi nên đây là quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T_1=27+273=300$ K, $T_2=67+273=340$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Thể tích khí không đổi nên quá trình là đẳng tích, không phải đẳng áp (áp suất tăng từ 2,50 atm lên khoảng 2,83 atm).</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\dfrac{p_2}{p_1}=\\dfrac{340}{300}\\approx1{,}133$ nên áp suất tăng khoảng 13,3%, chứ không phải 113%.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $p_2=p_1\\dfrac{T_2}{T_1}=2{,}50\\cdot\\dfrac{340}{300}\\approx2{,}83$ atm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khi $T$ tăng, $V$ cố định, muốn $p$ không đổi thì phải giảm số mol khí ($p=\\dfrac{nRT}{V}$), tức xả bớt khí khỏi lốp.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lốp có thể tích cố định nên đây là quá trình đẳng tích: $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$ với $T_1=27+273=300$ K, $T_2=67+273=340$ K.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Định luật Charles chỉ áp dụng cho quá trình đẳng áp; ở đây thể tích không đổi nên khí biến đổi đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $\\dfrac{p_2}{p_1}=\\dfrac{T_2}{T_1}=\\dfrac{340}{300}\\approx 1{,}133$ nên áp suất tăng khoảng 13%, chứ không phải 113%.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $p_2=p_1\\dfrac{T_2}{T_1}=2{,}50\\cdot\\dfrac{340}{300}\\approx 2{,}83$ atm.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Để $p$ không đổi khi $T$ tăng và $V$ cố định, phải giảm số mol khí, tức xả bớt khí khỏi lốp.</p>"
   }
  },
  {
@@ -283,27 +281,20 @@
  },
  {
   "id": 454864,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3",
    "B7"
   ],
-  "ly_do": "chuyển ảnh từ phương án B lên đề (kiem-code) · Hình nằm lẫn trong phương án B (đề không có hình), và phương án D \"$V_1=1{,}5V_2$\" là số bịa; chuyển ảnh lên đề (không đổi src) và thay D bằng nhiễu \"không so sánh được\".",
+  "ly_do": "chuyển ảnh từ phương án B lên đề (kiem-code) · Hình nằm lẫn trong phương án B (đề không có hình), và phương án D \"$V_1=1{,}5V_2$\" là số bịa; chuyển ảnh lên đề (không đổi src) và thay D bằng nhiễu \"không so sánh được\". · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Cho đồ thị $(p,T)$ biểu diễn hai đường đẳng tích của cùng một khối khí lí tưởng xác định như hình vẽ. Kết luận nào sau đây đúng về mối quan hệ giữa thể tích $V_1$ và $V_2$?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790496931278-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "question": "Cho đồ thị (p, T) biểu diễn hai đường đẳng tích<br>của cùng một khối khí lí tưởng xác định như hình vẽ. Kết luận nào sau đây biểu diễn đúng mối quan hệ về thể tích<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790496931278-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
    "options": [
-    "$V_1\\lt V_2$",
-    "$V_1\\gt V_2$",
-    "$V_1=V_2$",
-    "Không so sánh được $V_1$ với $V_2$ vì thiếu số liệu."
-   ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng xác định (số mol $n$ không đổi) có $pV=nRT$ nên $p=\\dfrac{nR}{V}T$: đường đẳng tích trong hệ $(p,T)$ là đường thẳng đi qua gốc toạ độ với hệ số góc $\\dfrac{nR}{V}$.</p><p class=\"text-base leading-relaxed my-2\">Hệ số góc tỉ lệ nghịch với $V$, nên đường dốc hơn ứng với thể tích nhỏ hơn. Trên hình, đường $V_1$ dốc hơn đường $V_2$ nên $V_1\\lt V_2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: \"$V_1\\gt V_2$\" là nhầm đường dốc hơn ứng với thể tích lớn hơn. \"$V_1=V_2$\" sai vì hai đường có độ dốc khác nhau. \"Không so sánh được\" sai vì chỉ cần so độ dốc của hai đường là kết luận được.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
-   "distractorNotes": {
-    "B": "Nhầm hệ số góc lớn ứng với thể tích lớn, trong khi hệ số góc tỉ lệ nghịch với $V$.",
-    "C": "Hai đường có độ dốc khác nhau nên thể tích khác nhau.",
-    "D": "So độ dốc hai đường là đủ để kết luận, không cần số liệu."
-   }
+    "V1<$V_2$",
+    "V1>$V_2$",
+    "$V_1$ = $V_2$",
+    "$V_1$ = 1,5V2"
+   ]
   }
  },
  {

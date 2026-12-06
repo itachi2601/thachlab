@@ -8,15 +8,21 @@
   ],
   "ly_do": "Đáp án C (đẳng áp) đúng nhưng phương án C kèm lời giải sẵn (\"khí dãn ra khi nhiệt độ tăng\") lộ đáp án, D không phải tên quá trình, đề có \"được bài dùng\".",
   "moi": {
-   "question": "Một quả bóng bay buộc kín, phơi ngoài nắng thì căng phồng lên. Quá trình biến đổi trạng thái của khí trong bóng khi đó gần đúng là quá trình",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "đẳng nhiệt, vì khí trong bóng bị nén lại.",
     "đẳng tích, vì thể tích khí trong bóng không đổi.",
     "đẳng áp, vì áp suất khí trong bóng không đổi.",
     "đẳng tích, vì áp suất khí trong bóng tăng khi nhiệt độ tăng."
    ],
-   "answer": 2,
+   "question": "Một quả bóng bay buộc kín, phơi ngoài nắng thì căng phồng lên. Quá trình biến đổi trạng thái của khí trong bóng khi đó gần đúng là quá trình",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vỏ bóng mỏng, mềm nên áp suất khí trong bóng xấp xỉ áp suất khí quyển, gần như không đổi; nhiệt độ tăng thì thể tích tăng theo $\\dfrac{V}{T}=\\text{hằng số}$: quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bóng phồng lên nghĩa là khí dãn ra, không bị nén và nhiệt độ cũng không giữ cố định; thể tích khí tăng nên cũng không thể là đẳng tích.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bóng phồng lên nên khí dãn ra, không bị nén; nhiệt độ cũng tăng.",
     "B": "Bóng căng phồng nghĩa là thể tích khí tăng, không phải đẳng tích.",
@@ -32,7 +38,11 @@
   ],
   "ly_do": "Thiếu bối cảnh; ý a) và b) là hai mặt của cùng một khái niệm (b lộ a), c) về \"nội năng ở 0 °C\" ngoài yêu cầu, 3 đúng 1 sai. Viết lại thành bối cảnh quá trình đẳng áp + 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
    "question": "Một lượng khí xác định biến đổi ở áp suất không đổi từ trạng thái 1 ($V_1$, $T_1$) sang trạng thái 2 ($V_2$, $T_2$), trong đó $T$ là nhiệt độ tuyệt đối. Xét các nhận định sau về quá trình này.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Hệ thức của định luật Charles là $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.",
@@ -52,6 +62,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Áp suất không đổi nên theo định luật Charles $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Thể tích tỉ lệ thuận với nhiệt độ tuyệt đối $T=t+273$, không tỉ lệ thuận với nhiệt độ Celsius $t$; thay $T$ bằng $t$ cho kết quả sai.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $V=\\text{hằng số}\\cdot T$ nên đồ thị $V$ theo $T$ là đường thẳng có đường kéo dài đi qua gốc tọa độ.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $V$ tỉ lệ thuận với $T$: $T$ tăng gấp đôi thì $V$ cũng tăng gấp đôi, không giảm một nửa.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Dùng nhiệt độ Celsius cho kết quả sai; chỉ nhiệt độ tuyệt đối mới có tỉ lệ thuận.",
     "3": "Tỉ lệ thuận, không phải tỉ lệ nghịch."
@@ -104,13 +116,20 @@
   ],
   "ly_do": "Đồ thị p–T: V1 dốc hơn nên V1 < V2, cùng 1 mol và cùng nhiệt nhận vào nên B, C sai, D đúng; phương án D dài nhất rõ rệt nên rút gọn.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
-    "$V_1>V_2$ .",
+    "$V_1\\gt V_2$ .",
     "Ở cùng thời điểm thì nhiệt độ của lượng khí trong hai bình luôn khác nhau.",
     "Khối lượng khí chứa trong bình có thể tích  $V_1$  lớn hơn.",
     "Khi nhiệt độ khí trong mỗi bình tăng gấp đôi thì áp suất khí trong bình đó cũng tăng gấp đôi."
    ],
-   "answer": 3
+   "question": "Hai bình kín có thể tích lần lượt là  $V_1$ ,  $V_2$  chứa cùng một loại khí lí tưởng, cùng nhiệt độ ban đầu  $T_0$  và cùng thực hiện quá trình biến đổi đẳng tích có đồ thị như hình bên. Biết hai bình được cấp nhiệt như nhau và mỗi bình chứa 1 mol khí. Nhận định nào sau đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790617072695-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng tích: $p=\\dfrac{nR}{V}T$, đồ thị $p$–$T$ là nửa đường thẳng qua gốc tọa độ, độ dốc $\\dfrac{nR}{V}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ A sai: ở cùng $T_0$ bình 1 có áp suất $2p_0$ lớn hơn nên độ dốc lớn hơn, suy ra $V_1\\lt V_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ B sai: mỗi bình 1 mol khí cùng loại, cùng nhiệt độ đầu và nhận nhiệt như nhau ($Q=nC_V\\Delta T$) nên độ tăng nhiệt độ như nhau, ở cùng thời điểm nhiệt độ hai bình bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ C sai: cùng 1 mol khí cùng loại nên khối lượng khí hai bình bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ D đúng: đẳng tích thì $\\dfrac pT=\\text{const}$, $T$ gấp đôi thì $p$ gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <b>D</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -174,15 +193,20 @@
   ],
   "ly_do": "Tự giải: 2,5·315/303 ≈ 2,6 bar nên A đúng; bảng bị dán thành một dòng chữ, đề có 4 lốp thừa dữ kiện, thiếu đơn vị đáp số; nhiễu 2,7 và 2,8 là số bịa; lời giải gõ nhầm \"25\" thay 2,5.",
   "moi": {
-   "question": "Cảm biến lốp ô tô là thiết bị điện tử giám sát các thông số bên trong lốp xe. Khi ô tô đang đứng yên, màn hình hiển thị lốp trước bên phải có áp suất $2{,}5$ bar và nhiệt độ $30\\ ^\\circ\\text{C}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045357791-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Khi ô tô chuyển động, nhiệt độ lốp trước bên phải tăng lên $42\\ ^\\circ\\text{C}$. Coi lượng khí và thể tích khí bên trong lốp không đổi, áp suất lốp lúc đó khoảng bao nhiêu bar?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 0,
    "options": [
     "2,6 bar.",
     "3,5 bar.",
     "2,5 bar.",
     "2,4 bar."
    ],
-   "answer": 0,
+   "question": "Cảm biến lốp ô tô là thiết bị điện tử giám sát các thông số bên trong lốp xe. Khi ô tô đang đứng yên, màn hình hiển thị lốp trước bên phải có áp suất $2{,}5$ bar và nhiệt độ $30\\ ^\\circ\\text{C}$.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045357791-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Khi ô tô chuyển động, nhiệt độ lốp trước bên phải tăng lên $42\\ ^\\circ\\text{C}$. Coi lượng khí và thể tích khí bên trong lốp không đổi, áp suất lốp lúc đó khoảng bao nhiêu bar?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích và lượng khí không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">$T_1=30+273=303\\ \\text{K}$; $T_2=42+273=315\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\dfrac{T_2}{T_1}=2{,}5\\cdot\\dfrac{315}{303}\\approx2{,}6\\ \\text{bar}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,5 bar là dùng độ Celsius ($2{,}5\\cdot\\dfrac{42}{30}$); 2,5 bar là cho áp suất không đổi; 2,4 bar là đảo tỉ số nhiệt độ ($2{,}5\\cdot\\dfrac{303}{315}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Dùng nhiệt độ Celsius: $2{,}5\\cdot\\dfrac{42}{30}=3{,}5$.",
     "C": "Cho rằng áp suất không đổi khi nhiệt độ tăng.",
@@ -225,15 +249,20 @@
   ],
   "ly_do": "Đáp án C đúng; ký hiệu p, V, T chưa trong $…$; lời giải đặt \"Chọn C.\" giữa đoạn đầu thay vì dòng chốt cuối. Đây là câu giữ lại trong nhóm 7 câu trùng ý.",
   "moi": {
-   "question": "Gọi $p$, $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles (quá trình đẳng áp)?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "$\\dfrac{p}{T}=\\text{hằng số}$",
     "$p\\cdot T=\\text{hằng số}$",
     "$\\dfrac{V}{T}=\\text{hằng số}$",
     "$V\\cdot T=\\text{hằng số}$"
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles: với một lượng khí xác định ở áp suất không đổi, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối, tức $\\dfrac{V}{T}=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{p}{T}=\\text{hằng số}$ là hệ thức của quá trình đẳng tích; $p\\cdot T$ không là hằng số trong quá trình đẳng áp hay đẳng tích nào; $V\\cdot T=\\text{hằng số}$ cho $V$ tỉ lệ nghịch với $T$, trái với thực nghiệm (đẳng áp thì $V$ tăng theo $T$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Gọi $p$, $V$ và $T$ lần lượt là áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng xác định. Công thức nào sau đây mô tả đúng định luật Charles (quá trình đẳng áp)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles: với một lượng khí xác định ở áp suất không đổi, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối, tức $\\dfrac{V}{T}=\\text{hằng số}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{p}{T}=\\text{hằng số}$ là hệ thức của quá trình đẳng tích; $p\\cdot T$ không là hằng số trong quá trình đẳng áp hay đẳng tích nào; $V\\cdot T=\\text{hằng số}$ cho $V$ tỉ lệ nghịch với $T$, trái với thực nghiệm (đẳng áp thì $V$ tăng theo $T$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -254,8 +283,14 @@
   ],
   "ly_do": "Tự giải: 240·315/300 = 252 kPa khớp; đề thừa \"khối lượng mol 29 g/mol\" (không dùng), sai chính tả \"lến\", dấu chấm cuối câu hỏi; lời giải chép lại cả đề và dòng \"Sử dụng thông tin sau cho Câu 5 và 6\".",
   "moi": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": "252",
    "question": "Một chiếc xe ô tô chạy trên đường cao tốc Vinh – Hà nội trong một ngày mùa hè. Xe đi vào sáng sớm với nhiệt độ ngoài trời là $27\\ ^\\circ\\text{C}$. Thể tích khí chứa trong mỗi lốp xe xem là không đổi và áp suất trong các lốp xe là $240\\ \\text{kPa}$. Coi gần đúng nhiệt độ của không khí trong lốp xe bằng với nhiệt độ ngoài trời, khí trong lốp xe là khí lí tưởng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046310881-hinh-15.webp\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Đến giữa trưa nhiệt độ ngoài trời lên đến $42\\ ^\\circ\\text{C}$ thì áp suất khí trong lốp xe bằng bao nhiêu kPa (làm tròn kết quả đến hàng đơn vị)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích lốp không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$; $T_2=42+273=315\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\dfrac{T_2}{T_1}=240\\cdot\\dfrac{315}{300}=252\\ \\text{kPa}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 252 kPa.</p>"
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích lốp không đổi nên $\\dfrac{p_1}{T_1}=\\dfrac{p_2}{T_2}$, với $T$ tính bằng K.</p><p class=\"text-base leading-relaxed my-2\">$T_1=27+273=300\\ \\text{K}$; $T_2=42+273=315\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$p_2=p_1\\dfrac{T_2}{T_1}=240\\cdot\\dfrac{315}{300}=252\\ \\text{kPa}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 252 kPa.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -333,15 +368,20 @@
   ],
   "ly_do": "Tự giải: T2 = 600/2 = 300 K nên B đúng; nhiễu 495 K là số bịa, đề lỗi chính tả \"khối khi\", lời giải một dòng không có \"Sai vì\". Giữ B (300 K) và C (300 °C) làm bẫy đơn vị, thay A bằng 1200 K (nhầm nén thành tăng gấp đôi).",
   "moi": {
-   "question": "Một khối khí lí tưởng thực hiện quá trình nén đẳng áp, chuyển từ trạng thái (1) sang trạng thái (2). Biết thể tích của khối khí giảm 2 lần và nhiệt độ của khối khí ở trạng thái (1) là $327\\ ^\\circ\\text{C}$.<br>Nhiệt độ của khối khí ở trạng thái (2) bằng bao nhiêu?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 1,
    "options": [
     "1200 K.",
     "300 K.",
     "300 °C.",
     "164 °C."
    ],
-   "answer": 1,
+   "question": "Một khối khí lí tưởng thực hiện quá trình nén đẳng áp, chuyển từ trạng thái (1) sang trạng thái (2). Biết thể tích của khối khí giảm 2 lần và nhiệt độ của khối khí ở trạng thái (1) là $327\\ ^\\circ\\text{C}$.<br>Nhiệt độ của khối khí ở trạng thái (2) bằng bao nhiêu?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp: $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ với $T$ tính bằng K; $T_1=327+273=600\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$V_2=\\dfrac{V_1}{2}\\Rightarrow T_2=\\dfrac{T_1}{2}=300\\ \\text{K}$ (tương ứng $27\\ ^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 1200 K là nhầm nén thành tăng thể tích gấp đôi; 300 °C là nhầm đơn vị K với °C; 164 °C là chia đôi nhiệt độ Celsius ($327/2\\approx164$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Nhầm chiều biến đổi: cho $T_2=2T_1=1200\\ \\text{K}$.",
     "C": "Nhầm đơn vị: $300\\ \\text{K}$ tương ứng $27\\ ^\\circ\\text{C}$, không phải $300\\ ^\\circ\\text{C}$.",
@@ -364,15 +404,20 @@
   ],
   "ly_do": "Đáp án D đúng (V tỉ lệ nghịch với T trái định luật); chữ \"không\" chưa in đậm, ký hiệu \"~\" bị KaTeX hiểu là khoảng trắng, phương án C dùng α và V0 chưa được định nghĩa. Đây là câu giữ lại trong nhóm trùng ý.",
   "moi": {
-   "question": "Biểu thức nào sau đây <b>không</b> phù hợp với nội dung của định luật đẳng áp (định luật Charles)? Cho biết $T$ là nhiệt độ tuyệt đối, $t$ là nhiệt độ Celsius, $V_0$ là thể tích ở $0\\ ^\\circ\\text{C}$ và $\\alpha=\\dfrac{1}{273}\\ \\text{K}^{-1}$.",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
     "$\\dfrac{V}{T}=\\text{hằng số}$",
     "$\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$",
     "$V=V_0(1+\\alpha t)$",
     "$V\\propto\\dfrac{1}{T}$"
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (đẳng áp): $\\dfrac{V}{T}=\\text{hằng số}$, tức $V$ tỉ lệ thuận với $T$; với hai trạng thái $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Thay $T=t+273$ được $V=V_0(1+\\alpha t)$ với $\\alpha=\\dfrac{1}{273}\\ \\text{K}^{-1}$, nên A, B, C đều phù hợp.</p><p class=\"text-base leading-relaxed my-2\">D <b>không</b> phù hợp: $V\\propto\\dfrac{1}{T}$ là tỉ lệ nghịch, trái với định luật Charles.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Biểu thức nào sau đây <b>không</b> phù hợp với nội dung của định luật đẳng áp (định luật Charles)? Cho biết $T$ là nhiệt độ tuyệt đối, $t$ là nhiệt độ Celsius, $V_0$ là thể tích ở $0\\ ^\\circ\\text{C}$ và $\\alpha=\\dfrac{1}{273}\\ \\text{K}^{-1}$.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Charles (đẳng áp): $\\dfrac{V}{T}=\\text{hằng số}$, tức $V$ tỉ lệ thuận với $T$; với hai trạng thái $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$.</p><p class=\"text-base leading-relaxed my-2\">Thay $T=t+273$ được $V=V_0(1+\\alpha t)$ với $\\alpha=\\dfrac{1}{273}\\ \\text{K}^{-1}$, nên A, B, C đều phù hợp.</p><p class=\"text-base leading-relaxed my-2\">D <b>không</b> phù hợp: $V\\propto\\dfrac{1}{T}$ là tỉ lệ nghịch, trái với định luật Charles.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {

@@ -8,14 +8,20 @@
   ],
   "ly_do": "Nhiễu D '135 proton' không ứng lỗi nào; C viết sai chính tả 'notron'.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 1,
    "options": [
     "95 nucleon.",
     "240 nucleon.",
     "95 neutron.",
     "145 proton."
    ],
-   "answer": 1,
+   "question": "Trong hạt nhân nguyên tử americium  ${}_{95}^{240}{Am}$  có",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kí hiệu ${}_Z^AX$: $Z$ là số proton, $A$ là số nucleon, số neutron $N=A-Z$.</p><p class=\"text-base leading-relaxed my-2\">Với ${}_{95}^{240}Am$: $Z=95$ proton, $A=240$ nucleon, $N=240-95=145$ neutron.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy số proton làm số nucleon. C lấy số proton làm số neutron. D đảo vai trò, lấy số neutron 145 làm số proton.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy số proton Z = 95 làm số nucleon.",
     "C": "Lấy số proton Z = 95 làm số neutron.",
@@ -48,15 +54,20 @@
   ],
   "ly_do": "Đề kể dài; nhiễu 'amino acid, vitamin, protein' không phải hiểu lầm vật lí, đáp án đúng dài nhất.",
   "moi": {
-   "question": "Potassium-40 (${}_{19}^{40}K$) có trong tế bào cơ thể người, chiếm tỉ lệ rất nhỏ trong potassium tự nhiên và phát ra tia $\\beta^-$ khi phân rã. Potassium-40 là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 1,
    "options": [
     "một đồng vị bền của potassium.",
     "một đồng vị phóng xạ của potassium.",
     "một đồng vị phóng xạ của calcium.",
     "một đồng vị bền của calcium."
    ],
-   "answer": 1,
+   "question": "Potassium-40 (${}_{19}^{40}K$) có trong tế bào cơ thể người, chiếm tỉ lệ rất nhỏ trong potassium tự nhiên và phát ra tia $\\beta^-$ khi phân rã. Potassium-40 là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">${}_{19}^{40}K$ có $Z=19$ giống các hạt nhân potassium khác nhưng số neutron khác, nên là một đồng vị của potassium.</p><p class=\"text-base leading-relaxed my-2\">Hạt nhân này tự phát ra tia $\\beta^-$ nên là đồng vị phóng xạ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua việc hạt nhân tự phân rã (lượng nhỏ, không gây hại không có nghĩa là bền). C và D nhầm với calcium — calcium là sản phẩm sau phân rã $\\beta^-$ ($Z=20$), còn bản thân ${}_{19}^{40}K$ có $Z=19$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cho rằng mức phóng xạ nhỏ, vô hại nghĩa là đồng vị bền.",
     "C": "Nhầm hạt nhân mẹ với hạt nhân con calcium sau phân rã β⁻.",
@@ -72,14 +83,20 @@
   ],
   "ly_do": "Nhiễu 10, 15, 30 không ứng với Z, N, A của Ca-42; thay bằng N = 22, A = 42, A + Z = 62.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 0,
    "options": [
     "20.",
     "22.",
     "42.",
     "62."
    ],
-   "answer": 0,
+   "question": "Số proton trong đồng vị  ${}_{20}^{42}{Ca}$  là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kí hiệu ${}_Z^AX$: chỉ số dưới $Z$ là số proton, chỉ số trên $A$ là số nucleon.</p><p class=\"text-base leading-relaxed my-2\">Với ${}_{20}^{42}Ca$: $Z=20$ proton.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($22$) là số neutron $A-Z$. C ($42$) là số nucleon $A$. D ($62$) là $A+Z$, cộng hai chỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhầm số neutron A − Z với số proton.",
     "C": "Nhầm số khối A với số proton.",
@@ -125,15 +142,20 @@
   ],
   "ly_do": "Nhiễu 0,59%, 0,43%, 0,68% là số bịa; thay bằng lỗi lấy khối lượng bằng số khối, tính nhầm tỉ lệ N-14, chia nhầm mẫu số.",
   "moi": {
-   "question": "Nitrogen tự nhiên có khối lượng nguyên tử $14,0067$ amu, gồm hai đồng vị ${}_7^{14}N$ và ${}_7^{15}N$ có khối lượng nguyên tử lần lượt là $14,00307$ amu và $15,00011$ amu. Phần trăm của ${}_7^{15}N$ trong nitrogen tự nhiên là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 1,
    "options": [
     "$0,67\\%$.",
     "$0,36\\%$.",
     "$99,64\\%$.",
     "$0,02\\%$."
    ],
-   "answer": 1,
+   "question": "Nitrogen tự nhiên có khối lượng nguyên tử $14,0067$ amu, gồm hai đồng vị ${}_7^{14}N$ và ${}_7^{15}N$ có khối lượng nguyên tử lần lượt là $14,00307$ amu và $15,00011$ amu. Phần trăm của ${}_7^{15}N$ trong nitrogen tự nhiên là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng nguyên tử trung bình là trung bình có trọng số theo tỉ lệ đồng vị. Gọi $x$ là tỉ lệ của N-15 thì N-14 chiếm $1-x$.</p><p class=\"text-base leading-relaxed my-2\">$14,0067=15,00011x+14,00307(1-x)$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow x=\\dfrac{14,0067-14,00307}{15,00011-14,00307}=\\dfrac{0,00363}{0,99704}\\approx0,36\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($0,67\\%$) ra khi lấy khối lượng đồng vị bằng số khối $14$ và $15$: $\\dfrac{14,0067-14}{1}$. C ($99,64\\%$) là tỉ lệ của N-14. D ($0,02\\%$) chia nhầm cho $15,00011$ thay vì hiệu hai khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy khối lượng đồng vị bằng số khối 14 và 15.",
     "C": "Tính tỉ lệ của N-14 thay vì N-15.",
@@ -151,7 +173,11 @@
   ],
   "ly_do": "Ý d sai chỉ vì đảo chữ số 1,875 → 1,785 (bẫy đọc số, không phải hiểu lầm); bối cảnh nêu năm 1934 thừa, LaTeX phương trình lồng ngoặc sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
    "question": "Bắn hạt $\\alpha$ vào lá nhôm, Joliot-Curie thu được phosphorus theo phản ứng ${}_2^4He+{}_{13}^{27}Al\\rightarrow{}_{15}^{30}P+{}_0^1n$. Hạt nhân ${}_{15}^{30}P$ có tính phóng xạ $\\beta^+$ và không có sẵn trong thiên nhiên nên được gọi là đồng vị phóng xạ nhân tạo; phosphorus thiên nhiên là đồng vị bền ${}_{15}^{31}P$. Bằng máy gia tốc và lò phản ứng hạt nhân, người ta đã tạo ra hơn $2000$ đồng vị phóng xạ, trong khi số đồng vị phóng xạ tự nhiên chỉ khoảng $325$.",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Số lượng đồng vị phóng xạ tự nhiên nhiều hơn số lượng đồng vị phóng xạ nhân tạo.",
@@ -171,6 +197,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Theo đề có hơn 2000 đồng vị phóng xạ nhân tạo so với khoảng 325 đồng vị phóng xạ tự nhiên, nên số đồng vị tự nhiên ít hơn chứ không nhiều hơn.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Phản ứng ${}_2^4He+{}_{13}^{27}Al\\rightarrow{}_{15}^{30}P+{}_0^1n$ được thực hiện bằng cách bắn hạt $\\alpha$ vào nhôm, là phản ứng hạt nhân nhân tạo.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Phân rã $\\beta^+$ giữ nguyên số khối và giảm $Z$ đi 1: ${}_{15}^{30}P\\rightarrow{}_{+1}^{0}e+{}_{14}^{30}Si$. Sản phẩm là ${}_{14}^{30}Si$ chứ không phải ${}_{14}^{28}Si$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\dfrac{t}{T}=\\dfrac{585}{195}=3$ nên $m=m_0\\cdot2^{-t/T}=15\\cdot2^{-3}=1,875$ g.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Đọc ngược số liệu 2000 và 325 trong bối cảnh.",
     "2": "Tưởng phóng xạ β⁺ làm giảm số khối."
@@ -185,14 +212,20 @@
   ],
   "ly_do": "Nhiễu '135 neutron' không ứng lỗi tính nào; thay bằng A + Z = 335.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 0,
    "options": [
     "145 neutron.",
     "95 neutron.",
     "240 neutron.",
     "335 neutron."
    ],
-   "answer": 0,
+   "question": "Trong hạt nhân nguyên tử americium  ${}_{95}^{240}Am$  có bao nhiêu hạt neutron?",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_Z^AX$ có $Z$ proton và $N=A-Z$ neutron.</p><p class=\"text-base leading-relaxed my-2\">$N=240-95=145$ neutron.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($95$) là số proton $Z$. C ($240$) là số nuclôn $A$. D ($335$) là $A+Z$, cộng thay vì trừ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhầm số proton Z với số neutron.",
     "C": "Nhầm số nuclôn A với số neutron.",
@@ -270,15 +303,20 @@
   ],
   "ly_do": "Nhiễu 2,2.10^25 và '1.2.10^25' là số bịa (C còn dùng dấu chấm); 'NA … mol-1' sai kí hiệu.",
   "moi": {
-   "question": "Biết số Avogadro là $N_A=6,022.10^{23}$ mol<sup>−1</sup>, khối lượng mol của uranium ${}_{92}^{238}U$ là $238$ g/mol. Số neutron có trong $238$ g ${}_{92}^{238}U$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 3,
    "options": [
     "5,5.10<sup>25</sup>.",
     "1,4.10<sup>26</sup>.",
     "6,0.10<sup>23</sup>.",
     "8,8.10<sup>25</sup>."
    ],
-   "answer": 3,
+   "question": "Biết số Avogadro là $N_A=6,022.10^{23}$ mol<sup>−1</sup>, khối lượng mol của uranium ${}_{92}^{238}U$ là $238$ g/mol. Số neutron có trong $238$ g ${}_{92}^{238}U$ là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân trong khối lượng $m$ là $N=\\dfrac{m}{M}N_A$; mỗi hạt nhân có $A-Z=238-92=146$ neutron.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{238}{238}\\cdot6,022.10^{23}=6,022.10^{23}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$N_n=146\\cdot6,022.10^{23}\\approx8,8.10^{25}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($5,5.10^{25}$) là $92\\cdot6,022.10^{23}$, số proton. B ($1,4.10^{26}$) là $238\\cdot6,022.10^{23}$, số nuclôn. C ($6,0.10^{23}$) chỉ là số hạt nhân, quên nhân $146$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy số proton 92 thay cho số neutron.",
     "B": "Lấy số nuclôn 238 thay cho số neutron.",

@@ -16,15 +16,20 @@
   ],
   "ly_do": "Đơn vị nằm trong công thức (\"$4,4 kW$\", \"$5\\Omega$\", \"$0,1 W$\"), dấu phẩy thập phân chưa viết {,}; lời giải dùng dấu chấm làm phép nhân và gộp các bước. Đáp số 0,002 W đã kiểm.",
   "moi": {
-   "question": "Công suất 4,4 kW được truyền đến nơi tiêu thụ bằng đường dây có điện trở 5 Ω. Biết điện áp ở đầu đường dây truyền đi là 220 kV và hệ số công suất bằng 1. Công suất hao phí trên đường dây là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Máy biến áp",
+   "answer": 2,
    "options": [
     "0,1 W.",
     "0,02 W.",
     "0,002 W.",
     "0,001 W."
    ],
-   "answer": 2,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trên dây: $I=\\dfrac{\\mathcal{P}}{U}=\\dfrac{4400}{220\\cdot10^3}=0{,}02$ A.</p><p class=\"text-base leading-relaxed my-2\">Công suất hao phí: $\\mathcal{P}_{hp}=I^2R=0{,}02^2\\cdot5=0{,}002$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,02 W) là con số của cường độ dòng điện, chưa bình phương và chưa nhân với $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+   "question": "Công suất 4,4 kW được truyền đến nơi tiêu thụ bằng đường dây có điện trở 5 Ω. Biết điện áp ở đầu đường dây truyền đi là 220 kV và hệ số công suất bằng 1. Công suất hao phí trên đường dây là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trên dây: $I=\\dfrac{\\mathcal{P}}{U}=\\dfrac{4400}{220\\cdot10^3}=0{,}02$ A.</p><p class=\"text-base leading-relaxed my-2\">Công suất hao phí: $\\mathcal{P}_{hp}=I^2R=0{,}02^2\\cdot5=0{,}002$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (0,02 W) là con số của cường độ dòng điện, chưa bình phương và chưa nhân với $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {

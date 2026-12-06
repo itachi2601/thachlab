@@ -7,14 +7,20 @@
   ],
   "ly_do": "Đề viết ký hiệu trục trần \"( pOT )\" và các phương án còn dấu cách thừa trước dấu chấm; chuẩn hoá đại lượng vào $…$, đáp án giữ nguyên.",
   "moi": {
-   "question": "Trong hệ tọa độ $pOT$, đường đẳng nhiệt là",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 3,
    "options": [
     "đường thẳng kéo dài đi qua gốc tọa độ $O$.",
     "đường cong hypebol.",
     "đường thẳng song song với trục $OT$.",
     "đường thẳng song song với trục $Op$."
    ],
-   "answer": 3
+   "question": "Trong hệ tọa độ $pOT$, đường đẳng nhiệt là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ tọa độ (p, T), quá trình đẳng nhiệt có T không đổi nên đồ thị biểu diễn là đường thẳng song song với trục Op. Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -180,22 +186,51 @@
   ],
   "ly_do": "Phương án D viết sai chính tả \"Hinh 4\" và các phương án không đồng nhất dấu chấm; sửa chữ, đáp án giữ nguyên (Hình 3).",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
    "options": [
     "Hình 1.",
     "Hình 2.",
     "Hình 3.",
     "Hình 4."
    ],
-   "answer": 2
+   "question": "Đồ thị nào sau đây mô tả định luật Boyle?<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616770084-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616770296-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616770460-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616770634-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Boyle: nhiệt độ không đổi thì $pV=\\text{const}$, hay $p=\\dfrac{\\text{const}}{V}$; trong hệ $(p,V)$ đồ thị là đường hypebol.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu bốn hình: Hình 3 là hệ $pOV$ với đường hypebol.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: Hình 1 (V–p là đường thẳng qua gốc) nghĩa là $V\\sim p$, không phải $pV$ không đổi; Hình 2 là hypebol nhưng ở hệ $VOT$, trục hoành là nhiệt độ nên không phải định luật Boyle (Boyle giữ $T$ không đổi); Hình 4 ($p$ không đổi theo $T$) là quá trình đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
   "id": 1475502,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Xilanh nằm ngang, p0 = 1·10⁵ Pa, giai đoạn (2)→(3) p = 1,2·10⁵ Pa: lực ma sát = (p − p0)S = 0,2·10⁵·30·10⁻⁴ = 60 N, tức ý c (\"60 N\") ĐÚNG, còn đáp án lưu đánh Sai và lời giải lấy F = pS = 360 N bỏ qua áp suất khí quyển; ý a, b, d khớp (210,2 °C; 89,4 °C; 6,7 cm). Đề còn ghi p0 = 10⁵ N/m (thiếu mũ 2)."
+  "ly_do": "Xilanh nằm ngang, p0 = 1·10⁵ Pa, giai đoạn (2)→(3) p = 1,2·10⁵ Pa: lực ma sát = (p − p0)S = 0,2·10⁵·30·10⁻⁴ = 60 N, tức ý c (\"60 N\") ĐÚNG, còn đáp án lưu đánh Sai và lời giải lấy F = pS = 360 N bỏ qua áp suất khí quyển; ý a, b, d khớp (210,2 °C; 89,4 °C; 6,7 cm). Đề còn ghi p0 = 10⁵ N/m (thiếu mũ 2). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Cho hệ xilanh và pit-tông nằm ngang. Ở thời điểm ban đầu trong xilanh có chứa một thể tích  $600 cm^3$  khí lí tưởng ở nhiệt độ  $t_1=29^∘C$ , áp suất bằng áp suất khí quyển  $p_0=10^5 N/m^2$ . Khi được làm nóng chậm, quá trình biến đổi trạng thái của chất khí được cho như đồ thị hình vẽ. Biết diện tích tiết diện của pittông là  $S=30 cm^2$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790616771183-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Nhiệt độ của chất khí ở trạng thái (3) là  $t_3=210,2^∘C$ .",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ của chất khí ở trạng thái (2) là  $t_2=89,4^∘C$",
+     "answer": true
+    },
+    {
+     "text": "Xilanh và pit-tông có ma sát và độ lớn lực ma sát này sẽ là 60 N .",
+     "answer": true
+    },
+    {
+     "text": "Độ dịch chuyển của pit-tông trong quá trình trên là 18 cm .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc đồ thị: (1) $(600\\ \\text{cm}^3;\\,10^5\\ \\text{Pa})$, (2) $(600\\ \\text{cm}^3;\\,1{,}2\\cdot10^5\\ \\text{Pa})$, (3) $(800\\ \\text{cm}^3;\\,1{,}2\\cdot10^5\\ \\text{Pa})$. $T_1=29+273=302$ K.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. (1)→(2) đẳng tích: $\\dfrac{10^5}{302}=\\dfrac{1{,}2\\cdot10^5}{T_2}\\Rightarrow T_2=362{,}4$ K $\\Rightarrow t_2=89{,}4^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. (2)→(3) đẳng áp: $\\dfrac{600}{362{,}4}=\\dfrac{800}{T_3}\\Rightarrow T_3=483{,}2$ K $\\Rightarrow t_3=210{,}2^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Ở (2)→(3) pít-tông chuyển động chậm nên cân bằng lực: lực đẩy của khí bằng tổng lực khí quyển và lực ma sát, $pS=p_0S+F_{ms}$. Vậy $F_{ms}=(p-p_0)S=(1{,}2-1)\\cdot10^5\\cdot30\\cdot10^{-4}=60$ N, tức có ma sát và bằng 60 N.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ (1) đến (2) thể tích không đổi nên pít-tông đứng yên; từ (2) đến (3) pít-tông dịch $s=\\dfrac{\\Delta V}{S}=\\dfrac{(800-600)\\ \\text{cm}^3}{30\\ \\text{cm}^2}\\approx6{,}7$ cm, không phải 18 cm.</p>"
+  }
  },
  {
   "id": 1475516,
@@ -205,13 +240,20 @@
   ],
   "ly_do": "Phương án viết \"$4,5.{10}^{-3}$\" dùng dấu phẩy trong math (KaTeX tách \"4, 5\") và dấu chấm làm dấu nhân; chuẩn hoá {,} và \\cdot, đáp án giữ nguyên (4,5).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 2,
    "options": [
     "$4{,}5\\cdot10^{-3}$.",
     "$0{,}5\\cdot10^{-3}$.",
     "$4{,}5$.",
     "$0{,}5$."
    ],
-   "answer": 2
+   "question": "Một lượng khí lí tưởng thực hiện quá trình biến đổi trạng thái được biểu diễn trong hệ tọa độ (p,V) bằng một nhánh của đường hypebol như hình vẽ. Giá trị của  $x$  trong hình vẽ là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790617072394-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhánh hypebol trong hệ $(p,V)$ là quá trình đẳng nhiệt nên áp dụng định luật Boyle: $p_1V_1=p_2V_2$ (ảnh: $3\\cdot10^5$ Pa ứng $1{,}5$ lít; $10^5$ Pa ứng $x$ lít).</p><p class=\"text-base leading-relaxed my-2\">$3\\cdot10^5\\cdot1{,}5=10^5\\cdot x$, suy ra $x=4{,}5$ (lít).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $4{,}5\\cdot10^{-3}$ là đổi thừa lít sang $m^3$, trong khi trục hoành ghi sẵn đơn vị lít; $0{,}5$ ra từ $x=\\dfrac{1{,}5}{3}$, tức coi $V$ tỉ lệ thuận với $p$ thay vì tỉ lệ nghịch; $0{,}5\\cdot10^{-3}$ mắc cả hai lỗi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -250,14 +292,20 @@
   ],
   "ly_do": "Đề viết \"V2\" trần giữa các ký hiệu $V_1$ và các phương án dùng dấu > thô trong $…$; chuẩn hoá bằng \\gt, \\lt. Đáp án A giữ nguyên.",
   "moi": {
-   "question": "Một khối khí lí tưởng xác định thực hiện quá trình biến đổi đẳng tích ở hai thể tích khác nhau được biểu diễn như hình vẽ. Quan hệ giữa $V_1$ và $V_2$ là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045262882-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đọc đồ thị các đẳng quá trình",
+   "answer": 0,
    "options": [
     "$V_1 \\gt V_2$.",
     "$V_1 \\lt V_2$.",
     "không so sánh được.",
     "$V_1 = V_2$."
    ],
-   "answer": 0
+   "question": "Một khối khí lí tưởng xác định thực hiện quá trình biến đổi đẳng tích ở hai thể tích khác nhau được biểu diễn như hình vẽ. Quan hệ giữa $V_1$ và $V_2$ là:<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045262882-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp: Trong hệ tọa độ (p, T), quá trình đẳng tích ứng với đường thẳng qua gốc O có hệ số góc tanα = nR/V, tỉ lệ nghịch với thể tích V.</p><p class=\"text-base leading-relaxed my-2\">Thay số: theo hình vẽ, đường ứng với V2 có độ dốc lớn hơn đường ứng với V1 (góc hợp với trục OT lớn hơn).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: độ dốc lớn hơn ứng với thể tích nhỏ hơn nên $V_2$ < V1, tức V1 > V2 ⇒ chọn đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -305,11 +353,20 @@
  },
  {
   "id": 1476018,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Đề ghi \"đồ thị p–V\" nhưng ảnh và lời giải là đồ thị p–T (hai đường thẳng qua gốc V1, V2); chữ trục lệch hình. Nếu thầy xác nhận là p–T thì chỉ cần sửa chữ và dùng \\lt, \\gt cho các phương án (đáp án B đúng)."
+  "ly_do": "Đề ghi \"đồ thị p–V\" nhưng ảnh và lời giải là đồ thị p–T (hai đường thẳng qua gốc V1, V2); chữ trục lệch hình. Nếu thầy xác nhận là p–T thì chỉ cần sửa chữ và dùng \\lt, \\gt cho các phương án (đáp án B đúng). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Trên đồ thị  $p-T$  vẽ hai đường đẳng tích của cùng một lượng khí xác định. Khẳng định nào sau đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045544788-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "$V_1\\gt V_2$.",
+    "$V_1\\lt V_2$.",
+    "$V_1=V_2$.",
+    "$V_1\\ge V_2$."
+   ]
+  }
  },
  {
   "id": 1476051,

@@ -13,13 +13,20 @@
   ],
   "ly_do": "Đáp án đúng Thiếc (45 s, nhỏ nhất) khớp đồ thị; phương án D thiếu dấu chấm cuối so với A, B, C.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
+   "answer": 3,
    "options": [
     "Bê tông.",
     "Đồng.",
     "Sắt.",
     "Thiếc."
    ],
-   "answer": 3
+   "question": "Một học sinh sử dụng bộ thiết bị đun có công suất 24W và không có tổn hao nhiệt đáng kể để cung cấp năng lượng nhiệt cần thiết làm nóng những khối vật liệu khác nhau (sơ đồ nguyên lí hoạt động như hình vẽ). Các khối vật liệu có khối lượng bằng nhau và bằng 1 kg có nhiệt độ ban đầu là 20 °C. Học sinh đó tiến hành đo thời gian cần thiết để nhiệt độ của mỗi khối vật liệu tăng lên thêm 5 °C. Kết quả đo được biểu diễn ở đồ thị như hình vẽ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401120577-hinh-18.jpg\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\\t<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790401121138-hinh-19.png\" alt=\"Hình 19\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Vật liệu có nhiệt dung riêng nhỏ nhất là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$P.\\tau =m.c.\\Delta t\\Rightarrow c=\\frac{P.\\tau }{m.\\Delta t}$</p><p class=\"text-base leading-relaxed my-2\">Cùng P, cùng m, cùng ∆t  $\\Rightarrow c\\sim t$</p><p class=\"text-base leading-relaxed my-2\">Nhiệt dung riêng nhỏ nhất ứng với thời gian nhỏ nhất</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -79,6 +86,11 @@
   ],
   "ly_do": "Ý b về việc đọc cân 'khi nguồn còn bật, ống thoát mở' mơ hồ (thí nghiệm vốn đọc khi đang đun), lời giải lặp hai lần và tự mâu thuẫn; thay bằng ý sai dứt khoát về công thức nhiệt lượng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
+   "question": "Thí nghiệm đo nhiệt nóng chảy riêng của nước đá được mô tả như hình vẽ. Dây đun (dây điện trở) có công suất 480 W dùng để làm nóng chảy nước đá trong thùng chứa. Sau 120 s, số chỉ của cân điện tử giảm đi 0,172 kg . Cho biết chỉ có sự trao đổi nhiệt giữa nước đá và dây đun.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046573701-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khối lượng nước đá đã tan trong thời gian đun là 0,172 kg.",
@@ -98,6 +110,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nước đá tan chảy rồi chảy ra theo ống thoát nên số chỉ cân giảm đúng bằng khối lượng nước đá đã tan: $\\Delta m = 0{,}172$ kg.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt lượng do dây đun toả ra là $Q = P t$ (công suất nhân thời gian), không phải công suất nhân khối lượng.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Q = Pt = 480\\cdot120 = 57600$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\lambda=\\dfrac{Q}{\\Delta m}=\\dfrac{57600}{0{,}172}\\approx 3{,}35\\cdot10^{5}$ J/kg, nhỏ hơn $3{,}4\\cdot10^{5}$ J/kg chứ không lớn hơn.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Công suất nhân khối lượng không có đơn vị nhiệt lượng; $Q = Pt$.",
     "3": "$\\lambda \\approx 3{,}35\\cdot10^{5}$ J/kg nhỏ hơn $3{,}4\\cdot10^{5}$ J/kg."
@@ -160,13 +173,26 @@
   ],
   "ly_do": "Đáp án đúng (oát kế có tích hợp đo thời gian) là phương án dài nhất; cân độ dài bốn phương án, đáp án vẫn là B.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Xử lí số liệu thí nghiệm đo nhiệt",
+   "answer": 1,
    "options": [
     "nhiệt kế điện tử chia độ 0,1 °C",
     "oát kế tích hợp đo thời gian",
     "cân điện tử đo khối lượng nước",
     "nhiệt lượng kế vỏ xốp có nắp"
    ],
-   "answer": 1
+   "question": "Trong thí nghiệm đo nhiệt dung riêng, công suất $P$ và thời gian đun $\\tau$ được đọc từ",
+   "difficulty": "de",
+   "explanation": "Bài nêu: $P$, $\\tau$ đọc từ oát kế có tích hợp đo thời gian, từ đó tính $Q = P\\tau$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhiệt kế chỉ cho nhiệt độ $t$ để tính $\\Delta t$, không đọc được công suất hay thời gian.",
+    "C": "Cân điện tử chỉ đo khối lượng $m$ của nước, không liên quan đến $P$ và $\\tau$.",
+    "D": "Nhiệt lượng kế chỉ giữ nhiệt và chứa nước, không phải dụng cụ hiển thị số đo nào."
+   },
+   "difficultySource": "ai"
   }
  },
  {

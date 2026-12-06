@@ -15,6 +15,11 @@
   ],
   "ly_do": "a), b), c) đúng như lời giải (V0 = 114,2 cm³ với T = 293 K và 298 K); ý d) \"dịch chuyển về phía B đến khi áp suất cân bằng với áp suất khí quyển\" mơ hồ vì áp suất luôn bằng áp suất khí quyển, thay bằng ý khái niệm dứt khoát; lời giải ghi mục b) nhầm lẫn.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "question": "Một nhóm học sinh sử dụng bình thuỷ tinh hình cầu gắn với một ống nhỏ AB có tiết diện  $0,1 cm^2$  trong đó có giọt thủy ngân dịch chuyển được để khảo sát quan hệ giữa các thông số trạng thái của khí trong bình. Khi khảo sát ở  $20^∘C$  thì giọt thuỷ ngân cách A 30 cm. Bỏ qua sự nở vì nhiệt của bình. Nhóm học sinh thực hiện các thao tác thí nghiệm và rút ra được các kết luận.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224391683-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:208.7px;height:auto\" />",
+   "difficulty": "kho",
    "statements": [
     {
      "text": "Hơ nóng khí trong bình thì giọt thuỷ ngân sẽ dịch chuyển lại gần đầu A.",
@@ -34,6 +39,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hơ nóng thì khí dãn ra, đẩy giọt thuỷ ngân ra xa bình, tức dịch chuyển về phía B, không lại gần A.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Giọt thuỷ ngân chuyển động tự do nên áp suất khí trong bình luôn bằng áp suất khí quyển: quá trình là đẳng áp, không phải đẳng tích (bình không nở nhưng thể tích khí gồm cả phần ống).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đẳng áp: $\\dfrac{V_0+S\\ell_1}{T_1}=\\dfrac{V_0+S\\ell_2}{T_2}$. Thay số: $\\dfrac{V_0+0{,}1\\cdot30}{293}=\\dfrac{V_0+0{,}1\\cdot50}{298}$, suy ra $V_0\\approx114{,}2\\ \\text{cm}^3$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Giọt thuỷ ngân dịch chuyển tự do nên áp suất khí trong bình luôn cân bằng với áp suất khí quyển.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Hơ nóng thì khí dãn ra, giọt thuỷ ngân bị đẩy ra xa bình.",
     "1": "Giọt thuỷ ngân dịch chuyển tự do nên áp suất không đổi: đẳng áp."
@@ -101,13 +107,20 @@
   ],
   "ly_do": "Đáp án C đúng, lời giải có \"Sai vì\" từng nhiễu; chỉ sửa ký hiệu: phương án A viết \"P\" hoa thay cho p, công thức chưa thống nhất.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "$\\dfrac{p}{T}=\\text{hằng số}$",
     "$pV=\\text{hằng số}$",
     "$\\dfrac{V}{T}=\\text{hằng số}$",
     "$\\dfrac{pV}{T}=\\text{hằng số}$"
    ],
-   "answer": 2
+   "question": "Công thức nào sau đây là phù hợp với quá trình đẳng áp?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình đẳng áp là quá trình biến đổi trạng thái của một lượng khí xác định khi áp suất không đổi; theo định luật Charles, thể tích tỉ lệ thuận với nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{V}{T}=\\text{const}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p/T=\\text{const}$) là quá trình đẳng tích (thể tích không đổi), nhầm đại lượng được giữ cố định. B ($pV=\\text{const}$) là quá trình đẳng nhiệt (định luật Boyle). D ($pV/T=\\text{const}$) là phương trình trạng thái của khí lí tưởng, đúng cho cả ba đại lượng biến đổi chứ không riêng đẳng áp.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -142,15 +155,20 @@
   ],
   "ly_do": "Tự giải: T2 = 300·1,2 = 360 K nên t = 87 °C khớp A; phương án B gõ nhầm \"3600С\" (chữ Cyrillic), C = 300 °C và D = 60 °C chưa gắn lỗi rõ ràng; lời giải gọi đẳng áp là Gay-Lussac (ngược quy ước web) và viết hai lần.",
   "moi": {
-   "question": "Một khối khí lí tưởng có thể tích $10$ lít ở $27\\ ^\\circ\\text{C}$. Giữ cho áp suất của khối khí không thay đổi, phải tăng nhiệt độ của khối khí lên đến bao nhiêu độ Celsius để thể tích của nó là $12$ lít?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 0,
    "options": [
     "87 °C.",
     "360 °C.",
     "32 °C.",
     "60 °C."
    ],
-   "answer": 0,
+   "question": "Một khối khí lí tưởng có thể tích $10$ lít ở $27\\ ^\\circ\\text{C}$. Giữ cho áp suất của khối khí không thay đổi, phải tăng nhiệt độ của khối khí lên đến bao nhiêu độ Celsius để thể tích của nó là $12$ lít?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp suất không đổi nên $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}$ với $T$ tính bằng K; $T_1=27+273=300\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$T_2=T_1\\dfrac{V_2}{V_1}=300\\cdot\\dfrac{12}{10}=360\\ \\text{K}$, tức $t_2=360-273=87\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 360 °C là chưa đổi $T_2$ về độ Celsius; 32 °C là nhân tỉ số $1{,}2$ trực tiếp với nhiệt độ Celsius; 60 °C là độ tăng nhiệt độ $87-27$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Quên đổi: $T_2=360\\ \\text{K}$ nhưng ghi thành $360\\ ^\\circ\\text{C}$.",
     "C": "Nhân tỉ số trực tiếp với nhiệt độ Celsius: $27\\cdot1{,}2\\approx32$.",
@@ -229,13 +247,20 @@
   ],
   "ly_do": "Nguyên lí I cho đẳng áp: Q = ΔU + A nên C đúng; phương án C dài gần gấp đôi các phương án khác, lộ đáp án, rút gọn chữ mà không đổi nghĩa.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 2,
    "options": [
     "chuyển hết sang công mà khí sinh ra.",
     "chuyển hết thành nội năng của khí.",
     "một phần làm tăng nội năng, phần còn lại thành công khí sinh ra.",
     "được giữ nguyên trong khối khí, không làm tăng nội năng."
    ],
-   "answer": 2
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình đẳng áp, toàn bộ nhiệt lượng mà khí nhận được</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng áp: khí nhận nhiệt thì nở ra, sinh công, đồng thời nhiệt độ tăng làm tăng nội năng.</p><p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $Q=\\Delta U+|A|$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ một phần làm tăng nội năng, phần còn lại thành công khí sinh ra. Chọn C.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -247,15 +272,20 @@
   ],
   "ly_do": "Nén đẳng áp: T giảm, A > 0, Q < 0 nên D đúng; các hệ thức viết chữ trơ kèm dấu \"\\<\", \"\\>\" thừa ký tự gạch chéo, lời giải gọi sai nhầm A.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình nén đẳng áp một lượng khí lí tưởng, hệ thức phù hợp với quá trình trên là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Quá trình đẳng áp và định luật Charles",
+   "answer": 3,
    "options": [
     "$\\Delta U=Q$ với $Q\\lt0$.",
     "$\\Delta U=Q+A$ với $A\\lt0$, $Q\\gt0$.",
     "$Q+A=0$ với $A\\gt0$, $Q\\lt0$.",
     "$\\Delta U=Q+A$ với $A\\gt0$, $Q\\lt0$."
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng áp: thể tích giảm nên nhiệt độ giảm ($\\dfrac{V}{T}=\\text{hằng số}$), do đó $\\Delta U\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Khí bị nén nhận công $A\\gt0$; khí toả nhiệt $Q\\lt0$. Nguyên lí I: $\\Delta U=Q+A$ với $A\\gt0$, $Q\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua công ($A=0$) trong khi khí bị nén nhận công; B ngược dấu của $A$ và $Q$; C cho $\\Delta U=0$, trái với nhiệt độ giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình nén đẳng áp một lượng khí lí tưởng, hệ thức phù hợp với quá trình trên là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nén đẳng áp: thể tích giảm nên nhiệt độ giảm ($\\dfrac{V}{T}=\\text{hằng số}$), do đó $\\Delta U\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Khí bị nén nhận công $A\\gt0$; khí toả nhiệt $Q\\lt0$. Nguyên lí I: $\\Delta U=Q+A$ với $A\\gt0$, $Q\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A bỏ qua công ($A=0$) trong khi khí bị nén nhận công; B ngược dấu của $A$ và $Q$; C cho $\\Delta U=0$, trái với nhiệt độ giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -287,7 +317,11 @@
   ],
   "ly_do": "Tự giải: A = pΔV nên ΔV = 0,2 lít, V2 = 3,8 lít, T2 = 313,5 K (40,5 °C); ý b) (3,9 lít) và c) (\"313,5 C\" không rõ K hay °C) đều sai số liệu, 3 sai 1 đúng; đổi b) thành đúng (3,8 lít), c) ghi rõ °C; lời giải để trống nên viết lại.",
   "moi": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Quá trình đẳng áp và định luật Charles",
    "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí có thể tích $V_1=4$ lít, áp suất $p=2\\cdot10^{5}\\ \\text{Pa}$ và nhiệt độ $t_1=57\\ ^\\circ\\text{C}$ nhận công $40\\ \\text{J}$ và bị nén đẳng áp.</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Khối khí thực hiện một công có giá trị $40\\ \\text{J}$.",
@@ -307,6 +341,7 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Khí bị nén nên nhận công $40\\ \\text{J}$, không phải thực hiện công.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $A=p\\,|\\Delta V|\\Rightarrow|\\Delta V|=\\dfrac{40}{2\\cdot10^{5}}=2\\cdot10^{-4}\\ \\text{m}^3=0{,}2$ lít; $V_2=4-0{,}2=3{,}8$ lít.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}\\Rightarrow T_2=330\\cdot\\dfrac{3{,}8}{4}=313{,}5\\ \\text{K}$, tức $40{,}5\\ ^\\circ\\text{C}$ chứ không phải $313{,}5\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Trong hệ $(p,V)$, công bằng diện tích phần dưới đồ thị.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "0": "Khí bị nén nhận công, không sinh công.",
     "2": "$313{,}5$ là giá trị theo kenvin, tương ứng $40{,}5\\ ^\\circ\\text{C}$."

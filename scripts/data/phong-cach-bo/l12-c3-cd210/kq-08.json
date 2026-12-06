@@ -8,13 +8,20 @@
   ],
   "ly_do": "Nhiễu 0,19 không ứng với lỗi nào; thay bằng 0,65 (lấy tỉ số góc 28/43); 0,57 (tan 28°/tan 43°) vẫn đúng.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
    "options": [
     "0,65",
     "1,75",
     "0,57",
     "0,69"
    ],
+   "question": "Hai bình cùng dung tích chứa cùng một loại khí lí tưởng với khối lượng  $m_1$  và  $m_2$  có đồ thị biến đổi áp suất p theo nhiệt độ tuyệt đối T như hình bên. Tỉ số  $\\frac{m_1}{ m_2}$  là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224411095-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:172.1px;height:auto\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bình cùng thể tích, cùng loại khí nên $p=\\dfrac{mR}{MV}T$: đồ thị $p$–$T$ là đường thẳng qua gốc, hệ số góc $\\tan\\alpha=\\dfrac{mR}{MV}$ tỉ lệ với khối lượng khí.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m_1}{m_2}=\\dfrac{\\tan28^\\circ}{\\tan43^\\circ}\\approx\\dfrac{0{,}532}{0{,}933}\\approx0{,}57$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0,65) lấy tỉ số hai góc $\\dfrac{28^\\circ}{43^\\circ}$; B (1,75) đảo tử và mẫu; D (0,69) lấy tỉ số $\\sin$ thay cho $\\tan$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy tỉ số hai góc 28°/43° thay cho tỉ số tan.",
     "B": "Đảo tử và mẫu: tan 43°/tan 28°.",
@@ -76,15 +83,20 @@
   ],
   "ly_do": "Đề thiếu M và R; phương án trộn K với °C làm lộ đáp án và 27 °C, 600 °C bịa; thay bằng nhiễu cùng đơn vị K ứng lỗi thật (R = 8,31 với atm·lít; ±273).",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Có $4{,}4$ g khí $\\text{CO}_2$ ở áp suất 2 atm có thể tích $1{,}64$ lít. Biết khối lượng mol của $\\text{CO}_2$ là 44 g/mol; lấy $R=0{,}082$ atm·lít/(mol·K). Nhiệt độ tuyệt đối của khối khí là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
    "options": [
     "3,95 K",
     "127 K",
     "400 K",
     "673 K"
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Có $4{,}4$ g khí $\\text{CO}_2$ ở áp suất 2 atm có thể tích $1{,}64$ lít. Biết khối lượng mol của $\\text{CO}_2$ là 44 g/mol; lấy $R=0{,}082$ atm·lít/(mol·K). Nhiệt độ tuyệt đối của khối khí là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí $\\text{CO}_2$ coi là khí lí tưởng: $pV=\\dfrac{m}{M}RT$ nên $T=\\dfrac{pVM}{mR}$ ($p$ tính bằng atm, $V$ bằng lít thì dùng $R=0{,}082$ atm·lít/(mol·K)).</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\cdot1{,}64\\cdot44}{4{,}4\\cdot0{,}082}=400$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3,95 K ra từ $R=8{,}31$ J/(mol·K) dùng cho áp suất atm, thể tích lít; 127 K là lấy $400-273$; 673 K là lấy $400+273$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": null,
    "distractorNotes": {
     "A": "Dùng R = 8,31 J/(mol·K) với p tính bằng atm và V bằng lít.",
     "B": "Lấy 400 − 273: nhầm K với °C.",
@@ -245,18 +257,26 @@
   ],
   "ly_do": "Phương án A (lít) và C (dm³) cùng một đơn vị nên nhiễu lặp; thay C bằng mm³, viết lại lời giải theo định dạng và ghi đủ nhiễu.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 3,
    "options": [
     "lít (L)",
     "xentimét khối (cm³)",
     "milimét khối (mm³)",
     "mét khối (m³)"
    ],
+   "question": "Trong phương trình $pV=nRT$ với $R=8{,}31\\ \\text{J/(mol·K)}$, nếu áp suất tính bằng Pa thì thể tích phải tính bằng",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $R=8{,}31\\ \\text{J/(mol·K)}$ (J = Pa·$\\text{m}^3$), áp suất tính bằng Pa thì thể tích phải tính bằng $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lít, $\\text{cm}^3$, $\\text{mm}^3$ đều chưa phải đơn vị SI đi cùng Pa; dùng chúng phải đổi sang $\\text{m}^3$ ($1$ lít $=10^{-3}\\ \\text{m}^3$).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
    "distractorNotes": {
     "A": "Lít quen dùng cho thể tích mol nhưng 1 lít = 10⁻³ m³, cần đổi.",
     "B": "Quên đổi cm³ sang m³ (1 cm³ = 10⁻⁶ m³).",
     "C": "Quên đổi mm³ sang m³ (1 mm³ = 10⁻⁹ m³)."
-   }
+   },
+   "difficultySource": "ai"
   }
  },
  {

@@ -41,24 +41,24 @@
  },
  {
   "id": 651919,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11"
   ],
-  "ly_do": "Cần R nhưng đề không cho hằng số; thêm \"Lấy R = 8,31 J/(mol.K)\", đặt $c_p$, nhiệt độ vào $…$; tự giải ΔU ≈ 2254 J ≈ 2,3 kJ khớp. [Dò lần 2: thêm R = 8,31]",
+  "ly_do": "Cần R nhưng đề không cho hằng số; thêm \"Lấy R = 8,31 J/(mol.K)\", đặt $c_p$, nhiệt độ vào $…$; tự giải ΔU ≈ 2254 J ≈ 2,3 kJ khớp. [Dò lần 2: thêm R = 8,31] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Cho 10 g khí oxygen ở nhiệt độ $15\\ ^\\circ\\text{C}$ và áp suất $2{,}77\\cdot10^{5}$ N/m² dãn nở đẳng áp đến thể tích 6 lít. Biết khối lượng mol của phân tử oxygen là 32 g/mol, nhiệt dung riêng đẳng áp của khí là $c_p = 0{,}9$ kJ/(kg.K). Lấy $R = 8{,}31$ J/(mol.K). Độ biến thiên nội năng của khí là bao nhiêu kJ (làm tròn kết quả đến chữ số hàng phần mười)?"
+   "question": "Cho 10 gam Oxygen ở nhiệt độ 15 °C và áp suất 2,77.10<sup>5</sup> N/m<sup>2</sup> dãn nở đẳng áp đến thể tích 6 lít. Biết khối lượng mol của phân tử Oxygen là 32 g/mol, nhiệt dung riêng đẳng áp của khí là cp = 0,9 kJ/(kg. K). Độ biến thiên nội năng của khí là bao nhiêu kJ? (lấy $R=8{,}31$ J/(mol.K); làm tròn kết quả đến chữ số hàng phần mười)."
   }
  },
  {
   "id": 653847,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11"
   ],
-  "ly_do": "Cần R để tính khối lượng nhưng đề không cho; thêm \"Lấy R = 8,31 J/(mol.K)\", đưa số liệu về dạng thường, đáp số 0,67 giữ nguyên. [Dò lần 2: thêm R = 8,31]",
+  "ly_do": "Cần R để tính khối lượng nhưng đề không cho; thêm \"Lấy R = 8,31 J/(mol.K)\", đưa số liệu về dạng thường, đáp số 0,67 giữ nguyên. [Dò lần 2: thêm R = 8,31] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Một lượng khí lí tưởng có khối lượng mol phân tử là 28 g/mol. Để làm nóng đẳng áp khối khí thêm $15\\ ^\\circ\\text{C}$, cần truyền cho khí nhiệt lượng 12 J. Để làm lạnh đẳng tích khối khí trở về nhiệt độ ban đầu, cần lấy đi của khí một nhiệt lượng 9 J. Lấy $R = 8{,}31$ J/(mol.K). Khối lượng của khí theo đơn vị gam là bao nhiêu (làm tròn kết quả đến chữ số hàng phần trăm)?"
+   "question": "Một lượng khí lí tưởng có khối lượng mol phân tử là  $28 g/mol$ . Để làm nóng đẳng áp khối khí thêm  ${15}^oC$ , cần truyền cho khí nhiệt lượng  $12 J$ . Để làm lạnh đẳng tích khối khí trở về nhiệt độ ban đầu, cần lấy đi của khí một nhiệt lượng  $9 J$ . Khối lượng của khí theo đơn vị g (lấy $R=8{,}31$ J/(mol.K); làm tròn kết quả đến chữ số hàng phần trăm) là bao nhiêu ?"
   }
  },
  {
@@ -76,15 +76,20 @@
   ],
   "ly_do": "Nhiễu 1000, 300, 600 J không ứng với lỗi nào (lời giải tự thừa nhận); thay bằng 2000 J (quên dấu nhiệt toả), −400 J (đảo dấu), 800 J (chỉ lấy nhiệt), và sửa \"1200J\" thiếu cách.",
   "moi": {
-   "question": "Người ta thực hiện công 1200 J để nén khí trong xilanh. Khí truyền ra bên ngoài nhiệt lượng 800 J. Độ biến thiên nội năng của khí là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 3,
    "options": [
     "2000 J.",
     "−400 J.",
     "800 J.",
     "400 J."
    ],
-   "answer": 3,
+   "question": "Người ta thực hiện công 1200 J để nén khí trong xilanh. Khí truyền ra bên ngoài nhiệt lượng 800 J. Độ biến thiên nội năng của khí là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng nguyên lí I nhiệt động lực học $\\Delta U=A+Q$ với quy ước: khí nhận công thì $A\\gt0$; khí toả nhiệt thì $Q\\lt0$.</p><p class=\"text-base leading-relaxed my-2\">Nén khí nên $A=+1200$ J; khí truyền nhiệt ra ngoài nên $Q=-800$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=1200+(-800)=400$ J, nội năng tăng 400 J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2000 J là $1200+800$, quên rằng nhiệt toả ra thì $Q$ âm. −400 J là đảo dấu kết quả. 800 J chỉ xét nhiệt lượng toả ra, bỏ qua công nhận vào.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Cộng 1200 + 800: coi nhiệt toả ra như nhiệt nhận vào.",
     "B": "Đảo dấu của ΔU: khí nhận công lớn hơn nhiệt toả nên nội năng tăng.",
@@ -132,15 +137,20 @@
   ],
   "ly_do": "Nhiễu 0,48 g và 0,55 g chỉ là số chọn cho công 2,14 J và 2,45 J, không ứng với lỗi tính nào, đề không cho R; thay bằng 2,02 g (lấy công = 9 J), 2,70 g (lấy công = 12 J), 0,34 g (M = 14 g/mol), xếp tăng dần.",
   "moi": {
-   "question": "Một lượng khí lí tưởng có khối lượng mol phân tử $M = 28$ g/mol chứa trong xilanh và được giữ bằng pit-tông nhẹ. Để làm nóng đẳng áp cần truyền cho khối khí một nhiệt lượng 12 J, lúc này nhiệt độ khối khí tăng thêm $15\\ ^\\circ\\text{C}$ và nội năng của khí tăng thêm 9,0 J. Lấy $R = 8{,}31$ J/(mol.K). Khối lượng khí trong xilanh này gần nhất với giá trị nào dưới đây?",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 1,
    "options": [
     "0,34 g.",
     "0,67 g.",
     "2,02 g.",
     "2,70 g."
    ],
-   "answer": 1,
+   "question": "Một lượng khí lí tưởng có khối lượng mol phân tử $M = 28$ g/mol chứa trong xilanh và được giữ bằng pit-tông nhẹ. Để làm nóng đẳng áp cần truyền cho khối khí một nhiệt lượng 12 J, lúc này nhiệt độ khối khí tăng thêm $15\\ ^\\circ\\text{C}$ và nội năng của khí tăng thêm 9,0 J. Lấy $R = 8{,}31$ J/(mol.K). Khối lượng khí trong xilanh này gần nhất với giá trị nào dưới đây?",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I: $\\Delta U=A+Q$ với $A$ là công khí nhận. Đẳng áp nên công khí sinh ra $|A|=p\\Delta V=nR\\Delta T$.</p><p class=\"text-base leading-relaxed my-2\">$9=A+12\\Rightarrow A=-3$ J, tức $nR\\Delta T=3$ J.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{3}{8{,}31\\cdot15}\\approx0{,}0241$ mol, $m=nM=0{,}0241\\cdot28\\approx0{,}67$ g.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 2,02 g ứng với coi công sinh ra bằng 9 J (lấy $\\Delta U$ làm công); 2,70 g ứng với coi công bằng 12 J (lấy $Q$ làm công); 0,34 g ứng với $M=14$ g/mol, lấy khối lượng mol nguyên tử N thay vì phân tử $N_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy M = 14 g/mol (nguyên tử N) thay vì phân tử N₂ = 28 g/mol.",
     "C": "Coi công sinh ra bằng ΔU = 9 J thay vì 3 J.",
@@ -150,15 +160,15 @@
  },
  {
   "id": 669559,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10",
    "B12"
   ],
-  "ly_do": "Đề thiếu yêu cầu làm tròn, dùng \"cylinder\", lời giải lặp ba lần và nói \"Đáp số\" lẫn công thức; sửa đề và viết lại gọn, đáp số 8 kJ giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn]",
+  "ly_do": "Đề thiếu yêu cầu làm tròn, dùng \"cylinder\", lời giải lặp ba lần và nói \"Đáp số\" lẫn công thức; sửa đề và viết lại gọn, đáp số 8 kJ giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Người ta thực hiện công bằng 25 kJ để nén một khối khí trong một xilanh. Khối khí nóng lên và truyền nhiệt lượng 17 kJ ra môi trường xung quanh. Trong quá trình này, độ biến thiên nội năng khối khí bằng bao nhiêu kilôjun (làm tròn kết quả đến chữ số hàng đơn vị)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $A$ là công khí nhận ($A\\gt0$ khi nén), $Q$ là nhiệt khí nhận ($Q\\lt0$ khi khí toả nhiệt).</p><p class=\"text-base leading-relaxed my-2\">Khí bị nén nên $A=+25$ kJ; khí toả nhiệt ra môi trường nên $Q=-17$ kJ.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=25+(-17)=8$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8 kJ.</p>"
+   "question": "Người ta thực hiện công bằng 25 kJ để nén một khối khí trong một xi-lanh. Khối khí nóng lên và truyền nhiệt lượng 17 kJ ra môi trường xung quanh. Trong quá trình này, độ biến thiên nội năng khối khí bằng bao nhiêu kilojun?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, trong đó $A$ là công thực hiện lên khối khí (dương khi nén) và $Q$ là nhiệt lượng khối khí nhận được (âm khi khối khí toả nhiệt ra môi trường).</p><p class=\"text-base leading-relaxed my-2\">Thay số: $A=+25$ kJ; $Q=-17$ kJ nên $\\Delta U=25+(-17)=8$ kJ (nội năng tăng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8 kJ.</p>"
   }
  },
  {
@@ -196,12 +206,12 @@
  },
  {
   "id": 671444,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "dat",
   "tieu_chi": [
    "B10",
    "B11"
   ],
-  "ly_do": "Đề hỏi \"bao nhiêu MJ\" nhưng không nêu làm tròn; thêm \"làm tròn kết quả đến chữ số hàng đơn vị\", đưa số liệu vào $…$, đáp số 4 MJ giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn]",
+  "ly_do": "Đề hỏi \"bao nhiêu MJ\" nhưng không nêu làm tròn; thêm \"làm tròn kết quả đến chữ số hàng đơn vị\", đưa số liệu vào $…$, đáp số 4 MJ giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: giữ nguyên",
   "moi": {
    "question": "Khi truyền nhiệt lượng $6\\cdot10^{6}$ J cho khí trong một xilanh hình trụ thì khí nở ra đẩy pit-tông lên làm thể tích của khí tăng thêm $0{,}250\\ \\text{m}^3$. Áp suất của khí trong xilanh là $8\\cdot10^{6}\\ \\text{N/m}^2$ và không đổi. Độ biến thiên nội năng của khí có độ lớn bằng bao nhiêu MJ (làm tròn kết quả đến chữ số hàng đơn vị)?"
   }
@@ -273,15 +283,14 @@
  },
  {
   "id": 672527,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10",
    "B12"
   ],
-  "ly_do": "Đề hỏi đáp số 27,6 mà không nêu làm tròn; lời giải lặp công thức hai lần kèm \"Kết luận … Đáp số\"; sửa đề và viết lại gọn, đáp số 27,6 giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn]",
+  "ly_do": "Đề hỏi đáp số 27,6 mà không nêu làm tròn; lời giải lặp công thức hai lần kèm \"Kết luận … Đáp số\"; sửa đề và viết lại gọn, đáp số 27,6 giữ nguyên. [Dò lần 2: thêm yêu cầu làm tròn] · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Người ta truyền cho khí trong xi lanh nhiệt lượng 100 J. Khí nở ra thực hiện công 72,4 J đẩy pit-tông lên. Độ biến thiên nội năng của khí bằng bao nhiêu J (làm tròn kết quả đến chữ số hàng phần mười)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: $\\Delta U=A+Q$, với $A$ là công khí nhận ($A\\lt0$ khi khí sinh công), $Q$ là nhiệt khí nhận.</p><p class=\"text-base leading-relaxed my-2\">Khí nhận nhiệt nên $Q=+100$ J; khí thực hiện công nên $A=-72{,}4$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta U=-72{,}4+100=27{,}6$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 27,6 J.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo nguyên lí I nhiệt động lực học: $\\Delta U=Q+A$, trong đó $Q$ là nhiệt lượng khí nhận và $A$ là công khí nhận (khí nở ra đẩy pit-tông nên khí sinh công, $A\\lt 0$).</p><p class=\"text-base leading-relaxed my-2\">Thay số: $Q=100$ J; $A=-72{,}4$ J nên $\\Delta U=100+(-72{,}4)=27{,}6$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 27,6 J.</p>"
   }
  },
  {
@@ -293,15 +302,20 @@
   ],
   "ly_do": "Công thức chưa để trong $…$, dấu chấm cuối phương án không đồng đều; lời giải kết bằng \"Đáp số: A.\" và lặp ý; sửa chữ, đáp án A giữ nguyên.",
   "moi": {
-   "question": "Gọi $A$ và $Q$ lần lượt là công và nhiệt lượng mà hệ nhận được. Độ biến thiên nội năng của hệ được tính bằng công thức nào sau đây?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Vận dụng ΔU = A + Q",
+   "answer": 0,
    "options": [
     "$\\Delta U = A + Q$.",
     "$\\Delta U = A - Q$.",
     "$\\Delta U = Q - A$.",
     "$\\Delta U = -A - Q$."
    ],
-   "answer": 0,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng hệ nhận được, $\\Delta U=A+Q$ (quy ước $A$, $Q$ dương khi hệ nhận vào).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các biểu thức có dấu trừ trái quy ước này, vì $A$ và $Q$ cùng là phần năng lượng hệ nhận vào nên phải cộng với nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+   "question": "Gọi $A$ và $Q$ lần lượt là công và nhiệt lượng mà hệ nhận được. Độ biến thiên nội năng của hệ được tính bằng công thức nào sau đây?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên lí I nhiệt động lực học: độ biến thiên nội năng của hệ bằng tổng công và nhiệt lượng hệ nhận được, $\\Delta U=A+Q$ (quy ước $A$, $Q$ dương khi hệ nhận vào).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các biểu thức có dấu trừ trái quy ước này, vì $A$ và $Q$ cùng là phần năng lượng hệ nhận vào nên phải cộng với nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
   }
  },
  {

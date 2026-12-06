@@ -47,15 +47,20 @@
   ],
   "ly_do": "Phương án D=1 727 000 J là số bịa (lời giải thừa nhận 'không khớp phép tính nào'); thay bằng 1 403 000 J ứng với lỗi Δt=100+30; sửa lỗi chính tả 'đùng'.",
   "moi": {
-   "question": "Một ấm điện dùng để đun 500 g nước nhiệt độ ban đầu là  $30^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn. Nếu để nước trong ấm hóa hơi hoàn toàn biết nhiệt dung riêng và nhiệt hoá hơi riêng của nước là  $c=4,2\\cdot 10^3\\frac{ J}{ kg\\cdot K}$  và  $L=2,26\\cdot 10^6\\frac{ J}{ kg}$ . Nhiệt lượng cần cung cấp cho cả quá trình trên là:",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 1,
    "options": [
     "147000 J",
     "1277000 J",
     "1130000 J",
     "1403000 J"
    ],
-   "answer": 1,
+   "question": "Một ấm điện dùng để đun 500 g nước nhiệt độ ban đầu là  $30^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn. Nếu để nước trong ấm hóa hơi hoàn toàn biết nhiệt dung riêng và nhiệt hoá hơi riêng của nước là  $c=4,2\\cdot 10^3\\frac{ J}{ kg\\cdot K}$  và  $L=2,26\\cdot 10^6\\frac{ J}{ kg}$ . Nhiệt lượng cần cung cấp cho cả quá trình trên là:",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình gồm hai giai đoạn: đun nước từ $30^\\circ\\text{C}$ đến $100^\\circ\\text{C}$ ($Q_1=mc\\Delta t$) rồi hoá hơi hoàn toàn ở $100^\\circ\\text{C}$ ($Q_2=mL$).</p><p class=\"text-base leading-relaxed my-2\">$m=0{,}5\\ \\text{kg}$; $Q_1=0{,}5\\cdot4200\\cdot(100-30)=147\\,000\\ \\text{J}$; $Q_2=0{,}5\\cdot2{,}26\\cdot10^{6}=1\\,130\\,000\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$Q=Q_1+Q_2=1\\,277\\,000\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A $=147\\,000$ J chỉ là $Q_1$ (bỏ giai đoạn hoá hơi). C $=1\\,130\\,000$ J chỉ là $Q_2$ (bỏ giai đoạn đun nóng). D $=1\\,403\\,000$ J ra khi lấy $\\Delta t=100+30=130^\\circ\\text{C}$ thay vì $100-30$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Chỉ tính nhiệt đun nóng $Q_1$, bỏ nhiệt hoá hơi.",
     "C": "Chỉ tính nhiệt hoá hơi $Q_2$, bỏ nhiệt đun nóng.",
@@ -72,7 +77,14 @@
   ],
   "ly_do": "Đáp số 1,68 phút nhưng đề không nêu bỏ qua hao phí nhiệt và không yêu cầu làm tròn/đơn vị kết quả; thêm cả hai.",
   "moi": {
-   "question": "Một ấm điện công suất 1000 W , bỏ qua hao phí nhiệt. Biết nhiệt dung riêng của nước là  $4200 J/kg$ .K . Thời gian cần thiết để đun 300 g nước có nhiệt độ ban đầu là  $20^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần trăm)?"
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "1,68",
+   "question": "Một ấm điện công suất 1000 W , bỏ qua hao phí nhiệt. Biết nhiệt dung riêng của nước là  $4200 J/kg$ .K . Thời gian cần thiết để đun 300 g nước có nhiệt độ ban đầu là  $20^{^{\\circ}}C$  đến khi sôi ở áp suất tiêu chuẩn là bao nhiêu phút (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng nước thu: $Q=mc\\Delta t$; điện năng ấm cung cấp: $Q=Pt$ (bỏ qua hao phí).</p><p class=\"text-base leading-relaxed my-2\">Thay số: $Q=0{,}3\\cdot4200\\cdot(100-20)=100800\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{Q}{P}=\\dfrac{100800}{1000}=100{,}8\\ \\text{s}=1{,}68\\ \\text{phút}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,68 phút.</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -96,14 +108,20 @@
   ],
   "ly_do": "Nhiễu 12% và 99% là số bịa (lời giải chỉ 'cần Q=…'); thay bằng các lỗi thật: Δt=45 °C → 69%, đảo tỉ số → 119%, quên bình phương I → 210%.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "69%.",
     "119%.",
     "84%.",
     "210%."
    ],
-   "answer": 2,
+   "question": "Một bếp điện hoạt động bình thường có điện trở R = 110Ω và cường độ dòng điện chạy qua bếp khi đó là I = 2,5A. Dùng bếp điện trên để đun sôi 1,2 lít nước từ nhiệt độ 45 °C thì thời gian đun nước là 8 phút. Coi nhiệt cung cấp để đun sôi nước là có ích, nhiệt dung riêng của nước là c = 4200 J/kgK, khối lượng riêng của nước là D = 1000 kg/m<sup>3</sup>. Hiệu suất của bếp là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu suất $H=\\dfrac{Q_{\\text{ci}}}{Q_{\\text{tp}}}$: nhiệt có ích làm nóng nước $Q_{\\text{ci}}=mc\\Delta t$, nhiệt toàn phần do dòng điện toả ra $Q_{\\text{tp}}=I^{2}Rt$ (định luật Joule – Lenz).</p><p class=\"text-base leading-relaxed my-2\">$m=DV=1000\\cdot1{,}2\\cdot10^{-3}=1{,}2$ kg; $Q_{\\text{ci}}=1{,}2\\cdot4200\\cdot(100-45)=277\\,200$ J.</p><p class=\"text-base leading-relaxed my-2\">$Q_{\\text{tp}}=2{,}5^{2}\\cdot110\\cdot480=330\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{277\\,200}{330\\,000}=0{,}84=84\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $69\\%$ ra khi lấy $\\Delta t=45^\\circ\\text{C}$ (nhiệt độ đầu) thay vì $55^\\circ\\text{C}$: $\\dfrac{1{,}2\\cdot4200\\cdot45}{330\\,000}\\approx0{,}69$. $119\\%$ là tỉ số đảo $\\dfrac{330\\,000}{277\\,200}\\approx1{,}19$. $210\\%$ ra khi quên bình phương $I$: $Q_{\\text{tp}}=IRt=132\\,000$ J, $\\dfrac{277\\,200}{132\\,000}=2{,}1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy độ tăng nhiệt độ là 45 °C (nhiệt độ đầu) thay vì 100−45.",
     "B": "Đảo tỉ số: lấy nhiệt toàn phần chia nhiệt có ích.",
@@ -126,14 +144,20 @@
   ],
   "ly_do": "Nhiễu 67,65% và 100% là số bịa; thay bằng lỗi thật: quên trừ nhiệt độ đầu (Δt=100 °C → 87,5%) và lấy Δt=27 °C (→ 23,6%), giữ 85,2% (m=2 kg).",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "87,5%.",
     "85,2%.",
     "63,9%.",
     "23,6%."
    ],
-   "answer": 2,
+   "question": "Một ấm điện trên nhãn mác có ghi các thông số như bảng dưới.<br>Điện áp định mức: 220 V<br>Công suất định mức: 1000 W<br>Dung tích: 2,0 lít<br>Đổ 1,5 lít nước ở 27 °C vào ấm điện, rồi cắm ấm điện vào hiệu điện thế U = 220 V thì sau 12 phút nước bắt đầu sôi (giả sử chưa xảy ra quá trình bay hơi). Biết nước có khối lượng riêng là 1000 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4200 J/(kg. K). Hiệu suất của ấm điện là",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấm dùng đúng điện áp định mức nên công suất bằng 1000 W; hiệu suất $H=\\dfrac{Q_{\\text{ci}}}{A}$ với $Q_{\\text{ci}}=mc\\Delta t$ và điện năng $A=Pt$.</p><p class=\"text-base leading-relaxed my-2\">$m=DV=1000\\cdot1{,}5\\cdot10^{-3}=1{,}5$ kg; $Q_{\\text{ci}}=1{,}5\\cdot4200\\cdot(100-27)=459\\,900$ J.</p><p class=\"text-base leading-relaxed my-2\">$A=Pt=1000\\cdot12\\cdot60=720\\,000$ J.</p><p class=\"text-base leading-relaxed my-2\">$H=\\dfrac{459\\,900}{720\\,000}\\approx0{,}639=63{,}9\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $87{,}5\\%$ ra khi lấy $\\Delta t=100^\\circ\\text{C}$ (quên trừ nhiệt độ đầu): $\\dfrac{630\\,000}{720\\,000}$. $85{,}2\\%$ ra khi lấy khối lượng theo dung tích ấm 2 lít: $\\dfrac{2\\cdot4200\\cdot73}{720\\,000}$, trong khi chỉ đổ 1,5 lít. $23{,}6\\%$ ra khi lấy $\\Delta t=27^\\circ\\text{C}$ (nhiệt độ đầu): $\\dfrac{170\\,100}{720\\,000}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên trừ nhiệt độ đầu: lấy $\\Delta t=100^\\circ$C.",
     "B": "Lấy khối lượng nước theo dung tích ấm 2 lít thay vì 1,5 lít.",
@@ -195,7 +219,14 @@
   ],
   "ly_do": "Xem hình: P(30 s; 35 °C), H(135 s; 60 °C) → c=24·5·105/(0,115·25)≈4382,6 nhưng đề không yêu cầu làm tròn; thêm 'làm tròn đến hàng đơn vị'.",
   "moi": {
-   "question": "Một học sinh bố trí thí nghiệm đo nhiệt dung riêng của nước như hình bên. Khối lượng nước được sử dụng là 115 g. Khi công tắc K đóng, số chỉ trên ampe kế và vôn kế lần lượt là 5 A và 24 V. Học sinh theo dõi và vẽ đồ thị biểu diễn sự thay đổi nhiệt độ của nước theo thời gian như hình bên dưới.<br>Bỏ qua sự trao đổi nhiệt lượng với môi trường, nhiệt lượng kế và que khuấy. Dựa vào tọa độ của hai điểm P và H, hãy tính nhiệt dung riêng của nước theo đơn vị J/(kg.K) (làm tròn kết quả đến hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790617074466-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790617074769-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": "4383",
+   "question": "Một học sinh bố trí thí nghiệm đo nhiệt dung riêng của nước như hình bên. Khối lượng nước được sử dụng là 115 g. Khi công tắc K đóng, số chỉ trên ampe kế và vôn kế lần lượt là 5 A và 24 V. Học sinh theo dõi và vẽ đồ thị biểu diễn sự thay đổi nhiệt độ của nước theo thời gian như hình bên dưới.<br>Bỏ qua sự trao đổi nhiệt lượng với môi trường, nhiệt lượng kế và que khuấy. Dựa vào tọa độ của hai điểm P và H, hãy tính nhiệt dung riêng của nước theo đơn vị J/(kg.K) (làm tròn kết quả đến hàng đơn vị).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1790617074466-hinh-16.webp\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790617074769-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Do bỏ qua sự truyền nhiệt lượng với môi trường, nhiệt lượng kế và que khuấy nên nhiệt lượng dây nung tỏa ra bằng nhiệt lượng nước thu vào. Khi đó, ta có:</p><p class=\"text-base leading-relaxed my-2\">$U.I.\\left(\\tau_H-\\tau_P\\right)=m.c.\\left(t_H-t_P\\right)$    $c=\\frac{U.I.\\left(\\tau_H-\\tau_P\\right)}{m.\\left(t_H-t_P\\right)}=\\frac{24.5.\\left(135-30\\right)}{0,115.\\left(60-35\\right)}\\approx 4 383$  J/(kg.k).</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -207,14 +238,20 @@
   ],
   "ly_do": "Xem hình ống tia X; 2,88 g/s đúng nhưng ba nhiễu 3,90/1,86/4,26 là số bịa (lời giải thừa nhận không ứng với phép tính nào); thay bằng lỗi thật: bỏ hệ số 0,96 → 3,00; chia thay nhân 0,96 → 3,13; Δt=40 °C → 1,44.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tính nhiệt lượng theo nhiệt dung riêng",
+   "answer": 2,
    "options": [
     "$3{,}00\\ \\text{g/s}$",
     "$1{,}44\\ \\text{g/s}$",
     "$2{,}88\\ \\text{g/s}$",
     "$3{,}13\\ \\text{g/s}$"
    ],
-   "answer": 2,
+   "question": "Để chuẩn đoán hình ảnh trong y học người ta thường sử dụng tia X (hay tia Rơn-ghen) để chụp X quang. Coi điện trường giữa hai cực của ống tia X (Hình bên) là một điện trường đều. Hiệu điện thế giữa 2 cực của ống Rơn− ghen là  $12,6 kV$ , cường độ dòng điện qua ống là 20 mA và electron thoát ra khỏi Catot có tốc độ đầu bằng không. Đối Catot được làm nguội bằng dòng nước chảy bên trong. Nhiệt độ nước ở lối ra cao hơn nhiệt độ nước ở lối vào là  $20^∘C$ . Giả sử có  $96\\%$  số electron đập vào đối Catot chuyển động năng của nó thành nhiệt làm nóng đối Catot. Nhiệt dung riêng của nước  $c=4200 J/kg.K$ . Lưu lượng dòng nước làm mát là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045435589-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng electron đập vào đối catot chuyển thành nhiệt; nhiệt đó được nước thu để tăng nhiệt độ: $0{,}96\\,UI\\tau=mc\\Delta t$ (bảo toàn năng lượng).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac m\\tau=\\dfrac{0{,}96\\,UI}{c\\Delta t}=\\dfrac{0{,}96\\cdot12{,}6\\cdot10^3\\cdot20\\cdot10^{-3}}{4200\\cdot20}=2{,}88\\cdot10^{-3}$ kg/s $=2{,}88$ g/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3{,}00$ g/s ra khi bỏ hệ số $0{,}96$ ($UI=252$ W). $3{,}13$ g/s ra khi chia cho $0{,}96$ thay vì nhân. $1{,}44$ g/s ra khi lấy $\\Delta t=40^\\circ\\text{C}$ thay vì $20^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Bỏ hệ số 0,96 (coi toàn bộ động năng thành nhiệt).",
     "B": "Lấy độ tăng nhiệt độ nước là 40 °C thay vì 20 °C.",
@@ -243,11 +280,14 @@
  },
  {
   "id": 1478367,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Tự giải: Q=mgh−ΔWđ−Fs=16 MJ, Δt=0,85·16·10^6/(250·450)≈121 °C khớp đáp án; nhưng ảnh trong lời giải ghi h=150 (cm) (sai đơn vị, phải là m) và có watermark trang khác; thầy quyết thay lời giải bằng chữ (không đổi ảnh được ở đây)."
+  "ly_do": "Tự giải: Q=mgh−ΔWđ−Fs=16 MJ, Δt=0,85·16·10^6/(250·450)≈121 °C khớp đáp án; nhưng ảnh trong lời giải ghi h=150 (cm) (sai đơn vị, phải là m) và có watermark trang khác; thầy quyết thay lời giải bằng chữ (không đổi ảnh được ở đây). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ dốc 6%: độ cao xe giảm $h=2500\\cdot\\dfrac{6}{100}=150$ m. Vận tốc: $v_A=36$ km/h $=10$ m/s; $v_B=90$ km/h $=25$ m/s.</p><p class=\"text-base leading-relaxed my-2\">Độ biến thiên cơ năng (mốc thế năng ở chân dốc): $\\Delta W=\\dfrac{1}{2}m(v_B^2-v_A^2)-mgh=\\dfrac{1}{2}\\cdot30000\\cdot(625-100)-30000\\cdot9{,}8\\cdot150=-36{,}225\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Công lực cản: $A_{can}=-F_{can}s=-8090\\cdot2500=-20{,}225\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Độ biến thiên cơ năng bằng công ngoại lực không thế: $\\Delta W=A_{can}+A_{phanh}\\Rightarrow A_{phanh}=-16\\cdot10^{6}$ J, phần này chuyển thành nhiệt $Q=16\\cdot10^{6}$ J.</p><p class=\"text-base leading-relaxed my-2\">Phanh hấp thụ 85%: $\\Delta t=\\dfrac{0{,}85\\,Q}{mc}=\\dfrac{0{,}85\\cdot16\\cdot10^{6}}{250\\cdot450}\\approx121^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 121.</p>"
+  }
  },
  {
   "id": 1478368,

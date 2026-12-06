@@ -185,14 +185,20 @@
   ],
   "ly_do": "Nhiễu 150 lần và 75 lần là số bịa, lời giải tự nhận \"không có cách tính nào hợp lí\"; thay bằng nhiễu ứng với lỗi 4f và lấy nhầm ω.",
   "moi": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Đại cương về dòng điện xoay chiều",
+   "answer": 1,
    "options": [
     "50 lần.",
     "100 lần.",
     "200 lần.",
     "314 lần."
    ],
-   "answer": 1,
+   "question": "Dòng điện xoay chiều có tần số 50 Hz. Trong mỗi giây, dòng điện đổi chiều",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong một chu kì, dòng điện đổi chiều 2 lần (mỗi lần $i$ đi qua giá trị 0); trong 1 s có $f$ chu kì.</p><p class=\"text-base leading-relaxed my-2\">Số lần đổi chiều trong 1 s: $N=2f=2\\cdot50=100$ lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 50 lần: đó là số chu kì trong 1 s ($f$), quên nhân với 2 lần đổi chiều mỗi chu kì.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 200 lần: tính cả lúc $i$ đạt cực đại, cực tiểu là đổi chiều, ra $4f$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 314 lần: lấy tần số góc $\\omega=2\\pi f\\approx314$ rad/s làm số lần đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy số chu kì $f=50$ trong 1 s, quên mỗi chu kì dòng điện đổi chiều 2 lần.",
     "C": "Coi cả lúc cường độ đạt cực đại, cực tiểu là đổi chiều nên đếm 4 lần mỗi chu kì.",

@@ -20,15 +20,20 @@
   ],
   "ly_do": "Đề không cho công thức bán kính; nhiễu 3,66·10⁻¹⁴/3,66·10⁻¹⁵ m không ứng với lỗi tính nào; phương án lỗi định dạng '7, 44'; lời giải có đoạn rỗng.",
   "moi": {
-   "question": "Coi bán kính hạt nhân có số khối $A$ là $R = 1{,}2\\cdot10^{-15}A^{1/3}$ (m). Bán kính của hạt nhân ${}_{92}^{238}U$ là",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 2,
    "options": [
     "$7{,}44\\cdot10^{-14}$ m.",
     "$1{,}85\\cdot10^{-14}$ m.",
     "$7{,}44\\cdot10^{-15}$ m.",
     "$2{,}86\\cdot10^{-13}$ m."
    ],
-   "answer": 2,
+   "question": "Coi bán kính hạt nhân có số khối $A$ là $R = 1{,}2\\cdot10^{-15}A^{1/3}$ (m). Bán kính của hạt nhân ${}_{92}^{238}U$ là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bán kính hạt nhân tính theo công thức thực nghiệm $R = 1{,}2\\cdot10^{-15}A^{1/3}$ (m), với $A = 238$.</p><p class=\"text-base leading-relaxed my-2\">$R = 1{,}2\\cdot10^{-15}\\cdot238^{1/3}\\approx1{,}2\\cdot10^{-15}\\cdot6{,}197\\approx7{,}44\\cdot10^{-15}$ m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B lấy căn bậc hai: $1{,}2\\cdot10^{-15}\\cdot\\sqrt{238}\\approx1{,}85\\cdot10^{-14}$ m; D quên lấy căn: $1{,}2\\cdot10^{-15}\\cdot238\\approx2{,}86\\cdot10^{-13}$ m; A đúng hệ số nhưng sai số mũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Tính đúng hệ số 7,44 nhưng viết sai số mũ, lệch 10 lần.",
     "B": "Lấy căn bậc hai của $A$ thay cho căn bậc ba.",
@@ -141,15 +146,21 @@
   ],
   "ly_do": "Phương án ghi sẵn cả phép tính (lộ cách làm); nhiễu B '20·22/42' không ứng với lỗi học sinh thật. Đổi thành 4 giá trị số, nhiễu từ lỗi trọng số.",
   "moi": {
-   "question": "Neon tự nhiên gồm khoảng $91\\%$ $^{20}$Ne và $9\\%$ $^{22}$Ne (tính theo số nguyên tử). Coi khối lượng mỗi nguyên tử tính theo u bằng số khối của nó. Khối lượng nguyên tử trung bình của neon xấp xỉ bằng",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 2,
    "options": [
     "$21{,}00$ u",
     "$21{,}82$ u",
     "$20{,}18$ u",
     "$20{,}00$ u"
    ],
-   "answer": 2,
+   "question": "Neon tự nhiên gồm khoảng $91\\%$ $^{20}$Ne và $9\\%$ $^{22}$Ne (tính theo số nguyên tử). Coi khối lượng mỗi nguyên tử tính theo u bằng số khối của nó. Khối lượng nguyên tử trung bình của neon xấp xỉ bằng",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng nguyên tử trung bình là trung bình có trọng số theo tỉ lệ số nguyên tử của các đồng vị: $\\bar{m}=x_1A_1+x_2A_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar{m}=0{,}91\\cdot20+0{,}09\\cdot22=18{,}2+1{,}98=20{,}18$ u.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A lấy trung bình cộng $\\dfrac{20+22}{2}=21{,}00$ u, coi hai đồng vị có tỉ lệ bằng nhau; B hoán đổi trọng số: $0{,}91\\cdot22+0{,}09\\cdot20=21{,}82$ u; D chỉ lấy đồng vị chiếm đa số $^{20}$Ne, bỏ qua $9\\%$ $^{22}$Ne.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Coi hai đồng vị có tỉ lệ bằng nhau, lấy trung bình cộng của 20 và 22.",
     "B": "Hoán đổi trọng số, gán 91% cho đồng vị neon-22.",
@@ -187,7 +198,11 @@
   ],
   "ly_do": "Ý d (1 MeV = 1,6·10⁻¹³ J) không thuộc bối cảnh bán kính hạt nhân; thay bằng ý sai về thể tích để 4 ý cùng bối cảnh, 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
    "question": "Bán kính hạt nhân có số khối $A$ được tính gần đúng theo công thức $R = 1{,}2 \\cdot 10^{-15} A^{1/3}$ (m). Mỗi phát biểu sau đúng hay sai?",
+   "difficulty": "de",
    "statements": [
     {
      "text": "$R$ tỉ lệ với căn bậc ba của số khối $A$.",
@@ -207,6 +222,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $R=1{,}2\\cdot10^{-15}A^{1/3}$, $R$ tỉ lệ với $A^{1/3}$, tức căn bậc ba của $A$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $V=\\dfrac{4}{3}\\pi R^3=\\dfrac{4}{3}\\pi(1{,}2\\cdot10^{-15})^3A$ nên thể tích tỉ lệ thuận với $A$ chứ không phải với $A^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A$ tăng 8 lần thì $R$ tăng $8^{1/3}=2$ lần.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $A$ tăng $\\dfrac{197}{27}\\approx7{,}3$ lần thì $R$ tăng $7{,}3^{1/3}\\approx1{,}94$ lần, tức gần 2 lần chứ không phải 7,3 lần.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Lập phương $A$ thay vì lập phương $A^{1/3}$; thực ra $V\\propto R^3\\propto A$.",
     "3": "Coi $R$ tỉ lệ thuận với $A$; thực ra $R$ chỉ tăng khoảng $1{,}94$ lần."
@@ -246,24 +263,33 @@
   ],
   "ly_do": "Chữ 'không' chưa in đậm; 'c2' chưa viết luỹ thừa; lời giải ghi 'c2 do lỗi định dạng', tách dòng ⇒ lẻ và chốt đáp án hai lần.",
   "moi": {
-   "question": "Đơn vị nào sau đây <strong>không</strong> phải là đơn vị đo khối lượng?",
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 3,
    "options": [
     "$\\text{J}/c^2$.",
     "$\\text{MeV}/c^2$.",
     "amu.",
     "$\\text{amu}\\cdot c^2$."
    ],
-   "answer": 3,
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo hệ thức Einstein $E=mc^2$ thì $m=\\dfrac{E}{c^2}$, nên đơn vị năng lượng chia cho $c^2$ là đơn vị khối lượng.</p><p class=\"text-base leading-relaxed my-2\">$\\text{J}/c^2$ và $\\text{MeV}/c^2$ là đơn vị năng lượng chia $c^2$ nên là đơn vị khối lượng; amu là đơn vị khối lượng nguyên tử ($1\\ \\text{amu}\\approx1{,}66\\cdot10^{-27}$ kg).</p><p class=\"text-base leading-relaxed my-2\">$\\text{amu}\\cdot c^2$ là khối lượng nhân với $c^2$, theo $E=mc^2$ đây là đơn vị năng lượng, không phải đơn vị khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+   "question": "Đơn vị nào sau đây <strong>không</strong> phải là đơn vị đo khối lượng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo hệ thức Einstein $E=mc^2$ thì $m=\\dfrac{E}{c^2}$, nên đơn vị năng lượng chia cho $c^2$ là đơn vị khối lượng.</p><p class=\"text-base leading-relaxed my-2\">$\\text{J}/c^2$ và $\\text{MeV}/c^2$ là đơn vị năng lượng chia $c^2$ nên là đơn vị khối lượng; amu là đơn vị khối lượng nguyên tử ($1\\ \\text{amu}\\approx1{,}66\\cdot10^{-27}$ kg).</p><p class=\"text-base leading-relaxed my-2\">$\\text{amu}\\cdot c^2$ là khối lượng nhân với $c^2$, theo $E=mc^2$ đây là đơn vị năng lượng, không phải đơn vị khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
   }
  },
  {
   "id": 1538093,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B7"
   ],
-  "ly_do": "Đáp án lưu là B (khối lượng nguyên tử C-12 ≈ 12 u) nhưng tự giải ra C: 1 u gần nhất với khối lượng prôtôn (≈1,0073 u); lời giải sẵn có cũng chốt 'Chọn C' — lệch đáp án, cần thầy quyết (có thể đề gốc mất chữ '1/12')."
+  "ly_do": "Đáp án lưu là B (khối lượng nguyên tử C-12 ≈ 12 u) nhưng tự giải ra C: 1 u gần nhất với khối lượng prôtôn (≈1,0073 u); lời giải sẵn có cũng chốt 'Chọn C' — lệch đáp án, cần thầy quyết (có thể đề gốc mất chữ '1/12'). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đơn vị khối lượng nguyên tử: $1\\ \\text{u} = \\dfrac{1}{12}$ khối lượng một nguyên tử ${}_6^{12}C \\approx 1,6605\\cdot 10^{-27}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng proton $m_p \\approx 1,6726\\cdot 10^{-27}\\ \\text{kg} \\approx 1,0073\\ \\text{u}$, gần 1 u nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: khối lượng hạt nhân hay nguyên tử ${}_6^{12}C$ xấp xỉ $12\\ \\text{u}$, gấp khoảng 12 lần đơn vị u.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $m_e \\approx 5,49\\cdot 10^{-4}\\ \\text{u}$, nhỏ hơn 1 u gần 2000 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
  },
  {
   "id": 1549260,
@@ -283,15 +309,20 @@
   ],
   "ly_do": "Nhiễu 'a' là chữ bịa, không ứng với kí hiệu nào; thay bằng Z để cả ba nhiễu là kí hiệu đại lượng hạt nhân hay lẫn (A, Z, N); lời giải thiếu chốt.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị khối lượng nguyên tử được kí hiệu là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 1,
    "options": [
     "A",
     "u",
     "Z",
     "N"
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị khối lượng nguyên tử được kí hiệu là</p>",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đơn vị khối lượng nguyên tử kí hiệu là u (hoặc amu), bằng $\\dfrac{1}{12}$ khối lượng một nguyên tử ${}_6^{12}C$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $A$, $Z$, $N$ lần lượt là kí hiệu số khối, số prôtôn và số nơtron của hạt nhân, không phải đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "$A$ là kí hiệu số khối của hạt nhân, không phải đơn vị.",
     "C": "$Z$ là kí hiệu số prôtôn (nguyên tử số) của hạt nhân.",
@@ -340,15 +371,20 @@
   ],
   "ly_do": "Đề không cho giá trị 1 u theo kg; nhiễu 2,984·10²², 2,984·10¹⁹, 3,353·10²³ không ứng với lỗi tính nào. Thay bằng nhiễu từ lỗi đổi đơn vị.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Khối lượng của nguyên tử Ar bằng $35{,}96755$ u. Lấy $1\\ \\text{u} = 1{,}66055\\cdot10^{-27}$ kg. Số nguyên tử Ar trong 1 mg khí Ar là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 1,
    "options": [
     "$1{,}674\\cdot10^{22}$.",
     "$1{,}674\\cdot10^{19}$.",
     "$1{,}674\\cdot10^{16}$.",
     "$6{,}022\\cdot10^{20}$."
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khối lượng của nguyên tử Ar bằng $35{,}96755$ u. Lấy $1\\ \\text{u} = 1{,}66055\\cdot10^{-27}$ kg. Số nguyên tử Ar trong 1 mg khí Ar là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử bằng khối lượng mẫu chia khối lượng một nguyên tử: $N=\\dfrac{m}{m_{Ar}}$.</p><p class=\"text-base leading-relaxed my-2\">$m_{Ar}=35{,}96755\\cdot1{,}66055\\cdot10^{-27}\\approx5{,}973\\cdot10^{-26}$ kg.</p><p class=\"text-base leading-relaxed my-2\">$N=\\dfrac{10^{-6}}{5{,}973\\cdot10^{-26}}\\approx1{,}674\\cdot10^{19}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A đổi 1 mg thành $10^{-3}$ kg (đúng là $10^{-6}$ kg) nên lớn gấp 1000 lần; C dùng $1\\ \\text{u}=1{,}66055\\cdot10^{-24}$ (giá trị theo gam) với khối lượng mẫu theo kg; D quên nhân $35{,}96755$: $\\dfrac{10^{-6}}{1{,}66055\\cdot10^{-27}}\\approx6{,}022\\cdot10^{20}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đổi 1 mg thành $10^{-3}$ kg thay vì $10^{-6}$ kg.",
     "C": "Dùng $1\\ \\text{u}=1{,}66055\\cdot10^{-24}$ (theo gam) mà khối lượng mẫu vẫn theo kg.",
@@ -366,15 +402,20 @@
   ],
   "ly_do": "Nhiễu 16,999913 u và 16,999968 u bịa, D '6,999680 u' gõ thiếu chữ số; đề viết 'notron', dấu chấm thập phân. Thay nhiễu bằng lỗi số electron/dấu, giữ đáp án C.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $^{17}$X có khối lượng $16{,}994743$ u. Biết trong hạt nhân X có 9 nơtron. Lấy $m_e = 5{,}4858\\cdot10^{-4}$ u. Khối lượng nguyên tử X bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 2,
    "options": [
     "16,999680 u",
     "16,990354 u",
     "16,999132 u",
     "17,004069 u"
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $^{17}$X có khối lượng $16{,}994743$ u. Biết trong hạt nhân X có 9 nơtron. Lấy $m_e = 5{,}4858\\cdot10^{-4}$ u. Khối lượng nguyên tử X bằng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguyên tử trung hoà có số electron bằng số prôtôn $Z$; khối lượng nguyên tử bằng khối lượng hạt nhân cộng khối lượng $Z$ electron.</p><p class=\"text-base leading-relaxed my-2\">$Z=A-N=17-9=8$.</p><p class=\"text-base leading-relaxed my-2\">$m=16{,}994743+8\\cdot5{,}4858\\cdot10^{-4}=16{,}994743+0{,}004389\\approx16{,}999132$ u.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A cộng 9 electron (lấy số nơtron làm số electron): $\\approx16{,}999680$ u; B trừ khối lượng electron thay vì cộng: $\\approx16{,}990354$ u; D cộng 17 electron (lấy số khối): $\\approx17{,}004069$ u.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy số nơtron 9 làm số electron.",
     "B": "Trừ khối lượng 8 electron thay vì cộng vào khối lượng hạt nhân.",
@@ -391,15 +432,20 @@
   ],
   "ly_do": "Ba nhiễu 2,2/2,4·10¹⁷ chỉ là số sát đáp án (đoán theo làm tròn), 1,4·10⁴¹ bịa; đề không cho giá trị u. Thay bằng nhiễu từ lỗi công thức thể tích.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Coi hạt nhân là quả cầu bán kính $R = 1{,}2\\cdot10^{-15}A^{1/3}$ (m) với $A$ là số khối, khối lượng hạt nhân xấp xỉ $A$ (u), $1\\ \\text{u} = 1{,}66055\\cdot10^{-27}$ kg. Khối lượng riêng của hạt nhân xấp xỉ bằng</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 1,
    "options": [
     "9,6.10$^{17}$ kg/m$^{3}$",
     "2,3.10$^{17}$ kg/m$^{3}$",
     "7,6.10$^{16}$ kg/m$^{3}$",
     "3,3.10$^{-13}$ kg/m$^{3}$"
    ],
-   "answer": 1,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Coi hạt nhân là quả cầu bán kính $R = 1{,}2\\cdot10^{-15}A^{1/3}$ (m) với $A$ là số khối, khối lượng hạt nhân xấp xỉ $A$ (u), $1\\ \\text{u} = 1{,}66055\\cdot10^{-27}$ kg. Khối lượng riêng của hạt nhân xấp xỉ bằng</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng riêng $\\rho=\\dfrac{m}{V}$ với $m\\approx A\\cdot\\text{u}$ và $V=\\dfrac{4}{3}\\pi R^3=\\dfrac{4}{3}\\pi(1{,}2\\cdot10^{-15})^3A$; số khối $A$ triệt tiêu.</p><p class=\"text-base leading-relaxed my-2\">$\\rho=\\dfrac{1{,}66055\\cdot10^{-27}}{\\frac{4}{3}\\pi(1{,}2\\cdot10^{-15})^3}\\approx2{,}3\\cdot10^{17}$ kg/m$^3$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A dùng $V=R^3$ (quên $\\dfrac{4}{3}\\pi$): $\\approx9{,}6\\cdot10^{17}$ kg/m$^3$; C dùng $V=4\\pi R^3$: $\\approx7{,}6\\cdot10^{16}$ kg/m$^3$; D quên lập phương bán kính: $\\approx3{,}3\\cdot10^{-13}$ kg/m$^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy thể tích bằng $R^3$, quên hệ số $\\dfrac{4}{3}\\pi$.",
     "C": "Dùng $V=4\\pi R^3$, quên chia 3.",
@@ -416,15 +462,20 @@
   ],
   "ly_do": "Nhiễu 0,59%, 0,43%, 0,68% không ứng với lỗi tính nào; thay bằng tỉ lệ ¹⁴N, lỗi dùng số khối và lỗi chia nhầm mẫu; giữ nguyên chữ đáp án A.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Nitơ tự nhiên có khối lượng nguyên tử là $14{,}0067$ u, gồm 2 đồng vị là $^{14}$N và $^{15}$N có khối lượng nguyên tử lần lượt là $14{,}00307$ u và $15{,}00011$ u. Phần trăm số nguyên tử $^{15}$N trong nitơ tự nhiên là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kích thước, khối lượng hạt nhân và đơn vị u",
+   "answer": 0,
    "options": [
     "0,36%.",
     "99,64%.",
     "0,67%.",
     "0,024%."
    ],
-   "answer": 0,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nitơ tự nhiên có khối lượng nguyên tử là $14{,}0067$ u, gồm 2 đồng vị là $^{14}$N và $^{15}$N có khối lượng nguyên tử lần lượt là $14{,}00307$ u và $15{,}00011$ u. Phần trăm số nguyên tử $^{15}$N trong nitơ tự nhiên là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng nguyên tử của nguyên tố là trung bình theo tỉ lệ số nguyên tử các đồng vị. Gọi $x$ là tỉ lệ $^{15}$N: $14{,}00307(1-x)+15{,}00011x=14{,}0067$.</p><p class=\"text-base leading-relaxed my-2\">$x=\\dfrac{14{,}0067-14{,}00307}{15{,}00011-14{,}00307}=\\dfrac{0{,}00363}{0{,}99704}\\approx0{,}0036=0{,}36\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B là tỉ lệ của $^{14}$N ($100\\%-0{,}36\\%$); C dùng số khối 14 và 15 thay cho khối lượng: $x=14{,}0067-14=0{,}0067=0{,}67\\%$; D chia $0{,}00363$ cho $15{,}00011$: $\\approx0{,}024\\%$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Tính ra tỉ lệ của đồng vị nitơ-14 rồi chọn nhầm.",
     "C": "Dùng số khối 14 và 15 thay cho khối lượng nguyên tử đồng vị.",

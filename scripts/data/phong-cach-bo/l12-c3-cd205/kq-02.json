@@ -8,15 +8,20 @@
   ],
   "ly_do": "Nhiễu 50 g không ứng với lỗi nào; thay bằng 38 g (lấy trung bình cộng hai khối lượng mol, quên trọng số số mol); công thức hoá học viết chữ trơn.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Trộn 8 g khí oxygen ($O_2$) với 22 g khí carbon dioxide ($CO_2$) trong một bình kín. Khối lượng của một mol hỗn hợp khí trong bình là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 3,
    "options": [
     "38 g.",
     "60 g.",
     "30 g.",
     "40 g."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trộn 8 g khí oxygen ($O_2$) với 22 g khí carbon dioxide ($CO_2$) trong một bình kín. Khối lượng của một mol hỗn hợp khí trong bình là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng một mol hỗn hợp là khối lượng mol trung bình: tổng khối lượng chia tổng số mol, $M = \\dfrac{m_1 + m_2}{n_1 + n_2}$.</p><p class=\"text-base leading-relaxed my-2\">$n_{O_2} = \\dfrac{8}{32} = 0{,}25$ mol; $n_{CO_2} = \\dfrac{22}{44} = 0{,}5$ mol; tổng 0,75 mol.</p><p class=\"text-base leading-relaxed my-2\">$M = \\dfrac{8 + 22}{0{,}75} = 40$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy trung bình cộng $\\dfrac{32 + 44}{2} = 38$, bỏ qua số mol mỗi khí khác nhau; B lấy $\\dfrac{30}{0{,}5}$, quên số mol $O_2$; C là tổng khối lượng, chưa chia cho tổng số mol.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Lấy trung bình cộng hai khối lượng mol, quên hai khí có số mol khác nhau.",
     "B": "Chia tổng khối lượng cho số mol CO₂, quên số mol O₂.",
@@ -102,15 +107,20 @@
   ],
   "ly_do": "Ba nhiễu 9,826/6,825/8,825·10²² là số bịa; thay bằng lỗi quên nhân Z (số hạt nhân), nhầm số neutron, nhầm số nucleon.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Coi khối lượng mol của $^{27}_{13}\\mathrm{Al}$ (tính theo g/mol) bằng số khối của nó; lấy $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số proton có trong 0,27 g $^{27}_{13}\\mathrm{Al}$ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 2,
    "options": [
     "$6{,}02\\cdot10^{21}$.",
     "$8{,}428\\cdot10^{22}$.",
     "$7{,}826\\cdot10^{22}$.",
     "$1{,}625\\cdot10^{23}$."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Coi khối lượng mol của $^{27}_{13}\\mathrm{Al}$ (tính theo g/mol) bằng số khối của nó; lấy $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số proton có trong 0,27 g $^{27}_{13}\\mathrm{Al}$ là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân $N = \\dfrac{m}{M}N_A$; mỗi hạt nhân Al có $Z = 13$ proton.</p><p class=\"text-base leading-relaxed my-2\">$N = \\dfrac{0{,}27}{27}\\cdot 6{,}02\\cdot10^{23} = 6{,}02\\cdot10^{21}$ hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">$N_p = 13\\cdot 6{,}02\\cdot10^{21} \\approx 7{,}826\\cdot10^{22}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là số hạt nhân, quên nhân 13; B nhân với số neutron $27 - 13 = 14$; D nhân với số nucleon 27.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Đây là số hạt nhân, quên nhân với 13 proton mỗi hạt nhân.",
     "B": "Nhân với số neutron 14 thay vì số proton 13.",
@@ -135,14 +145,20 @@
   ],
   "ly_do": "Nhiễu \"2MN_A\" bịa; lời giải mở bằng \"Chọn đáp án A\". Thay D bằng lỗi đổi M sang kg/mol trong khi đề hỏi theo gam.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 0,
    "options": [
     "$m=\\dfrac{M}{N_A}$.",
     "$m=MN_A$.",
     "$m=\\dfrac{N_A}{M}$.",
     "$m=\\dfrac{M}{1000N_A}$."
    ],
-   "answer": 0,
+   "question": "Cho khối lượng mol của một chất khí là  $M (g/mol).$  Khối lượng của một phân tử khí đó theo đơn vị gam, có công thức là",
+   "difficulty": "de",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một mol có khối lượng $M$ (g) và chứa $N_A$ phân tử, nên khối lượng một phân tử là $m = \\dfrac{M}{N_A}$ (g).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, C nhân hoặc đảo tỉ số; D đổi $M$ sang kg/mol nên ra khối lượng theo kg, không phải theo gam.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "B": "Nhân thay vì chia cho N_A.",
     "C": "Đảo tỉ số M/N_A.",
@@ -335,7 +351,11 @@
   ],
   "ly_do": "Không có bối cảnh, ba ý Đúng là công thức trùng nhau (c suy trực tiếp từ a). Cho bối cảnh mẫu khí, ý b thành lỗi đảo tỉ số m/M.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Mol, số Avogadro và lượng chất khí",
    "question": "<p class=\"text-base leading-relaxed my-2\">Một mẫu khí có khối lượng $m$, khối lượng mol $M$, chứa $N$ phân tử; $N_A$ là số Avogadro.</p>",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "Lượng chất của mẫu là $n = \\dfrac{N}{N_A}$.",
@@ -355,6 +375,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Một mol có $N_A$ phân tử nên $n = \\dfrac{N}{N_A}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $n = \\dfrac{m}{M}$ chứ không phải $\\dfrac{M}{m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N = nN_A = \\dfrac{m}{M}N_A$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ở điều kiện tiêu chuẩn thể tích mol của chất khí là 22,4 lít, không phải 22,4 m$^3$.</p>",
+   "theorySection": 3,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Đảo tỉ số khối lượng và khối lượng mol.",
     "3": "Nhầm đơn vị lít với m³."
@@ -369,6 +391,11 @@
   ],
   "ly_do": "Ba ý Đúng một ý Sai; đổi ý b thành lỗi chia thay vì nhân (2 mol → 11,2 lít) để có 2 đúng 2 sai.",
   "moi": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "question": "Với $N_A \\approx 6{,}02\\cdot10^{23}$ mol$^{-1}$ và thể tích mol 22,4 lít, nhận định nào sau đây đúng hay sai?",
+   "difficulty": "trung-binh",
    "statements": [
     {
      "text": "1 mol chất chứa khoảng $6{,}02\\cdot10^{23}$ phân tử.",
@@ -388,6 +415,8 @@
     }
    ],
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một mol chứa $N_A \\approx 6{,}02\\cdot10^{23}$ hạt; ở điều kiện tiêu chuẩn một mol khí chiếm 22,4 lít.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Số phân tử trong 1 mol là $N_A \\approx 6{,}02\\cdot10^{23}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $V = n\\cdot 22{,}4 = 2\\cdot 22{,}4 = 44{,}8$ lít chứ không phải 11,2 lít.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $n = \\dfrac{N}{N_A} = \\dfrac{12{,}04\\cdot10^{23}}{6{,}02\\cdot10^{23}} = 2$ mol.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N = nN_A = 0{,}5\\cdot 6{,}02\\cdot10^{23} = 3{,}01\\cdot10^{23}$ phân tử chứ không phải $12{,}04\\cdot10^{23}$.</p>",
+   "theorySection": 3,
+   "difficultySource": "ai",
    "distractorNotes": {
     "1": "Chia 22,4 cho 2 thay vì nhân với 2.",
     "3": "Chia N_A cho 0,5 thay vì nhân."
@@ -422,15 +451,20 @@
   ],
   "ly_do": "Nhiễu 1,7·10²⁴, 1,7·10²⁷ không ứng lỗi nào; lời giải chưa có \"Sai vì\"; thay bằng lỗi quên đổi lít, quên đổi °C sang K.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một lốp ô tô có thể tích 25 lít chứa không khí (coi là khí lí tưởng) ở nhiệt độ 27 °C và áp suất $2{,}5\\cdot10^{5}$ Pa. Lấy $R = 8{,}31$ J/(mol·K), $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số phân tử không khí trong lốp là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 2,
    "options": [
     "$1{,}68\\cdot10^{25}$.",
     "$1{,}51\\cdot10^{27}$.",
     "$1{,}51\\cdot10^{24}$.",
     "$1{,}68\\cdot10^{28}$."
    ],
-   "answer": 2,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một lốp ô tô có thể tích 25 lít chứa không khí (coi là khí lí tưởng) ở nhiệt độ 27 °C và áp suất $2{,}5\\cdot10^{5}$ Pa. Lấy $R = 8{,}31$ J/(mol·K), $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số phân tử không khí trong lốp là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng: $pV = nRT$ cho số mol, rồi $N = nN_A$; $V$ đổi ra m$^3$, $T$ đổi ra K.</p><p class=\"text-base leading-relaxed my-2\">$n = \\dfrac{pV}{RT} = \\dfrac{2{,}5\\cdot10^{5}\\cdot 25\\cdot10^{-3}}{8{,}31\\cdot 300} \\approx 2{,}51$ mol.</p><p class=\"text-base leading-relaxed my-2\">$N = nN_A = 2{,}51\\cdot 6{,}02\\cdot10^{23} \\approx 1{,}51\\cdot10^{24}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B lấy $V = 25$ m$^3$ (quên đổi lít); A lấy $T = 27$ (quên đổi sang K); D mắc cả hai lỗi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng T = 27 thay vì 300 K.",
     "B": "Dùng V = 25 m³, quên đổi 25 lít = 0,025 m³.",
@@ -447,15 +481,20 @@
   ],
   "ly_do": "Nhiễu 4,6·10¹¹, 2,4·10², 2,2·10² là số bịa; đề ghi \"xấp xi\", số trong $…$ hiện \"9, 0\". Thay bằng lỗi quên đổi cm³, đổi cm³ như lít, quên đổi °C sang K.",
   "moi": {
-   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy hút chân không làm giảm áp suất khí nitrogen trong bình kín tới $9{,}0\\cdot10^{-10}$ Pa ở nhiệt độ 27 °C. Lấy $R = 8{,}31$ J/(mol·K), $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số phân tử khí trong thể tích 1,0 cm$^3$ xấp xỉ là</p>",
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Mol, số Avogadro và lượng chất khí",
+   "answer": 3,
    "options": [
     "$2{,}17\\cdot10^{11}$ phân tử.",
     "$2{,}41\\cdot10^{6}$ phân tử.",
     "$2{,}17\\cdot10^{8}$ phân tử.",
     "$2{,}17\\cdot10^{5}$ phân tử."
    ],
-   "answer": 3,
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy hút chân không làm giảm áp suất khí nitrogen trong bình kín tới $9{,}0\\cdot10^{-10}$ Pa ở nhiệt độ 27 °C. Lấy $R = 8{,}31$ J/(mol·K), $N_A = 6{,}02\\cdot10^{23}\\ \\mathrm{mol^{-1}}$. Số phân tử khí trong thể tích 1,0 cm$^3$ xấp xỉ là</p>",
+   "difficulty": "trung-binh",
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi khí là khí lí tưởng: $n = \\dfrac{pV}{RT}$, $N = nN_A$; $V = 1{,}0$ cm$^3$ $= 1{,}0\\cdot10^{-6}$ m$^3$, $T = 300$ K.</p><p class=\"text-base leading-relaxed my-2\">$n = \\dfrac{9{,}0\\cdot10^{-10}\\cdot 1{,}0\\cdot10^{-6}}{8{,}31\\cdot 300} \\approx 3{,}61\\cdot10^{-19}$ mol.</p><p class=\"text-base leading-relaxed my-2\">$N = 3{,}61\\cdot10^{-19}\\cdot 6{,}02\\cdot10^{23} \\approx 2{,}17\\cdot10^{5}$ phân tử.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy $V = 1$ m$^3$ (quên đổi cm$^3$); C đổi 1 cm$^3$ $= 10^{-3}$ m$^3$ (nhầm với lít); B lấy $T = 27$ (quên đổi sang K).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
    "distractorNotes": {
     "A": "Quên đổi 1 cm³ sang 10⁻⁶ m³.",
     "B": "Dùng T = 27 thay vì 300 K.",
