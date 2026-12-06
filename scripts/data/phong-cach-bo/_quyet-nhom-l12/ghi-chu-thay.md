@@ -7,3 +7,5 @@
 - kc-18 đạt nhưng đổi khoá Đ/S do viết lại phát biểu: 584232, 1549981, 5694, 735951, 5601, 454241, 464097, 456674
 - kc-17: 673668 ảnh watermark thukhoadaihoc.vn nằm trước ý d (dễ hiểu nhầm)
 - LINT trước khi ghi: ký tự điều khiển trong moi ( 	   do JSON nuốt ightarrow 	imes rac eta) — gặp ở 386112
+- Quét kc-01..20: 23 câu moi có /	// (456238,673477,673176,672794,673721,1480284,637532,1479167,585084,628982,671636,1481753,672930,457584,457594,564360,567597,673149,673083,673148,568397,673095,386112) → khi ráp: đổi lại thành \r… ; dò thêm 
+ trước eq|u|abla|ot|e|i trong $…$
