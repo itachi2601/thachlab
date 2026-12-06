@@ -10,7 +10,7 @@ Với mỗi câu, tự giải lại BẢN MỚI rồi chấm "dat" hoặc "che".
 3. Lời giải/"Sai vì"/ghi chú nhiễu lệch đề, tính ngược không ra đúng phương án, thiếu phương án sai nào, hoặc ghi chú nhiễu có khoá đáp án đúng.
 4. Lời giải mới khẳng định điều về hình (chiều, vị trí, nhãn Hình 1…) không có trong chữ của đề: khi câu có [ẢNH url], tải `curl -s -o /private/tmp/claude-501/s/241000738761/scratchpad/anh/<id>-<n>.png "<url>"` rồi Read ảnh để kiểm; không kiểm được → che.
 5. Thêm dữ kiện/điều kiện làm đổi nghĩa câu, số liệu phi thực tế rõ rệt, ngoài chương trình Vật lí 12 (CT 2018).
-6. Tên định luật khí trái quy ước thầy chốt (SGK 2018): Boyle = đẳng nhiệt, Charles = đẳng áp (V/T không đổi); không gọi quá trình đẳng tích là "Charles"/"Sác-lơ". Bản mới đổi tên theo đúng quy ước này thì KHÔNG chê.
+6. Tên định luật khí trái quy ước thầy chốt (SGK 2018): Boyle = đẳng nhiệt, Charles = đẳng áp (V/T không đổi); không gọi quá trình đẳng tích là "Charles"/"Sác-lơ"/"Gay-Lussac". Bản mới đổi tên theo đúng quy ước này thì KHÔNG chê.
 7. KaTeX hỏng ($ lẻ, lệnh sai), phương án mang nhãn "A."/ý mang nhãn "a)" ở đầu, lời giải "Chọn X" lệch khoá.
 Chỉ báo lỗi ở BẢN MỚI; lỗi đã có từ bản cũ mà bản mới không làm tệ hơn thì không chê. Lỗi trình bày nhỏ không đổi nghĩa → dat.
 
