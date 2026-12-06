@@ -75,11 +75,32 @@
  },
  {
   "id": 573608,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Ý c (\"phân rã β⁺ có sự biến đổi một proton thành neutron\") thực ra ĐÚNG (p → n + e⁺ + ν) nhưng ngân hàng ghi Sai; lời giải chỉ nói F biến thành O, không bác được. Các ý a (Sai), b (Đúng), d (2^(−150/110) ≈ 38,9% ≠ 35% → Sai) khớp. Ý c, d còn chữ thô \"(_9^18)F\"."
+  "ly_do": "Ý c (\"phân rã β⁺ có sự biến đổi một proton thành neutron\") thực ra ĐÚNG (p → n + e⁺ + ν) nhưng ngân hàng ghi Sai; lời giải chỉ nói F biến thành O, không bác được. Các ý a (Sai), b (Đúng), d (2^(−150/110) ≈ 38,9% ≠ 35% → Sai) khớp. Ý c, d còn chữ thô \"(_9^18)F\". · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Mỗi hạt nhân thuộc đồng vị  ${}_9^{18}F$  có 9 nucleon.",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân con sinh ra trong quá trình phóng xạ là  ${}_8^{18}O$ .",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình phân rã của một hạt nhân ${}_9^{18}F$ đã có sự biến đổi một proton thành neutron.",
+     "answer": true
+    },
+    {
+     "text": "Trước khi chụp ảnh PET, bệnh nhân được tiêm liều lượng FDG thích hợp, tùy theo cân nặng của mỗi người. Giả sử bệnh nhân được tiêm một liều lượng FDG xác định, sau thời gian 150 phút liều lượng ${}_9^{18}F$ giảm còn lại 35% so với lúc đầu.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. ${}_9^{18}F$ có 18 nucleon (9 proton, 9 neutron).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_9^{18}F \\to {}_{+1}^{0}e + {}_8^{18}O$ (kèm neutrino).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Trong phân rã $\\beta^+$, một proton trong hạt nhân biến thành neutron: $p \\to n + e^+ + \\nu$; vì vậy Z giảm 1 (từ 9 xuống 8), A không đổi.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $T = \\dfrac{11}{6}\\ \\text{h} = 110$ phút; $\\dfrac{N}{N_0} = 2^{-\\frac{150}{110}} \\approx 0,389 = 38,9\\%$, không phải 35%.</p>"
+  }
  },
  {
   "id": 578130,
@@ -134,12 +155,34 @@
  },
  {
   "id": 598410,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8",
    "B12"
   ],
-  "ly_do": "Ý c: tính lại m = HTA/(N_A ln2) ≈ 1,03.10⁻² g = 10,3 mg (lời giải ghi 0,84 mg là sai số học), Sai vẫn đúng nhưng lời giải sai; ý d (Đúng) dựa giả thiết P = e²/R với điện trở ngoài không đổi mà đề không nêu → mơ hồ; \"khối lượng mol A = 3 g\" sai đơn vị. Thầy quyết sửa hay ẩn."
+  "ly_do": "Ý c: tính lại m = HTA/(N_A ln2) ≈ 1,03.10⁻² g = 10,3 mg (lời giải ghi 0,84 mg là sai số học), Sai vẫn đúng nhưng lời giải sai; ý d (Đúng) dựa giả thiết P = e²/R với điện trở ngoài không đổi mà đề không nêu → mơ hồ; \"khối lượng mol A = 3 g\" sai đơn vị. Thầy quyết sửa hay ẩn. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Hình bên mô tả một viên pin NanoTritium vừa mới sản xuất, là một loại pin hạt nhân tạo ra dòng điện từ các hạt beta phát ra từ nguồn phóng xạ Tritium. Tritium  ${}_1^3T$  là một đồng vị phóng xạ của hidro, mỗi hạt  ${}_1^3T$  phát ra một hạt electron và biến đổi thành một hạt  $X$  với chu kì bán rã 12,3 năm. Pin  có công suất cực thấp, tuổi thọ rất cao do City Labs phát triển, thường được sử dụng cho các nhiệm vụ đòi hỏi yêu cầu cao như thiết bị y tế đặc biệt hoặc các chuyến du hành vũ trụ dài ngày,... Suất điện động của pin tỉ lệ thuận với độ phóng xạ. Lấy  $1 Ci=3,7.{10}^{10} Bq$ , khối lượng mol của Tritium là  $A=3 g/mol$  và một năm có 365 ngày $.$  Chỉ ra câu đúng, câu sai trong các câu sau.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045655309-hinh-4.webp\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Mỗi hạt  ${}_1^3T$  có 1 proton và 3 neutron.",
+     "answer": false
+    },
+    {
+     "text": "Hạt  $X$  là hạt  ${}_2^3{He}$ .",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng tối thiểu của đồng vị phóng xạ  ${}_1^3T$  được cho vào pin là  $8,4 mg$ .",
+     "answer": false
+    },
+    {
+     "text": "Công suất của pin giảm đi 2 lần so với lúc pin vừa mới được sản xuất sau thời gian 6,15 năm.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. ${}_1^3T$ có 1 proton và $3 - 1 = 2$ neutron.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. ${}_1^3T \\to {}_{-1}^{0}e + {}_2^3He$ (bảo toàn số khối và điện tích).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trên pin ghi độ phóng xạ cực đại $H = 100\\ \\text{Ci} = 3,7\\cdot 10^{12}\\ \\text{Bq}$. $m = \\dfrac{H}{\\lambda N_A}A = \\dfrac{HT}{N_A\\ln 2}A = \\dfrac{3,7\\cdot 10^{12}\\cdot 12,3\\cdot 365\\cdot 86400}{6,02\\cdot 10^{23}\\cdot 0,693}\\cdot 3 \\approx 1,03\\cdot 10^{-2}\\ \\text{g} \\approx 10,3\\ \\text{mg}$, không phải 8,4 mg.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Suất điện động $e \\sim H$, với cùng mạch ngoài $P = \\dfrac{e^2}{R} \\sim H^2$. Công suất giảm 2 lần khi $H$ giảm $\\sqrt{2}$ lần: $2^{-\\frac{t}{T}} = \\dfrac{1}{\\sqrt{2}} \\Rightarrow t = \\dfrac{T}{2} = 6,15$ năm.</p>"
+  }
  },
  {
   "id": 601541,

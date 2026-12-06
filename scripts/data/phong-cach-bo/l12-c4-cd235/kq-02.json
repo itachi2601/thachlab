@@ -212,12 +212,33 @@
  },
  {
   "id": 593666,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8",
    "B12"
   ],
-  "ly_do": "Ý c ghi Đúng \"e_AB = ωBL²cos(ωt+π)\" nhưng chính lời giải ra e = ωBL²cos(ωt+π/2) cho cả khung (cạnh AB chỉ bằng nửa); đáp án ý c lệch, cần thầy quyết."
+  "ly_do": "Ý c ghi Đúng \"e_AB = ωBL²cos(ωt+π)\" nhưng chính lời giải ra e = ωBL²cos(ωt+π/2) cho cả khung (cạnh AB chỉ bằng nửa); đáp án ý c lệch, cần thầy quyết. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "statements": [
+    {
+     "text": "Trong hình vẽ, chiều của các đường sức từ là chiều từ phải sang trái.",
+     "answer": false
+    },
+    {
+     "text": "Chiều quay của khung dây được thể hiện ở hình vẽ. Chiều dòng điện chạy trong cạnh CD là chiều từ D đến C.",
+     "answer": true
+    },
+    {
+     "text": "Nếu khung dây quay với tốc độ góc không đổi ω, chọn t = 0 tại thời điểm pháp tuyến của mặt phẳng khung dây cùng phương, ngược chiều với các đường sức từ. Suất điện động cảm ứng do cạnh AB tạo ra tại thời điểm t là e = ωBL2cos(ωt + π).",
+     "answer": false
+    },
+    {
+     "text": "Giả sử thay đổi bộ tích trữ năng lượng bằng điện trở R và tốc độ quay của khung trong vòng quay đầu tiên không đổi và bằng ꞷ0, nhiệt lượng tỏa ra trên R bằng 50% độ giảm động năng của xe. Sau một vòng quay đầu tiên của khung, động năng của xe giảm một lượng bằng  $\\frac{\\pi \\omega_0B^2L^4}{R}$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đường sức từ đi ra từ cực N, vào cực S nên có chiều từ trái sang phải.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Lúc đầu mặt khung song song với đường sức, $\\Phi=0$; khung quay theo chiều trên hình làm từ thông tăng, $\\vec B_{cư}$ hướng sang trái, áp dụng quy tắc nắm tay phải được dòng điện trong cạnh CD đi từ D đến C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\Phi=BL^2\\cos(\\omega t+\\pi)$ nên suất điện động của cả khung $e=-\\Phi'=\\omega BL^2\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$. Cạnh AB chỉ tạo một nửa: $e_{AB}=\\dfrac{\\omega BL^2}{2}\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$, khác cả biên độ lẫn pha so với $\\omega BL^2\\cos(\\omega t+\\pi)$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Suất điện động hiệu dụng $E=\\dfrac{\\omega_0BL^2}{\\sqrt2}$; nhiệt lượng trong một vòng $Q=\\dfrac{E^2}{R}\\cdot\\dfrac{2\\pi}{\\omega_0}=\\dfrac{\\pi\\omega_0B^2L^4}{R}$. Vì $Q=50\\%\\,\\Delta W_đ$ nên $\\Delta W_đ=\\dfrac{2\\pi\\omega_0B^2L^4}{R}$, không phải $\\dfrac{\\pi\\omega_0B^2L^4}{R}$.</p>"
+  }
  },
  {
   "id": 596507,

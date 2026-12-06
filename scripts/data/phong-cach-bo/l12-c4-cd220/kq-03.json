@@ -60,11 +60,15 @@
  },
  {
   "id": 575037,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B10"
   ],
-  "ly_do": "Đã đọc hình: các điểm i = 0 ghi 1,0; 2,0; 3,0 ms nên T = 2 ms và lần đổi chiều đầu (từ −I0/2 lên 0) là T/12 ≈ 0,17 ms (làm tròn 0,2); đáp số 1,7 lại dùng T = 20 ms — hình hoặc đáp số sai."
+  "ly_do": "Đã đọc hình: các điểm i = 0 ghi 1,0; 2,0; 3,0 ms nên T = 2 ms và lần đổi chiều đầu (từ −I0/2 lên 0) là T/12 ≈ 0,17 ms (làm tròn 0,2); đáp số 1,7 lại dùng T = 20 ms — hình hoặc đáp số sai. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "answer": "0,2",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện đổi chiều khi $i=0$. Từ đồ thị, hai lần liên tiếp $i=0$ cách nhau $1,0$ ms nên $\\dfrac{T}{2}=1,0$ ms, $T=2,0$ ms.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $i=-1$ A $=-\\dfrac{I_0}{2}$ và đang tăng. Từ $i=-\\dfrac{I_0}{2}$ đến $i=0$ góc quay trên vòng tròn lượng giác là $\\dfrac{\\pi}{6}$, nên $t=\\dfrac{T}{12}=\\dfrac{2,0}{12}\\approx 0,17$ ms, làm tròn $0,2$ ms.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lấy $T=20$ ms sẽ ra $1,7$ ms, không khớp các mốc thời gian ghi trên đồ thị.</p>"
+  }
  },
  {
   "id": 579735,

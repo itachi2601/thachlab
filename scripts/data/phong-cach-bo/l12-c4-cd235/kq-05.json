@@ -27,11 +27,33 @@
  },
  {
   "id": 1481732,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B8"
   ],
-  "ly_do": "Khoá ý a) có vẻ sai: thanh MN đi xuống (từ AB tới CD), B hướng vào → theo bàn tay phải dòng trong thanh từ M đến N (chính lời giải cũng kết luận \"M → N\" mà vẫn ghi \"a) đúng\"); nếu sửa a) thành Sai thì hết lỗi 4 ý cùng Đúng. Đề còn chữ thừa \"ABCD AB\", \"Khung MN dây\". b, c, d tính lại đúng (1,5 V; 1,25 V; 1,25 A)."
+  "ly_do": "Khoá ý a) có vẻ sai: thanh MN đi xuống (từ AB tới CD), B hướng vào → theo bàn tay phải dòng trong thanh từ M đến N (chính lời giải cũng kết luận \"M → N\" mà vẫn ghi \"a) đúng\"); nếu sửa a) thành Sai thì hết lỗi 4 ý cùng Đúng. Đề còn chữ thừa \"ABCD AB\", \"Khung MN dây\". b, c, d tính lại đúng (1,5 V; 1,25 V; 1,25 A). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "Một thanh dây dẫn MN trượt trên khung dây kim loại kín hình chữ nhật ABCD đặt trong từ trường đều có độ lớn cảm ứng từ B = 0,5 T được mô tả như hình vẽ. Khung dây có tiết diện đều, đồng chất và có điện trở RABCD = 4,0 Ω. Thanh MN trượt đều với tốc độ 15,0 m/s sao cho M tiếp xúc với cạnh AD, N tiếp xúc với cạnh BC và MN song song với AB. Biết điện trở của thanh MN là RMN = 0,2 Ω, MN = AB = CD = 20 cm. Thanh MN chuyển động từ AB tới CD.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224541483-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:130.5px;height:auto\" />",
+   "statements": [
+    {
+     "text": "Dòng điện qua thanh MN có chiều từ N đến M.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động cảm ứng trong thanh khi nó chuyển động là 1,5 V.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm mà MA = MD thì hiệu điện thế giữa hai đầu thanh MN có độ lớn 1,25 V.",
+     "answer": true
+    },
+    {
+     "text": "Cường độ dòng điện cực tiểu trong mạch là 1,25 A.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $\\vec B$ hướng vào trong, thanh chuyển động xuống (từ AB tới CD). Theo quy tắc bàn tay phải, dòng điện cảm ứng trong thanh có chiều từ M đến N, không phải từ N đến M.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $e=Blv=0,5\\cdot 0,2\\cdot 15=1,5$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khi MA = MD, hai nhánh của khung (phía trên và phía dưới thanh) mỗi nhánh $2\\ \\Omega$, mắc song song: $R_N=1\\ \\Omega$. $I=\\dfrac{e}{R_N+r}=\\dfrac{1,5}{1+0,2}=1,25$ A, hiệu điện thế giữa hai đầu thanh có độ lớn $U=IR_N=1,25$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Gọi điện trở nhánh trên là $x$ thì $R_N=\\dfrac{x(4-x)}{4}$, lớn nhất bằng $1\\ \\Omega$ khi $x=2\\ \\Omega$. Khi đó $I$ nhỏ nhất: $I_{min}=\\dfrac{1,5}{1+0,2}=1,25$ A.</p>"
+  }
  },
  {
   "id": 1481859,

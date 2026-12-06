@@ -53,15 +53,24 @@
  },
  {
   "id": 4145,
-  "ghiChu": "HỎI THẦY · B7, B10 · Tự tính với $N_A=6{,}02\\cdot10^{23}$ như đề cho: $P=0{,}3\\cdot\\frac{2461}{0{,}235}\\cdot6{,}02\\cdot10^{23}\\cdot3{,}2\\cdot10^{-11}/31\\,536\\,000\\approx1919{,}1$ MW, gần phương án A (1919) hơn đáp án B (1920); 1920 chỉ ra khi lấy 6,023. Bốn phương án cách nhau 1 MW nên nhiễu không phải lỗi tính — đề nghị ẩn hoặc viết lại phương án."
- },
- {
-  "id": 4146,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng số liệu và đáp số với câu trả lời ngắn #4181 (tàu ngầm 160 kW, 0,5 kg, 20%, 593 ngày) — giữ #4181; bản này còn nhiễu 544/421/354 bịa."
- },
- {
-  "id": 4150,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng số liệu và đáp số với câu trả lời ngắn #4189 (Mặt Trời 3,8·10^26 W, 200 triệu tấn He, 34%) — giữ #4189; bản này nhiễu 32/33/35% bịa."
+  "ghiChu": "VIẾT LẠI · B7, B10 · Tự tính với $N_A=6{,}02\\cdot10^{23}$ như đề cho: $P=0{,}3\\cdot\\frac{2461}{0{,}235}\\cdot6{,}02\\cdot10^{23}\\cdot3{,}2\\cdot10^{-11}/31\\,536\\,000\\approx1919{,}1$ MW, gần phương án A (1919) hơn đáp án B (1920); 1920 chỉ ra khi lấy 6,023. Bốn phương án cách nhau 1 MW nên nhiễu không phải lỗi tính — đề nghị ẩn hoặc viết lại phương án. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 0,
+   "options": [
+    "1919 MW.",
+    "1920 MW.",
+    "1921 MW.",
+    "1922 MW."
+   ],
+   "question": "<p>Một nhà máy điện hạt nhân dùng năng lượng phân hạch của hạt nhân $_{92}^{235}U$ với hiệu suất $30\\%$. Trung bình mỗi hạt $_{92}^{235}U$ phân hạch toả ra năng lượng 200 MeV. Trong 365 ngày hoạt động nhà máy tiêu thụ một khối lượng $_{92}^{235}U$ nguyên chất là 2461 kg. Cho biết Avogadro $N_{A}=6,02.10^{23} mol^{-1}.$ Công suất phát điện của nhà máy là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số hạt nhân ${}^{235}U$ phân hạch trong 365 ngày: $N = \\dfrac{2461}{0,235}\\cdot 6,02\\cdot 10^{23} \\approx 6,304\\cdot 10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch: $E = N\\cdot 200\\cdot 1,6\\cdot 10^{-13} \\approx 2,0174\\cdot 10^{17}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất phát điện: $P = \\dfrac{HE}{t} = \\dfrac{0,3\\cdot 2,0174\\cdot 10^{17}}{365\\cdot 86400} \\approx 1,9191\\cdot 10^{9}\\ \\text{W} \\approx 1919\\ \\text{MW}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: 1920 MW chỉ ra khi lấy $N_A = 6,023\\cdot 10^{23}$, khác số liệu đề cho.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: lớn hơn kết quả tính được.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 4162,
@@ -73,15 +82,65 @@
  },
  {
   "id": 4175,
-  "ghiChu": "HỎI THẦY · B8 · Ý b ghi Đúng nhưng vế đầu “một phản ứng nhiệt hạch toả nhiều hơn một phân hạch” sai (2,23 MeV < 200 MeV); phản ứng 2 (H + n → D) là bắt neutron, không phải nhiệt hạch như lời giải ý a nói."
+  "ghiChu": "VIẾT LẠI · B8 · Ý b ghi Đúng nhưng vế đầu “một phản ứng nhiệt hạch toả nhiều hơn một phân hạch” sai (2,23 MeV < 200 MeV); phản ứng 2 (H + n → D) là bắt neutron, không phải nhiệt hạch như lời giải ý a nói. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "question": "<p>Xét lần lượt hai phản ứng sau Phản ứng 1: $_{92}^{235}U+_{0}^{1}n\\to _{60}^{143}Nd+_{40}^{143}Zr+3_{0}^{1}n+8_{-1}^{0}e+8\\left⟨ v \\right⟩+200 MeV.$ Khối lượng của $_{92}^{235}U$ sử dụng trong phản ứng 1 là 100 gam. Phản ứng 2: $_{1}^{1}H+_{0}^{1}n\\to _{1}^{2}D+2,23 MeV.$ Khối lượng của $_{1}^{2}D$ tạo thành từ phản ứng 2 là 100 gam. Biết số Avogadro là $N_{A}=6,02.10^{23}mol^{-1}.$ Coi khối lượng mol gần bằng số khối của hạt nhân.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Phản ứng 1 thuộc loại phản ứng nhiệt hạch và năng lượng tỏa ra trong một phản ứng là $200 MeV.$ Phản ứng 2 thuộc loại phản ứng nhiệt hạch và năng lượng tỏa ra trong một phản ứng là $2,23 MeV.$",
+     "answer": false
+    },
+    {
+     "text": "Xét về năng lượng tỏa ra của một phản ứng thì phản ứng nhiệt hạch có giá trị lớn hơn phản ứng phân hạch. Nhưng xét về tổng khối lượng tham gia phản ứng thì phản ứng nhiệt hạch tỏa năng lượng lớn hơn.",
+     "answer": false
+    },
+    {
+     "text": "Năng lượng tỏa ra của phản ứng 1 khi sử dụng hết 100 gam $_{92}^{235}U$ là $5,12.10^{25} MeV$ (kết quả lấy 3 chữ số có nghĩa).",
+     "answer": true
+    },
+    {
+     "text": "Tổng năng lượng toả ra ở phản ứng 2 lớn gấp 1,51 lần tổng năng lượng toả ra ở phản ứng 1.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Phản ứng 1 là phản ứng phân hạch (hạt nhân nặng ${}^{235}U$ vỡ thành hai hạt nhân trung bình), không phải nhiệt hạch.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Xét một phản ứng: phản ứng 2 chỉ toả $2,23\\ \\text{MeV}$, nhỏ hơn nhiều so với $200\\ \\text{MeV}$ của một phân hạch, nên vế đầu sai.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $N_1 = \\dfrac{100}{235}\\cdot 6,02\\cdot 10^{23} \\approx 2,56\\cdot 10^{23}$ phản ứng, $E_1 = 2,56\\cdot 10^{23}\\cdot 200 \\approx 5,12\\cdot 10^{25}\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $N_2 = \\dfrac{100}{2}\\cdot 6,02\\cdot 10^{23} = 3,01\\cdot 10^{25}$ phản ứng, $E_2 = 3,01\\cdot 10^{25}\\cdot 2,23 \\approx 6,71\\cdot 10^{25}\\ \\text{MeV}$; $\\dfrac{E_2}{E_1} = \\dfrac{6,71}{5,12} \\approx 1,31$, không phải 1,51.</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 4182,
-  "ghiChu": "HỎI THẦY · B10, B11 · Đề không cho hệ số đổi amu → MeV: lấy 931 thì Δm = 0,2313 u → 215,34 MeV → 1918,7 ≈ 1919 kg (đáp án), lấy 931,5 (SGK) thì 1919,8 ≈ 1920 kg; cần bổ sung hằng số hoặc đổi đáp số."
+  "ghiChu": "VIẾT LẠI · B10, B11 · Đề không cho hệ số đổi amu → MeV: lấy 931 thì Δm = 0,2313 u → 215,34 MeV → 1918,7 ≈ 1919 kg (đáp án), lấy 931,5 (SGK) thì 1919,8 ≈ 1920 kg; cần bổ sung hằng số hoặc đổi đáp số. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "1919",
+   "question": "<p>$_{92}^{235}U + _{0}^{1} n\\to _{42}^{95}Mo + _{57}^{139}La + 2_{0}^{1} n + 7e^{-}$ là một phản ứng phân hạch của Uranium $^{235}U.$ Biết khối lượng hạt nhân $m_{U}=234,99 amu; m_{Mo}=94,88 amu, m_{La}=138,87 amu, m_{n}=1,0087 amu.$ Lấy $1 amu = 931 MeV/c^{2};\\ 1 MeV = 1,6.10^{-13} J;\\ N_{A}=6,02.10^{23} mol^{-1}.$ Cho năng suất tỏa nhiệt của xăng là $46⋅10^{6} J/kg.$ Khối lượng xăng cần dùng để có thể tỏa năng lượng tương đương 1 gam $^{235}U$ phân hạch là bao nhiêu kg? (kết quả làm tròn đến phần nguyên).</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra của một phân hạch (bỏ qua khối lượng electron): $\\Delta E = (m_U + m_n - m_{Mo} - m_{La} - 2m_n)c^2 = (235,9987 - 235,7674)\\cdot 931 = 0,2313\\cdot 931 \\approx 215,34\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt nhân trong 1 g ${}^{235}U$: $N = \\dfrac{1}{235}\\cdot 6,02\\cdot 10^{23} \\approx 2,5617\\cdot 10^{21}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra: $E = N\\Delta E \\approx 5,5164\\cdot 10^{23}\\ \\text{MeV} \\approx 8,826\\cdot 10^{10}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng xăng: $m = \\dfrac{E}{q} = \\dfrac{8,826\\cdot 10^{10}}{46\\cdot 10^{6}} \\approx 1919\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1919.</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 4184,
-  "ghiChu": "HỎI THẦY · B10 · Tự tính: ΔE ≈ 175,85 MeV; với $10^{12}$ hạt kích thích, số phân hạch sau 5 thế hệ là $31\\cdot10^{12}$ → E ≈ $5{,}45\\cdot10^{15}$ MeV, tức X = 545 chứ không phải 5,45; lời giải tự đổi thành $31\\cdot10^{10}$. Cần sửa số hạt ban đầu ($10^{10}$) hoặc đáp số."
+  "ghiChu": "VIẾT LẠI · B10 · Tự tính: ΔE ≈ 175,85 MeV; với $10^{12}$ hạt kích thích, số phân hạch sau 5 thế hệ là $31\\cdot10^{12}$ → E ≈ $5{,}45\\cdot10^{15}$ MeV, tức X = 545 chứ không phải 5,45; lời giải tự đổi thành $31\\cdot10^{10}$. Cần sửa số hạt ban đầu ($10^{10}$) hoặc đáp số. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "5,45",
+   "question": "<p>Biết hạt nhân $_{92}^{235}U$ có thể bị phân hạch theo phản ứng sau $_{0}^{1}n+ _{92}^{235}U \\to _{53}^{139}I + _{39}^{94}Y + 3_{0}^{1}n.$ Khối lượng của các hạt tham gia phản ứng $m_{U}=234,99332u,m_{n}=1,0087u, m_{I}=138,8970 amu,m_{Y}=93,89014 amu,1 amu⋅c^{2}=931,5MeV.$ Nếu có một lượng hạt nhân $_{92}^{235}U$ đủ nhiều, giả sử ban đầu ta kích thích cho $10^{12}$ hạt $_{92}^{235}U$ phân hạch theo phương trình trên và sau đó phản ứng dây chuyền xảy ra trong khối hạt nhân đó với hệ số nhân neutron là $k=2.$ Coi phản ứng không phóng xạ gamma. Năng lượng tỏa ra sau 5 phân hạch dây chuyền đầu tiên (kể cả phân hạch kích thích ban đầu) là $X.10^{15} MeV,$ giá trị của X là bao nhiêu? (kết quả làm tròn đến hai chữ số thập phân sau dấu phẩy).</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra của một phân hạch: $\\Delta E = (m_U + m_n - m_I - m_Y - 3m_n)c^2 = (236,00202 - 235,81324)\\cdot 931,5 \\approx 175,85\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Với $k = 2$, số phân hạch qua 5 thế hệ: $(1 + 2 + 4 + 8 + 16)\\cdot 10^{12} = 31\\cdot 10^{12} = 3,1\\cdot 10^{13}$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng toả ra: $E = 3,1\\cdot 10^{13}\\cdot 175,85 \\approx 5,45\\cdot 10^{15}\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Vậy $X = 5,45$.</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 383382,
@@ -108,10 +167,6 @@
     "D": "Chia cho η thay vì nhân; điện năng không thể lớn hơn năng lượng cung cấp."
    }
   }
- },
- {
-  "id": 415960,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý gần như từng phương án với câu Đ–S #397091 (khai thác qua lò có kiểm soát, phân hạch, giảm khí nhà kính) — giữ #397091; bản này phương án B dài hai câu, chữ “sai” chưa in đậm."
  },
  {
   "id": 426569,
@@ -151,11 +206,33 @@
  },
  {
   "id": 455069,
-  "ghiChu": "HỎI THẦY · B3, B10 · Đề lẫn đoạn dẫn NFC “câu 3 và câu 4” kèm ảnh máy POS không liên quan, “lò” không có bối cảnh, chưa cho c = 4200 J/(kg.K), D = 1000 kg/m³ (đáp số 0,42 đúng khi lấy hai số này); cần bỏ đoạn NFC và hình — agent không được bớt hình."
+  "ghiChu": "VIẾT LẠI · B3, B10 · Đề lẫn đoạn dẫn NFC “câu 3 và câu 4” kèm ảnh máy POS không liên quan, “lò” không có bối cảnh, chưa cho c = 4200 J/(kg.K), D = 1000 kg/m³ (đáp số 0,42 đúng khi lấy hai số này); cần bỏ đoạn NFC và hình — agent không được bớt hình. · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "0,42",
+   "question": "Khi lò phản ứng của một nhà máy điện hạt nhân hoạt động bình thường, nó tạo ra công suất nhiệt $P_0$ = 3,0 GW, trong đó $P_1$ = 1,0 GW được chuyển thành điện năng và phần còn lại bị thất thoát dưới dạng nhiệt năng, lượng nhiệt này cần được tản ra bằng nước của một con sông gần đó. Giả sử con sông có bề rộng trung bình là 250 m, độ sâu là 3 m và vận tốc dòng chảy là 1,5 m/s. Coi toàn bộ lượng nhiệt thất thoát của lò được hấp thụ hoàn toàn bởi khối lượng nước sông chảy qua hệ thống. Lấy nhiệt dung riêng của nước là 4200 J/(kg.K), khối lượng riêng của nước là 1000 kg/m<sup>3</sup>. Nhiệt độ của dòng nước này sau khi đi qua nhà máy tăng thêm bao nhiêu  $℃$  so với ban đầu? (Làm tròn kết quả đến chữ số hàng phần trăm)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng thất thoát trong 1 s: $Q = (P_0 - P_1)t = (3\\cdot 10^9 - 1\\cdot 10^9)\\cdot 1 = 2\\cdot 10^9\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước sông chảy qua trong 1 s: $m = D\\cdot S\\cdot v\\cdot t = 1000\\cdot 250\\cdot 3\\cdot 1,5\\cdot 1 = 1,125\\cdot 10^{6}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ: $\\Delta t = \\dfrac{Q}{mc} = \\dfrac{2\\cdot 10^9}{1,125\\cdot 10^6\\cdot 4200} \\approx 0,42\\ ^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,42.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 456480,
-  "ghiChu": "HỎI THẦY · B10, B11 · Tự tính m = 1400·10^6·31 536 000·235/(0,36·3,2·10^-11·6,02·10^23) ≈ 1496 kg (lời giải cũng ra 1496) nhưng đáp án ghi 1946; đề còn viết 1 MeV = 1,6.10^13 J (thiếu dấu trừ), không cho N_A, ảnh tháp làm mát chỉ trang trí."
+  "ghiChu": "VIẾT LẠI · B10, B11 · Tự tính m = 1400·10^6·31 536 000·235/(0,36·3,2·10^-11·6,02·10^23) ≈ 1496 kg (lời giải cũng ra 1496) nhưng đáp án ghi 1946; đề còn viết 1 MeV = 1,6.10^13 J (thiếu dấu trừ), không cho N_A, ảnh tháp làm mát chỉ trang trí. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "1496",
+   "question": "Một nhà máy điện hạt nhân sử dụng nhiên liệu là đồng vị phóng xạ 235U. Biết rằng mỗi phản ứng phân hạch của một hạt nhân 235U tỏa ra năng lượng 200 MeV. Hiệu suất chuyển hóa năng lượng hạt nhân thành điện năng của nhà máy là 36%. Công suất phát điện của nhà máy là 1400 MW. Khối lượng 235U mà nhà máy tiêu thụ trong 1 năm (coi nhà máy hoạt động liên tục với công suất không đổi) bằng bao nhiêu kilogam (kg)? (Làm tròn kết quả đến chữ số hàng đơn vị) Lấy 1 năm = 365 ngày; 1 MeV = 1,6.10<sup>−13</sup> J. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260242546-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng hạt nhân cần trong 1 năm: $Q = \\dfrac{P\\tau}{H} = \\dfrac{1400\\cdot 10^6\\cdot 365\\cdot 86400}{0,36} \\approx 1,2264\\cdot 10^{17}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch: $N = \\dfrac{Q}{200\\cdot 1,6\\cdot 10^{-13}} \\approx 3,8325\\cdot 10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng ${}^{235}U$: $m = \\dfrac{N}{N_A}M = \\dfrac{3,8325\\cdot 10^{27}}{6,02\\cdot 10^{23}}\\cdot 235 \\approx 1,496\\cdot 10^{6}\\ \\text{g} \\approx 1496\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1496.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 464102,
@@ -265,24 +342,23 @@
   }
  },
  {
-  "id": 668234,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #523777 (vai trò công nghiệp hạt nhân: năng lượng sạch, y học) — giữ #523777."
- },
- {
   "id": 668689,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Hỏi thành phần “khói” tháp tản nhiệt, không hình/bối cảnh; đáp án “hoàn toàn không độc hại nếu nước làm mát chất lượng” mơ hồ, nhiễu B “chủ yếu hơi nước” cũng có phần đúng."
  },
  {
-  "id": 669026,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #404364 (loại phản ứng khai thác trong nhà máy điện hạt nhân là phân hạch) — giữ #404364."
- },
- {
   "id": 672718,
-  "ghiChu": "HỎI THẦY · B12 · Tự giải: A_tp=2,1024·10^17 J ⇒ N=6,57·10^27 hạt ⇒ m=N·M/N_A≈2,56·10^6 g≈2,6 tấn; đáp án 46,4 do lời giải chia cho 235 thay vì nhân (ra 46,44 g, sai cả đơn vị). Cờ B1 là nhầm (chỉ '365 ngày')."
- },
- {
-  "id": 672911,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B8 · Câu lẻ thiếu bối cảnh lò SMART (không có công suất điện, lượng nước ngọt/ngày) nên không giải được; trùng ý với câu 1481794 (giữ lại, có đủ dữ kiện)."
+  "ghiChu": "VIẾT LẠI · B12 · Tự giải: A_tp=2,1024·10^17 J ⇒ N=6,57·10^27 hạt ⇒ m=N·M/N_A≈2,56·10^6 g≈2,6 tấn; đáp án 46,4 do lời giải chia cho 235 thay vì nhân (ra 46,44 g, sai cả đơn vị). Cờ B1 là nhầm (chỉ '365 ngày'). · 2026-12-06 giải lại: sửa · MÁY BÁO: mất/đổi hình",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "2,6",
+   "question": "Một nhà máy điện hạt nhân có công suất phát điện 2000 MW, dùng năng lượng phân hạch của hạt nhân  ${}_{92}^{235}U$  với hiệu suất 30%. Lấy mỗi năm có 365 ngày; mỗi phân hạch sinh ra năng lượng khoảng 200 MeV. Cho biết số Avogadro là NA = 6,02.10<sup>23</sup> (hạt/mol). Khối lượng  ${}_{92}^{235}U$  mà nhà máy điện hạt nhân tiêu thụ mỗi năm là bao nhiêu tấn (làm tròn một chữ số thập phân)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Năng lượng có ích trong một năm: $A_i = 2000\\cdot 10^6\\cdot 365\\cdot 86400 = 6,3072\\cdot 10^{16}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Hiệu suất 30%: $A_{tp} = \\dfrac{A_i}{0,3} = 2,1024\\cdot 10^{17}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt ${}_{92}^{235}U$ phân hạch: $N = \\dfrac{A_{tp}}{200\\cdot 1,6\\cdot 10^{-13}} = 6,57\\cdot 10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m = \\dfrac{N}{N_A}\\cdot 235 = \\dfrac{6,57\\cdot 10^{27}}{6,02\\cdot 10^{23}}\\cdot 235 \\approx 2,565\\cdot 10^{6}\\ \\text{g} \\approx 2,6$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,6.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 673395,
@@ -319,14 +395,6 @@
     "3": "4,6 tấn chỉ là khối lượng U-235; quên chia cho độ giàu 14,1% để ra khối lượng nhiên liệu."
    }
   }
- },
- {
-  "id": 735977,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý 'Phân hạch là…' với câu 1549443 (giữ lại, nhiễu hợp lý hơn); câu này có nhiễu D bịa 'hạt nhân nhẹ nung tới nhiệt độ phòng rồi vỡ ra'."
- },
- {
-  "id": 735978,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý 'điều kiện xảy ra nhiệt hạch' với câu 1550734 (giữ lại, 4 phương án cân, có distractorNotes); câu này đáp án D dài, chi tiết nhất."
  },
  {
   "id": 735982,
@@ -426,6 +494,21 @@
    "distractorNotes": {
     "2": "Năng lượng toả ra khoảng 173 MeV; 17,3 MeV là đặt sai dấu phẩy khi nhân với 931,5."
    }
+  }
+ },
+ {
+  "id": 1478811,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11 · Câu mở 'Khi lò hoạt động…, nó tạo ra' thiếu chủ thể (tách từ cụm câu), ký hiệu P0, P1 ngoài $…$, '℃' trong công thức; đáp số 0,42 giữ nguyên. · MÁY BÁO: KaTeX: m_n.c.\\Delta t^'=Q_{nhiệt}⟹\\Delta t^'=\\frac{Q_{nhiệt}}{m_n.c — KaTeX parse error: Expected group after '^' at position 15: m_n.c.\\Delta t^̲'=Q_",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "0,42",
+   "question": "Một lò phản ứng hạt nhân khi hoạt động bình thường tạo ra công suất nhiệt $\\mathcal{P}_0=3{,}0$ GW, trong đó $\\mathcal{P}_1=1{,}0$ GW được chuyển thành điện năng và phần còn lại bị thất thoát dưới dạng nhiệt năng, lượng nhiệt này cần được tản ra bằng nước của một con sông gần đó. Giả sử con sông có bề rộng trung bình là 250 m, độ sâu là 3 m và vận tốc dòng chảy là 1,5 m/s. Biết khối lượng riêng của nước là 1000 kg/m³, nhiệt dung riêng của nước là 4200 J/(kg.K). Coi toàn bộ lượng nhiệt thất thoát của lò được hấp thụ hoàn toàn bởi khối lượng nước sông chảy qua hệ thống. Nhiệt độ của dòng nước này sau khi đi qua nhà máy tăng thêm bao nhiêu °C so với ban đầu? (Làm tròn kết quả đến chữ số hàng phần trăm)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt năng mà lò phản ứng tỏa ra trong 1 giây:</p><p class=\"text-base leading-relaxed my-2\">$Q_{nhiệt}=P_{nhiệt}.t=\\left(P_0-P_1\\right).t=\\left({3.10}^9-{1.10}^9\\right)∙1={2.10}^9 J;$</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước sông chảy qua trong 1 giây:</p><p class=\"text-base leading-relaxed my-2\">$m_n=D.V_n=1000∙250∙3∙1,5∙1={1,125.10}^6 kg;$</p><p class=\"text-base leading-relaxed my-2\">Nhiệt độ của dòng nước này sau khi đi qua nhà máy tăng thêm:</p><p class=\"text-base leading-relaxed my-2\">$m_n.c.\\Delta t^'=Q_{nhiệt}⟹\\Delta t^'=\\frac{Q_{nhiệt}}{m_n.c}=\\frac{{2.10}^9}{{1,125.10}^6∙4200}\\approx 0,42℃.$</p>",
+   "difficultySource": "ai"
   }
  },
  {
@@ -732,9 +815,5 @@
     "D": "Coi mỗi hạt D là một phản ứng, quên mỗi phản ứng dùng 2 hạt D."
    }
   }
- },
- {
-  "id": 1552369,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý hoàn toàn với câu 1550745 (cùng bối cảnh, cùng 4 ý, chỉ đảo thứ tự); giữ 1550745 vì thứ tự ý từ nhận biết đến vận dụng."
  }
 ]

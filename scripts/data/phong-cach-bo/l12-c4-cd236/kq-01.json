@@ -118,12 +118,21 @@
  },
  {
   "id": 2086,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B11",
    "B10"
   ],
-  "ly_do": "Đề hỏi nhiệt lượng nhưng phương án ghi đơn vị W; tự tính Q = E²t/R = 7,405²·600/50 ≈ 658 J, không khớp đáp án 675; lời giải dựa 'câu trên'."
+  "ly_do": "Đề hỏi nhiệt lượng nhưng phương án ghi đơn vị W; tự tính Q = E²t/R = 7,405²·600/50 ≈ 658 J, không khớp đáp án 675; lời giải dựa 'câu trên'. · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "options": [
+    "3 J",
+    "658 J",
+    "92 J",
+    "120 J"
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\omega=2000\\cdot\\dfrac{2\\pi}{60}=\\dfrac{200\\pi}{3}$ rad/s; $E_0=NBS\\omega=500\\cdot 0,02\\cdot 50.10^{-4}\\cdot\\dfrac{200\\pi}{3}\\approx 10,47$ V.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng $I=\\dfrac{E_0}{R\\sqrt2}\\approx\\dfrac{10,47}{50\\sqrt2}\\approx 0,148$ A.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng trong $t=600$ s: $Q=I^2Rt=\\dfrac{E_0^2}{2R}t\\approx\\dfrac{10,47^2}{100}\\cdot 600\\approx 658$ J. Chọn B.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (3 J) bỏ nhân thời gian; C (92 J) và D (120 J) dùng sai cường độ dòng điện hoặc thời gian.</p>"
+  }
  },
  {
   "id": 2087,
@@ -337,11 +346,21 @@
  },
  {
   "id": 5124,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B3"
   ],
-  "ly_do": "Đề không nói khung quay; nếu khung quay đều thì dòng cực đại khi mặt phẳng khung SONG SONG đường sức (Φ = 0, |e| max), không phải vuông góc như đáp án và lời giải ('cosα = 1' là từ thông cực đại)."
+  "ly_do": "Đề không nói khung quay; nếu khung quay đều thì dòng cực đại khi mặt phẳng khung SONG SONG đường sức (Φ = 0, |e| max), không phải vuông góc như đáp án và lời giải ('cosα = 1' là từ thông cực đại). · 2026-12-06 giải lại: sửa",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một khung dây kín quay đều trong từ trường đều quanh trục vuông góc với đường sức từ. Cường độ dòng điện trong khung dây sẽ đạt giá trị lớn nhất khi mặt phẳng khung dây và đường sức từ trường</p>",
+   "answer": 2,
+   "distractorNotes": {
+    "A": "Góc $45^\\circ$ cho $|e|$ trung gian, chưa cực đại.",
+    "B": "Lẫn từ thông cực đại với suất điện động cực đại: khi mặt khung vuông góc đường sức thì $\\Phi$ cực đại nhưng $e=0$.",
+    "D": "Góc $30^\\circ$ cho $|e|$ trung gian, chưa cực đại."
+   },
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi khung quay đều, $\\Phi=NBS\\cos\\omega t$ và $e=-\\Phi'=\\omega NBS\\sin\\omega t$; dòng điện $i=\\dfrac{e}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$|e|$ (và $|i|$) cực đại khi $|\\sin\\omega t|=1$, tức $\\Phi=0$: pháp tuyến vuông góc với $\\vec B$, mặt phẳng khung song song với đường sức. Chọn C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B là vị trí từ thông cực đại, khi đó $e=0$ và dòng điện bằng 0; A và D cho giá trị trung gian.</p>"
+  }
  },
  {
   "id": 5125,

@@ -441,14 +441,13 @@
  },
  {
   "id": 417762,
-  "ket_luan": "hoi_thay",
+  "ket_luan": "viet_lai",
   "tieu_chi": [
    "B12"
   ],
-  "ly_do": "Đáp số 1,68 đúng (2/T_B = 4 − log₂7 ⇒ T_B ≈ 1,677 h) nhưng lời giải chốt \"1,65h\" và có 2 ảnh công thức mang chữ \"Website: thukhoadaihoc.vn\"; đề nghị thay bằng lời giải chữ, bỏ 2 ảnh — cần thầy duyệt vì bớt ảnh.",
+  "ly_do": "Đáp số 1,68 đúng (2/T_B = 4 − log₂7 ⇒ T_B ≈ 1,677 h) nhưng lời giải chốt \"1,65h\" và có 2 ảnh công thức mang chữ \"Website: thukhoadaihoc.vn\"; đề nghị thay bằng lời giải chữ, bỏ 2 ảnh — cần thầy duyệt vì bớt ảnh. · 2026-12-06 giải lại: sửa",
   "moi": {
-   "question": "Một mẫu chất chứa hai đồng vị phóng xạ A và B. Tại thời điểm ban đầu, tỉ lệ số nguyên tử đồng vị A trên số nguyên tử đồng vị B là 7. Sau đó 2 giờ, tỉ lệ số nguyên tử đồng vị A trên số nguyên tử đồng vị B là 1. Chu kì bán rã của đồng vị A là 0,5 giờ; hai đồng vị không phải là sản phẩm phân rã của nhau. Chu kì bán rã của đồng vị B là bao nhiêu giờ (làm tròn kết quả đến chữ số hàng phần trăm)?",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi đồng vị phân rã độc lập theo $N=N_0\\cdot2^{-\\frac tT}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=2$ h: $\\dfrac{N_A}{N_B}=\\dfrac{N_{0A}}{N_{0B}}\\cdot2^{-\\frac{2}{0{,}5}+\\frac{2}{T_B}}=7\\cdot2^{\\frac{2}{T_B}-4}=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{2}{T_B}=4-\\log_27\\approx1{,}193$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T_B\\approx1{,}68$ h.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,68 giờ.</p>"
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu: $\\dfrac{N_{0A}}{N_{0B}} = 7$. Sau $t = 2\\ \\text{h}$: $N_A = N_{0A}\\cdot 2^{-\\frac{2}{0,5}} = N_{0A}\\cdot 2^{-4}$, $N_B = N_{0B}\\cdot 2^{-\\frac{2}{T_B}}$.</p><p class=\"text-base leading-relaxed my-2\">Tỉ số: $\\dfrac{N_A}{N_B} = 7\\cdot 2^{\\frac{2}{T_B} - 4} = 1 \\Rightarrow \\dfrac{2}{T_B} - 4 = -\\log_2 7 \\approx -2,8074$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{2}{T_B} \\approx 1,1926 \\Rightarrow T_B \\approx 1,677\\ \\text{h} \\approx 1,68\\ \\text{h}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,68.</p>"
   }
  },
  {

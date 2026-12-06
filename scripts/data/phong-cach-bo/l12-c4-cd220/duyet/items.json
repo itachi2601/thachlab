@@ -1,9 +1,5 @@
 [
  {
-  "id": 2052,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #5156 (hỏi pha tại thời điểm t của i = I0cos100πt), giữ #5156; câu này còn nhiễu 70πt bịa."
- },
- {
   "id": 2054,
   "ghiChu": "VIẾT LẠI · B6, B7, B11 · Phương án lệch cấu trúc (có/không đơn vị rad), nhiễu 'π/6' và '4 rad' không ứng hiểu lầm thật; thay bằng nhầm pha ban đầu với pha tại thời điểm t và đổi dấu pha.",
   "deXuat": "xem bản viết lại bên dưới",
@@ -25,6 +21,32 @@
     "A": "Lẫn pha ban đầu với tần số góc $\\omega$, là hệ số của $t$.",
     "B": "Lẫn pha ban đầu với pha tại thời điểm $t$; pha ban đầu là giá trị pha lúc $t=0$.",
     "D": "Đổi dấu hằng số cộng trong ngoặc côsin; đề cho $+\\dfrac{\\pi}{3}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2063,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11, B12 · Đề dài, viết 'U0; I0' bằng dấu chấm phẩy; lời giải đặt các đoạn 'Sai vì' sau dòng chốt. · MÁY BÁO: lời giải 'Chọn X' lệch answer",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$U_0=I_0\\sqrt{\\dfrac{u_2-u_1}{i_2-i_1}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_1^2-i_2^2}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{i_2^2-i_1^2}{u_2^2-u_1^2}}$",
+    "$U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_2^2-i_1^2}}$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch xoay chiều có điện áp và cường độ dòng điện vuông pha nhau, giá trị cực đại lần lượt là $U_0$ và $I_0$. Tại thời điểm $t_1$ và $t_2$, điện áp và cường độ dòng điện có giá trị lần lượt là $u_1$, $i_1$ và $u_2$, $i_2$. Hệ thức xác định $U_0$ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u$ và $i$ vuông pha nên tại mọi thời điểm $\\dfrac{u^2}{U_0^2}+\\dfrac{i^2}{I_0^2}=1$.</p><p class=\"text-base leading-relaxed my-2\">Viết cho $t_1$, $t_2$ rồi trừ vế: $\\dfrac{u_2^2-u_1^2}{U_0^2}=\\dfrac{i_1^2-i_2^2}{I_0^2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_0=I_0\\sqrt{\\dfrac{u_2^2-u_1^2}{i_1^2-i_2^2}}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A không bình phương $u$, $i$, trong khi hệ thức vuông pha liên hệ $u^2$ và $i^2$; C đảo tử và mẫu nên vế phải có đơn vị A²/V chứ không phải V; D có mẫu $i_2^2-i_1^2$ trái dấu tử số (khi $|u|$ tăng thì $|i|$ giảm) nên biểu thức dưới căn âm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương $u$, $i$; hệ thức vuông pha liên hệ $u^2$ và $i^2$.",
+    "C": "Đảo ngược tỉ số: $\\dfrac{U_0^2}{I_0^2}$ bằng hiệu bình phương của $u$ chia hiệu bình phương của $i$, không phải ngược lại.",
+    "D": "Sai dấu ở mẫu: khi $u^2$ tăng thì $i^2$ giảm, nên mẫu phải là $i_1^2-i_2^2$ để biểu thức dưới căn dương."
    },
    "difficultySource": null
   }
@@ -57,7 +79,29 @@
  },
  {
   "id": 2065,
-  "ghiChu": "HỎI THẦY · B5 · Hai phương án sai: D (f = 50 Hz chứ không 100 Hz) và A (U = 100/√2 ≈ 70,7 V chứ không 50 V); đề nghị sửa A thành 'Điện áp hiệu dụng là 50√2 V.' hoặc ẩn."
+  "ghiChu": "VIẾT LẠI · B5 · Hai phương án sai: D (f = 50 Hz chứ không 100 Hz) và A (U = 100/√2 ≈ 70,7 V chứ không 50 V); đề nghị sửa A thành 'Điện áp hiệu dụng là 50√2 V.' hoặc ẩn. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "Điện áp hiệu dụng là $50\\sqrt{2}$ V.",
+    "Chu kì điện áp là 0,02 s.",
+    "Biên độ điện áp là 100 V.",
+    "Tần số điện áp là 100 Hz."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có biểu thức điện áp tức thời là $u = 100\\cos(100\\pi t + \\pi/3)$ V. Đáp án <b>không</b> chính xác?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ biểu thức: $U_0=100$ V, $\\omega=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$f=\\dfrac{\\omega}{2\\pi}=50$ Hz, $T=\\dfrac{1}{f}=0,02$ s, $U=\\dfrac{U_0}{\\sqrt2}=50\\sqrt2$ V.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu không chính xác là D (tần số $100$ Hz). Chọn D.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, B, C đều đúng với biểu thức đã cho nên không phải đáp án cần chọn.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: $U=\\dfrac{U_0}{\\sqrt2}=\\dfrac{100}{\\sqrt2}=50\\sqrt2$ V.",
+    "B": "Phát biểu này đúng: $T=\\dfrac{2\\pi}{\\omega}=0{,}02$ s.",
+    "C": "Phát biểu này đúng: biên độ chính là hệ số đứng trước hàm côsin, bằng 100 V."
+   },
+   "difficultySource": null
+  }
  },
  {
   "id": 2070,
@@ -140,14 +184,6 @@
    },
    "difficultySource": null
   }
- },
- {
-  "id": 2079,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Phương án C không xác định được (đề không cho u) chứ không phải sai dứt khoát; các ý còn lại trùng ý với #2075 (đọc I0, f từ biểu thức i), giữ #2075."
- },
- {
-  "id": 5144,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #2056 (i = 4cos(2πt/T), hỏi T là gì), giữ #2056."
  },
  {
   "id": 5155,
@@ -292,14 +328,6 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8 · Ý c (Đúng) và ý d (Sai) gần như cùng một phát biểu 'cứ sau một khoảng thời gian thì đổi chiều', đúng/sai không dứt khoát; không có bối cảnh."
  },
  {
-  "id": 405876,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · Hai cặp phương án trùng nhau (50 Hz ở A, D; 100 Hz ở B, C) và trùng ý với #5157 (tần số từ ω), giữ #5157."
- },
- {
-  "id": 423399,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #416484 (I0 trong i = I0cos(ωt + φ) gọi là gì), giữ #416484."
- },
- {
   "id": 432692,
   "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đơn vị V nằm trong $…$ ('$220 V.$'), 'cos' thiếu dấu \\cos trong đề. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -350,10 +378,6 @@
    },
    "difficultySource": "ai"
   }
- },
- {
-  "id": 446837,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với #416484 (cùng 4 phương án), thêm câu dẫn thừa về thiết bị gia dụng; giữ #416484."
  },
  {
   "id": 453718,
@@ -480,32 +504,8 @@
   }
  },
  {
-  "id": 464055,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #5145 (đếm số lần i/u qua 0 trong 1 s với f = 50 Hz, đáp số 100), câu dẫn '(pha ban đầu bất kì thông thường)' mơ hồ; giữ #5145."
- },
- {
-  "id": 568867,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #416484 (I0 trong i = I0cos(ωt + φ) gọi là gì, lô 02), giữ #416484."
- },
- {
   "id": 575037,
   "ghiChu": "HỎI THẦY · B10 · Đã đọc hình: các điểm i = 0 ghi 1,0; 2,0; 3,0 ms nên T = 2 ms và lần đổi chiều đầu (từ −I0/2 lên 0) là T/12 ≈ 0,17 ms (làm tròn 0,2); đáp số 1,7 lại dùng T = 20 ms — hình hoặc đáp số sai."
- },
- {
-  "id": 605992,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i, lô 01), nhiễu '3 rad' bịa; giữ #2054."
- },
- {
-  "id": 611065,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #2064 (đọc I0 từ i = I0cos100πt, lô 01), giữ #2064."
- },
- {
-  "id": 621418,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i), nhiễu '100 rad' bịa; giữ #2054."
- },
- {
-  "id": 623847,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với #416484 (I0 gọi là gì), thêm câu dẫn thừa về thiết bị gia dụng; giữ #416484."
  },
  {
   "id": 633137,
@@ -592,10 +592,6 @@
   }
  },
  {
-  "id": 673755,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #614488 (từ 0 đến cực đại mất T/4, suy T hoặc f), giữ #614488."
- },
- {
   "id": 677063,
   "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án dùng dấu chấm nhân '0,5.\\sin', '50\\pi .', '0,5' thiếu {,}; đã tự giải e = 50πcos(100πt − π/3) V. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -625,10 +621,6 @@
   "ghiChu": "HỎI THẦY · B1, B8 · Đề bị cụt: biểu thức i1, i2, i3 mất (chỉ còn ma trận rỗng), 'bằng (ith = 0)' sai câu; không dựng lại từ lời giải. Lời giải cho i1 = 8cos(100πt), i2 = 8cos(100πt + 2π/3) → 4√3 ≈ 6,9 A đúng nếu đề vậy — thầy xác nhận biểu thức gốc."
  },
  {
-  "id": 1480403,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #416484 (I0 được gọi là gì, lô 02); giữ #416484."
- },
- {
   "id": 1481046,
   "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đã đọc hình (u = 0 đang giảm tại t = 0; các lần qua 0 đi lên ở 0,01 s và 0,03 s nên T = 0,02 s): đáp án B đúng. Phương án viết 'cos' không dấu \\, '−' Unicode, đơn vị (V) trong công thức → sửa kí hiệu (chạm chữ phương án đúng, chỉ định dạng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -654,18 +646,6 @@
   "ghiChu": "HỎI THẦY · B10 · Đã đọc hình: biên độ 3 ô và 2 ô, khi đường nhỏ cực đại thì đường lớn ở 2/3 biên → cos Δφ = 2/3, Δφ ≈ 48,2° đúng. Nhưng ảnh lời giải hinh-19 in chìm 'thukhoadaihoc.vn' (bản quyền, như #457431) — không được đổi ảnh, thầy quyết thay/bỏ ảnh."
  },
  {
-  "id": 1549163,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #2076 (ω được gọi là gì, lô 01); giữ #2076."
- },
- {
-  "id": 1549164,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #2056 (T được gọi là gì, lô 01); giữ #2056."
- },
- {
-  "id": 1549165,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5156 (pha của dòng điện ở thời điểm t, lô 01); giữ #5156."
- },
- {
   "id": 1549170,
   "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đề 'cos' không dấu \\, '(V)' trong công thức; phương án '60V' sát; lời giải thiếu chốt cuối, chưa giải thích nhiễu 60 V. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -685,10 +665,6 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $u=U_0\\cos(\\omega t+\\varphi)$, hệ số đứng trước hàm cos là điện áp cực đại: $U_0=120$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $60\\sqrt{2}$ V là giá trị hiệu dụng $U=\\dfrac{U_0}{\\sqrt{2}}$; $120\\sqrt{2}$ V là nhân nhầm thêm $\\sqrt{2}$; 60 V là lấy nửa biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "difficultySource": "ai"
   }
- },
- {
-  "id": 1549171,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5145 (số lần u = 0 trong mỗi giây với ω = 100π, lô 01); giữ #5145."
  },
  {
   "id": 1549172,
@@ -712,10 +688,6 @@
   }
  },
  {
-  "id": 1549174,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5158 (mạng 220 V – 50 Hz, pha ban đầu 0, viết biểu thức u, lô 01); giữ #5158."
- },
- {
   "id": 1549175,
   "ghiChu": "SỬA (máy chưa cho qua) · B11 · Trùng ý #2071 (lô 01, đang hỏi thầy vì phương án D thiếu √2) nhưng câu này đủ √2 — có thể giữ câu này thay #2071. Sửa 'cos'/'sin' không dấu \\, đơn vị V trong công thức (chạm chữ phương án đúng, chỉ định dạng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -735,10 +707,6 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=2\\cos(100\\pi t)$ có $\\varphi_i=0$; điện áp sớm pha $\\dfrac{\\pi}{3}$ nên $\\varphi_u=\\varphi_i+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$U_0=U\\sqrt{2}=12\\sqrt{2}$ V, nên $u=12\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy 12 V (giá trị hiệu dụng) làm biên độ và bỏ độ lệch pha; B có pha ban đầu $-\\dfrac{\\pi}{2}$; C cho $u$ trễ pha $\\dfrac{\\pi}{3}$ so với $i$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
    "difficultySource": "ai"
   }
- },
- {
-  "id": 1549176,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên ý #5172 (f = 50 Hz, khoảng thời gian giữa hai lần i = 0, lô 01); giữ #5172."
  },
  {
   "id": 1549177,
@@ -970,13 +938,5 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">$U_0=220\\sqrt{2}$ V; thiết bị hoạt động khi $|u|\\ge220$ V, tức $|\\cos(\\omega t)|\\ge\\dfrac{\\sqrt{2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Trong nửa chu kì (pha từ $0$ đến $\\pi$), điều kiện đúng khi pha thuộc $\\left[0;\\dfrac{\\pi}{4}\\right]$ hoặc $\\left[\\dfrac{3\\pi}{4};\\pi\\right]$, tổng $\\dfrac{\\pi}{2}$ rad, ứng với $\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{1}{50}=0{,}02$ s nên $\\Delta t=\\dfrac{T}{4}=0{,}005$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,004 s; 0,006 s; 0,007 s không ứng với khoảng pha $\\dfrac{\\pi}{2}$ rad tìm được.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "difficultySource": "ai"
   }
- },
- {
-  "id": 1549220,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #1549177 (lô 04: u = U0/2 đang giảm, sau 1/300 s tìm u; chỉ đổi số 400√2 → 200√2); giữ #1549177."
- },
- {
-  "id": 1552316,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #1544933 (lô 04, cùng 4 ý chỉ đảo thứ tự, cùng distractorNotes); giữ #1544933."
  }
 ]

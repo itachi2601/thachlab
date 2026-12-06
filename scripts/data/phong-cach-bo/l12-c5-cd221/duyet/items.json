@@ -42,14 +42,6 @@
   }
  },
  {
-  "id": 3967,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #3962 (hạt nhân gồm proton và neutron), chỉ thêm kí hiệu C-12 không dùng tới; giữ #3962."
- },
- {
-  "id": 3973,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #3962 (hạt nhân tạo bởi proton và neutron), kí hiệu U-238 không dùng tới; giữ #3962."
- },
- {
   "id": 3979,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Dạng giải hệ tổng hạt p, n, e là bài Hoá học 10, không thuộc YCCĐ Vật lí 12; nhiễu 148, 188, 150 là số bịa."
  },
@@ -236,11 +228,67 @@
  },
  {
   "id": 4013,
-  "ghiChu": "HỎI THẦY · B11, B12 · Ý d lệch đáp án: đề cho 0,27 g, ý d nói 0,027 g; 0,027/27·6,023.10^23·13 = 7,83.10^21 (0,27 g → 7,83.10^22), không ra 7,826.10^23 nên d phải Sai; còn lỗi 'Aluminlum', lời giải dồn một đoạn."
+  "ghiChu": "VIẾT LẠI · B11, B12 · Ý d lệch đáp án: đề cho 0,27 g, ý d nói 0,027 g; 0,027/27·6,023.10^23·13 = 7,83.10^21 (0,27 g → 7,83.10^22), không ra 7,826.10^23 nên d phải Sai; còn lỗi 'Aluminlum', lời giải dồn một đoạn. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Biết số Avogadro $N_{A}=6,02.10^{23}mol^{-1}$ và khối lượng của hạt nhân bằng số khối của nó. Một hạt nhân aluminium ký hiệu nguyên tử $_{13}^{27}Al$ có khối lượng 0,27 gam.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân aluminium có số hiệu nguyên tử là 13 thì chứa 13 proton.",
+     "answer": true
+    },
+    {
+     "text": "Số neutron trong hạt nhân aluminium ít hơn số proton.",
+     "answer": false
+    },
+    {
+     "text": "Trong hạt nhân aluminium có 13 proton, 14 neutron, 27 nucleon.",
+     "answer": true
+    },
+    {
+     "text": "Số proton có trong 0,027 gam $_{13}^{27}Al$ là $7,826.10^{23}$ hạt.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Số hiệu nguyên tử $Z = 13$ bằng số proton trong hạt nhân.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $N = A - Z = 27 - 13 = 14 \\gt  13$ nên số neutron nhiều hơn số proton.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $Z = 13$ proton, $N = 14$ neutron, $A = 27$ nucleon.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Số proton trong 0,027 g: $N_p = \\dfrac{0,027}{27}\\cdot 6,02.10^{23}\\cdot 13 \\approx 7,826.10^{21}$ hạt, không phải $7,826.10^{23}$ hạt.</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 4014,
-  "ghiChu": "HỎI THẦY · B8 · Ý d 'bán kính xấp xỉ nhau' đáp án Sai nhưng A = 22 và 23 cho $R_Y/R_X = (23/22)^{1/3} \\approx 1{,}015$, tức xấp xỉ bằng nhau — ý mơ hồ."
+  "ghiChu": "VIẾT LẠI · B8 · Ý d 'bán kính xấp xỉ nhau' đáp án Sai nhưng A = 22 và 23 cho $R_Y/R_X = (23/22)^{1/3} \\approx 1{,}015$, tức xấp xỉ bằng nhau — ý mơ hồ. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "question": "<p>Cho hai hạt nhân X và Y có các đặc điểm sau: Hạt nhân X có 11 proton và 22 nucleon. Hạt nhân Y có có tất cả 23 nucleon trong đó có 12 nucleon trung hòa.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hạt nhân X có kí hiệu nguyên tử $_{11}^{22}X.$",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân Y có kí hiệu nguyên tử $_{12}^{23}Y.$",
+     "answer": false
+    },
+    {
+     "text": "Hạt nhân X và Y là hai hạt nhân đồng vị.",
+     "answer": true
+    },
+    {
+     "text": "Hạt nhân X và Y có bán kính bằng nhau.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. X có $Z = 11$, $A = 22$ nên kí hiệu $_{11}^{22}X$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Y có $A = 23$, $N = 12$ nên $Z = A - N = 11$; kí hiệu đúng là $_{11}^{23}Y$, không phải $_{12}^{23}Y$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. X và Y cùng $Z = 11$ nhưng khác số khối nên là hai đồng vị.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bán kính $R = R_0A^{1/3}$ phụ thuộc số khối; $A_X = 22 \\ne A_Y = 23$ nên bán kính khác nhau (dù chỉ chênh khoảng 1,5%).</p>",
+   "difficultySource": null
+  }
  },
  {
   "id": 4025,
@@ -307,16 +355,8 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Gần như nguyên văn #3962 (hạt nhân cấu tạo bởi proton và neutron, cùng bộ nhiễu); giữ #3962."
  },
  {
-  "id": 414331,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng #417239 (cùng dãy năm hạt nhân, cùng câu hỏi, cùng đáp số 2), bản này kí hiệu lỗi '${A;}$'; giữ #417239."
- },
- {
   "id": 421307,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B3, B2 · Đề chỉ còn 'Hạt nhân X có', mất phương trình phản ứng (chỉ có trong lời giải) nên thiếu dữ kiện; cùng ý #417007, giữ #417007."
- },
- {
-  "id": 422731,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3962 (thành phần hạt nhân là proton và neutron, nhiễu positron/electron); giữ #3962."
  },
  {
   "id": 437583,
@@ -343,10 +383,6 @@
     "D": "87 = A + Z, cộng thay vì trừ."
    }
   }
- },
- {
-  "id": 437961,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng #381285 (số nucleon Na-23, cùng bộ nhiễu 34/12/11), bản này còn dòng hằng số π, R, T thừa của đề gốc; giữ #381285."
  },
  {
   "id": 440778,
@@ -401,20 +437,12 @@
   }
  },
  {
-  "id": 464063,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý định nghĩa đồng vị với #442819 (giữ #442819); đáp án đúng dài nhất, lời giải có lỗi chữ 'đồng tônh'."
- },
- {
   "id": 464065,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Hỏi số đồng vị bền trong tự nhiên (khoảng 300) — số liệu phải nhớ, ngoài yêu cầu cần đạt."
  },
  {
   "id": 464069,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Hỏi 'bao nhiêu đồng vị được nêu trong bài' — dựa vào nội dung bài đọc, không phải kiến thức hay phép tính."
- },
- {
-  "id": 464070,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B10 · Trùng ý điện tích neutron với #464062 (giữ #464062); trả lời ngắn không có phép tính."
  },
  {
   "id": 464075,
@@ -502,10 +530,6 @@
     "D": "Đảo số neutron 145 thành số proton."
    }
   }
- },
- {
-  "id": 578110,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #611057 (cùng hạt nhân ¹⁷₈, cùng dạng 'Trong hạt nhân … có'); giữ #611057, câu này còn nhiễu '1 neutron' bịa."
  },
  {
   "id": 580310,
@@ -656,18 +680,6 @@
   }
  },
  {
-  "id": 587101,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #633157 (cùng hỏi số proton của Fe-56); giữ #633157 vì nhiễu đã đủ Z, N, A + Z, câu này còn nhiễu 20 bịa."
- },
- {
-  "id": 601175,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với #626729 (cặp hạt nhân không phải đồng vị); giữ #626729 vì nhiễu cặp đồng khối hay hơn, câu này còn ghi sai Z của He."
- },
- {
-  "id": 602324,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #442819 (cùng khuôn 'cùng số … và khác số …'); giữ #442819."
- },
- {
   "id": 604391,
   "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 2,2.10^25 và '1.2.10^25' là số bịa (C còn dùng dấu chấm); 'NA … mol-1' sai kí hiệu.",
   "deXuat": "xem bản viết lại bên dưới",
@@ -694,10 +706,6 @@
   }
  },
  {
-  "id": 610083,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý và trùng số liệu với #440778 (neutron trong 119 g U-238, đáp số 4,4.10^25); giữ #440778."
- },
- {
   "id": 618304,
   "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 64,0 u và 64,6 u không ứng lỗi tính nào; thay bằng đổi chỗ hai tỉ lệ (64,3 u) và dùng số khối thay khối lượng (63,6 u).",
   "deXuat": "xem bản viết lại bên dưới",
@@ -722,10 +730,6 @@
     "D": "Dùng số khối 63, 65 thay cho khối lượng nguyên tử."
    }
   }
- },
- {
-  "id": 619501,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý và trùng phương án với #604396 (số p, n của Co-60); giữ #604396, câu này còn ghi kí hiệu hỏng '{}^{27}Co'."
  },
  {
   "id": 620395,
@@ -773,14 +777,6 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_Z^AX$ gồm $Z$ proton (mang điện dương) và $N = A - Z$ neutron (không mang điện), tổng số nucleon là $A$.</p><p class=\"text-base leading-relaxed my-2\">A sai: số proton là $Z$, còn $A$ là số khối (tổng số nucleon).</p><p class=\"text-base leading-relaxed my-2\">B sai: điện tích hạt nhân là $q = +Ze$ với $e = 1{,}6.10^{-19}$ C, không phải $+Z$ C.</p><p class=\"text-base leading-relaxed my-2\">C đúng: số neutron là $N = A - Z$ và neutron không mang điện.</p><p class=\"text-base leading-relaxed my-2\">D sai: ${}_Z^{A+1}X$ có số neutron khác ${}_Z^AX$ nên là đồng vị khác, khối lượng khác, tính chất vật lí (ví dụ khối lượng, độ bền, tính phóng xạ) có thể khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
    "difficultySource": "ai"
   }
- },
- {
-  "id": 625688,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #633668 (số neutron của C-14, cùng dạng trắc nghiệm); giữ #633668, câu này dùng cách gọi lạ 'nucleon trung hòa'."
- },
- {
-  "id": 626717,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng hoàn toàn với #596108 (số nuclôn của Zr-90, cùng 4 phương án 40/90/50/130); giữ #596108."
  },
  {
   "id": 626729,
@@ -905,15 +901,11 @@
    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân bảo toàn số nucleon và bảo toàn điện tích.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn số nucleon: $2 + A = 4 + 1$, suy ra $A = 3$.</p><p class=\"text-base leading-relaxed my-2\">Bảo toàn điện tích: $1 + Z = 2 + 0$ $\\Rightarrow Z = 1$, X là ${}_1^3H$ có điện tích $+e$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $+2e$ là điện tích hạt ${}_2^4He$ ở vế phải; $+3e$ là nhầm số khối $A = 3$ thành số proton; 0 là điện tích của neutron.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
    "difficultySource": "ai",
    "distractorNotes": {
-    "1": "0 là điện tích neutron, không phải hạt nhân X.",
-    "2": "$+2e$ là điện tích hạt nhân helium ở vế phải.",
-    "3": "Nhầm số khối $A = 3$ thành số proton."
+    "B": "0 là điện tích neutron, không phải hạt nhân X.",
+    "C": "$+2e$ là điện tích hạt nhân helium ở vế phải.",
+    "D": "Nhầm số khối $A = 3$ thành số proton."
    }
   }
- },
- {
-  "id": 670467,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3, B11 · Trùng ý #3972 (số neutron Po-210, cùng nhiễu A, Z); bản này kèm đoạn lịch sử Marie Curie và kí hiệu vỡ \"${}_{}^{210}{84Po}$\"; giữ #3972."
  },
  {
   "id": 672137,
@@ -941,20 +933,8 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Tính nguyên tử khối trung bình của chlorine theo hàm lượng đồng vị là dạng Hoá học 10, không thuộc YCCĐ Vật lí 12; đề còn lỗi \"Khi chlorine\"."
  },
  {
-  "id": 673308,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng bộ phương án proton/neutron), chính tả cũ prôtôn/nơtron; giữ #670734."
- },
- {
   "id": 673309,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Gần như nguyên văn #669923 (T và He-3 cùng số nucleon, cùng bốn phương án); giữ #669923."
- },
- {
-  "id": 673443,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng số proton, khác số neutron); giữ #670734."
- },
- {
-  "id": 673895,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3971 (so sánh N-14 và C-14, cùng số nucleon, nhiễu proton/neutron); giữ #3971."
  },
  {
   "id": 735938,
@@ -1028,23 +1008,24 @@
  },
  {
   "id": 1478767,
-  "ghiChu": "HỎI THẦY · B3, B12 · Đáp án ghi C (82) nhưng số neutron Fe-56 là $56 - 26 = 30$ (phương án B); lời giải lại tính năng lượng liên kết, dữ kiện khối lượng thừa."
- },
- {
-  "id": 1481175,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng số proton, khác số neutron/nucleon); giữ #670734."
- },
- {
-  "id": 1495546,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3972 (số neutron Po-210, cùng bộ nhiễu Z, A, A+Z); giữ #3972."
- },
- {
-  "id": 1495564,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng số proton, khác số khối/neutron); giữ #670734."
- },
- {
-  "id": 1497228,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #672730 (đồng vị có cùng số proton, bốn phương án một cụm từ gần như giống hệt); giữ #672730."
+  "ghiChu": "VIẾT LẠI · B3, B12 · Đáp án ghi C (82) nhưng số neutron Fe-56 là $56 - 26 = 30$ (phương án B); lời giải lại tính năng lượng liên kết, dữ kiện khối lượng thừa.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Kí hiệu hạt nhân, số nuclôn, đồng vị",
+   "answer": 1,
+   "options": [
+    "56.",
+    "30.",
+    "82.",
+    "26."
+   ],
+   "question": "Trong tự nhiên, Sắt (Iron) là một trong những nguyên tố có hạt nhân bền vững nhất, tiêu biểu là đồng vị  ${}_{26}^{56}{Fe}$ . Biết khối lượng của hạt nhân sắt này là mFe = 55,9349 amu; khối lượng của hạt proton là mp = 1,0073 amu; khối lượng của hạt neutron là mn = 1,0087 amu và 1 amu = 931,5 MeV/c2.<br>Số hạt neutron có trong một hạt nhân Sắt  ${}_{26}^{56}{Fe}$  là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân ${}_{26}^{56}Fe$ có số khối $A = 56$ và số proton $Z = 26$, nên số neutron $N = A - Z = 56 - 26 = 30$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: 56 là số khối (tổng số nucleon), không phải số neutron.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: 82 = 56 + 26 là lấy tổng số khối và số proton, vô nghĩa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: 26 là số proton.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 1549222,
@@ -1055,20 +1036,12 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Vì sao vỏ nguyên tử mang điện âm là kiến thức KHTN/Hoá 10; nhiễu bịa \"proton mang điện âm\", \"notron mang điện dương\"."
  },
  {
-  "id": 1549229,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B12 · Trùng ý #1549228 (hạt nhân rất nhỏ so với nguyên tử), thêm số \"10000 lần\" phải nhớ; lời giải còn dòng rác về chữ in đậm từ file Word; giữ #1549228."
- },
- {
   "id": 1549232,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Kể năm 1932 và Chadwick (lịch sử khoa học, không thuộc YCCĐ); nhiễu \"phage\" là từ bịa không liên quan."
  },
  {
   "id": 1549233,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B6, B2 · Phương án dài ngắn chênh lệch lớn, đáp án sai \"nhiều hạt nhân\" lộ quá rõ; ý mô hình hạt nhân đã có ở #735935, giữ #735935."
- },
- {
-  "id": 1549237,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3962 (hạt nhân cấu tạo từ proton và neutron); giữ #3962."
  },
  {
   "id": 1549238,
@@ -1093,10 +1066,6 @@
  {
   "id": 1549243,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B12 · Thế năng electron $-ke^2/r$ là nội dung điện trường lớp 11, không thuộc YCCĐ cấu trúc hạt nhân; lời giải phần \"Sai vì\" mơ hồ."
- },
- {
-  "id": 1549244,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3962 (hạt nhân cấu tạo từ các nucleon); giữ #3962."
  },
  {
   "id": 1549245,
@@ -1239,26 +1208,6 @@
   }
  },
  {
-  "id": 1549254,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #3971 (C-14 và N-14 cùng số nucleon, nhiễu điện tích/proton/neutron); giữ #3971."
- },
- {
-  "id": 1549255,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng số proton, khác số neutron); giữ #670734."
- },
- {
-  "id": 1549256,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734; phương án lệch cấu trúc, thiếu dấu chấm; giữ #670734."
- },
- {
-  "id": 1549257,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #1550696 (đồng vị/nguyên tử số quyết định tính chất hoá học), nhiễu \"số các đồng vị\" vô nghĩa; giữ #1550696."
- },
- {
-  "id": 1549258,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #1550696 (đồng vị cùng tính chất hoá học); bản này thiếu lý do vì cùng số electron; giữ #1550696."
- },
- {
   "id": 1549265,
   "ghiChu": "VIẾT LẠI · B7, B4 · Nhiễu \"lực tương tác giữa các thiên hà\" vô lí, B thiếu dấu chấm; thay D bằng hiểu lầm lực hấp dẫn giữ hạt nhân.",
   "deXuat": "xem bản viết lại bên dưới",
@@ -1283,10 +1232,6 @@
     "D": "Lực hấp dẫn giữa các nuclôn quá nhỏ, không giữ được hạt nhân."
    }
   }
- },
- {
-  "id": 1549268,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý #1549266 (tìm phát biểu sai về lực hạt nhân); ý C \"chỉ là lực hút\" gây tranh cãi, đáp án đúng dài nhất; giữ #1549266."
  },
  {
   "id": 1549366,
@@ -1398,23 +1343,11 @@
   }
  },
  {
-  "id": 1550694,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa đồng vị với #670734 (cùng số proton, khác số neutron); giữ #670734."
- },
- {
-  "id": 1550697,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #735937 (chọn cặp đồng vị, cùng ba cặp nhiễu C/N, C/N, H/He); giữ #735937."
- },
- {
   "id": 1552331,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Nguyên văn #1550707 (ba đồng vị hiđro, cùng 4 ý chỉ đổi thứ tự); giữ #1550707."
  },
  {
   "id": 1552333,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Nguyên văn #1550709 (hạt nhân Cu-65, cùng 4 ý chỉ đổi thứ tự); giữ #1550709."
- },
- {
-  "id": 1556199,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #735937 (cặp O-16/O-17 là đồng vị, cùng ba cặp nhiễu); giữ #735937."
  }
 ]

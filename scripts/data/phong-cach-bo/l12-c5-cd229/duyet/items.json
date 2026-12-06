@@ -199,10 +199,6 @@
   }
  },
  {
-  "id": 383091,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B8 · Trùng ý với #411512 (cùng ²⁵Na, 0,248 mg, T = 62 s, hỏi độ phóng xạ ban đầu, sau t, tỉ lệ còn lại); bản này cả 4 ý đều Sai và trình bày lỗi — giữ #411512."
- },
- {
   "id": 383527,
   "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Phương án viết lẫn \"$1/2$ .\" và \"1/16.\"; \"T=10,0 h\" để đơn vị trong $…$; đề chưa nói \"phần còn lại\" của đại lượng nào. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -340,7 +336,24 @@
  },
  {
   "id": 402110,
-  "ghiChu": "HỎI THẦY · B12 · Tự giải: còn 25% sau 3 giờ ⇒ 2^(−3/T) = 2^(−2) ⇒ T = 1,5 giờ (phương án A), nhưng đáp án ghi B 6 giờ; lời giải là của câu năng lượng liên kết riêng khác hẳn."
+  "ghiChu": "VIẾT LẠI · B12 · Tự giải: còn 25% sau 3 giờ ⇒ 2^(−3/T) = 2^(−2) ⇒ T = 1,5 giờ (phương án A), nhưng đáp án ghi B 6 giờ; lời giải là của câu năng lượng liên kết riêng khác hẳn. · 2026-12-06 giải lại: sửa",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật phóng xạ và chu kì bán rã",
+   "answer": 0,
+   "options": [
+    "1,5 giờ.",
+    "6 giờ.",
+    "4,5 giờ.",
+    "3 giờ."
+   ],
+   "question": "Trong y học hạt nhân, một loại đồng vị phóng xạ được dùng để đánh dấu sinh học. Sau khi chuẩn bị xong, người ta theo dõi độ phóng xạ của chất này và nhận thấy rằng sau 3 giờ, số hạt nhân phóng xạ trong mẫu chỉ còn 25% so với ban đầu. Chu kì bán rã của đồng vị phóng xạ đó bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật phóng xạ: $N = N_0\\cdot 2^{-\\frac{t}{T}}$. Còn 25%: $2^{-\\frac{3}{T}} = 0,25 = 2^{-2} \\Rightarrow \\dfrac{3}{T} = 2 \\Rightarrow T = 1,5$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: $T = 6$ giờ thì sau 3 giờ còn $2^{-0,5} \\approx 71\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: $T = 4,5$ giờ thì còn $2^{-2/3} \\approx 63\\%$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: $T = 3$ giờ thì còn 50%.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
  },
  {
   "id": 403754,
@@ -444,7 +457,7 @@
    "form": "bai_tap",
    "type": "true_false",
    "topic": "Định luật phóng xạ và chu kì bán rã",
-   "question": "Một mẫu chất phóng xạ polonium ${}_{84}^{210}\\text{Po}$ nguyên chất có khối lượng ban đầu $m_0=0{,}210$ g. Biết ${}_{84}^{210}\\text{Po}$ phát ra tia phóng xạ $\\alpha$ và biến đổi thành hạt nhân chì ${}_{82}^{206}\\text{Pb}$. Chu kì bán rã của ${}_{84}^{210}\\text{Po}$ là 138 ngày. Cho khối lượng của các hạt nhân ${}_{84}^{210}\\text{Po}$; ${}_{2}^{4}\\text{He}$; ${}_{82}^{206}\\text{Pb}$ lần lượt là $m_{Po}=209{,}9828$ u; $m_\\alpha=4{,}0015$ u và $m_{Pb}=205{,}9744$ u. Lấy 1 u = 931,5 MeV/c<sup>2</sup>; $N_A=6{,}02.10^{23}$ mol<sup>-1</sup>; coi khối lượng mol của Po bằng 210 g/mol.",
+   "question": "Một mẫu chất phóng xạ polonium  ${}_{84}^{210}{Po}$  nguyên chất có khối lượng ban đầu  $m_0=0,210 g$ . Biết  ${}_{84}^{210}{Po}$  phát ra tia phóng xạ  và biến dổi thành hạt nhân chì  ${}_{82}^{206}{Pb}$ . Chu kì bán rã của  ${}_{84}^{210}{Po}$  là 138 ngày. Cho khối lượng của các hạt nhân  ${}_{84}^{210}{Po}$ ;  ${}_{82}^{206}{Pb}$ ;  lần lượt là  $m_{Po}=209,9828 u$ ;  $m_\\alpha=4,0015 u$  và  $m_{Pb}=205,9744 u$ . Lấy 1u = 931,5 MeV/c2.",
    "difficulty": "kho",
    "statements": [
     {
@@ -509,16 +522,8 @@
   }
  },
  {
-  "id": 416250,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với #403841 (hai bệnh nhân tiêm cùng liều ¹⁸F, tìm khoảng cách hai lần tiêm từ hai phần trăm còn lại) và đề tách nhóm thiếu chu kì 110 phút — giữ #403841."
- },
- {
   "id": 417762,
   "ghiChu": "HỎI THẦY · B12 · Đáp số 1,68 đúng (2/T_B = 4 − log₂7 ⇒ T_B ≈ 1,677 h) nhưng lời giải chốt \"1,65h\" và có 2 ảnh công thức mang chữ \"Website: thukhoadaihoc.vn\"; đề nghị thay bằng lời giải chữ, bỏ 2 ảnh — cần thầy duyệt vì bớt ảnh."
- },
- {
-  "id": 418517,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B3 · Câu tách khỏi nhóm: thiếu chu kì bán rã của Po, \"bộ phận cảm biến\", \"thời điểm lắp đặt\" không có trong đề; nội dung (tỉ số Pb/Po = 15 ⇒ t = 4T) trùng ý với #404335 — giữ #404335."
  },
  {
   "id": 421888,
@@ -598,10 +603,6 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Bối cảnh trích lời Carl Sagan, năm 1952, sao khổng lồ đỏ; ý d (nguyên tố nặng tạo trong sao) là thiên văn ngoài chương trình Vật lí 12."
  },
  {
-  "id": 433301,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Đề cụt, thiếu toàn bộ dữ kiện (khối lượng kali, tỉ lệ đồng vị, chu kì); trùng ý câu đầy đủ #465907 nên giữ #465907."
- },
- {
   "id": 433738,
   "ghiChu": "VIẾT LẠI · B7, B11, B12 · Đề in sai nồng độ 1,002.10^3 (lời giải dùng 10^-3); nhiễu 3,87.10^13, \"l,61.10^12\", 1,61.10^19 không ứng lỗi tính nào.",
   "deXuat": "xem bản viết lại bên dưới",
@@ -628,16 +629,8 @@
   }
  },
  {
-  "id": 438258,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý công thức số hạt đã phân rã với #464132 (giữ #464132); ở đây A và B cùng một lỗi, D bịa."
- },
- {
   "id": 458587,
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Đề phụ thuộc \"Câu 5\" và \"sữa bò ở Ba Lan khi đó\" không có trong câu, thiếu độ phóng xạ ban đầu, không đứng riêng được."
- },
- {
-  "id": 523836,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý công thức số hạt còn lại $N_0 2^{-t/T}$ với #464131 (giữ #464131), cùng bộ nhiễu."
  },
  {
   "id": 574044,
@@ -918,22 +911,6 @@
   "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B8 · Cân bằng phóng xạ chuỗi Th–Ra–Rn ngoài chương trình; cả 4 ý đều Đúng; ý a nói \"như hình vẽ sau\" nhưng hình nằm trong lời giải."
  },
  {
-  "id": 665135,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B12 · Trùng bối cảnh và 3/4 ý với #665049 (giữ #665049); lời giải hỗn tạp chữ trơn + bản cũ chép chồng."
- },
- {
-  "id": 667758,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng đồ thị Geiger, số liệu (2 s–3 hạt, 18 s–15 hạt) và đáp số 0,09 với #456314 (giữ #456314); lời giải chữ trơn lẫn bản cũ."
- },
- {
-  "id": 668692,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với #673990 (cùng số liệu 20% → 5% sau 100 s, T = 50 s); bản này còn ký tự toán Unicode 𝑡, 𝑋 — giữ #673990."
- },
- {
-  "id": 669045,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B12 · Trùng ý với #673754 (T = 8 năm, 1 kg, sau 4 năm, đáp số 0,7); bản này lời giải chữ trơn, \"dấu phảy\" — giữ #673754."
- },
- {
   "id": 669931,
   "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu m0/6 không ứng với lỗi nào (6 không phải lũy thừa của 2) → thay bằng 3m0/4 (nhầm khối lượng đã phân rã); m0, t = 2T chưa vào $…$.",
   "deXuat": "xem bản viết lại bên dưới",
@@ -958,10 +935,6 @@
     "D": "m0/2 ứng với t = T, mới qua một chu kì."
    }
   }
- },
- {
-  "id": 670431,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #673200 (Co-60, T = 5,27 năm, ngưỡng 0,6ΔN, đáp số 3,88 năm); bản này chỉ đổi ra ngày và nhiễu là số bịa — giữ #673200."
  },
  {
   "id": 672140,
@@ -1040,10 +1013,6 @@
     "D": "Nhầm còn lại 0,6 thành giảm đi 0,6 (còn 0,4)."
    }
   }
- },
- {
-  "id": 673338,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với #736005 (chọn hệ thức λ–T) và đề bị mất ký hiệu λ (\"Hằng số phóng xạ  và…\") — giữ #736005."
  },
  {
   "id": 1478720,
@@ -1194,10 +1163,6 @@
   }
  },
  {
-  "id": 1549336,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng ý với #1494325 (cùng câu đề Bộ: N = N0e^(−λt), nhiễu λ^(et)); bản này λ, N0, e nằm ngoài $…$ — giữ #1494325."
- },
- {
   "id": 1549338,
   "ghiChu": "SỬA (máy chưa cho qua) · B4, B11, B12 · Đáp án m = m0e^(−λt) đúng; đề và phương án A còn dấu \"**\" thừa (chữ Markdown); lời giải thiếu lí do nhiễu và \"Chọn A.\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
   "deXuat": "xem bản viết lại bên dưới",
@@ -1219,14 +1184,6 @@
   }
  },
  {
-  "id": 1549339,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · Trùng ý với #736005 (chọn λ = ln2/T, cùng nhiễu T/ln2, T·ln2); bản này còn dấu \"**\" trong phương án A, B — giữ #736005."
- },
- {
-  "id": 1549394,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #673990 (20% → 5% sau 100 s, T = 50 s, cùng bốn phương án) — giữ #673990."
- },
- {
   "id": 1549411,
   "ghiChu": "VIẾT LẠI · B7 · Đáp án 199,5 ngày đúng nhưng 199,8 / 190,4 / 189,8 là số bịa sát đáp án → thay bằng lỗi điển hình: dùng ln thay log2 (138,3), coi tuyến tính T(2,72−1) (237,7), nhân T·2,72 (375,9).",
   "deXuat": "xem bản viết lại bên dưới",
@@ -1243,7 +1200,7 @@
    ],
    "question": "<p class=\"text-base leading-relaxed my-2\">Có hai mẫu chất phóng xạ A và B thuộc cùng một chất có chu kỳ bán rã T = 138,2 ngày và có khối lượng ban đầu như nhau. Tại thời điểm quan sát, tỉ số số hạt nhân hai mẫu chất $N_{B}$/$N_{A}$ = 2,72. Tuổi của mẫu A nhiều hơn mẫu B là</p>",
    "difficulty": "trung-binh",
-   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai mẫu cùng khối lượng đầu nên cùng $N_0$: $N=N_0\\cdot2^{-t/T}$. $N_B>N_A$ nên mẫu A già hơn.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N_B}{N_A}=2^{(t_A-t_B)/T}=2{,}72$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_A-t_B=T\\log_2 2{,}72\\approx138{,}2\\cdot1{,}4436\\approx199{,}5$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $138{,}3$ ngày là dùng $\\ln2{,}72$ thay cho $\\log_2 2{,}72$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $237{,}7$ ngày là coi số hạt giảm tuyến tính: $T(2{,}72-1)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $375{,}9$ ngày là lấy $T\\cdot2{,}72$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai mẫu cùng khối lượng đầu nên cùng $N_0$: $N=N_0\\cdot2^{-t/T}$. $N_B\\gt N_A$ nên mẫu A già hơn.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{N_B}{N_A}=2^{(t_A-t_B)/T}=2{,}72$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t_A-t_B=T\\log_2 2{,}72\\approx138{,}2\\cdot1{,}4436\\approx199{,}5$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $138{,}3$ ngày là dùng $\\ln2{,}72$ thay cho $\\log_2 2{,}72$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $237{,}7$ ngày là coi số hạt giảm tuyến tính: $T(2{,}72-1)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $375{,}9$ ngày là lấy $T\\cdot2{,}72$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
    "difficultySource": "ai",
    "distractorNotes": {
     "A": "Dùng ln thay cho log2.",
@@ -1277,13 +1234,5 @@
     "D": "Nhầm với thời gian sống trung bình 1/λ."
    }
   }
- },
- {
-  "id": 1549435,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Trùng ý với 673103 (máy đếm, 2 h → 6 h gấp 2,3 lần, T = 4,71 h); giữ 673103."
- },
- {
-  "id": 1550758,
-  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Trùng ý với 736005 (hệ thức λ = ln2/T); giữ 736005."
  }
 ]
