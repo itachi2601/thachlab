@@ -1,21 +1,22 @@
 "use client";
 
 import { useState } from "react";
-import { CalendarCheck, NotebookPen, PlayCircle } from "lucide-react";
+import { CalendarCheck, Landmark, NotebookPen, PlayCircle } from "lucide-react";
 import HomeroomDailyReport from "@/components/dashboard/HomeroomDailyReport";
 import HomeroomWeeklyEditor from "@/components/dashboard/HomeroomWeeklyEditor";
 import HomeroomVideoReads from "@/components/dashboard/HomeroomVideoReads";
+import HomeroomPortalSnapshot from "@/components/dashboard/HomeroomPortalSnapshot";
 
 type Student = { id: string; name: string; className: string };
 
-/** Tab "Sinh hoạt lớp" của GVCN: theo dõi điểm danh hàng ngày + soạn nội dung sinh hoạt tuần. */
+/** Tab "Sinh hoạt lớp" của GVCN: điểm danh hàng ngày, nội dung sinh hoạt tuần, video, số liệu portal trường. */
 export default function HomeroomShcnPanel({ courseId, students }: { courseId: number; students: Student[] }) {
-  const [view, setView] = useState<"daily" | "weekly" | "video">("daily");
+  const [view, setView] = useState<"daily" | "weekly" | "video" | "portal">("daily");
 
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap gap-2">
-        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen], ["video", "Ai đã xem video", PlayCircle]] as const).map(([id, label, Icon]) => (
+        {([["daily", "Điểm danh hàng ngày", CalendarCheck], ["weekly", "Nội dung sinh hoạt tuần", NotebookPen], ["video", "Ai đã xem video", PlayCircle], ["portal", "Số liệu portal trường", Landmark]] as const).map(([id, label, Icon]) => (
           <button
             key={id}
             onClick={() => setView(id)}
@@ -25,7 +26,7 @@ export default function HomeroomShcnPanel({ courseId, students }: { courseId: nu
           </button>
         ))}
       </div>
-      {view === "daily" ? <HomeroomDailyReport courseId={courseId} students={students} /> : view === "weekly" ? <HomeroomWeeklyEditor courseId={courseId} /> : <HomeroomVideoReads courseId={courseId} />}
+      {view === "daily" ? <HomeroomDailyReport courseId={courseId} students={students} /> : view === "weekly" ? <HomeroomWeeklyEditor courseId={courseId} /> : view === "video" ? <HomeroomVideoReads courseId={courseId} /> : <HomeroomPortalSnapshot courseId={courseId} students={students} />}
     </div>
   );
 }

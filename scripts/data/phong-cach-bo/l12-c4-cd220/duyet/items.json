@@ -1,0 +1,982 @@
+[
+ {
+  "id": 2052,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #5156 (hỏi pha tại thời điểm t của i = I0cos100πt), giữ #5156; câu này còn nhiễu 70πt bịa."
+ },
+ {
+  "id": 2054,
+  "ghiChu": "VIẾT LẠI · B6, B7, B11 · Phương án lệch cấu trúc (có/không đơn vị rad), nhiễu 'π/6' và '4 rad' không ứng hiểu lầm thật; thay bằng nhầm pha ban đầu với pha tại thời điểm t và đổi dấu pha.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "$120\\pi$ rad.",
+    "$\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$ rad.",
+    "$\\dfrac{\\pi}{3}$ rad.",
+    "$-\\dfrac{\\pi}{3}$ rad."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện $i = 4\\cos\\left(120\\pi t + \\dfrac{\\pi}{3}\\right)$ có pha ban đầu là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dạng tổng quát $i=I_0\\cos(\\omega t+\\varphi)$: pha ban đầu là $\\varphi$, tức pha tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $i=4\\cos\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$: $I_0=4$ A, $\\omega=120\\pi$ rad/s, $\\varphi=\\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $120\\pi$ là tần số góc $\\omega$ (đơn vị rad/s); $\\left(120\\pi t+\\dfrac{\\pi}{3}\\right)$ là pha tại thời điểm $t$, chỉ bằng pha ban đầu khi $t=0$; $-\\dfrac{\\pi}{3}$ đổi sai dấu hằng số cộng trong ngoặc.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn pha ban đầu với tần số góc $\\omega$, là hệ số của $t$.",
+    "B": "Lẫn pha ban đầu với pha tại thời điểm $t$; pha ban đầu là giá trị pha lúc $t=0$.",
+    "D": "Đổi dấu hằng số cộng trong ngoặc côsin; đề cho $+\\dfrac{\\pi}{3}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2064,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11, B12 · Phương án dùng kí hiệu I (hiệu dụng) cho giá trị cực đại, thiếu khoảng cách số–đơn vị; lời giải dùng <br> và nhãn 'A.'. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "$4$ A.",
+    "$2{,}83$ A.",
+    "$2$ A.",
+    "$1{,}41$ A."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện trong mạch không phân nhánh có dạng $i = 2\\cos100\\pi t$ A. Cường độ dòng điện cực đại trong mạch là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biểu thức chuẩn $i=I_0\\cos(\\omega t+\\varphi)$: hệ số đứng trước hàm côsin là cường độ cực đại.</p><p class=\"text-base leading-relaxed my-2\">$i=2\\cos100\\pi t$ nên $I_0=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $4$ A là khoảng biến thiên từ $-2$ A đến $2$ A (đỉnh – đỉnh), không phải cực đại; $2{,}83$ A $=2\\sqrt{2}$ A là nhân thêm $\\sqrt{2}$ như thể $2$ A là giá trị hiệu dụng; $1{,}41$ A $=\\dfrac{2}{\\sqrt{2}}$ A là giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy khoảng từ $-2$ A đến $2$ A (đỉnh – đỉnh) làm giá trị cực đại.",
+    "B": "Coi $2$ A là giá trị hiệu dụng rồi nhân $\\sqrt{2}$; thực ra $2$ A đã là biên độ.",
+    "D": "Chia biên độ cho $\\sqrt{2}$ ra giá trị hiệu dụng, trong khi đề hỏi giá trị cực đại."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2065,
+  "ghiChu": "HỎI THẦY · B5 · Hai phương án sai: D (f = 50 Hz chứ không 100 Hz) và A (U = 100/√2 ≈ 70,7 V chứ không 50 V); đề nghị sửa A thành 'Điện áp hiệu dụng là 50√2 V.' hoặc ẩn."
+ },
+ {
+  "id": 2070,
+  "ghiChu": "VIẾT LẠI · B7, B12 · B (sin) và D (cos(100πt − π/2)) là cùng một biểu thức, nhiễu trùng nhau; thay D bằng lỗi ω = πf; lời giải bỏ <br>.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "$i = \\sqrt{3}\\cos(100\\pi t)$ (A).",
+    "$i = \\sqrt{6}\\sin(100\\pi t)$ (A).",
+    "$i = \\sqrt{6}\\cos(100\\pi t)$ (A).",
+    "$i = \\sqrt{6}\\cos(50\\pi t)$ (A)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có tần số $f = 50$ Hz có cường độ hiệu dụng $I = \\sqrt{3}$ A. Lúc $t = 0$, cường độ tức thời là $i = 2{,}45$ A. Biểu thức của dòng điện tức thời là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có dạng $i=I_0\\cos(\\omega t+\\varphi)$ với $I_0=I\\sqrt{2}$, $\\omega=2\\pi f$; pha ban đầu tìm từ $i(0)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot50=100\\pi$ rad/s; $I_0=\\sqrt{3}\\cdot\\sqrt{2}=\\sqrt{6}\\approx2{,}45$ A.</p><p class=\"text-base leading-relaxed my-2\">$i(0)=2{,}45$ A $=I_0$ nên $\\cos\\varphi=1$, suy ra $\\varphi=0$: $i=\\sqrt{6}\\cos(100\\pi t)$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy giá trị hiệu dụng $\\sqrt{3}$ A làm biên độ, cho $i(0)\\approx1{,}73$ A; B cho $i(0)=\\sqrt{6}\\sin0=0$; D dùng $\\omega=\\pi f=50\\pi$ rad/s, ứng với tần số $25$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy cường độ hiệu dụng làm biên độ: quên nhân $\\sqrt{2}$ để ra $I_0$.",
+    "B": "Dùng hàm sin nên $i(0)=0$, bỏ qua dữ kiện $i(0)=2{,}45$ A bằng giá trị cực đại.",
+    "D": "Tính $\\omega=\\pi f$ thay vì $2\\pi f$, nên tần số góc chỉ bằng một nửa."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2071,
+  "ghiChu": "HỎI THẦY · B7 · Đề cho U hiệu dụng 12 V nên U0 = 12√2 V, đáp án đúng là u = 12√2cos(100πt + π/3) V; phương án D (12cos…) sai, không phương án nào đúng."
+ },
+ {
+  "id": 2072,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 100 V, 300 V, 220 V là số bịa; thay bằng U0 (quên chia √2), U0/2 và lỗi không bình phương i/I0 (ra 100√6 V).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$100\\sqrt{2}$ V.",
+    "$200$ V.",
+    "$200\\sqrt{2}$ V.",
+    "$100\\sqrt{6}$ V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Mạch điện xoay chiều có độ lệch pha giữa điện áp và cường độ dòng điện chạy trong mạch là $\\pi/2$. Tại một thời điểm $t$, cường độ dòng điện trong mạch có giá trị 2 A thì điện áp giữa hai đầu mạch là $100\\sqrt{6}$ V. Biết cường độ dòng điện cực đại là 4 A. Điện áp hiệu dụng giữa hai đầu mạch điện có giá trị</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp và dòng điện vuông pha nên $\\left(\\dfrac{i}{I_0}\\right)^2+\\left(\\dfrac{u}{U_0}\\right)^2=1$.</p><p class=\"text-base leading-relaxed my-2\">$\\left(\\dfrac{2}{4}\\right)^2+\\dfrac{(100\\sqrt{6})^2}{U_0^2}=1$, nên $\\dfrac{60000}{U_0^2}=0{,}75$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_0=\\sqrt{80000}=200\\sqrt{2}$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U=\\dfrac{U_0}{\\sqrt{2}}=200$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $200\\sqrt{2}$ V là $U_0$, quên chia $\\sqrt{2}$; $100\\sqrt{2}$ V là lấy $U=\\dfrac{U_0}{2}$; $100\\sqrt{6}$ V ứng với viết $\\dfrac{i}{I_0}$ không bình phương: $0{,}5+\\dfrac{60000}{U_0^2}=1$ cho $U_0=200\\sqrt{3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Tính đúng $U_0=200\\sqrt{2}$ V nhưng lấy $U=U_0/2$ thay vì $U_0/\\sqrt{2}$.",
+    "C": "Dừng ở $U_0=200\\sqrt{2}$ V, quên chia $\\sqrt{2}$ để ra giá trị hiệu dụng.",
+    "D": "Viết $\\dfrac{i}{I_0}$ không bình phương trong hệ thức vuông pha nên $U_0=200\\sqrt{3}$ V."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2075,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Phương án thiếu khoảng cách số–đơn vị (5A, 50Hz, 0,02s), thiếu dấu chấm; lời giải dùng <br>. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "Cường độ dòng điện hiệu dụng bằng 5 A.",
+    "Tần số của dòng điện bằng 50 Hz.",
+    "Biên độ của dòng điện bằng 5 A.",
+    "Chu kì của dòng điện bằng 0,02 s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có cường độ tức thời là $i = 5\\cos(100\\pi t +\\varphi)$, kết luận nào sau đây là <b>sai</b>?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $i=I_0\\cos(\\omega t+\\varphi)$: hệ số trước côsin là biên độ, $f=\\dfrac{\\omega}{2\\pi}$, $T=\\dfrac{1}{f}$, giá trị hiệu dụng $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I_0=5$ A; $\\omega=100\\pi$ rad/s nên $f=50$ Hz, $T=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{5}{\\sqrt{2}}\\approx3{,}54$ A, không bằng $5$ A: kết luận A sai vì lấy biên độ làm giá trị hiệu dụng.</p><p class=\"text-base leading-relaxed my-2\">B, C, D đúng: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz; biên độ $I_0=5$ A; $T=\\dfrac{1}{50}=0{,}02$ s.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: $\\omega = 100\\pi$ nên $f = \\omega/2\\pi = 50$ Hz.",
+    "C": "Phát biểu này đúng: hệ số đứng trước hàm côsin là biên độ $I_0 = 5$ A.",
+    "D": "Phát biểu này đúng: $T = 1/f = 1/50 = 0{,}02$ s."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 2079,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Phương án C không xác định được (đề không cho u) chứ không phải sai dứt khoát; các ý còn lại trùng ý với #2075 (đọc I0, f từ biểu thức i), giữ #2075."
+ },
+ {
+  "id": 5144,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #2056 (i = 4cos(2πt/T), hỏi T là gì), giữ #2056."
+ },
+ {
+  "id": 5155,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Mơ hồ: phương án A (cường độ và chiều thay đổi tuần hoàn) cũng đúng với dòng xoay chiều, hai phương án đúng."
+ },
+ {
+  "id": 5156,
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu D '70πt' không ứng lỗi nào; thay bằng '100π' (nhầm pha với tần số góc). Giữ câu này thay cho #2052.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "$50\\pi t$.",
+    "$0$.",
+    "$100\\pi t$.",
+    "$100\\pi$."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một dòng điện xoay chiều có biểu thức cường độ dòng điện $i=4\\cos(100\\pi t)\\ (\\mathrm{A})$. Pha của dòng điện ở thời điểm t là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện $i=I_0\\cos(\\omega t+\\varphi)$ có pha tại thời điểm $t$ là đối số của hàm côsin: $\\omega t+\\varphi$.</p><p class=\"text-base leading-relaxed my-2\">Với $i=4\\cos(100\\pi t)$: $\\omega=100\\pi$ rad/s, $\\varphi=0$, nên pha là $100\\pi t$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0$ là pha ban đầu $\\varphi$; $100\\pi$ là tần số góc $\\omega$, thiếu thừa số $t$; $50\\pi t$ là lấy $\\pi f t$ thay cho $2\\pi f t$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lấy $\\pi f t$ thay cho $\\omega t=2\\pi f t$, nên hệ số chỉ còn một nửa.",
+    "B": "Lẫn pha tại thời điểm $t$ với pha ban đầu $\\varphi=0$.",
+    "D": "Lẫn pha với tần số góc $\\omega$: pha là $\\omega t+\\varphi$, phụ thuộc thời gian."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5157,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu D '100 Hz' không ứng lỗi nào và ghi chú C/D lệch nhau; thay D bằng 377 Hz (lẫn f với ω = 120π ≈ 377 rad/s).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "60 Hz.",
+    "50 Hz.",
+    "120 Hz.",
+    "377 Hz."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều có phương trình $u=220\\sqrt{2}\\cos(120\\pi t)\\ (\\mathrm{V},\\mathrm{s})$. Tần số của điện áp là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp $u=U_0\\cos(\\omega t)$ có tần số $f=\\dfrac{\\omega}{2\\pi}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=120\\pi$ rad/s nên $f=\\dfrac{120\\pi}{2\\pi}=60$ Hz.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 120 Hz là chia $\\omega$ cho $\\pi$ thay vì $2\\pi$; 50 Hz là tần số lưới điện quen thuộc, không tính từ phương trình; 377 Hz là giá trị $\\omega=120\\pi\\approx377$ rad/s, lẫn tần số với tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy luôn tần số lưới điện quen thuộc 50 Hz, không tính $f=\\dfrac{\\omega}{2\\pi}$ từ phương trình.",
+    "C": "Chia $\\omega$ cho $\\pi$ thay vì $2\\pi$, nên tần số bị nhân đôi.",
+    "D": "Lẫn tần số với tần số góc: $\\omega=120\\pi\\approx377$ rad/s."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5168,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Đáp án 'đèn luôn sáng' dựa vào quán tính nhiệt dây tóc (ngoài yêu cầu cần đạt) và mơ hồ với phương án 'tắt rồi sáng 100 lần'; số liệu 200 V lệch 220 V."
+ },
+ {
+  "id": 5177,
+  "ghiChu": "VIẾT LẠI · B7, B11 · Nhiễu 40√3 V và 40 V không ứng lỗi nào (cần cos = √3/4, 1/4); thay bằng lỗi chọn sai pha 'đang giảm' và lấy 0,015 s là T/2; '0,015' trong công thức thiếu {,}.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$-80\\sqrt{3}$ V.",
+    "$80\\sqrt{3}$ V.",
+    "$-80$ V.",
+    "$80$ V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Điện áp giữa hai đầu một đoạn mạch là $u=160\\cos(100\\pi t)$ (V) ($t$ tính bằng s). Tại thời điểm $t_1$, điện áp có giá trị $80$ V và đang giảm. Tại thời điểm $t_2=t_1+0{,}015$ s, điện áp có giá trị bằng</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng đường tròn pha: xác định pha tại $t_1$ từ giá trị và chiều biến thiên, rồi cộng góc quét $\\omega\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos\\varphi_1=\\dfrac{80}{160}=\\dfrac12$, đang giảm nên $\\varphi_1=\\dfrac{\\pi}{3}$; góc quét $\\Delta\\varphi=100\\pi\\cdot0{,}015=\\dfrac{3\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\varphi_2=\\dfrac{\\pi}{3}+\\dfrac{3\\pi}{2}=\\dfrac{11\\pi}{6}$, tương đương $-\\dfrac{\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">$u_2=160\\cos\\left(-\\dfrac{\\pi}{6}\\right)=80\\sqrt{3}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-80\\sqrt{3}$ V ứng với lấy $\\varphi_1=-\\dfrac{\\pi}{3}$ (nhầm chiều 'đang giảm'), khi đó $\\varphi_2=\\dfrac{7\\pi}{6}$; $-80$ V ứng với coi $0{,}015$ s là nửa chu kì (góc quét $\\pi$); $80$ V ứng với coi góc quét là trọn $2\\pi$, điện áp trở về giá trị cũ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy pha $t_1$ là $-\\dfrac{\\pi}{3}$ (ứng với đang tăng) nên pha $t_2$ là $\\dfrac{7\\pi}{6}$.",
+    "C": "Coi $0{,}015$ s là nửa chu kì nên chỉ cộng góc quét $\\pi$.",
+    "D": "Cho rằng sau $0{,}015$ s điện áp trở về giá trị cũ, không tính góc quét $\\dfrac{3\\pi}{2}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5178,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Phương án B, C thiếu khoảng cách 's'; ghi chú nhiễu A, C mô tả phép tính (T/24, 3T/8) không khớp lời giải; '$t_{tắt}$' có chữ Việt trong công thức. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\dfrac{1}{300}$ s.",
+    "$\\dfrac{1}{150}$ s.",
+    "$\\dfrac{1}{75}$ s.",
+    "$\\dfrac{1}{50}$ s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đèn ống được mắc vào mạng điện xoay chiều có phương trình $u=220\\sqrt{2}\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)\\ (\\mathrm{V})$. Biết rằng đèn sáng mỗi khi điện áp hai đầu đèn có độ lớn không nhỏ hơn $110\\sqrt{2}$ V. Khoảng thời gian đèn tắt trong một chu kì là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn tắt khi $|u|\\lt110\\sqrt{2}$ V $=\\dfrac{U_0}{2}$, tức $|\\cos\\varphi|\\lt\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Trong một chu kì, $|\\cos\\varphi|\\lt\\dfrac12$ ở hai cung, mỗi cung rộng $\\dfrac{\\pi}{3}$ (từ $\\dfrac{\\pi}{3}$ đến $\\dfrac{2\\pi}{3}$ và từ $\\dfrac{4\\pi}{3}$ đến $\\dfrac{5\\pi}{3}$), tổng $\\dfrac{2\\pi}{3}$, ứng với $\\dfrac{T}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{100\\pi}=0{,}02$ s nên thời gian tắt là $\\dfrac{T}{3}=\\dfrac{1}{150}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{1}{300}$ s $=\\dfrac{T}{6}$ chỉ là một cung tắt; $\\dfrac{1}{75}$ s $=\\dfrac{2T}{3}$ là thời gian đèn sáng; $\\dfrac{1}{50}$ s là cả chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính một cung tắt $\\dfrac{T}{6}$, quên cung tắt thứ hai trong chu kì.",
+    "C": "Lấy thời gian đèn sáng $\\dfrac{2T}{3}$ thay cho thời gian đèn tắt.",
+    "D": "Lấy cả chu kì $T$ làm thời gian tắt, quên đèn sáng khi $|u|\\ge110\\sqrt{2}$ V."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5179,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 0,0233 s lớn hơn cả chu kì, không ứng lỗi nào; thay bằng thời gian tắt T/3; lời giải một dòng dùng cos⁻¹.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "0,0100 s.",
+    "0,0133 s.",
+    "0,0200 s.",
+    "0,0067 s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chiếc đèn nêôn đặt dưới một điện áp xoay chiều $119\\ \\mathrm{V}-50\\ \\mathrm{Hz}$. Nó chỉ sáng lên khi điện áp tức thời giữa hai đầu bóng đèn lớn hơn $84\\ \\mathrm{V}$. Thời gian bóng đèn sáng trong một chu kỳ là</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn sáng khi $|u|\\gt84$ V; so ngưỡng với điện áp cực đại $U_0=U\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">$U_0=119\\sqrt{2}\\approx168$ V nên $84$ V $\\approx\\dfrac{U_0}{2}$; đèn sáng khi $|\\cos\\varphi|\\gt\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Trên đường tròn pha, điều kiện này ứng với 4 cung, mỗi cung $\\dfrac{\\pi}{3}$, tổng $\\dfrac{4\\pi}{3}$, tức $\\dfrac{2T}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{1}{50}=0{,}02$ s nên thời gian sáng $=\\dfrac{2}{3}\\cdot0{,}02\\approx0{,}0133$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}0100$ s là nửa chu kì; $0{,}0200$ s là cả chu kì; $0{,}0067$ s $=\\dfrac{T}{3}$ là thời gian đèn tắt.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng đèn sáng đúng nửa chu kì, bỏ qua ngưỡng $84$ V so với $U_0$.",
+    "C": "Lấy cả chu kì $T=0{,}02$ s làm thời gian sáng, quên đèn tắt khi $|u|\\lt84$ V.",
+    "D": "Tính ra thời gian đèn tắt $\\dfrac{T}{3}$ thay vì thời gian đèn sáng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5181,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8 · Ý c (Đúng) và ý d (Sai) gần như cùng một phát biểu 'cứ sau một khoảng thời gian thì đổi chiều', đúng/sai không dứt khoát; không có bối cảnh."
+ },
+ {
+  "id": 405876,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · Hai cặp phương án trùng nhau (50 Hz ở A, D; 100 Hz ở B, C) và trùng ý với #5157 (tần số từ ω), giữ #5157."
+ },
+ {
+  "id": 423399,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #416484 (I0 trong i = I0cos(ωt + φ) gọi là gì), giữ #416484."
+ },
+ {
+  "id": 432692,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đơn vị V nằm trong $…$ ('$220 V.$'), 'cos' thiếu dấu \\cos trong đề. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "220 V.",
+    "$220\\sqrt{2}$ V.",
+    "$110\\sqrt{2}$ V.",
+    "110 V."
+   ],
+   "question": "Suất điện động cảm ứng do một máy phát điện xoay chiều một pha tạo ra có biểu thức $e=220\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (V). Giá trị cực đại của suất điện động này là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động xoay chiều có dạng $e=E_0\\cos(\\omega t+\\varphi)$ nên giá trị cực đại $E_0$ là hệ số đứng trước hàm cos.</p><p class=\"text-base leading-relaxed my-2\">So với $e=220\\sqrt2\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)\\ \\text{V}$ thì $E_0=220\\sqrt2\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">A không đúng vì 220 V là giá trị hiệu dụng $E=\\dfrac{E_0}{\\sqrt2}=\\dfrac{220\\sqrt2}{\\sqrt2}$, không phải giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">C không đúng vì $110\\sqrt2\\ \\text{V}$ bằng một nửa $E_0$; hệ số của cos được đọc trực tiếp là $220\\sqrt2$.</p><p class=\"text-base leading-relaxed my-2\">D không đúng vì 110 V bằng một nửa giá trị hiệu dụng và nhỏ hơn rất nhiều so với $E_0=220\\sqrt2\\approx311\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm giá trị cực đại với giá trị hiệu dụng: chia cho $\\sqrt2$ không cần thiết.",
+    "C": "Chia biên độ cho 2 một cách tùy tiện; biên độ là hệ số đứng trước hàm cos.",
+    "D": "Chia cho 2 rồi bỏ $\\sqrt2$; biên độ đọc trực tiếp từ hệ số của cos."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 440492,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu C 'π/4' không ứng phép tính nào; thay bằng nhầm góc với độ lệch pha π/2 giữa e và Φ; đề thiếu 'ω', 'cos' không có \\cos; lời giải dùng <br>.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{\\pi}{3}$.",
+    "$\\dfrac{2\\pi}{3}$.",
+    "$\\dfrac{\\pi}{2}$.",
+    "$\\dfrac{\\pi}{6}$."
+   ],
+   "question": "Một khung dây dẫn phẳng quay đều với tốc độ góc $\\omega$ quanh một trục cố định nằm trong mặt phẳng khung, trong từ trường đều có vectơ cảm ứng từ vuông góc với trục quay. Suất điện động cảm ứng trong khung có biểu thức $e=E_0\\cos\\left(\\omega t-\\dfrac{\\pi}{6}\\right)$. Tại thời điểm $t=0$, vectơ pháp tuyến của mặt phẳng khung hợp với vectơ cảm ứng từ một góc",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ với $\\varphi$ là góc giữa $\\vec n$ và $\\vec B$ tại $t=0$; $e=-\\Phi'=\\omega\\Phi_0\\cos\\left(\\omega t+\\varphi-\\dfrac{\\pi}{2}\\right)$, tức $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$.</p><p class=\"text-base leading-relaxed my-2\">$\\varphi-\\dfrac{\\pi}{2}=-\\dfrac{\\pi}{6}$ nên $\\varphi=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\pi}{6}$ là lấy thẳng độ lớn pha ban đầu của $e$; $\\dfrac{2\\pi}{3}$ là trừ $\\dfrac{\\pi}{2}$ thay vì cộng ($\\left|-\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}\\right|$); $\\dfrac{\\pi}{2}$ là độ lệch pha giữa $e$ và $\\Phi$, không phải góc giữa $\\vec n$ và $\\vec B$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đổi dấu khi chuyển pha: lấy $-\\dfrac{\\pi}{6}-\\dfrac{\\pi}{2}$ thay vì $-\\dfrac{\\pi}{6}+\\dfrac{\\pi}{2}$.",
+    "C": "Lẫn góc giữa $\\vec n$ và $\\vec B$ với độ lệch pha $\\dfrac{\\pi}{2}$ giữa $e$ và $\\Phi$.",
+    "D": "Lấy luôn độ lớn pha của $e$ làm góc $(\\vec n,\\vec B)$, quên $e$ lệch pha $\\dfrac{\\pi}{2}$ so với $\\Phi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 446837,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với #416484 (cùng 4 phương án), thêm câu dẫn thừa về thiết bị gia dụng; giữ #416484."
+ },
+ {
+  "id": 453718,
+  "ghiChu": "VIẾT LẠI · B6, B7, B11 · Đã đọc hình: u(0) = U0/2 đang tăng, u(1 s) = U0/2 đang giảm, ω = 2π/3 rad/s đúng; nhiễu 2π/5 không ứng lỗi nào, thay bằng 2π (coi 1 s là chu kì); phương án thiếu đơn vị.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\dfrac{4\\pi}{3}$ rad/s.",
+    "$\\dfrac{2\\pi}{3}$ rad/s.",
+    "$\\dfrac{\\pi}{3}$ rad/s.",
+    "$2\\pi$ rad/s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đồ thị phụ thuộc thời gian của điện áp xoay chiều được cho như hình vẽ. Tần số góc của điện áp là</p><figure class=\"fig\"><div class=\"rounded-lg bg-white p-2\"><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/14/1789817493790-cau44-do-thi-u-t.jpg\" alt=\"Đồ thị điện áp xoay chiều theo thời gian\" class=\"w-full h-auto rounded\" /></div><figcaption>Đồ thị u(t)</figcaption></figure>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng đường tròn pha cho $u=U_0\\cos(\\omega t+\\varphi)$ với $U_0=200\\sqrt{2}$ V. Tại $t=0$, $u=\\dfrac{U_0}{2}$ và đang tăng nên pha là $-\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=1$ s, $u=\\dfrac{U_0}{2}$ và đang giảm nên pha là $\\dfrac{\\pi}{3}$; góc quét trong 1 s là $\\Delta\\varphi=\\dfrac{\\pi}{3}-\\left(-\\dfrac{\\pi}{3}\\right)=\\dfrac{2\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{\\Delta\\varphi}{\\Delta t}=\\dfrac{2\\pi/3}{1}=\\dfrac{2\\pi}{3}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\pi}{3}$ rad/s chỉ là góc từ pha $-\\dfrac{\\pi}{3}$ tới $0$; $\\dfrac{4\\pi}{3}$ rad/s gấp đôi góc quét; $2\\pi$ rad/s là coi 1 s là một chu kì, trong khi tại $t=1$ s điện áp có cùng giá trị nhưng ngược chiều biến thiên.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân đôi góc quét: tính sai góc giữa hai vị trí pha trên đường tròn.",
+    "C": "Chỉ tính góc từ pha $-\\dfrac{\\pi}{3}$ tới $0$, thiếu một nửa góc quét.",
+    "D": "Coi 1 s là một chu kì vì $u$ có cùng giá trị, bỏ qua chiều biến thiên ngược nhau."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 454772,
+  "ghiChu": "HỎI THẦY · B11 · Đáp án đúng (T = 0,04 s, P = 400 W), nhưng hình ghi trục thời gian '-0.00, -0.01, …, -0.10' (dấu trừ, dấu chấm) dễ đọc thành thời điểm âm — cần vẽ lại hình; lời giải gộp 4 ý một đoạn."
+ },
+ {
+  "id": 457431,
+  "ghiChu": "HỎI THẦY · B12 · Đã đọc hình, đáp án 4 ý đúng (B đi lên từ (1), dòng trong BC từ B đến C); nhưng lời giải chữ vụn bằng <br> và 2 ảnh lời giải (hình 15, 16) mang watermark 'thukhoadaihoc.vn' — cần thầy quyết bỏ/vẽ lại ảnh trước khi viết lại."
+ },
+ {
+  "id": 457765,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Đã đọc hình (T = 0,02 s, u(0) = 0 đang giảm), đáp án đúng; phương án viết 'cos' không có \\cos, '(V)' dính trong công thức. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$u=200\\cos\\left(200\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$u=200\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$u=200\\cos\\left(200\\pi t+\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$u=200\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)."
+   ],
+   "question": "Hình vẽ bên là đồ thị biểu diễn điện áp xoay chiều theo thời gian giữa hai đầu của một đoạn mạch điện xoay chiều. Biểu thức điện áp theo thời gian là <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260038443-hinh-8.png\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều $u=U_0\\cos(\\omega t+\\varphi)$: đọc biên độ, chu kì và pha ban đầu từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $U_0=200$ V. Hai điểm cắt trục liên tiếp cách nhau $0{,}01$ s (nửa chu kì) nên $T=0{,}02$ s, $\\omega=\\dfrac{2\\pi}{T}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$, $u=0$ và sau đó $u$ giảm (đồ thị đi xuống vùng âm) nên $\\varphi=+\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow u=200\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (V)</p><p class=\"text-base leading-relaxed my-2\">Sai vì $200\\pi$: lấy $T=0{,}01$ s (nửa chu kì) làm chu kì, $\\dfrac{2\\pi}{0{,}01}=200\\pi$. Sai vì $-\\dfrac{\\pi}{2}$: với $\\varphi=-\\dfrac{\\pi}{2}$ thì $u=200\\sin(100\\pi t)$ tăng ngay sau $t=0$, trái với đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm $\\omega$ với $2\\pi f$ khi đọc chu kì từ đồ thị và đoán sai pha ban đầu: $u$ đang giảm qua 0.",
+    "C": "Tính sai $\\omega$ gấp đôi do đọc sai chu kì trên đồ thị; chỉ phần pha ban đầu là hợp lí.",
+    "D": "Đúng $\\omega$ nhưng đoán sai dấu pha ban đầu: $u=0$ và đang giảm ứng với $+\\frac{\\pi}{2}$, không phải $-\\frac{\\pi}{2}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464043,
+  "ghiChu": "VIẾT LẠI · B6, B7 · Đáp án đúng dài nhất, nhiễu 'không đổi', 'luôn bằng 0' quá lộ; thay bằng hiểu lầm thật: chỉ đổi chiều mà độ lớn không đổi, biến thiên tuần hoàn nhưng không đổi chiều.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "biến thiên điều hòa theo thời gian.",
+    "có độ lớn không đổi, chỉ có chiều thay đổi tuần hoàn.",
+    "biến thiên tuần hoàn theo thời gian nhưng không đổi chiều.",
+    "có độ lớn tăng đều theo thời gian."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều hình sin là dòng điện có cường độ</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều hình sin có cường độ biến thiên điều hòa theo thời gian: $i=I_0\\cos(\\omega t+\\varphi)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: dòng có độ lớn không đổi chỉ đổi chiều không phải hình sin; dòng biến thiên tuần hoàn mà không đổi chiều là dòng một chiều biến đổi; cường độ tăng đều không tuần hoàn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Coi \"đổi chiều\" là đủ để thành dòng xoay chiều hình sin, bỏ qua độ lớn phải biến thiên điều hòa.",
+    "C": "Nhầm dòng một chiều biến đổi tuần hoàn (không đổi chiều) với dòng xoay chiều.",
+    "D": "Nhầm biến thiên theo thời gian với tăng đều; cường độ dòng xoay chiều biến thiên tuần hoàn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464049,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B2 · Mẹo đếm '2f − 1 lần trong giây đầu' phụ thuộc cách đếm điểm t = 0 và t = 1 s, mơ hồ và ngoài yêu cầu cần đạt."
+ },
+ {
+  "id": 464053,
+  "ghiChu": "VIẾT LẠI · B8 · Thiếu bối cảnh khung dây quay; ý b và c cùng kiểm E0 = NBSω (một ý là phủ định của ý kia); thay c bằng hiểu lầm 'e cùng pha với Φ'.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "question": "Một khung dây phẳng gồm $N$ vòng, diện tích mỗi vòng $S$, quay đều với tốc độ góc $\\omega$ quanh một trục vuông góc với cảm ứng từ $\\vec B$ của một từ trường đều. Từ thông qua khung là $\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ với $\\Phi_0=NBS$; suất điện động cảm ứng trong khung có giá trị cực đại $E_0$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$\\left(\\dfrac{\\Phi}{\\Phi_0}\\right)^2+\\left(\\dfrac{e}{E_0}\\right)^2=1$.",
+     "answer": true
+    },
+    {
+     "text": "$E_0=NBS\\omega$.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động $e$ biến thiên cùng pha với từ thông $\\Phi$.",
+     "answer": false
+    },
+    {
+     "text": "Khi $\\Phi=\\Phi_0$ thì $e=0$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Phi=\\Phi_0\\cos(\\omega t+\\varphi)$ nên $e=-\\Phi'=\\Phi_0\\omega\\sin(\\omega t+\\varphi)$, với $E_0=\\Phi_0\\omega=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\dfrac{\\Phi}{\\Phi_0}=\\cos(\\omega t+\\varphi)$ và $\\dfrac{e}{E_0}=\\sin(\\omega t+\\varphi)$ nên tổng bình phương bằng $1$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E_0=\\Phi_0\\omega=NBS\\omega$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $e$ chậm pha $\\dfrac{\\pi}{2}$ so với $\\Phi$ (vuông pha), chứ không cùng pha.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $\\Phi=\\Phi_0$ thì $\\cos(\\omega t+\\varphi)=1$ nên $\\sin(\\omega t+\\varphi)=0$, suy ra $e=0$.</p>",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 464055,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #5145 (đếm số lần i/u qua 0 trong 1 s với f = 50 Hz, đáp số 100), câu dẫn '(pha ban đầu bất kì thông thường)' mơ hồ; giữ #5145."
+ },
+ {
+  "id": 568867,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #416484 (I0 trong i = I0cos(ωt + φ) gọi là gì, lô 02), giữ #416484."
+ },
+ {
+  "id": 575037,
+  "ghiChu": "HỎI THẦY · B10 · Đã đọc hình: các điểm i = 0 ghi 1,0; 2,0; 3,0 ms nên T = 2 ms và lần đổi chiều đầu (từ −I0/2 lên 0) là T/12 ≈ 0,17 ms (làm tròn 0,2); đáp số 1,7 lại dùng T = 20 ms — hình hoặc đáp số sai."
+ },
+ {
+  "id": 605992,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i, lô 01), nhiễu '3 rad' bịa; giữ #2054."
+ },
+ {
+  "id": 611065,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #2064 (đọc I0 từ i = I0cos100πt, lô 01), giữ #2064."
+ },
+ {
+  "id": 621418,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #2054 (pha ban đầu đọc từ biểu thức i), nhiễu '100 rad' bịa; giữ #2054."
+ },
+ {
+  "id": 623847,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý với #416484 (I0 gọi là gì), thêm câu dẫn thừa về thiết bị gia dụng; giữ #416484."
+ },
+ {
+  "id": 633137,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án có ngoặc kép '\\left(\\left(' thừa, '38,4' thiếu {,}; đã tự giải E0 = NBSω = 384π V, φ = −π/2. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$e=38{,}4\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$e=384\\pi\\cos(40\\pi t)$ (V).",
+    "$e=38{,}4\\pi\\sin\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V).",
+    "$e=384\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)."
+   ],
+   "question": "Một khung dây dẫn hình chữ nhật gồm 200 vòng, có kích thước 40 cm × 60 cm, được đặt trong từ trường đều có độ lớn cảm ứng từ bằng 0,2 T. Trục quay của khung dây nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ. Khung dây quay đều với tốc độ 1200 vòng/phút. Chọn  $t_0=0$  là thời điểm mặt phẳng khung dây vuông góc với vector cảm ứng từ. Biểu thức suất điện động cảm ứng  $e\\left(t\\right)$  xuất hiện trong khung dây dẫn đó là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động cảm ứng $e=-\\dfrac{d\\Phi}{dt}$ với từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi_0)$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi f=2\\pi\\cdot\\dfrac{1200}{60}=40\\pi$ rad/s; $S=0{,}4\\cdot0{,}6=0{,}24\\ m^2$.</p><p class=\"text-base leading-relaxed my-2\">Lúc $t=0$ khung vuông góc $\\vec B$ nên $\\varphi_0=0$: $\\Phi=200\\cdot0{,}2\\cdot0{,}24\\cos(40\\pi t)=9{,}6\\cos(40\\pi t)$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$e=-\\Phi'=9{,}6\\cdot40\\pi\\sin(40\\pi t)=384\\pi\\sin(40\\pi t)=384\\pi\\cos\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C có biên độ $38{,}4\\pi$ V, không bằng $NBS\\omega=384\\pi$ V (nhỏ hơn 10 lần). C còn dùng $\\sin\\left(40\\pi t-\\dfrac{\\pi}{2}\\right)=-\\cos(40\\pi t)$ nên pha không khớp. B có pha 0: $e=384\\pi$ V tại $t=0$, nhưng khung vuông góc $\\vec B$ thì $e=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 670442,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đã đọc hình (I0 = √2 A, cực đại tại t = 0, T = 0,02 s), đáp án đúng; 'sin', 'cos' thiếu dấu \\, đề nói 'i ở hai đầu đoạn mạch'. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "$i=\\sqrt{2}\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=2\\sin\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=2\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A).",
+    "$i=\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (A)."
+   ],
+   "question": "Hình bên là đồ thị biểu diễn sự phụ thuộc của cường độ dòng điện xoay chiều $i$ qua một đoạn mạch vào thời gian $t$. Biểu thức cường độ dòng điện là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046679146-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc biên độ, chu kì và pha ban đầu từ đồ thị: $I_0=\\sqrt2$ A; $i$ cực đại ở $t=0$ và cực đại tiếp ở $t=0{,}02$ s nên $T=0{,}02$ s, $\\omega=\\frac{2\\pi}{T}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$i=\\sqrt2\\cos(100\\pi t)$ và $\\cos x=\\sin\\left(x+\\frac\\pi2\\right)$ nên $i=\\sqrt2\\sin\\left(100\\pi t+\\frac\\pi2\\right)$ (A).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: hai phương án có biên độ 2 A sai vì đồ thị chỉ lên tới $\\sqrt2\\approx1{,}41$ A. Các phương án $\\cos\\left(100\\pi t+\\frac\\pi2\\right)$ bằng $-\\sin(100\\pi t)$, tại $t=0$ bằng 0, trong khi đồ thị đạt cực đại tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672834,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · 'cos' thiếu \\cos trong đề và cả 4 phương án (KaTeX hiển thị c·o·s nghiêng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$i=\\dfrac{U_0}{R}\\cos(\\omega t+\\pi)$.",
+    "$i=\\dfrac{U_0}{R}\\cos(\\omega t)$.",
+    "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t+\\dfrac{\\pi}{2}\\right)$.",
+    "$i=\\dfrac{U_0}{R}\\cos\\left(\\omega t-\\dfrac{\\pi}{2}\\right)$."
+   ],
+   "question": "Điện áp giữa hai đầu một điện trở $R$ là $u=U_0\\cos\\omega t$. Cường độ dòng điện chạy qua điện trở là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch chỉ có điện trở thuần: $i=\\dfrac{u}{R}=\\dfrac{U_0}{R}\\cos\\omega t$, nên $i$ cùng pha với $u$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (pha $\\pi$) là ngược pha, không đúng với điện trở. C (cos$(\\omega t+\\dfrac{\\pi}{2})$) là $i$ sớm pha $\\dfrac{\\pi}{2}$ so với $u$, đó là mạch chỉ có tụ điện. D ($\\omega t-\\dfrac{\\pi}{2}$) là $i$ trễ pha $\\dfrac{\\pi}{2}$ so với $u$, đó là mạch chỉ có cuộn cảm thuần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673632,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · 'cos' thiếu \\cos, phương án B thiếu dấu chấm và có khoảng trắng '3 T/8', dấu chấm cách xa. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$t=\\dfrac{T}{8}$.",
+    "$t=\\dfrac{3T}{8}$.",
+    "$t=\\dfrac{T}{4}$.",
+    "$t=\\dfrac{T}{2}$."
+   ],
+   "question": "Biểu thức cường độ dòng điện trong mạch là $i=4\\cos\\left(100\\pi t-\\dfrac{\\pi}{4}\\right)$ (A). Dòng điện đổi chiều lần đầu tiên tại thời điểm",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện đổi chiều khi $i$ đi qua giá trị $0$, tức $\\cos\\varphi = 0$ với pha $\\varphi = 100\\pi t - \\dfrac{\\pi}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 0$: $\\varphi = -\\dfrac{\\pi}{4}$, $i = 4\\cos\\left(-\\dfrac{\\pi}{4}\\right) \\gt 0$ và pha tăng dần theo $t$. Lần đầu $i = 0$ khi $\\varphi = \\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$100\\pi t - \\dfrac{\\pi}{4} = \\dfrac{\\pi}{2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t = \\dfrac{3\\pi/4}{100\\pi} = 0{,}0075\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">Chu kì $T = \\dfrac{2\\pi}{100\\pi} = 0{,}02\\ \\text{s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$t = \\dfrac{0{,}0075}{0{,}02}T = \\dfrac{3T}{8}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $t = \\dfrac{T}{8}$: lúc đó $\\varphi = 0$, $i = 4\\ \\text{A}$ cực đại chứ không đổi chiều. Sai vì $t = \\dfrac{T}{4}$ và $t = \\dfrac{T}{2}$: lúc đó $\\varphi = \\dfrac{\\pi}{4}$ và $\\dfrac{3\\pi}{4}$, $i = \\pm 2\\sqrt{2}\\ \\text{A} \\neq 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673755,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #614488 (từ 0 đến cực đại mất T/4, suy T hoặc f), giữ #614488."
+ },
+ {
+  "id": 677063,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án dùng dấu chấm nhân '0,5.\\sin', '50\\pi .', '0,5' thiếu {,}; đã tự giải e = 50πcos(100πt − π/3) V. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$e=0{,}5\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
+    "$e=-0{,}5\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (V).",
+    "$e=-50\\pi\\sin(100\\pi t)$ (V).",
+    "$e=50\\pi\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (V)."
+   ],
+   "question": "Khung dây kim loại phẳng gồm 500 vòng, diện tích mỗi vòng là 100 cm<sup>2</sup>, khung dây quay đều với tốc độ 3 000 vòng/phút quanh trục nằm trong mặt phẳng khung dây và vuông góc với các đường sức từ của một từ trường đều có độ lớn cảm ứng từ bằng 0,1 T. Chọn gốc thời gian (t = 0) là thời điểm vector pháp tuyến  $\\vec{n}$  của mặt phẳng khung dây hợp với vector cảm ứng từ  $\\vec{B}$  một góc 30°. Biểu thức biểu diễn sự biến thiên của suất điện động cảm ứng xuất hiện trong khung dây theo thời gian là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khung quay đều trong từ trường đều: từ thông $\\Phi=NBS\\cos(\\omega t+\\varphi_0)$ với $\\varphi_0$ là góc giữa $\\vec{n}$ và $\\vec{B}$ lúc $t=0$; suất điện động $e=-\\Phi'(t)$ (định luật Faraday).</p><p class=\"text-base leading-relaxed my-2\">$\\omega=2\\pi n=2\\pi\\cdot\\dfrac{3000}{60}=100\\pi$ rad/s và $\\varphi_0=30^\\circ=\\dfrac{\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">$NBS=500\\cdot 0{,}1\\cdot 100\\cdot 10^{-4}=0{,}5$ Wb nên $\\Phi=0{,}5\\cos\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ Wb.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow e=-\\Phi'(t)=0{,}5\\cdot 100\\pi\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)=50\\pi\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy biên độ từ thông $0{,}5$ Wb làm biên độ suất điện động, quên nhân với $\\omega=100\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B viết $e=-\\Phi$ (không lấy đạo hàm), còn C bỏ mất pha ban đầu $\\dfrac{\\pi}{6}$ và sai dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478980,
+  "ghiChu": "HỎI THẦY · B3, B11, B12 · Đã đọc hình b (cực đại ở t = 0, 15, 30 ms nên T = 15 ms, đáp số 67 đúng). Câu 'B = 8,00.10 T' mất số mũ và B, d, N không dùng cho câu hỏi tần số → bỏ; lời giải viết '15.10^{-3}', thiếu dòng chốt. | kiem-code: số mũ trục thời gian hình b mờ; đáp số 67 Hz chỉ đúng nếu đơn vị là ms."
+ },
+ {
+  "id": 1479840,
+  "ghiChu": "HỎI THẦY · B1, B8 · Đề bị cụt: biểu thức i1, i2, i3 mất (chỉ còn ma trận rỗng), 'bằng (ith = 0)' sai câu; không dựng lại từ lời giải. Lời giải cho i1 = 8cos(100πt), i2 = 8cos(100πt + 2π/3) → 4√3 ≈ 6,9 A đúng nếu đề vậy — thầy xác nhận biểu thức gốc."
+ },
+ {
+  "id": 1480403,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #416484 (I0 được gọi là gì, lô 02); giữ #416484."
+ },
+ {
+  "id": 1481046,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đã đọc hình (u = 0 đang giảm tại t = 0; các lần qua 0 đi lên ở 0,01 s và 0,03 s nên T = 0,02 s): đáp án B đúng. Phương án viết 'cos' không dấu \\, '−' Unicode, đơn vị (V) trong công thức → sửa kí hiệu (chạm chữ phương án đúng, chỉ định dạng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$u=200\\cos\\left(200\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)",
+    "$u=200\\cos\\left(100\\pi t+\\dfrac{\\pi}{2}\\right)$ (V)",
+    "$u=200\\cos\\left(200\\pi t+\\dfrac{\\pi}{2}\\right)$ (V)",
+    "$u=200\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ (V)"
+   ],
+   "question": "Hình vẽ bên là đồ thị biểu diễn điện áp xoay chiều theo thời gian giữa hai đầu của một đoạn mạch điện xoay chiều.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046258586-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Biểu thức điện áp theo thời gian là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Viết $u=U_0\\cos(\\omega t+\\varphi)$ rồi đọc $U_0$, chu kì và pha ban đầu từ đồ thị.</p><p class=\"text-base leading-relaxed my-2\">Từ đồ thị $U_0=200$ V; $u$ bằng 0 tại $t=0$ và $t=0{,}01$ s nên nửa chu kì là $0{,}01$ s, suy ra $T=0{,}02$ s và $\\omega=\\dfrac{2\\pi}{T}=100\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $u=0$ và đang giảm (đồ thị đi xuống) nên $\\varphi=+\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C có $\\omega=200\\pi$ rad/s ứng với $T=0{,}01$ s, tức lấy nửa chu kì làm chu kì. D có $\\varphi=-\\dfrac{\\pi}{2}$ ứng với $u$ đang tăng qua 0, trái với đồ thị đi xuống tại $t=0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481736,
+  "ghiChu": "HỎI THẦY · B10 · Đã đọc hình: biên độ 3 ô và 2 ô, khi đường nhỏ cực đại thì đường lớn ở 2/3 biên → cos Δφ = 2/3, Δφ ≈ 48,2° đúng. Nhưng ảnh lời giải hinh-19 in chìm 'thukhoadaihoc.vn' (bản quyền, như #457431) — không được đổi ảnh, thầy quyết thay/bỏ ảnh."
+ },
+ {
+  "id": 1549163,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #2076 (ω được gọi là gì, lô 01); giữ #2076."
+ },
+ {
+  "id": 1549164,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #2056 (T được gọi là gì, lô 01); giữ #2056."
+ },
+ {
+  "id": 1549165,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5156 (pha của dòng điện ở thời điểm t, lô 01); giữ #5156."
+ },
+ {
+  "id": 1549170,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đề 'cos' không dấu \\, '(V)' trong công thức; phương án '60V' sát; lời giải thiếu chốt cuối, chưa giải thích nhiễu 60 V. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$60\\sqrt{2}$ V",
+    "120 V",
+    "$120\\sqrt{2}$ V",
+    "60 V"
+   ],
+   "question": "Điện áp $u=120\\cos\\left(100\\pi t+\\dfrac{\\pi}{12}\\right)$ (V) có giá trị cực đại là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $u=U_0\\cos(\\omega t+\\varphi)$, hệ số đứng trước hàm cos là điện áp cực đại: $U_0=120$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $60\\sqrt{2}$ V là giá trị hiệu dụng $U=\\dfrac{U_0}{\\sqrt{2}}$; $120\\sqrt{2}$ V là nhân nhầm thêm $\\sqrt{2}$; 60 V là lấy nửa biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549171,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5145 (số lần u = 0 trong mỗi giây với ω = 100π, lô 01); giữ #5145."
+ },
+ {
+  "id": 1549172,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đề dùng '–' thay dấu trừ, 'sin' không dấu \\, thiếu đơn vị (A); phương án '$5\\sqrt2 A.$' đơn vị trong công thức; thiếu Sai vì. Đáp án A đúng. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "$5\\sqrt{2}$ A",
+    "5 A",
+    "$10\\sqrt{2}$ A",
+    "10 A"
+   ],
+   "question": "Biểu thức cường độ dòng điện trong đoạn mạch xoay chiều là $i=10\\sqrt{2}\\sin\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (A). Ở thời điểm $t=\\dfrac{1}{200}$ s, cường độ dòng điện trong mạch có giá trị",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại $t=\\dfrac{1}{200}$ s: $100\\pi t=\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$i=10\\sqrt{2}\\sin\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{3}\\right)=10\\sqrt{2}\\sin\\dfrac{\\pi}{6}=5\\sqrt{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $10\\sqrt{2}$ A là giá trị cực đại (bỏ quên pha); 10 A là giá trị hiệu dụng; 5 A là quên hệ số $\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549174,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #5158 (mạng 220 V – 50 Hz, pha ban đầu 0, viết biểu thức u, lô 01); giữ #5158."
+ },
+ {
+  "id": 1549175,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Trùng ý #2071 (lô 01, đang hỏi thầy vì phương án D thiếu √2) nhưng câu này đủ √2 — có thể giữ câu này thay #2071. Sửa 'cos'/'sin' không dấu \\, đơn vị V trong công thức (chạm chữ phương án đúng, chỉ định dạng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "$u=12\\cos(100\\pi t)$ (V)",
+    "$u=12\\sqrt{2}\\sin(100\\pi t)$ (V)",
+    "$u=12\\sqrt{2}\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (V)",
+    "$u=12\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (V)"
+   ],
+   "question": "Dòng điện chạy qua đoạn mạch xoay chiều có dạng $i=2\\cos(100\\pi t)$ (A), điện áp giữa hai đầu đoạn mạch có giá trị hiệu dụng là 12 V và sớm pha $\\dfrac{\\pi}{3}$ so với dòng điện. Biểu thức của điện áp giữa hai đầu đoạn mạch là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=2\\cos(100\\pi t)$ có $\\varphi_i=0$; điện áp sớm pha $\\dfrac{\\pi}{3}$ nên $\\varphi_u=\\varphi_i+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$U_0=U\\sqrt{2}=12\\sqrt{2}$ V, nên $u=12\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lấy 12 V (giá trị hiệu dụng) làm biên độ và bỏ độ lệch pha; B có pha ban đầu $-\\dfrac{\\pi}{2}$; C cho $u$ trễ pha $\\dfrac{\\pi}{3}$ so với $i$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549176,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên ý #5172 (f = 50 Hz, khoảng thời gian giữa hai lần i = 0, lô 01); giữ #5172."
+ },
+ {
+  "id": 1549177,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án C đúng (pha π/3 → 2π/3, u = −200√2 V). Đề 'cos' không dấu \\, phương án đơn vị '(V)' lẫn kiểu; thiếu Sai vì. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "−200 V",
+    "$200\\sqrt{3}$ V",
+    "$-200\\sqrt{2}$ V",
+    "400 V"
+   ],
+   "question": "Điện áp $u=400\\sqrt{2}\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ ($u$ tính bằng V, $t$ tính bằng s). Tại thời điểm $t$, điện áp có giá trị $200\\sqrt{2}$ V và đang giảm. Sau thời điểm đó $\\dfrac{1}{300}$ s, điện áp có giá trị là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=200\\sqrt{2}$ V $=\\dfrac{U_0}{2}$ và đang giảm nên pha lúc đó là $\\dfrac{\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Sau $\\Delta t=\\dfrac{1}{300}$ s, pha tăng thêm $\\omega\\Delta t=\\dfrac{100\\pi}{300}=\\dfrac{\\pi}{3}$, pha mới là $\\dfrac{2\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$u=400\\sqrt{2}\\cos\\dfrac{2\\pi}{3}=-200\\sqrt{2}$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: −200 V là quên hệ số $\\sqrt{2}$; $u$ đang giảm qua $\\dfrac{U_0}{2}$ và pha tăng thêm $\\dfrac{\\pi}{3}$ thì $u$ đã âm, nên $200\\sqrt{3}$ V và 400 V đều bị loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549179,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng (−√2/2 A). 'sin' không dấu \\, đơn vị A trong công thức; thiếu Sai vì. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\sqrt{2}$ A",
+    "$-\\dfrac{\\sqrt{2}}{2}$ A",
+    "0",
+    "$\\dfrac{\\sqrt{2}}{2}$ A"
+   ],
+   "question": "Cường độ dòng điện trong một đoạn mạch có biểu thức $i=\\sqrt{2}\\sin\\left(100\\pi t+\\dfrac{\\pi}{6}\\right)$ (A). Ở thời điểm $t=\\dfrac{1}{100}$ s, cường độ dòng điện trong mạch có giá trị",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại $t=\\dfrac{1}{100}$ s: $100\\pi t=\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$i=\\sqrt{2}\\sin\\left(\\pi+\\dfrac{\\pi}{6}\\right)=-\\sqrt{2}\\sin\\dfrac{\\pi}{6}=-\\dfrac{\\sqrt{2}}{2}$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\sqrt{2}}{2}$ A là quên đổi dấu khi cộng thêm $\\pi$; $\\sqrt{2}$ A là giá trị cực đại; 0 là chỉ thay $100\\pi t=\\pi$ mà bỏ pha ban đầu.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549181,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đề chữ trơn 'i = 4cos100πt', 'thời điểm$t=0$' dính chữ; phương án '2A' sát; lời giải thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 2,
+   "options": [
+    "0",
+    "2 A",
+    "4 A",
+    "$2\\sqrt{2}$ A"
+   ],
+   "question": "Cường độ dòng điện chạy trong một đoạn mạch có biểu thức $i=4\\cos(100\\pi t)$ (A). Tại thời điểm $t=0$, cường độ dòng điện tức thời trong mạch có giá trị bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại $t=0$: $i=4\\cos0=4$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\sqrt{2}$ A là giá trị hiệu dụng; 0 là nhầm $\\cos$ với $\\sin$; 2 A là lấy nửa biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549183,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng (i = 3cos(100πt + 5π/6), t = 1,2 s → −1,5√3 A). Số thập phân không {,}, đơn vị trong công thức; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "1,5 A",
+    "$-1{,}5\\sqrt{3}$ A",
+    "$1{,}5\\sqrt{3}$ A",
+    "3 A"
+   ],
+   "question": "Điện áp giữa hai đầu đoạn mạch có biểu thức $u=U_0\\cos\\left(100\\pi t+\\dfrac{\\pi}{3}\\right)$ (V). Biết cường độ dòng điện sớm pha $\\dfrac{\\pi}{2}$ rad so với điện áp và có giá trị cực đại bằng 3 A. Tại thời điểm $t=1{,}2$ s, cường độ dòng điện có giá trị bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i$ sớm pha $\\dfrac{\\pi}{2}$ so với $u$ nên $\\varphi_i=\\dfrac{\\pi}{3}+\\dfrac{\\pi}{2}=\\dfrac{5\\pi}{6}$, $i=3\\cos\\left(100\\pi t+\\dfrac{5\\pi}{6}\\right)$ (A).</p><p class=\"text-base leading-relaxed my-2\">Tại $t=1{,}2$ s: $100\\pi t=120\\pi$ là bội của $2\\pi$, nên $i=3\\cos\\dfrac{5\\pi}{6}=-1{,}5\\sqrt{3}$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}5\\sqrt{3}$ A là quên dấu của $\\cos\\dfrac{5\\pi}{6}$; 1,5 A là dùng nhầm $\\sin$; 3 A là bỏ quên pha ban đầu của $i$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549184,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án D đúng (1/600 s, 5/600 s). Đề '0,$5I_0$' cắt số trong công thức, 'sin' không dấu \\, thiếu đơn vị ở D; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "1/300 s và 2/300 s",
+    "1/400 s và 2/400 s",
+    "1/500 s và 3/500 s",
+    "1/600 s và 5/600 s"
+   ],
+   "question": "Dòng điện chạy qua một đoạn mạch có biểu thức $i=I_0\\sin(100\\pi t)$. Trong khoảng thời gian từ 0 đến 0,01 s, cường độ dòng điện tức thời có giá trị bằng $0{,}5I_0$ vào những thời điểm",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$T=0{,}02$ s; khoảng $0\\to0{,}01$ s ứng với $100\\pi t$ chạy từ $0$ đến $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$i=0{,}5I_0\\Rightarrow\\sin(100\\pi t)=\\dfrac{1}{2}\\Rightarrow100\\pi t=\\dfrac{\\pi}{6}$ hoặc $\\dfrac{5\\pi}{6}$, tức $t=\\dfrac{1}{600}$ s hoặc $\\dfrac{5}{600}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ứng với $\\sin=\\dfrac{\\sqrt{3}}{2}$; B ứng với $\\sin=\\dfrac{\\sqrt{2}}{2}$ và $\\sin=1$; C không ứng với giá trị đặc biệt nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549185,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng (1/400 s, 3/400 s). Đề chữ trơn 'u = U0cos(100πt − π/2)', '0,5U0√2' rối; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "1/300 s và 2/300 s",
+    "1/400 s và 3/400 s",
+    "1/500 s và 3/500 s",
+    "1/600 s và 5/600 s"
+   ],
+   "question": "Điện áp giữa hai đầu đoạn mạch có biểu thức $u=U_0\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)$ ($u$ tính bằng V, $t$ tính bằng s). Trong khoảng thời gian từ 0 đến 0,01 s, điện áp tức thời có giá trị bằng $\\dfrac{U_0\\sqrt{2}}{2}$ vào những thời điểm",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=U_0\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)=U_0\\sin(100\\pi t)$; khoảng $0\\to0{,}01$ s ứng với $100\\pi t$ từ $0$ đến $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\sin(100\\pi t)=\\dfrac{\\sqrt{2}}{2}\\Rightarrow100\\pi t=\\dfrac{\\pi}{4}$ hoặc $\\dfrac{3\\pi}{4}$, tức $t=\\dfrac{1}{400}$ s hoặc $\\dfrac{3}{400}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ứng với $u=\\dfrac{U_0\\sqrt{3}}{2}$; D ứng với $u=\\dfrac{U_0}{2}$; C không ứng với giá trị đặc biệt nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549186,
+  "ghiChu": "SỬA (máy chưa cho qua) · B1, B11, B12 · Đề ghi '(u đo bằng vôn)' cho biểu thức i, 'túc thời'; lời giải tính sai pha ở 1/400 s (ghi π/2, đúng là 3π/4). Đáp án A đúng (pha 7π/4). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "3/200 s",
+    "1/400 s",
+    "1/100 s",
+    "1/800 s"
+   ],
+   "question": "Cường độ dòng điện xoay chiều có biểu thức $i=I_0\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ ($t$ tính bằng s). Cường độ dòng điện tức thời có giá trị bằng giá trị hiệu dụng vào thời điểm nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=I=\\dfrac{I_0}{\\sqrt{2}}$ khi $\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)=\\dfrac{\\sqrt{2}}{2}$, tức pha bằng $\\pm\\dfrac{\\pi}{4}+k2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Với $t=\\dfrac{3}{200}$ s: pha $=\\dfrac{3\\pi}{2}+\\dfrac{\\pi}{4}=\\dfrac{7\\pi}{4}=-\\dfrac{\\pi}{4}+2\\pi$, thoả mãn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $t=\\dfrac{1}{400}$ s cho pha $\\dfrac{3\\pi}{4}$; $t=\\dfrac{1}{100}$ s cho pha $\\dfrac{5\\pi}{4}$; $t=\\dfrac{1}{800}$ s cho pha $\\dfrac{3\\pi}{8}$ — đều có $\\cos\\neq\\dfrac{\\sqrt{2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549187,
+  "ghiChu": "SỬA (máy chưa cho qua) · B1, B11, B12 · Đề ghi '(u đo bằng vôn)' cho biểu thức i, chữ trơn 'i = I0cos100πt', '0,5.$I_0$'; phương án C dư/thiếu 's'. Đáp án D đúng (chỉ 1/300 s; 5/300 s ngoài khoảng). Thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 3,
+   "options": [
+    "1/300 s và 5/300 s",
+    "5/300 s",
+    "1/600 s và 3/500 s",
+    "1/300 s"
+   ],
+   "question": "Dòng điện chạy qua một đoạn mạch có biểu thức $i=I_0\\cos(100\\pi t)$ ($t$ tính bằng s). Trong khoảng thời gian từ 0 đến 0,01 s, cường độ dòng điện tức thời có giá trị bằng $0{,}5I_0$ vào những thời điểm",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng $0\\to0{,}01$ s ứng với $100\\pi t$ chạy từ $0$ đến $\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\cos(100\\pi t)=\\dfrac{1}{2}\\Rightarrow100\\pi t=\\dfrac{\\pi}{3}$ (nghiệm $\\dfrac{5\\pi}{3}$ nằm ngoài khoảng), tức $t=\\dfrac{1}{300}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $t=\\dfrac{5}{300}$ s $\\approx0{,}017$ s vượt quá 0,01 s nên A, B bị loại; C ứng với $\\sin$ chứ không phải $\\cos$ (và $\\dfrac{3}{500}$ s không thoả).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549188,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án A đúng (pha 5π/3 và 7π/3 → t = 5/600 s, 3/200 s). Đề 'U đo bằng vôn', 'cos' không dấu \\, đơn vị '(s)' trong công thức; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{3}{200}$ s và $\\dfrac{5}{600}$ s",
+    "$\\dfrac{1}{400}$ s và $\\dfrac{2}{400}$ s",
+    "$\\dfrac{1}{500}$ s và $\\dfrac{3}{500}$ s",
+    "$\\dfrac{1}{200}$ s và $\\dfrac{7}{600}$ s"
+   ],
+   "question": "Điện áp giữa hai đầu đoạn mạch có biểu thức $u=200\\cos\\left(100\\pi t+\\dfrac{5\\pi}{6}\\right)$ ($u$ tính bằng V, $t$ tính bằng s). Trong khoảng thời gian từ 0 đến 0,02 s, điện áp tức thời có giá trị bằng 100 V vào những thời điểm",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$u=100$ V $\\Rightarrow\\cos\\left(100\\pi t+\\dfrac{5\\pi}{6}\\right)=\\dfrac{1}{2}$. Trong $0\\to0{,}02$ s, pha chạy từ $\\dfrac{5\\pi}{6}$ đến $\\dfrac{17\\pi}{6}$.</p><p class=\"text-base leading-relaxed my-2\">Trong khoảng đó pha có $\\cos=\\dfrac{1}{2}$ là $\\dfrac{5\\pi}{3}$ và $\\dfrac{7\\pi}{3}$.</p><p class=\"text-base leading-relaxed my-2\">Pha $\\dfrac{5\\pi}{3}$: $100\\pi t=\\dfrac{5\\pi}{6}\\Rightarrow t=\\dfrac{5}{600}$ s; pha $\\dfrac{7\\pi}{3}$: $100\\pi t=\\dfrac{3\\pi}{2}\\Rightarrow t=\\dfrac{3}{200}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: thay các thời điểm ở B, C, D vào biểu thức đều không cho $u=100$ V (chẳng hạn $t=\\dfrac{1}{200}$ s cho pha $\\dfrac{4\\pi}{3}$, $u=-100$ V).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549190,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng (pha −π/4 + 2008π → t = 24097/1200 s). Đề dùng chữ I hoa cho giá trị tức thời, 'cos' không dấu \\, (A) trong công thức; thiếu Sai vì, chốt. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "$\\dfrac{12049}{1440}$ s",
+    "$\\dfrac{24097}{1200}$ s",
+    "$\\dfrac{24113}{1440}$ s",
+    "$\\dfrac{22049}{1440}$ s"
+   ],
+   "question": "Dòng điện xoay chiều qua một đoạn mạch có biểu thức $i=I_0\\cos\\left(100\\pi t-\\dfrac{\\pi}{3}\\right)$ (A) ($t$ tính bằng s). Thời điểm lần thứ 2009 cường độ dòng điện tức thời $i=\\dfrac{I_0}{\\sqrt{2}}$ là",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$i=\\dfrac{I_0}{\\sqrt{2}}\\Rightarrow$ pha $100\\pi t-\\dfrac{\\pi}{3}=\\pm\\dfrac{\\pi}{4}+k2\\pi$; mỗi chu kì có 2 lần.</p><p class=\"text-base leading-relaxed my-2\">Pha bắt đầu từ $-\\dfrac{\\pi}{3}$ và tăng, nên các lần lẻ (thứ 1, 3, 5, …) có pha $-\\dfrac{\\pi}{4}+n2\\pi$; lần thứ 2009 ứng với $n=1004$.</p><p class=\"text-base leading-relaxed my-2\">$100\\pi t=2008\\pi+\\dfrac{\\pi}{3}-\\dfrac{\\pi}{4}=2008\\pi+\\dfrac{\\pi}{12}\\Rightarrow t=20{,}08+\\dfrac{1}{1200}=\\dfrac{24097}{1200}$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án mẫu 1440 không ứng với pha $\\pm\\dfrac{\\pi}{4}$ nào của dòng điện này (chẳng hạn $\\dfrac{12049}{1440}$ s $\\approx8{,}37$ s chỉ khoảng 837 lần).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549191,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đáp án B đúng nhưng lời giải lập luận sai: pha thuộc [π/4; 3π/4] là lúc |u| ≤ 220 V (thiết bị tắt); trùng số vì cũng bằng T/4. Đề viết '50 (Hz)', '220 (V)'. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Viết biểu thức u, i theo thời gian",
+   "answer": 1,
+   "options": [
+    "0,004 s",
+    "0,005 s",
+    "0,006 s",
+    "0,007 s"
+   ],
+   "question": "Một thiết bị điện được đặt dưới điện áp xoay chiều tần số 50 Hz, giá trị hiệu dụng 220 V và pha ban đầu bằng 0. Thiết bị chỉ hoạt động khi điện áp tức thời có độ lớn không nhỏ hơn 220 V. Thời gian thiết bị hoạt động trong nửa chu kì của dòng điện là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$U_0=220\\sqrt{2}$ V; thiết bị hoạt động khi $|u|\\ge220$ V, tức $|\\cos(\\omega t)|\\ge\\dfrac{\\sqrt{2}}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Trong nửa chu kì (pha từ $0$ đến $\\pi$), điều kiện đúng khi pha thuộc $\\left[0;\\dfrac{\\pi}{4}\\right]$ hoặc $\\left[\\dfrac{3\\pi}{4};\\pi\\right]$, tổng $\\dfrac{\\pi}{2}$ rad, ứng với $\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{1}{50}=0{,}02$ s nên $\\Delta t=\\dfrac{T}{4}=0{,}005$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,004 s; 0,006 s; 0,007 s không ứng với khoảng pha $\\dfrac{\\pi}{2}$ rad tìm được.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549220,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý #1549177 (lô 04: u = U0/2 đang giảm, sau 1/300 s tìm u; chỉ đổi số 400√2 → 200√2); giữ #1549177."
+ },
+ {
+  "id": 1552316,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn #1544933 (lô 04, cùng 4 ý chỉ đảo thứ tự, cùng distractorNotes); giữ #1544933."
+ }
+]

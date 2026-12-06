@@ -1,0 +1,2148 @@
+{
+ "chac": [
+  {
+   "id": 187,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đáp án A đúng ($W\\cdot s=J$); lời giải ghi hai dòng chốt trùng và gộp B, C, D thành một câu chung, thiếu lý do từng phương án.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "$W.s.kg^{-1}$.",
+     "$W/kg$.",
+     "$kg.J^{-1}$.",
+     "$J.kg$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị của nhiệt hóa hơi riêng trong hệ SI có thể là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt hóa hơi riêng $L$ được xác định bằng nhiệt lượng cần cung cấp để làm hóa hơi hoàn toàn một đơn vị khối lượng chất lỏng ở nhiệt độ sôi:</p><p class=\"text-base leading-relaxed my-2\">$L = \\dfrac{Q}{m}$</p><p class=\"text-base leading-relaxed my-2\">Trong hệ SI, nhiệt lượng $Q$ có đơn vị jun (J) và khối lượng $m$ có đơn vị kilôgam (kg), nên đơn vị của $L$ là $J/kg$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Ta kiểm tra các phương án: vì $1\\,W = 1\\,J/s$ nên $1\\,W.s = 1\\,J$, do đó $W.s.kg^{-1} = J/kg$.</p><p class=\"text-base leading-relaxed my-2\">Các phương án B ($W/kg$), C ($kg.J^{-1}$) và D ($J.kg$) không tương đương với $J/kg$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "$W.s.kg^{-1}$.",
+     "$W/kg$.",
+     "$kg.J^{-1}$.",
+     "$J.kg$."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị của nhiệt hóa hơi riêng trong hệ SI có thể là</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt hóa hơi riêng $L = \\dfrac{Q}{m}$ nên đơn vị SI là $\\text{J/kg}$.</p><p class=\"text-base leading-relaxed my-2\">Vì $1\\,\\text{W} = 1\\,\\text{J/s}$ nên $1\\,\\text{W.s} = 1\\,\\text{J}$, do đó $\\text{W.s.kg}^{-1} = \\text{J/kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B là $\\text{W/kg} = \\text{J/(s.kg)}$, có thêm $\\text{s}^{-1}$; C là $\\text{kg/J}$, nghịch đảo của đơn vị đúng; D là $\\text{J.kg}$, nhân thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 211,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đáp số 1,4 đúng (1,438 kg) nhưng lời giải dùng $\\lambda=3{,}4\\cdot10^5$ và $c=4200$ trái với số liệu đề cho ($3{,}33\\cdot10^5$; 4186) và gộp một đoạn dài.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sự chuyển thể",
+    "answer": "1,4",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một hỗn hợp gồm 10 kg nước lỏng và m kg nước đá đều ở nhiệt độ cân bằng $0^\\circ C$. Người ta cung cấp nhiệt lượng cho hỗn hợp trong 1 h và đo được: 50 phút đầu nhiệt độ hỗn hợp không đổi (vẫn $0^\\circ C$); 10 phút cuối nhiệt độ hỗn hợp tăng đều thêm $2^\\circ C$. Cho rằng công suất của nguồn nhiệt không đổi, toàn bộ nhiệt lượng chỉ truyền cho hỗn hợp, nhiệt nóng chảy riêng của nước đá và nhiệt dung riêng của nước lần lượt là $\\lambda=3{,}33\\times10^5$ J.kg⁻¹; $c=4186$ J.kg⁻¹K⁻¹. Giá trị của m là bao nhiêu? (Kết quả làm tròn đến chữ số hàng phần chục).</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất nguồn không đổi nên nhiệt lượng tỉ lệ thời gian: $\\dfrac{Q_{50}}{Q_{10}}=\\dfrac{50}{10}=5$. 50 phút đầu, toàn bộ nhiệt dùng làm tan m kg nước đá: $Q_{50}=m\\lambda=3{,}4.10^5m$. 10 phút cuối, cả $(10+m)$ kg nước nóng thêm $2^\\circ C$: $Q_{10}=(10+m)\\cdot4200\\cdot2=8400(10+m)$. Suy ra $3{,}4.10^5m=5\\cdot8400(10+m) \\Rightarrow 298\\,000m=420\\,000 \\Rightarrow m\\approx1{,}4$ kg.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Sự chuyển thể",
+    "answer": "1,4",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một hỗn hợp gồm 10 kg nước lỏng và m kg nước đá đều ở nhiệt độ cân bằng $0^\\circ C$. Người ta cung cấp nhiệt lượng cho hỗn hợp trong 1 h và đo được: 50 phút đầu nhiệt độ hỗn hợp không đổi (vẫn $0^\\circ C$); 10 phút cuối nhiệt độ hỗn hợp tăng đều thêm $2^\\circ C$. Cho rằng công suất của nguồn nhiệt không đổi, toàn bộ nhiệt lượng chỉ truyền cho hỗn hợp, nhiệt nóng chảy riêng của nước đá và nhiệt dung riêng của nước lần lượt là $\\lambda=3{,}33\\times10^5$ J.kg⁻¹; $c=4186$ J.kg⁻¹K⁻¹. Giá trị của m là bao nhiêu? (Kết quả làm tròn đến chữ số hàng phần chục).</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất nguồn không đổi nên nhiệt lượng tỉ lệ với thời gian: $Q_{50} = 5\\,Q_{10}$.</p><p class=\"text-base leading-relaxed my-2\">50 phút đầu, nhiệt lượng chỉ làm tan $m$ kg nước đá: $Q_{50} = m\\lambda = 3{,}33\\cdot10^5\\,m$. 10 phút cuối, $(10+m)$ kg nước nóng thêm $2\\ ^\\circ\\text{C}$: $Q_{10} = (10+m)\\cdot4186\\cdot2$.</p><p class=\"text-base leading-relaxed my-2\">$3{,}33\\cdot10^5\\,m = 5\\cdot2\\cdot4186\\,(10+m)$ $\\Rightarrow$ $291\\,140\\,m = 418\\,600$ $\\Rightarrow$ $m \\approx 1{,}438$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 1,4 kg.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 457586,
+   "tieu_chi": [
+    "B4",
+    "B11"
+   ],
+   "ly_do": "Phương án xếp thứ tự lộn xộn (Hình 2, 3, 4, 1) khiến nhãn A–D không khớp tên hình; sắp Hình 1–4, đáp án là Hình 2 (tam giác có vạch sóng nhiệt, đã xem ảnh), câu hỏi kết bằng dấu chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Hình 2",
+     "Hình 3",
+     "Hình 4",
+     "Hình 1"
+    ],
+    "question": "Biển báo nào dưới đây cảnh báo nhiệt độ cao, khi làm các thí nghiệm liên quan đến nhiệt.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790526056655-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Biển cảnh báo nhiệt độ cao / bề mặt nóng có hình tam giác vàng, viền đen, bên trong là các vạch lượn sóng nhiệt bốc lên.</p><p class=\"text-base leading-relaxed my-2\">Hình 2 có các vạch nhiệt trong tam giác vàng nên đúng.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì Hình 1: ký hiệu tia bức xạ (laser) toả ra từ một điểm. Hình 3: ngọn lửa trong hình thoi viền đỏ là chất dễ cháy. Hình 4: tia sét là nguy hiểm điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Hình 1",
+     "Hình 2",
+     "Hình 3",
+     "Hình 4"
+    ],
+    "question": "Biển báo nào dưới đây cảnh báo nhiệt độ cao khi làm các thí nghiệm liên quan đến nhiệt?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790526056655-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Biển cảnh báo nhiệt độ cao (bề mặt nóng) là tam giác vàng, viền đen, bên trong có các vạch lượn sóng nhiệt bốc lên; đó là Hình 2.</p><p class=\"text-base leading-relaxed my-2\">Sai vì Hình 1 là kí hiệu tia bức xạ (laser); Hình 3 là ngọn lửa trong hình thoi viền đỏ, báo chất dễ cháy; Hình 4 là tia sét, báo nguy hiểm điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "A": "Kí hiệu tia bức xạ toả ra từ một điểm, báo nguy hiểm bức xạ (laser).",
+     "C": "Ngọn lửa trong hình thoi viền đỏ báo chất dễ cháy.",
+     "D": "Tia sét trong tam giác báo nguy hiểm điện."
+    }
+   }
+  },
+  {
+   "id": 564354,
+   "tieu_chi": [
+    "B7",
+    "B12"
+   ],
+   "ly_do": "Đáp án B đúng nhưng chữ phủ định 'không' ở câu hỏi chưa in đậm; lời giải dùng nháy kép và chữ hoa 'VÔ ĐỊNH HÌNH' thay vì nêu lý do từng ý.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Có cấu trúc tinh thể.",
+     "Không có nhiệt độ nóng chảy xác định.",
+     "Có nhiệt độ nóng chảy xác định.",
+     "Có dạng hình học xác định."
+    ],
+    "question": "Đặc điểm và tính chất nào dưới đây không liên quan đến chất rắn kết tinh?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: Chất rắn kết tinh có cấu trúc tinh thể, có dạng hình học xác định và có nhiệt độ nóng chảy xác định.</p><p class=\"text-base leading-relaxed my-2\">\"Không có nhiệt độ nóng chảy xác định\" là đặc điểm của chất rắn VÔ ĐỊNH HÌNH, không liên quan đến chất rắn kết tinh.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Có cấu trúc tinh thể.",
+     "Không có nhiệt độ nóng chảy xác định.",
+     "Có nhiệt độ nóng chảy xác định.",
+     "Có dạng hình học xác định."
+    ],
+    "question": "Đặc điểm và tính chất nào dưới đây <strong>không</strong> liên quan đến chất rắn kết tinh?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất rắn kết tinh có cấu trúc tinh thể, có dạng hình học xác định và có nhiệt độ nóng chảy xác định.</p><p class=\"text-base leading-relaxed my-2\">Phương án B, 'không có nhiệt độ nóng chảy xác định', là đặc điểm của chất rắn vô định hình nên không liên quan đến chất rắn kết tinh; A, C, D đều là đặc điểm của chất rắn kết tinh.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 570397,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Câu đúng (thăng hoa rắn sang khí); lời giải ghi hai dòng chốt trùng nhau ('chọn đáp án C' rồi 'Chọn C') và bỏ lý do cho phương án sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "lỏng sang rắn",
+     "khí sang rắn",
+     "rắn sang khí",
+     "rắn sang lỏng"
+    ],
+    "question": "Ở điều kiện thường, iodine là chất rắn dạng tinh thể màu đen tím. Khi đun nóng, sẽ diễn ra quá trình thăng hoa. Sự thăng hoa đó là sự chuyển từ",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp: Thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang thể khí mà không qua thể lỏng trung gian.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu: iodine rắn khi đun nóng chuyển thẳng sang hơi (khí) màu tím.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: chọn đáp án C (rắn sang khí).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "lỏng sang rắn",
+     "khí sang rắn",
+     "rắn sang khí",
+     "rắn sang lỏng"
+    ],
+    "question": "Ở điều kiện thường, iodine là chất rắn dạng tinh thể màu đen tím. Khi đun nóng, sẽ diễn ra quá trình thăng hoa. Sự thăng hoa đó là sự chuyển từ",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thăng hoa là quá trình chất chuyển trực tiếp từ thể rắn sang thể khí, không qua thể lỏng; iodine rắn khi đun nóng bay thẳng thành hơi màu tím.</p><p class=\"text-base leading-relaxed my-2\">Sai vì rắn sang lỏng là nóng chảy; lỏng sang rắn là đông đặc; khí sang rắn là ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 571973,
+   "tieu_chi": [
+    "B7",
+    "B12"
+   ],
+   "ly_do": "Câu 'Chọn phát biểu sai' chưa in đậm chữ sai; lời giải một dòng, thiếu lý do vì sao ba phương án còn lại đúng.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất khí phía trên bề mặt chất lỏng.",
+     "Khi áp suất tác dụng lên bề mặt chất lỏng tăng, nhiệt độ sôi của chất lỏng tăng.",
+     "Khi áp suất tác dụng lên bề mặt chất lỏng giảm, nhiệt độ sôi của chất lỏng tăng.",
+     "Ở áp suất chuẩn, mỗi chất lỏng sôi ở nhiệt độ xác định và không đổi."
+    ],
+    "question": "Chọn phát biểu sai.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi áp suất tác dụng lên bề mặt chất lỏng giảm, nhiệt độ sôi của chất lỏng giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất khí phía trên bề mặt chất lỏng.",
+     "Khi áp suất tác dụng lên bề mặt chất lỏng tăng, nhiệt độ sôi của chất lỏng tăng.",
+     "Khi áp suất tác dụng lên bề mặt chất lỏng giảm, nhiệt độ sôi của chất lỏng tăng.",
+     "Ở áp suất chuẩn, mỗi chất lỏng sôi ở nhiệt độ xác định và không đổi."
+    ],
+    "question": "Chọn phát biểu <strong>sai</strong>.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ sôi của chất lỏng phụ thuộc vào áp suất khí trên mặt thoáng: áp suất tăng thì nhiệt độ sôi tăng, áp suất giảm thì nhiệt độ sôi giảm.</p><p class=\"text-base leading-relaxed my-2\">Phát biểu C sai vì khi áp suất giảm, nhiệt độ sôi giảm chứ không tăng; A, B, D đều đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 573587,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải ghi 'Ngưng kết: chuyển từ thể lỏng sang rắn' là sai (ngưng kết là khí sang rắn, đúng như câu 592104); sửa lại lời giải, đáp án C giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "sự bay hơi.",
+     "sự ngưng kết.",
+     "sự thăng hoa.",
+     "sự hóa hơi."
+    ],
+    "question": "Quá trình chất ở thể rắn chuyển sang thể khí được gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chuyển thẳng từ thể rắn sang thể khí (không qua thể lỏng) của chất được gọi là <b>sự thăng hoa</b>.</p><p class=\"text-base leading-relaxed my-2\">Phân tích các phương án:</p><p class=\"text-base leading-relaxed my-2\">- A. Sự bay hơi: chuyển từ thể lỏng sang thể khí ở bề mặt chất lỏng, loại.</p><p class=\"text-base leading-relaxed my-2\">- B. Sự ngưng kết: chuyển từ thể lỏng sang thể rắn, loại.</p><p class=\"text-base leading-relaxed my-2\">- C. Sự thăng hoa: chuyển từ thể rắn sang thể khí, đúng.</p><p class=\"text-base leading-relaxed my-2\">- D. Sự hóa hơi: chuyển từ thể lỏng sang thể khí (bao gồm bay hơi và sôi), loại.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "sự bay hơi.",
+     "sự ngưng kết.",
+     "sự thăng hoa.",
+     "sự hóa hơi."
+    ],
+    "question": "Quá trình chất ở thể rắn chuyển sang thể khí được gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chất chuyển trực tiếp từ thể rắn sang thể khí, không qua thể lỏng, gọi là sự thăng hoa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: sự bay hơi là lỏng sang khí ở mặt thoáng; B: sự ngưng kết là khí sang rắn; D: sự hóa hơi là lỏng sang khí (gồm bay hơi và sôi).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 575501,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đáp án A đúng; phương án A–C có dấu chấm còn D 'đông đặc' thiếu dấu chấm, lời giải thiếu dấu chấm cuối câu và không nêu lý do loại.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "ngưng tụ.",
+     "đông đặc"
+    ],
+    "question": "Trong công nghệ sản xuất nhôm, người ta làm cho quặng nhôm chuyển từ dạng rắn sang dạng lỏng trước khi điện phân. Quá trình chuyển thể này gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chuyển thể từ dạng rắn sang dạng lỏng trước khi điện phân là quá trình nóng chảy</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "ngưng tụ.",
+     "đông đặc."
+    ],
+    "question": "Trong công nghệ sản xuất nhôm, người ta làm cho quặng nhôm chuyển từ dạng rắn sang dạng lỏng trước khi điện phân. Quá trình chuyển thể này gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Sai vì hóa hơi là lỏng sang khí; ngưng tụ là khí sang lỏng; đông đặc là lỏng sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 575941,
+   "tieu_chi": [
+    "B6",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Hai phương án đầu viết hoa và dài hơn hai phương án sau; kí hiệu độ viết `^∘C` không chuẩn trong $…$; lời giải nên nêu lý do loại từng ý. Đáp án D giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Tồn tại ở cả thể lỏng, thể rắn và thể hơi.",
+     "Tồn tại ở cả thể lỏng và thể hơi.",
+     "chỉ tồn tại ở thể hơi.",
+     "chỉ tồn tại ở thể lỏng."
+    ],
+    "question": "Thuỷ ngân có nhiệt độ nóng chảy là  $−39^∘C$  và nhiệt độ sôi là  $357^∘C.$ Khi trong phòng có nhiệt độ là  $30^∘C$  thì thuỷ ngân",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ phòng là  $30^∘C$ , mức nhiệt này lớn hơn nhiệt độ nóng chảy ( $−39^∘C$ ) và nhỏ hơn nhiệt độ sôi ( $357^∘C$ ) của thủy ngân. Vì vậy, thủy ngân trong phòng đã nóng chảy hoàn toàn nhưng chưa đạt tới điểm sôi. Vậy thuỷ ngân tồn tại ở thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "tồn tại ở cả thể rắn, thể lỏng và thể hơi.",
+     "tồn tại ở cả thể lỏng và thể hơi.",
+     "chỉ tồn tại ở thể hơi.",
+     "chỉ tồn tại ở thể lỏng."
+    ],
+    "question": "Thuỷ ngân có nhiệt độ nóng chảy là $-39\\ ^\\circ\\text{C}$ và nhiệt độ sôi là $357\\ ^\\circ\\text{C}$. Khi nhiệt độ trong phòng là $30\\ ^\\circ\\text{C}$ thì thuỷ ngân",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ phòng $30\\ ^\\circ\\text{C}$ lớn hơn nhiệt độ nóng chảy $-39\\ ^\\circ\\text{C}$ và nhỏ hơn nhiệt độ sôi $357\\ ^\\circ\\text{C}$, nên thuỷ ngân ở thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B: thuỷ ngân đã nóng chảy hết nên không còn thể rắn, và chưa tới nhiệt độ sôi nên không ở thể hơi; C: thuỷ ngân chưa tới nhiệt độ sôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 600945,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đáp án C đúng nhưng lời giải lẫn đoạn \"cách khắc phục\" không liên quan và không nêu vì sao ba phương án kia sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "tuyết rơi nhiều đè nặng thành ống.",
+     "nước đông đặc và đường ống lạnh bị co lại gây nứt vỡ.",
+     "thể tích nước khi đông đặc tăng lên gây ra áp lực lớn lên thành ống.",
+     "trời lạnh làm đường ống bị cứng giòn và rạn nứt."
+    ],
+    "question": "Hiện tượng vào mùa đông ở các nước vùng băng tuyết thường xảy ra sự cố vỡ đường ống nước là do",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi nhiệt độ của nước giảm xuống dưới 4 °C, nhưng thể tích của nó tăng lên → gây áp lực lớn trên thành ống.</p><p class=\"text-base leading-relaxed my-2\">Cách khắc phục dùng loại ống có độ bền tốt hơn. Luôn luôn để nước trong ống chảy liên tục thành dòng, hoặc kích nhiệt bên ngoài ống…..</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "tuyết rơi nhiều đè nặng thành ống.",
+     "nước đông đặc và đường ống lạnh bị co lại gây nứt vỡ.",
+     "thể tích nước khi đông đặc tăng lên gây ra áp lực lớn lên thành ống.",
+     "trời lạnh làm đường ống bị cứng giòn và rạn nứt."
+    ],
+    "question": "Hiện tượng vào mùa đông ở các nước vùng băng tuyết thường xảy ra sự cố vỡ đường ống nước là do",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước có tính chất đặc biệt: khi đông đặc thành nước đá, thể tích tăng lên.</p><p class=\"text-base leading-relaxed my-2\">Trong đường ống kín, nước đá giãn nở bị thành ống cản lại nên tạo áp lực lớn lên thành ống và làm ống nứt vỡ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, tuyết rơi chỉ đè từ bên ngoài, lực này không đáng kể; B, nước đông đặc làm thể tích tăng chứ không giảm, ống co lại rất ít; D, nguyên nhân chính là thể tích nước tăng khi đông đặc, không phải ống bị giòn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 600958,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Hình A=bay hơi, B=ngưng tụ khớp đáp án; lời giải chỉ ghi \"a) đúng\" kèm câu rời, ý c) không nêu giá trị đúng thay thế.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Nước có vai trò rất quan trọng trong cuộc sống. Sự biến đổi các trạng thái của nước tạo nên một vòng tuần hoàn được gọi là vòng tuần hoàn của nước. Hình bên mô tả một cách đơn giản vòng tuần hoàn của nước.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045695197-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Quá trình A là sự bay hơi của các phân tử nước ở bề mặt sông, hồ,...",
+      "answer": true
+     },
+     {
+      "text": "Trong quá trình B, nước đã chuyển từ thể khí sang thể lỏng.",
+      "answer": true
+     },
+     {
+      "text": "Trong sự chuyển thể ở quá trình B, hơi nước đã hấp thu một lượng nhiệt lớn từ không khí.",
+      "answer": false
+     },
+     {
+      "text": "Năng lượng cung cấp cho nước thực hiện quá trình A chủ yếu được cung cấp từ Mặt Trời.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) đúng</p><p class=\"text-base leading-relaxed my-2\">Dưới tác dụng của ánh nắng mặt trời chiếu vào bốc hơi nhanh hơn.</p><p class=\"text-base leading-relaxed my-2\">Tốc độ bay hơi phụ thuộc vào nhiệt độ chiếu trên bề mặt</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Trong quá trình chuyển thể từ hơi nước thành nước, nước chuyển từ thể khí sang thể lỏng → lúc này thu nhiệt</p><p class=\"text-base leading-relaxed my-2\">c) sai</p><p class=\"text-base leading-relaxed my-2\">Từ nước thành hơi → thu nhiệt</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Từ hơi thành nước → toả nhiệt</p><p class=\"text-base leading-relaxed my-2\">d) đúng</p><p class=\"text-base leading-relaxed my-2\">Mặt trời chiếu đến bốc hơi nhanh.</p><p class=\"text-base leading-relaxed my-2\">Người ta làm muối bằng cách này để quá trình bay hơi diễn ra nhanh hơn</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Nước có vai trò rất quan trọng trong cuộc sống. Sự biến đổi các trạng thái của nước tạo nên một vòng tuần hoàn được gọi là vòng tuần hoàn của nước. Hình bên mô tả một cách đơn giản vòng tuần hoàn của nước.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045695197-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Quá trình A là sự bay hơi của các phân tử nước ở bề mặt sông, hồ,...",
+      "answer": true
+     },
+     {
+      "text": "Trong quá trình B, nước đã chuyển từ thể khí sang thể lỏng.",
+      "answer": true
+     },
+     {
+      "text": "Trong sự chuyển thể ở quá trình B, hơi nước đã hấp thu một lượng nhiệt lớn từ không khí.",
+      "answer": false
+     },
+     {
+      "text": "Năng lượng cung cấp cho nước thực hiện quá trình A chủ yếu được cung cấp từ Mặt Trời.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Quá trình A là nước ở biển, sông, hồ bay hơi lên cao; năng lượng cung cấp chủ yếu từ Mặt Trời.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Quá trình B tạo mây: hơi nước chuyển từ thể khí sang thể lỏng (ngưng tụ).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ngưng tụ là quá trình toả nhiệt, hơi nước toả nhiệt cho không khí chứ không hấp thu nhiệt.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Nước bay hơi nhanh hơn khi được Mặt Trời chiếu nóng, nên Mặt Trời là nguồn năng lượng chủ yếu cho quá trình A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 603555,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Hình có dòng \"Hơi nước ngưng tụ thành mây\" nên C đúng; lời giải lặp \"Đáp án C.\" và chưa nêu rõ vì sao ba phương án kia sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Nóng chảy.",
+     "Thăng hoa",
+     "Ngưng tụ.",
+     "Ngưng kết."
+    ],
+    "question": "Hình bên mô tả vòng tuần hoàn của nước. Trong vòng tuần hoàn này có liên quan đến hiện tượng nào sau đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045725684-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vòng tuần hoàn nước: nước biển, sông hồ bay hơi thành hơi nước, lên cao gặp lạnh ngưng tụ thành mây, rồi mưa rơi xuống.</p><p class=\"text-base leading-relaxed my-2\">Trong hình ghi rõ “Hơi nước ngưng tụ thành mây”, đó là sự chuyển từ thể khí sang thể lỏng: ngưng tụ.</p><p class=\"text-base leading-relaxed my-2\">Đáp án C. Nóng chảy (rắn sang lỏng), thăng hoa (rắn sang khí) và ngưng kết (khí sang rắn) không xuất hiện ở đây.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Nóng chảy.",
+     "Thăng hoa",
+     "Ngưng tụ.",
+     "Ngưng kết."
+    ],
+    "question": "Hình bên mô tả vòng tuần hoàn của nước. Trong vòng tuần hoàn này có liên quan đến hiện tượng nào sau đây?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045725684-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hình, hơi nước bốc lên từ biển, sông, hồ rồi gặp lạnh thành mây (\"Hơi nước ngưng tụ thành mây\"). Chuyển từ thể khí sang thể lỏng là sự ngưng tụ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, nóng chảy là rắn sang lỏng, không xuất hiện trong hình; B, thăng hoa là rắn sang khí; D, ngưng kết là khí sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 605150,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Đoạn dẫn kể cả quy trình làm muối dài, chỉ cần chi tiết phơi nắng ra hạt; lời giải chỉ nhắc lại đáp án.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "bay hơi.",
+     "ngưng kết.",
+     "ngưng tụ.",
+     "đông đặc."
+    ],
+    "question": "Cánh đồng muối Tam Hòa, xã Hòa Lộc, huyện Hậu Lộc là nơi sản xuất muối lớn của tỉnh Thanh Hóa hiện nay. Để làm ra được hạt muối, diêm dân ở đây phải trải qua nhiều công đoạn lao động vất vả, đầu tiên là xử lý nền đất cho thật chặt để hạn chế tối đa nước biển thấm xuống nền. Tiếp theo là công đoạn phơi cát đã được ngâm nước biển. Khi cát khô, trên từng hạt cát sẽ kết tinh những hạt muối nhỏ, người ta dùng xẻng xúc cát đã được phơi khô vào các hố và nén thật chặt. Sau đó, đổ nước biển vào và lắng lấy nước muối. Cuối cùng là đổ nước muối đã được lắng kỹ vào nền ruộng xi măng. Sau khi phơi nắng gần một ngày, muối sẽ lên hạt cũng là thời điểm thu hoạch. Sự hình thành muối hạt trong quy trình trên liên quan trực tiếp tới hiện tượng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự hình thành muối hạt trong quy trình trên liên quan trực tiếp tới hiện tượng → bay hơi</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "bay hơi.",
+     "ngưng kết.",
+     "ngưng tụ.",
+     "đông đặc."
+    ],
+    "question": "Để làm muối, diêm dân đổ nước muối đã lắng vào nền ruộng xi măng và phơi nắng khoảng một ngày thì muối lên hạt. Sự hình thành muối hạt trong quy trình trên liên quan trực tiếp tới hiện tượng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước muối phơi nắng: nước chuyển từ thể lỏng sang thể khí (bay hơi), còn muối ở lại và kết tinh thành hạt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ngưng kết (khí sang rắn), ngưng tụ (khí sang lỏng) và đông đặc (lỏng sang rắn) đều không làm nước mất đi khỏi ruộng muối.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 608043,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ký hiệu độ ghi $0^{^{\\circ}}C$ chưa chuẩn; lời giải lặp \"Đáp án C.\" và gộp giải thích ba phương án nhiễu thiếu rõ.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "sự thăng hoa.",
+     "sự nóng chảy.",
+     "sự ngưng kết.",
+     "sự ngưng tụ."
+    ],
+    "question": "Sương muối là hiện tượng thời tiết cực đoan, gây ảnh hưởng đến quá trình sinh trưởng và phát triển của cây trồng. Khi nhiệt độ của hơi nước trong không khí giảm đột ngột xuống dưới  $0^{^{\\circ}}C$ , hơi nước chuyển từ thể khí sang thể rắn mà không qua thể lỏng. Quá trình chuyển thể này gọi là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045764037-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hơi nước chuyển trực tiếp từ thể khí sang thể rắn (tinh thể băng bám trên cây) mà không qua thể lỏng. Quá trình này gọi là sự ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Sự thăng hoa là quá trình ngược lại (rắn sang khí); sự nóng chảy là rắn sang lỏng; sự ngưng tụ là khí sang lỏng.</p><p class=\"text-base leading-relaxed my-2\">Đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "sự thăng hoa.",
+     "sự nóng chảy.",
+     "sự ngưng kết.",
+     "sự ngưng tụ."
+    ],
+    "question": "Sương muối là hiện tượng thời tiết cực đoan, gây ảnh hưởng đến quá trình sinh trưởng và phát triển của cây trồng. Khi nhiệt độ của hơi nước trong không khí giảm đột ngột xuống dưới $0\\,^\\circ\\text{C}$ , hơi nước chuyển từ thể khí sang thể rắn mà không qua thể lỏng. Quá trình chuyển thể này gọi là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045764037-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hơi nước chuyển trực tiếp từ thể khí sang thể rắn (tinh thể băng bám trên cây) mà không qua thể lỏng. Quá trình này gọi là sự ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, thăng hoa là rắn sang khí (chiều ngược lại); B, nóng chảy là rắn sang lỏng; D, ngưng tụ là khí sang lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 614484,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Ký hiệu đơn vị trong đề viết ${}^{^{\\circ}}C$ lệch chuẩn; đáp số 0,01 đúng (điểm ba của nước), không cần làm tròn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sự chuyển thể",
+    "answer": "0,01",
+    "question": "Nhiệt độ mà nước đá, nước và hơi nước có thể cùng tồn tại trong trạng thái cân bằng nhiệt là bao nhiêu  ${}^{^{\\circ}}C$  ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá, nước và hơi nước cùng tồn tại cân bằng ở điểm ba của nước.</p><p class=\"text-base leading-relaxed my-2\">Điểm ba của nước có nhiệt độ $0{,}01^\\circ\\text{C}$ (áp suất khoảng $611\\ \\text{Pa}$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}01$ ($^\\circ\\text{C}$).</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "short_answer",
+    "topic": "Sự chuyển thể",
+    "answer": "0,01",
+    "question": "Nhiệt độ mà nước đá, nước và hơi nước có thể cùng tồn tại trong trạng thái cân bằng nhiệt là bao nhiêu $^\\circ\\text{C}$?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Nước đá, nước và hơi nước cùng tồn tại cân bằng ở điểm ba của nước.</p><p class=\"text-base leading-relaxed my-2\">Điểm ba của nước có nhiệt độ $0{,}01^\\circ\\text{C}$ (áp suất khoảng $611\\ \\text{Pa}$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}01$ ($^\\circ\\text{C}$).</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 619492,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải ghi \"A là sự đông đặc (không phải thể rắn)\" gây khó hiểu.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "lỏng sang thể rắn của chất.",
+     "rắn sang thể lỏng của chất.",
+     "lỏng sang thể khí của chất.",
+     "khí sang thể lỏng của chất."
+    ],
+    "question": "Sự hóa hơi là quá trình chuyển từ thể",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự hóa hơi là quá trình chuyển từ thể lỏng sang thể khí (hơi) của chất.</p><p class=\"text-base leading-relaxed my-2\">Ví dụ: nước trong ấm đun sôi chuyển thành hơi nước.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại: A là sự đông đặc (không phải thể rắn), B là sự nóng chảy (rắn sang lỏng), D là sự ngưng tụ (khí sang lỏng).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "lỏng sang thể rắn của chất.",
+     "rắn sang thể lỏng của chất.",
+     "lỏng sang thể khí của chất.",
+     "khí sang thể lỏng của chất."
+    ],
+    "question": "Sự hóa hơi là quá trình chuyển từ thể",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự hóa hơi là quá trình chuyển từ thể lỏng sang thể khí (hơi); ví dụ nước trong ấm đun sôi chuyển thành hơi nước.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là lỏng sang rắn (đông đặc); B là rắn sang lỏng (nóng chảy); D là khí sang lỏng (ngưng tụ).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 620400,
+   "tieu_chi": [
+    "B7",
+    "B12"
+   ],
+   "ly_do": "Phương án B có lỗi chính tả \"mái dưới da\" (máu); lời giải chỉ lặp đề, chưa nêu vì sao B, C, D sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "cồn thu nhiệt lượng từ da để bay hơi.",
+     "cồn làm tăng sự lưu thông mái dưới da.",
+     "cồn toả nhiệt lượng khi bay hơi.",
+     "cồn truyền nhiệt vào da để bay hơi."
+    ],
+    "question": "Khi xoa cồn y tế vào da, ta cảm thấy lạnh vì",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi xoa cồn y tế vào da, ta cảm thấy lạnh vì cồn thu nhiệt lượng từ da để bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "cồn thu nhiệt lượng từ da để bay hơi.",
+     "cồn làm tăng sự lưu thông máu dưới da.",
+     "cồn toả nhiệt lượng khi bay hơi.",
+     "cồn truyền nhiệt vào da để bay hơi."
+    ],
+    "question": "Khi xoa cồn y tế vào da, ta cảm thấy lạnh vì",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Để bay hơi, cồn cần nhận nhiệt lượng; nhiệt này lấy từ da nên da mất nhiệt và ta cảm thấy lạnh.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, lưu thông máu không làm da lạnh đi; C, bay hơi là quá trình thu nhiệt chứ không toả nhiệt; D, nhiệt truyền từ da sang cồn chứ không phải từ cồn sang da.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 621158,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án A sai chính tả \"hóa hoi\"; lời giải nói sai \"ngưng kết là hơi sang lỏng hoặc lỏng sang rắn\" (ngưng kết là khí sang rắn).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "hóa hoi.",
+     "ngưng tụ.",
+     "thăng hoa.",
+     "ngưng kết."
+    ],
+    "question": "Băng phiến có khả năng chuyển trực tiếp từ thể rắn sang thể hơi khi nó nhận nhiệt. Hiện tượng trên gọi là sự",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự chuyển trực tiếp từ thể rắn sang thể hơi khi nhận nhiệt được gọi là <b>sự thăng hoa</b>.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại không đúng: hóa hơi là chuyển từ lỏng sang hơi; ngưng tụ và ngưng kết đều là chuyển từ hơi sang lỏng hoặc từ lỏng sang rắn, không phải từ rắn sang hơi.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "hóa hơi.",
+     "ngưng tụ.",
+     "thăng hoa.",
+     "ngưng kết."
+    ],
+    "question": "Băng phiến có khả năng chuyển trực tiếp từ thể rắn sang thể hơi khi nó nhận nhiệt. Hiện tượng trên gọi là sự",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự chuyển trực tiếp từ thể rắn sang thể hơi khi nhận nhiệt gọi là sự thăng hoa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, hóa hơi là lỏng sang khí; B, ngưng tụ là khí sang lỏng; D, ngưng kết là khí sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 629459,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án B thiếu dấu chấm; lời giải nói thăng hoa \"không phải quá trình chuyển thể xác định\" là sai và không giải thích bay hơi/ngưng tụ.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Ngưng tụ.",
+     "Thăng hoa",
+     "Sôi.",
+     "Bay hơi."
+    ],
+    "question": "Sự chuyển thể nào sau đây xảy ra ở một nhiệt độ xác định dưới một áp suất cho trước?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự sôi là quá trình hóa hơi xảy ra trong toàn bộ thể tích chất lỏng. Sự sôi chỉ xảy ra khi nhiệt độ đạt đến nhiệt độ sôi, và nhiệt độ sôi phụ thuộc vào áp suất bên ngoài.</p><p class=\"text-base leading-relaxed my-2\">Với một áp suất $p$ xác định, chất lỏng sôi ở một nhiệt độ $t_s$ xác định. Trong suốt quá trình sôi, nhiệt độ không đổi dù vẫn được cung cấp nhiệt, vì nhiệt cung cấp được dùng để làm chất lỏng hóa hơi.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại: ngưng tụ và bay hơi có thể xảy ra ở nhiều nhiệt độ khác nhau, chỉ diễn ra ở bề mặt chất lỏng; thăng hoa không phải là quá trình chuyển thể xác định theo nhiệt độ sôi như trên.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <b>C. Sôi</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Ngưng tụ.",
+     "Thăng hoa.",
+     "Sôi.",
+     "Bay hơi."
+    ],
+    "question": "Sự chuyển thể nào sau đây xảy ra ở một nhiệt độ xác định dưới một áp suất cho trước?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự sôi xảy ra ở một nhiệt độ xác định (nhiệt độ sôi) khi áp suất bên ngoài cho trước, và trong suốt quá trình sôi nhiệt độ không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, ngưng tụ xảy ra ở nhiều nhiệt độ khác nhau; B, thăng hoa cũng xảy ra ở nhiều nhiệt độ; D, bay hơi xảy ra ở mọi nhiệt độ, chỉ ở mặt thoáng chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 631716,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải chỉ giải thích phương án A, không nêu vì sao B đúng và C, D sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Kính cửa sổ bị mờ đi trong những ngày đông giá lạnh.",
+     "Cốc nước bị cạn dần khi để ngoài trời nắng.",
+     "Miếng bơ để bên ngoài tủ lạnh sau một thời gian bị chảy lỏng.",
+     "Đưa nước vào trong tủ lạnh để làm nước đá."
+    ],
+    "question": "Trong các trường hợp dưới đây, trường hợp nào liên quan đến sự bay hơi?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kính cửa sổ bị mờ đi trong những ngày đông giá lạnh là hiện tượng ngưng tụ thành nước của hơi nước.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Kính cửa sổ bị mờ đi trong những ngày đông giá lạnh.",
+     "Cốc nước bị cạn dần khi để ngoài trời nắng.",
+     "Miếng bơ để bên ngoài tủ lạnh sau một thời gian bị chảy lỏng.",
+     "Đưa nước vào trong tủ lạnh để làm nước đá."
+    ],
+    "question": "Trong các trường hợp dưới đây, trường hợp nào liên quan đến sự bay hơi?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự bay hơi là sự chuyển từ thể lỏng sang thể khí ở mặt thoáng chất lỏng: nước trong cốc để ngoài trời nắng bay hơi nên cạn dần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, kính mờ là do hơi nước ngưng tụ; C, bơ chảy lỏng là sự nóng chảy; D, nước thành nước đá là sự đông đặc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 632617,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án D thiếu dấu chấm; lời giải ý D nói tuyết hình thành qua thể lỏng, chưa chính xác.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Nước đá tan thành nước.",
+     "Nước bay hơi khi phơi quần áo.",
+     "Sương đọng trên lá cây vào buổi sáng.",
+     "Sự tạo thành tuyết"
+    ],
+    "question": "Hiện tượng nào sau đây là sự chuyển thể từ thể lỏng sang thể khí?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046141740-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142131-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142442-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142755-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương án A – SAI: Nước đá (thể rắn) tan thành nước (thể lỏng) do nhiệt độ của môi trường.</p><p class=\"text-base leading-relaxed my-2\">Phương án B – ĐÚNG: Nước (thể lỏng) chuyển hóa thành hơi nước (thể khí) dưới nhiệt độ của ánh nắng Mặt Trời.</p><p class=\"text-base leading-relaxed my-2\">Phương án C – SAI: Hơi nước trong không khí (thể khí) chuyển hóa thành giọt sương (thể lỏng) dưới nhiệt độ thấp của môi trường lúc ban đêm.</p><p class=\"text-base leading-relaxed my-2\">Phương án D – SAI: Hơi nước (thể khí) chuyển hóa thành giọt nước (thể lỏng), giọt nước chuyển hóa thành tuyết (thể rắn) dưới nhiệt độ thấp của môi trường.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Nước đá tan thành nước.",
+     "Nước bay hơi khi phơi quần áo.",
+     "Sương đọng trên lá cây vào buổi sáng.",
+     "Sự tạo thành tuyết."
+    ],
+    "question": "Hiện tượng nào sau đây là sự chuyển thể từ thể lỏng sang thể khí?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046141740-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142131-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142442-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046142755-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương án A sai: nước đá (rắn) tan thành nước (lỏng) là sự nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Phương án B đúng: nước (lỏng) chuyển thành hơi nước (khí) nhờ nhiệt của ánh nắng Mặt Trời.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai: hơi nước trong không khí (khí) gặp lạnh ban đêm chuyển thành giọt sương (lỏng).</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai: tuyết hình thành khi hơi nước (khí) gặp rất lạnh chuyển sang thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 634956,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề dùng lẫn \"iot\" và \"iodine\"; lời giải chỉ lặp lại đề, chưa nêu vì sao ba phương án còn lại sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "lỏng sang rắn.",
+     "rắn sang lỏng.",
+     "khí sang rắn.",
+     "rắn sang khí."
+    ],
+    "question": "Ở điều kiện thường, iot là chất rắn dạng tinh thể màu đen tím. Khi đun nóng, iodine có sự thăng hoa. Sự thăng hoa của iodine là sự chuyển trạng thái từ thể",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi đun nóng, iodine có sự thăng hoa. Sự thăng hoa của iodine là sự chuyển trạng thái từ thể rắn sang khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "lỏng sang rắn.",
+     "rắn sang lỏng.",
+     "khí sang rắn.",
+     "rắn sang khí."
+    ],
+    "question": "Ở điều kiện thường, iot là chất rắn dạng tinh thể màu đen tím. Khi đun nóng, iot có sự thăng hoa. Sự thăng hoa của iot là sự chuyển trạng thái từ thể",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thăng hoa là sự chuyển trực tiếp từ thể rắn sang thể khí, không qua thể lỏng; iot đun nóng bay thành hơi màu tím.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, lỏng sang rắn là đông đặc; B, rắn sang lỏng là nóng chảy; C, khí sang rắn là ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 637544,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Bảng gõ bằng ký tự tab sẽ vỡ khi hiển thị, nhiệt độ ghi \"−2 C\" thiếu ký hiệu độ; lời giải có dòng thừa.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Chất 3.",
+     "Chất 2.",
+     "Chất 1.",
+     "Chất 4."
+    ],
+    "question": "Bảng bên dưới cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất (hợp chất) khác nhau. Chất nào tồn tại ở thể lỏng tại −2 C ?<br>Chất\tNhiệt độ nóng chảy (oC)\tNhiệt độ sôi (oC)<br>1\t-220\t-180<br>2\t98\t900<br>3\t-8\t60<br>4\t1080\t2550",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một chất tồn tại ở thể lỏng tại nhiệt độ t khi: nhiệt độ nóng chảy < t < nhiệt độ sôi của chất đó.</p><p class=\"text-base leading-relaxed my-2\">Xét tại t=-2°C: chất 1 (-220 đến -180°C) đã ở thể khí vì -2 > -180; chất 2 (98 đến 900°C) ở thể rắn vì -2 < 98; chất 3 (-8 đến 60°C): -8 < -2 < 60 nên ở thể lỏng; chất 4 (1080 đến 2550°C) ở thể rắn vì -2 < 1080.</p><p class=\"text-base leading-relaxed my-2\">Chỉ chất 3 thỏa mãn điều kiện thể lỏng. Đáp án: A.</p><p class=\"text-base leading-relaxed my-2\">$−8<−2<60$  là chất 3</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Chất 3.",
+     "Chất 2.",
+     "Chất 1.",
+     "Chất 4."
+    ],
+    "question": "Bảng dưới đây cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất (hợp chất) khác nhau. Chất nào tồn tại ở thể lỏng tại $-2\\,^\\circ\\text{C}$?<br>Chất 1: nóng chảy $-220\\,^\\circ\\text{C}$, sôi $-180\\,^\\circ\\text{C}$.<br>Chất 2: nóng chảy $98\\,^\\circ\\text{C}$, sôi $900\\,^\\circ\\text{C}$.<br>Chất 3: nóng chảy $-8\\,^\\circ\\text{C}$, sôi $60\\,^\\circ\\text{C}$.<br>Chất 4: nóng chảy $1080\\,^\\circ\\text{C}$, sôi $2550\\,^\\circ\\text{C}$.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất ở thể lỏng tại nhiệt độ $t$ khi $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = -2\\,^\\circ\\text{C}$: chất 1 có $t \\gt t_s = -180\\,^\\circ\\text{C}$ nên ở thể khí; chất 2 có $t \\lt t_{nc} = 98\\,^\\circ\\text{C}$ nên ở thể rắn; chất 3 có $-8 \\lt -2 \\lt 60$ nên ở thể lỏng; chất 4 có $t \\lt t_{nc} = 1080\\,^\\circ\\text{C}$ nên ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 650353,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải tách mỗi ký hiệu \"→\" thành một đoạn riêng nên hiển thị vỡ; phương án D thiếu dấu chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "ngưng tụ.",
+     "đông đặc"
+    ],
+    "question": "Quá trình một chất chuyển từ thể rắn sang thể lỏng là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chuyển từ thể rắn sang thể lỏng gọi là <b>nóng chảy</b>.</p><p class=\"text-base leading-relaxed my-2\">Các quá trình chuyển thể liên quan:</p><p class=\"text-base leading-relaxed my-2\">- Rắn</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow$ lỏng: nóng chảy (A).</p><p class=\"text-base leading-relaxed my-2\">- Lỏng</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow$ khí: hóa hơi (B).</p><p class=\"text-base leading-relaxed my-2\">- Hơi</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow$ lỏng: ngưng tụ (C).</p><p class=\"text-base leading-relaxed my-2\">- Lỏng</p><p class=\"text-base leading-relaxed my-2\">$\\rightarrow$ rắn: đông đặc (D).</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là <b>A</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "ngưng tụ.",
+     "đông đặc."
+    ],
+    "question": "Quá trình một chất chuyển từ thể rắn sang thể lỏng là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, hóa hơi là lỏng sang khí; C, ngưng tụ là khí sang lỏng; D, đông đặc là lỏng sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 662639,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Bảng gõ bằng tab, thừa cột \"Chất\" lặp, lời giải ghi \"200C\", \"3570C\" sai; nội dung đáp án chất 2 giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Chất 1.",
+     "Chất 2.",
+     "Chất 3.",
+     "Chất 4."
+    ],
+    "question": "Bảng bên dưới cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<br>Chất\tNhiệt độ nóng chảy (°C)\tNhiệt độ sôi (°C)\tChất<br>1\t− 210\t− 196\t1<br>2\t− 39\t357\t2<br>3\t30\t2 400\t3<br>4\t327\t1 749\t4<br>Chất nào ở thể lỏng tại 20 °C?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất ở thể lỏng có nhiệt độ cao hơn nhiệt độ nóng chảy và thấp hơn nhiệt độ sôi.</p><p class=\"text-base leading-relaxed my-2\">Vậy, chất ở thể lỏng tại 20 °C là chất 2 (− 39 °C < 200C < 3570C).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Chất 1.",
+     "Chất 2.",
+     "Chất 3.",
+     "Chất 4."
+    ],
+    "question": "Bảng dưới đây cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<br>Chất 1: nóng chảy $-210\\,^\\circ\\text{C}$, sôi $-196\\,^\\circ\\text{C}$.<br>Chất 2: nóng chảy $-39\\,^\\circ\\text{C}$, sôi $357\\,^\\circ\\text{C}$.<br>Chất 3: nóng chảy $30\\,^\\circ\\text{C}$, sôi $2400\\,^\\circ\\text{C}$.<br>Chất 4: nóng chảy $327\\,^\\circ\\text{C}$, sôi $1749\\,^\\circ\\text{C}$.<br>Chất nào ở thể lỏng tại $20\\,^\\circ\\text{C}$?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất ở thể lỏng tại nhiệt độ $t$ khi $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Tại $t = 20\\,^\\circ\\text{C}$: chất 1 có $t \\gt t_s$ nên ở thể khí; chất 2 có $-39 \\lt 20 \\lt 357$ nên ở thể lỏng; chất 3 có $t \\lt t_{nc} = 30\\,^\\circ\\text{C}$ nên ở thể rắn; chất 4 có $t \\lt t_{nc} = 327\\,^\\circ\\text{C}$ nên ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 667732,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Bảng gõ bằng tab sẽ vỡ khi hiển thị; nội dung và đáp án (Mercury) giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Mercury (Hg).",
+     "Hydrogen (H).",
+     "Potassium (K).",
+     "Lead (Pb)."
+    ],
+    "question": "Bảng bên dưới cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<br>Chất\tNhiệt độ nóng chảy (°C)\tNhiệt độ sôi (°C)<br>Hydrogen (H)\t−258,99\t−252,72<br>Mercury (Hg)\t−38,57\t356,89<br>Potassium (K)\t63,53\t759<br>Lead (Pb)\t327,61\t1749<br>Khi nhiệt độ môi trường là 30 °C, chất nào ở thể lỏng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy $t_{nc}$ và nhiệt độ sôi $t_s$: $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Với nhiệt độ môi trường $t = 30\\,^{\\circ}\\text{C}$, xét từng chất:</p><p class=\"text-base leading-relaxed my-2\">Hydrogen: $t_s = -252{,}72\\,^{\\circ}\\text{C} \\lt 30\\,^{\\circ}\\text{C}$, nên hydrogen ở thể khí.</p><p class=\"text-base leading-relaxed my-2\">Mercury: $t_{nc} = -38{,}57\\,^{\\circ}\\text{C} \\lt 30\\,^{\\circ}\\text{C} \\lt t_s = 356{,}89\\,^{\\circ}\\text{C}$, nên thủy ngân ở thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Potassium: $t_{nc} = 63{,}53\\,^{\\circ}\\text{C} \\gt 30\\,^{\\circ}\\text{C}$, nên kali ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Lead: $t_{nc} = 327{,}61\\,^{\\circ}\\text{C} \\gt 30\\,^{\\circ}\\text{C}$, nên chì ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: chỉ mercury (Hg) ở thể lỏng, đáp án <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Mercury (Hg).",
+     "Hydrogen (H).",
+     "Potassium (K).",
+     "Lead (Pb)."
+    ],
+    "question": "Bảng dưới đây cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<br>Hydrogen (H): nóng chảy $-258{,}99\\,^\\circ\\text{C}$, sôi $-252{,}72\\,^\\circ\\text{C}$.<br>Mercury (Hg): nóng chảy $-38{,}57\\,^\\circ\\text{C}$, sôi $356{,}89\\,^\\circ\\text{C}$.<br>Potassium (K): nóng chảy $63{,}53\\,^\\circ\\text{C}$, sôi $759\\,^\\circ\\text{C}$.<br>Lead (Pb): nóng chảy $327{,}61\\,^\\circ\\text{C}$, sôi $1749\\,^\\circ\\text{C}$.<br>Khi nhiệt độ môi trường là $30\\,^\\circ\\text{C}$, chất nào ở thể lỏng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy $t_{nc}$ và nhiệt độ sôi $t_s$: $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Với nhiệt độ môi trường $t = 30\\,^{\\circ}\\text{C}$, xét từng chất:</p><p class=\"text-base leading-relaxed my-2\">Hydrogen: $t_s = -252{,}72\\,^{\\circ}\\text{C} \\lt 30\\,^{\\circ}\\text{C}$, nên hydrogen ở thể khí.</p><p class=\"text-base leading-relaxed my-2\">Mercury: $t_{nc} = -38{,}57\\,^{\\circ}\\text{C} \\lt 30\\,^{\\circ}\\text{C} \\lt t_s = 356{,}89\\,^{\\circ}\\text{C}$, nên thủy ngân ở thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Potassium: $t_{nc} = 63{,}53\\,^{\\circ}\\text{C} \\gt 30\\,^{\\circ}\\text{C}$, nên kali ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Lead: $t_{nc} = 327{,}61\\,^{\\circ}\\text{C} \\gt 30\\,^{\\circ}\\text{C}$, nên chì ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: chỉ mercury (Hg) ở thể lỏng, đáp án <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 669930,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Bảng gõ bằng tab sẽ vỡ khi hiển thị; lời giải thừa cụm \"(đề ghi 120 °C)\". Đáp án 1 (thủy ngân) đúng.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "4.",
+     "3.",
+     "2.",
+     "1."
+    ],
+    "question": "Cho nhiệt độ nóng chảy và nhiệt độ sôi của một số chất ở áp suất tiêu chuẩn theo bảng sau<br>Chất\tEthanol\tNước\tThủy ngân\tChì<br>Nhiệt độ nóng chảy (°C)\t-114\t0\t-39\t327<br>Nhiệt độ sôi (°C)\t78\t100\t357\t1613<br>Ở nhiệt độ 120 °C, trong các chất trên, số chất tồn tại ở thể lỏng bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở áp suất tiêu chuẩn, chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy và nhiệt độ sôi: $t_{nc} \\lt t \\lt t_s$. Xét $t=120\\ ^\\circ\\text{C}$ (đề ghi 120 °C).</p><p class=\"text-base leading-relaxed my-2\">Ethanol: $t_s=78\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C}$, đã sôi nên là hơi.</p><p class=\"text-base leading-relaxed my-2\">Nước: $t_s=100\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C}$, là hơi.</p><p class=\"text-base leading-relaxed my-2\">Thủy ngân: $-39\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C} \\lt 357\\ ^\\circ\\text{C}$, là lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chì: $t_{nc}=327\\ ^\\circ\\text{C} \\gt 120\\ ^\\circ\\text{C}$, còn rắn.</p><p class=\"text-base leading-relaxed my-2\">Chỉ thủy ngân ở thể lỏng nên số chất lỏng bằng $1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (3) có khi chỉ so với nhiệt độ nóng chảy ($120\\ ^\\circ\\text{C} \\gt t_{nc}$ cho ethanol, nước, thủy ngân) mà quên so với nhiệt độ sôi; C (2) có khi chỉ so với nhiệt độ sôi ($120\\ ^\\circ\\text{C} \\lt t_s$ cho thủy ngân và chì) mà quên chì còn rắn vì $120\\ ^\\circ\\text{C} \\lt 327\\ ^\\circ\\text{C}$; A (4) coi cả bốn chất đều lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "4.",
+     "3.",
+     "2.",
+     "1."
+    ],
+    "question": "Cho nhiệt độ nóng chảy và nhiệt độ sôi của một số chất ở áp suất tiêu chuẩn.<br>Ethanol: nóng chảy $-114\\,^\\circ\\text{C}$, sôi $78\\,^\\circ\\text{C}$.<br>Nước: nóng chảy $0\\,^\\circ\\text{C}$, sôi $100\\,^\\circ\\text{C}$.<br>Thủy ngân: nóng chảy $-39\\,^\\circ\\text{C}$, sôi $357\\,^\\circ\\text{C}$.<br>Chì: nóng chảy $327\\,^\\circ\\text{C}$, sôi $1613\\,^\\circ\\text{C}$.<br>Ở nhiệt độ $120\\,^\\circ\\text{C}$, trong các chất trên, số chất tồn tại ở thể lỏng bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở áp suất tiêu chuẩn, chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy và nhiệt độ sôi: $t_{nc} \\lt t \\lt t_s$. Xét $t=120\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Ethanol: $t_s=78\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C}$, đã sôi nên là hơi.</p><p class=\"text-base leading-relaxed my-2\">Nước: $t_s=100\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C}$, là hơi.</p><p class=\"text-base leading-relaxed my-2\">Thủy ngân: $-39\\ ^\\circ\\text{C} \\lt 120\\ ^\\circ\\text{C} \\lt 357\\ ^\\circ\\text{C}$, là lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chì: $t_{nc}=327\\ ^\\circ\\text{C} \\gt 120\\ ^\\circ\\text{C}$, còn rắn.</p><p class=\"text-base leading-relaxed my-2\">Chỉ thủy ngân ở thể lỏng nên số chất lỏng bằng $1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (3) có khi chỉ so với nhiệt độ nóng chảy ($120\\ ^\\circ\\text{C} \\gt t_{nc}$ cho ethanol, nước, thủy ngân) mà quên so với nhiệt độ sôi; C (2) có khi chỉ so với nhiệt độ sôi ($120\\ ^\\circ\\text{C} \\lt t_s$ cho thủy ngân và chì) mà quên chì còn rắn vì $120\\ ^\\circ\\text{C} \\lt 327\\ ^\\circ\\text{C}$; A (4) coi cả bốn chất đều lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 671431,
+   "tieu_chi": [
+    "B1",
+    "B11"
+   ],
+   "ly_do": "Dùng thuật ngữ \"thăng kết\" không có trong SGK (đúng là \"ngưng kết\"); đề viết \"iodine (i-ốt)\" lệch quy ước. Đáp án D giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "(1) thể lỏng; (2) tỏa nhiệt.",
+     "(1) thể hơi; (2) tỏa nhiệt.",
+     "(1) thể lỏng; (2) nhận nhiệt.",
+     "(1) thể hơi; (2) nhận nhiệt."
+    ],
+    "question": "Một số chất ở thể rắn như iodine (i-ốt), băng phiến, đá khô (CO2 ở thể rắn),… có thể chuyển trực tiếp sang…(1)... khi nó…(2)… Hiện tượng trên gọi sự thăng hoa. Ngược lại, với sự thăng hoa là sự thăng kết. Điền cụm từ thích hợp vào chỗ trống.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thăng hoa là sự chuyển trực tiếp từ thể rắn sang thể hơi, không qua thể lỏng; muốn thoát khỏi mạng tinh thể thì các phân tử phải nhận thêm năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Vậy (1) là thể hơi, (2) là nhận nhiệt. Ngược lại, thăng kết là hơi chuyển thẳng thành rắn và toả nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C ghi thể lỏng, nhưng rắn $\\to$ lỏng là sự nóng chảy, không phải thăng hoa. B ghi tỏa nhiệt, nhưng chiều rắn $\\to$ hơi phải nhận nhiệt; tỏa nhiệt là chiều ngược lại (thăng kết).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "(1) thể lỏng; (2) tỏa nhiệt.",
+     "(1) thể hơi; (2) tỏa nhiệt.",
+     "(1) thể lỏng; (2) nhận nhiệt.",
+     "(1) thể hơi; (2) nhận nhiệt."
+    ],
+    "question": "Một số chất ở thể rắn như iot, băng phiến, đá khô (CO$_2$ ở thể rắn),… có thể chuyển trực tiếp sang…(1)… khi nó…(2)… Hiện tượng trên gọi là sự thăng hoa. Hiện tượng ngược lại với sự thăng hoa là sự ngưng kết. Điền cụm từ thích hợp vào chỗ trống.",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thăng hoa là sự chuyển trực tiếp từ thể rắn sang thể hơi, không qua thể lỏng; muốn thoát khỏi mạng tinh thể thì các phân tử phải nhận thêm năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Vậy (1) là thể hơi, (2) là nhận nhiệt. Ngược lại, ngưng kết là hơi chuyển thẳng thành rắn và toả nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và C ghi thể lỏng, nhưng rắn $\\to$ lỏng là sự nóng chảy, không phải thăng hoa. B ghi tỏa nhiệt, nhưng chiều rắn $\\to$ hơi phải nhận nhiệt; tỏa nhiệt là chiều ngược lại (ngưng kết).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673039,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Phương án B và C chỉ khác nhau ở chiều trao đổi nhiệt, hợp lý; lời giải theo khuôn \"Công thức/Thay số/Kết quả\" không hợp câu lý thuyết, chưa nêu vì sao A, B, D sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Do khí trong bình được giữ ở nhiệt độ  $0^{^{\\circ}}C$  nên khi xịt ra khỏi bình khí rất lạnh làm loa xịt lạnh rất nhanh.",
+     "Do khí trong bình được nén ở áp suất cao nên tồn tại ở dạng lỏng, khi được xịt ra ngoài nó chuyển sang dạng hơi ở loa, quá trình chuyển thể này truyền nhiệt lượng cho loa làm loa lạnh đi rất nhanh.",
+     "Do khí trong bình được nén ở áp suất cao nên tồn tại ở dạng lỏng, khi được xịt ra ngoài nó chuyển sang thể hơi ở loa, quá trình chuyển thể này hơi đã lấy nhiệt lượng từ loa xịt làm loa xịt lạnh đi rất nhanh.",
+     "Do chuyển từ thể lỏng sang hơi nên hơi bị lạnh đi."
+    ],
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047015339-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tTrong tập huấn cứu hỏa, đồng chí cảnh sát phòng cháy chữa cháy nhắc mọi người khi sử dụng bình cứu hỏa khí nén  $CO_2$  không được cầm tay vào loa xịt mà phải cầm vào vòi xịt (như hình minh họa) vì nếu cầm tay vào loa xịt có thể bị bỏng lạnh do loa xịt sẽ rất lạnh. Vậy tại sao loa xịt lại rất lạnh khi sử dụng bình?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: CO2 nén trong bình cứu hỏa ở áp suất cao tồn tại một phần ở dạng LỎNG; khi xịt ra ngoài áp suất giảm đột ngột, CO2 lỏng bay hơi (hóa hơi) rất nhanh, quá trình hóa hơi cần thu nhiệt (nhiệt hóa hơi).</p><p class=\"text-base leading-relaxed my-2\">Thay số: nhiệt hóa hơi này được lấy từ chính loa xịt và không khí xung quanh, làm loa xịt lạnh đi rất nhanh.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: đáp án C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Do khí trong bình được giữ ở nhiệt độ  $0^{^{\\circ}}C$  nên khi xịt ra khỏi bình khí rất lạnh làm loa xịt lạnh rất nhanh.",
+     "Do khí trong bình được nén ở áp suất cao nên tồn tại ở dạng lỏng, khi được xịt ra ngoài nó chuyển sang dạng hơi ở loa, quá trình chuyển thể này truyền nhiệt lượng cho loa làm loa lạnh đi rất nhanh.",
+     "Do khí trong bình được nén ở áp suất cao nên tồn tại ở dạng lỏng, khi được xịt ra ngoài nó chuyển sang thể hơi ở loa, quá trình chuyển thể này hơi đã lấy nhiệt lượng từ loa xịt làm loa xịt lạnh đi rất nhanh.",
+     "Do chuyển từ thể lỏng sang hơi nên hơi bị lạnh đi."
+    ],
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047015339-hinh-4.jpg\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tTrong tập huấn cứu hỏa, đồng chí cảnh sát phòng cháy chữa cháy nhắc mọi người khi sử dụng bình cứu hỏa khí nén  $CO_2$  không được cầm tay vào loa xịt mà phải cầm vào vòi xịt (như hình minh họa) vì nếu cầm tay vào loa xịt có thể bị bỏng lạnh do loa xịt sẽ rất lạnh. Vậy tại sao loa xịt lại rất lạnh khi sử dụng bình?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí CO$_2$ nén trong bình ở áp suất cao tồn tại ở dạng lỏng. Khi xịt ra ngoài, áp suất giảm đột ngột, CO$_2$ lỏng hóa hơi rất nhanh.</p><p class=\"text-base leading-relaxed my-2\">Quá trình hóa hơi cần thu nhiệt; nhiệt này lấy từ loa xịt nên loa lạnh đi rất nhanh.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, khí không được giữ ở $0\\,^\\circ\\text{C}$ mà được nén ở áp suất cao; B, hóa hơi thu nhiệt từ loa chứ không truyền nhiệt cho loa; D, nêu chung chung, không giải thích nhiệt lấy từ đâu.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673040,
+   "tieu_chi": [
+    "B8",
+    "B11"
+   ],
+   "ly_do": "Bảng gõ rời từng ô nên khi hiển thị sẽ vỡ; ký hiệu độ lệch chuẩn. Các ý đúng/sai giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Bảng dưới đây ghi nhiệt độ nóng chảy và nhiệt độ sôi của một số chất.<br>Chất<br>Nhiệt độ nóng chảy<br>Nhiệt độ sôi<br>Chì<br>Nước<br>Oxi<br>Rượu<br>Thủy Ngân<br>$327^\\circ\\text{C}$<br>$1613^{^{\\circ}}C$<br>$0^{^{\\circ}}C$<br>$100^{^{\\circ}}C$<br>$−219^{^{\\circ}}C$<br>$−183^{^{\\circ}}C$<br>$−117^{^{\\circ}}C$<br>$78^{^{\\circ}}C$<br>$−39^{^{\\circ}}C$<br>$357^{^{\\circ}}C$",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Chất có nhiệt độ sôi cao nhất là chì.",
+      "answer": true
+     },
+     {
+      "text": "Chất có nhiệt độ nóng chảy thấp nhất là nước.",
+      "answer": false
+     },
+     {
+      "text": "Ở nhiệt độ  $25^{^{\\circ}}C$  thì chì ở thể rắn.",
+      "answer": true
+     },
+     {
+      "text": "Ở nhiệt độ  $25^{^{\\circ}}C$  thì oxi ở thể khí.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ sôi của chì $1613^\\circ\\text{C}$ là lớn nhất trong bảng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt độ nóng chảy thấp nhất là của oxi ($-219^\\circ\\text{C}$), chứ không phải nước ($0^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $25^\\circ\\text{C}$ thấp hơn nhiệt độ nóng chảy của chì ($327^\\circ\\text{C}$) nên chì ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $25^\\circ\\text{C}$ cao hơn nhiệt độ sôi của oxi ($-183^\\circ\\text{C}$) nên oxi ở thể khí.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Bảng dưới đây ghi nhiệt độ nóng chảy và nhiệt độ sôi của một số chất.<br>Chì: nóng chảy $327\\,^\\circ\\text{C}$, sôi $1613\\,^\\circ\\text{C}$.<br>Nước: nóng chảy $0\\,^\\circ\\text{C}$, sôi $100\\,^\\circ\\text{C}$.<br>Oxi: nóng chảy $-219\\,^\\circ\\text{C}$, sôi $-183\\,^\\circ\\text{C}$.<br>Rượu: nóng chảy $-117\\,^\\circ\\text{C}$, sôi $78\\,^\\circ\\text{C}$.<br>Thủy ngân: nóng chảy $-39\\,^\\circ\\text{C}$, sôi $357\\,^\\circ\\text{C}$.",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Chất có nhiệt độ sôi cao nhất là chì.",
+      "answer": true
+     },
+     {
+      "text": "Chất có nhiệt độ nóng chảy thấp nhất là nước.",
+      "answer": false
+     },
+     {
+      "text": "Ở nhiệt độ  $25^{^{\\circ}}C$  thì chì ở thể rắn.",
+      "answer": true
+     },
+     {
+      "text": "Ở nhiệt độ  $25^{^{\\circ}}C$  thì oxi ở thể khí.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt độ sôi của chì $1613^\\circ\\text{C}$ là lớn nhất trong bảng.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt độ nóng chảy thấp nhất là của oxi ($-219^\\circ\\text{C}$), chứ không phải nước ($0^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $25^\\circ\\text{C}$ thấp hơn nhiệt độ nóng chảy của chì ($327^\\circ\\text{C}$) nên chì ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $25^\\circ\\text{C}$ cao hơn nhiệt độ sôi của oxi ($-183^\\circ\\text{C}$) nên oxi ở thể khí.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673135,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải theo khuôn \"Kiến thức/Đối chiếu\", chưa nêu vì sao B, C, D sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Nóng chảy và đông đặc.",
+     "Bay hơi và đông đặc.",
+     "Bay hơi và ngưng tụ.",
+     "Nóng chảy và bay hơi."
+    ],
+    "question": "Những quá trình chuyển thể nào của đồng được vận dụng trong việc đúc tượng đồng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: đúc tượng đồng cần nung chảy đồng thành thể lỏng để đổ vào khuôn (nóng chảy), sau đó để nguội trở lại thể rắn thành hình tượng (đông đặc).</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu với 4 phương án.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Nóng chảy và đông đặc.",
+     "Bay hơi và đông đặc.",
+     "Bay hơi và ngưng tụ.",
+     "Nóng chảy và bay hơi."
+    ],
+    "question": "Những quá trình chuyển thể nào của đồng được vận dụng trong việc đúc tượng đồng?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đúc tượng đồng: nung đồng cho nóng chảy thành thể lỏng rồi rót vào khuôn (nóng chảy); để nguội, đồng lỏng trở lại thể rắn tạo hình tượng (đông đặc).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B, C, D đều có sự bay hơi hoặc ngưng tụ của đồng, quá trình đúc tượng không dùng các quá trình này.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673165,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải theo khuôn \"Kiến thức/Đối chiếu\", chưa nêu vì sao sôi, chuyển động Brown, đối lưu sai.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Sự sôi.",
+     "Chuyển động Brown.",
+     "Đối lưu.",
+     "Bay hơi."
+    ],
+    "question": "Các phân tử có năng lượng lớn hơn mức trung bình có thể thoát ra bề mặt một chất lỏng. Quá trình này được gọi là gì?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức: những phân tử có động năng lớn hơn giá trị trung bình có thể thắng lực hút của các phân tử lân cận để thoát ra khỏi bề mặt chất lỏng — đó chính là hiện tượng bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu định nghĩa với 4 phương án.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Sự sôi.",
+     "Chuyển động Brown.",
+     "Đối lưu.",
+     "Bay hơi."
+    ],
+    "question": "Các phân tử có năng lượng lớn hơn mức trung bình có thể thoát ra bề mặt một chất lỏng. Quá trình này được gọi là gì?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Các phân tử có động năng lớn hơn mức trung bình có thể thắng lực hút của các phân tử xung quanh và thoát ra khỏi mặt thoáng; đó là sự bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A, sự sôi xảy ra cả trong lòng chất lỏng ở nhiệt độ sôi; B, chuyển động Brown là chuyển động hỗn loạn của hạt nhỏ lơ lửng trong chất lỏng; C, đối lưu là dòng chất lỏng hoặc khí mang nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673548,
+   "tieu_chi": [
+    "B6",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Phương án lúc có dấu chấm lúc không (A, D không chấm; B, C có chấm); lời giải lặp \"Đáp án: B\" và \"Chọn B\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Sự thăng hoa",
+     "Sự nóng chảy.",
+     "Sự ngưng tụ.",
+     "Sự đông đặc"
+    ],
+    "question": "Thép trong điều kiện thường ở thể rắn, nhưng khi đưa vào nấu trong lò luyện kim thì chuyển sang thể lỏng. Quá trình chuyển thể này gọi là gì?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thép ở điều kiện thường là thể rắn. Khi nấu trong lò luyện kim, thép chuyển từ thể rắn sang thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Quá trình chuyển từ thể rắn sang thể lỏng khi được cung cấp nhiệt gọi là <b>sự nóng chảy</b>.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại: sự thăng hoa là chuyển từ rắn sang khí; sự ngưng tụ là chuyển từ khí sang lỏng; sự đông đặc là chuyển từ lỏng sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Đáp án: <b>B</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Sự thăng hoa.",
+     "Sự nóng chảy.",
+     "Sự ngưng tụ.",
+     "Sự đông đặc."
+    ],
+    "question": "Thép trong điều kiện thường ở thể rắn, nhưng khi đưa vào nấu trong lò luyện kim thì chuyển sang thể lỏng. Quá trình chuyển thể này gọi là gì?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Thép ở điều kiện thường là thể rắn. Khi nấu trong lò luyện kim, thép chuyển từ thể rắn sang thể lỏng; quá trình này gọi là <b>sự nóng chảy</b>.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: thăng hoa là rắn sang khí; ngưng tụ là khí sang lỏng; đông đặc là lỏng sang rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673712,
+   "tieu_chi": [
+    "B3",
+    "B11"
+   ],
+   "ly_do": "Đề bị lỗi gõ công thức (ký hiệu độ C lặp, thiếu \"ở\"), nhiệt độ −78,5 °C viết sai định dạng.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "ngưng kết.",
+     "thăng hoa.",
+     "hóa hơi.",
+     "ngưng tụ."
+    ],
+    "question": "Đá khô  $\\left(CO_2\\right.$  rắn) dưới áp suất thường, không nóng chảy thành  $CO_2$  lỏng mà biến đổi trực tiếp thành dạng khí  ${}^{^{\\circ}}−78,5^{^{\\circ}}C\\left(−109,3^{^{\\circ}}F\\right)$  được gọi là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chất chuyển trực tiếp từ thể rắn sang thể khí (không qua thể lỏng) được gọi là quá trình thăng hoa. Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "ngưng kết.",
+     "thăng hoa.",
+     "hóa hơi.",
+     "ngưng tụ."
+    ],
+    "question": "Đá khô ($CO_2$ rắn) dưới áp suất thường không nóng chảy thành $CO_2$ lỏng mà biến đổi trực tiếp thành dạng khí ở $-78{,}5\\,^\\circ\\mathrm{C}$. Quá trình này được gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình chất chuyển trực tiếp từ thể rắn sang thể khí (không qua thể lỏng) được gọi là quá trình thăng hoa. Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673741,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Phương án C \"thăng hoa\" thiếu dấu chấm so với ba phương án còn lại.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "bay hơi.",
+     "nóng chảy.",
+     "thăng hoa",
+     "ngưng tụ."
+    ],
+    "question": "Để một tờ giấy ướt ngoài nắng, sau một lúc tờ giấy khô lại. Đây là hiện tượng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tờ giấy ướt ngoài nắng bị khô lại là do nước (ở thể lỏng) trên bề mặt tờ giấy đã chuyển hóa thành hơi nước (ở thể khí) và khuếch tán vào không khí. Đây chính là hiện tượng bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "bay hơi.",
+     "nóng chảy.",
+     "thăng hoa.",
+     "ngưng tụ."
+    ],
+    "question": "Để một tờ giấy ướt ngoài nắng, sau một lúc tờ giấy khô lại. Đây là hiện tượng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tờ giấy ướt ngoài nắng bị khô lại là do nước (ở thể lỏng) trên bề mặt tờ giấy đã chuyển hóa thành hơi nước (ở thể khí) và khuếch tán vào không khí. Đây chính là hiện tượng bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673875,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Phương án D \"Đồ thị (2)\" thiếu dấu chấm; đồ thị (3) giảm đúng (khối lượng nước giảm khi hóa hơi).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Đồ thị (3).",
+     "Đồ thị (4).",
+     "Đồ thị (1).",
+     "Đồ thị (2)"
+    ],
+    "question": "Đồ thị nào sau đây biểu diễn mối quan hệ giữa khối lượng nước còn lại trong bình nhiệt lượng kế và thời gian của quá trình hoá hơi của nước?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047282364-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hóa hơi làm nước thoát khỏi bình dưới dạng hơi nên khối lượng nước còn lại $m$ chỉ có thể giảm theo thời gian, không tăng và không giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị (3) là đường đi xuống: $m$ giảm dần theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đồ thị (1) và (2) có $m$ tăng theo thời gian, nghĩa là bình đang thêm nước thay vì mất nước; đồ thị (4) là đường ngang, $m$ không đổi, tức không có nước hóa hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "Đồ thị (3).",
+     "Đồ thị (4).",
+     "Đồ thị (1).",
+     "Đồ thị (2)."
+    ],
+    "question": "Đồ thị nào sau đây biểu diễn mối quan hệ giữa khối lượng nước còn lại trong bình nhiệt lượng kế và thời gian của quá trình hoá hơi của nước?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047282364-hinh-3.png\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hóa hơi làm nước thoát khỏi bình dưới dạng hơi nên khối lượng nước còn lại $m$ chỉ có thể giảm theo thời gian, không tăng và không giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị (3) là đường đi xuống: $m$ giảm dần theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đồ thị (1) và (2) có $m$ tăng theo thời gian, nghĩa là bình đang thêm nước thay vì mất nước; đồ thị (4) là đường ngang, $m$ không đổi, tức không có nước hóa hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 673908,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề dài 4 dòng với chi tiết thừa (nanomét, vật liệu); rút gọn, đáp án ngưng kết giữ nguyên.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "ngưng tụ.",
+     "thăng hoa.",
+     "ngưng kết.",
+     "bay hơi."
+    ],
+    "question": "Trong khoa học vật liệu, người ta sử dụng phương pháp lắng đọng hơi kim loại để nghiên cứu tính chất của vật liệu. Trong phương pháp này, một đế Silicon được đặt trong một buồng có hơi kim loại, hơi kim loại sẽ bay đến và hình thành tinh thể trên mặt đế Silicon, tạo thành một màng chất rắn mỏng vài nanomét. Hiện tượng diễn ra ở bề mặt đế Silicon là sự",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì hơi kim loại trở thành màng tinh thể rắn, đây là quá trình chuyển thể từ thể khí sang thể rắn, đó là quá trình ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "ngưng tụ.",
+     "thăng hoa.",
+     "ngưng kết.",
+     "bay hơi."
+    ],
+    "question": "Trong phương pháp lắng đọng hơi kim loại, hơi kim loại bay đến mặt đế Silicon và hình thành tinh thể rắn, tạo màng mỏng. Hiện tượng diễn ra ở bề mặt đế Silicon là sự",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì hơi kim loại trở thành màng tinh thể rắn, đây là quá trình chuyển thể từ thể khí sang thể rắn, đó là quá trình ngưng kết.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 674201,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Câu hỏi phủ định \"sai\" chưa in đậm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Sự bay hơi là sự hóa hơi diễn ra ở mặt thoáng của khối chất lỏng.",
+     "Sự hóa hơi diễn ra ở cả mặt thoáng và cả trong lòng của khối chất lỏng khi chất lỏng sôi.",
+     "Sự bay hơi diễn ra chỉ ở một số nhiệt độ nhất định.",
+     "Sự sôi diễn ra ở nhiệt độ sôi."
+    ],
+    "question": "Trong các phát biểu sau đây về sự bay hơi và sự sôi của chất lỏng, phát biểu nào là sai?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự bay hơi có thể xảy ra ở mọi nhiệt độ, miễn là có phân tử đủ năng lượng để thoát khỏi bề mặt chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">Sự sôi thì chỉ xảy ra ở một nhiệt độ xác định (nhiệt độ sôi) khi áp suất hơi bão hòa bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Sự bay hơi là sự hóa hơi diễn ra ở mặt thoáng của khối chất lỏng.",
+     "Sự hóa hơi diễn ra ở cả mặt thoáng và cả trong lòng của khối chất lỏng khi chất lỏng sôi.",
+     "Sự bay hơi diễn ra chỉ ở một số nhiệt độ nhất định.",
+     "Sự sôi diễn ra ở nhiệt độ sôi."
+    ],
+    "question": "Trong các phát biểu sau đây về sự bay hơi và sự sôi của chất lỏng, phát biểu nào là <b>sai</b>?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Sự bay hơi có thể xảy ra ở mọi nhiệt độ, miễn là có phân tử đủ năng lượng để thoát khỏi bề mặt chất lỏng.</p><p class=\"text-base leading-relaxed my-2\">Sự sôi thì chỉ xảy ra ở một nhiệt độ xác định (nhiệt độ sôi) khi áp suất hơi bão hòa bằng áp suất khí quyển.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 674211,
+   "tieu_chi": [
+    "B8",
+    "B11"
+   ],
+   "ly_do": "Ý d) mở bằng \"Thật ra\" (văn nói) và đáp án lộ qua giọng; viết lại trung tính. Hình đúng với bồn A, B.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Để tạo ra các loại rượu truyền thống đặc trưng của Việt Nam, các cơ sở sản xuất rượu đã thực hiện nhiều công đoạn. Trong các công đoạn đó, có một công đoạn rất quan trọng đó là quá trình chưng cất rượu. Quá trình chưng cất được thể hiện đơn giản bằng sơ đồ như hình dưới.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047387046-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Ở bồn A hỗn hợp nguyên liệu lỏng được cung cấp nhiệt lượng để tạo hơi rượu.",
+      "answer": true
+     },
+     {
+      "text": "Ở bồn B diễn ra quá trình hơi rượu ngưng tụ thành rượu dưới dạng lỏng.",
+      "answer": true
+     },
+     {
+      "text": "Nước làm mát ở bồn B có tác dụng cung cấp nhiệt lượng cho quá trình ngưng tụ của hơi rượu.",
+      "answer": false
+     },
+     {
+      "text": "Thật ra trong hỗn hợp hơi vừa có hơi rượu vừa có hơi nước.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ở bồn A hỗn hợp lỏng được đun nóng, nhận nhiệt lượng nên bay hơi, tạo hơi rượu (rượu sôi ở nhiệt độ thấp hơn nước nên bay hơi nhiều hơn).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ở bồn B, hơi rượu gặp thành ống lạnh được làm mát, nhả nhiệt và ngưng tụ thành rượu lỏng chảy ra vòi hứng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nước làm mát không cung cấp nhiệt mà nhận nhiệt từ hơi rượu (hơi toả nhiệt khi ngưng tụ) nên hơi ngưng tụ được.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Cả rượu và nước đều bay hơi nên hỗn hợp hơi chứa cả hơi rượu và hơi nước, chỉ là tỉ lệ hơi rượu cao hơn trong dung dịch ban đầu.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Để tạo ra các loại rượu truyền thống đặc trưng của Việt Nam, các cơ sở sản xuất rượu đã thực hiện nhiều công đoạn. Trong các công đoạn đó, có một công đoạn rất quan trọng đó là quá trình chưng cất rượu. Quá trình chưng cất được thể hiện đơn giản bằng sơ đồ như hình dưới.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047387046-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Ở bồn A, hỗn hợp nguyên liệu lỏng được cung cấp nhiệt lượng để tạo hơi rượu.",
+      "answer": true
+     },
+     {
+      "text": "Ở bồn B diễn ra quá trình hơi rượu ngưng tụ thành rượu ở thể lỏng.",
+      "answer": true
+     },
+     {
+      "text": "Nước làm mát ở bồn B có tác dụng cung cấp nhiệt lượng cho quá trình ngưng tụ của hơi rượu.",
+      "answer": false
+     },
+     {
+      "text": "Hỗn hợp hơi bay lên từ bồn A chứa cả hơi rượu và hơi nước.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ở bồn A hỗn hợp lỏng được đun nóng, nhận nhiệt lượng nên bay hơi, tạo hơi rượu (rượu sôi ở nhiệt độ thấp hơn nước nên bay hơi nhiều hơn).</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ở bồn B, hơi rượu gặp thành ống lạnh được làm mát, nhả nhiệt và ngưng tụ thành rượu lỏng chảy ra vòi hứng.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Nước làm mát không cung cấp nhiệt mà nhận nhiệt từ hơi rượu (hơi toả nhiệt khi ngưng tụ) nên hơi ngưng tụ được.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Cả rượu và nước đều bay hơi nên hỗn hợp hơi chứa cả hơi rượu và hơi nước, chỉ là tỉ lệ hơi rượu cao hơn trong dung dịch ban đầu.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1480201,
+   "tieu_chi": [
+    "B7",
+    "B12"
+   ],
+   "ly_do": "Câu phủ định \"không\" chưa in đậm; lời giải dùng gạch đầu dòng trong một đoạn và ghi chú nội bộ \"HS dễ nhầm\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Gió.",
+     "Thể tích của chất lỏng.",
+     "Nhiệt độ.",
+     "Diện tích mặt thoáng của chất lỏng."
+    ],
+    "question": "Tốc độ bay hơi của chất lỏng không phụ thuộc vào yếu tố nào sau đây?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ bay hơi phụ thuộc vào: - Nhiệt độ. - Diện tích mặt thoáng. - Gió. – Độ ẩm.</p><p class=\"text-base leading-relaxed my-2\">Thể tích chất lỏng không ảnh hưởng đến tốc độ bay hơi. Chọn B</p><p class=\"text-base leading-relaxed my-2\">Ghi chú: HS dễ nhầm thể tích lớn → bay hơi nhanh.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Gió.",
+     "Thể tích của chất lỏng.",
+     "Nhiệt độ.",
+     "Diện tích mặt thoáng của chất lỏng."
+    ],
+    "question": "Tốc độ bay hơi của chất lỏng <b>không</b> phụ thuộc vào yếu tố nào sau đây?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ bay hơi phụ thuộc vào nhiệt độ, diện tích mặt thoáng, gió và độ ẩm của không khí.</p><p class=\"text-base leading-relaxed my-2\">Thể tích chất lỏng không ảnh hưởng đến tốc độ bay hơi, vì bay hơi chỉ xảy ra ở mặt thoáng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: gió, nhiệt độ và diện tích mặt thoáng đều làm thay đổi tốc độ bay hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1480757,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Phương án B, C thiếu dấu chấm trong khi A, D có.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "ngưng tụ.",
+     "thăng hoa",
+     "đông đặc",
+     "nóng chảy."
+    ],
+    "question": "Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là quá trình nóng chảy</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "ngưng tụ.",
+     "thăng hoa.",
+     "đông đặc.",
+     "nóng chảy."
+    ],
+    "question": "Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Quá trình một chất chuyển từ thể rắn sang thể lỏng được gọi là quá trình nóng chảy</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1480955,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Phương án B \"thăng hoa\" thiếu dấu chấm.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "hóa hơi.",
+     "thăng hoa",
+     "ngưng tụ.",
+     "nóng chảy."
+    ],
+    "question": "Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện thông thường. Sự chuyển thể đó được gọi là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện thông thường. Sự chuyển thể đó được gọi là quá trình hóa hơi</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "hóa hơi.",
+     "thăng hoa.",
+     "ngưng tụ.",
+     "nóng chảy."
+    ],
+    "question": "Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện thông thường. Sự chuyển thể đó được gọi là quá trình",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Cồn y tế chuyển từ thể lỏng sang thể khí rất nhanh ở điều kiện thông thường. Sự chuyển thể đó được gọi là quá trình hóa hơi</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1481307,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Một ý, phương án cân; lời giải sai chính tả \"thế khí\" và trình bày gạch đầu dòng lẫn lộn.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Đông đặc",
+     "Nóng chảy",
+     "Hóa hơi",
+     "Ngưng tụ"
+    ],
+    "question": "Với cùng một chất, quá trình chuyển thể nào sẽ làm giảm lực tương tác giữa các phân tử nhiều nhất?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">- Các chất trong tự nhiên thường tồn tại ở ba thể cơ bản là thể rắn, thể lỏng, thế khí. Các chất có thể chuyển từ thể này sang thể khác.</p><p class=\"text-base leading-relaxed my-2\">- Trong chất khí, các phân tử ở xa nhau hơn so với các phân tử trong chất lỏng. Khoảng cách giữa các phân tử rất lớn so với kích thước của chúng nên lực tương tác giữa các phân tử hầu như không đáng kể (trừ khi va chạm nhau).</p><p class=\"text-base leading-relaxed my-2\">- Quá trình hóa hơi, chất chuyển từ thể lỏng sang thể khí → làm giảm lực tương tác giữa các phân tử nhiều nhất.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 2,
+    "options": [
+     "Đông đặc",
+     "Nóng chảy",
+     "Hóa hơi",
+     "Ngưng tụ"
+    ],
+    "question": "Với cùng một chất, quá trình chuyển thể nào sẽ làm giảm lực tương tác giữa các phân tử nhiều nhất?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong chất khí, các phân tử ở xa nhau, khoảng cách rất lớn so với kích thước của chúng nên lực tương tác giữa các phân tử hầu như không đáng kể (trừ khi va chạm). Trong chất lỏng và chất rắn, các phân tử gần nhau nên lực tương tác lớn.</p><p class=\"text-base leading-relaxed my-2\">Quá trình hóa hơi chuyển chất từ thể lỏng sang thể khí nên làm giảm lực tương tác giữa các phân tử nhiều nhất.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đông đặc và ngưng tụ làm lực tương tác tăng; nóng chảy chỉ làm giảm lực tương tác ít hơn (rắn sang lỏng).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1481621,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Ký hiệu T1, T2 chưa trong $…$; phương án viết hoa/dấu chấm không đồng nhất.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Đông đặc",
+     "Hóa hơi.",
+     "nóng chảy.",
+     "ngưng tụ."
+    ],
+    "question": "Hình vẽ bên biểu diễn sự phụ thuộc của nhiệt độ vào thời gian của 400 g nước khi được nung nóng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046810149-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Trong thời gian từ thời điểm T1 đến thời điểm T2 ứng với quá trình chuyển thể nào sau đây?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ T1 đến T2 là quá trình sôi  $\\Rightarrow$  Hoá hơi (Trên bề mặt và trong lòng chất lỏng)</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Đông đặc.",
+     "Hóa hơi.",
+     "Nóng chảy.",
+     "Ngưng tụ."
+    ],
+    "question": "Hình vẽ bên biểu diễn sự phụ thuộc của nhiệt độ vào thời gian của 400 g nước khi được nung nóng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046810149-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Trong khoảng thời gian từ thời điểm $T_1$ đến thời điểm $T_2$ ứng với quá trình chuyển thể nào sau đây?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $T_1$ đến $T_2$ nhiệt độ giữ không đổi ở $100\\,^\\circ\\mathrm{C}$, nước đang sôi, tức đang hóa hơi (trên bề mặt và trong lòng chất lỏng).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đông đặc và ngưng tụ là quá trình tỏa nhiệt; nóng chảy xảy ra ở $0\\,^\\circ\\mathrm{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1495106,
+   "tieu_chi": [
+    "B3"
+   ],
+   "ly_do": "Đề chỉ nêu đồ thị, không có câu hỏi; các phương án là phát biểu nên cần câu dẫn \"Phát biểu nào sau đây đúng?\". Đáp án B đúng theo hình (nằm ngang ở 80 °C từ 60 s đến 180 s).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Thời gian chất lỏng sôi là từ 0 s đến 60 s.",
+     "Thời gian chất lỏng sôi là từ 60 s đến 180 s.",
+     "Thời gian chất lỏng đông đặc là từ 60 s đến 180 s.",
+     "Thời gian chất lỏng ở thể khí là từ 150 s đến 220 s."
+    ],
+    "question": "Cho đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian của một chất lỏng như hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224477206-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:207.7px;height:auto\" />",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi một chất chuyển thể (sôi, nóng chảy) thì nhiệt độ giữ không đổi dù vẫn nhận nhiệt: trên đồ thị đó là đoạn nằm ngang. Chất lỏng đang nhận nhiệt (nhiệt độ tăng ở đoạn AB) rồi sôi ở đoạn BC.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: $t=0$ chất ở $20^\\circ\\mathrm{C}$; $0\\to60$ s nhiệt độ tăng đến $80^\\circ\\mathrm{C}$ (đang nóng lên); $60\\to180$ s nhiệt độ giữ $80^\\circ\\mathrm{C}$ (đoạn nằm ngang, đang sôi); $180\\to220$ s nhiệt độ tăng đến $140^\\circ\\mathrm{C}$ (hơi nóng lên).</p><p class=\"text-base leading-relaxed my-2\">A sai vì từ 0 s đến 60 s nhiệt độ tăng, chất lỏng chỉ đang nóng lên, chưa sôi.</p><p class=\"text-base leading-relaxed my-2\">C sai vì đông đặc là quá trình toả nhiệt (đồ thị đi xuống hoặc nằm ngang khi đang hạ nhiệt); ở đây chất đang được cấp nhiệt, đoạn nằm ngang ứng với sôi.</p><p class=\"text-base leading-relaxed my-2\">D sai vì trong khoảng 150 s đến 180 s chất vẫn đang sôi (còn lỏng lẫn hơi); chất mới ở thể khí hoàn toàn từ 180 s trở đi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Thời gian chất lỏng sôi là từ 0 s đến 60 s.",
+     "Thời gian chất lỏng sôi là từ 60 s đến 180 s.",
+     "Thời gian chất lỏng đông đặc là từ 60 s đến 180 s.",
+     "Thời gian chất lỏng ở thể khí là từ 150 s đến 220 s."
+    ],
+    "question": "Cho đồ thị biểu diễn sự thay đổi nhiệt độ theo thời gian của một chất lỏng như hình bên. Phát biểu nào sau đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224477206-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:207.7px;height:auto\" />",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi một chất chuyển thể (sôi, nóng chảy) thì nhiệt độ giữ không đổi dù vẫn nhận nhiệt: trên đồ thị đó là đoạn nằm ngang. Chất lỏng đang nhận nhiệt (nhiệt độ tăng ở đoạn AB) rồi sôi ở đoạn BC.</p><p class=\"text-base leading-relaxed my-2\">Đồ thị: $t=0$ chất ở $20^\\circ\\mathrm{C}$; $0\\to60$ s nhiệt độ tăng đến $80^\\circ\\mathrm{C}$ (đang nóng lên); $60\\to180$ s nhiệt độ giữ $80^\\circ\\mathrm{C}$ (đoạn nằm ngang, đang sôi); $180\\to220$ s nhiệt độ tăng đến $140^\\circ\\mathrm{C}$ (hơi nóng lên).</p><p class=\"text-base leading-relaxed my-2\">A sai vì từ 0 s đến 60 s nhiệt độ tăng, chất lỏng chỉ đang nóng lên, chưa sôi.</p><p class=\"text-base leading-relaxed my-2\">C sai vì đông đặc là quá trình toả nhiệt (đồ thị đi xuống hoặc nằm ngang khi đang hạ nhiệt); ở đây chất đang được cấp nhiệt, đoạn nằm ngang ứng với sôi.</p><p class=\"text-base leading-relaxed my-2\">D sai vì trong khoảng 150 s đến 180 s chất vẫn đang sôi (còn lỏng lẫn hơi); chất mới ở thể khí hoàn toàn từ 180 s trở đi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1496330,
+   "tieu_chi": [
+    "B6",
+    "B11"
+   ],
+   "ly_do": "Phương án C \"đông đặc\" thiếu dấu chấm so với ba phương án còn lại.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "đông đặc",
+     "ngưng tụ."
+    ],
+    "question": "Trong công nghệ sản xuất nhôm, người ta làm cho quặng nhôm chuyển từ dạng rắn sang dạng lỏng trước khi điện phân. Quá trình chuyển thể này gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Hóa hơi là lỏng sang khí, đông đặc là lỏng sang rắn, ngưng tụ là khí sang lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "nóng chảy.",
+     "hóa hơi.",
+     "đông đặc.",
+     "ngưng tụ."
+    ],
+    "question": "Trong công nghệ sản xuất nhôm, người ta làm cho quặng nhôm chuyển từ dạng rắn sang dạng lỏng trước khi điện phân. Quá trình chuyển thể này gọi là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chuyển từ thể rắn sang thể lỏng gọi là sự nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">Hóa hơi là lỏng sang khí, đông đặc là lỏng sang rắn, ngưng tụ là khí sang lỏng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1496444,
+   "tieu_chi": [
+    "B11",
+    "B6",
+    "B12"
+   ],
+   "ly_do": "Bảng viết bằng ký tự tab và <br> nên lệch cột; phương án xếp lộn thứ tự (3, 1, 4, 2). Đổi sang bảng HTML, xếp phương án 1–4 (đáp án chuyển sang B), lời giải khớp.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Chất 3.",
+     "Chất 1.",
+     "Chất 4.",
+     "Chất 2."
+    ],
+    "question": "Bảng bên dưới cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<br>Chất\tNhiệt độ nóng chảy (°C)\tNhiệt độ sôi (°C)<br>1\t‒210\t‒196<br>2\t‒39\t357<br>3\t30\t2 400<br>4\t327\t1 749<br>Chất nào ở thể lỏng tại 20 °C?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy và nhiệt độ sôi: $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Xét $t=20^\\circ\\text{C}$: chất 1 có $t_s=-196^\\circ\\text{C} \\lt 20^\\circ\\text{C}$ nên ở thể khí; chất 3 có $t_{nc}=30^\\circ\\text{C} \\gt 20^\\circ\\text{C}$ và chất 4 có $t_{nc}=327^\\circ\\text{C}$ nên đều ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Chất 2 có $-39^\\circ\\text{C} \\lt 20^\\circ\\text{C} \\lt 357^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Chất 2 ở thể lỏng. Chọn <b>D</b>.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 1,
+    "options": [
+     "Chất 1.",
+     "Chất 2.",
+     "Chất 3.",
+     "Chất 4."
+    ],
+    "question": "Bảng dưới đây cho biết nhiệt độ nóng chảy và nhiệt độ sôi của bốn chất.<table class=\"mx-auto my-2 border-collapse text-center\"><tr><th class=\"border px-3 py-1\">Chất</th><th class=\"border px-3 py-1\">Nhiệt độ nóng chảy ($^\\circ\\mathrm{C}$)</th><th class=\"border px-3 py-1\">Nhiệt độ sôi ($^\\circ\\mathrm{C}$)</th></tr><tr><td class=\"border px-3 py-1\">1</td><td class=\"border px-3 py-1\">−210</td><td class=\"border px-3 py-1\">−196</td></tr><tr><td class=\"border px-3 py-1\">2</td><td class=\"border px-3 py-1\">−39</td><td class=\"border px-3 py-1\">357</td></tr><tr><td class=\"border px-3 py-1\">3</td><td class=\"border px-3 py-1\">30</td><td class=\"border px-3 py-1\">2 400</td></tr><tr><td class=\"border px-3 py-1\">4</td><td class=\"border px-3 py-1\">327</td><td class=\"border px-3 py-1\">1 749</td></tr></table>Chất nào ở thể lỏng tại $20\\,^\\circ\\mathrm{C}$?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Một chất ở thể lỏng khi nhiệt độ nằm giữa nhiệt độ nóng chảy và nhiệt độ sôi: $t_{nc} \\lt t \\lt t_s$.</p><p class=\"text-base leading-relaxed my-2\">Xét $t=20\\,^\\circ\\mathrm{C}$: chất 2 có $-39\\,^\\circ\\mathrm{C} \\lt 20\\,^\\circ\\mathrm{C} \\lt 357\\,^\\circ\\mathrm{C}$ nên ở thể lỏng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chất 1 có $t_s=-196\\,^\\circ\\mathrm{C} \\lt 20\\,^\\circ\\mathrm{C}$ nên ở thể khí; chất 3 có $t_{nc}=30\\,^\\circ\\mathrm{C} \\gt 20\\,^\\circ\\mathrm{C}$ và chất 4 có $t_{nc}=327\\,^\\circ\\mathrm{C} \\gt 20\\,^\\circ\\mathrm{C}$ nên đều ở thể rắn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "A": "Nhiệt độ sôi thấp hơn 20 °C nên chất ở thể khí.",
+     "C": "Nhiệt độ nóng chảy cao hơn 20 °C nên chất còn ở thể rắn.",
+     "D": "Nhiệt độ nóng chảy 327 °C, cao hơn nhiều so với 20 °C nên chất ở thể rắn."
+    }
+   }
+  },
+  {
+   "id": 1550536,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải không theo khuôn <p>, thiếu dòng \"Chọn A.\"; đáp án đúng, có distractorNotes.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "thăng hoa.",
+     "ngưng kết.",
+     "nóng chảy.",
+     "bay hơi."
+    ],
+    "question": "Đun nóng vài tinh thể iốt rắn, iốt chuyển thẳng thành hơi màu tím mà không qua thể lỏng. Hiện tượng đó là sự",
+    "difficulty": "de",
+    "explanation": "Chất rắn chuyển thẳng sang thể khí, bỏ qua thể lỏng, là sự thăng hoa. Iốt và đá khô là ví dụ trong bài.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Ngưng kết là chiều ngược lại, hơi chuyển thẳng thành rắn, không phải rắn chuyển thành hơi.",
+     "C": "Nóng chảy phải tạo ra chất lỏng, trong khi iốt không hề chảy lỏng.",
+     "D": "Bay hơi xuất phát từ mặt thoáng chất lỏng, còn iốt ban đầu ở thể rắn."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "thăng hoa.",
+     "ngưng kết.",
+     "nóng chảy.",
+     "bay hơi."
+    ],
+    "question": "Đun nóng vài tinh thể iốt rắn, iốt chuyển thẳng thành hơi màu tím mà không qua thể lỏng. Hiện tượng đó là sự",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất rắn chuyển thẳng sang thể khí, không qua thể lỏng, là sự thăng hoa; hơi iốt màu tím xuất hiện mà không có iốt lỏng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ngưng kết là khí sang rắn; nóng chảy là rắn sang lỏng; bay hơi là lỏng sang khí.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "B": "Ngưng kết là chiều ngược lại, hơi chuyển thẳng thành rắn, không phải rắn chuyển thành hơi.",
+     "C": "Nóng chảy phải tạo ra chất lỏng, trong khi iốt không hề chảy lỏng.",
+     "D": "Bay hơi xuất phát từ mặt thoáng chất lỏng, còn iốt ban đầu ở thể rắn."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550541,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải không theo khuôn <p>, thiếu dòng \"Chọn D.\"; đáp án đúng.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Có cấu trúc tinh thể.",
+     "Có nhiệt độ nóng chảy xác định.",
+     "Có tính dị hướng như đơn tinh thể.",
+     "Không có nhiệt độ nóng chảy xác định."
+    ],
+    "question": "Đặc điểm nào sau đây là của chất rắn vô định hình?",
+    "difficulty": "de",
+    "explanation": "Chất rắn vô định hình không có cấu trúc tinh thể. Khi đun nó mềm dần rồi chảy, không có nhiệt độ nóng chảy xác định.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cấu trúc tinh thể là dấu hiệu của chất rắn kết tinh, chất vô định hình không có.",
+     "B": "Nhiệt độ nóng chảy xác định chỉ có ở chất kết tinh, còn chất vô định hình mềm dần rồi chảy.",
+     "C": "Chất vô định hình có tính đẳng hướng, còn dị hướng là đặc trưng của đơn tinh thể."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 3,
+    "options": [
+     "Có cấu trúc tinh thể.",
+     "Có nhiệt độ nóng chảy xác định.",
+     "Có tính dị hướng như đơn tinh thể.",
+     "Không có nhiệt độ nóng chảy xác định."
+    ],
+    "question": "Đặc điểm nào sau đây là của chất rắn vô định hình?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chất rắn vô định hình không có cấu trúc tinh thể; khi đun nóng nó mềm dần rồi chảy, nên không có nhiệt độ nóng chảy xác định, đồng thời có tính đẳng hướng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: cấu trúc tinh thể, nhiệt độ nóng chảy xác định và tính dị hướng là đặc điểm của chất rắn kết tinh (đơn tinh thể).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Cấu trúc tinh thể là dấu hiệu của chất rắn kết tinh, chất vô định hình không có.",
+     "B": "Nhiệt độ nóng chảy xác định chỉ có ở chất kết tinh, còn chất vô định hình mềm dần rồi chảy.",
+     "C": "Chất vô định hình có tính đẳng hướng, còn dị hướng là đặc trưng của đơn tinh thể."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550543,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải nhắc \"bài toán mẫu\" của bài khác thay vì tự giải thích; thiếu dòng \"Chọn A.\".",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "$\\dfrac{\\Delta T}{\\Delta t}$",
+     "$\\dfrac{\\Delta t}{\\Delta T}$",
+     "$\\Delta T\\cdot\\Delta t$",
+     "$\\Delta T-\\Delta t$"
+    ],
+    "question": "Trên một đoạn dốc của đồ thị nhiệt độ – thời gian, nhiệt độ tăng thêm $\\Delta T$ trong khoảng thời gian $\\Delta t$. Tốc độ tăng nhiệt độ được tính bằng",
+    "difficulty": "de",
+    "explanation": "Bài toán mẫu tính tốc độ tăng nhiệt bằng độ tăng nhiệt độ chia cho thời gian, ví dụ 60 °C trong 4 phút là 15 °C mỗi phút.",
+    "theorySection": 4,
+    "distractorNotes": {
+     "B": "Đảo tử và mẫu, kết quả thành số phút cần để nhiệt độ tăng thêm mỗi độ.",
+     "C": "Nhân độ tăng nhiệt với thời gian không cho ra số độ tăng trong mỗi phút.",
+     "D": "Trừ hai đại lượng khác đơn vị (độ và phút) là vô nghĩa về vật lí."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Sự chuyển thể",
+    "answer": 0,
+    "options": [
+     "$\\dfrac{\\Delta T}{\\Delta t}$",
+     "$\\dfrac{\\Delta t}{\\Delta T}$",
+     "$\\Delta T\\cdot\\Delta t$",
+     "$\\Delta T-\\Delta t$"
+    ],
+    "question": "Trên một đoạn dốc của đồ thị nhiệt độ – thời gian, nhiệt độ tăng thêm $\\Delta T$ trong khoảng thời gian $\\Delta t$. Tốc độ tăng nhiệt độ được tính bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Tốc độ tăng nhiệt độ là độ tăng nhiệt độ trong một đơn vị thời gian: $\\dfrac{\\Delta T}{\\Delta t}$, ví dụ $60\\,^\\circ\\mathrm{C}$ trong 4 phút là $15\\,^\\circ\\mathrm{C}$/phút.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{\\Delta t}{\\Delta T}$ là thời gian cần để tăng mỗi độ; tích hoặc hiệu của hai đại lượng khác đơn vị không cho tốc độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 4,
+    "distractorNotes": {
+     "B": "Đảo tử và mẫu, kết quả thành số phút cần để nhiệt độ tăng thêm mỗi độ.",
+     "C": "Nhân độ tăng nhiệt với thời gian không cho ra số độ tăng trong mỗi phút.",
+     "D": "Trừ hai đại lượng khác đơn vị (độ và phút) là vô nghĩa về vật lí."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550551,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải gộp một đoạn và còn nhầm: đa tinh thể có tính đẳng hướng, nhưng đề có ý d) nên cần giải từng ý theo quy tắc Đ–S.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Đun nóng lần lượt ba vật: một hạt muối ăn, một miếng nhôm và một mẩu thuỷ tinh, rồi quan sát quá trình chúng chảy lỏng.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Muối ăn là chất rắn kết tinh, có nhiệt độ nóng chảy xác định.",
+      "answer": true
+     },
+     {
+      "text": "Thuỷ tinh mềm dần rồi chảy, không có nhiệt độ nóng chảy xác định.",
+      "answer": true
+     },
+     {
+      "text": "Đơn tinh thể như hạt muối có tính đẳng hướng.",
+      "answer": false
+     },
+     {
+      "text": "Kim loại như nhôm thường là đa tinh thể nên có tính dị hướng.",
+      "answer": false
+     }
+    ],
+    "explanation": "Chất kết tinh có nhiệt độ nóng chảy xác định, chất vô định hình như thuỷ tinh thì không. Đơn tinh thể có tính dị hướng, còn đa tinh thể (hầu hết kim loại) có tính đẳng hướng.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Muối ăn có cấu trúc tinh thể, mà chất kết tinh thì nóng chảy ở nhiệt độ xác định.",
+     "1": "Thuỷ tinh là chất vô định hình, không có cấu trúc tinh thể nên mềm dần rồi mới chảy.",
+     "2": "Đơn tinh thể có tính chất khác nhau theo các hướng, tức là dị hướng chứ không đẳng hướng.",
+     "3": "Đa tinh thể gồm nhiều tinh thể nhỏ xếp lộn xộn nên tính chất mọi hướng như nhau, tức đẳng hướng."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Sự chuyển thể",
+    "question": "Đun nóng lần lượt ba vật: một hạt muối ăn, một miếng nhôm và một mẩu thuỷ tinh, rồi quan sát quá trình chúng chảy lỏng.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Muối ăn là chất rắn kết tinh, có nhiệt độ nóng chảy xác định.",
+      "answer": true
+     },
+     {
+      "text": "Thuỷ tinh mềm dần rồi chảy, không có nhiệt độ nóng chảy xác định.",
+      "answer": true
+     },
+     {
+      "text": "Đơn tinh thể như hạt muối có tính đẳng hướng.",
+      "answer": false
+     },
+     {
+      "text": "Kim loại như nhôm thường là đa tinh thể nên có tính dị hướng.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Muối ăn là chất rắn kết tinh nên có nhiệt độ nóng chảy xác định.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Thuỷ tinh là chất rắn vô định hình, mềm dần rồi chảy, không có nhiệt độ nóng chảy xác định.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đơn tinh thể có tính dị hướng (tính chất khác nhau theo các hướng), chứ không phải đẳng hướng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Nhôm là kim loại đa tinh thể gồm nhiều tinh thể nhỏ xếp lộn xộn nên có tính đẳng hướng, chứ không phải dị hướng.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Muối ăn có cấu trúc tinh thể, mà chất kết tinh thì nóng chảy ở nhiệt độ xác định.",
+     "1": "Thuỷ tinh là chất vô định hình, không có cấu trúc tinh thể nên mềm dần rồi mới chảy.",
+     "2": "Đơn tinh thể có tính chất khác nhau theo các hướng, tức là dị hướng chứ không đẳng hướng.",
+     "3": "Đa tinh thể gồm nhiều tinh thể nhỏ xếp lộn xộn nên tính chất mọi hướng như nhau, tức đẳng hướng."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

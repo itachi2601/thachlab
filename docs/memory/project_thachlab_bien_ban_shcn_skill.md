@@ -1,6 +1,6 @@
 ---
 name: project_thachlab_bien_ban_shcn_skill
-description: "Skill bien-ban-shcn — 2 bản phải sửa cả hai, 1 bản không lưu vào account; 27/9 bỏ bước tự đăng portal, thêm bước đăng nội dung tuần lên thachlab"
+description: "Skill bien-ban-shcn — 2 bản phải sửa cả hai, 1 bản không lưu vào account; 27/9 thêm bước đăng nội dung tuần lên thachlab; 6/12 thêm Bước 3b nộp biên bản lên portal (thầy chọn file PDF, Claude điền + bấm Lưu sau khi thầy duyệt)"
 metadata:
   node_type: memory
   type: project

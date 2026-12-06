@@ -1,0 +1,522 @@
+[
+ {
+  "id": 58,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (sóng không chở phần tử vật chất), chữ \"sai\" đã in đậm, ba nhiễu là phát biểu đúng cùng cấu trúc."
+ },
+ {
+  "id": 81,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B2",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Ghép định nghĩa với đơn vị (đơn vị đã hỏi ở câu 6166) và đáp án đúng dài nhất; nhiễu chỉ cắt bớt cụm từ.",
+  "moi": {
+   "options": [
+    "truyền trong một đơn vị thời gian qua toàn bộ mặt cầu bao quanh nguồn âm.",
+    "truyền qua một đơn vị diện tích đặt song song với phương truyền âm trong một đơn vị thời gian.",
+    "truyền qua một đơn vị diện tích đặt vuông góc với phương truyền âm trong một đơn vị thời gian.",
+    "truyền qua một đơn vị diện tích đặt vuông góc với phương truyền âm trong suốt thời gian truyền."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ âm $I$ tại một điểm là năng lượng sóng âm truyền qua một đơn vị diện tích đặt vuông góc với phương truyền âm trong một đơn vị thời gian: $I=\\dfrac{P}{S}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: năng lượng truyền qua cả mặt cầu trong một đơn vị thời gian là công suất của nguồn, chưa chia cho diện tích.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: diện tích phải đặt vuông góc với phương truyền âm thì mới đón trọn năng lượng sóng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: năng lượng tích luỹ trong suốt thời gian truyền chưa tính cho một đơn vị thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn cường độ âm với công suất nguồn: chưa chia năng lượng cho một đơn vị diện tích.",
+    "B": "Diện tích đặt song song phương truyền không đón được năng lượng sóng; phải đặt vuông góc.",
+    "D": "Bỏ yếu tố \"một đơn vị thời gian\": năng lượng tích luỹ không phải cường độ."
+   }
+  }
+ },
+ {
+  "id": 6166,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải kết bằng \"Kết luận: đáp án đúng là D\" và gộp lý do sai của A, C; viết lại theo bước, có \"Sai vì…\", dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ âm là năng lượng âm truyền qua một đơn vị diện tích vuông góc với phương truyền trong một đơn vị thời gian: $I=\\dfrac{P}{S}$.</p><p class=\"text-base leading-relaxed my-2\">Công suất $P$ đo bằng W, diện tích $S$ đo bằng m² nên đơn vị của $I$ là W/m² (oát trên mét vuông).</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: ben (B) là đơn vị của mức cường độ âm, không phải của cường độ âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và C: W/m chưa chia cho diện tích; N/m² là đơn vị của áp suất.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 6419,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề mang nhãn \"Câu 6:\", số thập phân trong $…$ chưa viết {,}; lời giải gộp cả bốn ý vào một đoạn, chưa tách a)–d).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vệ tinh thông tin (vệ tinh địa tĩnh) chuyển động trên quỹ đạo tròn ngay phía trên xích đạo của Trái Đất, quay cùng hướng và cùng chu kì tự quay của Trái Đất ở độ cao $36600\\,\\mathrm{km}$ so với đài phát hình trên mặt đất. Đài phát nằm trên đường thẳng nối vệ tinh và tâm Trái Đất. Coi Trái Đất là một hình cầu bán kính $R = 6400\\,\\mathrm{km}$. Vệ tinh nhận sóng truyền hình từ đài phát rồi phát lại tức thời tín hiệu đó về Trái Đất. Biết sóng có bước sóng $\\lambda = 0{,}5$ m, tốc độ truyền sóng $c = 3\\cdot10^{8}$ m/s.</p><figure class=\"fig\"><svg viewBox=\"0 0 300 300\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle cx=\"150\" cy=\"180\" r=\"110\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.5\"/>\n<line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"20\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-dasharray=\"4 3\"/>\n<line x1=\"150\" y1=\"180\" x2=\"58\" y2=\"115\" stroke=\"#F59E0B\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<line x1=\"150\" y1=\"20\" x2=\"58\" y2=\"115\" stroke=\"#60A5FA\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/>\n<rect x=\"63\" y=\"108\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"#F43F5E\" stroke-width=\"1.2\" transform=\"rotate(35 68 113)\"/>\n<circle cx=\"150\" cy=\"180\" r=\"3\" fill=\"currentColor\"/>\n<circle cx=\"150\" cy=\"20\" r=\"4\" fill=\"#60A5FA\"/>\n<circle cx=\"150\" cy=\"70\" r=\"3\" fill=\"#F43F5E\"/>\n<circle cx=\"58\" cy=\"115\" r=\"3\" fill=\"#F59E0B\"/>\n<text x=\"158\" y=\"24\" fill=\"#60A5FA\" font-size=\"12\">Vệ tinh (A)</text>\n<text x=\"158\" y=\"68\" fill=\"#F43F5E\" font-size=\"12\">Đài phát (D)</text>\n<text x=\"20\" y=\"108\" fill=\"#F59E0B\" font-size=\"12\">B</text>\n<text x=\"140\" y=\"200\" fill=\"currentColor\" font-size=\"12\">O</text>\n<text x=\"150\" y=\"48\" fill=\"#60A5FA\" font-size=\"11\">h</text>\n<text x=\"95\" y=\"165\" fill=\"#F59E0B\" font-size=\"11\">R</text>\n<text x=\"115\" y=\"70\" fill=\"currentColor\" font-size=\"11\">R</text>\n</svg><figcaption>Sơ đồ vệ tinh địa tĩnh A ở độ cao h phía trên đài phát D; B là điểm xa nhất trên mặt đất còn nhận được tín hiệu (OB ⊥ AB), R là bán kính Trái Đất (hình minh hoạ, không theo đúng tỉ lệ)</figcaption></figure><p class=\"text-base leading-relaxed my-2\">Xét các phát biểu sau:</p>",
+   "statements": [
+    {
+     "text": "Thông tin được đài phát phát đi, vệ tinh thu nhận tín hiệu đó và phát trở lại Trái Đất. Các điểm trên mặt đất sẽ nhận được thông tin đó thông qua đầu thu tín hiệu.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng thời gian lớn nhất mà sóng truyền hình đi từ đài phát đến một điểm trên mặt Trái Đất tương ứng với thời gian sóng truyền từ điểm D đến A sau đó từ A về B.",
+     "answer": true
+    },
+    {
+     "text": "Độ dài đoạn AB là $41521{,}1$ km.",
+     "answer": false
+    },
+    {
+     "text": "Khoảng thời gian lớn nhất mà sóng truyền hình đi từ đài phát đến một điểm trên mặt Trái Đất là $0{,}64$ s.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đài phát gửi tín hiệu lên vệ tinh, vệ tinh phát lại tức thời về Trái Đất và các đầu thu trên mặt đất nhận tín hiệu.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điểm xa nhất còn nhận được tín hiệu là tiếp điểm B (OB ⊥ AB) nên đường đi dài nhất của sóng là D → A → B.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tam giác OAB vuông tại B: $AB=\\sqrt{(h+R)^2-R^2}=\\sqrt{43000^2-6400^2}\\approx42521{,}1$ km chứ không phải 41521,1 km.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $t=\\dfrac{DA+AB}{c}=\\dfrac{(36600+42521{,}1)\\cdot10^{3}}{3\\cdot10^{8}}\\approx0{,}264$ s chứ không phải 0,64 s.</p>"
+  }
+ },
+ {
+  "id": 6420,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề mang nhãn \"Câu 7:\", số thập phân $0,35$, $0,12$ trong ý a), b) chưa viết {,}; năm 2022 là dữ kiện được cho, không phải câu hỏi lịch sử.",
+  "moi": {
+   "question": "<p>Vào thời điểm năm 2022, điện thoại di động ở Việt Nam sử dụng sóng điện từ có tần số trong khoảng từ $850\\,\\mathrm{MHz}$ đến $2600\\,\\mathrm{MHz}$.</p>",
+   "statements": [
+    {
+     "text": "Bước sóng lớn nhất của sóng điện từ mà điện thoại di động bắt được là $0{,}35$ mm.",
+     "answer": false
+    },
+    {
+     "text": "Bước sóng nhỏ nhất của sóng điện từ mà điện thoại di động bắt được là $0{,}12$ mm.",
+     "answer": false
+    },
+    {
+     "text": "Sóng điện từ mà điện thoại di động bắt được là sóng vô tuyến (thuộc dải sóng cực ngắn/vi ba).",
+     "answer": true
+    },
+    {
+     "text": "Sóng điện từ mà điện thoại di động bắt được, chúng ta không thể nhìn thấy được bằng mắt thường.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 6424,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 4:\", không nói vệ tinh phát đẳng hướng mà lời giải dùng $4\\pi r^2$; dấu phẩy thập phân, câu làm tròn chưa chuẩn.",
+  "moi": {
+   "question": "<p>Một vệ tinh nhân tạo chuyển động ở độ cao $575\\,\\mathrm{km}$ so với mặt đất phát sóng vô tuyến có tần số $92{,}4\\,\\mathrm{MHz}$ với công suất bằng $25{,}0\\,\\mathrm{kW}$ về phía mặt đất. Coi vệ tinh phát sóng đẳng hướng và bỏ qua sự hấp thụ sóng của khí quyển. Cường độ sóng nhận được bởi một máy thu vô tuyến ở mặt đất ngay phía dưới vệ tinh là bao nhiêu $\\mathrm{nW/m^2}$? (Làm tròn kết quả đến hàng đơn vị.)</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi vệ tinh là nguồn điểm phát đẳng hướng: năng lượng trải đều trên mặt cầu bán kính $r$ bằng độ cao của vệ tinh, $I=\\dfrac{P}{4\\pi r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{25{,}0\\cdot10^{3}}{4\\pi\\cdot(575\\cdot10^{3})^{2}}\\approx6{,}0\\cdot10^{-9}$ W/m² $=6$ nW/m².</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 6 nW/m².</p>"
+  }
+ },
+ {
+  "id": 6426,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 6:\", không nói radar phát đẳng hướng mà lời giải dùng $4\\pi r^2$; \"một chữ số thập phân\" nên ghi \"hàng phần mười\".",
+  "moi": {
+   "question": "<p>Biết cường độ của vi sóng tối đa không gây nguy hiểm cho cơ thể người khi bị phơi nhiễm là $1{,}5\\,\\mathrm{W/m^2}$. Một radar phát vi sóng có công suất $10\\,\\mathrm{W}$, coi radar phát đẳng hướng. Khoảng cách tối thiểu từ người đến radar để đảm bảo an toàn cho người là bao nhiêu mét? (Làm tròn kết quả đến chữ số hàng phần mười.)</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi radar là nguồn điểm phát đẳng hướng: $I=\\dfrac{P}{4\\pi r^{2}}$; người an toàn khi $I\\le I_{max}$, tức $r\\ge\\sqrt{\\dfrac{P}{4\\pi I_{max}}}$.</p><p class=\"text-base leading-relaxed my-2\">$r_{min}=\\sqrt{\\dfrac{10}{4\\pi\\cdot1{,}5}}\\approx0{,}73$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,7 m.</p>"
+  }
+ },
+ {
+  "id": 6427,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 7:\", đơn vị \"giga mét\" viết tách, câu làm tròn chưa chuẩn; lời giải thiếu câu mở đầu nêu điều kiện đẳng hướng.",
+  "moi": {
+   "question": "<p>Một trạm không gian đo được cường độ của bức xạ điện từ phát ra từ một ngôi sao bằng $5{,}0\\cdot10^{3}\\,\\mathrm{W/m^2}$. Cho biết công suất bức xạ trung bình của ngôi sao này bằng $2{,}5\\cdot10^{25}\\,\\mathrm{W}$. Nếu ngôi sao này phát bức xạ đẳng hướng thì khoảng cách từ ngôi sao này đến trạm không gian là bao nhiêu gigamét (Gm)? (Làm tròn kết quả đến hàng đơn vị.)</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngôi sao phát đẳng hướng nên năng lượng trải đều trên mặt cầu bán kính $r$: $I=\\dfrac{P}{4\\pi r^{2}}$, suy ra $r=\\sqrt{\\dfrac{P}{4\\pi I}}$.</p><p class=\"text-base leading-relaxed my-2\">$r=\\sqrt{\\dfrac{2{,}5\\cdot10^{25}}{4\\pi\\cdot5{,}0\\cdot10^{3}}}\\approx2{,}0\\cdot10^{10}$ m $=20$ Gm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 20 Gm.</p>"
+  }
+ },
+ {
+  "id": 6428,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 8:\", đơn vị viết \"kilo W\", câu làm tròn chưa chuẩn; lời giải thiếu câu mở đầu.",
+  "moi": {
+   "question": "<p>Một máy phát sóng vô tuyến AM đẳng hướng trong không gian. Ở khoảng cách $30\\,\\mathrm{km}$ từ máy phát này, ta nhận được sóng có cường độ bằng $4{,}42\\cdot10^{-6}\\,\\mathrm{W/m^2}$. Công suất của máy phát này là bao nhiêu kW? (Làm tròn kết quả đến hàng đơn vị.)</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy phát đẳng hướng nên công suất trải đều trên mặt cầu bán kính $r$: $P=4\\pi r^{2}I$.</p><p class=\"text-base leading-relaxed my-2\">$P=4\\pi\\cdot(30\\cdot10^{3})^{2}\\cdot4{,}42\\cdot10^{-6}\\approx5{,}0\\cdot10^{4}$ W $=50$ kW.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 50 kW.</p>"
+  }
+ },
+ {
+  "id": 6429,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 9:\", đơn vị \"femto W/m²\" viết tách, \"hai chữ số thập phân\" nên ghi \"hàng phần trăm\"; lời giải thiếu câu mở đầu.",
+  "moi": {
+   "question": "<p>Hệ thống định vị toàn cầu (GPS) gồm 24 vệ tinh nhân tạo. Mỗi vệ tinh chuyển động quanh Trái Đất ở độ cao $2{,}02\\cdot10^{7}\\,\\mathrm{m}$ so với mặt đất và phát tín hiệu điện từ đẳng hướng có công suất $25\\,\\mathrm{W}$ về phía mặt đất. Một trong các tín hiệu điện từ này có tần số $1575{,}42\\,\\mathrm{MHz}$. Cường độ tín hiệu điện từ nhận được ở trạm thu sóng tại một vị trí trên mặt đất ngay ở phía dưới một vệ tinh là bao nhiêu $\\mathrm{fW/m^2}$ ($1\\,\\mathrm{fW} = 10^{-15}\\,\\mathrm{W}$)? (Làm tròn kết quả đến chữ số hàng phần trăm.)</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vệ tinh phát đẳng hướng, trạm thu ngay phía dưới cách vệ tinh $r=h$: $I=\\dfrac{P}{4\\pi r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{25}{4\\pi\\cdot(2{,}02\\cdot10^{7})^{2}}\\approx4{,}88\\cdot10^{-15}$ W/m² $=4{,}88$ fW/m².</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4,88 fW/m².</p>"
+  }
+ },
+ {
+  "id": 6430,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề có nhãn \"Câu 10:\", đơn vị \"mega mét\" viết tách; lời giải thiếu câu mở đầu nêu sóng đi và về.",
+  "moi": {
+   "question": "<p>Sóng vô tuyến ngắn có thể được sử dụng để đo khoảng cách từ Trái Đất đến Mặt Trăng, bằng cách phát một tín hiệu từ Trái Đất tới Mặt Trăng và thu tín hiệu phản xạ trở lại, đo khoảng thời gian từ khi phát đến khi nhận. Khoảng thời gian đó là $2{,}5\\,\\mathrm{s}$. Biết tốc độ của sóng vô tuyến này là $3\\cdot10^{8}\\,\\mathrm{m/s}$. Khoảng cách từ Mặt Trăng tới Trái Đất là bao nhiêu megamét (Mm)?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng vô tuyến truyền thẳng với tốc độ $c$, đi tới Mặt Trăng rồi phản xạ về nên quãng đường bằng $2d=ct$.</p><p class=\"text-base leading-relaxed my-2\">$d=\\dfrac{ct}{2}=\\dfrac{3\\cdot10^{8}\\cdot2{,}5}{2}=3{,}75\\cdot10^{8}$ m $=375$ Mm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 375 Mm.</p>"
+  }
+ },
+ {
+  "id": 6431,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề mang nhãn \"Câu 11:\", đơn vị µs viết $\\mu s$ (chữ s nghiêng); lời giải đã đủ bước, giữ nguyên.",
+  "moi": {
+   "question": "<p>Một anten radar phát ra sóng điện từ đến một vật đang chuyển động về phía radar. Thời gian từ lúc anten phát sóng đến lúc nhận sóng phản xạ từ vật trở lại là $80\\,\\mu\\mathrm{s}$. Sau hai phút, đo lần thứ hai, thời gian từ lúc phát đến lúc nhận lần này là $76\\,\\mu\\mathrm{s}$. Coi tốc độ của sóng điện từ trong không khí bằng $3\\cdot10^{8}\\,\\mathrm{m/s}$. Tốc độ trung bình của vật là bao nhiêu m/s?</p>"
+  }
+ },
+ {
+  "id": 7107,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (sóng truyền pha, năng lượng, không truyền phần tử), \"sai\" in đậm, bốn phương án cùng cấu trúc."
+ },
+ {
+  "id": 7116,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1"
+  ],
+  "ly_do": "Tính chất sóng ngắn phản xạ trên tầng điện li và mặt đất thuộc chương trình 12 cũ, không có trong yêu cầu cần đạt Sóng điện từ Vật lí 11."
+ },
+ {
+  "id": 1224413,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 1229613 (động đất ở xa vẫn rung do sóng truyền năng lượng); giữ 1229613, câu này còn lỗi \"tấm chấn\"."
+ },
+ {
+  "id": 1228155,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Ba nhiễu 2,99/3,99/4,99 là số bịa không ứng lỗi nào; đề viết \"100W\", dấu cách trước dấu chấm.",
+  "moi": {
+   "question": "Một bóng đèn công suất 100 W phát ánh sáng đều theo mọi phương. Coi bóng đèn là một nguồn điểm. Cường độ sóng ánh sáng tại một điểm cách bóng đèn 2,00 m là",
+   "options": [
+    "3,98 W/m².",
+    "1,99 W/m².",
+    "25,0 W/m².",
+    "7,96 W/m²."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguồn điểm phát đều mọi phương nên năng lượng trải đều trên mặt cầu bán kính $r$, diện tích $S=4\\pi r^{2}$: $I=\\dfrac{P}{4\\pi r^{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{100}{4\\pi\\cdot2{,}00^{2}}\\approx1{,}99$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: chia cho $2\\pi r^{2}$ (nửa mặt cầu) được $\\dfrac{100}{2\\pi\\cdot4}\\approx3{,}98$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: chia cho diện tích hình tròn $\\pi r^{2}$ được $\\dfrac{100}{\\pi\\cdot4}\\approx7{,}96$ W/m²; C: quên $4\\pi$, lấy $\\dfrac{P}{r^{2}}=25{,}0$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia cho nửa mặt cầu $2\\pi r^2$, trong khi đèn phát ra mọi phương.",
+    "C": "Quên hệ số $4\\pi$ của diện tích mặt cầu, lấy $P/r^2$.",
+    "D": "Dùng diện tích hình tròn $\\pi r^2$ thay cho mặt cầu $4\\pi r^2$."
+   }
+  }
+ },
+ {
+  "id": 1229265,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (đơn vị cường độ sóng), lời giải có lý do sai từng phương án và dòng chốt."
+ },
+ {
+  "id": 1229390,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Chữ \"sai\" chưa in đậm, đề kết bằng dấu hai chấm, có dấu cách trước dấu chấm ở các phương án.",
+  "moi": {
+   "question": "Phát biểu nào sau đây <strong class=\"font-bold\">sai</strong>?",
+   "options": [
+    "Sóng cơ chỉ truyền được trong chân không.",
+    "Sóng cơ truyền được trong môi trường rắn, lỏng, khí.",
+    "Quá trình truyền sóng là quá trình truyền năng lượng.",
+    "Sóng cơ có thể phản xạ, khúc xạ, nhiễu xạ, giao thoa."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1229613,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tình huống động đất quen thuộc, nhiễu là hiểu lầm \"phần tử đi theo sóng\", \"năng lượng truyền dưới dạng vật chất\"."
+ },
+ {
+  "id": 1230681,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng câu 1229265 (đơn vị cường độ sóng, cùng nhiễu W/m và N/m²); giữ 1229265."
+ },
+ {
+  "id": 1232565,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đề dẫn tin báo, tên doanh nghiệp không cần cho phép tính; thiếu yêu cầu làm tròn; viết \"3.10^8\".",
+  "moi": {
+   "question": "Dịch vụ 5G ở Việt Nam dùng khối băng tần từ 3 700 MHz đến 3 800 MHz. Lấy tốc độ truyền sóng điện từ là $3\\cdot10^{8}$ m/s. Sóng điện từ có tần số 3 750 MHz có bước sóng bằng bao nhiêu mét (làm tròn kết quả đến chữ số hàng phần trăm)?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng điện từ truyền với tốc độ $c$, bước sóng $\\lambda=\\dfrac{c}{f}$, với $f=3750$ MHz $=3{,}75\\cdot10^{9}$ Hz.</p><p class=\"text-base leading-relaxed my-2\">$\\lambda=\\dfrac{3\\cdot10^{8}}{3{,}75\\cdot10^{9}}=0{,}08$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,08 m.</p>"
+  }
+ },
+ {
+  "id": 1232736,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề lặp chữ \"nhận nhận\"; lời giải có câu \"Đáp án đúng: B…\" trùng dòng chốt và câu \"truyền qua tầng điện li\" ngoài chương trình.",
+  "moi": {
+   "question": "Một vệ tinh thông tin nhận sóng truyền hình từ đài phát rồi phát lại tức thời tín hiệu đó về Trái Đất. Loại sóng được sử dụng trong quá trình thu phát của vệ tinh này là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thông tin liên lạc không dây (truyền hình, điện thoại, vệ tinh) dùng sóng điện từ thuộc vùng sóng vô tuyến.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, C, D: tử ngoại, ánh sáng nhìn thấy, hồng ngoại bị khí quyển và mây hấp thụ, tán xạ mạnh, không dùng làm sóng mang cho truyền hình vệ tinh.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1232830,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 3,72·10⁻¹² không ứng phép tính nào, 2,44·10⁻¹² ứng \"chia 8πR²\" không phải lỗi thật; số viết \"2,02.10<sup>7</sup>\".",
+  "moi": {
+   "question": "Một vệ tinh nhân tạo chuyển động ở độ cao $2{,}02\\cdot10^{7}$ m so với mặt đất phát sóng vô tuyến giống nhau theo mọi hướng với công suất 25 kW. Bỏ qua sự hấp thụ sóng của khí quyển. Cường độ sóng lớn nhất mà một máy thu vô tuyến đặt tại mặt đất nhận được từ vệ tinh này bằng",
+   "options": [
+    "$1{,}95\\cdot10^{-11}$ W/m².",
+    "$9{,}75\\cdot10^{-12}$ W/m².",
+    "$4{,}88\\cdot10^{-15}$ W/m².",
+    "$4{,}88\\cdot10^{-12}$ W/m²."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vệ tinh phát đẳng hướng nên năng lượng trải đều trên mặt cầu: $I=\\dfrac{P}{4\\pi r^{2}}$; cường độ lớn nhất tại máy thu gần nhất, ngay dưới vệ tinh, $r=h$.</p><p class=\"text-base leading-relaxed my-2\">$I_{max}=\\dfrac{2{,}5\\cdot10^{4}}{4\\pi\\cdot(2{,}02\\cdot10^{7})^{2}}\\approx4{,}88\\cdot10^{-12}$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Sai vì C: quên đổi 25 kW ra W, lấy $P=25$ W được $4{,}88\\cdot10^{-15}$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: chia cho $\\pi r^{2}$ (diện tích hình tròn) được $1{,}95\\cdot10^{-11}$ W/m²; chia cho nửa mặt cầu $2\\pi r^{2}$ được $9{,}75\\cdot10^{-12}$ W/m².</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dùng diện tích hình tròn $\\pi r^2$ thay cho mặt cầu $4\\pi r^2$.",
+    "B": "Chia cho nửa mặt cầu $2\\pi r^2$ dù vệ tinh phát theo mọi hướng.",
+    "C": "Quên đổi 25 kW ra $2{,}5\\cdot10^4$ W."
+   }
+  }
+ },
+ {
+  "id": 1233077,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B11"
+  ],
+  "ly_do": "Bốn phương án viết không cùng cấu trúc (có/không chữ \"từ\", \"380nm\" dính đơn vị).",
+  "moi": {
+   "options": [
+    "từ 380 nm đến 760 nm.",
+    "từ 10 nm đến 400 nm.",
+    "từ 1 mm đến 100 km.",
+    "từ 30 pm đến 3 nm."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 1233094,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn công thức $\\varepsilon=-d\\Phi/dt$ (đạo hàm, lớp 12) và \"OTEC\" ngoài chương trình; chốt hai lần.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng biển truyền năng lượng (cơ năng của các phần tử nước dao động lên xuống).</p><p class=\"text-base leading-relaxed my-2\">Thiết bị điện sóng biển biến chuyển động của sóng thành chuyển động quay của tua bin gắn với máy phát điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B, D: nhiệt độ nước biển, ánh sáng Mặt Trời không phải năng lượng của sóng; sóng biển không làm nóng nước biển đến mức tạo hơi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1236486,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 1243862 (điện thoại di động dùng sóng vô tuyến); ảnh chỉ minh hoạ người gọi điện, không cần cho lời giải; giữ 1243862."
+ },
+ {
+  "id": 1236493,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 6, 60, 600 kJ chỉ chia lũy thừa 10, không ứng lỗi tính; lời giải tự nêu lỗi \"quên đổi phút\" (100 kJ) không có trong phương án.",
+  "moi": {
+   "options": [
+    "60 kJ.",
+    "6000 kJ.",
+    "0,6 kJ.",
+    "100 kJ."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ ánh sáng là năng lượng truyền qua một đơn vị diện tích vuông góc trong một giây nên năng lượng nhận được $E=I\\cdot S\\cdot t$, với $t=1$ phút $=60$ s.</p><p class=\"text-base leading-relaxed my-2\">$E=1000\\cdot100\\cdot60=6\\cdot10^{6}$ J $=6000$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: quên nhân diện tích, $E=I\\cdot t=1000\\cdot60=6\\cdot10^{4}$ J $=60$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: quên đổi 1 phút ra 60 s, $E=1000\\cdot100\\cdot1=10^{5}$ J $=100$ kJ; C: chia cho diện tích thay vì nhân, $\\dfrac{1000\\cdot60}{100}=600$ J.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên nhân diện tích khu vườn 100 m².",
+    "C": "Chia cho diện tích thay vì nhân: $I\\cdot t/S$.",
+    "D": "Quên đổi 1 phút ra 60 s, lấy $t = 1$."
+   }
+  }
+ },
+ {
+  "id": 1236935,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Chữ phủ định \"sai\" chưa in đậm.",
+  "moi": {
+   "question": "Khi nói về sóng, phát biểu nào dưới đây là <strong class=\"font-bold\">sai</strong>?"
+  }
+ },
+ {
+  "id": 1237604,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng câu 1243862 (điện thoại khi gọi dùng sóng vô tuyến, cùng nhiễu gamma/tử ngoại); đề diễn đạt vụng; giữ 1243862."
+ },
+ {
+  "id": 1237780,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án C, D hiển thị lỗi \"$\\text{o}$$\\text{o}$\" thay cho chữ O; lời giải chốt hai lần.",
+  "moi": {
+   "options": [
+    "sẽ dao động theo phương nằm ngang.",
+    "sẽ dao động tại chỗ theo phương thẳng đứng.",
+    "sẽ dịch chuyển lại gần nguồn O.",
+    "sẽ bị sóng cuốn ra xa nguồn O."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền dao động và năng lượng, các phần tử nước chỉ dao động quanh vị trí cân bằng, không di chuyển theo sóng.</p><p class=\"text-base leading-relaxed my-2\">Nút chai nổi dao động cùng phần tử nước tại chỗ, theo phương thẳng đứng như phương dao động của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C, D: nút chai không bị cuốn ra xa hay kéo lại gần nguồn; A: phần tử nước dao động theo phương thẳng đứng, không theo phương ngang.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1238744,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng câu 6420 (λ = c/f cho dải tần điện thoại, mắt không thấy); phương án ghép hai ý tính + nhận biết, nhiễu 8,67 m lệch dữ kiện 2500 MHz; giữ 6420."
+ },
+ {
+  "id": 1238946,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt \"Chọn C.\" giữa đoạn, câu loại trừ đứng sau dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ sóng là năng lượng sóng truyền qua một đơn vị diện tích đặt vuông góc với phương truyền trong một đơn vị thời gian, $I=\\dfrac{P}{S}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B, D: tốc độ truyền sóng là quãng đường sóng đi trong một đơn vị thời gian; biên độ là độ lệch cực đại của phần tử; bước sóng là quãng đường sóng đi trong một chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1238951,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu hoàn thành ngắn một ý, nhiễu là ba môi trường vật chất quen thuộc, lời giải đủ."
+ },
+ {
+  "id": 1243862,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề gõ nhầm \"đề thực hiện\"; lời giải ghi sai \"vài GHz ứng bước sóng vài mét\".",
+  "moi": {
+   "question": "Một người đang dùng điện thoại di động để thực hiện cuộc gọi. Lúc này điện thoại phát ra",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thoại di động trao đổi tín hiệu với trạm thu phát sóng bằng sóng điện từ thuộc vùng sóng vô tuyến (tần số cỡ trăm MHz đến vài GHz, bước sóng cỡ vài cm đến vài chục cm).</p><p class=\"text-base leading-relaxed my-2\">Sai vì A, B, C: tia Rơn-ghen, bức xạ gamma, tia tử ngoại có bước sóng rất ngắn, năng lượng lớn, không dùng để liên lạc.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1247568,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý câu 1237780 (vật nổi dao động lên xuống tại chỗ khi sóng truyền qua); giữ 1237780."
+ },
+ {
+  "id": 1248387,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Gần như trùng câu 7107 (bốn phương án \"truyền phần tử / pha / dao động / năng lượng\"); giữ 7107."
+ },
+ {
+  "id": 1346882,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hình vịt nổi trên sóng mặt nước rõ, có chiều truyền sóng; một ý sóng ngang, nhiễu là hiểu lầm vật trôi theo sóng."
+ },
+ {
+  "id": 1472091,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn câu 81 (định nghĩa cường độ âm); giữ 81."
+ },
+ {
+  "id": 1475020,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng nguyên văn câu 1236935, chỉ đổi thứ tự phương án; giữ 1236935."
+ },
+ {
+  "id": 1478037,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng câu 1238951 (\"Sóng cơ không truyền được trong…\", cùng ba nhiễu môi trường); giữ 1238951."
+ }
+]

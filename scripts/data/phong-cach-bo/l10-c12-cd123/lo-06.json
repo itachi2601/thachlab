@@ -1,0 +1,693 @@
+[
+ {
+  "id": 683152,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "2000",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791099875147-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một mũi phi tiêu có khối lượng 80 g được ném xuyên vào hồng tâm. Mũi tên cắm sâu vào một đoạn 0,45 cm. Biết mũi phi tiêu khi trúng hồng tâm với vận tốc 15 m/s. Xem chuyển động của phi tiêu khi cắm vào bảng là chuyển động thẳng chậm dần đều dưới tác dụng của lực cản. Lực cản của tấm bảng tác dụng lên phi tiêu có độ lớn bằng bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $m=80\\ \\text{g}=0{,}08\\ \\text{kg}$, $s=0{,}45\\ \\text{cm}=4{,}5\\cdot10^{-3}\\ \\text{m}$, $v_0=15\\ \\text{m/s}$, $v=0$. Chuyển động chậm dần đều: $v^2-v_0^2=2as$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=\\dfrac{0-15^2}{2\\cdot4{,}5\\cdot10^{-3}}=-25000\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton, độ lớn lực cản: $F=m|a|$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F=0{,}08\\cdot25000=2000\\ \\text{N}$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683166,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "5 m/s<sup>2</sup>.",
+    "0,2 m/s<sup>2</sup>.",
+    "2 m/s<sup>2</sup>.",
+    "80 m/s<sup>2</sup>."
+   ],
+   "question": "Một lực không đổi có độ lớn 20 N tác dụng vào một vật có khối lượng 4 kg làm cho vật chuyển động. Độ lớn của gia tốc vật thu được là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton cho vật chịu một lực: $a=\\dfrac{F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{20}{4}=5\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,2 m/s<sup>2</sup>: đó là $\\dfrac{m}{F}=\\dfrac{4}{20}$, đảo ngược công thức.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 80 m/s<sup>2</sup>: đó là $F\\cdot m=20\\cdot4$, nhân thay vì chia. 2 m/s<sup>2</sup> không đúng vì $4\\cdot2=8$ N khác 20 N.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683171,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "question": "Một vật có khối lượng m = 5 kg có thể coi là một chất điểm đang đứng yên trên mặt phẳng nằm ngang. Tác dụng vào vật một lực F = 6 N có phương nằm ngang. Biết lực ma sát giữa vật và mặt phẳng là F<sub>ms</sub> = 2 N.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Gia tốc chuyển động của vật là 1,2 m/s<sup>2</sup>.",
+     "answer": false
+    },
+    {
+     "text": "Vận tốc tại thời điểm t = 5 s kể từ khi vật bắt đầu chuyển động là 4 m/s.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường sau khi vật đi được 10 s là 50 m.",
+     "answer": false
+    },
+    {
+     "text": "Sau 10 s lực kéo ngừng tác dụng. Vật sẽ dừng lại sau 20 s từ lúc ngừng tác dụng lực kéo.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn chiều dương theo lực kéo. Theo phương ngang vật chịu lực kéo $F$ và ma sát $F_{ms}$ ngược chiều; định luật II Newton: $F-F_{ms}=ma$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. $a=\\dfrac{F-F_{ms}}{m}=\\dfrac{6-2}{5}=0{,}8$ m/s<sup>2</sup>, không phải 1,2 m/s<sup>2</sup>.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $v=at=0{,}8\\cdot5=4$ m/s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $s=\\dfrac{1}{2}at^2=\\dfrac{1}{2}\\cdot0{,}8\\cdot10^2=40$ m, không phải 50 m.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Lúc 10 s: $v=0{,}8\\cdot10=8$ m/s; thôi kéo thì chỉ còn ma sát: $a_2=-\\dfrac{F_{ms}}{m}=-0{,}4$ m/s<sup>2</sup>.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{0-v}{a_2}=\\dfrac{-8}{-0{,}4}=20$ s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683173,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "2,08",
+   "question": "Một quả bóng đang nằm yên trên mặt đất thì bị một cầu thủ đá bằng một lực 13,5 N và bóng thu được gia tốc 6,5 m/s<sup>2</sup>. Bỏ qua mọi ma sát. Khối lượng của bóng bằng bao nhiêu kg? (Làm tròn kết quả đến chữ số hàng phần trăm).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên lực đá là hợp lực; theo định luật II Newton $m=\\dfrac{F}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{13{,}5}{6{,}5}\\approx2{,}077\\approx2{,}08$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,08 kg.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683237,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "giống nhau về hướng và bằng nhau về độ lớn.",
+    "cùng phương, cùng chiều nhưng độ lớn khác nhau.",
+    "giống nhau về hướng hoặc bằng nhau về độ lớn.",
+    "cùng phương, ngược chiều và độ lớn bằng nhau."
+   ],
+   "question": "Hai lực bằng nhau khi lần lượt tác dụng vào cùng một vật và làm cho vật chuyển động sẽ gây ra hai vectơ gia tốc",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: $\\vec{a} = \\dfrac{\\vec{F}}{m}$, trong đó $\\vec{F}$ là hợp lực tác dụng lên vật, $m$ là khối lượng của vật (vật có khối lượng không đổi).</p><p class=\"text-base leading-relaxed my-2\">Hai lực bằng nhau tác dụng vào cùng một vật nên có cùng khối lượng $m$ và cùng vectơ lực $\\vec{F}_1 = \\vec{F}_2$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\vec{a}_1 = \\dfrac{\\vec{F}_1}{m} = \\dfrac{\\vec{F}_2}{m} = \\vec{a}_2$</p><p class=\"text-base leading-relaxed my-2\">Vậy hai vectơ gia tốc có cùng phương, cùng chiều (giống nhau về hướng) và cùng độ lớn $a_1 = a_2 = \\dfrac{F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683243,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "$F=ma$ .",
+    "$\\vec{a}$   $=\\frac{\\vec{F}}{m}$ .",
+    "$a$   $=\\frac{\\vec{F}}{m}$ .",
+    "$F=m\\vec{a}$ ."
+   ],
+   "question": "Biểu thức nào sau đây là biểu thức của định luật II Newton khi vật có khối lượng  $m$  xác định chịu tác dụng của lực  $\\vec{F}$  không đổi trong suốt quá trình xem xét?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Định luật II Newton:</strong> gia tốc của một vật cùng hướng với lực tác dụng lên vật, có độ lớn tỉ lệ thuận với độ lớn của lực và tỉ lệ nghịch với khối lượng của vật. Dạng vectơ là $\\vec{F}=m\\vec{a}$, suy ra $\\vec{a}=\\dfrac{\\vec{F}}{m}$.</p><p class=\"text-base leading-relaxed my-2\"><strong>Điều kiện áp dụng:</strong> khối lượng $m$ xác định và lực $\\vec{F}$ không đổi trong suốt quá trình xem xét (khi đó gia tốc $\\vec{a}$ cũng không đổi).</p><p class=\"text-base leading-relaxed my-2\"><strong>Xét từng phương án:</strong></p><p class=\"text-base leading-relaxed my-2\">- A: $F=ma$ chỉ đúng về độ lớn, không thể hiện được phương, chiều của lực và gia tốc. Loại.</p><p class=\"text-base leading-relaxed my-2\">- B: $\\vec{a}=\\dfrac{\\vec{F}}{m}$ là biểu thức vectơ đúng của định luật II Newton. Chọn.</p><p class=\"text-base leading-relaxed my-2\">- C: vế trái là gia tốc vô hướng $a$ nhưng vế phải là vectơ $\\vec{F}$, không hợp lệ về mặt toán học. Loại.</p><p class=\"text-base leading-relaxed my-2\">- D: $F=m\\vec{a}$ có vế trái vô hướng, vế phải vectơ, không đúng dạng. Loại.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> biểu thức đúng là $\\vec{a}=\\dfrac{\\vec{F}}{m}$, đáp án <strong>B</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683249,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "$900$  $m/s^2$.",
+    "$0,4$  $m/s^2$.",
+    "$400$  $m/s^2$.",
+    "$0,2$  $m/s^2$."
+   ],
+   "question": "Một ô tô có khối lượng  $1,5$  tấn đang chuyển động thì bị hãm phanh với lực hãm  $\\vec{F_h}$  có độ lớn  $600$  N. Hỏi độ lớn của vectơ gia tốc  $\\vec{a}$  mà lực hãm  $\\vec{F_h}$  gây ra cho ô tô là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $a=\\dfrac Fm$. Lực hãm gây ra gia tốc ngược chiều chuyển động, đề hỏi độ lớn nên dùng $a=\\dfrac{F_h}{m}$.</p><p class=\"text-base leading-relaxed my-2\">$m=1{,}5\\ \\text{tấn}=1500$ kg; $a=\\dfrac{600}{1500}=0{,}4\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (400) là $\\dfrac{600}{1{,}5}$, chia cho 1,5 mà quên đổi tấn sang kg. A (900) là $1500-600$, trừ khối lượng cho lực, hai đại lượng khác loại. D (0,2) không đúng vì $0{,}2\\cdot1500=300$ N, không phải 600 N.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683253,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "$17500$  N.",
+    "$6500$  N.",
+    "$8750$  N.",
+    "$35000$  N."
+   ],
+   "question": "Lực tổng hợp làm ô tô tăng tốc có độ lớn là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: $F_{hl}=ma$.</p><p class=\"text-base leading-relaxed my-2\">Đề không còn đủ dữ kiện (khối lượng, gia tốc/vận tốc, thời gian); với bộ số thường gặp $m=3500$ kg, $a=\\dfrac{25-0}{10}=2,5$ m/s².</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_{hl}=3500\\cdot 2,5=8750$ N.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683266,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "m/s.",
+    "N.",
+    "km/h.",
+    "$m/s^2$."
+   ],
+   "question": "Đơn vị của lực trong hệ SI là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ SI, lực có đơn vị là niutơn, kí hiệu N.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật II Niu-tơn: $F = m.a$, với $m$ tính bằng kg, $a$ tính bằng m/s$^2$. Suy ra đơn vị của lực là $\\text{kg}\\cdot\\text{m/s}^2 = \\text{N}$ (niutơn).</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của lực trong hệ SI là N, đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683318,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "150",
+   "question": "Một vật khối lượng 2 kg đang chuyển động với vận tốc 18 km/h thì bắt đầu chịu tác dụng của lực 4 N theo chiều chuyển động. Đoạn đường vật đi được sau khi chịu tác dụng của lực này trong 10s là bao nhiêu m?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $a=\\dfrac{F}{m}$; quãng đường $s=v_0t+\\dfrac{1}{2}at^2$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $v_0=\\dfrac{18}{3{,}6}=5\\ \\text{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{4}{2}=2\\ \\text{m/s}^2$ (cùng chiều chuyển động nên nhanh dần đều).</p><p class=\"text-base leading-relaxed my-2\">$s=5\\cdot 10+\\dfrac{1}{2}\\cdot 2\\cdot 10^2=50+100=150\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 150 m.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683332,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "10 m",
+    "32 m",
+    "20 m",
+    "16 m"
+   ],
+   "question": "Một lực 4 N tác dụng vào một vật có khối lượng 1 kg lúc đầu đứng yên trong khoảng thời gian 4 s. Quãng đường mà vật đi được trong khoảng thời gian đó?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực không đổi tác dụng lên vật đứng yên nên vật chuyển động thẳng nhanh dần đều với $v_0=0$; dùng định luật II Newton để tìm gia tốc, rồi công thức quãng đường.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{F}{m}=\\dfrac{4}{1}=4\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$s=\\dfrac{1}{2}at^2=\\dfrac{1}{2}\\cdot 4\\cdot 4^2=32\\ \\text{m}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì D (16 m): đó là vận tốc cuối $v=at=16\\ \\text{m/s}$, lấy nhầm làm quãng đường.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A (10 m) và C (20 m): không khớp $\\dfrac{1}{2}\\cdot 4\\cdot 4^2=32$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683346,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "3,27",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791100077033-hinh-6.png\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một cái thùng khối lượng m = 10 kg đặt trên sàn nhà. Người ta kéo thùng bằng một lực  $\\vec{F}$  hướng chếch lên trên và hợp với phương nằm ngang một góc α = 300. Thùng chuyển động thẳng nhanh dần đều trên sàn nhà với gia tốc a = 2 m/s². Biết hệ số ma sát trượt giữa thùng và sàn nhà là 0,2. Lấy g = 10 m/s². Độ lớn của lực  $\\vec{F}$  bằng bao nhiêu N ? (làm tròn 1 chữ số sau dấu phẩy)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Các lực tác dụng lên thùng: $\\vec F$, $\\vec P$, $\\vec N$, $\\vec F_{ms}$. Định luật II Newton: $\\vec F+\\vec P+\\vec N+\\vec F_{ms}=m\\vec a$ (đề ghi 300 hiểu là $\\alpha=30^\\circ$).</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên phương thẳng đứng: $N=mg-F\\sin\\alpha$, nên $F_{ms}=\\mu\\left(mg-F\\sin\\alpha\\right)$.</p><p class=\"text-base leading-relaxed my-2\">Chiếu lên phương ngang: $F\\cos\\alpha-\\mu\\left(mg-F\\sin\\alpha\\right)=ma$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$F=\\dfrac{m\\left(a+\\mu g\\right)}{\\cos\\alpha+\\mu\\sin\\alpha}=\\dfrac{10\\left(2+0{,}2\\cdot10\\right)}{0{,}866+0{,}2\\cdot0{,}5}=\\dfrac{40}{0{,}966}\\approx41{,}4$ N.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 41,4 N.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683376,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B5_tat_ca_dap_an_khac"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "bóng đá A",
+    "bóng đá B",
+    "cả hai quả bóng có cùng gia tốc",
+    "Khối lượng không ảnh hưởng đến gia tốc"
+   ],
+   "question": "Quả bóng A có khối lượng lớn hơn quả bóng B. Quả bóng nào sẽ có gia tốc lớn hơn khi cả hai được ném với cùng một lực theo cùng một hướng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: gia tốc của vật tỉ lệ thuận với hợp lực tác dụng và tỉ lệ nghịch với khối lượng của vật.</p><p class=\"text-base leading-relaxed my-2\">Công thức chữ: $a = \\dfrac{F}{m}$</p><p class=\"text-base leading-relaxed my-2\">Hai quả bóng nhận cùng lực $F$, nên gia tốc tỉ lệ nghịch với khối lượng. Vì $m_A \\gt m_B$ nên $a_A \\lt a_B$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: quả bóng B (khối lượng nhỏ hơn) có gia tốc lớn hơn. Đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683386,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "0,28 $m/s^2$",
+    "2,8 $m/s^2$",
+    "0,36$m/s^2$",
+    "0,38 $m/s^2$"
+   ],
+   "question": "Một cuốn sách khoa học có khối lượng 2,8 kg được đẩy dọc theo một cái bàn với một lực tổng hợp là 1 N. Gia tốc của cuốn sách là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton, gia tốc tỉ lệ với hợp lực và tỉ lệ nghịch với khối lượng: $a=\\dfrac{F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{1}{2{,}8}\\approx 0{,}36\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì B (2,8 $\\text{m/s}^2$): đó là lấy $F\\cdot m=1\\cdot 2{,}8$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì A (0,28) và D (0,38): $0{,}28\\cdot 2{,}8\\approx 0{,}78$ và $0{,}38\\cdot 2{,}8\\approx 1{,}06$, đều khác $F=1\\ \\text{N}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683400,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "$\\vec{a}=m\\vec{F}.$",
+    "$\\vec{a}=\\frac{\\vec{F}}{m}.$",
+    "$\\vec{a}=\\frac{m}{\\vec{F}}.$",
+    "$\\vec{F}=\\frac{\\vec{a}}{m}.$"
+   ],
+   "question": "Dưới tác dụng của hợp lực  $\\vec{F}$ , một vật khối lượng m chuyển động với gia tốc là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: gia tốc cùng hướng với hợp lực, độ lớn tỉ lệ thuận với hợp lực và tỉ lệ nghịch với khối lượng: $\\vec a=\\dfrac{\\vec F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">A sai: gia tốc không tỉ lệ thuận với khối lượng.</p><p class=\"text-base leading-relaxed my-2\">B đúng.</p><p class=\"text-base leading-relaxed my-2\">C sai: tỉ số bị đảo ngược.</p><p class=\"text-base leading-relaxed my-2\">D sai: hợp lực bằng $m\\vec a$, không bằng $\\vec a/m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đáp án B.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683408,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791100199756-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />Một vật khối lượng m chuyển động với gia tốc a theo chiều dương dưới tác dụng của các lực như hình vẽ.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vectơ gia tốc cùng hướng với hợp lực tác dụng lên vật.",
+     "answer": true
+    },
+    {
+     "text": "Theo định luật II Newton thì  $\\vec{F}=m.\\vec{a}$ .",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn gia tốc của vật tỉ lệ nghịch với khối lượng của vật.",
+     "answer": true
+    },
+    {
+     "text": "Trọng lực  $\\vec{P}$ và phản lực  $\\vec{N}$  là hai lực trực đối.",
+     "answer": false
+    }
+   ],
+   "explanation": "",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683409,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "7,5",
+   "question": "Một vật khối lượng 0,5 kg chịu tác dụng của lực  $\\vec{F}$  theo phương ngang làm vật chuyển động với gia tốc 15 $m/s^2$. Độ lớn của lực tác dụng lên vật bằng bao nhiêu newton?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton: hợp lực tác dụng lên vật bằng khối lượng nhân với gia tốc, $\\vec{F} = m\\vec{a}$. Với lực $\\vec{F}$ theo phương ngang là lực duy nhất làm vật chuyển động, độ lớn của lực là $F = m \\cdot a$.</p><p class=\"text-base leading-relaxed my-2\">Thay số với $m = 0{,}5\\ \\text{kg}$ và $a = 15\\ \\text{m/s}^2$:</p><p class=\"text-base leading-relaxed my-2\">$F = 0{,}5 \\cdot 15 = 7{,}5\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: độ lớn của lực tác dụng lên vật là $7{,}5\\ \\text{N}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683426,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "Vận tốc của vật tăng lên 2 lần.",
+    "Gia tốc của vật giảm đi 2 lần.",
+    "Gia tốc của vật tăng lên 2 lần.",
+    "Vận tốc của vật gảm đi 2 lần."
+   ],
+   "question": "Nếu hợp lực tác dụng vào vật có huớng không đổi và có độ lớn tăng lên 2 lần thì ngay khi đó:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton, gia tốc của vật tỉ lệ thuận với hợp lực tác dụng lên vật và tỉ lệ nghịch với khối lượng: $\\vec{a}=\\dfrac{\\vec{F}}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng $m$ không đổi, hợp lực có phương không đổi và độ lớn tăng lên 2 lần: $F' = 2F$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a' = \\dfrac{F'}{m} = \\dfrac{2F}{m} = 2a$</p><p class=\"text-base leading-relaxed my-2\">Vậy ngay khi đó gia tốc của vật tăng lên 2 lần.</p><p class=\"text-base leading-relaxed my-2\">Vận tốc không thay đổi tức thời, vì vận tốc là kết quả của quá trình tích lũy gia tốc theo thời gian, nên các phương án A và D sai. Phương án B sai vì gia tốc tăng chứ không giảm.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng: C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683460,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "$\\vec F=m\\vec a.$",
+    "$\\vec F=-m\\vec a.$",
+    "$\\vec a=m\\vec F.$",
+    "$\\vec F=\\frac{\\vec a}{m}.$"
+   ],
+   "question": "Một vật có khối lượng m, chịu tác dụng của hợp lực $\\vec F$ thì thu được gia tốc $\\vec a$. Biểu thức của định luật II Newton là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $\\vec F=m\\vec a$ (gia tốc cùng hướng với hợp lực, độ lớn $a=F/m$).</p><p class=\"text-base leading-relaxed my-2\">A đúng.</p><p class=\"text-base leading-relaxed my-2\">B sai: dấu trừ làm gia tốc ngược hướng hợp lực.</p><p class=\"text-base leading-relaxed my-2\">C sai: gia tốc không tỉ lệ thuận với khối lượng.</p><p class=\"text-base leading-relaxed my-2\">D sai: hợp lực bằng $m\\vec a$, không bằng $\\vec a/m$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683513,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "15 N.",
+    "10 N.",
+    "1,0 N.",
+    "5,0 N."
+   ],
+   "question": "Một lực không đổi tác dụng vào một vật có khối lượng 5,0 kg làm vận tốc của nó tăng từ 2,0 m/s đến 8,0 m/s trong thời gian 3,0 giây. Lực tác dụng vào vật có độ lớn là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lực không đổi nên gia tốc không đổi; theo định luật II Newton $F=ma$, gia tốc tìm từ $a=\\dfrac{v-v_0}{t}$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{8{,}0-2{,}0}{3{,}0}=2{,}0\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$F=ma=5{,}0\\cdot 2{,}0=10\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì A (15 N): là $m\\cdot t=5\\cdot 3$, không liên quan tới gia tốc.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì C (1,0 N) và D (5,0 N): ứng với $a=0{,}2$ và $1{,}0\\ \\text{m/s}^2$, không khớp $a=2{,}0\\ \\text{m/s}^2$ tính từ số liệu vận tốc.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683522,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": "10",
+   "question": "Một vật có khối lượng 4 kg đang ở trạng thái nghỉ được truyền một hợp lực có độ lớn 8 N cùng hướng chuyển động của vật. Vận tốc của vật sau 5 s đầu bằng bao nhiêu m/s? (Kết quả làm tròn đến hàng đơn vị).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $a=\\dfrac{F}{m}$; vật xuất phát từ nghỉ nên $v=at$.</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac{8}{4}=2\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">$v=2\\cdot 5=10\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 m/s.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 683898,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "0,58 m/s².",
+    "1,48 m/s².",
+    "0,38 m/s².",
+    "2,88 m/s²."
+   ],
+   "question": "Lực  $\\vec{F}$  truyền cho vật khối lượng $m_1$ gia tốc 2 m/s², truyền cho vật khối lượng $m_2$ gia tốc 5 m/s². Lực  $\\vec{F}$  sẽ truyền cho vật khối lượng $m=4m_1+3m_2$ gia tốc là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng một lực $F$ nên theo định luật II Newton $m=\\dfrac{F}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$m_1=\\dfrac{F}{2}$; $m_2=\\dfrac{F}{5}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=4m_1+3m_2=2F+0{,}6F=2{,}6F$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=\\dfrac{F}{m}=\\dfrac{1}{2{,}6}\\approx0{,}38\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì 0,58 m/s<sup>2</sup> ứng với $m\\approx1{,}72F$ và 1,48 m/s<sup>2</sup> ứng với $m\\approx0{,}68F$, đều khác $2{,}6F$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì 2,88 m/s<sup>2</sup> lớn hơn cả $a_1$, $a_2$, trong khi $m$ lớn hơn cả $m_1$ lẫn $m_2$ nên gia tốc phải nhỏ hơn 2 m/s<sup>2</sup>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684099,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "1 m/s².",
+    "0,5 m/s².",
+    "4 m/s².",
+    "2 m/s²."
+   ],
+   "question": "Dưới tác dụng của một lực 20 N thì một vật chuyển động với gia tốc 0,4 m/s². Nếu tác dụng vào vật này một lực 50 N thì vật này chuyển động với gia tốc bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khối lượng vật không đổi nên áp dụng định luật II Newton $a=\\dfrac{F}{m}$ cho hai trường hợp: $a$ tỉ lệ thuận với $F$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m=\\dfrac{F}{a}=\\dfrac{20}{0{,}4}=50$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a'=\\dfrac{F'}{m}=\\dfrac{50}{50}=1$ m/s².</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,5; 2 và 4 m/s² đều không thoả $a'=\\dfrac{F'}{m}=\\dfrac{50}{50}$; kiểm tra ngược lại, lực 50 N với $m=50$ kg không thể cho 4 m/s² (sẽ cần $F=200$ N).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684354,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 1,
+   "options": [
+    "50 $m/s^2$.",
+    "2 $m/s^2$.",
+    "0,5 $m/s^2$.",
+    "15 $m/s^2$."
+   ],
+   "question": "Một vật có khối lượng 5 kg đang đứng yên. Khi chịu tác dụng của một lực 10 N thì vật sẽ chuyển động với gia tốc",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật đứng yên chịu một lực duy nhất thì theo định luật II Newton $a = \\dfrac{F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">$a = \\dfrac{10}{5} = 2\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 50 m/s² là $F\\cdot m = 10\\cdot 5$, nhân thay vì chia. 0,5 m/s² là $\\dfrac{m}{F} = \\dfrac{5}{10}$, chia ngược. 15 m/s² là $F + m$, cộng hai đại lượng khác đơn vị.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684783,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "giảm đi.",
+    "không đổi.",
+    "tăng lên.",
+    "bằng 0."
+   ],
+   "question": "Dưới tác dụng của một lực, vật đang thu gia tốc. Nếu lực tác dụng lên vật giảm đi thì độ lớn gia tốc sẽ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton, gia tốc của vật tỉ lệ thuận với lực tác dụng và tỉ lệ nghịch với khối lượng: $a = \\dfrac{F}{m}$.</p><p class=\"text-base leading-relaxed my-2\">Khi lực tác dụng $F$ giảm đi còn khối lượng $m$ của vật không đổi, thương $\\dfrac{F}{m}$ giảm đi.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Độ lớn gia tốc $a$ giảm đi.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684843,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "2 N.",
+    "0,5 N.",
+    "1 N.",
+    "4 N."
+   ],
+   "question": "Một vật khối lượng m = 1 kg đang nằm yên, dưới tác dụng của lực F nó chuyển động nhanh dần với gia tốc 2 m/s². Giá trị của F là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng định luật II Newton cho vật khối lượng $m$ chịu lực $F$: $F=ma$.</p><p class=\"text-base leading-relaxed my-2\">$F=1\\cdot 2=2\\ \\text{N}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0,5 N là $\\dfrac{m}{a}=\\dfrac{1}{2}$ (nhầm công thức thành $F=\\dfrac{m}{a}$); 1 N chỉ là giá trị của $m$; 4 N gấp đôi kết quả đúng ($m a^2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684858,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "cùng phương, cùng chiều với lực  $F_1.$",
+    "cùng phương, cùng chiều với lực  $F_2.$",
+    "cùng phương, cùng chiều với lực  $F.$",
+    "cùng phương, ngược chiều với lực  $F.$"
+   ],
+   "question": "Nếu một chất điểm chuyển động dưới tác dụng của hai lực  $F_1$  và  $F_2$  khác phương,  $F$  là hợp lực của hai lực đó thì vectơ gia tốc của chất điểm",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật II Newton: gia tốc của một chất điểm tỉ lệ thuận với hợp lực tác dụng lên nó và cùng hướng với hợp lực đó.</p><p class=\"text-base leading-relaxed my-2\">Công thức vectơ: $\\vec{a} = \\dfrac{\\vec{F}}{m}$, trong đó $\\vec{F}=\\vec{F_1}+\\vec{F_2}$ là hợp lực và $m\\gt 0$ là khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Vì $m\\gt 0$ nên $\\vec{a}$ cùng hướng với $\\vec{F}$, tức là cùng phương, cùng chiều với lực $\\vec{F}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684864,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 2,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/114/1791218727785-hinh-2.png\" alt=\"Hình 2\" class=\"eq\" style=\"width:60.9px;height:17.5px\" />",
+    "$a_2=a_1$.",
+    "$a_2=2a_1$.",
+    "$a_2=4a_1$."
+   ],
+   "question": "Một vật đang chuyển động dưới tác dụng của lực $F_1$ với gia tốc $a_1$. Nếu tăng lực tác dụng lên $F_2=2F_1$ thì gia tốc của vật $a_2$ có giá trị bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật II Newton: $a=\\dfrac Fm$; với cùng một vật (khối lượng $m$ không đổi) thì gia tốc tỉ lệ thuận với lực.</p><p class=\"text-base leading-relaxed my-2\">$a_2=\\dfrac{F_2}{m}=\\dfrac{2F_1}{m}=2a_1$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $a_1=2a_2$ (phương án ảnh) đảo vai trò, ứng với lực giảm một nửa, trái với đề. $a_2=a_1$ chỉ xảy ra khi lực không đổi. $a_2=4a_1$ ứng với lực tăng 4 lần, hoặc lấy bình phương hệ số 2 trong khi $a$ tỉ lệ bậc nhất với $F$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684868,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 3,
+   "options": [
+    "Hợp lực tác dụng lên vật phải bằng không.",
+    "Vật chịu tác dụng của hai lực ngược chiều có độ lớn bằng nhau.",
+    "Không có lực tác dụng lên vật.",
+    "Vật chịu tác dụng của hai lực ngược chiều khác nhau về độ lớn."
+   ],
+   "question": "Trường hợp nào sau đây vật chuyển động biến đổi",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\"><strong>Kiến thức:</strong> Theo định luật II Newton, $\\vec{a}=\\dfrac{\\vec{F}_{hl}}{m}$. Vật chuyển động biến đổi (có gia tốc, vận tốc thay đổi) khi và chỉ khi hợp lực khác không.</p><p class=\"text-base leading-relaxed my-2\"><strong>Xét từng phương án:</strong></p><p class=\"text-base leading-relaxed my-2\">A. Hợp lực bằng không</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow a=0$: vật đứng yên hoặc chuyển động thẳng đều, không biến đổi.</p><p class=\"text-base leading-relaxed my-2\">B. Hai lực ngược chiều, bằng nhau</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_{hl}=F_1-F_2=0$: vật đứng yên hoặc chuyển động thẳng đều.</p><p class=\"text-base leading-relaxed my-2\">C. Không có lực tác dụng</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_{hl}=0$: vật đứng yên hoặc chuyển động thẳng đều (theo định luật I Newton).</p><p class=\"text-base leading-relaxed my-2\">D. Hai lực ngược chiều, khác độ lớn</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow F_{hl}=|F_1-F_2|\\neq 0$, do đó $a\\neq 0$: vận tốc thay đổi, vật chuyển động biến đổi.</p><p class=\"text-base leading-relaxed my-2\"><strong>Kết luận:</strong> Chọn đáp án D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 684944,
+  "chu_de": "Định luật 2 Newton — bài toán động lực học",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định luật 2 Newton — bài toán động lực học",
+   "answer": 0,
+   "options": [
+    "1,2($m/s^2$)",
+    "5($m/s^2$)",
+    "2,5($m/s^2$)",
+    "6($m/s^2$)"
+   ],
+   "question": "Tác dụng lực F lần lượt lên các vật có khối lượng $m_1$, m2 thì thu được gia tốc tương ứng là 2$m/s^2$ và 3$m/s^2$. Nếu tác dụng lực F lên vật có khối lượng m = m1 + m2 thì gia tốc của vật này thu được là:",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng một lực $F$ nên $a=\\dfrac{F}{m}$, tức $m=\\dfrac{F}{a}$.</p><p class=\"text-base leading-relaxed my-2\">$m_1=\\dfrac F2$, $m_2=\\dfrac F3$</p><p class=\"text-base leading-relaxed my-2\">$m=m_1+m_2=\\dfrac{5F}{6}$</p><p class=\"text-base leading-relaxed my-2\">$a=\\dfrac Fm=\\dfrac65=1{,}2\\ \\text{m/s}^2$</p><p class=\"text-base leading-relaxed my-2\">Sai vì 5 là $a_1+a_2$ (cộng gia tốc thay vì cộng khối lượng); 2,5 là trung bình $\\dfrac{2+3}{2}$; 6 là $a_1a_2$. Khối lượng tăng nên gia tốc phải nhỏ hơn cả 2 và 3 $\\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

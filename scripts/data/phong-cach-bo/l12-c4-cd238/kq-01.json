@@ -1,0 +1,414 @@
+[
+ {
+  "id": 2161,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức máy biến áp như đề Bộ; nhiễu đảo tỉ số và cộng số vòng hai cuộn, bốn phương án cùng dạng."
+ },
+ {
+  "id": 2164,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đáp án đúng dài và chi tiết nhất; nhiễu B (xây nhà máy gần nơi tiêu thụ) cũng giảm hao phí nên có hai phương án chấp nhận được.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Truyền tải điện năng đi xa với công suất truyền đi, hệ số công suất và điện trở đường dây không đổi. Để giảm hao phí do toả nhiệt trên đường dây, có thể</p>",
+   "options": [
+    "tăng điện áp ở nơi phát lên $n$ lần thì hao phí giảm $n^2$ lần.",
+    "tăng điện áp ở nơi phát lên $n$ lần thì hao phí giảm $n$ lần.",
+    "giảm điện áp ở nơi phát đi $n$ lần thì hao phí giảm $n^2$ lần.",
+    "tăng cường độ dòng điện trên dây $n$ lần thì hao phí giảm $n^2$ lần."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hao phí trên đường dây $\\Delta P=I^2R$ với $I=\\dfrac{P}{U\\cos\\varphi}$, nên $\\Delta P=\\dfrac{P^2R}{U^2\\cos^2\\varphi}$: hao phí tỉ lệ nghịch với bình phương điện áp truyền đi.</p><p class=\"text-base leading-relaxed my-2\">Tăng $U$ lên $n$ lần thì $I$ giảm $n$ lần, $\\Delta P$ giảm $n^2$ lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B quên bình phương, hao phí giảm $n^2$ lần chứ không phải $n$ lần. C giảm $U$ làm $I$ tăng $n$ lần nên hao phí tăng $n^2$ lần. D tăng $I$ lên $n$ lần thì hao phí $I^2R$ tăng $n^2$ lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên bình phương: $\\Delta P$ tỉ lệ với $1/U^2$ nên tăng $U$ $n$ lần thì hao phí giảm $n^2$ lần.",
+    "C": "Đảo chiều: giảm $U$ làm $I=P/U$ tăng nên hao phí tăng.",
+    "D": "Hao phí $I^2R$ tăng theo bình phương cường độ; tăng $I$ làm hao phí tăng."
+   }
+  }
+ },
+ {
+  "id": 2165,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nguyên tắc hoạt động; nhiễu tự cảm, từ trường quay, lực từ là nhầm lẫn kinh điển với động cơ."
+ },
+ {
+  "id": 2168,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề dùng \"hiệu điện thế\", \"mạng\" và suất điện động thứ cấp mà không nói để hở; distractorNotes bịa lỗi tính không khớp số.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cuộn thứ cấp của một máy biến áp lí tưởng có 1000 vòng dây. Khi nối cuộn sơ cấp với mạng điện xoay chiều có điện áp hiệu dụng 120 V thì điện áp hiệu dụng giữa hai đầu cuộn thứ cấp để hở là 600 V. Số vòng dây của cuộn sơ cấp là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: điện áp hiệu dụng tỉ lệ thuận với số vòng dây, $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$.</p><p class=\"text-base leading-relaxed my-2\">$N_1=N_2\\dfrac{U_1}{U_2}=1000\\cdot\\dfrac{120}{600}=200$ vòng.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A (500 vòng) cho $U_1=300$ V; B (400 vòng) cho $U_1=240$ V; C (600 vòng) cho $U_1=360$ V; cả ba đều khác 120 V của đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Không khớp tỉ số: 500 vòng cho $U_1=300$ V, khác 120 V.",
+    "B": "Không khớp tỉ số: 400 vòng cho $U_1=240$ V, khác 120 V.",
+    "C": "Lấy số 600 của điện áp thứ cấp làm số vòng; 600 vòng cho $U_1=360$ V."
+   }
+  }
+ },
+ {
+  "id": 2169,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Dùng \"hiệu điện thế hiệu dụng\" thay vì điện áp; distractorNotes bịa lỗi (\"nhân với 24/220\", \"làm tròn sai\").",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp có cuộn sơ cấp gồm 3300 vòng dây. Mắc cuộn sơ cấp vào mạng điện xoay chiều có điện áp hiệu dụng 220 V thì ở hai đầu cuộn thứ cấp để hở có một điện áp hiệu dụng 12 V. Bỏ qua hao phí của máy biến áp. Số vòng dây của cuộn thứ cấp bằng</p>",
+   "distractorNotes": {
+    "A": "Gấp đôi đáp số: 360 vòng cho $U_2=24$ V, không phải 12 V.",
+    "C": "120 vòng cho $U_2=8$ V, không khớp 12 V của đề.",
+    "D": "Bằng nửa đáp số: 90 vòng cho $U_2=6$ V, không phải 12 V."
+   }
+  }
+ },
+ {
+  "id": 5322,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa máy biến áp; nhiễu đổi tần số, không tiêu thụ điện năng, lõi nam châm vĩnh cửu đều là hiểu lầm thật."
+ },
+ {
+  "id": 5323,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu phủ định đã in đậm; một ý (không đổi tần số), ba phương án còn lại ngắn, cùng cấu trúc."
+ },
+ {
+  "id": 5325,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án D gõ nhầm $U_1/U_1$ (vô nghĩa, lộ là nhiễu); \"lý tưởng\"; lời giải thừa dòng \"Đáp án đúng là B\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong máy biến áp lí tưởng, với $U_{1}$ và $U_{2}$ lần lượt là điện áp hiệu dụng giữa hai đầu cuộn dây sơ cấp và cuộn dây thứ cấp, với $N_{1}$ và $N_{2}$ lần lượt là số vòng dây của cuộn sơ cấp và thứ cấp. Hệ thức liên hệ nào sau đây là <strong class=\"font-bold\">đúng</strong>?</p>",
+   "options": [
+    "$\\frac{U_{1}}{U_{2}}=\\frac{N_{2}}{N_{1}}.$",
+    "$\\frac{U_{1}}{U_{2}}=\\frac{N_{1}}{N_{2}}.$",
+    "$\\frac{U_{1}}{U_{2}}=\\sqrt{\\frac{N_{1}}{N_{2}}}.$",
+    "$\\frac{U_{1}}{U_{2}}=\\sqrt{\\frac{N_{2}}{N_{1}}}.$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng: điện áp hiệu dụng ở mỗi cuộn tỉ lệ thuận với số vòng dây của cuộn đó.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_{1}}{U_{2}}=\\dfrac{N_{1}}{N_{2}}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A đảo ngược tỉ số vòng dây; C và D thêm căn bậc hai, trong khi điện áp tỉ lệ thuận với số vòng chứ không tỉ lệ với căn của số vòng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đảo ngược tỉ số vòng dây: lấy $\\frac{N_2}{N_1}$ thay vì $\\frac{N_1}{N_2}$ cho $\\frac{U_1}{U_2}$.",
+    "C": "Tự thêm căn bậc hai vào tỉ số: điện áp tỉ lệ trực tiếp với số vòng, không phải căn.",
+    "D": "Vừa đảo tỉ số vừa thêm căn bậc hai: điện áp tỉ lệ trực tiếp với số vòng."
+   }
+  }
+ },
+ {
+  "id": 5326,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6",
+   "B11"
+  ],
+  "ly_do": "Ba phương án B, C, D lặp chữ \"của\" sau \"tác dụng nhiệt của\"; đáp án C dài, chi tiết nhất.",
+  "moi": {
+   "options": [
+    "dòng điện xoay chiều chạy trong cuộn sơ cấp.",
+    "dòng điện chạy từ cuộn sơ cấp sang cuộn thứ cấp qua lõi.",
+    "dòng điện Foucault xuất hiện trong lõi thép.",
+    "dòng điện xoay chiều chạy trong cuộn thứ cấp."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 5327,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý ứng dụng; nhiễu \"không tiêu thụ điện năng\", \"không hao phí Foucault\" là hiểu lầm thật về máy lí tưởng."
+ },
+ {
+  "id": 5328,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phủ định đã in đậm; đáp án lõi điện trở suất nhỏ (làm tăng Foucault), ba biện pháp còn lại đều đúng."
+ },
+ {
+  "id": 5330,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dấu > viết trần trong công thức ở đề và lời giải, cần \\gt.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Gọi $N_{1}$ là số vòng dây của cuộn sơ cấp, $N_{2}$ là số vòng dây của cuộn thứ cấp của một máy biến áp. Biết $N_{1} \\gt N_{2}$, máy biến áp có tác dụng</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong máy biến áp lý tưởng ta có $\\frac{N_{1}}{N_{2}}=\\frac{U_{1}}{U_{2}}=\\frac{I_{2}}{I_{1}}\\gt 1$, tức $U_1\\gt U_2$ (giảm điện áp ở thứ cấp) và $I_2\\gt I_1$ (tăng cường độ dòng điện ở thứ cấp).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 5331,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Bốn phương án dài 1,5–2 dòng, lặp \"có vai trò quan trọng\"; đáp án A dài nhất.",
+  "moi": {
+   "options": [
+    "Máy biến áp biến đổi dòng điện một chiều thành dòng điện xoay chiều.",
+    "Máy biến áp giúp giảm hao phí điện năng khi truyền tải đi xa.",
+    "Máy biến áp tăng điện áp trước khi truyền tải và hạ điện áp ở nơi tiêu thụ.",
+    "Máy biến áp góp phần giảm chi phí truyền tải điện năng."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 5332,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 10 V và $10\\sqrt2$ V không ứng với lỗi nào (chia cho 20); đơn vị V bị đặt trong công thức.",
+  "moi": {
+   "options": [
+    "1600 V.",
+    "$25\\sqrt{2}$ V.",
+    "$12{,}5\\sqrt{2}$ V.",
+    "25 V."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Máy biến áp lí tưởng, cuộn thứ cấp để hở: điện áp hiệu dụng tỉ lệ thuận với số vòng dây, $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}=8$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=\\dfrac{U_1}{8}=\\dfrac{200}{8}=25$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (1600 V) $=200\\cdot8$, tức nhân với tỉ số vòng thay vì chia. B ($25\\sqrt{2}$ V) nhân thêm $\\sqrt{2}$ như đổi sang giá trị cực đại, trong khi đề hỏi giá trị hiệu dụng. C ($12{,}5\\sqrt{2}$ V, tức $\\dfrac{25}{\\sqrt{2}}$ V) chia thêm cho $\\sqrt{2}$ như thể 200 V là giá trị cực đại.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhân $U_1$ với tỉ số vòng 8 thay vì chia, coi máy hạ áp thành tăng áp.",
+    "B": "Nhân thêm $\\sqrt{2}$ như đổi sang giá trị cực đại; đề hỏi điện áp hiệu dụng.",
+    "C": "Chia thêm cho $\\sqrt{2}$ như thể 200 V là giá trị cực đại, trong khi đó là giá trị hiệu dụng."
+   }
+  }
+ },
+ {
+  "id": 5333,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Viết \"$U_{1}$ = 200 V\" tách dấu bằng khỏi công thức; distractorNotes bịa lỗi (\"chia cho 2\", \"tỉ số 1/10\").",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng dây, mắc vào mạng điện xoay chiều có điện áp $U_1 = 200$ V, khi đó điện áp ở hai đầu cuộn thứ cấp để hở là $U_2 = 10$ V. Số vòng dây ở cuộn thứ cấp là</p>",
+   "distractorNotes": {
+    "A": "100 vòng cho tỉ số $N_1/N_2=10$, khác $U_1/U_2=20$.",
+    "C": "500 vòng cho tỉ số 2, khác 20; hạ áp 20 lần cần ít vòng hơn nhiều.",
+    "D": "Bằng nửa đáp số: 25 vòng cho $U_2=5$ V, không phải 10 V."
+   }
+  }
+ },
+ {
+  "id": 5334,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nhiễu 2 và 0,5 có distractorNotes bịa (\"tính sai phép chia\", \"sai thêm một bước\"); thay bằng phép kiểm số thật.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Tỉ số 2 cho $U_2=110$ V, không phải 55 V.",
+    "C": "Đảo tỉ số: tính $N_2/N_1=U_2/U_1$ thay vì $N_1/N_2$ như đề hỏi.",
+    "D": "0,5 cho $U_2=440$ V, lớn hơn $U_1$; máy này là máy hạ áp."
+   }
+  }
+ },
+ {
+  "id": 5337,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lời giải viết dấu > và < trần trong công thức (cần \\gt, \\lt); đáp án C đã kiểm đúng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có $\\frac{U_{1}}{U_{2}}=\\frac{N_{1}}{N_{2}}\\ (1)$. Khi tăng số vòng ở mỗi cuộn dây lên $n$ vòng thì $\\frac{U_{1}}{U_{2}'}=\\frac{N_{1}+n}{N_{2}+n}\\ (2)$.</p><p class=\"text-base leading-relaxed my-2\">Từ (1) và (2) suy ra $\\frac{U'_{2}}{U_{2}}=\\frac{N_{1}}{N_{2}}\\cdot\\frac{N_{2}+n}{N_{1}+n}=\\frac{N_{1}N_{2}+N_{1}n}{N_{1}N_{2}+N_{2}n}$. Vì máy tăng áp nên $N_{2}\\gt N_{1}\\Rightarrow \\frac{N_{1}N_{2}+N_{1}n}{N_{1}N_{2}+N_{2}n} \\lt 1\\Rightarrow U'_{2}\\lt U_{2}$: điện áp đầu ra giảm đi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 5338,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "distractorNotes bịa: A nói nhân $N_1/N_2$ nhưng phép đó ra 4400 V chứ không phải 440 V; B nói \"chia sai bậc\".",
+  "moi": {
+   "distractorNotes": {
+    "A": "440 V lớn hơn $U_1$, tức máy tăng áp, trái với $N_2\\lt N_1$.",
+    "B": "44 V ứng với tỉ số $1/5$, không phải $50/1000=1/20$.",
+    "C": "110 V ứng với tỉ số $1/2$, không phải $1/20$."
+   }
+  }
+ },
+ {
+  "id": 5340,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Nhiễu 240 V, 60 V là lỗi lấy tỉ số tổng/hiệu số vòng làm tỉ số vòng, nhưng lời giải và distractorNotes không nêu đúng lỗi đó.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tìm số vòng mỗi cuộn từ hai dữ kiện, rồi dùng $\\dfrac{U_1}{U_2}=\\dfrac{N_1}{N_2}$ (máy lí tưởng, thứ cấp để hở).</p><p class=\"text-base leading-relaxed my-2\">$N_1-N_2=1200$ và $N_1+N_2=2400$ nên $N_1=1800$, $N_2=600$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$U_2=U_1\\dfrac{N_2}{N_1}=120\\cdot\\dfrac{600}{1800}=40\\ \\mathrm{V}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (360 V) $=120\\cdot\\dfrac{1800}{600}$, tức nhân với $\\dfrac{N_1}{N_2}$ thay vì $\\dfrac{N_2}{N_1}$. A (240 V) và B (60 V) lấy tỉ số tổng/hiệu $\\dfrac{2400}{1200}=2$ hoặc $\\dfrac{1200}{2400}=\\dfrac12$ làm tỉ số vòng, không giải ra $N_1$, $N_2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy tỉ số tổng/hiệu $2400/1200=2$ làm tỉ số vòng rồi nhân với $U_1$.",
+    "B": "Lấy tỉ số hiệu/tổng $1200/2400$ làm $N_2/N_1$, không giải hệ để tìm $N_1$, $N_2$.",
+    "C": "Đảo tỉ số và dùng $N_1/N_2=3$ nhân với $U_1$, như thể máy tăng áp."
+   }
+  }
+ },
+ {
+  "id": 5342,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Kết quả 9,375 V làm tròn thành 9,37 (phải 9,38); \"lí tưởng có hiệu suất bằng 1\" thừa; lời giải nói D ứng với 96,4 vòng, thực ra $5\\cdot140/90$.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng được nối với nguồn xoay chiều có điện áp hiệu dụng 5 V. Biết số vòng dây của cuộn sơ cấp và thứ cấp lần lượt là 100 vòng và 150 vòng. Do ở cuộn sơ cấp có 10 vòng dây bị quấn ngược nên điện áp thu được ở cuộn thứ cấp là</p>",
+   "options": [
+    "9,38 V.",
+    "8,33 V.",
+    "7,5 V.",
+    "7,78 V."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi vòng quấn ngược sinh suất điện động ngược chiều, triệt tiêu suất điện động của một vòng quấn đúng, nên số vòng hiệu dụng của cuộn sơ cấp là $N_1-2n$.</p><p class=\"text-base leading-relaxed my-2\">$N_1-2n=100-2\\cdot10=80$ vòng.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{N_2}{N_1-2n}=5\\cdot\\dfrac{150}{80}=9{,}375\\approx9{,}38$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (8,33 V) $=5\\cdot\\dfrac{150}{90}$, tức chỉ trừ 10 vòng thay vì 20. C (7,5 V) $=5\\cdot\\dfrac{150}{100}$, tức bỏ qua vòng quấn ngược. D (7,78 V) $=5\\cdot\\dfrac{140}{90}$, tức trừ 10 vòng ở cả hai cuộn.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 5343,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính 2 bước, đáp số 12,5 V đã kiểm; nhiễu 15 V và 17,5 V là lỗi lấy sai mốc/số vòng thật."
+ },
+ {
+  "id": 5344,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Phần II chỉ có thân \"Máy biến áp\", thiếu bối cảnh; thêm tình huống trạm hạ áp, giữ nguyên 4 ý.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở trạm biến áp, người ta dùng máy biến áp để hạ điện áp của đường dây truyền tải trước khi đưa tới khu dân cư. Máy biến áp</p>"
+  }
+ },
+ {
+  "id": 5345,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh máy hàn quen thuộc, 2 đúng 2 sai, ý sai (tiết diện sơ cấp lớn hơn, dùng điện không đổi) là hiểu lầm thật."
+ },
+ {
+  "id": 5346,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý d) \"đặt lá thép song song với mặt phẳng chứa đường sức từ\" là cách làm đúng (câu #5328 coi là biện pháp đúng) nhưng đáp án ghi Sai, lời giải tự mâu thuẫn; lời giải còn chép lại đề dạng \"a.\"."
+ },
+ {
+  "id": 5347,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Bốn ý cùng Đúng và thiếu bối cảnh; viết lại ý tần số và ý cường độ thành hai ý sai theo hiểu lầm thật.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp nối với mạng điện xoay chiều, cuộn thứ cấp nối với tải tiêu thụ. Đối với máy biến áp này</p>",
+   "statements": [
+    {
+     "text": "từ thông qua mỗi vòng dây của cuộn sơ cấp và cuộn thứ cấp có giá trị tức thời bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "tỉ số điện áp hiệu dụng ở hai đầu cuộn thứ cấp và cuộn sơ cấp bằng tỉ số số vòng dây của hai cuộn.",
+     "answer": true
+    },
+    {
+     "text": "nếu là máy tăng áp thì dòng điện qua tải có tần số lớn hơn tần số dòng điện trong cuộn sơ cấp.",
+     "answer": false
+    },
+    {
+     "text": "nếu điện áp hiệu dụng ở cuộn thứ cấp lớn hơn ở cuộn sơ cấp $k$ lần thì cường độ dòng điện hiệu dụng ở cuộn thứ cấp cũng lớn hơn ở cuộn sơ cấp $k$ lần.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Máy lí tưởng không có từ thông rò nên từ thông qua mỗi vòng dây của hai cuộn có giá trị tức thời bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Máy biến áp không làm đổi tần số; dòng điện qua tải có cùng tần số với dòng điện trong cuộn sơ cấp, chứ không lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bỏ qua hao phí, $U_1I_1=U_2I_2$ nên $U_2$ lớn hơn $U_1$ $k$ lần thì $I_2$ nhỏ hơn $I_1$ $k$ lần, chứ không phải lớn hơn.</p>"
+  }
+ },
+ {
+  "id": 5348,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Phần II thân chỉ \"Máy biến áp có\", thiếu bối cảnh; thêm tình huống truyền tải, giữ nguyên 4 ý (3 đúng 1 sai).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong hệ thống truyền tải điện năng, người ta dùng máy tăng áp ở nhà máy điện và máy hạ áp ở nơi tiêu thụ. Máy biến áp có</p>"
+  }
+ },
+ {
+  "id": 5351,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Ý d) về 20 vòng quấn ngược mơ hồ (không nói điện áp ra vẫn 110 V nên \"1040 vòng\" không suy ra được); thay bằng ý sai về cường độ dòng điện.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp dùng để biến đổi điện áp xoay chiều có giá trị hiệu dụng từ 220 V về 110 V. Biết cuộn sơ cấp có 2000 vòng dây. Bỏ qua mọi hao phí.</p>",
+   "statements": [
+    {
+     "text": "Cần dùng máy hạ áp để biến đổi điện áp xoay chiều từ 220 V về 110 V.",
+     "answer": true
+    },
+    {
+     "text": "Có thể dùng máy biến áp trên để biến đổi hiệu điện thế của acquy từ 12 V lên 24 V.",
+     "answer": false
+    },
+    {
+     "text": "Số vòng dây của cuộn thứ cấp là 1000 vòng.",
+     "answer": true
+    },
+    {
+     "text": "Khi cuộn thứ cấp nối với tải tiêu thụ, cường độ dòng điện hiệu dụng qua cuộn thứ cấp nhỏ hơn qua cuộn sơ cấp.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $U_2=110\\ V\\lt U_1=220\\ V$ nên cần máy hạ áp.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Máy biến áp chỉ hoạt động với dòng xoay chiều; acquy cho điện áp một chiều không đổi nên không biến đổi được từ 12 V lên 24 V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{N_2}{N_1}=\\dfrac{U_2}{U_1}$ nên $N_2=2000\\cdot\\dfrac{110}{220}=1000$ vòng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Bỏ qua hao phí, $U_1I_1=U_2I_2$ nên $I_2=I_1\\dfrac{U_1}{U_2}=2I_1$: cường độ hiệu dụng qua cuộn thứ cấp lớn hơn qua cuộn sơ cấp, chứ không phải nhỏ hơn.</p>"
+  }
+ },
+ {
+  "id": 5352,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước, đáp số 70 V gọn, đề đã hỏi theo vôn."
+ },
+ {
+  "id": 5354,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Dùng \"máy biến thế\", \"hiệu điện thế\" thay vì máy biến áp, điện áp như đề Bộ; đáp số 2200 vòng giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một máy biến áp lí tưởng có cuộn sơ cấp 1000 vòng dây được mắc vào mạng điện xoay chiều có điện áp hiệu dụng 220 V. Khi đó điện áp hiệu dụng giữa hai đầu cuộn thứ cấp để hở là 484 V. Số vòng dây của cuộn thứ cấp là bao nhiêu?</p>"
+  }
+ },
+ {
+  "id": 5356,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đề tự cho cách chia từ thông đều cho 3 nhánh nên học sinh suy được; đáp số 2000 vòng đã kiểm."
+ }
+]

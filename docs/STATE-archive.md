@@ -3,6 +3,12 @@
 Lịch sử các đợt migration đã chạy xong trên production, chuyển sang đây để STATE.md chỉ còn việc
 đang chờ/đang treo. Log chạy thực tế ở `scripts/logs/`, rollback ở `perf/rollback/`.
 
+## Migration — 05/12/2026 22:16 (đã chạy, log `scripts/logs/20261205-*-20261205090000_bank_apply_explanation_fix.log`)
+- `20261205090000_bank_apply_explanation_fix` — RPC `bank_apply_explanation_fix(p_bank_id, p_new)` ghi lời giải/ghi chú nhiễu vào ngân hàng + mọi bản sao cùng hash trong `exams.questions`; `trg_exams_sync_bank` bỏ qua khi `app.skip_bank_sync = '1'` (chỉ hàm này bật, trong giao dịch). Thử trong giao dịch trước khi chạy: chặn người không có quyền, sửa đúng 1 bản sao, 0 dòng mới. Sau khi chạy: anon không gọi được; đợt `l12-c5-cd73` đồng bộ 6 bản sao đề + ghi lại 2 câu, dry-run 0 câu. Đã sinh lại DATABASE-RPC.md. Rollback: `perf/rollback/20261205090000_bank_apply_explanation_fix.down.sql`.
+
+## Migration — 04/12/2026 06:51 (đã chạy, log `scripts/logs/20261204-065148-20261204150000_nhom_thuyet_trinh.log`)
+- `20261204150000_nhom_thuyet_trinh` — nhóm thuyết trình theo lớp học phần: 4 bảng `course_group_*` + 18 hàm `nhom_tt_*` (15 RPC + 3 hàm phụ). Kiểm lại 4/12: 4/4 bảng bật RLS, 0 quyền bảng cho anon/authenticated, 0 hàm cấp cho anon. Giao diện deploy 06:53 cùng ngày; đã sinh lại DATABASE.md + DATABASE-RPC.md. Rollback: khối ghi chú cuối file migration.
+
 ## Migration — 03/12/2026 13:51 (đã chạy, log `scripts/logs/20261203-135138-20261203100000_cau_chum_dan_nhom.log`)
 - `20261203100000_cau_chum_dan_nhom` — câu chùm kiểu đề Bộ: exam_q_public/mistake_q_public giữ `dan` (+`nhom`, `noiCauTruoc`), question_content_hash bỏ nhom/noiCauTruoc (hash câu cũ không đổi), guest_exam_start xáo theo khối chùm. Thử trong giao dịch rollback trước; kiểm sau chạy 5/5 đạt. Giao diện deploy cùng ngày. Rollback: chạy lại định nghĩa cũ ghi cuối file migration.
 
@@ -1038,3 +1044,4 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 - Nhóm B vi_du (18 clip tự dựng thay quay thật, 23 tn-id, 3/12): nhánh `claude/recursing-mirzakhani-5cac96`; 21 bài 9·125·127·31·35·36·44·45·88·91·49·50·52·58·61·66·67·73·74·76·78 CHƯA GHI DB → sau 22h `cap-nhat-ly-thuyet.sh … --chi-video --cho-phep-khac` (dry-run trước); bảng + link ở `so-clip-anh-dong.md`. Treo: kho giaothoa-02 so_lieu_mau i sai; bài 67 src/html lệch vị trí clip thuchanhthl-01; build_figs bài 67/74/88/91 ghi đè kho tn-*.json (mất `video`).
 - 2026-12-03 13:52: dry-run `dang-nhom-b.sh` (21 bài) + `dang-nhom-c.sh` (8 bài): cả 29 bài DB = repo (cùng số ký tự, "Khác biệt ngoài khối video: KHÔNG"), bản DB đã chứa URL mp4 `-20261202`/`-20261203` → đã được ghi trước đó, không ghi lại.
 - **Đề cuối HK1 2025–2026 trường/sở (3/12)**: đủ 27/27 đề vndethi đã đăng BẢN NHÁP (1431–1441 từ Word, 1489–1504 từ PDF; mục 54/58/61) — ĐÃ BẬT HIỆN cả 27 đề 3/12 tối (scripts/bat-hien-de.mts); ghi chú duyệt ở memory `project_thachlab_de_thi_thu_truong_so`.
+- 2026-12-06: `20261206100000_homeroom_portal_snapshots.sql` đã chạy (bảng homeroom_portal_snapshots, RLS chỉ GVCN/admin đọc); log `scripts/logs/*-20261206100000_homeroom_portal_snapshots.log` ở checkout chính; nạp bản chụp #1 CĐ CK 26C.

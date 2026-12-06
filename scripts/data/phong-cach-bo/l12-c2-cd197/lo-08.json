@@ -1,0 +1,720 @@
+[
+ {
+  "id": 735736,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "35",
+   "question": "Bản tin thời tiết Mỹ nói 95 °F. Đổi ra khoảng bao nhiêu °C?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi từ °F sang °C: $t_C = \\dfrac{5}{9}(t_F - 32)$.</p><p class=\"text-base leading-relaxed my-2\">Thay $t_F = 95$: $t_C = \\dfrac{5}{9}(95 - 32) = \\dfrac{5}{9}\\cdot 63 = 35\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $35$ °C.</p>",
+   "theorySection": 5,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475675,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
+   "options": [
+    "$T\\left(K\\right)=t\\left(^{\\circ}C \\right)-273$ .",
+    "$T\\left(K\\right)=2t\\left(^{\\circ}C \\right)+273$ .",
+    "$T\\left(K\\right)=t\\left(^{\\circ}C \\right)+273$ .",
+    "$T\\left(K\\right)=\\frac{t\\left(^{\\circ}C \\right)+273}{2}$ ."
+   ],
+   "question": "Khi đổi nhiệt độ từ thang Celsius sang thang Kelvin thì hệ thức nào sau đây đúng.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai thang nhiệt độ có cùng độ chia, chỉ khác điểm gốc: $0\\ \\text{K}$ ứng với $-273\\,^\\circ\\text{C}$, nên $T(\\text{K})=t(^\\circ\\text{C})+273$. Kiểm tra: nước đá tan $t=0\\,^\\circ\\text{C}$ thì $T=273$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A cho $T=0-273=-273$ K tại $0\\,^\\circ\\text{C}$, vô lí (không có nhiệt độ tuyệt đối âm). B tại $100\\,^\\circ\\text{C}$ cho $T=2\\cdot100+273=473$ K, trong khi đúng là $373$ K. D tại $0\\,^\\circ\\text{C}$ cho $T=\\dfrac{0+273}{2}=136{,}5$ K, không phải $273$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477535,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
+   "options": [
+    "Δt = 273ΔT.",
+    "ΔT = 10Δt.",
+    "ΔT = 273Δt.",
+    "Δt = ΔT."
+   ],
+   "question": "Gọi Δt và ΔT lần lượt là độ lớn một độ chia trên thang đo nhiệt độ Celsius và thang đo nhiệt độ Kelvin. Hệ thức nào sau đây là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quan hệ giữa Celsius và Kelvin: T(K) = t(°C) + 273, đây là quan hệ cộng hằng số nên độ lớn một độ chia bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">Do đó Δt (một độ chia Celsius) = ΔT (một độ chia Kelvin).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: Δt = ΔT → chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477638,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
+   "options": [
+    "0 K và 100 K.",
+    "32 K và 212 K.",
+    "273 K và 373 Κ.",
+    "73 K và 3 K."
+   ],
+   "question": "Điểm đóng băng và sôi của nước theo thang Kelvin là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Kelvin tính từ độ không tuyệt đối: $T(\\text{K})=t(^\\circ\\text{C})+273$, nước đóng băng ở $0^\\circ\\text{C}$ và sôi ở $100^\\circ\\text{C}$ (áp suất khí quyển chuẩn).</p><p class=\"text-base leading-relaxed my-2\">Điểm đóng băng: $0+273=273$ K; điểm sôi: $100+273=373$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (0 K và 100 K) giữ nguyên số của thang Celsius, không cộng 273; B (32 K và 212 K) lấy số của thang Fahrenheit; D (73 K và 3 K) bỏ sai chữ số 2 khi cộng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478851,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "283 Κ.",
+    "10 Κ.",
+    "263 K.",
+    "5 K."
+   ],
+   "question": "Hình bên là một bếp dùng để hâm nóng ly cà phê. Biết khối lượng cà phê trong ly là 150 g, nhiệt độ của cà phê tăng thêm 10°C khi được hâm nóng, nhiệt dung riêng của cà phê trong ly là 4180 J/(kg.K). <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259970568-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của cà phê trong ly tăng thêm bao nhiêu kelvin khi được hâm nóng?",
+   "difficulty": "",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius và Kelvin có cùng khoảng chia: $T=t+273$ nên độ tăng nhiệt độ $\\Delta T=\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=10$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $283$ K là $10+273$, đã cộng $273$ vào độ tăng; hằng số $273$ chỉ dùng cho nhiệt độ, không cộng vào độ biến thiên. $263$ K là $273-10$, cùng lỗi về dấu. $5$ K không bằng độ tăng $10^\\circ$C mà đề cho.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1479166,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "1,95K.",
+    "4,15K.",
+    "2,45K.",
+    "3,05K."
+   ],
+   "question": "Trung tâm nghiên cứu hạt nhân châu Âu (CERN) vận hành một máy gia tốc hạt lớn (Large Hadron Collider) được sử dụng để tăng tốc các hạt. Trong máy gia tốc này có khoảng 9600 nam châm chuyên dụng dùng để gia tốc proton. Các nam châm này được đặt trong môi trường lạnh đến ‒271,2°C. Nhiệt độ này tương ứng với bao nhiêu kelvin (K). Biết 0(K) tương ứng với ‒273,15°C.",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liên hệ giữa hai thang: $T(\\text{K})=t(^\\circ\\text{C})+273{,}15$ (đề cho $0\\ \\text{K}=-273{,}15^\\circ\\text{C}$).</p><p class=\"text-base leading-relaxed my-2\">$T=-271{,}2+273{,}15=1{,}95$ K.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: đổi ngược về Celsius, $4{,}15$ K ứng với $-269{,}0^\\circ\\text{C}$, $2{,}45$ K ứng với $-270{,}7^\\circ\\text{C}$ và $3{,}05$ K ứng với $-270{,}1^\\circ\\text{C}$, đều khác $-271{,}2^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479196,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "291 K.",
+    "8 K.",
+    "18 K.",
+    "281 K."
+   ],
+   "question": "Núi Bà Đen nằm ở tỉnh Tây Ninh. Đây là đỉnh núi cao nhất miền Nam Việt Nam với độ cao 986 m so với mực nước biển. Nhiệt độ trên đỉnh núi thường mát mẻ quanh năm. Vào ngày kỷ niệm 50 năm giải phóng miền nam thống nhất đất nước, nhiệt độ trên đỉnh núi lúc 6h sáng là 20 °C đến 12h trưa thì nhiệt độ là 28 °C trong khi các vùng đồng bằng xung quanh núi nhiệt độ lên đến 38 °C– 39 °C. Với khí hậu mát mẻ và cảnh quan thiên nhiên tươi đẹp, núi Bà Đen là điểm đến hấp dẫn cho du khách trong các dịp lễ.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790422805409-hinh-18.jpg\" alt=\"Hình 18\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Vào ngày kỷ niệm 50 năm giải phóng miền nam thống nhất đất nước, độ chênh lệch nhiệt độ trên đỉnh núi lúc 6h sáng và 12h trưa là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $T=t+273$ thì độ chênh nhiệt độ theo kelvin bằng độ chênh theo Celsius: $\\Delta T=\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Đỉnh núi: $20^\\circ$C lúc 6h, $28^\\circ$C lúc 12h</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta t=28-20=8^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=8$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $281$ K là $8+273$, đã cộng $273$ vào độ chênh. $291$ K và $18$ K không bằng $28-20=8$ nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479722,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "275K.",
+    "2K.",
+    "273K.",
+    "0K."
+   ],
+   "question": "Cảm biến lốp ô tô là thiết bị điện tử được thiết kế để giám sát các thông số bên trong lốp xe. Một ô tô được trang bị bộ cảm biến gồm bốn cảm biến (CB) và một màn hình hiển thị. Khi ô tô đang đứng yên, màn hình hiện thị chỉ các thông số được cho ở bảng dưới đây:<br>Vị trí lốp\tÁp suất (Bar)\tNhiệt độ (°C) Lốp trước bên phải\t2,5\t30 Lốp trước bên trái\t2,5\t30 Lốp sau bên phải\t2,3\t28 Lốp sau bên trái\t2,5\t30\t<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045357791-hinh-13.jpg\" alt=\"Hình 13\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ lốp trước bên phải và lốp sau bên phải chênh lệch nhau",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $T=t+273$ thì độ chênh nhiệt độ tính bằng kelvin bằng độ chênh tính bằng Celsius.</p><p class=\"text-base leading-relaxed my-2\">Lốp trước bên phải $30^\\circ$C, lốp sau bên phải $28^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=30-28=2$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $275$ K là $2+273$, cộng $273$ vào độ chênh. $273$ K cũng là hằng số đổi thang, không phải độ chênh. $0$ K là độ chênh giữa hai lốp cùng $30^\\circ$C (trước phải và trước trái), không phải lốp sau phải ($28^\\circ$C).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479796,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "17 K.",
+    "116 K.",
+    "290 K.",
+    "$6,8 K$ ."
+   ],
+   "question": "Một người cọ xát một miếng sắt có khối lượng 400 g trên một sàn nhà. Sau một thời gian miếng sắt nóng thêm  $17^∘C$ . Giả sử rằng  $40\\%$  công đó được dùng làm nóng miếng sắt. Biết nhiệt dung riêng của sắt là  $460 J/kg.K$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045435414-hinh-7.jpg\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của miếng sắt đã tăng bao nhiêu Kelvin sau thời gian đó?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng chia của kelvin và độ Celsius bằng nhau ($T=t+273$), nên độ tăng nhiệt độ có cùng số đo trong hai thang.</p><p class=\"text-base leading-relaxed my-2\">Miếng sắt nóng thêm $17^\\circ$C</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=17$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $290$ K là $17+273$, cộng $273$ vào độ tăng. $6{,}8$ K là $40\\%\\cdot17$; $40\\%$ chỉ là phần công làm nóng sắt, còn đề đã cho sẵn độ tăng thực tế của sắt là $17^\\circ$C. $116$ K không bằng $17$ K nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479941,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
+   "options": [
+    "327 K.",
+    "17 K.",
+    "373 K.",
+    "290 K."
+   ],
+   "question": "Hạt thóc giống muốn nảy mầm thuận lợi cần hút nước để đạt độ ẩm cần thiết (thóc no nước) và nhiệt độ ấm áp  $\\left(30^∘C−35^∘C\\right)$ . Muốn vậy, nông dân cần phải ngậm thóc bằng nước nóng  $54^∘C$  (3 sôi 2 lạnh). Đi vào thực tế. Để xử lý thóc giống bằng phương pháp (3 sôi 2 lạnh), người ta ngâm thóc vào vại (chum) chứa 3 phần nước sôi hòa với 2 phần nước lạnh. Biết nhiệt độ ban đầu của nước sôi là  $100^∘C$  và nước lạnh là  $17^∘C$ . Bỏ qua sự trao đổi nhiệt với vại (chum) và môi trường xung quanh.<br>Nhiệt độ của nước lạnh bằng bao nhiêu Kelvin?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liên hệ hai thang: $T(\\text{K})=t(^\\circ\\text{C})+273$.</p><p class=\"text-base leading-relaxed my-2\">$T=17+273=290$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (17 K) là giữ nguyên số Celsius, không cộng 273; C (373 K) là nhiệt độ của nước sôi $100^\\circ\\text{C}$ chứ không phải nước lạnh; A (327 K) là $54+273$, tức nhiệt độ $54^\\circ\\text{C}$ của hỗn hợp trong đề.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480013,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "8 K.",
+    "280 K.",
+    "268 K.",
+    "7 K."
+   ],
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy lạnh. Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyên vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy. Biết nhiệt dung riêng của chất lỏng là  $c=3600 J/\\left(kgK\\right)$ , và nhiệt độ của chất lỏng tăng thêm  $8^∘C$  khi hấp thụ nhiệt từ không khí trong phòng.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045575088-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của chất lỏng tăng bao nhiêu Kelvin khi đi qua ống làm mát?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ có cùng số đo ở thang Celsius và Kelvin vì $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$\\Delta T=\\Delta t=8$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $280$ K gần bằng $8+273=281$ K, tức cộng hằng số đổi thang vào độ tăng. $268$ K cũng không phải độ tăng mà là nhiệt độ tuyệt đối. $7$ K không bằng $8^\\circ$C đề cho.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480118,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "5 K.",
+    "278 K.",
+    "268 K.",
+    "4 K."
+   ],
+   "question": "Hình bên dưới là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này. Không khí lạnh được hút vào trong máy sưởi bằng quạt và được làm ấm lên nhờ hệ thống tản nhiệt. Mỗi giờ có 575 kg nước nóng được bơm qua máy. Biết nhiệt độ của nước giảm 5,0 °C khi đi qua máy; nhiệt dung riêng của nước là c = 4180 J/(kg.K).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045627375-hinh-1.jpg\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khoảng chia của kelvin bằng độ Celsius ($T=t+273$) nên độ giảm nhiệt độ có cùng số đo.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ độ giảm $5{,}0^\\circ$C ứng với $5$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $278$ K là $5+273$, cộng hằng số vào độ giảm. $268$ K là $273-5$, nhiệt độ tuyệt đối chứ không phải độ giảm. $4$ K không bằng $5{,}0^\\circ$C.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480169,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "34,3",
+   "question": "Một chiếc xe tải vượt qua sa mạc Sahara. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ là  $3,0^∘C$ . Thể tích khí chứa trong mỗi lốp xe là  $1,50 m^3$  và áp suất khí trong các lốp xe là  $3,42.10^5 Pa$ . Đến giữa trưa, nhiệt độ tăng lên đến  $42,0^∘C$ , áp suất khí trong lốp bằng  $x.10^5 Pa$ . Coi khí trong lốp xe có nhiệt độ như ngoài trời và khí trong lốp không thoát ra ngoài, thể tích lốp không thay đổi.<br>Độ chênh lệch nhiệt độ lúc sáng sớm và giữa trưa trên sa mạc bằng bao nhiêu Kelvin?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">− Công suất trung bình của bức xạ mặt trời: P = I S.</p><p class=\"text-base leading-relaxed my-2\">− Năng lượng mà mặt trời cung cấp: A= Pt.</p><p class=\"text-base leading-relaxed my-2\">− Nhiệt lượng mà nước nhận để thay đổi nhiệt độ: Q = mc∆t.</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Công suất trung bình của bức xạ mặt trời là:</p><p class=\"text-base leading-relaxed my-2\">P = I S. = 675.2,94 = 1984,5(W)</p><p class=\"text-base leading-relaxed my-2\">Năng lượng mặt trời cung cấp trong 8h là:</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">A = P.t = 1984,5.8.60.60 = 57153,6.10<sup>3</sup>(J)</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng dùng để làm nóng nước:</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">Q = HA = 0,35.57153,6.10<sup>3</sup> = 20003,76.10<sup>3</sup>(J)</p><p class=\"text-base leading-relaxed my-2\">Với m = VD = 140.10−3.997 = 139,58(kg)</p><p class=\"text-base leading-relaxed my-2\">Lại có: Q = mc∆t = 20003,76.10<sup>3</sup> = 139,58.4180.∆t</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta t\\approx$  34,3 °C</p><p class=\"text-base leading-relaxed my-2\">Sử dụng các thông tin sau cho Câu 5 và Câu 6: Một chiếc xe tải vượt qua sa mạc Sahara. Chuyến đi bắt đầu vào sáng sớm khi nhiệt độ là  $3,0^∘C$ . Thể tích khí chứa trong mỗi lốp xe là  $1,50 m^3$  và áp suất khí trong các lốp xe là  $3,42.10^5 Pa$ . Đến giữa trưa, nhiệt độ tăng lên đến  $42,0^∘C$ , áp suất khí trong lốp bằng  $x.10^5 Pa$ . Coi khí trong lốp xe có nhiệt độ như ngoài trời và khí trong lốp không thoát ra ngoài, thể tích lốp không thay đổi.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480225,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "314",
+   "question": "Chiều cao của cột thủy ngân trong nhiệt kế thủy ngân thay đổi tuyến tính theo nhiệt độ Celsius. Úng với hai vạch có nhiệt độ là 0 °C và 100 °C thì chiều cao của cột thủy ngân trong nhiệt kế là 3 cm và 23 cm.<br>Khi sử dụng nhiệt kế này để do nhiệt độ của một vật thấy cột thủy ngân cao 11,2 cm. Theo thang nhiệt Kelvin, nhiệt độ của vật là bao nhiêu K (kết quả làm tròn đến chữ số hàng đơn vị)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ câu trước $h=3+0{,}2t$, suy ra $t=\\frac{h-3}{0{,}2}$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\frac{11{,}2-3}{0{,}2}=41^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$T=t+273=41+273=314$ K.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 314 K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480613,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "$309,7 K$ .",
+    "$18,5 K$ .",
+    "$36,7 K$ .",
+    "$291,5 K$ ."
+   ],
+   "question": "Hình vẽ dưới đây là sơ đồ nguyên lí hoạt động của một máy làm nóng nước. Nước lạnh có nhiệt độ  $t_1=18,2^{^{\\circ}}C$  được đưa vào máy từ ống dẫn nước lạnh với lưu lượng  $\\mu =2,70$  lít/phút và được làm nóng đến nhiệt độ  $t_2=36,7^{^{\\circ}}C$ . Cho biết khối lượng riêng, nhiệt dung riêng của nước lần lượt là  $\\rho =1000 kg/m^3,c=4200 J/kg.K$  và hiệu suất làm nóng nước là  $H=95\\%$ .<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045926012-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Khi đi qua máy làm nóng nước, nhiệt độ của nước đã tăng thêm một lượng là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chia của thang Kelvin bằng độ chia của thang Celsius nên độ tăng nhiệt độ tính bằng K bằng số đo độ tăng tính bằng $^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=t_2-t_1=36{,}7-18{,}2=18{,}5^\\circ\\text{C}$ nên $\\Delta T=18{,}5$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($309{,}7$ K) bằng $36{,}7+273$, tức nhiệt độ cuối đổi sang K. D ($291{,}5$ K) bằng $18{,}5+273$, tức cộng 273 vào độ tăng; phép cộng 273 chỉ đúng cho nhiệt độ, không áp dụng cho hiệu nhiệt độ. C ($36{,}7$ K) lấy số đo nhiệt độ cuối làm độ tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481397,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "1,3 K.",
+    "274,3 K.",
+    "298 K.",
+    "299,3 K"
+   ],
+   "question": "Để xác định nhiệt dung riêng của nước, người ta dùng bộ thí nghiệm như hình bên. Lúc đầu nước trong bình có khối lượng 0,16 kg và ở nhiệt độ 25 °C. Ở lần đo thứ nhất, sau khi đun 1 phút, nhiệt lượng kế cho biết nhiệt độ của nước trong bình là 26,3 °C, oát kế cho biết công suất của nguồn là 14,6 W.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046567129-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Độ tăng nhiệt độ của nước theo đơn vị kelvin là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ chia của thang Kelvin bằng độ chia của thang Celsius nên độ tăng nhiệt độ theo K bằng độ tăng theo $^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đề hiểu là nhiệt độ đầu $25^\\circ\\text{C}$ và nhiệt độ cuối $26{,}3^\\circ\\text{C}$ (các số $250C$, $26{,}30C$ bị mất kí hiệu độ).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=26{,}3-25=1{,}3^\\circ\\text{C}$ nên $\\Delta T=1{,}3$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($274{,}3$ K) bằng $1{,}3+273$, tức cộng 273 vào độ tăng; phép cộng 273 chỉ dùng cho nhiệt độ chứ không dùng cho hiệu nhiệt độ. C ($298$ K) là nhiệt độ đầu $25+273$. D ($299{,}3$ K) là nhiệt độ cuối $26{,}3+273$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481964,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
+   "options": [
+    "268 K .",
+    "280 K .",
+    "8 K .",
+    "7 K ."
+   ],
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy lạnh. Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyển vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy, Biết nhiệt dung riêng của chất lỏng là  $c=3600 J/(kgK)$ , và nhiệt độ của chất lỏng tăng thêm  $8^{^{\\circ}}C$  khi hấp thụ nhiệt từ không khí trong phòng.<br>Nhiệt độ của chất lỏng tăng bao nhiêu Kelvin khi đi qua ống làm mát? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/bank/1481964/1792403886710-images-8.jpeg\" alt=\"Hình\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ là hiệu hai nhiệt độ; vì $T=t+273$ nên $\\Delta T=(t_2+273)-(t_1+273)=\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Độ tăng $8^\\circ$C tương ứng độ tăng $8$ K.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 268 K và 280 K: là nhiệt độ (gần $273$ K), không phải độ tăng nhiệt độ; hằng số $273$ triệt tiêu khi lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 7 K: không bằng $8$ K, do độ chia của hai thang bằng nhau nên $1^\\circ$C = $1$ K.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482088,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": "5",
+   "question": "Máy lạnh sử dụng một hệ thống làm lạnh bằng chất lỏng. Chất lỏng này được bơm qua ống làm mát, nơi nó hấp thụ nhiệt từ không khí trong phòng và sau đó bay hơi thành khí. Sau đó, khí này được nén và chuyển vào dàn nóng để giải phóng nhiệt ra ngoài môi trường. Mỗi giờ có 400 kg chất lỏng được bơm qua máy. Biết nhiệt dung riêng của chất lỏng là 3600 J/kg.K, và nhiệt độ của chất lỏng tăng thêm 5 °C khi hấp thụ nhiệt từ không khí trong phòng.<br>Nhiệt độ của chất lỏng tăng bao nhiêu Kelvin (K) khi đi qua ống làm mát?",
+   "difficulty": "",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ tăng nhiệt độ của chất lỏng khi đi qua ống làm mát được cho trực tiếp trong đề: $\\Delta t = 5\\,^{\\circ}\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Một độ chia Celsius bằng đúng một Kelvin về độ lớn, nên độ biến thiên nhiệt độ tính theo Kelvin là $\\Delta T = \\Delta t = 5\\,\\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: nhiệt độ của chất lỏng tăng thêm $5\\,\\text{K}$ khi đi qua ống làm mát.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 1482156,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
+   "options": [
+    "0 K.",
+    "$−78,5 K$ .",
+    "$351,5 K$ .",
+    "$194,5 K$ ."
+   ],
+   "question": "Đá khô là tên gọi thông thường của carbon dioxide khi ở dạng rắn (đóng băng). Người ta còn gọi nó là đá khô  $CO_2$ , đá khói, băng khô, băng khói hay nước đá khô. Đá khô  $CO_2$  là một sản phẩm được ứng dụng khá nhiều trong cuộc sống hiện nay, đó là nhờ vào tính năng làm lạnh và làm sạch cực kỳ tiện ích mà nó mang lại. Dưới áp suất thường, đá khô không nóng chảy thành carbon dioxide lỏng mà chuyển trực tiếp thành dạng khí ở nhiệt độ  $−78,5^{^{\\circ}}C$  (tương đương với  $−109,3^{^{\\circ}}F$  ).<br>Nhiệt độ của đá khô là bao nhiêu Kelvin khi chúng chuyển thành dạng khí?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi thang Celsius sang Kelvin: $T=t+273$.</p><p class=\"text-base leading-relaxed my-2\">$T=-78{,}5+273=194{,}5\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 0 K: đó là độ không tuyệt đối ($-273^\\circ$C), không phải nhiệt độ thăng hoa của đá khô.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-78{,}5$ K: giữ nguyên số Celsius, không đổi sang Kelvin (nhiệt độ Kelvin không thể âm).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $351{,}5$ K: là $78{,}5+273$, bỏ dấu âm của nhiệt độ Celsius.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482347,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "5 K.",
+    "278 K.",
+    "268 K.",
+    "4 K."
+   ],
+   "question": "Hình bên là sơ đồ nguyên lí hoạt động của một máy sưởi dùng nước nóng. Nước nóng được bơm vào ống bên trong máy, hệ thống tản nhiệt được gắn với ống này. Không khí lạnh được hút vào trong máy sưởi bằng quạt và được làm ấm lên nhờ hệ thống tản nhiệt. Mỗi giờ có 575 kg nước nóng được bơm qua máy. Biết nhiệt độ của nước giảm 5 °C khi đi qua máy; nhiệt dung riêng của nước là c = 4180 J/(kg.K).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047390874-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ của nước giảm bao nhiêu kelvin khi đi qua máy sưởi?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ biến thiên nhiệt độ trong thang Kelvin bằng độ biến thiên trong thang Celsius vì $T=t+273$: hai số 273 triệt tiêu khi lấy hiệu.</p><p class=\"text-base leading-relaxed my-2\">Đề hiểu là nhiệt độ của nước giảm $5^\\circ\\mathrm{C}$ (viết \"5 °C\" là mất dấu độ).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta T=\\Delta t=5\\ \\mathrm{K}$</p><p class=\"text-base leading-relaxed my-2\">B sai vì $278=5+273$: cộng 273 vào độ chênh nhiệt độ. Đó là cách đổi một nhiệt độ cụ thể từ °C sang K, không áp dụng cho hiệu nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">C không đúng vì $268=-5+273$, cũng là đổi một nhiệt độ cụ thể; D không đúng vì 4 K không khớp dữ kiện $5^\\circ\\mathrm{C}$ (không có phép tính nào từ số liệu đề cho ra 4).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1494857,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Thang Celsius và thang Kelvin",
+   "question": "Hình dưới đây là đồ thị mô tả nhiệt độ tại một địa điểm ở vùng ôn đới vào một ngày mùa đông.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/goc-1791224468587-hinh-11.webp\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:520px;height:auto\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Tại thời điểm 10 h, nhiệt độ ghi nhận theo thang đo nhiệt độ Kelvin là 278K.",
+     "answer": false
+    },
+    {
+     "text": "Độ chênh lệch nhiệt độ lớn nhất giữa các thời điểm trong ngày là 8 °C",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt độ trên được ghi nhận theo thang đo nhiệt độ Celcius.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ thấp nhất trong ngày ghi nhận theo thang đo nhiệt độ Kelvin là 263K.",
+     "answer": true
+    }
+   ],
+   "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046207258-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>a) sai<br>Từ đồ thị ta thấy tại thời điểm t = 10h → nhiệt độ là -5 °C<br>$\\Rightarrow t_{10}=−5^\\circ\\text{C}\\Rightarrow T\\left(K\\right)=t^0C+273=−5+273=268\\left(K\\right)$<br>b) sai<br>Từ đồ thị ta có: Nhiệt độ cao nhất là 2 °C nhiệt độ thấp nhất – 10 °C<br>$\\Rightarrow \\Delta t_{max}=2+10=12^\\circ\\text{C}$<br>c) đúng<br>Nhiệt độ trên được ghi nhận theo thang đo nhiệt độ Celcius.<br>d) đúng<br>Từ đồ thị nhiệt độ thấp nhất  $t_{thap}=−10^0C\\Rightarrow T\\left(K\\right)=t^0C+273=−10+273=263K$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1495255,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "0 Κ.",
+    "0 °C.",
+    "273 °C",
+    "0°F."
+   ],
+   "question": "\"Độ không tuyệt đối\" là nhiệt độ ứng với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ không tuyệt đối là nhiệt độ thấp nhất theo lí thuyết, là gốc của nhiệt giai Kelvin: $0\\ K = -273{,}15^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A ($0$ K).</p><p class=\"text-base leading-relaxed my-2\">$0^\\circ\\text{C}$ là nhiệt độ nước đá tan, $273^\\circ\\text{C}$ và $0^\\circ F$ đều cao hơn độ không tuyệt đối.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1497383,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "0 K.",
+    "$0^\\circ\\text{C}$",
+    "$273^{^{\\circ}}C$",
+    "273 K ."
+   ],
+   "question": "\"Độ không tuyệt đối\" là nhiệt độ ứng với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ không tuyệt đối là nhiệt độ thấp nhất về lí thuyết, là gốc của thang Kelvin: $T=0\\ \\text{K}$, tương ứng $t=0-273=-273^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0^\\circ\\text{C}$ ứng với $273$ K (nhiệt độ nước đóng băng), không phải $0$ K. $273$ K cũng chính là $0^\\circ\\text{C}$. $273^\\circ\\text{C}$ ứng với $T=273+273=546$ K, còn rất xa độ không tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1538206,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
+   "options": [
+    "‒100 °C",
+    "273 °C",
+    "‒173 °C",
+    "1000."
+   ],
+   "question": "Nhiệt độ nhiệt động 100 K tương đương với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quan hệ giữa thang Kelvin và thang Celsius: $T(\\text{K})=t(^\\circ\\text{C})+273$, suy ra $t=T-273$.</p><p class=\"text-base leading-relaxed my-2\">$t=100-273=-173^\\circ\\text{C}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $-100^\\circ\\text{C}$ ứng với $T=173$ K, không phải $100$ K. $273^\\circ\\text{C}$ ứng với $546$ K. $100^\\circ\\text{C}$ ứng với $373$ K; nếu lấy $100^\\circ\\text{C}$ là đã coi số kelvin bằng số độ C, bỏ qua phép trừ $273$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548893,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
+   "options": [
+    "$^{∘}$K",
+    "$^{∘}$F",
+    "$^{∘}$N",
+    "$^{∘}$C"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị đo nhiệt độ trong thang nhiệt celsius là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đơn vị nhiệt độ trong thang Celsius là độ C (°C).</p><p class=\"text-base leading-relaxed my-2\">°K, °F, °N không phải đơn vị của thang Celsius.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548894,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 2,
+   "options": [
+    "Lấy nhiệt độ của nước khi đóng băng là (10$^{∘}$C) và nhiệt độ sôi của nước (100$^{∘}$C) làm chuẩn.",
+    "Lấy nhiệt độ của nước khi đóng băng là (100$^{∘}$C) và nhiệt độ sôi của nước (0$^{∘}$C) làm chuẩn.",
+    "Lấy nhiệt độ của nước khi đóng băng là (0$^{∘}$C) và nhiệt độ sôi của nước (100$^{∘}$C) làm chuẩn.",
+    "Lấy nhiệt độ của nước khi đóng băng là (100$^{∘}$C) và nhiệt độ sôi của nước (10$^{∘}$C) làm chuẩn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cách xác định nhiệt độ trong thang nhiệt độ Celsius là?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thang Celsius lấy nhiệt độ nước đá đang tan (đóng băng) là 0°C và nhiệt độ sôi của nước là 100°C ở áp suất tiêu chuẩn làm chuẩn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548895,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "100 phần bằng nhau, mỗi phần ứng với 1$^{∘}$C",
+    "100 phần bằng nhau, mỗi phần ứng với 1$^{∘}$K.",
+    "100 phần bằng nhau, mỗi phần ứng với 1$^{∘}$F.",
+    "10 phần bằng nhau, mỗi phần ứng với 1$^{∘}$C"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Theo thang nhiệt độ Celsius, từ nhiệt độ đông đặc đến nhiệt độ sôi của nước được chia thành:</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong thang Celsius, khoảng từ nhiệt độ đông đặc (0°C) đến nhiệt độ sôi (100°C) của nước được chia thành 100 phần bằng nhau, mỗi phần là 1°C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548896,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 0,
+   "options": [
+    "thấp hơn 0$^{∘}$C.",
+    "cao hơn 0$^{∘}$C.",
+    "từ 35$^{∘}$C đến 42$^{∘}$C.",
+    "từ 0$^{∘}$C đến 100$^{∘}$C."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thang nhiệt độ Celsius có nhiệt độ âm là nhiệt độ:</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ âm trong thang Celsius là nhiệt độ thấp hơn 0°C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548897,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 1,
+   "options": [
+    "Độ Kelvin (Kí hiệu K)",
+    "Độ Celsius (Kí hiệu $^{∘}$C )",
+    "Độ Fahrenheit (Kí hiệu $^{∘}$F )",
+    "Cả 3 đáp án trên đều sai"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đơn vị đo nhiệt độ thường dùng ở Việt Nam là:</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở Việt Nam thường dùng thang Celsius (°C) trong đời sống.</p><p class=\"text-base leading-relaxed my-2\">Kelvin dùng chủ yếu trong khoa học, Fahrenheit dùng ở một số nước như Mỹ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1548898,
+  "chu_de": "Thang Celsius và thang Kelvin",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Thang Celsius và thang Kelvin",
+   "answer": 3,
+   "options": [
+    "Chì nóng chảy, nhiệt độ cơ thể người, ly nước trà đá, nước đá.",
+    "Ly nước trà đá, nước đá, chì nóng chảy, nhiệt độ cơ thể người.",
+    "Nước đá, ly nước trà đá, chì nóng chảy, nhiệt độ cơ thể người.",
+    "Nước đá, ly nước trà đá, nhiệt độ cơ thể người, chì nóng chảy."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho các nhiệt độ sau: 0$^{∘}$C; 5$^{∘}$C; 36, 5$^{∘}$C; 327$^{∘}$C. Đó là nhiệt độ có thể thích hợp cho mỗi trường hợp sau</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sắp xếp theo nhiệt độ tăng dần: 0°C là nước đá, 5°C là ly trà đá, 36,5°C là thân nhiệt người, 327°C là chì nóng chảy.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Thứ tự: nước đá, ly nước trà đá, nhiệt độ cơ thể người, chì nóng chảy.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

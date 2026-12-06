@@ -1,0 +1,275 @@
+{
+ "chac": [
+  {
+   "id": 1495417,
+   "tieu_chi": [
+    "B10",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Tính lại p₁ = 248325 Pa, b = 248325·295/(101325·280) ≈ 2,58 mm³ khớp khoá; đề thiếu đổi 1 atm = 101325 Pa và thiếu dấu câu, lời giải dùng chỉ số chữ không dấu, quá ngắn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": "2,58",
+    "question": "Một cái hồ sâu 15 m dưới đáy hồ nhiệt độ của nước là 7 °C còn trên mặt hồ là 22 °C. Áp suất khí quyển là 1 atm. Một bọt không khí có thể tích 1 mm³ di chuyển từ đáy hồ lên. Ở sát mặt nước, thể tích không khí trong bọt nước gần bằng b mm³ Cho biết khối lượng riêng của nước ρ = 1000 kg/m³ gia tốc trọng trường g = 9,8 m/s². Xác định giá trị của b (kết quả làm tròn đến hàng phần trăm).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224485514-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:137.3px;height:auto\" />",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\frac{p_{day}.V_{day}}{T_{day}}=\\frac{p_{mat nuoc}.V_{mat nuoc}}{T_{mat nuoc}}$</p><p class=\"text-base leading-relaxed my-2\">$p_{day}=p_{khi quan}+p_{chat long}\\delta .g.h=101325+1000.9,8.15=248325\\left(Pa\\right)$</p><p class=\"text-base leading-relaxed my-2\"></p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac{248325.1}{7+273}=\\frac{101325.b}{22+273}\\Rightarrow b=2,58\\left(mm^3\\right)$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": "2,58",
+    "question": "Một cái hồ sâu 15 m dưới đáy hồ nhiệt độ của nước là 7 °C còn trên mặt hồ là 22 °C. Áp suất khí quyển là 1 atm ($1\\ \\text{atm}=101325\\ \\text{Pa}$). Một bọt không khí có thể tích 1 mm³ di chuyển từ đáy hồ lên. Ở sát mặt nước, thể tích không khí trong bọt nước gần bằng $b\\ \\text{mm}^3$. Cho biết khối lượng riêng của nước ρ = 1000 kg/m³ gia tốc trọng trường g = 9,8 m/s². Xác định giá trị của b (kết quả làm tròn đến hàng phần trăm).<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224485514-hinh-12.png\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:137.3px;height:auto\" />",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng khí trong bọt không đổi: $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ với $T_1=7+273=280\\ \\text{K}$ (đáy hồ), $T_2=22+273=295\\ \\text{K}$ (mặt hồ).</p><p class=\"text-base leading-relaxed my-2\">Áp suất ở đáy hồ: $p_1=p_0+\\rho gh=101325+1000\\cdot9{,}8\\cdot15=248325\\ \\text{Pa}$; sát mặt nước $p_2=p_0=101325\\ \\text{Pa}$.</p><p class=\"text-base leading-relaxed my-2\">$b=V_2=\\dfrac{p_1V_1T_2}{p_2T_1}=\\dfrac{248325\\cdot1\\cdot295}{101325\\cdot280}\\approx2{,}58\\ \\text{mm}^3$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,58.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1496101,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Tính lại n_He = m/4, n_H₂ = m/2, n₁T₁ = n₂T₂ nên T_He = 600 K = 327 °C khớp khoá và hình khớp; lời giải dùng mũi tên ↑↓ và hệ nhiều dòng thiếu tách bước, viết nhãn T₂ lẫn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": "327",
+    "question": "Trong một xilanh nằm ngang, kín hai đầu, có một pit-tông cách nhiệt có thể di chuyển không ma sát. Phần bên trái xilanh chứa khí He, phần bên phải chứa khí H2 với cùng khối lượng, cùng nhiệt độ 27 °C và có cùng áp suất 1 atm. Sau đó, nung nóng phần chứa khí He lên tới t (°C) làm pit-tông dịch chuyển đến chính giữa của xilanh. Coi rằng sự thay đổi nhiệt của khí H2 là không đáng kể. Giá trị của t là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224507192-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:208px;height:auto\" />",
+    "difficulty": "kho",
+    "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046712487-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Phần bên trái chứa khí He:  $t↑,p↑$  đẩy pittong nằm ngang đến chính giữa thể tích 2 ngăn bằng nhau<br>$\\Rightarrow V_{H_2}$  bị nén lại  $v↓;p↑$<br>Lúc sau:  $\\left\\{\\begin{aligned}p_1=p_2 <br>V_1=V_2 <br>pV=nRT\\end{aligned}\\right.\\Rightarrow n_1.T_1=n_2.T_2$  (Nhiệt độ của khí H2 không đáng kể  $\\Rightarrow T_2=300K$ )<br>$\\Rightarrow \\frac{m}{4}.T_1=\\frac{m}{2}.300$<br>$\\Rightarrow T_1=600K$<br>$\\Rightarrow t_1=600−273=327\\left({}^0C\\right)$",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": "327",
+    "question": "Trong một xilanh nằm ngang, kín hai đầu, có một pit-tông cách nhiệt có thể di chuyển không ma sát. Phần bên trái xilanh chứa khí He, phần bên phải chứa khí H2 với cùng khối lượng, cùng nhiệt độ 27 °C và có cùng áp suất 1 atm. Sau đó, nung nóng phần chứa khí He lên tới t (°C) làm pit-tông dịch chuyển đến chính giữa của xilanh. Coi rằng sự thay đổi nhiệt của khí H2 là không đáng kể. Giá trị của t là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224507192-hinh-16.png\" alt=\"Hình 16\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:208px;height:auto\" />",
+    "difficulty": "kho",
+    "explanation": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791046712487-hinh-17.png\" alt=\"Hình 17\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p class=\"text-base leading-relaxed my-2\">Ban đầu hai khí có cùng $p$, $T$ nhưng cùng khối lượng $m$ nên số mol khác nhau: $n_{He}=\\dfrac{m}{4}$, $n_{H_2}=\\dfrac{m}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Khi pit-tông ở chính giữa, hai khí có cùng thể tích và cùng áp suất nên từ $pV=nRT$ suy ra $n_{He}T_{He}=n_{H_2}T_{H_2}$, với $T_{H_2}=300\\ \\text{K}$ (nhiệt độ H₂ không đổi).</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{m}{4}T_{He}=\\dfrac{m}{2}\\cdot300\\Rightarrow T_{He}=600\\ \\text{K}=327\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 327 °C.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549063,
+   "tieu_chi": [
+    "B7"
+   ],
+   "ly_do": "Chữ phủ định \"sai\" chưa in đậm; tính lại: p·V = hằng số là đẳng nhiệt nên A sai, khớp khoá.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": 0,
+    "options": [
+     "Tích của áp suất và thể tích là một hằng số.",
+     "Thương số của áp suất và nhiệt độ là một hằng số.",
+     "Áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.",
+     "Đồ thị mối liên hệ giữa áp suất và nhiệt độ là một đường thẳng."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Chọn phát biểu sai khi nói về quá trình đẳng tích của một lượng khí nhất định?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng tích (định luật Charles): $\\dfrac{p}{T} = \\text{const}$, $p$ tỉ lệ thuận với $T$ tuyệt đối, đồ thị $(p, T)$ là đường thẳng (kéo dài qua gốc tọa độ). Các phát biểu B, C, D đúng.</p><p class=\"text-base leading-relaxed my-2\">Tích $pV = \\text{const}$ là đặc trưng của quá trình đẳng nhiệt, không phải đẳng tích. Vậy A sai.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": 0,
+    "options": [
+     "Tích của áp suất và thể tích là một hằng số.",
+     "Thương số của áp suất và nhiệt độ là một hằng số.",
+     "Áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.",
+     "Đồ thị mối liên hệ giữa áp suất và nhiệt độ là một đường thẳng."
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Chọn phát biểu <b>sai</b> khi nói về quá trình đẳng tích của một lượng khí nhất định?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẳng tích (định luật Charles): $\\dfrac{p}{T} = \\text{const}$, $p$ tỉ lệ thuận với $T$ tuyệt đối, đồ thị $(p, T)$ là đường thẳng (kéo dài qua gốc tọa độ). Các phát biểu B, C, D đúng.</p><p class=\"text-base leading-relaxed my-2\">Tích $pV = \\text{const}$ là đặc trưng của quá trình đẳng nhiệt, không phải đẳng tích. Vậy A sai.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549962,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Tính lại p₂ = 1 atm (a sai), V₂ = 8 lít (b đúng), p₃ = 4 atm (c đúng), đẳng áp là đoạn nằm ngang không qua gốc (d sai), khớp khoá; đề dùng ký tự \"𝑙\" thay \"lít\", lời giải để trống.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Vận dụng phương trình trạng thái",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí lí tưởng ở trạng thái (1) được xác định bởi các thông số $p_{1}$ = 1 atm; $V_{1}$ = 4𝑙; $T_{1}$ = 300 K. Người ta cho khối khí biến đổi đẳng áp tới trạng thái (2) có $T_{2}$ = 600 K và $V_{2}$. Sau đó biến đổi đẳng nhiệt tới trạng thái (3) có $V_{3}$ = 2𝑙 thì ngừng.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Áp suất của khối khí tại trạng thái (2) là 2 atm",
+      "answer": false
+     },
+     {
+      "text": "Thể tích của khối khí tại trạng thái (2) là 8 lít",
+      "answer": true
+     },
+     {
+      "text": "Áp suất của khối khí tại trạng thái (3) là 4 atm",
+      "answer": true
+     },
+     {
+      "text": "Đồ thị biểu diễn khối khí trong hệ tọa độ (p, V) từ trạng thái (1) sang trạng thái (2) là một đoạn thẳng đi qua gốc tọa độ, từ trạng thái (2) sang trạng thái (3) là một đoạn đường hypebol.",
+      "answer": false
+     }
+    ],
+    "explanation": "",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Vận dụng phương trình trạng thái",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một khối khí lí tưởng ở trạng thái (1) được xác định bởi các thông số $p_1=1\\ \\text{atm}$; $V_1=4\\ \\text{lít}$; $T_1=300\\ \\text{K}$. Người ta cho khối khí biến đổi đẳng áp tới trạng thái (2) có $T_{2}$ = 600 K và $V_{2}$. Sau đó biến đổi đẳng nhiệt tới trạng thái (3) có $V_{3}$ = 2 lít thì ngừng.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Áp suất của khối khí tại trạng thái (2) là 2 atm",
+      "answer": false
+     },
+     {
+      "text": "Thể tích của khối khí tại trạng thái (2) là 8 lít",
+      "answer": true
+     },
+     {
+      "text": "Áp suất của khối khí tại trạng thái (3) là 4 atm",
+      "answer": true
+     },
+     {
+      "text": "Đồ thị biểu diễn khối khí trong hệ tọa độ (p, V) từ trạng thái (1) sang trạng thái (2) là một đoạn thẳng đi qua gốc tọa độ, từ trạng thái (2) sang trạng thái (3) là một đoạn đường hypebol.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Đẳng áp $(1)\\to(2)$ nên $p_2=p_1=1\\ \\text{atm}$, không phải 2 atm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\dfrac{V_1}{T_1}=\\dfrac{V_2}{T_2}\\Rightarrow V_2=4\\cdot\\dfrac{600}{300}=8\\ \\text{lít}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Đẳng nhiệt $(2)\\to(3)$: $p_3=p_2\\cdot\\dfrac{V_2}{V_3}=1\\cdot\\dfrac{8}{2}=4\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Trên đồ thị $p$–$V$, quá trình đẳng áp là đoạn thẳng nằm ngang (song song trục $V$), không đi qua gốc toạ độ; quá trình đẳng nhiệt là cung hypebol.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1549967,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Tính lại V₂ = 2 m³, p₂ = 2,4 atm (a, c đúng), V₃ = V₂ = 2 m³ (b sai), p₃ = 4,8 atm (d sai), khớp khoá; đề viết đơn vị m$^{3}$ chưa chuẩn, lời giải để trống.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Vận dụng phương trình trạng thái",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một bình khí nitơ đang ở trạng thái (1) có thể tích 4 m$^{3}$, áp suất là 2 atm và nhiệt độ là 500 K. Làm lạnh khí này đạt đến trạng thái (2) có nhiệt độ 300 K, đồng thời nén khí xuống còn một nửa thể tích. Rồi sau đó, đưa khí đến trạng thái (3) bằng cách nâng nhiệt độ lên 600 K mà không thay đổi thể tích.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Thể tích trạng thái (2) là 2 m$^{3}$.",
+      "answer": true
+     },
+     {
+      "text": "Thể tích cuối cùng là 4 m$^{3}$.",
+      "answer": false
+     },
+     {
+      "text": "Áp suất trạng thái (2) là 2,4 atm.",
+      "answer": true
+     },
+     {
+      "text": "Áp suất cuối cùng là 4 atm.",
+      "answer": false
+     }
+    ],
+    "explanation": "",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Vận dụng phương trình trạng thái",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Một bình khí nitơ đang ở trạng thái (1) có thể tích $4\\ \\text{m}^3$, áp suất là 2 atm và nhiệt độ là 500 K. Làm lạnh khí này đạt đến trạng thái (2) có nhiệt độ 300 K, đồng thời nén khí xuống còn một nửa thể tích. Rồi sau đó, đưa khí đến trạng thái (3) bằng cách nâng nhiệt độ lên 600 K mà không thay đổi thể tích.</p>",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Thể tích ở trạng thái (2) là $2\\ \\text{m}^3$.",
+      "answer": true
+     },
+     {
+      "text": "Thể tích cuối cùng là $4\\ \\text{m}^3$.",
+      "answer": false
+     },
+     {
+      "text": "Áp suất ở trạng thái (2) là 2,4 atm.",
+      "answer": true
+     },
+     {
+      "text": "Áp suất cuối cùng là 4 atm.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nén xuống còn một nửa thể tích nên $V_2=\\dfrac{4}{2}=2\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Từ (2) sang (3) thể tích không đổi nên $V_3=V_2=2\\ \\text{m}^3$, không phải 4 $\\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}\\Rightarrow p_2=2\\cdot\\dfrac{4}{2}\\cdot\\dfrac{300}{500}=2{,}4\\ \\text{atm}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đẳng tích $(2)\\to(3)$: $p_3=p_2\\cdot\\dfrac{T_3}{T_2}=2{,}4\\cdot\\dfrac{600}{300}=4{,}8\\ \\text{atm}$, không phải 4 atm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1550665,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Đáp án A đúng (p₂ = p₁·V₁/V₂·T₂/T₁); lời giải ghi \"đúng như lời giải bài toán mẫu\", tham chiếu nội bộ, viết lại có \"Sai vì\" cho từng phương án.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": 0,
+    "options": [
+     "$p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$",
+     "$p_2=p_1\\dfrac{V_2}{V_1}\\dfrac{T_2}{T_1}$",
+     "$p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_1}{T_2}$",
+     "$p_2=p_1\\dfrac{V_2}{V_1}\\dfrac{T_1}{T_2}$"
+    ],
+    "question": "Từ phương trình trạng thái của một lượng khí xác định, áp suất ở trạng thái 2 được tính bằng",
+    "difficulty": "trung-binh",
+    "explanation": "Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ suy ra $p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$, đúng như lời giải bài toán mẫu.",
+    "theorySection": 4,
+    "distractorNotes": {
+     "B": "Lật ngược tỉ số thể tích, trong khi nén khí cho $V_2$ nhỏ hơn thì áp suất phải tăng.",
+     "C": "Lật ngược tỉ số nhiệt độ, trong khi khí nóng lên thì áp suất phải tăng.",
+     "D": "Lật ngược cả hai tỉ số, sai chiều ảnh hưởng của cả thể tích lẫn nhiệt độ."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Vận dụng phương trình trạng thái",
+    "answer": 0,
+    "options": [
+     "$p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$",
+     "$p_2=p_1\\dfrac{V_2}{V_1}\\dfrac{T_2}{T_1}$",
+     "$p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_1}{T_2}$",
+     "$p_2=p_1\\dfrac{V_2}{V_1}\\dfrac{T_1}{T_2}$"
+    ],
+    "question": "Từ phương trình trạng thái của một lượng khí xác định, áp suất ở trạng thái 2 được tính bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ suy ra $p_2=p_1\\dfrac{V_1}{V_2}\\dfrac{T_2}{T_1}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B: lật ngược tỉ số thể tích. Sai vì C: lật ngược tỉ số nhiệt độ. Sai vì D: lật ngược cả hai tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 4,
+    "distractorNotes": {
+     "B": "Lật ngược tỉ số thể tích, trong khi nén khí cho $V_2$ nhỏ hơn thì áp suất phải tăng.",
+     "C": "Lật ngược tỉ số nhiệt độ, trong khi khí nóng lên thì áp suất phải tăng.",
+     "D": "Lật ngược cả hai tỉ số, sai chiều ảnh hưởng của cả thể tích lẫn nhiệt độ."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}

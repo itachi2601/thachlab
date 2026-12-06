@@ -1,0 +1,338 @@
+[
+ {
+  "id": 2047,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Hỏi giá trị hiệu dụng của mạng điện dân dụng (có trong SGK), nhiễu A nhầm hiệu dụng với cực đại."
+ },
+ {
+  "id": 2049,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức U–U0, nhiễu nhầm hệ số 2 và đảo quan hệ — đúng dạng chọn công thức của đề Bộ."
+ },
+ {
+  "id": 2050,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức I–I0, bốn phương án cùng dạng, nhiễu là nhầm hệ số và đảo quan hệ."
+ },
+ {
+  "id": 2051,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu phủ định đã in đậm \"sai\", nhiễu D là hiểu lầm kinh điển hiệu dụng = trung bình."
+ },
+ {
+  "id": 2053,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước đổi I0 sang I, nhiễu C là biên độ, D nhân thay vì chia."
+ },
+ {
+  "id": 2060,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Kiểm cơ sở định nghĩa giá trị hiệu dụng (tác dụng nhiệt), nhiễu nhầm trung bình và hệ số 2."
+ },
+ {
+  "id": 2061,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phân biệt đại lượng biến thiên điều hoà có giá trị hiệu dụng với chu kì, tần số, công suất."
+ },
+ {
+  "id": 2062,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn công thức nhiệt lượng theo I; nhiễu dùng i tức thời, I0, thừa hệ số 0,5."
+ },
+ {
+  "id": 2080,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B6",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án viết lẫn \"I = 2 A\", \"4A\", \"0,5A\" không cùng dạng, thiếu khoảng cách đơn vị; lời giải dùng <br>; ghi chú D nêu sai lỗi (U0/R ra 2√2 chứ không ra 4).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đặt vào hai đầu điện trở $R = 50\\,\\Omega$ một điện áp xoay chiều $u = 100\\sqrt{2}\\cos100\\pi t$ (V). Cường độ hiệu dụng của dòng điện qua điện trở là</p>",
+   "options": [
+    "$\\sqrt{2}$ A.",
+    "2 A.",
+    "0,5 A.",
+    "4 A."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ có điện trở thuần tuân theo định luật Ôm với giá trị hiệu dụng: $I=\\dfrac{U}{R}$, trong đó $U=\\dfrac{U_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{100\\sqrt{2}}{\\sqrt{2}}=100$ V; $I=\\dfrac{100}{50}=2$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($\\sqrt{2}$ A) là kết quả chia $\\sqrt{2}$ thêm một lần nữa sau khi đã có $U = 100$ V; C ($0{,}5$ A) là $\\dfrac{R}{U}$, đảo phép chia; D ($4$ A) là $\\dfrac{U_0\\sqrt{2}}{R}$, nhân $\\sqrt{2}$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia $\\sqrt{2}$ hai lần: lấy $U=100$ V rồi lại chia tiếp cho $\\sqrt{2}$.",
+    "C": "Đảo ngược phép chia: lấy $R/U$ thay vì $U/R$.",
+    "D": "Nhân $U_0$ với $\\sqrt{2}$ thay vì chia khi đổi sang hiệu dụng, rồi chia cho $R$."
+   }
+  }
+ },
+ {
+  "id": 2083,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp các phương án sai bằng <br> trong một đoạn và có hai ⇒ rời rạc; tách mỗi bước một đoạn.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ có điện trở thuần: $I=\\dfrac{U}{R}$ với $U=\\dfrac{U_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{2{,}00.10^2}{\\sqrt{2}}\\approx141$ V; $I=\\dfrac{141}{1{,}00.10^2}\\approx1{,}41$ A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($2{,}00$ A) là $\\dfrac{U_0}{R}$, tức cường độ cực đại; C ($2{,}82$ A) là $\\dfrac{U_0\\sqrt{2}}{R}$, nhân $\\sqrt{2}$ thay vì chia; A ($14{,}1$ A) lệch kết quả đúng đúng 10 lần, sai bậc khi chia cho $R$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 2088,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B6",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu trắc nghiệm hỏi \"bao nhiêu MJ, làm tròn\" như trả lời ngắn, phương án lẫn J và MJ, 422 J, 120 J, 92 MJ không ứng với lỗi tính nào.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cho dòng điện xoay chiều $i = 4\\sqrt{2}\\cos\\left(100\\pi t+\\dfrac{\\pi}{4}\\right)$ (A) đi qua một vật dẫn có điện trở không đổi $R = 1200\\,\\Omega$. Nhiệt lượng toả ra trên vật dẫn trong 15 phút là</p>",
+   "options": [
+    "8,6 MJ.",
+    "17,3 MJ.",
+    "34,6 MJ.",
+    "0,29 MJ."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng trên điện trở thuần tính theo cường độ hiệu dụng: $Q=I^2Rt$ với $I=\\dfrac{I_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">$I=\\dfrac{4\\sqrt{2}}{\\sqrt{2}}=4$ A; $t=15$ phút $=900$ s.</p><p class=\"text-base leading-relaxed my-2\">$Q=4^2\\cdot1200\\cdot900=1{,}728.10^7$ J $\\approx17{,}3$ MJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C ($34{,}6$ MJ) dùng $I_0=4\\sqrt{2}$ A thay cho $I$; A ($8{,}6$ MJ) lấy $I=\\dfrac{I_0}{2}=2\\sqrt{2}$ A; D ($0{,}29$ MJ) quên đổi 15 phút ra giây.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia $I_0$ cho 2 thay vì $\\sqrt{2}$: $I=2\\sqrt{2}$ A nên $Q$ chỉ còn một nửa.",
+    "C": "Dùng biên độ $I_0=4\\sqrt{2}$ A thay cho cường độ hiệu dụng, $Q$ gấp đôi.",
+    "D": "Quên đổi 15 phút ra 900 s, thay thẳng $t = 15$ vào công thức."
+   }
+  }
+ },
+ {
+  "id": 5143,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề lặp chữ \"tần số\" hai lần; lời giải viết $T = 0,02$ (dấu phẩy KaTeX tách số).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều trong mạng điện dân dụng ở Việt Nam có tần số là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạng điện dân dụng ở Việt Nam là dòng xoay chiều có tần số $f = 50\\ \\text{Hz}$ (điện áp hiệu dụng 220 V, chu kì $T = 0{,}02$ s).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B ($100\\pi$ Hz) là tần số góc $\\omega = 2\\pi f = 100\\pi$ rad/s, đơn vị rad/s chứ không phải Hz; C (100 Hz) là số lần dòng điện đổi chiều trong mỗi giây, không phải tần số; D ($50\\pi$ Hz) gắn thêm $\\pi$ vào tần số, không có ý nghĩa vật lí.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 5146,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước I = I0/√2; ba nhiễu ứng đúng ba lỗi: quên chia, nhân thay chia, chia 2."
+ },
+ {
+  "id": 5147,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 2050 (cùng hỏi liên hệ I và I0, nhiễu hệ số 2 và đảo quan hệ); giữ 2050."
+ },
+ {
+  "id": 5148,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Kiểm một ý: ampe kế xoay chiều chỉ giá trị hiệu dụng; bốn phương án là bốn loại giá trị."
+ },
+ {
+  "id": 5149,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Trùng ý với câu 5148 (số chỉ dụng cụ đo là giá trị hiệu dụng), lại có đáp án B thiếu \"xoay chiều\" khác ba phương án kia; giữ 5148."
+ },
+ {
+  "id": 5150,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tình huống quen thuộc số ghi trên đèn là hiệu dụng, hỏi điện áp tối đa U0 = U√2."
+ },
+ {
+  "id": 5151,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đại lượng i, I, R, t trong đề chưa đặt trong $…$ (chỉ I0 được đặt).",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Biết $i$, $I$, $I_0$ lần lượt là giá trị tức thời, giá trị hiệu dụng, giá trị cực đại của cường độ dòng điện xoay chiều đi qua một điện trở thuần $R$ trong thời gian $t$ ($t \\gg T$). Nhiệt lượng toả ra trên điện trở được xác định theo công thức</p>"
+  }
+ },
+ {
+  "id": 5152,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Kiểm hiểu số chỉ ampe kế chính là giá trị hiệu dụng; nhiễu nhân/chia √2 thừa."
+ },
+ {
+  "id": 5153,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn thang đo ACV trên đồng hồ đa năng (thí nghiệm SGK), nhiễu nhầm DC/AC và V/A."
+ },
+ {
+  "id": 5154,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B7"
+  ],
+  "ly_do": "Hỏi \"cường độ dòng điện đo bằng\" là kiến thức lớp 7, không thuộc yêu cầu bài giá trị hiệu dụng; nhiễu nhiệt kế, lực kế vô lí."
+ },
+ {
+  "id": 5159,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án C viết $0,02$ s (dấu phẩy trong KaTeX tách số), cần $0{,}02$.",
+  "moi": {
+   "options": [
+    "tần số là $50$ Hz.",
+    "số lần đổi chiều trung bình trong 1 s là 100 lần.",
+    "chu kỳ dòng điện là $0{,}02$ s.",
+    "cường độ hiệu dụng của dòng điện là $2\\sqrt{2}$ A."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 5161,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu A \"120 V\" không ứng với lỗi nào; lời giải viết 155,6 không dùng {,}.",
+  "moi": {
+   "options": [
+    "110 V.",
+    "220 V.",
+    "$110\\sqrt{2}$ V.",
+    "$220\\sqrt{2}$ V."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện áp xoay chiều hình sin có giá trị hiệu dụng $U = \\dfrac{U_0}{\\sqrt{2}}$.</p><p class=\"text-base leading-relaxed my-2\">Biên độ $U_0 = 220$ V nên $U = \\dfrac{220}{\\sqrt{2}} = 110\\sqrt{2}$ V $\\approx 155{,}6$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (220 V) là $U_0$, chưa chia $\\sqrt{2}$; D ($220\\sqrt{2}$ V) là $U_0\\sqrt{2}$, nhân thay vì chia; A (110 V) là $\\dfrac{U_0}{2}$, chia 2 thay vì chia $\\sqrt{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chia $U_0$ cho 2 thay vì cho $\\sqrt{2}$, nhầm hệ số liên hệ hiệu dụng – cực đại.",
+    "B": "Lẫn biên độ $U_0$ với giá trị hiệu dụng $U$: bỏ bước chia cho $\\sqrt{2}$.",
+    "D": "Nhân thêm $\\sqrt{2}$ thay vì chia: đổi ngược chiều quan hệ $U_0=U\\sqrt{2}$."
+   }
+  }
+ },
+ {
+  "id": 5162,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Trùng dữ kiện và kết quả với câu 5190 (R = 10 Ω, 900 kJ, 30 phút, I0 = 10 A); bản này thiếu đơn vị ở phương án, nhiễu √6, √3 bịa; giữ 5190."
+ },
+ {
+  "id": 5165,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề \"Chọn phát biểu sai? … thì có\" ghép hai câu lủng củng; phương án B viết $0,02$ không dùng {,}.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều có cường độ $i=2\\cos(100\\pi t)\\ (\\mathrm{A})$. Dòng điện này <strong class=\"font-bold\">không</strong> có</p>",
+   "options": [
+    "cường độ cực đại là $2$ A.",
+    "chu kì là $0{,}02$ s.",
+    "tần số $50$ Hz.",
+    "cường độ hiệu dụng là $2\\sqrt{2}$ A."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc các đại lượng từ $i=I_0\\cos(\\omega t)$: $I_0=2\\ \\mathrm{A}$, $\\omega=100\\pi\\ \\mathrm{rad/s}$; cần tìm đặc điểm dòng điện này không có.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{2\\pi}{\\omega}=0{,}02\\ \\mathrm{s}$ và $f=\\dfrac1T=50\\ \\mathrm{Hz}$ nên B và C đúng; $I_0=2\\ \\mathrm{A}$ nên A đúng.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt{2}}=\\dfrac{2}{\\sqrt{2}}=\\sqrt{2}\\ \\mathrm{A}$, không phải $2\\sqrt{2}$ A (giá trị này có được khi nhân $\\sqrt{2}$ thay vì chia).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Dòng điện có đặc điểm này: $I_0$ là hệ số đứng trước cosin, bằng 2 A.",
+    "B": "Dòng điện có đặc điểm này: $T=\\dfrac{2\\pi}{100\\pi}=0{,}02$ s.",
+    "C": "Dòng điện có đặc điểm này: $f=\\dfrac{100\\pi}{2\\pi}=50$ Hz."
+   }
+  }
+ },
+ {
+  "id": 5182,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bốn ý về giá trị hiệu dụng, 2 đúng 2 sai, ý sai đánh vào hiểu lầm hiệu dụng = trung bình và hiệu dụng biến thiên."
+ },
+ {
+  "id": 5184,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Đề chỉ là biểu thức, chưa thành câu dẫn cho bốn ý; ý b viết $t=0,02$ không dùng {,}.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện xoay chiều chạy qua một đoạn mạch có cường độ $i=6\\cos\\left(100\\pi t-\\dfrac{\\pi}{2}\\right)\\ (\\mathrm{A})$. Dòng điện này</p>",
+   "statements": [
+    {
+     "text": "đổi chiều $100$ lần trong $1$ giây.",
+     "answer": true
+    },
+    {
+     "text": "tại $t=0{,}02$ s thì $i=0$ và đang tăng.",
+     "answer": true
+    },
+    {
+     "text": "được tạo ra từ điện áp có tần số $50$ Hz.",
+     "answer": true
+    },
+    {
+     "text": "có giá trị trung bình trong một chu kì bằng $\\dfrac{I_0}{\\sqrt{2}}=3\\sqrt{2}$ A.",
+     "answer": false
+    }
+   ]
+  }
+ },
+ {
+  "id": 5189,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B10"
+  ],
+  "ly_do": "Đề viết \"ấm\" rồi \"bếp\", \"được hoạt động\" thừa chữ; chưa ghi yêu cầu làm tròn cho đáp số 1,21 kW.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một ấm đun nước điện hoạt động với điện áp xoay chiều có giá trị hiệu dụng $220$ V, cường độ dòng điện hiệu dụng qua ấm là $5{,}5$ A. Coi ấm chỉ có điện trở thuần. Công suất toả nhiệt của ấm là bao nhiêu kW (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 5190,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Trả lời ngắn hai bước Q → I → I0, đáp số nguyên 10 A, đơn vị kết quả đã nêu."
+ },
+ {
+  "id": 5191,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề viết $t=0,5$ phút không dùng {,}; lời giải thiếu câu mở nêu vì sao dùng giá trị hiệu dụng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng $Q$ do dòng điện có biểu thức $i=2\\cos(120\\pi t)\\ (\\mathrm{A})$ toả ra khi đi qua điện trở $R=10\\ \\Omega$ trong thời gian $t=0{,}5$ phút là bao nhiêu J?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng toả ra trên điện trở thuần trong thời gian dài so với chu kì tính theo cường độ hiệu dụng: $Q=I^2Rt$.</p><p class=\"text-base leading-relaxed my-2\">Cường độ hiệu dụng: $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{2}{\\sqrt2}=\\sqrt2\\ \\text{A}$; thời gian $t=0{,}5\\ \\text{phút}=30\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Nhiệt lượng: $Q=I^2Rt=2\\cdot10\\cdot30=600\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $600$ J.</p>"
+  }
+ }
+]

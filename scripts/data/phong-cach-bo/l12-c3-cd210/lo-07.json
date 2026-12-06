@@ -1,0 +1,724 @@
+[
+ {
+  "id": 672881,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "78,6",
+   "question": "Một bình chứa oxygen (O<sub>2</sub>) sử dụng trong y tế có thể tích 14 lít, áp suất 15.10<sup>6</sup> Pa và nhiệt độ phòng 27 <sup>o</sup>C. Theo thông tin từ bộ y tế, thông thường đối với một bệnh nhân mắc bệnh hô hấp được chỉ định dùng liệu pháp oxi, thì người bệnh cần được cung cấp trung bình 6 lít oxygen (ở điều kiện tiêu chuẩn, nhiệt độ 0 <sup>o</sup>C, áp suất 1,013.10<sup>5</sup> Pa) trong 15 phút. Với tốc độ thở như vậy người đó dùng hết bình oxygen 14 lít sau bao nhiêu giờ? (Kết quả làm tròn đến chữ số thập phân thứ 1 sau dấu phẩy).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Lượng oxygen trong bình và lượng người bệnh dùng ở điều kiện tiêu chuẩn đều là khí lí tưởng, nên so sánh số mol bằng phương trình Clapeyron $n=\\dfrac{pV}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">Số mol trong bình: $n_b=\\dfrac{p_bV_b}{RT_b}$ với $p_b=15\\cdot10^{6}$ Pa, $V_b=14$ lít, $T_b=300$ K.</p><p class=\"text-base leading-relaxed my-2\">Số mol dùng trong 15 phút: $n_1=\\dfrac{p_0V_0}{RT_0}$ với $p_0=1{,}013\\cdot10^{5}$ Pa, $V_0=6$ lít, $T_0=273$ K.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{n_b}{n_1}=\\dfrac{p_bV_bT_0}{p_0V_0T_b}=\\dfrac{15\\cdot10^{6}\\cdot14\\cdot273}{1{,}013\\cdot10^{5}\\cdot6\\cdot300}\\approx314{,}4$ (số lần dùng, mỗi lần 15 phút).</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=314{,}4\\cdot15\\approx4716$ phút $\\approx78{,}6$ h.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 78,6 giờ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672948,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 3,
+   "options": [
+    "npV = RT.",
+    "pT = nRV.",
+    "VT = nRp.",
+    "pV = nRT."
+   ],
+   "question": "Phương trình trạng thái của n mol khí lí tưởng ở áp suất p , thể tích V và nhiệt độ tuyệt đối T là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái của $n$ mol khí lí tưởng (Clapeyron – Mendeleev): $pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A ($npV=RT$): đặt $n$ sai bên, vế trái thành $n\\cdot pV$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B ($pT=nRV$) và C ($VT=nRp$): đưa $T$ lên cùng vế với $p$ hoặc $V$, trong khi $T$ phải đứng riêng ở vế phải cùng $nR$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673226,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 0,
+   "options": [
+    "$0,518 g$ .",
+    "$51,8 g$ .",
+    "5,17 g.",
+    "$0,41 g$ ."
+   ],
+   "question": "Một bình cầu chứa khí hiđro  $\\left(H_2\\right)$  có thể tích 200 lít ở nhiệt độ  $27^{^{\\circ}}C$  và áp suất  $10^5 Pa$ . Khi nung nóng khí, vì bình hở nên một phần khí thoát ra ngoài, phần còn lại có nhiệt độ  $37^{^{\\circ}}C$  còn áp suất vẫn như cũ. Coi thể tích của bình không thay đổi, khí hiđrô trên là khí lí tưởng và có khối lượng  $molM=2 g/mol$ . Khối lượng khí hidro đã thoát ra ngoài gần giá trị nào sau đây nhất?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng tuân theo $pV=\\dfrac{m}{M}RT$. Bình có thể tích cố định, áp suất giữ nguyên, nên khối lượng khí còn lại $m=\\dfrac{pVM}{RT}$ chỉ phụ thuộc nhiệt độ; khí thoát ra là hiệu hai khối lượng.</p><p class=\"text-base leading-relaxed my-2\">$m_1=\\dfrac{10^5\\cdot 0{,}2\\cdot 2\\cdot 10^{-3}}{8{,}31\\cdot 300}\\approx 16{,}04\\cdot 10^{-3}\\ \\text{kg}=16{,}04\\ \\text{g}$ (tại $T_1=300$ K).</p><p class=\"text-base leading-relaxed my-2\">$m_2=\\dfrac{10^5\\cdot 0{,}2\\cdot 2\\cdot 10^{-3}}{8{,}31\\cdot 310}\\approx 15{,}53\\ \\text{g}$ (tại $T_2=310$ K).</p><p class=\"text-base leading-relaxed my-2\">$\\Delta m=m_1-m_2\\approx 0{,}518\\ \\text{g}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>B (51,8 g) và C (5,17 g) lớn hơn đáp án đúng đúng 100 lần và 10 lần; mà khối lượng khí ban đầu chỉ 16,04 g nên 51,8 g là không thể (khí thoát ra không thể nhiều hơn lượng khí có sẵn).<br>D (0,41 g) không khớp phép trừ $16{,}04-15{,}53=0{,}518$ g.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673228,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 3,
+   "options": [
+    "$28 g/mol$ .",
+    "$44 g/mol$ .",
+    "$2 g/mol$ .",
+    "$32 g/mol$ ."
+   ],
+   "question": "Một bình có dung tích 5 lít chứa  $12,8 g$  một chất khí lí tưởng, khi nhiệt độ khí trong bình là  $27^{^{\\circ}}C$  thì gây ra áp suất 200 kPa . Khối lượng mol của khí này gần giá trị nào sau đây nhất?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình Clapeyron–Mendeleev $pV=\\dfrac{m}{M}RT$ (nhiệt độ tính theo Kelvin) để suy ra khối lượng mol $M=\\dfrac{mRT}{pV}$.</p><p class=\"text-base leading-relaxed my-2\">$M=\\dfrac{12{,}8\\cdot 8{,}31\\cdot 300}{200\\cdot 10^3\\cdot 5\\cdot 10^{-3}}\\approx 31{,}9\\ \\text{g/mol}\\approx 32\\ \\text{g/mol}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì:<br>A (28 g/mol): với 12,8 g khí này thì $p=\\dfrac{mRT}{MV}\\approx 228$ kPa, không bằng 200 kPa.<br>B (44 g/mol): khi đó $p\\approx 145$ kPa, không bằng 200 kPa.<br>C (2 g/mol): khi đó $p\\approx 3190$ kPa, quá lớn so với 200 kPa.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673256,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Một bình kín chứa 1 mol nitrogen, áp suất khí là  $10^5 Pa$ , ở nhiệt độ  $27^{^{\\circ}}C$ . Biết hằng số khí lí tưởng là  $R=8,31( J/mol.K)$ ; Hằng số Boltzmann  $k=1,38\\cdot 10^{−23}( J/K)$ .",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Công thức liên hệ giữa áp suất P , thể tích V , số mol n và nhiệt độ T của khối khí là  $PV=nRT$ .",
+     "answer": true
+    },
+    {
+     "text": "Nung bình đến khi áp suất khí bằng  $4\\cdot 10^5 Pa$ . Nhiệt độ của khối khí khi đó là  $927^{^{\\circ}}C$ .",
+     "answer": true
+    },
+    {
+     "text": "Động năng trung bình của phân tử khí ở nhiệt độ  $27^{^{\\circ}}C$  bằng  $6,21\\cdot 10^{−23} J$ .",
+     "answer": false
+    },
+    {
+     "text": "Giả sử một lượng khí thoát ra ngoài nên áp suất khí trong bình giảm còn  $1,5.10^5 Pa$ , nhiệt độ khí lúc này là  $327^{^{\\circ}}C$ . Lượng khí đã thoát ra ngoài có số mol là  $0,75 mol$ .",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Phương trình Clapeyron – Mendeleev: $PV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Bình kín nên đẳng tích: $\\frac{10^5}{300}=\\frac{4\\cdot 10^5}{T}$ nên $T=1200\\ K=927^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $W_d=\\frac{3}{2}kT=\\frac{3}{2}\\cdot 1{,}38\\cdot 10^{-23}\\cdot 300\\approx 6{,}21\\cdot 10^{-21}\\ J$ chứ không phải $6{,}21\\cdot 10^{-23}\\ J$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Cùng $V$: $\\frac{p_2}{p_1}=\\frac{n_2T_2}{n_1T_1}$ nên $n_2=\\frac{1{,}5\\cdot 300}{1\\cdot 600}=0{,}75\\ mol$; khí thoát ra là $1-0{,}75=0{,}25\\ mol$ chứ không phải $0{,}75\\ mol$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673393,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Một bình khí hyđrogen nén có dung tích 30 lít, ở áp suất 4,5 atm và nhiệt độ 27 °C. Người ta mở khóa của bình này để bơm khí hyđrogen vào những quả bóng bay có thể tích 4,2 lít (khi căng phồng đầy đủ). Khí hyđrogen trong các quả bóng bay có áp suất 1,01 atm và nhiệt độ 27 °C. Cho rằng nhiệt độ của khí hyđrogen trong bình thay đổi không đáng kể sau các lần bơm.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khối lượng khí hyđrogen có trong bình lúc ban đầu xấp xỉ 10,98 g.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng khí hyđrogen còn lại trong bình sau khi bơm 6 quả bóng bay xấp xỉ 8,25 g.",
+     "answer": false
+    },
+    {
+     "text": "Áp suất của khí hyđrogen trong bình sau khi bơm 10 quả bóng bay xấp xỉ 2,8 atm.",
+     "answer": false
+    },
+    {
+     "text": "Có thể bơm tối đa 31 quả bóng bay.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kiến thức chung: phương trình Clapeyron – Mendeleev $pV=\\frac{m}{M}RT$ với $R=0{,}082$ atm.lít/(mol.K), $T=27+273=300$ K, $M_{H_2}=2$ g/mol.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $m_0=\\frac{pVM}{RT}=\\frac{4{,}5\\cdot30\\cdot2}{0{,}082\\cdot300}\\approx10{,}98$ g.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Khối lượng khí trong một quả bóng $m'=\\frac{1{,}01\\cdot4{,}2\\cdot2}{0{,}082\\cdot300}\\approx0{,}345$ g; sau 6 quả còn $10{,}98-6\\cdot0{,}345\\approx8{,}91$ g, chứ không phải 8,25 g.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Sau 10 quả còn $10{,}98-10\\cdot0{,}345\\approx7{,}53$ g, tức $n\\approx3{,}76$ mol, áp suất $p=\\frac{nRT}{V}=\\frac{3{,}763\\cdot0{,}082\\cdot300}{30}\\approx3{,}09$ atm, chứ không phải 2,8 atm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ngừng bơm được khi áp suất trong bình giảm đến 1,01 atm, lúc đó còn $m_2=\\frac{1{,}01\\cdot30\\cdot2}{0{,}082\\cdot300}\\approx2{,}46$ g; số bóng tối đa $\\frac{10{,}98-2{,}46}{0{,}345}\\approx24{,}7$, tức bơm được tối đa 24 quả bóng, chứ không phải 31 quả.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673537,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "0,58",
+   "question": "Một người mỗi nhịp thở hít vào 0,50 lít không khí ở áp suất  $10^5 Pa$  và nhiệt độ  $27^{^{\\circ}}C$ . Biết khối lượng mol của không khí là  $29 g/mol$ . Mỗi nhịp thở người này hít vào khối lượng không khí là bao nhiêu gam? (làm tròn kết quả đến chữ số hàng phần trăm).",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi không khí là khí lí tưởng: $pV=\\dfrac{m}{M}RT$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=\\dfrac{pVM}{RT}$.</p><p class=\"text-base leading-relaxed my-2\">$V=0{,}5\\ l=0{,}5.10^{-3}\\ m^3$; $T=27+273=300\\ K$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{10^5.0{,}5.10^{-3}.29}{8{,}31.300}\\approx 0{,}58\\ g$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,58 g.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673609,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Cho 1 mol khí lí tưởng thực hiện quá trình biến đổi từ trạng thái (1) đến trạng thái (2) có đồ thị như hình vẽ, hai đường cong là hai đường đẳng nhiệt ứng với nhiệt độ $T_1$ và T2 . Biết ở điều kiện tiêu chuẩn 0 °C và 1 atm, khối khí có thể tích 22,4 lít. Lấy 1 atm = 101325 Pa.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047196561-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Mối liên hệ giữa các thông số trạng thái khí ở trạng thái (1) và (2) là  $\\frac{p_1T_1}{V_1}=\\frac{p_2T_2}{V_2}$",
+     "answer": false
+    },
+    {
+     "text": "Hằng số khí lí tưởng được xác định bởi biểu thức:  $R=\\frac{PV}{nT}$",
+     "answer": true
+    },
+    {
+     "text": "Giá trị của R là 8,31 J/mol.K.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ  $T_2=\\frac{4}{3}T_1$",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) sai</p><p class=\"text-base leading-relaxed my-2\">Theo phương trình trạng thái khí lí tưởng, ta có:  $\\frac{p_1V_1}{T_1}=\\frac{p_2V_2}{T_2}$</p><p class=\"text-base leading-relaxed my-2\">b) đúng</p><p class=\"text-base leading-relaxed my-2\">Theo phương trình Clapeyron ta có:  $pV=nRT$</p><p class=\"text-base leading-relaxed my-2\">Suy ra, hằng số khí lí tưởng  $R=\\frac{pV}{nT}$</p><p class=\"text-base leading-relaxed my-2\">c) đúng</p><p class=\"text-base leading-relaxed my-2\">Ở điều kiện tiêu chuẩn, ta có:  $R=\\frac{pV}{nT}=\\frac{101325.22,4.10^{−3}}{1.273}\\approx 8,31 J/mol.K$</p><p class=\"text-base leading-relaxed my-2\">d) sai</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $\\frac{p_1V_1}{T_1}=\\frac{p_2V_2}{T_2}\\Leftrightarrow \\frac{p_1V_1}{T_1}=\\frac{\\frac{3}{4}p_1.\\frac{5}{4}V_1}{T_2}\\Rightarrow T_2=\\frac{15}{8}T_1$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673722,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791047230494-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />\tTúi khí xe ô tô là một phần của hệ thống an toàn được thiết kế để bảo vệ người lái và hành khách trong trường hợp va chạm vượt ngưỡng nguy hiểm. Cấu tạo túi khí ô tô Hình 2.2 được xây dựng từ ba thành phần chính: hệ thống cảm biến, bộ phận kích nổ và túi khí (được làm từ sợi tổng hợp, co giãn tốt, chịu lực cao, chống nhiệt và chống cháy tốt). Khi có sự va chạm xảy ra, những tín hiệu từ hệ thống cảm biến được truyền tới bộ điều khiển túi khí. Bộ phận kích nổ sẽ tạo ra một lượng lớn khí  $N_2$  để làm phồng túi khí nhanh chóng, bảo vệ an toàn cho người ngồi trên xe, đồng thời khí bên trong túi cũng xì hơi nhanh qua các lỗ thoát khí để tránh gây áp lực lên cơ thể.<br>Một túi khí tiêu chuẩn có thể tích xấp xỉ 60 lít khi được bơm căng ở  $25^{^{\\circ}}C$  và chịu được áp suất tối đa lên đến  $5psi(1psi\\approx 6894,8 Pa)$ .",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Khi xảy ra va chạm, hệ thống túi khí sẽ phồng lên rất nhanh để tạo thành đệm hơi giúp làm giảm chấn thương cho người ngồi trong xe.",
+     "answer": true
+    },
+    {
+     "text": "Áp suất tối đa mà túi khí tiêu chuẩn chịu được có giá trị xấp xỉ 34474 Pa .",
+     "answer": true
+    },
+    {
+     "text": "Cần sản  $sinh0,5 mol$  khí  $N_2$  để bơm căng túi khí này đến áp suất 5 psi ở nhiệt độ  $25^{^{\\circ}}C$ .",
+     "answer": false
+    },
+    {
+     "text": "Để bơm túi khí trên đến áp suất 3 psi ở nhiệt độ  $27^{^{\\circ}}C$  cần tạo ra 13,9 gam khí  $N_2$ . Biết khối lượng mol của khí  $N_2$  là  $28 g/mol$ .",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Khi va chạm mạnh, hệ thống cảm biến kích hoạt bộ phận kích nổ tạo khí nhanh chóng làm túi khí phồng lên gần như tức thời để tạo đệm hơi bảo vệ người ngồi trong xe.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Công thức: đổi đơn vị p = 5 psi × 6894,8 Pa/psi. Thay số: p = 5×6894,8 = 34474 Pa.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công thức: n = pV/(RT). Thay số: n = 34474×60×10⁻³/[8,31×(25+273)] ≈ 0,835 mol, không phải 0,5 mol như đề nêu.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Công thức: n = pV/(RT), m = n.M. Thay số: p = 3×6894,8 Pa; n = 3×6894,8×60×10⁻³/[8,31×(27+273)] ≈ 0,4978 mol; m = 0,4978×28 ≈ 13,94 g, xấp xỉ 13,9 g như đề nêu.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673791,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 3,
+   "options": [
+    "$\\frac{p}{V}=nRT$ .",
+    "$\\frac{V}{T}=npR$ .",
+    "$\\frac{np}{V}=RT.$",
+    "$pV=nRT.$"
+   ],
+   "question": "Gọi p, V, T lần lượt là các thông số trạng thái áp suất, thể tích và nhiệt độ tuyệt đối của một khối khí lí tưởng, n là số mol khí và R là hằng số khí lí tưởng. Phương trình Clapeyron được biểu diễn dưới dạng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron – Mendeleev cho $n$ mol khí lí tưởng liên hệ ba thông số trạng thái $p,V,T$: tích $pV$ tỉ lệ với $nT$.</p><p class=\"text-base leading-relaxed my-2\">$pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A ($p/V=nRT$), B ($V/T=npR$) và C ($np/V=RT$) đều cho $p$ tăng khi $V$ tăng (ở $T$ không đổi), trái định luật Boyle ($pV$ không đổi nên $p$ giảm khi $V$ tăng).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673903,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
+   "options": [
+    "$\\frac{nT}{pV}.$",
+    "$\\frac{pV}{T}.$",
+    "$\\frac{pV}{nT}.$",
+    "$\\frac{npV}{T}.$"
+   ],
+   "question": "Một khối khí lý tưởng xác định chứa  $n$  mol khí trong bình có thể tích  $V,$  áp suất  $p$  và nhiệt độ tuyệt đối  $T.$  Hằng số khí lý tưởng R có giá trị bằng với",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lý tưởng (Clapeyron–Mendeleev): $pV = nRT$, trong đó $p$ là áp suất (Pa), $V$ là thể tích (m³), $n$ là số mol (mol), $T$ là nhiệt độ tuyệt đối (K), $R$ là hằng số khí lý tưởng.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ Từ $pV = nRT$, suy ra $R = \\dfrac{pV}{nT}$.</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu các phương án, đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673949,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
+   "options": [
+    "$n=\\frac{pV}{RT}\\left(mol\\right).$",
+    "$n=\\frac{pV.10^3}{RT}\\left(mol\\right).$",
+    "$n=\\frac{pV}{10^3.RT}\\left(mol\\right).$",
+    "$n=\\frac{pV}{RT}\\left(kmol\\right).$"
+   ],
+   "question": "Số mol n (mol) ban đầu của lượng khí chứa trong bình được xác định bằng biểu thức nào sau đây?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ban đầu, ta có:  $pV.{10}^{-3}=nRT$    $n=\\frac{pV.{10}^{-3}}{RT}=\\frac{pV}{{10}^3.RT}$  (mol)=  $\\frac{pV.{10}^{-6}}{RT}$  (kmol).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673977,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
+   "options": [
+    "$\\frac{p_1}{T_1}=\\frac{p_2}{T_2}.$",
+    "$\\frac{p_1}{T_2}=\\frac{p_2}{T_1}.$",
+    "$\\frac{p_1}{n_1.T_1}=\\frac{p_2}{n_2.T_2}.$",
+    "$\\frac{p_1}{n_1.T_2}=\\frac{p_2}{n_2.T_1}.$"
+   ],
+   "question": "Một khối khí lí tưởng xác định có áp suất  $p_1,$  nhiệt độ tuyệt đối  $T_1,$  số mol  $n_1$  được chứa trong một bình kín có van xả khí. Sau khi mở van xả bớt một phần khí ra ngoài, khối khí còn lại trong bình có áp suất  $p_2,$  nhiệt độ tuyệt đối  $T_2,$  số mol  $n_2.$  Biết thể tích V của bình không thay đổi. Biểu thức nào sau đây là đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí lí tưởng thoả phương trình Clapeyron–Mendeleev $pV=nRT$; thể tích bình không đổi nên $V$ giống nhau ở hai trạng thái.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{p_1}{n_1T_1}=\\dfrac{R}{V}=\\dfrac{p_2}{n_2T_2}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B cần số mol không đổi ($n_1=n_2$) mới dùng được, nhưng đã xả bớt khí nên $n_2\\lt n_1$; B còn chéo nhiệt độ $T_1$, $T_2$ nên không suy ra được từ $p\\,V=nRT$. D chéo nhiệt độ ($n_1T_2$ với $n_2T_1$), không khớp với $\\dfrac{p}{nT}=\\dfrac{R}{V}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 674005,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 0,
+   "options": [
+    "p = 1,013.10<sup>5</sup> Pa",
+    "V = n.11,4 lít",
+    "T = 270 K",
+    "V = 22,4 m<sup>3</sup>"
+   ],
+   "question": "Tại điều kiện tiêu chuẩn, một lượng khí có số mol n luôn có áp suất, nhiệt độ, thể tích bằng:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điều kiện tiêu chuẩn: áp suất 1 atm $=1{,}013\\cdot10^{5}$ Pa, nhiệt độ 273 K (0 °C); khi đó 1 mol khí chiếm 22,4 lít nên $n$ mol chiếm $V=22{,}4n$ lít.</p><p class=\"text-base leading-relaxed my-2\">B sai vì thể tích mol là 22,4 lít, không phải 11,4 lít. C sai vì nhiệt độ là 273 K, không phải 270 K. D sai vì thể tích là $22{,}4n$ lít (không phải 22,4 m<sup>3</sup>) và phụ thuộc $n$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735825,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "22,4",
+   "question": "Ở điều kiện tiêu chuẩn ($0\\ ^\\circ\\text{C}$, 1 atm), 1 mol khí chiếm bao nhiêu lít? (đáp số, dấu phẩy)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron–Mendeleev: $pV = nRT$, suy ra $V = \\dfrac{nRT}{p}$.</p><p class=\"text-base leading-relaxed my-2\">Điều kiện tiêu chuẩn: $T = 273$ K, $p = 101\\,325$ Pa, $n = 1$ mol.</p><p class=\"text-base leading-relaxed my-2\">$V = \\dfrac{1 \\cdot 8{,}314 \\cdot 273}{101\\,325} \\approx 0{,}0224\\ \\text{m}^3 = 22{,}4$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $22{,}4$ lít.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735829,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 0,
+   "options": [
+    "$8{,}31\\ \\text{J/(mol·K)}$",
+    "$22{,}4\\ \\text{J/(mol·K)}$",
+    "$1{,}38\\cdot10^{-23}\\ \\text{J/K}$",
+    "$8{,}31\\ \\text{Pa·m}^3$"
+   ],
+   "question": "Trong phương trình $pV=nRT$, hằng số khí $R$ bằng:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $pV=nRT$ với $p$ (Pa), $V$ ($\\text{m}^3$), $n$ (mol), $T$ (K), hằng số khí là $R=8{,}31\\ \\text{J/(mol·K)}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $22{,}4$ là thể tích một mol khí ở điều kiện tiêu chuẩn (lít/mol), không có đơn vị J/(mol·K). $1{,}38\\cdot10^{-23}\\ \\text{J/K}$ là hằng số Boltzmann $k$ (cho một phân tử). $8{,}31\\ \\text{Pa·m}^3$ có giá trị đúng nhưng đơn vị Pa·m³ $=\\text{J}$ (thiếu chia cho mol·K).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735830,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
+   "options": [
+    "$\\dfrac{RT}{pV}$",
+    "$pVRT$",
+    "$\\dfrac{pV}{RT}$",
+    "$\\dfrac{pR}{VT}$"
+   ],
+   "question": "Từ $pV=nRT$ suy ra số mol khí $n$ bằng:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lí tưởng: $pV = nRT$, trong đó $p$ là áp suất, $V$ là thể tích, $n$ là số mol, $R$ là hằng số khí và $T$ là nhiệt độ tuyệt đối.</p><p class=\"text-base leading-relaxed my-2\">Để tách $n$ về một vế, chia cả hai vế cho $RT$ (khác 0):</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow n = \\dfrac{pV}{RT}$</p><p class=\"text-base leading-relaxed my-2\">Vậy đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735832,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Nhận định nào sau đây về phương trình $pV=nRT$ là đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Số mol tính theo $n=m/M$ với $m$ là khối lượng khí, $M$ là khối lượng mol.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số $R=8{,}31\\ \\text{J/(mol·K)}$.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số $pV/T$ của một lượng khí bằng $nR$.",
+     "answer": true
+    },
+    {
+     "text": "Hằng số $pV/T$ chỉ phụ thuộc thể tích bình, không phụ thuộc lượng khí.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái khí lí tưởng: $pV=nRT$, với $p$ là áp suất (Pa), $V$ là thể tích (m³), $n$ là số mol khí, $T$ là nhiệt độ tuyệt đối (K), $R$ là hằng số khí.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Số mol: $n=\\dfrac{m}{M}$, với $m$ là khối lượng khí (g hoặc kg) và $M$ là khối lượng mol (g/mol hoặc kg/mol) tương ứng.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Hằng số khí lí tưởng: $R=8{,}31\\ \\text{J/(mol·K)}$ (làm tròn từ $8{,}314$).</p><p class=\"text-base leading-relaxed my-2\"><b>c) Đúng.</b> Từ $pV=nRT$ suy ra $\\dfrac{pV}{T}=nR$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Sai.</b> Vì $\\dfrac{pV}{T}=nR$ nên giá trị này tỉ lệ với số mol $n$, tức phụ thuộc lượng khí. Nó không chỉ phụ thuộc thể tích bình. Với cùng bình và cùng $p/T$, lượng khí khác nhau cho giá trị $pV/T$ khác nhau.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1475900,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 1,
+   "options": [
+    "giảm  $75\\%$ .",
+    "giảm  $25\\%$ .",
+    "không đổi.",
+    "tăng  $25\\%$ ."
+   ],
+   "question": "Một lượng khí có áp suất lớn được chứa trong bình có thể tích không đổi. Nếu có  $50\\%$  khối lượng khí ra khỏi bình và nhiệt độ tuyệt đối của bình tăng thêm  $50\\%$  thì áp suất khí trong bình sẽ",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Sử dụng công thức:  $pV=\\frac{m}{\\mu }.T.T$</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Theo đề bài ta có:  $\\left\\{\\begin{aligned}p_1V_1=\\frac{m_1}{\\mu }.R_1.T_1</p><p class=\"text-base leading-relaxed my-2\">p_2V_2=\\frac{m_2}{\\mu }.R_2.T_2\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">Và  $\\left\\{\\begin{aligned}V_2=V_1</p><p class=\"text-base leading-relaxed my-2\">m_2=\\frac{1}{2}m_1</p><p class=\"text-base leading-relaxed my-2\">T_2=T_1+\\frac{T_1}{2}=\\frac{3T_1}{2}\\end{aligned}\\right.$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\frac{p_1V_1}{p_2V_2}=\\frac{m_1T_1}{\\frac{m_1}{2}.\\frac{3T_1}{2}}=\\frac{4}{3}\\Rightarrow \\frac{p_1}{p_2}=\\frac{4}{3}\\Rightarrow p_2=0,75p_1$</p><p class=\"text-base leading-relaxed my-2\">Áp suất trong bình giảm 25%</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1476130,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "question": "Một nhóm học sinh tiến hành làm thí nghiệm đo số mol của một lượng khí không đổi, bằng cách khảo sát mối quan hệ giữa áp suất p và nhiệt độ T . Trong thí nghiệm, các em sử dụng: một bình kín có dung tích  V = 7 l chứa khí; nhiệt kế; áp kế. Các bạn học sinh tiến hành tăng từ từ nhiệt độ của khí và ghi lại số liệu áp suất tương ứng. Từ số liệu ghi được, nhóm học sinh vẽ đồ thị mô tả sự phụ thuộc của áp suất vào nhiệt độ (Hình 2). Mỗi giá trị áp suất ứng với một giá trị nhiệt độ, được biểu diễn bằng một điểm nằm trong ô chữ nhật, kích thước ô chữ nhật cho biết sai số khi đo nhiệt độ là ΔT , sai số khi đo áp suất là Δp.<br>Hình 1<br>Hình 2<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045591029-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/cat-1791045591553-hinh-9.webp\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Sai số khi đo nhiệt độ là ΔT = ± 10 K.",
+     "answer": true
+    },
+    {
+     "text": "Sai số khi đo áp suất là Δp = ± 4.10<sup>4</sup> Pa.",
+     "answer": false
+    },
+    {
+     "text": "Áp suất p phụ thuộc vào nhiệt độ T theo biểu thức  $p=\\frac{nR}{T}V$ , với R là hằng số khí, n là số mol khí.",
+     "answer": false
+    },
+    {
+     "text": "Số mol khí đo được xấp xỉ bằng 0,32 mol.",
+     "answer": false
+    }
+   ],
+   "explanation": "a) đúng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045591836-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhìn trên trục nhiệt độ 1 ô sai số có giá trị là 20K<br>Quy ước lấy 1 nửa ô sai số là 2∆t:  $2\\Delta T=20\\Rightarrow \\Delta T=10K$<br>b) sai<br>$\\Delta p=\\pm 0,2.\\left(10^5Pa\\right)$<br>c) sai<br>$pV=nRT$<br>d) sai<br>$n=\\frac{pV}{RT}=\\frac{2.10^5.7.10^{−3}}{8,31.300}=0,56\\left(mol\\right)$",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1477892,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 1,
+   "options": [
+    "Nhiệt độ tuyệt đối T tính bằng °C.",
+    "Áp suất p tính bằng N/m<sup>2</sup>.",
+    "Số mol n tính bằng gam.",
+    "Thể tích V tính bằng lít."
+   ],
+   "question": "Trong phương trình trạng thái khí lý tưởng pV = nRT, với R = 8,31 J/(mol.K). Nhận xét nào sau đây là đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $R = 8{,}31\\ \\text{J/(mol.K)}$, các đại lượng trong $pV = nRT$ phải dùng đơn vị SI tương ứng.</p><p class=\"text-base leading-relaxed my-2\">B đúng: áp suất tính bằng pascal, $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A. Nhiệt độ trong phương trình là nhiệt độ tuyệt đối, đo bằng kelvin (K), không phải °C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C. $n$ là số mol, đo bằng mol; gam là đơn vị của khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì D. Thể tích phải đo bằng $\\text{m}^3$; dùng lít thì phải đổi $1\\ \\text{lít} = 10^{-3}\\ \\text{m}^3$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478700,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "361",
+   "question": "Một mol khí Helium chứa trong cylinder đậy kín bởi piston nhẹ, khí biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị bên dưới. Biết V<sub>1</sub> = 2V<sub>2</sub> = 20 dm<sup>3</sup>, p<sub>1</sub> = 1,5.10<sup>5</sup> Pa, p<sub>2</sub> = 3,0.10<sup>5</sup> Pa. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259883722-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Nhiệt độ tại trạng thái (1) bằng bao nhiêu Kelvin? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron cho 1 mol khí ở trạng thái (1): $p_1V_1 = nRT_1$.</p><p class=\"text-base leading-relaxed my-2\">$T_1 = \\dfrac{p_1V_1}{nR} = \\dfrac{1{,}5\\cdot 10^5\\cdot 20\\cdot 10^{-3}}{1\\cdot 8{,}31} \\approx 361\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 361 K.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478822,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 2,
+   "options": [
+    "$n.k$  (với k là hằng số boltzmann).",
+    "$n.N_A$  (với  $N_A$ là hằng số avogadro).",
+    "$n.R$  (với R là hằng số khí lí tưởng).",
+    "$\\frac{n}{N_A}$  (với  $N_A$ là hằng số avogadro)."
+   ],
+   "question": "Gọi p, V, T và n lần lượt là áp suất, thể tích, nhiệt độ tuyệt đối và số mol của một lượng khí lí tưởng xác định. Giá trị của tỉ số  $\\frac{pV}{T}$ bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình trạng thái của khí lí tưởng (Clapeyron–Mendeleev): $pV = nRT$, trong đó $R$ là hằng số khí lí tưởng, $n$ là số mol khí.</p><p class=\"text-base leading-relaxed my-2\">Chia hai vế cho $T$ (với $T$ là nhiệt độ tuyệt đối, $T \\gt 0$):</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{pV}{T} = nR$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: tỉ số $\\dfrac{pV}{T}$ bằng $n.R$, đáp án <strong>C</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478982,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "22,9",
+   "question": "Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen (O2) và loại bỏ Carbon dioxide (CO2) để hàm lượng O2 và CO2 không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 565 lít O2 và thải ra 465 lít CO2 ở áp suất 1,01.10<sup>5</sup> Pa và nhiệt độ 27,0°C, khối lượng mol của CO2 là 44,0 (g/mol)<br>Trung bình trong mỗi ngày một thuyền viên trên tàu tiêu thụ bao nhiêu mol khí O2 (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương trình Clapeyron – Mendeleev: $pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">$T=27+273=300$ K; $V=565$ lít $=565.10^{-3}$ m$^3$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\frac{pV}{RT}=\\frac{1{,}01.10^5.565.10^{-3}}{8{,}31.300}\\approx 22{,}89$ mol.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 22,9 mol.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478983,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "31,4",
+   "question": "Trong môi trường kín như tàu ngầm, người ta bổ sung Oxygen (O2) và loại bỏ Carbon dioxide (CO2) để hàm lượng O2 và CO2 không đổi. Biết rằng trung bình mỗi ngày, mỗi thuyền viên tiêu thụ 565 lít O2 và thải ra 465 lít CO2 ở áp suất 1,01.10<sup>5</sup> Pa và nhiệt độ 27,0°C, khối lượng mol của CO2 là 44,0 (g/mol)<br>Để loại bỏ CO2, người ta sử dụng hệ thống lọc chứa hóa chất chuyên dụng. Biết rằng mỗi kilôgam hóa chất có khả năng hấp thụ tối đa 15 mol CO2. Trong một ngày, khối lượng hóa chất tối thiểu cần để xử lý toàn bộ lượng CO2 do 25 thuyền viên thải ra là bao nhiêu kilôgam (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số mol CO$_2$ mỗi thuyền viên thải ra mỗi ngày: $n_1=\\frac{pV}{RT}=\\frac{1{,}01.10^5.465.10^{-3}}{8{,}31.300}\\approx 18{,}84$ mol.</p><p class=\"text-base leading-relaxed my-2\">Với 25 người: $n=25.18{,}84\\approx 470{,}9$ mol.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng hóa chất tối thiểu: $m=\\frac{n}{15}=\\frac{470{,}9}{15}\\approx 31{,}4$ kg.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 31,4 kg.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479812,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "2,51",
+   "question": "Khi trời lạnh cơ thể chúng ta dễ mất nhiệt lượng vào môi trường dẫn đến các hệ quả như cơ thể bị run rẩy, kiệt sức. Một người thể dục buổi sáng và hít thở sâu sau bài tập chạy và bắt đầu cảm thấy kiệt sức sau khi tiêu hao năng lượng khoảng  $9.10^5 J$ . Biết rằng nhiệt độ của không khí bên trong phổi luôn được duy trì ở  $37^∘C$  trong suốt quá trình, áp suất không khí ở bên ngoài và trong phổi luôn bằng 101325 Pa. Không khí được xem như khí lí tưởng với khối lượng mol là  $29 g/mol$ .<br>Ban đầu, thể tích phổi của người này là 2,8 lít và sau khi hít vào thì thể tích phổi là 5 lít. Khối lượng không khí đi vào phổi trong quá trình hít vào bằng bao nhiêu gam? (Làm tròn kết quả đến chữ số hàng phần trăm).",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phương pháp:</p><p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình Clapeyron:  $pV=nRT=\\frac{m}{M}RT$</p><p class=\"text-base leading-relaxed my-2\">Cách giải:</p><p class=\"text-base leading-relaxed my-2\">Ta có:  $pV=nRT=\\frac{m}{M}RT$</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}\\Rightarrow \\Delta m=\\frac{Mp\\left(V_2−V_1\\right)}{R_1}=\\frac{29.101325.\\left(5−2,8\\right).10^{−3}}{8,31.\\left(37+273\\right)}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\Delta m\\approx 2,51\\left(kg\\right)$</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1479960,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": 0,
+   "options": [
+    "2 696 g.",
+    "2 962 g.",
+    "1 348 g.",
+    "1 481 g."
+   ],
+   "question": "Một bình chứa khí oxygen sử dụng trong y tế có thể tích 14 lít, áp suất 15.10<sup>6</sup> Pa và ở nhiệt độ 27 °C. Biết khối lượng phân tử oxygen là 32 amu; áp suất khí quyển là 10<sup>5</sup> Pa.<br>Khối lượng khí oxygen có trong bình oxygen đó xấp xỉ bằng",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biết $p$, $V$, $T$ của khí lí tưởng nên dùng phương trình Clapeyron với $M = 32$ g/mol (phân tử O₂): $pV = \\dfrac{m}{M}RT$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m = \\dfrac{pVM}{RT} = \\dfrac{15\\cdot10^{6}\\cdot 14\\cdot10^{-3}\\cdot 32}{8,31\\cdot 300} \\approx 2696$ g.</p><p class=\"text-base leading-relaxed my-2\">C (1348 g) sai vì lấy $M = 16$ g/mol của nguyên tử O thay cho phân tử O₂.</p><p class=\"text-base leading-relaxed my-2\">B (2962 g) sai vì lấy $T = 273$ K, quên cộng 27 °C.</p><p class=\"text-base leading-relaxed my-2\">D (1481 g) sai vì mắc cả hai lỗi trên.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480331,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "3,17",
+   "question": "Quá trình và nguyên lí hoạt động của máy đo huyết áp mô tả như hình vẽ. Khi đo huyết áp, người ta thực hiện các thao tác sau: (1) bơm không khí vào túi khí sao cho áp suất khí ép lên động mạch, ngắt hoàn toàn sự lưu thông của động mạch; (2) xả van khí để áp suất khí giảm, khi bắt đầu nghe được nhịp đập là lúc số chỉ của đồng hồ bằng huyết áp tâm thu (huyết áp lớn nhất); (3) tiếp tục xả khí đến khi bắt đầu không nghe được nhịp đập nữa là lúc số chỉ của đồng hồ bằng huyết áp tâm trương (huyết áp nhỏ nhất). Lưu ý rằng: số chỉ của đồng hồ là phần áp suất khí tăng thêm so với áp suất khí quyển. Một người được đo huyết áp và thu được huyết áp tâm thu và huyết áp tâm trương lần lượt là 135 mmHg và 76 mmHg. Biết rằng trong cả quá trình đo, nhiệt độ khí trong túi không đổi bằng 27 °C, áp suất khí quyển là 760 mmHg, 1 mmHg = 133,3 Pa, thời điểm đọc huyết áp tâm thu, thể khí là 110 ml.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045717128-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>Số phân tử khí có trong túi khí tại thời điểm đọc huyết áp tâm thu là x.1021 hạt. Giá trị của x là bao nhiêu (kết quả làm tròn đến phần trăm)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Áp dụng phương trình C-M:</p><p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}p_1V_1=\\frac{N_1}{N_A}RT\\Rightarrow N_1=\\frac{p_1V_1N_A}{RT}=\\frac{\\left(135+760\\right).133,3.110.10^{−6}.6,02.10^{23}}{8,31.\\left(27+273\\right)}\\approx 3,17.10^{21}$</p><p class=\"text-base leading-relaxed my-2\"></p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480414,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "115",
+   "question": "Một bình chứa khí oxygen (O<sub>2</sub>) được sử dụng trong y tế có thể tích 14 lít, nhiệt độ 30 °C và áp suất 15.10<sup>6</sup> Pa.<br>Bình khí oxygen trên được sử dụng cho một bệnh nhân. Người bệnh cần được cung cấp khí oxygen với tốc độ cần thiết là 0,011 mol/phút. Khi áp suất khí oxygen trong bình giảm còn 1,38.10<sup>6</sup> Pa thì không đạt yêu cầu cho bệnh nhân nên phải thay bình. Coi rằng trong quá trình sử dụng, nhiệt độ của bình không đổi. Nếu bệnh nhân này sử dụng bình oxygen liên tục với tốc độ cần thiết thì thời gian từ lúc bắt đầu sử dụng đến khi phải thay bình là bao nhiêu giờ (kết quả làm tròn đến chữ số hàng đơn vị)?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045759332-hinh-8.jpg\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ không đổi nên số mol khí đã dùng tính từ độ giảm áp suất theo phương trình Clapeyron: $\\Delta n = \\dfrac{(p_1 - p_2)V}{RT} = \\dfrac{(15 - 1,38)\\cdot10^{6}\\cdot 14\\cdot10^{-3}}{8,31\\cdot 303} \\approx 75,7$ mol.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = \\dfrac{\\Delta n}{0,011} = \\dfrac{75,7}{0,011} \\approx 6884$ phút $\\approx 114,7$ giờ $\\approx 115$ giờ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 115 giờ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480415,
+  "chu_de": "Phương trình Clapeyron – Mendeleev",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Phương trình Clapeyron – Mendeleev",
+   "answer": "83,4",
+   "question": "Một bình chứa khí oxygen (O<sub>2</sub>) được sử dụng trong y tế có thể tích 14 lít, nhiệt độ 30 °C và áp suất 15.10<sup>6</sup> Pa.<br>Số mol oxygen trong bình là bao nhiêu mol (kết quả làm tròn đến chữ số hàng phần mười)?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khí trong bình coi là khí lí tưởng nên dùng phương trình Clapeyron: $pV=nRT$.</p><p class=\"text-base leading-relaxed my-2\">Đổi: $V=14\\ \\text{lít}=14\\cdot 10^{-3}\\ \\text{m}^3$; $T=30+273=303\\ \\text{K}$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{pV}{RT}=\\dfrac{15\\cdot 10^{6}\\cdot 14\\cdot 10^{-3}}{8,31\\cdot 303}\\approx 83,4\\ \\text{mol}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 83,4 mol.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

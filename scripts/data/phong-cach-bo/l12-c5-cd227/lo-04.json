@@ -1,0 +1,645 @@
+[
+ {
+  "id": 670004,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "9,6",
+   "question": "Một nhà máy điện hạt nhân có công suất phát điện là 1120 MW với hiệu suất 30%. Năng lượng phân hạch trung bình của một hạt nhân  ${}_{92}^{235}U$  tỏa ra là 200 MeV. Khối lượng mol của  ${}_{92}^{235}U$  là 235 g/mol. Biết 1 eV = 1,60.10<sup>−19</sup> J. Nhiên liệu là các thanh  ${}_{92}^{235}U$  đã làm giàu 15% (tỉ lệ phần trăm khối lượng của  ${}_{92}^{235}U$  và khối lượng thanh là 15%). Khối lượng nhiên liệu cần cho nhà máy hoạt động liên tục trong 1 năm (365 ngày) là bao nhiêu tấn (kết quả làm tròn đến chữ số hàng phần mười)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng phát ra chỉ bằng 30% năng lượng phân hạch: $\\mathcal{P}t=HN\\Delta E$, với $N$ là số hạt <sup>235</sup>U phân hạch trong 1 năm, $\\Delta E=200$ MeV $=200\\cdot1{,}6\\cdot10^{-13}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N=\\dfrac{\\mathcal{P}t}{H\\Delta E}=\\dfrac{1120\\cdot10^{6}\\cdot365\\cdot86400}{0{,}3\\cdot200\\cdot1{,}6\\cdot10^{-13}}\\approx3{,}68\\cdot10^{27}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{\\text{U}}=\\dfrac{N}{N_A}M=\\dfrac{3{,}68\\cdot10^{27}}{6{,}02\\cdot10^{23}}\\cdot235\\approx1{,}44\\cdot10^{6}$ g $\\approx1{,}44$ tấn.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{\\text{nhiên liệu}}=\\dfrac{m_{\\text{U}}}{15\\%}\\approx9{,}6$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 9,6 tấn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672718,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh",
+   "B1_nam_lich_su"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "46,4",
+   "question": "Một nhà máy điện hạt nhân có công suất phát điện 2000 MW, dùng năng lượng phân hạch của hạt nhân  ${}_{92}^{235}U$  với hiệu suất 30%. Lấy mỗi năm có 365 ngày; mỗi phân hạch sinh ra năng lượng khoảng 200 MeV. Cho biết số Avogadro là NA = 6,02.10<sup>23</sup> (hạt/mol). Khối lượng  ${}_{92}^{235}U$  mà nhà máy điện hạt nhân tiêu thụ mỗi năm là bao nhiêu tấn (làm tròn một chữ số thập phân)?",
+   "difficulty": "kho",
+   "explanation": "Năng lượng có ích:  $A_i=2000.10^6.365.86400=6,3072.10^{16}J$ .<br>Vì hiệu suất nhà máy là 30% nên năng lượng toàn phần cần sử dụng trong một năm là:<br>$A_{tp}=\\frac{A_i}{0,3}=2,1024.10^{17}J$<br>Số hạt  ${}_{92}^{235}U$  cần dùng:  $N=\\frac{A_{tp}}{200.1,6.10^{−13}}=6,57.10^{27}$ (hạt).<br>Khối lượng <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791224537644-hinh-11.png\" alt=\"Hình 11\" class=\"eq\" style=\"width:39px;height:25.5px\" /> cần dùng:  $m=\\frac{N}{N_A.A_U}=\\frac{6,57.10^{27}}{6,02.10^{23}.235}=46,44(g)$ .",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 672911,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "1,85",
+   "question": "Khi lò phản ứng SMART cung cấp được 100 triệu kWh điện năng thì lượng nước ngọt sản xuất được xấp xỉ là bao nhiêu triệu mét khối. (Lấy phía sau dấu phẩy hai chữ số)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: thời gian để phát đủ 100 triệu kWh t=A/P (P=90MW=90×10³kW); lượng nước ngọt sản xuất tỉ lệ thuận thời gian hoạt động V=40000 m³/ngày × (t/24h).</p><p class=\"text-base leading-relaxed my-2\">Thay số: t=100×10⁶/(90×10³)=10000/9 giờ; V=40000×(10000/9)/24 ≈ 1.851.851,85 m³ ≈ 1,85 triệu m³ (lấy 2 chữ số sau dấu phẩy theo yêu cầu đề).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: Đáp số: 1,85 (lưu ý: đề gốc ghi tắt \"1,8\" chỉ 1 chữ số thập phân, đã lấy đủ 2 chữ số theo đúng yêu cầu đề bài thành 1,85).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673395,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B1_nam_lich_su",
+   "B8_bon_y_cung_dap_an"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "question": "Vào cuối tháng 4 năm 2018, nhà máy điện hạt nhân nổi của Nga là tàu Akademik Lomonosov đã được hạ thủy. Tàu Akademik Lomonosov có công suất chế độ vận hành bình thường là 70 MW điện, tương đương với 300 MW nhiệt. Tàu sử dụng nhiên liệu hạt nhân uranium có độ giàu 14,1%  ${}_{92}^{235}U$  cho thời gian hoạt động 40 năm. Giả sử mỗi phân hạch hạt nhân  ${}_{92}^{235}U$ cho năng lượng nhiệt 200 MeV. Xem một năm có 365 ngày.",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Nhà máy đã sử dụng năng lượng nhiệt từ phản ứng phân hạch của  ${}_{92}^{235}U$ .",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng của hạt nhân  ${}_{92}^{235}U$  mà tàu tiêu thụ trong một ngày là 316,2 g.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu suất phát điện của nhà máy trên tàu là 23%.",
+     "answer": true
+    },
+    {
+     "text": "Khối lượng nhiên liệu hạt nhân cần cho tàu hoạt động liên tục trong thời gian 40 năm xấp xỉ 32,7 tấn.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt năng của nhà máy do phản ứng phân hạch ${}_{92}^{235}U$ cung cấp.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nhiệt năng một ngày: $Q=P_{\\text{nhiệt}}t=300\\cdot10^{6}\\cdot86400=2{,}592\\cdot10^{13}$ J; mỗi phân hạch cho $200$ MeV $=3{,}2\\cdot10^{-11}$ J.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow N=\\dfrac{2{,}592\\cdot10^{13}}{3{,}2\\cdot10^{-11}}=8{,}1\\cdot10^{23}$ phân hạch.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=\\dfrac{N}{N_A}M=\\dfrac{8{,}1\\cdot10^{23}}{6{,}02\\cdot10^{23}}\\cdot235\\approx316{,}2$ g.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $H=\\dfrac{P_{\\text{điện}}}{P_{\\text{nhiệt}}}=\\dfrac{70}{300}\\approx23{,}3\\%\\approx23\\%$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. U-235 cần trong 40 năm: $40\\cdot365\\cdot316{,}2\\approx4{,}617\\cdot10^{6}$ g $=4617$ kg; nhiên liệu chỉ chứa 14,1% U-235.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{\\text{nl}}=\\dfrac{4617}{0{,}141}\\approx3{,}27\\cdot10^{4}$ kg $\\approx32{,}7$ tấn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 673998,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "2,0",
+   "question": "Một nhà máy điện hạt nhân sử dụng năng lượng phân hạch của hạt nhân  ${}_{92}^{235}U$  để phát điện với hiệu suất 30%. Trung bình mỗi hạt  ${}_{92}^{235}U$  khi phân hạch tỏa ra năng lượng 200 MeV. Trong một tháng (30 ngày) hoạt động liên tục, nhà máy tiêu thụ 213 kg  ${}_{92}^{235}U$  nguyên chất. Công suất phát điện của nhà máy là x.$10^{9}$ W. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến chữ số hàng phần chục)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng phát ra $A=H\\cdot N\\cdot\\Delta E$ với $N=\\dfrac{m}{M}N_A$, công suất $\\wp=\\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt phân hạch: $N=\\dfrac{213\\cdot10^3}{235}\\cdot6{,}02\\cdot10^{23}\\approx5{,}456\\cdot10^{26}$ hạt.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch: $E=N\\cdot200\\cdot1{,}6\\cdot10^{-13}\\approx1{,}746\\cdot10^{15}$ J; điện năng $A=0{,}3E\\approx5{,}24\\cdot10^{14}$ J.</p><p class=\"text-base leading-relaxed my-2\">Công suất: $\\wp=\\dfrac{5{,}24\\cdot10^{14}}{30\\cdot24\\cdot3600}\\approx2{,}0\\cdot10^{9}$ W nên $x=2{,}0$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,0.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735975,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 1,
+   "options": [
+    "Phản ứng hoá học giữa urani và nước",
+    "Hạt nhân urani vỡ ra, một phần khối lượng nghỉ biến thành năng lượng",
+    "Nhiệt còn lại trong lòng đất",
+    "Ma sát giữa nước và thanh nhiên liệu"
+   ],
+   "question": "Nhà máy điện hạt nhân không đốt than hay khí nhưng vẫn có nhiệt. Năng lượng ấy đến từ đâu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phản ứng hạt nhân đụng tới hạt nhân, phần khối lượng nghỉ hụt đi thành năng lượng theo $W=\\Delta m\\,c^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735977,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 0,
+   "options": [
+    "hạt nhân rất nặng hấp thụ neutron rồi vỡ thành hai hạt nhân nhẹ hơn",
+    "hai hạt nhân rất nhẹ kết hợp thành hạt nhân nặng hơn",
+    "hạt nhân không bền tự phát ra tia phóng xạ",
+    "hạt nhân nhẹ bị nung tới nhiệt độ phòng rồi vỡ ra"
+   ],
+   "question": "Phân hạch là phản ứng trong đó:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân hạch cần hạt nhân rất nặng hấp thụ neutron rồi vỡ thành hai mảnh nhẹ hơn; kết hợp hạt nhân nhẹ là nhiệt hạch.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735978,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 3,
+   "options": [
+    "có neutron chậm bắn vào hạt nhân nhẹ",
+    "nhiệt độ phòng, áp suất thấp",
+    "chỉ cần đặt hai hạt nhân sát nhau",
+    "nhiệt độ $10^8$–$10^9\\ \\text{K}$, mật độ hạt nhân đủ lớn, duy trì đủ lâu"
+   ],
+   "question": "Điều kiện để phản ứng nhiệt hạch xảy ra là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba điều kiện phải đủ cùng lúc để thắng lực đẩy Cu-lông giữa hai hạt nhân cùng dấu.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735979,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 1,
+   "options": [
+    "làm chậm neutron để dễ phân hạch",
+    "hấp thụ neutron, giữ hệ số nhân $k$ bằng 1",
+    "mang nhiệt sang bộ trao đổi nhiệt",
+    "biến nhiệt thành điện năng"
+   ],
+   "question": "Thanh điều khiển (bo, cađimi) trong lò phản ứng dùng để:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đẩy thanh vào thì $k$ giảm, kéo ra thì $k$ tăng; nhờ vậy công suất lò được giữ ổn định.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735980,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 2,
+   "options": [
+    "Vì phân hạch trong lò khác bản chất với phân hạch trong bom",
+    "Vì trong lò không có neutron",
+    "Nhiên liệu lò làm giàu thấp và thanh điều khiển luôn giữ $k=1$",
+    "Vì $k$ trong lò luôn lớn hơn 1 nhiều lần"
+   ],
+   "question": "Vì sao lò phản ứng hạt nhân không thể \"nổ như bom\"?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cùng một phản ứng, khác nhau ở cách giữ $k$: lò giữ $k=1$ còn bom để $k\\gt 1$ không kiểm soát với urani giàu cao.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735982,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "question": "Về phản ứng dây chuyền và hệ số nhân neutron $k$, nhận định nào đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Với $k\\lt 1$ phản ứng dây chuyền tắt dần.",
+     "answer": true
+    },
+    {
+     "text": "Với $k=1$ phản ứng tự duy trì, công suất không đổi.",
+     "answer": true
+    },
+    {
+     "text": "Với $k\\gt 1$ công suất giữ nguyên không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Khối lượng tới hạn là lượng nhiên liệu tối thiểu để giữ $k\\ge 1$.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Với $k\\lt1$ số neutron giảm dần qua các thế hệ nên phản ứng dây chuyền tắt dần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Với $k=1$ số neutron mỗi thế hệ không đổi nên phản ứng tự duy trì, công suất không đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Với $k\\gt1$ số neutron tăng dần qua các thế hệ nên công suất tăng, chứ không giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Khối lượng tới hạn là khối lượng nhiên liệu tối thiểu để $k\\ge1$, phản ứng dây chuyền duy trì được.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735983,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "1",
+   "question": "Muốn lò phản ứng chạy ổn định, công suất không đổi, hệ số nhân neutron $k$ phải bằng bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hệ số nhân neutron $k=\\dfrac{N_{n+1}}{N_n}$ là tỉ số số neutron của hai thế hệ liên tiếp; công suất tỉ lệ với số phân hạch, tức với số neutron.</p><p class=\"text-base leading-relaxed my-2\">Công suất không đổi khi số neutron mỗi thế hệ không đổi: $N_{n+1}=N_n$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k=1$ (còn $k\\gt1$ công suất tăng, $k\\lt1$ công suất giảm).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735984,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "3",
+   "question": "Mỗi phân hạch U-235 nhả ra từ 2 đến tối đa bao nhiêu neutron?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phân hạch $^{235}\\text{U}$ khi hấp thụ neutron cho hai mảnh hạt nhân cùng một số neutron mới, số này không cố định.</p><p class=\"text-base leading-relaxed my-2\">Mỗi phân hạch giải phóng từ $2$ đến $3$ neutron (trung bình khoảng $2{,}5$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3$.</p>",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735988,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 1,
+   "options": [
+    "$3{,}2\\cdot10^{-13}\\ \\text{J}$",
+    "$3{,}2\\cdot10^{-11}\\ \\text{J}$",
+    "$1{,}6\\cdot10^{-11}\\ \\text{J}$",
+    "$3{,}2\\cdot10^{-9}\\ \\text{J}$"
+   ],
+   "question": "Mỗi phân hạch toả $200\\ \\text{MeV}$. Đổi ra jun, năng lượng đó bằng (lấy $1\\ \\text{MeV}=1{,}6\\cdot10^{-13}\\ \\text{J}$):",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị năng lượng: nhân số MeV với $1{,}6\\cdot10^{-13}\\ \\text{J/MeV}$.</p><p class=\"text-base leading-relaxed my-2\">$W=200\\cdot1{,}6\\cdot10^{-13}=3{,}2\\cdot10^{-11}\\ \\text{J}$</p><p class=\"text-base leading-relaxed my-2\">Sai vì $3{,}2\\cdot10^{-13}\\ \\text{J}$ là do nhân với $2$ thay vì $200$ (đây chỉ là $2\\ \\text{MeV}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $1{,}6\\cdot10^{-11}\\ \\text{J}$ ứng với $100\\ \\text{MeV}$. $3{,}2\\cdot10^{-9}\\ \\text{J}$ ứng với $2\\cdot10^{4}\\ \\text{MeV}$, lệch hai bậc luỹ thừa.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735990,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "question": "Với phân hạch $^{235}_{92}U+^{1}_{0}n\\to ^{144}_{56}Ba+^{89}_{36}Kr+x\\,^{1}_{0}n$ ($m_U=235{,}0439$ u; $m_n=1{,}0087$ u; $m_{Ba}=143{,}9230$ u; $m_{Kr}=88{,}9176$ u), nhận định nào đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$x=3$.",
+     "answer": true
+    },
+    {
+     "text": "Độ hụt khối của một phân hạch xấp xỉ $0{,}186\\ \\text{u}$.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng toả ra của một phân hạch xấp xỉ $17{,}3\\ \\text{MeV}$.",
+     "answer": false
+    },
+    {
+     "text": "Một gam U-235 phân hạch hoàn toàn toả năng lượng tương đương khoảng 2,6 tấn than.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$W=0{,}1859\\times931{,}5\\approx173\\ \\text{MeV}$ chứ không phải $17{,}3\\ \\text{MeV}$.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 735993,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "2,6",
+   "question": "Một gam U-235 phân hạch hoàn toàn toả khoảng $7{,}1\\cdot10^{10}\\ \\text{J}$; than toả $2{,}7\\cdot10^{7}\\ \\text{J/kg}$. Năng lượng đó bằng đốt bao nhiêu tấn than (làm tròn một chữ số thập phân)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số tấn than tương đương: $m=\\dfrac{Q}{q}$ với $q=2{,}7\\cdot10^{7}\\ \\text{J/kg}$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{7{,}1\\cdot10^{10}}{2{,}7\\cdot10^{7}}\\approx2{,}63\\cdot10^{3}\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Đổi: $2{,}63\\cdot10^{3}\\ \\text{kg}\\approx2{,}6$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}6$ tấn.</p>",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478703,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "15",
+   "question": "Một nhà máy điện hạt nhân sử dụng nguyên liệu là  ${}_{92}^{235}U$ . Biết rằng mỗi phân hạch sẽ tỏa ra năng lượng trung bình là 200 MeV, biết 1 MeV = 1,6.10<sup>-13</sup> J. Hiệu suất và công suất phát điện của nhà máy lần lượt là 40% và 640 MW.<br>Mỗi phân hạch tạo ra trung bình 2,4 hạt neutron. Để duy trì phản ứng dây chuyền ổn định với công suất không đổi, các thanh điều khiển cần hấp thụ toàn bộ số neutron dư thừa, biết rằng chỉ cần 1 neutron để kích hoạt phân hạch tiếp theo. Sau bao nhiêu ngày thì các thanh điều khiển hấp thụ được 9,07.10<sup>25</sup> hạt neutron? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất phát điện là phần có ích, nên công suất toả nhiệt của lò là $\\mathscr{P}_{\\text{lò}} = \\dfrac{\\mathscr{P}}{H} = \\dfrac{640}{0{,}4} = 1600\\ \\text{MW}$.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch mỗi ngày: $N = \\dfrac{\\mathscr{P}_{\\text{lò}}\\cdot 86400}{E_0} = \\dfrac{1600\\cdot 10^6\\cdot 86400}{200\\cdot 1{,}6\\cdot 10^{-13}} = 4{,}32\\cdot 10^{24}$.</p><p class=\"text-base leading-relaxed my-2\">Mỗi phân hạch tạo 2,4 neutron, chỉ cần 1 neutron cho phân hạch tiếp theo, nên mỗi phân hạch dư $1{,}4$ neutron: $N_n = 1{,}4\\cdot 4{,}32\\cdot 10^{24} = 6{,}048\\cdot 10^{24}$ hạt/ngày.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t = \\dfrac{9{,}07\\cdot 10^{25}}{6{,}048\\cdot 10^{24}} \\approx 15$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 15 ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1478811,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "0,42",
+   "question": "Khi lò hoạt động bình thường, nó tạo ra công suất nhiệt P0 = 3,0 GW, trong đó P1 = 1,0 GW được chuyển thành điện năng và phần còn lại bị thất thoát dưới dạng nhiệt năng, lượng nhiệt này cần được tản ra bằng nước của một con sông gần đó. Giả sử con sông có bề rộng trung bình là 250 m, độ sâu là 3 m và vận tốc dòng chảy là 1,5 m/s. Biết khối lượng riêng của nước là 1000 kg/m³, nhiệt dung riêng của nước là 4200 J/(kg.K). Coi toàn bộ lượng nhiệt thất thoát của lò được hấp thụ hoàn toàn bởi khối lượng nước sông chảy qua hệ thống. Nhiệt độ của dòng nước này sau khi đi qua nhà máy tăng thêm bao nhiêu  $℃$  so với ban đầu? (Làm tròn kết quả đến chữ số hàng phần trăm)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt thất thoát được nước sông hấp thụ hết: $(\\mathcal{P}_0-\\mathcal{P}_1)t=m c\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">Xét $t=1$ s: nhiệt thất thoát $Q=(3{,}0-1{,}0)\\cdot10^{9}\\cdot1=2\\cdot10^{9}$ J.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng nước chảy qua trong 1 s: $m=D\\cdot a\\cdot h\\cdot v\\cdot t=1000\\cdot250\\cdot3\\cdot1{,}5\\cdot1=1{,}125\\cdot10^{6}$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\Delta t=\\dfrac{Q}{mc}=\\dfrac{2\\cdot10^{9}}{1{,}125\\cdot10^{6}\\cdot4200}\\approx0{,}42$ °C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}42$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480750,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "0,96",
+   "question": "Trong phản ứng phân hạch hạt nhân  ${}_{92}^{235}U$ , năng lượng trung bình tỏa ra khi phân hạch một hạt nhân là 200 MeV . Biết một năm có 365 ngày. Khối lượng mol nguyên tử của  ${}_{92}^{235}U$  là  $235 g/mol$ .<br>Nhà máy điện hạt nhân sử dụng nhiệt lượng từ các phản ứng phân hạch hạt nhân  ${}^{235}U$  trên, tạo ra hơi nước để điều khiển các turbine quay và từ đó tạo ra điện năng với công suất 500000 kW , hiệu suất của nhà máy là  $20\\%$ . Lượng  ${}^{235}U$  tiêu thụ một năm là bao nhiêu tấn (làm tròn kết quả đến chữ số hàng phần mười)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\begin{aligned}\\end{aligned}A=Pt=500000\\cdot 10^3\\cdot 365\\cdot 24\\cdot 60\\cdot 60=1,5768\\cdot 10^{16}J$</p><p class=\"text-base leading-relaxed my-2\">$Q_n=\\frac{A}{H}=\\frac{1,5768\\cdot 10^{16}}{0,2}=7,884\\cdot 10^{16} J$</p><p class=\"text-base leading-relaxed my-2\">$m=\\frac{Q_n}{Q}=\\frac{7,884\\cdot 10^{16}}{8,2\\cdot 10^{13}}\\approx 0,96\\cdot 10^3 kg=0,96$  tấn</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1480972,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "5,4",
+   "question": "Nhà máy điện hạt nhân Diablo Canyon ở California, Mỹ có công suất phát điện là 1120 MW với hiệu suất 32%. Năng lượng phân hạch trung bình của một hạt nhân  ${}_{92}^{235}U$  tỏa ra là 200 MeV . Khối lượng mol của  ${}_{92}^{235}U$ là 235 g / mol, biết 1eV =1,60.10<sup>−19</sup>J<br>Nhiên liệu là các thanh  ${}_{92}^{235}U$ đã làm giàu 25% ( tỉ lệ phần trăm khối lượng của  ${}_{92}^{235}U$ và khối lượng thanh là 25% ). Khối lượng nhiên liệu cần cho nhà máy Diablo Canyon hoạt động liên tục trong 1 năm (365 ngày) là bao nhiêu tấn (kết quả làm tròn đến chữ số hàng phần mười)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng một năm: $A=\\mathcal{P}t=1120\\cdot 10^6\\cdot 365\\cdot 86400=3{,}532\\cdot 10^{16}\\ J$.</p><p class=\"text-base leading-relaxed my-2\">Năng lượng phân hạch cần: $Q=\\dfrac{A}{H}=\\dfrac{3{,}532\\cdot 10^{16}}{0{,}32}=1{,}10376\\cdot 10^{17}\\ J$.</p><p class=\"text-base leading-relaxed my-2\">Số hạt phân hạch: $N=\\dfrac{Q}{\\Delta E}=\\dfrac{1{,}10376\\cdot 10^{17}}{3{,}2\\cdot 10^{-11}}=3{,}449\\cdot 10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng $^{235}U$: $m_U=\\dfrac{N}{N_A}M=\\dfrac{3{,}449\\cdot 10^{27}}{6{,}02\\cdot 10^{23}}\\cdot 0{,}235\\approx 1346{,}5\\ kg$.</p><p class=\"text-base leading-relaxed my-2\">Nhiên liệu làm giàu $25\\%$ nên $m=\\dfrac{1346{,}5}{0{,}25}\\approx 5386\\ kg\\approx 5{,}4$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $5{,}4$ tấn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481026,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "91",
+   "question": "Nhà máy điện hạt nhân có công suất phát điện 205 MW. Cho rằng toàn bộ năng lượng mà lò phản ứng này sinh ra đều do sự phân hạch của uranium   ${}_{92}^{235}U$ với hiệu suất 32%. Biết mỗi phân hạch của đồng vị  ${}_{92}^{235}U$ tỏa năng lượng 201 MeV. Lấy 1eV = 1, 6.10<sup>−19</sup> J. Số Avogadro NA = 6,02.10<sup>23</sup> hạt /mol. Khối lượng mol nguyên tử của  ${}_{92}^{235}U$ là 235 g/mol.<br>Biết chỉ có 89% số nguyên tử  ${}_{92}^{235}U$ phân hạch. Nhà máy điện hạt nhân này sẽ sử dụng hết 69 kg  23592 U trong bao nhiêu ngày (làm tròn kết quả đến chữ số hàng đơn vì)?",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử trong $69\\ kg$: $N_0=\\dfrac{m}{M}N_A=\\dfrac{69\\cdot 10^3}{235}\\cdot 6{,}02\\cdot 10^{23}\\approx 1{,}768\\cdot 10^{26}$.</p><p class=\"text-base leading-relaxed my-2\">Chỉ $89\\%$ số nguyên tử phân hạch, tốc độ phân hạch $N_{ph}\\approx 1{,}992\\cdot 10^{19}$ nguyên tử/s (câu trước).</p><p class=\"text-base leading-relaxed my-2\">Thời gian: $t=\\dfrac{0{,}89N_0}{N_{ph}}=\\dfrac{0{,}89\\cdot 1{,}768\\cdot 10^{26}}{1{,}992\\cdot 10^{19}}\\approx 7{,}9\\cdot 10^6\\ s\\approx 91{,}4$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $91$ ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481165,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "9,72",
+   "question": "Một tàu ngầm sử dụng năng lượng phân hạch để vận hành động cơ trong thời gian dài mà không cần tiếp nhiên liệu. Lò phản ứng trên tàu sử dụng năng lượng phân hạch hạt nhân  ${}_{92}^{235}U$  để phát điện cho động cơ hoạt động. Biết rằng mỗi phản ứng phân hạch  ${}_{92}^{235}U$  tỏa ra năng lượng khoảng 205MeVvà chỉ có 25% năng lượng phân hạch được chuyển thành điện năng, công suất phát điện của lò là 405MW. Nhiên liệu uranium sử dụng được làm giàu đến 30,0%( ${}_{92}^{235}U$  chiếm tỉ lệ 30,0% khối lượng nhiên liệu). Cho khối lượng mol của  ${}_{92}^{235}U$  là 235 g/mol; 1eV 1,60.10<sup>−19</sup>J.<br>Mỗi ngày lò phản ứng trên tàu tạo ra x.10<sup>6</sup> kWh điện.  Giá trị của x là bao nhiêu?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng một ngày: $A=\\mathcal{P}t=405\\cdot 10^3\\ kW\\cdot 24\\ h=9{,}72\\cdot 10^6\\ kWh$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $x=9{,}72$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481173,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 0,
+   "options": [
+    "không phát thải khí nhà kính như carbon dioxide (CO2).",
+    "không cần bảo trì thường xuyên.",
+    "chi phí xây dựng thấp hơn.",
+    "nguồn nhiên liệu dễ tìm và khai thác"
+   ],
+   "question": "Ưu điểm nổi bật của nhà máy điện hạt nhân so với nhà máy nhiệt điện là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ưu điểm nổi bật của nhà máy điện hạt nhân so với nhà máy nhiệt điện là không phát thải khí nhà kính như carbon dioxide (CO2).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481303,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "27",
+   "question": "Công suất phát điện của một nhà máy điện hạt nhân là 1200 MW ở hiệu suất 40%. Coi rằng mỗi hạt nhân  ${}_{92}^{235}U$ phân hạch tỏa ra năng lượng là 200 MeV. Khối lượng mol nguyên tử của   ${}_{92}^{235}U$ là 235 g/mol.<br>Biết có 15% số nguyên tử   ${}_{92}^{235}U$ không bị phân hạch. Nhà máy điện hạt nhân nói trên sẽ sử dụng hết 100 kg  ${}_{92}^{235}U$ trong bao nhiêu ngày (làm tròn kết quả đến chữ số hàng đơn vị)?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số nguyên tử phân hạch (chiếm $85\\%$ của $100\\ kg$): $N_{ph}=\\dfrac{0{,}85\\cdot 100\\cdot 10^3}{235}\\cdot 6{,}02\\cdot 10^{23}\\approx 2{,}18\\cdot 10^{26}$.</p><p class=\"text-base leading-relaxed my-2\">Số phân hạch mỗi phút $N\\approx 5{,}6\\cdot 10^{21}$ (câu trước).</p><p class=\"text-base leading-relaxed my-2\">Thời gian: $t=\\dfrac{N_{ph}}{N}=\\dfrac{2{,}18\\cdot 10^{26}}{5{,}6\\cdot 10^{21}}\\approx 3{,}9\\cdot 10^4$ phút $\\approx 26{,}9$ ngày.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $27$ ngày.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481793,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "27,3",
+   "question": "Hiện nay việc kết hợp nhà máy phát điện hạt nhân với quy trình khử muối trong nước biển được rất nhiều nước trên thế giới áp dụng (áp dụng công nghệ làm bay hơi và ngưng tụ hơi nước nhờ vào nhiệt \"thải\" của nhà máy điện). Hàn Quốc đã phát triển một thiết kế lò phản ứng hạt nhân nhỏ để đồng thời phát điện và tạo nước uống. Lò phản ứng SMART (tích hợp PWR) có công suất nhiệt là 330 MW , công suất phát điện 90 MW và lượng nước ngọt sản xuất được là  $40000 m^3/$ ngày.<br>Hiệu suất phát điện của lò phản ứng là bao nhiêu %. (Lấy phía sau dấu phẩy một chữ số)",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: hiệu suất phát điện H = công suất phát điện / công suất nhiệt.</p><p class=\"text-base leading-relaxed my-2\">Thay số: H = 90/330 ≈ 0,273 = 27,3%.</p><p class=\"text-base leading-relaxed my-2\">Kết quả: Đáp số: 27,3.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1481794,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "1,85",
+   "question": "Hiện nay việc kết hợp nhà máy phát điện hạt nhân với quy trình khử muối trong nước biển được rất nhiều nước trên thế giới áp dụng (áp dụng công nghệ làm bay hơi và ngưng tụ hơi nước nhờ vào nhiệt \"thải\" của nhà máy điện). Hàn Quốc đã phát triển một thiết kế lò phản ứng hạt nhân nhỏ để đồng thời phát điện và tạo nước uống. Lò phản ứng SMART (tích hợp PWR) có công suất nhiệt là 330 MW , công suất phát điện 90 MW và lượng nước ngọt sản xuất được là  $40000 m^3/$ ngày.<br>Khi lò phản ứng SMART cung cấp được 100 triệu kWh điện năng thì lượng nước ngọt sản xuất được xấp xỉ là bao nhiêu triệu mét khối. (Lấy phía sau dấu phẩy hai chữ số)",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức: thời gian để phát đủ 100 triệu kWh t=A/P (P=90MW=90×10³kW); lượng nước ngọt sản xuất tỉ lệ thuận thời gian hoạt động V=40000 m³/ngày × (t/24h).</p><p class=\"text-base leading-relaxed my-2\">Thay số: t=100×10⁶/(90×10³)=10000/9 giờ; V=40000×(10000/9)/24 ≈ 1.851.851,85 m³ ≈ 1,85 triệu m³ (lấy 2 chữ số sau dấu phẩy theo yêu cầu đề).</p><p class=\"text-base leading-relaxed my-2\">Kết quả: Đáp số: 1,85 (lưu ý: đề gốc ghi tắt \"1,8\" chỉ 1 chữ số thập phân, đã lấy đủ 2 chữ số theo đúng yêu cầu đề bài thành 1,85).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482012,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "81",
+   "question": "Để đáp ứng nhu cầu tiêu thụ điện năng cho một thành phố, người ta vận hành một nhà máy điện công suất đầu ra P = 1000 MW. Giả sử nhà máy hoạt động liên tục 24 giờ trong suốt 30 ngày. Bài toán đặt ra là so sánh lượng nhiên liệu cần thiết nếu vận hành theo hai phương án:<br>Phương án Nhiệt điện: Sử dụng than đá có năng suất tỏa nhiệt q = 30.10<sup>6</sup> J/kg. Hiệu suất chuyển hóa nhiệt năng thành điện năng của nhà máy nhiệt điện là H = 40%;<br>Phương án Điện hạt nhân: Sử dụng các thanh nhiên liệu Uranium làm giàu chứa 4% khối lượng là  ${}_{}^{235}U$ . Phương trình phân hạch  ${}_{}^{235}U$  có dạng:<br>${}_0^1n+{}_{92}^{235}U\\rightarrow {}_{42}^{95}{Mo}+{}_{57}^{139}{La}+2 {}_0^1n+7\\beta^-$<br>Biết khối lượng của các hạt nhân: mU = 234,9933u; mMo = 94,8833u; mLa = 138,8892u; mn =1,0087u và 1u = 931,5 MeV/c<sup>2</sup>. Hiệu suất chuyển hóa năng lượng hạt nhân thành điện năng của nhà máy điện hạt nhân là H’ = 30%. Xem các hạt sinh ra là các hạt bền và bỏ qua năng lượng của  $\\beta^-$ .<br>Nếu tiến hành thử nghiệm lần lượt 2 phương án trên trong cùng khoảng thời gian 30 ngày. Khối lượng than đá cần dùng gấp bao nhiêu ngàn lần giá trị của Uranium? (Làm tròn kết quả đến chữ số hàng đơn vị)",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai phương án cùng cung cấp điện năng $W=\\mathcal{P}t$. Than: $m_t=\\dfrac{W}{Hq}$. Uranium: số phân hạch $N=\\dfrac{W}{H'\\Delta E}$, khối lượng ²³⁵U là $\\dfrac{N}{N_A}M$, mà nhiên liệu chỉ chứa 4% ²³⁵U.</p><p class=\"text-base leading-relaxed my-2\">$W=\\mathcal{P}t=1000\\cdot 10^{6}\\cdot 30\\cdot 86400=2,592\\cdot 10^{15}$ J.</p><p class=\"text-base leading-relaxed my-2\">$m_t=\\dfrac{W}{Hq}=\\dfrac{2,592\\cdot 10^{15}}{0,4\\cdot 30\\cdot 10^{6}}=2,16\\cdot 10^{8}$ kg.</p><p class=\"text-base leading-relaxed my-2\">Độ hụt khối: $\\Delta m = 234{,}9933-94{,}8833-138{,}8892-1{,}0087 = 0{,}2121\\ \\text{u}$, nên $\\Delta E = 0{,}2121\\cdot 931{,}5 \\approx 198\\ \\text{MeV}$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\Delta E\\approx 198\\ \\text{MeV}=198\\cdot 1,6\\cdot 10^{-13}$ J: $N=\\dfrac{W}{H'\\Delta E}=\\dfrac{2,592\\cdot 10^{15}}{0,3\\cdot 198\\cdot 1,6\\cdot 10^{-13}}\\approx 2,727\\cdot 10^{26}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_{235}=\\dfrac{N}{N_A}M=\\dfrac{2,727\\cdot 10^{26}}{6,02\\cdot 10^{23}}\\cdot 235\\approx 1,065\\cdot 10^{5}\\ \\text{g}=106,5$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m_U=\\dfrac{m_{235}}{0,04}\\approx 2662$ kg.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow \\dfrac{m_t}{m_U}=\\dfrac{2,16\\cdot 10^{8}}{2662}\\approx 8,1\\cdot 10^{4}$, tức khoảng 81 nghìn lần.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 81.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482067,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 2,
+   "options": [
+    "phản ứng tổng hợp hạt nhân.",
+    "phóng xạ hạt nhân",
+    "phản ứng phân hạch.",
+    "liên kết hạt nhân."
+   ],
+   "question": "Năng lượng hạt nhân được sử dụng trong các lò phản ứng hạt nhân của các nhà máy điện nguyên tử hiện nay trên thế giới là năng lượng của",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong các nhà máy điện hạt nhân hiện nay, năng lượng được tạo ra chủ yếu từ phản ứng phân hạch – tức là quá trình tách một hạt nhân nặng (như uranium) thành các hạt nhân nhẹ hơn, đồng thời giải phóng năng lượng rất lớn.</p><p class=\"text-base leading-relaxed my-2\">A. sai. Phản ứng tổng hợp hạt nhân: chưa được sử dụng phổ biến trong nhà máy điện (đang nghiên cứu).</p><p class=\"text-base leading-relaxed my-2\">B. sai. Phóng xạ: chỉ là hiện tượng tự phát, không dùng để phát điện trực tiếp.</p><p class=\"text-base leading-relaxed my-2\">D. sai. Liên kết hạt nhân: là khái niệm, không phải quá trình tạo năng lượng trực tiếp.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1482147,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": "0,77",
+   "question": "Trong phản ứng phân hạch hạt nhân  ${}_{92}^{235}U$ , năng lượng trung bình tỏa ra khi một hạt nhân  ${}_{92}^{235}U$ phân hạch là 200 MeV. Biết một năm có 365 ngày. Khối lượng mol nguyên tử của  ${}_{92}^{235}U$ là 235 g/mol.<br>Một nhà máy điện hạt nhân sử dụng năng lượng từ các phản ứng phân hạch hạt nhân  ${}_{92}^{235}U$ trên để tạo ra điện năng. Biết công suất của nhà máy là 500 MW, hiệu suất của nhà máy là 25%. Lượng  ${}_{92}^{235}U$  tiêu thụ trong một năm là bao nhiêu tấn? (Kết quả làm tròn đến hàng phần trăm).",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng sinh ra trong 1 năm $A = Pt$; năng lượng hạt nhân cần dùng $Q = \\dfrac{A}{H}$.</p><p class=\"text-base leading-relaxed my-2\">$A = 500.10^6\\cdot 365\\cdot 24\\cdot 3600 \\approx 1{,}577.10^{16}$ J nên $Q = \\dfrac{1{,}577.10^{16}}{0{,}25} \\approx 6{,}307.10^{16}$ J.</p><p class=\"text-base leading-relaxed my-2\">Số hạt nhân phân hạch: $N = \\dfrac{Q}{200\\cdot 1{,}6.10^{-13}} \\approx 1{,}971.10^{27}$.</p><p class=\"text-base leading-relaxed my-2\">Khối lượng: $m = \\dfrac{N}{N_A}M = \\dfrac{1{,}971.10^{27}}{6{,}02.10^{23}}\\cdot 235 \\approx 7{,}69.10^5$ g $\\approx 0{,}77$ tấn.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,77 tấn.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1549290,
+  "chu_de": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Nhà máy điện hạt nhân và phản ứng nhiệt hạch",
+   "answer": 3,
+   "options": [
+    "phản ứng nhiệt hạch.",
+    "hiện tượng phóng xạ.",
+    "hiện tượng quang điện.",
+    "phản ứng phân hạch."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân $_{92}^{235}{U }$\\\"bắt\\\" một nơtron rồi vỡ thành hai mảnh nhẹ hơn và kèm theo vài nơtron. Đây là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hạt nhân nặng $_{92}^{235}U$ hấp thụ nơtrôn rồi vỡ thành hai mảnh và phát vài nơtrôn là phản ứng phân hạch.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

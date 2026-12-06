@@ -1,0 +1,778 @@
+[
+ {
+  "id": 91,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$W = \\dfrac{1}{2}m\\omega x^2 + \\dfrac{1}{2}mv^2$",
+    "$W = \\dfrac{1}{2}m\\omega^2 x^2 + \\dfrac{1}{2}m\\omega v^2$",
+    "$W = \\dfrac{1}{2}m\\omega^2 x^2 + \\dfrac{1}{2}m\\omega^2 v^2$",
+    "$W = \\dfrac{1}{2}m\\omega^2 x^2 + \\dfrac{1}{2}mv^2$"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm có khối lượng $m$ dao động điều hoà quanh vị trí cân bằng O với tần số góc $\\omega$. Lấy gốc thế năng tại O. Khi li độ của vật là $x$ thì vận tốc của nó là $v$. Cơ năng $W$ của vật được tính bằng biểu thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của vật dao động điều hoà (gốc thế năng tại O, bỏ qua ma sát) bằng tổng thế năng và động năng: $W = W_t + W_đ$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng đàn hồi tương đương $W_t=\\dfrac12 kx^2$ với $k=m\\omega^2$, động năng $W_đ=\\dfrac12 mv^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12 m\\omega^2x^2+\\dfrac12 mv^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B có $\\omega$ (bậc 1) ở số hạng thế năng nên thứ nguyên không phải năng lượng, vì $k=m\\omega^2$ chứ không phải $m\\omega$. C có $\\omega^2$ ở số hạng động năng, nhưng động năng $\\dfrac12mv^2$ không chứa $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm thế năng $\\dfrac{1}{2}m\\omega^2x^2$ thành $\\dfrac{1}{2}m\\omega x^2$: thiếu bình phương của $\\omega$.",
+    "B": "Động năng bị viết thành $\\dfrac{1}{2}m\\omega v^2$: tự thêm hệ số $\\omega$ vào, trong khi $W_đ=\\dfrac{1}{2}mv^2$.",
+    "C": "Động năng bị viết thành $\\dfrac{1}{2}m\\omega^2v^2$: lẫn công thức động năng với thế năng, thêm $\\omega^2$ thừa."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 101,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Cơ năng",
+    "Vận tốc cực đại",
+    "Thế năng",
+    "Động năng"
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm dao động điều hoà, nếu tăng biên độ dao động lên 2 lần thì đại lượng nào dưới đây có giá trị tăng lên 2 lần?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$v_{\\max} = \\omega A$ tỉ lệ bậc nhất với $A$ nên tăng 2 lần. Cơ năng $W = \\dfrac{1}{2}m\\omega^2A^2$ (và do đó thế năng, động năng ở cùng vị trí tương đối) tỉ lệ với $A^2$ nên tăng 4 lần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên cơ năng tỉ lệ với $A^2$: $W=\\dfrac{1}{2}m\\omega^2A^2$ nên tăng 4 lần.",
+    "C": "Cho thế năng tỉ lệ bậc nhất với $A$, trong khi $W_t=\\dfrac{1}{2}m\\omega^2x^2$ phụ thuộc bình phương.",
+    "D": "Cho động năng tỉ lệ bậc nhất với $A$: động năng cực đại $\\dfrac{1}{2}m\\omega^2A^2$ tăng 4 lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 109,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "10",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật có khối lượng $m = 200$ g dao động điều hoà với tần số góc $\\omega = 2\\pi$ rad/s, biên độ dao động bằng 5 cm. Cơ năng của con lắc bằng bao nhiêu mJ? (Lấy $\\pi^2 = 10$)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng con lắc dao động điều hoà: $W = \\dfrac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $m = 0{,}2$ kg, $A = 0{,}05$ m; $\\omega^2 = 4\\pi^2 = 40$ rad²/s².</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2} \\cdot 0{,}2 \\cdot 40 \\cdot 0{,}05^2 = 0{,}01$ J $= 10$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 mJ</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5832,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$\\frac{1}{2}mgl\\alpha_0^2.$",
+    "$mg\\alpha_0^2.$",
+    "$\\frac{1}{4}mgl\\alpha_0^2.$",
+    "$2mg\\alpha_0^2.$"
+   ],
+   "question": "<p>Tại nơi có gia tốc trọng trường $g$, một con lắc đơn dao động điều hoà với biên độ góc $\\alpha_0$. Biết khối lượng vật nhỏ là $m$, chiều dài dây treo là $l$. Cơ năng của con lắc là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng con lắc đơn dao động nhỏ: $W=\\dfrac12m\\omega^2s_0^2$ với $\\omega^2=\\dfrac gl$, $s_0=l\\alpha_0$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12m\\cdot\\dfrac gl\\cdot(l\\alpha_0)^2=\\dfrac12mgl\\alpha_0^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D ($mg\\alpha_0^2$, $2mg\\alpha_0^2$) thiếu thừa số chiều dài $l$ nên có đơn vị là N chứ không phải J; C có hệ số $\\dfrac14$, trong khi $W=\\dfrac12m\\omega^2s_0^2$ chỉ có hệ số $\\dfrac12$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Bỏ sót hệ số $\\frac{1}{2}$ và chiều dài $l$ khi đổi $s_0=l\\alpha_0$ vào công thức cơ năng.",
+    "C": "Nhầm hệ số: lấy $\\frac{1}{4}$ thay cho $\\frac{1}{2}$ trong $W=\\frac{1}{2}m\\omega^2 s_0^2$.",
+    "D": "Nhân đôi thay vì chia đôi và thiếu $l$; nhầm hệ số $\\frac{1}{2}$ của biểu thức cơ năng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5848,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "tỉ lệ nghịch với khối lượng $m$ của viên bi.",
+    "tỉ lệ với bình phương biên độ dao động.",
+    "tỉ lệ với bình phương chu kì dao động.",
+    "tỉ lệ nghịch với độ cứng $k$ của lò xo."
+   ],
+   "question": "<p>Một con lắc lò xo gồm lò xo khối lượng không đáng kể, độ cứng $k$, một đầu cố định và một đầu gắn viên bi nhỏ khối lượng $m$. Con lắc đang dao động điều hòa có cơ năng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của con lắc lò xo là $W=\\dfrac{1}{2}kA^2$, tỉ lệ với bình phương biên độ dao động.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn với $\\omega=\\sqrt{\\dfrac{k}{m}}$: cơ năng $W=\\dfrac12kA^2$ không chứa $m$.",
+    "C": "Quên $W=\\dfrac12kA^2$ không chứa $T$ một cách độc lập: $T$ phụ thuộc $m$, $k$ nên không tỉ lệ đơn giản.",
+    "D": "Nhầm chiều phụ thuộc: $W=\\dfrac12kA^2$ tỉ lệ thuận với $k$, không tỉ lệ nghịch."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5858,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "$W=\\frac{1}{2}m\\omega A^2.$",
+    "$W=\\frac{1}{2}m\\omega^2A^2.$",
+    "$W=\\frac{1}{2}m\\omega^2A.$",
+    "$W=\\frac{1}{2}m\\omega A.$"
+   ],
+   "question": "<p>Một chất điểm khối lượng $m$, dao động điều hòa quanh vị trí cân bằng $O$ với tần số góc $\\omega$, biên độ $A$. Lấy gốc thế năng tại $O$. Cơ năng $W$ tính bằng biểu thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bằng thế năng cực đại tại biên: $W=\\dfrac{1}{2}kA^2$ với $k=m\\omega^2$ (mốc thế năng tại $O$).</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}m\\omega^2A^2$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A, C, D chỉ có $\\omega$ bậc nhất hoặc $A$ bậc nhất, nên thứ nguyên không phải jun ($\\dfrac{1}{2}m\\omega A^2$ có đơn vị $kg\\cdot m^2/s$).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Thiếu bình phương ở $\\omega$: cơ năng chứa $\\omega^2A^2$ chứ không phải $\\omega A^2$.",
+    "C": "Thiếu bình phương ở biên độ $A$: cơ năng tỉ lệ với $A^2$.",
+    "D": "Thiếu cả bình phương ở $\\omega$ lẫn ở $A$: cơ năng tỉ lệ $\\omega^2A^2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5860,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$W=m\\left(\\frac{\\pi A}{T}\\right)^2.$",
+    "$W=\\frac{1}{2}m(\\pi TA)^2.$",
+    "$W=2m(\\pi TA)^2.$",
+    "$W=2m\\left(\\frac{\\pi A}{T}\\right)^2.$"
+   ],
+   "question": "<p>Một chất điểm khối lượng $m$, dao động điều hòa quanh vị trí cân bằng $O$ với chu kì $T$, biên độ $A$. Lấy gốc thế năng tại $O$. Cơ năng $W$ tính bằng biểu thức</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$ và tần số góc $\\omega=\\dfrac{2\\pi}{T}$; cần thay $\\omega$ theo $T$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}m\\left(\\dfrac{2\\pi}{T}\\right)^2A^2=\\dfrac{1}{2}m\\cdot4\\dfrac{\\pi^2A^2}{T^2}=2m\\left(\\dfrac{\\pi A}{T}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $m\\left(\\dfrac{\\pi A}{T}\\right)^2$, đúng bằng một nửa kết quả vì mất hệ số $4$ khi bình phương $2\\pi$; B và C có $T$ ở tử, tức coi $\\omega=\\pi T$ hoặc $2\\pi T$ (nhân thay vì chia).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Thiếu hệ số $4$: bình phương $\\omega=\\frac{2\\pi}{T}$ mà quên bình phương số $2$, rồi nhân với $\\frac{1}{2}$.",
+    "B": "Lẫn $\\omega=\\frac{2\\pi}{T}$ với $2\\pi T$: đặt $T$ ở tử thay vì mẫu, lại bỏ hệ số $4$.",
+    "C": "Đặt $T$ ở tử thay vì mẫu: nhầm $\\omega=\\frac{2\\pi}{T}$ với $\\omega=2\\pi T$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5861,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$W=\\frac{1}{2}m\\omega^2x^2+\\frac{1}{2}mv^2.$",
+    "$W=\\frac{1}{2}m\\omega x^2+\\frac{1}{2}mv^2.$",
+    "$W=\\frac{1}{2}m\\omega^2x^2+\\frac{1}{2}m\\omega^2v^2.$",
+    "$W=\\frac{1}{2}m\\omega x^2+\\frac{1}{2}m\\omega v^2.$"
+   ],
+   "question": "<p>Một chất điểm khối lượng $m$, dao động điều hòa quanh vị trí cân bằng $O$ với tần số góc $\\omega$. Lấy gốc thế năng tại $O$. Khi li độ là $x$ thì vận tốc là $v$. Cơ năng $W$ tính bằng biểu thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bằng tổng thế năng và động năng, thế năng gốc tại O: $W=\\dfrac12kx^2+\\dfrac12mv^2$ với $k=m\\omega^2$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac12m\\omega^2x^2+\\dfrac12mv^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B và D có $\\omega$ (bậc 1) ở số hạng thế năng nên không có đơn vị J ($k=m\\omega^2$ có đơn vị N/m). C và D có $\\omega$ ở số hạng động năng, trong khi động năng $\\dfrac12mv^2$ không chứa $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm $k=m\\omega$: thế năng đàn hồi phải chứa $k=m\\omega^2$, không phải $\\omega$ lũy thừa một.",
+    "C": "Thêm $\\omega^2$ vào động năng: động năng chỉ là $\\frac{1}{2}mv^2$, $\\omega$ đã nằm trong $v$.",
+    "D": "Nhầm $k=m\\omega$ và gắn thêm $\\omega$ vào động năng, làm sai cả hai số hạng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5868,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "động năng tăng rồi giảm, thế năng giảm rồi tăng, cơ năng tăng.",
+    "động năng tăng rồi giảm, thế năng giảm rồi tăng, cơ năng giảm.",
+    "động năng giảm rồi tăng, thế năng tăng rồi giảm, cơ năng không đổi.",
+    "động năng tăng rồi giảm, thế năng giảm rồi tăng, cơ năng không đổi."
+   ],
+   "question": "<p>Một chất điểm dao động điều hòa quanh vị trí cân bằng $O$. Lấy gốc thế năng tại $O$. Khi vật đi từ biên dương sang biên âm thì</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng luôn không đổi trong dao động điều hoà (bỏ qua ma sát); động năng tăng rồi giảm, thế năng giảm rồi tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng cơ năng tăng: quên cơ năng bảo toàn khi bỏ qua ma sát, chỉ chuyển hóa động năng và thế năng.",
+    "B": "Cho rằng cơ năng giảm: nhầm với dao động tắt dần, trong khi đề không có ma sát.",
+    "C": "Đảo chiều biến thiên: vật qua vị trí cân bằng thì động năng cực đại, thế năng cực tiểu."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5869,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Động năng là một dạng năng lượng phụ thuộc vào tốc độ.",
+    "Cơ năng của hệ dao động luôn là một hằng số.",
+    "Thế năng là một dạng năng lượng phụ thuộc vào vị trí.",
+    "Cơ năng của hệ dao động bằng tổng động năng và thế năng."
+   ],
+   "question": "<p>Phát biểu nào sau đây là <strong>sai</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ khi bỏ qua ma sát thì cơ năng mới không đổi; đối với hệ dao động có ma sát, cơ năng giảm dần theo thời gian, nên phát biểu 'luôn là một hằng số' là sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: động năng $W_d=\\frac{1}{2}mv^2$ phụ thuộc tốc độ của vật.",
+    "C": "Phát biểu này đúng: thế năng phụ thuộc vị trí của vật, ví dụ $W_t=\\frac{1}{2}kx^2$.",
+    "D": "Phát biểu này đúng: cơ năng được định nghĩa bằng tổng động năng và thế năng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5875,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "64 mJ.",
+    "64 J.",
+    "128 mJ.",
+    "128 J."
+   ],
+   "question": "<p>Một chất điểm có khối lượng 200 g dao động điều hòa quanh vị trí cân bằng $O$, phương trình li độ $x=8\\cos(10t)$ (cm), $t$ tính theo giây. Lấy gốc thế năng tại $O$. Cơ năng của chất điểm là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng của dao động điều hoà $W=\\dfrac{1}{2}m\\omega^2A^2$, đổi $m=0{,}2$ kg, $A=8$ cm $=0{,}08$ m, $\\omega=10$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}2\\cdot10^2\\cdot0{,}08^2=0{,}064$ J $=64$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (64 J) là do chưa đổi mJ sang J (đơn vị lệch $10^3$ lần); C (128 mJ) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=0{,}128$ J).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên đổi đơn vị: kết quả tính ra J nhưng lại gắn nhầm nhãn J thay vì mJ.",
+    "C": "Nhầm hệ số: thiếu hệ số $\\frac{1}{2}$ trong $W=\\frac{1}{2}m\\omega^2A^2$, tính ra gấp đôi.",
+    "D": "Thiếu hệ số $\\frac{1}{2}$ và gắn nhầm đơn vị J thay vì mJ."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5876,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "1,8 J.",
+    "1,8 mJ.",
+    "3,6 J.",
+    "3,6 mJ."
+   ],
+   "question": "<p>Một vật khối lượng 100 gam dao động điều hòa theo phương trình $x=3\\cos\\left(2\\pi t-\\frac{\\pi}{3}\\right)$ cm ($t$ tính bằng s). Lấy $\\pi^2=10$. Cơ năng của hệ lò xo là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$, từ phương trình $\\omega=2\\pi$ rad/s, $A=3$ cm $=0{,}03$ m, $m=0{,}1$ kg, $\\omega^2=4\\pi^2=40$.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}1\\cdot40\\cdot0{,}03^2=1{,}8\\cdot10^{-3}$ J $=1{,}8$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (1,8 J) lệch $10^3$ lần do không đổi mJ sang J; C và D (3,6) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=3{,}6$ mJ).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi biên độ từ cm sang m, nên kết quả sai lớn về độ lớn.",
+    "C": "Thiếu hệ số $\\frac{1}{2}$ và quên đổi biên độ cm sang m.",
+    "D": "Bỏ sót hệ số $\\frac{1}{2}$ trong công thức cơ năng, kết quả gấp đôi."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5877,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "288 mJ.",
+    "2,88 mJ.",
+    "1,44 mJ.",
+    "144 mJ."
+   ],
+   "question": "<p>Một vật khối lượng 0,5 kg dao động điều hòa quanh vị trí cân bằng $O$ với biên độ 6 cm. Trong 1 phút vật thực hiện được 120 dao động. Cơ năng của vật gần nhất với giá trị</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$; trước hết tìm $\\omega$ từ số dao động trong 1 phút.</p><p class=\"text-base leading-relaxed my-2\">$T=\\dfrac{60}{120}=0{,}5$ s nên $\\omega=\\dfrac{2\\pi}{T}=4\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}5\\cdot(4\\pi)^2\\cdot0{,}06^2\\approx0{,}142$ J $\\approx144$ mJ (với $\\pi^2=10$ thì $0{,}144$ J).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A (288 mJ) gấp đôi do quên hệ số $\\dfrac{1}{2}$; B (2,88 mJ) và C (1,44 mJ) nhỏ hơn $0{,}142$ J khoảng 50 và 100 lần, không khớp phép tính.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Thiếu hệ số $\\frac{1}{2}$ trong công thức cơ năng, kết quả gấp đôi.",
+    "B": "Sai bậc 10 khi đổi đơn vị: nhầm cm sang m hoặc J sang mJ.",
+    "C": "Nhầm tần số góc: lấy $\\omega=2\\pi f$ với $f=2$ Hz thành $\\omega$ sai, hoặc nhầm đơn vị cuối."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5885,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$\\frac{1}{2}.$",
+    "2.",
+    "1.",
+    "$\\frac{1}{5}.$"
+   ],
+   "question": "<p>Chất điểm khối lượng $m_1=50$ g dao động điều hoà với $x_1=\\sin\\left(5\\pi t+\\frac{\\pi}{6}\\right)$ cm. Chất điểm khối lượng $m_2=100$ g dao động điều hoà với $x_2=5\\sin\\left(\\pi t-\\frac{\\pi}{6}\\right)$ cm. Tỉ số cơ năng của $m_1$ so với $m_2$ bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $E=\\dfrac{1}{2}m\\omega^2A^2$; biên độ lấy từ hệ số trước hàm $\\sin$ ($A_1=1$ cm, $A_2=5$ cm), $\\omega_1=5\\pi$, $\\omega_2=\\pi$ rad/s, $m_1=50$ g, $m_2=100$ g.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{E_1}{E_2}=\\dfrac{m_1\\omega_1^2A_1^2}{m_2\\omega_2^2A_2^2}=\\dfrac{50\\cdot25\\pi^2\\cdot1}{100\\cdot\\pi^2\\cdot25}=\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B (2) là nghịch đảo $\\dfrac{E_2}{E_1}$; C (1) là khi bỏ qua tỉ số khối lượng $\\dfrac{m_1}{m_2}=\\dfrac{1}{2}$; D ($\\dfrac{1}{5}$) chỉ bằng tỉ số biên độ $\\dfrac{A_1}{A_2}$, chưa tính bình phương và $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đảo ngược tỉ số $\\frac{E_1}{E_2}$ thành $\\frac{E_2}{E_1}$.",
+    "C": "Bỏ sót một bước: so sánh sai $m\\omega^2A^2$, coi hai cơ năng bằng nhau.",
+    "D": "Chỉ so biên độ $\\frac{A_1}{A_2}$, bỏ qua khối lượng và bình phương của $\\omega$ và $A$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5886,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 2,
+   "options": [
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng một nửa chu kỳ dao động của vật.",
+    "tăng gấp đôi khi biên độ dao động của vật tăng gấp đôi.",
+    "bằng động năng của vật khi vật tới vị trí cân bằng.",
+    "biến thiên tuần hoàn theo thời gian với chu kỳ bằng chu kỳ dao động của vật."
+   ],
+   "question": "<p>Cơ năng của một vật dao động điều hòa</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng là hằng số (A, D sai); $W=\\dfrac{1}{2}kA^2$ nên $A$ tăng 2 lần thì $W$ tăng 4 lần (B sai); tại vị trí cân bằng $W=W_{d\\,max}$ (C đúng).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn cơ năng với động năng, thế năng: chỉ hai đại lượng này biến thiên với chu kì $\\frac{T}{2}$.",
+    "B": "Quên $W\\sim A^2$: biên độ tăng gấp đôi thì cơ năng tăng gấp bốn, không phải gấp đôi.",
+    "D": "Lẫn cơ năng với li độ hoặc vận tốc: cơ năng bảo toàn nên không biến thiên theo thời gian."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5887,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "$m\\omega A^2.$",
+    "$\\frac{m\\omega A^2}{2}.$",
+    "$m\\omega^2A^2.$",
+    "$\\frac{m\\omega^2A^2}{2}.$"
+   ],
+   "question": "<p>Một con lắc lò xo có khối lượng vật nhỏ là $m$ dao động điều hòa theo phương ngang với phương trình $x=A\\cos\\omega t$. Mốc thế năng ở vị trí cân bằng. Cơ năng của con lắc là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bằng động năng cực đại khi mốc thế năng tại vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Từ $x=A\\cos\\omega t$: $v_{max}=\\omega A$ nên $W=\\dfrac{1}{2}mv_{max}^2=\\dfrac{1}{2}m\\omega^2A^2=\\dfrac{m\\omega^2A^2}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A và B chỉ có $\\omega$ bậc nhất nên thứ nguyên không phải jun; C là $m\\omega^2A^2$, gấp đôi vì thiếu hệ số $\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Thiếu hệ số $\\frac12$ và $\\omega$ chỉ mũ một: nhầm $k=m\\omega^2$ với $m\\omega$.",
+    "B": "Viết $\\omega$ mũ một thay vì $\\omega^2$: nhầm $k=m\\omega$ khi thay vào $\\frac{kA^2}{2}$.",
+    "C": "Bỏ hệ số $\\frac12$ trong công thức cơ năng $W=\\frac{1}{2}kA^2$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5888,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "32 mJ.",
+    "16 mJ.",
+    "64 mJ.",
+    "128 mJ."
+   ],
+   "question": "<p>Một vật nhỏ khối lượng 100 gam dao động theo phương trình $x=8\\cos(10t)$ (x tính bằng cm, t tính bằng s). Động năng cực đại của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại bằng cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$ với $m=0{,}1$ kg, $\\omega=10$ rad/s, $A=8$ cm $=0{,}08$ m.</p><p class=\"text-base leading-relaxed my-2\">$W_{d\\,max}=\\dfrac{1}{2}\\cdot0{,}1\\cdot10^2\\cdot0{,}08^2=0{,}032$ J $=32$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (64 mJ) gấp đôi vì quên hệ số $\\dfrac{1}{2}$ ($m\\omega^2A^2=0{,}064$ J); D (128 mJ) gấp bốn lần, ứng với việc lấy $A=16$ cm; B (16 mJ) không đúng vì $W=16$ mJ ứng $A\\approx5{,}7$ cm, khác 8 cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Thêm hệ số $\\frac12$ lần nữa: áp dụng $\\frac{1}{2}$ hai lần trong $\\frac{m\\omega^2A^2}{2}$.",
+    "C": "Bỏ hệ số $\\frac12$ trong công thức cơ năng $W=\\frac{1}{2}m\\omega^2A^2$.",
+    "D": "Quên đổi đơn vị hoặc sai lũy thừa: lấy $A^2$ thành $A^3$ hay nhân thừa $2$ lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5904,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "0,36 J.",
+    "0,72 mJ.",
+    "0,18 mJ.",
+    "0,48 mJ."
+   ],
+   "question": "<p>Một vật nhỏ khối lượng 100 gam dao động điều hòa với chu kì $0,5\\pi$ s và biên độ 3 cm. Chọn mốc thế năng tại vị trí cân bằng, cơ năng của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W=\\dfrac{1}{2}m\\omega^2A^2$; từ chu kì $T=0{,}5\\pi$ s tìm $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">$\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{0{,}5\\pi}=4$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W=\\dfrac{1}{2}\\cdot0{,}1\\cdot4^2\\cdot0{,}03^2=7{,}2\\cdot10^{-4}$ J $=0{,}72$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: C (0,18 mJ) ứng với $\\omega=2$ rad/s ($\\dfrac{1}{2}\\cdot0{,}1\\cdot4\\cdot0{,}03^2=0{,}18$ mJ), tức tính sai $\\omega$; A (0,36 J) lớn gấp 500 lần và D (0,48 mJ) không khớp phép tính nào với dữ kiện đã cho.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi đơn vị: dùng $A=3$ cm thay vì 0,03 m, và còn nhầm cả lũy thừa.",
+    "C": "Bỏ thừa số $\\frac{1}{2}$ nhầm sang chia thêm: tính ra một nửa kết quả đúng.",
+    "D": "Tính sai $\\omega$ hoặc làm tròn sớm, nên $\\omega^2A^2$ lệch khỏi giá trị đúng."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5906,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "7,2 J.",
+    "$3,6.10^{-4}$ J.",
+    "$7,2.10^{-4}$ J.",
+    "3,6 J."
+   ],
+   "question": "<p>Một vật khối lượng 50 gam dao động điều hòa với biên độ 4 cm và tần số góc 3 rad/s. Động năng cực đại của vật là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại bằng cơ năng: $W_{d\\,max}=\\dfrac{1}{2}m\\omega^2A^2$, đổi $m=0{,}05$ kg, $A=0{,}04$ m.</p><p class=\"text-base leading-relaxed my-2\">$W_{d\\,max}=\\dfrac{1}{2}\\cdot0{,}05\\cdot3^2\\cdot0{,}04^2=3{,}6\\cdot10^{-4}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: D (3,6 J) là do để $A=4$ (cm) mà không đổi sang mét ($\\dfrac{1}{2}\\cdot0{,}05\\cdot9\\cdot4^2=3{,}6$); A và C (7,2) gấp đôi vì quên hệ số $\\dfrac{1}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi gam sang kilôgam và cm sang mét: dùng nguyên số liệu ban đầu.",
+    "C": "Nhân đôi nhầm: lấy $m\\omega^2A^2$, bỏ sót hệ số $\\frac{1}{2}$ trong công thức động năng cực đại.",
+    "D": "Quên đổi đơn vị khối lượng và độ dài, dùng 50 g và 4 cm trực tiếp vào công thức."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5912,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "<p>Cho đồ thị vận tốc - thời gian của một con lắc đơn dao động như hình dưới. Khối lượng vật treo vào sợi dây là 0,2 kg.</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 160\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"140\" x2=\"20\" y2=\"20\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 40 Q 85 140 150 90 Q 215 40 280 40\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/>\n<text x=\"8\" y=\"35\" fill=\"currentColor\" font-size=\"10\">0,35</text>\n<text x=\"0\" y=\"145\" fill=\"currentColor\" font-size=\"10\">-0,35</text>\n<text x=\"145\" y=\"105\" fill=\"currentColor\" font-size=\"10\">0,6</text>\n<text x=\"270\" y=\"105\" fill=\"currentColor\" font-size=\"10\">1,2</text>\n<text x=\"265\" y=\"155\" fill=\"currentColor\" font-size=\"11\">t(s)</text>\n<text x=\"6\" y=\"18\" fill=\"currentColor\" font-size=\"11\">v(m/s)</text>\n</svg><figcaption>Đồ thị $v-t$: chu kì $T=1,2$ s, $v_{max}=0,35$ m/s</figcaption></figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Tần số góc dao động của chất điểm là $\\frac{5\\pi}{3}$ rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Vận tốc cực đại của vật là 0,35 cm/s.",
+     "answer": false
+    },
+    {
+     "text": "Cơ năng của con lắc là 4,9 mJ.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động của vật xấp xỉ bằng 8,68 cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: $T=1,2$ s $\\Rightarrow \\omega=\\dfrac{2\\pi}{T}=\\dfrac{5\\pi}{3}$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai — đơn vị đúng là $v_{max}=0,35$ <strong>m/s</strong> (không phải cm/s).</p><p class=\"text-base leading-relaxed my-2\">c) Sai — cơ năng $W=\\dfrac{1}{2}mv_{max}^2=\\dfrac{1}{2}.0,2.0,35^2\\approx 0,01225$ J $\\approx 12,25$ mJ (bản gốc bị lỗi tính toán ghi 4,9 mJ, đã sửa lại theo đúng công thức).</p><p class=\"text-base leading-relaxed my-2\">d) Sai — biên độ $s_0=\\dfrac{v_{max}}{\\omega}=\\dfrac{0,35}{5\\pi/3}\\approx 0,0668$ m $\\approx 6,68$ cm, không phải 8,68 cm.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5914,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "<p>Một con lắc lò xo có vật nặng khối lượng 0,4 kg, dao động điều hoà. Đồ thị vận tốc $v$ theo thời gian $t$ như hình dưới: chu kì $T=1,2$ s, $v_{max}=0,3$ cm/s, và tại $t=0,6$ s vật qua vị trí cân bằng (tốc độ cực đại).</p>\n<figure class=\"fig\"><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<line x1=\"20\" y1=\"80\" x2=\"280\" y2=\"80\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<line x1=\"20\" y1=\"130\" x2=\"20\" y2=\"20\" stroke=\"currentColor\" stroke-opacity=\"0.35\"/>\n<path d=\"M20 40 Q 85 130 150 80 Q 215 30 260 45\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/>\n<text x=\"265\" y=\"145\" fill=\"currentColor\" font-size=\"11\">t(s)</text>\n<text x=\"6\" y=\"18\" fill=\"currentColor\" font-size=\"11\">v(cm/s)</text>\n</svg><figcaption>Đồ thị $v-t$: $T=1,2$ s, $v_{max}=0,3$ cm/s</figcaption></figure>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Vận tốc cực đại của vật là $3.10^{-3}$ m/s.",
+     "answer": true
+    },
+    {
+     "text": "Động năng cực đại của vật là $1,8.10^{-3}$ J.",
+     "answer": false
+    },
+    {
+     "text": "Ở thời điểm $t=0,6$ s thế năng của vật đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Độ cứng của lò xo có giá trị là 11 N/m.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng: $v_{max}=0,3$ cm/s $=3.10^{-3}$ m/s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai: $W_{d\\,max}=\\dfrac{1}{2}mv_{max}^2=\\dfrac{1}{2}.0,4.(3.10^{-3})^2=1,8.10^{-6}$ J (không phải $10^{-3}$).</p><p class=\"text-base leading-relaxed my-2\">c) Sai — tại $t=0,6$ s vật qua vị trí cân bằng nên <strong>động năng</strong> (không phải thế năng) đạt cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng: $T=1,2$ s $\\Rightarrow k=\\dfrac{4\\pi^2m}{T^2}\\approx 11$ N/m.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5916,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "question": "<p>Một con lắc lò xo có vật nặng khối lượng $m=200$ gam treo thẳng đứng dao động điều hoà. Chiều dài tự nhiên của lò xo là 30 cm. Lấy $g=10$ m/s$^2$. Khi lò xo có chiều dài 28 cm thì vận tốc bằng không và lúc đó lực đàn hồi có độ lớn là 2 N.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Độ cứng của lò xo có giá trị là 100 N/m.",
+     "answer": true
+    },
+    {
+     "text": "Chiều dài của lò xo tại vị trí cân bằng là 33 cm.",
+     "answer": false
+    },
+    {
+     "text": "Biên độ dao động của con lắc lò xo là 4 cm.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng dao động của con lắc lò xo là 8 mJ.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Tại $l = 28$ cm, lò xo nén $|\\Delta l| = 30-28 = 2$ cm; $F = k|\\Delta l|$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow k = \\dfrac{2}{0{,}02} = 100$ N/m.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Độ giãn ở vị trí cân bằng $\\Delta l_0 = \\dfrac{mg}{k} = \\dfrac{0{,}2\\cdot10}{100} = 0{,}02$ m $= 2$ cm nên $l_{cb} = 30 + 2 = 32$ cm chứ không phải 33 cm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tại $l = 28$ cm vận tốc bằng 0 nên đó là vị trí biên: $A = 32 - 28 = 4$ cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $W = \\dfrac{1}{2}kA^2 = \\dfrac{1}{2}\\cdot100\\cdot0{,}04^2 = 0{,}08$ J $= 80$ mJ chứ không phải 8 mJ.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5917,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "64",
+   "question": "<p>Con lắc lò xo có khối lượng $m=400$ gam, độ cứng $k=160$ N/m dao động điều hoà theo phương thẳng đứng. Biết khi vật có li độ 2 cm thì vận tốc của vật bằng 40 cm/s. Năng lượng dao động của vật là bao nhiêu mJ?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = \\dfrac{1}{2}kx^2 + \\dfrac{1}{2}mv^2$.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot160\\cdot0{,}02^2 + \\dfrac{1}{2}\\cdot0{,}4\\cdot0{,}4^2 = 0{,}032 + 0{,}032 = 0{,}064$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $64$ mJ.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5918,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "10",
+   "question": "<p>Tại vị trí cân bằng, truyền cho quả nặng một năng lượng ban đầu 22,5 mJ để quả nặng dao động điều hoà theo phương thẳng đứng xung quanh vị trí cân bằng. Độ cứng của lò xo là $k=18$ N/m. Chiều dài quỹ đạo của vật bằng bao nhiêu cm?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng thế năng đàn hồi bằng 0 nên cơ năng bằng năng lượng truyền ban đầu: $W = \\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\sqrt{\\dfrac{2W}{k}} = \\sqrt{\\dfrac{2\\cdot0{,}0225}{18}} = 0{,}05$ m $= 5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chiều dài quỹ đạo $L = 2A = 10$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $10$ cm.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5919,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "1,41",
+   "question": "<p>Con lắc lò xo nằm ngang có $k=100$ N/m, $m=1$ kg dao động điều hoà. Khi vật có động năng 10 mJ thì cách vị trí cân bằng 1 cm; khi có động năng 5 mJ thì cách vị trí cân bằng một đoạn là bao nhiêu cm? (làm tròn 2 chữ số thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W = W_d + \\dfrac{1}{2}kx^2$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}01 + \\dfrac{1}{2}\\cdot100\\cdot0{,}01^2 = 0{,}015$ J.</p><p class=\"text-base leading-relaxed my-2\">Khi $W_d = 0{,}005$ J: $\\dfrac{1}{2}\\cdot100\\cdot x_2^2 = 0{,}015 - 0{,}005 = 0{,}01$ nên $x_2^2 = 2.10^{-4}$ m².</p><p class=\"text-base leading-relaxed my-2\">$x_2 = \\sqrt{2}\\ \\text{cm} \\approx 1{,}41$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}41$ cm.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5920,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "250",
+   "question": "<p>Con lắc lò xo gồm vật nhỏ khối lượng 400 gam và lò xo có độ cứng $k$. Kích thích cho vật dao động điều hoà với cơ năng $E=25$ mJ. Khi vật qua vị trí có li độ $x=-1$ cm thì vật có vận tốc $v=-25$ cm/s. Độ cứng $k$ của lò xo bằng bao nhiêu N/m?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = \\dfrac{1}{2}kx^2 + \\dfrac{1}{2}mv^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv^2 = \\dfrac{1}{2}\\cdot0{,}4\\cdot0{,}25^2 = 0{,}0125$ J.</p><p class=\"text-base leading-relaxed my-2\">$0{,}025 = \\dfrac{1}{2}k\\cdot0{,}01^2 + 0{,}0125$ nên $\\dfrac{1}{2}k\\cdot10^{-4} = 0{,}0125$.</p><p class=\"text-base leading-relaxed my-2\">$k = 250$ N/m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $250$ N/m.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5921,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,18",
+   "question": "<p>Một con lắc lò xo đặt nằm ngang gồm vật nặng khối lượng 1 kg và lò xo có độ cứng 100 N/m dao động điều hoà. Trong quá trình dao động chiều dài của lò xo biến thiên từ 20 cm đến 32 cm. Cơ năng của con lắc bằng bao nhiêu J?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ bằng nửa độ chênh chiều dài lớn nhất và nhỏ nhất; cơ năng $W = \\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\dfrac{l_{max}-l_{min}}{2} = \\dfrac{32-20}{2} = 6$ cm $= 0{,}06$ m.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot100\\cdot0{,}06^2 = 0{,}18$ J.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}18$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5922,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,9",
+   "question": "<p>Một vật nặng 500 g dao động điều hoà trên quỹ đạo dài 20 cm và trong khoảng thời gian 3 phút vật thực hiện 540 dao động. Cho $\\pi^2=10$. Cơ năng của vật khi dao động là bao nhiêu J?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng $W = \\dfrac{1}{2}m\\omega^2A^2$, với $A = \\dfrac{L}{2}$ và $\\omega = 2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">$A = \\dfrac{20}{2} = 10$ cm $= 0{,}1$ m; $f = \\dfrac{540}{180} = 3$ Hz nên $\\omega = 6\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$W = \\dfrac{1}{2}\\cdot0{,}5\\cdot(6\\pi)^2\\cdot0{,}1^2 = \\dfrac{1}{2}\\cdot0{,}5\\cdot360\\cdot0{,}01 = 0{,}9$ J (với $\\pi^2 = 10$).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}9$ J.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5924,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "2",
+   "question": "<p>Con lắc lò xo mà vật dao động có khối lượng 1 kg, dao động điều hòa với cơ năng 125 mJ. Tại thời điểm ban đầu vật có vận tốc 25 cm/s và gia tốc $-6,25\\sqrt3$ m/s$^2$. Biên độ dao động của vật là bao nhiêu cm?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng: $W = \\dfrac{1}{2}kx^2 + \\dfrac{1}{2}mv^2$, với $|a| = \\dfrac{k}{m}|x|$ nên $\\dfrac{1}{2}kx^2 = \\dfrac{(ma)^2}{2k}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{1}{2}mv^2 = \\dfrac{1}{2}\\cdot1\\cdot0{,}25^2 = 0{,}03125$ J nên $\\dfrac{(6{,}25\\sqrt{3})^2}{2k} = 0{,}125 - 0{,}03125 = 0{,}09375$.</p><p class=\"text-base leading-relaxed my-2\">$k = \\dfrac{117{,}1875}{2\\cdot0{,}09375} = 625$ N/m.</p><p class=\"text-base leading-relaxed my-2\">$A = \\sqrt{\\dfrac{2W}{k}} = \\sqrt{\\dfrac{0{,}25}{625}} = 0{,}02$ m $= 2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2$ cm.</p>",
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5927,
+  "chu_de": "Bảo toàn cơ năng trong dao động điều hoà",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Bảo toàn cơ năng trong dao động điều hoà",
+   "answer": "0,13",
+   "question": "<p>Một con lắc đơn có chiều dài 1 m, khối lượng quả nặng 100 gam dao động với biên độ góc $30°$ tại nơi có $g=10$ m/s$^2$. Bỏ qua mọi ma sát. Cơ năng của con lắc đơn là bao nhiêu J? (làm tròn 2 chữ số thập phân)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua ma sát nên cơ năng bảo toàn; chọn mốc thế năng tại vị trí cân bằng thì $W = mgl(1-\\cos\\alpha_0)$.</p><p class=\"text-base leading-relaxed my-2\">$W = 0{,}1\\cdot10\\cdot1\\cdot(1-\\cos30^\\circ) = 1\\cdot(1-0{,}866) \\approx 0{,}134$ J.</p><p class=\"text-base leading-relaxed my-2\">Làm tròn hai chữ số thập phân.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $0{,}13$ J.</p>",
+   "difficultySource": null
+  }
+ }
+]

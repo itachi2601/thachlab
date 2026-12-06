@@ -86,6 +86,7 @@
 - [Pháp lý & bản quyền](project_thachlab_phap_ly_ban_quyen.md) — treo nhãn nguồn câu
 - [KHTN 9 cơ học 129–131](project_thachlab_l9_co_hoc_129_131.md) — chờ duyệt
 - [TA giao BTVN riêng](project_thachlab_ta_giao_btvn_rieng.md) — chưa thử thật
+- [Đồng bộ portal GVCN](project_thachlab_dong_bo_portal_gvcn.md) — /dong-bo-portal-gvcn, UI tab Sinh hoạt lớp
 - [Tab CTTC + hộp thư](project_thachlab_cttc_tab_hop_thu.md) — chưa kiểm đăng nhập
 - [Quy chế + bảng việc TA](project_thachlab_ta_policy.md) — chưa tự tính
 ## Việc đang làm
@@ -120,3 +121,4 @@
 - [Website Khoa Cơ khí mới](project_ck_caothang_website.md) — ~/Projects/ck-caothang; bản thử chờ thầy tạo repo + tên miền
 - [ABET thu dữ liệu PI](project_abet_thu_du_lieu_pi.md) — ĐÃ CHUYỂN sang ck-caothang 01/12/2026; thachlab chỉ còn trang chuyển hướng
 - [Ca thực hành /giang-vien](project_thachlab_giang_vien_ca_thuc_hanh.md) — DB đã chạy, chưa deploy, chưa thử TK thật
+- [Ngân hàng tự soạn theo dạng web](project_thachlab_ngan_hang_tu_soan_web.md) — VL12 Ch.4 35 câu đang Hiện

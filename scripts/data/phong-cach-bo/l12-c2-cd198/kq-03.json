@@ -1,0 +1,436 @@
+[
+ {
+  "id": 457574,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Bốn ý cùng Đúng; đổi ý a) thành 'nhiệt độ ổn định t bằng nhiệt độ môi trường' (Sai) và viết lại lời giải theo từng ý.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Nhiệt độ ổn định t của nước bằng nhiệt độ môi trường $t_0$.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt năng truyền từ điện trở sang nước và từ nước ra môi trường.",
+     "answer": true
+    },
+    {
+     "text": "Khi nhiệt độ ổn định, công suất tỏa nhiệt của điện trở cho nước và công suất tỏa nhiệt của nước cho môi trường bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Nhóm vẽ đồ thị biểu diễn sự phụ thuộc của △t = t ‒ t0 vào P. Nếu đồ thị sau khi xử lí có dạng là đường thẳng đi qua gốc tọa độ thì nhận định ban đầu của nhóm là đúng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. $t_0$ là số chỉ nhiệt kế khi chưa đóng khoá k, tức nhiệt độ môi trường; khi ổn định nước nóng hơn môi trường ($t\\gt t_0$) nên vẫn truyền nhiệt ra môi trường.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điện trở toả nhiệt truyền cho nước; nước nóng hơn môi trường nên truyền nhiệt ra môi trường.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Nhiệt độ ổn định nghĩa là nhiệt nước nhận từ điện trở mỗi giây bằng nhiệt nước toả ra môi trường mỗi giây: $P=P_{tản}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Với $P_{tản}=k(t-t_0)$ và $P=P_{tản}$ thì $P=k\\Delta t$, nên $\\Delta t$ tỉ lệ thuận với $P$: đồ thị là đường thẳng qua gốc toạ độ.</p>",
+   "distractorNotes": {
+    "0": "Nước ổn định ở nhiệt độ t cao hơn môi trường; t0 là nhiệt độ môi trường (số chỉ ban đầu)."
+   }
+  }
+ },
+ {
+  "id": 457616,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B1",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Đề ghi 34 °C nhưng thang nhiệt kế trong hình bắt đầu từ 35 °C; ba nhiễu 'dễ sử dụng', 'thẩm mỹ', 'tiết kiệm chi phí' là bịa; đáp án dài nhất.",
+  "moi": {
+   "question": "Bảng chia độ của nhiệt kế y tế chỉ có từ 35 °C đến 42 °C vì <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790260044984-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "thuỷ ngân chỉ dãn nở đều trong khoảng nhiệt độ này.",
+    "nhiệt độ cơ thể người chỉ thay đổi trong khoảng này.",
+    "ngoài khoảng này thuỷ ngân bị đông đặc hoặc sôi.",
+    "nhiệt độ môi trường xung quanh luôn nằm trong khoảng này."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt kế y tế chỉ dùng đo thân nhiệt, mà nhiệt độ cơ thể người chỉ thay đổi trong khoảng từ khoảng $35\\ ^\\circ\\text{C}$ đến $42\\ ^\\circ\\text{C}$ nên thang chia chỉ cần trong khoảng đó.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì thuỷ ngân dãn nở đều trong khoảng nhiệt độ rộng hơn nhiều.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì thuỷ ngân đông đặc ở khoảng $-39\\ ^\\circ\\text{C}$ và sôi ở khoảng $357\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì nhiệt độ môi trường có thể thấp hơn $35\\ ^\\circ\\text{C}$ hoặc cao hơn $42\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Thuỷ ngân dãn nở đều trong khoảng nhiệt độ rộng hơn thang y tế.",
+    "C": "Thuỷ ngân đông đặc ở −39 °C và sôi ở 357 °C, xa ngoài khoảng 35–42 °C.",
+    "D": "Nhiệt độ môi trường biến đổi rộng, không giới hạn trong 35–42 °C."
+   }
+  }
+ },
+ {
+  "id": 457860,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đáp số 10 lít đúng (V1 + V2 = 30, 60V1 = 30V2); sửa lỗi 'trao đối', đơn vị °C sát số; lời giải ghi nhầm 'V1 = V2 = 30', thiếu dòng chốt.",
+  "moi": {
+   "question": "Vào vụ Đông Xuân ở miền Bắc nước ta, do thời tiết lạnh, khi ngâm thóc giống để gieo cấy, người ta thường dùng nước ấm khoảng 40 °C bằng cách đun sôi nước rồi pha với nước lạnh để kích thích hạt nảy mầm. Một người nông dân cần ngâm 10 kg thóc giống với tỷ lệ 3 lít nước (ở 40 °C) cho mỗi kg thóc. Coi sự trao đổi nhiệt với bên ngoài và sự thay đổi khối lượng riêng của nước theo nhiệt độ không đáng kể. Phải đổ bao nhiêu lít nước sôi 100 °C vào nước lạnh 10 °C để đủ ngâm số thóc trên (làm tròn kết quả đến chữ số hàng đơn vị)? <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1790259951606-hinh-12.jpg\" alt=\"Hình 12\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thể tích nước ấm $40\\ ^\\circ\\text{C}$ cần để ngâm $10$ kg thóc: $V=10\\cdot3=30$ lít.</p><p class=\"text-base leading-relaxed my-2\">Gọi $V_1$ là thể tích nước sôi $100\\ ^\\circ\\text{C}$, $V_2$ là thể tích nước lạnh $10\\ ^\\circ\\text{C}$: $V_1+V_2=30$ (1).</p><p class=\"text-base leading-relaxed my-2\">Khối lượng riêng nước coi như không đổi nên khối lượng tỉ lệ thuận thể tích; nhiệt nước sôi toả bằng nhiệt nước lạnh thu: $V_1c(100-40)=V_2c(40-10)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_2=2V_1$ (2).</p><p class=\"text-base leading-relaxed my-2\">Thay (2) vào (1): $3V_1=30$ $\\Rightarrow V_1=10$ lít.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 lít.</p>"
+  }
+ },
+ {
+  "id": 458226,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh thí nghiệm có bảng số liệu rõ; bốn ý một khái niệm (cùng nhiệt độ không truyền nhiệt, chiều truyền theo nhiệt độ, nội năng giảm khi nhiệt độ giảm), 2 đúng 2 sai, đã kiểm lại với bảng."
+ },
+ {
+  "id": 458258,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: ngăn 1 có khối lượng 2m, k(2t1−t2−t3) = 75k, Δt2 = 0,4 °C, Δt3 = 1,6 °C, tỉ số 4 khớp đáp án và hình ba ngăn."
+ },
+ {
+  "id": 458281,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đề nói 'bảng sau' nhưng ảnh chèn chỉ là ảnh bộ thí nghiệm, không có bảng t_max theo độ dày d của B1–B4 nên học sinh không làm được ý b), c), d); lời giải lại chèn ảnh công thức có chữ 'thukhoadaihoc.vn' và gõ lẫn 20,2 với 20,0."
+ },
+ {
+  "id": 458481,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Trùng ý với câu 446866 (chiều truyền nhiệt do nhiệt độ quyết định); đáp án B là phương án duy nhất dùng 'nhiệt độ' trong khi ba phương án còn lại dùng 'nhiệt năng' nên lộ đáp án; giữ câu 446866."
+ },
+ {
+  "id": 463847,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đáp án A dài nhất, nhiễu 'khối lượng', 'thể tích', 'số phân tử' ngắn và bịa; thay bằng hiểu lầm kinh điển (vật chứa nhiệt lượng, nhiệt độ cho biết nội năng, thời gian cân bằng).",
+  "moi": {
+   "options": [
+    "Nhiệt lượng mà mỗi vật đang chứa và khối lượng của chúng.",
+    "Nội năng của vật lớn hay nhỏ so với vật còn lại.",
+    "Thời gian cần để hai vật đạt trạng thái cân bằng nhiệt.",
+    "Chiều truyền nhiệt giữa hai vật và trạng thái cân bằng nhiệt."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt độ cho biết chiều truyền nhiệt: nhiệt tự truyền từ vật có nhiệt độ cao sang vật có nhiệt độ thấp, và hai vật cùng nhiệt độ thì cân bằng nhiệt.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì vật không chứa nhiệt lượng; nhiệt lượng là số đo phần nhiệt năng truyền đi.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì nội năng còn phụ thuộc khối lượng và chất, vật nhiệt độ cao có thể có nội năng nhỏ hơn.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì thời gian cân bằng phụ thuộc cách tiếp xúc và vật liệu, không đọc được từ nhiệt độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Vật không chứa nhiệt lượng; nhiệt lượng là phần nhiệt năng được truyền.",
+    "B": "Nội năng còn phụ thuộc khối lượng và chất, không chỉ nhiệt độ.",
+    "C": "Nhiệt độ không cho biết thời gian cần để cân bằng nhiệt."
+   }
+  }
+ },
+ {
+  "id": 463848,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 446866 (nhiệt truyền từ vật nhiệt độ cao sang vật nhiệt độ thấp); giữ câu 446866."
+ },
+ {
+  "id": 463851,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý (nguyên lí nhiệt kế chất lỏng), 4 phương án là bốn loại nhiệt kế quen thuộc trong SGK, cùng cấu trúc."
+ },
+ {
+  "id": 463853,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B7",
+   "B1"
+  ],
+  "ly_do": "Đề không có bối cảnh; ý c) 'chỉ đo vật thấp hơn −273 °C' là bịa; ý d) nói áp suất không đổi trong khi lời giải thừa nhận cả hai cách; đổi c), d) và thêm bối cảnh.",
+  "moi": {
+   "question": "Khi tìm hiểu về các loại nhiệt kế thường dùng, một nhóm học sinh đưa ra các nhận định sau.",
+   "statements": [
+    {
+     "text": "Nhiệt kế thường dùng dựa trên sự nở dài của cột chất lỏng trong ống thuỷ tinh.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt kế kim loại dựa trên sự nở dài của thanh kim loại mỏng thẳng hoặc xoắn ốc.",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt kế y tế thuỷ ngân có thể dùng để đo nhiệt độ của nước đang sôi.",
+     "answer": false
+    },
+    {
+     "text": "Nhiệt kế khí thể tích không đổi dựa vào sự thay đổi áp suất của một lượng khí xác định khi nhiệt độ thay đổi.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Nhiệt kế thuỷ ngân và nhiệt kế rượu dựa trên sự nở vì nhiệt của cột chất lỏng trong ống thuỷ tinh.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Nhiệt kế kim loại dựa trên sự nở (biến dạng) vì nhiệt của thanh kim loại mỏng, thẳng hoặc xoắn ốc.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Thang đo của nhiệt kế y tế chỉ khoảng từ $35\\ ^\\circ\\text{C}$ đến $42\\ ^\\circ\\text{C}$, nước sôi ở $100\\ ^\\circ\\text{C}$ vượt quá thang đo và làm hỏng nhiệt kế.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ở thể tích không đổi, áp suất của một lượng khí xác định thay đổi theo nhiệt độ nên đo áp suất suy ra được nhiệt độ.</p>",
+   "distractorNotes": {
+    "2": "Thang đo nhiệt kế y tế chỉ 35–42 °C, không đo được nước sôi 100 °C."
+   }
+  }
+ },
+ {
+  "id": 564358,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đáp số 0,47 kg đúng; ký hiệu m bị mất ('quả cầu nhôm = 0,15 kg'), đề thiếu yêu cầu làm tròn; nhiễu 0,75/0,57/0,74 không ứng với lỗi tính nào, thay bằng 0,50 (lấy 100−20), 0,09 (lấy Δt nước = 25), 10,7 (đổi chỗ c).",
+  "moi": {
+   "question": "Thả một quả cầu nhôm khối lượng $m=0{,}15$ kg được đun nóng tới $100\\ ^\\circ\\text{C}$ vào một cốc nước ở $20\\ ^\\circ\\text{C}$. Sau một thời gian nhiệt độ của quả cầu và của nước đều bằng $25\\ ^\\circ\\text{C}$. Tính khối lượng nước (làm tròn kết quả đến chữ số hàng phần trăm). Coi như chỉ có quả cầu và nước truyền nhiệt cho nhau; $c_{Al}=880$ J/(kg.K), $c_{H_2O}=4200$ J/(kg.K).",
+   "options": [
+    "$0{,}50$ kg",
+    "$0{,}47$ kg",
+    "$0{,}09$ kg",
+    "$10{,}7$ kg"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ quả cầu và nước trao đổi nhiệt nên $Q_{toả}=Q_{thu}$: $m_{Al}c_{Al}(100-25)=m_nc_n(25-20)$.</p><p class=\"text-base leading-relaxed my-2\">$m_n=\\dfrac{0{,}15\\cdot880\\cdot75}{4200\\cdot5}\\approx0{,}47$ kg.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $0{,}50$ kg là kết quả khi lấy độ giảm nhiệt của nhôm là $100-20=80\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $0{,}09$ kg là kết quả khi lấy độ tăng nhiệt của nước là $25\\ ^\\circ\\text{C}$ thay cho $5\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $10{,}7$ kg là kết quả khi đổi chỗ hai nhiệt dung riêng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy độ giảm nhiệt của nhôm là 100 − 20 = 80 °C thay cho 75 °C.",
+    "C": "Lấy độ tăng nhiệt của nước là 25 °C thay cho 5 °C.",
+    "D": "Đổi chỗ nhiệt dung riêng của nhôm và nước."
+   }
+  }
+ },
+ {
+  "id": 568424,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp án 21,2 °C đúng (m ≈ 0,106 kg, t_cb ≈ 21,25 °C); chỉ lỗi lặp chữ 'một một'.",
+  "moi": {
+   "question": "Có hai bình cách nhiệt, bình thứ nhất chứa  $m_1=3 kg$  nước ở  $t_1=80^{^{\\circ}}C$ , bình thứ hai chứa  $m_2=5 kg$  nước ở  $t_2=20^{^{\\circ}}C$ . Người ta rót một lượng nước có khối lượng m từ bình (1) vào bình (2). Khi bình (2) đã cân bằng nhiệt là  $t_{cb}$ , thì người ta lại rót một lượng nước có khối lượng đúng bằng m từ bình (2) sang bình (1), nhiệt độ ở bình (1) sau khi cân bằng là  $\\theta_{cb}=77,92^{^{\\circ}}C$ . Nhiệt độ  $t_{cb}$  gần giá trị nào nhất sau đây?"
+  }
+ },
+ {
+  "id": 570390,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B10"
+  ],
+  "ly_do": "Trùng ý với câu 457860 (nước sôi pha nước lạnh ngâm thóc); câu này còn mâu thuẫn: đề nói nước ấm 40 °C nhưng lời giải và đáp án 6,67 tính với 30 °C; giữ câu 457860."
+ },
+ {
+  "id": 574043,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 448198 (cùng nhiệt độ thì không truyền nhiệt, nhiễu nội năng); giữ câu 448198."
+ },
+ {
+  "id": 575017,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [],
+  "ly_do": "Đáp án gốc D ('cán thấp hơn lưỡi'), nhưng lời giải tự kết luận lưỡi thép và cán gỗ cân bằng nhiệt nên cùng nhiệt độ (phương án A); đề còn dùng tên riêng 'bạn Hải'. Tự giải: cùng nằm ngoài nắng lâu thì xấp xỉ bằng nhau, đáp án nên là A; thầy quyết đổi hay bỏ."
+ },
+ {
+  "id": 575500,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Đáp án D đúng; lời giải theo kiểu 'Phương pháp/Cách giải' thiếu 'Sai vì' cho phương án A, B, C.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt tự truyền từ vật có nhiệt độ cao hơn sang vật có nhiệt độ thấp hơn. Nhiệt truyền từ N sang M nên ban đầu M có nhiệt độ thấp hơn N.</p><p class=\"text-base leading-relaxed my-2\">A, B. Sai vì chiều truyền nhiệt không phụ thuộc nhiệt dung riêng của hai vật.</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì nếu M nóng hơn N thì nhiệt đã truyền từ M sang N.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chiều truyền nhiệt do nhiệt độ quyết định, không do nhiệt dung riêng.",
+    "B": "Chiều truyền nhiệt do nhiệt độ quyết định, không do nhiệt dung riêng.",
+    "C": "Nếu M nóng hơn N, nhiệt đã truyền từ M sang N."
+   }
+  }
+ },
+ {
+  "id": 578821,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: t1 ≈ 28,6 °C, Q toả = 2280 J, nước đá 5 g tan hết (cần 1691 J); bốn ý một khái niệm khớp đáp án, bối cảnh bình cách nhiệt rõ."
+ },
+ {
+  "id": 579733,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Ý d) đặt dữ kiện giữa câu và tiền đề mâu thuẫn: nếu hỗn hợp xuống 8 °C thì đá phải tan hết, nhưng lời giải lại cho 0,14 kg đá còn lại; viết lại d) (đá chỉ tan một phần, cân bằng ở 0 °C) và đưa dữ kiện lên đề; ý c) 'câu b' → 'ý b)'.",
+  "moi": {
+   "question": "Một nhân viên pha chế một mẫu trà sữa bằng cách trộn các chất lỏng lại với nhau, gồm: nước trà đen (mẫu T), nước đường nâu (mẫu D) và sữa tươi (mẫu S). Các mẫu chất lỏng này chỉ trao đổi nhiệt lẫn nhau mà không gây ra các phản ứng hóa học. Bỏ qua sự trao đổi nhiệt với môi trường. Nhiệt độ trước khi trộn của mẫu T, mẫu D và mẫu S lần lượt là 22 °C, 25 °C và 30 °C. Khối lượng của mẫu T, mẫu D và mẫu S lần lượt là  $m_T$  (kg),  $m_D$  (kg) và  $m_S$  (kg). Biết rằng:<br>Khi trộn mẫu T với mẫu D với nhau thì nhiệt độ cân bằng của hệ là 24 °C.<br>Khi trộn mẫu D với mẫu S với nhau thì nhiệt độ cân bằng của hệ là 28 °C.<br>Biết nước trà đen có nhiệt dung riêng $c_T=4100$ J/(kg.K), khối lượng $m_T=0{,}08$ kg; nhiệt nóng chảy riêng của nước đá là $3{,}34\\cdot10^{5}$ J/kg.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/132/1791045416666-hinh-14.png\" alt=\"Hình 14\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Nhiệt độ cân bằng của hệ khi trộn mẫu T với mẫu S là  $t_1=28 ℃$ .",
+     "answer": true
+    },
+    {
+     "text": "Nhiệt độ cân bằng của hệ khi trộn cả ba mẫu là  $t_2=27 ℃$ .",
+     "answer": true
+    },
+    {
+     "text": "Nếu nhân viên này pha thêm một mẫu sữa tươi (có khối lượng  $m_S$  (kg)) nữa vào hỗn hợp ba mẫu ở ý b) thì nhiệt độ cân bằng của hệ lúc này là  $t_3=28 ℃$ .",
+     "answer": true
+    },
+    {
+     "text": "Nếu nhân viên tiếp tục thêm 0,3 kg nước đá ở 0 °C vào hỗn hợp ở ý c) thì nước đá tan hoàn toàn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gọi nhiệt dung của mẫu T là $C_T=m_Tc_T$. Từ hai lần trộn đầu: $2C_T=C_D$ và $3C_D=2C_S$, suy ra $C_D=2C_T$, $C_S=3C_T$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Trộn T với S: $C_T(t_1-22)=3C_T(30-t_1)$, tức $t_1-22=90-3t_1$ $\\Rightarrow t_1=28\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Trộn cả ba mẫu: $t_2=\\dfrac{C_T\\cdot22+2C_T\\cdot25+3C_T\\cdot30}{6C_T}=27\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thêm một mẫu S: $t_3=\\dfrac{6C_T\\cdot27+3C_T\\cdot30}{9C_T}=28\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hỗn hợp ở ý c) có nhiệt dung $9C_T=9\\cdot0{,}08\\cdot4100=2952$ J/K; hạ từ $28\\ ^\\circ\\text{C}$ xuống $0\\ ^\\circ\\text{C}$ toả $2952\\cdot28=82\\,656$ J. Nhiệt cần để làm tan hết $0{,}3$ kg đá là $3{,}34\\cdot10^{5}\\cdot0{,}3=100\\,200$ J, lớn hơn nhiệt toả ra nên đá không tan hết, nhiệt độ cân bằng là $0\\ ^\\circ\\text{C}$.</p>",
+   "distractorNotes": {
+    "3": "Nhiệt toả khi hạ về 0 °C chỉ 82 656 J, nhỏ hơn 100 200 J cần để tan hết 0,3 kg đá."
+   }
+  }
+ },
+ {
+  "id": 579737,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tự giải: 12,5t = 7,5t + 1000 nên t = 200 s, khớp đáp án; một bài cân bằng nhiệt 2 bước, đề đủ dữ kiện và yêu cầu rõ."
+ },
+ {
+  "id": 581386,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 385909 (tay chạm sắt/gỗ, đáp án T1 > T2 = T3); giữ câu 385909."
+ },
+ {
+  "id": 585104,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đáp án 3/10 đúng; nhiễu 1/30, 1/13, 13/1 không ứng với lỗi tính nào; thay bằng 10/3 (đảo tỉ số), 3/13 (lấy 150−20), 13/3.",
+  "moi": {
+   "options": [
+    "$\\dfrac{m_1c_1}{m_2c_2}=\\dfrac{10}{3}$.",
+    "$\\dfrac{m_1c_1}{m_2c_2}=\\dfrac{3}{13}$.",
+    "$\\dfrac{m_1c_1}{m_2c_2}=\\dfrac{3}{10}$.",
+    "$\\dfrac{m_1c_1}{m_2c_2}=\\dfrac{13}{3}$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bỏ qua mất nhiệt nên $Q_{toả}=Q_{thu}$: $m_1c_1(150-50)=m_2c_2(50-20)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{m_1c_1}{m_2c_2}=\\dfrac{30}{100}=\\dfrac{3}{10}$.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì đây là tỉ số đảo $\\dfrac{m_2c_2}{m_1c_1}$.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì đây là kết quả khi lấy độ giảm nhiệt của vật là $150-20=130\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì vừa lấy $150-20$ vừa đảo tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đảo tỉ số m2c2 / m1c1.",
+    "B": "Lấy độ giảm nhiệt của vật là 150 − 20 = 130 °C.",
+    "D": "Vừa lấy 150 − 20 vừa đảo tỉ số."
+   }
+  }
+ },
+ {
+  "id": 592092,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Trùng ý với câu 385909 (tay chạm sắt/gỗ, đáp án T1 > T2 = T3); giữ câu 385909."
+ },
+ {
+  "id": 592118,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Đáp số 0,5 đúng (25/50); đề chưa ghi yêu cầu làm tròn; gọi thống nhất 'nước lạnh'. [Dò lần 2: thêm yêu cầu làm tròn]",
+  "moi": {
+   "question": "Để pha sữa bột cho con, một người mẹ đã dùng nước lạnh ở 25 °C pha với nước nóng ở 100 °C để thu được 180 ml nước ấm ở 50 °C. Biết khối lượng riêng của nước là 997 kg/m<sup>3</sup>, nhiệt dung riêng của nước là 4200 J/kg.K. Tỉ số giữa lượng nước nóng và nước lạnh bằng bao nhiêu (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 594362,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B5",
+   "B7"
+  ],
+  "ly_do": "Phương án D 'cơ thể truyền nhiệt ra môi trường' cũng đúng nên có hai đáp án; C 'tia cực tím' là bịa; thay bằng hiểu lầm 'lạnh truyền vào cơ thể' và các phương án sai rõ ràng.",
+  "moi": {
+   "options": [
+    "hơi lạnh truyền vào trong cơ thể.",
+    "nhiệt độ môi trường giảm thêm.",
+    "cơ thể mất nhiệt quá nhanh.",
+    "cơ thể nhận thêm nhiệt từ môi trường."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khi trời lạnh, nhiệt độ cơ thể cao hơn môi trường nên cơ thể toả nhiệt ra ngoài; áo ấm là vật cách nhiệt, làm cơ thể không mất nhiệt quá nhanh.</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì không có \"lạnh\" truyền vào cơ thể; chỉ có nhiệt truyền từ cơ thể ra môi trường.</p><p class=\"text-base leading-relaxed my-2\">B. Sai vì áo không làm thay đổi nhiệt độ môi trường.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì môi trường lạnh hơn cơ thể nên cơ thể không nhận thêm nhiệt từ môi trường.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Không có lạnh truyền vào; nhiệt truyền từ cơ thể ra môi trường.",
+    "B": "Áo không làm thay đổi nhiệt độ môi trường.",
+    "D": "Môi trường lạnh hơn cơ thể nên cơ thể không nhận nhiệt từ đó."
+   }
+  }
+ },
+ {
+  "id": 595370,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp án C đúng (m1/m2 = 2c2/c1); bảng thiếu ký hiệu ° ở đơn vị nhiệt độ '(C)'.",
+  "moi": {
+   "question": "Một bình kín có vỏ cách nhiệt được chia làm hai phần bởi một lớp ngăn mỏng, cách nhiệt. Ở hai phần của bình, chứa hai chất lỏng không tác dụng hóa học với nhau và có các thông số sau:<br>Khối lượng (kg)\tNhiệt dung riêng (J/(kg.K))\tNhiệt độ ban đầu (°C)<br>Phần chất lỏng thứ nhất\t$m_1$\t$c_1$\t$t_1$<br>Phần chất lỏng thứ hai\t$m_2$\t$c_2$\t$t_2$<br>Sau khi lớp ngăn được phá bỏ, nhiệt độ khi cân bằng của hỗn hợp là t (°C). Biết rằng,  $3\\left(t_1-t\\right)=t_1-t_2$ . Tỉ số  $\\frac{m_1}{m_2}$  bằng"
+  }
+ },
+ {
+  "id": 596124,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Đáp số đúng là 1,14 °C (62 000 / 54 500 = 1,1376) nhưng phương án ghi '1,10 C'; ba nhiễu −2,5/−1,9/3,5 không ứng với lỗi tính nào; đề mất đơn vị nhiệt độ và thiếu yêu cầu làm tròn.",
+  "moi": {
+   "question": "Ba chất lỏng không tác dụng hoá học với nhau được trộn lẫn vào nhau trong một nhiệt lượng kế; chúng có khối lượng lần lượt là $m_1=1$ kg, $m_2=10$ kg, $m_3=5$ kg, nhiệt dung riêng lần lượt là $c_1=2000$ J/(kg.K), $c_2=4000$ J/(kg.K), $c_3=2500$ J/(kg.K) và nhiệt độ lần lượt là $t_1=6\\ ^\\circ\\text{C}$, $t_2=20\\ ^\\circ\\text{C}$, $t_3=-60\\ ^\\circ\\text{C}$. Bỏ qua sự trao đổi nhiệt với nhiệt lượng kế và với môi trường. Nhiệt độ của hỗn hợp khi xảy ra cân bằng nhiệt là (làm tròn kết quả đến chữ số hàng phần trăm)",
+   "options": [
+    "$-5{,}88\\ ^\\circ\\text{C}$",
+    "$1{,}14\\ ^\\circ\\text{C}$",
+    "$28{,}66\\ ^\\circ\\text{C}$",
+    "$-11{,}33\\ ^\\circ\\text{C}$"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba chất lỏng chỉ trao đổi nhiệt với nhau nên $\\sum m_ic_i(t_i-t)=0$.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{m_1c_1t_1+m_2c_2t_2+m_3c_3t_3}{m_1c_1+m_2c_2+m_3c_3}$</p><p class=\"text-base leading-relaxed my-2\">Tử số: $2000\\cdot6+40000\\cdot20+12500\\cdot(-60)=62\\,000$; mẫu số: $2000+40000+12500=54\\,500$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow t=\\dfrac{62\\,000}{54\\,500}\\approx1{,}14\\ ^\\circ\\text{C}$</p><p class=\"text-base leading-relaxed my-2\">A. Sai vì $-5{,}88\\ ^\\circ\\text{C}$ là kết quả khi quên nhiệt dung riêng (chỉ lấy trung bình theo khối lượng).</p><p class=\"text-base leading-relaxed my-2\">C. Sai vì $28{,}66\\ ^\\circ\\text{C}$ là kết quả khi lấy nhầm dấu $t_3=+60\\ ^\\circ\\text{C}$.</p><p class=\"text-base leading-relaxed my-2\">D. Sai vì $-11{,}33\\ ^\\circ\\text{C}$ là trung bình cộng ba nhiệt độ, bỏ qua khối lượng và nhiệt dung riêng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên nhiệt dung riêng, chỉ lấy trung bình theo khối lượng.",
+    "C": "Lấy nhầm dấu t3 = +60 °C.",
+    "D": "Lấy trung bình cộng ba nhiệt độ."
+   }
+  }
+ },
+ {
+  "id": 598408,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bối cảnh (hai chất lỏng nhiệt dung bằng nhau), bốn ý một khái niệm dứt khoát; tự giải: t = (t1 + t2)/2 khi bỏ qua mất mát, mất mát ra môi trường lạnh làm t nhỏ hơn."
+ },
+ {
+  "id": 600322,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B5"
+  ],
+  "ly_do": "Trùng ý (gần như y hệt) với câu 446866 (nhiệt chỉ tự truyền từ A sang B khi nhiệt độ A lớn hơn B); câu này còn thiếu dấu chấm ở hai phương án; giữ câu 446866."
+ },
+ {
+  "id": 600325,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đáp án D đúng (T_A = (200 + 3T_L)/5); đề lỗi gõ 'TA((°C)', 'TL((°C)', 'này mầm' (→ nảy mầm).",
+  "moi": {
+   "question": "Để diệt trừ các bào tử nấm và kích thích quá trình nảy mầm của hạt giống lúa, người nông dân đã sử dụng một kinh nghiệm dân gian là ngâm chúng vào trong nước ấm theo công thức “hai sôi, ba lạnh”. Tức là nước ấm ở nhiệt độ $T_A$ (°C) được tạo ra bằng cách pha hai phần nước sôi ($100\\ ^\\circ\\text{C}$) với ba phần nước lạnh ở nhiệt độ $T_L$ (°C). Chọn biểu thức đúng."
+  }
+ }
+]

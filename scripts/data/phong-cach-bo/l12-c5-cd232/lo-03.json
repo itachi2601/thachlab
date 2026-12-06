@@ -1,0 +1,87 @@
+[
+ {
+  "id": 1569133,
+  "chu_de": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+   "answer": "50",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Với chùm gamma của một nguồn, lớp chì dày $1{,}2$ cm làm suất liều giảm một nửa (bề dày giảm một nửa). Khi chưa có tấm chắn, suất liều tại một điểm là $400$ µSv/h. Đặt thêm tấm chì dày $3{,}6$ cm giữa nguồn và điểm đó thì suất liều còn bao nhiêu µSv/h?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi lớp chì dày bằng bề dày giảm một nửa làm suất liều giảm $2$ lần, nên qua $n$ lớp: $\\dot H = \\dfrac{\\dot H_0}{2^n}$.</p><p class=\"text-base leading-relaxed my-2\">$n = \\dfrac{3{,}6}{1{,}2} = 3$.</p><p class=\"text-base leading-relaxed my-2\">$\\dot H = \\dfrac{400}{2^3} = 50$ µSv/h.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 50 µSv/h.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1569134,
+  "chu_de": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+   "answer": "4",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ở khoảng cách $2{,}0$ m tính từ một nguồn gamma điểm, suất liều là $64$ µSv/h. Người làm việc lùi ra $4{,}0$ m và đặt thêm một tấm chắn có bề dày bằng hai lần bề dày giảm một nửa. Suất liều tại chỗ mới bằng bao nhiêu µSv/h?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Phối hợp hai nguyên tắc: khoảng cách (suất liều tỉ lệ nghịch $r^2$) và che chắn (mỗi bề dày giảm một nửa làm suất liều giảm $2$ lần).</p><p class=\"text-base leading-relaxed my-2\">Lùi từ $2{,}0$ m ra $4{,}0$ m: suất liều giảm $\\left(\\dfrac{4{,}0}{2{,}0}\\right)^2 = 4$ lần, còn $16$ µSv/h.</p><p class=\"text-base leading-relaxed my-2\">Qua tấm chắn $2$ bề dày giảm một nửa: giảm thêm $2^2 = 4$ lần, còn $4$ µSv/h.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 4 µSv/h.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1569135,
+  "chu_de": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong chụp ảnh kiểm tra mối hàn đường ống, người ta dùng nguồn gamma iridium-192 (coi như nguồn điểm) đặt trong hộp chì, đưa nguồn ra bằng cáp điều khiển từ xa.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Đứng xa nguồn gấp đôi thì liều nhận được giảm $2$ lần.",
+     "answer": false
+    },
+    {
+     "text": "Điều khiển nguồn bằng cáp dài từ xa là áp dụng nguyên tắc khoảng cách.",
+     "answer": true
+    },
+    {
+     "text": "Một tấm nhựa dày $1$ cm chắn tia gamma hiệu quả như tấm chì cùng bề dày.",
+     "answer": false
+    },
+    {
+     "text": "Ở cùng một vị trí, liều nhận được tỉ lệ thuận với thời gian đứng gần nguồn.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Với nguồn điểm, suất liều tỉ lệ nghịch với bình phương khoảng cách, nên xa gấp đôi thì liều giảm $4$ lần chứ không phải $2$ lần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Cáp dài giúp người thao tác ở xa nguồn, giảm suất liều theo khoảng cách.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tia gamma đâm xuyên mạnh; vật liệu có khối lượng riêng lớn như chì chắn tốt hơn nhiều so với nhựa cùng bề dày.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Liều $H = \\dot H \\cdot t$; ở cùng vị trí suất liều không đổi nên liều tỉ lệ thuận với thời gian.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1569136,
+  "chu_de": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Nguyên tắc an toàn khi làm việc với nguồn phóng xạ",
+   "answer": "2",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một kỹ thuật viên cần làm việc $30$ phút gần một nguồn gamma điểm. Ở khoảng cách $1{,}0$ m, suất liều là $200$ µSv/h. Liều cho phép đối với công việc này là $25$ µSv. Kỹ thuật viên phải đứng cách nguồn tối thiểu bao nhiêu mét?</p>",
+   "difficulty": "kho",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Liều $H = \\dot H \\cdot t$ và suất liều tỉ lệ nghịch bình phương khoảng cách: $\\dot H(r) = \\dot H_1 \\left(\\dfrac{r_1}{r}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">Nếu đứng ở $1{,}0$ m: $H = 200 \\cdot 0{,}5 = 100$ µSv, gấp $4$ lần liều cho phép.</p><p class=\"text-base leading-relaxed my-2\">Cần suất liều giảm $4$ lần: $\\left(\\dfrac{r}{1{,}0}\\right)^2 = 4 \\Rightarrow r = 2$ m.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2 m.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

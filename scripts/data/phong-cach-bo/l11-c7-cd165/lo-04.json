@@ -1,0 +1,734 @@
+[
+ {
+  "id": 1540688,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Một sóng cơ truyền dọc theo trục Ox. Phương trình dao động của phần tử tại một điểm trên phương truyền sóng là $u=5cos\\left(10\\pi t-\\pi x\\right)$  (u, tính bằng mm, x tính bằng mét, t tính bằng giây ). Những phát biểu sau đây, phát biểu nào đúng, phát biểu nào sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Biên độ của sóng là 10 mm.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì sóng là T = 0,2 s.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng là 2 m.",
+     "answer": true
+    },
+    {
+     "text": "Tại điểm M có tọa độ là 5 m, vào thời điểm t = 1 s thì li độ của điểm M là 5mm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">So sánh $u=5\\cos(10\\pi t-\\pi x)$ với $u=A\\cos\\left(\\omega t-\\dfrac{2\\pi x}{\\lambda}\\right)$: $A=5\\ \\text{mm}$, $\\omega=10\\pi\\ \\text{rad/s}$, $\\dfrac{2\\pi}{\\lambda}=\\pi$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Biên độ là $A=5\\ \\text{mm}$ chứ không phải 10 mm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{10\\pi}=0{,}2\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\lambda=\\dfrac{2\\pi}{\\pi}=2\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $u=5\\cos(10\\pi\\cdot1-\\pi\\cdot5)=5\\cos5\\pi=-5\\ \\text{mm}$ chứ không phải $5\\ \\text{mm}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540874,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "chậm pha hơn sóng tại A góc 12π/5 rad.",
+    "sớm pha hơn sóng tại A góc 12π/5 rad.",
+    "cùng pha với sóng tại A.",
+    "ngược pha với sóng tại A."
+   ],
+   "question": "Sóng truyền từ A đến M với bước sóng λ = 5 cm, M cách A một đoạn 6 cm. Sóng tại M",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ $A$ đến $M$ nên pha dao động tại $M$ trễ so với pha tại $A$ một lượng bằng $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$, với $d = AM$ là khoảng cách truyền sóng.</p><p class=\"text-base leading-relaxed my-2\">Thay số: $d = 6\\ \\text{cm}$, $\\lambda = 5\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi \\cdot 6}{5} = \\dfrac{12\\pi}{5}\\ \\text{rad}$</p><p class=\"text-base leading-relaxed my-2\">Vì $\\varphi_M = \\varphi_A - \\dfrac{12\\pi}{5}$ nên sóng tại $M$ chậm pha hơn sóng tại $A$ góc $\\dfrac{12\\pi}{5}\\ \\text{rad}$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1540891,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Một âm truyền theo trục Ox có phương trình  $u=5 cos\\left(4\\pi t+0,1\\pi x\\right)$  cm, trong đó thời gian t tính bằng s, x tính bằng m. Biên độ sóng không đổi trong quá trình truyền đi. Các mệnh đề sau đúng hay sai?",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Điểm M có tọa độ x = 50 cm tại thời điểm t = 2 phút dao động với vận tốc 9,83 cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Sóng âm là sóng dọc.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ sóng là 5 cm.",
+     "answer": true
+    },
+    {
+     "text": "Quãng đường sóng truyền được trong thời gian 10 s là 400 cm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng $u=5\\cos(4\\pi t+0{,}1\\pi x)$ cm với $x$ tính bằng m: $A=5\\ cm$, $\\omega=4\\pi\\ rad/s$, $T=0{,}5\\ s$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $v=u'=-20\\pi\\sin(4\\pi t+0{,}1\\pi x)$. Tại $x=0{,}5\\ m$, $t=120\\ s$: $4\\pi t=480\\pi$ nên $v=-20\\pi\\sin(0{,}05\\pi)\\approx-9{,}83\\ cm/s$; tốc độ dao động là 9,83 cm/s.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Sóng âm trong chất khí là sóng dọc.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Biên độ sóng là 5 cm.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $\\lambda=\\dfrac{2\\pi}{0{,}1\\pi}=20\\ m$, $v=\\dfrac{\\lambda}{T}=40\\ m/s$ nên quãng đường trong 10 s là $400\\ m=40000\\ cm$, không phải 400 cm.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542723,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$u_M=A\\cos\\left(\\omega t+\\varphi-\\dfrac{2\\pi x}{\\lambda}\\right)$",
+    "$u_M=A\\cos\\left(\\omega t+\\varphi+\\dfrac{2\\pi x}{\\lambda}\\right)$",
+    "$u_M=A\\cos\\left(\\omega t+\\varphi-\\dfrac{\\pi x}{\\lambda}\\right)$",
+    "$u_M=A\\cos\\left(\\omega t+\\varphi-\\dfrac{\\lambda}{2\\pi x}\\right)$"
+   ],
+   "question": "Phương trình sóng tại điểm M cách nguồn O một khoảng $x$ (sóng truyền từ O đến M, $u_O=A\\cos(\\omega t+\\varphi)$) là",
+   "difficulty": "de",
+   "explanation": "Bài nêu $u_M=A\\cos(\\omega t+\\varphi-2\\pi x/\\lambda)$ với dấu trừ khi sóng truyền từ O tới M.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542725,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$\\Delta\\varphi=\\dfrac{2\\pi d}{\\lambda}$",
+    "$\\Delta\\varphi=\\dfrac{\\pi d}{\\lambda}$",
+    "$\\Delta\\varphi=\\dfrac{2\\pi\\lambda}{d}$",
+    "$\\Delta\\varphi=2\\pi d\\lambda$"
+   ],
+   "question": "Độ lệch pha dao động giữa hai điểm cách nhau $d$ trên cùng phương truyền sóng là",
+   "difficulty": "de",
+   "explanation": "Bài nêu $\\Delta\\varphi=2\\pi d/\\lambda$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542726,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$d=k\\lambda$",
+    "$d=(k+0{,}5)\\lambda$",
+    "$d=(2k+1)\\dfrac{\\lambda}{4}$",
+    "$d=k\\dfrac{\\lambda}{2}$"
+   ],
+   "question": "Hai điểm trên phương truyền sóng dao động cùng pha khi khoảng cách $d$ giữa chúng thoả mãn (với $k$ nguyên)",
+   "difficulty": "de",
+   "explanation": "Bài nêu cùng pha: $\\Delta\\varphi=k2\\pi\\Leftrightarrow d=k\\lambda$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542727,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 1,
+   "options": [
+    "$\\lambda$",
+    "$\\dfrac{\\lambda}{2}$",
+    "$\\dfrac{\\lambda}{4}$",
+    "$2\\lambda$"
+   ],
+   "question": "Khoảng cách gần nhất giữa hai điểm trên phương truyền sóng dao động ngược pha bằng",
+   "difficulty": "trung-binh",
+   "explanation": "Ngược pha: $d=(k+0{,}5)\\lambda$, gần nhất là $\\lambda/2$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542728,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Xét độ lệch pha giữa hai điểm M, N cách nhau $d$ trên cùng phương truyền sóng. Các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cùng pha: khoảng cách gần nhất $MN=\\lambda$.",
+     "answer": true
+    },
+    {
+     "text": "Ngược pha: $\\Delta\\varphi=(2k+1)\\pi$.",
+     "answer": true
+    },
+    {
+     "text": "Vuông pha: khoảng cách gần nhất $MN=\\lambda/2$.",
+     "answer": false
+    },
+    {
+     "text": "Cùng pha: $d=(k+0{,}5)\\lambda$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài nêu: cùng pha $d=k\\lambda$ (gần nhất $\\lambda$); ngược pha $\\Delta\\varphi=(2k+1)\\pi$; vuông pha gần nhất $\\lambda/4$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542729,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Từ phương trình sóng $u=A\\cos(\\omega t-kx)$, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$\\omega=\\dfrac{2\\pi}{T}$.",
+     "answer": true
+    },
+    {
+     "text": "$k=\\dfrac{2\\pi}{\\lambda}$ là hệ số đứng trước $x$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng tính bằng $v=\\lambda/T$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng bằng tốc độ dao động của từng phần tử.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài nêu $\\omega=2\\pi/T$, $k=2\\pi/\\lambda$, $v=\\lambda/T$; tốc độ truyền sóng khác tốc độ dao động của phần tử.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542730,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_don_vi_ket_qua",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": "1",
+   "question": "Bước sóng $\\lambda=4$ m. Hai điểm cùng phương truyền sóng cách nhau $d=2$ m có độ lệch pha $\\Delta\\varphi=a\\pi$ rad. Tìm $a$.",
+   "difficulty": "de",
+   "explanation": "$\\Delta\\varphi=2\\pi d/\\lambda=2\\pi\\cdot2/4=\\pi$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542732,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": "4",
+   "question": "Sóng có bước sóng $\\lambda=8$ cm. Khoảng cách gần nhất (cm) giữa hai điểm dao động ngược pha là bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "Ngược pha gần nhất $d=\\lambda/2=4$ cm.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542792,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$d=k\\lambda$",
+    "$d=(k+\\tfrac12)\\lambda$",
+    "$d=(2k+1)\\dfrac{\\lambda}{4}$",
+    "$d=k\\dfrac{\\lambda}{4}$"
+   ],
+   "question": "Hai điểm trên phương truyền sóng dao động cùng pha khi khoảng cách $d$ giữa chúng thỏa mãn:",
+   "difficulty": "de",
+   "explanation": "Cùng pha: $d=k\\lambda$ (Dạng 3).",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542794,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Nhận định nào sau đây về độ lệch pha giữa hai điểm trên phương truyền sóng là đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Hai điểm cùng pha khi $d=k\\lambda$.",
+     "answer": true
+    },
+    {
+     "text": "Hai điểm ngược pha khi $d=k\\lambda$.",
+     "answer": false
+    },
+    {
+     "text": "Hai điểm vuông pha khi $d=(2k+1)\\dfrac{\\lambda}{4}$.",
+     "answer": true
+    },
+    {
+     "text": "Độ lệch pha giữa hai điểm cách nhau $d$ là $\\Delta\\varphi=\\dfrac{2\\pi d}{\\lambda}$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Ngược pha khi $d=(k+\\tfrac12)\\lambda$, không phải $k\\lambda$ (Dạng 3).",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542804,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$\\dfrac{\\pi}{2}$",
+    "$\\pi$",
+    "$\\dfrac{\\pi}{4}$",
+    "$2\\pi$"
+   ],
+   "question": "Hai điểm trên phương truyền sóng cách nhau $d=\\dfrac{\\lambda}{4}$ thì độ lệch pha là:",
+   "difficulty": "de",
+   "explanation": "$\\Delta\\varphi=\\dfrac{2\\pi d}{\\lambda}=\\dfrac{2\\pi}{4}=\\dfrac{\\pi}{2}$ (Dạng 3).",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543055,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 1,
+   "options": [
+    "$u_M = A\\cos\\left(\\omega t + \\dfrac{2\\pi d}{\\lambda}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi d}{\\lambda}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi\\lambda}{d}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{\\pi d}{\\lambda}\\right)$"
+   ],
+   "question": "Nguồn $u_O = A\\cos(\\omega t)$, sóng truyền theo chiều dương. Phương trình tại M cách O đoạn $d$ là:",
+   "difficulty": "trung-binh",
+   "explanation": "M nhận sóng sau O nên trễ pha $\\dfrac{2\\pi d}{\\lambda}$, trừ pha.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543057,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "$\\pi$",
+    "$2\\pi$",
+    "$\\dfrac{\\pi}{2}$",
+    "$0$"
+   ],
+   "question": "Hai điểm trên cùng phương truyền cách nhau $d = \\dfrac{\\lambda}{2}$ thì độ lệch pha là:",
+   "difficulty": "trung-binh",
+   "explanation": "$\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = \\pi$, tức ngược pha.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543058,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 3,
+   "options": [
+    "Chu kì $T$",
+    "Biên độ $A$",
+    "Tần số $f$",
+    "Bước sóng $\\lambda$"
+   ],
+   "question": "Trên đồ thị $u - x$ (tại một lúc), khoảng cách giữa hai đỉnh liên tiếp bằng:",
+   "difficulty": "de",
+   "explanation": "Đồ thị $u-x$: một bước bằng $\\lambda$; $u-t$: một bước bằng $T$.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543062,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Về độ lệch pha giữa hai điểm cách nhau $d$ trên phương truyền:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$d = n\\lambda$ thì hai điểm cùng pha.",
+     "answer": true
+    },
+    {
+     "text": "$d = \\dfrac{\\lambda}{2}$ thì hai điểm ngược pha.",
+     "answer": true
+    },
+    {
+     "text": "$d = \\dfrac{\\lambda}{4}$ thì hai điểm vuông pha.",
+     "answer": true
+    },
+    {
+     "text": "Độ lệch pha phụ thuộc vào biên độ sóng.",
+     "answer": false
+    }
+   ],
+   "explanation": "Độ lệch pha $\\dfrac{2\\pi d}{\\lambda}$ chỉ phụ thuộc $d$ và $\\lambda$.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543066,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": "3",
+   "question": "Với $\\lambda = 3$ cm, điểm M cách nguồn $d = 9$ cm. Tỉ số $\\dfrac{d}{\\lambda}$ bằng bao nhiêu?",
+   "difficulty": "trung-binh",
+   "explanation": "$\\dfrac{9}{3} = 3$, nên M cùng pha với nguồn.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550931,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "đi lên",
+    "đi xuống",
+    "đứng yên tại chỗ",
+    "chạy sang phải cùng đỉnh sóng"
+   ],
+   "question": "Sóng truyền trên dây từ trái sang phải. Tại một thời điểm, điểm P nằm ở sườn bên phải của một đỉnh sóng (phía trước theo chiều truyền). Ngay sau đó P sẽ",
+   "difficulty": "trung-binh",
+   "explanation": "Hình dung đỉnh sóng dịch sang phải một chút: điểm nằm trước đỉnh bị nâng lên. Quy tắc: sóng truyền sang phải thì sườn trước đi lên, sườn sau đi xuống.",
+   "theorySection": 4,
+   "distractorNotes": {
+    "B": "Đảo quy tắc sườn: sóng sang phải thì sườn sau mới đi xuống, sườn trước bị đỉnh dịch tới nâng lên.",
+    "C": "Đoán theo hình dạng dốc, quên rằng mọi điểm trên đoạn dây có sóng đều đang dao động.",
+    "D": "Lẫn sự lan truyền của đỉnh sóng (pha) với chuyển động của phần tử vốn chỉ dao động tại chỗ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550935,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 1,
+   "options": [
+    "$u_M = A\\cos\\left(\\omega t + \\dfrac{2\\pi d}{\\lambda}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi d}{\\lambda}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi \\lambda}{d}\\right)$",
+    "$u_M = A\\cos\\left(\\omega t - \\dfrac{\\pi d}{\\lambda}\\right)$"
+   ],
+   "question": "Nguồn O dao động theo phương trình $u_O = A\\cos(\\omega t)$, sóng truyền theo chiều dương với bước sóng $\\lambda$. Phương trình dao động tại điểm M cách O đoạn $d$ là",
+   "difficulty": "de",
+   "explanation": "Sóng mất thời gian $\\dfrac{d}{v}$ mới tới M nên M trễ pha $\\dfrac{2\\pi d}{\\lambda}$: $u_M = A\\cos\\left(\\omega t - \\dfrac{2\\pi d}{\\lambda}\\right)$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Sai dấu pha: M nhận sóng sau O nên phải trễ pha, tức trừ pha.",
+    "C": "Đảo $d$ và $\\lambda$; độ trễ pha phải tăng khi M càng xa nguồn.",
+    "D": "Thiếu hệ số 2; đi thêm một bước sóng thì pha phải trễ thêm $2\\pi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550937,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 3,
+   "options": [
+    "$\\dfrac{2\\pi \\lambda}{d}$",
+    "$\\dfrac{\\pi d}{\\lambda}$",
+    "$\\dfrac{d}{\\lambda}$",
+    "$\\dfrac{2\\pi d}{\\lambda}$"
+   ],
+   "question": "Từ $u_M = A\\cos\\left[\\omega\\left(t - \\dfrac{d}{v}\\right)\\right]$, thay $\\omega = \\dfrac{2\\pi}{T}$ và $v = \\dfrac{\\lambda}{T}$ thì độ trễ pha $\\omega\\dfrac{d}{v}$ bằng",
+   "difficulty": "trung-binh",
+   "explanation": "$\\omega\\dfrac{d}{v} = \\dfrac{2\\pi}{T}\\cdot\\dfrac{dT}{\\lambda} = \\dfrac{2\\pi d}{\\lambda}$, đúng như bài đã biến đổi.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Lật ngược phân số khi thay $v = \\dfrac{\\lambda}{T}$; đúng là $\\dfrac{d}{v} = \\dfrac{dT}{\\lambda}$.",
+    "B": "Đánh rơi hệ số 2 của $\\omega = \\dfrac{2\\pi}{T}$ khi biến đổi.",
+    "C": "Mới tính số bước sóng $\\dfrac{d}{\\lambda}$, quên nhân $2\\pi$ để đổi ra độ lệch pha."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550938,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "answer": 0,
+   "options": [
+    "một chu kì $T$",
+    "một bước sóng $\\lambda$",
+    "nửa chu kì $\\dfrac{T}{2}$",
+    "nửa bước sóng $\\dfrac{\\lambda}{2}$"
+   ],
+   "question": "Trên đồ thị li độ theo thời gian ($u - t$) của một phần tử môi trường có sóng truyền qua, khoảng cách giữa hai đỉnh liên tiếp bằng",
+   "difficulty": "de",
+   "explanation": "Đồ thị $u - t$ mô tả một điểm theo thời gian, hai đỉnh liên tiếp cách nhau một chu kì $T$. Luôn đọc nhãn trục hoành trước.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "B": "Không đọc nhãn trục hoành; bước sóng chỉ đọc được trên đồ thị $u - x$.",
+    "C": "Nghĩ hai đỉnh liên tiếp là nửa dao động, trong khi giữa chúng là một dao động toàn phần.",
+    "D": "Vừa lẫn loại đồ thị vừa lấy nửa; trục thời gian không cho ra một độ dài."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1550943,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Nguồn O dao động $u_O = A\\cos(\\omega t)$ bắt đầu từ $t = 0$, sóng truyền theo chiều dương với tốc độ $v$, bước sóng $\\lambda$. Điểm M cách O đoạn $d$ trên phương truyền. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nếu $d = \\lambda$ thì M dao động cùng pha với O.",
+     "answer": true
+    },
+    {
+     "text": "Độ trễ pha của M so với O tỉ lệ nghịch với $d$.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $d = \\dfrac{\\lambda}{4}$ thì M dao động vuông pha với O.",
+     "answer": true
+    },
+    {
+     "text": "M bắt đầu dao động ngay tại thời điểm $t = 0$ cùng với O.",
+     "answer": false
+    }
+   ],
+   "explanation": "Độ trễ pha $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tăng theo $d$. Sóng cần thời gian $\\dfrac{d}{v}$ mới tới M.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Cách nhau một bước sóng thì trễ pha đúng $2\\pi$, trùng một vòng pha nên cùng pha.",
+    "1": "Đảo tỉ lệ; $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tăng theo $d$, càng xa nguồn càng trễ pha.",
+    "2": "Thay $d = \\dfrac{\\lambda}{4}$ được $\\Delta\\varphi = \\dfrac{\\pi}{2}$, đúng điều kiện vuông pha.",
+    "3": "Quên sóng cần thời gian $\\dfrac{d}{v}$ mới tới M; trước lúc đó M còn đứng yên."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552567,
+  "chu_de": "Phương trình sóng và đồ thị sóng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Phương trình sóng và đồ thị sóng",
+   "question": "Nguồn O dao động $u_O = A\\cos(\\omega t)$ bắt đầu từ $t = 0$, sóng truyền theo chiều dương với tốc độ $v$, bước sóng $\\lambda$. Điểm M cách O đoạn $d$ trên phương truyền. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "M bắt đầu dao động ngay tại thời điểm $t = 0$ cùng với O.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $d = \\lambda$ thì M dao động cùng pha với O.",
+     "answer": true
+    },
+    {
+     "text": "Độ trễ pha của M so với O tỉ lệ nghịch với $d$.",
+     "answer": false
+    },
+    {
+     "text": "Nếu $d = \\dfrac{\\lambda}{4}$ thì M dao động vuông pha với O.",
+     "answer": true
+    }
+   ],
+   "explanation": "Độ trễ pha $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tăng theo $d$. Sóng cần thời gian $\\dfrac{d}{v}$ mới tới M.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Quên sóng cần thời gian $\\dfrac{d}{v}$ mới tới M; trước lúc đó M còn đứng yên.",
+    "1": "Cách nhau một bước sóng thì trễ pha đúng $2\\pi$, trùng một vòng pha nên cùng pha.",
+    "2": "Đảo tỉ lệ; $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tăng theo $d$, càng xa nguồn càng trễ pha.",
+    "3": "Thay $d = \\dfrac{\\lambda}{4}$ được $\\Delta\\varphi = \\dfrac{\\pi}{2}$, đúng điều kiện vuông pha."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

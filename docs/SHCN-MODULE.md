@@ -58,6 +58,13 @@ Bộ alias đang nhận: `tuan_so|tuan|week|so_tuan`, `ngay_sinh_hoat|ngay|ngay_
 Nếu file thật trên máy thầy dùng tên khác, bổ sung vào `lib/shcn/tuan-json.ts` **và**
 `scripts/import-shcn-tuan.mjs` (script chạy Node thuần nên giữ bản sao riêng).
 
+## Đồng bộ số liệu từ portal Cao Thắng (6/12/2026)
+
+Portal không có API (PHP trả HTML, cookie `PHPSESSID`). `scripts/portal-caothang/doc-lop-gvcn.js` chạy trong tab
+portal đã đăng nhập, đọc rèn luyện tháng, nợ môn/chứng nhận/BHYT/học phí, điểm TK, danh sách biên bản đã nộp
+→ JSON chỉ có MSSV; `nap-portal-gvcn.mjs` ghi một dòng vào `homeroom_portal_snapshots` (chỉ GVCN/admin đọc).
+Quy trình: skill `/dong-bo-portal-gvcn`.
+
 ## Còn thiếu / chờ chốt
 
 - **Mục con của 4 chủ đề còn lại.** `lib/shcn/gddd-topics.ts` đã có đủ tên 12 chủ đề và mục con
