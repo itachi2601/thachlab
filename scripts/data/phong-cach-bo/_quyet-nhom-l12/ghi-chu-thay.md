@@ -6,3 +6,4 @@
 - kc-14 chê 457863: bản mới đổi làm tròn → khoá 2,3→2,25 (thầy quyết giữ đề gốc?)
 - kc-18 đạt nhưng đổi khoá Đ/S do viết lại phát biểu: 584232, 1549981, 5694, 735951, 5601, 454241, 464097, 456674
 - kc-17: 673668 ảnh watermark thukhoadaihoc.vn nằm trước ý d (dễ hiểu nhầm)
+- LINT trước khi ghi: ký tự điều khiển trong moi ( 	   do JSON nuốt ightarrow 	imes rac eta) — gặp ở 386112
