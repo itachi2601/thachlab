@@ -11,3 +11,4 @@
  trước eq|u|abla|ot|e|i trong $…$
 - ht-08 sua thêm hằng số chuẩn cho khớp đáp số (thầy liếc): 463366, 4182, 455069; dựng câu dẫn từ lời giải: 650364, 652262; ảnh vietjack hotlink 1558421
 - ht-06 sua đổi số giả định gõ nhầm (thầy liếc): 458524, 562; 454351 có 8 ảnh chữ MN; 627232 phương án D mất < >
+- ht-07 cần xem bằng mắt: 600334 (đáp số −5), 1479091 (3,31→3,34), 611060 (10^6)
