@@ -1067,3 +1067,4 @@ Kiểm chỉ đọc (`scripts/data/gan-chu-de-l11/kiem.sql`): 126/129 câu chủ
 - 2026-12-07 09:19: `20261207100000_bank_review_items.sql` đã chạy (bảng bank_review_items RLS is_staff + RPC bank_review_decide); log `scripts/logs/20261207-091911-*`; nạp 512 câu lô `_quyet-nhom-l12`; trang `/tro-giang/duyet-cau` deploy 7/12.
 
 - 7/12/2026 · ĐÃ DEPLOY 7/12 10:27 (giờ VN), kiểm web thật thấy dải "còn 18 ngày": - **Trang trí theo mùa (7/12)**: `lib/mua-le.ts` + dải trang chủ + icon logo đã vào main, CHƯA deploy — thầy gom với các việc chờ deploy khác, hiện trước ngày lễ 30 ngày (Noel đã trong khoảng hiện từ 25/11 → deploy càng sớm càng tốt). Xem thử `/?le=<id>`. Âm lịch: thêm dòng Tết/Trung thu mỗi năm.
+- 2026-12-07 18:33 · Đăng lý thuyết 37 bài định luật chuẩn + điều kiện áp dụng (`scripts/data/dang-dinh-luat-2026-12-07.sh`, thầy bảo đăng ngay), kiểm DB 33/37 có dòng mới (4 bài chỉ sửa phát biểu); sao lưu `scripts/logs/` (gồm dang-ly-thuyet-hang-loat-20261207-183321.log).
