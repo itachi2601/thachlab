@@ -1,0 +1,517 @@
+[
+ {
+  "id": 685087,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B4",
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Công thức viết chữ trơn, mất chỉ số mũ/phân số ('q2ξ', 'q=Aξ' có thể vốn là q=A/ξ — cũng đúng) → viết lại bằng LaTeX, nhiễu là lỗi chuyển vế cụ thể.",
+  "moi": {
+   "question": "Một nguồn điện có suất điện động $\\xi$. Khi lực lạ làm dịch chuyển điện tích có độ lớn $q$ qua nguồn thì công của nguồn điện là $A$. Hệ thức đúng là",
+   "options": [
+    "$\\xi = qA$.",
+    "$A = q\\xi$.",
+    "$A = q^2\\xi$.",
+    "$A = \\dfrac{q}{\\xi}$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định nghĩa, suất điện động bằng công của nguồn điện trên một đơn vị điện tích: $\\xi = \\dfrac{A}{q}$, suy ra $A = q\\xi$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\xi = qA$ nhân thay vì chia; $A = \\dfrac{q}{\\xi}$ chuyển vế sai; $A = q^2\\xi$ bình phương điện tích, không có trong định nghĩa.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân $q$ với $A$ thay vì lấy $A$ chia $q$ trong định nghĩa $\\xi = \\dfrac{A}{q}$.",
+    "C": "Bình phương $q$; định nghĩa chỉ có $q$ bậc nhất.",
+    "D": "Chuyển vế sai từ $\\xi = \\dfrac{A}{q}$: đúng là $A = q\\xi$."
+   }
+  }
+ },
+ {
+  "id": 685103,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh công thức (nE, r/n, nr, E); nhiễu là kết quả ghép song song, lời giải có Sai vì."
+ },
+ {
+  "id": 1191939,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải lặp 'Đáp án đúng: A' rồi 'Chọn A.', chưa có lý do riêng cho nhiễu và thiếu ghi chú nhiễu.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động bằng công của lực lạ khi làm dịch chuyển một đơn vị điện tích dương bên trong nguồn: $\\xi = \\dfrac{A}{q}$, nên nó đặc trưng cho khả năng thực hiện công của nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tác dụng lực, dự trữ điện tích hay tích điện cho hai cực không phải ý nghĩa của suất điện động; đơn vị của $\\xi$ là vôn chứ không phải niutơn hay culông.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm suất điện động là một lực; $\\xi$ là công trên một đơn vị điện tích, đo bằng vôn.",
+    "C": "Nhầm với dung lượng của nguồn (đo bằng C hoặc Ah), không phải suất điện động.",
+    "D": "Tích điện cho hai cực là kết quả hoạt động của lực lạ, không phải ý nghĩa của suất điện động."
+   }
+  }
+ },
+ {
+  "id": 1192364,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề có lỗi chính tả 'vôn kê', số thập phân '5,6' trong $…$ không có {,}, đơn vị dính số, ý b ghi 'khi khoá K mở thì suất điện động' như thể ξ phụ thuộc K; khoá giữ nguyên.",
+  "moi": {
+   "question": "Cho mạch điện có sơ đồ như hình bên. Biết $R_2 = 2\\ \\Omega$, $R_3 = 3\\ \\Omega$. Khi khoá K mở, vôn kế chỉ 6 V. Khi khoá K đóng, vôn kế chỉ 5,6 V và ampe kế chỉ 2 A.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791216992106-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Suất điện động của nguồn điện là đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động của nguồn điện là 6 V.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở trong của nguồn điện là $r = 0{,}2\\ \\Omega$.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở $R_1 = 2\\ \\Omega$.",
+     "answer": false
+    }
+   ],
+   "distractorNotes": {
+    "3": "Lấy nhầm $R_1 = R_2$; đúng là $R_1 = R_N - R_{23} = 2{,}8 - 1{,}2 = 1{,}6\\ \\Omega$."
+   }
+  }
+ },
+ {
+  "id": 1192887,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ký hiệu I, r ngoài $…$, dấu trừ unicode và dấu cách trước dấu chấm trong phương án; lời giải dài, lặp 'Đáp án đúng: B', không có Sai vì.",
+  "moi": {
+   "question": "Khi có dòng điện cường độ $I$ chạy qua nguồn điện có suất điện động $\\xi$ và điện trở trong $r$ thì hiệu điện thế $U$ giữa hai cực của nguồn là",
+   "options": [
+    "$U = \\xi + Ir$.",
+    "$U = \\xi - Ir$.",
+    "$U = \\xi - rI^2$.",
+    "$U = \\xi + rI^2$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Ôm đối với toàn mạch: $\\xi = I(R + r) = IR + Ir$, trong đó $U = IR$ là hiệu điện thế giữa hai cực nguồn.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U = \\xi - Ir$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\xi + Ir$ đổi dấu độ giảm thế trong nguồn, cho $U \\gt \\xi$; $rI^2$ là công suất hao phí trên điện trở trong (đơn vị W), không phải hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đổi dấu độ giảm thế: điện trở trong làm $U$ nhỏ hơn $\\xi$, không lớn hơn.",
+    "C": "Nhầm độ giảm thế $Ir$ với công suất hao phí $rI^2$ trên điện trở trong.",
+    "D": "Vừa đổi dấu vừa nhầm $Ir$ với công suất hao phí $rI^2$."
+   }
+  }
+ },
+ {
+  "id": 1192892,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh pin ghi '603060', '3.7V 1000mah': nhiễu '±6030690 C' là số bịa từ mã kích thước → thay bằng lỗi thật (quên đổi mAh sang C, nhầm số vôn với dung lượng).",
+  "moi": {
+   "question": "Hình bên là ảnh chụp một pin điện. Phát biểu nào sau đây đúng?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217009009-hinh-2.jpg\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "Suất điện động của pin là 1000 mAh.",
+    "Dung lượng điện tích của pin là 1000 C.",
+    "Suất điện động của pin là 3,7 V.",
+    "Dung lượng điện tích của pin là 3,7 C."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên pin ghi 3,7 V và 1000 mAh: số ghi theo vôn là suất điện động, số ghi theo mAh là dung lượng điện tích của pin.</p><p class=\"text-base leading-relaxed my-2\">Dung lượng: $q = 1000\\ \\text{mAh} = 1\\ \\text{A}\\cdot 3600\\ \\text{s} = 3600$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: mAh là đơn vị điện lượng nên không dùng cho suất điện động; 1000 mAh bằng 3600 C chứ không phải 1000 C; 3,7 là số vôn, không phải điện lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm dung lượng (mAh) với suất điện động (V).",
+    "B": "Quên đổi mAh sang C: $1000\\ \\text{mAh} = 3600$ C.",
+    "D": "Lấy số vôn 3,7 làm dung lượng điện tích."
+   }
+  }
+ },
+ {
+  "id": 1192904,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lũy thừa viết '5.10<sup>−2</sup>' bằng HTML, lời giải dùng dấu chấm thập phân '0,15' không {,} và '5.10' → viết LaTeX; đáp số 3 giữ nguyên.",
+  "moi": {
+   "question": "Lực lạ thực hiện một công 0,15 J để dịch chuyển một lượng điện tích $5\\cdot 10^{-2}$ C giữa hai cực bên trong nguồn điện. Suất điện động của nguồn điện này là bao nhiêu vôn?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động bằng công của lực lạ trên một đơn vị điện tích: $\\xi = \\dfrac{A}{q}$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi = \\dfrac{0{,}15}{5\\cdot 10^{-2}} = 3$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 3 V.</p>"
+  }
+ },
+ {
+  "id": 1193596,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh: hình là tam giác ABC trong điện trường đều E, không liên quan đến mạch nguồn – điện trở 9 Ω → cần thầy gỡ hình (agent không được bớt <img>). Phép tính ξ = 1,5·(9+1) = 15 V đúng."
+ },
+ {
+  "id": 1193635,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6"
+  ],
+  "ly_do": "Mơ hồ: phương án A (hiệu điện thế hai cực khi hở mạch) cũng đúng về độ lớn, đáp án C dài nhất; trùng ý, giữ #1506588."
+ },
+ {
+  "id": 1194578,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 4,8 J và 20,3 J không ứng với lỗi tính nào → thay bằng 0,02 J (1,1/54) và 55,1 J (cộng thay nhân); giữ 49,1 J (54/1,1).",
+  "moi": {
+   "question": "Một pin Vôn-ta có suất điện động 1,1 V. Khi có một điện lượng 54 C dịch chuyển giữa hai cực bên trong pin thì công của pin này sản ra là",
+   "options": [
+    "0,02 J.",
+    "49,1 J.",
+    "55,1 J.",
+    "59,4 J."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của nguồn điện khi dịch chuyển điện lượng $q$ bên trong nguồn: $A = q\\xi$.</p><p class=\"text-base leading-relaxed my-2\">$A = 54\\cdot 1{,}1 = 59{,}4$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 49,1 J là $\\dfrac{54}{1{,}1}$ (chia thay vì nhân); 0,02 J là $\\dfrac{1{,}1}{54}$; 55,1 J là cộng $54 + 1{,}1$ thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lấy $\\xi$ chia $q$: $\\dfrac{1{,}1}{54} \\approx 0{,}02$; công phải là tích $q\\xi$.",
+    "B": "Lấy $q$ chia $\\xi$: $\\dfrac{54}{1{,}1} \\approx 49{,}1$, nhầm công thức.",
+    "C": "Cộng $q$ với $\\xi$ thay vì nhân: $54 + 1{,}1 = 55{,}1$."
+   }
+  }
+ },
+ {
+  "id": 1194794,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi ý nghĩa suất điện động (khả năng sinh công của nguồn); trùng ý, giữ #1191939."
+ },
+ {
+  "id": 1195275,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Câu hỏi phủ định chưa in đậm chữ sai, kết thúc bằng dấu chấm thay vì dấu hỏi.",
+  "moi": {
+   "question": "Phát biểu nào sau đây là <strong>sai</strong> khi nói về suất điện động?"
+  }
+ },
+ {
+  "id": 1195279,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đã xem ảnh: chỉ có sơ đồ mạch (K, ξ r, V, A, R, R0), đề nói 'được bảng số liệu như sau' nhưng không có bảng → ý c (r = 18,75 Ω), d không kiểm được; lời giải trống."
+ },
+ {
+  "id": 1196648,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh ghi 12V-45Ah: nhiễu '20 Ah', '20 V' là số bịa → thay bằng nhầm qua lại hai số ghi; bỏ dòng thương hiệu/xuất xứ thừa (ảnh lại là hãng khác); ý khái niệm đưa lên đầu.",
+  "moi": {
+   "question": "Để khởi động và cung cấp điện cho các thiết bị trên ô tô, người ta dùng một ắc quy có ghi thông số 12V - 45Ah như hình bên.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217123823-hinh-7.webp\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "statements": [
+    {
+     "text": "Ắc quy tạo ra và duy trì hiệu điện thế giữa hai cực để duy trì dòng điện trong mạch.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động của ắc quy là 45 V.",
+     "answer": false
+    },
+    {
+     "text": "Dung lượng điện tích của ắc quy là 12 Ah.",
+     "answer": false
+    },
+    {
+     "text": "Nếu ắc quy cung cấp dòng điện không đổi 1 A thì có thể hoạt động liên tục trong khoảng 45 giờ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ắc quy là nguồn điện: tạo ra và duy trì hiệu điện thế giữa hai cực để duy trì dòng điện trong mạch.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Số 12 V ghi trên ắc quy là suất điện động; 45 Ah là dung lượng chứ không phải suất điện động.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Dung lượng là 45 Ah; 12 là số vôn của suất điện động.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $t = \\dfrac{q}{I} = \\dfrac{45\\ \\text{Ah}}{1\\ \\text{A}} = 45$ h.</p>",
+   "distractorNotes": {
+    "1": "Nhầm số ghi dung lượng 45 Ah với suất điện động; suất điện động là 12 V.",
+    "2": "Nhầm số ghi suất điện động 12 V với dung lượng; dung lượng là 45 Ah."
+   }
+  }
+ },
+ {
+  "id": 1248701,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu D '3 V; 3 Ω' không ứng với lỗi nào (lời giải tự nhận) → thay bằng '9 V; 1 Ω' (chia r_b cho 3 thay vì nhân).",
+  "moi": {
+   "options": [
+    "27 V; 9 Ω.",
+    "9 V; 9 Ω.",
+    "9 V; 3 Ω.",
+    "9 V; 1 Ω."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ghép song song $n$ nguồn giống nhau: $\\xi_b = \\xi$, $r_b = \\dfrac{r}{n}$.</p><p class=\"text-base leading-relaxed my-2\">$\\xi = \\xi_b = 9$ V.</p><p class=\"text-base leading-relaxed my-2\">$r = n r_b = 3\\cdot 3 = 9\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 27 V là nhân $\\xi_b$ với 3 như ghép nối tiếp; 3 Ω là lấy luôn điện trở trong của bộ; 1 Ω là chia $r_b$ cho 3 thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi như ghép nối tiếp nên nhân suất điện động của bộ với 3.",
+    "C": "Lấy điện trở trong của bộ làm điện trở trong của mỗi pin.",
+    "D": "Chia $r_b$ cho 3 thay vì nhân: ghép song song làm $r_b$ nhỏ hơn $r$ của mỗi pin."
+   }
+  }
+ },
+ {
+  "id": 1506588,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đã xem ảnh công thức (q > 0); nhiễu: lực điện trường, thiếu chia cho q, đảo chiều dịch chuyển — đều là hiểu lầm định nghĩa."
+ },
+ {
+  "id": 1506623,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi ý nghĩa suất điện động (khả năng thực hiện công của lực lạ); trùng ý, giữ #1191939."
+ },
+ {
+  "id": 1506687,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi ý nghĩa suất điện động, phương án A thiếu dấu chấm; trùng ý, giữ #1191939."
+ },
+ {
+  "id": 1506711,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem đồ thị (1,4 V; 0,28 A → r = 5 Ω đúng); đề thiếu ký hiệu U, dòng chốt 'Đáp số: $5$' thiếu đơn vị.",
+  "moi": {
+   "question": "Khảo sát hiệu điện thế $U$ giữa hai cực và cường độ dòng điện $I$ qua một chiếc pin, thu được đồ thị như hình bên. Điện trở trong của pin bằng bao nhiêu ôm?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218924857-hinh-5.png\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:204px;height:auto\" />",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ đồ thị, đường thẳng $U$ theo $I$ cắt trục $U$ tại $1{,}4\\ \\text{V}$ (suất điện động $E$, khi $I=0$) và cắt trục $I$ tại $0{,}28\\ \\text{A}$ (khi $U=0$, dòng ngắn mạch).</p><p class=\"text-base leading-relaxed my-2\">Hiệu điện thế hai cực: $U=E-rI$. Khi $U=0$: $I=\\dfrac{E}{r}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow r=\\dfrac{E}{I_{max}}=\\dfrac{1{,}4}{0{,}28}=5\\ \\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 5 Ω.</p>"
+  }
+ },
+ {
+  "id": 1507991,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi ý nghĩa suất điện động (khả năng thực hiện công của lực lạ); trùng ý, giữ #1191939."
+ },
+ {
+  "id": 1513125,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu '50/3 J', '1/60 J' viết phân số trơn, không ứng lỗi đổi đơn vị điển hình → thay bằng 3750 J (quên đổi mV) và 60 J (chia q cho ξ); giữ 37,5 J.",
+  "moi": {
+   "question": "Một nguồn điện có suất điện động 250 mV. Để chuyển một điện lượng 15 C qua nguồn thì lực lạ phải sinh một công là",
+   "options": [
+    "3,75 J.",
+    "37,5 J.",
+    "60 J.",
+    "3750 J."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công của lực lạ khi dịch chuyển điện lượng $q$ qua nguồn: $A = q\\xi$, với $\\xi = 250$ mV $= 0{,}25$ V.</p><p class=\"text-base leading-relaxed my-2\">$A = 15\\cdot 0{,}25 = 3{,}75$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 37,5 J là đổi sai 250 mV thành 2,5 V; 3750 J là quên đổi mV sang V; 60 J là $\\dfrac{q}{\\xi} = \\dfrac{15}{0{,}25}$, chia thay vì nhân.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Đổi sai 250 mV thành 2,5 V.",
+    "C": "Chia $q$ cho $\\xi$: $\\dfrac{15}{0{,}25} = 60$ thay vì nhân.",
+    "D": "Quên đổi mV sang V: lấy 250 nhân 15."
+   }
+  }
+ },
+ {
+  "id": 1542990,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Nhiễu 'làm điện tích tự biến mất', 'cho dòng chạy một lần rồi dừng' là bịa, đáp án dài nhất → thay bằng hiểu lầm thật (nguồn sinh điện tích, dụng cụ tiêu thụ, tụ điện).",
+  "moi": {
+   "options": [
+    "tạo ra các điện tích mới rồi đưa vào mạch điện.",
+    "tạo ra và duy trì hiệu điện thế giữa hai cực của nó.",
+    "tiêu thụ điện năng và chuyển hoá thành nhiệt năng.",
+    "tích điện trên hai bản kim loại đặt gần nhau."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nguồn điện là thiết bị tạo ra và duy trì hiệu điện thế giữa hai cực, nhờ đó duy trì dòng điện trong mạch kín.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: nguồn điện không tạo ra điện tích mà chỉ làm các điện tích có sẵn dịch chuyển; tiêu thụ điện năng là việc của dụng cụ tiêu thụ điện; tích điện trên hai bản kim loại đặt gần nhau là tụ điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Hiểu lầm nguồn sinh ra điện tích; nguồn chỉ làm điện tích có sẵn dịch chuyển.",
+    "C": "Mô tả dụng cụ tiêu thụ điện (như bàn là), không phải nguồn điện.",
+    "D": "Mô tả tụ điện; tụ chỉ phóng điện trong thời gian ngắn, không duy trì hiệu điện thế."
+   }
+  }
+ },
+ {
+  "id": 1542991,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi ý nghĩa suất điện động, nhiễu yếu (số electron, nhiệt lượng); trùng ý, giữ #1191939."
+ },
+ {
+  "id": 1542992,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp án 'hai quả cầu trung hoà' không đúng tổng quát (chỉ cần điện thế bằng nhau); nhiễu 'dây bị đứt', 'electron biến mất' bịa → viết lại 4 phương án theo hiểu lầm thật.",
+  "moi": {
+   "question": "Hai quả cầu kim loại tích điện trái dấu được nối với nhau bằng một dây dẫn. Sau một thời gian ngắn, dòng điện trong dây dẫn ngừng lại vì",
+   "options": [
+    "các electron tự do trong dây dẫn đã bị tiêu hao hết.",
+    "điện trở của dây dẫn tăng dần đến rất lớn.",
+    "điện thế của hai quả cầu đã trở nên bằng nhau.",
+    "lực điện tác dụng lên các electron trong dây tăng dần."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Electron dịch chuyển trong dây dẫn khi giữa hai đầu dây có hiệu điện thế. Điện tích dịch chuyển làm điện thế hai quả cầu tiến dần đến nhau; khi $V_A = V_B$ thì $U_{AB} = 0$, dòng điện ngừng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: electron tự do không bị tiêu hao mà chỉ dịch chuyển; điện trở dây dẫn gần như không đổi; lực điện lên electron giảm dần về không khi hiệu điện thế giảm về không.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Electron không bị tiêu thụ, chỉ dịch chuyển từ quả cầu này sang quả cầu kia.",
+    "B": "Điện trở dây dẫn gần như không đổi; dòng ngừng do hết hiệu điện thế.",
+    "D": "Hiệu điện thế giảm dần nên lực điện lên electron giảm dần về không, không tăng."
+   }
+  }
+ },
+ {
+  "id": 1542993,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B6",
+   "B7"
+  ],
+  "ly_do": "Hỏi ý nghĩa điện trở trong, nhiễu 'số cực của nguồn' bịa, đáp án dài nhất; trùng ý, giữ #1551246."
+ },
+ {
+  "id": 1542994,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 'lực hấp dẫn', 'lực ma sát nghỉ' bịa, đáp án luôn ở A → thay bằng các dạng nhầm lực điện (hút/đẩy của cực) và dời đáp án.",
+  "moi": {
+   "options": [
+    "lực điện trường giữa hai cực.",
+    "lực hút của cực dương.",
+    "lực lạ.",
+    "lực đẩy của cực âm."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bên trong nguồn, điện trường giữa hai cực hướng từ cực dương sang cực âm, nên lực điện cản hạt tải điện dương đi từ cực âm sang cực dương. Lực đưa chúng đi ngược chiều lực điện là lực lạ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lực điện trường, lực hút của cực dương hay lực đẩy của cực âm đều là lực điện, mà lực điện tác dụng lên điện tích dương bên trong nguồn hướng từ cực dương sang cực âm, ngược với chiều dịch chuyển.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lực điện trường trong nguồn hướng từ cực dương sang cực âm, cản chuyển động này.",
+    "B": "Cực dương đẩy chứ không hút hạt tải điện dương.",
+    "D": "Cực âm hút chứ không đẩy hạt tải điện dương."
+   }
+  }
+ },
+ {
+  "id": 1542996,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý d 'không liên quan đến việc thực hiện công' hiển nhiên sai, không kiểm khái niệm → thay bằng hiểu lầm U < ξ khi mạch hở; lời giải chưa tách từng ý.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Suất điện động đặc trưng cho khả năng thực hiện công của lực lạ trong nguồn.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế đặc trưng cho khả năng thực hiện công của điện trường tạo ra bởi nguồn điện.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế đặc trưng cho khả năng thực hiện công của lực lạ trong nguồn.",
+     "answer": false
+    },
+    {
+     "text": "Khi mạch ngoài hở, hiệu điện thế giữa hai cực nguồn nhỏ hơn suất điện động của nguồn.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Suất điện động bằng công của lực lạ trên một đơn vị điện tích, đặc trưng cho khả năng thực hiện công của lực lạ trong nguồn.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Hiệu điện thế bằng công của lực điện trường trên một đơn vị điện tích, đặc trưng cho khả năng thực hiện công của điện trường do nguồn tạo ra.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Công của lực lạ trong nguồn gắn với suất điện động, không phải hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Mạch hở thì $I = 0$, $U = \\xi - Ir = \\xi$: hiệu điện thế bằng suất điện động.</p>",
+   "distractorNotes": {
+    "2": "Nhầm vai trò: lực lạ gắn với suất điện động, lực điện trường gắn với hiệu điện thế.",
+    "3": "Mạch hở không có dòng nên không có độ giảm thế $Ir$, $U = \\xi$."
+   }
+  }
+ },
+ {
+  "id": 1542997,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "3 ý đúng 1 sai, ý d chỉ là phủ định của ý b (lộ đáp án) → thay c, d bằng hai hiểu lầm thật về suất điện động bộ nguồn (2 đúng 2 sai).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Ghép nối tiếp: cực âm của nguồn trước nối với cực dương của nguồn sau.",
+     "answer": true
+    },
+    {
+     "text": "Ghép xung đối: các cực cùng dấu của hai nguồn được nối với nhau.",
+     "answer": true
+    },
+    {
+     "text": "Ghép xung đối hai nguồn thì suất điện động của bộ là $\\xi_b = \\xi_1 + \\xi_2$.",
+     "answer": false
+    },
+    {
+     "text": "Ghép song song $n$ nguồn giống nhau, mỗi nguồn có suất điện động $\\xi$, thì suất điện động của bộ là $n\\xi$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ghép nối tiếp: cực âm của nguồn trước nối với cực dương của nguồn sau.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Ghép xung đối: hai cực cùng dấu của hai nguồn nối với nhau.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Ghép xung đối thì hai suất điện động trừ nhau: $\\xi_b = \\xi_1 - \\xi_2$ (với $\\xi_1 \\gt \\xi_2$).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ghép song song các nguồn giống nhau thì $\\xi_b = \\xi$; chỉ ghép nối tiếp mới cho $\\xi_b = n\\xi$.</p>",
+   "distractorNotes": {
+    "2": "Cộng suất điện động như ghép nối tiếp; xung đối thì hai suất điện động ngược chiều, trừ nhau.",
+    "3": "Nhầm với ghép nối tiếp; ghép song song giữ nguyên suất điện động."
+   }
+  }
+ },
+ {
+  "id": 1542998,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B10"
+  ],
+  "ly_do": "Câu tính không có bước (V_A = V_B ⇒ U = 0), chỉ lặp ý câu hai quả cầu; trùng ý, giữ #1542992."
+ },
+ {
+  "id": 1543000,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Chỉ hỏi r_b của ghép song song, đã có trong câu hỏi cả ξ_b và r_b; trùng ý, giữ #1551257."
+ }
+]
