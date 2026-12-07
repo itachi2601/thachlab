@@ -116,9 +116,10 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 
 /* riêng bài (chuyen-khung.py tách từ CSS cũ) */
 .f1,.f2,.f3,.f4,.fh,.fp{height:58vh}
+#m2d .bang td,#m2d .bang th{padding-top:.2vh;padding-bottom:.2vh}
 .f1 svg text,.f2 svg text,.f4 svg text{font-size:23px}
-.hai>.fig.f3{width:58%}
-.f3 svg text{font-size:18px}
+.hai>.fig.f3{width:50%}
+.f3 svg text{font-size:21px}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.gian{height:auto;flex:none}}
 </style>
 </head>
@@ -262,11 +263,11 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   <div class="hai">
     <div class="fig f2"><svg viewBox="0 0 440 244" role="img" aria-label="Lực lên vật rơi trong không khí ở ba giai đoạn: lực cản tăng dần từ gần 0 đến bằng trọng lượng"><text x="75.0" y="22.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Giai đoạn 1</text><line x1="75.0" y1="118.0" x2="75.0" y2="188.0" stroke="#f87171" stroke-width="2.8"/><path d="M80.8,178.0 L75.0,188.0 L69.2,178.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="85.0" y="182.0" fill="#f87171" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">P</tspan></text><text x="85.0" y="108.0" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" font-size="14">c</tspan> ≈ 0</text><circle cx="75.0" cy="118.0" r="4.5" fill="currentColor"/><text x="75.0" y="214.0" fill="#34d399" font-size="14" font-weight="600" text-anchor="middle">a ≈ g</text><text x="220.0" y="22.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Giai đoạn 2</text><line x1="220.0" y1="118.0" x2="220.0" y2="188.0" stroke="#f87171" stroke-width="2.8"/><path d="M225.8,178.0 L220.0,188.0 L214.2,178.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="230.0" y="182.0" fill="#f87171" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">P</tspan></text><line x1="220.0" y1="118.0" x2="220.0" y2="78.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M214.2,88.0 L220.0,78.0 L225.8,88.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="230.0" y="94.0" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" font-size="14">c</tspan></text><circle cx="220.0" cy="118.0" r="4.5" fill="currentColor"/><text x="220.0" y="214.0" fill="#34d399" font-size="14" font-weight="600" text-anchor="middle">a giảm dần</text><text x="365.0" y="22.0" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">Giai đoạn 3</text><line x1="365.0" y1="118.0" x2="365.0" y2="188.0" stroke="#f87171" stroke-width="2.8"/><path d="M370.8,178.0 L365.0,188.0 L359.2,178.0" fill="none" stroke="#f87171" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="375.0" y="182.0" fill="#f87171" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">P</tspan></text><line x1="365.0" y1="118.0" x2="365.0" y2="48.0" stroke="#38bdf8" stroke-width="2.8"/><path d="M359.2,58.0 L365.0,48.0 L370.8,58.0" fill="none" stroke="#38bdf8" stroke-width="2.8" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="375.0" y="64.0" fill="#38bdf8" font-size="15" font-weight="700" text-anchor="start"><tspan font-style="italic">F</tspan><tspan baseline-shift="sub" font-size="14">c</tspan></text><circle cx="365.0" cy="118.0" r="4.5" fill="currentColor"/><text x="365.0" y="214.0" fill="#34d399" font-size="14" font-weight="600" text-anchor="middle">a = 0</text><text x="365.0" y="232.0" fill="#34d399" font-size="14" font-weight="600" text-anchor="middle">v không đổi</text></svg><span class="nho hso">Hình 2</span></div>
     <div class="ben">
-      <p class="hoi">$P$ không đổi, $F_c$ lớn dần theo tốc độ. Mỗi giai đoạn: hợp lực, gia tốc?</p>
+      <p class="hoi">$F_c$ tăng dần. Hợp lực, gia tốc?</p>
       <div class="nut"><button class="mo" data-mo="g1">Mở: GĐ 1</button><button class="mo" data-mo="g2">Mở: GĐ 2</button><button class="mo" data-mo="g3">Mở: GĐ 3</button></div>
-      <div class="an" id="g1" hidden><p><b>GĐ 1</b> (rất ngắn): lực cản gần bằng <b class="o">0</b>; $a\approx$ <b class="o">$10$</b> $\text{m/s}^2$ ($\approx g$).</p></div>
+      <div class="an" id="g1" hidden><p><b>GĐ 1:</b> lực cản ≈ <b class="o">0</b>; $a\approx$ <b class="o">10</b> m/s² (≈ $g$).</p></div>
       <div class="an" id="g2" hidden><p><b>GĐ 2:</b> lực cản <b class="o">tăng</b>, hợp lực <b class="o">giảm</b> ⇒ vẫn nhanh dần, gia tốc <b class="o">giảm</b>.</p></div>
-      <div class="an" id="g3" hidden><p><b>GĐ 3:</b> lực cản <b class="o">bằng</b> trọng lượng, hợp lực <b class="o">bằng 0</b>: rơi <b class="o">đều</b> với tốc độ giới hạn.</p></div>
+      <div class="an" id="g3" hidden><p><b>GĐ 3:</b> lực cản <b class="o">bằng</b> trọng lượng, hợp lực <b class="o">bằng 0</b>: rơi <b class="o">đều</b> (tốc độ giới hạn).</p></div>
     </div>
   </div>
 </section>

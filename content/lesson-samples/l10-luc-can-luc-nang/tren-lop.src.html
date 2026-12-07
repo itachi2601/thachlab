@@ -11,9 +11,10 @@
 <style><!--CSS-->
 /* riêng bài (chuyen-khung.py tách từ CSS cũ) */
 .f1,.f2,.f3,.f4,.fh,.fp{height:58vh}
+#m2d .bang td,#m2d .bang th{padding-top:.2vh;padding-bottom:.2vh}
 .f1 svg text,.f2 svg text,.f4 svg text{font-size:23px}
-.hai>.fig.f3{width:58%}
-.f3 svg text{font-size:18px}
+.hai>.fig.f3{width:50%}
+.f3 svg text{font-size:21px}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.gian{height:auto;flex:none}}
 </style>
 </head>
@@ -157,11 +158,11 @@
   <div class="hai">
     <div class="fig f2"><!--HINH2--></div>
     <div class="ben">
-      <p class="hoi">$P$ không đổi, $F_c$ lớn dần theo tốc độ. Mỗi giai đoạn: hợp lực, gia tốc?</p>
+      <p class="hoi">$F_c$ tăng dần. Hợp lực, gia tốc?</p>
       <div class="nut"><button class="mo" data-mo="g1">Mở: GĐ 1</button><button class="mo" data-mo="g2">Mở: GĐ 2</button><button class="mo" data-mo="g3">Mở: GĐ 3</button></div>
-      <div class="an" id="g1" hidden><p><b>GĐ 1</b> (rất ngắn): lực cản gần bằng <b class="o">0</b>; $a\approx$ <b class="o">$10$</b> $\text{m/s}^2$ ($\approx g$).</p></div>
+      <div class="an" id="g1" hidden><p><b>GĐ 1:</b> lực cản ≈ <b class="o">0</b>; $a\approx$ <b class="o">10</b> m/s² (≈ $g$).</p></div>
       <div class="an" id="g2" hidden><p><b>GĐ 2:</b> lực cản <b class="o">tăng</b>, hợp lực <b class="o">giảm</b> ⇒ vẫn nhanh dần, gia tốc <b class="o">giảm</b>.</p></div>
-      <div class="an" id="g3" hidden><p><b>GĐ 3:</b> lực cản <b class="o">bằng</b> trọng lượng, hợp lực <b class="o">bằng 0</b>: rơi <b class="o">đều</b> với tốc độ giới hạn.</p></div>
+      <div class="an" id="g3" hidden><p><b>GĐ 3:</b> lực cản <b class="o">bằng</b> trọng lượng, hợp lực <b class="o">bằng 0</b>: rơi <b class="o">đều</b> (tốc độ giới hạn).</p></div>
     </div>
   </div>
 </section>
