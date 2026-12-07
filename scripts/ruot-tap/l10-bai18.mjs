@@ -37,6 +37,9 @@ const K = khoiTao({ bai: 18, lid: 63, ten: 'LỰC MA SÁT', lop: 10, baiDau: 13,
 const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
+// Dòng từ khoá 🔑 của web (khung .kw): cùng dòng với tiêu đề mục; chữ đáp án vẫn để ô trống.
+const kw = (s) => `<div class="kw" style="display:inline-block;margin:0 0 0 3mm">${s}</div>`;
+const bay = (nhan, s) => `<div class="bay" style="margin:.8mm 0 .4mm;padding:.6mm 6mm .5mm 3mm"><span class="nhan" style="display:inline;margin-right:2mm">${nhan}</span>${s}</div>`;
 const dong = (s) => `<div style="margin:.3mm 0">${s}</div>`;
 const g10 = nw(m('g=10\\ \\mathrm{m/s^2}'));
 const g98 = nw(m('g=9{,}8\\ \\mathrm{m/s^2}'));
@@ -66,11 +69,11 @@ ${H.anDay()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Ma sát nghỉ', '1·4')}
-<div class="card" style="padding:1.2mm 3mm">
+<div class="card" style="padding:1.2mm 3mm"><div class="kw" style="margin:0">Chưa trượt · cân bằng lực gây trượt · ngược ${f(16)} trượt</div>
 <div>Xuất hiện khi có lực kéo/đẩy mà vật vẫn ${f(25)} trên mặt tiếp xúc.</div>
-<div>Phương: ${f(25)} mặt tiếp xúc. Chiều: ngược ${f(25)} chuyển động của vật.</div>
-<div>Độ lớn: ${Fmsn} ${m('=')} ${f(25)} lực gây xu hướng trượt. Giới hạn: ${nw(`${m('0\\le F_{\\mathrm{msn}}\\le')} ${f(14)}`)}</div>
-<div>Cực đại: ${nw(m('F_{\\mathrm{msn\\,max}}=\\mu_n N'))}; ${m('\\mu_n')}: <b>hệ số ma sát nghỉ</b>, không đơn vị.</div>
+<div>Phương: ${f(20)} mặt tiếp xúc. Chiều: ngược ${f(20)} chuyển động của vật.</div>
+<div>Độ lớn: ${Fmsn} ${m('=')} ${f(25)} lực gây xu hướng trượt.</div>
+<div class="fx" style="margin:.8mm 0 .4mm;padding:.6mm 7mm .5mm 3mm">${nw(`${m('0\\le F_{\\mathrm{msn}}\\le')} ${f(14)}`)} · ${nw(m('F_{\\mathrm{msn\\,max}}=\\mu_n N'))}; ${m('\\mu_n')}: hệ số ma sát nghỉ, không đơn vị</div>
 <div class="fig-side" style="${fs(48)};margin-top:.6mm"><div>
 <div><b>Đọc đồ thị:</b></div>
 <div>Đoạn OA: hộp ${f(25)}</div>
@@ -83,10 +86,10 @@ ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('MA SÁT TRƯỢT · ĐO HỆ SỐ MA SÁT · ÁP LỰC')}
-${h3(1, 'II.2 · Ma sát trượt', '2·1')}
+${h3(1, 'II.2 · Ma sát trượt', '2·1')}${kw(`Đang trượt · ngược chiều trượt · ${m('F=')} ${f(10)}`)}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Xuất hiện khi vật ${f(25)} trên bề mặt; chiều ngược chiều ${f(25)} tương đối.</div>
-<div style="margin:.6mm 0">${nw(`${Fmst}${m('=')} ${f(12)}`)} &nbsp;· ${mu}: hệ số ma sát trượt, đơn vị ${f(16)} · ${m('N')}: ${f(20)}, đơn vị N</div>
+<div>Xuất hiện khi vật ${f(20)} trên bề mặt; chiều ngược chiều ${f(20)} tương đối.</div>
+<div class="fx" style="margin:.8mm 0 .4mm;padding:.6mm 7mm .5mm 3mm">${nw(`${Fmst}${m('=')} ${f(12)}`)} &nbsp;· ${mu}: hệ số ma sát trượt, đơn vị ${f(10)} · ${m('N')}: ${f(14)}</div>
 <div>Phụ thuộc: vật liệu, tình trạng bề mặt và ${f(30)} (thay đổi khi kéo chếch, khi đặt trên dốc).</div>
 <div>Không phụ thuộc: ${f(25)}, ${f(25)}. Thường ${ck}lớn hơn ${ck}nhỏ hơn ma sát nghỉ cực đại.</div></div>
 ${h3(2, 'Thí nghiệm: đổi mặt tiếp xúc, đổi tốc độ, cho lăn', '2·2')}
@@ -95,7 +98,7 @@ ${h3(2, 'Thí nghiệm: đổi mặt tiếp xúc, đổi tốc độ, cho lăn',
 <div><b>Quan sát:</b> ba lần trượt lực kế đều chỉ khoảng ${nw('1,2 N')}; khi lăn chỉ dưới ${nw('0,1 N')}.</div>
 <div><b>Rút ra:</b> ma sát trượt ${f(25)} khi đổi diện tích, đổi tốc độ; ma sát lăn ${f(25)} ma sát trượt rất nhiều.</div></div>
 ${H.butChi()}</div>
-${h3(3, 'II.3 · Đo hệ số ma sát bằng lực kế', '2·3')}
+${h3(3, 'II.3 · Đo hệ số ma sát', '2·3')}${kw(`Kéo đều · đọc lực kế · ${m('\\mu=F/N')}`)}
 <div class="fig-side" style="${fs(58)}"><table class="tbl-ct" style="font-size:var(--fs-sm)">
 <tr><th>${m('N')} (N)</th><th>Nghỉ cực đại (N)</th><th>Trượt (N)</th><th>F<sub>trượt</sub>/<i>N</i></th></tr>
 <tr><td>1,96</td><td>0,7</td><td>0,6</td><td></td></tr>
@@ -107,10 +110,11 @@ ${h3(3, 'II.3 · Đo hệ số ma sát bằng lực kế', '2·3')}
 <div>Trung bình ${nw(`${mu} ${m('\\approx')} ${f(14)}`)} · Lần đo kém tin cậy nhất: lần ${f(12)} (tỉ số ${nw('0,05 N')} : lực trượt đọc được lớn nhất), vì</div>${lines(1)}</div>
 ${h3(4, 'II.4 · Áp lực N: không phải lúc nào cũng bằng mg', '2·4')}
 <div class="card fig-side" style="${fs(48)};padding:1.2mm 3mm"><div>
-<div>Lấy ${m('N')} theo phương ${f(25)} mặt tiếp xúc.</div>
-<div style="margin:.8mm 0">Mặt ngang, kéo ngang: ${nw(`${m('N=')} ${f(16)}`)}</div>
-<div style="margin:.8mm 0">Mặt ngang, kéo chếch lên góc ${al}: ${nw(`${m('N=')} ${f(22)}`)}</div>
-<div style="margin:.8mm 0">Mặt nghiêng góc ${al}: ${nw(`${m('N=')} ${f(16)}`)}</div>
+<div class="kw" style="margin:0">Chiếu lên phương ${f(25)} mặt tiếp xúc</div>
+<div class="fx" style="margin:.8mm 0 .4mm;padding:.6mm 7mm .5mm 3mm"><div class="ten">Áp lực ${m('N')} theo từng tình huống</div>
+<div>Mặt ngang, kéo ngang: ${nw(`${m('N=')} ${f(16)}`)}</div>
+<div>Kéo chếch lên góc ${al}: ${nw(`${m('N=')} ${f(20)}`)}</div>
+<div>Mặt nghiêng góc ${al}: ${nw(`${m('N=')} ${f(16)}`)}</div></div>
 <div class="hint">Trên dốc, tách ${m('P')} thành ${m('P_x')} (dọc dốc) và ${m('P_y')} (vuông góc dốc).</div></div>
 ${H.keoCheo()}</div>
 ${foot(2)}</section>`;
@@ -123,7 +127,7 @@ ${h3(1, 'Thí nghiệm: nâng dần tấm ván', '3·1')}
 <div style="margin-top:.6mm">Sắp trượt: ${nw(`${m('mg\\sin\\alpha=\\mu_n\\,mg\\cos\\alpha')}`)}<br>⇒ ${nw(`${m('\\mu_n=')} <span class="fill" style="min-width:16mm;height:9mm"></span> ${m('\\approx')} ${f(14)}`)}</div>
 <div style="margin-top:.6mm">Trượt đều: ${nw(`${m('\\mu=\\tan\\alpha\\approx')} ${f(12)}`)}; so với bảng ở ô 2·3: ${ck}khớp ${ck}lệch</div></div>
 ${H.nangVan()}</div>
-${h3(2, 'II.5 · Ma sát lăn · có lợi, có hại', '3·2')}
+${h3(2, 'II.5 · Ma sát lăn', '3·2')}${kw('Lăn nhẹ hơn trượt · lợi cũng có, hại cũng có')}
 <div class="card fig-side" style="${fs(36)};padding:1.2mm 3mm"><div>
 <div>Ma sát lăn có khi vật ${f(25)} trên bề mặt; ${ck}lớn hơn ${ck}nhỏ hơn ma sát trượt rất nhiều.</div>
 <div style="white-space:nowrap">Có lợi: ${f(37)} ; ${f(37)}</div>
@@ -144,10 +148,9 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BẪY · TỰ KIỂM TRA · BÀI TOÁN MẪU')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card" style="padding:1mm 3mm">
-<div class="trap">${ck}<span><b>“Ma sát lúc nào cũng bằng ${m('\\mu N')}.”</b> Đứng yên: ma sát nghỉ, tính bằng cân bằng lực.</span></div>
-<div class="trap">${ck}<span><b>“Áp lực luôn bằng ${m('mg')}.”</b> Kéo chếch lên: ${m('mg-F\\sin\\alpha')}; mặt nghiêng: ${m('mg\\cos\\alpha')}.</span></div>
-<div class="trap">${ck}<span><b>“Ma sát luôn cản chuyển động.”</b> Bước đi: ma sát nghỉ đẩy bàn chân tới trước.</span></div></div>
+${bay(`Bẫy 1: ma sát lúc nào cũng bằng ${m('\\mu N')}`, `<span class="kw" style="margin:0">Đứng yên: dùng cân bằng lực, không dùng ${m('\\mu N')}</span>`)}
+${bay(`Bẫy 2: áp lực luôn bằng ${m('mg')}`, `<span class="kw" style="margin:0">Chỉ mặt ngang, kéo ngang mới có ${m('N=mg')}</span>`)}
+${bay('Bẫy 3: ma sát luôn cản chuyển động', '<span class="kw" style="margin:0">Chân đẩy đất lùi · đất đẩy chân tới</span>')}
 ${h3(2, 'Tự kiểm tra Câu 1–6 · Đề 1239: ……/20 · sai câu ………', '4·2')}
 ${rkHai([1, 2, 3], [4, 5, 6])}
 ${h3(3, 'V · Bài toán mẫu: cầu trượt ở công viên', '4·3')}
@@ -179,7 +182,7 @@ ${h3(2, 'Thử thách phân tầng', '5·2')}
 ${h3(3, 'Câu đổi chiều: biết chuyển động, tìm hệ số ma sát', '5·3')}
 ${box(wl(`Xe đạp và người ${nw('86 kg')} đang chạy ${nw('4 m/s')} thì bóp phanh khoá bánh, xe trượt ${nw('2 m')} rồi dừng trên đường ngang; ${g10}. Tìm gia tốc, lực ma sát và ${mu} giữa lốp và đường.<div style="font-size:.9em;color:#555">gợi ý: từ ${m('v')}, ${m('s')} tìm ${m('a')} → lực → ${mu}</div>`, 4))}
 ${h3(4, 'VI · Mang về: điều em dễ quên nhất', '5·4')}
-${box(wl('1.', 3) + wl('2.', 3) + wl('3.', 3))}
+<div class="chot" style="margin:1.2mm 0 0;padding:.6mm 7mm .4mm 3mm"><div class="nhan">Chốt bài</div>${wl('1.', 3) + wl('2.', 3) + wl('3.', 3)}</div>
 ${foot(5)}</section>`;
 
 const dang = [
