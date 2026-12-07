@@ -310,7 +310,7 @@ khăn. Câu "nếu–thì": "Nếu tôi mất ngủ 2 đêm liền, thì tôi s�
 
 ## 6. Đối chiếu 12 chủ đề chính thức → bài dạy
 
-Mọi mục con trong `lib/shcn/gddd-topics.ts` đều có ít nhất một tuần.
+Mọi mục con của 12 chủ đề chính thức đều có ít nhất một tuần.
 
 | Chủ đề | Mục con | Dạy ở |
 |---|---|---|
@@ -360,8 +360,7 @@ Mọi mục con trong `lib/shcn/gddd-topics.ts` đều có ít nhất một tu�
 Bài **thêm mới** (ngoài mục con chính thức, ghi dưới Chủ đề 2): Ăn uống tự lập (HK1·6, HK3·10), Giấc
 ngủ và nhịp sinh hoạt (HK1·9, HK5·12), Tự chăm sóc khi ốm (HK1·13), Xây dựng thói quen (HK2·6), Vận
 động và sức khoẻ (HK2·7, HK6·10), Sức khoẻ tinh thần (HK2·9, HK3·9, HK4·13), Sức khoẻ sinh sản (HK2·12),
-Sống tự lập (HK6·9). Nếu muốn ThachLab hiện "Tự đọc thêm" cho các bài này, thêm chúng vào `items` của
-chủ đề 2 trong `gddd-topics.ts` (lúc đó cần có tài liệu đọc thêm tương ứng).
+Sống tự lập (HK6·9).
 
 ---
 
