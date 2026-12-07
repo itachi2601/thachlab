@@ -1,0 +1,343 @@
+[
+ {
+  "id": 89,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu C \"−π/6\" không ứng với lỗi tính nào, D \"π\" bịa; lời giải thiếu \"Sai vì\".",
+  "moi": {
+   "options": [
+    "$0$ rad",
+    "$\\dfrac{\\pi}{3}$ rad",
+    "$2\\pi$ rad",
+    "$\\dfrac{2\\pi}{3}$ rad"
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai dao động cùng tần số có độ lệch pha bằng hiệu hai pha ban đầu: $\\Delta\\varphi = \\varphi_2 - \\varphi_1$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{\\pi}{3} - 0 = \\dfrac{\\pi}{3}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0$ rad là cho rằng cùng tần số thì cùng pha; $2\\pi$ rad là đọc nhầm tần số góc $\\omega = 2\\pi$ rad/s thành độ lệch pha; $\\dfrac{2\\pi}{3}$ rad là lấy $\\pi - \\dfrac{\\pi}{3}$ thay vì $\\dfrac{\\pi}{3} - 0$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng hai dao động cùng tần số thì cùng pha; cùng tần số vẫn có thể lệch pha.",
+    "C": "Đọc nhầm tần số góc $\\omega = 2\\pi$ rad/s thành độ lệch pha.",
+    "D": "Lấy $\\pi - \\dfrac{\\pi}{3}$ thay vì hiệu hai pha ban đầu $\\dfrac{\\pi}{3} - 0$."
+   }
+  }
+ },
+ {
+  "id": 90,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nhận biết biên độ trong phương trình, bốn phương án cùng dạng kí hiệu, nhiễu là các đại lượng khác trong phương trình."
+ },
+ {
+  "id": 92,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý nhận biết pha dao động, nhiễu là pha ban đầu, tần số góc, biên độ — đúng kiểu nhầm đại lượng."
+ },
+ {
+  "id": 93,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu D bịa lỗi \"1/30 rồi làm tròn\"; sửa thành phép kiểm số thật, lời giải nêu đủ ba phương án sai.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì là thời gian thực hiện một dao động toàn phần, $T=\\dfrac{t}{N}$ với $t$ đổi ra giây.</p><p class=\"text-base leading-relaxed my-2\">$t=1$ phút $=60$ s, $N=30$ nên $T=\\dfrac{60}{30}=2$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,5 s là $\\dfrac{N}{t}=\\dfrac{30}{60}$, thực ra là tần số 0,5 Hz. 30 s là lấy số dao động làm chu kì. 1 s ứng với 60 dao động trong 1 phút, không khớp 30 dao động.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy số dao động $N=30$ làm chu kì, quên chia thời gian cho số dao động.",
+    "C": "Tính nghịch đảo: lấy $\\dfrac{N}{t}=\\dfrac{30}{60}$, đây là tần số, không phải chu kì.",
+    "D": "Không đúng: $T=\\dfrac{60}{30}=2$ s; 1 s ứng với 60 dao động trong 1 phút."
+   }
+  }
+ },
+ {
+  "id": 107,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Cụm \"(lấy nguyên π)\" tối nghĩa; hỏi rõ giá trị k trong pha kπ rad, đáp số 8 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chất điểm dao động theo phương trình $x = 5\\cos 4\\pi t$ (cm). Pha dao động tại thời điểm $t = 2$ s bằng $k\\pi$ rad. Giá trị của $k$ bằng bao nhiêu?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha dao động của $x = A\\cos(\\omega t + \\varphi)$ tại thời điểm $t$ là $\\omega t + \\varphi$.</p><p class=\"text-base leading-relaxed my-2\">Với $\\omega = 4\\pi$ rad/s, $\\varphi = 0$, $t = 2$ s: pha $= 4\\pi \\cdot 2 + 0 = 8\\pi$ rad, nên $k = 8$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 8.</p>"
+  }
+ },
+ {
+  "id": 3341,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lỗi chính tả \"dể\" ở phương án B; nội dung và đáp án giữ nguyên.",
+  "moi": {
+   "options": [
+    "số dao động toàn phần vật thực hiện được trong 1 s.",
+    "khoảng thời gian để vật đi từ bên này sang bên kia của quỹ đạo chuyển động.",
+    "khoảng thời gian ngắn nhất để vật trở lại vị trí ban đầu.",
+    "khoảng thời gian ngắn nhất để vật lặp lại trạng thái dao động."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 3342,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Định nghĩa tần số, nhiễu nhầm với chu kì và số dao động trong một chu kì — hiểu lầm kinh điển."
+ },
+ {
+  "id": 3343,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: pha xác định trạng thái dao động; ba nhiễu là các đại lượng không đổi, cùng cấu trúc."
+ },
+ {
+  "id": 3344,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Nhiễu 4A, 2A, chiều dài quỹ đạo đều là nhầm lẫn thật về biên độ; phương án cân."
+ },
+ {
+  "id": 3345,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B4",
+   "B6"
+  ],
+  "ly_do": "Phương án B, C, D lặp chữ \"là\" sau thân câu đã kết thúc bằng \"là\", thiếu dấu chấm; chỉ sửa chữ.",
+  "moi": {
+   "options": [
+    "một hàm sin của thời gian.",
+    "một hàm tan của thời gian.",
+    "một hàm bậc nhất của thời gian.",
+    "một hàm bậc hai của thời gian."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 3347,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #92 (cùng hỏi pha dao động tại thời điểm t trong x = Acos(ωt + φ))."
+ },
+ {
+  "id": 3348,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #92; đề còn mất φ trong phương trình \"Acos(ωt + )\"."
+ },
+ {
+  "id": 3349,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình viết nửa chữ nửa công thức \"x = Acos($\\omega t$ + $\\varphi$)\"; đưa trọn vào $…$.",
+  "moi": {
+   "question": "<p>Một vật dao động điều hòa với phương trình $x = A\\cos(\\omega t + \\varphi)$, trong đó $\\omega$ là</p>"
+  }
+ },
+ {
+  "id": 3351,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #684049 (đọc tần số góc từ phương trình); câu này nhiễu 20 và 5 rad/s bịa."
+ },
+ {
+  "id": 3352,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Thiếu \\cos và đơn vị rad, số thập phân chưa dùng {,}; ghi chú nhiễu nêu lỗi không có thật, sửa thành phép kiểm.",
+  "moi": {
+   "question": "<p>Một vật nhỏ dao động điều hòa với phương trình $x = 5\\cos(\\omega t + 0{,}5\\pi)$ (cm). Pha ban đầu của dao động là</p>",
+   "options": [
+    "$\\pi$ rad.",
+    "$0{,}5\\pi$ rad.",
+    "$0{,}25\\pi$ rad.",
+    "$1{,}5\\pi$ rad."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong $x = A\\cos(\\omega t + \\varphi)$, pha ban đầu $\\varphi$ là hằng số cộng với $\\omega t$ (pha tại $t = 0$).</p><p class=\"text-base leading-relaxed my-2\">Đối chiếu $x = 5\\cos(\\omega t + 0{,}5\\pi)$ (cm): $\\varphi = 0{,}5\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $\\pi$, $0{,}25\\pi$ và $1{,}5\\pi$ rad đều khác hằng số $0{,}5\\pi$ cộng với $\\omega t$ trong phương trình.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Hằng số cộng với $\\omega t$ là $0{,}5\\pi$, không phải $\\pi$; pha ban đầu đọc trực tiếp từ phương trình.",
+    "C": "Lấy một nửa của $0{,}5\\pi$; pha ban đầu không cần chia đôi.",
+    "D": "Cộng thêm $\\pi$ vào $0{,}5\\pi$; chỉ cộng $\\pi$ khi đưa dấu trừ trước cos vào pha."
+   }
+  }
+ },
+ {
+  "id": 3353,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương trình viết \"6cos\\omega t(cm).\" trong công thức; ghi chú nhiễu A, C nêu lỗi không có thật.",
+  "moi": {
+   "question": "<p>Một chất điểm dao động có phương trình $x = 6\\cos\\omega t$ (cm). Dao động của chất điểm có biên độ là</p>",
+   "distractorNotes": {
+    "A": "Không đúng: biên độ là hệ số trước cos, bằng 6 cm; 2 cm không xuất hiện trong phương trình.",
+    "C": "Lấy một nửa hệ số trước cos; biên độ bằng đúng hệ số đó, $A = 6$ cm.",
+    "D": "Nhân đôi biên độ: lẫn biên độ $A$ với chiều dài quỹ đạo $2A$."
+   }
+  }
+ },
+ {
+  "id": 3355,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: đại lượng không đổi theo thời gian; nhiễu lẫn li độ, pha dao động với hằng số — hiểu lầm thật."
+ },
+ {
+  "id": 3357,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đơn vị tần số góc, nhiễu Hz/rad/cm là nhầm đơn vị kinh điển."
+ },
+ {
+  "id": 3359,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Viết \"Acos\" và \"cm\" trong công thức; đưa về $\\cos$, đơn vị ngoài công thức. Đáp án B đã kiểm: x₀ = A/2, v₀ > 0.",
+  "moi": {
+   "question": "<p>Phương trình $x = A\\cos\\left(\\omega t - \\dfrac{\\pi}{3}\\right)$ (cm) biểu diễn dao động điều hòa của một chất điểm. Gốc thời gian đã được chọn khi</p>"
+  }
+ },
+ {
+  "id": 3360,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Công thức \"Acos…cm\", chữ \"đó\" thay \"đã\"; lời giải dồn một đoạn, dùng \"<0\" trần, thiếu \"Sai vì\".",
+  "moi": {
+   "question": "<p>Phương trình dao động của một vật dao động điều hòa có dạng $x = A\\cos\\left(\\omega t + \\dfrac{\\pi}{2}\\right)$ (cm). Gốc thời gian đã được chọn là lúc chất điểm</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thay $t = 0$ vào phương trình li độ và vận tốc để xác định trạng thái ban đầu.</p><p class=\"text-base leading-relaxed my-2\">$x_0 = A\\cos\\dfrac{\\pi}{2} = 0$: vật ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">$v_0 = -\\omega A\\sin\\dfrac{\\pi}{2} = -\\omega A \\lt 0$: vật đi theo chiều âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: ở biên $x = \\pm A$ cần $\\cos\\varphi = \\pm 1$; qua vị trí cân bằng theo chiều dương cần $\\varphi = -\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 3361,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lỗi chính tả \"truỷu\", \"Biên dộ\"; đáp số 8 cm giữ nguyên.",
+  "moi": {
+   "question": "<p>Pít-tông của một động cơ đốt trong dao động trên một đoạn thẳng dài 16 cm và làm cho trục khuỷu của động cơ quay đều. Biên độ dao động của một điểm trên mặt pít-tông bằng</p>"
+  }
+ },
+ {
+  "id": 3362,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #3523 (tính pha tại thời điểm cho trước); câu này có nhiễu 40 rad bịa."
+ },
+ {
+  "id": 3363,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3539 (li độ tại thời điểm cho trước); câu này nhiễu ±√3 cm không ứng với lỗi tính nào."
+ },
+ {
+  "id": 3364,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình và \"t = 0\" viết nửa chữ nửa công thức; đưa trọn vào $…$.",
+  "moi": {
+   "question": "<p>Một vật dao động điều hoà dọc theo trục Ox với phương trình $x = A\\cos\\omega t$. Nếu chọn gốc toạ độ O tại vị trí cân bằng của vật thì gốc thời gian $t = 0$ là lúc vật</p>"
+  }
+ },
+ {
+  "id": 3367,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Câu phủ định chưa in đậm \"không\"; phương án lúc có lúc không dấu chấm.",
+  "moi": {
+   "question": "<p>Trong dao động điều hòa, đại lượng nào sau đây <strong>không</strong> có giá trị âm?</p>",
+   "options": [
+    "Pha dao động.",
+    "Pha ban đầu.",
+    "Li độ.",
+    "Biên độ."
+   ],
+   "answer": 3
+  }
+ },
+ {
+  "id": 3373,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lỗi \"với theo phương trình\", phương trình nửa chữ nửa công thức, phương án thiếu dấu chấm, \"với thời gian\" lệch \"của thời gian\".",
+  "moi": {
+   "question": "<p>Một vật dao động điều hòa theo phương trình $x = A\\cos(\\omega t + \\varphi)$ với $A$, $\\omega$, $\\varphi$ là hằng số thì pha của dao động</p>",
+   "options": [
+    "không đổi theo thời gian.",
+    "biến thiên điều hòa theo thời gian.",
+    "là hàm bậc nhất của thời gian.",
+    "là hàm bậc hai của thời gian."
+   ],
+   "answer": 2
+  }
+ },
+ {
+  "id": 3378,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3352 (cùng phương trình x = 5cos(ωt + 0,5π), cùng hỏi pha ban đầu, cùng bốn phương án)."
+ },
+ {
+  "id": 3379,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #92 (nhận biết pha dao động ωt + φ, chỉ thay số vào)."
+ },
+ {
+  "id": 3381,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3342 (định nghĩa tần số, chỉ đảo chiều hỏi)."
+ },
+ {
+  "id": 3383,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B12"
+  ],
+  "ly_do": "trùng ý, giữ #3341 (định nghĩa chu kì, chỉ đảo chiều hỏi); lời giải chữ trơn viết tắt \"dđ\"."
+ }
+]
