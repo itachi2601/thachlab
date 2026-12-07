@@ -45,3 +45,7 @@ Quy tắc lúc mở mùa mới (đọc trước khi chép số 60/90 của mùa 
 2. **Bài dưới 5 điểm không được xong tuần.** Đặt `weekly_goal_score_floor` ≥ 5 và `weekly_goal_count_min` ≥ 2. RP tỉ lệ của bài (4,5 → 9) cứ cộng; khoản thưởng một cục thì không.
 3. **Không chép `rank_gate_passes` sang mùa mới.** Cửa gắn `season_id` nên mùa mới tự sạch — đừng backfill từ danh hiệu. Bạc (`chien_binh`) không có thi thăng hạng; muốn chặn nhảy bậc thì dựa vào quy tắc 1, không trông vào cửa Vàng.
 4. Trước khi bật mùa, cộng thử một lần nộp xấu nhất (bài vừa sàn + thưởng tuần + chuỗi ngày + tiến bộ tuần) và xem RP đó có vượt quá một phân bậc không.
+
+## Khối 9 (7/12/2026)
+- Bước A ĐÃ CHẠY: `20261207200000_rank_thi_thang_hang_khoi_9` — `rank_gate_grade` nhận lớp tên kết thúc bằng " 9" → khối '9' (trước chỉ '10/11/12', HS lớp 9 bấm thi lỗi "Chưa xác định khối"). Mùa 29 (lớp 15 KHTN 9 + 19 HSG): kho 595 câu chủ đề có danh hiệu, ~25 câu Khó; 2 em lớp 19 (409, 368 RP) đã `can_start` Tinh Anh.
+- Bước B thầy chốt làm sau: pool riêng lớp HSG 19 — bốc từ mức TB trở lên, thêm câu luyện tập HSG (đề 931–940, chủ đề Gương/Thiên văn chưa gắn danh hiệu nên đang bị loại), soạn thêm câu Khó trước khi có em tới Cao Thủ (cần 3–4 câu Khó đúng). Đo: tỉ lệ đậu lượt đầu Tinh Anh 50–70%, >90% là quá dễ.
