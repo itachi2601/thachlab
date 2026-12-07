@@ -5,7 +5,7 @@ description: Dựng "đường trên lớp" cho MỘT bài đã có lý thuyết
 
 # Bản chiếu trên lớp + lớp ảo (mẫu: L11 Bài 20 Điện thế)
 
-**Bài mẫu chuẩn** — đọc trước, sao cấu trúc, đừng tự nghĩ lại: `content/lesson-samples/l11-dien-the/`
+**Bài mẫu chuẩn** — đọc trước, sao cấu trúc, đừng tự nghĩ lại: `content/lesson-samples/l11-dien-the/` (bản 7/12/2026 theo trình tự 11 bước: 18 màn chính ≤ 30 chữ + 3 màn dự phòng)
 `tren-lop.src.html` (CSS + JS dùng lại nguyên khối), `build_tren_lop.py`, `build_qr.mts`, `tren-lop-ghi-chu.html`,
 `thu-lop-ao/` (lớp ảo + `gop-y.md` 25 mục — đọc mục "Đã xử lý" để biết lỗi hay gặp). Lịch sử: `git log --oneline -- content/lesson-samples/l11-dien-the/tren-lop*`.
 
@@ -15,15 +15,32 @@ description: Dựng "đường trên lớp" cho MỘT bài đã có lý thuyết
 ## Bước
 1. **Nguồn**: bài lý thuyết `content/lesson-samples/<slug>/theory.html` (đọc đoạn, không đọc hết) + ruột tập `.mjs` (trang 1–5 = học trên lớp, mã ô `t·k`). Bản chiếu đi THEO Tập: mỗi điểm dừng ghi `tr.X · ô t·k` ở góc màn.
 2. **Đề cuối tiết**: tìm đề "Kiểm tra lý thuyết" của bài trong DB (`exams`, theo lesson_id; tab terminal vì sandbox chặn supabase), lấy mã đề + mục → QR bằng `build_qr.mts` (kiểm giải mã lại `scripts/kiem-qr.mts`). Không có đề → màn cuối là Trả bài + Về nhà, ghi treo trong báo cáo.
-3. **Bản chiếu** `tren-lop.src.html`, 6 điểm dừng ≈ 30 phút + 15 phút đề:
-   - Một cột, mỗi màn một ý (N1); chữ `min(5.2vh,2.95vw)`; hình SVG lấy từ theory.html qua `<!--FIGn-->`, phóng nhãn (`.fN svg text{font-size}`) để chữ hình ≥ 0,7 chữ thường.
+3. **Bản chiếu** `tren-lop.src.html` dùng khung chung (`<style><!--CSS-->` + `<script><!--JS--></script>`, build bằng `scripts/tren-lop/build.py` → `dung(__file__, qr=...)`), ≈ 30 phút + 15 phút đề, đi theo **trình tự 11 bước** (thầy chốt 7/12/2026 — cách thầy giảng: hỏi → cho xem → khái niệm → đặc điểm → thí nghiệm rút công thức → bài mẫu):
+
+   | # | Bước | Màn | Ghi chú |
+   |---|---|---|---|
+   | 1 | Nhắc bài cũ | 0–1 | chỉ khi bài mới dựa trực tiếp vào bài trước |
+   | 2 | Câu hỏi mở + dự đoán A–D | 1–2 | hình lớn một màn, phương án một màn; đáp án ở bước 10 |
+   | 3 | Hiện tượng: mô phỏng / video / thí nghiệm thật | 1–2 | lớp chọn dự đoán **trước** khi bấm chạy; chưa giải thích |
+   | 4 | Khái niệm | 1 | công thức định nghĩa + nghĩa ký hiệu |
+   | 5 | Đặc điểm, tính chất | 1–2 | gạch đầu dòng = đúng ô trống Tập; giải thích hiện tượng bước 3 ở đây |
+   | 6 | Thí nghiệm → công thức / định luật | 2 | lớp nói trước, Enter mở từng vế |
+   | 7 | Kiểm tra nhanh: 1 câu bẫy A–D (L1) | 1 | chọn đúng lỗi hiểu sai phổ biến; đúng < 50% thì giảng lại |
+   | 8 | Bài mẫu (thầy giải) | 2 | bảng đọc đề + từng ý |
+   | 9 | **Học sinh tự làm** bài cùng dạng, đổi số (N6) | 1 | 2–3 phút, không mở màn; lấy ô "điền bước còn thiếu"/bài tương tự trong Tập |
+   | 10 | Khép bài: trả lời câu hỏi mở + **tóm tắt** | 2 | tóm tắt: học sinh viết vào ô "Mang về" trước rồi mới mở |
+   | 11 | Kiểm tra lý thuyết 15 phút (QR) + Về nhà | 2 | |
+
+   Dòng `.top`: `<span class="so">N/11 · tên bước</span><span>phút …</span><span class="tap">tr.X · ô t·k</span>` — khung tự ẩn "N/11 · …" và phút trên tivi, chỉ để mã Tập; **phím G** hiện lại (kèm dòng gợi ý phím). Màn chỉ dùng khi thiếu dụng cụ/không có mạng (clip cận cảnh, clip thay PhET) → `class="man du-phong"` đặt **sau** màn Về nhà, chỉ hiện khi bấm G; ghi chú dạy nói khi nào bấm. Màn Về nhà `class="man ve-nha"`.
+   - **Trần 30 chữ học sinh đọc mỗi màn chính** (không tính dòng `.top`, phương án A–D, khung đề `.de`, công thức, `.nho`, ô đáp án). Lời dẫn, dụng cụ, gợi mở, "học sinh hay mắc" → ghi chú dạy, không lên màn. `kiem.mjs` in số chữ từng màn.
+   - Một cột, mỗi màn một ý (N1); chữ `min(5.2vh,2.95vw)`; hình SVG lấy từ theory.html qua `<!--FIGn-->`, phóng nhãn (`.fN svg text{font-size}`) để chữ hình ≥ 0,7 chữ thường. Hình nằm ngang (rộng > cao) không nhét vào cột `.hai` hẹp: cho cả màn hoặc cột ≥ 60%.
    - Câu A–D chép **y chữ Tập**; phương án không dùng khái niệm chưa dạy, không loại được ngay bằng so sánh số. Câu dự đoán mở bài: đáp án ở màn "Quay lại …" cuối tiết, không lộ ở nhãn màn khác.
    - Hình + đáp án mở ra phải nằm CẠNH nhau (`.hai`), đừng để đáp án ép hình nhỏ.
    - PhET (skill `phet`): nhúng nút mở tab, câu đoán trước, ô mở kết quả.
    - Clip tự dựng (`content/thi-nghiem/video-khung/<id>.json` có mốc giây): màn `.vg` video trái + `.buoc` phải, `data-bat/data-het/data-dung`. Mốc lấy từ engine (`~/.venvs/video-thi-nghiem/bin/python3`, `engine.build(CLIP)`), cách đầu cảnh/chuyển động ≥ 0,3 s, rồi **xem khung hình thật** (ffmpeg tile → agent đọc ảnh). Clip trùng ý PhET thì để "mặc định bỏ qua".
    - **Clip có bản ngang 16:9**: thêm `data-tn="<id clip>"` vào `<video>` (id = tên file `content/thi-nghiem/video-khung/<id>.json`). `scripts/tren-lop/build.py` (`dung_ngang`) đọc trường `video_ngang` trong JSON đó: có → đổi `src` sang mp4 ngang, `poster` sang `.webp` cùng tên, gắn class `ngang` cho `.vg` (CSS: video 16:9 rộng `min(60vw, 78vh·16/9)` bên trái, `.buoc` bên phải, chữ vẫn 5,2vh; ≤760px video rộng 100%); không có JSON/`video_ngang` → giữ bản dọc. Mốc `data-bat/het/dung` dùng chung hai bản (cùng engine, cùng dòng thời gian) — vẫn xem lại khung hình thật ở 1–2 mốc. Bản ngang chỉ dùng sau khi thầy duyệt (kế hoạch `docs/KE-HOACH-TRINH-CHIEU-VIDEO-NGANG.md`).
 4. **Ghi chú dạy** `tren-lop-ghi-chu.html`: chuẩn bị (tivi F11, tải clip), biểu quyết, đi theo Tập, từng điểm dừng (phút · trang · ô · lời thầy), phiếu giấy dự phòng, thiếu/dư giờ, sau buổi dạy.
-5. **Kiểm máy**: build; trình duyệt 1280×720 và 1920×1080, mở hết `.an[hidden]` → không `.man` nào `scrollHeight>clientHeight`; đo chiều cao hình + cỡ chữ nhỏ nhất trong hình khi đáp án mở; `.katex-error` = 0; 375px không cuộn ngang; clip dừng đúng mốc.
+5. **Kiểm máy**: build; `node scripts/tren-lop/kiem.mjs <slug> --anh <thư mục>` (chữ/màn ≤ 30, đo ở chế độ G bật nên dòng `.top` dài cũng phải vừa); trình duyệt 1280×720 và 1920×1080, mở hết `.an[hidden]` → không `.man` nào `scrollHeight>clientHeight`; đo chiều cao hình + cỡ chữ nhỏ nhất trong hình khi đáp án mở; `.katex-error` = 0; 375px không cuộn ngang; clip dừng đúng mốc.
 6. **Lớp ảo** (agent, lưu `thu-lop-ao/`): agent THẦY (sonnet) lập `sach-trong.md` (trang 1–5 bỏ đáp án) + `dung-N.md` từng điểm dừng + `phan-hoi-N.md` + `nhat-ky-thay.md`; agent HỌC SINH (sonnet, chỉ đọc file trong thu-lop-ao, kiến thức tới bài trước, chỗ đoán ghi "(đoán)") điền `sach-hs.md` + `hs-N.md`. Phiên chính chỉ nhắn "lượt N" (tin ≤ 40 từ). Cuối: thầy viết `gop-y.md` (file · vị trí · sửa gì · ưu tiên · bằng chứng). Tin mục "phải đoán" và "tài liệu lệch nhau", không tin tỉ lệ đúng.
 7. **Sửa theo góp ý** (cao + vừa đã tự kiểm), chạy lại bước 5, PDF ruột tập `node scripts/ruot-tap/<file>.mjs` giữ số trang; ghi mục "Đã xử lý" cuối gop-y.md; commit.
 8. **Lên web** (sau bước 7): `build_tren_lop.py` chép bản noindex sang `public/dev/tren-lop/<slug>.html` (+ `-ghi-chu.html`); thêm MỘT dòng `{lessonId, slug, ten, ghiChu}` vào `features/lessons/tren-lop.ts` → hiện ở mục lục `/dev/tren-lop` và nút "Bản chiếu lớp" (chế độ giáo viên) trên trang bài. Giao diện theo token nền sáng của web (khối `:root` + `<link>` font `/fonts/be-vietnam-pro/be-vietnam-pro.css` y bài mẫu; nền trắng là lệch có chủ ý cho tivi). Deploy do phiên chính/thầy quyết, không tự deploy.
@@ -39,6 +56,7 @@ Phiên làm 2–5 bài liền context phình (lớp ảo + ảnh + bản chiếu
 `bài · commit · số màn · đề cuối tiết (mã/không có) · số góp ý làm/bỏ · việc treo`
 
 ## Nhật ký rút kinh nghiệm
+- 2026-12-07 · Thầy thấy bản chiếu dài dòng: Bài 20 cũ 22 màn, TB 22 chữ, 6 màn > 30 chữ, mỗi màn in "2/6 · phút 3–12 · tr.2 · ô 2·1 · dòng 1–4" cho học sinh xem, 3 màn "mặc định bỏ qua" nằm giữa luồng; thiếu bước học sinh tự làm và tóm tắt → trình tự 11 bước, trần 30 chữ, dòng giáo viên + màn dự phòng sau phím G. Gộp hình nằm ngang với 4 phương án dài vào `.hai` làm chữ hình còn ~0,4 (kiem cũ báo 0,9 vì chỉ tính theo chiều cao) → đã sửa kiem lấy min(cao, rộng).
 - 2026-11-20 · Đáp án mở ra dưới hình ép hình còn 15% màn, chữ hình 13px — kiểm tràn không bắt được → đo chiều cao hình khi đáp án mở, dùng bố cục `.hai`.
 - 2026-11-20 · Mốc dừng clip tính từ code lệch 0,1–0,2 s ở chỗ chuyển động/chuyển cảnh (dừng vào khung trắng, lộ đáp án) → cách ≥ 0,3 s và xem khung hình thật.
 - 2026-11-20 · Học sinh ảo đúng 66/66 ô nên tỉ lệ đúng vô nghĩa; góp ý giá trị là chỗ phải đoán và chỗ màn/ghi chú/Tập lệch nhau (ô 4·3 "8 câu" vs đề 20 câu, phương án dùng từ chưa học).
