@@ -1,0 +1,512 @@
+[
+ {
+  "id": 3346,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); đáp án B dài và chi tiết nhất, ý D mơ hồ về biên độ dao động tuần hoàn."
+ },
+ {
+  "id": 3369,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8, B3 · Phương án \"đúng\" C phụ thuộc cách hiểu: SGK ghi pha ban đầu cho phép xác định li độ lúc $t=0$, nên có thể không có phát biểu sai dứt khoát; phương án A, B còn lỗi \"lập đi lập lại\"."
+ },
+ {
+  "id": 3371,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"chuyển động nào không phải dao động cơ\" với #3354 (giữ #3354); phương án thiếu dấu chấm không đồng dạng."
+ },
+ {
+  "id": 3387,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"quỹ đạo dao động điều hoà là đoạn thẳng\" và nhiễu \"quỹ đạo hình sin\" với #3366 (giữ #3366)."
+ },
+ {
+  "id": 3401,
+  "ghiChu": "VIẾT LẠI · B8, B12 · Thiếu bối cảnh; ý a mơ hồ (\"quỹ đạo bất kì\"), ý c lỗi chữ \"của một\"; lời giải gộp một đoạn, ý a chỉ chép lại đề.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Dao động điều hoà",
+   "question": "<p>Chiếc đu đung đưa, dây đàn ghi ta rung, quả lắc đồng hồ đang chạy đều là dao động cơ. Xét các phát biểu sau về dao động cơ.</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Dao động cơ là chuyển động có giới hạn trong không gian, lặp đi lặp lại nhiều lần quanh một vị trí cân bằng.",
+     "answer": true
+    },
+    {
+     "text": "Dao động tuần hoàn là dao động mà trạng thái chuyển động lặp lại như cũ sau những khoảng thời gian bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Mọi dao động cơ đều là dao động tuần hoàn.",
+     "answer": false
+    },
+    {
+     "text": "Mọi dao động tuần hoàn đều là dao động điều hoà.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đó là định nghĩa dao động cơ: có vị trí cân bằng, chuyển động qua lại có giới hạn và lặp lại nhiều lần.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Khoảng thời gian bằng nhau ngắn nhất để trạng thái lặp lại là chu kì $T$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Dao động cơ có thể không tuần hoàn, ví dụ lá cây đung đưa trong gió, chứ không phải mọi dao động cơ đều lặp lại sau những khoảng thời gian bằng nhau.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Dao động điều hoà chỉ là trường hợp riêng của dao động tuần hoàn, khi li độ là hàm cosin (hoặc sin) của thời gian; dao động tuần hoàn nói chung có thể không có dạng này.</p>",
+   "difficultySource": null,
+   "distractorNotes": {
+    "2": "Đồng nhất dao động cơ với dao động tuần hoàn; nhiều dao động cơ không lặp lại đều đặn.",
+    "3": "Đồng nhất tuần hoàn với điều hoà; điều hoà chỉ là trường hợp riêng."
+   }
+  }
+ },
+ {
+  "id": 3681,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu B $0,104$ s là số bịa (lời giải tự nhận không ứng lỗi nào); thay bằng $T/12\\approx0,042$ s — lỗi coi vật xuất phát từ VTCB.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$0,083\\ \\text{s}$",
+    "$0,042\\ \\text{s}$",
+    "$0,167\\ \\text{s}$",
+    "$0,125\\ \\text{s}$"
+   ],
+   "question": "<p>Một vật nhỏ dao động điều hòa theo phương trình $x=A\\cos(4\\pi t)$ ($t$ tính bằng s). Tính từ $t=0$, khoảng thời gian ngắn nhất để gia tốc của vật có độ lớn bằng một nửa độ lớn gia tốc cực đại là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ nên $|a|=\\dfrac{a_{max}}{2}$ khi $|x|=\\dfrac{A}{2}$. Tại $t=0$, $x=A\\cos0=A$: vật xuất phát từ biên dương.</p><p class=\"text-base leading-relaxed my-2\">Chu kì: $T=\\dfrac{2\\pi}{\\omega}=\\dfrac{2\\pi}{4\\pi}=0{,}5\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Từ biên $A$ đến li độ $\\dfrac{A}{2}$ góc quét $\\dfrac{\\pi}{3}$ nên $\\Delta t=\\dfrac{T}{6}=\\dfrac{0{,}5}{6}\\approx0{,}083\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}042\\ \\text{s}=\\dfrac{T}{12}$ là thời gian từ vị trí cân bằng đến $\\dfrac{A}{2}$, trong khi vật xuất phát từ biên; $0{,}125\\ \\text{s}=\\dfrac{T}{4}$ là lúc vật qua vị trí cân bằng, khi đó $a=0$; $0{,}167\\ \\text{s}=\\dfrac{T}{3}$ là lần thứ hai $|a|=\\dfrac{a_{max}}{2}$ (tại $x=-\\dfrac{A}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi vật xuất phát từ vị trí cân bằng nên lấy $\\dfrac{T}{12}$ thay vì $\\dfrac{T}{6}$ tính từ biên.",
+    "C": "Lấy lần thứ hai $|x|=\\dfrac{A}{2}$ (tại $-\\dfrac{A}{2}$), tức $\\dfrac{T}{3}$.",
+    "D": "Lẫn $|a|=\\dfrac{a_{max}}{2}$ với $a=0$: lấy thời gian từ biên đến vị trí cân bằng $\\dfrac{T}{4}$."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 3861,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu D $0,173$ s ($0,3/\\sqrt3$) không ứng lỗi nào, lời giải tự nhận; thay bằng $0,42$ s (coi $T$ tỉ lệ $\\sqrt{A}$ như $\\sqrt{m}$); $m$, $k$ chưa vào công thức.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$0,3$ s.",
+    "$0,15$ s.",
+    "$0,6$ s.",
+    "$0,42$ s."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một vật khối lượng $m$ treo vào lò xo độ cứng $k$. Kích thích cho vật dao động với biên độ $3$ cm thì chu kì dao động là $T = 0,3$ s. Nếu kích thích cho vật dao động với biên độ $6$ cm thì chu kì dao động của nó là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì con lắc lò xo $T=2\\pi\\sqrt{\\dfrac{m}{k}}$ chỉ phụ thuộc $m$ và $k$; biên độ do cách kích thích quyết định.</p><p class=\"text-base leading-relaxed my-2\">Giữ nguyên $m$, $k$ nên chu kì không đổi: $T=0{,}3$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}6$ s và $0{,}15$ s là coi $T$ tỉ lệ thuận hoặc nghịch với biên độ; $0{,}42$ s $=0{,}3\\sqrt2$ là coi $T$ tỉ lệ với căn bậc hai biên độ như với khối lượng. Công thức $T=2\\pi\\sqrt{\\dfrac{m}{k}}$ không chứa biên độ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Cho rằng biên độ gấp đôi thì chu kì giảm một nửa.",
+    "C": "Cho rằng chu kì tỉ lệ thuận với biên độ.",
+    "D": "Coi chu kì tỉ lệ với căn bậc hai biên độ như với khối lượng: $0,3\\sqrt2\\approx0,42$ s."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 5833,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý chu kì con lắc lò xo treo theo $\\Delta l$ và $g$ với #5836 (giữ #5836); phương án A, D dùng $l$ không được định nghĩa trong đề."
+ },
+ {
+  "id": 5841,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B12 · Hỏi \"ứng dụng quan trọng nhất\" là đánh giá chủ quan, không có đáp án dứt khoát theo yêu cầu cần đạt; lời giải còn ghi chú nội bộ \"đã sửa lại đáp án so với bản gốc\"."
+ },
+ {
+  "id": 5852,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"chu kì con lắc đơn phụ thuộc chiều dài và gia tốc trọng trường\" với #5847 (giữ #5847)."
+ },
+ {
+  "id": 1154015,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu B \"bắt đầu kéo con lắc lò xo chuyển động đều\" thực ra làm vật dao động quanh vị trí cân bằng mới (không dứt khoát sai); thay bằng kéo vật thẳng đều.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 3,
+   "options": [
+    "Thả vật chuyển động trên mặt phẳng ngang.",
+    "Kéo vật chuyển động thẳng đều trên mặt phẳng ngang.",
+    "Thả vật chuyển động rơi từ trên xuống.",
+    "Kéo vật nặng khỏi vị trí cân bằng rồi thả nhẹ vật dao động."
+   ],
+   "question": "Trường hợp nào sau đây có thể tạo một dao động cơ học?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động cơ được tạo ra khi vật bị kéo lệch khỏi vị trí cân bằng rồi thả ra: lực kéo về đưa vật về vị trí cân bằng, quán tính làm vật vượt qua, vật chuyển động qua lại quanh vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: vật được thả trên mặt phẳng ngang chỉ chuyển động chậm dần do ma sát rồi dừng; vật được kéo thẳng đều chỉ chuyển động một chiều; vật rơi chuyển động nhanh dần một chiều. Cả ba đều không có vị trí cân bằng để chuyển động qua lại quanh đó.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Không có lực kéo về: vật trượt chậm dần một chiều rồi dừng.",
+    "B": "Chuyển động thẳng đều một chiều, không qua lại quanh vị trí cân bằng.",
+    "C": "Rơi nhanh dần một chiều, không quay lại vị trí cũ."
+   }
+  }
+ },
+ {
+  "id": 1154022,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B11 · Trùng gần nguyên văn với #1164910 (li độ là hàm sin/bậc nhất/bậc hai/tan; giữ #1164910); câu dẫn lặp chữ \"là\"."
+ },
+ {
+  "id": 1155685,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); câu dẫn \"Theo định nghĩa.\" cụt, phương án A, C không cùng chủ ngữ với D."
+ },
+ {
+  "id": 1161665,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B11 · Lực đàn hồi cực tiểu của con lắc lò xo treo (độ giãn $\\Delta\\ell_0$) ngoài yêu cầu cần đạt Dao động lớp 11; đề còn lỗi mất ký hiệu \"$\\pi^2=10$\" thành \"2 = 10\", \"x’x\", yêu cầu làm tròn viết lệch."
+ },
+ {
+  "id": 1161897,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Công thức trong phương án vỡ (\"T = 2 $\\pi$…\" tách ngoài và trong công thức); $l$, $g$ ở câu dẫn chưa vào công thức. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "$T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
+    "$T=2\\pi\\sqrt{\\dfrac{g}{l}}$",
+    "$T=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{l}{g}}$",
+    "$T=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{g}{l}}$"
+   ],
+   "question": "Con lắc đơn có chiều dài $l$ dao động điều hòa tại nơi có gia tốc trọng trường $g$. Chu kì dao động của con lắc được tính bởi công thức",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với biên độ góc nhỏ, con lắc đơn dao động điều hòa với $\\omega=\\sqrt{g/\\ell}$, nên $T=\\dfrac{2\\pi}{\\omega}$.</p><p class=\"text-base leading-relaxed my-2\">$T=2\\pi\\sqrt{\\dfrac{\\ell}{g}}$</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra đơn vị: $\\sqrt{\\dfrac{\\text{m}}{\\text{m/s}^2}}=\\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B đảo $\\ell$ và $g$ (đơn vị thành $\\text{s}^{-1}$, không phải giây); C và D có thừa số $\\dfrac1{2\\pi}$ nên là dạng của tần số $f$, không phải chu kì $T$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1163081,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa dao động điều hoà (nhiễu tuần hoàn/dao động nói chung) với #3340 (giữ #3340)."
+ },
+ {
+  "id": 1164912,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"chuyển động nào không phải dao động cơ\" với #3354 (giữ #3354)."
+ },
+ {
+  "id": 1166493,
+  "ghiChu": "VIẾT LẠI · B8, B11, B12 · Ý b \"dao động trong kì nạp và kì nén ngược pha\" mơ hồ (một dao động so với chính nó); thay bằng ý thời gian một kì bằng nửa chu kì, giữ Đ; ý a ghi \"xả\" lệch \"thải\", lời giải dùng \"piston\".",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Dao động điều hoà",
+   "question": "Một động cơ đốt trong 4 kì có các hành trình pít tông di chuyển như sau:<br>- Kì nạp: pít tông di chuyển từ điểm chết trên xuống điểm chết dưới.<br>- Kì nén: pít tông di chuyển từ điểm chết dưới lên điểm chết trên.<br>- Kì cháy: pít tông di chuyển từ điểm chết trên xuống điểm chết dưới.<br>- Kì thải: pít tông di chuyển từ điểm chết dưới lên điểm chết trên.<br>Biết rằng trong mỗi kì, trục khuỷu sẽ quay được  $180^\\circ$ . Dao động của pít tông được coi là một dao động điều hòa có biên độ là $A.$<br>Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791216179666-hinh-6.webp\" alt=\"Hình 6\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Trong một chu trình hoạt động (gồm 4 kì: nạp - nén - cháy - thải), quãng đường pít tông đi được là $4A$.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian pít tông đi từ điểm chết trên xuống điểm chết dưới bằng nửa chu kì dao động.",
+     "answer": true
+    },
+    {
+     "text": "Khoảng cách giữa điểm chết trên và điểm chết dưới là  $2A.$",
+     "answer": true
+    },
+    {
+     "text": "Pít tông có tốc độ lớn nhất tại điểm chết dưới.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm chết là hai vị trí biên của dao động; mỗi kì pít tông đi từ biên này sang biên kia, trục khuỷu quay $180^\\circ$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Mỗi kì pít tông đi quãng đường $2A$, một chu trình 4 kì đi $4\\cdot2A=8A$, chứ không phải $4A$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Một chu kì dao động ứng với trục khuỷu quay $360^\\circ$; mỗi kì trục khuỷu quay $180^\\circ$ nên đi từ điểm chết trên xuống điểm chết dưới mất nửa chu kì.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Khoảng cách giữa hai biên là $2A$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tốc độ lớn nhất ở vị trí cân bằng (giữa hành trình); tại điểm chết dưới (biên) tốc độ bằng 0.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "0": "Lấy quãng đường một chu kì $4A$ cho cả chu trình 4 kì (gồm 2 chu kì).",
+    "3": "Lẫn vị trí biên với vị trí có tốc độ cực đại."
+   }
+  }
+ },
+ {
+  "id": 1172875,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · Trùng ý với #1154015 (giữ #1154015, đã thay nhiễu): cùng ba nhiễu thả rơi, kéo đều, thả trên mặt phẳng ngang; nhiễu \"kéo con lắc lò xo chuyển động đều\" không dứt khoát sai."
+ },
+ {
+  "id": 1172878,
+  "ghiChu": "VIẾT LẠI · B7 · Nhiễu B \"quỹ đạo là một đường thẳng\" gần đúng (quỹ đạo là đoạn thẳng nằm trên đường thẳng) nên có thể thành hai đáp án; thay bằng hiểu lầm kinh điển \"quỹ đạo hình sin\".",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "Đồ thị li độ theo thời gian có dạng hình sin.",
+    "Quỹ đạo chuyển động của vật là một đường hình sin.",
+    "Li độ của vật tỉ lệ với thời gian dao động.",
+    "Đồ thị li độ theo thời gian có dạng elip."
+   ],
+   "question": "Một vật nhỏ dao động điều hoà theo một trục cố định. Phát biểu nào sau đây đúng?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ $x=A\\cos(\\omega t+\\varphi)$ là hàm cosin của thời gian nên đồ thị li độ theo thời gian có dạng hình sin.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: quỹ đạo của vật là đoạn thẳng dài $2A$, đường hình sin là đồ thị $x$ theo $t$ chứ không phải quỹ đạo; li độ biến thiên theo hàm cosin chứ không tỉ lệ với thời gian; đồ thị li độ theo thời gian không phải đường elip.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Lẫn đồ thị li độ – thời gian (hình sin) với quỹ đạo (đoạn thẳng).",
+    "C": "Coi li độ là hàm bậc nhất của thời gian.",
+    "D": "Lẫn đồ thị li độ – thời gian với đường cong khép kín."
+   }
+  }
+ },
+ {
+  "id": 1172886,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng gần nguyên văn với #1161897 (chọn công thức chu kì con lắc đơn, cùng 4 phương án; giữ #1161897)."
+ },
+ {
+  "id": 1224748,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3, B11, B12 · Câu dẫn cụt \"truyền chuyển động hình\"; phương án viết lệch \"pít – tông\", thừa khoảng trắng trước dấu chấm; dòng chốt lời giải kèm chữ thừa. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "Bánh xe và thanh ngang.",
+    "Thanh ngang và pít-tông.",
+    "Pít-tông và bánh xe.",
+    "Bánh xe."
+   ],
+   "question": "Xét cơ cấu truyền chuyển động như hình bên. Bộ phận nào dao động điều hòa?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/118/1791218022276-hinh-5.webp\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chốt trên bánh xe chuyển động tròn đều; thanh ngang và pít-tông chuyển động tịnh tiến qua lại theo hình chiếu của chốt lên phương ngang nên dao động điều hòa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bánh xe quay tròn quanh trục, không chuyển động qua lại quanh một vị trí cân bằng nên không dao động điều hòa; mọi phương án có bánh xe đều sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1224764,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Gia tốc hướng tâm chuyển động tròn đều thuộc lớp 10, không thuộc yêu cầu cần đạt chương Dao động; nhiễu B \"√ω = a/r\" bịa."
+ },
+ {
+  "id": 1224770,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B7 · Lực hướng tâm thuộc lớp 10, ngoài chương Dao động; nhiễu C, D không ứng lỗi tính nào (lời giải tự nhận)."
+ },
+ {
+  "id": 1224781,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1, B3, B12 · Đề dài với nhân vật truyện tranh (thông tin thừa), dữ kiện mâu thuẫn (\"bắt đầu ở A theo chiều dương\" khi A là biên phải trong hình), không có lời giải."
+ },
+ {
+  "id": 1227130,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý \"chuyển động nào là dao động\" với #1166995 (giữ #1166995); phương án C \"người đang ngồi viết\" không cùng loại."
+ },
+ {
+  "id": 1227485,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 25, 12,5, 50 N/m không ứng lỗi tính nào (lời giải chỉ thử ngược); câu dẫn \"π2 = 10\", \"Lò xo có độ cứng.\" viết lệch.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "k = 10 N/m",
+    "k = 20 N/m",
+    "k = 80 N/m",
+    "k = 5 N/m"
+   ],
+   "question": "Con lắc lò xo có vật nặng khối lượng $m=500$ g dao động điều hòa với chu kì $T=1$ s. Lấy $\\pi^2=10$. Độ cứng của lò xo là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chu kì con lắc lò xo $T=2\\pi\\sqrt{\\dfrac{m}{k}}$; bình phương hai vế để rút $k=\\dfrac{4\\pi^2m}{T^2}$. Đổi $m=500$ g $=0{,}5$ kg.</p><p class=\"text-base leading-relaxed my-2\">$k=\\dfrac{4\\cdot10\\cdot0{,}5}{1^2}=20$ N/m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $10$ N/m là bình phương $2\\pi$ thành $2\\pi^2$; $80$ N/m là đảo vị trí $m$ thành $k=\\dfrac{4\\pi^2}{mT^2}$; $5$ N/m là quên hệ số $4$ khi bình phương $2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Bình phương $2\\pi$ thành $2\\pi^2$: $k=2\\cdot10\\cdot0,5=10$ N/m.",
+    "C": "Đảo vị trí $m$: $k=\\dfrac{4\\pi^2}{mT^2}=80$ N/m.",
+    "D": "Quên hệ số 4: $k=\\dfrac{\\pi^2m}{T^2}=5$ N/m."
+   }
+  }
+ },
+ {
+  "id": 1227502,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B1 · Áp lực cực tiểu của vật M lên sàn qua lực đàn hồi lò xo (hệ hai vật) ngoài yêu cầu cần đạt Dao động lớp 11; đã xem hình, đáp số 1 m/s đúng nhưng không cứu bằng sửa nhỏ."
+ },
+ {
+  "id": 1239233,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu 9,847; 9,784; 9,783 là số bịa sát đáp án (lời giải chỉ nói \"không khớp\"); thay bằng kết quả của lỗi thật: dùng $pi$ thật thay $pi^2=10$, quên bình phương $T$, quên đổi cm.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "9,877 $m/s^2$.",
+    "9,748 $m/s^2$.",
+    "17,78 $m/s^2$.",
+    "987,7 $m/s^2$."
+   ],
+   "question": "Trong thực hành, để đo gia tốc trọng trường, một học sinh dùng một con lắc đơn có chiều dài dây treo 80 cm. Khi con lắc dao động điều hòa, học sinh này thấy con lắc thực hiện được 20 dao động toàn phần trong thời gian 36 s. Lấy  $\\pi^2=10$ . Theo kết quả thí nghiệm trên, gia tốc trọng trường tại nơi học sinh làm thí nghiệm bằng",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc đơn dao động nhỏ: $T=2\\pi\\sqrt{\\dfrac{l}{g}}$ nên $g=\\dfrac{4\\pi^2l}{T^2}$.</p><p class=\"text-base leading-relaxed my-2\">Chu kì: $T=\\dfrac{36}{20}=1{,}8$ s; $l=80$ cm $=0{,}8$ m.</p><p class=\"text-base leading-relaxed my-2\">$g=\\dfrac{4\\cdot10\\cdot0{,}8}{1{,}8^2}=\\dfrac{32}{3{,}24}\\approx9{,}877\\ \\text{m/s}^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $9{,}748$ là dùng $\\pi^2\\approx9{,}87$ thay vì $\\pi^2=10$ đề cho; $17{,}78$ là quên bình phương chu kì ($\\dfrac{32}{1{,}8}$); $987{,}7$ là để $l=80$ cm không đổi ra mét.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Dùng $\\pi^2\\approx9,87$ thay cho $\\pi^2=10$ đề cho.",
+    "C": "Quên bình phương chu kì: $g=\\dfrac{4\\pi^2l}{T}$.",
+    "D": "Quên đổi chiều dài 80 cm ra mét."
+   }
+  }
+ },
+ {
+  "id": 1249933,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #3366 (quỹ đạo là đoạn thẳng, nhiễu quỹ đạo hình sin/tỉ lệ thời gian; giữ #3366)."
+ },
+ {
+  "id": 1341425,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa dao động cơ với #3339 (giữ #3339); đáp án B thiếu \"lặp đi lặp lại\" nên chưa đủ định nghĩa."
+ },
+ {
+  "id": 1341433,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #1155435 (phát biểu sai: quỹ đạo hình sin, biên độ là li độ cực đại, tuần hoàn; giữ #1155435)."
+ },
+ {
+  "id": 1342686,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B3 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); phương án A lặp lại câu dẫn nên dài nhất."
+ },
+ {
+  "id": 1478078,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8 · Phương án B \"thuyền nhấp nhô không phải dao động tuần hoàn\" phụ thuộc cách hiểu (lời giải tự nhận \"coi là đúng trong ngữ cảnh\"); A lỗi chữ \"động hồ\"."
+ },
+ {
+  "id": 1505331,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng gần nguyên văn với #3339 (định nghĩa dao động, cùng 4 phương án; giữ #3339)."
+ },
+ {
+  "id": 1505408,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng gần nguyên văn với #1164910 (li độ là hàm sin/bậc nhất/bậc hai/tan; giữ #1164910); B, C, D lặp chữ \"là\" sau câu dẫn."
+ },
+ {
+  "id": 1505416,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng gần nguyên văn với #3354 và #3371 (chuyển động nào không phải dao động cơ: ô tô trên đường; giữ #3354)."
+ },
+ {
+  "id": 1505640,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn định nghĩa dao động với #3339 (giữ #3339); A thiếu dấu chấm, B lỗi \"lập lại\"."
+ },
+ {
+  "id": 1505878,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); phương án không có dấu chấm cuối."
+ },
+ {
+  "id": 1506768,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #3354/#1505416 (ô tô trên đường; giữ #3354); bốn hình chỉ minh hoạ, không cần để trả lời."
+ },
+ {
+  "id": 1506923,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng ý với #1154015 (kéo vật khỏi vị trí cân bằng rồi thả; giữ #1154015 đã thay nhiễu); đáp án dài nhất, nhiễu \"kéo con lắc lò xo chuyển động đều\" không dứt khoát sai."
+ },
+ {
+  "id": 1506971,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8 · Đã xem ảnh công thức $x=A\\cos(\\omega t+\\varphi_0)$: dao động cưỡng bức ở giai đoạn ổn định và dao động duy trì cũng có dạng này nên A, B không dứt khoát sai."
+ },
+ {
+  "id": 1507123,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #1227130 và trùng ý #1166995 (chuyển động nào là dao động; giữ #1166995)."
+ },
+ {
+  "id": 1507129,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #3354/#1505416 (ô tô trên đường; giữ #3354)."
+ },
+ {
+  "id": 1507684,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #1164910 (giữ #1164910); phương án A, B, D lặp chữ \"là\"."
+ },
+ {
+  "id": 1507711,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #3354 (chuyển động nào không phải dao động cơ, cùng ví dụ dây đàn, võng, pit-tông; giữ #3354)."
+ },
+ {
+  "id": 1507795,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B8 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); phương án C \"hình chiếu chuyển động tròn đều\" cũng mô tả đúng dao động điều hoà nên không dứt khoát sai."
+ },
+ {
+  "id": 1507839,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #3354/#1505416 (giữ #3354)."
+ },
+ {
+  "id": 1507851,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #1154015 (giữ #1154015 đã thay nhiễu B)."
+ },
+ {
+  "id": 1508699,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8, B12 · Phương án A \"là một dao động điều hoà\" và B \"được xem là một dao động điều hoà\" cùng đúng về nội dung (lời giải tự nhận); ghi chú nhiễu B lại chê chính đáp án."
+ },
+ {
+  "id": 1515614,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #3366 (giữ #3366); lời giải còn ghi chú \"trùng nội dung với Câu 10 trong đề gốc\"."
+ },
+ {
+  "id": 1540151,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B6 · Trùng nguyên văn với #1506923, trùng ý #1154015 (giữ #1154015)."
+ },
+ {
+  "id": 1540159,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B8, B6 · Phương án D \"tác dụng một lực theo phương thẳng đứng để vật dao động\" cũng tạo được dao động (truyền vận tốc ban đầu) nên không dứt khoát sai; bốn phương án rất dài."
+ },
+ {
+  "id": 1540166,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý định nghĩa dao động điều hoà với #3340 (giữ #3340); D lặp \"là\", C cũng mô tả đúng dao động điều hoà."
+ },
+ {
+  "id": 1540333,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng nguyên văn với #1506743 (đổi thứ tự phương án; giữ #1506743)."
+ },
+ {
+  "id": 1540336,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu D 9 cm không ứng lỗi tính nào (lời giải tự nhận); thay bằng 24 cm — lỗi coi mỗi dao động toàn phần đi được $A$.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 1,
+   "options": [
+    "12 cm.",
+    "6 cm.",
+    "3 cm.",
+    "24 cm."
+   ],
+   "question": "Một chất điểm dao động điều hòa trong 10 dao động toàn phần đi được quãng đường 120 cm. Quỹ đạo của dao động có chiều dài là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mỗi dao động toàn phần vật đi được quãng đường $4A$; chiều dài quỹ đạo $L=2A$.</p><p class=\"text-base leading-relaxed my-2\">$s=10\\cdot4A=120$ cm nên $A=3$ cm.</p><p class=\"text-base leading-relaxed my-2\">$L=2A=2\\cdot3=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 3 cm là biên độ $A$, không phải chiều dài quỹ đạo; 12 cm là quãng đường một dao động toàn phần ($4A$) hoặc coi mỗi dao động đi $2A$; 24 cm là coi mỗi dao động toàn phần đi được $A$ nên $A=12$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Lấy quãng đường một dao động toàn phần $\\dfrac{120}{10}=4A$ làm chiều dài quỹ đạo.",
+    "C": "Nhầm biên độ với chiều dài quỹ đạo.",
+    "D": "Coi mỗi dao động toàn phần đi được $A$: $A=12$ cm, $L=24$ cm."
+   }
+  }
+ },
+ {
+  "id": 1540337,
+  "ghiChu": "VIẾT LẠI · B7, B12 · Nhiễu C 18 cm không ứng lỗi tính nào (lời giải tự nhận); thay bằng 28 cm — lỗi cộng biên độ thay vì trừ.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Dao động điều hoà",
+   "answer": 0,
+   "options": [
+    "22 cm.",
+    "31 cm.",
+    "28 cm.",
+    "19 cm."
+   ],
+   "question": "Một lò xo gắn với vật nhỏ dao động điều hòa theo phương ngang với biên độ 3 cm. Trong quá trình dao động chiều dài lớn nhất của lò xo là 25 cm. Khi vật nhỏ của con lắc tới vị trí cân bằng thì chiều dài của lò xo là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Con lắc lò xo nằm ngang: ở vị trí cân bằng lò xo có chiều dài $\\ell_0$; ở biên lò xo dài nhất $\\ell_{max}=\\ell_0+A$.</p><p class=\"text-base leading-relaxed my-2\">$\\ell_0=\\ell_{max}-A=25-3=22$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 28 cm là cộng biên độ thay vì trừ ($25+3$); 31 cm là cộng $2A$; 19 cm là $\\ell_{max}-2A$, tức chiều dài nhỏ nhất của lò xo chứ không phải ở vị trí cân bằng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Cộng thêm $2A$ vào chiều dài lớn nhất.",
+    "C": "Cộng biên độ thay vì trừ: $25+3=28$ cm.",
+    "D": "Trừ $2A$, ra chiều dài nhỏ nhất $\\ell_{min}$."
+   }
+  }
+ },
+ {
+  "id": 1540346,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · Trùng ý với #3531 (mỗi chu kì qua vị trí cân bằng hai lần; giữ #3531)."
+ },
+ {
+  "id": 1540906,
+  "ghiChu": "HỎI THẦY · B8, B12 · Đáp án lưu A (\"là một dao động điều hòa\") nhưng lời giải chốt \"Chọn B\" (\"được xem là\"); A và B cùng đúng về nội dung, câu hỏi \"đúng nhất\" phụ thuộc cách diễn đạt — đề xuất ẩn như #1508699."
+ }
+]

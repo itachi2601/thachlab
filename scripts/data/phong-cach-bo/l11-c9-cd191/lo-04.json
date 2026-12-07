@@ -1,0 +1,127 @@
+[
+ {
+  "id": 1552875,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Hai pin cùng loại, cùng ghi $1{,}5$ V: một pin mới có điện trở trong nhỏ, một pin gần hết có điện trở trong lớn hơn nhiều. Lần lượt dùng vôn kế lí tưởng đo hai cực mỗi pin khi hở mạch, rồi khi nối mỗi pin với cùng một điện trở $R$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Vôn kế chỉ $1{,}5$ V khi hở mạch chứng tỏ pin đó còn tốt.",
+     "answer": false
+    },
+    {
+     "text": "Khi nối cùng $R$, dòng điện qua pin gần hết lớn hơn dòng qua pin mới.",
+     "answer": false
+    },
+    {
+     "text": "Khi nối cùng $R$, hiệu điện thế hai cực pin gần hết nhỏ hơn của pin mới.",
+     "answer": true
+    },
+    {
+     "text": "Khi hở mạch, số chỉ vôn kế của hai pin gần như bằng nhau.",
+     "answer": true
+    }
+   ],
+   "explanation": "Hở mạch $I = 0$ nên $U = \\mathcal{E}$ với cả hai pin, không phân biệt được. Có tải thì $I = \\mathcal{E}/(R + r)$ nhỏ hơn và $U = \\mathcal{E} - Ir$ thấp hơn ở pin có $r$ lớn.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Hở mạch chỉ đo được $\\mathcal{E}$, không lộ ra $r$; pin gần hết vẫn chỉ $1{,}5$ V.",
+    "1": "$r$ lớn làm tổng điện trở $R + r$ lớn hơn, nên dòng qua pin gần hết nhỏ hơn.",
+    "2": "Pin có $r$ lớn mất phần $Ir$ lớn hơn bên trong, nên phần còn lại ở hai cực nhỏ hơn.",
+    "3": "Hở mạch không có dòng nên không có độ giảm thế trong, cả hai pin đều chỉ bằng suất điện động."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552883,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Có hai pin giống nhau, mỗi pin có suất điện động $\\mathcal{E}$ và điện trở trong $r$. Xét các cách ghép hai pin thành bộ nguồn.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Ghép hai pin nối tiếp, điện trở trong của bộ bằng một nửa điện trở trong của một pin.",
+     "answer": false
+    },
+    {
+     "text": "Ghép hai pin nối tiếp (cực âm pin này nối cực dương pin kia), suất điện động của bộ gấp đôi của một pin.",
+     "answer": true
+    },
+    {
+     "text": "Lắp ngược một pin để hai cực cùng dấu nối nhau (xung đối), suất điện động của bộ vẫn gấp đôi của một pin.",
+     "answer": false
+    },
+    {
+     "text": "Ghép hai pin song song, điện trở trong của bộ giảm một nửa so với một pin.",
+     "answer": true
+    }
+   ],
+   "explanation": "Nối tiếp cộng cả $\\mathcal{E}$ lẫn $r$: $\\mathcal{E}_b = 2\\mathcal{E}$, $r_b = 2r$; song song giữ $\\mathcal{E}$, $r_b = r/2$. Xung đối $\\mathcal{E}_b = \\mathcal{E}_1 - \\mathcal{E}_2 = 0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Nối tiếp thì điện trở trong cũng cộng lại thành $2r$; chia đôi $r$ là đặc điểm của ghép song song.",
+    "1": "Ghép nối tiếp thì các suất điện động cộng lại, hai pin giống nhau cho đúng $2\\mathcal{E}$.",
+    "2": "Ghép xung đối thì hai suất điện động trừ nhau, hai pin giống nhau cho $\\mathcal{E}_b = 0$.",
+    "3": "Hai nguồn giống nhau song song chia nhau dòng, bộ ứng xử như nguồn có $r_b = r/2$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552885,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Một pin được nối với hộp điện trở $R$, ampe kế đo dòng $I$, vôn kế đo hiệu điện thế hai cực $U$. Thay đổi $R$, ghi các cặp $(I, U)$ rồi vẽ đồ thị $U$ theo $I$, được một đường thẳng dốc xuống $U = \\mathcal{E} - rI$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Giao điểm của đồ thị với trục $I$ (ứng với $U = 0$) là dòng điện khi mạch hở.",
+     "answer": false
+    },
+    {
+     "text": "Tỉ số $U/I$ tại mỗi điểm đo bằng điện trở trong $r$ của pin.",
+     "answer": false
+    },
+    {
+     "text": "Giao điểm của đồ thị với trục $U$ (ứng với $I = 0$) cho biết suất điện động của pin.",
+     "answer": true
+    },
+    {
+     "text": "Độ dốc của đường thẳng bằng $-r$, nên $r = -\\Delta U/\\Delta I$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Với $U = \\mathcal{E} - rI$: tại $I = 0$ có $U = \\mathcal{E}$, hệ số góc là $-r$. Tỉ số $U/I$ là điện trở ngoài $R$; còn $U = 0$ ứng với đoản mạch, $I = \\mathcal{E}/r$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$U = 0$ xảy ra khi $R = 0$, tức đoản mạch với dòng lớn nhất; mạch hở thì $I = 0$.",
+    "1": "$U/I$ là điện trở mạch ngoài $R$ tại điểm đo; $r$ ứng với phần bị mất $(\\mathcal{E} - U)/I$.",
+    "2": "$I = 0$ là hở mạch, khi đó $U = \\mathcal{E}$, nên giao điểm với trục $U$ chính là suất điện động.",
+    "3": "Trong $U = \\mathcal{E} - rI$, hệ số của $I$ là $-r$, đó chính là độ dốc của đường thẳng."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

@@ -1,0 +1,849 @@
+[
+ {
+  "id": 1543001,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "$r_b=\\dfrac{mr}{n}$",
+    "$r_b=\\dfrac{nr}{m}$",
+    "$r_b=mnr$",
+    "$r_b=\\dfrac{r}{mn}$"
+   ],
+   "question": "Ghép hỗn hợp đối xứng $n$ dãy song song, mỗi dãy có $m$ nguồn giống nhau $(\\xi; r)$ nối tiếp thì điện trở trong của bộ nguồn là",
+   "difficulty": "trung-binh",
+   "explanation": "Bài cho $\\xi_b=m\\xi$ và $r_b=\\dfrac{mr}{n}$.",
+   "theorySection": 5,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543002,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "V",
+    "A",
+    "$\\Omega$",
+    "C"
+   ],
+   "question": "Suất điện động $\\xi=\\dfrac{A}{q}$ có đơn vị là",
+   "difficulty": "de",
+   "explanation": "Bài ghi suất điện động có đơn vị volt (V), với $A$ đo bằng J và $q$ đo bằng C.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543003,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Về ghép nối tiếp $n$ nguồn điện, các phát biểu sau đúng hay sai?",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "$\\xi_b=\\xi_1+\\xi_2+...+\\xi_n$.",
+     "answer": true
+    },
+    {
+     "text": "$r_b=r_1+r_2+...+r_n$.",
+     "answer": true
+    },
+    {
+     "text": "$r_b=\\dfrac{r}{n}$ với $n$ nguồn giống nhau ghép nối tiếp.",
+     "answer": false
+    },
+    {
+     "text": "$\\xi_b=\\xi_1-\\xi_2$ khi ghép nối tiếp.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài nêu ghép nối tiếp: suất điện động và điện trở trong của bộ nguồn đều bằng tổng; $r/n$ dành cho ghép song song.",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543004,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Về biểu thức $\\xi=\\dfrac{A}{q}$, các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "$A$ là công của lực lạ (J).",
+     "answer": true
+    },
+    {
+     "text": "$q$ là điện tích dương dịch chuyển (C).",
+     "answer": true
+    },
+    {
+     "text": "$A$ là công của lực điện ở mạch ngoài.",
+     "answer": false
+    },
+    {
+     "text": "$\\xi$ có đơn vị là ampe.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài nêu $A$ là công của lực lạ (J), $q$ là điện tích dương dịch chuyển (C) và $\\xi$ đo bằng V.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543005,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "3",
+   "question": "Lực lạ thực hiện công $A=12$ J để dịch chuyển điện tích $q=4$ C trong nguồn. Suất điện động của nguồn bằng bao nhiêu volt?",
+   "difficulty": "de",
+   "explanation": "$\\xi=\\dfrac{A}{q}=\\dfrac{12}{4}=3$ V.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543007,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "0,5",
+   "question": "Ghép song song 4 nguồn giống nhau, mỗi nguồn có $r=2\\ \\Omega$. Điện trở trong của bộ nguồn bằng bao nhiêu ôm?",
+   "difficulty": "de",
+   "explanation": "$r_b=\\dfrac{r}{n}=\\dfrac{2}{4}=0{,}5\\ \\Omega$.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543008,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "4",
+   "question": "Hai nguồn ghép xung đối có $\\xi_1=9$ V, $\\xi_2=5$ V. Suất điện động của bộ nguồn bằng bao nhiêu volt?",
+   "difficulty": "de",
+   "explanation": "$\\xi_b=\\xi_1-\\xi_2=9-5=4$ V.",
+   "theorySection": 4,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543029,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B6_dap_an_dai_nhat",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "Đo suất điện động và điện trở trong của pin mới và pin cũ, rồi so sánh",
+    "Chỉ đo điện trở của biến trở",
+    "Đo công suất tiêu thụ của điện trở đã biết",
+    "Đo điện dung của pin điện hoá"
+   ],
+   "question": "Mục đích của thí nghiệm trong bài là gì?",
+   "difficulty": "de",
+   "explanation": "Bài nêu mục đích là đo $\\xi$ và $r$ của pin mới, pin cũ để so sánh sự thay đổi.",
+   "theorySection": 0,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543030,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "Đường thẳng đi lên",
+    "Đường thẳng giảm dần",
+    "Đường parabol",
+    "Đường hypebol"
+   ],
+   "question": "Đồ thị biểu diễn $U$ theo $I$ trong thí nghiệm có dạng nào?",
+   "difficulty": "de",
+   "explanation": "$U_{MN}=\\xi-Ir$ là hàm bậc nhất giảm dần theo $I$ nên đồ thị là đường thẳng giảm dần.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543031,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "Hệ số góc của đường thẳng",
+    "Tung độ giao điểm của đường thẳng với trục $U$",
+    "Hoành độ giao điểm với trục $I$",
+    "Diện tích dưới đường thẳng"
+   ],
+   "question": "Trên đồ thị $U-I$, suất điện động $\\xi$ được xác định bằng đại lượng nào?",
+   "difficulty": "de",
+   "explanation": "Kéo dài đường thẳng cắt trục tung tại $U_0$; $\\xi=U_0$ (khi $I=0$).",
+   "theorySection": 2,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543034,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "Thay pin khác",
+    "Điều chỉnh thang đo cho phù hợp với giá trị cần đo",
+    "Đóng khoá K lâu hơn",
+    "Bỏ qua số liệu đó và dùng giá trị ước đoán"
+   ],
+   "question": "Nếu thang đo trên đồng hồ đa năng không phù hợp với giá trị cần đo thì cách khắc phục nào đúng theo bài?",
+   "difficulty": "de",
+   "explanation": "Cách khắc phục nêu trong bài: điều chỉnh thang đo trên đồng hồ đa năng cho phù hợp.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543035,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Nhận xét về dụng cụ và thao tác trong thí nghiệm:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Thí nghiệm dùng một pin chưa qua sử dụng và một pin đã qua sử dụng.",
+     "answer": true
+    },
+    {
+     "text": "Mạch gồm biến trở $100\\ \\Omega$ và một điện trở đã biết giá trị.",
+     "answer": true
+    },
+    {
+     "text": "Ampe kế đo cường độ $I$, vôn kế đo hiệu điện thế $U_{MN}$ giữa hai điểm M, N.",
+     "answer": true
+    },
+    {
+     "text": "Nên đóng khoá K liên tục trong suốt quá trình đo để số liệu ổn định.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài ghi: ngắt khoá K sau mỗi lần ghi số liệu và không đóng khoá K quá lâu để tránh tiêu hao năng lượng nguồn.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543036,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Về nguyên nhân gây sai số trong thí nghiệm:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Chuôi cắm, khoá K bị lỏng có thể gây sai số.",
+     "answer": true
+    },
+    {
+     "text": "Dây dẫn và đồng hồ đa năng đều có điện trở nên gây sai số.",
+     "answer": true
+    },
+    {
+     "text": "Đọc và ghi giá trị chưa đúng không ảnh hưởng đến kết quả.",
+     "answer": false
+    },
+    {
+     "text": "Đóng khoá K càng lâu thì sai số càng nhỏ.",
+     "answer": false
+    }
+   ],
+   "explanation": "Bài liệt kê các nguyên nhân sai số: chuôi cắm lỏng, thang đo, thao tác, đọc ghi sai, điện trở của thiết bị; đóng K quá lâu làm tiêu hao năng lượng nguồn.",
+   "theorySection": 3,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543038,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "2",
+   "question": "Thí nghiệm dùng bao nhiêu pin điện hoá?",
+   "difficulty": "de",
+   "explanation": "Dụng cụ gồm hai pin: một pin mới và một pin cũ.",
+   "theorySection": 1,
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543040,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "$U_{MN}=\\xi+Ir$",
+    "$U_{MN}=\\xi-Ir$",
+    "$U_{MN}=\\xi-\\dfrac{I}{r}$",
+    "$U_{MN}=Ir-\\xi$"
+   ],
+   "question": "Hiệu điện thế $U_{MN}$ giữa hai đầu mạch ngoài liên hệ với $I$ theo công thức nào?",
+   "difficulty": "de",
+   "explanation": "Từ $I(R+R_x)=\\xi-Ir$ suy ra $U_{MN}=\\xi-Ir$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543041,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "$r=\\dfrac{U_1-U_2}{I_1-I_2}$",
+    "$r=\\dfrac{U_1+U_2}{I_1+I_2}$",
+    "$r=\\dfrac{I_2-I_1}{U_1-U_2}$",
+    "$r=\\dfrac{U_1-U_2}{I_2-I_1}$"
+   ],
+   "question": "Chọn hai điểm $(I_1;U_1)$ và $(I_2;U_2)$ trên đồ thị. Công thức tính điện trở trong $r$ là:",
+   "difficulty": "trung-binh",
+   "explanation": "Từ $U_1=\\xi-I_1r$ và $U_2=\\xi-I_2r$ suy ra $r=\\dfrac{U_1-U_2}{I_2-I_1}$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543042,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "$r$",
+    "$-r$",
+    "$\\xi$",
+    "$-\\xi$"
+   ],
+   "question": "Đồ thị $U$ theo $I$ là đường thẳng có hệ số góc bằng:",
+   "difficulty": "de",
+   "explanation": "Từ $U=\\xi-Ir$, hệ số góc bằng $-r$ và tung độ giao điểm bằng $\\xi$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543043,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B8_thieu_boi_canh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Về đồ thị $U-I$ của pin:",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Tại $I=0$ thì $U_{MN}=\\xi$.",
+     "answer": true
+    },
+    {
+     "text": "Hệ số góc của đường thẳng bằng $-r$.",
+     "answer": true
+    },
+    {
+     "text": "Hệ số góc của đường thẳng bằng $\\xi$.",
+     "answer": false
+    },
+    {
+     "text": "Tung độ giao điểm với trục $U$ bằng $r$.",
+     "answer": false
+    }
+   ],
+   "explanation": "Từ $U_{MN}=\\xi-Ir$: giao điểm với trục $U$ là $\\xi$, hệ số góc là $-r$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543045,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "1,5",
+   "question": "Đường thẳng thực nghiệm $U-I$ được kéo dài cắt trục tung tại $U_0=1{,}5$ V. Suất điện động $\\xi$ của pin bằng bao nhiêu vôn?",
+   "difficulty": "de",
+   "explanation": "$\\xi=U_0=1{,}5$ V.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543046,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "2",
+   "question": "Hai điểm trên đồ thị: $(I_1;U_1)=(0{,}1\\ \\text{A};1{,}3\\ \\text{V})$ và $(I_2;U_2)=(0{,}3\\ \\text{A};0{,}9\\ \\text{V})$. Điện trở trong $r$ bằng bao nhiêu ôm?",
+   "difficulty": "trung-binh",
+   "explanation": "$r=\\dfrac{1{,}3-0{,}9}{0{,}3-0{,}1}=2\\ \\Omega$.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1543048,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "1,1",
+   "question": "Pin có $\\xi=1{,}5$ V, $r=2\\ \\Omega$; dòng điện trong mạch $I=0{,}2$ A. Hiệu điện thế $U_{MN}$ bằng bao nhiêu vôn?",
+   "difficulty": "trung-binh",
+   "explanation": "$U_{MN}=\\xi-Ir=1{,}5-0{,}2\\cdot2=1{,}1$ V.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551246,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "khả năng thực hiện công của lực lạ trong nguồn",
+    "sự cản trở dòng điện của các dụng cụ ở mạch ngoài",
+    "sự cản trở dịch chuyển điện tích bên trong nguồn",
+    "lượng điện tích nguồn đưa qua mạch trong một giây"
+   ],
+   "question": "Điện trở trong $r$ của nguồn điện là đại lượng đặc trưng cho",
+   "difficulty": "de",
+   "explanation": "Điện tích đi trong nguồn bị cản do va chạm với vật chất của nguồn; đại lượng đặc trưng cho sự cản trở đó là điện trở trong $r$, đo bằng $\\Omega$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Khả năng thực hiện công của lực lạ là ý nghĩa của suất điện động, không phải của điện trở trong.",
+    "B": "Sự cản trở của các dụng cụ mạch ngoài là điện trở ngoài $R$, nằm ngoài nguồn.",
+    "D": "Lượng điện tích qua mạch trong một giây là cường độ dòng điện, không phải điện trở."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551247,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "điện trở mạch ngoài có giá trị rất nhỏ",
+    "mạch hở, không có dòng điện qua nguồn",
+    "dòng điện qua nguồn đạt giá trị lớn nhất",
+    "nguồn nuôi một bóng đèn sáng bình thường"
+   ],
+   "question": "Hiệu điện thế giữa hai cực của một nguồn điện bằng suất điện động của nguồn khi",
+   "difficulty": "de",
+   "explanation": "Từ $U = \\mathcal{E} - Ir$: khi hở mạch $I = 0$ nên $U = \\mathcal{E}$. Trong mạch kín luôn có $U \\lt \\mathcal{E}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Điện trở ngoài rất nhỏ làm dòng lớn, độ giảm thế $Ir$ lớn nên $U$ càng nhỏ hơn $\\mathcal{E}$.",
+    "C": "Dòng lớn nhất ứng với đoản mạch, khi đó $U$ gần bằng 0 chứ không bằng $\\mathcal{E}$.",
+    "D": "Đèn sáng nghĩa là mạch kín có dòng, hai cực mất phần $Ir$ nên $U \\lt \\mathcal{E}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551248,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "độ giảm thế $Ir$ trong ắc quy tăng, hiệu điện thế hai cực giảm",
+    "suất điện động của ắc quy giảm mạnh trong thời gian bấm đề",
+    "nút đề cắt bớt dòng điện của đèn để dồn sang cho mô tơ",
+    "điện trở các dây nối tăng mạnh ngay khi vừa bấm nút đề"
+   ],
+   "question": "Đèn pha xe máy được nối với hai cực ắc quy. Khi bấm nút đề, mô tơ đề lấy một dòng rất lớn từ ắc quy và đèn tối hẳn đi. Nguyên nhân là",
+   "difficulty": "trung-binh",
+   "explanation": "Ắc quy có điện trở trong $r$; dòng đề rất lớn làm $Ir$ lớn nên $U = \\mathcal{E} - Ir$ ở hai cực tụt, đèn nhận hiệu điện thế nhỏ hơn và tối đi.",
+   "theorySection": 0,
+   "distractorNotes": {
+    "B": "Suất điện động là hằng số của nguồn, không đổi theo dòng; đại lượng thay đổi là hiệu điện thế hai cực.",
+    "C": "Đèn vẫn nối trực tiếp hai cực ắc quy, không có mạch nào dồn điện; chỉ $U$ hai cực thay đổi.",
+    "D": "Dây đồng chưa kịp nóng trong tích tắc, trong khi đèn tối ngay lúc vừa bấm đề."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551251,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Hai pin cùng loại, cùng ghi $1{,}5$ V: một pin mới có điện trở trong nhỏ, một pin gần hết có điện trở trong lớn hơn nhiều. Lần lượt dùng vôn kế lí tưởng đo hai cực mỗi pin khi hở mạch, rồi khi nối mỗi pin với cùng một điện trở $R$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi hở mạch, số chỉ vôn kế của hai pin gần như bằng nhau.",
+     "answer": true
+    },
+    {
+     "text": "Vôn kế chỉ $1{,}5$ V khi hở mạch chứng tỏ pin đó còn tốt.",
+     "answer": false
+    },
+    {
+     "text": "Khi nối cùng $R$, hiệu điện thế hai cực pin gần hết nhỏ hơn của pin mới.",
+     "answer": true
+    },
+    {
+     "text": "Khi nối cùng $R$, dòng điện qua pin gần hết lớn hơn dòng qua pin mới.",
+     "answer": false
+    }
+   ],
+   "explanation": "Hở mạch $I = 0$ nên $U = \\mathcal{E}$ với cả hai pin, không phân biệt được. Có tải thì $I = \\mathcal{E}/(R + r)$ nhỏ hơn và $U = \\mathcal{E} - Ir$ thấp hơn ở pin có $r$ lớn.",
+   "theorySection": 2,
+   "distractorNotes": {
+    "0": "Hở mạch không có dòng nên không có độ giảm thế trong, cả hai pin đều chỉ bằng suất điện động.",
+    "1": "Hở mạch chỉ đo được $\\mathcal{E}$, không lộ ra $r$; pin gần hết vẫn chỉ $1{,}5$ V.",
+    "2": "Pin có $r$ lớn mất phần $Ir$ lớn hơn bên trong, nên phần còn lại ở hai cực nhỏ hơn.",
+    "3": "$r$ lớn làm tổng điện trở $R + r$ lớn hơn, nên dòng qua pin gần hết nhỏ hơn."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551254,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "$U = \\mathcal{E} + Ir$",
+    "$U = \\mathcal{E} - Ir$",
+    "$U = Ir - \\mathcal{E}$",
+    "$U = I(R + r)$"
+   ],
+   "question": "Nguồn điện có suất điện động $\\mathcal{E}$, điện trở trong $r$, đang phát dòng điện $I$ ra mạch ngoài có điện trở $R$. Hiệu điện thế giữa hai cực nguồn là",
+   "difficulty": "de",
+   "explanation": "Phần $Ir$ là độ giảm thế trên điện trở trong, mạch ngoài không nhận được, nên $U = \\mathcal{E} - Ir$ và $U \\lt \\mathcal{E}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Sai dấu: điện trở trong làm hiệu điện thế hai cực nhỏ hơn suất điện động, không lớn hơn.",
+    "C": "Đảo dấu cả biểu thức; $Ir$ là phần bị mất, nhỏ hơn $\\mathcal{E}$, nên kết quả ra âm.",
+    "D": "$I(R + r)$ bằng chính suất điện động, còn hiệu điện thế hai cực chỉ là $IR$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551257,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "$\\mathcal{E}_b = \\mathcal{E}$ và $r_b = \\dfrac{r}{n}$",
+    "$\\mathcal{E}_b = n\\mathcal{E}$ và $r_b = nr$",
+    "$\\mathcal{E}_b = n\\mathcal{E}$ và $r_b = \\dfrac{r}{n}$",
+    "$\\mathcal{E}_b = \\dfrac{\\mathcal{E}}{n}$ và $r_b = \\dfrac{r}{n}$"
+   ],
+   "question": "Ghép song song $n$ nguồn giống nhau, mỗi nguồn có suất điện động $\\mathcal{E}$ và điện trở trong $r$. Bộ nguồn có",
+   "difficulty": "de",
+   "explanation": "Song song $n$ nguồn giống nhau giữ nguyên suất điện động và chia điện trở trong: $\\mathcal{E}_b = \\mathcal{E}$, $r_b = r/n$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Đây là kết quả của ghép nối tiếp, nhầm cách ghép song song với nối tiếp.",
+    "C": "Ghép song song không cộng suất điện động; chỉ ghép nối tiếp mới làm $\\mathcal{E}_b$ tăng.",
+    "D": "Ghép song song các nguồn giống nhau giữ nguyên suất điện động, chỉ điện trở trong bị chia."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551258,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "$r = \\dfrac{U}{I}$",
+    "$r = \\dfrac{\\mathcal{E} - U}{I}$",
+    "$r = \\dfrac{\\mathcal{E} + U}{I}$",
+    "$r = \\dfrac{I}{\\mathcal{E} - U}$"
+   ],
+   "question": "Đo được suất điện động $\\mathcal{E}$ của pin khi hở mạch, rồi đo hiệu điện thế hai cực $U$ và dòng điện $I$ khi pin nối với điện trở ngoài. Từ $U = \\mathcal{E} - Ir$, điện trở trong của pin là",
+   "difficulty": "trung-binh",
+   "explanation": "Chuyển vế: $Ir = \\mathcal{E} - U$, nên $r = (\\mathcal{E} - U)/I$. Điện trở trong nằm ở phần hiệu điện thế bị mất trong nguồn.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "$U/I$ là điện trở mạch ngoài $R$, không phải điện trở trong của pin.",
+    "C": "Sai dấu khi chuyển vế; phần rơi trên $r$ là hiệu $\\mathcal{E} - U$, không phải tổng.",
+    "D": "Đảo tử và mẫu, kết quả có đơn vị A/V chứ không phải ôm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551259,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Có hai pin giống nhau, mỗi pin có suất điện động $\\mathcal{E}$ và điện trở trong $r$. Xét các cách ghép hai pin thành bộ nguồn.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Ghép hai pin nối tiếp (cực âm pin này nối cực dương pin kia), suất điện động của bộ gấp đôi của một pin.",
+     "answer": true
+    },
+    {
+     "text": "Ghép hai pin nối tiếp, điện trở trong của bộ bằng một nửa điện trở trong của một pin.",
+     "answer": false
+    },
+    {
+     "text": "Ghép hai pin song song, điện trở trong của bộ giảm một nửa so với một pin.",
+     "answer": true
+    },
+    {
+     "text": "Lắp ngược một pin để hai cực cùng dấu nối nhau (xung đối), suất điện động của bộ vẫn gấp đôi của một pin.",
+     "answer": false
+    }
+   ],
+   "explanation": "Nối tiếp cộng cả $\\mathcal{E}$ lẫn $r$: $\\mathcal{E}_b = 2\\mathcal{E}$, $r_b = 2r$; song song giữ $\\mathcal{E}$, $r_b = r/2$. Xung đối $\\mathcal{E}_b = \\mathcal{E}_1 - \\mathcal{E}_2 = 0$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Ghép nối tiếp thì các suất điện động cộng lại, hai pin giống nhau cho đúng $2\\mathcal{E}$.",
+    "1": "Nối tiếp thì điện trở trong cũng cộng lại thành $2r$; chia đôi $r$ là đặc điểm của ghép song song.",
+    "2": "Hai nguồn giống nhau song song chia nhau dòng, bộ ứng xử như nguồn có $r_b = r/2$.",
+    "3": "Ghép xung đối thì hai suất điện động trừ nhau, hai pin giống nhau cho $\\mathcal{E}_b = 0$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551261,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "Một pin được nối với hộp điện trở $R$, ampe kế đo dòng $I$, vôn kế đo hiệu điện thế hai cực $U$. Thay đổi $R$, ghi các cặp $(I, U)$ rồi vẽ đồ thị $U$ theo $I$, được một đường thẳng dốc xuống $U = \\mathcal{E} - rI$.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Giao điểm của đồ thị với trục $U$ (ứng với $I = 0$) cho biết suất điện động của pin.",
+     "answer": true
+    },
+    {
+     "text": "Độ dốc của đường thẳng bằng $-r$, nên $r = -\\Delta U/\\Delta I$.",
+     "answer": true
+    },
+    {
+     "text": "Tỉ số $U/I$ tại mỗi điểm đo bằng điện trở trong $r$ của pin.",
+     "answer": false
+    },
+    {
+     "text": "Giao điểm của đồ thị với trục $I$ (ứng với $U = 0$) là dòng điện khi mạch hở.",
+     "answer": false
+    }
+   ],
+   "explanation": "Với $U = \\mathcal{E} - rI$: tại $I = 0$ có $U = \\mathcal{E}$, hệ số góc là $-r$. Tỉ số $U/I$ là điện trở ngoài $R$; còn $U = 0$ ứng với đoản mạch, $I = \\mathcal{E}/r$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$I = 0$ là hở mạch, khi đó $U = \\mathcal{E}$, nên giao điểm với trục $U$ chính là suất điện động.",
+    "1": "Trong $U = \\mathcal{E} - rI$, hệ số của $I$ là $-r$, đó chính là độ dốc của đường thẳng.",
+    "2": "$U/I$ là điện trở mạch ngoài $R$ tại điểm đo; $r$ ứng với phần bị mất $(\\mathcal{E} - U)/I$.",
+    "3": "$U = 0$ xảy ra khi $R = 0$, tức đoản mạch với dòng lớn nhất; mạch hở thì $I = 0$."
+   },
+   "difficultySource": "ai"
+  }
+ }
+]

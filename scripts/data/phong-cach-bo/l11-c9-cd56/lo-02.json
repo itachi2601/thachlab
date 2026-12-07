@@ -1,0 +1,786 @@
+[
+ {
+  "id": 306518,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "tăng 2 lần.",
+    "tăng 4 lần.",
+    "giảm 2 lần.",
+    "giảm 4 lần."
+   ],
+   "question": "<p>Một đoạn mạch có điện trở R tiêu thụ công suất P. Nếu tăng hiệu điện thế giữa hai đầu đoạn mạch lên 2 lần thì công suất tiêu thụ của đoạn mạch sẽ</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trở $R$ không đổi nên $P=\\dfrac{U^2}{R}$ tỉ lệ với $U^2$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{P'}{P}=\\left(\\dfrac{U'}{U}\\right)^2=2^2=4$: công suất tăng 4 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: tăng 2 lần là coi $P$ tỉ lệ với $U$, nhưng công thức có $U^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: tăng $U$ làm tăng $P$, không thể giảm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Cho $P$ tỉ lệ thuận với $U$; thực tế $P=U^2/R$, tỉ lệ với bình phương $U$.",
+    "C": "Đảo chiều biến thiên: $U$ tăng thì $P=U^2/R$ cũng tăng, không giảm.",
+    "D": "Đảo chiều biến thiên và lấy bình phương: $U$ tăng thì $P$ tăng chứ không giảm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 306604,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "60 W.",
+    "30 W.",
+    "15 W.",
+    "45 W."
+   ],
+   "question": "<p>Một bóng đèn có ghi 220 V – 60 W. Nếu mắc bóng đèn vào hiệu điện thế 110 V thì công suất tiêu thụ của bóng đèn là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Coi điện trở đèn không đổi: $R=\\dfrac{220^2}{60}$, nên công suất tỉ lệ với $U^2$.</p><p class=\"text-base leading-relaxed my-2\">$P'=P\\left(\\dfrac{U'}{U}\\right)^2=60\\times\\left(\\dfrac{110}{220}\\right)^2=60\\times\\dfrac14=15$ W.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: $60$ W là công suất định mức, chỉ đúng khi dùng đúng $220$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và D: $30$ W là coi $P$ tỉ lệ với $U$ (giảm một nửa); $45$ W không đúng vì $60\\times\\dfrac14=15$ W.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên rằng công suất phụ thuộc hiệu điện thế đặt vào, cứ lấy nguyên giá trị định mức.",
+    "B": "Coi $P$ tỉ lệ thuận với $U$ nên chỉ chia 2, quên $P\\propto U^2$.",
+    "D": "Trừ nhầm $60-15$ theo kiểu cộng trừ, không dùng quan hệ tỉ lệ bình phương $P\\propto U^2$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 306690,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "$P=UI$.",
+    "$P=RI^{2}$.",
+    "$P=IR^{2}$.",
+    "$P=\\frac{U^{2}}{R}$."
+   ],
+   "question": "<p>Công thức nào dưới đây <strong class=\"font-bold\">không</strong> phải là công thức tính công suất của vật tiêu thụ điện toả nhiệt?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công thức đúng là $P=UI=RI^{2}=\\frac{U^{2}}{R}$; biểu thức $P=IR^{2}$ sai thứ nguyên nên không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: $P=UI$ là công thức công suất điện cơ bản.",
+    "B": "Phát biểu này đúng: thế $U=IR$ vào $P=UI$ được $P=RI^{2}$.",
+    "D": "Phát biểu này đúng: thế $I=U/R$ vào $P=UI$ được $P=\\frac{U^{2}}{R}$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 306776,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "giảm 2 lần.",
+    "giảm 4 lần.",
+    "tăng 2 lần.",
+    "tăng 4 lần."
+   ],
+   "question": "<p>Trong đoạn mạch chỉ có điện trở thuần, với thời gian như nhau, nếu cường độ dòng điện giảm 2 lần thì nhiệt lượng tỏa ra trên mạch</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch chỉ có điện trở thuần: $Q=I^2Rt$ (định luật Jun – Lenxơ), với $R,t$ không đổi nên $Q\\propto I^2$.</p><p class=\"text-base leading-relaxed my-2\">$I'=\\dfrac I2$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q'=\\left(\\dfrac I2\\right)^2Rt=\\dfrac Q4$: nhiệt lượng giảm 4 lần.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A: giảm 2 lần là coi $Q$ tỉ lệ với $I$, nhưng công thức có $I^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì C và D: dòng giảm thì nhiệt lượng giảm, không thể tăng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi $Q$ tỉ lệ thuận với $I$, quên $I$ nằm trong công thức dưới dạng bình phương.",
+    "C": "Đảo chiều biến thiên: $I$ giảm mà lại kết luận $Q$ tăng.",
+    "D": "Đảo chiều biến thiên, rồi lấy bình phương hệ số 2 như thể $I$ tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 306862,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "Quạt điện.",
+    "Ấm điện.",
+    "Ắc quy đang nạp điện.",
+    "Bình điện phân."
+   ],
+   "question": "<p>Điện năng biến đổi hoàn toàn thành nhiệt năng ở dụng cụ hay thiết bị điện nào sau đây?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ấm điện chỉ dùng hiệu ứng toả nhiệt Jun – Len-xơ (điện trở đốt nóng), nên điện năng biến đổi hoàn toàn thành nhiệt năng; quạt điện, ắc quy đang nạp, bình điện phân còn chuyển hoá thành cơ năng/hoá năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót phần điện năng chuyển thành cơ năng làm quay cánh quạt.",
+    "C": "Bỏ sót phần điện năng tích lại thành hoá năng khi ắc quy nạp điện.",
+    "D": "Bỏ sót phần điện năng dùng cho phản ứng hoá học (điện phân) ngoài nhiệt."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 306948,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "năng lượng cơ học.",
+    "năng lượng cơ học và năng lượng nhiệt.",
+    "năng lượng cơ học, năng lượng nhiệt và năng lượng điện trường.",
+    "năng lượng cơ học, năng lượng nhiệt và năng lượng ánh sáng."
+   ],
+   "question": "<p>Khi một động cơ điện đang hoạt động thì điện năng được biến đổi thành</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động cơ điện chuyển phần lớn điện năng thành cơ năng (có ích), phần còn lại hao phí thành nhiệt năng do điện trở dây quấn (toả nhiệt Jun – Len-xơ) và ma sát.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót phần điện năng hao phí thành nhiệt do điện trở dây quấn và ma sát.",
+    "C": "Thêm năng lượng điện trường, đây không phải dạng năng lượng động cơ tạo ra.",
+    "D": "Thêm năng lượng ánh sáng, động cơ điện thông thường không phát sáng có ích."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307034,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 0,
+   "options": [
+    "Bóng đèn này luôn có công suất là 15 W khi hoạt động.",
+    "Bóng đèn này chỉ có công suất 15 W khi mắc nó vào hiệu điện thế 12 V.",
+    "Bóng đèn này tiêu thụ điện năng 15 J trong 1 giây khi hoạt động bình thường.",
+    "Bóng đèn này có điện trở 9,6 Ohm khi hoạt động bình thường."
+   ],
+   "question": "<p>Trên một bóng đèn có ghi 12 V – 1,25 A. Kết luận nào dưới đây là <strong class=\"font-bold\">sai</strong>?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số ghi $12\\,\\mathrm{V}-1{,}25\\,\\mathrm{A}$ là giá trị định mức, chỉ ứng với hoạt động bình thường; điện trở bóng đèn coi như không đổi nên công suất đổi theo $P=\\dfrac{U^{2}}{R}$.</p><p class=\"text-base leading-relaxed my-2\">$P_{dm}=UI=12.1{,}25=15\\,\\mathrm{W}$ và $R=\\dfrac{U}{I}=\\dfrac{12}{1{,}25}=9{,}6\\,\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm các phương án: B đúng vì công suất bằng $15\\,\\mathrm{W}$ chỉ khi $U=12\\,\\mathrm{V}$ (ví dụ mắc $6\\,\\mathrm{V}$ thì $P=\\dfrac{6^{2}}{9{,}6}=3{,}75\\,\\mathrm{W}$); C đúng vì $15\\,\\mathrm{W}=15\\,\\mathrm{J/s}$; D đúng vì $R=9{,}6\\,\\Omega$.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì chữ 'luôn có công suất 15 W' loại trừ trường hợp mắc vào hiệu điện thế khác $12\\,\\mathrm{V}$. Câu hỏi tìm kết luận sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Phát biểu này đúng: $P=UI=15\\ W$ chỉ khi đèn dùng đúng hiệu điện thế $12$ V.",
+    "C": "Phát biểu này đúng: $15$ W nghĩa là $15$ J mỗi giây ở chế độ định mức.",
+    "D": "Phát biểu này đúng: $R=\\frac{U}{I}=\\frac{12}{1{,}25}=9{,}6\\ \\Omega$ khi đèn hoạt động bình thường."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307120,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "Jun (J).",
+    "Vôn trên ampe (V/A).",
+    "Jun trên giây (J/s).",
+    "Ampe nhân giây (A.s)."
+   ],
+   "question": "<p>Ngoài đơn vị là oát (W), công suất điện có thể có đơn vị là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất điện được tính theo công thức $P = \\dfrac{A}{t}$, trong đó $A$ là công của dòng điện (đơn vị jun, J) và $t$ là thời gian (đơn vị giây, s).</p><p class=\"text-base leading-relaxed my-2\">Do đó đơn vị công suất là $\\dfrac{J}{s}$, tương đương với oát (W) vì $1\\,W = 1\\,J/s$.</p><p class=\"text-base leading-relaxed my-2\">Kiểm tra các phương án còn lại:</p><p class=\"text-base leading-relaxed my-2\">- Phương án A: jun (J) là đơn vị của công, không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">- Phương án B: vôn trên ampe ($V/A$) là đơn vị của điện trở (ôm, $\\Omega$), không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">- Phương án D: ampe nhân giây ($A.s$) là đơn vị của điện lượng, không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị công suất điện ngoài oát còn có thể là jun trên giây (J/s).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn công suất với công (điện năng): Jun là đơn vị năng lượng, chưa chia cho thời gian.",
+    "B": "Lẫn với điện trở: $V/A$ là đơn vị của $R=U/I$, không phải công suất.",
+    "D": "Lẫn với điện lượng: $q=It$ có đơn vị $A.s$, không phải công suất."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307206,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "$\\frac{U_{1}}{U_{2}}$.",
+    "$\\frac{U_{2}}{U_{1}}$.",
+    "$\\left(\\frac{U_{1}}{U_{2}}\\right)^{2}$.",
+    "$\\left(\\frac{U_{2}}{U_{1}}\\right)^{2}$."
+   ],
+   "question": "<p>Hai bóng đèn có các hiệu điện thế định mức lần lượt là $U_{1}$ và $U_{2}$. Nếu công suất định mức của hai bóng đó bằng nhau thì tỉ số hai điện trở $R_{1}/R_{2}$ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất định mức bằng nhau: $P=\\dfrac{U^2}{R}$ nên $R=\\dfrac{U^2}{P}$ với $P$ chung.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{U_1^2}{R_1}=\\dfrac{U_2^2}{R_2}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow\\dfrac{R_1}{R_2}=\\left(\\dfrac{U_1}{U_2}\\right)^2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và B: thiếu số mũ 2 (tỉ số của $R$ tỉ lệ với bình phương $U$, không phải bậc nhất).</p><p class=\"text-base leading-relaxed my-2\">Sai vì D: đảo ngược tỉ số; $U_1\\gt U_2$ thì $R_1\\gt R_2$, trong khi $\\left(\\dfrac{U_2}{U_1}\\right)^2\\lt1$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương: từ $P=\\frac{U^2}{R}$ suy ra $R\\propto U^2$ chứ không phải $R\\propto U$.",
+    "B": "Đảo tỉ số và quên bình phương, không rút $R=\\frac{U^2}{P}$ cho từng đèn.",
+    "D": "Đảo ngược tỉ số: nhầm $R$ tỉ lệ nghịch với $U^2$ dù $P$ không đổi."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307292,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "$Q=R^{2}It$.",
+    "$Q=U^{2}It$.",
+    "$Q=RI^{2}t$.",
+    "$Q=RIt$."
+   ],
+   "question": "<p>Trong mạch điện chỉ có điện trở thuần R, khi dòng điện có cường độ I chạy qua mạch thì nhiệt lượng toả ra trong đoạn mạch trong khoảng thời gian t được tính bằng công thức</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Định luật Jun – Lenxơ: nhiệt lượng tỏa ra trên một vật dẫn khi có dòng điện chạy qua tỉ lệ thuận với bình phương cường độ dòng điện, với điện trở của vật dẫn và với thời gian dòng điện chạy qua.</p><p class=\"text-base leading-relaxed my-2\">Công thức: $Q = R I^{2} t$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $R$ là điện trở (Ω), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $Q$ là nhiệt lượng (J).</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là C.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm công thức Jun – Len-xơ: bình phương nhầm vào $R$ thay vì cường độ dòng điện $I$.",
+    "B": "Lẫn hiệu điện thế $U$ vào công thức chỉ có $R$, $I$, $t$; $U^2It$ sai thứ nguyên.",
+    "D": "Thiếu bình phương của $I$: nhầm $Q=RIt$ với công thức Jun – Len-xơ $Q=RI^2t$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307636,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng điện. Công suất điện",
+   "question": "<p>Một bếp điện khi hoạt động bình thường có điện trở $80\\ \\Omega$ và cường độ dòng điện qua bếp khi đó là 2,5 A. Mỗi ngày sử dụng bếp này trong 3 giờ.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nhiệt lượng mà bếp tỏa ra trong thời gian 1 phút là 30 kJ.",
+     "answer": true
+    },
+    {
+     "text": "Dùng bếp điện trên để đun sôi 1,5 lít nước có nhiệt độ ban đầu 25°C thì thời gian đun sôi là 20 phút, biết nhiệt dung riêng nước 4200 J/kg.K, khối lượng riêng D = 1000 kg/m³ thì hiệu suất bếp là 80%.",
+     "answer": false
+    },
+    {
+     "text": "Điện năng bếp điện tiêu thụ trong 30 ngày là 45 kWh.",
+     "answer": true
+    },
+    {
+     "text": "Tiền điện phải trả cho việc sử dụng bếp điện đó trong 30 ngày là 90 000 đồng, nếu giá 1 kWh là 2000 đồng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $Q=I^2Rt=2{,}5^2\\cdot80\\cdot60=30\\,000$ J $=30$ kJ.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Nhiệt lượng nước thu: $Q_{thu}=mc\\Delta t=1{,}5\\cdot4200\\cdot(100-25)=472\\,500$ J; nhiệt lượng bếp tỏa trong 20 phút: $Q_{toa}=30\\,000\\cdot20=600\\,000$ J; hiệu suất $H=\\dfrac{472\\,500}{600\\,000}=78{,}75\\%$, chứ không phải 80%.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A=I^2Rt=2{,}5^2\\cdot80\\cdot(3\\cdot30)\\ \\text{h}=500\\ \\text{W}\\cdot90\\ \\text{h}=45$ kWh.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tiền điện: $45\\cdot2000=90\\,000$ đồng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307722,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng điện. Công suất điện",
+   "question": "<p>Hai dây điện trở của một bếp điện được mắc song song giữa hai điểm A và B có hiệu điện thế 220 V. Cường độ dòng điện qua mỗi dây có giá trị lần lượt là 1,5 A và 3,5 A.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trở của dây thứ nhất là 146,7 Ω.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở của dây thứ hai là 63 Ω.",
+     "answer": true
+    },
+    {
+     "text": "Điện trở tương đương của đoạn mạch là 40 Ω.",
+     "answer": false
+    },
+    {
+     "text": "Để có công suất của bếp là 1600 W, người ta phải cắt bỏ bớt một đoạn của dây thứ nhất rồi lại mắc song song với dây thứ hai vào hiệu điện thế nói trên. Điện trở của sợi dây bị cắt bỏ đó là 88,4 Ω.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $R_1=\\dfrac{U}{I_1}=\\dfrac{220}{1{,}5}\\approx146{,}7$ Ω.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $R_2=\\dfrac{U}{I_2}=\\dfrac{220}{3{,}5}\\approx63$ Ω.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $R_{AB}=\\dfrac{U}{I_1+I_2}=\\dfrac{220}{5}=44$ Ω, chứ không phải 40 Ω.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $P_2=UI_2=220\\cdot3{,}5=770$ W nên phần dây 1 phải có $P_1'=1600-770=830$ W; $R_1'=\\dfrac{U^2}{P_1'}=\\dfrac{220^2}{830}\\approx58{,}3$ Ω; điện trở đoạn bị cắt: $R_1-R_1'\\approx146{,}7-58{,}3=88{,}4$ Ω.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307808,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Năng lượng điện. Công suất điện",
+   "question": "<p>Khi nói về năng lượng và công suất điện.</p>",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Năng lượng điện tiêu thụ của một đoạn mạch được đo bằng công của lực điện thực hiện khi dịch chuyển các điện tích.",
+     "answer": true
+    },
+    {
+     "text": "Công suất tiêu thụ năng lượng điện của một đoạn mạch là năng lượng điện mà đoạn mạch tiêu thụ trong một đơn vị thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Năng lượng điện có thể chuyển hóa thành các dạng năng lượng khác.",
+     "answer": true
+    },
+    {
+     "text": "Công suất điện có đơn vị là Jun (J).",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Năng lượng điện tiêu thụ của đoạn mạch bằng công của lực điện khi dịch chuyển các điện tích.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Công suất tiêu thụ điện là năng lượng điện mà đoạn mạch tiêu thụ trong một đơn vị thời gian: $P=\\dfrac{A}{t}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Năng lượng điện có thể chuyển hóa thành nhiệt, cơ, quang năng...</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Đơn vị công suất điện là oát (W), chứ không phải jun (J); jun là đơn vị của năng lượng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 307980,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": "28,2",
+   "question": "<p>Một ấm điện bằng nhôm có khối lượng 0,4 kg chứa 2 kg nước ở 20°C. Nhiệt dung riêng của nước là 4200 J/kg.K, của nhôm là 880 J/kg.K. Nhiệt lượng cần để tăng nhiệt độ của ấm nhôm từ 20°C tới 100°C là bao nhiêu kJ? (làm tròn 3 chữ số có nghĩa)</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đề chỉ hỏi nhiệt lượng làm ấm nhôm nóng lên, nên chỉ tính cho nhôm: $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta t=100-20=80$ °C.</p><p class=\"text-base leading-relaxed my-2\">$Q=0{,}4\\cdot880\\cdot80=28\\,160$ J $=28{,}16$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 28,2 kJ (làm tròn 3 chữ số có nghĩa).</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308066,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": "672",
+   "question": "<p>Biết nhiệt dung riêng của nước là 4200 J/(kg.K). Nhiệt lượng cần để tăng nhiệt độ của 2 kg nước từ 20 °C tới 100 °C là bao nhiêu kJ?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhiệt lượng làm nước nóng lên: $Q=mc\\Delta t$.</p><p class=\"text-base leading-relaxed my-2\">$Q=2\\cdot4200\\cdot(100-20)=672\\,000$ J $=672$ kJ.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 672 kJ.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308152,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": "1000",
+   "question": "<p>Biết 27,1% nhiệt lượng toả ra môi trường xung quanh (hiệu suất ấm 72,9%). Muốn đun sôi lượng nước và ấm nhôm nói trên trong 16 phút thì ấm phải có công suất bao nhiêu W? (làm tròn 4 chữ số có nghĩa)</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tổng nhiệt lượng cần: $Q=Q_1+Q_2=28\\,160+672\\,000=700\\,160\\ J$. Với $Q=HPt \\Rightarrow P=\\frac{Q}{Ht}=\\frac{700\\,160}{0,729.960}\\approx 1000\\ W$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191941,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 0,
+   "options": [
+    "A = UIt.",
+    "A=E It .",
+    "A = IRU .",
+    "A = UI"
+   ],
+   "question": "Công thức tính điện năng tiêu thụ của một đoạn mạch là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ của một đoạn mạch là công của lực điện trường làm dịch chuyển các điện tích qua đoạn mạch đó trong thời gian $t$.</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện trong đoạn mạch có hiệu điện thế $U$, cường độ dòng điện $I$ chạy qua trong thời gian $t$ là: $A = q\\cdot U$ với $q = I\\cdot t$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = U\\cdot I\\cdot t$.</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: $[U]=\\text{V}$, $[I]=\\text{A}$, $[t]=\\text{s}$ nên $[A]=\\text{V}\\cdot\\text{A}\\cdot\\text{s}=\\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Loại các phương án còn lại: B ($E I t$) là công của nguồn điện, không phải điện năng tiêu thụ của đoạn mạch; C ($IRU$) không đúng về thứ nguyên; D ($UI$) thiếu thời gian $t$ nên là công suất, không phải điện năng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là <strong>A</strong>, $A = UIt$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191942,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 3,
+   "options": [
+    "Hiệu điện thế ở hai đầu vật dẫn .",
+    "Điện trở của vật dẫn .",
+    "Cường độ dòng điện qua vật dẫn .",
+    "Thời gian dòng điện đi qua vật dẫn ."
+   ],
+   "question": "Công suất tỏa nhiệt ở một vật dẫn không phụ thuộc yếu tố nào sau đây ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất tỏa nhiệt của vật dẫn là nhiệt lượng tỏa ra trong một đơn vị thời gian: $P = \\dfrac{Q}{t}$.</p><p class=\"text-base leading-relaxed my-2\">Theo định luật Jun – Lenxơ, nhiệt lượng tỏa ra trên vật dẫn là $Q = I^2 R t$.</p><p class=\"text-base leading-relaxed my-2\">Suy ra công suất tỏa nhiệt: $P = \\dfrac{Q}{t} = I^2 R$.</p><p class=\"text-base leading-relaxed my-2\">Áp dụng định luật Ôm $U = IR$ ta được $P = UI = \\dfrac{U^2}{R}$.</p><p class=\"text-base leading-relaxed my-2\">Như vậy công suất phụ thuộc vào hiệu điện thế $U$ (hoặc cường độ $I$, điện trở $R$), không phụ thuộc vào thời gian $t$ dòng điện chạy qua.</p><p class=\"text-base leading-relaxed my-2\">Đáp án đúng là D.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191943,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "Ôm kế.",
+    "Vôn kế.",
+    "Công tơ điện.",
+    "Oát kế."
+   ],
+   "question": "Điện năng tiêu thụ được đo bằng dụng cụ gì ?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ của một đoạn mạch được đo bằng <b>công tơ điện</b> (còn gọi là công tơ điện năng).</p><p class=\"text-base leading-relaxed my-2\">Các dụng cụ còn lại không dùng để đo điện năng: ôm kế đo điện trở, vôn kế đo hiệu điện thế, oát kế đo công suất điện.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191944,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 0,
+   "options": [
+    "kW.h.",
+    "V.",
+    "A.",
+    "Ω."
+   ],
+   "question": "Đơn vị nào sau đây là đơn vị của điện năng tiêu thụ",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ của một đoạn mạch được tính bằng công của dòng điện: $A = P.t = U.I.t$, trong đó $P$ là công suất (đơn vị W), $t$ là thời gian (đơn vị s hoặc h).</p><p class=\"text-base leading-relaxed my-2\">Đơn vị của điện năng thường dùng là kilôoát giờ: $1\\ \\text{kW.h} = 1000\\ \\text{W} \\cdot 3600\\ \\text{s} = 3{,}6 \\cdot 10^6\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Trong các đáp án: V là đơn vị hiệu điện thế, A là đơn vị cường độ dòng điện, Ω là đơn vị điện trở. Chỉ có kW.h là đơn vị của điện năng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <strong>A</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1191953,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "4,40.",
+    "2,00.",
+    "0,50.",
+    "2,20."
+   ],
+   "question": "Hai bóng đèn dây tóc có cùng hiệu điện thế định mức 220V. Công suất định mức của đèn Đ1 là 50W, của đèn Đ2 là 100W. Thương số điện trở của đèn Đ1 và đèn Đ2 là",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đèn dây tóc coi như điện trở thuần, hoạt động ở hiệu điện thế định mức thì $P=\\dfrac{U^2}{R}$, suy ra $R=\\dfrac{U^2}{P}$.</p><p class=\"text-base leading-relaxed my-2\">Cùng $U=220\\ \\text{V}$: $\\dfrac{R_1}{R_2}=\\dfrac{U^2/P_1}{U^2/P_2}=\\dfrac{P_2}{P_1}=\\dfrac{100}{50}=2$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}50$ là tỉ số đảo $\\dfrac{R_2}{R_1}=\\dfrac{P_1}{P_2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $4{,}40$ và $2{,}20$ lần lượt là $\\dfrac{220}{50}$ và $\\dfrac{220}{100}$, tức là chia $U$ cho $P$ mà không bình phương và không lấy tỉ số.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192355,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "số dụng cụ, thiết bị gia đình sử dụng.",
+    "công suất điện gia đình sử dụng.",
+    "năng lượng điện tiêu thụ của  gia đình sử dụng.",
+    "thời gian sử dụng điện của gia đình."
+   ],
+   "question": "Số đếm của công tơ điện gia đình cho biết",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công tơ điện đo năng lượng điện mà đoạn mạch (hộ gia đình) tiêu thụ trong một khoảng thời gian.</p><p class=\"text-base leading-relaxed my-2\">Số đếm của công tơ là số chỉ tích lũy, cho biết tổng năng lượng điện đã tiêu thụ kể từ khi lắp đặt: $A = P\\cdot t$, đơn vị là kW·h (số đếm tăng lên theo năng lượng tiêu thụ).</p><p class=\"text-base leading-relaxed my-2\">Các phương án A, B, D không đúng: số đếm không cho biết số thiết bị, công suất tức thời hay thời gian sử dụng.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: số đếm của công tơ điện cho biết năng lượng điện tiêu thụ của gia đình sử dụng. Đáp án <b>C</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192356,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "40 J.",
+    "2,4 kJ.",
+    "24 kJ.",
+    "120 J."
+   ],
+   "question": "Cho đoạn mạch có điện trở 10 Ω, hiệu điện thế 2 đầu mạch là 20 V. Trong 1 phút điện năng tiêu thụ của mạch là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đoạn mạch chỉ có điện trở nên điện năng tiêu thụ $A=UIt=\\dfrac{U^2}{R}t$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $t=1\\ \\text{phút}=60\\ \\text{s}$: $A=\\dfrac{20^2}{10}\\cdot60=2400\\ \\text{J}=2{,}4\\ \\text{kJ}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $40\\ \\text{J}$ là $\\dfrac{U^2}{R}\\cdot1$, tức là công suất $40\\ \\text{W}$ nhân $t=1$, quên đổi phút ra giây.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $120\\ \\text{J}$ là $I\\,t=2\\cdot60$ (điện lượng, đơn vị C), quên nhân với $U$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì $24\\ \\text{kJ}$ ứng với $t=600\\ \\text{s}$ ($10$ phút), không phải $1$ phút.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1192362,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 3,
+   "options": [
+    "khả năng thực hiện công của dòng điện.",
+    "năng lượng của dòng điện.",
+    "mức độ mạnh - yếu của dòng điện.",
+    "lượng điện năng sử dụng trong một đơn vị thời gian."
+   ],
+   "question": "Công suất điện cho biết",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất điện của một đoạn mạch được xác định bằng công của dòng điện thực hiện trong một đơn vị thời gian:</p><p class=\"text-base leading-relaxed my-2\">$P = \\dfrac{A}{t}$</p><p class=\"text-base leading-relaxed my-2\">Trong đó $A$ là công của dòng điện (cũng là điện năng tiêu thụ) và $t$ là thời gian. Vì vậy công suất điện cho biết lượng điện năng sử dụng trong một đơn vị thời gian.</p><p class=\"text-base leading-relaxed my-2\">Đáp án A mô tả khả năng thực hiện công nói chung, không phải ý nghĩa trực tiếp của công suất. Đáp án B nhầm công suất với năng lượng. Đáp án C mô tả cường độ dòng điện chứ không phải công suất.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án <b>D</b>.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1193636,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 2,
+   "options": [
+    "A=U.I",
+    "A=U.t",
+    "A=U.I.t",
+    "A=I.t"
+   ],
+   "question": "Năng lượng điện tiêu thụ của một đoạn mạch được đo bằng công của lực điện thực hiện khi dịch chuyển các điện tích qua đoạn mạch. Công thức tính năng lượng điện tiêu thụ là:",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định luật bảo toàn năng lượng, năng lượng điện tiêu thụ của đoạn mạch bằng công của lực điện thực hiện khi dịch chuyển điện tích qua đoạn mạch.</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện trên đoạn mạch: $A = q\\cdot U$, trong đó $q$ là điện lượng dịch chuyển qua đoạn mạch.</p><p class=\"text-base leading-relaxed my-2\">Với dòng điện không đổi cường độ $I$ chạy trong thời gian $t$, điện lượng là $q = I\\cdot t$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A = U\\cdot I\\cdot t$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: năng lượng điện tiêu thụ của đoạn mạch là $A = U\\cdot I\\cdot t$, đáp án <strong>C</strong>.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1193637,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "Công suất tiêu thụ điện của dụng cụ khi nó được sử dụng với những hiệu điện thế nhỏ hơn  $220 V$ .",
+    "Công suất tiêu thụ điện của dụng cụ khi nó được sử dụng với đúng hiệu điện thế  $220 V$ .",
+    "Công mà dòng điện thực hiện trong một phút khi dụng cụ này được sử dụng với đúng hiệu điện thế  $220 V$ .",
+    "Điện năng mà dụng cụ tiêu thụ trong một giờ khi nó được sử dụng với đúng hiệu điện thế  $220 V$"
+   ],
+   "question": "Trên các thiết bị điện gia dụng thường có ghi  $220 V$  và số oát  $(W)$ . Số oát này có ý nghĩa gì?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trên thiết bị điện gia dụng, con số $220\\ V$ là hiệu điện thế định mức, còn số oát (W) là công suất định mức.</p><p class=\"text-base leading-relaxed my-2\">Công suất định mức là công suất tiêu thụ điện của dụng cụ khi nó hoạt động đúng với hiệu điện thế định mức $220\\ V$.</p><p class=\"text-base leading-relaxed my-2\">Xét các phương án: A sai vì ở hiệu điện thế nhỏ hơn định mức thì công suất thực tế nhỏ hơn số oát ghi trên thiết bị; C sai vì công thực hiện trong một phút là $A = P\\cdot t$ với đơn vị jun, không phải số oát; D sai vì điện năng tiêu thụ trong một giờ có đơn vị kW·h, không phải số oát.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: số oát là công suất tiêu thụ điện của dụng cụ khi được sử dụng đúng với hiệu điện thế $220\\ V$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1193642,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng điện. Công suất điện",
+   "question": "Một trường học có 20 phòng học, tính trung bình mỗi phòng học sử dụng điện trong 10 giờ mỗi ngày với công suất điện tiêu thụ 500 W.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Công suất điện tiêu thụ trung bình của trường học là 15 kW",
+     "answer": false
+    },
+    {
+     "text": "Năng lượng điện tiêu thụ của trường học trong 30 ngày là 3000 kWh",
+     "answer": true
+    },
+    {
+     "text": "Tiền điện trường học phải trả trong 30 ngày với giá điện 2000 VND/kWh là 5 000 000 đồng.",
+     "answer": false
+    },
+    {
+     "text": "Nếu tại các phòng học của trường học, các bạn học sinh đều có ý thức tiết kiệm điện bằng cách tắt các thiết bị điện khi không sử dụng. Thời gian dùng các thiết bị điện ở mỗi phòng học chỉ còn 8 giờ mỗi ngày. Một em đã tính tiền điện mà trường học đã tiết kiệm được trong một năm học (9 tháng, mỗi tháng 30 ngày) là 10 800 000 đồng.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất cả trường: $P = 20\\cdot 500 = 10000\\ \\text{W} = 10\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Công suất tiêu thụ trung bình của trường là $10$ kW, chứ không phải $15$ kW.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $A = Pt = 10\\cdot 10\\cdot 30 = 3000\\ \\text{kWh}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tiền điện $= 3000\\cdot 2000 = 6\\,000\\,000$ đồng, chứ không phải $5\\,000\\,000$ đồng.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Mỗi ngày bớt $10-8 = 2$ giờ nên tiết kiệm $10\\cdot 2 = 20\\ \\text{kWh}$ mỗi ngày. Một năm học có $9\\cdot 30 = 270$ ngày nên tiết kiệm $20\\cdot 270 = 5400\\ \\text{kWh}$, tương ứng $5400\\cdot 2000 = 10\\,800\\,000$ đồng.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194580,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": 1,
+   "options": [
+    "Hình 3.",
+    "Hình 2.",
+    "Hình 1.",
+    "Hình 4."
+   ],
+   "question": "Hình ảnh cho dưới đây là một số dụng cụ đo. Dụng cụ dùng để đo điện năng tiêu thụ là<br>Hình 1<br>Hình 2<br>Hình 3<br>Hình 4<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217057801-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217058015-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217058290-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217058679-hinh-5.jpg\" alt=\"Hình 5\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ $A=\\mathcal Pt$ được đo bằng công tơ điện (đơn vị kWh), khác với dụng cụ đo hiệu điện thế, dòng điện hay khối lượng.</p><p class=\"text-base leading-relaxed my-2\">Các hình theo thứ tự: Hình 1 là vôn kế, Hình 2 là công tơ điện có ghi kWh, Hình 3 là ampe kế, Hình 4 là cân điện tử.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: vôn kế (Hình 1) đo hiệu điện thế; ampe kế (Hình 3) đo cường độ dòng điện; cân (Hình 4) đo khối lượng; không dụng cụ nào trong số này trực tiếp cho số kWh.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194582,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Năng lượng điện. Công suất điện",
+   "question": "Trên một bóng đèn sợi đốt có ghi các thông số như hình bên.",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Khi đèn được dùng ở hiệu điện thế dưới 220 V thì công suất điện của đèn bằng 100 W.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở của đèn có giá trị là Rđ = 484 Ω.",
+     "answer": true
+    },
+    {
+     "text": "Khi đèn sáng bình thường, cường độ dòng điện qua đèn là  $\\frac{5}{11}$  A.<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217059041-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+     "answer": true
+    },
+    {
+     "text": "Nếu đèn được sử dụng liên tục 8 giờ trong một ngày thì điện năng tiêu thụ của đèn là 800 J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ảnh kèm bị gán nhầm (pin 9 V); các ý của đề cho thấy đèn ghi 220 V – 100 W.</p><p class=\"text-base leading-relaxed my-2\">a) Khi $U \\lt U_{đm} = 220\\ \\text{V}$ thì $P = \\dfrac{U^2}{R} \\lt 100\\ \\text{W}$. <b>Sai</b>.</p><p class=\"text-base leading-relaxed my-2\">b) $R_đ = \\dfrac{U_{đm}^2}{P_{đm}} = \\dfrac{220^2}{100} = 484\\ \\Omega$. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">c) $I_{đm} = \\dfrac{P_{đm}}{U_{đm}} = \\dfrac{100}{220} = \\dfrac{5}{11}\\ \\text{A}$. <b>Đúng</b>.</p><p class=\"text-base leading-relaxed my-2\">d) $A = Pt = 100\\cdot 8\\cdot 3600 = 2{,}88\\cdot 10^{6}\\ \\text{J} = 0{,}8\\ \\text{kWh}$, không phải 800 J. <b>Sai</b>.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1194583,
+  "chu_de": "Năng lượng điện. Công suất điện",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Năng lượng điện. Công suất điện",
+   "answer": "11",
+   "question": "Một bàn là điện khi được sử dụng ở hiệu điện thế 220 V thì dòng điện chạy qua bàn là có cường độ 5 A. Giả sử trong một ngày, bàn là được sử dụng trung bình 20 phút thì trong 30 ngày có bao nhiêu số điện được tiêu thụ?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Công suất bàn là: $P = UI = 220\\cdot 5 = 1100\\ \\text{W} = 1{,}1\\ \\text{kW}$.</p><p class=\"text-base leading-relaxed my-2\">Thời gian dùng trong 30 ngày: $t = 30\\cdot\\dfrac{20}{60} = 10\\ \\text{h}$.</p><p class=\"text-base leading-relaxed my-2\">Điện năng tiêu thụ: $A = Pt = 1{,}1\\cdot 10 = 11\\ \\text{kWh}$, mà 1 số điện $= 1$ kWh.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $11$ số điện.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

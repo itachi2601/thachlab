@@ -1,0 +1,549 @@
+[
+ {
+  "id": 1542957,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Xét dòng điện không đổi và dòng điện một chiều. Các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Dòng điện không đổi có chiều không đổi theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện không đổi có cường độ không đổi theo thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện một chiều luôn có cường độ không đổi theo thời gian.",
+     "answer": false
+    },
+    {
+     "text": "Dòng điện một chiều có chiều không đổi, cường độ có thể thay đổi theo thời gian.",
+     "answer": true
+    }
+   ],
+   "explanation": "Dòng điện một chiều chỉ có chiều không đổi, còn cường độ có thể thay đổi; dòng điện không đổi thì cả hai đều không đổi.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542959,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": "1",
+   "question": "Điện lượng dịch chuyển qua tiết diện thẳng của dây dẫn trong 1 s khi có dòng điện không đổi 1 A chạy qua là bao nhiêu culông?",
+   "difficulty": "de",
+   "explanation": "Bài nêu 1 C = 1 A·1 s, tức là điện lượng chuyển qua trong 1 s với dòng 1 A.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542960,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 2,
+   "options": [
+    "$I=\\Delta q\\cdot\\Delta t$",
+    "$I=\\dfrac{\\Delta t}{\\Delta q}$",
+    "$I=\\dfrac{\\Delta q}{\\Delta t}$",
+    "$I=\\dfrac{\\Delta q}{\\Delta t^2}$"
+   ],
+   "question": "Công thức xác định cường độ dòng điện theo điện lượng $\\Delta q$ và thời gian $\\Delta t$ là",
+   "difficulty": "de",
+   "explanation": "Bài định nghĩa $I=\\dfrac{\\Delta q}{\\Delta t}$, là thương số giữa điện lượng và thời gian.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542963,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Xét công thức $I=\\dfrac{\\Delta q}{\\Delta t}$. Các phát biểu sau đúng hay sai?",
+   "difficulty": "de",
+   "statements": [
+    {
+     "text": "Đơn vị của cường độ dòng điện là ampe (A).",
+     "answer": true
+    },
+    {
+     "text": "1 A = 1 C/s.",
+     "answer": true
+    },
+    {
+     "text": "1 C = 1 A·s.",
+     "answer": true
+    },
+    {
+     "text": "Đơn vị của điện lượng $\\Delta q$ là ampe (A).",
+     "answer": false
+    }
+   ],
+   "explanation": "Từ $I=\\dfrac{\\Delta q}{\\Delta t}$ với $\\Delta q=1\\,C$, $\\Delta t=1\\,s$ thì $I=1\\,A$, suy ra 1 A = 1 C/s và 1 C = 1 A·s; $\\Delta q$ tính bằng culông.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542965,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": "2",
+   "question": "Điện lượng 6 C chuyển qua tiết diện thẳng của dây dẫn trong 3 s. Cường độ dòng điện là bao nhiêu ampe?",
+   "difficulty": "de",
+   "explanation": "$I=\\dfrac{\\Delta q}{\\Delta t}=\\dfrac{6}{3}=2$ A.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542966,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": "5",
+   "question": "Dòng điện không đổi có cường độ 0,5 A chạy qua dây dẫn trong 10 s. Điện lượng chuyển qua tiết diện thẳng là bao nhiêu culông?",
+   "difficulty": "de",
+   "explanation": "$\\Delta q=I\\Delta t=0{,}5\\times 10=5$ C.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542967,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": "60",
+   "question": "Dòng điện không đổi 2 A chạy qua dây dẫn. Trong 30 s, điện lượng chuyển qua tiết diện thẳng là bao nhiêu culông?",
+   "difficulty": "de",
+   "explanation": "$\\Delta q=I\\Delta t=2\\times 30=60$ C.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1542968,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B10_thieu_yeu_cau_lam_tron",
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "short_answer",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": "2,5",
+   "question": "Điện lượng 300 C chuyển qua tiết diện thẳng của dây dẫn trong 2 phút. Cường độ dòng điện là bao nhiêu ampe?",
+   "difficulty": "trung-binh",
+   "explanation": "Đổi 2 phút = 120 s; $I=\\dfrac{\\Delta q}{\\Delta t}=\\dfrac{300}{120}=2{,}5$ A.",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551202,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 0,
+   "options": [
+    "tác dụng mạnh, yếu của dòng điện",
+    "khả năng tích điện của nguồn điện",
+    "tốc độ lan truyền của điện trường",
+    "mức cản trở dòng điện của dây dẫn"
+   ],
+   "question": "Cường độ dòng điện là đại lượng đặc trưng cho",
+   "difficulty": "de",
+   "explanation": "Theo bài, cường độ dòng điện $I$ đặc trưng cho tác dụng mạnh, yếu của dòng điện. Nó được đo bằng điện lượng qua tiết diện dây trong một đơn vị thời gian.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "B": "Gán nhầm cho dòng điện một đặc tính của nguồ​n; cường độ dòng điện mô tả dòng chạy trong mạch.",
+    "C": "Nhầm với tốc độ lan truyền điện trường dọc dây, gần tốc độ ánh sáng, vốn là đại lượng khác hẳn.",
+    "D": "Mức cản trở dòng điện là đặc tính của dây dẫn, không phải điều cường độ dòng điện đặc trưng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551212,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 3,
+   "options": [
+    "$I = \\Delta q\\cdot\\Delta t$",
+    "$I = \\dfrac{\\Delta t}{\\Delta q}$",
+    "$I = \\dfrac{\\Delta q}{\\Delta t^{2}}$",
+    "$I = \\dfrac{\\Delta q}{\\Delta t}$"
+   ],
+   "question": "Điện lượng $\\Delta q$ chuyển qua tiết diện thẳng của dây trong thời gian $\\Delta t$. Cường độ dòng điện được xác định bởi",
+   "difficulty": "de",
+   "explanation": "Theo định nghĩa, cường độ dòng điện bằng điện lượng qua tiết diện chia cho thời gian: $I = \\dfrac{\\Delta q}{\\Delta t}$.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "Nhân thay vì chia; tích $I\\,\\Delta t$ mới là điện lượng, không phải cường độ.",
+    "B": "Đảo tử và mẫu; cường độ là điện lượng chia cho thời gian.",
+    "C": "Thêm bình phương thời gian vô căn cứ, khi đó đơn vị không còn là ampe."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551218,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 1,
+   "options": [
+    "m$^{-3}$",
+    "A/m$^{2}$",
+    "A·m$^{2}$",
+    "C/m"
+   ],
+   "question": "Trong hệ SI, đơn vị của mật độ dòng điện $j$ là",
+   "difficulty": "de",
+   "explanation": "Mật độ dòng điện $j = \\dfrac{I}{S}$, nên đơn vị là ampe trên mét vuông (A/m²).",
+   "theorySection": 1,
+   "distractorNotes": {
+    "A": "m$^{-3}$ là đơn vị của mật độ hạt tải $n$, khác mật độ dòng điện $j$.",
+    "C": "Nhân thay vì chia; mật độ dòng là cường độ dòng chia cho tiết diện $S$.",
+    "D": "C/m là đơn vị của tích $Sne$, không phải đơn vị của mật độ dòng điện."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551220,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Sạc điện thoại bằng dòng điện không đổi $I = 1{,}50$ A, đồng hồ USB ghi điện lượng sạc vào theo thời gian, cứ mỗi 10 phút thêm 250 mAh. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện lượng sạc vào tỉ lệ thuận với thời gian sạc.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị $\\Delta q$ theo $\\Delta t$ là đường thẳng qua gốc tọa độ, độ dốc bằng $I$.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian sạc tăng gấp đôi thì điện lượng sạc vào tăng gấp bốn.",
+     "answer": false
+    },
+    {
+     "text": "mAh là đơn vị đo cường độ dòng điện.",
+     "answer": false
+    }
+   ],
+   "explanation": "Với dòng không đổi, $\\Delta q = I\\,\\Delta t$ nên $\\Delta q$ tỉ lệ thuận với $\\Delta t$, đồ thị là đường thẳng qua gốc có độ dốc $I$. mAh là đơn vị điện lượng, $1$ mAh $= 3{,}6$ C.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$I$ không đổi nên $\\Delta q = I\\,\\Delta t$ tỉ lệ bậc nhất với thời gian, không thể coi là sai.",
+    "1": "Hàm $\\Delta q = I\\,\\Delta t$ là đường thẳng qua gốc với hệ số góc chính là $I$, phát biểu đúng.",
+    "2": "$\\Delta q$ tỉ lệ bậc nhất với $\\Delta t$, không có bình phương, nên thời gian gấp đôi thì chỉ gấp đôi.",
+    "3": "mAh là tích cường độ với thời gian, tức đơn vị điện lượng, không phải đơn vị cường độ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551221,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Mật độ dòng điện trong dây dẫn được định nghĩa $j = \\dfrac{I}{S}$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Từ $I = Snve$ suy ra $j = nve$.",
+     "answer": true
+    },
+    {
+     "text": "Mật độ dòng điện $j$ và mật độ hạt tải $n$ là cùng một đại lượng.",
+     "answer": false
+    },
+    {
+     "text": "Cùng cường độ $I$, dây có tiết diện nhỏ hơn thì mật độ dòng điện lớn hơn.",
+     "answer": true
+    },
+    {
+     "text": "Cùng cường độ $I$, tiết diện dây tăng gấp đôi thì mật độ dòng điện tăng gấp đôi.",
+     "answer": false
+    }
+   ],
+   "explanation": "Chia $I = Snve$ cho $S$ được $j = nve$ (A/m²), khác $n$ (m⁻³). Cùng $I$ thì $j$ tỉ lệ nghịch với $S$: dây nhỏ có $j$ lớn, $S$ gấp đôi thì $j$ giảm một nửa.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "Chia hai vế $I = Snve$ cho $S$ cho ngay $j = nve$, nên phát biểu không thể coi là sai.",
+    "1": "$j$ đo bằng A/m² còn $n$ đo bằng m$^{-3}$, đây là hai đại lượng khác nhau.",
+    "2": "$S$ nằm ở mẫu của $j = I/S$, nên cùng $I$ thì dây nhỏ có $j$ lớn hơn.",
+    "3": "$S$ ở mẫu của $j = I/S$ nên tăng tiết diện làm $j$ giảm, không tăng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552844,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Sạc điện thoại bằng dòng điện không đổi $I = 1{,}50$ A, đồng hồ USB ghi điện lượng sạc vào theo thời gian, cứ mỗi 10 phút thêm 250 mAh. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "mAh là đơn vị đo cường độ dòng điện.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian sạc tăng gấp đôi thì điện lượng sạc vào tăng gấp bốn.",
+     "answer": false
+    },
+    {
+     "text": "Điện lượng sạc vào tỉ lệ thuận với thời gian sạc.",
+     "answer": true
+    },
+    {
+     "text": "Đồ thị $\\Delta q$ theo $\\Delta t$ là đường thẳng qua gốc tọa độ, độ dốc bằng $I$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Với dòng không đổi, $\\Delta q = I\\,\\Delta t$ nên $\\Delta q$ tỉ lệ thuận với $\\Delta t$, đồ thị là đường thẳng qua gốc có độ dốc $I$. mAh là đơn vị điện lượng, $1$ mAh $= 3{,}6$ C.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "mAh là tích cường độ với thời gian, tức đơn vị điện lượng, không phải đơn vị cường độ.",
+    "1": "$\\Delta q$ tỉ lệ bậc nhất với $\\Delta t$, không có bình phương, nên thời gian gấp đôi thì chỉ gấp đôi.",
+    "2": "$I$ không đổi nên $\\Delta q = I\\,\\Delta t$ tỉ lệ bậc nhất với thời gian, không thể coi là sai.",
+    "3": "Hàm $\\Delta q = I\\,\\Delta t$ là đường thẳng qua gốc với hệ số góc chính là $I$, phát biểu đúng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552845,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "Mật độ dòng điện trong dây dẫn được định nghĩa $j = \\dfrac{I}{S}$. Xét các phát biểu sau:",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Cùng cường độ $I$, tiết diện dây tăng gấp đôi thì mật độ dòng điện tăng gấp đôi.",
+     "answer": false
+    },
+    {
+     "text": "Cùng cường độ $I$, dây có tiết diện nhỏ hơn thì mật độ dòng điện lớn hơn.",
+     "answer": true
+    },
+    {
+     "text": "Mật độ dòng điện $j$ và mật độ hạt tải $n$ là cùng một đại lượng.",
+     "answer": false
+    },
+    {
+     "text": "Từ $I = Snve$ suy ra $j = nve$.",
+     "answer": true
+    }
+   ],
+   "explanation": "Chia $I = Snve$ cho $S$ được $j = nve$ (A/m²), khác $n$ (m⁻³). Cùng $I$ thì $j$ tỉ lệ nghịch với $S$: dây nhỏ có $j$ lớn, $S$ gấp đôi thì $j$ giảm một nửa.",
+   "theorySection": 1,
+   "distractorNotes": {
+    "0": "$S$ ở mẫu của $j = I/S$ nên tăng tiết diện làm $j$ giảm, không tăng.",
+    "1": "$S$ nằm ở mẫu của $j = I/S$, nên cùng $I$ thì dây nhỏ có $j$ lớn hơn.",
+    "2": "$j$ đo bằng A/m² còn $n$ đo bằng m$^{-3}$, đây là hai đại lượng khác nhau.",
+    "3": "Chia hai vế $I = Snve$ cho $S$ cho ngay $j = nve$, nên phát biểu không thể coi là sai."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556216,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 0,
+   "options": [
+    "nối tiếp với bóng đèn.",
+    "song song với bóng đèn.",
+    "song song với nguồn điện.",
+    "tuỳ ý, nối tiếp hay song song đều được."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để đo cường độ dòng điện chạy qua một bóng đèn, ampe kế phải được mắc</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ampe kế đo dòng điện chạy qua chính nó, nên dòng điện qua đèn phải đi qua ampe kế: mắc nối tiếp với đèn.</p><p class=\"text-base leading-relaxed my-2\">Mắc song song (B, C) thì ampe kế không đo dòng qua đèn và có thể bị hỏng vì điện trở ampe kế rất nhỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556217,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 1,
+   "options": [
+    "cùng chiều chuyển động có hướng của các electron tự do.",
+    "ngược chiều chuyển động có hướng của các electron tự do.",
+    "ở mạch ngoài luôn đi từ cực âm sang cực dương của nguồn.",
+    "phụ thuộc vào vật liệu làm dây dẫn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong một dây dẫn kim loại, chiều dòng điện quy ước</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Chiều dòng điện quy ước là chiều chuyển động của hạt mang điện dương; electron mang điện âm nên trôi ngược chiều dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Phương án C ngược: ở mạch ngoài dòng điện đi từ cực dương sang cực âm; D sai vì quy ước chung cho mọi dây dẫn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556218,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "answer": 1,
+   "options": [
+    "có chiều không thay đổi theo thời gian.",
+    "có chiều và cường độ không thay đổi theo thời gian.",
+    "có cường độ không đổi nhưng chiều có thể thay đổi.",
+    "có cường độ tăng đều theo thời gian."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dòng điện không đổi là dòng điện</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng không đổi: cả chiều và cường độ đều không đổi. Dòng một chiều: chỉ cần chiều không đổi.</p><p class=\"text-base leading-relaxed my-2\">Phương án A là định nghĩa dòng một chiều, chưa đủ cho dòng không đổi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1556219,
+  "chu_de": "Định nghĩa cường độ dòng điện và mật độ dòng",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Định nghĩa cường độ dòng điện và mật độ dòng",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi sạc, bộ sạc cấp cho pin điện thoại một dòng điện luôn đi vào cực dương của pin, nhưng cường độ thay đổi trong khoảng từ $1{,}0\\ \\text{A}$ đến $2{,}0\\ \\text{A}$.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Dòng điện sạc là dòng điện một chiều.",
+     "answer": true
+    },
+    {
+     "text": "Dòng điện sạc là dòng điện không đổi.",
+     "answer": false
+    },
+    {
+     "text": "Mọi dòng điện không đổi đều là dòng điện một chiều.",
+     "answer": true
+    },
+    {
+     "text": "Muốn đo cường độ dòng sạc, ta mắc ampe kế song song với pin.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Chiều dòng điện không đổi nên đó là dòng một chiều.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Cường độ thay đổi từ $1{,}0\\ \\text{A}$ đến $2{,}0\\ \\text{A}$ nên không phải dòng không đổi.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Dòng không đổi có chiều không đổi nên luôn là dòng một chiều; điều ngược lại không đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Ampe kế phải mắc nối tiếp với pin để dòng sạc chạy qua nó, chứ không mắc song song.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]

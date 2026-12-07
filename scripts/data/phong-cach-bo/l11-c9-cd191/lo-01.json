@@ -1,0 +1,881 @@
+[
+ {
+  "id": 296901,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "luôn bằng suất điện động của nguồn điện khi có dòng điện chạy qua nguồn.",
+    "luôn lớn hơn suất điện động của nguồn điện khi có dòng điện chạy qua nguồn.",
+    "luôn nhỏ hơn suất điện động của nguồn điện khi có dòng điện chạy qua nguồn.",
+    "luôn lớn hơn hoặc bằng suất điện động của nguồn điện khi có dòng điện chạy qua nguồn."
+   ],
+   "question": "<p>Hiệu điện thế giữa hai cực của một nguồn điện có độ lớn</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vì $U = \\xi - Ir$, khi có dòng điện ($I>0$) chạy qua nguồn có điện trở trong $r>0$ thì $U$ luôn nhỏ hơn $\\xi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót độ giảm thế $Ir$ trong nguồn: chỉ khi mạch hở ($I=0$) thì $U=\\xi$.",
+    "B": "Đổi dấu trong $U=\\xi-Ir$ thành cộng, nên cho rằng $U$ lớn hơn $\\xi$.",
+    "D": "Không loại được trường hợp bằng: $I\\gt 0$ và $r\\gt 0$ thì $Ir\\gt 0$ nên không thể có $U=\\xi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 297785,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "$U=IR$.",
+    "$U=\\dfrac{\\xi R}{R+r}$.",
+    "$U=\\xi -Ir$.",
+    "$U=\\dfrac{\\xi R}{R-r}$."
+   ],
+   "question": "<p>Với mạch kín gồm nguồn có suất điện động $\\xi$, điện trở trong $r$ nối mạch ngoài có điện trở $R$, thì hiệu điện thế giữa hai cực nguồn điện không thể tính bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $\\xi = I(R+r)$ suy ra $I=\\dfrac{\\xi}{R+r}$, nên $U=IR=\\dfrac{\\xi R}{R+r}$ và $U=\\xi - Ir$ đều đúng; biểu thức $\\dfrac{\\xi R}{R-r}$ không tương ứng công thức nào.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Biểu thức này tính được: hiệu điện thế hai cực chính là hiệu điện thế mạch ngoài, $U=IR$.",
+    "B": "Biểu thức này tính được: thay $I=\\dfrac{\\xi}{R+r}$ vào $U=IR$ ra đúng công thức.",
+    "C": "Biểu thức này tính được: hiệu điện thế cực bằng suất điện động trừ độ giảm thế trong nguồn $Ir$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 299009,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "<p>Cho mạch điện gồm hai nguồn ghép xung đối: $\\xi_1=48$ V, $\\xi_2=36$ V, $r_1=0,4$ Ω, $r_2=0,2$ Ω; mạch ngoài gồm $R_1=4$ Ω song song $R_2=6$ Ω, bỏ qua điện trở dây dẫn.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Nguồn $\\xi_1$ mắc nối tiếp cùng chiều với nguồn $\\xi_2$.",
+     "answer": false
+    },
+    {
+     "text": "Suất điện động của bộ nguồn là 12 V.",
+     "answer": true
+    },
+    {
+     "text": "Hiệu điện thế đặt vào hai đầu nguồn điện luôn bằng suất điện động của bộ nguồn khi có dòng điện chạy qua nguồn.",
+     "answer": false
+    },
+    {
+     "text": "Cường độ dòng điện chạy trong mạch có giá trị là 4 A.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Hai nguồn mắc xung đối (ngược chiều nhau) chứ không phải nối tiếp cùng chiều.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\xi_b=\\xi_1-\\xi_2=48-36=12\\ V$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Khi có dòng điện chạy qua, $U=\\xi_b-I\\,r_b\\lt\\xi_b$ do điện trở trong của nguồn.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $R_N=\\dfrac{4\\cdot6}{4+6}=2{,}4\\ \\Omega$, $r_b=r_1+r_2=0{,}6\\ \\Omega$ nên $I=\\dfrac{\\xi_b}{R_N+r_b}=\\dfrac{12}{2{,}4+0{,}6}=4\\ A$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 299689,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "Đều đặc trưng cho khả năng thực hiện công.",
+    "Đều có đơn vị là Volt.",
+    "Luôn bằng nhau khi không có dòng điện chạy qua nguồn.",
+    "Đều đặc trưng cho khả năng thực hiện công của nguồn điện."
+   ],
+   "question": "<p>Phát biểu nào sau đây là sai khi nói về suất điện động và hiệu điện thế?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Suất điện động đặc trưng cho khả năng thực hiện công của nguồn điện (lực lạ); còn hiệu điện thế đặc trưng cho khả năng thực hiện công của điện trường (lực điện) ở mạch ngoài, không phải của nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Phát biểu này đúng: cả hai đại lượng đều liên quan đến công thực hiện khi dịch chuyển điện tích.",
+    "B": "Phát biểu này đúng: cả suất điện động và hiệu điện thế đều đo bằng Volt.",
+    "C": "Phát biểu này đúng: khi hở mạch, không có sụt thế trong nguồn nên hiệu điện thế hai cực bằng $\\xi$."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 300777,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "kho",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "<p>Để xác định suất điện động và điện trở trong của nguồn, một nhóm học sinh mắc nguồn nối tiếp với điện trở bảo vệ $R_0=14$ Ω và một biến trở $R$, đo được đồ thị $(I,U)$ đi qua hai điểm $(4\\text{ mA}; 0,14\\text{ V})$ và $(12\\text{ mA}; 0,02\\text{ V})$.</p>",
+   "difficulty": "kho",
+   "statements": [
+    {
+     "text": "Lực điện (lực Cu-lông) làm dịch chuyển các điện tích bên trong nguồn.",
+     "answer": false
+    },
+    {
+     "text": "$U$ biến thiên theo hàm bậc nhất của $I$.",
+     "answer": true
+    },
+    {
+     "text": "Suất điện động của nguồn là 0,4 V.",
+     "answer": false
+    },
+    {
+     "text": "Điện trở trong của nguồn là 1 Ω.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mạch kín: $U=\\xi-I(r+R_0)$. Hai điểm đo cho độ dốc $r+R_0=\\dfrac{0{,}14-0{,}02}{(12-4)\\cdot10^{-3}}=15$ Ω.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Bên trong nguồn, lực lạ (không phải lực điện/lực Cu-lông) làm dịch chuyển các điện tích ngược chiều lực điện.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U=\\xi-I(r+R_0)$ là hàm bậc nhất của $I$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\xi=U+I(r+R_0)=0{,}14+4\\cdot10^{-3}\\cdot15=0{,}2$ V, chứ không phải 0,4 V.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $r=15-R_0=15-14=1$ Ω.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308479,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "Biến trở.",
+    "Đồng hồ điện đa năng hiện số.",
+    "Bảng từ.",
+    "Bảng lắp mạch điện."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong bộ thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, dụng cụ nào sau đây <strong>không</strong> sử dụng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo danh mục dụng cụ của bài thực hành (pin, biến trở, điện trở xác định, đồng hồ đa năng, khóa K, bảng lắp mạch điện, dây nối), không có \"bảng từ\" — đây là dụng cụ không được sử dụng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Biến trở có dùng: dùng để thay đổi điện trở mạch ngoài, nên phát biểu này là dụng cụ có sử dụng.",
+    "B": "Đồng hồ đa năng có dùng: đo hiệu điện thế và cường độ dòng điện trong thí nghiệm.",
+    "D": "Bảng lắp mạch điện có dùng: dùng để lắp ráp các linh kiện của mạch thí nghiệm."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308513,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "Điều chỉnh thang đo phù hợp cho ampe kế và vôn kế.",
+    "Thực hiện thí nghiệm ít nhất 3 lần.",
+    "Mối nối giữa dây và các dụng cụ thí nghiệm được cố định chặt.",
+    "Các dụng cụ, thiết bị (dây dẫn, đồng hồ đa năng) có điện trở."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Nguyên nhân nào gây ra sai số khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ba phương án đầu là các thao tác đúng giúp giảm sai số. Riêng bản thân dây dẫn và đồng hồ đo đều có điện trở nhất định, đây chính là một nguồn gây sai số hệ thống của phép đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chọn thang đo phù hợp là thao tác đúng giúp giảm sai số, không phải nguyên nhân gây sai số.",
+    "B": "Đo nhiều lần rồi lấy trung bình giúp giảm sai số ngẫu nhiên, không gây sai số.",
+    "C": "Mối nối chắc chắn làm giảm điện trở tiếp xúc, góp phần giảm sai số chứ không gây ra sai số."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308547,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "tăng suất điện động trong nguồn.",
+    "tiêu hao năng lượng của nguồn.",
+    "tăng độ chính xác của thí nghiệm.",
+    "giảm thiểu sai số trong mỗi lần đo."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong quá trình thực hiện thí nghiệm, ta <strong>không</strong> nên đóng mạch điện trong thời gian dài vì sẽ làm</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đóng mạch lâu khiến pin liên tục phóng điện, tiêu hao năng lượng dự trữ và có thể làm nóng các dụng cụ, không mang lại lợi ích cho độ chính xác của phép đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn suất điện động với năng lượng: phóng điện lâu chỉ làm pin yếu đi, không thể làm $\\xi$ tăng.",
+    "C": "Đảo ngược tác động: đóng mạch lâu làm pin cạn và nóng lên, không làm tăng độ chính xác.",
+    "D": "Đảo ngược tác động: đóng mạch lâu làm tăng sai số do pin yếu dần, không giảm sai số."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308581,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "Suất điện động của nguồn.",
+    "Hiệu điện thế giữa hai cực của đoạn mạch.",
+    "Điện trở trong của nguồn.",
+    "Dòng điện chạy trong đoạn mạch."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ta <strong>không</strong> thể sử dụng đồng hồ đa năng để đo trực tiếp đại lượng nào sau đây?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng hồ đa năng đo trực tiếp được hiệu điện thế (kể cả hiệu điện thế hở mạch, coi gần đúng là $\\xi$) và cường độ dòng điện. Điện trở trong $r$ không thể đo trực tiếp bằng đồng hồ (vì nguồn đang hoạt động), mà phải tính gián tiếp qua công thức $r=\\dfrac{U_1-U_2}{I_2-I_1}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đo trực tiếp được: hiệu điện thế hở mạch của nguồn xấp xỉ suất điện động $\\xi$.",
+    "B": "Đo trực tiếp được: đồng hồ đa năng ở thang vôn mắc song song vào đoạn mạch.",
+    "D": "Đo trực tiếp được: đồng hồ ở thang ampe mắc nối tiếp đo cường độ dòng điện."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308615,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "điện trở trong của nguồn.",
+    "cường độ dòng điện chạy trong mạch.",
+    "thời gian dòng điện chạy trong mạch.",
+    "công suất tiêu thụ của mạch."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Đồng hồ điện đa năng hiện số có tác dụng đo trực tiếp</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng hồ đa năng có các chức năng đo trực tiếp hiệu điện thế, cường độ dòng điện và điện trở của một linh kiện không mang điện; trong bài này nó được dùng để đo trực tiếp cường độ dòng điện chạy trong mạch.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lẫn điện trở trong của nguồn với điện trở đo trực tiếp: $r$ phải suy ra từ đồ thị $U-I$.",
+    "C": "Nhầm chức năng của đồng hồ đa năng với đồng hồ bấm giờ: nó không đo thời gian.",
+    "D": "Lẫn đại lượng đo trực tiếp với đại lượng tính gián tiếp: $P=UI$ phải tính từ hai số đo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308683,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "pin điện hóa; điện trở có giá trị xác định; hai đồng hồ điện đa năng hiện số; khóa K; bảng lắp mạch điện và dây nối.",
+    "pin điện hóa; biến trở 100 Ω; điện trở có giá trị xác định; hai đồng hồ điện đa năng hiện số; khóa K; bảng lắp mạch điện và dây nối.",
+    "pin điện hóa; biến trở 100 Ω; điện trở có giá trị xác định; hai đồng hồ điện đa năng hiện số; khóa K và bảng lắp mạch điện.",
+    "pin điện hóa; biến trở 100 Ω; điện trở có giá trị xác định; hai đồng hồ điện đa năng hiện số; khóa K; bảng từ và dây nối."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Những dụng cụ chính để đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn trong phòng thí nghiệm là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Danh mục đầy đủ dụng cụ thí nghiệm gồm: pin điện hóa, biến trở 100 Ω, điện trở đã biết giá trị, hai đồng hồ đa năng hiện số, khóa K, bảng lắp mạch điện và dây nối — thiếu bất kì mục nào (như phương án A thiếu biến trở, C thiếu dây nối, D nhầm \"bảng từ\") đều không đúng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Bỏ sót biến trở: không có biến trở thì không thay đổi được $U$ và $I$ để vẽ đồ thị.",
+    "C": "Bỏ sót dây nối: thiếu dây nối thì không lắp được mạch điện.",
+    "D": "Nhầm bảng lắp mạch điện với bảng từ: bảng từ không dùng để gắn linh kiện."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308717,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "B5_tat_ca_dap_an_khac",
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "Điều chỉnh thang đo phù hợp cho ampe kế và vôn kế.",
+    "Thực hiện đúng thao tác và thực hiện thí nghiệm ít nhất 3 lần.",
+    "Không đóng mạch điện quá lâu tránh gây tiêu hao năng lượng của nguồn.",
+    "Tất cả thao tác trên đều đúng."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để tránh sai số trong quá trình thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$, ta cần lưu ý thao tác nào sau đây?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cả ba lưu ý đều là các thao tác đúng đã nêu trong phần lí thuyết và phần khắc phục sai số, nên đáp án đúng là tất cả các thao tác trên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chỉ nêu một lưu ý đúng, bỏ sót các lưu ý còn lại nên chưa đầy đủ.",
+    "B": "Chỉ nêu một lưu ý đúng, bỏ sót các lưu ý còn lại nên chưa đầy đủ.",
+    "C": "Chỉ nêu một lưu ý đúng, bỏ sót các lưu ý còn lại nên chưa đầy đủ."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308887,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh",
+   "B3_de_dai"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "(I) - (III) - (IV) - (II).",
+    "(II) - (I) - (III) - (IV).",
+    "(III) - (I) - (IV) - (II).",
+    "(III) - (I) - (II) - (IV)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hãy sắp xếp các bước thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn với dụng cụ được bố trí như sơ đồ.<figure class=\"fig\"><svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M60 50 H300 V170 H60 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"4\"/>\n<line x1=\"52\" y1=\"105\" x2=\"68\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"115\" x2=\"60\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"48\" y1=\"125\" x2=\"72\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"4\"/>\n<text x=\"14\" y=\"118\" fill=\"currentColor\" font-size=\"13\">&#958;, r</text>\n<circle cx=\"160\" cy=\"50\" r=\"3\" fill=\"currentColor\"/>\n<circle cx=\"200\" cy=\"50\" r=\"3\" fill=\"currentColor\"/>\n<line x1=\"160\" y1=\"50\" x2=\"195\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"172\" y=\"24\" fill=\"currentColor\" font-size=\"13\">K</text>\n<circle cx=\"300\" cy=\"110\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"295\" y=\"115\" fill=\"currentColor\" font-size=\"13\">A</text>\n<polyline points=\"98,170 106,158 114,182 122,158 130,182 138,170\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"103\" y=\"196\" fill=\"currentColor\" font-size=\"12\">R</text>\n<circle cx=\"160\" cy=\"170\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"155\" y=\"192\" fill=\"currentColor\" font-size=\"12\">M</text>\n<polyline points=\"185,170 193,158 201,182 209,158 217,182 225,170\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"187\" y=\"196\" fill=\"currentColor\" font-size=\"12\">Rx</text>\n<circle cx=\"250\" cy=\"170\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"245\" y=\"192\" fill=\"currentColor\" font-size=\"12\">N</text>\n<path d=\"M160 170 V135 H250 V170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-opacity=\"0.7\"/>\n<circle cx=\"205\" cy=\"135\" r=\"13\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/>\n<text x=\"200\" y=\"140\" fill=\"currentColor\" font-size=\"13\">V</text>\n</svg><figcaption>H&igrave;nh 1. S&#417; &#273;&#7891; m&#7841;ch &#273;i&#7879;n th&iacute; nghi&#7879;m &#273;o &#958; v&agrave; r</figcaption></figure><p class=\"text-base leading-relaxed my-2\"><strong class=\"font-bold\">(I).</strong> Ghi giá trị hiệu điện thế $U$ và cường độ dòng điện $I$ trên đồng hồ. Ngắt khóa K. Lặp lại 4 lần các bước 2, 3, 4 với giá trị $R_x$ giảm dần.</p><p class=\"text-base leading-relaxed my-2\"><strong class=\"font-bold\">(II).</strong> Chọn hai điểm A và B bất kì trên đồ thị với các giá trị $U, I$ tương ứng và xác định điện trở trong bằng công thức $r=\\dfrac{U_A-U_B}{I_B-I_A}$.</p><p class=\"text-base leading-relaxed my-2\"><strong class=\"font-bold\">(III).</strong> Điều chỉnh biến trở đến giá trị $R_x=100\\ \\Omega$. Đóng khóa K, bật đồng hồ đo hiệu điện thế và cường độ dòng điện.</p><p class=\"text-base leading-relaxed my-2\"><strong class=\"font-bold\">(IV).</strong> Đánh dấu các điểm thực nghiệm lên hệ trục tọa độ $(U-I)$ và vẽ đường thẳng đi gần nhất các điểm thực nghiệm. Kéo dài đường đồ thị cắt trục tung tại $U_0$ và xác định suất điện động $\\xi$ của pin chính bằng giá trị $U_0$.</p></p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trình tự đúng: trước hết chỉnh $R_x=100\\ \\Omega$ rồi đóng khóa K, bật đồng hồ (III); tiếp theo ghi $U,I$ rồi lặp lại với $R_x$ giảm dần (I); sau khi có đủ số liệu mới vẽ đồ thị và xác định $\\xi$ (IV); cuối cùng mới chọn hai điểm trên đồ thị để tính $r$ (II). Vậy thứ tự là (III) - (I) - (IV) - (II).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Ghi số liệu trước khi chỉnh $R_x$ và đóng khóa K: bước chuẩn bị bị đặt sai chỗ.",
+    "B": "Tính $r$ từ hai điểm đồ thị ngay từ đầu: chưa đo số liệu nên chưa có đồ thị.",
+    "D": "Tính $r$ trước khi vẽ đồ thị: hai điểm A, B chỉ chọn được sau khi có đường thẳng."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308921,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "hiển thị giá trị hiệu điện thế giữa hai đầu mạch điện.",
+    "hiển thị giá trị cường độ dòng điện chạy trong mạch.",
+    "tạo thành mạch điện kín hoặc mạch hở.",
+    "điều chỉnh điện trở tương đương trong mạch."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khóa K có tác dụng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khóa K là một công tắc đóng/ngắt, có tác dụng làm cho mạch điện trở thành mạch kín (khi đóng) hoặc mạch hở (khi ngắt), không có chức năng hiển thị số liệu hay thay đổi điện trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Lẫn khóa K với vôn kế: khóa chỉ đóng hoặc ngắt, không hiển thị số liệu.",
+    "B": "Lẫn khóa K với ampe kế: khóa chỉ đóng hoặc ngắt, không hiển thị số liệu.",
+    "D": "Lẫn khóa K với biến trở: khóa không làm thay đổi giá trị điện trở trong mạch."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 308955,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "(1); (2).",
+    "(2); (3).",
+    "(1); (4).",
+    "(3); (4)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, ta cần tuân thủ những quy tắc nào sau đây?<br>(1) Kiểm tra thiết bị, dụng cụ thí nghiệm trước khi sử dụng.<br>(2) Để nước cũng như các dung dịch dẫn điện, dung dịch dễ cháy gần thiết bị điện.<br>(3) Hạn chế đóng, ngắt khóa K trước khi cắm hoặc tháo các thiết bị.<br>(4) Bố trí dây gọn gàng, không bị vướng khi qua lại.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Quy tắc (1) kiểm tra thiết bị trước khi dùng và (4) bố trí dây gọn gàng đều là quy tắc an toàn đúng. Quy tắc (2) sai vì tuyệt đối không được để nước, dung dịch dẫn điện gần thiết bị điện. Quy tắc (3) cũng sai: thực chất phải <em class=\"italic\">luôn ngắt khóa K trước khi cắm hoặc tháo các thiết bị</em> (chứ không phải \"hạn chế\" làm điều đó) — điều này khớp với nhận định bị đánh giá Sai ở Phần II.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Cho rằng để dung dịch dẫn điện gần thiết bị điện là đúng, trái hẳn quy tắc an toàn điện.",
+    "B": "Chọn quy tắc (2) sai về nước gần thiết bị điện, và hiểu sai quy tắc (3) về khóa K.",
+    "D": "Hiểu sai quy tắc (3): phải luôn ngắt khóa K trước khi cắm hoặc tháo thiết bị."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309057,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "1,42 V.",
+    "1,41 V.",
+    "1,40 V.",
+    "1,39 V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 100 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 1,42 V; 1,41 V; 1,39 V. Giá trị trung bình của hiệu điện thế trong trường hợp này là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình của nhiều lần đo là trung bình cộng các kết quả.</p><p class=\"text-base leading-relaxed my-2\">$\\bar U=\\dfrac{1{,}42+1{,}41+1{,}39}{3}=\\dfrac{4{,}22}{3}\\approx 1{,}407$ V, làm tròn đến hai chữ số thập phân cùng bậc với các số liệu đo: $1{,}41$ V.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $1{,}42$ V và $1{,}39$ V chỉ là giá trị lớn nhất và nhỏ nhất. $1{,}40$ V chỉ có khi cắt bỏ phần dư của $1{,}407$ thay vì làm tròn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy giá trị đo lớn nhất làm trung bình, không cộng ba số rồi chia cho 3.",
+    "C": "Làm tròn trung bình sai, hoặc cộng nhẩm lệch nên ra 1,40 V thay vì chia đúng.",
+    "D": "Lấy giá trị đo nhỏ nhất làm trung bình, bỏ bước cộng và chia cho số lần đo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309091,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "1,0 A.",
+    "1,0 mA.",
+    "52 mA.",
+    "52 A."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 100 Ω, ta thu được các kết quả của cường độ dòng điện lần lượt là 51 mA; 54 mA; 52 mA. Bỏ qua sai số dụng cụ, sai số tuyệt đối trung bình của cường độ dòng điện trong trường hợp này là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối trung bình là trung bình các độ lệch tuyệt đối khỏi giá trị trung bình, nên trước hết cần $\\bar I$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar I=\\dfrac{51+54+52}{3}=52$ mA.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta I}=\\dfrac{|52-51|+|52-54|+|52-52|}{3}=\\dfrac{1+2+0}{3}=1{,}0$ mA.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $52$ mA là giá trị trung bình, không phải sai số. $1{,}0$ A và $52$ A sai đơn vị, lớn gấp $1000$ lần giá trị đúng khi đổi mA sang A.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Đổi mA sang A sai: giữ số 1,0 nhưng gắn nhầm đơn vị ampe.",
+    "C": "Nhầm sai số tuyệt đối trung bình với giá trị trung bình $\\bar I$, dừng ở bước đầu.",
+    "D": "Nhầm giá trị trung bình với sai số, lại gắn nhầm đơn vị A thay cho mA."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309125,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "$(1{,}38\\pm 0{,}01)$ V.",
+    "$(1{,}383\\pm 0{,}010)$ V.",
+    "$(1{,}4\\pm 0{,}1)$ V.",
+    "$(1{,}38\\pm 0{,}02)$ V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 90 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 1,38 V; 1,40 V; 1,37 V. Bỏ qua sai số của dụng cụ. Cách ghi kết quả thí nghiệm hiệu điện thế nào sau đây đúng với số chữ số có nghĩa?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Kết quả đo ghi $U=\\bar U\\pm\\overline{\\Delta U}$; sai số chỉ giữ một chữ số có nghĩa và giá trị trung bình lấy cùng bậc thập phân với sai số.</p><p class=\"text-base leading-relaxed my-2\">$\\bar U=\\dfrac{1{,}38+1{,}40+1{,}37}{3}\\approx 1{,}383$ V. Độ lệch tuyệt đối: $0{,}003;\\ 0{,}017;\\ 0{,}013$ nên $\\overline{\\Delta U}\\approx 0{,}011$ V, làm tròn $0{,}01$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai số $0{,}01$ V ở hàng phần trăm nên $\\bar U$ ghi đến hàng phần trăm: $U=(1{,}38\\pm0{,}01)$ V.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: phương án B ghi $1{,}383\\pm0{,}010$ nên giá trị có ba chữ số thập phân trong khi sai số tính được ($0{,}011$) chỉ đủ tin ở hàng phần trăm. Phương án C có sai số $0{,}1$ V, gấp mười lần $0{,}011$ V. Phương án D có sai số $0{,}02$ V, bằng độ lệch lớn nhất $1{,}40-1{,}38$ chứ không phải trung bình.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Giữ thừa chữ số: sai số 0,010 V thì giá trị trung bình không thể ghi đến phần nghìn.",
+    "C": "Làm tròn quá tay, bỏ mất chữ số có nghĩa; sai số 0,1 V lớn hơn nhiều so với tính được.",
+    "D": "Tính sai số tuyệt đối trung bình lệch, ra 0,02 V thay vì chia tổng độ lệch cho 3."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309159,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "B7_phu_dinh_chua_nhan_manh"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "$(1{,}3\\pm 0{,}1)$ V.",
+    "$(1{,}327\\pm 0{,}018)$ V.",
+    "$(1{,}32\\pm 0{,}01)$ V.",
+    "$(1{,}32\\pm 0{,}02)$ V."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn. Điều chỉnh biến trở tại vị trí 80 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 1,35 V; 1,32 V; 1,31 V. Biết độ chia nhỏ nhất (ĐCNN) của vôn kế là 0,01 V, sai số của dụng cụ đo bằng một nửa ĐCNN. Cách ghi kết quả thí nghiệm hiệu điện thế nào sau đây đúng với số chữ số có nghĩa?</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình $\\bar U=\\dfrac{1{,}35+1{,}32+1{,}31}{3}=1{,}32$ V. Sai số ngẫu nhiên trung bình $\\overline{\\Delta U}=\\dfrac{|1{,}32-1{,}35|+|1{,}32-1{,}32|+|1{,}32-1{,}31|}{3}\\approx 0{,}01$ V. Cộng thêm sai số dụng cụ $\\Delta U_{dc}=0{,}005$ V: $\\Delta U=0{,}01+0{,}005=0{,}015\\approx 0{,}02$ V. Vậy $U=(1{,}32\\pm 0{,}02)$ V.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Làm tròn quá mức, bỏ chữ số có nghĩa và không tính sai số dụng cụ đúng.",
+    "B": "Giữ nhiều chữ số thập phân; sai số đã làm tròn đến 0,01 V thì giá trị phải cùng bậc.",
+    "C": "Bỏ sót sai số dụng cụ 0,005 V, chỉ lấy sai số ngẫu nhiên trung bình."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309261,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, dụng cụ thí nghiệm được bố trí như sơ đồ. Xác định các nhận định sau đây đúng hay sai.<figure class=\"fig\"><svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M60 50 H300 V170 H60 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"4\"/>\n<line x1=\"52\" y1=\"105\" x2=\"68\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"60\" y1=\"115\" x2=\"60\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<line x1=\"48\" y1=\"125\" x2=\"72\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"4\"/>\n<text x=\"14\" y=\"118\" fill=\"currentColor\" font-size=\"13\">&#958;, r</text>\n<circle cx=\"160\" cy=\"50\" r=\"3\" fill=\"currentColor\"/>\n<circle cx=\"200\" cy=\"50\" r=\"3\" fill=\"currentColor\"/>\n<line x1=\"160\" y1=\"50\" x2=\"195\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"172\" y=\"24\" fill=\"currentColor\" font-size=\"13\">K</text>\n<circle cx=\"300\" cy=\"110\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n<text x=\"295\" y=\"115\" fill=\"currentColor\" font-size=\"13\">A</text>\n<polyline points=\"98,170 106,158 114,182 122,158 130,182 138,170\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"103\" y=\"196\" fill=\"currentColor\" font-size=\"12\">R</text>\n<circle cx=\"160\" cy=\"170\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"155\" y=\"192\" fill=\"currentColor\" font-size=\"12\">M</text>\n<polyline points=\"185,170 193,158 201,182 209,158 217,182 225,170\" fill=\"none\" stroke=\"#60A5FA\" stroke-width=\"2\"/>\n<text x=\"187\" y=\"196\" fill=\"currentColor\" font-size=\"12\">Rx</text>\n<circle cx=\"250\" cy=\"170\" r=\"3\" fill=\"currentColor\"/>\n<text x=\"245\" y=\"192\" fill=\"currentColor\" font-size=\"12\">N</text>\n<path d=\"M160 170 V135 H250 V170\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-opacity=\"0.7\"/>\n<circle cx=\"205\" cy=\"135\" r=\"13\" fill=\"none\" stroke=\"#34D399\" stroke-width=\"2\"/>\n<text x=\"200\" y=\"140\" fill=\"currentColor\" font-size=\"13\">V</text>\n</svg><figcaption>H&igrave;nh 1. S&#417; &#273;&#7891; m&#7841;ch &#273;i&#7879;n th&iacute; nghi&#7879;m &#273;o &#958; v&agrave; r</figcaption></figure></p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Ta cần kiểm tra thiết bị, dụng cụ thí nghiệm trước khi tiến hành thí nghiệm nhằm đảm bảo các quy tắc an toàn trong phòng thí nghiệm.",
+     "answer": true
+    },
+    {
+     "text": "Biến trở có công dụng điều chỉnh điện trở trong của nguồn.",
+     "answer": false
+    },
+    {
+     "text": "Khi ta vẽ đồ thị mô tả mối liên hệ giữa $(U-I)$, đường thẳng kéo dài cắt trục tung tại một điểm mà tại đó $U_{MN}=\\xi$.",
+     "answer": true
+    },
+    {
+     "text": "Trong quá trình thực hiện thí nghiệm, việc lựa chọn thang đo trên đồng hồ đo điện đa năng không làm ảnh hưởng đến kết quả.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">b. Biến trở có công dụng điều chỉnh điện trở tương đương của mạch ngoài, không phải điện trở trong của nguồn. d. Lựa chọn thang đo trên đồng hồ đa năng phù hợp sẽ làm giảm thiểu sai số khi đo, nên chọn sai thang đo vẫn ảnh hưởng đến kết quả.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309397,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "2,86",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 90 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 2,84 V; 2,86 V; 2,87 V. Giá trị trung bình của hiệu điện thế trong trường hợp này (theo đơn vị V và đúng với số chữ số có nghĩa của phép đo) là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giá trị trung bình: $\\bar U=\\dfrac{U_1+U_2+U_3}{3}$.</p><p class=\"text-base leading-relaxed my-2\">$\\bar U=\\dfrac{2{,}84+2{,}86+2{,}87}{3}=\\dfrac{8{,}57}{3}\\approx2{,}8567$ V.</p><p class=\"text-base leading-relaxed my-2\">Các số đo có 3 chữ số có nghĩa (hai chữ số thập phân), nên làm tròn cùng độ chính xác.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 2,86 V.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 309431,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "bai_tap",
+  "muc_do": "de",
+  "co_may": [
+   "B12_loi_giai_ngan"
+  ],
+  "cau": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": "0,01",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, điều chỉnh biến trở tại vị trí 90 Ω, ta thu được các kết quả của hiệu điện thế lần lượt là 2,84 V; 2,86 V; 2,87 V. Bỏ qua sai số dụng cụ. Giá trị sai số tuyệt đối trung bình của hiệu điện thế trong trường hợp này (theo đơn vị V và đúng với số chữ số có nghĩa của phép đo) là bao nhiêu?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sai số tuyệt đối trung bình: $\\overline{\\Delta U}=\\dfrac{|\\Delta U_1|+|\\Delta U_2|+|\\Delta U_3|}{3}$ với $\\Delta U_i=|U_i-\\bar U|$, $\\bar U=2{,}86$ V.</p><p class=\"text-base leading-relaxed my-2\">$\\overline{\\Delta U}=\\dfrac{|2{,}84-2{,}86|+|2{,}86-2{,}86|+|2{,}87-2{,}86|}{3}=\\dfrac{0{,}02+0+0{,}01}{3}=0{,}01$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,01 V.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456032,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 1,
+   "options": [
+    "(1)-(a) Khóa K; (2)-(f) Đồng hồ đa năng; (3)-(e) Biến trở; (4)-(c) Bảng mạch; (5)-(b) Điện trở; (6)-(d) Pin; (7)-(g) Dây nối.",
+    "(1)-(d) Pin điện hóa; (2)-(e) Biến trở 100 Ω; (3)-(b) Điện trở đã biết giá trị; (4)-(f) Đồng hồ đa năng; (5)-(a) Khóa K; (6)-(c) Bảng lắp mạch điện; (7)-(g) Dây nối.",
+    "(1)-(d) Pin điện hóa; (2)-(b) Điện trở đã biết giá trị; (3)-(e) Biến trở 100 Ω; (4)-(f) Đồng hồ đa năng; (5)-(a) Khóa K; (6)-(c) Bảng lắp mạch điện; (7)-(g) Dây nối.",
+    "(1)-(a) Khóa K; (2)-(d) Pin điện hóa; (3)-(e) Biến trở 100 Ω; (4)-(f) Đồng hồ đa năng; (5)-(b) Điện trở đã biết giá trị; (6)-(c) Bảng lắp mạch điện; (7)-(g) Dây nối."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Ghép cột A và cột B tương ứng để thể hiện các dụng cụ thí nghiệm trong bài thực hành đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, dựa vào ảnh dưới đây.<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164078348-dung-cu-tong-quan.jpg\" alt=\"Bộ dụng cụ thí nghiệm đánh số (1)-(7)\"></p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nhận dạng dụng cụ theo hình dáng: nguồn thường là pin, biến trở có núm xoay chia độ, điện trở là hộp nhỏ cắm hai đầu, đồng hồ đa năng có màn hình số.</p><p class=\"text-base leading-relaxed my-2\">(1) hai viên pin trong đế: pin điện hoá (d). (2) núm xoay có vạch chia độ: biến trở 100 Ω (e). (3) hộp nhỏ cắm hai đầu: điện trở đã biết giá trị (b). (4) hai đồng hồ có màn hình số: đồng hồ đa năng (f). (5) hộp có cần gạt: khoá K (a). (6) tấm nền có các lỗ cắm: bảng lắp mạch (c). (7) bó dây có đầu kẹp: dây nối (g).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có (1)-(a) sai vì (1) là pin, không phải khoá K. Phương án đổi (2)-(b) và (3)-(e) sai vì (2) có núm xoay là biến trở, (3) hộp nhỏ cắm hai đầu mới là điện trở. Phương án có (2)-(f) sai vì (2) không có màn hình số, còn đồng hồ đa năng là (4).</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Gán dụng cụ theo thứ tự (a)–(g) trong cột, không đối chiếu số thứ tự đánh trên ảnh.",
+    "C": "Đảo nhầm (2) và (3): lẫn biến trở có núm xoay với điện trở đã biết giá trị.",
+    "D": "Nhận sai hàng loạt dụng cụ: lẫn khóa K với pin, điện trở với khóa, không đọc đúng số trên ảnh."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456033,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh",
+   "B6_dap_an_dai_nhat"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "Suất điện động của nguồn.",
+    "Điện trở suất của dây dẫn.",
+    "Điện trở trong của nguồn.",
+    "Suất điện động và điện trở trong của nguồn."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Với những dụng cụ thí nghiệm như hình bên, ta có thể thực hiện đo đại lượng nào sau đây?<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164078348-dung-cu-tong-quan.jpg\" alt=\"Bộ dụng cụ thí nghiệm đầy đủ\"></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Bộ dụng cụ gồm cả pin, biến trở, điện trở đã biết và hai đồng hồ đa năng cho phép vừa đo $U$, $I$ vừa thay đổi $R_x$ để vẽ đồ thị $U-I$, từ đó xác định được cả suất điện động $\\xi$ (tung độ gốc) lẫn điện trở trong $r$ (từ độ dốc) của nguồn.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Chỉ nhìn thấy khả năng đo $\\xi$, bỏ sót việc đồ thị $U-I$ còn cho điện trở trong $r$.",
+    "B": "Lẫn điện trở suất của dây dẫn với điện trở trong của nguồn: bộ dụng cụ không có dây điện trở để đo.",
+    "C": "Chỉ nghĩ đến đo $r$ từ độ dốc, bỏ sót việc suy ra $\\xi$ từ tung độ gốc."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456039,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "(3) và (4).",
+    "(2) và (3).",
+    "(1) và (3).",
+    "(1) và (4)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Khi sử dụng đồng hồ điện đa năng hiện số như hình, để đo hiệu điện thế giữa hai đầu mạch điện thì ta xoay núm vặn về chế độ đo hiệu điện thế DC và cần nối dây vào<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164079936-dong-ho-da-nang.jpg\" alt=\"Đồng hồ đa năng với 4 lỗ cắm đánh số (1)-(4)\"></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với đồng hồ đa năng hiện số, đo hiệu điện thế thì mắc song song với đoạn mạch: núm vặn ở thang V (DC); đầu dây đen vào lỗ COM, đầu dây đỏ vào lỗ $V\\Omega Hz$.</p><p class=\"text-base leading-relaxed my-2\">Trên hình: (1) là lỗ 2/20A, (2) là lỗ mA, (3) là lỗ COM, (4) là lỗ $V\\Omega Hz$. Vậy cần nối vào (3) và (4).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: \"(2) và (3)\" là cặp lỗ đo dòng điện nhỏ (mA), không dùng đo điện áp. \"(1) và (3)\" là cặp lỗ đo dòng điện lớn (2/20A). \"(1) và (4)\" thiếu lỗ COM nên không có dây chung của phép đo.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chọn lỗ mA (2) vốn chỉ dùng đo dòng điện, lẫn chế độ đo dòng với đo hiệu điện thế.",
+    "C": "Chọn lỗ 2/20A (1) vốn dành để đo dòng điện, lẫn cổng đo dòng với cổng đo điện áp.",
+    "D": "Cắm vào lỗ (1) đo dòng lớn thay vì lỗ COM (3), nhầm cặp lỗ dùng đo dòng với cặp đo điện áp."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456042,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "biến trở.",
+    "đồng hồ điện đa năng hiện số.",
+    "nguồn điện.",
+    "máy biến áp."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hình dưới đây là ảnh chụp một dụng cụ dùng trong thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$. Tên của loại dụng cụ này là<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164080765-bien-tro.jpg\" alt=\"Dụng cụ hình hộp tròn có núm xoay ghi 0-100 Ω\"></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hình chụp một hộp tròn có núm xoay, mặt trước ghi thang giá trị \"0-100 Ω\" kèm kí hiệu điện trở có mũi tên — đây chính là kí hiệu và hình dạng đặc trưng của biến trở.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn núm xoay của biến trở với núm chọn chế độ của đồng hồ đa năng; bỏ qua nhãn Ω.",
+    "C": "Nhầm dụng cụ trong bộ thí nghiệm với nguồn điện; bỏ qua thang \"0-100 Ω\" và kí hiệu điện trở.",
+    "D": "Thấy hộp có núm chỉnh liền nghĩ đến máy biến áp; không đọc đơn vị Ω trên mặt."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456043,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 2,
+   "options": [
+    "Hình 1, 2, 3.",
+    "Hình 2, 3, 4.",
+    "Hình 1, 3, 4.",
+    "Hình 1, 2, 4."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Dụng cụ nào sau đây được sử dụng trong bộ thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$?<div class=\"my-3 overflow-x-auto\"><table class=\"w-full min-w-[480px] border-collapse text-sm\"><tbody><tr><td class=\"border border-white/10 p-2 text-center\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164081628-pin-con-o.jpg\" alt=\"Hình 1. Pin điện hóa\"></td><td class=\"border border-white/10 p-2 text-center\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164082171-may-phat-am-tan.jpg\" alt=\"Hình 2. Máy phát tần số\"></td><td class=\"border border-white/10 p-2 text-center\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164082667-khoa-k.jpg\" alt=\"Hình 3. Khóa K\"></td><td class=\"border border-white/10 p-2 text-center\"><img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164083052-day-noi.jpg\" alt=\"Hình 4. Dây dẫn\"></td></tr><tr><td class=\"border border-white/10 p-2 text-center font-semibold\">Hình 1. Pin điện hóa</td><td class=\"border border-white/10 p-2 text-center font-semibold\">Hình 2. Máy phát tần số</td><td class=\"border border-white/10 p-2 text-center font-semibold\">Hình 3. Khóa K</td><td class=\"border border-white/10 p-2 text-center font-semibold\">Hình 4. Dây dẫn</td></tr></tbody></table></div></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thí nghiệm đo suất điện động và điện trở trong của pin dùng nguồn một chiều và mạch điện có khoá điều khiển, dây dẫn; không cần nguồn tín hiệu xoay chiều.</p><p class=\"text-base leading-relaxed my-2\">Hình 1 (pin điện hoá), Hình 3 (khoá K) và Hình 4 (dây dẫn) đều dùng trong bộ thí nghiệm này.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: các phương án có Hình 2 sai vì máy phát tần số là nguồn tín hiệu âm tần xoay chiều, dùng trong thí nghiệm sóng âm, không dùng đo một nguồn pin. Phương án thiếu Hình 1 hoặc thiếu Hình 3 cũng sai vì thí nghiệm cần chính pin cần đo và khoá K để đóng ngắt mạch.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi máy phát tần số là dụng cụ của thí nghiệm, lại bỏ sót dây dẫn.",
+    "B": "Đưa máy phát tần số (xoay chiều) vào bộ thí nghiệm đo pin, đồng thời thiếu pin điện hóa.",
+    "D": "Chọn máy phát tần số thay cho khóa K; quên mạch cần khóa để đóng, ngắt."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456049,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 3,
+   "options": [
+    "hiệu điện thế.",
+    "điện trở trong.",
+    "suất điện động.",
+    "cường độ dòng điện."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một đồng hồ đo điện đa năng hiện số được đánh dấu các vị trí lỗ cắm như hình. Xoay núm vặn về chế độ đo cường độ dòng điện DC. Nếu dây cắm được nối vào vị trí (1) và (3) thì đồng hồ sẽ hiển thị giá trị của<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164079936-dong-ho-da-nang.jpg\" alt=\"Đồng hồ đa năng với 4 lỗ cắm đánh số (1)-(4)\"></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Núm vặn đang ở chế độ đo cường độ dòng điện DC; lỗ (1) ghi \"2/20A\" (thang đo dòng lớn) và lỗ (3) là chân chung COM, nên khi cắm vào (1) và (3) đồng hồ hiển thị giá trị cường độ dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Nhầm lỗ cắm dòng với lỗ đo hiệu điện thế; không để ý núm đang ở chế độ đo dòng DC.",
+    "B": "Lẫn đại lượng cần tìm của thí nghiệm với đại lượng đồng hồ hiển thị trực tiếp; điện trở trong phải tính từ số đo.",
+    "C": "Cho rằng đồng hồ đọc thẳng suất điện động; chế độ dòng DC chỉ hiển thị cường độ dòng điện."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456050,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "de",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "answer": 0,
+   "options": [
+    "(2) và (3).",
+    "(1) và (3).",
+    "(3) và (4).",
+    "(1) và (2)."
+   ],
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để đo cường độ dòng điện có giá trị khoảng mA thì ta nên lựa chọn vị trí cắm nào?<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164079936-dong-ho-da-nang.jpg\" alt=\"Đồng hồ đa năng với 4 lỗ cắm đánh số (1)-(4)\"></p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồng hồ đa năng đo dòng điện phải mắc nối tiếp, cắm que vào ổ COM (chân chung) và ổ ghi thang dòng phù hợp với độ lớn cần đo.</p><p class=\"text-base leading-relaxed my-2\">Dòng cỡ mA dùng ổ ghi \"mA\" là ổ (2), kết hợp với COM là ổ (3).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: (1) và (3) dùng ổ \"2/20A\" dành cho dòng lớn tới 20 A, không có thang nhỏ cỡ mA nên không đọc được chính xác dòng cỡ mA.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: (3) và (4) dùng ổ \"VΩHz\" dành cho đo hiệu điện thế và điện trở, không phải ổ đo dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: (1) và (2) đều là ổ dòng nhưng thiếu ổ COM (3), nên mạch đo không đủ hai que.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Chọn lỗ 2/20A cho dòng cỡ mA; thang này dành cho dòng lớn nên độ phân giải kém.",
+    "C": "Dùng lỗ VΩHz, vốn dành cho đo hiệu điện thế và điện trở, để đo dòng điện.",
+    "D": "Chọn hai lỗ đều là cổng đo dòng nhưng thiếu lỗ chung COM nên không tạo thành cặp đo."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 456058,
+  "chu_de": "Suất điện động và điện trở trong của nguồn",
+  "dang": "ly_thuyet",
+  "muc_do": "trung-binh",
+  "co_may": [
+   "co_hinh"
+  ],
+  "cau": {
+   "form": "ly_thuyet",
+   "type": "true_false",
+   "topic": "Suất điện động và điện trở trong của nguồn",
+   "question": "<p class=\"text-base leading-relaxed my-2\">Để thực hiện thí nghiệm đo suất điện động $\\xi$ và điện trở trong $r$ của nguồn, dụng cụ thí nghiệm được bố trí như sơ đồ. Người ta sử dụng đồng hồ đo điện đa năng để thu nhận các giá trị hiệu điện thế, cường độ dòng điện trong mạch. Xác định các nhận định sau đây đúng hay sai.<img class=\"figure\" src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/45/1790164079936-dong-ho-da-nang.jpg\" alt=\"Đồng hồ đa năng với 4 lỗ cắm đánh số (1)-(4)\"></p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện trở giúp kiểm soát cường độ dòng điện chạy trong mạch, tránh việc quá tải trong mạch.",
+     "answer": true
+    },
+    {
+     "text": "Khi ta vẽ đồ thị mô tả mối liên hệ giữa $(U-I)$, nếu chọn 2 điểm A, B nằm trên đồ thị thì điện trở trong $r$ của nguồn được tính bằng công thức $r=\\dfrac{U_A-U_B}{I_A-I_B}$.",
+     "answer": false
+    },
+    {
+     "text": "Để thu được giá trị hiệu điện thế $U_0$ thì ta cần xoay núm của đồng hồ điện vặn về chế độ đo hiệu điện thế DC; chân (4) nối với điểm M, chân (3) nối với điểm N.",
+     "answer": false
+    },
+    {
+     "text": "Để đo cường độ dòng điện có độ lớn khoảng mA, ta cần xoay núm của đồng hồ điện vặn về chế độ đo cường độ dòng điện DC và lựa chọn cổng (2) và (3) trên đồng hồ điện đo cường độ dòng điện trong mạch.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">b. Công thức đúng phải là $r=\\dfrac{U_A-U_B}{I_B-I_A}$ (mẫu số lấy $I_B-I_A$, không phải $I_A-I_B$). c. Chân (3) là chân chung COM — đây là chân nối với điểm M (dương), còn chân (4) mới nối với điểm N (chân âm), ngược với nhận định đã nêu.</p>",
+   "difficultySource": "ai"
+  }
+ }
+]
