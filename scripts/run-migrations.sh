@@ -168,6 +168,8 @@ FILES=(
   "supabase/migrations/20261207200000_rank_thi_thang_hang_khoi_9.sql|Thi thăng hạng thích ứng mở cho khối 9 (lớp KHTN 9, HSG 9 — mùa 29): rank_gate_grade nhận lớp tên kết thúc bằng 9; rollback cuối file|lúc nào cũng được (chỉ thay 1 hàm)"
 )
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
+# ĐÃ CHẠY 30/11/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính): 20261130200000_ta_tap_su_theo_don_gia
+# ĐÃ CHẠY 30/11/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính): 20261130180000_ta_phan_b_thang_11
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
 # ĐÃ CHẠY 28/11/2026 09:54: 20261128100000_cnc_grades_giang_vien_ghi
 # ĐÃ CHẠY 27/11/2026: 20261127200000_abet_thu_du_lieu_pi
