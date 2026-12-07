@@ -17,6 +17,8 @@ export type DipLe = {
   /** "MM-DD", tính theo giờ Việt Nam; `tu` > `den` nghĩa là vắt qua năm mới. */
   tu: string;
   den: string;
+  /** Ngày chính "MM-DD" (Noel 25/12, mùng 1 Tết…): mốc hiện trước 1 tháng và đếm "còn N ngày". */
+  ngay: string;
   /** Chỉ áp cho năm này (dịp theo âm lịch). Bỏ trống = lặp hằng năm. */
   nam?: number;
   bieuTuong: BieuTuongLe;
@@ -35,6 +37,7 @@ export const DIP_LE: DipLe[] = [
     id: "giang-sinh-newton",
     tu: "12-20",
     den: "12-26",
+    ngay: "12-25",
     bieuTuong: "tuyet",
     nhan: "Giáng sinh · Sinh nhật Newton",
     hoi: "Isaac Newton sinh ngày 25/12/1642 (theo lịch Julius dùng ở Anh khi đó). Vì sao bông tuyết luôn có 6 cánh?",
@@ -47,6 +50,7 @@ export const DIP_LE: DipLe[] = [
     id: "tet-duong-lich",
     tu: "12-30",
     den: "01-02",
+    ngay: "01-01",
     bieuTuong: "lich",
     nhan: "Chúc mừng năm mới",
     hoi: "Vì sao cứ 4 năm lại có một năm nhuận?",
@@ -59,6 +63,7 @@ export const DIP_LE: DipLe[] = [
     nam: 2027,
     tu: "01-30",
     den: "02-14",
+    ngay: "02-06",
     bieuTuong: "mai",
     nhan: "Chúc mừng năm mới Đinh Mùi",
     hoi: "Pháo hoa có màu đỏ, xanh, vàng nhờ đâu?",
@@ -70,6 +75,7 @@ export const DIP_LE: DipLe[] = [
     id: "ngay-pi",
     tu: "03-14",
     den: "03-14",
+    ngay: "03-14",
     bieuTuong: "pi",
     nhan: "Ngày số π · Sinh nhật Einstein",
     hoi: "Albert Einstein sinh ngày 14/3/1879. Số π xuất hiện ở đâu trong công thức Vật lí lớp 11?",
@@ -80,6 +86,7 @@ export const DIP_LE: DipLe[] = [
     id: "khai-giang",
     tu: "09-01",
     den: "09-07",
+    ngay: "09-05",
     bieuTuong: "sach",
     nhan: "Chào năm học mới",
     link: { href: "/lop-hoc", nhan: "Vào Lớp học" },
@@ -89,6 +96,7 @@ export const DIP_LE: DipLe[] = [
     nam: 2027,
     tu: "09-10",
     den: "09-16",
+    ngay: "09-15",
     bieuTuong: "trang",
     nhan: "Tết Trung thu",
     hoi: "Mặt Trăng không tự phát sáng. Vì sao đêm rằm Trăng tròn còn đầu tháng chỉ là lưỡi liềm?",
@@ -100,6 +108,7 @@ export const DIP_LE: DipLe[] = [
     id: "nha-giao-20-11",
     tu: "11-15",
     den: "11-20",
+    ngay: "11-20",
     bieuTuong: "hoa",
     nhan: "Chào mừng Ngày Nhà giáo Việt Nam 20/11",
   },
@@ -117,13 +126,44 @@ export function ngayVietNam(now: Date = new Date()): { nam: number; mmdd: string
   return { nam: Number(get("year")), mmdd: `${get("month")}-${get("day")}` };
 }
 
-function trongKhoang(mmdd: string, tu: string, den: string): boolean {
-  return tu <= den ? mmdd >= tu && mmdd <= den : mmdd >= tu || mmdd <= den;
+/** Hiện trang trí trước ngày lễ bao nhiêu ngày (thầy chốt 7/12/2026: trước 1 tháng). */
+export const SO_NGAY_HIEN_TRUOC = 30;
+
+const MOT_NGAY = 86_400_000;
+
+function ngayUtc(nam: number, mmdd: string): number {
+  const [m, d] = mmdd.split("-").map(Number);
+  return Date.UTC(nam, m - 1, d);
 }
 
-/** Dịp lễ đang diễn ra (dịp đứng trước trong DIP_LE thắng nếu trùng). `?le=<id>` ép một dịp để xem thử. */
-export function dipLeHomNay(now: Date = new Date(), epId?: string | null): DipLe | null {
-  if (epId) return DIP_LE.find((d) => d.id === epId) ?? null;
+export type DipLeDangHien = { dip: DipLe; /** Số ngày tới ngày chính; 0 = hôm nay hoặc đã qua (đang trong dịp). */ conLai: number };
+
+/**
+ * Dịp lễ cần hiện hôm nay: từ `SO_NGAY_HIEN_TRUOC` ngày trước ngày chính tới hết `den`.
+ * Nhiều dịp cùng trong khoảng (vd. Tết Dương lịch và Tết Nguyên đán) → dịp đang diễn ra (trong `tu`..`den`) thắng,
+ * rồi tới dịp có ngày chính gần nhất. `?le=<id>` ép một dịp để xem thử.
+ */
+export function dipLeHomNay(now: Date = new Date(), epId?: string | null): DipLeDangHien | null {
+  if (epId) {
+    const dip = DIP_LE.find((d) => d.id === epId);
+    return dip ? { dip, conLai: 0 } : null;
+  }
   const { nam, mmdd } = ngayVietNam(now);
-  return DIP_LE.find((d) => (d.nam === undefined || d.nam === nam) && trongKhoang(mmdd, d.tu, d.den)) ?? null;
+  const homNay = ngayUtc(nam, mmdd);
+  let tot: { kq: DipLeDangHien; hang: number } | null = null;
+  for (const dip of DIP_LE) {
+    for (const y of [nam - 1, nam, nam + 1]) {
+      if (dip.nam !== undefined && dip.nam !== y) continue;
+      const batDau = ngayUtc(y, dip.tu);
+      const ketThuc = ngayUtc(dip.tu <= dip.den ? y : y + 1, dip.den);
+      const ngayChinh = ngayUtc(dip.ngay >= dip.tu ? y : y + 1, dip.ngay);
+      const tuLucHien = Math.min(batDau, ngayChinh - SO_NGAY_HIEN_TRUOC * MOT_NGAY);
+      if (homNay < tuLucHien || homNay > ketThuc) continue;
+      const conLai = Math.max(0, Math.round((ngayChinh - homNay) / MOT_NGAY));
+      // Đang trong dịp xếp trước mọi dịp sắp tới.
+      const hang = homNay >= batDau ? -1 : conLai;
+      if (!tot || hang < tot.hang) tot = { kq: { dip, conLai }, hang };
+    }
+  }
+  return tot?.kq ?? null;
 }

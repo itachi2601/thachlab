@@ -8,9 +8,10 @@ const KHONG_HIEN = ["/kiem-tra", "/lop-hoc/bai", "/phu-huynh", "/luyen-tap"];
 
 /** Icon lễ hội nhỏ, tĩnh, cạnh logo (lib/mua-le.ts). Chỉ trang trí; nhãn đọc màn hình nằm ở `title`. */
 export default function LeHoiLogoIcon() {
-  const dip = useDipLe();
+  const kq = useDipLe();
   const pathname = usePathname() ?? "";
-  if (!dip || KHONG_HIEN.some((p) => pathname.startsWith(p))) return null;
+  if (!kq || KHONG_HIEN.some((p) => pathname.startsWith(p))) return null;
+  const { dip } = kq;
   const Icon = ICON_LE[dip.bieuTuong];
   return (
     <span title={dip.nhan} className="inline-flex text-accent">

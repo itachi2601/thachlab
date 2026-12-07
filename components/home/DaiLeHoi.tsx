@@ -10,9 +10,10 @@ import { ICON_LE, useDaAn, useDipLe } from "@/components/home/mua-le-client";
  * C (dòng ≤ 70 ký tự nhờ max-w-prose). Ngoài dịp lễ hoặc học sinh đã ẩn: không chiếm chỗ (N3).
  */
 export default function DaiLeHoi() {
-  const dip = useDipLe();
-  const [daAn, an] = useDaAn(dip?.id);
-  if (!dip || daAn) return null;
+  const kq = useDipLe();
+  const [daAn, an] = useDaAn(kq?.dip.id);
+  if (!kq || daAn) return null;
+  const { dip, conLai } = kq;
   const Icon = ICON_LE[dip.bieuTuong];
 
   return (
@@ -23,7 +24,10 @@ export default function DaiLeHoi() {
       <div className="flex items-start gap-3">
         <Icon aria-hidden size={22} strokeWidth={1.75} className="mt-0.5 shrink-0 text-accent" />
         <div className="min-w-0 max-w-prose">
-          <p className="font-display text-base font-semibold text-ink">{dip.nhan}</p>
+          <p className="font-display text-base font-semibold text-ink">
+            {dip.nhan}
+            {conLai > 0 && <span className="ml-2 text-sm font-normal text-muted">· còn {conLai} ngày</span>}
+          </p>
           {dip.hoi && <p className="mt-1 text-[15px] leading-relaxed text-ink">{dip.hoi}</p>}
           {dip.dap && (
             <details className="group mt-1">
