@@ -2,7 +2,8 @@
 # Anh giao dien la anh chup THAT cua thachlab.id.vn o kho dien thoai 390 px (Chrome headless, x2).
 # Dung lai engine cua video thi nghiem (font, nhac, ffmpeg) -- KHONG sua engine.
 #
-#   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py --chup     # chup lai anh trang (can mang)
+#   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py --chup     # chup lai anh trang (can mang) + khung clip
+#   ... --chup-clip   chi trich lai khung clip truot bang (CLIP_SRC)
 #   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py --sheet    # anh ghep khung de soat
 #   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py            # render -> ra/thachlab-gioi-thieu.mp4
 import os, sys, subprocess, wave
@@ -55,7 +56,7 @@ def man_hinh(ten, y):
     bar = src.crop((0, src.height - TAB, SRC_W, src.height)); v.paste(bar, (0, VIEW - TAB))
     return v.resize((PW, PH), Image.LANCZOS)
 
-def dien_thoai(img, ten, y, k, dy=0):
+def dien_thoai(img, man, k, dy=0):
     """Ve dien thoai (vien + man hinh) mo dan theo k, truot len dy px."""
     if k <= 0.01: return
     b = 22; x0, y0 = PX0 - b, PY0 - b + int(dy)
@@ -65,7 +66,7 @@ def dien_thoai(img, ten, y, k, dy=0):
     bong = bong.filter(ImageFilter.GaussianBlur(26))
     lop.paste((15, 23, 42, 255), (0, 0), bong)
     ImageDraw.Draw(lop).rounded_rectangle([40, 40, 40 + PW + 2 * b, 40 + PH + 2 * b], 84, fill=BEZEL + (255,))
-    lop.paste(man_hinh(ten, y), (40 + b, 40 + b), bo_goc(PW, PH, 62))
+    lop.paste(man, (40 + b, 40 + b), bo_goc(PW, PH, 62))
     if k < 0.99:
         a = lop.getchannel("A").point(lambda p: int(p * k)); lop.putalpha(a)
     img.paste(lop, (x0 - 40, y0 - 40), lop)
@@ -108,7 +109,26 @@ def canh_anh(ten, y0, y1, nhan, dong):
     def draw(img, d, t, T):
         k = ease(t / 0.45) * (1 - ease((t - T + 0.35) / 0.35)); dy = (1 - ease(t / 0.55)) * 160
         tt = ease((t - 0.7) / max(0.1, T - 1.4))
-        dien_thoai(img, ten, lerp(y0, y1, tt), k, dy)
+        dien_thoai(img, man_hinh(ten, lerp(y0, y1, tt)), k, dy)
+        d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong); chan(d)
+    return draw
+
+# Clip that cua thay (truot bang, bai doc "Vi sao van dong vien xoay nhanh hon khi thu tay"): HDR HLG -> SDR,
+# trich khung 30 fps vao ra/clip-xoay/ (--chup-clip), phat trong man hinh dien thoai.
+CLIP_SRC = os.path.expanduser("~/Downloads/v14044g50000dc8oqrnog65qq8f8rfpg.MOV")
+CLIP_DIR = os.path.join(RA, "clip-xoay"); CLIP_T0, CLIP_DUR = 8.6, 6.4
+TM = "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv"
+def chup_clip():
+    os.makedirs(CLIP_DIR, exist_ok=True)
+    subprocess.run([FF, "-loglevel", "error", "-y", "-ss", str(CLIP_T0), "-t", str(CLIP_DUR), "-i", CLIP_SRC, "-vf",
+        f"{TM},scale=926:-2:flags=lanczos,crop={PW}:{PH}:93:in_h-{PH}-40,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
+    print("khung clip:", len(os.listdir(CLIP_DIR)))
+
+def canh_clip(nhan, dong):
+    def draw(img, d, t, T):
+        k = ease(t / 0.45) * (1 - ease((t - T + 0.35) / 0.35)); dy = (1 - ease(t / 0.55)) * 160
+        n = len(os.listdir(CLIP_DIR)); i = min(n, max(1, int(t * FPS) + 1))
+        dien_thoai(img, Image.open(os.path.join(CLIP_DIR, f"{i:04d}.jpg")).convert("RGB"), k, dy)
         d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong); chan(d)
     return draw
 
@@ -137,6 +157,7 @@ def ket(img, d, t, T):
 CANH = [
     (4.2, mo),
     (5.0, canh_anh("trang-chu", 0, 180, "THÍ NGHIỆM TỰ LÀM", "Kéo, thả, đo\nngay trên điện thoại")),
+    (6.4, canh_clip("VẬT LÝ QUANH TA", "Vì sao thu tay lại\nthì quay nhanh hơn?")),
     (4.6, canh_anh("lop-hoc", 0, 260, "CHỌN LỚP ĐỂ BẮT ĐẦU", "Vật lí 10 · 11 · 12\nKHTN 9 · Luyện thi HSG")),
     (6.2, canh_anh("bai", 0, 1500, "BÀI HỌC TƯƠNG TÁC", "Dự đoán trước,\nrồi mới học lý thuyết")),
     (4.6, canh_anh("bai", 2850, 3150, "TỰ KIỂM TRA", "Kiểm tra nhanh,\nôn 5 phút mỗi bài")),
@@ -158,7 +179,8 @@ def frame(gt):
     return img
 
 def main(argv):
-    if "--chup" in argv: chup(); return
+    if "--chup" in argv: chup(); chup_clip(); return
+    if "--chup-clip" in argv: chup_clip(); return
     print(f"tổng {TOTAL:.1f} s")
     if "--sheet" in argv:
         ts = []; t0 = 0
