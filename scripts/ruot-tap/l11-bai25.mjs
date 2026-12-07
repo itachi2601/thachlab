@@ -72,10 +72,11 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Năng lượng điện tiêu thụ', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">U nhân I nhân t · ${f(10)} hoặc kWh</div>
 <div>Dòng điện qua đoạn mạch: lực điện thực hiện công ${m('A=qU')}; mà ${m('q=')} ${f(12)} nên</div>
-<div style="margin:.8mm 0;display:flex;align-items:flex-end;gap:3mm">${m('A=')} <span class="fill" style="min-width:26mm"></span> <span>đơn vị: ${m('U')} (V), ${m('I')} (A), ${m('t')} (${f(10)}) thì ${m('A')} ra ${f(14)}</span></div>
+<div class="fx" style="margin:1.6mm 0 .4mm;padding-top:.3mm;padding-bottom:.3mm"><div style="display:flex;align-items:flex-end;gap:3mm">${m('A=')} <span class="fill" style="min-width:26mm"></span> <span>đơn vị: ${m('U')} (V), ${m('I')} (A), ${m('t')} (${f(10)}) thì ${m('A')} ra ${f(14)}</span></div>
+<div>Chỉ toả nhiệt (định luật Jun–Len-xơ): ${m('Q=UIt=')} <span class="fill" style="min-width:16mm"></span> ${m('=')} <span class="fill" style="min-width:16mm;height:6.5mm"></span></div></div>
 <div>Điện năng biến thành: nhiệt (bàn là), ${f(12)} (quạt), ${f(12)} (sạc pin), quang (đèn LED).</div>
-<div>Chỉ toả nhiệt (định luật Jun–Len-xơ): ${m('Q=UIt=')} <span class="fill" style="min-width:16mm"></span> ${m('=')} <span class="fill" style="min-width:16mm;height:9mm"></span></div>
 <div>Cho sẵn: ${kWh} (thiết bị 1 kW dùng trong 1 giờ). Công tơ điện đếm ${f(20)}, không đo ${f(20)}.</div>
 </div>
 ${h3(5, 'Ví dụ: đọc công tơ khi đun ấm nước', '1·5')}
@@ -91,8 +92,9 @@ ${h3(1, 'Làm nhanh', '2·1')}
 ${box(cau(`Bàn là mắc vào ${V('220')}, dòng ${A_('4{,}0')}, dùng 15 phút. Năng lượng điện tiêu thụ (kJ và kWh)?`, 2))}
 ${h3(2, 'II.2 · Công suất điện', '2·2')}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
+<div class="kw" style="margin-top:0">Công suất = năng lượng mỗi giây</div>
 <div>Công suất điện là ${f(36)} tiêu thụ trong ${f(16)}.</div>
-<div style="margin:1mm 0;display:flex;align-items:flex-end;gap:2mm">${m('P=\\tfrac{A}{t}=')} <span class="fill" style="min-width:12mm"></span> · chỉ toả nhiệt: ${m('P=')} <span class="fill" style="min-width:12mm"></span>${m('=')}<span class="fill" style="min-width:14mm;height:9mm"></span></div>
+<div class="fx" style="margin:1.6mm 0 .4mm;padding-top:.3mm;padding-bottom:.3mm;display:flex;align-items:flex-end;gap:2mm">${m('P=\\tfrac{A}{t}=')} <span class="fill" style="min-width:12mm"></span> · chỉ toả nhiệt: ${m('P=')} <span class="fill" style="min-width:12mm"></span>${m('=')}<span class="fill" style="min-width:14mm;height:9mm"></span></div>
 <div>Đơn vị: oát, ${m('1\\ \\mathrm W=1')} ${f(10)}.</div>
 <div>Nhãn ${nhan(220, 100)}: ${nw(`${m('U')}<sub>đm</sub>${m('=')}`)} ${f(12)} là hiệu điện thế ${f(20)}; ${nw(`${m('P')}<sub>đm</sub>${m('=')}`)} ${f(12)} là công suất khi dùng đúng ${f(12)}.</div>
 <div>Từ nhãn: ${nw(`${m('I')}<sub>đm</sub>${m('=')}`)} <span class="fill" style="min-width:14mm;height:9mm"></span> ; ${m('R=')} <span class="fill" style="min-width:14mm;height:9mm"></span> ${m('=')} ${f(16)}</div></div>
@@ -114,27 +116,30 @@ const p3 = `<section class="page">
 ${head('CÔNG SUẤT NGUỒN · HIỆU SUẤT · ĐOẢN MẠCH')}
 ${h3(1, 'II.3 · Công và công suất của nguồn điện', '3·1')}
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
+<div class="kw" style="margin-top:0">Nguồn: ${f(12)} · Mạch ngoài: ${f(12)}</div>
 <div>Dòng ${m('I')} chạy qua cả nguồn lẫn mạch ngoài. Nguồn đẩy điện lượng ${m('q=It')} qua cả mạch kín: ${m('A_{ng}=')} ${f(16)} · ${m('P_{ng}=')} ${f(14)}</div>
 <div>Bài 24: ${m('U=')} ${f(16)}. Nhân hai vế với ${m('I')}:</div>
-<div style="margin:.6mm 0">${m('\\mathcal EI=')} ${f(14)} ${m('+')} ${f(14)} · mạch ngoài nhận ${f(10)} (có ích), nguồn tự nóng ${f(10)} (hao phí)</div>
+<div class="fx" style="margin:1.6mm 0 .4mm;padding-top:.3mm;padding-bottom:.3mm">${m('\\mathcal EI=')} ${f(10)} ${m('+')} ${f(10)} · mạch ngoài nhận ${f(8)} (có ích), nguồn tự nóng ${f(8)} (hao phí)</div>
 <div>Ví dụ: sạc dự phòng ấm lên khi xả dòng lớn là do ${f(14)} toả ngay trong pin.</div></div>
 ${H.canBang()}</div>
 ${h3(2, 'II.4 · Hiệu suất của nguồn điện', '3·2')}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
-<div style="display:flex;align-items:flex-end;gap:2mm;margin-bottom:.6mm">${m('H=\\tfrac{A_{\\text{ci}}}{A_{\\text{tp}}}=')}<span class="fill" style="min-width:14mm;height:9mm"></span>${m('=')}<span class="fill" style="min-width:12mm;height:9mm"></span> · thuần điện trở: ${m('H=')}<span class="fill" style="min-width:14mm;height:9mm"></span></div>
+<div class="kw" style="margin-top:0">Có ích chia toàn phần · ${f(6)} chia ${f(6)}</div>
+<div class="fx" style="margin:1.6mm 0 .4mm;padding-top:.3mm;padding-bottom:.3mm;white-space:nowrap">${m('H=\\tfrac{A_{\\text{ci}}}{A_{\\text{tp}}}=')}<span class="fill" style="display:inline-block;min-width:13mm;height:7mm"></span>${m('=')}<span class="fill" style="display:inline-block;min-width:11mm;height:7mm"></span> · thuần điện trở: ${m('H=')}<span class="fill" style="display:inline-block;min-width:13mm;height:7mm"></span></div>
 <div>Mạch ngoài có quạt, động cơ, pin đang sạc: chỉ dùng ${m('H=')} ${f(12)}</div>
 <div><b>Thí nghiệm:</b> hai pin AA nối tiếp (${m('\\mathcal E=3{,}0\\ \\mathrm V')}, ${m('r=1{,}0\\ \\Omega')}), đổi ${m('R')}, đọc ${m('U')}, ${m('I')}.</div>
-<table class="tbl-ct" style="margin:.6mm 0"><tr><th>${m('R')} (${Om})</th><th>1,0</th><th>2,0</th><th>4,0</th><th>9,0</th></tr>
+<style>.tbl-ct.thap td{height:5.2mm}</style><table class="tbl-ct thap" style="margin:.6mm 0"><tr><th>${m('R')} (${Om})</th><th>1,0</th><th>2,0</th><th>4,0</th><th>9,0</th></tr>
 <tr><td>${m('I')} (A)</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>${m('U')} (V)</td><td>1,50</td><td>2,00</td><td>2,40</td><td>2,70</td></tr>
 <tr><td>${m('H=U/\\mathcal E')}</td><td></td><td></td><td></td><td></td></tr></table>
-<div><b>Rút ra:</b> ${m('R')} tăng thì ${m('H')} ${f(14)}; ${m('H')} có đạt 100 % không? ${f(30)}</div></div>
+<div><b>Rút ra:</b> ${m('R')} tăng thì ${m('H')} ${f(14)}; ${m('H')} có đạt 100 % không? ${f(16)}</div></div>
 ${H.haiPin()}</div>
 ${h3(3, 'II.5 · An toàn điện: đoản mạch và cầu chì', '3·3')}
 <div class="card fig-side" style="${fs(36)};padding:1.2mm 3mm"><div>
-<div>Đoản mạch: hai cực nguồn nối thẳng, ${m('R\\to0')}, dòng ${m('I=')} <span class="fill" style="min-width:10mm;height:9mm"></span> rất lớn vì ${m('r')} ${f(10)}.</div>
+<div class="kw" style="margin-top:0">Đoản mạch · ${m('I=')} ${f(6)} rất lớn · cầu chì đứt trước</div>
+<div>Đoản mạch: hai cực nguồn nối thẳng, ${m('R\\to0')}, dòng ${m('I=')} <span class="fill" style="min-width:10mm;height:6.5mm"></span> rất lớn vì ${m('r')} ${f(10)}.</div>
 <div>Ắc quy ${V('12')}, ${m('r=0{,}02\\ \\Omega')} bị chìa khoá chạm hai cực: ${m('I\\approx')} ${f(12)} A, nhiệt trong ắc quy ${m('I^2r=')} ${f(14)} W.</div>
-<div>Cầu chì / aptomat: tự ${f(16)} khi dòng vượt dòng định mức. Chọn cầu chì có dòng định mức ${f(26)} dòng làm việc.</div>
+<div>Cầu chì / aptomat: tự ${f(16)} khi dòng vượt dòng định mức. Chọn cầu chì có dòng định mức ${f(14)} dòng làm việc.</div>
 <div>Ấm ${nhan(220, 1800)}: ${m('I=')} ${f(12)} A ${m('\\to')} chọn cầu chì ${f(10)} A (có 5 A, 10 A, 16 A).</div></div>
 ${H.doanMach()}</div>
 ${foot(3)}</section>`;
@@ -142,7 +147,8 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BA CÁI BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card fig-side" style="${fs(40)};padding:1mm 3mm"><div>
+<div class="bay fig-side" style="${fs(40)};padding:1mm 7mm 1mm 3mm;margin-top:2.6mm"><div>
+<div class="nhan">Bẫy: ba cái bẫy hay sập</div>
 <div class="trap">${ck}<span><b>“kW và kWh là một.”</b> kW là ${f(16)} (ghi trên nhãn); kWh là ${f(16)} (ghi trên hoá đơn). Điều hoà ${u('1{,}2\\ \\mathrm{kW}')} chạy 8 giờ mỗi đêm, 30 đêm: ${f(12)} kWh.</span></div>
 <div class="trap">${ck}<span><b>“Công suất nguồn là công suất mạch ngoài.”</b> Nguồn phát ${m('\\mathcal EI')}, mạch ngoài nhận ${m('UI')}; chênh lệch ${m('\\mathcal EI-UI=')} ${f(10)}. Nguồn ${V('9{,}0')}, ${m('r=0{,}5\\ \\Omega')}, ${m('R=4{,}0\\ \\Omega')}: ${m('P_{ng}=')} ${f(10)} W, mạch ngoài ${f(10)} W.</span></div>
 <div class="trap">${ck}<span><b>“Đèn công suất lớn luôn sáng hơn.”</b> Nối tiếp (cùng ${m('I')}) dùng ${m('P=')} ${f(10)}: đèn có ${m('R')} ${f(10)} nhận nhiều hơn. Song song (cùng ${m('U')}) dùng ${m('P=')} ${f(10)}. Đèn sáng hơn: ${f(10)}</span></div></div>
