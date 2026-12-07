@@ -27,6 +27,12 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 .f2 svg text,.f4 svg text,.f5 svg text{font-size:20px}
 .f1 svg text{font-size:26px}
 .f3 svg text{font-size:22px}
+.hai>.fig.f3.vua{width:50%}
+#m3a .f3 svg text{font-size:21px}
+#m3c>.bay{margin-top:0}
+#m3c .hai>.ben{gap:.6vh}
+#m3c ol.opt li{padding:.03em .55em}
+#m3a .ben{gap:1vh}
 .f2 svg,.f1 svg,.f4 svg,.f5 svg{overflow:visible}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.gian{height:auto;flex:none} .bang td,.bang th{padding:.1em .1em;font-size:.7em}}
 </style>
@@ -41,13 +47,13 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
   <div class="top"><span class="so">Vật lí 11 · Bài 26 · Thực hành</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 26 · tr.49</span></div>
   <div class="giua">
     <h1>Đo suất điện động và điện trở trong của pin</h1>
-    <p class="hoi">Hôm nay làm được:</p>
+    <p class="nho">Hôm nay làm được:</p>
     <ul>
-      <li>Lắp mạch đo, đọc ampe kế và vôn kế, ghi bảng $(I,U)$</li>
-      <li>Vẽ $U$ theo $I$ rồi đọc $\mathcal E$ và $r$ từ đường thẳng</li>
-      <li>Ghi kết quả kèm sai số, biết số liệu nào đáng tin</li>
+      <li>Lắp mạch, ghi bảng $(I,U)$</li>
+      <li>Vẽ $U$ theo $I$, đọc $\mathcal E$ và $r$</li>
+      <li>Ghi kết quả kèm sai số</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
+    <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -73,10 +79,10 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
   <div class="hai">
     <div class="fig f2"><!--TAP:duongThang--></div>
     <div class="ben">
-      <p>Pin có $\mathcal E$, $r$; dòng $I$ chạy qua: $U=$ <b class="o">$\mathcal E-Ir$</b></p>
-      <p>Đồ thị $U$ theo $I$: đường <b class="o">thẳng</b>, cắt trục $U$ tại <b class="o">$\mathcal E$</b> (lúc $I=$ <b class="o">$0$</b>); hệ số góc bằng <b class="o">$-r$</b>.</p>
-      <p class="nho">Đơn vị: $\mathcal E,U$: V · $I$: A · $r$: $\Omega$</p>
-      <p class="hoi">Hai điểm (1), (2) bất kì trên đường (1 ở $I$ nhỏ hơn): $r=\dfrac{U_1-U_2}{I_2-I_1}$</p><p class="nho">Đường đi xuống: hệ số góc $-r$, nên $U_1-U_2$ ở tử.</p>
+      <p class="kw">🔑 Dốc xuống · cắt trục U tại <span class="o">$\mathcal E$</span> · hệ số góc <span class="o">$-r$</span></p>
+      <div class="fx"><p class="ten">Đường thẳng $U$–$I$ của pin</p>$U=$ <b class="o">$\mathcal E-Ir$</b></div>
+      <p>Đường <b class="o">thẳng</b>, cắt trục $U$ lúc $I=$ <b class="o">$0$</b>.</p>
+      <p class="hoi">Hai điểm (1), (2), $I_1&lt;I_2$: $r=\dfrac{U_1-U_2}{I_2-I_1}$</p>
     </div>
   </div>
 </section>
@@ -96,14 +102,11 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Dụng cụ và sơ đồ</span><span>phút 7–13</span><span class="tap">tr.50 · ô 50·1</span></div>
   <div class="hai">
-    <div class="fig f3 vua"><!--TAP:soDo--></div>
+    <div class="fig f3 vua"><!--HINH2--></div>
     <div class="ben">
-      <ul>
-        <li>Pin AA cũ + pin mới · khoá K</li>
-        <li>Biến trở $R_x$: $0$–$100\ \Omega$ · $R_0=2{,}0\ \Omega$</li>
-        <li>Ampe kế (thang $2$ A), vôn kế (thang $2$ V)</li>
-      </ul>
-      <p class="hoi">Chỉ ra: ampe kế mắc thế nào? vôn kế kẹp vào đâu?</p>
+      <p class="kw">🔑 Biến trở đổi I · vôn kế đọc U · vẽ đường thẳng</p>
+      <p class="nho">Pin AA cũ + pin mới · khoá K · biến trở $R_x$: $0$–$100\ \Omega$ · $R_0=2{,}0\ \Omega$ · ampe kế thang $2$ A, vôn kế thang $2$ V</p>
+      <p class="hoi">Ampe kế mắc thế nào? Vôn kế kẹp vào đâu?</p>
       <button class="mo" data-mo="a3a">Mở: cách mắc</button>
       <div class="an" id="a3a" hidden><p>Ampe kế <b class="o">nối tiếp</b> với $R_0$, $R_x$. Vôn kế <b class="o">song song</b> hai cực pin (M, N).</p><p class="nho">Pin, $R_x$, $R_0$, K: nối tiếp trong mạch kín.</p></div>
     </div>
@@ -125,7 +128,8 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 
 <section class="man" id="m3c">
   <div class="top"><span class="so">3/6 · Mắc nhầm là hỏng</span><span>phút 7–13</span><span class="tap">tr.50 · ô 50·3</span></div>
-  <p class="hoi">Một bạn mắc ampe kế như hình. Chuyện gì xảy ra?</p>
+  <div class="bay"><p class="nhan">Bẫy 2: mắc nhầm chỗ ampe kế và vôn kế</p>
+  <p class="hoi">Một bạn mắc ampe kế như hình. Chuyện gì xảy ra?</p></div>
   <div class="hai">
     <div class="fig f4"><!--TAP:ampeSongSong--></div>
     <div class="ben">
@@ -137,19 +141,19 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
       <button class="mo" data-mo="a3c">Mở đáp án</button>
     </div>
   </div>
-  <div class="an" id="a3c" hidden><p><b>B.</b> Ampe kế có điện trở <b class="o">rất nhỏ</b>, phải <b class="o">nối tiếp</b>. Vôn kế có điện trở <b class="o">rất lớn</b>, mắc <b class="o">song song</b> với pin.</p></div>
+  <div class="an" id="a3c" hidden><p class="kw">🔑 Ampe kế nhỏ: nối tiếp · vôn kế lớn: song song</p><p><b>B.</b> Ampe kế có điện trở <b class="o">rất nhỏ</b>, phải <b class="o">nối tiếp</b>. Vôn kế có điện trở <b class="o">rất lớn</b>, mắc <b class="o">song song</b> với pin.</p></div>
 </section>
 
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Các bước đo</span><span>phút 13–16</span><span class="tap">tr.51 · ô 51·1</span></div>
   <div class="giua">
+    <p class="kw">🔑 Đóng K · đọc nhanh · ngắt ngay · giảm Rx</p>
     <ul>
-      <li>Lắp mạch; kiểm cực đồng hồ. Thang: vôn kế <b class="o">$2$ V</b>, ampe kế <b class="o">$2$ A</b>. Khoá K <b class="o">mở</b>.</li>
-      <li>Vặn $R_x=100\ \Omega$, đóng K, đọc nhanh $U$ và $I$, ghi bảng, <b>ngắt K ngay</b>.</li>
-      <li>Giảm $R_x$: $20$; $10$; $5$; $2$; $0\ \Omega$. Mỗi pin <b class="o">6</b> lần đo, cả hai pin 12 lần.</li>
-      <li>Thay pin mới, giữ nguyên mạch, đo lại. Vẽ đồ thị, đọc $\mathcal E$, $r$.</li>
+      <li>Thang: vôn kế <b class="o">$2$ V</b>, ampe kế <b class="o">$2$ A</b> · K <b class="o">mở</b></li>
+      <li>$R_x$: $100\to0\ \Omega$ · mỗi pin <b class="o">6</b> lần đo</li>
     </ul>
-    <p class="hoi">An toàn: không nối thẳng hai cực pin bằng dây hay ampe kế. Vì sao chỉ đóng K lúc đọc số?</p>
+    <p class="nho">Lắp mạch, kiểm cực đồng hồ · $R_x$: $100$; $20$; $10$; $5$; $2$; $0\ \Omega$ · thay pin mới, giữ nguyên mạch, đo lại · không nối thẳng hai cực pin bằng dây hay ampe kế.</p>
+    <p class="hoi">Vì sao chỉ đóng K lúc đọc số?</p>
     <button class="mo" data-mo="a4a">Mở đáp án</button>
     <div class="an" id="a4a" hidden><p>Đóng K lâu thì pin <b class="o">nóng</b>, $\mathcal E$ và $r$ <b class="o">trôi</b>: số liệu lệch.</p></div>
   </div>
@@ -177,6 +181,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 
 <section class="man" id="m4c">
   <div class="top"><span class="so">4/6 · Rút ra từ số liệu pin cũ</span><span>phút 14–22</span><span class="tap">tr.52 · ô 52·1 → tr.53 · ô 53·2</span></div>
+  <p class="kw">🔑 Đọc bảng · nhận ra xu hướng · hỏi sai số từ đâu</p>
   <table class="bang">
     <tr><th>$R_x$ ($\Omega$)</th><td>100</td><td>20</td><td>10</td><td>5</td><td>2</td><td>0</td></tr>
     <tr><th>$I$ (A)</th><td>0,014</td><td>0,066</td><td>0,117</td><td>0,191</td><td>0,311</td><td>0,534</td></tr>
@@ -227,10 +232,12 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Bẫy 1: số đọc của vôn kế</span><span>phút 25–27</span><span class="tap">tr.51 · ô 51·2</span></div>
   <div class="giua">
-    <p>Pin $\mathcal E=1{,}50$ V, $r=0{,}8\ \Omega$ nối động cơ kéo dòng $0{,}50$ A.</p>
-    <p class="hoi">Vôn kế hai đầu động cơ chỉ bao nhiêu khi mạch hở ($I=0$)? Khi có tải ($I>0$)?</p>
+    <div class="bay"><p class="nhan">Bẫy 1: "Vôn kế đọc 1,5 V nên pin cấp 1,5 V"</p>
+    <p>Pin $\mathcal E=1{,}50$ V, $r=0{,}8\ \Omega$; động cơ kéo $0{,}50$ A.</p>
+    <p class="hoi">Vôn kế chỉ bao nhiêu: hở mạch? có tải?</p></div>
     <button class="mo" data-mo="a5a">Mở đáp án</button>
     <div class="an" id="a5a" hidden>
+      <p class="kw">🔑 Hở mạch đọc $\mathcal E$ · có tải đọc $U$</p>
       <p>Hở mạch: <b class="o">$1{,}50$ V</b> $=\mathcal E$. Có tải: $U=\mathcal E-Ir=1{,}50-0{,}50\cdot0{,}8=$ <b class="o">$1{,}10$ V</b>.</p>
       <p class="nho">Số đọc "1,5 V" ghi trên pin là $\mathcal E$, không phải hiệu điện thế khi pin đang cấp dòng.</p>
     </div>
@@ -240,10 +247,12 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
 <section class="man" id="m5b">
   <div class="top"><span class="so">5/6 · Bẫy 2: một cặp số</span><span>thiếu giờ thì bỏ (về nhà)</span><span class="tap">tr.51 · ô 51·3</span></div>
   <div class="giua">
+    <div class="bay"><p class="nhan">Bẫy 3: lấy một cặp số rồi tính $r=U/I$</p>
     <p>Lần đo 5 ($R_x=2\ \Omega$, $R_0=2{,}0\ \Omega$): $I=0{,}311$ A, $U=1{,}25$ V. Bạn A tính $r=U/I=4{,}0\ \Omega$.</p>
-    <p class="hoi">$U/I$ là điện trở của phần nào? Tính lại $r$ với $\mathcal E=1{,}50$ V.</p>
+    <p class="hoi">$U/I$ là điện trở của phần nào? Tính lại $r$ với $\mathcal E=1{,}50$ V.</p></div>
     <button class="mo" data-mo="a5b">Mở đáp án</button>
     <div class="an" id="a5b" hidden>
+      <p class="kw">🔑 Một cặp $(I, U)$ chưa đủ ra $r$</p>
       <p>$U/I$ là điện trở của <b class="o">mạch ngoài</b> $=R_0+R_x=$ <b class="o">$4{,}0\ \Omega$</b>.</p>
       <p>$r=\dfrac{\mathcal E-U}{I}=\dfrac{1{,}50-1{,}25}{0{,}311}\approx$ <b class="o">$0{,}80\ \Omega$</b>.</p>
     </div>
@@ -295,7 +304,7 @@ ol.opt.hang3 li b{min-width:0;margin-right:.3em}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1221 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 26</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.49</b> ô 49·3 dòng "điều em hiểu sai"</li>

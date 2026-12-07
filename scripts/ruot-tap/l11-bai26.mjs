@@ -68,16 +68,17 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, `II.1 · Nhắc lại: ${m('U=\\mathcal{E}-Ir')} là một đường thẳng`, '1·4')}
 <div class="card fig-side" style="${fs(48)};padding:1.2mm 3mm"><div>
-<div>Pin có suất điện động ${E}, điện trở trong ${r}. Có dòng ${I} chạy qua: ${m('U=')} ${f(30)}.</div>
-<div class="hint" style="margin:.3mm 0">Đơn vị: ${dv}</div>
+<div class="kw" style="margin-top:0">Dốc xuống · cắt trục ${m('U')} tại ${f(8)} · hệ số góc ${f(8)}</div>
+<div class="fx" style="margin:1.6mm 0 .4mm;padding-top:.3mm;padding-bottom:.3mm;display:flex;align-items:flex-end;gap:3mm"><span class="ten" style="align-self:center">Đường thẳng ${m('U')}–${m('I')} của pin</span><span>${m('U=')} ${f(26)}</span></div>
+<div class="hint" style="margin:0">Đơn vị: ${dv}</div>
 <div>Đồ thị ${m('U')} theo ${m('I')}: đường ${f(22)}; cắt trục ${m('U')} tại ${f(8)} ${nw(`(lúc ${m('I=')} ${f(8)})`)}; hệ số góc bằng ${f(10)}.</div>
-<div style="margin-top:.6mm">Hai điểm (1), (2) trên đường: ${nw(`${m('r=')} <span class="fill" style="min-width:34mm;height:10mm"></span>`)}</div></div>
+<div style="margin-top:.2mm">Hai điểm (1), (2) trên đường: ${nw(`${m('r=')} <span class="fill" style="min-width:34mm;height:8mm"></span>`)}</div></div>
 ${H.duongThang()}</div>
 ${h3(5, 'Làm nhanh', '1·5')}
 ${box(cau(`Đường ${m('U')}–${m('I')} của một pin cắt trục ${m('U')} tại ${V('1{,}50')} và đi qua điểm ${nw(m('(0{,}50\\ \\mathrm A;\\ 1{,}10\\ \\mathrm V)'))}. Điện trở trong ${r} của pin là bao nhiêu?`, 1))}
 ${foot(1)}</section>`;
 
-const bangDc = (rows) => `<table><tr><th style="width:36mm">Dụng cụ</th><th>Mắc thế nào · để làm gì</th></tr>${rows.map((x) => `<tr><td style="height:11mm">${x}</td><td></td></tr>`).join('')}</table>`;
+const bangDc = (rows) => `<table><tr><th style="width:36mm">Dụng cụ</th><th>Mắc thế nào · để làm gì</th></tr>${rows.map((x) => `<tr><td style="height:9mm">${x}</td><td></td></tr>`).join('')}</table>`;
 const p2 = `<section class="page">
 ${head('DỤNG CỤ · SƠ ĐỒ MẠCH ĐO · ĐIỆN TRỞ BẢO VỆ')}
 ${h3(1, 'II.2 · Dụng cụ và sơ đồ mạch', '2·1')}
@@ -90,7 +91,8 @@ ${h3(2, `Vì sao phải mắc điện trở bảo vệ ${m('R_0')}?`, '2·2')}
 <div style="margin-top:.6mm">Bỏ ${R0}, vặn ${nw(`${Rx} = 0`)}: ${nw(`${m('I=')} ${f(22)}`)} &nbsp;· Có ${R0} ${nw(m('=2{,}0\\ \\Omega'))}, ${nw(`${Rx} = 0`)}: ${nw(`${m('I=')} ${f(22)}`)}</div>
 <div style="margin-top:.6mm">Ampe kế thang ${nw(m('2\\ \\mathrm A'))}. Cách nào dòng lớn nhất còn trong thang? ${ck}bỏ ${R0} &nbsp;${ck}có ${R0}</div></div>
 ${h3(3, 'Ampe kế và vôn kế: mắc nhầm là hỏng', '2·3')}
-<div class="fig-side" style="${fs(44)}"><div>
+<div class="bay fig-side" style="${fs(44)};margin-top:2.6mm;padding:1mm 7mm 1mm 3mm"><div>
+<div class="nhan">Bẫy: mắc nhầm chỗ ampe kế và vôn kế</div>
 <table><tr><th style="width:32mm"></th><th>Ampe kế</th><th>Vôn kế</th></tr>
 <tr><td style="height:9mm">Điện trở</td><td></td><td></td></tr>
 <tr><td style="height:9mm">Mắc với pin</td><td></td><td></td></tr></table>
@@ -104,20 +106,23 @@ const p3 = `<section class="page">
 ${head('CÁC BƯỚC ĐO · AN TOÀN · HAI CÁI BẪY SỐ LIỆU')}
 ${h3(1, 'II.3 · Các bước đo', '3·1')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">Đóng K · đọc nhanh · ngắt ngay · giảm ${Rx}</div>
 <div class="trap"><b>1.</b><span>Lắp mạch theo sơ đồ. Kiểm cực đồng hồ, chọn thang: vôn kế ${f(10)} V, ampe kế ${f(10)} A. Khoá K ${f(12)}.</span></div>
 <div class="trap"><b>2.</b><span>Vặn ${nw(`${Rx} = 100 Ω`)}. Đóng K, đọc nhanh ${m('U')} và ${m('I')}, ghi bảng (tr. ${4 + OFF}), <b>ngắt K ngay</b>.</span></div>
 <div class="trap"><b>3.</b><span>Giảm ${Rx} lần lượt: 20; 10; 5; 2; 0 Ω; mỗi lần lặp bước 2. Tổng cộng ${f(8)} lần đo.</span></div>
 <div class="trap"><b>4.</b><span>Thay pin mới, giữ nguyên mạch và các giá trị ${Rx}, đo lại.</span></div>
 <div class="trap"><b>5.</b><span>Vẽ đồ thị (tr. ${5 + OFF}); đọc ${E}, ${r}; ước lượng sai số; ghi kết quả.</span></div>
-<div style="margin-top:.6mm"><b>An toàn:</b> không nối thẳng hai cực pin bằng dây hay ampe kế (đoản mạch: pin nóng, hỏng đồng hồ); không đóng K lâu vì ${E}, ${r} trôi.</div>
-<div style="margin-top:.6mm"><b>Vì sao</b> chỉ đóng K lúc đọc số, đọc xong ngắt ngay?</div>${lines(2)}</div>
+<div style="margin-top:.2mm"><b>An toàn:</b> không nối thẳng hai cực pin bằng dây hay ampe kế (đoản mạch: pin nóng, hỏng đồng hồ); không đóng K lâu vì ${E}, ${r} trôi.</div>
+<div><b>Vì sao</b> chỉ đóng K lúc đọc số, đọc xong ngắt ngay?</div>${lines(2)}</div>
 ${h3(2, 'III · Bẫy 1: “vôn kế 1,5 V nên pin cấp 1,5 V”', '3·2')}
-<div class="card" style="padding:1.2mm 3mm">
+<div class="bay" style="margin-top:2.4mm;margin-bottom:1mm;padding:.8mm 7mm .8mm 3mm">
+<div class="nhan">Bẫy: “vôn kế đọc 1,5 V nên pin cấp 1,5 V”</div>
 <table><tr><th style="width:36mm"></th><th>Mạch hở (${m('I=0')})</th><th>Có tải (${m('I>0')})</th></tr>
 <tr><td style="height:8mm">Vôn kế đọc</td><td></td><td></td></tr></table>
 <div style="margin-top:.8mm">Pin ${nw(m('\\mathcal{E}=1{,}50\\ \\mathrm V'))}, ${nw(m('r=0{,}8\\ \\Omega'))} nối động cơ kéo dòng ${A('0{,}50')}. Hiệu điện thế hai đầu động cơ: ${nw(`${m('U=')} ${f(22)}`)}</div></div>
 ${h3(3, 'III · Bẫy 2: lấy một cặp số rồi tính r = U/I', '3·3')}
-<div class="card" style="padding:1.2mm 3mm">
+<div class="bay" style="margin-top:2.4mm;margin-bottom:1mm;padding:.8mm 7mm .8mm 3mm">
+<div class="nhan">Bẫy: lấy một cặp số rồi tính r = U/I</div>
 <div>Lần đo 5 (${nw(`${Rx} = 2 Ω`)}, ${nw(m('R_0=2{,}0\\ \\Omega'))}): ${nw(m('I=0{,}311\\ \\mathrm A'))}, ${nw(m('U=1{,}25\\ \\mathrm V'))}. Bạn A tính ${nw(m('r=U/I=4{,}0\\ \\Omega'))}.</div>
 <div style="margin-top:.6mm">${m('U/I')} là điện trở của ${f(22)}, bằng ${nw(`${R0} + ${Rx} = ${f(10)}`)}. Với ${nw(m('\\mathcal{E}=1{,}50\\ \\mathrm V'))}: ${nw(`${m('r=\\dfrac{\\mathcal{E}-U}{I}=')} <span class="fill" style="min-width:26mm;height:10mm"></span>`)}</div></div>
 ${K.btvn().replace('<i>1</i>', '<i>4</i>')}
@@ -126,13 +131,13 @@ ${foot(3)}</section>`;
 const nguyenNhan = ['Chuôi cắm, khoá K lỏng: số nhảy', 'Thang đo quá lớn: mất chữ số lẻ', `Đóng K lâu: pin nóng, ${E} và ${r} trôi`, 'Dây nối giữa pin và vôn kế có điện trở', 'Đọc – ghi nhầm mA với A, nhầm cột'];
 const bangSo = (ten) => `<div><div style="font-weight:700;color:var(--navy);margin-bottom:.4mm">${ten}</div><table class="tbl-ct" style="text-align:center">
 <tr><th style="width:9mm;padding:.7mm .8mm">Lần</th><th style="width:15mm;padding:.7mm .8mm">${Rx} (Ω)</th><th>${I} (A)</th><th>${U} (V)</th></tr>
-${[100, 20, 10, 5, 2, 0].map((x, i) => `<tr><td style="height:8.5mm"><b>${i + 1}</b></td><td>${x}</td><td></td><td></td></tr>`).join('')}</table></div>`;
+${[100, 20, 10, 5, 2, 0].map((x, i) => `<tr><td style="height:7.9mm"><b>${i + 1}</b></td><td>${x}</td><td></td><td></td></tr>`).join('')}</table></div>`;
 const p4 = `<section class="page">
 ${head('BẢNG SỐ LIỆU · SAI SỐ')}
 ${h3(1, 'II.4 · Số liệu nhóm em', '4·1')}
 <div class="two">${bangSo('Pin cũ')}${bangSo('Pin mới')}</div>
 <div class="hint" style="margin:.8mm 0">Sai số dụng cụ: vôn kế ${nw(m('\\pm0{,}01\\ \\mathrm V'))}; ampe kế ${nw(m('\\pm0{,}002\\ \\mathrm A'))} (theo cấp chính xác của máy, lớn hơn chữ số cuối hiện ${nw(m('0{,}001\\ \\mathrm A'))}).</div>
-<div class="card soft" style="padding:1.2mm 3mm"><div><b>Quan sát:</b> ${Rx} càng nhỏ thì ${I} ${f(14)}, ${U} ${f(14)}. Pin cũ: ${U} từ ${f(10)} V xuống ${f(10)} V; pin mới: từ ${f(10)} V xuống ${f(10)} V.</div></div>
+<div class="card soft" style="padding:1.2mm 3mm"><div class="kw" style="margin-top:0">Đọc bảng · nhận ra xu hướng · hỏi sai số từ đâu</div><div><b>Quan sát:</b> ${Rx} càng nhỏ thì ${I} ${f(14)}, ${U} ${f(14)}. Pin cũ: ${U} từ ${f(10)} V xuống ${f(10)} V; pin mới: từ ${f(10)} V xuống ${f(10)} V.</div></div>
 ${h3(2, 'Sai số đến từ đâu, khắc phục thế nào?', '4·2')}
 <div class="fig-side" style="${fs(44)}"><div>
 <table><tr><th>Nguyên nhân</th><th style="width:44mm">Khắc phục</th></tr>${nguyenNhan.map((x) => `<tr><td style="height:8mm;font-size:var(--fs-sm)">${x}</td><td></td></tr>`).join('')}</table></div>
