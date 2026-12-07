@@ -1,0 +1,276 @@
+[
+ {
+  "id": 1505392,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh v = 10πcos(5πt − π/6), π² = 10; nhiễu 480; 436,4; 420 là số bịa (lời giải tự nhận không khớp lỗi nào); thay bằng −250 (sai dấu), 500 (lấy a_max), −433 (quên đổi cos thành sin).",
+  "moi": {
+   "question": "Cho vật dao động điều hoà với phương trình vận tốc <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218859330-hinh-24.png\" alt=\"Hình 24\" class=\"eq\" style=\"width:136px;height:31.6px\" /> (cm/s), lấy <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218859654-hinh-25.png\" alt=\"Hình 25\" class=\"eq\" style=\"width:52px;height:15px\" />. Gia tốc của vật ở thời điểm $t=2$ s có giá trị bằng",
+   "options": [
+    "$-250$ cm/s².",
+    "$500$ cm/s².",
+    "$-433$ cm/s².",
+    "$250$ cm/s²."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc là đạo hàm của vận tốc theo thời gian, $a=v'$, với $v=10\\pi\\cos\\left(5\\pi t-\\dfrac{\\pi}{6}\\right)$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">$a=-10\\pi\\cdot5\\pi\\sin\\left(5\\pi t-\\dfrac{\\pi}{6}\\right)=-500\\sin\\left(5\\pi t-\\dfrac{\\pi}{6}\\right)$ cm/s² (lấy $\\pi^2=10$).</p><p class=\"text-base leading-relaxed my-2\">Tại $t=2$ s: $\\sin\\left(10\\pi-\\dfrac{\\pi}{6}\\right)=\\sin\\left(-\\dfrac{\\pi}{6}\\right)=-\\dfrac12$ nên $a=-500\\cdot\\left(-\\dfrac12\\right)=250$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-250$ cm/s²: bỏ dấu trừ khi đạo hàm côsin, được $a=500\\sin(\\ldots)=-250$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Sai vì $500$ cm/s²: đó là gia tốc cực đại $\\omega v_{max}=5\\pi\\cdot10\\pi$, không phải gia tốc tại $t=2$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-433$ cm/s²: chỉ nhân $-\\omega$ mà giữ côsin, $-500\\cos\\left(-\\dfrac{\\pi}{6}\\right)\\approx-433$ cm/s².</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Bỏ dấu trừ khi đạo hàm hàm côsin nên sai dấu.",
+    "B": "Lấy gia tốc cực đại $500$ cm/s² thay cho gia tốc tại $t=2$ s.",
+    "C": "Nhân $-\\omega$ nhưng giữ nguyên côsin: $-500\\cos(-\\pi/6)\\approx-433$."
+   }
+  }
+ },
+ {
+  "id": 1505449,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1157366 (tốc độ cực đại v_max = ωA); đã xem ảnh các phương án Aω, A²ω, Aω², −Aω."
+ },
+ {
+  "id": 1505462,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đã xem ảnh x = 2cos(2πt), t = 1/6 s; nhiễu A 'π cm/s' không ứng lỗi nào, thay bằng −4π cm/s (lấy v = −ωA, quên nhân sin); giữ 2π√3 (sai dấu), −2π (nhầm sin π/3 = 1/2).",
+  "moi": {
+   "options": [
+    "–4<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218865919-hinh-5.png\" alt=\"Hình 5\" class=\"eq\" style=\"width:13.1px;height:12.4px\" /> cm/s.",
+    "–<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218866066-hinh-6.png\" alt=\"Hình 6\" class=\"eq\" style=\"width:40.9px;height:20.4px\" /> cm/s.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218866227-hinh-7.png\" alt=\"Hình 7\" class=\"eq\" style=\"width:40.9px;height:20.4px\" />cm/s.",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218866513-hinh-8.png\" alt=\"Hình 8\" class=\"eq\" style=\"width:30.9px;height:13.4px\" />cm/s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với $x=2\\cos(2\\pi t)$ cm: $A=2$ cm, $\\omega=2\\pi$ rad/s, vận tốc $v=x'=-\\omega A\\sin(\\omega t)=-4\\pi\\sin(2\\pi t)$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Tại $t=\\dfrac16$ s: $2\\pi t=\\dfrac{\\pi}{3}$, $\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt3}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$v=-4\\pi\\cdot\\dfrac{\\sqrt3}{2}=-2\\pi\\sqrt3$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $2\\pi\\sqrt3$ cm/s: bỏ dấu trừ khi đạo hàm côsin.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-2\\pi$ cm/s: nhầm $\\sin\\dfrac{\\pi}{3}=\\dfrac12$, được $-4\\pi\\cdot\\dfrac12=-2\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $-4\\pi$ cm/s: lấy luôn $v=-\\omega A$, quên nhân $\\sin(2\\pi t)$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lấy $v=-\\omega A=-4\\pi$ cm/s, quên nhân $\\sin(2\\pi t)$.",
+    "C": "Bỏ dấu trừ khi đạo hàm côsin nên sai dấu.",
+    "D": "Nhầm $\\sin\\dfrac{\\pi}{3}=\\dfrac12$, được $-2\\pi$ cm/s."
+   }
+  }
+ },
+ {
+  "id": 1505508,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B11"
+  ],
+  "ly_do": "Đã xem ảnh x = 5cos(4πt + π/2); các ý còn dính nhãn '<br>b)', '<br>c)', câu dẫn dính '<br>a)'; bỏ nhãn, đưa ý v_max (thông hiểu) lên trước ý tính v tại t = 0,25 s, khoá Đ–S giữ theo từng ý.",
+  "moi": {
+   "question": "Một vật dao động điều hoà có phương trình $x=5\\cos($4<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218870071-hinh-29.png\" alt=\"Hình 29\" class=\"eq\" style=\"width:14.4px;height:10.8px\" />$t+$<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791218870279-hinh-30.png\" alt=\"Hình 30\" class=\"eq\" style=\"width:17.3px;height:41.5px\" />$)$ (cm).",
+   "statements": [
+    {
+     "text": "Biên độ của dao động là 5 dm.",
+     "answer": false
+    },
+    {
+     "text": "Độ lớn vận tốc cực đại của vật là $20\\pi$ cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Tại thời điểm $t=0{,}25$ s, vận tốc của vật là $v=20\\pi$ cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Độ lớn gia tốc của vật tại li độ 2 cm là $-32\\pi^2$ cm/s².",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ $x=5\\cos\\left(4\\pi t+\\dfrac{\\pi}{2}\\right)$ cm: $A=5$ cm, $\\omega=4\\pi$ rad/s; $v=-20\\pi\\sin\\left(4\\pi t+\\dfrac{\\pi}{2}\\right)$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Biên độ là 5 cm, không phải 5 dm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $v_{max}=\\omega A=4\\pi\\cdot5=20\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Tại $t=0{,}25$ s pha bằng $\\pi+\\dfrac{\\pi}{2}=\\dfrac{3\\pi}{2}$, $\\sin\\dfrac{3\\pi}{2}=-1$ nên $v=20\\pi$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại $x=2$ cm: $a=-\\omega^2x=-16\\pi^2\\cdot2=-32\\pi^2$ cm/s², nên độ lớn gia tốc là $32\\pi^2$ cm/s² chứ không phải giá trị âm $-32\\pi^2$.</p>"
+  }
+ },
+ {
+  "id": 1505698,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (đề và bốn phương án giống hệt câu đó)."
+ },
+ {
+  "id": 1505817,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1157366 (giá trị cực đại của vận tốc là ωA); phương án còn lỗi 'ω2<br>A'."
+ },
+ {
+  "id": 1507772,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (biểu thức v = −ωAsin(ωt + φ); câu này giống hệt #1167295)."
+ },
+ {
+  "id": 1514465,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Các ý viết chữ thường đầu câu, số và đơn vị dính nhau ('20cm', '400π2'); chuẩn hoá trình bày, khoá Đ–S giữ nguyên (ý b nhiễu 75 s = 15 : 0,2 là lỗi chia thay vì nhân).",
+  "moi": {
+   "question": "Một vật dao động điều hoà dọc theo trục Ox với phương trình $x=5\\cos\\left(10\\pi t+\\dfrac{\\pi}{4}\\right)$ cm ($t$ đo bằng s).",
+   "statements": [
+    {
+     "text": "Quãng đường vật đi được trong một chu kì là 20 cm.",
+     "answer": true
+    },
+    {
+     "text": "Thời gian vật thực hiện được 15 dao động là 75 s.",
+     "answer": false
+    },
+    {
+     "text": "Biểu thức vận tốc là $v=50\\pi\\cos\\left(10\\pi t+\\dfrac{3\\pi}{4}\\right)$ cm/s.",
+     "answer": true
+    },
+    {
+     "text": "Gia tốc của vật khi đi qua vị trí có li độ $x=-4$ cm là $400\\pi^2$ cm/s².",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ phương trình: $A=5$ cm, $\\omega=10\\pi$ rad/s, $\\varphi=\\dfrac{\\pi}{4}$ rad, nên $T=\\dfrac{2\\pi}{\\omega}=0{,}2$ s.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Quãng đường trong một chu kì $s=4A=4\\cdot5=20$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Thời gian thực hiện 15 dao động là $t=15T=15\\cdot0{,}2=3$ s chứ không phải 75 s (lấy $15:0{,}2$).</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $v=x'=-50\\pi\\sin\\left(10\\pi t+\\dfrac{\\pi}{4}\\right)=50\\pi\\cos\\left(10\\pi t+\\dfrac{3\\pi}{4}\\right)$ cm/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $a=-\\omega^2x=-(10\\pi)^2\\cdot(-4)=400\\pi^2$ cm/s².</p>"
+  }
+ },
+ {
+  "id": 1540324,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "trùng ý, giữ #1255507 (tính a_max = ω²A dạng trắc nghiệm); nhiễu 10π, 100π cm/s² không ứng lỗi nào."
+ },
+ {
+  "id": 1550831,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1154329 (tốc độ cực đại khi vật qua vị trí cân bằng)."
+ },
+ {
+  "id": 1550832,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1163089 (vectơ gia tốc luôn hướng về vị trí cân bằng, bốn phương án như nhau)."
+ },
+ {
+  "id": 1550833,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3639 (từ vị trí cân bằng ra biên vật chuyển động chậm dần)."
+ },
+ {
+  "id": 1550835,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chữ trơn, dẫn 'Bài nêu', thiếu <p>, thiếu 'Sai vì' và dòng 'Chọn B.'; viết lại lời giải, đề và phương án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật đổi chiều chuyển động tại nơi vận tốc bằng 0. Từ $|v|=\\omega\\sqrt{A^2-x^2}$, $v=0$ khi $x=\\pm A$, tức tại vị trí biên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì vị trí cân bằng (cũng là nơi gia tốc bằng 0): tại đó tốc độ lớn nhất, vật đi qua chứ không dừng lại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì li độ $A/2$: tại đó $|v|=\\dfrac{\\sqrt3}{2}\\omega A\\neq0$ nên vật chưa đổi chiều.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1550836,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155438 (biểu thức v = −Aωsin(ωt + φ))."
+ },
+ {
+  "id": 1550841,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn, thiếu <p>, thiếu 'Sai vì' và 'Chọn D.'; viết lại lời giải, đề và phương án giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng liên hệ giữa dao động điều hoà và chuyển động tròn đều: thời gian $t=\\dfrac{\\Delta\\varphi}{2\\pi}T$, với $\\Delta\\varphi$ là góc quét.</p><p class=\"text-base leading-relaxed my-2\">Từ vị trí cân bằng ($x=0$) đến $x=\\dfrac{A}{2}$: $\\sin\\Delta\\varphi=\\dfrac12$ nên $\\Delta\\varphi=\\dfrac{\\pi}{6}$, $t=\\dfrac{\\pi/6}{2\\pi}T=\\dfrac{T}{12}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{T}{6}$: đó là thời gian từ biên về $\\dfrac{A}{2}$ (hoặc từ O đến $\\dfrac{A\\sqrt3}{2}$).</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\dfrac{T}{8}$: ứng với quãng từ O đến $\\dfrac{A\\sqrt2}{2}$. Sai vì $\\dfrac{T}{4}$: đó là thời gian từ O ra hẳn biên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1550842,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chữ trơn gộp một dòng, không tách từng ý; distractorNotes có khoá cả ý đúng 0, 2. Viết lại lời giải từng ý, chỉ giữ ghi chú cho ý sai 1, 3; ý và khoá giữ nguyên.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Gia tốc $a=-\\omega^2x$ luôn hướng về vị trí cân bằng O; tại O tốc độ lớn nhất, tại biên tốc độ bằng 0.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $+A$ về O, vận tốc hướng về O, cùng chiều gia tốc nên vật chuyển động nhanh dần.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Tại O, $x=0$ nên $a=0$; độ lớn gia tốc cực đại ở biên chứ không ở O.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Từ O ra $-A$, vận tốc hướng ra biên, ngược chiều gia tốc nên vật chuyển động chậm dần.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại biên $+A$ vận tốc bằng 0 nhưng $|a|=\\omega^2A$ lớn nhất, không bằng 0.</p>",
+   "distractorNotes": {
+    "1": "Tại O li độ bằng 0 nên $a=-\\omega^{2}x=0$; độ lớn gia tốc cực đại nằm ở biên.",
+    "3": "Tại biên vận tốc bằng 0 nhưng $|x|=A$ nên gia tốc có độ lớn lớn nhất, không bằng 0."
+   }
+  }
+ },
+ {
+  "id": 1550844,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải gộp một dòng chữ trơn, không tách từng ý; distractorNotes có khoá cả ý đúng 0, 1. Viết lại lời giải từng ý, chỉ giữ ghi chú cho ý sai 2, 3.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tại vị trí cân bằng $x=0$: $|v|=\\omega\\sqrt{A^2-x^2}=\\omega A$ lớn nhất và $a=-\\omega^2x=0$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Vật đi theo chiều âm nên vận tốc mang dấu âm: $v=-A\\omega$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Tốc độ là độ lớn vận tốc: $|v|=A\\omega$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Tại O li độ bằng 0 nên gia tốc bằng 0, không cực đại.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Vật đổi chiều tại biên, nơi vận tốc bằng 0; tại O tốc độ đang lớn nhất.</p>",
+   "distractorNotes": {
+    "2": "Tại O li độ bằng 0 nên gia tốc bằng 0, không thể cực đại.",
+    "3": "Vật đổi chiều nơi vận tốc bằng 0, tức ở biên; tại O tốc độ đang lớn nhất."
+   }
+  }
+ },
+ {
+  "id": 1550846,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng chữ trơn, không tách từng ý; distractorNotes có khoá cả ý đúng 0, 1. Viết lại lời giải từng ý, chỉ giữ ghi chú cho ý sai 2, 3.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dùng liên hệ với chuyển động tròn đều: $t=\\dfrac{\\Delta\\varphi}{2\\pi}T$; từ O tới $\\dfrac{A}{2}$, $\\dfrac{A\\sqrt2}{2}$, $\\dfrac{A\\sqrt3}{2}$, $A$ góc quét lần lượt $\\dfrac{\\pi}{6}$, $\\dfrac{\\pi}{4}$, $\\dfrac{\\pi}{3}$, $\\dfrac{\\pi}{2}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ O đến $\\dfrac{A\\sqrt2}{2}$: $t=\\dfrac{\\pi/4}{2\\pi}T=\\dfrac{T}{8}$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Từ O đến $\\dfrac{A\\sqrt3}{2}$: $t=\\dfrac{\\pi/3}{2\\pi}T=\\dfrac{T}{6}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Từ O ra biên: $t=\\dfrac{\\pi/2}{2\\pi}T=\\dfrac{T}{4}$ chứ không phải $\\dfrac{T}{2}$ ($\\dfrac{T}{2}$ là từ biên này sang biên kia).</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Từ $-\\dfrac{A}{2}$ đến $\\dfrac{A}{2}$ gồm hai đoạn, mỗi đoạn $\\dfrac{T}{12}$, tổng $\\dfrac{T}{6}$ chứ không phải $\\dfrac{T}{12}$.</p>",
+   "distractorNotes": {
+    "2": "$T/2$ là thời gian đi từ biên này sang biên kia; từ O ra biên chỉ mất $T/4$.",
+    "3": "Quãng này gồm hai lần đoạn O–$A/2$, mỗi lần $T/12$, nên tổng là $T/6$."
+   }
+  }
+ },
+ {
+  "id": 1552466,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550842 (cùng bối cảnh và bốn ý, chỉ đảo thứ tự)."
+ },
+ {
+  "id": 1552468,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550844 (cùng bối cảnh và bốn ý, chỉ đảo thứ tự)."
+ },
+ {
+  "id": 1552470,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550846 (cùng bối cảnh và bốn ý, chỉ đảo thứ tự)."
+ }
+]
