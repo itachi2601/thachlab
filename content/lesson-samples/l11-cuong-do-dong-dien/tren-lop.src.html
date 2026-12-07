@@ -20,6 +20,8 @@
 .fig svg [stroke="#f87171"]{stroke:#dc2626}
 .f3 svg text{font-size:18px}
 .f3 svg text[x="215"]{display:none}
+#m5a .fx{margin:.25em 0;padding-top:.15em;padding-bottom:.15em}
+@media (min-width:761px){#m5a .fx .ten{white-space:nowrap}}
 .f4 svg text[font-size="14"],.f4 svg text[font-size="15"]{font-size:16px}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.gian{height:auto;flex:none}}
 </style>
@@ -39,7 +41,7 @@
       <li>Electron trong dây điện nhà trôi nhanh cỡ nào?</li>
       <li>$I=\dfrac{\Delta q}{\Delta t}$ và $I=Snve$.</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
+    <p class="nho">Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Mô phỏng: PhET Interactive Simulations, ĐH Colorado Boulder (CC BY 4.0) · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -69,11 +71,12 @@
 <section class="man" id="m2a">
   <div class="top"><span class="so">2/6 · Cường độ dòng điện</span><span>phút 3–8</span><span class="tap">tr.1 · ô 1·4 · dòng 1–4</span></div>
   <div class="giua">
-    <p>Dòng điện: dòng chuyển dời <b class="o">có hướng</b> của các <b class="o">điện tích</b>. Trong kim loại: <b class="o">electron tự do</b>.</p>
-    <p>$I$ đặc trưng cho tác dụng <b class="o">mạnh, yếu</b> của dòng điện.</p>
-    <div class="fx">$I=\dfrac{\Delta q}{\Delta t}$</div>
-    <p>$\Delta q$: điện lượng qua <b class="o">tiết diện thẳng</b> của dây trong thời gian $\Delta t$. <span class="nho">(mặt cắt ngang dây: như đếm người qua một cửa)</span></p>
-    <p>Đơn vị: $\Delta q$ (C), $\Delta t$ (s), $I$ (A, ampe) · $1$ A $=1$ <b class="o">C/s</b></p>
+    <p class="kw">🔑 Điện lượng qua <span class="o">tiết diện</span> · chia thời gian</p>
+    <p>Dòng chuyển dời <b class="o">có hướng</b> của các <b class="o">điện tích</b> · kim loại: <b class="o">electron tự do</b>.</p>
+    <p>$I$ đặc trưng cho tác dụng <b class="o">mạnh, yếu</b>.</p>
+    <div class="fx"><p class="ten">Cường độ dòng điện</p>$I=\dfrac{\Delta q}{\Delta t}$</div>
+    <p class="nho">$\Delta q$ (C): điện lượng qua <b class="o">tiết diện thẳng</b> (mặt cắt ngang dây) trong $\Delta t$ (s).</p>
+    <p>Đơn vị: $1$ A $=1$ <b class="o">C/s</b></p>
   </div>
 </section>
 
@@ -177,9 +180,10 @@
 <section class="man" id="m3e">
   <div class="top"><span class="so">3/6 · Rút ra</span><span>phút 8–16</span><span class="tap">tr.2 · ô 2·3 · Rút ra</span></div>
   <div class="hai">
-    <div class="fig f3 rong"><!--FIG2--></div>
+    <div class="fig f3 rong"><!--HINH2--></div>
     <div class="ben">
-      <p>Dòng không đổi: $\Delta q$ tỉ lệ <b class="o">thuận</b> với $\Delta t$.</p>
+      <p class="kw">🔑 Dòng không đổi · điện lượng tỉ lệ thời gian</p>
+      <p>$\Delta q$ tỉ lệ <b class="o">thuận</b> với $\Delta t$.</p>
       <p>Độ dốc đồ thị là <b class="o">$I$</b>.</p>
       <p class="nho">$90$ C/phút $=\dfrac{90\ \text{C}}{60\ \text{s}}=1{,}50$ A</p>
     </div>
@@ -207,9 +211,10 @@
 <!-- ================= 4. Chiều dòng điện ================= -->
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Chiều dòng điện</span><span>phút 16–20</span><span class="tap">tr.3 · ô 3·1 · dòng 1–2</span></div>
-  <p>Chiều quy ước: chiều chuyển động của hạt mang điện <b class="o">dương</b>; từ cực <b class="o">+</b> qua mạch ngoài về cực <b class="o">−</b>.</p>
-  <div class="fig f4"><!--FIG1--></div>
-  <p>Kim loại: electron trôi <b class="o">ngược</b> chiều dòng điện. <span class="nho">PhET: Điện tử ↔ Quy ước</span></p>
+  <p class="kw">🔑 <span class="o">Dương</span> qua mạch ngoài về <span class="o">âm</span> · electron <span class="o">ngược lại</span></p>
+  <p>Chiều quy ước: chiều chuyển động của hạt mang điện <b class="o">dương</b>.</p>
+  <div class="fig f4"><!--HINH1--></div>
+  <p class="nho">Kim loại: ion dương chỉ dao động quanh nút mạng · PhET: Điện tử ↔ Quy ước</p>
 </section>
 
 <section class="man" id="m4b">
@@ -234,10 +239,11 @@
 <section class="man" id="m4c">
   <div class="top"><span class="so">4/6 · Giơ tay</span><span>phút 16–20</span><span class="tap">tr.3 · ô 3·1 · dòng cuối</span></div>
   <div class="giua">
-    <p class="hoi">Dòng không đổi ☐ luôn ☐ không luôn là dòng một chiều.</p>
+    <div class="bay"><p class="nhan">Bẫy 2: "Một chiều thì là không đổi"</p><p class="hoi">Dòng không đổi ☐ luôn ☐ không luôn là dòng một chiều.</p></div>
     <p class="hoi">Dòng một chiều ☐ luôn ☐ không luôn là dòng không đổi.</p>
     <button class="mo" data-mo="k4c">Mở</button>
     <div class="an" id="k4c" hidden>
+      <p class="kw">🔑 Không đổi = chiều không đổi + cường độ không đổi</p>
       <p>Không đổi → <b>luôn</b> là một chiều. Một chiều → <b>không luôn</b> là không đổi.</p>
       <p class="nho">Ví dụ: dòng nạp ắc quy sau chỉnh lưu: chiều giữ nguyên, cường độ nhấp nhô.</p>
     </div>
@@ -247,14 +253,15 @@
 <!-- ================= 5. Hạt tải điện ================= -->
 <section class="man" id="m5a">
   <div class="top"><span class="so">5/6 · Hạt tải điện</span><span>phút 20–27</span><span class="tap">tr.3 · ô 3·2</span></div>
-  <p class="nho">Dây tiết diện $S$, mật độ hạt tải $n$ (hạt/m³), mỗi hạt điện tích $e$, trôi tốc độ $v$. Trong $\Delta t$ mỗi hạt đi $v\Delta t$.</p>
+  <p class="kw">🔑 Nhiều hạt · trôi nhanh · tiết diện to</p>
+  <p class="nho">$n$: số hạt tải/m³ · $e$: điện tích mỗi hạt · trong $\Delta t$ mỗi hạt đi $v\Delta t$</p>
   <div class="hai">
     <div class="fig f6"><!--TAP:hinhTru--></div>
     <div class="ben">
       <div class="nut"><button class="mo" data-mo="s1">Mở: N</button><button class="mo" data-mo="s2">Mở: Δq</button><button class="mo" data-mo="s3">Mở: I</button></div>
-      <div class="an" id="s1" hidden><p>Số hạt trong trụ: $N=nSv\Delta t$</p></div>
+      <div class="an" id="s1" hidden><p>Trong trụ: $N=nSv\Delta t$</p></div>
       <div class="an" id="s2" hidden><p>$\Delta q=Ne=nSv\Delta t\,e$</p></div>
-      <div class="an" id="s3" hidden><div class="fx">$I=Snve$</div><p class="nho">Đông – Nhanh – To: $n$, $v$, $S$ lớn thì $I$ lớn. Mật độ dòng điện:</p><p>$j=I/S=$ <b class="o">$nve$</b> · <b class="o">A/m²</b></p></div>
+      <div class="an" id="s3" hidden><div class="fx"><p class="ten">Cường độ dòng điện theo hạt tải</p>$I=Snve$</div><p>$j=I/S=$ <b class="o">$nve$</b> · <b class="o">A/m²</b> <span class="nho">(mật độ dòng điện)</span></p></div>
     </div>
   </div>
 </section>
@@ -262,15 +269,15 @@
 <section class="man" id="m5b">
   <div class="top"><span class="so">5/6 · Bẫy 1</span><span>phút 20–27</span><span class="tap">tr.3 · ô 3·2 · dòng cuối → tr.4 · ô 4·1</span></div>
   <div class="giua">
-    <p class="hoi">Dòng trong cùng một dây đồng tăng từ $1$ A lên $2$ A. Điều gì đã thay đổi?</p>
-    <ol class="opt lo">
-      <li><b>A.</b> Mật độ electron $n$ tăng gấp đôi</li>
-      <li><b>B.</b> Cả $n$ và $v$ đều tăng $\sqrt2$ lần</li>
-      <li><b>C.</b> Điện tích của mỗi electron tăng gấp đôi</li>
-      <li data-dung><b>D.</b> Tốc độ trôi $v$ tăng gấp đôi, $n$ giữ nguyên</li>
+    <div class="bay"><p class="nhan">Bẫy 1: "Dòng mạnh là electron chạy như ánh sáng"</p><p class="hoi">Dòng trong cùng một dây đồng tăng từ $1$ A lên $2$ A. Điều gì đã thay đổi?</p></div>
+    <ol class="opt lo hai-cot">
+      <li><b>A.</b> Mật độ $n$ tăng gấp đôi</li>
+      <li><b>B.</b> Cả $n$, $v$ tăng $\sqrt2$ lần</li>
+      <li><b>C.</b> Điện tích mỗi electron gấp đôi</li>
+      <li data-dung><b>D.</b> $v$ gấp đôi, $n$ giữ nguyên</li>
     </ol>
     <button class="mo" data-mo="a5">Mở đáp án</button>
-    <div class="an" id="a5" hidden><p><b>D.</b> Tăng $I$ trong cùng một dây là tăng <b class="o">$v$</b>, không phải tăng <b class="o">$n$</b>.</p></div>
+    <div class="an" id="a5" hidden><p class="kw">🔑 Electron trôi chậm · điện trường lan nhanh</p><p><b>D.</b> Cùng một dây: tăng <b class="o">$v$</b>, không tăng <b class="o">$n$</b>.</p></div>
   </div>
 </section>
 
@@ -321,7 +328,7 @@
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1217 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 22</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.1</b> ô 1·3 dòng "điều em hiểu sai" (nếu chưa viết xong)</li>
