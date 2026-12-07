@@ -1,0 +1,410 @@
+[
+ {
+  "id": 5900,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu B và C bị tráo: chia đôi $2f_1$ cho ra $f_1$ (C), không phải $\\frac{f_1}{2}$.",
+  "moi": {
+   "distractorNotes": {
+    "A": "Dừng ở tần số dao động, quên động năng biến thiên với tần số gấp đôi.",
+    "B": "Đảo quan hệ (chia đôi) và còn lấy nhầm tần số dao động là $f_1$.",
+    "C": "Chia đôi tần số dao động $2f_1$ thay vì nhân đôi."
+   }
+  }
+ },
+ {
+  "id": 5902,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 2/9 W và 7/9 W không ứng lỗi nào (lời giải tự nhận \"không khớp\"); thay bằng 1/3 W và 2/3 W (quên bình phương tỉ số li độ).",
+  "moi": {
+   "options": [
+    "$\\dfrac{5}{9}W.$",
+    "$\\dfrac{4}{9}W.$",
+    "$\\dfrac{1}{3}W.$",
+    "$\\dfrac{2}{3}W.$"
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Thế năng tỉ lệ với $x^2$: $W_t=\\dfrac{x^2}{A^2}W$.</p><p class=\"text-base leading-relaxed my-2\">Với $x=\\dfrac{2}{3}A$: $W_t=\\dfrac{4}{9}W$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_đ=W-W_t=\\dfrac{5}{9}W$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{4}{9}W$ là thế năng tại vị trí đó; $\\dfrac{2}{3}W$ là thế năng khi quên bình phương tỉ số $\\dfrac{x}{A}$, còn $\\dfrac{1}{3}W$ là động năng tính theo cùng lỗi đó ($W-\\dfrac{2}{3}W$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy thế năng $\\dfrac{4}{9}W$, quên trừ khỏi cơ năng.",
+    "C": "Quên bình phương tỉ số li độ: $W_đ=\\left(1-\\dfrac{2}{3}\\right)W$.",
+    "D": "Quên bình phương tỉ số li độ và lấy luôn thế năng $\\dfrac{2}{3}W$."
+   }
+  }
+ },
+ {
+  "id": 5903,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 4, 3, 2 chỉ được giải thích bằng \"tỉ số khác\", không ứng lỗi tính cụ thể; thay bằng 0 (quên ½ khi tính A), 3 (bỏ √2), 0,41 (quên bình phương).",
+  "moi": {
+   "options": [
+    "0,41.",
+    "1.",
+    "3.",
+    "0."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ cơ năng tìm biên độ: $W=\\dfrac{1}{2}m\\omega^2A^2$ với $\\omega=\\dfrac{2\\pi}{T}=10\\pi$ rad/s, $\\omega^2=1000$ rad²/s².</p><p class=\"text-base leading-relaxed my-2\">$A=\\sqrt{\\dfrac{2W}{m\\omega^2}}=\\sqrt{\\dfrac{2\\cdot0{,}18}{0{,}1\\cdot1000}}=0{,}06$ m $=6$ cm.</p><p class=\"text-base leading-relaxed my-2\">Tại $x=3\\sqrt2$ cm: $\\dfrac{W_t}{W}=\\dfrac{x^2}{A^2}=\\dfrac{18}{36}=\\dfrac{1}{2}$, nên $W_đ=W_t$ và tỉ số $\\dfrac{W_đ}{W_t}=1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0 là quên hệ số $\\dfrac{1}{2}$ khi tính $A$ (được $A=3\\sqrt2$ cm, coi vật ở biên); 3 là bỏ sót $\\sqrt2$, tính với $x=3$ cm; 0,41 là quên bình phương, lấy $\\dfrac{W_t}{W}=\\dfrac{x}{A}=\\dfrac{1}{\\sqrt2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên bình phương: lấy $\\dfrac{W_t}{W}=\\dfrac{x}{A}$, được $\\sqrt2-1\\approx0{,}41$.",
+    "C": "Bỏ sót $\\sqrt2$, tính với $x=3$ cm $=\\dfrac{A}{2}$.",
+    "D": "Quên hệ số $\\dfrac{1}{2}$ khi tính $A$, được $A=3\\sqrt2$ cm nên coi vật ở biên."
+   }
+  }
+ },
+ {
+  "id": 5905,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu $10^{-3}$ J và $5.10^{-3}$ J không ứng lỗi nào, 0,02 J giải thích gượng; viết dấu chấm nhân \"5.10\".",
+  "moi": {
+   "options": [
+    "0,04 J.",
+    "0,08 J.",
+    "1 J.",
+    "400 J."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Mốc thế năng tại vị trí cân bằng nên thế năng cực đại đạt ở biên và bằng cơ năng: $W_{t\\max}=\\dfrac{1}{2}kA^2$.</p><p class=\"text-base leading-relaxed my-2\">$W_{t\\max}=\\dfrac{1}{2}\\cdot50\\cdot0{,}04^2=0{,}04$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,08 J là quên hệ số $\\dfrac{1}{2}$; 1 J là quên bình phương biên độ ($\\dfrac{1}{2}\\cdot50\\cdot0{,}04$); 400 J là không đổi 4 cm sang mét ($\\dfrac{1}{2}\\cdot50\\cdot4^2$).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên hệ số $\\dfrac{1}{2}$ trong $\\dfrac{1}{2}kA^2$.",
+    "C": "Quên bình phương biên độ: $\\dfrac{1}{2}kA$.",
+    "D": "Không đổi biên độ 4 cm sang mét."
+   }
+  }
+ },
+ {
+  "id": 5907,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đã xem hình: nhãn bị tráo (đường \"E_d\" lõm lên, \"E_t\" lõm xuống), hai đường không chạm 0 đúng chỗ và không cùng cực đại — hình mâu thuẫn với khoá a) Sai, d) Sai; cần vẽ lại."
+ },
+ {
+  "id": 5908,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B8"
+  ],
+  "ly_do": "Đề là câu mệnh lệnh \"Mô tả…\" chứ không phải bối cảnh; ý d \"đi qua hai vị trí A và B\" tối nghĩa, nên nói rõ đi từ A đến B.",
+  "moi": {
+   "question": "<p>Một con lắc đơn dao động điều hoà; quả cầu đi từ vị trí biên $A$, qua vị trí cân bằng $O$, sang vị trí biên $B$.</p>",
+   "statements": [
+    {
+     "text": "Tại vị trí $A$ thế năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": true
+    },
+    {
+     "text": "Tại vị trí $B$ động năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Tại vị trí cân bằng $O$ thế năng của con lắc đơn đạt giá trị cực đại.",
+     "answer": false
+    },
+    {
+     "text": "Thời gian quả cầu đi từ vị trí $A$ đến vị trí $B$ bằng một nửa chu kì dao động.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 5909,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đã xem hình: đồ thị Wt(t) có các đỉnh nhọn và đáy không chạm 0, không phải dạng cos²; không có vạch T/4, T/2 nên hình trái với lời giải \"giảm về 0 tại T/4\"; cần vẽ lại."
+ },
+ {
+  "id": 5910,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Đã xem hình: các vòm Wđ(t) nhọn tại 0 (dạng |sin| chứ không phải sin²), vòm cuối thấp hơn, không có vạch thời gian T/4…; hình cần vẽ lại trước khi dùng."
+ },
+ {
+  "id": 5911,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình: đường Et có đáy không chạm 0 và đỉnh nhọn, Et + Eđ không bằng hằng số; lời giải ý d còn ghi \"đã sửa lại nhận định d\" (ghi chú biên tập lọt vào). Cần vẽ lại hình và rà lời giải."
+ },
+ {
+  "id": 5913,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đã xem hình: nhãn \"80\" chồng lên nhãn trục \"E_d (mJ)\" ở góc, đỉnh parabol không ứng vạch 80; đề phải ghi bằng chữ các số liệu thay cho hình. Cần vẽ lại hình."
+ },
+ {
+  "id": 5915,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B8",
+   "B11"
+  ],
+  "ly_do": "Đã xem hình: đồ thị Eđ(t) không xuống 0, không có vạch t = 1/6 s, các nhãn 0,02 và 0,015 không ứng với điểm nào trên đường; hình mâu thuẫn dữ kiện, cần vẽ lại."
+ },
+ {
+  "id": 5923,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước từ Wt = 2Wđ ra v_max = v√3; đề có đơn vị và làm tròn, lời giải đủ bước."
+ },
+ {
+  "id": 5925,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B10"
+  ],
+  "ly_do": "Đề viết \"vật nhỏ có độ cứng 20 N/m\" (độ cứng là của lò xo), chưa ghi yêu cầu làm tròn; đáp số 0,03 J giữ nguyên.",
+  "moi": {
+   "question": "<p>Một con lắc lò xo có lò xo độ cứng 20 N/m dao động điều hoà với chu kì 2 s. Tại thời điểm pha dao động là $\\dfrac{\\pi}{2}$ thì vận tốc của vật là $-20\\sqrt3$ cm/s. Lấy $\\pi^2=10$. Khi vật đi qua vị trí có li độ $3\\pi$ cm thì động năng của con lắc là bao nhiêu J (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 5930,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước f′ = 2f từ phương trình; đáp số nguyên, đề có đơn vị."
+ },
+ {
+  "id": 5931,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước α = α₀/2 khi Wđ = 3Wt; đáp số gọn, đơn vị độ."
+ },
+ {
+  "id": 5933,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bảo toàn cơ năng con lắc đơn hai bước, cos α = 0,5 cho 60°; số liệu khớp (α₀ = 90°)."
+ },
+ {
+  "id": 5934,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính v_max rồi chia √2; tính lại 0,4962/√2 = 0,351 khớp 0,35, đề có đơn vị và làm tròn."
+ },
+ {
+  "id": 5935,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "T_min = mg cos α₀ ở biên suy được từ định luật II Newton; tính lại tỉ số 0,366/0,134 = 2,73 khớp."
+ },
+ {
+  "id": 5937,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B12"
+  ],
+  "ly_do": "Đề nhắc \"Đồ thị … cho thấy\" nhưng không có đồ thị; dữ kiện đã đủ bằng chữ nên bỏ cụm này.",
+  "moi": {
+   "question": "<p>Một con lắc lò xo dao động điều hoà. Khoảng thời gian giữa hai lần liên tiếp động năng bằng thế năng là 0,2 s. Chu kì dao động của con lắc là bao nhiêu giây?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng bằng thế năng tại $x=\\pm\\dfrac{A}{\\sqrt2}$; trong một chu kì vật qua bốn vị trí này cách đều nhau, nên hai lần liên tiếp cách nhau $\\Delta t=\\dfrac{T}{4}$.</p><p class=\"text-base leading-relaxed my-2\">$T=4\\Delta t=4\\cdot0{,}2=0{,}8$ s.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,8 s.</p>"
+  }
+ },
+ {
+  "id": 684037,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (v_max = 0,40 m/s); nhiễu 4,39 J không ra từ phép tính nào, thay bằng 0,32 J (quên hệ số ½).",
+  "moi": {
+   "options": [
+    "0,32 J.",
+    "0,40 J.",
+    "0,16 J.",
+    "0,04 J."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng cực đại khi vật qua vị trí cân bằng, lúc tốc độ cực đại: $W_{đ\\max}=\\dfrac{1}{2}mv_{\\max}^2$.</p><p class=\"text-base leading-relaxed my-2\">Đỉnh đồ thị $v-t$ ở 0,40 m/s nên $v_{\\max}=0{,}40$ m/s.</p><p class=\"text-base leading-relaxed my-2\">$W_{đ\\max}=\\dfrac{1}{2}\\cdot2\\cdot0{,}40^2=0{,}16$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 0,32 J là quên hệ số $\\dfrac{1}{2}$; 0,40 J là quên bình phương $v$; 0,04 J là đọc nhầm vạch 0,20 m/s thay cho đỉnh 0,40 m/s.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Quên hệ số $\\dfrac{1}{2}$ trong $\\dfrac{1}{2}mv^2$.",
+    "B": "Quên bình phương tốc độ: $\\dfrac{1}{2}\\cdot2\\cdot0{,}40$.",
+    "D": "Đọc nhầm vạch 0,20 m/s thay cho đỉnh đồ thị 0,40 m/s."
+   }
+  }
+ },
+ {
+  "id": 684041,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải đặt \"Chọn C.\" giữa bài rồi mới nêu các \"sai vì\"; dòng chốt phải ở cuối.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Động năng $W_đ=\\dfrac{1}{2}mv^2$; với $x=A\\cos(\\omega t+\\varphi_0)$ thì $v^2=\\omega^2(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_đ=\\dfrac{1}{2}m\\omega^2(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A là $\\dfrac{1}{2}m\\omega^2x^2$, tức thế năng; B nhầm $(A-x)^2$ với $A^2-x^2$; D thiếu khối lượng $m$ và $\\omega$ chỉ bậc một nên không có đơn vị năng lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 684050,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đã xem hình: cùng đồ thị parabol lõm xuống hỏi Y là đại lượng nào như câu sau; trùng ý, giữ #1163088 (lời giải đầy đủ, phương án có cơ năng)."
+ },
+ {
+  "id": 684924,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Cùng câu hỏi biểu thức thế năng ½kx² của con lắc lò xo; trùng ý, giữ #5890."
+ },
+ {
+  "id": 1151165,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương án dính chữ \"Niu-tơn(N)\", \"Jun(J)\", viết hoa tên đơn vị; chỉnh cách viết, giữ nội dung.",
+  "moi": {
+   "options": [
+    "niutơn (N).",
+    "jun (J).",
+    "mét trên giây bình phương (m/s$^2$).",
+    "kilôgam (kg)."
+   ],
+   "answer": 1
+  }
+ },
+ {
+  "id": 1152555,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (W = 80 mJ, A = 4 cm, Wđ(2) = 60 mJ); nhiễu 10 mJ không ứng lỗi đọc hay tính nào, thay bằng 80 mJ (lấy cơ năng).",
+  "moi": {
+   "question": "Hình bên là đồ thị mô tả sự biến đổi của động năng theo li độ của một vật dao động điều hòa. Thế năng của vật khi đi qua li độ $x=2$ cm là<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215815958-hinh-1.png\" alt=\"Hình 1\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "options": [
+    "40 mJ.",
+    "20 mJ.",
+    "60 mJ.",
+    "80 mJ."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $W_đ(x)$: $W_đ$ cực đại tại $x=0$ bằng cơ năng $W=80$ mJ, bằng 0 tại biên $x=\\pm4$ cm nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$W_t=W\\dfrac{x^2}{A^2}=80\\cdot\\dfrac{2^2}{4^2}=20$ mJ (kiểm lại: đồ thị cho $W_đ=60$ mJ tại $x=2$ cm, $20+60=80$ mJ).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 60 mJ là động năng đọc trên đường cong; 40 mJ là coi $W_t$ tỉ lệ với $x$ ($80\\cdot\\dfrac{2}{4}$); 80 mJ là cơ năng (giá trị đỉnh), không phải thế năng tại $x=2$ cm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Coi thế năng tỉ lệ với $x$ thay vì $x^2$.",
+    "C": "Đọc động năng trên đồ thị rồi coi là thế năng.",
+    "D": "Lấy giá trị đỉnh đồ thị (cơ năng) làm thế năng tại x = 2 cm."
+   }
+  }
+ },
+ {
+  "id": 1152560,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án dùng dấu trừ Unicode \"−A\" và thừa khoảng trắng trước dấu chấm; lời giải dài, chốt hai lần (\"Đáp án đúng là B\" và \"Chọn B\").",
+  "moi": {
+   "options": [
+    "$x=-A$.",
+    "$x=0$.",
+    "$x=\\dfrac{\\sqrt2}{2}A$.",
+    "$x=+A$."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cơ năng bảo toàn: $W_đ=W-W_t=\\dfrac{1}{2}k(A^2-x^2)$.</p><p class=\"text-base leading-relaxed my-2\">$W_đ$ lớn nhất khi $x^2$ nhỏ nhất, tức $x=0$ (vị trí cân bằng).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: tại $x=\\pm A$ (biên) động năng bằng 0; tại $x=\\dfrac{\\sqrt2}{2}A$ động năng chỉ bằng một nửa cơ năng.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1152567,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề viết chữ trơn \"m = 100g\", \"x = 4cos2t cm\", phương án dính số với đơn vị \"0,32mJ\"; nhiễu đã là lỗi đổi đơn vị thật nên chỉ sửa cách viết.",
+  "moi": {
+   "question": "Một chất điểm có khối lượng $m=100$ g, dao động điều hòa dọc theo trục Ox với phương trình $x=4\\cos(2t)$ (cm). Động năng cực đại của chất điểm bằng",
+   "options": [
+    "0,32 mJ.",
+    "3,2 J.",
+    "3200 J.",
+    "0,32 J."
+   ],
+   "answer": 0
+  }
+ },
+ {
+  "id": 1152579,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B10"
+  ],
+  "ly_do": "Đề viết \"9/16\", \"$0,5 s$\" (đơn vị và dấu phẩy trong công thức), \"lấy đến phần mười\"; tính lại Δφ = π/2 → T = 2 s, Δt = 2,214/π = 0,70 s khớp 0,7.",
+  "moi": {
+   "question": "Một vật dao động điều hòa. Tại thời điểm $t$ vật có động năng bằng $\\dfrac{9}{16}$ thế năng và động năng đang giảm; sau đó 0,5 s, động năng lại gấp $\\dfrac{16}{9}$ lần thế năng. Kể từ thời điểm $t$, sau khoảng thời gian ngắn nhất bằng bao nhiêu giây thì động năng của vật đạt giá trị cực đại (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 1152862,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đã xem hình (W = 120 mJ, A = 4 cm); nhiễu 90 J, 120 J chỉ đổi đơn vị vô lí, thay bằng 67,5 mJ (lấy thế năng) và 30 mJ (dùng x/A).",
+  "moi": {
+   "options": [
+    "90 mJ.",
+    "67,5 mJ.",
+    "52,5 mJ.",
+    "30 mJ."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đọc Hình 2: $W_t$ và $W_đ$ cùng cực đại 120 mJ nên $W=120$ mJ; đồ thị chạm trục tại $x=\\pm4$ cm nên $A=4$ cm.</p><p class=\"text-base leading-relaxed my-2\">$W_t=W\\dfrac{x^2}{A^2}=120\\cdot\\dfrac{3^2}{4^2}=67{,}5$ mJ.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow W_đ=W-W_t=120-67{,}5=52{,}5$ mJ.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: 67,5 mJ là thế năng tại $x=3$ cm; 90 mJ là thế năng tính với $\\dfrac{x}{A}$ thay cho $\\dfrac{x^2}{A^2}$; 30 mJ là động năng tính theo cùng lỗi đó ($120-90$).</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tính thế năng với $\\dfrac{x}{A}$ thay cho $\\dfrac{x^2}{A^2}$ rồi coi là động năng.",
+    "B": "Lấy thế năng tại x = 3 cm, quên trừ khỏi cơ năng.",
+    "D": "Dùng $\\dfrac{x}{A}$ thay cho $\\dfrac{x^2}{A^2}$: $120-90=30$ mJ."
+   }
+  }
+ },
+ {
+  "id": 1152863,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3"
+  ],
+  "ly_do": "Đã xem hình (Wt = 8 mJ tại x = ±4 cm); đề còn nhãn mức độ \"(TH)\" ở đầu câu.",
+  "moi": {
+   "question": "Hình vẽ bên dưới mô tả sự phụ thuộc của thế năng theo li độ của một con lắc lò xo. Tại vị trí vật có li độ 4 cm thì thế năng của vật bằng<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/117/1791215821615-hinh-3.jpg\" alt=\"Hình 3\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+  }
+ }
+]
