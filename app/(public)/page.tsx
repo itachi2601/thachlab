@@ -13,6 +13,7 @@ import { getPhysicsAroundPosts } from "@/lib/blog";
 import { rotatePhysicsAround, vietnamDayIndex } from "@/lib/physics-around";
 import HomeScreen from "@/components/home/HomeScreen";
 import AdminHomeToday from "@/components/home/AdminHomeToday";
+import DaiLeHoi from "@/components/home/DaiLeHoi";
 
 const PINNED_AROUND_SLUG = "vi-sao-van-dong-vien-xoay-nhanh-hon-khi-thu-tay";
 
@@ -47,6 +48,8 @@ export default function Home() {
           <HomeScreen id="vat-ly-quanh-ta">
             <div className="bg-bg px-6 pt-4 lg:px-12 lg:py-8">
               <div className="mx-auto max-w-6xl">
+                {/* Dải lễ hội theo mùa (lib/mua-le.ts) — chỉ hiện trong dịp lễ, tính ngày ở trình duyệt. */}
+                <DaiLeHoi />
                 <PhysicsPostRibbon posts={ribbonPosts} label="Vật lý quanh ta" total={around.length} />
               </div>
             </div>
