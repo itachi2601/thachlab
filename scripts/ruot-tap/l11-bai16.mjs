@@ -69,10 +69,10 @@ ${H.sieuThi()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Nhiễm điện và thuyết electron', '1·4')}
+<div class="kw">Thừa electron: ${f(16)} · Thiếu electron: ${f(16)} · ${nw(`${m('|q|=')} ${f(12)}`)}</div>
 <div class="card" style="padding:1.2mm 3mm">
 <div>Vật nhiễm điện: ${f(25)} hoặc đẩy vật khác, hoặc phóng ${f(25)}.</div>
 <div>Nguyên tử bình thường trung hoà: tổng điện tích ${f(14)}. Electron nhẹ, linh động, dễ ${f(25)}.</div>
-<div>Thừa electron: vật ${f(16)} · thiếu electron: vật ${f(16)} · ${nw(`${m('|q|=')} ${f(12)}`)}</div>
 <div>Điện tích luôn là bội của điện tích nguyên tố ${eC} (cho sẵn).</div>
 <div style="margin-top:.6mm"><b>Ví dụ:</b> thanh thuỷ tinh cọ lụa tích điện ${nC('+13')}. Bao nhiêu electron đã rời thanh? Lụa nhiễm điện gì?</div>${lines(2)}</div>
 <table>
@@ -85,10 +85,10 @@ ${foot(1)}</section>`;
 const p2 = `<section class="page">
 ${head('BẢO TOÀN ĐIỆN TÍCH · ĐỊNH LUẬT COULOMB')}
 ${h3(1, 'Bảo toàn điện tích', '2·1')}
+<div class="kw">Hệ cô lập · tổng ${f(16)} điện tích ${f(20)}</div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>Hệ cô lập: hệ không ${f(40)} với bên ngoài.</div>
-<div>Trong hệ cô lập, tổng ${f(16)} điện tích ${f(20)} (cộng giữ nguyên dấu + và −).</div>
-<div>${m('n')} quả cầu giống hệt chạm nhau rồi tách ra: ${m("q'=")} <span class="fill" style="min-width:30mm;height:10mm"></span></div>
+<div>Hệ cô lập: hệ không ${f(40)} với bên ngoài. Tổng đại số: cộng giữ nguyên dấu + và −.</div>
+<div class="fx" style="margin:1.6mm 0 .2mm;display:flex;align-items:flex-end;gap:4mm"><div class="ten" style="align-self:center">Chạm nhau rồi tách ra<br>(${m('n')} quả cầu giống hệt)</div><div>${m("q'=")} <span class="fill" style="min-width:30mm;height:10mm"></span></div></div>
 </div>
 ${h3(2, 'Thí nghiệm: thước nhựa, giấy vụn, lon nhôm', '2·2')}
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
@@ -97,10 +97,10 @@ ${h3(2, 'Thí nghiệm: thước nhựa, giấy vụn, lon nhôm', '2·2')}
 <div><b>Rút ra:</b> thước nhiễm điện do ${f(18)}. Lon nhiễm điện do ${f(18)}: đầu gần thước nhiễm điện ${f(14)} dấu, đầu xa nhiễm điện ${f(14)} dấu; lực lên hai đầu ${f(14)} nhau nên lon ${f(22)}.</div></div>
 ${H.lonNhom()}</div>
 ${h3(3, 'II.2 · Định luật Coulomb', '2·3')}
+<div class="kw">Phương ${f(32)} · Tỉ lệ tích ${f(16)} · Nghịch bình phương ${f(10)}</div>
 <div class="card fig-side" style="${fs(44)};padding:1.2mm 3mm"><div>
 <div>Điện tích điểm: vật tích điện rất ${f(14)} so với khoảng cách đang xét.</div>
-<div>Lực có phương ${f(40)}; độ lớn tỉ lệ thuận với ${f(16)}, tỉ lệ nghịch với ${f(16)}.</div>
-<div style="margin:1mm 0;min-height:12mm;display:flex;align-items:flex-end;gap:3mm">${m('F=')} <span class="fill" style="min-width:30mm;height:11mm"></span> <span>với ${kC}</span></div>
+<div class="fx" style="margin:1.6mm 0 .6mm;display:flex;align-items:flex-end;gap:3mm"><div class="ten" style="align-self:center;flex:none;width:17mm">Định luật Coulomb</div>${m('F=')} <span class="fill" style="min-width:26mm;height:11mm"></span> <span style="white-space:nowrap">với ${kC}</span></div>
 <div>${eps}: hằng số ${f(18)}, ${nw(`${m('\\varepsilon\\ge')} ${f(8)}`)}; chân không ${nw(m('\\varepsilon=1'))}, không khí ${nw(m('\\varepsilon\\approx1'))}</div>
 <div>Trong điện môi (dầu, thuỷ tinh, nước nguyên chất) lực ${f(14)} ${eps} lần.</div>
 <div>Chỉ đúng cho điện tích điểm hoặc quả cầu tích điện đều (coi điện tích đặt ở ${f(12)}).</div></div>
@@ -121,20 +121,21 @@ ${h3(1, 'II.3 · Thí nghiệm đo: cân điện tử “cân” lực điện',
 <div style="margin-top:.6mm"><b>Rút ra:</b> tích ${m('Fr^2')} ${f(25)} nên ${m('F')} tỉ lệ nghịch với ${f(12)}.</div></div>
 ${H.canDien()}</div>
 ${h3(2, 'II.4 · Tổng hợp lực điện', '3·2')}
+<div class="kw">Vẽ từng lực · Cộng vectơ · Hình bình hành</div>
 <div class="fig-side" style="${fs(44)}"><div>
 <div>${q0} chịu lực của nhiều điện tích: ${m('\\vec F=')} ${f(30)}.</div>
 <table style="margin-top:.6mm"><tr><th style="width:44mm">Hai lực</th><th>Hợp lực</th></tr>
-<tr><td>Cùng chiều</td><td></td></tr><tr><td>Ngược chiều</td><td></td></tr><tr><td style="height:9mm">Vuông góc</td><td></td></tr>
-<tr><td style="height:9mm">Góc ${al} bất kì (chung gốc tại ${q0})</td><td></td></tr><tr><td style="height:9mm">${m('F_1=F_2')}, góc ${al}</td><td></td></tr></table>
-<div style="margin-top:.6mm">Cùng hút/cùng đẩy: ${nw(`${al} = ${f(16)}`)} · một hút, một đẩy: ${nw(`${al} = ${f(24)}`)}</div></div>
+<tr><td>Cùng chiều</td><td></td></tr><tr><td>Ngược chiều</td><td></td></tr><tr><td style="height:8.4mm">Vuông góc</td><td></td></tr>
+<tr><td style="height:8.4mm">Góc ${al} bất kì (chung gốc tại ${q0})</td><td></td></tr><tr><td style="height:8.4mm">${m('F_1=F_2')}, góc ${al}</td><td></td></tr></table>
+<div style="margin-top:.6mm">Cùng hút/cùng đẩy: ${nw(`${al} = ${f(14)}`)} · một hút, một đẩy: ${nw(`${al} = ${f(20)}`)}</div></div>
 ${H.tongHop()}</div>
 ${h3(3, 'II.5 · Cân bằng của điện tích chịu nhiều lực', '3·3')}
+<div class="kw">Hợp lực bằng ${f(8)} · Cùng ${f(14)} · Ngược ${f(14)} · Bằng ${f(14)}</div>
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
-<div>${q0} đứng yên khi ${m('\\vec F_{10}+\\vec F_{20}=')} ${f(10)}: hai lực cùng ${f(14)}, ngược ${f(14)}, bằng ${f(14)}.</div>
 <div>C nằm trên ${f(25)}, gần điện tích có độ lớn ${f(14)}.</div>
 <div>Cùng dấu: C ở ${f(18)} đoạn AB, ${nw(`${m('r_1+r_2=')} ${f(10)}`)}</div>
 <div>Trái dấu: C ở ${f(18)} đoạn AB, ${nw(`${m('|r_1-r_2|=')} ${f(10)}`)}</div>
-<div>${m('\\dfrac{r_1}{r_2}=')} <span class="fill" style="min-width:20mm;height:10mm"></span>; kết quả ${f(16)} phụ thuộc dấu và độ lớn của ${q0}.</div></div>
+<div>${m('\\dfrac{r_1}{r_2}=')} <span class="fill" style="min-width:18mm;height:10mm"></span>; kết quả ${f(12)} phụ thuộc dấu và độ lớn của ${q0}.</div></div>
 ${H.canBang()}</div>
 ${h3(4, 'Làm nhanh', '3·4')}
 ${box(cau(`${m('AB=8')} cm, ${m('q_1=+9\\ \\mu\\mathrm C')} tại A, ${m('q_2=+1\\ \\mu\\mathrm C')} tại B. Tìm ${m('CA')}, ${m('CB')} để ${q0} cân bằng.`, 1))}
@@ -143,7 +144,8 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BA CÁI BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card fig-side" style="${fs(40)};padding:1mm 3mm"><div>
+<div class="bay fig-side" style="${fs(40)}"><div>
+<div class="nhan">Bẫy: ba lỗi hay sập</div>
 <div class="trap">${ck}<span><b>“Quên đổi đơn vị, quên bình phương.”</b> Đổi SI trước ${nw('('+m('\\mu\\mathrm C\\to10^{-6}\\ \\mathrm C')+'')}, ${nw(m('\\mathrm{nC}\\to10^{-9}\\ \\mathrm C'))}, ${nw(m('\\mathrm{cm}\\to\\mathrm m'))}), bình phương ${m('r')} sau: ${nw(m('r=5\\ \\mathrm{cm}=0{,}05\\ \\mathrm m'))}, ${nw(m('r^2=2{,}5\\cdot10^{-3}\\ \\mathrm{m^2}'))}.</span></div>
 <div class="trap">${ck}<span><b>“Chạm nhau rồi tách: cộng độ lớn.”</b> Cộng có dấu: ${uC('+8')} và ${uC('-4')} chạm rồi tách thì mỗi quả ${uC('+2')}, không phải ${uC('6')}.</span></div>
 <div class="trap">${ck}<span><b>“Điện tích lớn hơn đẩy mạnh hơn.”</b> Lực ${q1} lên ${q2} và lực ${q2} lên ${q1} bằng độ lớn, ngược chiều, đặt lên hai vật khác nhau (định luật III Newton).</span></div></div>
