@@ -1,0 +1,357 @@
+[
+ {
+  "id": 1506470,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #683629; cùng hỏi đơn vị của điện thế"
+ },
+ {
+  "id": 1506506,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #13402; cùng hỏi U = Ed với d là hình chiếu lên đường sức"
+ },
+ {
+  "id": 1506713,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #683629; cùng hỏi đơn vị của điện thế trong hệ SI"
+ },
+ {
+  "id": 1513107,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1183455; cùng dạng U = A/q một bước; nhiễu ±144 V không ứng phép tính nào"
+ },
+ {
+  "id": 1513120,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1186916; cùng hỏi U_MN = A/q; nhiễu A − q, q + A vô nghĩa"
+ },
+ {
+  "id": 1540411,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Đáp số 25000 V/m đúng với số đề (V_N = 0,5/10⁻³ = 500 V; E = 500/0,02), nhưng hạt bụi mang q = 10⁻³ C là phi thực tế; nhiễu 3500 V/m không ứng lỗi nào (gợi ý 250 V/m = 500/2, quên đổi cm). Cần thầy chọn lại số liệu."
+ },
+ {
+  "id": 1540427,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một bước E = U/d; ba nhiễu đều là lỗi thật (quên đổi cm, nhân thay chia, đảo tỉ số), lời giải đủ 'Sai vì'."
+ },
+ {
+  "id": 1540430,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Đề còn nhãn '[TF]'; ý điện trường đều (nhận biết) đứng thứ hai; số 2.$10^{-9}$C dính đơn vị.",
+  "moi": {
+   "question": "Giữa hai bản kim loại phẳng, song song, tích điện cùng độ lớn nhưng trái dấu, cách nhau 4 cm có một hiệu điện thế không đổi 200 V. Chọn mốc thế năng và mốc điện thế tại bản âm.",
+   "statements": [
+    {
+     "text": "Điện trường giữa hai bản là điện trường đều.",
+     "answer": true
+    },
+    {
+     "text": "Điện thế của bản dương là 200 V.",
+     "answer": true
+    },
+    {
+     "text": "Thế năng của điện tích $q = 2\\cdot 10^{-9}$ C đặt tại điểm M ở khoảng giữa hai bản và cách bản âm 2,5 cm là $5\\cdot 10^{-7}$ J.",
+     "answer": false
+    },
+    {
+     "text": "Biết điện tích của electron là $-1{,}6\\cdot 10^{-19}$ C. Công của lực điện thực hiện khi di chuyển một electron đi từ bản âm sang bản dương là $3{,}2\\cdot 10^{-17}$ J.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $d = 4$ cm $= 0{,}04$ m; chọn điện thế bản âm $V_{(-)} = 0$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai bản kim loại phẳng, song song, tích điện trái dấu cùng độ lớn tạo ra điện trường đều ở khoảng giữa hai bản.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U = V_{(+)} - V_{(-)}$ với $V_{(-)} = 0$ nên $V_{(+)} = U = 200$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E = \\dfrac{U}{d} = \\dfrac{200}{0{,}04} = 5000$ V/m; $V_M = Ed_M = 5000\\cdot 0{,}025 = 125$ V; $W_M = qV_M = 2\\cdot 10^{-9}\\cdot 125 = 2{,}5\\cdot 10^{-7}$ J, chứ không phải $5\\cdot 10^{-7}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $A = q\\left(V_{(-)} - V_{(+)}\\right) = (-1{,}6\\cdot 10^{-19})\\cdot(0 - 200) = 3{,}2\\cdot 10^{-17}$ J.</p>",
+   "distractorNotes": {
+    "2": "$V_M = E\\cdot 0{,}025 = 125$ V nên $W_M = qV_M = 2{,}5\\cdot 10^{-7}$ J."
+   }
+  }
+ },
+ {
+  "id": 1540447,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 4 V và 6 V không ứng lỗi tính cụ thể; thay bằng 1 V (chỉ tính U_BA), 1,3 V (tỉ lệ nghịch), 5 V (cộng trùng V_A).",
+  "moi": {
+   "question": "Xét điện trường đều giữa hai bản kim loại phẳng song song, tích điện trái dấu. Lấy điện thế ở bản âm bằng 0. Điểm A trong điện trường và cách bản âm một đoạn 4 cm có điện thế là 2 V. Điểm B trong điện trường và cách bản âm 6 cm sẽ có điện thế là",
+   "options": [
+    "1 V.",
+    "1,3 V.",
+    "3 V.",
+    "5 V."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường giữa hai bản là đều, mốc điện thế ở bản âm nên $V = Ed$, với $d$ là khoảng cách tới bản âm.</p><p class=\"text-base leading-relaxed my-2\">$E = \\dfrac{V_A}{d_A} = \\dfrac{2}{0{,}04} = 50$ V/m.</p><p class=\"text-base leading-relaxed my-2\">$V_B = Ed_B = 50\\cdot 0{,}06 = 3$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 1 V: đó là $U_{BA} = E(d_B - d_A) = 50\\cdot 0{,}02 = 1$ V, quên cộng điện thế của A.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 1,3 V: coi điện thế tỉ lệ nghịch với khoảng cách, $V_A\\dfrac{d_A}{d_B} = 2\\cdot\\dfrac{4}{6} \\approx 1{,}3$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì 5 V: lấy $V_A + Ed_B = 2 + 3 = 5$ V, cộng trùng điện thế của A.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đây là $U_{BA} = E(d_B - d_A) = 1$ V; còn phải cộng $V_A = 2$ V.",
+    "B": "Điện thế tỉ lệ thuận với khoảng cách tới bản âm, không tỉ lệ nghịch.",
+    "D": "$Ed_B$ đã là điện thế của B so với bản âm; cộng thêm $V_A$ là tính trùng."
+   }
+  }
+ },
+ {
+  "id": 1540552,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #13408; cùng hỏi điện thế đặc trưng cho điện trường về mặt nào; phương án C 'khả năng sinh công tại một điểm' cũng là đáp án đúng của #13408 nên câu có hai đáp án"
+ },
+ {
+  "id": 1542895,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #13408; cùng hỏi ý nghĩa điện thế; đáp án dài nhất, nhiễu quãng đường/khối lượng vô lí"
+ },
+ {
+  "id": 1542896,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #13401; cùng hỏi U = Ed chỉ dùng cho điện trường đều"
+ },
+ {
+  "id": 1542898,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Ý c, d chỉ là phủ định của ý a, b nên lộ đáp án; thay bằng hai hiểu lầm thật (điện thế không phụ thuộc mốc, điện thế luôn dương).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Điện thế giảm dần theo chiều đường sức điện.",
+     "answer": true
+    },
+    {
+     "text": "Điện thế $V_M$ không phụ thuộc độ lớn điện tích thử $q$ đặt tại $M$.",
+     "answer": true
+    },
+    {
+     "text": "Giá trị điện thế tại một điểm không phụ thuộc cách chọn mốc điện thế.",
+     "answer": false
+    },
+    {
+     "text": "Điện thế tại mọi điểm trong điện trường luôn có giá trị dương.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Điện tích dương đi theo chiều đường sức thì lực điện sinh công dương nên $U_{MN}\\gt 0$, tức $V_M\\gt V_N$: điện thế giảm theo chiều đường sức.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $V_M=\\dfrac{W_M}{q}$; thế năng $W_M$ tỉ lệ với $q$ nên thương số không phụ thuộc $q$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Điện thế một điểm được đo so với mốc; đổi mốc thì điện thế mọi điểm đều đổi, chỉ hiệu điện thế giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Điện thế có thể dương, âm hoặc bằng 0 tùy vị trí và mốc; chẳng hạn gần một điện tích âm, mốc ở vô cực, điện thế âm.</p>",
+   "distractorNotes": {
+    "2": "Điện thế phụ thuộc mốc; chỉ hiệu điện thế giữa hai điểm mới không phụ thuộc mốc.",
+    "3": "Điện thế là số có dấu, có thể âm, ví dụ gần điện tích âm khi chọn mốc ở vô cực."
+   }
+  }
+ },
+ {
+  "id": 1542903,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1551164; cùng hỏi U_MN = V_M − V_N, cùng bộ nhiễu đảo thứ tự, qA, q/A"
+ },
+ {
+  "id": 1542904,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B8",
+   "B1"
+  ],
+  "ly_do": "Bốn công thức rời không có bối cảnh; ý a, b, c lặp các câu đơn (#13401, #1186916, #1182040), ý d thế năng kqQ/r vượt yêu cầu cần đạt của bài; không cứu bằng sửa nhỏ."
+ },
+ {
+  "id": 1542905,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #13611; cùng dạng U = Ed một bước, chỉ đổi số liệu"
+ },
+ {
+  "id": 1542906,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1183455; cùng dạng A = qU một bước; q = 0,5 C phi thực tế"
+ },
+ {
+  "id": 1542908,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1181567; cùng dạng V_M = W_M/q một bước; q = 3 C phi thực tế"
+ },
+ {
+  "id": 1542909,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1180475; cùng dạng U_MN = V_M − V_N từ hai điện thế, chỉ đổi số và sang trả lời ngắn"
+ },
+ {
+  "id": 1542911,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1182040; cùng hỏi định nghĩa V_M = A_M∞/q, viết bằng lời và dùng 'độ lớn của q' chưa chính xác"
+ },
+ {
+  "id": 1542912,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #683629; cùng hỏi đơn vị của điện thế"
+ },
+ {
+  "id": 1542913,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B3",
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Đề dẫn 'Theo bài'; nhiễu 'bản âm của tụ điện' lại là mốc hay được chọn trong bài tập nên gây tranh cãi; thay bằng nhầm E = 0 với V = 0.",
+  "moi": {
+   "question": "Trong thực tế, mốc điện thế (điện thế bằng 0) thường được chọn tại",
+   "options": [
+    "điểm đặt điện tích thử dương.",
+    "Trái Đất hoặc một điểm ở vô cực.",
+    "điểm có cường độ điện trường bằng 0.",
+    "mọi điểm nằm trên một đường sức."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế chỉ có giá trị xác định khi đã chọn mốc; trong thực tế thường chọn điện thế của Trái Đất hoặc của một điểm ở vô cực bằng 0.</p><p class=\"text-base leading-relaxed my-2\">Sai vì điểm có cường độ điện trường bằng 0: $E = 0$ không có nghĩa là $V = 0$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì mọi điểm trên một đường sức: điện thế giảm dần dọc theo đường sức nên các điểm đó có điện thế khác nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Điện thế không phụ thuộc điện tích thử, nên chỗ đặt điện tích thử không phải là mốc.",
+    "C": "Nhầm $E = 0$ với $V = 0$: chỗ có cường độ điện trường bằng 0 điện thế vẫn có thể khác 0.",
+    "D": "Điện thế giảm dần dọc theo đường sức nên các điểm trên một đường sức có điện thế khác nhau."
+   }
+  }
+ },
+ {
+  "id": 1542914,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1551165; cùng hỏi điện thế thay đổi thế nào theo chiều đường sức; #1551165 có nhiễu 'tùy dấu điện tích thử' tốt hơn"
+ },
+ {
+  "id": 1542915,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1186916; cùng hỏi U_MN = A_MN/q, viết bằng lời và dùng 'độ lớn q' chưa chính xác"
+ },
+ {
+  "id": 1542916,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý d (U_MN < 0) chỉ là phủ định của ý V_M > V_N; thay bằng hiểu lầm dấu công với điện tích âm, xếp lại thứ tự.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Điện thế tăng dần theo chiều của $\\vec E$.",
+     "answer": false
+    },
+    {
+     "text": "$V_M\\gt V_N$.",
+     "answer": true
+    },
+    {
+     "text": "Điện tích dương dịch chuyển từ M đến N thì lực điện sinh công dương.",
+     "answer": true
+    },
+    {
+     "text": "Điện tích âm dịch chuyển từ M đến N thì lực điện sinh công dương.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Điện thế giảm dần theo chiều đường sức, tức theo chiều của $\\vec E$.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\vec E$ hướng từ M đến N nên $U_{MN}=Ed\\gt 0$, tức $V_M\\gt V_N$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $A_{MN}=qU_{MN}$ với $q\\gt 0$ và $U_{MN}\\gt 0$ nên $A_{MN}\\gt 0$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Với $q\\lt 0$ thì $A_{MN}=qU_{MN}\\lt 0$: lực điện lên điện tích âm ngược chiều $\\vec E$ nên sinh công âm.</p>",
+   "distractorNotes": {
+    "0": "Ngược chiều: điện thế giảm dần theo chiều đường sức.",
+    "3": "Lực điện lên điện tích âm ngược chiều $\\vec E$, nên $A_{MN}=qU_{MN}\\lt 0$."
+   }
+  }
+ },
+ {
+  "id": 1542917,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1551181; cùng các ý d là hình chiếu MN lên đường sức trong E = U/d; ý a và b trùng nhau"
+ },
+ {
+  "id": 1542918,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B8"
+  ],
+  "ly_do": "Không có bối cảnh; ba ý đúng chỉ nhắc lại định nghĩa (đơn vị, mốc, ý nghĩa) đã có ở các câu đơn, ý sai là phủ định công thức; không cứu bằng sửa nhỏ."
+ },
+ {
+  "id": 1542919,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Hỏi 'điện thế tại vô cực khi chọn mốc ở vô cực' — đáp số 0 có sẵn trong đề, không phải câu trả lời ngắn có tính toán."
+ },
+ {
+  "id": 1542920,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Trả lời ngắn kiểu 'nhập 1 hay 0' là câu đúng–sai trá hình; ý dấu của U_MN đã có ở #1542916."
+ },
+ {
+  "id": 1542921,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1182040; cùng hỏi công thức V_M = A_M∞/q"
+ }
+]
