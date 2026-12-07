@@ -47,11 +47,14 @@ def hinh_web(h, here):
     if not ns:
         return h
     figs = re.findall(r"<figure\b[^>]*>(.*?)</figure>", (here / "theory.html").read_text(encoding="utf8"), re.S)
+    # tìm theo số trong chú thích "Hình n" (không theo thứ tự: bài có thể có <figure> không đánh số đứng trước)
+    theo_so = {}
+    for f in figs:
+        cap = re.search(r"<figcaption>\s*Hình\s*(\d+)", f)
+        if cap: theo_so.setdefault(int(cap.group(1)), f)
     for n in ns:
-        assert n <= len(figs), (n, len(figs))
-        cap = re.search(r"<figcaption>\s*Hình\s*(\d+)", figs[n - 1])
-        assert cap and int(cap.group(1)) == n, f"figure thứ {n} trong theory.html không phải Hình {n}"
-        media = re.sub(r"<figcaption>.*?</figcaption>", "", figs[n - 1], flags=re.S).strip()
+        assert n in theo_so, f"theory.html không có <figure> chú thích Hình {n}"
+        media = re.sub(r"<figcaption>.*?</figcaption>", "", theo_so[n], flags=re.S).strip()
         media = re.sub(r'\s(loading|style)="[^"]*"', "", media) if media.startswith("<img") else media
         h = h.replace(f"<!--HINH{n}-->", media + f'<span class="nho hso">Hình {n}</span>')
     return h
