@@ -1,0 +1,365 @@
+[
+ {
+  "id": 290888,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ một ý, thiếu Sai vì cho nhiễu A, B (chỉ tính một dòng) và D (cộng hai dòng); ghi chú nhiễu A, B chưa nêu đúng lỗi.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích của vật chỉ đổi khi điện lượng đi vào khác điện lượng đi ra. Hai dòng cùng $I=2$ A, một vào một ra, nên mỗi giây số electron đi vào bằng số electron đi ra.</p><p class=\"text-base leading-relaxed my-2\">Mỗi dòng mang qua $N=\\dfrac{I\\Delta t}{e}=\\dfrac{2\\cdot1}{1{,}6\\cdot10^{-19}}=1{,}25\\cdot10^{19}$ electron mỗi giây, hai lượng này bù trừ nhau nên số electron của vật không đổi.</p><p class=\"text-base leading-relaxed my-2\">Phương án A và B sai vì chỉ tính một trong hai dòng ($1{,}25\\cdot10^{19}$ hạt/s), bỏ qua dòng còn lại bù đúng lượng đó.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì cộng hai dòng thành 4 A: $\\dfrac{4}{1{,}6\\cdot10^{-19}}=2{,}5\\cdot10^{19}$, trong khi dòng vào và dòng ra phải trừ nhau.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Chỉ tính dòng đi vào $\\dfrac{2}{1{,}6\\cdot10^{-19}}=1{,}25\\cdot10^{19}$ hạt/s, quên dòng đi ra bù lại.",
+    "B": "Chỉ tính dòng đi ra $1{,}25\\cdot10^{19}$ hạt/s, quên dòng đi vào bù lại.",
+    "D": "Cộng hai dòng thành 4 A thay vì lấy hiệu dòng vào và dòng ra."
+   }
+  }
+ },
+ {
+  "id": 290940,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B1",
+   "B8"
+  ],
+  "ly_do": "Phần II không có bối cảnh, ý b dựa vào dòng điện trong chân không không thuộc yêu cầu cần đạt Vật lí 11 GDPT 2018, các ý còn lại đã có ở câu Phần I cùng đợt."
+ },
+ {
+  "id": 291148,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Ý c dùng số 120 C không ứng với lỗi tính nào (đúng là 1200 C); thay bằng 20 C do quên đổi phút; lời giải gộp bốn ý trong một đoạn.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Cường độ dòng điện qua dây là $5$ A.",
+     "answer": true
+    },
+    {
+     "text": "Trong mỗi giây, điện lượng truyền qua tiết diện của dây là 5 C.",
+     "answer": true
+    },
+    {
+     "text": "Trong bốn phút, điện lượng truyền qua tiết diện của dây là 20 C.",
+     "answer": false
+    },
+    {
+     "text": "Số electron đã truyền qua tiết diện của dây trong 4 phút trên là $7{,}5\\times 10^{21}$ hạt.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Ampe kế mắc nối tiếp trên dây chỉ cường độ dòng điện qua dây: $I=5$ A.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điện lượng trong 1 s: $q=It=5\\cdot1=5$ C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Đổi $t=4$ phút $=240$ s, $q=It=5\\cdot240=1200$ C, chứ không phải 20 C (kết quả của việc giữ nguyên 4 phút).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Số electron: $N=\\dfrac{q}{e}=\\dfrac{1200}{1{,}6\\cdot10^{-19}}=7{,}5\\cdot10^{21}$ hạt.</p>",
+   "distractorNotes": {
+    "2": "Quên đổi 4 phút ra 240 s, tính $5\\cdot4=20$ C."
+   }
+  }
+ },
+ {
+  "id": 291200,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B12"
+  ],
+  "ly_do": "Bốn ý cùng Đúng; đổi ý a thành chiều electron cùng chiều dòng điện và ý d thành hiểu lầm dòng điện bị tiêu hao, lời giải tách từng ý.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Các electron trong dây chuyển dời từ trái sang phải, cùng chiều dòng điện.",
+     "answer": false
+    },
+    {
+     "text": "Tổng số electron mỗi giây qua nút A bằng tổng số electron mỗi giây qua hai nhánh ở giữa hai nút A, B.",
+     "answer": true
+    },
+    {
+     "text": "Tổng số đo của ampe kế số 1 và ampe kế số 2 bằng số đo của ampe kế số 3.",
+     "answer": true
+    },
+    {
+     "text": "Số đo của ampe kế số 4 nhỏ hơn số đo của ampe kế số 3 vì một phần dòng điện bị tiêu hao trên dây.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Electron mang điện âm nên chuyển dời ngược chiều quy ước của dòng điện, tức là từ phải sang trái, chứ không phải từ trái sang phải.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Không phần tử nào bị tích điện nên số electron đi vào nút A mỗi giây bằng tổng số electron đi ra qua hai nhánh.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Bảo toàn điện lượng tại nút A: $I_1+I_2=I_3$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Tại nút B hai nhánh nhập lại: $I_4=I_1+I_2=I_3$; dòng điện không bị tiêu hao dọc dây, chỉ có năng lượng điện chuyển hoá thành nhiệt.</p>",
+   "distractorNotes": {
+    "0": "Nhầm chiều chuyển dời của electron với chiều quy ước của dòng điện.",
+    "3": "Hiểu lầm dòng điện bị dây tiêu hao dần; điện lượng bảo toàn nên $I_4=I_3$."
+   }
+  }
+ },
+ {
+  "id": 291252,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số thập phân trong $…$ viết 1,0 không có {,}, đơn vị A dính trong công thức; đáp số 90 C giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Cường độ của một dòng điện không đổi chạy qua dây tóc của một bóng đèn là $I=1{,}0$ A. Điện lượng chuyển qua tiết diện thẳng của dây tóc trong thời gian $\\Delta t=1{,}5$ phút là bao nhiêu culông?</p>"
+  }
+ },
+ {
+  "id": 291304,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Lời giải còn ghi chú nội bộ sửa lỗi in ấn đề nguồn và gộp các bước trong một đoạn; đơn vị s, C viết dính trong công thức.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong thời gian $\\Delta t=30$ s, có một điện lượng $\\Delta q=60$ C chuyển qua tiết diện thẳng của dây dẫn. Số electron chuyển qua tiết diện thẳng của dây dẫn trong thời gian $\\Delta t'=20$ s là $X\\times 10^{20}$. Giá trị của $X$ là bao nhiêu?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dòng điện không đổi nên cường độ dòng điện: $I=\\dfrac{\\Delta q}{\\Delta t}=\\dfrac{60}{30}=2{,}0$ A.</p><p class=\"text-base leading-relaxed my-2\">Điện lượng trong 20 s: $\\Delta q'=I\\Delta t'=2{,}0\\cdot20=40$ C.</p><p class=\"text-base leading-relaxed my-2\">Số electron: $N=\\dfrac{\\Delta q'}{e}=\\dfrac{40}{1{,}6\\cdot10^{-19}}=2{,}5\\cdot10^{20}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $2{,}5$.</p>"
+  }
+ },
+ {
+  "id": 291512,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số liệu viết 8,2 và 0,20 trong $…$ thiếu {,}, đơn vị C và s dính vào công thức; đáp số 4,1 giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong một thí nghiệm mạ bạc, cần có điện lượng $\\Delta q=8{,}2\\times 10^{3}$ C để lắng đọng một khối lượng bạc. Tính thời gian để khối bạc này lắng đọng khi cường độ dòng điện là $I=0{,}20$ A (theo đơn vị $10^{4}$ s).</p>"
+  }
+ },
+ {
+  "id": 685094,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289432 (cùng hỏi công thức $I=\\dfrac{q}{t}$)"
+ },
+ {
+  "id": 1191936,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289432 (cùng hỏi công thức $I=\\dfrac{\\Delta q}{\\Delta t}$)"
+ },
+ {
+  "id": 1191949,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Chữ sai trong câu hỏi phủ định chưa in đậm; lời giải có dòng tiêu đề và dòng Kết luận thừa.",
+  "moi": {
+   "question": "Phát biểu nào sau đây <b>sai</b>?",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo quy ước, chiều dòng điện là chiều chuyển động có hướng của các điện tích dương; electron chuyển động ngược chiều đó. Phương án A chỉ nói «các điện tích» nên sai.</p><p class=\"text-base leading-relaxed my-2\">Phương án B đúng: đơn vị của cường độ dòng điện trong hệ SI là ampe (A).</p><p class=\"text-base leading-relaxed my-2\">Phương án C đúng: mọi dòng điện đều gây ra từ trường nên tác dụng từ là tác dụng đặc trưng.</p><p class=\"text-base leading-relaxed my-2\">Phương án D đúng: cường độ dòng điện đặc trưng cho tác dụng mạnh, yếu của dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1192369,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #290316 (cùng số liệu 24 C trong 2 phút)"
+ },
+ {
+  "id": 1192634,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #290316 (cùng số liệu 24 C trong 2 phút)"
+ },
+ {
+  "id": 1192683,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1193584 (định nghĩa 1 C; phương án B và C trùng chữ)"
+ },
+ {
+  "id": 1192890,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289432 (cùng hỏi công thức $I=\\dfrac{\\Delta q}{\\Delta t}$)"
+ },
+ {
+  "id": 1193584,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu B (dòng bất kì 1 A) và D (thiếu chữ tiết diện thẳng) bắt bẻ câu chữ, không phải hiểu lầm thật; thay bằng nhầm A·h, nhầm vôn, nhầm định nghĩa ampe.",
+  "moi": {
+   "question": "Đơn vị của điện lượng là culông (C). Một culông (1 C) là",
+   "options": [
+    "điện lượng chuyển qua tiết diện thẳng của dây dẫn trong 1 h khi có dòng điện không đổi 1 A chạy qua.",
+    "điện lượng chuyển qua tiết diện thẳng của dây dẫn trong 1 s khi có dòng điện không đổi 1 A chạy qua.",
+    "điện lượng chuyển qua tiết diện thẳng của dây dẫn trong 1 s khi đặt hiệu điện thế 1 V vào hai đầu dây.",
+    "cường độ dòng điện khi có điện lượng 1 C chuyển qua tiết diện thẳng của dây dẫn trong 1 s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Với dòng điện không đổi, điện lượng qua tiết diện thẳng là $q=It$, nên $1\\ \\text{C}=1\\ \\text{A}\\cdot1\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì dòng 1 A trong 1 h chuyển qua $q=1\\cdot3600=3600$ C, đó là 1 A·h chứ không phải 1 C.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì 1 V là đơn vị hiệu điện thế; điện lượng qua dây được xác định bởi cường độ dòng điện và thời gian, không phải bởi hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì đó là định nghĩa của 1 ampe (đơn vị cường độ dòng điện), không phải của 1 culông.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm 1 C với 1 A·h ($=3600$ C) do lấy thời gian 1 giờ.",
+    "C": "Nhầm đơn vị điện lượng với đơn vị hiệu điện thế (vôn).",
+    "D": "Nhầm định nghĩa culông với định nghĩa ampe."
+   }
+  }
+ },
+ {
+  "id": 1193629,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #290108 (cùng tính $q=It$ một bước)"
+ },
+ {
+  "id": 1194785,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu hỏi sai chính tả \"đô\"; lời giải gộp ba nhiễu một dòng và có dòng Kết luận thừa.",
+  "moi": {
+   "question": "Trong hệ SI, đơn vị đo cường độ dòng điện là",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ SI, cường độ dòng điện là đại lượng cơ bản, đơn vị là ampere (A).</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì newton (N) là đơn vị của lực.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì coulomb (C) là đơn vị của điện lượng, $1\\ \\text{C}=1\\ \\text{A}\\cdot\\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì volt (V) là đơn vị của hiệu điện thế.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1195277,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #290160 (cùng dữ kiện $1{,}25\\cdot10^{19}$ electron mỗi giây; nhiễu 4 A và 0,78 A không ứng lỗi tính thật)"
+ },
+ {
+  "id": 1195670,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải thiếu Sai vì cho ba nhiễu, có dòng \"Đáp án đúng là A\" lặp với dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cường độ dòng điện là điện lượng chuyển qua tiết diện thẳng trong một đơn vị thời gian: $I=\\dfrac{q}{t}$, suy ra $q=It$.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì $\\dfrac{I}{t}$ chia cường độ cho thời gian, có đơn vị A/s chứ không phải culông.</p><p class=\"text-base leading-relaxed my-2\">Phương án C sai vì $\\dfrac{t}{I}$ đảo ngược công thức, có đơn vị s/A.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì $I^2t$ nhầm với biểu thức nhiệt lượng $Q=I^2Rt$, đó không phải điện lượng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1196636,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Số liệu phi thực tế: tia sét 300 000 A kéo dài 2 s cho 600 kC (sét thật cỡ phần nghìn giây, vài chục C); nhiễu 20 mC, 400 C, 450 kC không ứng lỗi tính nào. Đáp số $q=It=6\\cdot10^{5}$ C khớp B."
+ },
+ {
+  "id": 1196646,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1193584 (cùng ý $1\\ \\text{C}=1\\ \\text{A}\\cdot\\text{s}$; phương án B cũng là hệ thức đúng)"
+ },
+ {
+  "id": 1348457,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289588 (cùng ý dòng điện là dòng chuyển dời có hướng; đáp án A chỉ thiếu chữ có hướng nên dễ tranh cãi)"
+ },
+ {
+  "id": 1506581,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #290368 (cùng số liệu $6{,}25\\cdot10^{18}$ electron trong 4 s)"
+ },
+ {
+  "id": 1506705,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 10 giờ, 100 giờ, 2,8 giờ không ứng lỗi tính rõ; thay bằng nhân thay chia, đảo công thức, quên đổi mAh; \"2A\" thiếu khoảng cách.",
+  "moi": {
+   "question": "Thông số 10000 mAh là của nhà sản xuất đưa ra đối với pin sạc dự phòng ở hình bên, nếu dùng dòng điện 2 A thì sau bao lâu pin sẽ đầy?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791218924552-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:105.5px;height:auto\" />",
+   "options": [
+    "20 giờ",
+    "0,2 giờ",
+    "5 giờ",
+    "5000 giờ"
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dung lượng ghi trên pin là điện lượng pin tích được; với dòng sạc không đổi $Q=It$ nên $t=\\dfrac{Q}{I}$. Đổi $Q=10000$ mAh $=10$ Ah.</p><p class=\"text-base leading-relaxed my-2\">$t=\\dfrac{Q}{I}=\\dfrac{10\\ \\text{Ah}}{2\\ \\text{A}}=5$ h.</p><p class=\"text-base leading-relaxed my-2\">Phương án A sai vì nhân $Q\\cdot I=10\\cdot2=20$ thay vì chia.</p><p class=\"text-base leading-relaxed my-2\">Phương án B sai vì đảo công thức $t=\\dfrac{I}{Q}=\\dfrac{2}{10}=0{,}2$.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì quên đổi mAh ra Ah: $\\dfrac{10000}{2}=5000$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhân dung lượng với dòng sạc ($10\\cdot2=20$) thay vì chia.",
+    "B": "Đảo công thức thành $t=\\dfrac{I}{Q}=\\dfrac{2}{10}=0{,}2$.",
+    "D": "Quên đổi 10000 mAh ra 10 Ah, tính $\\dfrac{10000}{2}=5000$."
+   }
+  }
+ },
+ {
+  "id": 1513117,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289380 (cùng hỏi định nghĩa dòng điện không đổi)"
+ },
+ {
+  "id": 1518457,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289536 (cùng hỏi điều kiện có dòng điện; nhiễu A có hiệu điện thế cũng có thể coi là điều kiện đúng)"
+ },
+ {
+  "id": 1542950,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289068 (cùng hỏi cường độ dòng điện đặc trưng cho gì)"
+ },
+ {
+  "id": 1542951,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1556216 (cùng hỏi cách mắc ampe kế; #1556216 có lời giải đầy đủ hơn)"
+ },
+ {
+  "id": 1542952,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải dẫn \"Bài quy ước\", không có thẻ đoạn, thiếu Sai vì và dòng chốt.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo quy ước, chiều dòng điện là chiều chuyển động có hướng của các hạt mang điện tích dương.</p><p class=\"text-base leading-relaxed my-2\">Phương án A và B sai vì điện tích âm, electron tự do chuyển động ngược chiều quy ước của dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Phương án D sai vì ion âm và electron đều mang điện âm, chuyển động ngược chiều dòng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 1542953,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #289380 (cùng hỏi định nghĩa dòng điện không đổi)"
+ }
+]
