@@ -1,0 +1,342 @@
+[
+ {
+  "id": 96,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Câu tính đổi ω sang f một bước nhưng lời giải không nêu Sai vì cho nhiễu 8 Hz (quên chia 2π) và hai phương án định tính.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cộng hưởng xảy ra khi tần số của ngoại lực bằng tần số riêng của hệ.</p><p class=\"text-base leading-relaxed my-2\">Ngoại lực có $\\omega = 8\\pi$ rad/s nên $f = \\dfrac{\\omega}{2\\pi} = \\dfrac{8\\pi}{2\\pi} = 4$ Hz, đúng bằng tần số riêng $f_0 = 4$ Hz: xảy ra cộng hưởng, biên độ dao động cưỡng bức cực đại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: “tần số 8 Hz” là lấy $\\dfrac{\\omega}{\\pi} = 8$, quên chia cho $2\\pi$; hiệu tần số bằng 0 là điều kiện cộng hưởng chứ không làm hệ ngừng dao động; ngoại lực tuần hoàn cung cấp năng lượng nên biên độ không giảm dần.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 99,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Bốn phương án lặp cụm \"Hiện tượng cộng hưởng…\", đáp án B dài và chi tiết nhất; rút gọn cùng một dạng, giữ nguyên nội dung.",
+  "moi": {
+   "options": [
+    "Cộng hưởng ở lò vi sóng.",
+    "Cộng hưởng khi đoàn người bước đều qua cầu.",
+    "Cộng hưởng ở hộp đàn ghi-ta.",
+    "Cộng hưởng âm trong thính phòng."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Cộng hưởng có hại khi biên độ dao động quá lớn làm hư hỏng công trình.</p><p class=\"text-base leading-relaxed my-2\">Đoàn người bước đều với tần số bằng tần số riêng của cầu làm cầu rung lắc mạnh, có thể gãy: đây là cộng hưởng có hại.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lò vi sóng, hộp đàn ghi-ta và thính phòng đều tận dụng cộng hưởng để làm nóng thức ăn hoặc làm âm to, rõ hơn, nên là cộng hưởng có lợi.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lò vi sóng tận dụng cộng hưởng để làm nóng thức ăn, có lợi.",
+    "C": "Hộp đàn cộng hưởng làm tiếng đàn to, rõ hơn, có lợi.",
+    "D": "Thính phòng tận dụng cộng hưởng để âm vang to, rõ, có lợi."
+   }
+  }
+ },
+ {
+  "id": 105,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý c (tính m′ cộng hưởng, vận dụng) đứng trước ý d (20T = 5 s, thông hiểu); đổi thứ tự c↔d, lời giải tách bước ⇒ khỏi dòng kết luận.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Vật dao động điều hoà với biên độ 2 m.",
+     "answer": false
+    },
+    {
+     "text": "Vật dao động với chu kì 0,25 s.",
+     "answer": true
+    },
+    {
+     "text": "Vật thực hiện 20 dao động toàn phần mất 5 giây.",
+     "answer": true
+    },
+    {
+     "text": "Để biên độ dao động lớn nhất phải thay vật $m$ bằng vật $m'$ nặng 500 g.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ở giai đoạn ổn định, vật dao động cưỡng bức với tần số góc của ngoại lực: $\\omega = 8\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Số 2 trong biểu thức là biên độ của lực cưỡng bức ($F_0 = 2$ N), không phải biên độ dao động của vật.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{8\\pi} = 0{,}25$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Thời gian thực hiện 20 dao động toàn phần: $t = 20T = 20\\cdot0{,}25 = 5$ s.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Biên độ lớn nhất khi cộng hưởng: $\\omega_0 = \\sqrt{\\dfrac{k}{m'}} = 8\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m' = \\dfrac{k}{(8\\pi)^2} = \\dfrac{200}{640} = 0{,}3125$ kg $= 312{,}5$ g, chứ không phải 500 g.</p>",
+   "distractorNotes": {
+    "0": "Nhầm biên độ lực $F_0 = 2$ N với biên độ dao động của vật.",
+    "3": "Cộng hưởng cần $m' = \\dfrac{k}{(8\\pi)^2} = 312{,}5$ g, không phải 500 g."
+   }
+  }
+ },
+ {
+  "id": 110,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Yêu cầu làm tròn viết \"(làm tròn đến 2 chữ số thập phân)\" đặt sau dấu hỏi; chuẩn hoá thành \"làm tròn kết quả đến chữ số hàng phần trăm\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một con lắc lò xo có chu kì dao động riêng $T_0 = 2$ s. Tác dụng lên vật lực cưỡng bức biến đổi tuần hoàn theo phương trùng với trục của lò xo. Lực cưỡng bức có tần số góc bằng bao nhiêu rad/s thì con lắc dao động mạnh nhất (làm tròn kết quả đến chữ số hàng phần trăm)?</p>"
+  }
+ },
+ {
+  "id": 3834,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B6"
+  ],
+  "ly_do": "Đáp án B \"một ngoại lực biến thiên tuần hoàn theo thời gian\" dài hơn hẳn ba nhiễu; rút gọn còn \"ngoại lực tuần hoàn\", cân độ dài.",
+  "moi": {
+   "options": [
+    "dưới tác dụng của lực đàn hồi.",
+    "dưới tác dụng của ngoại lực tuần hoàn.",
+    "trong điều kiện không có ma sát.",
+    "dưới tác dụng của lực quán tính."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Dao động cưỡng bức là dao động của hệ dưới tác dụng của một ngoại lực biến thiên tuần hoàn theo thời gian.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: lực đàn hồi là lực của chính hệ, gây dao động riêng; không có ma sát chỉ làm dao động riêng không tắt dần; lực quán tính không phải ngoại lực tuần hoàn.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Lực đàn hồi là lực của chính hệ, gây dao động riêng.",
+    "C": "Không ma sát chỉ làm dao động riêng không tắt dần.",
+    "D": "Lực quán tính không phải ngoại lực tuần hoàn tác dụng lên hệ."
+   }
+  }
+ },
+ {
+  "id": 3836,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: tần số dao động cưỡng bức bằng tần số ngoại lực; nhiễu là nhầm tần số riêng và \"chỉ phụ thuộc\"/\"bằng biên độ lực\"."
+ },
+ {
+  "id": 3837,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1239234: cùng kiểm đặc điểm biên độ không đổi của dao động cưỡng bức; câu này thiếu \"giai đoạn ổn định\" nên B (\"là điều hoà\") và D đều có thể bị coi là sai."
+ },
+ {
+  "id": 3840,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: khi cộng hưởng vật dao động với tần số bằng tần số riêng; nhiễu lớn hơn/nhỏ hơn và \"không còn ngoại lực\" là hiểu lầm thật."
+ },
+ {
+  "id": 3842,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B7"
+  ],
+  "ly_do": "Mơ hồ: khoá A \"tồn tại hai tần số\" thực ra có ở giai đoạn chuyển tiếp, còn B \"biên độ không đổi\" chỉ đúng khi ổn định; không có phương án sai dứt khoát."
+ },
+ {
+  "id": 3846,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: biên độ cưỡng bức không phụ thuộc pha ban đầu của lực; ba nhiễu là ba yếu tố thật sự ảnh hưởng biên độ."
+ },
+ {
+  "id": 3847,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Phân biệt chu kì (chỉ do ngoại lực) với biên độ (do cả hệ và lực); bốn phương án cùng cấu trúc."
+ },
+ {
+  "id": 3850,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Đổi ω sang f một bước, nhiễu 10π, 5π, 10 Hz đúng là các lỗi chia sai và lời giải nêu Sai vì từng phương án."
+ },
+ {
+  "id": 3851,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: lực cản càng nhỏ thì cộng hưởng càng rõ; nhiễu gán cho tần số riêng, biên độ, pha."
+ },
+ {
+  "id": 3852,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #3856: cùng khoá \"tần số dao động cưỡng bức luôn bằng tần số riêng\"; #3856 có nhiễu về biên độ đa dạng hơn, câu này B và D trùng một ý."
+ },
+ {
+  "id": 3853,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1155427: cùng kiểm điều kiện biên độ cực đại khi tần số ngoại lực bằng tần số riêng; nhiễu B \"(bất kể vị trí…)\" gượng."
+ },
+ {
+  "id": 3855,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Một ý: cộng hưởng chỉ xảy ra ở dao động cưỡng bức; bốn nhiễu là bốn loại dao động khác."
+ },
+ {
+  "id": 3856,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Câu phủ định đã in đậm; khoá \"tần số luôn bằng tần số riêng\" là hiểu lầm kinh điển, ba ý đúng về biên độ và tần số."
+ },
+ {
+  "id": 3857,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nghi khoá: C \"biên độ tỉ lệ thuận với F₀ và phụ thuộc Ω\" thực ra đúng khi tần số và lực cản không đổi (#1166486 cũng khẳng định tăng F₀ thì biên độ tăng); B \"dao động cưỡng bức là điều hoà\" chỉ đúng khi ổn định — không có phương án sai dứt khoát."
+ },
+ {
+  "id": 3864,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lời giải viết số thập phân trong $…$ dạng \"3,16\", \"0,8\" (KaTeX tách dấu phẩy); chuyển sang {,}.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ dao động cưỡng bức ổn định càng lớn khi tần số ngoại lực càng gần tần số riêng $f_0$ (với $F_0$ không đổi).</p><p class=\"text-base leading-relaxed my-2\">$f_0=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k}{m}}=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{40}{0{,}1}}=\\dfrac{20}{2\\pi}\\approx3{,}2\\ \\text{Hz}$ (với $\\pi^2=10$ thì $f_0=\\pi\\approx3{,}16\\ \\text{Hz}$).</p><p class=\"text-base leading-relaxed my-2\">Độ lệch $|f_1-f_0|\\approx0{,}8\\ \\text{Hz}\\lt|f_2-f_0|\\approx1{,}8\\ \\text{Hz}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow A_2\\lt A_1$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B cho rằng tần số tăng thì biên độ tăng, nhưng tần số $5\\ \\text{Hz}$ xa $f_0$ hơn $4\\ \\text{Hz}$; D ($A_2=A_1$) chỉ đúng khi hai tần số cách đều $f_0$, mà ở đây độ lệch là $0{,}8$ và $1{,}8\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 3866,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Chọn lực có tần số cộng hưởng và biên độ lớn hơn; nhiễu là lực sai tần số hoặc biên độ nhỏ, lời giải có Sai vì."
+ },
+ {
+  "id": 3867,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Số thập phân trong $…$ ở đề và lời giải viết \"0,5\", \"0,17\" (KaTeX tách dấu phẩy); chuyển sang {,}.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một tấm ván bắc qua một con mương có tần số dao động riêng $0{,}5$ Hz. Một người đi qua tấm ván với bao nhiêu bước trong $12$ s thì tấm ván bị rung mạnh nhất?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tấm ván rung mạnh nhất khi cộng hưởng: tần số bước chân bằng tần số riêng $f_0=0{,}5\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">$0{,}5\\ \\text{Hz}$ nghĩa là $0{,}5$ bước/s, nên trong $12\\ \\text{s}$: $N=f\\,t=0{,}5\\cdot12=6$ bước (mỗi bước $T=2\\ \\text{s}$).</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $2$ bước trong $12\\ \\text{s}$ ứng $f=\\dfrac{2}{12}\\approx0{,}17\\ \\text{Hz}$, $4$ bước ứng $0{,}33\\ \\text{Hz}$, $8$ bước ứng $0{,}67\\ \\text{Hz}$; đều khác $0{,}5\\ \\text{Hz}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 3874,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Lời giải viết \"0,1\", \"15,8\" trong $…$ không có {,}; chuẩn hoá dấu phẩy thập phân.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Biên độ dao động cưỡng bức cực đại khi cộng hưởng: $\\omega_F=\\omega_0=\\sqrt{\\dfrac{k}{m}}$.</p><p class=\"text-base leading-relaxed my-2\">$m=\\dfrac{k}{\\omega_F^2}=\\dfrac{10}{10^2}=0{,}1\\ \\text{kg}=100\\ \\text{g}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: $m=10\\ \\text{g}$ cho $\\omega_0=\\sqrt{\\dfrac{10}{0{,}01}}\\approx31{,}6\\ \\text{rad/s}$; $m=40\\ \\text{g}$ cho $\\approx15{,}8\\ \\text{rad/s}$; $m=120\\ \\text{g}$ cho $\\approx9{,}1\\ \\text{rad/s}$; cả ba đều khác $10\\ \\text{rad/s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 3875,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề và lời giải viết \"$g=9,8$\", \"4,49\" trong $…$ không có {,}; chuẩn hoá dấu phẩy thập phân.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trong trò chơi đánh đu, từng cặp người chơi tác dụng lực lên chiếc đu một cách tuần hoàn (bằng cách nhún người) để đưa đu lên cao. Coi hệ người–đu như một con lắc đơn có chiều dài dây treo $l=5$ m, gia tốc trọng trường $g=9{,}8$ m/s$^2$. Để đưa đu lên độ cao cực đại, mỗi phút hai người chơi phải nhún</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đu lên cao cực đại khi cộng hưởng: chu kì nhún bằng chu kì dao động riêng của con lắc đơn.</p><p class=\"text-base leading-relaxed my-2\">$T_0=2\\pi\\sqrt{\\dfrac{l}{g}}=2\\pi\\sqrt{\\dfrac{5}{9{,}8}}\\approx4{,}49\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">$n=\\dfrac{60}{T_0}=\\dfrac{60}{4{,}49}\\approx13{,}4$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ khoảng $13$ lần/phút.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $27$ lần là chia cho nửa chu kì ($\\dfrac{60}{2{,}24}\\approx27$); $40$ lần ứng $T=1{,}5\\ \\text{s}$ và $5$ lần ứng $T=12\\ \\text{s}$, đều khác $T_0\\approx4{,}49\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>"
+  }
+ },
+ {
+  "id": 3876,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề, bốn phương án và lời giải viết \"14,4\", \"22,5\" trong $…$ không có {,}; chuẩn hoá dấu phẩy thập phân, số giữ nguyên.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chiếc xe đẩy khối lượng $m$ đặt trên hai bánh xe, mỗi bánh gắn một lò xo có cùng độ cứng $k=200$ N/m. Xe chạy trên đường lát bê tông, cứ $6$ m gặp một rãnh nhỏ. Với vận tốc $v=14{,}4$ km/h thì xe bị rung mạnh nhất. Lấy $\\pi^2=10$. Khối lượng của xe bằng</p>",
+   "options": [
+    "$22{,}5$ kg.",
+    "$2{,}25$ kg.",
+    "$215$ kg.",
+    "$25{,}2$ kg."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe rung mạnh nhất khi cộng hưởng: chu kì va chạm với các rãnh bằng chu kì riêng của hệ; hai lò xo cùng đỡ xe nên ghép song song, $k_{hệ}=2k$.</p><p class=\"text-base leading-relaxed my-2\">$v=14{,}4\\ \\text{km/h}=4\\ \\text{m/s}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow T=\\dfrac{6}{4}=1{,}5\\ \\text{s}$; $k_{hệ}=2\\cdot200=400\\ \\text{N/m}$.</p><p class=\"text-base leading-relaxed my-2\">$T=2\\pi\\sqrt{\\dfrac{m}{k_{hệ}}}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow m=\\dfrac{k_{hệ}T^2}{4\\pi^2}=\\dfrac{400\\cdot1{,}5^2}{4\\cdot10}=22{,}5\\ \\text{kg}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2{,}25\\ \\text{kg}$ cho $T=2\\pi\\sqrt{\\dfrac{2{,}25}{400}}\\approx0{,}47\\ \\text{s}\\ne1{,}5\\ \\text{s}$ (lệch hệ số $10$); $215\\ \\text{kg}$ và $25{,}2\\ \\text{kg}$ cho $T\\approx4{,}6\\ \\text{s}$ và $1{,}58\\ \\text{s}$, cũng không bằng $1{,}5\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 3879,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề \"$1,5$\" s và lời giải \"7,5\", \"9,44\" trong $…$ thiếu {,}; chuẩn hoá dấu phẩy thập phân.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một chiếc xe chạy trên đường lát gạch, cứ sau $15$ m lại có một rãnh nhỏ. Chu kì dao động riêng của khung xe trên các lò xo giảm xóc là $1{,}5$ s. Vận tốc xe bằng bao nhiêu thì xe bị xóc mạnh nhất?</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Xe xóc mạnh nhất khi cộng hưởng: chu kì xe qua hai rãnh liên tiếp bằng chu kì riêng $T_0$.</p><p class=\"text-base leading-relaxed my-2\">$T_0=\\dfrac{s}{v}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\dfrac{s}{T_0}=\\dfrac{15}{1{,}5}=10\\ \\text{m/s}=36\\ \\text{km/h}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $54\\ \\text{km/h}=15\\ \\text{m/s}$ ứng $T=1\\ \\text{s}$; $27\\ \\text{km/h}=7{,}5\\ \\text{m/s}$ ứng $T=2\\ \\text{s}$; $34\\ \\text{km/h}\\approx9{,}44\\ \\text{m/s}$ ứng $T\\approx1{,}59\\ \\text{s}$; đều khác $T_0=1{,}5\\ \\text{s}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 3882,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Ý b và c viết ký hiệu tần số \"f\" chữ trơn cạnh \"$f_0$\"; đưa vào $…$ cho thống nhất.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Dao động chịu tác dụng của một ngoại lực cưỡng bức tuần hoàn gọi là dao động cưỡng bức.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ của dao động cưỡng bức phụ thuộc vào pha ban đầu của lực cưỡng bức, vào lực cản trong hệ và vào sự chênh lệch giữa tần số cưỡng bức $f$ và tần số riêng $f_0$ của hệ.",
+     "answer": false
+    },
+    {
+     "text": "Hiện tượng biên độ của dao động cưỡng bức tăng dần lên đến giá trị cực đại khi tần số $f$ của lực cưỡng bức tiến đến bằng tần số riêng $f_0$ của hệ dao động gọi là hiện tượng cộng hưởng.",
+     "answer": true
+    },
+    {
+     "text": "Hộp đàn của đàn ghi-ta, vi-ô-lông,... là những hộp cộng hưởng với nhiều tần số khác nhau của dây đàn, làm cho tiếng đàn nghe to, rõ.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 3884,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1167010: cùng thí nghiệm con lắc Barton, cùng các ý (dao động giống nhau, con lắc mạnh nhất, cộng hưởng); ý d \"T₄ bằng T₁\" mâu thuẫn hình (dây 4 ngắn hơn rõ dây 1)."
+ },
+ {
+  "id": 3887,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Tính v = s/T một bước, đáp số nguyên 50 có đơn vị cm/s ghi rõ."
+ },
+ {
+  "id": 3888,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Yêu cầu \"(ghi số, 1 chữ số thập phân)\" không theo cách đề Bộ và \"$12,5$\" thiếu {,}; đổi thành \"làm tròn kết quả đến chữ số hàng phần mười\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một con lắc lò xo có độ cứng $k$, khối lượng vật $m=1$ kg, treo trên trần toa tàu ngay phía trên trục bánh xe. Chiều dài thanh ray là $12{,}5$ m. Tàu chạy với vận tốc $54$ km/h thì con lắc dao động mạnh nhất. Độ cứng của lò xo là bao nhiêu N/m (làm tròn kết quả đến chữ số hàng phần mười)?</p>"
+  }
+ },
+ {
+  "id": 3891,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "\"(ghi số nguyên)\" và \"Cho $g=9,8$\" chưa theo cách đề Bộ, số trong $…$ thiếu {,}; đổi thành \"Lấy $g = 9{,}8$\" và \"làm tròn kết quả đến hàng đơn vị\".",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một con lắc đơn có chiều dài $l$ được treo trong toa tàu ngay phía trên trục bánh xe. Chiều dài mỗi thanh ray là $12{,}5$ m. Khi vận tốc đoàn tàu bằng $11{,}38$ m/s thì con lắc dao động mạnh nhất. Lấy $g=9{,}8$ m/s$^2$. Chiều dài con lắc đơn là bao nhiêu cm (làm tròn kết quả đến hàng đơn vị)?</p>"
+  }
+ }
+]
