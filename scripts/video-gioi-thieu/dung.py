@@ -1,4 +1,4 @@
-# Clip gioi thieu ThachLab 9:16 (1080x1920, ~40 s, khong giong: tieu de + nhac tong hop khong ban quyen).
+# Clip gioi thieu ThachLab 9:16 (1080x1920, ~46 s, khong giong: tieu de + nhac soi dong tu tong hop, khong ban quyen).
 # Anh giao dien la anh chup THAT cua thachlab.id.vn o kho dien thoai 390 px (Chrome headless, x2).
 # Dung lai engine cua video thi nghiem (font, nhac, ffmpeg) -- KHONG sua engine.
 #
@@ -94,8 +94,8 @@ def logo(d, cx, cy, s, alpha=1.0):
     dtext(d, (x + o + gap, cy), "Thach", f, INK, alpha, anchor="lm")
     dtext(d, (x + o + gap + w1, cy), "Lab", f, BLUE, alpha, anchor="lm")
 
-def tieu_de(d, t, T, nhan, dong):
-    k = appear(t, 0.1, 0.5); ra = 1 - appear(t, T - 0.35, 0.35); a = k * ra; sx = (1 - k) * 50
+def tieu_de(d, t, T, nhan, dong, ngay=False):
+    k = 1.0 if ngay else appear(t, 0.1, 0.5); ra = 1 - appear(t, T - 0.35, 0.35); a = k * ra; sx = (1 - k) * 50
     chu(d, (W / 2 - sx, 165), nhan, 36, BLUE, a)
     f = F(68); ls = dong.split("\n")
     for j, l in enumerate(ls[:2]):
@@ -124,12 +124,13 @@ def chup_clip():
         f"{TM},scale=926:-2:flags=lanczos,crop={PW}:{PH}:93:in_h-{PH}-40,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
     print("khung clip:", len(os.listdir(CLIP_DIR)))
 
-def canh_clip(nhan, dong):
+def canh_clip(nhan, dong, mo_dau=False):
+    """mo_dau: canh mo clip -- hien ngay tu khung 0 (anh thu nho tren mang xa hoi lay khung dau)."""
     def draw(img, d, t, T):
-        k = ease(t / 0.45) * (1 - ease((t - T + 0.35) / 0.35)); dy = (1 - ease(t / 0.55)) * 160
+        k = (1.0 if mo_dau else ease(t / 0.45)) * (1 - ease((t - T + 0.35) / 0.35)); dy = 0 if mo_dau else (1 - ease(t / 0.55)) * 160
         n = len(os.listdir(CLIP_DIR)); i = min(n, max(1, int(t * FPS) + 1))
         dien_thoai(img, Image.open(os.path.join(CLIP_DIR, f"{i:04d}.jpg")).convert("RGB"), k, dy)
-        d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong); chan(d)
+        d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong, mo_dau); chan(d)
     return draw
 
 def mo(img, d, t, T):
@@ -155,9 +156,9 @@ def ket(img, d, t, T):
     chu(d, (W / 2, 1420), "Vật lí 10 · 11 · 12 · KHTN 9", 44, MUTED, e, bold=False)
 
 CANH = [
+    (6.4, canh_clip("VẬT LÝ QUANH TA", "Vì sao thu tay lại\nthì quay nhanh hơn?", mo_dau=True)),
     (4.2, mo),
     (5.0, canh_anh("trang-chu", 0, 180, "THÍ NGHIỆM TỰ LÀM", "Kéo, thả, đo\nngay trên điện thoại")),
-    (6.4, canh_clip("VẬT LÝ QUANH TA", "Vì sao thu tay lại\nthì quay nhanh hơn?")),
     (4.6, canh_anh("lop-hoc", 0, 260, "CHỌN LỚP ĐỂ BẮT ĐẦU", "Vật lí 10 · 11 · 12\nKHTN 9 · Luyện thi HSG")),
     (6.2, canh_anh("bai", 0, 1500, "BÀI HỌC TƯƠNG TÁC", "Dự đoán trước,\nrồi mới học lý thuyết")),
     (4.6, canh_anh("bai", 2850, 3150, "TỰ KIỂM TRA", "Kiểm tra nhanh,\nôn 5 phút mỗi bài")),
@@ -166,6 +167,59 @@ CANH = [
     (5.0, ket),
 ]
 TOTAL = sum(c[0] for c in CANH)
+
+# ---------------- nhac soi dong tu tong hop (khong ban quyen, 7/12/2026 thay nhac em cua engine) ----------------
+# 124 BPM, trong 4 phach (kick moi phach, clap phach 2-4, hi-hat moc 8), bass theo goc hop am,
+# arpeggio pluck not moc 16, vong hop am C - G - Am - F. 2 o nhip dau chi co trong + bass roi moi vao day du.
+SRM = 44100
+def nhac_soi_dong(total, bpm=124):
+    import numpy as np
+    n = int((total + 1) * SRM); out = np.zeros(n); beat = 60 / bpm
+    rng = np.random.default_rng(3)
+    def put(at, sig):
+        a = int(at * SRM); b = min(n, a + len(sig))
+        if 0 <= a < n: out[a:b] += sig[: b - a]
+    def env(L, atk, dec):
+        x = np.arange(int(L * SRM)) / SRM
+        return x, np.minimum(1, x / atk) * np.exp(-x / dec)
+    def kick():
+        x, e = env(0.35, 0.002, 0.12); f = 50 + 110 * np.exp(-x * 30)
+        return 0.9 * np.sin(2 * np.pi * np.cumsum(f) / SRM) * e
+    def clap():
+        x, e = env(0.22, 0.001, 0.06); return 0.35 * rng.standard_normal(len(x)) * e
+    def hat(open_=False):
+        x, e = env(0.12 if open_ else 0.05, 0.001, 0.04 if open_ else 0.012)
+        w = rng.standard_normal(len(x)); w = np.diff(np.concatenate([[0], w]))     # thong cao tho
+        return 0.12 * w * e
+    def bass(f, L):
+        x, e = env(L, 0.005, L * 0.8)
+        s = np.sin(2 * np.pi * f * x) + 0.35 * np.sign(np.sin(2 * np.pi * f * x)) * 0.5
+        return 0.32 * s * e
+    def pluck(f):
+        x, e = env(0.3, 0.003, 0.09)
+        return 0.13 * (np.sin(2 * np.pi * f * x) + 0.5 * np.sin(4 * np.pi * f * x) + 0.25 * np.sin(6 * np.pi * f * x)) * e
+    def pad(fs, L):
+        x = np.arange(int(L * SRM)) / SRM; e = np.minimum(1, x / 0.08) * np.minimum(1, (L - x) / 0.15)
+        return 0.05 * e * sum(np.sin(2 * np.pi * f * x) + np.sin(2 * np.pi * f * 1.004 * x) for f in fs)
+    vong = [(130.81, (261.63, 329.63, 392.0)), (98.0, (246.94, 293.66, 392.0)),
+            (110.0, (261.63, 329.63, 440.0)), (87.31, (261.63, 349.23, 440.0))]
+    nb = int(total / beat) + 1
+    for i in range(nb):
+        t = i * beat; bar = i // 4; goc, hop = vong[bar % 4]; day_du = bar >= 2
+        put(t, kick())
+        if i % 4 in (1, 3): put(t, clap())
+        put(t + beat / 2, hat(open_=day_du and i % 2 == 1))
+        if day_du: put(t, hat())
+        put(t, bass(goc, beat * 0.45)); put(t + beat / 2, bass(goc * (2 if i % 2 else 1), beat * 0.4))
+        if day_du:
+            arp = [hop[0], hop[1], hop[2], hop[1] * 2]
+            for j in range(4): put(t + j * beat / 4, pluck(arp[(i * 4 + j) % 4]))
+        if i % 4 == 0: put(t, pad(hop, beat * 4))
+    tt = np.arange(n) / SRM
+    out *= np.minimum(1, tt / 0.3) * np.clip((total - tt) / 2.0, 0, 1)     # mo nhanh, tat dan 2 s cuoi
+    out = np.tanh(out * 1.4)                                               # nen nhe cho day tieng
+    out = out / (np.abs(out).max() + 1e-9) * 0.8
+    return (out[: int(total * SRM)] * 32767).astype(np.int16)
 
 def frame(gt):
     t0 = 0.0
@@ -188,9 +242,9 @@ def main(argv):
         cw, ch = 270, 480; cols = 8; sh = Image.new("RGB", (cw * cols, ch * ((len(ts) + cols - 1) // cols)), "white")
         for i, t in enumerate(ts): sh.paste(frame(t).resize((cw, ch)), ((i % cols) * cw, (i // cols) * ch))
         p = os.path.join(RA, "sheet.jpg"); sh.save(p, quality=80); print(p); return
-    wav = os.path.join(RA, "nhac.wav"); a = music(TOTAL, seed=11)
+    wav = os.path.join(RA, "nhac.wav"); a = nhac_soi_dong(TOTAL)
     with wave.open(wav, "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SRM); w.writeframes(a.tobytes())
     out = os.path.join(RA, "thachlab-gioi-thieu.mp4")
     p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
         "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
