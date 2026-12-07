@@ -7,9 +7,10 @@ assert len(svgs) == 4, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
 from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
-for n in (1, 2, 3, 4):
-    assert h.count(f"<!--FIG{n}-->") == 1, n
+from build import hinh_web; h = hinh_web(h, HERE)   # <!--HINHn--> = Hình n trên web (Hình 1–3, 5; nhãn nhỏ "Hình n")
+for n in sorted({int(x) for x in re.findall(r"<!--FIG(\d+)-->", h)}):
     h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])
+assert "<!--FIG" not in h
 qr = (HERE / "tren-lop-qr.svg").read_text(encoding="utf8")   # sinh bằng build_qr.mts (đề 1240, mục 126)
 assert h.count("<!--QR-->") == 1
 h = h.replace("<!--QR-->", qr)

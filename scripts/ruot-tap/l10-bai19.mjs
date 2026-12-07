@@ -39,6 +39,9 @@ const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
 const cau = (s, k) => `<div style="padding-top:1mm;line-height:1.35">${s}</div>${lines(k)}`;
+// Dòng từ khoá 🔑 của web (khung .kw): cùng dòng với tiêu đề mục khi tiêu đề ngắn; chữ đáp án vẫn để ô trống.
+const kw = (s) => `<div class="kw" style="display:inline-block;margin:0 0 0 3mm">${s}</div>`;
+const bay = (nhan, s) => `<div class="bay" style="margin:.8mm 0 .4mm;padding:.6mm 6mm .5mm 3mm"><div class="nhan" style="display:inline-block;margin-right:3mm">${nhan}</div>${s}</div>`;
 const dong = (s) => `<div style="margin:.3mm 0">${s}</div>`;
 const g10 = nw(m('g=10\\ \\mathrm{m/s^2}'));
 const rn = nw(`${m('\\rho')}<sub>nước</sub>${m('=1000\\ \\mathrm{kg/m^3}')}`);
@@ -75,6 +78,7 @@ ${h3(4, 'Hành trang (KHTN 8)', '1·4')}
 <div>Nước ${rn}, sâu ${m('2\\ \\mathrm m')}, ${g10}: ${nw(`${m('p=')} ${f(16)}&nbsp;Pa`)}</div></div>
 ${h3(5, 'II.1 · Lực cản của chất lưu', '1·5')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin:0">${f(12)} chiều chuyển động · tăng theo ${f(14)} · tuỳ ${f(14)}</div>
 <div><b>Chất lưu</b> = chất ${f(16)} và chất ${f(16)} (nước, dầu, không khí…).</div>
 <div>Vật chuyển động trong chất lưu luôn chịu lực cản. <b>Điểm đặt:</b> vẽ tại ${f(25)} của vật.</div>
 <div><b>Phương, chiều:</b> cùng phương, ${f(25)} chiều chuyển động.</div>
@@ -96,7 +100,7 @@ ${h3(1, 'Thí nghiệm: phễu giấy rơi', '2·1')}
 <div>Rơi đều ⇒ lực cản ${f(12)} trọng lượng.</div>
 <div>Trọng lượng gấp 4, tốc độ chỉ gấp khoảng ${f(12)} lần.</div>
 <div>Cột ${m('v^2/n')} gần như ${f(25)} ⇒ lực cản tăng gần theo ${f(12)} của tốc độ.</div></div></div></div>
-${h3(2, 'II.2 · Vật rơi trong không khí: ba giai đoạn', '2·2')}
+${h3(2, 'II.2 · Ba giai đoạn', '2·2')}${kw(`Gần nhanh dần đều · gia tốc ${f(8)} · rơi ${f(8)}`)}
 <div class="fig-side" style="${fs(44)}"><div class="card" style="padding:1.2mm 3mm;margin:0">
 <div><b>GĐ 1</b> (rất ngắn): ${m('v')} nhỏ, lực cản gần bằng ${f(12)}; gần như nhanh dần đều, ${nw(`${m('a\\approx')} ${f(12)}&nbsp;${m('\\mathrm{m/s^2}')}`)}</div>
 <div><b>GĐ 2:</b> ${m('v')} tăng, lực cản ${f(16)}, hợp lực ${f(16)} ⇒ vẫn nhanh dần nhưng gia tốc ${f(16)}</div>
@@ -110,7 +114,7 @@ ${H.vt('Đường đặc: tốc độ của vật. Đường đứt: rơi tự d
 ${H.nhayDu('Chưa mở dù. Ảnh: Tony Danbury, Wikimedia Commons, CC BY 2.0.')}</div>
 ${h3(3, 'Làm nhanh', '2·3')}
 ${box(cau(`<b>Câu 1 .</b> Đã mở dù, rơi đều ${nw('5 m/s')}: còn trọng lực không? Lực cản so với trọng lượng, hợp lực?`, 2))}
-${h3(4, 'II.3 · Lực nâng của chất lưu', '2·4')}
+${h3(4, 'II.3 · Lực nâng của chất lưu', '2·4')}${kw('Không khí nâng · nước nâng')}
 <div class="card" style="padding:1.2mm 3mm">
 <div><b>Khinh khí cầu:</b> lực đẩy Archimedes của ${f(25)} lớn hơn trọng lượng cả khí cầu nên bay lên. Khí nóng ${f(16)} hơn khí lạnh bên ngoài.</div>
 <div><b>Máy bay:</b> lực nâng do không khí ${f(25)} qua cánh, nên phải chạy đủ nhanh mới cất cánh.</div></div>
@@ -129,17 +133,16 @@ ${H.binhTran('Lực kế ở ba lần đo.')}</div>
 ${h3(2, 'II.4 · Lực đẩy Archimedes', '3·2')}
 <div class="card" style="padding:1.2mm 3mm">
 <div><b>Điểm đặt:</b> trọng tâm phần ${f(25)} bị vật chiếm chỗ.</div>
-<div><b>Phương</b> ${f(28)}, <b>chiều</b> từ ${f(28)}</div>
-<div><b>Độ lớn</b> bằng trọng lượng phần ${f(25)} bị chiếm chỗ: &nbsp;${nw(`${FA} = ${f(14)} = ${f(12)}`)} (dùng ${m('d=\\rho g')})</div>
-<div>${rho}: khối lượng riêng của ${f(25)} (kg/m³) · ${V}: thể tích ${f(25)} (m³)</div></div>
-${h3(3, 'II.5 · Vì sao có lực đẩy: chênh lệch áp suất', '3·3')}
+<div class="kw" style="margin:0">${f(20)} · hướng ${f(12)} · bằng trọng lượng ${f(16)} bị chiếm chỗ</div>
+<div class="fx" style="margin:.8mm 0 .4mm;padding:.6mm 7mm .5mm 3mm">${nw(`${FA} = ${f(14)} = ${f(12)}`)} (dùng ${m('d=\\rho g')}) · ${rho}: khối lượng riêng của ${f(20)} (kg/m³) · ${V}: thể tích ${f(20)} (m³)</div></div>
+${h3(3, 'II.5 · Chênh lệch áp suất', '3·3')}${kw(`Càng sâu · áp suất càng ${f(10)} · mặt ${f(10)} bị ép mạnh hơn`)}
 <div class="fig-side" style="${fs(44)}"><div class="card" style="padding:1.2mm 3mm;margin:0">
 <div>Áp suất ở độ sâu ${m('h')}: ${nw(`${m('p=p_0+')} ${f(14)}`)} &nbsp;(${m('p_0')}: áp suất khí quyển)</div>
 <div>Chênh nhau ${m('\\Delta h')}: ${nw(`${m('\\Delta p=')} ${f(14)}`)}, ${ck}có ${ck}không phụ thuộc ${m('p_0')}</div>
 <div>Mặt dưới sâu hơn ⇒ ${m('F_2')} ${f(10)} ${m('F_1')} (điền dấu); các mặt bên ${f(25)}</div>
 <div>${nw(`${m('F_2-F_1=\\Delta p\\cdot S=')} ${f(16)} ${m('=\\rho g V')} (vì ${m('\\Delta h\\cdot S=V')})`)}</div></div>
 ${H.hopApSuat('Hộp đáy S, cao Δh chìm hẳn.')}</div>
-${h3(4, 'II.6 · Nổi, lơ lửng hay chìm', '3·4')}
+${h3(4, 'II.6 · Nổi, lơ lửng hay chìm', '3·4')}${kw(`So trọng lượng ${P} với lực đẩy ${FA}`)}
 <table><tr><th style="width:42mm">Khi vật chìm hẳn</th><th>Vật sẽ</th></tr>
 <tr><td>${m('P\\gt F_A')}</td><td></td></tr>
 <tr><td>${m('P=F_A')}</td><td></td></tr>
@@ -151,10 +154,9 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BẪY · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '4·1')}
-<div class="card" style="padding:1mm 3mm">
-<div class="trap">${ck}<span><b>“Rơi đều là hết lực.”</b> Trọng lực vẫn còn nguyên; lực cản bằng trọng lượng, ${nw('hợp lực bằng 0.')}</span></div>
-<div class="trap">${ck}<span><b>“Lấy ${rho} của vật, ${V} cả vật.”</b> Lấy ${rho} của <b>chất lỏng</b>, ${V} <b>phần chìm</b>, đổi ra m³.</span></div>
-<div class="trap">${ck}<span><b>“Càng sâu, lực đẩy càng lớn.”</b> Áp suất tăng theo độ sâu, nhưng ${m('F_A=\\rho gV')} không có ${m('h')}. Chìm hẳn rồi thì sâu mấy cũng thế.</span></div></div>
+${bay('Bẫy 1: rơi đều là hết lực', `<div class="kw" style="display:inline-block;margin:0">Rơi đều: trọng lực còn không? Hợp lực bằng mấy?</div><div>Trọng lực vẫn còn nguyên; lực cản bằng trọng lượng, ${nw('hợp lực bằng 0.')}</div>`)}
+${bay(`Bẫy 2: lấy nhầm ${rho} và ${V} trong ${FA}`, `<div class="kw" style="display:inline-block;margin:0">${rho} chất lỏng · ${V} phần chìm · đổi ra m³</div><div>Không lấy ${rho} của vật, không lấy ${V} cả vật khi vật đang nổi.</div>`)}
+${bay('Bẫy 3: càng sâu, lực đẩy càng lớn', `<div class="kw" style="display:inline-block;margin:0">Chìm hẳn rồi · sâu mấy cũng thế</div><div>Áp suất tăng theo độ sâu, nhưng ${m('F_A=\\rho gV')} không có ${m('h')}.</div>`)}
 ${h3(2, 'IV · Trả bài 6 câu', '4·2')}
 ${box(`${tb('1. Nêu đặc điểm lực cản của chất lưu.')}${lines(2)}
 ${tb('2. Vật rơi trong không khí qua mấy giai đoạn? Kể tên.')}${lines(3)}
