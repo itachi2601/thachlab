@@ -1,0 +1,413 @@
+[
+ {
+  "id": 1154036,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Phương trình viết chữ trơn có <br> giữa câu, câu hỏi kết thúc dấu chấm và ghi \"Lấy 2 chữ số sau dấu phẩy\" thay cho yêu cầu làm tròn.",
+  "moi": {
+   "question": "Một vật dao động điều hoà theo phương trình $x = 4\\cos\\left(8\\pi t + \\dfrac{\\pi}{6}\\right)$ ($x$ tính bằng cm, $t$ tính bằng s). Chu kì dao động của vật bằng bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1154319,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng đề \"khoảng thời gian ngắn nhất để trạng thái dao động lặp lại như cũ gọi là\" với câu 3520 — trùng ý, giữ #3520."
+ },
+ {
+  "id": 1154326,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi tên đại lượng (ωt + φ) như câu 3348; đề còn lỗi \"dao động điều có\", \"Acos\" — trùng ý, giữ #3348."
+ },
+ {
+  "id": 1154330,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng ý \"đại lượng luôn dương là A và f\" với câu 684038, chỉ thêm li độ x; đề lỗi \"có có\" — trùng ý, giữ #684038."
+ },
+ {
+  "id": 1154331,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B9"
+  ],
+  "ly_do": "Ý vận dụng tỉ lệ số lần đập cánh (120 → 200) đứng đầu, trước các ý nhận biết chu kì, tần số góc; đổi thứ tự cho ý vận dụng xuống cuối.",
+  "moi": {
+   "statements": [
+    {
+     "text": "Chu kì dao động của cánh muỗi là 500 giây.",
+     "answer": false
+    },
+    {
+     "text": "Cánh ong thực hiện mỗi dao động trong 300 giây.",
+     "answer": false
+    },
+    {
+     "text": "Tần số góc dao động của cánh muỗi là 1000π rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Trong cùng một khoảng thời gian, nếu ong đập cánh 120 lần thì muỗi đập cánh 200 lần.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tần số $f_{muỗi}=500$ Hz, $f_{ong}=300$ Hz. Chu kì $T=\\dfrac{1}{f}$, tần số góc $\\omega=2\\pi f$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Chu kì cánh muỗi $T=\\dfrac{1}{500}=2\\cdot 10^{-3}$ s chứ không phải 500 s.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Chu kì cánh ong $T=\\dfrac{1}{300}\\ \\text{s}\\approx 3{,}33\\cdot 10^{-3}$ s chứ không phải 300 s.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $\\omega=2\\pi f=2\\pi\\cdot 500=1000\\pi$ rad/s.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Trong cùng thời gian, số lần đập cánh tỉ lệ với tần số: $\\dfrac{N_{muỗi}}{N_{ong}}=\\dfrac{500}{300}$ nên $N_{muỗi}=\\dfrac{5}{3}\\cdot 120=200$ lần.</p>"
+  }
+ },
+ {
+  "id": 1154335,
+  "ket_luan": "dat",
+  "tieu_chi": [],
+  "ly_do": "Bối cảnh nhịp tim đổi nhịp/phút sang Hz, có yêu cầu làm tròn hàng phần mười và đơn vị; lời giải đủ bước."
+ },
+ {
+  "id": 1155426,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng công thức T = 2π√(ℓ/g) và cùng bộ nhiễu thiếu 2π/đảo g, ℓ với câu 1152562 — trùng ý, giữ #1152562."
+ },
+ {
+  "id": 1155429,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B3",
+   "B11"
+  ],
+  "ly_do": "Đề cụt (\"Khi vật thực hiện một dao động tương ứng với pha…\"), số và π tách rời ngoài $…$; lời giải lặp \"Đáp án đúng là A\" trước dòng chốt.",
+  "moi": {
+   "question": "Khi vật dao động điều hoà thực hiện được một dao động toàn phần thì pha dao động biến thiên một lượng bằng",
+   "options": [
+    "$2\\pi$ rad.",
+    "$\\dfrac{\\pi}{2}$ rad.",
+    "0 rad.",
+    "$\\pi$ rad."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha dao động là $(\\omega t+\\varphi)$, tăng đều theo thời gian với tốc độ $\\omega$.</p><p class=\"text-base leading-relaxed my-2\">Một dao động toàn phần kéo dài một chu kì $T$: $\\Delta(\\omega t+\\varphi)=\\omega T=\\dfrac{2\\pi}{T}\\cdot T=2\\pi$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $\\pi$ rad ứng với nửa dao động, $\\dfrac{\\pi}{2}$ rad ứng với một phần tư dao động; 0 rad là nhầm “trạng thái lặp lại” thành “pha không đổi”.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1155433,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu 0,1 s và 0,2 s không ứng với lỗi tư duy rõ; thiếu nhiễu kinh điển 0,4 s (coi biên âm → biên dương là một chu kì).",
+  "moi": {
+   "options": [
+    "0,2 s.",
+    "0,8 s.",
+    "1,6 s.",
+    "0,4 s."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ biên âm đến biên dương vật đi hết nửa dao động toàn phần, nên thời gian đó bằng $\\dfrac{T}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$\\dfrac{T}{2}=0{,}4$ s nên $T=2\\cdot 0{,}4=0{,}8$ s.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $0{,}4$ s là coi đi từ biên âm đến biên dương đã hết một chu kì; $1{,}6$ s là coi $0{,}4$ s bằng $\\dfrac{T}{4}$ (thời gian từ biên về vị trí cân bằng); $0{,}2$ s là chia $0{,}4$ s cho 2 thay vì nhân 2.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Chia 0,4 s cho 2 thay vì nhân 2.",
+    "C": "Coi 0,4 s là T/4 (thời gian từ biên về vị trí cân bằng).",
+    "D": "Coi đi từ biên âm đến biên dương là hết một chu kì."
+   }
+  }
+ },
+ {
+  "id": 1155436,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng đề \"khoảng thời gian để vật thực hiện được một dao động toàn phần gọi là\" với câu 684052 — trùng ý, giữ #684052."
+ },
+ {
+  "id": 1155695,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B11"
+  ],
+  "ly_do": "Đọc pha ban đầu là hằng số cộng với ωt như câu 3352; phương án còn \".t\", \"\\left(rad\\right)\" dính chữ — trùng ý, giữ #3352."
+ },
+ {
+  "id": 1155698,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B11"
+  ],
+  "ly_do": "Nhiễu 12,5 cm là số bịa (không ứng lỗi nào); đơn vị viết trong $…$ dính số. Thay bằng 20 cm (nhầm A = 2L).",
+  "moi": {
+   "question": "Một vật dao động điều hoà có quỹ đạo là một đoạn thẳng dài 10 cm. Biên độ dao động của vật là",
+   "options": [
+    "2,5 cm.",
+    "10 cm.",
+    "20 cm.",
+    "5 cm."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Vật dao động giữa hai biên $-A$ và $+A$ nên chiều dài quỹ đạo $L=2A$.</p><p class=\"text-base leading-relaxed my-2\">$A=\\dfrac{L}{2}=\\dfrac{10}{2}=5$ cm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $10$ cm là chiều dài quỹ đạo chứ không phải biên độ; $20$ cm là nhân đôi thay vì chia đôi ($A=2L$); $2{,}5$ cm là coi chiều dài quỹ đạo bằng $4A$ (quãng đường đi trong một chu kì).</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Coi chiều dài quỹ đạo bằng 4A (quãng đường một chu kì).",
+    "B": "Đây là chiều dài quỹ đạo L = 2A, không phải biên độ.",
+    "C": "Nhân đôi thay vì chia đôi: lấy A = 2L."
+   }
+  }
+ },
+ {
+  "id": 1155701,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề xưng \"Em hãy nhận định\"; ý a viết \"định luật hàm sin hay hàm cos\" lủng củng; ý d viết \"20 giây\", \"$4 Hz.$\" dính đơn vị.",
+  "moi": {
+   "question": "Xét các phát biểu sau về dao động điều hoà.",
+   "statements": [
+    {
+     "text": "Dao động điều hoà là dao động trong đó li độ của vật là một hàm côsin (hay sin) của thời gian.",
+     "answer": true
+    },
+    {
+     "text": "Số dao động mà vật thực hiện được trong 1 giây là chu kì.",
+     "answer": false
+    },
+    {
+     "text": "Độ dời lớn nhất của vật ra khỏi vị trí cân bằng trong quá trình dao động gọi là biên độ.",
+     "answer": true
+    },
+    {
+     "text": "Một chất điểm dao động điều hoà, trong 20 s thực hiện được 80 dao động thì tần số dao động là 4 Hz.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1155702,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Đề xưng \"Em hãy nhận định\"; \"$0,2 s$\", \"$8 cm$\", \"$40\\pi (cm/s)$\" để đơn vị trong $…$ dính số.",
+  "moi": {
+   "question": "Một chất điểm dao động điều hoà trên đoạn thẳng dài 8 cm với chu kì dao động là 0,2 s.",
+   "statements": [
+    {
+     "text": "Chu kì là thời gian chất điểm thực hiện hết một dao động toàn phần.",
+     "answer": true
+    },
+    {
+     "text": "Biên độ dao động của chất điểm là 8 cm.",
+     "answer": false
+    },
+    {
+     "text": "Tần số dao động của chất điểm là 5 Hz.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ cực đại của chất điểm trong quá trình dao động là $40\\pi$ cm/s.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1155705,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10"
+  ],
+  "ly_do": "Đề dạng mệnh lệnh \"Tính chu kì…\", chưa nêu yêu cầu làm tròn; đáp số 0,45 giữ nguyên.",
+  "moi": {
+   "question": "Một vật nhỏ dao động điều hoà dọc theo trục Ox. Trong 0,15 phút vật thực hiện được 20 dao động toàn phần. Chu kì dao động của vật bằng bao nhiêu giây (làm tròn kết quả đến chữ số hàng phần trăm)?"
+  }
+ },
+ {
+  "id": 1157364,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng ý T = 2π/ω với bộ nhiễu 2πω, π/ω như câu 684927 — trùng ý, giữ #684927."
+ },
+ {
+  "id": 1157367,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B3"
+  ],
+  "ly_do": "Đọc biên độ từ hệ số trước cos như câu 3353; đề còn dữ kiện thừa \"Lấy π² = 10\" — trùng ý, giữ #3353."
+ },
+ {
+  "id": 1157368,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Đọc tần số góc là hệ số của t trong phương trình như câu 3351 — trùng ý, giữ #3351."
+ },
+ {
+  "id": 1157369,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Tính pha tại một thời điểm từ phương trình có pha ban đầu khác 0 như câu 684057; dấu ngoặc đóng nằm lệch trong $…$ — trùng ý, giữ #684057."
+ },
+ {
+  "id": 1157373,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Công thức ω = √(k/m) của con lắc lò xo như câu 684928 — trùng ý, giữ #684928."
+ },
+ {
+  "id": 1157376,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "Phương trình hỏng ngoặc \"\\cos\\left((2\\right)\\pi t…\" và thiếu đơn vị t; các ý viết \"A = 20 cm\", \"(rad/s)\" ngoài $…$.",
+  "moi": {
+   "question": "Một vật dao động điều hoà với phương trình $x=20\\cos\\left(2\\pi t+\\dfrac{\\pi}{2}\\right)$ ($x$ tính bằng cm, $t$ tính bằng s).",
+   "statements": [
+    {
+     "text": "Biên độ dao động là $A = 20$ cm.",
+     "answer": true
+    },
+    {
+     "text": "Tần số góc của vật là $2\\pi$ rad/s.",
+     "answer": true
+    },
+    {
+     "text": "Pha ban đầu là $\\pi$ rad.",
+     "answer": false
+    },
+    {
+     "text": "Đồ thị li độ – thời gian của vật có dạng hình sin.",
+     "answer": true
+    }
+   ]
+  }
+ },
+ {
+  "id": 1157379,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B10",
+   "B2"
+  ],
+  "ly_do": "Trả lời ngắn có đáp án chữ \"Hz\" (không phải số, máy không chấm được); cùng ý đơn vị tần số với câu 1159262 — trùng ý, giữ #1159262."
+ },
+ {
+  "id": 1157380,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B10",
+   "B11"
+  ],
+  "ly_do": "Thiếu dấu cách \"4 s.Tần số\"; \"chữ số thập phân thứ nhất\" đổi sang cách ghi của đề Bộ \"hàng phần mười\", đáp số 1,6 giữ nguyên.",
+  "moi": {
+   "question": "Một vật nhỏ dao động điều hoà dọc theo trục Ox với biên độ 8 cm, chu kì 4 s. Tần số góc của vật bằng bao nhiêu rad/s (làm tròn kết quả đến chữ số hàng phần mười)?"
+  }
+ },
+ {
+  "id": 1158845,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng đề \"khoảng thời gian để vật thực hiện được một dao động gọi là\" với câu 684052 — trùng ý, giữ #684052."
+ },
+ {
+  "id": 1158846,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Hỏi tên đại lượng \"số dao động trong một giây\" như câu 3381 — trùng ý, giữ #3381."
+ },
+ {
+  "id": 1158847,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu gia tốc, động năng, quỹ đạo không ứng hiểu lầm nào về biên độ; thay bằng li độ, chiều dài quỹ đạo (2A), pha dao động.",
+  "moi": {
+   "options": [
+    "li độ.",
+    "biên độ.",
+    "chiều dài quỹ đạo.",
+    "pha dao động."
+   ],
+   "answer": 1,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Li độ $x=A\\cos(\\omega t+\\varphi)$ với $|\\cos(\\omega t+\\varphi)|\\le 1$ nên $|x|\\le A$: độ lớn cực đại của li độ chính là biên độ $A$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì li độ là độ dịch chuyển tại từng thời điểm, có thể âm hoặc bằng 0; chiều dài quỹ đạo bằng $2A$, gấp đôi độ lớn cực đại của li độ; pha dao động là góc $(\\omega t+\\varphi)$ đo bằng rad, không phải độ dịch chuyển.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Li độ là giá trị tức thời; độ lớn cực đại của nó mới là biên độ.",
+    "C": "Chiều dài quỹ đạo bằng 2A, gấp đôi độ lớn cực đại của li độ.",
+    "D": "Pha dao động là góc (rad), không phải độ dịch chuyển."
+   }
+  }
+ },
+ {
+  "id": 1158848,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7"
+  ],
+  "ly_do": "Nhiễu thế năng, quãng đường, cơ năng không liên quan pha, quá dễ loại; thay bằng tần số, pha ban đầu, chu kì.",
+  "moi": {
+   "options": [
+    "tần số.",
+    "pha ban đầu.",
+    "tần số góc.",
+    "chu kì."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Pha dao động $(\\omega t+\\varphi)$ tăng đều theo thời gian; mỗi giây pha tăng thêm $\\omega$ rad, nên $\\omega$ (rad/s) cho biết tốc độ biến thiên của pha và được gọi là tần số góc.</p><p class=\"text-base leading-relaxed my-2\">Sai vì tần số $f$ là số dao động toàn phần trong một giây (Hz), liên hệ $\\omega=2\\pi f$; pha ban đầu $\\varphi$ là pha lúc $t=0$, không đổi theo thời gian; chu kì là thời gian thực hiện một dao động toàn phần.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Tần số là số dao động trong 1 s; tốc độ biến thiên của pha là ω = 2πf.",
+    "B": "Pha ban đầu là pha lúc t = 0, là hằng số.",
+    "D": "Chu kì là thời gian một dao động toàn phần, không phải tốc độ."
+   }
+  }
+ },
+ {
+  "id": 1159256,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng phương trình x = Acos(ωt − π/3) và cùng bốn phương án với câu 3359 — trùng ý, giữ #3359."
+ },
+ {
+  "id": 1159258,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2",
+   "B5"
+  ],
+  "ly_do": "Đọc tần số góc từ phương trình như câu 3351; phương án \"Tất cả các phương án đều sai\" và nhiễu 12,5 rad/s không ứng lỗi nào — trùng ý, giữ #3351."
+ },
+ {
+  "id": 1159259,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Nhận pha dao động tại thời điểm t là cả biểu thức trong dấu cos như câu 3379; nhiễu \"πt + 0,5π\" bịa — trùng ý, giữ #3379."
+ }
+]
