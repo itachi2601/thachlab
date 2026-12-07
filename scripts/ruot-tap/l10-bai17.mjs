@@ -39,6 +39,8 @@ const { head, h3, foot } = K;
 const fs = (w, extra = '') => `grid-template-columns:1fr ${w}mm;${extra}`;
 const tb = (s) => `<div><b>${s}</b><span class="ck" style="float:right;margin:0"></span></div>`;
 const cau = (s, k) => `<div style="padding-top:1mm;line-height:1.35">${s}</div>${lines(k)}`;
+// Dòng từ khoá 🔑 của web (khung .kw): cùng dòng với tiêu đề mục khi tiêu đề ngắn; chữ đáp án vẫn để ô trống.
+const kw = (s) => `<div class="kw" style="display:inline-block;margin:0 0 0 3mm">${s}</div>`;
 const dong = (s) => `<div style="margin:.3mm 0">${s}</div>`;
 const g10 = nw(m('g=10\\ \\mathrm{m/s^2}'));
 const g98 = nw(m('g=9{,}8\\ \\mathrm{m/s^2}'));
@@ -70,12 +72,12 @@ ${H.diaCD('Đĩa treo đứng yên trên đinh.')}</div>
 </div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(2)}</div>
-${h3(4, 'II.1 · Trọng lực', '1·4')}
+${h3(4, 'II.1 · Trọng lực', '1·4')}${kw(`Trái Đất hút · ${f(18)} · ${f(18)} · ${m('P=')} ${f(8)}`)}
 <div class="card fig-side" style="${fs(28)};padding:1.2mm 3mm"><div>
 <div>Trọng lực là lực ${f(25)} giữa Trái Đất và vật, kí hiệu ${vP}.</div>
 <div>Điểm đặt: trọng tâm ${m('G')} của vật.</div>
 <div>Phương: ${f(25)} · Chiều: ${f(25)}</div>
-<div style="margin:.6mm 0">Độ lớn: ${m('P=')} ${f(14)}</div><div style="margin:0 0 .6mm">Đơn vị: ${m('P')} ${f(14)}, ${m('m')} ${f(14)}, ${m('g')} ${f(18)}</div>
+<div class="fx" style="margin:1mm 0 .8mm"><div class="ten">Độ lớn trọng lực</div>${m('P=')} ${f(14)} &nbsp;· Đơn vị: ${m('P')} ${f(10)}, ${m('m')} ${f(10)}, ${m('g')} ${f(14)}</div>
 <div>Dây dọi của thợ xây chỉ phương ${f(25)}.</div>
 ${wl('Ở hai phía Trái Đất, hai dây dọi có song song không? Vì sao?', 2)}</div>
 ${H.dayDoi()}</div>
@@ -83,7 +85,7 @@ ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('TRỌNG TÂM · TRỌNG LƯỢNG')}
-${h3(1, 'II.2 · Trọng tâm', '2·1')}
+${h3(1, 'II.2 · Trọng tâm', '2·1')}${kw(`${f(18)} trọng lực · có thể ${f(14)} vật`)}
 <div class="card" style="padding:1.2mm 3mm">
 <div>Trọng tâm là ${f(25)} của trọng lực.</div>
 <div>Vật phẳng, mỏng, đồng chất, đối xứng: trọng tâm ở ${f(25)} (thước thẳng: ${f(25)}; đĩa tròn: ${f(25)}).</div>
@@ -95,7 +97,7 @@ ${h3(2, 'Thí nghiệm: tìm trọng tâm tấm bìa bằng dây dọi', '2·2')
 <div><b>Rút ra:</b> vật treo đứng yên khi trọng tâm nằm ${f(25)} điểm treo.</div>
 ${wl('Cần ít nhất mấy lần treo để tìm G? Lần thứ ba để làm gì?', 2)}</div>
 ${H.biaDayDoi()}</div>
-${h3(3, 'II.3 · Trọng lượng', '2·3')}
+${h3(3, 'II.3 · Trọng lượng', '2·3')}${kw(`Độ lớn trọng lực · ${m('m')} ${f(14)} · ${m('P')} đổi theo ${f(8)}`)}
 <table><tr><th style="width:30mm"></th><th>Khối lượng ${m('m')}</th><th>Trọng lượng ${m('P')}</th></tr>
 <tr><td>Đơn vị · đo bằng</td><td></td><td></td></tr>
 <tr><td>Đổi chỗ đặt vật</td><td></td><td></td></tr>
@@ -115,20 +117,19 @@ ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('LỰC CĂNG DÂY · HỆ VẬT NỐI DÂY QUA RÒNG RỌC')}
-${h3(1, 'II.4 · Lực căng dây', '3·1')}
+${h3(1, 'II.4 · Lực căng dây', '3·1')}${kw(`Dây bị kéo · ${f(12)} dây · kéo vật ${f(12)} dây`)}
 <div class="card fig-side" style="${fs(30)};padding:1.2mm 3mm"><div>
 <div>Dây bị kéo thì tại mọi điểm trên dây xuất hiện lực căng ${vT}.</div>
 <div>Điểm đặt: ${f(45)}</div>
-<div>Phương: ${f(45)} · Chiều: ${f(45)}</div>
-<div>Dây chỉ ${f(14)}, không ${f(14)}.</div>
+<div>Phương: ${f(30)} · Chiều: ${f(30)}</div>
 <div>Dây nhẹ: ${m('T')} ${f(25)} ở mọi điểm, kể cả qua ròng rọc nhẹ.</div>
-<div>Đèn đứng yên: ${m('T')} ${f(12)} ${m('P')} của đèn.</div></div>
-${H.denTreo()}</div>
-${h3(2, 'II.5 · Hệ vật nối dây qua ròng rọc', '3·2')}
+<div>Dây chỉ ${f(12)}, không ${f(12)}. &nbsp;Đèn đứng yên: ${m('T')} ${f(8)} ${m('P')}.</div></div>
+${H.denTreo('Vẽ T lên đèn (1), móc (2).')}</div>
+${h3(2, 'II.5 · Hệ vật nối dây', '3·2')}${kw(`Dây nhẹ không dãn · cùng ${f(12)} · cùng ${m('T')}`)}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
 <div>Dây không dãn: các vật có cùng ${f(25)}.</div>
-<div>Dây nhẹ, ròng rọc nhẹ nhẵn: ${nw(`${m('T_1')} ${f(10)} ${m('T_2')}`)}.</div>
-<div>Cách giải: viết ${m('\\vec F=m\\vec a')} ${f(25)} cho từng vật, chiều dương theo ${f(25)} của vật đó; ${f(14)} các phương trình để khử ${m('T')}.</div></div>
+<div class="fx" style="margin:.8mm 0 .4mm"><div class="ten">Phương trình cho từng vật (dây, ròng rọc nhẹ)</div>${m('\\vec F=m\\vec a')} viết ${f(16)} cho từng vật · ${nw(`${m('T_1')} ${f(8)} ${m('T_2')}`)}</div>
+<div>Chiều dương theo ${f(25)} của vật đó; ${f(14)} các phương trình để khử ${m('T')}.</div></div>
 ${H.heLyThuyet()}</div>
 ${h3(3, 'Thí nghiệm: lực kế kéo dây vắt qua ròng rọc', '3·3')}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
@@ -137,13 +138,13 @@ ${h3(3, 'Thí nghiệm: lực kế kéo dây vắt qua ròng rọc', '3·3')}
 <div><b>Rút ra:</b> ròng rọc đổi ${f(25)} của dây nhưng lực căng hai bên ${f(25)}.</div></div>
 ${H.rongRocLucKe()}</div>
 ${h3(4, 'III · Ba cái bẫy hay sập', '3·4')}
-<div class="card" style="padding:1mm 3mm">
-<div class="trap">${ck}<span><b>“Em nặng 50 kg.”</b> kg đo ${f(25)}; trọng lượng đo bằng ${f(25)}.</span></div>
-<div class="trap">${ck}<span><b>“Lực căng luôn bằng trọng lượng.”</b> Chỉ đúng khi vật ${f(45)}.</span></div>
-<table style="margin:.4mm 0 .8mm"><tr><th style="width:54mm">Gia tốc của vật treo</th><th>Chiều dương theo ${m('\\vec a')}, định luật 2</th><th style="width:16mm">So ${m('T')}, ${m('P')}</th></tr>
-<tr><td>${m('\\vec a')} hướng lên (lên nhanh dần, xuống chậm dần)</td><td>${f(54)}<br>⇒ ${nw(`${m('T=m(g')}${f(8)}${m('a)')}`)}</td><td></td></tr>
-<tr><td>${m('\\vec a')} hướng xuống (xuống nhanh dần, lên chậm dần)</td><td>${f(54)}<br>⇒ ${nw(`${m('T=m(g')}${f(8)}${m('a)')}`)}</td><td></td></tr></table>
-<div class="fig-side" style="${fs(24)};gap:2mm"><div class="trap" style="margin:0">${ck}<span><b>“Vẽ ${vT} chĩa vào vật.”</b> Gốc ${vT} ở ${f(25)}, mũi chĩa ${f(25)}. Con lắc lệch: vẽ ${vT} lên quả cầu ở hình bên.</span></div>${H.conLac('')}</div></div>
+<div class="bay" style="margin:.8mm 0 .4mm;padding:.8mm 6mm .6mm 3mm"><div class="nhan" style="display:inline-block">Bẫy 1: “Em nặng 50 kg”</div><div class="kw" style="display:inline-block;margin:0 0 0 4mm">kg là ${f(22)} · N là ${f(22)}</div></div>
+<div class="bay" style="margin:.8mm 0 .4mm;padding:.8mm 6mm .6mm 3mm"><div class="nhan">Bẫy 2: “Lực căng luôn bằng trọng lượng vật treo”</div><div class="kw" style="display:inline-block;margin:0 3mm 0 0">Có gia tốc · ${m('T')} ${f(8)} ${m('P')}</div>Chỉ đúng khi vật ${f(45)}.
+<table class="rk" style="margin:.4mm 0 .6mm;width:100%"><tr><th style="width:48mm">Gia tốc của vật treo</th><th>Chiều dương theo ${m('\\vec a')}, định luật 2</th><th style="width:20mm">So ${m('T')}, ${m('P')}</th></tr>
+<tr><td style="text-align:left">${m('\\vec a')} hướng lên (lên nhanh dần, xuống chậm dần)</td><td>${f(14)} ⇒ ${nw(`${m('T=m(g')}${f(8)}${m('a)')}`)}</td><td></td></tr>
+<tr><td style="text-align:left">${m('\\vec a')} hướng xuống (xuống nhanh dần, lên chậm dần)</td><td>${f(14)} ⇒ ${nw(`${m('T=m(g')}${f(8)}${m('a)')}`)}</td><td></td></tr></table>
+</div>
+<div class="bay fig-side" style="${fs(24)};gap:2mm;margin:.8mm 0 0;padding:.8mm 6mm .6mm 3mm"><div><div class="nhan">Bẫy 3: vẽ lực căng chĩa vào trong vật</div>Gốc ${vT} ở ${f(25)}, mũi chĩa ${f(25)}. Con lắc lệch: vẽ ${vT} lên quả cầu ở hình bên.</div>${H.conLac('')}</div>
 ${foot(3)}</section>`;
 
 const p4 = `<section class="page">
@@ -184,7 +185,7 @@ ${h3(4, 'Câu đổi chiều (bài toán mẫu)', '5·4')}
 ${box(wl(`Đề gốc (${kg('2')}, ${kg('0{,}5')}, ${g10}), tay giữ chặt khối ${m('A')}: lực căng bằng bao nhiêu? Lớn hơn hay nhỏ hơn ${N('4')} lúc thả tay?`, 2)
  + wl(`Thay ${m('A')} bằng khối ngày càng nặng: ${m('T')} tăng hay giảm, có vượt ${N('5')} không? Gợi ý: xét phương trình của vật ${m('B')}.`, 2))}
 ${h3(5, 'VI · Mang về: điều em dễ quên nhất', '5·5')}
-${box(wl('1.', 3) + wl('2.', 3) + wl('3.', 3))}
+<div class="chot" style="margin:1.2mm 0 0;padding:.6mm 7mm .4mm 3mm"><div class="nhan">Chốt bài</div>${wl('1.', 3) + wl('2.', 3) + wl('3.', 2)}</div>
 ${foot(5)}</section>`;
 
 // Ô đáp số đặt cuối đúng dòng của ý (như trang Bài tương tự) thay hàng ô đáp số của khung → mỗi dạng bớt 8,5 mm, trang 6 vừa 3 dạng.
