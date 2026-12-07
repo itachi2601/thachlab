@@ -32,8 +32,8 @@ def chup():
         print("chụp", ten)
 
 # ---------------- dien thoai ----------------
-PW, PH = 740, 1280                 # man hinh dien thoai tren khung video
-PX0, PY0 = (W - PW) // 2, 500      # goc tren trai man hinh
+PW, PH = 600, 1300                 # man hinh dien thoai dung ti le that 390x844 (~9:19,5)
+PX0, PY0 = (W - PW) // 2, 490      # goc tren trai man hinh
 SRC_W = 780; K = PW / SRC_W        # anh chup rong 780 px (390 CSS x2)
 VIEW = int(PH / K)                 # chieu cao vung nhin trong anh nguon
 HEAD = 92; TAB = 124               # thanh dau trang + thanh tab duoi (px nguon) giu co dinh khi cuon
@@ -67,6 +67,7 @@ def dien_thoai(img, man, k, dy=0):
     lop.paste((15, 23, 42, 255), (0, 0), bong)
     ImageDraw.Draw(lop).rounded_rectangle([40, 40, 40 + PW + 2 * b, 40 + PH + 2 * b], 84, fill=BEZEL + (255,))
     lop.paste(man, (40 + b, 40 + b), bo_goc(PW, PH, 62))
+    ImageDraw.Draw(lop).rounded_rectangle([40 + b + PW / 2 - 70, 40 + b + 14, 40 + b + PW / 2 + 70, 40 + b + 50], 18, fill=BEZEL + (255,))  # dao camera
     if k < 0.99:
         a = lop.getchannel("A").point(lambda p: int(p * k)); lop.putalpha(a)
     img.paste(lop, (x0 - 40, y0 - 40), lop)
@@ -102,7 +103,7 @@ def tieu_de(d, t, T, nhan, dong, ngay=False):
         dtext(d, (W / 2 - sx, 260 + j * 86 + (43 if len(ls) == 1 else 0)), l, f, INK, a)
 
 def chan(d, a=1.0):
-    chu(d, (W / 2, 1855), "thachlab.id.vn", 40, MUTED, a, bold=False)
+    chu(d, (W / 2, 1872), "thachlab.id.vn", 40, MUTED, a, bold=False)
 
 # ---------------- canh ----------------
 def canh_anh(ten, y0, y1, nhan, dong):
@@ -118,19 +119,54 @@ def canh_anh(ten, y0, y1, nhan, dong):
 CLIP_SRC = os.path.expanduser("~/Downloads/v14044g50000dc8oqrnog65qq8f8rfpg.MOV")
 CLIP_DIR = os.path.join(RA, "clip-xoay"); CLIP_T0, CLIP_DUR = 4.0, 7.6   # 4,0 s vao spin tay dang -> ~9 s thu tay, quay nhanh
 TM = "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv"
+# Bam theo nguoi truot (thay muon hinh minh to, ngay giua): tam nguoi doc tay tren khung 576x1024 moi 0,5 s
+# (giay clip goc, x, y), noi suy + lam muot nhu may lia; khung cat ZOOM lan. Chu gan san trong clip goc (giay 2-6) roi vao
+# y ~1300-1500 khung ra -> the tieu de nen dam (THE_Y) che dung vung do..
+TAM = [(4.0, 200, 640), (4.5, 280, 640), (5.0, 298, 640), (5.5, 312, 640), (6.0, 318, 640), (6.5, 313, 640), (7.0, 322, 640),
+       (7.5, 322, 640), (8.0, 333, 640), (8.5, 333, 640), (9.0, 337, 640), (9.5, 337, 640), (10.0, 340, 640),
+       (10.5, 338, 640), (11.0, 342, 640), (11.6, 345, 640)]
+ZOOM = 2.0     # clip phat toan man hinh 9:16 (thay 7/12: khung dien thoai lam sai ti le, phong 2,6 bi nhoe)
+def tam_tai(t):
+    for (t0, x0, y0), (t1, x1, y1) in zip(TAM, TAM[1:]):
+        if t <= t1:
+            k = ease((t - t0) / (t1 - t0)) if t >= t0 else 0
+            return lerp(x0, x1, k) * 1.875, lerp(y0, y1, k) * 1.875
+    return TAM[-1][1] * 1.875, TAM[-1][2] * 1.875
 def chup_clip():
-    os.makedirs(CLIP_DIR, exist_ok=True)
+    import shutil, tempfile
+    os.makedirs(CLIP_DIR, exist_ok=True); tam = tempfile.mkdtemp(dir=RA)
     subprocess.run([FF, "-loglevel", "error", "-y", "-ss", str(CLIP_T0), "-t", str(CLIP_DUR), "-i", CLIP_SRC, "-vf",
-        f"{TM},crop=640:1107:200:373,scale={PW}:{PH}:flags=lanczos,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
+        f"{TM},format=rgb24,fps={FPS}", "-q:v", "2", os.path.join(tam, "%04d.jpg")], check=True)
+    ch = 1920 / ZOOM; cw = 1080 / ZOOM; fs = sorted(os.listdir(tam))
+    xs = [tam_tai(CLIP_T0 + i / FPS) for i in range(len(fs))]
+    sm = []                                   # lam muot 0,5 s (may lia, khong giat)
+    for i in range(len(xs)):
+        w = xs[max(0, i - 7): i + 8]; sm.append((sum(a for a, _ in w) / len(w), sum(b for _, b in w) / len(w)))
+    for i, f in enumerate(fs):
+        cx, cy = sm[i]; x0 = max(0, min(1080 - cw, cx - cw / 2)); y0 = max(0, min(1920 - ch, cy - 600 / ZOOM))   # tam nguoi o y ~600 khung ra (giua vung hinh 0-1180)
+        im = Image.open(os.path.join(tam, f)).crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch)))
+        im.resize((W, H), Image.LANCZOS).save(os.path.join(CLIP_DIR, f), quality=90)
+    shutil.rmtree(tam)
     print("khung clip:", len(os.listdir(CLIP_DIR)))
 
+def _phu_toi():
+    g = Image.new("L", (1, H))
+    for y in range(H): g.putpixel((0, y), 255 if y >= 1180 else int(255 * ease((y - 1080) / 100)) if y > 1080 else int(110 * ease((240 - y) / 240)))
+    return g.resize((W, H))
+PHU = _phu_toi(); NEN_CLIP = (15, 23, 42)   # nen dam duoi y 1180 che chu gan san trong clip goc (ra y ~1200-1460)
 def canh_clip(nhan, dong, mo_dau=False):
-    """mo_dau: canh mo clip -- hien ngay tu khung 0 (anh thu nho tren mang xa hoi lay khung dau)."""
+    """Clip toan man hinh 9:16, the tieu de nen dam o duoi. mo_dau: hien ngay tu khung 0 (anh thu nho mang xa hoi)."""
     def draw(img, d, t, T):
-        k = (1.0 if mo_dau else ease(t / 0.45)) * (1 - ease((t - T + 0.35) / 0.35)); dy = 0 if mo_dau else (1 - ease(t / 0.55)) * 160
         n = len(os.listdir(CLIP_DIR)); i = min(n, max(1, int(t * FPS) + 1))
-        dien_thoai(img, Image.open(os.path.join(CLIP_DIR, f"{i:04d}.jpg")).convert("RGB"), k, dy)
-        d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong, mo_dau); chan(d)
+        v = Image.open(os.path.join(CLIP_DIR, f"{i:04d}.jpg")).convert("RGB")
+        v.paste(NEN_CLIP, (0, 0), PHU)
+        k = (1.0 if mo_dau else ease(t / 0.4)) * (1 - ease((t - T + 0.35) / 0.35))
+        img.paste(Image.blend(img, v, k)); IMG_REF[0] = img; d = ImageDraw.Draw(img, "RGBA")
+        a = (1.0 if mo_dau else appear(t, 0.1, 0.4)) * (1 - appear(t, T - 0.35, 0.35))
+        chu(d, (W / 2, 1330), nhan, 40, (147, 197, 253), a)
+        for j, l in enumerate(dong.split("\n")[:2]):
+            chu(d, (W / 2, 1450 + j * 100), l, 80, WHITE, a)
+        chu(d, (W / 2, 1872), "thachlab.id.vn", 40, (226, 232, 240), a, bold=False)
     return draw
 
 def mo(img, d, t, T):
