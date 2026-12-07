@@ -129,6 +129,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 .fig svg [stroke="#fb923c"]{stroke:#c2410c}
 .f3 svg text{font-size:19px}
 .f4 svg{overflow:visible}
+.hai>.fig.f3b{width:52%} .f3b svg text{font-size:19px}
 .f4 svg text{font-size:18px}
 .f4 svg text[x="136"],.f4 svg text[y="95"]{display:none}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.f7,.gian{height:auto;flex:none}}
@@ -146,13 +147,11 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   <div class="top"><span class="so">Vật lí 11 · Bài 24</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 24 · tr.25</span></div>
   <div class="giua">
     <h1>Nguồn điện</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
     <ul>
       <li>Pin khác tụ điện đã nạp ở chỗ nào?</li>
       <li>Số "1,5 V" trên vỏ pin nói gì?</li>
-      <li>$I=\dfrac{\mathcal E}{R+r}$ và vì sao nối tắt pin lại nguy hiểm.</li>
+      <li>$I=\dfrac{\mathcal E}{R+r}$ · vì sao nối tắt pin nguy hiểm?</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Mô phỏng: PhET Interactive Simulations, ĐH Colorado Boulder (CC BY 4.0) · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -196,12 +195,13 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 <section class="man" id="m2b">
   <div class="top"><span class="so">2/6 · Nguồn điện</span><span>phút 3–9</span><span class="tap">tr.25 · ô 25·4 · khung dưới</span></div>
   <div class="giua">
-    <p class="fx" style="font-size:1em;text-align:left"><b>Nguồn điện:</b> thiết bị tạo ra và <b class="o">duy trì</b> hiệu điện thế giữa hai cực (+) và (−), nhờ đó duy trì <b class="o">dòng điện</b> trong mạch kín.</p>
+    <p class="kw">🔑 Tạo và <span class="o">duy trì</span> hiệu điện thế · dòng chạy mãi</p>
+    <p><b>Nguồn điện</b> <b class="o">duy trì</b> hiệu điện thế giữa hai cực, nhờ đó duy trì <b class="o">dòng điện</b> trong mạch kín.</p>
     <p class="nho">Duy trì = giữ cho hiệu điện thế không về 0 dù dòng điện vẫn chạy.</p>
-    <p class="hoi">Ba nguồn điện em dùng hằng ngày?</p>
+    <p class="nho">Ba nguồn điện em dùng hằng ngày?</p>
     <button class="mo" data-mo="n2">Mở: ví dụ</button>
     <div class="an" id="n2" hidden><p>Pin tiểu, pin điện thoại, ắc quy xe máy, máy phát điện (nhà máy điện).</p></div>
-    <p class="hoi">Tụ điện đã nạp có hiệu điện thế giữa hai bản. Tụ có phải nguồn điện không?</p>
+    <p class="nho">Tụ điện đã nạp có hiệu điện thế giữa hai bản. Tụ có phải nguồn điện không?</p>
   </div>
 </section>
 
@@ -239,13 +239,16 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 
 <section class="man" id="m3b">
   <div class="top"><span class="so">3/6 · Lực lạ</span><span>phút 9–15</span><span class="tap">tr.26 · ô 26·2 · dòng 3–5</span></div>
-  <div class="giua">
-    <p>Lực điện không làm nổi: cần <b>lực lạ</b>, khác bản chất lực điện.</p>
-    <p>Trong pin: lực <span class="an-o" data-o="l3b"><b class="o">hoá học</b></span> · trong máy phát điện: lực <span class="an-o" data-o="l3b"><b class="o">điện từ</b></span>.</p>
-    <p>Trong nguồn: công lực lạ $A_{\text{l}}$ <span class="an-o" data-o="l3b"><b class="o">&gt;</b></span> độ lớn công cản của lực điện $A_{\text{đ}}$.</p>
-    <p>Mạch kín: dòng ra ở cực <span class="an-o" data-o="l3b"><b class="o">(+)</b></span>, qua $R$, vào cực <span class="an-o" data-o="l3b"><b class="o">(−)</b></span>, rồi lực lạ đưa lên cực <span class="an-o" data-o="l3b"><b class="o">(+)</b></span>.</p>
+  <div class="hai">
+    <div class="fig f3b"><svg viewBox="0 0 440 256" role="img" aria-label="Mạch kín gồm nguồn và bóng đèn. Ở mạch ngoài dòng điện đi từ cực dương qua đèn về cực âm. Bên trong nguồn, lực lạ đẩy điện tích dương từ cực âm lên cực dương, ngược chiều điện trường và lực điện; dòng điện trong nguồn đi từ cực âm lên cực dương."><g transform="translate(0,8)"><rect x="140" y="50" width="150" height="140" rx="8" fill="rgba(148,163,184,.18)" stroke="currentColor" stroke-width="2" opacity="1"/><rect x="160" y="58" width="110" height="8" fill="#f87171" opacity="0.6"/><rect x="160" y="174" width="110" height="8" fill="#38bdf8" opacity="0.6"/><text x="134" y="67" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">cực (+)</text><text x="134" y="183" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="end">cực (−)</text><circle cx="192" cy="125" r="10" fill="rgba(251,146,60,.5)" stroke="none" stroke-width="0" opacity="1"/><text x="192" y="130" fill="currentColor" font-size="14" font-weight="700" text-anchor="middle">+</text><line x1="192" y1="113" x2="192" y2="72" stroke="#f87171" stroke-width="2.5"/><path d="M186.5,81.5 L192.0,72.0 L197.5,81.5" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="200" y="95" fill="#f87171" font-size="14" font-weight="700" text-anchor="start">lực lạ</text><line x1="192" y1="137" x2="192" y2="162" stroke="#38bdf8" stroke-width="2.5"/><path d="M197.5,152.5 L192.0,162.0 L186.5,152.5" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="200" y="155" fill="#38bdf8" font-size="14" font-weight="700" text-anchor="start">lực điện</text><g opacity="0.55"><line x1="266" y1="70" x2="266" y2="170" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M271.0,161.3 L266.0,170.0 L261.0,161.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/></g><text x="277" y="120" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle" opacity="0.75" transform="rotate(90 277 120)">điện trường</text><line x1="172" y1="165" x2="172" y2="85" stroke="#f87171" stroke-width="1.5"/><path d="M167.0,93.7 L172.0,85.0 L177.0,93.7" fill="none" stroke="#f87171" stroke-width="1.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="165" y="129" fill="#f87171" font-size="14" font-weight="700" text-anchor="end"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="215.00,58.00 215.00,22.00 400.00,22.00 400.00,106.00"/><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="400.00,134.00 400.00,218.00 215.00,218.00 215.00,182.00"/><circle cx="400" cy="120" r="14" fill="rgba(251,191,36,.2)" stroke="currentColor" stroke-width="2" opacity="1"/><line x1="390.101" y1="110.101" x2="409.899" y2="129.899" stroke="currentColor" stroke-width="1.5" opacity="1"/><line x1="390.101" y1="129.899" x2="409.899" y2="110.101" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="380" y="124" fill="currentColor" font-size="14" font-weight="600" text-anchor="end">đèn</text><line x1="300" y1="22" x2="340" y2="22" stroke="#f87171" stroke-width="2.5"/><path d="M330.5,16.5 L340.0,22.0 L330.5,27.5" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="320" y="12.4" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text><line x1="400" y1="160" x2="400" y2="195" stroke="#f87171" stroke-width="2.5"/><path d="M405.5,185.5 L400.0,195.0 L394.5,185.5" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="410" y="182" fill="#f87171" font-size="14" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text><line x1="340" y1="218" x2="300" y2="218" stroke="#f87171" stroke-width="2.5"/><path d="M309.5,223.5 L300.0,218.0 L309.5,212.5" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><text x="320" y="235.5" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text><text x="345" y="68" fill="#fb923c" font-size="14" font-weight="600" text-anchor="middle">mạch ngoài</text></g></svg><span class="nho hso">Hình 2</span></div>
+    <div class="ben">
+    <p class="kw">🔑 Lực lạ đẩy <span class="o">ngược</span> điện trường · suất điện động = công trên mỗi coulomb</p>
+    <p>Cần <b>lực lạ</b>.</p>
+    <p>Trong pin: lực <span class="an-o" data-o="l3b"><b class="o">hoá học</b></span> · máy phát điện: lực <span class="an-o" data-o="l3b"><b class="o">điện từ</b></span>.</p>
+    <p class="nho">Công lực lạ $A_{\text{l}}$ <span class="an-o" data-o="l3b"><b class="o">&gt;</b></span> độ lớn công cản của lực điện $A_{\text{đ}}$.</p>
+    <p class="nho">Mạch kín: dòng ra ở cực <span class="an-o" data-o="l3b"><b class="o">(+)</b></span>, qua $R$, vào cực <span class="an-o" data-o="l3b"><b class="o">(−)</b></span>, rồi lực lạ đưa lên cực <span class="an-o" data-o="l3b"><b class="o">(+)</b></span>.</p>
     <button class="mo" data-mo="l3b">Mở: chỗ điền</button>
-    <p class="nho">Như máy bơm đưa nước từ bể thấp lên bể cao (gặp lại ở Bẫy 2 cuối Tập).</p>
+    </div>
   </div>
 </section>
 
@@ -253,9 +256,9 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   <div class="top"><span class="so">3/6 · Suất điện động</span><span>phút 9–15</span><span class="tap">tr.26 · ô 26·2 · khung dưới</span></div>
   <div class="giua">
     <p>Suất điện động đặc trưng cho khả năng <b class="o">thực hiện công</b> của nguồn điện.</p>
-    <div class="fx">$\mathcal E=\dfrac{A}{q}$</div>
-    <p>$A$: công của <b class="o">lực lạ</b> trong nguồn (J) · $q$: <b class="o">điện tích dương dịch chuyển</b> (C)</p>
-    <p>Đơn vị <b class="o">vôn (V)</b> · $1$ V $=1$ <b class="o">J</b>/C</p>
+    <div class="fx">$\mathcal E=\dfrac{A}{q}$
+      <ul class="dn"><li><span class="ky">$A$</span><span>công của <b class="o">lực lạ</b> trong nguồn (J)</span></li><li><span class="ky">$q$</span><span><b class="o">điện tích dương dịch chuyển</b> (C)</span></li></ul></div>
+    <p class="nho">Đơn vị <b class="o">vôn (V)</b> · $1$ V $=1$ <b class="o">J</b>/C</p>
   </div>
 </section>
 
@@ -275,7 +278,8 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 <section class="man" id="m4a">
   <div class="top"><span class="so">4/6 · Điện trở trong</span><span>phút 15–21</span><span class="tap">tr.27 · ô 27·1 · dòng 1–2</span></div>
   <div class="giua">
-    <p>Điện tích đi trong nguồn bị <b class="o">cản trở</b> (va chạm với vật chất của nguồn): nguồn có <b>điện trở trong</b> $r$.</p>
+    <p>Điện tích đi trong nguồn bị <b class="o">cản trở</b>: nguồn có <b>điện trở trong</b> $r$.</p>
+    <p class="nho">Cản trở = va chạm với vật chất của nguồn.</p>
     <p>Hở mạch ($I=0$): $U$ <b class="o">=</b> $\mathcal E$.</p>
     <p class="hoi">Mạch kín, có dòng: $U$ lớn hơn, bằng hay nhỏ hơn $\mathcal E$? Đo thử.</p>
     <button class="mo" data-mo="k4">Mở</button>
@@ -318,11 +322,12 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 <section class="man" id="m4d">
   <div class="top"><span class="so">4/6 · U = ℰ − Ir</span><span>phút 15–21</span><span class="tap">tr.27 · ô 27·1 · khung dưới</span></div>
   <div class="hai">
-    <div class="fig f4 rong"><svg viewBox="0 0 440 300" role="img" aria-label="Đồ thị hiệu điện thế hai cực U theo cường độ dòng điện I của pin: năm điểm đo nằm trên đường thẳng dốc xuống, cắt trục U tại 1,50 vôn là suất điện động và cắt trục I tại 1,5 ampe là dòng đoản mạch; độ dốc bằng trừ r."><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,250.00 420.00,250.00"/><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,250.00 60.00,22.00"/><line x1="405" y1="250" x2="420" y2="250" stroke="currentColor" stroke-width="2"/><path d="M410.5,244.5 L420.0,250.0 L410.5,255.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60" y1="37" x2="60" y2="22" stroke="currentColor" stroke-width="2"/><path d="M54.5,31.5 L60.0,22.0 L65.5,31.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="169.375" y1="250" x2="169.375" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="169.375" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">0,5</text><line x1="278.75" y1="250" x2="278.75" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="278.75" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">1,0</text><line x1="388.125" y1="250" x2="388.125" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="388.125" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">1,5</text><line x1="55" y1="181.25" x2="60" y2="181.25" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="185.25" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">0,5</text><line x1="55" y1="112.5" x2="60" y2="112.5" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="116.5" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">1,0</text><line x1="55" y1="43.75" x2="60" y2="43.75" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="47.75" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">1,5</text><text x="52" y="262" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">0</text><text x="420" y="288" fill="currentColor" font-size="14" font-weight="700" text-anchor="end"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan> (A)</text><text x="66" y="13" fill="currentColor" font-size="14" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">U</tspan> (V)</text><polyline fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" points="81.88,57.50 191.25,57.50 191.25,126.25"/><polyline fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,43.75 213.12,140.00"/><polyline fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" opacity="1" points="213.12,140.00 388.12,250.00"/><circle cx="81.875" cy="57.5" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="92.812" cy="64.375" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="125.625" cy="85" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="169.375" cy="112.5" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="191.25" cy="126.25" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="43.75" r="4" fill="#f87171"/><circle cx="388.125" cy="250" r="4" fill="#f87171"/><text x="68" y="33" fill="#f87171" font-size="14" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">E</tspan> = 1,50 V</text><text x="428" y="210" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">đoản mạch</text><text x="428" y="227" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">1,5 A</text><text x="197" y="113" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">độ dốc = −<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">r</tspan> = Δ<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">U</tspan>/Δ<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text></svg></div>
+    <div class="fig f4 rong"><svg viewBox="0 0 440 300" role="img" aria-label="Đồ thị hiệu điện thế hai cực U theo cường độ dòng điện I của pin: năm điểm đo nằm trên đường thẳng dốc xuống, cắt trục U tại 1,50 vôn là suất điện động và cắt trục I tại 1,5 ampe là dòng đoản mạch; độ dốc bằng trừ r."><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,250.00 420.00,250.00"/><polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,250.00 60.00,22.00"/><line x1="405" y1="250" x2="420" y2="250" stroke="currentColor" stroke-width="2"/><path d="M410.5,244.5 L420.0,250.0 L410.5,255.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="60" y1="37" x2="60" y2="22" stroke="currentColor" stroke-width="2"/><path d="M54.5,31.5 L60.0,22.0 L65.5,31.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/><line x1="169.375" y1="250" x2="169.375" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="169.375" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">0,5</text><line x1="278.75" y1="250" x2="278.75" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="278.75" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">1,0</text><line x1="388.125" y1="250" x2="388.125" y2="255" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="388.125" y="268" fill="currentColor" font-size="14" font-weight="400" text-anchor="middle">1,5</text><line x1="55" y1="181.25" x2="60" y2="181.25" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="185.25" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">0,5</text><line x1="55" y1="112.5" x2="60" y2="112.5" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="116.5" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">1,0</text><line x1="55" y1="43.75" x2="60" y2="43.75" stroke="currentColor" stroke-width="1.5" opacity="1"/><text x="52" y="47.75" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">1,5</text><text x="52" y="262" fill="currentColor" font-size="14" font-weight="400" text-anchor="end">0</text><text x="420" y="288" fill="currentColor" font-size="14" font-weight="700" text-anchor="end"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan> (A)</text><text x="66" y="13" fill="currentColor" font-size="14" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">U</tspan> (V)</text><polyline fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" points="81.88,57.50 191.25,57.50 191.25,126.25"/><polyline fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" opacity="1" points="60.00,43.75 213.12,140.00"/><polyline fill="none" stroke="#34d399" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4" opacity="1" points="213.12,140.00 388.12,250.00"/><circle cx="81.875" cy="57.5" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="92.812" cy="64.375" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="125.625" cy="85" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="169.375" cy="112.5" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="191.25" cy="126.25" r="4.5" fill="#34d399" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="43.75" r="4" fill="#f87171"/><circle cx="388.125" cy="250" r="4" fill="#f87171"/><text x="68" y="33" fill="#f87171" font-size="14" font-weight="700" text-anchor="start"><tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">E</tspan> = 1,50 V</text><text x="428" y="210" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">đoản mạch</text><text x="428" y="227" fill="#f87171" font-size="14" font-weight="700" text-anchor="end">1,5 A</text><text x="197" y="113" fill="#34d399" font-size="14" font-weight="700" text-anchor="start">độ dốc = −<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">r</tspan> = Δ<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">U</tspan>/Δ<tspan font-style="italic" font-family="Georgia,'Times New Roman',serif" font-size="1.1em">I</tspan></text></svg><span class="nho hso">Hình 3</span></div>
     <div class="ben">
-      <div class="fx">$U=\mathcal E-Ir$</div>
-      <p>$Ir$: độ giảm thế trên <b class="o">$r$</b>, mạch ngoài <b class="o">không nhận được</b>.</p>
-      <p>Đồ thị $U$ theo $I$: đường <b class="o">thẳng</b> đi xuống; cắt trục $U$ tại <b class="o">$\mathcal E$</b>; độ dốc bằng <b class="o">$-r$</b>.</p>
+      <p class="kw">🔑 Nguồn có điện trở trong $r$ · $U=$ <span class="o">$\mathcal E-Ir$</span> · dòng tăng, $U$ <span class="o">tụt</span></p>
+      <div class="fx" style="font-size:1.15em">$U=\mathcal E-Ir$
+        <ul class="dn"><li><span class="ky">$Ir$</span><span>độ giảm thế trên <b class="o">$r$</b>, mạch ngoài <b class="o">không nhận được</b></span></li></ul></div>
+      <p>Đồ thị: đường <b class="o">thẳng</b> đi xuống, cắt trục $U$ tại <b class="o">$\mathcal E$</b>, độ dốc <b class="o">$-r$</b>.</p>
     </div>
   </div>
 </section>
@@ -350,14 +355,15 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
     <button class="mo" data-mo="o5">Mở: nhiệt</button>
     <p class="nho">Chia hai vế cho $It$.</p>
     <button class="mo" data-mo="o5b">Mở: công thức</button>
-    <div class="an" id="o5b" hidden><p class="so-lon" style="text-align:center">$I=\dfrac{\mathcal E}{R+r}$ &nbsp;·&nbsp; $I_{\text{đm}}=\dfrac{\mathcal E}{r}$</p><p class="nho">Đoản mạch: $R\to0$, chỉ còn $r$ giữ dòng.</p></div>
+    <div class="an" id="o5b" hidden><div class="fx" style="font-size:1.1em"><p class="ten">Định luật Ohm cho toàn mạch</p>$I=\dfrac{\mathcal E}{R+r}$ &nbsp;·&nbsp; $I_{\text{đm}}=\dfrac{\mathcal E}{r}$</div><p class="nho">Đoản mạch: $R\to0$, chỉ còn $r$ giữ dòng.</p></div>
   </div>
 </section>
 
 <section class="man" id="m5b">
   <div class="top"><span class="so">5/6 · Đoản mạch</span><span>phút 21–27</span><span class="tap">tr.27 · ô 27·2 · dòng 3–4</span></div>
   <div class="giua">
-    <p class="hoi">Nối tắt hai cực ($R\to0$): chỉ còn $r$ giữ dòng.</p>
+    <p class="kw">🔑 $I=$ <span class="o">$\mathcal E/(R+r)$</span> · $R$ về $0$ là đoản mạch</p>
+    <p class="nho">Nối tắt hai cực ($R\to0$): chỉ còn $r$ giữ dòng.</p>
     <p>Pin tiểu mới ($1{,}5$ V; $0{,}3\ \Omega$): $I_{\text{đm}}=$ <span class="an-o" data-o="d5"><b class="o">$5$</b></span> A</p>
     <p>Ắc quy xe máy ($12{,}6$ V; $0{,}02\ \Omega$): $I_{\text{đm}}=$ <span class="an-o" data-o="d5"><b class="o">$630$</b></span> A</p>
     <button class="mo" data-mo="d5">Mở: số</button>
@@ -397,7 +403,8 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
 
 <!-- ================= 6. Ghép nguồn + quay lại + đề 1219 ================= -->
 <section class="man" id="m6a">
-  <div class="top"><span class="so">6/6 · Ghép nguồn</span><span>phút 27–29</span><span class="tap">tr.28 · ô 28·1</span></div>
+  <div class="top"><span class="so">6/6 · Ghép nguồn</span><span>phút 27–29</span><span class="gv-chi">Trên lớp chỉ làm nối tiếp, song song và 6 pin; xung đối, n dãy × m nguồn: về nhà</span><span class="tap">tr.28 · ô 28·1</span></div>
+  <p class="kw">🔑 Nối tiếp <span class="an-o" data-o="g6"><span class="o">cộng $\mathcal E$, cộng $r$</span></span> · song song <span class="an-o" data-o="g6"><span class="o">giữ $\mathcal E$, chia $r$</span></span></p>
   <table class="bang" style="font-size:.9em">
     <thead><tr><th>Cách ghép</th><th>$\mathcal E_b$</th><th>$r_b$</th></tr></thead>
     <tbody>
@@ -407,7 +414,6 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
       <tr><td>$n$ dãy, mỗi dãy $m$ nguồn</td><td class="ns"><span class="an-o" data-o="g6">$m\mathcal E$</span></td><td class="ns"><span class="an-o" data-o="g6">$mr/n$</span></td></tr>
     </tbody>
   </table>
-  <p class="nho">Trên lớp chỉ làm nối tiếp, song song và 6 pin; hai dòng cuối (xung đối, $n$ dãy $\times$ $m$ nguồn): về nhà.</p>
   <div class="hai" style="gap:2vw">
     <div class="fig f5"><svg viewBox="20 10 230 172" role="img" aria-label="Bộ nguồn 2 dãy, mỗi dãy 3 pin"><line x1="50" y1="36" x2="220" y2="36" stroke="#1c2540" stroke-width="2.8"/><rect x="81" y="16" width="18" height="40" fill="#fff" stroke="none"/><line x1="85" y1="18" x2="85" y2="54" stroke="#1c2540" stroke-width="2.4"/><line x1="95" y1="27" x2="95" y2="45" stroke="#1c2540" stroke-width="6"/><rect x="131" y="16" width="18" height="40" fill="#fff" stroke="none"/><line x1="135" y1="18" x2="135" y2="54" stroke="#1c2540" stroke-width="2.4"/><line x1="145" y1="27" x2="145" y2="45" stroke="#1c2540" stroke-width="6"/><rect x="181" y="16" width="18" height="40" fill="#fff" stroke="none"/><line x1="185" y1="18" x2="185" y2="54" stroke="#1c2540" stroke-width="2.4"/><line x1="195" y1="27" x2="195" y2="45" stroke="#1c2540" stroke-width="6"/><line x1="50" y1="80" x2="220" y2="80" stroke="#1c2540" stroke-width="2.8"/><rect x="81" y="60" width="18" height="40" fill="#fff" stroke="none"/><line x1="85" y1="62" x2="85" y2="98" stroke="#1c2540" stroke-width="2.4"/><line x1="95" y1="71" x2="95" y2="89" stroke="#1c2540" stroke-width="6"/><rect x="131" y="60" width="18" height="40" fill="#fff" stroke="none"/><line x1="135" y1="62" x2="135" y2="98" stroke="#1c2540" stroke-width="2.4"/><line x1="145" y1="71" x2="145" y2="89" stroke="#1c2540" stroke-width="6"/><rect x="181" y="60" width="18" height="40" fill="#fff" stroke="none"/><line x1="185" y1="62" x2="185" y2="98" stroke="#1c2540" stroke-width="2.4"/><line x1="195" y1="71" x2="195" y2="89" stroke="#1c2540" stroke-width="6"/><line x1="50" y1="36" x2="50" y2="140" stroke="#1c2540" stroke-width="2.8"/><line x1="220" y1="36" x2="220" y2="140" stroke="#1c2540" stroke-width="2.8"/><line x1="50" y1="140" x2="220" y2="140" stroke="#1c2540" stroke-width="2.8"/><rect x="110" y="131" width="50" height="18" fill="#fff" stroke="#1c2540" stroke-width="2.8"/><text x="135" y="172" fill="#1c2540" font-size="20" text-anchor="middle" font-weight="700">R</text><circle cx="50" cy="36" r="4" fill="#1c2540"/><circle cx="220" cy="36" r="4" fill="#1c2540"/><circle cx="50" cy="80" r="4" fill="#1c2540"/><circle cx="220" cy="80" r="4" fill="#1c2540"/></svg></div>
     <div class="ben">
@@ -438,7 +444,7 @@ body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1219 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 24</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.25</b> ô 25·3 dòng "điều em hiểu sai" (nếu chưa viết xong)</li>
