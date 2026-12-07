@@ -1,0 +1,184 @@
+# Clip gioi thieu ThachLab 9:16 (1080x1920, ~40 s, khong giong: tieu de + nhac tong hop khong ban quyen).
+# Anh giao dien la anh chup THAT cua thachlab.id.vn o kho dien thoai 390 px (Chrome headless, x2).
+# Dung lai engine cua video thi nghiem (font, nhac, ffmpeg) -- KHONG sua engine.
+#
+#   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py --chup     # chup lai anh trang (can mang)
+#   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py --sheet    # anh ghep khung de soat
+#   ~/.venvs/video-thi-nghiem/bin/python scripts/video-gioi-thieu/dung.py            # render -> ra/thachlab-gioi-thieu.mp4
+import os, sys, subprocess, wave
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "video-thi-nghiem"))
+import engine
+from engine import F, W, H, FPS, SR, FF, A, ease, appear, back, lerp, dtext, tw, wrap, music, IMG_REF
+from PIL import Image, ImageDraw, ImageFilter
+
+RA = os.path.join(HERE, "ra"); ANH = os.path.join(RA, "anh"); os.makedirs(ANH, exist_ok=True)
+SITE = "https://thachlab.id.vn"
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+TRANG = {  # ten anh: (duong dan, chieu cao cua so CSS px)
+    "trang-chu": ("/", 1600), "lop-hoc": ("/lop-hoc/", 1600), "de-thi": ("/de-thi/", 1600),
+    "phu-huynh": ("/phu-huynh/", 1600), "bai": ("/lop-hoc/bai/?id=2&subject=vat-ly&chapter=2&class=lop-12", 3200),
+}
+
+BLUE = (37, 99, 235); INK = (15, 23, 42); MUTED = (71, 85, 105); WHITE = (255, 255, 255); BEZEL = (17, 24, 39)
+ORANGE = (234, 88, 12)
+
+def chup():
+    for ten, (u, h) in TRANG.items():
+        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--window-size=390,{h}",
+                        "--force-device-scale-factor=2", "--virtual-time-budget=12000",
+                        f"--screenshot={os.path.join(ANH, ten + '.png')}", SITE + u], stderr=subprocess.DEVNULL, timeout=90)
+        print("chụp", ten)
+
+# ---------------- dien thoai ----------------
+PW, PH = 740, 1280                 # man hinh dien thoai tren khung video
+PX0, PY0 = (W - PW) // 2, 500      # goc tren trai man hinh
+SRC_W = 780; K = PW / SRC_W        # anh chup rong 780 px (390 CSS x2)
+VIEW = int(PH / K)                 # chieu cao vung nhin trong anh nguon
+HEAD = 92; TAB = 124               # thanh dau trang + thanh tab duoi (px nguon) giu co dinh khi cuon
+_img = {}
+def anh(ten):
+    if ten not in _img: _img[ten] = Image.open(os.path.join(ANH, ten + ".png")).convert("RGB")
+    return _img[ten]
+
+_mask = {}
+def bo_goc(w, h, r):
+    if (w, h, r) not in _mask:
+        m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], r, fill=255); _mask[(w, h, r)] = m
+    return _mask[(w, h, r)]
+
+def man_hinh(ten, y):
+    """Vung nhin cua anh `ten` tai do cuon y (px nguon), giu thanh dau trang va thanh tab duoi co dinh."""
+    src = anh(ten); y = int(max(0, min(y, src.height - VIEW - TAB)))
+    v = src.crop((0, y, SRC_W, y + VIEW)).copy()
+    if y > 0: v.paste(src.crop((0, 0, SRC_W, HEAD)), (0, 0))
+    bar = src.crop((0, src.height - TAB, SRC_W, src.height)); v.paste(bar, (0, VIEW - TAB))
+    return v.resize((PW, PH), Image.LANCZOS)
+
+def dien_thoai(img, ten, y, k, dy=0):
+    """Ve dien thoai (vien + man hinh) mo dan theo k, truot len dy px."""
+    if k <= 0.01: return
+    b = 22; x0, y0 = PX0 - b, PY0 - b + int(dy)
+    lop = Image.new("RGBA", (PW + 2 * b + 80, PH + 2 * b + 80), (0, 0, 0, 0))
+    bong = Image.new("L", lop.size, 0)
+    ImageDraw.Draw(bong).rounded_rectangle([40, 56, 40 + PW + 2 * b, 56 + PH + 2 * b], 84, fill=70)
+    bong = bong.filter(ImageFilter.GaussianBlur(26))
+    lop.paste((15, 23, 42, 255), (0, 0), bong)
+    ImageDraw.Draw(lop).rounded_rectangle([40, 40, 40 + PW + 2 * b, 40 + PH + 2 * b], 84, fill=BEZEL + (255,))
+    lop.paste(man_hinh(ten, y), (40 + b, 40 + b), bo_goc(PW, PH, 62))
+    if k < 0.99:
+        a = lop.getchannel("A").point(lambda p: int(p * k)); lop.putalpha(a)
+    img.paste(lop, (x0 - 40, y0 - 40), lop)
+
+# ---------------- nen + chu ----------------
+def _nen():
+    g = Image.new("RGB", (1, H))
+    for y in range(H):
+        t = y / H; g.putpixel((0, y), (int(lerp(248, 226, t)), int(lerp(250, 234, t)), int(lerp(255, 253, t))))
+    g = g.resize((W, H))
+    d = ImageDraw.Draw(g, "RGBA")
+    d.ellipse([-300, 1100, 700, 2100], fill=(37, 99, 235, 18)); d.ellipse([620, -260, 1400, 520], fill=(234, 88, 12, 14))
+    return g
+NEN = _nen()
+
+def chu(d, xy, s, size, color, alpha=1.0, anchor="mm", bold=True):
+    dtext(d, xy, s, F(size, bold), color, alpha, anchor)
+
+def logo(d, cx, cy, s, alpha=1.0):
+    """Logo chu nhu thanh dau trang web: o vuong xanh chu T + ThachLab."""
+    f = F(s); w1 = tw(d, "Thach", f); w2 = tw(d, "Lab", f); o = s * 1.25; gap = s * 0.35
+    x = cx - (o + gap + w1 + w2) / 2
+    d.rounded_rectangle([x, cy - o / 2, x + o, cy + o / 2], radius=o * 0.24, fill=A(BLUE, alpha))
+    dtext(d, (x + o / 2, cy + s * 0.02), "T", F(s * 0.78), WHITE, alpha)
+    dtext(d, (x + o + gap, cy), "Thach", f, INK, alpha, anchor="lm")
+    dtext(d, (x + o + gap + w1, cy), "Lab", f, BLUE, alpha, anchor="lm")
+
+def tieu_de(d, t, T, nhan, dong):
+    k = appear(t, 0.1, 0.5); ra = 1 - appear(t, T - 0.35, 0.35); a = k * ra; sx = (1 - k) * 50
+    chu(d, (W / 2 - sx, 165), nhan, 36, BLUE, a)
+    f = F(68); ls = dong.split("\n")
+    for j, l in enumerate(ls[:2]):
+        dtext(d, (W / 2 - sx, 260 + j * 86 + (43 if len(ls) == 1 else 0)), l, f, INK, a)
+
+def chan(d, a=1.0):
+    chu(d, (W / 2, 1855), "thachlab.id.vn", 40, MUTED, a, bold=False)
+
+# ---------------- canh ----------------
+def canh_anh(ten, y0, y1, nhan, dong):
+    def draw(img, d, t, T):
+        k = ease(t / 0.45) * (1 - ease((t - T + 0.35) / 0.35)); dy = (1 - ease(t / 0.55)) * 160
+        tt = ease((t - 0.7) / max(0.1, T - 1.4))
+        dien_thoai(img, ten, lerp(y0, y1, tt), k, dy)
+        d = ImageDraw.Draw(img, "RGBA"); tieu_de(d, t, T, nhan, dong); chan(d)
+    return draw
+
+def mo(img, d, t, T):
+    a = appear(t, 0.2, 0.6) * (1 - appear(t, T - 0.4, 0.4))
+    logo(d, W / 2, 820 - (1 - appear(t, 0.2, 0.6)) * 40, 110, a)
+    b = appear(t, 1.0, 0.5) * (1 - appear(t, T - 0.4, 0.4))
+    chu(d, (W / 2, 1010), "Vật lý không chỉ là công thức", 58, INK, b)
+    c = appear(t, 1.8, 0.5) * (1 - appear(t, T - 0.4, 0.4))
+    chu(d, (W / 2, 1100), "Lớp học Vật lí THCS – THPT trên web", 44, MUTED, c, bold=False)
+
+def ket(img, d, t, T):
+    a = appear(t, 0.1, 0.5)
+    logo(d, W / 2, 640, 96, a)
+    b = appear(t, 0.6, 0.5)
+    chu(d, (W / 2, 830), "Học miễn phí trên web,", 56, INK, b)
+    chu(d, (W / 2, 905), "theo đúng nhịp lớp trên trường.", 56, INK, b)
+    c = appear(t, 1.3, 0.5); s = 1 + 0.04 * max(0, __import__("math").sin((t - 1.8) * 4)) * (t > 1.8)
+    bw, bh = 560 * s, 140 * s; cy = 1120
+    d.rounded_rectangle([W / 2 - bw / 2, cy - bh / 2, W / 2 + bw / 2, cy + bh / 2], radius=bh / 2, fill=A(BLUE, c))
+    chu(d, (W / 2, cy), "Vào lớp học  →", 56, WHITE, c)
+    e = appear(t, 1.8, 0.5)
+    chu(d, (W / 2, 1320), "thachlab.id.vn", 84, BLUE, e)
+    chu(d, (W / 2, 1420), "Vật lí 10 · 11 · 12 · KHTN 9", 44, MUTED, e, bold=False)
+
+CANH = [
+    (4.2, mo),
+    (5.0, canh_anh("trang-chu", 0, 180, "THÍ NGHIỆM TỰ LÀM", "Kéo, thả, đo\nngay trên điện thoại")),
+    (4.6, canh_anh("lop-hoc", 0, 260, "CHỌN LỚP ĐỂ BẮT ĐẦU", "Vật lí 10 · 11 · 12\nKHTN 9 · Luyện thi HSG")),
+    (6.2, canh_anh("bai", 0, 1500, "BÀI HỌC TƯƠNG TÁC", "Dự đoán trước,\nrồi mới học lý thuyết")),
+    (4.6, canh_anh("bai", 2850, 3150, "TỰ KIỂM TRA", "Kiểm tra nhanh,\nôn 5 phút mỗi bài")),
+    (5.2, canh_anh("de-thi", 0, 1000, "ĐỀ THI CÁC NĂM", "Hơn 700 đề,\nnộp bài là có điểm")),
+    (5.2, canh_anh("phu-huynh", 150, 1100, "DÀNH CHO PHỤ HUYNH", "Xem con học tới đâu,\ncòn yếu phần nào")),
+    (5.0, ket),
+]
+TOTAL = sum(c[0] for c in CANH)
+
+def frame(gt):
+    t0 = 0.0
+    for T, fn in CANH:
+        if gt < t0 + T: break
+        t0 += T
+    img = NEN.copy(); IMG_REF[0] = img; d = ImageDraw.Draw(img, "RGBA")
+    fn(img, d, gt - t0, T)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle([0, 0, W, 10], fill=(226, 232, 240)); d.rectangle([0, 0, int(W * gt / TOTAL), 10], fill=BLUE)
+    return img
+
+def main(argv):
+    if "--chup" in argv: chup(); return
+    print(f"tổng {TOTAL:.1f} s")
+    if "--sheet" in argv:
+        ts = []; t0 = 0
+        for T, _ in CANH: ts += [t0 + T * 0.35, t0 + T * 0.8]; t0 += T
+        cw, ch = 270, 480; cols = 8; sh = Image.new("RGB", (cw * cols, ch * ((len(ts) + cols - 1) // cols)), "white")
+        for i, t in enumerate(ts): sh.paste(frame(t).resize((cw, ch)), ((i % cols) * cw, (i // cols) * ch))
+        p = os.path.join(RA, "sheet.jpg"); sh.save(p, quality=80); print(p); return
+    wav = os.path.join(RA, "nhac.wav"); a = music(TOTAL, seed=11)
+    with wave.open(wav, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(a.tobytes())
+    out = os.path.join(RA, "thachlab-gioi-thieu.mp4")
+    p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+        "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+    N = int(TOTAL * FPS)
+    for i in range(N):
+        p.stdin.write(frame(i / FPS).tobytes())
+        if i % 300 == 0: print(f"{i}/{N}", flush=True)
+    p.stdin.close(); p.wait(); os.remove(wav)
+    print("xong", out, round(os.path.getsize(out) / 1e6, 2), "MB")
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
