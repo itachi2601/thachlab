@@ -31,38 +31,42 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Phản ứng hạt nhân và các định luật bảo toàn', '1·4')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>Biến hạt nhân này thành hạt nhân khác: tự ${f(12)} hoặc do ${f(14)}.</div>
-<div>Bảo toàn 4 đại lượng: 1) ${f(14)} 2) số ${f(12)} 3) ${f(18)} toàn phần 4) ${f(14)}. <b>Không</b> bảo toàn ${f(24)}.</div>
-<div>${m('A_1+A_2=')} ${f(16)} &nbsp;·&nbsp; ${m('Z_1+Z_2=')} ${f(16)}</div>
+<div class="kw">Biến hạt nhân này thành hạt nhân khác</div>
+<div>Tự ${f(12)} hoặc do ${f(14)}. Bảo toàn 4 đại lượng: 1) ${f(14)} 2) số ${f(12)} 3) ${f(18)} toàn phần 4) ${f(14)}. <b>Không</b> bảo toàn ${f(24)}.</div>
+<div class="fx" style="margin:1.8mm 0 .8mm">${m('A_1+A_2=')} ${f(16)} &emsp;&emsp; ${m('Z_1+Z_2=')} ${f(16)}</div>
 <div style="margin-top:.6mm"><b>Tự kiểm tra 1.</b> ${m('{}^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\to{}^{144}_{56}\\mathrm{Ba}+{}^{89}_{36}\\mathrm{Kr}+x\\,{}^{1}_{0}\\mathrm{n}')}</div>
 <div>Cộng ${m('A')} hai vế: ${f(34)} ⇒ ${m('x=')} ${f(8)} &nbsp;${ck}chắc</div></div>
 ${h3(5, 'II.2 · Năng lượng toả ra của phản ứng', '1·5')}
 <div class="card" style="padding:1.2mm 3mm">
-<div>${m('W=(')} ${f(22)} ${m(')\\,c^2')} &nbsp;·&nbsp; ${m('1\\ \\mathrm{u}=')} ${nw(`${f(12)}&nbsp;MeV/${m('c^2')}`)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{MeV}=')} ${nw(`${f(18)}&nbsp;J`)}</div>
-<div>Khối lượng nghỉ <b>giảm</b> ⇒ ${m('W')} ${f(8)} 0: phản ứng ${f(10)}. &nbsp;Khối lượng nghỉ <b>tăng</b> ⇒ ${m('W')} ${f(8)} 0: ${f(10)}.</div></div>
+<div class="kw">Trước nặng hơn thì ${f(10)}</div>
+<div><span class="fx" style="display:inline-block;margin:1.6mm 0 .4mm;padding-right:7mm">${m('W=(')} ${f(22)} ${m(')\\,c^2')}</span> &nbsp;·&nbsp; ${m('1\\ \\mathrm{u}=')} ${nw(`${f(12)}&nbsp;MeV/${m('c^2')}`)} &nbsp;·&nbsp; ${m('1\\ \\mathrm{MeV}=')} ${nw(`${f(18)}&nbsp;J`)}</div>
+<div>Khối lượng nghỉ <b>giảm</b> ⇒ ${m('W')} ${f(6)} 0: ${f(9)}. &nbsp;Khối lượng nghỉ <b>tăng</b> ⇒ ${m('W')} ${f(6)} 0: ${f(9)}.</div></div>
 ${foot(1)}</section>`;
 
 const p2 = `<section class="page">
 ${head('PHÂN HẠCH · DÂY CHUYỀN · LÒ PHẢN ỨNG · NHIỆT HẠCH')}
 ${h3(1, 'II.3 · Phân hạch', '2·1')}
-<div class="card" style="padding:1.2mm 3mm"><div>Hạt nhân rất ${f(10)} hấp thụ ${f(12)} chậm rồi vỡ thành ${f(8)} mảnh; mỗi lần thêm ${f(8)}–${f(8)} nơtron và tia ${f(8)}.</div>
+<div class="card" style="padding:1.2mm 3mm"><div class="kw">${f(14)} chậm làm vỡ uranium</div><div>Hạt nhân rất ${f(10)} hấp thụ ${f(12)} chậm rồi vỡ thành ${f(8)} mảnh; mỗi lần thêm ${f(8)}–${f(8)} nơtron và tia ${f(8)}.</div>
 <div>Toả vì hai mảnh bền hơn: ${m('E_{lkr}')} ${f(10)}, tổng khối lượng nghỉ ${f(10)}. Một phân hạch cỡ ${nw(`${f(10)}&nbsp;MeV`)}.</div></div>
 ${h3(2, 'II.4 · Phản ứng dây chuyền, hệ số nhân k', '2·2')}
 <div class="card fig-side" style="${fs(52)};padding:1.2mm 3mm"><div>
-<div>${m('k=')} ${f(12)} / ${f(12)}</div>
+<div class="kw">Mỗi neutron sinh thêm vài neutron</div>
+<div class="fx" style="margin:1.6mm 0 .6mm">${m('k=')} ${f(12)} / ${f(12)}</div>
 <div>${m('k\\lt1')}: ${f(16)} &nbsp;·&nbsp; ${m('k=1')}: ${f(16)}</div>
 <div>${m('k\\gt1')}: ${f(20)}</div>
 <div>Khối lượng tới hạn: lượng nhiên liệu ${f(14)} để giữ ${m('k\\ge1')}.</div></div>
 ${hinh.chuoiNotron('Ba thế hệ nơtron: k = số nơtron thế hệ sau chia thế hệ trước.')}</div>
 ${h3(3, 'II.5 · Lò phản ứng', '2·3')}
 <div class="card fig-side" style="${fs(56)};padding:1.2mm 3mm"><div>
+<div class="kw">Giữ ${m('k=')} ${f(6)} bằng thanh điều khiển</div>
 <div>Thanh điều khiển (bo, cađimi) ${f(14)} nơtron: đẩy vào ⇒ ${m('k')} ${f(10)}; kéo ra ⇒ ${m('k')} ${f(10)}.</div>
-<div>Giữ ${m('k=')} ${f(6)} để công suất không đổi. Chất tải nhiệt đưa nhiệt tới ${f(16)} rồi ${f(14)}.</div></div>
+<div>Giữ như vậy để công suất không đổi. Chất tải nhiệt đưa nhiệt tới ${f(16)} rồi ${f(14)}.</div></div>
 ${hinh.anh('lo-phan-ung-nuoc-ap-luc.png', 'Lò nước áp lực: lõi lò (tím) đun nước vòng sơ cấp → bình sinh hơi → tua bin + máy phát; bình ngưng làm lạnh hơi (vòng thứ cấp). Thanh điều khiển cắm từ trên xuống lõi. (Halliday 43.2.2)')}</div>
 ${h3(4, 'II.6 · Nhiệt hạch', '2·4')}
 <div class="card fig-side" style="${fs(54)};padding:1.2mm 3mm"><div>
+<div class="kw">Nhiệt độ cực cao · Mật độ ${f(12)} · ${f(12)}</div>
 <div>Hạt nhân rất ${f(10)} kết hợp thành hạt nhân ${f(12)}.</div>
-<div>Điều kiện: ${nw(`${f(12)}&nbsp;K`)}, mật độ ${f(12)}, duy trì ${f(12)}.</div>
+<div>Nhiệt độ cỡ ${nw(`${f(12)}&nbsp;K`)}.</div>
 <div>Nơi có nhiệt hạch tự nhiên: ${f(24)}.</div></div>
 ${hinh.nhietHach('D + T → He-4 + n, toả cỡ 17,6 MeV.')}</div>
 ${foot(2)}</section>`;
@@ -70,7 +74,7 @@ ${foot(2)}</section>`;
 const p3 = `<section class="page">
 ${head('BẪY · TRẢ BÀI · KẾT QUẢ TỰ KIỂM TRA')}
 ${h3(1, 'III · Ba cái bẫy hay sập', '3·1')}
-<div class="card" style="padding:1mm 3mm">
+<div class="bay" style="margin-top:2.6mm"><div class="nhan">Bẫy 1–3 · đánh dấu bẫy em từng sập</div>
 <div class="trap">${ck}<span><b>“U-235 tự vỡ như chất phóng xạ.”</b> Phân hạch cần <b>nơtron</b> bắn vào, điều khiển được bằng ${m('k')}.</span></div>
 <div class="trap">${ck}<span><b>“Khối lượng được bảo toàn.”</b> Khối lượng nghỉ <b>không</b> bảo toàn: phần hụt là năng lượng.</span></div>
 <div class="trap">${ck}<span><b>“Phân hạch và nhiệt hạch là một.”</b> Ngược chiều: nặng vỡ ra – nhẹ ghép lại.</span></div></div>
