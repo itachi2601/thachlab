@@ -1,0 +1,879 @@
+[
+ {
+  "id": 13773,
+  "ghiChu": "HỎI THẦY · B6 · Phương án B (\"điện dung càng lớn thì tích được điện lượng càng lớn\") chỉ đúng khi cùng hiệu điện thế; thiếu điều kiện này thì B cũng có thể coi là phát biểu sai → đề nghị thêm \"ở cùng một hiệu điện thế\" vào B, cần thầy quyết."
+ },
+ {
+  "id": 13775,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đơn vị nF, F viết nghiêng trong $…$ và dính số, dấu chấm nằm trong công thức; tách đơn vị ra ngoài. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 0,
+   "options": [
+    "$10^{-9}$ F.",
+    "$10^{-12}$ F.",
+    "$10^{-6}$ F.",
+    "$10^{-3}$ F."
+   ],
+   "question": "<p>$1$ nF bằng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tiền tố nano (n) có giá trị $10^{-9}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow 1\\,\\text{nF}=10^{-9}\\,\\text{F}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: B ($10^{-12}$) là $1\\,\\text{pF}$. C ($10^{-6}$) là $1\\,\\mu\\text{F}$. D ($10^{-3}$) là $1\\,\\text{mF}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lẫn tiền tố nano với pico: $n$ là $10^{-9}$, còn $p$ mới là $10^{-12}$.",
+    "C": "Lẫn tiền tố nano với micro: $\\mu$ là $10^{-6}$, còn $n$ nhỏ hơn 1000 lần.",
+    "D": "Lẫn tiền tố nano với mili: $m$ là $10^{-3}$, còn $n$ nhỏ hơn nhiều bậc."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13777,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 47,2; 37,2; 27,2 V là số bịa quanh đáp số (lời giải tự kiểm bằng nhân ngược); thay bằng lỗi thật: lấy C/Q, quên đổi μC, nhầm μ thành m.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "$1{,}72.10^{7}$ V.",
+    "$17{,}2$ V.",
+    "$0{,}058$ V.",
+    "$1{,}72.10^{4}$ V."
+   ],
+   "question": "<p>Một tụ điện có điện dung $5.10^{-6}$ F. Điện tích của tụ điện bằng $86$ μC. Hiệu điện thế giữa hai bản tụ điện là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích, điện dung và hiệu điện thế của tụ liên hệ bởi $Q=CU$, nên $U=\\dfrac{Q}{C}$.</p><p class=\"text-base leading-relaxed my-2\">$U=\\dfrac{86.10^{-6}}{5.10^{-6}}=17{,}2$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}72.10^{7}$ V là do quên đổi $86$ μC sang C ($\\dfrac{86}{5.10^{-6}}$); $0{,}058$ V là do lấy ngược $\\dfrac{C}{Q}=\\dfrac{5}{86}$; $1{,}72.10^{4}$ V là do coi $86$ μC $=86.10^{-3}$ C.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi 86 μC sang culông: lấy 86 chia cho 5.10⁻⁶.",
+    "C": "Lấy ngược tỉ số: tính C/Q thay vì Q/C.",
+    "D": "Nhầm tiền tố micro (10⁻⁶) với mili (10⁻³) khi đổi điện tích."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13778,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 1 μC không ứng lỗi nào, 11 μC và 1,1 μC chỉ được giải thích là \"sai bậc\"; thay bằng lỗi thật: nhầm pico với nano, chia C cho U, bỏ hệ số khi đổi 500 pF.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$1{,}1.10^{-4}$ C.",
+    "$2{,}3.10^{-12}$ C.",
+    "$1{,}1.10^{-7}$ C.",
+    "$1{,}1.10^{-9}$ C."
+   ],
+   "question": "<p>Một tụ điện có điện dung $500$ pF được mắc vào hai cực của một máy phát điện một chiều có hiệu điện thế $220$ V. Điện tích của tụ điện là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ mắc vào nguồn một chiều thì hiệu điện thế giữa hai bản bằng hiệu điện thế của nguồn, nên $Q=CU$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $C=500$ pF $=5.10^{-10}$ F.</p><p class=\"text-base leading-relaxed my-2\">$Q=CU=5.10^{-10}.220=1{,}1.10^{-7}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}1.10^{-4}$ C là do coi $1$ pF $=10^{-9}$ F (nhầm với nano); $2{,}3.10^{-12}$ C là do lấy $\\dfrac{C}{U}=\\dfrac{5.10^{-10}}{220}$; $1{,}1.10^{-9}$ C là do viết $500$ pF thành $5.10^{-12}$ F.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm tiền tố pico (10⁻¹²) với nano (10⁻⁹).",
+    "B": "Chia điện dung cho hiệu điện thế thay vì nhân.",
+    "D": "Đổi 500 pF thành 5.10⁻¹² F, bỏ mất hệ số 100."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13780,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Đơn vị cm, C viết nghiêng dính số trong $…$; lời giải không nêu lỗi ứng với 3.10⁻⁷ C (quên đổi cả R và d sang mét — đã tính lại đúng). · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "$3.10^{-7}$ C.",
+    "$3.10^{-10}$ C.",
+    "$3.10^{-8}$ C.",
+    "$3.10^{-9}$ C."
+   ],
+   "question": "<p>Một tụ phẳng có các bản hình tròn bán kính $10$ cm, khoảng cách và hiệu điện thế giữa hai bản tụ là $1$ cm, $108$ V. Giữa hai bản là không khí. Điện tích của tụ điện là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ phẳng không khí có điện dung $C=\\dfrac{S}{4\\pi kd}$ với $S=\\pi R^{2}$, $k=9.10^{9}$ N.m²/C², rồi $Q=CU$.</p><p class=\"text-base leading-relaxed my-2\">$C=\\dfrac{R^{2}}{4kd}=\\dfrac{0{,}1^{2}}{4.9.10^{9}.0{,}01}\\approx2{,}78.10^{-11}$ F.</p><p class=\"text-base leading-relaxed my-2\">$Q=CU=2{,}78.10^{-11}.108\\approx3.10^{-9}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $3.10^{-7}$ C là do quên đổi cả $R=10$ cm và $d=1$ cm sang mét; $3.10^{-10}$ C là do đổi nhầm $d=1$ cm $=0{,}1$ m; $3.10^{-8}$ C là do đổi nhầm $d=1$ cm $=0{,}001$ m.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Quên đổi cả bán kính và khoảng cách từ cm sang m (thay R = 10, d = 1).",
+    "B": "Đổi nhầm d = 1 cm thành 0,1 m nên điện dung nhỏ đi 10 lần.",
+    "C": "Đổi nhầm d = 1 cm thành 0,001 m nên điện dung lớn lên 10 lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13782,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 75 V không ứng lỗi nào (ghi chú nhiễu bịa \"nhân 1,5\"); thay bằng 200 V là lỗi coi C tỉ lệ nghịch với d².",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$50$ V.",
+    "$25$ V.",
+    "$100$ V.",
+    "$200$ V."
+   ],
+   "question": "<p>Một tụ điện phẳng đặt trong không khí được mắc vào hai cực của một nguồn điện có hiệu điện thế $50$ V. Ngắt tụ điện ra khỏi nguồn rồi kéo cho khoảng cách giữa hai bản tụ tăng lên gấp hai lần. Hiệu điện thế của tụ điện khi đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngắt tụ khỏi nguồn thì điện tích $Q$ không đổi; điện dung tụ phẳng $C=\\dfrac{\\varepsilon S}{4\\pi kd}$ tỉ lệ nghịch với $d$.</p><p class=\"text-base leading-relaxed my-2\">$d'=2d$ nên $C'=\\dfrac{C}{2}$.</p><p class=\"text-base leading-relaxed my-2\">$U'=\\dfrac{Q}{C'}=2U=2.50=100$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $50$ V là coi hiệu điện thế không đổi (chỉ đúng khi tụ còn nối nguồn); $25$ V là cho rằng $d$ tăng thì $C$ tăng; $200$ V là coi $C$ tỉ lệ nghịch với $d^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Coi hiệu điện thế giữ nguyên như khi tụ còn nối với nguồn.",
+    "B": "Đảo chiều: tưởng d tăng thì C tăng nên U giảm.",
+    "D": "Coi điện dung tỉ lệ nghịch với d² nên U tăng 4 lần."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13788,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13783 (cùng tình huống ngắt nguồn rồi đưa điện môi vào: Q không đổi, C tăng, U giảm)."
+ },
+ {
+  "id": 13790,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu là ±12.10⁻⁹ C và −1,2.10⁻⁹ C (thêm dấu âm, lệch 10 lần không rõ lỗi); thay bằng lỗi thật: nhầm pico với nano/micro, chia C cho U.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$1{,}2.10^{-6}$ C.",
+    "$3{,}3.10^{-15}$ C.",
+    "$1{,}2.10^{-9}$ C.",
+    "$1{,}2.10^{-3}$ C."
+   ],
+   "question": "<p>Tụ điện phẳng không khí có điện dung $C=2$ pF được tích điện ở hiệu điện thế $U=600$ V. Điện tích của tụ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích của tụ (độ lớn điện tích mỗi bản): $Q=CU$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $C=2$ pF $=2.10^{-12}$ F.</p><p class=\"text-base leading-relaxed my-2\">$Q=2.10^{-12}.600=1{,}2.10^{-9}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $1{,}2.10^{-6}$ C là do coi $1$ pF $=10^{-9}$ F; $1{,}2.10^{-3}$ C là do coi $1$ pF $=10^{-6}$ F; $3{,}3.10^{-15}$ C là do lấy $\\dfrac{C}{U}=\\dfrac{2.10^{-12}}{600}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Nhầm tiền tố pico (10⁻¹²) với nano (10⁻⁹).",
+    "B": "Chia điện dung cho hiệu điện thế thay vì nhân.",
+    "D": "Nhầm tiền tố pico (10⁻¹²) với micro (10⁻⁶)."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13791,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 100 V được ghi chú là \"chia cho 3\" — số bịa; thay bằng 75 V là lỗi tính hai lần hệ số ε (vừa coi C tăng ε lần, vừa coi Q giảm ε lần).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "$600$ V.",
+    "$150$ V.",
+    "$300$ V.",
+    "$75$ V."
+   ],
+   "question": "<p>Một tụ điện phẳng không khí có điện dung $C=500$ pF được tích điện đến hiệu điện thế $300$ V. Ngắt tụ khỏi nguồn, nhúng vào chất điện môi lỏng có $\\varepsilon=2$. Hiệu điện thế của tụ lúc đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Ngắt khỏi nguồn thì $Q$ không đổi; nhúng vào điện môi thì điện dung tăng $\\varepsilon$ lần: $C'=\\varepsilon C$.</p><p class=\"text-base leading-relaxed my-2\">$U'=\\dfrac{Q}{C'}=\\dfrac{CU}{\\varepsilon C}=\\dfrac{U}{\\varepsilon}=\\dfrac{300}{2}=150$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $600$ V là nhân $U$ với $\\varepsilon$ thay vì chia; $300$ V là coi $U$ không đổi (chỉ đúng khi tụ còn nối nguồn); $75$ V là vừa cho $C$ tăng $\\varepsilon$ lần vừa cho $Q$ giảm $\\varepsilon$ lần, tức chia $U$ cho $\\varepsilon^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhân U với ε thay vì chia, đảo chiều thay đổi của U.",
+    "C": "Coi U giữ nguyên như khi tụ còn nối với nguồn.",
+    "D": "Tính hệ số ε hai lần (C tăng và Q giảm), chia U cho ε²."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13792,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13782 (cùng tình huống ngắt nguồn, kéo d tăng gấp hai, U tăng hai lần)."
+ },
+ {
+  "id": 13793,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 2,56; 4,53; 3,63 là số bịa (lời giải chỉ thay ngược ra C khác); thay bằng lỗi thật: quên 4π (0,42), quên số 4 (1,32), đổi 15 cm² thành 15.10⁻² m² (0,053).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 0,
+   "options": [
+    "$5{,}28$.",
+    "$0{,}42$.",
+    "$0{,}053$.",
+    "$1{,}32$."
+   ],
+   "question": "<p>Một tụ điện phẳng có điện dung $7{,}0$ nF chứa đầy điện môi. Diện tích mỗi bản bằng $15$ cm² và khoảng cách giữa hai bản bằng $10^{-5}$ m. Hằng số điện môi của chất điện môi trong tụ điện bằng</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung tụ phẳng có điện môi: $C=\\dfrac{\\varepsilon S}{4\\pi kd}$ với $k=9.10^{9}$ N.m²/C², nên $\\varepsilon=\\dfrac{4\\pi kdC}{S}$.</p><p class=\"text-base leading-relaxed my-2\">$\\varepsilon=\\dfrac{4\\pi.9.10^{9}.10^{-5}.7.10^{-9}}{15.10^{-4}}\\approx5{,}28$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $0{,}42$ là do quên thừa số $4\\pi$ ($5{,}28:4\\pi$); $1{,}32$ là do quên số 4, chỉ nhân $\\pi$; $0{,}053$ là do đổi $15$ cm² thành $15.10^{-2}$ m².</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên thừa số 4π trong công thức điện dung tụ phẳng.",
+    "C": "Đổi 15 cm² thành 15.10⁻² m² (nhầm cm² với cm).",
+    "D": "Viết thiếu số 4, dùng πkd thay cho 4πkd."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13801,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 50 μC và 1 μC không ứng lỗi nào (ghi chú nhiễu bịa); thay bằng 20 μC (đảo định nghĩa C = U/Q) và 0,5 μC (dừng ở điện dung).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$20$ μC.",
+    "$0{,}5$ μC.",
+    "$5$ μC.",
+    "$0{,}8$ μC."
+   ],
+   "question": "<p>Nếu đặt vào hai đầu tụ một hiệu điện thế $4$ V thì tụ tích được một điện lượng $2$ μC. Nếu đặt vào hai đầu tụ một hiệu điện thế $10$ V thì tụ tích được một điện lượng</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung của tụ không phụ thuộc hiệu điện thế đặt vào, nên tính $C$ từ lần đầu rồi dùng cho lần sau.</p><p class=\"text-base leading-relaxed my-2\">$C=\\dfrac{Q}{U}=\\dfrac{2}{4}=0{,}5$ μF.</p><p class=\"text-base leading-relaxed my-2\">$Q'=CU'=0{,}5.10=5$ μC.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $20$ μC là do lấy $C=\\dfrac{U}{Q}=2$ rồi nhân với $10$; $0{,}5$ μC là giá trị điện dung (μF) chứ không phải điện lượng; $0{,}8$ μC là do lấy $Q'=Q.\\dfrac{U}{U'}=2.\\dfrac{4}{10}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "Đảo định nghĩa thành C = U/Q = 2 rồi nhân với 10 V.",
+    "B": "Dừng ở bước tính điện dung 0,5 μF, lấy luôn làm điện lượng.",
+    "D": "Coi Q tỉ lệ nghịch với U, lấy tỉ số U/U′ ngược."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13802,
+  "ghiChu": "VIẾT LẠI · B7, B11, B12 · Nhiễu 0,05 V và 20 V không ứng lỗi cụ thể; thay bằng 8 V (coi U tỉ lệ nghịch với Q) và 12,5 V (đảo định nghĩa C = U/Q), giữ 5 V (lấy giá trị C làm U).",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 0,
+   "options": [
+    "$0{,}5$ V.",
+    "$8$ V.",
+    "$5$ V.",
+    "$12{,}5$ V."
+   ],
+   "question": "<p>Để tụ tích một điện lượng $10$ nC thì đặt vào hai đầu tụ một hiệu điện thế $2$ V. Để tụ đó tích được điện lượng $2{,}5$ nC thì phải đặt vào hai đầu tụ một hiệu điện thế</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung của tụ không đổi nên tính $C$ từ lần đầu rồi suy ra hiệu điện thế khi $Q$ đổi.</p><p class=\"text-base leading-relaxed my-2\">$C=\\dfrac{Q}{U}=\\dfrac{10}{2}=5$ nF.</p><p class=\"text-base leading-relaxed my-2\">$U'=\\dfrac{Q'}{C}=\\dfrac{2{,}5}{5}=0{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $8$ V là do coi $U$ tỉ lệ nghịch với $Q$ ($2.\\dfrac{10}{2{,}5}$); $5$ V là lấy giá trị điện dung $5$ nF làm hiệu điện thế; $12{,}5$ V là do đảo định nghĩa thành $C=\\dfrac{U}{Q}=0{,}2$ rồi lấy $\\dfrac{Q'}{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Coi hiệu điện thế tỉ lệ nghịch với điện lượng.",
+    "C": "Lấy giá trị điện dung 5 nF làm hiệu điện thế.",
+    "D": "Đảo định nghĩa thành C = U/Q = 0,2 rồi chia Q′ cho C."
+   },
+   "difficultySource": null
+  }
+ },
+ {
+  "id": 13805,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · trùng ý, giữ #13849 (cùng số liệu 24 nF, 450 V, đếm electron về bản âm; câu này còn nhiễu 775, 875, 575.10¹¹ bịa)."
+ },
+ {
+  "id": 13831,
+  "ghiChu": "HỎI THẦY · B12 · Ý d: Q₁ = 0,8 pF·5 V = 4.10⁻¹² C, d₂ = 0,5 mm ⇒ C₂ = 3,2 pF, Q₂ = 1,6.10⁻¹¹ C ⇒ ΔQ = 1,20.10⁻¹¹ C đúng tròn, không phải \"xấp xỉ 1,22.10⁻¹¹ C\" như đề và lời giải ghi; đề nghị sửa số thành 1,2.10⁻¹¹ C và tách lời giải mỗi ý một <p> (đổi số liệu nên cần thầy duyệt)."
+ },
+ {
+  "id": 1173894,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13773 (cùng câu \"phát biểu không đúng về tụ điện\", bốn phương án gần như trùng chữ)."
+ },
+ {
+  "id": 1173895,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Kí hiệu C, U, 0,5U viết chữ trơn ngoài $…$; lời giải có nhãn \"Kiến thức/Kết luận\" và chốt hai lần, thiếu \"Sai vì\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "$U$.",
+    "$0{,}5U$.",
+    "$2U$.",
+    "$0{,}25U$."
+   ],
+   "question": "<p>Một tụ điện có điện dung $C$ mắc vào hai cực của nguồn điện có hiệu điện thế $U$. Tích điện cho tụ rồi ngắt khỏi nguồn, sau đó tăng điện dung của tụ lên hai lần. Hiệu điện thế của tụ khi đó là</p>",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ đã ngắt khỏi nguồn nên điện tích được bảo toàn: $Q=CU$ không đổi.</p><p class=\"text-base leading-relaxed my-2\">$U'=\\dfrac{Q}{C'}=\\dfrac{CU}{2C}=0{,}5U$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $U$ là coi hiệu điện thế không đổi (chỉ đúng khi tụ còn nối nguồn); $2U$ là cho $U$ tăng theo $C$; $0{,}25U$ là coi $U$ tỉ lệ nghịch với $C^{2}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1176172,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Kí hiệu Q, C, U trong đề và phương án viết chữ trơn ngoài $…$; nội dung và nhiễu (tỉ lệ thuận Q, nghịch U) giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "$C$ tỉ lệ thuận với $Q$.",
+    "$C$ tỉ lệ nghịch với $U$.",
+    "$C$ phụ thuộc vào $Q$ và $U$.",
+    "$C$ không phụ thuộc vào $Q$ và $U$."
+   ],
+   "question": "<p>Gọi $Q$, $C$ và $U$ là điện tích, điện dung và hiệu điện thế giữa hai bản của một tụ điện. Phát biểu nào dưới đây đúng?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung của tụ điện được xác định bởi công thức: $C = \\dfrac{Q}{U}$.</p><p class=\"text-base leading-relaxed my-2\">Điện dung $C$ chỉ phụ thuộc vào cấu tạo của tụ điện (diện tích đối diện $S$, khoảng cách $d$ giữa hai bản và chất điện môi), không phụ thuộc vào điện tích $Q$ hay hiệu điện thế $U$ đặt vào hai bản.</p><p class=\"text-base leading-relaxed my-2\">Vì vậy:</p><p class=\"text-base leading-relaxed my-2\">A sai: $C$ không tỉ lệ thuận với $Q$.</p><p class=\"text-base leading-relaxed my-2\">B sai: $C$ không tỉ lệ nghịch với $U$.</p><p class=\"text-base leading-relaxed my-2\">C sai: $C$ không phụ thuộc vào $Q$ và $U$.</p><p class=\"text-base leading-relaxed my-2\">D đúng: $C$ không phụ thuộc vào $Q$ và $U$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1176175,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1176172 (cùng ý điện dung không phụ thuộc điện tích và hiệu điện thế, nhiễu giống nhau)."
+ },
+ {
+  "id": 1176178,
+  "ghiChu": "VIẾT LẠI · B3, B7, B11 · Đã xem ảnh (2200 μF, 35 V); đề còn nhãn \"[VD]\"; nhiễu 0,007 C bịa, 7,7 C và 0,77 C ứng với đổi μF sai kiểu không tự nhiên → thay bằng quên đổi μF, nhầm μ với m, chia C cho U.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 0,
+   "options": [
+    "$0{,}077$ C.",
+    "$7{,}7.10^{4}$ C.",
+    "$6{,}3.10^{-5}$ C.",
+    "$77$ C."
+   ],
+   "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216477222-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><p>Trên vỏ một tụ điện có ghi $2200$ μF – $35$ V (hình trên). Điện tích tối đa mà tụ điện này có thể tích được là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số ghi kèm μF là điện dung $C$, số ghi kèm V là hiệu điện thế tối đa $U_{max}$; điện tích tối đa $Q_{max}=CU_{max}$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{max}=2200.10^{-6}.35=0{,}077$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $7{,}7.10^{4}$ C là do quên đổi μF sang F ($2200.35$); $77$ C là do coi $1$ μF $=10^{-3}$ F; $6{,}3.10^{-5}$ C là do lấy $\\dfrac{C}{U}=\\dfrac{2{,}2.10^{-3}}{35}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "B": "Quên đổi 2200 μF sang fara, nhân thẳng 2200 với 35.",
+    "C": "Chia điện dung cho hiệu điện thế thay vì nhân.",
+    "D": "Nhầm tiền tố micro (10⁻⁶) với mili (10⁻³)."
+   }
+  }
+ },
+ {
+  "id": 1178255,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13770 (cùng hỏi định nghĩa tụ điện \"hệ hai vật dẫn đặt gần nhau, ngăn cách bằng lớp cách điện\")."
+ },
+ {
+  "id": 1178256,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đề có khoảng trắng thừa quanh $C.$ và U viết ngoài $…$; dấu chấm nằm trong công thức ở phương án; nhiễu C/U, U/C, CU² giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$Q=\\dfrac{C}{U}$.",
+    "$Q=\\dfrac{U}{C}$.",
+    "$Q=CU$.",
+    "$Q=CU^{2}$."
+   ],
+   "question": "<p>Đặt một hiệu điện thế $U$ vào hai bản tụ điện có điện dung $C$. Công thức tính điện tích $Q$ của tụ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung của tụ điện được xác định bởi tỉ số giữa điện tích và hiệu điện thế giữa hai bản tụ: $C=\\frac{Q}{U}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow Q=CU$.</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đáp án đúng là C, $Q=CU$.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1178257,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179204 (cùng hỏi đơn vị điện dung; #1179204 có nhiễu C, V, V/m là đơn vị của Q, U, E nên tốt hơn ampe, niutơn)."
+ },
+ {
+  "id": 1178258,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B4 · trùng ý, giữ #13778 (cùng tính Q = CU với tụ 500 pF; câu này còn phương án lộn xộn \"q = 5.10<sup>4</sup> (nC)\", nhiễu 5.10⁻⁴ C bịa)."
+ },
+ {
+  "id": 1179182,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4, B11 · Đề là câu hỏi hoàn chỉnh nhưng phương án viết thường, thiếu dấu chấm; nội dung (hai bản luôn tích điện bằng nhau, trái dấu) giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "Bản lớn có điện tích lớn hơn bản nhỏ.",
+    "Bản lớn có điện tích nhỏ hơn bản nhỏ.",
+    "Hai bản có điện tích bằng nhau về độ lớn nhưng trái dấu.",
+    "Bản lớn có điện tích bằng hai lần bản nhỏ."
+   ],
+   "question": "Một tụ điện gồm hai bản mỏng song song với nhau, một bản có diện tích bằng hai lần bản kia. Nối hai bản tụ với hai cực của một bộ pin. Phát biểu nào sau đây là đúng?",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Nối hai bản tụ vào hai cực pin, điện tích từ bản này được chuyển sang bản kia nên hai bản luôn tích điện bằng nhau về độ lớn, trái dấu, không phụ thuộc diện tích mỗi bản.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$ C đúng.</p><p class=\"text-base leading-relaxed my-2\">A sai: bản lớn không có điện tích lớn hơn.</p><p class=\"text-base leading-relaxed my-2\">B sai: bản lớn không có ít điện tích hơn.</p><p class=\"text-base leading-relaxed my-2\">D sai: điện tích hai bản bằng nhau về độ lớn, không gấp đôi.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1179189,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1180468 (cùng chọn biểu thức C = Q/U); ngoài ra ảnh kèm theo (đã xem) là đường sức điện của hai điện tích dương, không liên quan tụ điện."
+ },
+ {
+  "id": 1179192,
+  "ghiChu": "SỬA (máy chưa cho qua) · B4 · Đã xem ảnh (hai tụ hoá, chỉ minh hoạ); đề là câu hỏi nhưng phương án viết thường, D thiếu dấu chấm; nhiễu U, ε, E là nhầm thật. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "Hiệu điện thế giữa hai bản tụ.",
+    "Hằng số điện môi.",
+    "Cường độ điện trường bên trong tụ.",
+    "Điện dung của tụ điện."
+   ],
+   "question": "Đại lượng nào đặc trưng cho khả năng tích điện của tụ điện?<br><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216571299-hinh-11.jpg\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Khả năng tích điện của tụ được đo bằng điện tích tụ chứa được ứng với mỗi vôn đặt vào hai bản, tức là điện dung $C=\\dfrac{Q}{U}$ (đơn vị F).</p><p class=\"text-base leading-relaxed my-2\">Điện dung chỉ phụ thuộc cấu tạo của tụ (diện tích bản, khoảng cách, chất điện môi), không phụ thuộc $Q$ hay $U$ đang có.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì hiệu điện thế và cường độ điện trường: hai đại lượng này thay đổi theo nguồn nối vào, cùng một tụ nối nguồn khác thì $U$ và $E$ khác, còn khả năng tích điện của tụ vẫn giữ nguyên. Không đúng vì hằng số điện môi: nó chỉ mô tả chất đặt giữa hai bản, chưa tính tới kích thước và khoảng cách của bản.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1179195,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13770 (cùng định nghĩa tụ điện, bốn phương án trùng chữ)."
+ },
+ {
+  "id": 1179203,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13775 (cùng đổi 1 nF sang F, bốn phương án giống hệt)."
+ },
+ {
+  "id": 1180468,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11, B12 · Kí hiệu C ở phương án nằm ngoài $…$, khoảng trắng trước dấu chấm; lời giải chốt hai lần và viết \"farad\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "$C=\\dfrac{U}{d}$.",
+    "$C=\\dfrac{Q}{U}$.",
+    "$C=\\dfrac{F}{q}$.",
+    "$C=\\dfrac{A_{M\\infty}}{q}$."
+   ],
+   "question": "Biểu thức tính điện dung của tụ điện là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung đặc trưng cho khả năng tích điện của tụ, bằng tỉ số giữa điện tích $Q$ của tụ và hiệu điện thế $U$ giữa hai bản: $C=\\dfrac{Q}{U}$, đơn vị fara (F).</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\dfrac{U}{d}$ là cường độ điện trường đều giữa hai bản tụ phẳng; $\\dfrac{F}{q}$ là cường độ điện trường; $\\dfrac{A_{M\\infty}}{q}$ là điện thế tại điểm M.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1181299,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 (cùng ý điện dung đặc trưng cho khả năng tích điện; phần không tỉ lệ với Q, U đã có ở #1176172)."
+ },
+ {
+  "id": 1181551,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Phương án D viết \"Culông ( C)\" thừa khoảng trắng; nhiễu F, N, V là nhầm đơn vị đại lượng điện thật. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "Fara (F).",
+    "Niutơn (N).",
+    "Vôn (V).",
+    "Culông (C)."
+   ],
+   "question": "Trong hệ SI, đơn vị của điện tích là",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong hệ SI, đơn vị của điện tích là culông, ký hiệu C.</p><p class=\"text-base leading-relaxed my-2\">Định nghĩa: $1\\,\\text{C} = 1\\,\\text{A}\\cdot 1\\,\\text{s}$, với ampe (A) là đơn vị cường độ dòng điện và giây (s) là đơn vị thời gian.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại: fara (F) là đơn vị điện dung, niutơn (N) là đơn vị lực, vôn (V) là đơn vị điện thế.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1181556,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179204 (cùng hỏi đơn vị điện dung trong SI)."
+ },
+ {
+  "id": 1181791,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B7, B12 · Chữ \"sai\" chưa in đậm; đáp án D dài và chi tiết nhất; rút gọn các phương án cho cân, nội dung giữ nguyên, lời giải bỏ nhãn \"Kiến thức/Kết luận\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "Tụ điện là hệ hai vật dẫn đặt gần nhau và cách điện với nhau.",
+    "Tụ điện được dùng phổ biến trong mạch điện xoay chiều và mạch vô tuyến.",
+    "Tụ điện có nhiệm vụ tích điện và phóng điện trong mạch điện.",
+    "Tụ điện thường được dùng làm nguồn điện để duy trì dòng điện trong mạch."
+   ],
+   "question": "<p>Chọn phát biểu <strong>sai</strong> về tụ điện.</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ điện là hệ hai vật dẫn đặt gần nhau, ngăn cách bằng lớp điện môi; nó tích điện khi nạp và phóng điện khi nối kín mạch, nhưng không phải nguồn điện.</p><p class=\"text-base leading-relaxed my-2\">D sai: khi phóng điện, năng lượng tích trữ trong tụ giảm nhanh nên tụ không duy trì được dòng điện; nguồn điện là pin, acquy, máy phát.</p><p class=\"text-base leading-relaxed my-2\">A, B, C đúng: định nghĩa tụ điện, công dụng trong mạch xoay chiều, mạch vô tuyến và nhiệm vụ tích, phóng điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1181792,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1180468 (cùng chọn công thức điện dung C = Q/U)."
+ },
+ {
+  "id": 1181800,
+  "ghiChu": "SỬA (máy chưa cho qua) · B11 · Đơn vị μF viết nghiêng trong $…$, \"63V\" dính số; nhiễu 110 V, 220 V (điện lưới) và 0,63 V giữ nguyên. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 2,
+   "options": [
+    "$0{,}63$ V.",
+    "$110$ V.",
+    "$63$ V.",
+    "$220$ V."
+   ],
+   "question": "<p>Trên vỏ một tụ điện có ghi $1000$ μF – $63$ V. Hiệu điện thế tối đa có thể đặt vào hai bản cực của tụ là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Số ghi trên tụ gồm điện dung ($1000\\ \\mu$F) và hiệu điện thế giới hạn ($63$ V): vượt $63$ V thì lớp điện môi có thể bị đánh thủng.</p><p class=\"text-base leading-relaxed my-2\">$U_{max}=63$ V.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (B) $110$ V và (D) $220$ V: lớn hơn $63$ V nên tụ bị đánh thủng.</p><p class=\"text-base leading-relaxed my-2\">Sai vì (A) $0{,}63$ V: nhỏ hơn mức tụ chịu được; đề hỏi giá trị tối đa, tức giới hạn $63$ V ghi trên vỏ.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1182694,
+  "ghiChu": "VIẾT LẠI · B4, B7, B11 · Phương án có <br> giữa số và đơn vị; nhiễu 2.10⁻⁶ C và 125.10⁻³ C không ứng lỗi nào → thay bằng lấy C/U, nhầm μ với m, lấy U/C.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "$8.10^{-7}$ C.",
+    "$8.10^{-5}$ C.",
+    "$8.10^{-2}$ C.",
+    "$1{,}25.10^{6}$ C."
+   ],
+   "question": "<p>Một tụ điện có điện dung $8$ μF. Khi đặt một hiệu điện thế $10$ V vào hai bản của tụ điện thì tụ tích được một điện lượng là</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện lượng tụ tích được: $Q=CU$, đổi $C=8$ μF $=8.10^{-6}$ F.</p><p class=\"text-base leading-relaxed my-2\">$Q=8.10^{-6}.10=8.10^{-5}$ C.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $8.10^{-7}$ C là do lấy $\\dfrac{C}{U}$; $8.10^{-2}$ C là do coi $1$ μF $=10^{-3}$ F; $1{,}25.10^{6}$ C là do lấy $\\dfrac{U}{C}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "difficultySource": "ai",
+   "distractorNotes": {
+    "A": "Chia điện dung cho hiệu điện thế thay vì nhân.",
+    "C": "Nhầm tiền tố micro (10⁻⁶) với mili (10⁻³).",
+    "D": "Lấy hiệu điện thế chia điện dung, đảo công thức Q = CU."
+   }
+  }
+ },
+ {
+  "id": 1182697,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 (cùng hỏi đại lượng đặc trưng cho khả năng tích điện; câu này còn lỗi chữ \"cường điện trường\")."
+ },
+ {
+  "id": 1183446,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1178256 (cùng chọn hệ thức Q = CU)."
+ },
+ {
+  "id": 1184849,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179204 (cùng hỏi đơn vị điện dung)."
+ },
+ {
+  "id": 1184860,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 (cùng hỏi đại lượng đặc trưng cho khả năng tích điện của tụ)."
+ },
+ {
+  "id": 1185042,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13770 (cùng hỏi cấu tạo tụ điện: hai vật dẫn đặt gần nhau, ngăn cách bằng điện môi)."
+ },
+ {
+  "id": 1185382,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · trùng ý, giữ #1176178 (cùng tính điện tích tối đa từ số ghi μF – V trên vỏ; câu này còn nhiễu 0,63 C không ứng lỗi nào)."
+ },
+ {
+  "id": 1185424,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · trùng ý, giữ #13846 (cùng tụ 20 μF – 200 V nối 120 V, Q = 2,4 mC; nhiễu 3.10⁻³ C và 6.10⁻⁴ C là số bịa)."
+ },
+ {
+  "id": 1185428,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13771 (bốn phương án giống hệt: nhôm trong nước nguyên chất, kẽm trong axit, gỗ khô, nhựa phủ nhôm)."
+ },
+ {
+  "id": 1185432,
+  "ghiChu": "SỬA (máy chưa cho qua) · B9, B11 · Ý nhận biết (điện dung 5.10⁻⁶ F) đứng cuối, ý tính đứng đầu; xếp lại từ nhận biết đến vận dụng, mảng đáp án đổi theo; số mũ viết <sup> ngoài $…$, đề kết thúc \"ta có?\". · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "<p>Trên vỏ một tụ điện có ghi $5$ μF – $220$ V.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện dung của tụ điện là $5.10^{-6}$ F.",
+     "answer": true
+    },
+    {
+     "text": "Điện tích tối đa mà tụ điện tích được là $11.10^{-4}$ C.",
+     "answer": true
+    },
+    {
+     "text": "Nối hai bản tụ với hiệu điện thế $120$ V thì điện tích tụ tích được là $6.10^{-3}$ C.",
+     "answer": false
+    },
+    {
+     "text": "Năng lượng điện trường dự trữ trong tụ điện là $0{,}2$ J.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông số trên vỏ: điện dung $C=5$ μF $=5.10^{-6}$ F, hiệu điện thế tối đa $U_{max}=220$ V.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $C=5$ μF $=5.10^{-6}$ F.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q_{max}=CU_{max}=5.10^{-6}.220=1{,}1.10^{-3}$ C $=11.10^{-4}$ C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $Q=CU=5.10^{-6}.120=6.10^{-4}$ C chứ không phải $6.10^{-3}$ C.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Năng lượng lớn nhất ứng với $U_{max}$: $W_{max}=\\dfrac{1}{2}CU_{max}^{2}=\\dfrac{1}{2}.5.10^{-6}.220^{2}=0{,}121$ J, nhỏ hơn $0{,}2$ J.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1186680,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13773 (cùng bốn nhận xét về điện dung, chọn \"hiệu điện thế càng lớn thì điện dung càng lớn\")."
+ },
+ {
+  "id": 1186927,
+  "ghiChu": "SỬA (máy chưa cho qua) · B9, B11, B12 · Ý đọc thông số (nhận biết) đứng cuối, đưa lên đầu, mảng đáp án đổi theo; đơn vị viết nghiêng trong $…$; lời giải ý b bịa \"ứng với U² = 200\" trong khi 0,1 J là do quên hệ số ½. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "<p>Ngoài vỏ của một tụ điện có ghi $1000$ μF – $12$ V.</p>",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Các con số trên cho biết điện dung của tụ điện là $1000$ μF và hiệu điện thế lớn nhất được phép đặt giữa hai bản tụ là $12$ V.",
+     "answer": true
+    },
+    {
+     "text": "Khi nối hai bản tụ với hai cực của nguồn điện có hiệu điện thế $10$ V thì điện tích mà tụ tích được là $0{,}01$ C.",
+     "answer": true
+    },
+    {
+     "text": "Khi hiệu điện thế giữa hai bản tụ là $10$ V thì năng lượng điện trường của tụ điện bằng $0{,}1$ J.",
+     "answer": false
+    },
+    {
+     "text": "Ghép song song tụ trên với tụ có điện dung $C'=2000$ μF thì điện dung của bộ tụ bằng $C_b=3000$ μF.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Từ thông số trên vỏ: $C=1000$ μF $=10^{-3}$ F, hiệu điện thế giới hạn $U_{max}=12$ V.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $1000$ μF là điện dung, $12$ V là hiệu điện thế lớn nhất được phép đặt giữa hai bản; vượt mức này lớp điện môi có thể bị đánh thủng.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $Q=CU=10^{-3}.10=0{,}01$ C.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $W=\\dfrac{1}{2}CU^{2}=\\dfrac{1}{2}.10^{-3}.10^{2}=0{,}05$ J chứ không phải $0{,}1$ J (giá trị $0{,}1$ J là do quên hệ số $\\dfrac{1}{2}$).</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Ghép song song: $C_b=C+C'=1000+2000=3000$ μF.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1187110,
+  "ghiChu": "SỬA (máy chưa cho qua) · B7, B4 · Chữ \"sai\" chưa in đậm, đề dính nhãn rác \"TH\", phương án C thiếu dấu chấm; lời giải có nhãn \"Kiến thức/Kết luận\" và chốt hai lần. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "Tụ điện dùng để chứa điện tích.",
+    "Tụ điện có nhiệm vụ tích và phóng điện trong mạch.",
+    "Tụ điện là hệ hai vật dẫn đặt gần nhau và cách nhau bởi một lớp cách điện.",
+    "Tụ điện là hệ hai vật dẫn đặt gần nhau và cách nhau bởi một lớp kim loại."
+   ],
+   "question": "<p>Phát biểu nào sau đây là <strong>sai</strong> khi nói về tụ điện?</p>",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ điện là hệ hai vật dẫn đặt gần nhau, ngăn cách bởi lớp cách điện (điện môi); tụ dùng để chứa điện tích, tích điện và phóng điện trong mạch.</p><p class=\"text-base leading-relaxed my-2\">D sai: nếu giữa hai vật dẫn là lớp kim loại thì hai bản được nối thông với nhau, không còn là tụ điện.</p><p class=\"text-base leading-relaxed my-2\">A, B, C đúng: đó là công dụng và cấu tạo của tụ điện.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1187116,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2, B7 · trùng ý, giữ #13846 (cùng tụ 20 μF – 200 V nối 120 V; câu này trùng hệt #1185424, nhiễu 3.10⁻³ C và 6.10⁻⁴ C bịa)."
+ },
+ {
+  "id": 1192681,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13772 (cùng hỏi cách tích điện cho tụ, ba nhiễu cọ xát, đặt gần vật nhiễm điện, đặt gần nguồn giống hệt)."
+ },
+ {
+  "id": 1192692,
+  "ghiChu": "HỎI THẦY · B8, B12 · Đã xem ảnh: là tụ hoá 2200 μF – 35 V (có cực, dùng điện một chiều), không phải tụ đề không phân cực ghi VAC như bối cảnh tả, nên khoá ý b (\"tích điện bằng hiệu điện thế xoay chiều tối đa 35 V\" = Đúng) đáng ngờ; bối cảnh dài, chép \"Nguồn Internet\", có câu sai vật lí (\"lọc điện áp xoay chiều thành một chiều\"); lời giải trống."
+ },
+ {
+  "id": 1192900,
+  "ghiChu": "SỬA (máy chưa cho qua) · B9, B11 · Đã xem ảnh (10000 μF, 25 V), khoá đúng (N = 0,15/1,6.10⁻¹⁹ = 9,375.10¹⁷); ý tính số electron đứng đầu, ý nhận biết điện dung đứng thứ ba → xếp lại, mảng đáp án đổi theo; số mũ viết <sup>. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "true_false",
+   "topic": "Tụ điện và điện dung",
+   "question": "<p>Cho tụ điện có các thông số như hình bên dưới. Biết electron có điện tích $-1{,}6.10^{-19}$ C.</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217010078-hinh-4.png\" alt=\"Hình 4\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "statements": [
+    {
+     "text": "Điện dung của tụ điện này bằng $10^{-2}$ F.",
+     "answer": true
+    },
+    {
+     "text": "Với hiệu điện thế giữa hai bản từ $25$ V trở xuống thì tụ hoạt động ổn định.",
+     "answer": true
+    },
+    {
+     "text": "Khi đặt hiệu điện thế $25$ V vào hai bản tụ thì sẽ có dòng điện không đổi chạy qua tụ.",
+     "answer": false
+    },
+    {
+     "text": "Nếu đặt hiệu điện thế $15$ V vào hai bản tụ thì có $9{,}375.10^{17}$ electron di chuyển đến bản âm của tụ.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ ghi $10\\,000$ μF – $25$ V: điện dung $C=10^{-2}$ F, hiệu điện thế tối đa $25$ V.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $C=10\\,000$ μF $=10^{-2}$ F.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $25$ V là hiệu điện thế giới hạn nên với $U\\le25$ V tụ hoạt động ổn định.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Giữa hai bản là điện môi nên không có dòng điện không đổi chạy qua tụ; chỉ có dòng nạp trong thời gian ngắn rồi tắt.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $Q=CU=10^{-2}.15=0{,}15$ C; số electron $N=\\dfrac{Q}{|e|}=\\dfrac{0{,}15}{1{,}6.10^{-19}}=9{,}375.10^{17}$.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1193585,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 (bốn phương án giống hệt: hiệu điện thế, điện dung, cường độ điện trường, hằng số điện môi)."
+ },
+ {
+  "id": 1193628,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179204 (cùng hỏi đơn vị điện dung, nhiễu culông, vôn trên mét, vôn)."
+ },
+ {
+  "id": 1195276,
+  "ghiChu": "SỬA (máy chưa cho qua) · B3 · Đã xem 5 ảnh: tụ hỏng 2,5 μF – 400 V.AC; A 1,5 μF – 450 V, B 2,5 μF – 450 V, C 1,2 μF – 400 V, D 1,5 μF – 150 V, khớp lời giải, chọn B đúng; chỉ viết gọn câu hỏi lủng củng. · MÁY BÁO: phương án trùng nhau",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 1,
+   "options": [
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217076638-hinh-8.webp\" alt=\"Hình 8\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217077055-hinh-9.png\" alt=\"Hình 9\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217077241-hinh-10.png\" alt=\"Hình 10\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217077440-hinh-11.png\" alt=\"Hình 11\" class=\"mx-auto my-2 max-w-full rounded-lg\" />"
+   ],
+   "question": "<p>Quạt treo tường bị hỏng chiếc tụ điện như hình vẽ và cần được thay thế. Cửa hàng đồ điện có bán các loại tụ điện dưới đây. Có thể chọn tụ điện nào để thay thế?</p><img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791217076364-hinh-7.png\" alt=\"Hình 7\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+   "difficulty": "trung-binh",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Tụ thay thế phải cùng điện dung với tụ hỏng (quạt được thiết kế cho đúng giá trị đó) và có điện áp định mức không thấp hơn điện áp làm việc, vì điện áp vượt định mức làm tụ bị đánh thủng.</p><p class=\"text-base leading-relaxed my-2\">Tụ hỏng (hình 7) ghi $2{,}5\\ \\mu$F, 400 V AC.</p><p class=\"text-base leading-relaxed my-2\">Các tụ bán: A ($1{,}5\\ \\mu$F, 450 V), B ($2{,}5\\ \\mu$F, 450 V), C ($1{,}2\\ \\mu$F, 400 V), D ($1{,}5\\ \\mu$F, 150 V).</p><p class=\"text-base leading-relaxed my-2\">Sai vì A và C: điện dung $1{,}5\\ \\mu$F và $1{,}2\\ \\mu$F đều khác $2{,}5\\ \\mu$F, dù điện áp đủ (450 V, 400 V không nhỏ hơn 400 V). Sai vì D: điện dung $1{,}5\\ \\mu$F khác $2{,}5\\ \\mu$F và điện áp 150 V thấp hơn 400 V nên tụ dễ bị đánh thủng.</p><p class=\"text-base leading-relaxed my-2\">B có $2{,}5\\ \\mu$F bằng tụ cũ và 450 V $\\gt$ 400 V nên thay được. Chọn B.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1196109,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1178256 (cùng chọn công thức điện tích Q = CU)."
+ },
+ {
+  "id": 1196635,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1551189 — cùng hỏi công thức định nghĩa $C=Q/U$; #1551189 có nhiễu Q²/U và ghi chú nhiễu đầy đủ."
+ },
+ {
+  "id": 1196638,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13774 — cùng hỏi định nghĩa fara với 4 phương án gần như y hệt."
+ },
+ {
+  "id": 1473453,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1192361 — cùng câu 'công dụng không liên quan tới tụ điện', đề còn dính dấu ':' thừa ở đầu."
+ },
+ {
+  "id": 1475138,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — 4 phương án y hệt (hiệu điện thế, hằng số điện môi, cường độ điện trường, điện dung)."
+ },
+ {
+  "id": 1506086,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1551189 — cùng hỏi biểu thức $C=Q/U$, phương án ở dạng ảnh công thức."
+ },
+ {
+  "id": 1506167,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1181791 — cùng câu phát biểu sai về tụ điện, 4 phương án y hệt."
+ },
+ {
+  "id": 1506214,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — 4 phương án y hệt, chỉ đổi thứ tự."
+ },
+ {
+  "id": 1506392,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — 4 phương án y hệt, chỉ đổi thứ tự."
+ },
+ {
+  "id": 1506436,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — 4 phương án y hệt, phương án D còn thiếu dấu chấm."
+ },
+ {
+  "id": 1506451,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1181797 — cùng hỏi lớp giấy tẩm dung dịch muối ăn không tạo tụ điện."
+ },
+ {
+  "id": 1506456,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1178256 — cùng hỏi $Q=CU$ với 4 phương án y hệt ($C/U$, $U/C$, $CU$, $CU^2$)."
+ },
+ {
+  "id": 1506472,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13770 — định nghĩa tụ điện với 4 phương án gần như y hệt."
+ },
+ {
+  "id": 1506689,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — 4 phương án y hệt (chữ hoa đầu câu), chỉ khác lời giải."
+ },
+ {
+  "id": 1506700,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1179192 — cùng hỏi đại lượng đặc trưng khả năng tích điện, chỉ thay nhiễu cường độ điện trường bằng điện tích."
+ },
+ {
+  "id": 1513830,
+  "ghiChu": "VIẾT LẠI · B10, B11, B12 · Đáp số 0,00001 (7 ký tự) quá 4 ký tự; phải đổi đơn vị kết quả sang µC nên đáp số đổi thành 10, cần thầy duyệt.",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "bai_tap",
+   "type": "short_answer",
+   "topic": "Tụ điện và điện dung",
+   "answer": "10",
+   "question": "Một tụ điện có điện dung $C = 2\\cdot10^{-6}$ F được mắc vào hai cực của nguồn điện có hiệu điện thế 5 V. Điện tích của tụ điện bằng bao nhiêu µC?",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích của tụ tính theo định nghĩa điện dung: $Q = CU$.</p><p class=\"text-base leading-relaxed my-2\">$Q = 2\\cdot10^{-6}\\cdot5 = 10^{-5}$ C $= 10\\ \\mu$C.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 10 µC.</p>",
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1551182,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #13770 — cùng định nghĩa tụ điện; #13770 cũng có ghi chú nhiễu đầy đủ."
+ },
+ {
+  "id": 1551185,
+  "ghiChu": "SỬA (máy chưa cho qua) · B6, B12 · Đáp án D dài và chi tiết nhất (có dấu hai chấm liệt kê); rút gọn cho cân 3 nhiễu, lời giải thiếu <p> và 'Chọn D.'. · MÁY BÁO: 'sua' nhưng đáp án đúng đổi",
+  "deXuat": "xem bản viết lại bên dưới",
+  "deXuatQ": {
+   "form": "ly_thuyet",
+   "type": "multiple_choice",
+   "topic": "Tụ điện và điện dung",
+   "answer": 3,
+   "options": [
+    "hiệu điện thế đặt vào hai bản tụ",
+    "điện tích mà tụ đã tích được",
+    "năng lượng điện trường trong tụ",
+    "hình dạng, kích thước và điện môi"
+   ],
+   "question": "Điện dung của một tụ điện phụ thuộc vào",
+   "difficulty": "de",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện dung chỉ phụ thuộc cấu tạo của tụ: hình dạng, kích thước hai bản, khoảng cách và chất điện môi giữa hai bản.</p><p class=\"text-base leading-relaxed my-2\">$C=\\dfrac{Q}{U}$ là cách tính $C$: khi $U$ tăng thì $Q$ tăng theo cùng tỉ lệ nên tỉ số không đổi.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A và B đọc $C=Q/U$ như quan hệ nhân quả; C năng lượng là hệ quả tính từ $C$ và $U$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "theorySection": 2,
+   "distractorNotes": {
+    "A": "Đọc $C=Q/U$ như quan hệ nhân quả; thực ra đổi $U$ thì $Q$ đổi theo nên tỉ số giữ nguyên.",
+    "B": "$Q$ tỉ lệ thuận với $U$ nên tỉ số $Q/U$ không đổi, điện dung không phụ thuộc $Q$.",
+    "C": "Năng lượng là hệ quả tính từ $C$ và $U$, không phải yếu tố quyết định điện dung."
+   },
+   "difficultySource": "ai"
+  }
+ },
+ {
+  "id": 1552820,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1551196 — cùng bối cảnh pin–tụ–LED và 4 ý y hệt, chỉ đổi thứ tự ý."
+ },
+ {
+  "id": 1552821,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1551197 — cùng bối cảnh tụ tự chế và 4 ý y hệt, chỉ đổi thứ tự ý."
+ },
+ {
+  "id": 1552825,
+  "ghiChu": "ĐỀ NGHỊ BỎ (ẩn) · B2 · trùng ý, giữ #1551201 — cùng 4 hệ thức y hệt, chỉ đổi thứ tự ý."
+ }
+]

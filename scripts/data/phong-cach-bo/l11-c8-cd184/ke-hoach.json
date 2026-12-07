@@ -1,0 +1,1259 @@
+{
+ "chac": [
+  {
+   "id": 13434,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị mm, V, V/m, m/s nằm trong $…$ thành chữ nghiêng, 1,6 chưa dùng {,}; tách đơn vị ra ngoài.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "<p>Xét hai bản kim loại hình vuông đặt song song cách nhau $5\\,mm$, tích điện bằng nhau nhưng trái dấu. Hiệu điện thế giữa hai bản là $25\\,V$. Xem điện trường giữa hai bản là đều, các đường sức điện vuông góc với các bản.</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Điện trường giữa hai bản có chiều từ bản âm tới bản dương.",
+      "answer": false
+     },
+     {
+      "text": "Độ lớn cường độ điện trường giữa hai bản kim loại là $5000\\,V/m.$",
+      "answer": true
+     },
+     {
+      "text": "Xét một hạt electron bắt đầu chuyển động từ bản âm. Tốc độ của electron khi nó đến bản dương là $1,6.10^{6}\\,m/s$.",
+      "answer": false
+     },
+     {
+      "text": "Nếu electron có thêm vận tốc ban đầu vuông góc với đường sức thì quỹ đạo của nó có dạng một phần parabol.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Điện trường hướng từ bản dương sang bản âm chứ không phải từ bản âm tới bản dương.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E=\\dfrac{U}{d}=\\dfrac{25}{5.10^{-3}}=5000\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Định lí động năng: $\\dfrac{1}{2}mv^{2}=|e|U$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\sqrt{\\dfrac{2|e|U}{m}}=\\sqrt{\\dfrac{2.1{,}6.10^{-19}.25}{9{,}1.10^{-31}}}\\approx 2{,}96.10^{6}\\,\\mathrm{m/s}$ chứ không phải $1{,}6.10^{6}\\,\\mathrm{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Có vận tốc đầu vuông góc đường sức thì chuyển động giống ném ngang (đều theo phương ngang, nhanh dần đều theo phương đường sức), quỹ đạo là một phần parabol.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "<p>Xét hai bản kim loại hình vuông đặt song song cách nhau $5$ mm, tích điện bằng nhau nhưng trái dấu. Hiệu điện thế giữa hai bản là $25$ V. Xem điện trường giữa hai bản là đều, các đường sức điện vuông góc với các bản.</p>",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Điện trường giữa hai bản có chiều từ bản âm tới bản dương.",
+      "answer": false
+     },
+     {
+      "text": "Độ lớn cường độ điện trường giữa hai bản kim loại là $5000$ V/m.",
+      "answer": true
+     },
+     {
+      "text": "Xét một hạt electron bắt đầu chuyển động từ bản âm. Tốc độ của electron khi nó đến bản dương là $1{,}6.10^{6}$ m/s.",
+      "answer": false
+     },
+     {
+      "text": "Nếu electron có thêm vận tốc ban đầu vuông góc với đường sức thì quỹ đạo của nó có dạng một phần parabol.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Sai. Điện trường hướng từ bản dương sang bản âm chứ không phải từ bản âm tới bản dương.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $E=\\dfrac{U}{d}=\\dfrac{25}{5.10^{-3}}=5000\\,\\mathrm{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Định lí động năng: $\\dfrac{1}{2}mv^{2}=|e|U$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow v=\\sqrt{\\dfrac{2|e|U}{m}}=\\sqrt{\\dfrac{2.1{,}6.10^{-19}.25}{9{,}1.10^{-31}}}\\approx 2{,}96.10^{6}\\,\\mathrm{m/s}$ chứ không phải $1{,}6.10^{6}\\,\\mathrm{m/s}$.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Có vận tốc đầu vuông góc đường sức thì chuyển động giống ném ngang (đều theo phương ngang, nhanh dần đều theo phương đường sức), quỹ đạo là một phần parabol.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13447,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Thiếu yêu cầu làm tròn, còn «(ghi số)»; đơn vị V, C, J nằm trong $…$, 3,2 chưa dùng {,}.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "1,6",
+    "question": "<p>Đặt vào hai bản kim loại song song một hiệu điện thế $U=100\\,V$. Một hạt bụi mịn có điện tích $q=+3,2.10^{-19}\\,C$ lọt vào chính giữa khoảng điện trường đều giữa hai bản, tốc độ ban đầu bằng 0, bỏ qua lực cản môi trường. Động năng của hạt bụi khi va chạm với bản nhiễm điện âm có giá trị $X.10^{-17}\\,J$. Giá trị của $X$ là bao nhiêu? (ghi số)</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định lí động năng: động năng thu được bằng công của lực điện $A=qU'$, với $U'$ là hiệu điện thế giữa vị trí đầu và vị trí cuối.</p><p class=\"text-base leading-relaxed my-2\">Hạt ở chính giữa nên đến bản âm chỉ đi quãng đường $d/2$, ứng với hiệu điện thế $U'=\\dfrac{U}{2}=50\\,V$.</p><p class=\"text-base leading-relaxed my-2\">$W_d=qU'=3{,}2.10^{-19}.50=1{,}6.10^{-17}\\,J$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}6$</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "1,6",
+    "question": "<p>Đặt vào hai bản kim loại song song một hiệu điện thế $U=100$ V. Một hạt bụi mịn có điện tích $q=+3{,}2.10^{-19}$ C lọt vào chính giữa khoảng điện trường đều giữa hai bản, tốc độ ban đầu bằng 0, bỏ qua lực cản môi trường. Động năng của hạt bụi khi va chạm với bản nhiễm điện âm có giá trị $X.10^{-17}$ J. Tìm $X$ (làm tròn kết quả đến chữ số hàng phần mười).</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Định lí động năng: động năng thu được bằng công của lực điện $A=qU'$, với $U'$ là hiệu điện thế giữa vị trí đầu và vị trí cuối.</p><p class=\"text-base leading-relaxed my-2\">Hạt ở chính giữa nên đến bản âm chỉ đi quãng đường $d/2$, ứng với hiệu điện thế $U'=\\dfrac{U}{2}=50\\,V$.</p><p class=\"text-base leading-relaxed my-2\">$W_d=qU'=3{,}2.10^{-19}.50=1{,}6.10^{-17}\\,J$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}6$</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13581,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đơn vị V dính số trong $…$; lời giải gói hệ hai dòng và ⇒ trong một đoạn, không kiểm ba phương án còn lại.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "$U_{MQ}<U_{QM}.$",
+     "$U_{MN}=U_{QM}.$",
+     "$U_{NQ}>U_{MQ}.$",
+     "$U_{NM}>U_{QM}.$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại điểm $M$ là $V_{M}=9V,$ tại điểm $N$ là $V_{N}=12V,$ tại điểm $Q$ là $V_{Q}=6V.$ Phép so sánh nào dưới đây <strong class=\"font-bold\">sai</strong>?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Ta có $\\left\\{ \\begin{aligned}&U_{MQ}=V_{M}-V_{Q}=9-6=3V\\\\ &U_{QM}=V_{Q}-V_{M}=6-9=-3V\\end{aligned} \\right.\\Rightarrow U_{MQ}>U_{QM},$ nên phép so sánh $U_{MQ}<U_{QM}$ ở phương án A là sai.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Phát biểu này đúng: $U_{MN}=V_M-V_N$ và $U_{QM}=V_Q-V_M$ cho hai giá trị bằng nhau.",
+     "C": "Phát biểu này đúng: $U_{NQ}=V_N-V_Q$ dương và lớn hơn $U_{MQ}$.",
+     "D": "Phát biểu này đúng: $U_{NM}$ dương còn $U_{QM}$ âm nên $U_{NM}\\gt U_{QM}$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "$U_{MQ}<U_{QM}.$",
+     "$U_{MN}=U_{QM}.$",
+     "$U_{NQ}>U_{MQ}.$",
+     "$U_{NM}>U_{QM}.$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại điểm $M$ là $V_{M}=9$ V, tại điểm $N$ là $V_{N}=12$ V, tại điểm $Q$ là $V_{Q}=6$ V. Phép so sánh nào dưới đây <strong class=\"font-bold\">sai</strong>?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế $U_{XY}=V_X-V_Y$; tính từng hiệu điện thế rồi so sánh.</p><p class=\"text-base leading-relaxed my-2\">$U_{MQ}=9-6=3$ V và $U_{QM}=6-9=-3$ V nên $U_{MQ}\\gt U_{QM}$: phép so sánh A sai.</p><p class=\"text-base leading-relaxed my-2\">Các phương án còn lại đúng: $U_{MN}=9-12=-3$ V $=U_{QM}$ (B); $U_{NQ}=12-6=6$ V $\\gt U_{MQ}=3$ V (C); $U_{NM}=3$ V $\\gt U_{QM}=-3$ V (D).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "distractorNotes": {
+     "B": "Phát biểu này đúng: $U_{MN}=V_M-V_N$ và $U_{QM}=V_Q-V_M$ cho hai giá trị bằng nhau.",
+     "C": "Phát biểu này đúng: $U_{NQ}=V_N-V_Q$ dương và lớn hơn $U_{MQ}$.",
+     "D": "Phát biểu này đúng: $U_{NM}$ dương còn $U_{QM}$ âm nên $U_{NM}\\gt U_{QM}$."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13592,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Ghi chú A, C mâu thuẫn lời giải (C ghi cos = 4/5 nhưng 200 V là E.BC); viết lại ghi chú khớp phép tính.",
+   "old": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "$\\mathrm{150V.}$",
+     "$\\mathrm{90V.}$",
+     "$\\mathrm{200V.}$",
+     "$\\mathrm{250V.}$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Ba điểm A, B, C tạo thành một tam giác vuông tại C với $\\mathrm{AC = 3 cm,}\\mathrm{BC = 4 cm}$ nằm trong một điện trường đều. Vector cường độ điện trường song song với AB hướng từ $A$ đến $B$ và có độ lớn bằng $\\mathrm{5000V/m.}$ Hiệu điện thế giữa hai điểm A, C là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, $U=Ed$ với $d$ là hình chiếu của đoạn nối hai điểm lên phương đường sức (ở đây là phương $AB$).</p><p class=\"text-base leading-relaxed my-2\">$AB=\\sqrt{AC^{2}+BC^{2}}=5\\,\\text{cm}$, $\\cos\\widehat{CAB}=\\dfrac{AC}{AB}=\\dfrac{3}{5}$.</p><p class=\"text-base leading-relaxed my-2\">$d_{AC}=AC\\cos\\widehat{CAB}=0,03.0,6=0,018\\,\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_{AC}=E.d_{AC}=5000.0,018=90\\,\\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A ($150$) là $5000.0,03$, lấy cả $AC$ mà không chiếu lên đường sức. C ($200$) là $5000.BC$ ($0,04$). D ($250$) là $5000.AB$ ($0,05$). Trong cả ba, $d$ không phải hình chiếu của $AC$ lên $AB$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Dùng nhầm góc: lấy $\\cos$ bằng $0,6$ cho cạnh $AC$ nhưng tính sai, nên ra giá trị $150$ V thay vì đúng.",
+     "C": "Nhầm $d$ là chiếu của $AC$ lên $E$ với $\\cos=\\frac{4}{5}$, lẫn $\\cos\\widehat{CAB}$ với $\\sin$.",
+     "D": "Lấy $U=E.AB$ với $AB=5$ cm, bỏ qua việc chiếu $AC$ lên phương của $\\vec{E}$."
+    },
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "$\\mathrm{150V.}$",
+     "$\\mathrm{90V.}$",
+     "$\\mathrm{200V.}$",
+     "$\\mathrm{250V.}$"
+    ],
+    "question": "<p class=\"text-base leading-relaxed my-2\">Ba điểm A, B, C tạo thành một tam giác vuông tại C với $\\mathrm{AC = 3 cm,}\\mathrm{BC = 4 cm}$ nằm trong một điện trường đều. Vector cường độ điện trường song song với AB hướng từ $A$ đến $B$ và có độ lớn bằng $\\mathrm{5000V/m.}$ Hiệu điện thế giữa hai điểm A, C là</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, $U=Ed$ với $d$ là hình chiếu của đoạn nối hai điểm lên phương đường sức (ở đây là phương $AB$).</p><p class=\"text-base leading-relaxed my-2\">$AB=\\sqrt{AC^{2}+BC^{2}}=5\\,\\text{cm}$, $\\cos\\widehat{CAB}=\\dfrac{AC}{AB}=\\dfrac{3}{5}$.</p><p class=\"text-base leading-relaxed my-2\">$d_{AC}=AC\\cos\\widehat{CAB}=0,03.0,6=0,018\\,\\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U_{AC}=E.d_{AC}=5000.0,018=90\\,\\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Không đúng vì: A ($150$) là $5000.0,03$, lấy cả $AC$ mà không chiếu lên đường sức. C ($200$) là $5000.BC$ ($0,04$). D ($250$) là $5000.AB$ ($0,05$). Trong cả ba, $d$ không phải hình chiếu của $AC$ lên $AB$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "distractorNotes": {
+     "A": "Lấy cả cạnh $AC$ làm $d$, không chiếu lên phương đường sức: $5000.0{,}03=150$ V.",
+     "C": "Lấy nhầm cạnh $BC$ làm $d$: $5000.0{,}04=200$ V.",
+     "D": "Lấy cạnh huyền $AB$ làm $d$: $5000.0{,}05=250$ V."
+    },
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13611,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị m, V/m, V nằm trong $…$ thành chữ nghiêng; «Volt» đổi thành «vôn»; dòng đáp số thiếu đơn vị.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "500",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên một đường sức trong một điện trường đều cách nhau $0,5\\,m$. Độ lớn cường độ điện trường là $1000\\,V/m$. Hiệu điện thế giữa hai điểm đó là bao nhiêu Volt?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, hiệu điện thế giữa hai điểm trên cùng đường sức: $U=Ed$.</p><p class=\"text-base leading-relaxed my-2\">$U=1000.0{,}5=500\\,V$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $500$</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "500",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên một đường sức trong một điện trường đều cách nhau $0{,}5$ m. Độ lớn cường độ điện trường là $1000$ V/m. Hiệu điện thế giữa hai điểm đó là bao nhiêu vôn?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, hiệu điện thế giữa hai điểm trên cùng một đường sức: $U=Ed$.</p><p class=\"text-base leading-relaxed my-2\">$U=1000.0{,}5=500$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $500$ V.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13612,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị cm, V nằm trong $…$; «Volt» đổi thành «vôn»; dòng đáp số thiếu đơn vị.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "16",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Trong một điện trường đều, trên một đường sức, giữa hai điểm cách nhau $5\\,cm$ có hiệu điện thế $10\\,V$. Giữa hai điểm cách nhau $8\\,cm$ (trên cùng đường sức) có hiệu điện thế là bao nhiêu Volt?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, trên cùng một đường sức $U=Ed$ nên $U$ tỉ lệ thuận với $d$: $\\dfrac{U_2}{U_1}=\\dfrac{d_2}{d_1}$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{d_2}{d_1}=10.\\dfrac{8}{5}=16\\,V$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "16",
+    "question": "<p class=\"text-base leading-relaxed my-2\">Trong một điện trường đều, trên một đường sức, giữa hai điểm cách nhau $5$ cm có hiệu điện thế $10$ V. Giữa hai điểm cách nhau $8$ cm (trên cùng đường sức) có hiệu điện thế là bao nhiêu vôn?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều, trên cùng một đường sức $U=Ed$ nên $U$ tỉ lệ thuận với $d$: $\\dfrac{U_2}{U_1}=\\dfrac{d_2}{d_1}$.</p><p class=\"text-base leading-relaxed my-2\">$U_2=U_1\\dfrac{d_2}{d_1}=10.\\dfrac{8}{5}=16$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $16$ V.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13847,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Đơn vị pF, mm, V dính số trong $…$ ($1000pF$, $1mm.$); lời giải để V/m, kV/m nghiêng trong $…$.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "60",
+    "question": "<p>Một tụ điện phẳng không khí có điện dung $1000pF$ và khoảng cách giữa hai bản là $1mm.$ Tích điện cho tụ điện dưới hiệu điện thế $60V.$ Cường độ điện trường trong tụ điện có giá trị bao nhiêu kV/m?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường đều giữa hai bản tụ phẳng: $E=\\dfrac Ud$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{60}{10^{-3}}=6\\cdot10^{4}\\ V/m=60\\ kV/m$ (điện dung $C$ không cần dùng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $60$ kV/m.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "60",
+    "question": "<p>Một tụ điện phẳng không khí có điện dung $1000$ pF và khoảng cách giữa hai bản là $1$ mm. Tích điện cho tụ điện dưới hiệu điện thế $60$ V. Cường độ điện trường trong tụ điện có giá trị bao nhiêu kV/m?</p>",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường giữa hai bản tụ phẳng là đều: $E=\\dfrac{U}{d}$.</p><p class=\"text-base leading-relaxed my-2\">$E=\\dfrac{60}{10^{-3}}=6.10^{4}$ V/m $=60$ kV/m (điện dung $C$ không cần dùng).</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $60$ kV/m.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 13848,
+   "tieu_chi": [
+    "B10",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Thiếu yêu cầu làm tròn; đơn vị dính số ($40pF$, $1cm.$); lời giải chưa nêu vì sao U_max = E_max.d.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "1,2",
+    "question": "<p>Một tụ điện không khí có điện dung $40pF$ và khoảng cách giữa hai bản là $1cm.$ Tính điện tích tối đa có thể tích cho tụ theo đơn vị $\\mu C$, biết rằng khi cường độ điện trường trong không khí lên đến $3.10^{6}\\ \\mathrm{V/m}$ thì không khí sẽ trở thành dẫn điện.</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường tối đa: $U_{max}=E_{max}d$ và điện tích tối đa $Q_{max}=CU_{max}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{max}=3\\cdot10^{6}\\cdot0{,}01=3\\cdot10^{4}\\ V$.</p><p class=\"text-base leading-relaxed my-2\">$Q_{max}=40\\cdot10^{-12}\\cdot3\\cdot10^{4}=1{,}2\\cdot10^{-6}\\ C=1{,}2\\ \\mu C$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}2$ µC.</p>",
+    "difficultySource": null
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "1,2",
+    "question": "<p>Một tụ điện không khí có điện dung $40$ pF và khoảng cách giữa hai bản là $1$ cm. Biết khi cường độ điện trường trong không khí đạt $3.10^{6}$ V/m thì không khí trở thành dẫn điện. Tính điện tích tối đa có thể tích cho tụ theo đơn vị μC (làm tròn kết quả đến chữ số hàng phần mười).</p>",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Không khí bắt đầu dẫn điện khi $E$ đạt $E_{max}$; điện trường giữa hai bản là đều nên $U_{max}=E_{max}d$, rồi $Q_{max}=CU_{max}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{max}=3.10^{6}.0{,}01=3.10^{4}$ V.</p><p class=\"text-base leading-relaxed my-2\">$Q_{max}=40.10^{-12}.3.10^{4}=1{,}2.10^{-6}$ C $=1{,}2$ μC.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $1{,}2$ μC.</p>",
+    "difficultySource": null
+   }
+  },
+  {
+   "id": 683629,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Phương án C có khoảng trắng thừa và «(V/m)» trong $…$ trước dấu chấm, lệch kiểu ba phương án kia.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "vôn (V).",
+     "jun (J).",
+     "vôn trên mét  $(V/m)$ .",
+     "oát (W)."
+    ],
+    "question": "Đơn vị của điện thế là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại một điểm trong điện trường được xác định bằng công của lực điện khi đưa một điện tích thử dương từ điểm đó ra vô cực (hoặc từ điểm đó đến điểm gốc thế năng), chia cho độ lớn điện tích đó:</p><p class=\"text-base leading-relaxed my-2\">$V = \\dfrac{A_{M\\infty}}{q}$</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: công $A$ có đơn vị jun (J), điện tích $q$ có đơn vị culông (C), nên</p><p class=\"text-base leading-relaxed my-2\">$[V] = \\dfrac{\\text{J}}{\\text{C}} = \\text{V (vôn)}$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của điện thế là vôn (V), đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "vôn (V).",
+     "jun (J).",
+     "vôn trên mét (V/m).",
+     "oát (W)."
+    ],
+    "question": "Đơn vị của điện thế là",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế tại một điểm trong điện trường được xác định bằng công của lực điện khi đưa một điện tích thử dương từ điểm đó ra vô cực (hoặc từ điểm đó đến điểm gốc thế năng), chia cho độ lớn điện tích đó:</p><p class=\"text-base leading-relaxed my-2\">$V = \\dfrac{A_{M\\infty}}{q}$</p><p class=\"text-base leading-relaxed my-2\">Đơn vị: công $A$ có đơn vị jun (J), điện tích $q$ có đơn vị culông (C), nên</p><p class=\"text-base leading-relaxed my-2\">$[V] = \\dfrac{\\text{J}}{\\text{C}} = \\text{V (vôn)}$</p><p class=\"text-base leading-relaxed my-2\">Kết luận: đơn vị của điện thế là vôn (V), đáp án A.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1181567,
+   "tieu_chi": [
+    "B10",
+    "B11"
+   ],
+   "ly_do": "Thiếu yêu cầu làm tròn; «8.10<sup>−5</sup>J» viết bằng thẻ sup, đơn vị dính số; bỏ «Ta».",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "0,8",
+    "question": "Ta cần thực hiện một công 8.10<sup>−5</sup>J để dịch chuyển điện tích $10^{-4}$ C từ vô cực đến điểm M. Chọn gốc điện thế tại vô cực. Tính điện thế tại M (theo đơn vị V).",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn $V_\\infty = 0$ thì công lực ngoài dịch chuyển điện tích từ vô cực tới M là $A = qV_M$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_M = \\dfrac{A}{q} = \\dfrac{8\\cdot10^{-5}}{10^{-4}} = 0{,}8\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,8 V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "0,8",
+    "question": "Cần thực hiện một công $8.10^{-5}$ J để dịch chuyển điện tích $10^{-4}$ C từ vô cực đến điểm M. Chọn gốc điện thế tại vô cực. Tính điện thế tại M theo đơn vị V (làm tròn kết quả đến chữ số hàng phần mười).",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chọn $V_\\infty = 0$ thì công lực ngoài dịch chuyển điện tích từ vô cực tới M là $A = qV_M$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow V_M = \\dfrac{A}{q} = \\dfrac{8\\cdot10^{-5}}{10^{-4}} = 0{,}8\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: 0,8 V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1183455,
+   "tieu_chi": [
+    "B11"
+   ],
+   "ly_do": "Số mũ viết bằng thẻ sup, thiếu «là» trước giá trị công, chưa nêu rõ hỏi U_MN.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "-9",
+    "question": "Khi một điện tích q = 2.10<sup>−6</sup> C di chuyển từ điểm M đến điểm N trong điện trường thì công của lực điện -18.10<sup>−6</sup> J . Hiệu điện thế giữa M và N là bao nhiêu V?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế giữa hai điểm: $U_{MN} = \\dfrac{A_{MN}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{MN} = \\dfrac{-18\\cdot10^{-6}}{2\\cdot10^{-6}} = -9\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-9$ V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "-9",
+    "question": "Khi một điện tích $q=2.10^{-6}$ C di chuyển từ điểm M đến điểm N trong điện trường thì công của lực điện là $-18.10^{-6}$ J. Hiệu điện thế $U_{MN}$ là bao nhiêu vôn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế giữa hai điểm: $U_{MN} = \\dfrac{A_{MN}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{MN} = \\dfrac{-18\\cdot10^{-6}}{2\\cdot10^{-6}} = -9\\ \\text{V}$</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $-9$ V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1185390,
+   "tieu_chi": [
+    "B4",
+    "B11"
+   ],
+   "ly_do": "Các ý còn dính nhãn «<br>b)», «<br>c)», đề kết thúc bằng «<br>a)» (E2); đơn vị dính số, số mũ dùng thẻ sup; ý d ghi rõ «công của lực điện».",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "A, B, C là ba điểm tạo thành tam giác vuông tại A đặt trong điện trường đều của một tụ phẳng không khí. Biết hiệu điện thế giữa hai bản tụ là U = 300V và khoảng cách giữa hai bản là d = 15 cm. Cho  $\\alpha =60^{\\circ}$ ;  $BC=12cm$ . <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216764713-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" /><br>a)",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Điện trường bên trong tụ điện là điện trường đều và đường sức điện hướng từ bản âm sang bản dương<br>b)",
+      "answer": false
+     },
+     {
+      "text": "Đặt một điện tích dương tại điểm B thì nó sẽ di chuyển sang bản âm<br>c)",
+      "answer": true
+     },
+     {
+      "text": "Độ lớn cường độ điện trường là E = 2000 V/m<br>d)",
+      "answer": true
+     },
+     {
+      "text": "Công thực hiện để dịch chuyển điện tích  $q=10^{-9}C$  từ B đến C là 1,5.10<sup>−7</sup> J",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bản trái dương, bản phải âm; $U=300\\ \\text{V}$, $d=15\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Đường sức điện hướng từ bản dương sang bản âm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điện tích dương chịu lực cùng chiều điện trường nên di chuyển về phía bản âm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $E=\\dfrac{U}{d}=\\dfrac{300}{0{,}15}=2000\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hình chiếu của BC lên phương đường sức: $BA=BC\\cos60^\\circ=6\\ \\text{cm}$. $A=qE\\cdot BA=10^{-9}\\cdot2000\\cdot0{,}06=1{,}2.10^{-7}\\ \\text{J}$, khác $1{,}5.10^{-7}\\ \\text{J}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "A, B, C là ba điểm tạo thành tam giác vuông tại A đặt trong điện trường đều của một tụ phẳng không khí. Biết hiệu điện thế giữa hai bản tụ là $U=300$ V và khoảng cách giữa hai bản là $d=15$ cm. Cho $\\alpha=60^{\\circ}$; $BC=12$ cm. <img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/119/1791216764713-hinh-2.png\" alt=\"Hình 2\" class=\"mx-auto my-2 max-w-full rounded-lg\" />",
+    "difficulty": "kho",
+    "statements": [
+     {
+      "text": "Điện trường bên trong tụ điện là điện trường đều và đường sức điện hướng từ bản âm sang bản dương.",
+      "answer": false
+     },
+     {
+      "text": "Đặt một điện tích dương tại điểm B thì nó sẽ di chuyển sang bản âm.",
+      "answer": true
+     },
+     {
+      "text": "Độ lớn cường độ điện trường là $E=2000$ V/m.",
+      "answer": true
+     },
+     {
+      "text": "Công của lực điện khi dịch chuyển điện tích $q=10^{-9}$ C từ B đến C là $1{,}5.10^{-7}$ J.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Bản trái dương, bản phải âm; $U=300\\ \\text{V}$, $d=15\\ \\text{cm}$.</p><p class=\"text-base leading-relaxed my-2\">a) Sai. Đường sức điện hướng từ bản dương sang bản âm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Điện tích dương chịu lực cùng chiều điện trường nên di chuyển về phía bản âm.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $E=\\dfrac{U}{d}=\\dfrac{300}{0{,}15}=2000\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hình chiếu của BC lên phương đường sức: $BA=BC\\cos60^\\circ=6\\ \\text{cm}$. $A=qE\\cdot BA=10^{-9}\\cdot2000\\cdot0{,}06=1{,}2.10^{-7}\\ \\text{J}$, khác $1{,}5.10^{-7}\\ \\text{J}$.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1186054,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết UMN = - 10 V, '2 điểm' chưa chuẩn trình bày; lời giải tách ⇒ thành dòng riêng.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "12",
+    "question": "Trong một điện trường có 2 điểm M và N có hiệu điện thế UMN = - 10 V. Biết điện thế tại M là 2 V. Điện thế tại N là bao nhiêu V?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế: $U_{MN} = V_M - V_N$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$V_N = V_M - U_{MN}$.</p><p class=\"text-base leading-relaxed my-2\">$V_N = 2 - (-10) = 12\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $12$ V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "12",
+    "question": "Trong một điện trường, hai điểm M và N có hiệu điện thế $U_{MN} = -10$ V. Biết điện thế tại M là 2 V. Điện thế tại N là bao nhiêu vôn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định nghĩa hiệu điện thế: $U_{MN} = V_M - V_N$, suy ra $V_N = V_M - U_{MN}$.</p><p class=\"text-base leading-relaxed my-2\">$V_N = 2 - (-10) = 12$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $12$ V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1186688,
+   "tieu_chi": [
+    "B3",
+    "B12"
+   ],
+   "ly_do": "Câu hỏi kết thúc 'Xác định… (cm)?' lủng củng; lời giải chưa nêu bước đổi m sang cm.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "24",
+    "question": "Đặt vào giữa hai bản kim loại phẳng song song một hiệu điện thế không đổi 300 V thì cường độ điện trường ở khoảng giữa hai bản kim loại là 1250 V/m. Xác định khoảng cách giữa hai bản kim loại theo đơn vị centimet (cm)?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường đều giữa hai bản phẳng: $E = \\dfrac{U}{d}$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$d = \\dfrac{U}{E}$.</p><p class=\"text-base leading-relaxed my-2\">$d = \\dfrac{300}{1250} = 0{,}24\\ \\text{m}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $24$ cm.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "24",
+    "question": "Đặt vào hai bản kim loại phẳng song song một hiệu điện thế không đổi 300 V thì cường độ điện trường ở khoảng giữa hai bản là 1250 V/m. Khoảng cách giữa hai bản kim loại là bao nhiêu cm?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường giữa hai bản phẳng là điện trường đều: $E=\\dfrac{U}{d}$, suy ra $d=\\dfrac{U}{E}$.</p><p class=\"text-base leading-relaxed my-2\">$d=\\dfrac{300}{1250}=0{,}24$ m $=24$ cm.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $24$ cm.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1186691,
+   "tieu_chi": [
+    "B10",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Yêu cầu '3 chữ số có nghĩa' đổi sang cách ghi của đề Bộ (hàng phần mười, đáp số giữ 48,3); số viết 1,67.10^−27kg dính đơn vị; thêm một dòng lỗi dấu thường gặp.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "48,3",
+    "question": "Một proton có khối lượng  $1,67.10^{−27}kg$ và   điện tích  $1,6.10^{−19}C$ bay theo phương của một đường sức điện. Lúc proton ở điểm A thì vận tốc của nó bằng $2,5.10^4m/s$ . Khi bay đến B vận tốc của proton bằng không. Biết điện thế tại A bằng 45 V. Điện thế tại điểm B bằng bao nhiêu vôn? Kết quả làm tròn đến 3 chữ số có nghĩa.",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ lực điện sinh công nên theo định lí động năng: $qU_{AB} = W_{dB} - W_{dA}$, với $W_{dB} = 0$.</p><p class=\"text-base leading-relaxed my-2\">$W_{dA} = \\dfrac{1}{2}mv_A^2 = \\dfrac{1}{2}\\cdot 1{,}67\\cdot 10^{-27}\\cdot (2{,}5\\cdot 10^4)^2 \\approx 5{,}22\\cdot 10^{-19}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">$U_{AB} = \\dfrac{-W_{dA}}{q} = \\dfrac{-5{,}21875\\cdot 10^{-19}}{1{,}6\\cdot 10^{-19}} \\approx -3{,}26\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Từ $U_{AB} = V_A - V_B$</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow$$V_B = V_A - U_{AB} = 45 + 3{,}26 \\approx 48{,}26\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $48{,}3$ V.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "48,3",
+    "question": "Một proton có khối lượng $1{,}67\\cdot 10^{-27}$ kg và điện tích $1{,}6\\cdot 10^{-19}$ C bay theo phương của một đường sức điện. Lúc proton ở điểm A thì vận tốc của nó bằng $2{,}5\\cdot 10^{4}$ m/s. Khi bay đến B thì vận tốc của proton bằng không. Biết điện thế tại A bằng 45 V. Điện thế tại B bằng bao nhiêu vôn (làm tròn kết quả đến chữ số hàng phần mười)?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Chỉ có lực điện sinh công nên theo định lí động năng: $qU_{AB}=W_{dB}-W_{dA}$, với $W_{dB}=0$.</p><p class=\"text-base leading-relaxed my-2\">$W_{dA}=\\dfrac{1}{2}mv_A^2=\\dfrac{1}{2}\\cdot 1{,}67\\cdot 10^{-27}\\cdot (2{,}5\\cdot 10^{4})^2\\approx 5{,}22\\cdot 10^{-19}$ J.</p><p class=\"text-base leading-relaxed my-2\">$U_{AB}=\\dfrac{-W_{dA}}{q}=\\dfrac{-5{,}22\\cdot 10^{-19}}{1{,}6\\cdot 10^{-19}}\\approx -3{,}26$ V.</p><p class=\"text-base leading-relaxed my-2\">Từ $U_{AB}=V_A-V_B$ suy ra $V_B=V_A-U_{AB}=45+3{,}26\\approx 48{,}3$ V.</p><p class=\"text-base leading-relaxed my-2\">Lấy nhầm $U_{AB}=+3{,}26$ V (quên công của lực điện âm) sẽ ra $V_B\\approx 41{,}7$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $48{,}3$ V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1187847,
+   "tieu_chi": [
+    "B9",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Ý định nghĩa (V_M cao hơn V_N) đang đứng sau ý tính công; xếp lại nhận biết → vận dụng; UMN = 32(V) chưa chuẩn.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Hiệu điện thế giữa hai điểm M, N là UMN = 32(V).",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Nếu điện thế tại M bằng 0 thì điện thế tại N bằng -32 V.",
+      "answer": true
+     },
+     {
+      "text": "Để di chuyển một điện tích 2 mC từ M đến N thì cần phải thực hiện một công bằng 64 J.",
+      "answer": false
+     },
+     {
+      "text": "Điện thế tại M lớn hơn điện thế tại N là 32 V.",
+      "answer": true
+     },
+     {
+      "text": "Điện thế tại điểm M là 32 V.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định nghĩa: $U_{MN} = V_M - V_N = 32\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Nếu $V_M = 0$ thì $V_N = V_M - U_{MN} = -32\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Công của lực điện khi đưa $q$ từ M đến N: $A_{MN} = qU_{MN} = 2\\cdot 10^{-3}\\cdot 32 = 0{,}064\\ \\text{J}$, chứ không phải $64\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. $V_M - V_N = 32\\ \\text{V} \\gt 0$ nên điện thế tại M cao hơn tại N là $32\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $U_{MN}$ chỉ cho biết chênh lệch điện thế; giá trị $V_M$ phụ thuộc vào mốc điện thế được chọn, nên không suy ra được $V_M = 32\\ \\text{V}$.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Hiệu điện thế giữa hai điểm M, N là $U_{MN} = 32$ V.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điện thế tại M lớn hơn điện thế tại N là 32 V.",
+      "answer": true
+     },
+     {
+      "text": "Điện thế tại điểm M là 32 V.",
+      "answer": false
+     },
+     {
+      "text": "Nếu điện thế tại M bằng 0 thì điện thế tại N bằng $-32$ V.",
+      "answer": true
+     },
+     {
+      "text": "Để di chuyển một điện tích 2 mC từ M đến N thì cần phải thực hiện một công bằng 64 J.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Theo định nghĩa: $U_{MN} = V_M - V_N = 32$ V.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. $V_M - V_N = 32$ V $\\gt 0$ nên điện thế tại M lớn hơn tại N là 32 V.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $U_{MN}$ chỉ cho biết hiệu hai điện thế; $V_M$ còn phụ thuộc mốc điện thế nên không suy ra được $V_M = 32$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. Với $V_M = 0$: $V_N = V_M - U_{MN} = 0 - 32 = -32$ V.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Độ lớn công: $|A_{MN}| = |q|U_{MN} = 2\\cdot 10^{-3}\\cdot 32 = 0{,}064$ J, chứ không phải 64 J (quên đổi mC sang C).</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "1": "Hiệu điện thế chỉ cho biết chênh lệch; điện thế tại M còn tùy mốc điện thế.",
+     "3": "Quên đổi 2 mC $= 2\\cdot 10^{-3}$ C; công đúng có độ lớn 0,064 J."
+    }
+   }
+  },
+  {
+   "id": 1348465,
+   "tieu_chi": [
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề viết 3,0.10^6, 'Vôn ?' chưa chuẩn; lời giải thiếu dòng 'Đáp số'.",
+   "old": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "3900",
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791224945005-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:188.1px;height:auto\" />Hai điện cực của bộ phận bugi đánh lửa trong một chiếc ô tô có thể được xem như là hai tấm kim loại phẳng, song song được tích điện trái dấu, cách nhau 1,3 mm (như hình vẽ). Điện trường tồn tại ở khe hở giữa hai điện cực được xem như là đều. Tia lửa điện được tạo ra khi điện trường đạt cường độ 3,0.10<sup>6</sup> V/m. Hiệu điện thế giữa hai điện cực khi tia lửa điện bắt đầu xuất hiện có giá trị bao nhiêu Vôn ?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường đều giữa hai điện cực: $U=Ed$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $d=1{,}3\\ \\text{mm}=1{,}3\\cdot10^{-3}\\ \\text{m}$, $E=3{,}0\\cdot10^{6}\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow U=3{,}0\\cdot10^{6}\\cdot1{,}3\\cdot10^{-3}=3900\\ \\text{V}$</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "short_answer",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": "3900",
+    "question": "<img src=\"https://jgvbdbpvjdntdgzthumv.supabase.co/storage/v1/object/public/lesson-media/120/1791224945005-hinh-15.png\" alt=\"Hình 15\" class=\"mx-auto my-2 max-w-full rounded-lg\" style=\"width:188.1px;height:auto\" />Hai điện cực của bộ phận bugi đánh lửa trong một chiếc ô tô có thể được xem như là hai tấm kim loại phẳng, song song được tích điện trái dấu, cách nhau 1,3 mm (như hình vẽ). Điện trường tồn tại ở khe hở giữa hai điện cực được xem như là đều. Tia lửa điện được tạo ra khi điện trường đạt cường độ $3{,}0\\cdot 10^{6}$ V/m. Hiệu điện thế giữa hai điện cực khi tia lửa điện bắt đầu xuất hiện có giá trị bao nhiêu vôn?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện trường giữa hai điện cực được xem là đều nên $U=Ed$.</p><p class=\"text-base leading-relaxed my-2\">Đổi $d=1{,}3$ mm $=1{,}3\\cdot 10^{-3}$ m.</p><p class=\"text-base leading-relaxed my-2\">$U=3{,}0\\cdot 10^{6}\\cdot 1{,}3\\cdot 10^{-3}=3900$ V.</p><p class=\"text-base leading-relaxed my-2\">Đáp số: $3900$ V.</p>",
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1540430,
+   "tieu_chi": [
+    "B9",
+    "B11",
+    "B12"
+   ],
+   "ly_do": "Đề còn nhãn '[TF]'; ý điện trường đều (nhận biết) đứng thứ hai; số 2.$10^{-9}$C dính đơn vị.",
+   "old": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "[TF] Giữa hai bản kim loại phẳng, song song, tích điện cùng độ lớn nhưng trái dấu, cách nhau 4 cm có một hiệu điện thế không đổi 200 V. Chọn mốc thế năng và mốc điện thế tại bản âm.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điện thế của bản dương là 200 V.",
+      "answer": true
+     },
+     {
+      "text": "Điện trường giữa hai bản là điện trường đều.",
+      "answer": true
+     },
+     {
+      "text": "Thế năng của điện tích q = 2.$10^{-9}$C đặt tại điểm M ở khoảng giữa hai bản và cách bản âm 2,5 cm là 5.$10^{-7}$J.",
+      "answer": false
+     },
+     {
+      "text": "Biết điện tích của electron là – 1,6.$10^{-19}$ C.  Công của lực điện thực hiện khi di chuyển một electron đi từ bản âm sang bản dương là 3,2.$10^{-17}$ J.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi đơn vị: $d = 4\\ \\text{cm} = 0{,}04\\ \\text{m}$; $U = 200\\ \\text{V}$. Chọn mốc điện thế $V_{\\text{âm}} = 0$.</p><p class=\"text-base leading-relaxed my-2\"><b>a) Đúng.</b> Hiệu điện thế giữa hai bản: $U = V_{\\text{dương}} - V_{\\text{âm}}$. Vì $V_{\\text{âm}} = 0$ nên $V_{\\text{dương}} = U = 200\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\"><b>b) Đúng.</b> Hai bản kim loại phẳng, song song, tích điện trái dấu tạo ra điện trường giữa hai bản là điện trường đều.</p><p class=\"text-base leading-relaxed my-2\"><b>c) Sai.</b> Cường độ điện trường: $E = \\dfrac{U}{d} = \\dfrac{200}{0{,}04} = 5000\\ \\text{V/m}$.</p><p class=\"text-base leading-relaxed my-2\">Điện thế tại M (cách bản âm $d_M = 2{,}5\\ \\text{cm} = 0{,}025\\ \\text{m}$): $V_M = E\\cdot d_M = 5000 \\cdot 0{,}025 = 125\\ \\text{V}$.</p><p class=\"text-base leading-relaxed my-2\">Thế năng của điện tích $q = 2\\cdot10^{-9}\\ \\text{C}$ tại M: $W_M = qV_M = 2\\cdot10^{-9}\\cdot125 = 2{,}5\\cdot10^{-7}\\ \\text{J}$, không phải $5\\cdot10^{-7}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\"><b>d) Đúng.</b> Electron có $q_e = -1{,}6\\cdot10^{-19}\\ \\text{C}$, di chuyển từ bản âm ($V = 0$) sang bản dương ($V = 200\\ \\text{V}$).</p><p class=\"text-base leading-relaxed my-2\">Công của lực điện: $A = q_e\\,U_{\\text{âm}\\,\\text{dương}} = q_e(V_{\\text{âm}} - V_{\\text{dương}}) = (-1{,}6\\cdot10^{-19})(0 - 200) = 3{,}2\\cdot10^{-17}\\ \\text{J}$.</p><p class=\"text-base leading-relaxed my-2\">Công dương, nghĩa là lực điện sinh công dương khi electron chuyển động về phía bản dương, đúng với chiều lực điện.</p>",
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "bai_tap",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Giữa hai bản kim loại phẳng, song song, tích điện cùng độ lớn nhưng trái dấu, cách nhau 4 cm có một hiệu điện thế không đổi 200 V. Chọn mốc thế năng và mốc điện thế tại bản âm.",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Điện trường giữa hai bản là điện trường đều.",
+      "answer": true
+     },
+     {
+      "text": "Điện thế của bản dương là 200 V.",
+      "answer": true
+     },
+     {
+      "text": "Thế năng của điện tích $q = 2\\cdot 10^{-9}$ C đặt tại điểm M ở khoảng giữa hai bản và cách bản âm 2,5 cm là $5\\cdot 10^{-7}$ J.",
+      "answer": false
+     },
+     {
+      "text": "Biết điện tích của electron là $-1{,}6\\cdot 10^{-19}$ C. Công của lực điện thực hiện khi di chuyển một electron đi từ bản âm sang bản dương là $3{,}2\\cdot 10^{-17}$ J.",
+      "answer": true
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Đổi $d = 4$ cm $= 0{,}04$ m; chọn điện thế bản âm $V_{(-)} = 0$.</p><p class=\"text-base leading-relaxed my-2\">a) Đúng. Hai bản kim loại phẳng, song song, tích điện trái dấu cùng độ lớn tạo ra điện trường đều ở khoảng giữa hai bản.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $U = V_{(+)} - V_{(-)}$ với $V_{(-)} = 0$ nên $V_{(+)} = U = 200$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $E = \\dfrac{U}{d} = \\dfrac{200}{0{,}04} = 5000$ V/m; $V_M = Ed_M = 5000\\cdot 0{,}025 = 125$ V; $W_M = qV_M = 2\\cdot 10^{-9}\\cdot 125 = 2{,}5\\cdot 10^{-7}$ J, chứ không phải $5\\cdot 10^{-7}$ J.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. $A = q\\left(V_{(-)} - V_{(+)}\\right) = (-1{,}6\\cdot 10^{-19})\\cdot(0 - 200) = 3{,}2\\cdot 10^{-17}$ J.</p>",
+    "difficultySource": "ai",
+    "distractorNotes": {
+     "2": "$V_M = E\\cdot 0{,}025 = 125$ V nên $W_M = qV_M = 2{,}5\\cdot 10^{-7}$ J."
+    }
+   }
+  },
+  {
+   "id": 1551164,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một câu chữ trơn dẫn 'Bài nêu', thiếu 'Sai vì' và dòng 'Chọn C.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 2,
+    "options": [
+     "$U_{MN}=V_N-V_M$",
+     "$U_{MN}=qA_{MN}$",
+     "$U_{MN}=V_M-V_N$",
+     "$U_{MN}=\\dfrac{q}{A_{MN}}$"
+    ],
+    "question": "Hiệu điện thế giữa hai điểm M và N được xác định bởi công thức nào?",
+    "difficulty": "de",
+    "explanation": "Bài nêu $U_{MN}=V_M-V_N=\\dfrac{A_{MN}}{q}$: lấy điện thế điểm đầu trừ điện thế điểm cuối.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo thứ tự hai điểm: biểu thức này là $U_{NM}$, trái dấu với $U_{MN}$.",
+     "B": "Biến đổi sai: hiệu điện thế bằng công chia cho điện tích, $U=A/q$, không phải công nhân điện tích.",
+     "D": "Đảo tử và mẫu: phải lấy công chia điện tích, không phải điện tích chia công."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 2,
+    "options": [
+     "$U_{MN}=V_N-V_M$",
+     "$U_{MN}=qA_{MN}$",
+     "$U_{MN}=V_M-V_N$",
+     "$U_{MN}=\\dfrac{q}{A_{MN}}$"
+    ],
+    "question": "Hiệu điện thế giữa hai điểm M và N được xác định bởi công thức nào?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế giữa M và N bằng điện thế điểm đầu trừ điện thế điểm cuối: $U_{MN}=V_M-V_N=\\dfrac{A_{MN}}{q}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $V_N-V_M$: đảo thứ tự hai điểm, đó là $U_{NM}=-U_{MN}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $qA_{MN}$ và $\\dfrac{q}{A_{MN}}$: hiệu điện thế bằng công chia cho điện tích, không phải tích hay tỉ số đảo.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo thứ tự hai điểm: biểu thức này là $U_{NM}$, trái dấu với $U_{MN}$.",
+     "B": "Biến đổi sai: hiệu điện thế bằng công chia cho điện tích, $U=A/q$, không phải công nhân điện tích.",
+     "D": "Đảo tử và mẫu: phải lấy công chia điện tích, không phải điện tích chia công."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551165,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải chữ trơn một dòng, thiếu 'Sai vì' và 'Chọn D.'; ghi chú nhiễu A dùng '>' trong công thức.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 3,
+    "options": [
+     "Tăng dần theo chiều đường sức",
+     "Không đổi dọc theo đường sức",
+     "Tăng hay giảm tuỳ dấu điện tích thử",
+     "Giảm dần theo chiều đường sức"
+    ],
+    "question": "Dọc theo một đường sức điện, điện thế thay đổi như thế nào?",
+    "difficulty": "de",
+    "explanation": "Điện tích dương đi cùng chiều $\\vec E$ thì $A_{MN}\\gt0$ nên $U_{MN}\\gt0$, tức $V_M\\gt V_N$: điện thế giảm dần theo chiều đường sức.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm chiều: điện tích dương đi cùng chiều đường sức thì lực điện sinh công dương nên $V_M>V_N$, tức điện thế giảm.",
+     "B": "Nhầm đường sức với đường đẳng thế: điện thế chỉ không đổi trên đường vuông góc với đường sức.",
+     "C": "Điện thế là của điểm, do điện trường quyết định, không phụ thuộc dấu điện tích thử đặt vào."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 3,
+    "options": [
+     "Tăng dần theo chiều đường sức",
+     "Không đổi dọc theo đường sức",
+     "Tăng hay giảm tuỳ dấu điện tích thử",
+     "Giảm dần theo chiều đường sức"
+    ],
+    "question": "Dọc theo một đường sức điện, điện thế thay đổi như thế nào?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện tích dương đi cùng chiều $\\vec E$ từ M đến N thì lực điện sinh công dương: $A_{MN}\\gt 0$ nên $U_{MN}=\\dfrac{A_{MN}}{q}\\gt 0$, tức $V_M\\gt V_N$.</p><p class=\"text-base leading-relaxed my-2\">Vậy điện thế giảm dần theo chiều đường sức.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “không đổi”: điện thế chỉ không đổi dọc đường vuông góc với đường sức.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “tùy dấu điện tích thử”: điện thế do điện trường quyết định, không phụ thuộc điện tích thử.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Nhầm chiều: điện tích dương đi cùng chiều đường sức thì lực điện sinh công dương nên $V_M\\gt V_N$, tức điện thế giảm.",
+     "B": "Nhầm đường sức với đường đẳng thế: điện thế chỉ không đổi trên đường vuông góc với đường sức.",
+     "C": "Điện thế là của điểm, do điện trường quyết định, không phụ thuộc dấu điện tích thử đặt vào."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551170,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, thiếu 'Sai vì' và 'Chọn A.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "$E\\ell\\cos\\alpha$",
+     "$E\\ell\\sin\\alpha$",
+     "$E\\ell$",
+     "$\\dfrac{E\\ell}{\\cos\\alpha}$"
+    ],
+    "question": "Trong điện trường đều cường độ E, đoạn MN dài $\\ell$ hợp với đường sức góc $\\alpha$, N lệch về phía chiều đường sức so với M. Hiệu điện thế $U_{MN}$ bằng",
+    "difficulty": "trung-binh",
+    "explanation": "d là hình chiếu của MN lên đường sức: $d=\\ell\\cos\\alpha$, nên $U_{MN}=E\\ell\\cos\\alpha$.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Chiếu nhầm bằng sin: đó là thành phần vuông góc đường sức, không góp vào hiệu điện thế.",
+     "C": "Nhân thẳng độ dài MN chỉ đúng khi MN nằm dọc đường sức; MN xiên thì phải lấy hình chiếu.",
+     "D": "Chia cho cos làm d dài hơn MN, trong khi hình chiếu luôn ngắn hơn hoặc bằng độ dài đoạn MN."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "$E\\ell\\cos\\alpha$",
+     "$E\\ell\\sin\\alpha$",
+     "$E\\ell$",
+     "$\\dfrac{E\\ell}{\\cos\\alpha}$"
+    ],
+    "question": "Trong điện trường đều cường độ E, đoạn MN dài $\\ell$ hợp với đường sức góc $\\alpha$, N lệch về phía chiều đường sức so với M. Hiệu điện thế $U_{MN}$ bằng",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Trong điện trường đều $U_{MN}=Ed$, với $d$ là hình chiếu của MN lên đường sức (dương khi cùng chiều đường sức).</p><p class=\"text-base leading-relaxed my-2\">$d=\\ell\\cos\\alpha$ nên $U_{MN}=E\\ell\\cos\\alpha$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì $E\\ell\\sin\\alpha$: chiếu nhầm lên phương vuông góc đường sức. Sai vì $E\\ell$: chỉ đúng khi MN nằm dọc đường sức.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Chiếu nhầm bằng sin: đó là thành phần vuông góc đường sức, không góp vào hiệu điện thế.",
+     "C": "Nhân thẳng độ dài MN chỉ đúng khi MN nằm dọc đường sức; MN xiên thì phải lấy hình chiếu.",
+     "D": "Chia cho cos làm d dài hơn MN, trong khi hình chiếu luôn ngắn hơn hoặc bằng độ dài đoạn MN."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551171,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, thiếu 'Sai vì' và 'Chọn B.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "lông và chân chim cách điện hoàn toàn",
+     "hiệu điện thế giữa hai chân gần bằng 0",
+     "điện thế của dây cao thế gần bằng 0",
+     "điện chỉ chạy trong lõi, không ra mặt dây"
+    ],
+    "question": "Chim đậu hai chân trên cùng một dây điện cao thế mà không bị điện giật, chủ yếu là vì",
+    "difficulty": "de",
+    "explanation": "Hai chân cùng trên một dây nên $V_A\\approx V_B$, $U_{AB}\\approx0$; điều gây nguy hiểm là hiệu điện thế giữa hai chỗ chạm, không phải điện thế cao.",
+    "theorySection": 0,
+    "distractorNotes": {
+     "A": "Chân chim vẫn dẫn điện: nếu chạm cùng lúc dây và cột nối đất thì chim bị giật ngay.",
+     "C": "Dây cao thế có điện thế rất lớn so với đất; điều quyết định là hiệu điện thế giữa hai chỗ chạm.",
+     "D": "Dây truyền tải là dây trần, mặt ngoài vẫn có điện; lý do thật là hai chân gần như cùng điện thế."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "lông và chân chim cách điện hoàn toàn",
+     "hiệu điện thế giữa hai chân gần bằng 0",
+     "điện thế của dây cao thế gần bằng 0",
+     "điện chỉ chạy trong lõi, không ra mặt dây"
+    ],
+    "question": "Chim đậu hai chân trên cùng một dây điện cao thế mà không bị điện giật, chủ yếu là vì",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện giật xảy ra khi giữa hai chỗ tiếp xúc có hiệu điện thế đủ lớn để gây dòng điện qua cơ thể.</p><p class=\"text-base leading-relaxed my-2\">Hai chân chim cùng đậu trên một dây nên $V_A\\approx V_B$, $U_{AB}=V_A-V_B\\approx 0$: gần như không có dòng điện qua chim.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “điện thế của dây gần bằng 0”: dây cao thế có điện thế rất lớn so với đất; điều quyết định là hiệu điện thế giữa hai chỗ chạm.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 0,
+    "distractorNotes": {
+     "A": "Chân chim vẫn dẫn điện: nếu chạm cùng lúc dây và cột nối đất thì chim bị giật ngay.",
+     "C": "Dây cao thế có điện thế rất lớn so với đất; điều quyết định là hiệu điện thế giữa hai chỗ chạm.",
+     "D": "Dây truyền tải là dây trần, mặt ngoài vẫn có điện; lý do thật là hai chân gần như cùng điện thế."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551172,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, thiếu phép tính W = eU và 'Chọn C.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 2,
+    "options": [
+     "$1{,}6\\cdot10^{-19}$ V",
+     "$1{,}6\\cdot10^{-19}$ C",
+     "$1{,}6\\cdot10^{-19}$ J",
+     "$1{,}6\\cdot10^{19}$ J"
+    ],
+    "question": "Đơn vị năng lượng electron-vôn (eV) có giá trị bằng",
+    "difficulty": "de",
+    "explanation": "1 eV là năng lượng electron thu được khi đi qua hiệu điện thế 1 V: $1\\ \\text{eV}=1{,}6\\cdot10^{-19}$ J.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "eV là đơn vị năng lượng, dù tên có chữ vôn, nên phải tính bằng jun chứ không bằng vôn.",
+     "B": "Nhầm với điện tích nguyên tố e; eV là năng lượng electron thu được khi qua 1 V, tính bằng J.",
+     "D": "Sai dấu số mũ: năng lượng của một electron đi qua hiệu điện thế 1 V là cực nhỏ."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 2,
+    "options": [
+     "$1{,}6\\cdot10^{-19}$ V",
+     "$1{,}6\\cdot10^{-19}$ C",
+     "$1{,}6\\cdot10^{-19}$ J",
+     "$1{,}6\\cdot10^{19}$ J"
+    ],
+    "question": "Đơn vị năng lượng electron-vôn (eV) có giá trị bằng",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">1 eV là năng lượng một electron thu được khi đi qua hiệu điện thế 1 V: $W=|e|U=1{,}6\\cdot 10^{-19}\\cdot 1=1{,}6\\cdot 10^{-19}$ J.</p><p class=\"text-base leading-relaxed my-2\">Sai vì đơn vị V hay C: eV là đơn vị năng lượng nên phải tính bằng jun.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "eV là đơn vị năng lượng, dù tên có chữ vôn, nên phải tính bằng jun chứ không bằng vôn.",
+     "B": "Nhầm với điện tích nguyên tố e; eV là năng lượng electron thu được khi qua 1 V, tính bằng J.",
+     "D": "Sai dấu số mũ: năng lượng của một electron đi qua hiệu điện thế 1 V là cực nhỏ."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551173,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn 'Bài nêu', một dòng chữ trơn, thiếu 'Chọn D.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 3,
+    "options": [
+     "Điện thế các điểm không đổi, hiệu điện thế thay đổi",
+     "Điện thế các điểm và hiệu điện thế đều thay đổi",
+     "Điện thế các điểm và hiệu điện thế đều không đổi",
+     "Điện thế các điểm thay đổi, hiệu điện thế không đổi"
+    ],
+    "question": "Khi chọn lại mốc điện thế ở một vị trí khác, nhận xét nào sau đây đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "Bài nêu: đổi mốc thì mọi V đổi, còn U giữ nguyên vì U là hiệu hai điện thế.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo vai trò: điện thế phụ thuộc mốc, còn hiệu hai điện thế thì không phụ thuộc mốc.",
+     "B": "Đổi mốc làm mọi điện thế dịch cùng một lượng nên hiệu của chúng vẫn giữ nguyên.",
+     "C": "Điện thế một điểm được đo so với mốc, nên đổi mốc thì điện thế từng điểm phải thay đổi."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 3,
+    "options": [
+     "Điện thế các điểm không đổi, hiệu điện thế thay đổi",
+     "Điện thế các điểm và hiệu điện thế đều thay đổi",
+     "Điện thế các điểm và hiệu điện thế đều không đổi",
+     "Điện thế các điểm thay đổi, hiệu điện thế không đổi"
+    ],
+    "question": "Khi chọn lại mốc điện thế ở một vị trí khác, nhận xét nào sau đây đúng?",
+    "difficulty": "trung-binh",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Điện thế một điểm được đo so với mốc; đổi mốc thì điện thế mọi điểm cùng tăng hoặc cùng giảm một lượng như nhau.</p><p class=\"text-base leading-relaxed my-2\">Hiệu điện thế là hiệu hai điện thế nên lượng thay đổi đó triệt tiêu: $U_{MN}=V_M-V_N$ giữ nguyên.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo vai trò: điện thế phụ thuộc mốc, còn hiệu hai điện thế thì không phụ thuộc mốc.",
+     "B": "Đổi mốc làm mọi điện thế dịch cùng một lượng nên hiệu của chúng vẫn giữ nguyên.",
+     "C": "Điện thế một điểm được đo so với mốc, nên đổi mốc thì điện thế từng điểm phải thay đổi."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551174,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải dẫn 'Bảng so sánh trong bài', một dòng chữ trơn, thiếu 'Chọn A.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "U gắn với hai điểm, E gắn với một điểm",
+     "U là đại lượng vectơ, E là số có dấu",
+     "U đo bằng V/m, E đo bằng vôn (V)",
+     "U và E cùng gắn với một điểm duy nhất"
+    ],
+    "question": "Phát biểu nào sau đây đúng khi so sánh hiệu điện thế U và cường độ điện trường E?",
+    "difficulty": "de",
+    "explanation": "Bảng so sánh trong bài: U gắn với hai điểm, là số có dấu, đơn vị V; E gắn với một điểm, là vectơ, đơn vị V/m.",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Đảo loại đại lượng: cường độ điện trường mới là vectơ, còn hiệu điện thế là số có dấu.",
+     "C": "Đảo đơn vị: hiệu điện thế đo bằng V, cường độ điện trường đo bằng V/m.",
+     "D": "Hiệu điện thế luôn xét giữa hai điểm nên không thể gắn với một điểm duy nhất."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 0,
+    "options": [
+     "U gắn với hai điểm, E gắn với một điểm",
+     "U là đại lượng vectơ, E là số có dấu",
+     "U đo bằng V/m, E đo bằng vôn (V)",
+     "U và E cùng gắn với một điểm duy nhất"
+    ],
+    "question": "Phát biểu nào sau đây đúng khi so sánh hiệu điện thế U và cường độ điện trường E?",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hiệu điện thế $U_{MN}$ luôn xét giữa hai điểm, là số có dấu, đơn vị V.</p><p class=\"text-base leading-relaxed my-2\">Cường độ điện trường $\\vec E$ xét tại một điểm, là đại lượng vectơ, đơn vị V/m.</p><p class=\"text-base leading-relaxed my-2\">Sai vì B và C đảo loại đại lượng và đơn vị của U và E; D sai vì U không thể gắn với một điểm.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+    "theorySection": 2,
+    "distractorNotes": {
+     "B": "Đảo loại đại lượng: cường độ điện trường mới là vectơ, còn hiệu điện thế là số có dấu.",
+     "C": "Đảo đơn vị: hiệu điện thế đo bằng V, cường độ điện trường đo bằng V/m.",
+     "D": "Hiệu điện thế luôn xét giữa hai điểm nên không thể gắn với một điểm duy nhất."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551175,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "Lời giải một dòng chữ trơn, thiếu 'Sai vì' và 'Chọn B.'.",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "tăng gấp đôi",
+     "giảm một nửa",
+     "không thay đổi",
+     "giảm bốn lần"
+    ],
+    "question": "Hai bản kim loại phẳng song song nối với nguồn có hiệu điện thế không đổi. Tăng khoảng cách giữa hai bản lên gấp đôi thì cường độ điện trường giữa hai bản",
+    "difficulty": "de",
+    "explanation": "$E=\\dfrac{U}{d}$ với U không đổi, nên d tăng gấp đôi thì E giảm một nửa.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo tỉ lệ: khi U giữ không đổi thì $E=U/d$ tỉ lệ nghịch với d.",
+     "C": "U không đổi nhưng d thay đổi, nên $E=U/d$ bắt buộc phải thay đổi theo.",
+     "D": "E tỉ lệ nghịch bậc nhất với d, không tỉ lệ nghịch với bình phương khoảng cách."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "multiple_choice",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "answer": 1,
+    "options": [
+     "tăng gấp đôi",
+     "giảm một nửa",
+     "không thay đổi",
+     "giảm bốn lần"
+    ],
+    "question": "Hai bản kim loại phẳng song song nối với nguồn có hiệu điện thế không đổi. Tăng khoảng cách giữa hai bản lên gấp đôi thì cường độ điện trường giữa hai bản",
+    "difficulty": "de",
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai bản nối với nguồn nên $U$ không đổi; điện trường giữa hai bản là đều: $E=\\dfrac{U}{d}$.</p><p class=\"text-base leading-relaxed my-2\">$d$ tăng gấp đôi thì $E'=\\dfrac{U}{2d}=\\dfrac{E}{2}$: giảm một nửa.</p><p class=\"text-base leading-relaxed my-2\">Sai vì “giảm bốn lần”: $E$ tỉ lệ nghịch bậc nhất với $d$, không phải với $d^2$.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "A": "Đảo tỉ lệ: khi U giữ không đổi thì $E=U/d$ tỉ lệ nghịch với d.",
+     "C": "U không đổi nhưng d thay đổi, nên $E=U/d$ bắt buộc phải thay đổi theo.",
+     "D": "E tỉ lệ nghịch bậc nhất với d, không tỉ lệ nghịch với bình phương khoảng cách."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551177,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "distractorNotes có cả khoá ý đúng 0, 1; lời giải chưa tách a) b) c) d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Dùng vôn kế số đo một pin 1,5 V: lần 1 que đỏ chạm cực (+), que đen chạm cực (−); lần 2 đổi hai que; lần 3 chạm hai que vào hai điểm trên cùng một dây đồng nối với cực (+). Xét các phát biểu sau:",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Vôn kế số hiện giá trị $V_{\\text{đỏ}}-V_{\\text{đen}}$.",
+      "answer": true
+     },
+     {
+      "text": "Đổi hai que đo thì số chỉ đổi dấu.",
+      "answer": true
+     },
+     {
+      "text": "Vôn kế đo được điện thế của một điểm mà không cần mốc.",
+      "answer": false
+     },
+     {
+      "text": "Ở lần 3, vôn kế chỉ khoảng 1,5 V vì dây nối với cực (+).",
+      "answer": false
+     }
+    ],
+    "explanation": "Vôn kế đo hiệu điện thế giữa hai điểm chạm que; đổi que thì $U_{NM}=-U_{MN}$; hai điểm cùng một dây dẫn có $U\\approx0$.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Lần 1 máy chỉ dương, lần 2 chỉ âm, chứng tỏ máy hiện hiệu điện thế giữa que đỏ và que đen.",
+     "1": "Đổi thứ tự hai điểm thì hiệu điện thế đổi dấu, đúng như lần 2 máy chỉ −1,5 V.",
+     "2": "Vôn kế chỉ đo hiệu điện thế giữa hai điểm chạm que; điện thế một điểm luôn cần chọn mốc.",
+     "3": "Hai điểm trên cùng một dây dẫn gần như cùng điện thế nên $U\\approx0$, giống trường hợp con chim."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Dùng vôn kế số đo một pin 1,5 V: lần 1 que đỏ chạm cực (+), que đen chạm cực (−); lần 2 đổi hai que; lần 3 chạm hai que vào hai điểm trên cùng một dây đồng nối với cực (+). Xét các phát biểu sau:",
+    "difficulty": "de",
+    "statements": [
+     {
+      "text": "Vôn kế số hiện giá trị $V_{\\text{đỏ}}-V_{\\text{đen}}$.",
+      "answer": true
+     },
+     {
+      "text": "Đổi hai que đo thì số chỉ đổi dấu.",
+      "answer": true
+     },
+     {
+      "text": "Vôn kế đo được điện thế của một điểm mà không cần mốc.",
+      "answer": false
+     },
+     {
+      "text": "Ở lần 3, vôn kế chỉ khoảng 1,5 V vì dây nối với cực (+).",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Vôn kế số hiện hiệu điện thế giữa que đỏ và que đen: $U=V_{\\text{đỏ}}-V_{\\text{đen}}$; lần 1 chỉ $+1{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Đổi hai que thì $U_{NM}=-U_{MN}$, lần 2 chỉ $-1{,}5$ V.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Vôn kế chỉ đo hiệu điện thế giữa hai điểm chạm que; điện thế một điểm luôn cần chọn mốc.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai điểm trên cùng một dây đồng gần như cùng điện thế nên vôn kế chỉ khoảng 0 V, chứ không phải 1,5 V.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "2": "Vôn kế chỉ đo hiệu điện thế giữa hai điểm chạm que; điện thế một điểm luôn cần chọn mốc.",
+     "3": "Hai điểm trên cùng một dây dẫn gần như cùng điện thế nên $U\\approx 0$, không phải 1,5 V."
+    },
+    "difficultySource": "ai"
+   }
+  },
+  {
+   "id": 1551181,
+   "tieu_chi": [
+    "B12"
+   ],
+   "ly_do": "distractorNotes có cả khoá ý đúng 0, 2; lời giải chưa tách a) b) c) d).",
+   "old": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Trong điện trường đều cường độ E, xét hai điểm M, N với hiệu điện thế liên hệ theo $U_{MN}=Ed$. Xét các phát biểu sau:",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cường độ điện trường E có đơn vị là V/m.",
+      "answer": true
+     },
+     {
+      "text": "d là độ dài đoạn MN, dù MN có phương bất kì.",
+      "answer": false
+     },
+     {
+      "text": "Nếu MN vuông góc với đường sức thì $U_{MN}=0$.",
+      "answer": true
+     },
+     {
+      "text": "d dương khi hình chiếu của $\\overrightarrow{MN}$ ngược chiều đường sức.",
+      "answer": false
+     }
+    ],
+    "explanation": "Từ $E=U/d$, E đo bằng V/m; d là hình chiếu có dấu của MN lên đường sức, dương khi cùng chiều đường sức; MN vuông góc đường sức thì d = 0, U = 0.",
+    "theorySection": 1,
+    "distractorNotes": {
+     "0": "Từ $E=U/d$ suy ra đơn vị là vôn chia mét, tức V/m, nên ý này không sai.",
+     "1": "d là hình chiếu của MN lên đường sức; chỉ bằng độ dài MN khi MN nằm dọc đường sức.",
+     "2": "MN vuông góc đường sức thì hình chiếu d bằng 0, M và N nằm trên cùng một đường đẳng thế.",
+     "3": "Đảo dấu: d dương khi hình chiếu của $\\overrightarrow{MN}$ cùng chiều đường sức, vì điện thế giảm theo chiều đó."
+    },
+    "difficultySource": "ai"
+   },
+   "new": {
+    "form": "ly_thuyet",
+    "type": "true_false",
+    "topic": "Điện thế, hiệu điện thế và liên hệ U = Ed",
+    "question": "Trong điện trường đều cường độ E, xét hai điểm M, N với hiệu điện thế liên hệ theo $U_{MN}=Ed$. Xét các phát biểu sau:",
+    "difficulty": "trung-binh",
+    "statements": [
+     {
+      "text": "Cường độ điện trường E có đơn vị là V/m.",
+      "answer": true
+     },
+     {
+      "text": "d là độ dài đoạn MN, dù MN có phương bất kì.",
+      "answer": false
+     },
+     {
+      "text": "Nếu MN vuông góc với đường sức thì $U_{MN}=0$.",
+      "answer": true
+     },
+     {
+      "text": "d dương khi hình chiếu của $\\overrightarrow{MN}$ ngược chiều đường sức.",
+      "answer": false
+     }
+    ],
+    "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Từ $E=\\dfrac{U}{d}$, đơn vị của $E$ là vôn chia mét, V/m.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. $d$ là hình chiếu của MN lên đường sức, chỉ bằng độ dài MN khi MN nằm dọc đường sức.</p><p class=\"text-base leading-relaxed my-2\">c) Đúng. MN vuông góc đường sức thì $d=0$ nên $U_{MN}=Ed=0$: M, N cùng nằm trên một đường đẳng thế.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. $d$ dương khi hình chiếu của $\\overrightarrow{MN}$ cùng chiều đường sức (điện thế giảm theo chiều đó), chứ không phải ngược chiều.</p>",
+    "theorySection": 1,
+    "distractorNotes": {
+     "1": "d là hình chiếu của MN lên đường sức; chỉ bằng độ dài MN khi MN nằm dọc đường sức.",
+     "3": "Đảo dấu: d dương khi hình chiếu của $\\overrightarrow{MN}$ cùng chiều đường sức."
+    },
+    "difficultySource": "ai"
+   }
+  }
+ ],
+ "hong": []
+}
