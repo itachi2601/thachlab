@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { BookOpen, CalendarDays, Flower, Flower2, Moon, Pi, Snowflake, type LucideIcon } from "lucide-react";
-import { DIP_LE, dipLeHomNay, type BieuTuongLe, type DipLe } from "@/lib/mua-le";
+import { DIP_LE, dipLeHomNay, type BieuTuongLe, type DipLeDangHien } from "@/lib/mua-le";
 
 export const ICON_LE: Record<BieuTuongLe, LucideIcon> = {
   tuyet: Snowflake,
@@ -28,13 +28,20 @@ function epTuUrl(): string | null {
  * Dịp lễ hôm nay, tính ở trình duyệt (site xuất tĩnh nên không tính lúc build được).
  * Server/lần render đầu trả null → không lệch hydrate; dải hiện sau khi trang chạy JS.
  */
-export function useDipLe(): DipLe | null {
-  const id = useSyncExternalStore(
+export function useDipLe(): DipLeDangHien | null {
+  // Snapshot phải là giá trị nguyên thuỷ để useSyncExternalStore không render lặp: "id|conLai".
+  const khoa = useSyncExternalStore(
     noop,
-    () => dipLeHomNay(new Date(), epTuUrl())?.id ?? "",
+    () => {
+      const kq = dipLeHomNay(new Date(), epTuUrl());
+      return kq ? `${kq.dip.id}|${kq.conLai}` : "";
+    },
     () => "",
   );
-  return id ? (DIP_LE.find((d) => d.id === id) ?? null) : null;
+  if (!khoa) return null;
+  const [id, conLai] = khoa.split("|");
+  const dip = DIP_LE.find((d) => d.id === id);
+  return dip ? { dip, conLai: Number(conLai) } : null;
 }
 
 // --- Ẩn dải theo từng dịp (localStorage, chỉ là tiện ích riêng mỗi máy) ---

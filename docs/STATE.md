@@ -34,7 +34,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Sau mỗi migration: `node scripts/gen-database-doc.mjs`.
 
 ## Chờ deploy / chờ thử thật
-- **Trang trí theo mùa (7/12)**: `lib/mua-le.ts` + dải trang chủ + icon logo đã vào main, CHƯA deploy — thầy gom với các việc chờ deploy khác, phải lên web **trước 20/12** (dịp Giáng sinh–Newton). Xem thử `/?le=<id>`. Âm lịch: thêm dòng Tết/Trung thu mỗi năm.
+- **Trang trí theo mùa (7/12)**: `lib/mua-le.ts` + dải trang chủ + icon logo đã vào main, CHƯA deploy — thầy gom với các việc chờ deploy khác, hiện trước ngày lễ 30 ngày (Noel đã trong khoảng hiện từ 25/11 → deploy càng sớm càng tốt). Xem thử `/?le=<id>`. Âm lịch: thêm dòng Tết/Trung thu mỗi năm.
 - Sức khỏe HS + trang chủ (23/11): đã deploy; 3 chỗ Sức khỏe chưa xem bằng tài khoản HS.
 - Dashboard GV CNC tab "Buổi học" (`TeacherFlipBoard`): đã deploy 10/11; chưa thử trong buổi dạy thật.
 - `ExamDoneLocked`: đã deploy 18/11; thử bằng HS thật (đề 1297, lớp 11, 375px).
