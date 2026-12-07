@@ -9,3 +9,4 @@ Soạn 8–9/11/2026. Khung: `docs/SHCN-CHUONG-TRINH-3-NAM.md`; bài: `content/s
 **How to apply:** treo — các mục `[GV kiểm tra trước khi dạy]` (quy chế trường, luật lao động, BHYT, đầu mối tư vấn) thầy tự xác minh; mục "Đọc thêm" của bản SV HK1 chưa đồng bộ cách liệt kê. Liên quan [[project_thachlab_shcn]].
 
 - 2026-12-07 · Thầy chốt: bỏ chương trình cũ 12 chủ đề GDĐĐ&PTNN, từ nay dạy theo SHCN 3 năm. Đã xoá `lib/shcn/gddd-topics.ts` + dòng "Tự đọc thêm"/link Drive ở thẻ tuần; PDF cũ chuyển vào `~/Documents/CTTC/10-Công tác chủ nhiệm/_to_delete/GDDD-PTNN-chuong-trinh-cu/`.
+- 2026-12-07 · Bộ lưu cho bộ môn: `~/Documents/CTTC/4 - Quản lý bộ môn/Công tác chủ nhiệm (SHCN)/Chương trình SHCN 3 năm (GDĐĐ & PTNN)/` — `1. Chương trình/` (bản khung đã bỏ ghi chú kỹ thuật, docx+pdf), `2. Chương trình chi tiết/` (tài liệu SV + kịch bản GV, xuất lại bằng `scripts/xuat-shcn-3-nam-docx.py`, có chuyện thật 18/11). Sửa nội dung thì xuất lại vào đây.
