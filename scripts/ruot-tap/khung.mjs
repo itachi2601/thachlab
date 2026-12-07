@@ -196,6 +196,17 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .chh{display:flex;justify-content:space-between;gap:2mm;align-items:center;font-size:var(--fs-sm);line-height:5mm;white-space:nowrap}.chh .ck{width:3.6mm;height:3.6mm;border-radius:.5mm;vertical-align:-.7mm;margin:0 .4mm 0 1mm}
 .exp{display:inline-block;width:9mm;height:3.8mm;border:.3mm solid var(--navy);border-radius:.6mm;background:#fff;vertical-align:1.3mm;margin:0 .5mm}
 .trap{display:flex;gap:2mm;align-items:flex-start;margin:1mm 0}
+/* Giống trang bài trên web (globals.css .tl-fx / .tl-keep.tl-chot / .tl-trap / dòng 🔑) — bản in đen trắng, huy hiệu vẽ bằng SVG (không dùng emoji để PDF không nhúng font màu).
+   <div class="fx"><div class="ten">Tên công thức</div>công thức/ô trống…<ul class="dn"><li><span class="ky">$V_M$</span><span>điện thế tại M</span></li></ul></div>
+   <div class="chot"><div class="nhan">Chốt mục</div>…</div> · <div class="bay"><div class="nhan">Bẫy: …</div>…</div> · <div class="kw">Từ khoá · ô trống…</div> */
+.fx,.chot,.bay{position:relative;background:var(--soft);border:.45mm solid var(--ink);border-radius:2mm;padding:1.3mm 7mm 1.1mm 3mm;margin:2.2mm 0 1.5mm}
+.fx::after,.chot::after,.bay::after{content:"";position:absolute;top:-2.4mm;right:2mm;width:4.6mm;height:4.6mm;border:.45mm solid var(--ink);border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M7 2h6l-1 5 3 3H5l3-3z' fill='%231c2540'/%3E%3Cpath d='M10 10v8' stroke='%231c2540' stroke-width='1.6'/%3E%3C/svg%3E") center/3.2mm no-repeat;transform:rotate(8deg)}
+.chot::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='1.8'%3E%3Ccircle cx='10' cy='10' r='8'/%3E%3Ccircle cx='10' cy='10' r='4.3'/%3E%3C/g%3E%3Ccircle cx='10' cy='10' r='1.6' fill='%231c2540'/%3E%3C/svg%3E");transform:none}
+.bay{background:#fff;border-style:dashed}.bay::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 2l9 16H1z' fill='none' stroke='%231c2540' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M10 7.5v5' stroke='%231c2540' stroke-width='2'/%3E%3Ccircle cx='10' cy='15.2' r='1.1' fill='%231c2540'/%3E%3C/svg%3E");transform:none}
+.fx .ten,.chot .nhan,.bay .nhan{font-weight:700;font-size:var(--fs-sm);color:var(--navy)}
+.fx ul.dn{list-style:none;margin:.8mm 0 0;padding:.8mm 0 0;border-top:.3mm dashed var(--hint);display:grid;grid-template-columns:max-content 1fr;gap:.2mm 2mm;font-size:var(--fs-sm)}
+.fx ul.dn>li{display:contents}.fx ul.dn .ky{text-align:right;white-space:nowrap}.fx ul.dn .ky::after{content:" :"}
+.kw{font-weight:700;padding-left:5.2mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='2'%3E%3Ccircle cx='6' cy='10' r='4'/%3E%3Cpath d='M10 10h9M16 10v4M19 10v3'/%3E%3C/g%3E%3C/svg%3E") left .45em/4mm no-repeat;margin:.6mm 0}
 .tbl-ct td{height:6.5mm}
 ${btmCss}
 ${ttCss}
