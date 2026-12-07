@@ -33,8 +33,9 @@ Spec mô tả ý định; phần dưới là cách đã triển khai cho khớp 
 1. Chạy `docs/supabase-migration-shcn.sql` trong Supabase SQL editor (idempotent, chạy lại được).
 2. Vào `/dashboard` → chọn môn **Giáo dục đạo đức & phát triển nghề nghiệp** → chọn lớp → tab
    **Sinh hoạt lớp** → mục "Lớp trưởng / lớp phó" → giao quyền điểm danh.
-3. (Tuỳ chọn) Đổi link tài liệu GDĐĐ&PTNN bằng `NEXT_PUBLIC_GDDD_DOCS_URL` trong `.env.local`;
-   mặc định là thư mục Drive chung trong `lib/shcn/gddd-topics.ts`.
+3. Từ 07/12/2026 dạy theo chương trình SHCN 3 năm (`docs/SHCN-CHUONG-TRINH-3-NAM.md`): mỗi tuần chọn
+   "Bài đọc" (`lesson_key`, vd `hk1/b03`) — thẻ tuần của sinh viên hiện nút "Đọc bài tuần này". Bộ 12
+   chủ đề theo tài liệu PDF cũ đã bỏ (xoá `lib/shcn/gddd-topics.ts`, dòng "Tự đọc thêm" và link Drive).
 
 ## Nạp nội dung tuần từ tuan-XX.json
 
@@ -67,16 +68,6 @@ Quy trình: skill `/dong-bo-portal-gvcn`.
 
 ## Còn thiếu / chờ chốt
 
-- **Mục con của 4 chủ đề còn lại.** `lib/shcn/gddd-topics.ts` đã có đủ tên 12 chủ đề và mục con
-  của 8 chủ đề (đọc từ các file PDF trong thư mục tài liệu chung). Còn thiếu: "Sinh hoạt đầu
-  khóa" và chủ đề 1 (thư mục chưa có tài liệu riêng — file "1. Tai lieu long ghep Ky nang
-  mem.pdf" là tài liệu tư vấn chung cho giáo viên), chủ đề 4 (chưa có file), chủ đề 7 (bản PDF
-  đọc được dừng giữa chừng nên chưa chắc đủ mục). Bốn chủ đề đó để `complete: false` — giao
-  diện **không** hiện dòng "Tự đọc thêm" thay vì liệt kê thiếu; có tài liệu đủ thì thêm vào
-  `items` rồi đổi `complete: true`.
-- **Cách ghi trọng tâm đã dạy.** Ghi trùng tên mục con trong `gddd-topics.ts` thì phần "Tự đọc
-  thêm" mới trừ đúng (so khớp bỏ dấu, chấp nhận một bên chứa bên kia). Ghi gộp hai mục vào một
-  dòng, vd "Những điều cần cảnh giác và số điện thoại khẩn cấp", thì chỉ mục khớp được trừ.
 - **Số chủ đề in trong PDF lệch số thứ tự.** Vài file tài liệu còn ghi số của bản chương trình
   cũ (file "3. 5S va tac phong cong nghiep.pdf" ghi "CHỦ ĐỀ 8"). Số dùng trong code theo bảng
   12 chủ đề hiện hành, cũng là số đầu tên file.
@@ -91,7 +82,6 @@ Quy trình: skill `/dong-bo-portal-gvcn`.
 ```
 docs/supabase-migration-shcn.sql          bảng + RLS + hàm vn_today()/is_homeroom_monitor()
 services/homeroom-shcn.ts                 truy vấn + tổng hợp vắng + điền sẵn sĩ số
-lib/shcn/gddd-topics.ts                   12 chủ đề, link Drive chung, tính "tự đọc thêm"
 lib/shcn/tuan-json.ts                     đọc tuan-XX.json (bản dùng cho web)
 scripts/import-shcn-tuan.mjs              nạp hàng loạt bằng service role key
 components/dashboard/HomeroomShcnPanel.tsx      tab "Sinh hoạt lớp" của GVCN

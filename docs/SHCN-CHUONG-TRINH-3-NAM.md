@@ -2,7 +2,7 @@
 
 Lớp chủ nhiệm hệ cao đẳng (Cao Thắng, vd CĐ CK 26C) · 6 học kì · mỗi tuần 1 tiết SHCN 45'.
 Soạn 8/11/2026, thay cho cách dạy 12 chủ đề GDĐĐ&PTNN theo thứ tự tài liệu. **Không bỏ chủ đề nào
-của chương trình chính thức** — mọi mục con của 12 chủ đề (`lib/shcn/gddd-topics.ts`) đều có tuần dạy
+của chương trình chính thức** — mọi mục con của 12 chủ đề (danh sách cũ `lib/shcn/gddd-topics.ts`, đã xoá 07/12/2026 — xem trong git) đều có tuần dạy
 (bảng đối chiếu ở mục 6); chỉ sắp lại thứ tự theo nhu cầu thật của sinh viên ở từng giai đoạn và
 thêm các bài về tự chăm sóc bản thân, sức khoẻ, tiền, chỗ ở, thái độ làm việc.
 
@@ -89,8 +89,9 @@ Tuần không có nội dung (thi, lễ, hoạt động trường): 5' + phổ b
 Mỗi HK tính **18 tuần SHCN**: 1 tuần khởi động + 14 bài + 2 tuần đệm (thi/lễ — xếp vào đúng tuần lịch
 trường) + 1 tuần tổng kết. Số tuần dưới đây là thứ tự bài, không phải số tuần lịch trường.
 
-Cột **Ghi biên bản** là tên chủ đề + trọng tâm ghi vào `tuan-XX.json`, viết **trùng tên mục con trong
-`gddd-topics.ts`** để phần "Tự đọc thêm" trên ThachLab trừ đúng. Bài không có mục con chính thức tương
+Cột **Ghi biên bản** là tên chủ đề + trọng tâm ghi vào `tuan-XX.json` (biên bản nộp trường vẫn cần tên
+chủ đề chính thức). Từ 07/12/2026 ThachLab không còn dòng "Tự đọc thêm" theo 12 chủ đề cũ
+(`gddd-topics.ts` đã xoá) — sinh viên đọc bài qua `lesson_key`. Bài không có mục con chính thức tương
 ứng ghi vào chủ đề gần nhất (thường là Chủ đề 2: Kỹ năng sống) với tên bài làm trọng tâm.
 
 ### HK1 — Đứng vững khi xa nhà (năm 1)
