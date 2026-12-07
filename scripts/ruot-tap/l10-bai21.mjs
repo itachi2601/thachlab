@@ -42,6 +42,7 @@ const Nm = '\\ \\mathrm{N\\cdot m}';
 const u = (v, d) => nw(m(`${v}\\ \\mathrm{${d}}`));      // số + đơn vị không gãy dòng
 const al = m('\\alpha');
 const fx = (w = 12) => f(w);
+const FXS = 'margin:2.2mm 0 .5mm;padding:.9mm 7mm .7mm 3mm';   // khung .fx gọn hơn mặc định để trang 1–3 không tràn
 
 const p1 = `<section class="page">
 ${head('BÀI 21 · MOMENT LỰC · CÂN BẰNG CỦA VẬT RẮN', K.sub)}
@@ -66,14 +67,14 @@ ${H.buaNhoDinh()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'Nhắc nhanh kiến thức cần dùng', '1·4')}
-<div class="card soft" style="padding:1.2mm 3mm">
+<div class="card soft" style="padding:.8mm 3mm">
 <div>Khoảng cách từ điểm ${m('O')} tới đường thẳng ${m('\\Delta')} = độ dài đoạn ${f(25)} kẻ từ ${m('O')} xuống ${m('\\Delta')}.</div>
 <div>Tam giác vuông: cạnh đối = huyền × ${fx()} · cạnh kề = huyền × ${fx()}</div>
 <div>Thử: ${nw(m('OA=0{,}4\\ \\mathrm m'))}, ${m('\\Delta')} qua ${m('A')} hợp với ${m('OA')} góc ${m('30^\\circ')}: khoảng cách từ ${m('O')} tới ${m('\\Delta')} = ${fx()} m</div></div>
 ${h3(5, 'II.1 · Moment lực', '1·5')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>Moment lực đặc trưng cho tác dụng ${f(25)} của lực quanh một trục.</div>
-<div style="margin:.6mm 0">${m('M=')} ${fx()} · ${fx()} &nbsp;&nbsp; đơn vị của ${m('M')}: ${f(16)}</div>
+<div class="card" style="padding:.8mm 3mm">
+<div class="kw">Tác dụng ${f(25)} · lực nhân cánh tay đòn</div>
+<div class="fx" style="${FXS}">${m('M=')} ${fx()} · ${fx()} &nbsp;&nbsp; đơn vị của ${m('M')}: ${f(16)}</div>
 <div><b>Giá</b> của lực = đường thẳng chứa lực.</div>
 <div><b>Cánh tay đòn</b> ${m('d')} = khoảng cách từ ${f(25)} tới ${f(25)} của lực, đo ${f(25)}.</div></div>
 ${foot(1)}</section>`;
@@ -95,9 +96,9 @@ ${h3(2, 'Thí nghiệm: mở cửa lớp', '2·2')}
 <div><b>Rút ra:</b> tác dụng làm quay tăng theo ${f(25)} <span class="hint">(đo từ đâu tới đâu?)</span>; giá lực qua trục thì ${nw(`${m('M=')} ${fx()}`)}</div></div>
 ${h3(3, 'II.2 · Quy tắc moment', '2·3')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw">Moment ${f(20)} kim = moment ${f(20)} kim</div>
 <div>Áp dụng cho vật có ${f(30)}.</div>
-<div>Vật cân bằng khi tổng moment làm quay ${f(25)} chiều kim đồng hồ bằng tổng moment làm quay ${f(25)} chiều kim đồng hồ:</div>
-<div style="margin:.6mm 0">Vế trái: tổng moment cùng chiều kim ${m('M_1+M_2+\\dots')} = Vế phải: ${f(30)}</div></div>
+<div class="fx" style="${FXS}">Vế trái: tổng moment cùng chiều kim ${m('M_1+M_2+\\dots')} = Vế phải: ${f(24)}</div></div>
 ${h3(4, 'Thí nghiệm: thước có trục quay ở giữa', '2·4')}
 <div class="fig-side" style="${fs(48)}"><div>
 <table class="tbl-ct"><tr><th>${m('d_2\\ (\\mathrm{cm})')}</th><th>${m('F_2\\ (\\mathrm N)')}</th><th>${m('F_2 d_2\\ (\\mathrm{N\\cdot cm})')}</th></tr>
@@ -116,23 +117,24 @@ ${foot(2)}</section>`;
 const p3 = `<section class="page">
 ${head('CÂN BẰNG CỦA VẬT RẮN · NGẪU LỰC · BA CÁI BẪY')}
 ${h3(1, 'II.3 · Điều kiện cân bằng của vật rắn', '3·1')}
-<div class="card" style="padding:1.2mm 3mm">
-<div>Không <b>tịnh tiến</b> <span class="hint">(trượt thẳng, không quay)</span>: ${f(25)} ${m('=\\vec 0')} &nbsp;·&nbsp; Không quay: ${f(25)} ${m('=0')} đối với điểm ${f(25)} <span class="hint">(tự chọn)</span></div>
+<div class="card" style="padding:.8mm 3mm">
+<div class="kw">Tổng lực bằng 0 · tổng moment bằng 0</div>
+<div class="fx" style="${FXS}">Không <b>tịnh tiến</b> <span class="hint">(trượt thẳng, không quay)</span>: ${f(25)} ${m('=\\vec 0')} &nbsp;·&nbsp; Không quay: ${f(25)} ${m('=0')} đối với điểm ${f(25)} <span class="hint">(tự chọn)</span></div>
 <div>Chiều quay chọn làm dương: moment mang dấu ${m('+')}; chiều kia mang dấu ${m('-')}</div>
 <div><b>Chọn trục</b> (điểm tự chọn, không cần là trục quay thật) tại chỗ có lực ${f(25)} thì lực đó biến mất, vì ${nw(`${m('d=')} ${fx(12)}`)}.</div>
 <div style="margin-top:.6mm"><b>Thử (về nhà):</b> ván đồng chất dài ${u('2', 'm')}, ${nw(m('P=200\\ \\mathrm N'))}, hai đầu gác lên hai bờ mương. Trục qua bờ trái: lực bờ phải ${nw(`${m('N_2=')} ${fx()} N`)}; tổng lực: lực bờ trái ${nw(`${m('N_1=')} ${fx()} N`)}</div></div>
 ${h3(2, 'II.4 · Ngẫu lực', '3·2')}
-<div class="card fig-side" style="${fs(44)};padding:1.2mm 3mm"><div>
-<div><b>Ngẫu lực:</b> hai lực ${f(25)}, ${f(25)} chiều, cùng ${f(25)}, cùng đặt vào ${f(25)}</div>
+<div class="card fig-side" style="${fs(44)};padding:.8mm 3mm"><div>
+<div class="kw">${f(15)} · ${f(10)} chiều · bằng nhau · cùng ${f(10)}</div>
 <div>Tổng hai lực = ${fx()} nên ngẫu lực chỉ làm vật ${f(25)}</div>
 <div>Vật tự do quay quanh trục qua ${f(25)}; vật có trục cố định quay quanh trục ấy.</div>
-<div style="margin:.6mm 0">${m('M=')} ${fx()} · ${fx()} &nbsp;với ${m('d')} là khoảng cách giữa ${f(25)}</div>
+<div class="fx" style="${FXS}">${m('M=')} ${fx(9)} · ${fx(9)} · ${m('d')}: khoảng cách giữa ${f(12)}</div>
 <div>Moment ngẫu lực ${ck}có &nbsp;${ck}không phụ thuộc vị trí trục quay.</div>
 <div><b>Thí nghiệm:</b> đẩy hai đầu thước 30 cm trên mặt bàn nhẵn, ngược chiều, mạnh như nhau, vuông góc thước. Thước ${ck}trượt đi &nbsp;${ck}quay tại chỗ, quanh vạch ${fx()} cm.</div>
 <div><b>Thử (về nhà):</b> vô lăng, mỗi lực ${u('20', 'N')}, hai giá cách nhau ${u('0{,}36', 'm')}: hợp lực = ${fx()} N; ${nw(`${m('M=')} ${fx()} N·m`)}</div></div>
 ${H.voLang()}</div>
 ${h3(3, 'III · Ba cái bẫy hay sập', '3·3')}
-<div class="fig-side" style="${fs(30)}"><div class="card" style="padding:1mm 3mm;margin:0">
+<div class="fig-side" style="${fs(30)}"><div class="bay" style="padding:1mm 7mm 1mm 3mm;margin:2.4mm 0 0">
 <div class="trap">${ck}<span><b>“Cánh tay đòn là khoảng cách tới điểm đặt lực.”</b> <span class="hint">Câu 3</span><br>Đúng phải là: ${f(52)}</span></div>
 <div class="trap">${ck}<span><b>“Lực càng lớn, vật càng dễ quay.”</b> <span class="hint">Câu 4</span><br>Đúng phải là: ${f(52)}</span></div>
 <div class="trap">${ck}<span><b>“Tổng lực bằng 0 là vật cân bằng.”</b> <span class="hint">Câu 5</span><br>Còn cần thêm: ${f(52)}</span></div></div>${H.anhBua()}</div>

@@ -1,7 +1,7 @@
-"""Bản THỬ "đường trên lớp" (chiếu tivi): tren-lop.src.html + Hình 1–4 lấy từ theory.html -> tren-lop.html.
-SVG thứ 1–4 trong theory.html (búa nhổ đinh, thước có trục, vô lăng, thanh gỗ + túi gạo) thay vào <!--FIG1-->…<!--FIG4-->.
-Hình 2 của bài web (lực xiên) là ảnh OpenStax, không phải SVG: màn 2d dùng hình lực xiên chép sẵn trong src từ
-scripts/ruot-tap/hinh-l10-bai21.mjs (lucXien) để khớp Tập. Chạy sau build_figs.py. Không đăng DB."""
+"""Bản THỬ "đường trên lớp" (chiếu tivi): tren-lop.src.html + hình của trang bài web -> tren-lop.html.
+<!--HINHn--> = "Hình n" trên web (build.hinh_web): Hình 1 búa nhổ đinh, Hình 2 (ảnh OpenStax lực xiên) KHÔNG dùng:
+nhãn r sin θ lộ đáp án màn 2d, đặt vào đáp án thì tràn/ép hình → màn 2d giữ hình lực xiên chép từ scripts/ruot-tap/hinh-l10-bai21.mjs (khớp Tập), Hình 3 thước có trục,
+Hình 4 vô lăng. Hình 5 (thanh + túi gạo, mũi tên tỉ lệ lực lộ đáp án) vẽ lại inline ở m5b. Chạy sau build_figs.py. Không đăng DB."""
 import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
@@ -16,8 +16,10 @@ CAT = {1: ('viewBox="0 0 440 222"', 'viewBox="4 24 432 196"'), 2: ('viewBox="0 0
 # Hình 2: thay nhãn "quay ngược/thuận kim" bằng mũi tên cong ↺ ↻ (góp ý lớp ảo lượt 2, mục 11)
 ARROW = 'font-family="Segoe UI Symbol,Apple Symbols,sans-serif"'
 LAB2 = (('>quay ngược kim<', f'><tspan style="font-size:40px" {ARROW}>↺</tspan> ngược kim<'), ('>quay thuận kim<', f'>thuận kim <tspan style="font-size:40px" {ARROW}>↻</tspan><'))
-for n in (1, 2, 3):
-    assert h.count(f"<!--FIG{n}-->") == 1, n
+from build import hinh_web
+h = hinh_web(h, HERE)
+for n, hinh in ((1, 1), (2, 3), (3, 4)):   # svg thứ n trong theory.html = Hình `hinh` trên web
+    assert h.count(svgs[n - 1]) == 1, n
     cu, moi = CAT[n]
     assert svgs[n - 1].count(cu) == 1, n
     sv = svgs[n - 1].replace(cu, moi)
@@ -25,8 +27,8 @@ for n in (1, 2, 3):
         for x, y in LAB2:
             assert sv.count(x) == 1, x
             sv = sv.replace(x, y)
-    h = h.replace(f"<!--FIG{n}-->", sv)
-assert "<!--FIG" not in h
+    h = h.replace(svgs[n - 1], sv)
+assert "<!--FIG" not in h and not re.search(r"<!--HINH\d", h)
 qr = (HERE / "tren-lop-qr.svg").read_text(encoding="utf8")   # sinh bằng build_qr.mts (đề 1242, mục 129)
 assert h.count("<!--QR-->") == 1
 h = h.replace("<!--QR-->", qr)
