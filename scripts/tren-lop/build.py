@@ -39,11 +39,30 @@ def khung(h):
     return h
 
 
+def hinh_web(h, here):
+    """<!--HINHn--> = "Hình n" của trang bài trên web: <figure> thứ n trong theory.html (SVG hoặc ảnh <img> /assets/…),
+    bỏ figcaption (chú thích web thường lộ đáp án — N4), gắn nhãn nhỏ "Hình n" để học sinh đối chiếu với web.
+    Khác <!--FIGn--> (chỉ đếm <svg>, bỏ sót ảnh chụp/OpenStax). Ảnh /assets/… chạy được ở bản public/dev (cùng gốc web)."""
+    ns = sorted({int(x) for x in re.findall(r"<!--HINH(\d+)-->", h)})
+    if not ns:
+        return h
+    figs = re.findall(r"<figure\b[^>]*>(.*?)</figure>", (here / "theory.html").read_text(encoding="utf8"), re.S)
+    for n in ns:
+        assert n <= len(figs), (n, len(figs))
+        cap = re.search(r"<figcaption>\s*Hình\s*(\d+)", figs[n - 1])
+        assert cap and int(cap.group(1)) == n, f"figure thứ {n} trong theory.html không phải Hình {n}"
+        media = re.sub(r"<figcaption>.*?</figcaption>", "", figs[n - 1], flags=re.S).strip()
+        media = re.sub(r'\s(loading|style)="[^"]*"', "", media) if media.startswith("<img") else media
+        h = h.replace(f"<!--HINH{n}-->", media + f'<span class="nho hso">Hình {n}</span>')
+    return h
+
+
 def dung(file, qr=None):
     here = pathlib.Path(file).resolve().parent
     slug = here.name
     svgs = re.findall(r"<svg.*?</svg>", (here / "theory.html").read_text(encoding="utf8"), re.S)
     h = khung((here / "tren-lop.src.html").read_text(encoding="utf8"))
+    h = hinh_web(h, here)
     for n in sorted({int(x) for x in re.findall(r"<!--FIG(\d+)-->", h)}):
         assert n <= len(svgs), (n, len(svgs))
         h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])
