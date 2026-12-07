@@ -70,9 +70,9 @@ ${H.chimDay()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(2)}</div>
 ${h3(4, 'II.1 · Công của lực điện (nhắc lại Bài 19)', '1·4')}
+<div class="kw">Không phụ thuộc ${f(25)} · chỉ điểm ${f(14)}, điểm ${f(14)}</div>
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
-<div>Công của lực điện không phụ thuộc ${f(25)}, chỉ phụ thuộc vị trí điểm ${f(14)} và điểm ${f(14)}.</div>
-<div style="margin:.6mm 0">Điện trường đều: ${nw(`${m('A_{MN}=')} ${f(16)}`)}</div>
+<div class="fx" style="margin:1.2mm 0 .6mm"><div class="ten">Điện trường đều</div>${nw(`${m('A_{MN}=')} ${f(16)}`)}</div>
 <div>${m('d')}: ${f(22)} của MN lên chiều ${f(22)}, có dấu: ${m('d\\gt0')} khi N lệch ${f(16)} chiều đường sức so với M.</div>
 <div style="margin-top:.6mm">Công bằng độ ${f(14)} thế năng: ${nw(`${m('A_{MN}=')} ${f(12)} ${m('-')} ${f(12)}`)}</div></div>
 ${H.duongDi()}</div>
@@ -82,20 +82,21 @@ ${foot(1)}</section>`;
 const p2 = `<section class="page">
 ${head('ĐIỆN THẾ · HIỆU ĐIỆN THẾ')}
 ${h3(1, 'II.2 · Điện thế: thế năng của một culông', '2·1')}
+<div class="kw">Thế năng chia điện tích · của ${f(16)} · không phụ thuộc ${f(22)}</div>
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
-<div>${nw(`${m('V_M=')} ${f(14)} ${m('=')} ${f(14)}`)} &nbsp;(${m('A_{M\\infty}')}: công đưa ${m('q')} từ M ra ${f(16)})</div>
-<div>Điện thế là đại lượng của một ${f(16)}, không phụ thuộc ${f(22)} đặt vào.</div>
+<div class="fx" style="margin:1.2mm 0 .6mm">${nw(`${m('V_M=')} ${f(14)} ${m('=')} ${f(14)}`)}<ul class="dn"><li><span class="ky">${m('A_{M\\infty}')}</span><span>công đưa ${m('q')} từ M ra ${f(16)}</span></li></ul></div>
 <div>Đơn vị: ${f(14)}; ${nw(`${m('1\\ \\mathrm V=1')} ${f(12)}`)}</div>
-<div>Mốc ${m('V=0')}: thường chọn ${f(20)} hoặc ${f(20)}.</div>
-<div>Mốc ở vô cực: nguồn ${m('Q\\gt0')} cho ${nw(`${m('V')} ${f(8)} 0`)}; nguồn ${m('Q\\lt0')} cho ${nw(`${m('V')} ${f(8)} 0`)}</div>
+<div>Mốc ${m('V=0')}: thường chọn ${f(18)} hoặc ${f(18)}.</div>
+<div>Mốc vô cực: ${m('Q\\gt0')} cho ${nw(`${m('V')} ${f(8)} 0`)}; ${m('Q\\lt0')} cho ${nw(`${m('V')} ${f(8)} 0`)}</div>
 <div>Suy ra thế năng của ${m('q')} đặt tại M: ${nw(`${m('W_M=')} ${f(16)}`)}</div></div>
 ${H.bacThang()}</div>
 ${h3(2, 'Làm nhanh', '2·2')}
 ${box(`<div style="padding-top:.6mm;line-height:1.35"><b>Câu 1.</b> Đặt ${m('q_1=')}${uC('2')} tại M thì thế năng là ${nw(m('40\\ \\mu\\mathrm J'))}. Bỏ ${m('q_1')}, đặt ${m('q_2=')}${uC('-3')} vào đúng M.</div>
 <div style="margin:.8mm 0 .4mm">${nw(`${m('V_M=')} ${f(18)}`)} &nbsp;&nbsp; ${nw(`thế năng của ${m('q_2')}: ${m('W=')} ${f(22)}`)}</div>`)}
 ${h3(3, 'II.3 · Hiệu điện thế', '2·3')}
+<div class="kw">Hiệu hai điện thế · công trên một culông</div>
 <div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
-<div>${nw(`${m('U_{MN}=')} ${f(12)} ${m('-')} ${f(12)} ${m('=')} ${f(14)}`)} &nbsp;⇒&nbsp; ${nw(`${m('A_{MN}=')} ${f(16)}`)}</div>
+<div class="fx" style="margin:1.2mm 0 .6mm">${nw(`${m('U_{MN}=')} ${f(12)} ${m('-')} ${f(12)} ${m('=')} ${f(14)}`)} &nbsp;⇒&nbsp; ${nw(`${m('A_{MN}=')} ${f(16)}`)}</div>
 <div>Đổi thứ tự hai điểm thì đổi dấu: ${nw(`${m('U_{NM}=')} ${f(16)}`)}</div>
 <div>Theo chiều đường sức, điện thế ${f(18)}.</div>
 <div>Đổi mốc: mọi ${m('V')} ${f(14)}, còn ${m('U')} ${f(18)}.</div>
@@ -103,19 +104,20 @@ ${h3(3, 'II.3 · Hiệu điện thế', '2·3')}
 <div>Electron: ${nw(`${m('q=')} ${f(18)}`)} — giữ đủ dấu của ${m('q')} và của ${m('U')}.</div></div>
 ${H.dangThe()}</div>
 ${h3(4, 'III · Bẫy 1: “Đặt electron vào thì điện thế âm”', '2·4')}
-<table><tr><th style="width:24mm">Tiêu chí</th><th>Điện thế ${m('V')}</th><th>Thế năng ${m('W')}</th></tr>
-<tr><td>Của ai</td><td>một điểm</td><td></td></tr>
+<div class="bay"><div class="nhan">Bẫy: lẫn điện thế với thế năng</div>
+<div class="kw">Điện thế: của điểm · Thế năng: của ${f(22)}</div>
+<table style="margin-top:.6mm"><tr><th style="width:24mm">Tiêu chí</th><th>Điện thế ${m('V')}</th><th>Thế năng ${m('W')}</th></tr>
 <tr><td>Đổi ${m('q')} đặt vào</td><td></td><td>đổi theo ${m('W=qV')}</td></tr>
 <tr><td>Đơn vị</td><td></td><td></td></tr>
 <tr><td>Dấu do</td><td>điện trường + mốc</td><td></td></tr></table>
-${box(wl(`Giải thích cho Nam vì sao đặt electron vào M không làm ${m('V_M')} thành âm:`, 2), 'margin-top:.8mm')}
+${wl(`Giải thích cho Nam vì sao đặt electron vào M không làm ${m('V_M')} thành âm:`, 2)}</div>
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('VÔN KẾ ĐO GÌ · LIÊN HỆ U = Ed')}
 ${h3(1, 'Thí nghiệm: vôn kế chỉ đo được “hiệu”', '3·1')}
 <div class="fig-side" style="${fs(42)}"><div>
-<table class="tbl-ct"><tr><th style="width:9mm">Lần</th><th>Que đỏ · que đen chạm vào</th><th style="width:17mm">Số chỉ</th></tr>
+<table class="tbl-ct"><tr><th style="width:9mm">Lần</th><th>Que đỏ · que đen chạm vào</th><th style="width:13mm">Số chỉ</th></tr>
 <tr><td>1</td><td>cực (+) · cực (−) của pin 1,5 V</td><td></td></tr>
 <tr><td>2</td><td>đổi hai que cho nhau</td><td></td></tr>
 <tr><td>3</td><td>hai điểm trên cùng một dây đồng nối cực (+)</td><td></td></tr></table>
@@ -124,9 +126,10 @@ ${h3(1, 'Thí nghiệm: vôn kế chỉ đo được “hiệu”', '3·1')}
 ${H.vonKe()}</div>
 ${box(cau(`<b>Câu 2.</b> Electron đi từ M (${m('V_M=10\\ \\mathrm V')}) đến N (${m('V_N=60\\ \\mathrm V')}), ${e19}. ${nw(`${m('U_{MN}=')} ${f(14)}`)} &nbsp; ${nw(`${m('A_{MN}=')} ${f(22)} J ${m('=')} ${f(12)} eV`)}`, 1), 'margin-top:.8mm')}
 ${h3(2, 'II.4 · Liên hệ U = Ed trong điện trường đều', '3·2')}
-<div class="card" style="padding:1.2mm 3mm">
+<div class="kw">Điện trường đều · ${m('d')} dọc đường sức</div>
+<div class="fx" style="margin:1.2mm 0 .6mm">
 <div>${nw(`${m('U=')} ${f(14)}`)} &nbsp;⇔&nbsp; ${nw(`${m('E=')} ${f(14)}`)} &nbsp; Đơn vị ${m('E')}: ${f(16)} (cùng nghĩa với N/C)</div>
-<div>${m('d')}: hình chiếu ${f(14)} của MN lên chiều ${f(22)}; MN ${m('\\perp')} đường sức thì ${nw(`${m('U=')} ${f(10)}`)}</div></div>
+<div>${m('d')}: hình chiếu ${f(14)} của MN lên chiều ${f(20)}; MN ${m('\\perp')} đường sức: ${nw(`${m('U=')} ${f(10)}`)}</div></div>
 ${h3(3, 'Thí nghiệm đo: điện thế giữa hai lá đồng', '3·3')}
 <div class="fig-side" style="${fs(44)}"><div>
 <div style="line-height:1.35"><b>Làm:</b> hai lá đồng song song cách ${cm('10')} trong khay nước muối, nối nguồn ${V('6{,}0')}. Que đen chạm lá âm (0 V), que đỏ nhúng cách lá âm ${m('x')}.</div>
@@ -147,9 +150,11 @@ ${foot(3)}</section>`;
 const p4 = `<section class="page">
 ${head('BẪY 2 · TRẢ BÀI · TỰ KIỂM TRA')}
 ${h3(1, 'Bẫy 2: “U = E nhân độ dài MN”', '4·1')}
-<div class="card fig-side" style="${fs(44)};padding:1.2mm 3mm"><div>
+<div class="bay fig-side" style="${fs(44)}"><div>
+<div class="nhan">Bẫy: góc với đường sức</div>
 <div>Chỉ đúng khi MN nằm ${f(22)}. MN xiên góc ${m('\\alpha')} với đường sức: ${nw(`${m('d=MN\\cdot')} ${f(14)}`)}</div>
-<div style="margin-top:.6mm"><b>Câu 4.</b> ${m('E=1000')}&nbsp;V/m, ${m('MN=5')}&nbsp;cm hợp với đường sức ${m('60^\\circ')}, N lệch theo chiều đường sức. ${nw(`${m('U_{MN}=')} ${f(16)}`)}</div></div>
+<div style="margin-top:.6mm"><b>Câu 4.</b> ${m('E=1000')}&nbsp;V/m, ${m('MN=5')}&nbsp;cm hợp với đường sức ${m('60^\\circ')}, N lệch theo chiều đường sức. ${nw(`${m('U_{MN}=')} ${f(16)}`)}</div>
+<div class="kw" style="margin-top:.8mm">U: hai điểm, vô hướng · E: một điểm, vectơ</div></div>
 ${H.hinhChieu()}</div>
 ${h3(2, 'IV · Trả bài 6 câu', '4·2')}
 ${box(`${tb('1. Công lực điện phụ thuộc gì, không phụ thuộc gì?')}${lines(1)}
@@ -186,7 +191,7 @@ ${box(de(`${m('\\bigstar')} MN vuông góc đường sức: ${m('U_{MN}')}, côn
  + de(`${m('\\bigstar\\bigstar')} Đề mẫu: electron rời bản âm, vận tốc đầu 0. Tốc độ tới bản dương? ${nw('('+m('m_e=9{,}1\\cdot10^{-31}\\ \\mathrm{kg}')+')')}`, 1)
  + de(`${m('\\bigstar\\bigstar\\bigstar')} Hai bản đề mẫu nằm ngang; hạt bụi âm ${nw(m('9{,}8\\cdot10^{-13}\\ \\mathrm{kg}'))} lơ lửng (${nw(m('g=9{,}8\\ \\mathrm{m/s^2}'))}). Bản nào ở trên? Hạt thừa bao nhiêu electron?`, 1))}
 ${h3(4, 'VI · Mang về: điều em dễ quên nhất', '5·4')}
-${box(wl('1.', 1) + wl('2.', 1) + wl('3.', 1))}
+<div class="chot" style="margin:1.4mm 0 0;padding-top:.4mm;padding-bottom:0"><div class="ln"><span class="nhan">Chốt bài</span> &nbsp;<b>1.</b></div>${wl('2.', 1) + wl('3.', 1)}</div>
 ${foot(5)}</section>`;
 
 const dang = [
