@@ -7,7 +7,8 @@ ROOT = HERE.parents[2]
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
-from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
+from build import khung, hinh_web; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
+h = hinh_web(h, HERE)   # <!--HINHn--> = "Hình n" trên trang bài web
 for n in sorted({int(x) for x in re.findall(r"<!--FIG(\d+)-->", h)}):
     assert 1 <= n <= len(svgs), n
     h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])

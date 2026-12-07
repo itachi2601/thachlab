@@ -68,7 +68,7 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Tụ điện là gì', '1·4')}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
-<div><b>Cấu tạo:</b> hai ${f(16)} gần nhau, ngăn cách bằng ${f(16)}.</div>
+<div class="kw">Hai ${f(16)} · lớp ${f(16)} · tích và phóng điện</div>
 <div><b>Tác dụng:</b> (động từ) ${f(14)} điện tích; xoay chiều: tích, ${f(12)} liên tục.</div>
 <div><b>Tích điện:</b> nối hai bản với nguồn: bản nối cực + tích ${f(12)}, bản kia ${f(12)}.</div>
 <div><b>Điện tích của tụ:</b> điện tích trên ${f(14)} bản (không cộng).</div>
@@ -85,11 +85,11 @@ ${foot(1)}</section>`;
 const p2 = `<section class="page">
 ${head('ĐIỆN DUNG · ĐO Q THEO U · C DO CẤU TẠO')}
 ${h3(1, 'II.2 · Điện dung', '2·1')}
+<div class="kw">${m('C=')} ${f(12)} · khả năng ${f(22)} · đơn vị ${f(14)}</div>
 <div class="card fig-side" style="${fs(52)};padding:1.2mm 3mm"><div>
-<div>Điện dung đặc trưng cho khả năng ${f(25)} của tụ:</div>
-<div style="margin:.6mm 0;font-size:3.7mm">${m('C=')} ${f(14)} &nbsp;&nbsp; ${m('\\Rightarrow\\ Q=')} ${f(14)}</div>
-<div>Đơn vị: ${f(18)} (F). 1 F là điện dung của tụ tích được ${f(10)} khi đặt vào ${f(10)}.</div>
-<div><b>Tụ xoay:</b> điện dung đổi được khi xoay ${f(18)} (dò đài radio).</div>
+<div class="fx" style="margin:1.6mm 0 .6mm;display:flex;align-items:center;gap:4mm"><div class="ten">Điện dung của tụ</div><div style="font-size:3.7mm">${m('Q=')} ${f(14)}</div></div>
+<div>1 F: tụ tích được ${f(10)} khi đặt vào ${f(10)}.</div>
+<div><b>Tụ xoay:</b> ${m('C')} đổi được khi xoay ${f(16)} (dò đài).</div>
 <div style="margin-top:.6mm"><b>Vỏ ghi</b> “${uF(1000)} – ${V(10)}”: ${f(35)} và ${f(50)}; vượt: tụ bị ${f(16)}.</div></div>
 <table><tr><th>Ước số</th><th>Quy đổi</th></tr>
 <tr><td>1 mF</td><td>${m('10^{-3}')} F</td></tr>
@@ -108,38 +108,41 @@ ${h3(2, 'Thí nghiệm đo: Q theo U của tụ ghi “470 µF – 16 V”', '2�
 <div><b>Rút ra:</b> ${m('Q')} tỉ lệ ${f(16)} với ${m('U')}; tỉ số ${m('Q/U')} gần như ${f(16)}, đó là ${f(8)}.</div></div>
 ${H.doThiQU()}</div>
 ${h3(3, 'II.3 · C do cấu tạo quyết định', '2·3')}
+<div class="kw">${m('S')} lớn · ${m('d')} ${f(10)} · ${eps} ${f(10)} → ${m('C')} lớn</div>
 <div class="card fig-side" style="${fs(46)};padding:1.2mm 3mm"><div>
-<div>${m('C')} chỉ phụ thuộc ${f(30)}, <b>không</b> phụ thuộc ${f(10)} hay ${f(10)}.</div>
-<div style="margin:.6mm 0"><b>Tụ phẳng:</b> ${m('C=\\dfrac{\\varepsilon S}{9\\cdot10^{9}\\cdot4\\pi d}')} &nbsp;(${m('S')}: diện tích phần ${f(14)} của hai bản, đơn vị ${f(8)}; ${m('d')} đổi ra ${f(8)})</div>
+<div>${m('C')} chỉ phụ thuộc ${f(22)}, <b>không</b> phụ thuộc ${f(10)} hay ${f(10)}.</div>
+<div class="fx" style="margin:1.6mm 0 .4mm;display:flex;align-items:center;gap:4mm"><div class="ten">Tụ phẳng</div>${m('C=\\dfrac{\\varepsilon S}{9\\cdot10^{9}\\cdot4\\pi d}')}</div>
+<div>${m('S')}: diện tích phần ${f(14)} của hai bản (${f(8)}); ${m('d')} đổi ra ${f(8)}</div>
 <div>Điện trường giữa hai bản là đều: ${m('E=')} ${f(12)}. Điện môi chịu tối đa ${m('E_{\\max}')} nên ${m('U_{\\max}=')} ${f(14)}</div>
 <div><b>Tấm nhôm:</b> gốc ${nw('≈ 354 pF')}. Tăng ${m('d')} gấp đôi: ≈ ${f(10)} pF; trượt lệch nửa tấm: ≈ ${f(10)} pF; chèn nhựa: ${m('C')} ${f(14)} vài lần.</div>
-<div><b>Rút ra:</b> ${m('S')} lớn, ${m('d')} ${f(10)}, ${eps} ${f(10)} thì ${m('C')} lớn.</div></div>
+</div>
 ${H.tamNhom()}</div>
 ${foot(2)}</section>`;
 
 const p3 = `<section class="page">
 ${head('NĂNG LƯỢNG CỦA TỤ · GHÉP TỤ · BA CÁI BẪY')}
 ${h3(1, 'II.4 · Năng lượng của tụ', '3·1')}
-<div class="card fig-side" style="${fs(44)};padding:1.2mm 3mm"><div>
-<div>Tụ tích điện thì giữa hai bản có ${f(25)}; nó dự trữ năng lượng điện trường.</div>
-<div style="margin:.8mm 0;font-size:3.7mm">${m('W=\\tfrac12')}${f(12)} ${m('=\\tfrac12')}${f(12)} ${m('=')} ${f(14)} <span class="hint">(theo ${m('Q,U')} · ${m('C,U')} · ${m('Q,C')})</span></div>
-<div>Còn nối nguồn (${m('U')} giữ): dùng ${f(16)} · đã ngắt nguồn (${m('Q')} giữ): dùng ${f(16)}</div>
+<div class="card fig-side" style="${fs(38)};padding:1.2mm 3mm"><div>
+<div class="kw">Năng lượng nằm trong ${f(22)} · nhớ ${m('\\tfrac12')}${f(10)}</div>
+<div class="fx" style="margin:1.6mm 0 .6mm;font-size:3.7mm">${m('W=\\tfrac12')}${f(11)} ${m('=\\tfrac12')}${f(11)} ${m('=')} ${f(13)} <span class="hint" style="font-size:var(--fs-sm);display:block;line-height:1.2">(theo ${m('Q,U')} · ${m('C,U')} · ${m('Q,C')})</span></div>
+<div>Còn nối nguồn (${m('U')} giữ): ${f(14)} · đã ngắt (${m('Q')} giữ): ${f(14)}</div>
 <div>Vì sao có ½? Lúc nạp, ${m('U')} tăng dần từ ${f(8)}; ${m('W')} là diện tích ${f(20)} dưới đường ${m('Q')}–${m('U')}.</div>
 <div>Cùng một tụ, nạp ở ${m('U')} gấp đôi thì ${m('W')} gấp ${f(8)} lần.</div>
 <div><b>Ví dụ:</b> tụ flash ${uF(150)} nạp tới ${V(300)}: ${m('W=')} ${f(20)} J.</div></div>
 ${H.tamGiac()}</div>
 ${h3(2, 'II.5 · Ghép tụ', '3·2')}
-<div class="fig-side" style="${fs(42)}"><div><table>
+<div class="fig-side" style="${fs(38)}"><div><div class="kw" style="margin-top:0">Nối tiếp: ${f(10)} chung · Song song: ${f(10)} chung</div><table>
 <tr><th style="width:12mm">Ghép</th><th>Nối tiếp</th><th>Song song</th></tr>
 <tr><td>${m('Q')}</td><td style="height:6mm"></td><td></td></tr>
 <tr><td>${m('U')}</td><td style="height:6mm"></td><td></td></tr>
 <tr><td>${m('C')} bộ</td><td style="height:8mm"></td><td></td></tr>
 <tr><td>So với</td><td>${ck}lớn hơn ${ck}nhỏ hơn tụ nhỏ nhất</td><td>${ck}lớn hơn ${ck}nhỏ hơn tụ lớn nhất</td></tr></table>
-<div style="margin-top:.6mm">Hai tụ nối tiếp: ${m('C=')} ${f(20)} · Công thức ghép chỉ đúng khi các tụ ${f(25)} trước lúc ghép.</div>
+<div style="margin-top:.6mm">Hai tụ nối tiếp: ${m('C=')} ${f(18)} · Công thức ghép chỉ đúng khi các tụ ${f(22)} trước lúc ghép.</div>
 <div><b>Tụ đã tích sẵn:</b> ${uF(2)} đã tích ${uC(20)} nối song song (+ với +) với ${uF(3)} chưa tích. Bảo toàn điện tích: ${m('U=')} ${f(10)} V; ${m('Q_1=')} ${f(10)} µC; ${m('Q_2=')} ${f(10)} µC.</div></div>
 ${H.ghep()}</div>
 ${h3(3, 'III · Ba cái bẫy hay sập', '3·3')}
-<div class="card fig-side" style="${fs(42)};padding:1mm 3mm"><div>
+<div class="bay fig-side" style="${fs(38)}"><div>
+<div class="nhan">Bẫy: ba lỗi hay sập</div>
 <div class="trap">${ck}<span><b>“${m('C=Q/U')} nên tăng ${m('U')} thì ${m('C')} giảm.”</b> Sai: tụ nối 6 V đổi sang 12 V: ${m('C')} ${f(20)}, chỉ ${m('Q')} ${f(20)}.</span></div>
 <div class="trap">${ck}<span><b>“Nối tiếp thì ${m('U')} chia đều.”</b> Sai: ${m('Q')} bằng nhau nên ${m('U_i=Q/C_i')}, tụ ${f(12)} gánh ${m('U')} lớn. ${uF(4)} nối tiếp ${uF(12)}: ${m('C=')} ${f(12)} µF.</span></div>
 <div class="trap">${ck}<span><b>Nối nguồn hay ngắt nguồn?</b> Còn nối: ${f(8)} giữ · đã ngắt: ${f(8)} giữ. Ngắt nguồn, kéo hai bản xa gấp đôi: ${m('C')} ${f(16)}, ${m('U')} ${f(16)}.</span></div></div>
@@ -183,7 +186,7 @@ ${h3(4, 'Thử thách phân tầng', '5·4')}
  + wl(`${m('\\bigstar\\bigstar')} Tụ ${uF(2)} và tụ ${uF(4)}, mỗi tụ chịu tối đa ${V(50)}, ghép nối tiếp. Bộ chịu được tối đa bao nhiêu vôn?`, 3)
  + wl(`${m('\\bigstar\\bigstar\\bigstar')} Tụ phẳng nạp xong rồi ngắt nguồn, kéo hai bản ra xa gấp đôi. Năng lượng tăng hay giảm? Phần chênh đến từ đâu?`, 3))}${H.thuThach()}</div>
 ${h3(5, 'VI · Mang về: điều em dễ quên nhất', '5·5')}
-${box(wl('1.', 2) + wl('2.', 2) + wl('3.', 2))}
+<div class="chot" style="margin:1.4mm 0 0;padding-top:.4mm;padding-bottom:0"><div class="ln"><span class="nhan">Chốt bài</span> &nbsp;<b>1.</b></div>${lines(1)}${wl('2.', 2) + wl('3.', 2)}</div>
 ${foot(5)}</section>`;
 
 const dang = [
