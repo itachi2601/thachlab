@@ -25,6 +25,7 @@
 .f4 svg text[x="260"][y="45"]{display:none}
 .f7 svg text{font-size:20px}
 .hai>.fig.f8{width:36%}
+.hai>.fig.f3{width:62%} .f3 svg text{font-size:16px}
 @media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.f7,.f8,.gian{height:auto;flex:none}}
 </style>
 
@@ -42,13 +43,11 @@
   <div class="top"><span class="so">Vật lí 11 · Bài 23</span><span>6 điểm dừng · 15 phút cuối làm đề</span><span class="tap">Tập bài 23 · tr.13</span></div>
   <div class="giua">
     <h1>Điện trở. Định luật Ohm</h1>
-    <p class="hoi">Hôm nay trả lời được:</p>
     <ul>
-      <li>Định nghĩa <b>điện trở</b> $R=\dfrac{U}{I}$, đơn vị ôm; đổi đúng kΩ, mA.</li>
-      <li>Phát biểu <b>định luật Ohm</b>; đọc <b>đường đặc trưng vôn – ampe</b>.</li>
-      <li>Vì sao kim loại có điện trở; $R$ của kim loại, NTC, PTC phụ thuộc <b>nhiệt độ</b> ra sao.</li>
+      <li>Vì sao bóng đèn hay đứt đúng lúc bật?</li>
+      <li><b>Điện trở</b> $R=\dfrac{U}{I}$ · <b>định luật Ohm</b>.</li>
+      <li>$R$ của kim loại, NTC, PTC theo <b>nhiệt độ</b>.</li>
     </ul>
-    <p>Đoán trước, giơ tay A/B/C/D, rồi mới mở đáp án.</p>
   </div>
   <p class="nho">Mô phỏng: PhET Interactive Simulations, ĐH Colorado Boulder (CC BY 4.0) · Phím → ← sang màn · Enter mở ô kế tiếp</p>
 </section>
@@ -80,10 +79,11 @@
   <div class="hai">
     <div class="fig f2"><!--TAP:dayAB--></div>
     <div class="ben">
-      <p>Cùng $12$ V: dây A cho $2$ A, dây B chỉ $0{,}5$ A. Dây <b class="o">B</b> cản dòng mạnh hơn.</p>
+      <p class="kw">🔑 R bằng U chia I · đơn vị <span class="o">ôm</span> (<span class="o">Ω</span>)</p>
+      <p class="nho">Cùng $12$ V: dây A cho $2$ A, dây B chỉ $0{,}5$ A.</p>
+      <p>Dây <b class="o">B</b> cản dòng mạnh hơn.</p>
       <p>Điện trở đo mức <b class="o">cản trở dòng điện</b> của vật dẫn.</p>
-      <div class="fx">$R=\dfrac{U}{I}$</div>
-      <p>Đơn vị: <b class="o">ôm</b> (kí hiệu <b class="o">Ω</b>)</p>
+      <div class="fx"><p class="ten">Điện trở</p>$R=\dfrac{U}{I}$</div>
     </div>
   </div>
 </section>
@@ -121,7 +121,7 @@
 <section class="man" id="m3a">
   <div class="top"><span class="so">3/6 · Mạch đo</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·1 · Làm</span></div>
   <div class="hai">
-    <div class="fig f3"><!--TAP:machDo--></div>
+    <div class="fig f3"><!--HINH1--></div>
     <div class="ben">
       <p>Ampe kế mắc <b class="o">nối tiếp</b>, vôn kế mắc <b class="o">song song</b> với R.</p>
       <p class="nho">Điện trở 10 Ω (loại ít nóng). Tăng $U$ từ 1,0 V tới 5,0 V, ghi $I$. Sai số: ampe kế $\pm0{,}01$ A, vôn kế $\pm0{,}1$ V.</p>
@@ -149,12 +149,10 @@
 <section class="man" id="m3c">
   <div class="top"><span class="so">3/6 · Đường đặc trưng vôn – ampe</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·1 · hình lưới</span></div>
   <div class="hai">
-    <div class="fig f4 rong"><!--FIG2--></div>
+    <div class="fig f4 rong"><!--HINH2--></div>
     <div class="ben">
-      <p>Đồ thị cường độ dòng điện <b class="o">$I$</b> theo hiệu điện thế <b class="o">$U$</b> của một linh kiện.</p>
-      <p>Điện trở: đường <b class="o">thẳng qua gốc</b>.</p>
+      <p class="kw">🔑 Đồ thị I theo U · <span class="o">thẳng qua gốc</span> · dốc hơn là R <span class="o">nhỏ hơn</span></p>
       <p>Độ dốc $\dfrac{I}{U}=$ <b class="o">$\dfrac{1}{R}$</b></p>
-      <p>Dốc hơn thì $R$ <b class="o">nhỏ hơn</b>.</p>
       <p class="nho">Đường liền 10 Ω dốc gấp đôi đường đứt 20 Ω.</p>
     </div>
   </div>
@@ -181,10 +179,10 @@
 <section class="man" id="m3e">
   <div class="top"><span class="so">3/6 · Định luật Ohm</span><span>phút 7–15</span><span class="tap">tr.14 · ô 14·2</span></div>
   <div class="giua">
-    <p>Cường độ dòng điện qua vật dẫn tỉ lệ <b class="o">thuận</b> với <b class="o">hiệu điện thế hai đầu vật dẫn</b>, tỉ lệ <b class="o">nghịch</b> với <b class="o">điện trở</b> của nó.</p>
-    <div class="fx">$I=\dfrac{U}{R}$</div>
+    <p class="kw">🔑 I tỉ lệ <span class="o">thuận</span> U · tỉ lệ <span class="o">nghịch</span> R</p>
+    <div class="fx"><p class="ten">Định luật Ohm</p>$I=\dfrac{U}{R}$</div>
     <p>"$I$ tỉ lệ thuận $U$" chỉ đúng khi $R$ <b class="o">không đổi</b>.</p>
-    <p class="hoi">Ví dụ: LED cần $20$ mA; điện trở nối tiếp với LED chịu $3$ V. $R=$ ?</p>
+    <p class="nho">Ví dụ: LED cần $20$ mA; điện trở nối tiếp với LED chịu $3$ V. $R=$ ?</p>
     <button class="mo" data-mo="v3">Mở: lời giải</button>
     <div class="an" id="v3" hidden><p>$20$ mA $=0{,}02$ A; $R=\dfrac{3}{0{,}02}=150\ \Omega$</p></div>
   </div>
@@ -197,7 +195,7 @@
     <div class="fig f5"><!--TAP:mangIon--></div>
     <div class="ben">
       <p>Ion <b class="o">dương</b> xếp đều ở <b class="o">nút mạng</b>; electron <b class="o">tự do</b> trôi giữa chúng.</p>
-      <p>Ion rung quanh nút mạng (dao động <b class="o">nhiệt</b>), nóng thì rung mạnh; electron <b class="o">va chạm</b> vào ion, bị cản: đó là điện trở.</p>
+      <p>Ion dao động <b class="o">nhiệt</b>; electron <b class="o">va chạm</b> vào ion, bị cản: đó là điện trở.</p>
       <button class="mo" data-mo="r4">Mở: nóng hơn thì…</button>
       <div class="an" id="r4" hidden><p>rung <b class="o">mạnh hơn</b> → va chạm <b class="o">nhiều hơn</b> → trôi <b class="o">chậm hơn</b> → $I$ <b class="o">nhỏ hơn</b> → $R$ <b class="o">tăng</b></p></div>
     </div>
@@ -237,10 +235,10 @@
 <section class="man" id="m4d">
   <div class="top"><span class="so">4/6 · Điện trở theo nhiệt độ</span><span>phút 15–22</span><span class="tap">tr.15 · ô 15·3</span></div>
   <div class="giua">
-    <div class="fx">$R=R_0\,[1+\alpha\,(t-t_0)]$</div>
-    <p>$R_0$: điện trở ở $t_0$ (thường 20 °C)</p>
-    <p>$\alpha$: hệ số <b class="o">nhiệt điện trở</b> (đơn vị <b class="o">K⁻¹</b>); kim loại có $\alpha$ <b class="o">$\gt$</b> $0$</p>
-    <p>$t-t_0$ (độ tăng nhiệt độ) tính bằng °C hay K đều ra <b class="o">cùng một số</b>.</p>
+    <div class="fx"><p class="ten">Điện trở kim loại theo nhiệt độ</p>$R=R_0\,[1+\alpha\,(t-t_0)]$
+      <ul class="dn"><li><span class="ky">$R_0$</span><span>điện trở ở $t_0$ (thường 20 °C)</span></li></ul></div>
+    <p>$\alpha$: hệ số <b class="o">nhiệt điện trở</b> (<b class="o">K⁻¹</b>); kim loại $\alpha$ <b class="o">$\gt$</b> $0$</p>
+    <p class="nho">$t-t_0$ (độ tăng nhiệt độ) tính bằng °C hay K đều ra <b class="o">cùng một số</b>.</p>
     <p>$\rho$: điện trở suất; $\rho=$ <b class="o">$\rho_0\,[1+\alpha\,(t-t_0)]$</b></p>
   </div>
 </section>
@@ -281,17 +279,18 @@
   <div class="hai">
     <div class="fig f7"><!--TAP:ntcCoc--></div>
     <div class="ben">
-      <p>Điện trở nhiệt: $R$ đổi rất mạnh theo nhiệt độ, dùng làm <b class="o">cảm biến nhiệt</b>.</p>
-      <p>NTC (hệ số <b class="o">âm</b>): nóng thì $R$ <b class="o">giảm mạnh</b>.</p>
-      <p>PTC (hệ số <b class="o">dương</b>): nóng thì $R$ <b class="o">tăng vọt</b>, làm cầu chì tự phục hồi.</p>
+      <p class="kw">🔑 NTC: nóng thì R <span class="o">giảm</span> · PTC: nóng thì R <span class="o">tăng</span></p>
+      <p>Điện trở nhiệt dùng làm <b class="o">cảm biến nhiệt</b>.</p>
+      <p>NTC: hệ số <b class="o">âm</b> · PTC: hệ số <b class="o">dương</b>.</p>
+      <p class="nho">PTC làm cầu chì tự phục hồi.</p>
     </div>
   </div>
 </section>
 
 <section class="man" id="m5c">
   <div class="top"><span class="so">5/6 · Bẫy 1</span><span>phút 22–27</span><span class="tap">tr.16 · ô 16·2 · Bẫy 1</span></div>
-  <div class="giua">
-    <p class="hoi">Điện trở 10 Ω (nhiệt độ ổn định): tăng $U$ từ 2,0 V lên 4,0 V thì</p>
+  <div class="giua" style="gap:.8vh">
+    <div class="bay" style="margin-top:0"><p class="nhan">Bẫy 1: "$U$ tăng thì $R$ tăng"</p><p class="hoi">Điện trở 10 Ω (nhiệt độ ổn định): tăng $U$ từ 2,0 V lên 4,0 V thì</p></div>
     <ol class="opt lo hai-cot">
       <li><b>A.</b> $R$ tăng lên 20 Ω, $I$ giữ nguyên</li>
       <li><b>B.</b> $R$ tăng lên 20 Ω, $I$ tăng gấp đôi</li>
@@ -307,9 +306,9 @@
   <div class="top"><span class="so">5/6 · Bẫy 3</span><span>phút 22–27</span><span class="tap">tr.16 · ô 16·2 · Bẫy 3</span></div>
   <div class="hai">
     <div class="fig f8"><!--TAP:haiDuong--></div>
-    <div class="ben">
-      <p class="hoi">Liền đỏ (1) qua (4,0 V; 0,40 A); đứt xanh (2) qua (4,0 V; 0,20 A):</p>
-      <ol class="opt lo">
+    <div class="ben" style="gap:1vh">
+      <div class="bay" style="margin-top:0"><p class="nhan">Bẫy 3: "Đường dốc hơn là điện trở lớn hơn"</p><p class="hoi">Liền đỏ (1) qua (4,0 V; 0,40 A); đứt xanh (2) qua (4,0 V; 0,20 A):</p></div>
+      <ol class="opt lo hai-cot">
         <li><b>A.</b> $R_1=20$, $R_2=10\ \Omega$</li>
         <li><b>B.</b> $R_1=0{,}1$, $R_2=0{,}05\ \Omega$</li>
         <li><b>C.</b> Chưa đủ dữ liệu</li>
@@ -354,7 +353,7 @@
   <p class="nho" style="text-align:center">thachlab → Quét mã, hoặc gõ số đề 1218 · làm một mình, nộp xong mới cất máy</p>
 </section>
 
-<section class="man" id="m6c">
+<section class="man ve-nha" id="m6c">
   <div class="top"><span class="so">Về nhà theo Tập bài 23</span><span class="tap">chụp lại màn này</span></div>
   <ul>
     <li><b>tr.13</b> ô 13·3 dòng "điều em hiểu sai" (nếu chưa viết xong)</li>

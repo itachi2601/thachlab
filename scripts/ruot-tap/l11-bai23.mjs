@@ -75,9 +75,10 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Điện trở là gì', '1·4')}
 <div class="card fig-side" style="${fs(40)};padding:1.2mm 3mm"><div>
+<div class="kw" style="margin-top:0">R bằng U chia I · đơn vị ${f(14)} (${f(8)})</div>
 <div>Cùng ${V('12')}: dây A cho ${A('2')}, dây B chỉ ${A('0{,}5')}. Dây ${f(8)} cản dòng mạnh hơn.</div>
 <div>Điện trở đo mức ${f(30)} của vật dẫn.</div>
-<div style="margin:1mm 0;min-height:11mm;display:flex;align-items:flex-end;gap:2mm">${m('R=')} <span class="fill" style="min-width:16mm;height:10mm"></span> <span>đơn vị: ${f(14)} (kí hiệu ${f(8)})</span></div>
+<div class="fx" style="margin:2mm 0 .8mm;padding-top:.6mm;padding-bottom:.6mm;display:flex;align-items:flex-end;gap:3mm"><span class="ten" style="align-self:center">Điện trở</span><span>${m('R=')} <span class="fill" style="min-width:16mm;height:10mm"></span></span></div>
 <div>${m('1\\ \\Omega=1')} ${f(12)} · dây A: ${m('R=')} ${f(12)} · dây B: ${m('R=')} ${f(12)}</div>
 <div>${m('1\\ \\mathrm{k}\\Omega=')} ${f(14)} ${m('\\Omega')} · ${m('1\\ \\mathrm{M}\\Omega=')} ${f(14)} ${m('\\Omega')} · ${m('1\\ \\mathrm{mA}=')} ${f(14)} ${m('\\mathrm A')}</div></div>
 ${H.dayAB()}</div>
@@ -96,9 +97,8 @@ ${h3(1, 'II.2 · Thí nghiệm đo: U và I của điện trở 10 Ω', '2·1')}
 <div style="margin-top:.6mm"><b>Rút ra:</b> ${m('U')} gấp đôi thì ${m('I')} ${f(16)}; ${m('I')} ${f(25)} với ${m('U')}.</div></div>
 ${H.machDo()}</div>
 <div class="fig-side" style="${fs(46)}"><div>
-<div><b>Đường đặc trưng vôn – ampe:</b> đồ thị ${f(10)} theo ${f(10)} của một linh kiện.</div>
-<div>Điện trở (nhiệt độ ổn định): đường ${f(30)}.</div>
-<div>Độ dốc ${m('\\dfrac{I}{U}=')} <span class="fill" style="min-width:12mm;height:9mm"></span> &nbsp;⇒ đường dốc hơn thì ${m('R')} ${f(14)}.</div>
+<div class="kw" style="margin-top:0">Đồ thị ${m('I')} theo ${m('U')} · ${f(22)} · dốc hơn là R ${f(12)}</div>
+<div><b>Đường đặc trưng vôn – ampe</b>: độ dốc ${m('\\dfrac{I}{U}=')} <span class="fill" style="min-width:12mm;height:9mm"></span></div>
 <div style="margin-top:.3mm"><b>Sai số:</b> sai số tương đối của ${m('R')} ≈ ${m('\\dfrac{\\Delta U}{U}+\\dfrac{\\Delta I}{I}')}</div>
 <div>Hàng 1,0 V: ${o(14)} % &nbsp;· hàng 5,0 V: ${o(14)} %</div>
 <div>Tính ${m('R')} từ một hàng thì chọn hàng ${f(12)} V, vì ${f(30)}</div>
@@ -106,8 +106,9 @@ ${H.machDo()}</div>
 ${H.luoiR()}</div>
 ${h3(2, 'II.3 · Định luật Ohm', '2·2')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw" style="margin-top:0">I tỉ lệ ${f(14)} U · tỉ lệ ${f(14)} R</div>
 <div>Cường độ dòng điện qua vật dẫn tỉ lệ ${f(16)} với ${f(30)}, tỉ lệ ${f(16)} với ${f(25)}.</div>
-<div style="margin:.4mm 0;min-height:11mm;display:flex;align-items:flex-end;gap:2mm">${m('I=')} <span class="fill" style="min-width:16mm;height:10mm"></span> <span>&nbsp;“${m('I')} tỉ lệ thuận ${m('U')}” chỉ đúng khi ${m('R')} ${f(22)}</span></div>
+<div class="fx" style="margin:2mm 0 .8mm;padding-top:.6mm;padding-bottom:.6mm;display:flex;align-items:flex-end;gap:3mm"><span class="ten" style="align-self:center">Định luật Ohm</span><span>${m('I=')} <span class="fill" style="min-width:16mm;height:10mm"></span></span> <span>&nbsp;“${m('I')} tỉ lệ thuận ${m('U')}” chỉ đúng khi ${m('R')} ${f(22)}</span></div>
 <div><b>Ví dụ:</b> LED cần ${mA('20')}; hai đầu điện trở nối tiếp với LED là ${V('3')}. ${m('R=')} ${o(26)}</div>
 </div>
 ${h3(3, 'Nhắc lại từ lớp 9', '2·3')}
@@ -136,7 +137,7 @@ ${h3(2, 'II.5 · Thí nghiệm đo: bóng đèn 6 V – 3 W', '3·2')}
 ${H.luoiDen()}</div>
 ${h3(3, 'Công thức điện trở kim loại theo nhiệt độ', '3·3')}
 <div class="card" style="padding:1.2mm 3mm">
-<div style="margin:.4mm 0 1mm;min-height:10mm;display:flex;align-items:flex-end;gap:2mm">${m('R=')} <span class="fill" style="min-width:42mm;height:9mm"></span> <span>${R0}: điện trở ở ${t0} (thường 20 °C)</span></div>
+<div class="fx" style="margin:2mm 0 .8mm;padding-top:.6mm;padding-bottom:.6mm;display:flex;align-items:flex-end;gap:2mm">${m('R=')} <span class="fill" style="min-width:42mm;height:9mm"></span> <span>${R0}: điện trở ở ${t0} (thường 20 °C)</span></div>
 <div>${al}: hệ số ${f(30)} (đơn vị ${f(10)}); kim loại có ${nw(`${al} ${f(8)} 0`)}</div>
 <div>Tra cứu (gần đúng, cho sẵn): đồng ${aCu} · vonfram ${aW}</div>
 <div>${m('t-t_0')} tính bằng °C hay K đều ra ${f(20)}. Điện trở suất cũng vậy: ${m('\\rho=')} ${f(34)}</div>
@@ -152,13 +153,15 @@ const p4 = `<section class="page">
 ${head('ĐIỆN TRỞ NHIỆT · BA CÁI BẪY · TRẢ BÀI')}
 ${h3(1, 'II.6 · Điện trở nhiệt NTC và PTC', '4·1')}
 <div class="card fig-side" style="${fs(34)};padding:1.2mm 3mm"><div>
+<div class="kw" style="margin-top:0">NTC: nóng thì R ${f(16)} · PTC: nóng thì R ${f(16)}</div>
 <div>Điện trở nhiệt: ${m('R')} đổi rất mạnh theo nhiệt độ, dùng làm ${f(22)}. <b>Đo:</b> NTC ${kOm('10')} trong nước ấm.</div>
 <table class="tbl-ct bng" style="margin-top:.6mm"><tr><th>${m('t')} (°C)</th><th>25</th><th>35</th><th>45</th><th>55</th></tr>
 <tr><td>${m('R')} (kΩ)</td><td>10,0</td><td>6,5</td><td>4,3</td><td>3,0</td></tr></table>
-<div style="margin-top:.6mm">NTC (hệ số ${f(10)}): nóng thì ${m('R')} ${f(22)}.</div><div>PTC (hệ số ${f(10)}): nóng thì ${m('R')} ${f(22)}, làm cầu chì tự phục hồi.</div></div>
+<div>NTC: hệ số ${f(10)} · PTC: hệ số ${f(10)}, làm cầu chì tự phục hồi.</div></div>
 ${H.ntcCoc()}</div>
 ${h3(2, 'III · Ba cái bẫy hay sập', '4·2')}
-<div class="card fig-side" style="${fs(38)};padding:1mm 3mm"><div>
+<div class="bay fig-side" style="${fs(38)};padding:1mm 7mm 1mm 3mm;margin-top:2.6mm"><div>
+<div class="nhan">Bẫy: ba cái bẫy hay sập</div>
 <div class="trap">${ck}<span><b>“${m('U')} tăng thì ${m('R')} tăng, vì ${m('R=U/I')}.”</b> Điện trở 10 Ω (nhiệt độ ổn định) từ ${V('2{,}0')} lên ${V('4{,}0')}: ${m('R')} = ${o(10)} Ω, ${m('I')} từ ${o(12)} A lên ${o(12)} A.</span></div>
 <div class="trap">${ck}<span><b>“Cái gì nóng lên cũng tăng điện trở.”</b> Sai với ${f(12)}: pin sạc nóng từ 25 °C lên 45 °C thì NTC ${kOm('10')} còn khoảng ${o(10)} kΩ.</span></div>
 <div class="trap">${ck}<span><b>“Đường dốc hơn là điện trở lớn hơn.”</b> Đồ thị ${m('I')} theo ${m('U')}: độ dốc ${o(8)}; đồ thị ${m('U')} theo ${m('I')}: độ dốc ${o(8)}. Hình bên: ${m('R_1=')} ${o(10)} Ω, ${m('R_2=')} ${o(10)} Ω.</span></div></div>
