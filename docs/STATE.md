@@ -9,6 +9,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - Nền SÁNG mặc định (11/10): token `app/globals.css`, `docs/MAU-NEN-SANG.md`.
 
 ## Migration — ĐANG CHỜ (nguồn đúng: `bash scripts/run-migrations.sh --list` + `scripts/logs/`; sau migration chạy `node scripts/gen-database-doc.mjs`)
+- **Thi thăng hạng khối 9 (7/12)**: `20261207200000_rank_thi_thang_hang_khoi_9` mở bài thi thích ứng cho mùa 29 (lớp 15+19, kho 595 câu). Bước B chờ làm: pool riêng lớp HSG 19 (từ mức TB, câu luyện tập HSG, thêm câu Khó cho Cao Thủ/Thách Đấu).
 - Bàn giao buổi trợ giảng (2/12): đã chạy + deploy; chưa xem bằng tài khoản đăng nhập (chi tiết STATE-archive 7/12).
 - **Câu chùm kiểu đề Bộ (3/12)**: migration đã chạy + giao diện đã deploy 3/12; chưa có đề chùm thật trên DB, chưa thử với HS thật. Thử: `/dev/cau-chum` (máy dev).
 - **Trang giảng viên Ca thực hành `/giang-vien` (30/11)**: điểm danh · máy · cuối ca (`attendance_machine_scores.equipment_status`) · chấm rubric dùng chung (`practicum_rubrics/_sc… (đủ: STATE-archive 7/12)
