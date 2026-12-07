@@ -1,0 +1,377 @@
+[
+ {
+  "id": 1540688,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11"
+  ],
+  "ly_do": "\"5cos\" trong công thức, câu dẫn lỗi \"(u, tính bằng mm\" và thừa \"phát biểu nào đúng, sai\"; đơn vị trong lời giải nằm trong công thức; khoá đúng.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng cơ truyền dọc theo trục Ox. Phương trình dao động của phần tử tại một điểm trên phương truyền sóng là $u = 5\\cos(10\\pi t - \\pi x)$, trong đó $u$ tính bằng mm, $x$ tính bằng m, $t$ tính bằng s.</p>",
+   "statements": [
+    {
+     "text": "Biên độ của sóng là 10 mm.",
+     "answer": false
+    },
+    {
+     "text": "Chu kì sóng là $T = 0{,}2$ s.",
+     "answer": true
+    },
+    {
+     "text": "Bước sóng là 2 m.",
+     "answer": true
+    },
+    {
+     "text": "Tại điểm M có toạ độ 5 m, ở thời điểm $t = 1$ s, li độ của M là 5 mm.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">So sánh với $u = A\\cos\\left(\\omega t - \\dfrac{2\\pi x}{\\lambda}\\right)$: $A = 5$ mm, $\\omega = 10\\pi$ rad/s, $\\dfrac{2\\pi}{\\lambda} = \\pi$ rad/m.</p><p class=\"text-base leading-relaxed my-2\">a) Biên độ $A = 5$ mm, không phải 10 mm. Sai.</p><p class=\"text-base leading-relaxed my-2\">b) $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{10\\pi} = 0{,}2$ s. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) $\\lambda = \\dfrac{2\\pi}{\\pi} = 2$ m. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) $u = 5\\cos(10\\pi\\cdot 1 - \\pi\\cdot 5) = 5\\cos 5\\pi = -5$ mm, không phải 5 mm. Sai.</p>"
+  }
+ },
+ {
+  "id": 1540874,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "λ và \"12π/5 rad\" viết chữ trơn, lời giải thừa dòng \"Kết luận\", không có \"Sai vì\"; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ A đến M với bước sóng $\\lambda = 5$ cm, M cách A một đoạn 6 cm. Dao động tại M</p>",
+   "options": [
+    "chậm pha hơn dao động tại A một góc $\\dfrac{12\\pi}{5}$ rad.",
+    "sớm pha hơn dao động tại A một góc $\\dfrac{12\\pi}{5}$ rad.",
+    "cùng pha với dao động tại A.",
+    "ngược pha với dao động tại A."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền từ A đến M nên dao động tại M trễ pha hơn A một lượng $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ với $d = AM = 6$ cm.</p><p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi\\cdot 6}{5} = \\dfrac{12\\pi}{5}$ rad.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B lấy sai chiều (M nhận sóng sau A nên trễ pha); $\\dfrac{12\\pi}{5}$ không phải bội của $2\\pi$ nên không cùng pha, cũng không bằng một số lẻ lần $\\pi$ nên không ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Lấy sai chiều lệch pha: M nhận sóng sau A nên phải trễ pha.",
+    "C": "Không đúng: $\\dfrac{12\\pi}{5}$ không phải bội của $2\\pi$.",
+    "D": "Không đúng: $\\dfrac{12\\pi}{5}$ không bằng một số lẻ lần $\\pi$."
+   }
+  }
+ },
+ {
+  "id": 1540891,
+  "ket_luan": "hoi_thay",
+  "tieu_chi": [
+   "B9",
+   "B10"
+  ],
+  "ly_do": "Gọi là sóng âm nhưng biên độ 5 cm và tốc độ 40 m/s phi thực tế; ý a ghi \"vận tốc 9,83 cm/s\" là Đúng trong khi vận tốc tính ra −9,83 cm/s (chỉ tốc độ mới là 9,83)."
+ },
+ {
+  "id": 1542723,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1227140"
+ },
+ {
+  "id": 1542725,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ ghi \"Bài nêu…\", không có \"Sai vì\"/\"Chọn\"; ghi chú nhiễu trống.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm cách nhau $d$ trên cùng phương truyền sóng: sóng đi thêm $d$ mất thời gian $\\dfrac{d}{v}$, ứng với độ lệch pha $\\omega\\dfrac{d}{v} = \\dfrac{2\\pi d}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: B thiếu thừa số 2; C đảo vị trí $d$ và $\\lambda$ (độ lệch pha phải tăng khi $d$ tăng); D nhân $d$ với $\\lambda$, biểu thức không còn là một góc.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Quên thừa số 2 trong độ lệch pha.",
+    "C": "Đảo vị trí $d$ và $\\lambda$ trong phân số.",
+    "D": "Nhân $d$ với $\\lambda$ thay vì chia, biểu thức không còn là góc."
+   }
+  }
+ },
+ {
+  "id": 1542726,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ ghi \"Bài nêu…\", không có \"Sai vì\"/\"Chọn\"; ghi chú nhiễu trống.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm cùng pha khi $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = 2k\\pi$.</p><p class=\"text-base leading-relaxed my-2\">$\\Rightarrow d = k\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $d = (k + 0{,}5)\\lambda$ là điều kiện ngược pha; $d = (2k+1)\\dfrac{\\lambda}{4}$ là điều kiện vuông pha; $d = k\\dfrac{\\lambda}{2}$ gồm cả các khoảng cách ngược pha (khi $k$ lẻ).</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm điều kiện ngược pha với cùng pha.",
+    "C": "Nhầm điều kiện vuông pha với cùng pha.",
+    "D": "Không đúng: với $k$ lẻ, $d = k\\dfrac{\\lambda}{2}$ cho hai điểm ngược pha."
+   }
+  }
+ },
+ {
+  "id": 1542727,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng, không có \"Sai vì\"/\"Chọn\"; ghi chú nhiễu trống.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Hai điểm ngược pha khi $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = (2k+1)\\pi$, tức $d = (k + 0{,}5)\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Khoảng cách gần nhất ứng với $k = 0$: $d_{\\min} = \\dfrac{\\lambda}{2}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\lambda$ và $2\\lambda$ là khoảng cách giữa hai điểm cùng pha; $\\dfrac{\\lambda}{4}$ ứng với hai điểm vuông pha.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>",
+   "distractorNotes": {
+    "A": "Nhầm với khoảng cách gần nhất giữa hai điểm cùng pha.",
+    "C": "Nhầm với khoảng cách gần nhất giữa hai điểm vuông pha.",
+    "D": "Không đúng: $2\\lambda$ là khoảng cách giữa hai điểm cùng pha."
+   }
+  }
+ },
+ {
+  "id": 1542728,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Câu dẫn chưa nêu λ, các ý viết dạng \"Cùng pha: …\" cụt; lời giải chỉ ghi \"Bài nêu…\", không xét từng ý.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Xét hai điểm M, N cách nhau $d$ trên cùng một phương truyền sóng có bước sóng $\\lambda$.</p>",
+   "statements": [
+    {
+     "text": "Hai điểm cùng pha gần nhau nhất cách nhau $\\lambda$.",
+     "answer": true
+    },
+    {
+     "text": "Hai điểm ngược pha khi độ lệch pha $\\Delta\\varphi = (2k+1)\\pi$ ($k$ nguyên).",
+     "answer": true
+    },
+    {
+     "text": "Hai điểm vuông pha gần nhau nhất cách nhau $\\dfrac{\\lambda}{2}$.",
+     "answer": false
+    },
+    {
+     "text": "Hai điểm cùng pha khi $d = (k + 0{,}5)\\lambda$.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch pha giữa M và N: $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">a) Cùng pha khi $\\Delta\\varphi = 2k\\pi$, tức $d = k\\lambda$; gần nhất ($k = 1$) là $\\lambda$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Ngược pha khi $\\Delta\\varphi = (2k+1)\\pi$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Vuông pha khi $d = (2k+1)\\dfrac{\\lambda}{4}$, gần nhất là $\\dfrac{\\lambda}{4}$; khoảng cách $\\dfrac{\\lambda}{2}$ cho hai điểm ngược pha. Sai.</p><p class=\"text-base leading-relaxed my-2\">d) $d = (k + 0{,}5)\\lambda$ là điều kiện ngược pha, không phải cùng pha. Sai.</p>"
+  }
+ },
+ {
+  "id": 1542729,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "\"v=λ/T\" viết phân số gạch chéo, lời giải chỉ ghi \"Bài nêu…\", không xét từng ý.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Một sóng có phương trình $u = A\\cos(\\omega t - kx)$, với $T$ là chu kì và $\\lambda$ là bước sóng.</p>",
+   "statements": [
+    {
+     "text": "$\\omega=\\dfrac{2\\pi}{T}$.",
+     "answer": true
+    },
+    {
+     "text": "$k=\\dfrac{2\\pi}{\\lambda}$ là hệ số đứng trước $x$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng tính bằng $v = \\dfrac{\\lambda}{T}$.",
+     "answer": true
+    },
+    {
+     "text": "Tốc độ truyền sóng bằng tốc độ dao động của từng phần tử.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Tần số góc $\\omega = \\dfrac{2\\pi}{T}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) Hệ số đứng trước $x$ là số sóng $k = \\dfrac{2\\pi}{\\lambda}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">c) Trong một chu kì sóng truyền được một bước sóng nên $v = \\dfrac{\\lambda}{T}$. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Tốc độ truyền sóng là tốc độ lan truyền dao động, không đổi trong môi trường; tốc độ dao động của phần tử biến thiên từ 0 đến $\\omega A$. Sai.</p>"
+  }
+ },
+ {
+  "id": 1542730,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1543057"
+ },
+ {
+  "id": 1542732,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1238961"
+ },
+ {
+  "id": 1542792,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1542726"
+ },
+ {
+  "id": 1542794,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1542728"
+ },
+ {
+  "id": 1542804,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng kèm \"(Dạng 3)\", không có \"Sai vì\"; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên cùng một phương truyền sóng cách nhau $d = \\dfrac{\\lambda}{4}$ ($\\lambda$ là bước sóng). Độ lệch pha dao động của hai điểm này là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = \\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac{\\lambda}{4} = \\dfrac{\\pi}{2}$: hai điểm vuông pha.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $\\pi$ ứng với $d = \\dfrac{\\lambda}{2}$; $\\dfrac{\\pi}{4}$ là quên thừa số 2 (tính $\\dfrac{\\pi d}{\\lambda}$); $2\\pi$ ứng với $d = \\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm $\\dfrac{\\lambda}{4}$ với $\\dfrac{\\lambda}{2}$ (khoảng cách hai điểm ngược pha).",
+    "C": "Quên thừa số 2: tính $\\dfrac{\\pi d}{\\lambda}$.",
+    "D": "Nhầm với khoảng cách một bước sóng."
+   }
+  }
+ },
+ {
+  "id": 1543055,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1227140"
+ },
+ {
+  "id": 1543057,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng, không có \"Sai vì\"/\"Chọn\"; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Hai điểm trên cùng một phương truyền sóng cách nhau $d = \\dfrac{\\lambda}{2}$ ($\\lambda$ là bước sóng). Độ lệch pha dao động của hai điểm này là</p>",
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda} = \\dfrac{2\\pi}{\\lambda}\\cdot\\dfrac{\\lambda}{2} = \\pi$: hai điểm ngược pha.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $2\\pi$ và 0 ứng với hai điểm cùng pha; $\\dfrac{\\pi}{2}$ ứng với $d = \\dfrac{\\lambda}{4}$.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>",
+   "distractorNotes": {
+    "B": "Nhầm với hai điểm cách nhau một bước sóng.",
+    "C": "Quên thừa số 2 ($\\dfrac{\\pi d}{\\lambda}$), hoặc nhầm với $d = \\dfrac{\\lambda}{4}$.",
+    "D": "Không đúng: chỉ hai điểm cách nhau số nguyên lần $\\lambda$ mới cùng pha."
+   }
+  }
+ },
+ {
+  "id": 1543058,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B11",
+   "B12"
+  ],
+  "ly_do": "Phương án viết hoa giữa câu (\"Chu kì $T$\"), lời giải không có \"Sai vì\"/\"Chọn\"; ghi chú nhiễu trống.",
+  "moi": {
+   "question": "<p class=\"text-base leading-relaxed my-2\">Trên đồ thị li độ theo toạ độ ($u$–$x$) của một sóng tại một thời điểm, khoảng cách giữa hai đỉnh liên tiếp bằng</p>",
+   "options": [
+    "một chu kì $T$.",
+    "biên độ $A$.",
+    "tần số $f$.",
+    "một bước sóng $\\lambda$."
+   ],
+   "answer": 3,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $u$–$x$ là hình dạng sóng tại một thời điểm; hai đỉnh liên tiếp là hai điểm cùng pha gần nhau nhất, cách nhau một bước sóng $\\lambda$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: chu kì $T$ là khoảng giữa hai đỉnh liên tiếp trên đồ thị $u$–$t$; biên độ $A$ đọc trên trục tung; tần số $f$ không phải một độ dài.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>",
+   "distractorNotes": {
+    "A": "Lẫn đồ thị $u$–$x$ với đồ thị $u$–$t$.",
+    "B": "Lẫn khoảng cách theo trục hoành với độ cao đỉnh trên trục tung.",
+    "C": "Không đúng: tần số không phải một khoảng cách."
+   }
+  }
+ },
+ {
+  "id": 1543062,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1542728"
+ },
+ {
+  "id": 1543066,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B5"
+  ],
+  "ly_do": "Chỉ hỏi phép chia 9 : 3, không kiểm tra kiến thức sóng; ý cùng pha khi $d = k\\lambda$ đã có ở #1542726."
+ },
+ {
+  "id": 1550931,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải chỉ nêu quy tắc, không có \"Sai vì\"/\"Chọn\"; khoá và ghi chú nhiễu đúng.",
+  "moi": {
+   "options": [
+    "đi lên.",
+    "đi xuống.",
+    "đứng yên tại chỗ.",
+    "chạy sang phải cùng đỉnh sóng."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Sóng truyền sang phải: mỗi phần tử lặp lại trạng thái của phần tử ngay bên trái nó.</p><p class=\"text-base leading-relaxed my-2\">P nằm ở sườn bên phải của đỉnh, phần tử bên trái P cao hơn P nên ngay sau đó P đi lên.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đi xuống là trạng thái của điểm ở sườn bên trái đỉnh; mọi phần tử có sóng truyền qua đều dao động nên P không đứng yên; phần tử chỉ dao động tại chỗ, không chạy theo đỉnh sóng.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1550935,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1227140"
+ },
+ {
+  "id": 1550937,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải một dòng, không có \"Sai vì\"/\"Chọn\"; khoá và ghi chú nhiễu đúng.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">$\\omega\\dfrac{d}{v} = \\dfrac{2\\pi}{T}\\cdot\\dfrac{dT}{\\lambda} = \\dfrac{2\\pi d}{\\lambda}$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: A lật ngược phân số khi thay $v = \\dfrac{\\lambda}{T}$; B đánh rơi thừa số 2 của $\\omega$; C mới là số bước sóng $\\dfrac{d}{\\lambda}$, chưa nhân $2\\pi$.</p><p class=\"text-base leading-relaxed my-2\">Chọn D.</p>"
+  }
+ },
+ {
+  "id": 1550938,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải không có \"Sai vì\"/\"Chọn\", thừa lời khuyên \"Luôn đọc nhãn trục\"; khoá đúng.",
+  "moi": {
+   "options": [
+    "một chu kì $T$.",
+    "một bước sóng $\\lambda$.",
+    "nửa chu kì $\\dfrac{T}{2}$.",
+    "nửa bước sóng $\\dfrac{\\lambda}{2}$."
+   ],
+   "answer": 0,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Đồ thị $u$–$t$ mô tả dao động của một phần tử theo thời gian; hai đỉnh liên tiếp cách nhau một chu kì $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: bước sóng và nửa bước sóng chỉ đọc được trên đồ thị $u$–$x$; giữa hai đỉnh liên tiếp là một dao động toàn phần, không phải nửa chu kì.</p><p class=\"text-base leading-relaxed my-2\">Chọn A.</p>"
+  }
+ },
+ {
+  "id": 1550943,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Ghi chú nhiễu có cả ý đúng a, c; lời giải hai câu, không xét từng ý.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) $d = \\lambda$ thì $\\Delta\\varphi = 2\\pi$: M cùng pha với O. Đúng.</p><p class=\"text-base leading-relaxed my-2\">b) $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tỉ lệ thuận với $d$, không phải tỉ lệ nghịch. Sai.</p><p class=\"text-base leading-relaxed my-2\">c) $d = \\dfrac{\\lambda}{4}$ thì $\\Delta\\varphi = \\dfrac{\\pi}{2}$: M vuông pha với O. Đúng.</p><p class=\"text-base leading-relaxed my-2\">d) Sóng cần thời gian $\\dfrac{d}{v}$ mới truyền tới M; trước đó M đứng yên. Sai.</p>",
+   "distractorNotes": {
+    "1": "Đảo tỉ lệ; $\\Delta\\varphi = \\dfrac{2\\pi d}{\\lambda}$ tăng theo $d$, càng xa nguồn càng trễ pha.",
+    "3": "Quên sóng cần thời gian $\\dfrac{d}{v}$ mới tới M; trước lúc đó M còn đứng yên."
+   }
+  }
+ },
+ {
+  "id": 1552567,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550943"
+ }
+]
