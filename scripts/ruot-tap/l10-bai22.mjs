@@ -43,6 +43,7 @@ const Ft = m('F');
 const F = (s = '') => m(`F${s ? `_${s}` : ''}`), F1 = F('1'), F2 = F('2'), F3 = F('3'), Fv = m('F_{\\text{vẽ}}'), al = m('\\alpha');
 const dl = m('\\delta'), Dl = m('\\Delta');
 const N = (s) => nw(m(`${s}\\ \\mathrm N`)), deg = (s) => nw(m(`${s}^\\circ`)), cm = (s) => nw(m(`${s}\\ \\mathrm{cm}`));
+const FXS = 'margin:2.2mm 0 .5mm;padding:.9mm 7mm .7mm 3mm';   // khung .fx gọn để trang không tràn
 const cs = nw(`${m('\\Delta F=0{,}1\\ \\mathrm N')} mỗi lực kế · tỉ lệ xích ${cm('1')} ứng ${N('0{,}5')}`);
 
 const ttCss = '<style>.yo{display:flex;justify-content:space-between;align-items:flex-end;gap:2mm;line-height:1.35}.yo .oo{flex:none;display:flex;gap:3mm}.yo .fill{height:3.4mm}.tt:has(.nhap-t) .hd>span+span{display:none}</style>';
@@ -71,7 +72,7 @@ ${h3(3, 'Học xong, em sửa lại', '1·3')}
 ${h3(4, `II.1 · Nhắc lại: hợp lực của hai lực đồng quy`, '1·4')}
 <div class="card fig-side" style="${fs(48)};padding:1.2mm 3mm"><div>
 <div>Hai lực ${F1}, ${F2} chung gốc O, hợp góc ${al}. Quy tắc hình bình hành: ${Ft} là đường ${f(18)} qua O.</div>
-<div style="margin-top:.6mm">${m('F=')} ${nw(`${m('\\sqrt{\\ \\ }')} <span class="fill" style="min-width:38mm;height:9mm"></span>`)}</div>
+<div class="fx" style="${FXS}">${m('F=')} ${nw(`${m('\\sqrt{\\ \\ }')} <span class="fill" style="min-width:38mm;height:9mm"></span>`)}</div>
 <div class="hint" style="margin:.3mm 0">Đơn vị: ${m('F_1,F_2,F')}: N · ${al}: độ · ${cs}</div>
 <div style="margin-top:.6mm">${nw(`${m('\\alpha=0^\\circ:\\ F=')} ${f(20)}`)} &nbsp;${nw(`${m('\\alpha=90^\\circ:\\ F=')} ${f(20)}`)}</div>
 <div style="margin-top:.6mm">${nw(`${m('\\alpha=180^\\circ:\\ F=')} ${f(20)}`)}</div></div>
@@ -89,6 +90,7 @@ ${bangDc(['Giá đỡ, bảng giấy', `Ba lực kế ${N('5')}`, 'Dây mảnh, 
 </div>${H.boTri()}</div>
 ${h3(2, 'Vì sao lực kế 3 đo được lực tổng hợp?', '2·2')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw">Hai lực đồng quy · hình bình hành · lực cân bằng đo trực tiếp</div>
 <div>Nút O đứng yên nên hợp lực lên O bằng ${f(10)}. Vậy ${m('\\vec F+\\vec F_3=')} ${f(10)}.</div>
 <div style="margin-top:.6mm">${F3} so với ${Ft}: cùng ${f(18)}, cùng ${f(18)}, ${f(18)} chiều.</div>
 <div style="margin-top:.6mm">${Fv}: ${f(22)} từ hình bình hành; ${F3}: số chỉ lực kế ${f(8)}.</div></div>
@@ -103,21 +105,22 @@ ${foot(2)}</section>`;
 const p3 = `<section class="page">
 ${head('CÁC BƯỚC ĐO · HAI CÁI BẪY SỐ LIỆU')}
 ${h3(1, 'II.2 · Các bước đo', '3·1')}
-<div class="card" style="padding:1.2mm 3mm">
-<div class="trap"><b>1.</b><span>Chỉnh số ${f(8)} từng lực kế ở đúng tư thế dùng. Buộc ba dây vào nút O, chờ O ${f(22)}.</span></div>
+<div class="card" style="padding:.8mm 3mm">
+<div class="kw">Chấm phương · đọc ${Ft} · đo ${al} · vẽ hình bình hành</div>
+<div class="trap"><b>1.</b><span>Chỉnh số ${f(8)} từng lực kế ở đúng tư thế dùng. Buộc ba dây vào nút O, chờ O ${f(18)}.</span></div>
 <div class="trap"><b>2.</b><span>Chấm hai điểm trên mỗi dây để đánh dấu phương; đọc ${F1}, ${F2}, ${F3} (ghi bảng tr. ${4 + OFF}).</span></div>
 <div class="trap"><b>3.</b><span>Lấy giấy ra, nối các chấm qua O, đo góc ${al} giữa hai dây. Làm ${f(14)} lần, đổi vị trí hai chốt hoặc đổi vật.</span></div>
 <div class="trap"><b>4.</b><span>Vẽ hình bình hành (tr. ${5 + OFF}), đo đường chéo, tính ${Fv}; so với ${F3}.</span></div>
 <div style="margin-top:.6mm"><b>Vì sao</b> phải đợi O đứng yên rồi mới đọc số?</div>${lines(1)}</div>
 ${h3(2, 'III · Bẫy 1: số 0 của lực kế', '3·2')}
-<div class="fig-side" style="${fs(44)}"><div>
-<table><tr><th>Tình huống</th><th style="width:50mm">Em làm</th></tr>
-<tr><td style="height:9mm">Treo thẳng đứng</td><td></td></tr>
-<tr><td style="height:9mm">Kéo nghiêng hoặc nằm ngang</td><td></td></tr>
-<tr><td style="height:9mm">Chưa móc gì, kim chỉ ${N('0{,}3')}</td><td></td></tr></table>
+<div class="fig-side bay" style="${fs(36)};padding:.8mm 3mm .8mm 2mm;margin:2.4mm 0 0"><div>
+<table><tr><th>Tình huống</th><th style="width:44mm">Em làm</th></tr>
+<tr><td style="height:7.5mm">Treo thẳng đứng</td><td></td></tr>
+<tr><td style="height:7.5mm">Kéo nghiêng hoặc nằm ngang</td><td></td></tr>
+<tr><td style="height:7.5mm">Chưa móc gì, kim chỉ ${N('0{,}3')}</td><td></td></tr></table>
 <div style="margin-top:1mm;line-height:1.35">Lực kế 1 và 2 chưa chỉnh số 0, mỗi cái chỉ ${N('+0{,}1')} khi chưa móc gì. Hình bình hành vẽ từ số đọc: ${Ft} vẽ ${ck}lớn hơn ${ck}nhỏ hơn ${ck}bằng ${Ft} thật.</div></div>${H.soKhong()}</div>
 ${h3(3, `III · Bẫy 2: góc ${al} ở nút O`, '3·3')}
-<div class="fig-side" style="${fs(52)}"><div>
+<div class="fig-side bay" style="${fs(46)};padding:.8mm 3mm .8mm 2mm;margin:2.4mm 0 0"><div>
 <div>Cho ${nw(m('F_1=2{,}0\\ \\mathrm N'))}, ${nw(m('F_2=3{,}0\\ \\mathrm N'))}, ${nw(m('\\alpha=120^\\circ'))} (đo ở nút O giữa hai dây).</div>
 <div style="margin-top:.8mm">Công thức dùng ${m('\\alpha')} = ${f(12)}°: ${nw(`${m('F=')} ${f(26)} N`)}</div>
 <div style="margin-top:.8mm">Vẽ nối đuôi: góc ở đỉnh (dấu ?) là ${f(14)}°. Khi dùng công thức vẫn thay góc ${f(8)}.</div></div>${H.gocAlpha()}</div>
@@ -126,20 +129,21 @@ ${foot(3)}</section>`;
 
 const bangDo = `<table class="tbl-ct" style="text-align:center">
 <tr><th style="width:11mm">Lần</th><th>${F1} (N)</th><th>${F2} (N)</th><th>${al} (độ)</th><th>${F3} đọc (N)</th><th>Số 0 lệch (N)</th><th>${F3} đúng (N)</th></tr>
-${[1, 2, 3].map((i) => `<tr><td style="height:9mm"><b>${i}</b></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>`).join('')}</table>`;
+${[1, 2, 3].map((i) => `<tr><td style="height:8.2mm"><b>${i}</b></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>`).join('')}</table>`;
 const bangVe = `<table class="tbl-ct" style="text-align:center">
 <tr><th style="width:11mm">Lần</th><th>Cạnh ${F1} (cm)</th><th>Cạnh ${F2} (cm)</th><th>Chéo (cm)</th><th>${Fv} (N)</th><th>${dl} (N)</th><th>${dl} ${m('\\le')} ${Dl}?</th></tr>
-${[1, 2, 3].map((i) => `<tr><td style="height:9mm"><b>${i}</b></td><td></td><td></td><td></td><td></td><td></td><td>${ck}</td></tr>`).join('')}</table>`;
+${[1, 2, 3].map((i) => `<tr><td style="height:8.2mm"><b>${i}</b></td><td></td><td></td><td></td><td></td><td></td><td>${ck}</td></tr>`).join('')}</table>`;
 const p4 = `<section class="page">
 ${head('BẢNG SỐ LIỆU · SAI SỐ')}
 ${h3(1, 'II.3 · Số liệu đo của nhóm em', '4·1')}
 ${bangDo}
 <div class="hint" style="margin:.8mm 0">Số 0 lệch: số chỉ khi chưa móc gì (không lệch thì ghi 0). ${F3} đúng = ${F3} đọc − số 0 lệch.</div>
 ${h3(2, 'II.4 · Vẽ hình bình hành rồi so với lực đo', '4·2')}
-<div class="card soft" style="padding:1.2mm 3mm">Tỉ lệ xích ${cm('1')} ứng ${N('0{,}5')}: cạnh vẽ ${m('=\\dfrac{F}{0{,}5}')} cm; ${nw(`${Fv} = chéo ${m('\\times 0{,}5')}`)}. Độ lệch ${nw(`${dl} = |${Fv} − ${F3}|`)}.</div>
+<div class="fx" style="${FXS}">Tỉ lệ xích ${cm('1')} ứng ${N('0{,}5')}: cạnh vẽ ${m('=\\dfrac{F}{0{,}5}')} cm; ${nw(`${Fv} = chéo ${m('\\times 0{,}5')}`)}. Độ lệch ${nw(`${dl} = |${Fv} − ${F3}|`)}.</div>
 ${bangVe}
 ${h3(3, `Sai số ${Dl} của bài này`, '4·3')}
 <div class="card" style="padding:1.2mm 3mm">
+<div class="kw">Độ lệch ${dl} · sai số ${Dl} · ${dl} ${m('\\le')} ${Dl} thì hợp quy tắc</div>
 <div>Mỗi lực kế sai ${nw(m('\\Delta F=0{,}1\\ \\mathrm N'))}. ${Fv} dựng từ ${F1}, ${F2}, rồi so với ${F3} nên ${nw(`${Dl} = ${m('\\Delta F_1+\\Delta F_2+\\Delta F_3')} = ${f(14)} N`)}</div>
 <div style="margin-top:.6mm">${nw(`${dl} ${m('\\le')} ${Dl}`)}: ${f(40)}. ${nw(`${dl} > ${Dl}`)}: ${f(40)}</div></div>
 ${h3(4, 'Quan sát và so sánh', '4·4')}

@@ -1,4 +1,4 @@
-"""Bản THỬ "đường trên lớp" (chiếu tivi): tren-lop.src.html + Hình 1, 2, 3 (FIG1..FIG3) lấy từ theory.html -> tren-lop.html.
+"""Bản THỬ "đường trên lớp" (chiếu tivi): tren-lop.src.html + Hình 1, 2, 3 (<!--HINHn--> theo số Hình trên web) lấy từ theory.html -> tren-lop.html.
 Chạy sau build_figs.py. Hình khung ảnh và thang lực kế vẽ sẵn trong src. Không đăng DB."""
 import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
@@ -7,10 +7,9 @@ assert len(svgs) == 3, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
 from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
-for n in (1, 2, 3):
-    assert h.count(f"<!--FIG{n}-->") == 1, n
-    h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])
-assert "<!--FIG" not in h
+from build import hinh_web
+h = hinh_web(h, HERE)   # <!--HINHn--> = "Hình n" của trang bài web (svg thứ n = Hình n)
+assert "<!--FIG" not in h and not re.search(r"<!--HINH\d", h)
 qr = (HERE / "tren-lop-qr.svg").read_text(encoding="utf8")   # sinh bằng build_qr.mts (đề 1243, mục 298)
 assert h.count("<!--QR-->") == 1
 h = h.replace("<!--QR-->", qr)
