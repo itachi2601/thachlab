@@ -6,6 +6,8 @@ import pathlib, re
 HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
 # cắt lề trắng của Hình 2, 4 (viewBox 440 rộng, hình vẽ nằm giữa) để hình to ra trong cột 44–48% màn
 CAT = {2: ('viewBox="0 0 440 260"', 'viewBox="100 18 300 242"'), 3: ('viewBox="0 0 440 240"', 'viewBox="30 28 390 214"')}
 for n in (2, 3):

@@ -9,8 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-<style>
-/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
+<style>/* Bản chiếu cho TIVI 50 inch: một cột, mỗi màn một ý, cỡ chữ tính theo chiều cao màn (vh)
    nên lên 1080p hay 4K chữ vẫn chiếm cùng tỉ lệ. Chữ thường = 5,2% chiều cao màn (~3,2 cm trên tivi 50"). */
 /* Màu = token nền sáng của web (app/globals.css, docs/MAU-NEN-SANG.md): ink/muted/primary/ok/warn/danger.
    Lệch có chủ ý: nền trắng (web #f5f7fa) và đường kẻ đậm hơn (web rgba .10) để rõ trên tivi xa 6–8 m. */
@@ -50,13 +49,6 @@ button.vn.phu{background:#64748b}
 .nho{font-size:.7em;color:var(--muted)}
 .fig{display:flex;justify-content:center;min-height:0}
 .fig svg{height:100%;width:auto;max-width:100%;color:var(--ink)}
-.hai>.fig.rong{width:56%} .f3 svg,.f4 svg{overflow:visible}
-ol.opt.hang3{grid-template-columns:repeat(3,1fr);text-align:center} ol.opt.hang3 li b{min-width:0;margin-right:.3em}
-/* màu hình web vẽ cho nền tối: đổi sang sắc đậm để đủ tương phản trên nền trắng tivi */
-.fig svg [fill="#38bdf8"]{fill:#0369a1} .fig svg [stroke="#38bdf8"]{stroke:#0369a1} .fig svg [fill="#f87171"]{fill:#dc2626} .fig svg [stroke="#f87171"]{stroke:#dc2626}
-.fig svg [fill="#34d399"]{fill:#047857} .fig svg [stroke="#34d399"]{stroke:#047857} .fig svg [fill="#fb923c"]{fill:#c2410c} .fig svg [stroke="#fb923c"]{stroke:#c2410c}
-/* nhãn trong hình vẽ cho điện thoại: phóng lên để chữ trong hình ≈ 0,75 cỡ chữ thường */
-.f4 svg text{font-size:20px} .f3 svg text{font-size:16.5px}
 /* chữ gạch chân xanh = đúng chữ của ô trống trong Tập (mục 19 góp ý) */
 .o{color:var(--accent);text-decoration:underline;text-decoration-thickness:.1em;text-underline-offset:.14em}
 .hai{flex:1;min-height:0;display:flex;gap:3vw;align-items:center}
@@ -64,6 +56,7 @@ ol.opt.hang3{grid-template-columns:repeat(3,1fr);text-align:center} ol.opt.hang3
 .hai>.ben{gap:1.6vh}
 ol.opt.hai-cot{grid-template-columns:1fr 1fr}
 .gian{flex:1;min-height:0} .gian svg{height:100%}
+.f4 svg{height:100%}
 .fx{font-size:1.45em;text-align:center;border:4px solid var(--accent);border-radius:16px;padding:.15em .4em}
 table{border-collapse:collapse;width:100%}
 th,td{border:3px solid var(--line);padding:.12em .4em;text-align:left;vertical-align:middle}
@@ -74,6 +67,8 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 /* màn clip: video dọc 9:16 bên trái cao hết màn, cột phải chữ to (câu hỏi ở điểm dừng) — N8, V2, V12 */
 .vg{flex:1;min-height:0;display:flex;gap:3vw}
 .vg video{height:100%;aspect-ratio:9/16;flex:none;background:#000;border-radius:12px;cursor:pointer}
+.vg.ngang{gap:2.5vw}
+.vg.ngang video{height:auto;width:min(60vw,calc(78vh*16/9));aspect-ratio:16/9;align-self:center}
 .ben{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .buoc{display:none;flex-direction:column;gap:2vh} .buoc.hien{display:flex}
 .nhin{font-weight:800;border-left:10px solid var(--accent);padding-left:.5em}
@@ -84,19 +79,41 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 .qr svg{display:block;height:62vh;width:auto;margin:0 auto}
 .made{font-size:1.5em;text-align:center}
 .made b{color:var(--accent)}
+/* N1, N4: dòng giáo viên + màn dự phòng ẩn trên tivi, phím G bật (khung.js gắn .gv-chi) */
+.top .gv-chi,.man.du-phong{display:none}
+body.gv .top .gv-chi{display:inline} body.gv .man.du-phong{display:flex}
+.dk{display:none} body.gv .dk{display:block}  /* dòng gợi ý phím đè chữ đáy màn → chỉ hiện ở chế độ G */
+.man.du-phong .top .so::before{content:"Dự phòng · "}
 .dk{position:fixed;right:12px;bottom:10px;font-size:14px;color:var(--muted);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
 @media (max-width:760px){
   html{scroll-snap-type:none}
   body{font-size:18px}
   .man{height:auto;min-height:0;padding:18px 16px 22px;overflow:visible}
-  .f1,.f2,.f3,.f4,.f5,.f6,.gian{height:auto;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
-  .vg{flex-direction:column} .vg video{height:70vh;align-self:center}
+  .fig,.gian{height:auto!important;flex:none} .hai{flex-direction:column} .hai>.fig{width:100%;height:auto} .fig svg{width:100%;height:auto}
+  .vg{flex-direction:column} .vg video{height:70vh;align-self:center} .vg.ngang video{height:auto;width:100%}
   ol.opt.hang{grid-template-columns:1fr 1fr}
   .qr svg{height:auto;width:100%;max-width:320px}
   .top{flex-wrap:wrap}
   .dk{display:none}
 }
-@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}}
+@media print{html{scroll-snap-type:none}.man{height:auto;page-break-after:always}button.mo,a.mo,.dk,video,.vnut{display:none}.buoc{display:flex}.an[hidden]{display:block}.top .gv-chi{display:inline}.man.du-phong{display:flex}}
+
+/* riêng bài (chuyen-khung.py tách từ CSS cũ) */
+.hai>.fig.rong{width:56%}
+.f3 svg,.f4 svg{overflow:visible}
+ol.opt.hang3{grid-template-columns:repeat(3,1fr);text-align:center}
+ol.opt.hang3 li b{min-width:0;margin-right:.3em}
+.fig svg [fill="#38bdf8"]{fill:#0369a1}
+.fig svg [stroke="#38bdf8"]{stroke:#0369a1}
+.fig svg [fill="#f87171"]{fill:#dc2626}
+.fig svg [stroke="#f87171"]{stroke:#dc2626}
+.fig svg [fill="#34d399"]{fill:#047857}
+.fig svg [stroke="#34d399"]{stroke:#047857}
+.fig svg [fill="#fb923c"]{fill:#c2410c}
+.fig svg [stroke="#fb923c"]{stroke:#c2410c}
+.f4 svg text{font-size:20px}
+.f3 svg text{font-size:16.5px}
+@media (max-width:760px){.f1,.f2,.f3,.f4,.f5,.f6,.gian{height:auto;flex:none}}
 </style>
 
 <!-- Nguồn: theory.html bài 44 (Năng lượng điện và công suất điện) + ruột tập scripts/ruot-tap/l11-bai25.mjs (tr.37–41, mã ô t·k);
@@ -464,8 +481,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
 
 <div class="dk" aria-hidden="true">← → sang màn · Enter mở ô</div>
 
-<script>
-(function(){
+<script>(function(){
   function toggle(btn){
     var id=btn.getAttribute('data-mo'), box=document.getElementById(id), open=btn.getAttribute('aria-expanded')==='true';
     if(box){ box.hidden=open; }
@@ -474,7 +490,7 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     btn.textContent = open ? btn.dataset.label : btn.dataset.label.replace(/^Mở:?\s*/, 'Ẩn ');
     // mở đáp án của câu biểu quyết thì tô phương án đúng trong cùng màn
     var sec=btn.closest('.man');
-    if(sec && /^(a|r|m5c)/.test(id)){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
+    if(sec && (/^(a|r)/.test(id) || btn.hasAttribute('data-to'))){ sec.querySelectorAll('ol.opt li[data-dung]').forEach(function(li){ li.classList.toggle('dung', !open); }); }
   }
   document.querySelectorAll('[data-chep]').forEach(function(d){ var s=document.querySelector('#'+d.dataset.chep+' .fig svg'); if(s) d.appendChild(s.cloneNode(true)); });
   document.querySelectorAll('button.mo').forEach(function(b){
@@ -483,9 +499,16 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     b.addEventListener('click',function(){toggle(b)});
   });
   document.querySelectorAll('.an-o').forEach(function(s){ s.style.visibility='hidden'; });
-  var mans=[].slice.call(document.querySelectorAll('.man'));
-  function cur(){ var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
-  function go(d){ var k=Math.max(0,Math.min(mans.length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  // Dòng giáo viên (bước "2/6 · …", phút, ghi chú) và màn .du-phong chỉ hiện khi bấm G — tivi chỉ để mã trang/ô Tập.
+  document.querySelectorAll('.top>span:not(.tap)').forEach(function(x){ if(!x.classList.contains('so') || /^\s*\d+\s*\/\s*\d+\s*·/.test(x.textContent)) x.classList.add('gv-chi'); });
+  try{ if(localStorage.getItem('tren-lop-gv')==='1') document.body.classList.add('gv'); }catch(e){}
+  var tatCa=[].slice.call(document.querySelectorAll('.man'));
+  function ds(){ return tatCa.filter(function(s){ return s.getClientRects().length>0; }); }
+  var mans=tatCa;
+  function cur(){ mans=ds(); var y=window.scrollY+window.innerHeight*0.35, k=0; mans.forEach(function(s,i){ if(s.offsetTop<=y) k=i; }); return k; }
+  function go(d){ var k=Math.max(0,Math.min(ds().length-1,cur()+d)); mans[k].scrollIntoView({behavior:'smooth'}); }
+  function manHien(){ var k=cur(); return mans[k]; }
+  function doiGv(){ var c=manHien(); var on=document.body.classList.toggle('gv'); try{ localStorage.setItem('tren-lop-gv',on?'1':'0'); }catch(e){} if(c && c.getClientRects().length) c.scrollIntoView(); }
   // clip có điểm dừng: bắt đầu từ data-bat, tự dừng ở mỗi .buoc[data-dung] và ở data-het; Enter/Space/bấm video = phát tiếp
   var vgs=[].slice.call(document.querySelectorAll('.vg')).map(function(g){
     var v=g.querySelector('video'), sec=g.closest('.man'), bs=[].slice.call(g.querySelectorAll('.buoc'));
@@ -510,6 +533,9 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     v.addEventListener('play',function(){ o=-1; cancelAnimationFrame(raf); raf=requestAnimationFrame(lap); ve(); });
     v.addEventListener('pause',ve);
     function tiep(){
+      // <body data-mo-truoc>: clip đang dừng mà bước hiện tại còn nút "Mở" chưa bấm → phím Tiếp mở đáp án trước (bài Lực ma sát)
+      var mo=document.body.hasAttribute('data-mo-truoc') && g.querySelector('.buoc.hien button.mo[aria-expanded="false"]');
+      if(v.paused && mo){ toggle(mo); ve(); return; }
       if(qua[qua.length-1]){ go(1); return; }
       if(!chay){ chay=true; v.currentTime=bat; }
       if(v.paused) v.play(); else v.pause();
@@ -531,11 +557,12 @@ td.ns{color:var(--ok);font-weight:800;text-align:center}
     var t=e.target;
     if(t.isContentEditable){ if(e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); t.blur(); } return; }
     if(t.closest && (t.closest('button')||t.closest('video')) && (e.key==='Enter'||e.key===' ')) return;
-    var vg=vgs.filter(function(x){return x.sec===mans[cur()]})[0];
+    var vg=vgs.filter(function(x){return x.sec===manHien()})[0];
     if(vg && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); vg.tiep(); return; }
+    if((e.key==='g'||e.key==='G') && !e.ctrlKey && !e.metaKey){ e.preventDefault(); doiGv(); return; }
     if(e.key==='ArrowRight'||e.key==='PageDown'){ e.preventDefault(); go(1); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); go(-1); }
-    else if(e.key==='Enter'){ var b=mans[cur()].querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
+    else if(e.key==='Enter'){ var b=manHien().querySelector('button.mo[aria-expanded="false"]'); if(b){ e.preventDefault(); toggle(b); } }
   });
   // rời màn thì dừng clip đang chạy
   if('IntersectionObserver' in window){

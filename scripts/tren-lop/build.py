@@ -30,14 +30,20 @@ def dung_ngang(h):
     return re.sub(r'(<div class="vg"[^>]*>\s*)(<video\b[^>]*>)', sua, h)
 
 
+def khung(h):
+    """Thay <!--CSS--> và <!--JS--> bằng khung.css/khung.js. Bài có build_tren_lop.py riêng (hình Tập, FIG đánh số lệch…)
+    gọi hàm này ngay sau khi đọc src — xem scripts/tren-lop/chuyen-khung.py."""
+    for tag, f in (("CSS", "khung.css"), ("JS", "khung.js")):
+        assert h.count(f"<!--{tag}-->") == 1, tag
+        h = h.replace(f"<!--{tag}-->", (KHUNG / f).read_text(encoding="utf8"))
+    return h
+
+
 def dung(file, qr=None):
     here = pathlib.Path(file).resolve().parent
     slug = here.name
     svgs = re.findall(r"<svg.*?</svg>", (here / "theory.html").read_text(encoding="utf8"), re.S)
-    h = (here / "tren-lop.src.html").read_text(encoding="utf8")
-    for tag, f in (("CSS", "khung.css"), ("JS", "khung.js")):
-        assert h.count(f"<!--{tag}-->") == 1, tag
-        h = h.replace(f"<!--{tag}-->", (KHUNG / f).read_text(encoding="utf8"))
+    h = khung((here / "tren-lop.src.html").read_text(encoding="utf8"))
     for n in sorted({int(x) for x in re.findall(r"<!--FIG(\d+)-->", h)}):
         assert n <= len(svgs), (n, len(svgs))
         h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])

@@ -5,6 +5,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 assert len(svgs) == 3, len(svgs)  # Hình 1, 2, 4 (Hình 3 là ảnh OpenStax; màn 5a dùng hình Tập)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
 for n in (1, 2):   # Hình 4 (svgs[2]) không dùng: nhãn chồng nhau khi phóng; màn 5d dùng hình soSanhNL của hinh-ch4.mjs
     assert h.count(f"<!--FIG{n}-->") == 1, n
     s = next(x for x in svgs if {1: 'viewBox="0 0 420 244"', 2: 'viewBox="0 0 420 288"'}[n] in x)   # chọn theo viewBox: Hình 2 đã dời vào ô đáp số bài mẫu (2/12)

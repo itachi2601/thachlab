@@ -18,29 +18,28 @@ Mẫu chuẩn: **L11 Bài 20 Điện thế** (`content/lesson-samples/l11-dien-t
 
 Các bài có sẵn câu hỏi mở + dự đoán, hiện tượng, thí nghiệm, bẫy, bài mẫu, QR kiểm tra 15 phút. Phần thiếu chủ yếu là **bước 1, 9, 10**, **cắt chữ**, và **đưa clip phụ ra khỏi luồng chính**.
 
-## 2. Đợt 0 — làm công cụ trước (một phiên, ~1 giờ)
+## 2. Đợt 0 — công cụ (XONG 7/12/2026)
 
-Bài 20 làm tay tốn khoảng 250k token. Không làm tay thêm 24 lần như vậy.
+- `scripts/tren-lop/chuyen-khung.py <slug> [--ghi]`: đã chuyển cả 18 bài. CSS cũ còn 0,3–1 KB quy tắc riêng/bài; `build_tren_lop.py` từng bài chỉ chèn `h = khung(h)`, giữ nguyên phần FIG/TAP/QR. Ảnh 1280×720 trước/sau (đáp án đóng + mở, 2 × 420 màn) **giống hệt**, trừ dòng `.top` của Lực ma sát (phím G cũ "hien-gio" thay bằng G của khung; hành vi "Tiếp mở đáp án trước khi phát clip" giữ bằng `<body data-mo-truoc>`).
+- `kiem.mjs`: kiểm `data-buoc` (thiếu bước 2–11, sai thứ tự nhóm mở 0–3 → giảng 4–8 → khép 9–11), phím G, lỗi JS; `--gon` (một dòng), `--tat-ca` (bảng mọi bài). Bài 20 đã gắn `data-buoc` làm mẫu: "đủ".
+- 3 hình chữ nhỏ đã sửa bằng nới cột hình (an toàn PTH m6s 0,53 → 0,72; ĐL3 Newton m2a 0,69 → 0,72, m5e 0,44 → 0,70, chữ hình 14 → 17).
+- **Lộ thêm** (có từ trước, không do đợt 0): tràn khung khi mở từng bước clip/đáp án — Lực cản–lực nâng m3a–c (+29…71 px), Lực ma sát m3d, m5a–c (+14…105 px). Sửa trong đợt 3. ĐL3 Newton m2a: nhãn "lên thành"/"lên người" sát thanh thành bể (hình gốc, chỉ phóng to) — vẽ lại nhãn trong đợt 4.
 
-1. `scripts/tren-lop/chuyen-khung.py <slug>`: bóc `<style>`/`<script>` chép thẳng, thay bằng `<!--CSS-->`/`<!--JS-->`. Phần CSS riêng của bài (cỡ hình `.f1…`) giữ lại trong `<style>` nhỏ. Sửa `build_tren_lop.py` sang `from build import dung`. Kiểm: ảnh chụp từng màn trước/sau giống nhau.
-2. Gắn `data-buoc="1".."11"` cho mỗi `.man`. `kiem.mjs` báo **thiếu bước nào** và **sai thứ tự** (ngoài số chữ đã có).
-3. `kiem.mjs --tat-ca`: in một bảng cho cả 25 bài (như bảng mục 1), để đo tiến độ sau mỗi đợt.
-4. Sửa 3 hình chữ nhỏ (mục 1) luôn trong đợt này.
+Bảng tiến độ bất kỳ lúc nào: `node scripts/tren-lop/kiem.mjs --tat-ca`.
 
 ## 3. Mỗi bài làm gì (khoảng 40–60 phút, ≤ 80k token)
 
-1. Chạy `chuyen-khung.py` (bài chưa có khung) → build → kiểm, ảnh giống bản cũ.
-2. Sắp lại màn theo 11 bước, gắn `data-buoc`.
-3. **Cắt chữ** về ≤ 30 chữ/màn chính. Câu giảng, lời dẫn → `ghi-chu.html`. Số thứ tự, thời lượng → `.top` (ẩn, hiện khi bấm G).
-4. **Thêm 3 màn**, nội dung lấy từ chỗ đã có, không bịa:
+1. Sắp lại màn theo 11 bước, gắn `data-buoc` (khung đã có ở mọi bài).
+2. **Cắt chữ** về ≤ 30 chữ/màn chính. Câu giảng, lời dẫn → `ghi-chu.html`. Số thứ tự, thời lượng → `.top` (ẩn, hiện khi bấm G).
+3. **Thêm 3 màn**, nội dung lấy từ chỗ đã có, không bịa:
    - Nhắc bài cũ: 1 câu hỏi hoặc 1 công thức của bài trước.
    - HS tự làm: đúng một bài **đã in trong Tập** (ruột tập), cùng dạng với bài mẫu, đổi số. Không thêm ô mới vì Tập đã in.
    - Tóm tắt: khớp ô tóm tắt của Tập.
-5. Clip/PhET thứ hai trở đi → màn `du-phong`.
-6. `kiem.mjs`: không tràn, ≤ 30 chữ, đủ 11 bước, hình ≥ 0,7.
-7. Agent `kiem-code` soát độc lập **số liệu bài tự làm + hình**. Ở Bài 20, chính agent soát bắt được lỗi hình chim bị nén.
-8. Viết lại `tren-lop-ghi-chu.html` theo bảng 11 bước.
-9. Commit từng bài (`git commit -- content/lesson-samples/<slug> public/dev/tren-lop/<slug>*`).
+4. Clip/PhET thứ hai trở đi → màn `du-phong`.
+5. `kiem.mjs`: không tràn, ≤ 30 chữ, đủ 11 bước, hình ≥ 0,7.
+6. Agent `kiem-code` soát độc lập **số liệu bài tự làm + hình**. Ở Bài 20, chính agent soát bắt được lỗi hình chim bị nén.
+7. Viết lại `tren-lop-ghi-chu.html` theo bảng 11 bước.
+8. Commit từng bài (`git commit -- content/lesson-samples/<slug> public/dev/tren-lop/<slug>*`).
 
 ## 4. Thứ tự làm — theo lịch dạy, bài sắp dạy làm trước
 

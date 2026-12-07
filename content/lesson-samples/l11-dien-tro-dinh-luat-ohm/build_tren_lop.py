@@ -6,6 +6,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
 for n in sorted({int(x) for x in re.findall(r"<!--FIG(\d+)-->", h)}):
     assert h.count(f"<!--FIG{n}-->") == 1 and n <= len(svgs), n
     h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])

@@ -5,6 +5,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 assert len(svgs) == 3, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
 for n in (1, 2, 3):
     c = h.count(f"<!--FIG{n}-->")
     assert c <= 1, n

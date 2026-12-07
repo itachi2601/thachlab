@@ -7,6 +7,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 svgs = re.findall(r"<svg.*?</svg>", (HERE / "theory.html").read_text(encoding="utf8"), re.S)
 assert len(svgs) == 4, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
+import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
+from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
 # cắt lề trắng (đo getBBox khi đã phóng chữ) để hình to ra trong cột 34–44% màn
 CAT = {1: ('viewBox="0 0 440 222"', 'viewBox="4 24 432 196"'), 2: ('viewBox="0 0 440 270"', 'viewBox="10 0 422 270"'),
        3: ('viewBox="0 0 440 290"', 'viewBox="80 -6 280 280"'), 4: ('viewBox="0 0 440 270"', 'viewBox="22 6 396 262"')}
