@@ -7,7 +7,8 @@ assert len(svgs) == 4, len(svgs)
 h = (HERE / "tren-lop.src.html").read_text(encoding="utf8")
 import sys; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3] / "scripts" / "tren-lop"))
 from build import khung; h = khung(h)   # <!--CSS--> <!--JS--> = khung chung
-for n in (1, 3, 4):
+from build import hinh_web; h = hinh_web(h, HERE)   # <!--HINHn--> = Hình n của trang web
+for n in (3, 4):
     assert h.count(f"<!--FIG{n}-->") == 1, n
     h = h.replace(f"<!--FIG{n}-->", svgs[n - 1])
 assert "<!--FIG" not in h
