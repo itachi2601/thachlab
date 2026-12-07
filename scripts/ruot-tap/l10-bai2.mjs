@@ -68,7 +68,8 @@ ${H.banDay()}</div>
 ${h3(3, 'Học xong, em sửa lại', '1·3')}
 <div class="card soft"><div>Đáp án đúng là: ${f()} &nbsp; Em đoán ${ck}đúng &nbsp;${ck}sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 ${h3(4, 'II.1 · Đọc nhãn trên thiết bị', '1·4')}
-<div class="card fig-side" style="${fs(48)};padding:1.2mm 3mm"><div>
+<div class="kw">DC ${f(12)} chiều · AC ${f(12)} chiều · ${f(10)} ${f(5)} · ${f(10)} ${f(5)} · In ${f(10)} · Out ${f(10)}</div>
+<div class="card fig-side" style="${fs(42)};padding:1.2mm 3mm"><div>
 <div><b>DC</b> là dòng điện ${f(25)} chiều (pin, đầu ra bộ nguồn); <b>AC</b> là dòng điện ${f(25)} chiều (ổ cắm nhà).</div>
 <div>Cực dương: dấu ${f(12)} hoặc màu ${f(25)}; cực âm: dấu ${f(12)} hoặc màu ${f(25)}.</div>
 <div><b>Input</b> là đầu ${f(25)} (điện đi vào thiết bị); <b>Output</b> là đầu ${f(25)} (thiết bị cấp điện cho mạch).</div>
@@ -80,19 +81,21 @@ ${foot(1)}</section>`;
 const p2 = `<section class="page">
 ${head('KÍ HIỆU · MƯỜI QUY TẮC')}
 ${h3(1, 'II.2 · Kí hiệu: nhìn hình dạng và màu trước, hình bên trong sau', '2·1')}
+<div class="kw">Tam giác vàng: ${f(16)} · Tròn đỏ: ${f(12)} · Tròn xanh: ${f(16)}</div>
 <div class="fig-side" style="${fs(48)}"><div>
-<table><tr><th style="width:36mm">Hình dạng, màu</th><th style="width:25mm">Nhóm</th><th>Ý nghĩa</th></tr>
+<table><tr><th style="width:36mm">Hình dạng, màu</th><th style="width:21mm">Nhóm</th><th>Ý nghĩa</th></tr>
 <tr><td>(1) Tam giác, viền vàng</td><td></td><td></td></tr>
 <tr><td>(2) Tròn, đỏ, gạch chéo</td><td></td><td></td></tr>
 <tr><td>(3) Tròn, xanh</td><td></td><td></td></tr>
 <tr><td>(4), (5) Không có khung</td><td></td><td>nhận ra qua hình bên trong</td></tr></table>
-<div style="margin-top:1mm">Hình trong tam giác hay gặp: nhiệt độ cao · ${f(25)} · ${f(25)} · ${f(25)}</div>
+<div style="margin-top:1mm">Hình trong tam giác hay gặp: nhiệt độ cao · ${f(20)} · ${f(20)} · ${f(20)}</div>
 <div>Hình trong vòng cấm (2): ${f(25)} · trong vòng xanh (3): đeo ${f(25)}</div></div>
 ${H.kiHieu()}</div>
 ${h3(2, 'Làm nhanh', '2·2')}
 ${box(cau(`<b>Câu 1.</b> Lọ cồn có hai nhãn: chất dễ cháy và cấm lửa. Trên bàn đang đốt đèn cồn và có bộ nguồn. Nên đặt lọ cồn ở đâu, nắp thế nào?`, 2)
  + cau(`<b>Câu 2.</b> Dụng cụ ghi ${nw('6 V, DC')}. Bộ nguồn có Input ${nw('220 V ~')}, Output ${nw('3–12 V')} gồm cổng DC và cổng AC. Nối vào cổng nào, núm ở vạch nào?`, 2))}
 ${h3(3, 'II.3 · Mười quy tắc, bốn nhóm', '2·3')}
+<div class="kw">Từ khoá để nhớ: Đọc · ${f(10)} · Xin ${f(10)} · ${f(10)} trước · Đúng ${f(10)} · Dây gọn · Khô ráo · Dùng ${f(10)} · Giữ ${f(12)} cách · Dọn sạch</div>
 <div class="card" style="padding:1.2mm 3mm">
 <div><b>Trước khi làm:</b> đọc kĩ hướng dẫn và ${f(25)} hiệu; ${f(25)} tra thiết bị, dụng cụ; chỉ làm khi giáo viên cho ${f(25)}.</div>
 <div style="margin-top:1mm"><b>Với điện:</b> ${f(25)} công tắc nguồn trước khi cầm hoặc tháo; chỉ cắm khi số ${f(25)} khớp với dụng cụ; dây điện ${f(25)} gọn, không vướng; nước, dung dịch dẫn điện hoặc dễ cháy để ${f(25)} thiết bị điện.</div>
@@ -109,14 +112,13 @@ ${h3(1, 'Thí nghiệm: càng xa ngọn lửa, càng bớt nóng', '3·1')}
 <tr><td>Nhiệt kế chỉ (°C)</td><td></td><td></td><td></td><td></td></tr>
 <tr><td>${dT} (°C)</td><td></td><td></td><td></td><td></td></tr></table></div>
 ${H.khoangCach()}</div>
-<div class="card" style="margin-top:.6mm;padding:1mm 3mm">
+<div class="card" style="margin-top:.3mm;padding:.7mm 3mm">
 <div><b>Rút ra:</b> từ 5 ra 10 cm, ${dT} giảm từ ${f(12)} °C xuống ${f(12)} °C. Ở 20 cm, ${dT} = ${f(12)} °C ${nw(`${m('\\le')} ${f(12)} °C`)} nên chưa kết luận được là khác phòng.</div>
 <div>Vì vậy khi đèn đang cháy phải giữ ${f(25)} an toàn.</div></div>
 ${h3(2, 'III · Ba cái bẫy hay sập', '3·2')}
-<div class="card" style="padding:1mm 3mm">
-<div class="trap">${ck}<span><b>“Phích vừa khít ổ là dùng được.”</b> Thiết bị ghi ${nw('110 V ~')} mà cắm ổ ${nw('220 V')}: quá áp, dễ cháy. Vừa chân ${m('\\neq')} vừa ${f(25)}.</span></div>
-<div class="trap">${ck}<span><b>“Hết lửa, hết khói là hết nóng.”</b> Cốc vừa đun sôi vẫn gây bỏng; mắt không ${f(25)} được nhiệt độ ${m('\\to')} dùng kẹp hoặc găng chịu nhiệt.</span></div>
-<div class="trap">${ck}<span><b>“Mạch lắp đúng rồi, bật thử một giây.”</b> Chỉ bật khi ${f(25)} cho phép.</span></div></div>
+<div class="bay" style="margin:1.3mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 1: “Cắm vừa khít là dùng được.”</span> Thiết bị ghi ${nw('110 V ~')} mà cắm ổ ${nw('220 V')}: quá áp, dễ cháy. Vừa chân ${m('\\neq')} vừa ${f(16)}.</div>
+<div class="bay" style="margin:1.3mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 2: “Hết lửa là hết nóng.”</span> Cốc vừa đun sôi vẫn gây bỏng; mắt không ${f(16)} được nhiệt độ ${m('\\to')} dùng kẹp hoặc găng chịu nhiệt.</div>
+<div class="bay" style="margin:1.3mm 0 .4mm;padding:.8mm 7mm .6mm 2.5mm"><span class="nhan">${ck}Bẫy 3: “Chuẩn bị xong là làm được.”</span> Chỉ bật khi ${f(25)} cho phép.</div>
 ${h3(3, 'IV · Trả bài 6 câu', '3·3')}
 ${box(`${tb('1. DC, AC, “+”, “−”, Input, Output nghĩa là gì?')}${lines(2)}
 ${tb('2. Hình dạng và màu của kí hiệu cho biết gì?')}${lines(2)}
