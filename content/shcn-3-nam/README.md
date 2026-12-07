@@ -23,7 +23,7 @@ bai: 3            # 0 = khởi động, 15 = tổng kết
 ten: "Tiền tháng đầu"
 mach: [TL]        # TL, SK, KN, TĐ
 chu_de: "Chủ đề 2: Kỹ năng sống"
-trong_tam: "Quản lý thời gian và tiền bạc"   # ghi biên bản, trùng tên mục con trong lib/shcn/gddd-topics.ts
+trong_tam: "Quản lý thời gian và tiền bạc"   # ghi biên bản (tên mục con của chủ đề chính thức)
 ban: sv           # sv | gv
 ---
 ```
