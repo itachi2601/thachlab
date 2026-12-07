@@ -64,7 +64,7 @@ export default function HomeroomStudentHome({ courseId, courseName, schoolYear, 
       </nav>
 
       {tab === "weeks" && <ShcnWeekList courseId={courseId} />}
-      {tab === "attendance" && <StudentAttendancePanel courseId={courseId} studentId={studentId} />}
+      {tab === "attendance" && <StudentAttendancePanel courseId={courseId} studentId={studentId} isPracticum={false} />}
       {tab === "monitor" && monitorRole && <MonitorDailyAttendancePanel courseId={courseId} role={monitorRole} />}
     </>
   );

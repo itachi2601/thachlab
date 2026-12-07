@@ -94,7 +94,7 @@ export async function fetchMyActiveCncCourse(userId: string, subjectCode: string
 
 async function fetchMyEnrollmentRows(userId: string) {
   const { data, error } = await getSupabase().from("course_enrollments")
-    .select("status, course_offerings!inner(id, name, class_label, school_year, status, subjects!inner(code, name))")
+    .select("status, course_offerings!inner(id, name, class_label, school_year, status, subjects!inner(code, name, is_practicum))")
     .eq("student_id", userId)
     .in("status", ["pending", "active", "suspended"]).order("enrolled_at", { ascending: false });
   if (error) throw error;
@@ -105,6 +105,8 @@ async function fetchMyEnrollmentRows(userId: string) {
       status: row.status as EnrollmentStatus,
       subjectCode: subject.code as string,
       subjectName: subject.name as string,
+      /** Lớp thực hành xưởng (subjects.is_practicum) → điểm danh có chọn máy; lớp lý thuyết thì không. */
+      isPracticum: Boolean(subject.is_practicum),
       course: course as unknown as { id: number; name: string; class_label: string; school_year: string; status: string },
     };
   });

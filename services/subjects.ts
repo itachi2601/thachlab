@@ -27,6 +27,11 @@ export const SUBJECTS: SubjectDefinition[] = [
 /** Môn của giáo viên chủ nhiệm — có trang "Lớp chủ nhiệm" riêng (điểm danh + bảng điểm + hạnh kiểm). */
 export const HOMEROOM_SUBJECT_CODE = "gddd-ptnn";
 
+/** Môn có trong danh mục, hoặc undefined — khác getSubject (rơi về CNC), tránh xếp nhầm SV môn lý thuyết chưa khai báo (vd. cnctm2) vào bảng học CNC. */
+export function findSubject(code: string): SubjectDefinition | undefined {
+  return SUBJECTS.find((item) => item.code === code);
+}
+
 export function getSubject(code: string): SubjectDefinition {
   return SUBJECTS.find((item) => item.code === code) ?? SUBJECTS[0];
 }
