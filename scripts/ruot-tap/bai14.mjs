@@ -101,7 +101,7 @@ table{border-collapse:collapse;width:100%;background:#fff;font-size:var(--fs-bod
 th,td{border:.3mm solid var(--navy);padding:.7mm 1.8mm;vertical-align:top}
 th{background:var(--soft);font-weight:700;text-align:left}
 .ck{display:inline-block;width:4.8mm;height:4.8mm;border:.3mm solid var(--navy);border-radius:.7mm;vertical-align:-1.1mm;margin-right:1mm}
-.mo td{height:34mm;vertical-align:top;font-size:var(--fs-sm);color:var(--hint)}.mo td div{border-bottom:.2mm dotted var(--grid);margin-top:5mm}.mo td div:first-child{margin-top:0;padding-bottom:15mm}
+.mo td{height:25mm;vertical-align:top;font-size:var(--fs-sm);color:var(--hint)}.mo td div{border-bottom:.2mm dotted var(--grid);margin-top:5mm}.mo td div:first-child{margin-top:0;padding-bottom:7mm}
 .rk td,.rk th{padding:0 1mm;height:5mm;line-height:3.6mm;font-size:var(--fs-sm);text-align:center;vertical-align:middle}.rk .ck{margin:0;vertical-align:middle}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin:2mm 0}
 .steps div{background:#fff;border:.3mm solid var(--navy);border-radius:1.5mm;padding:1.5mm 2mm;font-size:var(--fs-sm)}
@@ -125,6 +125,17 @@ th{background:var(--soft);font-weight:700;text-align:left}
 .trap{display:flex;gap:2mm;align-items:flex-start;margin:1mm 0}
 .nhip{background:var(--soft);border:.3mm solid var(--grid);border-radius:1.2mm;padding:.8mm 2.5mm;font-size:var(--fs-sm);line-height:1.4;margin-bottom:1.5mm}
 .nhip b{color:var(--navy)}
+/* Giống trang bài trên web (globals.css .tl-fx / .tl-keep.tl-chot / .tl-trap / dòng 🔑) — bản in đen trắng, huy hiệu vẽ bằng SVG (không dùng emoji để PDF không nhúng font màu).
+   <div class="fx"><div class="ten">Tên công thức</div>công thức/ô trống…<ul class="dn"><li><span class="ky">$V_M$</span><span>điện thế tại M</span></li></ul></div>
+   <div class="chot"><div class="nhan">Chốt mục</div>…</div> · <div class="bay"><div class="nhan">Bẫy: …</div>…</div> · <div class="kw">Từ khoá · ô trống…</div> */
+.fx,.chot,.bay{position:relative;background:var(--soft);border:.45mm solid var(--ink);border-radius:2mm;padding:1.3mm 7mm 1.1mm 3mm;margin:2.2mm 0 1.5mm}
+.fx::after,.chot::after,.bay::after{content:"";position:absolute;top:-2.4mm;right:2mm;width:4.6mm;height:4.6mm;border:.45mm solid var(--ink);border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M7 2h6l-1 5 3 3H5l3-3z' fill='%231c2540'/%3E%3Cpath d='M10 10v8' stroke='%231c2540' stroke-width='1.6'/%3E%3C/svg%3E") center/3.2mm no-repeat;transform:rotate(8deg)}
+.chot::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='1.8'%3E%3Ccircle cx='10' cy='10' r='8'/%3E%3Ccircle cx='10' cy='10' r='4.3'/%3E%3C/g%3E%3Ccircle cx='10' cy='10' r='1.6' fill='%231c2540'/%3E%3C/svg%3E");transform:none}
+.bay{background:#fff;border-style:dashed}.bay::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 2l9 16H1z' fill='none' stroke='%231c2540' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M10 7.5v5' stroke='%231c2540' stroke-width='2'/%3E%3Ccircle cx='10' cy='15.2' r='1.1' fill='%231c2540'/%3E%3C/svg%3E");transform:none}
+.fx .ten,.chot .nhan,.bay .nhan{font-weight:700;font-size:var(--fs-sm);color:var(--navy)}
+.fx ul.dn{list-style:none;margin:.8mm 0 0;padding:.8mm 0 0;border-top:.3mm dashed var(--hint);display:grid;grid-template-columns:max-content 1fr;gap:.2mm 2mm;font-size:var(--fs-sm)}
+.fx ul.dn>li{display:contents}.fx ul.dn .ky{text-align:right;white-space:nowrap}.fx ul.dn .ky::after{content:" :"}
+.kw{font-weight:700;padding-left:5.2mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg fill='none' stroke='%231c2540' stroke-width='2'%3E%3Ccircle cx='6' cy='10' r='4'/%3E%3Cpath d='M10 10h9M16 10v4M19 10v3'/%3E%3C/g%3E%3C/svg%3E") left .45em/4mm no-repeat;margin:.6mm 0}
 ${btmCss}${ttCss}
 body.flip .page:nth-of-type(odd){--pl:10mm;--pr:20mm}body.flip .page:nth-of-type(even){--pl:20mm;--pr:10mm}
 </style></head><body${TRANG_DAU % 2 === 0 ? ' class="flip"' : ''}>
@@ -141,7 +152,7 @@ ${head('BÀI 17 · HẠT NHÂN VÀ NGUYÊN TỬ', 'Vật lí 12 · Chương 4: V
 <h3><i>2</i>Dự đoán trước khi học</h3>${tag('1·2')}
 <div class="card">
 <p style="margin:0 0 1mm">Thomson cho rằng nguyên tử là khối cầu điện dương đặc, êlectron nằm rải rác. Năm 1909, Rutherford bắn hàng vạn hạt alpha (điện ${m('+2e')}) vào lá vàng mỏng, máy dò (hình bên) đếm hạt ở từng góc. Theo em, sẽ thấy:</p>
-<div class="fig-side" style="grid-template-columns:1fr 30mm"><div>
+<div class="fig-side" style="grid-template-columns:1fr 27mm"><div>
 <div class="opt"><span class="b">A</span><span>Mọi hạt đi gần thẳng, không hạt nào lệch rõ</span></div>
 <div class="opt"><span class="b">B</span><span>Phần lớn đi thẳng, số ít lệch nhiều góc, rất ít hạt bật ngược</span></div>
 <div class="opt"><span class="b">C</span><span>Phần lớn hạt lệch mạnh hoặc bật lại, vì vàng rất đặc</span></div>
@@ -151,16 +162,16 @@ ${hinh.anh('rutherford-bo-thi-nghiem.png', 'Máy dò quay quanh lá vàng, đế
 <h3><i>3</i>Học xong, em sửa lại</h3>${tag('1·3')}
 <div class="card soft"><div>Đáp án đúng là: <span class="fill"></span> &nbsp; Em đoán <span class="ck"></span>đúng &nbsp;<span class="ck"></span>sai &nbsp;· <span class="hint">Điều em hiểu sai hoặc mới biết:</span></div>${lines(1)}</div>
 <h3><i>4</i>II.1 · Hạt nhân, lực hạt nhân, kí hiệu</h3>${tag('1·4')}
+<div class="kw"><span class="fill" style="min-width:16mm"></span> · <span class="fill" style="min-width:16mm"></span> · <span class="fill" style="min-width:16mm"></span> · Lực hạt nhân rất <span class="fill" style="min-width:12mm"></span></div>
 <div class="card" style="padding:1.2mm 3mm">
-<div>Hạt nhân gồm <span class="fill" style="min-width:16mm"></span> và <span class="fill" style="min-width:16mm"></span>, gọi chung là <span class="fill" style="min-width:16mm"></span>.</div>
-<div>Lực hạt nhân: rất <span class="fill" style="min-width:12mm"></span>, thắng lực <span class="fill" style="min-width:16mm"></span>, tầm tác dụng cỡ <span class="nw">10<span class="exp"></span>&nbsp;m</span>.</div>
+<div>Lực hạt nhân thắng lực <span class="fill" style="min-width:16mm"></span>, tầm tác dụng cỡ <span class="nw">10<span class="exp"></span>&nbsp;m</span>.</div>
 <div style="display:grid;grid-template-columns:26mm 1fr;gap:3mm;align-items:center;margin-top:1mm">
 <div class="big">${m('{}^{A}_{Z}\\mathrm{X}')}</div>
 <div>
-<div>${m('A')} (trên) = số <span class="fill" style="min-width:14mm"></span> = <span class="fill" style="min-width:14mm"></span> + <span class="fill" style="min-width:14mm"></span></div>
-<div>${m('Z')} (dưới) = số <span class="fill" style="min-width:20mm"></span> &nbsp; ${m('N')} = <span class="fill" style="min-width:8mm"></span> − <span class="fill" style="min-width:8mm"></span></div>
+<div>${m('A')} (trên) = số <span class="fill" style="min-width:14mm"></span> &nbsp; ${m('Z')} (dưới) = số <span class="fill" style="min-width:20mm"></span></div>
+<div class="fx" style="margin:1.2mm 0 .4mm">${m('A=')} <span class="fill" style="min-width:8mm"></span> + <span class="fill" style="min-width:8mm"></span> &nbsp;${m('\\Leftrightarrow')}&nbsp; ${m('N=')} <span class="fill" style="min-width:8mm"></span> − <span class="fill" style="min-width:8mm"></span></div>
 </div></div></div>
-<div class="card" style="padding:1mm 3mm"><b>Tự kiểm tra 1.</b> ${m('{}^{65}_{29}\\mathrm{Cu}')} có:<div><b>A.</b> 65 prôtôn, 29 nơtron</div><div><b>B.</b> 29 nuclôn, 36 nơtron</div><div><b>C.</b> 29 prôtôn, 36 nơtron</div><div><b>D.</b> 29 prôtôn, 65 nơtron</div>
+<div class="card" style="padding:1mm 3mm"><b>Tự kiểm tra 1.</b> ${m('{}^{65}_{29}\\mathrm{Cu}')} có:<div class="two" style="gap:0 3mm"><div><b>A.</b> 65 prôtôn, 29 nơtron</div><div><b>B.</b> 29 nuclôn, 36 nơtron</div><div><b>C.</b> 29 prôtôn, 36 nơtron</div><div><b>D.</b> 29 prôtôn, 65 nơtron</div></div>
 Em chọn: <span class="fill"></span> <span class="ck"></span>chắc &nbsp; Vì ${m('N=A-Z=')} <span class="fill" style="min-width:25mm"></span></div>
 ${foot(1)}</section>
 
@@ -168,24 +179,26 @@ ${foot(1)}</section>
 <section class="page">
 ${head('ĐỒNG VỊ · MÔ HÌNH · KÍCH THƯỚC')}
 <h3><i>1</i>II.2 · Đồng vị</h3>${tag('2·1')}
-<div class="card fig-side" style="grid-template-columns:1fr 40mm;margin-bottom:1.5mm;padding:1.2mm 3mm"><div><div>Đồng vị: cùng số <span class="fill" style="min-width:14mm"></span>, khác số <span class="fill" style="min-width:14mm"></span>; tính chất <span class="fill" style="min-width:20mm"></span> giống nhau.</div>
+<div class="card fig-side" style="grid-template-columns:1fr 40mm;margin-bottom:1.5mm;padding:1.2mm 3mm"><div><div class="kw" style="margin-top:0">Cùng <span class="fill" style="min-width:8mm"></span> · Khác <span class="fill" style="min-width:8mm"></span> · Cùng tính chất <span class="fill" style="min-width:15mm"></span></div>
 <div style="margin-top:1mm">Ba đồng vị của hiđrô: ${m('{}^{1}_{1}\\mathrm{H}')}, ${m('{}^{2}_{1}\\mathrm{H}')} (<span class="fill" style="min-width:12mm"></span>), ${m('{}^{3}_{1}\\mathrm{H}')} (<span class="fill" style="min-width:12mm"></span>): cùng <span class="fill" style="min-width:6mm"></span> prôtôn, nơtron <span class="fill" style="min-width:6mm"></span> / <span class="fill" style="min-width:6mm"></span> / <span class="fill" style="min-width:6mm"></span></div></div>
 ${hinh.dongViH('Cùng 1 prôtôn (đặc, +), khác số nơtron (rỗng).')}</div>
 <table><tr><th>Cặp hạt nhân</th><th style="width:18mm">${m('Z')} <small class="hint">(1 · 2)</small></th><th style="width:18mm">${m('N')} <small class="hint">(1 · 2)</small></th><th style="width:34mm">Đồng vị?</th></tr>
-<tr style="height:7.5mm"><td>${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')}</td><td></td><td></td>${yn}</tr>
-<tr style="height:7.5mm"><td>${m('{}^{40}_{18}\\mathrm{Ar}')} và ${m('{}^{40}_{20}\\mathrm{Ca}')}</td><td></td><td></td>${yn}</tr>
-<tr style="height:7.5mm"><td>${m('{}^{35}_{17}\\mathrm{Cl}')} và ${m('{}^{37}_{17}\\mathrm{Cl}')}</td><td></td><td></td>${yn}</tr></table>
+<tr style="height:6.5mm"><td>${m('{}^{12}_{6}\\mathrm{C}')} và ${m('{}^{14}_{6}\\mathrm{C}')}</td><td></td><td></td>${yn}</tr>
+<tr style="height:6.5mm"><td>${m('{}^{40}_{18}\\mathrm{Ar}')} và ${m('{}^{40}_{20}\\mathrm{Ca}')}</td><td></td><td></td>${yn}</tr>
+<tr style="height:6.5mm"><td>${m('{}^{35}_{17}\\mathrm{Cl}')} và ${m('{}^{37}_{17}\\mathrm{Cl}')}</td><td></td><td></td>${yn}</tr></table>
 
 <h3><i>2</i>II.3 · Ba mô hình nguyên tử</h3>${tag('2·2')}
-<div class="card" style="padding:1.2mm 3mm;margin-bottom:1mm">Rutherford: nguyên tử có hạt nhân rất nhỏ mang điện <span class="fill" style="min-width:14mm"></span>, êlectron ở vỏ. Bohr thêm: êlectron chỉ ở những quỹ đạo có <span class="fill" style="min-width:30mm"></span>.</div>
+<div class="kw">Vỏ electron · Hạt nhân nhỏ nặng · Nguyên tử gần như trống</div>
+<div class="card" style="padding:1.2mm 3mm;margin-bottom:1mm">Rutherford: hạt nhân mang điện <span class="fill" style="min-width:12mm"></span>. Bohr thêm: quỹ đạo có <span class="fill" style="min-width:30mm"></span>.</div>
 <table class="mo"><tr><th>Thomson 1904</th><th>Rutherford 1911</th><th>Bohr 1913</th></tr>
 <tr><td><div>Hình:</div><div>Điểm mới:</div><div>Bị bác bỏ / còn thiếu:</div></td><td><div>Hình:</div><div>Điểm mới:</div><div>Bị bác bỏ / còn thiếu:</div></td><td><div>Hình:</div><div>Điểm mới:</div><div>Bị bác bỏ / còn thiếu:</div></td></tr></table>
 
 <h3><i>3</i>II.4 · Kích thước hạt nhân và đơn vị u</h3>${tag('2·3')}
-<div class="card" style="padding:1.2mm 3mm"><div>${m('R=')} <span class="fill" style="min-width:9mm"></span> · 10<span class="exp"></span> · ${m('A^{1/3}')} (m) &nbsp;<span class="hint">${m('A')} là số khối, số nguyên</span></div>
+<div class="kw">Đo bằng u · ${m('R')} theo căn bậc ba ${m('A')}</div>
+<div class="card" style="padding:.4mm 3mm 1.2mm"><div class="fx" style="margin:1.6mm 0 .6mm"><div>${m('R=')} <span class="fill" style="min-width:9mm"></span> · 10<span class="exp"></span> · ${m('A^{1/3}')} (m) &nbsp;<span class="hint">${m('A')}: số khối</span></div>
+<div>${m('1\\ \\mathrm{u}\\approx')} <span class="nw"><span class="fill" style="min-width:18mm"></span>&nbsp;kg</span> ${m('\\approx')} <span class="fill" style="min-width:12mm"></span> ${m('\\mathrm{MeV}/c^2')} &nbsp;·&nbsp; ${m('1\\ \\mathrm{MeV}=')} <span class="nw"><span class="fill" style="min-width:20mm"></span>&nbsp;J</span></div></div>
 <div>Nguyên tử cỡ <span class="nw">10<span class="exp"></span>&nbsp;m</span> · hạt nhân cỡ <span class="nw">10<span class="exp"></span>&nbsp;m</span> → nhỏ hơn <span class="nw"><span class="fill" style="min-width:12mm"></span>&nbsp;lần</span></div>
-<div>${m('1\\ \\mathrm{u}')} = <span class="fill" style="min-width:7mm"></span> khối lượng nguyên tử <span class="fill" style="min-width:9mm"></span> ≈ <span class="nw"><span class="fill" style="min-width:18mm"></span>&nbsp;kg</span> ≈ <span class="fill" style="min-width:12mm"></span> ${m('\\mathrm{MeV}/c^2')}</div>
-<div>${m('1\\ \\mathrm{MeV}=')} <span class="nw"><span class="fill" style="min-width:22mm"></span>&nbsp;J</span></div>
+<div>${m('1\\ \\mathrm{u}')} = <span class="fill" style="min-width:7mm"></span> khối lượng nguyên tử <span class="fill" style="min-width:9mm"></span></div>
 <div>Một nguyên tử: ${m('m\\approx')} <span class="fill" style="min-width:8mm"></span> · u &nbsp;·&nbsp; một mol: ${m('M\\approx')} <span class="nw"><span class="fill" style="min-width:8mm"></span>&nbsp;g/mol</span></div></div>
 <h3><i>4</i>Kết quả tự kiểm tra (đề chiếu trên lớp)</h3>${tag('2·4')}
 <div class="two">${rkTable(rkRow(2) + rkRow(3) + rkRow(4))}${rkTable(rkRow(5) + rkRow(6) + rkRow(7))}</div>
@@ -195,7 +208,7 @@ ${foot(2)}</section>
 <section class="page">
 ${head('BẪY · TRẢ BÀI')}
 <h3><i>1</i>III · Ba cái bẫy hay sập</h3>${tag('3·1')}
-<div class="card">
+<div class="bay"><div class="nhan">Bẫy: đánh dấu bẫy em từng sập</div>
 <div class="trap"><span class="ck"></span><span><b>Lấy số khối làm khối lượng.</b> ${m('A')} là số đếm nuclôn, còn khối lượng nguyên tử tính bằng u là số thực (nhôm: ${m('26{,}98\\ \\mathrm{u}')}).</span></div>
 <div class="trap"><span class="ck"></span><span><b>“Đồng vị khác số prôtôn”.</b> Sai: đồng vị phải <b>cùng</b> ${m('Z')}.</span></div>
 <div class="trap"><span class="ck"></span><span><b>Êlectron quay ở khoảng cách nào cũng được.</b> Bohr: chỉ ở quỹ đạo có năng lượng xác định.</span></div></div>
