@@ -118,10 +118,33 @@ def canh_anh(ten, y0, y1, nhan, dong):
 CLIP_SRC = os.path.expanduser("~/Downloads/v14044g50000dc8oqrnog65qq8f8rfpg.MOV")
 CLIP_DIR = os.path.join(RA, "clip-xoay"); CLIP_T0, CLIP_DUR = 4.0, 7.6   # 4,0 s vao spin tay dang -> ~9 s thu tay, quay nhanh
 TM = "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv"
+# Bam theo nguoi truot (thay muon hinh minh to, ngay giua): tam nguoi doc tay tren khung 576x1024 moi 0,5 s
+# (giay clip goc, x, y), noi suy + lam muot nhu may lia; khung cat ZOOM lan, day duoi <= 1470 de ne chu gan san (giay 2-6, y tu ~1490).
+TAM = [(4.0, 200, 640), (4.5, 280, 640), (5.0, 298, 640), (5.5, 312, 640), (6.0, 318, 640), (6.5, 313, 640), (7.0, 322, 640),
+       (7.5, 322, 640), (8.0, 333, 640), (8.5, 333, 640), (9.0, 337, 640), (9.5, 337, 640), (10.0, 340, 640),
+       (10.5, 338, 640), (11.0, 342, 640), (11.6, 345, 640)]
+ZOOM = 2.6
+def tam_tai(t):
+    for (t0, x0, y0), (t1, x1, y1) in zip(TAM, TAM[1:]):
+        if t <= t1:
+            k = ease((t - t0) / (t1 - t0)) if t >= t0 else 0
+            return lerp(x0, x1, k) * 1.875, lerp(y0, y1, k) * 1.875
+    return TAM[-1][1] * 1.875, TAM[-1][2] * 1.875
 def chup_clip():
-    os.makedirs(CLIP_DIR, exist_ok=True)
+    import shutil, tempfile
+    os.makedirs(CLIP_DIR, exist_ok=True); tam = tempfile.mkdtemp(dir=RA)
     subprocess.run([FF, "-loglevel", "error", "-y", "-ss", str(CLIP_T0), "-t", str(CLIP_DUR), "-i", CLIP_SRC, "-vf",
-        f"{TM},crop=640:1107:200:373,scale={PW}:{PH}:flags=lanczos,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
+        f"{TM},format=rgb24,fps={FPS}", "-q:v", "2", os.path.join(tam, "%04d.jpg")], check=True)
+    ch = 1920 / ZOOM * PH / 1920; cw = ch * PW / PH; fs = sorted(os.listdir(tam))
+    xs = [tam_tai(CLIP_T0 + i / FPS) for i in range(len(fs))]
+    sm = []                                   # lam muot 0,5 s (may lia, khong giat)
+    for i in range(len(xs)):
+        w = xs[max(0, i - 7): i + 8]; sm.append((sum(a for a, _ in w) / len(w), sum(b for _, b in w) / len(w)))
+    for i, f in enumerate(fs):
+        cx, cy = sm[i]; x0 = max(0, min(1080 - cw, cx - cw / 2)); y0 = max(0, min(1470 - ch, cy - ch * 0.5))
+        im = Image.open(os.path.join(tam, f)).crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch)))
+        im.resize((PW, PH), Image.LANCZOS).save(os.path.join(CLIP_DIR, f), quality=90)
+    shutil.rmtree(tam)
     print("khung clip:", len(os.listdir(CLIP_DIR)))
 
 def canh_clip(nhan, dong, mo_dau=False):
