@@ -164,6 +164,7 @@ FILES=(
   "supabase/migrations/20261204150000_nhom_thuyet_trinh.sql|Nhóm thuyết trình theo lớp học phần (GCPT trước): 4 bảng course_group_* (RLS bật, revoke hết, chỉ qua RPC) + 15 RPC nhom_tt_* (GV can_manage_course; SV ghi danh active chọn/rời nhóm khi mở, chặn đủ người); chỉ tạo mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng/hàm mới), TRƯỚC deploy giao diện"
   "supabase/migrations/20261205090000_bank_apply_explanation_fix.sql|Lời giải ngân hàng không bị đề chép đè: RPC bank_apply_explanation_fix ghi explanation/distractorNotes vào ngân hàng + mọi bản sao cùng hash trong đề; trg_exams_sync_bank bỏ qua khi app.skip_bank_sync=1|lúc nào cũng được (chỉ thay 1 hàm trigger + thêm 1 hàm, không quét bảng)"
   "supabase/migrations/20261206100000_homeroom_portal_snapshots.sql|Bản chụp số liệu lớp chủ nhiệm từ portal Cao Thắng (rèn luyện, nợ môn/chứng nhận/BHYT/học phí, điểm TK, biên bản SHCN; chỉ MSSV): bảng homeroom_portal_snapshots, RLS chỉ GVCN (can_manage_course)/admin đọc; chỉ tạo bảng mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới)"
+  "supabase/migrations/20261207100000_bank_review_items.sql|Trợ giảng duyệt câu ngân hàng trên web: bảng bank_review_items (RLS: chỉ is_staff đọc) + RPC bank_review_decide; chỉ tạo bảng/hàm mới, rollback cuối file|lúc nào cũng được (chỉ tạo bảng mới)"
 )
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
 # ĐÃ CHẠY 29/11/2026: 20261129150000_ta_bat_buoc_ten_bai
