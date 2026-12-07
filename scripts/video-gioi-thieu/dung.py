@@ -116,12 +116,12 @@ def canh_anh(ten, y0, y1, nhan, dong):
 # Clip that cua thay (truot bang, bai doc "Vi sao van dong vien xoay nhanh hon khi thu tay"): HDR HLG -> SDR,
 # trich khung 30 fps vao ra/clip-xoay/ (--chup-clip), phat trong man hinh dien thoai.
 CLIP_SRC = os.path.expanduser("~/Downloads/v14044g50000dc8oqrnog65qq8f8rfpg.MOV")
-CLIP_DIR = os.path.join(RA, "clip-xoay"); CLIP_T0, CLIP_DUR = 8.6, 6.4
+CLIP_DIR = os.path.join(RA, "clip-xoay"); CLIP_T0, CLIP_DUR = 4.0, 7.6   # 4,0 s vao spin tay dang -> ~9 s thu tay, quay nhanh
 TM = "zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv"
 def chup_clip():
     os.makedirs(CLIP_DIR, exist_ok=True)
     subprocess.run([FF, "-loglevel", "error", "-y", "-ss", str(CLIP_T0), "-t", str(CLIP_DUR), "-i", CLIP_SRC, "-vf",
-        f"{TM},scale=926:-2:flags=lanczos,crop={PW}:{PH}:93:in_h-{PH}-40,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
+        f"{TM},crop=640:1107:200:373,scale={PW}:{PH}:flags=lanczos,fps={FPS}", "-q:v", "3", os.path.join(CLIP_DIR, "%04d.jpg")], check=True)
     print("khung clip:", len(os.listdir(CLIP_DIR)))
 
 def canh_clip(nhan, dong, mo_dau=False):
@@ -156,7 +156,7 @@ def ket(img, d, t, T):
     chu(d, (W / 2, 1420), "Vật lí 10 · 11 · 12 · KHTN 9", 44, MUTED, e, bold=False)
 
 CANH = [
-    (6.4, canh_clip("VẬT LÝ QUANH TA", "Vì sao thu tay lại\nthì quay nhanh hơn?", mo_dau=True)),
+    (7.6, canh_clip("VẬT LÝ QUANH TA", "Vì sao thu tay lại\nthì quay nhanh hơn?", mo_dau=True)),
     (4.2, mo),
     (5.0, canh_anh("trang-chu", 0, 180, "THÍ NGHIỆM TỰ LÀM", "Kéo, thả, đo\nngay trên điện thoại")),
     (4.6, canh_anh("lop-hoc", 0, 260, "CHỌN LỚP ĐỂ BẮT ĐẦU", "Vật lí 10 · 11 · 12\nKHTN 9 · Luyện thi HSG")),
