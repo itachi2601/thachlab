@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1515615,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng đề và cùng 4 phương án (đoạn thẳng, đường thẳng, đường hình sin, đường tròn) với câu lô 01 — trùng ý, giữ #3368."
+ },
+ {
+  "id": 1542620,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "Cùng hỏi dạng đồ thị li độ – thời gian là đường hình sin — trùng ý, giữ #3368."
+ },
+ {
+  "id": 1542622,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Bối cảnh 'con lắc lò xo trong bài' không tự đứng được; ý b chép lại đúng giả thiết đã nêu trong đề nên lộ đáp án. Viết lại bối cảnh và thay ý b bằng ý nửa chu kì giữa hai lần cắt trục.",
+  "moi": {
+   "question": "Một con lắc lò xo dao động điều hòa theo phương ngang. Chọn gốc toạ độ $x = 0$ tại vị trí cân bằng của quả cầu và vẽ đồ thị li độ $x$ theo thời gian $t$.",
+   "statements": [
+    {
+     "text": "Đồ thị có dạng đường cong hình sin.",
+     "answer": true
+    },
+    {
+     "text": "Li độ của vật chỉ nhận giá trị dương.",
+     "answer": false
+    },
+    {
+     "text": "Gốc thời gian $t = 0$ bắt buộc phải chọn lúc vật ở vị trí biên.",
+     "answer": false
+    },
+    {
+     "text": "Hai lần liên tiếp đồ thị cắt trục thời gian cách nhau nửa chu kì.",
+     "answer": true
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Li độ $x = A\\cos(\\omega t + \\varphi)$ biến thiên điều hòa theo thời gian nên đồ thị là đường hình sin.</p><p class=\"text-base leading-relaxed my-2\">b) Sai. Gốc toạ độ ở vị trí cân bằng nên vật ở hai phía của nó, li độ nhận cả giá trị dương và âm (từ $-A$ đến $A$).</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Gốc thời gian chọn tuỳ ý (thường là lúc bắt đầu quan sát); chọn lúc khác thì chỉ pha ban đầu $\\varphi$ thay đổi.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Đồ thị cắt trục thời gian khi vật qua vị trí cân bằng; hai lần liên tiếp vật qua vị trí cân bằng (theo hai chiều ngược nhau) cách nhau $\\dfrac{T}{2}$.</p>",
+   "distractorNotes": {
+    "1": "Gốc toạ độ ở vị trí cân bằng nên li độ nhận cả giá trị âm khi vật ở phía bên kia.",
+    "2": "Gốc thời gian chọn tuỳ ý; chọn khác chỉ làm thay đổi pha ban đầu."
+   }
+  }
+ },
+ {
+  "id": 1542639,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "Lời giải là một câu chữ trơn nhắc lại đề, không nêu độ lệch pha và không có 'Sai vì…', thiếu 'Chọn B.'.",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Độ lệch pha $\\Delta\\varphi = \\varphi_1 - \\varphi_2 = \\pm\\pi$ (một số lẻ lần $\\pi$) nên hai dao động ngược pha: khi vật này ở biên dương thì vật kia ở biên âm.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: đồng pha ứng với $\\Delta\\varphi = 0$ (hoặc $2k\\pi$); vuông pha ứng với $\\Delta\\varphi = \\pm\\dfrac{\\pi}{2}$; độ lệch pha đã cho cụ thể nên quan hệ pha xác định được.</p><p class=\"text-base leading-relaxed my-2\">Chọn B.</p>"
+  }
+ },
+ {
+  "id": 1542640,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B8",
+   "B9",
+   "B12"
+  ],
+  "ly_do": "Ý c (φ1 < φ2 thì 1 sớm pha) chỉ là phủ định của ý a nên lộ đáp án; 3 Đúng 1 Sai. Thay bằng ý vuông pha và ý 'độ lệch pha thay đổi theo thời gian' (hiểu lầm thật).",
+  "moi": {
+   "statements": [
+    {
+     "text": "Nếu $\\varphi_1 = \\varphi_2$ thì hai dao động đồng pha.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $\\varphi_1 \\gt \\varphi_2$ thì dao động 1 sớm pha hơn dao động 2.",
+     "answer": true
+    },
+    {
+     "text": "Nếu $\\varphi_1 - \\varphi_2 = \\dfrac{\\pi}{2}$ thì hai dao động ngược pha.",
+     "answer": false
+    },
+    {
+     "text": "Độ lệch pha giữa hai dao động thay đổi theo thời gian.",
+     "answer": false
+    }
+   ],
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. $\\Delta\\varphi = \\varphi_1 - \\varphi_2 = 0$ nên hai dao động đồng pha.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. $\\Delta\\varphi \\gt 0$ nên dao động 1 sớm pha hơn dao động 2.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. $\\Delta\\varphi = \\dfrac{\\pi}{2}$ là vuông pha; ngược pha khi $\\Delta\\varphi = \\pm\\pi$.</p><p class=\"text-base leading-relaxed my-2\">d) Sai. Hai dao động cùng chu kì có $\\Delta\\varphi = (\\omega t + \\varphi_1) - (\\omega t + \\varphi_2) = \\varphi_1 - \\varphi_2$, không đổi theo thời gian.</p>",
+   "distractorNotes": {
+    "2": "Δφ = π/2 là vuông pha; ngược pha khi Δφ = ±π.",
+    "3": "Hai dao động cùng ω nên ωt triệt tiêu, độ lệch pha bằng φ1 − φ2, không đổi."
+   }
+  }
+ },
+ {
+  "id": 1550815,
+  "ket_luan": "viet_lai",
+  "tieu_chi": [
+   "B7",
+   "B12"
+  ],
+  "ly_do": "Nhiễu 'biên độ A' không phải khoảng thời gian, không ai nhầm; thay bằng T/4 (khoảng đỉnh tới vị trí cân bằng); lời giải chữ trơn dẫn 'Theo bài'.",
+  "moi": {
+   "options": [
+    "nửa chu kì $T/2$.",
+    "một phần tư chu kì $T/4$.",
+    "một chu kì $T$.",
+    "tần số $f$."
+   ],
+   "answer": 2,
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">Giữa hai đỉnh dương liên tiếp vật trở lại đúng trạng thái cũ (cùng li độ, cùng chiều chuyển động) nên khoảng thời gian đó là một chu kì $T$.</p><p class=\"text-base leading-relaxed my-2\">Sai vì: $T/2$ là khoảng từ đỉnh dương tới đỉnh âm; $T/4$ là khoảng từ đỉnh tới lúc đồ thị cắt trục thời gian; tần số $f = \\dfrac{1}{T}$ là số dao động trong một giây, không phải khoảng thời gian.</p><p class=\"text-base leading-relaxed my-2\">Chọn C.</p>",
+   "distractorNotes": {
+    "A": "T/2 là khoảng từ đỉnh dương tới đỉnh âm; giữa hai đỉnh dương vật đã trở lại trạng thái cũ.",
+    "B": "T/4 là khoảng từ đỉnh tới lúc đồ thị cắt trục thời gian (vị trí cân bằng).",
+    "D": "Khoảng đọc trên trục thời gian là chu kì; tần số là nghịch đảo của chu kì."
+   }
+  }
+ },
+ {
+  "id": 1550828,
+  "ket_luan": "sua",
+  "tieu_chi": [
+   "B12"
+  ],
+  "ly_do": "distractorNotes có cả khoá các ý Đúng (0, 1, 3); lời giải một đoạn chữ trơn, chưa tách từng ý a)–d).",
+  "moi": {
+   "explanation": "<p class=\"text-base leading-relaxed my-2\">a) Đúng. Đỉnh dương là li độ cực đại, bằng biên độ $A = 5$ cm.</p><p class=\"text-base leading-relaxed my-2\">b) Đúng. Giữa hai đỉnh dương liên tiếp vật trở lại cùng vị trí, cùng chiều nên khoảng $1$ s là chu kì; khớp $T = \\dfrac{2\\pi}{\\omega} = \\dfrac{2\\pi}{2\\pi} = 1$ s.</p><p class=\"text-base leading-relaxed my-2\">c) Sai. Trục hoành của đồ thị li độ – thời gian biểu diễn thời gian $t$, không phải quãng đường.</p><p class=\"text-base leading-relaxed my-2\">d) Đúng. Tại $t = 0$: $x = 5\\cos 0 = 5$ cm, đồ thị ở đỉnh dương, ứng với $\\varphi = 0$.</p>",
+   "distractorNotes": {
+    "2": "Đồ thị li độ – thời gian có trục hoành là thời gian t, không phải quãng đường."
+   }
+  }
+ },
+ {
+  "id": 1552452,
+  "ket_luan": "an",
+  "tieu_chi": [
+   "B2"
+  ],
+  "ly_do": "trùng ý, giữ #1550828 — cùng đề, cùng 4 ý chỉ đảo thứ tự."
+ }
+]
