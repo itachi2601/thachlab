@@ -1,4 +1,4 @@
-# Hàm SQL / RPC (schema public) — 483 hàm, sinh tự động 2026-12-06
+# Hàm SQL / RPC (schema public) — 484 hàm, sinh tự động 2026-12-07
 
 Sinh bằng `node scripts/gen-database-doc.mjs`. Gọi từ client bằng `supabase.rpc("ten_ham", {...})`.
 Định nghĩa đầy đủ: grep tên hàm trong `supabase/migrations/` (hàm cũ hơn 9/2026 không có trong
@@ -23,6 +23,7 @@ repo — xem trên Supabase Dashboard).
 - `bank_questions_for_student(p_topic_ids bigint[], p_form text, p_source_exam_ids bigint[], p_limit integer)` → jsonb
 - `bank_replace_imgs_in_json(p_q jsonb, p_map jsonb)` → jsonb
 - `bank_replace_question_imgs(p_bank_id bigint, p_map jsonb)` → jsonb
+- `bank_review_decide(p_id bigint, p_action text, p_note text)` → void
 - `bank_set_distractor_notes(p_bank_id bigint, p_notes jsonb)` → integer
 - `bank_set_question_figure(p_bank_id bigint, p_img_html text)` → jsonb
 - `bank_set_question_figure_svc(p_bank_id bigint, p_img_html text)` → jsonb
@@ -280,8 +281,8 @@ repo — xem trên Supabase Dashboard).
 - `refresh_class_tutoring_needs(p_class bigint)` → integer
 - `refresh_public_stats()` → void
 - `refresh_tutoring_needs(p_student uuid)` → void
-- `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone, p_reported_by uuid)` → bigint
+- `report_equipment_breakdown(p_course_id bigint, p_session_id bigint, p_machine_code text, p_description text, p_storage_path text, p_broken_at timestamp with time zone)` → bigint
 - `request_course_enrollment(p_join_code text)` → jsonb
 - `request_parent_link_review(p_name text, p_birth date, p_phone text, p_note text)` → bigint
 - `resolve_equipment_breakdown(p_id bigint, p_note text, p_resolved_photo_path text, p_resolved_by uuid)` → void

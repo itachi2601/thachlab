@@ -61,7 +61,7 @@ Nạp mỗi phiên, giữ dưới 15 KB: hiện trạng + ĐANG CHỜ (1–2 dò
 - `.htaccess` thêm `Cache-Control: no-cache` cho HTML — chờ thầy gật.
 
 ## Nội dung đang treo
-- **Phong cách đề Bộ L12 (7/12)**: đã ghi 2.539 câu (3 lượt 22h20–00h26); 512 câu chờ thầy ở `scripts/data/phong-cach-bo/_quyet-nhom-l12/duyet/duyet.html` (phản hồi có `dot` → tách về từng đợt trước khi áp); 435 đề nghị ẩn không trùng để sau. Memory `project_thachlab_phong_cach_de_bo_gd`.
+- **Phong cách đề Bộ L12 (7/12)**: đã ghi 2.539 câu; 512 câu còn treo giao trợ giảng duyệt trên web `/tro-giang/duyet-cau` (bảng `bank_review_items`, migration `20261207100000` ĐÃ CHẠY 7/12 09:19, deploy 7/12, đã báo 9 trợ giảng). Lấy kết quả: `scripts/duyet-cau-tro-giang.mts lay _quyet-nhom-l12` → `quyet-nhom-tach-phan-hoi.mts --ghi` → ap-dung (22h–6h) → `xong`. Memory `project_thachlab_phong_cach_de_bo_gd`.
 - **Dọn worktree 28/11** (phiên `cntt-website-learning-no-copy`): đã gộp vào main 6 nhánh sót + cứu 6 bản chiếu đợt 2. (đủ: STATE-archive 7/12)
 - **HS học thử 26/11 (nhánh `claude/thachlab-16-ui-fixes-4f6a2f`)**: nhóm 1 + mục 10–16 đã vào main; (đủ: STATE-archive 7/12)
 - Sửa định dạng ngân hàng+đề (11/11 06:44, nhánh `claude/ai-question-review-feature-8b092c`): đã ghi 1.910 câu NH + 666 đề, ẩn 670225; (đủ: STATE-archive 7/12)
