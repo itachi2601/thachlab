@@ -167,6 +167,7 @@ FILES=(
   "supabase/migrations/20261207200000_rank_thi_thang_hang_khoi_9.sql|Thi thăng hạng thích ứng mở cho khối 9 (lớp KHTN 9, HSG 9 — mùa 29): rank_gate_grade nhận lớp tên kết thúc bằng 9; rollback cuối file|lúc nào cũng được (chỉ thay 1 hàm)"
   "supabase/migrations/20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung.sql|Ghi danh lớp học phần → tự có lớp nội dung (trigger trg_sync_course_to_class + backfill ~139 SV CNCTM/GCPT/AVCN; sự cố đề 1445 4/12)|lúc nào cũng được"
 )
+# ĐÃ CHẠY 09/12/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính, sau dry-run rollback): 20261209200000_dong_bo_lop_hoc_phan_vao_lop_noi_dung
 # ĐÃ CHẠY 02/12/2026: 20261202150000_ta_ban_giao_buoi
 # ĐÃ CHẠY 30/11/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính): 20261130200000_ta_tap_su_theo_don_gia
 # ĐÃ CHẠY 30/11/2026 (chạy tay `supabase db query --linked -f` từ thư mục chính): 20261130180000_ta_phan_b_thang_11
