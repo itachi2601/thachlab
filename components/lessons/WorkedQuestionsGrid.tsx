@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
-import { OPEN_DANG_EVENT, clearPendingDang, peekPendingDang, scrollToPart } from "@/app/lop-hoc/bai/_parts/lesson-nav";
+import { OPEN_DANG_EVENT, clearPendingDang, peekPendingDang, peekPendingMeo, scrollToPart } from "@/app/lop-hoc/bai/_parts/lesson-nav";
 import { ChevronDown, MonitorPlay } from "lucide-react";
 import ContentHtml from "@/components/exams/ContentHtml";
 import SimilarBankPractice from "@/components/lessons/SimilarBankPractice";
@@ -19,7 +19,20 @@ function dangNumber(label?: string): number | null {
 
 /** Dạng có cấu trúc: đề + mô phỏng → (HS chọn) phân tích đề → (HS chọn) lời giải đầy đủ → làm bài tương tự.
  *  Bản cũ có `hints_html` (gợi ý theo tầng) vẫn hiển thị như trước. Dạng cũ chỉ có body_html ở dưới. */
-function StructuredBody({ q, color, lessonId }: { q: LessonWorkedQuestion; color: string; lessonId?: number }) {
+function StructuredBody({
+  q,
+  color,
+  lessonId,
+  openMeoTick = 0,
+  meoAnchor,
+}: {
+  q: LessonWorkedQuestion;
+  color: string;
+  lessonId?: number;
+  /** Tăng lên = link "💡 Mẹo nhìn" từ câu sai khi chữa bài: mở sẵn lời giải + mẹo rồi cuộn tới mẹo (9/12/2026). */
+  openMeoTick?: number;
+  meoAnchor?: string;
+}) {
   const hints = q.hints_html ?? [];
   const [shown, setShown] = useState(0);
   const [analysed, setAnalysed] = useState(false);
@@ -32,6 +45,22 @@ function StructuredBody({ q, color, lessonId }: { q: LessonWorkedQuestion; color
   const hasAnalysis = !!q.analysis_html;
   const stepwise = !!q.buoc?.length; // tự giải từng bước (9/10/2026)
   const dangNo = dangNumber(q.label);
+  const hasMeo = !!q.meo;
+  // HS vừa sai câu cùng dạng trong đề: đã thấy đáp án câu đó, nên mở luôn lời giải mẫu + mẹo (không lộ gì thêm).
+  // Chỉnh state ngay lúc render khi tick đổi (mẫu "adjust state on prop change" của React), effect chỉ lo cuộn.
+  const [meoTickDone, setMeoTickDone] = useState(0);
+  if (openMeoTick && hasMeo && openMeoTick !== meoTickDone) {
+    setMeoTickDone(openMeoTick);
+    setSolved(true);
+    setAllOpen(true);
+    setMeoOpen(true);
+    setMeoSeen(true);
+  }
+  useEffect(() => {
+    if (!openMeoTick || !hasMeo || !meoAnchor) return;
+    const t = window.setTimeout(() => scrollToPart(meoAnchor), 160);
+    return () => window.clearTimeout(t);
+  }, [openMeoTick, hasMeo, meoAnchor]);
   const canSimilar = !!q.topic_id || (!!lessonId && dangNo != null);
   return (
     <div className="space-y-3">
@@ -91,7 +120,7 @@ function StructuredBody({ q, color, lessonId }: { q: LessonWorkedQuestion; color
             <ContentHtml html={q.solution_html ?? ""} className="block leading-relaxed" />
           )}
           {q.meo && (allOpen || !stepwise) && (
-            <div className="bt-meo">
+            <div className="bt-meo" id={meoAnchor}>
               <button type="button" className="bt-meo-head" aria-expanded={meoOpen} onClick={() => { setMeoOpen((o) => !o); setMeoSeen(true); }}>
                 <span>💡 Mẹo nhìn: {q.meo.ten}</span>
                 <ChevronDown size={16} className={meoOpen ? "rotate-180" : ""} />
@@ -156,6 +185,11 @@ export default function WorkedQuestionsGrid({
     const n = peekPendingDang();
     return n ? idxOfDang(n) : -1;
   });
+  // Link kèm `&meo=1`: dạng đích mở sẵn khối mẹo. {idx, tick} — tick tăng để mở lại cả khi hàng đã dựng sẵn.
+  const [meoReq, setMeoReq] = useState<{ idx: number; tick: number }>(() => ({
+    idx: target >= 0 && peekPendingMeo() ? target : -1,
+    tick: 1,
+  }));
   const [openIdx, setOpenIdx] = useState<Set<number>>(() =>
     new Set(target >= 0 ? [target] : questions.length ? [0] : []),
   );
@@ -169,8 +203,10 @@ export default function WorkedQuestionsGrid({
   useEffect(() => {
     function onOpen(e: Event) {
       const idx = idxOfDang((e as CustomEvent<number>).detail);
+      const meo = peekPendingMeo();
       clearPendingDang();
       if (idx < 0) return;
+      if (meo) setMeoReq((r) => ({ idx, tick: r.tick + 1 }));
       setOpenIdx((cur) => new Set(cur).add(idx));
       window.setTimeout(() => scrollToPart(`dang-row-${idx + 1}`), 80);
     }
@@ -179,6 +215,8 @@ export default function WorkedQuestionsGrid({
   }, [idxOfDang]);
 
   function toggle(idx: number) {
+    // Thu gọn dạng vừa mở theo link mẹo: bỏ yêu cầu mở mẹo, kẻo mở lại hàng là mẹo tự bung + cuộn lần nữa.
+    if (openIdx.has(idx) && meoReq.idx === idx) setMeoReq((r) => ({ idx: -1, tick: r.tick }));
     setOpenIdx((current) => {
       const next = new Set(current);
       if (next.has(idx)) next.delete(idx);
@@ -223,7 +261,13 @@ export default function WorkedQuestionsGrid({
                   </button>
                 )}
                 {q.problem_html && q.solution_html ? (
-                  <StructuredBody q={q} color={color} lessonId={lessonId} />
+                  <StructuredBody
+                    q={q}
+                    color={color}
+                    lessonId={lessonId}
+                    openMeoTick={meoReq.idx === idx ? meoReq.tick : 0}
+                    meoAnchor={`dang-meo-${idx + 1}`}
+                  />
                 ) : (
                   <ContentHtml html={q.body_html} className="block leading-relaxed" />
                 )}
