@@ -31,6 +31,8 @@ export default function Home() {
     <>
       <Navbar />
       <main>
+        {/* Dải lễ hội theo mùa (lib/mua-le.ts) ngay dưới thanh menu — chỉ hiện trong dịp lễ, tính ngày ở trình duyệt. */}
+        <DaiLeHoi />
         <AdminHomeToday />
         {/* Máy tính: mỗi khối một màn (HomeScreen). Điện thoại giữ dòng chảy cũ. */}
         <HomeScreen first>
@@ -48,8 +50,6 @@ export default function Home() {
           <HomeScreen id="vat-ly-quanh-ta">
             <div className="bg-bg px-6 pt-4 lg:px-12 lg:py-8">
               <div className="mx-auto max-w-6xl">
-                {/* Dải lễ hội theo mùa (lib/mua-le.ts) — chỉ hiện trong dịp lễ, tính ngày ở trình duyệt. */}
-                <DaiLeHoi />
                 <PhysicsPostRibbon posts={ribbonPosts} label="Vật lý quanh ta" total={around.length} />
               </div>
             </div>
