@@ -16,6 +16,11 @@ metadata:
 
 **Why:** lời giải "VNA" là của MapStudy (có bản quyền) — chỉ dùng đối chiếu đáp án, không chép; đề gốc sở/trường đăng
 được theo tiền lệ mục 277 [[project_thachlab_de_thi_thu_truong_so]] nếu ghi nguồn.
-**How to apply:** chưa đăng gì; thầy chọn lô rồi đi đường PDF của skill `up-de-kiem-tra` / `dang-de-hang-loat`.
+09/12/2026: đăng NHÁP 7 đề có lời giải gõ vào mục 277 → exam 1505 Hưng Yên 0204, 1506 Hà Tĩnh L1, 1507 "Kiểm tra các môn thi TN" 1201,
+1508 Chuyên Vinh L1 (lược câu 25–26 railgun: khoá MapStudy x=1 sai, đúng 10, câu 25 phụ thuộc), 1509 Hải Phòng cụm 13 L2, 1510 Bắc Ninh 0207,
+1511 Nghệ An L3. Đã sửa khoá đề 1507 câu 5 (MapStudy ghi B "Khí, lỏng, rắn" → A). Chờ thầy xem rồi bật Hiện.
+Đề 0a (chính thức TN 2025 mã 0201) CHƯA đăng: file lời giải MapStudy kèm theo là của đề tham khảo, cần khoá mã 0201.
+Làm lại: `work/<n>/de.txt` (agent chep-de) → `bash work/dang.sh [--dry] [--only n]`.
+**How to apply:** còn 33 đề mới chưa đăng; thầy chọn lô rồi đi đường PDF của skill `up-de-kiem-tra` / `dang-de-hang-loat`.
 Dò trùng bằng `ilike` trên `question_bank_plain_text(question)` nhanh (~9 s cho 1.600 đoạn); ĐỪNG quét `exams.questions::text`
 bằng regexp (treo >2 phút).
