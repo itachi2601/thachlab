@@ -1,16 +1,19 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Snowflake } from "lucide-react";
 
 /**
- * Tuyết rơi BẤM MỚI CHẠY ở dải Noel (trang chủ): một lượt rơi ~7 giây rồi tự gỡ, không lặp.
- * Quy tắc: B4/V10 (chuyển động chỉ khi học sinh bấm, ≤ 2 lượt), G2 (không tự bật), M6 (chỉ trang chủ),
+ * Tuyết trắng ở dải Noel (trang chủ): TỰ RƠI một lượt ~4 giây khi tải trang rồi tự gỡ, không lặp; nút "Xem lại tuyết
+ * rơi" cho một lượt nữa.
+ * Quy tắc: V10 (ảnh động tự chạy ≤ 2 lượt rồi dừng — ở đây 1 lượt), B4 (trang chủ, không phải vùng đọc/làm bài),
  * H1 (bông tuyết 6 cánh gắn với câu hỏi "Vì sao bông tuyết có 6 cánh?"), D2 (nút ≥ 44px).
- * Máy bật "giảm chuyển động": không hiện nút.
+ * Thầy chốt 9/12/2026: tự rơi khi tải trang, màu trắng, ~4 giây. Máy bật "giảm chuyển động": không rơi, không nút.
+ * Bông trắng có viền bóng mờ để thấy được trên nền sáng (M7).
  */
-const SO_BONG = 28;
-const THOI_GIAN_MS = 7000;
+const SO_BONG = 32;
+/** Lưới an toàn: gỡ lớp tuyết nếu sự kiện animationend không tới (tab ẩn…). Bình thường gỡ khi bông cuối rơi xong. */
+const THOI_GIAN_TOI_DA_MS = 6000;
 
 function ngheGiamChuyenDong(cb: () => void) {
   const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -18,14 +21,14 @@ function ngheGiamChuyenDong(cb: () => void) {
   return () => mq.removeEventListener("change", cb);
 }
 
-// Vị trí/tốc độ cố định theo chỉ số (không Math.random lúc render).
+// Vị trí/tốc độ cố định theo chỉ số (không Math.random lúc render). Trễ ≤ 1 s + rơi ≤ 3 s = xong trong 4 s.
 const BONG = Array.from({ length: SO_BONG }, (_, i) => ({
   trai: (i * 37) % 100,
-  co: 12 + ((i * 7) % 14),
-  tre: ((i * 13) % 20) / 10,
-  lau: 3.2 + ((i * 11) % 18) / 10,
+  co: 16 + ((i * 7) % 16),
+  tre: ((i * 13) % 11) / 10,
+  lau: 2.2 + ((i * 11) % 9) / 10,
   lech: ((i % 5) - 2) * 18,
-  mo: 0.45 + ((i * 3) % 5) / 10,
+  mo: 0.75 + ((i * 3) % 4) / 16,
 }));
 
 export default function TuyetRoi() {
@@ -36,12 +39,30 @@ export default function TuyetRoi() {
   );
   const [luot, setLuot] = useState(0);
   const dangRoi = luot > 0;
+  const daXong = useRef(0);
+
+  // Lượt tự rơi: chờ trang tải xong (sự kiện load) rồi mới bắt đầu — lúc trang còn tải, luồng chính bận nên hoạt hình
+  // đứng ở đỉnh màn và hết 4 giây trước khi kịp thấy (đo 9/12/2026).
+  useEffect(() => {
+    if (giam) return;
+    let khung = 0;
+    const batDau = () => {
+      khung = window.requestAnimationFrame(() => setLuot((n) => (n === 0 ? 1 : n)));
+    };
+    if (document.readyState === "complete") batDau();
+    else window.addEventListener("load", batDau, { once: true });
+    return () => {
+      window.removeEventListener("load", batDau);
+      window.cancelAnimationFrame(khung);
+    };
+  }, [giam]);
 
   useEffect(() => {
-    if (!luot) return;
-    const t = window.setTimeout(() => setLuot(0), THOI_GIAN_MS);
+    if (!luot || giam) return;
+    daXong.current = 0;
+    const t = window.setTimeout(() => setLuot(0), THOI_GIAN_TOI_DA_MS);
     return () => window.clearTimeout(t);
-  }, [luot]);
+  }, [luot, giam]);
 
   if (giam) return null;
 
@@ -53,14 +74,18 @@ export default function TuyetRoi() {
         disabled={dangRoi}
         className="mt-1 mr-4 inline-flex min-h-11 items-center gap-1 text-sm font-medium text-primary hover:underline disabled:opacity-60"
       >
-        <Snowflake size={15} aria-hidden /> {dangRoi ? "Tuyết đang rơi…" : "Bấm để xem tuyết rơi"}
+        <Snowflake size={15} aria-hidden /> {dangRoi ? "Tuyết đang rơi…" : "Xem lại tuyết rơi"}
       </button>
       {dangRoi && (
-        <div key={luot} aria-hidden className="tl-tuyet pointer-events-none fixed inset-0 z-40 overflow-hidden">
+        <div key={luot} aria-hidden className="tl-tuyet pointer-events-none fixed inset-0 z-[60] overflow-hidden">
           {BONG.map((b, i) => (
             <span
               key={i}
-              className="tl-tuyet__bong absolute -top-8 text-primary"
+              className="tl-tuyet__bong absolute -top-8"
+              onAnimationEnd={() => {
+                daXong.current += 1;
+                if (daXong.current >= SO_BONG) setLuot(0);
+              }}
               style={
                 {
                   left: `${b.trai}%`,
@@ -71,11 +96,11 @@ export default function TuyetRoi() {
                 } as React.CSSProperties
               }
             >
-              <Snowflake size={b.co} strokeWidth={1.75} />
+              <Snowflake size={b.co} strokeWidth={2.75} />
             </span>
           ))}
           <style>{`
-            .tl-tuyet__bong { animation-name: tl-tuyet-roi; animation-timing-function: linear; animation-iteration-count: 1; animation-fill-mode: both; }
+            .tl-tuyet__bong { color: #fff; filter: drop-shadow(0 0 0.8px rgba(71,85,105,.85)) drop-shadow(0 1px 3px rgba(30,64,175,.3)); animation-name: tl-tuyet-roi; animation-timing-function: linear; animation-iteration-count: 1; animation-fill-mode: both; }
             @keyframes tl-tuyet-roi {
               from { transform: translate3d(0, 0, 0) rotate(0deg); }
               to { transform: translate3d(var(--lech), 105vh, 0) rotate(120deg); }
