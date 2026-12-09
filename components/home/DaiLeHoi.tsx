@@ -20,7 +20,7 @@ export default function DaiLeHoi() {
   const Icon = ICON_LE[dip.bieuTuong];
 
   return (
-    <div data-dai-le-hoi className="relative z-10 bg-bg px-6 pt-20 sm:pt-24 lg:px-12">
+    <div data-dai-le-hoi className="relative z-10 bg-bg px-6 pt-24 sm:pt-28 lg:px-12">
       <style>{`html:has([data-dai-le-hoi]) #thpt{padding-top:1rem}html:has([data-dai-le-hoi]) section[aria-label="Việc của quản trị"]{padding-top:1rem}`}</style>
       <div className="mx-auto max-w-6xl">
         <section

@@ -92,7 +92,14 @@ export default function RuyBangLe() {
 function RuyBangNoel({ id }: { id: string }) {
   const vang = `url(#vang-${id})`;
   return (
-    <div aria-hidden data-ruy-bang className="pointer-events-none absolute inset-x-0 top-0 h-3 sm:h-4">
+    <div
+      aria-hidden
+      data-ruy-bang
+      data-ruy-bang-noel
+      className="pointer-events-none absolute inset-x-0 top-0 h-[18px] sm:h-5"
+    >
+      {/* Dải to hơn phần đệm trên cũ của thanh menu → nới đệm trên (+8px điện thoại, +6px máy tính) để không đè logo. */}
+      <style>{`html:has([data-ruy-bang-noel]) [data-site-navbar]>nav{padding-top:20px}@media (min-width:640px){html:has([data-ruy-bang-noel]) [data-site-navbar]>nav{padding-top:22px}}`}</style>
       <svg width="100%" height="100%" viewBox="0 0 2400 16" preserveAspectRatio="xMinYMid slice" className="block">
         <defs>
           <linearGradient id={`satin-${id}`} x1="0" y1="0" x2="0" y2="1">
@@ -160,6 +167,38 @@ function RuyBangNoel({ id }: { id: string }) {
         <rect y="3" width="2400" height="1.2" fill="#fff" opacity="0.18" />
         <rect y="15" width="2400" height="1" fill="#450a0a" opacity="0.6" />
       </svg>
+      {/* Hai đuôi ruy băng buông xuống ở hai đầu, cắt hình chữ V như ruy băng thật; nằm trong lề 16px của thanh menu. */}
+      <DuoiRuyBang id={id} ben="trai" />
+      <DuoiRuyBang id={id} ben="phai" />
     </div>
+  );
+}
+
+function DuoiRuyBang({ id, ben }: { id: string; ben: "trai" | "phai" }) {
+  return (
+    <svg
+      width="14"
+      height="34"
+      viewBox="0 0 14 34"
+      className={`absolute top-[14px] sm:top-4 ${ben === "trai" ? "left-0.5" : "right-0.5 -scale-x-100"}`}
+    >
+      <defs>
+        <linearGradient id={`duoi-${ben}-${id}`} x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stopColor="#7f1d1d" />
+          <stop offset="0.45" stopColor="#dc2626" />
+          <stop offset="1" stopColor="#991b1b" />
+        </linearGradient>
+      </defs>
+      <path d="M0 0 H14 V34 L7 27 L0 34 Z" fill={`url(#duoi-${ben}-${id})`} />
+      {/* Nếp gấp chỗ đuôi nối dải */}
+      <path d="M0 0 H14 L12 5 H2 Z" fill="#450a0a" opacity="0.45" />
+      <rect x="2" y="4" width="1" height="25" fill="#fff" opacity="0.18" />
+      {/* Bông tuyết vàng nhỏ trên đuôi */}
+      <g transform="translate(7 15)" stroke={`url(#vang-${id})`} strokeWidth="0.9" strokeLinecap="round">
+        {[0, 60, 120].map((g) => (
+          <line key={g} x1="0" y1="-3.6" x2="0" y2="3.6" transform={`rotate(${g})`} />
+        ))}
+      </g>
+    </svg>
   );
 }
