@@ -387,6 +387,19 @@ export default function TeacherThptAnalysis({
                       </ul>
                     )}
                     <AnswerSpread question={questions[q.questionIndex]} stat={reviewStats[q.questionIndex]} />
+                    {questions[q.questionIndex].explanation ? (
+                      <details className="group mt-3">
+                        <summary className="flex min-h-11 cursor-pointer list-none items-center gap-1.5 text-sm font-semibold text-cyan">
+                          Xem lời giải
+                          <ChevronDown size={14} className="transition-transform group-open:rotate-180" />
+                        </summary>
+                        <div className="mt-1 rounded-xl border border-white/10 bg-white/5 p-3">
+                          <ContentHtml html={questions[q.questionIndex].explanation ?? ""} className="exam-content block" />
+                        </div>
+                      </details>
+                    ) : (
+                      <p className="mt-3 text-xs text-slate-500">Câu này chưa có lời giải.</p>
+                    )}
                   </div>
                 )}
               </div>
